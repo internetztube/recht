@@ -262,7 +262,7 @@ VIII.
 (3) Rechte und Pflichten des Bundes aus Treuhandverträgen und aus sonstigen Verträgen, soweit sie nicht Verträge über Investitionskredite sind, die Mittel des Eigenblocks zum Gegenstand haben, gehen auf den Fonds über. Der Fonds kann solche Verträge innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes jederzeit unter Einhaltung einer dreimonatigen Frist kündigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12068929","since":"1994-12-31","amended_by":"BGBl. Nr. 1105/1994"} -->
+<!-- {"label":"§ 28","id":"NOR40023559","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 § 28.
 (1) Dieses Bundesgesetz tritt mit dem 1. Juli 1962 in Kraft.
@@ -270,6 +270,7 @@ VIII.
 (3) Mit Inkrafttreten dieses Bundesgesetzes treten das Kreditlenkungsgesetz, StGBl. Nr. 43/1945, und das Bundesgesetz vom 30. März 1949, BGBl. Nr. 101, betreffend die Übernahme einer Haftung durch die Republik Österreich außer Kraft.
 (4) Im Falle des Außerkrafttretens dieses Bundesgesetzes geht das Vermögen des ERP-Fonds, soweit es den Eigenblock sowie das in § 3 Abs. 1 lit. e genannte Recht betrifft, in das Eigentum des Bundes über.
 (5) § 8 Abs. 2 zweiter und dritter Fall, § 9 Abs. 2, § 13 Abs. 1 zweiter und dritter Satz, § 14 Abs. 1 zweiter Satz, § 14 Abs. 2 zweiter Satz, § 16 Abs. 2 erster Satz, § 17 Abs. 1 sowie § 29 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. März 1995 in Kraft.
+(6) § 3 Abs. 2, § 5 Abs. 1 und § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12068930","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
