@@ -377,7 +377,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40047078","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40053028","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -709,7 +709,8 @@ Handelsgesellschaften 31 Euro
 3. bei Kommanditgesellschaften 31 Euro
 4. bei offenen Erwerbsgesellschaften 31 Euro
 5. bei Kommandit-Erwerbsgesellschaften 31 Euro
-6. bei Aktiengesellschaften 119 Euro
+6. bei Aktiengesellschaften und
+Europäischen Gesellschaften (SE) 119 Euro
 7. bei Gesellschaften mit beschränkter
 Haftung 31 Euro
 8. bei Erwerbs- und
@@ -753,7 +754,17 @@ Gründungsvertrag einer Europäischen
 wirtschaftlichen
 Interessenvereinigung (EWIV) 79 Euro
 15. Satzung, Stiftungs(zusatz)urkunde,
-Verlegungsplan 119 Euro
+Verlegungsplan, die beabsichtigte
+Verlegung des Sitzes einer Europäischen
+Gesellschaft (SE) in einen anderen
+Mitgliedstaat, die beabsichtigte
+Verschmelzung durch Übertragung des
+Vermögens einer Gesellschaft auf eine
+Europäische Gesellschaft (SE) mit Sitz
+im Ausland und die Erfüllung der
+Gründungsbedingungen für die
+beabsichtigte Gründung einer
+Holding-SE 119 Euro
 16. Änderung der zu Z 14 und 15
 genannten Urkunden 39 Euro
 c) Eintragungsgebühren für Neueintragungen,
@@ -764,12 +775,15 @@ Funktionen:
 2. persönlich haftender Gesellschafter 31 Euro
 3. Geschäftsführer 23 Euro
 4. Vorstand, ständiger Vertreter,
-Hauptbevollmächtigter 47 Euro
+Hauptbevollmächtigter, Verwaltungsrat
+und geschäftsführender Direktor einer
+Europäischen Gesellschaft (SE) 47 Euro
 5. vertretungsbefugtes Organ 47 Euro
 6. Prokurist 19 Euro
 7. Geschäftsleiter 7 Euro
 8. Gesellschafter bei Gesellschaft mit
-beschränkter Haftung 15 Euro
+beschränkter Haftung oder Aktionär
+einer Aktiengesellschaft 15 Euro
 9. Kommanditist, Mitglied bei
 Europäischer wirtschaftlicher
 Interessenvereinigung (EWIV) 23 Euro
