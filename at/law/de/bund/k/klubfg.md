@@ -31,9 +31,10 @@ language_status: "official"
 § 2a. Darüber hinaus gebührt jedem Klub, der in Ausschüssen des Nationalrates vertreten ist, ein Beitrag in der Höhe des Jahresbruttobezuges von vier Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20. Für Klubs mit mehr als zehn Abgeordneten erhöht sich dieser Beitrag für je 20 angefangene Abgeordnete um den Jahresbruttobezug von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12013385","since":"1991-01-01","amended_by":"BGBl. Nr. 742/1990"} -->
+<!-- {"label":"§ 3","id":"NOR12015758","since":"1996-03-15","amended_by":"BGBl. Nr. 117/1996"} -->
 
-§ 3. Jedem Klub gebührt weiters für je angefangene zehn Mitglieder des Bundesrates ein Beitrag in der Höhe des Jahresbruttobezuges von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
+§ 3. (1) Jedem Klub gebührt weiters für je angefangene zehn Mitglieder des Bundesrates ein Beitrag in der Höhe des Jahresbruttobezuges von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
+(2) Jedem Klub gebührt weiters für je angefangene vier Mitglieder des Europäischen Parlaments ein Beitrag in der Höhe von zwei Jahresbruttobezügen eines Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20, einschließlich der Sonderzahlungen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12013386","since":"1991-01-01","amended_by":"BGBl. Nr. 742/1990"} -->
