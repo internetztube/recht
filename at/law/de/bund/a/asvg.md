@@ -4564,6 +4564,11 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 - 1. auf alle Versicherungsfälle des Todes, in denen der Stichtag nach dem 31. Dezember 1994 liegt. In den Fällen des § 264 Abs. 1 Z 4 und 5 ist, sofern der Stichtag der Pension des (der) Verstorbenen vor dem 1. Juli 1993 liegt, § 264 Abs. 1 in der am 30. Juni 1993 geltenden Fassung mit der Maßgabe anzuwenden, daß der Hundertsatz von 60 durch den im § 264 Abs. 1 erster Satz in der ab 1. Jänner 1995 geltenden Fassung genannten Hundertsatz ersetzt wird;
 - 2. auf die gemäß § 258 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14 der 36. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 282/1981, gebührenden Witwerpensionen, in denen der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist, mit Ausnahme der im Art. II Abs. 9 der 36. Novelle zum Allgemeinen Sozialversicherungsgesetz bezeichneten Pensionen.
 
+## § 560
+<!-- {"label":"§ 560","id":"NOR12094178","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
+
+§ 560. Die §§ 34b, 82 Abs. 4, 460c und 559 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 treten mit 1. Jänner 1996 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
