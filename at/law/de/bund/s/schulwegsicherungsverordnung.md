@@ -22,11 +22,11 @@ language_status: "official"
 - 3. Schülerlotsen einen Ausweis nach dem Muster der Anlage 1, gemäß § 97a StVO betrauten Personen einen Ausweis nach dem Muster der Anlage 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12154692","since":"1994-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40044729","since":"2003-09-06","amended_by":"BGBl. II Nr. 399/2003"} -->
 
 **Signalstab**
-§ 2. (1) Der Signalstab muß aus einem Stiel aus leichtem Material und einer an einem Stielende angebrachten runden Scheibe bestehen.
-(2) Die Scheibe des Signalstabs hat einen weißen Rand aufzuweisen und muß beiderseits rot sein. Sie muß entweder voll rückstrahlend oder in der Mitte beleuchtet und mit rückstrahlendem Rand versehen sein. Bei Dunkelheit und klarer Sicht muß sie auf eine Entfernung von 200 m im Scheinwerferlicht deutlich rot rückstrahlen oder deutlich rotes Licht ausstrahlen.
+§ 2. (1) Der Signalstab besteht aus einem Stiel aus leichtem Material und einer an einem Stielende angebrachten runden Scheibe, beiderseits rot mit einem weißen Rand. Sie hat entweder voll rückstrahlend oder in der Mitte beleuchtet und mit rückstrahlendem Rand versehen zu sein. Bei Dunkelheit und klarer Sicht muss sie auf eine Entfernung von 200 m im Scheinwerferlicht deutlich sichtbar rot rückstrahlen oder rotes Licht ausstrahlen.
+(2) Einem Signalstab gemäß Abs. 1 ist ein leuchtender Anhaltestab gleichzuhalten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12154693","since":"1994-10-01"} -->
@@ -36,10 +36,10 @@ language_status: "official"
 (2) Der Signalstab ist bei der Zeichengebung senkrecht zur Fahrtrichtung zu halten, daß seine Scheibe für Lenker herannahender Fahrzeuge deutlich sichtbar ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12159166","since":"1998-10-21","amended_by":"BGBl. II Nr. 371/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40044730","since":"2003-09-06","amended_by":"BGBl. II Nr. 399/2003"} -->
 
 **Schutzausrüstung**
-§ 4. (1) Die Schutzausrüstung besteht aus einem hellen Mantel und aus einer hellen Mütze. Der Mantel kann mit roten Streifen aus rückstrahlendem Material versehen werden.
+§ 4. (1) Die Schutzausrüstung ist mit Streifen aus rückstrahlendem Material zu versehen und besteht aus einem Mantel, einer Jacke, einer Warnweste oder einem Regenumhang sowie einer Mütze, jeweils in den Farben weiß oder gelb.
 (2) Sofern sich auf der Schutzausrüstung eine Aufschrift befindet, darf diese nach ihrer Größe und Beschaffenheit nicht die Erkennbarkeit der Schutzausrüstung beeinträchtigen.
 
 ## § 5
