@@ -70,7 +70,7 @@ language_status: "official"
 (5) Soweit in anderen Bundesgesetzen auf das Invalideneinstellungsgesetz 1953, BGBl. Nr. 21, Bezug genommen ist, tritt an die Stelle dieses Hinweises der Hinweis auf das vorliegende Bundesgesetz.
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR12096128","since":"1976-01-01","amended_by":"BGBl. Nr. 96/1975"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40256377","since":"1989-01-01","amended_by":"BGBl. Nr. 96/1975"} -->
 
 § 25. Alle bis einschließlich 31. Dezember 1974 bewilligten Abänderungen der Pflichtzahl gemäß § 1 Abs. 4 sind letztmals für die Berechnung der Ausgleichstaxe für das Kalenderjahr 1974 anzuwenden und verlieren mit dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
