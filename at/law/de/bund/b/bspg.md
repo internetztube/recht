@@ -116,10 +116,10 @@ BWG;
 (5) Darlehensforderungen und zugrundeliegende Pfandrechte dürfen für das Bauspargeschäft an ein anderes Kreditinstitut veräußert, beliehen oder verpfändet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12052577","since":"1994-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR12056743","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Vermeidung von Währungsrisken**
-§ 9. (1) Die Bausparkasse hat im Rahmen ihrer Sorgfaltspflicht Maßnahmen zu treffen, um Währungsrisken aus ihrer Geschäftstätigkeit zu vermeiden. Insbesondere sind für Bausparverträge, die in fremder Währung abgeschlossen werden, sofern der Abschluß nicht in österreichischen Zollausschlußgebieten erfolgt, jeweils getrennte Zuteilungsmassen zu bilden, und es ist für eine währungskongruente Verwendung der Zuteilungsmittel und der verfügbaren Gelder zu sorgen. Bauspardarlehen, die für wohnungswirtschaftliche Maßnahmen außerhalb des Bundesgebietes verwendet werden sollen, dürfen nur aus einer gesondert zu bildenden Zuteilungsmasse gewährt werden.
+§ 9. (1) Die Bausparkasse hat im Rahmen ihrer Sorgfaltspflicht Maßnahmen zu treffen, um Währungsrisiken aus ihrer Geschäftstätigkeit zu vermeiden. Insbesondere sind für Bausparverträge, die nicht in Euro abgeschlossen werden, jeweils getrennte Zuteilungsmassen zu bilden und es ist für eine währungskongruente Verwendung der Zuteilungsmittel und der verfügbaren Gelder zu sorgen. Bauspardarlehen, die für wohnungswirtschaftliche Maßnahmen außerhalb des Bundesgebietes verwendet werden sollen, dürfen nur aus einer gesondert zu bildenden Zuteilungsmasse gewährt werden.
 (2) Der Bundesminister für Finanzen kann auf Antrag einer Bausparkasse im Einzelfall von der Pflicht zur Bildung einer getrennten Zuteilungsmasse absehen, wenn dadurch die Interessen der Bausparer nicht beeinträchtigt werden.
 
 ## § 10
