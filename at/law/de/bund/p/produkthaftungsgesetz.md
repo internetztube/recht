@@ -141,10 +141,11 @@ language_status: "official"
 § 19. Dieses Bundesgesetz ist auf Schäden durch Produkte, die vor seinem Inkrafttreten in den Verkehr gebracht worden sind, nicht anzuwenden.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR12036595","since":"1993-02-12","amended_by":"BGBl. Nr. 95/1993"} -->
+<!-- {"label":"§ 19a","id":"NOR12041227","since":"1999-08-20","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 § 19a. (1) § 1 Abs. 1 Z 2, § 2, § 9, § 13, § 15 Abs. 2 und § 17 in der Fassung des Bundesgesetzes BGBl. Nr. 95/1993 treten zu demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraums *).
 (2) Die Neufassung dieser Bestimmungen ist auf Schäden durch Produkte, die vor dem im Abs. 1 genannten Zeitpunkt in Verkehr gebracht worden sind, nicht anzuwenden.
+(3) Die §§ 4 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Jänner 2000 in Kraft. Die Neufassung dieser Bestimmungen ist auf Produkte, die vor dem 1. Jänner 2000 in Verkehr gebracht worden sind, nicht anzuwenden.
 ---------------------------------------------------------------------
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
@@ -152,3 +153,11 @@ language_status: "official"
 <!-- {"label":"§ 20","id":"NOR12034537","since":"1988-07-01"} -->
 
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161819","since":"1999-08-20"} -->
+
+**Artikel IV**
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 185/1999, zu BGBl. Nr. 99/1988)**
+Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
