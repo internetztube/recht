@@ -1397,7 +1397,7 @@ Besondere Dienstalterszulage
 (3) Mit dem Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 in der bis 28. Februar 1998 geltenden Fassung zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12117398","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 51","id":"NOR40013860","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Kollegiengeldabgeltung an Universitäten
 § 51. (1) Universitätsprofessoren (§ 154 Z 1 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 1 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
@@ -1407,13 +1407,13 @@ Kollegiengeldabgeltung an Universitäten
 (5) Lehrveranstaltungen, die gemeinsam mit einem anderen Universitätslehrer (§ 23 Abs. 1 UOG, § 19 Abs. 2 Z 1 UOG 1993) abgehalten werden, sind auf die der Berechnung der Kollegiengeldabgeltung zugrundeliegende Anzahl von Semesterstunden anteilig anzurechnen.
 (6) Erfüllt der Universitätsprofessor oder der Universitätsdozent die von ihm übernommene bzw. die ihm übertragene Lehrtätigkeit nicht zur Gänze, so ist die Kollegiengeldabgeltung anteilig zu kürzen.
 (7) Bei ungleicher Verteilung der Lehrveranstaltungen auf die beiden Semester eines Studienjahres ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
-(8) Alle Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Lehrveranstaltungen an einer anderen Universität oder Universität der Künste sind in die Berechnung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Universität der Künste bestätigt worden ist.
+(8) Die gemäß § 165 Abs. 4 BDG 1979 festgesetzten Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität oder Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Universität der Künste bestätigt worden ist.
 (9) Alle gemäß § 172a BDG 1979 festgelegten Lehrveranstaltungen eines Universitätsdozenten an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität oder Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Universität der Künste bestätigt worden ist.
 (10) Werden einem Universitätsprofessor oder Universitätsdozenten von einer anderen Fakultät, Universität oder Universität der Künste Lehraufträge erteilt, gebührt ihm eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, nur dann, wenn diese Lehraufträge zur Vertretung einer vorübergehend unbesetzten Planstelle eines Universitätsprofessors bestimmt sind und überdies die gesamte Lehrtätigkeit des Universitätsprofessors über zwölf Semesterstunden bzw. die gesamte Lehrtätigkeit des Universitätsdozenten über zehn Semesterstunden hinausgeht.
 (11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51 gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 110 741 S je Semester nicht übersteigen.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR40010707","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 51a","id":"NOR40013862","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Kollegiengeldabgeltung an Universitäten der Künste
 § 51a. (1) (Ordentlichen) Universitätsprofessoren (§ 154 Z 2 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 2 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder in einem anderen künstlerischen Fach persönlich abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
@@ -1431,7 +1431,7 @@ Diese Beträge erhöhen sich jeweils mit 1. Oktober eines Jahres um den Prozents
 (5) Lehrveranstaltungen, die ein (Ordentlicher) Universitätsprofessor oder ein Universitätsdozent nach seinem künstlerischen Gesamtkonzept gemeinsam mit einem Bundes- oder Vertragslehrer, Universitätsassistenten oder Lehrbeauftragten abhält, sind bei der Berechnung der Kollegiengeldabgeltung für diesen (Ordentlichen) Universitätsprofessor oder Universitätsdozenten nur im halben Stundenausmaß zu berücksichtigen.
 (6) Erfüllt der (Ordentliche) Universitätsprofessor oder der Universitätsdozent die von ihm übernommene bzw. die ihm übertragene Lehrtätigkeit nicht zur Gänze, so ist die Kollegiengeldabgeltung anteilig zu kürzen.
 (7) Bei ungleicher Verteilung der Lehrveranstaltungen auf die beiden Semester eines Studienjahres ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
-(8) Alle Lehrveranstaltungen eines (Ordentlichen) Universitätsprofessors an der eigenen Universität der Künste sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Lehrveranstaltungen an einer anderen Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität der Künste oder Universität bestätigt worden ist.
+(8) Die gemäß § 165 Abs. 4 BDG 1979 festgesetzten Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität der Künste sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität der Künste nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität der Künste oder Universität sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität der Künste oder Universität bestätigt worden ist.
 (9) Alle gemäß § 172a BDG 1979 festgelegten Lehrveranstaltungen eines Universitätsdozenten an der eigenen Universität der Künste sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität der Künste nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität der Künste oder Universität bestätigt worden ist.
 (10) Werden einem (Ordentlichen) Universitätsprofessor oder Universitätsdozenten von einer anderen Universität der Künste oder Universität Lehraufträge erteilt, gebührt ihm eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, nur dann, wenn diese Lehraufträge zur Vertretung einer vorübergehend unbesetzten Planstelle eines Universitätsprofessors bestimmt sind und überdies die gesamte Lehrtätigkeit des (Ordentlichen) Universitätsprofessors über 25 Semesterstunden bzw. die gesamte Lehrtätigkeit des Universitätsdozenten über 23 Semesterstunden hinausgeht.
 (11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51a gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 110 741 S je Semester nicht übersteigen.
@@ -5156,7 +5156,7 @@ Automationsunterstützte Datenverarbeitung
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40010796","since":"2000-08-12","amended_by":"BGBl. I Nr. 95/2000"} -->
+<!-- {"label":"§ 175","id":"NOR40013971","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5363,6 +5363,19 @@ Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeit
 - 8. § 4 Abs. 1, § 12 Abs. 11, § 13 Abs. 4a, § 22 Abs. 13, § 91 Abs. 1, § 95 Abs. 5 und § 113c sowie der Entfall des § 95 Abs. 4 mit 1. September 2000,
 - 9. § 67 Abs. 6 sowie der Entfall des § 39 Abs. 6 und 7, des § 80 Abs. 5 und 6 und des § 97 Abs. 6 und 7 mit 1. Jänner 2001.
 (37) § 13c samt Überschrift, § 20c Abs. 3 und 6, § 22 Abs. 2 und 4 (Anm.: § 22 Abs. 4 von Novelle nicht betroffen) und § 83a in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 treten mit 1. Oktober 2000 in Kraft. Dienstverhinderungen, die vor dem 1. Oktober 2000 begonnen haben, sind für die Anwendung des § 13c nur hinsichtlich jener Zeiten zu berücksichtigen, die nach dem 30. September 2000 liegen.
+(38) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten in Kraft:
+- 1. § 20c Abs. 3 Z 3 mit 1. Oktober 2000,
+  - 2. a) § 20b Abs. 3, § 94a Abs. 2 Z 1 und § 171a samt Überschrift sowie
+  - b) § 28 Abs. 1, § 31 Abs. 2, § 42 Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 55 Abs. 1, § 65 Abs. 1, § 72 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 109 Abs. 1, § 114 Abs. 2 Z 1 bis 5, § 117a Abs. 2, § 118 Abs. 3, 4 und 5, § 158 Abs. 2 und § 165 Abs. 1 in der Fassung des Art. 47 Abschnitt 47.1 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Jänner 2001,
+- 3. § 51 Abs. 8 und § 51a Abs. 8 mit Beginn des Sommersemesters 2001,
+  - 4. a) § 12 Abs. 2a Z 3, § 59c Abs. 1, § 116a samt Überschrift und die Anlagen 1 bis 5 sowie
+  - b) die §§ 61 bis 61e samt Überschriften in der Fassung des Art. 47 Abschnitt 47.1 des in der Einleitung angeführten Bundesgesetzes
+mit 1. September 2001,
+  - 5. a) § 4 Abs. 1, § 15 Abs. 3 Z 4, § 16 Abs. 1, 2, 5 und 6, § 17 Abs. 5 und 6, § 21 Abs. 1 Z 1 und Abs. 2, § 30 Abs. 1, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6, § 40c Abs. 1, § 44, § 45, § 50 Abs. 4, § 51 Abs. 2 und 11, § 51a Abs. 2, 11 und 16, § 52 Abs. 1, 3, 4 und 8, § 53b Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2 und 8, § 62a Abs. 2, 3 und 5, § 63b Abs. 1 und 5, § 74 Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 103 Abs. 2, 3 und 5, § 105 Abs. 1 und 4, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 3, § 115 Abs. 1, § 117c Abs. 1 und 3, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2 Z 1, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 159, § 161 Abs. 1 und § 165 Abs. 3 und 4 sowie
+  - b) § 28 Abs. 1, § 31 Abs. 2, § 42 Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 55 Abs. 1, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 65 Abs. 1, § 72 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 109 Abs. 1, § 114 Abs. 2 Z 1 bis 6, § 117a Abs. 2, § 118 Abs. 3, 4 und 5, § 158 Abs. 2 und § 165 Abs. 1 in der Fassung des Art. 47 Abschnitt 47.2 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Jänner 2002,
+- 6. § 22 Abs. 2 mit 1. Jänner 2003.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5468,14 +5481,14 @@ Ab 1. 1. 1999: Zu § 156b, BGBl. Nr. 54/1956)
 Ergänzungszulagen gemäß Artikel VII, VIII und IX treten an die Stelle allfälliger Dienstzulagen, die in einem Unterschiedsbetrag zwischen dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 1 (l 2a 1) und dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 2 (l 2a 2) bemessen sind.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12161571","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"Art. 12","id":"NOR40013977","since":"2000-12-30"} -->
 
-Artikel XII
-(Anm.: Zu den §§ 15 bis 20d des Gehaltsgesetzes 1956,
+**Artikel XII**
+**(Anm.: Zu den §§ 15 bis 20d des Gehaltsgesetzes 1956,**
 BGBl. Nr. 54/1956)
 (1) Nebengebühren, die für Beamte bestimmter Verwendungen oder in bestimmten Verwendungsbereichen vor dem 1. Dezember 1972 eingeführt und bis zum 30. Juni 1988 gezahlt worden sind, gebühren diesen Beamten weiter, sofern sie nicht durch Nebengebühren auf Grund der §§ 16 bis 20d des Gehaltsgesetzes 1956 oder durch andere besoldungsrechtliche Regelungen ersetzt werden. Dies gilt auch für Beamte, die in diesen Verwendungsbereichen nach dem 30. November 1972 zu den gleichen Verwendungen herangezogen worden sind oder herangezogen werden.
 (2) Nebengebühren, die nach Art. VI Abs. 1 der 24. Gehaltsgesetz-Novelle, BGBl. Nr. 214/1972, bisher weitergezahlt worden sind, sind auf Ansprüche nach Abs. 1 anzurechnen. Art. VI der 24. Gehaltsgesetz-Novelle wird aufgehoben; Art. IV der 1. Nebengebührenzulagengesetz-Novelle, BGBl. Nr. 22/1973, ist auf die unter Abs. 1 fallenden Nebengebühren weiter anzuwenden.
-(3) Die Ansprüche nach Abs. 1 sind ab 1. Juli 1988 mit jenem Schillingbetrag oder mit jenem Hundertsatz des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu bemessen, mit denen sie für den Juni 1988 zu bemessen waren. Ansprüche nach Abs. 1, die bis zum 1. Juli 1988 nach den individuellen Bezügen bemessen worden sind, sind weiterhin auf diese Weise zu bemessen.
+(3) Die Ansprüche nach Abs. 1 sind ab 1. Juli 1988 mit jenem Schillingbetrag oder mit jenem Hundertsatz des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu bemessen, mit denen sie für den Juni 1988 zu bemessen waren. Ansprüche nach Abs. 1, die bis zum 1. Juli 1988 nach den individuellen Bezügen bemessen worden sind, sind weiterhin auf diese Weise zu bemessen. An die Stelle des Schillingbetrages tritt für die Zeit ab 1. Jänner 2002 der entsprechende Eurobetrag.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161388","since":"1985-01-01"} -->
