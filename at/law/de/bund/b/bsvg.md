@@ -1221,7 +1221,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (5) Ein Kostenzuschuß für die Hilfe eines selbständig tätigen approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998), der nicht gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben, ist ausgeschlossen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40120797","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 89","id":"NOR40120796","since":"2003-12-31","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Gewährung der Pflege in Krankenanstalten, die über Landesfonds finanziert werden, oder der medizinischen Hauskrankenpflege**
 § 89. (1) Pflege in der allgemeinen Gebührenklasse einer Krankenanstalt, die über Landesfonds finanziert wird (landesfondsfinanzierte Krankenanstalt), ist, sofern im Sprengel der für den Erkrankten zuständigen Landesstelle eine solche Krankenanstalt besteht und der Erkrankte nicht mit seiner Zustimmung in einer anderen Krankenanstalt untergebracht wird, zu gewähren, wenn und solange es die Art der Krankheit erfordert. § 84 gilt entsprechend. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 94). Die Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
@@ -4576,7 +4576,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Durch die Erstellung eines Psychotherapiekonzeptes nach § 597 Abs. 5 ASVG wird die Gültigkeit bereits bestehender Verträge über die Erbringung psychotherapeutischer Leistungen nicht berührt.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40038777","since":"2003-02-15","amended_by":"BGBl. I Nr. 8/2003"} -->
+<!-- {"label":"§ 284","id":"NOR40050100","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 142/2002 (26. Novelle)**
 § 284. (1) Es treten in Kraft:
@@ -4593,7 +4593,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 2. auf Personen, die bereits am 31. August 2002 in der Pensionsversicherung weiterversichert sind und einen nahen Angehörigen (eine nahe Angehörige) im Sinne der genannten Bestimmung pflegen, wenn sie dies bis zum Ablauf des 31. August 2003 bei der Sozialversicherungsanstalt der Bauern beantragen. Diesfalls trägt der Bund den Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ab dem 1. September 2002; die zuviel gezahlten Beiträge sind den Weiterversicherten zu erstatten. Wird der Antrag später gestellt, so erfolgt die Beitragstragung aus Mitteln des Bundes erst ab dem der Antragstellung folgenden Monatsersten.
 (3a) Die Neuregelung des Beitragsrechts für Nebentätigkeiten durch die §§ 20 Abs. 2 Z 2, 23 Abs. 1 Z 3, Abs. 1b, 4, 4a Z 2, Abs. 4c bis 4e und 10a, 33 Abs. 1 und 217 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002 ist erstmals für das Beitragsjahr 2002 anzuwenden.
 (4) § 99a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001 ist für Geburten ab dem 1. Juli 2000 bis einschließlich 31. Dezember 2001, mit der Maßgabe anzuwenden, dass der Bezug von Kinderbetreuungsgeld eines Elternteils nach dem KBGG, BGBl. I Nr. 103/2001, ab dem 1. Jänner 2002 das Ruhen der Teilzeitbeihilfe dieses Elternteils zur Folge hat.
-(5) Der Versicherungsträger ist ermächtigt, die aus dem Verkauf von Liegenschaften bis zum 31. Dezember 2007 erzielten Verkaufserlöse zur Gänze der Krankenversicherung zur Abdeckung der nicht gedeckten Allgemeinen Rücklage zuzuordnen.
+(5) Der Versicherungsträger ist ermächtigt, Erlöse aus einem Finanzierungs- und Betreibermodell nach § 41 Abs. 2, aus der Verwertung eines Gesellschaftsanteiles eines solchen Modelles sowie aus einer Verwertung von Liegenschaften, soweit diese bis zum 31. Dezember 2007 realisiert werden, zur Gänze der Krankenversicherung zur Abdeckung der nicht gedeckten allgemeinen Rücklage zuzuordnen.
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR40038778","since":"2003-02-15","amended_by":"BGBl. I Nr. 8/2003"} -->
@@ -4782,6 +4782,25 @@ des jeweiligen Richtsatzes.
 § 288. Es treten in Kraft:
 - 1. rückwirkend mit 1. Mai 2003 die §§ 41a, 185 Abs. 5 Z 2 und 3, 186 Abs. 3, 188 Abs. 2 bis 5, 197 Abs. 4, 204 Abs. 1 und 4, 206 Abs. 3 in der Fassung der Z 15, 206a, 207 Abs. 1 und 3, 208 Abs. 1 bis 3, 209, 210, 211 Abs. 1 und 3, 212, 214 Abs. 1, 215, 215a Abs. 2 und 3 sowie 218 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003;
 - 2. rückwirkend mit 1. September 2002 der § 206 Abs. 3 in der Fassung der Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003.
+
+## § 289
+<!-- {"label":"§ 289","id":"NOR40050106","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Schlussbestimmung zu Art. 3 Teil 1 des Bundesgesetzes BGBl. I Nr. 145/2003 (27. Novelle)**
+§ 289. § 86 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 tritt mit 1. Jänner 2004 in Kraft.
+
+## § 290
+<!-- {"label":"§ 290","id":"NOR40050107","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Schlussbestimmungen zu Art. 3 Teil 2 des Bundesgesetzes BGBl. I Nr. 145/2003 (27. Novelle)**
+§ 290. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2004 die §§ 33c, 33d Abs. 1 und 2, 51 Abs. 4, 56 Abs. 1, 67 Abs. 2, 107 Abs. 7, 108a, 111 Abs. 2 lit. a, 123 Abs. 5, 124 Abs. 4, 130 Abs. 7, 149a Abs. 4, 154 Abs. 4, 164 Abs. 5, 168, 173 Abs. 1, 203 Abs. 1, 218 Abs. 3a und 4a, 286 sowie 287 Abs. 1, 3, 7, 8a, 9, 11 bis 13, 13b, 16 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003;
+- 2. rückwirkend mit 1. November 2003 die §§ 107a Abs. 6 und 107b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2003 § 134a Abs. 2;
+- 2. mit Ablauf des 31. Oktober 2003 die §§ 107a Abs. 7 und 107b Abs. 4.
+(3) § 218 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen.
+(4) § 218 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen; eine solche Neubestellung darf erst dann vorgenommen werden, wenn die bereits vor dem 1. Jänner 2004 bestellten ständigen StellvertreterInnen des (der) leitenden Angestellten und des leitenden Arztes (der leitenden Ärztin) aus ihrer Funktion ausgeschieden sind.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
