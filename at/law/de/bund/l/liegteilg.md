@@ -99,15 +99,15 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 12. Über Anträge auf Unwirksamerklärung eines Einspruches hat das Gericht nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen durchzuführen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist über den Antrag auf Unwirksamerklärung des Einspruches durch Beschluß zu entscheiden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12039841","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40021877","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **B. Abschreibung geringwertiger Trennstücke.**
 § 13. (1) Sollen ein Trennstück oder mehrere Trennstücke lastenfrei abgeschrieben werden, so kann die Vermessungsbehörde den Antrag auf bücherliche Durchführung und bei Übertragung des Eigentums auch den Titel des Eigentumserwerbes beurkunden, wenn die Voraussetzungen für die Zulässigkeit der Abschreibung hinsichtlich des Wertes oder des Flächeninhaltes des Trennstückes oder der Trennstücke (Abs. 3 oder 5) offenbar gegeben sind.
 (2) Auf Grund dieser Beurkundung und des dem Anmeldungsbogen angeschlossenen Planes ist, sofern die in den Abs. 3 oder 5 genannten Voraussetzungen vorliegen, die Ab- und Zuschreibung zu bewilligen. Hiezu bedarf es unbeschadet sonstiger Voraussetzungen weder der Vorlegung einer Urkunde noch der Zustimmung oder Aufforderung (§ 4) der Buchberechtigten. Doch sind diese von der Abschreibung zu verständigen.
-(3) Die Abschreibung von einem unbelasteten Grundbuchskörper ist zulässig, wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke infolge der Abschreibung jedes einzelnen Trennstückes offenbar um nicht mehr als je 16 900 S verringern würde.
+(3) Die Abschreibung von einem unbelasteten Grundbuchskörper ist zulässig, wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke infolge der Abschreibung jedes einzelnen Trennstückes offenbar um nicht mehr als je 1 300 Euro verringern würde.
 (4) Ein Grundbuchskörper, der nur mit Dienstbarkeiten belastet ist, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12 Abs. 2 GBG. 1955) und die sich nicht auf die abzuschreibenden Trennstücke beziehen, wird wie ein unbelasteter Grundbuchskörper behandelt.
 (5) Im übrigen ist die Abschreibung von einem belasteten Grundbuchskörper zulässig,
-- a) wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke infolge der Abschreibung insgesamt offenbar um nicht mehr als 16 900 S verringern würde,
+- a) wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke infolge der Abschreibung insgesamt offenbar um nicht mehr als 1 300 Euro verringern würde,
 - b) wenn die Summe der Flächeninhalte der Trennstücke ein Hundertstel des Flächeninhaltes des zusammenhängenden Teiles des Grundbuchskörpers nicht übersteigt,
 - c) wenn innerhalb eines Zeitraumes von fünf Jahren vor der Bewilligung der Abschreibung keine lastenfreie Abschreibung auf Grund dieses Absatzes vorgenommen worden ist und
 - d) wenn durch die begehrte Abschreibung die Ausübung einer Grunddienstbarkeit nicht unmöglich gemacht oder behindert würde.
@@ -133,17 +133,17 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 16. Die Vermessungsbehörde hat auf dem Anmeldungsbogen nach Maßgabe der tatsächlichen Verhältnisse zu bestätigen, daß es sich um eine Straßen-, Weg-, Eisenbahn- oder Wasserbauanlage handelt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12039842","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 17","id":"NOR40021878","since":"2002-01-01"} -->
 
-§ 17. (1) Hinsichtlich der im § 15, Z 1 und 2, bezeichneten Grundstücke hat das Gericht nach Einlangen des Anmeldungsbogens zu ermitteln, ob ihr Wert den Betrag von 67 600 S wahrscheinlich nicht übersteigt, und zwar ist hinsichtlich der im § 15, Z 1, bezeichneten Grundstücke der Wert der von jedem einzelnen Grundbuchskörper abzuschreibenden Trennstücke festzustellen.
+§ 17. (1) Hinsichtlich der im § 15, Z 1 und 2, bezeichneten Grundstücke hat das Gericht nach Einlangen des Anmeldungsbogens zu ermitteln, ob ihr Wert den Betrag von 5 200 Euro wahrscheinlich nicht übersteigt, und zwar ist hinsichtlich der im § 15, Z 1, bezeichneten Grundstücke der Wert der von jedem einzelnen Grundbuchskörper abzuschreibenden Trennstücke festzustellen.
 (2) Der Wert ist ohne förmliche Schätzung durch Bedachtnahme auf Wertermittlungen gelegentlich von Verkäufen oder Schätzungen gleichartiger benachbarter Grundstücke, allenfalls durch Vernehmung von Vertrauensmännern der Gemeinde, zu ermitteln.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12039843","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 18","id":"NOR40021879","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 18. (1) Übersteigt der Wert den Betrag von 67 600 S wahrscheinlich nicht, so sind die durch die Anlage verursachten, aus dem Anmeldungsbogen und seinen Beilagen ersichtlichen Änderungen hinsichtlich der im § 15 Z 1 und 2 bezeichneten Grundstücke sofort und von Amts wegen bücherlich durchzuführen. Der Zustimmung der Eigentümer oder der Buchgläubiger bedarf es unbeschadet sonstiger Voraussetzungen nicht. Das gleiche gilt von den im § 15 Z 3 angeführten Grundstücken, sofern für sie keine neue Grundbuchseinlage eröffnet werden muß.
+§ 18. (1) Übersteigt der Wert den Betrag von 5 200 Euro wahrscheinlich nicht, so sind die durch die Anlage verursachten, aus dem Anmeldungsbogen und seinen Beilagen ersichtlichen Änderungen hinsichtlich der im § 15 Z 1 und 2 bezeichneten Grundstücke sofort und von Amts wegen bücherlich durchzuführen. Der Zustimmung der Eigentümer oder der Buchgläubiger bedarf es unbeschadet sonstiger Voraussetzungen nicht. Das gleiche gilt von den im § 15 Z 3 angeführten Grundstücken, sofern für sie keine neue Grundbuchseinlage eröffnet werden muß.
 (2) War die aufgelassene Anlage als öffentliches Gut oder Gemeindegut im Grundbuche nicht eingetragen, so bedarf es einer Einleitung des Einbücherungsverfahrens (§ 65 Allg. G. A. G.) nicht, doch ist durch Befragung der Gemeindevorstehung oder in anderer einfacher Weise festzustellen, ob und welche Lasten auf dem Grundstücke haften.
-(3) Übersteigt der Wert der zu der Anlage verwendeten, von einem Grundbuchskörper abzuschreibenden Trennstücke den Betrag von 67 600 S, so kann die die bücherliche Durchführung gleichwohl gemäß Absatz 1 erfolgen, wenn der Mehrbetrag voraussichtlich durch die Wertsteigerung ausgeglichen wird, welche die bei dem Grundbuchskörper verbleibenden Grundstücke durch die Anlage erfahren haben.
+(3) Übersteigt der Wert der zu der Anlage verwendeten, von einem Grundbuchskörper abzuschreibenden Trennstücke den Betrag von 5 200 Euro, so kann die die bücherliche Durchführung gleichwohl gemäß Absatz 1 erfolgen, wenn der Mehrbetrag voraussichtlich durch die Wertsteigerung ausgeglichen wird, welche die bei dem Grundbuchskörper verbleibenden Grundstücke durch die Anlage erfahren haben.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12023824","since":"1930-04-07"} -->
@@ -152,9 +152,9 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 (2) Für Personen, an die der Beschluß nicht zugestellt werden kann, weil sie unbekannten Aufenthaltes sind, oder an die er nur in umständlicher Weise zugestellt werden könnte, weil sie sich in einem Staat aufhalten, mit dem der Zustellungsverkehr erfahrungsgemäß schwierig ist, hat das Gericht auf Kosten des Bauherrn von Amts wegen Kuratoren zu bestellen. Vor Bestellung eines Kurators ist dem Bauherrn Gelegenheit zur Äußerung zu geben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12023825","since":"1930-04-07"} -->
+<!-- {"label":"§ 20","id":"NOR40021880","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 20. Allfällige Ersatzanspüche der Eigentümer, Buchberechtigten oder sonstiger Beteiligter, die aus Anlaß der bücherlichen Durchführung der durch die Anlage verursachten Veränderungen erhoben werden, können gegen die Personen, die nach den Grundsätzen des Privatrechtes zum Schadenersatze verpflichtet sind, längstens innerhalb dreier Jahre von dem Tage, an dem der Beschluß im Sinne des § 18 erlassen wurde, geltend gemacht werden. Hierauf ist in dem Beschluß aufmerksam zu machen.
+§ 20. Allfällige Ersatzansprüche der Eigentümer, Buchberechtigten oder sonstiger Beteiligter, die aus Anlass der bücherlichen Durchführung der durch die Anlage verursachten Veränderungen erhoben werden, verjähren gegen die Personen, die nach den Grundsätzen des Privatrechtes zum Schadenersatz verpflichtet sind, in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekannt geworden ist, keinesfalls aber vor einem Jahr nach Rechtskraft der Eintragung. Ist dem Geschädigten der Schaden nicht bekannt geworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Anspruch erst nach zehn Jahren nach der Entstehung des Schadens. Auf diese Rechtslage ist im Beschluss hinzuweisen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12023826","since":"1930-04-07"} -->
@@ -201,11 +201,11 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 26. Soweit die Eintragungen im Gutsbestandsblatte des Grundbuches sich auf Tatsachen beziehen, die aus dem Grundkataster ersichtlich sind, hat das Gericht Veränderungen auf Grund des Anmeldungsbogens ohne Einvernehmung der Parteien von Amts wegen durchzuführen, wenn sich aus dem Grundbuchsstande keine Hindernisse ergeben.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12039844","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 28","id":"NOR40021881","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 28. (1) Erlangt das Buchgericht durch eine Mitteilung der Vermessungsbehörde oder aus Anlaß einer Verlassenschaftsabhandlung amtliche Kenntnis, daß die bücherliche Eintragung des Eigentums unterblieben ist, so hat es der säumigen Partei nach deren Einvernehmung eine Frist zu bestimmen, innerhalb welcher sie die Ordnung des Grundbuchsstandes zu bewirken oder sich über die Schritte auzuweisen hat, die sie zur Beseitigung entgegenstehender Hindernisse unternommen hat.
 (2) In gleicher Weise ist vorzugehen, wenn der Ersteher im Fall einer Zwangsversteigerung mit dem Antrag auf Einverleibung seines Eigentums und Löschung der nicht übernommenen Lasten und Rechte (§ 237 E. O.) säumig und das Exekutionsgericht zugleich Grundbuchsgericht ist; andernfalls hat das Exekutionsgericht das Grundbuchsgericht von der Säumigkeit des Erstehers zu verständigen, worauf dieses nach Absatz 1 vorzugehen hat.
-(3) Das Überschreiten der Frist, deren Einhaltung von Amts wegen zu überwachen ist, wird durch eine im vorhinein anzudrohende und im Falle der Wiederholung zu steigernde Geldstrafe bis 6 500 S geahndet.
+(3) Das Überschreiten der Frist, deren Einhaltung von Amts wegen zu überwachen ist, wird durch eine im vorhinein anzudrohende und im Falle der Wiederholung zu steigernde Geldstrafe bis 500 Euro geahndet.
 (4) Das Verfahren hat sich nach den Bestimmungen über das Verfahren in Angelegenheiten außer Streitsachen zu richten.
 
 ## § 28a
