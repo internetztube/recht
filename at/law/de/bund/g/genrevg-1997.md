@@ -88,12 +88,14 @@ language_status: "official"
 (2) Der vom Gericht bestellte Revisor hat Anspruch auf Ersatz der notwendigen baren Auslagen und auf angemessene Entlohnung für seine Tätigkeit. Diese von der geprüften Genossenschaft zu entrichtenden Beträge bestimmt das Gericht unter Bedachtnahme auf die Honorarempfehlungen der Kammer der Wirtschaftstreuhänder (§ 17 Abs. 2 des Wirtschaftstreuhänder-Kammergesetzes, BGBl. Nr. 20/1948).
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR40014495","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40032807","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
 
 **Verantwortlichkeit des Revisors und des Revisionsverbands**
-§ 10. (1) Der Revisor, seine Gehilfen, die bei der Prüfung mitwirkenden gesetzlichen Vertreter einer Prüfungsgesellschaft, die bei der Prüfung mitwirkenden gesetzlichen Vertreter des Revisionsverbands und deren Gehilfen sind zur gewissenhaften und unparteiischen Revision und zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- oder Betriebsgeheimnisse verwerten oder weitergeben, die sie bei ihrer Tätigkeit erfahren haben. Ist eine Prüfungsgesellschaft Revisor, so besteht die Verpflichtung zur Verschwiegenheit auch gegenüber dem Aufsichtsrat der Prüfungsgesellschaft und dessen Mitgliedern.
-(2) Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Genossenschaft und, wenn ein Unternehmen im Sinn des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstandenen Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner. Die Ersatzpflicht von Personen, die fahrlässig gehandelt haben, beschränkt sich auf 350 000 Euro für eine Revision; dies gilt auch, wenn an der Revision mehrere Personen beteiligt gewesen oder mehrere zum Ersatz verpflichtende Handlungen begangen worden sind, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich gehandelt haben.
-(3) Die Ersatzpflicht kann durch Vertrag weder ausgeschlossen noch beschränkt werden. Sie verjährt in fünf Jahren ab Schadenseintritt.
+§ 10. (1) Der Revisor, der Revisionsverband und ihre Gehilfen sowie die bei der Revision mitwirkenden gesetzlichen Vertreter des Revisionsverbands oder einer Prüfungsgesellschaft sind zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die sie bei ihrer Tätigkeit erfahren haben. Ist eine Prüfungsgesellschaft Revisor, so besteht die Verpflichtung zur Verschwiegenheit auch gegenüber dem Aufsichtsrat der Prüfungsgesellschaft und dessen Mitgliedern. Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstehenden Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner.
+(2) Der Revisor ist zur gewissenhaften und unparteiischen Revision verpflichtet. Verletzt er vorsätzlich oder fahrlässig diese Pflicht, so ist er der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstandenen Schadens verpflichtet. Mehrere Revisoren haften als Gesamtschuldner. Die Ersatzpflicht aus der Revision abschlussprüfungspflichtiger Genossenschaften (§ 22 Abs. 6 GenG) richtet sich nach § 275 Abs. 2 HGB, bei der Revision anderer Genossenschaften ist sie mit 350 000 Euro bei leichter und mit dem Fünffachen dieses Betrags bei grober Fahrlässigkeit beschränkt. Diese Beschränkungen gelten auch, wenn an der Revision mehrere Revisoren beteiligt waren, mehrere zum Ersatz verpflichtende Handlungen begangen wurden oder durch diese Handlungen auch Pflichten gemäß § 275 Abs. 2 HGB verletzt wurden, und ohne Rücksicht darauf, ob einen der Revisoren ein schwereres Verschulden trifft. Ergibt sich die Haftung des Revisors auch aus seiner Tätigkeit als Bankprüfer, so bestimmt sich die Beschränkung der Ersatzpflicht nach § 62a BWG.
+(3) Für Ersatzansprüche gegen einen Revisor aus der Revision (Abs. 2), der Abschlussprüfung (§ 275 Abs. 2 HGB) und der Bankprüfung haftet der Revisionsverband als Ausfallsbürge. Auch soweit der Revisionsverband aus der Verletzung ihn selbst treffender Pflichten haftet, gilt für ihn die jeweilige Beschränkung dieser Ersatzansprüche.
+(4) Wenn Ersatzansprüche gegen einen Revisor (Abs. 3) nicht durch einen Revisionsverband ausreichend sichergestellt sind, gilt für den Revisor § 88 Abs. 1 zweiter Satz WTBG sinngemäß.
+(5) Die Ersatzpflicht kann durch Vertrag weder ausgeschlossen noch beschränkt werden. Sie verjährt in fünf Jahren ab Schadenseintritt.
 
 ## Art. 1 § 11
 <!-- {"label":"Art. 1 § 11","id":"NOR12039187","since":"1998-01-01"} -->
@@ -174,15 +176,14 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 § 18. Der Bundesminister für Justiz hat die Zulassung als Revisor auf dessen Antrag oder, wenn Umstände eintreten, auf Grund derer die ordnungsgemäße Erfüllung seiner Aufgaben nicht mehr gewährleistet ist, von Amts wegen zu widerrufen und den Revisor aus der Liste der zugelassenen Revisoren zu streichen; Revisionsverbände und Gerichte haben das Bundesministerium für Justiz von derartigen Umständen unverzüglich in Kenntnis zu setzen.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12039195","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40032808","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
 
 **Dritter Abschnitt**
 **Revisionsverbände**
 **Anerkennung als Revisionsverband**
 § 19. (1) Ein Verein oder eine Genossenschaft, deren Zweck nach ihrem Statut die Revision der ihr angehörigen Genossenschaften ist (Revisionsverband), ist als berechtigt anzuerkennen, für die diesem Verband angehörigen Genossenschaften Revisoren zu bestellen, wenn
 - 1. der Verband nach dem Inhalt des Verbandsstatuts und in Hinblick auf seine Mitglieder Gewähr für die Erfüllung der von ihm zu übernehmenden Aufgaben bietet,
-- 2. er glaubhaft macht, daß er unter Berücksichtigung der Anzahl, der wirtschaftlichen Tätigkeit und der Unternehmensgröße seiner Mitglieder wirtschaftlich und organisatorisch zur Erfüllung seiner Aufgaben in der Lage ist, und
-- 3. die Erfüllung von Ersatzansprüchen gegen die vom Verband bestellten Revisoren oder gegen den Revisionsverband ausreichend sichergestellt ist.
+- 2. er glaubhaft macht, daß er unter Berücksichtigung der Anzahl, der wirtschaftlichen Tätigkeit und der Unternehmensgröße seiner Mitglieder wirtschaftlich und organisatorisch zur Erfüllung seiner Aufgaben in der Lage ist.
 (2) Das Verbandsstatut hat
 - 1. den örtlichen und sachlichen Wirkungsbereich sowie Bestimmungen über die Bestellung der Revisoren sowie die Durchführung der Revisionen zu enthalten;
 - 2. die Voraussetzungen für die Aufnahme in den Revisionsverband und den Ausschluß aus diesem festzulegen und dabei Genossenschaften, die nach ihrem Sitz und dem Gegenstand ihres Unternehmens in seinen örtlichen und sachlichen Wirkungsbereich fallen, Anspruch auf Aufnahme und Verbleib zur Durchführung der Pflichtrevision einzuräumen, wenn deren Aufnahme und Verbleib keine wichtigen Gründe entgegenstehen; und
@@ -292,9 +293,10 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40014544","since":"2000-12-30","amended_by":"BGBl. I Nr. 136/2000"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40032809","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
 
-§ 32. § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
+§ 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
+(2) § 10 Abs. 1 und 2 in der Fassung des BGBl. I Nr. 108/2002 ist auf die Revision von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2001 beginnen.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR12039208","since":"1998-01-01"} -->
