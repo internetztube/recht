@@ -1531,7 +1531,7 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH ihrer anrechenbaren
 (4) Werden die in den Abs. 1 und 2 festgelegten Grenzen überschritten, so sind in Höhe der über diese Grenzen hinausgehenden qualifizierten Beteiligungen anrechenbare Eigenmittel zu halten. Werden sowohl die Grenze des Abs. 1 als auch des Abs. 2 überschritten, so ist nur die höhere der beiden Überschreitungen maßgeblich.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40020615","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 30","id":"NOR40034337","since":"2002-09-01","amended_by":"BGBl. I Nr. 131/2002"} -->
 
 **VI. Kreditinstitutsgruppe**
 § 30. (1) Eine Kreditinstitutsgruppe liegt vor, wenn ein übergeordnetes Institut (Kreditinstitut oder eine Finanz-Holdinggesellschaft) mit Sitz im Inland bei einem oder mehreren Kreditinstituten, Finanzinstituten, Wertpapierfirmen oder Unternehmen mit bankbezogenen Hilfsdiensten (nachgeordnete Institute) mit Sitz im Inland oder Ausland
@@ -1547,12 +1547,18 @@ Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als 
 - 1. der Finanz-Holdinggesellschaft mindestens ein Kreditinstitut mit Sitz im Inland nachgeordnet ist (Abs. 1 Z 1 bis 7),
 - 2. der Gruppe jedoch kein in einem Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG, das seinen Sitz im Sitzstaat der Finanz-Holdinggesellschaft hat, als nachgeordnetes Institut angehört, und
 - 3. das Kreditinstitut mit Sitz im Inland eine höhere Jahresbilanzsumme hat als jedes andere in einem Mitgliedstaat zugelassene gruppenangehörige Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG; bei gleich hoher Bilanzsumme entscheidet, wer zuerst die Zulassung erhalten hat.
+(2a) Ergänzend zu Abs. 1 und 2 liegt eine Kreditinstitutsgruppe vor, wenn sich ein Zentralinstitut und Institute, die dem Zentralinstitut im Sinne des § 23 Abs. 13 Z 6 angeschlossen sind, vertraglich verpflichtet haben,
+- 1. ein Früherkennungssystem in sinngemäßer Anwendung des § 61 Abs. 1 für wirtschaftliche Fehlentwicklungen einzurichten,
+- 2. einander bei wirtschaftlichen Schwierigkeiten durch finanzielle oder sonstige Maßnahmen zu unterstützen,
+- 3. ihre Geschäfts- und Marktpolitik zu vereinheitlichen, insbesondere durch die gemeinsame Planung und Entwicklung sowie das einheitliche Anbot von Bankdienstleistungen, die Abstimmung des Marktauftritts und der Werbelinie im Rahmen einer koordinierten Marketingplanung, die Vereinheitlichung von Geschäftskonzepten und -programmen sowie die Bündelung wesentlicher Abwicklungsfunktionen, und
+- 4. das den einzelnen Mitgliedsinstituten eingeräumte Kündigungsrecht nur unter Einhaltung einer Kündigungsfrist von mindestens zwei Jahren auszuüben.
+Die Errichtung des Früherkennungssystems und die Unterstützung bei wirtschaftlichen Schwierigkeiten haben ausschließlich über eine zu diesem Zweck in der Rechtsform einer Kapitalgesellschaft oder Genossenschaft errichteten Haftungsgesellschaft zu erfolgen, an der nur das Zentralinstitut, dieses mehrheitlich, und die ihm angeschlossenen Institute, bei Genossenschaften zusätzlich auch die Organmitglieder der Haftungsgenossenschaft, beteiligt sind und in der das Zentralinstitut die Möglichkeit hat, die Haftungsgesellschaft erheblich zu beeinflussen. Die Funktion der Haftungsgesellschaft kann auch durch einen Verein ausgeübt werden, sofern dem Zentralinstitut bei der Führung des Vereins erheblicher Einfluss zusteht.
 (3) Mittelbar gehaltene Beteiligungen sind nur einzubeziehen, wenn sie über ein Unternehmen gehalten werden, an dem das übergeordnete Institut zu mindestens 20 vH beteiligt ist. Dies gilt entsprechend für mittelbar gehaltene Beteiligungen, die durch mehr als ein Unternehmen vermittelt oder gehalten werden. Hiebei ist § 244 Abs. 4 und 5 HGB mit der Maßgabe anzuwenden, daß Konsolidierungspflicht in den Fällen des Abs. 1 Z 2 bis 6 auch ohne das Vorliegen einer Beteiligung besteht.
 (4) Eine Kreditinstitutsgruppe liegt hinsichtlich folgender übergeordneter Institute nicht vor:
 - 1. Das Kreditinstitut mit Sitz im Inland ist gleichzeitig einem anderen Kreditinstitut mit Sitz im Inland nachgeordnet;
 - 2. die Finanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig einem Kreditinstitut mit Sitz im Inland oder einer Finanz-Holdinggesellschaft mit Sitz im Inland nachgeordnet;
 - 3. die Finanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig nachgeordnetes Institut eines in einem Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG.
-(5) Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe ist jenes Kreditinstitut mit Sitz im Inland, das selbst keinem anderen gruppenangehörigen Kreditinstitut mit Sitz im Inland nachgeordnet ist. Erfüllen mehrere Kreditinstitute diese Voraussetzung, so gilt dasjenige von ihnen als übergeordnetes Kreditinstitut, das die höchste Bilanzsumme hat.
+(5) Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe ist jenes Kreditinstitut mit Sitz im Inland, das selbst keinem anderen gruppenangehörigen Kreditinstitut mit Sitz im Inland nachgeordnet ist. Erfüllen mehrere Kreditinstitute diese Voraussetzung, so gilt dasjenige von ihnen als übergeordnetes Kreditinstitut, das die höchste Bilanzsumme hat. Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe gemäß Abs. 2a ist das Zentralinstitut.
 (6) Das übergeordnete Kreditinstitut ist für die Einhaltung der Bestimmungen dieses Bundesgesetzes, die für die Kreditinstitutsgruppe gelten, verantwortlich.
 (7) Die Institute der Kreditinstitutsgruppe haben angemessene interne Kontrollverfahren einzurichten und dem übergeordneten Kreditinstitut alle für die Konsolidierung erforderlichen Unterlagen zu übermitteln und Auskünfte zu erteilen. Sie haben einander außerdem alle erforderlich erscheinenden Informationen zu geben, um auch für die Kreditinstitutsgruppe eine angemessene Risikobegrenzung im Sinne des § 39 sicherzustellen. Ferner haben Unternehmen, an denen ein Kreditinstitut beteiligt ist, Auskünfte über jene Beteiligungen zu erteilen, die zur Feststellung der Konsolidierungspflicht des übergeordneten Kreditinstitutes in bezug auf indirekte Beteiligungen erforderlich sind.
 (8) Das übergeordnete Kreditinstitut hat die Informationsübermittlung und Auskunftserteilung durch die nachgeordneten Institute und eine übergeordnete Finanz-Holdinggesellschaft sicherzustellen. Kommt die übergeordnete Finanz-Holdinggesellschaft ihrer Informationspflicht gemäß Abs. 7 nicht nach, so hat das übergeordnete Kreditinstitut dies der FMA anzuzeigen. Ist bei Erwerb einer konsolidierungspflichtigen Beteiligung die Übermittlung der erforderlichen Auskünfte nicht sichergestellt, so darf das übergeordnete Institut diese Beteiligung nicht erwerben.
@@ -2226,7 +2232,7 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40020673","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 73","id":"NOR40034338","since":"2002-09-01","amended_by":"BGBl. I Nr. 131/2002"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen:
@@ -2259,6 +2265,7 @@ die FMA hat den Rat und die Europäische Kommission regelmäßig über die Metho
   - c) das Modell der Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten, der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß § 22e Abs. 3 und der sonstigen mit Optionen verbundenen Risiken gemäß § 22e Abs. 4.
 (5) Die Kreditinstitute haben der FMA unverzüglich schriftlich jeden Fall, in dem eine Gegenpartei bei Pensionsgeschäften, umgekehrten Pensionsgeschäften, Wertpapierverleih- oder Wertpapierleihgeschäften des Wertpapier-Handelsbuches ihren Verpflichtungen nicht nachgekommen ist, anzuzeigen; die FMA hat diese Anzeigen automationsunterstützt zu verarbeiten, wobei zumindest die Merkmale meldendes Kreditinstitut, Art des Geschäfts, Gegenpartei, Meldedatum und Meldegrund zu erfassen sind; die FMA kann auf Anfrage der Europäischen Kommission in anonymisierter Form hierüber Bericht erstatten.
 (6) Die Kreditinstitute haben der FMA grundlegende Daten der im geprüften Konzernabschluss gemäß § 59 oder § 59a vollkonsolidierten ausländischen Kreditinstitute entsprechend der Gliederung des in der Anlage enthaltenen Formblattes innerhalb von fünf Monaten nach Abschluss jeden Geschäftsjahres zu übermitteln.
+(7) Das übergeordnete Kreditinstitut nach § 30 Abs. 5 hat der FMA die vertragliche Verpflichtungsvereinbarung, die Satzung der Haftungsgesellschaft oder des Vereins, die nachgeordneten Kreditinstitute sowie jede Änderung der anzeigepflichtigen Sachverhalte unverzüglich schriftlich anzuzeigen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40020674","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
