@@ -12,6 +12,20 @@ language_status: "official"
 
 # Jurisdiktionsnorm
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12020780","since":"1921-06-30","amended_by":"BGBl. Nr. 422/1921"} -->
+
+**Ausübung der Gerichtsbarkeit bei den ordentlichen Gerichten**
+**§. 5.**
+(1) Bei den Bezirksgerichten wird die Gerichtsbarkeit durch einen oder mehrere Einzelrichter ausgeübt.
+(Anm.: Abs. 2 bis Abs. 4 aufgehoben durch § 6 Abs. 1 BGBl. Nr. 422/1921 iVm § 74 BGBl. Nr. 376/1921)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12020781","since":"1921-06-30"} -->
+
+§. 6.
+(Anm.: Aufgehoben durch § 6 Abs. 1 BGBl. Nr. 422/1921 iVm § 74 BGBl. Nr. 376/1921.)
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12020785","since":"1898-01-01"} -->
 
