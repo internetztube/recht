@@ -1352,9 +1352,9 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 163. Ist ein Zeuge der Gerichtssprache nicht kundig, so ist ein Dolmetsch zuzuziehen, wenn nicht sowohl der Untersuchungsrichter als auch der Schriftführer der fremden Sprache mächtig sind. In dieser Sprache ist die Aussage des Zeugen nur dann im Protokoll oder in einer Beilage aufzuzeichnen, wenn es notwendig ist, den Vernommenen unter Beibehaltung seiner eigenen Ausdrücke redend anzuführen (§ 104 Abs. 3).
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12030466","since":"1975-12-31"} -->
+<!-- {"label":"§ 164","id":"NOR12040791","since":"1999-01-01","amended_by":"BGBl. I Nr. 20/1999"} -->
 
-§ 164. Ist ein Zeuge taub, so werden ihm die Fragen schriftlich vorgelegt, und ist er stumm, so wird er aufgefordert, schriftlich zu antworten. Wenn die eine oder die andere Art der Vernehmung nicht möglich ist, so muß die Vernehmung des Zeugen unter Zuziehung einer oder mehrerer Personen geschehen, die seiner Zeichensprache kundig sind oder sonst die Geschicklichkeit besitzen, sich mit Taubstummen zu verständigen, und die vorher als Dolmetsche zu beeidigen sind.
+§ 164. Ist ein Zeuge gehörlos oder stumm, so ist ein Dolmetsch für die Gebärdensprache beizuziehen, sofern sich der Zeuge in dieser verständigen kann. Andernfalls ist zu versuchen, mit dem Zeugen schriftlich oder auf andere geeignete Art, in der sich der Zeuge verständlich machen kann, zu verkehren.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12030467","since":"1975-12-31"} -->
