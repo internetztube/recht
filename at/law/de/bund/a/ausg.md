@@ -40,7 +40,7 @@ Auszuschreibende Funktionen und Arbeitsplätze
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12111921","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12112331","since":"1996-07-01","amended_by":"BGBl. Nr. 654/1996"} -->
 
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes:
@@ -48,10 +48,10 @@ Auszuschreibende Funktionen und Arbeitsplätze
   - b) Österreichisches Statistisches Zentralamt,
   - c) Amt der Wiener Zeitung,
   - d) Bundesanstalten für Lebensmitteluntersuchung;
-- 2. im Bereich des Bundesministeriums für auswärtige Angelegenheiten:
-  - a) Diplomatische Akademie,
-  - b) Kulturinstitute;
-- 3. im Bereich des Bundesministeriums für wirtschaftliche Angelegenheiten:
+- 2. im Bereich des Bundesministeriums für auswärtige
+Angelegenheiten: Kulturinstitute;
+- 3. im Bereich des Bundesministeriums für wirtschaftliche
+Angelegenheiten:
   - a) Bundesbaudirektion Wien für Wien, Niederösterreich und Burgenland,
   - b) Wasserstraßendirektion,
   - c) Bundesamt für Eich- und Vermessungswesen,
