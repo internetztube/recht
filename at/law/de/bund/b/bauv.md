@@ -55,7 +55,7 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (6) Meldungen nach Abs. 1, 4 und 5 sind spätestens eine Woche vor Arbeitsbeginn zu erstatten. In Katastrophenfällen, bei unaufschiebbaren Arbeiten oder bei kurzfristig zu erledigenden Aufträgen ist die Meldung spätestens am Tage des Arbeitsbeginnes zu erstatten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40034932","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40044992","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
 Aufsicht und Koordination
 § 4. (1) Bauarbeiten dürfen nur unter Aufsicht einer geeigneten Aufsichtsperson, mit der erforderlichen Sorgfalt und nach fachmännischen Grundsätzen durchgeführt werden. Als Aufsichtsperson kann der Arbeitgeber oder eine von ihm bevollmächtigte, mit entsprechenden Befugnissen ausgestattete Person tätig sein. Als Aufsichtsperson ist nur geeignet, wer
@@ -69,7 +69,7 @@ Aufsicht und Koordination
 - 2. die für die auszuführenden Arbeiten erforderlichen praktischen Kenntnisse besitzt,
 - 3. von der Aufsichtsperson über die bei den auszuführenden Arbeiten zum Schutz der Arbeitnehmer notwendigen Maßnahmen nachweislich besonders unterwiesen worden ist und
 - 4. seiner Bestellung nachweislich zugestimmt hat.
-(5) Zur Abwendung einer unmittelbar drohenden oder eingetretenen Gefährdung des Lebens oder der Gesundheit von Arbeitnehmern kann die Aufsichtsperson oder, wenn diese nicht ausreichend schnell herbeigerufen werden kann, der gemäß Abs. 3 bestellte Arbeitnehmer von den Bestimmungen dieser Verordnung abweichende Anordnungen treffen, soweit dies im Interesse des Schutzes der Arbeitnehmer geboten erscheint, um die Gefährdung abzuwenden oder zu beseitigen. Die bei der Durchführung dieser Anordnungen Beschäftigten sind besonders zu unterweisen und zu sichern.
+(5) Zur Abwendung einer unmittelbar drohenden oder eingetretenen Gefährdung des Lebens oder der Gesundheit von Arbeitnehmern kann die Aufsichtsperson oder, wenn diese nicht ausreichend schnell herbeigerufen werden kann, der gemäß Abs. 4 bestellte Arbeitnehmer von den Bestimmungen dieser Verordnung abweichende Anordnungen treffen, soweit dies im Interesse des Schutzes der Arbeitnehmer geboten erscheint, um die Gefährdung abzuwenden oder zu beseitigen. Die bei der Durchführung dieser Anordnungen Beschäftigten sind besonders zu unterweisen und zu sichern.
 (6) Sind auf einer Baustelle Arbeitnehmer verschiedener Arbeitgeber tätig, so hat jeder Arbeitgeber dafür zu sorgen, daß die von ihm getroffenen Maßnahmen zum Schutz seiner Arbeitnehmer sich für die Arbeitnehmer anderer Arbeitgeber nicht nachteilig auswirken. Die einzelnen Arbeitgeber haben dafür zu sorgen, daß die Schutzmaßnahmen koordiniert werden.
 (7) Soweit durch das Betreten von Baustellen durch Unbefugte Gefahren für Leben und Gesundheit von Arbeitnehmern herbeigeführt werden können, sind Unbefugte durch geeignete Maßnahmen, wie Absperrungen oder Verweisen, von der Baustelle fernzuhalten und ist das Betreten der Baustelle durch Unbefugte durch Anschlag zu verbieten.
 
@@ -185,14 +185,14 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 (5) Darüber hinaus sind die elektrischen Anlagen für den Betrieb der Baustelle und die Betriebsmittel durch eine fachkundige Person oder einen besonders unterwiesenen Arbeitnehmer in regelmäßigen Zeitabständen, mindestens einmal wöchentlich, auf offenkundige Mängel zu prüfen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12108444","since":"1995-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40044993","since":"2003-09-13"} -->
 
-Schutzabstände bei elektrischen Anlagen und Betriebsmitteln
+**Schutzabstände bei elektrischen Anlagen und Betriebsmitteln**
 § 14. (1) In der Nähe von elektrischen Anlagen und Betriebsmitteln, die nicht gegen direktes Berühren geschützt sind, wie Freileitungen, und die über 50 V Wechsel- oder 120 V Gleichspannung führen können, darf nur gearbeitet werden, wenn
 - 1. deren spannungsfreier Zustand hergestellt und für die Dauer der Arbeiten sichergestellt ist, oder
 - 2. nur Betriebseinrichtungen und -mittel verwendet werden, durch deren Höhe und Reichweite ein gefahrbringendes Annähern an unter Spannung stehende Teile nicht möglich ist, oder
 - 3. durch geeignete technische Maßnahmen, wie Prallseile, Abschrankungen, Dreh-, Höhen- oder Auslegerbegrenzungen von Maschinen, oder durch geeignete betriebliche oder organisatorische Maßnahmen, wie Warneinrichtungen, sichergestellt ist, daß ein gefahrbringendes Annähern an unter Spannung stehende Teile verhindert ist.
-(2) Um ein gefahrbringendes Annähern nach Abs. 1 Z. 3 zu verhindern, muß durch eine fachkundige Person nach § 13 Abs. 3 die Einhaltung der Schutzabstände gemäß ÖVE-E 5 Teil 1/1989 § 16 sichergestellt sein.
+(2) Um ein gefahrbringendes Annähern nach Abs. 1 Z 3 zu verhindern, muß durch eine fachkundige Person nach § 13 Abs. 3 die Einhaltung der Schutzabstände gemäß ÖVE EN 50110-1:1997-06 (EN 50110- 2-100 eingearbeitet) sichergestellt sein. § 2 Abs. 3 der Elektroschutzverordnung 2003 - ESV 2003, BGBl. II Nr. 424/2003, ist anzuwenden.
 (3) Abs. 2 gilt nicht, wenn in besonders gelagerten Einzelfällen aus arbeitstechnischen Gründen die Einhaltung der Schutzabstände nicht möglich ist. In diesen Fällen sind
 - 1. von einer fachkundigen und hiezu berechtigten Person des Betreibers der elektrischen Anlage oder
 - 2. im Einvernehmen mit dem Betreiber der Anlage von einem Ziviltechniker für Elektrotechnik oder einem fachkundigen Organ einer staatlich autorisierten Anstalt
@@ -240,13 +240,13 @@ Lärm und Erschütterungen
 (3) An Arbeitsplätzen muß das Ausmaß von Erschütterungen, die auf den menschlichen Körper übertragen werden können, durch geeignete Maßnahmen möglichst niedrig gehalten werden. Bei Arbeiten mit Betriebseinrichtungen und Betriebsmitteln, wie Schlagwerkzeugen oder Kettensägen, müssen gesundheitsgefährdende Erschütterungen durch entsprechende Vorkehrungen, wie Beistellung geeigneter Einrichtungen und Mittel oder Regelung der Beschäftigungsdauer, möglichst vermieden werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40034935","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40044994","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
 Allgemeine Bestimmungen über Arbeitsstoffe
 § 19. (1) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
-(2) Arbeitsstoffe, die als Stoffe, Zubereitungen oder Fertigwaren vom Geltungsbereich des Chemikaliengesetzes (ChemG), BGBl. Nr. 326/1987, in der jeweils geltenden Fassung, erfaßt werden und die wegen ihrer gefährlichen Eigenschaften (§ 2 Abs. 5 ChemG)) nach den Bestimmungen des Chemikaliengesetzes und der darauf beruhenden Verordnungen zu kennzeichnen sind, dürfen auf der Baustelle nur verwendet werden
+(2) Arbeitsstoffe, die als Stoffe, Zubereitungen oder Fertigwaren vom Geltungsbereich des Chemikaliengesetzes 1996 - ChemG 1996, BGBl. I Nr. 53/1997 oder des Biozid-Produkte-Gesetzes - BiozidG, BGBl. I Nr. 105/2000, in der jeweils geltenden Fassung, erfaßt werden und die wegen ihrer gefährlichen Eigenschaften nach den Bestimmungen dieser Gesetze und der darauf beruhenden Verordnungen zu kennzeichnen sind, dürfen auf der Baustelle nur verwendet werden
 - 1. in gekennzeichneten Originalbehältnissen oder
-- 2. in sonstigen geeigneten Behältnissen, die nach dem Chemikaliengesetz und der darauf beruhenden Verordnung gekennzeichnet sind.
+- 2. in sonstigen geeigneten Behältnissen, die nach den genannten Rechtsvorschriften gekennzeichnet sind.
 (3) Abgesaugte Gase, Dämpfe oder Stäube sind so abzuleiten, daß Arbeitnehmer nicht gefährdet sind. Absaugeanlagen sind nach Bedarf zu reinigen.
 (4) Vor der erstmaligen Inbetriebnahme von Absaugeanlagen gemäß § 20 Abs. 8, § 21 Abs. 3 und § 98 Abs. 8 ist deren Wirksamkeit durch Messungen nachzuweisen. Die Messungen sind von einer fachkundigen Person durchzuführen. Die Absaugeanlagen dürfen erst in Betrieb genommen werden, wenn der Nachweis der Wirksamkeit, zB im Rahmen eines Probebetriebes, erbracht wird. Absaugeanlagen sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über das Ergebnis der Messungen und Prüfungen sind Vormerke zu führen.
 
@@ -264,12 +264,12 @@ Brandgefährliche und explosionsgefährliche Arbeitsstoffe
 (8) Bei Arbeiten, bei denen sich Gase, Dämpfe oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration entwickeln können, ist für eine ausreichende Lüftung zu sorgen oder die mit diesen Arbeitsstoffen verunreinigte Luft durch geräuscharm arbeitende Absaugeanlagen möglichst an der Entstehungs- oder Austrittsstelle zu erfassen und abzuführen. Eine Konzentration im Sinne des ersten Satzes liegt jedenfalls dann vor, wenn sie 50% der unteren Explosionsgrenze erreicht. Absaugeanlagen und Raumlüftung müssen so gestaltet und wirksam sein, daß sich Gase, Dämpfe oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration nicht ansammeln können.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12108451","since":"1995-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40044995","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
-Gesundheitsgefährdende Arbeitsstoffe
+**Gesundheitsgefährdende Arbeitsstoffe**
 § 21. (1) Arbeitsvorgänge und Arbeitsverfahren sind in einer solchen Weise und unter solchen Sicherheitsvorkehrungen vorzubereiten, zu gestalten und durchzuführen, daß eine Gefährdung der Arbeitnehmer durch Einwirkungen von gesundheitsgefährdenden Arbeitsstoffen möglichst vermieden wird. Bei der Lagerung von gesundheitsgefährdenden Arbeitsstoffen müssen die durch deren Eigenschaften bedingten Schutzmaßnahmen getroffen sein.
 (2) Bei Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen ist das Essen, Trinken, Rauchen und die Einnahme von Medikamenten verboten. Zu Arbeitsplätzen, an denen Arbeiten mit solchen Arbeitsstoffen vorgenommen werden, dürfen Getränke, Eß- und Rauchwaren nicht mitgebracht werden. Arbeitnehmer mit Erkrankungen oder Verletzungen der Haut, welche eine Aufnahme von gesundheitsgefährdenden Arbeitsstoffen durch die Haut begünstigen, dürfen zu Arbeiten mit solchen Arbeitsstoffen nicht herangezogen werden.
-(3) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß die Entwicklung von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe in einer gefährlichen oder in anderer Weise für die Gesundheit nachteiligen Konzentration am Arbeitsplatz vermieden wird. Eine Konzentration im Sinne des ersten Satzes liegt jedenfalls dann vor, wenn die in den Amtlichen Nachrichten Arbeit-Gesundheit-Soziales verlautbarten MAK-Werte oder TRK-Werte von Arbeitsstoffen überschritten werden. Dementsprechend müssen Gase, Dämpfe oder Schwebstoffe an der Entstehungs- oder Austrittsstelle entsprechend abgesaugt oder die jeweils erforderlichen anderen Schutzmaßnahmen, wie künstliche oder natürliche Raumlüftung bei Vorhandensein nur geringer Mengen von Gasen, Dämpfen oder Schwebstoffen, getroffen werden. Diese Maßnahmen sind derart zu treffen, daß die TRK-Werte stets möglichst weit unterschritten und die MAK-Werte nicht überschritten werden. Arbeitgeber haben überdies anzustreben, daß die MAK-Werte möglichst weit unterschritten werden.
+(3) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß die Entwicklung von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe in einer gefährlichen oder in anderer Weise für die Gesundheit nachteiligen Konzentration am Arbeitsplatz vermieden wird. Eine Konzentration im Sinne des ersten Satzes liegt jedenfalls dann vor, wenn die in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarten MAK-Werte oder TRK-Werte von Arbeitsstoffen überschritten werden. Dementsprechend müssen Gase, Dämpfe oder Schwebstoffe an der Entstehungs- oder Austrittsstelle entsprechend abgesaugt oder die jeweils erforderlichen anderen Schutzmaßnahmen, wie künstliche oder natürliche Raumlüftung bei Vorhandensein nur geringer Mengen von Gasen, Dämpfen oder Schwebstoffen, getroffen werden. Diese Maßnahmen sind derart zu treffen, daß die TRK-Werte stets möglichst weit unterschritten und die MAK-Werte nicht überschritten werden. Arbeitgeber haben überdies anzustreben, daß die MAK-Werte möglichst weit unterschritten werden.
 (4) § 20 Abs. 4 bis 6 gilt auch für die Aufbewahrung, Lagerung und Verwendung von gesundheitsgefährdenden Arbeitsstoffen.
 (5) Benzol, Tetrachlorkohlenstoff, 1,1,2,2-Tetrachloräthan und Pentachloräthan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, dürfen als Löse-, Verdünnungs-, Reinigungs- und Entfettungsmittel nicht verwendet werden. Schwefelkohlenstoff darf als Lösemittel nicht verwendet werden.
 (6) Das Auftragen von Holzschutzmitteln, die chlorierte Phenole enthalten, im Spritzverfahren, ausgenommen in geschlossenen Apparaten, ist nicht zulässig.
@@ -384,7 +384,7 @@ Schutz des Gehörs
 (5) Zusätzlich zur erforderlichen Schutzkleidung sind jedem Arbeitnehmer, der Arbeiten mit ätzenden oder hautreizenden Arbeitsstoffen durchführt, geeignete Hautschutz- und Hautreinigungsmittel sowie hautfettende Mittel zur Verfügung zu stellen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40034937","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 30","id":"NOR40044996","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
 Schutz gegen Absturz
 § 30. (1) Sofern bei Arbeiten an absturzgefährlichen Stellen durch technische Schutzmaßnahmen ein ausreichender Schutz nicht erreicht wird, sind den Arbeitnehmern Sicherheitsgeschirre oder Sicherheitsgürtel einschließlich der dazugehörigen Ausrüstungen, wie Sicherheitsseile (Fangseile), Karabinerhaken, Falldämpfer, Seilkürzer und Höhensicherungsgeräte, zur Verfügung zu stellen. Sicherheitsseile dürfen nur in Verbindung mit Sicherheitsgeschirren oder -gürteln verwendet werden.
@@ -392,7 +392,7 @@ Schutz gegen Absturz
 (3) Zum Ein- und Absteigen, insbesondere in die in § 120 Abs. 1 genannten Behälter, Schächte oder Gruben sowie zur Bergung aus diesen, bei Arbeiten, die am Seil hängend ausgeführt werden, und zum Abseilen von höheren zu tiefer gelegenen Standplätzen oder umgekehrt, müssen Sicherheitsgeschirre verwendet werden, soweit nicht Befahr- oder Bergeeinrichtungen, wie Arbeitssitze, zum Einsatz kommen.
 (4) Das Befestigen, Kürzen oder Verlängern von Sicherheitsseilen (Fangseilen) durch Knoten ist nicht zulässig. Sicherungen gegen unbeabsichtigtes Öffnen der Zungen von Karabinerhaken müssen benützt werden.
 (5) Schutzausrüstungen gemäß Abs. 1 müssen in trockenen, nicht zu warmen Räumen vor schädlichen Einwirkungen geschützt freihängend aufbewahrt sein.
-(6) Schutzausrüstungen gemäß Abs. 1, die durch den Absturz einer Person beansprucht wurden, dürfen nicht mehr verwendet werden. Höhensicherungsgeräte dürfen erst nach Prüfung durch eine in § 151 Abs. 6 genannte Person wieder verwendet werden. Über die Prüfungen sind Vormerke zu führen.
+(6) Schutzausrüstungen gemäß Abs. 1, die durch den Absturz einer Person beansprucht wurden, dürfen nicht mehr verwendet werden. Höhensicherungsgeräte dürfen erst nach Prüfung durch eine in § 151 genannte Person wieder verwendet werden. Über die Prüfungen sind Vormerke zu führen.
 (7) Schutzausrüstungen gemäß Abs. 1 sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
 (8) Bei Arbeiten an, über oder in Gewässern ist, sofern Ertrinkungsgefahr besteht, jedem Arbeitnehmer eine geeignete Schwimmweste oder eine gleichwertige Schutzausrüstung zur Verfügung zu stellen.
 
@@ -1122,7 +1122,7 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 (8) Bei Vortrieben durch Sprengen sind Sprengstoffe einzusetzen, die in den Schwaden einen möglichst geringen Anteil von giftigen Gasen aufweisen, wie Emulsions-Slurrys.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12108526","since":"1995-01-01"} -->
+<!-- {"label":"§ 96","id":"NOR40044997","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
 Bewetterung
 § 96. (1) Bei Untertagebauarbeiten ist für eine ausreichende, gleichmäßige und möglichst zugfreie Belüftung (Bewetterung) der Arbeitsplätze und Verkehrswege zu sorgen. Die Bewetterung ist als ausreichend anzusehen, wenn
@@ -1137,8 +1137,8 @@ Bewetterung
 - 1. durch eine Erstmessung, die nach erfolgter Lüftungsinstallation, längstens aber bei einer Vortriebslänge des Tunnels oder Stollens von 70 m durchzuführen ist, und
 - 2. durch weitere Messungen, die in Abhängigkeit von den geologischen Verhältnissen und der vorangegangenen Messung, im Regelfall alle 2 Monate durchzuführen sind, zu kontrollieren. Über diese Messungen sind Aufzeichnungen zu führen.
 (6) Zeigen die Messungen, daß eine Konzentration brandgefährlicher Gase von mehr als 10% der unteren Explosionsgrenze erreicht wird, ist unverzüglich das zuständige Arbeitsinspektorat zu verständigen.
-(7) Bei Sprengvortrieb müssen nach jedem Abschlag die Aufsichtsperson oder der gemäß § 4 Abs. 3 bestellte Arbeitnehmer der Arbeitsgruppe, die sich der Ortsbrust nähert, mit einer geeigneten Warneinrichtung ausgerüstet sein. Diese Warneinrichtung muß entweder beim Erreichen des in den Amtlichen Nachrichten Arbeit-Gesundheit-Soziales verlautbarten Kurzzeitwertes für Kohlenmonoxid oder des entsprechenden Wertes für Stickstoffdioxid ein optisches und akustisches Warnsignal abgeben. Im Falle einer Warnung ist eine Annäherung an die Ortsbrust erst nach Absaugung des Gases möglichst an der Entstehungs- oder Austrittsstelle oder nach ausreichender Frischluftzufuhr zulässig.
-(8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 bis 3 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in den Amtlichen Nachrichten Arbeit-Gesundheit-Soziales verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
+(7) Bei Sprengvortrieb müssen nach jedem Abschlag die Aufsichtsperson oder der gemäß § 4 Abs. 4 bestellte Arbeitnehmer der Arbeitsgruppe, die sich der Ortsbrust nähert, mit einer geeigneten Warneinrichtung ausgerüstet sein. Diese Warneinrichtung muß entweder beim Erreichen des in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarten Kurzzeitwertes für Kohlenmonoxid oder des entsprechenden Wertes für Stickstoffdioxid ein optisches und akustisches Warnsignal abgeben. Im Falle einer Warnung ist eine Annäherung an die Ortsbrust erst nach Absaugung des Gases möglichst an der Entstehungs- oder Austrittsstelle oder nach ausreichender Frischluftzufuhr zulässig.
+(8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 bis 3 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
 (9) Muß von vornherein oder aufgrund der Meßergebnisse nach Abs. 6 mit dem Auftreten explosionsfähiger Atmosphäre gerechnet werden, müssen im Bereich vor Ort geeignete Warneinrichtungen vorhanden sein, die beim Erreichen einer Konzentration brandgefährlicher Gase von 50% der unteren Explosionsgrenze ein optisches und akustisches Warnsignal geben.
 
 ## § 97
@@ -1424,14 +1424,14 @@ beträgt.
 (7) § 85 ist anzuwenden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12108550","since":"1995-01-01"} -->
+<!-- {"label":"§ 120","id":"NOR40044998","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
 17. ABSCHNITT
 Arbeiten in oder an Behältern, Silos, Schächten, Gruben, Gräben,
 Künetten, Kanälen und Rohrleitungen
 Allgemeines
 § 120. (1) Für Arbeiten in oder an Behältern, Silos, Schächten, Gruben, Gräben, Künetten, Kanälen und Rohrleitungen gelten Abs. 2 bis 5, wenn nicht sichergestellt ist, daß in diesen Einrichtungen oder bei Arbeiten an diesen Einrichtungen weder Sauerstoffmangel auftreten kann, noch gesundheitsgefährdende oder brandgefährliche Stoffe vorhanden sind oder sich ansammeln können.
-(2) Vor Betreten der Einrichtungen und vor Beginn der Arbeiten an diesen Einrichtungen hat die Aufsichtsperson die notwendigen Schutzmaßnahmen für die Durchführung der Arbeiten schriftlich anzuordnen. Die Einhaltung dieser Schutzmaßnahmen muß durch die Aufsichtsperson oder bei deren Abwesenheit durch einen ständig anwesenden gemäß § 4 Abs. 3 bestellten Arbeitnehmer sichergestellt werden.
+(2) Vor Betreten der Einrichtungen und vor Beginn der Arbeiten an diesen Einrichtungen hat die Aufsichtsperson die notwendigen Schutzmaßnahmen für die Durchführung der Arbeiten schriftlich anzuordnen. Die Einhaltung dieser Schutzmaßnahmen muß durch die Aufsichtsperson oder bei deren Abwesenheit durch einen ständig anwesenden gemäß § 4 Abs. 4 bestellten Arbeitnehmer sichergestellt werden.
 (3) Die Einrichtungen dürfen erst betreten werden, nachdem die in Abs. 2 genannte Person die Erlaubnis erteilt hat. Diese darf die Erlaubnis erst erteilen, wenn sie sich davon überzeugt hat, daß die angeordneten Schutzmaßnahmen durchgeführt sind.
 (4) In den Einrichtungen und bei Arbeiten an diesen Einrichtungen dürfen Lampen oder Lötwerkzeuge mit flüssigen Brennstoffen nicht verwendet werden. Sofern das Vorhandensein von Gasen oder Dämpfen leicht entzündlicher, entzündlicher oder schwer entzündlicher Stoffe nicht mit Sicherheit ausgeschlossen ist, dürfen nur explosionsgeschützte Leuchten benützt werden.
 (5) Einrichtungen, die brandgefährliche Stoffe enthalten, enthalten haben oder in denen sich solche Stoffe ansammeln können, dürfen mit offener Flamme nicht ab- oder ausgeleuchtet werden.
@@ -1506,52 +1506,67 @@ ausgerüstet sein.
 (3) Die mit den Strahlarbeiten beschäftigten Arbeitnehmer sowie Arbeitnehmer, die der Einwirkung des Staubes ausgesetzt sind, müssen mit von der Umgebungsluft unabhängigen Atemschutzgeräten und mit Schutzanzügen ausgestattet sein. Können derartige Atemschutzgeräte aus besonderen Gründen, wie bei beengten Platzverhältnissen, nicht getragen werden, sind den Arbeitnehmern Filtergeräte mit geeignetem Partikelfilter zur Verfügung zu stellen.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR12108557","since":"1995-01-01"} -->
+<!-- {"label":"§ 127","id":"NOR40044999","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
-19. ABSCHNITT
-Arbeiten mit Flüssiggas
-Allgemeines
-§ 127. (1) Die Verordnung über den Schutz der Nachbarschaft und der Dienstnehmer beim Betrieb von Anlagen, in denen Flüssiggas gelagert, abgefüllt oder verwendet wird (Flüssiggas-Verordnung) BGBl. Nr. 139/1971, in der jeweils geltenden Fassung, ist mit Ausnahme der §§ 58 Abs. 2 und 11, 60 und 61 Abs. 10 anzuwenden.
-(2) Alle auf der Baustelle befindlichen, nicht an eine Gasverbrauchseinrichtung angeschlossenen Flüssiggasbehälter sind in geeigneten Lagern aufzubewahren. Zusätzlich zu dem an eine Gasverbrauchseinrichtung angeschlossenen Flüssiggasbehälter darf bei Arbeiten im Freien und in großen Räumen, wie Werkshallen, ein weiterer Flüssiggasbehälter in Reserve mitgeführt werden.
+**19. ABSCHNITT**
+**Arbeiten mit Flüssiggas**
+**Allgemeines**
+§ 127. (1) Die Flüssiggas-Verordnung 2002 – FGV, BGBl. II Nr. 446/2002, ist mit der Maßgabe der Abs. 4, 5 und 6 anzuwenden
+- 1. in Gebäuden auf Baustellen und
+- 2. für die Lagerung oder Verwendung von Flüssiggas in ortsfesten Flüssiggasbehältern.
+(2) Entsprechend den §§ 9, 18, 47, 48, 51 bis 56 sowie 58 bis 60 FGV müssen gelagert sein:
+- 1. jene Mengen von Flüssiggas in Versandbehältern, die über den Tagesbedarf des jeweiligen Arbeitsvorganges hinausgehen, und
+- 2. alle Versandbehälter nach Arbeitsschluss.
+(3) Auf beschädigte Versandbehälter ist § 50 FGV anzuwenden.
+(4) In Räumen auf Baustellen darf Flüssiggas nur in der Menge des Tagesbedarfs des jeweiligen Arbeitsvorganges vorhanden sein. Höchstens dürfen jedoch, auch bei darüber hinausgehendem Tagesbedarf, folgende Mengen vorhanden sein:
+- 1. bei einer Raumkubatur bis zu 1 000 m3: zwei Versandbehälter bis zu je 15 kg oder ein Versandbehälter bis zu 33 kg;
+- 2. bei einer Raumkubatur von mehr als 1 000 m3 bis zu 1 500 m3:
+vier Versandbehälter bis zu je 15 kg oder zwei Versandbehälter bis zu je 33 kg;
+- 3. pro weitere 500 m3: zusätzlich zwei Versandbehälter bis zu je 15 kg oder ein Versandbehälter bis zu 33 kg.
+(5) Auf Baustellen einschließlich Gebäuden auf Baustellen darf Flüssiggas den Versandbehältern in der Flüssigphase nur nach ausdrücklicher Anordnung und schriftlicher Festlegung der Schutzmaßnahmen durch die Aufsichtsperson nach den Grundsätzen der Gefahrenverhütung gemäß § 7 ASchG entnommen werden.
+(6) Auf Baustellen einschließlich Gebäuden auf Baustellen ist das Abfüllen und Umfüllen von Flüssiggas verboten. Abweichend davon ist das Befüllen von ortsfesten Flüssiggasbehältern sowie das Abfüllen von Flüssiggas aus Versandbehältern in Versandbehälter zulässig, wenn
+- 1. das Volumen des zu befüllenden Versandbehälters nicht mehr als 1 060 cm3 beträgt und
+- 2. Flüssiggas dabei aus einem Versandbehälter mit einem Füllgewicht von mindestens 11 kg und maximal 15 kg entnommen wird und
+- 3. das Abfüllen nach ausdrücklicher Anordnung und schriftlicher Festlegung der Schutzmaßnahmen durch die Aufsichtsperson nach den Grundsätzen der Gefahrenverhütung gemäß § 7 ASchG und unter Berücksichtigung der Angaben des Herstellers der Abfüllanlage erfolgt.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12108558","since":"1995-01-01"} -->
+<!-- {"label":"§ 128","id":"NOR40045000","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
-Ausrüstung von Flüssiggasanlagen
-§ 128. (1) Jede Flüssiggasanlage, bei der der Flüssiggasbehälter über einen Schlauch mit der Gasverbrauchseinrichtung verbunden ist, muß neben der Absperreinrichtung an der Verbrauchseinrichtung mit einer gut zugänglichen Hauptabsperreinrichtung ausgestattet sein, mit der die Gasversorgung der Verbrauchseinrichtung unterbrochen werden kann. Sofern nur eine Verbrauchseinrichtung an den Flüssiggasbehälter angeschlossen ist, kann das Behälterventil als Hauptabsperreinrichtung dienen, wenn es leicht erreichbar ist.
-(2) Als bewegliche Verbindung zwischen Flüssiggasbehälter und Gasverbrauchseinrichtung müssen für Flüssiggas geeignete und entsprechend gekennzeichnete Schläuche verwendet werden. Schläuche müssen gegen unbeabsichtigtes Lösen und Abziehen, zB mit Schlauchtüllen und Schlauchklemmen, sicher befestigt sein. Die Verwendung von Draht als Ersatz für Schlauchklemmen ist verboten.
-(3) Gasverbrauchseinrichtungen, die mit Schläuchen von mehr als 40 cm Länge an Flüssiggasbehälter, ausgenommen Versandbehälter bis 2 kg Inhalt, angeschlossen sind, müssen unmittelbar hinter dem Druckregler mit Leckgassicherungen ausgerüstet sein. An Stelle der Leckgassicherungen können über Erdgleiche und in Räumen, deren Fußboden nicht allseits tiefer als das angrenzende Gelände liegt, auch für die jeweilige Gasverbrauchseinrichtung geeignete Schlauchbruchsicherungen verwendet werden. Über Erdgleiche können Leckgassicherungen und Schlauchbruchsicherungen entfallen, wenn Gaswarngeräte nach § 130 Abs. 5 vorhanden sind.
+**Ausrüstung von Flüssiggasanlagen**
+§ 128. (1) Jede Flüssiggasanlage, bei der der Versandbehälter über einen Schlauch mit der Gasverbrauchseinrichtung verbunden ist, muß neben der Absperreinrichtung an der Verbrauchseinrichtung mit einer gut zugänglichen Hauptabsperreinrichtung ausgestattet sein, mit der die Gasversorgung der Verbrauchseinrichtung unterbrochen werden kann. Sofern nur eine Verbrauchseinrichtung an den Versandbehälter angeschlossen ist, kann das Behälterventil als Hauptabsperreinrichtung dienen, wenn es leicht erreichbar ist.
+(2) Als bewegliche Verbindung zwischen Versandbehälter und Gasverbrauchseinrichtung müssen für Flüssiggas geeignete und entsprechend gekennzeichnete Schläuche verwendet werden. Schläuche müssen gegen unbeabsichtigtes Lösen und Abziehen, zB mit Schlauchtüllen und Schlauchklemmen, sicher befestigt sein. Die Verwendung von Draht als Ersatz für Schlauchklemmen ist verboten.
+(3) Gasverbrauchseinrichtungen, die mit Schläuchen von mehr als 40 cm Länge an Flüssiggasbehälter, ausgenommen Versandbehälter bis 2 kg Inhalt, angeschlossen sind, müssen unmittelbar hinter dem Druckregler mit Leckgassicherungen oder Druckreglern mit integrierter Dichtigkeitsprüfung und Schlauchbruchsicherung mit einem Nennwert bis zu 1,5 kg/h Flüssiggas ausgerüstet sein. Über Erdgleiche und in Räumen, deren Fußboden nicht allseits tiefer als das angrenzende Gelände liegt, können stattdessen auch für die jeweilige Gasverbrauchseinrichtung geeignete Schlauchbruchsicherungen verwendet werden. Über Erdgleiche können Leckgassicherungen und Schlauchbruchsicherungen entfallen, wenn Gaswarngeräte nach § 130 Abs. 5 vorhanden sind.
 (4) Gasverbrauchseinrichtungen mit einem Anschlußwert von mehr als 0,50 kg/h, wie Bitumenkocher, Heizgeräte, Bautrocknungsgeräte oder Flächentrockner, bei denen der Arbeitsvorgang kein ständiges Beobachten der Flamme erfordert, müssen mit Zündsicherungen ausgestattet sein.
 (5) Bei festverlegten Leitungen mit mehreren Abzweigungen zum Anschluß von ortsveränderlichen Gasverbrauchseinrichtungen müssen nach den Absperrventilen bei den Abzweigungen für Flüssiggas geeignete beidseitig dichtende Schnellschlußkupplungen eingebaut sein.
+(6) Für Rohrleitungen (§ 6 FGV), Verdampfer, Verdichter und Pumpen gelten die §§ 22 bis 30 mit Ausnahme des § 27 Abs. 3 sowie die §§ 32 bis 38 FGV. Jedoch sind auf Schlauchleitungen, mit denen ortsveränderliche Gasverbrauchseinrichtungen an Versandbehälter angeschlossen sind, § 23 Abs. 3 und § 29 Abs. 5 zweiter Satz FGV nicht anzuwenden.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12108559","since":"1995-01-01"} -->
+<!-- {"label":"§ 129","id":"NOR40045001","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
-Allgemeine Bestimmungen über die Aufstellung von
-Flüssiggasanlagen
-§ 129. (1) An Gasverbrauchseinrichtungen angeschlossene Flüssiggasbehälter müssen an Orten aufgestellt sein, an denen die Behälter nicht übermäßig erwärmt werden können und an denen ausströmendes Flüssiggas weder zu Explosionen noch zu Gesundheitsschädigungen führen kann.
-(2) Um jeden ortsbeweglich aufgestellten Flüssiggasbehälter nach Abs. 1 muß eine Schutzzone vorhanden sein, innerhalb derer sich keine Kelleröffnungen oder sonstige Verbindungen zu Kellerräumen, keine Licht- oder Luftschächte, Kanalschächte, Öffnungen oder Abflüsse zu Kanälen, keine Gräben, Gruben oder andere Räume befinden dürfen, in die Flüssiggas abfließen kann.
-(3) Die Schutzzone nach Abs. 2 ist ein kegelförmiger Bereich mit einem Radius von mindestens 1,00 m um jeden Behälter und mit einer Höhe von 50 cm über dem Flaschenventil. Bei Aufstellung mehrerer Behälter ist die Schutzzone die Umhüllende der kreisförmigen Bereiche um jeden einzelnen Behälter.
+**Allgemeine Bestimmungen über die Aufstellung von Flüssiggasanlagen**
+§ 129. (1) Versandbehälter müssen an Orten aufgestellt sein, an denen die Behälter nicht übermäßig erwärmt werden können und an denen ausströmendes Flüssiggas weder zu Explosionen noch zu Gesundheitsschädigungen führen kann.
+(2) Um jeden Versandbehälter muß eine Schutzzone vorhanden sein, innerhalb derer sich keine Kelleröffnungen oder sonstige Verbindungen zu Kellerräumen, keine Licht- oder Luftschächte, Kanalschächte, Öffnungen oder Abflüsse zu Kanälen, keine Gräben, Gruben oder andere Räume befinden dürfen, in die Flüssiggas abfließen kann.
+(3) Die Schutzzone nach Abs. 2 ist bei im Freien aufgestellten Versandbehältern ein kegelförmiger Bereich mit einem Radius von mindestens 1,00 m um jeden Behälter und mit einer Höhe von 50 cm über dem Flaschenventil. Bei Aufstellung mehrerer Behälter ist die Schutzzone die Umhüllende der kreisförmigen Bereiche um jeden einzelnen Behälter. Die Schutzzone nach Abs. 2 ist bei in Räumen aufgestellten Versandbehältern ein kegelförmiger Bereich mit einem Radius von mindestens 2 m um jeden Behälter und mit einer Höhe von 1 m über dem Flaschenventil. Bei Aufstellung mehrerer Behälter ist die Schutzzone die Umhüllende der kreisförmigen Bereiche um jeden einzelnen Behälter.
 (4) Die Schutzzone nach Abs. 2 darf durch öffnungslose mindestens brandhemmende Wände oder Bauteile höchstens an zwei Seiten eingeengt sein.
-(5) Innerhalb der Schutzzone ist die Verwendung von offenem Licht und Feuer sowie das Rauchen verboten. Dies gilt nicht für Anlagen, bei denen der Behälter direkt an der Gasverbrauchseinrichtung angeschlossen ist. Elektrische Anlagen und Betriebsmittel in diesem Bereich müssen explosionsgeschützt ausgeführt sein.
-(6) Flüssiggasbehälter nach Abs. 1 müssen, sofern keine wärmeisolierenden Blenden aufgestellt sind, von den angeschlossenen Verbrauchseinrichtungen einen Abstand von mindestens 1,50 m haben.
-(7) Flüssiggasbehälter nach Abs. 1 müssen so aufgestellt sein, daß sie gegen mechanische Beschädigung geschützt sind, nicht umfallen und auch nicht umgestoßen werden können, sowie gegen Abstürzen gesichert sein. Die Behälter müssen aufrecht stehen, sofern nicht das Flüssiggas aus der flüssigen Phase entnommen wird oder die Behälter in Maschinen oder Anlagen mit Halterungen fest eingebaut sind.
-(8) Nach Arbeitsschluß sind die ortsbeweglich aufgestellten Flüssiggasbehälter ordnungsgemäß zu lagern.
-(9) Auf Fahrzeugen, ausgenommen Straßenfertigern und Straßenfräsen, müssen die Flüssiggasbehälter in Außenschränken untergebracht sein, die nur von außen zugänglich sein dürfen und gegen das Fahrzeuginnere dicht abgeschlossen sein müssen. Flaschenschränke müssen im oder direkt über dem Boden liegende, ins Freie führende Lüftungsöffnungen haben.
+(5) Innerhalb der Schutzzone ist die Verwendung von offenem Licht und Feuer sowie das Rauchen verboten. Dies gilt nicht für Gasverbrauchseinrichtungen, die an den jeweiligen Versandbehälter angeschlossen sind. Elektrische Anlagen und Betriebsmittel in diesem Bereich müssen explosionsgeschützt ausgeführt sein.
+(6) Versandbehälter müssen, sofern keine wärmeisolierenden Blenden aufgestellt sind, von den angeschlossenen Verbrauchseinrichtungen einen Abstand von mindestens 1,50 m haben.
+(7) Versandbehälter müssen so aufgestellt sein, daß sie gegen mechanische Beschädigung und gegen den Zugriff Unbefugter geschützt sind, nicht umfallen und auch nicht umgestoßen werden können, sowie gegen Abstürzen gesichert sein. Die Behälter müssen aufrecht stehen, sofern nicht das Flüssiggas aus der flüssigen Phase entnommen wird oder die Behälter in Maschinen oder Anlagen mit Halterungen fest eingebaut sind.
+(8) Versandbehälter dürfen nicht geworfen oder gestürzt werden. Sie müssen vor allem bei Auflade- oder Abladevorgängen vor Stößen, insbesondere vor dem Aufprall auf den Boden, durch geeignete Maßnahmen geschützt werden.
+(9) Auf Fahrzeugen, ausgenommen Straßenfertigern und Straßenfräsen, müssen die Flüssiggasbehälter in Außenschränken untergebracht sein, die nur von außen zugänglich sein dürfen und gegen das Fahrzeuginnere dicht abgeschlossen sein müssen. Dies gilt nicht, wenn sich aus den Angaben des Herstellers anderes ergibt. Flaschenschränke müssen im oder direkt über dem Boden liegende, ins Freie führende Lüftungsöffnungen haben.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12108560","since":"1995-01-01"} -->
+<!-- {"label":"§ 130","id":"NOR40045002","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
-Aufstellung und Verwendung von Flüssiggasbehältern unter Erdgleiche
-§ 130. (1) An Orten unter Erdgleiche, wie in Tunneln, Stollen, Schächten, Baugruben, sonstigen Gruben, Gräben oder Künetten, dürfen Flüssiggasbehälter nicht gelagert werden und flüssiggasbetriebene Fahrzeuge nicht verwendet werden.
-(2) Werden Gasverbrauchseinrichtungen an Orten nach Abs. 1 verwendet, sind grundsätzlich die an die Gasverbrauchseinrichtungen angschlossenen Flüssiggasbehälter, wenn sie mehr als 3 kg Füllgewicht haben, außerhalb dieser Orte nach den Grundsätzen des § 129 Abs. 2 aufzustellen.
-(3) Ist eine Aufstellung der Flüssiggasbehälter gemäß Abs. 2 aus arbeitstechnischen Gründen nicht möglich, dann dürfen an Orten nach Abs. 1 Flüssiggasbehälter mit mehr als 3 kg Füllgewicht verwendet werden, wenn die Aufsichtsperson dies ausdrücklich angeordnet und unter Berücksichtigung der örtlichen Verhältnisse die erforderlichen Schutzmaßnahmen, wie Lüftungsmaßnahmen, Brandschutzmaßnahmen oder Festlegung von Fluchtwegen, schriftlich festgelegt hat.
-(4) An Orten nach Abs. 1 dürfen nur jene Flüssiggasbehälter eingebracht werden, die unmittelbar für den Fortgang der Arbeiten erforderlich sind. Durch natürliche oder künstliche Lüftung muß sichergestellt sein, daß sich an diesen Orten weder eine gesundheitsgefährdende Konzentration im Sinne des § 21 Abs. 5 noch explosible Gas-Luftgemische im Sinne des § 20 Abs. 8 ansammeln können. Leere Behälter müssen sofort entfernt werden. Nach Arbeitsschluß sind auch noch nicht entleerte Behälter zu entfernen.
-(5) Werden an Orten nach Abs. 1 Flüssiggasbehälter mit mehr als 3 kg Füllgewicht verwendet, sind in unmittelbarer Nähe der Aufstandsfläche der Flüssiggasbehälter Warngeräte vorzusehen, die durch akustische und optische Signale die Bildung eines explosiblen Gas-Luftgemisches (§ 20 Abs. 8) rechtzeitig anzeigen.
-(6) Abweichend von Abs. 5 und § 128 Abs. 3 dürfen in Baugruben Flüssiggasbehälter mit Schlauchbruchsicherungen und ohne Warngeräte verwendet werden, sofern
+Verwendung von Versandbehältern unter Erdgleiche
+§ 130. (1) An Orten unter Erdgleiche, wie in Tunneln, Stollen, Schächten, Baugruben, sonstigen Gruben, Gräben oder Künetten, dürfen Versandbehälter nicht gelagert werden und flüssiggasbetriebene Fahrzeuge nicht verwendet werden.
+(2) Werden Gasverbrauchseinrichtungen an Orten nach Abs. 1 verwendet, sind grundsätzlich die an die Gasverbrauchseinrichtungen angschlossenen Versandbehälter, wenn sie mehr als 3 kg Füllgewicht haben, außerhalb dieser Orte nach den Grundsätzen des § 129 Abs. 2 aufzustellen.
+(3) Ist eine Aufstellung der Versandbehälter gemäß Abs. 2 aus arbeitstechnischen Gründen nicht möglich, dann dürfen an Orten nach Abs. 1 Versandbehälter mit mehr als 3 kg Füllgewicht verwendet werden, wenn die Aufsichtsperson dies ausdrücklich angeordnet und unter Berücksichtigung der örtlichen Verhältnisse die erforderlichen Schutzmaßnahmen, wie Lüftungsmaßnahmen, Brandschutzmaßnahmen oder Festlegung von Fluchtwegen, schriftlich festgelegt hat.
+(4) An Orten nach Abs. 1 dürfen nur jene Versandbehälter eingebracht werden, die unmittelbar für den Fortgang der Arbeiten erforderlich sind. Durch natürliche oder künstliche Lüftung muß sichergestellt sein, daß sich an diesen Orten weder eine gesundheitsgefährdende Konzentration im Sinne des § 21 Abs. 3 noch explosible Gas-Luftgemische im Sinne des § 20 Abs. 8 ansammeln können. Leere Behälter müssen sofort entfernt werden. Nach Arbeitsschluß sind auch noch nicht entleerte Behälter zu entfernen.
+(5) Werden an Orten nach Abs. 1 Versandbehälter mit mehr als 3 kg Füllgewicht verwendet, sind in unmittelbarer Nähe der Aufstandsfläche der Versandbehälter Warngeräte vorzusehen, die durch akustische und optische Signale die Bildung eines explosiblen Gas-Luftgemisches (§ 20 Abs. 8) rechtzeitig anzeigen.
+(6) Abweichend von Abs. 5 und § 128 Abs. 3 dürfen in Baugruben Versandbehälter mit Schlauchbruchsicherungen und ohne Warngeräte verwendet werden, sofern
 - 1. diese Baugruben eine, verglichen mit den Grundrißabmessungen, sehr geringe Tiefe aufweisen,
 - 2. eine ausreichende natürliche Lüftung gewährleistet, und
-- 3. eine Aufstellung der Flüssiggasbehälter gemäß Abs. 2 aus arbeitstechnischen Gründen nicht möglich ist.
+- 3. eine Aufstellung der Versandbehälter gemäß Abs. 2 aus arbeitstechnischen Gründen nicht möglich ist.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR12108561","since":"1995-01-01"} -->
@@ -1562,14 +1577,14 @@ Aufstellung und Verwendung von Flüssiggasbehältern unter Erdgleiche
 (3) Für jeden Arbeitsplatz, an dem Flüssiggas verwendet wird, müssen Fluchtwege festgelegt sein und den Beschäftigten bekanntgegeben werden. Erforderlichenfalls müssen Fluchtwege gekennzeichnet sein.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12108562","since":"1995-01-01"} -->
+<!-- {"label":"§ 132","id":"NOR40045003","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
-Betrieb von Flüssiggasanlagen
-§ 132. (1) Flüssiggasanlagen dürfen nur unter Aufsicht besonders unterwiesener Personen betrieben und bedient werden. Die Bedienungsanweisung des Herstellers ist zu beachten, sie muß bei der Flüssiggasanlage bereitgehalten werden.
-(2) Volle und leere Flüssiggasbehälter dürfen nur mit geschlossenen Behälterventilen mit fest angezogener Ventilverschlußmutter und Ventilschutzkappe, soweit solche vorgesehen sind, gelagert und befördert werden. Volle oder leere Flüssiggasbehälter dürfen mit Hebezeugen nur in geeigneten Transportvorrichtungen, wie Körben, befördert werden.
-(3) Vor Inbetriebnahme einer Flüssiggasanlage muß festgestellt werden, ob für den sicheren Betrieb der Flüssiggasanlage eine ausreichende Be- und Entlüftung des Aufstellungsortes gewährleistet ist, erforderlichenfalls muß eine mechanische Be- und Entlüftung eingerichtet sein. Heizgeräte ohne Abführung der Abgase dürfen nicht in Räumen ohne ausreichendem Luftwechsel aufgestellt und betrieben werden.
+**Betrieb von Flüssiggasanlagen**
+§ 132. (1) Flüssiggasanlagen dürfen nur von besonders unterwiesenen Personen bedient werden. Gasverbrauchseinrichtungen ohne Zündsicherung dürfen darüber hinaus auch nur unter Aufsicht solcher Personen betrieben werden. Die Bedienungsanweisung des Herstellers ist zu beachten, sie muß bei der Flüssiggasanlage bereitgehalten werden.
+(2) Volle und leere Versandbehälter dürfen nur mit geschlossenen Behälterventilen mit fest angezogener Ventilverschlußmutter und Ventilschutzkappe, soweit solche vorgesehen sind, gelagert und befördert werden. Volle oder leere Versandbehälter dürfen mit Hebezeugen nur in geeigneten Transportvorrichtungen, wie Körben, befördert werden.
+(3) Vor Inbetriebnahme einer Flüssiggasanlage muß festgestellt werden, ob für den sicheren Betrieb der Flüssiggasanlage eine ausreichende Be- und Entlüftung des Aufstellungsortes gewährleistet ist, erforderlichenfalls muß eine mechanische Be- und Entlüftung eingerichtet sein. § 95 Abs. 4 FGV ist anzuwenden.
 (4) Für eine ausreichende Luftzufuhr zu den Brennern von Gasverbrauchseinrichtungen muß gesorgt sein. Die Brenner sind in regelmäßigen Abständen zu reinigen.
-(5) Gezündete oder noch heiße Brenner dürfen nicht auf Flüssiggasbehältern oder in deren unmittelbarer Nähe abgelegt werden. Sie müssen auf geeigneten Ablagevorrichtungen aus nicht brennbarem Material und so abgelegt werden, daß die Flamme keine brennbaren Stoffe treffen kann. Bei längeren Arbeitsunterbrechungen oder Pausen ist der Brenner abzuschalten.
+(5) Gezündete oder noch heiße Brenner dürfen nicht auf Versandbehälter oder in deren unmittelbarer Nähe abgelegt werden. Sie müssen auf geeigneten Ablagevorrichtungen aus nicht brennbarem Material und so abgelegt werden, daß die Flamme keine brennbaren Stoffe treffen kann. Bei längeren Arbeitsunterbrechungen oder Pausen ist der Brenner abzuschalten.
 (6) Flächentrockner, bei denen keine selbsttätig wirkende Reduziereinrichtung für die Brennerflamme vorhanden ist, sind beim Abstellen oder auch nur kurzfristigem Stillstand abzuschalten.
 (7) Die Hauptabsperreinrichtung der Flüssiggasanlage ist bei längeren Arbeitsunterbrechungen und nach Arbeitsschluß zu schließen.
 
@@ -1781,7 +1796,7 @@ Unterweisung
 (3) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als fünf Tage beschäftigt, finden die §§ 32 bis 41 dieser Verordnung keine Anwendung. Der Arbeitgeber hat jedoch im gebotenem Umfang unter Berücksichtigung der örtlichen Gegebenheiten für notwendige Maßnahmen im Sinn der §§ 32 bis 41 dieser Verordnung zu sorgen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40034994","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 159","id":"NOR40045004","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
 
 VI. HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
@@ -1798,7 +1813,7 @@ Auflegen von Vorschriften, Vormerken und Nachweisen
 - 3. Bewilligungen gemäß § 5 Abs. 5,
 - 4. Vormerke über Übungen und Messungen gemäß §§ 25 Abs. 5, 46 Abs. 3, 96 Abs. 5, 105 Abs. 3 und 106 Abs. 2,
 - 5. Brandalarmpläne und Brandschutzordnungen gemäß § 46 Abs. 2 und
-- 6. Gutachten gemäß § 94 Abs. 2.
+- 6. Gutachten gemäß § 94 Abs. 1.
 (5) Anstelle der in Abs. 4 Z 1 genannten Nachweise und Berechnungen können auch die sich aus diesen Berechnungen ergebenden von der fachkundigen Person verfaßten Arbeitsanweisungen auf der Baustelle zur Einsichtnahme aufliegen.
 
 ## § 161
