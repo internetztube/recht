@@ -12,6 +12,24 @@ language_status: "official"
 
 # Umwelt- und Wasserwirtschaftsfondsgesetz
 
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR12134409","since":"1991-05-11","amended_by":"BGBl. Nr. 237/1991"} -->
+
+**Artikel I**
+**I. Abschnitt**
+**Umwelt- und Wasserwirtschaftsfonds**
+§ 1. (1) Aus dem Wasserwirtschaftsfonds (§ 21 des Wasserbautenförderungsgesetzes 1985) und dem Umweltfonds (§ 1 des Umweltfondsgesetzes) wird ein Fonds mit Rechtspersönlichkeit gebildet. Zweck des Fonds ist die Förderung von Maßnahmen
+- 1. zum Schutz der Umwelt gegen Luftverunreinigungen, Lärm und Belastungen durch gefährliche Abfälle,
+- 2. zum Schutz der Umwelt durch geordnete Abwasserentsorgung,
+- 3. zur Gewährleistung einer ausreichenden Wasserversorgung,
+- 4. zur Sicherung und Sanierung von Altlasten sowie
+- 5. zur Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind, und
+die Finanzierung von Maßnahmen gemäß Art. I §§ 18 Abs. 1 und 19 Abs. 1.
+(2) Der Umwelt- und Wasserwirtschaftsfonds – in der Folge Fonds genannt – hat seinen Sitz in Wien. Er ist zum Führen des Bundeswappens berechtigt.
+(3) Der Fonds wird vom Bundesminister für Umwelt, Jugend und Familie vertreten und verwaltet, der auch die bisherigen Zuständigkeiten des Bundesministers für Bauten und Technik hinsichtlich des Wasserwirtschaftsfonds übernimmt. Der Bundesminister für Umwelt, Jugend und Familie hat sich zur Abwicklung der Geschäfte des Fonds einer Geschäftsführung, bestehend aus einem Generaldirektor und zwei Direktoren, zu bedienen. Die Mitglieder der Geschäftsführung müssen über die zur Durchführung der Geschäfte erforderlichen Kenntnisse verfügen und werden für eine Funktionsdauer von fünf Jahren vom Bundesminister für Umwelt, Jugend und Familie im Einvernehmen mit den Bundesministern für Finanzen, für Land- und Forstwirtschaft sowie für wirtschaftliche Angelegenheiten bestellt. Wiederbestellungen sind zulässig.
+(4) Der Fonds hat für den sich aus der Besorgung der Fondsgeschäfte ergebenden Aufwand selbst aufzukommen.
+(5) Der Fonds hat für die Durchführung der Aufgaben des Zahlungsverkehrs, des Rechnungswesens und der Rechnungslegung zu sorgen.
+
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12134410","since":"1990-07-01","amended_by":"BGBl. Nr. 325/1990"} -->
 
@@ -76,6 +94,28 @@ language_status: "official"
 
 § 9. Der Fonds ist von der Anwendung des 2. Abschnittes des Datenschutzgesetzes, BGBl. Nr. 565/1978 in der jeweils geltenden Fassung, ausgenommen.
 
+## Art. 1 § 10
+<!-- {"label":"Art. 1 § 10","id":"NOR12134418","since":"1991-05-11","amended_by":"BGBl. Nr. 237/1991"} -->
+
+**II. Abschnitt**
+**Förderung von Umweltschutzmaßnahmen im Ausland**
+**Gegenstand der Förderung**
+§ 10. Im Rahmen der Vorbereitung oder Durchführung anlagenbezogener Maßnahmen in der Tschechischen und Slowakischen Föderativen Republik, der Republik Polen, der Sozialistischen Föderativen Republik Jugoslawien oder der Republik Ungarn, die der Reinhaltung der Luft oder der Gewässer dienen und durch die wesentliche umweltbelastende Auswirkungen auf Österreich vermindert oder hintangehalten werden, kann der Umwelt- und Wasserwirtschaftsfonds immaterielle Leistungen, wie Studien, Planungen, Schulungen, oder Lizenzen fördern.
+
+## Art. 1 § 11
+<!-- {"label":"Art. 1 § 11","id":"NOR12134419","since":"1991-05-11","amended_by":"BGBl. Nr. 237/1991"} -->
+
+**Förderungsvoraussetzungen**
+§ 11. (1) Für die Bereitstellung von Fondsmitteln sind die Prüfkriterien des Umwelt- und Wasserwirtschaftsfonds für Maßnahmen in Österreich sinngemäß anzuwenden, wobei insbesondere die Effizienz der Maßnahme, ihre Relevanz für Österreich und die mit der Umweltbelastung verbundenen Gefahren zu berücksichtigen sind. Der Bundesminister für Umwelt, Jugend und Familie hat im Einvernehmen mit dem Bundesminister für Finanzen nähere Bestimmungen in Förderungsrichtlinien zu erlassen.
+(2) Die Förderung wird nur gewährt, wenn die Erbringung der Leistung durch Unternehmen, Ziviltechniker oder im Bereich des Umweltschutzes tätige Institute oder juristische Personen erfolgt, deren Sitz jeweils in Österreich liegt.
+(3) Ein Rechtsanspruch auf Förderung besteht nicht.
+
+## Art. 1 § 12
+<!-- {"label":"Art. 1 § 12","id":"NOR12134420","since":"1991-05-11","amended_by":"BGBl. Nr. 237/1991"} -->
+
+**Aufbringung von Fondsmitteln**
+§ 12. Die Mittel für Förderungen nach § 10 werden durch Zuwendungen aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel aufgebracht.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12134421","since":"1987-04-01"} -->
 
@@ -98,3 +138,12 @@ language_status: "official"
 (3) Abs. 2 gilt für Vertragsbedienstete mit der Maßgabe, daß an die Stelle des Bescheides eine Dienstgebererklärung tritt.
 (4) Den gemäß Abs. 1 übernommenen Bediensteten ist, sofern nicht wichtige dienstliche Interessen entgegenstehen, eine Verwendung zuzuweisen, die ihrer bisherigen zumindest gleichwertig ist.
 (5) Die gemäß Abs. 1 übernommenen Bediensteten werden bis zum Ablauf der Funktionsdauer der bisher im Bundesministerium für Bauten und Technik eingerichteten Personalvertretungsorgane von diesen, dann von den im Bundesministerium für Umwelt, Jugend und Familie eingerichteten Personalvertretungsorganen vertreten.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12134424","since":"1991-05-11","amended_by":"BGBl. Nr. 237/1991"} -->
+
+**Artikel V**
+**Schlußbestimmungen**
+(1) Dieses Bundesgesetz tritt mit 1. April 1987 in Kraft. Die Überschrift in Art. I vor § 1 und die §§ 10 bis 12 in der Fassung des Bundesgesetzes BGBl. Nr. 237/1991 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(2) Bescheide und Dienstgebererklärungen auf Grund dieses Bundesgesetzes können ab seiner Kundmachung erlassen oder abgegeben werden, sie sind mit 1. April 1987 in Kraft zu setzen.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist, soweit sich aus ihm nicht anderes ergibt, der Bundesminister für Umwelt, Jugend und Familie betraut.
