@@ -25,7 +25,7 @@ language_status: "official"
 § 2. Die Bundesregierung bestimmt im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung, welche Waffen, Munitions- und Ausrüstungsgegenstände nach dem jeweiligen Stand der militärtechnischen Entwicklung als Kriegsmaterial im Sinne dieses Bundesgesetzes anzusehen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12013576","since":"1991-01-22","amended_by":"BGBl. Nr. 30a/1991"} -->
+<!-- {"label":"§ 3","id":"NOR40018717","since":"2001-06-13","amended_by":"BGBl. I Nr. 57/2001"} -->
 
 § 3. (1) Die Bewilligung nach § 1 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung nach Anhörung des Bundeskanzlers, soweit keine anderen gesetzlichen oder völkerrechtlichen Verpflichtungen entgegenstehen, unter Anwendung von Artikel 130 Abs. 2 B-VG erteilt. Hiebei ist darauf Bedacht zu nehmen, daß
 - 1. die Ein-, Aus- oder Durchfuhr völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich unter besonderer Berücksichtigung der immerwährenden Neutralität nicht zuwiderläuft;
@@ -39,17 +39,14 @@ language_status: "official"
 (3) Die Bewilligung kann angemessen befristet werden; sie ist zu widerrufen, wenn die Voraussetzungen für ihre Erteilung weggefallen sind. Abs. 1a ist sinngemäß anzuwenden.
 (4) Die Bewilligung kann aus den im Abs. 1 angeführten Gründen an Auflagen hinsichtlich des Transportmittels, des Transportweges, der Grenzübertrittsstelle(n) und der Transportsicherheit geknüpft werden.
 (5) Jede Bewilligung der Ausfuhr von Kriegsmaterial ist mit der Auflage zu versehen, daß dem Bundesministerium für Inneres unverzüglich die erfolgte Ausfuhr zu melden ist.
+(Anm.: Abs. 6 tritt mit 1.7.2001 in Kraft)
+(7) Soweit dies sicherheitspolizeiliche Interessen erfordern, kann der Bundesminister für Inneres im Bescheid eine besondere Überwachung des Transportes im Bundesgebiet durch Organe des öffentlichen Sicherheitsdienstes anordnen; § 27a des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, in der jeweils geltenden Fassung bleibt unberührt.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR12008904","since":"1983-01-01","amended_by":"BGBl. Nr. 358/1982"} -->
+<!-- {"label":"§ 3a","id":"NOR40018719","since":"2001-06-13","amended_by":"BGBl. I Nr. 57/2001"} -->
 
-§ 3a. (1) In den ersten sechs Monaten jeden Jahres hat die Bundesregierung dem Rat für Auswärtige Angelegenheiten eine Übersicht der im vorangegangenen Jahr gemäß § 3 Abs. 5 gemeldeten Ausfuhren von Kriegsmaterial, gegliedert nach Kriegsmaterialarten und geographischen Regionen, zu erstatten.
+§ 3a. (1) In den ersten sechs Monaten jeden Jahres hat die Bundesregierung dem Rat für auswärtige Angelegenheiten eine Übersicht der im vorangegangenen Jahr gemäß Abs. 3 übermittelten Übersichten und gemäß Abs. 4 und 5 ergangenen Mitteilungen zu erstatten.
 (2) Der Rat für Auswärtige Angelegenheiten kann im Rahmen eines Bewilligungsverfahrens nach § 1 zu Fragen gemäß § 3 Abs. 1 Z 1 bis 4 gehört werden; in diesen Fällen steht auch dem Bundesminister für Inneres die Befugnis zu, die Einberufung dieses Rates zu verlangen.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12008905","since":"1978-01-01"} -->
-
-§ 4. Die Bundesregierung wird ermächtigt, zur Wahrung außenpolitischer Interessen der Republik Österreich nach Anhörung des Rates für Auswärtige Angelegenheiten die Ausfuhr von Kriegsmaterial sowie von zivilen Waffen und ziviler Munition in bestimmte Staaten durch Verordnung zu untersagen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12008906","since":"1978-01-01"} -->
@@ -65,9 +62,9 @@ language_status: "official"
 (3) Bei Transitflügen mit Zwischenlandung ist Kriegsmaterial, auch wenn keine Entladung erfolgt, dem Zollamt zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12008908","since":"1978-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40018722","since":"2001-06-13","amended_by":"BGBl. I Nr. 57/2001"} -->
 
-§ 7. (1) Wer, wenn auch nur fahrlässig, Kriegsmaterial ohne die hiefür nach diesem Bundesgesetz erforderliche Bewilligung ein-, aus- oder durchführt, ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 7. (1) Wer, wenn auch nur fahrlässig, Kriegsmaterial ohne die hiefür nach diesem Bundesgesetz erforderliche Bewilligung ein-, aus- oder durchführt oder vermittelt, ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer, wenn auch nur fahrlässig, einem aufgrund des § 4 erlassenen Verbot zuwiderhandelt.
 (3) Wird Kriegsmaterial entsprechend den zollrechtlichen Vorschriften zum Grenzzollamt verbracht und diesem ordnungsgemäß gestellt und erklärt, so tritt die Strafbarkeit nach Abs. 1 oder 2 erst ein, wenn das Kriegsmaterial trotz Fehlens der erforderlichen Bewilligung oder entgegen einer Untersagung nach § 4 in einer für die Ein-, Aus- oder Durchfuhr vorgesehenen Art des Zollverfahrens abgefertigt worden ist.
 
@@ -83,9 +80,10 @@ language_status: "official"
 § 9. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Gesetz über Ein- und Ausfuhr von Kriegsgerät vom 6. November 1935, DRGBl. I S. 1337, in der Fassung der Verordnung über Durchfuhr von Kriegsgerät vom 5. September 1939, DRGBl. I S. 1665, außer Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12008911","since":"1978-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40018725","since":"2001-06-13","amended_by":"BGBl. I Nr. 57/2001"} -->
 
-§ 10. Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
+§ 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
+(2) Die §§ 1 Abs. 1 und 4, 3 Abs. 1, 1a, 1b und 6, 3a Abs. 3 bis 5, 5, 7 Abs. 2 und 3, 9, 10 Abs. 3 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2001 treten mit 1. Juli 2001 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12008912","since":"1978-01-01"} -->
