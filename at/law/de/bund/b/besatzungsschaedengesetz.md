@@ -143,11 +143,11 @@ von jedem weiteren Mehrbetrag
 (3) Nähere Vorschriften über die Ausgabe und Ausstattung der Bundesschuldverschreibungen und über den Vorgang bei ihrer Verwendung zur Abgabenentrichtung erläßt das Bundesministerium für Finanzen mit Verordnung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40220838","since":"1959-04-11","amended_by":"BGBl. Nr. 98/1959"} -->
+<!-- {"label":"§ 16","id":"NOR40220839","since":"1959-12-31","amended_by":"BGBl. Nr. 304/1959"} -->
 
 **ABSCHNITT III.**
 **Verfahren.**
-§ 16. (1) Ansprüche auf Entschädigung erlöschen, wenn sie nicht bis längstens 31. Dezember 1959 bei der Finanzlandesdirektion angemeldet werden, in deren Amtsbereich sich die weggenommene, zerstörte oder beschädigte Sache im Zeitpunkt des Schadenseintrittes befunden hat.
+§ 16. (1) Ansprüche auf Entschädigung erlöschen, wenn sie nicht bis längstens 31. Dezember 1960 bei der Finanzlandesdirektion angemeldet werden, in deren Amtsbereich sich die weggenommene, zerstörte oder beschädigte Sache im Zeitpunkt des Schadenseintrittes befunden hat.
 (2) Anmeldungen, die nach dem 1. April 1954 auf dem amtlich aufgelegten Formblatt, betreffend einen Antrag auf Entschädigung für Besatzungsschäden, bei der zuständigen Finanzlandesdirektion oder beim Amt der Landesregierung des Landes, in dessen Gebiet sich die weggenommenen, verlorenen, zerstörten oder beschädigten Sachen im Zeitpunkt des Schadenseintrittes befunden haben, vor Inkrafttreten dieses Bundesgesetzes eingebracht worden sind, gelten als Anmeldungen im Sinne des Abs. 1.
 
 ## § 17
