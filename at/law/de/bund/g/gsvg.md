@@ -190,11 +190,25 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (7) Für die Höherversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf sechs Siebentel der doppelten Höchstbeitragsgrundlage gemäß § 48 Abs. 3 nicht übersteigen.
 (8) Die Beiträge gemäß Abs. 6 und 7 sind vom Versicherten selbst zu tragen. Die Beiträge zur Weiterversicherung sind zu Beginn eines jeden Kalendermonates fällig. Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12098505","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Beitrag des Bundes ab 1. Jänner 1996**
+§ 34. (1) In der Pensionsversicherung nach diesem Bundesgesetz hat der Bund dem Versicherungsträger aus dem Steueraufkommen der nach diesem Bundesgesetz Pflichtversicherten für jedes Geschäftsjahr einen Betrag in der Höhe der für dieses Jahr fällig gewordenen Beiträge zur Pensionsversicherung gemäß § 27 zu überweisen.
+(2) Über den Betrag gemäß Abs. 1 hinaus leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen sowie der Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger, bei den Erträgen der Bundesbeitrag gemäß Abs. 2 und die Ersätze für Ausgleichszulagen sowie der Beitrag gemäß § 34b außer Betracht zu lassen.
+(3) Der dem Versicherungsträger als Träger der Pensionsversicherung gemäß Abs. 1 und 2 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
+
 ## § 34a
 <!-- {"label":"§ 34a","id":"NOR12098507","since":"1995-01-01"} -->
 
 § 34a. (1) Abweichend von § 34 Abs. 2 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich aus dem nach § 34 Abs. 2 zu ermittelnden Betrag vermindert um 300 Millionen Schilling ergibt.
 (2) Abweichend von § 34 Abs. 2 leistet der Bund für die Geschäftsjahre 1994 und 1995 einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß § 34a Abs. 2 und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+
+## § 34b
+<!-- {"label":"§ 34b","id":"NOR12098508","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger**
+§ 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35a
 <!-- {"label":"§ 35a","id":"NOR12098510","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
