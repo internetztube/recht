@@ -1,0 +1,191 @@
+---
+title: "Volksabstimmungsgesetz 1972"
+short: "VAbstG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 79/1973"
+source_id: "10000530"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Volksabstimmungsgesetz 1972
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12007712","since":"1973-02-28"} -->
+
+§ 1. (1) Eine Volksabstimmung auf Grund der Art. 43 und 44 des Bundes-Verfassungsgesetzes in der Fassung von 1929 wird vom Bundespräsidenten, eine Volksabstimmung auf Grund des Art. 60 Abs. 6 von den zur Vertretung des Bundespräsidenten nach dem Bundesgesetz vom 22. April 1948, BGBl. Nr. 84, berufenen Organen angeordnet.
+(2) Die Entschließung, mit der die Volksabstimmung angeordnet wird, ist von sämtlichen Mitgliedern der Bundesregierung gegenzuzeichnen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12007713","since":"1973-02-28"} -->
+
+§ 2. (1) Wird eine Volksabstimmung gemäß § 1 angeordnet, so hat die Bundesregierung den Tag der Volksabstimmung, der auf einen Sonntag oder einen anderen öffentlichen Ruhetag fallen muß, festzusetzen und den Stichtag zu bestimmen. Der Stichtag darf jedoch nicht vor dem Tag der Anordnung der Volksabstimmung liegen. (BGBl. Nr. 230/1972, Art. I Z 1)
+(2) Die Entschließung, mit der die Volksabstimmung angeordnet wurde, ist im Bundesgesetzblatt kundzumachen. Die Kundmachung hat zu enthalten:
+- a) den Tag der Abstimmung (Abs. 1),
+- b) falls es sich um eine Volksabstimmung nach Art. 43 oder 44 des Bundes-Verfassungsgesetzes in der Fassung von 1929 handelt, den Hinweis, daß das Bundesvolk bei dieser Abstimmung entscheiden wird, ob der vom Nationalrat gefaßte Gesetzesbeschluß Gesetzeskraft erlangen soll, sowie den Gesetzesbeschluß mit seinem vollen Wortlaut,
+- c) falls es sich um eine Volksabstimmung nach Art. 60 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 handelt, den Hinweis, daß das Bundesvolk bei dieser Abstimmung entscheiden wird, ob der Bundespräsident abgesetzt werden soll,
+- d) den Stichtag (Abs. 1).
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12007714","since":"1973-02-28"} -->
+
+§ 3. Für denselben Abstimmungstag und Stichtag können auch zwei oder mehrere Volksabstimmungen angeordnet werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12007715","since":"1973-02-28"} -->
+
+§ 4. Zur Durchführung der Volksabstimmung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Kreiswahlbehörden und die Hauptwahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1971, BGBl. Nr. 391/1970, in der Fassung des Bundesgesetzes BGBl. Nr. 194/1971 jeweils im Amte sind. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der Nationalrats-Wahlordnung 1971 sinngemäß anzuwenden.
+(BGBl. Nr. 230/1972, Art. I Z 2)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12007716","since":"1973-02-28"} -->
+
+§ 5. (1) Stimmberechtigt sind alle Männer und Frauen, die am Stichtage (§ 2 Abs. 1) das Wahlrecht zum Nationalrat besitzen.
+(2) Jeder Stimmberechtigte hat nur eine Stimme; er darf in den Stimmlisten (§ 6) nur einmal eingetragen sein.
+(3) Für die Teilnahme an der Volkabstimmung und die Ausübung des Stimmrechtes mittels Stimmkarte sind im übrigen die Bestimmungen der §§ 39 bis 41, des § 42 Abs. 1, 2 und 4 und des § 43 der Nationalrats-Wahlordnung 1971 sinngemäß mit der Maßgabe anzuwenden, daß die Stimmkarten nicht als Briefumschlag herzustellen, sondern auf einfachem Papier zu drucken sind. (BGBl. Nr. 230/1972, Art. I Z 3)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12007717","since":"1973-02-28"} -->
+
+§ 6. (1) Nach Anordnung der Volksabstimmung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) herzustellen.
+(2) Zunächst ist über allfällige, nach den Bestimmungen des Wählerevidenzgesetzes 1970, BGBl. Nr. 60, in der Fassung des Bundesgesetzes BGBl. Nr. 289/1971 am Stichtage (§ 2 Abs. 1) anhängige Einsprüche und Berufungen unter Beobachtung der in den §§ 32 bis 35 der Nationalrats-Wahlordnung 1971 für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag einlangende Einsprüche sind nicht mehr zu berücksichtigen. (BGBl. Nr. 230/1972, Art. I Z 4)
+(3) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
+- a) die am Stichtag in der Wählerevidenz der Gemeinde als wahl- und stimmberechtigt eingetragen waren;
+- b) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs(Berufungs)verfahrens festgestellt wurde.
+(4) Die Stimmlisten müssen spätestens am einundzwanzigsten Tage nach dem Stichtage fertiggestellt sein.
+(5) In Gemeinden mit mehr als 1000 Einwohnern sind den im Nationalrat vertretenen Parteien auf ihr Verlangen Abschriften der Stimmlisten gegen Ersatz der Kosten auszufolgen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12007718","since":"1973-02-28"} -->
+
+§ 7. (1) Am vierzehnten Tage vor dem Tage der Volksabstimmung ist die im § 2 vorgesehene Kundmachung vom Bürgermeister in allen Gemeinden ortsüblich, jedenfalls aber auch durch öffentlichen Anschlag zu verlautbaren.
+(2) Der Kundmachung ist, wenn es sich um eine Volksabstimmung nach Art. 43 oder 44 des Bundes-Verfassungsgesetzes in der Fassung von 1929 handelt, beizufügen, daß die Einsichtnahme in den Gesetzesbeschluß in einem allgemein zugänglichen Amtsraume jedem Stimmberechtigten durch zehn Tage innerhalb bestimmter Tagesstunden, die nicht unter vier Stunden bemessen sein dürfen, gestattet ist. Bei der Festsetzung der für die Einsichtnahme bestimmten Stunden ist darauf Bedacht zu nehmen, daß den Stimmberechtigten außerhalb ihrer normalen Arbeitszeit die Einsicht ermöglicht wird. In größeren Gemeinden oder Gemeinden mit weit auseinanderliegenden Ortsteilen (Streulage) hat die Auflegung an mehreren Stellen zu erfolgen. Wenn Amtsräume nicht zur Verfügung stehen, kann die Einsichtnahme auch in anderen Räumen stattfinden; es ist jedoch Vorsorge zu treffen, daß den Stimmberechtigten der Zutritt in diese Räume gewahrt wird. In Wien hat die Auflegung wenigstens bei jedem Magistratischen Bezirksamte zu erfolgen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12007719","since":"1973-02-28"} -->
+
+§ 8. Für das Abstimmungsverfahren, das nach den in der Nationalrats-Wahlordnung 1971 vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 55 bis 69, des § 70 Abs. 1 erster und zweiter Satz, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74 der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten) sinngemäß anzuwenden, der § 63 jedoch mit der Maßgabe, daß Abstimmungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können und daß auch Stimmberechtigte, die ihre Stimme auf Grund von Stimmkarten abgeben, vom Wahlleiter neben dem Stimmkuvert einen amtlichen Stimmzettel erhalten.
+(BGBl. Nr. 230/1972, Art. I Z 5)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12007720","since":"1973-02-28"} -->
+
+§ 9. (1) Die Abstimmung erfolgt mittels amtlichen Stimmzettels, der ein Ausmaß von ungefähr 6 ½ bis 7 ½ cm in der Breite und 9 ½ bis 10 ½ cm in der Länge aufzuweisen hat. Der amtliche Stimmzettel darf nur auf Anordnung der Hauptwahlbehörde hergestellt werden.
+(2) Bei Volksabstimmungen auf Grund des Art. 43 oder 44 des Bundes-Verfassungsgesetzes in der Fassung von 1929 hat der amtliche Stimmzettel die Frage zu enthalten, ob der Gesetzesbeschluß, über den die Volksabstimmung erfolgt und der am Stimmzettel zu bezeichnen ist, Gesetzeskraft erlangen soll. Außerdem hat der Stimmzettel links unter der Frage das Wort “ja” und daneben einen Kreis, rechts unter der Frage hingegen das Wort “nein” und daneben einen Kreis zu enthalten (Muster Anlage 2).
+(3) Handelt es sich um eine Volksabstimmung auf Grund des Art. 60 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929, so hat der amtliche Stimmzettel die Frage “Soll der Bundespräsident abgesetzt werden?” und darunter die Worte “ja” und “nein”, jedes mit einem Kreis, in der im Abs. 2 festgelegten Anordnung zu enthalten (Muster Anlage 3).
+(4) Finden an einem Abstimmungstage zwei oder mehrere Volksabstimmungen statt (§ 3), so hat der amtliche Stimmzettel für jede dieser Volksabstimmungen die nach den vorstehenden Absätzen erforderlichen Angaben in der dort festgelegten Anordnung zu enthalten. Der amtliche Stimmzettel kann in diesem Falle nach Notwendigkeit ein Vielfaches des im Abs. 1 festgelegten Ausmaßes aufweisen. Die den Gegenstand der einzelnen Volksabstimmungen bildenden Fragen sind hiebei mit fortlaufenden arabischen Ziffern zu versehen (Muster Anlage 4).
+(5) Die Hauptwahlbehörde hat die amtlichen Stimmzettel den Sprengelwahlbehörden in Wien über die Kreiswahlbehörde, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaften und Gemeinden, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Stimmberechtigten im Bereiche der Wahlbehörde, zusätzlich einer Reserve von 15 v.H. zu übermitteln. Eine weitere Reserve von 15 v. H. ist den Bezirksverwaltungsbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Abstimmungstage zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt. (BGBl. Nr. 230/1972, Art. I Z 6)
+(6) Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 3000 S, im Falle der Uneinbringlichkeit mit Arrest von zwei Wochen zu bestrafen. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden ohne Rücksicht darauf, wem sie gehören. (BGBl. Nr. 230/1972, Art. I Z 6)
+(7) Der Strafe nach Abs. 6 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Volksabstimmung bestimmt sind, auf irgendeine Weise kennzeichnet.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12007721","since":"1973-02-28"} -->
+
+§ 10. (1) Zur Stimmabgabe darf nur der vom Wahlleiter gleichzeitig mit dem Stimmkuvert dem Stimmberechtigten übergebene amtliche Stimmzettel verwendet werden.
+(2) Der Stimmzettel ist gültig ausgefüllt, wenn aus ihm der Wille des Abstimmenden eindeutig zu erkennen ist. Dies ist der Fall, wenn der Abstimmende am Stimmzettel in einem der neben den Worten “ja” oder “nein” vorgedruckten Kreise ein liegendes Kreuz oder ein sonstiges Zeichen mit Tinte, Farbstift oder Bleistift anbringt, aus dem unzweideutig hervorgeht, ob er die zur Abstimmung gelangte Frage mit “ja” oder mit “nein” beantwortet. Der Stimmzettel ist aber auch dann gültig ausgefüllt, wenn der Wille des Abstimmenden auf andere Weise, zum Beispiel durch Anhaken oder Unterstreichen der Worte “ja” oder “nein”, oder durch sonstige entsprechende Bezeichnung eindeutig zu erkennen ist.
+(3) Enthält ein Stimmkuvert mehrere amtliche Stimmzettel, so zählen sie für einen gültigen, wenn
+- 1. in allen Stimmzetteln die bei der Volksabstimmung gestellte Frage in gleicher Weise mit “ja” oder “nein” beantwortet wurde, oder
+- 2. neben einem gültig ausgefüllten amtlichen Stimmzettel die übrigen amtlichen Stimmzettel entweder unausgefüllt sind oder ihre Gültigkeit gemäß § 11 Abs. 4 nicht beeinträchtigt ist.
+(4) Sonstige, nichtamtliche Stimmzettel, die sich neben einem gültig ausgefüllten amtlichen Stimmzettel im Stimmkuvert befinden, beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12007722","since":"1973-02-28"} -->
+
+§ 11. (1) Der Stimmzettel ist ungültig, wenn
+- 1. ein anderer als der amtliche Stimmzettel zur Abgabe der Stimme verwendet wurde, oder
+- 2. der Stimmzettel durch Abreißen eines Teiles derart beeinträchtigt wurde, daß aus ihm nicht unzweideutig hervorgeht, ob der Abstimmende mit „ja“ oder mit „nein“ gestimmt hat, oder
+- 3. überhaupt keine Kennzeichnung des Stimmzettels vorgenommen wurde, oder
+- 4. die zur Abstimmung gelangte Frage sowohl mit „ja“ als auch mit „nein“ beantwortet wurde, oder
+- 5. aus den vom Stimmberechtigten angebrachten Zeichen oder der sonstigen Kennzeichnung nicht unzweideutig hervorgeht, ob er mit „ja“ oder „nein“ stimmen wollte.
+(2) Gelangen an einem Abstimmungstage mehrere Volksabstimmungen zur Durchführung, so ist bei der Beurteilung der Gültigkeit und Ungültigkeit der Stimmzettel so vorzugehen, als ob es sich bei jeder der im Stimmzettel enthaltenen Fragen um einen gesonderten Stimmzettel handeln würde.
+(3) Leere Stimmkuverts zählen als ungültige Stimmzettel.
+(4) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln außer zur Bezeichnung des Wortes „ja“ oder „nein“ angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Stimmkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12007723","since":"1973-02-28"} -->
+
+§ 12. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit im § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 88, des § 89 Abs. 1, des § 90 Abs. 1, 3 und 4, des § 93 Abs. 1 erster Satz und Abs. 2, des § 95 Abs. 1, des § 96 Abs. 1, des § 98 Abs. 1 bis 4, des § 99 und des § 100 Abs. 2 der Nationalrats-Wahlordnung 1971 sinngemäß mit der Maßgabe anzuwenden, daß von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden. (BGBl. Nr. 230/1972, Art. I Z 7)
+(2) Werden an einem Abstimmungstage zwei oder mehrere Volksabstimmungen durchgeführt, so findet die Stimmenzählung getrennt für jede Volksabstimmung statt. In diesem Falle sind die nach der Nationalrats-Wahlordnung vorgeschriebenen Niederschriften für jede Volksabstimmung getrennt anzulegen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12007724","since":"1973-02-28"} -->
+
+§ 13. (1) Die Gemeindewahlbehörden (Sprengelwahlbehörden) und die Kreiswahlbehörden, letztere auf Grund der Berichte der Gemeindewahlbehörden, haben nach Beendigung der Abstimmungshandlung, gegebenenfalls getrennt für jede Volksabstimmung, ungesäumt für ihren Bereich festzustellen:
+- a) die Summe der Stimmberechtigten laut Stimmlisten,
+- b) die Summe der abgegebenen gültigen und ungültigen Stimmen,
+- c) die Summe der abgegebenen ungültigen Stimmen,
+- d) die Summe der abgegebenen gültigen Stimmen,
+- e) die Summe der abgegebenen gültigen auf “ja” lautenden Stimmen,
+- f) die Summe der abgegebenen gültigen auf “nein” lautenden Stimmen.
+(2) Die Kreiswahlbehörden haben ihre Ermittlungen nach Maßgabe des § 12 unverzüglich der Hauptwahlbehörde bekanntzugeben.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40255641","since":"1973-02-28"} -->
+
+§ 14. (1) Die Hauptwahlbehörde ermittelt auf Grund der Berichte der Kreiswahlbehörden in der im § 13 Abs. 1 angegebenen Weise das Gesamtergebnis der Volksabstimmung im Bundesgebiet und verlautbart das Ergebnis, gegliedert nach Wahlkreisen, im “Amtsblatt zur Wiener Zeitung”.
+(2) Innerhalb einer Woche vom Tage dieser Verlautbarung an kann die Feststellung der Hauptwahlbehörde wegen Rechtswidrigkeit des Verfahrens beim Verfassungsgerichtshof angefochten werden. Eine solche Anfechtung muß in den Wahlkreisen Burgenland, Kärnten, Salzburg, Tirol und Vorarlberg von 200, in den Wahlkreisen Oberösterreich und Steiermark von 400 und in den Wahlkreisen Niederösterreich und Wien von 500 Personen, die am Stichtag in einer Gemeinde des Wahlkreises in der Wählerevidenz eingetragen sind, unterstützt sein. Der Anfechtung, in der auch ein bevollmächtigter Vertreter namhaft zu machen ist, sind eigenhändig unterfertigte Unterstützungserklärungen anzuschließen, für die die im § 45 Abs. 2 bis 4 der Nationalrats-Wahlordnung 1971 enthaltenen Bestimmungen sinngemäß anzuwenden sind. (BGBl. Nr. 230/1972, Art. I Z 8)
+(3) Auf das Verfahren über solche Anfechtungen finden die Bestimmungen des § 68 Abs. 2, des § 69 Abs. 1 und des § 70 Abs. 1 und 4 des Verfassungsgerichtshofgesetzes 1953, BGBl. Nr. 85, sinngemäß Anwendung. Der Verfassungsgerichtshof hat in seinem Erkenntnis gegebenenfalls auch die ziffernmäßige Ermittlung der Hauptwahlbehörde richtigzustellen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12007725","since":"1973-02-28"} -->
+
+§ 15. (1) Die Hauptwahlbehörde gibt auf Grund ihrer rechtskräftigen Ermittlung oder gegebenenfalls auf Grund des Erkenntnisses des Verfassungsgerichtshofes die Zahl der mit “ja” und “nein” abgegebenen gültigen Stimmen der Bundesregierung bekannt.
+(2) Das Ergebnis der Volksabstimmung ist, unbeschadet der Bestimmungen des § 14 Abs. 1, von der Bundesregierung im Bundesgesetzblatte zu verlautbaren.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12007726","since":"1973-02-28"} -->
+
+§ 16. Die Bestimmungen des Gesetzes vom 26. Jänner 1907, RGBl. Nr. 18, betreffend strafrechtliche Bestimmungen zum Schutze der Wahl- und Versammlungsfreiheit, sind mit Ausnahme der §§ 12 und 20 sinngemäß auch für Volksabstimmungen anzuwenden. (BGBl. Nr. 230/1972, Art. I Z 9)
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12007727","since":"1973-02-28"} -->
+
+§ 17. (1) Der Beginn und Lauf einer in diesem Bundesgesetze vorgesehenen Frist wird durch Sonntage oder andere öffentliche Ruhetage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende einer Frist auf einen Samstag, auf einen Sonntag oder einen anderen öffentlichen Ruhetag, so haben die mit dem Verfahren nach diesem Bundesgesetz befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen können. (BGBl. Nr. 230/1972, Art. I Z 10 lit. a)
+(2) Die Tage des Postenlaufes werden in die Frist eingerechnet.
+(3) Soweit Termine, die in der Nationalrats-Wahlordnung 1971 festgesetzt sind, auch im Verfahren bei Volksabstimmungen zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 5 der Nationalrats-Wahlordnung 1971. (BGBl. Nr. 230/1972, Art. I Z 10 lit. b)
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12007728","since":"1973-02-28"} -->
+
+§ 18. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Volksabstimmung verbundenen Kosten von den Gemeinden zu tragen; der Bund hat den Gemeinden jedoch die bei der Durchführung der Volksabstimmung entstehenden Kosten für Papier einschließlich jener der Drucksorten zur Gänze, die übrigen Kosten zu einem Drittel, in beiden Fällen nur nach ordnungsgemäßer Nachweisung und insoweit zu ersetzen, als sie nicht bereits gemäß § 12 des Wählerevidenzgesetzes 1970 abgegolten sind. (BGBl. Nr. 230/1972, Art. I Z 11)
+(2) Ersatzfähig nach Abs. 1 sind Kosten, die für die Durchführung der Volksabstimmung unbedingt erforderlich waren. Nicht ersatzfähig sind Kosten, die den Gemeinden auch dann erwachsen wären, wenn keine Volksabstimmung stattgefunden hätte. Der Kostenersatz wird durch eine allenfalls gleichzeitig stattfindende Volksabstimmung auf Grund landesrechtlicher Bestimmungen nicht berührt.
+(3) Die Gemeinden, mit Ausnahme der Stadt Wien, haben den Anspruch auf Ersatz der Kosten binnen sechzig Tagen nach dem Abstimmungstage beim Landeshauptmann geltend zu machen, der hierüber im Einvernehmen mit der zuständigen Finanzlandesbehörde entscheidet.
+(4) Gegen die Entscheidung steht der Gemeinde innerhalb von vierzehn Tagen, von dem der Zustellung nachfolgenden Tag an gerechnet, die Berufung an den Bundesminister für Inneres offen, der im Einvernehmen mit dem Bundesminister für Finanzen entscheidet.
+(5) Ansprüche der Stadt Wien auf Ersatz der Kosten sind binnen der im Abs. 3 bezeichneten Frist unmittelbar beim Bundesminister für Inneres einzubringen, der im Einvernehmen mit dem Bundesminister für Finanzen entscheidet.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12007729","since":"1973-02-28"} -->
+
+§ 19. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12007730","since":"1973-02-28"} -->
+
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres im Einvernehmen mit den beteiligten Bundesministern und zwar hinsichtlich des § 16 im Einvernehmen mit dem Bundesminister für Justiz betraut.
+(BGBl. Nr. 230/1972, Art. II)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12007731","since":"1973-02-28"} -->
+
+**Anlage 1**
+/Dokumente/Bundesnormen/NOR12007731/hauptdokument.img1is.jpg
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12007732","since":"1973-02-28"} -->
+
+**Anlage 2**
+/Dokumente/Bundesnormen/NOR12007732/hauptdokument.img1is.png
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12007733","since":"1973-02-28"} -->
+
+**Anlage 3**
+/Dokumente/Bundesnormen/NOR12007733/hauptdokument.img1is.png
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR12007734","since":"1973-02-28"} -->
+
+**Anlage 4**
+/Dokumente/Bundesnormen/NOR12007734/hauptdokument.img1is.png
