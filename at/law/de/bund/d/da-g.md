@@ -284,6 +284,6 @@ der oder die die Interessen des wissenschaftlichen Personals gegenüber der Dire
 § 33. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12111447","since":"1996-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR12114015","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-§ 34. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für auswärtige Angelegenheiten, hinsichtlich § 4 Abs. 3 im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Kunst betraut. Mit der Vollziehung von § 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut. Mit der Vollziehung von § 24 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung von § 17 Abs. 2 ist der Bundesminister für auswärtige Angelegenheiten im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen betraut.
+§ 34. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für auswärtige Angelegenheiten, hinsichtlich § 4 Abs. 3 im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Kunst betraut. Mit der Vollziehung von § 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut. Mit der Vollziehung von § 24 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung von § 17 Abs. 2 ist der Bundesminister für auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen betraut.
