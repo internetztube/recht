@@ -179,6 +179,14 @@ language_status: "official"
 (2) Das tägliche Stillgeld beträgt für jedes Kind 2 S. Es kann durch die Satzung des Versicherungsträgers bis auf 5 S erhöht werden.
 (3) In der Krankenversicherung der Bezieher einer Rente und in der Krankenversicherung der gemäß § 9 einbezogenen Personen wird Stillgeld nicht gewährt.
 
+## § 179
+<!-- {"label":"§ 179","id":"NOR12093666","since":"1965-01-01","amended_by":"BGBl. Nr. 301/1964"} -->
+
+**Bemessungsgrundlage unter Berücksichtigung der Beitragsgrundlagen.**
+§ 179. (1) In der Unfallversicherung ist Bemessungsgrundlage, soweit sie nicht nach § 181 zu ermitteln ist, die Summe der allgemeinen Beitragsgrundlagen im letzten Jahr vor dem Eintritt des Versicherungsfalles. Dieser Summe sind die im letzten Jahr vor dem Eintritt des Versicherungsfalles angefallenen Sonderzahlungen bis zu dem sich aus § 54 Abs. 1 ergebenden Höchstbetrag zuzuschlagen, soweit für sie Sonderbeiträge fällig geworden sind. Diese Bestimmungen sind auf die gemäß § 7 Z. 3 lit. b in der Unfallversicherung Teilversicherten so anzuwenden, als ob für sie Beiträge zur Unfallversicherung wie für Vollversicherte zu entrichten wären.
+(2) Hat die Versicherung noch nicht ein Jahr, aber mindestens sechs Wochen gedauert, so ist Bemessungsgrundlage der Betrag, der sich bei entsprechender Anwendung des Abs. 1 ergeben würde, wenn die Versicherung durch ein volles Jahr bestanden hätte.
+(3) Hat die Versicherung noch nicht sechs Wochen gedauert, so ist die Bemessungsgrundlage auf Grund der Beitragsgrundlagen zu errechnen, die für Versicherte derselben Art mit ähnlicher Ausbildung in derselben Gegend zutreffen.
+
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12093667","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -729,6 +737,14 @@ language_status: "official"
 - „a) der Länder, der Bundeshauptstadt Wien, der Städte mit eigenem Statut und aller übrigen Gemeinden,“
 (2) In der Zeit vom 1. Oktober 1938 bis zum Wirksamkeitsbeginn dieses Bundesgesetzes von der Krankenversicherungsanstalt der Bundesangestellten (früher Beamten-Krankenfürsorgeanstalt) verfügte Erweiterungen des Kreises der versicherten Mitglieder und der Angehörigen der Krankenversicherungsanstalt der Bundesangestellten bleiben aufrecht.
 
+## § 488
+<!-- {"label":"§ 488","id":"NOR12094084","since":"1965-01-01"} -->
+
+**Versicherungsbeiträge.**
+§ 488. (1) In der Krankenversicherung der Bundesangestellten ist die Höhe des Beitrages mit einem Hundertsatz der Bemessungsgrundlage, höchstens mit 4,4 v. H. dieser Grundlage, durch die Satzung der Krankenversicherungsanstalt der Bundesangestellten festzusetzen. Die Bestimmungen des § 49 Abs. 2 und des § 54 Abs. 1 über die Sonderzahlungen und Sonderbeiträge sind entsprechend mit der Maßgabe anzuwenden, daß die in einem Kalenderjahr fällig werdenden Sonderzahlungen nur bis zur jeweiligen Höchstbemessungsgrundlage (Abs. 2) der Bemessung der Sonderbeiträge zugrunde zu legen sind. Die Beiträge sind so zu bemessen, daß die Einnahmen die Ausgaben der Anstalt decken. Übersteigen die Einnahmen der Anstalt die Ausgaben, so sind die Beiträge, wenn ein Betriebsfonds in der Höhe der dreifachen durchschnittlichen Monatsausgabe der letzten drei Betriebsjahre angesammelt und anzunehmen ist, daß die Einnahmen die Ausgaben auch weiterhin übersteigen werden, durch Änderung der Satzung entsprechend zu ermäßigen. Die Beiträge sind vom Versicherten und vom Dienstgeber zu gleichen Teilen zu tragen. Der Dienstgeber hat überdies zur Bestreitung von Ausgaben der erweiterten Heilbehandlung einen Zuschlag zu den Beiträgen in der Höhe von 0,4 v. H. der Bemessungsgrundlage zu entrichten. Erreichen die im vorhinein festgesetzten stehenden Bezüge der Versicherten nicht den Betrag der Mindestbemessungsgrundlage von 1000 S im Monat (Abs. 2), so hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen den Bezügen der Versicherten und dem Betrag von 1000 S entfällt, zur Gänze allein zu tragen.
+(2) In der Krankenversicherung der Bundesangestellten bilden die im vorhinein festgesetzten stehenden Bezüge der Versicherten bis zu einem Höchstausmaß von 4800 S im Monate, mindestens aber 1000 S im Monate, die Grundlage für die Bemessung der Beiträge und der Barleistungen (§§ 12 und 13 des Bundesangestellten-Krankenversicherungsgesetzes 1937). Sonderzahlungen (§ 49 Abs. 2) sind bei der Bemessung der Barleistungen in der Weise zu berücksichtigen, daß die Bemessungsgrundlage um ein Zwölftel erhöht wird. Als Monatsbezug gilt hiebei der Monatsdurchschnitt der innerhalb eines Kalenderjahres anfallenden im vorhinein festgesetzten stehenden Bezüge; die Sonderzahlungen sind bei der Ermittlung des Monatsbezuges für die Bemessung der Beiträge außer Ansatz zu lassen.
+(3) Die Fälligkeit der Sonderbeiträge wird durch die Satzung geregelt.
+
 ## § 489
 <!-- {"label":"§ 489","id":"NOR12094085","since":"1956-01-01"} -->
 
@@ -1031,51 +1047,67 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161002","since":"1964-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161006","since":"1965-01-01"} -->
 
-**Artikel II.**
-**Neubemessung der Renten (Pensionen).**
-**(Anm.: aus BGBl. Nr. 320/1963, zu BGBl. Nr. 189/1955)**
-(1) Ab 1. Jänner 1964 sind die Renten aus der Unfallversicherung, soweit sie nicht nach festen Beträgen bemessen sind, neu zu bemessen, und zwar, wenn der Versicherungsfall eingetreten ist
-| vor dem 1. Jänner 1960 | mit dem 1,060fachen, |
-| im Jahre 1960 | mit dem 1,049fachen, |
-| im Jahre 1961 | mit dem 1,019fachen |
-der nach Abs. 4 in Betracht kommenden Rente.
-Dies gilt entsprechend auch für andere Geldleistungen aus der Unfallversicherung, soweit sich deren Höhe nach der Bemessungsgrundlage (nach dem Jahresarbeitsverdienst) bemißt, sowie bei der Feststellung (Neufeststellung) von Leistungen nach dem 31. Dezember 1963. In den Fällen des § 180 Allgemeines Sozialversicherungsgesetz ist bei der Neubemessung an Stelle des Eintrittes des Versicherungsfalles von dem Zeitpunkt auszugehen, zu dem die Rente neu festgestellt wurde.
-(2) Ab 1. Jänner 1964 sind die Pensionen aus der Pensionsversicherung mit Ausnahme des Knappschaftssoldes neu zu bemessen, und zwar die Pensionen, bei denen der Stichtag liegt
-| vor dem 1. Jänner 1961 | mit dem 1,060fachen, |
-| im Jahre 1961 | mit dem 1,050fachen, |
-| im Jahre 1962 | mit dem 1,035fachen, |
-| im Jahre 1963 | mit dem 1,025fachen |
-der nach Abs. 4 in Betracht kommenden Pension.
-Für die Bemessung von Hinterbliebenenpensionen nach Pensionsempfängern ist hiebei der Faktor maßgebend, der dem Zeitraum entspricht, in den der für die Pension des verstorbenen Pensionsempfängers maßgebende Stichtag fällt.
-(3) Bei der Anwendung des Abs. 2 ist für Leistungsteile, die unter Zugrundelegung einer Bemessungsgrundlage gemäß § 239 beziehungsweise § 240 beziehungsweise § 250 Allgemeines Sozialversicherungsgesetz berechnet wurden, der Faktor maßgebend, der dem Zeitraum entspricht, in den der für die Bemessung dieser Leistungsteile maßgebende Bemessungszeitpunkt fällt.
-(4) Der Neubemessung nach den Abs. 1 und 2 ist die nach den bisherigen Vorschriften für den Monat Dezember 1963 gebührende Rente (Pension) einschließlich aller Zuschüsse, jedoch mit Ausnahme des Hilflosenzuschusses und der Ausgleichszulage, vor Anwendung von Kürzungs- und Ruhensbestimmungen zugrundezulegen. Die Neubemessung erfaßt im gleichen Ausmaß alle Renten(Pensions)bestandteile; der Kinderzuschuß zu Pensionen hat jedoch mindestens 53 S zu betragen.
-(5) Zu den neu bemessenen Renten (Pensionen) treten ein allfälliger Hilflosenzuschuß und eine allfällige Ausgleichszulage nach den hiefür geltenden Vorschriften.
-(6) Auf Grund der Neubemessung der Pensionen und auf Grund der sich aus § 292a Abs. 3 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der Fassung des Art. I Z. 13 ergebenden Änderung des Gesamteinkommens ist eine Neufeststellung der Ausgleichszulagen im Sinne des § 296 Allgemeines Sozialversicherungsgesetz nicht vorzunehmen. Die sich aus der Neubemessung der Pensionen ergebenden Mehrbeträge vermindern eine zu der Pension gebührende Ausgleichszulage.
-(7) Leistungen nach § 529 Abs. 7, 8 oder 9 Allgemeines Sozialversicherungsgesetz sind ab 1. Jänner 1964 mit dem 1,060fachen der für den Monat Dezember 1963 gebührenden Leistungsansprüche zu bemessen. Die Hälfte der neu bemessenen Leistung gilt als Grundbetrag.
-(8) Die Neubemessung ist von Amts wegen vorzunehmen. Ein schriftlicher Bescheid über die Neubemessung ist nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1964 verlangt.
+**ARTIKEL II.**
+**Neubemessung der Renten aus der Unfallversicherung.**
+**(Anm.: aus BGBl. Nr. 301/1964, zu BGBl. Nr. 189/1955)**
+(1) Ab 1. Jänner 1965 sind die Renten aus der Unfallversicherung, soweit sie nicht nach festen Beträgen bemessen sind und der Versicherungsfall vor dem 1. Jänner 1965 eingetreten ist, unter Anwendung des Vervielfältigungsfaktors nach Abs. 2 entsprechend dem Jahr, in dem der Versicherungsfall eingetreten ist, neu zu bemessen. Dies gilt entsprechend auch für andere Geldleistungen aus der Unfallversicherung, deren Höhe sich nach der Bemessungsgrundlage (nach dem Jahresarbeitsverdienst) bemißt, sowie bei der Feststellung (Neufeststellung) von Leistungen nach dem 31. Dezember 1964. In den Fällen des § 180 des Allgemeinen Sozialversicherungsgesetzes ist bei der Neubemessung an Stelle des Eintrittes des Versicherungsfalles von dem Zeitpunkt auszugehen, zu dem die Rente neu festgestellt wurde. In den Fällen des § 215 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes ist bei der Neubemessung an Stelle des Eintrittes des Versicherungsfalles von dem Todestag des Versicherten auszugehen.
+(2) Der Vervielfältigungsfaktor beträgt, wenn der Versicherungsfall eingetreten ist:
+| im Jahr | Faktor |
+| 1959 und früher | 1,2717 |
+| 1960 | 1,2679 |
+| 1961 | 1,2512 |
+| 1962 | 1,2050 |
+| 1963 | 1,1400 |
+| 1964 | 1,0833. |
+(3) Ab 1. Jänner 1965 sind die von der Allgemeinen Unfallversicherungsanstalt ausgezahlten Renten aus der Unfallversicherung, soweit sie nach festen Beträgen bemessen sind und der Versicherungsfall vor dem 1. Jänner 1965 eingetreten ist, unter Anwendung des Vervielfältigungsfaktors 1,2717 neu zu bemessen. Dies gilt entsprechend auch für die nach festen Bemessungsgrundlagen bemessenen anderen Geldleistungen sowie bei der Feststellung (Neufeststellung) von nach festen Beträgen bemessenen Leistungen nach dem 31. Dezember 1964.
+(4) Für die Neubemessung nach Abs. 1 und 3 kommt die Rente in Betracht, auf die nach den am 31. Dezember 1964 in Geltung gestandenen Vorschriften Anspruch besteht, und zwar mit Ausnahme des Kinderzuschusses und des Hilflosenzuschusses und vor Anwendung von Ruhensbestimmungen.
+(5) Auf die nach Abs. 1 und 3 neu bemessenen Renten ist § 182a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 17 dieses Bundesgesetzes anzuwenden.
+(6) Zu den neu bemessenen Renten treten ab 1. Jänner 1965 in vollem Ausmaß allfällige Kinderzuschüsse nach den hiefür geltenden Vorschriften hinzu.
+(7) Die Höhe des Hilflosenzuschusses bestimmt sich nach dem gemäß Abs. 8 jeweils gebührenden Rentenbetrag.
+(8) Der sich aus der Neubemessung der Renten ergebende Mehrbetrag gebührt ab 1. Jänner 1965 zur Hälfte und ab 1. Juli 1965 in voller Höhe.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161003","since":"1964-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161007","since":"1965-01-01"} -->
 
-**Artikel III.**
-**Übergangsbestimmungen.**
-**(Anm.: aus BGBl. Nr. 320/1963, zu BGBl. Nr. 189/1955)**
-(1) Die Tierärztekammern haben bis 29. Februar 1964 den örtlich zuständigen Gebietskrankenkassen Verzeichnisse aller ihrer Pflichtmitglieder, die im Sprengel der einzelnen Gebietskrankenkassen ihren Wohnsitz haben, nach dem Stande vom 1. Jänner 1964 zu übergeben.
-(2) Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Kranken- und Unfallversicherung einbezogen werden und die am 1. Jänner 1964 bei einem Versicherungsunternehmen vertragsmäßig kranken- oder unter Einschluß der Arbeitsunfälle unfallversichert sind, können den Versicherungsvertrag bis 30. Juni 1964 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
-(3) Die Bestimmungen des Art. I Z. 8 und 9 sind auf Antrag auch auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1955 liegt. In den Fällen, in denen der Antrag bis 31. Dezember 1964 gestellt wird, gebührt die Leistung beziehungsweise die Erhöhung der Leistung ab 1. Jänner 1964, sonst ab dem auf die Antragstellung folgenden Monatsersten.
-(4) Die Bestimmungen des Art. I Z. 17 gelten auch in den Fällen, in denen der Entschädigungsbetrag vor dem 1. Jänner 1964 freiwillig anerkannt oder rechtskräftig zugesprochen wurde, mit der Maßgabe, daß Zeiten der Untersuchungshaft oder Strafhaft, soweit sie nach dem Zeitpunkt liegen, ab dem von der betreffenden Versichertengruppe erstmals Beiträge entrichtet werden konnten, nur dann als Beitragszeiten gelten, wenn die Beiträge für diese Zeiten unter entsprechender Anwendung des § 48 des Allgemeinen Sozialversicherungsgesetzes nachentrichtet werden. Die Beiträge gelten als wirksam entrichtet, wenn sie bis zum 31. Dezember 1964 an den zuständigen Versicherungsträger eingezahlt werden.
+**ARTIKEL III.**
+**Neubemessung der Pensionen aus der Pensionsversicherung.**
+**(Anm.: aus BGBl. Nr. 301/1964, zu BGBl. Nr. 189/1955)**
+(1) Ab 1. Jänner 1965 sind die Pensionen aus der Pensionsversicherung mit Ausnahme des Knappschaftssoldes unter Anwendung des Vervielfältigungsfaktors nach Abs. 2 entsprechend dem Jahr, in dem der Stichtag liegt, beziehungsweise der Versicherungsfall eingetreten ist, neu zu bemessen.
+(2) Der Vervielfältigungsfaktor beträgt, wenn der Stichtag liegt beziehungsweise der Versicherungsfall eingetreten ist
+| im Jahr | Faktor |
+| 1959 und früher | 1,090 |
+| 1960 | 1,087 |
+| 1961 | 1,086 |
+| 1962 | 1,078 |
+| 1963 | 1,053 |
+| 1964 | 1,019. |
+Für die Neubemessung von Hinterbliebenenpensionen nach Pensionsempfängern ist hiebei der Faktor maßgebend, der dem Zeitraum entspricht, in den der für die Pension des verstorbenen Pensionsempfängers maßgebende Stichtag fällt.
+(3) Für die Neubemessung nach Abs. 1 kommt die Pension in Betracht, auf die nach den am 31. Dezember 1964 in Geltung gestandenen Vorschriften Anspruch besteht, und zwar mit Ausnahme des Kinderzuschusses, des Hilfslosenzuschusses und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Die Neubemessung erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
+(4) Die Bestimmungen des § 264 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 23 dieses Bundesgesetzes gelten ab 1. Jänner 1965 auch für die im Abs. 1 erfaßten Witwenpensionen nach § 258 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes.
+(5) Zu den neu bemessenen Pensionen treten ab 1. Jänner 1965 in vollem Ausmaß allfällige Kinderzuschüsse nach den hiefür geltenden Vorschriften mit der Maßgabe hinzu, daß der Kinderzuschuß mindestens 58 S zu betragen hat.
+(6) Die Höhe des Hilfslosenzuschusses bestimmt sich nach § 105a des Allgemeinen Sozialversicherungsgesetzes, unter Bedachtnahme auf die im Art. I Z. 13 lit. a dieses Bundesgesetzes verfügte Änderung.
+(7) Hinterbliebenenpensionen nach Pensionsberechtigten, deren Pension neu zu bemessen ist, sind, wenn der Tod des Pensionsberechtigten in der Zeit vom 2. Dezember 1964 bis 30. Juni 1965 eintritt, von der Pension zu berechnen, die dem Verstorbenen am 1. Juli 1965 gebührt hätte.
+(8) Leistungen nach § 529 Abs. 7, 8 oder 9 des Allgemeinen Sozialversicherungsgesetzes sind ab 1. Jänner 1965 mit dem 1,09fachen der für den Monat Dezember 1964 gebührenden Leistungsansprüche zu bemessen. Die Hälfte der neu bemessenen Leistung gilt als Grundbetrag.
+(9) Der sich aus der Anwendung der Abs. 1, 4, 6 und 8 ergebende Mehrbetrag gebührt ab 1. Jänner 1965 zur Hälfte und ab 1. Juli 1965 in voller Höhe.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161004","since":"1964-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161008","since":"1965-01-01"} -->
 
-**Artikel IV.**
-**Schlußbestimmungen.**
-**(Anm.: aus BGBl. Nr. 320/1963, zu BGBl. Nr. 189/1955)**
-(1) Die auf Grund der Bestimmungen des Art. I Z. 12 und 13 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
-(2) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955) ist für das Jahr 1964 nicht zu leisten.
-(3) Die Allgemeine Unfallversicherungsanstalt hat am 15. April 1964 der Pensionsversicherungsanstalt der Arbeiter einen Betrag von 194,5 Millionen Schilling und der Versicherungsanstalt des österreichischen Bergbaues einen Betrag von 5,5 Millionen Schilling zu überweisen.
+**ARTIKEL IV.**
+**Übergangs- und Schlußbestimmungen.**
+**(Anm.: aus BGBl. Nr. 301/1964, zu BGBl. Nr. 189/1955)**
+(1) Auf Grund der Neubemessung der Rente (Pension) nach den Art. II und III ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 des Allgemeinen Sozialversicherungsgesetzes nicht vorzunehmen. Die sich gemäß Art. II Abs. 8 und Art. III Abs. 9 ergebenden Mehrbeträge vermindern eine zu der Pension gebührende Ausgleichszulage.
+(2) Die Neubemessung der Leistungen nach den Art. II und III ist von Amts wegen vorzunehmen. Ein schriftlicher Bescheid über die Neubemessung ist nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1965 verlangt.
+(3) Die Erhöhung des Gesamteinkommens, die sich aus der Anrechnung der im § 292 Abs. 2 lit. i und k des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1964 in Geltung gestandenen Fassung angeführten Pensionserhöhungen ergibt, vermindert eine zur Pension gebührende Ausgleichszulage jeweils nur bis zur Höhe jeder nach dem 31. Dezember 1964 wirksam werdenden gesetzlichen Änderung des Richtsatzes.
+(4) Die auf Grund der Bestimmungen des Art. I Z. 24 und 25 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+(5) Die auf Grund der Bestimmungen des § 292a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 13 der 13. Novelle, BGBl. Nr. 320/1963, eingetretene Minderung des Gesamteinkommens bewirkt ab 1. Jänner 1964 auch in den Fällen eine entsprechende Erhöhung der Ausgleichszulage, in denen eine Neufeststellung der Ausgleichszulage unter Bedachtnahme auf § 296 des Allgemeinen Sozialversicherungsgesetzes nicht vorzunehmen war.
+(6) Abs. 5 gilt ab 1. Jänner 1965 entsprechend für die auf Grund der Bestimmungen des § 292a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 25 dieses Bundesgesetzes eintretende Minderung des Gesamteinkommens.
+(7) Für die am 31. Dezember 1964 nach § 17 des Allgemeinen Sozialversicherungsgesetzes Weiterversicherten und die gemäß § 515 Abs. 1 Z. 2 des genannten Gesetzes als Weiterversicherte geltenden Personen kann die Beitragsgrundlage auf Antrag bis auf 4800 S monatlich erhöht werden. Die Erhöhung ist nur zulässig, wenn der Versicherte ein der beantragten höheren Beitragsgrundlage entsprechendes Gesamteinkommen nachweist. Sie wird mit dem der Antragstellung folgenden Monatsersten wirksam. Ein solcher Antrag kann nur bis längstens 31. Dezember 1965 bei sonstigem Ausschluß gestellt werden.
+(8) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Jahr 1965 nicht zu leisten.
+(9) Der Hauptverband der österreichischen Sozialversicherungsträger hat die bis zum 1. Jänner 1965 von den Betriebskrankenkassen an den Ausgleichsfonds der Krankenversicherungsträger (§ 447a des Allgemeinen Sozialversicherungsgesetzes) entrichteten Beiträge zuzüglich einer Verzinsung von 4 v. H. bis zum 31. März 1965 aus dem Ausgleichsfonds an die einzelnen Betriebskrankenkassen zurückzuzahlen.
+(10) Die Allgemeine Unfallversicherungsanstalt hat am 15. April 1965 der Pensionsversicherungsanstalt der Arbeiter einen Betrag von 194,5 Millionen Schilling und der Versicherungsanstalt des österreichischen Bergbaues einen Betrag von 5,5 Millionen Schilling zu überweisen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160993","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -1202,6 +1234,34 @@ In den Fällen, in denen der Antrag bis 31. Dezember 1962 gestellt wird, gebühr
 | ab Jänner 1947 | 60 S, |
 | wenn in den Unterlagen die Beitragsklasse K vorgemerkt ist, für die Zeit bis Dezember 1946 | 150 S, |
 | ab Jänner 1947 | 100 S. |
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR12094191","since":"1965-01-01"} -->
+
+**Anlage 5**
+**Aufwertungsfaktoren.**
+Die Aufwertung ist vorzunehmen
+| für die Jahre | mit dem Faktor |
+| 1938 und früher | 13,500 |
+| 1939 bis 1946 | 12,000 |
+| 1947 | 6,750 |
+| 1948 | 4,050 |
+| 1949 | 3,400 |
+| 1950 | 2,700 |
+| 1951 | 2,000 |
+| 1952 | 1,800 |
+| 1953 | 1,700 |
+| 1954 | 1,600 |
+| 1955 | 1,550 |
+| 1956 | 1,480 |
+| 1957 | 1,420 |
+| 1958 | 1,380 |
+| 1959 | 1,350 |
+| 1960 | 1,310 |
+| 1961 | 1,240 |
+| 1962 | 1,170 |
+| 1963 | 1,110 |
+| 1964 | 1,050 |
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR12094192","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
