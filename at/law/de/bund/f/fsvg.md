@@ -103,9 +103,10 @@ language_status: "official"
 § 22. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Bestimmungen des § 9 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der Bestimmungen des § 14 Abs. 3 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz, hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161952","since":"1982-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161953","since":"1985-01-01","amended_by":"BGBl. Nr. 114/1986"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 591/1981, zu BGBl. Nr. 624/1978)**
-Die Bestimmungen des § 12 des Freiberuflichen Sozialversicherungsgesetzes in der Fassung des Artikels I sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1981 liegt.
+**(Anm.: aus BGBl. Nr. 487/1984, zu BGBl. Nr. 624/1978)**
+(1) Personen, die am 31. Dezember 1984 der Pflichtversicherung in der Pensionsversicherung gemäß § 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegen, obgleich sie die Voraussetzungen des § 16 Z 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger erfüllt hatten, sind auf Antrag von dieser Pflichtversicherung zu befreien, wenn der Antrag bis 31. Dezember 1985 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt wird. Die Befreiung gilt rückwirkend ab 1. Jänner 1979.
+(2) Den von der Pflichtversicherung nach Abs. 1 befreiten Personen sind die von ihnen für Zeiträume nach ihrer Befreiung zur Pflichtversicherung in der Gewerblichen Selbständigen-Pensionsversicherung entrichteten Beiträge aufgewertet zu erstatten. Die Aufwertung ist mit den Aufwertungsfaktoren (§ 47 des Gewerblichen Sozialversicherungsgesetzes) vorzunehmen, die im Jahre 1985 für die Jahre festgesetzt sind, in denen die Beiträge entrichtet wurden. Mit der Erstattung der Beiträge verlieren die zurückgelegten Versicherungszeiten jegliche Wirksamkeit. Die Befreiung gemäß Abs. 1 und die Erstattung von Beiträgen sind ausgeschlossen, wenn vor ihrer Geltendmachung eine Leistung aus einer gesetzlichen Pensionsversicherung gewährt worden ist und die aufgrund einer Pflichtversicherung in der Pensionsversicherung gemäß § 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger entrichteten Beiträge auf Bestand bzw. Umfang dieses Leistungsanspruches von Einfluß waren.
