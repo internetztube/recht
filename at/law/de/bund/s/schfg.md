@@ -13,7 +13,7 @@ language_status: "official"
 # Schifffahrtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12157605","since":"1997-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40046120","since":"2003-11-22","amended_by":"BGBl. I Nr. 102/2003"} -->
 
 1. Teil
 Allgemeine Bestimmungen
@@ -21,7 +21,7 @@ Geltungsbereich
 § 1. (1) Dieses Bundesgesetz gilt für öffentliche fließende Gewässer (§ 2 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215) sowie für die in der Anlage 1 zu diesem Bundesgesetz angeführten öffentlichen Gewässer und Privatgewässer.
 (2) Dieses Bundesgesetz gilt für sonstige schiffbare Privatgewässer, soweit in den §§ 3 Abs. 2, 45 Abs. 2, 90 Abs. 2, 99 Abs. 2 und 116 Abs. 2 nichts anderes bestimmt ist.
 (3) Der 4. und 7. Teil gelten nach Maßgabe der §§ 74 bzw. 116 Abs. 1 auch für ausländische Binnengewässer.
-(4) Der 2., 6. und 7. Teil - ausgenommen die §§ 26 Abs. 3 und 4, 37 Abs. 1 und 2 sowie 38 Abs. 1 bis 3 - gelten nicht für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau.
+(4) Der 2., 6. und 7. Teil - ausgenommen die §§ 6 Abs. 2 bis 6, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3 und 135 - gelten nicht für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12158361","since":"1997-07-01"} -->
