@@ -2654,7 +2654,7 @@ Automationsunterstützte Datenverarbeitung
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40010600","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 100","id":"NOR40013573","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -2759,6 +2759,14 @@ Mit Ablauf des 31. Dezember 2003 tritt § 22 Abs. 5 in der bis zu diesem Zeitpun
 - 5. § 2a Abs. 3, § 2b Abs. 1, § 25 Abs. 3, § 26 Abs. 2 Z 4 lit. d und Abs. 3 und 5, § 29a Abs. 4, § 29b Abs. 2, § 36 Abs. 1 und 2, § 52 Abs. 7, § 52b Abs. 1 Z 2, § 57 Abs. 4, § 58 Abs. 6, § 59 Abs. 2, § 66 Abs. 3, § 78a Abs. 3, § 87 Abs. 2 und § 96 Abs. 1 und 2 mit 1. April 2000,
 - 6. § 26 Abs. 11 mit 1. September 2000,
 - 7. § 3 Abs. 3, die §§ 28b und 33a samt Überschriften und § 57 Abs. 7 sowie die Aufhebung der §§ 28a und 28c samt Überschriften mit 1. Jänner 2001.
+(29) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten in Kraft:
+  - 1. a) § 96a samt Überschrift (einschließlich seiner Anführung im Inhaltsverzeichnis) und
+  - b) § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 41 Abs. 1, § 44, § 54, § 56, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 74 Abs. 2, § 78a Abs. 1, § 80 und § 95 Abs. 1 bis 2 in der Fassung des Art. 48 Abschnitt 48.1 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Jänner 2001,
+- 2. § 41 Abs. 4, § 44e samt Überschrift (einschließlich seiner Anführung im Inhaltsverzeichnis) und § 45 Abs. 2 sowie die Aufhebung des § 45 Abs. 3 durch das in der Einleitung angeführte Bundesgesetz mit 1. September 2001,
+  - 3. a) § 22 Abs. 1 und 2, § 29f Abs. 3, § 44a Abs. 2 bis 9, § 44b Abs. 1 und 2, § 44c Abs. 1, § 54e Abs. 1, § 56e Abs. 1, § 58 Abs. 1 und 5 und § 73 Abs. 2 und
+  - b) § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 41 Abs. 1, § 44, § 54, § 56, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 74 Abs. 2 und § 95 Abs. 1 bis 2 in der Fassung des Art. 48 Abschnitt 48.2 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Jänner 2002.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
