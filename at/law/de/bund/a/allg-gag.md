@@ -209,11 +209,11 @@ language_status: "official"
 (2) Wenn sich im Laufe des Richtigstellungsverfahrens (§§ 35 ff.) herausstellt, daß Bestandteile eines Grundbuchskörpers in unzulässiger Weise verschieden belastet sind, so ist er von Amts wegen in so viele Grundbuchskörper zu zerlegen, als sich Belastungsgruppen ergeben.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40277819","since":"1930-04-07"} -->
+<!-- {"label":"§ 32","id":"NOR12023738","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
 
 § 32. (1) In die Grundbuchseinlagen der Liegenschaften, die schon in einem Grundbuch eingetragen waren, sind die diese Liegenschaften betreffenden Eintragungen aufzunehmen, soweit sie aus dem Grundbuche selbst, durch urschriftlich oder in beglaubigter Abschrift vorliegende Grundbuchsauszüge, Gerichtsbeschlüsse oder Urkunden, auf Grund deren eine bücherliche Eintragung erfolgte, oder in anderer Weise nachgewiesen sind und durch das Ergebnis der Erhebungen keine Änderung erfahren haben.
 (2) Gegenstandslose, unvollständige oder unverständliche Eintragungen sowie Eintragungen, die ihrem Gegenstande nach offenbar den Vorschriften des allgemeinen Grundbuchsgesetzes nicht entsprechen, sind nicht aufzunehmen. Das gleiche gilt von den bereits gelöschten Eintragungen, es sei denn, daß sie für das Bestehen, für den Rang, für die Übersichtlichkeit oder für die Verständlichkeit bestehender Eintragungen von Bedeutung sind, ferner von Hypothekarforderungen, bei denen die Bedingungen der Amortisation (§ 118 G. B. G.) gegeben sind, wenn der Verpflichtete dies rechtzeitig beantragt.
-(3) Rechte und Tatsachen, die sich aus Urkunden ergeben, die zum Zwecke des Erwerbes dinglicher Rechte an nicht verbücherten Liegenschaften hinterlegt wurden, sind in die Grundbuchseinlagen von Amts wegen einzutragen, soweit sie dem zur Zeit des Einlangens maßgebenden Grundbuchsstand entsprechen, durch das Ergebnis der Erhebungen keine Änderung erfahren haben und sich kein früher unbekanntes Hindernis hinsichtlich persönlicher Beschränkungen der bei der Eintragung beteiligten Personen ergibt. Eine weitere Prüfung im Sinne des § 94, Z. 2 bis 4, G.B.G. findet hiebei nicht statt. Für den Rang ist das Einlangen des Antrages auf Hinterlegung maßgebend.
+(3) Rechte und Tatsachen, die sich aus Urkunden ergeben, die zum Zwecke des Erwerbes dinglicher Rechte an nicht verbücherten Liegenschaften hinterlegt wurden, sind in die Grundbuchseinlagen von Amts wegen einzutragen, soweit sie dem zur Zeit des Einlangens maßgebenden Grundbuchsstand entsprechen, durch das Ergebnis der Erhebungen keine Änderung erfahren haben und sich kein früher unbekanntes Hindernis hinsichtlich persönlicher Beschränkungen der bei der Eintragung beteiligten Personen ergibt. Eine weitere Prüfung im Sinne des § 94 Abs. 1 Z 2 bis 4 GBG 1955 findet hiebei nicht statt. Für den Rang ist das Einlangen des Antrages auf Hinterlegung maßgebend.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12023739","since":"1930-04-07"} -->
@@ -354,9 +354,9 @@ language_status: "official"
 § 55. Anmeldungen oder Widersprüche, die nach Ablauf der für deren Anbringung bestimmten Ediktalfrist einlangen, sind von Amts wegen zurückzuweisen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40277820","since":"1930-04-07"} -->
+<!-- {"label":"§ 56","id":"NOR12023762","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
 
-§ 56. Wird eine Anmeldung oder ein Widerspruch im Richtigstellungsverfahren zurückgewiesen, so ist die Abweisung anzumerken. Die Bestimmungen der §§ 131 ff. G.B.G. sind anzuwenden.
+§ 56. Wird eine Anmeldung oder ein Widerspruch im Richtigstellungsverfahren zurückgewiesen, so ist die Abweisung anzumerken. Die Bestimmungen der §§ 127 ff. GBG 1955 sind anzuwenden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12023763","since":"1930-04-07"} -->
@@ -387,9 +387,9 @@ language_status: "official"
 § 61. Bei Berechnung der in diesem Gesetze vorgesehenen Fristen dürfen Ferial-, Sonn- oder Feiertage sowie diejenigen Tage, während welcher eine bei dem Grundbuchsgerichte zu überreichende Schrift sich auf der Post befand, nicht abgerechnet werden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40277821","since":"1930-04-07"} -->
+<!-- {"label":"§ 62","id":"NOR12023768","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
 
-§ 62. Die Anfechtung der in den §§ 24, 25 und 31 bezeichneten Beschlüsse des mit der Anlegung des Grundbuches betrauten Richters, ferner die Anfechtung der Beschlüsse im Richtigstellungsverfahren richtet sich nach den Grundsätzen des Verfahrens außer Streitsachen. Für die Anfechtung sonstiger Beschlüsse, die nach Eröffnung des neuen Grundbuches gefaßt werden und sich auf die in diesem Gesetze geregelten Angelegenheiten beziehen, gelten die Bestimmungen der §§ 126 ff. G.B.G.
+§ 62. Die Anfechtung der in den §§ 24, 25 und 31 bezeichneten Beschlüsse des mit der Anlegung des Grundbuches betrauten Richters, ferner die Anfechtung der Beschlüsse im Richtigstellungsverfahren richtet sich nach den Grundsätzen des Verfahrens außer Streitsachen. Für die Anfechtung sonstiger Beschlüsse, die nach Eröffnung des neuen Grundbuches gefaßt werden und sich auf die in diesem Gesetze geregelten Angelegenheiten beziehen, gelten die Bestimmungen der §§ 122 ff. GBG 1955.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12023769","since":"1930-04-07"} -->
