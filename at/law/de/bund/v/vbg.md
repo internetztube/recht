@@ -2961,6 +2961,12 @@ Lehrer an Akademien für Sozialarbeit
 § 92a. (1) § 248b Abs. 1 bis 3 BDG 1979 ist auf Vertragslehrer der Entlohnungsgruppen l 2, l 1 und l pa an Akademien für Sozialarbeit anzuwenden.
 (2) Der Rechtsträger des Fachhochschul-Studienganges hat dem Bund den dem Ausmaß der Verwendung des Vertragslehrers am Fachhochschul-Studiengang entsprechenden Aktivitätsaufwand samt Nebenkosten zu erstatten.
 
+## § 92b
+<!-- {"label":"§ 92b","id":"NOR40034719","since":"2002-09-01"} -->
+
+**Entlohnungsgruppen l 2b 2 und l 2b 3**
+§ 92b. Die Entlohnungsgruppen l 2b 2 und l 2b 3 werden aufgelassen. Vertragslehrer, die am 31. August 2002 einer dieser Entlohnungsgruppen angehören und nicht mit Ablauf dieses Tages aus dem Dienstverhältnis ausscheiden, sind mit Wirksamkeit vom 1. September 2002 Vertragslehrer der Entlohnungsgruppe l 2a 1 des betreffenden Entlohnungsschemas. Auf diese Überleitung sind bei Lehrern des Entlohnungsschemas I L die Überstellungsbestimmungen des § 15 anzuwenden.
+
 ## § 92c
 <!-- {"label":"§ 92c","id":"NOR40033163","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
