@@ -501,6 +501,25 @@ Stimmberechtigung und Beschlußfassung
 §52. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes das 18. Lebensjahr vollendet haben, und an diesem Tag und am Tag der Wahl im Rahmen des Betriebes beschäftigt sind. Heimarbeiter sind nur dann wahlberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
 (2) Werden getrennte Betriebsräte gewählt, ist für die Wahlberechtigung Gruppenzugehörigkeit (§41 Abs.2 bis 4) erforderlich.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12097021","since":"1994-01-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Passives Wahlrecht**
+§ 53. (1) Wählbar sind alle Arbeitnehmer, die
+  - 1. a) österreichische Staatsbürger sind oder
+  - b) Angehörige von Staaten sind, die Vertragsparteien des EWR-Abkommens sind, und
+- 2. am Tag der Ausschreibung der Wahl das 19. Lebensjahr vollendet haben und
+- 3. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind und
+- 4. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, in der jeweils geltenden Fassung).
+(2) Bei getrennten Wahlen sind auch Angehörige der anderen Arbeitnehmergruppe wählbar.
+(3) Nicht wählbar sind:
+- 1. Der Ehegatte des Betriebsinhabers und Personen, die mit dem Betriebsinhaber bis zum zweiten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Wahl- oder Pflegekind, Wahl- oder Pflegeeltern sowie Mündel oder Vormund stehen;
+- 2. in Betrieben einer juristischen Person die Ehegatten von Mitgliedern des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist, sowie Personen, die mit Mitgliedern eines solchen Vertretungsorgans im ersten Grad verwandt oder verschwägert sind;
+- 3. Heimarbeiter.
+(4) Sind mindestens vier Betriebsratsmitglieder zu wählen, sind auch Vorstandsmitglieder und Angestellte einer zuständigen freiwilligen Berufsvereinigung der Arbeitnehmer wählbar. Mindestens drei Viertel der Betriebsratsmitglieder müssen Arbeitnehmer des Betriebes sein. Ein Vorstandsmitglied oder Angestellter einer zuständigen freiwilligen Berufsvereinigung der Arbeitnehmer kann gleichzeitig nur einem Betriebsrat angehören.
+(5) In neuerrichteten Betrieben und in Saisonbetrieben sind auch Arbeitnehmer wählbar, die noch nicht sechs Monate im Betrieb oder Unternehmen beschäftigt sind.
+(6) Als Saisonbetriebe gelten Betriebe, die ihrer Art nach nur zu bestimmten Jahreszeiten arbeiten oder die regelmäßig zu gewissen Zeiten des Jahres erheblich verstärkt arbeiten.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12097022","since":"1974-07-01"} -->
 
@@ -1141,6 +1160,21 @@ Umstände gemäß lit. a, die ihre Ursache in einem höheren Lebensalter eines A
 **Anfechtung durch den Arbeitnehmer**
 §107. In Betrieben, in denen Betriebsräte zu errichten sind, solche aber nicht bestehen, kann der betroffene Arbeitnehmer binnen einer Woche nach Zugang der Kündigung oder der Entlassung diese beim Gericht anfechten.
 
+## § 108
+<!-- {"label":"§ 108","id":"NOR12097083","since":"1994-01-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+Abschnitt 4
+Mitwirkung in wirtschaftlichen Angelegenheiten
+Wirtschaftliche Informations-, Interventions- und Beratungsrechte
+§ 108. (1) Der Betriebsinhaber hat den Betriebsrat über die wirtschaftliche Lage einschließlich der finanziellen Lage des Betriebes sowie über deren voraussichtlicher Entwicklung, über die Art und den Umfang der Erzeugung, den Auftragsstand, den mengen- und wertmäßigen Absatz, die Investitionsvorhaben sowie über sonstige geplante Maßnahmen zur Hebung der Wirtschaftlichkeit des Betriebes zu informieren; auf Verlangen des Betriebsrates ist mit ihm über diese Information zu beraten. Der Betriebsrat ist berufen, insbesondere im Zusammenhang mit der Erstellung von Wirtschaftsplänen (Erzeugung-, Investitions-, Absatz-, Personal- und anderen Plänen) dem Betriebsinhaber Anregungen und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen wirtschaftlichen Nutzen und im Interesse des Betriebes und der Arbeitnehmer die Wirtschaftlichkeit und Leistungsfähigkeit des Betriebes zu fördern. Dem Betriebsrat sind auf Verlangen die erforderlichen Unterlagen zur Verfügung zu stellen. Der Betriebsinhaber hat den Betriebsrat von der schriftlichen Anzeige gemäß § 45a Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, in der jeweils geltenden Fassung, an das zuständige Arbeitsamt unverzüglich in Kenntnis zu setzen.
+(2) In Konzernen im Sinne des § 15 des Aktiengesetzes 1965 bzw. des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung hat der Betriebsinhaber dem Betriebsrat auch über alle geplanten und in Durchführung begriffenen Maßnahmen seitens des herrschenden Unternehmens bzw. gegenüber den abhängigen Unternehmen, sofern es sich um Betriebsänderungen oder ähnlich wichtige Angelegenheiten, die erhebliche Auswirkungen auf die Arbeitnehmer des Betriebes haben, handelt, auf Verlangen des Betriebsrates Aufschluß zu geben und mit ihm darüber zu beraten.
+(2a) Die Informations- und Beratungspflicht des Betriebsinhabers gemäß Abs. 1 und 2 gilt insbesondere auch für die Fälle des Überganges, der rechtlichen Verselbständigung, des Zusammenschlusses oder der Aufnahme von Betrieben oder Betriebsteilen. Die Information hat rechtzeitig und im vorhinein zu erfolgen und insbesondere zu umfassen:
+- 1. den Grund für diese Maßnahme;
+- 2. die sich daraus ergebenden rechtlichen, wirtschaftlichen und sozialen Folgen für die Arbeitnehmer;
+- 3. die hinsichtlich der Arbeitnehmer in Aussicht genommenen Maßnahmen.
+(3) In Handelsbetrieben, Banken und Versicherungsunternehmen, in denen dauernd mindestens 30 Arbeitnehmer beschäftigt sind, in sonstigen Betrieben, in denen dauernd mindestens 70 Arbeitnehmer beschäftigt sind, sowie in Industrie- und Bergbaubetrieben hat der Betriebsinhaber dem Betriebsrat jährlich, spätestens einen Monat nach der Erstellung eine Abschrift des Jahresabschlusses und des Anhangs mit Ausnahme der Angaben des § 239 Abs. 1 Z 2 bis 4 HGB für das vergangene Geschäftsjahr zu übermitteln. Geschieht dies nicht innerhalb von sechs Monaten nach dem Ende des Geschäftsjahres, so ist dem Betriebsrat durch Vorlage eines Zwischenabschlusses oder anderer geeigneter Unterlagen vorläufig Aufschluß über die wirtschaftliche und finanzielle Lage des Betriebes zu geben. Dem Betriebsrat sind die erforderlichen Erläuterungen und Aufklärungen zu geben.
+(4) Ist im Konzern nach den §§ 244 ff des Handelsgesetzbuches vom 10. Mai 1897, RGBl. S 219, in der jeweils geltenden Fassung, ein Konzernabschluß zu erstellen, so ist der Konzernabschluß samt Konzernanhang einschließlich der erforderlichen Erläuterungen und Aufklärungen spätestens einen Monat nach der Erstellung dem Betriebsrat zu übermitteln.
+
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12097085","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
 
@@ -1373,6 +1407,23 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 (3) Die Zahl der zu wählenden Mitglieder des Jugendvertrauensrates richtet sich nach der Zahl der jugendlichen Arbeitnehmer am Tag der Wahlausschreibung; bei Berechnung dieser Zahl sind Heimarbeiter nur mitzuzählen, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden. Eine spätere Änderung der Zahl der jugendlichen Arbeitnehmer ist auf die Anzahl der Mitglieder des Jugendvertrauensrates ohne Einfluß. §65 ist sinngemäß anzuwenden.
 (4) Im Jugendvertrauensrat sollen jugendliche Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
 
+## § 126
+<!-- {"label":"§ 126","id":"NOR12097101","since":"1994-01-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+Vorbereitung und Durchführung der Wahl des Jugendvertrauensrates
+§ 126. (1) Die Tätigkeitsdauer des Jugendvertrauensrates beträgt zwei Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Jugendvertrauensrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
+(2) Zur Durchführung der Wahl des Jugendvertrauensrates hat die Jugendversammlung einen Wahlvorstand zu bestellen.
+(3) Der Wahlvorstand besteht aus zwei Arbeitnehmern, die wahlberechtigt (Abs. 4) oder wählbar (Abs. 5) sein müssen, und einem vom Betriebsrat - bei getrennten Betriebsräten vom Betriebsausschuß - entsandten Betriebsratsmitglied. Besteht im Betrieb kein Betriebsrat oder macht er von seinem Entsendungsrecht nicht oder nicht rechtzeitig Gebrauch, so besteht der Wahlvorstand aus drei wahlberechtigten oder wählbaren Arbeitnehmern; in diesem Falle können auch Vorstandsmitglieder oder Angestellte einer zuständigen freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer in den Wahlvorstand berufen werden. Mindestens zwei Mitglieder des Wahlvorstandes müssen Arbeitnehmer des Betriebes sein. In Betrieben, in denen gemäß § 125 Abs. 2 getrennt zu wählen ist, haben dem Wahlvorstand je ein wahlberechtigter oder wählbarer Arbeitnehmer aus der Gruppe der Arbeiter und aus der Gruppe der Angestellten anzugehören.
+(4) Wahlberechtigt sind alle jugendlichen Arbeitnehmer des Betriebes, die am Tag der Wahlausschreibung das 18. Lebensjahr noch nicht vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind. Heimarbeiter, die jugendliche Arbeitnehmer sind, sind nur dann wahlberechtigt, wenn sie im Sinne des § 27 Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, regelmäßig beschäftigt werden.
+(5) Wählbar sind alle Arbeitnehmer des Betriebes, die
+  - 1. a) österreichische Staatsbürger sind oder
+  - b) Angehörige von Staaten sind, die Vertragsparteien des EWR-Abkommens sind, und
+- 2. am Tag der Wahlausschreibung das 21. Lebensjahr noch nicht vollendet haben und
+- 3. am Tag der Wahl seit mindestens sechs Monaten im Betrieb beschäftigt sind und
+- 4. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Alters vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, in der jeweils geltenden Fassung).
+(6) Für die getrennte Wahl des Jugendvertrauensrates gemäß § 125 Abs. 2 sind nach der Gruppe der Arbeiter und der Gruppe der Angestellten getrennte Wahlvorschläge einzubringen. Die Wahl ist jedoch am selben Ort und zur gleichen Zeit durchzuführen.
+(7) Auf die Durchführung und Anfechtung der Wahl des Jugendvertrauensrates sind die Bestimmungen der §§ 51, 53 Abs. 2, 3, 5 und 6, 54 Abs. 1, 2, 4 und 5, 55 bis 57, 59 und 60 sinngemäß anzuwenden. Zur Anfechtung der Wahl ist auch jeder im Betrieb bestehende Betriebsrat berechtigt.
+
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12097102","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
@@ -1484,6 +1535,18 @@ Aufgaben und Befugnisse des Jugendvertrauensrates
 **Konzernjugendvertretung**
 § 131f. (1) Sind in einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung in mehr als einem Unternehmen Jugendvertrauensräte errichtet, so kann eine Konzernjugendvertretung zur Wahrnehmung der gemeinsamen wirtschaftlichen, sozialen, gesundheitlichen und kulturellen Interessen der in der Konzernjugendvertretung vertretenen jugendlichen Arbeitnehmer gebildet werden, für die §§ 88a und 88b sinngemäß gelten.
 (2) Besteht im Konzern eine Konzernvertretung, so hat die Konzernjugendvertretung ihre Aufgaben im Einvernehmen mit dieser wahrzunehmen. § 131d Abs. 2, 3 und 4 gilt sinngemäß.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR12097113","since":"1994-01-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**6. HAUPTSTÜCK**
+**VORSCHRIFTEN FÜR EINZELNE BETRIEBSARTEN**
+**Betriebe mit besonderer Zweckbestimmung und Verwaltungsstellen juristischer Personen des öffentlichen Rechts**
+§ 132. (1) Auf Unternehmen und Betriebe, die unmittelbar politischen, koalitionspolitischen, konfessionellen, wissenschaftlichen, erzieherischen oder karitativen Zwecken dienen, ferner auf Verwaltungsstellen von juristischen Personen öffentlichen Rechts und der Österreichischen Nationalbank sind die §§ 110 bis 112 nicht anzuwenden. §§ 108 und 109 Abs. 1 und 2 sind anzuwenden, soweit nicht die besondere Zweckbestimmung betroffen ist. § 109 ist jedenfalls anzuwenden, soweit es sich um Betriebsänderungen im Sinne des § 109 Abs. 1 Z 1a, 5 und 6 handelt.
+(2) Auf Unternehmen und Betriebe, die unmittelbar Zwecken der Berichterstattung oder Meinungsäußerung dienen, sind die §§ 108 bis 112 insoweit nicht anzuwenden, als es sich um Angelegenheiten handelt, die die politische Richtung dieser Unternehmen und Betriebe beeinflussen. § 109 ist jedenfalls anzuwenden, soweit es sich um Betriebsänderungen im Sinne des § 109 Abs. 1 Z 1a, 5 und 6 handelt.
+§ 99 Abs. 3 ist hinsichtlich der Einstellung von Journalisten im Sinne des Journalistengesetzes, StGBl. Nr. 88/1920, insoweit nicht anzuwenden, als diese Einstellung die politische Richtung dieses Unternehmens oder Betriebes beeinflußt.
+(3) Auf den Österreichischen Rundfunk sind die §§ 111 und 112 nicht, § 110 nach Maßgabe des Rundfunkgesetzes anzuwenden.
+(4) Auf Unternehmen und Betriebe, die konfessionellen Zwecken einer gesetzlich anerkannten Kirche oder Religionsgesellschaft dienen, sind die Bestimmungen des II. Teiles nicht anzuwenden, soweit die Eigenart des Unternehmens oder des Betriebes dem entgegensteht. Jedenfalls sind die Bestimmungen über Betriebsvereinbarungen in den Angelegenheiten des § 96 Abs. 1 Z 1, 2 und 4 sowie die §§ 108 bis 112 nicht anzuwenden auf Betriebe und Verwaltungsstellen, die der Ordnung der inneren Angelegenheiten der gesetzlich anerkannten Kirchen und Religionsgesellschaften dienen, ausgenommen jedoch § 109, soweit es sich um Betriebsänderungen im Sinne des § 109 Abs. 1 Z 1a, 5 und 6 handelt.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12097114","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
@@ -1666,6 +1729,21 @@ Verhandlung und Beschlußfassung
 
 **Zuständigkeit der Schlichtungsstelle**
 § 159. In allen Angelegenheiten, in denen das Gesetz bei Nichtzustandekommen einer Einigung über den Abschluß, die Aufhebung oder die Abänderung einer Betriebsvereinbarung die Anrufung der Schlichtungsstelle zuläßt, hat diese zwischen den Streitteilen zu vermitteln, Vorschläge zur Beilegung der Streitfragen zu erstatten und auf eine Vereinbarung der Streitteile hinzuwirken; falls erforderlich, hat sie eine Entscheidung zu fällen.
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR12097145","since":"1994-01-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+IV. TEIL
+Schluß- und Übergangsbestimmungen
+Strafbestimmungen
+§ 160. (1) Zuwiderhandlungen gegen die Bestimmungen der §§ 15, 55 Abs. 3, 89 Z 3, 99 Abs. 3, 4 und 5, 103, 104 Abs. 1, 108 Abs. 3, 109 Abs. 1 Z 1a und Abs. 1a, 115 Abs. 4 und 117 Abs. 1 bis 4 und der hiezu erlassenen Durchführungsbestimmungen sind, sofern die Tat nach anderen Gesetzen nicht einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30 000 S zu ahnden.
+(2) Verwaltungsübertretungen nach Abs. 1 sind nur zu verfolgen und zu bestrafen, wenn im Falle
+- 1. des § 55 Abs. 3 der Wahlvorstand,
+- 2. der §§ 15, 89 Z 3, 99 Abs. 3, 4 und 5, 103, 104 Abs. 1 und 117 Abs. 1 bis 4 der Betriebsrat,
+- 3. des § 108 Abs. 3 oder des § 109 Abs. 1 Z 1a und Abs. 1a das gemäß § 113 zuständige Organ der Arbeitnehmerschaft und,
+- 4. des § 115 Abs. 4 der Betriebsinhaber
+binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters, bei der zuständigen Bezirksverwaltungsbehörde einen Strafantrag stellt (Privatankläger).
+(3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes, BGBl. Nr. 172/1950, anzuwenden.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12097146","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
