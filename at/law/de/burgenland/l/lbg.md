@@ -1,0 +1,228 @@
+---
+title: "Burgenländisches Landesbezügegesetz"
+short: "Bgld. LBG"
+type: "landesrecht"
+first_published: "LGBl. Nr. 12/1998"
+source_id: "10000515"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Burgenländisches Landesbezügegesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG12007102","since":"1998-07-01"} -->
+
+Der Landtag hat beschlossen:
+**1. Abschnitt**
+**Anwendungsbereich**
+**§ 1**
+(1) Dem Landeshauptmann, dem Landeshauptmannstellvertreter, den Mitgliedern der Burgenländischen Landesregierung und des Burgenländischen Landtages sowie dem Amtsführenden Präsidenten und dem Vizepräsidenten des Landesschulrates für Burgenland gebühren Bezüge nach diesem Gesetz.
+(2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe” bezeichnet.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG12007103","since":"1998-07-01"} -->
+
+**2. Abschnitt**
+**Bezüge und Sonderzahlungen**
+**§ 2**
+**Ausgangsbetrag**
+(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt S 100.000,--.
+(2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG12007104","since":"1998-07-01"} -->
+
+**§ 3**
+**Höhe der Bezüge**
+(1) Die Bezüge betragen für
+1. den Landeshauptmann 185%,
+2. den Landeshauptmannstellvertreter 175%,
+3. ein Mitglied der Landesregierung,
+das weder Landeshauptmann
+noch Landeshauptmannstellvertreter ist 165%,
+4. den Präsidenten des Landtages (wenn
+kein weiterer Beruf mit Erwerbsabsicht
+ausgeübt wird) 135%,
+5. einen Klubobmann im Landtag
+(wenn kein weiterer Beruf mit
+Erwerbsabsicht ausgeübt wird) 125%,
+6. den Amtsführenden Präsidenten des
+Landesschulrates 105%,
+7. den Präsidenten des Landtages (wenn
+ein weiterer Beruf mit Erwerbsabsicht
+ausgeübt wird) 95%,
+8. den 2. Präsidenten und den
+3. Präsidenten des Landtages 85%,
+9. einen Klubobmann im Landtag (wenn
+ein weiterer Beruf mit Erwerbsabsicht
+ausgeübt wird) 85%,
+10. den Vizepräsidenten des Landes-
+schulrates (wenn kein weiterer Beruf
+mit Erwerbsabsicht ausgeübt wird) 65%,
+11. einen Abgeordneten zum Landtag 65%,
+12. den Vizepräsidenten des Landes-
+schulrates (wenn ein weiterer Beruf
+mit Erwerbsabsicht ausgeübt wird) 35%
+des Ausgangsbetrages nach § 2.
+(2) Hätte ein Organ gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1, gebührt ihm nur der jeweils höchste Bezug.
+(3) Der Präsident des Landtages sowie jeder Klubobmann im Landtag haben innerhalb von vier Wochen nach Übernahme der Funktion zu erklären, ob auf die weitere Ausübung eines Berufes mit Erwerbsabsicht verzichtet wird.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG12007105","since":"1998-07-01"} -->
+
+**§ 4**
+**Anfall und Einstellung der Bezüge**
+(1) Der Anspruch auf Bezüge beginnt mit dem Tag der Angelobung - beim Amtsführenden Präsidenten und beim Vizepräsidenten des Landesschulrates mit dem Tag der Bestellung - und endet mit dem Tag des Ausscheidens aus der Funktion.
+(2) Wird außer im Fall des Abs. 3 die Funktion nicht während des ganzen Monats ausgeübt, gebührt in diesem Monat für jeden Tag der Funktionsausübung nur ein Dreißigstel des Bezuges.
+(3) Scheidet ein Organ durch Tod aus seiner Funktion aus, gebührt der Bezug bis zum Ende des betreffenden Monats.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG12007106","since":"1998-07-01"} -->
+
+**§ 5**
+**Sonderzahlung**
+Außer den Bezügen gebührt dem Organ für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von einem Sechstel der Summe der Bezüge, die ihm nach diesem Gesetz für das betreffende Kalendervierteljahr tatsächlich zustehen (13. und 14. Monatsbezug).
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG12007107","since":"1998-07-01"} -->
+
+**§ 6**
+**Bezugsfortzahlung**
+(1) Organen ohne Anspruch auf die Fortsetzung einer Erwerbstätigkeit gebührt bei Beendigung ihrer Funktionsausübung eine Fortzahlung der vollen monatlichen Bezüge unter anteilsmäßiger Berücksichtigung der Sonderzahlungen.
+(2) Der Anspruch auf Bezugsfortzahlung besteht nur solange, als nicht ein Anspruch auf Geldleistungen
+- 1. für die Ausübung einer neuerlichen Funktion nach diesem Gesetz, nach vergleichbaren bundes- oder landesrechtlichen Vorschriften oder für eine Funktion im Rahmen der Europäischen Gemeinschaften,
+- 2. für eine sonstige Erwerbstätigkeit oder
+- 3. aus einer Pension
+besteht.
+(3) Die Bezugsfortzahlung gebührt
+- 1. Anspruchsberechtigten, die nach dem § 2 des Unvereinbarkeitsgesetz 1983 keinen anderen Beruf ausüben dürfen, für die Dauer von höchstens einem Jahr;
+- 2. sonstigen Anspruchsberechtigten für die Dauer von höchstens sechs Monaten.
+(4) Der Anspruch auf Bezugsfortzahlung besteht nicht, wenn ein Anspruch
+- 1. auf eine Geldleistung nach Abs. 2 Z 1 bis 3 deswegen nicht besteht, weil das Organ darauf verzichtet hat, oder
+- 2. ein Anspruch auf Pension deswegen nicht besteht, weil das Organ einen hierfür erforderlichen Antrag nicht gestellt hat.
+(5) Hat ein Anspruchsberechtigter auf Grund einer früheren Tätigkeit eine dem Abs. 1 vergleichbare Leistung nach diesem Gesetz, nach bundesrechtlichen Vorschriften, nach anderen landesrechtlichen Vorschriften oder nach Vorschriften der Europäischen Gemeinschaften erhalten, ist diese auf den nunmehr gebührenden Anspruch anzurechnen.
+(6) Im übrigen gelten die Bestimmungen dieses Gesetzes über die Bezüge auch für die Bezugsfortzahlung.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG12007108","since":"1998-07-01"} -->
+
+**§ 7**
+**Auszahlung der Bezüge und der Sonderzahlung**
+(1) Die Bezüge sind im voraus am Anfang eines jeden Monates auszuzahlen. Ist der Auszahlungstag kein Arbeitstag, sind die Bezüge und die Sonderzahlungen am vorhergehenden Arbeitstag auszuzahlen.
+(2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen.
+(3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ist der auszuzahlende Nettobetrag nicht durch 10 g teilbar, sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG12007109","since":"1998-07-01"} -->
+
+**3. Abschnitt**
+**Sonstige Ansprüche**
+**§ 8**
+**Dienstwagen**
+(1) Dem Präsidenten des Burgenländischen Landtages und den Mitgliedern der Burgenländischen Landesregierung gebührt ein Dienstwagen.
+(2) Die Anspruchsberechtigten haben für die Benützung des Dienstwagens einen monatlichen Beitrag von 1,5 % des Anschaffungspreises dieses Dienstwagens, höchstens aber von 7 % des Ausgangsbetrages nach § 2 zu leisten.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG12007110","since":"1998-07-01"} -->
+
+**§ 9**
+**Vergütungen der Aufwendungen von Mitgliedern des Burgenländischen Landtages**
+(1) Den Mitgliedern des Burgenländischen Landtages gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 6% des Ausgangsbetrages nach § 2 je Monat.
+(2) Für Mitglieder des Burgenländischen Landtages, deren Wohnsitz vom Sitz des Landtages so weit entfernt ist, daß die Anreise zum Sitz des Landtages unter Berücksichtigung der tatsächlichen Verkehrsverhältnisse länger als eine Stunde dauert, erhöht sich der Betrag nach Abs. 1 um je 3% des Ausgangsbetrages nach § 2 für jede angefangene halbe Stunde der nach den Abs. 3 und 4 ermittelten zusätzlichen Anreisedauer.
+(3) Nach der Angelobung des Mitgliedes ist mit Bescheid festzustellen, wie lange es nach den tatsächlichen Verkehrsverhältnissen im Durchschnitt zur Anreise von seinem Wohnsitz zum Landtag benötigt.
+(4) Der Ermittlung der Anreisedauer ist das für das Mitglied zeitlich günstigste Verkehrsmittel zugrunde zu legen.
+(5) Die Aufwendungen im Sinne des Abs. 1 sind bei der Landtagsdirektion spätestens drei Monate nach Ende des Kalenderjahres, in dem diese Aufwendungen entstanden sind, geltend zu machen. Verspätet geltend gemachte Aufwendungen sind der Bemessung der Vergütung nicht zugrunde zu legen. Für Aufwendungen, die in offener Frist geltend gemacht werden, ist die Vergütung in der Höhe der geltend gemachten Aufwendungen, höchstens aber bis zu dem auf das Mitglied des Burgenländischen Landtages für das betreffende Kalenderjahr entfallenden Gesamtbetrag auszuzahlen.
+(6) Ändern sich die für die Berechnung maßgebenden Verhältnisse wesentlich und auf Dauer, ist eine Neuberechnung durchzuführen. Das Mitglied des Burgenländischen Landtages hat derartige Änderungen anzuzeigen.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG12007111","since":"1998-07-01"} -->
+
+**§ 10**
+**Vergütung für Dienstreisen**
+(1) Dienstreisen
+- 1. des Landeshauptmannes, des Landeshauptmannstellvertreters und der Mitglieder der Burgenländischen Landesregierung,
+- 2. der Mitglieder des Burgenländischen Landtages im Auftrag des Präsidenten des Landtages und
+- 3. des Amtsführenden Präsidenten und Vizepräsidenten des Landesschulrates,
+sind nach den für Landesbeamte der höchsten Gebührenstufe geltenden Bestimmungen der Reisegebührenvorschrift 1955 abzugelten, soweit in Abs. 2 nicht anderes bestimmt wird.
+(2) Für die im Abs. 1 Z 1 angeführten Organe ist die Nächtigungsgebühr in der Höhe der tatsächlichen Kosten festzusetzen. Diesen Organen gebührt für Reisen im Inland keine Tagesgebühr.
+(3) Die Abs. 1 und 2 sind auf Dienstreisen insoweit nicht anzuwenden, als ihre Kosten vom Land unmittelbar getragen werden (Staatsreisen).
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG12007112","since":"1998-07-01"} -->
+
+**4. Abschnitt**
+**Pensionsversicherung**
+**§ 11**
+**Pensionsversicherungsbeitrag**
+(1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 11,75% des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an das Land zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden.
+(2) Abs. 1 und die §§ 12 und 13 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG12007113","since":"1998-07-01"} -->
+
+**§ 12**
+**Anrechnungsbetrag**
+(1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Gesetz, so hat das Land an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.
+(2) War das Organ bis zu dem im Abs. 1 angeführten Zeitpunkt nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten.
+(3) Der Anrechnungsbetrag beträgt 22,8% der Beitragsgrundlage gemäß § 11 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
+(4) Der Anrechnungsbetrag ist binnen sechs Monaten nach dem im Abs. 1 angeführten Zeitpunkt zu leisten.
+
+## § 13
+<!-- {"label":"§ 13","id":"LBG12007114","since":"1998-07-01"} -->
+
+**§ 13**
+**Anrechnung**
+Die gemäß § 12 Abs. 3 berücksichtigten vollen Monate gelten als Beitragsmonate der Pflichtversicherung im Sinne der vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften.
+
+## § 14
+<!-- {"label":"§ 14","id":"LBG12007115","since":"1998-07-01"} -->
+
+**5. Abschnitt**
+**Freiwillige Pensionsvorsorge**
+**§ 14**
+(1) Für die Mitglieder der Landesregierung und den Amtsführenden Präsidenten des Landesschulrates ist ein Betrag von 10%
+- 1. der ihnen nach den §§ 3 und 4 gebührenden Bezüge und
+- 2. der Sonderzahlungen
+in die vom jeweiligen Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufsrecht zu leisten.
+(2) Die übrigen, von Abs. 1 nicht erfaßten Organe können sich durch Erklärung zur Leistung eines Beitrages in eine von ihnen ausgewählte Pensionskasse verpflichten. Bei Abgabe einer solchen Erklärung durch das Organ
+- 1. verringern sich die ihm nach den §§ 3 und 4 gebührenden Bezüge auf zehn Elftel und
+- 2. ist für das Organ ein Beitrag von 10% der gemäß Z 1 verringerten Bezüge und Sonderzahlungen an die Pensionskasse zu leisten.
+
+## § 15
+<!-- {"label":"§ 15","id":"LBG12007116","since":"1998-07-01"} -->
+
+**6. Abschnitt**
+**Schlußbestimmungen**
+**§ 15**
+**Verzichtsverbot**
+Die Organe dürfen auf Geldleistungen nach diesem Gesetz nicht verzichten.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG12007117","since":"1998-07-01"} -->
+
+**§ 16**
+**Verfahren**
+Auf das Verfahren nach diesem Gesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
+
+## § 17
+<!-- {"label":"§ 17","id":"LBG12007118","since":"1998-07-01"} -->
+
+**§ 17**
+**Verweisungen auf andere Gesetze**
+Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
+- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
+- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 79/1997,
+- 3. Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 471/1995,
+- 4. Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der für die Landesbeamten jeweils geltenden Fassung,
+- 5. Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 64/1997.
+
+## § 18
+<!-- {"label":"§ 18","id":"LBG12007119","since":"1998-07-01"} -->
+
+**§ 18**
+**Inkrafttreten**
+(1) Dieses Gesetz tritt mit 1. Juli 1998 in Kraft.
+(2) Personen, die am 1. Juli 1998 die Funktion des Präsidenten des Landtages oder eines Klubobmannes ausüben, haben die Erklärung gemäß § 3 Abs. 3 bis längstens 31. Juli 1998 abzugeben.
