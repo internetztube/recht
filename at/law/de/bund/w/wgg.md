@@ -337,7 +337,7 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 (3) Im übrigen gilt § 15b Abs. 3 bis 7.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12154539","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR12158104","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
 
 **Aufteilungsschlüssel**
 § 16. (1) Der Anteil eines Miet- oder sonstigen Nutzungsgegenstandes an den Gesamtkosten des Hauses bestimmt sich nach dem Verhältnis der Nutzfläche des Miet- oder sonstigen Nutzungsgegenstandes zur Nutzfläche aller in Bestand oder sonstige Nutzung gegebenen oder hiezu geeigneten Wohnungen, Wohnräume und sonstigen Räumlichkeiten des Hauses, wobei Hausbesorgerwohnungen, für die kein besonderes Entgelt zu entrichten ist, außer Betracht bleiben.
@@ -347,6 +347,7 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 (5) Der gemäß Abs. 1 und 3 ermittelte (festgelegte) Anteil kann geändert werden
 - 1. durch schriftliche Vereinbarung zwischen der Bauvereinigung und allen Mietern oder sonstigen Nutzungsberechtigten,
 - 2. hinsichtlich des nach Abs. 3 festgelegten Anteils auch durch Entscheidung des Gerichts auf Antrag der Bauvereinigung oder eines Mieters oder sonstigen Nutzungsberechtigten, wenn sich der Anteil durch Vorgänge, die einer baubehördlichen Bewilligung bedürfen, oder durch Veränderung der Zuschläge oder Abstriche für werterhöhende oder wertvermindernde Unterschiede um mindestens 5 vH ändert. Der Antrag kann bis zum Ablauf eines Jahres nach Eintritt der Rechtskraft der baubehördlichen Bewilligung oder der tatsächlichen Änderung gestellt werden.
+(5a) Besteht zumindest an einer Wohnung oder sonstigen selbständigen Räumlichkeit des Hauses Wohnungseigentum (§ 1 Abs. 1 WEG 1975), so bedarf eine nach Wohnungseigentumsbegründung geschlossene Vereinbarung (Abs. 5 Z 1) auch der Zustimmung aller Wohnungseigentümer des Hauses, sofern für sie dieser Verteilungsschlüssel gemäß § 19 Abs. 1 zweiter Satz WEG 1975 maßgeblich ist.
 (6) Bei einzelnen Betriebskostenarten und bei den Kosten für gemeinschaftliche Anlagen, ausgenommen Heiz- und Warmwasserkosten, kann die Aufteilung durch schriftliche Vereinbarung zwischen der Bauvereinigung und allen Mietern oder sonstigen Nutzungsberechtigten nach dem Verhältnis der unterschiedlichen Nutzungsmöglichkeiten erfolgen. Die Heiz- und Warmwasserkosten sind, soweit nicht das Heizkostenabrechnungsgesetz, BGBl. Nr. 827/1992, in der jeweils geltenden Fassung anzuwenden ist, nach dem Verhältnis der unterschiedlichen Nutzungsmöglichkeiten aufzuteilen.
 
 ## Art. 1 § 17
@@ -428,7 +429,7 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 (4) Vereinbarungen einer Bauvereinigung, die im Zusammenhang mit der Finanzierung ihrer Baulichkeiten eingegangen werden, sind insoweit rechtsunwirksam, als sie die gemeinnützige Bauvereinigung verpflichten, von den Vorschriften zur Erfüllung ihres gesetzlichen Auftrages – insbesondere von den §§ 13 bis 20 und 23 – abzuweichen.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR12154545","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR12158107","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
 
 **Verfahren**
 § 22. (1) Über die Anträge in den im folgenden genannten Angelegenheiten entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel die Baulichkeit gelegen ist:
@@ -453,7 +454,7 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 - 2. nach Vorlage der Unterlagen nach Z. 1 ist dem Antragsteller aufzutragen, binnen sechs Monaten die behaupteten Berechnungsfehler kurz und vollständig anzugeben; gleichzeitig ist den von der Bauvereinigung genannten sowie dem Gericht sonst bekanntgewordenen übrigen Vertragspartnern im Sinne des § 13 Abs. 1 mitzuteilen, daß sie berechtigt sind, in gleicher Weise behauptete Berechnungsfehler binnen sechs Monaten anzugeben;
 - 3. sodann hat das Gericht nach Durchführung einer mündlichen Verhandlung durch gesondert anfechtbaren Beschluß die Tatsachen, über welche auf Grund der Einwendungen nach Z. 2 Beweis zu erheben ist, genau zu bezeichnen;
 - 4. nach Rechtskraft des Beschlusses nach Z. 3 ist ein zur Deckung der zur Durchführung eines Sachverständigenbeweises erforderlicher Kostenvorschuß zur Hälfte der Bauvereinigung und zur Hälfte den Parteien aufzuerlegen, die Einwendungen nach Z. 2 erhoben haben.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 800/1993)
+(3) Gilt der Verteilungsschlüssel für die Kosten für den Betrieb (§ 14 Abs. 1 und § 16) gemäß § 19 Abs. 1 zweiter Satz WEG 1975 auch für die Miteigentümer der Liegenschaft, so stehen jedem dieser Miteigentümer in den im Abs. 1 Z 7 angeführten Angelegenheiten die in Abs. 4 und 5 eingeräumten Rechte und Pflichten in gleicher Weise wie einem Mieter oder Nutzungsberechtigten zu.
 (4) Im übrigen gelten in den im Abs. 1 angeführten Verfahren die allgemeinen Bestimmungen über das Verfahren außer Streitsachen mit den im § 37 Abs. 2, Abs. 3 Z 6, 8 bis 21 und Abs. 4 sowie in den §§ 38 bis 40 MRG genannten und den folgenden Besonderheiten:
 - 1. Die Verfahren werden auf Antrag eingeleitet.
 - 2. Von Verfahren, die von einem oder mehreren Mietern oder sonstigen Nutzungsberechtigten einer Baulichkeit gegen die Bauvereinigung eingeleitet werden, hat das Gericht auch die anderen Mieter oder sonstigen Nutzungsberechtigten der Baulichkeit, deren Interessen durch die Stattgebung des Antrages unmittelbar berührt werden könnten, zu verständigen. Auch diesen Mietern oder sonstigen Nutzungsberechtigten ist Gelegenheit zur Teilnahme am Verfahren zu geben; es genügt, wenn sie zu einem Zeitpunkt, zu dem dies noch zulässig ist, Gelegenheit zu Sachvorbringen haben.
@@ -683,7 +684,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12154555","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"Art. 4","id":"NOR12158109","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -698,12 +699,15 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 - 9. § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 827/1992 tritt mit 1. Oktober 1992, § 30 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 827/1992 tritt mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
 - 10. § 1, § 7 Abs. 1, Abs. 3 Z 5 und Abs. 6, § 10 Abs. 2 und 3, § 11 Abs. 1 und 3, § 28 Abs. 7 und Abs. 8 Z 6, § 36 Abs. 1, § 36a und § 39 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 253/1993 treten mit 21. April 1993 in Kraft.
 - 11. § 2 Z 1 bis 3, § 3 Abs. 2, § 5 Abs. 2, § 6 Abs. 1 und 2, § 7 Abs. 1 und Abs. 3 Z 4a und Z 9, § 8 Abs. 3, § 9, § 9a, § 9b, § 10 Abs. 1, § 10a, § 11 Abs. 4, § 13 Abs. 2 und Abs. 2a bis 2c, § 13 Abs. 3 und Abs. 5 bis 7, § 14 Abs. 1 bis 3, Abs. 3a und Abs. 5 sowie Abs. 7 bis 9, § 14a Abs. 3, § 14b Abs. 1 und 3, § 14c Abs. 2, § 14d Abs. 1 bis 5 sowie Abs. 7 und 9, § 15a, § 15b, § 15c, § 16, § 17 Abs. 4 und 6, § 18, § 19 Abs. 1, § 20 Abs. 1 Z 1, Abs. 2 Z 1 und 2, Abs. 5 Z 3, § 21 Abs. 1 Z 1 und Abs. 4, § 22 Abs. 1 Z 2a, 6, 6a, 7, 10 und 11a, § 22 Abs. 2 und 3, § 23 Abs. 4a und 5, § 26, § 28 Abs. 8 Z 6, § 29 Abs. 5, § 33 Abs. 2, § 36a, § 39 Abs. 4a, Abs. 8 Z 1, Abs. 9, 10 und 14, § 39 Abs. 18 Z 2 bis 4, § 39 Abs. 19 und 20, § 40, Art. II, III und IV Abs. 2 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 treten mit 1. Jänner 1994 in Kraft.
+(1a) § 19 Abs. 3, § 20 Abs. 1 Z 1 lit. a und b, § 22 Abs. 4 Z 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 treten mit 1. März 1997 in Kraft.
+(1b) § 16 Abs. 5a und § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 sind für Abrechnungsperioden anzuwenden, die nach dem 31. Dezember 1997 beginnen.
+(1c) § 22 Abs. 4 Z 2 erster Satz sowie Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 sind auf Verfahren anzuwenden, die nach dem 28. Februar 1997 anhängig gemacht worden sind; auf Verfahren, die zu diesem Zeitpunkt anhängig sind, sind die bisherigen Vorschriften anzuwenden.
 (2) Mit der Vollziehung sind betraut:
 - 1. der Bundesminister für Justiz hinsichtlich des § 9a Abs. 1, des § 10a, soweit er die Rechtsunwirksamkeit von Vereinbarungen betrifft, des § 13 Abs. 4, 5 und 6, des § 14 Abs. 1 bis 6, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 15a und 15b, des § 15c Abs. 2 und 3, der §§ 16 bis 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 13, 16, 18 Z 1 bis 4 und 10 sowie Abs. 19;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 36a;
 - 3. der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich des § 30;
 - 4. die Landesregierungen, unbeschadet des Abs. 3, hinsichtlich der übrigen Bestimmungen.
-(3) Die Erlassung von Durchführungsverordnungen – ausgenommen die Verordnung gemäß § 39 Abs. 18 Z 6 – und die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG obliegt dem Bundesminister für wirtschaftliche Angelegenheiten, wobei die Verordnung gemäß § 23 Abs. 4 im Einvernehmen mit dem Bundesminister für Justiz zu erlassen ist.
+(3) Die Erlassung von Durchführungsverordnungen – ausgenommen die Verordnung gemäß § 39 Abs. 18 Z 6 – und die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG obliegt dem Bundesminister für wirtschaftliche Angelegenheiten, wobei die Verordnungen gemäß § 19 Abs. 3 und § 23 Abs. 4 im Einvernehmen mit dem Bundesminister für Justiz zu erlassen sind.
 ____________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
