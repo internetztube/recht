@@ -184,6 +184,28 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 (2) Das Verfahren zur Erlassung einer Verordnung nach Abs. 1 wird in den Fällen des Abs. 1 Z 1 auf Antrag eines Landes eingeleitet. Die Einbeziehung in die Zusatzversicherung erstreckt sich sodann auf sämtliche Mitglieder der Freiwilligen Feuerwehren (Feuerwehrverbände) des betreffenden Landes; in den Fällen des Abs. 1 Z 2 wird das Verfahren auf Antrag des österreichischen Roten Kreuzes, in den Fällen des Abs. 1 Z 3 auf Antrag der in Betracht kommenden Körperschaft (Vereinigung) eingeleitet.
 (3) Die Zusatzversicherung beginnt mit der Mitgliedschaft zu der jeweils in Betracht kommenden Körperschaft (Vereinigung), frühestens mit dem Wirksamkeitsbeginn der betreffenden Einbeziehungsverordnung. Die Zusatzversicherung endet mit dem Ende der Mitgliedschaft zu der jeweils in Betracht kommenden Körperschaft (Vereinigung).
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12093463","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**ABSCHNITT III.**
+**Versicherungsträger und ihre Zuständigkeit; Hauptverband der österreichischen Sozialverversicherungsträger.**
+**1. UNTERABSCHNITT.**
+**Träger der Versicherung und ihre Aufgaben.**
+**Träger der Krankenversicherung.**
+§ 23. (1) Träger der Krankenversicherung nach diesem Bundesgesetz sind:
+- 1. die Gebietskrankenkassen;
+- 2. die Betriebskrankenkassen;
+- 3. die Versicherungsanstalt der österreichischen Eisenbahnen;
+- 4. die Versicherungsanstalt des österreichischen Bergbaues.
+(2) Für jedes Land ist eine Gebietskrankenkasse mit der im § 26 bezeichneten sachlichen Zuständigkeit errichtet.
+(3) Als Betriebskrankenkassen bleiben die bei Wirksamkeitsbeginn dieses Bundesgesetzes für einzelne Betriebe errichteten Krankenkassen dieser Art bestehen. Das Bundesministerium für soziale Verwaltung kann eine Betriebskrankenkasse nach Anhörung der in Betracht kommenden öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber und der für die Übernahme der Versicherten in Betracht kommenden Gebietskrankenkasse (Gebietskrankenkassen) als aufgelöst erklären, wenn dies von der Generalversammlung der Betriebskrankenkasse beantragt wird oder wenn der Eintritt wesentlicher Änderungen in den Verhältnissen (Auflösung des Betriebes, Sinken der Zahl der Versicherten) oder grobe Unregelmäßigkeiten in der Gebarung die Auflösung geboten erscheinen lassen. Es hat hiebei die erforderlichen Anordnungen bezüglich des Rechts-, Vermögens- und Mitgliederüberganges zu treffen.
+(4) Die Versicherungsanstalt der österreichischen Eisenbahnen und die Versicherungsanstalt des österreichischen Bergbaues sind im Rahmen ihrer im § 26 bezeichneten sachlichen Zuständigkeit Träger der Krankenversicherung für das ganze Bundesgebiet.
+(5) Die Träger der Krankenversicherung im Sinne des Abs. 1 führen die Krankenversicherung nach den Vorschriften dieses Bundesgesetzes durch und wirken an der Durchführung der Unfallversicherung und der Pensionsversicherung nach diesem Bundesgesetz mit. Insbesondere obliegt es ihnen, für die Krankenbehandlung der Versicherten und ihrer Familienangehörigen ausreichend Vorsorge zu treffen.
+(6) Die Träger der Krankenversicherung sind berechtigt, nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften
+- a) Krankenanstalten, Heil- und Kuranstalten, Erholungs- und Genesungsheime, sonstige Einrichtungen der Krankenbehandlung und
+- b) Einrichtungen zur Feststellung des Gesundheitszustandes
+zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen; Gebietskrankenkassen, die am 30. Juni 1994 eine Krankenanstalt im Sinne des § 2 Abs. 1 Z 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, betreiben, sind ab diesem Zeitpunkt zu deren Betrieb verpflichtet. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12093465","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
@@ -3355,6 +3377,38 @@ anzugehören haben.
 
 **Genehmigung der Veränderungen von Vermögensbeständen**
 § 447. Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist. Erhaltungs- oder Instandsetzungsarbeiten, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen, fallen nicht unter die Genehmigungspflicht.
+
+## § 447b
+<!-- {"label":"§ 447b","id":"NOR12094012","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Zuschüsse aus dem Ausgleichsfonds**
+§ 447b. (1) Den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) gebühren nach Maßgabe der Abs. 2 bis 7 für ein Geschäftsjahr Zuschüsse aus dem Ausgleichsfonds, wenn in diesem Geschäftsjahr die durchschnittliche Beitragseinnahme je Pflichtversicherten die Ausgleichsgrenze (Abs. 2) nicht erreicht.
+(2) Ausgleichsgrenze ist der Durchschnitt aller Beitragseinnahmen je Pflichtversicherten, die im Rechnungsabschluß des betreffenden Geschäftsjahres bei allen beitragspflichtigen Krankenversicherungsträgern nachgewiesen sind.
+(3) Bei der Ermittlung der durchschnittlichen Beitragseinnahme je Pflichtversicherten gemäß Abs. 1 und Abs. 2 ist der sich aus der monatlichen Zählung der Pflichtversicherten ergebende Jahresdurchschnitt heranzuziehen.
+(4) In den Fällen des Abs. 1 gebührt der Zuschuß – unbeschadet der Bestimmungen der Abs. 5 und 7 – in der Höhe des Betrages, der sich durch Vervielfachung des Unterschiedsbetrages zwischen der Ausgleichsgrenze und der durchschnittlichen Beitragseinnahme je Pflichtversicherten des in Betracht kommenden Krankenversicherungsträgers mit der Zahl der bei diesem im Jahresdurchschnitt pflichtversicherten Personen ergibt.
+(5) Der Zuschuß gebührt für ein Geschäftsjahr höchstens in dem Ausmaß, das erforderlich ist, um die bei dem Krankenversicherungsträger am Ende des Geschäftsjahres vorhandenen liquiden Mittel auf ein Sechstel der Jahresaufwendungen dieses Versicherungsträgers zu erhöhen. Er gebührt überdies höchstens im Ausmaß des Betrages, um den bei dem in Betracht kommenden Krankenversicherungsträger 101 v. H. der Aufwendungen des betreffenden Geschäftsjahres die Einnahmen – ausgenommen allfällige Zuschüsse und Zuwendungen aus dem Ausgleichsfonds – übersteigen.
+(6) Als liquide Mittel im Sinne des Abs. 5 gelten die Barbestände zuzüglich der Einlagen bei Geldinstituten und 70 v. H. des Bilanzwertes der Wertpapiere abzüglich der noch nicht abgeführten, für fremde Rechnung eingehobenen Beiträge sowie der am Ende des Geschäftsjahres buchmäßig fälligen unberichtigten Versicherungsleistungen und sonstigen Verbindlichkeiten.
+(7) Die sich aus der Anwendung der Abs. 4 und 5 für ein Geschäftsjahr ergebenden Zuschüsse dürfen zusammen 20 vH der am Ende dieses Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds der Krankenversicherungsträger nicht überschreiten und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen.
+(8) Darüber hinaus gebührt Gebietskrankenkassen, die gemäß § 23 Abs. 6 zum Betrieb einer Krankenanstalt im Sinne des § 2 Abs. 1 Z 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, verpflichtet sind, ein Zuschuß, um diese erhöhte Belastung ganz oder teilweise zu decken.
+(9) Der Hauptverband hat die gemäß Abs. 1 bzw. Abs. 8 gebührenden Zuschüsse nach Vorliegen der zu ihrer Ermittlung notwendigen Unterlagen den in Betracht kommenden Krankenversicherungsträgern zu überweisen.
+
+## § 447c
+<!-- {"label":"§ 447c","id":"NOR12094013","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Zuwendungen aus dem Ausgleichsfonds**
+§ 447c. (1) Aus dem Ausgleichsfonds können Zuwendungen an die beitragspflichtigen Krankenversicherungsträger (§ 447a Abs. 3) unter Bedachtnahme auf ihre Vermögenslage gewährt werden:
+- a) um einen außerordentlichen Aufwand infolge unvorhergesehener Ereignisse (zum Beispiel Epidemien, Naturkatastrophen) ganz oder teilweise zu decken,
+- b) um eine unterschiedliche Belastung aus der Gewährung von Sachleistungen, von Maßnahmen zur Festigung der Gesundheit und zur Krankheitsverhütung sowie aus dem Betrieb eigener Gesundheitseinrichtungen ganz oder teilweise auszugleichen; eine unterschiedliche Belastung, die sich dadurch ergibt, daß mit Vertragspartnern erheblich über dem Bundesdurchschnitt liegende Honorare (Tarife) vereinbart wurden, hat hiebei außer Betracht zu bleiben;
+- c) um eine ungünstige Kassenlage ganz oder teilweise zu beheben oder
+- d) um einen Beitrag zur Erwerbung, Errichtung oder Erweiterung von Einrichtungen zur Früherkennung von Krankheiten (§§ 132a und 132b), zur Krankheitsverhütung, zur Krankenbehandlung, Zahnbehandlung, Anstaltspflege und Durchführung von Maßnahmen zur Festigung der Gesundheit zu leisten, wenn diese Einrichtungen zur Erfüllung der Aufgaben der Krankenversicherungsträger erforderlich sind.
+(Anm.: lit. e aufgehoben durch BGBl. Nr. 450/1994)
+(2) Zuwendungen dürfen an Krankenversicherungsträger nicht gewährt werden, wenn
+- a) die ungünstige Kassenlage (Abs. 1 lit. c) durch Außerachtlassung der Grundsätze einer wirtschaftlichen Verwaltung (zum Beispiel Errichtung von Verwaltungsgebäuden oder von eigenen Einrichtungen (§ 23 Abs. 6 dieses Bundesgesetzes, § 15 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes) bei ungünstiger Vermögenslage und ohne dringenden Bedarf) vom Versicherungsträger herbeigeführt oder vorwiegend dadurch verursacht wurde, daß Verwaltungsgebäude oder eigene Einrichtungen innerhalb der letzten fünf Jahre vor dem Zeitpunkt der Antragstellung auf Gewährung einer Zuwendung erworben, errichtet oder erweitert wurden oder
+- b) die Vermögenslage des Krankenversicherungsträgers so günstig ist, daß seine finanzielle Leistungsfähigkeit auch ohne Zuwendung gesichert ist.
+(3) Die Zuwendungen nach Abs. 1 sind von den Krankenversicherungsträgern beim Hauptverband unter Vorlage der erforderlichen Nachweise zu beantragen; dem Antrag ist ein Plan über die beabsichtigte Verwendung der beantragten Zuwendung beizuschließen.
+(4) Über den Antrag entscheidet der Verbandsvorstand. Die Entscheidung des Verbandsvorstandes für innerhalb eines Kalenderjahres eingelangte Anträge ist bis spätestens 30. Juni des nachfolgenden Kalenderjahres dem Bundesminister für Arbeit und Soziales zur Genehmigung vorzulegen. Bei mit Stimmenmehrheit zustande gekommenen Entscheidungen des Verbandsvorstandes ist der Beschlußausfertigung die Stellungnahme der Kontrollversammlung des Hauptverbandes anzuschließen.
+(5) Auf die Gewährung einer Zuwendung besteht kein Rechtsanspruch.
+(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 6/1968)
 
 ## § 447e
 <!-- {"label":"§ 447e","id":"NOR12094015","since":"1983-01-01"} -->
