@@ -129,20 +129,20 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 (7) Liegen zusätzliche Behinderungen vor, so ist der Pflegebedarf gemäß § 4 festzustellen. Ergibt diese Beurteilung eine höhere Einstufung, so gebührt das entsprechende Pflegegeld.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40019286","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40059696","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **3. ABSCHNITT**
 **Pflegegeld**
 Höhe des Pflegegeldes
-§ 5. Das Pflegegeld gebührt zwölfmal jährlich und beträgt
-monatlich in
-Stufe 1 145,40 Euro,
-Stufe 2 268,00 Euro,
-Stufe 3 413,50 Euro,
-Stufe 4 620,30 Euro,
-Stufe 5 842,40 Euro,
-Stufe 6 1 148,70 Euro und in
-Stufe 7 1 531,50 Euro.
+§ 5. Das Pflegegeld gebührt zwölf Mal jährlich und beträgt
+monatlich
+in Stufe 1 ....................................... 148,30 Euro,
+in Stufe 2 ....................................... 273,40 Euro,
+in Stufe 3 ....................................... 421,80 Euro,
+in Stufe 4 ....................................... 632,70 Euro,
+in Stufe 5 ....................................... 859,30 Euro,
+in Stufe 6 ..................................... 1 171,70 Euro
+und in Stufe 7 ................................... 1 562,10 Euro.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12114976","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
@@ -556,7 +556,7 @@ Solche Projekte sind insbesondere:
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen; § 38 Abs. 1 erster Satz und Abs. 2 gelten sinngemäß. Dies gilt auch für gerichtliche Verfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40019297","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 44","id":"NOR40059697","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 44. (1) Ab 1. Juli 1993 ist ein Ausgleich zu leisten, wenn
 - 1. das Pflegegeld gemäß § 38 oder § 40 betragsmäßig geringer ist als die bisherige pflegebezogene Geldleistung (einschließlich allfälliger Sonderzahlungsanteile),
@@ -566,6 +566,7 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (2) Auf die gemäß Abs. 1 gewährten Ausgleiche sind Erhöhungen des Pflegegeldes auf Grund einer Einordnung in eine höhere Stufe entsprechend anzurechnen. Gleiches gilt für die gemäß Abs. 1 Z 3 gewährten Ausgleiche bei Erhöhungen der gemäß § 7 anrechenbaren pflegebezogenen Leistungen, die sich auf Grund einer höheren Einreihung ergeben. Ausgleiche gebühren nicht, wenn die Höhe des Ausgleiches 1,50 Euro monatlich nicht erreicht.
 (3) Tritt eine Änderung in der Sachlage ein, die nach den bis zum 30. Juni 1993 geltenden gesetzlichen Regelungen die Minderung oder Entziehung jener pflegebezogenen Leistung, an deren Stelle der Ausgleich gewährt wird, zur Folge hätte, ist der Ausgleich entsprechend zu mindern oder zu entziehen.
 (4) Soweit in den Abs. 1 bis 3 nichts anderes bestimmt ist, sind auf Ausgleiche die für das Pflegegeld geltenden Regelungen sinngemäß anzuwenden.
+(5) Die Ausgleiche gemäß Abs. 1 sind mit Wirkung vom 1. Jänner 2005 von Amts wegen um 2% zu erhöhen und gemäß § 18 Abs. 4 auf Beträge von vollen 10 Cent zu runden. Der Vervielfachung sind die für das Jahr 2004 gebührenden Beträge zugrunde zu legen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12109806","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -580,9 +581,9 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (3) Für einen Zeitraum, in dem Ansprüche auf eine Leistung gemäß Abs. 1 und ein Pflegegeld nach diesem Bundesgesetz bestehen, gebührt nur die höhere Leistung.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40019299","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 47","id":"NOR40059698","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 47. (1) § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren. Personen, denen vor dem 1. Mai 1996 ein Pflegegeld in Höhe der Stufe 1 bereits rechtskräftig zuerkannt wurde, ist dieses weiterhin im Betrag von monatlich 191,50 Euro zu erbringen.
+§ 47. (1) § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren. Personen, denen vor dem 1. Mai 1996 ein Pflegegeld in Höhe der Stufe 1 bereits rechtskräftig zuerkannt wurde, ist dieses weiterhin im Betrag von monatlich 195,30 Euro zu erbringen.
 (2) § 9 Abs. 1 erster Satz und Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren.
 (3) § 12 Abs. 6 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Rentenumwandlung, die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder der Anspruchsübergang bereits vor dem 1. Mai 1996 erfolgt sind.
 (4) Ist in den in Vollziehung der im § 3 genannten Normen eine Vorschußzahlung zur Pension (Rente) gesetzlich angeordnet, so ist Personen, die im Dezember 1996 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 1996 aufrecht ist, auch ein Vorschuß an Pflegegeld zu leisten. Dieser Vorschuß gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschußzahlung ist in der Höhe des für Dezember 1996 ausgezahlten Pflegegeldes spätestens am 1. Jänner 1997 flüssig zu machen. Alle auf das Pflegegeld anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
