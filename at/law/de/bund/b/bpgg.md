@@ -125,7 +125,7 @@ Stufe 6 15 000 S und in Stufe 7 20 000 S.
 (4) Die Anpassung des Pflegegeldes ist von Amts wegen vorzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12107352","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12109804","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Zusammentreffen gleichartiger Ansprüche**
 § 6. (1) Bei Zusammentreffen mehrerer Ansprüche auf Pflegegeld nach diesem Bundesgesetz wird das Pflegegeld nur einmal geleistet.
@@ -133,7 +133,7 @@ Stufe 6 15 000 S und in Stufe 7 20 000 S.
 - 1. Träger der Unfallversicherung;
 - 2. Träger der Pensionsversicherung;
 - 3. Entscheidungsträger gemäß § 22 Abs. 1 Z 3 bis 6 und 7a;
-- 4. Landesinvalidenamt;
+- 4. Bundesamt für Soziales und Behindertenwesen;
 - 5. Landeshauptmann.
 (3) Bei gleichrangigen Ansprüchen gemäß Abs. 2 Z 1, 2 oder 3 ist zuständig:
 - 1. der Träger, gegenüber dem ein Eigenanspruch besteht, vor dem, gegenüber dem ein Hinterbliebenenanspruch besteht;
@@ -274,7 +274,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12107353","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+<!-- {"label":"§ 22","id":"NOR12109805","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
@@ -286,11 +286,11 @@ Für Personen nach
 - 4. § 3 Abs. 1 Z 4 lit. d gemäß
   - a) (Verfassungsbestimmung) Art. IV des Bezügegesetzes der Präsident des Nationalrates,
   - b) Art. V des Bezügegesetzes die Bundesregierung,
-  - c) (Verfassungsbestimmung) Art. VI des Bezügegesetzes der Präsident des Nationalrates, sofern die Ansprüche auf ein Mitglied der Volksanwaltschaft, den Präsidenten oder Vizepräsidenten des Rechnungshofes zurückgehen,
+  - c (Verfassungsbestimmung) Art. VI des Bezügegesetzes der Präsident des Nationalrates, sofern die Ansprüche auf ein Mitglied der Volksanwaltschaft, den Präsidenten oder Vizepräsidenten des Rechnungshofes zurückgehen,
   - d) Art. VI des Bezügegesetzes die Bundesregierung, sofern die Ansprüche auf ein Mitglied der Bundesregierung, einen Staatssekretär oder einen Landeshauptmann zurückgehen;
 - 5. § 3 Abs. 1 Z 4 lit. a und m im Bereich der Post- und Telegraphenverwaltung sowie lit. f die Post- und Telegraphendirektion;
 - 6. § 3 Abs. 1 Z 4 lit. h der Bundeskanzler;
-- 7. § 3 Abs. 1 Z 1 lit. g, Z 5 lit. a, b und d sowie Z 6 lit. a und b das Landesinvalidenamt;
+- 7. § 3 Abs. 1 Z 1 lit. g, Z 5 lit. a, b und d sowie Z 6 lit. a und b das Bundesamt für Soziales und Behindertenwesen;
 - 7a. § 3 Abs. 1 Z 4 lit. n die Österreichischen Bundesbahnen;
 - 8. § 3 Abs. 1 Z 4 lit. b und c, Z 5 lit. c sowie Z 6 lit. c der Landeshauptmann.
 (2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
@@ -455,9 +455,9 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (4) Soweit in den Abs. 1 bis 3 nichts anderes bestimmt ist, sind auf Ausgleiche die für das Pflegegeld geltenden Regelungen sinngemäß anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12107040","since":"1993-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR12109806","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 45. Zum Zwecke der Anrechnung gemäß § 7 dürfen die Daten von Anspruchsberechtigten nach den Versorgungsgesetzen von den Landesinvalidenämtern bzw. Ämtern der Landesregierungen an die Entscheidungsträger nach diesem Bundesgesetz übermittelt werden. Diejenigen Daten, die von den Entscheidungsträgern nicht zur Feststellung der Anrechnung nach § 7 benötigt werden, sind nach Durchführung des Abgleichs zu löschen.
+§ 45. Zum Zwecke der Anrechnung gemäß § 7 dürfen die Daten von Anspruchsberechtigten nach den Versorgungsgesetzen von den Bundesämtern für Soziales und Behindertenwesen bzw. Ämtern der Landesregierungen an die Entscheidungsträger nach diesem Bundesgesetz übermittelt werden. Diejenigen Daten, die von den Entscheidungsträgern nicht zur Feststellung der Anrechnung nach § 7 benötigt werden, sind nach Durchführung des Abgleichs zu löschen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12107041","since":"1993-07-01"} -->
