@@ -1215,11 +1215,11 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 (3) Sofern Wahlverfahren, die vor dem Inkrafttreten dieses Gesetzes stattgefunden haben, aufgrund eines Einspruches von der Landeswahlbehörde oder aufgrund einer Wahlanfechtung vom Verfassungsgerichtshof aufgehoben werden, finden auf die Wiederholung dieser Wahlverfahren die bisher geltenden Bestimmungen weiterhin Anwendung.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40012284","since":"2000-01-14","amended_by":"LGBl. Nr. 1/2000"} -->
+<!-- {"label":"Art. 2","id":"LBG40007964","since":"2002-06-25","amended_by":"LGBl. Nr. 64/2002"} -->
 
-**Artikel II**
-**(LGBl. Nr. 1/2000)**
-Artikel I ergeht in Umsetzung des Artikels 10 Abs. 2 der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368, S 38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122, S 14.
+**Artikel 2**
+**(Verfassungsbestimmung) (LGBl. Nr. 64/2002)**
+Dieses Gesetz tritt mit dem Tag seiner Verlautbarung im Landesgesetzblatt in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"LBG40007965","since":"1996-09-01","amended_by":"LGBl. Nr. 9/1996"} -->
