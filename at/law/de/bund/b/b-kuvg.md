@@ -1003,6 +1003,12 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) § 105 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
 (4) § 105 Abs. 3 Z 1 erster Halbsatz in der vor dem 1. September 1992 geltenden Fassung, ist in allen Fällen weiter anzuwenden, in denen das Kind das 18. Lebensjahr vor dem 1. September 1992 vollendet hat und eine im § 1 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, genannte Einrichtung besucht hat.
 
+## § 175
+<!-- {"label":"§ 175","id":"NOR12095678","since":"1993-05-27","amended_by":"BGBl. Nr. 335/1993"} -->
+
+§ 175. (1) § 22 Abs. 3 tritt rückwirkend mit 1. Jänner 1992 in Kraft.
+(2) Die §§ 63 Abs. 1 Z 1 und 71 Abs. 2 treten mit 1. Juli 1993 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
