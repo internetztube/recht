@@ -662,7 +662,7 @@ Verschwiegenheitspflicht
 
 **Ruhen und Enden der Mitgliedschaft und von Funktionen**
 § 39. (1) Die Mitgliedschaft zur Kommission, zu den Arbeitsgruppen und zur Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie die Funktionen als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter und Kontaktfrau ruhen
-- 1. ab der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß und
+- 1. ab der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss und
 - 2. während der Zeit
   - a) der Suspendierung,
   - b) der Außerdienststellung,
