@@ -52,7 +52,7 @@ language_status: "official"
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40010352","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40018216","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 §6. (1) Dieses Bundesgesetz tritt am 1.September 1966 in Kraft.
 (2) Der Titel sowie §1, §2 Abs.2 lit.d bis i und §4 in der Fassung des Bundesgesetzes BGBl. Nr.644/1994 treten mit 1.September 1994 in Kraft.
@@ -60,6 +60,7 @@ language_status: "official"
 - 1. §7 Abs.2 erster Satz mit 15.Februar 1997,
 - 2. §2 Abs.2 mit 1.September 1997.
 (4) §7 in der Fassung des Bundesgesetzes BGBl.I Nr.94/2000 tritt mit 1.April 2000 in Kraft.
+(5) §2 Abs.2 lit.k und §2a in der Fassung des Bundesgesetzes BGBl.I Nr.47/2001 treten mit 1.September 2001 in Kraft und mit Ablauf des 31.August 2005 außer Kraft. Mit 1.September 2005 treten die durch die vorliegenden Bestimmungen mit Wirkung vom 1.September 2001 abgeänderten Rechtsvorschriften in der bis zum 31.August 2001 geltenden, zuletzt durch das Budgetbegleitgesetz2001, BGBl.I Nr.142/2000, geänderten Fassung wieder in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40010353","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
