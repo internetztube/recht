@@ -346,10 +346,10 @@ Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich durc
 Artikel 43. Einer Volksabstimmung ist jeder Gesetzesbeschluß des Nationalrates nach Beendigung des Verfahrens gemäß Artikel 42, jedoch vor seiner Beurkundung durch den Bundespräsidenten, zu unterziehen, wenn der Nationalrat es beschließt oder die Mehrheit der Mitglieder des Nationalrates es verlangt.
 
 ## Art. 44
-<!-- {"label":"Art. 44","id":"NOR12002432","since":"1930-01-03"} -->
+<!-- {"label":"Art. 44","id":"NOR40164386","since":"1934-05-01","amended_by":"BGBl. I Nr. 255/1934"} -->
 
 Artikel 44. (1) Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden; sie sind als solche (“Verfassungsgesetz”, “Verfassungsbestimmung”) ausdrücklich zu bezeichnen.
-(2) Jede Gesamtänderung der Bundesverfassung, eine Teiländerung aber nur, wenn dies von einem Drittel der Mitglieder des Nationalrates oder des Länder- und Ständerates verlangt wird, ist nach Beendigung des Verfahrens gemäß Artikel 42, jedoch vor der Beurkundung durch den Bundespräsidenten, einer Abstimmung des gesamten Bundesvolkes zu unterziehen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 255/1934)
 
 ## Art. 45
 <!-- {"label":"Art. 45","id":"NOR12002433","since":"1930-01-03"} -->
@@ -383,11 +383,10 @@ Artikel 49. (1) Die Bundesgesetze und die in Artikel 50 bezeichneten Staatsvertr
 (2) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
 
 ## Art. 50
-<!-- {"label":"Art. 50","id":"NOR12002438","since":"1930-01-03"} -->
+<!-- {"label":"Art. 50","id":"NOR40164387","since":"1934-05-01","amended_by":"BGBl. I Nr. 255/1934"} -->
 
 **E. Mitwirkung des Nationalrates und des Bundesrates an der Vollziehung des Bundes.**
-Artikel 50. (1) Alle politischen Staatsverträge, andere nur, sofern sie gesetzändernden Inhalt haben, bedürfen zu ihrer Gültigkeit der Genehmigung durch den Nationalrat.
-(2) Auf Beschlüsse des Nationalrates über die Genehmigung von Staatsverträgen werden die Bestimmungen des Artikels 42, Absatz 1 bis 4, und, wenn durch den Staatsvertrag ein Verfassungsgesetz geändert wird, die Bestimmungen des Artikels 44, Absatz 1 sinngemäß angewendet.
+Artikel 50. (Anm.: aufgehoben durch BGBl. I Nr. 255/1934)
 
 ## Art. 51
 <!-- {"label":"Art. 51","id":"NOR12002439","since":"1930-01-03"} -->
