@@ -92,6 +92,44 @@ nicht überschreiten.
 § 8. (1) Lehrlinge im Lehrberuf „Bäcker“, die das 15. Lebensjahr vollendet haben, dürfen ab 4 Uhr mit Arbeiten, die der Berufsausbildung dienen, beschäftigt werden. Die regelmäßige Beschäftigung vor 6 Uhr ist nur zulässig, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Untersuchung gemäß § 51 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, durchgeführt wurde.
 (2) Die Beschäftigung von weiblichen Lehrlingen gemäß Abs. 1 ist nur zulässig, wenn der Arbeitnehmerin das sichere Erreichen des Betriebes bzw. der Wohnung in einem zumutbaren Zeitraum möglich ist oder der/die Arbeitgeber/in für eine entsprechende Transportmöglichkeit sorgt.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40034244","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**ABSCHNITT 3a**
+**Nachtarbeit**
+**Definitionen und Arbeitszeit**
+§ 8a. (1) Als Nacht im Sinne dieses Bundesgesetzes gilt die Zeit zwischen 22.00 Uhr und 05.00 Uhr.
+(2) Nachtarbeitnehmer/innen im Sinne dieses Bundesgesetzes sind Arbeitnehmer/innen, die
+- 1. regelmäßig oder
+- 2. sofern der Kollektivvertrag nicht anderes vorsieht, in mindestens 48 Nächten im Kalenderjahr
+während der Nacht mindestens drei Stunden arbeiten.
+(3) Nachtschwerarbeiter/innen im Sinne dieses Bundesgesetzes sind Nachtarbeitnehmer/innen, die Nachtarbeit im Sinne des Abs. 1 unter den in Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 des Nachtschwerarbeitsgesetzes, BGBl. Nr. 354/1981, genannten Bedingungen leisten.
+(4) Soweit nach diesem Bundesgesetz eine Tagesarbeitszeit von mehr als acht Stunden zulässig ist, darf für Nachtschwerarbeiter/innen die durchschnittliche Arbeitszeit an Nachtarbeitstagen innerhalb eines Durchrechnungszeitraumes von 26 Wochen einschließlich der Überstunden acht Stunden nur dann überschreiten, wenn dies durch Normen der kollektiven Rechtsgestaltung zugelassen wird. In diesen Fällen gebühren zusätzliche Ruhezeiten im Gesamtausmaß der Summe aller Überschreitungen abzüglich der Summe aller Unterschreitungen der Tagesarbeitszeit von acht Stunden an Nachtarbeitstagen im Durchrechnungszeitraum.
+(5) Soweit die zusätzlichen Ruhezeiten nach Abs. 4 nicht bereits während des Durchrechnungszeitraumes gewährt werden, sind die zusätzlichen Ruhezeiten bis zum Ablauf von vier Kalenderwochen nach Ende des Durchrechnungszeitraumes, bei Schichtarbeit bis zum Ende des nächstfolgenden Schichtturnusses, zu gewähren. Jede zusätzliche Ruhezeit hat mindestens zwölf Stunden zu betragen und kann in Zusammenhang mit einer täglichen Ruhezeit nach § 7 oder einer wöchentlichen Ruhezeit nach §§ 9 bis 11 gewährt werden.
+
+## § 8b
+<!-- {"label":"§ 8b","id":"NOR40034245","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Untersuchungen**
+§ 8b. (1) Der/die Nachtarbeitnehmer/in hat Anspruch auf unentgeltliche Untersuchungen des Gesundheitszustandes gemäß § 51 ArbeitnehmerInnenschutzgesetz (ASchG), BGBl. Nr. 450/1994, und zwar vor Aufnahme der Tätigkeit und danach in Abständen von zwei Jahren, nach Vollendung des 50. Lebensjahres oder nach zehn Jahren als Nachtarbeitnehmer/in in jährlichen Abständen.
+(2) Abweichend von § 8a Abs. 1 und 2 gelten für den Anspruch auf Untersuchungen die folgenden Definitionen:
+- 1. als Nacht gilt die Zeit zwischen 22.00 Uhr und 06.00 Uhr;
+- 2. Nachtarbeitnehmer/innen sind Arbeitnehmer/innen, die regelmäßig oder in mindestens 30 Nächten im Kalenderjahr während der Nacht mindestens drei Stunden arbeiten.
+
+## § 8c
+<!-- {"label":"§ 8c","id":"NOR40034246","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Versetzung**
+§ 8c. Der/die Nachtarbeitnehmer/in hat auf Verlangen Anspruch gegenüber dem/der Arbeitgeber/in auf Versetzung auf einen geeigneten Tagesarbeitsplatz entsprechend den betrieblichen Möglichkeiten, wenn
+- 1. die weitere Verrichtung von Nachtarbeit die Gesundheit nachweislich gefährdet, oder
+- 2. die Bedachtnahme auf unbedingt notwendige Betreuungspflichten gegenüber Kindern bis zu zwölf Jahren dies erfordert, für die Dauer dieser Betreuungspflichten.
+
+## § 8d
+<!-- {"label":"§ 8d","id":"NOR40034248","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Recht auf Information**
+§ 8d. Der/die Arbeitgeber/in hat sicher zu stellen, dass Nachtarbeitnehmer/innen über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer/innen berühren, informiert werden.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12112077","since":"1996-07-01"} -->
 
@@ -177,12 +215,13 @@ nicht überschreiten.
 (4) Zu Arbeiten gemäß Abs. 1 bis 3 darf nur die unbedingt erforderliche Anzahl an Arbeitnehmer/innen herangezogen werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12112086","since":"1996-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40034251","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 **ABSCHNITT 5**
 **Allgemeine Vorschriften**
 **Auflage- und Aushangpflicht**
-§ 18. Jede/r Arbeitgeber/in hat an für die Arbeitnehmer/innen leicht zugänglicher und gut einsehbarer Stelle einen Abdruck dieses Bundesgesetzes aufzulegen und einen Aushang über den für den Betrieb geltenden Beginn und das Ende der Tages- und Wochenarbeitszeit, der Ruhepausen und der wöchentlichen Ruhezeit anzubringen.
+§ 18. (1) Jede/r Arbeitgeber/in hat an für die Arbeitnehmer/innen leicht zugänglicher und gut einsehbarer Stelle einen Abdruck dieses Bundesgesetzes aufzulegen und einen Aushang über den für den Betrieb geltenden Beginn und das Ende der Tages- und Wochenarbeitszeit, der Ruhepausen und der wöchentlichen Ruhezeit anzubringen.
+(2) Die Auflagepflicht und die Aushangpflicht nach Abs. 1 werden auch dann erfüllt, wenn dieses Bundesgesetz und die Arbeitszeiteinteilung den Arbeitnehmer/innen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich gemacht werden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12112087","since":"1996-07-01"} -->
@@ -197,10 +236,10 @@ nicht überschreiten.
 - 3. von dieser Vereinbarung nicht abgewichen wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40022379","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40034253","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 **Strafbestimmungen**
-§ 20. Arbeitgeber/innen und deren Bevollmächtigte, die den Vorschriften der §§ 2, 3, 6 bis 12, 14, 15 Abs. 1 sowie 17 bis 19 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 20 Euro bis 1 090 Euro, im Wiederholungsfalle von 145 Euro bis 2 180 Euro zu bestrafen.
+§ 20. Arbeitgeber/innen und deren Bevollmächtigte, die den Vorschriften der §§ 2, 3, 6 bis 8, 8a Abs. 4 und 5, 8b Abs. 1, 9 bis 12, 14, 15 Abs. 1, 17 und 19 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 20 Euro bis 1 090 Euro, im Wiederholungsfalle von 145 Euro bis 2 180 Euro zu bestrafen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12112089","since":"1996-07-01"} -->
@@ -215,6 +254,12 @@ nicht überschreiten.
 
 **Weitergelten von Regelungen**
 § 22. Für die Arbeitnehmer/innen gegenüber den Bestimmungen dieses Bundesgesetzes günstigere Regelungen in Kollektivverträgen oder Betriebsvereinbarungen werden durch dieses Bundesgesetz nicht berührt.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40034255","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Übergangsbestimmungen**
+§ 22a. Die Normen der kollektiven Rechtsgestaltung im Sinne des § 8a Abs. 4 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40022380","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
