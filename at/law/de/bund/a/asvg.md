@@ -496,6 +496,18 @@ language_status: "official"
 § 478. (1) Die Versicherungsanstalt der österreichischen Eisenbahnen ist berechtigt, für in der Pensionsversicherung pflichtversicherte Bedienstete der Österreichischen Bundesbahnen und der Versicherungsanstalt selbst eine zusätzliche Pensionsversicherung durchzuführen.
 (2) Die Durchführung der zusätzlichen Pensionsversicherung wird durch ein besonderes Bundesgesetz geregelt. Bis zum Inkrafttreten des besonderen Bundesgesetzes ist die zusätzliche Pensionsversicherung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und auf die wirtschaftlichen Bedürfnisse der Versicherten durch die Satzung des Versicherungsträgers zu regeln.
 
+## § 482
+<!-- {"label":"§ 482","id":"NOR12094076","since":"1958-02-08"} -->
+
+**2. UNTERABSCHNITT.**
+**Sonderbestimmungen über die Krankenversicherung der Bundesangestellten.**
+**Verwaltungskörper.**
+§ 482. In der Krankenversicherung der Bundesangestellten sind die Bestimmungen der §§ 419 bis 432 über die Verwaltungskörper der Versicherungsträger und der §§ 435 bis 442 über die Aufgaben der Verwaltungskörper mit folgender Maßgabe anzuwenden:
+- 1. Verwaltungskörper der Krankenversicherungsanstalt der Bundesangestellten sind der Hauptvorstand, der Überwachungsausschuß und für das Gebiet einer jeden Landesgeschäftsstelle ein Landesvorstand;
+- 2. die Zahl der Mitglieder des Hauptvorstandes beträgt 35, des Überwachungsausschusses zehn, der Landesvorstände bei einer Landesgeschäftsstelle mit einem durchschnittlichen Mitgliederstand bis zu 50.000 zehn, von mehr als 50.000 bis zu 100.000 fünfzehn, von mehr als 100.000 zwanzig;
+- 3. bei der Bestellung der Dienstgebervertreter in den Verwaltungskörpern der Anstalt hat das Bundesministerium für soziale Verwaltung das Einvernehmen mit dem Bundesministerium für Finanzen, der Landeshauptmann das Einvernehmen mit der Finanzlandesbehörde herzustellen. Kommt ein Einvernehmen zwischen dem Landeshauptmann und der Finanzlandesbehörde nicht zustande, so beruft auf Antrag einer dieser beiden Stellen das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen die Dienstgebervertreter;
+- 4. der Hauptvorstand und die Landesvorstände bestehen zu vier Fünfteln aus Vertretern der Dienstnehmer und zu einem Fünftel aus Vertretern der Dienstgeber, der Überwachungsausschuß zu einem Fünftel aus Vertretern der Dienstnehmer und zu vier Fünfteln aus Vertretern der Dienstgeber.
+
 ## § 484
 <!-- {"label":"§ 484","id":"NOR12094078","since":"1956-01-01"} -->
 
@@ -507,6 +519,14 @@ language_status: "official"
 
 **Ruhen des Leistungsanspruches.**
 § 486. Bei Personen, die nach den Bestimmungen des Ersten Teiles in der Krankenversicherung pflichtversichert sind, tritt ein Ruhen des Anspruches auf Leistungen nach den gesetzlichen Bestimmungen über die Krankenversicherung der Bundesangestellten nicht ein.
+
+## § 487
+<!-- {"label":"§ 487","id":"NOR12094083","since":"1958-02-08"} -->
+
+**Einbeziehung von Angestellten anderer Körperschaften in die Krankenversicherung der Bundesangestellten.**
+§ 487. (1) § 1a Abs. 1 Z. 1 lit. a des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, hat zu lauten:
+- „a) der Länder, der Bundeshauptstadt Wien, der Städte mit eigenem Statut und aller übrigen Gemeinden,“
+(2) In der Zeit vom 1. Oktober 1938 bis zum Wirksamkeitsbeginn dieses Bundesgesetzes von der Krankenversicherungsanstalt der Bundesangestellten (früher Beamten-Krankenfürsorgeanstalt) verfügte Erweiterungen des Kreises der versicherten Mitglieder und der Angehörigen der Krankenversicherungsanstalt der Bundesangestellten bleiben aufrecht.
 
 ## § 489
 <!-- {"label":"§ 489","id":"NOR12094085","since":"1956-01-01"} -->
