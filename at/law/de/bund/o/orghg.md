@@ -28,10 +28,10 @@ language_status: "official"
 (3) Aus einem Erkenntnis des Verfassungsgerichtshofes, des Obersten Gerichtshofes oder des Verwaltungsgerichtshofes kann ein Ersatzanspruch nicht abgeleitet werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40260972","since":"1968-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12006796","since":"1984-12-29","amended_by":"BGBl. Nr. 537/1984"} -->
 
-§ 3. (1) Beruht die Schädigung, derentwegen das Organ zur Ersatzleistung herangezogen wird, auf einem minderen Grad des Versehens, so kann das Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder mit Rücksicht auf die besonderen Umstände ganz erlassen.
-(2) Auf die Ausübung der dem Gericht nach Abs. 1 eingeräumten Befugnis sind die Bestimmungen des § 2 Abs. 1 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, sinngemäß anzuwenden.
+§ 3. (1) Beruht die Schädigung, derentwegen das Organ zur Ersatzleistung herangezogen wird, auf einem Versehen, so kann das Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder, sofern der Schaden durch einen minderen Grad des Versehens zugefügt worden ist, auch ganz erlassen.
+(2) Auf die Ausübung der dem Gericht nach Abs. 1 eingeräumten Befugnis sind die Bestimmungen des § 2 Abs. 2 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 169/1983, sinngemäß anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12006797","since":"1968-01-01"} -->
@@ -116,3 +116,10 @@ Artikel XXXVIII des Gesetzes vom 1. August 1895, RGBl. Nr. 112, betreffend die E
 <!-- {"label":"§ 15","id":"NOR12006808","since":"1968-01-01"} -->
 
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160004","since":"1984-12-29"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 537/1984, zu § 3, BGBl. Nr. 181/1967)**
+Auf Schadensfälle, die vor dem Inkrafttreten dieses Bundesgesetzes eingetreten sind, sind die bisherigen Bestimmungen anzuwenden.
