@@ -75,11 +75,11 @@ Z ... auf das Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der f
 (4) Bei Ausfertigungen gemäß Abs.3 müssen bei Bescheiden über die Verleihung der Staatsbürgerschaft (mit Erstreckung der Verleihung) die Rechtsmittelbelehrung und bei Bestätigungen über das Ausscheiden aus dem Staatsverband die Ausstellungsdaten so angeordnet werden, daß kein Raum für unbefugte Eintragungen frei bleibt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12061499","since":"1985-08-10"} -->
+<!-- {"label":"§ 5","id":"NOR12064962","since":"1995-01-01","amended_by":"BGBl. Nr. 982/1994"} -->
 
-Zu § 50 StbG
-§ 5. (1) Für jede in der Staatsbürgerschaftsevidenz zu verzeichnende Person ist ein Karteiblatt anzulegen. Darauf sind einzutragen: die Personaldaten (§ 6 lit. a), der Geschlechtsname, die Änderung oder Berichtigung des Familiennamens samt dem Zeitpunkt und den hiefür maßgeblichen Gründen und, wenn die Staatsbürgerschaftsevidenz von einem Gemeindeverband (§ 47 Abs. 1 StbG) geführt wird, die Evidenzgemeinde (§ 6 lit. b). Bei verstorbenen Personen ist auch jene Gemeinde einzutragen, in der diese Person im Zeitpunkt ihres Todes den ordentlichen Wohnsitz hatte.
-(2) Wird die Staatsbürgerschaftsevidenz automationsunterstützt geführt, sind die im Abs. 1 angeführten Angaben auf den Datenträgern zu speichern.
+**Zu §50 StbG**
+§5. (1) Für jede in der Staatsbürgerschaftsrevidenz zu verzeichnende Person ist ein Karteiblatt anzulegen. Darauf sind einzutragen: die Personaldaten (§6 lit.a), der Geschlechtsname, die Änderung oder Berichtigung des Familiennamens samt dem Zeitpunkt und den hiefür maßgeblichen Gründen und, soweit bekannt, die Wohnanschrift. Wird die Staatsbürgerschaftsevidenz von einem Gemeindeverband (§47 Abs.1 StbG) geführt, ist die Evidenzgemeinde (§6 lit.b) einzutragen. Bei verstorbenen Personen ist auch jene Gemeinde einzutragen, in der diese Person im Zeitpunkt ihres Todes den Hauptwohnsitz hatte.
+(2) Wird die Staatsbürgerschaftsevidenz automationsunterstützt geführt, sind die im Abs.1 angeführten Angaben auf den Datenträgern zu speichern.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12061500","since":"1985-08-10"} -->
@@ -133,79 +133,79 @@ Zu § 50 StbG
 §13. Tritt ein Wechsel in der Evidenzstelle ein (zB weil eine Gemeinde einem Gemeindeverband angeschlossen wird oder aus einem solchen ausscheidet), so sind die hievon betroffenen Karteiblätter samt den dazugehörenden Unterlagen der nunmehr nach §49 Abs.2 StbG zuständigen Evidenzstelle zu übergeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12064234","since":"1993-09-29","amended_by":"BGBl. Nr. 660/1993"} -->
+<!-- {"label":"§ 14","id":"NOR12064963","since":"1995-01-01","amended_by":"BGBl. Nr. 982/1994"} -->
 
-Zu § 51 StbG
-§ 14. Die Evidenzstelle hat unbeschadet der Bestimmungen der §§ 16 und 17 in der Staatsbürgerschaftsevidenz festzuhalten, auf Grund welcher Gesetzesstelle die verzeichnete Person die Staatsbürgerschaft erworben hat. Überdies ist im einzelnen anzumerken:
-- 1. Besitz der österreichischen Bundesbürgerschaft am 13. März 1938 (§ 1 lit. a des Staatsbürgerschafts-Überleitungsgesetzes 1949, BGBl. Nr. 276):
-die Gemeinde, in welcher die verzeichnete Person am 13. März 1938 das Heimatrecht besessen hat, wenn ein solches aber im Gebiet der Republik nicht bestanden hat oder nicht festzustellen ist, die Art, auf welche die verzeichnete Person vor dem genannten Stichtag die Staats(Bundes)bürgerschaft erworben hat;
-- 2. Rechtsnachfolge nach einem österreichischen Bundesbürger (Abstammung, Legitimation, Ehe) in der Zeit vom 13. März 1938 bis 27. April 1945 (§ 1 lit. b des Staatsbürgerschafts-Überleitungsgesetzes 1949):
+**Zu §51 StbG**
+§14. Die Evidenzstelle hat unbeschadet der Bestimmungen der §§16 und 17 in der Staatsbürgerschaftsevidenz festzuhalten, auf Grund welcher Gesetzesstelle die verzeichnete Person die Staatsbürgerschaft erworben hat. Überdies ist im einzelnen anzumerken:
+- 1. Besitz der österreichischen Bundesbürgerschaft am 13.März 1938 (§1 lit.a des Staatsbürgerschafts-Überleitungsgesetzes1949, BGBl. Nr.276):
+die Gemeinde, in welcher die verzeichnete Person am 13.März 1938 das Heimatrecht besessen hat, wenn ein solches aber im Gebiet der Republik nicht bestanden hat oder nicht festzustellen ist, die Art, auf welche die verzeichnete Person vor dem genannten Stichtag die Staats(Bundes)bürgerschaft erworben hat;
+- 2. Rechtsnachfolge nach einem österreichischen Bundesbürger (Abstammung, Legitimation, Ehe) in der Zeit vom 13.März 1938 bis 27.April 1945 (§1 lit.b des Staatsbürgerschafts-Überleitungsgesetzes1949):
 die Personaldaten desjenigen Eltern- oder Eheteiles, von dem der Besitz der Staatsbürgerschaft abgeleitet ist;
-die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß der maßgebende Eltern- oder Eheteil bei Weitergeltung des Bundesgesetzes vom 30. Juli 1925, BGBl. Nr. 285, über den Erwerb und den Verlust der Landes- und Bundesbürgerschaft in der am 13. März 1938 geltenden Fassung die österreichische Bundesbürgerschaft im Zeitpunkt der Geburt, Legitimation oder Eheschließung der verzeichneten Person besessen hätte; bei der Legitimation und der Verehelichung überdies der Tag der maßgebenden Eheschließung und die Eintragungsstelle;
-- 3. Amtsantritt eines Ausgebürgerten als Mitglied der Provisorischen Staatsregierung, als Landeshauptmann (Stellvertreter) oder als Mitglied eines provisorischen Landesausschusses (§ 5 des Staatsbürgerschafts-Überleitungsgesetzes, StGBl. Nr. 59/1945):
+die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß der maßgebende Eltern- oder Eheteil bei Weitergeltung des Bundesgesetzes vom 30.Juli 1925, BGBl. Nr.285, über den Erwerb und den Verlust der Landes- und Bundesbürgerschaft in der am 13.März 1938 geltenden Fassung die österreichische Bundesbürgerschaft im Zeitpunkt der Geburt, Legitimation oder Eheschließung der verzeichneten Person besessen hätte; bei der Legitimation und der Verehelichung überdies der Tag der maßgebenden Eheschließung und die Eintragungsstelle;
+- 3. Amtsantritt eines Ausgebürgerten als Mitglied der Provisorischen Staatsregierung, als Landeshauptmann (Stellvertreter) oder als Mitglied eines provisorischen Landesausschusses (§5 des Staatsbürgerschafts-Überleitungsgesetzes, StGBl. Nr.59/1945):
 das Amt und womöglich der Tag des Amtsantrittes;
-- 4. Abstammung (Legitimation) vor dem 1. Juli 1966:
-  - a) Erwerb nach dem ehelichen Vater (§ 3 Abs. 1 erster Satz des Staatsbürgerschaftsgesetzes 1949, BGBl. Nr. 276):
+- 4. Abstammung (Legitimation) vor dem 1.Juli 1966:
+  - a) Erwerb nach dem ehelichen Vater (§3 Abs.1 erster Satz des Staatsbürgerschaftsgesetzes1949, BGBl. Nr.276):
 die Personaldaten des Vaters;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß der Vater im maßgebenden Zeitpunkt Staatsbürger gewesen ist;
-  - b) Legitimation (§ 3 Abs. 1 letzter Satz des Staatsbürgerschaftsgesetzes 1949):
+  - b) Legitimation (§3 Abs.1 letzter Satz des Staatsbürgerschaftsgesetzes1949):
 die Personaldaten des Vaters;
 der Tag der Eheschließung der Eltern und die Eintragungsstelle, sofern aber das Kind mit Entschließung des Bundespräsidenten für ehelich erklärt worden ist, das Datum dieser Entschließung;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß der Vater im Zeitpunkt der Legitimation des Kindes oder im Zeitpunkt seines vorher erfolgten Ablebens die Staatsbürgerschaft besessen hat;
-  - c) Erwerb nach der ehelichen Mutter (§ 3 Abs. 1 zweiter Satz des Staatsbürgerschaftsgesetzes 1949):
+  - c) Erwerb nach der ehelichen Mutter (§3 Abs.1 zweiter Satz des Staatsbürgerschaftsgesetzes1949):
 die Personaldaten der Eltern;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß zur maßgebenden Zeit die Mutter Staatsbürger, der Vater aber staatenlos gewesen ist;
-  - d) Erwerb nach der unehelichen Mutter (§ 3 Abs. 1 dritter Satz des Staatsbürgerschaftsgesetzes 1949):
+  - d) Erwerb nach der unehelichen Mutter (§3 Abs.1 dritter Satz des Staatsbürgerschaftsgesetzes1949):
 die Personaldaten der Mutter;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß die Mutter im maßgebenden Zeitpunkt Staatsbürger gewesen ist;
-- 5. Abstammung (Legitimation) in der Zeit vom 1. Juli 1966 bis 31. August 1983:
-  - a) Erwerb nach dem ehelichen Vater (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965, BGBl. Nr. 250):
+- 5. Abstammung (Legitimation) in der Zeit vom 1.Juli 1966 bis 31.August 1983:
+  - a) Erwerb nach dem ehelichen Vater (§7 Abs.1 des Staatsbürgerschaftsgesetzes1965, BGBl. Nr.250):
 die Personaldaten und die Evidenzgemeinde des Vaters;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß der Vater im maßgebenden Zeitpunkt Staatsbürger gewesen ist;
-  - b) Legitimation (§ 7 Abs. 4 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+  - b) Legitimation (§7 Abs.4 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung):
 die Personaldaten und die Evidenzgemeinde des Vaters;
-die nach der Z 4 lit. b erforderlichen Angaben;
+die nach der Z4 lit.b erforderlichen Angaben;
 bei Personen, auf die sich der Erwerb der Staatsbürgerschaft
-durch Legitimation gemäß § 7 Abs. 4 StbG 1965 erstreckt hat, sind dieser Umstand, weiters die Personaldaten und die Evidenzgemeinde der unehelichen Mutter, die Evidenzgemeinde des Großvaters sowie die nach der Z 4 lit. b erforderlichen Angaben über die Großeltern anzumerken;
-  - c) Erwerb nach der ehelichen Mutter (§ 7 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+durch Legitimation gemäß §7 Abs.4 StbG1965 erstreckt hat, sind dieser Umstand, weiters die Personaldaten und die Evidenzgemeinde der unehelichen Mutter, die Evidenzgemeinde des Großvaters sowie die nach der Z4 lit.b erforderlichen Angaben über die Großeltern anzumerken;
+  - c) Erwerb nach der ehelichen Mutter (§7 Abs.2 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung):
 die Personaldaten der Eltern;
 die Evidenzgemeinde der Mutter;
 die Staatsangehörigkeit oder Staatenlosigkeit des Vaters;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß die Mutter im Zeitpunkt der Geburt des Kindes Staatsbürger gewesen ist und das Kind nicht mit seiner Geburt eine fremde Staatsangehörigkeit erworben hat;
-  - d) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+  - d) Erwerb nach der unehelichen Mutter (§7 Abs.3 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung):
 die Personaldaten und die Evidenzgemeinde der Mutter;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß die Mutter im Zeitpunkt der Geburt des Kindes Staatsbürger gewesen ist;
-- 6. Abstammung (Legitimation) in der Zeit vom 1. September 1983 bis 31. Mai 1985:
-  - a) Erwerb nach einem ehelichen Elternteil (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983, BGBl. Nr. 170):
+- 6. Abstammung (Legitimation) in der Zeit vom 1.September 1983 bis 31.Mai 1985:
+  - a) Erwerb nach einem ehelichen Elternteil (§7 Abs.1 des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983, BGBl. Nr.170):
 die Personaldaten der Eltern und die Evidenzgemeinde des Elternteiles, der Staatsbürger ist;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß ein Elternteil im maßgebenden Zeitpunkt Staatsbürger gewesen ist; die Anmerkung hat für beide Elternteile zu erfolgen, wenn Vater und Mutter Staatsbürger sind;
-  - b) Legitimation (§ 7 Abs. 4 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
-die Angaben wie bei Z 5 lit. b;
-  - c) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983):
-die Angaben wie bei Z 5 lit. d;
-- 7. Abstammung nach dem 31. Mai 1985:
-  - a) Erwerb nach einem ehelichen Elternteil (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und § 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1985):
-die Angaben wie bei Z 6 lit. a;
-  - b) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und der Staatsbürgerschaftsgesetz-Novelle 1985, BGBl. Nr. 202, und § 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1985):
+  - b) Legitimation (§7 Abs.4 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung):
+die Angaben wie bei Z5 lit.b;
+  - c) Erwerb nach der unehelichen Mutter (§7 Abs.3 des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983):
+die Angaben wie bei Z5 lit.d;
+- 7. Abstammung nach dem 31.Mai 1985:
+  - a) Erwerb nach einem ehelichen Elternteil (§7 Abs.1 des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und §7 Abs.1 des Staatsbürgerschaftsgesetzes1985):
+die Angaben wie bei Z6 lit.a;
+  - b) Erwerb nach der unehelichen Mutter (§7 Abs.3 des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und der Staatsbürgerschaftsgesetz-Novelle 1985, BGBl. Nr.202, und §7 Abs.3 des Staatsbürgerschaftsgesetzes1985):
 die Personaldaten und die Evidenzgemeinde der Mutter;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß die Mutter im maßgebenden Zeitpunkt Staatsbürger gewesen ist;
-- 8. Legitimation nach dem 31. Mai 1985 (§ 7a des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 7a des Staatsbürgerschaftsgesetzes 1985):
+- 8. Legitimation nach dem 31.Mai 1985 (§7a des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und §7a des Staatsbürgerschaftsgesetzes1985):
   - a) Legitimation eines minderjährigen ledigen Fremden, der das 14. Lebensjahr noch nicht vollendet hat:
 die Personaldaten und die Evidenzgemeinde des Vaters;
-die nach der Z 4 lit. b erforderlichen Angaben;
+die nach der Z4 lit.b erforderlichen Angaben;
 bei Personen, auf die sich der Erwerb der Staatsbürgerschaft
-durch Legitimation gemäß § 7a Abs. 6 StbG erstreckt hat, sind dieser Umstand, weiters die Personaldaten und die Evidenzgemeinde der unehelichen Mutter, die Evidenzgemeinde des Großvaters sowie die nach der Z 4 lit. b erforderlichen Angaben über die Großeltern anzumerken;
+durch Legitimation gemäß §7a Abs.6 StbG erstreckt hat, sind dieser Umstand, weiters die Personaldaten und die Evidenzgemeinde der unehelichen Mutter, die Evidenzgemeinde des Großvaters sowie die nach der Z4 lit.b erforderlichen Angaben über die Großeltern anzumerken;
   - b) Legitimation eines minderjährigen ledigen Fremden, der das 14. Lebensjahr bereits vollendet hat:
-die Angaben wie bei lit. a;
+die Angaben wie bei lit.a;
 die erforderlichen Zustimmungserklärungen samt dem Datum ihres
 Einlangens bei der Evidenzstelle;
 gegebenenfalls das Gericht, welches eine Zustimmungserklärung
@@ -214,69 +214,70 @@ die Umstände, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß der Legitimierte bzw. das uneheliche Kind der legitimierten Frau im Zeitpunkt des Einlangens der letzten der erforderlichen Zustimmungserklärungen noch ledig war;
 der Tag des Staatsbürgerschaftserwerbs;
 - 9. Erwerb der Staatsbürgerschaft durch einen minderjährigen, seit
-Geburt staatenlosen Fremden (§ 57 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+Geburt staatenlosen Fremden (§57 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung):
 die Personaldaten der ehelichen Mutter;
-die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß die verzeichnete Person von ihrer Geburt bis zum 1. Juli 1966 staatenlos gewesen ist, ihre Mutter aber in diesem Zeitraum ununterbrochen die Staatsbürgerschaft besessen hat;
-- 10. Verehelichung von Frauen vor dem 1. Juli 1966 (§ 4 des Staatsbürgerschaftsgesetzes 1949):
+die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß die verzeichnete Person von ihrer Geburt bis zum 1.Juli 1966 staatenlos gewesen ist, ihre Mutter aber in diesem Zeitraum ununterbrochen die Staatsbürgerschaft besessen hat;
+- 10. Verehelichung von Frauen vor dem 1.Juli 1966 (§4 des Staatsbürgerschaftsgesetzes1949):
 die Personaldaten des Ehemannes;
 der Tag der Eheschließung und die Eintragungsstelle;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen
 angenommen hat, daß der Mann im Zeitpunkt der Eheschließung die Staatsbürgerschaft besessen hat;
 - 11. Dienstantritt eines öffentlichen Lehramtes an einer
-inländischen Universität (Hochschule) oder an einer inländischen Kunstakademie (§ 6 des Staatsbürgerschaftsgesetzes 1949, § 25 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung, § 25 Abs. 1 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1973, BGBl. Nr. 394, und der Novellen 1983 und 1985 und § 25 Abs. 1 des Staatsbürgerschaftsgesetzes 1985):
+inländischen Universität (Hochschule) oder an einer inländischen Kunstakademie (§6 des Staatsbürgerschaftsgesetzes1949, §25 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung, §25 Abs.1 des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1973, BGBl. Nr.394, und der Novellen 1983 und 1985 und §25 Abs.1 des Staatsbürgerschaftsgesetzes1985):
 der Tag des Dienstantrittes, die Dienststellung und die Lehranstalt;
 - 12. Rechtsnachfolge der Ehefrau und der nicht eigenberechtigten
-Kinder in den Erwerb der Staatsbürgerschaft nach § 6 des Staatsbürgerschaftsgesetzes 1949:
+Kinder in den Erwerb der Staatsbürgerschaft nach §6 des Staatsbürgerschaftsgesetzes1949:
 die Personaldaten des Ehemannes sowie der Tag der Eheschließung und die Eintragungsstelle beziehungsweise die Personaldaten des maßgebenden Elternteiles;
-die nach der Z 11 erforderlichen Angaben über den maßgebenden Ehe- oder Elternteil;
+die nach der Z11 erforderlichen Angaben über den maßgebenden Ehe- oder Elternteil;
 - 13. Erklärung des Ehegatten beziehungsweise der Kinder des Universitäts-(Hochschul)Professors:
-  - a) in der Zeit vom 1. Jänner 1974 bis 31. August 1983 bzw. vom 1. September 1983 bis 31. Mai 1985 (§ 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novellen 1973 und 1983):
+  - a) in der Zeit vom 1.Jänner 1974 bis 31.August 1983 bzw. vom 1.September 1983 bis 31.Mai 1985 (§25 Abs.2 des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novellen 1973 und 1983):
 die Personaldaten und die Evidenzgemeinde des Universitäts-(Hochschul)Professors;
 der Tag des Dienstantrittes, die Dienststellung und die Lehranstalt;
 der Tag der Eheschließung und die Eintragungsstelle;
 die Landesregierung, welche die Bestätigung über den Erwerb
 der Staatsbürgerschaft ausgestellt hat, sowie das Datum und die Geschäftszahl dieser Bestätigung;
 der Tag des Staatsbürgerschaftserwerbes;
-  - b) nach dem 31. Mai 1985 (§ 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und § 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1985):
+  - b) nach dem 31.Mai 1985 (§25 Abs.2 des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und §25 Abs.2 des Staatsbürgerschaftsgesetzes1985):
 die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
 der Tag des Staatsbürgerschaftserwerbes;
-- 14. Erklärung von Fremden mit einem inländischen Wohnsitz seit 1. Jänner 1915 (beziehungsweise 1919) sowie Rechtsnachfolge der Ehefrau und der nicht eigenberechtigten Kinder in den Erwerb durch Erklärung (§ 2 des Staatsbürgerschafts-Überleitungsgesetzes 1949):
+- 14. Erklärung von Fremden mit einem inländischen Wohnsitz seit 1.Jänner 1915 (beziehungsweise 1919) sowie Rechtsnachfolge der Ehefrau und der nicht eigenberechtigten Kinder in den Erwerb durch Erklärung (§2 des Staatsbürgerschafts-Überleitungsgesetzes1949):
 die Landesregierung (Landeshauptmannschaft), welche die Bescheinigung über den Erwerb der Staatsbürgerschaft ausgestellt hat, sowie das Datum und die Geschäftszahl dieser Bescheinigung;
 der Tag des Staatsbürgerschaftserwerbes;
 bei Rechtsnachfolge überdies die Personaldaten des Ehemannes sowie der Tag der Eheschließung und die Eintragungsstelle beziehungsweise die Personaldaten des maßgebenden Elternteiles, sofern die Rechtsnachfolger nicht in der Bescheinigung angeführt sind;
-- 15. Erklärung von Frauen, die infolge Verehelichung zwischen dem 13. März 1938 und 27. April 1945 Fremde waren, sowie Rechtsnachfolge der nicht eigenberechtigten Kinder in den Erwerb durch Erklärung (§ 2 a des StaatsbürgerschaftsÜberleitungsgesetzes 1949):
-die nach der Z 14 erforderlichen Angaben;
-- 16. Erklärung von Volksdeutschen (§ 1 des Bundesgesetzes vom 2. Juni 1954, BGBl. Nr. 142, betreffend den Erwerb der Staatsbürgerschaft durch Volksdeutsche) sowie Rechtsnachfolge der Ehefrau und der nicht eigenberechtigten Kinder in den Erwerb durch Erklärung (§ 4 des zitierten Bundesgesetzes):
+- 15. Erklärung von Frauen, die infolge Verehelichung zwischen dem 13.März 1938 und 27.April 1945 Fremde waren, sowie Rechtsnachfolge der nicht eigenberechtigten Kinder in den Erwerb durch Erklärung (§2 a des StaatsbürgerschaftsÜberleitungsgesetzes1949):
+die nach der Z14 erforderlichen Angaben;
+- 16. Erklärung von Volksdeutschen (§1 des Bundesgesetzes vom 2.Juni 1954, BGBl. Nr.142, betreffend den Erwerb der Staatsbürgerschaft durch Volksdeutsche) sowie Rechtsnachfolge der Ehefrau und der nicht eigenberechtigten Kinder in den Erwerb durch Erklärung (§4 des zitierten Bundesgesetzes):
 die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl dieses Bescheides;
 der Tag des Staatsbürgerschaftserwerbes;
-- 17. Erklärung einer Fremden, deren Ehemann Staatsbürger ist (§ 9 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+- 17. Erklärung einer Fremden, deren Ehemann Staatsbürger ist (§9 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung):
 die Personaldaten und die Evidenzgemeinde des Ehemannes;
 der Tag der Eheschließung und die Eintragungsstelle;
 die Gemeinde (Gemeindeverband) oder die österreichische
 Vertretungsbehörde im Ausland, welche die Bescheinigung über den Erwerb der Staatsbürgerschaft ausgestellt hat, sowie das Datum und die Geschäftszahl dieser Bescheinigung;
-- 18. Verleihung der Staatsbürgerschaft (§ 5 des Staatsbürgerschaftsgesetzes 1949, §§ 10, 11a, 12 bis 14, 58 und 59 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung und in der nach den Staatsbürgerschaftsgesetz-Novellen 1973, 1974, 1983 und 1985 jeweils geltenden Fassung und §§ 10, 11a und 12 bis 14 des Staatsbürgerschaftsgesetzes 1985) sowie Erstreckung der Verleihung auf den Ehegatten (die Ehefrau) und die nicht eigenberechtigten beziehungsweise minderjährigen oder erheblich behinderten volljährigen Kinder (§ 5 Abs. 7 des Staatsbürgerschaftsgesetzes 1949 sowie §§ 16 und 17 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung und in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 sowie §§ 16 und 17 des Staatsbürgerschaftsgesetzes 1985):
+- 18. Verleihung der Staatsbürgerschaft (§5 des Staatsbürgerschaftsgesetzes1949, §§10, 11a, 12 bis 14, 58 und 59 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung und in der nach den Staatsbürgerschaftsgesetz-Novellen 1973, 1974, 1983 und 1985 jeweils geltenden Fassung und §§10, 11a und 12 bis 14 des Staatsbürgerschaftsgesetzes1985) sowie Erstreckung der Verleihung auf den Ehegatten (die Ehefrau) und die nicht eigenberechtigten beziehungsweise minderjährigen oder erheblich behinderten volljährigen Kinder (§5 Abs.7 des Staatsbürgerschaftsgesetzes1949 sowie §§16 und 17 des Staatsbürgerschaftsgesetzes1965 in der Stammfassung und in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 sowie §§16 und 17 des Staatsbürgerschaftsgesetzes1985):
 die Landesregierung (Landeshauptmannschaft), welche die Staatsbürgerschaft verliehen hat, sowie das Datum und die Geschäftszahl des Verleihungsbescheides;
-bei Erstreckung der Verleihung auf die Ehefrau nach § 5 Abs. 7 des Staatsbürgerschaftsgesetzes 1949 überdies die Personaldaten des Ehemannes sowie der Tag der Eheschließung und die Eintragungsstelle;
-- 19. Widerruf der Ausbürgerung (§ 4 Abs. 1 und 2 des Staatsbürgerschafts-Überleitungsgesetzes 1949 und § 58b des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1973):
+bei Erstreckung der Verleihung auf die Ehefrau nach §5 Abs.7 des Staatsbürgerschaftsgesetzes1949 überdies die Personaldaten des Ehemannes sowie der Tag der Eheschließung und die Eintragungsstelle;
+der Tag des Staatsbürgerschaftserwerbes;
+- 19. Widerruf der Ausbürgerung (§4 Abs.1 und 2 des Staatsbürgerschafts-Überleitungsgesetzes1949 und §58b des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1973):
 die Behörde, welche die Ausbürgerung widerrufen hat, sowie das Datum und die Geschäftszahl des Widerrufbescheides;
-beim Widerruf nach § 4 Abs. 2 des Staatsbürgerschafts-Überleitungsgesetzes 1949 womöglich auch der Tag des Staatsbürgerschaftserwerbes;
+beim Widerruf nach §4 Abs.2 des Staatsbürgerschafts-Überleitungsgesetzes1949 womöglich auch der Tag des Staatsbürgerschaftserwerbes;
 - 20. Nachträgliche Bewilligung zur Beibehaltung der
-österreichischen Staatsbürgerschaft trotz Verehelichung mit einem Fremden (§ 8 Abs. 2 des Staatsbürgerschaftsgesetzes 1949):
+österreichischen Staatsbürgerschaft trotz Verehelichung mit einem Fremden (§8 Abs.2 des Staatsbürgerschaftsgesetzes1949):
 die Landesregierung, welche die Bewilligung erteilt hat, sowie das Datum und die Geschäftszahl des Bewilligungsbescheides;
-- 21. Wiedererlangung der Staatsbürgerschaft nach § 10 Abs. 1 bis 3
-des Staatsbürgerschaftsgesetzes 1949:
+- 21. Wiedererlangung der Staatsbürgerschaft nach §10 Abs.1 bis 3
+des Staatsbürgerschaftsgesetzes1949:
 die Landesregierung (Landeshauptmannschaft), welche die Wiedererlangung der Staatsbürgerschaft verfügt hat, sowie das Datum und die Geschäftszahl dieses Bescheides;
-- 22. Feststellung, daß der Verlust der Staatsbürgerschaft durch den Erwerb einer fremden Staatsangehörigkeit nicht eingetreten ist (§ 58a des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1973):
+- 22. Feststellung, daß der Verlust der Staatsbürgerschaft durch den Erwerb einer fremden Staatsangehörigkeit nicht eingetreten ist (§58a des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1973):
 die Landesregierung, welche den Bescheid über den nicht eingetretenen Verlust der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl dieses Bescheides;
 - 23. Anzeige der Wohnsitzbegründung:
-  - a) in der Zeit vom 1. Jänner 1974 bis 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novellen 1973 und 1983):
+  - a) in der Zeit vom 1.Jänner 1974 bis 31.Mai 1985 (§58c des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novellen 1973 und 1983):
 die Landesregierung, welche den Erwerb der Staatsbürgerschaft
 bestätigt hat, sowie das Datum und die Geschäftszahl dieser Bestätigung;
 der Tag des Staatsbürgerschaftserwerbes;
-  - b) nach dem 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 58c des Staatsbürgerschaftsgesetzes 1985):
+  - b) nach dem 31.Mai 1985 (§58c des Staatsbürgerschaftsgesetzes1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und §58c des Staatsbürgerschaftsgesetzes1985):
 die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
 der Tag des Staatsbürgerschaftserwerbes.
-- 24. Anzeige gem. § 58c Abs. 2 des Staatsbürgerschaftsgesetzes
+- 24. Anzeige gem. §58c Abs.2 des Staatsbürgerschaftsgesetzes
 1985 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1993: die Landesregierung, welche den Feststellungsbescheid über den Wiedererwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides; der Tag des Wiedererwerbes der Staatsbürgerschaft.
 
 ## § 15
