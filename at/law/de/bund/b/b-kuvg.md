@@ -49,12 +49,13 @@ language_status: "official"
   - b) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
     - aa) deren Dienstverhältnis auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruht und nach Ablauf des 31. Dezember 2000 begründet wird oder
     - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
-- 18. Personen, die auf Grund eines Dienstverhältnisses gemäß Z 17
+- 18. Personen, die auf Grund eines Dienstverhältnisses gemäß Z 17 oder auf Grund einer Tätigkeit gemäß Z 19
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
   - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
 solange sie ihren Wohnsitz im Inland haben;
-- 19. Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974.
-(2) Die Unfallversicherung erstreckt sich bei den in Abs. 1 Z 1 bis 5 und 17 genannten Personen auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern, bei den in Abs. 1 Z. 6, 8 bis 11, 13 und 15 bezeichneten Personen auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben und bei den in Abs. 1 Z. 14 lit. a genannten Personen auf ihre Dienstleistung bei dem dort bezeichneten Betrieb.
+- 19. Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
+- 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter zuständig ist.
+(2) Die Unfallversicherung erstreckt sich bei den in Abs. 1 Z 1 bis 5 und 17 genannten Personen auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern, bei den in Abs. 1 Z. 6, 8 bis 11, 13, 15 und 19 bezeichneten Personen auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben und bei den in Abs. 1 Z. 14 lit. a genannten Personen auf ihre Dienstleistung bei dem dort bezeichneten Betrieb.
 (3) Durch das Ruhen der in Abs. 1 Z 7, 14 lit. b und 18 angeführten Pensionsleistungen bzw. durch das Ruhen des Übergangsgeldes gemäß Abs. 1 Z 18 lit. b wird die Versicherung in der Krankenversicherung nicht berührt.
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
@@ -100,7 +101,8 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 1. Dienstnehmer, die auf Grund der die Unfallversicherung nach diesem Bundesgesetz begründenden Beschäftigung der Pflichtversicherung in der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen, für die Dauer dieser Versicherung;
 - 2. Personen, denen bei einem Dienstunfall oder einer Berufskrankheit Anspruch auf Leistungen zusteht, die den Leistungen der Unfallversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse oder auf einer der dort bezeichneten Funktionen beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Unfallfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind.
 - 3. Personen, die Anspruch auf eine Pensionsleistung bzw. auf Übergangsgeld der in § 1 Abs. 1 Z. 7, 12, 14 lit. b oder 18 bezeichneten Art haben, es sei denn, daß sie gleichzeitig eine der in § 1 Abs. 1 Z. 8 bis 11 angeführten Funktionen ausüben; sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen;
-- 4. Personen, die Anspruch auf einen Emeritierungsbezug haben.
+- 4. Personen, die Anspruch auf einen Emeritierungsbezug haben;
+- 5. Personen, die Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz beziehen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12095344","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
@@ -117,7 +119,8 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 2. bei den in § 1 Abs. 1 Z. 5 genannten Versicherten mit dem Tage des Eintrittes der Unkündbarkeit;
 - 3. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Tag des Entstehens des Anspruches auf die dort bezeichneten Pensionsleistungen bzw. auf Übergangsgeld;
 - 4. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten mit dem Tag der Wirksamkeit der Bestellung;
-- 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Aufnahme in das Dienstverhältnis beziehungsweise mit dem Tag des Entstehens des Anspruches auf Ruhe(Versorgungs)bezug, frühestens mit dem Tag des Wirksamkeitsbeginnes der Verordnung.
+- 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Aufnahme in das Dienstverhältnis beziehungsweise mit dem Tag des Entstehens des Anspruches auf Ruhe(Versorgungs)bezug, frühestens mit dem Tag des Wirksamkeitsbeginnes der Verordnung;
+- 6. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (2) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis im Anschluß an eine Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz wird hinsichtlich der Kranken- und Unfallversicherung mit dem Tag des Dienstantrittes wirksam.
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag.
 
@@ -129,7 +132,8 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 1. bei den in § 1 Abs. 1 Z 1 bis 5 und 17 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung;
 - 2. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden bzw. das Übergangsgeld ausgezahlt wird;
 - 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
-- 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird.
+- 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird;
+- 5. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird.
 (2) Die Unfallversicherung endet bei den in § 1 Abs. 1 Z. 1 und 2 genannten Versicherten überdies mit dem Tag des Wirksamwerdens der Versetzung oder des Übertrittes in den Ruhestand.
 (3) Bei den in § 1 Abs. 1 Z. 8 bis 11 genannten Versicherten bleibt die Versicherung auch nach Beendigung der die Versicherung begründenden Tätigkeit für die Zeit weiterbestehen, für die auf Grund dieser Tätigkeit eine Entschädigung weiter gewährt wird. Bei den in § 1 Abs. 1 Z 8 und 9 genannten Versicherten bleibt die Versicherung auch nach der Beendigung der die Versicherung begründenden Tätigkeit bis zum Ende des betreffenden Monats dann weiterbestehen, wenn ihnen oder ihren Hinterbliebenen ab Beginn des folgenden Monats auf Grund dieser Tätigkeit Ruhe- oder Versorgungsbezüge gebühren.
 (4) Abweichend von Abs. 1 Z 1 endet die Versicherung bei den in § 1 Abs. 1 Z 17 genannten Versicherten erst mit dem Ende des Entgeltanspruches, wenn der Zeitpunkt, in dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Dienstverhältnisses zusammenfällt.
@@ -258,7 +262,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - d) die Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971,
   - e) allfällige Teuerungszulagen,
   - f) Vergütungen auf Grund einer Nebentätigkeit nach § 25 des Gehaltsgesetzes 1956 oder einer vergleichbaren landesgesetzlichen Regelung und Vergütungen für andere Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde,
-  - g) leistungsorientierte Zuschläge gemäß § 8 des Bundesgesetzes über dienstrechtliche Sonderregelungen für ausgegliederten Einrichtungen zur Dienstleistung zugewiesene Beamte, BGBl. I Nr. 138/1997;
+  - g) finanzielle Zuwendungen, die eine (ausgegliederte) Einrichtung ihr zur Dienstleistung zugewiesenen Bundes-(Landes-, Gemeinde)Bediensteten gewährt;
 - 2. für die in § 1 Abs. 1 Z 7 und 14 lit. b genannten Versicherten die dort bezeichneten Pensionsleistungen, ausgenommen die Nebengebührenzulage im Sinne des Nebengebührenzulagengesetzes;
 - 3. für die in § 1 Abs. 1 Z 8 bis 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
 - 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
@@ -270,44 +274,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Für Versicherte, deren Gehalt nicht in Monatsbeträgen festgesetzt ist, gilt als Beitragsgrundlage ein Zwölftel des Jahresbezuges.
 (4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 2 Z 1 und 3 die letzte unmittelbar vor der Beurlaubung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. In Fällen des § 7 Abs. 2 Z 2 bildet der doppelte Betrag des monatlichen Karenzurlaubsgeldes die Grundlage für die Bemessung der Beiträge.
 (5) Grundlage für die Bemessung der Beiträge bei Kürzung, teilweisem oder gänzlichem Entfall der Bezüge sowie teilweisem oder gänzlichem Verzicht auf die Bezüge bildet die letzte vor der Herabsetzung der Bezüge bestandene Beitragsgrundlage im Sinne des Abs. 1.
-(6) Die Beitragsgrundlage darf die Mindestbeitragsgrundlage nicht unter- und die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Als monatliche Mindestbeitragsgrundlage gelten 15% der Höchstbeitragsgrundlage. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales festzustellen.(Anm. 1)
+(6) Die Beitragsgrundlage darf die Mindestbeitragsgrundlage nicht unter- und die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Als monatliche Mindestbeitragsgrundlage gelten 15% der Höchstbeitragsgrundlage. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales festzustellen. (Anm. 1)
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen. Abweichend hievon ist die Mindestbeitragsgrundlage nur dann anzuwenden, wenn die Summe der Beitragsgrundlagen nach den Abs. 1 bis 5 die Mindestbeitragsgrundlage nicht übersteigt; in diesen Fällen ist die Mindestbeitragsgrundlage für die Summe der Beitragsgrundlagen nur einmal heranzuziehen; diese sind anteilsmäßig zu berücksichtigen.
 (8) Bei mehrfacher Krankenversicherung nach diesem Bundesgesetz und einem oder mehreren anderen Bundesgesetzen sind bei der Ermittlung der Beitragsgrundlage die Bestimmungen über die Mindestbeitragsgrundlage nicht anzuwenden.
-(________________________
-Anm. 1: Ab 1.1.1969 beträgt die monatliche Höchstbeitragsgrundlage 4.800 S und die monatliche Mindestbeitragsgrundlage 1.000 S (B-KUVG vom 31.5.1967, BGBl. Nr. 200/1967).
-Ab 1.3.1969 beträgt die monatliche Höchstbeitragsgrundlage 5.600 S und die monatliche Mindestbeitragsgrundlage 1.200 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
-Ab 1.1.Jänner 1970 beträgt die monatliche Höchstbeitragsgrundlage 6.200 S und die monatliche Mindestbeitragsgrundlage 1.300 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
-Ab 1.7.1973 beträgt die monatliche Höchstbeitragsgrundlage 7.400 S und die monatliche Mindestbeitragsgrundlage 1.480 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.1.1973, BGBl. Nr. 72/1973).
-Ab 1.1.1974 beträgt die monatliche Höchstbeitragsgrundlage 7.400 S und die monatliche Mindestbeitragsgrundlage 1.480 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.7.1973, BGBl. Nr. 349/1973).
-Ab 1.7.1974 beträgt die monatliche Höchstbeitragsgrundlage 8.600 S und die monatliche Mindestbeitragsgrundlage 1.720 S (Verordnung des Bundesministers für soziale Verwaltung vom 29.4.1974, BGBl. Nr. 259/1974).
-Ab 1.7.1975 beträgt die monatliche Höchstbeitragsgrundlage 9.800 S und die monatliche Mindestbeitragsgrundlage 1.960 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.6.1975, BGBl. Nr.379/1975).
-Ab 1.7.1976 beträgt die monatliche Höchstbeitragsgrundlage 10.700 S und die monatliche Mindestbeitragsgrundlage 2.140 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.6.1976, BGBl. Nr. 321/1976).
-Ab 1.1.1977 beträgt die monatliche Höchstbeitragsgrundlage 10.800 S und die monatliche Mindestbeitragsgrundlage 2.160 S (in der Fassung der Verordnung vom 23.11.1976, BGBl. Nr. 658/1976).
-Ab 1.3.1977 beträgt die monatliche Höchstbeitragsgrundlage 12.600 S und die monatliche Mindestbeitragsgrundlage 2.520 S (in der Fassung der Verordnung vom 8.2.1977, BGBl. Nr. 94/1977).
-Ab 1.1.1978 beträgt die monatliche Höchstbeitragsgrundlage 13.600 S und die monatliche Mindestbeitragsgrundlage 2.720 S (Verordnung des Bundesministers für soziale Verwaltung vom 16.12.1977, BGBl. Nr. 8/1978).
-Ab 1.7.1979 beträgt die monatliche Höchstbeitragsgrundlage 14.200 S und die monatliche Mindestbeitragsgrundlage 2.840 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.12.1978, BGBl. Nr. 12/1979).
-Ab 1.1.1980 beträgt die monatliche Höchstbeitragsgrundlage 14.800 S und die monatliche Mindestbeitragsgrundlage 2.960 S (Verordnung des Bundesministers für soziale Verwaltung vom 17.12.1979, BGBl. Nr. 5/1980).
-Ab 1.1.1981 beträgt die monatliche Höchstbeitragsgrundlage 15.700 S und die monatliche Mindestbeitragsgrundlage 3.140 S (Verordnung des Bundesministers für soziale Verwaltung vom 30.12.1980, BGBl. Nr. 26/1981).
-Ab 1.1.1982 beträgt die monatliche Höchstbeitragsgrundlage 16.600 S und die monatliche Mindestbeitragsgrundlage 3.320 S (Verordnung des Bundesministers für soziale Verwaltung vom 11.12.1981, BGBl. Nr. 586/1981).
-Ab 1.1.1983 beträgt die monatliche Höchstbeitragsgrundlage 17.300 S und die monatliche Mindestbeitragsgrundlage 3.460 S (Verordnung des Bundesministers für soziale Verwaltung vom 30.12.1982, BGBl. Nr. 19/1983).
-Ab 1.1.1984 beträgt die monatliche Höchstbeitragsgrundlage 18.000 S und die monatliche Mindestbeitragsgrundlage 3.600 S (Verordnung des Bundesministers für soziale Verwaltung vom 14.12.1983, BGBl. Nr. 638/1983).
-Ab 1.1.1985 beträgt die monatliche Höchstbeitragsgrundlage 18.900 S und die monatliche Mindestbeitragsgrundlage 3.780 S (Verordnung des Bundesministers für soziale Verwaltung vom 17.12.1984, BGBl. Nr. 9/1985).
-Ab 1.1.1986 beträgt die monatliche Höchstbeitragsgrundlage 19.600 S und die monatliche Mindestbeitragsgrundlage 3.920 S (Verordnung des Bundesministers für soziale Verwaltung vom 18.12.1985, BGBl. Nr. 5/1986).
-Ab 1.1.1987 beträgt die monatliche Höchstbeitragsgrundlage 20.200 S und die monatliche Mindestbeitragsgrundlage 4.040 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.1.1987, BGBl. Nr. 22/1987).
-Für das zweite Halbjahr 1988 beträgt die monatliche Höchstbeitragsgrundlage 27.600 S und die monatliche Mindestbeitragsgrundlage 4.140 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19.7.1988, BGBl. Nr. 432).
-Ab 1.1.1989 beträgt die monatliche Höchstbeitragsgrundlage 28.200 S und die monatliche Mindestbeitragsgrundlage 4.230 S (Verordnung des Bundesministers für Arbeit und Soziales vom 20.12.1988, BGBl. Nr. 729).
-Ab 1.1.1990 beträgt die monatliche Höchstbeitragsgrundlage 28.800 S und die monatliche Mindestbeitragsgrundlage 4.320 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19.12.1989, BGBl. Nr. 653).
-Ab 1.1.1991 beträgt die monatliche Höchstbeitragsgrundlage 30.000 S und die monatliche Mindestbeitragsgrundlage 4.500 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 792/1990).
-Ab 1.1.1992 beträgt die monatliche Höchstbeitragsgrundlage 31.800 S und die monatliche Mindestbeitragsgrundlage 4.770 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 716/1991).
-Ab 1.1.1993 beträgt die monatliche Höchstbeitragsgrundlage 33.600 S und die monatliche Mindestbeitragsgrundlage 5.040 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 854/1992).
-Ab 1.1.1994 beträgt die monatliche Höchstbeitragsgrundlage 36.000 S und die monatliche Mindestbeitragsgrundlage 5.400 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 887/1993).
-Ab 1.1.1995 beträgt die monatliche Höchstbeitragsgrundlage 37.800 S und die monatliche Mindestbeitragsgrundlage 5.670 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 1025/1994).
-Ab 1.1.1996 beträgt die monatliche Höchstbeitragsgrundlage 39.000 S und die monatliche Mindestbeitragsgrundlage 5.850 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 807/1995).
-Ab 1.1.1997 beträgt die monatliche Höchstbeitragsgrundlage 40 800 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 731/1996).
-Ab 1.1.1998 beträgt die monatliche Höchstbeitragsgrundlage 42 000 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 432/1997).
-Ab 1.1.1999 beträgt die monatliche Höchstbeitragsgrundlage 42 600 S und die monatliche Mindestbeitragsgrundlage 6 390 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 454/1998).
-Ab 1.1.2000 beträgt die monatliche Höchstbeitragsgrundlage 43 200 S und die monatliche Mindestbeitragsgrundlage 6 480 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 512/1999).
-Ab 1.1.2001 beträgt die monatliche Höchstbeitragsgrundlage 44 400 S und die monatliche Mindestbeitragsgrundlage 6 660 S (Verordnung des Bundesministers soziale Sicherheit und Generationen, BGBl. II Nr. 408/2000).)
+(___________________
+Anm. 1: Ab 1.1.2002 beträgt die monatliche Höchstbeitragsgrundlage 3 270,00 € und die monatliche Mindestbeitragsgrundlage 490,50 € (Verordnung des Bundesministers für soziale Sicherheit und Generationen, BGBl. II Nr. 474/2001).
+Ab 1.1.2003 beträgt die monatliche Höchstbeitragsgrundlage 3 360,00 € und die monatliche Mindestbeitragsgrundlage 504,00 € (Verordnung des Bundesministers für soziale Sicherheit und Generationen, BGBl. II Nr. 456/2002).)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12095482","since":"1994-11-26","amended_by":"BGBl. Nr. 923/1994"} -->
@@ -331,7 +303,7 @@ der Beitragsgrundlage.
 
 **Zusatzbeitrag für Angehörige**
 § 20b. (1) Für Angehörige (§ 56) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (des Ruhegenusses) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Für das Verfahren zur Eintreibung des Zusatzbeitrages gilt § 64 ASVG sinngemäß.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Für das Verfahren zur Eintreibung des Zusatzbeitrages gilt § 64 ASVG sinngemäß. Davon abweichend ist bei Versicherten nach § 1 Abs. 1 Z 18 auf Antrag der Zusatzbeitrag von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und vom zuständigen Pensionsversicherungsträger an die Versicherungsanstalt zu überweisen.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
 - 1. für Personen nach § 56 Abs. 2 Z 2 bis 6 und Abs. 3;
 - 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 56 Abs. 3 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
@@ -412,7 +384,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
   - b) die ruhegenußfähigen (pensionsfähigen) Zulagen,
   - c) die Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes,
   - d) allfällige Teuerungszulagen,
-  - e) leistungsorientierte Zuschläge gemäß § 8 des Bundesgesetzes über dienstrechtliche Sonderregelungen für ausgegliederten Einrichtungen zur Dienstleistung zugewiesene Beamte, BGBl. I Nr. 138/1997;
+  - e) finanzielle Zuwendungen, die eine (ausgegliederte) Einrichtung ihr zur Dienstleistung zugewiesenen Bundes-(Landes-, Gemeinde)Bediensteten gewährt;
 - 2. für die in § 1 Abs. 1 Z. 3 genannten Versicherten die Dienstbezüge, soweit diese nach den Bestimmungen des Bundestheaterpensionsgesetzes als Ruhegenußermittlungsgrundlage gelten;
 - 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
 - 4. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
@@ -460,8 +432,14 @@ Anm. 1: gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40027195","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
+**Informations- und Aufklärungspflicht**
+§ 27a. Die Versicherungsanstalt und das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
+
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR40027196","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+
 **Vergütung für die Mitwirkung an fremden Aufgaben**
-§ 27a. Soweit die Versicherungsanstalt zur Mitwirkung an der Durchführung der den Arbeiterkammern und der Bundesarbeitskammer übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten gemäß § 45a des Arbeiterkammergesetzes 1992 verpflichtet ist, gebührt ihr zur Abgeltung der Kosten eine Vergütung, deren Höhe der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der beteiligten Stellen festsetzt.
+§ 27b. Soweit die Versicherungsanstalt zur Mitwirkung an der Durchführung der den Arbeiterkammern und der Bundesarbeitskammer übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten gemäß § 45a des Arbeiterkammergesetzes 1992 verpflichtet ist, gebührt ihr zur Abgeltung der Kosten eine Vergütung, deren Höhe der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der beteiligten Stellen festsetzt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12095498","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -494,6 +472,7 @@ Anm. 1: gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18 (Anm.: richtig: Z 17 bis 19)**
 **Anwendung von Bestimmungen der Abschnitte II, IV und V des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes**
 § 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+Vorläufiger Beginn der Krankenversicherung für Pensionisten gemäß § 10 Abs. 7,
 Verlängerung bzw. Weiterbestand der Pflichtversicherung gemäß § 11 Abs. 2,
 Wirkung der An- und Abmeldung der Pflichtversicherten gemäß § 33 Abs. 1 zweiter Satz,
 Beitragspflicht während einer Arbeitsunfähigkeit gemäß § 57,
@@ -635,9 +614,9 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 **Auszahlung von Leistungen**
 § 45. (1) Die Renten aus der Unfallversicherung werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder einen gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Rentenbezieher zur Verfügung stehen. Die Versicherungsanstalt kann bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen. Das Versehrtengeld ist wöchentlich im nachhinein auszuzahlen. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens zwei Wochen betragende Zeiträume im nachhinein vorgenommen wird.
 (2) Einmalige Geldleistungen sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
-(3) Alle Rentenzahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 67/2001)
 (4) Auf Verlangen der Versicherungsanstalt haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
-(5) Die Renten sind in der Regel über das Postsparkassenamt auszuzahlen. Gebühren für die Zustellung sind von der Versicherungsanstalt zu zahlen. Das gleiche gilt in der Krankenversicherung für die Zustellung der Geldleistungen (der an Stelle von Sachleistungen gewährten Erstattungsbeträge), soweit diese im Wege der Postsparkasse vorgenommen wird.
+(5) Die Geldleistungen sind bargeldlos zu erbringen, wenn und so lange der (die) Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt. Gebühren für die Zustellung sind von der Versicherungsanstalt zu zahlen. Das gleiche gilt in der Krankenversicherung für die Zustellung der Geldleistungen (der an Stelle von Sachleistungen gewährten Erstattungsbeträge).
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12095516","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -766,7 +745,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 - 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
 - 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben;
 - 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
-Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts(Pflegschafts)gerichtes in Pflege eines Dritten befindet.
+Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
 (3) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
@@ -800,7 +779,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 <!-- {"label":"§ 58","id":"NOR40027223","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Erkrankung im Ausland**
-§ 58. (1) Hält sich ein Versicherter im dienstlichen Auftrag im Ausland auf, so erhält er für die Dauer des Auslandsaufenthaltes die ihm nach diesem Bundesgesetz zustehenden Sachleistungen vom Dienstgeber. Dies gilt auch für Angehörige (§ 56), wenn und solange sie sich aus einem der in § 56 Abs. 1 Z. 1 und 2 angeführten Gründe im Ausland aufhalten.
+§ 58. (1) Hält sich ein Versicherter im dienstlichen Auftrag im Ausland auf, so erhält er für die Dauer des Auslandsaufenthaltes die ihm nach diesem Bundesgesetz zustehenden Sachleistungen vom Dienstgeber. Dies gilt – unbeschadet einer Pflichtversicherung nach § 1 Abs. 1 Z 20 – auch für Angehörige (§ 56), wenn und solange sie sich aus einem der in § 56 Abs. 1 Z. 1 und 2 angeführten Gründe im Ausland aufhalten.
 (2) Der Dienstgeber hat binnen einem Monat den Eintritt des Versicherungsfalles der Versicherungsanstalt mitzuteilen; diese kann die Leistungen auch selbst erbringen.
 (3) Die Versicherungsanstalt erstattet dem Dienstgeber höchstens jene Kosten, die ihr bei Inanspruchnahme im Inland erwachsen wären. Für die Unterbringung in einer Krankenanstalt leistet die Versicherungsanstalt einen Pflegekostenzuschuß gemäß § 68a.
 (4) Zwischen der Versicherungsanstalt und dem Dienstgeber kann, wenn dies der Verwaltungsvereinfachung dient, eine Vereinbarung getroffen werden, wonach der Anspruch des Dienstgebers nach Abs. 3 durch einen von der Versicherungsanstalt zu leistenden Pauschbetrag abgegolten wird. Die Vereinbarung hat auch sonstige die Kostenerstattung betreffende Fragen, wie die Fälligkeit der Pauschbeträge, die Geltungsdauer der Vereinbarung und die Auflösungsgründe zu regeln.
@@ -940,7 +919,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - 3. wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
 - 4. wenn es sich um eine ansteckende Krankheit handelt.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
-(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957), und in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 des Krankenanstaltengesetzes).
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957), und in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 des Krankenanstaltengesetzes).
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12095544","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -1183,11 +1162,12 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 <!-- {"label":"§ 93","id":"NOR40027226","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Bemessungsgrundlage**
-§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3 und 3a das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und leistungsorientierte Zuschläge, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
+§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
 (2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
-(3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 2600 S.
+(3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 188,95 €.
 (3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
-(4) Die Bemessungsgrundlage nach Abs. 1 bis 3a ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
+(3b) Die Bemessungsgrundlage für die im § 91 Abs. 2 genannten Personen ist, sofern die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist, nach § 181a Abs. 2 erster Satz ASVG oder nach § 182 ASVG zu ermitteln.
+(4) Die Bemessungsgrundlage nach Abs. 1 bis 3b ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12095574","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -1481,7 +1461,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 <!-- {"label":"§ 119","id":"NOR40027227","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Gegenseitige Verwaltungshilfe**
-§ 119. Die Versicherungsanstalt und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, im automationsunterstützten Datenverkehr zwischen der Versicherungsanstalt und den übrigen Trägern der Sozialversicherung (Hauptverband der österreichischen Sozialversicherungsträger), die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+§ 119. Die Versicherungsanstalt und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 4 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, im automationsunterstützten Datenverkehr zwischen der Versicherungsanstalt und den übrigen Trägern der Sozialversicherung (Hauptverband der österreichischen Sozialversicherungsträger), die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR12095607","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
@@ -1587,7 +1567,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 131. (1) Die Verwaltungskörper haben sich zur Durchführung ihrer Aufgaben der Hauptstelle und der Landesstellen zu bedienen.
 (2) Die Hauptstelle ist am Sitz der Versicherungsanstalt zu errichten.
 (3) Landesstellen sind für die Länder Wien, Niederösterreich und Burgenland mit dem Sitz in Wien, für das Land Steiermark mit dem Sitz in Graz, für das Land Oberösterreich mit dem Sitz in Linz, für das Land Kärnten mit dem Sitz in Klagenfurt, für das Land Tirol mit dem Sitz in Innsbruck, für das Land Salzburg mit dem Sitz in Salzburg und für das Land Vorarlberg mit dem Sitz in Bregenz zu errichten.
-(4) Auftraggeber im Sinne des § 3 Z 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, ist bei der Durchführung hinsichtlich der den Landesstellenausschüssen gemäß § 146 Abs. 1 und 2 obliegenden Aufgaben stets die Hauptstelle.
+(4) Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 ist bei der Durchführung hinsichtlich der den Landesstellenausschüssen gemäß § 146 Abs. 1 und 2 obliegenden Aufgaben stets die Hauptstelle.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12095619","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -1867,9 +1847,9 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 
 **ABSCHNITT III**
 **Vermögensverwaltung**
-**Jahresvoranschlag**
-§ 150. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
-(2) Geschäftsjahr ist das Kalenderjahr.
+**Jahresvoranschlag und Gebarungsvorschaurechnung**
+§ 150. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Voranschlag und im Zusammenhang damit vierteljährlich eine rollierende Gebarungsvorschaurechnung zu erstellen.
+(2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden zwei Geschäftsjahre.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40027230","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
@@ -1879,7 +1859,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (2) Die Versicherungsanstalt hat statistische Nachweisungen zu verfassen.
 (3) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) und für die statistischen Nachweisungen (Abs. 2) zu erlassen.
 (4) Soweit die Einnahmen nach § 22 Abs. 3 die Aufwendungen eines Geschäftsjahres für die erweiterte Heilbehandlung sowie die medizinischen Maßnahmen der Rehabilitation übersteigen, sind sie einer gesonderten Rücklage zuzuführen. Diese Rücklage darf nur zur Anschaffung oder Herstellung abnutzbarer Wirtschaftsgüter für die Zwecke der erweiterten Heilbehandlung verwendet werden.
-(5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+(5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 152
 <!-- {"label":"§ 152","id":"NOR12095648","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -1962,12 +1942,12 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 
 **Abschnitt VII**
 **Datenverarbeitung**
-§ 159a. Die Versicherungsanstalt ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihr gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
+§ 159a. Die Versicherungsanstalt ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihr gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
 
 ## § 159b
 <!-- {"label":"§ 159b","id":"NOR40027232","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
-§ 159b. Die Versicherungsnummer nach § 31 Abs. 3 Z 14 des Allgemeinen Sozialversicherungsgesetzes sowie die bei den Sozialversicherungsträgern (beim Hauptverband der österreichischen Sozialversicherungsträger) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden.
+§ 159b. Die Versicherungsnummer nach § 31 Abs. 4 Z 1 des Allgemeinen Sozialversicherungsgesetzes sowie die bei den Sozialversicherungsträgern (beim Hauptverband der österreichischen Sozialversicherungsträger) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden.
 
 ## § 159d
 <!-- {"label":"§ 159d","id":"NOR40027233","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
@@ -1976,7 +1956,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
 § 159d. (1) Die Abgabenbehörden des Bundes haben der Versicherungsanstalt nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
 Name (Familienname und Vorname), Versicherungsnummer und Anschrift
-- 1. der Person, für die Anspruch auf Familienbeihilfe gemäß § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 besteht, und
+- 1. der Person, für die Anspruch auf Familienbeihilfe nach § 2 Abs. 1 lit. b, c und f sowie nach § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967 besteht, und
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
@@ -2245,7 +2225,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 **Schlußbestimmungen zu Art. 12 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (25. Novelle)**
 § 187. (1) § 56 Abs. 9 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
 (2) § 24b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2000 in Kraft.
-(2a) § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2003 in Kraft.
+(2a) § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2005 in Kraft.
 (3) § 2 Abs. 1 Z 5 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
 (4) Bezieher eines Ruhe(Versorgungs)bezuges, die am 31. Dezember 1999 gemäß § 2 Abs. 1 Z 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war.
 
@@ -2288,7 +2268,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 174/1999 (27. Novelle)**
 § 193. (1) Es treten in Kraft:
 - 1. mit 1. August 1999 die §§ 7 Abs. 2 Z 2, 13 Abs. 1 Z 5 und Abs. 3, 19 Abs. 1 Z 1 lit. f und g sowie Abs. 2, 26 Abs. 1 Z 1 lit. d und e, 35 Abs. 1, 53 Abs. 1 Z 2 und 3, 55 Abs. 4, 55a, 79 Abs. 1 und 3, 84 in der Fassung der Z 19, 90 Abs. 2 Z 2, 93 Abs. 1 in der Fassung der Z 23 sowie die Überschrift zu § 191 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
-- 2. mit 1. Jänner 2003 § 57 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
+- 2. mit 1. Jänner 2005 § 57 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
 - 3. rückwirkend mit 1. Jänner 1999 die §§ 6 Abs. 4, 22 Abs. 5 und 6, 30a samt Überschrift, 84 in der Fassung der Z 20, 85 samt Überschrift, 93 Abs. 1 in der Fassung der Z 22, Abs. 3a und 4 sowie 151a und die Überschrift zu Abschnitt VI des Ersten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999.
 (2) § 75 samt Überschrift tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 
@@ -2297,7 +2277,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlussbestimmungen zu Art. 4 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
 § 194. (1) § 19 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft.
-(2) Bis zum Inkrafttreten des § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999 mit 1. Jänner 2003 sind die im § 1 Abs. 1 bezeichneten Personen, die nach einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert oder die Mitglied einer Krankenfürsorgeanstalt (§ 2) sind, in der Krankenversicherung nach diesem Bundesgesetz nur dann versichert, wenn ihre Beitragsgrundlage nach § 19 die Geringfügigkeitsgrenze nach § 5 Abs. 2 Z 2 ASVG übersteigt und das Versicherungsverhältnis nach dem 31. Dezember 1999 begründet wird.
+(2) Bis zum Inkrafttreten des § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999 mit 1. Jänner 2005 sind die im § 1 Abs. 1 bezeichneten Personen, die nach einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert oder die Mitglied einer Krankenfürsorgeanstalt (§ 2) sind, in der Krankenversicherung nach diesem Bundesgesetz nur dann versichert, wenn ihre Beitragsgrundlage nach § 19 die Geringfügigkeitsgrenze nach § 5 Abs. 2 Z 2 ASVG übersteigt und das Versicherungsverhältnis nach dem 31. Dezember 1999 begründet wird.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40016207","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -2366,8 +2346,8 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 ## § 201
 <!-- {"label":"§ 201","id":"NOR40027237","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
-Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 103/2001
-§ 201. Die §§ 1 Abs. 1 Z 18 und 19, 3 Z 3 und 4, 5 Abs. 1 Z 5 und 6 sowie 6 Abs. 1 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 103/2001**
+§ 201. Die §§ 1 Abs. 1 Z 20, 3 Z 5, 5 Abs. 1 Z 5 und 6 sowie 6 Abs. 1 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 202
 <!-- {"label":"§ 202","id":"NOR40023310","since":"2001-11-28","amended_by":"BGBl. I Nr. 131/2001"} -->
