@@ -139,7 +139,7 @@ bei Gesellschaften mit beschränkter Haftung außerdem:
 
 **Mitteilungspflichten**
 § 13. (1) Die Gerichte und Verwaltungsbehörden, die Staatsanwaltschaften, die zuständigen gesetzlichen Interessenvertretungen, sowie die Notare als Gerichtskommissäre in Verlassenschaftssachen haben die zu ihrer Kenntnis gelangenden Fälle einer unrichtigen, unvollständigen oder unterlassenen Anmeldung oder Eintragung dem Gericht unverzüglich mitzuteilen.
-(2) Die Gewerbebehörde ist verpflichtet, bei den nach § 2 eingetragenen Rechtsträgern den Gewerberechtswortlaut, Gewerbeinhaber, gewerberechtlichen Geschäftsführer oder Pächter sowie sonstige Rechtsverhältnisse gewerberechtlicher Art samt allen die Gewerbeausübung betreffenden Änderungen unverzüglich dem Gericht mitzuteilen. Diese Mitteilung ist in die Urkundensammlung aufzunehmen.
+(2) Die Gewerbebehörde ist verpflichtet, bei den nach § 2 eingetragenen Rechtsträgern den Gewerberechtswortlaut, Gewerbeinhaber, gewerberechtlichen Geschäftsführer oder Pächter, Fortbetriebsberechtigten, Standort und die Zwangsverpachtung oder Zwangsverwaltung sowie alle Änderungen und Löschungen der oben genannten Daten unverzüglich dem Gericht mitzuteilen. Dieser Mitteilungspflicht ist durch Verknüpfung der Daten des Zentralen Gewerberegisters mit der Datenbank des Firmenbuchs nachzukommen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12035640","since":"1991-01-01"} -->
@@ -162,7 +162,8 @@ Allgemeines
 <!-- {"label":"§ 16","id":"NOR12039260","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
 
 **Eintragungsbegehren**
-§ 16. Die Anmeldung hat die begehrte Eintragung bestimmt zu bezeichnen.
+§ 16. (1) Die Anmeldung hat die begehrte Eintragung bestimmt zu bezeichnen.
+(2) Wurde bereits eine Gewerbeberechtigung erteilt, so ist bei der ersten Anmeldung zum Firmenbuch auch das Ordnungsmerkmal der erteilten Gewerbeberechtigung anzuführen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12035643","since":"1991-01-01"} -->
@@ -205,7 +206,11 @@ bleiben unberührt.
 
 **Benachrichtigungen**
 § 22. (1) Von allen Eintragungen ist das zuständige Finanzamt für Gebühren und Verkehrsteuern (in Vorarlberg das Finanzamt Feldkirch) zu benachrichtigen.
-(2) Von der Eintragung eines persönlich haftenden Gesellschafters einer Personengesellschaft des Handelsrechts oder einer Erwerbsgesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen ist die Sozialversicherungsanstalt der gewerblichen Wirtschaft unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist, zu benachrichtigen.
+(2) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist zu benachrichtigen
+- a) von der Eintragung eines persönlich haftenden Gesellschafters einer Personengesellschaft des Handelsrechts oder einer Erwerbsgesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen, jeweils unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
+- b) von der Eintragung eines Gesellschafters einer Gesellschaft mit beschränkter Haftung und der Löschung solcher Eintragungen;
+- c) von Änderungen der Firma, der Rechtsform und des Sitzes einer Personengesellschaft des Handelsrechtes, einer Erwerbsgesellschaft oder einer Gesellschaft mit beschränkter Haftung.
+(3) Diese Benachrichtigungen sind nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg durchzuführen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12035649","since":"1991-01-01"} -->
@@ -282,6 +287,7 @@ bleiben unberührt.
 (2) In die in die Urkundensammlung aufgenommenen Urkunden ist in der Geschäftsstelle des Gerichts Einsicht zu gewähren. Soweit der Inhalt von Urkunden in der Datenbank des Firmenbuchs gespeichert ist (§ 29 Abs. 2), können auf Verlangen auch Ausdrucke dieser Urkunden ausgefertigt werden.
 (3) Auszüge aus dem Firmenbuch sind von jedem in § 120 JN genannten Gerichtshof, nach Maßgabe der technischen Möglichkeiten auch von den Bezirksgerichten zu gewähren.
 (4) Gelöschte Eintragungen werden nur auf besonderen Antrag in den Auszug aufgenommen.
+(5) Auf Verlangen können auch die im § 13 Abs. 2 angeführten Daten aus dem zentralen Gewerberegister im Firmenbuchauszug wiedergegeben werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12036750","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
@@ -320,6 +326,13 @@ bleiben unberührt.
 
 **Anwendung des Datenschutzgesetzes**
 § 38. Die §§ 8 Abs. 5, 11, 12, 25 und 32 bis 34 des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, sind auf das Firmenbuch nicht anzuwenden.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160324","since":"1996-07-01"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. I Nr. 10/1997, zu § 13, BGBl. Nr. 10/1991)**
+§ 13 Abs. 2 des Firmenbuchgesetzes in der Fassung des Art. II Z 1 dieses Bundesgesetzes ist erst nach Errichtung des zentralen Gewerberegisters anzuwenden.
 
 ## Art. 22
 <!-- {"label":"Art. 22","id":"NOR12035684","since":"1991-01-01"} -->
