@@ -3247,6 +3247,26 @@ Nebengebühren
 (3) (Anm.: tritt mit 1. 6. 1996 in Kraft)
 (4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
 
+## § 113b
+<!-- {"label":"§ 113b","id":"NOR12111226","since":"1996-06-01","amended_by":"BGBl. Nr. 375/1996"} -->
+
+Ruhegenußfähigkeit von Mehrleistungsanteilen bestimmter Zulagen und
+Fixgehälter
+§ 113b. (1) Diese Bestimmung gilt für Beamte, die vor dem 1. Juni 2001 mit Anspruch auf Ruhegenuß nach dem Pensionsgesetz 1965 aus dem Dienststand ausgeschieden sind, für ihre versorgungsberechtigten Hinterbliebenen und die versorgungsberechtigten Hinterbliebenen nach und Angehörigen von Beamten, die vor dem 1. Juni 2001 im Dienststand verstorben sind, wenn der Bemessung ihres Pensionsanspruches (nicht jedoch bloß des Anspruches auf Nebengebührenzulage) ein Mehrleistungsanteil einer der folgenden Zulagen oder eines der folgenden Fixgehälter zugrunde liegt:
+- 1. Funktionszulage nach § 30 Abs. 4, § 74 Abs. 4 oder § 91 Abs. 4,
+- 2. Fixgehalt nach den §§ 31 oder 87,
+- 3. Verwendungszulage nach § 34 Abs. 4 und 5, § 92 Abs. 4 und 5, § 121 Abs. 1 Z 3 oder nach § 30a Abs. 1 Z 3 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
+- 4. Dienstzulage nach den §§ 44 oder 49a und für Beamte der Fernmeldehoheitsverwaltung die Dienstzulage nach § 105 Abs. 4 oder nach § 82c Abs. 4 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
+- 5. Dienstzulage nach den §§ 68 und 68a des Richterdienstgesetzes.
+(2) Für die Zeit vom 1. Juni 1996 bis zum Ablauf des 31. Dezember 1996 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 die im Verhältnis 85,5 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften zugrunde zu legen.
+(3) Für die Zeit ab dem 1. Jänner 1997 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 zugrunde zu legen:
+- 1. die im Verhältnis 83 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte vor Ablauf des 31. Mai 1997,
+- 2. die im Verhältnis 85,92 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 1997 bis zum Ablauf des 31. Mai 1998,
+- 3. die im Verhältnis 89,06 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 1998 bis zum Ablauf des 31. Mai 1999,
+- 4. die im Verhältnis 92,43 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 1999 bis zum Ablauf des 31. Mai 2000,
+- 5. die im Verhältnis 96,06 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 2000 bis zum Ablauf des 31. Mai 2001
+aus dem Dienststand ausgeschieden ist.
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12111227","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
@@ -3514,6 +3534,10 @@ nicht übersteigen. In der Dienstklasse III der Verwendungsgruppe A sind für di
 - 2. die Verwendungszulage nach Abs. 1 Z 3 nach dem Grad der höheren Verantwortung und unter entsprechender Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen
 zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 (4a) Die Zahl der angeordneten Überstunden und die Menge allfälliger sonstiger Mehrdienstleistungen, die der Bemessung des unter Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen bemessenen Teiles (Mehrleistungsanteiles) der Verwendungszulage nach Abs. 1 Z 3 zugrunde liegen, sind im Laufe des Mai 1996 für die Zeit ab 1. Juni 1996 auf 85,5% zu verringern.
+(4b) Der Mehrleistungsanteil dieser Verwendungszulage ist ab dem Tag, mit dem die Verringerung nach Abs. 4a wirksam wird im Ausmaß von 85,5% der sich aus den Abs. 2 oder 3 ergebenden Höhe durch Bescheid festzusetzen. Ist die Verwendungszulage in Vorrückungsbeträgen festgesetzt, gelten die der Gehaltsstufe des Beamten näher liegenden Vorrückungsbeträge als Mehrleistungsanteil, die ferner liegenden Vorrückungsbeträge als Funktionsanteil der Verwendungszulage. Ist das Ausmaß des Mehrleistungsanteiles nicht festgesetzt, so ist die gesamte Verwendungszulage nach Abs. 1 Z 3 im Ausmaß von 92,75% durch Bescheid festzusetzen. Wird eine Verwendungszulage nach Abs. 1 Z 3 mit Wirkung vom 1. Juni 1996 oder mit Wirkung von einem späteren Tag
+- 1. erstmalig bemessen oder
+- 2. aus einem anderen als dem in Abs. 4a angeführten Grund neu bemessen,
+so sind die Bemessungsvorschriften des ersten und zweiten Satzes ab dem Tag der Wirksamkeit dieser Bemessung oder Neubemessung auf den Mehrleistungsanteil dieser Verwendungszulage anzuwenden; der Mehrleistungsanteil der Verwendungszulage ist jedenfalls gesondert auszuweisen.
 (5) Durch die Verwendungszulage nach Abs. 1 Z 3 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten.
 (6) Die Verwendungszulage ist neu zu bemessen, wenn der Beamte befördert, überstellt oder auf einen anderen Arbeitsplatz versetzt wird.
 (7) Hat ein Beamter in einem Dienstbereich, bei dem es gemäß § 41 BDG 1979 nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, während der letzten zwölf Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand während insgesamt 96 Monaten hindurch Anspruch auf eine Verwendungszulage nach Abs. 1 Z 3 gehabt und ist dieser Anspruch vor seinem Übertritt oder seiner Versetzung in den Ruhestand weggefallen, so ist diese Zulage nach den der letzten Bemessung zugrundeliegenden Kriterien (Anzahl der Vorrückungsbeträge oder Hundertsätze des Gehaltes der Gehaltsstufe 2 der Dienstklasse V) ruhegenußfähig.
