@@ -238,10 +238,10 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 (4) Für Amtshandlungen des Fachhochschulrates sowie für Amtshandlungen des Bundesministers für Wissenschaft und Forschung in Fachhochschulangelegenheiten sind keine Verwaltungsabgaben gemäß § 78 des Allgemeinen Verwaltungsverfahrensgesetzes zu entrichten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12124858","since":"1993-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR40023860","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Strafbestimmung**
-§ 18. Wer die Bezeichnungen Fachhochschul-Studiengang oder Fachhochschule unberechtigt führt oder die in § 5 genannten akademischen Grade unberechtigt verleiht oder führt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist, falls die Tat nicht nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, mit einer Geldstrafe bis zu 500 000 S zu bestrafen. Einnahmen auf Grund derartiger Geldstrafen sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes für Ausgaben betreffend Fachhochschul-Studiengänge zweckgebunden zu verwenden.
+§ 18. Wer die Bezeichnungen Fachhochschul-Studiengang oder Fachhochschule unberechtigt führt oder die in § 5 genannten akademischen Grade unberechtigt verleiht oder führt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist, falls die Tat nicht nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, mit einer Geldstrafe bis zu 36 300 Euro zu bestrafen. Einnahmen auf Grund derartiger Geldstrafen sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes für Ausgaben betreffend Fachhochschul-Studiengänge zweckgebunden zu verwenden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12124859","since":"1993-10-01"} -->
