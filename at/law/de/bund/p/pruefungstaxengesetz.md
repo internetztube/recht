@@ -51,7 +51,7 @@ kann, und dem die Betreuung fortsetzenden Prüfer jeweils die in Z 2 lit. a und 
 (2) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 1 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zu Grunde zu legen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40026604","since":"2002-01-09","amended_by":"BGBl. I Nr. 13/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40054746","since":"2004-08-10","amended_by":"BGBl. I Nr. 104/2004"} -->
 
 § 6. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1976 in Kraft.
 (2) § 3 Abs. 3 und Abschnitt II Z 1 und 2 und Abschnitt V lit. d sublit. aa der Anlage I in der Fassung des Bundesgesetzes BGBl. Nr. 517/1993 treten mit 1. Mai 1993 in Kraft. Anlage I Abschnitt II Z 1 bis 3, Abschnitt III Z 1 bis 3, 6 und 7, Abschnitt V lit. d (Überschrift), Abschnitt V lit. d sublit. aa Z 1 und 2 und sublit. cc in der Fassung des Bundesgesetzes BGBl. Nr. 645/1994 treten mit 15. April 1994 in Kraft. Anlage I Abschnitt II Z 8 und Abschnitt III Z 1 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/1997 treten mit 1. März 1997 in Kraft.
@@ -63,6 +63,7 @@ kann, und dem die Betreuung fortsetzenden Prüfer jeweils die in Z 2 lit. a und 
 Z 1, Z 3, Z 4, Z 5, Z 6, Z 7, Z 8, Abschnitt V lit. d sublit. aa Z 1, Z 2, sublit. bb, sublit. cc, sublit. dd und sublit. ff mit 1. April 2000.
 (6) § 3 Abs. 2, § 7 sowie die Anlagen I und II in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2002 treten mit 1. September 2001 in Kraft.
 (7) In der Fassung des Bundesgesetzes BGBl. I Nr. 13/2002 treten weiters in Kraft: § 5 Abs. 2 sowie die Tabellen zu den Anlagen I und II und die Änderung der Währungsbezeichnung in der Fassung der Z 8 und 9 mit 1. Jänner 2002.
+(8) § 3 Abs. 1 und 4 sowie die Anlagen I und II in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2004 treten mit 1. September 2004 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40026605","since":"2001-09-01","amended_by":"BGBl. I Nr. 13/2002"} -->
