@@ -330,7 +330,7 @@ Vollziehung
 öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich § 2 Abs. 2, 4 und 6, § 3 Abs. 1 sowie § 17 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 18, § 19 Abs. 1 Z 1 und 3, § 19 Abs. 2 und 4 und § 21 Abs. 1 zweiter bis vierter Satz der Bundesminister für Finanzen, hinsichtlich § 21 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich der übrigen Bestimmungen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40020708","since":"2001-08-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40026962","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **4. Teil**
 **Inkrafttreten**
@@ -342,3 +342,4 @@ Vollziehung
 (5) § 2 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 tritt mit 1. Jänner 2000 in Kraft; die vom Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen gemäß § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/1998 festgelegten Kriterien sind bis zum Wirksamwerden der Festsetzung der Benützungsentgeltkategorien und Benützungsentgeltsätze nach § 2 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 anzuwenden.
 (6) § 2 Abs. 6 letzter Satz und § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Jänner 2000 in Kraft.
 (7) § 21 Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 tritt mit 1. Oktober 2000 in Kraft.
+(8) § 2 Abs. 7 und § 21 Abs. 6 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
