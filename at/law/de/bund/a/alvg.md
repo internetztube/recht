@@ -27,15 +27,14 @@ language_status: "official"
 - g) Personen, die an einer Eignungsausbildung im Sinne der §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen,
 - h) Zeitsoldaten, soweit sie Anspruch auf berufliche Bildung haben (§§ 33 bzw. 41 Abs. 4 des Wehrgesetzes 1978, BGBl. Nr. 150), im letzten Jahr ihres Wehrdienstes als Zeitsoldaten,
 - i) Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 des Allgemeinen Sozialversicherungsgesetzes berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt,
-soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert oder selbstversichert (§ 19a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955) oder Anspruch auf Leistungen einer Krankenfürsorgeanstalt haben und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
+soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert sind oder Anspruch auf Leistungen einer Krankenfürsorgeanstalt haben und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
 (2) Ausgenommen von der Arbeitslosenversicherungspflicht sind
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
 - b) Dienstnehmer, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund, zu einem Land, einem Gemeindeverband oder einer Gemeinde sowie zu einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder einem solchen Fonds stehen, sofern sie gemäß § 5 Abs. 1 Z 3, 4 und 12 des Allgemeinen Sozialversicherungsgesetzes von der Vollversicherung nach § 4 des Allgemeinen Sozialversicherungsgesetzes ausgenommen sind.
 - c) Personen, die nach § 2 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, pflichtversichert sind.
-- d) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind, soweit es sich nicht um Selbstversicherte nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes handelt,
-- e) Personen, die gemäß § 5 Abs. 2 letzter Satz ASVG in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 als nicht geringfügig beschäftigt gelten.
+- d) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind.
 (3) Die Versicherungsfreiheit nach Abs. 2 ist bei Dienstnehmern, die bei demselben Dienstgeber zu versicherungspflichtiger und versicherungsfreier Beschäftigung herangezogen werden, nur dann gegeben, wenn sie überwiegend in versicherungsfreier Beschäftigung tätig sind.
-(4) Bei der Beurteilung der Frage, ob eine Beschäftigung als geringfügig gilt, ist § 5 Abs. 2 ASVG sinngemäß anzuwenden. Eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gilt jedoch dann als geringfügig, wenn das Entgelt die im § 5 Abs. 2 lit. a bis c ASVG angeführten Beträge nicht überschreitet.
+(4) Bei der Beurteilung der Frage, ob eine Beschäftigung als geringfügig gilt, ist § 5 Abs. 2 ASVG sinngemäß anzuwenden. Eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gilt jedoch dann als geringfügig, wenn das Entgelt die im § 5 Abs. 2 ASVG angeführten Beträge nicht überschreitet.
 (5) Abs. 4 erster Satz gilt sinngemäß für Heimarbeiter und selbständige Pecher.
 (6) Für Beginn und Ende der Arbeitslosenversicherungspflicht gelten die §§ 10 und 11 des Allgemeinen Sozialversicherungsgesetzes.
 
@@ -92,7 +91,9 @@ Leistungen
 - 1. Arbeitslosengeld;
 - 2. Notstandshilfe;
 - 3. Sondernotstandshilfe;
-- 4. Bevorschussung von Leistungen aus der Pensionsversicherung.
+- 4. Bevorschussung von Leistungen aus der Pensionsversicherung;
+- 5. Weiterbildungsgeld;
+- 6. Solidaritätsprämie.
 (2) Die Bezieher der vorstehenden Leistungen sind krankenversichert.
 (3) Der Bezug von Leistungen nach dem Karenzgeldgesetz schließt den Anspruch auf Leistungen nach diesem Bundesgesetz aus.
 
@@ -322,8 +323,8 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen.
 (2) Familienzuschläge sind für Ehegatten (Lebensgefährten), Kinder und Enkel, Stiefkinder, Wahlkinder und Pflegekinder (zuschlagsberechtigte Personen) zu gewähren, wenn der Arbeitslose zum Unterhalt dieser Personen tatsächlich wesentlich beiträgt und
-- 1. für den Angehörigen ein Anspruch auf Familienbeihilfe besteht und dieser kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielt, das die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, oder
-- 2. für den Angehörigen kein Anspruch auf Familienbeihilfe besteht und dieser kein Einkommen erzielt, das die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt.
+- 1. für den Angehörigen ein Anspruch auf Familienbeihilfe besteht und dieser kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielt, das die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermonat übersteigt, oder
+- 2. für den Angehörigen kein Anspruch auf Familienbeihilfe besteht und dieser kein Einkommen erzielt, das die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermonat übersteigt.
 Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Der Familienzuschlag gebührt nur für Angehörige, die ihren Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) in Österreich haben, soweit nicht zwischenstaatliche Abkommen oder internationale Verträge anderes bestimmen.
 (3) Für eine zuschlagsberechtigte Person ist der Familienzuschlag nur einmal zu gewähren. Tragen mehr als ein Arbeitsloser zum Unterhalt dieser Person tatsächlich wesentlich bei, so gebührt der Familienzuschlag jenem Arbeitslosen, in dessen Haushalt die zuschlagsberechtigte Person wohnt bzw. jenem Arbeitslosen, der die zuschlagsberechtigte Person überwiegend betreut.
 (4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person 20,30 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
@@ -332,8 +333,8 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR12113419","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-§ 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen keine Jahresbeitragsgrundlagen des letzten bzw. vorletzten Jahres vor, so sind jeweils die Jahresbeitragsgrundlagen des zuletzt vorliegenden Kalenderjahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Kurzarbeit oder Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
-(2) Liegen noch keine Jahresbeitragsgrundlagen beim Hauptverband vor, so sind für die Festsetzung der Lohnklasse das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
+§ 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen keine Jahresbeitragsgrundlagen des letzten bzw. vorletzten Jahres vor, so sind jeweils die Jahresbeitragsgrundlagen des zuletzt vorliegenden Kalenderjahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht.(Anm. 1) In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, in denen eine Herabsetzung der Arbeitszeit im Sinne des § 27 Abs. 1 oder eine Beschäftigung neben einer Gleitpension (§ 253c ASVG) vorliegt, bleiben außer Betracht. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
+(2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung der Lohnklasse das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
 (3) Als Grundbetrag des Arbeitslosengeldes gebührt täglich:
 | Lohnklasse | bei einem Arbeitsverdienst | Grundbetrag täglich |
 | Schilling |
@@ -593,8 +594,22 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 | monatlich über 35 394 bis 35 659 | 437,60 |
 | 128 | wöchentlich über 8 236 bis 8 298 |
 | monatlich über 35 659 bis 35 924 | 441,00 |
-| 129 | wöchentlich über 8 298 |
-| monatlich über 35 924 | 442,90 |
+| 129 | wöchentlich über 8 298 bis 8 360 |
+| monatlich über 35 924 bis 36 189 | 442,90 |
+| 130 | wöchentlich über 8 360 bis 8 422 |
+| monatlich über 36 189 bis 36 454 | 450,30 |
+| 131 | wöchentlich über 8 422 bis 8 484 |
+| monatlich über 36 454 bis 36 719 | 453,20 |
+| 132 | wöchentlich über 8 484 bis 8 546 |
+| monatlich über 36 719 bis 36 984 | 454,90 |
+| 133 | wöchentlich über 8 546 bis 8 608 |
+| monatlich über 36 984 bis 37 249 | 457,80 |
+| 134 | wöchentlich über 8 608 bis 8 670 |
+| monatlich über 37 249 bis 37 514 | 460,70 |
+| 135 | wöchentlich über 8 670 bis 8 732 |
+| monatlich über 37 514 bis 37 779 | 462,50 |
+| 136 | wöchentlich über 8 732 |
+| monatlich über 37 779 | 465,40 |
 (4) Der Bundesminister für Arbeit und Soziales hat die Lohnklassentabelle wie folgt zu ändern bzw. zu ergänzen:
 - 1. Bei Erhöhung der für den Arbeitslosenversicherungsbeitrag maßgeblichen Höchstbeitragsgrundlage (§ 2 Abs. 1 AMPFG) ist die Lohnklassentabelle mit folgenden Wirksamkeitsbeginn zu ergänzen:
   - a) wenn der Beitragszeitraum Kalendermonate umfaßt, drei Jahre nach Wirksamwerden der Erhöhung dieser Höchstbeitragsgrundlage;
@@ -610,6 +625,8 @@ Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils 
 (8) Abweichend von Abs. 1 ist ein für den Anspruch auf Arbeitslosengeld herangezogenes Entgelt auch bei weiteren Ansprüchen auf Arbeitslosengeld so lange heranzuziehen, bis entweder arbeitslosenversicherungspflichtige Beschäftigungszeiten mit einer Gesamtdauer von 26 Wochen vorliegen oder sich ein höheres maßgebliches Entgelt ergibt. War im Zeitpunkt des Eintrittes der Arbeitslosigkeit bei Männern das 50., bei Frauen das 45. Lebensjahr vollendet, so ist das hiebei für den Anspruch auf Arbeitslosengeld herangezogene Entgelt auch bei weiteren Ansprüchen auf Arbeitslosengeld so lange heranzuziehen, bis sich ein höheres maßgebliches Entgelt ergibt.
 (9) Wurde ein Bezug des Arbeitslosengeldes gemäß § 18 Abs. 2 lit. c oder Abs. 5 vor mehr als zwei Jahren zuerkannt, so ist der Grundbetrag dieses Arbeitslosengeldes mit Wirkung vom 1. Jänner eines jeden darauffolgenden Jahres mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen.
 (Anm.: Abs. 10 aufgehoben durch BGBl. Nr. 201/1996)
+(_______
+Anm. 1: Die Novellierungsanweisung des Artikel 5 Z 6, BGBl. I Nr. 139/1997 lautet: „6. Im § 21 Abs. 1 wird im ersten Satz ... Im vierten Satz entfällt der Ausdruck „Kurzarbeit oder“. …“ Offensichtlich gemeint ist im fünften Satz.)
 
 ## Art. 2 § 22
 <!-- {"label":"Art. 2 § 22","id":"NOR12107755","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
@@ -654,6 +671,36 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (6) Eine Verpflichtung zum Ersatz des unberechtigt Empfangenen einschließlich der Aberkennung des Anspruches auf Arbeitslosengeld gemäß Abs. 2 oder eine Verfügung zur Nachzahlung ist für Zeiträume unzulässig, die länger als fünf Jahre, gerechnet ab Kenntnis des maßgeblichen Sachverhaltes durch die regionale Geschäftsstelle, zurückliegen. Ebenso tritt ein Bescheid über die Aberkennung des Anspruches auf Arbeitslosengeld nach Ablauf von fünf Jahren ab Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde.
 (7) Abs. 4 gilt auch für Forderungen auf Ersatz unberechtigt bezogener Beihilfen des Arbeitsmarktservice.
 (8) Rückforderungen von Karenzgeld oder Teilzeitbeihilfe gemäß § 39 des Karenzgeldgesetzes (KGG), BGBl. I Nr. 47/1997, können auf die zu erbringenden Leistungen aus der Arbeitslosenversicherung bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Anspruch auf die zu erbringenden Leistungen, auch wenn er gepfändet ist.
+
+## Art. 2 § 26
+<!-- {"label":"Art. 2 § 26","id":"NOR12113420","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+Abschnitt 2
+Leistungen zur Beschäftigungsförderung
+Weiterbildungsgeld
+§ 26. (1) Personen, die eine Bildungskarenz gemäß § 11 oder eine Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, in Anspruch nehmen, und die Anwartschaft erfüllen, gebührt für diese Zeit ein Weiterbildungsgeld in der Höhe des Karenzgeldes gemäß § 7 KGG bei Erfüllung der nachstehenden Voraussetzungen:
+- 1. Bei einer Bildungskarenz gemäß § 11 AVRAG muß die Teilnahme an einer Weiterbildungsmaßnahme nachgewiesen werden.
+- 2. Bei einer Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 AVRAG muß die Einstellung einer nicht nur geringfügig beschäftigten Ersatzarbeitskraft, die zuvor Arbeitslosengeld oder Notstandshilfe bezogen hat, nachgewiesen werden.
+(2) Zeiten, die für die Beurteilung der Anwartschaft auf Arbeitslosengeld oder Karenzgeld herangezogen wurden, können bei der Beurteilung der Anwartschaft nochmals berücksichtigt werden.
+(3) Bei Vorliegen einer Beschäftigung oder einer selbständigen Erwerbstätigkeit gebührt kein Weiterbildungsgeld, es sei denn, daß § 12 Abs. 6 lit. a, b, c, d oder e (Geringfügigkeit) zutrifft.
+
+## Art. 2 § 27
+<!-- {"label":"Art. 2 § 27","id":"NOR12113421","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Solidaritätsprämie**
+§ 27. (1) Den im Rahmen eines Solidaritätsprämienmodells gemäß § 13 AVRAG beschäftigten Arbeitnehmern (einschließlich der eingestellten Ersatzarbeitskräfte) gebührt eine Solidaritätsprämie, wenn
+- 1. ihre durchschnittliche wöchentliche Normalarbeitszeit herabgesetzt wird,
+- 2. die eingestellten Ersatzarbeitskräfte zuvor Arbeitslosengeld oder Notstandshilfe bezogen haben und nicht nur geringfügig beschäftigt werden und
+- 3. das Gesamtarbeitszeitvolumen der betroffenen Arbeitnehmer (einschließlich der eingestellten Ersatzarbeitskräfte) gleich bleibt.
+(2) Die Solidaritätsprämie gebührt in der Höhe des Prozentsatzes, um den die Arbeitszeit herabgesetzt wird, des nach den §§ 20 und 21 ermittelten Arbeitslosengeldes ab dem Tag der Einstellung der Ersatzarbeitskräfte, für die Dauer von längstens zwei Jahren. Die Bezugsdauer kann um ein weiteres Jahr verlängert werden, wenn Richtlinien des Arbeitsmarktservice dies bei Vorliegen besonderer arbeitsmarktpolitischer Gründe vorsehen. Bei den Ersatzarbeitskräften ist für die Berechnung das zuletzt bezogene Arbeitslosengeld heranzuziehen.
+
+## Art. 2 § 28
+<!-- {"label":"Art. 2 § 28","id":"NOR12113422","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+Gemeinsame Bestimmungen
+§ 28. (1) Wer nicht arbeitsfähig ist, eine Freiheitsstrafe verbüßt oder auf behördliche Anordnung in anderer Weise angehalten wird, hat keinen Anspruch auf Weiterbildungsgeld oder Solidaritätsprämie.
+(2) § 16 (Ruhen des Anspruches) mit Ausnahme des Abs. 1 lit. g (Auslandsaufenthalt), § 17 (Beginn des Anspruches), § 19 Abs. 1 erster Satz (Fortbezug), § 24 (Berichtigung), § 25 Abs. 1 erster Satz, Abs. 3 mit der Maßgabe, daß die Ersatzpflicht auch bei leichter Fahrlässigkeit eintritt, und Abs. 4 bis 8 (Rückforderung) sowie Artikel III (Verfahren) mit Ausnahme des § 49 (Kontrollmeldungen), sind mit der Maßgabe, daß an die Stelle des Arbeitslosengeldes das Weiterbildungsgeld bzw. die Solidaritätsprämie tritt, anzuwenden. Werden Ersatzkräfte aus Verschulden des Arbeitgebers nicht beschäftigt, hat dieser dem Arbeitsmarktservice die dadurch entstehenden Aufwendungen zu ersetzen.
+(3) Weiterbildungsgeld und Solidaritätsprämie gelten als Ersatzleistungen gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR12115448","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
@@ -790,12 +837,12 @@ Krankenversicherung der Leistungsbezieher
 <!-- {"label":"Art. 2 § 40a","id":"NOR12113424","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Unfallversicherung**
-§ 40a. Während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme oder gemäß § 18 Abs. 8 infolge Teilnahme an einer Ausbildung im Rahmen der Arbeitsmarktförderung gelten die Bezieher von Arbeitslosengeld als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes. Gleiches gilt für Bezieher von Arbeitslosengeld (Notstandshilfe) während der Teilnahme an Maßnahmen gemäß § 12 Abs. 5. Abweichend von § 74 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt als Beitragsgrundlage das bezogene Arbeitslosengeld (Notstandshilfe). Abweichend von § 74 Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes werden die Beiträge aus den Mitteln der Arbeitslosenversicherung bestritten. Im übrigen gilt § 42 Abs. 4 sinngemäß.
+§ 40a. Während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme oder gemäß § 18 Abs. 8 infolge Teilnahme an einer Ausbildung im Rahmen der Arbeitsmarktförderung gelten die Bezieher von Arbeitslosengeld als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes. Gleiches gilt für Bezieher von Arbeitslosengeld (Notstandshilfe) während der Teilnahme an Maßnahmen gemäß § 12 Abs. 5. Abweichend von § 74 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt als Beitragsgrundlage das bezogene Arbeitslosengeld (Notstandshilfe). Abweichend von § 74 Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes werden die Beiträge aus den Mitteln der Arbeitslosenversicherung bestritten. Im übrigen gilt § 42 Abs. 4 sinngemäß. Die vorstehenden Bestimmungen gelten für Bezieher von Weiterbildungsgeld gemäß § 26 Abs. 1 Z 1 mit der Maßgabe, daß als Beitragsgrundlage das bezogene Weiterbildungsgeld gilt.
 
 ## Art. 2 § 41
 <!-- {"label":"Art. 2 § 41","id":"NOR12113425","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-§ 41. (1) Das Krankengeld gebührt in der Höhe des letzten Leistungsbezuges nach diesem Bundesgesetz. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 v. H. erhöhten Leistungsbezuges nach diesem Bundesgesetz. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
+§ 41. (1) Das Krankengeld gebührt in der Höhe des letzten Leistungsbezuges nach diesem Bundesgesetz. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld vorangeht. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
 (2) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gelten die Leistungen nach diesem Bundesgesetz als Entgelt.
 (3) Leistungsbeziehern, die während des Bezuges von Leistungen nach diesem Bundesgesetz erkranken oder sich in Anstaltspflege befinden, gebührt, wenn sie in den ersten drei Tagen auf Grund der für die Krankenversicherung maßgebenden Bestimmungen kein Krankengeld erhalten, die bisher bezogene Leistung für diese Zeit.
 (4) Leistungen der Krankenversicherung werden direkt getragen, wenn
@@ -849,7 +896,8 @@ Zuständigkeit
 - 1. soweit Rechte und Pflichten des Arbeitgebers betroffen sind, nach dem Sitz des Betriebes;
 - 2. soweit Rechte und Pflichten des Arbeitnehmers betroffen sind,
   - a) in Angelegenheiten der Sondernotstandshilfe nach dem Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) und
-  - b) in den übrigen Angelegenheiten nach dessen Wohnsitz, mangels eines solchen nach dessen gewöhnlichem Aufenthaltsort.
+  - b) in den übrigen Angelegenheiten nach dessen Wohnsitz, mangels eines solchen nach dessen gewöhnlichem Aufenthaltsort;
+- 3. soweit Rechte und Pflichten von Arbeitnehmern in Angelegenheiten der Solidaritätsprämie betroffen sind, nach dem Sitz des Betriebes oder Standort des Betriebsteiles, für den die Herabsetzung der durchschnittlichen wöchentlichen Normalarbeitszeit im Rahmen eines Solidaritätsprämienmodells gemäß § 13 AVRAG vereinbart wurde.
 (2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Arbeitslosengeld oder Notstandshilfe im Inland zulässig, so ist die regionale Geschäftsstelle zuständig, in deren Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches (§ 46), die Einhaltung der Kontrollmeldungen (§ 49) und die Erfüllung der Meldepflicht (§ 50). Das gleiche gilt für den Bezug eines Pensionsvorschusses gemäß § 23. Für die Krankenversicherung des Leistungsbeziehers (§ 40 Abs. 1) ist die nach dem Sitz der regionalen Geschäftsstelle örtlich zuständige Gebietskrankenkasse zuständig.
 
 ## Art. 3 § 45
@@ -861,13 +909,13 @@ Zuständigkeit
 <!-- {"label":"Art. 3 § 46","id":"NOR12113427","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Geltendmachung des Anspruches auf Arbeitslosengeld**
-§ 46. (1) Der Anspruch auf Arbeitslosengeld ist vom Arbeitslosen persönlich bei der nach seinem Wohnsitz, mangels eines solchen bei der nach seinem gewöhnlichen Aufenthaltsort zuständigen regionalen Geschäftsstelle geltend zu machen. Für die Geltendmachung des Anspruches ist das hiefür bundeseinheitlich aufgelegte Antragsformular zu verwenden. Der Anspruch gilt erst dann als geltend gemacht, wenn das Antragsformular innerhalb der von der regionalen Geschäftsstelle festgesetzten Frist bei der regionalen Geschäftsstelle persönlich abgegeben wurde. Hat der Arbeitslose die von der regionalen Geschäftsstelle festgesetzte Frist zur Abgabe des Antrages ohne triftigen Grund versäumt, so ist der Anspruch erst ab dem Tag zu beurteilen, an dem der Antrag bei der regionalen Geschäftsstelle abgegeben wurde. Über die Abgabe des Antrages ist dem Antragsteller eine Bestätigung auszustellen. Die Abgabe des Antrages kann auch durch einen Vertreter erfolgen, wenn der Arbeitslose aus zwingenden Gründen, wie Arbeitsaufnahme oder Krankheit, verhindert ist, den Antrag persönlich abzugeben.
+§ 46. (1) Der Anspruch auf Arbeitslosengeld ist vom Arbeitslosen persönlich bei der zuständigen regionalen Geschäftsstelle geltend zu machen. Für die Geltendmachung des Anspruches ist das hiefür bundeseinheitlich aufgelegte Antragsformular zu verwenden. Der Anspruch gilt erst dann als geltend gemacht, wenn das Antragsformular innerhalb der von der regionalen Geschäftsstelle festgesetzten Frist bei der regionalen Geschäftsstelle persönlich abgegeben wurde. Hat der Arbeitslose die von der regionalen Geschäftsstelle festgesetzte Frist zur Abgabe des Antrages ohne triftigen Grund versäumt, so ist der Anspruch erst ab dem Tag zu beurteilen, an dem der Antrag bei der regionalen Geschäftsstelle abgegeben wurde. Über die Abgabe des Antrages ist dem Antragsteller eine Bestätigung auszustellen. Die Abgabe des Antrages kann auch durch einen Vertreter erfolgen, wenn der Arbeitslose aus zwingenden Gründen, wie Arbeitsaufnahme oder Krankheit, verhindert ist, den Antrag persönlich abzugeben. Die Solidaritätsprämie kann jedenfalls durch einen Vertreter beantragt werden.
 (2) Die Landesgeschäftsstelle kann auch andere Stellen bezeichnen, bei denen der Arbeitslose den Anspruch geltend machen kann.
 (3) Abweichend von Abs. 1 gilt:
 - 1. Hat der Arbeitslose zwecks Geltendmachung von Arbeitslosengeld bei einer regionalen Geschäftsstelle vorgesprochen und stellt sich später heraus, daß hiefür nicht diese, sondern eine andere regionale Geschäftsstelle zuständig ist, so gilt als Tag der Geltendmachung der Tag der Vorsprache bei der erstgenannten regionalen Geschäftsstelle, sofern der Arbeitslose seinen Antrag binnen angemessener Frist bei der an sich zuständigen regionalen Geschäftsstelle einbringt.
 - 2. Hat der Arbeitslose zwecks Geltendmachung von Arbeitslosengeld bei einem Amtstag der regionalen Geschäftsstelle vorgesprochen, so gebührt das Arbeitslosengeld bei Erfüllung der sonstigen Voraussetzungen ab dem ersten Tag der Arbeitslosigkeit, sofern die Vorsprache an dem auf den Eintritt der Arbeitslosigkeit nächstfolgenden Amtstag erfolgt ist.
 - 3. Hat der Arbeitslose seinen Wohnsitz (Aufenthaltsort) nach Eintritt der Arbeitslosigkeit in den Zuständigkeitsbereich einer anderen regionalen Geschäftsstelle verlegt, so gebührt das Arbeitslosengeld bei Erfüllung der sonstigen Voraussetzungen ab dem ersten Tag der Arbeitslosigkeit, sofern der Arbeitslose binnen angemessener Frist bei der nunmehr zuständigen regionalen Geschäftsstelle zwecks Geltendmachung des Arbeitslosengeldes vorspricht.
-(4) Der Arbeitslose hat seinen Anspruch bei der regionalen Geschäftsstelle nachzuweisen. Er hat eine Bestätigung des Dienstgebers über die Dauer und Art des Dienstverhältnisses, die Art der Lösung des Dienstverhältnisses und erforderlichenfalls über die Höhe des Entgeltes beizubringen. Die Bestätigung über die Höhe des Entgeltes ist über Aufforderung durch die regionale Geschäftsstelle beizubringen, wenn keine Jahresbemessungsgrundlage (§ 21 Abs. 1) beim Hauptverband vorliegt. Der Dienstgeber ist zur Ausstellung dieser Bestätigung verpflichtet. Die näheren Bestimmungen hierüber erläßt der Bundesminister für soziale Verwaltung durch Verordnung. Wenn die regionale Geschäftsstelle dem Arbeitslosen keine zumutbare Arbeit vermitteln kann, hat sie über den Anspruch zu entscheiden.
+(4) Der Arbeitslose hat seinen Anspruch bei der regionalen Geschäftsstelle nachzuweisen. Er hat eine Bestätigung des Dienstgebers über die Dauer und Art des Dienstverhältnisses, die Art der Lösung des Dienstverhältnisses und erforderlichenfalls über die Höhe des Entgeltes beizubringen. Die Bestätigung über die Höhe des Entgeltes ist über Aufforderung durch die regionale Geschäftsstelle beizubringen, wenn keine Jahresbemessungsgrundlage (§ 21 Abs. 1) vorliegt. Der Dienstgeber ist zur Ausstellung dieser Bestätigung verpflichtet. Die näheren Bestimmungen hierüber erläßt der Bundesminister für soziale Verwaltung durch Verordnung. Wenn die regionale Geschäftsstelle dem Arbeitslosen keine zumutbare Arbeit vermitteln kann, hat sie über den Anspruch zu entscheiden.
 (5) Wird der Bezug von Arbeitslosengeld unterbrochen oder ruht der Anspruch (§ 16), wobei der regionalen Geschäftsstelle das Ende des Unterbrechungs- bzw. Ruhenszeitraumes im vorhinein nicht bekannt ist, so ist der Anspruch auf das Arbeitslosengeld bzw. auf den Fortbezug neuerlich persönlich geltend zu machen. Wenn der Unterbrechungs- bzw. Ruhenszeitraum 62 Tage nicht übersteigt, so genügt für die Geltendmachung die persönliche Wiedermeldung bei der regionalen Geschäftsstelle. Ist aber der regionalen Geschäftsstelle das Ende des Unterbrechungs- bzw. Ruhenszeitraumes im vorhinein bekannt und überschreitet die Unterbrechung bzw. das Ruhen den Zeitraum von 62 Tagen nicht, so ist von der regionalen Geschäftsstelle ohne gesonderte Geltendmachung und ohne persönliche Wiedermeldung über den Anspruch zu entscheiden. Der Arbeitslose ist in diesem Fall im Sinne des § 50 Abs. 1 verpflichtet, den Eintritt in ein Arbeitsverhältnis oder sonstige maßgebende Änderungen, die im Unterbrechungs- bzw. Ruhenszeitraum eintreten, der regionalen Geschäftsstelle zu melden. In allen übrigen Fällen ist der Anspruch neuerlich persönlich geltend zu machen.
 
 ## Art. 3 § 47
@@ -893,7 +941,7 @@ Kontrollmeldungen
 <!-- {"label":"Art. 3 § 50","id":"NOR12113428","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 Anzeigen
-§ 50. (1) Wer Leistungen aus der Arbeitslosenversicherung bezieht, ist verpflichtet, die Aufnahme einer Tätigkeit gemäß § 12 Abs. 3 unverzüglich der zuständigen regionalen Geschäftsstelle anzuzeigen. Darüber hinaus ist jede andere für das Fortbestehen und das Ausmaß des Anspruches maßgebende Änderung der wirtschaftlichen Verhältnisse des Arbeitslosen sowie jede Wohnungsänderung der regionalen Geschäftsstelle ohne Verzug, spätestens jedoch binnen einer Woche seit dem Eintritt des Ereignisses anzuzeigen. Bei Bezug von Arbeitslosengeld gemäß § 18 Abs. 5 trifft die Anzeigepflicht auch den Träger der Einrichtung.
+§ 50. (1) Wer Leistungen aus der Arbeitslosenversicherung bezieht, ist verpflichtet, die Aufnahme einer Tätigkeit gemäß § 12 Abs. 3 unverzüglich der zuständigen regionalen Geschäftsstelle anzuzeigen. Darüber hinaus ist jede andere für das Fortbestehen und das Ausmaß des Anspruches maßgebende Änderung der wirtschaftlichen Verhältnisse des Arbeitslosen sowie jede Wohnungsänderung der regionalen Geschäftsstelle ohne Verzug, spätestens jedoch binnen einer Woche seit dem Eintritt des Ereignisses anzuzeigen. Bei Bezug von Arbeitslosengeld gemäß § 18 Abs. 5 trifft die Anzeigepflicht auch den Träger der Einrichtung. Bei Bezug von Weiterbildungsgeld und Solidaritätsbeihilfe trifft die Anzeigepflicht auch den Arbeitgeber.
 (2) Die regionale Geschäftsstelle ist berechtigt, das Vorliegen der Anspruchsvoraussetzungen durch zweckdienliche Erhebungen zu überprüfen.
 
 ## Art. 3 § 51
