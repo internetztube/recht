@@ -61,7 +61,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (7) Das Verzeichnis gemäß Abs. 6 hat der Bundesminister für Inneres vor Veröffentlichung dem Hauptausschuß des Nationalrates zur Kenntnis zu bringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12067039","since":"1998-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
+<!-- {"label":"§ 5","id":"NOR12067117","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
 
 **Abschnitt II**
 **Befreiung von der Wehrpflicht und Widerruf der Befreiung**
@@ -69,7 +69,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (2) Die Zivildiensterklärung ist in unmittelbarem Anschluß an das Stellungsverfahren bei der Stellungskommission, sonst bei dem nach dem Hauptwohnsitz des Wehrpflichtigen zuständigen Militärkommando schriftlich einzubringen oder mündlich zu Protokoll zu geben. Wird eine Zivildiensterklärung innerhalb der Frist des § 2 Abs. 2 beim Bundesminister für Inneres eingebracht, so gilt dies als rechtzeitige Einbringung. Mit dem Eintritt der Zivildienstpflicht wird eine bestehende Einberufung unwirksam.
 (3) Die Einbringungsbehörde hat die Zivildiensterklärung unverzüglich an den Bundesminister für Inneres weiterzuleiten und mitzuteilen, ob der Wehrpflichtige einberufen ist. In den Fällen, in denen die Zivildiensterklärung erst nach Ablauf eines Jahres wirksam wird, darf ein Wehrpflichtiger, der eine mängelfreie Zivildiensterklärung abgegeben hat, nur zu Einsatzpräsenzdienst oder zu außerordentlichen Übungen einberufen werden. Die Einbringungsbehörde hat solche Zivildiensterklärungen erst mit Eintritt der Wirksamkeit an den Bundesminister für Inneres weiterzuleiten. In beiden Fällen hat die Einbringungsbehörde den Stammdatensatz (§ 57a Abs. 2) des Zivildienstwerbers sowie sein Religionsbekenntnis, die Vornamen seiner Eltern, seine Schulbildung, seinen Beruf sowie seine besonderen Kenntnisse, das Ergebnis des Stellungsverfahrens und die in diesem Verfahren festgestellten Untersuchungsergebnisse (§ 23 Abs. 2 WG) zu übermitteln. In diesen Fällen ist § 23 Abs. 7 Z 1 und 2 WG über die Weitergabe und Verwendung der dort angeführten Unterlagen auch auf Zivildienstpflichtige anzuwenden.
 (4) Der Bundesminister für Inneres hat ohne unnötigen Aufschub mit Bescheid festzustellen, ob Zivildienstpflicht eingetreten ist. Für Formgebrechen der Erklärung oder fehlende Angaben zum Lebenslauf gilt § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51. Der Feststellungsbescheid ist innerhalb von zwei Wochen nach Erlassung unter Angabe des Rechtskraftdatums dem Militärkommando (Abs. 2) zur Kenntnis zu bringen.
-(5) (Verfassungsbestimmung) In dem Bescheid gemäß Abs. 4 hat der Bundesminister für Inneres jedem Zivildienstpflichtigen den Erwerb und den Besitz von genehmigungspflichtige Waffen sowie das Führen von Schußwaffen für die Dauer der Zivildienstpflicht, höchstens jedoch für 15 Jahre, zu untersagen.
+(5) (Verfassungsbestimmung) In dem Bescheid gemäß Abs. 4 hat der Bundesminister für Inneres jedem Zivildienstpflichtigen den Erwerb und den Besitz von genehmigungspflichtigen Waffen sowie das Führen von Schußwaffen für die Dauer der Zivildienstpflicht, höchstens jedoch für 15 Jahre, zu untersagen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12065684","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
