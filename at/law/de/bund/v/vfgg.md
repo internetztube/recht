@@ -109,6 +109,15 @@ der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von
 - 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz“ tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes“.
 - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99% der Bemessungsgrundlage.
 
+## § 5i
+<!-- {"label":"§ 5i","id":"NOR12015881","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+
+§ 5i. (Verfassungsbestimmung) (1) Die Summe von Geldentschädigungen nach § 4, Ansprüchen im Sinne des § 16a Bezügegesetz, BGBl. Nr. 273/1972, in der jeweils geltenden Fassung, und sonstigen Bezügen, Ruhebezügen und Entgelten, die ein Mitglied des Verfassungsgerichtshofes von einer Gebietskörperschaft erhält, darf insgesamt den Höchstbezug eines Bundesministers zuzüglich des Auslagenersatzes nicht übersteigen.
+(2) Für ehemalige Mitglieder des Verfassungsgerichtshofes ist Abs. 1 mit der Maßgabe anzuwenden, daß an die Stelle der Geldentschädigungen nach § 4 der Ruhebezug (Zulage) nach den §§ 5b und 5c und an die Stelle des Höchstbezuges eines Bundesministers zuzüglich des Auslagenersatzes nur der Höchstbezug eines Bundesministers zu treten hat.
+(3) Übersteigt die Summe der Ansprüche nach Abs. 1 oder 2 die dort genannten Grenzen, so sind sämtliche dieser Ansprüche in Anwendung der Kürzungsbestimmung des § 16a Abs. 6 Bezügegesetz zu kürzen.
+(4) Hat ein Mitglied oder ehemaliges Mitglied des Verfassungsgerichtshofes einen Anspruch auf Geldleistungen auf Grund einer Tätigkeit oder früheren Tätigkeit in einem Organ der Europäischen Gemeinschaften (Art. 23c Abs. 1 B-VG), sind abweichend von Abs. 3 die Ansprüche nach den Abs. 1 oder 2 nur in dem Ausmaß auszuzahlen, um das die Summe der Ansprüche auf Geldleistungen (ausgenommen jene, die ausdrücklich als Abgeltung für durch den Wohnsitz am Dienstort entstehende Aufwendungen gewährt werden) von diesen Organen der Europäischen Gemeinschaft hinter der in den Abs. 1 oder 2 angeführten Höchstgrenze zurückbleibt.
+(5) Das Mitglied oder ehemalige Mitglied des Verfassungsgerichtshofes hat sämtliche der in den Abs. 1 bis 4 angeführten Ansprüche auf Geldleistungen sowie Änderungen derselben allen auszahlenden Stellen unverzüglich zu melden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12004560","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
 
@@ -757,7 +766,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 § 88. Der Partei, die unterliegt oder die den Beschwerdeführer klaglos gestellt hat, kann auf Antrag der Ersatz der Prozeßkosten auferlegt werden. Das gleiche gilt sinngemäß für den Fall, daß der Beschwerdeführer die Beschwerde vor der mündlichen Verhandlung zurückzieht, ohne klaglos gestellt worden zu sein.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12015834","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 89","id":"NOR12015882","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 **Dritter Abschnitt**
 **Schlußbestimmungen**
@@ -765,6 +774,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 (2) § 5e und § 5h in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
 (3) § 5e in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
 (4) § 5e Abs. 2 und § 5h Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 treten mit 1. Jänner 1996 in Kraft.
+(4) (Verfassungsbestimmung) § 5i in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. August 1996 in Kraft.
 (5) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
 - 1. § 5b Abs. 2 und § 5c Abs. 1 mit 1. Mai 1996,
 - 2. § 5h mit 1. Juni 1996.
