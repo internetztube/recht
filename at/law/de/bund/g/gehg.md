@@ -93,12 +93,13 @@ Auszahlung
 (3) Der Beamte, dessen Übertritt in den Ruhestand durch die Bundesregierung aufgeschoben worden ist, rückt nach dem Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, nicht mehr vor, wenn er die Anwartschaft auf den vollen Ruhegenuß bereits erlangt hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40031026","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40060307","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
+Hemmung der Vorrückung
 § 10. (1) Die Vorrückung wird gehemmt
 - 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Länge des Beurteilungszeitraumes, für den diese bescheidmäßige Feststellung gilt, und endet jedenfalls mit einer Versetzung nach § 38 Abs. 3 Z 3 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder einer Verwendungsänderung nach § 82 Abs. 3 BDG 1979; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
 - 2. durch Nichtablegung einer für die dienstrechtliche Stellung des Beamten maßgebenden Prüfung innerhalb der hiefür festgesetzten Frist vom Zeitpunkt des fruchtlosen Ablaufes der Frist bis zum Nachholen der Prüfung; wird jedoch der Beamte wegen Nichtablegens der Prüfung in eine niedrigere Verwendungsgruppe überstellt, so gilt für diese Verwendungsgruppe die Hemmung als nicht eingetreten;
-- 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75 des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während einer Karenz nach dem Mutterschutzgesetz - MSchG 1979, BGBl. Nr. 221, oder nach dem Väter-Karenzgesetz - VKG, BGBl. Nr. 651/1989, nicht ein.
+- 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75a des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75a des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während einer Karenz nach dem Mutterschutzgesetz - MSchG 1979, BGBl. Nr. 221, oder nach dem Väter-Karenzgesetz - VKG, BGBl. Nr. 651/1989, nicht ein.
 (2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
 (3) Hat sich der Beamte in den Fällen des Abs. 1 Z 1 und 2 nach dem Ablauf des Hemmungszeitraumes durch drei aufeinanderfolgende Jahre tadellos verhalten und ist in diesem Zeitraum keine Hemmung im Sinne des Abs. 1 Z 1 eingetreten, so ist ihm auf Antrag der Hemmungszeitraum für die Vorrückung anzurechnen. Diese Anrechnung wird mit dem auf die Antragstellung folgenden Monatsersten wirksam.
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird für folgende Karenzurlaube mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam:
@@ -773,16 +774,17 @@ das im Zeitpunkt des Ausscheidens noch lebt,
 freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hatten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Ehegatten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Eine Abfertigung nach Z 1 und 2 gebührt nicht, wenn im Zeitpunkt des Austritts ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12103479","since":"1988-06-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 27","id":"NOR40060321","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-§ 27. (1) Die Abfertigung beträgt, abgesehen von den Fällen des § 26 Abs. 3,
+**Bemessung der Abfertigung**
+§27. (1) Die Abfertigung beträgt, abgesehen von den Fällen des §26 Abs.3,
 - 1. im Falle des Ausscheidens eines provisorischen Beamten nach Ablauf der Probezeit
   - a) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit bis zu drei Jahren das Einfache des Monatsbezuges,
   - b) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit von mehr als drei Jahren das Doppelte des Monatsbezuges;
 - 2. im Falle des Ausscheidens eines definitiven Beamten
   - a) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit bis zu fünf Jahren das Neunfache des Monatsbezuges,
   - b) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit von mehr als fünf Jahren das Achtzehnfache des Monatsbezuges.
-(2) Die Abfertigung beträgt in den Fällen des § 26 Abs. 3 nach einer Dauer der ruhegenußfähigen Gesamtdienstzeit von
+(2) Die Abfertigung beträgt in den Fällen des §26 Abs.3 nach einer Dauer der ruhegenußfähigen Gesamtdienstzeit von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
 10 Jahren das Vierfache,
@@ -790,9 +792,9 @@ freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließ
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des Monatsbezuges.
-(3) Tritt ein Beamter, der sich im Ruhestand befunden hat, nach Wiederaufnahme in den Dienststand gemäß § 26 Abs. 3 aus dem Dienstverhältnis aus, so ist die Summe der während der Dauer des Ruhestandes empfangenen Ruhegenüsse und der auf die Zeit des Ruhestandes entfallenden Sonderzahlungen in die Abfertigung gemäß Abs. 2 einzurechnen.
-(4) Wird ein Beamter, der gemäß § 26 Abs. 3 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß § 26 Abs. 3 erhaltene Abfertigung zurückzuerstatten.
-(5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind sinngemäß anzuwenden.
+(3) Tritt ein Beamter, der sich im Ruhestand befunden hat, nach Wiederaufnahme in den Dienststand gemäß §26 Abs.3 aus dem Dienstverhältnis aus, so ist die Summe der während der Dauer des Ruhestandes empfangenen Ruhegenüsse und der auf die Zeit des Ruhestandes entfallenden Sonderzahlungen in die Abfertigung gemäß Abs.2 einzurechnen.
+(4) Wird ein Beamter, der gemäß §26 Abs.3 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß §26 Abs.3 erhaltene Abfertigung zurückzuerstatten.
+(5) Die gemäß Abs.4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§13a Abs.2 und 13b Abs.4 sind sinngemäß anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40047538","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1683,15 +1685,15 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40047568","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 59","id":"NOR40060342","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 207,9 €.
-(3) Lehrern der Verwendungsgruppe L 1, die an Akademien in Unterrichtsgegenständen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PA (Anlage 1 Z 22 zum Beamten-Dienstrechtsgesetz) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PA erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PA in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
+(3) Lehrern der Verwendungsgruppe L 1, die an Akademien in Lehrveranstaltungen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PA (Anlage 1 Z 22 zum Beamten-Dienstrechtsgesetz) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PA erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PA in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
 (4) Lehrern der Verwendungsgruppe L 2a 2, die
 - 1. an Pädagogischen Akademien, Religionspädagogischen Akademien oder Berufspädagogischen Akademien in den Fachdidaktischen Studienveranstaltungen und Schulpraktische Studien sowie in ergänzenden Studienveranstaltungen,
 - 2. an Berufspädagogischen Akademien in den fachwissenschaftlichen und fachdidaktischen Studienveranstaltungen sowie in den Studienveranstaltungen der Schulpraktischen Studien,
-- 3. an Akademien für Sozialarbeit in den Unterrichtsgegenständen der Methodik der Sozialarbeit, der ergänzenden Unterrichtsveranstaltungen und der Praktika
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 176/2004)
 unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L 1 erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage.
 (4a) Die Dienstzulage gemäß Abs. 4 gebührt
 - 1. Lehrern, auf die § 64a anzuwenden ist, im Ausmaß des Unterschiedsbetrages zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt, das dem Lehrer gebühren würde, wenn er ausgehend von der sich aus § 64a ergebenden besoldungsrechtlichen Stellung zum Lehrer der Verwendungsgruppe L 1 ernannt worden wäre,
@@ -3587,10 +3589,9 @@ Ruhegenußfähigkeit von Fixgehältern
 (2) Beamte, die am 1. September 2000 Mitglieder des Verfassungsgerichtshofes sind, können einen Antrag nach § 22 Abs. 13 nur bis 30. September 2001 stellen. Wird ein solcher Antrag nicht gestellt, ist die Zeit ab der Außerdienststellung nach Art. 147 Abs. 2 vierter Satz B-VG nicht für zeitabhängige Rechte zu berücksichtigen.
 
 ## § 113e
-<!-- {"label":"§ 113e","id":"NOR40020333","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 113e","id":"NOR40060397","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Übergangsmaßnahmen zur Erleichterung organisatorischer
-Vereinfachungen
+**Übergangsmaßnahmen zur Erleichterung organisatorischer Vereinfachungen**
 § 113e. (1) Werden Organisationsänderungen durchgeführt, die eine Straffung der Organisation zum Ziel haben und durch die
 - 1. mindestens eine Dienststelle aufgelöst wird oder
 - 2. in einer Dienststelle oder in einem mehrere Dienststellen umfassenden Bereich eines Ressorts die Zahl der Organisationseinheiten verringert wird, wenn davon mindestens
@@ -3601,14 +3602,15 @@ gebührt dem Beamten, der ausschließlich aus diesem Grund mit einem niedriger b
 (2) Der Anspruch auf den Fortbezug nach Abs. 1 endet spätestens nach drei Jahren. Er endet vorzeitig, wenn
 - 1. der Beamte in dieselbe Funktionsgruppe eingestuft wird wie jene, der die Funktion zugeordnet war, aus der er gemäß Abs. 1 abberufen worden ist, oder in eine höhere Funktionsgruppe eingestuft wird oder
 - 2. der Beamte aus Gründen, die von ihm zu vertreten sind, von seinem nunmehrigen Arbeitsplatz abberufen wird, wenn er nicht mit einem Arbeitsplatz dauernd betraut wird, der dem Arbeitsplatz, den er nach der Organisationsänderung gemäß Abs. 1 inne hatte, zumindest gleichwertig ist, oder
-- 3. der Beamte der Aufforderung der Dienstbehörde, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt oder eine von der Dienstbehörde angebotene Funktion nicht annimmt.
+- 3. der Beamte der Aufforderung der Dienstbehörde, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt oder eine von der Dienstbehörde angebotene Funktion nicht annimmt, oder
+- 4. der fünfjährige Zeitraum der befristeten Ernennung des Beamten gemäß § 141 oder § 145d oder § 152b BDG 1979 bei Beibehalten des Arbeitsplatzes enden würde.
 (3) Voraussetzung für das Erlöschen nach Abs. 2 Z 3 ist, daß
 - 1. die ausgeschriebene oder angebotene Funktion einer höheren Funktionsgruppe zugeordnet ist als jener, der der nunmehrige Arbeitsplatz des Beamten zugeordnet ist, höchstens aber jener Funktionsgruppe, der die Funktion zugeordnet ist, aus der der Beamte gemäß Abs. 1 abberufen worden ist,
 - 2. der Beamte die Ernennungserfordernisse und sonstigen ausbildungsbezogenen Ausschreibungsbedingungen für den ausgeschriebenen Arbeitsplatz erfüllt, und
 - 3. der Dienstort, in dem sich der ausgeschriebene Arbeitsplatz befindet, vom bisherigen Dienstort nicht weiter als 50 km entfernt ist.
 (4) Eine Ergänzungszulage nach den §§ 36, 77 oder 94 gebührt erst ab dem Enden des Anspruchs auf Fortzahlung nach den Abs. 1 bis 3. In diesem Fall sind die §§ 36, 77 oder 94 mit folgenden Abweichungen anzuwenden:
-- 1. An die Stelle des Tages der Zuweisung gemäß § 36 Abs. 1, § 77 Abs. 1 und § 94 Abs. 1 tritt der Tag des Endens des Anspruchs auf Fortzahlung nach den Abs. 1 bis 3. 2. Für die Bemessung der Ergänzungszulage ist jene Funktion als
-„bisherige Funktion” heranzuziehen, aus der der Beamte gemäß Abs. 1 abberufen worden ist.
+- 1. An die Stelle des Tages der Zuweisung gemäß § 36 Abs. 1, § 77 Abs. 1 und § 94 Abs. 1 tritt der Tag des Endens des Anspruchs auf Fortzahlung nach den Abs. 1 bis 3.
+- 2. Für die Bemessung der Ergänzungszulage ist jene Funktion als „bisherige Funktion“ heranzuziehen, aus der der Beamte gemäß Abs. 1 abberufen worden ist.
 - 3. Die Ergänzungszulage gebührt nicht, wenn
   - a) der Anspruch auf Fortzahlung gemäß Abs. 2 Z 1 geendet hat oder
   - b) der Anspruch auf Fortzahlung gemäß Abs. 2 Z 3 in einer Weise geendet hat, die im Fall des Bezuges einer Ergänzungszulage nach der Abberufung gemäß Abs. 1 zum vorzeitigen Erlöschen der Ergänzungszulage geführt hätte.
@@ -5415,13 +5417,6 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 170. (1) Sofern es zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzusetzen. Sie können für die einzelnen Teile des Monatsbezuges (§ 3 Abs. 2) auch verschieden hoch festgesetzt werden.
 (2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
 
-## § 170a
-<!-- {"label":"§ 170a","id":"NOR40042882","since":"2003-07-01"} -->
-
-Einmalige Abfindung
-§ 170a. (1) Dem Beamten des Dienststandes, der nicht gemäß § 17 Abs. 1a des Poststrukturgesetzes, BGBl. Nr. 201/1996, zugewiesen ist, gebührt im Monat Juli 2003 eine einmalige Abfindung von 100 €, wenn er am 1. Juli 2003 Anspruch auf Gehalt hat.
-(2) Der im Abs. 1 genannte Betrag entspricht einem vollen Beschäftigungsausmaß und ist entsprechend dem Beschäftigungsausmaß, das der Beamte am 1. Juli 2003 hat, zu aliquotieren. Wenn die Beamtin am 1. Juli 2003 nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG 1979 nicht beschäftigt werden darf, ist von jenem Beschäftigungsausmaß auszugehen, das für die Beamtin unmittelbar vor Beginn des Beschäftigungsverbotes gegolten hat.
-
 ## § 171
 <!-- {"label":"§ 171","id":"NOR40047650","since":"2003-05-01"} -->
 
@@ -5454,7 +5449,7 @@ Einmalige Abfindung
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40060188","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 175","id":"NOR40060435","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5718,11 +5713,16 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 
 (45) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
 - 1. § 15 Abs. 2, 2a und 8, § 16a Abs. 3, § 17a Abs. 2, § 17b Abs. 4, § 18 Abs. 2, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20d Abs. 2, § 21 Abs. 10 und 12, § 24 Abs. 1 und 2, § 24a Abs. 3, § 24b Abs. 7, § 25 Abs. 1, § 53a Abs. 4, § 82 Abs. 3, § 83b, § 112f Abs. 2, § 112h, § 171 Abs. 1 und 2 und § 171a mit 1. Mai 2003,
 - 2. §§ 101a, 133b und 153a jeweils samt Überschrift mit 1. Dezember 2003,
-- 3. § 12 Abs. 2 Z 4 lit. d und Abs. 2f, § 20b Abs. 3, § 22 Abs. 14, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 36b Abs. 6, § 40a Abs. 1, § 40b, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 49a Abs. 3 Z 1 und 2, § 49b Z 1 und 2, § 50 Abs. 2 bis 4, § 50a Abs. 1 und Abs. 4, Überschrift zu § 51, § 51 Abs. 1, 2, 5, 8, 9 und 10a, Überschrift zu § 51a, § 51a Abs. 1, Abs. 2 Z 1, Abs. 4 bis 6, Abs. 8 bis 10a und Abs. 12 bis 14, § 52 Abs. 1 und Abs. 7, § 53b Abs. 1, § 54 Abs. 3, § 55 Abs. 1, § 57 Abs. 2, § 58, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 3 und Abs. 4, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und Abs. 2, § 62a, § 63b Abs. 1 und Abs. 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 77a Abs. 4, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 94a Abs. 6, § 98 Abs. 2, § 101 Abs. 2, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 113 Abs. 6 Z 2, Abs. 12a, 13 und 15, § 114 Abs. 2 und Abs. 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und Abs. 3, § 118 Abs. 3, Abs. 4 und Abs. 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131, § 132a, § 140, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1, § 165 Abs. 1, Abs. 3 und Abs. 4, § 231a, sowie die Aufhebung des § 53a und des § 100 Abs. 2 mit 1. Jänner 2004,
+- 3. § 12 Abs. 2 Z 4 lit. d und Abs. 2f, § 20b Abs. 3, § 22 Abs. 14, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 36b Abs. 6 (Anm.: von Novelle nicht betroffen), § 40a Abs. 1, § 40b, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 49a Abs. 3 Z 1 und 2, § 49b Z 1 und 2, § 50 Abs. 2 bis 4, § 50a Abs. 1 und Abs. 4, Überschrift zu § 51, § 51 Abs. 1, 2, 5, 8, 9 und 10a, Überschrift zu § 51a, § 51a Abs. 1, Abs. 2 Z 1, Abs. 4 bis 6, Abs. 8 bis 10a und Abs. 12 bis 14, § 52 Abs. 1 und Abs. 7, § 53b Abs. 1, § 54 Abs. 3, § 55 Abs. 1, § 57 Abs. 2, § 58, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 3 und Abs. 4, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und Abs. 2, § 62a, § 63b Abs. 1 und Abs. 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 77a Abs. 4 (Anm.: von Novelle nicht betroffen), § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 94a Abs. 6 (Anm.: von Novelle nicht betroffen), § 98 Abs. 2, § 101 Abs. 2, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 113 Abs. 6 Z 2, Abs. 12a, 13 und 15, § 114 Abs. 2 und Abs. 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und Abs. 3, § 118 Abs. 3, Abs. 4 und Abs. 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131, § 132a, § 140, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1, § 165 Abs. 1, Abs. 3 und Abs. 4, § 231a (Anm.: von Novelle nicht betroffen), sowie die Aufhebung des § 53a und des § 100 Abs. 2 mit 1. Jänner 2004,
 - 3a. die Aufhebung des § 82 Abs. 5 letzter Satz mit 1. Mai 2004,
 - 4. § 61b Abs. 3 mit 1. September 2004,
 - 5. § 7 Abs. 2 und 3, § 12c Abs. 2, § 13c Abs. 5, § 16a Abs. 5, § 21 Abs. 8, § 37 Abs. 8, § 38 Abs. 8, § 78 Abs. 7, § 79 Abs. 8, § 95 Abs. 9, § 96 Abs. 8, § 105a Abs. 6, § 106 Abs. 3b, § 117d Abs. 4, § 117e Abs. 5 und § 122 Abs. 4 mit 1. Jänner 2005.
 (46) § 20c Abs. 3, § 22 Abs. 1a bis 2a und Abs. 15 sowie die Aufhebung des § 20c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
+(46) In der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten in Kraft:
+- 1. § 12 Abs. 2a, Abs. 2b, Abs. 2c und Abs. 2d, § 51 Abs. 5 und 10a, § 51a Abs. 4, § 61c Abs. 1 Z 3 in der Fassung des Art. 2 Z 20a lit. a des in der Einleitung angeführten Bundesgesetzes und § 112j samt Überschrift mit 1. Jänner 2004,
+- 2. § 12 Abs. 2f Z 1, § 113, § 113a samt Überschrift und § 113b samt Überschrift mit 1. Mai 2004,
+- 3. § 57 Abs. 3, § 57 Abs. 4 dritter Satz, § 60 Abs. 4, § 61b Abs. 3 erster Satz, § 64a Abs. 1 bis 3, § 115a samt Überschrift und § 175 Abs. 42 (Anm.: von Novelle nicht betroffen) mit 1. September 2004; § 61b Abs. 3 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit Ablauf des 31. August 2006 außer Kraft. Mit 1. September 2006 tritt § 61b Abs. 3 erster Satz in der bis zum Ablauf des 31. August 2002 geltenden Fassung wieder in Kraft;
+- 4. § 13c Abs. 4, die §§ 21 bis 21h samt Überschriften, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 36b Abs. 1a und 3, § 40a Abs. 1, § 40b, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 1, Abs. 3 und Abs. 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1 Z 1 und Z 2, § 61c Abs. 1 Z 3 in der Fassung des Art. 2 Z 20a lit. b des in der Einleitung angeführten Bundesgesetzes, § 61d Abs. 1, § 61e Abs. 1 und Abs. 2, § 62a, § 63b Abs. 1 und Abs. 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 77a Abs. 1a und 3, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 90 Abs. 3, § 91 Abs. 1, § 94a Abs. 1a und 3, § 98 Abs. 2, § 101 Abs. 2, § 101a, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 112e Abs. 1, 7 und 8, § 114 Abs. 2 und Abs. 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und Abs. 3, § 118 Abs. 3, Abs. 4 und Abs. 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131, § 140, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1 und § 165 Abs. 1, Abs. 3 und Abs. 4 mit 1. Jänner 2005.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5883,13 +5883,12 @@ Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen
 (Anm.: Abs. 10 und 11 Vollziehungsklausel)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40013973","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40060436","since":"2004-12-31"} -->
 
-Anlage 1
--------------------
-zu § 12 Abs. 2a Z 3
-des Gehaltsgesetzes 1956
-Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 12 Abs. 2a Z 3 des Gehaltsgesetzes 1956 beträgt:
+**Anlage 1**
+**zu § 12 Abs. 2a Z 6**
+**des Gehaltsgesetzes 1956**
+Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 12 Abs. 2a Z 6 des Gehaltsgesetzes 1956 beträgt:
 - a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
 - b) sechs Jahre für die Studienrichtungen Bauingenieurwesen, Medizin, Schiffstechnik und Technische Chemie;
 - c) fünfeinhalb Jahre für die Studienrichtungen Physik, Architektur, Maschinenbau, Technische Physik, Wirtschaftsingenieurwesen, Kulturtechnik, Bergwesen, Hüttenwesen, Erdölwesen und Markscheidewesen;
