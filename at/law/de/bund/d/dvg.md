@@ -162,7 +162,13 @@ Zu den §§ 77 bis 80 AVG
 § 18. Die Zuständigkeit zur Durchführung des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945, und der ihm entsprechenden Vorschriften der Länder wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12105331","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 19","id":"NOR12108289","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
+
+Inkrafttreten
+§ 19. § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12108288","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
 
 **Vollziehung**
-§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut. Die Erlassung von Verordnungen im Sinne von § 2 Abs. 2 und 4 obliegt hinsichtlich jener Bediensteten, deren Dienstrecht in die Gesetzgebungskompetenz der Länder fällt, den Landesregierungen. (BGBl. Nr. 116/1978, Art. I Z 6)
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut. Die Erlassung von Verordnungen im Sinne von § 2 Abs. 2 und 4 obliegt hinsichtlich jener Bediensteten, deren Dienstrecht in die Gesetzgebungskompetenz der Länder fällt, den Landesregierungen. (BGBl. Nr. 116/1978, Art. I Z 6)
