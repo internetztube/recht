@@ -150,21 +150,21 @@ language_status: "official"
 (4) In den Verzeichnissen dürfen außer dem Tag und dem Ort des Ereignisses (Geburt, Eheschließung, Tod) nur die Familiennamen und Vornamen der Personen, auf die sich die Eintragung bezieht (Kind, Ehegatten, Verstorbener), und deren Wohngemeinde (letzte Wohngemeinde des Verstorbenen) angegeben werden; die Anführung der Eltern des Kindes und der Wohnanschrift ist unzulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40023967","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40050228","since":"2004-03-04","amended_by":"BGBl. II Nr. 107/2004"} -->
 
-Zu § 38
-§ 17. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat die Geburt mitzuteilen:
+**Zu §38**
+§17. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat die Geburt mitzuteilen:
 - 1. der Staatsbürgerschaftsevidenzstelle, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
 - 2. dem Jugendwohlfahrtsträger;
-- 3. der Bundesanstalt "Statistik Österreich".
+- 3. der Bundesanstalt “Statistik Österreich”.
 (2) Die Personenstandsbehörde, die das Ehebuch führt, hat die Eheschließung mitzuteilen:
 - 1. der Personenstandsbehörde, die das Geburtenbuch der Ehegatten führt;
-- 2. der Personenstandsbehörde, die das Geburtenbuch eines gemeinsamen als unehelich beurkundeten Kindes führt; Angaben, die die Verständigung nach § 54 Abs. 5 des Gesetzes erleichtern und von der zur Mitteilung verpflichteten Behörde ohne besonderen Aufwand ermittelt werden können, sind anzufügen;
+- 2. der Personenstandsbehörde, die das Geburtenbuch eines gemeinsamen als unehelich beurkundeten Kindes führt; Angaben, die die Verständigung nach §54 Abs.5 des Gesetzes erleichtern und von der zur Mitteilung verpflichteten Behörde ohne besonderen Aufwand ermittelt werden können, sind anzufügen;
 - 3. der Personenstandsbehörde, die das Ehebuch der letzten Vorehe führt;
 - 4. der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
-- 5. der Bundespolizeidirektion Wien, wenn sich der Familienname des Mannes geändert hat;
+- 5. der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien, wenn sich der Familienname des Mannes geändert hat;
 - 6. dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist und sich sein Familienname geändert hat;
-- 7. der Bundesanstalt "Statistik Österreich";
+- 7. der Bundesanstalt “Statistik Österreich”;
 - 8. der Wählerevidenz, wenn sich der Familienname des Ehegatten geändert hat, dieser österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat.
 (3) Die Personenstandsbehörde, die das Sterbebuch führt, hat den Tod mitzuteilen:
 - 1. der Personenstandsbehörde, die das Geburtenbuch des Verstorbenen führt;
@@ -175,15 +175,15 @@ Zu § 38
 - 6. dem Verlassenschaftsgericht;
 - 7. dem Jugendwohlfahrtsträger, wenn der Verstorbene minderjährig war;
 - 8. dem Militärkommando, wenn der verstorbene Mann österreichischer Staatsbürger war, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 51. Lebensjahr vollendet, noch nicht abgelaufen ist;
-- 9. der Bundesanstalt "Statistik Österreich";
+- 9. der Bundesanstalt “Statistik Österreich”;
 - 10. der Gebietskrankenkasse ihres Zuständigkeitsbereiches;
 - 11. dem örtlichen Führerscheinregister des Hauptwohnsitzes, wenn eine Person das 16. Lebensjahr vollendet hat.
-(4) Totgeburten sind von der in Abs. 3 genannten Personenstandsbehörde der Bundesanstalt "Statistik Österreich" mitzuteilen.
+(4) Totgeburten sind von der in Abs.3 genannten Personenstandsbehörde der Bundesanstalt “Statistik Österreich” mitzuteilen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40023968","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40050229","since":"2004-03-04","amended_by":"BGBl. II Nr. 107/2004"} -->
 
-§ 18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen
+§18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen
 - 1. die Anerkennung der Vaterschaft zu einem minderjährigen Kind dem Jugendwohlfahrtsträger;
 - 2. die Eheschließung der Eltern eines unehelichen Kindes, wenn es minderjährig und die Vaterschaft des Ehemannes nicht bereits festgestellt ist, dem Jugendwohlfahrtsträger; wenn es aus anderen als Altersgründen nicht voll geschäftsfähig ist, dem Sachwalterschaftsgericht;
 - 3. die Legitimation durch nachfolgende Ehe
@@ -205,28 +205,28 @@ Zu § 38
   - a) der Personenstandsbehörde, die das Ehebuch des Wahlkindes führt;
   - b) der Personenstandsbehörde, die das Geburtenbuch eines Kindes des Wahlkindes führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
   - c) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Wahlkindes, das österreichischer Staatsbürger ist, geändert hat;
-- 7. die Änderung des Familiennamens einer Person als Wirkung eines Vorgangs nach Z 3 bis 7
-  - a) der Bundespolizeidirektion Wien, wenn die Person das 14. Lebensjahr vollendet hat;
+- 7. die Änderung des Familiennamens einer Person als Wirkung eines Vorgangs nach Z3 bis 7
+  - a) der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien, wenn die Person das 14. Lebensjahr vollendet hat;
   - b) der Wählerevidenz, wenn die Person österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat;
-  - c) der Staatsbürgerschaftsevidenzstelle, wenn die Person österreichischer Staatsbürger ist und die Änderung des Familiennamens nicht bereits bei Mitteilung der Legitimation (Z 3 lit. c) oder der Ehelicherklärung (Z 4 lit. c) bekanntgegeben wurde;
+  - c) der Staatsbürgerschaftsevidenzstelle, wenn die Person österreichischer Staatsbürger ist und die Änderung des Familiennamens nicht bereits bei Mitteilung der Legitimation (Z 3 lit.c) oder der Ehelicherklärung (Z 4 lit.c) bekanntgegeben wurde;
   - d) dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist;
 - 8. die Änderung der Staatsangehörigkeit des Kindes der Personenstandsbehörde, die das Ehebuch des Kindes führt.
 (2) Die Personenstandsbehörde, die das Ehebuch führt, hat mitzuteilen:
 - 1. die Nichtigerklärung der Ehe und die Feststellung des Nichtbestehens der Ehe
   - a) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
-  - b) der Bundespolizeidirektion Wien, wenn sich der Familienname des früheren Ehegatten geändert hat;
+  - b) der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien, wenn sich der Familienname des früheren Ehegatten geändert hat;
   - c) der Wählerevidenz, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
 - 2. Die Wiederannahme eines (des) früheren Familiennamens und die Voran- oder Nachstellung des früheren Familiennamens
   - a) der Staatsbürgerschaftsevidenzstelle, wenn die Person, deren Familienname sich geändert hat, österreichischer Staatsbürger ist;
-  - b) der Bundespolizeidirektion Wien;
+  - b) der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien;
   - c) der Wählerevidenz, wenn die Person, deren Familienname sich geändert hat, österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat;
   - d) dem Militärkommando, wenn die Person, deren Familienname sich geändert hat, männlichen Geschlechts und österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem sie das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
-(3) Die Personenstandsbehörde, die eine Eintragung nach § 11 Abs. 3 oder 4 des Gesetzes vorgenommen hat, hat dies mitzuteilen
+(3) Die Personenstandsbehörde, die eine Eintragung nach §11 Abs.3 oder 4 des Gesetzes vorgenommen hat, hat dies mitzuteilen
 - 1. den für die Eintragung eines Vermerks in Betracht kommenden Personenstandsbehörden;
 - 2. der Staatsbürgerschaftsevidenzstelle des Antragstellers, des Ehegatten und der minderjährigen Kinder;
 - 3. dem Jugendwohlfahrtsträger, wenn die Eintragung einen Minderjährigen betrifft;
 - 4. der Wählerevidenz des Antragstellers und des Ehegatten, wenn sie österreichische Staatsbürger sind und das 18. Lebensjahr vollendet haben;
-- 5. der Bundespolizeidirektion Wien; bei Kindern nur, wenn sie das 14. Lebensjahr vollendet haben;
+- 5. der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien; bei Kindern nur, wenn sie das 14. Lebensjahr vollendet haben;
 - 6. dem Militärkommando, wenn der Antragsteller, der Ehegatte oder das minderjährige Kind männlichen Geschlechts und österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
 
 ## § 18a
@@ -845,7 +845,7 @@ Rückseite
 (Anm.: Anlage 9 (Rückseite) nicht darstellbar!)
 
 ## Anl. 9a
-<!-- {"label":"Anl. 9a","id":"NOR40023981","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
+<!-- {"label":"Anl. 9a","id":"NOR40050230","since":"2004-03-04","amended_by":"BGBl. II Nr. 107/2004"} -->
 
 Anlage 9a
 -------------
