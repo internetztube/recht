@@ -13,17 +13,10 @@ language_status: "official"
 # Wasserbautenförderungsgesetz 1985
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12133982","since":"1989-07-01","amended_by":"BGBl. Nr. 299/1989"} -->
+<!-- {"label":"§ 1","id":"NOR12137835","since":"1994-07-01","amended_by":"BGBl. Nr. 516/1994"} -->
 
 Gegenstand, Ziele und finanzielle Mittel
-§ 1. (1) Im Interesse eines ausgeglichenen Wasserhaushaltes und der
-notwendigen Wasservorsorge sowie zur Gewährleistung einer
-ausreichenden Wasserversorgung und geordneten Abwasserentsorgung,
-des notwendigen Schutzes gegen Wasserverheerungen, Lawinen, Muren und
-Rutschungen und zur Erfüllung der Aufgaben der landeskulturellen
-Wasserwirtschaft können Bundes- oder Fondsmittel unter Beachtung
-dieser Ziele und nach Maßgabe dieses Bundesgesetzes für folgende
-Maßnahmen gewährt werden:
+§ 1. (1) Im Interesse eines ausgeglichenen Wasserhaushaltes und der notwendigen Wasservorsorge sowie zur Gewährleistung einer ausreichenden Wasserversorgung und geordneten Abwasserentsorgung, des notwendigen Schutzes gegen Wasserverheerungen, Lawinen, Muren und Rutschungen und zur Erfüllung der Aufgaben der landeskulturellen Wasserwirtschaft können Bundes- oder Fondsmittel unter Beachtung dieser Ziele und nach Maßgabe dieses Bundesgesetzes für folgende Maßnahmen gewährt werden:
 - 1. Herstellungs-, Instandhaltungs- und Betriebsmaßnahmen zwecks
   - a) Verbesserung des Wasserhaushaltes;
   - b) Schutz gegen Wasserverheerungen, Lawinen, Felssturz, Steinschlag, Muren und Rutschungen;
@@ -33,6 +26,7 @@ Maßnahmen gewährt werden:
   - f) Schutz des ober- und unterirdischen Wassers vor Verunreinigung, wie die Abdichtung von Mülldeponien, Ableitung und Behandlung der anfallenden Abwässer und Behandlung der Rückstände aus Abwasserreinigungsanlagen, allenfalls gemeinsam mit Abfallstoffen, einschließlich der erforderlichen Vorflutbeschaffung.
   - g) Sicherung und Sanierung von Altlasten;
   - h) Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind.
+  - i) Sicherung und Verbesserung der ökologischen Funktionsfähigkeit der Gewässer, soweit damit die in § 1 Abs. 1 Z 1 lit. a oder b angeführten Ziele miterfüllt werden.
 - 2. Erstellung folgender Unterlagen einschließlich der hiefür erforderlichen Vorleistungen und Versuche, die im Zusammenhang mit den in Z 1 genannten Maßnahmen stehen:
   - a) wasserwirtschaftliche Planungen und Untersuchungen, Grundsatzkonzepte, Gefahrenzonenpläne und mathematische Modelle;
   - b) Regionalstudien, generelle Projekte und Gutachten;
@@ -42,7 +36,7 @@ Maßnahmen gewährt werden:
 (2) Für die im Abs. 1 angeführten Maßnahmen sind die im jeweiligen Bundesfinanzgesetz beim Bundesministerium für Land- und Forstwirtschaft für Wasserbauten und Wasserwirtschaft einschließlich des Schutzes gegen Wildbäche und Lawinen sowie die beim Bundesministerium für Bauten und Technik für Wasserbauten veranschlagten Aufwands- und Förderungskredite und die Mittel des Wasserwirtschaftsfonds (§ 21) zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12133983","since":"1985-04-20"} -->
+<!-- {"label":"§ 2","id":"NOR12137836","since":"1994-07-01","amended_by":"BGBl. Nr. 516/1994"} -->
 
 Begriffsbestimmungen
 § 2. Im Sinne dieses Bundesgesetzes gelten
@@ -55,14 +49,14 @@ Begriffsbestimmungen
 - 7. als Projekte der Ausführung vorausgehende Entwürfe, die die geplante Maßnahme in ihren Einzelheiten durch Beschreibung, Pläne, Berechnungen und sonstige Unterlagen ausführungsreif darstellen;
 - 8. als örtliche Bauleitung die gesamte Tätigkeit, die von einer vom Bauherrn zu seiner fachlichen Vertretung bestellten Person verantwortlich ausgeübt wird und insbesondere die dem Bauherrn zustehende ordnende Anweisungs-, Koordinierungs-, Prüfungs- und Überwachungstätigkeit auf der Baustelle umfaßt;
 - 9. als Kleinmelioration die Entwässerung oder Bewässerung einer geschlossenen Fläche von höchstens 10 ha Ausmaß, die nicht innerhalb eines größeren Ent- oder Bewässerungsgebietes liegt;
-- 10. als Wasserversorgungsanlagen Anlagen (Bauwerke, Rohrleitungen und Einrichtungen), die zur Beschaffung, Reinigung oder sonstigen Aufbereitung, Weiterleitung, Speicherung und Verteilung von Trink- oder Nutzwasser bis zur Übergabestelle an den Letztverbraucher erforderlich sind; dazu gehören auch Betriebs- und Nebengebäude einschließlich der Erst- und Mindestausstattung; (BGBl. Nr. 320/1982, Art. I Z 3)
+- 10. als Wasserversorgungsanlagen Anlagen (Bauwerke, Rohrleitungen und Einrichtungen), die zur Beschaffung, Reinigung oder sonstigen Aufbereitung, Weiterleitung, Speicherung und Verteilung von Trink- oder Nutzwasser bis zur Übergabestelle an den Letztverbraucher erforderlich sind; dazu gehören auch Betriebs- und Nebengebäude einschließlich der Erst- und Mindestausstattung;
 - 11. als Abwasserableitungsanlagen Anlagen, die zur Sammlung, Weiter- und Ableitung von Schmutz- und Niederschlagswasser ab den Übernahmeschächten (Kanäle mit den zugehörigen Bauwerken und Einrichtungen) und zur Vorflutbeschaffung (Vorflutkanäle) erforderlich sind;
-- 12. als Abwasserbehandlungsanlagen Anlagen (Bauwerke und zugehörige Einrichtungen), die zur Verbesserung der Beschaffenheit oder zur Verminderung der Menge des Schmutz- und Niederschlagswassers zwecks Reinhaltung der Gewässer erforderlich sind; dazu gehören auch Betriebs- und Nebengebäude einschließlich der Erst- und Mindestausstattung; (BGBl. Nr. 320/1982, Art. I Z 4)
+- 12. als Abwasserbehandlungsanlagen Anlagen (Bauwerke und zugehörige Einrichtungen), die zur Verbesserung der Beschaffenheit oder zur Verminderung der Menge des Schmutz- und Niederschlagswassers zwecks Reinhaltung der Gewässer erforderlich sind; dazu gehören auch Betriebs- und Nebengebäude einschließlich der Erst- und Mindestausstattung;
 - 13. als betriebliche Abwasserbehandlungsanlagen Anlagen gemäß Z 12, die zur Behandlung des bei Erzeugungs- oder Verarbeitungsprozessen in Betrieben anfallenden Schmutzwassers und der Behandlung oder Verwertung der bei der betrieblichen Schmutzwasserbehandlung anfallenden Stoffe dienen;
 - 14. als abwasserbezogene Maßnahmen innerbetrieblicher Art alle Maßnahmen, die die Verbesserung der Beschaffenheit, die Verminderung des Anfalles von betrieblichem Abwasser oder die Beseitigung oder Verwertung der bei der Abwasserbehandlung anfallenden Stoffe bewirken;
-- 15. als Klärschlammbehandlungsanlagen Anlagen (Bauwerke und zugehörige Einrichtungen), die zur Beseitigung oder Verwertung der bei der Abwasserbehandlung anfallenden Stoffe oder deren gemeinsamer Behandlung mit Abfallstoffen dienen; dazu gehören auch Betriebs- und Nebengebäude einschließlich der Erst- und Mindestausstattung; (BGBl. Nr. 320/1982, Art. I Z 5)
-- 16. als Sofortmaßnahmen Maßnahmen, die insbesondere nach Hochwasserereignissen der Vermeidung von Schadensausweitungen dienen, wie die möglichst umgehende Räumung der Flüsse und Bäche und ihre Rückführung in das ursprüngliche Bett, die Behebung von örtlichen Ufer- und Dammschäden sowie die Sanierung von Rutschungen. (BGBl. Nr. 320/1982, Art. I Z 5)
-(BGBl. Nr. 565/1979, Art. I Z 3)
+- 15. als Klärschlammbehandlungsanlagen Anlagen (Bauwerke und zugehörige Einrichtungen), die zur Beseitigung oder Verwertung der bei der Abwasserbehandlung anfallenden Stoffe oder deren gemeinsamer Behandlung mit Abfallstoffen dienen; dazu gehören auch Betriebs- und Nebengebäude einschließlich der Erst- und Mindestausstattung;
+- 16. als Sofortmaßnahmen Maßnahmen, die insbesondere nach Hochwasserereignissen der Vermeidung von Schadensausweitungen dienen, wie die möglichst umgehende Räumung der Flüsse und Bäche und ihre Rückführung in das ursprüngliche Bett, die Behebung von örtlichen Ufer- und Dammschäden sowie die Sanierung von Rutschungen.
+- 17. als ökologische Funktionsfähigkeit die Fähigkeit zur Aufrechterhaltung des Wirkungsgefüges zwischen dem in einem Gewässer und seinem Umland gegebenen Lebensraum und seiner organismischen Besiedelung entsprechend der natürlichen Ausprägung des betreffenden Gewässertyps.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12133984","since":"1986-01-01","amended_by":"BGBl. Nr. 487/1985"} -->
@@ -368,17 +362,17 @@ Wasserwirtschaftliche Unterlagen
 (BGBl. Nr. 565/1979, Art. I Z 13)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12134009","since":"1985-04-20"} -->
+<!-- {"label":"§ 26","id":"NOR12137837","since":"1994-07-01","amended_by":"BGBl. Nr. 516/1994"} -->
 
 Vorsorge- und Ersatzmaßnahmen, Stau- und Versuchsanlagen
 § 26. (1) Die Kosten für Vorsorgemaßnahmen gemäß § 1 Abs. 1 Z 3 an Grenzgewässern und sonstigen vom Bund betreuten Gewässern (§ 8), die auf einem generellen Projekt beruhen und dem Hochwasser- und Geschieberückhalt sowie der Freihaltung häufig überfluteter Uferbereiche dienen, sind aus Bundesmitteln zu bestreiten.
 (2) Für Vorsorgemaßnahmen gemäß § 1 Abs. 1 Z 3 an sonstigen Gewässern, die auf einem generellen Projekt beruhen und dem Hochwasser- und Geschieberückhalt sowie der Freihaltung häufig überfluteter Uferbereiche dienen, sind die §§ 5, 6 und 9 sinngemäß anzuwenden.
 (3) Sind die Kosten der Maßnahmen zum Schutz gegen Wasserverheerungen, Lawinen, Felssturz, Steinschlag, Muren und Rutschungen höher als die für die allfällige Beschränkung derzeitiger Nutzungen zu leistenden Entschädigungen oder die Kosten der Einlösung der gefährdeten Objekte und Grundstücke, so sind die §§ 5 bis 9 auch für die Förderung der an Stelle der wasserbaulichen Maßnahmen tretenden Ersatzmaßnahmen (Nutzungsbeschränkungen und Einlösungen) sinngemäß anzuwenden.
-(4) Auf die Gewährung von Fondsmitteln für Vorsorge- und Ersatzmaßnahmen gemäß § 1 Abs. 1 Z 3, die den im § 1 Abs. 1 Z 1 lit. e und f angeführten Zwecken dienen, sind die §§ 12 bis 20 sinngemäß anzuwenden. Werden Vorsorgemaßnahmen im Zuge einer Regionalstudie durchgeführt, ist § 25 Abs. 5 anzuwenden. (BGBl. Nr. 320/1982, Art. I Z 20)
+(4) Auf die Gewährung von Fondsmitteln für Vorsorge- und Ersatzmaßnahmen gemäß § 1 Abs. 1 Z 3, die den im § 1 Abs. 1 Z 1 lit. e und f angeführten Zwecken dienen, sind die §§ 12 bis 20 sinngemäß anzuwenden. Werden Vorsorgemaßnahmen im Zuge einer Regionalstudie durchgeführt, ist § 25 Abs. 5 anzuwenden.
 (5) Stauanlagen, die lediglich zur Speicherung von Wasser für die Bodenbewässerung bestimmt sind, können gemäß § 10, Stauanlagen für die Wasserversorgung gemäß den §§ 12 und 13 Abs. 1 gefördert werden.
 (6) Stauanlagen einschließlich von Wehrbauten, die zu anderen als den im Abs. 5 oder in den §§ 5 und 9 genannten Zwecken errichtet werden, können in sinngemäßer Anwendung der §§ 6 bis 10 und 12 bis 14 nach dem Verhältnis des hiedurch einer Gewässerregulierung, Wildbachverbauung, Wasserversorgung, Abwasserbeseitigung oder Bewässerung erwachsenden Nutzens gefördert werden.
 (7) Werden im Zusammenhang mit Wasserbauten der im § 1 Abs. 1 Z 1 lit. d bis f bezeichneten Art Versuchsanlagen errichtet, so können die Kosten hiefür zunächst vom Bund bestritten oder aus Fondsmitteln gefördert und bei der endgültigen Abrechnung dann in angemessener Weise mit jenem Betrag berücksichtigt werden, der dem bleibenden Wirtschaftserfolg entspricht.
-(BGBl. Nr. 565/1979, Art. I Z 14)
+(8) Für Maßnahmen zur Sicherung und Verbesserung der ökologischen Funktionsfähigkeit der Gewässer, soweit sie auch den in § 1 Abs. 1 Z 1 lit. a oder b genannten Zielen dienen und die auf einem Grundsatzkonzept oder einem generellen Projekt beruhen, sind die §§ 5 bis 9 sinngemäß anzuwenden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12134010","since":"1986-01-01","amended_by":"BGBl. Nr. 487/1985"} -->
