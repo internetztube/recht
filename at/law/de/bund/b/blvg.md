@@ -21,7 +21,7 @@ Anwendungsbereich
 (3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Hochschulen - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12106040","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 2","id":"NOR12114701","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Ausmaß der Lehrverpflichtung
 § 2. (1) Das Ausmaß der Lehrverpflichtung der Lehrer (Erzieher) beträgt 20 Wochenstunden. Die Unterrichtsstunden in den einzelnen Unterrichtsgegenständen sind auf die Lehrverpflichtung mit folgenden Werteinheiten je Wochenstunde anzurechnen:
@@ -127,11 +127,13 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 (15) An Akademien für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen sowie der Berater im land- und forstwirtschaftlichen Beratungswesen vermindert sich, wenn diese Akademien zugleich Land- und forstwirtschaftliche berufspädagogische Akademie und Land- und forstwirtschaftliches berufspädagogisches Institut sind, das Ausmaß der Lehrverpflichtung nachstehend angeführter Lehrer wie folgt: die des mit der ständigen verwaltungsmäßigen Unterstützung des Leiters beauftragten Lehrers um vier Wochenstunden der Lehrverpflichtungsgruppe III, die des mit der Leitung der Lehrerfortbildung und des mit der Leitung der Beraterfortbildung beauftragten Lehrers um je vier Wochenstunden der Lehrverpflichtungsgruppe III.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12095173","since":"1984-09-01","amended_by":"BGBl. Nr. 551/1984"} -->
+<!-- {"label":"§ 4","id":"NOR12112740","since":"1998-09-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
-§ 4. Die §§ 2 und 3 sind auf Lehrer an
-- 1. nicht ganzjährig geführten Schulen und an
-- 2. lehrgangs-, kurs- oder seminarmäßig geführten Schulen mit monatlich unterschiedlichem Beschäftigungsausmaß der Lehrer mit der Maßgabe anzuwenden, daß die Gesamtzahl der Jahresstunden jener eines vergleichbaren Lehrers an den von Z 1 und Z 2 nicht erfaßten Schulen entspricht.
+§ 4. (1) Die §§ 2 und 3 sind auf Lehrer an
+- 1. nicht ganzjährig geführten Schulen und Klassen sowie
+- 2. lehrgangs-, kurs- oder seminarmäßig geführten Schulen und Klassen,
+mit monatlich unterschiedlichem Beschäftigungsausmaß der Lehrer mit der Maßgabe anzuwenden, daß die Gesamtzahl der Jahresstunden jener eines vergleichbaren Lehrers an den von Z 1 und Z 2 nicht erfaßten Schulen und Klassen entspricht. Als nicht ganzjährig geführte Schulen und Klassen gelten insbesondere Schulen und Klassen, deren Unterrichtsjahr auf Grund schulzeitrechtlicher Vorschriften verkürzt wird, sowie Klassen, bei denen wegen einer abschließenden Prüfung (zB Reifeprüfung, Reife- und Diplomprüfung oder Abschlußprüfung) für Schüler das Unterrichtsjahr gemäß § 2 Abs. 2 Z 1 lit. c des Schulzeitgesetzes 1985, BGBl. Nr. 77, mit dem Tag vor dem Beginn der Klausurprüfung endet.
+(2) Liegt die regelmäßige wöchentliche Lehrverpflichtung des Lehrers mit allfälligen Einrechnungen nach den §§ 9, 10 und 12 um höchstens 0,5 Werteinheiten unter 20 Werteinheiten, so ist er in dienst- und besoldungsrechtlicher Hinsicht wie ein vollbeschäftigter Lehrer zu behandeln. Dieser Lehrer ist vorrangig zu Supplierungen heranzuziehen. Das Ausmaß der Unterschreitung ist durch Überschreitung der regelmäßigen wöchentlichen Lehrverpflichtung innerhalb des laufenden Schuljahres im Verhältnis 1:1 auszugleichen. In diesem Fall ist jener Teil der Überschreitung, der diesem Ausgleich dient, für andere dienstrechtliche und für besoldungsrechtliche Ansprüche nicht zu berücksichtigen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12111461","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -151,7 +153,7 @@ sind drei gehaltene Unterrichtsstunden als vier Wochenstunden zu werten. Diese U
 vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12111462","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 7","id":"NOR12114702","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 7. (1) Der zuständige Bundesminister hat für Unterrichtsgegenstände, die
 - 1. vom § 2 nicht erfaßt sind oder
@@ -184,7 +186,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12108339","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 9","id":"NOR12114704","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **Einrechnung von Nebenleistungen**
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
@@ -290,7 +292,7 @@ Mitverwendung an einer Schule im Ausland
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12114707","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 15","id":"NOR12114708","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 13 Abs. 1 enthaltene Zitierung.
