@@ -458,7 +458,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40018168","since":"2001-05-09","amended_by":"BGBl. I Nr. 51/2001"} -->
+<!-- {"label":"§ 47","id":"NOR40033881","since":"2002-08-14","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -467,6 +467,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (5) Regelungen gemäß § 10 Abs. 2 dürfen frühestens mit Inkraftsetzung des Artikels 75 des Schengener Durchführungsübereinkommens von 1990 in Kraft gesetzt werden.
 (6) Die §§ 13 Abs. 2 und 25 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 (7) Die §§ 27 Abs. 2 Z 2, 28 Abs. 3 und 5, 29 und 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2001 treten mit 1. Juni 2001 in Kraft.
+(8) Die §§ 27 Abs. 2 sowie 28 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2002 treten mit 1. Oktober 2002 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
@@ -495,3 +496,11 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 5. der Bundesminister für Finanzen hinsichtlich § 19 Abs. 4, hinsichtlich § 43 Abs. 5 im Einvernehmen mit dem Bundesminister für Inneres,
 - 6. der Bundesminister für Inneres hinsichtlich der §§ 24 Abs. 1 Z 4, 42 Abs. 1 und 43 Abs. 1 bis 4, hinsichtlich § 18 Abs. 3 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
 - 7. im Rahmen ihres Wirkungsbereiches die Bundesminister für Inneres, Justiz, Landesverteidigung, Unterricht und kulturelle Angelegenheiten sowie für wirtschaftliche Angelegenheiten hinsichtlich § 25 Abs. 3.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40033882","since":"2002-08-14"} -->
+
+**Artikel X**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 134/2002, zu den §§ 27 und 28, BGBl. I Nr. 112/1997)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
