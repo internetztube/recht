@@ -51,6 +51,11 @@ language_status: "official"
 (3) Hat der Versicherer den Vorschriften des Abs. 2 nicht entsprochen, so ist die Abweichung für den Versicherungsnehmer unverbindlich und der Inhalt des Versicherungsantrages insoweit als vereinbart anzusehen.
 (4) Eine Vereinbarung, durch welche der Versicherungsnehmer darauf verzichtet, den Vertrag wegen Irrtums anzufechten, ist unwirksam.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12026419","since":"1994-01-01"} -->
+
+§ 5a. Wird der Vertrag nicht durch eine in Österreich gelegene Niederlassung des Versicherers geschlossen, so muß aus dem Versicherungsantrag sowie aus dem Versicherungsschein und allen anderen Deckung gewährenden Dokumenten die Anschrift der Hauptverwaltung des Versicherers und derjenigen Niederlassung ersichtlich sein, in deren Rahmen der Vertrag geschlossen wird.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12026420","since":"1959-04-06"} -->
 
@@ -1057,6 +1062,37 @@ language_status: "official"
 
 § 158h. Die Vorschriften über die Veräußerung der versicherten Sache gelten sinngemäß.
 
+## § 158i
+<!-- {"label":"§ 158i","id":"NOR12026590","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
+
+§ 158i. Der Versicherer hat dem Versicherungsnehmer auf Verlangen unter Angabe der Versicherungssumme zu bescheinigen, daß eine der zu bezeichnenden Rechtsvorschrift entsprechende Haftpflichtversicherung besteht.
+
+## § 158j
+<!-- {"label":"§ 158j","id":"NOR12026591","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
+
+**Siebentes Kapitel**
+**Rechtsschutzversicherung**
+§ 158j. Werden Gefahren aus dem Bereich der Rechtsschutzversicherung neben anderen Gefahren versichert, so müssen im Versicherungsschein der Umfang der Deckung in der Rechtsschutzversicherung und die hiefür zu entrichtende Prämie gesondert ausgewiesen werden. Beauftragt der Versicherer mit der Schadenregulierung ein anderes Unternehmen (§ 12 Abs. 1 Z 2 des Versicherungsaufsichtsgesetzes), so ist dieses im Versicherungsschein zu bezeichnen.
+
+## § 158k
+<!-- {"label":"§ 158k","id":"NOR12026592","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
+
+§ 158k. (1) Der Versicherungsnehmer ist berechtigt, zu seiner Vertretung in einem Gerichts- oder Verwaltungsverfahren eine zur berufsmäßigen Parteienvertretung befugte Person frei zu wählen. Darüber hinaus kann der Versicherungsnehmer zur sonstigen Wahrnehmung seiner rechtlichen Interessen einen Rechtsanwalt frei wählen, wenn beim Versicherer eine Interessenkollision entstanden ist.
+(2) Im Versicherungsvertrag kann vereinbart werden, daß der Versicherungsnehmer zu seiner Vertretung in einem Gerichts- oder Verwaltungsverfahren nur solche zur berufsmäßigen Parteienvertretung befugte Personen wählen darf, die ihren Kanzleisitz am Ort der Gerichts- oder Verwaltungsbehörde haben, die für das durchzuführende Verfahren in erster Instanz zuständig ist. Für den Fall, daß an diesem Ort nicht mindestens vier solcher Personen ihren Kanzleisitz haben, muß sich das Wahlrecht auf Personen im Sprengel desjenigen Gerichtshofs erster Instanz erstrecken, in dem sich die genannte Behörde befindet.
+(3) Auf das dem Versicherungsnehmer nach Abs. 1 erster Satz zustehende Recht ist hinzuweisen, wenn der Versicherungsnehmer die Beistellung eines Rechtsvertreters für ein Gerichts- oder Verwaltungsverfahren verlangt; auf das nach Abs. 1 zweiter Satz zustehende Recht ist bei Eintritt einer Interessenkollision hinzuweisen. Hat der Versicherer mit der Schadenregulierung ein anderes Unternehmen betraut (§ 158j zweiter Satz), so treffen die Hinweispflichten dieses Unternehmen.
+
+## § 158l
+<!-- {"label":"§ 158l","id":"NOR12026593","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
+
+§ 158l. (1) Für den Fall von Meinungsverschiedenheiten zwischen dem Versicherer und dem Versicherungsnehmer über das Vorgehen zur Beilegung des Streitfalls, für den Deckung begehrt wird, besonders über die Erfolgsaussichten der Rechtsverfolgung oder Rechtsverteidigung, hat der Versicherungsvertrag vorzusehen, daß der Versicherungsnehmer ein Schiedsgutachterverfahren (§ 64) in Anspruch nehmen kann, in dem der Sachverständige oder die Sachverständigen von einem unbeteiligten Dritten oder jeweils in gleicher Anzahl vom Versicherer und vom Versicherungsnehmer namhaft gemacht werden, wobei vorgesehen werden kann, daß diese Sachverständigen oder ein unbeteiligter Dritter einen Vorsitzenden zu bestimmen haben.
+(2) Der Versicherer beziehungsweise das andere Unternehmen (§ 158j zweiter Satz) hat den Versicherungsnehmer bei Beschränkung oder Ablehnung der Leistungspflicht schriftlich auf die Möglichkeit hinzuweisen, ein Verfahren nach Abs. 1 in Anspruch zu nehmen. Sieht der Versicherungsvertrag kein solches Verfahren vor oder wird der Hinweis unterlassen, so gilt das Rechtsschutzbedürfnis des Versicherungsnehmers im Einzelfall als anerkannt.
+(3) Nimmt der Versicherungsnehmer das Verfahren nach Abs. 1 binnen der im Versicherungsvertrag vorgesehenen Frist in Anspruch, so wird die Frist des § 12 Abs. 3 bis zum Abschluß dieses Verfahrens, längstens jedoch für einen Zeitraum von zwei Monaten, gehemmt.
+
+## § 158m
+<!-- {"label":"§ 158m","id":"NOR12026594","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
+
+§ 158m. Auf eine Vereinbarung, durch die von den §§ 158j bis 158l zum Nachteil des Versicherungsnehmers abgewichen wird, kann sich der Versicherer nicht berufen.
+
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12026595","since":"1959-04-06"} -->
 
@@ -1103,6 +1139,13 @@ language_status: "official"
 
 § 165. (1) Sind laufende Prämien zu entrichten, so kann der Versicherungsnehmer das Versicherungsverhältnis jederzeit für den Schluß der laufenden Versicherungsperiode kündigen.
 (2) Ist eine Kapitalversicherung für den Todesfall in der Art genommen, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, so steht das Kündigungsrecht dem Versicherungsnehmer auch dann zu, wenn die Prämie in einer einmaligen Zahlung besteht.
+
+## § 165a
+<!-- {"label":"§ 165a","id":"NOR12026603","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
+
+§ 165a. (1) Wird der Vertrag nicht durch eine in Österreich gelegene Niederlassung des Versicherers geschlossen, so ist der Versicherungsnehmer berechtigt, binnen 30 Tagen nach dem Zustandekommen des Vertrags von diesem zurückzutreten.
+(2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 5a) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
+(3) Die vorstehenden Absätze gelten nicht für Gruppenversicherungsverträge und für Verträge mit einer Laufzeit von höchstens sechs Monaten.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR12026604","since":"1959-04-06"} -->
@@ -1182,6 +1225,12 @@ language_status: "official"
 <!-- {"label":"§ 177a","id":"NOR12026616","since":"1959-04-06"} -->
 
 § 177a. Gepfändete Ansprüche aus einem Lebensversicherungsvertrag werden durch Überweisung zur Einziehung verwertet. Diese ermächtigt den betreibenden Gläubiger insbesondere, namens des Verpflichteten das Versicherungsverhältnis zu kündigen.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR12026617","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
+
+§ 178. (1) Auf eine Vereinbarung, die von den Vorschriften der §§ 162 bis 164, der §§ 165, 165a und 169 oder des § 171 Abs. 1 Satz 2 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die Kündigung, zu der nach § 165 der Versicherungsnehmer berechtigt ist, die Schriftform ausbedungen werden.
+(2) Auf eine Vereinbarung, die von den Vorschriften der §§ 172 bis 177 zum Nachteil des Versicherungsnehmers oder des Eintrittsberechtigten abweicht, kann sich der Versicherer nicht berufen. In den Versicherungsbedingungen kann jedoch mit Genehmigung der Aufsichtsbehörde eine andere als die in den §§ 173 bis 175 vorgesehene Art der Umwandlung in eine prämienfreie Versicherung sowie eine andere als die im § 176 vorgesehene Berechnung des zu erstattenden Betrages bestimmt werden.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12026618","since":"1959-04-06"} -->
