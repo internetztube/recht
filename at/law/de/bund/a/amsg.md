@@ -499,7 +499,7 @@ Besondere Eingliederungsbeihilfe
 (2) Der Verwaltungsrat hat über Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen sowie der Art, Höhe und Dauer der Besonderen Eingliederungsbeihilfen festzulegen. Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40047273","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"§ 35","id":"NOR40059434","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 2. ABSCHNITT
 Besondere Vorschriften für Beihilfen zur Deckung
@@ -563,6 +563,12 @@ Besondere Vorschriften für Beihilfen zum Solidaritätsprämienmodell
 
 **Beurteilung der Arbeitsmarktchancen älterer Personen**
 § 38b. Der Vorstand hat eine Richtlinie zur Beurteilung der Arbeitsmarktchancen älterer Personen zu erlassen. In dieser Richtlinie ist insbesondere auch zu regeln, unter welchen Umständen einzelne oder bestimmte Gruppen von Personen, die Übergangsgeld nach Altersteilzeit oder Übergangsgeld beziehen, mangels Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt in absehbarer Zeit von der Verpflichtung, sich ständig zur Aufnahme und Ausübung einer Beschäftigung bereitzuhalten, befreit werden können.
+
+## § 38c
+<!-- {"label":"§ 38c","id":"NOR40053753","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+
+**Betreuungsplan**
+§ 38c. Die regionale Geschäftsstelle hat für jede arbeitslose Person einen Betreuungsplan zu erstellen, der ausgehend vom zu erwartenden Betreuungsbedarf insbesondere die Art und Weise der Betreuung und die in Aussicht genommenen Maßnahmen sowie eine Begründung für die beabsichtigte Vorgangsweise enthält. Im Betreuungsplan ist insbesondere auf die gemäß § 9 Abs. 1 bis 3 AlVG maßgeblichen Gesichtspunkte Bedacht zu nehmen. Bei der Vermittlung und bei Maßnahmen zur Verbesserung der Vermittlungschancen ist von den auf dem Arbeitsmarkt verwertbaren Qualifikationen (Kenntnissen und Fertigkeiten beruflicher und fachlicher Natur) der arbeitslosen Person auszugehen und sind diese nach Möglichkeit zu erhalten oder bei Bedarf zu erweitern. Bei Änderung der für die Eingliederung in den Arbeitsmarkt bedeutsamen Umstände ist der Betreuungsplan entsprechend anzupassen. Die regionale Geschäftsstelle hat ein Einvernehmen mit der arbeitslosen Person über den Betreuungsplan anzustreben. Kann ein Einvernehmen nicht erzielt werden, ist der Betreuungsplan von der regionalen Geschäftsstelle unter weitestmöglicher Berücksichtigung der Interessen der arbeitslosen Person einseitig festzulegen. Der Betreuungsplan ist der arbeitslosen Person zur Kenntnis zu bringen. Auf einen bestimmten Betreuungsplan oder auf Maßnahmen, die im Betreuungsplan in Aussicht genommen sind, besteht kein Rechtsanspruch. Der Verwaltungsrat hat eine Richtlinie zur Gewährleistung einer einheitlichen Vorgangsweise bei der Erstellung und Anpassung von Betreuungsplänen zu erlassen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12112683","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -646,7 +652,7 @@ zu enthalten.
 - 5. die Mitgliedschaft in einer Personenvereinigung, wenn der Mitgliedsbeitrag in einem Jahr 5 Millionen Schilling übersteigt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40013475","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 48","id":"NOR40059436","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 Kreditaufnahmen
 § 48. (1) Das Arbeitsmarktservice darf über Beschluß des Verwaltungsrates mit Zustimmung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen Kredite aufnehmen, wenn
@@ -659,7 +665,7 @@ Kreditaufnahmen
 (6) Die durch Kreditaufnahme entstehenden Kosten, wie Zinsen, Kreditvertrags- und Kontoführungsgebühren und sonstige Spesen sowie die Tilgung sind dem Arbeitsmarktservice vom Bund zu Lasten der Gebarung Arbeitsmarktpolitik (§ 1 Abs. 2 Z 8 des Arbeitsmarktpolitikfinanzierungsgesetzes) zu ersetzen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12108648","since":"1994-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR40059438","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 Sonderbewertungsrechte
 § 49. (1) Soweit nach den Bestimmungen des § 47 Abs. 1 für künftige Verpflichtungen Rücklagen und Rückstellungen zu bilden sind, erhält das Arbeitsmarktservice die unbaren Aufwendungen für die Dotierung der Rücklagen und Rückstellungen vom Bund nicht in bar ersetzt. Der Bund ist jedoch verpflichtet, dem Arbeitsmarktservice die entsprechenden Ausgaben in jenem Finanzjahr zu ersetzen, in dem und soweit jene Verpflichtung fällig wird, für die die Rücklage bzw. Rückstellung gebildet wurde. Das Arbeitsmarktservice kann mit der Bildung der Rücklage bzw. Rückstellung eine entsprechende Forderung an den Bund aktivieren.
