@@ -304,7 +304,7 @@ Befreiung vom Besuch der Berufsschule
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40019339","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"§ 30","id":"NOR40042640","since":"2003-08-13","amended_by":"BGBl. I Nr. 57/2003"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -325,6 +325,9 @@ Befreiung vom Besuch der Berufsschule
 (7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2001 treten wie folgt in Kraft:
 - 1. § 12 Abs. 1 Z 2 sowie § 31 Abs. 1 und 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 24 Abs. 4 tritt mit 1. Jänner 2002 in Kraft.
+(8) § 20 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2003 tritt wie folgt in Kraft bzw. außer Kraft.
+- 1. § 20 tritt mit 1. September 2003 in Kraft,
+- 2. § 20 Abs. 2 tritt mit Ablauf des 31. Dezember 2008 außer Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40019340","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
