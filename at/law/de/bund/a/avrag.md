@@ -1,0 +1,105 @@
+---
+title: "Arbeitsvertragsrechts-Anpassungsgesetz"
+short: "AVRAG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 459/1993"
+source_id: "10008872"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Arbeitsvertragsrechts-Anpassungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12107359","since":"1993-07-01"} -->
+
+**Geltungsbereich**
+§ 1. (1) Dieses Bundesgesetz gilt für Arbeitsverhältnisse, die auf einem privatrechtlichen Vertrag beruhen.
+(2) Ausgenommen sind Arbeitsverhältnisse
+- 1. zu Ländern, Gemeindeverbänden und Gemeinden;
+- 2. der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
+- 3. zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, welche den Inhalt der Arbeitsverhältnisse zwingend regeln;
+- 4. zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
+(3) Dieses Bundesgesetz gilt nicht für Beschäftigungsverhältnisse, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
+(4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/ 1962, gilt, findet § 2, für Hausgehilfen und Hausangestellte in Haushalten von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12107361","since":"1993-07-01"} -->
+
+**Übergang von Unternehmen, Betrieben oder Betriebsteilen auf einen anderen Inhaber**
+§ 3. (1) Geht ein Unternehmen, Betrieb oder Betriebsteil auf einen anderen Inhaber über (Betriebsübergang), so tritt dieser als Arbeitgeber mit allen Rechten und Pflichten in die im Zeitpunkt des Überganges bestehenden Arbeitsverhältnisse ein.
+(2) Abs. 1 gilt nicht im Fall des Konkurses des Veräußerers.
+(3) Bei Betriebsübergang nach Abs. 1 bleiben die Arbeitsbedingungen aufrecht, es sei denn, aus den Bestimmungen über den Wechsel der Kollektivvertragsangehörigkeit (§ 4), die betrieblichen Pensionszusagen (§ 5) und die Weitergeltung von Betriebsvereinbarungen (§§ 31 und 32 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974) ergibt sich anderes. Der Erwerber hat dem Arbeitnehmer jede auf Grund des Betriebsüberganges erfolgte Änderung der Arbeitsbedingungen unverzüglich mitzuteilen.
+(4) Der Arbeitnehmer kann dem Übergang seines Arbeitsverhältnisses widersprechen, wenn der Erwerber den kollektivvertraglichen Bestandschutz (§ 4) oder die betrieblichen Pensionszusagen (§ 5) nicht übernimmt. Der Widerspruch hat innerhalb eines Monats ab Ablehnung der Übernahme oder bei Nichtäußerung des Erwerbers zum Zeitpunkt des Betriebsüberganges innerhalb eines Monats nach Ablauf einer vom Arbeitnehmer gesetzten angemessenen Frist zur Äußerung zu erfolgen. Widerspricht der Arbeitnehmer, so bleibt sein Arbeitsverhältnis zum Veräußerer unverändert aufrecht.
+(5) Werden durch den nach Betriebsübergang anzuwendenden Kollektivvertrag oder die nach Betriebsübergang anzuwendenden Betriebsvereinbarungen Arbeitsbedingungen wesentlich verschlechtert, so kann der Arbeitnehmer innerhalb eines Monats ab dem Zeitpunkt, ab dem er die Verschlechterung erkannte oder erkennen mußte, das Arbeitsverhältnis unter Einhaltung der gesetzlichen oder der kollektivvertraglichen Kündigungsfristen und -termine lösen. Dem Arbeitnehmer stehen die zum Zeitpunkt einer solchen Beendigung des Arbeitsverhältnisses gebührenden Ansprüche wie bei einer Arbeitgeberkündigung zu.
+(6) Der Arbeitnehmer kann innerhalb eines Monats ab Kenntnis der Änderungen seiner Arbeitsbedingungen im Sinne des Abs. 5 auf Feststellung der wesentlichen Verschlechterung der Arbeitsbedingungen klagen. Ebenso kann ein Feststellungsverfahren nach § 54 des Arbeits- und Sozialgerichtsgesetzes, BGBl. Nr. 104/1985, innerhalb eines Monats ab Kenntnis der Änderungen der Arbeitsbedingungen eingeleitet werden. Hat das Gericht eine wesentliche Verschlechterung der Arbeitsbedingungen festgestellt, kann der Arbeitnehmer innerhalb eines Monats ab Rechtskraft des Urteils das Arbeitsverhältnis nach Abs. 5 auflösen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12107362","since":"1993-07-01"} -->
+
+**Betriebsübergang und Kollektivvertragsangehörigkeit**
+§ 4. (1) Nach Betriebsübergang hat der Erwerber die in einem Kollektivvertrag vereinbarten Arbeitsbedingungen bis zur Kündigung oder zum Ablauf des Kollektivvertrages oder bis zum Inkrafttreten oder bis zur Anwendung eines anderen Kollektivvertrages in dem gleichen Maße aufrechtzuerhalten, wie sie in dem Kollektivvertrag für den Veräußerer vorgesehen waren. Die Arbeitsbedingungen dürfen zum Nachteil des Arbeitnehmers durch Einzelarbeitsvertrag innerhalb eines Jahres nach Betriebsübergang weder aufgehoben noch beschränkt werden.
+(2) Durch den Wechsel der Kollektivvertragsangehörigkeit infolge des Betriebsüberganges darf das dem Arbeitnehmer vor Betriebsübergang für die regelmäßige Arbeitsleistung in der Normalarbeitszeit gebührende kollektivvertragliche Entgelt nicht geschmälert werden. Kollektivvertragliche Regelungen über den Bestandschutz des Arbeitsverhältnisses werden Inhalt des Arbeitsvertrages zwischen Arbeitnehmer und Erwerber, wenn das Unternehmen des Veräußerers im Zusammenhang mit dem Betriebsübergang nicht weiter besteht.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12107363","since":"1993-07-01"} -->
+
+**Betriebsübergang und betriebliche Pensionszusage**
+§ 5. (1) Eine auf Einzelvereinbarung beruhende betriebliche Pensionszusage wird Inhalt des Arbeitsvertrages zwischen Arbeitnehmer und Erwerber, wenn der Erwerber Gesamtrechtsnachfolger ist. Liegt keine Gesamtrechtsnachfolge vor, kann der Erwerber durch rechtzeitigen Vorbehalt die Übernahme einer solchen betrieblichen Pensionszusage ablehnen.
+(2) Hat der Betriebsübergang den Wegfall der betrieblichen Pensionszusage zur Folge und hat der Arbeitnehmer dem Übergang seines Arbeitsverhältnisses im Falle des Abs. 1 Satz 2 nicht widersprochen, so endet mit dem Zeitpunkt des Betriebsüberganges der Erwerb neuer Pensionsanwartschaften. Der Arbeitnehmer hat gegen den Veräußerer Anspruch auf Abfindung der bisher erworbenen Anwartschaften als Unverfallbarkeitsbetrag im Sinne des Betriebspensionsgesetzes (BPG), Artikel I des Bundesgesetzes BGBl. Nr. 282/1990. Bei beitragsorientierten Zusagen errechnet sich dieser Betrag nach dem BPG, bei direkten Leistungszusagen, leistungsorientierten Pensionskassenzusagen oder leistungsorientierten Versicherungsverträgen nach dem Teilwertverfahren und den bei der Bildung der Rückstellung anzuwendenden versicherungsmathematischen Grundsätzen. Für die Berechnung ist einerseits das Alter zum Zeitpunkt der Erteilung der Zusage, andererseits das Anfallsalter heranzuziehen. Der Rechnungszinssatz beträgt grundsätzlich 6,5%. Bei Pensionszusagen, die eine rechtsverbindliche Valorisierung vorsehen, ist jedoch der Barwert der künftigen Pensionsleistungen unter Zugrundelegung eines Rechnungszinssatzes von 3% zu berechnen. Im Fall einer leistungsorientierten Pensionskassenzusage oder eines leistungsorientierten Versicherungsvertrages wird von dem so errechneten Betrag der sich nach den Rechnungsvorschriften der Pensionskasse oder der Versicherungsunternehmung ergebende Unverfallbarkeitsbetrag nach dem BPG abgezogen.
+(3) Der Arbeitnehmer kann über den Betrag nach Abs. 2 im Sinne des BPG verfügen, wobei er die Auszahlung dieses Betrages unabhängig von dessen Höhe vom Veräußerer verlangen kann.
+(4) Im übrigen gelten hinsichtlich der erworbenen Anwartschaften die Vorschriften des BPG mit der Maßgabe, daß an die Stelle der Beendigung des Arbeitsverhältnisses der Betriebsübergang tritt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12107364","since":"1993-07-01"} -->
+
+**Haftung bei Betriebsübergang**
+§ 6. (1) Sofern andere gesetzliche Regelungen oder Gläubigerschutzbestimmungen für den Arbeitnehmer nicht günstigeres bestimmen, haften für Verpflichtungen aus einem Arbeitsverhältnis zum Veräußerer, die vor dem Zeitpunkt des Übergangs begründet wurden, der Veräußerer und der Erwerber zur ungeteilten Hand, wobei hinsichtlich der Haftung des Erwerbers § 1409 ABGB anzuwenden ist. Dies gilt insbesondere für Leistungen aus betrieblichen Pensionszusagen des Veräußerers, die im Zeitpunkt des Betriebsüberganges bereits erbracht werden.
+(2) Für Abfertigungsansprüche, die nach dem Betriebsübergang entstehen, haftet der Veräußerer nur mit jenem Betrag, der dem fiktiven Abfertigungsanspruch im Zeitpunkt des Betriebsüberganges entspricht. Für Ansprüche auf eine Betriebspension aus einem Leistungsfall nach dem Betriebsübergang haftet der Veräußerer nur mit jenem Betrag, der den im Zeitpunkt des Betriebsüberganges bestehenden Pensionsanwartschaften entspricht.
+(3) Bei Spaltungen im Sinne des Spaltungsgesetzes, Art. I des Gesellschaftsrechtsänderungsgesetzes 1993, BGBl. Nr. 458/1993, gilt als Veräußerer jene Gesellschaft, der die Verbindlichkeiten nach dem Spaltungsplan zuzuordnen sind.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12107365","since":"1993-07-01"} -->
+
+Ansprüche gegen ausländische Arbeitgeber ohne Sitz in Österreich
+§ 7. (1) Beschäftigt ein Arbeitgeber ohne Sitz in Österreich, der nicht Mitglied einer kollektivvertragsfähigen Körperschaft in Österreich ist, einen Arbeitnehmer mit gewöhnlichem Arbeitsort in Österreich, so hat dieser Arbeitnehmer Anspruch zumindest auf jenes gesetzliche oder kollektivvertragliche Entgelt, das am Arbeitsort vergleichbaren Arbeitnehmern von vergleichbaren Arbeitgebern gebührt.
+(2) Abs. 1 gilt, unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts, auch für einen Arbeitnehmer, der von einem Arbeitgeber ohne Sitz in Österreich für Arbeiten, die insgesamt länger als einen Monat dauern, im Rahmen einer Arbeitskräfteüberlassung oder zur Erbringung einer fortgesetzten Arbeitsleistung nach Österreich entsandt wird.
+(3) Abs. 2 gilt nicht für einen entsandten Arbeitnehmer, der bei
+- 1. Montagearbeiten und Reparaturen im Zusammenhang mit Lieferungen von Anlagen und Maschinen an einen Betrieb oder
+- 2. für die Inbetriebnahme solcher Anlagen und Maschinen nötigen Arbeiten, die von inländischen Arbeitnehmern nicht erbracht werden können,
+beschäftigt wird, wenn diese Arbeiten insgesamt in Österreich nicht länger als drei Monate dauern.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12107366","since":"1993-07-01"} -->
+
+**Unabdingbarkeit**
+§ 8. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 7 zustehen, können durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12107367","since":"1993-07-01"} -->
+
+**Günstigere Regelungen**
+§ 9. Unberührt bleiben:
+- 1. Das Journalistengesetz, StGBl. Nr. 88/1920, sofern es für die Redakteure (Schriftleiter) günstiger ist als dieses Bundesgesetz.
+- 2. Das Schauspielergesetz, BGBl. Nr. 441/1922, sofern es für Bühnenmitglieder günstiger ist als dieses Bundesgesetz.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12107368","since":"1993-07-01"} -->
+
+**Schlußbestimmungen**
+§ 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12107369","since":"1993-07-01"} -->
+
+**Inkrafttreten und Vollziehung**
+§ 11. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
+(2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
+- 2. hinsichtlich der übrigen Bestimmungen
+  - a) für Dienstverhältnisse zum Bund der Bundeskanzler,
+  - b) für die übrigen Arbeitsverhältnisse der Bundesminister für Arbeit und Soziales.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
