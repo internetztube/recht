@@ -8342,6 +8342,14 @@ jeweils außer Acht zu lassen. Ferner ist auf die Veränderung des Versichertens
 - 2. eine Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. bb oder lit. b oder lit. c,
 gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgleichszulage; diese beträgt 500 S für Personen nach Z 1 und 350 S für Personen nach Z 2. Bei der Ermittlung des Nettoeinkommens (§ 292 Abs. 3) haben die genannten Beträge außer Betracht zu bleiben. § 299 ist für die zusätzliche Ausgleichszulage nicht anzuwenden; der Aufwand ist vom Bund zu tragen.
 
+## § 593
+<!-- {"label":"§ 593","id":"NOR40016461","since":"2001-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 12/2001**
+§ 593. (1) § 502 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2001 tritt mit dem Monatsersten in Kraft, der auf den von der Bundesregierung gemäß § 44 Entschädigungsfondsgesetz, BGBl. I Nr. 12/2001, kundgemachten Tag folgt.
+(2) (Verfassungsbestimmung) Für Personen, die erst auf Grund des § 502 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2001 Beiträge für die Zeit der Auswanderung nachentrichten können, ist § 502 Abs. 4 mit der Maßgabe anzuwenden, dass auch für die Zeit nach dem 31. März 1959 Beiträge für insgesamt höchstens 180 Versicherungsmonate nachentrichtet werden können.
+(3) Personen, die erst auf Grund des § 502 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2001 Anspruch auf eine Leistung aus der Pensionsversicherung nach diesem Bundesgesetz erhalten, gebührt diese Leistung ab dem Monat des In-Kraft-Tretens dieses Bundesgesetzes, wenn der Antrag innerhalb eines Jahres nach In-Kraft-Treten dieses Bundesgesetzes gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten. Befindet sich der Antragsteller im Zeitpunkt der Antragstellung in Auswirkung einer aus den Gründen des § 500 Abs. 1 erfolgten Auswanderung noch im Ausland, ist das Zutreffen der Voraussetzungen für den Leistungsanspruch abweichend von § 223 Abs. 2 zum Zeitpunkt des Eintrittes des Versicherungsfalles zu prüfen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
