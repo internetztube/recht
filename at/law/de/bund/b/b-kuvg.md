@@ -12,6 +12,23 @@ language_status: "official"
 
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12095343","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
+
+**Ausnahmen von der Unfallversicherung**
+§ 3. Von der Unfallversicherung sind ausgenommen:
+- 1. Dienstnehmer, die auf Grund der die Unfallversicherung nach diesem Bundesgesetz begründenden Beschäftigung der Pflichtversicherung in der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen, für die Dauer dieser Versicherung;
+- 2. Personen, denen bei einem Dienstunfall oder einer Berufskrankheit Anspruch auf Leistungen zusteht, die den Leistungen der Unfallversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse oder auf einer der dort bezeichneten Funktionen beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Unfallfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind.
+- 3. Personen, die Anspruch auf eine Pensionsleistung der in § 1 Abs. 1 Z. 7, 12 oder 14 lit. b bezeichneten Art haben, es sei denn, daß sie gleichzeitig eine der in § 1 Abs. 1 Z. 8 bis 11 angeführten Funktionen ausüben; sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12095348","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
+
+**Formalversicherung**
+§ 8. (1) Hat die Versicherungsanstalt bei einer nicht der Versicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihr vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Versicherung als gegeben angesehen und für den vermeintlich Versicherten sechs Monate ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung.
+(2) Die Formalversicherung endet, wenn nicht eine frühere Beendigung gemäß § 6 eintritt, mit dem Tage der Zustellung des Bescheides der Versicherungsanstalt über das Ausscheiden aus der Versicherung.
+(3) Die Formalversicherung hat die gleichen Rechtswirkungen wie eine zu Recht bestehende Versicherung.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12095349","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
@@ -94,6 +111,14 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Mittel der Unfallversicherung**
 **Beitragspflicht**
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12095496","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
+
+**3. UNTERABSCHNITT**
+**Gemeinsame Bestimmungen**
+**Verwendung der Mittel**
+§ 27. Die Mittel der Kranken- und Unfallversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsanstalt auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12095499","since":"1975-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -264,6 +289,15 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Bare Leistungen an Stelle von Sachleistungen**
 § 61. Die Versicherungsanstalt kann in der Satzung bestimmen, daß für Versicherte, deren Gehalt oder sonstige monatliche Bezüge einen in der Satzung festzusetzenden Betrag überschreiten, an Stelle der Sachleistungen bare Leistungen gewährt werden. Die Höhe der baren Leistungen darf 80 v. H. der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten.
 
+## § 61a
+<!-- {"label":"§ 61a","id":"NOR12095535","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
+
+**2. UNTERABSCHNITT**
+**Bestimmungen betreffend die einzelnen Leistungen**
+**Vorsorge(Gesunden)untersuchungen**
+§ 61a. (1) Die Versicherten und ihre Angehörigen (§ 56) haben Anspruch auf jährlich eine Vorsorge(Gesunden)untersuchung. Sie ist von der Versicherungsanstalt nach Maßgabe der nach § 132b Abs. 2 des Allgemeinen Sozialversicherungsgesetzes erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger durchzuführen.
+(2) Die im Zusammenhang mit der Vorsorge(Gesunden)untersuchung entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 83 Abs. 1 zu ersetzen.
+
 ## § 61b
 <!-- {"label":"§ 61b","id":"NOR12095536","since":"1983-01-01","amended_by":"BGBl. Nr. 78/1983"} -->
 
@@ -419,6 +453,19 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die beruflichen Maßnahmen der Rehabilitation umfassen Maßnahmen zur Wiedergewinnung oder Erhaltung der Erwerbsfähigkeit und, wenn der Versehrte durch Dienstunfall oder Berufskrankheit in der Versehung seines Dienstpostens wesentlich beeinträchtigt ist, die Vermittlung von Kenntnissen und Fertigkeiten, die eine andere zumindest gleichwertige Verwendung beim selben Dienstgeber ermöglichen.
 (3) Bei den im § 1 Abs. 1 Z. 6, 8 bis 11, 13 und 15 genannten Personen beziehen sich die beruflichen Maßnahmen der Rehabilitation auf jenen Beruf, den diese Personen vor Erlangung der Funktion ausgeübt haben, auf Grund der sie unter die Bestimmungen dieses Bundesgesetzes fallen.
 (4) Während der Dauer einer beruflichen Ausbildung kann die Versicherungsanstalt dem Versehrten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 56) leisten, soweit billigerweise anzunehmen ist, daß der Versehrte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
+
+## § 99c
+<!-- {"label":"§ 99c","id":"NOR12095583","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
+
+**Soziale Maßnahmen der Rehabilitation**
+§ 99c. (1) Die sozialen Maßnahmen der Rehabilitation umfassen solche Leistungen, die über die Unfallheilbehandlung und die beruflichen Maßnahmen der Rehabilitation hinaus geeignet sind, zur Erreichung des im § 87 angestrebten Zieles beizutragen.
+(2) Als Maßnahmen im Sinne des Abs. 1 kann die Versicherungsanstalt unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versehrten insbesondere gewähren:
+- 1. einem Versehrten einen Zuschuß und/oder ein Darlehen zur Adaptierung der von ihm bewohnten oder zu bewohnenden Räumlichkeiten, durch die ihm deren Benutzung erleichtert oder ermöglicht wird;
+- 2. einem Versehrten, dem auf Grund seiner Behinderung die Benützung eines öffentlichen Verkehrsmittels nicht zumutbar ist,
+  - a) einen Zuschuß zu den Kosten für die Erlangung der Lenkerbefugnis,
+  - b) einen Zuschuß und/oder ein Darlehen zum Ankauf bzw. zur Adaptierung eines Personenkraftwagens.
+(3) Als Maßnahmen im Sinne des Abs. 1 kann die Versicherungsanstalt auch den Versehrtensport, wenn er in Gruppen und unter ärztlicher Betreuung ausgeübt wird, durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern.
+(4) Mittel der Unfallversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Behinderten zum Ziele haben, verwendet werden.
 
 ## § 99d
 <!-- {"label":"§ 99d","id":"NOR12095584","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -714,13 +761,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161191","since":"1988-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
 **Artikel II**
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 612/1987, zu BGBl. Nr. 200/1967)**
-(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Dezember 1987 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 31. Dezember 1987 bestandenen Leistungsanspruch gegeben sind.
-(2) § 105 Abs. 3 Z 1 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 16 lit. b ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. Nr. 297/1990, zu BGBl. Nr. 200/1967)**
+Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 30. Juni 1990 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 30. Juni 1990 bestandenen Leistungsanspruch gegeben sind.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161188","since":"1986-05-14","amended_by":"BGBl. Nr. 254/1986"} -->
