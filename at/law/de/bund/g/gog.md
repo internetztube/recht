@@ -560,11 +560,19 @@ Elektronische Eingaben und Erledigungen
 Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange unterliegenden streitigen oder in einem außerstreitigen Verfahren bei einem Gerichte außerhalb ihres Wohnsitzes oder ständigen Aufenthaltes Anträge zu stellen oder Erklärungen abzugeben hat, sind die Bestimmungen des § 64 Z 4, Z P. O. sinngemäß anzuwenden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12000167","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 91","id":"NOR12012887","since":"1990-01-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
-**Sechster Abschnitt.**
+**Fristsetzungsantrag**
+§ 91. (1) Ist ein Gericht mit der Vornahme einer Verfahrenshandlung, etwa der Anberaumung oder Durchführung einer Tagsatzung oder Verhandlung, der Einholung eines Sachverständigengutachtens oder der Ausfertigung einer Entscheidung, säumig, so kann eine Partei stets bei diesem Gericht den an den übergeordneten Gerichtshof gerichteten Antrag stellen, er möge dem Gericht für die Vornahme der Verfahrenshandlung eine angemessene Frist setzen; außer im Fall des Abs. 2 hat das Gericht diesen Antrag mit seiner Stellungnahme dem übergeordneten Gericht sofort vorzulegen.
+(2) Führt das Gericht alle im Antrag genannten Verfahrenshandlungen binnen vier Wochen nach dessen Einlangen durch und verständigt es hievon die Partei, so gilt der Antrag als zurückgezogen, wenn nicht die Partei binnen vierzehn Tagen nach Zustellung der Verständigung erklärt, ihren Antrag aufrechtzuerhalten.
+(3) Die Entscheidung über den Antrag nach Abs. 1 hat der übergeordnete Gerichtshof durch einen Senat von drei Berufsrichtern, von denen einer den Vorsitz zu führen hat, mit besonderer Beschleunigung zu fällen; liegt keine Säumnis des Gerichtes vor, so ist der Antrag abzuweisen. Die Entscheidung ist unanfechtbar.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12013014","since":"1990-01-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Sechster Abschnitt.
 Übergangs- und Schlußbestimmungen.
-§. 91.
+§. 92.
 (Anm.: Gegenstandslos.)
 
 ## § 97
