@@ -187,6 +187,12 @@ Die gemäß Z 2 außer Kraft tretenden Bestimmungen der Bundesforste-Dienstordnu
 **Außerkrafttreten**
 § 17. Das Bundesgesetz über den Wirtschaftskörper „Österreichische Bundesforste“, BGBl. Nr. 610/1977, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 793/1996, tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40059364","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+
+**In-Kraft-Treten**
+§ 17a. § 2 Abs. 2a bis 2c und 6, § 13 Abs. 1a, 2 und 10, § 15 samt Überschrift und die Bezeichnung des bisherigen § 17a als § 17b in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12088393","since":"1996-12-31"} -->
 
