@@ -21,11 +21,17 @@ ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
 § 1. Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbes Handlungen vornimmt, die gegen die guten Sitten verstoßen, kann auf Unterlassung und Schadenersatz in Anspruch genommen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12033574","since":"1988-07-30","amended_by":"BGBl. Nr. 422/1988"} -->
+<!-- {"label":"§ 2","id":"NOR12041219","since":"2000-04-01","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 **Irreführung**
-§ 2. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbes über geschäftliche Verhältnisse, insbesondere über die Beschaffenheit, den Ursprung, die Herstellungsart oder die Preisbemessung einzelner Waren oder Leistungen oder des gesamten Angebotes, über Preislisten, über die Art des Bezuges oder die Bezugsquelle von Waren, über den Besitz von Auszeichnungen, über den Anlaß oder den Zweck des Verkaufes oder über die Menge der Vorräte zur Irreführung geeignete Angaben macht, kann auf Unterlassung der Angaben und, wenn er deren Eignung zur Irreführung kannte oder kennen mußte, auf Schadenersatz in Anspruch genommen werden. Vergleichende Preiswerbung, die nicht gegen diese Bestimmung oder § 1 verstößt, ist jedenfalls zulässig.
-(2) Der Anspruch auf Schadenersatz kann gegen Personen, die sich gewerbsmäßig mit der Verbreitung öffentlicher Ankündigungen befassen, nur geltend gemacht werden, wenn sie die Unrichtigkeit der Angaben kannten, gegen bloß preßrechtlich verantwortliche Personen nur, wenn sie verpflichtet waren, die Ankündigung auf ihre Wahrheit zu prüfen (§ 4 Abs. 2).
+§ 2. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbes über geschäftliche Verhältnisse, insbesondere über die Beschaffenheit, den Ursprung, die Herstellungsart oder die Preisbemessung einzelner Waren oder Leistungen oder des gesamten Angebotes, über Preislisten, über die Art des Bezuges oder die Bezugsquelle von Waren, über den Besitz von Auszeichnungen, über den Anlaß oder den Zweck des Verkaufes oder über die Menge der Vorräte zur Irreführung geeignete Angaben macht, kann auf Unterlassung der Angaben und, wenn er deren Eignung zur Irreführung kannte oder kennen mußte, auf Schadenersatz in Anspruch genommen werden.
+(2) Vergleichende Werbung, die weder gegen Abs. 1 noch gegen die §§ 1, 7 und 9 Abs. 1 bis 3 verstößt, ist zulässig.
+(3) Zusätzlich ist vergleichende Werbung, die unmittelbar oder mittelbar einen Mitbewerber oder die Waren oder Leistungen, die von einem Mitbewerber angeboten werden, erkennbar macht, hinsichtlich des Vergleiches nur dann zulässig, wenn
+- 1. sie sich bei Waren mit Ursprungsbezeichnung in jedem Fall auf Waren mit gleicher Bezeichnung bezieht oder
+- 2. sich der Vergleich auf ein Sonderangebot bezieht, der Zeitpunkt des Endes des Sonderangebotes und, wenn das Sonderangebot noch nicht gilt, der Zeitpunkt des Beginns des Zeitraums, in dem der Sonderpreis oder andere besondere Bedingungen gelten, klar und eindeutig angegeben werden.
+(4) Wer im geschäftlichen Verkehr gegen Abs. 3 verstößt, kann auf Unterlassung und Schadenersatz in Anspruch genommen werden.
+(5) In Verfahren auf Unterlassung oder Schadenersatz nach den Abs. 1 bis 4 und Abs. 6 sind vom Werbenden die entsprechenden Beweise für die Richtigkeit der in der Werbung enthaltenen Tatsachenbehauptungen zu verlangen, in den Fällen irreführender Werbung aber nur dann, wenn ein solches Verlangen unter Berücksichtigung der berechtigten Interessen des Werbenden und anderer Verkehrsteilnehmer im Hinblick auf die Umstände des Einzelfalls angemessen erscheint.
+(6) Der Anspruch auf Schadenersatz kann gegen Personen, die sich gewerbsmäßig mit der Verbreitung öffentlicher Ankündigungen befassen, nur geltend gemacht werden, wenn sie die Unrichtigkeit der Angaben kannten, gegen bloß preßrechtlich verantwortliche Personen nur, wenn sie verpflichtet waren, die Ankündigung auf ihre Wahrheit zu prüfen (§ 4 Abs. 2).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12033575","since":"1984-11-23"} -->
@@ -241,11 +247,16 @@ VERWALTUNGSRECHTLICHE BESTIMMUNGEN
 
 § 28. Es ist verboten, Waren oder Leistungen in der Form zu vertreiben, daß die Lieferung der Ware oder die Verrichtung der Leistung vom Ergebnis einer Verlosung oder einem anderen Zufall abhängig gemacht ist.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12041221","since":"2000-04-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+
+§ 28a. Es ist verboten, im geschäftlichen Verkehr zu Zwecken des Wettbewerbs für Eintragungen in Verzeichnisse, wie etwa Branchen-, Telefon- oder ähnliche Register, mit Zahlscheinen, Erlagscheinen, Rechnungen, Korrekturangeboten oder ähnlichem zu werben oder diese Eintragungen auf solche Art unmittelbar anzubieten, ohne entsprechend unmißverständlich und auch graphisch deutlich darauf hinzuweisen, daß es sich lediglich um ein Vertragsanbot handelt.
+
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12036002","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+<!-- {"label":"§ 29","id":"NOR12041222","since":"2000-04-01","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 § 29. (1) Es ist untersagt, im geschäftlichen Verkehr durch Zusenden von Einladungen, Berechtigungsscheinen u. dgl. oder überhaupt durch schriftliche Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, zum Abschluß der in den §§ 27 und 28 verbotenen Verträge aufzufordern.
-(2) Wer diesem Verbot oder den in den §§ 27 und 28 ausgesprochenen Verboten zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
+(2) Wer diesem Verbot oder den in den §§ 27, 28 und 28a ausgesprochenen Verboten zuwiderhandelt, begeht - sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt - eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12036003","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
@@ -413,9 +424,9 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Lauf der im § 58 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der jeweils geltenden Fassung, in Verbindung mit § 9 Abs. 5 geregelten Fünfjahresfrist beginnt hinsichtlich der im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 111/1999 bestehenden bestehender Ansprüche gegen den Inhaber einer vor dem Inkrafttreten dieses Bundesgesetzes BGBl. I Nr. 111/1999 registrierten Marke bzw. eines vor diesem Zeitpunkt erworbenen Kennzeichenrechts mit dem Inkrafttreten dieses Bundesgesetzes. Eine allfällig bereits eingetretene Verjährung bleibt von dieser Regelung unberührt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12033616","since":"1984-11-23"} -->
+<!-- {"label":"§ 43","id":"NOR12041223","since":"2000-04-01","amended_by":"BGBl. I Nr. 185/1999"} -->
 
-§ 43. (1) Mit der Vollziehung dieses Gesetzes sind die Bundesminister für Handel, Gewerbe und Industrie, für Finanzen, für Land- und Forstwirtschaft und für Justiz betraut; hinsichtlich der Erlassung von Verordnungen gemäß § 32, soweit es sich um Lebensmittel, Verzehrprodukte und Zusatzstoffe handelt, jedoch im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz. (BGBl. Nr. 74/1971, Art. I Z 13; BGBl. Nr. 88/1975, Art. I Z 6)
+§ 43. (1) Mit der Vollziehung dieses Gesetzes sind die Bundesminister für wirtschaftliche Angelegenheiten, für Finanzen, für Land- und Forstwirtschaft und für Justiz betraut; hinsichtlich der Erlassung von Verordnungen gemäß § 32, soweit es sich um Lebensmittel, Verzehrprodukte und Zusatzstoffe handelt, jedoch im Einvernehmen mit dem Bundeskanzler.
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
