@@ -22,10 +22,10 @@ language_status: "official"
 (3) Die Beihilfe für die Träger des öffentlichen Fürsorgewesens ergibt sich aus den im Zusammenhang mit den befreiten Umsätzen stehenden, nach § 12 Abs. 3 UStG 1994 nicht abziehbaren Vorsteuerbeträgen und weiters aus einem Ausgleich für die Kürzung der Beihilfe bei Kranken- oder Kuranstalten auf Grund von Leistungen an den Träger des öffentlichen Fürsorgewesens, sofern der Kürzungsbetrag dem Träger des öffentlichen Füsorgewesens (Anm.: richtig: Fürsorgewesens) in der über diese Leistung gelegten Rechnung bekanntgegeben wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12056929","since":"1998-01-01","amended_by":"BGBl. I Nr. 62/1998"} -->
+<!-- {"label":"§ 2","id":"NOR12057925","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 § 2. (1) Kranken- und Kuranstalten einschließlich der eigenen Kranken- und Kuranstalten der Sozialversicherungsträger und der Krankenfürsorgeeinrichtungen, die nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Umsätze bewirken, haben einen Anspruch auf eine Beihilfe in Höhe der im Zusammenhang mit den befreiten Umsätzen stehenden, nach § 12 Abs. 3 UStG 1994 nicht abziehbaren Vorsteuern, abzüglich 10% der Entgelte für nach § 6 Abs. 1 Z 18 oder 25 UStG 1994 befreite Umsätze, soweit sie nicht aus öffentlichen Mitteln stammen (Klassegelder, Entgelte für Privatpatienten). Die Beihilfe gilt in Fällen, in denen die Sachleistungskosten mit einem Landesfonds oder mit einem inländischen Sozialversicherungsträger verrechnet werden, als Teil der Mittel des jeweiligen Landesfonds oder inländischen Sozialversicherungsträgers.
-(2) Die Regelung des Abs. 1 gilt bis zum 31. Dezember 1999 auch für Unternehmer, die Lieferungen von menschlichem Blut (§ 6 Abs. 1 Z 21 UStG 1994) oder Umsätze gemäß § 6 Abs. 1 Z 22 UStG 1994 bewirken, wobei Umsätze an Unternehmer, die nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Umsätze bewirken, nicht unter die Kürzungsbestimmungen des Abs. 1 fallen.
+(2) Die Regelung des Abs. 1 gilt bis zum 31. Dezember 2000 auch für Unternehmer, die Lieferungen von menschlichem Blut (§ 6 Abs. 1 Z 21 UStG 1994) oder Umsätze gemäß § 6 Abs. 1 Z 22 UStG 1994 bewirken, wobei Umsätze an Unternehmer, die nach § 6 Abs. 1 Z 18 und 25 UStG befreite Umsätze bewirken, nicht unter die Kürzungsbestimmungen des Abs. 1 fallen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12055543","since":"1996-12-31"} -->
