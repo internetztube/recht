@@ -159,7 +159,7 @@ language_status: "official"
 - 6. Entscheidungen, bei denen ausländisches Recht anzuwenden ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12035830","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 17","id":"NOR12038056","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 **Wirkungskreis in Zivilprozeß- und Exekutionssachen**
 § 17. (1) Der Wirkungskreis in Zivilprozeßsachen umfaßt ausschließlich die Geschäfte nach § 16 Abs. 1.
@@ -170,8 +170,11 @@ language_status: "official"
 - 2. die Exekution zur Sicherstellung nach den §§ 371, 372 EO sowie auf Grund von Sicherstellungsaufträgen nach den §§ 232, 233 BAO oder diesen vergleichbaren Bestimmungen durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung;
 - 3. das Verfahren zur Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht;
 - 4. im Zusammenhang mit den in Z 1 und 2 angeführten Geschäften die Entscheidung über Aufschiebungsanträge nach § 42 Abs. 1 Z 2 a, 3, 4 und 6 EO, nach den §§ 7 Abs. 2 dritter Satz und 9 Abs. 3 GEG 1962 oder über Aufschiebungsanträge anläßlich eines Antrages auf Aufhebung einer gesetzwidrig oder irrtümlich erteilten Bestätigung der Vollstreckbarkeit;
-- 5. die Beschlüsse nach § 21 Abs. 2 GGG sowie die Berichtigung solcher Beschlüsse (§ 6a Abs. 2 zweiter Satz GEG 1962).
-(3) Dem Richter bleibt die Exekution auf Grund eines ausländischen Exekutionstitels vorbehalten.
+- 5. die Beschlüsse nach § 21 Abs. 2 GGG sowie die Berichtigung solcher Beschlüsse (§ 6a Abs. 2 zweiter Satz GEG 1962);
+- 6. die Entscheidung über Vollzugsbeschwerden im Zusammenhang mit der Exekution auf bewegliche körperliche Sachen.
+(3) Dem Richter bleiben vorbehalten:
+- 1. die Vollstreckbarerklärung ausländischer Exekutionstitel und das Exekutionsverfahren bis zum Eintritt der Rechtskraft dieser Entscheidung einschließlich der Bewilligung der Exekution sowie
+- 2. die Festsetzung des Schadens sowie die Auferlegung einer Mutwillensstrafe nach § 54g EO.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR12037302","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
@@ -241,7 +244,7 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12037059","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
+<!-- {"label":"§ 22","id":"NOR12038057","since":"1995-10-01","amended_by":"BGBl. Nr. 521/1995"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
 § 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte.

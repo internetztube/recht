@@ -26,6 +26,12 @@ Gegenstand des Tarifs
 § 2. (1) Durch den Tarif wird das Recht der freien Vereinbarung nicht berührt.
 (2) Auch wenn eine Entlohnung nicht vereinbart wurde, kann der Rechtsanwalt einen durch besondere Umstände oder durch eine von seiner Partei veranlaßte besondere Inanspruchnahme gerechtfertigten höheren Anspruch als im Tarif vorgesehen gegen diese Partei geltend machen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40016642","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Bemessungsgrundlage
+§ 3. Der für die Anwendung eines bestimmten Tarifsatzes maßgebende Betrag (Bemessungsgrundlage) ist im Zivilprozeß nach dem Wert des Streitgegenstandes, im Exekutions(Sicherungs)verfahren nach dem Wert des Anspruches (§ 13), im Konkurs- und Ausgleichsverfahren für einen Gläubiger nach der Höhe der angemeldeten Forderung samt Nebengebühren, im außerstreitigen Verfahren nach dem Wert des Gegenstandes, auf den sich die Leistung bezieht, zu berechnen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40016643","since":"1969-07-01"} -->
 
@@ -75,6 +81,16 @@ Einzelrichter verhandelt werden, auf weniger als .. 10 000 S,
 c) in Streitigkeiten vor dem Bezirksgericht auf
 weniger als ....................................... 2 000 S
 eigeschränkt wird.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40016652","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+§ 13. (1) Im Exekutions(Sicherungs)verfahren ist Bemessungsgrundlage
+- a) für den betreibenden Gläubiger oder sonstigen Berechtigten der Wert des Anspruchs an Kapital; Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein den Gegenstand des durchzusetzenden oder zu sichernden Anspruchs bilden; eine Änderung der Bemessungsgrundlage tritt während des Verfahrens nicht ein;
+- b) für den Verpflichteten der Wert des durch seinen Antrag betroffenen Anspruches;
+- c) für den Drittschuldner der Wert der gepfändeten Forderung, wenn dieser niederer ist als der Anspruch des betreibenden Gläubigers, sonst der in lit. a angegebene Wert;
+- d) für den Bieter und für den Ersteher der Wert des erzielten Meistbotes.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 519/1995)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40016653","since":"1981-03-10","amended_by":"BGBl. Nr. 116/1981"} -->
@@ -132,6 +148,12 @@ jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Ei
 **Abgesonderte Schriftsätze**
 § 22. Im Zivilprozeß und im Exekutions(Sicherungs)verfahren werden Schriftsätze nur dann abgesondert entlohnt, wenn sie mit anderen Schriftsätzen nicht verbunden werden können oder das Gericht ihre abgesonderte Anbringung als notwendig oder als zweckmäßig erkennt.
 
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40016663","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Erhöhung der Entlohnung im elektronischen Rechtsverkehr**
+§ 23a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht, so gebührt dem Rechtsanwalt dafür eine Erhöhung der Entlohnung von 40 S; dieser Betrag ist bei der Bemessung des Einheitssatzes (§ 23) und des Streitgenossenzuschlags (§ 15) nicht zu berücksichtigen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40016664","since":"1969-07-01"} -->
 
@@ -142,6 +164,12 @@ jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Ei
 - b) im Exekutionsverfahren auf Tagsatzungen zur Ablegung des Offenbarungseides,
 - c) im Zivilprozeß und im Exekutionsverfahren auf Anträge, über die ohne mündliche Verhandlung vom Gericht entschieden wird, mit Ausnahme von Rechtsmitteln.
 (2) In den im Abs. 1 genannten Fällen können die Kosten in der Weise verzeichnet werden, daß der Ersatz der Kosten nach dem Normalkostentarif verlangt wird.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40016665","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Festsetzung von Zuschlägen
+§ 25. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates, durch Verordnung zu den im Tarif als Entlohnung des Rechtsanwaltes angeführten festen Beträgen und zu dem im § 23a angeführten Betrag einen Zuschlag festzusetzen, wenn und soweit dies notwendig ist, um den Rechtsanwälten eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Entlohnung zu sichern. Die sich hienach ergebende Entlohnung ist in der Verordnung festzustellen; die Beträge sind auf volle Schilling aufzurunden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40016666","since":"1969-07-01"} -->
