@@ -668,19 +668,17 @@ language_status: "official"
 (2) Sind unter den im Abs. 1 genannten Versicherungszeiten, auf Grund deren § 229 Abs. 3, 4 oder 5 anzuwenden ist, auch Versicherungszeiten, die nicht in einem Ruhe(Versorgungs)genuß auf Grund eines öffentlich-rechtlichen oder diesem gleichgestellten Dienstverhältnisses (Anlage 11) zu berücksichtigen sind oder berücksichtigt wurden, so vermindert sich die sich nach § 229 Abs. 3 ergebende Versicherungszeit um acht bzw. sieben bzw. sechs Zwölftel der im Ruhe(Versorgungs)genuß für den Zeitraum bis zum 31. Dezember 1938 zu berücksichtigenden oder berücksichtigten Zeiten.
 (3) Abs. 1 gilt nicht bei Anwendung der §§ 308 und 529.
 
-## § 237
-<!-- {"label":"§ 237","id":"NOR12093738","since":"1973-01-01"} -->
-
-**Dritteldeckung.**
-§ 237. (1) Die Dritteldeckung ist gegeben, wenn die letzten 36 Kalendermonate vor dem Stichtag (§ 223 Abs. 2), die nicht neutrale Monate sind, zwölf Versicherungsmonate im Sinne des § 235 Abs. 2 enthalten.
-(2) Das Erfordernis der Dritteldeckung entfällt außer in dem Falle des § 235 Abs. 3 auch, wenn die Zeit vom 1. Jänner 1939 oder vom späteren Beginn des ersten Versicherungsmonates an bis zum Stichtag (§ 223 Abs. 2) nach Ausschaltung der neutralen Monate zu zwei Dritteln mit Versicherungsmonaten im Sinne des § 235 Abs. 2 gedeckt ist.
-(3) Bei der Knappschaftsrente und dem Knappschaftssold bleiben für die Feststellung der Deckung nach Abs. 1 und 2 neutrale Monate nur außer Betracht, wenn ihnen zuletzt ein Versicherungsmonat der knappschaftlichen Pensionsversicherung vorangeht.
-
 ## § 246
 <!-- {"label":"§ 246","id":"NOR12093750","since":"1956-01-01"} -->
 
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
+
+## § 247
+<!-- {"label":"§ 247","id":"NOR12093751","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+
+**Feststellung von Versicherungszeiten der Pensionsversicherung**
+§ 247. Der Versicherte ist berechtigt, frühestens zwei Jahre vor Vollendung eines für eine Leistung aus einem Versicherungsfall des Alters maßgebenden Lebensalters beim leistungszuständigen Pensionsversicherungsträger einen Antrag auf Feststellung der Versicherungszeiten zu stellen. Für die Antragstellung und die Feststellung der Leistungszuständigkeit ist § 223 Abs. 2 entsprechend anzuwenden.
 
 ## § 247a
 <!-- {"label":"§ 247a","id":"NOR12093752","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
@@ -688,11 +686,26 @@ language_status: "official"
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 247a. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 247 bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 257
+<!-- {"label":"§ 257","id":"NOR12093770","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+
+**Hinterbliebenenpensionen**
+§ 257. Als Hinterbliebenenpensionen gebühren Witwenpensionen, Witwerpensionen und Waisenpensionen, wenn die Wartezeit erfüllt ist (§ 236). Für diese Leistungen gilt die Wartezeit jedenfalls als erfüllt, wenn der Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung hatte.
+
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12093773","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
 **Waisenrente.**
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
+
+## § 275
+<!-- {"label":"§ 275","id":"NOR12093793","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+
+**ABSCHNITT IV.**
+**Knappschaftliche Pensionsversicherung.**
+**Knappschaftssold.**
+§ 275. (1) Anspruch auf Knappschaftssold hat der Versicherte, der das 45. Lebensjahr vollendet hat, wenn die Wartezeit erfüllt ist (§ 236).
+(2) Der Anspruch auf Knappschaftssold ruht für die Dauer des bescheidmäßig zuerkannten Anspruches auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit sowie auf eine vorzeitige Knappschaftsalterspension. Er fällt mit dem Anfall des Anspruches auf die Knappschaftsalterspension weg; § 100 Abs. 2 letzter Satz ist entsprechend anzuwenden.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12093800","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -741,6 +754,15 @@ language_status: "official"
 § 298. (1) Der Pensionsberechtigte, der eine Ausgleichszulage bezieht, ist verpflichtet, jede Änderung des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Träger der Pensionsversicherung gemäß § 40 anzuzeigen.
 (2) Der Träger der Pensionsversicherung hat, beginnend mit dem Jahre 1976, jeden Pensionsberechtigten, der eine Ausgleichszulage bezieht, innerhalb von jeweils drei Jahren mindestens einmal zu einer Meldung seines Nettoeinkommens und seiner Unterhaltsansprüche sowie aller Umstände, die für die Höhe des Richtsatzes maßgebend sind, zu verhalten. Kommt der Pensionsberechtigte der Aufforderung des Versicherungsträgers innerhalb von zwei Monaten nach ihrer Zustellung nicht nach, so hat der Pensionsversicherungsträger die Ausgleichszulage mit dem dem Ablauf von weiteren zwei Monaten folgenden Monatsersten zurückzuhalten. Die Ausgleichszulage ist, sofern sie nicht wegzufallen hat, unter Bedachtnahme auf die Bestimmungen des § 296 nachzuzahlen, wenn der Pensionsberechtigte seine Meldepflicht erfüllt oder der Pensionsversicherungsträger auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
 (3) Die Träger der Sozialhilfe haben bezüglich aller Bezieher einer Ausgleichszulage, die sich gewöhnlich in ihrem Zuständigkeitsbereich aufhalten, ihnen bekannt gewordene Änderungen des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Träger der Pensionsversicherung mitzuteilen.
+
+## § 299
+<!-- {"label":"§ 299","id":"NOR12093824","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+
+**Tragung des Aufwandes für die Ausgleichszulage**
+§ 299. (1) Die Ausgleichszulage ist unbeschadet der Bestimmungen des Abs. 2 von dem Land zu ersetzen, in dem der Sitz des Trägers der Sozialhilfe liegt, der für den Empfänger der Ausgleichszulage zuständig ist oder wäre. Der Ersatz für Ausgleichszulagen ist den einzelnen Trägern der Pensionsversicherung monatlich mit einem Betrag in der Höhe des voraussichtlichen Aufwandes der im folgenden Monat zur Auszahlung gelangenden Ausgleichszulagen zu bevorschussen.
+(2) Eine Beteiligung des Bundes am Aufwand der ausgezahlten Ausgleichszulagen richtet sich nach dem jeweiligen Finanzausgleichsgesetz.
+(3) Das Land hat die von ihm ersetzten Beträge an Ausgleichszulagen auf die Träger der Sozialhilfe des Landes in dem Verhältnis aufzuteilen, das sich aus den Betragssummen an Ausgleichszulage ergibt, die im jeweiligen Jahr an jene Empfänger der Ausgleichszulage überwiesen wurden, die in den verbandsangehörigen Gemeinden ihren ständigen Wohnsitz hatten.
+(4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
 
 ## § 300
 <!-- {"label":"§ 300","id":"NOR12093825","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -826,14 +848,6 @@ language_status: "official"
 **2. UNTERABSCHNITT.**
 **Ersatzansprüche im Verhältnis zwischen Kranken- und Pensionsversicherung.**
 (Anm.: § 320 aufgehoben durch BGBl. Nr. 704/1976)
-
-## § 320a
-<!-- {"label":"§ 320a","id":"NOR12093856","since":"1973-01-01"} -->
-
-**Ersatz von Barleistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit**
-§ 320a. (1) In den Fällen des § 90 hat der Pensionsversicherungsträger dem Krankenversicherungsträger ab Beginn der 27. Woche des Bezuges von Kranken-, Familien- beziehungsweise Taggeld den Aufwand hiefür, höchstens jedoch bis zum zwölffachen Betrag der anfallenden Pension, zu ersetzen.
-(2) Die beteiligten Versicherungsträger können zur Abgeltung der Ersatzansprüche nach Abs. 1 unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle, in denen über das Ende der 26. Woche hinaus Krankengeld oder Familien- bzw. Taggeld bezogen wurde, sowie unter Bedachtnahme auf die Höhe des durchschnittlichen Krankengeldes die Zahlung jährlicher Pauschbeträge vereinbaren.
-(3) Bei der Berechnung des Bundesbeitrages nach § 80 gilt der Ersatz nach Abs. 1 bzw. Abs. 2 als Pensionsaufwand.
 
 ## § 320b
 <!-- {"label":"§ 320b","id":"NOR12093857","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -1607,6 +1621,14 @@ Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes 
 § 503. (1) Die jeweils in Geltung gestandenen Bestimmungen über das Ruhen der Leistungsansprüche bei Auslandsaufenthalt sind auf Renten(Pensions)ansprüche mit Ausnahme des Knappschaftssoldes beim Auslandsaufenthalt begünstigter Personen (§ 500) und deren Hinterbliebenen ab 1. Mai 1945 nicht anzuwenden.
 (2) Die nach Abs. 1 zu gewährenden Leistungen können in den Aufenthaltsstaat des Berechtigten nur nach Maßgabe der Vorschriften der österreichischen Devisengesetzgebung überwiesen werden.
 
+## § 506
+<!-- {"label":"§ 506","id":"NOR12094104","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+
+**Verfahren.**
+§ 506. (1) Die Begünstigungen nach den §§ 501 bis 503 werden auf Antrag oder von Amts wegen festgestellt.
+(2) Bei Anträgen auf die Begünstigung nach § 503 beginnt die Leistung mit dem Ablauf des Monates, in dem der Versicherungsfall eingetreten und die Leistungsvoraussetzungen erfüllt sind, frühestens jedoch ab 1. Mai 1945, auch wenn erst durch eine Begünstigung nach § 502 die Leistungsvoraussetzungen erfüllt sind.
+(3) Wer Begünstigungen nach den §§ 501, 502 Abs. 1 bis 3 und 5 beantragt, hat glaubhaft darzutun, daß ihm aus einem der im § 500 bezeichneten Gründe in seinen sozialversicherungsrechtlichen Verhältnissen ein Nachteil im Sinne der §§ 501 bis 504 erwachsen ist. Zu diesem Zwecke hat er eine Bescheinigung der für seinen Wohnort zuständigen Bezirksverwaltungsbehörde darüber beizubringen, daß der Nachteil durch einen der im § 500 bezeichneten Gründe veranlaßt worden ist. Personen, die nach dem Opferfürsorgegesetz anspruchsberechtigt sind, erbringen den Nachweis durch Vorlage einer Amtsbescheinigung oder eines Opferausweises nach § 4 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, in der letztgeltenden Fassung. Die Bescheinigungen des Landeshauptmannes (Amtsbescheinigungen oder Opferausweise nach § 4 des Opferfürsorgegesetzes) sind für die Versicherungsträger bindend.
+
 ## § 507
 <!-- {"label":"§ 507","id":"NOR12094108","since":"1956-01-01"} -->
 
@@ -1964,20 +1986,25 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (7) Bis zur Neuregelung der Behandlung der Beiträge im Ausgleichs- und Konkursverfahren in der Ausgleichs- und der Konkursordnung ist die Verordnung über die Rangstellung der Beitragsrückstände in der Sozialversicherung im Konkursverfahren vom 7. Mai 1942, Deutsches RGBl. I S. 330, weiter anzuwenden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161047","since":"1975-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161071","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 775/1974, zu BGBl. Nr. 189/1955)**
-(1) Personen, die am 31. Dezember 1974 nach den in diesem Zeitpunkt geltenden Vorschriften pflichtversichert waren, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr pflichtversichert wären, bleiben pflichtversichert, solange die Erwerbstätigkeit, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, weiter ausgeübt wird. Im übrigen sind die Bestimmungen dieses Bundesgesetzes auf eine solche Pflichtversicherung anzuwenden, jedoch kann der Versicherte bis 30. Juni 1975 bei dem für die Einhebung der Beiträge in Betracht kommenden Versicherungsträger den Antrag stellen, aus der Pflichtversicherung ausgeschieden zu werden; einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Monatsersten stattzugeben.
-(2) Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Beginn des Beitragszeitraumes Jänner 1975 liegen, sind die Verzugszinsen, soweit sie nicht bereits vorgeschrieben sind, in entsprechender Anwendung des § 59 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 14 zu berechnen.
-(3) § 258 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 46 ist auf Antrag auch in Fällen anzuwenden, in denen der Antrag auf Zuerkennung einer Witwenpension wegen Zutreffens der Tatbestände des § 258 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes vor dem 1. Jänner 1975 rechtskräftig abgelehnt worden ist. Entsteht bei der Anwendung des § 258 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 46 ein Anspruch auf Witwenpension, so gebührt diese, wenn der Antrag bis 31. Dezember 1975 gestellt wird, ab 1. Jänner 1975; wird der Antrag später gestellt, gebührt die Witwenpension ab dem auf die Antragstellung folgenden Monatsersten.
-(4) Die Bestimmungen des Art. I Z. 48 sind hinsichtlich der Bemessung der Ausgleichszulage auf Pensionsansprüche, die am 31. Dezember 1974 bereits zuerkannt sind, nur auf Antrag anzuwenden. In den Fällen, in denen der Antrag bis 31. Dezember 1976 gestellt wird, gebührt die Leistung bzw. die Erhöhung der Leistung ab 1. Jänner 1975, sonst ab dem auf die Antragstellung folgenden Monatsersten.
-(5) Die auf Grund der Bestimmungen des Art. I Z. 49 gebührende Ausgleichszulage ist von Amts wegen festzustellen.
-(6) Anträge auf Gewährung von Zweckzuschüssen für die Errichtung und Erweiterung von im § 447c Abs. 1 lit. d des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 56 lit. c genannten Einrichtungen, für welche der Hauptverband der österreichischen Sozialversicherungsträger in den Jahren 1973 und 1974 die Zustimmung gemäß § 31 Abs. 6 des Allgemeinen Sozialversicherungsgesetzes erteilt hat, können bis zum 30. Juni 1975 gestellt werden.
+**(Anm.: aus BGBl. Nr. 282/1981, zu BGBl. Nr. 189/1955)**
+(1) Die Antragstellung für die Selbstversicherung gemäß § 18 des Allgemeinen Sozialversicherungsgesetzes der Personen, die aufgrund des § 18 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 1 zur Selbstversicherung erstmals berechtigt werden, ist auch in den Fällen zulässig, in denen die Antragsfrist gemäß § 18 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes am 1. Juni 1981 noch nicht abgelaufen ist.
+(2) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Mai 1981 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Mai 1981 bestandenen Leistungsanspruch gegeben sind.
+(3) Die Bestimmungen des § 123 Abs. 2 und Abs. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 gelten ab 1. Juni 1981 auch für Versicherungsfälle, die vor dem 1. Juni 1981 eingetreten sind. Das gleiche gilt, bezogen auf den Wirksamkeitsbeginn der entsprechenden Satzungsbestimmung, für Versicherungsfälle von Personen, die auf Grund des § 123 Abs. 8 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 durch die Satzung den Angehörigen gleichgestellt werden.
+(4) Die Bestimmungen der §§ 213, 215 und 220 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 9, 10 und 13 sind hinsichtlich des Anspruches auf Witwerbeihilfe bzw. Witwerrente nur anzuwenden, wenn der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist.
+(5) Der unter Anwendung der im Abs. 4 bezeichneten Bestimmungen zu bemessende Betrag einer Witwerrente gemäß § 215 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 10 gebührt unter Bedachtnahme auf § 108g des Allgemeinen Sozialversicherungsgesetzes ab 1. Juni 1981 zu einem Drittel, ab 1. Jänner 1989 zu zwei Drittel und ab 1. Jänner 1995 in voller Höhe.
+(6) Die Bestimmung des § 215a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 11 ist nur in den Fällen anzuwenden, in denen die Wiederverehelichung nach dem 31. Mai 1981 erfolgt.
+(7) Die Bestimmungen der §§ 258, 264, 267 und 269 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14, 17, 19 und 20 sind hinsichtlich des Anspruches auf Witwerpension nur anzuwenden, wenn der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist.
+(8) Der unter Anwendung der im Abs. 7 bezeichneten Bestimmungen zu bemessende Betrag einer Witwerpension gemäß § 258 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14 gebührt unter Bedachtnahme auf § 108h des Allgemeinen Sozialversicherungsgesetzes ab 1. Juni 1981 zu einem Drittel, ab 1. Jänner 1989 zu zwei Drittel und ab 1. Jänner 1995 in voller Höhe. Die Teilung erstreckt sich verhältnismäßig auf den als Grundbetrag und den als Steigerungsbetrag geltenden Betrag.
+(9) Die Abs. 5 und 8 gelten nicht für Witwerrenten bzw. Witwerpensionen, die auch bei Weitergeltung der am 31. Mai 1981 in Geltung gestandenen Fassung des § 216 bzw. des § 259 des Allgemeinen Sozialversicherungsgesetzes gebührt hätten.
+(10) Die Bestimmungen der §§ 261 Abs. 4, 284 Abs. 4 und 285 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 16, 22 bzw. 23 sind nur in den Fällen anzuwenden, in denen der Stichtag nach dem 31. Mai 1981 liegt.
+(11) Die Bestimmung des § 265 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 ist nur in den Fällen anzuwenden, in denen die Wiederverehelichung nach dem 31. Mai 1981 erfolgt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161078","since":"1984-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161088","since":"1985-01-01"} -->
 
 **Artikel III**
 **Übergangsbestimmungen**
@@ -1995,7 +2022,7 @@ sind die Bestimmungen der §§ 261a und 284a des Allgemeinen Sozialversicherungs
 (8) Der Aufnahme einer selbständigen oder unselbständigen Erwerbstätigkeit im Sinne der §§ 253a Abs. 2, 253b Abs. 2, 276a Abs. 2 bzw. 276b Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 4a, 5 lit. c, 10a und 11 lit. c ist ab 1. Jänner 1984 eine vor diesem Zeitpunkt aufgenommene Erwerbstätigkeit, sofern sie über den 31. Dezember 1983 andauert, gleichzusetzen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161079","since":"1984-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161089","since":"1985-01-01"} -->
 
 **Artikel IV**
 **Besondere Übergangsbestimmungen im Zusammenhang mit der Aufhebung des Bundesgesetzes über Wohnungsbeihilfen**
@@ -2025,7 +2052,7 @@ sind die Bestimmungen der §§ 261a und 284a des Allgemeinen Sozialversicherungs
 (8) Die am 31. Dezember 1983 in Geltung gestandenen Beträge des § 94 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes sind mit der für das Kalenderjahr 1984 kundgemachten Richtzahl nicht zu vervielfachen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161081","since":"1984-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161085","since":"1985-01-01","amended_by":"BGBl. Nr. 93/1985"} -->
 
 **Artikel VI**
 **Abgeltungsbetrag für Erhöhungen der Energiekosten**
@@ -2071,19 +2098,19 @@ sind die Bestimmungen der §§ 261a und 284a des Allgemeinen Sozialversicherungs
 (15) Reicht im Geschäftsjahr 1982 bei einem Träger der Krankenversicherung die gesonderte Rücklage zur Deckung der Aufwendungen der Jugendlichen- und Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen nicht aus, so sind ihm für das Jahr 1982 die übersteigenden Aufwendungen, höchstens aber 1 vH der Beitragseinnahmen, aus der Rücklage des Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes) zur Verfügung zu stellen.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161077","since":"1983-01-01"} -->
+<!-- {"label":"Art. 9","id":"NOR12161086","since":"1985-01-01"} -->
 
 **Artikel IX**
-**Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 647/1982, zu BGBl. Nr. 189/1955)**
-(1) Abweichend von den Bestimmungen der §§ 108a, 108e und 108f des Allgemeinen Sozialversicherungsgesetzes betragen für das Jahr 1983 die Richtzahl und der Anpassungsfaktor (§§ 108a bzw. 108f des Allgemeinen Sozialversicherungsgesetzes) je 1,055.
-(2) Abweichend von den Bestimmungen des § 80 Abs. 1 erster Satz des Allgemeinen Sozialversicherungsgesetzes leistet der Bund in der Pensionsversicherung für das Geschäftsjahr 1983 einen Beitrag in der Höhe des Betrages, um den 100,5 vH der Aufwendungen die Erträge übersteigen.
-(3) Die Träger der Pensionsversicherung haben Zuführungen an die Liquiditätsreserve nach § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1983 nicht vorzunehmen.
-(4) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsfahr 1983 nicht zu leisten.
-(5) Der Hauptverband der österreichischen Sozialversicherungsträger hat aus der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes am 20. September 1983 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 100 Millionen Schilling zu überweisen.
-(6) Die Allgemeine Unfallversicherungsanstalt hat im Jahre 1983 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 150 Millionen Schilling, der am 20. April 1983 fällig ist, und einen Betrag von 250 Millionen Schilling, der am 20. September 1983 fällig ist, zu überweisen.
-(7) Die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen hat im Jahre 1983 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 4 Millionen Schilling zu überweisen. Dieser Betrag ist am 20. September 1983 fällig.
-(8) Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes die anläßlich der Hauptfeststellung zum 1. Jänner 1979 festgestellten Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume nach dem 31. Dezember 1982 jeweils auch Erhöhungen dieser Einheitswerte gemäß Art. II Abs. 1 des Bewertungsänderungsgesetzes 1979, BGBl. Nr. 318, zu berücksichtigen.
+**Inkrafttreten**
+**(Anm.: aus BGBl. Nr. 484/1984, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, am 1. Jänner 1985 in Kraft.
+(2) Es treten in Kraft:
+- a) rückwirkend mit 1. Jänner 1984 Art. I Z 8 lit. a und Art. III Z 5;
+- b) mit dem Beginn des Beitragszeitraumes Jänner 1985 Art. I Z 6;
+- c) mit dem 1. Jänner 1986:
+Art. I Z 1, 2, 4 lit. b, 5, 7, 8 lit. b, 9 lit. a, 10, 11, 13, 14, 19, 21 bis 27, Art. II Z 10, 36 und Art. III Z 2;
+- d) mit dem Beginn des Beitragszeitraumes Jänner 1986 Art. I Z 4 lit. a.
+(3) Art. VII tritt mit dem Beginn des Beitragszeitraumes Jänner 1985 in Kraft und mit dem Ende des Beitragszeitraumes Dezember 1986 außer Kraft.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161054","since":"1977-01-01"} -->
