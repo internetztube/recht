@@ -107,7 +107,8 @@ Preisauszeichnung für Treibstoffe bei Tankstellen
 § 6. Der § 5 findet keine Anwendung auf Tankstellen, die in Verbindung mit einer Garage betrieben werden, wenn von dieser Tankstelle Treibstoff nur an Benützer der Garage abgegeben wird und überdies keine Werbung für den Vertrieb von Treibstoffen, insbesondere auch nicht durch die Hinweistafel „Tankstelle“, erfolgt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12078870","since":"1993-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40017525","since":"2001-03-24","amended_by":"BGBl. II Nr. 130/2001"} -->
 
-Schlußbestimmungen
-§ 7. Diese Verordnung tritt mit 1. Jänner 1993 in Kraft.
+**Schlußbestimmungen**
+§ 7. (1) Diese Verordnung tritt mit 1. Jänner 1993 in Kraft.
+(2) Die §§ 1 bis 3 und 8 in der Fassung der Verordnung BGBl. II Nr. 130/2001 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
