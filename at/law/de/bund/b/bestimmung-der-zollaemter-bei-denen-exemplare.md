@@ -13,7 +13,7 @@ language_status: "official"
 # Bestimmung der Zollämter, bei denen Exemplare, Teile oder Erzeugnisse gefährdeter Arten freilebender Tiere und Pflanzen aus- und eingeführt werden dürfen
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12132934","since":"1994-06-24","amended_by":"BGBl. Nr. 454/1994"} -->
+<!-- {"label":"Art. 1","id":"NOR12139487","since":"1996-04-18","amended_by":"BGBl. Nr. 179/1996"} -->
 
 Die zollamtliche Ausgangsabfertigung im Sinne der §§ 3 Abs. 1 und 4 Abs. 1 und die zollamtliche Eingangsabfertigung im Sinne des § 5 Abs. 1 des Bundesgesetzes BGBl. Nr. 189/1982 zur Durchführung des Übereinkommens vom 3. März 1973 über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen ist bei den folgenden Zollämtern durchzuführen:
 - a) im Bereich der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland:
@@ -33,7 +33,7 @@ Zollamt Wels,
 Zollamt Steyr;
 - c) im Bereich der Finanzlandesdirektion für Salzburg:
 Zollamt Salzburg,
-Zollamt Walserberg - Autobahn;
+Zollamt Walserberg – Autobahn;
 - d) im Bereich der Finanzlandesdirektion für Steiermark:
 Zollamt Graz,
 Zollamt Spielfeld;
@@ -43,7 +43,7 @@ Zollamt Arnoldstein,
 Zollamt Karawankentunnel (ausgenommen die Zweigstelle Bahnhof Rosenbach);
 - f) im Bereich der Finanzlandesdirektion für Tirol:
 Zollamt Innsbruck,
-Zollamt Brennerpaß (ausgenommen die Zweigstelle Brenner - Bahnhof),
+Zollamt Brennerpaß (ausgenommen die Zweigstelle Brenner – Bahnhof),
 Zollamt Kiefersfelden (ausgenommen die Zweigstelle Bundesstraße),
 Zollamt Kufstein;
 - g) im Bereich der Finanzlandesdirektion für Vorarlberg:
