@@ -343,7 +343,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12114029","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 22","id":"NOR12113087","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -361,7 +361,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 - 1. § 2c, § 5 Abs. 1a bis 1c, § 6 Abs. 3, § 6a Abs. 4 und § 18b mit 1. Mai 1996,
 - 2. § 10a samt Überschrift mit 1. Juni 1996.
 (10) § 5 Abs. 2a bis 2c und § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
-(11) (Anm.: Abs. 11 wurde nicht vergeben)
+(11) § 10 Abs. 6 und die Aufhebung des § 5 Abs. 2a bis 2c in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten am 1. August 1997 in Kraft.
 (12) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
 - 1. § 4 Abs. 2, § 5 Abs. 4, § 8 Abs. 2 und § 23 mit 15. Februar 1997,
 - 2. § 5 Abs. 2a bis 2c und § 10 Abs. 6 mit 1. Juli 1997.
