@@ -1,0 +1,65 @@
+---
+title: "Auslandskatastrophenfondsgesetz"
+short: "Auslandskatastrophenfondsgesetz"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 23/2005"
+source_id: "20004014"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Auslandskatastrophenfondsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40063574","since":"2005-01-01"} -->
+
+**1. Abschnitt**
+**Errichtung eines Fonds, Verfügungen über Bundesvermögen**
+**Hilfsfonds für Katastrophenfälle im Ausland**
+§ 1. (1) Mit diesem Bundesgesetz wird der „Hilfsfonds für Katastrophenfälle im Ausland“ (in weiterer Folge „Fonds“) errichtet. Er verfügt über keine eigene Rechtspersönlichkeit und wird vom Bundesminister für auswärtige Angelegenheiten verwaltet.
+(2) Der Fonds hat das Ziel, Maßnahmen im Zusammenhang mit Katastrophenfällen im Ausland zu finanzieren, die der Beseitigung von Katastrophenschäden und der humanitären Hilfe dienen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40063575","since":"2005-01-01"} -->
+
+**Mittel des Fonds**
+§ 2. Die Mittel des Fonds werden aufgebracht aus
+- 1. Zuwendungen des Bundes nach Maßgabe des jeweils geltenden Bundesfinanzgesetzes,
+- 2. Zuwendungen anderer Gebietskörperschaften,
+- 3. sonstigen öffentlichen oder privaten Zuwendungen,
+- 4. sonstigen Einnahmen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40063576","since":"2005-01-01"} -->
+
+**Verwendung der Mittel des Fonds**
+§ 3. Über die Verwendung der Mittel des Fonds zur Verwirklichung der Ziele von § 1 Abs. 2 entscheidet in jedem einzelnen Katastrophenfall die Bundesregierung.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40063577","since":"2005-01-01"} -->
+
+**Beiräte**
+§ 4. Die begleitende Kontrolle einzelner Maßnahmen des Fonds kann von der Bundesregierung einzelnen Beiräten übertragen werden, deren Mitglieder von der Bundesregierung zu bestellen sind. Ein solcher Beirat wählt einen Vorsitzenden aus seiner Mitte. Eine vorzeitige Abberufung der Mitglieder aus wichtigen Gründen ist zulässig; die Tätigkeit der Mitglieder ist ehrenamtlich. Ein solcher Beirat hat sich eine Geschäftsordnung zu geben.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40063578","since":"2005-01-01"} -->
+
+**Gebührenbefreiung**
+§ 5. Die zur Besorgung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte sind von den Gebühren nach dem Gebührengesetz 1957, BGBl. Nr. 267, in der jeweils geltenden Fassung, befreit.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40063579","since":"2005-01-01"} -->
+
+**In-Kraft-Treten**
+§ 6. Dieses Bundesgesetz tritt mit 1. Jänner 2005 in Kraft.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40063580","since":"2005-01-01"} -->
+
+**Vollziehung**
+§ 7. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§ 1 und 2 der Bundesminister für auswärtige Angelegenheiten, und zwar hinsichtlich des § 2 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen,
+- 2. hinsichtlich der §§ 3 und 4 die Bundesregierung,
+- 3. hinsichtlich des § 5 der Bundesminister für Finanzen.
