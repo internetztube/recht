@@ -499,7 +499,7 @@ Besondere Eingliederungsbeihilfe
 (2) Der Verwaltungsrat hat über Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen sowie der Art, Höhe und Dauer der Besonderen Eingliederungsbeihilfen festzulegen. Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40043992","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 35","id":"NOR40047273","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 2. ABSCHNITT
 Besondere Vorschriften für Beihilfen zur Deckung
@@ -554,12 +554,18 @@ Besondere Vorschriften für Beihilfen zum Solidaritätsprämienmodell
 (2) Forderungen auf Ersatz unberechtigt bezogener Beihilfen oder unberechtigt bezogener Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 können auf Beihilfen mit der Maßgabe aufgerechnet werden, daß dem Empfänger die Hälfte der Leistung frei bleiben muß.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR12112684","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 38a","id":"NOR40043993","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-4. HAUPTSTÜCK
-Besondere arbeitsmarktpolitische Maßnahmen
-Vermittlung älterer Arbeitsloser
-§ 38a. Das Arbeitsmarktservice hat die Voraussetzungen zu schaffen, daß Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß § 253a ASVG haben und bei denen die Vermittlungsbemühungen nicht zum gewünschten Erfolg geführt haben, auf deren Verlangen ein geeigneter Arbeitsplatz für die Dauer von mindestens zwölf Monaten im Rahmen geeigneter arbeitsmarktpolitischer Projekte vermittelt werden kann. Diese Voraussetzungen müssen spätestens zu jenem Zeitpunkt gegeben sein, zu dem die durch das Arbeits- und Sozialrechts-Änderungsgesetz 1997, BGBl. I Nr. 139/1997, geänderten Bestimmungen über den Steigerungsbetrag bei den Versicherungsfällen des Alters in Kraft treten.
+**4. HAUPTSTÜCK**
+**Besondere arbeitsmarktpolitische Maßnahmen**
+**Bereitstellung von Schulungs- und Wiedereingliederungsmaßnahmen**
+§ 38a. Die regionale Geschäftsstelle hat darauf zu achten, dass zu einer nachhaltigen und dauerhaften Beschäftigung erforderliche Qualifizierungs- oder sonstige beschäftigungsfördernde Maßnahmen angeboten werden. Die regionale Geschäftsstelle hat insbesondere dafür zu sorgen, dass Personen, deren Eingliederung in den Arbeitsmarkt erschwert ist, binnen vier Wochen eine zumutbare Beschäftigung angeboten oder, falls dies nicht möglich ist, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird. Dies gilt insbesondere für Personen, die während des Bezuges von Kinderbetreuungsgeld oder nach einer Zeit der Kinderbetreuung eine Beschäftigung anstreben. Die regionale Geschäftsstelle hat weiters dafür zu sorgen, dass arbeitslosen Personen, die das 25. Lebensjahr noch nicht oder das 50. Lebensjahr bereits vollendet haben, wenn ihnen nicht binnen drei Monaten eine zumutbare Beschäftigung angeboten werden kann, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird.
+
+## § 38b
+<!-- {"label":"§ 38b","id":"NOR40043994","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Beurteilung der Arbeitsmarktchancen älterer Personen**
+§ 38b. Der Vorstand hat eine Richtlinie zur Beurteilung der Arbeitsmarktchancen älterer Personen zu erlassen. In dieser Richtlinie ist insbesondere auch zu regeln, unter welchen Umständen einzelne oder bestimmte Gruppen von Personen, die Übergangsgeld nach Altersteilzeit oder Übergangsgeld beziehen, mangels Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt in absehbarer Zeit von der Verpflichtung, sich ständig zur Aufnahme und Ausübung einer Beschäftigung bereitzuhalten, befreit werden können.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12112683","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -912,7 +918,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 - 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40047275","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"§ 78","id":"NOR40047276","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
