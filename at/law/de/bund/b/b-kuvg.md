@@ -372,11 +372,45 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Ersatzleistung des Bundes**
 § 117. Der Bund ersetzt der Versicherungsanstalt die Aufwendungen für Leistungen, die auf Grund von Dienstunfällen im Sinne des § 91 Abs. 2 und von Berufskrankheiten im Sinne des § 92 Abs. 2 gewährt werden. Fließen der Versicherungsanstalt als Folge dieser Versicherungsfälle Zahlungen auf Grund des § 125 zu, so sind sie auf die Ersatzleistung des Bundes anzurechnen.
 
+## § 118
+<!-- {"label":"§ 118","id":"NOR12095604","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
+
+**DRITTER TEIL**
+**Beziehungen der Versicherungsträger zueinander und zu den Trägern der Sozialhilfe; Schadenersatz und Haftung; Beziehungen zu den Vertragspartnern; Verfahren**
+**ABSCHNITT I**
+**Beziehungen der Versicherungsträger zueinander und zu den Trägern der Sozialhilfe**
+**Ersatzansprüche zwischen der Versicherungsanstalt und anderen Versicherungsträgern**
+§ 118. (1) Hat die Versicherungsanstalt Leistungen erbracht, zu deren Erbringung ein anderer Träger der Sozialversicherung zuständig war, hat der zuständige Versicherungsträger der Versicherungsanstalt den Leistungsaufwand zu ersetzen.
+(2) Hat ein Träger der Sozialversicherung nach einem anderen Bundesgesetz Leistungen erbracht, zu deren Erbringung die Versicherungsanstalt zuständig war, hat die Versicherungsanstalt dem zuständigen Versicherungsträger den Leistungsaufwand zu ersetzen.
+(3) Der Leistungsaufwand im Sinne der Abs. 1 und 2 ist vom zuständigen Versicherungsträger höchstens mit dem Betrag zu ersetzen, den er aufzuwenden gehabt hätte, wenn er die entsprechende Leistung erbracht hätte.
+(4) Die Ersatzansprüche sind vom jeweils ersatzberechtigten Versicherungsträger bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an geltend zu machen, an dem die letzte Leistung, auf die sich der Ersatzanspruch gründet, erbracht wurde.
+
 ## § 118a
 <!-- {"label":"§ 118a","id":"NOR12095605","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 118a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR12095607","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
+
+**Pflichten der Träger der Sozialhilfe**
+§ 120. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12095610","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
+
+**Abzug von den Geldleistungen**
+§ 123. Die Versicherungsanstalt hat die Beträge, die sie zur Befriedigung der Ersatzansprüche der Träger der Sozialhilfe aufgewendet hat, von ihren Leistungen abzuziehen, jedoch darf der Abzug bei wiederkehrenden Geldleistungen jeweils den halben Betrag der einzelnen fälligen Geldleistungen nicht übersteigen. Für den Abzug bedarf es nicht der Zustimmung des Unterstützten.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12095611","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
+
+**Frist für die Geltendmachung des Ersatzanspruches**
+§ 124. (1) Der Ersatzanspruch des Trägers der Sozialhilfe für Sachleistungen ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Ablauf der Leistung der Sozialhilfe bei der Versicherungsanstalt geltend gemacht wird.
+(2) Für Geldleistungen kann der Anspruch auf Ersatz vom Träger der Sozialhilfe nur erhoben werden, wenn
+- 1. die Leistung der Sozialhilfe innerhalb von zwei Wochen nach der Zuerkennung, sofern jedoch der Träger der Sozialhilfe erst später vom Anspruch des Versicherten auf die Geldleistungen nach diesem Bundesgesetz Kenntnis erhält, innerhalb von zwei Wochen nach diesem Zeitpunkt der Versicherungsanstalt angezeigt wird und
+- 2. der Anspruch auf Ersatz innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung nach diesem Bundesgesetz durch die Versicherungsanstalt benachrichtigt worden ist.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12095613","since":"1967-07-01"} -->
@@ -492,25 +526,22 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161177","since":"1979-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161180","since":"1980-01-01"} -->
 
-**Artikel II**
+**ARTIKEL II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 685/1978, zu BGBl. Nr. 200/1967)**
-(1) Die Bestimmungen des § 105 Abs. 2 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 28 lit. b sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, die vor dem 1. Jänner 1979 eingetreten sind. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
-(2) Leidet ein Versicherter am 1. Jänner 1979 an einer Krankheit, die erst auf Grund der Bestimmungen des Art. V Z. 27 des Sozialrechts-Änderungsgesetzes 1978, BGBl. Nr. 684, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1979 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(3) Mitglieder der Volksanwaltschaft und Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes, die nach den Bestimmungen dieses Bundesgesetzes in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen werden und die bei einem Versicherungsunternehmen am 1. Jänner 1979 vertragsmäßig unter Einschluß von Dienstunfällen unfallversichert sind, können den Versicherungsvertrag bis zum 31. Dezember 1979 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten. Über Verlangen des Versicherungsunternehmens ist der Bestand der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz nachzuweisen.
-(4) Die am 31. Dezember 1977 bestehenden Ansprüche auf Leistungen aus der Unfallversicherung jener Personen, denen auf Grund des Gesetzes über die O.ö. Lehrer-, Kranken- und Unfallfürsorge, LGBl. für Oberösterreich Nr. 48/1977, Leistungen aus vor dem 1. Jänner 1978 eingetretenen Dienstunfällen oder Berufskrankheiten gebühren, erlöschen mit dem 1. Jänner 1978.
+**(Anm.: aus BGBl. Nr. 534/1979, zu BGBl. Nr. 200/1967)**
+(1) Ist eine Person am 1. Jänner 1980 auf Grund der Folgen eines Unfalles, der erst gemäß § 90 Abs. 2 Z. 6 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 5 als Dienstunfall anerkannt wird, völlig erwerbsunfähig, so sind ihr die Leistungen aus der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 31. Dezember 1980 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1980 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(2) Im Fall des durch einen Unfall verursachten Todes des Versicherten, der erst gemäß § 90 Abs. 2 Z. 6 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 5 als Dienstunfall anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 31. Dezember 1980 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1980 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161178","since":"1979-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161181","since":"1980-01-01"} -->
 
-**Artikel III**
+**ARTIKEL III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 685/1978, zu BGBl. Nr. 200/1967)**
-(1) Art. III des Bundesgesetzes vom 1. Feber 1978, BGBl. Nr. 124, über das Salzmonopol und über Änderungen des Berggesetzes 1975 und des B-KUVG wird aufgehoben.
-(2) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes beträgt für das Geschäftsjahr 1979 der vom Dienstgeber zur Bestreitung von Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) zu entrichtende Zuschlag zu den Beiträgen 0,28 v. H. der Beitragsgrundlage (§ 19 des Beamten-Kranken- und Unfallversicherungsgesetzes) bzw. der beitragspflichtigen Sonderzahlungen.
-(3) Die Versicherungsanstalt hat abweichend von den Bestimmungen des § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes für das Geschäftsjahr 1979
+**(Anm.: aus BGBl. Nr. 534/1979, zu BGBl. Nr. 200/1967)**
+(1) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes beträgt für das Geschäftsjahr 1980 der vom Dienstgeber zur Bestreitung von Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) zu entrichtende Zuschlag zu den Beiträgen 0,28 v. H. der Beitragsgrundlage (§ 19 des Beamten-Kranken- und Unfallversicherungsgesetzes) bzw. der beitragspflichtigen Sonderzahlungen.
+(2) Die Versicherungsanstalt hat abweichend von den Bestimmungen des § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes für das Geschäftsjahr 1980
 - a) 2 v. H. der Erträge an Versicherungsbeiträgen der im § 151 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zuzuführen,
 - b) die Aufwendungen der Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der im § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zu bestreiten.
 
