@@ -135,10 +135,11 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 10 § 1
-<!-- {"label":"Art. 10 § 1","id":"NOR12040576","since":"1999-01-01"} -->
+<!-- {"label":"Art. 10 § 1","id":"NOR40017646","since":"2001-04-28","amended_by":"BGBl. I Nr. 41/2001"} -->
 
 **Artikel X**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
 **Inkrafttreten**
 § 1. (1) (Verfassungsbestimmung) Art. I § 1 dieses Bundesgesetzes tritt mit 1. Jänner 1999 in Kraft.
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes angeordnet ist, mit 1. Jänner 1999 in Kraft.
+(3) Die Aufhebung des Artikels X § 2 Abs. 3 durch das Bundesgesetz BGBl. I Nr. 41/2001 tritt rückwirkend mit 1. Jänner 1999 in Kraft.
