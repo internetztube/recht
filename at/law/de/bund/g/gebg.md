@@ -1006,11 +1006,12 @@ Tarifpost
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160605","since":"1989-12-30"} -->
+<!-- {"label":"Art. 2","id":"NOR12160608","since":"1990-12-30"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 660/1989, zu § 14 TP 5 und 33 TP 21, BGBl. Nr. 267/1957)**
-Artikel I ist auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Dezember 1989 entsteht.
+**(Anm.: aus BGBl. Nr. 661/1989, zu § 33, TP 17, BGBl. Nr. 267/1957)**
+(1) Vorbehaltlich des Abs. 2 ist Artikel I auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Dezember 1989 entsteht.
+(2) Auf Ausspielungen, die von der Österreichischen Glücksspielmonopolverwaltung im Jahre 1989 begonnen und deren Durchführung und Abwicklung nicht bis 31. Dezember 1989 beendet wird, ist § 33 TP 17 des Gebührengesetzes 1957 in der bis zum 31. Dezember 1989 geltenden Fassung anzuwenden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160462","since":"1983-09-01"} -->
