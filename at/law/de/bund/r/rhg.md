@@ -182,12 +182,23 @@ II. Abschnitt.
 (3) Das Ergebnis der Überprüfung ist dem zur Führung der obersten Aufsicht über den betreffenden Versicherungsträger berufenen Bundesministerium mitzuteilen.
 (4) § 14a gilt auch für die Träger der Sozialversicherung.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR12003711","since":"1959-07-31","amended_by":"BGBl. Nr. 179/1959"} -->
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR12015780","since":"1997-01-01","amended_by":"BGBl. Nr. 119/1996"} -->
 
-IV. Abschnitt.
+**IV. ABSCHNITT**
+**Die Aufgaben des Rechnungshofes hinsichtlich der Gebarung der gesetzlichen beruflichen Vertretungen**
+§ 20a. (1) Der Rechnungshof ist befugt, unbeschadet der gesetzlichen Aufsicht und der dem Rechnungshof gemäß den § 13 Abs. 1 und 3, § 15 Abs. 3 und § 18 Abs. 3 zukommenden Befugnisse, die Gebarung der gesetzlichen beruflichen Vertretungen auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit und Wirtschaftlichkeit zu überprüfen. Diese Überprüfung umfaßt jedoch nicht die für die Gebarung in Wahrnehmung der Aufgaben als Interessenvertretung maßgeblichen Beschlüsse der zuständigen Organe der gesetzlichen beruflichen Vertretungen.
+(2) Zum Zwecke dieser Überprüfung kann der Rechnungshof die Erteilung aller ihm erforderlich erscheinenden Aufklärungen und Auskünfte verlangen und erforderlichenfalls an Ort und Stelle in die Rechnungsbücher, -belege und sonstigen Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) Einsicht nehmen.
+(3) Bei dieser Überprüfung kann der Rechnungshof Sachverständige zuziehen, bei deren Auswahl die zur Führung der obersten Aufsicht über die betreffende gesetzliche berufliche Vertretung berufene Behörde zu hören ist. Die Sachverständigen sind für diese Tätigkeit vor Gericht zu beeiden; für sie gilt § 14 Abs. 2.
+(4) Der Rechnungshof hat das Ergebnis seiner Überprüfung gleichzeitig dem Vorsitzenden des satzungsgebenden Organs (Vertretungskörpers) der gesetzlichen beruflichen Vertretung und der zur obersten Aufsicht über die gesetzliche berufliche Vertretung zuständigen Behörde bekanntzugeben. Der Vorsitzende des satzungsgebenden Organs (des Vertretungskörpers) hat die Veröffentlichung des Berichtes des Rechnungshofes zu veranlassen.
+(5) Die gesetzlichen beruflichen Vertretungen haben dem Rechnungshof alljährlich unverzüglich den Voranschlag und den Rechnungsabschluß zu übermitteln.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12015781","since":"1997-01-01","amended_by":"BGBl. Nr. 119/1996"} -->
+
+V. Abschnitt.
 Sonstige Bestimmungen.
-§ 21. Der Präsident und der Vizepräsident des Rechnungshofes werden vor Antritt ihres Amtes vom Bundespräsidenten angelobt. Ihre Bestellungsurkunden werden vom Bundespräsidenten mit dem Tage der Angelobung ausgefertigt und vom Bundeskanzler gegengezeichnet. In den Bezügen sind der Präsident des Rechnungshofes den Bundesministern, der Vizepräsident den Staatssekretären gleichgestellt.
+§ 21. Der Präsident des Rechnungshofes wird vor Antritt seines Amtes vom Bundespräsidenten angelobt. Die Bestellungsurkunde wird vom Bundespräsidenten mit dem Tage der Angelobung ausgefertigt und vom Bundeskanzler gegengezeichnet. In den Bezügen ist der Präsident des Rechnungshofes den Bundesministern gleichgestellt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12003712","since":"1948-08-14"} -->
@@ -209,11 +220,11 @@ Sonstige Bestimmungen.
 2. wenn Personalangelegenheiten der Bediensteten des Rechnungshofes zur Verhandlung gelangen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12003715","since":"1948-08-14"} -->
+<!-- {"label":"§ 25","id":"NOR12015782","since":"1997-01-01","amended_by":"BGBl. Nr. 119/1996"} -->
 
-V. Abschnitt.
+VI. Abschnitt.
 Schlußbestimmungen.
-§ 25. Das Gesetz vom 12. Oktober 1945, St. G. Bl. Nr. 210, über den Staatsrechnungshof, tritt außer Kraft.
+§ 25. Der IV. Abschnitt, die neue Bezeichnung der bisherigen Abschnitte IV und V und § 25 in der Fassung des Bundesgesetzes BGBl. Nr. 119/1996 treten mit 1. Jänner 1997 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12003716","since":"1948-08-14"} -->
