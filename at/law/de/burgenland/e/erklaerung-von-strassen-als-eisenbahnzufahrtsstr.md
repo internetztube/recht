@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010404","since":"2002-07-02","amended_by":"LGBl. Nr. 72/2002"} -->
+<!-- {"label":"§ 1","id":"LBG40010405","since":"2002-12-05","amended_by":"LGBl. Nr. 106/2002"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -68,8 +68,7 @@ Von der Günser Bundesstraße (Bahn-km. 16,151) bis zum Fuße der Güterschuppen
 Von der Gemeindestraße Lackendorf-Raiding bis zum Gütermagazin des Bahnhofes Lackendorf-Raiding, 80 Meter.
 - 4. (aufgelassen gem. der Verordnung LGBl. Nr. 53/1982)
 - 5. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
-- 6. Stoob:
-Von der Pullendorfer Straße (Bahn-km. 33,968) bis zum Fuße der Güterschuppenrampenauffahrt des Bahnhofes Stoob (Bahn-km. 34,108), 150 Meter.
+- 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 106/2002)
 - 7. Oberpullendorf:
 Von der Rabnitzer Bezirksstraße bis zum Gütermagazin des Bahnhofes
 Oberpullendorf, 200 Meter.
