@@ -86,10 +86,10 @@ Verordnung
 - 8. die Alkoholsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12053333","since":"1995-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40014270","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebiet
-§ 5. (1) Die Steuer wird auf Antrag erstattet oder vergütet, wenn ein Erzeugnis in ein Alkohollager aufgenommen wurde und dem Hauptzollamt, in dessen Bereich sich das Alkohollager befindet, nachgewiesen wird, daß
+§ 5. (1) Die Steuer wird auf Antrag erstattet oder vergütet, wenn ein Erzeugnis in ein Alkohollager aufgenommen wurde und dem Zollamt, in dessen Bereich sich das Alkohollager befindet, nachgewiesen wird, daß
 - 1. für dieses Erzeugnis die Steuer nach dem Regelsatz entrichtet worden ist und
 - 2. das Erzeugnis keinen Alkohol enthält, der unter Abfindung hergestellt worden ist.
 (2) Für Alkohol, der in eine Verschlußbrennerei aufgenommen wird, gilt Abs. 1 sinngemäß.
@@ -98,12 +98,10 @@ Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebi
 (5) Die Erstattung oder Vergütung der Steuer ist durch den Inhaber des Steuerlagers mit der Steueranmeldung (§ 10) geltend zu machen und selbst zu berechnen. Die Vornahme einer solchen Berechnung gilt als Antrag im Sinne des Abs. 1.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12053334","since":"1995-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40014272","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Steuervergütung in besonderen Fällen**
-§ 6. (1) Die Vergütung der Steuer für nachweislich mit dem Regelsatz belastete Aromen zur Aromatisierung von Getränken und
-anderen Lebensmitteln nach § 4 Abs. 1 Z 6 oder von Pralinen oder
-anderen Lebensmitteln nach § 4 Abs. 1 Z 7 vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, ist bei dem Hauptzollamt, in dessen Bereich sich der Betrieb befindet, schriftlich zu beantragen.
+§ 6. (1) Die Vergütung der Steuer für nachweislich mit dem Regelsatz belastete Aromen zur Aromatisierung von Getränken und anderen Lebensmitteln nach § 4 Abs. 1 Z 6 oder von Pralinen oder anderen Lebensmitteln nach § 4 Abs. 1 Z 7 vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, ist bei dem Zollamt, in dessen Bereich sich der Betrieb befindet, schriftlich zu beantragen.
 (2) Der Antrag hat zu enthalten:
 - 1. den Namen oder die Firma und die Anschrift des Antragstellers,
 - 2. den Standort des Betriebes,
@@ -118,12 +116,12 @@ anderen Lebensmitteln nach § 4 Abs. 1 Z 7 vom Inhaber eines Betriebes, der dies
 - 5. die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12053335","since":"1995-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40014273","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 7. (1) Die Vergütung der Steuer gemäß § 6 ist für alle Waren nach der Sortimentliste zu beantragen, die innerhalb von drei Monaten (Entlastungsabschnitt) hergestellt und aus dem Betrieb weggebracht worden sind. Der Antragsteller hat den Antrag dem Hauptzollamt bis zum Ende des zweiten auf den Entlastungsabschnitt folgenden Monats zu übermitteln, alle für die Bemessung der Vergütung erforderlichen Angaben zu machen und den Vergütungsbetrag selbst zu berechnen.
-(2) Der Antragsteller hat als Nachweis der Versteuerung zum Regelsatz entsprechende Erklärungen seines Lieferers als Hersteller oder Steuerschuldner beizubringen. Das Hauptzollamt kann weitere Nachweise verlangen.
-(3) Das Hauptzollamt kann auf Antrag den Entlastungsabschnitt bis auf ein Kalenderjahr verlängern oder bis auf ein Kalendermonat verkürzen.
-(4) Wer für Aromen eine Steuervergütung oder Steuerbefreiung beanspruchen will, ist verpflichtet, bei ihrer Weitergabe die Handelspapiere mit folgender Aufschrift zu kennzeichnen: „Die Aromen dürfen ohne alkoholsteuerrechtliche Nachteile nur zur Herstellung von Lebensmitteln, ausgenommen alkoholhaltige Getränke, verwendet werden.“
+§ 7. (1) Die Vergütung der Steuer gemäß § 6 ist für alle Waren nach der Sortimentliste zu beantragen, die innerhalb von drei Monaten (Entlastungsabschnitt) hergestellt und aus dem Betrieb weggebracht worden sind. Der Antragsteller hat den Antrag dem Zollamt bis zum Ende des zweiten auf den Entlastungsabschnitt folgenden Monats zu übermitteln, alle für die Bemessung der Vergütung erforderlichen Angaben zu machen und den Vergütungsbetrag selbst zu berechnen.
+(2) Der Antragsteller hat als Nachweis der Versteuerung zum Regelsatz entsprechende Erklärungen seines Lieferers als Hersteller oder Steuerschuldner beizubringen. Das Zollamt kann weitere Nachweise verlangen.
+(3) Das Zollamt kann auf Antrag den Entlastungsabschnitt bis auf ein Kalenderjahr verlängern oder bis auf ein Kalendermonat verkürzen.
+(4) Wer für Aromen eine Steuervergütung oder Steuerbefreiung beanspruchen will, ist verpflichtet, bei ihrer Weitergabe die Handelspapiere mit folgender Aufschrift zu kennzeichnen: „Die Aromen dürfen ohne alkoholsteuerrechtliche Nachteile nur zur Herstellung von Lebensmitteln, ausgenommen alkoholhaltige Getränke, verwendet werden.``
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12055395","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -155,86 +153,84 @@ anderen Lebensmitteln nach § 4 Abs. 1 Z 7 vom Inhaber eines Betriebes, der dies
 - 7. in den Fällen des § 8 Abs. 2 der Zollschuldner.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12055397","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40014275","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Anmeldung, Selbstberechnung, Fälligkeit**
-§ 10. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hat der Steuerschuldner bis zum 25. eines jeden Kalendermonats bei dem Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, die Alkoholmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, schriftlich anzumelden. Erzeugnisse, die bis zum Tag der Aufzeichnung (§§ 74 und 76) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
-(2) Der Steuerschuldner hat in der Anmeldung von der anzumeldenden Alkoholmenge jene darin enthaltenen Mengen abzuziehen, die unter Steueraussetzung verbracht oder gemäß § 4 Abs. 1 und 2 von der Alkoholsteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen aufzugliedern. Von der nach Vornahme dieser Abzüge verbleibenden Alkoholmenge hat der Steuerschuldner die Alkoholsteuer zu berechnen (Selbstberechnung). Der errechnete Steuerbetrag ist bis zum 25. des auf das Entstehen der Steuerschuld zweitfolgenden Kalendermonats bei dem im Abs. 1 angeführten Hauptzollamt zu entrichten. Die Verpflichtung des Inhabers eines Steuerlagers zur Anmeldung besteht auch dann, wenn für die anzumeldenden Alkoholmengen keine Steuer zu entrichten ist.
-(3) Entsteht die Steuerschuld nach § 8 Abs. 1 Z 3 bis 8, so hat der Steuerschuldner die Alkoholmengen binnen einer Woche nach Entstehen der Steuerschuld bei dem Hauptzollamt schriftlich anzumelden, die auf die anzumeldenden Mengen entfallende Steuer selbst zu berechnen und den errechneten Steuerbetrag zu entrichten.
+§ 10. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hat der Steuerschuldner bis zum 25. eines jeden Kalendermonats bei dem Zollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, die Alkoholmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, schriftlich anzumelden. Erzeugnisse, die bis zum Tag der Aufzeichnung (§§ 74 und 76) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
+(2) Der Steuerschuldner hat in der Anmeldung von der anzumeldenden Alkoholmenge jene darin enthaltenen Mengen abzuziehen, die unter Steueraussetzung verbracht oder gemäß § 4 Abs. 1 und 2 von der Alkoholsteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen aufzugliedern. Von der nach Vornahme dieser Abzüge verbleibenden Alkoholmenge hat der Steuerschuldner die Alkoholsteuer zu berechnen (Selbstberechnung). Der errechnete Steuerbetrag ist bis zum 25. des auf das Entstehen der Steuerschuld zweitfolgenden Kalendermonats bei dem im Abs. 1 angeführten Zollamt zu entrichten. Die Verpflichtung des Inhabers eines Steuerlagers zur Anmeldung besteht auch dann, wenn für die anzumeldenden Alkoholmengen keine Steuer zu entrichten ist.
+(3) Entsteht die Steuerschuld nach § 8 Abs. 1 Z 3 bis 8, so hat der Steuerschuldner die Alkoholmengen binnen einer Woche nach Entstehen der Steuerschuld bei dem Zollamt schriftlich anzumelden, die auf die anzumeldenden Mengen entfallende Steuer selbst zu berechnen und den errechneten Steuerbetrag zu entrichten.
 (4) Ein Bescheid nach § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Steuerschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 (5) Der Abfindungsberechtigte (§ 55) hat mindestens fünf Werktage vor Beginn der Herstellung von Alkohol bei dem Zollamt, in dessen Bereich die Herstellung erfolgen soll, eine Abfindungsanmeldung einzubringen. Das Zollamt kann von der Einhaltung dieser Frist absehen, wenn die Anmeldung noch vor Beginn der Herstellung beim zuständigen Zollamt persönlich eingebracht wird. Die Abfindungsanmeldung ist eine Abgabenerklärung.
+(6) Sind amtliche Vordrucke oder Muster für die Anmeldungen vorgesehen, so sind diese zu verwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12055398","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40014279","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Steuerfreie Verwendung**
-**Verwendungsbetrieb, Freischein**
-§ 11. (1) Verwendungsbetriebe im Sinne dieses Bundesgesetzes sind Betriebe, denen nach Abs. 2 die Bewilligung zum unversteuerten Bezug und zur steuerfreien Verwendung von Alkohol erteilt wurde.
-(2) Die Bewilligung zum unversteuerten Bezug und zur steuerfreien Verwendung (Freischein) ist für Alkohol zu erteilen, der für einen im § 4 Abs. 1 Z 1 bis 5 und 8 angeführten Zweck verwendet werden soll.
-(3) Als Inhaber eines Verwendungsbetriebes gilt die Person oder Personenvereinigung, auf deren Namen oder Firma der Freischein (§ 12) lautet.
-(4) Für Verwendungsbetriebe gelten die Bestimmungen der §§ 25, 31 Abs. 5, 32 Abs. 1, 2 und 4, 33 Abs. 1, 3 und 5 und 34 Abs. 1 sinngemäß. Die Betriebsbeschreibung muß nur jene Angaben enthalten, die im Zusammenhang mit der steuerfreien Verwendung des Alkohols stehen.
-(5) Soweit der Inhaber eines offenen Alkohollagers Alkohol auf Grund eines Freischeines steuerfrei nach § 4 Abs. 1 Z 1 bis 5 und 8 verwenden will, sind die Bestimmungen über den Verwendungsbetrieb sinngemäß anzuwenden.
-(6) Freischeine dürfen nur ausgestellt werden
-- 1. mit einer Gültigkeit von höchstens drei Jahren und
-- 2. einem Bezug im Einzelfall von mindestens 25 Raumliter Alkohol.
-(7) Wird in einem Verwendungsbetrieb mit verschiedenen Vergällungsmitteln vergällter Alkohol verwendet, so ist für jeden mit einem bestimmten Vergällungsmittel vergällten Alkohol ein gesonderter Freischein auszustellen. Das gleiche gilt, wenn neben vergälltem auch unvergällter Alkohol bezogen werden soll.
+**Freischein, Verwendungsbetrieb**
+§ 11. (1) Wer Alkohol zu einem im § 4 Abs. 1 Z 1 bis 5 und 8 angeführten Zweck unversteuert beziehen und außerhalb eines Steuerlagers steuerfrei verwenden will, bedarf einer Bewilligung (Freischein).
+(2) Ein Freischein ist auf Antrag des Inhabers des Betriebes, in dem der Alkohol verwendet werden soll (Verwendungsbetrieb) auszustellen, wenn kein Ausschließungsgrund (Abs. 3) vorliegt.
+(3) Freischeine dürfen nicht ausgestellt werden, wenn die bestimmungsgemäße Verwendung des Alkohols durch Überwachungsmaßnahmen des Zollamtes nicht gesichert werden kann oder nur durch umfangreiche oder zeitraubende Maßnahmen gesichert werden könnte.
+(4) Der Antrag auf Ausstellung des Freischeins ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Verwendungsbetrieb befindet. Der Antrag muss alle Angaben über die für die Ausstellung des Freischeins erforderlichen Voraussetzungen enthalten; beizufügen sind die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben, eine Beschreibung des Verwendungsbetriebes und eine Beschreibung der Lagerung, der Verwendung und des Verbrauches von Alkohol im Betrieb. Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Betriebsinhaber aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12053340","since":"1995-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40014284","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**Bezug auf Freischein**
-§ 12. (1) Jeder Bezug von Alkohol auf Grund eines Freischeines ist auf dem Freischein in der Weise zu bestätigen, daß
-- 1. die bezogene Alkoholmenge,
-- 2. der Tag des Bezugs,
-- 3. Name oder Firma und Anschrift desjenigen, von dem der Alkohol bezogen wurde und
-- 4. die jeweils noch zum Bezug verbleibende Alkoholmenge, für die die Steuerbefreiung in Anspruch genommen werden kann,
-ersichtlich ist.
-(2) Der Inhaber des Freischeines hat den Freischein zur Bestätigung vorzulegen
-- 1. bei Bezug aus einem inländischen Steuerlager dem Inhaber des Steuerlagers,
-- 2. bei Bezug aus einem Verwendungsbetrieb dem Inhaber des Verwendungsbetriebes,
-- 3. in allen anderen Fällen dem Hauptzollamt.
+**Freischein, Inhalt**
+§ 12. (1) Im Freischein sind anzugeben:
+- 1. der Name (die Firma) und die Anschrift des zum unversteuerten Bezug und zur steuerfreien Verwendung Berechtigten (Inhaber des Verwendungsbetriebes);
+- 2. die Bezeichnung und die Anschrift des Verwendungsbetriebes;
+- 3. der Zweck, zu dem der Alkohol steuerfrei verwendet werden darf;
+- 4. der Zeitraum, innerhalb dessen Alkohol unversteuert bezogen und steuerfrei verwendet werden darf;
+- 5. wenn der Alkohol vergällt zu verwenden ist, Art und Menge des Vergällungsmittels, das dem Alkohol zugesetzt werden muss.
+(2) Wird in einem Verwendungsbetrieb mit verschiedenen Vergällungsmitteln vergällter Alkohol verwendet, so ist dies im Freischein unter Hinweis auf den entsprechenden Verwendungszweck zu vermerken. Das Gleiche gilt, wenn neben vergälltem auch unvergällter Alkohol verwendet werden darf.
+(3) Auf schriftlichen Antrag des Inhabers eines Verwendungsbetriebes sind amtliche Abschriften des Freischeines auszustellen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12055399","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 13","id":"NOR40014287","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**Bestimmungswidriges Verwenden**
-§ 13. (1) Auf Freischein bezogener Alkohol gilt im Zeitpunkt des Verbrauches oder der Verwendung aus dem Verwendungsbetrieb weggebracht, wenn er
-- 1. im Verwendungsbetrieb verbraucht wird,
-- 2. zu einem anderen Zweck verwendet wird, als im Freischein angegeben.
-(2) Alkohol gilt nicht als bestimmungswidrig verwendet, der
-- 1. im Verwendungsbetrieb bei Untersuchungen verbraucht wird,
-- 2. als Probe in einer Menge bis zu 0,2 Liter im Einzelfall weggebracht wird,
-- 3. von Apotheken und Drogerien an Ärzte, Tierärzte, Dentisten und Hebammen für medizinische Zwecke abgegeben wird,
-- 4. von Apotheken auf Grund ärztlicher Verschreibung abgegeben wird.
+**Freischein, Ergänzung**
+§ 13. (1) Ein Inhaber eines Verwendungsbetriebes, der auf Grund eines Freischeins bezogenen Alkohol zu einem begünstigten Zweck verwenden will, der im Freischein nicht angegeben ist, kann schriftlich beantragen, dass die im Freischein enthaltenen maßgeblichen Angaben ergänzt oder erweitert werden.
+(2) Der Antrag muss eine Beschreibung der beabsichtigten Verwendung des Alkohols sowie die erforderlichen ergänzenden Angaben enthalten.
+(3) Dem Antrag ist stattzugeben, soweit die beabsichtigte Verwendung des Alkohols nach § 4 Abs. 1 Z 1 bis 5 und 8 begünstigt ist und Umstände der im § 11 Abs. 3 bezeichneten Art nicht vorliegen. Wenn dem Antrag stattgegeben wird, sind das Befundprotokoll und der Freischein entsprechend zu ergänzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12053342","since":"1995-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40014289","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**Erlöschen des Freischeines**
-§ 14. (1) Soweit das Recht, Alkohol auf Grund eines Freischeines zu beziehen, nicht ausgeübt wurde, erlischt es durch Zeitablauf.
-(2) Der Inhaber des Freischeines ist verpflichtet, den Freischein innerhalb eines Monats nach Erlöschen dem Hauptzollamt zurückzugeben.
+**Freischein, Verpflichtungen**
+§ 14. (1) Der Lieferant darf Alkohol nur dann unversteuert abgeben, wenn im Zeitpunkt der Abgabe ein gültiger Freischein des Empfängers vorliegt.
+(2) Der Lieferant hat in seinen Aufzeichnungen die Menge des Alkohols, seinen Verwendungszweck unter Hinweis auf das eingesetzte Vergällungsmittel sowie den Tag der Abgabe, den Namen (Firma) und die Anschrift des Inhabers des Freischeins und die genaue Bezeichnung des Freischeins aufzunehmen.
+(3) Soll Alkohol im Anschluss an die Einfuhr oder ein Verfahren nach Art. 82 oder 84 des Zollkodex (§ 42 Abs. 2) in einen Verwendungsbetrieb verbracht werden, hat der Anmelder (§ 38 Abs. 2) dies schriftlich beim Zollamt zu beantragen. Dem Antrag ist der Freischein beizufügen.
+(4) Der Inhaber des Freischeins hat den Alkohol unverzüglich in seinen Betrieb aufzunehmen. Er darf nur zu dem im Freischein genannten Zweck verwendet werden.
+(5) Wird auf Grund eines Freischeins bezogener Alkohol zu einem im Freischein nicht angegebenen Zweck verwendet, liegt ein Wegbringen aus dem Verwendungsbetrieb vor. Dies gilt nicht für Alkohol, der
+- 1. in einem Verwendungsbetrieb bei Untersuchungen verbraucht wird, die mit einem begünstigten Verwendungszweck zusammenhängen,
+- 2. als Probe in einer Menge bis zu 0,2 Liter im Einzelfall weggebracht wird,
+- 3. in Kleinmengen von Apotheken und Drogerien an Ärzte, Tierärzte, Dentisten und Hebammen für medizinische Zwecke abgegeben wird,
+- 4. in Kleinmengen von Apotheken auf Grund ärztlicher Verschreibung abgegeben wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12053343","since":"1995-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40014290","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**Abweichende Verwendung**
-§ 15. Das Hauptzollamt kann dem Inhaber eines Freischeines über schriftlichen Antrag gestatten, Alkohol an einen anderen Inhaber eines Freischeines abzugeben. Geht Alkohol im Verwendungsbetrieb unter, hat der Inhaber des Freischeines dies unverzüglich anzuzeigen. Solcher Alkohol gilt nicht als weggebracht.
+§ 15. (1) Der Inhaber des Verwendungsbetriebes ist verpflichtet, dem im § 11 Abs. 4 genannten Zollamt jede Änderung der in den eingereichten Beschreibungen oder im Befundprotokoll angegebenen Verhältnisse anzuzeigen.
+(2) Die Anzeigen sind binnen drei Tagen, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich zu erstatten. Das Befundprotokoll ist, soweit erforderlich, zu ergänzen.
+(3) Der Inhaber des Verwendungsbetriebes ist verpflichtet, den Freischein und die amtlichen Abschriften des Freischeins binnen zwei Wochen nach dem Ende des darin angegebenen Zeitraumes dem Zollamt zurückzugeben. Wenn das Recht, Alkohol auf Grund eines Freischeins unversteuert zu beziehen, schon vor dem Ende des im Freischein angegebenen Zeitraumes erloschen ist, so ist dieser binnen zwei Wochen, gerechnet vom Zeitpunkt des Erlöschens, zurückzugeben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12055400","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 16","id":"NOR40014292","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**Betriebseinstellung**
-§ 16. (1) Erlischt das Recht, Alkohol auf Grund eines Freischeines zu beziehen, so ist unverzüglich die im Betrieb vorhandene Alkoholmenge durch eine körperliche Bestandsaufnahme zu ermitteln und eine Abrechnung vorzunehmen. § 80 Abs. 3 gilt sinngemäß.
-(2) Im Betrieb vorhandene Alkoholmengen und Fehlmengen, die den zulässigen Schwund überschreiten, gelten als im Zeitpunkt des Erlöschens des Rechtes aus dem Verwendungsbetrieb weggebracht. Der zulässige Schwund ist unter sinngemäßer Anwendung des § 81 Abs. 3 und 4 zu ermitteln.
-(3) Alkohol, der auf Grund eines Freischeines bezogen wird, nachdem das Recht, Alkohol auf Grund dieses Freischeines zu beziehen anders als durch Zeitablauf erloschen ist, gilt als im Zeitpunkt des Bezuges aus dem Verwendungsbetrieb weggebracht.
+**Freischein, Erlöschen**
+§ 16. (1) Für das Erlöschen des Freischeins gilt § 25 Abs. 1, Abs. 2 Z 1 und 5 und Abs. 3 sinngemäß. Weiters ist der Freischein zu widerrufen, wenn innerhalb eines Zeitraumes von drei Jahren kein Alkohol bezogen oder innerhalb eines Zeitraumes von einem Jahr keine im Freischein angeführte Verwendung von Alkohol vorgenommen wurde.
+(2) Liegt im Zeitpunkt der Abgabe kein gültiger Freischein des Empfängers mehr vor, entsteht die Steuerschuld auch für den Inhaber des erloschenen Freischeins.
+(3) Auf Grund eines Freischeins bezogener Alkohol, der sich im Verwendungsbetrieb befindet, gilt als in dem Zeitpunkt aus dem Betrieb weggebracht, in dem der Freischein erloschen ist, soweit er nicht binnen zwei Wochen nach dem Erlöschen in einem anderen Verwendungsbetrieb oder Alkohollager aufgenommen wird.
+(4) Das Zollamt kann dem Inhaber eines Freischeins über schriftlichen Antrag gestatten, Alkohol an einen anderen Inhaber eines Freischeins oder ein Alkohollager abzugeben. Für Alkohol, der im Verwendungsbetrieb untergeht oder unter amtlicher Überwachung vernichtet wird, gilt § 82 sinngemäß. Solcher Alkohol gilt nicht als weggebracht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12053345","since":"1995-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40014294","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Vergällung**
 § 17. (1) Alkohol, der gemäß § 4 Abs. 1 Z 2, 4, 5 und 8 genannten Zwecke verwendet werden soll, ist nach Maßgabe der Abs. 2 bis 5 zum menschlichen Genuß unbrauchbar zu machen (Vergällung).
-(2) Für Alkohol, der nicht vergällt bezogen wird, hat der Inhaber eines Freischeines, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Vergällung unverzüglich im Anschluß an die Aufnahme in den Betrieb, unter Angabe des Vergällungsmittels und der zu vergällenden Alkoholmenge, beim Hauptzollamt zu beantragen. Das Hauptzollamt kann zusätzliche Angaben verlangen: Der Inhaber des Freischeines hat die für die Vergällung notwendigen Geräte sowie das Vergällungsmittel bereitzuhalten und auf Verlangen des Zollamts diesem Proben des Vergällungsmittels und des vergällten Alkohols unentgeltlich für Untersuchungszwecke zu überlassen.
-(3) Das Hauptzollamt kann dem Inhaber eines Alkohollagers auf schriftlichen Antrag bewilligen, bestimmte Vergällungen selbst durchzuführen. Das Hauptzollamt kann besondere Überwachungsmaßnahmen anordnen. Es kann die amtliche Vergällung nach Abs. 2 anordnen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Abs. 2 letzter Halbsatz gilt sinngemäß.
+(2) Für Alkohol, der nicht vergällt bezogen wird, hat der Inhaber eines Freischeines, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Vergällung unverzüglich im Anschluß an die Aufnahme in den Betrieb, unter Angabe des Vergällungsmittels und der zu vergällenden Alkoholmenge, beim Zollamt zu beantragen. Das Zollamt kann zusätzliche Angaben verlangen: Der Inhaber des Freischeines hat die für die Vergällung notwendigen Geräte sowie das Vergällungsmittel bereitzuhalten und auf Verlangen des Zollamts diesem Proben des Vergällungsmittels und des vergällten Alkohols unentgeltlich für Untersuchungszwecke zu überlassen.
+(3) Das Zollamt kann dem Inhaber eines Alkohollagers auf schriftlichen Antrag bewilligen, bestimmte Vergällungen selbst durchzuführen. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen. Es kann die amtliche Vergällung nach Abs. 2 anordnen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Abs. 2 letzter Halbsatz gilt sinngemäß.
 (4) Der Bundesminister für Finanzen hat unter Bedachtnahme auf die Sicherung des Steueraufkommens, des Gesundheitsschutzes, die Verwendungszwecke für Erzeugnisse und die für Vergällungsmittel in anderen Mitgliedstaaten geltenden Vorschriften durch Verordnung zu bestimmen,
 - 1. in welcher Weise Vergällungen vorzunehmen sind und
 - 2. welche Mindestmengen an Vergällungsmitteln zur vollständigen Vergällung von 100 l A zugelassen werden.
@@ -271,8 +267,7 @@ Säure
 f) kosmetischen Mitteln oder 0,5 Kilogramm
 Mitteln zur Phthalsäurediethylester oder
 Geruchsverbesserung 0,5 Kilogramm Thymol
-g) Arzneimittel für den 1,0 Kilogramm Kampfer oder
-äußerlichen Gebrauch 0,5 Kilogramm Thymol
+g) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000)
 3. zu Reinigungs- und 2,0 Liter Toluol oder
 Desinfektionszwecken, sofern 1,0 Liter Petroleumbenzin
 keine Heilwirkung beabsichtigt oder 1,0 Liter Karbolsäure
@@ -280,8 +275,8 @@ ist, und anderen gewerblichen
 Zwecken
 (6) Sind die im Abs. 5 zugelassenen Vergällungsmittel im Einzelfall nach den Anforderungen des Inhabers eines Freischeines ungeeignet, kann der Bundesminister für Finanzen auf schriftlichen Antrag andere Vergällungsmittel mit Bescheid zulassen oder besondere Überwachungsmaßnahmen anordnen, wenn Gründe der Sicherung des Steueraufkommens oder des Gesundheitsschutzes nicht entgegenstehen.
 (7) Soll Alkohol aus Mitgliedstaaten oder aus Drittländern bezogen werden, dem ein im Steuergebiet nicht zugelassenes Vergällungsmittel zugesetzt ist, gilt Abs. 6 sinngemäß.
-(8) Es ist verboten, einem vergällten Alkohol das Vergällungsmittel ganz oder teilweise zu entziehen oder dem Alkohol Stoffe beizufügen, die die Wirkung des Vergällungsmittels beeinträchtigen. Wird bei einem wiederholten Einsatz von Alkohol im Produktionsprozeß die Wirkung des Vergällungsmittels gemindert, ist er erneut zu vergällen. Das Hauptzollamt kann Ausnahmen zulassen, wenn steuerliche Belange nicht beeinträchtigt werden.
-(9) Will der Inhaber eines Freischeines Waren herstellen, die keinen Alkohol enthalten und Ist eine Vergällung nicht möglich, kann das Hauptzollamt mit Zustimmung des Bundesministers für Finanzen auf Antrag von einer Vergällung absehen.
+(8) Es ist verboten, einem vergällten Alkohol das Vergällungsmittel ganz oder teilweise zu entziehen oder dem Alkohol Stoffe beizufügen, die die Wirkung des Vergällungsmittels beeinträchtigen. Wird bei einem wiederholten Einsatz von Alkohol im Produktionsprozeß die Wirkung des Vergällungsmittels gemindert, ist er erneut zu vergällen. Das Zollamt kann Ausnahmen zulassen, wenn steuerliche Belange nicht beeinträchtigt werden.
+(9) Will der Inhaber eines Freischeines Waren herstellen, die keinen Alkohol enthalten und Ist eine Vergällung nicht möglich, kann das Zollamt mit Zustimmung des Bundesministers für Finanzen auf Antrag von einer Vergällung absehen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12053346","since":"1995-01-01"} -->
@@ -303,19 +298,19 @@ soweit diesen eine Bewilligung gemäß § 20 Abs. 3 oder 31 Abs. 5 erteilt worde
 (3) Abs. 1 Z 2 gilt nicht für Alkohol gemäß § 2 Abs. 2 Z 2 und vollständig vergällten Alkohol.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12055401","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 20","id":"NOR40014295","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verschlußbrennereien**
 § 20. (1) Verschlußbrennereien im Sinne dieses Bundesgesetzes sind Teile von Betrieben, in welchen auf verschlußsicher eingerichteten Herstellungsanlagen (§ 28) unter Steueraussetzung Alkohol durch Destillation oder andere Verfahren gewonnen, gereinigt und anschließend einer üblichen Lagerbehandlung unterzogen werden kann. Gewinnen von Alkohol ist die Herstellung von Alkohol aus Waren, die nicht Alkohol sind. Reinigen ist das Ausscheiden von Wasser und Gärungsnebenbestandteilen.
 (2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist es verboten, Alkohol außerhalb einer Verschlußbrennerei herzustellen. Das Verbringen oder das Verbringen lassen von Alkohol, der in einer Verschlußbrennerei mit einer Jahreserzeugung bis zu 400 l A hergestellt worden ist, außerhalb des Steuergebietes durch den Inhaber der Verschlußbrennerei ist verboten.
-(3) Wer Alkohol gewerblich unter Steueraussetzung herstellen will, bedarf einer Bewilligung (Betriebsbewilligung für eine Verschlußbrennerei). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen, kein Ausschließungsgrund (§ 21 Abs. 5) vorliegt und eine verschlußsicher eingerichtete Herstellungsanlage im Betrieb vorhanden ist. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Hauptzollamt auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
+(3) Wer Alkohol gewerblich unter Steueraussetzung herstellen will, bedarf einer Bewilligung (Betriebsbewilligung für eine Verschlußbrennerei). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen, kein Ausschließungsgrund (§ 21 Abs. 5) vorliegt und eine verschlußsicher eingerichtete Herstellungsanlage im Betrieb vorhanden ist. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Zollamt auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
 (4) Als Inhaber der Verschlußbrennerei gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Betriebsbewilligung lautet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12053349","since":"1995-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40014296","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Errichten und Betreiben von Verschlußbrennereien**
-§ 21. (1) Der Antrag auf Erteilung einer Betriebsbewilligung ist bei dem Hauptzollamt schriftlich einzubringen, in dessen Bereich sich der Betrieb befindet. Der Antrag hat zu enthalten:
+§ 21. (1) Der Antrag auf Erteilung einer Betriebsbewilligung ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Betrieb befindet. Der Antrag hat zu enthalten:
 - 1. den Namen oder die Firma und die Anschrift des Antragstellers,
 - 2. den Standort der Verschlußbrennerei und deren örtliche Begrenzung,
 - 3. die Erklärung über Art und Umfang der Alkoholherstellung in der Verschlußbrennerei,
@@ -327,35 +322,34 @@ soweit diesen eine Bewilligung gemäß § 20 Abs. 3 oder 31 Abs. 5 erteilt worde
 - 2. ein Grund- und Aufriß und eine Beschreibung jeder Herstellungsanlage,
 - 3. eine Beschreibung des Herstellungsverfahrens und der Lagerbehandlung,
 - 4. die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben.
-(3) Das Hauptzollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. An der Überprüfung hat, soweit erforderlich, ein gemäß § 90 bestellter Prüfer mitzuwirken. Das Hauptzollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raum- und Anlagensicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind und die Herstellungsanlage den Erfordernissen des § 28 Abs. 2 entspricht. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebes anzugeben. In der Betriebsbewilligung sind anzugeben:
+(3) Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. An der Überprüfung hat, soweit erforderlich, ein gemäß § 90 bestellter Prüfer mitzuwirken. Das Zollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raum- und Anlagensicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind und die Herstellungsanlage den Erfordernissen des § 28 Abs. 2 entspricht. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebes anzugeben. In der Betriebsbewilligung sind anzugeben:
 - 1. der Standort und die örtliche Begrenzung der Verschlußbrennerei,
 - 2. Art und Beschaffenheit jeder Vorrichtung zum Gewinnen und Reinigen von Alkohol,
 - 3. die zulässige Alkoholherstellung auf jeder Vorrichtung,
 - 4. Art und Umfang der zugelassenen Lagerbehandlung,
 - 5. die vorgenommenen Sicherungsmaßnahmen.
-(4) Das Hauptzollamt hat ein Verschlußverzeichnis zu führen, in dem Ort und Anzahl der angelegten Verschlüsse festzuhalten sind. Das Verschlußverzeichnis gilt als Teil des Befundprotokolls.
+(4) Das Zollamt hat ein Verschlußverzeichnis zu führen, in dem Ort und Anzahl der angelegten Verschlüsse festzuhalten sind. Das Verschlußverzeichnis gilt als Teil des Befundprotokolls.
 (5) Eine Bewilligung darf nicht erteilt werden, wenn
 - 1. im Betrieb Einrichtungen, die für die Ausübung der Zollaufsicht notwendig sind, nicht vorhanden sind oder
 - 2. im Betrieb Einrichtungen vorhanden sind, die die Zollaufsicht erschweren oder verhindern.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12053350","since":"1995-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40014297","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 22. (1) Beantragt der Inhaber einer Verschlußbrennerei
 - 1. die örtliche Begrenzung der Verschlußbrennerei zu ändern oder
 - 2. die Beschreibung der Herstellungsanlage den bei einer Reparatur oder bei einem Umbau geschaffenen Verhältnissen anzupassen oder
 - 3. die Alkoholherstellung oder Art und Umfang der Lagerbehandlung abzuändern,
 gelten die §§ 20 und 21 sinngemäß.
-Das Hauptzollamt hat einen die Betriebsbewilligung ändernden Bescheid
-zu erlassen.
-(2) Der Inhaber der Verschlußbrennerei ist verpflichtet, dem Hauptzollamt andere als im Abs. 1 bezeichnete Änderungen der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse unverzüglich anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ändern.
+Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
+(2) Der Inhaber der Verschlußbrennerei ist verpflichtet, dem Zollamt andere als im Abs. 1 bezeichnete Änderungen der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse unverzüglich anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ändern.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12053351","since":"1995-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40014299","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 23. (1) Der Inhaber einer Verschlußbrennerei ist verpflichtet, dem Hauptzollamt den Zeitpunkt der ersten Aufnahme der Herstellung von Alkohol beziehungsweise Reinigens von Alkohol, jede länger als einen Monat dauernde Einstellung und den Zeitpunkt der Wiederaufnahme der Herstellung von Alkohol anzuzeigen. Die Anzeigen über die Aufnahme der Herstellung von Alkohol sind mindestens eine Woche im voraus, die anderen innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich zu erstatten.
-(2) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung die Herstellung von Alkohol aus einem Gemisch von Alkohol und vergorenen Stoffen bewilligt wurde, hat mindestens eine Woche vor der Aufnahme der Herstellung von Alkohol diese dem Hauptzollamt schriftlich anzuzeigen. In der Anzeige ist der Zeitpunkt der Aufnahme der Herstellung von Alkohol, die Alkoholmenge und die Menge an vergorenen Stoffen anzugeben. Das Hauptzollamt kann besondere Überwachungsmaßnahmen anordnen.
-(3) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung das wiederholte Reinigen von Alkohol oder das Reinigen von in die Verschlußbrennerei aufgenommenen Alkohol bewilligt wurde, hat mindestens eine Woche vor der Aufnahme des Reinigens den Zeitpunkt der Aufnahme des Reinigens und die Alkoholmenge, die gereinigt werden soll, dem Hauptzollamt schriftlich anzuzeigen. Das Hauptzollamt kann besondere Überwachungsmaßnahmen anordnen.
+§ 23. (1) Der Inhaber einer Verschlußbrennerei ist verpflichtet, dem Zollamt den Zeitpunkt der ersten Aufnahme der Herstellung von Alkohol beziehungsweise Reinigens von Alkohol, jede länger als einen Monat dauernde Einstellung und den Zeitpunkt der Wiederaufnahme der Herstellung von Alkohol anzuzeigen. Die Anzeigen über die Aufnahme der Herstellung von Alkohol sind mindestens eine Woche im voraus, die anderen innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich zu erstatten.
+(2) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung die Herstellung von Alkohol aus einem Gemisch von Alkohol und vergorenen Stoffen bewilligt wurde, hat mindestens eine Woche vor der Aufnahme der Herstellung von Alkohol diese dem Zollamt schriftlich anzuzeigen. In der Anzeige ist der Zeitpunkt der Aufnahme der Herstellung von Alkohol, die Alkoholmenge und die Menge an vergorenen Stoffen anzugeben. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen.
+(3) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung das wiederholte Reinigen von Alkohol oder das Reinigen von in die Verschlußbrennerei aufgenommenen Alkohol bewilligt wurde, hat mindestens eine Woche vor der Aufnahme des Reinigens den Zeitpunkt der Aufnahme des Reinigens und die Alkoholmenge, die gereinigt werden soll, dem Zollamt schriftlich anzuzeigen. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen.
 (4) Wird Alkohol durch Destillation hergestellt, so gilt als Aufnahme der Herstellung von Alkohol der Beginn des ersten Abtriebes. Wird Alkohol auf andere Weise als durch Destillation hergestellt, so hat der Bundesminister für Finanzen unter Berücksichtigung der zum Gewinnen von Alkohol verwendeten Waren und der hiebei angewandten Verfahren, allgemein durch Verordnung oder im Einzelfall durch Bescheid den Zeitpunkt zu bestimmen, der als Aufnahme der Herstellung von Alkohol anzusehen ist.
 (5) In der Verordnung oder in dem Bescheid werden bestimmt:
 - 1. unter Verwendung der Begriffe der Kombinierten Nomenklatur die Bezeichnung der Waren, aus denen Alkohol hergestellt werden soll,
@@ -363,13 +357,13 @@ zu erlassen.
 - 3. der Zeitpunkt, der als Aufnahme der Herstellung von Alkohol anzusehen ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12053352","since":"1995-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40014301","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 24. (1) Soll die Herstellungsanlage einer Verschlußbrennerei gereinigt, repariert oder umgebaut werden, so hat das Hauptzollamt auf Antrag des Inhabers zu mit ihm zu vereinbarenden Zeiten die für die Raum- oder Anlagensicherung angebrachten amtlichen Verschlüsse abzunehmen und nach Beendigung der Arbeiten wieder anzulegen. Die Kosten der Amtshandlungen hat der Inhaber der Verschlußbrennerei zu tragen.
+§ 24. (1) Soll die Herstellungsanlage einer Verschlußbrennerei gereinigt, repariert oder umgebaut werden, so hat das Zollamt auf Antrag des Inhabers zu mit ihm zu vereinbarenden Zeiten die für die Raum- oder Anlagensicherung angebrachten amtlichen Verschlüsse abzunehmen und nach Beendigung der Arbeiten wieder anzulegen. Die Kosten der Amtshandlungen hat der Inhaber der Verschlußbrennerei zu tragen.
 (2) In der Zeit, während der die Herstellungsanlage nicht verschlußsicher eingerichtet ist, ruht das Recht, die Verschlußbrennerei zu betreiben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12055402","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 25","id":"NOR40014302","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Erlöschen der Betriebsbewilligung**
 § 25. (1) Das Recht, eine Verschlußbrennerei zu betreiben, erlischt
@@ -382,16 +376,16 @@ zu erlassen.
 (2) Die Betriebsbewilligung ist zu widerrufen, wenn
 - 1. nachträglich Tatsachen eingetreten sind, bei deren Vorliegen im Zeitpunkt der Erteilung der Betriebsbewilligung der Antrag abzuweisen gewesen wäre und das Recht, die Verschlußbrennerei zu betreiben, nicht bereits kraft Gesetzes erloschen ist,
 - 2. in der Verschlußbrennerei über einen Zeitraum von mehr als zwei Jahren kein Alkohol gewonnen wurde,
-- 3. eine andere als im Abs. 1 Z 6 bezeichnete Änderung der Herstellungsanlage eingetreten ist und der Inhaber der Verschlußbrennerei es unterlassen hat, innerhalb einer von dem Hauptzollamt bestimmten angemessenen Frist den dem Befundprotokoll entsprechenden Zustand herzustellen,
+- 3. eine andere als im Abs. 1 Z 6 bezeichnete Änderung der Herstellungsanlage eingetreten ist und der Inhaber der Verschlußbrennerei es unterlassen hat, innerhalb einer von dem Zollamt bestimmten angemessenen Frist den dem Befundprotokoll entsprechenden Zustand herzustellen,
 - 4. den in der Betriebsbewilligung getroffenen Anordnungen nicht entsprochen wird,
 - 5. Tatsachen die Annahme rechtfertigen, daß der Eingang der Steuer für den hergestellten Alkohol gefährdet ist, es sei denn, es wird eine entsprechende Sicherheit geleistet.
 (3) Wenn eine Betriebsbewilligung auf Grund anderer Abgabenvorschriften zurückgenommen oder aufgehoben wird, sind die Bestimmungen über den Widerruf (Abs. 2) sinngemäß anzuwenden. Die Zurücknahme oder Aufhebung einer Betriebsbewilligung darf nicht mit rückwirkender Kraft ausgesprochen werden.
 (4) Alkohol, der sich im Zeitpunkt des Erlöschens des Rechtes zur Führung des Herstellungsbetriebes im Betrieb befindet, gilt als im Zeitpunkt des Erlöschens als in den freien Verkehr entnommen, soweit er nicht binnen zwei Wochen nach dem Erlöschen in ein anderes Steuerlager aufgenommen wird.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12053354","since":"1995-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40014303","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 26. Ist das Recht, eine Verschlußbrennerei zu betreiben, gemäß § 25 Abs. 1 Z 4 bis 6 erloschen, so hat das Hauptzollamt, soweit dies erforderlich ist, um einen nicht wiedergutzumachenden Schaden abzuwenden, auf Antrag des Betriebsinhabers oder dessen Rechtsnachfolgers zu gestatten, daß Alkohol innerhalb einer vom Hauptzollamt festgesetzten angemessenen Frist hergestellt wird, wenn ein Ausschließungsgrund des § 21 Abs. 5 nicht vorliegt und der Antragsteller sich verpflichtet, den hergestellten Alkohol aufzubewahren und zur Alkoholfeststellung (§ 79) vorzuführen. Soweit der Antragsteller diese Verpflichtung erfüllt, ist der hergestellte Alkohol so zu behandeln, als wäre er vor Erlöschen der Betriebsbewilligung hergestellt worden. Das Hauptzollamt kann besondere Überwachungsmaßnahmen anordnen. Die Herstellung des Alkohols ist vom Hauptzollamt zu überwachen, es sei denn, es wird eine Sicherheit geleistet, welche der auf die voraussichtlich hergestellte Alkoholmenge entfallende Steuer entspricht. Die Kosten der Überwachung hat der Antragsteller zu tragen.
+§ 26. Ist das Recht, eine Verschlußbrennerei zu betreiben, gemäß § 25 Abs. 1 Z 4 bis 6 erloschen, so hat das Zollamt, soweit dies erforderlich ist, um einen nicht wiedergutzumachenden Schaden abzuwenden, auf Antrag des Betriebsinhabers oder dessen Rechtsnachfolgers zu gestatten, daß Alkohol innerhalb einer vom Zollamt festgesetzten angemessenen Frist hergestellt wird, wenn ein Ausschließungsgrund des § 21 Abs. 5 nicht vorliegt und der Antragsteller sich verpflichtet, den hergestellten Alkohol aufzubewahren und zur Alkoholfeststellung (§ 79) vorzuführen. Soweit der Antragsteller diese Verpflichtung erfüllt, ist der hergestellte Alkohol so zu behandeln, als wäre er vor Erlöschen der Betriebsbewilligung hergestellt worden. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen. Die Herstellung des Alkohols ist vom Zollamt zu überwachen, es sei denn, es wird eine Sicherheit geleistet, welche der auf die voraussichtlich hergestellte Alkoholmenge entfallende Steuer entspricht. Die Kosten der Überwachung hat der Antragsteller zu tragen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12053355","since":"1995-01-01"} -->
@@ -399,7 +393,7 @@ zu erlassen.
 § 27. Befinden sich in einer Verschlußbrennerei mehrere voneinander unabhängige verschlußsicher eingerichtete Herstellungsanlagen, so gelten § 25 Abs. 1 Z 1 bis 3, Abs. 2 und § 26 sinngemäß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12055403","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 28","id":"NOR40014305","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Herstellungsanlage**
 § 28. (1) Eine Herstellungsanlage umfaßt die Vorrichtungen zum Gewinnen und Reinigen von Alkohol, mindestens einen Spirituskontrollmeßapparat oder ein Sammelgefäß und die Rohrleitungen, die diese Teile verbinden. Als Vorrichtungen zur Herstellung von Alkohol gelten auch Behälter, in denen Alkohol während des Herstellungsverfahrens in einem den Betriebsbedürfnissen entsprechenden Ausmaß aufbewahrt wird.
@@ -409,7 +403,7 @@ zu erlassen.
 (3) Raumsicherung ist gegeben, wenn sich die Herstellungsanlage in einem unter amtlichem Verschluß stehenden Raum befindet und der Zutritt oder ein anderer Zugriff als zu ihrer Bedienung erforderlich, ohne Verletzung des Verschlusses oder eine leicht wahrnehmbare Beschädigung des Raumes nicht möglich ist.
 (4) Anlagensicherung ist gegeben, wenn alle Teile der Herstellungsanlage, die ohne erheblichen Aufwand entfernt oder geöffnet werden können, sodaß unmittelbar oder mit Einsatz einfacher Mittel eine Entnahme von Alkohol möglich ist, oder bei denen eine Entnahme von Alkohol leicht verhehlt werden kann, durch amtliche Verschlüsse, die an den Teilen selbst oder an Umschließungen angelegt sind, wirksam gegen eine Veränderung gesichert sind.
 (5) Die verschlußsichere Einrichtung einer Herstellungsanlage wird dadurch nicht berührt, daß wegen technischer Erfordernisse oder auf Grund von Sicherheitsvorkehrungen Alkohol in geringen Mengen austreten kann, wenn alle vertretbaren Vorkehrungen getroffen sind, um ein Austreten oder Auffangen des ausgetretenen Alkohols oder eine Entnahme von Alkohol zu erschweren. Es ist zulässig, zur Entnahme von Alkoholproben Probenmeßhähne einzuschalten.
-(6) Das Hauptzollamt kann in Einzelfällen von einer Anlagensicherung gemäß Abs. 4 auf schriftlichen Antrag des Inhabers der Verschlußbrennerei mit Bescheid absehen, soweit Steuerbelange dadurch nicht beeinträchtigt werden und die Herstellungsanlage zur Erprobung, für Unterrichtszwecke oder vorübergehend mit eingeschränkter Anlagensicherung betrieben werden soll.
+(6) Das Zollamt kann in Einzelfällen von einer Anlagensicherung gemäß Abs. 4 auf schriftlichen Antrag des Inhabers der Verschlußbrennerei mit Bescheid absehen, soweit Steuerbelange dadurch nicht beeinträchtigt werden und die Herstellungsanlage zur Erprobung, für Unterrichtszwecke oder vorübergehend mit eingeschränkter Anlagensicherung betrieben werden soll.
 (7) Der Bundesminister für Finanzen hat durch Verordnung die Formen des amtlichen Verschlusses und die für Raum- und Anlagensicherung maßgeblichen Erfordernisse zu bestimmen.
 
 ## § 29
@@ -428,7 +422,7 @@ zu erlassen.
 (2) Die Verwendung von Sammelgefäßen ist zu gestatten, wenn nur unter erheblichen Kosten ein Spirituskontrollmeßapparat installiert werden kann, sofern die Gefäße die Alkoholmenge fassen, die in der Verschlußbrennerei innerhalb eines Kalendermonats gewonnen werden kann. Die Finanzlandesdirektion, in deren Bereich der Betrieb gelegen ist, dessen Herstellungsanlage verschlußsicher eingerichtet werden soll, kann die Verwendung von Sammelgefäßen mit kleinerem Rauminhalt zulassen, wenn dies mit dem Umfang des Brennereibetriebes und mit den Grundsätzen einer sparsamen Verwaltung vereinbar ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12055405","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40014306","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Alkohollager**
 § 31. (1) Alkohollager im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe oder Teile von betrieben, in denen unter Steueraussetzung
@@ -449,15 +443,15 @@ zu erlassen.
 (4) Es ist zulässig, nachweislich auf Grund einer Abfindungsanmeldung hergestellten Alkohol in ein Alkohollager aufzunehmen und bei der Aufnahme bis zur Höhe der eingebrachten Alkoholmenge steuerfrei aus dem Alkohollager wegzubringen, wenn
 - 1. der aufgenommene Alkohol im Alkohollager Alkohol aus Stein- oder Kernobst aus einer Verschlußbrennerei desselben Inhabers beigesetzt wird und
 - 2. der Anteil des beigesetzten Alkohols 25 Hundertteile nicht übersteigt.
-(5) Wer Erzeugnisse gewerblich unter Steueraussetzung lagern, reinigen, bearbeiten, verarbeiten oder vergällen will, bedarf einer Bewilligung (Lagerbewilligung). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen, für offene Alkohollager Sicherheit gemäß § 33 Abs. 2 leisten, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und kein Ausschließungsgrund (§ 33 Abs. 5) vorliegt. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Hauptzollamt auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
-(6) Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen kann das Hauptzollamt in Einzelfällen, in denen Erzeugnisse ausschließlich verarbeitet werden und der voraussichtliche jährliche Lagerumschlag weniger als 500 l A beträgt, auf Antrag ein offenes Alkohollager zulassen, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
+(5) Wer Erzeugnisse gewerblich unter Steueraussetzung lagern, reinigen, bearbeiten, verarbeiten oder vergällen will, bedarf einer Bewilligung (Lagerbewilligung). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen, für offene Alkohollager Sicherheit gemäß § 33 Abs. 2 leisten, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und kein Ausschließungsgrund (§ 33 Abs. 5) vorliegt. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Zollamt auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
+(6) Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen kann das Zollamt in Einzelfällen, in denen Erzeugnisse ausschließlich verarbeitet werden und der voraussichtliche jährliche Lagerumschlag weniger als 500 l A beträgt, auf Antrag ein offenes Alkohollager zulassen, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 (7) Als Inhaber des Alkohollagers gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Lagerbewilligung lautet.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12053360","since":"1995-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40014308","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Errichten von Alkohollagern**
-§ 32. (1) Der Antrag auf Erteilung einer Lagerbewilligung ist bei dem Hauptzollamt, in dessen Bereich sich der Betrieb befindet, schriftlich einzubringen. Der Antrag hat zu enthalten:
+§ 32. (1) Der Antrag auf Erteilung einer Lagerbewilligung ist bei dem Zollamt, in dessen Bereich sich der Betrieb befindet, schriftlich einzubringen. Der Antrag hat zu enthalten:
 - 1. den Namen oder die Firma und die Anschrift des Antragstellers,
 - 2. den Standort des Lagers und dessen örtliche Begrenzung,
 - 3. die Art des Lagers,
@@ -485,17 +479,17 @@ zu erlassen.
 - 2. der zum Lagern von Alkohol bestimmte Raum unter amtlichem Verschluß steht und der Zutritt oder ein anderer Zugriff auf dem im Lager befindlichen Alkohol ohne Verletzung des Verschlusses oder eine leicht wahrnehmbare Beschädigung des Raumes nicht möglich ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12055406","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 33","id":"NOR40014326","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 33. (1) Das Hauptzollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebes anzugeben.
-(2) Vor Erteilung der Lagerbewilligung ist Sicherheit in Höhe der Alkoholsteuer zu leisten, die voraussichtlich auf während eines Kalendermonats aus dem offenen Alkohollager weggebrachte und im Lager zum Verbrauch entnommene Erzeugnisse entfällt. Die Höhe der Sicherheitsleistung ist nach angemessener Zeit zu überprüfen und gegebenenfalls anzupassen. Das Zollamt kann auf Antrag die Höhe der Sicherheit bis zu einem Betrag in Höhe der Alkoholsteuer, die voraussichtlich auf während eines Kalendermonats für aus dem Alkohollager in den freien Verkehr entnommene Erzeugnisse entsteht, einschränken, wenn dieser Betrag den nach den Bestimmungen des ersten Satzes ermittelten Betrag wesentlich unterschreitet und wenn der zur Leistung der Sicherheit Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Alkoholsteuer hinweisen.
+§ 33. (1) Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebes anzugeben.
+(2) Vor Erteilung der Lagerbewilligung ist Sicherheit in Höhe der Alkoholsteuer zu leisten, die voraussichtlich auf während eines Kalendermonats aus dem offenen Alkohollager weggebrachte und im Lager zum Verbrauch entnommene Erzeugnisse entfällt. Die Höhe der Sicherheitsleistung ist nach angemessener Zeit zu überprüfen und gegebenenfalls anzupassen. Das Zollamt kann auf Antrag die Höhe der Sicherheit bis zu einem Betrag in Höhe der Alkoholsteuer, die voraussichtlich während eines Kalendermonats für aus dem Alkohollager in den freien Verkehr entnommene Erzeugnisse entsteht, einschränken, wenn dieser Betrag den nach den Bestimmungen des ersten Satzes ermittelten Betrag wesentlich unterschreitet und wenn der zur Leistung der Sicherheit Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Alkoholsteuer hinweisen. Bei Vorliegen dieser Voraussetzungen kann das Zollamt weiters in Fällen, in denen in einzelnen Kalendermonaten die Höhe der Sicherheit den monatlichen Durchschnittswert eines Kalenderjahres wesentlich überschreitet, auf Antrag zulassen, dass die Sicherheit unter Zugrundelegung dieses Durchschnittswertes bemessen wird.
 (3) In der Lagerbewilligung sind anzugeben:
 - 1. die Art der Lagerbewilligung,
 - 2. der Standort und die örtliche Begrenzung des Lagers,
 - 3. die zulässigen Lagerwaren,
 - 4. das zulässige Reinigen von Alkohol auf jeder Vorrichtung,
 - 5. Art und Umfang der zugelassenen Lagerbehandlung.
-(4) Wird eine Lagerbewilligung für ein Alkoholverschlußlager erteilt, so hat bei der Überprüfung gemäß Abs. 1, soweit erforderlich, ein gemäß § 90 bestellter Prüfer mitzuwirken. Das Hauptzollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raumsicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind. Das Hauptzollamt hat als Teil des Befundprotokolls ein Verschlußverzeichnis zu führen, in dem festzuhalten sind:
+(4) Wird eine Lagerbewilligung für ein Alkoholverschlußlager erteilt, so hat bei der Überprüfung gemäß Abs. 1, soweit erforderlich, ein gemäß § 90 bestellter Prüfer mitzuwirken. Das Zollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raumsicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind. Das Zollamt hat als Teil des Befundprotokolls ein Verschlußverzeichnis zu führen, in dem festzuhalten sind:
 - 1. Ort und Anzahl der angelegten Verschlüsse,
 - 2. Tag und Stunde einer jeden Öffnung und Wiederverschließung des Lagers sowie Anzahl und Ort der hiebei abgenommenen und wiederangelegten Verschlüsse.
 (5) Eine Bewilligung darf nicht erteilt werden, wenn
@@ -503,31 +497,31 @@ zu erlassen.
 - 2. im Betrieb Einrichtungen vorhanden sind, die die amtliche Aufsicht erschweren oder verhindern.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12053362","since":"1995-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40014327","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 34. (1) Beantragt der Inhaber des Alkohollagers
 - 1. die örtliche Begrenzung des Alkohollagers zu ändern oder
 - 2. die Beschreibung der Vorrichtungen zum Reinigen von Alkohol, den bei einer Reparatur oder bei einem Umbau geschaffenen Verhältnissen anzupassen oder
 - 3. die Vergällung von Alkohol oder die Vergällung mit einem anderen Vergällungsmittel zuzulassen oder
 - 4. Teile eines Alkohollagers aus der Gewahrsame des Inhabers des Alkohollagers auszuscheiden,
-gelten die §§ 32 und 33 sinngemäß. Das Hauptzollamt hat einen die Lagerbewilligung ändernden Bescheid zu erlassen.
-(2) Der Inhaber des Alkohollagers ist verpflichtet, dem Hauptzollamt jede Änderung der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse, sonstige Veränderungen, insbesondere den Eintritt der Zahlungsunfähigkeit, die Zahlungseinstellung oder die Stellung des Konkurs- oder Vergleichsantrags unverzüglich anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ergänzen. § 23 Abs. 1, 3 bis 5 gilt sinngemäß.
-(3) Die vorübergehende Nutzung der Räume oder der Vorrichtungen eines Alkohollagers ist nur mit Zustimmung des Hauptzollamts zulässig.
+gelten die §§ 32 und 33 sinngemäß. Das Zollamt hat einen die Lagerbewilligung ändernden Bescheid zu erlassen.
+(2) Der Inhaber des Alkohollagers ist verpflichtet, dem Zollamt jede Änderung der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse, sonstige Veränderungen, insbesondere den Eintritt der Zahlungsunfähigkeit, die Zahlungseinstellung oder die Stellung des Konkurs- oder Vergleichsantrags unverzüglich anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ergänzen. § 23 Abs. 1, 3 bis 5 gilt sinngemäß.
+(3) Die vorübergehende Nutzung der Räume oder der Vorrichtungen eines Alkohollagers ist nur mit Zustimmung des Zollamts zulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12053363","since":"1995-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40014328","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 35. (1) Während der Zeit des Offenhaltens sind Alkoholverschlußlager durch das Hauptzollamt zu überwachen.
+§ 35. (1) Während der Zeit des Offenhaltens sind Alkoholverschlußlager durch das Zollamt zu überwachen.
 (2) Für Erzeugnisse, die in einem Alkoholverschlußlager aufgenommen oder aus dem Lager weggebracht werden, ist eine amtliche Alkoholfeststellung vorzunehmen. Von der Feststellung kann abgesehen werden, wenn die Alkoholmenge bereits amtlich festgestellt worden ist und keine Zweifel bestehen, daß die Angaben über die Alkoholmenge zutreffend sind.
 (3) In ein Alkoholverschlußlager aufgenommene Rückwaren werden von der zum freien Verkehr abgefertigten Alkoholmenge abgesetzt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12053364","since":"1995-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40014329","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Erlöschen der Lagerbewilligung
+**Erlöschen der Lagerbewilligung**
 § 36. (1) Die Lagerbewilligung ist zu widerrufen, wenn
 - 1. im Alkohollager über einen ununterbrochenen Zeitraum von mehr als einem Jahr keine der im § 31 Abs. 1 angeführten Tätigkeiten vorgenommen werden,
-- 2. eine vom Inhaber des Alkohollagers bestellte Sicherheit, die unzureichend geworden ist, nicht binnen einer vom Hauptzollamt gesetzten Frist ergänzt oder durch eine neue Sicherheit ersetzt wird,
+- 2. eine vom Inhaber des Alkohollagers bestellte Sicherheit, die unzureichend geworden ist, nicht binnen einer vom Zollamt gesetzten Frist ergänzt oder durch eine neue Sicherheit ersetzt wird,
 - 3. den in der Lagerbewilligung getroffenen Anordnungen nicht entsprochen wird.
 (2) § 25 Abs. 1 Z 1 bis 5, Abs. 2 Z 1 und 5 und Abs. 3 und 4 gelten sinngemäß.
 
@@ -551,21 +545,21 @@ Erlöschen der Lagerbewilligung
 (5) Der Versender hat das nach der Verordnung (EWG) Nr. 2719/92 der Kommission vom 11. September 1992 zum begleitenden Verwaltungsdokument bei der Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung (ABl. EG Nr. L 276 S. 1) vorgeschriebene Versandpapier (begleitendes Verwaltungsdokument) auszufertigen. Als begleitendes Verwaltungsdokument gelten auch Handelsdokumente, wenn sie die gleichen Angaben unter Hinweis auf das entsprechende Feld im Vordruck des begleitenden Verwaltungsdokuments enthalten. Der Beförderer hat die zweite bis vierte Ausfertigung des Begleitdokuments bei der Beförderung des Erzeugnisses mitzuführen. Der Versender hat die erste Ausfertigung zu seinen Aufzeichnungen zu nehmen. § 43 gilt sinngemäß.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12055408","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 39","id":"NOR40014330","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten**
 § 39. (1) Ein Erzeugnis darf unter Steueraussetzung im innergemeinschaftlichen Steuerversandverfahren
 - 1. von Inhabern von Steuerlagern und berechtigten Empfängern (§ 40) im Steuergebiet aus Steuerlagern in anderen Mitgliedstaaten bezogen oder
 - 2. aus Steuerlagern im Steuergebiet in Steuerlager oder Betriebe von berechtigten Empfängern (§ 40) in anderen Mitgliedstaaten verbracht oder
 - 3. durch das Steuergebiet befördert
-werden. Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) für den Versand eine in allen Mitgliedstaaten gültige Sicherheit in Höhe der Steuer zu leisten, die bei einer Entnahme des Erzeugnisses in den freien Verkehr im Steuergebiet entstehen würde. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Hauptzollamt, in dessen Bereich sich der Betrieb befindet, hat auf Antrag zuzulassen, daß an Stelle des Versenders der Beförderer oder der Eigentümer des Erzeugnisses Sicherheit leistet. Auf die Verbringung von Erzeugnissen unter Steueraussetzung aus Steuerlagern im Steuergebiet in Steuerlager im Steuergebiet über das Gebiet eines anderen Mitgliedstaates finden die Bestimmungen über das innergemeinschaftliche Steuerversandverfahren Anwendung.
+werden. Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) für den Versand eine in allen Mitgliedstaaten gültige Sicherheit in Höhe der Steuer zu leisten, die bei einer Entnahme des Erzeugnisses in den freien Verkehr im Steuergebiet entstehen würde. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt, in dessen Bereich sich der Betrieb befindet, hat auf Antrag zuzulassen, daß an Stelle des Versenders der Beförderer oder der Eigentümer des Erzeugnisses Sicherheit leistet. Auf die Verbringung von Erzeugnissen unter Steueraussetzung aus Steuerlagern im Steuergebiet in Steuerlager im Steuergebiet über das Gebiet eines anderen Mitgliedstaates finden die Bestimmungen über das innergemeinschaftliche Steuerversandverfahren Anwendung.
 (2) Das Erzeugnis ist unverzüglich
 - 1. vom Inhaber des abgebenden Steuerlagers aus dem Steuergebiet in den anderen Mitgliedstaat zu verbringen,
 - 2. vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom berechtigten Empfänger in seinen Betrieb im Steuergebiet aufzunehmen. Mit der Aufnahme ist das innergemeinschaftliche Steuerversandverfahren abgeschlossen.
-(3) Mit der Aufnahme des Erzeugnisses in den Betrieb des berechtigten Empfängers entsteht die Steuerschuld, es sei denn, es ist in Form von Alkohol auf Grund eines Freischeines bezogen worden. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2 und 4 sinngemäß.
+(3) Mit der Aufnahme des Erzeugnisses in den Betrieb des berechtigten Empfängers entsteht die Steuerschuld, es sei denn, es ist in Form von Alkohol auf Grund eines Freischeines bezogen worden. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2 und 4 sinngemäß. In jenen Fällen, in denen Erzeugnisse nicht regelmäßig in den Betrieb aufgenommen werden, kann das Zollamt auf Antrag zulassen, dass die Verpflichtung zur Vornahme von Anmeldungen auf jene Monate eingeschränkt wird, in denen Erzeugnisse aufgenommen werden, wenn der zur Abgabe der Anmeldung Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Alkoholsteuer hinweisen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12055409","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 40","id":"NOR40014331","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Berechtigte Empfänger**
 § 40. (1) Berechtigte Empfänger im Sinne dieses Bundesgesetzes sind Personen oder Personenvereinigungen, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, ein Erzeugnis unter Steueraussetzung aus einem anderen Mitgliedstaat zu gewerblichen Zwecken
@@ -574,19 +568,19 @@ werden. Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender)
 zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
 (2) Die Bewilligung nach Abs. 1 Z 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Alkoholsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Steuer zu leisten, die auf die voraussichtlich während eines Kalendermonats bezogenen Erzeugnisse entfällt. Im Falle des Abs. 1 Z 2 wird die Bewilligung erteilt, wenn eine Sicherheit in Höhe der im Einzelfall entstehenden Steuer geleistet worden ist. Ist ein Beauftragter (§ 41 Abs. 1) zugelassen worden, kann auf Antrag von der Sicherheitsleistung abgesehen werden, solange keine Anzeichen für eine Gefährdung der Einbringlichkeit der Alkoholsteuer erkennbar sind. Die Voraussetzungen des ersten bis vierten Satzes gelten nicht für die Bewilligung einer Einrichtung des öffentlichen Rechts.
 (3) Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Gegenstand des Betriebes, die Art und Menge des Erzeugnisses und die Höhe der voraussichtlich in einem Jahr entstehenden Steuer.
-(4) Der Antrag ist bei dem Hauptzollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß.
+(4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12055410","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 41","id":"NOR40014332","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Beauftragter**
 § 41. (1) Auf Antrag des Inhabers eines Steuerlagers in einem anderen Mitgliedstaat kann bei der Belieferung eines berechtigten Empfängers eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Vor der Erteilung der Bewilligung ist Sicherheit in der nach § 40 Abs. 2 vorgeschriebenen Höhe zu leisten. Der Beauftragte wird neben dem berechtigten Empfänger Steuerschuldner.
 (2) Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Gegenstand des Betriebes, die Art und Menge des zu liefernden Erzeugnisses, die Höhe der voraussichtlich während eines Jahres entstehenden Steuer sowie Name und Anschrift der berechtigten Empfänger, für die der Beauftragte tätig werden soll. Weiters hat der Antragsteller die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
-(3) Der Antrag ist bei dem Hauptzollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß.
+(3) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß.
 (4) Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2 und 4 sinngemäß.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12055411","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 42","id":"NOR40014333","since":"2001-01-01"} -->
 
 **Begleitdokument**
 § 42. (1) Soll ein Erzeugnis unter Steueraussetzung in ein Steuerlager oder in den Betrieb eines berechtigten Empfängers in einem anderen Mitgliedstaat verbracht werden, hat der Versender das nach der Verordnung (EWG) Nr. 2719/92 der Kommission vom 11. September 1992 zum begleitenden Verwaltungsdokument bei der Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung (ABl. EG Nr. L 276 S. 1) vorgeschriebene Versandpapier (begleitendes Verwaltungsdokument) auszufertigen. Als begleitendes Verwaltungsdokument gelten auch Handelsdokumente, wenn sie die gleichen Angaben unter Hinweis auf das entsprechende Feld im Vordruck des begleitenden Verwaltungsdokuments enthalten. Der Beförderer hat die zweite bis vierte Ausfertigung des Begleitdokuments bei der Beförderung des Erzeugnisses mitzuführen. Der Versender hat die erste Ausfertigung zu seinen Aufzeichnungen zu nehmen.
@@ -596,12 +590,15 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 verwendet werden.
 (3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das nach Abs. 2 einzuhaltende Verfahren näher zu regeln.
 (4) Ändert sich während des Versands nach Abs. 1 der Ort der Lieferung oder der Empfänger (Inhaber eines Steuerlagers oder berechtigter Empfänger nach § 40 Abs. 1 Z 1), hat dies der Versender oder der von ihm mit dem Versand Beauftragte unverzüglich dem für den Versender zuständigen Zollamt anzuzeigen. Weiters hat er die erforderlichen Änderungen unverzüglich auf der Rückseite des Begleitdokuments einzutragen.
+(5) Zur Hintanhaltung von Betrugshandlungen im innergemeinschaftlichen Warenverkehr wird der Bundesminister für Finanzen ermächtigt, durch Verordnung vorzusehen, dass das Begleitdokument bereits vor dem Versand des Erzeugnisses auszustellen und der Behörde eine zusätzliche Ausfertigung davon vor dem Versand zu übermitteln ist. In der Verordnung ist die zuständige Behörde festzulegen. Diese hat die eingelangten Meldungen zu erfassen, zu analysieren und die zuständigen Behörden in betroffenen Mitgliedstaaten über verdächtige Vorgänge möglichst vor dem beabsichtigten Versand zu informieren. Weiters wird der Bundesminister für Finanzen ermächtigt, durch Verordnung Maßnahmen zur Kennzeichnung der Begleitdokumente durch den Versender vorzusehen.
+(6) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Unterzeichnung des Begleitdokumentes in Fällen zulassen, in denen das Begleitdokument im Wege der elektronischen oder automatisierten Datenverarbeitung erstellt wird, wenn der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12055412","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 43","id":"NOR40014334","since":"2001-01-01"} -->
 
 § 43. (1) Wird ein Erzeugnis unter Steueraussetzung aus anderen Mitgliedstaaten im Steuergebiet von Inhabern von Steuerlagern oder berechtigten Empfängern bezogen, hat der Beförderer bei der Beförderung ein für das Erzeugnis ordnungsgemäß ausgefertigtes Begleitdokument (§ 42) mitzuführen. Zur Erledigung des innergemeinschaftlichen Steuerversandverfahrens hat der Empfänger die dritte und vierte Ausfertigung des Begleitdokuments mit seiner Empfangsbestätigung dem für die amtliche Aufsicht zuständigen Zollamt vorzulegen und anschließend die für den Versender bestimmte dritte Ausfertigung (Rückschein) unverzüglich an den Versender zurückzusenden. Wird das Einheitspapier als Versandpapier verwendet, hat der Empfänger als Rückschein eine Ablichtung des fünften Exemplars des Einheitspapiers mit seiner Empfangsbestätigung unverzüglich an den Versender zurückzusenden. Eine weitere Ablichtung dieses Exemplars hat der Empfänger zu seinen Aufzeichnungen zu nehmen.
 (2) Der Bundesminister für Finanzen wird ermächtigt, zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, um in jenen Fällen, in denen Erzeugnisse häufig und regelmäßig unter Steueraussetzung zwischen zwei Mitgliedstaaten befördert werden, insbesondere zur Erledigung des Begleitdokuments, Verfahrensvereinfachungen vorzusehen, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet wird und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
+(3) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Vorlage der dritten Ausfertigung des Begleitdokumentes in Fällen zulassen, in denen der mit einer derartigen Vorlage verbundene Verwaltungsaufwand ausser Verhältnis zu den Vorteilen der Vorlage steht und der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12055413","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -620,10 +617,10 @@ verwendet werden.
 (5) Der Inhaber des Steuerlagers hat das Erzeugnis unverzüglich auszuführen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12055415","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 46","id":"NOR40014340","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
-§ 46. (1) Wird ein Erzeugnis während der Beförderung nach den §§ 38, 39, 45 und 48 im Steuergebiet dem Steueraussetzungsverfahren entzogen, entsteht die Steuerschuld, es sei denn, daß es nachweislich untergegangen oder an Personen im Steuergebiet abgegeben worden ist, die zum Bezug von Alkohol auf Grund eines Freischeines oder von Erzeugnissen unter Steueraussetzung berechtigt sind. Schwund steht dem Untergang gleich. Ein Erzeugnis gilt als entzogen, wenn es In den Fällen des § 38 Abs. 3, des § 39 Abs. 2 oder der §§ 45 Abs. 5 und 48 Abs. 2 nicht bestimmungsgemäß in das Steuerlager oder den Betrieb im Steuergebiet aufgenommen, in ein Zollverfahren übergeführt oder aus dem Steuergebiet ausgeführt wird.
+§ 46. (1) Wird ein Erzeugnis während der Beförderung nach den §§ 38, 39, 45 oder 48 im Steuergebiet dem Steueraussetzungsverfahren entzogen, entsteht die Steuerschuld, es sei denn, dass es nachweislich untergegangen ist. Schwund steht dem Untergang gleich. Ein Erzeugnis gilt als entzogen, wenn es In den Fällen des § 38 Abs. 3, des § 39 Abs. 2 oder der §§ 45 Abs. 5 und 48 Abs. 2 nicht bestimmungsgemäß in das Steuerlager oder den Betrieb im Steuergebiet aufgenommen, in ein Zollverfahren übergeführt oder aus dem Steuergebiet ausgeführt wird.
 (2) Wird im Steuergebiet festgestellt, daß ein Erzeugnis bei der Beförderung aus einem Steuerlager eines anderen Mitgliedstaates dem Steueraussetzungsverfahren entzogen worden ist und kann nicht ermittelt werden, wo das Erzeugnis entzogen worden ist, gilt es als im Steuergebiet entzogen. Der erste Satz gilt sinngemäß, wenn eine sonstige Unregelmäßigkeit festgestellt worden ist, die einem Entziehen aus dem Steueraussetzungsverfahren gleichsteht.
 (3) Ist ein Erzeugnis im innergemeinschaftlichen Steuerversandverfahren aus einem Steuerlager im Steuergebiet an ein Steuerlager, einen berechtigten Empfänger oder eine Ausgangszollstelle in einem anderen Mitgliedstaat versandt worden und führt der Versender nicht innerhalb einer Frist von vier Monaten ab dem Tag des Versandbeginns den Nachweis, daß das Erzeugnis
 - 1. am Bestimmungsort angelangt oder
@@ -635,8 +632,8 @@ gilt es als im Steuergebiet dem Steueraussetzungsverfahren entzogen.
 - 1. der Versender,
 - 2. neben dem Versender auch der Empfänger im Steuergebiet, wenn er vor Entstehung der Steuerschuld die Gewahrsame am Erzeugnis erlangt hat,
 - 3. neben dem Versender auch der Beförderer oder Eigentümer des Erzeugnisses, sofern dieser für das innergemeinschaftliche Steuerversandverfahren an Stelle des Versenders Sicherheit geleistet hat.
-Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Die Steuer ist unverzüglich bei dem Hauptzollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck.
-(6) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, an das der zu erstattende Betrag entrichtet wurde.
+Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck. Wird für ein Erzeugnis, das im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass das betreffende Erzeugnis an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreien Erzeugnissen oder von Erzeugnissen unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
+(6) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben oder dass das Erzeugnis nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, an das der zu erstattende Betrag entrichtet wurde.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12053375","since":"1995-01-01"} -->
@@ -651,7 +648,7 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Di
 (2) Das Erzeugnis ist unverzüglich in das Steuerlager oder den Verwendungsbetrieb zu verbringen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12053377","since":"1995-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40014342","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verbringen außerhalb des Steueraussetzungsverfahrens**
 **Bezug zu gewerblichen Zwecken**
@@ -660,9 +657,9 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Di
 - 2. das außerhalb des Steuergebietes in Empfang genommene Erzeugnis in das Steuergebiet verbringt oder verbringen läßt.
 Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
 (2) Wird ein Erzeugnis aus dem freien Verkehr eines anderen Mitgliedstaates in anderen als den in Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, daß es erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet wird. Steuerschuldner ist, wer es in Gewahrsame hält oder verwendet.
-(3) Wer ein Erzeugnis nach den Abs. 1 oder 2 beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Hauptzollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Hauptzollamt Innsbruck zu erstatten.
+(3) Wer ein Erzeugnis nach den Abs. 1 oder 2 beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Hauptzollamt Innsbruck zu erstatten.
 (4) In der Anzeige sind die Art des Erzeugnisses, die voraussichtlich benötigte Menge und der Zweck anzugeben, für den das Erzeugnis bezogen, in Gewahrsame gehalten oder verwendet werden soll; dabei ist auch anzugeben, ob gleichartige Erzeugnisse des freien Verkehrs gehandelt, gelagert oder verwendet werden.
-(5) Der Steuerschuldner hat für das Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem Hauptzollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung dessen beim Hauptzollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten.
+(5) Der Steuerschuldner hat für das Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung dessen beim Hauptzollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12053378","since":"1995-01-01"} -->
@@ -684,18 +681,18 @@ Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlic
 (3) Die Steuerschuld für ein Erzeugnis, das nicht steuerfrei ist, entsteht mit dem Verbringen in das Steuergebiet. Steuerschuldner ist die natürliche Person, die das Erzeugnis in das Steuergebiet verbringt oder durch einen nicht gewerblich tätig werdenden Beförderer verbringen läßt. Es gelten die Bestimmungen des § 49 Abs. 3 bis 5.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12055418","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 52","id":"NOR40014344","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Versandhandel**
 § 52. (1) Versandhandel betreibt, wer ein Erzeugnis aus dem freien Verkehr des Mitgliedstaates, in dem er seinen Geschäftssitz hat, an Privatpersonen in anderen Mitgliedstaaten liefert und den Versand des Erzeugnisses an den Erwerber selbst durchführt oder durch andere durchführen läßt (Versandhändler). Als Privatpersonen im Sinne dieser Bestimmung gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des Umsatzsteuergesetzes der Umsatzsteuer unterliegen.
 (2) Wird ein Erzeugnis durch einen Versandhändler mit Geschäftssitz in einem anderen Mitgliedstaat in das Steuergebiet geliefert, entsteht die Steuerschuld mit der Auslieferung des Erzeugnisses an die Privatperson im Steuergebiet. Steuerschuldner ist der Versandhändler.
-(3) Wer als Versandhändler ein Erzeugnis in das Steuergebiet liefern will, hat jede Lieferung vor der Versendung dem Hauptzollamt, in dessen Bereich der Erwerber seinen Wohnsitz (Geschäftssitz) hat, unter Angabe der für die Versteuerung maßgeblichen Merkmale anzuzeigen und Sicherheit in Höhe der zu erwartenden Steuerbelastung zu leisten. Wird ein Beauftragter zugelassen (Abs. 5), muß die Sicherheit auch dessen Steuerschuld abdecken.
-(4) Der Steuerschuldner hat für ein Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem im Abs. 3 bezeichneten Hauptzollamt eine Steueranmeldung abzugeben und darin die Steuer selbst zu berechnen. Die Steuer ist spätestens bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Wurde ein Beauftragter (Abs. 5) zugelassen, richtet sich die Zuständigkeit nach Abs. 6.
+(3) Wer als Versandhändler ein Erzeugnis in das Steuergebiet liefern will, hat jede Lieferung vor der Versendung dem Zollamt, in dessen Bereich der Erwerber seinen Wohnsitz (Geschäftssitz) hat, unter Angabe der für die Versteuerung maßgeblichen Merkmale anzuzeigen und Sicherheit in Höhe der zu erwartenden Steuerbelastung zu leisten. Wird ein Beauftragter zugelassen (Abs. 5), muß die Sicherheit auch dessen Steuerschuld abdecken.
+(4) Der Steuerschuldner hat für ein Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem im Abs. 3 bezeichneten Zollamt eine Steueranmeldung abzugeben und darin die Steuer selbst zu berechnen. Die Steuer ist spätestens bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Wurde ein Beauftragter (Abs. 5) zugelassen, richtet sich die Zuständigkeit nach Abs. 6.
 (5) Auf Antrag des Versandhändlers kann eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Der Beauftragte wird neben dem Versandhändler Steuerschuldner und hat die sonstigen steuerlichen Pflichten des Versandhändlers zu erfüllen.
-(6) Der Antrag (Abs. 5) ist bei dem Hauptzollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Name oder die Firma, der Geschäftssitz des Versandhändlers und des Beauftragten, Art und Menge des zu liefernden Erzeugnisses sowie die Höhe der voraussichtlich während zweier Kalendermonaten entstehenden Steuer. Weiters ist die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
+(6) Der Antrag (Abs. 5) ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Name oder die Firma, der Geschäftssitz des Versandhändlers und des Beauftragten, Art und Menge des zu liefernden Erzeugnisses sowie die Höhe der voraussichtlich während zweier Kalendermonaten entstehenden Steuer. Weiters ist die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
 (7) Soll ein Erzeugnis nicht nur gelegentlich im Versandhandel geliefert werden, kann das Hauptzollamt Innsbruck auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, daß die Steueranmeldung zusammengefaßt für alle Lieferungen in einem Kalendermonat bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird.
 (8) Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2 und 4 sinngemäß.
-(9) Wer beabsichtigt, ein Erzeugnis des freien Verkehrs als Versandhändler mit Geschäftssitz im Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies schriftlich bei dem Hauptzollamt anzuzeigen, in dessen Bereich er seinen Geschäftssitz hat. In der Anzeige sind die Art und Menge des Erzeugnisses und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
+(9) Wer beabsichtigt, ein Erzeugnis des freien Verkehrs als Versandhändler mit Geschäftssitz im Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies schriftlich bei dem Zollamt anzuzeigen, in dessen Bereich er seinen Geschäftssitz hat. In der Anzeige sind die Art und Menge des Erzeugnisses und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12055419","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -707,7 +704,7 @@ Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlic
 (4) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für häufige und regelmäßige Verbringungen im Sinne des Abs. 3 Vereinfachungsmaßnahmen vorgesehen werden, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12055420","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 54","id":"NOR40014345","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Steuererstattung oder Steuervergütung bei Verbringen zu gewerblichen
 Zwecken in andere Mitgliedstaaten oder Drittländer
@@ -715,10 +712,10 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 - 1. in einen anderen Mitgliedstaat verbracht oder
 - 2. unmittelbar in ein Drittland ausgeführt worden ist.
 (2) Eine Erstattung oder Vergütung wird nicht gewährt für ein Erzeugnis, in dem Alkohol enthalten ist, der unter Abfindung (§ 55) oder in einer Verschlußbrennerei mit einer Jahreserzeugung bis zu 400 l A (§ 20 Abs. 2) hergestellt worden ist.
-(3) Eine Erstattung oder Vergütung nach Abs. 1 Z 1 wird nur gewährt, wenn der Berechtigte (Abs. 4) eine amtliche Bestätigung des anderen Mitgliedstaates darüber vorlegt, daß das Erzeugnis dort ordnungsgemäß steuerlich erfaßt worden ist. Im Falle der Ausfuhr ist der Austritt über die Zollgrenze nachzuweisen.
+(3) Eine Erstattung oder Vergütung nach Abs. 1 wird nur gewährt, wenn das Verfahren nach § 52 oder § 53 eingehalten, die Verbringung dem im Abs. 6 genannten Zollamt vorher angezeigt worden ist und der Berechtigte (Abs. 4) in den Fällen des Abs. 1 Z 1 eine amtliche Bestätigung des anderen Mitgliedstaates darüber, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst worden ist, oder in den Fällen des Abs. 1 Z 2 einen Nachweis des Ausgangs des Erzeugnisses aus dem Zollgebiet vorlegt. Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen und wenn Steuerbelange dadurch nicht beeinträchtigt werden kann das Zollamt in Fällen, in denen ein Erzeugnis nicht unmittelbar in ein Drittland ausgeführt werden soll, die Anwendung des Verfahrens nach § 45 dieses Bundesgesetzes jedoch nicht zumutbar ist, zulassen, dass nach Vorliegen eines Nachweises des Ausgangs des Erzeugnisses aus dem Zollgebiet eine Erstattung oder Vergütung nach Abs. 1 Z 2 gewährt wird.
 (4) Erstattungs- oder vergütungsberechtigt ist derjenige, auf dessen Rechnung das Erzeugnis in den anderen Mitgliedstaat verbracht oder in das Drittland ausgeführt wurde.
-(5) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr des Erzeugnisses folgenden Kalenderjahres zu stellen. Die Erstattung oder Vergütung der Steuer durch den Inhaber eines Steuerlagers ist mit der Steueranmeldung (§ 10) geltend zu machen und selbst zu berechnen. Die Vornahme einer solchen Berechnung gilt als Antrag im Sinne des ersten Satzes.
-(6) Die Erstattung oder Vergütung der Alkoholsteuer obliegt dem Hauptzollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen dem Hauptzollamt Innsbruck.
+(5) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr des Erzeugnisses folgenden Kalenderjahres zu stellen. Der Inhaber eines Steuerlagers oder ein berechtigter Empfänger kann die Erstattung oder Vergütung der Steuer mit der Steueranmeldung (§ 10) geltend machen und selbst berechnen. Die Vornahme einer solchen Berechnung gilt als Antrag im Sinne des ersten Satzes. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Alkoholsteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im § 10 Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
+(6) Die Erstattung oder Vergütung der Alkoholsteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen dem Hauptzollamt Innsbruck.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12053383","since":"1995-01-01"} -->
@@ -739,10 +736,10 @@ bestimmt.
 (4) Abfindungsberechtigter ist die Person oder Personenvereinigung, die die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12053384","since":"1995-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40014346","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verbotene Reinigung**
-§ 56. Es ist verboten, Alkohol, der unter Abfindung hergestellt wird, bis zu einem Grad einer Reinigung zu unterziehen, daß die kennzeichnenden Eigenschaften des zu seiner Gewinnung verwendeten Rohstoffs nicht mehr in ausreichendem Maße erkennbar sind.
+§ 56. Es ist verboten, Alkohol, der unter Abfindung hergestellt wird, bis zu einem Grad einer Reinigung zu unterziehen, daß die kennzeichnenden Eigenschaften des zu seiner Gewinnung verwendeten Rohstoffs nicht mehr in ausreichendem Maße erkennbar sind. Für die Reinigung von verunreinigtem Alkohol gelten die im § 84 geregelten Anzeigepflichten sinngemäß.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12053385","since":"1995-01-01"} -->
@@ -945,11 +942,11 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
 (4) Abs. 1 gilt nicht, wenn auf Freischein bezogenem Alkohol unter amtlicher Überwachung Wein zugesetzt wird.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12055424","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 74","id":"NOR40014347","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 74. (1) Der Inhaber einer Verschlußbrennerei hat für jedes Kalenderjahr ein Betriebsbuch zu führen, in dem unter Angabe des Tages und der Stunde Beginn und Ende jeder Benützung jeder Vorrichtung zur Herstellung von Alkohol unverzüglich und, sofern ein Spirituskontrollmeßapparat vorhanden ist, dessen Anzeige am Beginn des Jahres und unverzüglich nach Beendigung jeder Herstellung von Alkohol, bei kontinuierlicher Alkoholherstellung in regelmäßigen Zeitabständen mindestens einmal täglich aufzuzeichnen sind.
 (2) Das Betriebsbuch ist in dem Betrieb zu führen und aufzubewahren, auf den es sich bezieht. § 71 Abs. 3 und 4 gelten sinngemäß.
-(3) Anstelle des Betriebsbuches kann das Hauptzollamt andere Aufzeichnungen zulassen, wenn diese den vorgegebenen Inhalten entsprechen.
+(3) Anstelle des Betriebsbuches kann das Zollamt andere Aufzeichnungen zulassen, wenn diese den vorgegebenen Inhalten entsprechen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12053403","since":"1995-01-01"} -->
@@ -1036,69 +1033,41 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 (5) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist die Alkoholfeststellung auf Antrag vorzunehmen. Von Amts wegen ist in Verschlußbrennereien, in denen Alkohol hergestellt wird, eine Alkoholfeststellung an einem der letzten fünf Werktage jedes Kalendermonats vorzunehmen, sofern nicht aus betrieblichen Gründen ein anderer Tag zu wählen ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12053408","since":"1995-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40014348","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**Bestandsaufnahme im Steuerlager**
-§ 80. (1) Der Inhaber eines Steuerlagers hat einmal jährlich im Lager eine Bestandsaufnahme durchzuführen und dem Hauptzollamt innerhalb eines Monats nach ihrem Abschluß den Soll- und Istbestand sowie das Ergebnis schriftlich bekannt zu geben. Das Hauptzollamt kann eine andere Form zulassen, wenn Steuerbelange nicht beeinträchtigt werden. Der Inhaber des Steuerlagers hat den Zeitpunkt der Bestandsaufnahme spätestens drei Wochen im voraus dem Hauptzollamt anzuzeigen. Das Hauptzollamt nimmt in Alkoholverschlußlagern an der Bestandsaufnahme teil, in Verschlußbrennereien und in offenen Alkohollagern ist es berechtigt teilzunehmen.
-(2) Das Hauptzollamt kann zulassen, daß alle oder einzelne Bestände auf Grund einer permanenten Inventur festgestellt und bekanntgegeben werden, wenn durch ein den Grundsätzen ordnungsgemäßer Buchführung entsprechendes Verfahren gesichert ist, daß die Bestände nach Art und Menge auch ohne körperliche Aufnahme festgestellt werden können.
-(3) Das Hauptzollamt kann den Bestand im Steuerlager amtlich feststellen. Dazu hat der Inhaber des Steuerlagers dem Hauptzollamt auf Verlangen die Bestände bekanntzugeben und an der Bestandsaufnahme teilzunehmen. Er hat dafür zu sorgen, daß die Bestände mit möglichst geringem Aufwand festgestellt werden können. Kann das Hauptzollamt die Alkoholmenge nicht feststellen, hat sie der Inhaber des Steuerlagers auf seine Kosten ermitteln zu lassen.
+**Bestandsaufnahme im Alkohollager**
+§ 80. (1) Der Inhaber eines Alkohollagers hat einmal jährlich den Bestand von Alkohol in Erzeugnissen im Lager aufzunehmen (Bestandsaufnahme), innerhalb eines Monats nach Abschluss der Bestandsaufnahme den ermittelten Sollbestand dem Istbestand gegenüberzustellen und dem Zollamt das Ergebnis schriftlich bekannt zu geben. Das Zollamt kann eine andere Form zulassen, wenn Steuerbelange nicht beeinträchtigt werden. Der Inhaber des Alkohollagers hat den Zeitpunkt des Beginns und voraussichtlichen Endes der Bestandsaufnahme spätestens drei Wochen im Voraus dem Zollamt anzuzeigen. Das Zollamt nimmt in Alkoholverschlusslagern an der Bestandsaufnahme teil, in offenen Alkohollagern ist es berechtigt teilzunehmen.
+(2) Das Zollamt kann zulassen, dass alle oder einzelne Bestände auf Grund einer permanenten Inventur festgestellt und bekannt gegeben werden, wenn durch ein den Grundsätzen ordnungsgemäßer Buchführung entsprechendes Verfahren gesichert ist, dass die Bestände nach Art und Menge auch ohne körperliche Aufnahme festgestellt werden können.
+(3) Kommt der Inhaber eines Alkohollagers den ihm in Abs. 1 auferlegten Verpflichtungen nicht oder unvollständig nach, kann das Zollamt Bestandsermittlungen von Amts wegen vornehmen. Dazu hat der Inhaber des Alkohollagers dem Zollamt auf Verlangen die Bestände unverzüglich bekannt zu geben oder die Kosten für deren Ermittlung zu tragen.
 (4) Der Inhaber des Steuerlagers hat zu Fehl- oder Mehrmengen Stellung zu nehmen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12053409","since":"1995-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40014349","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**Fehlmengen durch Schwund**
-§ 81. (1) Für Fehlmengen im Alkohollager, die auf Reinigungs-, Bearbeitungs-, Verarbeitungs-, Abfüll- und Lagerungsverluste zurückzuführen sind (Schwund), entsteht keine Steuer. Der Inhaber des Alkohollagers hat den Schwund gemäß Abs. 4 glaubhaft zu machen.
-(2) Zur Feststellung des Schwundes in den einzelnen Bereichen hat der Inhaber des Alkohollagers Aufzeichnungen zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Es kann auf Aufzeichnungen verzichten, soweit der Schwund auf andere Weise glaubhaft gemacht werden kann.
-(3) Im Alkohollager wird folgender Schwund pauschal zugelassen:
-- 1. Herstellung von alkoholischen Getränken,
-Halberzeugnissen und Aromen auf kaltem Wege,
-ausgenommen Auszugsverfahren (Mazeration, Perkolation) oder ähnliche
-Herstellungsweisen:
-der verarbeiteten Alkoholmenge ............. 2 vH
-2. Herstellung von alkoholischen Getränken,
-Halberzeugnissen und Aromen durch
-Auszugsverfahren (Mazeration, Perkolation)
-oder ähnliche Herstellungsweisen, Reinigung
-(Destillation) oder sonstige Warmbehandlung:
-der verarbeiteten Alkoholmenge ............. 3 vH
-3. Füllen auf Kleinverkaufsbehältnisse bis
-5 Liter:
-der zur Abfüllung eingesetzten Alkoholmenge 0,5 vH
-4. Lagerung von Alkohol in anderen Behältnissen
-als Kleinverkaufsbehältnissen und
-Holzfässern mit innerer oder äußerer
-Beschichtung:
-des durchschnittlichen jährlichen
-Lagerbestandes ............................. 1 vH
-5. Lagerung von Alkohol in Holzfässern ohne
-innere oder äußere Beschichtung:
-des durchschnittlichen jährlichen
-Lagerbestandes ............................. 4 vH
-Der durchschnittliche Lagerbestand ist die Alkoholmenge, die sich ergibt, wenn die Summe aus den zu Beginn und am Ende des Abrechnungszeitraums festgestellten Istbeständen durch zwei geteilt wird. Der Gesamtschwund eines Alkohollagers wird aus den vorstehenden Einzelschwundsätzen gebildet. Schwundüberschreitungen in Teilbereichen können durch Minderschwund in anderen Teilbereichen ausgeglichen werden.
-(4) Übersteigt die in einem offenen Alkohollager festgestellte Fehlmenge den Gesamtschwund nach Abs. 3, wird die darüber hinausgehende Fehlmenge als Schwund anerkannt, wenn der Inhaber des Alkohollagers glaubhaft macht, in welchen Bereichen, in welchem Umfang und aus welchen Gründen die Schwundsätze des Abs. 3 in den einzelnen Bearbeitungs-, Verarbeitungs-, Abfüllungs- und Lagerungsbereichen überschritten wurden und daß dies zur Überschreitung des Gesamtschwundes geführt hat.
-(5) Der Gesamtschwund ist vom Inhaber des Alkohollagers anhand seiner Aufzeichnungen festzustellen. Zur Verfahrensvereinfachung kann das Hauptzollamt bestimmen, daß bei der Ermittlung des Verarbeitungs- und Abfüllschwundes nach Abs. 3 vom Endprodukt auszugehen ist. Der Inhaber des Alkohollagers hat dazu seine Erzeugnisse unter Angabe des Schwundes (Gesamtschwund, Einzelschwund) bekanntzugeben.
-(6) Das Hauptzollamt kann amtliche Schwundermittlungen anordnen.
-(7) Für die übliche Lagerbehandlung von Alkohol in Verschlußbrennereien gelten Abs. 2 bis 6 sinngemäß.
+§ 81. (1) Für Fehlmengen im Alkohollager, die auf Reinigungs-, Bearbeitungs-, Verarbeitungs-, Abfüll- und Lagerungsverluste zurückzuführen sind, entsteht keine Steuer.
+(2) Ergeben sich in einem Alkohollager bei Bestandsaufnahmen Fehlmengen, deren Entstehen der Betriebsinhaber nicht aufklären kann, so gilt für diese Fehlmengen die Steuerschuld als im Zeitpunkt der Bestandsaufnahme entstanden, soweit sie nicht schon vorher entstanden ist. Steuerschuldner ist der Inhaber des Alkohollagers.
+§ 10 Abs. 3 gilt sinngemäß.
+(3) Das Zollamt kann Fehlmengenermittlungen anordnen, vornehmen oder auf Kosten des Inhabers des Alkohollagers vornehmen lassen.
+(4) Für die übliche Lagerbehandlung von Alkohol in Verschlussbrennereien gelten die Abs. 1 bis 3 sinngemäß.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12053410","since":"1995-01-01"} -->
+<!-- {"label":"§ 82","id":"NOR40014350","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Untergang, Vernichtung**
-§ 82. (1) Sind Erzeugnisse im Steuerlager untergegangen, hat der Inhaber des Steuerlagers dies unverzüglich dem Hauptzollamt anzuzeigen. Das Hauptzollamt kann Ausnahmen zulassen.
-(2) Sollen im Steuerlager befindliche Erzeugnisse vernichtet werden, hat der Inhaber des Steuerlagers dies dem Hauptzollamt anzumelden. Die Vernichtung ist amtlich zu überwachen. Das Hauptzollamt kann Ausnahmen zulassen. Außersteuerrechtliche Vorschriften bleiben unberührt.
+§ 82. (1) Sind Erzeugnisse im Steuerlager untergegangen, hat der Inhaber des Steuerlagers dies unverzüglich dem Zollamt anzuzeigen. Das Zollamt kann Ausnahmen zulassen.
+(2) Sollen im Steuerlager befindliche Erzeugnisse vernichtet werden, hat der Inhaber des Steuerlagers dies dem Zollamt anzumelden. Die Vernichtung ist amtlich zu überwachen. Das Zollamt kann Ausnahmen zulassen. Außersteuerrechtliche Vorschriften bleiben unberührt.
 (3) Der Inhaber des Steuerlagers hat die untergegangenen oder vernichteten Erzeugnisse unverzüglich im Betriebsbuch aufzuzeichnen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12053411","since":"1995-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR40014351","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 83. Der Inhaber eines Freischeines hat auf Verlangen des Hauptzollamts, in dessen Bereich der Betrieb gelegen ist, für einen bestimmten Zeitraum aus den zu führenden Aufzeichnungen die Alkoholmengen rechnerisch zu ermitteln, die in den Betrieb in Erzeugnissen aufgenommen, verwendet und aus dem Betrieb weggebracht wurden.
+§ 83. Der Inhaber eines Freischeins oder ein berechtigter Empfänger hat auf Verlangen des Zollamts, in dessen Bereich der Betrieb gelegen ist, für einen bestimmten Zeitraum aus den zu führenden Aufzeichnungen die Alkoholmengen rechnerisch zu ermitteln, die in dem Betrieb in Erzeugnissen aufgenommen, verwendet und aus dem Betrieb weggebracht wurden. § 81 Abs. 1 gilt sinngemäß.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12053412","since":"1995-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR40014352","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Überwachungspflichtige Geräte**
-§ 84. Wer eine zur Herstellung von Alkohol geeignete Vorrichtung zu anderen Zwecken als zur Herstellung von Alkohol verwenden will, hat dem Zollamt den Beginn und das voraussichtliche Ende der Benützung mindestens eine Woche im voraus, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen, wenn die Vorrichtung gegen eine Verwendung amtlich gesichert ist.
+§ 84. Wer ein zugelassenes einfaches Brenngerät oder eine zur Herstellung von Alkohol geeignete amtlich gesicherte Vorrichtung zu anderen Zwecken als zum Herstellen von Alkohol verwenden will, hat dem Zollamt den Beginn und das voraussichtliche Ende der Benützung mindestens eine Woche im Voraus, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12055426","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -1112,7 +1081,7 @@ Der durchschnittliche Lagerbestand ist die Alkoholmenge, die sich ergibt, wenn d
 (4) Für den Untergang einer zur Herstellung von Alkohol geeigneten Vorrichtung gelten die Abs. 1 bis 3 sinngemäß.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12055427","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 86","id":"NOR40014353","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Amtliche Aufsicht**
 § 86. (1) Der amtlichen Aufsicht unterliegen:
@@ -1122,11 +1091,11 @@ Der durchschnittliche Lagerbestand ist die Alkoholmenge, die sich ergibt, wenn d
   - c) daß dort zur Herstellung von Alkohol geeignete Vorrichtungen erzeugt oder veräußert werden,
 - 2. Transportmittel und Transportbehälter, von denen bekannt oder anzunehmen ist, daß damit Erzeugnisse oder Brennwein befördert werden,
 - 3. die Tätigkeit des Beauftragten nach §§ 41 und 52 Abs. 5.
-(2) Die amtliche Aufsicht umfaßt alle Überwachungsmaßnahmen, die erforderlich sind, um zu verhindern, daß Erzeugnisse der Besteuerung entzogen werden.
+(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamts, die erforderlich sind, um zu verhindern, dass Erzeugnisse der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Gemeinschaft entzogen werden.
 (3) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, obliegt die amtliche Aufsicht dem Zollamt, in dessen Bereich sich die zu beaufsichtigenden Grundstücke, Gebäude, Betriebe, Räume, Transportmittel, Transportbehälter, Waren oder der zu beaufsichtigende Geschäftssitz des Beauftragten befinden.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12053415","since":"1995-01-01"} -->
+<!-- {"label":"§ 87","id":"NOR40014354","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 87. In Ausübung der amtlichen Aufsicht sind die Zollorgane unbeschadet der Befugnisse, die ihnen nach der Bundesabgabenordnung zustehen, berechtigt:
 - 1. auf den Grundstücken und in den Gebäuden, Betrieben, Räumen, Transportmitteln und Transportbehältern, die im § 86 Abs. 1,
@@ -1147,13 +1116,16 @@ Der durchschnittliche Lagerbestand ist die Alkoholmenge, die sich ergibt, wenn d
 - 11. in Bücher und Aufzeichnungen, die auf Grund gesetzlicher Bestimmungen oder ohne gesetzliche Verpflichtung geführt werden, sowie in die zu den Büchern oder Aufzeichnungen gehörigen Belege Einsicht zu nehmen,
 - 12. zu prüfen, ob den Bestimmungen dieses Bundesgesetzes über die Führung von Büchern und Aufzeichnungen (§§ 71 bis 78) entsprochen wurde und ob die Bücher und Aufzeichnungen fortlaufend, vollständig und richtig geführt werden,
 - 13. anzuordnen, daß zur Aufnahme von Erzeugnissen bestimmte Umschließungen zu kennzeichnen sind,
-- 14. bei Vorliegen der gesetzlichen Voraussetzungen besondere Überwachungsmaßnahmen anzuordnen.
+- 14. bei Vorliegen der gesetzlichen Voraussetzungen besondere Überwachungsmaßnahmen anzuordnen;
+- 15. anzuordnen, dass in Z 13 angeführte Umschließungen so zu kennzeichnen sind, dass aus der Kennzeichnung der Abnehmer der Ware zu ersehen ist.
 (2) In Ausübung der amtlichen Aufsicht stehen den Zollorganen auch alle Befugnisse zu, die ihnen nach dem Zollrechts-Durchführungsgesetz zustehen.
+(3) Den Zollorganen sind Organe der mit der Erhebung der Verbrauchsteuern betrauten Verwaltungen anderer Mitgliedstaaten gleichgestellt, wenn sie im Rahmen gemeinschaftlicher Austausch- oder Ausbildungsprogramme Dienststellen der österreichischen Zollverwaltung zugeteilt sind. Eine solche Zuteilung ist nur zulässig, wenn gewährleistet ist, dass das ausländische Organ in der Lage ist, alle Rechte und Pflichten eines österreichischen Zollorganes wahrzunehmen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12053416","since":"1995-01-01"} -->
+<!-- {"label":"§ 88","id":"NOR40014355","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 88. Der Inhaber eines der amtlichen Aufsicht unterliegenden Grundstückes, Gebäudes, Betriebes oder Raumes und derjenige, in dessen Gewahrsame sich im § 86 Abs. 1 Z 2 bezeichneten Transportmittel oder Transportbehälter befinden, ist verpflichtet, die Vornahme der zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen ohne jeden Verzug zu ermöglichen, die erforderlichen Hilfsdienste unentgeltlich zu leisten und die nötigen Hilfsmittel unentgeltlich beizustellen.
+§ 88. (1) Der Inhaber eines der amtlichen Aufsicht unterliegenden Grundstückes, Gebäudes, Betriebes oder Raumes und derjenige, in dessen Gewahrsame sich im § 86 Abs. 1 Z 2 bezeichneten Transportmittel oder Transportbehälter befinden, ist verpflichtet, die Vornahme der zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen ohne jeden Verzug zu ermöglichen, die erforderlichen Hilfsdienste unentgeltlich zu leisten und die nötigen Hilfsmittel unentgeltlich beizustellen.
+(2) Der Inhaber eines Steuerlagers oder eines Verwendungsbetriebes und der berechtigte Empfänger sind verpflichtet, dem Zollamt unverzüglich Umstände anzuzeigen, die den Verdacht auf innergemeinschaftliche Betrugshandlungen oder Finanzvergehen zulassen.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12053417","since":"1995-01-01"} -->
@@ -1169,19 +1141,14 @@ Der durchschnittliche Lagerbestand ist die Alkoholmenge, die sich ergibt, wenn d
 § 90. Der Bundesminister für Finanzen hat für die Prüfung technischer Fragen, die sich auf Grund dieses Bundesgesetzes ergeben, Beamte oder Vertragsbedienstete als Prüfer zu bestellen, die insbesondere die Verkehrsfähigkeit von Spirituskontrollmeßapparaten im Sinne des Maß- und Eichgesetzes, BGBl. Nr. 152/1950, zu prüfen haben (Meßrichtigkeitsprüfung). Die Bestellung ist an den Nachweis der erforderlichen technischen Kenntnisse geknüpft. Über das Ergebnis jeder Prüfung ist eine Niederschrift aufzunehmen, die, sofern es sich nicht um die Zulassung eines Meßgerätes handelt, dem Befundprotokoll anzuschließen ist. Der Prüfer kann durch geeignete Maßnahmen die Meßgeräte oder Teile davon gegen eine Veränderung sichern, soweit nicht eine eichbehördliche Sicherung erfolgt.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12055428","since":"1997-01-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 91","id":"NOR40014356","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**Teil II**
-**Alkoholmonopol**
-**Gegenstand**
-§ 91. Das Alkoholmonopol umfaßt
-- 1. die Herstellung von Alkohol der Pos. 2207 der Kombinierten Nomenklatur und
-- 2. die Herstellung von Alkohol aus Kartoffeln, Getreide, anderen stärkehältigen Waren und Rübenstoffen.
+§ 91. Wer Alkohol entgegen dem Verbot des § 20 Abs. 2 herstellt, begeht ein Finanzvergehen und ist bei Vorsatz mit einer Geldstrafe bis zu 15 000 Euro und bei Fahrlässigkeit mit einer Geldstrafe bis zu 8 000 Euro zu bestrafen. Wer das im ersten Satz bezeichnete Finanzvergehen nach dem 31. Dezember 2000 und vor dem 1. Jänner 2002 begeht, ist bei Vorsatz mit einer Geldstrafe bis zu 200 000 S und bei Fahrlässigkeit mit einer Geldstrafe bis zu 100 000 S zu bestrafen. Handelt der Täter vorsätzlich, so ist daneben nach Maßgabe des § 17 des Finanzstrafgesetzes auf Verfall zu erkennen. Der Verfall umfasst auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12053435","since":"1995-01-01"} -->
+<!-- {"label":"§ 107","id":"NOR40014357","since":"2001-01-01"} -->
 
-**Teil III**
+**Teil II**
 **Übergangs- und Schlußbestimmungen**
 § 107. (1) Für den Teil oder die Teile eines Betriebes, in welchen sich am Tag vor Inkrafttreten dieses Bundesgesetzes eine verschlußsicher eingerichtete Herstellungsanlage befindet, die als Verschlußbrennerei eingerichtet und betrieben wurde, gilt mit Inkrafttreten dieses Bundesgesetzes eine Betriebsbewilligung für eine Verschlußbrennerei (§ 20) als erteilt, wenn
 - 1. sich zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes kein Alkohol in diesen Teilen, ausgenommen der Herstellungsanlage, befindet und
@@ -1191,26 +1158,9 @@ Der durchschnittliche Lagerbestand ist die Alkoholmenge, die sich ergibt, wenn d
 (2) Inhaber der Verschlußbrennerei ist der Brennereibesitzer.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12055430","since":"1997-01-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 108","id":"NOR40014358","since":"2001-01-01"} -->
 
-§ 108. (1) Verschlußbrennereien, die am 1. Jänner 1995 berechtigt waren, als landwirtschaftliche Verschlußbrennereien oder Melassebrennereien Alkohol an die Verwertungsstelle des Österreichischen Alkoholmonopols abzuliefern, können Alkohol selbst oder durch andere in einem dem Jahresdurchschnitt (Abs. 2) entsprechenden Anteil an der Jahresmenge (Abs. 3) aus inländischen alkoholbildenden stärkehaltigen Stoffen oder inländischen Rübenstoffen gewinnen. Wird der Anteil an einer Jahresmenge durch eine andere Verschlußbrennerei gewonnen, so kann er bis zum Ablauf des Kalenderjahres 2000 ausgenützt werden.
-(2) Als Jahresdurchschnitt gilt der Durchschnitt jener Alkoholmengen, die auf Grund regelmäßiger Brennrechte in den Betriebsjahren 1992/93 und 1993/94 hergestellt, sowie von Brennereien als Anteile am Bedarf der Verwertungsstelle des Österreichischen Alkoholmonopols im Kalenderjahr 1995 an diese abgeliefert wurden. Anteile von gewerblichen Verschlußbrennereien werden den landwirtschaftlichen Verschlußbrennereien zugeordnet, auf welche die Anteile übertragen wurden. Übertragungen von Anteilen am Bedarf der Verwertungsstelle des Österreichischen Alkoholmonopols und Befreiungen vom Überbrandabzug sind bei Melassebrennereien zu berücksichtigen.
-(3) Das Bundesministerium für Finanzen stellt für landwirtschaftliche Verschlußbrennereien und Melassebrennereien Alkoholmengen unter Beachtung der Erzeugerpreisregelungen des Abs. 5 als Jahresmengen fest, die nach betriebswirtschaftlichen Grundsätzen mit finanzieller Stützung des Bundes im Jahr
-- a) 1997 von höchstens 120 Millionen Schilling,
-- b) 1998 von höchstens 100 Millionen Schilling,
-- c) 1999 von höchstens 80 Millionen Schilling,
-- d) 2000 von höchstens 60 Millionen Schilling,
-unter Berücksichtigung von Erzeugungs-, Lager-, Transport-, Reinigungs- und Vertriebskosten hergestellt werden können.
-(4) Das Bundesministerium für Finanzen zahlt an die im Abs. 1 bezeichneten Betriebe jene Teile der in Abs. 3 angeführten Stützung, welche auf sie als Anteil an der für sie maßgeblichen Jahresmenge entfallen. Wenn die im Abs. 1 bezeichneten Betriebe ein Unternehmen gründen, das als Erzeugergemeinschaft die Vermarktung des hergestellten Alkohols zum Gegenstand hat, zahlt das Bundesministerium für Finanzen die im ersten Satz angeführte Stützung in monatlichen Teilbeträgen an dieses Unternehmen. Bei Verkauf des Alkohols ist vorzusorgen, daß das Preisniveau der Europäischen Gemeinschaft nicht durch unüblich niedrige Verkaufspreise gestört wird.
-(5) Das Bundesministerium für Finanzen setzt für Zwecke der Alkoholverrechnung Erzeugerpreise für Rohspiritus aus
-- a) landwirtschaftlichen Verschlußbrennereien fest, die davon ausgehen, daß jede Brennerei jährlich 3 000 hl A aus dem billigsten stärkehaltigen Rohstoff herstellt. Degressive Zuschläge können festgesetzt werden, soweit Kartoffeln als Rohstoff eingesetzt werden. Abschläge sind festzusetzen, soweit eine Erzeugung von Alkohol nicht den Produktions- und Vermarktungsbedingungen unterworfen sein soll.
-- b) Melassebrennereien fest, die davon ausgehen, daß Alkohol aus diesen Brennereien im Jahr
-  - ba) 1997 im Ausmaß von 11 500 hl A,
-  - bb) 1998 im Ausmaß von 21 500 hl A,
-  - bc) 1999 im Ausmaß von 26 500 hl A,
-  - bd) 2000 im Ausmaß von 30 000 hl A,
-hergestellt wird, der nicht den Produktions- und Vermarktungsbedingungen unterworfen sein soll.
-(6) Das Bundesministerium für Finanzen kann alle Umstände, die für die Entwicklung der Kosten der Herstellung, der Lagerung, des Transportes und des Vertriebs von Alkohol aus den in Abs. 4 genannten Betrieben von Bedeutung sind, erheben. Es kann für diesen Zweck in den Betrieben Prüfungen vornehmen, Auskunft verlangen und Nachschau halten.
+§ 108. Freischeine, die vor dem 1. Jänner 2001 erlassen wurden, gelten als Freischeine im Sinne der §§ 11 bis 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12053437","since":"1995-01-01"} -->
@@ -1271,9 +1221,10 @@ S 23, vom 26. Mai 1941, RMinBl. S 141, und vom 20. April 1943, RZBl. S 81, ausge
 - 7. § 35a des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, in der Fassung der Behörden-Überleitungsgesetznovelle StGBl. Nr. 236/1945.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12053443","since":"1995-01-01"} -->
+<!-- {"label":"§ 115","id":"NOR40014359","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 115. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Bestimmungen anderer Bundesgesetze, auf welche dieses Bundesgesetz verweist, in ihrer jeweils geltenden Fassung anzuwenden.
+§ 115. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Bestimmungen anderer Bundesgesetze, auf welche dieses Bundesgesetz verweist, in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Die Zuständigkeit der Zollämter bestimmt sich, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nach dem Abgabenverwaltungsorganisationsgesetz.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12055432","since":"1996-08-21"} -->
