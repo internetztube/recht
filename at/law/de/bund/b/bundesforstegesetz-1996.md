@@ -13,15 +13,17 @@ language_status: "official"
 # Bundesforstegesetz 1996
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12088376","since":"1996-12-31"} -->
+<!-- {"label":"§ 1","id":"NOR40013615","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Substanzerhaltungspflicht**
-§ 1. (1) (Verfassungsbestimmung) Der von den Österreichischen Bundesforsten verwaltete Liegenschaftsbestand gemäß § 1 Abs. 1 und 2 und § 14 Abs. 4 des Bundesgesetzes über den Wirtschaftskörper „Österreichische Bundesforste”, BGBl. Nr. 610/1977, und nach Abs. 2 erworbene Liegenschaften sind unter Berücksichtigung der in Abs. 3 und § 2 Abs. 3 vorgesehenen Ausnahmeregelungen sowie unbeschadet abweichender Bestimmungen des Bundesgesetzes über die Errichtung der landwirtschaftlichen Bundesversuchswirtschaften Gesellschaft m. b. H., BGBl. Nr. 794/1996, im Eigentum des Bundes zu erhalten. Das Eigentumsrecht des Bundes ist im Grundbuch durch den Vermerk „Republik Österreich (Österreichische Bundesforste)” ersichtlich zu machen. Erlöse aus Veräußerungen von diesen im Eigentum des Bundes stehenden Liegenschaften sind zum Ankauf neuer Liegenschaften oder zur sonstigen Verbesserung der Vermögenssubstanz zu verwenden.
+§ 1. (1) (Verfassungsbestimmung) Der von den Österreichischen Bundesforsten verwaltete Liegenschaftsbestand gemäß § 1 Abs. 1 und 2 und § 14 Abs. 4 des Bundesgesetzes über den Wirtschaftskörper „Österreichische Bundesforste“„, BGBl. Nr. 610/1977, und nach Abs. 2 erworbene Liegenschaften sind unter Berücksichtigung der in Abs. 3 und § 2 Abs. 3 vorgesehenen Ausnahmeregelungen sowie unbeschadet abweichender Bestimmungen des Bundesgesetzes über die Errichtung der landwirtschaftlichen Bundesversuchswirtschaften Gesellschaft m. b. H., BGBl. Nr. 794/1996, im Eigentum des Bundes zu erhalten. Das Eigentumsrecht des Bundes ist im Grundbuch durch den Vermerk „Republik Österreich (Österreichische Bundesforste)“ ersichtlich zu machen. Erlöse aus Veräußerungen von diesen im Eigentum des Bundes stehenden Liegenschaften sind zum Ankauf neuer Liegenschaften oder zur sonstigen Verbesserung der Vermögenssubstanz zu verwenden.
 (2) In den Liegenschaftsbestand nach Abs. 1 können durch Verordnung des Bundesministers für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen und dem jeweils zuständigen Bundesminister sämtliche übrige Forstflächen des Bundes übertragen werden. Die in § 2 Abs. 1 genannte Gesellschaft kann im Namen und auf Rechnung des Bundes Liegenschaften erwerben, wobei in diesen Angelegenheiten den in § 10 Abs. 2 Z 1 und 2 genannten Mitgliedern des Aufsichtsrats ein Vetorecht zukommt und diese hiebei an Weisungen des jeweils nominierenden Bundesministers gebunden sind. Die Zugehörigkeit der übertragenen und erworbenen Grundstücke zu dem in Abs. 1 angeführten Liegenschaftsbestand ist im Grundbuch gemäß Abs. 1 zweiter Satz ersichtlich zu machen. Das Recht der Gesellschaft, Liegenschaften im eigenen Namen und auf eigene Rechnung zu erwerben, eigene Liegenschaften zu belasten oder zu veräußern, bleibt unberührt.
+(2a) Seeuferflächen oder Seen, die dem Liegenschaftsbestand nach Abs. 1 angehören, sind nach Maßgabe des Abs. 1 im Eigentum des Bundes zu erhalten. Der Erlös aus Veräußerungen ist zum Ankauf neuer Seeuferflächen oder Seen oder zur Erhaltung oder Verbesserung der Substanz von Seeuferflächen oder Seen zu verwenden. Für Flächen des öffentlichen Wassergutes an stehenden Gewässern, die in das Vermögen der Österreichischen Bundesforste AG übertragen werden, gelten § 4 Abs. 8 und 9 Wasserrechtsgesetz 1959 nicht. Die im Fischereikataster eingetragenen Rechte bleiben davon unberührt.
 (3) (Verfassungsbestimmung) Die Gesellschaft kann
 - 1. unbeschadet Abs. 1 dritter Satz im Rahmen der dem Bundesminister für Finanzen im jährlichen Bundesfinanzgesetz eingeräumten Ermächtigung Liegenschaften des Bundes, die im Grundbuch als in der Verwaltung der Österreichischen Bundesforste stehend bezeichnet sind (Abs. 1), im Namen und auf Rechnung des Bundes veräußern,
 - 2. unter Wahrung der Substanz des Liegenschaftsvermögens Liegenschaften des Bundes im Zusammenhang mit der Ablösung oder Umwandlung von Nutzungsrechten im Sinn des § 1 des Grundsatzgesetzes 1951 über die Behandlung der Wald- und Weidenutzungsrechte sowie besonderer Felddienstbarkeiten, BGBl. Nr. 103, veräußern oder belasten,
 wobei in diesen Angelegenheiten dem in § 10 Abs. 2 Z 2 genannten Mitglied des Aufsichtsrats ein Vetorecht zukommt und dieses hiebei an Weisungen des Bundesministers für Finanzen gebunden ist. Die Bestimmungen des Grundsatzgesetzes 1951 über die Behandlung der Wald- und Weidenutzungsrechte sowie besonderer Felddienstbarkeiten, BGBl. Nr. 103, und der darauf beruhenden Landesausführungsgesetze bleiben unberührt.
+(3a) Gletscherflächen oder Flächen, die Teil von Nationalparken sind, und strategisch wichtige Wasserressourcen dürfen nicht verkauft werden. Dies gilt nicht für Verkäufe an Gebietskörperschaften.
 (4) Die Gesellschaft hat dafür zu sorgen, daß über die gemäß Abs. 2 und 3 vorgenommenen Liegenschaftstransaktionen gesonderte Aufzeichnungen geführt werden und zur finanziellen Abwicklung ein gesondertes Konto eingerichtet wird, dem die Erlöse aus Grundstücksverkäufen gutzubringen und die Kosten des Erwerbs von Liegenschaften sowie die im Zusammenhang mit den Liegenschaftstransaktionen anfallenden Kosten anzulasten sind. Über die Liegenschaftstransaktionen hat die Gesellschaft dem Bundesminister für Finanzen und dem Bundesminister für Land- und Forstwirtschaft laufend zu berichten.
 (5) Der Bundesminister für Finanzen kann auf Ersuchen der Gesellschaft im Zusammenhang mit den Liegenschaftstransaktionen und der Liegenschaftsverwaltung Schätzgutachten gegen Entgelt abgeben.
 (6) Soweit eine Verordnung nach Abs. 2 erster Satz militärisch genutzte Liegenschaften, insbesondere ständige Übungsflächen, militärische Munitionslager, militärische Befestigungsanlagen oder militärische Anlagen für Zwecke der Luftraumüberwachung, erfaßt, dürfen diese Liegenschaften ihrem Verwendungszweck nicht entzogen werden.
@@ -47,7 +49,7 @@ wobei in diesen Angelegenheiten dem in § 10 Abs. 2 Z 2 genannten Mitglied des A
 (2) Sind Kunstwerke untrennbar mit Liegenschaften im Sinne des § 2 Abs. 3 verbunden, kommt dem Bund hinsichtlich dieser Liegenschaften ein Vorkaufsrecht zu. Dies gilt auch für Liegenschaften mit Gebäuden, die im Zeitpunkt des Eigentumsübergangs unter Denkmalschutz stehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12088379","since":"1996-12-31"} -->
+<!-- {"label":"§ 4","id":"NOR40013616","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Aufgaben**
 § 4. (1) (Verfassungsbestimmung) Der Gesellschaft obliegt
@@ -57,11 +59,18 @@ wobei in diesen Angelegenheiten dem in § 10 Abs. 2 Z 2 genannten Mitglied des A
 (2) Die Gesellschaft hat bei der Produktion und Verwertung des Rohstoffes Holz, der forstlichen Nebenprodukte und allenfalls deren Weiterverarbeitung den bestmöglichen wirtschaftlichen Erfolg zu erzielen.
 (3) Der Gesellschaft obliegt weiters die Wahrnehmung von Rechten und die Erfüllung von Aufgaben und Verpflichtungen des Wirtschaftskörpers Österreichische Bundesforste oder der Gesellschaft aus Vereinbarungen gemäß Art. 15a B-VG über die Errichtung und den Betrieb der Nationalparks Donau-Auen und Kalkalpen.
 (4) Der Bundesminister für Land- und Forstwirtschaft als Eigentümervertreter des von der Gesellschaft verwalteten Bundesvermögens kann, soweit finanzielle Angelegenheiten des Bundes betroffen sind im Einvernehmen mit dem Bundesminister für Finanzen, durch Verordnung die Gesellschaft zu weiteren Maßnahmen, wie sie sich für den Bund auf Grund seines Eigentumsrechtes ergeben, ermächtigen.
-(5) Die Gesellschaft ist zu allen Geschäften und Maßnahmen berechtigt, die im Hinblick auf den Unternehmensgegenstand notwendig oder nützlich erscheinen, insbesondere zur Errichtung von Zweigniederlassungen und Tochtergesellschaften im In- oder Ausland sowie zur Beteiligung an anderen Unternehmen.
-(6) Der Gesellschaft gebührt für die ihr obliegenden Aufgaben gemäß Abs. 1 und 4 kein gesondertes Entgelt.
+(5) Bei der Verwaltung von Seeuferflächen oder Seen ist auf den Erhalt der natürlichen Seeuferteile sowie den freien Zugang zu den Seen besonders Bedacht zu nehmen. Weiters ist besonders Bedacht zu nehmen, dass die Seeuferflächen oder Seen
+- 1. der Erhaltung der ökologischen Funktionsfähigkeit der Gewässer,
+- 2. dem Schutz ufernaher Grundwasservorkommen,
+- 3. dem Rückhalt von Hochwasser,
+- 4. der Instandhaltung der Gewässer sowie der Errichtung und Instandhaltung von Wasserbauten und gewässerkundlicher Einrichtungen,
+- 5. der Erholung der Bevölkerung
+dienen. Der Vorstand hat bis zum 31. Dezember 2001 ein Konzept über die Grundsätze der Seeuferpolitik der Gesellschaft vorzulegen. Das Konzept oder dessen Änderung bedürfen der Zustimmung des Aufsichtsrats, wobei den in § 10 Abs. 2 Z 1 und 2 genannten Mitgliedern des Aufsichtsrats ein Vetorecht zukommt und diese hiebei an Weisungen des jeweils nominierenden Bundesministers gebunden sind. Dieser Absatz gilt auch für Seeuferflächen oder Seen im Eigentum der Österreichischen Bundesforste AG.
+(6) Die Gesellschaft ist zu allen Geschäften und Maßnahmen berechtigt, die im Hinblick auf den Unternehmensgegenstand notwendig oder nützlich erscheinen, insbesondere zur Errichtung von Zweigniederlassungen und Tochtergesellschaften im In- oder Ausland sowie zur Beteiligung an anderen Unternehmen.
+(7) Der Gesellschaft gebührt für die ihr obliegenden Aufgaben gemäß Abs. 1 und 4 kein gesondertes Entgelt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12088380","since":"1996-12-31"} -->
+<!-- {"label":"§ 5","id":"NOR40013617","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Ziele**
 § 5. Bei der Erfüllung der in § 4 genannten Aufgaben hat die Gesellschaft insbesondere folgende Zielsetzungen zu beachten:
@@ -69,7 +78,7 @@ wobei in diesen Angelegenheiten dem in § 10 Abs. 2 Z 2 genannten Mitglied des A
 - 2. die Schutz-, Wohlfahrts- und Erholungswirkungen des Waldes sind bestmöglich zu sichern und weiterzuentwickeln;
 - 3. die Trink- und Nutzwasserreserven sind zu erhalten;
 - 4. die Interessen der Landwirtschaft, insbesondere der bergbäuerlichen Betriebe, sind zu berücksichtigen;
-- 5. Flächen außerhalb des Waldes, die für Erholungszwecke im besonderen Maße geeignet sind, wie Seeufer, sind vor allem diesen Zwecken zugänglich zu machen;
+- 5. Flächen außerhalb des Waldes, die für Erholungszwecke im besonderen Maße geeignet sind, sind vor allem diesen Zwecken zugänglich zu machen;
 - 6. die öffentlichen Interessen an ökologisch besonders wertvollen oder sensiblen Gebieten und Naturdenkmälern sind zu wahren;
 insbesondere kann an der Gestaltung und Erhaltung von Nationalpark-Flächen, sowie an Flächen, die nach Naturschutzgesetzen unter Schutz gestellt sind, mitgewirkt werden;
 - 7. bei der Wildbewirtschaftung ist auf das ökologische Gleichgewicht zu achten;
@@ -95,10 +104,10 @@ in alle diese Liegenschaften betreffenden Rechtsverhältnisse mit Dritten ein.
 (3) Die Einräumung des Fruchtgenußrechts ist von allen bundesgesetzlich geregelten Abgaben befreit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12088383","since":"1996-12-31"} -->
+<!-- {"label":"§ 8","id":"NOR40013618","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Fruchtgenußentgelt**
-§ 8. (1) Für die Einräumung des Fruchtgenußrechts hat die Gesellschaft ein jährliches Fruchtgenußentgelt an den Bund zu entrichten. Dieses beträgt 50% des Jahresüberschusses der Gesellschaft (§ 231 Abs. 2 Z 22 HGB). Für das Kalenderjahr 1997 gelangt ein pauschales Fruchtgenußentgelt in Höhe von 50 Millionen Schilling am 1. Juli 1997 zur Verrechnung.
+§ 8. (1) Für die Einräumung des Fruchtgenußrechts hat die Gesellschaft ein jährliches Fruchtgenußentgelt an den Bund zu entrichten. Dieses beträgt 50% des Jahresüberschusses der Gesellschaft (§ 231 Abs. 2 Z 22 HGB).
 (2) Das Fruchtgenußentgelt gemäß Abs. 1 erster Satz ist quartalsweise im nachhinein zunächst auf Grundlage des budgetierten Jahresüberschusses zu entrichten, wobei nach Feststellung des Jahresabschlusses eine allfällige Differenz bei den darauffolgenden Quartalszahlungen auszugleichen ist.
 (3) Im Kalenderjahr 1997 sind unabhängig von der Höhe des Jahreserfolges als Abgeltung für Vorperiodenergebnisse der um 180 Millionen Schilling erhöhte Mehrbetrag, um den das im Rahmen der Sacheinlage (§ 2 Abs. 2) eingelegte Umlaufvermögen (§ 224 Abs. 2 lit. B HGB) unter Berücksichtigung der Rechnungsabgrenzungsposten (§ 224 Abs. 2 lit. C und Abs. 3 lit. E HGB) die übertragenen Verbindlichkeiten (§ 224 Abs. 3 lit. D HGB) zum Einlagestichtag übersteigt, jedenfalls aber 700 Millionen Schilling an den Bund abzuführen. Dieser Betrag ist je zur Hälfte zum 1. Juli 1997 und 1. Dezember 1997 fällig.
 
@@ -109,10 +118,10 @@ in alle diese Liegenschaften betreffenden Rechtsverhältnisse mit Dritten ein.
 § 9. Die Satzung der Gesellschaft und deren Änderungen bedürfen der Zustimmung des Bundesministers für Finanzen. Die Satzung ist bei der Anmeldung der Gesellschaft zur Eintragung in das Firmenbuch vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12088385","since":"1996-12-31"} -->
+<!-- {"label":"§ 10","id":"NOR40013619","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Organe**
-§ 10. (1) Der Vorstand der Gesellschaft besteht aus zwei Mitgliedern, die nach dem Bundesgesetz über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521/1982, vom Aufsichtsrat zu bestellen sind. Die Bestellung des ersten Vorstands ist bis zum 28. Februar 1997 vorzunehmen. Ab dem Zeitpunkt der Entstehung der Gesellschaft führt der bisherige, aus drei Mitgliedern bestehende Vorstand des Wirtschaftskörpers „Österreichische Bundesforste“ bis zum 28. Februar 1997 die Geschäfte der Gesellschaft und ist in das Firmenbuch einzutragen. Im Fall der Handlungsunfähigkeit des interimistischen Vorstandes ist vom Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen ein anderer interimistischer Vorstand zu bestellen.
+§ 10. (1) Der Vorstand der Gesellschaft besteht aus zwei Mitgliedern, die nach dem Bundesgesetz über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521/1982, vom Aufsichtsrat zu bestellen sind.
 (2) Der Aufsichtsrat der Gesellschaft besteht aus sechs Mitgliedern, wovon
 - 1. drei Mitglieder vom Bundesminister für Land- und Forstwirtschaft,
 - 2. ein Mitglied vom Bundesminister für Finanzen und
@@ -120,19 +129,20 @@ in alle diese Liegenschaften betreffenden Rechtsverhältnisse mit Dritten ein.
 zu nominieren sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12088386","since":"1996-12-31"} -->
+<!-- {"label":"§ 11","id":"NOR40013620","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Unternehmenskonzept, Bewertung**
 § 11. (1) Der erste Vorstand hat bis 31. Dezember 1997 dem Aufsichtsrat ein Unternehmenskonzept zur Genehmigung vorzulegen, aus dem sich die Unternehmensstrategie zur langfristigen Absicherung der Wirtschaftlichkeit der Gesellschaft unter besonderer Beachtung von § 4 Abs. 2 ergibt. Das Unternehmenskonzept bedarf der Zustimmung des Aufsichtsrats.
 (2) Die Wertansätze für die Sacheinlage gemäß § 2 Abs. 2, einschließlich der Liegenschaften im Sinn des § 2 Abs. 3, sind unter Bedachtnahme auf § 202 Abs. 1 HGB vom Vorstand festzulegen. Diese Werte gelten als Anschaffungskosten für die steuerliche Gewinnermittlung. Eine Bindung an die Wertansätze der Vermögensrechnung des Wirtschaftskörpers „Österreichische Bundesforste“ besteht nicht.
 (3) Die Wertansätze der Sacheinlage sind dem Aufsichtsrat zur Feststellung vorzulegen.
-(4) Das Geschäftsjahr der Gesellschaft entspricht dem Kalenderjahr.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12088387","since":"1996-12-31"} -->
+<!-- {"label":"§ 12","id":"NOR40013621","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Abgaben- und Gerichtsgebührenbefreiung**
 § 12. (1) Alle Vorgänge gemäß diesem Bundesgesetz im Zusammenhang mit der Gründung der Gesellschaft, der Vermögensübertragung und der Übertragung von Rechten, Forderungen und Verbindlichkeiten vom Wirtschaftskörper Österreichische Bundesforste auf die Gesellschaft und im Zusammenhang mit der Übertragung von Liegenschaften nach § 1 Abs. 2 erster Satz sind von allen bundesgesetzlich geregelten Abgaben befreit; sie gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994, BGBl. Nr. 663.
+(2) Die Übertragung von Liegenschaften zwischen dem Bund und der Gesellschaft ist von allen bundesgesetzlich geregelten Abgaben befreit. § 1 Abs. 2a dritter Satz gilt sinngemäß.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12088388","since":"1996-12-31"} -->
@@ -176,6 +186,13 @@ Die gemäß Z 2 außer Kraft tretenden Bestimmungen der Bundesforste-Dienstordnu
 
 **Außerkrafttreten**
 § 17. Das Bundesgesetz über den Wirtschaftskörper „Österreichische Bundesforste“, BGBl. Nr. 610/1977, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 793/1996, tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40013622","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Übertragungsermächtigung**
+§ 17a. (1) Der Bundesminister für Finanzen wird ermächtigt, folgende Flächen des öffentlichen Wassergutes (§ 4 des Wasserrechtsgesetzes 1959) an stehenden Gewässern an die Österreichischen Bundesforste AG zu übertragen: Attersee, Wörthersee, Ossiacher See, Millstätter See, Weißensee, Brennsee, Afritzersee, Längsee, Presseggersee, Baßgeigersee und Falkertsee. Jedem Übertragungsvorgang hat eine Prüfung in sinngemäßer Anwendung von § 150 Abs. 3 des Aktiengesetzes 1965 durch zwei Prüfer voranzugehen. Die Prüfer sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen zu bestellen. Die §§ 2 Abs. 4 und 11 Abs. 2 dieses Bundesgesetzes sind sinngemäß anzuwenden. Ein Entgelt für diese Übertragung oder eine Ausschüttung auf Grund einer Rücklagenauflösung darf höchstens in der Höhe des Wertes des übertragenen Vermögens erfolgen.
+(2) Diese Bestimmung tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12088393","since":"1996-12-31"} -->
