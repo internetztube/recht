@@ -13,8 +13,9 @@ language_status: "official"
 # Väter-Karenzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12104207","since":"1990-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40052583","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+**Abschnitt 1**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für
 - 1. alle Arbeitsverhältnisse und Dienstverhältnisse, die auf einem privatrechtlichen Vertrag beruhen,
@@ -26,8 +27,10 @@ language_status: "official"
 - 2. Dienstverhältnisse zu einem Land, einem Gemeindeverband oder einer Gemeinde, soweit sie nicht gesetzlich vom Bund zu regeln sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40022224","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40052584","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+**Abschnitt 2**
+**Karenz**
 **Anspruch auf Karenz**
 § 2. (1) Dem Arbeitnehmer ist auf sein Verlangen Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres seines Kindes, sofern im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt, und
 - 1. die Mutter nicht gleichzeitig Karenz in Anspruch nimmt, ausgenommen im Falle des § 3 Abs. 2, oder
@@ -41,11 +44,11 @@ language_status: "official"
 (8) Die Karenz endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind aufgehoben wird und der Arbeitgeber den vorzeitigen Antritt des Dienstes begehrt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40022225","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40052585","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 **Teilung der Karenz zwischen Vater und Mutter**
 § 3. (1) Die Karenz nach § 2 kann zweimal geteilt und abwechselnd mit der Mutter in Anspruch genommen werden. Ein Karenzteil muss mindestens drei Monate betragen und beginnt zu dem in § 2 Abs. 2 oder 3 vorgesehenen Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz der Mutter.
-(2) Aus Anlass des erstmaligen Wechsels der Betreuungsperson kann der Arbeitnehmer gleichzeitig mit der Mutter Karenz in der Dauer von einem Monat in Anspruch nehmen, wobei der Anspruch auf Karenz ein Monat vor dem im § 2 Abs. 1 oder § 4 Abs. 1 zweiter Satz vorgesehenen Zeitpunkt endet.
+(2) Aus Anlass des erstmaligen Wechsels der Betreuungsperson kann der Arbeitnehmer gleichzeitig mit der Mutter Karenz in der Dauer von einem Monat in Anspruch nehmen, wobei der Anspruch auf Karenz ein Monat vor dem im § 2 Abs. 1 oder § 4 Abs. 1 dritter Satz vorgesehenen Zeitpunkt endet.
 (3) Nimmt der Arbeitnehmer Karenz im Anschluss an eine Karenz der Mutter in Anspruch, hat er spätestens drei Monate vor Ende der Karenz der Mutter seinem Arbeitgeber Beginn und Dauer seiner Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Frist kann Karenz nach Abs. 1 vereinbart werden.
 (4) Im Übrigen gilt § 2 Abs. 6 bis 8.
 
@@ -119,8 +122,10 @@ language_status: "official"
 § 7c. Für den Anspruch auf sonstige, insbesondere einmalige Bezüge (§ 67 Abs. 1 des Einkommensteuergesetzes 1988) und für Rechtsansprüche des Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, gilt § 15f Abs. 1 MSchG, für den Urlaubsanspruch § 15f Abs. 2 MSchG und für den Anspruch auf eine Dienstwohnung gilt während der Dauer seines Kündigungs- und Entlassungsschutzes § 16 MSchG.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40022233","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40052587","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+**Abschnitt 3**
+**Teilzeitbeschäftigung und Änderung der Lage der Arbeitszeit**
 **Teilzeitbeschäftigung**
 § 8. (1) Teilzeitbeschäftigung, ihr Beginn, ihre Dauer, ihr Ausmaß und ihre Lage sind zwischen Arbeitgeber und Arbeitnehmer zu vereinbaren. In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen beizuziehen.
 (2) Der Arbeitnehmer kann die Herabsetzung seiner Arbeitszeit um mindestens zwei Fünftel seiner gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit oder der vereinbarten wöchentlichen Arbeitszeit bis zum Ablauf des vierten Lebensjahres des Kindes in Anspruch nehmen, wenn keine Karenz in Anspruch genommen wird. Nimmt gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch, besteht der Anspruch auf Teilzeitbeschäftigung nur bis zum Ablauf des zweiten Lebensjahres des Kindes. Bei gleichzeitiger Inanspruchnahme der Teilzeitbeschäftigung mit der Mutter kann die Teilzeitbeschäftigung des Arbeitnehmers über den Ablauf des zweiten Lebensjahres des Kindes hinaus um die Anzahl der Monate verlängert werden, um die die Mutter ihre Teilzeitbeschäftigung vor Ablauf des zweiten Lebensjahres verkürzt.
@@ -153,8 +158,10 @@ beginnen.
 (4) Im Übrigen ist § 8 anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40022235","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40052597","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+**Abschnitt 4**
+**Sonstige Bestimmungen**
 **Spätere Geltendmachung der Karenz**
 § 9. (1) Lehnt der Arbeitgeber der Mutter, Adoptiv- oder Pflegemutter eine Teilzeitbeschäftigung ab und nimmt die Mutter keine Karenz für diese Zeit in Anspruch, so kann der Arbeitnehmer für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes, Karenz in Anspruch nehmen.
 (2) Der Arbeitnehmer hat Beginn und Dauer der Karenz unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
@@ -166,8 +173,9 @@ beginnen.
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40048876","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40052598","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+**Abschnitt 5**
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
 § 10. (1) Für Bedienstete, die in einem
 - 1. Dienstverhältnis zum Bund,
@@ -214,8 +222,11 @@ RDG.
 - 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12104514","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 11","id":"NOR40052600","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+**Abschnitt 6**
+**Schlussbestimmungen**
+**Verweisungen**
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 11a
@@ -254,7 +265,7 @@ RDG.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40048877","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 14","id":"NOR40052601","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -267,6 +278,11 @@ RDG.
 (8) §§ 2 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft und gelten, soweit § 12a nicht anderes bestimmt, für Arbeitnehmer, deren Kinder nach dem 31. Dezember 2001 geboren werden.
 (9) § 9a und § 10 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (10) § 10 Abs. 9 und 10 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten mit 1. Jänner 2004 in Kraft und sind auf Väter anzuwenden, deren Kinder nach dem 31. Dezember 2001 geboren sind.
+(11) Die §§ 7 Abs. 1 Z 2, 8 bis 8h und 10 Abs. 10, 13, 14, 17 bis 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 treten mit 1. Juli 2004 in Kraft und gelten für Väter (Adoptiv- oder Pflegeväter), deren Kinder nach dem 30. Juni 2004 geboren werden. Für Väter (Adoptiv- oder Pflegeväter), deren Kinder vor dem 1. Juli 2004 geboren wurden, gelten weiterhin die Bestimmungen der §§ 7 Abs. 1 Z 2, 8, 8a und 10 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 64/2004. Abweichend davon kann eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach den §§ 8 bis 8h und 10 Abs. 10, 13, 14, 17 bis 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 verlangt werden von einem
+- 1. Vater (Adoptiv- oder Pflegevater), wenn er oder die Mutter (Adoptiv- oder Pflegemutter) des Kindes sich am 1. Juli 2004 in Karenz nach diesem Bundesgesetz, dem MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes befindet, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der Karenz angetreten werden kann;
+- 2. Vater (Adoptiv- oder Pflegevater), wenn er oder die Mutter (Adoptiv- oder Pflegemutter) des Kindes sich am 1. Juli 2004 in Teilzeitbeschäftigung nach diesem Bundesgesetz, dem MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes befindet, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der ursprünglich vereinbarten Teilzeitbeschäftigung angetreten werden kann;
+- 3. Vater, wenn sich die Mutter des Kindes am 1. Juli 2004 in einem Beschäftigungsverbot nach § 5 Abs. 1 und 2 MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes befindet;
+- 4. Vater, wenn sich die Mutter des Kindes am 1. Juli 2004 im Anschluss an die Frist nach § 5 Abs. 1 und 2 MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes einen Gebührenurlaub verbraucht oder durch Krankheit oder Unglücksfall an der Dienstleistung verhindert ist und Karenz oder Teilzeitbeschäftigung nach dem MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes bereits geltend gemacht hat, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der Karenz bzw. der ursprünglich vereinbarten Teilzeitbeschäftigung angetreten werden kann.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
