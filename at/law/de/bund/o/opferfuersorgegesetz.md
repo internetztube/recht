@@ -47,7 +47,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (6) Bei Vorliegen besonderer Umstände kann auf Antrag der Opferfürsorgekommission (§ 17) der Bundesminister für Arbeit und Soziales die Nachsicht von den in Abs. 1 bis 4 und im § 4 Abs. 5 und 6 vorgesehenen Voraussetzungen erteilen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12092767","since":"1988-01-01","amended_by":"BGBl. Nr. 614/1987"} -->
+<!-- {"label":"§ 2","id":"NOR12107186","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
 **Begünstigungen, Fürsorge- und Entschädigungsmaßnahmen.**
 § 2. (1) Bis zu dem Zeitpunkte, in dem die staatsfinanziellen Bedingungen eine endgültige, dem Verdienste, beziehungsweise den Leiden der in § 1 genannten Opfer angemessene Regelung zulassen, werden Begünstigungen und Fürsorgemaßnahmen gewährt, und zwar:
@@ -89,7 +89,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (6) Opfern der politischen Verfolgung im Sinne des § 1 Abs. 2 lit. i, die eine Freiheitsbeschränkung in der Dauer von mindestens einem Jahr erlitten haben, ist an Stelle eines Opferausweises eine Amtsbescheinigung auszustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12092770","since":"1947-09-02"} -->
+<!-- {"label":"§ 5","id":"NOR12107187","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
 **Begünstigungen auf dem Gebiete der Unfall- und Rentenversicherung.**
 § 5. Inhabern einer Amtsbescheinigung oder eines Opferausweises werden besondere Begünstigungen auf dem Gebiete der Unfall- und Rentenversicherung nach Maßgabe der einschlägigen Sozialversicherungsvorschriften gewährt.
@@ -135,7 +135,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12106921","since":"1993-01-01","amended_by":"BGBl. Nr. 17/1993"} -->
+<!-- {"label":"§ 11","id":"NOR12107095","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
 **Rentenfürsorge.**
 § 11. (1) Gegenstand der Rentenfürsorge sind die Opferrente, die Hinterbliebenenrente, die Unterhaltsrente und die Beihilfe.
@@ -153,10 +153,8 @@ Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt 
 (9) Für im gemeinsamen Haushalt lebende Hinterbliebene nach demselben Opfer gebührt nur eine Unterhaltsrente (Beihilfe). Diese ist an jenen Haushaltsangehörigen flüssigzumachen, bei dem die volle Gewähr für eine widmungsgemäße Verwendung der Unterhaltsrente (Beihilfe) gegeben ist. Dieser Empfangsberechtigte ist nach Feststellung der maßgebenden Umstände im Bescheide über die Zuerkennung der Unterhaltsrente (Beihilfe) zu bestimmen. Sind eheliche oder uneheliche Kinder, Stiefkinder oder Enkel wegen einer Schul- oder Berufsausbildung gezwungen, während des überwiegenden Teiles des Jahres außerhalb des gemeinsamen Haushaltes zu leben, so kann ihnen für die Dauer einer solchen Schul- oder Berufsausbildung eine eigene Unterhaltsrente (Beihilfe) zuerkannt werden, sofern ihr Lebensunterhalt nicht anderweitig gesichert ist.
 (10) Inhabern einer Amtsbescheinigung, die eine Unterhaltsrente nach Abs. 5 lit. a oder c beziehen, ist auf Antrag für jedes in ihrer Versorgung stehende Kind (eheliches oder uneheliches Kind, Stiefkind) bis zu dessen vollendetem 18. Lebensjahr ein monatlicher Erziehungsbeitrag nach den Bestimmungen und im Ausmaß der in den §§ 16, 17 und 63 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, vorgesehenen Familienzulage zu gewähren. Für die Gewährung des Erziehungsbeitrages über das vollendete 18. Lebensjahr hinaus gilt § 41 des Kriegsopferversorgungsgesetzes 1957 sinngemäß.
 (11) Empfänger von Blinden- oder Pflegezulage haben Anspruch auf eine weitere Zulage in Höhe der gemäß § 12 Abs. 2 des Kriegsopferversorgungsgesetzes 1957 jeweils festgesetzten Zusatzrente.
-(12) Empfänger einer Unterhaltsrente, die keinen Anspruch auf Pflege(Blinden)zulage (§§ 18, 19 des Kriegsopferversorgungsgesetzes 1957) haben, und Empfänger einer Beihilfe (Abs. 7) erhalten, wenn sie derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, eine Zulage in der Höhe des gemäß § 105a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, jeweils festgesetzten Mindestbetrages für den Hilflosenzuschuß. Auf diese Zulage sind Leistungen der gleichen Art, auf die Empfänger einer Unterhaltsrente oder Beihilfe auf Grund anderer gesetzlicher Bestimmungen Anspruch haben, anzurechnen. Dies gilt jedoch nicht für Leistungen, die nach landesgesetzlichen Vorschriften über Sozialhilfe, Behindertenhilfe oder Blindenbeihilfen wegen Hilflosigkeit (Pflegebedürftigkeit), Blindheit oder praktischer Blindheit gewährt werden. Blinden, welche die vorangeführten Voraussetzungen erfüllen, ist die Hilflosenzulage in doppelter Höhe des gemäß § 105a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils festgesetzten Mindestbetrages für den Hilflosenzuschuß zu leisten. Als blind gilt, wer nichts oder nur so wenig sieht, daß er sich in einer ihm nicht ganz vertrauten Umwelt allein nicht zurechtfinden kann.
-(13) Alle Empfänger von Renten und Beihilfen haben Anspruch auf je eine alljährlich am 1. Mai und am 1. Oktober fällig werdende Sonderzahlung in Höhe der für diese Monate jeweils gebührenden Rentenfürsorgeleistungen einschließlich allfällig gebührender Erziehungsbeiträge.
-(14) Auf die Unterhaltsrente ist jedes Einkommen im Sinne des § 13 des Kriegsopferversorgungsgesetzes 1957 anzurechnen; zum Einkommen zählen auch 30 v. H. des Einkommens des Lebensgefährten. Soweit das Einkommen aus laufenden Monatsbezügen besteht, sind in einzelnen Monaten anfallende Sonderzahlungen nicht als Einkommen zu werten. Gemäß Abs. 2 und 3 zuerkannte Renten sowie Beschädigten- und Hinterbliebenen(Grund)renten nach dem Kriegsopferversorgungsgesetz 1957 sind auf die Unterhaltsrente nicht anzurechnen.
-(Anm.: Abs. 15 aufgehoben durch BGBl. Nr. 352/1970)
+(12) Alle Empfänger von Renten und Beihilfen haben Anspruch auf je eine alljährlich am 1. Mai und am 1. Oktober fällig werdende Sonderzahlung in Höhe der für diese Monate jeweils gebührenden Rentenfürsorgeleistungen einschließlich allfällig gebührender Erziehungsbeiträge.
+(13) Auf die Unterhaltsrente ist jedes Einkommen im Sinne des § 13 des Kriegsopferversorgungsgesetzes 1957 anzurechnen; zum Einkommen zählen auch 30 v. H. des Einkommens des Lebensgefährten. Soweit das Einkommen aus laufenden Monatsbezügen besteht, sind in einzelnen Monaten anfallende Sonderzahlungen nicht als Einkommen zu werten. Gemäß Abs. 2 und 3 zuerkannte Renten sowie Beschädigten- und Hinterbliebenen(Grund)renten nach dem Kriegsopferversorgungsgesetz 1957 sind auf die Unterhaltsrente nicht anzurechnen.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR12106922","since":"1993-01-01","amended_by":"BGBl. Nr. 17/1993"} -->
@@ -345,7 +343,7 @@ Verfahrensbestimmungen.
 (5) Die Geschäftsordnung der Opferfürsorgekommission erläßt der Bundesminister für soziale Verwaltung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12092796","since":"1970-01-01","amended_by":"BGBl. Nr. 205/1969"} -->
+<!-- {"label":"§ 18","id":"NOR12107189","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
 **Schluß- und Übergangsbestimmungen.**
 § 18. (1) Das Opferfürsorgegesetz vom 17. Juli 1945, St. G. Bl. Nr. 90, und seine Durchführungsverordnung vom 31. Oktober 1945, B. G. Bl. Nr. 34/46, treten mit dem Tage des Wirksamkeitsbeginnes dieses Bundesgesetzes insoweit außer Kraft, als sie Angelegenheiten regeln, die in die Zuständigkeit des Bundes fallen.
