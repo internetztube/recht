@@ -693,12 +693,24 @@ Artikel 58. Die Mitglieder des Bundesrates genießen während der ganzen Dauer i
 Artikel 59. Kein Mitglied des Nationalrates, des Bundesrates oder des Europäischen Parlamentes kann gleichzeitig einem der beiden anderen Vertretungskörper angehören.
 
 ## Art. 59a
-<!-- {"label":"Art. 59a","id":"NOR12010779","since":"1984-05-26","amended_by":"BGBl. Nr. 203/1984"} -->
+<!-- {"label":"Art. 59a","id":"NOR12015875","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-Art. 59a. (1) Öffentlichen Bediensteten ist, wenn sie sich um ein Mandat im Nationalrat bewerben oder wenn sie zu Mitgliedern des Nationalrates oder des Bundesrates gewählt wurden, die für die Bewerbung um das Mandat oder für die Ausübung des Mandates erforderliche freie Zeit zu gewähren. Die Dienstbezüge dieser öffentlichen Bediensteten sind für die Dauer der Mandatsausübung um 25 vH zu kürzen.
-(2) Für den Fall, daß solche Bedienstete an ihrem bisherigen Arbeitsplatz nicht eingesetzt werden können, haben die Dienstvorschriften anzuordnen, daß ihnen eine zumutbare gleichwertige Tätigkeit zuzuweisen ist.
-(3) Ist die Fortsetzung der Berufstätigkeit von öffentlichen Bediensteten, die Mitglieder des Nationalrates oder des Bundesrates sind, aus besonderen Gründen nicht möglich, so sind sie außer Dienst zu stellen; die Dienstvorschriften haben diese Gründe zu bezeichnen. Die Bezüge dieser öffentlichen Bediensteten dürfen keinesfalls höher sein, als sie im Fall des Abs. 1 wären.
-(4) Für den Fall von Meinungsverschiedenheiten zwischen dem Dienstgeber und den betroffenen öffentlichen Bediensteten über die Zumutbarkeit oder Gleichwertigkeit einer zugewiesenen Tätigkeit oder über die Voraussetzung für die Außerdienststellung zur Ausübung des Mandates haben die Dienstvorschriften vorzusehen, daß der Präsident des Nationalrates oder der Vorsitzende des Bundesrates zu hören ist.
+Artikel 59a. (1) Dem öffentlich Bediensteten ist, wenn er sich um ein Mandat im Nationalrat bewirbt, die für die Bewerbung um das Mandat erforderliche freie Zeit zu gewähren.
+(2) Der öffentlich Bedienstete, der Mitglied des Nationalrates oder des Bundesrates ist, ist auf seinen Antrag in dem zur Ausübung seines Mandates erforderlichen Ausmaß dienstfrei oder außer Dienst zu stellen. Während der Dienstfreistellung gebühren die Dienstbezüge in dem Ausmaß, das der im Dienstverhältnis tatsächlich erbrachten Arbeitsleistung entspricht, höchstens aber 75 vH der Dienstbezüge; diese Grenze gilt auch, wenn weder die Dienstfreistellung noch die Außerdienststellung in Anspruch genommen wird. Die Außerdienststellung bewirkt den Entfall der Dienstbezüge.
+(3) Kann ein öffentlich Bediensteter wegen der Ausübung seines Mandates an seinem bisherigen Arbeitsplatz nicht eingesetzt werden, so hat er Anspruch darauf, daß ihm eine zumutbar gleichwertige - mit seiner Zustimmung auch eine nicht gleichwertige - Tätigkeit zugewiesen wird. Die Dienstbezüge richten sich nach der vom Bediensteten tatsächlich ausgeübten Tätigkeit.
+
+## Art. 59b
+<!-- {"label":"Art. 59b","id":"NOR12015876","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+
+Artikel 59b. (1) Zur Kontrolle der Bezüge von öffentlich Bediensteten, die zu Mitgliedern des Nationalrates oder des Bundesrates gewählt wurden, wird bei der Parlamentsdirektion eine Kommission eingerichtet. Der Kommission gehören an:
+- 1. je ein von jedem Präsidenten des Nationalrates namhaft gemachter Vertreter,
+- 2. zwei vom Präsidenten des Bundesrates mit Zustimmung der Vizepräsidenten namhaft gemachte Vertreter,
+- 3. zwei Vertreter der Länder,
+- 4. zwei Vertreter der Gemeinden und
+- 5. ein Mitglied, das früher ein richterliches Amt ausgeübt hat.
+Die Mitglieder gemäß Z 3 bis 5 sind vom Bundespräsidenten zu ernennen, wobei die Bundesregierung bei ihren Vorschlägen (Art. 67) im Falle der Z 3 an einen gemeinsamen Vorschlag der Landeshauptleute und im Falle der Z 4 an einen Vorschlag des Österreichischen Gemeindebundes und an einen Vorschlag des Österreichischen Städtebundes gebunden ist. Die Mitglieder der Kommission gemäß Z 1 bis 4 müssen Personen sein, die früher eine Funktion im Sinne des Art. 19 Abs. 2 ausgeübt haben. Mitglied der Kommission kann nicht sein, wer einen Beruf mit Erwerbsabsicht ausübt. Die Mitgliedschaft in der Kommission endet mit einer Gesetzgebungsperiode, jedoch nicht vor der Namhaftmachung oder Ernennung des neuen Mitgliedes.
+(2) Die Kommission gibt auf Antrag eines öffentlich Bediensteten, der Mitglied des Nationalrates oder des Bundesrates ist, oder auf Antrag seiner Dienstbehörde eine Stellungnahme zu Meinungsverschiedenheiten ab, die in Vollziehung des Art. 59a oder in dessen Ausführung ergangener gesetzlicher Vorschriften zwischen dem öffentlich Bediensteten und seiner Dienstbehörde entstehen. Die Kommission gibt Stellungnahmen auch zu solchen Meinungsverschiedenheiten zwischen einem Richter und einem Senat oder einer Kommission im Sinne des Art. 87 Abs. 2 sowie zu Meinungsverschiedenheiten zwischen einem Mitglied des Nationalrates oder des Bundesrates und dem Präsidenten des Nationalrates in Vollziehung des Art. 30 Abs. 3 ab.
+(3) Das Mitglied des Nationalrates oder des Bundesrates, das öffentlich Bediensteter ist, ist verpflichtet, der Kommission jährlich mitzuteilen, welche Regelung es betreffend seine Dienstfreistellung oder Außerdienststellung gemäß Art. 59a getroffen hat und auf welche Weise die von ihm zu erbringende Arbeitsleistung überprüft wird. Für Erhebungen der Kommission gilt Art. 53 Abs. 3 sinngemäß. Die Kommission gibt sich eine Geschäftsordnung. Die Kommission hat jährlich dem Nationalrat – soweit Mitglieder des Bundesrates betroffen sind, dem Bundesrat – einen Bericht zu erstatten, der zu veröffentlichen ist.
 
 ## Art. 60
 <!-- {"label":"Art. 60","id":"NOR12010215","since":"1982-10-01","amended_by":"BGBl. Nr. 354/1982"} -->
@@ -1013,7 +1025,7 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12014989","since":"1994-07-09","amended_by":"BGBl. Nr. 504/1994"} -->
+<!-- {"label":"Art. 95","id":"NOR12015877","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
@@ -1021,7 +1033,7 @@ A. Allgemeine Bestimmungen.
 Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Deren Mitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Landesbürger gewählt. Durch Landesgesetz werden die näheren Bestimmungen über das Wahlverfahren und über die allfällige Wahlpflicht getroffen. In diesem Landesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
 (2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Bundesverfassung für Wahlen zum Nationalrat.
 (3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß und die in räumlich geschlossene Regionalwahlkreise unterteilt werden können. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Die Landtagswahlordnung kann ein abschließendes Ermittlungsverfahren im gesamten Landesgebiet vorsehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
-(4) Öffentlichen Bediensteten, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, ist die für die Bewerbung um das Mandat oder für die Ausübung des Mandates erforderliche freie Zeit zu gewähren. Durch Landesverfassungsgesetz kann für solche öffentlichen Bedienstete auch im übrigen eine dem Art. 59a entsprechende Regelung getroffen werden.
+(4) Für öffentlich Bedienstete, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, gilt Art. 59a, strengere Regelungen sind zulässig. Durch Landesverfassungsgesetz kann eine Einrichtung mit den gleichen Befugnissen und der gleichen Pflicht zur Veröffentlichung eines Berichtes wie die der Kommission gemäß Art. 59b geschaffen werden.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR12014045","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
@@ -1626,7 +1638,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017367","since":"1995-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017374","since":"1996-08-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
