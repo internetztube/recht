@@ -64,13 +64,14 @@ Auf Grund des § 3 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserz
 - 40. Lehrgang zur Ausbildung von Sportbadewarten (Anlage D.2)
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40005410","since":"2000-03-11","amended_by":"BGBl. II Nr. 82/2000"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40054477","since":"2004-07-16","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. September 1992 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung, mit welcher Lehrpläne für Schulen zur Ausbildung von Leibeserziehern und Sportlehrern erlassen wurden, BGBl. Nr. 201/1975, in der Fassung der Verordnungen BGBl. Nr. 624/1975, 69/1978, 58/1980, 69/1982, 140/1985 und 202/1987 außer Kraft. Diese Verordnung gilt jedoch noch für Lehrgänge, die vor dem 1. September 1992 eingerichtet wurden.
 (3) § 1 Z 8 sowie die Anlagen A.8 und B.8 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 48/1993 treten mit 1. Dezember 1992 in Kraft.
 (4) § 1 Z 36, die Neubezeichnung der Anlagen (Z 37 und Z 38) sowie die Anlagen B.3 und C.20 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 282/1996 treten mit 1. Mai 1996 für die Lehrgänge, die ab diesem Zeitpunkt eingerichtet werden, in Kraft.
 (5) § 1 Z 9 und Z 38, die Neunummerierung der Anlagen sowie die Anlagen A.8, A.9 und C.21 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 82/2000 treten mit 1. Jänner 2000 in Kraft.
+(6) § 1 sowie die Anlagen A.3, A.4, A.6, A.7, A.8, B.5, C.2.1, C.2.2, C.2.3, C.3, C.6, C.7, C.8.1, C.8.2, C.15, C.22, C.23, C.24, C.25 und C.26 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 286/2004 treten hinsichtlich des 1. Semesters mit 1. September 2004, hinsichtlich des 2. Semesters mit 1. Februar 2005 und hinsichtlich der weiteren Semester jeweils semesterweise aufsteigend in Kraft. Die Anlagen C.2 und C.8 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 82/2000 treten hinsichtlich des 1. Semesters mit Ablauf des 31. August 2004 und hinsichtlich des 2. Semesters mit Ablauf des 31. Jänner 2005 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12124247","since":"1992-09-01"} -->
