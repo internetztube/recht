@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40030567","since":"2002-05-15","amended_by":"BGBl. II Nr. 183/2002"} -->
+<!-- {"label":"Anl. 1","id":"NOR40031760","since":"2002-06-19","amended_by":"BGBl. II Nr. 233/2002"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -201,11 +201,15 @@ sofern alle diese Arbeiten aus Gründen der Sicherheit der Allgemeinheit bzw. de
 - 3. Transportbeton
 Belieferung von während der Wochenend- und Feiertagsruhe durchgeführten gesetzlich erlaubten öffentlichen Bauvorhaben, der Betrieb der Mischanlage und das Abfüllen in die Fahrmischer.
 VI. Leder und Textil
-- 1. Chrom- und pflanzliche Gerberei; Weiß- und Sämischgerberei
-An Vormittagen bis 12 Uhr:
-  - a) Übernahme, Aufsalzen oder Einweichen der am Vortag eingelieferten frischen Häute
-1. Mai bis 30. September;
-  - b) Wechseln des Weichwassers, Aufschlagen und Bewegen der Häute, Einäschern der Häute, Entnahme der Häute aus den Gerbfässern, Umhängen oder Abnehmen der Leder im Trockenraum; in der Chrom- und Weißgerberei auch Schwöden und Enthaaren der Felle, die am Vortag geschwödet worden sind.
+- 1. Gerberei
+  - a) Chrom- und pflanzliche Gerberei; Weiß- und Sämischgerberei
+An Vormittagen bis 12.00 Uhr:
+    - aa) Übernahme, Aufsalzen oder Einweichen der am Vortag eingelieferten frischen Häute 1. Mai bis 30. September;
+    - bb) Wechseln des Weichwassers, Aufschlagen und Bewegen der Häute, Einäschern der Häute, Entnahme der Häute aus den Gerbfässern, Umhängen oder Abnehmen der Leder im Trockenraum; in der Chrom- und Weißgerberei auch Schwöden und Enthaaren der Felle, die am Vortag geschwödet worden sind.
+  - b) Herstellung chromfreier Leder auf Wet-White-Basis
+    - aa) Entnahme der Häute aus den Gerbfässern, Bedienen der Reckmaschine, Nassstutzen der Wet-White im Rahmen des Trocknungsprozesses, Befüllung und Bedienung der Vakuumierungs- und Konditionierungsanlage, Regelung der Betriebstemperatur und des Trocknungsprozesses sowie Durchführung der Qualitätskontrolle;
+    - bb) Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses, Weiterführung von kontinuierlichen Herstellungsprozessen mittels eines Prozessleitstandes, die einen ununterbrochenen Fortgang von der Gerbung bis zur Trocknung erfordern;
+    - cc) Beschicken und Bedienen zur Auf- und Verarbeitung von Leimleder dienenden Anlagen zur Gewinnung von Nebenprodukten und Stoffen aus den durch den kontinuierlichen Produktionsprozess anfallenden biogenen Stoffen, deren Herstellung eine unbedingt notwendige Kontinuität im Stofffluss erfordert.
 - 2. Herstellung von hochgedrehten Garnen und Zwirnen aus synthetischen Spinnstoffen Bedienen der Texturiermaschinen und Zwirnmaschinen für texturierte und umsponnene Garne.
 - 3. Spinnerei
 Die im vollkontinuierlichen Produktionsprozeß erfolgende Verarbeitung von Fasern aller Art zu Garnen und Zwirnen
