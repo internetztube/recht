@@ -483,32 +483,13 @@ Vermutung der Unehelichkeit
 § 155. Wird ein Kind nach Scheidung, Aufhebung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, dass es unehelich ist; Gleiches gilt, wenn das Kind nach Ablauf des
 300. Tages nach dem Tod des Ehemannes der Mutter geboren wird. Diese Vermutung kann nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, daß das Kind vom früheren Ehemann der Mutter abstammt; hiefür ist zu beweisen, daß während der Ehe das Kind vom Ehemann gezeugt oder die Schwangerschaft mit dem Samen des Ehemanns oder, sofern der Ehemann in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, mit dem Samen eines Dritten durch eine medizinisch unterstützte Fortpflanzung herbeigeführt worden ist.
 
-## § 156
-<!-- {"label":"§ 156","id":"NOR12017852","since":"1978-01-01"} -->
-
-Bestreitung der Ehelichkeit
-§ 156. (1) Der Ehemann der Mutter kann die Ehelichkeit des Kindes binnen Jahresfrist bestreiten.
-(2) Die Frist beginnt mit dem Zeitpunkt, in dem der Mann Kenntnis von den Umständen erlangt, die für die Unehelichkeit des Kindes sprechen. Sie beginnt frühestens mit der Geburt des Kindes.
-(3) Der Lauf der Frist ist gehemmt, solange der Mann innerhalb der letzten sechs Monate der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis an der Bestreitung gehindert ist.
-
 ## § 156a
 <!-- {"label":"§ 156a","id":"NOR12019281","since":"1992-07-01"} -->
 
 § 156a. Hat der Ehemann der Mutter einer medizinisch unterstützten Fortpflanzung mit dem Samen eines Dritten in Form eines gerichtlichen Protokolls oder Notariatsakts zugestimmt, so kann die Ehelichkeit des mit dem Samen des Dritten gezeugten Kindes nicht bestritten werden.
 
-## § 157
-<!-- {"label":"§ 157","id":"NOR12017853","since":"1984-07-01"} -->
-
-§ 157. (1) Die Bestreitung der Ehelichkeit durch den Ehemann der Mutter ist, abgesehen vom Fall des Abs. 2, ein höchstpersönliches Recht des Mannes. Ist der Mann minderjährig, so bedarf er nicht der Zustimmung seines gesetzlichen Vertreters.
-(2) Ist dem Mann ein Sachwalter nach § 273 bestellt worden und gehört zu den von ihm zu besorgenden Angelegenheiten die Bestreitung der Ehelichkeit, so steht das Recht der Bestreitung dem Sachwalter allein zu; er bedarf hierzu der gerichtlichen Genehmigung. Ist dem Mann ein solcher Sachwalter nicht bestellt, obwohl die Voraussetzungen vorliegen, so endet die Frist für die Bestreitung nicht vor dem Ablauf von sechs Monaten nach dem Zeitpunkt, von dem ab der Mann die Ehelichkeit selbst bestreiten kann oder in dem ihm ein Sachwalter bestellt wird. Hat der Sachwalter die Ehelichkeit nicht rechtzeitig bestritten, so kann der Mann nach Beendigung der Sachwalterschaft selbst bestreiten; mit dem Zeitpunkt der Beendigung der Sachwalterschaft beginnt die Frist neu zu laufen.
-
-## § 158
-<!-- {"label":"§ 158","id":"NOR12017854","since":"1978-01-01"} -->
-
-§ 158. Hat der Mann die Ehelichkeit eines Kindes nicht innerhalb eines Jahres seit der Geburt bestritten, oder ist er gestorben oder ist sein Aufenthalt unbekannt, so kann der Staatsanwalt die Ehelichkeit bestreiten, wenn er dies im öffentlichen Interesse oder im Interesse des Kindes oder seiner Nachkommenschaft für geboten erachtet.
-
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40013319","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 159","id":"NOR40044477","since":"2004-07-01"} -->
 
 § 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Die Klage ist gegen das Kind zu richten. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
 (2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Pflegschaftsgericht.
@@ -726,7 +707,7 @@ b) durch die nachfolgene Ehe
 (2) Wahlvater und Wahlmutter müssen mindestens achtzehn Jahre älter als das Wahlkind sein; eine geringfügige Unterschreitung dieses Zeitraums ist unbeachtlich, wenn zwischen dem Annehmenden und dem Wahlkind bereits eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht. Ist das Wahlkind ein leibliches Kind des Ehegatten des Annehmenden oder mit dem Annehmenden verwandt, so genügt ein Altersunterschied von sechzehn Jahren.
 
 ## § 180a
-<!-- {"label":"§ 180a","id":"NOR12017898","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+<!-- {"label":"§ 180a","id":"NOR40052769","since":"2004-07-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
 Bewilligung.
 § 180a. (1) Die Annahme ist zu bewilligen, wenn eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht oder hergestellt werden soll. Sie muß dem Wohle des nicht eigenberechtigten Wahlkindes dienen. Ist das Wahlkind eigenberechtigt, so muß ein gerechtfertigtes Anliegen des Annehmenden oder des Wahlkindes vorliegen.
@@ -1572,7 +1553,7 @@ und unvollständiges.
 § 363. Eben diese Rechte genießen auch unvollständige, sowohl Ober- als Nutzungseigenthümer; nur darf der Eine nichts vornehmen, was mit dem Rechte des Andern im Widerspruche steht.
 
 ## § 364
-<!-- {"label":"§ 364","id":"NOR12018090","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 364","id":"NOR40045307","since":"2004-07-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
 §364. (1) Ueberhaupt findet die Ausübung des Eigenthumsrechtes nur in so fern Statt, als dadurch weder in die Rechte eines Dritten ein Eingriff geschieht, noch die in den Gesetzen zur Erhaltung und Beförderung des allgemeinen Wohles vorgeschriebenen Einschränkungen übertreten werden.
 (2) Der Eigentümer eines Grundstückes kann dem Nachbarn die von dessen Grund ausgehenden Einwirkungen durch Abwässer, Rauch, Gase, Wärme, Geruch, Geräusch, Erschütterung und ähnliche insoweit untersagen, als sie das nach den örtlichen Verhältnissen gewöhnliche Maß überschreiten und die ortsübliche Benutzung des Grundstückes wesentlich beeinträchtigen. Unmittelbare Zuleitung ist ohne besonderen Rechtstitel unter allen Umständen unzulässig.
@@ -1923,7 +1904,7 @@ und unvollständiges.
 § 421. Das Eigenthum eines Baumes wird nicht nach den Wurzeln, die sich in einem angränzenden Grunde verbreiten, sondern nach dem Stamme bestimmt, der aus dem Grunde hervorragt. Steht der Stamm auf den Gränzen mehrerer Eigenthümer, so ist ihnen der Baum gemein.
 
 ## § 422
-<!-- {"label":"§ 422","id":"NOR12018149","since":"1812-01-01"} -->
+<!-- {"label":"§ 422","id":"NOR40045308","since":"2004-07-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
 §422. Jeder Grundeigenthümer kann die Wurzeln eines fremden Baumes aus seinem Boden reißen, und die über seinem Luftraume hängenden Aeste abschneiden oder sonst benützen.
 
