@@ -97,9 +97,9 @@ Inhalt der Auszeichnung
 (6) Für den Fall, daß bei Materialbeistellung durch den Unternehmer andere Preise gelten als bei Materialbeistellung durch den Auftraggeber, sind beide Preise auszuzeichnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12078398","since":"1992-06-01"} -->
+<!-- {"label":"§ 12","id":"NOR40009460","since":"2000-07-12","amended_by":"BGBl. I Nr. 55/2000"} -->
 
-§ 12. (1) Bei Büchern ausländischer Herkunft, die nicht in Schaufenstern oder in Schaukästen außerhalb der Geschäftsräume ausgestellt werden, ist die Angabe des Preises in ausländischer Währung auf dem Sachgut ausreichend, wenn der Umrechnungsschlüssel an gut sichtbarer Stelle deutlich lesbar angeschlagen ist. Bei Reisekatalogen und Reiseprospekten ausländischer Herkunft, die in Österreich in den Verkehr gebracht werden, genügt es, auf oder in dem Katalog oder Prospekt an gut sichtbarer Stelle den für die Umrechnung der in ausländischer Währung angegebenen Preise in österreichische Schilling zur Anwendung kommenden Kurs anzugeben, wenn der ausländische Preis und der Umrechnungskurs in gleicher Schriftgröße ausgezeichnet werden.
+§ 12. (1) Bei Reisekatalogen und Reiseprospekten ausländischer Herkunft, die in Österreich in den Verkehr gebracht werden, genügt es, auf oder in dem Katalog oder Prospekt an gut sichtbarer Stelle den für die Umrechnung der in ausländischer Währung angegebenen Preise in österreichische Schilling zur Anwendung kommenden Kurs anzugeben, wenn der ausländische Preis und der Umrechnungskurs in gleicher Schriftgröße ausgezeichnet werden.
 (2) Wer in Österreich bei Letztverbrauchern für den Einkauf im Ausland wirbt, hat darauf hinzuweisen, daß zum angegebenen Preis noch die vom Käufer bei der Verbringung der Ware nach Österreich zu entrichtenden Eingangsabgaben, wie insbesondere Zölle, Ausgleichsabgaben und Einfuhrumsatzsteuer, hinzukommen. Diese sind in unmittelbarer Nähe des angegebenen Preises in ihrer jeweiligen Höhe in gleicher Schriftgröße und Auffälligkeit auszuzeichnen und in einer gemeinsamen Gesamtsumme auszuweisen.
 
 ## § 13
@@ -135,13 +135,17 @@ Strafbestimmungen
 (3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12090634","since":"1998-08-15","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 17","id":"NOR40009463","since":"2000-07-12","amended_by":"BGBl. I Nr. 55/2000"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/1998 tritt mit 1. Jänner 1999 in Kraft und mit Ablauf des 31. Dezember 2001 außer Kraft.
 (4) § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 146/1992 tritt mit 1. Jänner 2002 wieder in Kraft.
+(5) § 1, § 10 Abs. 1 erster Satz, § 10 Abs. 2, §§ 10a bis 10c, § 14 und § 19 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 treten mit 1. September 2000 in Kraft.
+(6) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 tritt mit 1. Jänner 2002 in Kraft.
+(7) Bis 28. Februar 2002 gilt § 10b Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 mit der Maßgabe, dass die Betriebsstätte über eine Verkaufsfläche von maximal 400 m² verfügt.
+(8) Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 55/2000 können bereits ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden, dürfen aber frühestens mit 1. September 2000 in Kraft gesetzt werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12078404","since":"1992-06-01"} -->
@@ -164,3 +168,9 @@ Inkrafttreten
 - 1. hinsichtlich des § 19 Abs. 1 und 2 je nach ihrem Zuständigkeitsbereich der Bundesminister für Inneres und der Bundesminister für wirtschaftliche Angelegenheiten,
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für wirtschaftliche Angelegenheiten
 betraut.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40009465","since":"2000-07-12","amended_by":"BGBl. I Nr. 55/2000"} -->
+
+**Bezugnahme auf Gemeinschaftsrecht**
+§ 21. Durch das Bundesgesetz BGBl. I Nr. 55/2000 wird die Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18. März 1998, S. 27, in österreichisches Recht umgesetzt.
