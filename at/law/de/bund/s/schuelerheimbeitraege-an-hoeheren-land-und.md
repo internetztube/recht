@@ -36,13 +36,13 @@ language_status: "official"
 § 4. Werden in einzelnen Fällen Lern- und Arbeitsmittelbeiträge eingehoben, so haben diese kostendeckend zu sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12125611","since":"1994-09-01","amended_by":"BGBl. Nr. 767/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12126058","since":"1995-09-01","amended_by":"BGBl. Nr. 571/1995"} -->
 
 **Punktewert, Inkrafttreten**
-§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von S 11,98.
+§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von 12,27 S.
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Groschenbeträge, so sind Beträge ab 50 Groschen auf einen ganzen Schillingbetrag aufzurunden, darunterliegende Groschenbeträge sind auf einen ganzen Schillingbetrag abzurunden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12125612","since":"1994-09-01","amended_by":"BGBl. Nr. 767/1994"} -->
+<!-- {"label":"§ 6","id":"NOR12126059","since":"1995-09-01","amended_by":"BGBl. Nr. 571/1995"} -->
 
-§ 6. Die Verordnung, BGBl. Nr. 767 tritt am 1. September 1994 in Kraft.
+§ 6. Die Verordnung, BGBl. Nr. 571/1995 tritt am 1. September 1995 in Kraft.
