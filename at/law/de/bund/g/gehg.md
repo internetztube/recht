@@ -5314,7 +5314,7 @@ Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40020336","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 175","id":"NOR40024715","since":"2001-12-29","amended_by":"BGBl. I Nr. 155/2001"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5552,6 +5552,7 @@ mit 1. Oktober 2001,
   - 9. a) § 45 und
   - b) § 61e Abs. 2 Z 1 lit. a und b und Abs. 2 Z 4 in der Fassung des Art. 2 Z 23 des in der Einleitung angeführten Bundesgesetzes
 mit 1. Jänner 2002.
+(40) § 26 Abs. 3 und § 113f samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
