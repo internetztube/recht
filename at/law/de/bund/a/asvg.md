@@ -1199,6 +1199,13 @@ Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes 
 § 395. (1) Zur Vollstreckung rechtskräftiger Urteile und Beschlüsse des Schiedsgerichtes und der vor dem Schiedsgericht abgeschlossenen Vergleiche sind die ordentlichen Gerichte berufen. Die Exekution ist bei dem hiefür nach den §§ 18 und 19 der Exekutionsordnung, RGBl. Nr. 79/1896, in der jeweils geltenden Fassung, zuständigen Gericht zu beantragen und nach deren Bestimmungen durchzuführen.
 (2) Auf Antrag einer Partei hat der Vorsitzende des Schiedsgerichtes die Vollstreckbarkeit des Exekutionstitels zu bestätigen.
 
+## § 396
+<!-- {"label":"§ 396","id":"NOR12093946","since":"1983-05-01"} -->
+
+**Anwendung der Zivilprozeßordnung und der Geschäftsordnung für die Gerichte I. und II. Instanz.**
+§ 396. (1) Soweit das Verfahren vor den Schiedsgerichten nicht durch Bestimmungen dieses Bundesgesetzes geregelt ist, sind ergänzend die im Verfahren vor den Bezirksgerichten geltenden Vorschriften der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung, mit Ausnahme der Bestimmungen über das Ruhen des Verfahrens (§§ 168 bis 170), über die Gerichtsferien (§§ 222 bis 225), über die Möglichkeit der Abhaltung einer ersten Tagsatzung (§ 440 Abs. 1), über Urteile in Versäumnisfällen (§ 442), über das Mahnverfahren und über die Beschränkung der Berufungsgründe nach § 501 anzuwenden. Eine Partei, die ihren gewöhnlichen Aufenthalt nicht an dem Ort hat, an dem sich der Sitz des Schiedsgerichtes befindet, kann den Antrag auf Bewilligung der Verfahrenshilfe und Bestellung eines Vertreters zur Verfahrenshilfe bei dem Bezirksgericht ihres gewöhnlichen Aufenthaltes zu Protokoll erklären.
+(2) Soweit die Geschäftsführung der Schiedsgerichte nicht durch Bestimmungen dieses Bundesgesetzes geregelt ist, sind hierauf die Vorschriften der Geschäftsordnung für die Gerichte I. und II. Instanz (Geo.), BGBl. Nr. 264/1951, in der jeweils geltenden Fassung, sinngemäß anzuwenden.
+
 ## § 397
 <!-- {"label":"§ 397","id":"NOR12093947","since":"1962-01-01"} -->
 
@@ -1231,6 +1238,12 @@ Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes 
 - 2. weil das Verfahren an einem Mangel leidet, der, ohne die Nichtigkeit zu bewirken, eine erschöpfende Erörterung und gründliche Beurteilung der Streitsache zu hindern geeignet war;
 - 3. weil dem Urteil in einem wesentlichen Punkt eine tatsächliche Voraussetzung zugrunde gelegt erscheint, die mit den Akten im Widerspruch steht;
 - 4. weil das Urteil auf einer unrichtigen rechtlichen Beurteilung der Sache beruht.
+
+## § 401
+<!-- {"label":"§ 401","id":"NOR12093951","since":"1983-05-01"} -->
+
+**Rekurs**
+§ 401. Beschlüsse des Schiedsgerichtes können mit Rekurs angefochten werden. Dies gilt nicht für Beschlüsse, gegen die nach den Bestimmungen der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung, kein abgesondertes oder überhaupt kein Rechtsmittel zugelassen ist; gegen solche Beschlüsse ist ein Rechtsmittel unzulässig. Jedoch ist der § 517 der Zivilprozeßordnung nicht anzuwenden.
 
 ## § 402
 <!-- {"label":"§ 402","id":"NOR12093952","since":"1956-01-01"} -->
