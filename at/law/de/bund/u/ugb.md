@@ -675,6 +675,13 @@ Handelsgeschäfte.
 (4) An Sachen, die dem Eigentümer gestohlen worden, verlorengegangen oder sonst abhanden gekommen sind, wird auf Grund der vorstehenden Vorschriften Eigentum oder Pfandrecht nicht erworben. Dies gilt jedoch weder für Geld oder Inhaberpapiere noch für Sachen, die im Wege öffentlicher Versteigerung veräußert werden.
 (5) Für den gutgläubigen Erwerber günstigere Vorschriften des österreichischen Rechts bleiben unberührt.
 
+## § 367
+<!-- {"label":"§ 367","id":"NOR12021797","since":"1945-10-13","amended_by":"BGBl. Nr. 187/1945"} -->
+
+§ 367. (1) Wird ein Inhaberpapier, das dem Eigentümer gestohlen worden, verloren gegangen oder sonst abhanden gekommen ist, an einen Kaufmann, der Bankier- oder Geldwechslergeschäfte betreibt, veräußert oder verpfändet, so gilt dessen guter Glaube als ausgeschlossen, wenn zur Zeit der Veräußerung oder Verpfändung der Verlust des Papiers in dem „Anzeiger“ bekanntgemacht und seit dem Ablauf des Jahres, in dem die Veröffentlichung erfolgt ist, nicht mehr als ein Jahr verstrichen war. Inhaberpapieren stehen an Order lautende Anleiheschuldverschreibungen sowie Namensaktien, Zwischenscheine und Reichsbankanteilscheine gleich, falls sie mit einem Blankoindossament versehen sind.
+(2) Der gute Glaube des Erwerbers wird durch die Veröffentlichung in dem „Anzeiger“ nicht ausgeschlossen, wenn der Erwerber die Veröffentlichung infolge besonderer Umstände nicht kannte und seine Unkenntnis nicht auf grober Fahrlässigkeit beruht.
+(3) Auf Zins-, Renten- und Gewinnanteilscheine, die nicht später als in den nächsten auf die Veräußerung oder Verpfändung folgenden Einlösungstermine fällig werden, sowie auf Banknoten und andere auf Sicht zahlbare unverzinsliche Inhaberpapiere finden diese Vorschriften keine Anwendung.
+
 ## § 368
 <!-- {"label":"§ 368","id":"NOR12021798","since":"1939-03-01"} -->
 
