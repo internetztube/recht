@@ -59,7 +59,12 @@ Stellenplan und Planstellen
 
 Eignungsausbildung
 § 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen festzulegen.
-(2) Zu dieser Eignungsausbildung können Bewerber, die die österreichische Staatsbürgerschaft besitzen und ein Dienstverhältnis zum Bund im Gehobenen oder im Mittleren Dienst anstreben, vom zuständigen Bundesminister zugelassen werden.
+(2) Zu dieser Eignungsausbildung kann der zuständige Bundesminister Bewerber zulassen, die
+  - 1. a) bei Tätigkeiten, die den im § 6b genannten Verwendungen entsprechen, die österreichische Staatsbürgerschaft,
+  - b) bei sonstigen Tätigkeiten die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes
+besitzen und
+- 2. ein Dienstverhältnis zum Bund im Gehobenen oder im Mittleren Dienst anstreben.
+(2a) Voraussetzung für die Zulassung ist ferner die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Tätigkeiten, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Tätigkeit erforderlichen Ausmaß nachzuweisen.
 (3) Die Eignungsausbildung umfaßt eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung mit abschließender Kontrolle des Teilnahmeerfolges, sowie die praktische Erprobung auf einem Arbeitsplatz. Die Eignungsausbildung endet spätestens nach einer Gesamtdauer von zwölf Monaten.
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
@@ -99,10 +104,12 @@ ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende ve
 
 Aufnahme
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
-- 1. die österreichische Staatsbürgerschaft,
+  - 1. a) bei Verwendungen gemäß § 6b die österreichische Staatsbürgerschaft,
+  - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern),
 - 2. die volle Handlungsfähigkeit, ausgenommen ihre Beschränkung wegen Minderjährigkeit,
 - 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in besonderen Vorschriften festgesetzten Bedingungen, und
 - 4. ein Lebensalter von mindestens 18 Jahren.
+(1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann
 - 1. der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler vom Erfordernis der österreichischen Staatsbürgerschaft,
 - 2. der zuständige Bundesminister vom Erfordernis des Mindestalters von 18 Jahren,
@@ -165,6 +172,15 @@ Versetzung
 - 2. als Nationalen Experten
 zu einer Einrichtung entsenden, die im Rahmen der europäischen Integration oder der OECD tätig ist. Auf diese dem Vertragsbediensteten außerhalb seines Pflichtenkreises zugewiesene Tätigkeit ist § 39a Abs. 2 bis 4 BDG 1979 anzuwenden.
 (2) Abs. 1 ist abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR12108707","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+
+Verwendungsbeschränkungen
+§ 6b. Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann, sind ausschließlich Vertragsbediensteten mit österreichischer Staatsbürgerschaft zuzuweisen. Solche Verwendungen sind insbesondere jene, die
+- 1. die unmittelbare oder mittelbare Teilnahme an der Besorgung hoheitlicher Aufgaben und
+- 2. die Wahrnehmung allgemeiner Belange des Staates
+beinhalten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12092800","since":"1948-07-01"} -->
@@ -817,7 +833,11 @@ Vorzeitige Auflösung des Dienstverhältnisses
 - e) wenn der Vertragsbedienstete eine Nebenbeschäftigung betreibt, die dem Anstand widerstreitet oder die ihn an der vollständigen oder genauen Erfüllung seiner Dienstpflichten hindert und er diese Beschäftigung trotz Aufforderung nicht aufgibt;
 - f) wenn der Vertragsbedienstete sich eine im § 27g Abs. 2 angeführte Bescheinigung arglistig beschafft oder mißbräuchlich verwendet.
 (3) Ist ein strafgerichtliches Urteil gegen einen Vertragsbediensteten ergangen, das nach den bestehenden gesetzlichen Vorschriften den Verlust jedes öffentlichen Amtes unmittelbar zur Folge hat, so gilt das Dienstverhältnis mit dem Zeitpunkt der Rechtskraft des Urteiles als aufgelöst und jeder Anspruch des Vertragsbediensteten aus dem Dienstvertrag als erloschen.
-(4) Das gleiche gilt für den Fall des Verlustes der österreichischen Staatsbürgerschaft, wenn nicht vor dem Verlust die Nachsicht nach § 3 Abs. 2, 3 oder 4 erteilt worden ist.
+(4) Das gleiche gilt
+- 1. bei Vertragsbediensteten in einer gemäß § 6b Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
+- 2. bei anderen Vertragsbediensteten
+  - a) für den Fall des Verlustes der österreichischen Staatsbürgerschaft, wenn weder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes gegeben ist noch die Nachsicht nach § 3 Abs. 2, 3 oder 4 vor dem Verlust erteilt worden ist,
+  - b) für den Fall des Verlustes der Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes oder die österreichische Staatsbürgerschaft gegeben ist oder die Nachsicht nach § 3 Abs. 2, 3 oder 4 vor dem Verlust erteilt worden ist.
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
@@ -925,7 +945,7 @@ Einreihung in Entlohnungsschemas
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
-(2) Die im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
+(2) Die im § 4a, im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
 der Verwendungsgruppe L PA die Entlohnungsgruppe l pa,
 der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
 der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
@@ -937,7 +957,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
   - a) die Aufnahmeerfordernisse gemäß § 113 Abs. 1 und 3 des Schulorganisationsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 323/l975 und
   - b) die für diese Fälle in der Verordnung BGBl. Nr. 541/1976 vorgeschriebene Mindestdauer der Berufspraxis nachweisen,
 - 2. bei Verwendung als
-  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Erzieher oder
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
   - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder
   - c) Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten:
 Personen, die die Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder die Reife- und Befähigungsprüfung für Kindergärten (und Horte) aufweisen.
@@ -1238,7 +1258,7 @@ Vertragsassistenten
 - 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitäts(Hochschul)assistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
 - 3. für eine vorübergehende Verwendung, für die der Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird.
 (4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur zulässig, wenn es besondere Umstände in Forschung (Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
-(5) Außer in den Fällen des Abs. 3 können Personen als Vertragsassistenten abweichend von § 3 mit Zustimmung des Bundeskanzlers aufgenommen werden, die die österreichische Staatsbürgerschaft nicht besitzen. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
+(5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, mit Zustimmung des Bundeskanzlers abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12107619","since":"1993-11-09","amended_by":"BGBl. Nr. 759/1993"} -->
