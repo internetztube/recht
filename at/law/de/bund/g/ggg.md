@@ -386,7 +386,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40013904","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40017648","since":"2001-05-01","amended_by":"BGBl. I Nr. 41/2001"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -829,7 +829,7 @@ des Verfahrens nicht berührt; dies gilt auch dann, wenn die Eingabe zu keiner E
 gebührenfrei.
 Zu Z I lit. b und c:
 - 6. Fallen Einschaltungskosten für Veröffentlichungen im Inland an,
-so ist hiefür eine zusätzliche Gebühr in Höhe von 3 000 S zu entrichten; ist Gegenstand der Veröffentlichung nur die Änderung der Geschäftsanschrift oder nur die Einreichung des Jahresabschlusses, so ermäßigt sich diese Gebühr auf die Hälfte. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
+so ist hiefür eine zusätzliche Gebühr in Höhe von 3 000 S zu entrichten; ist Gegenstand der Veröffentlichung nur die Änderung der Geschäftsanschrift oder nur die Einreichung des Jahresabschlusses, so ermäßigt sich diese Gebühr auf die Hälfte. Einreichungen gemäß §§ 277 bis 281 HGB, die nach Maßgabe der technischen Möglichkeiten im Weg des elektronischen Rechtsverkehrs vorgenommen werden, sind von der Veröffentlichungsgebühr befreit. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
 - 7. Die Eintragungsgebühr nach Tarifpost 10 I lit. b und c ist bei
 Zutreffen mehrerer dort angeführter Tatbestände für jede einzelne der Eintragungen zu entrichten.
 - 8. Bei Eintragungen mehrerer vertretungsberechtigter Personen und Funktionen ist für jede einzelne dieser Eintragungen die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
@@ -844,6 +844,8 @@ werden, weil sie im Inland eine Zweigniederlassung errichten, unterliegen der Ge
 unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. b.
 - 15. Im Fall der Löschung eines Rechtsträgers sind alle damit
 verbundenen Löschungen von den Eintragungsgebühren befreit.
+- 15a. Einreichungen gemäß §§ 277 bis 281 HGB, die nach Maßgabe der
+technischen Möglichkeiten im Weg des elektronischen Rechtsverkehrs vorgenommen werden, sind von der Eintragungsgebühr nach Tarifpost 10 I lit. b Z 5 befreit.
 Zu Z II:
 - 16. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte
 für dieselbe Forderung an mehreren Schiffen erworben werden.
