@@ -178,27 +178,27 @@ anzuwenden.
 (9) Hat der Testbetrieb gemäß Abs. 3 bis 7 die Unbedenklichkeit in gesundheitlicher Hinsicht sowie die Wirksamkeit zur Erreichung der durch Verordnung bestimmten Wasserqualität erwiesen und sind sowohl die einwandfreie Meßbarkeit der Konzentration des im Beckenwasser eingesetzten Mittels oder dessen Reaktionsprodukte vor Ort als auch ein Verfahren zur Beurteilung und Kontrolle anhand der durch Verordnung bestimmten Parameter oder anhand neu erarbeiteter Eckdaten gegeben, ist das Mittel oder Verfahren in die Verordnung gemäß Abs. 1 aufzunehmen, bestimmte geeignete Bedingungen für die Verwendung anzugeben und die erlaubten Höchstmengen und Restmengen im Badewasser festzulegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12140278","since":"1997-01-01","amended_by":"BGBl. Nr. 658/1996"} -->
+<!-- {"label":"§ 16","id":"NOR40021245","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **IV. ABSCHNITT**
 **Strafbestimmungen**
-§ 16. (1) Personen, die ein Bad, eine Sauna-Anlage, ein Warmluft- oder Dampfbad oder einen Kleinbadeteich errichten oder betreiben, ohne hiezu eine nach den Bestimmungen dieses Bundesgesetzes vorgeschriebene Bewilligung zu besitzen, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 100 000 S zu bestrafen. Sofern aus der Tat eine schwerwiegende Gefahr für Leben oder Gesundheit einer Person entstanden oder der Täter bereits zweimal nach dieser Bestimmung bestraft worden ist, ist der Täter, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, mit Geldstrafe bis zu 300 000 S zu bestrafen.
+§ 16. (1) Personen, die ein Bad, eine Sauna-Anlage, ein Warmluft- oder Dampfbad oder einen Kleinbadeteich errichten oder betreiben, ohne hiezu eine nach den Bestimmungen dieses Bundesgesetzes vorgeschriebene Bewilligung zu besitzen, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 7 260 Euro zu bestrafen. Sofern aus der Tat eine schwerwiegende Gefahr für Leben oder Gesundheit einer Person entstanden oder der Täter bereits zweimal nach dieser Bestimmung bestraft worden ist, ist der Täter, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, mit Geldstrafe bis zu 21 800 Euro zu bestrafen.
 (2) Inhaber einer Bewilligung gemäß §§ 3 oder 4, die
 - 1. durch Handlungen oder Unterlassungen den Bestimmungen des § 7 zweiter Satz, § 9 Abs. 3, § 12, § 13 oder § 14 oder
 - 2. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Geboten oder Verboten oder
 - 3. den Verfügungen, die auf Grund dieses Bundesgesetzes erlassen worden sind,
-zuwiderhandeln, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 50 000 S zu bestrafen.
+zuwiderhandeln, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
 (3) Inhaber einer Bewilligung gemäß § 5 zum Betrieb eines Bades an einem Oberflächengewässer, die
 - 1. durch Handlungen oder Unterlassungen den Bestimmungen des § 7 zweiter Satz, § 9 Abs. 3, § 12 Abs. 4 oder § 13 oder
 - 2. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Geboten oder Verboten oder
 - 3. den Verfügungen, die auf Grund dieses Bundesgesetzes erlassen worden sind,
-zuwiderhandeln, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 50 000 S zu bestrafen.
+zuwiderhandeln, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
 (4) Inhaber einer Bewilligung gemäß § 5 zum Betrieb einer Sauna-Anlage oder eines Warmluft- oder Dampfbades, die
 - 1. durch Handlungen oder Unterlassungen den Bestimmungen des § 7 zweiter Satz, § 9 Abs. 3, § 12, § 13 oder § 14 Abs. 1 oder
 - 2. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Geboten oder Verboten oder
 - 3. den Verfügungen, die auf Grund dieses Bundesgesetzes erlassen worden sind,
-zuwiderhandeln, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 50 000 S zu bestrafen.
-(5) Wer durch Handlungen oder Unterlassungen den Bestimmungen des § 9a Abs. 1 zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 50 000 S zu bestrafen.
+zuwiderhandeln, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
+(5) Wer durch Handlungen oder Unterlassungen den Bestimmungen des § 9a Abs. 1 zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
 (6) Der Versuch ist strafbar.
 
 ## § 17
