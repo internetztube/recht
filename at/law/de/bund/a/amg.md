@@ -1710,7 +1710,7 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (15) Homöopathische Arzneispezialitäten, die vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 153/2005 registriert wurden, dürfen, sofern § 3 dem nicht entgegen steht, weiterhin in Verkehr gebracht werden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40029594","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 95","id":"NOR40040031","since":"2003-03-29","amended_by":"BGBl. I Nr. 12/2003"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -1720,8 +1720,9 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (5a) § 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (6) § 4 Abs. 4, § 5a, § 9a, § 10 Abs. 1, § 11 Abs. 3 Z 3 (Anm.: richtig: § 11 Abs. 1 Z 2 und 3), § 15 Abs. 1 Z 2 und 3, § 20a, § 21, § 22 Abs. 4 und 5, die Überschrift des § 23, § 23 Abs. 2 und 3, § 24 Abs. 7a, § 24 Abs. 8, § 26 Abs. 3 und 4, § 27 Abs. 1 bis 3, § 56 Abs. 1 Z 2, § 57 Abs. 1 Z 7 und 8, § 68a, § 71 Abs. 1 und 2, § 80, § 83 Z 3 (Anm.: § 83 Z 3 nicht von der Novelle BGBl. I Nr. 33/2002 betroffen), § 83 Z 7, § 84 Z 5c, die §§ 84a und 84b, § 85a, § 86 Abs. 4, § 87, § 89 Abs. 6, § 95a sowie die §§ 96 und 97 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft. § 11 Abs. 5 tritt zum gleichen Zeitpunkt außer Kraft.
 (7) § 1 Abs. 3 Z 7 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Gesetzes folgenden Tag in Kraft. Die zu diesem Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen.
-(8) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
-(9) Anträge nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag eingebracht werden.
+(8) § 12 Abs. 1 Z 3 und 4 sowie § 57 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2003 treten mit 1. Dezember 2002 in Kraft.
+(9) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(10) Anträge nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag eingebracht werden.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
