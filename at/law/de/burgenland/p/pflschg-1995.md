@@ -648,6 +648,14 @@ Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche dur
 - 2. die übrigen Bestimmungen dieses Gesetzes mit Ablauf des Tages der Kundmachung im Landesgesetzblatt.
 (2) Mit dem Wirksamwerden dieses Gesetzes treten die Bestimmungen des § 7 Abs. 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40, und das Gesetz vom 14. Juli 1994 über die äußere Organisation der öffentlichen Pflichtschulen und der öffentlichen Schülerheime (Burgenländisches Pflichtschulgesetz - PflSchG), LGBl. Nr. 53, außer Kraft.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40016088","since":"1996-05-14","amended_by":"LGBl. Nr. 54/1999"} -->
+
+**Artikel II (LGBl. Nr. 54/1999)**
+Es treten in Kraft:
+1. Artikel I Ziffer 2, 3, 5 bis 9 mit 1. September 1999.
+2. Artikel I Ziffer 4 mit 1. September 2001.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016085","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
