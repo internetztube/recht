@@ -817,6 +817,16 @@ Besondere Verfahrensbestimmungen in Abstammungsverfahren
 
 § 91. Bei der Aufhebung der Annahme an Kindes statt sind die §§ 88 und 90 Abs. 2 entsprechend anzuwenden.
 
+## § 92
+<!-- {"label":"§ 92","id":"NOR40046720","since":"2005-01-01"} -->
+
+**3. Abschnitt**
+**Legitimation durch den Bundespräsidenten**
+§ 92. (1) Die Legitimation durch Entschließung des Bundespräsidenten kann jeder Elternteil oder das Kind beantragen. Ist das Kind minderjährig, so bedarf die Antragstellung der Bewilligung des Pflegschaftsgerichts.
+(2) Das Gericht hat die Lebensverhältnisse des Kindes und der Eltern, die Beziehungen zwischen den Eltern und dem Kind sowie den Grund, aus dem die Eheschließung unterblieben ist, zu erheben, sich zum Antrag zu äußern und diesen unmittelbar dem Bundesminister für Justiz vorzulegen. Findet dieser keine Bedenken gegen die Bewilligung des Gesuches, so hat er dem Bundespräsidenten die Ehelicherklärung des Kindes vorzuschlagen. Der Bundesminister für Justiz und der Bundespräsident können das Gericht um ergänzende Beweisaufnahmen ersuchen.
+(3) Die Entschließung des Bundespräsidenten wird mit dem Tag ihrer Unterfertigung wirksam. Das Gericht hat den Parteien die Ehelicherklärung mitzuteilen.
+(4) In Verfahren über die Legitimation eines minderjährigen Kindes findet ein Kostenersatz nicht statt.
+
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40046721","since":"2005-01-01"} -->
 
@@ -1598,6 +1608,69 @@ Beglaubigung von Unterschriften
 Beglaubigung von Übersetzungen
 § 190. (1) Die genaue Übereinstimmung einer Übersetzung mit dem Original ist von einem allgemein beeideten und gerichtlich zertifizierten Dolmetsch unter Beifügung des Datums der Übersetzung, der Unterschrift und des Siegels des Dolmetsches zu beglaubigen. Der Bundesminister für Justiz wird ermächtigt, mit Verordnung nähere Regelungen über Form und Gestaltung derartiger Übersetzungen sowie der Beglaubigungsvermerke zu erlassen.
 (2) Kann ein allgemein beeideter und gerichtlich zertifizierter Dolmetsch nicht beigezogen werden, so hat das Gericht eine dazu befähigte Person als Dolmetsch zu beeiden.
+
+## § 191
+<!-- {"label":"§ 191","id":"NOR40046819","since":"2005-01-01"} -->
+
+V. Hauptstück
+Freiwillige Feilbietung
+Gegenstand der freiwilligen Feilbietung
+§ 191. Liegenschaften, Superädifikate und Baurechte können nur auf Antrag des Eigentümers durch das Gericht freiwillig feilgeboten werden.
+
+## § 192
+<!-- {"label":"§ 192","id":"NOR40046820","since":"2005-01-01"} -->
+
+Feilbietungsbedingungen
+§ 192. Dem Antrag sind Feilbietungsbedingungen anzuschließen, die jedenfalls enthalten müssen:
+- 1. Vor- und Familiennamen, Anschrift und Tag der Geburt des Antragstellers;
+- 2. die Bezeichnung des feilzubietenden Gegenstandes;
+- 3. das geringste Gebot;
+- 4. Bestimmungen über die Bekanntmachung des Feilbietungsedikts;
+- 5. die Angabe, ob die Bieter vor der Versteigerung eine Sicherheit erlegen müssen, sowie Art und Höhe dieser Sicherheit;
+- 6. Bestimmungen über die Zahlung des Feilbietungserlöses;
+- 7. Bestimmungen über die Verteilung und Verwendung des Feilbietungserlöses unter Berücksichtigung allfälliger Lasten sowie deren Übernahme oder Lastenfreistellung;
+- 8. Bestimmungen über die Sicherung des Rechtserwerbes, insbesondere durch Anmerkung der Rangordnung für die beabsichtigte Veräußerung und die treuhändige Verwahrung des Rangordnungsbeschlusses.
+
+## § 193
+<!-- {"label":"§ 193","id":"NOR40046821","since":"2005-01-01"} -->
+
+§ 193. Die Feilbietung darf nur bewilligt werden, wenn die Feilbietungsbedingungen keine unerlaubten und ungültigen Bestimmungen enthalten und der Antragsteller bescheinigt, dass er die freie Verfügung über den Gegenstand hat und alle für die Veräußerung erforderlichen Genehmigungen und Zustimmungen vorliegen.
+
+## § 194
+<!-- {"label":"§ 194","id":"NOR40046822","since":"2005-01-01"} -->
+
+Edikt
+§ 194. (1) Sobald die Bewilligung der Feilbietung rechtskräftig ist, hat das Gericht das Feilbietungsedikt zu erlassen.
+(2) Das Edikt muss enthalten
+- 1. die Bezeichnung des feilzubietenden Gegenstandes;
+- 2. das geringste Gebot;
+- 3. Ort und Zeit der Versteigerung sowie der Besichtigung;
+- 4. Ort und Zeit, zu der in die Versteigerungsbedingungen und sonstigen Unterlagen Einsicht genommen werden kann;
+- 5. den ausdrücklichen Hinweis, dass es sich um eine freiwillige Feilbietung handelt und Pfandrechte und sonstige Lasten - soweit sich aus den Feilbietungsbedingungen nichts anderes ergibt - durch die Feilbietung nicht berührt und auf den Verkaufspreis nicht angerechnet werden.
+(3) Das Edikt wird durch Aufnahme der Angaben nach Abs. 2 Z 1 bis 4 in die Ediktsdatei öffentlich bekannt gemacht. Die Angabe nach Abs. 2 Z 5 ist als allgemeiner Hinweis der Bekanntmachung in der Ediktsdatei voranzustellen. Im Übrigen ist § 71 EO sinngemäß anzuwenden.
+(4) Das Edikt ist den Parteien zu eigenen Handen sowie dem Vorkaufsberechtigten zuzustellen.
+
+## § 195
+<!-- {"label":"§ 195","id":"NOR40046823","since":"2005-01-01"} -->
+
+Durchführung der freiwilligen Feilbietung
+§ 195. Für die Durchführung der freiwilligen Feilbietung sind, soweit nichts anderes angeordnet ist, die Bestimmungen der Exekutionsordnung, insbesondere die §§ 177, 179 und 181 EO, anzuwenden.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR40046824","since":"2005-01-01"} -->
+
+§ 196. Der Antragsteller kann den Antrag auf Feilbietung zurückziehen, solange kein gültiges Angebot gestellt wurde; später kann er den Antrag nur dann zurückziehen, wenn alle, die bereits geboten haben, ausdrücklich zustimmen oder er sich die Genehmigung des Verkaufes auf eine bestimmte Zeit vorbehalten hat, worauf im Edikt hinzuweisen ist.
+
+## § 197
+<!-- {"label":"§ 197","id":"NOR40046825","since":"2005-01-01"} -->
+
+§ 197. (1) Der Feilbietungserlös ist beim Gerichtskommissär zu erlegen. Er hat ihn nach den Feilbietungsbedingungen zu verteilen und zu verwenden. Die Kosten des Ediktes hat er einzubehalten.
+(2) Sobald der Feilbietungserlös erlegt ist und die allenfalls noch erforderlichen rechtskräftigen Genehmigungen vorliegen, hat der Gerichtskommissär eine Amtsurkunde darüber auszustellen, was auf Grund des Feilbietungsergebnisses in die öffentlichen Bücher eingetragen werden kann. Sonst ist eine Amtsurkunde auszustellen, die den Erfordernissen der Urkundenhinterlegung genügt.
+
+## § 198
+<!-- {"label":"§ 198","id":"NOR40046826","since":"2005-01-01"} -->
+
+§ 198. Die Kosten der freiwilligen Feilbietung trägt der Antragsteller. Eine Bestimmung in den Feilbietungsbedingungen über deren Ersatz durch den Ersteher ist zulässig.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40046827","since":"2005-01-01"} -->
