@@ -172,7 +172,7 @@ language_status: "official"
 (3) Für Geldstrafen, die über einen Bevollmächtigten verhängt werden, haftet der Dienstgeber zur ungeteilten Hand mit dem Bestraften.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12093593","since":"1968-01-01"} -->
+<!-- {"label":"§ 115","id":"NOR40172567","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Verschwiegenheitspflicht im Unfallverhütungs- und Betriebskontrolldienst**
 § 115. (1) Die fachkundigen Organe der Träger der Unfallversicherung (§ 187) sind verpflichtet, über alle ihnen bei Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strenge Verschwiegenheit zu bewahren. An diese Verschwiegenheitspflicht, deren Erfüllung die in Betracht kommenden Bediensteten in einem Diensteid zu geloben haben, sind sie auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden. Wer diese Verschwiegenheitspflicht verletzt oder ein bei Ausübung des Dienstes bekanntgewordenes und als solches bezeichnetes Geschäfts- oder Betriebsgeheimnis zu seinem oder eines anderen Vorteil verwertet, wird, wenn die Handlung nicht nach einem anderen Gesetz einer strengeren Bestrafung unterliegt, von den Gerichten wegen Vergehens mit Arrest von drei Monaten bis zu zwei Jahren bestraft.
@@ -1256,7 +1256,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 § 542. Weibliche Versicherte, denen in der Renten(Pensions)versicherung aus Anlaß der Eheschließung Beiträge erstattet worden sind und die aus einem der im § 500 angeführten Gründe einen sozialversicherungsrechtlichen Nachteil erlitten haben, können durch zinsenlose Rückzahlung des sechsfachen Erstattungsbetrages die durch die erstatteten Beiträge seinerzeit erworbenen Anwartschaften zurückerwerben. Teilzahlungen sind nach Maßgabe des § 502 Abs. 2 zweiter und dritter Satz zu bewilligen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161044","since":"1974-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161047","since":"1975-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
@@ -1502,6 +1502,24 @@ Die Pensionsbezieher sind von der Umwandlung der Vorschüsse in endgültig gebü
 (8) Die Bestimmungen der §§ 8 Abs. 1 Z. 1 lit. b, 26 Abs. 1 Z. 4 lit. c, 73 Abs. 6 des Abschnittes VI des Ersten Teiles sowie die Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes sind bei Leistungen nach Abs. 4 sinngemäß anzuwenden.
 (9) Die Versicherungsanstalt der österreichischen Eisenbahnen kann, wenn es die wirtschaftlichen Verhältnisse der Leistungsbezieher erfordern, einen Unterstützungsfonds der zusätzlichen Pensionsversicherung anlegen und diesem jährlich bis zu 1 v. H. der Erträgnisse des Vermögens der zusätzlichen Pensionsversicherung zuweisen. Bei der Verwendung der Mittel dieses Unterstützungsfonds ist im Sinne des § 84 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes vorzugehen.
 (10) Verbleibt nach dem Wegfall aller Leistungen der zusätzlichen Pensionsversicherung ein Vermögen, fließt es der gesetzlichen Pensionsversicherung zu. Reicht das Vermögen der zusätzlichen Pensionsversicherung zur Erbringung der Leistungen nicht aus, sind Mittel der gesetzlichen Pensionsversicherung heranzuziehen.
+
+## Art. 14
+<!-- {"label":"Art. 14","id":"NOR12161041","since":"1975-01-01"} -->
+
+**Artikel XIV**
+**Abgeltungsbetrag für Erhöhungen amtlich festgesetzter Lebensmittelpreise**
+**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
+(1) Personen, die in den Monaten März 1973 bzw. September 1973 bzw. März 1974 bzw. September 1974 eine Ausgleichszulage
+- a) zu einer Pension aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz,
+- b) zu einer Pension (Zuschußrente) aus der Pensionsversicherung nach dem Bauern-Pensionsversicherungsgesetz
+beziehen, gebührt in den genannten Monaten zur Pension (Rente) eine Abgeltung für die Erhöhungen amtlich festgesetzter Lebensmittelpreise. Der Abgeltungsbetrag beträgt in den Fällen der lit. a 70 S, in den Fällen der lit. b 35 S. Dieser Betrag erhöht sich auf 100 S bzw. 50 S, wenn der Pensions(Renten)berechtigte mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt lebt. Bezieher einer Waisenpension (Zuschußrente), denen bzw. für die eine Familienbeihilfe gebührt, haben keinen Anspruch auf den Abgeltungsbetrag.
+(2) Der Abgeltungsbetrag ist zu im Monat März 1973 bzw. September 1973 bzw. März 1974 bzw. September 1974 laufenden Pensionen (Renten) in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensions(Renten)zahlung flüssig zu machen. Die Abgeltungsbeträge nach Abs. 1 gelten für Zwecke der Bemessung des Bundesbeitrages als Aufwand.
+(3) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Berechtigten zu erteilen.
+(4) Die Bestimmungen der Abs. 1 bis 3 gelten entsprechend auch für Bezieher
+- a) einer vom Einkommen abhängigen Leistung nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz;
+- b) einer Kleinrente nach dem Kleinrentnergesetz
+mit der Maßgabe sinngemäß, daß der Abgeltungsbetrag 70 S beträgt. Dieser Betrag erhöht sich auf 100 S, wenn der Rentenberechtigte mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt lebt.
+(5) Die Bestimmungen der Abs. 1 und 2 gelten für Personen, die auf Grund des § 26 des Pensionsgesetzes 1965, BGBl. Nr. 340, oder auf Grund anderer entsprechender Bestimmungen gegenüber dem Bund Anspruch auf Ergänzungszulage haben, mit der Maßgabe sinngemäß, daß der Abgeltungsbetrag 70 S beträgt. Dieser Betrag erhöht sich auf 100 S, wenn die Ehefrau bei der Bemessung der Haushaltszulage zu berücksichtigen ist. Das gleiche gilt für Personen, die unter das Landeslehrer-Dienstgesetz, BGBl. Nr. 245/1962, das Land- und forstwirtschaftliche Landeslehrer-Dienstgesetz, BGBl. Nr. 176/1966, oder das Dorotheums-Bedienstetengesetz, BGBl. Nr. 194/1968, fallen.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12161042","since":"1973-01-01"} -->
