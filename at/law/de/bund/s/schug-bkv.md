@@ -33,11 +33,11 @@ language_status: "official"
 § 3. Personenbezogene Bezeichnungen in diesem Bundesgesetz sowie in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen erfassen Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12126930","since":"1997-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR12128695","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Begriffsbestimmungen**
 § 4. Im Sinne dieses Bundesgesetzes sind zu verstehen:
-- 1. unter einem Semester das Semester im Sinne des Schulzeitgesetzes 1985, BGBl. Nr. 77, sowie ein allenfalls von diesem abweichender Zeitraum, in dem Lehrgänge und Kurse geführt werden,
+- 1. unter einem Semester das Semester im Sinne des Schulzeitgesetzes 1985, BGBl. Nr. 77, sowie ein allenfalls von diesem abweichender Zeitraum, in dem Lehrgänge geführt werden,
 - 2. unter einem Halbjahr der einem Semester entsprechende Zeitraum,
 - 3. unter abschließender Prüfung die Reifeprüfung, die Reife- und Diplomprüfung, die Diplomprüfung und die Abschlußprüfung,
 - 4. unter Unterricht unter Einbeziehung von Formen des Fernunterrichtes das selbständige Erarbeiten von Lerninhalten durch die Studierenden in Individualphasen sowie das gemeinsame Erarbeiten von Lerninhalten im Klassenverband (Sozialphasen).
@@ -279,22 +279,22 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (5) Für die Zeugnisformulare für Semester- und Abschlußzeugnisse sind die für öffentliche Schulen vorgesehenen Unterdruckpapiere zu verwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12126951","since":"1997-03-01"} -->
+<!-- {"label":"§ 25","id":"NOR12128696","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Schulbesuchsbestätigung**
-§ 25. (1) Wenn ein Studierender vor Ablauf eines Semsters aus einer Schule ausscheidet, ist auf seinen Antrag eine Schulbesuchsbestätigung auszustellen.
+§ 25. (1) Wenn ein Studierender vor Ablauf eines Semesters aus einer Schule ausscheidet, ist auf seinen Antrag eine Schulbesuchsbestätigung auszustellen.
 (2) Die Schulbesuchsbestätigung hat einen Hinweis auf das vorzeitige Ausscheiden aus der Schule zu enthalten. Die Leistungsbeurteilung (§ 20) bezieht sich auf die vom Studierenden bis zum Ausscheiden aus der Schule erbrachten Leistungen.
 (3) § 24 Abs. 3 und 5 findet Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12126952","since":"1997-03-01"} -->
+<!-- {"label":"§ 26","id":"NOR12128697","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **6. ABSCHNITT**
 **Aufsteigen, Wiederholen**
 **Aufsteigen**
 § 26. (1) Ein Studierender ist zum Aufsteigen in das nächste Semester berechtigt. Dies gilt nicht, wenn er
-- 1. über Pflichtgegenstände, in denen er im unmittelbar vorangegangenen Semester nicht oder mit „Nicht genügend“ beurteilt worden ist, keinen positiven Abschluß eines Kolloquiums nachweisen kann, oder
-- 2. an allgemeinbildenden höheren Schulen für Berufstätige in mehr als drei Pflichtgegenständen nicht oder mit „Nicht genügend“ beurteilt wurde.
+- 1. über Pflichtgegenstände, in denen er im unmittelbar vorangegangenen Semester nicht oder mit „Nicht genügend“ beurteilt worden ist, keinen positiven Abschluss eines Kolloquiums nachweisen kann und
+- 2. an allgemein bildenden höheren Schulen für Berufstätige außerdem in mehr als drei Pflichtgegenständen nicht oder mit „Nicht genügend“ beurteilt wurde.
 (2) Über die Nichtberechtigung zum Aufsteigen hat der Schulleiter schriftlich zu entscheiden.
 
 ## § 27
@@ -457,7 +457,7 @@ Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung ha
 (3) Die §§ 34 bis 40 sind auf die Zusatzprüfungen zur Reifeprüfung sinngemäß anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12126968","since":"1997-03-01"} -->
+<!-- {"label":"§ 42","id":"NOR12128709","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Externistenprüfungen**
 § 42. (1) Sofern vergleichbare Lehrpläne entsprechender Tagesformen nicht bestehen, können Externistenprüfungen abgelegt werden
@@ -476,7 +476,7 @@ Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung ha
 abzulegen.
 (7) Voraussetzung für die Zulassung zu Externistenprüfungen sind die für die jeweilige Ausbildung schulorganisationsrechtlich vorgesehenen Aufnahmsvoraussetzungen.
 (8) Bei Externistenprüfungen nach Lehrplänen, die eine praktische Unterweisung in Fertigkeiten zum Inhalt haben, ist die Zulassung zur Externistenprüfung vom Nachweis der Erlernung der Fertigkeiten in jenem Ausmaß abhängig zu machen, das für die Erfassung des Prüfungsstoffes wesentlich ist.
-(9) In den einzelnen Prüfungsgebieten von Externistenprüfungen gemäß Abs. 1 Z 1 bis 3 sind nach den Inhalten der Prüfungsgebiete die Aufgabenstellungen durch den Prüfer und die Prüfungsformen durch die Prüfungskommission festzusetzen, wobei die Form der schriftlichen Prüfung neben der mündlichen Prüfung nur in Unterrichtsgegenständen zulässig ist, hinsichtlich derer im Lehrplan Schularbeiten vorgesehen sind.
+(9) In den einzelnen Prüfungsgebieten von Externistenprüfungen gemäß Abs. 1 Z 1 bis 3 sind nach den Inhalten der Prüfungsgebiete die Aufgabenstellungen jedenfalls durch den Prüfer und die Prüfungsformen bei Externistenprüfungen gemäß Abs. 1 Z 1 durch den Prüfer und im Übrigen durch die Prüfungskommission festzusetzen, wobei die Form der schriftlichen Prüfung neben der mündlichen Prüfung nur in Unterrichtsgegenständen zulässig ist, hinsichtlich derer im Lehrplan Schularbeiten vorgesehen sind.
 (10) Prüfungskandidaten, die bei einer Externistenprüfung gemäß Abs. 1 Z 1 bis 3 oder bei einer Zulassungsprüfung gemäß Abs. 5 negativ beurteilt wurden, sind auf ihren Antrag zu höchstens zwei Wiederholungen der Prüfung zuzulassen.
 (11) Prüfungskandidaten, die die Beherrschung des Lehrstoffes eines Prüfungsgebietes durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder eines Externistenprüfungszeugnisses nachweisen, sind auf ihren Antrag von der Ablegung der Externistenprüfung in diesem Prüfungsgebiet zu befreien.
 (12) Über die Durchführung der Externistenprüfung ist ein Prüfungsprotokoll zu führen. Die §§ 20, 24, 35, 36 und 38 bis 40 finden sinngemäß Anwendung.
@@ -717,11 +717,15 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12126995","since":"1997-03-01"} -->
+<!-- {"label":"§ 69","id":"NOR12128710","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können schon vom Tag seiner Kundmachung an erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 99/1999 treten wie folgt in Kraft:
+- 1. § 4 Z 1, § 25 Abs. 1, § 26 Abs. 1 sowie § 42 Abs. 9 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 38 samt Überschrift sowie § 69a Abs. 2 und 3 treten mit 1. Mai 1999 in Kraft,
+- 3. §§ 33 bis 37 und §§ 39 bis 41 jeweils samt Überschrift, die Überschrift des § 69a sowie § 69a Abs. 1 treten mit 1. April 2000 in Kraft.
 
 ## § 69a
 <!-- {"label":"§ 69a","id":"NOR12128711","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
