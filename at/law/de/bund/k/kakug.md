@@ -746,7 +746,7 @@ Strukturfonds
 § 56a. Zur Wahrnehmung der Aufgaben im Sinne der nachfolgenden Bestimmungen ist beim Bundesministerium für soziale Sicherheit und Generationen der Strukturfonds mit eigener Rechtspersönlichkeit einzurichten.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40015091","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 57","id":"NOR40023553","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Zweckzuschüsse des Bundes
 § 57. (1) Der Bund hat dem Strukturfonds gemäß § 56a jährlich die folgenden Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
@@ -769,7 +769,7 @@ Zweckzuschüsse des Bundes
 (4) Die Mittel gemäß § 57 Abs. 2 sind in vier gleich hohen Teilbeträgen jeweils am 25. März, 25. Juni, 25. September und 25. Dezember an den Strukturfonds zu überweisen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40015093","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59","id":"NOR40023555","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 § 59. (1) Die Mittel gemäß § 57 Abs. 3 Z 1 und 2 sind auf die Länder (Landesfonds) nach folgendem Hundertsatzverhältnis aufzuteilen:
 Burgenland 2,572
@@ -918,7 +918,7 @@ Sanitäre Aufsicht.
 § 61. Werden in einer Krankenanstalt sanitäre Vorschriften im Sinne des § 60 Abs. 1 verletzt, so hat der Landeshauptmann dem Leiter der Anstalt die eheste Beseitigung der Mißstände mit Bescheid aufzutragen. Im Wiederholungsfalle sowie dann, wenn derartige anders nicht zu behebende gesundheitliche Mißstände vorliegen, daß die Krankenanstalt den Anforderungen der öffentlichen Gesundheitspflege nicht mehr entspricht, kann der Landeshauptmann die Weiterführung des Betriebes einer Krankenanstalt untersagen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40010410","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 62","id":"NOR40010411","since":"2002-01-01","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 62. Wer Amtshandlungen im Sinne des § 60 Abs. 2 zu verhindern oder zu beeinträchtigen sucht, begeht, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 30 000 S oder mit Arrest bis zu einem Monat zu ahnden ist. Liegen schwerwiegende Umstände vor, so kann sowohl eine Geldstrafe als auch eine Arreststrafe verhängt werden.
 
@@ -939,9 +939,9 @@ zum Zwecke der Transplantation
 § 62b. Angaben über die Person von Spender bzw. Empfänger sind vom Auskunftsrecht gemäß § 26 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, ausgenommen.
 
 ## § 62c
-<!-- {"label":"§ 62c","id":"NOR12130426","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
+<!-- {"label":"§ 62c","id":"NOR40010413","since":"2002-01-01","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-§ 62c. Wer dem § 62 a zuwiderhandelt, begeht, sofern nicht eine gerichtlich strafbare Tat vorliegt, eine Verwaltungsübertretung und ist mit Geldstrafe bis 30 000 S zu bestrafen.
+§ 62c. Wer dem § 62a zuwiderhandelt, begeht, sofern nicht eine gerichtlich strafbare Tat vorliegt, eine Verwaltungsübertretung und ist mit Geldstrafe bis 2180 Euro zu bestrafen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12130430","since":"1957-01-08"} -->
