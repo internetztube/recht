@@ -41,62 +41,55 @@ Besoldungsrechtliche Einteilung der Beamten
 - 9. Beamte des Krankenpflegedienstes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12109198","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12110466","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Bezüge
 § 3. (1) Dem Beamten gebühren Monatsbezüge.
-(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Funktionszulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Truppenverwendungszulage, Haushaltszulage, Teuerungszulagen).
+(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Funktionszulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Truppenverwendungszulage, Kinderzulage, Teuerungszulagen).
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12107168","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 4","id":"NOR12110470","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-Haushaltszulage
-§ 4. (1) Die Haushaltszulage besteht aus dem Grundbetrag und den Steigerungsbeträgen.
-(2) Anspruch auf den Grundbetrag der Haushaltszulage hat
-- 1. der verheiratete Beamte,
-- 2. der nicht verheiratete Beamte, dessen Haushalt ein Kind angehört, für das dem Beamten ein Steigerungsbetrag gebührt,
-- 3. der Beamte, dessen Ehe geschieden, aufgehoben oder für nichtig erklärt worden ist, wenn er verpflichtet ist, für den Unterhalt seines früheren Ehegatten aufzukommen oder dazu mindestens 150 S monatlich beizutragen.
-(3) Der Grundbetrag der Haushaltszulage beträgt monatlich
-- 1. 40 S für den Beamten, der nur nach Abs. 2 Z 1 anspruchsberechtigt ist, wenn weder ihm noch seinem Ehegatten ein Steigerungsbetrag gebührt und der Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen,
-- 2. 150 S in allen übrigen Fällen.
-(4) Dem Beamten gebührt jedoch abweichend von den Abs. 2 und 3 insoweit kein Grundbetrag, als sein Ehegatte Anspruch auf einen Grundbetrag oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft hat. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor; bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch des älteren Ehegatten vor.
-(5) Ein Steigerungsbetrag von 150 S monatlich gebührt - soweit in den Abs. 6 bis 12 nichts anderes bestimmt ist - für jedes der folgenden Kinder:
+Kinderzulage
+§ 4. (1) Eine Kinderzulage von 200 S monatlich gebührt - soweit in den Abs. 2 bis 10 nicht anderes bestimmt ist - für jedes der folgenden Kinder:
 - 1. eheliche Kinder,
 - 2. legitimierte Kinder,
 - 3. Wahlkinder,
 - 4. uneheliche Kinder,
 - 5. sonstige Kinder, wenn sie dem Haushalt des Beamten angehören und der Beamte überwiegend für die Kosten des Unterhaltes aufkommt.
-(6) Der Anspruch auf den Steigerungsbetrag endet, soweit in den folgenden Absätzen nichts anderes bestimmt ist, mit dem Ablauf des Monates, in dem das Kind das 18. Lebensjahr vollendet.
-(7) Für ein Kind, das das 18., aber noch nicht das 27. Lebensjahr vollendet hat, gebührt der Steigerungsbetrag auch dann, wenn es
+(2) Der Anspruch auf die Kinderzulage endet, soweit in den folgenden Absätzen nicht anderes bestimmt ist, mit dem Ablauf des Monates, in dem das Kind das 18. Lebensjahr vollendet.
+(3) Für ein Kind, das das 18., aber noch nicht das 27. Lebensjahr vollendet hat, gebührt die Kinderzulage auch dann, wenn es
 - 1. den Präsenzdienst nach dem Wehrgesetz 1990, BGBl. Nr. 305, oder den Zivildienst nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, leistet,
 - 2. in einer Schul- oder Berufsausbildung steht, die seine Arbeitskraft überwiegend beansprucht,
 - 3. nach Ablegung der Reifeprüfung nicht unmittelbar den Präsenz- oder Zivildienst antritt, für einen Zeitraum von höchstens sechs Monaten,
 - 4. nach Ableistung des Präsenz- oder Zivildienstes nicht unmittelbar das Hochschulstudium beginnt, für einen Zeitraum von höchstens sechs Monaten oder
 - 5. nach Abschluß der Schul- oder Berufsausbildung oder nach Ableistung des Präsenz- oder Zivildienstes nicht unmittelbar in das Erwerbsleben eintritt, für einen Zeitraum von höchstens drei Monaten,
 und weder das Kind noch sein Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
-(7a) Besucht ein Kind eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung, gilt das Erfordernis des Abs. 7 Z 2 nur dann als erfüllt, wenn es ein ordentliches Studium ernsthaft und zielstrebig betreibt. Das Studium wird ernsthaft und zielstrebig betrieben, wenn das Kind im ersten Studienabschnitt nach jedem Studienjahr nachweist:
-- 1. die Ablegung einer Teilprüfung der ersten Diplomprüfung oder des ersten Rigorosums oder
-- 2. die Ablegung von Prüfungen aus Pflicht- oder Wahlfächern des betriebenen Studiums im Gesamtumfang von acht Semesterwochenstunden.
-(7b) Die Aufnahme als ordentlicher Hörer gilt als Anspruchsvoraussetzung für das erste Studienjahr. Die Erbringung des Studiennachweises ist Voraussetzung für den Anspruch ab dem zweiten und in den folgenden Studienjahren des ersten Studienabschnittes. Der Nachweis ist erstmals zu Beginn des Studienjahres 1993/94 und unabhängig von einem Wechsel der Einrichtung oder des Studiums durch Bestätigungen der im § 3 des Studienförderungsgesetzes 1992 genannten Einrichtungen zu erbringen.
-(7c) Der Nachweiszeitraum nach den Abs. 7a und 7b wird verlängert durch
-- 1. eine vollständige Studienbehinderung infolge eines unvorhergesehenen oder unabwendbaren Ereignisses (zB Krankheit) oder
-- 2. ein nachgewiesenes Auslandsstudium.
+(4) Hat der Beamte oder eine andere Person für ein Kind, das das 27. Lebensjahr noch nicht vollendet hat, gemäß § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienbeihilfe, so gelten die Voraussetzungen des Abs. 3 Z 2 als erfüllt.
+(5) Trifft die Voraussetzung des Abs. 4 nicht zu, so gilt für die Prüfung der Voraussetzungen des Abs. 3 Z 2 folgendes:
+- 1. Besucht ein Kind eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung, gilt das Erfordernis des Abs. 3 Z 2 nur dann als erfüllt, wenn es ein ordentliches Studium ernsthaft und zielstrebig betreibt. Das Studium wird ernsthaft und zielstrebig betrieben, wenn das Kind im ersten Studienabschnitt nach jedem Studienjahr nachweist:
+  - a) die Ablegung einer Teilprüfung der ersten Diplomprüfung oder des ersten Rigorosums oder
+  - b) die Ablegung von Prüfungen aus Pflicht- oder Wahlfächern des betriebenen Studiums im Gesamtumfang von acht Semesterwochenstunden.
+- 2. Die Aufnahme als ordentlicher Hörer gilt als Anspruchsvoraussetzung für das erste Studienjahr. Die Erbringung des Studiennachweises ist Voraussetzung für den Anspruch ab dem zweiten Studienjahr und in den folgenden Studienjahren des ersten Studienabschnittes.
+- 3. Der Nachweis ist unabhängig von einem Wechsel der Einrichtung oder des Studiums durch Bestätigungen der im § 3 des Studienförderungsgesetzes 1992 genannten Einrichtungen zu erbringen.
+- 4. Der Nachweiszeitraum wird verlängert durch
+  - a) eine vollständige Studienbehinderung infolge eines unvorhergesehenen oder unabwendbaren Ereignisses (zB Krankheit) oder
+  - b) ein nachgewiesenes Auslandsstudium.
 Eine Studienbehinderung von jeweils drei Monaten bewirkt dabei eine Verlängerung des Nachweiszeitraumes um ein Semester.
-(7d) Der Ablauf des Nachweiszeitraumes nach den Abs. 7a und 7b wird gehemmt durch
-- 1. Zeiten des Mutterschutzes oder
-- 2. Zeiten der Pflege und Erziehung eines eigenen Kindes bis zur Vollendung des zweiten Lebensjahres.
-(8) Zur Schul- oder Berufsausbildung zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades. Im übrigen sind für die Beurteilung, ob die Schul- oder Berufsausbildung beendet ist, das gewählte Studien- oder Berufsziel und die für das Erreichen des gewählten Zieles geltenden Ausbildungsvorschriften maßgebend.
-(8a) Haben der Beamte oder eine andere Person für ein Kind, das das 27. Lebensjahr noch nicht vollendet hat, gemäß § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienbeihilfe, so gelten die Voraussetzungen des Abs. 7 Z 2 als erfüllt.
-(9) Für ein Kind, das das 18., aber noch nicht das 27. Lebensjahr vollendet hat, kann vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen der Steigerungsbetrag gewährt werden, wenn
+- 5. Der Ablauf des Nachweiszeitraumes wird gehemmt durch
+  - a) Zeiten des Mutterschutzes oder
+  - b) Zeiten der Pflege und Erziehung eines eigenen Kindes bis zur Vollendung des zweiten Lebensjahres.
+(6) Zur Schul- oder Berufsausbildung zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades. Im übrigen sind für die Beurteilung, ob die Schul- oder Berufsausbildung beendet ist, das gewählte Studien- oder Berufsziel und die für das Erreichen des gewählten Zieles geltenden Ausbildungsvorschriften maßgebend.
+(7) Für ein Kind, das das 18., aber noch nicht das 27. Lebensjahr vollendet hat, kann vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen die Kinderzulage gewährt werden, wenn
 - 1. berücksichtigungswürdige Gründe vorliegen und
 - 2. weder das Kind noch sein Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
-(10) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf den Steigerungsbetrag gemäß den Abs. 6 bis 9 wegfällt, infolge Krankheit oder Gebrechens erwerbsunfähig ist, gebührt der Steigerungsbetrag, wenn weder das Kind noch dessen Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
-(11) Ein Beamter hat keinen Anspruch auf den Steigerungsbetrag für sein uneheliches Kind, wenn es nicht seinem Haushalt angehört und er - abgesehen von der Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, - für das Kind nicht einen Unterhaltsbeitrag leistet, der mindestens so hoch ist wie der Steigerungsbetrag.
-(12) Für ein und dasselbe Kind gebührt der Steigerungsbetrag nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf einen Steigerungsbetrag oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, so gebührt der Steigerungsbetrag nur dem Beamten, dessen Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch des älteren Beamten vor.
+(8) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf die Kinderzulage gemäß den Abs. 2 bis 7 wegfällt, infolge Krankheit oder Gebrechens erwerbsunfähig ist, gebührt die Kinderzulage, wenn weder das Kind noch dessen Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
+(9) Ein Beamter hat keinen Anspruch auf die Kinderzulage für sein uneheliches Kind, wenn es nicht seinem Haushalt angehört und er - abgesehen von der Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 - für das Kind nicht einen Unterhaltsbeitrag leistet, der mindestens so hoch ist wie die Kinderzulage.
+(10) Für ein und dasselbe Kind gebührt die Kinderzulage nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf diese Zulage oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, so gebührt die Kinderzulage nur dem Beamten, dessen Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch des älteren Beamten vor.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12106043","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 5","id":"NOR12110467","since":"1995-05-01"} -->
 
 § 5. (1) Dem Haushalt des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung des Beamten dessen Wohnung teilt oder aus Gründen der Erziehung, Ausbildung, Krankheit oder eines Gebrechens woanders untergebracht ist. Durch die Ableistung des Präsenzdienstes bzw. des Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
 (2) Einkünfte im Sinne dieses Bundesgesetzes sind die im § 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, angeführten Einkünfte, soweit sie nicht steuerfrei sind. Als Einkünfte aus nichtselbständiger Arbeit gelten auch
@@ -112,14 +105,14 @@ Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind,
 (6) Der Beamte ist verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Haushaltszulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn er aber nachweist, daß er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis, seiner Dienstbehörde zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12098110","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+<!-- {"label":"§ 6","id":"NOR12110471","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Anfall und Einstellung des Monatsbezuges
 § 6. (1) Der Anspruch auf den Monatsbezug beginnt mit dem auf den Tag des Dienstantrittes nächstfolgenden Monatsersten oder, wenn der Dienst an einem Monatsersten angetreten wird, mit diesem Tage. Der Anspruch auf Monatsbezug beginnt auch dann mit einem Monatsersten, wenn der Dienst zwar nicht am Ersten des Monats, wohl aber am ersten Arbeitstag des betreffenden Monats angetreten wird.
 (2) Der Anspruch auf den Monatsbezug endet mit Ablauf des Monates, in dem der Beamte aus dem Dienststand ausscheidet.
 (3) Änderungen des Monatsbezuges werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Maßgebend ist, unbeschadet der Bestimmungen der Abs. 4 und 5, wenn die Änderungen keiner bescheidmäßigen Verfügung bedürfen, der Tag des die Änderung bewirkenden Ereignisses, wenn sie durch Bescheid verfügt werden, der im Bescheid festgesetzte Tag oder, wenn ein solcher nicht festgesetzt ist, der Tag des Eintrittes der Rechtskraft des Bescheides.
-(4) Hat der Beamte die Meldung nach § 5 Abs. 6 rechtzeitig erstattet, so gebührt die Haushaltszulage oder die Erhöhung der Haushaltszulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
-(5) Hat der Beamte die Meldung nach § 5 Abs. 6 nicht rechtzeitig erstattet, so gebührt die Haushaltszulage oder die Erhöhung der Haushaltszulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
+(4) Hat der Beamte die Meldung nach § 5 Abs. 6 rechtzeitig erstattet, so gebührt die Kinderzulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
+(5) Hat der Beamte die Meldung nach § 5 Abs. 6 nicht rechtzeitig erstattet, so gebührt die Kinderzulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12097668","since":"1976-01-01","amended_by":"BGBl. Nr. 396/1975"} -->
@@ -139,18 +132,28 @@ Auszahlung
 (3) Der Beamte, dessen Übertritt in den Ruhestand durch die Bundesregierung aufgeschoben worden ist, rückt nach dem Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, nicht mehr vor, wenn er die Anwartschaft auf den vollen Ruhegenuß bereits erlangt hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12109199","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 10","id":"NOR12110472","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 10. (1) Die Vorrückung wird gehemmt
-- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Länge des Beurteilungszeitraumes, für den diese bescheidmäßige Feststellung gilt, und endet jedenfalls mit einer Versetzung nach § 38 Abs. 3 Z 3 des Beamten Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder einer Verwendungsänderung nach § 82 Abs. 3 BDG 1979; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
+- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Länge des Beurteilungszeitraumes, für den diese bescheidmäßige Feststellung gilt, und endet jedenfalls mit einer Versetzung nach § 38 Abs. 3 Z 3 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder einer Verwendungsänderung nach § 82 Abs. 3 BDG 1979; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
 - 2. durch Nichtablegung einer für die dienstrechtliche Stellung des Beamten maßgebenden Prüfung innerhalb der hiefür festgesetzten Frist vom Zeitpunkt des fruchtlosen Ablaufes der Frist bis zum Nachholen der Prüfung; wird jedoch der Beamte wegen Nichtablegens der Prüfung in eine niedrigere Verwendungsgruppe überstellt, so gilt für diese Verwendungsgruppe die Hemmung als nicht eingetreten;
 - 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75 des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während eines Karenzurlaubes nach den §§ 15 bis 15b und 15d des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, oder nach den §§ 2 bis 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, nicht ein.
 (2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
 (3) Hat sich der Beamte in den Fällen des Abs. 1 Z 1 und 2 nach dem Ablauf des Hemmungszeitraumes durch drei aufeinanderfolgende Jahre tadellos verhalten und ist in diesem Zeitraum keine Hemmung im Sinne des Abs. 1 Z 1 eingetreten, so ist ihm auf Antrag der Hemmungszeitraum für die Vorrückung anzurechnen. Diese Anrechnung wird mit dem auf die Antragstellung folgenden Monatsersten wirksam.
-(4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird für folgende Karenzurlaube mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam:
+- 1. Karenzurlaub, der zur Betreuung
+  - a) eines eigenen Kindes oder
+  - b) eines Wahl- oder Pflegekindes oder
+  - c) eines sonstigen Kindes, das dem Haushalt des Beamten angehört und für dessen Unterhalt überwiegend er und (oder) der Ehegatte des Beamten aufkommt,
+bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt worden ist,
+- 2. Karenzurlaub zur Betreuung eines behinderten Kindes gemäß
+  - a) § 75a BDG 1979,
+  - b) § 75a des Richterdienstgesetzes,
+  - c) § 58a des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, und
+  - d) § 65a des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020196","since":"1995-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40020197","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -269,7 +272,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12110474","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 13","id":"NOR12110475","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -471,7 +474,7 @@ Fehlgeldentschädigung
 (2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung der Fehlgeldentschädigung und ihre Pauschalierung bedürfen der Zustimmung des Bundesministers für Finanzen.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR12103476","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 20b","id":"NOR12110712","since":"1995-05-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Fahrtkostenzuschuß
 § 20b. (1) Dem Beamten gebührt ein Fahrtkostenzuschuß, wenn
@@ -494,7 +497,7 @@ monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerst�
 (9) Der Fahrtkostenzuschuß gilt als Aufwandsentschädigung.
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR40020203","since":"1994-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 20c","id":"NOR40020204","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Jubiläumszuwendung
 § 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
@@ -566,11 +569,11 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12109519","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12110478","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
-(2) Der Pensionsbeitrag beträgt 10,25% der Bemessungsgrundlage. Diese besteht aus
+(2) Der Pensionsbeitrag beträgt 11,75% der Bemessungsgrundlage. Diese besteht aus
 - 1. dem Gehalt,
 - 2. den als ruhegenußfähig erklärten Zulagen und
 - 3. den einen Anspruch auf eine Zulage zum Ruhegenuß begründenden Zulagen,
@@ -897,7 +900,7 @@ angehört hat,
 (8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12110162","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 36","id":"NOR12110468","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Ergänzungszulage
 § 36. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die vom Beamten nicht zu vertreten sind, gebührt ihm bei Anwendung des § 35 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -906,7 +909,7 @@ Ergänzungszulage
 - 3. im dritten Jahr nach der Zuweisung: 50%
 des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und der für die bisherige Funktion vorgesehenen Funktionszulage. Ist für die neue Verwendung keine Funktionszulage vorgesehen, ist der Prozentsatz von der Höhe der bisherigen Funktionszulage zu bemessen.
 (2) In den Fällen des § 35 Abs. 6 gilt Abs. 1 mit der Abweichung, daß die Ergänzungszulage nach den Prozentsätzen des Unterschiedsbetrages zwischen
-- 1. dem jeweiligen Monatsbezug mit Ausnahme der Haushaltszulage und der Teuerungszulage oder
+- 1. dem jeweiligen Monatsbezug mit Ausnahme der Kinderzulage und der Teuerungszulage oder
 - 2. dem jeweiligen Fixgehalt
 und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
 (3) § 32 ist auf die Ergänzungszulage nach Abs. 2 mit der Maßgabe anzuwenden, daß diese Ergänzungszulage, wenn sie der Beamte im letzten Monat des Aktivstandes bezogen hat, bei einer Anspruchsdauer von
@@ -1376,7 +1379,7 @@ Universitäts(Hochschul)professoren
 (4) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs. 1 gewährt worden ist, innerhalb der im Abs. 3 genannten Frist aus dem Bundesdienst aus, so sind die Leistungen aus einer nach Abs. 1 Z 3 gewährten Begünstigung dem Bund zu ersetzen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12103228","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 54","id":"NOR12110480","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Abfertigung
 § 54. (1) Dem Universitäts(Hochschul)assistenten, dessen Dienstverhältnis durch Ablauf der Bestellungsdauer gemäß § 175 BDG 1979 oder mit Zeitablauf von Gesetzes wegen gemäß § 177 Abs. 3 BDG 1979 endet, gebührt eine Abfertigung.
@@ -1391,7 +1394,7 @@ ohne die
 Dienstzulage
 gemäß § 48 Abs. 2,
 3. § 177 BDG 1979 ............................ 10 Monatsbezüge.
-(3) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
+(3) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Kinderzulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12110172","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -2578,7 +2581,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 Dies gilt auch dann, wenn die Abberufung vor der Überleitung in den Militärischen Dienst erfolgt ist. In den Zeitraum von vier Jahren sind Zeiten einer Verwendung als Zugskommandant bis zum Höchstausmaß von einem Jahr einzurechnen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12110195","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 94","id":"NOR12110469","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Ergänzungszulage
 § 94. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die von der Militärperson nicht zu vertreten sind, gebührt ihr bei Anwendung des § 93 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -2587,7 +2590,7 @@ Ergänzungszulage
 - 3. im dritten Jahr nach der Zuweisung: 50%
 des Unterschiedsbetrages zwischen ihrer jeweiligen neuen Funktionszulage und der für die bisherige Funktion vorgesehenen Funktionszulage. Ist für die neue Verwendung keine Funktionszulage vorgesehen, ist der Prozentsatz von der Höhe der bisherigen Funktionszulage zu bemessen.
 (2) In den Fällen des § 93 Abs. 6 gilt Abs. 1 mit der Abweichung, daß die Ergänzungszulage nach den Prozentsätzen des Unterschiedsbetrages zwischen
-- 1. dem jeweiligen Monatsbezug mit Ausnahme der Haushaltszulage und der Teuerungszulage oder
+- 1. dem jeweiligen Monatsbezug mit Ausnahme der Kinderzulage und der Teuerungszulage oder
 - 2. dem jeweiligen Fixgehalt
 und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
 (3) § 88 ist auf die Ergänzungszulage nach Abs. 2 mit der Maßgabe anzuwenden, daß diese Ergänzungszulage, wenn sie die Militärperson im letzten Monat des Aktivstandes bezogen hat, bei einer Anspruchsdauer von
@@ -2809,10 +2812,10 @@ Schilling
 (7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12109232","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 104","id":"NOR12110482","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Außerordentliche Vorrückung und Dienstalterszulage
-§ 104. (1) Dem Beamten, der fünf Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe. Diese außerordentliche Vorrückung gilt als Vorrückung im Sinne des § 5 Abs. 2 des Pensionsgesetzes 1965.
+§ 104. (1) Dem Beamten, der fünf Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe.
 (2) Dem Beamten, der fünf Jahre Anspruch auf die außerordentliche Vorrückung gehabt hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß des Eineinhalbfachen der außerordentlichen Vorrückung.
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
@@ -3121,8 +3124,25 @@ Vergütung für Beamte des Krankenpflegedienstes
 - 3. bei Teilzeitbeschäftigung nach § 8 EKUG
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
 
+## § 112a
+<!-- {"label":"§ 112a","id":"NOR12110483","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+ABSCHNITT XI
+ÜBERGANGSBESTIMMUNGEN
+UNTERABSCHNITT A
+Allgemeine Übergangsbestimmungen
+Übergang von der Haushaltszulage auf die Kinderzulage
+§ 112a. (1) Ansprüche auf den Grundbetrag der Haushaltszulage enden spätestens mit Ablauf des 30. April 1995.
+(2) Wenn die Voraussetzungen nach wie vor gegeben sind, gelten Ansprüche auf einen Steigerungsbetrag der Haushaltszulage ab 1. Mai 1995 als Ansprüche auf Kinderzulage.
+
+## § 112b
+<!-- {"label":"§ 112b","id":"NOR12110484","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+Berücksichtigung von Karenzurlauben für die Vorrückung
+§ 112b. Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 10 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40031184","since":"1995-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 113","id":"NOR40031185","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 ABSCHNITT XI
 ÜBERGANGSBESTIMMUNGEN
