@@ -31,7 +31,7 @@ language_status: "official"
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12016210","since":"1997-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40042204","since":"2003-07-01","amended_by":"BGBl. I Nr. 38/2003"} -->
 
 **Höhe der Bezüge**
 § 3. (1) Die Bezüge betragen für
@@ -56,6 +56,7 @@ language_status: "official"
 - 17. ein Mitglied des Bundesrates 50%
 des Ausgangsbetrages nach § 2.
 (2) Hätte ein Organ gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1, gebührt ihm nur der jeweils höchste Bezug.
+(3) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach dem Bezügegesetz, BGBl. Nr. 273/1972, nach den bezügerechtlichen Regelungen der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12016211","since":"1997-08-01"} -->
@@ -72,18 +73,19 @@ des Ausgangsbetrages nach § 2.
 § 5. Außer den Bezügen gebührt dem Organ für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von einem Sechstel der Summe der Bezüge, die ihm nach diesem Bundesgesetz für das betreffende Kalendervierteljahr tatsächlich zustehen (13. und 14. Monatsbezug).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12016213","since":"1997-08-01"} -->
+<!-- {"label":"§ 6","id":"NOR40042207","since":"2003-07-01","amended_by":"BGBl. I Nr. 38/2003"} -->
 
 **Bezugsfortzahlung**
-§ 6. (1) Haben Organe keinen Anspruch auf die Fortsetzung einer Erwerbstätigkeit, gebührt ihnen bei Beendigung ihrer Funktionsausübung eine Fortzahlung der vollen monatlichen Bezüge unter anteilmäßiger Berücksichtigung der Sonderzahlungen.
+§ 6. (1) Haben Organe keinen Anspruch auf die Fortsetzung einer Erwerbstätigkeit, gebührt ihnen bei Beendigung ihrer Funktionsausübung auf Antrag eine Fortzahlung von 75% der monatlichen Bezüge unter anteilsmäßiger Berücksichtigung der Sonderzahlungen.
+(1a) Bestehen Einkünfte nach § 2 Abs. 3 Z 5 bis 7 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988, bzw. Ansprüche auf solche Einkünfte, ist jeweils ein Zwölftel dieser Jahreseinkünfte von den monatlichen Bezugsfortzahlungsansprüchen nach Abs. 1 in Abzug zu bringen.
 (2) Der Anspruch auf Bezugsfortzahlung besteht nur solange, als nicht ein Anspruch auf Geldleistungen
 - 1. für die Ausübung einer neuerlichen Funktion nach diesem Bundesgesetz, nach vergleichbaren bundes- oder landesrechtlichen Vorschriften oder für eine Funktion im Rahmen der Europäischen Gemeinschaften,
 - 2. für eine sonstige Erwerbstätigkeit oder
 - 3. aus einer Pension
 besteht.
 (3) Die Bezugsfortzahlung gebührt
-- 1. Anspruchsberechtigten, die nach dem § 2 des Unvereinbarkeitsgesetzes 1983 keinen anderen Beruf ausüben dürfen, für die Dauer von höchstens einem Jahr,
-- 2. sonstigen Anspruchsberechtigten für die Dauer von höchstens sechs Monaten.
+- 1. Anspruchsberechtigten, die nach dem § 2 des Unvereinbarkeitsgesetzes 1983 keinen anderen Beruf ausüben dürfen, für die Dauer von höchstens 6 Monaten,
+- 2. sonstigen Anspruchsberechtigten für die Dauer von höchstens 3 Monaten.
 (4) Der Anspruch auf Bezugsfortzahlung besteht nicht, wenn ein Anspruch
 - 1. auf eine Geldleistung nach Abs. 2 Z 1 bis 3 deswegen nicht besteht, weil das Organ darauf verzichtet hat, oder
 - 2. ein Anspruch auf Pension deswegen nicht besteht, weil das Organ einen hiefür erforderlichen Antrag nicht gestellt hat.
