@@ -544,12 +544,12 @@ Organe der Arbeitnehmerschaft
 (5) Kommt der Wahlvorstand den im Abs.1 genannten Verpflichtungen nicht oder nur unzureichend nach, so kann er von der Betriebs(Gruppen)versammlung enthoben werden. In diesem Fall ist von dieser Versammlung gleichzeitig ein neuer Wahlvorstand zu bestellen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12097024","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+<!-- {"label":"§ 56","id":"NOR12115399","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-Durchführung der Wahl
+**Durchführung der Wahl**
 § 56. (1) Der Wahlvorstand hat die Wahlhandlung zu leiten und das Wahlergebnis festzustellen.
 (2) Jeder Wahlberechtigte hat eine Stimme. Die Wahl hat mittels eines vom Wahlvorstand aufzulegenden einheitlichen Stimmzettels zu erfolgen. Das Wahlrecht ist unbeschadet der Bestimmungen des Abs. 3 persönlich auszuüben.
-(3) Wahlberechtigte, die wegen Urlaubs, Karenzurlaubs, Leistung des Präsenzdienstes oder Krankheit am Wahltag an der Leistung der Dienste oder infolge Ausübung ihres Berufes oder aus anderen wichtigen, ihre Person betreffenden Gründen an der persönlichen Stimmabgabe verhindert sind, haben das Recht auf briefliche Stimmabgabe; diese hat im Postweg zu erfolgen.
+(3) Wahlberechtigte, die wegen Urlaubs, Karenzurlaubs, Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes oder Krankheit am Wahltag an der Leistung der Dienste oder infolge Ausübung ihres Berufes oder aus anderen wichtigen, ihre Person betreffenden Gründen an der persönlichen Stimmabgabe verhindert sind, haben das Recht auf briefliche Stimmabgabe; diese hat im Postweg zu erfolgen.
 (4) In Betrieben (Arbeitnehmergruppen), in denen erstmals ein Betriebsrat gewählt werden soll oder in denen nicht mehr als 150 Arbeitnehmer wahlberechtigt sind, kann der Wahlvorstand beschließen, keinen einheitlichen Stimmzettel aufzulegen. Eine erstmalige Betriebsratswahl liegt dann vor, wenn im selben Betrieb für dieselbe Arbeitnehmergruppe im Zeitraum von sechs Monaten vor der Wahl des Wahlvorstandes kein funktionsfähiger Betriebsrat bestanden hat.
 
 ## § 57
@@ -1132,7 +1132,7 @@ Betriebsvereinbarungen
 (2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12112324","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 105","id":"NOR12115400","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Anfechtung von Kündigungen
 § 105. (1) Der Betriebsinhaber hat vor jeder Kündigung eines Arbeitnehmers den Betriebsrat zu verständigen, der innerhalb von fünf Arbeitstagen hiezu Stellung nehmen kann.
@@ -1146,7 +1146,7 @@ Anfechtung von Kündigungen
   - e) wegen seiner Bewerbung um eine Mitgliedschaft zum Betriebsrat oder wegen einer früheren Tätigkeit im Betriebsrat;
   - f) wegen seiner Tätigkeit als Mitglied der Schlichtungsstelle;
   - g) wegen seiner Tätigkeit als Sicherheitsvertrauensperson, Sicherheitsfachkraft oder Arbeitsmediziner oder als Fach- oder Hilfspersonal von Sicherheitsfachkräften oder Arbeitsmedizinern;
-  - h) wegen der bevorstehenden Einberufung des Arbeitnehmers zum Präsenzdienst (§ 12 Arbeitsplatzsicherungsgesetz 1991, BGBl. Nr. 683);
+  - h) wegen der bevorstehenden Einberufung des Arbeitnehmers zum Präsenz- oder Ausbildungsdienst oder Zuweisung zum Zivildienst (§ 12 Arbeitsplatzsicherungsgesetz 1991, BGBl. Nr. 683);
   - i) wegen der offenbar nicht unberechtigten Geltendmachung vom Arbeitgeber in Frage gestellter Ansprüche aus dem Arbeitsverhältnis durch den Arbeitnehmer;
   - j) wegen seiner Tätigkeit als Sprecher gemäß § 177 Abs. 1
 erfolgt ist oder

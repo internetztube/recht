@@ -2770,7 +2770,7 @@ Unpfändbare Forderungen.
 
 Beschränkt pfändbare Forderungen
 § 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
-- 1. Einkünfte aus einem privat- oder öffentlich-rechtlichen Arbeitsverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis und die gesetzlichen Leistungen an Präsenz- und Zivildienstleistende;
+- 1. Einkünfte aus einem privat- oder öffentlich-rechtlichen Arbeitsverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis und die gesetzlichen Leistungen an Präsenz- oder Ausbildungs- oder Zivildienstleistende;
 - 2. sonstige wiederkehrende Vergütungen für Arbeitsleistungen aller Art, die die Erwerbstätigkeit des Verpflichteten vollständig oder zu einem wesentlichen Teil in Anspruch nehmen;
 - 3. Bezüge, die ein Arbeitnehmer zum Ausgleich für Wettbewerbsbeschränkungen für die Zeit nach Beendigung seines Arbeitsverhältnisses beanspruchen kann;
 - 4. Ruhe-, Versorgungs- und andere Bezüge für frühere Arbeitsleistungen, wie zB die Pensionen aus der gesetzlichen Sozialversicherung einschließlich der Ausgleichszulagen und die gesetzlichen Leistungen an Kleinrentner;
