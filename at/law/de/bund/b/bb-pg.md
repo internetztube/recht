@@ -87,28 +87,28 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40020561","since":"2003-01-01"} -->
 
-**Abschnitt II**
-**Ruhebezug**
-**Anspruch auf Ruhegenuss**
-§ 4. (1) Dem Beamten des Ruhestandes gebührt ein monatlicher Ruhegenuss, wenn seine ruhegenussfähige Gesamtdienstzeit mindestens zehn Jahre beträgt. Der Ruhegenuss wird auf der Grundlage des ruhegenussfähigen Monatsbezuges und der ruhegenussfähigen Gesamtdienstzeit ermittelt.
-(2) Der Ruhegenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Ruhebezug des Beamten.
-(3) Ist der Beamte infolge einer von ihm nicht vorsätzlich herbeigeführten Krankheit oder körperlichen Beschädigung dienstunfähig geworden und beträgt seine ruhegenussfähige Gesamtdienstzeit noch nicht zehn, jedoch mindestens fünf Jahre, dann ist er so zu behandeln, als ob er eine ruhegenussfähige Gesamtdienstzeit von zehn Jahren aufzuweisen hätte.
-(4) Wird ein Beamter infolge
-- a) eines in Ausübung seines Dienstes eingetretenen Arbeitsunfalls oder einer Berufskrankheit dienstunfähig oder
-- b) einer ohne sein vorsätzliches Verschulden eingetretenen Erblindung oder Geistesstörung zur weiteren Eisenbahndienstleistung oder zu einem zumutbaren Erwerb unfähig,
-so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenussfähigen Gesamtdienstzeit.
+**Ruhegenussberechnungsgrundlage**
+§ 4. Die Ruhegenussberechnungsgrundlage ist wie folgt zu ermitteln:
+- 1. Im Zeitpunkt der Ruhestandsversetzung ist die jeweilige besoldungsrechtliche Stellung des Beamten der besten 216 Beitragsmonate zu bewerten.
+- 2. Es ist für jeden Beitragsmonat - das ist jeder Monat der ruhegenussfähigen Beamtendienstzeit, für den ein Pensions(sicherungs)beitrag geleistet wurde - die Beitragsgrundlage heranzuziehen. Diese besteht aus den für die Bemessung des Pensions(sicherungs)beitrages relevanten Bestandteilen des Monatsentgeltes (= Gehalt sowie allfällige ruhegenussfahige Zulagen). Sonderzahlungen bleiben dabei außer Betracht. Ebenfalls bleiben Zeiten außer Betracht, die zwar zur ruhegenussfähigen Gesamtdienstzeit zählen, für die jedoch kein Pensionsbeitrag - wenn auch allenfalls ein besonderer Pensionsbeitrag - geleistet wurde, und zwar
+  - a) angerechnete Ruhegenussvordienstzeiten,
+  - b) angerechnete Ruhestandszeiten,
+  - c) zugerechnete Zeiträume und
+  - d) sonstige durch besondere Bestimmungen als ruhegenussfähig erklärte Zeiten.
+Beitragsgrundlagen aus den dem Jahr der Wirksamkeit des Ausscheidens aus dem aktiven Dienstverhältnis vorangegangenen Jahren sind mit den Aufwertungsfaktoren gemäß den §§ 108 Abs. 4 und 108c ASVG, BGBl. Nr. 189/1955, aufzuwerten.
+- 3. Liegen mindestens 216 Beitragsmonate vor, so ist die Ruhegenussberechnungsgrundlage die Summe der 216 höchsten Beitragsgrundlagen nach Z 1, geteilt durch 216. Im Falle des Ausscheidens aus dem Dienststand durch Ruhestandsversetzung nach dem vollendeten
+    - a) 61. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “209”,
+    - b) 62. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “202”,
+    - c) 63. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “195”,
+    - d) 64. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “188”,
+    - e) 65. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “180”.
+Liegen weniger als die nach Z 3 jeweils zu berücksichtigenden Beitragsmonate vor, so ist die Ruhegenussberechnungsgrundlage die Summe aller Beitragsgrundlagen nach Z 1 und 2, geteilt durch die Anzahl der vorhandenen Beitragsmonate.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40031428","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-**Ruhegenussfähiger Monatsbezug**
-§ 5. (1) Der ruhegenussfähige Monatsbezug besteht aus
-- a) dem Gehalt und
-- b) den ruhegenussfähigen Zulagen,
-die der besoldungsrechtlichen Stellung entsprechen, die der Beamte im Zeitpunkt seines Ausscheidens aus dem Dienststand erreicht hat, einschließlich der nach Maßgabe der Abs. 2 bis 4 gebührenden Erhöhungen.
-(2) Ist im Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand der für die nächste Vorrückung - ausgenommen für die Vorrückung in die letzten beiden Gehaltsstufen der jeweiligen Gehaltsgruppe des Beamten - erforderliche Zeitraum zur Hälfte bzw. der für die Vorrückung in die letzten beiden Gehaltsstufen erforderliche Zeitraum zur Gänze verstrichen, dann ist der Beamte so zu behandeln, als ob die Vorrückung eingetreten wäre.
-(3) Ist im Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand wegen Tod infolge Dienstunfall oder einer wegen Dienstunfähigkeit infolge Dienstunfall von Dienstes wegen verfügten Ruhestandsversetzung der erforderliche Zeitraum zur Hälfte verstrichen, dann ist der Beamte in jedem Fall so zu behandeln, als ob die Vorrückung bereits eingetreten wäre.
-(4) Würden innerhalb eines Zeitraumes von eineinhalb Jahren nach dem Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand die Voraussetzungen für eine Überstellung gemäß Anlage 1, Spalten 4 und 5 der AVB erfüllt werden, wird der Beamte so behandelt, als ob diese eingetreten wäre; von der in den Anlage 1, Spalten 4 und 5 der AVB vorgeschriebenen Dauer der innegehabten Gehaltsgruppe muss der Beamte jedoch bis zum Zeitpunkt des Ausscheidens aus dem Dienststand bei rangbildenden Überstellungen mindestens drei Jahre zurückgelegt haben.
+**Ruhegenussbemessungsgrundlage**
+§ 5. 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40020565","since":"2000-10-01"} -->
@@ -135,9 +135,9 @@ die der besoldungsrechtlichen Stellung entsprechen, die der Beamte im Zeitpunkt 
 <!-- {"label":"§ 8","id":"NOR40020687","since":"2003-01-01"} -->
 
 **Ausmaß des Ruhegenusses**
-§ 8. (1) Der Ruhegenuss beträgt bei einer ruhegenussfähigen Gesamtdienstzeit von zehn Jahren 40 vH des ruhegenussfähigen Monatsbezuges.
-(2) Dieser Hundertsatz erhöht sich für das elfte bis vierunddreißigste ruhegenussfähige Dienstjahr um je 1,7 vH und für das fünfunddreißigste ruhegenussfähige Dienstjahr um 2,2 vH des ruhegenussfähigen Monatsbezuges.
-(3) Das Höchstausmaß des Ruhegenusses beträgt 83 vH des ruhegenussfähigen Monatsbezuges.
+§ 8. (1) Der Ruhegenuss beträgt bei einer ruhegenussfähigen Gesamtdienstzeit von zehn Jahren 40 vH der Ruhegenussberechnungsgrundlage.
+(2) Dieser Hundertsatz erhöht sich für das elfte bis vierunddreißigste ruhegenussfähige Dienstjahr um je 1,7 vH und für das fünfunddreißigste ruhegenussfähige Dienstjahr um 2,2 vH der Ruhegenussberechnungsgrundlage.
+(3) Das Höchstausmaß des Ruhegenusses beträgt 83 vH der Ruhegenussberechnungsgrundlage.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40020569","since":"2001-01-01"} -->
@@ -359,7 +359,7 @@ Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind,
 § 17. (1) Der Waisenversorgungsgenuss beträgt
 - a) für jede Halbwaise 9,96 vH,
 - b) für jede Vollwaise 24,9 vH
-des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges des Beamten. § 10 Abs. 2 bis 4 ist sinngemäß anzuwenden.
+der sich gemäß § 4 ergebenden Ruhegenussberechnungsgrundlage des Beamten. § 10 Abs. 2 bis 4 ist sinngemäß anzuwenden.
 (2) Ein Wahlkind ist Vollwaise, wenn seine Wahleltern gestorben sind; es ist Halbwaise, wenn nur ein Wahlelternteil gestorben ist. Ein Kind, das vom Beamten, nicht aber auch von dessen Ehegatten an Kindes statt angenommen worden ist, gilt nur als Halbwaise, wenn der Beamte zurzeit seines Todes mit seinem Ehegatten und seinem Wahlkind in häuslicher Gemeinschaft gelebt hat.
 (3) Ein Stiefkind ist Vollwaise, wenn beide Elternteile aus der das Stiefverhältnis begründenden Ehe gestorben sind; es ist Halbwaise, wenn nur einer dieser Elternteile gestorben ist.
 (4) Auf den Waisenversorgungsbezug eines Wahl- oder Stiefkindes sind wiederkehrende Unterhaltsleistungen anzurechnen, die das Kind von oder nach seinen leiblichen Eltern erhält. Erhält das Kind statt wiederkehrender Unterhalts- oder Versorgungsleistungen eine Kapitalabfindung, so ist auf den monatlichen Waisenversorgungsbezug ein Zwölftel des Betrages anzurechnen, der sich bei Annahme eines jährlichen Ertrages von 4 vH des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Waise unter, so entfällt die Anrechnung.
@@ -419,8 +419,8 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 (2) Der überlebende Ehegatte hat keinen Anspruch auf Abfertigung, wenn für ihn ein Anspruch auf Witwen- oder Witwerversorgung aus einer früheren Ehe wieder auflebt.
 (3) Die Waise hat keinen Anspruch auf Abfertigung, wenn sie am Sterbetag des Beamten bei der Bemessung der Kinderzulage nicht zu berücksichtigen gewesen ist. Dies gilt nicht für eine nachgeborene Waise.
 (4) Die Abfertigung des überlebenden Ehegatten beträgt
-- a) nach einem im Dienststand verstorbenen Beamten für jedes Jahr der ruhegenussfähigen Gesamtdienstzeit das Zweifache, höchstens jedoch das Zwanzigfache des ruhegenussfähigen Monatsbezuges des Beamten; bei einer ruhegenussfähigen Gesamtdienstzeit von weniger als einem Jahr gebührt eine Abfertigung in der Höhe des ruhegenussfähigen Monatsbezuges des Beamten,
-- b) nach einem im Ruhestand verstorbenen Beamten das Dreieinhalbfache des ruhegenussfähigen Monatsbezuges des Beamten.
+- a) nach einem im Dienststand verstorbenen Beamten für jedes Jahr der ruhegenussfähigen Gesamtdienstzeit das Zweifache, höchstens jedoch das Zwanzigfache der Ruhegenussberechnungsgrundlage des Beamten; bei einer ruhegenussfähigen Gesamtdienstzeit von weniger als einem Jahr gebührt eine Abfertigung in der Höhe der Ruhegenussberechnungsgrundlage des Beamten,
+- b) nach einem im Ruhestand verstorbenen Beamten das Dreieinhalbfache der Ruhegenussberechnungsgrundlage des Beamten.
 (5) Die Abfertigung einer Halbwaise beträgt 20 vH, die Abfertigung einer Vollwaise 50 vH der für den überlebenden Ehegatten vorgesehenen Abfertigung.
 
 ## § 23
