@@ -1683,14 +1683,16 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 (2) Haben nach der Versetzung in den Anklagestand noch gerichtliche Erhebungen stattgefunden, so hat der Ankläger das Recht, vor Beginn der Hauptverhandlung die von ihm eingebrachte Anklageschrift unter gleichzeitiger Einbringung einer neuen zurückzuziehen. Mit der neuen Anklageschrift ist sodann nach Vorschrift des XVI. Hauptstückes vorzugehen
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR12036886","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 228","id":"NOR12039110","since":"1997-05-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **XVIII. Hauptstück**
 **Von der Hauptverhandlung vor den Gerichtshöfen erster Instanz und von den Rechtsmitteln gegen deren Urteile**
 **I. Hauptverhandlung und Urteil**
 **1. Öffentlichkeit der Hauptverhandlung**
-§ 228. (1) Die Hauptverhandlung ist öffentlich bei sonstiger Nichtigkeit. Es ist nur erwachsenen und unbewaffneten Personen gestattet, als Zuhörer bei der Hauptverhandlung zu erscheinen. Doch darf Personen, die wegen ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind, der Zutritt nicht verweigert werden.
-(2) Fernseh- und Hörfunkaufnahmen und -übertragungen sowie Film- und Fotoaufnahmen von Verhandlungen der Gerichte sind unzulässig.
+§ 228. (1) Die Hauptverhandlung ist öffentlich bei sonstiger Nichtigkeit.
+(2) An einer Hauptverhandlung dürfen nur unbewaffnete Personen als Beteiligte oder Zuhörer teilnehmen. Doch darf Personen, die wegen ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind oder denen nach den §§ 2 und 8 des Gerichtsorganisationsgesetzes die Mitnahme einer Waffe gestattet worden ist, die Anwesenheit deswegen nicht verweigert werden.
+(3) Unmündige können als Zuhörer von der Hauptverhandlung ausgeschlossen werden, sofern durch ihre Anwesenheit eine Gefährdung ihrer persönlichen Entwicklung zu besorgen wäre.
+(4) Fernseh- und Hörfunkaufnahmen und -übertragungen sowie Film- und Fotoaufnahmen von Verhandlungen der Gerichte sind unzulässig.
 
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12036887","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
