@@ -37,6 +37,16 @@ language_status: "official"
 **Einkommensgrenzen**
 § 4. (Anm.: gilt gemäß Art. II Abs. 1 Z 6 BGBl. Nr. 640/1987 als Landesgesetz)
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12149277","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+
+**Mietvertrag**
+§ 5. (1) Mit Ablauf der Vertragsdauer erlöschen diese Mietverträge ohne Kündigung.
+(Anm.: Abs. 2 gilt gemäß Art. VII Abs. 2 Z 5 BGBl. Nr. 685/1988 als Landesgesetz)
+(Anm.: Abs. 3 Gilt gemäß Art. II Abs. 1 Z 6 BGBl. Nr. 640/1987 als Landesgesetz)
+(4) Ungeachtet der Vereinbarung gemäß Abs. 3 Z 1 ist der Mieter berechtigt, den Mietvertrag vor Ablauf der bedungenen Zeit jeweils zum Monatsletzten unter Einhaltung einer dreimonatigen Kündigungsfrist schriftlich zu kündigen, wenn ihm die Fortsetzung des Mietverhältnisses aus wichtigen Gründen nicht zugemutet werden kann. Dies ist insbesondere der Fall, wenn berufliche Gründe eine Verlegung des Wohnsitzes erforderlich machen, wenn sich die familiären oder wirtschaftlichen Verhältnisse des Mieters erheblich ändern oder wenn eine unvorhersehbare wesentliche Beeinträchtigung der Wohnqualität eintritt.
+(Anm.: Abs. 5 und 6 gelten gemäß Art. VII Abs. 2 Z 5 BGBl. Nr. 685/1988 als Landesgesetz)
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12149278","since":"1988-01-01","amended_by":"BGBl. Nr. 640/1987"} -->
 
@@ -60,6 +70,12 @@ language_status: "official"
 
 **Darlehensvertrag**
 § 9. (Anm.: gilt gemäß Art. II Abs. 1 Z 6 BGBl. Nr. 640/1987 als Landesgesetz)
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12149282","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+
+**Bundes-Wohn- und Siedlungsfonds**
+§ 10. (Anm.: gilt gemäß Art. VII Abs. 2 Z 5 BGBl. Nr. 685/1988 als Landesgesetz)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12149283","since":"1987-07-25","amended_by":"BGBl. Nr. 340/1987"} -->
@@ -86,3 +102,17 @@ language_status: "official"
 <!-- {"label":"§ 14","id":"NOR12149286","since":"1988-01-01","amended_by":"BGBl. Nr. 640/1987"} -->
 
 § 14. (Anm.: gilt gemäß Art. II Abs. 1 Z 6 BGBl. Nr. 640/1987 als Landesgesetz)
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12149287","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+
+**II. ABSCHNITT**
+**Änderung des Wohnbauförderungsgesetzes 1968**
+§ 15. (Anm.: gilt gemäß Art. VII Abs. 2 Z 5 BGBl. Nr. 685/1988 als Landesgesetz)
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12149288","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+
+**III. ABSCHNITT**
+**Schlußbestimmungen**
+§ 16. (Anm.: gilt gemäß Art. VII Abs. 2 Z 5 BGBl. Nr. 685/1988 als Landesgesetz)
