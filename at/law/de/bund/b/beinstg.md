@@ -372,12 +372,12 @@ Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt
 Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Handlung herbeigeführt oder sonstwie erschlichen worden ist.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12109817","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR12117252","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Eintreibung der Ausgleichstaxe**
 § 18. (1) Das Bundesamt für Soziales und Behindertenwesen hat die rechtskräftig vorgeschriebene und fällige Ausgleichstaxe einzutreiben. Auf die Eintreibung finden die Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 Anwendung.
 (2) Eine mit Bescheid vorgeschriebene Ausgleichstaxe (zuzüglich der Zinsen gemäß § 9 Abs. 5) kann nur binnen zwei Jahren, gerechnet von dem Zeitpunkt an, in dem diese Vorschreibung keinem die Vollstreckbarkeit hemmenden Rechtszug mehr unterliegt, eingetrieben werden. Diese Frist beginnt durch jede auf Eintreibung gerichtete Maßnahme des Bundesamtes für Soziales und Behindertenwesen und durch die Gewährung von Zahlungserleichterungen jeder Art neu zu laufen.
-(3) Die Eintreibung im Verwaltungsweg oder im gerichtlichen Verfahren (§ 3 des Verwaltungsvollstreckungsgesetzes 1991) darf erst nach nachweisbarer Mahnung des Schuldners erfolgen. Der Verpflichtete hat die notwendigen, durch die jeweilige Mahnung und Exekutionsführung verursachten Barauslagen zu ersetzen. Diese Kosten sind zugleich mit der vorgeschriebenen Ausgleichstaxe einzutreiben und fließen dem Bund zu.
+(3) Die Eintreibung im Verwaltungsweg oder im gerichtlichen Verfahren (§ 3 des Verwaltungsvollstreckungsgesetzes 1991) darf erst nach nachweisbarer Mahnung des Schuldners erfolgen. Der Verpflichtete hat die notwendigen, durch die jeweilige Mahnung und Exekutionsführung verursachten Barauslagen und Gerichtsgebühren zu ersetzen. Diese Kosten sind zugleich mit der vorgeschriebenen Ausgleichstaxe einzutreiben; die Barauslagen fließen dem Bund zu, die Gerichtsgebühren dem Ausgleichstaxfonds.
 (4) In Konkurs- und Ausgleichsverfahren ist die Ausgleichstaxe den sonstigen öffentlichen Abgaben gleichzuhalten und nach den Vorschriften der Konkursordnung und der Ausgleichsordnung zu behandeln.
 
 ## Art. 2 § 19
