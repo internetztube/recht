@@ -318,10 +318,10 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 § 43. Die Satzung (§ 41) und die tatsächliche Geschäftsführung (§ 42) müssen, um die Voraussetzung für eine abgabenrechtliche Begünstigung zu schaffen, den Erfordernissen dieses Bundesgesetzes bei der Körperschaftsteuer und bei der Gewerbesteuer während des ganzen Veranlagungszeitraumes, bei den übrigen Abgaben im Zeitpunkt der Entstehung der Abgabenschuld entsprechen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12043815","since":"1962-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR12052294","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
 §44. (1) Einer Körperschaft, die einen Gewerbebetrieb oder einen land- und forstwirtschaftlichen Betrieb unterhält, kommt eine Begünstigung auf abgabenrechtlichem Gebiet wegen Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke nicht zu.
-(2) Das Bundesministerium für Finanzen ist ermächtigt, von der Geltendmachung einer Abgabepflicht in den Fällen des Abs.1 ganz oder teilweise abzusehen, wenn andernfalls die Erreichung des von der Körperschaft verfolgten gemeinnützigen, mildtätigen oder kirchlichen Zweckes vereitelt oder wesentlich gefährdet wäre. Eine solche Bewilligung kann von Bedingungen und Auflagen abhängig gemacht werden, die mit der Erfüllung der gemeinnützigen, mildtätigen oder kirchlichen Zwecke zusammenhängen oder die Erreichung dieser Zwecke zu fördern geeignet sind.
+(2) Die Finanzlandesdirektion ist ermächtigt, von der Geltendmachung einer Abgabepflicht in den Fällen des Abs.1 ganz oder teilweise abzusehen, wenn andernfalls die Erreichung des von der Körperschaft verfolgten gemeinnützigen, mildtätigen oder kirchlichen Zweckes vereitelt oder wesentlich gefährdet wäre. Eine solche Bewilligung kann von Bedingungen und Auflagen abhängig gemacht werden, die mit der Erfüllung der gemeinnützigen, mildtätigen oder kirchlichen Zwecke zusammenhängen oder die Erreichung dieser Zwecke zu fördern geeignet sind. Örtlich zuständig ist jene Finanzlandesdirektion, in deren Bereich die Abgabenbehörde erster Instanz gelegen ist, die für die Erhebung der Umsatzsteuer der Körperschaft zuständig ist oder es im Fall der Umsatzsteuerpflicht der Körperschaft wäre.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12043816","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -2400,10 +2400,15 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR12044098","since":"1962-01-01"} -->
+<!-- {"label":"§ 323","id":"NOR12052295","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
+(2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
+
+## § 324
+<!-- {"label":"§ 324","id":"NOR12052296","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+
+§324. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160607","since":"1989-12-30"} -->
