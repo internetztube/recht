@@ -663,14 +663,14 @@ gewährleisten, auf Ansuchen fördern.
 (2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40044077","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 39g","id":"NOR40059685","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2003 und 2004 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen Euro zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
+§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2005 und 2006 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen Euro zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
 
 ## § 39h
-<!-- {"label":"§ 39h","id":"NOR40044078","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 39h","id":"NOR40059686","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2003 und 2004 je ein Betrag von 14 535 000 € zu zahlen.
+§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2005 und 2006 je ein Betrag von 14 535 000 Euro zu zahlen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40013684","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -678,7 +678,7 @@ gewährleisten, auf Ansuchen fördern.
 § 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39j
-<!-- {"label":"§ 39j","id":"NOR40027386","since":"2002-01-01","amended_by":"BGBl. I Nr. 20/2002"} -->
+<!-- {"label":"§ 39j","id":"NOR40059690","since":"2005-01-01","amended_by":"BGBl. I Nr. 157/2004"} -->
 
 § 39j. (1) Der Aufwand für das Kinderbetreuungsgeld sowie die Kosten für den diesbezüglichen Verwaltungsaufwand nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 (2) Der Aufwand für Ersatzzeiten der Kindererziehung nach § 447g Abs. 3 Z 1 lit. b ASVG in der Fassung BGBl. I Nr. 103/2001 sowie nach § 595 Abs. 2 ASVG in der Fassung BGBl. I Nr. xxx/2001 ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
@@ -735,7 +735,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40044080","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 41","id":"NOR40188455","since":"2005-01-01","amended_by":"BGBl. I Nr. 109/2016"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
