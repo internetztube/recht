@@ -1395,6 +1395,14 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge.
 (2) Bei der Anwendung der §§ 253 Abs. 2 und 261a Abs. 3 ist ein im Anschluß an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt.
 
+## § 95
+<!-- {"label":"§ 95","id":"NOR12093558","since":"1996-09-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Gemeinsame Bestimmungen für das Ruhen von Renten- und Pensionsansprüchen**
+§ 95. (1) Bei der Anwendung der §§ 90 und 90a sind die Renten (Pensionen) mit dem Zurechnungszuschlag (§ 261a) und dem Leistungszuschlag (§ 284 Abs. 7), jedoch ohne die besonderen Steigerungsbeträge für Höherversicherung (§ 248) und die Kinderzuschüsse (§§ 207, 262) heranzuziehen.
+(2) Liegen die Voraussetzungen für die Anwendung mehrerer Ruhensbestimmungen vor, so sind diese in der Reihenfolge § 90a und § 90 anzuwenden; bei der Anwendung des § 90 ist das Krankengeld nur mehr mit dem Betrag heranzuziehen, um den es den in der Unfallversicherung gemäß § 90a ruhenden Rentenanspruch übersteigt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 31/1973)
+
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12093559","since":"1984-01-01","amended_by":"BGBl. Nr. 590/1983"} -->
 
@@ -3510,6 +3518,27 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 261 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 293 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 261b ergebende Höhe.
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b), eine Gleitpension (§ 253c) oder eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
 
+## § 253a
+<!-- {"label":"§ 253a","id":"NOR12093762","since":"1996-09-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vorzeitige Altersrente bei Arbeitslosigkeit.**
+§ 253a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+- 1. die Wartezeit (§ 236) erfüllt ist,
+- 2. am Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind; hat der (die) Versicherte mindestens 120 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben, so werden auch Ersatzmonate gemäß den §§ 227a und 228a dieses Bundesgesetzes, gemäß § 116a des Gewerblichen Sozialversicherungsgesetzes und gemäß § 107a des Bauern-Sozialversicherungsgesetzes berücksichtigt, und
+- 3. der (die) Versicherte am Stichtag (§ 223 Abs. 2) die Voraussetzung des § 253b Abs. 1 Z 4 erfüllt und innerhalb der letzten fünfzehn Monate vor dem Stichtag (§ 223 Abs. 2) mindestens 52 Wochen wegen Arbeitslosigkeit eine Geldleistung aus der Arbeitslosenversicherung bezogen hat,
+für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetzungen für einen solchen Anspruch haben jedoch Beitragsmonate der freiwilligen Versicherung für die Erfüllung der Wartezeit außer Ansatz zu bleiben.
+(2) Dem Bezug von Geldleistungen aus der Arbeitslosenversicherung stehen gleich
+- 1. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 2,
+- 2. eine Ersatzzeit gemäß § 227 Abs. 1 Z 6,
+- 3. ein Zeitraum von höchstens neun Monaten, für den eine Vergütung aus Anlaß der Beendigung des Dienstverhältnisses (§ 49 Abs. 3 Z 7) gewährt wird,
+- 4. Zeiten der Arbeitslosigkeit, für die Kündigungsentschädigung, Urlaubsentschädigung oder Urlaubsabfindung gebührt,
+- 5. Zeiten des Bezuges von Überbrückungshilfe nach dem Überbrückungshilfegesetz,
+- 6. Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder einer Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice,
+- 7. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 6 lit. b, wenn der (die) Versicherte innerhalb der letzten 300 Kalendermonate vor dem Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben hat.
+(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 253b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
+(5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
+
 ## § 253c
 <!-- {"label":"§ 253c","id":"NOR12093764","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -3658,6 +3687,64 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 § 262. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jedes Kind (§ 252) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
+## § 264
+<!-- {"label":"§ 264","id":"NOR12093780","since":"1996-09-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Witwen(Witwer)pension, Ausmaß**
+§ 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
+- 1. das 57. (55.) Lebensjahr noch nicht vollendet und keinen Anspruch auf Invaliditätspension hatte, die Pension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
+- 2. das 57. (55.) Lebensjahr vollendet und keinen Anspruch auf Invaliditäts(Alters)pension hatte, die Alterspension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
+- 3. Anspruch auf Invaliditäts(Alters)pension hatte, ohne nach deren Anfall weitere Beitragszeiten der Pflichtversicherung erworben zu haben, diese Pension;
+- 4. Anspruch auf Invaliditätspension und nach deren Anfall weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, diese Invaliditätspension; hiebei ist das Ausmaß des in der Invaliditätspension berücksichtigten Steigerungsbetrages (§ 261) um den auf die weiteren Beitragszeiten entfallenden Steigerungsbetrag und das Ausmaß des in der Invaliditätspension berücksichtigten besonderen Steigerungsbetrages (§ 248) unter Berücksichtigung weiterer Höherversicherungsbeiträge zu erhöhen. Ein in der Invaliditätspension allenfalls enthaltener Zurechnungszuschlag (§ 261a Abs. 1 und 2) ist unter Berücksichtigung der weiteren Beitragszeiten entsprechend zu vermindern. Der Steigerungsbetrag der Pension darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen;
+- 5. Anspruch auf Alterspension (§ 253), vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b), Gleitpension (§ 253c) oder vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) und nach deren Anfall weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, die unter Anwendung des § 261b zu ermittelnde Pension.
+In den Fällen der Z 1, 3 und 4 ist ein zur Invaliditätspension gebührender Zurechnungszuschlag ohne Anwendung des § 261a Abs. 3 zu ermitteln. Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein besonderer Steigerungsbetrag (§ 248) außer Ansatz zu bleiben. Zu der so bemessenen Witwen(Witwer)pension sind 60 vH des besonderen Steigerungsbetrages (§ 248) zuzuschlagen.
+(2) Zur Ermittlung des Hundertsatzes wird vorerst die Berechnungsgrundlage der Witwe (des Witwers) durch die Berechnungsgrundlage des (der) Verstorbenen geteilt, mit der Zahl 24 vervielfacht und auf drei Dezimalstellen gerundet. Der Hundertsatz ergibt sich sodann aus der Verminderung der Zahl 76 um die vorhin ermittelte Zahl. Er beträgt jedoch mindestens 40 und höchstens 60.
+(3) Als Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 gilt für den Fall, daß die Witwe (der Witwer) im Zeitpunkt des Todes des (der) Versicherten
+- 1. keine Pension aus der Pensionsversicherung bezieht, die zu dem durch den Tod ausgelösten Stichtag (§ 223 Abs. 2) zu ermittelnde Bemessungsgrundlage im Sinne des § 238, erhöht um 11 vH, aufgerundet auf volle Schilling;
+- 2. eine Pension aus der Pensionsversicherung bezieht, die für diese Pension maßgebliche Bemessungsgrundlage (§§ 238 Abs. 1, 241), erhöht um 11 vH, aufgerundet auf volle Schilling. Die §§ 108h Abs. 4 und 261b sind anzuwenden. Kommen mehrere Bemessungsgrundlagen in Betracht, so ist die höchste heranzuziehen.
+Kommen sowohl Berechnungsgrundlagen nach diesem Bundesgesetz als auch solche gemäß Abs. 5 in Betracht, so sind diese zusammenzuzählen, es sei denn, daß die Berechnungsgrundlage nach diesem Bundesgesetz bereits Teil einer Berechnungsgrundlage nach den Bestimmungen einer Altersversorgung gemäß Abs. 5 ist. In diesem Fall gilt als Berechnungsgrundlage die Berechnungsgrundlage nach Abs. 5.
+(4) Als Berechnungsgrundlage des (der) Verstorbenen im Sinne des Abs. 2 gilt für den Fall, daß er (sie) im Zeitpunkt des Todes
+- 1. keine Pension aus der Pensionsversicherung bezog, die zu dem durch den Tod ausgelösten Stichtag (§ 223 Abs. 2) zu ermittelnde Bemessungsgrundlage im Sinne des § 238, erhöht um 11 vH, aufgerundet auf volle Schilling;
+- 2. eine Pension aus der Pensionsversicherung bezog, die für diese Pension maßgebliche Bemessungsgrundlage (§§ 238 Abs. 1, 241), erhöht um 11 vH, aufgerundet auf volle Schilling. Die §§ 108h Abs. 4 und 261b sind anzuwenden. Kommen mehrere Bemessungsgrundlagen in Betracht, so ist die höchste heranzuziehen.
+Abs. 3 vorletzter und letzter Satz sind anzuwenden.
+(5) Der Versicherung in der Pensionsversicherung oder dem Bezug einer Pension aus der Pensionsversicherung im Sinne der Abs. 3 und 4 sind Anwartschaften oder Ansprüche auf Pensionsversorgung
+- 1. auf Grund des Pensionsgesetzes 1965, BGBl. Nr. 340,
+- 2. auf Grund von landesgesetzlichen Vorschriften, die dem Dienstrecht der Bundesbeamten vergleichbar sind,
+- 3. auf Grund des Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 302/1984,
+- 4. auf Grund des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 296/1985,
+- 5. auf Grund des Bezügegesetzes, BGBl. Nr. 273/1972, und vergleichbarer landesgesetzlicher Vorschriften,
+- 6. auf Grund des Verfassungsgerichtshofgesetzes, BGBl. Nr. 85/1953,
+- 7. auf Grund des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958,
+- 8. auf Grund des § 163 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333,
+- 9. auf Grund der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313,
+- 10. auf Grund von Dienst(Pensions)ordnungen für Dienstnehmer und ehemalige Dienstnehmer von
+  - a) öffentlich-rechtlichen Körperschaften, Fonds, Stiftungen, Anstalten und Betrieben, die von den Organen einer Gebietskörperschaft verwaltet werden, und
+  - b) sonstigen öffentlich-rechtlichen Körperschaften,
+- 11. auf Grund sonstiger gemäß § 5 Abs. 1 Z 3 pensionsversicherungsfreier Dienstverhältnisse,
+- 12. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
+sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleichzuhalten. Als Berechnungsgrundlage im Sinne der Abs. 3 und 4 für Bezüge gemäß Z 1 gilt die Berechnungsgrundlage gemäß § 15 Abs. 3, 4, 5 oder 6 des Pensionsgesetzes 1965; für Bezüge gemäß den Z 2 bis 12 und den unbefristeten Bezug eines außerordentlichen Versorgungsgenusses sind vergleichbare Berechnungsgrundlagen nach anderen Regelungen heranzuziehen.
+Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 15a Abs. 6 des Pensionsgesetzes 1965 anzuwenden.
+(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), nicht den Betrag von 16 000 S (Anm. 1), so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), den Betrag von 16 000 S (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 16 000 S (Anm. 1). An die Stelle des Betrages von 16 000 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1996, der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Als eigenes Einkommen gelten:
+- 1. jedes Einkommen aus selbständiger oder unselbständiger Erwerbstätigkeit,
+- 2. die Bezüge im Sinne des Bezügegesetzes und sonstige Funktionsgebühren,
+- 3. wiederkehrende Geldleistungen
+  - a) aus der gesetzlichen Sozialversicherung (ausgenommen der besondere Steigerungsbetrag zur Höherversicherung) und aus der Arbeitslosenversicherung sowie nach den Bestimmungen über die Arbeitsmarktförderung und die Sonderunterstützung oder
+  - b) auf Grund gleichwertiger landesgesetzlicher oder bundesgesetzlicher Regelungen der Unfallfürsorge,
+- 4. wiederkehrende Geldleistungen auf Grund der im Abs. 5 genannten Vorschriften,
+- 5. außerordentliche Versorgungsbezüge und
+- 6. Pensionen auf Grund ausländischer Versicherungs- oder Versorgungssysteme.
+(7) Die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Beginn des Monats, in dem die Voraussetzungen für die Erhöhung erfüllt sind. Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, so gebührt diese auf besonderen Antrag. Die Erhöhung gebührt bis zum Ablauf des Monats, in dem die Voraussetzungen weggefallen sind. Das gleiche gilt für die Festsetzung eines geringeren Ausmaßes der Erhöhung. Die Erhöhung gebührt längstens bis zum Ablauf des Monats, der einer Anpassung von Pensionen gemäß § 108h vorangeht. Aus Anlaß jeder Anpassung von Pensionen gemäß § 108h ist die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 neu festzustellen.
+(8) Die Witwen(Witwer)pension nach § 258 Abs. 4 lit. a bis c darf den gegen den Versicherten (die Versicherte) zur Zeit seines (ihres) Todes bestehenden und mit dem im Zeitpunkt des Pensionsanfalles für das Jahr des Todes geltenden Aufwertungsfaktor (§ 108 Abs. 4) aufgewerteten Anspruch auf Unterhalt (Unterhaltsbeitrag), vermindert um eine der (dem) Anspruchsberechtigten nach dem (der) Versicherten gemäß § 215 Abs. 3 gebührende Witwen(Witwer)rente, nicht übersteigen. Eine vertraglich oder durch gerichtlichen Vergleich übernommene Erhöhung des Unterhaltes (Unterhaltsbeitrages) bleibt außer Betracht, wenn seit dem Abschluß des Vertrages (Vergleiches) bis zum Tod nicht mindestens ein Jahr vergangen ist.
+(9) Die Witwen(Witwer)pension nach § 258 Abs. 4 lit. d darf den vom Versicherten bzw. von der Versicherten in dem dort genannten Zeitraum, längstens jedoch während der letzten drei Jahre vor seinem (ihrem) Tod geleisteten durchschnittlichen monatlichen Unterhalt, vermindert um eine der (dem) Anspruchsberechtigten nach dem (der) Versicherten gemäß § 215 Abs. 3 gebührende Witwen(Witwer)rente, nicht übersteigen. Eine Erhöhung des Unterhaltes bleibt außer Betracht, wenn seit dem Zeitpunkt der Erhöhung bis zum Tod nicht mindestens ein Jahr vergangen ist.
+(10) Die Abs. 8 und 9 sind nicht anzuwenden, wenn
+- 1. das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 des Ehegesetzes enthält,
+- 2. die Ehe mindestens fünfzehn Jahre gedauert und
+- 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
+  - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
+  - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
+(_______________________
+Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 16 368 S)
+
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12093782","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
@@ -3736,6 +3823,27 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 (2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 284 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 293 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 284b ergebenden Höhe.
 (3) Anspruch auf Knappschaftsalterspension hat ferner der männliche Versicherte nach Vollendung des 60. Lebensjahres, wenn die Wartezeit (§ 236) für den Knappschaftssold erfüllt ist.
 (4) Ein Antrag auf Knappschaftsalterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit (§ 276a), eine vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer (§ 276b), eine Knappschaftsgleitpension (§ 276c) oder eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
+
+## § 276a
+<!-- {"label":"§ 276a","id":"NOR12093795","since":"1996-09-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vorzeitige Knappschaftsaltersrente bei Arbeitslosigkeit.**
+§ 276a. (1) Anspruch auf vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+- 1. die Wartezeit (§ 236) erfüllt ist,
+- 2. am Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind; hat der (die) Versicherte mindestens 120 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben, so werden auch Ersatzmonate gemäß den §§ 227a und 228a dieses Bundesgesetzes, gemäß § 116a des Gewerblichen Sozialversicherungsgesetzes und gemäß § 107a des Bauern-Sozialversicherungsgesetzes berücksichtigt, und
+- 3. der (die) Versicherte am Stichtag (§ 223 Abs. 2) die Voraussetzung des § 276b Abs. 1 Z 4 erfüllt und innerhalb der letzten fünfzehn Monate vor dem Stichtag (§ 223 Abs. 2) mindestens 52 Wochen wegen Arbeitslosigkeit eine Geldleistung aus der Arbeitslosenversicherung bezogen hat,
+für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetzungen für einen solchen Anspruch haben jedoch Beitragsmonate der freiwilligen Versicherung für die Erfüllung der Wartezeit außer Ansatz zu bleiben.
+(2) Dem Bezug von Geldleistungen aus der Arbeitslosenversicherung stehen gleich
+- 1. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 2,
+- 2. eine Ersatzzeit gemäß § 227 Abs. 1 Z 6,
+- 3. ein Zeitraum von höchstens neun Monaten, für den eine Vergütung aus Anlaß der Beendigung des Dienstverhältnisses (§ 49 Abs. 3 Z 7) gewährt wird,
+- 4. Zeiten der Arbeitslosigkeit, für die Kündigungsentschädigung, Urlaubsentschädigung oder Urlaubsabfindung gebührt,
+- 5. Zeiten des Bezuges von Überbrückungshilfe nach dem Überbrückungshilfegesetz,
+- 6. Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder einer Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice,
+- 7. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 6 lit. b, wenn der (die) Versicherte innerhalb der letzten 300 Kalendermonate vor dem Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben hat.
+(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 276b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
+(5) Ein Antrag auf vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
 
 ## § 276c
 <!-- {"label":"§ 276c","id":"NOR12093797","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
