@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12117461","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40001973","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -26,7 +26,7 @@ Anwendungsbereich
 - 2. auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
 - 3. auf Land- und Forstarbeiter;
 - 4. auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubsgesetzes 1957, BGBl. Nr. 128;
-- 5. auf die in Berufsausbildung stehenden Ärzte (§ 3 Abs. 4 und und 5 des Ärztegesetzes 1984, BGBl. Nr. 373);
+- 5. auf die in Berufsausbildung stehenden Ärzte (§§ 7 und 8 des Ärztegesetzes 1998, BGBl. I Nr. 169);
 - 6. auf Schulärzte und Theaterärzte;
 - 7. auf das technische Personal der Bundestheater;
 - 8. auf Lehrlinge;
@@ -252,10 +252,10 @@ beinhalten.
 (3) Kommt der Vertragsbedienstete diesen Verpflichtungen nicht nach, so verliert er für die Dauer der Säumnis den Anspruch auf seine Bezüge, es sei denn, er macht glaubhaft, daß der Erfüllung dieser Verpflichtung unabwendbare Hindernisse entgegengestanden sind.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR12116811","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 8a","id":"NOR40001975","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
-Bezüge
-§ 8a. (1) Dem Vertragsbediensteten gebühren das Monatsentgelt und allfällige Zulagen (Dienstzulagen, Funktionszulage, Exekutivdienstzulage, Verwaltungsdienstzulage, Erzieherzulage, Ergänzungszulagen, Omnibuslenkerzulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Kinderzulage, Teuerungszulagen). Soweit in diesem Bundesgesetz Ansprüche nach dem Monatsentgelt zu bemessen sind, sind Dienstzulagen, die Funktionszulage, die Exekutivdienstzulage, die Verwaltungsdienstzulage, die Erzieherzulage, die Omnibuslenkerzulage, die Pflegedienstzulage, die Pflegedienst-Chargenzulage, die Heeresdienstzulage und Ergänzungszulagen dem Monatsentgelt zuzuzählen.
+**Bezüge**
+§ 8a. (1) Dem Vertragsbediensteten gebühren das Monatsentgelt und allfällige Zulagen (Dienstzulagen, Funktionszulage, Exekutivdienstzulage, Verwaltungsdienstzulage, Erzieherzulage, Ergänzungszulagen, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Kinderzulage, Teuerungszulagen). Soweit in diesem Bundesgesetz Ansprüche nach dem Monatsentgelt zu bemessen sind, sind Dienstzulagen, die Funktionszulage, die Exekutivdienstzulage, die Verwaltungsdienstzulage, die Erzieherzulage, die Pflegedienstzulage, die Pflegedienst-Chargenzulage, die Heeresdienstzulage und Ergänzungszulagen dem Monatsentgelt zuzuzählen.
 (2) Außer dem Monatsentgelt gebührt dem Vertragsbediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsentgeltes und der Kinderzulage, die ihm für den Monat der Auszahlung zustehen. Steht ein Vertragsbediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsentgeltes und der vollen Kinderzulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt beim Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 9
@@ -367,14 +367,14 @@ ____________________________________________________________________
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12116812","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40001978","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Überstellung
 § 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
 (2) Für die Ermittlung des in der neuen Entlohnungsgruppe gebührenden Monatsentgelts werden die Entlohnungsgruppen wie folgt zusammengefaßt:
 - 1. Entlohnungsgruppen b, c, d, e, p 1 bis p 5, l 2b, l 3, k 1 bis k 6, v1 bis v5 und h1 bis h5;
 - 2. Entlohnungsgruppen l 2a;
-- 3. Entlohnungsgruppen a, l pa und l 1, Vertragsassistenten an Universitäten und Hochschulen und Vertragsdozenten an Universitäten und Hochschulen.
+- 3. Entlohnungsgruppen a, l pa und l 1, Vertragsassistenten an Universitäten und Universitäten der Künste und Vertragsdozenten an Universitäten und Universitäten der Künste.
 (3) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine gleichwertige oder höhere Entlohnungsgruppe derselben Ziffer des Abs. 2 überstellt, so ändern sich seine Entlohnungsstufe und sein Vorrückungstermin nicht.
 (4) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine höhere Entlohnungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in seiner bisherigen Entlohnungsgruppe maßgebend war, in dem Ausmaß in der neuen Entlohnungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
 ---------------------+-------------------------------+-------------
@@ -551,7 +551,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019821","since":"1999-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019824","since":"2000-01-14","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -1094,15 +1094,16 @@ Sonderverträge
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12116823","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 37","id":"NOR40001991","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
-ABSCHNITT II
-Sonderbestimmungen für Vertragsbedienstete im Lehramt
------------------------------------------------------
-Anwendungsbereich
+**ABSCHNITT II**
+**Sonderbestimmungen für Vertragsbedienstete im Lehramt**
+**-----------------------------------------------------**
+**Anwendungsbereich**
 § 37. (1) Die Bestimmungen dieses Abschnittes gelten für Vertragslehrer des Bundes. Vertragslehrer im Sinne dieses Abschnittes sind Vertragsbedienstete, die im Lehramt oder an Bundeserziehungsanstalten, Bundeskonvikten, Blindeninstituten, Taubstummeninstituten oder an gleichartigen Anstalten als Erzieher verwendet werden.
 (2) Auf Vertragslehrer ist der Abschnitt I anzuwenden, soweit Abschnitt II nicht anderes bestimmt. Nicht anzuwenden sind jedoch § 1 Abs. 3 Z 2 sowie jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen. Soweit die Bestimmungen der §§ 50a bis 50d BDG 1979 über die Herabsetzung der regelmäßigen Wochendienstzeit gemäß § 20 für Vertragsbedienstete gelten, sind sie auf Vertragslehrer mit den Abweichungen anzuwenden, die sich aus § 213 BDG 1979 ergeben.
-(3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten (Hochschulen) verwendet werden, so ist § 201 BDG 1979 sinngemäß anzuwenden.
+(3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten oder Universitäten der Künste verwendet werden, so ist § 201 BDG 1979
+sinngemäß anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 
 ## § 37a
@@ -2632,7 +2633,7 @@ Automationsunterstützte Datenverarbeitung
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12117696","since":"1999-07-24","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 100","id":"NOR40002010","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -2728,6 +2729,7 @@ Mit Ablauf des 31. Dezember 1998 treten § 8 samt Überschrift und § 15 Abs. 8 
 Mit Ablauf des 31. Dezember 2003 tritt § 22 Abs. 5 in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Diese Bestimmung ist jedoch auch noch im Jahr 2004 anzuwenden, wenn damit Leistungen abgegolten werden, die vor dem Ablauf des 31. Dezember 2003 gemäß § 22 Abs. 5 in Verbindung mit § 113a Abs. 6 des Gehaltsgesetzes 1956 erbracht worden sind.
 (25) § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 41 Abs. 1, § 44, § 44a Abs. 2, 3, 4, 5, 6, 7, 8 und 9, § 44b, § 44c Abs. 1, § 54, § 56 Abs. 1, § 61 Abs. 1 und § 70 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1999 treten mit 1. Jänner 1999 in Kraft.
 (26) § 52a Abs. 3 und § 52b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1999 treten mit 1. Jänner 2000 in Kraft.
+(27) § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 27h, § 28a Abs. 3, § 29b Abs. 3, § 29c Abs. 2, § 29d Abs. 2, § 29f Abs. 1 Z 2, § 29g Abs. 3, § 32 Abs. 3 Z 1 lit. a, § 35 Abs. 3 Z 2 lit. c, Z 3 und 4 und Abs. 4a, § 41 Abs. 1, § 42c Abs. 1 Z 1, § 42f Abs. 1 Z 2, § 44, § 44a Abs. 2, 3, 4, 5, 6, 7, 8 und 9, § 44b, § 44c Abs. 1, § 52 Abs. 3 Z 1 lit. a, § 52a Abs. 4 Z 1, § 54, § 56 Abs. 1, § 58c Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten mit 1. Jänner 2000 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
