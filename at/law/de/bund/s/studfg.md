@@ -186,19 +186,19 @@ des Studierenden, seiner Eltern und seines Ehegatten.
 (2) Bei kombinationspflichtigen Studienrichtungen ist für den Bezug von Studienbeihilfe der günstige Studienerfolg aus jeder der beiden kombinierten Studienrichtungen nachzuweisen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40044367","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40062810","since":"2005-02-16","amended_by":"BGBl. I Nr. 11/2005"} -->
 
-Vorstudien
+**Vorstudien**
 § 15. (1) Vorstudien sind für die Anspruchsdauer des Studiums insoweit zu berücksichtigen, als dem Studierenden Studienzeiten angerechnet oder Prüfungen anerkannt wurden. Bescheide über die Anrechnung von Vorstudienzeiten und Prüfungen sind für die Studienbeihilfenbehörde bindend. Wurden ausschließlich Prüfungen oder Lehrveranstaltungen anerkannt, so hat die Studienbeihilfenbehörde über die Berücksichtigung der Vorstudienzeiten für die Anspruchsdauer des nunmehr betriebenen Studiums zu entscheiden. Dazu ist die Zahl der Semesterstunden der anerkannten Lehrveranstaltungen und Prüfungen den insgesamt im Studienplan vorgesehenen Lehrveranstaltungen und Prüfungen gegenüberzustellen.
 (2) Anspruch auf Studienbeihilfe besteht trotz Absolvierung eines Kurzstudiums an einer Universität oder Kunsthochschule oder eines Hauptstudienganges eines Konservatoriums, wenn diese Vorstudienzeit zur Gänze für die Anspruchsdauer eines Diplomstudiums berücksichtigt wird.
 (3) Anspruch auf Studienbeihilfe für ein Magisterstudium besteht trotz Absolvierung eines Bakkalaureatsstudiums, wenn der Studierende
 - 1. das Magisterstudium spätestens 18 Monate nach Abschluss des Bakkalaureatsstudiums aufgenommen hat,
-- 2. die vorgesehene Studienzeit zur Absolvierung des Bakkalaureatsstudiums um nicht mehr als zwei Semester überschritten hat und
-- 3. zwischen Abschluss des Bakkalaureatsstudiums und Aufnahme des Magisterstudiums kein anderes Studium betrieben hat.
+- 2. die vorgesehene Studienzeit zur Absolvierung des Bakkalaureatsstudiums um nicht mehr als zwei Semester überschritten hat.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 11/2005)
 (4) Anspruch auf Studienbeihilfe für ein Doktoratsstudium besteht trotz Absolvierung eines Diplomstudiums oder eines Bakkalaureatsstudiums und eines an ein Bakkalaureatsstudium anschließendes Magisterstudium oder eines Fachhochschul-Studienganges, wenn der Studierende
 - 1. das Doktoratsstudium spätestens zwölf Monate nach Abschluss des vorangegangenen Studiums aufgenommen hat,
-- 2. die vorgesehene Studienzeit zur Absolvierung des zweiten und dritten Studienabschnittes des Diplomstudiums oder des Bakkalaureatsstudiums oder des daran anschließenden Magisterstudiums oder des Fachhochschul-Studienganges um nicht mehr als zwei Semester überschritten hat und
-- 3. nach Abschluss des vorangegangenen Studiums gemäß Z 2 und vor Aufnahme des Doktoratsstudiums kein anderes Studium betrieben hat.
+- 2. die vorgesehene Studienzeit zur Absolvierung des zweiten und dritten Studienabschnittes des Diplomstudiums oder des Bakkalaureatsstudiums oder des daran anschließenden Magisterstudiums oder des Fachhochschul-Studienganges um nicht mehr als zwei Semester überschritten hat.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 11/2005)
 (5) Wenn für den zweiten oder dritten Studienabschnitt eines Vorstudiums Studienbeihilfe bezogen wurde, besteht außer in den Fällen des § 17 Abs. 2 und 3 kein Anspruch auf Studienbeihilfe.
 (6) In die Fristen gemäß Abs. 3 Z 1 und Abs. 4 Z 1 sind die Zeiten des Präsenz- oder Zivildienstes und Zeiten in der Dauer des Mutterschutzes gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, nicht einzurechnen.
 
@@ -706,7 +706,7 @@ Rückzahlung
 (3) Für das Erlöschen und für die Rückzahlung des Versicherungskostenbeitrages sind die §§ 50 und 51 anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40044392","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 52b","id":"NOR40062813","since":"2005-02-16","amended_by":"BGBl. I Nr. 11/2005"} -->
 
 Studienabschluss-Stipendien
 § 52b. (1) Studienabschluss-Stipendien dienen der Förderung von Studierenden, die sich in der Abschlussphase ihres Studiums befinden. Die Höhe der Studienabschluss-Stipendien beträgt zwischen 500 und 1 090 € monatlich. Die Auszahlung des Studienabschluss-Stipendiums erfolgt durch höchstens achtzehn Monate.
@@ -719,7 +719,7 @@ Studienabschluss-Stipendien
 - 5. in den letzten vier Jahren vor Gewährung des Studienabschluss-Stipendiums keine Studienbeihilfe bezogen hat,
 - 6. ab Gewährung des Studienabschluss-Stipendiums jede Berufstätigkeit aufgibt,
 - 7. bisher noch kein Studienabschluss-Stipendium erhalten hat.
-(4) Weist der Studierende nicht innerhalb von sechs Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Erzielt ein Studierender neben dem Bezug eines Studienabschluss-Stipendiums Einkommen aus Berufstätigkeit, hat die Studienbeihilfenbehörde für den jeweiligen Monat das Studienabschluss-Stipendium mit Bescheid zurückzufordern.
+(4) Weist der Studierende nicht innerhalb von sechs Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Die Nachweisfrist verlängert sich bei Vorliegen eines wichtigen Grundes im Sinne des § 19 Abs. 2. § 51 Abs. 3 Z 2 ist sinngemäß anzuwenden. Erzielt ein Studierender neben dem Bezug eines Studienabschluss-Stipendiums Einkommen aus Berufstätigkeit, hat die Studienbeihilfenbehörde für den jeweiligen Monat das Studienabschluss-Stipendium mit Bescheid zurückzufordern.
 (5) Gegen einen Bescheid, mit dem die Rückforderung ausgesprochen wurde, ist eine Vorstellung gemäß § 42 zulässig. Über Berufungen gegen Bescheide des Senates entscheiden die unabhängigen Verwaltungssenate in den Ländern.
 (6) Für Studienabschluss-Stipendien ist im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur jährlich ein Betrag von 2% der im letzten Kalenderjahr jeweils für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
 
@@ -815,11 +815,11 @@ Förderungsziel
 (2) Leistungsstipendien für Studierende an Fachhochschul-Studiengängen (Fachhochschulen), dienen zur Anerkennung hervorragender Studienleistungen und zur Unterstützung bei der Anfertigung wissenschaftlicher Arbeiten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40013594","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 58","id":"NOR40062816","since":"2005-02-16","amended_by":"BGBl. I Nr. 11/2005"} -->
 
 Zuweisung der Förderungsmittel
 § 58. (1) Pro Studienjahr ist für Leistungsstipendien an Universitäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengängen insgesamt ein Betrag von 3% der im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur, Vollziehungsbereich Wissenschaft (Budgetkapitel 14), im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
-(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Fakultäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 700 Euro nicht unterschreiten.
+(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 700 Euro nicht unterschreiten.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40044401","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
@@ -872,11 +872,11 @@ Leistungsstipendien an Akademien
 § 63. Förderungsstipendien dienen zur Förderung wissenschaftlicher oder künstlerischer Arbeiten von Studierenden ordentlicher Studien an Universitäten, Kunsthochschulen und Theologischen Lehranstalten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40044406","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 64","id":"NOR40062817","since":"2005-02-16","amended_by":"BGBl. I Nr. 11/2005"} -->
 
 Zuweisung der Förderungsmittel
 § 64. (1) Pro Kalenderjahr ist für Förderungsstipendien insgesamt ein Betrag von 1% der im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur, Vollziehungsbereich Wissenschaft (Budgetkapitel 14), im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
-(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Fakultäten, Universitäten der Künste und Theologischen Lehranstalten nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
+(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Universitäten der Künste und Theologischen Lehranstalten nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40044407","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
