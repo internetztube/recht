@@ -78,7 +78,9 @@ Organisation
 (2) Jede Änderung des in Abs. 1 genannten Organisationsplanes ist spätestens vier Wochen vor ihrem geplanten Inkrafttreten dem Bundesminister für öffentliche Wirtschaft und Verkehr zur Genehmigung vorzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12155142","since":"1994-05-26"} -->
+<!-- {"label":"§ 9","id":"NOR12156901","since":"1996-05-30","amended_by":"BGBl. Nr. 241/1996"} -->
 
 Inkrafttreten
-§ 9. § 1 tritt hinsichtlich der Regelungen für Fallschirme, Segelflieger und Freiballone am 1. Juli 1994 in Kraft.
+§ 9. (1) § 1 tritt hinsichtlich der Regelungen für Fallschirme, Segelflieger und Freiballone am 1. Juli 1994 in Kraft.
+(2) § 1 in der Fassung BGBl. Nr. 241/1996 tritt mit 1. Juni 1996 in Kraft.
+(3) § 1 Abs. 4 tritt mit Ablauf des 30. Juni 1996 außer Kraft.
