@@ -1,0 +1,289 @@
+---
+title: "Berufszugangs-Verordnung Güterkraftverkehr"
+short: "BZGü-VO"
+type: "verordnungen"
+first_published: "BGBl. Nr. 221/1994"
+source_id: "10007513"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Berufszugangs-Verordnung Güterkraftverkehr
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12082210","since":"1994-04-01"} -->
+
+**1. Abschnitt**
+**Geltungsbereich**
+§ 1. Die nachfolgenden Bestimmungen gelten für den Zugang zum Beruf der gewerbsmäßigen Beförderung von Gütern mit Kraftfahrzeugen im Nah- und Fernverkehr.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12082211","since":"1994-04-01"} -->
+
+2. Abschnitt
+Finanzielle Leistungsfähigkeit
+Beurteilung der finanziellen Leistungsfähigkeit
+§ 2. (1) Die Beurteilung der finanziellen Leistungsfähigkeit hat anhand einer Vermögensübersicht und der Jahresabschlüsse der dem Antrag vorhergehenden letzten drei Jahre zu erfolgen; können solche nicht vorgelegt werden, anhand einer Vermögensübersicht und gegebenenfalls einer Eröffnungsbilanz. Dabei sind insbesondere folgende Posten zu berücksichtigen:
+- 1. verfügbare Finanzmittel einschließlich Bankguthaben, Überziehungskredite und Darlehen,
+- 2. als Sicherheit verfügbare Guthaben und Vermögensgegenstände,
+- 3. Betriebskapital,
+- 4. Kosten einschließlich der Erwerbskosten oder Anzahlungen für Fahrzeuge, Grundstücke und Gebäude, Anlagen und Ausrüstungen sowie
+- 5. Belastungen des Betriebsvermögens insbesondere mit Pfandrechten, Pfandrechten auf Liegenschaften oder Eigentumsvorbehalte.
+(2) Die finanzielle Leistungsfähigkeit gilt insbesondere dann nicht als gegeben, wenn
+- 1. das Eigenkapital und die Reserven:
+  - a) für den Güterfernverkehr weniger als 180 000 S je Fahrzeug oder 5 500 S je Tonne höchstzulässiges Gesamtgewicht der vom Unternehmen eingesetzten Fahrzeuge betragen,
+  - b) für den Güternahverkehr weniger als 100 000 S je Fahrzeug oder 3 000 S je Tonne höchstzulässiges Gesamtgewicht der vom Unternehmen eingesetzten Fahrzeuge betragen,
+wobei jeweils der niedrigere der sich aus den beiden Berechnungsverfahren ergebenden Beträge maßgeblich ist;
+- 2. erhebliche Rückstände an Steuern oder an Beiträgen zur Sozialversicherung bestehen, die aus unternehmerischer Tätigkeit geschuldet werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12082212","since":"1994-04-01"} -->
+
+Nachweis der finanziellen Leistungsfähigkeit
+§ 3. (1) Der Nachweis des Eigenkapitals und der Reserven kann durch Vorlage eines Prüfungsberichts oder anderer geeigneter Unterlagen einer Bank oder eines anderen befähigten Kreditinstituts oder eines Wirtschaftstreuhänders erbracht werden. Es müssen darin Angaben zu den in § 2 Abs. 1 genannten Posten sowie gegebenenfalls Grundbuchauszüge enthalten sein.
+(2) Die gemäß Abs. 1 ausgestellten Nachweise dürfen bei ihrer Vorlage nicht älter als drei Monate sein.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12082213","since":"1994-04-01"} -->
+
+3. Abschnitt
+Fachliche Eignung
+Prüfung der fachlichen Eignung
+§ 4. (1) Die Prüfung der fachlichen Eignung vor der Prüfungskommission umfaßt die in der Anlage 1 angeführten Sachgebiete der Prüfung, soweit nicht deren Kenntnis durch eine Bescheinigung gemäß § 14 nachgewiesen wird.
+(2) Die Prüfung hat aus einem schriftlichen und einem mündlichen Teil zu bestehen und ist in deutscher Sprache abzuhalten. Zum Nachweis der fachlichen Eignung ist der erfolgreiche Abschluß beider Prüfungsteile erforderlich.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12082214","since":"1994-04-01"} -->
+
+Prüfungskommission
+§ 5. Von den beiden weiteren Fachleuten, die gemäß § 5 Abs. 3b Güterbeförderungsgesetz idF BGBl. Nr. 126/1993 in die Prüfungskommission zu bestellen sind, muß einer in einem Beruf tätig sein, für dessen Ausübung einschlägige Kenntnisse auf dem Gebiet der Betriebswirtschaftslehre erforderlich sind. Der andere Fachmann muß in einem Beruf tätig sein, für dessen Ausübung einschlägige Kenntnisse auf dem Gebiet der Rechtskunde erforderlich sind.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12082215","since":"1994-04-01"} -->
+
+**Prüfungstermin**
+§ 6. Der Landeshauptmann hat in jedem Jahr mindestens je einen Termin für die Abhaltung der Prüfung der fachlichen Eignung für den Güternahverkehr und für den Güterfernverkehr festzulegen und zu veranlassen, daß diese Termine spätestens drei Monate vor Beginn der Prüfung im Amtsblatt des betreffenden Landes und im Mitteilungsblatt der zuständigen Landeskammer der gewerblichen Wirtschaft verlautbart werden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12082216","since":"1994-04-01"} -->
+
+**Anmeldung zur Prüfung**
+§ 7. (1) Die Anmeldung zur Prüfung hat der Prüfungswerber spätestens sechs Wochen vor dem festgelegten Prüfungstermin schriftlich beim Landeshauptmann einzubringen.
+(2) Der Prüfungsanmeldung sind anzuschließen:
+- 1. allfällige Anträge auf Ausstellung von Bescheinigungen sowie die hierfür erforderlichen Unterlagen oder bereits ausgestellte Bescheinigungen der Prüfungskommission gemäß § 14,
+- 2. Urkunden zum Nachweis des Vor- und Familiennamens und
+- 3. der Nachweis über die Entrichtung der Prüfungsgebühr.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12082217","since":"1994-04-01"} -->
+
+**Verständigung vom Prüfungstermin**
+§ 8. Der Prüfungswerber ist vom Prüfungstermin rechtzeitig, spätestens zwei Wochen vor diesem Termin schriftlich zu verständigen. In der Verständigung sind dem Prüfungswerber
+- 1. Zeit und Ort der Prüfung (schriftlicher und mündlicher Teil),
+- 2. die Gegenstände der schriftlichen und mündlichen Prüfung sowie
+- 3. Unterlagen und Hilfsmittel, die er für die schriftliche Prüfung mitzubringen hat,
+bekanntzugeben.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12082218","since":"1994-04-01"} -->
+
+**Identitätsnachweis**
+§ 9. Der Prüfungswerber hat bei Antritt der schriftlichen und der mündlichen Prüfung seine Identität durch einen amtlichen Lichtbildausweis nachzuweisen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12082219","since":"1994-04-01"} -->
+
+Prüfungsvorgang
+§ 10. (1) Die Prüfung ist mit dem schriftlichen Teil zu beginnen. Der Zeitraum zwischen dem Ende des schriftlichen Teiles und dem Beginn des mündlichen Teiles darf zwei Stunden nicht unter- und zwei Wochen nicht überschreiten.
+(2) Die Erledigung der Aufgaben der schriftlichen Prüfung für den Güternahverkehr muß vom Prüfungswerber in dreieinhalb Stunden erwartet werden können; die schriftliche Prüfung ist nach vier Stunden zu beenden. Die Erledigung der Aufgaben der schriftlichen Prüfung für den Güterfernverkehr muß vom Prüfungswerber in vier Stunden erwartet werden können; die schriftliche Prüfung ist nach fünf Stunden zu beenden.
+(3) Die mündliche Prüfung kann für höchstens sechs Prüfungswerber gemeinsam abgehalten werden und darf bei der Prüfung für den Güternahverkehr eine Dauer von einer Stunde und bei der Prüfung für den Güterfernverkehr eine Dauer von zwei Stunden je Prüfungswerber nicht überschreiten.
+(4) Umfang und Schwierigkeit der Prüfungsfragen haben den Anforderungen der Berufspraxis zu entsprechen. Dabei sind dem Prüfungswerber aus jedem Sachgebiet so viele Fragen zu stellen, daß sich die Prüfungskommission ein Urteil über die in dem angestrebten Gewerbe erforderlichen Kenntnisse bilden kann.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12082220","since":"1994-04-01"} -->
+
+Prüfungsergebnis und Bescheinigungen
+§ 11. (1) Das Ergebnis der schriftlichen Prüfung ist spätestens eine Woche nach dem Prüfungstermin, das Ergebnis der mündlichen Prüfung ist unmittelbar nach Beendigung der Prüfung bekanntzugeben.
+(2) Hat der Prüfungswerber beide Prüfungsteile erfolgreich abgeschlossen, so ist ihm auf Grund eines Beschlusses der Prüfungskommission vom Landeshauptmann über die bestandene Prüfung eine Bescheinigung entsprechend dem Muster der Anlage 3 (Anm.: Anlage nicht darstellbar) zu dieser Verordnung auszustellen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12082221","since":"1994-04-01"} -->
+
+Wiederholung
+§ 12. Die Prüfung kann im Falle des Nichtbestehens frühestens nach einem halben Jahr wiederholt werden. Bei Nichtbestehen nur eines der beiden Prüfungsteile ist nur dieser Teil zu wiederholen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12082222","since":"1994-04-01"} -->
+
+**Prüfungsgebühr**
+§ 13. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung eine Gebühr von 12 vH des Gehalts eines Bundesbediensteten der Dienstklasse V, Gehaltsstufe 2, einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen durch fünfzig teilbaren Schillingbetrag, zu entrichten.
+(2) Wenn der Prüfungswerber die Prüfungsgebühr selbst zu tragen hat und nachweist, daß die Entrichtung der Prüfungsgebühr in der sich aus dem Abs. 1 ergebenden Höhe wegen seiner Einkommensverhältnisse oder Sorgepflichten eine erhebliche wirtschaftliche Härte darstellt, ist die Prüfungsgebühr entsprechend den Einkommensverhältnissen und Sorgepflichten des Prüfungswerbers bis auf zwei Fünftel der sich aus dem Abs. 1 ergebenden Prüfungsgebühr zu ermäßigen.
+(3) Zur Bezahlung der Entschädigung an die Mitglieder der Prüfungskommission hat der Landeshauptmann neun Zehntel der Prüfungsgebühr auf die Mitglieder der Prüfungskommission zu gleichen Teilen aufzuteilen. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfung entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
+(4) Die Prüfungsgebühr ist dem Prüfungswerber vom Landeshauptmann zur Gänze zu erstatten, wenn dieser
+- 1. spätestens zehn Tage vor dem Prüfungstermin die Bekanntgabe, vom Prüfungstermin zurückzutreten, zur Post gibt oder
+- 2. nachweist, daß er an der termingemäßen Ablegung der Prüfung ohne sein Verschulden verhindert war.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12082223","since":"1994-04-01"} -->
+
+Anrechnung für die Prüfung der fachlichen Eignung
+§ 14. (1) Die Prüfungskommission hat auf Antrag des Prüfungswerbers eine Bescheinigung darüber auszustellen, welche der in der Anlage 1 mündlicher Teil angeführten Sachgebiete der Prüfung durch einen in Abs. 2 bis 5 genannten Abschluß einer Hochschule oder berufsbildenden Höheren Schule *1) oder durch ein in Abs. 6 bis 9 genanntes Zeugnis abgedeckt sind. Diese Bescheinigung ist entsprechend dem Muster in der Anlage 2 (Anm.: Anlage nicht darstellbar) auszuführen.
+(2) Die durch ein Zeugnis nachgewiesenen Abschlüsse einer Höheren technischen und gewerblichen Lehranstalt sowie deren Sonderformen gemäß § 73 Abs. 1 lit. a bis c und Abs. 4 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962 idgF, ersetzen folgende Sachgebiete der Prüfung:
+Buchhaltung, Lohnverrechnung, Kalkulation sowie Angebots- und Rechnungswesen.
+(3) Die durch ein Zeugnis nachgewiesenen Abschlüsse einer Handelsakademie sowie deren Sonderformen gemäß § 75 Abs. 1 lit. a bis c und Abs. 3 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962 idgF, einer Höheren Lehranstalt für wirtschaftliche Berufe sowie deren Sonderformen gemäß § 77 Abs. 1 lit. a bis c und Abs. 3 leg. cit. sowie einer Höheren Lehranstalt für Tourismus sowie deren Sonderformen gemäß § 73 Abs. 1 lit. a bis c und Abs. 4 leg. cit. ersetzen zusätzlich zu den in Abs. 2 genannten Sachgebieten folgende Sachgebiete der Prüfung:
+- 1. Sozialversicherungsrecht;
+- 2. Grundsätze des Zivilrechts und des allgemeinen Handelsrechts;
+- 3. Grundsätze des Gesellschaftsrechts;
+- 4. Steuerrecht;
+- 5. Marketing.
+(4) Der durch ein Zeugnis (Diplom) nachgewiesene Abschluß eines Studiums der Betriebswirtschaft oder der Handelswissenschaft ersetzt folgende Sachgebiete der Prüfung:
+- 1. Sozialversicherungsrecht;
+- 2. Grundsätze des Zivilrechts und des allgemeinen Handelsrechts;
+- 3. Grundsätze des Gesellschaftsrechts und des Firmenbuchrechts;
+- 4. Steuerrecht;
+- 5. Buchhaltung, Lohnverrechnung, Kalkulation sowie Angebots- und Rechnungswesen;
+- 6. Marketing.
+(5) Der durch ein Zeugnis (Diplom) nachgewiesene Abschluß eines Studiums der Rechtswissenschaften ersetzt folgende Sachgebiete der Prüfung:
+- 1. Sozialversicherungsrecht;
+- 2. Grundsätze des Zivilrechts und des allgemeinen Handelsrechts;
+- 3. Grundsätze des Gesellschaftsrechts und des Firmenbuchrechts;
+- 4. Arbeitsrecht ausgenommen Arbeitnehmerschutzrecht, Arbeitszeitrecht, die einschlägigen Kollektivverträge sowie die einschlägigen EG-Vorschriften;
+- 5. Steuerrecht, falls dieses als Wahlpflichtfach durch eine erfolgreich abgelegte Prüfung nachgewiesen wird.
+(6) Die erfolgreich abgelegte Unternehmerprüfung gemäß der Unternehmerprüfungsverordnung, BGBl. Nr. 453/1993, sowie der durch ein Zeugnis nachgewiesene Abschluß jener berufsbildenden Schulen, deren erfolgreicher Abschluß den Entfall der Unternehmerprüfung zur Folge hat, ersetzt folgende Sachgebiete der Prüfung:
+- 1. Buchhaltung, Lohnverrechnung, Kalkulation sowie Angebots- und Rechnungswesen;
+- 2. Sozialversicherungsrecht;
+- 3. Grundsätze des Zivilrechts und des allgemeinen Handelsrechts;
+- 4. Grundsätze des Gesellschaftsrechts;
+- 5. Steuerrecht;
+- 6. Arbeitsrecht ausgenommen Arbeitnehmerschutzrecht, Arbeitszeitrecht, die einschlägigen Kollektivverträge sowie die einschlägigen EG-Vorschriften;
+- 7. Marketing;
+- 8. Organisation der Kammern der gewerblichen Wirtschaft.
+(7) Der Nachweis der fachlichen Eignung für das mit Omnibussen betriebene Personenbeförderungsgewerbe gemäß der Richtlinie des Rates 74/562/EWG idF 89/438/EWG ersetzt zusätzlich zu den in Abs. 6 genannten Sachgebieten folgende Sachgebiete:
+- 1. Arbeitnehmerschutzrecht, die einschlägigen Kollektivverträge sowie die einschlägigen EG-Vorschriften;
+- 2. Rechts- und Verwaltungsvorschriften für den Straßenverkehr;
+- 3. wichtigste kraftfahrrechtliche und straßenpolizeiliche Vorschriften ausländischer Staaten, soweit sie von österreichischen Regeln abweichen;
+- 4. Verkehrsgeographie und Streckenplanung sowie den Bereich der Logistik.
+(8) Der erfolgreiche Abschluß (Lehrabschlußprüfung) des Lehrberufes Berufskraftfahrer gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, mit der Ausbildungsvorschriften für den Lehrberuf Berufskraftfahrer erlassen werden, BGBl. Nr. 508/1992, ersetzt folgende Sachgebiete der Prüfung:
+- 1. Beförderungsverträge;
+- 2. Versicherungsrecht;
+- 3. Arbeitsrecht;
+- 4. Beförderungsdokumente;
+- 5. Abschnitt 4 (Technische Normen und technischer Betrieb);
+- 6. Abschnitt 5 (Straßenverkehrssicherheit).
+(9) Der durch ein Zeugnis nachgewiesene erfolgreiche Abschluß des einjährigen mittleren Speziallehrganges für Verkehrswirtschaft gemäß der Verordnung des Bundesministers für Unterricht und Kunst, mit der die Verordnung über die Lehrpläne für die Handelsakademie und die Handelsschule geändert wird, BGBl. Nr. 529/1991, ersetzt folgende Teil- und Sachgebiete der Prüfung:
+- 1. den schriftlichen Prüfungsteil;
+- 2. vom mündlichen Prüfungsteil:
+  - a) Abschnitt 1 (Recht);
+  - b) Abschnitt 2 (Kaufmännische und finanzielle Verwaltung des Betriebes);
+  - c) Abschnitt 3 (Zugang zum Markt);
+  - d) Abschnitt 4 (Technische Normen und technischer Betrieb);
+  - e) Verkehrsgeographie und Streckenplanung sowie den Bereich der Logistik.
+---------------------------------------------------------------------
+*1) im Europäischen Wirtschaftsraum als „Fachschule'' bezeichnet.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12082224","since":"1994-04-01"} -->
+
+4. Abschnitt
+Vorschriften für Angehörige eines Staates, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (EWR-Angehörige)
+§ 15. (1) Als Nachweis der Zuverlässigkeit sowie darüber, daß über ihr Vermögen noch kein Konkurs eröffnet wurde, haben Antragsteller aus dem Europäischen Wirtschaftsraum Strafregisterauszüge und sonstige geeignete Bescheinigungen der zuständigen Justiz- oder Verwaltungsbehörde ihres Herkunftsstaates zu erbringen.
+(2) Als Nachweis der finanziellen Leistungsfähigkeit im Sinne des § 3 Abs. 1 gelten die von Banken oder anderen befähigten Instituten in einem Staat, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (EWR-Vertragspartei), ausgestellten Bescheinigungen. Antragsteller, die nachweisen, daß sie in den letzten vier Jahren vor Inkrafttreten des Abkommens über den EWR in einem EWR-Mitgliedstaat auf Grund dessen innerstaatlicher Regelung den Beruf des Güterkraftverkehrsunternehmers ausgeübt haben, sind vom Nachweis der finanziellen Leistungsfähigkeit befreit.
+(3) Als Nachweis der fachlichen Eignung gelten Bescheinigungen der zuständigen Behörden oder Stellen des Herkunftstaates über die Ablegung der Eignungsprüfung gemäß der Richtlinie 374 L 0561 idF 389 L 0438. Bescheinigungen der genannten Behörden oder Stellen über eine fachliche Tätigkeit in dem betreffenden Gewerbe, die vor dem 1. Jänner 1994 auf Grund von einzelstaatlichen Rechtsvorschriften während mindestens drei Jahren ausgeübt wurde und die nicht später als fünf Jahre vor dem Zeitpunkt der Vorlage der Bescheinigung beendet wurde, werden als ausreichender Nachweis der fachlichen Eignung anerkannt.
+(4) Die in den Abs. 1 und 2 genannten Nachweise dürfen nicht älter als drei Monate sein.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12082225","since":"1994-04-01"} -->
+
+5. Abschnitt
+Übergangs- und Schlußbestimmungen
+Konzessionsprüfungen
+§ 16. (1) Für die Abhaltung von Konzessionsprüfungen, deren Termin nach den Vorschriften der Verordnung des Bundesministers für Verkehr vom 26. April 1984 über die zum Nachweis der Befähigung für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen vorgeschriebenen Konzessionsprüfungen, BGBl. Nr. 168/1984, ausgeschrieben wurde, gelten die in der genannten Verordnung enthaltenen Prüfungsvorschriften.
+(2) Konzessionsprüfungszeugnisse, die auf Grund der im Abs. 1 genannten Verordnung ausgestellt wurden, sind auf Antrag durch die Prüfungskommission auf eine Bescheinigung zum Nachweis der Befähigung entsprechend dem Muster der Anlage 3 (Anm.: Anlage nicht darstellbar) zu dieser Verordnung umzuschreiben.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12082226","since":"1994-04-01"} -->
+
+**Inkrafttreten**
+§ 17. (1) Diese Verordnung tritt mit 1. April 1994 in Kraft.
+(2) Mit dem Inkrafttreten dieser Verordnung treten folgende Verordnungen außer Kraft:
+- 1. Verordnung des Bundesministers für Handel und Wiederaufbau vom 15. Juli 1964, mit der die Ausübung der gewerbsmäßigen Beförderung von Gütern mit Kraftfahrzeugen an die Voraussetzungen einer mit Erfolg abgelegten Prüfung gebunden wird, BGBl. Nr. 205/1964, in der Fassung BGBl. Nr. 271/1964, und
+- 2. Verordnung des Bundesministers für Verkehr vom 26. April 1984 über die zum Nachweis der Befähigung für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen vorgeschriebenen Konzessionsprüfungen, BGBl. Nr. 168/1984, in der Fassung BGBl. Nr. 432/1989.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12082227","since":"1994-04-01"} -->
+
+Anlage 1
+------------
+Sachgebiete der Prüfung
+- 1. Schriftlicher Teil, wobei die Sachgebiete entsprechend der Bewerbung für den Güternahverkehr oder den Güterfernverkehr anzupassen sind:
+  - a) Kalkulation für Kilometer- und Stundenleistung, Kostenstellenrechnung, Ermittlung des Kostendeckungsbeitrages und Indexberechnung;
+  - b) Angebots- und Rechnungswesen unter Berücksichtigung der einschlägigen Tarife und Tarifempfehlungen;
+Frachtbriefbestimmungen;
+  - c) Umsatzsteuer- und Straßenverkehrsbeitragsberechnung;
+  - d) Buchführung und Lohnverrechnung im Zusammenhang mit den angeführten Sachgebieten, Grundkenntnisse der Bilanzanalyse.
+- 2. Mündlicher Teil, wobei die Sachgebiete entsprechend der Bewerbung für den Güternahverkehr oder den Güterfernverkehr anzupassen sind:
+- 1. Recht:
+Für die Ausübung des Berufs erforderliche Kenntnisse im Zivil-, Handels-, Sozial- und Steuerrecht, insbesondere in bezug auf:
+  - a) Sozialversicherungsrecht;
+  - b) Grundsätze des Zivilrechts und des Handelsrechts (unter besonderer Berücksichtigung des allgemeinen Vertragsrechts, des Frachtrechts, des Schadenersatzrechts und des Dienstnehmerhaftpflichtrechts);
+  - c) Beförderungsverträge (CMR);
+  - d) Grundsätze des Gesellschaftsrechts unter besonderer Berücksichtigung des Firmenbuchrechts;
+  - e) Versicherungsrecht, insbesondere im Hinblick auf die Haftung des Zulassungs- und Fahrzeugbesitzers sowie des Frachtführers; Transportversicherung;
+  - f) Steuerrecht;
+  - g) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektivverträge sowie die einschlägigen EU-Vorschriften;
+- 2. Kaufmännische und finanzielle Verwaltung des Betriebes:
+  - a) Buchhaltung, Lohnverrechnung, Kalkulation sowie Angebots- und Rechnungswesen;
+  - b) Tarifvorschriften, Tarifempfehlungen und Handelsbräuche;
+  - c) Betriebsführung von Güterbeförderungsunternehmen;
+  - d) Marketing;
+  - e) Hilfsgewerbetreibende des Verkehrs (82/470/EWG);
+  - f) Organisation der Kammern der gewerblichen Wirtschaft;
+  - g) Grundsätze der die Straßenverkehrsstatistik betreffenden Rechtsvorschriften;
+- 3. Zugang zum Markt:
+  - a) gewerberechtliche Vorschriften des Güterbeförderungsgewerbes;
+  - b) Beförderungsdokumente;
+  - c) zuständige Behörden;
+- 4. Technische Normen und technischer Betrieb:
+  - a) Fahrzeuggewichte und -abmessungen;
+  - b) Wahl des Fahrzeugs;
+  - c) Laden und Entladen der Fahrzeuge;
+  - d) die besondere Verantwortung des Frachtführers bei der Beförderung von:
+    - - gefährlichen Gütern,
+    - - Nahrungsmitteln,
+    - - lebenden Tieren;
+  - e) Grundregeln des Umweltschutzes bei der Verwendung und Wartung von Fahrzeugen;
+- 5. Straßenverkehrssicherheit:
+  - a) Rechts- und Verwaltungsvorschriften für den Straßenverkehr;
+  - b) Pflichten des Zulassungs- bzw. Fahrzeugbesitzers nach dem Kraftfahrrecht (KFG 1967, GGSt) und dem Straßenpolizeirecht (StVO 1960);
+  - c) Unfallverhütung und bei Unfällen oder anderen Zwischenfällen zu ergreifende Maßnahmen;
+- 6. Zusätzliche Sachgebiete für den Güterfernverkehr:
+  - a) Wichtigste kraftfahrrechtliche und straßenpolizeiliche Vorschriften ausländischer Staaten, soweit sie von österreichischen Regeln abweichen;
+  - b) Rechtsvorschriften über den grenzüberschreitenden Straßengüterverkehr wie:
+    - - Vertragsrecht bei internationalen Beförderungen (internationale Schiedsgerichtsbarkeit usw.),
+    - - Vorschriften des ATP,
+    - - Vorschriften der EU,
+    - - Vorschriften des AETR sowie einschlägige Sozialvorschriften der EU,
+    - - Vorschriften für die Schadensabdeckung im grenzüberschreitenden Güterverkehr (zB CMR-, See- und allgemeine Transportversicherung),
+    - - Steuerrecht unter Bedachtnahme auf grenzüberschreitende Beförderungen,
+    - - Frachtbriefbestimmungen;
+  - c) Allgemeine Grundsätze des Zollrechts und Zollvorschriften, insbesondere Begleitscheinverfahren, Zollvormerkverkehr, Carnet-TIR und gVV, Carnet-ATA;
+  - d) Kombinierter Verkehr Schiene - Straße mit seinen verschiedenen Techniken (Rollende Landstraße, Verkehr mit Anhängern, Sattelanhängern, Wechselaufbauten und Containern usw.) sowie Ro/Ro-Verkehr (in Verbindung mit Binnen- und Hochseeschiffahrt);
+  - e) Verkehrsgeographie und Streckenplanung sowie den Bereich der Logistik.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12082228","since":"1994-04-01"} -->
+
+Anlage 2
+------------
+(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12082229","since":"1994-04-01"} -->
+
+Anlage 3
+------------
+(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
