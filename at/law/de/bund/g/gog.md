@@ -680,11 +680,12 @@ EFTA-Gerichtshofs
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12013013","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 98","id":"NOR12014807","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
-(2) Mit letzterem Tage verlieren, soweit das gegenwärtige Gesetz nicht eine Ausnahme enthält, alle in anderen gesetzlichen Vorschriften enthaltenen Bestimmungen über Gegenstände, welche im gegenwärtigen Gesetz geregelt sind, und insbesondere die Vorschriften des kaiserlichen Patentes vom 3. Mai 1853, R. G. Bl. Nr. 81 (betreffend die innere Einrichtung und die Geschäftsordnung aller Gerichtsbehörden), und die Vorschriften des Gesetzes vom 10. September 1885, R. G. Bl Nr. 136 (betreffend die Dauer und Anrechenbarkeit der Gerichtpraxis und die Disciplinarbehandlung der Rechtspraktikanten) ihre Wirksamkeit.
+(2) § 20 Abs. 2, § 23, § 24 Abs. 2, die §§ 25 bis 36, die §§ 38 und 39, die §§ 41 bis 47, § 73, § 78 Abs. 1, § 78a, § 78b und die §§ 92 bis 96, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, treten mit 1. Juli 1994 in Kraft. Soweit diese Bestimmungen die Geschäftsverteilungen betreffen, sind sie erstmals auf die Geschäftsverteilungen für das Geschäftsverteilungsjahr vom 1. Februar 1995 bis 31. Jänner 1996 anzuwenden.
+(3) § 74 Abs. 2 letzter Satz und § 75 Abs. 1 dritter Satz treten mit Ablauf des 30. Juni 1994 außer Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12000175","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
