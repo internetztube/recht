@@ -113,12 +113,12 @@ language_status: "official"
 § 8. Der Bundesminister für wirtschaftliche Angelegenheiten hat die akkreditierten Kalibrierstellen neben der Überprüfung gemäß § 13 AkkG in Abständen von 12 bis 18 Monaten auf die Einhaltung der meßtechnischen Verpflichtungen sowie der im Qualitätssicherungshandbuch festgelegten Verfahren zu überprüfen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12154742","since":"1994-01-19"} -->
+<!-- {"label":"§ 9","id":"NOR40016431","since":"2001-02-17","amended_by":"BGBl. II Nr. 85/2001"} -->
 
 Verfahrenskosten
 § 9. (1) Im Verfahren gemäß § 9 AkkG (Antrag auf Akkreditierung) sind an Verwaltungsabgaben zu entrichten:
-1. als Grundgebühr für eine beantragte
-Meßgröße ...................................... 70 000 S
+1. als Grundgebühr für eine beantragte Meßgröße 77 000 S ab
+1. Jänner 2002 jedoch 5 600 Euro
 2. zusätzlich zur Gebühr nach Z 1 für jede
 zusätzliche Meßgröße .......................... 4 000 S
 (2) Für jede Überprüfung gemäß § 13 Abs. 1 AkkG sind, soweit sie
