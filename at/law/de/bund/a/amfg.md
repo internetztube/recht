@@ -544,11 +544,6 @@ tätig werden, kann eine Beihilfe gewährt werden.
 
 § 39a. (Anm.: aufgehoben durch Art. III Abs. 2, BGBl. Nr. 638/1982 idF BGBl. Nr. 753/1988 und BGBl. Nr. 71/1991)
 
-## § 39b
-<!-- {"label":"§ 39b","id":"NOR12095894","since":"1992-01-01","amended_by":"BGBl. Nr. 616/1987"} -->
-
-§ 39b. (Anm.: aufgehoben durch Art. III Abs. 2, BGBl. Nr. 638/1982 idF BGBl. Nr. 753/1988 und BGBl. Nr. 71/1991)
-
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095895","since":"1973-05-01"} -->
 
