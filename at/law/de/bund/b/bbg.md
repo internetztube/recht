@@ -332,11 +332,11 @@ language_status: "official"
 § 35. Der aus der Vollziehung der Bestimmungen über den „Nationalfonds zur besonderen Hilfe für behinderte Menschen“ erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12104721","since":"1990-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR12105885","since":"1991-12-31","amended_by":"BGBl. Nr. 695/1991"} -->
 
 **ABSCHNITT V**
 **FÖRDERUNGEN BEI ANKAUF VON KRAFTFAHRZEUGEN**
-§ 36. (1) Zuwendungen aus dem Nationalfonds (§ 22 Abs. 1) können außerdem auch bei der Lieferung von Kraftfahrzeugen für behinderte Menschen zur Abgeltung der Mehrbelastung gewährt werden, die sich durch den erhöhten Umsatzsteuersatz (§ 10 Abs. 4 des Umsatzsteuergesetzes 1972, BGBl. Nr. 223, in der jeweils geltenden Fassung) gegenüber dem Normalsteuersatz (§ 10 Abs. 1 des Umsatzsteuergesetzes 1972) ergibt.
+§ 36. (1) Zuwendungen aus dem Nationalfonds (§ 22 Abs. 1) können außerdem auch bei der Lieferung von Kraftfahrzeugen für behinderte Menschen zur Abgeltung der Belastung gewährt werden, die sich nach dem Normverbrauchsabgabegesetz 1991 ergibt.
 (2) Zuwendungen für die Abgeltung der Mehrbelastung können nach Maßgabe der für diesen Zweck im jeweiligen Bundesfinanzgesetz verfügbaren Ausgabenbeträge unter folgenden Voraussetzungen an behinderte Menschen gewährt werden:
 - 1. Zulassung des Kraftfahrzeuges für den behinderten Menschen;
 - 2. eigene Lenkerberechtigung des behinderten Menschen; von einem behinderten Menschen, der auf Grund der Schwere der Behinderung keine Lenkerberechtigung erlangen kann, ist glaubhaft zu machen, daß das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird und der Lenker des Kraftfahrzeuges mit ihm im gemeinsamen Haushalt lebt;
