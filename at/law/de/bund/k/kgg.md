@@ -544,3 +544,8 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 
 **Anwendungsbereich**
 § 60. Dieses Bundesgesetz gilt für Ansprüche auf Grund von Geburten vor dem 1. Jänner 2002. Für Ansprüche auf Grund von Geburten ab dem 1. Jänner 2002 gilt das Kinderbetreuungsgeldgesetz (KBGG).
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR40051325","since":"2004-04-29","amended_by":"BGBl. I Nr. 34/2004"} -->
+
+§ 61. Abschnitt 5 tritt mit 1. Juli 1997 außer Kraft.
