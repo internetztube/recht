@@ -939,7 +939,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12126664","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
+<!-- {"label":"§ 78","id":"NOR12127824","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -951,3 +951,4 @@ Vollziehung
 (7) § 1, § 6, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 4, § 16 Abs. 1 und Abs. 2, § 17, § 19 Abs. 9, § 35 Abs. 1 und 2, § 39 Abs. 2 und Abs. 7, § 40 Abs. 1, § 41 Abs. 1, § 47 Abs. 1 und 2, § 48 Abs. 1, § 51 Abs. 1 Z 5, § 52, § 53, § 58 Abs. 1, § 62 Abs. 1, § 63, § 75 Abs. 8 bis 10 und § 77 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. September 1996 in Kraft.
 (8) Der § 22a, der § 50 Abs. 5, der § 75 Abs. 8 und 11 und der § 78 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 377/1996 treten mit 1. September 1996 in Kraft.
 (9) Der § 3 Abs. 5, der § 8 Abs. 4, der § 12 Abs. 3, der § 13 Abs. 1, der § 15, der § 17 Abs. 2, der § 18 Abs. 3, der § 19 Abs. 6, der § 19 Abs. 10, der § 20 Abs. 1 und 3 bis 6, der § 21 Abs. 7, der § 31 Abs. 2, der § 38 Abs. 4, der § 39, der § 41 Abs. 5, der § 49, der § 50 Abs. 2, 4, 5 und 6, der § 51 Abs. 2, der § 54 Abs. 1, der § 55 Z 3, der § 56 Abs. 3, der § 61 Abs. 3, der § 67 Abs. 2, der § 70, der § 75 Abs. 12 und 13 und der § 78 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/1997 treten mit 1. August 1997 in Kraft.
+(9) Die §§ 27 Abs. 3 und 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
