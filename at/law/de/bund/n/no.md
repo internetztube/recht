@@ -267,12 +267,13 @@ Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von
 § 29. Werden zur Berufsausübung im Sinn des § 22 Abs. 1 Gesellschaften bürgerlichen Rechts gebildet, so gelten die §§ 22, 23, 24 Abs. 2 und 25 bis 28 sinngemäß.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40015679","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 30","id":"NOR40021902","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-**IV. Hauptstück Allgemeine Vorschriften über die Amtsführung der Notare.**
+**IV. Hauptstück**
+**Allgemeine Vorschriften über die Amtsführung der Notare.**
 § 30. (1) Jeder Notar und jeder Notariatssubstitut ist verpflichtet, vor Aufnahme seiner Berufstätigkeit der Notariatskammer nachzuweisen, daß zur Deckung der aus dieser Tätigkeit gegen ihn entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer besteht. Er hat die Versicherung während der Dauer seiner Berufstätigkeit aufrechtzuerhalten und dies der Notariatskammer auf Verlangen nachzuweisen.
 (2) Kommt der Notar (Notariatssubstitut) seiner Verpflichtung zur Aufrechterhaltung der Haftpflichtversicherung trotz Aufforderung durch die Notariatskammer nicht nach, so ist über ihn die Suspension vom Amt zu verhängen (§ 180).
-(3) Die Mindestversicherungssumme hat 5 600 000 S für jeden Versicherungsfall zu betragen. Bei einer Notar-Partnerschaft muß die Versicherung auch Schadenersatzansprüche decken, die gegen einen Notar auf Grund seiner Gesellschafterstellung bestehen.
+(3) Die Mindestversicherungssumme hat 400 000 Euro für jeden Versicherungsfall zu betragen. Bei einer Notar-Partnerschaft muß die Versicherung auch Schadenersatzansprüche decken, die gegen einen Notar auf Grund seiner Gesellschafterstellung bestehen.
 (4) Der Ausschluß oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
 (5) Die Versicherer sind verpflichtet, der Notariatskammer unaufgefordert und umgehend jeden Umstand, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, sowie jeden Versicherungsfall, der eine Befriedigung von Schadenersatzforderungen durch den Versicherer ausgelöst hat, zu melden und auf Verlangen der Notariatskammer darüber Auskunft zu erteilen, und zwar bei sonstigem Fortbestand der Deckungspflicht des Versicherers bis zwei Wochen nach der Verständigung.
 
@@ -1139,11 +1140,11 @@ des Standes und seiner Angestellten und die Schaffung und Regelung der solchen Z
 (6) Die Bestimmung des Absatzes 5, Satz 2, findet nicht Anwendung, wenn an der gemeinsamen Versammlung nur ein Notar oder Notare überhaupt nicht teilnehmen. Den Vorsitz führt in diesem Falle der Vorsitzende der Kandidatengruppe (Absatz 2).
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40015787","since":"1983-01-01","amended_by":"BGBl. Nr. 651/1982"} -->
+<!-- {"label":"§ 127","id":"NOR40021903","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 127.
+**§ 127.**
 (1) Die Mitglieder des Notariatskollegiums sind zur Teilnahme an den Versammlungen ihrer Gruppe und an den gemeinsamen Versammlungen verpflichtet, jedoch während der Dauer einer Suspension oder Einstellung der Substitutionsberechtigung von der Teilnahme ausgeschlossen.
-(2) Ein Mitglied, das ohne Entschuldigung ausbleibt, macht sich einer Standespflichtverletzung schuldig und ist von der Notariatskammer mit einer der im § 158 Abs. 5 Z 1 und 2 vorgesehenen Ordnungsstrafen oder mit einer Geldbuße bis 1 000 S zu belegen.
+(2) Ein Mitglied, das ohne Entschuldigung ausbleibt, macht sich einer Standespflichtverletzung schuldig und ist von der Notariatskammer mit einer der im § 158 Abs. 5 Z 1 und 2 vorgesehenen Ordnungsstrafen oder mit einer Geldbuße bis 72 Euro zu belegen.
 (3) Ein Mitglied des Notariatskollegiums darf an einem Beschlusse nicht teilnehmen, wenn der Gegenstand das Mitglied selbst oder eine Person betrifft, die zu ihm in einem der in § 33 bezeichneten Verhältnisse oder in Kanzleigemeinschaft steht. Ein der Kandidatengruppe angehöriges Mitglied darf auch an Beschlüssen nicht teilnehmen, die den Notar, bei dem es als Kandidat eingetragen ist oder der mit diesem Notar in Kanzleigemeinschaft steht, betreffen.
 (4) Ein Mitglied, dem ein solches Hindernis entgegensteht, ist verpflichtet, das Hindernis rechtzeitig dem Vorsitzenden anzuzeigen.
 
@@ -1548,13 +1549,13 @@ begeht eine Standespflichtverletzung.
 (3) Ergibt sich, daß das Verschulden des Notars oder Notariatskandidaten geringfügig ist und die Standespflichtverletzung keine oder nur unbedeutende Folgen nach sich gezogen hat, so ist von der Einleitung oder Fortsetzung des Verfahrens und vom Ausspruch einer Strafe abzusehen. Die Notariatskammer ist in einem solchen Fall nicht gehalten, das Disziplinargericht zu befassen. Sie kann jedoch in allen Fällen, in denen die im ersten Satz genannten Voraussetzungen vorliegen, eine angemessene Erinnerung erteilen.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40015835","since":"1983-01-01","amended_by":"BGBl. Nr. 651/1982"} -->
+<!-- {"label":"§ 156","id":"NOR40021904","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 156. (1) Standespflichtverletzungen sind Disziplinarvergehen, wenn
 - 1. die Standespflichtverletzung eine von Amts wegen zu verfolgende, mit Vorsatz begangene gerichtlich strafbare Handlung in sich schließt,
 - 2. vorsätzlich eine Berufspflicht verletzt wird, es sei denn, daß die Verletzung keinen oder nur einen unbedeutenden Schaden nach sich zu ziehen geeignet ist,
-- 3. fahrlässig eine oder mehrere Berufspflichten verletzt werden und die Verletzung geeignet ist, bei einem oder mehreren anderen einen 50 000 S übersteigenden Schaden herbeizuführen, oder
-- 4. der Notar oder Notariatskandidat wegen einer oder mehrerer Standespflichtverletzungen schon einmal mit einer Suspension, einer Entziehung der Substitutionsberechtigung oder einer 50 000 S übersteigenden Geldbuße oder schon zweimal mit Geldbußen bestraft worden ist; eine frühere Bestrafung bleibt außer Betracht, wenn bei einer Geldbuße mehr als drei Jahre, bei einer Suspension oder Entziehung der Substitutionsberechtigung mehr als fünf Jahre seit Eintritt der Rechtskraft bis zur folgenden Standespflichtverletzung vergangen sind.
+- 3. fahrlässig eine oder mehrere Berufspflichten verletzt werden und die Verletzung geeignet ist, bei einem oder mehreren anderen einen 3 600 Euro übersteigenden Schaden herbeizuführen, oder
+- 4. der Notar oder Notariatskandidat wegen einer oder mehrerer Standespflichtverletzungen schon einmal mit einer Suspension, einer Entziehung der Substitutionsberechtigung oder einer 3 600 Euro übersteigenden Geldbuße oder schon zweimal mit Geldbußen bestraft worden ist; eine frühere Bestrafung bleibt außer Betracht, wenn bei einer Geldbuße mehr als drei Jahre, bei einer Suspension oder Entziehung der Substitutionsberechtigung mehr als fünf Jahre seit Eintritt der Rechtskraft bis zur folgenden Standespflichtverletzung vergangen sind.
 (2) In allen anderen Fällen sind Standespflichtverletzungen Ordnungswidrigkeiten.
 
 ## § 157
@@ -1564,11 +1565,11 @@ begeht eine Standespflichtverletzung.
 (2) Die örtliche Zuständigkeit des Disziplinargerichtes und der Notariatskammer richtet sich nach dem Amtssitz des beschuldigten Notars oder dem Dienstort des beschuldigten Notariatskandidaten zum Zeitpunkt der Einleitung des Verfahrens.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40015837","since":"1983-01-01","amended_by":"BGBl. Nr. 651/1982"} -->
+<!-- {"label":"§ 158","id":"NOR40021905","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 158. (1) Disziplinarvergehen sind mit einer der folgenden Disziplinarstrafen zu ahnden:
 - 1. schriftlicher Verweis,
-- 2. Geldbuße bis 500 000 S,
+- 2. Geldbuße bis 36 000 Euro,
 - 3. Suspension vom Amt in der Dauer von höchstens einem Jahr,
 - 4. Entsetzung vom Amt.
 (2) Durch die Suspension wird dem Notar auch die berufsmäßige Besorgung der im § 5 bezeichneten Geschäfte untersagt.
@@ -1577,7 +1578,7 @@ begeht eine Standespflichtverletzung.
 (5) Ordnungswidrigkeiten sind mit einer der folgenden Ordnungsstrafen zu ahnden:
 - 1. Mahnung an die Pflichten des Standes,
 - 2. schriftliche Rüge,
-- 3. schriftliche Rüge in Verbindung mit einer Geldbuße bis 100 000 S.
+- 3. schriftliche Rüge in Verbindung mit einer Geldbuße bis 7 200 Euro.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40015838","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -1778,10 +1779,10 @@ Ergänzende Bestimmungen
 (3) Das Oberlandesgericht hat als Dienstgericht in der im §. 171 bestimmten Zusammensetzung unter sinngemäßer Anwendung der §§ 93 bis 95, 97 und 98 des Richterdienstgesetzes, BGBl. Nr. 305/1961, mit Beschluß das Erlöschen des Amtes auszusprechen, wenn einer der Gründe des § 19 Abs. 1 lit. g vorliegt.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR40015863","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 184","id":"NOR40021906","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 184. (1) Die Kosten der behufs der Ausübung der Aufsicht und Disciplinargewalt gepflogenen Amtshandlungen hat, soweit diese Amtshandlungen in den Wirkungskreis der Gerichte fallen, der Staat, und insoweit sie in den Wirkungskreis der Notariatskammer fallen, diese selbst vorzuschießen.
-(2) Insoferne diese Amtshandlungen zum Nachweise des Verschuldens eines Notars geführt haben, hat dieser die erwachsenen Kosten zu ersetzen. Für den Ersatz der Kosten sind die Vorschriften der Strafprozeßordnung mit der Maßgabe sinngemäß anzuwenden, daß der Pauschalkostenbeitrag einen Betrag von 15 000 S nicht übersteigen darf.
+(2) Insoferne diese Amtshandlungen zum Nachweise des Verschuldens eines Notars geführt haben, hat dieser die erwachsenen Kosten zu ersetzen. Für den Ersatz der Kosten sind die Vorschriften der Strafprozeßordnung mit der Maßgabe sinngemäß anzuwenden, daß der Pauschalkostenbeitrag einen Betrag von 1 090 Euro nicht übersteigen darf.
 (3) Wo die Geschäfte der Notariatskammer von dem Gerichtshofe besorgt werden (§. 132), hat der Staat auch die Kosten der von diesem Gerichtshofe in Ausübung des Wirkungskreises einer Notariatskammer gepflogenen Aufsichts- und disciplinären Amtshandlungen vorzuschießen.
 
 ## § 185
@@ -1790,11 +1791,11 @@ Ergänzende Bestimmungen
 § 185. Die Vorschriften dieses Hauptstückes sind sinngemäß auch auf die in dem Verzeichnis der Notariatskandidaten eingetragenen Notariatskandidaten anzuwenden.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40015865","since":"1988-01-01","amended_by":"BGBl. Nr. 522/1987"} -->
+<!-- {"label":"§ 186","id":"NOR40021907","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **XI. Hauptstück**
 **Strafbestimmungen**
-§ 186. Wer die Berufsbezeichnung Notar unberechtigt führt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 30 000 S zu bestrafen, es sei denn, daß die Tat zugleich den Tatbestand einer gerichtlich strafbaren Handlung bildet.
+§ 186. Wer die Berufsbezeichnung Notar unberechtigt führt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen, es sei denn, daß die Tat zugleich den Tatbestand einer gerichtlich strafbaren Handlung bildet.
 
 ## § 187
 <!-- {"label":"§ 187","id":"NOR40015866","since":"1988-01-01","amended_by":"BGBl. Nr. 522/1987"} -->
@@ -1867,3 +1868,16 @@ Der Justizminister wird für die Dauer von drei Jahren, vom Beginne der Wirksamk
 
 **Artikel IX.**
 Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021908","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 127, 156, 158 und 186, RGBl. Nr. 75/1871)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betreffen andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 5 bis 24 betreffen andere Rechtsvorschriften)
+- 25. Der Art. 69 Z 2 bis 5 (§§ 127 Abs. 2, 156 Abs. 1 Z 3 und Z 4 sowie 158 Abs. 1 Z 2 und Abs. 5 Z 3 Notariatsordnung) ist auf Standespflichtverletzungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
+(Anm.: Z 26 bis 30 betreffen andere Rechtsvorschriften)
