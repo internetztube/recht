@@ -486,7 +486,7 @@ Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
 (4) Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können organisatorische und personelle Maßnahmen im Zusammenhang mit den sich aus Art. I Z 9 (§ 46a Abs. 1 JGG) und Art. III Z 1 und 2 (§§ 26 Abs. 7 und 32 Abs. 6 des Gerichtsorganisationsgesetzes) ergebenden Änderungen der Zuständigkeit und der Geschäftsverteilung getroffen werden.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR40052454","since":"2004-06-22","amended_by":"BGBl. I Nr. 60/2004"} -->
+<!-- {"label":"Art. 8","id":"NOR40059163","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **Artikel VIII**
 **Inkrafttreten**
@@ -494,6 +494,7 @@ Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
 (2) Art. III tritt mit 1. Jänner 1990 in Kraft.
 (3) Mit Ablauf des 31. Dezember 1988 tritt mit den sich aus dem Art. IX ergebenden Einschränkungen das Bundesgesetz vom 26. Oktober 1961, BGBl. Nr. 278, über die Behandlung junger Rechtsbrecher (Jugendgerichtsgesetz 1961 - JGG 1961) in seiner geltenden Fassung außer Kraft. Mit diesem Zeitpunkt tritt auch, soweit diese Rechtsvorschrift noch als Bundesgesetz in Geltung steht, die Verordnung vom 27. Feber 1855, RGBl. Nr. 39, außer Kraft.
 (4) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
+(4a) Die §§ 32 Abs. 2 und 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. März 2005 in Kraft.
 (5) Die am 31. Dezember 2004 beim Bezirksgericht Linz-Land anhängigen Straf-, Pflegschafts- und Jugendschutzsachen (§§ 24 Abs. 3 und 25 JGG) sind von den jeweils örtlich zuständigen Bezirksgerichten weiterzuführen.
 (6) Soweit durch Abs. 5 keine Änderung in der Person des Richters eintritt, sind Verhandlungen nicht neu durchzuführen.
 (7) Abs. 5 ist auch anzuwenden, wenn nach der rechtskräftigen Beendigung von Verfahren, die beim Bezirksgericht Linz-Land anhängig waren, Verfahrenshandlungen, Entscheidungen oder Verfügungen - etwa auch in Folge eines Antrags auf Wiederaufnahme des Verfahrens - vorzunehmen sind oder vorgenommen werden.
