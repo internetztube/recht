@@ -50,21 +50,18 @@ language_status: "official"
 - 4. ISO/R 843 (griechisch - lateinisch)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12060809","since":"1984-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12062491","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 Zu § 10 Abs. 2
 § 6. (1) Dem Familiennamen sind voranzustellen:
-- 1. die von den österreichischen Hochschulen verliehenen akademischen Grade und Berufsbezeichnungen (Nachweis durch das Diplom);
-- 2. die im Ausland erworbenen und bis 30. September 1966 gemäß der Verordnung StGBl. Nr. 79/1945 oder nach dem 1. Oktober 1966 gemäß § 40 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, in der Fassung des Bundesgesetzes BGBl. Nr. 332/1981, oder nach dem 1. Oktober 1983 gemäß § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983, durch Bescheid nostrifizierten akademischen Grade (Nachweis durch das ausländische Diplom und den Bescheid einer österreichischen Hochschule über die Nostrifizierung, soweit dies nicht auf dem ausländischen Diplom vermerkt ist);
-- 3. die bis 30. September 1966 gemäß der Verordnung StGBl. Nr. 82/1945 oder nach dem 1. Oktober 1966 gemäß § 21 Abs. 5 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, durch die Anerkennung im Ausland abgelegter Prüfungen erworbenen Standes- und Berufsbezeichnungen oder nach dem 1. Oktober 1983 gemäß den §§ 17 und 49 des Kunsthochschul-Studiengesetzes durch bescheidmäßige Nostrifizierung ausländischer Studienabschlüsse erworbenen Berufsbezeichnungen (Nachweis durch das ausländische Prüfungszeugnis und den Bescheid einer österreichischen Hochschule über die Anerkennung dieser Prüfung und die dadurch erworbene Standes- oder Berufsbezeichnung);
-- 4. ohne vorherige Nostrifizierung die im Ausland erworbenen akademischen Grade eines österreichischen Hochschulprofessors nach § 4 der Verordnung StGBl. Nr. 79/1945 oder nach § 40 Abs. 8 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, oder § 49 Abs. 9 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983;
-- 5. die vom Bundesminister für Bauten und Technik oder vom Bundesminister für Land- und Forstwirtschaft verliehene Standesbezeichnung „Ingenieur'' (Nachweis durch die Verleihungsurkunde).
+- 1. die von den österreichischen Universitäten und den österreichischen Hochschulen künstlerischer Richtung verliehenen akademischen Grade und Berufsbezeichnungen (Nachweis durch die Verleihungsurkunde);
+- 2. die im Ausland erworbenen und bis 30. September 1966 gemäß der Verordnung StGBl. Nr. 79/1945 oder nach dem 1. Oktober 1966 gemäß § 40 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, in der Fassung des Bundesgesetzes BGBl. Nr. 332/1981, oder nach dem 1. Oktober 1983 gemäß § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983, durch Bescheid nostrifizierten akademischen Grade (Nachweis durch die ausländische Verleihungsurkunde und den Bescheid einer österreichischen Universität oder einer österreichischen Hochschule künstlerischer Richtung über die Nostrifizierung, soweit diese nicht auf der ausländischen Verleihungsurkunde vermerkt ist);
+- 3. die im Ausland erworbenen akademischen Grade, deren volle Gleichwertigkeit mit einem entsprechenden österreichischen akademischen Grad auf Grund eines zwischenstaatlichen Abkommens mit Bescheid des Bundesministers für Wissenschaft und Forschung bestätigt wurde (Nachweis durch die ausländische Verleihungsurkunde und den Bescheid des Bundesministers für Wissenschaft und Forschung);
+- 4. die bis 30. September 1966 gemäß der Verordnung StGBl. Nr. 82/1945 oder nach dem 1. Oktober 1966 gemäß § 21 Abs. 5 des Allgemeinen Hochschul-Studiengesetzes durch die Anerkennung im Ausland abgelegter Prüfungen erworbenen Standes- und Berufsbezeichnungen oder nach dem 1. Oktober 1983 gemäß den §§ 17 und 49 des Kunsthochschul-Studiengesetzes durch bescheidmäßige Nostrifizierung ausländischer Studienabschlüsse erworbenen Berufsbezeichnungen (Nachweis durch das ausländische Prüfungszeugnis und den Bescheid einer österreichischen Universität oder einer österreichischen Hochschule künstlerischer Richtung über die Anerkennung einer Prüfung und die dadurch erworbene Standes- oder Berufsbezeichnung);
+- 5. ohne vorherige Nostrifizierung oder Bestätigung der Gleichwertigkeit die im Ausland erworbenen akademischen Grade eines österreichischen Universitäts(Hochschul)professors nach § 4 der Verordnung StGBl. Nr. 79/1945 oder nach § 40 Abs. 8 des Allgemeinen Hochschul-Studiengesetzes oder § 49 Abs. 9 des Kunsthochschul-Studiengesetzes;
+- 6. ohne vorherige Nostrifizierung oder Bestätigung der Gleichwertigkeit die im Ausland erworbenen akademischen Grade, soweit sich aus zwischenstaatlichen Abkommen ein Recht auf Führung dieser Grade ergibt (Nachweis durch die Verleihungsurkunde);
+- 7. die vom Bundesminister für wirtschaftliche Angelegenheiten oder vom Bundesminister für Land- und Forstwirtschaft verliehene Standesbezeichnung „Ingenieur'' (Nachweis durch die Verleihungsurkunde).
 (2) Für die Eintragung eines akademischen Grades, einer akademischen Berufsbezeichnung oder einer Standesbezeichnung nach Abs. 1 im Geburtenbuch (Eltern des Kindes) und im Sterbebuch sowie im Buch für Todeserklärungen genügt die Vorlage einer inländischen Personenstandsurkunde, in der der Grad oder die Bezeichnung eingetragen worden ist.
-(3) Auch wenn Abs. 1 Z 2 oder 3 nicht zutrifft, sind auf Antrag ausländische akademische Grade, dem Familiennamen nachgestellt und unter Anführung der ausländischen Hochschule, die den Grad verliehen hat, einzutragen, wenn
-- 1. die betreffende Person sich nur vorübergehend im Inland aufhält,
-- 2. kein Zweifel daran besteht, daß es sich um einen von einer wissenschaftlichen Hochschule verliehenen akademischen Grad handelt,
-- 3. die Verleihung des Grades durch das Verleihungsdekret nachgewiesen wird und
-- 4. das Recht auf Eintragung des Grades in öffentliche Urkunden des Heimatstaates der betreffenden Person ersichtlich gemacht ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12060810","since":"1984-01-01"} -->
@@ -129,11 +126,12 @@ Zu §§ 27 und 28
 (2) Der Tag der Geburt ist mit „totgeboren am . . .'' anzugeben; das Feld „Zeitpunkt und Ort des Todes'' ist nicht auszufüllen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12060816","since":"1984-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12062492","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
-Zu §§ 33 bis 36
-§ 13. (1) Für die Ausstellung von Personenstandsurkunden und Abschriften sind Vordrucke im Format DIN A 4 nach den Anlagen 3 (Geburtenbuch), 4 und 4a (Geburtsurkunde), 5 (Geburtsurkunde gemäß § 33 Abs. 4 des Gesetzes), 7 (Ehebuch), 8 und 8a (Heiratsurkunde), 10 (Sterbebuch), 11 und 11a (Sterbeurkunde) sowie 12 (Buch für Todeserklärungen) zu verwenden. Für die Ausstellung von Personenstandsurkunden nach den Anlagen 5 und 11 kann auch das Format DIN A 4 2/3 oder DIN A 5 benützt werden. (Anm.: Die Anlagen sind nicht darstellbar.)
-(2) Die sich aus zwischenstaatlichen Übereinkommen ergebende Pflicht zur Verwendung darin vorgesehener Vordrucke wird durch Abs. 1 nicht berührt.
+**Zu §§33 bis 36**
+§13. (1) Für die Ausstellung von Personenstandsurkunden und Abschriften sind Vordrucke im Format DIN A 4 nach den Anlagen 3 (Geburtenbuch), 4 und 4a (Geburtsurkunde), 5 (Geburtsurkunde gemäß §33 Abs.4 des Gesetzes), 7 (Ehebuch), 8 und 8a (Heiratsurkunde), 10 (Sterbebuch), 11 und 11a (Sterbeurkunde) sowie 12 (Buch für Todeserklärungen) zu verwenden. Für die Ausstellung von Personenstandsurkunden nach den Anlagen 5 und 11 kann auch das Format DIN A 4 2/3 oder DIN A 5 benützt werden. (Anm.: Die Anlagen sind nicht darstellbar.)
+(2) Die sich aus zwischenstaatlichen Übereinkommen ergebende Pflicht zur Verwendung darin vorgesehener Vordrucke wird durch Abs.1 nicht berührt.
+(3) Besteht das Recht auf Ausstellung einer Urkunde über den Tod einer Person, ist eine Abschrift aus dem Sterbebuch auszustellen, wenn nicht ausdrücklich eine Sterbeurkunde (Anlage 11 oder 11a) verlangt wird. Dem Antragsteller ist ein Merkblatt gemäß Anlage 10a auszuhändigen, sofern für die Abschrift aus dem Sterbebuch nicht ein Vordruck verwendet wird, dessen Vorderseite der Anlage 10 und dessen Rückseite der Anlage 10a entspricht.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12060817","since":"1984-01-01"} -->
@@ -155,16 +153,16 @@ Zu §§ 33 bis 36
 (4) In den Verzeichnissen dürfen außer dem Tag und dem Ort des Ereignisses (Geburt, Eheschließung, Tod) nur die Familiennamen und Vornamen der Personen, auf die sich die Eintragung bezieht (Kind, Ehegatten, Verstorbener), und deren Wohngemeinde (letzte Wohngemeinde des Verstorbenen) angegeben werden; die Anführung der Eltern des Kindes und der Wohnanschrift ist unzulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12060820","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"§ 17","id":"NOR12062493","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 Zu § 38
 § 17. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat die Geburt mitzuteilen:
 - 1. der Staatsbürgerschaftsevidenzstelle, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
-- 2. der Bezirksverwaltungsbehörde, wenn das Kind unehelich geboren ist;
+- 2. dem Jugendwohlfahrtsträger;
 - 3. dem Österreichischen Statistischen Zentralamt.
 (2) Die Personenstandsbehörde, die das Ehebuch führt, hat die Eheschließung mitzuteilen:
 - 1. der Personenstandsbehörde, die das Geburtenbuch der Ehegatten führt;
-- 2. der Personenstandsbehörde, die das Geburtenbuch eines gemeinsamen als unehelich beurkundeten Kindes führt; Angaben, die die Verständigung nach § 54 Abs. 4 des Gesetzes erleichtern und von der zur Mitteilung verpflichteten Behörde ohne besonderen Aufwand ermittelt werden können, sind anzufügen;
+- 2. der Personenstandsbehörde, die das Geburtenbuch eines gemeinsamen als unehelich beurkundeten Kindes führt; Angaben, die die Verständigung nach § 54 Abs. 5 des Gesetzes erleichtern und von der zur Mitteilung verpflichteten Behörde ohne besonderen Aufwand ermittelt werden können, sind anzufügen;
 - 3. der Personenstandsbehörde, die das Ehebuch der letzten Vorehe führt;
 - 4. der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
 - 5. der Bundespolizeidirektion Wien, wenn sich der Familienname des Mannes geändert hat;
@@ -178,44 +176,45 @@ Zu § 38
 - 4. der Meldebehörde des letzten Wohnortes;
 - 5. der Wählerevidenz, wenn der Verstorbene österreichischer Staatsbürger war und das 18. Lebensjahr vollendet hatte;
 - 6. dem Verlassenschaftsgericht;
-- 7. der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Verstorbenen gewesen ist;
+- 7. dem Jugendwohlfahrtsträger, wenn der Verstorbene minderjährig war;
 - 8. dem Militärkommando, wenn der verstorbene Mann österreichischer Staatsbürger war, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 51. Lebensjahr vollendet, noch nicht abgelaufen ist;
 - 9. dem Österreichischen Statistischen Zentralamt.
 (4) Totgeburten sind von der in Abs. 3 genannten Personenstandsbehörde dem Österreichischen Statistischen Zentralamt mitzuteilen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12060821","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"§ 18","id":"NOR12062494","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
-§ 18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen:
-- 1. Die Eheschließung der Eltern eines unehelichen Kindes, sofern es nicht voll geschäftsfähig und die Vaterschaft des Ehemannes nicht bereits festgestellt ist oder der Ehemann die Vaterschaft vor dem Eheschließungsstandesbeamten anerkannt hat, der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist, sonst dem Vormundschafts- oder Pflegschaftsgericht;
-- 2. Die Legitimation durch nachfolgende Ehe
+§ 18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen
+- 1. die Anerkennung der Vaterschaft zu einem minderjährigen unehelichen Kind dem Jugendwohlfahrtsträger;
+- 2. die Eheschließung der Eltern eines unehelichen Kindes, wenn es minderjährig und die Vaterschaft des Ehemannes nicht bereits festgestellt ist, dem Jugendwohlfahrtsträger; wenn es aus anderen als Altersgründen nicht voll geschäftsfähig ist, dem Sachwalterschaftsgericht;
+- 3. die Legitimation durch nachfolgende Ehe
   - a) der Personenstandsbehörde, die das Ehebuch des Legitimierten führt, wenn sich der Familienname (Geschlechtsname) eines oder beider Ehegatten geändert hat;
   - b) der Personenstandsbehörde, die das Geburtenbuch des Kindes des Legitimierten führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
-  - c) der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist, sonst dem Vormundschafts- oder Pflegschaftsgericht, sofern nicht bereits eine Mitteilung nach Z 1 ergangen ist;
-  - d) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
-- 3. Die Ehelicherklärung durch den Bundespräsidenten
+  - c) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
+  - d) dem Jugendwohlfahrtsträger, wenn der Legitimierte minderjährig ist;
+- 4. die Ehelicherklärung durch den Bundespräsidenten
   - a) der Personenstandsbehörde, die das Ehebuch des Legitimierten führt, wenn sich der Familienname (Geschlechtsname) eines oder beider Ehegatten geändert hat;
   - b) der Personenstandsbehörde, die das Geburtenbuch eines Kindes des Legitimierten führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
-  - c) der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist;
-  - d) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
-- 4. Die Namensgebung durch den Ehemann der Mutter oder durch den Vater, dessen Vaterschaft festgestellt ist
+  - c) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
+  - d) dem Jugendwohlfahrtsträger, wenn der Legitimierte minderjährig ist;
+- 5. die Namensgebung durch den Ehemann der Mutter oder durch den Vater
   - a) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn es österreichischer Staatsbürger ist;
-  - b) der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist;
-- 5. Die Feststellung der Unehelichkeit eines Kindes, das als ehelich beurkundet war
+  - b) dem Jugendwohlfahrtsträger;
+- 6. die Feststellung der Unehelichkeit eines Kindes, das als ehelich beurkundet war
   - a) der Personenstandsbehörde, die das Ehebuch des Kindes führt;
   - b) der Personenstandsbehörde, die das Geburtenbuch eines unmittelbaren Nachkommen des Kindes führt, wenn sich die namensrechtliche Wirkung auf diesen erstreckt;
   - c) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn die zunächst als Vater vermutete Person oder die Mutter österreichischer Staatsbürger ist;
-  - d) der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist;
-- 6. Die Annahme an Kindes Statt
+  - d) dem Jugendwohlfahrtsträger, wenn das Kind minderjährig ist;
+- 7. die Annahme an Kindesstatt
   - a) der Personenstandsbehörde, die das Ehebuch des Wahlkindes führt;
   - b) der Personenstandsbehörde, die das Geburtenbuch eines Kindes des Wahlkindes führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
   - c) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Wahlkindes, das österreichischer Staatsbürger ist, geändert hat;
-- 7. Die Änderung des Familiennamens einer Person als Wirkung eines Vorgangs nach Z 2 bis 6
+- 8. die Änderung des Familiennamens einer Person als Wirkung eines Vorgangs nach Z 3 bis 7
   - a) der Bundespolizeidirektion Wien, wenn die Person das 14. Lebensjahr vollendet hat;
   - b) der Wählerevidenz, wenn die Person österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat;
-  - c) der Staatsbürgerschaftsevidenzstelle, wenn die Person österreichischer Staatsbürger ist und die Änderung des Familiennamens nicht bereits bei der Mitteilung der Legitimation (Z 2 lit. d) oder der Ehelicherklärung (Z 3 lit. d) bekanntgegeben wurde;
+  - c) der Staatsbürgerschaftsevidenzstelle, wenn die Person österreichischer Staatsbürger ist und die Änderung des Familiennamens nicht bereits bei Mitteilung der Legitimation (Z 3 lit. c) oder der Ehelicherklärung (Z 4 lit. c) bekanntgegeben wurde;
   - d) dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist;
-- 8. Die Änderung der Staatsangehörigkeit des Kindes der Personenstandsbehörde, die das Ehebuch des Kindes führt.
+- 9. die Änderung der Staatsangehörigkeit des Kindes der Personenstandsbehörde, die das Ehebuch des Kindes führt.
 (2) Die Personenstandsbehörde, die das Ehebuch führt, hat mitzuteilen:
 - 1. die Nichtigerklärung der Ehe und die Feststellung des Nichtbestehens der Ehe
   - a) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
@@ -229,10 +228,15 @@ Zu § 38
 (3) Die Personenstandsbehörde, die eine Eintragung nach § 11 Abs. 3 oder 4 des Gesetzes vorgenommen hat, hat dies mitzuteilen
 - 1. den für die Eintragung eines Vermerks in Betracht kommenden Personenstandsbehörden;
 - 2. der Staatsbürgerschaftsevidenzstelle des Antragstellers, des Ehegatten und der minderjährigen Kinder;
-- 3. der Bezirksverwaltungsbehörde als gesetzlicher Vertreter des Kindes;
+- 3. dem Jugendwohlfahrtsträger, wenn die Eintragung einen Minderjährigen betrifft;
 - 4. der Wählerevidenz des Antragstellers und des Ehegatten, wenn sie österreichische Staatsbürger sind und das 18. Lebensjahr vollendet haben;
 - 5. der Bundespolizeidirektion Wien; bei Kindern nur, wenn sie das 14. Lebensjahr vollendet haben;
 - 6. dem Militärkommando, wenn der Antragsteller, der Ehegatte oder das minderjährige Kind männlichen Geschlechts und österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR12062495","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+
+§ 18a. Die Gemeinde Wien hat die Anerkennung der Vaterschaft zu einem minderjährigen unehelichen Kind, dessen Geburt nicht in einem inländischen Geburtenbuch eingetragen ist, dem Jugendwohlfahrtsträger mitzuteilen, sofern das Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen seinen Aufenthalt im Inland hat.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12060822","since":"1984-01-01"} -->
@@ -245,11 +249,11 @@ Zu § 38
 (3) Für die Mitteilung der Geburt an das Österreichische Statistische Zentralamt ist der Vordruck nach Anlage 1a (Lebendgeburt) bzw. 2a (Totgeburt) dieser Verordnung, für die Mitteilung des Todes der Vordruck nach Anlage 9a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.), für die Mitteilung der Eheschließung ein besonderer für diesen Zweck bestimmter Vordruck zu verwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12060823","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"§ 20","id":"NOR12062496","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 § 20. (1) Der Personenstandsbehörde, die das Geburtenbuch führt, sind mitzuteilen:
 - 1. vom Gericht
-  - a) die Feststellung der Vaterschaft zu dem Kind;
+  - a) die Feststellung der Vaterschaft zu dem Kind durch Urteil;
   - b) die Feststellung der Unwirksamkeit eines Vaterschaftsanerkenntnisses oder eines Vaterschaftsfeststellungsurteiles;
   - c) die Feststellung der Mutterschaft zu dem Kind;
   - d) die Ehelicherklärung des Kindes;
@@ -258,8 +262,7 @@ Zu § 38
   - g) die Feststellung der Ehelichkeit des Kindes;
   - h) die Todeserklärung und die Beweisführung des Todes des Kindes, deren Berichtigung und Aufhebung;
 - 2. vom Landeshauptmann die Festsetzung des Familiennamens des Kindes sowie der Eltern, wenn sich die namensrechtliche Wirkung auf das Kind erstreckt;
-- 3. von der Bezirksverwaltungsbehörde als gesetzlicher Vertreter die Anerkennung der Vaterschaft zu dem Kind;
-- 4. von der Staatsbürgerschaftsevidenzstelle jede ihr bekannt werdende Änderung der Staatsangehörigkeit des Kindes.
+- 3. von der Staatsbürgerschaftsevidenzstelle jede ihr bekannt werdende Änderung der Staatsangehörigkeit des Kindes.
 (2) Der Personenstandsbehörde, die das Ehebuch führt, sind mitzuteilen:
 - 1. vom Bundesminister für Justiz die Anerkennung einer ausländischen Entscheidung, durch die die Ehe geschieden, aufgehoben, für nichtig erklärt oder durch die das Bestehen oder Nichtbestehen der Ehe festgestellt worden ist;
 - 2. vom Gericht eine Entscheidung, durch die die Ehe geschieden, aufgehoben, für nichtig erklärt oder durch die das Bestehen oder Nichtbestehen der Ehe festgestellt worden ist;
@@ -352,10 +355,11 @@ Zu § 49
 § 30. Bei der Beglaubigung einer Urkunde durch die Bezirksverwaltungsbehörde oder der Überbeglaubigung durch den Landeshauptmann ist die Echtheit der Unterschrift und des Amtssiegels der Behörde, die die Urkunde ausgestellt oder beglaubigt hat, sowie die Eigenschaft des Unterzeichners zu bestätigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12060834","since":"1984-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR12062497","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 Zu § 53
-§ 31. Der Standesbeamte hat für die Beurkundung und Beglaubigung von Erklärungen nach § 53 Abs. 1 Z 1 bis 5 des Gesetzes und für die Beurkundung von Erklärungen nach § 53 Abs. 2 des Gesetzes Vordrucke nach den Anlagen 13 bis 18 dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.) zu verwenden.
+§ 31. (1) Ist eine Erklärung nach § 53 Abs. 1 Z 1 bis 6 des Gesetzes in ein Personenstandsbuch einzutragen, hat der Erklärende, wenn er dazu in der Lage ist, die für die Eintragung benötigten Urkunden und sonstigen Nachweise vorzulegen.
+(2) Der Standesbeamte hat für die Beurkundung und Beglaubigung von Erklärungen nach der in Abs. 1 angeführten Bestimmung Vordrucke nach den Anlagen 13 bis 18 dieser Verordnung zu verwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12060835","since":"1984-01-01"} -->
@@ -380,7 +384,7 @@ Zu § 55
 §34. Diese Verordnung tritt mit 1.Jänner 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12060838","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 1","id":"NOR12062498","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 Anlage 1
 --------
@@ -464,7 +468,7 @@ Anlage 8a
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12060850","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 9","id":"NOR12062499","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 Anlage 9
 --------
@@ -482,6 +486,13 @@ Anlage 9a
 
 Anlage 10
 ---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 10a
+<!-- {"label":"Anl. 10a","id":"NOR12062504","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+
+Anlage 10a
+----------
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 11
@@ -506,11 +517,10 @@ Anlage 12
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR12060856","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 13","id":"NOR12062500","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
-Anlage 13
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Anlage 13**
+(Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 14
 <!-- {"label":"Anl. 14","id":"NOR12060857","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
@@ -527,21 +537,21 @@ Anlage 15
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR12060859","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 16","id":"NOR12062501","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 Anlage 16
 ---------
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR12060860","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 17","id":"NOR12062502","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 Anlage 17
 ---------
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 18
-<!-- {"label":"Anl. 18","id":"NOR12060861","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 18","id":"NOR12062503","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
 
 Anlage 18
 ---------
