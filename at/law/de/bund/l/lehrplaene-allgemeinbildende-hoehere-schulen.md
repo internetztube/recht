@@ -12,6 +12,11 @@ language_status: "official"
 
 # Lehrpläne – allgemeinbildende höhere Schulen
 
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR40072820","since":"1993-09-01"} -->
+
+§ 2. (Anm.: aufgehoben durch BGBl. Nr. 555/1993)
+
 ## Art. 3 § 1
 <!-- {"label":"Art. 3 § 1","id":"NOR40070506","since":"1985-09-01"} -->
 
