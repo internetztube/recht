@@ -118,7 +118,7 @@ language_status: "official"
 - 4. der Vergewaltigung (§ 201 StGB), der geschlechtlichen Nötigung (§ 202 StGB), der Schändung (§ 205 StGB) und der Unzucht mit Unmündigen (§ 207 StGB),
 - 5. des Landfriedensbruches und des Landzwanges (§§ 274 und 275 StGB),
 - 6. des Mißbrauches der Amtsgewalt (§ 302 StGB) und
-- 7. des § 12 des Suchtgiftgesetzes 1951,
+- 7. des § 28 Abs. 2 bis 4 des Suchtmittelgesetzes,
 sonst dem Einzelrichter.
 (3) Als Rechtsmittelgerichte und in den in den §§ 260 Abs. 3, 357, 410 Abs. 1 und 495 vorgesehenen Fällen eines außerhalb der Hauptverhandlung im schöffengerichtlichen Verfahren zu fassenden Beschlusses entscheiden die Gerichtshöfe erster Instanz durch einen Senat von drei Richtern, von denen einer den Vorsitz führt; in allen anderen Fällen einer solchen Beschlußfassung steht die Entscheidung dem Vorsitzenden allein zu.
 (4) Die Schöffen üben das Richteramt in der Hauptverhandlung in vollem Umfang aus. Soweit nichts anderes bestimmt ist, sind die für Richter geltenden Vorschriften auch auf sie anzuwenden.
@@ -1488,6 +1488,7 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 - 2. das Gelöbnis, keinen Versuch zu unternehmen, die Untersuchung zu vereiteln;
 - 3. die Weisung, an einem bestimmten Ort, bei einer bestimmten Familie zu wohnen, eine bestimmte Wohnung, bestimmte Orte oder einen bestimmten Umgang zu meiden, sich alkoholischer Getränke oder anderer berauschender Mittel zu enthalten oder einer geregelten Arbeit nachzugehen;
 - 4. die Weisung, jeden Wechsel des Aufenthaltsortes anzuzeigen oder sich in bestimmten Zeitabständen bei Gericht oder einer anderen Stelle zu melden;
+- 4a. mit der Zustimmung des Beschuldigten die Weisung, sich einer Entwöhnungsbehandlung, sonst einer medizinischen Behandlung oder einer Psychotherapie (§ 51 Abs. 3 StGB) oder einer gesundheitsbezogenen Maßnahme (§ 11 Abs. 2 des Suchtmittelgesetzes) zu unterziehen;
 - 5. die vorübergehende Abnahme der Reisepapiere;
 - 6. die vorübergehende Abnahme der zur Führung eines Fahrzeuges nötigen Papiere;
 - 7. die Leistung einer Sicherheit nach den §§ 190 bis 192;
