@@ -43,12 +43,12 @@ language_status: "official"
 § 5. Eine im besonderen Teil des Tarifes vorgesehene Verwaltungsabgabe ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die abgabenpflichtige Amtshandlung jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12060867","since":"1983-03-01"} -->
+<!-- {"label":"§ 6","id":"NOR12067182","since":"1999-07-01","amended_by":"BGBl. II Nr. 226/1999"} -->
 
 **III. Art der Einhebung der Verwaltungsabgaben**
 **bei den Bundesbehörden**
-§ 6. (1) Die Verwaltungsabgaben sind bei den Bundesbehörden von der Partei in Stempelmarken im Sinne des Stempelmarkengesetzes, BGBl. Nr. 24/1964, in bar oder durch Einzahlung mit Erlagschein zu entrichten.
-(2) Die Stempelmarken sind von der Behörde als Nachweis der Entrichtung der Verwaltungsabgabe auf den bei der Behörde verbleibenden Geschäftsstücken (amtlichen Aufzeichnungen) über die Verleihung der Berechtigung oder über die sonstige Amtshandlung, die den Anlaß zur Entrichtung der Verwaltungsabgaben gegeben hat, oder falls ein solches Schriftstück nicht in Betracht kommt, in dem über die betreffende Amtshandlung geführten Vormerk aufzukleben und sodann durch amtliche Überstempelung mit dem Amtssiegel oder einer Stampiglie so zu entwerten, daß der Aufdruck zum Teil auf dem farbigen Feld der Stempelmarke und zum Teil auf dem die Marke tragenden Papier ersichtlich wird; die Entrichtung in bar oder durch Erlagschein ist in sonstiger geeigneter Weise zu vermerken.
+§ 6. (1) Die Verwaltungsabgaben sind bei den Bundesbehörden von der Partei in Stempelmarken im Sinne des Stempelmarkengesetzes, BGBl. Nr. 24/1964, in bar, durch Einzahlung mit Erlagschein oder nach Maßgabe der technisch-organisatorischen Voraussetzungen mittels Eurochequekarte mit Bankomatfunktion oder Kreditkarte zu entrichten.
+(2) Die Stempelmarken sind von der Behörde als Nachweis der Entrichtung der Verwaltungsabgabe auf den bei der Behörde verbleibenden Geschäftsstücken (amtlichen Aufzeichnungen) über die Verleihung der Berechtigung oder über die sonstige Amtshandlung, die den Anlaß zur Entrichtung der Verwaltungsabgaben gegeben hat, oder falls ein solches Schriftstück nicht in Betracht kommt, in dem über die betreffende Amtshandlung geführten Vormerk aufzukleben und sodann durch amtliche Überstempelung mit dem Amtssiegel oder einer Stampiglie so zu entwerten, daß der Aufdruck zum Teil auf dem farbigen Feld der Stempelmarke und zum Teil auf dem die Marke tragenden Papier ersichtlich wird; die Entrichtung in bar, durch Erlagschein, mittels Eurochequekarte mit Bankomatfunktion oder Kreditkarte ist in sonstiger geeigneter Weise zu vermerken.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12066187","since":"1997-11-01","amended_by":"BGBl. II Nr. 319/1997"} -->
