@@ -1,0 +1,23 @@
+---
+title: "ADR - Widerruf von zwei Vereinbarungen"
+short: "ADR - Widerruf von zwei Vereinbarungen"
+type: "kundmachungen"
+first_published: "BGBl. Nr. 337/1994"
+source_id: "10012386"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# ADR - Widerruf von zwei Vereinbarungen
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12155050","since":"1994-05-06"} -->
+
+Die Vereinbarungen zwischen dem Bundesminister für Verkehr der Bundesrepublik Deutschland und dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich
+- 1. nach Rn. 2010 des ADR über die Beförderung von Natriumhydrid und Natriumhydrid in Suspension (BGBl. Nr. 7/1987) und
+- 2. nach Rn. 2010 des ADR betreffend die Beförderung von Titandisulfid als Stoff der Klasse 4.2 (BGBl. Nr. 539/1989 idF BGBl. Nr. 189/1992)
+sind auf Grund der mit 1. Jänner 1993 in Kraft getretenen Änderungen der Anlage A und B des Europäischen Übereinkommens über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) *1) obsolet und nach Herstellung des beiderseitigen Einvernehmens mit diesem Tag widerrufen worden.
+---------------------------------------------------------------------
+*1) Kundgemacht in BGBl. Nr. 164/1993
