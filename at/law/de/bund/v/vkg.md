@@ -162,12 +162,15 @@ Sonderbestimmungen für Bedienstete des öffentlichen Dienstes
 - 2. in § 1 Abs. 1 Z 4 angeführten Dienstverhältnis,
 - 3. Dienstverhältnis gemäß § 1 Abs. 2 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
 stehen, gelten die Abweichungen der folgenden Absätze.
-(2) § 2 Abs. 3 ist nicht anzuwenden.
-(3) § 3 Abs. 5 ist nicht anzuwenden. Wird der gemeinsame Haushalt des Vaters mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes durch den Vater beendet, so endet der Karenzurlaub nach diesem Bundesgesetz. Der Bedienstete gilt ab diesem Zeitpunkt bis zum Ende des ursprünglich nach diesem Bundesgesetz gewährten Karenzurlaubes als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat der Bedienstete vorzeitig den Dienst anzutreten.
-(4) § 6 Abs. 2 gilt mit der Maßgabe, daß an die Stelle des Zitates ,§ 3 Abs. 5' das Zitat ,§ 10 Abs. 3 zweiter Satz' tritt.
-(5) Statt § 6 Abs. 4 sind die §§ 20 bis 23 MSchG anzuwenden.
-(6) § 8 ist auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
-(7) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) und Klassenlehrer nicht anzuwenden. Die übrigen Bestimmungen des § 8 sind auf diese Beamten mit folgenden Abweichungen anzuwenden:
+(2) § 7b Abs. 2 ist nicht anzuwenden.
+(2a) § 2 Abs. 5 letzter Satz und § 5 Abs. 3 letzter Satz ist mit der Maßgabe anzuwenden, daß ein Karenzurlaub gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(2b) Lehrer können einen aufgeschobenen Karenzurlaub nicht in den letzten vier Monaten des Schuljahres in Anspruch nehmen.
+(3) § 2 Abs. 8 ist nicht anzuwenden. Wird der gemeinsame Haushalt des Vaters mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes durch den Vater beendet, so endet der Karenzurlaub nach diesem Bundesgesetz. Der Bedienstete gilt ab diesem Zeitpunkt bis zum Ende des ursprünglich nach diesem Bundesgesetz gewährten Karenzurlaubes als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat der Bedienstete vorzeitig den Dienst anzutreten.
+(3a) § 4 ist mit der Maßgabe anzuwenden, daß der Beamte den aufgeschobenen Karenzurlaub zu dem von ihm gewünschten Zeitpunkt in Anspruch nehmen kann.
+(4) § 4 Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985), Klassenlehrer, Richteramtsanwärter und Richter nicht anzuwenden.
+(5) Statt § 7 Abs. 3 sind die §§ 20 bis 23 MSchG anzuwenden.
+(6) §§ 8 und 8a ist (Anm.: richtig: sind) auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
+(7) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) und Klassenlehrer nicht anzuwenden. Die übrigen Bestimmungen des § 8 sowie § 8a sind auf diese Beamten mit folgenden Abweichungen anzuwenden:
 - 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß einer Herabsetzung bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung) zulässig.
 - 2. Das Ausmaß der Herabsetzung ist so festzulegen, daß die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung) ein ganzzahliges Stundenausmaß (bei Lehrern ganze Unterrichtsstunden) umfaßt. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung)
   - a) darf nicht unter der Hälfte der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung) und
@@ -183,11 +186,11 @@ liegen.
 - 8. Auf Landeslehrer, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 44c Abs. 2 LDG 1984 anzuwenden.
 (8) Lassen bei den in Abs. 7 angeführten Beamten die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrern an Unterrichtsstunden) nicht zu, so ist es soweit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
 (9) Ein im Abs. 7 angeführter Beamter kann über die für ihn maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrern ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrer nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
-(10) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Richteramtsanwärter und Richter nicht anzuwenden. Die übrigen Bestimmungen des § 8 sind auf Richteramtsanwärter und Richter mit folgenden Abweichungen anzuwenden:
+(10) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Richteramtsanwärter und Richter nicht anzuwenden. Die übrigen Bestimmungen des (Anm.: richtig: der) §§ 8 und 8a sind auf Richteramtsanwärter und Richter mit folgenden Abweichungen anzuwenden:
 - 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes auf die Hälfte zu verstehen.
 - 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
 RDG.
-(11) § 8 ist auf die übrigen von Abs. 6, 7 und 8a nicht erfaßten Bediensteten mit der Maßgabe anzuwenden, daß
+(11) §§ 8 und 8a ist (Anm.: richtig: sind) auf die übrigen von Abs. 6, 7 und 8a nicht erfaßten Bediensteten mit der Maßgabe anzuwenden, daß
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn der Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
 - 2. im § 8 Abs. 10 die Verweisung auf die §§ 10 Abs. 3 bis 7, 12 Abs. 2 und 4 und 13 MSchG mit den Änderungen anzuwenden sind, die sich aus den §§ 20 bis 22 MSchG ergeben.
 
