@@ -1530,13 +1530,14 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40022168","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 191c","id":"NOR40052490","since":"2004-06-22","amended_by":"BGBl. I Nr. 62/2004"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
 (3) Die §§ 5b und 165a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 sind auf Verträge, die vor dem 1. Jänner 1997 geschlossen worden sind, nicht anzuwenden.
 (4) § 178g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2001 tritt mit 1. September 2001 in Kraft.
 (5) Die §§ 39a, 178g und 191c in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
+(6) § 165a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2004 tritt mit 1. Oktober 2004 in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge, die vor diesem Zeitpunkt abgeschlossen wurden, nicht anzuwenden.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
