@@ -468,13 +468,14 @@ zu übermitteln.
 § 34. Durch dieses Bundesgesetz werden die Richtlinie 1996/62/EG des Rates vom 27. September 1996 über die Beurteilung und Kontrolle der Luftqualität, die Richtlinie 1999/30/EG des Rates vom 22. April 1999 über Grenzwerte für Schwefeldioxid, Stickstoffdioxid und Stickstoffoxide, Partikel und Blei in der Luft und die Richtlinie 2000/69/EG des Europäischen Parlaments und des Rates vom 16. November 2000 über Grenzwerte für Benzol und Kohlenmonoxid in der Luft umgesetzt.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40019229","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+<!-- {"label":"Art. 7","id":"NOR40029461","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Artikel VII**
 **Inkrafttreten**
 (1) Sofern Abs. 2 nicht anderes bestimmt, tritt dieses Bundesgesetz sechs Monate nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 8 des Artikels I dieses Bundesgesetzes tritt hinsichtlich des Immissionsgrenzwertes für Benzol der Anlage 1 am 1. Jänner 2000 und hinsichtlich der Anlage 2 am 1. Jänner 2003 in Kraft.
 (3) Der Immissionsgrenzwert für Schwebestaub gemäß Anlage 1 tritt am 31. Dezember 2004 außer Kraft.
+(3a) § 17 Abs. 2 und 4 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, tritt mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. Die zum In-Kraft-Tretens-Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen.
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden, sie dürfen frühestens mit dem Geltungsbeginn dieses Bundesgesetzes in Kraft gesetzt werden.
 
 ## Anl. 1

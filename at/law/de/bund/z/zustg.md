@@ -13,13 +13,13 @@ language_status: "official"
 # Zustellgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40023991","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40029426","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Zustellung der von Gerichten und Verwaltungsbehörden in Vollziehung der Gesetze zu übermittelnden Schriftstücke sowie die durch sie vorzunehmende Zustellung von Schriftstücken ausländischer Behörden.
-(2) Soweit die Verfahrensvorschriften vorsehen, daß Erledigungen auch telegraphisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden können, gelten solche Übermittlungen als Zustellung. Außer den §§ 24 und 26a sowie 28 bis 30 gelten für solche Übermittlungen die §§ 4, 6, 7, 8, 8a, 9 und 13, für die telegrafische Übermittlung auch § 18 sinngemäß.
+(2) Soweit die Verfahrensvorschriften vorsehen, daß Erledigungen auch telegraphisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden können, gelten solche Übermittlungen als Zustellung. Außer den §§ 17a, 24 und 26a sowie 28 bis 30 gelten für solche Übermittlungen die §§ 4, 6, 7, 8, 8a, 9 und 13, für die telegrafische Übermittlung auch § 18 sinngemäß.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 158/1998)
 
 ## § 2
@@ -159,6 +159,14 @@ Zustellung durch Organe der Post
 (3) Die hinterlegte Sendung ist mindestens zwei Wochen zur Abholung bereitzuhalten. Der Lauf dieser Frist beginnt mit dem Tag, an dem die Sendung erstmals zur Abholung bereitgehalten wird. Hinterlegte Sendungen gelten mit dem ersten Tag dieser Frist als zugestellt. Sie gelten nicht als zugestellt, wenn sich ergibt, daß der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung an dem der Rückkehr an die Abgabestelle folgenden Tag innerhalb der Abholfrist wirksam, an dem die hinterlegte Sendung behoben werden könnte.
 (4) Die im Wege der Hinterlegung vorgenommene Zustellung ist auch dann gültig, wenn die im Abs. 2 oder die im § 21 Abs. 2 genannte Verständigung beschädigt oder entfernt wurde.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40029427","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+
+**Elektronische Bereithaltung**
+§ 17a. (1) Soweit schriftliche Erledigungen im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden können, kann die Behörde den Empfänger an dieser Adresse auffordern, die zuzustellende Sendung an einer von der Behörde betriebenen technischen Einrichtung abzuholen. Die Bereithaltung der zuzustellenden Sendung an der genannten Einrichtung entspricht der Hinterlegung. § 17 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 gilt sinngemäß.
+(2) Abs. 1 gilt nicht, wenn der Behörde eine Mitteilung zugegangen ist, dass der Empfänger unter seiner elektronischen Adresse nicht erreichbar ist.
+(3) Die Zustellung gilt, abgesehen von den sich aus § 17 Abs. 3 ergebenden Fällen, auch dann als nicht bewirkt, wenn der Empfänger innerhalb der Abholfrist glaubhaft macht, dass ihm die Abholung aus technischen Gründen unmöglich oder unzumutbar ist.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12060679","since":"1983-03-01"} -->
 
@@ -257,8 +265,9 @@ Die Ausfolgung ist von der Behörde (Dienststelle) zu beurkunden. § 22 Abs. 2 u
 § 29. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40023995","since":"2001-11-28","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 30","id":"NOR40029428","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Inkrafttreten**
 § 30. (1) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 1 Abs. 2, 2a samt Überschrift, 7 samt Überschrift, die Überschrift vor § 8a, die §§ 8a, 9, 10, 24 samt Überschrift, 26 Abs. 2 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. § 1 Abs. 3, § 1a und die Überschrift zu § 10 treten mit Ablauf des 31. Dezember 1998 außer Kraft.
 (2) § 1 Abs. 2 letzter Satz, § 2a Abs. 2, § 11 Abs. 3 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft.
+(3) § 1 Abs. 2 letzter Satz und § 17a samt Überschrift in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Gesetzes folgenden Tag, in Kraft.

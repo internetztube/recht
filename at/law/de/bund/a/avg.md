@@ -99,7 +99,7 @@ language_status: "official"
 § 12. Die Vorschriften dieses Bundesgesetzes über die Beteiligten sind auch auf deren gesetzliche Vertreter und Bevollmächtigte zu beziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40024008","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40029409","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **3. Abschnitt: Verkehr zwischen Behörden und Beteiligten**
 **Anbringen**
@@ -107,10 +107,12 @@ language_status: "official"
 (2) Rechtsmittel und Anbringen, die an eine Frist gebunden sind oder durch die der Lauf einer Frist bestimmt wird, sind schriftlich einzubringen.
 (3) Mängel schriftlicher Anbringen ermächtigen die Behörde nicht zur Zurückweisung. Die Behörde hat vielmehr von Amts wegen unverzüglich deren Behebung zu veranlassen und kann dem Einschreiter die Behebung des Mangels mit der Wirkung auftragen, daß das Anbringen nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden, angemessenen Frist zurückgewiesen wird. Wird der Mangel rechtzeitig behoben, so gilt das Anbringen als ursprünglich richtig eingebracht.
 (4) Weist ein schriftliches Anbringen keine eigenhändige und urschriftliche Unterschrift auf, so kann die Behörde, wenn sie Zweifel darüber hat, ob das Anbringen von der darin genannten Person stammt, eine Bestätigung durch ein schriftliches Anbringen mit eigenhändiger und urschriftlicher Unterschrift auftragen, und zwar mit der Wirkung, daß das Anbringen nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden, angemessenen Frist nicht mehr behandelt wird. Mit gleicher Wirkung kann auch die schriftliche Bestätigung eines mündlichen oder telephonischen Anbringens aufgetragen werden.
+(4a) Zum Zweck der eindeutigen Identifikation von Verfahrensbeteiligten im elektronischen Verkehr mit der Behörde darf diese die ZMR-Zahl (§ 16 Abs. 4 des Meldegesetzes 1991, BGBl. Nr. 9/1992) als Ausgangsbasis für eine verwaltungsbereichsspezifisch unterschiedliche, abgeleitete und verschlüsselte Personenkennzeichnung verwenden. Die ZMR-Zahl darf auch auf den im elektronischen Verwaltungssystem für die Sozialversicherung (ELSY, § 31a Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955) verwendeten Chipkarten als Ausgangszahl für die eindeutige Identifikation des Karteninhabers bei der Anwendung der elektronischen Signatur und der Verschlüsselung gespeichert werden. Die ZMR-Zahl darf von der Behörde anlässlich der elektronischen Identifikation nicht aufgezeichnet werden.
 (5) Zur Entgegennahme mündlicher oder telefonischer Anbringen ist die Behörde, außer bei Gefahr im Verzug, nur während der für den Parteienverkehr bestimmten Zeit, zur Entgegennahme schriftlicher Anbringen nur während der Amtsstunden verpflichtet. Die Amtsstunden und die für den Parteienverkehr bestimmte Zeit sind bei der Behörde durch Anschlag kundzumachen. Anbringen, die mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise binnen offener Frist eingebracht werden und außerhalb der Amtsstunden bei der Behörde einlangen, gelten als rechtzeitig eingebracht. Behördliche Entscheidungsfristen beginnen jedoch erst mit dem Wiederbeginn der Amtsstunden zu laufen.
 (6) Die Behörde ist nicht verpflichtet, Anbringen, die sich auf keine bestimmte Angelegenheit beziehen, in Verhandlung zu nehmen.
 (7) Anbringen können in jeder Lage des Verfahrens zurückgezogen werden.
 (8) Der verfahrenseinleitende Antrag kann in jeder Lage des Verfahrens geändert werden. Durch die Antragsänderung darf die Sache ihrem Wesen nach nicht geändert und die sachliche und örtliche Zuständigkeit nicht berührt werden.
+(9) Die Behörde kann Anbringen und andere das Verfahren betreffende Unterlagen mit automationsunterstützter Datenverarbeitung erfassen. Diese Erfassung beeinträchtigt nicht die Beweiskraft, sofern sichergestellt ist, dass die so erfassten Unterlagen nachträglich nicht verändert werden können.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12063000","since":"1991-02-01"} -->
@@ -119,7 +121,7 @@ language_status: "official"
 § 13a. Die Behörde hat Personen, die nicht durch berufsmäßige Parteienvertreter vertreten sind, die zur Vornahme ihrer Verfahrenshandlungen nötigen Anleitungen in der Regel mündlich zu geben und sie über die mit diesen Handlungen oder Unterlassungen unmittelbar verbundenen Rechtsfolgen zu belehren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12066788","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40029410","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Niederschriften**
 § 14. (1) Mündliche Anbringen von Beteiligten sind erforderlichenfalls ihrem wesentlichen Inhalt nach in einer Niederschrift festzuhalten. Niederschriften über Verhandlungen (Verhandlungsschriften) sind derart abzufassen, daß bei Weglassung alles nicht zur Sache Gehörigen der Verlauf und Inhalt der Verhandlung richtig und verständlich wiedergegeben wird.
@@ -132,6 +134,7 @@ language_status: "official"
 (5) Die Niederschrift ist von den beigezogenen Personen durch Beisetzung ihrer eigenhändigen Unterschrift zu bestätigen; dies ist nicht erforderlich, wenn der Amtshandlung mehr als 20 Personen beigezogen worden sind. Unterbleibt die Unterfertigung der Niederschrift durch eine beigezogene Person, so ist dies unter Angabe des dafür maßgebenden Grundes in der Niederschrift festzuhalten.
 (6) Den beigezogenen Personen ist auf Verlangen eine Ausfertigung der Niederschrift auszufolgen oder zuzustellen.
 (7) Die Niederschrift oder Teile davon können unter Verwendung eines technischen Hilfsmittels oder in Kurzschrift aufgenommen werden. Die Angaben gemäß Abs. 2, die Feststellung, daß für die übrigen Teile der Niederschrift ein technisches Hilfsmittel verwendet wird, und die Tatsache der Verkündung eines mündlichen Bescheides sind in Vollschrift festzuhalten. Die Aufzeichnung und die in Kurzschrift aufgenommenen Teile der Niederschrift sind unverzüglich in Vollschrift zu übertragen. Die beigezogenen Personen können bis zum Schluß der Amtshandlung die Zustellung einer Ausfertigung der Übertragung verlangen und binnen zwei Wochen ab Zustellung Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung erheben. Wird eine solche Zustellung beantragt, so darf die Aufzeichnung frühestens einen Monat nach Ablauf der Einwendungsfrist, ansonsten frühestens einen Monat nach erfolgter Übertragung gelöscht werden.
+(8) Niederschriften, die mittels automationsunterstützter Datenverarbeitung, insbesondere unter Einsatz von Textverarbeitungsprogrammen, erstellt worden sind, bedürfen nicht der Unterschrift des Leiters der Amtshandlung und der beigezogenen Personen, wenn sichergestellt ist, dass auf andere Weise festgestellt werden kann, dass der Leiter der Amtshandlung den Inhalt der Niederschrift bestätigt hat. Es gilt Abs. 3 letzter Halbsatz.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12063002","since":"1991-02-01"} -->
@@ -146,10 +149,10 @@ language_status: "official"
 (2) Der Inhalt des Aktenvermerks ist vom Amtsorgan durch Beisetzung von Datum und Unterschrift zu bestätigen. Vom Erfordernis der Unterschrift kann jedoch abgesehen werden, wenn sichergestellt ist, dass das Amtsorgan auf andere Weise festgestellt werden kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12063004","since":"1991-02-01"} -->
+<!-- {"label":"§ 17","id":"NOR40029411","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Akteneinsicht**
-§ 17. (1) Die Behörde hat, sofern die Verwaltungsvorschriften nicht anderes bestimmen, den Parteien Einsicht in die ihre Sache betreffenden Akten oder Aktenteile zu gestatten; die Parteien können sich davon an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf ihre Kosten Kopien anfertigen lassen.
+§ 17. (1) Die Behörde hat, sofern die Verwaltungsvorschriften nicht anderes bestimmen, den Parteien Einsicht in die ihre Sache betreffenden Akten oder Aktenteile zu gestatten; die Parteien können sich davon an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf ihre Kosten Kopien anfertigen lassen. Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht auch im Wege der automationsunterstützten Datenverarbeitung gestattet werden.
 (2) Allen an einem Verfahren beteiligten Parteien muß auf Verlangen die Akteneinsicht in gleichem Umfang gewährt werden.
 (3) Von der Akteneinsicht sind Aktenbestandteile ausgenommen, insoweit deren Einsichtnahme eine Schädigung berechtigter Interessen einer Partei oder dritter Personen oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde.
 (4) Gegen die Verweigerung der Akteneinsicht ist kein Rechtsmittel zulässig.
@@ -299,10 +302,11 @@ language_status: "official"
 (2) Erachtet die Behörde die noch nicht ergangene Vorabentscheidung für ihre Entscheidung in der Sache als nicht mehr erforderlich, so hat sie ihren Antrag unverzüglich zurückzuziehen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12066795","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 39","id":"NOR40029414","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 39. (1) Für die Durchführung des Ermittlungsverfahrens sind die Verwaltungsvorschriften maßgebend.
 (2) Soweit die Verwaltungsvorschriften hierüber keine Anordnungen enthalten, hat die Behörde von Amts wegen vorzugehen und unter Beobachtung der in diesem Teil enthaltenen Vorschriften den Gang des Ermittlungsverfahrens zu bestimmen. Sie kann insbesondere von Amts wegen oder auf Antrag eine mündliche Verhandlung durchführen und mehrere Verwaltungssachen zur gemeinsamen Verhandlung und Entscheidung verbinden oder sie wieder trennen. Die Behörde hat sich bei allen diesen Verfahrensanordnungen von Rücksichten auf möglichste Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis leiten zu lassen.
+(2a) Sind nach den Verwaltungsvorschriften für ein Vorhaben mehrere Bewilligungen, Genehmigungen oder bescheidmäßige Feststellungen erforderlich und werden diese unter einem beantragt, so hat die Behörde die Verfahren zur gemeinsamen Verhandlung und Entscheidung zu verbinden und mit den von anderen Behörden geführten Verfahren zu koordinieren. Eine getrennte Verfahrensführung ist zulässig, wenn diese im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 (3) Wenn die Sache zur Entscheidung reif ist, kann die Behörde das Ermittlungsverfahren für geschlossen erklären. Neue Tatsachen und Beweismittel sind von der Behörde nur zu berücksichtigen, wenn sie allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens eine anderslautende Entscheidung der Sache herbeiführen könnten.
 
 ## § 39a
@@ -313,10 +317,10 @@ language_status: "official"
 (2) Als Dolmetscher im Sinne dieses Bundesgesetzes gelten auch die Übersetzer.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12067230","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"§ 40","id":"NOR40029415","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Mündliche Verhandlung**
-§ 40. (1) Mündliche Verhandlungen sind unter Zuziehung aller bekannten Beteiligten sowie der erforderlichen Zeugen und Sachverständigen vorzunehmen und, sofern sie mit einem Augenschein verbunden sind, womöglich an Ort und Stelle, sonst am Sitz der Behörde oder an dem Ort abzuhalten, der nach der Sachlage am zweckmäßigsten erscheint. Bei der Auswahl des Verhandlungsortes ist, sofern die mündliche Verhandlung nicht mit einem Augenschein verbunden ist, darauf zu achten, daß dieser für körperbehinderte Beteiligte gefahrlos und tunlichst ohne fremde Hilfe zugänglich ist.
+§ 40. (1) Mündliche Verhandlungen sind unter Zuziehung aller bekannten Beteiligten sowie der erforderlichen Zeugen und Sachverständigen vorzunehmen und, sofern sie mit einem Augenschein verbunden sind, womöglich an Ort und Stelle, sonst am Sitz der Behörde oder an dem Ort abzuhalten, der nach der Sachlage am zweckmäßigsten erscheint. Bei der Auswahl des Verhandlungsortes ist, sofern die mündliche Verhandlung nicht mit einem Augenschein verbunden ist, darauf zu achten, daß dieser für körperbehinderte Beteiligte gefahrlos und tunlichst ohne fremde Hilfe zugänglich ist. In verbundenen Verfahren (§ 39 Abs. 2a) abzuhaltende mündliche Verhandlungen sind von der Behörde tunlichst gemeinsam durchzuführen.
 (2) Die Behörde hat darüber zu wachen, daß die Vornahme eines Augenscheins nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht werde.
 
 ## § 41
@@ -541,6 +545,11 @@ language_status: "official"
 (2) Bescheide sind zu begründen, wenn dem Standpunkt der Partei nicht vollinhaltlich Rechnung getragen oder über Einwendungen oder Anträge von Beteiligten abgesprochen wird.
 (3) Im übrigen gilt auch für Bescheide § 18 Abs. 4.
 
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR40029416","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+
+§ 58a. In verbundenen Verfahren (§ 39 Abs. 2a) hat die Behörde über die nach den Verwaltungsvorschriften erforderlichen Bewilligungen oder Genehmigungen in einem Bescheid zu entscheiden. Der Spruch des Bescheides ist nach den jeweils angewendeten Verwaltungsvorschriften in Spruchpunkte zu gliedern. Die Behörde kann über einzelne oder mehrere Bewilligungen oder Genehmigungen gesondert absprechen, wenn dies zweckmäßig erscheint.
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12066814","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
@@ -621,14 +630,14 @@ language_status: "official"
 § 67. Der III. Teil gilt auch für die Bescheide der Berufungsbehörde, doch ist der Spruch auch dann zu begründen, wenn dem Berufungsantrag stattgegeben wird.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR12066820","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 67a","id":"NOR40029417","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **2. Abschnitt: Besondere Bestimmungen für das Verfahren vor den unabhängigen Verwaltungssenaten**
 **Zuständigkeit; Besetzung**
 § 67a. (1) Die unabhängigen Verwaltungssenate in den Ländern entscheiden:
 - 1. über Anträge und Berufungen in Angelegenheiten, die ihnen durch die Verwaltungsvorschriften zugewiesen sind;
 - 2. über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt zu sein, ausgenommen in Finanzstrafsachen des Bundes.
-Die unabhängigen Verwaltungssenate in den Ländern entscheiden durch Einzelmitglied; in den Angelegenheiten der Z 1 entscheiden sie, soweit gesetzlich nicht anderes bestimmt ist, durch Kammern, die aus drei Mitgliedern bestehen.
+Soweit gesetzlich nicht anderes bestimmt ist, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. In den Angelegenheiten der Z 1 entscheiden sie über Anträge, für deren Erledigung sie als erste Instanz oder gemäß § 73 Abs. 2 zuständig sind, und über Berufungen gegen Bescheide des Landeshauptmannes, der Landesregierung, einer sonstigen Behörde, deren Sprengel das gesamte Landesgebiet, soweit es sich nicht um das Gebiet des Landes Wien handelt, umfasst, oder eines Kollegialorgans durch Kammern, die aus drei Mitgliedern bestehen. Über Berufungen gegen verfahrensrechtliche Bescheide entscheiden sie durch Einzelmitglied.
 (2) Der unabhängige Bundesasylsenat ist oberste Instanz in Asylsachen. Soweit gesetzlich nicht anderes bestimmt ist, entscheidet er durch Einzelmitglied.
 
 ## § 67b
@@ -753,10 +762,10 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (4) Gegen die Ablehnung eines Antrages auf Wiedereinsetzung steht dem Antragsteller das Recht der Berufung an die im Instanzenzug übergeordnete Behörde, wenn aber in der Sache eine Berufung an den unabhängigen Verwaltungssenat vorgesehen ist, an diesen zu. Gegen die Bewilligung der Wiedereinsetzung ist kein Rechtsmittel zulässig.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12066829","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 73","id":"NOR40029419","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **4. Abschnitt: Entscheidungspflicht**
-§ 73. (1) Die Behörden sind verpflichtet, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, über Anträge von Parteien (§ 8) und Berufungen ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen den Bescheid zu erlassen.
+§ 73. (1) Die Behörden sind verpflichtet, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, über Anträge von Parteien (§ 8) und Berufungen ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen den Bescheid zu erlassen. Sofern sich in verbundenen Verfahren (§ 39 Abs. 2a) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
 (2) Wird der Bescheid nicht innerhalb der Entscheidungsfrist erlassen, so geht auf schriftlichen Antrag der Partei die Zuständigkeit zur Entscheidung auf die sachlich in Betracht kommende Oberbehörde, wenn aber gegen den Bescheid Berufung an den unabhängigen Verwaltungssenat erhoben werden könnte, auf diesen über (Devolutionsantrag). Der Devolutionsantrag ist bei der Oberbehörde (beim unabhängigen Verwaltungssenat) einzubringen. Er ist abzuweisen, wenn die Verzögerung nicht auf ein überwiegendes Verschulden der Behörde zurückzuführen ist.
 (3) Für die Oberbehörde (den unabhängigen Verwaltungssenat) beginnt die Entscheidungsfrist mit dem Tag des Einlangens des Devolutionsantrages zu laufen.
 
@@ -849,7 +858,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 81. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 78 ist die Bundesregierung betraut. Mit der Vollziehung des § 78 ist, unbeschadet der Zuständigkeit der Bundesregierung zur Erlassung von Verordnungen auf Grund des § 78 Abs. 2, der Bundesminister für Finanzen betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40024018","since":"2001-11-28","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 82","id":"NOR40029420","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -862,6 +871,10 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (8) In am 1. Jänner 1999 anhängigen Verfahren gilt § 44f mit der Maßgabe, daß die Behörde ein Schriftstück an mehr als 100 Personen auch dann durch Edikt zustellen kann, wenn diese persönlich verständigt worden sind, daß die Kundmachungen und Zustellungen im Verfahren künftig durch Edikt vorgenommen werden können.
 (9) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 tritt mit 1. Juni 2000 in Kraft.
 (10) § 13 Abs. 5, § 16 Abs. 2 letzter Satz, § 18 Abs. 3 letzter Satz, § 34 Abs. 2, § 35, § 51b Z 1 letzter Satz und Z 2 zweiter Satz, § 53a Abs. 2 erster und letzter Satz, § 67d, § 76 Abs. 4 und § 79a Abs. 4 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft.
+(11) Für den Übergang zu der durch das Verwaltungsreformgesetz 2001, BGBl. I Nr. 65/2002, geschaffenen Rechtslage gilt:
+- 1. § 13 Abs. 4a und 9, § 14 Abs. 8, § 17 Abs. 1 letzter Satz, § 39 Abs. 2a, § 40 Abs. 1 letzter Satz, § 58a, § 67a Abs. 1, § 73 Abs. 1 letzter Satz in der Fassung des Verwaltungsreformgesetzes 2001 treten mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzes folgenden Tag, in Kraft. Die §§ 39 Abs. 2a, 40 Abs. 1 letzter Satz, 58a und 73 Abs. 1 letzter Satz in der Fassung des Verwaltungsreformgesetzes 2001 sind auf Verfahren, die zum In-Kraft-Tretens-Zeitpunkt anhängig sind, nicht anzuwenden.
+- 2. § 67h in der Fassung des Verwaltungsreformgesetzes 2001 tritt mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des genannten Gesetzes folgenden Monatsersten, in Kraft. Er ist auf Verfahren, die zum In-Kraft-Tretens-Zeitpunkt anhängig sind, nicht anzuwenden.
+- 3. § 36 Abs. 2 in der Fassung des Verwaltungsreformgesetzes 2001 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Monatsersten, spätestens jedoch mit 1. November 2002 in Kraft.
 _____________________________________________________________________
 **Anmerkung zu Abs. 7**
 **Etwaige materielle Derogationen von Rechtsvorschriften**
@@ -872,10 +885,6 @@ I. Folgende Rechtsvorschriften des Bundes erscheinen seit dem 1. Jänner 1999 ga
 Eisenbahnenteignungsgesetz
 BGBl. Nr. 71/1954;
 § 12 Abs. 3, die Wortfolge “und ordnet, wenn es ihn zur Ausführung für geeignet erachtet, die Bau- und Enteignungsverhandlung (§ 11) an“;
-50.03.04
-Rohrleitungsgesetz
-BGBl. Nr. 411/1975
-§§ 18 Abs. 3, 19 Abs. 1 erster Satz, 23 zweiter und dritter Satz (alle §§: die Derogationswirkung ist mit 1. 4. 2002 aufgehoben, vgl. Art. 3 Z 9, 11 und 18, BGBl. I Nr. 151/2001);
 60.03.02/011
 Bundeseinigungsamt-Geschäftsordnung
 BGBl. Nr. 415/1987
@@ -892,18 +901,10 @@ BGBl. Nr. 223/1954
 Ausländerbeschäftigungsgesetz
 BGBl. Nr. 218/1975
 § 20 Abs. 7;
-67.01.03
-Kriegsopferversorgungsgesetz 1957
-BGBl. Nr. 152/1957
-§ 95 (die Derogationswirkung ist mit 1. 1. 2002 aufgehoben, vgl. Art. 1 Z 50, BGBl. I Nr. 70/2001);
-67.01.05
-Heeresversorgungsgesetz
-BGBl. Nr. 27/1964
-§ 90 (die Derogationswirkung ist mit 1. 1. 2002 aufgehoben, vgl. Art. 3 Z 32, BGBl. I Nr. 70/2001);
 80.02.02
 Forstgesetz 1975
 BGBl. Nr. 440/1975
-§ 19 Abs. 8;
+§ 19 Abs. 8 (die Derogationswirkung ist mit 1. 6. 2002 aufgehoben, vgl. Art. 1 Z 31, BGBl. I Nr. 59/2002);
 81.01.01
 Wasserrechtsgesetz 1959
 BGBl. Nr. 215/1959
@@ -911,15 +912,11 @@ BGBl. Nr. 215/1959
 82.02.24
 Gentechnikgesetz 1994
 BGBl. Nr. 510/1994;
-§§ 25, 28 Abs. 2, 39 Abs. 3, 39a Abs. 1, 41 Abs. 1, 43 Abs. 2;
+§§ 25, 28 Abs. 2, 39 Abs. 3, 39a Abs. 1, 41 Abs. 1, 43 Abs. 2 (die Derogationswirkung für die §§ 25 und 28 Abs. 2 ist mit 1. 7. 2002 aufgehoben, vgl. Art. I, BGBl. I Nr. 94/2002);
 83.01.09
 Luftreinhaltegesetz für Kesselanlagen
 BGBl. Nr. 380/1988
 § 4 Abs. 3 letzter Satz und Abs. 4;
-93.01.05
-Eisenbahngesetz 1957
-BGBl. Nr. 60/1957
-§ 33 vierter und fünfter Satz (mit Ablauf des 31. 3. 2002 außer Kraft getreten, vgl. Art. 2 Z 11, BGBl. I Nr. 151/2001)
 II. Folgende Rechtsvorschriften der Länder erscheinen seit dem 1. Jänner 1999 ganz oder teilweise derogiert.
 II.1. Burgenland:
 5060

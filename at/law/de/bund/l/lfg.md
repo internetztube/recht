@@ -1598,7 +1598,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12159884","since":"1999-07-10","amended_by":"BGBl. I Nr. 105/1999"} -->
+<!-- {"label":"§ 173","id":"NOR40029659","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 In- und Außerkrafttreten
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1610,6 +1610,7 @@ In- und Außerkrafttreten
 (7) Die §§ 7 Abs. 2, 12 samt Überschrift, 13 samt Überschrift, 16 Abs. 2 und 3, 18 samt Überschrift, 19 samt Überschrift, 20 Abs. 1, 132 Abs. 1, 137 samt Überschrift, 138 samt Überschrift, 140 Abs. 4, 140b Abs. 1, 141 Abs. 1a, 149 Abs. 1 und 169 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/1999 treten mit 1. Oktober 1999 in Kraft.
 (8) § 14 tritt mit Ablauf des 30. September 1999 außer Kraft.
 (9) Die gemäß der vor Ablauf des 30. September 1999 geltenden Rechtslage ausgestellten Zulassungsscheine verlieren mit Ablauf des 30. September 1999 ihre Gültigkeit und sind der Behörde, die sie ausgestellt hat, bis 30. November 1999 zurückzustellen.
+(10) § 67 Abs. 2, § 68 Abs. 2, § 70 Abs. 3, § 78 Abs. 3, § 80, § 99 Abs. 4, § 169 Abs. 1, § 170 Abs. 2 und § 170a in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. In diesem Zeitpunkt anhängige Verwaltungsverfahren sind nach den bisherigen Bestimmungen weiterzuführen.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12157757","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->

@@ -161,10 +161,12 @@ erlitten hat.
 § 20. Überwiegen die Milderungsgründe die Erschwerungsgründe beträchtlich oder ist der Beschuldigte ein Jugendlicher, so kann die Mindeststrafe bis zur Hälfte unterschritten werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12063104","since":"1991-02-01"} -->
+<!-- {"label":"§ 21","id":"NOR40029421","since":"2002-04-20"} -->
 
 **Absehen von der Strafe**
 § 21. (1) Die Behörde kann ohne weiteres Verfahren von der Verhängung einer Strafe absehen, wenn das Verschulden des Beschuldigten geringfügig ist und die Folgen der Übertretung unbedeutend sind. Sie kann den Beschuldigten jedoch gleichzeitig unter Hinweis auf die Rechtswidrigkeit seines Verhaltens mit Bescheid ermahnen, sofern dies erforderlich ist, um den Beschuldigten von weiteren strafbaren Handlungen gleicher Art abzuhalten.
+(1a) Die Behörde kann von der Einleitung und Durchführung eines Strafverfahrens absehen, wenn die Verfolgung aussichtslos erscheint oder der hiefür erforderliche Aufwand in einem Missverhältnis zum Grad und zur Bedeutung der in der Verwaltungsübertretung liegenden Verletzung öffentlicher Interessen steht.
+(1b) Unter den in Abs. 1 genannten Voraussetzungen können die Verwaltungsbehörden von der Erstattung einer Anzeige absehen.
 (2) Unter den in Abs. 1 angeführten Voraussetzungen können die Organe der öffentlichen Aufsicht von der Verhängung einer Organstrafverfügung oder von der Erstattung einer Anzeige absehen; sie können den Täter in solchen Fällen in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam machen.
 
 ## § 22
@@ -182,9 +184,9 @@ erlitten hat.
 § 23. Wegen einer Verwaltungsübertretung darf eine Strafe nur auf Grund eines nach diesem Bundesgesetz durchgeführten Verfahrens verhängt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12066836","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40029422","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 36 Abs. 2, 37 zweiter Satz, 39 Abs. 3, 41, 42, 44a bis 44g, 51, 51d, 57, 63 Abs. 1, 64 Abs. 2, 66 Abs. 2, 67a bis 67d, 68 Abs. 2 und 3, 75, 76a zweiter Satz, 78, 78a, 79, 79a, 80, 81 und 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
+§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 36 Abs. 2, 37 zweiter Satz, 39 Abs. 3, 41, 42, 44a bis 44g, 51, 51d, 57, 63 Abs. 1, 64 Abs. 2, 66 Abs. 2, 67a bis 67d, 67h, 68 Abs. 2 und 3, 75, 76a zweiter Satz, 78, 78a, 79, 79a, 80, 81 und 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12063108","since":"1991-02-01"} -->
@@ -483,10 +485,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (5) In Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht sind die Abs. 1 bis 4 mit der Maßgabe anzuwenden, daß der Antrag auf Beigebung eines Verteidigers auch gestellt werden kann, wenn der Bescheid nicht innerhalb der Entscheidungsfrist erlassen worden ist. Er kann frühestens gleichzeitig mit dem Devolutionsantrag gestellt werden und ist beim unabhängigen Verwaltungssenat einzubringen.
 
 ## § 51c
-<!-- {"label":"§ 51c","id":"NOR40024053","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 51c","id":"NOR40029423","since":"2002-04-20"} -->
 
 **Besetzung**
-§ 51c. Wenn in dem mit Berufung angefochtenen Bescheid weder eine primäre Freiheitsstrafe noch eine 726 Euro übersteigende Geldstrafe verhängt wurde, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. Ansonsten entscheiden sie, abgesehen von den gesetzlich besonders geregelten Fällen, durch Kammern, die aus drei Mitgliedern bestehen.
+§ 51c. Wenn in dem mit Berufung angefochtenen Bescheid weder eine primäre Freiheitsstrafe noch eine 2 000 € übersteigende Geldstrafe verhängt wurde, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. Ansonsten entscheiden sie, abgesehen von den gesetzlich besonders geregelten Fällen, durch Kammern, die aus drei Mitgliedern bestehen.
 
 ## § 51d
 <!-- {"label":"§ 51d","id":"NOR12066846","since":"1999-01-01"} -->
@@ -495,7 +497,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 51d. Partei des Berufungsverfahrens ist auch die Behörde, die den angefochtenen Bescheid erlassen hat, Partei des Verfahrens über den Devolutionsantrag auch die Unterbehörde.
 
 ## § 51e
-<!-- {"label":"§ 51e","id":"NOR40024054","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 51e","id":"NOR40029424","since":"2002-04-20"} -->
 
 **Öffentliche mündliche Verhandlung (Verhandlung)**
 § 51e. (1) Der unabhängige Verwaltungssenat hat eine öffentliche mündliche Verhandlung durchzuführen.
@@ -505,7 +507,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Der unabhängige Verwaltungssenat kann von einer Berufungsverhandlung absehen, wenn
 - 1. in der Berufung nur eine unrichtige rechtliche Beurteilung behauptet wird oder
 - 2. sich die Berufung nur gegen die Höhe der Strafe richtet oder
-- 3. im angefochtenen Bescheid eine 218 Euro nicht übersteigende Geldstrafe verhängt wurde oder
+- 3. im angefochtenen Bescheid eine 500 € nicht übersteigende Geldstrafe verhängt wurde oder
 - 4. sich die Berufung gegen einen verfahrensrechtlichen Bescheid richtet
 und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufungswerber hat die Durchführung einer Verhandlung in der Berufung zu beantragen. Etwaigen Berufungsgegnern ist Gelegenheit zu geben, einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
 (4) Der unabhängige Verwaltungssenat kann ungeachtet eines Parteiantrages von einer Verhandlung absehen, wenn er einen verfahrensrechtlichen Bescheid zu erlassen hat, die Akten erkennen lassen, daß die mündliche Erörterung eine weitere Klärung der Sache nicht erwarten läßt, und dem nicht Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entgegensteht.
@@ -739,7 +741,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 66a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40024057","since":"2001-11-28","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 66b","id":"NOR40029425","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Inkrafttreten**
 § 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -752,6 +754,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (8) § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 9 Abs. 1, 3, 4 und 7, 24, 29a, 31 Abs. 1, 32 Abs. 3, 33 Abs. 1 erster Satz, 49a Abs. 4 und 6, die Überschrift zu § 50, die §§ 50 Abs. 2, 6 und 8, 51 Abs. 3, 5 und 7, 51a samt Überschrift, 51c samt Überschrift, 51d samt Überschrift, 51e, 51f Abs. 3, 51i, die Überschrift zu § 52a, die §§ 52a Abs. 1, 52b samt Überschrift, 56 Abs. 3, 65 und 66a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. Die Überschrift nach § 51a tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
 (9) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Jänner 2000 in Kraft. § 54d in der Fassung desselben Bundesgesetzes tritt mit 1. Jänner 1997 in Kraft.
 (10) § 9 Abs. 4, § 12 Abs. 2, § 13, § 37 Abs. 2 und 6, § 37a Abs. 1, Abs. 2 Z 2, Abs. 3 und Abs. 5, § 47 Abs. 1 und 2, § 48 Abs. 1 Z 2, § 49a Abs. 1, § 50 Abs. 1 und 6, § 51 Abs. 1, § 51c, § 51e Abs. 3 Z 3, § 54a Abs. 3 und § 64 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft. Zugleich tritt § 54c außer Kraft.
+(11) § 21 Abs. 1a und 1b, § 24, § 51c und § 51e Abs. 3 Z 3 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Gesetzes folgenden Tag, in Kraft.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->

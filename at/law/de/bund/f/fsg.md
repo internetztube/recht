@@ -772,10 +772,11 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 (7) Durch Verordnung kann die für den Umtausch zuständige Behörde in ihrem örtlichen Wirkungsbereich nähere Vorschriften über die Vorgangsweise beim Führerscheinumtausch festsetzen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12159054","since":"1997-11-01","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 41","id":"NOR40029627","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Übergangsbestimmungen**
 § 41. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren auf Grund der §§ 64 bis 77 KFG 1967 sind nach der bisher geltenden Rechtslage zu Ende zu führen. Ausgenommen hiervon ist die Bestimmung des § 11 Abs. 4.
+(1a) Für die zum Zeitpunkt des In-Kraft-Tretens des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, anhängigen Verfahren bleiben § 35 Abs. 1 und § 36 Abs. 1 in der vorher geltenden Fassung maßgeblich.
 (2) Jene Einrichtungen, die vor Inkrafttreten dieses Bundesgesetzes Aufgaben erfüllt haben, für die nunmehr eine Ermächtigung nach § 36 erforderlich ist, dürfen diese nach Inkrafttreten dieses Bundesgesetzes während längstens 24 Monaten weiter ausüben. Sie gelten bis längstens 1. November 1999 als ermächtigte Einrichtungen im Sinne dieses Bundesgesetzes, wenn sie binnen zwölf Monaten nach Inkrafttreten dieses Bundesgesetzes einen Antrag auf Erteilung einer Ermächtigung gemäß § 36 bei der zuständigen Behörde eingebracht haben.
 (3) Sachverständige für die Fahrprüfung, die vor Inkrafttreten dieses Bundesgesetzes gemäß § 126 KFG 1967 bestellt wurden, dürfen diese Tätigkeit jedenfalls bis zum Ablauf ihrer Bestellung weiter ausüben.
 (4) Bis zur Einrichtung eines Zentralen Führerscheinregisters hat die Behörde bei der Erteilung einer Lenkberechtigung gemäß § 78 KFG 1967 vorzugehen. Nach der Einrichtung des Zentralen Führerscheinregisters hat die Behörde bis zum Abschluß der Erfassung der im Zentralnachweis für Lenkerberechtigungen enthaltenen Daten im Zentralen Führerscheinregister Anfragen sowohl gemäß § 17 Abs. 3 an das Zentrale Führerscheinregister als auch gemäß § 78 Abs. 2 KFG 1967 an den Zentralnachweis für Lenkerberechtigungen zu richten. Wenn die Nacherfassung der im Zentralnachweis für Lenkerberechtigungen enthaltenen Aufzeichnungen in das Zentrale Führerscheinregister abgeschlossen ist, hat der Bundesminister für Wissenschaft und Verkehr durch Verordnung festzulegen, daß bei der Erteilung einer Lenkberechtigung Anfragen an den Zentralnachweis für Lenkerberechtigungen gemäß § 78 Abs. 2 KFG 1967 nicht mehr zu stellen sind.
@@ -790,7 +791,7 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40026695","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 43","id":"NOR40029628","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -803,6 +804,7 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 (8) § 41 Abs. 7 tritt mit 1. November 1997 in Kraft.
 (9) § 1 Abs. 6, § 24 Abs. 1, § 31 Abs. 3a, § 38 Abs. 1 und § 40 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2001 treten mit 1. Juli 2001 in Kraft.
 (10) § 37 Abs. 1, § 37 Abs. 3, § 37 Abs. 4, § 37 Abs. 6, § 37 Abs. 7 und § 37a, jeweils in der Fassung BGBl. I Nr. 32/2002, treten mit 1. Jänner 2002 in Kraft.
+(11) § 35 Abs. 1 und § 36 Abs. 1 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. Die zu diesem Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12159920","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
