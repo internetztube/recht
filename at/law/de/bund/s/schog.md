@@ -215,6 +215,28 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 **§ 79. Aufgabe der Akademie für Sozialarbeit.**
 Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut einer höheren Schule das für die Ausübung einer gehobenen Berufstätigkeit auf dem Gebiet der Sozialarbeit erforderliche Wissen und Können zu vermitteln.
 
+## § 81
+<!-- {"label":"§ 81","id":"NOR12118492","since":"1987-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
+
+**Lehrplan der Akademie für Sozialarbeit**
+§ 81. (1) Im Lehrplan (§ 6) der Akademie für Sozialarbeit sind als Pflichtgegenstände vorzusehen:
+- a) Human- und Sozialwissenschaften (insbesondere Religion sowie psychologische, pädagogische, medizinische, rechtliche, soziologische und wirtschaftliche Fachgebiete);
+- b) Methodik der Sozialarbeit;
+- c) ergänzende Unterrichtsveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit erforderlich sind;
+- d) ein Praxissemester sowie sonstige Praktika.
+(2) Im Lehrplan des Vorbereitungslehrganges (§ 80 Abs. 1) sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Staatsbürgerkunde, Geographie und Wirtschaftskunde, Biologie und Umweltkunde, Mathematik, Physik, Chemie, Berufskundlicher Einführungsunterricht, Philosophischer Einführungsunterricht, Bildnerische Erziehung, Musikerziehung.
+(3) Für Lehrpläne für Kurse (§ 80 Abs. 3) ist Abs. 1 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
+(4) In den Lehrplänen ist entsprechend den Bildungszielen und Bildungsinhalten der einzelnen Unterrichtsgegenstände festzulegen, ob der Unterricht als Vorlesung, Seminar oder Übung zu erfolgen hat.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12118493","since":"1987-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
+
+§ 82. Aufnahmsvoraussetzungen.
+(1) Die Aufnahme in eine Akademie für Sozialarbeit setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule und einer Eignungsprüfung voraus.
+(2) Bei besonderer Eignung für die berufliche Tätigkeit auf dem Gebiete der Sozialarbeit, welche durch die Ablegung einer Eignungsprüfung nachzuweisen ist, können auch Personen, und zwar in den Vorbereitungslehrgang, aufgenommen werden, die keine Reifeprüfung abgelegt haben, jedoch den erfolgreichen Abschluß der zehnten Schulstufe oder eine mindestens zweijährige Berufsausbildung nachweisen können sowie das 18. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden.
+(3) In im § 80 Abs. 3 genannte Kurse können auch erfahrene Sozialarbeiter aufgenommen werden, sofern deren erfolgreiche Teilnahme erwartet werden kann.
+(4) Die näheren Vorschriften über die Eignungsprüfungen (Abs. 1 und 2) werden durch ein gesondertes Bundesgesetz geregelt.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12118495","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
 
