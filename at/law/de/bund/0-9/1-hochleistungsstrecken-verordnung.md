@@ -13,7 +13,7 @@ language_status: "official"
 # 1. Hochleistungsstrecken-Verordnung
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12076059","since":"1989-07-28"} -->
+<!-- {"label":"Art. 1","id":"NOR12090275","since":"1998-11-18","amended_by":"BGBl. II Nr. 397/1998"} -->
 
 Folgende Eisenbahnen (Strecken bzw. Streckenteile einschließlich der notwendigen Eisenbahnanlagen) werden zu Hochleistungsstrecken erklärt:
 - 1. St. Pölten-Attnang/Puchheim;
@@ -21,5 +21,5 @@ Folgende Eisenbahnen (Strecken bzw. Streckenteile einschließlich der notwendige
 - 3. Landeck-Bludenz;
 - 4. Salzburg-Schwarzach/St. Veit-Villach-Staatsgrenze bei Rosenbach;
 - 5. Gloggnitz-Mürzzuschlag;
-- 6. Wien-Pottendorf-Wiener Neustadt;
+- 6. Wien (einschließlich Terminal Inzersdorf)-Pottendorf-Wiener Neustadt;
 - 7. St. Michael-Bischofshofen.
