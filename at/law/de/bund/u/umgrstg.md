@@ -136,13 +136,16 @@ wenn ein Betrieb übertragen wird und die Möglichkeit der Besteuerung der still
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12054776","since":"1993-12-01","amended_by":"BGBl. Nr. 797/1996"} -->
 
-**Verlustabzug und Gewerbefehlbetrag**
-§ 10. § 8 Abs. 4 Z 3 des Körperschaftsteuergesetzes 1988 und § 6 Abs. 2 und 3 des Gewerbesteuergesetzes 1953 sind nach Maßgabe der folgenden Bestimmungen anzuwenden:
-  - 1. a) Für Verluste und Fehlbeträge der übertragenden Körperschaft ist § 4 Z 1 anzuwenden.
-  - b) Übergehende Verluste sind den Rechtsnachfolgern als Verluste gemäß § 18 Abs. 6 des Einkommensteuergesetzes 1988 oder § 8 Abs. 4 Z 3 des Körperschaftsteuergesetzes 1988 in jenem Ausmaß zuzurechnen, das sich aus der Höhe der Beteiligung an der umgewandelten Körperschaft im Zeitpunkt der Eintragung des Umwandlungsbeschlusses in das Firmenbuch ergibt. Dabei sind die Anteile abfindungsberechtigter Anteilsinhaber den Rechtsnachfolgern quotenmäßig zuzurechnen.
-  - c) Das Ausmaß der nach lit. b maßgebenden Beteiligung verringert sich um jene Anteile, die im Wege der Einzelrechtsnachfolge, ausgenommen die Kapitalerhöhung innerhalb des gesetzlichen Bezugsrechtes und ein Erwerb von Todes wegen, erworben worden sind, sofern die Verluste und Fehlbeträge nicht erst in Wirtschaftsjahren entstanden sind, die nach dem Anteilserwerb begonnen haben.
-- 2. § 4 Z 1 und 2 ist auch für eigene Verluste und Fehlbeträge
-einer Körperschaft anzuwenden, die am Nennkapital der umgewandelten Körperschaft am Tag der Eintragung der Umwandlung in das Firmenbuch mindestens zu einem Viertel beteiligt ist.
+**Verlustabzug**
+§ 10. § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 ist nach Maßgabe folgender Bestimmungen anzuwenden:
+  - 1. a) Für Verluste der übertragenden Körperschaft ist § 4 Z 1 anzuwenden.
+  - b) Übergehende Verluste sind den Rechtsnachfolgern als Verluste gemäß § 18 Abs. 6 des Einkommensteuergesetzes 1988 oder § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 in jenem Ausmaß zuzurechnen, das sich aus der Höhe der Beteiligung an der umgewandelten Körperschaft im Zeitpunkt der Eintragung des Umwandlungsbeschlusses in das Firmenbuch ergibt. Dabei sind die Anteile abfindungsberechtigter Anteilsinhaber den Rechtsnachfolgern quotenmäßig zuzurechnen.
+  - c) Das Ausmaß der nach lit. b maßgebenden Beteiligungen verringert sich um jene Anteile, die im Wege der Einzelrechtsnachfolge, ausgenommen
+    - – die Kapitalerhöhung innerhalb des gesetzlichen Bezugsrechtes,
+    - – Erwerbe von Todes wegen und
+    - – Erwerbe eines unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallenden Hauptgesellschafters vor der verschmelzenden Umwandlung,
+erworben worden sind, sofern die Verluste nicht erst in Wirtschaftsjahren entstanden sind, die nach dem Anteilserwerb begonnen haben.
+- 2. § 4 Z 1 und 2 ist auch für eigene Verluste einer Körperschaft anzuwenden, die am Nennkapital der umgewandelten Körperschaft am Tage der Eintragung der Umwandlung in das Firmenbuch mindestens zu einem Viertel beteiligt ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12052863","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
@@ -264,10 +267,10 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12054777","since":"1993-12-01","amended_by":"BGBl. Nr. 797/1996"} -->
 
-**Verlustabzug und Gewerbefehlbetrag**
-§ 21. § 18 Abs. 6 und 7 des Einkommensteuergesetzes 1988, § 8 Abs. 4 Z 3 des Körperschaftsteuergesetzes 1988 und § 6 Abs. 3 des Gewerbesteuergesetzes 1953 sind nach Maßgabe der folgenden Bestimmungen anzuwenden:
-- 1. Verluste und Fehlbeträge des Einbringenden, die bis zum Einbringungsstichtag entstanden und noch nicht verrechnet sind, gelten ab dem dem Einbringungsstichtag folgenden Veranlagungszeitraum der übernehmenden Körperschaft insoweit als abzugsfähige Verluste und Fehlbeträge dieser Körperschaft, als sie dem übertragenen Vermögen zugerechnet werden können. Dies gilt für Verluste nur im Falle einer Buchwerteinbringung (§ 16 Abs. 1). Voraussetzung ist weiters, daß das übertragene Vermögen am Einbringungsstichtag tatsächlich vorhanden ist. Ist der Umfang der Betriebe, Teilbetriebe oder Vermögensteile gegenüber jenem im Zeitpunkt des Entstehens der Verluste oder Fehlbeträge derart vermindert, daß nach dem Gesamtbild der wirtschaftlichen Verhältnisse eine Vergleichbarkeit nicht mehr gegeben ist, ist der von diesen Betrieben, Teilbetrieben oder Vermögensteilen verursachte Verlust oder Fehlbetrag vom Abzug ausgeschlossen.
-- 2. Für eigene Verluste und Fehlbeträge der übernehmenden Körperschaft ist § 4 Z 1 und 2 anzuwenden.
+**Verlustabzug**
+§ 21. § 18 Abs. 6 und 7 des Einkommensteuergesetzes 1988 und § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 sind nach Maßgabe der folgenden Bestimmungen anzuwenden:
+- 1. Verluste des Einbringenden, die bis zum Einbringungsstichtag entstanden und noch nicht verrechnet sind, gelten im Rahmen einer Buchwerteinbringung (§ 16 Abs. 1) ab dem dem Einbringungsstichtag folgenden Veranlagungszeitraum der übernehmenden Körperschaft insoweit als abzugsfähige Verluste dieser Körperschaft, als sie dem übertragenen Vermögen zugerechnet werden können. Voraussetzung ist weiters, daß das übertragene Vermögen am Einbringungsstichtag tatsächlich vorhanden ist. § 4 Z 1 ist anzuwenden. Im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gelten auch die Mitunternehmer als Einbringende.
+- 2. Für eigene Verluste der übernehmenden Körperschaft ist § 4 Z 1 lit. b und c anzuwenden.
 - 3. Die Bestimmung des § 4 Z 2 über den Mantelkauf ist zu beachten.
 
 ## § 22
