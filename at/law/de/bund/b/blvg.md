@@ -20,6 +20,13 @@ Anwendungsbereich
 (2) Die Bestimmungen dieses Bundesgesetzes sind ferner über die im Abs. 1 genannten Bundeslehrer hinaus auf Personen anzuwenden, die an den unter Abs. 1 fallenden Schulen im Unterricht verwendet werden.
 (3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Hochschulen - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12095173","since":"1984-09-01","amended_by":"BGBl. Nr. 551/1984"} -->
+
+§ 4. Die §§ 2 und 3 sind auf Lehrer an
+- 1. nicht ganzjährig geführten Schulen und an
+- 2. lehrgangs-, kurs- oder seminarmäßig geführten Schulen mit monatlich unterschiedlichem Beschäftigungsausmaß der Lehrer mit der Maßgabe anzuwenden, daß die Gesamtzahl der Jahresstunden jener eines vergleichbaren Lehrers an den von Z 1 und Z 2 nicht erfaßten Schulen entspricht.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12095174","since":"1964-09-01"} -->
 
@@ -893,3 +900,26 @@ B. Die Verwaltung der Lehrmittelsammlung für
 - 4. Handarbeit (Handarbeit und Werkerziehung) an allgemeinbildenden höheren Schulen,
 - 5. Landwirtschaftslehre an Lehrerbildungsanstalten,
 - 6. fraulich-lebenskundliche Unterrichtsgegenstände an wirtschaftskundlichen Realgymnasien für Mädchen (Frauenoberschulen), an Handelsakademien und Handelsschulen, an den für Mädchen bestimmten gewerblichen, technischen und kunstgewerblichen Fachschulen, an Fachschulen für wirtschaftliche Frauenberufe und an berufspädagogischen Lehranstalten, sowie an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung landwirtschaftliche Frauenberufe.
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR12095195","since":"1984-09-01"} -->
+
+Anlage 9
+------------
+Nebenleistungen gemäß § 9 Abs. 2 lit. f
+A. An Übungsvolksschulen die Verwaltung der
+- 1. Lehrmittelsammlung für den Sachunterricht und die Bildnerische Erziehung,
+- 2. Lehrmittelsammlung für die Musikerziehung und der audio-visuellen Unterrichtsbehelfe,
+- 3. Bücherei,
+- 4. Schulwerkstätte,
+- 5. Turnsaaleinrichtung.
+B. An Übungshauptschulen die Verwaltung der
+- 1. Sammlung für Geschichte und Sozialkunde sowie Geographie und Wirtschaftskunde,
+- 2. Sammlung für Biologie und Umweltkunde,
+- 3. Sammlung für Physik und Chemie,
+- 4. Bücherei,
+- 5. Schulwerkstätte,
+- 6. Lehrküche,
+- 7. Lehrgarten,
+- 8. audio-visuelle Unterrichtsbehelfe (Bild- und Tonträger),
+- 9. Turnsaaleinrichtung einschließlich der Sportgeräte.
