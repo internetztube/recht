@@ -35,7 +35,7 @@ language_status: "official"
 - 15. Die Verordnung vom 23. Februar 1925, BGBl. Nr. 75, zur Durchführung des Bundesgesetzes vom 27. Jänner 1925, BGBl. Nr. 67, über den Prioritätsschutz für Erfindungen, Muster und Marken auf Ausstellungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40208285","since":"1950-07-28"} -->
+<!-- {"label":"§ 2","id":"NOR40208369","since":"1951-09-29","amended_by":"BGBl. Nr. 210/1951"} -->
 
 **II. Aufhebung von Rechtsvorschriften.**
 § 2. (1) Alle sich auf das Patent- und Gebrauchsmusterrecht beziehenden, zwischen 12. März 1938 und 27. April 1945 erlassenen Gesetze, Verordnungen sowie alle damit zusammenhängenden Vorschriften sind am 19. Juli 1947 für den Bereich der Republik Österreich außer Kraft getreten.
@@ -54,7 +54,7 @@ language_status: "official"
 - 12. Die Verordnung zur Ausführung zwischenstaatlicher Abkommen auf dem Gebiete des Patentrechts vom 23. Juni 1943, Deutsches RGBl. II S. 252.
 - 13. Die Verordnung zur Einschränkung von Veröffentlichungen im Patentwesen vom 15. Januar 1944, Deutsches RGBl. II S. 5.
 - 14. Dritte Verordnung über außerordentliche Maßnahmen im Patent- und Gebrauchsmusterrecht vom 16. Januar 1945, Deutsches RGBl. II S. 11.
-(3) Im Zweifelsfall stellt das Bundesministerium für Handel und Wiederaufbau durch Kundmachung fest, ob eine auf das Patent- und Gebrauchsmusterrecht bezughabende Vorschrift gilt oder als aufgehoben zu betrachten ist.
+(Anm.: Abs. 3 aufgehoben durch Art. III Z 1, BGBl. Nr. 210/1951)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40208286","since":"1950-07-28"} -->
@@ -63,7 +63,7 @@ language_status: "official"
 § 3. Entfällt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40208287","since":"1950-07-28"} -->
+<!-- {"label":"§ 4","id":"NOR40208370","since":"1951-09-29"} -->
 
 **IV. Übergangsbestimmungen.**
 § 4. (1) Nachgenannte, durch § 1 wieder in Kraft gesetzte österreichische Rechtsvorschriften werden bis auf weiteres abgeändert wie folgt:
@@ -71,7 +71,7 @@ language_status: "official"
 - 2. Nachstehende Fristen werden verlängert, und zwar
   - a) in § 39 Abs. 1, § 63 Abs. 1 und § 87 Abs. 3 des Patentgesetzes die Frist von einem Monat auf zwei Monate,
   - b) in § 57 Abs. 3 und § 58 Abs. 1 des Patentgesetzes die Frist von zwei Monaten auf vier Monate,
-  - c) im § 85c Abs. 1 des Patentgesetzes die Frist von zwei Monaten auf sechs Monate. Die Bestimmung, wonach der Wiedereinsetzungsantrag spätestens binnen sechs Monaten nach dem Tag, an dem die Frist abgelaufen ist, zu überreichen ist, entfällt.
+  - c) im § 85c Abs. 1 des Patentgesetzes die Frist von zwei Monaten auf sechs Monate. Die Bestimmung, wonach der Wiedereinsetzungsantrag spätestens binnen zwölf Monaten nach dem Tag, an dem die Frist abgelaufen ist, zu überreichen ist, entfällt.
 (2) Die Bestimmungen des Abs. 1 treten an einem vom Bundesministerium für Handel und Wiederaufbau im Verordnungsweg festzusetzenden Tag wieder außer Kraft.
 
 ## § 5
@@ -151,7 +151,7 @@ können wiederholt werden. Als Tag der Anmeldung gilt der Tag der ursprüngliche
 (5) Die Bestimmungen des Abs. 1 finden für die in § 6 Abs. 1 Z. 1 lit. d und § 7 Abs. 1 angeführten Patente und Gebrauchsmuster sowie für die im § 8 Abs. 1 lit. b und Abs. 2 angeführten Patent- und Gebrauchsmusteranmeldungen keine Anwendung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40208297","since":"1950-07-28"} -->
+<!-- {"label":"§ 14","id":"NOR40208371","since":"1951-09-29","amended_by":"BGBl. Nr. 210/1951"} -->
 
 § 14. (1) Das Prioritätsrecht nach § 13 ist ausdrücklich in Anspruch zu nehmen. Hiebei ist der Zeitpunkt der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben.
 (2) Im übrigen finden die Bestimmungen
@@ -159,16 +159,17 @@ können wiederholt werden. Als Tag der Anmeldung gilt der Tag der ursprüngliche
 - b) der §§ 54b und 54c Patentgesetz,
 - c) der Verordnung vom 21. Mai 1928, BGBl. Nr. 120, über die Beanspruchung der Prioritätsrechte nach dem Pariser Unionsvertrag zum Schutz des gewerblichen Eigentums
 in der Fassung vom 13. März 1938 mit nachfolgenden Abänderungen sinngemäß Anwendung:
-- 1. Die Prioritätserklärung ist innerhalb der Frist von sechs Monaten nach dem Tag der im Inland bewirkten Anmeldung abzugeben. Innerhalb derselben Frist kann ihre Berichtigung beantragt werden. Bei Anmeldungen, die in der Zeit vom 13. August 1945 bis zum Inkrafttreten dieses Gesetzes bewirkt wurden, endet die Frist zur Abgabe der Prioritätserklärung in dem im § 9 Abs. 2 bezeichneten Zeitpunkt.
+- 1. Die Prioritätserklärung ist innerhalb der Frist von sechs Monaten nach dem Tag der im Inland bewirkten Anmeldung abzugeben. Gewähren andere Staaten österreichischen Staatsbürgern oder jenen Personen, die ihren Wohnsitz (Sitz) in Österreich haben, in dieser Beziehung eine weitergehende Begünstigung, so ist die Frist für die Angehörigen dieser Staaten in demselben Ausmaß, höchstens jedoch bis zu dem im § 9 Abs. 2 bezeichneten Zeitpunkt verlängert. Innerhalb derselben Frist kann die Berichtigung der Prioritätserklärung beantragt werden. Durch eine Kundmachung des Bundesministeriums für Handel und Wiederaufbau im Bundesgesetzblatt wird festgestellt, inwieweit danach die Frist zugunsten der Angehörigen anderer Staaten verlängert ist. Bei Anmeldungen, die in der Zeit vom 13. August 1945 bis zum Inkrafttreten dieses Gesetzes bewirkt wurden, endet die Frist zur Abgabe der Prioritätserklärung in dem im § 9 Abs. 2 bezeichneten Zeitpunkt.
 - 2. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Frist zur Abgabe der Prioritätserklärung, Berichtigung derselben oder Vorlage der Prioritätsbelege ist unter den Voraussetzungen der §§ 85a bis 85h des Patentgesetzes zulässig.
 - 3. Wird glaubhaft gemacht, daß der Prioritätsbeleg aus kriegsbedingten Gründen in der vorgeschriebenen Weise nicht erbracht werden kann, so kann der Nachweis des Prioritätsrechtes auch auf andere Weise erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40208298","since":"1950-07-28"} -->
+<!-- {"label":"§ 15","id":"NOR40208372","since":"1951-09-29","amended_by":"BGBl. Nr. 210/1951"} -->
 
 § 15. (1) Im Falle der Wiederherstellung verfallener gewerblicher Schutzrechte durch die Maßnahmen nach den §§ 6 bis 8 und in den Fällen des § 13 stehen die Rechte eines Vorbenützers (§ 9 Patentgesetz) dem zu, der im Geltungsgebiet dieses Gesetzes vor einer nach den §§ 6 bis 8 und 13 erfolgten Antragstellung in gutem Glauben den Gegenstand in Benützung genommen oder die zu solcher Benützung erforderlichen Anstalten getroffen hat.
 (2) Die Bestimmungen des § 85h Abs. 2 Patentgesetz finden sinngemäß Anwendung.
-(3) Das Patentamt kann zur Vermeidung von Härten über Antrag das Recht der Weiterbenützung mit der Zahlung einer Lizenz an den Inhaber des wiederhergestellten Rechtes verbinden. § 21 Abs. 4 Patentgesetz findet Anwendung.
+(3) Der Inhaber des wiederhergestellten Rechtes hat Anspruch auf eine Vergütung für das Recht der Weiterbenützung. Die Höhe der Vergütung wird auf Antrag vom Patentamt festgesetzt. § 21 Abs. 4 Patentgesetz findet Anwendung.
+(4) Die Bestimmungen des Abs. 3 werden zugunsten von Ausländern nur bei Vorliegen der Gegenseitigkeit angewendet.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40208299","since":"1950-07-28"} -->
@@ -181,12 +182,12 @@ in der Fassung vom 13. März 1938 mit nachfolgenden Abänderungen sinngemäß An
 § 17. Verfahren wegen Erklärung der Nichtigkeit oder Rücknahme des Patentes oder Erteilung einer Zwangslizenz werden, wenn sie noch nicht zu einer rechtskräftigen Entscheidung geführt haben, nicht fortgesetzt. Die betreffenden Ansprüche können nach den österreichischen Gesetzen neuerlich geltend gemacht werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40208301","since":"1950-07-28"} -->
+<!-- {"label":"§ 18","id":"NOR40208373","since":"1951-09-29","amended_by":"BGBl. Nr. 210/1951"} -->
 
 § 18. (1) Mit dem Antrag auf Eintragung nach § 6 Abs. 1 Z. 1 ist die Zahlung der halben Jahresgebühr 1945 und der ganzen Jahresgebühren 1946 und 1947 nachzuweisen. Im übrigen finden die Bestimmungen des § 114 Patentgesetz mit der im Abs. 4 vorgesehenen Änderung Anwendung. Jahresgebühren für die Zeit vor 1945 werden nicht eingehoben.
 (2) Mit dem Antrag auf Eintragung nach § 6 Abs. 1 Z. 2 ist die Zahlung der für die betreffenden Anträge in § 116 Patentgesetz vorgesehenen Gebühren nachzuweisen.
 (3) Mit dem Antrag nach § 7 Abs. 1 und § 8 Abs. 1 und 2 ist die Zahlung einer Gebühr nachzuweisen, auf welche die im § 114 Patentgesetz enthaltenen Bestimmungen über die Anmeldegebühr Anwendung finden.
-(4) Eine Rückzahlung der mit dem Antrag zu entrichtenden Gebühren findet nicht statt. Fehlt bei der Einbringung des Antrages der Nachweis der Gebührenzahlung, so ist der Antrag zurückzuweisen.
+(4) Fehlt bei der Einbringung des Antrages der Nachweis der Gebührenzahlung, so ist der Antrag zurückzuweisen. Eine Rückzahlung der mit dem Antrag nach § 6 Abs. 1 Z. 2, § 7 Abs. 1 und § 8 Abs. 1 und 2 zu entrichtenden Gebühren findet nicht statt. Über eine Rückzahlung der mit dem Antrag nach § 6 Abs. 1 Z. 1 zu entrichtenden Gebühren entscheidet das Patentamt nach billigem Ermessen unter Berücksichtigung der besonderen Verhältnisse des Einzelfalles.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40208302","since":"1950-07-28"} -->
