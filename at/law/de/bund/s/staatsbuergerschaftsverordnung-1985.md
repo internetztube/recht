@@ -34,28 +34,45 @@ language_status: "official"
 (3) Die Evidenzstelle hat die Ablieferung oder Übersendung einer unrichtigen Bestätigung in der Staatsbürgerschaftsevidenz anzumerken.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12061498","since":"1985-08-10"} -->
+<!-- {"label":"§ 4","id":"NOR12064233","since":"1993-09-29","amended_by":"BGBl. Nr. 660/1993"} -->
 
-Zu § 46 StbG
-§ 4. (1) Die im folgenden angeführten staatsbürgerschaftsrechtlichen Urkunden sind nach den Mustern der Anlagen 1 bis 8 (Anm.: Die Anlagen sind nicht darstellbar.) auszufertigen; hiebei betrifft
+Zu §46 StbG
+§4. (1) Die im folgenden angeführten
+staatsbürgerschaftsrechtlichen Urkunden sind nach den Mustern der
+Anlagen 1 bis 8 (Anm.: Die Anlagen sind nicht darstellbar.)
+auszufertigen; hiebei betrifft
 Anlage 1: den Bescheid über die Verleihung der Staatsbürgerschaft
-(ohne Erstreckung der Verleihung) (§ 23 Abs. 1 StbG);
+(ohne Erstreckung der Verleihung) (§23 Abs.1 StbG);
 Anlage 2: den Bescheid über die Verleihung der Staatsbürgerschaft
-(mit Erstreckung der Verleihung) (§ 23 Abs. 1 StbG),
+(mit Erstreckung der Verleihung) (§23 Abs.1 StbG),
 Anlage 3: den Bescheid über den Erwerb der Staatsbürgerschaft durch
-Erklärung (§ 25 Abs. 3 StbG);
+Erklärung (§25 Abs.3 StbG);
 Anlage 4: den Bescheid, mit dem einem Staatsbürger für den Fall des
-Erwerbes einer fremden Staatsangehörigkeit die Beibehaltung
-der Staatsbürgerschaft bewilligt wird (§ 28 Abs. 4 StbG);
+Erwerbes einer fremden Staatsangehörigkeit die
+Beibehaltung der Staatsbürgerschaft bewilligt wird (§28
+Abs.4 StbG);
 Anlage 5: die Bestätigung über das Ausscheiden aus dem
 österreichischen Staatsverband im Falle des Erwerbes
-einer fremden Staatsangehörigkeit (§ 30 Abs. 1 StbG);
+einer fremden Staatsangehörigkeit (§30 Abs.1 StbG);
 Anlage 6: den Bescheid über den Verlust der Staatsbürgerschaft
-infolge Verzichtes (§ 38 Abs. 3 StbG);
-Anlage 7: den Staatsbürgerschaftsnachweis (§ 44 StbG);
+infolge Verzichtes (§38 Abs.3 StbG);
+Anlage 7: den Staatsbürgerschaftsnachweis (§44 StbG);
 Anlage 8: den Bescheid über den Erwerb der Staatsbürgerschaft
-durch Anzeige der Wohnsitzbegründung (§ 58c Abs. 2 StbG).
-(2) Für die Ausfertigung der im Abs. 1 genannten Urkunden dürfen nur Vordrucke verwendet werden, die in der Österreichischen Staatsdruckerei hergestellt worden sind. Diese Vordrucke sind von den ausstellenden Behörden streng zu verrechnen.
+durch Anzeige der Wohnsitzbegründung (§58c Abs.2 StbG).
+Anlage 8a: den Bescheid über den Wiedererwerb der
+Staatsbürgerschaft durch Anzeige (§58c Abs.2 StbG idF
+BGBl. Nr.521/1993).
+(2) Für die Ausfertigung der im Abs.1 genannten Urkunden dürfen nur Vordrucke verwendet werden, die in der Österreichischen Staatsdruckerei hergestellt worden sind. Diese Vordrucke sind von den ausstellenden Behörden streng zu verrechnen.
+(3) Umfaßt die Ausfertigung auch den Text einer Anlage, so kann die Behörde bei Bescheiden über die Verleihung der Staatsbürgerschaft (mit Erstreckung der Verleihung) sowie bei Bestätigungen über das Ausscheiden aus dem Staatsverband abweichend von den Anlagen 2 und 5 wie folgt vorgehen:
+- 1. bei Erstreckung der Verleihung nur auf den Ehegatten: Entfall der Wortfolge „und gemäß §17 auf folgende(s) Kind(er):“ und der für die Kinder vorgesehenen Zeilen;
+- 2. bei Erstreckung der Verleihung auf den Ehegatten und ein Kind:
+Ersatz der Wortfolge „und gemäß §17 auf folgende(s) Kind(er):“ durch die Wortfolge „und gemäß §17 Abs ....
+Z ... auf das Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der für weitere Kinder vorgesehenen Zeilen;
+- 3. bei Erstreckung der Verleihung nur auf Kinder: Entfall der Wortfolge „Diese Verleihung wird erstreckt gemäß §16 auf den Ehegatten“ und der für den Ehegatten vorgesehenen Zeilen -
+  - a) bei einem Kind ist der in der Anlage für den Ehegatten vorgesehene Raum für dieses Kind mit der einleitenden Wortfolge „Diese Verleihung wird erstreckt gemäß §17 Abs. ... Z... auf das Kind“ zu wählen;
+  - b) bei mehreren Kindern ist unabhängig von deren Anzahl (mehr oder weniger als vier) bei Mitverwendung des in Anlage 2 für den Ehegatten vorgesehenen Raumes die einleitende Wortfolge „Diese Verleihung wird erstreckt gemäß §17 auf folgende Kinder:“ zu wählen;
+- 4. bei Erstreckung des Ausscheidens aus dem Staatsverband auf ein Kind: Verwendung der einleitenden Wortfolge „Der Verlust erstreckt sich nach §29 auf das minderjährige Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der für weitere Kinder vorgesehenen Zeilen.
+(4) Bei Ausfertigungen gemäß Abs.3 müssen bei Bescheiden über die Verleihung der Staatsbürgerschaft (mit Erstreckung der Verleihung) die Rechtsmittelbelehrung und bei Bestätigungen über das Ausscheiden aus dem Staatsverband die Ausstellungsdaten so angeordnet werden, daß kein Raum für unbefugte Eintragungen frei bleibt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12061499","since":"1985-08-10"} -->
@@ -116,7 +133,7 @@ Zu § 50 StbG
 §13. Tritt ein Wechsel in der Evidenzstelle ein (zB weil eine Gemeinde einem Gemeindeverband angeschlossen wird oder aus einem solchen ausscheidet), so sind die hievon betroffenen Karteiblätter samt den dazugehörenden Unterlagen der nunmehr nach §49 Abs.2 StbG zuständigen Evidenzstelle zu übergeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12061508","since":"1985-08-10"} -->
+<!-- {"label":"§ 14","id":"NOR12064234","since":"1993-09-29","amended_by":"BGBl. Nr. 660/1993"} -->
 
 Zu § 51 StbG
 § 14. Die Evidenzstelle hat unbeschadet der Bestimmungen der §§ 16 und 17 in der Staatsbürgerschaftsevidenz festzuhalten, auf Grund welcher Gesetzesstelle die verzeichnete Person die Staatsbürgerschaft erworben hat. Überdies ist im einzelnen anzumerken:
@@ -259,6 +276,8 @@ der Tag des Staatsbürgerschaftserwerbes;
   - b) nach dem 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 58c des Staatsbürgerschaftsgesetzes 1985):
 die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
 der Tag des Staatsbürgerschaftserwerbes.
+- 24. Anzeige gem. § 58c Abs. 2 des Staatsbürgerschaftsgesetzes
+1985 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1993: die Landesregierung, welche den Feststellungsbescheid über den Wiedererwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides; der Tag des Wiedererwerbes der Staatsbürgerschaft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12061509","since":"1985-08-10"} -->
@@ -446,6 +465,13 @@ die Angaben nach §14 Z8 lit.b haben außerdem die Anschrift des Legitimierten u
 §36. (1) Die Staatsbürgerschaftsverordnung1983, BGBl. Nr.432, tritt außer Kraft.
 (2) Restbestände an Drucksorten, die auf Grund der Bestimmungen der aufgehobenen Verordnung angefertigt wurden, können weiterverwendet werden, wenn sie den Mustern der Anlagen der geltenden Verordnung durch Änderung oder Ergänzung des Textes angepaßt werden. §9 Abs.2 gilt sinngemäß.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160776","since":"1993-09-29"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 660/1993, zu den §§ 4 und 14 und zur Anlage 8a, BGBl. Nr. 329/1985)**
+Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl. Nr. 329/1985 angefertigt wurden, können weiterverwendet werden, wenn sie dem Muster der Anlage 8 der geltenden Verordnung durch Änderung und Ergänzung des Textes angepaßt werden. § 9 Abs. 2 der Verordnung BGBl. Nr. 329/1985 gilt sinngemäß.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12061531","since":"1985-08-10"} -->
 
@@ -509,6 +535,14 @@ Anlage 8
 ------------
 zu §4
 (Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 8a
+<!-- {"label":"Anl. 8a","id":"NOR12064235","since":"1993-09-29","amended_by":"BGBl. Nr. 660/1993"} -->
+
+**Anlage 8a**
+---------
+(Anm.: Anlage 8a (Formular) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR12061539","since":"1985-08-10"} -->
