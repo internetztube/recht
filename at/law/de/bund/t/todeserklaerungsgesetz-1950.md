@@ -212,6 +212,13 @@ language_status: "official"
 (3) Soweit in anderen Gesetzen auf die aufgehobenen Vorschriften (Abs. 2) verwiesen ist, treten die entsprechenden Vorschriften dieses Gesetzes an ihre Stelle. (§ 46 Abs. 3 des Gesetzes vom 4. Juli 1939, Deutsches RGBl. I S. 1186.)
 (4) Am 15. Juli 1939 anhängige Verfahren zum Zwecke der Todeserklärung und der Beweisführung des Todes sind nach den bis dahin geltenden Verfahrensvorschriften zu Ende zu führen. (§ 58 des Gesetzes vom 4. Juli 1939, Deutsches RGBl. I S. 1186.)
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40046957","since":"2003-12-13","amended_by":"BGBl. I Nr. 112/2003"} -->
+
+§ 27a. (1) Die §§ 13 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2003 treten mit 1. Jänner 2005 in Kraft.
+(2) § 13 in der im Abs. 1 genannten Fassung ist auf Verfahren anzuwenden, bei denen der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 eingebracht worden ist.
+(3) § 18 in der im Abs. 1 genannten Fassung ist anzuwenden, wenn das Datum der bekannt zu machenden Entscheidung nach dem 31. Dezember 2004 liegt. Auf alle vor diesem Datum ergangenen Edikte sind die bisher in Geltung gestandenen Vorschriften über die Bekanntmachung weiter anzuwenden.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12025217","since":"1951-01-27"} -->
 
