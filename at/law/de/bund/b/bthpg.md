@@ -340,13 +340,6 @@ Die erstmalige Anpassung eines Ruhegenusses ist abweichend vom ersten Satz erst 
 - 2. für jede Vollwaise 36%
 des Ruhegenusses.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR12094452","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
-
-**ABSCHNITT II.**
-**Übergangs- und Schlußbestimmungen.**
-§ 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40066968","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
