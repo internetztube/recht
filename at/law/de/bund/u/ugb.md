@@ -1666,6 +1666,11 @@ am ersten geeigneten Orte, wenn die Reise endet, ohne daß der Bestimmungshafen 
 
 § 544. Der Schiffer darf ohne Einwilligung des Reeders für eigene Rechnung keine Güter verladen. Handelt er dieser Vorschrift zuwider, so hat er dem Reeder die höchste am Abladungsorte zur Abladungszeit für solche Reisen und Güter bedungene Fracht zu erstatten, unbeschadet des Anspruchs des Reeders auf den Ersatz eines ihm verursachten höheren Schadens.
 
+## § 545
+<!-- {"label":"§ 545","id":"NOR12022076","since":"1981-04-15","amended_by":"BGBl. Nr. 174/1981"} -->
+
+§ 545. Der Schiffer kann, selbst wenn das Gegenteil vereinbart ist, vom Reeder jederzeit aus dieser Funktion enthoben werden. Die Rechte aus dem Arbeitsvertrag werden hiedurch nicht berührt.
+
 ## § 546
 <!-- {"label":"§ 546","id":"NOR12022077","since":"1939-03-01"} -->
 
@@ -1704,6 +1709,21 @@ am ersten geeigneten Orte, wenn die Reise endet, ohne daß der Bestimmungshafen 
 <!-- {"label":"§ 552","id":"NOR12022083","since":"1939-03-01"} -->
 
 § 552. Die Schiffspart, mit welcher der Schiffer auf Grund einer mit den übrigen Reedern getroffenen Vereinbarung als Mitreeder an dem Schiffe beteiligt ist, ist im Falle seiner unfreiwilligen Entlassung auf sein Verlangen von den Mitreedern gegen Auszahlung des durch Sachverständige zu bestimmenden Schätzungswerts zu übernehmen. Dieses Recht des Schiffers erlischt, wenn er die Erklärung, davon Gebrauch zu machen, ohne Grund verzögert.
+
+## § 553
+<!-- {"label":"§ 553","id":"NOR12022084","since":"1981-04-15","amended_by":"BGBl. Nr. 174/1981"} -->
+
+§ 553. (1) Wenn der Schiffer nach Antritt des Dienstes wegen einer Krankheit oder Verletzung der Heilbehandlung bedarf oder arbeitsunfähig wird, so ist der Reeder verpflichtet, die Kosten der Verpflegung und Heilbehandlung (Krankenfürsorge) zu tragen, solange der Schiffer sich an Bord des Schiffes oder auf einer durch den Dienst veranlaßten Reise befindet. Die Verpflichtung des Reeders tritt nicht ein, wenn der Schiffer im Ausland in den Dienst getreten ist, die Krankheit oder Verletzung schon vor dem Eintritt in das Dienstverhältnis bestand und der Schiffer wegen der Krankheit oder Verletzung die Reise nicht angetreten hat.
+(2) Die Krankenfürsorge umfaßt die Verpflegung des Kranken und die Heilbehandlung; zur Heilbehandlung gehört die ärztliche Behandlung sowie die Versorgung mit Arznei und den gebräuchlichen Heilmitteln, die an Bord des Schiffes vorhanden sein müssen oder während des Aufenthaltes in einem Hafen zu beschaffen sind.
+(3) Liegt das Schiff in einem inländischen Hafen, so hat der Schiffer, solange er im Dienste bleibt, die Wahl zwischen der Heilbehandlung auf Kosten des Reeders und der Krankenpflege des Trägers der Krankenversicherung. Der Reeder kann jedoch den Schiffer an den Träger der Krankenversicherung überweisen, wenn ein Schiffsarzt oder ein Vertragsarzt des Reeders nicht zur Verfügung steht oder wenn die Krankheit oder das Verhalten des Kranken das Verbleiben im Dienste nicht zulassen oder den Erfolg der Behandlung gefährden.
+(4) Der Reeder ist berechtigt, dem Schiffer im Ausland die Verpflegung und Heilbehandlung in einer Krankenanstalt zu gewähren. Hat der Schiffer an dem Orte, wo er das Schiff verläßt oder in eine Krankenanstalt aufgenommen werden soll, einen eigenen Haushalt oder Familienangehörige, mit denen er in häuslicher Gemeinschaft lebt, so kann die Aufnahme in die Krankenanstalt ohne seine Zustimmung nur unter den Voraussetzungen des § 184, Abs. 3, der Reichsversicherungsordnung erfolgen. In den Fällen des § 184, Abs. 3, Nr. 1, 2, 4, der Reichsversicherungsordnung soll der Reeder möglichst Krankenanstaltspflege gewähren.
+(5) Ein Schiffer, der wegen Krankheit oder Verletzung im Ausland zurückgeblieben ist, kann mit seiner Einwilligung und der des behandelnden Arztes in sein Heimatland überführt werden.
+(6) Der Schiffer, der sich ohne berechtigten Grund weigert, die angebotene Heilbehandlung oder Krankenanstaltspflege anzunehmen, verwirkt, solange er sich weigert, den Anspruch auf kostenfreie Krankenfürsorge; diese Zeitdauer wird in den für die Krankenfürsorge bestimmten Zeitraum eingerechnet.
+(7) Die Krankenfürsorge endet, sobald der Schiffer in einem inländischen Hafen das Schiff verläßt, sie ist jedoch, wenn mit der Unterbrechung Gefahr verbunden ist, fortzusetzen, bis der zuständige Träger der Krankenversicherung anzeigt, daß er die Leistungen der Krankenversicherung übernimmt.
+(8) Im Ausland hat der Reeder die Krankenfürsorge auch für die Zeit nach dem Verlassen des Schiffes zu gewähren, wenn der Schiffer wegen der Krankheit oder Verletzung das Schiff hat verlassen müssen. Die Krankenfürsorge endet mit dem Ablauf der sechsundzwanzigsten Woche nach dem Verlassen des Schiffes; sie endet schon vor dem Ablauf dieser Frist, wenn der Schiffer vorher in das Inland zurückbefördert ist oder zurückkehrt.
+(9) Ist der Schiffer nicht gegen Krankheit nach der Reichsversicherungsordnung versichert, so endet die Krankenfürsorge, wenn er die Reise nicht angetreten hat, mit dem Ablauf der sechsundzwanzigsten Woche seit der Erkrankung oder Verletzung, andernfalls mit dem Ablauf der sechsundzwanzigsten Woche seit dem Verlassen des Schiffes.
+(10) Bei Verletzung infolge eines Betriebsunfalles hört dem Verletzten gegenüber die Fürsorge auf, sobald der zuständige Träger der Unfallversicherung dem Reeder anzeigt, daß er mit seinen Leistungen beginnt.
+(11) Bei Streit zwischen dem Schiffer und seinem Reeder über die Krankenfürsorge entscheidet vorläufig der Bundesminister für Verkehr.
 
 ## § 553a
 <!-- {"label":"§ 553a","id":"NOR12021418","since":"1939-03-01","amended_by":"dRGBl. I S 218/1902"} -->
@@ -2436,6 +2456,11 @@ In allen diesen Fällen berechtigt jedoch die Verfügung von hoher Hand nur dann
 
 § 659. Ist in den Fällen der §§ 606, 607 für Beschädigung von Gütern Ersatz zu leisten, so hat der Verfrachter den Unterschied zwischen dem Verkaufswert der Güter im beschädigten Zustand und dem gemeinen Handelswert oder dem gemeinen Wert zu ersetzen, den die Güter ohne die Beschädigung am Bestimmungsort zur Zeit der Löschung des Schiffes gehabt haben würden; hiervon kommt in Abzug, was infolge der Beschädigung an Zöllen und sonstigen Kosten erspart ist.
 
+## § 660
+<!-- {"label":"§ 660","id":"NOR12022195","since":"1981-04-15","amended_by":"BGBl. Nr. 174/1981"} -->
+
+§ 660. In jedem Fall haftet der Verfrachter für jede Packung oder Einheit bis zu einem Höchstbetrag von 10 000 S, wenn nicht der Ablader die Art und den Wert des Gutes vor dem Beginn der Einladung angegeben hat und diese Angabe in das Konnossement aufgenommen worden ist.
+
 ## § 661
 <!-- {"label":"§ 661","id":"NOR12022196","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
 
@@ -2534,6 +2559,11 @@ durch Rechtsgeschäft im voraus nicht ausgeschlossen oder beschränkt werden. Da
 
 § 674. (1) Der Verfrachter hat wegen des Überfahrtsgeldes an den von dem Reisenden an Bord gebrachten Sachen ein Pfandrecht.
 (2) Das Pfandrecht besteht jedoch nur, solange die Sachen zurückbehalten oder hinterlegt sind.
+
+## § 675
+<!-- {"label":"§ 675","id":"NOR12022212","since":"1981-04-15"} -->
+
+§ 675. (Anm.: Aufgehoben durch § 57 Abs. 1 lit. e, BGBl. Nr. 174/1981)
 
 ## § 676
 <!-- {"label":"§ 676","id":"NOR12022213","since":"1939-03-01"} -->
@@ -3016,6 +3046,15 @@ der erzielte Erfolg, die Anstrengungen und Verdienste der tätig gewesenen Perso
 
 § 748. Der Berge- oder Hilfslohn kann herabgesetzt oder gänzlich versagt werden, wenn die Berger oder Retter die Notwendigkeit der Bergung oder Hilfsleistung durch ihre Schuld herbeigeführt oder sich des Diebstahls, der Verheimlichung oder anderer unredlicher Handlungen schuldig gemacht haben.
 
+## § 749
+<!-- {"label":"§ 749","id":"NOR12022286","since":"1981-04-15","amended_by":"BGBl. Nr. 174/1981"} -->
+
+§ 749. (1) Wird ein Schiff oder dessen Ladung ganz oder teilweise von einem anderen Schiffe geborgen oder gerettet, so wird der Berge- oder Hilfslohn zwischen dem Reeder, dem Schiffer und der übrigen Besatzung des anderen Schiffes in der Weise verteilt, daß zunächst dem Reeder die Schäden am Schiffe und Betriebsmehrkosten ersetzt werden, welche durch die Bergung oder Rettung entstanden sind, und daß von dem Reste der Reeder eines Dampfschiffs zwei Drittel, eines Segelschiffs die Hälfte, der Schiffer und die übrige Besatzung eines Dampfschiffs je ein Sechstel, eines Segelschiffs je ein Viertel enthält.
+(2) Der auf die Schiffsbesatzung mit Ausnahme des Schiffers entfallende Betrag wird unter alle Mitglieder derselben mit besonderer Berücksichtigung der sachlichen und persönlichen Leistungen eines jeden verteilt. Die Verteilung erfolgt durch den Schiffer mittels eines vor Beendigung der Reise der Besatzung bekanntzugebenden Verteilungsplans, der den jedem Beteiligten zukommenden Bruchteil festsetzt.
+(3) Gegen den Verteilungsplan ist Einspruch beim Bundesminister für Verkehr zulässig. Der Bundesminister für Verkehr entscheidet nach Anhörung der Beteiligten endgültig über den Einspruch und eine etwaige andere Verteilung. Die Entscheidung ist dem Reeder vom Bundesminister für Verkehr mitzuteilen.
+(4) Vereinbarungen, welche den Vorschriften der Abs. 1, 2 zuwiderlaufen, sind nichtig.
+(5) Diese Vorschriften finden für den Fall der Bergung oder Rettung durch Bergungs- oder Schleppdampfer keine Anwendung.
+
 ## § 750
 <!-- {"label":"§ 750","id":"NOR12022287","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
 
@@ -3039,6 +3078,23 @@ der erzielte Erfolg, die Anstrengungen und Verdienste der tätig gewesenen Perso
 § 753. (1) Eine persönliche Verpflichtung zur Entrichtung der Bergungs- und Hilfskosten wird durch die Bergung oder Rettung an sich nicht begründet.
 (2) Der Empfänger von Gütern wird jedoch, wenn ihm bei der Annahme der Güter bekannt ist, daß davon Bergungs- oder Hilfskosten zu berichtigen sind, für diese Kosten insoweit persönlich verpflichtet, als sie, falls die Auslieferung nicht erfolgt wäre, aus den Gütern hätten berichtigt werden können.
 (3) Sind noch andere Gegenstände gemeinschaftlich mit den ausgelieferten Gütern geborgen oder gerettet, so geht die persönliche Haftung des Empfängers über den Betrag nicht hinaus, welcher bei einer Verteilung der Kosten über sämtliche Gegenstände auf die ausgelieferten Güter fällt.
+
+## § 754
+<!-- {"label":"§ 754","id":"NOR12022291","since":"1981-04-15","amended_by":"BGBl. Nr. 174/1981"} -->
+
+**Neunter Abschnitt.**
+**Schiffsgläubiger.**
+§ 754. Die nachbenannten Forderungen gewähren die Rechte eines Schiffsgläubigers:
+- 1. die zu den Kosten der Zwangsvollstreckung nicht gehörenden Kosten der Bewachung und Verwahrung des Schiffes und seines Zubehörs seit der Einbringung des Schiffes in den letzten Hafen, falls das Schiff im Wege der Zwangsvollstreckung verkauft wird;
+- 2. die öffentlichen Schiffs-, Schiffahrts- und Hafenabgaben, insbesondere die Tonnen-, Leuchtfeuer-, Quarantäne- und Hafengelder;
+- 3. die aus den Dienst- und Heuerverträgen herrührenden Forderungen der Schiffsbesatzung;
+- 4. die Lotsengelder sowie die Bergungs-, Hilfs-, Loskaufs- und Reklamekosten;
+- 5. die Beiträge des Schiffes zur großen Haverei;
+- 6. die Forderungen der Bodmereigläubiger, welchen das Schiff verbodmet ist, sowie die Forderungen aus sonstigen Kreditgeschäften, die der Schiffer als solcher während des Aufenthalts des Schiffes außerhalb des Heimatshafens in Notfällen abgeschlossen hat (§§ 528, 541), auch wenn er Miteigentümer oder Alleineigentümer des Schiffes ist; den Forderungen aus solchen Kreditgeschäften stehen die Forderungen wegen Lieferungen oder Leistungen gleich, die ohne Gewährung eines Kredits dem Schiffer als solchem während des Aufenthalts des Schiffes außerhalb des Heimathafens in Notfällen zur Erhaltung des Schiffes oder zur Ausführung der Reise gemacht sind, soweit diese Lieferungen oder Leistungen zur Befriedigung des Bedürfnisses erforderlich waren;
+- 7. die Forderungen wegen Nichtablieferung oder Beschädigung der Ladungsgüter und des im § 673 Abs. 2 erwähnten Reisegutes, auch wenn der Verfrachter nicht zugleich der Reeder ist;
+- 8. die nicht unter eine der vorigen Nummern fallenden Forderungen aus Rechtsgeschäften, die der Schiffer als solcher kraft seiner gesetzlichen Befugnisse und nicht mit Bezug auf eine besondere Vollmacht geschlossen hat (§ 486, Abs. 1, Nr. 1), sowie die nicht unter eine der vorigen Nummern fallenden Forderungen wegen Nichterfüllung oder wegen unvollständiger oder mangelhafter Erfüllung eines von dem Reeder abgeschlossenen Vertrags, insofern die Ausführung des letzteren zu den Dienstobliegenheiten des Schiffers gehört hat (§ 486, Abs. 1, Nr. 2);
+- 9. die Forderungen aus dem Verschulden einer Person der Schiffsbesatzung (§ 485, § 486, Abs. 1, Nr. 3), auch wenn diese Person zugleich Miteigentümer oder Alleineigentümer des Schiffes ist;
+- 10. die Beiträge zur Sozialversicherung der Schiffsbesatzung.
 
 ## § 755
 <!-- {"label":"§ 755","id":"NOR12022292","since":"1939-03-01"} -->
@@ -3112,6 +3168,30 @@ der erzielte Erfolg, die Anstrengungen und Verdienste der tätig gewesenen Perso
 (2) Von den Forderungen, welche nicht die letzte Reise betreffen, gehen die eine spätere Reise betreffenden denjenigen vor, welche eine frühere Reise betreffen.
 (3) Den im § 754 unter Nr. 3 aufgeführten Schiffsgläubigern gebührt jedoch wegen der eine frühere Reise betreffenden Forderungen dasselbe Vorzugsrecht, welches ihnen wegen der eine spätere Reise betreffenden Forderungen zusteht, sofern die verschiedenen Reisen unter denselben Dienst- oder Heuervertrag fallen.
 (4) Wenn die Bodmereireise mehrere Reisen im Sinne des § 757 umfaßt, so steht der Bodmereigläubiger denjenigen Schiffsgläubigern nach, deren Forderungen die nach der Vollendung der ersten dieser Reisen angetretenen späteren Reisen betreffen.
+
+## § 768
+<!-- {"label":"§ 768","id":"NOR12022305","since":"1981-04-15","amended_by":"BGBl. Nr. 174/1981"} -->
+
+§ 768. Die Forderungen, welche dieselbe Reise betreffen, sowie diejenigen, welche als dieselbe Reise betreffend anzusehen sind (§ 767), sind in nachstehender Ordnung zu berichtigen:
+- 1. die aus den Dienst- und Heuerverträgen herrührenden Forderungen der Schiffsbesatzung (§ 754 Nr. 3);
+- 2. die Beiträge zur Sozialversicherung der Schiffsbesatzung (§ 754 Nr. 10);
+- 3. die Forderungen wegen Nichtablieferung oder Beschädigung von Ladungsgütern und Reisegut (§ 754 Nr. 7);
+- 4. die Lotsengelder sowie die Bergungs-, Hilfs-, Loskaufs- und Reklamekosten, (§ 754 Nr. 4), die Beiträge des Schiffes zur großen Haverei (§ 754 Nr. 5), die Forderungen aus den von dem Schiffer in Notfällen abgeschlossenen Bodmerei- und sonstigen Kreditgeschäften sowie die diesen Forderungen gleichzuachtenden Forderungen (§ 754 Nr. 6);
+- 5. die im § 754 unter Nr. 8, 9 aufgeführten Forderungen;
+- 6. die öffentlichen Schiffs-, Schiffahrts- und Hafenabgaben (§ 754 Nr. 2).
+
+## § 769
+<!-- {"label":"§ 769","id":"NOR12022306","since":"1981-04-15","amended_by":"BGBl. Nr. 174/1981"} -->
+
+§ 769. (1) Von den im § 768 unter Nr. 1, 2, 3, 5, 6 aufgeführten Forderungen sind die dort unter derselben Nummer aufgeführten gleichberechtigt.
+(2) Von den im § 768 unter Nr. 4 aufgeführten Forderungen geht dagegen die später entstandene der früher entstandenen vor; die gleichzeitig entstandenen sind gleichberechtigt.
+(3) Hat der Schiffer aus Anlaß desselben Notfalls verschiedene Geschäfte abgeschlossen (§ 754 Nr. 6), so gelten die daraus herrührenden Forderungen als gleichzeitig entstanden.
+(4) Forderungen aus Kreditgeschäften, namentlich aus Bodmereiverträgen, die von dem Schiffer zur Berichtigung früherer unter § 768 Nr. 4 fallender Forderungen eingegangen sind, sowie Forderungen aus Verträgen, die von ihm behufs einer Verlängerung der Zahlungszeit oder behufs der Anerkennung oder Erneuerung solcher früheren Forderungen abgeschlossen sind, haben auch dann, wenn das Kreditgeschäft oder der Vertrag zur Fortsetzung der Reise notwendig war, nur dasjenige Vorzugsrecht, welches der früheren Forderung zustand.
+
+## § 770
+<!-- {"label":"§ 770","id":"NOR12022307","since":"1981-04-15","amended_by":"BGBl. Nr. 174/1981"} -->
+
+§ 770. Die im § 754 unter Nr. 10 bezeichneten Forderungen stehen allen übrigen Forderungen von Schiffsgläubigern ohne Rücksicht auf die Zeit ihrer Entstehung nach, soweit sie nicht unter § 768 Nr. 2 fallen.
 
 ## § 771
 <!-- {"label":"§ 771","id":"NOR12022308","since":"1939-03-01"} -->
