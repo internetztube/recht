@@ -315,9 +315,9 @@ Zurücknahme der Berufsberechtigung
 § 59. (Anm.: aufgehoben durch Z 46, BGBl. Nr. 872/1992)
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12130896","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+<!-- {"label":"§ 60","id":"NOR40021265","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 60. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen, wer
+§ 60. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine unter dieses Bundesgesetz fallende Tätigkeit ausübt, ohne hiezu berechtigt zu sein oder jemanden, der hiezu nicht berechtigt ist, zu einer derartigen Tätigkeit heranzieht.
 - 2. die in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 23, 43, 43i Abs. 2, 51) führt, ohne hiezu berechtigt zu sein,
 - 3. ein Geheimnis offenbart oder verwertet, das ihm (ihr) bei der berufsmäßigen Ausübung einer in diesem Bundesgesetz geregelten Tätigkeiten anvertraut oder sonst zugänglich geworden ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse der Person zu verletzen, die seine (ihre) Tätigkeit in Anspruch genommen hat oder für die er (sie) in Anspruch genommen worden ist,
