@@ -111,3 +111,9 @@ Pensionsbeiträge, auf die verzichtet wurde, gelten bei der Anwendung bundesgese
 
 **Vollziehung**
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12114746","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+**Inkrafttreten von Änderungen dieses Bundesgesetzes**
+§ 13. Der Gesetzestitel und § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten mit 1. Jänner 1998 in Kraft.
