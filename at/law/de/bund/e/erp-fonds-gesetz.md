@@ -31,6 +31,21 @@ Zur Verwirklichung seiner Aufgaben verfügt der Fonds über
 - 3. die Rückflüsse an Kapital und die Eingänge an Zinsen für die vom Fonds erbrachten Leistungen oder getroffenen Maßnahmen und
 - 4. allfällige Zuwendungen an den Fonds oder sonstige Einnahmen des Fonds.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12068904","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+§ 3.
+(1) Mit Inkrafttreten dieses Bundesgesetzes gehen alle Vermögenschaften und Rechte auf den Fonds über, die der Bund durch die Abwicklung jener Hilfsmaßnahmen, die die Vereinigten Staaten von Amerika im Rahmen ihres Europäischen Wiederaufbauprogrammes (European Recovery Program - ERP) Österreich gewährt haben, erworben hat (ERP-Mittel) und die dem Bund im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zustehen. Diese sind insbesondere:
+- a) Die Guthaben der im Zusammenhang mit dem Abkommen zwischen der österreichischen Bundesregierung und der Regierung der Vereinigten Staaten von Amerika über wirtschaftliche Zusammenarbeit vom 2. Juli 1948 errichteten Konten.
+- b) Die von der Oesterreichischen Nationalbank treuhändig für den Bund (Bundesministerium für Finanzen) übernommenen Wechselforderungen für Aufbaukredite samt Anhang.
+- c) Die dem Bund unmittelbar oder über Kreditinstituten mittelbar zustehenden Forderungen aus gewährten Aufbaukrediten samt Anhang.
+- d) Die dem Bund zustehenden Ansprüche und Forderungen aus sonstigen Krediten und aus Treugaben, die aus ERP-Mitteln gewährt worden sind, samt Anhang.
+- e) Das Recht, Kredite zu gewähren, die gemäß § 82 Nationalbankgesetz 1955, BGBl. Nr. 184, seitens der Oesterreichischen Nationalbank durch Eskontierung von Finanzwechseln, die vom Kreditwerber beigebracht werden, nach Maßgabe der Bestimmungen des Abs. 2 zu finanzieren sind.
+(2) Die Summe der gemäß Abs. 1 lit. e gewährten Kredite darf jeweils den seinerzeit von der Bundesschuld bei der Oesterreichischen Nationalbank abgeschriebenen Betrag von 4.705,404.000 Schilling zuzüglich der jeweils für neue Kredite verfügbaren Zinsenüberschüsse nicht übersteigen. Die Summe der Wechselbeträge, die von der Oesterreichischen Nationalbank bisher für Aufbaukredite und jeweils für Fondskredite eskontiert wurden oder deren Eskontierung hiefür zugesagt wurde, ist auf den vorgenannten Rahmen anzurechnen.
+(3) Die in § 2 Z. 2, 3 und 4 sowie die in Abs. 1 lit. a bis d bezeichneten Vermögenschaften und Rechte werden im folgenden Eigenblock und das in Abs. 2 bezeichnete Vermögen im folgenden Nationalbankblock genannt.
+(4) Sonstige Einzelheiten, betreffend den Nationalbankblock, insbesondere über die Aufteilung und Verwendung der Zinsen hieraus für die Bildung einer Verlustreserve und über ihre Verwendung für Kredite, sind durch Vertrag zwischen dem Fonds und der Oesterreichischen Nationalbank zu regeln.
+(5) Der Fonds ist verpflichtet, die Verluste abzudecken, die der Oesterreichischen Nationalbank ab Inkrafttreten dieses Bundesgesetzes aus der bisherigen und künftigen Eskontierung von Finanzwechseln im Sinne des § 82 des Nationalbankgesetzes 1955 (Aufbauwechsel) entstehen und die die im Abs. 4 genannte Verlustreserve überschreiten. Durch diese Verpflichtung wird die im § 82 Abs. 2 Nationalbankgesetz 1955 genannte Haftung des Bundes ersetzt. Die bisher vom Bund gemäß den Bestimmungen des Bundesgesetzes vom 30. März 1949, BGBl. Nr. 101, betreffend die Übernahme einer Haftung durch die Republik Österreich, übernommenen Haftungen erlöschen mit Inkrafttreten dieses Bundesgesetzes.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12068905","since":"1962-07-01"} -->
 
@@ -39,6 +54,18 @@ Zur Verwirklichung seiner Aufgaben verfügt der Fonds über
 (2) Der Fonds darf, ausgenommen in den Fällen der §§ 5 Abs. 2, 13 Abs. 3, 20 Abs. 2 und 3 und § 23, keine Leistungen erbringen oder Maßnahmen treffen, durch die das Fondsvermögen dauernd vermindert wird.
 (3) Der Fonds darf keine Leistungen zugunsten von Gebietskörperschaften erbringen.
 (4) Die Gebarung des Fonds, insbesondere auch seine Gebarung mit den Mitteln des Eigenblocks, ist in der Haushaltsrechnung des Bundes nicht zu verrechnen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12068906","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+§ 5.
+(1) Der Fonds hat im Rahmen des Jahresprogrammes und unter Bedachtnahme auf die Bestimmung des § 4 nur mittel- und langfristige, verzinsliche Investitionskredite gegen Sicherstellung zu vergeben. Diese können in Form von Groß-, Mittel- oder Kleinkrediten vergeben werden; Großkredite in diesem Sinne sind Investitionskredite im Betrage von über fünfhunderttausend Schilling, Mittelkredite Investitionskredite im Betrage von über hunderttausend bis fünfhunderttausend Schilling, Kleinkredite Investitionskredite im Betrage ab zehntausend bis hunderttausend Schilling.
+(2) Im Rahmen des Jahresprogrammes und unter Bedachtnahme auf die Bestimmung des § 4 kann der Fonds
+- 1. zur wirtschaftlichen Förderung von Entwicklungsländern und der österreichischen Ausfuhr nach solchen Ländern Maßnahmen treffen, die zur Verwirklichung dieses Zieles geeignet sind,
+- 2. Kreditinstitute, deren satzungsgemäßer Hauptzweck in der Gewährung langfristiger Investitions- oder Aufschließungskredite, die den Aufgaben des Fonds entsprechen, besteht, zu diesem Zweck Darlehen gewähren,
+- 3. aus den jährlichen, auf den Eigenblock entfallenden Zinseneingängen - soweit sie nicht zur Deckung allfälliger, im Rahmen des Eigenblocks entstandener Verluste heranzuziehen sind -
+  - a) Bürgschaftseinrichtungen aus Fondsmitteln, Haftungskapital zur Deckung von Ausfällen aus übernommenen Bürgschaften für Investitionskredite zur Verfügung stellen und
+  - b) Leistungen für sonstige Zwecke erbringen, die im Abkommen zwischen der österreichischen Bundesregierung und der Regierung der Vereinigten Staaten von Amerika über die ERP-Counterpart-Regelung, BGBl. Nr. 206/1962, vorgesehen sind.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12068907","since":"1962-07-01"} -->
@@ -85,12 +112,56 @@ Jahresprogramm und Richtlinien.
 (2) Für bestimmte Arten von Investitionen, die in einzelnen Teilbereichen der Wirtschaft im Interesse einer gesunden wirtschaftlichen Entwicklung eindeutig wünschenswert sind, kann ein abweichender Zinssatz festgesetzt werden, wenn der Ertrag dieser Arten von Investitionen den gemäß Abs. 1 festgesetzten Zinssatz nicht zuläßt.
 (3) Die Entscheidung der Geschäftsführung gemäß Abs. 1 und 2 über den Zinssatz, der eine Stellungnahme des Bundesministeriums für Finanzen beizufügen ist, bedarf der Genehmigung der Bundesregierung.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12068916","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+§ 15.
+(1) Der Fonds kann der Gewährung eines Investitionskredites zustimmen, wenn der beantragte Investitionskredit im Jahresprogramm Deckung findet, das Vorhaben den Investitionsrichtlinien entspricht, der Kreditwerber kreditwürdig und kreditfähig ist und der Investitionskredit ausreichend sichergestellt wird.
+(2) Die Geschäftsführung hat Ansuchen ermächtigter Kreditinstitute um Zustimmung zur Gewährung von Investitionskrediten, die der Entscheidung der ERP-Kreditkommission unterliegen, dieser Kommission mit einem Antrag vorzulegen. Die Geschäftsführung hat, bevor sie einen solchen Antrag stellt, das Ansuchen auf Einhaltung der Investitionsrichtlinien sowie in volkswirtschaftlicher, fachlicher und finanzieller Hinsicht zu überprüfen und zwar in finanzieller Hinsicht gemeinsam mit dem Bundesministerium für Finanzen und der Oesterreichischen Nationalbank, nach Anhören des einreichenden ermächtigten Kreditinstitutes (Prüfausschuß).
+(3) Sofern die Entscheidung über Ansuchen um Zustimmung zur Gewährung von Investitionskrediten einer Fachkommission obliegt, hat, soweit nicht eine Betrauung gemäß Abs. 4 stattgefunden hat, die Prüfung der Ansuchen nach Anhören des einreichenden ermächtigten Kreditinstitutes und die Antragstellung an diese Kommission durch das Bundesministerium zu erfolgen, das den Vorsitz in der Fachkommission führt.
+(4) Die Geschäftsführung ist mit Zustimmung der Fachkommission berechtigt, Einrichtungen, die eigens zur Ausübung von Treuhandfunktionen für den Wiederaufbau bestimmter Wirtschaftszweige gegründet und bisher auf diesem Gebiete tätig waren, mit Aufgaben der in Abs. 3 genannten Prüfung zu betrauen.
+(5) Die ERP-Kreditkommission hat auf Grund des Antrages der Geschäftsführung, die Fachkommissionen haben auf Grund des Antrages des Bundesministeriums, das den Vorsitz in diesen Kommissionen führt, zu entscheiden, ob eine Zustimmung des Fonds zu der beantragten Kreditgewährung zu erteilen ist.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12068920","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+**§ 19.**
+(1) Die flüssigen Mittel des Eigenblocks des Fonds sind auf Konten bei der Oesterreichischen Nationalbank zu halten.
+(2) Die ermächtigten Kreditinstitute haben die Überweisung der Beträge für die gemäß § 18 Abs. 1 gewährten Investitionskredite bei der Oesterreichischen Nationalbank unter Vorlage jener Unterlagen anzusprechen, die hiefür vom Fonds in den Treuhandverträgen vorgeschrieben wurden.
+(3) Die Kreditinstitute und sonstigen Einrichtungen, die zu Einzahlungen an den Fonds verpflichtet sind, haben alle Gelder, auf die der Fonds als Mittel des Eigenblocks Anspruch hat, unmittelbar auf die gemäß Abs. 1 errichteten Konten einzuzahlen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12068921","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+VI.
+Abwicklung und Kontrolle.
+§ 20.
+(1) Das ermächtigte Kreditinstitut hat entsprechend den Bestimmungen des Treuhandvertrages und des Kreditvertrages die Abwicklung des Investitionskredites mit der Sorgfalt eines ordentlichen Kaufmannes durchzuführen und insbesondere seine bestimmungsgemäße Verwendung sowie die Einhaltung der Bedingungen und Auflagen des Kreditvertrages einschließlich der Rückzahlungen und Zinsenzahlungen zu überwachen und alle außergerichtlichen und gerichtlichen Maßnahmen zur Einbringung der Kreditforderung zu ergreifen.
+(2) Ausgenommen im Zuge eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens darf der Fonds bei sonstiger Ungültigkeit keinem Nachlaß von Forderungen aus Investitionskrediten zustimmen. Entscheidungen des Fonds über eine Zustimmung zu einem Forderungsnachlaß während eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens, zur Veräußerung von bestellten Sicherheiten außerhalb eines Exekutions- oder Konkursverfahrens oder über sonstige Einbringungsmaßnahmen, deren Entscheidungen sich der Fonds in den Treuhandverträgen vorbehalten hat, hat die Geschäftsführung im Einvernehmen mit der Oesterreichischen Nationalbank und, soweit über die Zustimmung zur Gewährung des Investitionskredites nicht durch eine Fachkommission entschieden worden war, auch im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen; hievon sind je nach ihrem Wirkungsbereich die ERP-Kreditkommission oder die Fachkommissionen in Kenntnis zu setzen; sofern der Forderungsnachlaß oder der Veräußerungsverlust oder der Verlust aus einer sonstigen Einbringungsmaßnahme bei Groß- oder Mittelkrediten mehr als 20 vom Hundert oder mehr als fünfhunderttausend Schilling beträgt, bedarf die Zustimmung hiezu der Genehmigung durch die Bundesregierung.
+(3) Der Fonds darf Eigentum im Zusammenhang mit der Verwertung von bestellten Pfandrechten oder Rechten aus sonstigen Sicherheiten nur im Zuge eines Ausgleichs- oder Konkursverfahrens und insoweit erwerben, als dies die ausschließliche Möglichkeit bietet, sich vor dem Verlust des überwiegenden Teiles seiner Forderung zu schützen. Solcherart erworbenes Eigentum ist ehestens im Wege einer freiwilligen Versteigerung zu veräußern.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12068922","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+**§ 21.**
+(1) Unbeschadet der Überwachungspflichten der Kreditinstitute ist der Fonds auch selbst berechtigt, die Beachtung der Richtlinien, die Einhaltung der Bedingungen und Auflagen der Kreditverträge, die bestimmungsgemäße Kreditverwendung, das Ausmaß der tatsächlichen Verwendung von Eigenmitteln, weiters den im Kreditantrag versprochenen volkswirtschaftlichen Leistungserfolg und unter Beiziehung des ermächtigten Kreditinstitutes die Sicherheit des aushaftenden Kreditteiles zu kontrollieren.
+(2) Der Fonds ist berechtigt, zur Durchführung dieser Kontrollen von den Kreditnehmern, den ermächtigten Kreditinstituten und den Empfängern von Leistungen gemäß § 5 Abs. 2 fallweise oder periodische Berichte, Bilanzen, Erfolgsrechnungen und dergleichen zu verlangen. Kontrollorgane des Fonds, die sich als solche ausweisen, sind befugt, die Verwendung der Kredite an Ort und Stelle zu überprüfen; diesen ist die Einsichtnahme in die Bücher und die hiezu nötigen Belege zu gewähren.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12068923","since":"1989-10-21","amended_by":"BGBl. Nr. 499/1989"} -->
 
 **VII.**
 **§ 22. Jahresbericht.**
 § 22. Die Geschäftsführung hat spätestens vier Monate nach Abschluß eines Wirtschaftsjahres der Bundesregierung einen Bericht über die Tätigkeit des Fonds im abgelaufenen Wirtschaftsjahr einschließlich eines Jahresabschlusses zu erstatten. Die genehmigten Jahresberichte von zwei Wirtschaftsjahren sind von der Bundesregierung dem Nationalrat alle zwei Jahre und dem Rechnungshof jährlich zur Kenntnis zu bringen. Den Berichten an den Nationalrat ist das Jahresprogramm (§ 10 Abs. 1) des laufenden Wirtschaftsjahres anzuschließen. In den Berichten dürfen Kreditnehmer nicht namentlich genannt werden.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12068924","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+**§ 23. Verwaltungsaufwand und Befreiung von Abgaben.**
+(1) Der Verwaltungsaufwand des Fonds ist aus Fondsmitteln zu bestreiten.
+(2) Ein Voranschlag des voraussichtlichen Verwaltungsaufwandes, der im jeweiligen Wirtschaftsjahr zur Erfüllung der Aufgaben des Fonds notwendig ist, ist von der Geschäftsführung der ERP-Kreditkommission zur Beschlußfassung vorzulegen. Der Beschluß bedarf der Genehmigung der Bundesregierung.
+(3) Der Fonds ist von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsgebühren befreit, soweit sich diese Abgaben und Gebühren aus der Erfüllung der in diesem Bundesgesetz vorgesehenen Aufgaben des Fonds ergeben.
+(4) Werden gemäß § 3 Abs. 1 lit. e ausgestellte Finanzwechsel prolongiert oder an Stelle einer Prolongation neu ausgestellt, so sind die prolongierten oder solcherart neuausgestellten Wechsel unter der Voraussetzung von den Rechtsgebühren befreit, daß sie mit einem von der Oesterreichischen Nationalbank oder dem ermächtigten Kreditinstitut zu fertigenden Vermerk über das Vorliegen der Wechselgebührenfreiheit nach diesem Bundesgesetz versehen sind.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12068925","since":"1962-07-01"} -->
@@ -113,3 +184,13 @@ Das Bundesministerium für Finanzen wird ermächtigt, aus dem Bezug amerikanisch
 (3) Bei Ausübung dieses Aufsichtsrechtes ist auf die Bestimmungen dieses Bundesgesetzes sowie des Abkommens über die ERP-Counterpart-Regelung, BGBl. Nr. 206/1962, Bedacht zu nehmen und davon in einer Weise Gebrauch zu machen, daß insbesondere der in § 1 Abs. 2 genannte Zweck des Fonds unter Berücksichtigung der jeweiligen wirtschaftlichen Allgemeinlage in zweckmäßiger Weise verwirklicht wird.
 (4) Die Befassung der Bundesregierung und die Durchführung der Beschlüsse derselben in Angelegenheiten, die nach den Bestimmungen dieses Bundesgesetzes der Genehmigung der Bundesregierung bedürfen, obliegt dem Bundeskanzleramt.
 (5) Die Gebarung des Fonds unterliegt der Überprüfung durch den Rechnungshof.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12068928","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+VIII.
+Übergangsbestimmungen.
+§ 27.
+(1) Alle Stellen, die Konten, auf welchen sich im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Gelder des Eigenblocks des Fonds befinden, führen, haben diese mit Stand des Tages des Inkrafttretens dieses Bundesgesetzes abzuschließen und die Salden auf die gemäß § 19 Abs. 1 neugebildeten Konten des Fonds zu übertragen.
+(2) Pfandrechte und sonstige Rechte zur Sicherstellung von Investitionskrediten, die aus Mitteln des Eigenblocks vor Inkrafttreten dieses Bundesgesetzes gewährt worden sind, und die zugunsten einer Person, die nicht ein Kreditinstitut ist, bestellt worden sind, gehen mit Inkrafttreten dieses Bundesgesetzes auf den Fonds über. Der Übergang solcher Rechte wird durch Amtsbestätigungen bescheinigt, die vom Bundeskanzleramt auszustellen sind. Diese Amtsbestätigungen sind öffentliche Urkunden im Sinne des § 33 Abs. 1 des Allgemeinen Grundbuchgesetzes 1955, BGBl. Nr. 39. Soweit solche Rechte in öffentlichen Büchern oder in Schiffsregistern eingetragen sind, sind diese Bücher auf Antrag des Fonds zu berichtigen. Auf Pfandrechte und Rechte aus sonstigen Sicherheiten für Investitionskredite, die aus ERP-Mitteln vor Inkrafttreten dieses Bundesgesetzes gewährt worden sind und die zugunsten eines Kreditinstitutes bestellt wurden, sind die Bestimmungen des § 18 Abs. 2 sinngemäß anzuwenden.
+(3) Rechte und Pflichten des Bundes aus Treuhandverträgen und aus sonstigen Verträgen, soweit sie nicht Verträge über Investitionskredite sind, die Mittel des Eigenblocks zum Gegenstand haben, gehen auf den Fonds über. Der Fonds kann solche Verträge innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes jederzeit unter Einhaltung einer dreimonatigen Frist kündigen.
