@@ -85,7 +85,7 @@ Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre A
 (3) Jeder männliche österreichische Staatsbürger ist wehrpflichtig. Wer aus Gewissensgründen die Erfüllung der Wehrpflicht verweigert und hievon befreit wird, hat einen Ersatzdienst zu leisten. Das Nähere bestimmen die Gesetze.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12010544","since":"1983-07-01","amended_by":"BGBl. Nr. 175/1983"} -->
+<!-- {"label":"Art. 10","id":"NOR12010772","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -107,8 +107,9 @@ Starkstromwegerecht, soweit sich die Leitungsanlage auf zwei oder mehrere Lände
 Vermessungswesen;
 - 11. Arbeitsrecht, soweit es nicht unter Artikel 12 fällt; Sozial- und Vertragsversicherungswesen; Kammern für Arbeiter und Angestellte, mit Ausnahme solcher auf land- und forstwirtschaftlichem Gebiet;
 - 12. Gesundheitswesen mit Ausnahme des Leichen- und Bestattungswesens sowie des Gemeindesanitätsdienstes und Rettungswesens, hinsichtlich der Heil- und Pflegeanstalten, des Kurortewesens und der natürlichen Heilvorkommen jedoch nur die sanitäre Aufsicht; Maßnahmen zur Abwehr von gefährlichen Belastungen der Umwelt, die durch Überschreitung von Immissionsgrenzwerten entstehen; Veterinärwesen; Ernährungswesen einschließlich der Nahrungsmittelkontrolle;
-- 13. wissenschaftlicher und fachtechnischer Archiv- und Bibliotheksdienst; Angelegenheiten der künstlerischen und wissenschaftlichen Sammlungen und Einrichtungen des Bundes; alle Angelegenheiten der Bundestheater, worin jedoch die Bestimmung der Baulinie und des Niveaus sowie die baubehördliche Behandlung von Herstellungen, die das äußere Ansehen der Theatergebäude betreffen, nicht inbegriffen sind; Denkmalschutz; Angelegenheiten des Kultus;
-Volkszählungswesen sowie - unter Wahrung des Rechtes der Länder, im eigenen Land jegliche Statistik zu betreiben - sonstige Statistik, soweit sie nicht nur den Interessen eines einzelnen Landes dient;
+- 13. wissenschaftlicher und fachtechnischer Archiv- und Bibliotheksdienst; Angelegenheiten der künstlerischen und wissenschaftlichen Sammlungen und Einrichtungen des Bundes;
+Angelegenheiten der Bundestheater mit Ausnahme der Bauangelegenheiten; Denkmalschutz; Angelegenheiten des Kultus;
+Volkszählungswesen sowie - unter Wahrung der Rechte der Länder, im eigenen Land jegliche Statistik zu betreiben - sonstige Statistik, soweit sie nicht nur den Interessen eines einzelnen Landes dient;
 Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die nach ihren Zwecken über den Interessenbereich eines Landes hinausgehen und nicht schon bisher von den Ländern autonom verwaltet wurden;
 - 14. Organisation und Führung der Bundespolizei und der Bundesgendarmerie; Regelung der Errichtung und der Organisierung sonstiger Wachkörper, einschließlich ihrer Bewaffnung und des Rechtes zum Waffengebrauch;
 - 15. militärische Angelegenheiten; Kriegsschadenangelegenheiten und Fürsorge für Kriegsteilnehmer und deren Hinterbliebene; Fürsorge für Kriegsgräber; aus Anlaß eines Krieges oder im Gefolge eines solchen zur Sicherung der einheitlichen Führung der Wirtschaft notwendig erscheinende Maßnahmen, insbesondere auch hinsichtlich der Versorgung der Bevölkerung mit Bedarfsgegenständen;
@@ -119,7 +120,7 @@ Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
 (3) Bevor der Bund Staatsverträge, die Durchführungsmaßnahmen im Sinne des Artikels 16 erforderlich machen oder die den selbständigen Wirkungsbereich der Länder in anderer Weise berühren, abschließt, hat er den Ländern Gelegenheit zur Stellungnahme zu geben.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12007817","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 11","id":"NOR12010773","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft und Heimatrecht;
@@ -132,10 +133,10 @@ Schiffahrtsanlagen und Zwangsrechte an solchen Anlagen, soweit sie sich nicht au
 (2) Soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, werden das Verwaltungsverfahren, die allgemeinen Bestimmungen des Verwaltungsstrafrechtes, das Verwaltungsstrafverfahren und die Verwaltungsvollstreckung auch in den Angelegenheiten, in denen die Gesetzgebung den Ländern zusteht, insbesondere auch in den Angelegenheiten des Abgabenwesens, durch Bundesgesetz geregelt; abweichende Regelungen können in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen nur dann getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind.
 (3) Die Durchführungsverordnungen zu den nach den Absätzen 1 und 2 ergehenden Bundesgesetzen sind, soweit in diesen Gesetzen nicht anderes bestimmt ist, vom Bund zu erlassen. Die Art der Kundmachung von Durchführungsverordnungen, zu deren Erlassung die Länder in den Angelegenheiten des Absatzes 1 Z. 4 und 6 bundesgesetzlich ermächtigt werden, kann durch Bundesgesetz geregelt werden.
 (4) Die Handhabung der gemäß Absatz 2 ergehenden Gesetze und der hiezu erlassenen Durchführungsverordnungen steht dem Bund oder den Ländern zu, je nachdem, ob die den Gegenstand des Verfahrens bildende Angelegenheit der Vollziehung nach Bundes- oder Landessache ist.
-(5) Die Rechtsprechung oberster Instanz im Verfahren vor den Verwaltungsbehörden wegen Verwaltungsübertretungen steht Verwaltungsstrafsenaten zu, die bei den zuständigen Behörden zu bilden sind. Die Mitglieder der Senate sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Den Vorsitz führt der Vorstand der Behörde oder ein von ihm entsendeter Vertreter, der rechtskundig sein muß. Der Bund bestellt zwei Mitglieder auch in den Fällen, in denen die Senate nicht bei Bundesbehörden gebildet werden. Zur Handhabung des gesetzlich vorgesehenen Gnadenrechtes sind auf Grund der Anträge der Verwaltungsstrafsenate in den Verwaltungsstrafsachen der mittelbaren Bundesverwaltung die Landeshauptmänner, in den Angelegenheiten des selbständigen Wirkungsbereiches der Länder die Landesregierungen berufen. Das Nähere über die Einrichtung der Verwaltungsstrafsenate und ihre Tätigkeit wird durch Bundesgesetz geregelt.
+(5) (Anm.: Aufgehoben durch Art. I Z 2 BVG, BGBl. Nr. 490/1984.)
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12010545","since":"1983-07-01","amended_by":"BGBl. Nr. 175/1983"} -->
+<!-- {"label":"Art. 12","id":"NOR12010774","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
 - 1. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter Art. 10 fällt; Volkspflegestätten, Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten; vom gesundheitlichen Standpunkt aus an Kurorte sowie Kuranstalten und Kureinrichtungen zu stellende Anforderungen; natürliche Heilvorkommen;
@@ -146,6 +147,7 @@ Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessa
 - 6. Arbeiterrecht sowie Arbeiter- und Angestelltenschutz, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt.
 (2) In den Angelegenheiten der Bodenreform steht die Entscheidung in oberster Instanz und in der Landesinstanz Senaten zu, die aus dem Vorsitzenden und aus Richtern, Verwaltungsbeamten und Sachverständigen als Mitgliedern bestehen; der in oberster Instanz zur Entscheidung berufene Senat wird beim zuständigen Bundesministerium eingesetzt. Die Einrichtung, die Aufgaben und das Verfahren der Senate sowie die Grundsätze für die Einrichtung der mit den Angelegenheiten der Bodenreform sonst noch befaßten Behörden werden durch Bundesgesetz geregelt. Darin ist zu bestimmen, daß die Bescheide der Senate nicht der Aufhebung und Abänderung im Verwaltungsweg unterliegen; der Ausschluß eines ordentlichen Rechtsmittels von der Behörde erster Instanz an die Landesinstanz ist unzulässig.
 (3) Wenn und insoweit in den Angelegenheiten des Elektrizitätswesens die Bescheide der Landesinstanzen voneinander abweichen oder die Landesregierung als einzige Landesinstanz zuständig war, geht die Zuständigkeit in einer solchen Angelegenheit, wenn es eine Partei innerhalb der bundesgesetzlich festzusetzenden Frist verlangt, an das sachlich zuständige Bundesministerium über. Sobald dieses entschieden hat, treten die bisher gefällten Bescheide der Landesbehörden außer Kraft.
+(4) Grundsatzgesetze und Grundsatzbestimmungen in Bundesgesetzen sind als solche ausdrücklich zu bezeichnen.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12002687","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -371,17 +373,18 @@ Artikel 35. (1) Die Mitglieder des Bundesrates und ihre Ersatzmänner werden von
 (4) Die Bestimmungen der Artikel 34 und 35 können nur abgeändert werden, wenn im Bundesrat - abgesehen von der für seine Beschlußfassung überhaupt erforderlichen Stimmenmehrheit - die Mehrheit der Vertreter von wenigstens vier Ländern die Änderung angenommen hat.
 
 ## Art. 36
-<!-- {"label":"Art. 36","id":"NOR12002710","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 36","id":"NOR12010775","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 36. (1) Im Vorsitz des Bundesrates wechseln die Länder halbjährlich in alphabetischer Reihenfolge.
 (2) Als Vorsitzender fungiert der an erster Stelle entsendete Vertreter des zum Vorsitz berufenen Landes; die Bestellung der Stellvertreter regelt die Geschäftsordnung des Bundesrates.
 (3) Der Bundesrat wird von seinem Vorsitzenden an den Sitz des Nationalrates einberufen. Der Vorsitzende ist verpflichtet, den Bundesrat sofort einzuberufen, wenn wenigstens ein Viertel seiner Mitglieder oder die Bundesregierung es verlangt.
+(4) Die Landeshauptmänner sind berechtigt, an allen Verhandlungen des Bundesrates teilzunehmen. Sie haben nach den näheren Bestimmungen der Geschäftsordnung des Bundesrates das Recht, auf ihr Verlangen jedesmal zu Angelegenheiten ihres Landes gehört zu werden.
 
 ## Art. 37
-<!-- {"label":"Art. 37","id":"NOR12002711","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 37","id":"NOR12010776","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
-Artikel 37. (1) Zu einem Beschluß des Bundesrates ist, soweit in diesem Gesetz nicht anderes bestimmt ist, die Anwesenheit von mindestens einem Drittel der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
-(2) Der Bundesrat gibt sich seine Geschäftsordnung durch Beschluß. Dieser Beschluß kann nur bei Anwesenheit der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gefaßt werden.
+Artikel37. (1) Zu einem Beschluß des Bundesrates ist, soweit in diesem Gesetz nicht anders bestimmt ist oder in der Geschäftsordnung des Bundesrates für einzelne Angelegenheiten nicht anders festgelegt ist, die Anwesenheit von mindestens einem Drittel der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
+(2) Der Bundesrat gibt sich seine Geschäftsordnung durch den Beschluß. Dieser Beschluß kann nur bei Anwesenheit der Hälfte der Mitglieder mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen gefaßt werden. In der Geschäftsordnung können auch über den inneren Bereich des Bundesrates hinauswirkende Bestimmungen getroffen werden, sofern dies für die Regelung der Geschäftsbehandlung im Bundesrat erforderlich ist. Der Geschäftsordnung kommt die Wirkung eines Bundesgesetzes zu; sie ist durch den Bundeskanzler im Bundesgesetzblatt kundzumachen.
 (3) Die Sitzungen des Bundesrates sind öffentlich. Die Öffentlichkeit kann jedoch gemäß den Bestimmungen der Geschäftsordnung durch Beschluß aufgehoben werden. Die Bestimmungen des Artikels 33 gelten auch für öffentliche Sitzungen des Bundesrates und seiner Ausschüsse.
 
 ## Art. 38
@@ -425,10 +428,11 @@ Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich von 
 Artikel 43. Einer Volksabstimmung ist jeder Gesetzesbeschluß des Nationalrates nach Beendigung des Verfahrens gemäß Artikel 42, jedoch vor seiner Beurkundung durch den Bundespräsidenten, zu unterziehen, wenn der Nationalrat es beschließt oder die Mehrheit der Mitglieder des Nationalrates es verlangt.
 
 ## Art. 44
-<!-- {"label":"Art. 44","id":"NOR12002718","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 44","id":"NOR12010777","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
-Artikel 44. (1) Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden; sie sind als solche (“Verfassungsgesetz”, “Verfassungsbestimmung”) ausdrücklich zu bezeichnen.
-(2) Jede Gesamtänderung der Bundesverfassung, eine Teiländerung aber nur, wenn dies von einem Drittel der Mitglieder des Nationalrates oder des Bundesrates verlangt wird, ist nach Beendigung des Verfahrens gemäß Artikel 42, jedoch vor der Beurkundung durch den Bundespräsidenten, einer Abstimmung des gesamten Bundesvolkes zu unterziehen.
+Artikel 44. (1) Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden; sie sind als solche ("Verfassungsgesetz", "Verfassungsbestimmung") ausdrücklich zu bezeichnen.
+(2) Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen, durch die die Zuständigkeit der Länder in Gesetzgebung oder Vollziehung eingeschränkt wird, bedürfen überdies der in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen zu erteilenden Zustimmung des Bundesrates.
+(3) Jede Gesamtänderung der Bundesverfassung, eine Teiländerung aber nur, wenn dies von einem Drittel der Mitglieder des Nationalrates oder des Bundesrates verlangt wird, ist nach Beendigung des Verfahrens gemäß Artikel 42, jedoch vor der Beurkundung durch den Bundespräsidenten, einer Abstimmung des gesamten Bundesvolkes zu unterziehen.
 
 ## Art. 45
 <!-- {"label":"Art. 45","id":"NOR12002719","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -476,12 +480,12 @@ Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministe
 (3) Von dem der Herausgabe der Wiederverlautbarung folgenden Tag an sind alle Gerichte und Verwaltungsbehörden für die danach verwirklichten Tatbestände an den wiederverlautbarten Text des Bundesgesetzes gebunden.
 
 ## Art. 50
-<!-- {"label":"Art. 50","id":"NOR12006363","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
+<!-- {"label":"Art. 50","id":"NOR12010778","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 **E. Mitwirkung des Nationalrates und des Bundesrates an der Vollziehung des Bundes.**
 Artikel 50. (1) Politische Staatsverträge, andere nur, sofern sie gesetzändernden oder gesetzesergänzenden Inhalt haben, dürfen nur mit Genehmigung des Nationalrates abgeschlossen werden.
 (2) Anläßlich der Genehmigung eines unter Absatz 1 fallenden Staatsvertrages kann der Nationalrat beschließen, daß dieser Staatsvertrag durch Erlassung von Gesetzen zu erfüllen ist.
-(3) Auf Beschlüsse des Nationalrates nach Absatz 1 und Absatz 2 sind die Bestimmungen des Artikels 42 Absatz 1 bis 4 und, wenn durch den Staatsvertrag Verfassungsrecht geändert oder ergänzt wird, die Bestimmungen des Artikels 44 Absatz 1 sinngemäß anzuwenden; in einem gemäß Absatz 1 gefaßten Genehmigungsbeschluß sind solche Staatsverträge oder solche in Staatsverträgen enthaltene Bestimmungen ausdrücklich als “verfassungsändernd” zu bezeichnen.
+(3) Auf Beschlüsse des Nationalrates nach Abs. 1 und Abs. 2 sind Art. 42 Abs. 1 bis 4 und, wenn durch den Staatsvertrag Verfassungsrecht geändert oder ergänzt wird, Art. 44 Abs. 1 und 2 sinngemäß anzuwenden; in einem gemäß Abs. 1 gefaßten Genehmigungsbeschluß sind solche Staatsverträge oder solche in Staatsverträgen enthaltene Bestimmungen ausdrücklich als “verfassungsändernd” zu bezeichnen.
 
 ## Art. 51
 <!-- {"label":"Art. 51","id":"NOR12006073","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
@@ -845,10 +849,12 @@ Artikel 96. (1) Die Mitglieder des Landtages genießen die gleiche Immunität wi
 (2) Die Bestimmungen der Artikel 32 und 33 gelten auch für die Sitzungen der Landtage und ihrer Ausschüsse.
 
 ## Art. 97
-<!-- {"label":"Art. 97","id":"NOR12007832","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 97","id":"NOR12010781","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 97. (1) Zu einem Landesgesetz ist der Beschluß des Landtages, die Beurkundung und Gegenzeichnung nach den Bestimmungen der Landesverfassung und die Kundmachung durch den Landeshauptmann im Landesgesetzblatt erforderlich.
 (2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muß hiezu die Zustimmung der Bundesregierung eingeholt werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen von dem Tage, an dem der Gesetzesbeschluß beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
+(3) Wenn die sofortige Erlassung von Maßnahmen, die verfassungsgemäß einer Beschlußfassung des Landtages bedürfen, zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, in der der Landtag nicht rechtzeitig zusammentreten kann oder in seiner Tätigkeit durch höhere Gewalt behindert ist, kann die Landesregierung im Einvernehmen mit einem nach dem Grundsatz der Verhältniswahl bestellten Ausschuß des Landtages diese Maßnahmen durch vorläufige gesetzändernde Verordnungen treffen. Sie sind von der Landesregierung unverzüglich der Bundesregierung zur Kenntnis zu bringen. Sobald das Hindernis für das Zusammentreten des Landtages weggefallen ist, ist dieser einzuberufen. Art. 18 Abs. 4 gilt sinngemäß.
+(4) Die im Abs. 3 bezeichneten Verordnungen dürfen jedenfalls nicht eine Abänderung landesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Landes, noch eine finanzielle Belastung des Bundes, der Bezirke oder Gemeinden, noch finanzielle Verpflichtungen der Staatsbürger, noch eine Veräußerung von Staatsgut, noch Maßnahmen in den im Art. 12 Abs. 1 Z 6 bezeichneten Angelegenheiten, noch endlich solche in Angelegenheiten der Kammern für Arbeiter und Angestellte auf land- und forstwirtschaftlichem Gebiet zum Gegenstand haben.
 
 ## Art. 98
 <!-- {"label":"Art. 98","id":"NOR12010549","since":"1983-07-01","amended_by":"BGBl. Nr. 175/1983"} -->
@@ -865,9 +871,9 @@ Artikel 99. (1) Die durch Landesverfassungsgesetz zu erlassende Landesverfassung
 (2) Ein Landesverfassungsgesetz kann nur bei Anwesenheit der Hälfte der Mitglieder des Landtages und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## Art. 100
-<!-- {"label":"Art. 100","id":"NOR12002774","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 100","id":"NOR12010782","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
-Artikel 100. (1) Jeder Landtag kann auf Antrag der Bundesregierung mit Zustimmung des Bundesrates vom Bundespräsidenten aufgelöst werden. Die Zustimmung des Bundesrates muß bei Anwesenheit der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden. An der Abstimmung dürfen die Vertreter des Landes, dessen Landtag aufgelöst werden soll, nicht teilnehmen.
+Artikel 100. (1) Jeder Landtag kann auf Antrag der Bundesregierung mit Zustimmung des Bundesrates vom Bundespräsidenten aufgelöst werden; eine solche Auflösung darf jedoch nur einmal aus dem gleichen Anlaß verfügt werden. Die Zustimmung des Bundesrates muß bei Anwesenheit der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden. An der Abstimmung dürfen die Vertreter des Landes, dessen Landtag aufgelöst werden soll, nicht teilnehmen.
 (2) Im Falle der Auflösung sind nach den Bestimmungen der Landesverfassung binnen drei Wochen Neuwahlen auszuschreiben; die Einberufung des neugewählten Landtages hat binnen vier Wochen nach der Wahl zu erfolgen.
 
 ## Art. 101
@@ -879,7 +885,7 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR12007834","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 102","id":"NOR12010783","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeibehörden, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Artikel 20 Absatz 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Absatz 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden versehen werden:
@@ -889,6 +895,7 @@ Grenzvermarkung, Waren- und Viehverkehr mit dem Ausland, Zollwesen, Regelung und
 (5) Im örtlichen Wirkungsbereich einer Bundespolizeibehörde, der eine Bundessicherheitswache beigegeben ist, darf von einer anderen Gebietskörperschaft ein Wachkörper nicht aufgestellt und unterhalten werden. Die Auflösung von Wachkörpern, deren Errichtung oder Beibehaltung im Widerspruch mit dieser Bestimmung steht, fällt in die Vollziehung des Bundes.
 (6) Die Errichtung von Bundespolizeibehörden, die Festsetzung ihres örtlichen Wirkungsbereiches und auf Verwaltungsgebieten, auf denen die nach Artikel 10 ergehenden Bundesgesetze eine Vollziehung durch Bundespolizeibehörden vorsehen, ihres sachlichen Wirkungsbereiches, ferner die Erlassung der besonderen Dienstvorschriften für ihre Organe erfolgen durch Verordnung der Bundesregierung. Soweit einer solchen Behörde die Besorgung von Angelegenheiten übertragen werden soll, die in den selbständigen Vollziehungsbereich des Landes fallen, kann die Verordnung erst erlassen werden, wenn die Übertragung dieser Geschäfte an die Bundespolizeibehörde durch ein Gesetz des betreffenden Landes ausgesprochen worden ist.
 (7) Ergibt sich in einzelnen Gemeinden die Notwendigkeit, wegen Gefährdung der öffentlichen Ruhe und Ordnung besondere Maßnahmen zu treffen, so kann der zuständige Bundesminister mit diesen Maßnahmen für die Dauer der Gefährdung eigene Bundesorgane betrauen.
+(8) Wenn in einem Land in Angelegenheiten der unmittelbaren Bundesverwaltung die sofortige Erlassung von Maßnahmen zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, zu der die obersten Organe der Verwaltung des Bundes wegen höherer Gewalt dazu nicht in der Lage sind, hat der Landeshauptmann an deren Stelle die Maßnahmen zu treffen.
 
 ## Art. 103
 <!-- {"label":"Art. 103","id":"NOR12007835","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
@@ -899,10 +906,10 @@ Artikel 103. (1) In den Angelegenheiten der mittelbaren Bundesverwaltung ist der
 (4) In den Angelegenheiten der mittelbaren Bundesverwaltung endet der administrative Instanzenzug, sofern der Landeshauptmann als Rechtsmittelbehörde zu entscheiden hat und nicht durch Bundesgesetz ausnahmsweise auf Grund der Bedeutung der Angelegenheit ausdrücklich anderes bestimmt ist, beim Landeshauptmann; steht die Entscheidung in erster Instanz dem Landeshauptmann zu, so geht der Instanzenzug in den Angelegenheiten der mittelbaren Bundesverwaltung, wenn nicht bundesgesetzlich anderes bestimmt ist, bis zum zuständigen Bundesminister.
 
 ## Art. 104
-<!-- {"label":"Art. 104","id":"NOR12002779","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 104","id":"NOR12010784","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 104. (1) Die Bestimmungen des Artikels 102 sind auf Einrichtungen zur Besorgung der im Artikel 17 bezeichneten Geschäfte des Bundes nicht anzuwenden.
-(2) Die mit der Verwaltung des Bundesvermögens betrauten Bundesminister können jedoch die Besorgung solcher Geschäfte dem Landeshauptmann und den ihm unterstellten Behörden im Land übertragen. Eine solche Übertragung kann jederzeit ganz oder teilweise widerrufen werden. Inwieweit in besonderen Ausnahmefällen für die bei Besorgung solcher Geschäfte aufgelaufenen Kosten vom Bund ein Ersatz geleistet wird, wird durch Bundesgesetz bestimmt.
+(2) Die mit der Verwaltung des Bundesvermögens betrauten Bundesminister können jedoch die Besorgung solcher Geschäfte dem Landeshauptmann und den ihm unterstellten Behörden im Land übertragen. Eine solche Übertragung kann jederzeit ganz oder teilweise widerrufen werden. Inwieweit in besonderen Ausnahmefällen für die bei Besorgung solcher Geschäfte aufgelaufenen Kosten vom Bund ein Ersatz geleistet wird, wird durch Bundesgesetz bestimmt. Art. 103 Abs. 2 und 3 gilt sinngemäß.
 
 ## Art. 105
 <!-- {"label":"Art. 105","id":"NOR12002780","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -928,9 +935,9 @@ Artikel 108. Für die Bundeshauptstadt Wien als Land hat der Gemeinderat auch di
 Artikel 109. In den Angelegenheiten der mittelbaren Bundesverwaltung geht der Instanzenzug, soweit ein solcher nicht durch Bundesgesetz ausgeschlossen ist, im Lande Wien vom Magistrat als Bezirksverwaltungsbehörde oder, soweit in erster Instanz Bundesbehörden mit der Vollziehung betraut sind (Artikel 102 Absatz 1 zweiter Satz), von diesen an den Bürgermeister als Landeshauptmann; im übrigen gilt Artikel 103 Absatz 4.
 
 ## Art. 110
-<!-- {"label":"Art. 110","id":"NOR12002785","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 110","id":"NOR12010785","since":"1985-01-01"} -->
 
-Artikel 110. Der gemäß Artikel 11, Absatz 5, zur Rechtsprechung oberster Instanz in Verwaltungsstrafsachen des selbständigen Wirkungsbereiches des Landes beim Magistrat der Bundeshauptstadt Wien als Amt der Landesregierung zu bildende Verwaltungsstrafsenat hat zugleich auch die Rechtsprechung oberster Instanz in den Verwaltungsstrafsachen der mittelbaren Bundesverwaltung zu besorgen; zur Handhabung des gesetzlich vorgesehenen Gnadenrechtes ist in diesen Fällen auf Grund der Anträge des Verwaltungsstrafsenates der Bürgermeister als Landeshauptmann berufen.
+Artikel 110. (Anm.: Aufgehoben durch BVG, BGBl. Nr. 490/1984.)
 
 ## Art. 111
 <!-- {"label":"Art. 111","id":"NOR12002786","since":"1945-12-19"} -->
@@ -952,16 +959,27 @@ Artikel 115.
 (2) Soweit nicht ausdrücklich eine Zuständigkeit des Bundes festgesetzt ist, hat die Landesgesetzgebung das Gemeinderecht nach den Grundsätzen der folgenden Artikel dieses Abschnittes zu regeln. Die Zuständigkeit zur Regelung der gemäß den Artikeln 118 und 119 von den Gemeinden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 
 ## Art. 116
-<!-- {"label":"Art. 116","id":"NOR12006160","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 116","id":"NOR12010786","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 116.
 (1) Jedes Land gliedert sich in Gemeinden. Die Gemeinde ist Gebietskörperschaft mit dem Recht auf Selbstverwaltung und zugleich Verwaltungssprengel. Jedes Grundstück muß zu einer Gemeinde gehören.
 (2) Die Gemeinde ist selbständiger Wirtschaftskörper. Sie hat das Recht, innerhalb der Schranken der allgemeinen Bundes- und Landesgesetze Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, wirtschaftliche Unternehmungen zu betreiben sowie im Rahmen der Finanzverfassung ihren Haushalt selbständig zu führen und Abgaben auszuschreiben.
 (3) Einer Gemeinde mit mindestens 20.000 Einwohnern ist, wenn Landesinteressen hiedurch nicht gefährdet werden, auf ihren Antrag durch Landesgesetz ein eigenes Statut (Stadtrecht) zu verleihen. Ein solcher Gesetzesbeschluß darf nur mit Zustimmung der Bundesregierung kundgemacht werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluß bei dem zuständigen Bundesministerium eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß diese verweigert wird. Eine Stadt mit eigenem Statut hat neben den Aufgaben der Gemeindeverwaltung auch die der Bezirksverwaltung zu besorgen.
-(4) Durch die zuständige Gesetzgebung (Artikel 10 bis 15) kann für einzelne Zwecke die Bildung von Gemeindeverbänden vorgesehen werden. Soweit solche Gemeindeverbände Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen sollen, ist den verbandsangehörigen Gemeinden ein maßgebender Einfluß auf die Besorgung der Aufgaben des Verbandes einzuräumen. Bei der Bildung von Gemeindeverbänden im Wege der Vollziehung sind die beteiligten Gemeinden vorher zu hören.
+(4) (Anm.: Aufgehoben durch Art. I Z 14 BVG, BGBl. Nr. 490/1984.)
+
+## Art. 116a
+<!-- {"label":"Art. 116a","id":"NOR12010787","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+
+Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches können sich Gemeinden durch Vereinbarung zu Gemeindeverbänden zusammenschließen. Eine solche Vereinbarung bedarf der Genehmigung der Aufsichtsbehörde. Die Genehmigung ist durch Verordnung zu erteilen, wenn eine dem Gesetz entsprechende Vereinbarung der beteiligten Gemeinden vorliegt und die Bildung des Gemeindeverbandes
+- 1. im Falle der Besorgung von Aufgaben der Hoheitsverwaltung die Funktion der beteiligten Gemeinden als Selbstverwaltungskörper nicht gefährdet,
+- 2. im Falle der Besorgung von Aufgaben der Gemeinden als Träger von Privatrechten aus Gründen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit im Interesse der beteiligten Gemeinden gelegen ist.
+(2) Im Interesse der Zweckmäßigkeit kann die zuständige Gesetzgebung (Art. 10 bis 15) zur Besorgung einzelner Aufgaben die Bildung von Gemeindeverbänden vorsehen, doch darf dadurch die Funktion der Gemeinden als Selbstverwaltungskörper und Verwaltungssprengel nicht gefährdet werden. Bei der Bildung von Gemeindeverbänden im Wege der Vollziehung sind die beteiligten Gemeinden vorher zu hören.
+(3) Soweit Gemeindeverbände Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen sollen, ist den verbandsangehörigen Gemeinden ein maßgebender Einfluß auf die Besorgung der Aufgaben des Gemeindeverbandes einzuräumen.
+(4) Die Landesgesetzgebung hat die Organisation der Gemeindeverbände zu regeln, wobei als deren Organe jedenfalls eine Verbandsversammlung, die aus gewählten Vertretern aller verbandsangehörigen Gemeinden zu bestehen hat, und ein Verbandsobmann vorzusehen sind. Für Gemeindeverbände, die durch Vereinbarung gebildet worden sind, sind weiters Bestimmungen über den Beitritt und Austritt von Gemeinden sowie über die Auflösung des Gemeindeverbandes zu treffen.
+(5) Die Zuständigkeit zur Regelung der von den Gemeindeverbänden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR12006161","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 117","id":"NOR12010788","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 **Artikel117.**
 (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
@@ -973,9 +991,10 @@ Artikel 116.
 (4) Die Sitzungen des Gemeinderates sind öffentlich, es können jedoch Ausnahmen vorgesehen werden. Wenn der Gemeindevoranschlag oder der Gemeinderechnungsabschluß behandelt wird, darf die Öffentlichkeit nicht ausgeschlossen werden.
 (5) Im Gemeinderat vertretene Wahlparteien haben nach Maßgabe ihrer Stärke Anspruch auf Vertretung im Gemeindevorstand.
 (6) Die Geschäfte der Gemeinden werden durch das Gemeindeamt (Stadtamt), jene der Städte mit eigenem Statut durch den Magistrat besorgt. Zum Leiter des inneren Dienstes des Magistrates ist ein rechtskundiger Verwaltungsbeamter als Magistratsdirektor zu bestellen.
+(7) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
 ## Art. 118
-<!-- {"label":"Art. 118","id":"NOR12006162","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 118","id":"NOR12010789","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 118.
 (1) Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land übertragener.
@@ -995,7 +1014,7 @@ Artikel 118.
 - 11. freiwillige Feilbietungen beweglicher Sachen.
 (4) Die Gemeinde hat die Angelegenheiten des eigenen Wirkungsbereiches im Rahmen der Gesetze und Verordnungen des Bundes und des Landes in eigener Verantwortung frei von Weisungen und - vorbehaltlich der Bestimmungen des Artikels 119a Absatz 5 - unter Ausschluß eines Rechtsmittels an Verwaltungsorgane außerhalb der Gemeinde zu besorgen. Dem Bund und dem Land kommt gegenüber der Gemeinde bei Besorgung ihres eigenen Wirkungsbereiches ein Aufsichtsrecht (Artikel 119a) zu. Die Bestimmungen des Artikels 12 Absatz 2 bleiben unberührt.
 (5) Der Bürgermeister, die Mitglieder des Gemeindevorstandes (Stadtrates, Stadtsenates) und allenfalls bestellte andere Organe der Gemeinde sind für die Erfüllung ihrer dem eigenen Wirkungsbereich der Gemeinde zugehörigen Aufgaben dem Gemeinderat verantwortlich.
-(6) In den Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde das Recht, ortspolizeiliche Verordnungen nach freier Selbstbestimmung zur Abwehr oder zur Beseitigung von das örtliche Gemeinschaftsleben störenden Mißständen zu erlassen, sowie deren Nichtbefolgung als Verwaltungsübertretung zu erklären. Solche Verordnungen dürfen nicht gegen bestehende Gesetze und Verordnungen des Bundes und des Landes verstoßen.
+(6) In den Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde das Recht, ortspolizeiliche Verordnungen nach freier Selbstbestimmung zur Abwehr unmittelbar zu erwartender oder zur Beseitigung bestehender, das örtliche Gemeinschaftsleben störender Mißstände zu erlassen, sowie deren Nichtbefolgung als Verwaltungsübertretung zu erklären. Solche Verordnungen dürfen nicht gegen bestehende Gesetze und Verordnungen des Bundes und des Landes verstoßen.
 (7) Auf Antrag einer Gemeinde kann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereiches nach Maßgabe des Artikels 119a Absatz 3 durch Verordnung der Landesregierung beziehungsweise durch Verordnung des Landeshauptmannes auf eine staatliche Behörde übertragen werden. Soweit durch eine solche Verordnung eine Zuständigkeit auf eine Bundesbehörde übertragen werden soll, bedarf sie der Zustimmung der Bundesregierung. Soweit durch eine solche Verordnung des Landeshauptmannes eine Zuständigkeit auf eine Landesbehörde übertragen werden soll, bedarf sie der Zustimmung der Landesregierung. Eine solche Verordnung ist aufzuheben, sobald der Grund für ihre Erlassung weggefallen ist. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach Absatz 6.
 
 ## Art. 119
@@ -1008,7 +1027,7 @@ Artikel 119.
 (4) Wegen Gesetzesverletzung sowie wegen Nichtbefolgung einer Verordnung oder einer Weisung können die in den Absätzen 2 und 3 genannten Organe, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, wenn sie auf dem Gebiet der Bundesvollziehung tätig waren, vom Landeshauptmann, wenn sie auf dem Gebiet der Landesvollziehung tätig waren, von der Landesregierung ihres Amtes verlustig erklärt werden. Die allfällige Mitgliedschaft einer solchen Person zum Gemeinderat wird hiedurch nicht berührt.
 
 ## Art. 119a
-<!-- {"label":"Art. 119a","id":"NOR12006164","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 119a","id":"NOR12010790","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
 
 Artikel 119a.
 (1) Der Bund und das Land üben das Aufsichtsrecht über die Gemeinde dahin aus, daß diese bei Besorgung des eigenen Wirkungsbereiches die Gesetze und Verordnungen nicht verletzt, insbesondere ihren Wirkungsbereich nicht überschreitet und die ihr gesetzlich obliegenden Aufgaben erfüllt.
@@ -1020,7 +1039,7 @@ Artikel 119a.
 (7) Sofern die zuständige Gesetzgebung (Absatz 3) als Aufsichtsmittel die Auflösung des Gemeinderates vorsieht, kommt diese Maßnahme in Ausübung des Aufsichtsrechtes des Landes der Landesregierung, in Ausübung des Aufsichtsrechtes des Bundes dem Landeshauptmann zu. Die Zulässigkeit der Ersatzvornahme als Aufsichtsmittel ist auf die Fälle unbedingter Notwendigkeit zu beschränken. Die Aufsichtsmittel sind unter möglichster Schonung erworbener Rechte Dritter zu handhaben.
 (8) Einzelne von der Gemeinde im eigenen Wirkungsbereich zu treffende Maßnahmen, durch die auch überörtliche Interessen in besonderem Maß berührt werden, insbesondere solche von besonderer finanzieller Bedeutung, können durch die zuständige Gesetzgebung (Absatz 3) an eine Genehmigung der Aufsichtsbehörde gebunden werden. Als Grund für die Versagung der Genehmigung darf nur ein Tatbestand vorgesehen werden, der die Bevorzugung überörtlicher Interessen eindeutig rechtfertigt.
 (9) Die Gemeinde hat im aufsichtsbehördlichen Verfahren Parteistellung; sie ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Artikel 131 und 132) und vor dem Verfassungsgerichtshof (Artikel 144) Beschwerde zu führen.
-(10) Die Bestimmungen dieses Artikels sind auf die Aufsicht über Gemeindeverbände, soweit diese Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen (Artikel 116 Absatz 4), entsprechend anzuwenden.
+(10) Die Bestimmungen dieses Artikels sind auf die Aufsicht über Gemeindeverbände, soweit diese Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen, entsprechend anzuwenden.
 
 ## Art. 120
 <!-- {"label":"Art. 120","id":"NOR12007838","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
