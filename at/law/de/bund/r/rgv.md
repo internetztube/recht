@@ -176,6 +176,16 @@ Dienstverrichtungen im Dienstort
 
 §24. Im Bezug eines Haushaltungszuschusses stehende Beamte, die länger als drei Monate dienstzugeteilt sind, erhalten nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Dem Familienmitglied gebührt dieselbe Wagen(Schiffs)klasse wie dem Beamten.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR12099383","since":"1980-11-01","amended_by":"BGBl. Nr. 595/1980"} -->
+
+§25a. (1) Bei Dienstreisen und Dienstzuteilungen nach §25 Abs.1 sind dem Beamten folgende Nebenkosten zu ersetzen:
+- a) die notwendigen Anschaffungskosten für den Reisepaß;
+- b) die Kosten der Sichtvermerke;
+- c) die Kosten medizinischer Untersuchungen und gesundheitspolizeilich vorgeschriebener Impfungen;
+- d) die Kosten der Lichtbilder für die Reisedokumente mit dem Betrag von 30S je Lichtbild.
+(2) Der Ersatz der im Abs.1 aufgezählten Nebenkosten gebührt dem Beamten auch für die Familienmitglieder, für die er nach §29 Abs.1 lit.b, §35b oder §35c Anspruch auf Reisekostenersatz hat.
+
 ## § 25c
 <!-- {"label":"§ 25c","id":"NOR12096232","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
 
@@ -462,6 +472,12 @@ Spielbankaufsicht
 
 **Eichdienst**
 § 63. Die für die Vornahme eichtechnischer Amtshandlungen und für die Durchführung eichpolizeilicher Überprüfungen im Dienstort außerhalb der Dienststelle anfallenden Gebühren sind in besonderen Vorschriften geregelt.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12099384","since":"1980-11-01","amended_by":"BGBl. Nr. 595/1980"} -->
+
+**Wasserbaudienst**
+§ 65. Für die Beamten des Wasserbaudienstes tritt bei Anwendung des § 13 an die Stelle des politischen Bezirkes der Bauleitungsbereich; hiebei gilt für die Beamten des Wasserbauhilfsdienstes die dauernd zugewiesene Dienststrecke als Dienstort.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12093316","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
