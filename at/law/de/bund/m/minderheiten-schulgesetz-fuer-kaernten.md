@@ -89,10 +89,10 @@ language_status: "official"
 (3) Für die Schulen gemäß Abs. 1 sind unter Bedachtnahme auf Abs. 2 Berechtigungssprengel festzulegen. Die Berechtigungssprengel für im § 12 lit. a genannten Schulen sind unter Bedachtnahme auf die auf Grund des § 13 des Pflichtschulerhaltungs-Grundsatzgesetzes, BGBl. Nr. 163/1955, in der jeweils geltenden Fassung erlassenen ausführungsgesetzlichen Bestimmungen festzulegen. Die Berechtigungssprengel für die im § 12 lit. b und c genannten Schulen umfassen jeweils das Gebiet der für die betreffenden Schulen gemäß den genannten ausführungsgesetzlichen Bestimmungen festgelegten allgemeinen Schulsprengel.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR12118253","since":"1990-07-14","amended_by":"BGBl. Nr. 420/1990"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR12127961","since":"1998-08-19","amended_by":"BGBl. I Nr. 137/1998"} -->
 
 § 11. (1) Neben den gemäß § 10 festgelegten Schulen sind jene Schulen als für die slowenische Minderheit in Betracht kommende Volks- und Hauptschulen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im Artikel 7 Z 2 des Staatsvertrages BGBl. Nr. 152/1955 festgelegten Rechtsanspruches besteht. Hiebei genügt für Volksschulen ein nachhaltiger Bedarf an einer Klasse (auch Schulstufen übergreifend), für Hauptschulen gemäß § 12 lit. a an einer Klasse auf jeder Schulstufe und für Abteilungen an Hauptschulen gemäß § 12 lit. c an einer Abteilung auf jeder Schulstufe. Bei der Feststellung des Bedarfes ist davon auszugehen, daß ab der folgenden Anzahl von Anmeldungen geführt werden darf:
-- 1. eine Vorschulgruppe (mit einem Unterricht an drei Tagen) ab vier Anmeldungen,
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 137/1998)
 - 2. eine Vorschulklasse ab sieben Anmeldungen,
 - 3. eine Klasse auf der 1. bis 4. Schulstufe ab sieben Anmeldungen,
 - 4. eine Klasse ab der 5. Schulstufe ab neun Anmeldungen,
@@ -163,9 +163,9 @@ language_status: "official"
 (2) Für das Aufsteigen in die nächsthöhere Schulstufe oder Klasse sowie für den Übertritt von der Volksschule in die Hauptschule sind in allen Fällen überdies die hiefür allgemein geltenden Vorschriften zu beachten.
 
 ## Art. 3 § 19
-<!-- {"label":"Art. 3 § 19","id":"NOR12118262","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
+<!-- {"label":"Art. 3 § 19","id":"NOR12127963","since":"1998-08-19","amended_by":"BGBl. I Nr. 137/1998"} -->
 
-§ 19. Die für den Unterricht an den in den §§ 15 und 16 Abs. 1 angeführten Schulen (Klassen, Abteilungen) und für den in den §§ 16 Abs. 3 und 17 angeführten Slowenischunterricht anzuwendenden Lehrpläne sind unter Bedachtnahme auf die für die österreichischen Volks- und Hauptschulen allgemein geltenden Lehrpläne und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen vom Bundesminister für Unterricht, Kunst und Sport nach Anhören des Landesschulrates für Kärnten durch Verordnung zu erlassen. Hiebei ist die Didaktik des zweisprachigen Unterrichtes darzulegen, der Aspekt des interkulturellen Lernens zu verankern, insbesondere das Kulturgut der Slowenen unter besonderer Berücksichtigung von Gemeinsamkeiten zu vermitteln, wobei auch klassenübergreifende und gemeinschaftsfördernde Maßnahmen mit deutschsprachigen Klassen an derselben Schule vorzusehen sind.
+§ 19. Die für den Unterricht an den in den §§ 15 und 16 Abs. 1 angeführten Schulen (Klassen, Abteilungen) und für den in den §§ 16 Abs. 3 und 17 angeführten Slowenischunterricht anzuwendenden Lehrpläne sind unter Bedachtnahme auf die für die österreichischen Volks- und Hauptschulen allgemein geltenden Lehrpläne und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen vom Bundesminister für Unterricht und kulturelle Angelegenheiten nach Anhören des Landesschulrates für Kärnten durch Verordnung zu erlassen. Hiebei ist die Didaktik des zweisprachigen Unterrichtes darzulegen, der Aspekt des interkulturellen Lernens zu verankern, insbesondere das Kulturgut der Slowenen unter besonderer Berücksichtigung von Gemeinsamkeiten zu vermitteln, wobei auch klassenübergreifende und gemeinschaftsfördernde Maßnahmen mit deutschsprachigen Klassen an derselben Schule vorzusehen sind.
 
 ## Art. 3 § 20
 <!-- {"label":"Art. 3 § 20","id":"NOR12118263","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
@@ -188,9 +188,9 @@ language_status: "official"
 (2) Desgleichen können sich Lehrpersonen nach der mit Erfolg abgelegten Lehrbefähigungsprüfung für Volksschulen der ergänzenden Lehrbefähigungsprüfung für den Unterricht an Volksschulen mit slowenischer oder mit deutscher und slowenischer Unterrichtssprache und Lehrpersonen nach der mit Erfolg abgelegten Lehrbefähigungsprüfung für Hauptschulen der ergänzenden Lehrbefähigungsprüfung für den Unterricht an Hauptschulen mit slowenischer Unterrichtssprache oder für den Slowenischunterricht an sonstigen Hauptschulen in Kärnten unterziehen.
 
 ## Art. 4 § 23
-<!-- {"label":"Art. 4 § 23","id":"NOR12118266","since":"1959-04-15"} -->
+<!-- {"label":"Art. 4 § 23","id":"NOR12127964","since":"1998-08-19","amended_by":"BGBl. I Nr. 137/1998"} -->
 
-§ 23. Den Lehrplan für den ergänzenden Unterricht (§ 21) und die näheren Vorschriften für die ergänzenden Prüfungen (§ 22) erläßt das Bundesministerium für Unterricht nach Anhören des Landesschulrates für Kärnten durch Verordnung. Hiebei ist darauf Bedacht zu nehmen, daß den Anforderungen für die Erteilung des Unterrichtes in slowenischer oder in deutscher und slowenischer Unterrichtssprache beziehungweise für die Erteilung des Slowenischunterrichtes Rechnung getragen wird.
+§ 23. Den Lehrplan für den ergänzenden Unterricht (§ 21) und die näheren Vorschriften für die ergänzenden Prüfungen (§ 22) erläßt der Bundesminister für Unterricht und kulturelle Angelegenheiten nach Anhören des Landesschulrates für Kärnten durch Verordnung. Hiebei ist darauf Bedacht zu nehmen, daß den Anforderungen für die Erteilung des Unterrichtes in slowenischer oder in deutscher und slowenischer Unterrichtssprache beziehungsweise für die Erteilung des Slowenischunterrichtes Rechnung getragen wird.
 
 ## Art. 5 § 24
 <!-- {"label":"Art. 5 § 24","id":"NOR12118267","since":"1959-04-15"} -->
@@ -222,9 +222,9 @@ language_status: "official"
 § 28. Das Reifezeugnis der Bundesmittelschule mit slowenischer Unterrichtssprache gibt die gleichen Berechtigungen, insbesondere auch hinsichtlich der Zulassung zum Hochschulstudium, wie das Reifezeugnis einer gleichartigen österreichischen Bundesmittelschule mit deutscher Unterrichtssprache.
 
 ## Art. 5 § 29
-<!-- {"label":"Art. 5 § 29","id":"NOR12118272","since":"1959-04-15"} -->
+<!-- {"label":"Art. 5 § 29","id":"NOR12127965","since":"1998-08-19","amended_by":"BGBl. I Nr. 137/1998"} -->
 
-§ 29. Den Lehrplan und die Reifeprüfungsvorschrift für die Bundesmittelschule mit slowenischer Unterrichtssprache erläßt unter Bedachtnahme auf die für die österreichischen Mittelschulen allgemein geltenden Lehrpläne und Reifeprüfungsvorschriften und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen das Bundesministerium für Unterricht nach Anhören des Landesschulrates für Kärnten durch Verordnung.
+§ 29. Den Lehrplan und die Reifeprüfungsvorschrift für die Bundesmittelschule mit slowenischer Unterrichtssprache erläßt unter Bedachtnahme auf die für die österreichischen Mittelschulen allgemein geltenden Lehrpläne und Reifeprüfungsvorschriften und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen der Bundesminister für Unterricht und kulturelle Angelegenheiten nach Anhören des Landesschulrates für Kärnten durch Verordnung.
 
 ## Art. 5 § 30
 <!-- {"label":"Art. 5 § 30","id":"NOR12118273","since":"1959-04-15"} -->
@@ -264,12 +264,16 @@ einzurichten.
 § 33. Im übrigen regelt sich die Ausübung der Schulaufsicht über die im § 31 lit. a und c genannten Schulen und über den in den §§ 31 lit. b und 32 genannten Unterricht nach den für die Schulaufsicht allgemein geltenden Bestimmungen.
 
 ## Art. 7 § 34
-<!-- {"label":"Art. 7 § 34","id":"NOR12118277","since":"1959-04-15"} -->
+<!-- {"label":"Art. 7 § 34","id":"NOR12127966","since":"1998-08-19","amended_by":"BGBl. I Nr. 137/1998"} -->
 
 **Artikel VII.**
 **Schlußbestimmungen.**
 § 34. (1) (Verfassungsbestimmung.) Dieses Bundesgesetz tritt mit der im Abs. 2 vorgesehenen Ausnahme an dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Bestimmungen des Artikels III treten in dem Zeitpunkt in Kraft, in dem die gemäß § 3 zu erlassende gesetzliche Regelung im Sinne des § 4 Abs. 1 in Kraft tritt.
+(2a) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 137/1998 treten wie folgt in Kraft:
+- 1. § 19, § 23, § 29 und § 36 Abs. 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 16a Z 1 tritt mit 1. September 1999 in Kraft,
+- 3. der Entfall des § 11 Abs. 1 Z 1 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsbestimmungen sind mit 1. September 1999 in Kraft zu setzen.
 (3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie können jedoch frühestens mit dem Tage des Inkrafttretens jener Bestimmungen dieses Bundesgesetzes, auf Grund deren sie erlassen werden, in Kraft gesetzt werden.
 
 ## Art. 7 § 35
@@ -278,7 +282,7 @@ einzurichten.
 § 35. Die Verordnung der Provisorischen Kärntner Landesregierung vom 3. Oktober 1945 in der Fassung des Beschlusses vom 31. Oktober 1945 zur Neugestaltung der zweisprachigen Volksschulen im südlichen Gebiete Kärntens, Verordnungsblatt für das Schulwesen in Kärnten Nr. 1/1946, und unter Berücksichtigung der Erlässe des Landesschulrates für Kärnten vom 22. September 1958, Z. 4337, vom 27. Oktober 1958, Z. 4964, und vom 11. November 1958, Z. 5468, tritt an dem der Kundmachung dieses Bundesgesetzes folgenden Tag insoweit außer Kraft, als sie zu den an diesem Tage wirksam werdenden Bestimmungen dieses Bundesgesetzes in Widerspruch steht; mit dem Wirksamwerden des Artikels III dieses Bundesgesetzes tritt sie zur Gänze außer Kraft.
 
 ## Art. 7 § 36
-<!-- {"label":"Art. 7 § 36","id":"NOR12118279","since":"1959-04-15"} -->
+<!-- {"label":"Art. 7 § 36","id":"NOR12127967","since":"1998-08-19","amended_by":"BGBl. I Nr. 137/1998"} -->
 
 § 36. (1) (Verfassungsbestimmung.) Mit der Vollziehung des Artikels I und des § 34 Abs. 1 dieses Bundesgesetzes ist die Bundesregierung betraut.
-(2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist das Bundesministerium für Unterricht betraut.
+(2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
