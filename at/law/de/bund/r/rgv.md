@@ -43,7 +43,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann das Bundeskanzleramt festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12103189","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 3","id":"NOR12105502","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -53,6 +53,8 @@ erwächst.
   - d) Wachebeamte der Verwendungsgruppe W 3 sowie Wachebeamte der Verwendungsgruppe W 2 der Dienstklasse III bis Gehaltsstufe 9 einschließlich,
   - e) zeitverpflichtete Soldaten,
   - f) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppe PT 9 in allen Gehaltsstufen, der Verwendungsgruppen PT 8 und PT 7 bis Gehaltsstufe 14 einschließlich und der Verwendungsgruppen PT 6 und PT 5 bis Gehaltsstufe 9 einschließlich,
+  - g) Beamte des Krankenpflegedienstes der Verwendungsgruppe K 6 bis Gehaltsstufe 14 einschließlich und der Verwendungsgruppen K 5,
+K 4 und K 3 bis Gehaltsstufe 9 einschließlich,
 - 2. in die Gebührenstufe 2:
   - a) Beamte der Allgemeinen Verwaltung der Verwendungsgruppe D der Dienstklasse III ab Gehaltsstufe 15, der Verwendungsgruppe C der Dienstklasse III ab Gehaltsstufe 10 und der Verwendungsgruppe B der Dienstklasse III,
   - b) Beamte in handwerklicher Verwendung der Verwendungsgruppen P 3 und P 2 der Dienstklasse III ab Gehaltsstufe 15 und der Verwendungsgruppe P 1 der Dienstklasse III ab Gehaltsstufe 12,
@@ -61,6 +63,7 @@ L 2a 2 bis Gehaltsstufe 4 einschließlich, ausgenommen die Leiter der Verwendung
   - d) Wachebeamte der Verwendungsgruppe W 2 der Dienstklasse III ab Gehaltsstufe 10 und der Verwendungsgruppe W 1 der Dienstklasse III,
   - e) Berufsoffiziere der Verwendungsgruppe H 2 der Dienstklasse III,
   - f) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppen PT 8 und PT 7 ab Gehaltsstufe 15, der Verwendungsgruppen PT 6 und PT 5 in den Gehaltsstufen 10 bis 12 einschließlich und der Verwendungsgruppen PT 4, PT 3 und PT 2 (ohne Hochschulbildung) bis Gehaltsstufe 7 einschließlich,
+  - g) Beamte des Krankenpflegedienstes der Verwendungsgruppe K 6 in den Gehaltsstufen 15 und 16, der Verwendungsgruppen K 5, K 4 und K 3 in den Gehaltsstufen 10 bis 12 einschließlich und der Verwendungsgruppen K 2 und K 1 bis Gehaltsstufe 7 einschließlich,
 - 3. in die Gebührenstufe 3:
   - a) Beamte der Allgemeinen Verwaltung der Verwendungsgruppen D, C und B der Dienstklassen IV und V, der Verwendungsgruppe A der Dienstklassen III bis V sowie Beamte aller Verwendungsgruppen der Dienstklasse VI bis Gehaltsstufe 5 einschließlich,
   - b) Beamte in handwerklicher Verwendung der Verwendungsgruppen P 2 und P 1 der Dienstklasse IV,
@@ -72,6 +75,9 @@ L 2a 1 bis Gehaltsstufe 13 einschließlich und Leiter der Verwendungsgruppe L 2a
   - g) Wachebeamte der Verwendungsgruppen W 2 und W 3 ab der Gehaltsstufe 2 der Dienstklasse IV, der Verwendungsgruppe W 1 der Dienstklassen IV und V und der Dienstklasse VI bis Gehaltsstufe 5 einschließlich,
   - h) Berufsoffiziere der Verwendungsgruppe H 2 der Dienstklassen IV und V, der Verwendungsgruppe H 1 der Dienstklassen III bis V sowie der Verwendungsgruppen H 1 und H 2 der Dienstklasse VI bis Gehaltsstufe 5 einschließlich,
   - i) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppen PT 6 und PT 5 ab Gehaltsstufe 13, der Verwendungsgruppe PT 4 ab Gehaltsstufe 8, der Verwendungsgruppe PT 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr) einschließlich, in der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 8 bis 15 einschließlich und der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 bis Gehaltsstufe 10 einschließlich,
+  - j) Beamte des Krankenpflegedienstes der Verwendungsgruppe K 6 ab
+Gehaltsstufe 17, der Verwendungsgruppen K 5, K 4 und K 3 ab
+Gehaltsstufe 13, der Verwendungsgruppen K 2 und K 1 in den Gehaltsstufen 8 bis 17 einschließlich,
 - 4. in die Gebührenstufe 4:
   - a) Beamte der Allgemeinen Verwaltung der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich,
   - b) Richter und Staatsanwälte der Gehaltsstufen 10 bis 13 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt; Vizepräsidenten eines Gerichtshofes erster Instanz bis zur Gehaltsstufe 11 der Gehaltsgruppe I; Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II; Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
@@ -81,6 +87,7 @@ L 2a 1 bis Gehaltsstufe 13 einschließlich und Leiter der Verwendungsgruppe L 2a
   - f) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich,
   - g) Berufsoffiziere der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich,
   - h) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppe PT 3 ab Gehaltsstufe 17 (drittes Jahr), der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr) und der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 in den Gehaltsstufen 11 und 12,
+  - i) Beamte des Krankenpflegedienstes der Verwendungsgruppen K 2 und K 1 ab Gehaltsstufe 18,
 - 5. in die Gebührenstufe 5:
   - a) Beamte der Allgemeinen Verwaltung der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX,
   - b) Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I; Präsidenten eines Gerichtshofes erster Instanz; Vizepräsidenten eines Gerichtshofes erster Instanz ab der Gehaltsstufe 12 der Gehaltsgruppe I; Leiter der Staatsanwaltschaft; Richter und Staatsanwälte der Gehaltsgruppen
@@ -810,29 +817,30 @@ Teilnahme an Ausbildungs- und Fortbildungsveranstaltungen
 §73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienstortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, entfällt der Anspruch auf Tagesgebühr für den entsprechenden Kalendertag. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12098317","since":"1978-04-01","amended_by":"BGBl. Nr. 263/1978"} -->
+<!-- {"label":"§ 74","id":"NOR12105503","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
-§74. Die Bestimmungen des I., II. und IV. Hauptstückes sind auf die Vertragsbediensteten des Bundes (§1 des Vertragsbedienstetengesetzes1948) mit der Abweichung sinngemäß anzuwenden, daß die Vertragsbediensteten in folgende Gebührenstufen eingereiht werden:
-Gebührenstufe Personenkreis
-1 Vertragsbedienstete des Entlohnungsschemas I der
-Entlohnungsgruppe e, der Entlohnungsgruppe d bis
-Entlohnungsstufe 15 einschließlich, der Entlohnungsgruppe c
-bis Entlohnungsstufe 11 einschließlich;
-Vertragsbedienstete des Entlohnungsschemas II der Entlohnungsgruppen p 5 und p 4 sowie der Entlohnungsgruppen p 3 bis p 1 bis Entlohnungsstufe 15 einschließlich;
-Vertragslehrer des Entlohnungsschemas I L der Entlohnungsgruppe l 3 bis Entlohnungsstufe 7 einschließlich;
-Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppe l 3.
-2 Vertragsbedienstete des Entlohnungsschemas I der Entlohnungsgruppe d ab der Entlohnungsstufe 16, der Entlohnungsgruppe c ab der Entlohnungsstufe 12 und der Entlohnungsgruppe b bis Entlohnungsstufe 9 einschließlich;
-Vertragsbedienstete des Entlohnungsschemas II der Entlohnungsgruppen p 3 bis p 1 ab der Entlohnungsstufe 16;
-Vertragslehrer des Entlohnungsschemas I L der Entlohnungsgruppe l 3 in den Entlohnungsstufen 8 bis 11 einschließlich, der Entlohnungsgruppe l 2b 1 bis Entlohnungsstufe 7 einschließlich, der Entlohnungsgruppen l 2b 2, l 2b 3 und l 2a 1 bis Entlohnungsstufe 5 einschließlich und der Entlohnungsgruppe l 2a 2 bis Entlohnungsstufe 4 einschließlich;
-Gebührenstufe Personenkreis
-Vertragslehrer des Entlohnungsschemas II L der
-Entlohnungsgruppen l 2a und l 2b.
-3 Vertragsbedienstete des Entlohnungsschemas I der
-Entlohnungsgruppe b ab der Entlohnungsstufe 10 und der Entlohnungsgruppe a;
-Vertragslehrer des Entlohnungsschemas I L der Entlohnungsgruppe l 3 ab der Entlohnungsstufe 12, der Entlohnungsgruppe l 2b 1 ab der Entlohnungsstufe 8, der Entlohnungsgruppen l 2b 2, l 2b 3 und l 2a 1 ab der Entlohnungsstufe 6, der Entlohnungsgruppe l 2a 2 ab der Entlohnungsstufe 5 und der Entlohnungsgruppen l 1 und l pa;
-Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 1 und l pa.
+§74. Dieses Bundesgesetz ist auch auf die Vertragsbediensteten nach §1 des Vertragsbedienstetengesetzes1948 anzuwenden. Die Vertragsbediensteten werden jedoch in folgende Gebührenstufen eingereiht:
+- 1. in die Gebührenstufe 1:
+  - a) Vertragsbedienstete des Entlohnungsschemas I der Entlohnungsgruppe e, der Entlohnungsgruppe d bis Entlohnungsstufe 15 einschließlich, der Entlohnungsgruppe c bis Entlohnungsstufe 11 einschließlich,
+  - b) Vertragsbedienstete des Entlohnungsschemas II der Entlohnungsgruppen p 5 und p 4 sowie der Entlohnungsgruppen p 3 bis p 1 bis Entlohnungsstufe 15 einschließlich,
+  - c) Vertragslehrer des Entlohnungsschemas 1 L der Entlohnungsgruppe l 3 bis Entlohnungsstufe 7 einschließlich,
+  - d) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppe l 3,
+  - e) Vertragsbedienstete des Entlohnungsschemas K der Entlohnungsgruppe k 6 bis Entlohnungsstufe 14 einschließlich und der Entlohnungsgruppen k 5, k 4 und k 3 bis Entlohnungsstufe 9 einschließlich,
+- 2. in die Gebührenstufe 2:
+  - a) Vertragsbedienstete des Entlohnungsschemas I der Entlohnungsgruppe d ab der Entlohnungsstufe 16, der Entlohnungsgruppe c ab der Entlohnungsstufe 12 und der Entlohnungsgruppe b bis Entlohnungsstufe 9 einschließlich,
+  - b) Vertragsbedienstete des Entlohnungsschemas II der Entlohnungsgruppen p 3 bis p 1 ab der Entlohnungsstufe 16,
+  - c) Vertragslehrer des Entlohnungsschemas I L der Entlohnungsgruppe l 3 in den Entlohnungsstufen 8 bis 11 einschließlich, der Entlohnungsgruppe 1 2b 1 bis Entlohnungsstufe 7 einschließlich, der Entlohnungsgruppen l 2b 2, l 2b 3 und l 2a 1 bis Entlohnungsstufe 5 einschließlich und der Entlohnungsgruppe l 2a 2 bis Entlohnungsstufe 4 einschließlich,
+  - d) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 2a und l 2b,
+  - e) Studienassistenten (wissenschaftliche oder künstlerische Hilfskräfte) und Demonstratoren,
+  - f) Vertragsbedienstete des Entlohnungsschemas K der Entlohnungsgruppe k 6 ab der Entlohnungsstufe 15, der Entlohnungsgruppen k 5, k 4 und k 3 in den Entlohnungsstufen 10 bis 12 einschließlich und der Entlohnungsgruppen k 2 und k 1 bis Entlohnungsstufe 7 einschließlich,
+- 3. in die Gebührenstufe 3:
+  - a) Vertragsbedienstete des Entlohnungsschemas I der Entlohnungsgruppe b ab der Entlohnungsstufe 10 und der Entlohnungsgruppe a,
+  - b) Vertragslehrer des Entlohnungsschemas I L der Entlohnungsgruppe l 3 ab der Entlohnungsstufe 12, der Entlohnungsgruppe l 2b 1 ab der Entlohnungsstufe 8, der Entlohnungsgruppen l 2b 2, l 2b 3 und l 2a 1 ab der Entlohnungsstufe 6, der Entlohnungsgruppe l 2a 2 ab der Entlohnungsstufe 5 und der Entlohnungsgruppen l 1 und l pa,
+  - c) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 1 und l pa,
+  - d) Vertragsassistenten,
+  - e) Vertragsbedienstete des Entlohnungsschemas K der Entlohnungsgruppen k 5, k 4 und k 3 ab der Entlohnungsstufe 13 und der Entlohnungsgruppen k 2 und k 1 ab der Entlohnungsstufe 8.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12104837","since":"1990-01-01","amended_by":"BGBl. Nr. 447/1990"} -->
