@@ -211,12 +211,13 @@ Die §§ 13 bis 21 sind sinngemäß anzuwenden, wenn ein Auftrag zum Kauf oder z
 - c) an einer Bundesschuldbuchforderung.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12028080","since":"1970-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR12040918","since":"1999-04-28","amended_by":"BGBl. I Nr. 63/1999"} -->
 
-VII. ABSCHNITT
-Schlußbestimmungen
-§ 27. Inkrafttreten des Depotgesetzes
-Dieses Bundesgesetz tritt mit dem 1. Jänner 1970 in Kraft.
+**VII. ABSCHNITT**
+**Schlußbestimmungen**
+**§ 27. Inkrafttreten des Depotgesetzes**
+(1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1970 in Kraft.
+(2) § 23 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/1999 tritt mit 1. Mai 1999 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40220716","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
