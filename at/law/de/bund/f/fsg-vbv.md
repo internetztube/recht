@@ -21,11 +21,11 @@ language_status: "official"
 - 2. Erteilung einer vorgezogenen Lenkberechtigung für die Klasse B ist mit einem Formblatt, das die Inhalte des Musters von Anlage 1 (Anm.: Anlage 1 nicht darstellbar) enthält, in zweifacher Ausfertigung einzubringen. Die Antragsteller haben die jeweils von Ihnen auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen. Der Bewerber hat dabei den oder die Begleiter namhaft zu machen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40016227","since":"2001-01-20","amended_by":"BGBl. II Nr. 52/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40038067","since":"2003-01-01","amended_by":"BGBl. II Nr. 496/2002"} -->
 
 Voraussetzungen für die Bewilligung von Ausbildungsfahrten
 § 2. (1) Die Bewilligung zur Durchführung von Ausbildungsfahrten darf nur erteilt werden, wenn der oder die Antragsteller nachweisen, daß der Bewerber
-- 1. eine theoretische Schulung, die zumindest die Lehrinhalte der Abschnitte 1 bis 7, 9 bis 13, 18 und 20 der Anlage 10a der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399/1967, idF BGBl. II Nr. 136/1998 in der Dauer von 28 Unterrichtseinheiten und
+- 1. eine theoretische Schulung, die zumindest die Lehrinhalte des Basis-Lehrplanes für die Ersterteilung aller Klassen gemäß Anlage 10a Kapitel 1 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399/1967, in der Fassung BGBl. II Nr. 376/2002 in der Dauer von 26 Unterrichtseinheiten und
 - 2. eine praktische Schulung in der Dauer von zwölf Unterrichtseinheiten, die die Elemente Vorbereitung, Vorschulung, Überprüfung, Grundschulung und Hauptschulung aus Anlage 10c der KDV 1967 zu umfassen hat, absolviert hat.
 (2) Eine Unterrichtseinheit im Sinne dieser Verordnung hat 50 Minuten zu betragen.
 (3) Dem Bewerber ist die Absolvierung der Schulung gemäß Abs. 1 durch das Formular gemäß Anlage 2 von der Fahrschule zu bestätigen.
@@ -52,10 +52,10 @@ Voraussetzungen für die Bewilligung von Ausbildungsfahrten
 (4) Das individuelle Gespräch gemäß Abs. 1 Z 2 und Abs. 2 Z 2 kann bei einem zufrieden stellenden Ergebnis der im Zuge der begleitenden Schulung durchgeführten Ausbildungsfahrt auf bis zu eine Unterrichtseinheit verkürzt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40016229","since":"2001-01-20","amended_by":"BGBl. II Nr. 52/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40038068","since":"2003-01-01","amended_by":"BGBl. II Nr. 496/2002"} -->
 
 **Perfektionsschulung**
-§ 5. (1) Nach 3 000 gefahrenen Kilometern und der theoretischen Perfektionsschulung in der Fahrschule, die die Lehrinhalte der Abschnitte 8, 14 bis 17, 19, 21 sowie Kapitel II der Anlage 10a der KDV 1967 in der Dauer von höchstens neun Unterrichtseinheiten zu umfassen hat, hat der Bewerber die praktische Perfektionsschulung aus Anlage 10c der KDV 1967 zu absolvieren. Die theoretische Perfektionsschulung ist nur insofern zu absolvieren, als die entsprechenden Inhalte nicht bereits gemäß § 2 Abs. 1 Z 1 unter Erweiterung der dort genannten Ausbildungsdauer vor Beginn der Ausbildungsfahrten absolviert wurden. Die praktische Perfektionsschulung umfasst
+§ 5. (1) Nach 3 000 gefahrenen Kilometern und der theoretischen Perfektionsschulung in der Fahrschule, die - sofern diese Ausbildungsteile nicht bereits im Rahmen der Schulung gemäß § 2 Abs. 1 Z 1 absolviert wurden - die theoretischen Lehrinhalte für die Klasse B gemäß Anlage 10a Kapitel 3 der KDV 1967 in der Dauer von höchstens sechs Unterrichtseinheiten zu umfassen hat, hat der Bewerber die praktische Perfektionsschulung aus Anlage 10c der KDV 1967 zu absolvieren. Die theoretische Perfektionsschulung ist nur insofern zu absolvieren, als die entsprechenden Inhalte nicht bereits gemäß § 2 Abs. 1 Z 1 unter Erweiterung der dort genannten Ausbildungsdauer vor Beginn der Ausbildungsfahrten absolviert wurden. Die praktische Perfektionsschulung umfasst
 - 1. Schulfahrten in der Dauer von insgesamt drei Unterrichtseinheiten, in deren Rahmen der komplette Prüfungsablauf der praktischen Fahrprüfung in der Dauer von mindestens 25 Minuten zu simulieren ist und jedenfalls eine Autobahnfahrt enthalten sein muss sowie
 - 2. ein individuelles Gespräch des Ausbildners gemäß § 7 mit dem Bewerber in der Dauer von zwei Unterrichtseinheiten über die Erkenntnisse der Ausbildungsfahrten, wobei jedenfalls das Thema Beeinträchtigung beim Lenken von Kraftfahrzeugen (Analysen von Gefahrenschwerpunkten, Konsequenzen und Vorsätze) ausführlich besprochen werden muss. Dieses Gespräch kann bei einem zufrieden stellenden Ergebnis der Schulfahrten auf bis zu eine Unterrichtseinheit verkürzt werden.
 Der oder die Begleiter ist (sind) berechtigt, an der praktischen Perfektionsschulung teilzunehmen.
