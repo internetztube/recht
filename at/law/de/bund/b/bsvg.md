@@ -302,12 +302,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 20a. Die im § 2 Abs. 1 Z 1 genannten Personen haben die zur Ermittlung der Beitragsgrundlage gemäß § 23 Abs. 4b erforderlichen Aufzeichnungen über die Einnahmen aus den entsprechenden Tätigkeiten zu führen.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40022555","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 20b","id":"NOR40034931","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Auskunftspflicht der Auftraggeber von land-(forst-)wirtschaftlichen Nebentätigkeiten**
 § 20b. (1) Unternehmen und Körperschaften, die Dienstleistungen im Sinne der Anlage 2 in Auftrag gegeben haben, haben auf Anfrage des Versicherungsträgers binnen zwei Wochen über Personen, die für sie solche Leistungen erbracht haben, Folgendes mitzuteilen:
 - 1. Name und Anschrift des Auftragnehmers;
-- 2. Art der erbrachten Leistung.
+- 2. Art der erbrachten Leistung;
+- 3. Entgelt für die erbrachte Leistung, ausgenommen für die in der Anlage 2 Z 3.2.1 und 3.2.2 genannten Dienstleistungen.
 (2) Personen, die Dienstleistungen im Sinne der Anlage 2 erbracht haben, sind verpflichtet, den in Abs. 1 genannten Unternehmen und Körperschaften alle Auskünfte zu erteilen, welche diese zur Erfüllung ihrer Auskunftspflicht benötigen.
 
 ## § 21
@@ -472,7 +473,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (4) Die Weiterversicherten haben einen Beitrag (Zusatzbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatzbeitragssatz) zu bemessen ist. Die §§ 24 und 24a sind entsprechend anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40022051","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40034945","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Beiträge zur Weiterversicherung in der Pensionsversicherung**
 § 28. (1) Beitragsgrundlage für die Weiterversicherten in der Pensionsversicherung ist die sich gemäß § 118 Abs. 6 ergebende Gesamtbeitragsgrundlage des dem Ausscheiden aus der Pflichtversicherung vorangegangenen letzten Kalenderjahres; in den Fällen des § 9 Abs. 2 letzter Satz ist das Kalenderjahr vor dem Ausscheiden aus der Pflichtversicherung heranzuziehen, für das eine Gesamtbeitragsgrundlage bereits ermittelt werden konnte. Die Beitragsgrundlage ist mit dem sich gemäß § 33 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes ergebenden Faktor zu vervielfachen.
@@ -480,7 +481,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (3) § 27 Abs. 3 gilt entsprechend.
 (4) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem sich gemäß § 33 Abs. 5 des Gewerblichen Sozialversicherungsgesetzes ergebenden Faktor zu vervielfachen. Der vervielfachte Betrag ist auf Cent zu runden.
 (5) Die Weiterversicherten haben als Beitrag 22,8% der Beitragsgrundlage zu leisten, soweit in Abs. 6 nicht anderes bestimmt wird.
-(6) Weiterversicherte nach § 9, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
+(6) Weiterversicherte nach § 9, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40006042","since":"1988-07-01","amended_by":"BGBl. Nr. 283/1988"} -->
@@ -1037,7 +1038,7 @@ gewährt werden.
 § 77. Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40027124","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 78","id":"NOR40034955","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1055,7 +1056,9 @@ gewährt werden.
 Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
 (3) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihres Ehegatten, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe weiter.
 (4) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
-- 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
+- 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
+  - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
+  - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
   - a) infolge Krankheit oder Gebrechen erwerbsunfähig sind oder
   - b) erwerbslos sind;
@@ -1113,13 +1116,13 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 80a. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der (die) Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40022602","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 81","id":"NOR40034966","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **2. Unterabschnitt**
 **Leistungen der Krankenversicherung im besonderen**
 **Jugendlichenuntersuchungen**
 § 81. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen, zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner, Vertrags-Gruppenpraxen sowie eigene Einrichtungen in Betracht.
-(2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
+(2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 18. Lebensjahr noch nicht vollendet haben.
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 85 Abs. 4 zu ersetzen.
 (4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
 
@@ -1576,7 +1579,7 @@ Beitragszeit der freiwilligen Versicherung.
   - a) die Z 1 und 3 anzuwenden, so ist dieser Monat als Versicherungsmonat sowohl gemäß Z 1 als auch gemäß Z 3 zu zählen;
 
 ## § 110a
-<!-- {"label":"§ 110a","id":"NOR40023085","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 110a","id":"NOR40034970","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Berücksichtigung von Versicherungsmonaten**
 § 110a. (1) Für die Bildung der Bemessungsgrundlagen (§§ 113 und 114), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 116), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 118) und für die Bemessung des Steigerungsbetrages (§ 130) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
@@ -1587,9 +1590,9 @@ Ersatzmonat nach den §§ 107a und 107b,
 leistungsunwirksamer Ersatzmonat.
 (2) Für die Feststellung und Erfüllung der Wartezeit (§ 111) und für die Erfüllung der Anspruchsvoraussetzungen nach den §§ 122 Abs. 1 Z 2, 122a Abs. 1 Z 2 und 122b Abs. 1 Z 1 sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
 Beitragsmonat der Pflichtversicherung,
-Beitragsmonat der freiwilligen Versicherung,
 Ersatzmonat nach den §§ 107a und 107b, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist,
 leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 107a und 107b,
+Beitragsmonat der freiwilligen Versicherung,
 sonstiger Ersatzmonat nach den §§ 107a und 107b,
 leistungsunwirksamer Ersatzmonat.
 (3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 130) als leistungswirksamer Ersatzmonat zu zählen.
@@ -1683,13 +1686,13 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 § 117. Läßt sich eine Bemessungsgrundlage gemäß § 113 Abs. 1 nicht ermitteln, so ist die Bemessungsgrundlage gleich einem Vierzehntel der Bemessungsgrundlage, die für die Leistungen der Unfallversicherung gilt bzw. die bei einem Arbeitsunfall zum Stichtag gegolten hätte.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40006157","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 118","id":"NOR40034971","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage**
 § 118. (1) Die für die Bildung der Bemessungsgrundlage gemäß § 113 heranzuziehenden monatlichen Gesamtbeitragsgrundlagen sind unter Bedachtnahme auf die Absätze 2 bis 6 und 8 zu berechnen.
 (2) Die Beitragsgrundlagen der Pflichtversicherung gemäß § 118c in einem Kalenderjahr sind zusammenzuzählen. Hiebei sind die Beitragsgrundlagen gemäß § 118c für Zeiten vor dem 1. Jänner 1971 mit dem Faktor zu vervielfachen, der sich aus der Teilung des für das Jahr 1970 geltenden Aufwertungsfaktors (§ 45) durch den der zeitlichen Lagerung der Beitragsgrundlagen entsprechenden Aufwertungsfaktor ergibt. Der Faktor ist auf drei Dezimalstellen zu runden. Liegen in einem Kalenderjahr auch Beitragsgrundlagen der Pflichtversicherung nach den §§ 243, 244 und 251 Abs. 4 ASVG und (oder) gemäß § 127c GSVG vor, sind der Summe der Beitragsgrundlagen der Pflichtversicherung gemäß § 118c die Jahresbeitragsgrundlagen nach dem Allgemeinen Sozialversicherungsgesetz gemäß Abs. 3 und 4 und Sonderzahlungen nach den jeweils in Geltung gestandenen Vorschriften und bis zu dem sich aus § 54 Abs. 1 ASVG ergebenden Höchstbetrag und (oder) die Beitragsgrundlagen der Pflichtversicherung gemäß § 127c GSVG zuzuschlagen.
 (3) Jahresbeitragsgrundlage für Beitragszeiten der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz in Beitragsmonaten der Pflichtversicherung:
-Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der innerhalb des entsprechenden Kalenderjahres in Beitragsmonaten der Pflichtversicherung (§ 110 in Verbindung mit § 110a Abs. 1 und § 120 Abs. 7) liegenden Beitragstagen der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz zu vervielfachen. Im Falle einer durchlaufenden Versicherung ist ein voller Kalendermonat jedenfalls mit 30 Tagen zu zählen ohne Bedachtnahme darauf, nach welchen Beitragszeiträumen die Beiträge bemessen bzw. abgerechnet wurden.
+Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der innerhalb des entsprechenden Kalenderjahres in Beitragsmonaten der Pflichtversicherung (§ 110 in Verbindung mit § 110a Abs. 1 und § 120 Abs. 8) liegenden Beitragstagen der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz zu vervielfachen. Im Falle einer durchlaufenden Versicherung ist ein voller Kalendermonat jedenfalls mit 30 Tagen zu zählen ohne Bedachtnahme darauf, nach welchen Beitragszeiträumen die Beiträge bemessen bzw. abgerechnet wurden.
 (4) Jahresbeitragsgrundlage für Versicherungszeiten mit Ausnahme von Beitragszeiten der Pflichtversicherung in Beitragsmonaten der Pflichtversicherung:
 Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der innerhalb des entsprechenden Kalenderjahres in Beitragsmonaten der Pflichtversicherung liegenden Tagen erworbener Versicherungszeiten (Versicherungstage) nach dem Allgemeinen Sozialversicherungsgesetz, soweit sie nicht auch Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz und dem Gewerblichen Sozialversicherungsgesetz sind, unter Bedachtnahme auf Abs. 3 letzter Satz zu vervielfachen. Die Tagesbeitragsgrundlage ist dabei mit der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1 ASVG) zu begrenzen. Für einen Beitragsmonat der Pflichtversicherung, der auch neutrale Zeiten der im § 234 Abs. 1 Z 5, 6 und 10 ASVG genannten Art oder Zeiten enthält, in denen nach § 138 Abs. 1 ASVG kein Anspruch auf Krankengeld bestanden hat, gelten die Tage dieser Zeiten als Versicherungstage.
 (5) Bei der Ermittlung der Jahresbeitragsgrundlagen gemäß Abs. 3 und 4 bleibt bei der Vervielfachung der Tagesbeitragsgrundlage der unmittelbar vor dem Stichtag liegende Beitragsmonat der Pflichtversicherung außer Betracht. In diesem Fall ist die Jahresbeitragsgrundlage im Verhältnis der Gesamtzahl der Beitragsmonate der Pflichtversicherung im Kalenderjahr zur Zahl der bei der Vervielfachung der Tagesbeitragsgrundlage berücksichtigten Beitragsmonate der Pflichtversicherung zu erhöhen. Ist in einem Kalenderjahr an Beitragsmonaten der Pflichtversicherung nur der unmittelbar vor dem Stichtag liegende vorhanden, ist bei der Ermittlung der Jahresbeitragsgrundlage gemäß Abs. 3 die Tagesbeitragsgrundlage mit 30 zu vervielfachen.
@@ -1722,7 +1725,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 - 7. nach § 106 Abs. 1 Z 6 die Beitragsgrundlage gemäß § 12 Abs. 1 des Bundesbezügegesetzes bzw. die der Bemessung der Pensionsbeiträge gemäß den §§ 12, 19a und 23g des Bezügegesetzes zugrundeliegenden Bezüge, soweit hiefür gemäß § 49h Abs. 3 des Bezügegesetzes ein Überweisungsbetrag geleistet worden ist.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40027136","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 119","id":"NOR40034972","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Kinder**
 § 119. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
@@ -1733,11 +1736,13 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 - 5. die Enkel.
 Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z. 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
 (2) Die Kindeseigenschaft besteht auch nach der Vollendung des 18. Lebensjahres, wenn und solange das Kind
-- 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
+- 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
+  - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
+  - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40018030","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 120","id":"NOR40034973","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
 § 120. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Bauern-Pensionsversicherung als auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Gewerblichen Selbständigen-Pensionsversicherung erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der Erwerbsunfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
@@ -1761,7 +1766,8 @@ Pensionsversicherung nach diesem Bundesgesetz.
 - a) Versicherte jener Pensionsversicherung zugehörig, in der sie zuletzt versichert waren; war ein Versicherter zuletzt in mehreren Pensionsversicherungen versichert, dann gilt für die Feststellung der Zugehörigkeit die Reihenfolge des Abs. 4 lit. b;
 - b) Pensionisten jener Pensionsversicherung zugehörig, aus der ihnen der Pensionsanspruch zusteht.
 Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung der Zugehörigkeit in der Rehabilitation und der Gesundheitsvorsorge als Versicherter.
-(7) Ist ein Versicherter gemäß den Abs. 2 bis 5 der Pensionsversicherung nach diesem Bundesgesetz zugehörig, so hat der Versicherungsträger die Bestimmungen dieses Bundesgesetzes mit folgender Maßgabe anzuwenden:
+(7) Tritt während eines aufrechten Pensionsanspruches ein weiterer Versicherungsfall in der Pensionsversicherung ein, so bleibt es – abweichend von den Abs. 1 bis 5 – bei der bisherigen Leistungszugehörigkeit. Die Feststellung der Leistungszugehörigkeit in Fällen des § 123 Abs. 3 ist davon nicht berührt.
+(8) Ist ein Versicherter gemäß den Abs. 2 bis 5 oder 7 der Pensionsversicherung nach diesem Bundesgesetz zugehörig, so hat der Versicherungsträger die Bestimmungen dieses Bundesgesetzes mit folgender Maßgabe anzuwenden:
 - 1. Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gelten als Beitragsmonate nach diesem Bundesgesetz. Ersatzmonate nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gelten als Ersatzmonate nach diesem Bundesgesetz. Neutrale Zeiten nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gelten als neutrale Zeiten nach diesem Bundesgesetz.
 - 2. Beiträge zur Höherversicherung gemäß § 248 ASVG und gemäß § 141 Abs. 1 GSVG gelten als Beiträge zur Höherversicherung im Sinne des § 132 Abs. 1.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
@@ -3091,11 +3097,11 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 4. die regionalen Leistungsausschüsse.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40018044","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 185","id":"NOR40034982","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Versicherungsvertreter**
 § 185. (1) Die Verwaltungskörper bestehen aus Vertretern der Versicherten (Versicherungsvertreter).
-(2) Versicherungsvertreter können nur österreichische Staatsbürger sein, die nicht vom Wahlrecht in die gesetzgebenden Organe ausgeschlossen sind, am Tag der Berufung das 19. Lebensjahr vollendet und ihren Wohnort oder Betriebssitz im Gebiet der Republik Österreich haben. Sie müssen entweder seit mindestens sechs Monaten in Österreich eine die Pflichtversicherung nach diesem Bundesgesetz begründende selbständige Erwerbstätigkeit ausüben oder Vorstandsmitglieder oder Bedienstete einer gesetzlichen beruflichen Vertretung oder einer Berufsvereinigung der nach diesem Bundesgesetz Pflichtversicherten sein.
+(2) Versicherungsvertreter können nur österreichische Staatsbürger sein, die nicht vom Wahlrecht in die gesetzgebenden Organe ausgeschlossen sind, am Tag der Berufung das 18. Lebensjahr vollendet und ihren Wohnort oder Betriebssitz im Gebiet der Republik Österreich haben. Sie müssen entweder seit mindestens sechs Monaten in Österreich eine die Pflichtversicherung nach diesem Bundesgesetz begründende selbständige Erwerbstätigkeit ausüben oder Vorstandsmitglieder oder Bedienstete einer gesetzlichen beruflichen Vertretung oder einer Berufsvereinigung der nach diesem Bundesgesetz Pflichtversicherten sein.
 (3) Jeder Versicherungsvertreter muß, sofern es sich nicht um ein Vorstandsmitglied oder um einen Bediensteten einer gesetzlichen beruflichen Vertretung oder einer Berufsvereinigung der im Abs. 2 genannten Pflichtversicherten handelt, im Zeitpunkt seiner Entsendung dem Versicherungsträger als Pflichtversicherter oder als freiwillig Versicherter angehören.
 (4) Kein Mitglied eines Verwaltungskörpers darf in diesem mehr als eine Stimme führen.
 (5) Die Tätigkeit als Mitglied eines Verwaltungskörpers erfolgt auf Grund einer öffentlichen Verpflichtung und begründet kein Dienstverhältnis zum Versicherungsträger. Hiefür gebühren Entschädigungen nach folgenden Grundsätzen:
@@ -3106,13 +3112,13 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40018045","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 186","id":"NOR40034983","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 186. (1) Die Versicherungsvertreter sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten im Wege der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, jeweils nach Maßgabe des Abs. 2, unter Bedachtnahme auf ihre fachliche Eignung in die Verwaltungskörper des Versicherungsträgers zu entsenden. Stichtag für die Entsendung ist der 1. Juli des dem Beginn der Funktionsperiode (§ 190) vorangegangenen Kalenderjahres.
 (2) Die Präsidentenkonferenz der Landwirtschaftskammern Österreichs hat die Entsendung in die Verwaltungskörper (Generalversammlung, Vorstand, Kontrollversammlung) auf Vorschlag der jeweils wahlwerbenden Gruppe nach dem System d’Hondt vorzunehmen. Die Wahlzahl ist ungerundet zu errechnen. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf einen Versicherungsvertreter, so entscheidet das Los. Dabei ist die Summe der auf die einzelnen wahlwerbenden Gruppen entfallenden gültigen Stimmen bei den Wahlen zu den satzungsgebenden Organen der gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten zu Grunde zu legen. Die sich infolge der Anwendung des § 191 Abs. 2 ergebende Mandatsverteilung ist bei der jeweiligen wahlwerbenden Gruppe auf das Ergebnis anzurechnen. Auf jene wahlwerbende Gruppe, die auf Grund der Zusammenrechnung der Landesmandatsergebnisse die zweitstärkste ist, hat jedenfalls ein Mandat in der Kontrollversammlung zu entfallen. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in der Kontrollversammlung als auch in die Generalversammlung desselben Versicherungsträgers ist unzulässig.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Im Falle der Säumigkeit einer entsendeberechtigten Stelle hat der Bundesminister für soziale Sicherheit und Generationen nach dem System d’Hondt unter Zugrundelegung der Mandatsergebnisse der Wahl zum jeweils satzungsgebenden Organ unter Anwendung von Abs. 2 zweiter und dritter Satz zu bestellen, ohne an einen Vorschlag gebunden zu sein.
-(4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Bestellung und auf dieselbe Art ein Stellvertreter zu bestellen. Der bestellte Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen.
+(4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Bestellung und auf dieselbe Art ein Stellvertreter zu bestellen. Der bestellte Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen. Ruht die Funktion des Versicherungsvertreters wegen Unvereinbarkeit nach § 441e Abs. 1 ASVG, so ist auch für dessen Stellvertreter auf Dauer ein Stellvertreter zu bestellen.
 (5) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus, so hat die Stelle, die den Ausgeschiedenen bestellt hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu bestellen. Bis zur Bestellung des neuen Mitgliedes gilt Abs. 5 zweiter Satz. Ist die Bestellung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 188) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Bestellung des neuen Mitgliedes (Stellvertreters).
 
 ## § 187
@@ -3358,7 +3364,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (5) Der Versicherungsträger hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40006313","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 206","id":"NOR40043397","since":"2002-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Vermögensanlage**
 § 206. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsbringend anzulegen. Sie dürfen unbeschadet des Abs. 2 und des § 207 nur angelegt werden:
@@ -4291,7 +4297,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 § 275. Die §§ 122 Abs. 1 Z 4 und Abs. 3 sowie 122a Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40022700","since":"2001-04-18","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 276","id":"NOR40034986","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Schlussbestimmungen zu Art. 3 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
 § 276. (1) Es treten in Kraft:
@@ -4333,9 +4339,10 @@ im Juli oder August oder September 2002 der 676. Lebensmonat.
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei sind auch zu berücksichtigen:
 - – bis zu 60 Ersatzmonate nach den §§ 107a oder 107b dieses Bundesgesetzes oder nach den §§ 227a oder 228a ASVG oder nach den §§ 116a oder 116b GSVG, wenn sie sich nicht mit Beitragsmonaten decken,
+- – Ersatzmonate nach § 227 Abs. 1 Z 3 ASVG, wenn sie sich nicht mit Ersatzmonaten nach § 107a oder nach § 107b decken,
 - – bis zu zwölf Ersatzmonate nach § 107 Abs. 1 Z 3 dieses Bundesgesetzes oder nach § 227 Abs. 1 Z 7 und 8 ASVG oder nach § 116 Abs. 1 Z 3 GSVG, soweit es sich um Zeiten des Präsenz- oder Zivildienstes handelt.
 § 130 Abs. 4 ist so anzuwenden, dass das Höchstausmaß der Verminderung höchstens zehn Steigerungspunkte beträgt.
-(5a) Der Pensionsversicherungsträger wird in den Jahren 2001 und 2002 ermächtigt, in den Richtlinien nach § 42 Abs. 4 zum Ausgleich besonderer Härten durch die Anhebung des Pensionsanfallsalters vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 156, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Anfallsalters nach Abs. 4 ergibt, zu begrenzen. Abweichend von § 42 Abs. 2 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
+(5a) Der Pensionsversicherungsträger wird in den Jahren 2001 bis 2003 ermächtigt, in den Richtlinien nach § 42 Abs. 4 zum Ausgleich besonderer Härten durch die Anhebung des Pensionsanfallsalters vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 156, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Anfallsalters nach Abs. 4 ergibt, zu begrenzen. Abweichend von § 42 Abs. 2 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
 (6) § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Für männliche Versicherte, die das 60. Lebensjahr, für weibliche Versicherte, die das 55. Lebensjahr vor dem 1. Oktober 2002 vollenden, ist das Ausmaß der Verminderung (§ 130 Abs. 4 erster bis vierter Satz) in jenem Verhältnis zu kürzen, das sich aus der Gegenüberstellung von zehn Steigerungspunkten zur Zahl der Steigerungspunkte ergibt, die sich als Ausmaß der Verminderung beim jeweils frühestmöglichen Antritt einer vorzeitigen Alterspension nach Abs. 4 ohne Berücksichtigung eines Höchstausmaßes errechnet. Das Höchstausmaß der Verminderung beträgt 15% der nach § 130 Abs. 2 ermittelten Summe der Steigerungspunkte.
 (7) § 130 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist so anzuwenden, dass die Erwerbsunfähigkeitspension für je zwölf Versicherungsmonate mindestens im Ausmaß von
 - 1. 1,78% bei Stichtagen im Jahr 2001,
@@ -4405,7 +4412,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 2. an die Stelle des am Tag der Antragstellung geltenden Wechselkurses (K) der Wechselkurs von 7,04 S je 1 DM.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40022714","since":"2001-08-08","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 280","id":"NOR40034987","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 101/2001 (24. Novelle)**
 § 280. (1) Es treten in Kraft:
@@ -4422,6 +4429,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 2. mit Ablauf des 31. Dezember 2000 § 277 Abs. 6.
 (3) Auf Personen, die durch das In-Kraft-Treten des § 2a in der Fassung des Bundesgesetzes BGBl. Nr. 678/1991 der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz unterliegen, gemäß Art. III Abs. 2 des Bundesgesetzes BGBl. Nr. 678/1991 in der Fassung des Bundesgesetzes BGBl. Nr. 337/1993 berechtigt waren einen Antrag auf Befreiung von der Pflichtversicherung in der Pensionsversicherung zu stellen, einen solchen Antrag jedoch nicht gestellt haben, ist zur Erfüllung der Wartezeit für eine Erwerbsunfähigkeitspension bei Vorliegen von Erwerbsunfähigkeit nach § 124 Abs. 2 die Bestimmung des § 111 Abs. 3 Z 2 lit. b in Verbindung mit Abs. 4 Z 3 in der am 31. August 1996 in Geltung gestandenen Fassung weiterhin anzuwenden.
 (4) Die §§ 97 Abs. 8 und 99 gelten ab 1. Juli 2001 auch für Personen, die auf Grund des § 262 Abs. 3 nach dem 31. Dezember 1998 von der Krankenversicherung ausgenommen bleiben.
+(4a) § 149l in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001 ist nur anzuwenden, wenn der letzte Versicherungsfall nach dem 31. Juli 2001 eingetreten ist.
 (5) Der Versicherungsträger ist ermächtigt, aus der allgemeinen Rücklage der Unfallversicherung in die allgemeine Rücklage der Krankenversicherung so lange jährlich Mittel zu übertragen, bis die in der Schlussbilanz zum 31. Dezember 2000 in der Krankenversicherung nachgewiesene nicht gedeckte allgemeine Rücklage in Summe abgedeckt ist.
 
 ## § 281
