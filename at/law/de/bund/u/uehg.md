@@ -71,6 +71,11 @@ standen, auf das die Bestimmungen des Landeslehrer-Gehaltsüberleitungsgesetzes,
 Artikel III
 § 9. Die Bestimmungen des § 98 Abs. 1 der Dienstpragmatik, RGBl. Nr. 15/1914, und des § 106 Abs. 1 der Lehrerdienstpragmatik, RGBl. Nr. 319/1917, sind auf Personen, die nach dem Inkrafttreten dieses Bundesgesetzes im Sinne des § 1 Abs. 1 aus dem Dienstverhältnis ausscheiden, nicht anzuwenden.
 
+## Art. 3 § 11
+<!-- {"label":"Art. 3 § 11","id":"NOR12113817","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
+
+§ 11. Die §§ 1, 2 bis 4, 5 Abs. 1, 6, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Karenzurlaubshilfe auf Grund von Geburten vor dem 1. Juli 1997 gilt dieses Bundesgesetz weiterhin in der Fassung der Kundmachung BGBl. Nr. 300/1993.
+
 ## Art. 4 § 10
 <!-- {"label":"Art. 4 § 10","id":"NOR12094890","since":"1963-07-27"} -->
 
