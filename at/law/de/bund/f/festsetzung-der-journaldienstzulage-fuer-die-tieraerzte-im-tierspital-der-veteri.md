@@ -13,9 +13,9 @@ language_status: "official"
 # Festsetzung der Journaldienstzulage für die Tierärzte im Tierspital der Veterinärmedizinischen Universität Wien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12097634","since":"1972-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40008994","since":"1999-12-01","amended_by":"BGBl. II Nr. 202/2000"} -->
 
-§ 1. Den Hochschulassistenten, den Vertragsassistenten, den Beamten der Verwendungsgruppe A und den Vertragsbediensteten der Entlohnungsgruppe a, die als Ärzte den Nacht-, Sonn- und Feiertagsdienst an den Universitätskliniken oder als diplomierte Tierärzte an den Tierkliniken der Tierärztlichen Hochschule versehen, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 bis 3.
+(1) (Anm.: richtig: § 1) Den Universitätsprofessoren, Vertragsprofessoren, Universitätsdozenten, Vertragsdozenten, Unversitätsassistenten und Vertragsassistenten, den Beamten der Verwendungsgruppen A und A1 sowie den Vertragsbediensteten der Entlohnungsgruppen I/a und v1, die im Tierspital der Veterinärmedizinischen Universität Wien als Tierärzte verwendet werden, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 und 3.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12097635","since":"1972-12-01"} -->
