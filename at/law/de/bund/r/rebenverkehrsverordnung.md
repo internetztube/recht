@@ -59,9 +59,10 @@ Gebühren
 (8) Soweit Tätigkeiten im Rahmen der mittelbaren Bundesverwaltung durchgeführt werden, verbleibt ein Gebührenanteil von achtzig Prozent bei der Behörde, welche diese Tätigkeiten durchgeführt hat; der verbleibende Anteil von zwanzig Prozent ist eine Einnahme des Bundes.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12140353","since":"1996-12-13","amended_by":"BGBl. Nr. 706/1996"} -->
+<!-- {"label":"§ 7","id":"NOR12141575","since":"1997-01-31","amended_by":"BGBl. II Nr. 29/1997"} -->
 
-§ 7. § 6 Abs. 4 in der Fassung der Verordnung BGBl. Nr. 706/1996 tritt mit 1. Jänner 1997 in Kraft.
+§ 7. (1) § 6 Abs. 4 in der Fassung der Verordnung BGBl. Nr. 706/1996 tritt mit 1. Jänner 1997 in Kraft.
+(2) § 6 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 29/1997 tritt mit 1. Jänner 1997 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12139830","since":"1996-09-06"} -->
