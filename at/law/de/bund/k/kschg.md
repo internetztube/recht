@@ -1,0 +1,265 @@
+---
+title: "Konsumentenschutzgesetz"
+short: "KSchG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 140/1979"
+source_id: "10002462"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Konsumentenschutzgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12031483","since":"1979-10-01"} -->
+
+I. HAUPTSTÜCK
+Besondere Bestimmungen für Verträge zwischen Unternehmern und
+Verbrauchern
+Abschnitt I
+Geltungsbereich
+§ 1 (1) Dieses Hauptstück gilt für Rechtsgeschäfte, an denen
+- 1. einerseits jemand, für den das Geschäft zum Betrieb seines Unternehmens gehört, (im folgenden kurz Unternehmer genannt) und
+- 2. andererseits jemand, für den dies nicht zutrifft, (im folgenden kurz Verbraucher genannt) beteiligt sind.
+(2) Unternehmen im Sinn des Abs. 1 Z. 1 ist jede auf Dauer angelegte Organisation selbständiger wirtschaftlicher Tätigkeit, mag sie auch nicht auf Gewinn gerichtet sein. Juristische Personen des öffentlichen Rechts gelten immer als Unternehmer.
+(3) Geschäfte, die eine natürliche Person vor Aufnahme des Betriebes ihres Unternehmens zur Schaffung der Voraussetzungen dafür tätigt, gehören noch nicht im Sinn des Abs. 1 Z. 1 zu diesem Betrieb.
+(4) Dieses Hauptstück gilt nicht für Verträge, die jemand als Arbeitnehmer oder arbeitnehmerähnliche Person (§ 2 Abs. 1 ArbGerG) mit dem Arbeitgeber schließt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12031484","since":"1979-10-01"} -->
+
+§ 2. (1) Dieses Hauptstück läßt Regelungen unberührt, nach denen die hier vorgesehenen Rechtsfolgen in anderen Fällen eintreten.
+(2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12031486","since":"1979-10-01"} -->
+
+§ 4. (1) Tritt der Verbraucher nach § 3 vom Vertrag zurück, so hat Zug um Zug
+- 1. der Unternehmer alle empfangenen Leistungen samt gesetzlichen Zinsen vom Empfangstag an zurückzuerstatten und den vom Verbraucher auf die Sache gemachten notwendigen und nützlichen Aufwand zu ersetzen,
+- 2. der Verbraucher die empfangenen Leistungen zurückzustellen und dem Unternehmer ein angemessenes Entgelt für die Benützung, einschließlich einer Entschädigung für eine damit verbundene Minderung des gemeinen Wertes der Leistung, zu zahlen; die Übernahme der Leistungen in die Gewahrsame des Verbrauchers ist für sich allein nicht als Wertminderung anzusehen.
+(2) Ist die Rückstellung der vom Unternehmer bereits erbrachten Leistungen unmöglich oder untunlich, so hat der Verbraucher dem Unternehmer deren Wert zu vergüten, soweit sie ihm zum klaren und überwiegenden Vorteil gereichen.
+(3) Die Abs. 1 und 2 lassen Schadenersatzansprüche unberührt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12031487","since":"1979-10-01"} -->
+
+**Kostenvoranschläge**
+§ 5. (1) Für die Erstellung eines Kostenvoranschlags im Sinn des § 1170a ABGB durch den Unternehmer hat der Verbraucher ein Entgelt nur dann zu zahlen, wenn er vorher auf diese Zahlungspflicht hingewiesen worden ist.
+(2) Wird dem Vertrag ein Kostenvoranschlag des Unternehmers zugrunde gelegt, so gilt dessen Richtigkeit als gewährleistet, wenn nicht das Gegenteil ausdrücklich erklärt ist.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12031488","since":"1979-10-01"} -->
+
+Unzulässige Vertragsbestandteile
+§ 6. (1) Für den Verbraucher sind besonders solche Vertragsbestimmungen im Sinn des § 879 ABGB jedenfalls nicht verbindlich, nach denen
+- 1. sich der Unternehmer eine unangemessen lange oder nicht hinreichend bestimmte Frist ausbedingt, während deren er einen Vertragsantrag des Verbrauchers annehmen oder ablehnen kann oder während deren der Verbraucher an den Vertrag gebunden ist;
+- 2. ein bestimmtes Verhalten des Verbrauchers als Abgabe oder Nichtabgabe einer Erklärung gilt, es sei denn, der Verbraucher wird bei Beginn der hiefür vorgesehenen Frist auf die Bedeutung seines Verhaltens besonders hingewiesen und hat zur Abgabe einer ausdrücklichen Erklärung eine angemessene Frist;
+- 3. eine für den Verbraucher rechtlich bedeutsame Erklärung des Unternehmers, die jenem nicht zugegangen ist, als ihm zugegangen gilt, sofern es sich nicht um die Wirksamkeit einer an die zuletzt bekanntgegebene Anschrift des Verbrauchers gesendeten Erklärung für den Fall handelt, daß der Verbraucher dem Unternehmer eine Änderung seiner Anschrift nicht bekanntgegeben hat;
+- 4. eine vom Verbraucher dem Unternehmer oder einem Dritten abzugebende Anzeige oder Erklärung einer strengeren Form als der Schriftform oder besonderen Zugangserfordernissen zu genügen hat;
+- 5. dem Unternehmer auf sein Verlangen für seine Leistung ein höheres als das bei der Vertragsschließung bestimmte Entgelt zusteht, es sei denn, daß die für die Erhöhung maßgebenden Umstände im Vertrag umschrieben sind und ihr Eintritt nicht vom Willen des Unternehmers abhängt;
+- 6. das Recht des Verbrauchers, seine Leistung nach § 1052 ABGB bis zur Bewirkung oder Sicherstellung der Gegenleistung zu verweigern, für den Fall ausgeschlossen oder eingeschränkt wird, daß der Unternehmer seine Leistung nicht vertragsgemäß erbringt oder ihre Erbringung durch seine schlechten Vermögensverhältnisse, die dem Verbraucher zur Zeit der Vertragsschließung weder bekannt waren noch bekannt sein mußten, gefährdet ist, indem etwa das Leistungsverweigerungsrecht davon abhängig gemacht wird, daß der Unternehmer Mängel seiner Leistung anerkennt;
+- 7. ein dem Verbraucher nach dem Gesetz zustehendes Zurückbehaltungsrecht ausgeschlossen oder eingeschränkt wird;
+- 8. das Recht des Verbrauchers, seine Verbindlichkeiten durch Aufrechnung aufzuheben, für den Fall der Zahlungsunfähigkeit des Unternehmers oder für Gegenforderungen ausgeschlossen oder eingeschränkt wird, die im rechtlichen Zusammenhang mit der Verbindlichkeit des Verbrauchers stehen, die gerichtlich festgestellt oder die vom Unternehmer anerkannt worden sind;
+- 9. eine Pflicht des Unternehmers zum Ersatz eines Schadens für den Fall ausgeschlossen wird, daß er oder eine Person, für die er einzustehen hat, den Schaden vorsätzlich oder grob fahrlässig verschuldet hat;
+- 10. der Unternehmer oder eine seinem Einflußbereich unterliegende Stelle oder Person ermächtigt wird, mit bindender Wirkung für den Verbraucher darüber zu entscheiden, ob die ihm vom Unternehmer erbrachten Leistungen der Vereinbarung entsprechen;
+- 11. dem Verbraucher eine Beweislast auferlegt wird, die ihn von Gesetzes wegen nicht trifft;
+- 12. die Rechte des Verbrauchers auf eine Sache, die der Unternehmer zur Bearbeitung übernommen hat, in unangemessen kurzer Frist verfallen.
+(2) Sofern der Unternehmer nicht beweist, daß sie im einzelnen ausgehandelt worden sind, gilt das gleiche auch für Vertragsbestimmungen, nach denen
+- 1. der Unternehmer ohne sachliche Rechtfertigung vom Vertrag zurücktreten kann;
+- 2. dem Unternehmer das Recht eingeräumt wird, seine Pflichten oder den gesamten Vertrag mit schuldbefreiender Wirkung einem Dritten zu überbinden, der im Vertrag nicht namentlich genannt ist;
+- 3. der Unternehmer eine von ihm zu erbringende Leistung einseitig ändern oder von ihr abweichen kann, es sei denn, die Änderung beziehungsweise Abweichung ist dem Verbraucher zumutbar, besonders weil sie geringfügig und sachlich gerechtfertigt ist;
+- 4. dem Unternehmer auf sein Verlangen für seine innerhalb von zwei Monaten nach der Vertragsschließung zu erbringende Leistung ein höheres als das ursprünglich bestimmte Entgelt zusteht;
+- 5. eine Pflicht des Unternehmers zum Ersatz eines Schadens an einer Sache, die er zur Bearbeitung übernommen hat, ausgeschlossen oder beschränkt wird.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12031489","since":"1979-10-01"} -->
+
+Reugeld
+§ 7. Ist der Verbraucher zur Zahlung eines Reugeldes (§ 909 ABGB) verpflichtet, so kann es der Richter in sinngemäßer Anwendung des § 1336 Abs. 2 ABGB mäßigen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12031490","since":"1979-10-01"} -->
+
+Gewährleistung
+§ 8. (1) Ist der Unternehmer nach § 932 ABGB verpflichtet, seine Leistung zu verbessern oder Fehlendes nachzutragen, so hat er diese Pflicht zu erfüllen,
+- 1. an dem Ort, an dem die Sache übergeben worden ist; hat der Unternehmer die Sache vertragsgemäß nach einem im Inland gelegenen Ort befördert oder versendet, so tritt dieser Ort an die Stelle des Übergabsortes; oder wenn es der Verbraucher verlangt
+- 2. an dem Ort, an dem sich die Sache gewöhnlich befindet, sofern dieser Ort im Inland gelegen ist, für den Unternehmer nicht überraschend sein mußte und sofern nach der Art der Sache deren Beförderung zum Unternehmer für den Verbraucher untunlich ist, besonders weil die Sache sperrig, gewichtig oder durch Einbau unbeweglich geworden ist.
+(2) Ist es für den Verbraucher tunlich, die Sache dem Unternehmer zu senden, so kann dieser diese Übersendung verlangen, er hat jedoch deren Gefahr und Kosten zu tragen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12031491","since":"1979-10-01"} -->
+
+§ 9. Gewährleistungsansprüche des Verbrauchers dürfen nur durch Vereinbarungen beschränkt werden, nach denen
+- 1. sich der Unternehmer bei einer Gattungsschuld von den Ansprüchen auf Aufhebung des Vertrages oder auf angemessene Preisminderung dadurch befreien kann, daß er in angemessener Frist die mangelhafte Sache gegen eine mängelfreie austauscht;
+- 2. sich der Unternehmer von der Pflicht zur Gewährung einer angemessenen Preisminderung dadurch befreien kann, daß er in angemessener Frist in einer für den Verbraucher zumutbaren Weise eine Verbesserung bewirkt oder das Fehlende nachträgt.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12031492","since":"1979-10-01"} -->
+
+**Umfang der Vertretungsmacht und mündliche Zusagen**
+§ 10. (1) Eine Vollmacht, die ein Unternehmer erteilt hat, erstreckt sich im Verkehr mit Verbrauchern auf alle Rechtshandlungen, die derartige Geschäfte gewöhnlich mit sich bringen; besondere gesetzliche Regeln über den Umfang der Vollmacht bleiben davon unberührt. Eine Beschränkung dieser Vollmacht ist dem Verbraucher gegenüber nur wirksam, wenn sie ihm bewußt war.
+(2) War dem Verbraucher die Beschränkung der Vollmacht nur infolge grober Fahrlässigkeit nicht bewußt, so hat der Unternehmer – unbeschadet der Geltendmachung dieses Umstandes nach anderen Bestimmungen – das Recht, vom Vertrag zurückzutreten; der Rücktritt muß unverzüglich nach Kenntnis des Unternehmers von der Überschreitung durch den Vertreter und den Umständen, aus denen sich die grobe Fahrlässigkeit des Verbrauchers ergibt, erklärt werden.
+(3) Die Rechtswirksamkeit formloser Erklärungen des Unternehmers oder seiner Vertreter kann zum Nachteil des Verbrauchers vertraglich nicht ausgeschlossen werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12031493","since":"1979-10-01"} -->
+
+**Verbot des Orderwechsels**
+§ 11. (1) Der Unternehmer darf sich für seine Forderungen an den Verbraucher eine Wechselverbindlichkeit eines Verbrauchers nur einräumen lassen, wenn der Unternehmer Wechselnehmer (Art. 1 Z 6, Art. 75 Z 5 des Wechselgesetzes 1955) ist und der Wechsel die Worte „nicht an Order“ oder einen gleichbedeutenden Vermerk enthält. Eine Verletzung dieser Bestimmung läßt die Rechtswirksamkeit des Wechsels unberührt.
+(2) Ist dem Abs. 1 nicht entsprochen worden, so hat jeder Verbraucher, der den Wechsel eingelöst hat, an den Unternehmer einen Anspruch auf Zahlung eines Betrages in der Höhe der Rückgriffssumme, soweit nicht der Unternehmer beweist, daß der Verbraucher durch die Übernahme oder Erfüllung der Wechselverbindlichkeit von einer auch ohne den Wechsel bestehenden Pflicht zur Zahlung dieses Betrages befreit worden ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12031494","since":"1979-10-01"} -->
+
+**Verbot der Gehaltsabtretung**
+§ 12. (1) Eine Lohn- oder Gehaltsforderung des Verbrauchers darf dem Unternehmer nicht zur Sicherung oder Befriedigung seiner noch nicht fälligen Forderungen abgetreten werden.
+(2) Hat der Dienstgeber dem Unternehmer oder einem Dritten auf Grund einer entgegen dem Abs. 1 abgetretenen Lohn- oder Gehaltsforderung Beträge mit der Wirkung gezahlt, daß er von der Lohn- oder Gehaltsforderung des Verbrauchers befreit worden ist, so hat der Verbraucher an den Unternehmer einen Anspruch auf Ersatz dieses Betrages, soweit nicht der Unternehmer beweist, daß der Verbraucher durch die Abtretung oder die Bezahlung der Lohn- oder Gehaltsforderung von einer Schuld befreit worden ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12031495","since":"1979-10-01"} -->
+
+**Terminsverlust**
+§13. Hat der Verbraucher seine Schuld in Raten zu zahlen und hat sich der Unternehmer für den Fall der Nichtzahlung von Teilbeträgen oder Nebenforderungen das Recht vorbehalten, die sofortige Entrichtung der gesamten noch offenen Schuld zu fordern (Terminsverlust), so darf er dieses Recht nur ausüben, wenn er selbst seine Leistungen bereits erbracht hat, zumindest eine rückständige Leistung des Verbrauchers seit mindestens sechs Wochen fällig ist sowie der Unternehmer den Verbraucher unter Androhung des Terminsverlustes und unter Setzung einer Nachfrist von mindestens zwei Wochen erfolglos gemahnt hat.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12031498","since":"1979-10-01"} -->
+
+Abzahlungsgeschäfte
+§ 16. (1) Die §§ 18 bis 25 gelten für Abzahlungsgeschäfte, bei denen
+- 1. das Gesamtentgelt 150 000 S nicht übersteigt oder bei der Vertragsschließung nicht feststeht, daß es 150 000 S übersteigen wird, und
+- 2. nach der Erbringung der Leistung des Unternehmers - abgesehen von einer Anzahlung - mindestens zwei Teilzahlungen zu entrichten sind.
+(2) Ein Abzahlungsgeschäft im Sinn dieser Bestimmungen ist ein Kaufvertrag über eine bewegliche körperliche Sache, auf Grund dessen der Unternehmer die Sache vor vollständiger Bezahlung dem Verbraucher zu übergeben und dieser das Entgelt in Teilzahlungen zu entrichten hat.
+(3) Das Gesamtentgelt im Sinn dieser Bestimmungen besteht aus dem Entgelt, das bei sofortiger Barzahlung zu entrichten wäre, (Barzahlungspreis) und allen Zinsen und sonstigen Zuschlägen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12031501","since":"1979-10-01"} -->
+
+§ 19. Wird bei einem Kaufvertrag, der weder ein Abzahlungsgeschäft ist noch unter den § 18 fällt, der gleiche wirtschaftliche Zweck dadurch verfolgt, daß der Unternehmer in wirtschaftlicher Einheit mit dem Vertrag den Verbraucher veranlaßt, zur Zahlung des Entgelts ein in Teilbeträgen zurückzuzahlendes Darlehen aufzunehmen, und bei der Vorbereitung der Darlehensaufnahme mitwirkt, so sind die §§ 18 bis 25 auf das Verhältnis zwischen dem Unternehmer und dem Verbraucher sinngemäß mit folgenden Besonderheiten anzuwenden:
+- 1. Soweit dabei der Inhalt des Darlehensvertrags maßgebend ist, kann sich der Verbraucher auf eine Abweichung des tatsächlich geschlossenen von dem in Aussicht genommenen Darlehensvertrag nicht berufen.
+- 2. Für die Wertgrenze von 150 000 S (§ 16 Abs. 1) ist das vereinbarte Entgelt maßgebend.
+- 3. Hat der Verbraucher dem Darlehensgeber Zahlungen zu leisten, zu denen er nicht verpflichtet wäre, wenn der Darlehensvertrag ein Rechtsgeschäft nach § 18 wäre, so hat der Unternehmer den Verbraucher von der Pflicht zur Zahlung dieser Beträge an den Geldgeber zu befreien beziehungsweise dem Verbraucher bereits gezahlte Beträge zu vergüten.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12031502","since":"1979-10-01"} -->
+
+Anzahlung
+§ 20. (1) Der Verbraucher hat einen Teil des Barzahlungspreises spätestens bei der Übergabe der Sache anzuzahlen; die Anzahlung muß mindestens zehn vom Hundert des Barzahlungspreises und, soweit dieser 3 000 S übersteigt, mindestens zwanzig vom Hundert des Barzahlungspreises betragen. Wird als Anzahlung eine bewegliche körperliche Sache gegeben, so ist ihr gemeiner Wert anzurechnen. In den Fällen der §§ 18 und 19 kann der Verbraucher die Anzahlung entweder dem Unternehmer oder dem Geldgeber leisten.
+(2) Übergibt der Unternehmer dem Verbraucher die Sache, ohne die Mindestanzahlung (Abs. 1) erhalten zu haben, so hat er keinen Anspruch auf den der nicht geleisteten Anzahlung entsprechenden Teil des Kaufpreises.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12031506","since":"1979-10-01"} -->
+
+Ratenbrief
+§ 24. (1) Der Vertrag über das Abzahlungsgeschäft ist schriftlich festzuhalten (Ratenbrief). Der Ratenbrief hat zu enthalten
+- 1. den Vor- und Familiennamen (die Firma), den Beruf (Gegenstand des Unternehmens) und den gewöhnlichen Aufenthalt (Sitz) der Vertragsteile;
+- 2. den Tag und den Ort des Vertragsantrags beziehungsweise der Vertragsannahme des Verbrauchers;
+- 3. den Gegenstand des Abzahlungsgeschäfts;
+- 4. den Barzahlungspreis;
+- 5. das Gesamtentgelt;
+- 6. die Höhe der Anzahlung;
+- 7. die Zahl, die Höhe und die Fälligkeit der Teilzahlungen;
+- 8. den Tag der Übergabe der Sache;
+- 9. die Erklärung, ob und wie viele Wechsel zur Sicherung der aushaftenden Teilzahlungsforderungen übergeben und ob sonstige Sicherheiten, einschließlich eines allfälligen Eigentumsvorbehalts, vereinbart worden sind;
+- 10. im Fall des ersten Satzes des § 3 Abs. 1 den Wortlaut des § 3 (Rücktrittsrecht des Verbrauchers) samt Überschrift, jedoch ohne den letzten Satz des Abs. 1.
+(2) Der Unternehmer hat auf seine Kosten unverzüglich nach der Unterfertigung des Ratenbriefs durch den Verbraucher diesem eine Abschrift auszufolgen; die im Abs. 1 genannten Angaben sind darin deutlich lesbar wiederzugeben.
+(3) Die Rechtswirksamkeit des Abzahlungsgeschäfts ist von der Errichtung des Ratenbriefs unabhängig.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12031509","since":"1979-10-01"} -->
+
+**Vorauszahlungskäufe**
+§ 27. Von einem Vertrag über die Lieferung einer beweglichen körperlichen Sache, mit dem sich der Verbraucher verpflichtet, den Kaufpreis in Teilbeträgen vorauszuzahlen, kann er zurücktreten, sofern die Ware bloß durch Erklärung der Vertragspartner bestimmbar oder der Preis nicht nach den Preisverhältnissen zur Zeit der Vertragsschließung festgelegt und solange der Vertrag nicht beiderseits vollständig erfüllt ist. Für die Rückstellung bereits erbrachter Leistungen gilt der § 4 sinngemäß.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12031510","since":"1979-10-01"} -->
+
+II. HAUPTSTÜCK
+Verbandsklage
+Unterlassungsanspruch
+§ 28. Wer im geschäftlichen Verkehr in Allgemeinen Geschäftsbedingungen, die er von ihm geschlossenen Verträgen zugrunde legt, oder in hiebei verwendeten Formblättern für Verträge Bedingungen vorsieht, die gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen, kann auf Unterlassung geklagt werden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12031511","since":"1979-10-01"} -->
+
+Klageberechtigung
+§ 29. Der Anspruch kann von der Bundeskammer der gewerblichen Wirtschaft, dem Österreichischen Arbeiterkammertag, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund und dem Verein für Konsumenteninformation geltend gemacht werden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12031513","since":"1979-10-01"} -->
+
+**III. HAUPTSTÜCK**
+**Ergänzende Bestimmungen**
+**Kreditvermittlung**
+§ 31. (1) Personalkreditvermittler (§ 267 GewO 1973) sind verpflichtet, spätestens bei der Zuzählung des vermittelten Kredites dem Kreditwerber Namen und Anschrift des Kreditgebers mitzuteilen.
+(2) Verletzt ein Kreditvermittler diese Pflicht, so hat der Kreditnehmer
+- 1. dem Kreditvermittler keine Provision oder sonstigen Vergütungen und
+- 2. dem Kreditgeber die vereinbarten Zinsen und sonstigen Vergütungen nur soweit zu zahlen, als sie das Zweifache des im Zeitpunkt der Schließung des Kreditvertrags von der Oesterreichischen Nationalbank festgesetzten Eskontzinsfußes (§ 48 Abs. 4 des Nationalbankgesetzes 1955) nicht übersteigen.
+(3) Ist der Kreditvermittler nur auf Veranlassung des Kreditwerbers tätig geworden, so gilt der Abs. 2 Z 2 nicht. Hat infolgedessen der Kreditnehmer mehr zu zahlen, als er bei dessen Geltung zu zahlen hätte, so hat der Kreditvermittler den Kreditwerber von der Pflicht zur Zahlung dieser Mehrbeträge an den Kreditgeber zu befreien beziehungsweise dem Kreditnehmer bereits gezahlte Beträge zu vergüten.
+(4) Die Rechtsbeziehungen zwischen dem Kreditgeber und dem Kreditvermittler bleiben davon unberührt.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12031515","since":"1979-10-01"} -->
+
+**Änderungen des ABGB**
+(Anm.: § 33 Änderung des ABGB, JGS Nr. 946/1811)
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12031516","since":"1979-10-01"} -->
+
+**Änderungen des Handelsgesetzbuchs**
+(Anm.: § 34 Änderung des Handelsgesetzbuches, RGBl. S 219/1897)
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12031544","since":"1979-10-01"} -->
+
+**Änderungen des Wuchergesetzes**
+(Anm.: § 35 Änderung des Wuchergesetzes, BGBl. Nr. 271/1949)
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12031517","since":"1979-10-01"} -->
+
+**Änderungen der Zivilprozeßordnung**
+(Anm.: § 36 Änderung der Zivilprozeßordnung, RGBl. Nr. 113/1895)
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12031518","since":"1979-10-01"} -->
+
+**Änderungen der Exekutionsordnung**
+(Anm.: § 37 Änderung der Exekutionsordnung, RGBl. Nr. 79/1896)
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12031519","since":"1979-10-01"} -->
+
+**Übergangs- und Schlußbestimmungen**
+§ 38. Dieses Bundesgesetz tritt mit dem 1. Oktober 1979 in Kraft.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12031520","since":"1979-10-01"} -->
+
+§ 39. (1) Dieses Bundesgesetz ist auf Verträge, die vor seinem Inkrafttreten geschlossen worden sind, nicht anzuwenden.
+(2) Anzuwenden sind,
+- 1. die Z 1 bis 9 des § 36, wenn die Tagsatzung, bei der oder auf Grund deren das Versäumungsurteil gefällt worden ist, nach dem 30. September 1979 abgehalten wird;
+- 2. die Z 10 bis 14 des § 36, wenn die Entscheidung nach dem 30. September 1979 gefällt wird;
+- 3. die Z 15 und – soweit sie die Aufhebung des Wortes „seine“ verfügt – die Z 19 des § 36 auf alle Verfahren, in denen die mündliche Verhandlung nach dem 30. September 1979 geschlossen wird;
+- 4. die Z 16 bis 18 und – soweit sie die Einwendungsfrist betrifft – die Z 19 des § 36 in allen Fällen, in denen die Einwendungsfrist nach dem 30. September 1979 zu laufen beginnt;
+- 5. der § 37
+  - a) in allen Fällen, in denen ein Widerspruch gegen ein Versäumungsurteil erhoben worden ist;
+  - b) soweit er die Exekution zur Sicherstellung auf Grund von Zahlungsaufträgen betrifft, wenn die Frist zur Erhebung von Einwendungen gegen den Zahlungsauftrag nach dem 30. September 1979 zu laufen beginnt.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12031521","since":"1979-10-01"} -->
+
+§ 40. (1) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 15. November 1961, BGBl. Nr. 279, über das Abzahlungsgeschäft (Ratengesetz) außer Kraft. Es ist jedoch – mit Ausnahme der §§ 12 und 15 Abs. 1 Z 12 – auf Abzahlungsgeschäfte, die vorher geschlossen worden sind, weiterhin anzuwenden.
+(2) Das Gesetz vom 30. Juni 1878, RGBl. Nr. 90, enthaltend einige Bestimmungen über die Veräußerung von Staats- und anderen Losen oder deren Gewinsthoffnung, und das Gesetz vom 25. November 1933, deutsches RGBl. I Seite 1011, über Preisnachlässe (Rabattgesetz), in der Fassung der Verordnung vom 16. Feber 1940, deutsches RGBl. I Seite 399, bleiben unberührt.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12031522","since":"1979-10-01"} -->
+
+§ 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12031523","since":"1979-10-01"} -->
+
+§ 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 32 der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.

@@ -2400,6 +2400,20 @@ Die Ladung des Beklagten geschieht durch Zustellung einer schriftlichen Ausferti
 §. 441.
 Die Einrede der Unzuständigkeit des Gerichtes hat der Beklagte auch dann, wenn schon die erste Tagsatzung zur mündlichen Streitverhandlung bestimmt ist, bei derselben vorzubringen, bevor er sich in die Verhandlung über die Hauptsache einlässt. Nach Abhaltung der ersten Tagsatzung oder nach Einlassung des Beklagten zur Hauptsache kann die Unzuständigkeit des Gerichtes nur unter den Voraussetzungen des §. 240 Absatz 2 berücksichtigt werden.
 
+## § 442
+<!-- {"label":"§ 442","id":"NOR12020580","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§. 442.
+(1) Bleibt eine der Parteien von der ersten, sei es zur Vornahme der im § 239 bezeichneten Prozeßhandlungen, sei es sofort zur Vornahme der mündlichen Streitverhandlung bestimmten Tagsatzung oder bleibt der Beklagte von der ersten zur Vornahme der mündlichen Streitverhandlung bestimmten Tagsatzung nach vorausgegangener ersten Tagsatzung im Sinne des § 239 aus, so ist auf Antrag gegen den Ausgebliebenen gemäß § 396 Versäumungsurteil zu fällen.
+(2) Ein Versäumungsurteil ist jedoch nicht zu fällen, wenn der Beklagte bereits von der ersten Tagsatzung im Sinne des § 239 ausgeblieben war und gegen ein deshalb ergangenes Versäumungsurteil Widerspruch nach § 397a erhoben hat.
+(3) Bleibt der Kläger von der ersten zur Vornahme der mündlichen Streitverhandlung bestimmten Tagsatzung nach vorausgegangener ersten Tagsatzung im Sinne des § 239 aus oder wird eine spätere Tagsatzung von einer der Parteien versäumt und soll in der Urteilsfällung (§ 399) auf neues thatsächliches Vorbringen der erschienenen Partei Bedacht genommen werden, das mit dem Inhalte der von ihr etwa überreichten vorbereitenden Schriftsätze oder mit ihren früheren Erklärungen und thatsächlichen Angaben in Widerspruch steht und dem Gegner auch nicht vor der Tagsatzung durch vorbereitenden Schriftsatz bekanntgegeben wurde, so ist dieses neue Vorbringen auf Antrag der erschienenen Partei zu Protokoll festzustellen und die säumige Partei unter Mittheilung einer Abschrift dieses Protokolles neuerlich zur Streitverhandlung zu laden. Die weitere Säumnis des Gegners steht sodann der Berücksichtigung des zu Protokoll festgestellten Vorbringens bei der Urtheilsfällung nicht mehr entgegen.
+
+## § 442a
+<!-- {"label":"§ 442a","id":"NOR12020581","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§ 442a. (1) Gegen Versäumungsurteile nach § 442 Abs. 1 kann Widerspruch nach § 397a erhoben werden.
+(2) Der Beklagte hat Anspruch auf Ersatz der Kosten eines von ihm erhobenen Widerspruchs (§ 397a Abs. 4) nur, wenn ihm das Gericht nach § 440 Abs. 3 aufgetragen hatte, das darin Enthaltene in einem Schriftsatz vorzubringen.
+
 ## § 443
 <!-- {"label":"§ 443","id":"NOR12020582","since":"1898-01-01"} -->
 
@@ -2660,12 +2674,44 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 (2) Die Nichtigkeitsklage ist jedoch unstatthaft, wenn in dem unter Z 1 bezeichneten Falle der Ausschließungsgrund, im Falle der Z 2 aber der Mangel der Processfähigkeit oder der gesetzlichen Vertretung schon vor der rechtskräftigen Entscheidung mittels eines Ablehnungsgesuches, mittels des Antrages auf Nichtigerklärung des Verfahrens oder im Wege eines Rechtsmittels ohne Erfolg geltend gemacht wurde.
 (3) Die Nichtigerklärung ist ferner dann unstatthaft, wenn die Partei imstande war, den Ausschließungsgrund (Z 1) in dem früheren Verfahren oder durch ein Rechtsmittel geltend zu machen.
 
+## § 530
+<!-- {"label":"§ 530","id":"NOR12020676","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§ 530. (1) Ein Verfahren, das durch eine die Sache erledigende Entscheidung abgeschlossen worden ist, kann auf Antrag einer Partei wieder aufgenommen werden,
+- 1. wenn eine Urkunde, auf welche die Entscheidung gegründet ist, fälschlich angefertigt oder verfälscht ist;
+- 2. wenn sich ein Zeuge, ein Sachverständiger oder der Gegner bei seiner Vernehmung einer falschen Beweisaussage (§ 288 StGB) schuldig gemacht hat und die Entscheidung auf diese Aussage gegründet ist;
+- 3. wenn die Entscheidung durch eine als Täuschung (§ 108 StGB), als Unterschlagung (§ 134 StGB), als Betrug (§ 146 StGB), als Urkundenfälschung (§ 223 StGB), als Fälschung besonders geschützter Urkunden (§ 224 StGB) oder öffentlicher Beglaubigungszeichen (§ 225 StGB), als mittelbare unrichtige Beurkundung oder Beglaubigung (§ 228 StGB), als Urkundenunterdrückung (§ 229 StGB), oder als Versetzung von Grenzzeichen (§ 230 StGB) gerichtlich strafbare Handlung des Vertreters der Partei, ihres Gegners oder dessen Vertreters erwirkt wurde;
+- 4. wenn sich der Richter bei der Erlassung der Entscheidung oder einer der Entscheidung zugrunde liegenden früheren Entscheidung in Beziehung auf den Rechtsstreit zum Nachteil der Partei einer nach dem Strafgesetzbuch zu ahndenden Verletzung seiner Amtspflicht schuldig gemacht hat;
+- 5. wenn ein strafgerichtliches Erkenntnis, auf welches die Entscheidung gegründet ist, durch ein anderes rechtskräftig gewordenes Urteil aufgehoben ist;
+- 6. wenn die Partei eine über denselben Anspruch oder über dasselbe Rechtsverhältnis früher ergangene, bereits rechtskräftig gewordene Entscheidung auffindet oder zu benützen in den Stand gesetzt wird, welche zwischen den Parteien des wiederaufnehmenden Verfahrens Recht schafft;
+- 7. wenn die Partei in Kenntnis von neuen Tatsachen gelangt oder Beweismittel auffindet oder zu benützen in den Stand gesetzt wird, deren Vorbringen und Benützung im früheren Verfahren eine ihr günstigere Entscheidung herbeigeführt haben würde.
+(2) Wegen der in Z 6 und 7 angegebenen Umstände ist die Wiederaufnahme nur dann zulässig, wenn die Partei ohne ihr Verschulden außerstande war, die Rechtskraft der Entscheidung oder die neuen Tatsachen oder Beweismittel vor Schluß der mündlichen Verhandlung, auf welche die Entscheidung erster Instanz erging, geltend zu machen.
+
+## § 531
+<!-- {"label":"§ 531","id":"NOR12020677","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+**§. 531.**
+Die Wiederaufnahme kann auch zur Ausführung der im Sinne des §. 279 Absatz 2 von der Verhandlung ausgeschlossenen Beweise bewilligt werden, wenn die Benützung dieser Beweise im früheren Verfahren offenbar eine der Partei günstigere Entscheidung zur Folge gehabt haben würde.
+
+## § 532
+<!-- {"label":"§ 532","id":"NOR12020678","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+**§. 532.**
+(1) Für die Nichtigkeitsklage und für die nach §. 530, Z 4, erhobene Wiederaufnahmsklage ist das Gericht, von welchem die durch die Klage angefochtene Entscheidung gefällt wurde, wenn aber in der Klage mehrere in demselben Rechtsstreite von Gerichten verschiedener Instanzen gefällte Entscheidungen angefochten werden, das höchste unter diesen Gerichten ausschließlich zuständig.
+(2) In allen übrigen Fällen (§§. 530, Z 1 bis 3, 5, 6 und 7, und 531) muss die Wiederaufnahmeklage beim Processgerichte erster Instanz, wenn aber nur eine in höherer Instanz erlassene Entscheidung von dem geltend gemachten Anfechtungsgrunde betroffen wird, bei dem bezüglichen Gerichte höherer Instanz angebracht werden.
+
 ## § 533
 <!-- {"label":"§ 533","id":"NOR12020679","since":"1898-01-01"} -->
 
 **Verfahren.**
 **§. 533.**
 Auf die Erhebung der Nichtigkeits- und Wiederaufnahmsklage und auf das weitere Verfahren finden, soweit sich nicht aus den nachfolgenden Bestimmungen Abweichungen ergeben, die im ersten bis vierten Theile dieses Gesetzes enthaltenen Vorschriften entsprechend Anwendung.
+
+## § 535
+<!-- {"label":"§ 535","id":"NOR12020681","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+**§. 535.**
+Wird die Klage nicht bei dem Gerichte erhoben, welches in dem früheren Verfahren in erster Instanz erkannt hat, sondern bei einem höheren Gerichte, welches nach den für das Verfahren vor demselben geltenden Bestimmungen die Hauptsache spruchreif zu machen vermag, so sind in Ansehung der mündlichen Verhandlung, der Beweisführung und der Mittheilung der über die Klage gefällten Entscheidung an die erste Instanz, sowie in Ansehung der Anfechtbarkeit der Entscheidung diejenigen Bestimmungen maßgebend, welche für das höhere Gericht als Rechtsmittelinstanz maßgebend wären.
 
 ## § 536
 <!-- {"label":"§ 536","id":"NOR12020682","since":"1898-01-01"} -->
@@ -2727,6 +2773,34 @@ Der Richter, wegen dessen Betheiligung an der Entscheidung die Nichtigkeitsklage
 **§. 543.**
 Ergibt sich erst bei der mündlichen Verhandlung, daß die Wiederaufnahms- oder Nichtigkeitsklage auf einen gesetzlich unzulässigen Anfechtungsgrund gestützt wird oder verspätet überreicht ist, so ist die Klage durch Beschluss zurückzuweisen.
 
+## § 544
+<!-- {"label":"§ 544","id":"NOR12020690","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+**§. 544.**
+(1) Über eine Wiederaufnahmsklage, welche gleichzeitig mit der Erhebung eines Rechtsmittels gegen dieselbe Entscheidung oder während des anhängigen Rechtsmittelverfahrens eingebracht wird, ist von amtswegen oder auf Antrag unverzüglich die Unterbrechung des Rechtsmittelverfahrens anzuordnen, wenn einer der im §. 530, Z 1 bis 5, angeführten Wiederaufnahmsgründe geltend gemacht und das ergangene rechtskräftige strafgerichtliche Urtheil der Klage in Urschrift oder beglaubigter Abschrift beigelegt wird.
+(2) Das Gericht, bei welchem die Wiederaufnahmsklage angebracht wurde, hat im Falle einer solchen Beschlussfassung das Gericht, bei welchem über das eingelegte Rechtsmittel zur Zeit verhandelt wird, von der angeordneten Unterbrechung des Rechtsmittelverfahrens sofort zu verständigen.
+
+## § 545
+<!-- {"label":"§ 545","id":"NOR12020691","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+**§. 545.**
+(1) Ob in den übrigen Fällen wegen Einbringung einer Wiederaufnahmsklage das in Bezug auf dieselbe Entscheidung eingeleitete oder anhängige Rechtsmittelverfahren unterbrochen werden soll, darüber hat das zur Verhandlung über die Klage berufene Gericht von amtswegen oder auf Antrag mit Rücksicht auf die besonderen Verhältnisse des Falles und die für das Vorhandensein des Wiederaufnahmsgrundes vorgebrachten Beweise zu entscheiden.
+(2) Eine solche Unterbrechung kann auch noch während der mündlichen Verhandlung über die Wiederaufnahmsklage beschlossen werden. Bei Anordnung der Unterbrechung kommen die Bestimmungen des §. 544 Absatz 2 zur Anwendung.
+
+## § 546
+<!-- {"label":"§ 546","id":"NOR12020692","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+**§. 546.**
+(1) Gegen den Beschluss, durch welchen über einen gemäß §§. 544 und 545 gestellten Antrag entschieden wird, ist ein Rechtsmittel nicht statthaft.
+(2) Ist die Wiederaufnahmsklage rechtskräftig abgewiesen, so ist das unterbrochene Rechtsmittelverfahren von amtswegen oder auf Antrag wieder aufzunehmen. Der Antrag ist bei dem Gerichte zu stellen, vor welchem das Rechtsmittelverfahren zur Zeit der angeordneten Unterbrechung anhängig war. Dieses Gericht hat die rechtzeitige Wiedervorlage der zur Fortsetzung der Verhandlung erforderlichen Acten von amtswegen zu veranlassen.
+
+## § 547
+<!-- {"label":"§ 547","id":"NOR12020693","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+**§. 547.**
+(1) Sofern nicht nach den vorstehenden Bestimmungen infolge Einbringung der Wiederaufnahmsklage eine Unterbrechung eines anhängigen Rechtsmittelverfahrens angeordnet wird, hat die Erhebung einer Wiederaufnahmsklage in Bezug auf den Eintritt der Rechtskraft und Vollstreckbarkeit der angefochtenen Entscheidung keine hemmende Wirkung.
+(2) Auf die Vollstreckbarkeit einer angefochtenen rechtskräftigen Entscheidung ist die Einbringung einer Nichtigkeitsklage oder einer Wiederaufnahmsklage ohne Einfluss.
+
 ## § 548
 <!-- {"label":"§ 548","id":"NOR12020694","since":"1898-01-01"} -->
 
@@ -2768,11 +2842,25 @@ In dem das Verfahren erledigenden Urtheile ist auszusprechen, ob der an den Bekl
 §. 554.
 Kann dem in der Klage gestellten Antrage auf Erlassung eines Zahlungsauftrages nicht stattgegeben werden, so ist, falls sich die Klage zur Bestimmung der Tagsatzung zur mündlichen Verhandlung vor diesem Gerichte eignet, nach Vorschrift des Gesetzes vorzugehen; außer diesem Falle ist die Klage als zur Einleitung des Verfahrens nicht geeignet zurückzuweisen.
 
+## § 555
+<!-- {"label":"§ 555","id":"NOR12020701","since":"1979-10-01"} -->
+
+Zweiter Abschnitt.
+Verfahren in Wechselstreitigkeiten.
+§. 555.
+(Anm.: Aufgehoben durch § 36 Z 16, BGBl. Nr 140/1979)
+
 ## § 556
 <!-- {"label":"§ 556","id":"NOR12020702","since":"1898-01-01"} -->
 
 §. 556.
 In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen Stand und die Wiederaufnahme des Verfahrens zum Nachtheile einer Partei, die in dem Hauptprocesse in gutem Glauben gehandelt hat, nicht statt, wenn diese Partei in der Zwischenzeit ihre wechselmäßigen Ansprüche an Dritte durch Ablauf der Zeit ganz oder zum Theile verloren hat oder doch wegen Kürze der noch übrigen Zeit nicht mehr geltend machen kann.
+
+## § 557
+<!-- {"label":"§ 557","id":"NOR12020703","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§ 557. (1) Wenn sich die mit der Klage geltend gemachte Forderung auf einen Wechsel gründet, der alle Erfordernisse der Gültigkeit besitzt und gegen dessen Echtheit sich keine Bedenken ergeben, und wenn zugleich mit der Klage nebst dem Wechsel auch der Protest und die quittierte Rechnung, soweit diese Urkunden im einzelnen Fall zur Begründung der klägerischen Ansprüche erforderlich sind, in Urschrift vorgelegt werden, kann der Kläger begehren, daß dem Beklagten aufgetragen werde, binnen der unerstreckbaren Frist von vierzehn Tagen bei sonstiger Exekution die Wechselschuld nebst den ausgewiesenen Nebenforderungen und den angesprochenen und vom Richter bestimmten Kosten zu bezahlen oder Einwendungen dagegen zu erheben (Zahlungsauftrag).
+(2) Ist eine Wechselerklärung von einem Machthaber unterschrieben, so kann Zahlungsauftrag nur erlassen werden, wenn außer den im ersten Absatz bezeichneten Urkunden die Vollmacht des Machtgebers beigebracht wird.
 
 ## § 558
 <!-- {"label":"§ 558","id":"NOR12020704","since":"1955-05-01","amended_by":"BGBl. Nr. 49/1955"} -->
@@ -2813,6 +2901,17 @@ In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen 
 §. 564.
 (1) Der über die Aufkündigung vom Gerichte an den Gegner der aufkündigenden Partei gemäß §. 562 erlassene Auftrag ist dem Gegner unter Mittheilung eines Exemplares des Schriftsatzes oder einer Protokollsabschrift nach den für die Zustellung von Klagen maßgebenden Vorschriften unverzüglich zuzustellen.
 (2) Erfolgt dennoch die Zustellung in den Fällen des §. 560 Z 1 und 2 erst nach Ablauf der daselbst bestimmten Kündigungsfristen, so ist die Aufkündigung dennoch wirksam, wenn gegen den gerichtlichen Auftrag binnen der dazu anberaumten Frist Einwendungen nicht angebracht werden.
+
+## § 567
+<!-- {"label":"§ 567","id":"NOR12020713","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+Auftrag zur Übergabe oder Übernahme des
+Bestandgegenstandes.
+§. 567.
+(1) Bei Bestandverträgen, welche ohne vorhergegangene Aufkündigung nach Ablauf einer bestimmten Zeit erlöschen, kann jede Partei noch vor Ablauf der Bestandzeit eine gerichtliche Verfügung beantragen, mittels welcher dem Gegner aufgetragen wird, den Bestandgegenstand zur bestimmten Zeit bei sonstiger Execution zu übergeben oder zu übernehmen, oder gegen diesen Auftrag binnen vierzehn Tagen Einwendungen bei Gericht anzubringen.
+(2) Wenn das Bestandverhältnis für mehr als sechs Monate eingegangen ist, kann dieser Antrag nur in den letzten sechs Monaten gestellt werden.
+(3) Die Bestimmung des §. 564 Absatz 1 ist auch auf die Zustellung solcher Anträge anzuwenden.
+(4) Bedarf es zur Aufhebung des Bestandvertrages einer Aufkündigung, so kann der Anspruch auf Übergabe oder Übernahme des Bestandgegenstandes schon vor Ablauf der Kündigungsfrist mittels Klage geltend gemacht und auch die Kündigung mit der Klage verbunden werden.
 
 ## § 568
 <!-- {"label":"§ 568","id":"NOR12020714","since":"1898-01-01"} -->

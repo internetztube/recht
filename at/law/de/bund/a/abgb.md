@@ -3901,6 +3901,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 864. Ist eine ausdrückliche Erklärung der Annahme nach der Natur des Geschäftes oder der Verkehrssitte nicht zu erwarten, so kommt der Vertrag zustande, wenn dem Antrag innerhalb der hierfür bestimmten oder den Umständen angemessenen Frist tatsächlich entsprochen worden ist.
 
+## § 864a
+<!-- {"label":"§ 864a","id":"NOR12018587","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§ 864a. Bestimmungen ungewöhnlichen Inhaltes in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern, die ein Vertragsteil verwendet hat, werden nicht Vertragsbestandteil, wenn sie dem anderen Teil nachteilig sind und er mit ihnen auch nach den Umständen, vor allem nach dem äußeren Erscheinungsbild der Urkunde, nicht zu rechnen brauchte; es sei denn, der eine Vertragsteil hat den anderen besonders darauf hingewiesen.
+
 ## § 866
 <!-- {"label":"§ 866","id":"NOR12018589","since":"1973-01-01"} -->
 
@@ -3922,10 +3927,21 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 870. Wer von dem anderen Teile durch List oder durch ungerechte und gegründete Furcht (§ 55) zu einem Vertrage veranlaßt worden, ist ihn zu halten nicht verbunden.
 
+## § 871
+<!-- {"label":"§ 871","id":"NOR12018594","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§ 871. (1) War ein Teil über den Inhalt der von ihm abgegebenen oder dem anderen zugegangenen Erklärung in einem Irrtum befangen, der die Hauptsache oder eine wesentliche Beschaffenheit derselben betrifft, worauf die Absicht vorzüglich gerichtet und erklärt wurde, so entsteht für ihn keine Verbindlichkeit, falls der Irrtum durch den anderen veranlaßt war, oder diesem aus den Umständen offenbar auffallen mußte oder noch rechtzeitig aufgeklärt wurde.
+(2) Ein Irrtum eines Teiles über einen Umstand, über den ihn der andere nach geltenden Rechtsvorschriften aufzuklären gehabt hätte, gilt immer als Irrtum über den Inhalt des Vertrages und nicht bloß als solcher über den Bewegungsgrund oder den Endzweck (§ 901).
+
 ## § 872
 <!-- {"label":"§ 872","id":"NOR12018595","since":"1812-01-01"} -->
 
 § 872. Betrifft aber der Irrthum weder die Hauptsache, noch eine wesentliche Beschaffenheit derselben, sondern einen Nebenumstand; so bleibt der Vertrag, in so fern beyde Theile in den Hauptgegenstand gewilliget, und den Nebenumstand nicht als vorzügliche Absicht erkläret haben, noch immer gültig: allein dem Irregeführten ist von dem Urheber des Irrthumes die angemessene Vergütung zu leisten.
+
+## § 873
+<!-- {"label":"§ 873","id":"NOR12018596","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§ 873. Eben diese Grundsätze sind auch auf den Irrthum in der Person desjenigen, welchem ein Versprechen gemacht worden ist, anzuwenden; in so fern ohne den Irrthum der Vertrag entweder gar nicht, oder doch nicht auf solche Art errichtet worden wäre. Als Irrtum in der Person gilt jedenfalls der Irrtum über das Vorhandensein einer erforderlichen verwaltungsrechtlichen Befugnis zur Erbringung der Leistung.
 
 ## § 874
 <!-- {"label":"§ 874","id":"NOR12018597","since":"1812-01-01"} -->
@@ -4163,6 +4179,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 **Allgemeine Bestimmungen über entgeltliche Verträge und Geschäfte**
 § 917. Bei einem entgeltlichen Vertrage werden entweder Sachen mit Sachen, oder Handlungen, worunter auch die Unterlassungen gehören, mit Handlungen, oder endlich Sachen mit Handlungen und Handlungen mit Sachen vergolten.
 
+## § 917a
+<!-- {"label":"§ 917a","id":"NOR12018642","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§ 917a. Ist zum Schutz eines Vertragspartners gesetzlich bestimmt, daß kein höheres oder kein niedrigeres als ein bestimmtes Entgelt vereinbart werden darf, so ist eine Entgeltvereinbarung soweit unwirksam, als sie dieses Höchstmaß über- beziehungsweise dieses Mindestmaß unterschreitet. Im zweiten Fall gilt das festgelegte Mindestentgelt als vereinbart.
+
 ## § 918
 <!-- {"label":"§ 918","id":"NOR12018643","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
@@ -4256,6 +4277,11 @@ Erlöschung des Rechtes der Gewährleistung.
 
 **Schadloshaltung wegen Verkürzung über die Hälfte.**
 § 934. Hat bey zweyseitig verbindlichen Geschäften ein Theil nicht einmahl die Hälfte dessen, was er dem andern gegeben hat, von diesem an dem gemeinen Werthe erhalten, so räumt das Gesetz dem verletzten Theile das Recht ein, die Aufhebung, und die Herstellung in den vorigen Stand zu fordern. Dem andern Theile steht aber bevor, das Geschäft dadurch aufrecht zu erhalten, daß er den Abgang bis zum gemeinen Werthe zu ersetzen bereit ist. Das Mißverhältniß des Werthes wird nach dem Zeitpuncte des geschlossenen Geschäftes bestimmt.
+
+## § 935
+<!-- {"label":"§ 935","id":"NOR12018661","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+§ 935. Die Anwendung des § 934 kann vertraglich nicht ausgeschlossen werden; er ist jedoch dann nicht anzuwenden, wenn jemand erklärt hat, die Sache aus besonderer Vorliebe um einen außerordentlichen Werth zu übernehmen; wenn er, obgleich ihm der wahre Werth bekannt war, sich dennoch zu dem unverhältnißmäßigen Werthe verstanden hat; ferner, wenn aus dem Verhältnisse der Personen zu vermuthen ist, daß sie einen, aus einem entgeldlichen und unentgeldlichen vermischten, Vertrag schließen wollten; wenn sich der eigentliche Werth nicht mehr erheben läßt; endlich, wenn die Sache von dem Gerichte versteigert worden ist.
 
 ## § 936
 <!-- {"label":"§ 936","id":"NOR12018662","since":"1812-01-01"} -->
@@ -4929,6 +4955,12 @@ Von dem Darleihensvertrage.
 <!-- {"label":"§ 1058","id":"NOR12018787","since":"1812-01-01"} -->
 
 § 1058. Auch der Werth, welcher bey einer früheren Veräußerung bedungen worden ist, kann zur Bestimmung des Preises dienen. Hat man den ordentlichen Marktpreis zum Grunde gelegt, so wird der mittlere Marktpreis des Ortes und der Zeit, wo und in welcher der Vertrag erfüllet werden muß, angenommen.
+
+## § 1059
+<!-- {"label":"§ 1059","id":"NOR12018788","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+
+**c) nicht gesetzwidrig sein.**
+§ 1059. (Anm.: Aufgehoben durch § 33 Z 7, BGBl. Nr. 140/1979.)
 
 ## § 1060
 <!-- {"label":"§ 1060","id":"NOR12018789","since":"1812-01-01"} -->
