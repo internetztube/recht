@@ -30,11 +30,11 @@ language_status: "official"
 (3) Wenn ein im Verwaltungsverfahren als Partei auftretender Rechtsträger zur Vollziehung der Gesetze berufen ist, so unterliegt er insoweit der Verpflichtung zur Entrichtung von Verwaltungsabgaben nicht, als die Amtshandlung eine unmittelbare Voraussetzung der dem Rechtsträger obliegenden Vollziehung der Gesetze bildet. Die Gebietskörperschaften unterliegen ferner der Verpflichtung zur Entrichtung einer Verwaltungsabgabe nicht, wenn diese der als Partei einschreitenden Gebietskörperschaft zufließen würde.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12001339","since":"1969-09-01"} -->
+<!-- {"label":"§ 3","id":"LBG40010237","since":"1969-11-28","amended_by":"LGBl. Nr. 48/1969"} -->
 
 **§ 3**
 (1) Für das Ausmaß der Verwaltungsabgaben ist ein durch Verordnung der Landesregierung zu erlassender Tarif maßgebend, in dem die Abgaben mit festen Ansätzen, die nach sachlichen Merkmalen abgestuft sein können, bis zum Höchstbetrag von S 4.500,-- festzusetzen sind.
-Der Tarif bleibt gültig, wenn zwar die Rechtsvorschriften über die Amtshandlungen, für die eine Verwaltungsabgabe auferlegt wird, nicht aber diese selbst ihrem Wesen und Inhalt nach geändert werden.
+(2) Der Tarif bleibt gültig, wenn zwar die Rechtsvorschriften über die Amtshandlungen, für die eine Verwaltungsabgabe auferlegt wird, nicht aber diese selbst ihrem Wesen und Inhalt nach geändert werden.
 (3) Eine nach allgemeinen Merkmalen vorgesehene Abgabe ist nur dann einzuheben, wenn für die betreffende Amtshandlung nicht eine solche nach besonderen Merkmalen bestimmt ist.
 
 ## § 4
