@@ -23,9 +23,9 @@ language_status: "official"
 § 2. Verabredungen von Arbeitgebern (Gewerbsleuten, Dienstgebern, Leitern von Fabriks-, Bergbau-, Hüttenwerks-, landwirthschaftlichen oder anderen Arbeitsunternehmungen), welche bezwecken, mittelst Einstellung des Betriebes oder Entlassung von Arbeitern diesen eine Lohnverringerung oder überhaupt ungünstigere Arbeitsbedingungen aufzuerlegen; - sowie Verabredungen von Arbeitnehmern (Gesellen, Gehilfen, Bediensteten, oder sonstigen Arbeitern um Lohn), welche bezwecken, mittelst gemeinschaftlicher Einstellung der Arbeit von den Arbeitgebern höheren Lohn oder überhaupt günstigere Arbeitsbedingungen zu erzwingen; - endlich alle Vereinbarungen zur Unterstützung derjenigen, welche bei den erwähnten Verabredungen ausharren, oder zur Benachtheiligung derjenigen, welche sich davon lossagten, haben keine rechtliche Wirkung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40256369","since":"1870-04-09"} -->
+<!-- {"label":"§ 3","id":"NOR12019837","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
 
-§ 3. Wer, um das Zustandekommen, die Verbreitung oder die zwangsweise Durchführung einer der in dem §. 2 bezeichneten Verabredungen zu bewirken, Arbeitgeber oder Arbeitnehmer an der Ausführung ihres freien Entschlusses, Arbeit zu geben oder zu nehmen, durch Mittel der Einschüchterung oder Gewalt hindert oder zu hindern versucht, ist, sofern seine Handlung nicht unter eine strengere Bestimmung des Strafgesetzes fällt, einer Uebertretung schuldig und von dem Gerichte mit Arrest von acht Tagen bis zu drei Monaten zu bestrafen.
+§ 3. Wer, um das Zustandekommen, die Verbreitung oder die zwangsweise Durchführung einer der in dem §. 2 bezeichneten Verabredungen zu bewirken, Arbeitgeber oder Arbeitnehmer an der Ausführung ihres freien Entschlusses, Arbeit zu geben oder zu nehmen, durch Mittel der Einschüchterung oder Gewalt hindert oder zu hindern versucht, ist, sofern seine Handlung nicht unter eine strengere Bestimmung des Strafgesetzbuches fällt, von dem Gerichte mit Freiheitsstrafe bis zu drei Monaten wahlweise mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12019838","since":"1973-01-01"} -->

@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Das Tragen von Uniformen der deutschen Wehrmacht ist verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073693","since":"1946-01-15"} -->
+<!-- {"label":"§ 2","id":"NOR12058270","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
 
-§ 2. Zuwiderhandeln gegen das Verbot des § 1 wird als Übertretung vom Gericht mit Geld bis zu 2000 S oder mit Arrest bis zu zwei Monaten bestraft.
+§ 2. Zuwiderhandeln gegen das Verbot des § 1 wird als Übertretung vom Gericht mit Geld bis zu 2000 S oder mit Freiheitsstrafe bis zu zwei Monaten bestraft.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12058271","since":"1946-01-15"} -->
