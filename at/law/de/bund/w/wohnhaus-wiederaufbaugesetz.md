@@ -78,17 +78,6 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 
 § 8a. Die Erhebung der Beiträge nach § 8 obliegt für das gesamte Bundesgebiet dem Finanzamt für Gebühren und Verkehrsteuern in Wien.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12145129","since":"1952-07-02"} -->
-
-§ 9. (1) Ab 1. Juli 1950 gilt ein Zuschlag von 13 Groschen für jede Krone des Jahresmietzinses für 1914 zum Hauptmietzins (§§ 2, 7, 12 des Mietengesetzes) vereinbart,
-- a) wenn die Mieträume hinsichtlich der Mietzinsbildung dem Mietengesetz unterliegen,
-- b) wenn der Eigentümer in Ansehung dieser Mieträume nach § 7 Abs. 1 Z. 2 lit. a beitragspflichtig ist und
-- c) wenn und soweit nicht bereits eine rechtswirksame Vereinbarung nach § 16 Abs. 1 des Mietengesetzes vorliegt.
-(2) Für die mit der Einhebung und Entrichtung des Wohnhauswiederaufbaubeitrages verbundene Tätigkeit gebühren dem Hauseigentümer ab 1. Jänner 1952 von dem im Absatz 1 genannten Zuschlag 3 Groschen für jede Krone des Jahresmietzinses für 1914.
-(3) Auf den Zuschlag nach Abs. 1 finden die Vorschriften des § 7 Abs. 2 erster und sechster Satz des Mietengesetzes keine Anwendung; das gleiche gilt für den Neuvermietungszuschlag (§ 16 Abs. 1 zweiter Halbsatz des Mietengesetzes), wenn und soweit der Eigentümer in Ansehung des Bestandobjektes nach § 7 Abs. 1 Z 2 lit. a beitragspflichtig ist. Der Zuschlag nach Abs. 1 schließt die Vereinbarung eines Neuvermietungszuschlages aus.
-(4) Sofern die Beitragspflicht gemäß § 7 Abs. 1 Z 2 lit. a, cc, gemindert ist, verringert sich der Zuschlag nach Abs. 1 um denselben Betrag.
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12145130","since":"1952-07-02","amended_by":"BGBl. Nr. 106/1952"} -->
 
@@ -224,3 +213,12 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 Das Bundesministerium für Handel und Wiederaufbau hinsichtlich der §§ 1 bis 6, § 15 Abs. 1 bis 5 und 14, §§ 16 bis 19, 23, 24 und 33, hinsichtlich des § 5 Abs. 2 auch die Bundesministerien für Finanzen und für soziale Verwaltung; das Bundesministerium für Justiz hinsichtlich der Bestimmungen des § 22, soweit sie sich auf Gerichtgebühren beziehen, der §§ 9, 14 Abs. 4, § 15 Abs. 6 bis 13, des § 19 Abs. 5, der §§ 20, 25, 26, 29 bis 32, in Ansehung der §§ 9, 14 Abs. 4, § 15 Abs. 6 bis 13 und § 20 im Einvernehmen mit dem Bundesministerium für soziale Verwaltung; das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Justiz hinsichtlich der §§ 27 und 28; das Bundesministerium für Finanzen hinsichtlich der §§ 7, 8, 10, 13, 14 Abs. 1 bis 3 und § 22, soweit er sich nicht auf Gerichtsgebühren bezieht; die Bundesregierung hinsichtlich des § 14 Abs. 5.
 (2) Mit der Wahrnehmung der dem Bunde gemäß Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist hinsichtlich des § 21 das Bundesministerium für Finanzen betraut.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR12161727","since":"1973-01-01"} -->
+
+**Artikel XIII**
+**Änderungen des Wohnhaus-Wiederaufbaugesetzes**
+**(Anm.: aus BGBl. Nr. 224/1972, zu den §§ 7, 7a und 7b, BGBl. Nr. 130/1948)**
+1. Die Beiträge nach § 7 Abs. 1 Z 2 lit. a und b sowie § 7a Wohnhaus-Wiederaufbaugesetz, BGBl. Nr. 130/1948, in der am 31. Dezember 1972 geltenden Fassung, sind, wenn sie jährlich entrichtet werden, letztmals am 15. Mai 1972 in Höhe eines Jahresbetrages, und wenn sie vierteljährlich entrichtet werden, letztmals am 15. Feber 1973 in Höhe eines Viertels des Jahresbetrages für 1972 zu entrichten. Die Erhebung rückständiger Beiträge wird hiedurch nicht berührt.
+2. Der § 9 Wohnhaus-Wiederaufbaugesetz, BGBl. Nr. 130/1948, in der am 31. Dezember 1972 geltenden Fassung, tritt mit Ablauf des 31. Dezember 1972 außer Kraft. Wenn und insoweit der Vermieter am 31. Dezember 1972 zur Einhebung des Zuschlages nach dieser Bestimmung oder des Neuvermietungszuschlages nach § 16 Abs. 1 des Mietengesetzes in der am 31. Dezember 1967 in Geltung gestandenen Fassung berechtigt ist, darf er den Zuschlag (Neuvermietungszuschlag) nach dem 31. Dezember 1972 einheben. Hebt er den Zuschlag (Neuvermietungszuschlag) nach dem 31. Dezember 1972 ein, so gelten hiefür die Bestimmungen des Mietengesetzes über die Verwendung und Verrechnung des Hauptmietzinses.
