@@ -21,7 +21,7 @@ Anwendungsbereich
 (3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Hochschulen - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12103801","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
+<!-- {"label":"§ 2","id":"NOR12106040","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
 
 Ausmaß der Lehrverpflichtung
 § 2. (1) Das Ausmaß der Lehrverpflichtung der Lehrer (Erzieher) beträgt 20 Wochenstunden. Die Unterrichtsstunden in den einzelnen Unterrichtsgegenständen sind auf die Lehrverpflichtung mit folgenden Werteinheiten je Wochenstunde anzurechnen:
@@ -53,6 +53,11 @@ wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem L
 (6) Die Unterrichtsstunden der Lehrer am Bundes-Blindenerziehungsinstitut in Wien und am Bundesinstitut für Gehörlosenbildung in Wien sind mit einer Werteinheit von eins anzurechnen; für Lehrer, die praktischen Unterricht im Korbflechten und Bürstenmachen erteilen, gelten jedoch die Werteinheiten der Lehrverpflichtungsgruppe VI.
 (7) Die Beschäftigungsstunden der Kindergärtnerinnen, Sonderkindergärtnerinnen und Horterzieherinnen an Übungskindergärten, Übungs-Sonderkindergärten und Übungshorten sind je Beschäftigungsstunde mit 0,875 Werteinheiten auf die Lehrverpflichtung anzurechnen.
 (8) Die Lehrer sind nach Möglichkeit im vollen Ausmaß ihrer Lehrverpflichtung zur Unterrichtserteilung heranzuziehen.
+(9) Im Rahmen der Supplierreserve einer Übungsschule tätige Lehrer haben abwesende Lehrer der Übungsschule zu vertreten, soweit nicht der Abteilungsvorstand für die Übungsschule zur Vertretung verpflichtet ist (§ 3 Abs. 7 zweiter Satz). Wird der Lehrer nicht in dem Ausmaß zur Vertretung herangezogen, das dem Prozentsatz seiner Lehrverpflichtung entspricht, mit dem er der Supplierreserve zugewiesen ist, hat er in dem auf diesen Prozentsatz fehlenden Ausmaß seiner Arbeitszeit im Rahmen der Ausbildungsorganisation, primär an der Organisation der schulpraktischen Ausbildung, mitzuarbeiten. Diese Mitarbeit ist dabei für je zwei tatsächlich aufgewendete Arbeitsstunden mit einer Werteinheit auf die Lehrverpflichtung anzurechnen.
+(10) Die Bildung einer Supplierreserve an Übungsschulen im Sinne des Abs. 9 ist, soweit es die Aufrechterhaltung des übungsschulmäßigen Unterrichtes zwingend erfordert, bis zu jener Zahl von Werteinheiten zulässig, die sich ergibt aus
+- 1. 7% der an der Übungsvolksschule oder 6% der an der Übungshauptschule für die Unterrichtserteilung vorgesehenen Werteinheiten und
+- 2. 2,00 Werteinheiten bei bis zu 50 Studierenden, 2,75 Werteinheiten bei 51 bis 100 Studierenden, 3,50 Werteinheiten bei 101 bis 150 Studierenden, 4,25 Werteinheiten bei 151 bis 200 Studierenden, 5,00 Werteinheiten bei 201 bis 250 Studierenden, 5,75 Werteinheiten bei 251 bis 300 Studierenden und 6,50 Werteinheiten bei über 300 Studierenden des betreffenden Studienganges, die im jeweiligen Studienjahr eine schulpraktische Ausbildung absolvieren.
+(11) Die Bildung der Supplierreserve an Übungsschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Übungsschule zu verwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12104818","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -1020,7 +1025,7 @@ Lehrverpflichtungsgruppe V
 - 9. Nähen, Materialienkunde und Werken (ausgenommen Materialienkunde) an Hauswirtschaftsschulen.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12095193","since":"1964-09-01"} -->
+<!-- {"label":"Anl. 7","id":"NOR12106041","since":"1992-09-01"} -->
 
 Anlage 7
 ------------
@@ -1029,7 +1034,7 @@ A. Die Verwaltung der
 - 1. Lehrerbücherei,
 - 2. Schülerbücherei,
 - 3. Fachbücherei (soweit sie von der Lehrerbücherei getrennt verwaltet wird und mindestens 1 000 Bände umfaßt),
-- 4. audio-visuellen Unterrichtsbehelfe,
+- 4. audio-visuellen Unterrichtsbehelfe (ausgenommen an Pädagogischen und Berufspädagogischen Akademien),
 - 5. Laboratorien an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen sowie an der Bundesfachschule für Technik.
 B. Die Verwaltung der Lehrmittelsammlung für
 - 1. Geographie einschließlich Wirtschaftsgeographie und Geschichte einschließlich Sozialkunde und Staatsbürgerkunde,
