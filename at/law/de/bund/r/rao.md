@@ -35,6 +35,11 @@ language_status: "official"
 
 §. 23. Die Rechtsanwaltskammer besorgt ihre Geschäfte theils unmittelbar in Plenarversammlungen, theils mittelbar durch ihren Ausschuß. Sowohl der Kammer als dem Ausschusse obliegt die Wahrung der Ehre, des Ansehens und der Rechte wie auch die Ueberwachung der Pflichten des Rechtsanwaltsstandes.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40012468","since":"1933-08-10"} -->
+
+§. 29. (Anm.: Aufgehoben durch Art. X, Z 9, BGBl. Nr. 346/1933)
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40012470","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
@@ -63,3 +68,11 @@ Bis zur Constituirung der neuen Rechtsanwaltskammern und deren Ausschüsse haben
 
 **Artikel V.**
 Mit der Vollziehung dieses Gesetzes ist der Justizminister beauftragt.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40012501","since":"1933-08-10"} -->
+
+**(Anm.: aus BGBl. Nr. 346/1933, zu § 7, RGBl. Nr. 96/1868)**
+Artikel XVI. (1) Jeder Rechtsanwalt, der vor dem 1. Jänner 1920 in die Rechtsanwaltsliste eingetragen wurde, hat binnen drei Monaten nach Kundmachung dieser Verordnung dem Ausschusse der Rechtsanwaltskammer nachzuweisen, daß er österreichischer Bundesbürger ist.
+(2) Rechtsanwälte, die diesen Nachweis binnen der vorgeschriebenen Frist nicht erbracht haben, sind vom Ausschuß aufzufordern, den Nachweis binnen 14 Tagen nachträglich zu erbringen. Nach fruchtlosem Ablauf dieser Frist ist der Rechtsanwalt aus der Rechtsanwaltsliste zu löschen.
+(3) Aus wichtigen Gründen kann der Ausschuß die in den vorhergehenden Absätzen vorgesehenen Fristen verlängern.
