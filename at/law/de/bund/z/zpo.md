@@ -501,9 +501,9 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
 (4) Die Bestimmungen über die Verfahrenshilfe gelten auch für den Nebenintervenienten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12039789","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 64","id":"NOR40057873","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 64. (1) Die Verfahrenshilfe kann für einen bestimmten Rechtsstreit und ein spätestens innerhalb eines Jahres nach Abschluß des Rechtsstreits eingeleitetes Vollstreckungsverfahren die folgenden Begünstigungen umfassen:
+§ 64. (1) Die Verfahrenshilfe kann für einen bestimmten Rechtsstreit und ein nach Abschluß des Rechtsstreits eingeleitetes Vollstreckungsverfahren die folgenden Begünstigungen umfassen:
 - 1. die einstweilige Befreiung von der Entrichtung
   - a) der Gerichtsgebühren und anderen bundesgesetzlich geregelten staatlichen Gebühren;
   - b) der Kosten von Amtshandlungen außerhalb des Gerichtes;
@@ -511,13 +511,23 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
   - d) der Kosten der notwendigen Verlautbarungen;
   - e) der Kosten eines Kurators, die die Partei nach § 10 zu bestreiten hätte;
   - f) der notwendigen Barauslagen, die von dem vom Gericht bestellten gesetzlichen Vertreter oder von dem der Partei beigegebenen Rechtsanwalt oder Vertreter gemacht worden sind;
-die unter den Buchstaben b bis e und die unter diesem Buchstaben genannten Kosten, Gebühren und Auslagen werden vorläufig aus Amtsgeldern berichtigt;
+diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; die unter den Buchstaben b bis e und die unter diesem Buchstaben genannten Kosten, Gebühren und Auslagen werden vorläufig aus Amtsgeldern berichtigt;
 - 2. die Befreiung von der Sicherheitsleistung für die Prozeßkosten;
-- 3. sofern die Vertretung durch einen Rechtsanwalt gesetzlich
-geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläufig unentgeltliche Beigebung eines Rechtsanwalts; dieser bedarf keiner Prozeßvollmacht, jedoch der Zustimmung der Partei zu einem Anerkenntnis, einem Verzicht oder der Schließung eines Vergleiches. § 31 Abs. 2 und 4 sind sinngemäß anzuwenden;
-- 4. sofern in einer Rechtssache, in der die Vertretung durch einen Rechtsanwalt gesetzlich nicht geboten ist und der Partei auch ein Rechtsanwalt nicht beigegeben wird, die Klage bei einem Gericht außerhalb des Bezirksgerichtssprengels angebracht werden soll, in dem die Partei ihren Aufenthalt hat, das Recht, die Klage gemeinsam mit dem Antrag auf Bewilligung der Verfahrenshilfe beim Bezirksgericht ihres Aufenthalts zu Protokoll zu erklären und zu begehren, daß dieses Protokoll dem Prozeßgericht übersendet, und daß von diesem für die Partei zur unentgeltlichen Wahrung ihrer Rechte bei der mündlichen Verhandlung ein Gerichtsbediensteter oder ein Rechtspraktikant als ihr Vertreter bestellt werde; deren Auswahl obliegt dem Vorsteher des Gerichtes.
+- 3. sofern die Vertretung durch einen Rechtsanwalt gesetzlich geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläufig unentgeltliche Beigebung eines Rechtsanwalts, die sich auch auf eine vorprozessuale Rechtsberatung im Hinblick auf eine außergerichtliche Streitbeilegung erstreckt; dieser bedarf keiner Prozeßvollmacht, jedoch der Zustimmung der Partei zu einem Anerkenntnis, einem Verzicht oder der Schließung eines Vergleiches. § 31 Abs. 2 und 4 sind sinngemäß anzuwenden;
+- 4. sofern in einer Rechtssache, in der die Vertretung durch einen Rechtsanwalt gesetzlich nicht geboten ist und der Partei auch ein Rechtsanwalt nicht beigegeben wird, die Klage bei einem Gericht außerhalb des Bezirksgerichtssprengels angebracht werden soll, in dem die Partei ihren Aufenthalt hat, das Recht, die Klage gemeinsam mit dem Antrag auf Bewilligung der Verfahrenshilfe beim Bezirksgericht ihres Aufenthalts zu Protokoll zu erklären und zu begehren, daß dieses Protokoll dem Prozeßgericht übersendet, und daß von diesem für die Partei zur unentgeltlichen Wahrung ihrer Rechte bei der mündlichen Verhandlung ein Gerichtsbediensteter oder ein Rechtspraktikant als ihr Vertreter bestellt werde; deren Auswahl obliegt dem Vorsteher des Gerichtes;
+- 5. sofern das Gericht deren persönliche Anwesenheit zur Einvernahme oder zur Erörterung des Sachverhalts anordnet, den Ersatz der notwendigen Reisekosten der Partei in sinngemäßer Anwendung der für Zeugen geltenden Bestimmungen des GebAG 1975; diese Kosten werden vorläufig aus Amtsgeldern ersetzt.
 (2) Bei Bewilligung der Verfahrenshilfe ist auszusprechen, welche der im Abs. 1 aufgezählten Begünstigungen und welche zur Gänze oder zum Teil gewährt werden. Die Begünstigung nach Abs. 1 Z 3 darf nur in vollem Ausmaß gewährt werden.
 (3) Soweit die Verfahrenshilfe bewilligt wird, treten die Befreiungen und Rechte nach Abs. 1 mit dem Tag ein, an dem sie beantragt worden sind. Die Befreiungen nach Abs. 1 Z 1 Buchstaben b bis e können wirksam noch bis zur Entrichtung dieser Kosten und Gebühren beantragt werden.
+
+## § 64a
+<!-- {"label":"§ 64a","id":"NOR40057874","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+
+§ 64a. Eine Partei, der in einem anderen Mitgliedstaat der Europäischen Union für einen bestimmten Rechtsstreit Verfahrenshilfe gewährt worden ist, hat für das Verfahren zur Anerkennung und Vollstreckung der in diesem Rechtsstreit ergangenen Entscheidung Anspruch auf Verfahrenshilfe gemäß diesem Titel. Die Partei hat in ihrem Antrag zu bescheinigen, dass ihr im Erkenntnisverfahren Verfahrenshilfe gewährt wurde, dem Antrag ein Vermögensbekenntnis (§ 66) anzuschließen und anzugeben, welche der in § 64 Abs. 1 aufgezählten Begünstigungen sie begehrt. Das Gericht hat auszusprechen, in welchem Ausmaß der Partei die Begünstigungen des § 64 Abs. 1 gewährt werden.
+
+## § 64b
+<!-- {"label":"§ 64b","id":"NOR40057875","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+
+§ 64b. Zur außergerichtlichen Streitbeilegung in nachbarrechtlichen Streitigkeiten nach § 364 Abs. 3 ABGB wird Verfahrenshilfe für den Antrag nach § 433 Abs. 1 gewährt. Diese umfasst die Begünstigungen nach § 64 Abs. 1 Z 1 und 5.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40030165","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -538,11 +548,12 @@ geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläu
 § 67. Hat das Gericht die Beigebung eines Rechtsanwalts beschlossen, so hat es den Ausschuß der nach dem Sitz des Prozeßgerichts zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuß einen Rechtsanwalt zum Vertreter bestelle. Wünschen der Partei über die Auswahl dieses Rechtsanwalts ist im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12039790","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 68","id":"NOR40057876","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 68. (1) Die Verfahrenshilfe erlischt mit dem Tod der Partei. Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag - auch des bestellten Rechtsanwalts - die Verfahrenshilfe so weit zur Gänze oder zum Teil erloschen zu erklären als Änderungen in den Vermögensverhältnissen der Partei dies erfordern, oder die weitere Rechtsverfolgung oder Rechtsverteidigung als offenbar mutwillig oder aussichtslos erscheint.
-(2) Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag - auch des bestellten Rechtsanwalts - die Verfahrenshilfe so weit zur Gänze oder zum Teil zu entziehen als sich herausstellt, daß die seinerzeit angenommenen Voraussetzungen nicht gegeben gewesen sind. In diesem Fall hat die Partei die im § 64 Abs. 1 Z. 1 genannten Beträge, von deren Bestreitung sie einstweilen befreit gewesen ist, insoweit zu entrichten bzw. zu ersetzen und den ihr beigegebenen Rechtsanwalt nach dem Tarif zu entlohnen. Über den Entlohnungsanspruch hat das Gericht mit Beschluß zu entscheiden.
-(3) Im Zug eines in den Abs. 1 und 2 vorgesehenen Verfahrens kann das Gericht die Parteien unter Setzung einer angemessenen Frist zur Beibringung eines neuen Vermögensbekenntnisses und, soweit zumutbar, von Belegen auffordern. Der § 381 ist sinngemäß anzuwenden.
+§ 68. (1) Die Verfahrenshilfe erlischt mit dem Tod der Partei. Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag auch des bestellten Rechtsanwalts die Verfahrenshilfe so weit zur Gänze oder zum Teil erloschen zu erklären als Änderungen in den Vermögensverhältnissen der Partei dies erfordern, oder die weitere Rechtsverfolgung oder Rechtsverteidigung als offenbar mutwillig oder aussichtslos erscheint.
+(1a) Wird nicht innerhalb eines Jahres nach Abschluss des Rechtsstreits ein Vollstreckungsverfahren eingeleitet, so ist bei dessen Einleitung von Amts wegen zu überprüfen, ob die Voraussetzungen für die Gewährung von Verfahrenshilfe weiterhin vorliegen.
+(2) Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag auch des bestellten Rechtsanwalts die Verfahrenshilfe so weit zur Gänze oder zum Teil zu entziehen als sich herausstellt, daß die seinerzeit angenommenen Voraussetzungen nicht gegeben gewesen sind. In diesem Fall hat die Partei die im § 64 Abs. 1 Z 1 genannten Beträge, von deren Bestreitung sie einstweilen befreit gewesen ist, insoweit zu entrichten bzw. zu ersetzen und den ihr beigegebenen Rechtsanwalt nach dem Tarif zu entlohnen. Über den Entlohnungsanspruch hat das Gericht mit Beschluß zu entscheiden.
+(3) Im Zug eines in den Abs. 1, 1a und 2 vorgesehenen Verfahrens kann das Gericht die Parteien unter Setzung einer angemessenen Frist zur Beibringung eines neuen Vermögensbekenntnisses und, soweit zumutbar, von Belegen auffordern. Der § 381 ist sinngemäß anzuwenden.
 (4) Erklärt das Gericht die Verfahrenshilfe für erloschen oder entzieht es sie, so bleibt der bestellte Rechtsanwalt noch bis zum Eintritt der Rechtskraft des Beschlusses berechtigt und verpflichtet, für die Partei zu handeln, soweit dies nötig ist, um sie vor Rechtsnachteilen zu schützen. Die Zustellung des Beschlusses, womit das Gericht die Verfahrenshilfe für erloschen erklärt oder entzieht, an den Rechtsanwalt unterbricht den Lauf der Frist zur Beantwortung der Klage bzw. Erhebung von Rechtsmitteln gegen andere Entscheidungen des Gerichtes bis zum Eintritt der Rechtskraft des genannten Beschlusses. Mit dem Eintritt der Rechtskraft beginnt die volle Frist von neuem zu laufen.
 
 ## § 69
@@ -551,23 +562,24 @@ geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläu
 § 69. Gegen denjenigen, der durch unrichtige oder unvollständige Angaben im Vermögensbekenntnis (§ 66) die Verfahrenshilfe erschleicht, hat das Prozeßgericht erster Instanz eine Mutwillensstrafe zu verhängen. Derjenige, gegen den eine solche Mutwillensstrafe rechtskräftig verhängt worden ist, schuldet überdies vorbehaltlich der Nachzahlungspflicht der Partei (§ 68 Abs. 2) die Gerichtsgebühren in zweifacher Höhe. Schließlich hat das Prozeßgericht den Sachverhalt in jedem Fall der Staatsanwaltschaft anzuzeigen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12020203","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+<!-- {"label":"§ 70","id":"NOR40057877","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 70. Die im § 64 Abs. 1 Z. 1 genannten Beträge, von deren Bestreitung die Partei einstweilen befreit ist, sind unmittelbar beim Gegner einzuheben, soweit diesem die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat. Das Gericht hat auch dann, wenn die Partei zwar obsiegt, aber keinen Kostenersatz beansprucht, darüber zu entscheiden, ob und wieweit der Gegner zum Ersatz der im § 64 Abs. 1 Z. 1 genannten Beträge verpflichtet ist. Ist der Gegner der Partei zum Kostenersatz verpflichtet, so ist bei der Kostenfestsetzung so vorzugehen, als wäre der Rechtsanwalt der Partei nicht vorläufig unentgeltlich beigegeben worden.
+§ 70. Die im § 64 Abs. 1 Z 1 genannten Beträge, von deren Bestreitung die Partei einstweilen befreit ist, sowie die der Partei gemäß § 64 Abs. 1 Z 5 einstweilen ersetzten Reisekosten sind unmittelbar beim Gegner einzuheben, soweit diesem die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat. Das Gericht hat auch dann, wenn die Partei zwar obsiegt, aber keinen Kostenersatz beansprucht, darüber zu entscheiden, ob und wieweit der Gegner zum Ersatz der im § 64 Abs. 1 Z 1 und Z 5 genannten Beträge verpflichtet ist. Ist der Gegner der Partei zum Kostenersatz verpflichtet, so ist bei der Kostenfestsetzung so vorzugehen, als wäre der Rechtsanwalt der Partei nicht vorläufig unentgeltlich beigegeben worden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12039791","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 71","id":"NOR40057878","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 71. (1) Die die Verfahrenshilfe genießende Partei ist mit Beschluß zur gänzlichen oder teilweisen Nachzahlung der Beträge zu verpflichten, von deren Berichtigung sie einstweilen befreit gewesen ist und die noch nicht berichtigt sind, wie ebenso zur tarifmäßigen Entlohnung des ihr beigegebenen Rechtsanwalts, soweit und sobald sie ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Nach Ablauf von drei Jahren nach Abschluß des Verfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
-(2) In dem Beschluß über die Nachzahlung ist der Partei zunächst der Ersatz der im § 64 Abs. 1 Z. 1 Buchstaben b bis f genannten Beträge aufzuerlegen, dann die Leistung der Entlohnung des Rechtsanwalts unter gleichzeitiger Bestimmung ihrer Höhe und endlich die Entrichtung der im § 64 Abs. 1 Z. 1 Buchstabe a genannten Beträge; dieser Beschluß ist erst nach Eintritt der Rechtskraft vollstreckbar.
+§ 71. (1) Die die Verfahrenshilfe genießende Partei ist mit Beschluß zur gänzlichen oder teilweisen Nachzahlung der Beträge zu verpflichten, von deren Berichtigung sie einstweilen befreit gewesen ist oder die ihr zur Bestreitung ihrer Reisekosten einstweilen aus Amtsgeldern ersetzt worden sind, und die noch nicht berichtigt sind, wie ebenso zur tarifmäßigen Entlohnung des ihr beigegebenen Rechtsanwalts, soweit und sobald sie ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Nach Ablauf von drei Jahren nach Abschluß des Verfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
+(2) In dem Beschluß über die Nachzahlung ist der Partei zunächst der Ersatz der im § 64 Abs. 1 Z 1 Buchstaben b bis f und Z 5 genannten Beträge aufzuerlegen, dann die Leistung der Entlohnung des Rechtsanwalts unter gleichzeitiger Bestimmung ihrer Höhe und endlich die Entrichtung der im § 64 Abs. 1 Z 1 Buchstabe a genannten Beträge; dieser Beschluß ist erst nach Eintritt der Rechtskraft vollstreckbar.
 (3) In Verfahren nach den Abs. 1 und 2 kann das Gericht die Parteien unter Setzung einer angemessenen Frist zur Beibringung eines neuen Vermögensbekenntnisses und, soweit zumutbar, von Belegen auffordern. Der § 381 ist sinngemäß anzuwenden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12020205","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+<!-- {"label":"§ 72","id":"NOR40057879","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 72. (1) Die nach diesem Titel ergehenden Beschlüsse sind ohne mündliche Verhandlung zu fassen, sofern das Prozeßgericht eine solche nicht zur Erörterung ihm erheblich scheinender Tatsachen für erforderlich hält.
-(2) Gegen die nach diesem Titel ergehenden Beschlüsse steht auch dem Gegner der Rekurs zu. Sein Recht, einen Antrag nach § 68 Abs. 1 oder 2 zu stellen, bleibt ihm vorbehalten.
-(3) Einer Vertretung durch Rechtsanwälte bedürfen die Parteien bei den nach diesem Titel bei Gericht vorzunehmenden Handlungen auch im Anwaltsprozeß nicht. Rekurse gegen Beschlüsse über die Verfahrenshilfe können auch bei Gerichtshöfen mündlich zu Protokoll erklärt werden.
+(2) Gegen die nach diesem Titel ergehenden Beschlüsse steht auch dem Gegner sowie dem Revisor der Rekurs zu. Das Recht, einen Antrag nach § 68 Abs. 1 oder 2 zu stellen, bleibt ihnen vorbehalten.
+(2a) Ein Rekurs ist, vorbehaltlich des § 65 Abs. 2, den Parteien und dem Revisor zuzustellen. Diese können binnen 14 Tagen ab Zustellung des Rekurses eine Rekursbeantwortung einbringen.
+(3) Einer Vertretung durch Rechtsanwälte bedürfen die Parteien bei den nach diesem Titel bei Gericht vorzunehmenden Handlungen auch im Anwaltsprozeß nicht. Rekurse gegen Beschlüsse über die Verfahrenshilfe sowie Rekursbeantwortungen können auch bei Gerichtshöfen mündlich zu Protokoll erklärt werden. Ein Kostenersatz findet nicht statt.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40030166","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -1562,7 +1574,7 @@ Sonntagsruhe und verhandlungsfreie Zeit
 (2) Auf das Wiedereinsetzungsverfahren, das Verfahren zur Sicherung von Beweisen und das Exekutionsverfahren mit Einschluß der Verhandlung über die Meistbotverteilung hat die verhandlungsfreie Zeit keinen Einfluß.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR40030205","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 224","id":"NOR40057882","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 224. (1) Ferialsachen sind:
 - 1. Wechselstreitigkeiten;
@@ -1570,7 +1582,8 @@ Sonntagsruhe und verhandlungsfreie Zeit
 - 3. Streitigkeiten wegen Störung des Besitzstandes bei Sachen und bei Rechten, wenn das Klagebegehren nur auf den Schutz und die Wiederherstellung des letzten Besitzstandes gerichtet ist;
 - 4. Streitigkeiten über die Vaterschaft zu einem unehelichen Kind und über die dessen Vater der Mutter und dem Kind gegenüber gesetzlich obliegenden Pflichten und sonstige Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt;
 - 5. die in den §§ 35 bis 37 EO bezeichneten Streitigkeiten;
-- 6. Anträge auf Bewilligung, Einschränkung oder Aufhebung von einstweiligen Verfügungen.
+- 6. Anträge auf Bewilligung, Einschränkung oder Aufhebung von einstweiligen Verfügungen;
+- 7. Verfahrenshilfesachen.
 (2) Der Vorsitzende des Senates oder der Einzelrichter, dem eine Rechtssache zugewiesen ist, kann andere als die im Abs. 1 genannten Sachen auf Antrag einer Partei zur Ferialsache erklären, wenn es ihre Dringlichkeit erfordert. Der Ausspruch, durch den eine Sache zur Ferialsache erklärt wird, bezieht sich immer nur auf die schon laufende, wenn er jedoch außerhalb der verhandlungsfreien Zeit gefasst wird, auf die nächstfolgende verhandlungsfreie Zeit. Der Beschluß, mit dem eine Sache zur Ferialsache erklärt oder mit dem ein darauf hinzielender Antrag abgewiesen wird, kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 225
