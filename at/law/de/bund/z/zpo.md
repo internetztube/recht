@@ -637,6 +637,13 @@ Die Versäumung einer Processhandlung hat, unbeschadet der in diesem Gesetze fü
 (2) Der Antrag muss, sofern das Gesetz nichts anderes bestimmt, innerhalb vierzehn Tagen gestellt werden. Diese Frist beginnt mit dem Tage, an welchem das Hindernis, welches die Versäumung verursachte, weggefallen ist; sie kann nicht verlängert werden.
 (3) Offenbar verspätet eingebrachte Anträge sind ohne weiteres Verfahren zurückzuweisen.
 
+## § 149
+<!-- {"label":"§ 149","id":"NOR12020282","since":"1943-02-01","amended_by":"dRGBl. I S 7/1943"} -->
+
+**§. 149.**
+(1) Die Partei, welche die Wiedereinsetzung beantragt, hat in dem bezüglichen Schriftsatze oder in dem den Schriftsatz ersetzenden Anbringen zu Protokoll alle den Wiedereinsetzungsantrag begründenden Umstände anzuführen und die Mittel zu ihrer Glaubhaftmachung anzugeben. Zugleich mit dem Antrage ist auch die versäumte Processhandlung selbst, oder bei Versäumung einer Tagsatzung dasjenige nachzuholen, was zur Vorbereitung der mündlichen Verhandlung seitens der säumigen Partei vorzubringen war.
+(2) Über den Antrag auf Bewilligung der Wiedereinsetzung in den vorigen Stand entscheidet das Gericht durch Beschluß, und zwar nach mündlicher Verhandlung, wenn es eine solche für erforderlich hält.
+
 ## § 150
 <!-- {"label":"§ 150","id":"NOR12020283","since":"1898-01-01"} -->
 
