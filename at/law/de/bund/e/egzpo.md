@@ -27,12 +27,6 @@ Wo in Gesetzen und Verordnungen, die durch das Inkrafttreten der Civilprocessord
 1. je nach Verschiedenheit des zuständigen Gerichtes die in der Civilprocessordnung für das Verfahren vor Gerichtshöfen oder die für das bezirksgerichtliche Verfahren aufgestellten Vorschriften zur Anwendung zu kommen haben, und
 (Anm.: Z 2 Gegenstandslos infolge Aufhebung des Bagatellverfahrens durch die ZVN 1983, BGBl. Nr. 135/1983.)
 
-## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12020075","since":"1895-09-23"} -->
-
-**Artikel III.**
-(Anm.: gegenstandslos)
-
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12020078","since":"1895-09-23"} -->
 
@@ -58,18 +52,6 @@ Unberührt bleiben die Vorschriften des bürgerlichen Rechtes:
 
 **Artikel VIII.**
 Unberührt bleiben die Bestimmungen der Staatsverträge, nach welchen die Consularfunctionäre auswärtiger Staaten als Zeugen in ihrer Wohnung abzuhören oder zur schriftlichen Abgabe des Zeugnisses zugelassen sind.
-
-## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12020081","since":"1895-09-23"} -->
-
-**Artikel IX.**
-(Anm.: gegenstandslos)
-
-## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12020082","since":"1895-09-23"} -->
-
-**Artikel X.**
-(Anm.: gegenstandslos)
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12020084","since":"1895-09-23"} -->
@@ -139,48 +121,6 @@ Die Vorlage einer gemeinschaftlichen Urkunde (§. 304 C. P. O.) kann auch außer
 
 **Artikel XLVI.**
 Eine während des Processes oder erst nach dessen Beendigung eingetretene Ersitzung oder Verjährung eines Rechtes kann nicht zum Nachtheile dessen geltend gemacht werden, dem nachträglich die Wiederaufnahme des über dieses Recht geführten Processes bewilligt wird.
-
-## Art. 47
-<!-- {"label":"Art. 47","id":"NOR12020121","since":"1895-09-23"} -->
-
-**Artikel XLVII.**
-(Anm.: gegenstandslos)
-
-## Art. 48
-<!-- {"label":"Art. 48","id":"NOR12020122","since":"1895-09-23"} -->
-
-**Artikel XLVIII.**
-(Anm.: gegenstandslos)
-
-## Art. 49
-<!-- {"label":"Art. 49","id":"NOR12020123","since":"1895-09-23"} -->
-
-**Artikel XLIX.**
-(Anm.: gegenstandslos)
-
-## Art. 50
-<!-- {"label":"Art. 50","id":"NOR12020124","since":"1895-09-23"} -->
-
-Artikel L.
-(Anm.: gegenstandslos)
-
-## Art. 51
-<!-- {"label":"Art. 51","id":"NOR12020125","since":"1895-09-23"} -->
-
-Artikel LI.
-(Anm.: gegenstandslos)
-
-## Art. 52
-<!-- {"label":"Art. 52","id":"NOR12020126","since":"1895-09-23"} -->
-
-Artikel LII.
-(Anm.: gegenstandslos)
-
-## Art. 53
-<!-- {"label":"Art. 53","id":"NOR12020127","since":"1895-09-23"} -->
-
-Artikel LIII.
-(Anm.: gegenstandslos)
 
 ## Art. 54
 <!-- {"label":"Art. 54","id":"NOR12020128","since":"1895-09-23"} -->
