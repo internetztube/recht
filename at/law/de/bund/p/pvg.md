@@ -96,7 +96,7 @@ Dienststellenausschüsse
 (4) Ein Bundesbediensteter gehört im Sinne dieses Bundesgesetzes jener Dienststelle an, der er zur dauernden Dienstleistung zugewiesen ist. Der vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleibt Angehöriger dieser Dienststelle.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12116646","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 9","id":"NOR12117151","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -126,7 +126,12 @@ bei der Anordnung von mehr als zwölf Überstunden für einen Bediensteten, wenn
 - e) bei wesentlichen Änderungen bereits eingeführter Arbeitsmethoden;
 - f) bei der Einführung von Systemen zur automationsunterstützten Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten der Bediensteten, die über die Ermittlung von allgemeinen Angaben zur Person oder über die Ermittlung von fachlichen Voraussetzungen hinausgehen;
 - g) bei der ergonomischen Ausgestaltung von Bildschirmarbeitsplätzen hinsichtlich der in Abs. 5 angeführten Gegebenheiten;
-- h) bei der Anschaffung von technischen Geräten, die über die gewöhnliche Grundausstattung des Arbeitsplatzes hinausgeht, soweit diese Geräte Auswirkungen auf die Gesundheit des einzelnen Bediensteten haben können.
+- h) bei der Anschaffung von technischen Geräten, die über die gewöhnliche Grundausstattung des Arbeitsplatzes hinausgeht, soweit diese Geräte Auswirkungen auf die Gesundheit des einzelnen Bediensteten haben können;
+- i) bei der Planung und Einführung neuer Technologien hinsichtlich der Auswirkungen, die die Auswahl der Arbeitsmittel oder Arbeitsstoffe, die Gestaltung der Arbeitsbedingungen und die Einwirkung der Umwelt auf den Arbeitsplatz für die Sicherheit und Gesundheit der Bediensteten haben;
+- j) bei der Auswahl der persönlichen Schutzausrüstung;
+- k) bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen;
+- l) bei der Planung und Organisation der Unterweisung;
+- m) bei der Bestellung und Abberufung von Sicherheitsfachkräften (sicherheitstechnischen Zentren), Arbeitsmedizinern (arbeitsmedizinischen Zentren) sowie von Personen, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind.
 (3) Dem Dienststellenausschuß sind schriftlich mitzuteilen:
 - a) die Aufnahme, die Dienstzuteilung, die Versetzung, die Betrauung eines Bediensteten mit einer Vorgesetztenfunktion und die Abberufung von der bisherigen Verwendung (Funktion), und zwar bevor eine solche Verfügung getroffen wird;
 - b) die Absicht
@@ -151,6 +156,13 @@ Die Mitteilung einer beabsichtigten Versetzung hat spätestens zwei Wochen vor i
 - 1. Arbeitsmittel (Bildschirm, Tastatur, Belege und andere Arbeitsunterlagen, Beleghalter, Höhenabstimmung, Arbeitstisch, Arbeitsstuhl, Fußstütze),
 - 2. Beleuchtung des Arbeitsraumes (Beleuchtungsstärke, Leuchtdichteverteilung im Gesichtsfeld und im Arbeitsfeld, Leuchten, Lichteinfall),
 - 3. sonstige Anforderungen an den Arbeitsraum und dessen Einrichtungsgegenstände (Reflexion, Klima und Akustik).
+(6) Bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz nach Abs. 1 lit. a ist (sind) dem Dienststellenausschuß
+- 1. Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten sowie zu den Aufzeichnungen und Berichten über Dienst- und Arbeitsunfälle zu gewähren,
+- 2. die Unterlagen betreffend die Erkenntnisse auf dem Gebiet der Arbeitsgestaltung zur Verfügung zu stellen,
+- 3. die Ergebnisse von Messungen und Untersuchungen betreffend gefährliche Arbeitsstoffe und Lärm sowie die Ergebnisse sonstiger Messungen und Untersuchungen, die mit dem Dienstnehmerschutz in Zusammenhang stehen, zur Verfügung zu stellen,
+- 4. die Aufzeichnungen betreffend Arbeitsstoffe und Lärm zur Verfügung zu stellen.
+Der Dienststellenausschuß ist unverzüglich über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen zu informieren.
+(7) Der Dienststellenausschuß kann seine Befugnisse nach Abs. 6 Z 1 bis 3 an die Sicherheitsvertrauenspersonen der Dienststelle übertragen. Der Beschluß ist den Sicherheitsvertrauenspersonen und dem Dienststellenleiter unverzüglich mitzuteilen und wird mit der Verständigung des Dienststellenleiters rechtswirksam.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12106104","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
