@@ -61,11 +61,14 @@ language_status: "official"
 **Beitrag des Bundes**
 § 9. Von den Bestimmungen des § 34 des Gewerblichen Sozialversicherungsgesetzes sind nur die Abs. 2 und 3 entsprechend anzuwenden, § 34 Abs. 2 jedoch mit der Maßgabe, daß unter den Aufwendungen auch die Aufwendungen nach diesem Bundesgesetz und unter den Erträgen auch die Erträge nach diesem Bundesgesetz zu verstehen sind.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR12098446","since":"1979-01-01"} -->
+## § 14
+<!-- {"label":"§ 14","id":"NOR12098450","since":"1991-04-01"} -->
 
-**Zusammentreffen eines Pensionsanspruches mit einer die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit**
-§ 10. Übt der Pensionsberechtigte eine die Pflichtversicherung in der Pensionsversicherung nach § 2 begründende selbständige Erwerbstätigkeit aus, so wird hiedurch der Pensionsanspruch nur nach Maßgabe der Bestimmungen des § 60 des Gewerblichen Sozialversicherungsgesetzes berührt.
+**Alterspension**
+§ 14. (1) Neben den Voraussetzungen des § 130 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes ist weitere Voraussetzung für den Anspruch auf Alterspension im Sinne des § 130 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes, daß die die Pflichtversicherung nach diesem Bundesgesetz begründende selbständige Erwerbstätigkeit am Stichtag (§ 113 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes) eingestellt ist.
+(2) Die Voraussetzung der Einstellung der selbständigen Erwerbstätigkeit im Sinne des Abs. 1 entfällt bei einem freiberuflich tätigen Arzt, wenn durch die Einstellung der die Pflichtversicherung begründenden Erwerbstätigkeit die ausreichende ärztliche Versorgung am Ort und im Einzugsgebiet der Niederlassung nicht mehr sichergestellt wäre.
+(3) Die Erfüllung der in Abs. 2 genannten Voraussetzungen ist durch eine Bescheinigung nachzuweisen, die vom Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz nach Anhörung der für das in Betracht kommende Gebiet örtlich zuständigen Gebietskrankenkasse und Ärztekammer auszustellen ist. Die Geltung derartiger Bescheinigungen ist zu widerrufen, wenn die Voraussetzungen für deren Ausstellung weggefallen sind. Vor dem Widerruf sind die für das in Betracht kommende Gebiet örtlich zuständige Gebietskrankenkasse und Ärztekammer anzuhören.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 157/1991)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098451","since":"1979-01-01"} -->
