@@ -57,14 +57,14 @@ Umstellungszeitraum ist der Zeitraum vom Beginn des Arbeitsjahres bis zum Ende d
 (4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12097973","since":"1990-07-14","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 4","id":"NOR40031556","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Verbrauch des Urlaubes**
 § 4. (1) Der Zeitpunkt des Urlaubsantrittes ist zwischen dem Arbeitgeber und dem Arbeitnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes und die Erholungsmöglichkeiten des Arbeitnehmers zu vereinbaren. Die Vereinbarung hat so zu erfolgen, daß der Urlaub möglichst bis zum Ende des Urlaubsjahres, in dem der Anspruch entstanden ist, verbraucht werden kann.
 (2) Für Zeiträume, während deren ein Arbeitnehmer aus einem der im § 2 Entgeltfortzahlungsgesetz 1974, BGBl. Nr. 399, genannten Gründe an der Arbeitsleistung verhindert ist, während deren er Anspruch auf Pflegefreistellung oder während deren er sonst Anspruch auf Entgeltfortzahlung bei Entfall der Arbeitsleistung hat, darf der Urlaubsantritt nicht vereinbart werden, wenn diese Umstände bereits bei Abschluß der Vereinbarung bekannt waren. Geschieht dies dennoch, gilt der Zeitraum der Arbeitsverhinderung nicht als Urlaub.
 (3) Der Urlaub kann in zwei Teilen verbraucht werden, doch muß ein Teil mindestens sechs Werktage betragen.
 (4) Hat der Arbeitnehmer in Betrieben, in denen ein für ihn zuständiger Betriebsrat errichtet ist, den von ihm gewünschten Zeitpunkt für den Antritt seines Urlaubes oder eines Urlaubsteiles in der Dauer von mindestens zwölf Werktagen dem Arbeitgeber mindestens drei Monate vorher bekanntgegeben und kommt eine Einigung zwischen dem Arbeitgeber und dem Arbeitnehmer nicht zustande, so sind die Verhandlungen unter Beiziehung des Betriebsrates fortzusetzen. Kommt auch dann keine Einigung zustande, so kann der Arbeitnehmer den Urlaub zu dem von ihm vorgeschlagenen Zeitpunkt antreten, es sei denn, der Arbeitgeber hat während eines Zeitraumes, der nicht mehr als acht und nicht weniger als sechs Wochen vor dem vom Arbeitnehmer vorgeschlagenen Zeitpunkt des Urlaubsantrittes liegen darf, wegen des Zeitpunktes des Urlaubsantrittes die Klage beim zuständigen Arbeitsgericht eingebracht.
-(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist. Diese Frist verlängert sich bei Inanspruchnahme eines Karenzurlaubes gemäß dem Eltern-Karenzurlaubsgesetz, BGBl. Nr. 651/1989 (EKUG), oder gemäß dem Mutterschutzgesetz 1979, BGBl. Nr. 221 (MSchG), um jenen Zeitraum, um den der Karenzurlaub zehn Monate übersteigt.
+(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist. Diese Frist verlängert sich bei Inanspruchnahme einer Karenz gemäß dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gemäß dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221/1979, um jenen Zeitraum, um den die Karenz zehn Monate übersteigt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12097974","since":"1976-08-04"} -->
@@ -103,7 +103,7 @@ Umstellungszeitraum ist der Zeitraum vom Beginn des Arbeitsjahres bis zum Ende d
 (2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn diese Angaben aus Aufzeichnungen hervorgehen, die der Arbeitgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40009487","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40031557","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Ansprüche bei Beendigung des Arbeitsverhältnisses**
 § 10. (1) Dem Arbeitnehmer gebührt für das Urlaubsjahr, in dem das Arbeitsverhältnis endet, zum Zeitpunkt der Beendigung des Arbeitsverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Urlaubsjahr im Verhältnis zum gesamten Urlaubsjahr entsprechenden Urlaub. Bereits verbrauchter Jahresurlaub ist auf das aliquote Urlaubsausmaß anzurechnen. Urlaubsentgelt für einen über das aliquote Ausmaß hinaus verbrauchten Jahresurlaub ist nicht rückzuerstatten, außer bei Beendigung des Arbeitsverhältnisses durch
@@ -112,7 +112,7 @@ Umstellungszeitraum ist der Zeitraum vom Beginn des Arbeitsjahres bis zum Ende d
 Der Erstattungsbetrag hat dem für den zu viel verbrauchten Urlaub zum Zeitpunkt des Urlaubsverbrauchs erhaltenen Urlaubsentgelt zu entsprechen.
 (2) Eine Ersatzleistung gebührt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt.
 (3) Für nicht verbrauchten Urlaub aus vorangegangenen Urlaubsjahren gebührt anstelle des noch ausständigen Urlaubsentgelts eine Ersatzleistung in vollem Ausmaß des noch ausständigen Urlaubsentgelts, soweit der Urlaubsanspruch noch nicht verjährt ist.
-(4) Endet das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß EKUG oder MSchG durch
+(4) Endet das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß VKG oder MSchG oder Herabsetzung der Normalarbeitszeit nach den §§ 14a und 14b Arbeitsvertragsrechts-Anpassungsgesetz, BGBl. Nr. 459/1993, durch
 - 1. Entlassung ohne Verschulden des Arbeitnehmers,
 - 2. begründeten vorzeitigen Austritt des Arbeitnehmers,
 - 3. Kündigung seitens des Arbeitgebers oder
@@ -172,12 +172,12 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 - 5. Arbeitsverhältnisse zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40009488","since":"2000-10-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40031558","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Pflegefreistellung**
 § 16. (1) Ist der Arbeitnehmer nach Antritt des Arbeitsverhältnisses an der Arbeitsleistung
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden, erkrankten, nahen Angehörigen oder
-- 2. wegen der notwendigen Betreuung seines Kindes (Wahl- oder Pflegekindes) infolge Ausfalles einer Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung,
+- 2. wegen der notwendigen Betreuung seines Kindes (Wahl- oder Pflegekindes) infolge Ausfalles einer Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 5 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung,
 nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum Höchstausmaß seiner regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres. Als nahe Angehörige im Sinne dieses Bundesgesetzes sind der Ehegatte und Personen anzusehen, die mit dem Arbeitnehmer in gerader Linie verwandt sind, ferner Wahl- und Pflegekinder sowie die Person, mit der der Arbeitnehmer in Lebensgemeinschaft lebt.
 (2) Darüber hinaus besteht Anspruch auf Freistellung von der Arbeitsleistung bis zum Höchstausmaß einer weiteren regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres, wenn der Arbeitnehmer den Freistellungsanspruch gemäß Abs. 1 verbraucht hat, wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (Wahl- oder Pflegekindes), welches das zwölfte Lebensjahr noch nicht überschritten hat, an der Arbeitsleistung neuerlich verhindert ist, und ihm für diesen Zeitraum der Dienstverhinderung kein Anspruch auf Entgeltfortzahlung wegen Dienstverhinderung aus wichtigen in seiner Person gelegenen Gründen auf Grund anderer gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages zusteht.
 (3) Ist der Anspruch auf Entgeltfortzahlung bei Entfall der Arbeitsleistung aus einem der in Abs. 1 und 2 genannten Dienstverhinderungsgründe erschöpft, kann zu einem in Abs. 2 genannten Zweck Urlaub ohne vorherige Vereinbarung mit dem Arbeitgeber angetreten werden.
