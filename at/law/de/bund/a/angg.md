@@ -95,6 +95,20 @@ Wenn der Angestellte vom Dienstgeber vertragswidrig verhindert wird, Provisionen
 **§ 15.**
 Die Zahlung des dem Angestellten zukommenden fortlaufenden Gehaltes hat spätestens am Fünfzehnten und am Letzten eines jeden Monats in zwei annähernd gleichen Beträgen zu erfolgen. Die Zahlung für den Schluß eines jeden Kalendermonats kann vereinbart werden.
 
+## Art. 1 § 17a
+<!-- {"label":"Art. 1 § 17a","id":"NOR12092423","since":"1946-09-27"} -->
+
+§ 17a. (1) Während des Urlaubes behält der Angestellte den Anspruch auf das Entgelt.
+(2) Der Berechnung des Urlaubsentgeltes nach Abs. (1) ist der Gehalt zugrunde zu legen, der sich aus der für den Angestellten geltenden Normalarbeitszeit ergibt.
+(3) Ist Verpflegung vereinbart und nimmt sie der Angestellte während des Urlaubes nicht in Anspruch, so ist ihm an ihrer Stelle ein Betrag in der Höhe seiner auf die Dauer des Urlaubes entfallenden Geldbezüge zu vergüten.
+(4) Die Beträge nach Abs. (1) bis (3) sind bei Antritt des Urlaubes für die ganze Urlaubsdauer im voraus zu bezahlen.
+(5) Das Urlaubsentgelt ist der Exekution entzogen, soweit sie nicht Unterhaltsansprüche betrifft.
+
+## Art. 1 § 17b
+<!-- {"label":"Art. 1 § 17b","id":"NOR12092424","since":"1946-09-27"} -->
+
+§ 17b. Der Angestellte verliert den Anspruch auf Urlaub, wenn er ohne wichtigen Grund vorzeitig austritt oder wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft.
+
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12092387","since":"1921-07-01"} -->
 
