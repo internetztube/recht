@@ -1051,19 +1051,14 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 § 35. (1) Das Betriebliche Mitarbeitervorsorgegesetz (BMVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
 - 1. Entgelt im Sinne des § 6 Abs. 1 bis 4 BMVG ist das Monatsentgelt gemäß § 8a Abs. 1.
 - 2. Abweichend von § 9 Abs. 1 BMVG hat die Auswahl der Mitarbeitervorsorgekasse für Bedienstete des Bundes durch den Bundesminister für öffentliche Leistung und Sport nach Anhörung der Gewerkschaft Öffentlicher Dienst zu erfolgen.
-2a. Abweichend von Z 2 erfolgt die Auswahl der
-Mitarbeitervorsorge-Kasse
-______________________________________________________________
-für Bedienstete durch
-der Parlamentsdirektion den Präsidenten des Nationalrates
-des Rechnungshofes den Präsidenten des Rechnungshofes
-der Volksanwaltschaft den Vorsitzenden der
-Volksanwaltschaft
-______________________________________________________________
+- 2a. Abweichend von Z 2 erfolgt die Auswahl der Mitarbeitervorsorge-Kasse
+| für Bedienstete | durch |
+| der Parlamentsdirektion | den Präsidenten des Nationalrates |
+| des Rechnungshofes | den Präsidenten des Rechnungshofes |
+| der Volksanwaltschaft | den Vorsitzenden der Volksanwaltschaft |
 nach Anhörung der Gewerkschaft Öffentlicher Dienst.
-- 3. § 6 Abs. 5, § 9 Abs. 1, § 10 und § 47 BMVG sind nicht
-anzuwenden.
-(2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+- 3. § 6 Abs. 5, § 9 Abs. 1, § 10 und § 47 BMVG sind nicht anzuwenden.
+(2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40010515","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
