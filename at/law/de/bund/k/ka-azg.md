@@ -100,6 +100,41 @@ verlängerte Dienste. Für die Berechnung zählt eine durchgehende Arbeitszeit v
 (3) Für Überstundenarbeit gebührt ein Zuschlag von 50 vH. Der Berechnung dieses Zuschlages ist der auf die einzelne Arbeitsstunde entfallende Normallohn zugrunde zu legen.
 (4) Abs. 1 bis 3 gelten nicht für Dienstnehmer/innen, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen. Dienstrechtliche Regelungen in Bundesgesetzen oder Landesgesetzen bleiben unberührt.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40034259","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**ABSCHNITT 2a**
+**Nachtarbeit**
+**Definitionen**
+§ 5a. (1) Als Nacht im Sinne dieses Bundesgesetzes gilt die Zeit zwischen 22.00 Uhr und 05.00 Uhr.
+(2) Nachtdienstnehmer/innen im Sinne dieses Bundesgesetzes sind Dienstnehmer/innen, die
+- 1. regelmäßig oder
+- 2. sofern durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung nicht anderes vorgesehen wird, in mindestens 48 Nächten im Kalenderjahr
+während der Nacht mindestens drei Stunden arbeiten.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40034260","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Untersuchungen**
+§ 5b. (1) Der/die Nachtdienstnehmer/in hat Anspruch auf unentgeltliche Untersuchungen des Gesundheitszustandes gemäß § 51 ArbeitnehmerInnenschutzgesetz (ASchG), BGBl. Nr. 450/1994, oder gleichartigen österreichischen Rechtsvorschriften, und zwar vor Aufnahme der Tätigkeit und danach in Abständen von zwei Jahren, nach Vollendung des 50. Lebensjahres oder nach zehn Jahren als Nachtdienstnehmer/in in jährlichen Abständen.
+(2) Abweichend von § 5a Abs. 1 und 2 gelten für den Anspruch auf Untersuchungen die folgenden Definitionen:
+- 1. als Nacht gilt die Zeit zwischen 22.00 Uhr und 06.00 Uhr;
+- 2. Nachtdienstnehmer/innen sind Dienstnehmer/innen, die regelmäßig oder in mindestens 30 Nächten im Kalenderjahr während der Nacht mindestens drei Stunden arbeiten.
+
+## § 5c
+<!-- {"label":"§ 5c","id":"NOR40034261","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Versetzung**
+§ 5c. Der/die Nachtdienstnehmer/in hat auf Verlangen Anspruch gegenüber dem/der Dienstgeber/in auf Versetzung auf einen geeigneten Tagesarbeitsplatz entsprechend den betrieblichen Möglichkeiten, wenn
+- 1. die weitere Verrichtung von Nachtarbeit die Gesundheit nachweislich gefährdet, oder
+- 2. die Bedachtnahme auf unbedingt notwendige Betreuungspflichten gegenüber Kindern bis zu zwölf Jahren dies erfordert, für die Dauer dieser Betreuungspflichten.
+
+## § 5d
+<!-- {"label":"§ 5d","id":"NOR40034262","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Recht auf Information**
+§ 5d. Der/die Dienstgeber/in hat sicherzustellen, dass Nachtdienstnehmer/innen über wichtige Betriebsgeschehnisse, die die Interessen der Nachtdienstnehmer/innen berühren, informiert werden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12113185","since":"1997-01-01"} -->
 
@@ -141,18 +176,18 @@ verrichten.
 - 2. dies zum Schutz der Sicherheit oder Gesundheit der Dienstnehmer/innen erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12113188","since":"1997-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40034266","since":"2002-08-01"} -->
 
 **ABSCHNITT 5**
 **Sonstige Vorschriften**
 **Auflagepflicht**
-§ 9. Der/die Dienstgeber/in hat im Betrieb bzw. in der Dienststelle an geeigneter, für den/die Dienstnehmer/in leicht zugänglicher Stelle einen Abdruck dieses Bundesgesetzes aufzulegen.
+§ 9. Der/die Dienstgeber/in hat im Betrieb bzw. in der Dienststelle an geeigneter, für den/die Dienstnehmer/in leicht zugänglicher Stelle einen Abdruck dieses Bundesgesetzes aufzulegen oder den Dienstnehmer/innen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12113189","since":"1997-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40034267","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 **Aushangpflicht**
-§ 10. Der/die Dienstgeber/in hat in jeder Organisationseinheit an geeigneter, für die Dienstnehmer/innen leicht zugänglicher Stelle einen Aushang über die Diensteinteilung gut sichtbar anzubringen.
+§ 10. Der/die Dienstgeber/in hat in jeder Organisationseinheit an geeigneter, für die Dienstnehmer/innen leicht zugänglicher Stelle einen Aushang über die Diensteinteilung gut sichtbar anzubringen oder den Dienstnehmer/innen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12113190","since":"1997-01-01"} -->
@@ -162,14 +197,15 @@ verrichten.
 (2) Der/die Dienstgeber/in hat die Vornahme von Arbeiten gemäß § 8 Abs. 1 gesondert aufzuzeichnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40022377","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40034269","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 **Strafbestimmungen**
 § 12. (1) Dienstgeber/innen und deren Bevollmächtigte, die
 - 1. Dienstnehmer/innen über die Grenzen gemäß §§ 3 oder 4 hinaus beschäftigen,
 - 2. Ruhepausen gemäß § 6 nicht gewähren,
 - 3. die Ruhezeit gemäß § 7 nicht gewähren,
-- 4. die Auflagepflicht gemäß § 9, die Aushangpflicht gemäß § 10 oder die Aufzeichnungspflicht gemäß § 11 verletzen,
+- 4. die Aufzeichnungspflicht gemäß § 11 verletzen,
+- 5. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 5b Abs. 1 verletzt,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz des B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
