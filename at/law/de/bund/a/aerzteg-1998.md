@@ -325,7 +325,7 @@ zahnärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform der eingetr
 <!-- {"label":"§ 18","id":"NOR40050130","since":"2003-12-31"} -->
 
 **Erfordernisse zur Berufsausübung**
-§ 18. (1) Zur selbständigen Ausübung des zahnärztlichen Berufes bedarf es, unbeschadet der §§ 19, 32 bis 34, 36 und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
+§ 18. (1) Zur selbständigen Ausübung des zahnärztlichen Berufes bedarf es, unbeschadet der §§ 19, 19a, 32 bis 34, 36 und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
 (2) Allgemeine Erfordernisse im Sinne des Abs. 1 sind
 - 1. die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft,
 - 2. die Eigenberechtigung,
@@ -338,6 +338,7 @@ zahnärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform der eingetr
 - 2. das Zeugnis über die zahnärztliche Fachprüfung gemäß der Verordnung betreffend die Ausbildung zum Zahnarzt BGBl. Nr. 381/1925.
 (5) Zur unselbständigen Ausübung des zahnärztlichen Berufes als Turnusarzt in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde bedarf es des Nachweises der Erfüllung der im Abs. 2 und Abs. 4 Z 1 angeführten Erfordernisse sowie der Eintragung in die Ärzteliste.
 (6) Für Staatsangehörige eines Vertragsstaates eines Abkommens mit den Europäischen Gemeinschaften und ihren Mitgliedstaaten, welches die Mitgliedstaaten zur Inländergleichbehandlung hinsichtlich des Niederlassungsrechts und des Dienstleistungsverkehrs verpflichtet, entfällt das Erfordernis des Abs. 2 Z 1 für die freiberufliche Berufsausübung. Für Flüchtlinge, denen nach dem Asylgesetz 1997, BGBl. I Nr. 76, Asyl gewährt worden ist, entfällt das Erfordernis des Abs. 2 Z 1; ist die Vorlage von Nachweisen gemäß Abs. 3 oder 4 nicht möglich, so ist der Nachweis der gleichwertigen Qualifikation durch eine mit Erfolg abgelegte Prüfung, vergleichbar einer mit Erfolg abgelegten Facharztprüfung, zu erbringen.
+(7) Für Personen, die selbst keine Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, entfällt das Erfordernis des Abs. 2 Z 1 für die selbstständige Berufsausübung im Rahmen eines Dienstverhältnisses, wenn sie Ehegatten eines im Rahmen der Freizügigkeit in Österreich im Lohn- oder Gehaltsverhältnis oder selbstständig tätigen Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40049080","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
@@ -350,6 +351,15 @@ zahnärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform der eingetr
 - 4a. im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Zahnarztes einschließlich einer Bescheinigung gemäß Artikel 23b der Richtlinie 78/686/EWG oder
 - 5. im Besitz eines zahnärztlichen Diplomes, Prüfungszeugnisses oder sonstigen zahnärztlichen Befähigungsnachweises im Sinne des Artikels 1 der Richtlinie 81/1057/EWG (ABl. Nr. 385 vom 31. 12. 1981 S 25) sind und
 - 6. in die Ärzteliste eingetragen worden sind.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40049081","since":"2003-12-31"} -->
+
+§ 19a. Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind ungeachtet des Mangels der in § 18 Abs. 3 oder Abs. 4 Z 1 bzw. § 19 Z 2 bis 5 genannten Erfordernisse zur selbstständigen Berufsausübung als Zahnarzt berechtigt, wenn
+- 1. sie die im § 18 Abs. 2 angeführten allgemeinen Erfordernisse erfüllen,
+- 2. sie im Besitz eines außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellten zahnärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises sind und in einem der übrigen Mitgliedstaaten des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft zur selbstständigen Ausübung des zahnärztlichen Berufes berechtigt sind,
+- 3. von der Österreichischen Ärztekammer die Gleichwertigkeit der Qualifikation unter Berücksichtigung der erworbenen zahnärztlichen Berufserfahrung und Ausbildung festgestellt wurde und
+- 4. sie in die Ärzteliste eingetragen worden sind.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12142658","since":"1998-11-11"} -->
@@ -2174,7 +2184,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 
 **8. Abschnitt**
 **Disziplinarsenat und Disziplinaranwalt in zweiter Instanz**
-§ 180. (1) Der Diziplinarsenat der Österreichischen Ärztekammer beim Bundesministerium für Arbeit, Gesundheit und Soziales besteht aus einem Richter als Vorsitzendem, zwei Beamten des Bundesministeriums für Arbeit, Gesundheit und Soziales, von denen der eine rechtskundig und der andere Amtsarzt sein muß, sowie aus zwei weiteren Beisitzern, die vom Vorstand der Österreichischen Ärztekammer aus dem Kreis der kammerangehörigen Ärzte bestellt werden (§ 195 Abs. 7 Z 3). Für den Vorsitzenden und die Beisitzer sind Stellvertreter zu bestellen.
+§ 180. (1) Der Diziplinarsenat der Österreichischen Ärztekammer beim Bundesministerium für Arbeit, Gesundheit und Soziales besteht aus einem Richter als Vorsitzendem, zwei Bedienstete des Bundesministeriums für Gesundheit und Frauen, von denen der eine rechtskundig und der andere Amtsarzt sein muß, sowie aus zwei weiteren Beisitzern, die vom Vorstand der Österreichischen Ärztekammer aus dem Kreis der kammerangehörigen Ärzte bestellt werden (§ 195 Abs. 7 Z 3). Für den Vorsitzenden und die Beisitzer sind Stellvertreter zu bestellen.
 (2) Der Vorsitzende sowie die Mitglieder des Disziplinarsenates und deren Stellvertreter, mit Ausnahme der vom Vorstand der Österreichischen Ärztekammer bestellten Beisitzer, werden vom Bundesminister für Arbeit, Gesundheit und Soziales bestellt. Der Bundesminister für Arbeit, Gesundheit und Soziales hat bei der Bestellung des Vorsitzenden und seines Stellvertreters das Einvernehmen mit dem Bundesminister für Justiz herzustellen. Die Funktionsdauer der Mitglieder des Disziplinarsenates und deren Stellvertreter beträgt vier Jahre.
 
 ## § 181
