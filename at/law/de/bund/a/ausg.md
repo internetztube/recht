@@ -56,9 +56,8 @@ Leitung von nachgeordneten Dienststellen
   - b) Landesstellen des Bundessozialamtes,
 - 5. im Bereich des Bundesministeriums für Finanzen:
   - a) Bundespensionsamt,
-  - b) Finanzlandesdirektionen,
+  - b) Finanzprokuratur,
   - c) Unabhängiger Finanzsenat,
-  - d) (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
 - 6. im Bereich des Bundesministeriums für Inneres:
   - a) Sicherheitsdirektionen,
   - b) Bundespolizeidirektionen,
