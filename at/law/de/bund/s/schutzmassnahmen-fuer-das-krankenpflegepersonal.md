@@ -35,3 +35,53 @@ language_status: "official"
 
 **Artikel IV**
 (Anm.: Änderung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974)
+
+## Art. 5 § 2
+<!-- {"label":"Art. 5 § 2","id":"NOR12106329","since":"1993-01-01"} -->
+
+§ 2. (1) Nachtschwerarbeit leistet ein Arbeitnehmer, der in der Zeit zwischen 22 und 6 Uhr mindestens 6 Stunden in nachstehenden Einrichtungen beschäftigt ist und während dieser Zeit unmittelbar Betreuungs- und Behandlungsarbeit für Patienten leistet, sofern nicht in diese Arbeitszeit regelmäßig und in erheblichem Ausmaß Arbeitsbereitschaft fällt:
+- 1. Intensivstationen;
+- 2. im OP-Bereich (OP-Saal, Aufwachstation und Kreißsaal);
+- 3. Unfallambulanzen;
+- 4. Psychiatrische Ambulanzen bzw. in für die Aufnahme von psychiatrischen Patienten während der Nacht vorgesehenen Primariaten;
+- 5. Notfallambulanzen und chirurgische Ambulanzen;
+- 6. Entgiftungsstationen;
+- 7. Dialysestationen;
+- 8. Akutdialysestationen;
+- 9. Aufnahmestationen;
+- 10. Aids-Stationen;
+- 11. Pflegestationen in Pflegeheimen;
+- 12. Pflegestationen in psychiatrischen Krankenanstalten und psychiatrischen Krankenabteilungen sowie in psychiatrischen Akutstationen;
+- 13. Unfallstationen, orthopädische Stationen sowie Stationen in Rehabilitationszentren mit vergleichbarer Arbeitsbelastung;
+- 14. onkologische und chemotherapeutische Stationen;
+- 15. schwerpunktinterne Abteilungen;
+- 16. Neurochirurgien und Neurologien (chirurgische und neurologische Abteilungen);
+- 17. Transplantationschirurgien.
+(2) Der Kollektivvertrag kann Arbeitnehmer in anderen Organisationseinheiten von Krankenanstalten, die Arbeiten verrichten, welche vergleichbare Erschwernisse wie die in Abs. 1 genannten aufweisen oder die der Einwirkung von Schadstoffen oder Strahlen ausgesetzt sind oder deren Tätigkeit sonst eine außergewöhnliche Beanspruchung mit sich bringt, in den Geltungsbereich dieses Gesetzes einbeziehen.
+(3) Arbeitnehmer, für die infolge Fehlens einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz in den Geltungsbereich dieses Gesetzes einzubeziehen.
+(4) Arbeitnehmer, für die kein Kollektivvertrag wirksam ist und die in einem Dienstverhältnis zum Bund stehen, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler in den Geltungsbereich dieses Gesetzes einzubeziehen.
+(5) Arbeitnehmer, für die kein Kollektivvertrag wirksam ist und die in einem Dienstverhältnis zu einem Land, einem Gemeindeverband oder einer Gemeinde stehen, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Landeshauptmannes in den Geltungsbereich dieses Gesetzes einzubeziehen.
+
+## Art. 5 § 3
+<!-- {"label":"Art. 5 § 3","id":"NOR12106330","since":"1993-01-01"} -->
+
+§ 3. (1) Für jeden Nachtdienst im Sinne des § 2 gebührt ein Zeitguthaben im Ausmaß von
+- 1. einer Stunde für Nachtdienste, die nach dem 31.Dezember 1992 geleistet werden;
+- 2. zwei Stunden für Nachtdienste, die nach dem 31.Dezember 1994 geleistet werden.
+Der Verbrauch dieses Zeitguthabens ist anläßlich der nächsten Dienstzeiteinteilung zu vereinbaren. Das Zeitguthaben ist jedoch spätestens sechs Monate nach seinem Entstehen zu verbrauchen und darf nicht in Geld abgelöst werden.
+(2) Auf Arbeitnehmer im Sinne der §§ 1 und 2, die in der Pensionsversicherung nach dem ASVG versichert sind, ist Art. IX des Nachtschwerarbeitsgesetzes, BGBl. Nr. 354/1981 in der jeweils geltenden Fassung, anzuwenden.
+
+## Art. 5 § 4
+<!-- {"label":"Art. 5 § 4","id":"NOR12106331","since":"1993-01-01"} -->
+
+§ 4. (1) Arbeitgeber, die den Ausgleich für das gemäß § 3 Abs. 1 gebührende Zeitguthaben nicht innerhalb von sechs Monaten gewähren oder das Zeitguthaben in Geld ablösen, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 500 S bis 30000 S zu bestrafen.
+(2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
+
+## Art. 5 § 5
+<!-- {"label":"Art. 5 § 5","id":"NOR12106332","since":"1993-01-01"} -->
+
+§ 5. (1) Art. V tritt mit 1. Jänner 1993 in Kraft.
+(2) Mit der Vollziehung dieses Artikels sind betraut:
+- 1. hinsichtlich des § 2 Abs. 3 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz,
+- 2. hinsichtlich des § 2 Abs. 4 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler,
+- 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales.
