@@ -217,3 +217,10 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 **Artikel III**
 **(Anm.: aus BGBl. Nr. 373/1989, zu den §§ 3 und 12, BGBl. Nr. 455/1983)**
 Die Berechnung zumutbarer Unterhaltsleistungen auf Grund von Schätzungen des zu erwartenden Jahreseinkommens für 1989 gemäß § 3 Abs. 3 des Schülerbeihilfengesetzes 1983 ist nach dem Einkommensteuergesetz 1988 und den Bestimmungen des Artikels I Z 3, 5, 6 und 17 vorzunehmen.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161657","since":"1990-01-01"} -->
+
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 373/1989, zu den §§ 3, 4, 5, 6 und 12, BGBl. Nr. 455/1983)**
+Für die Beurteilung der Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1989 gelten die §§ 4, 5, 6 und 12 Abs. 10 des Schülerbeihilfengesetzes 1983 in der vor Wirksamwerden des Artikels I Z 3, 5, 6 und 17 geltenden Fassung des Schülerbeihilfengesetzes 1983 weiterhin.
