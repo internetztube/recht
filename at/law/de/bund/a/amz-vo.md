@@ -21,7 +21,7 @@ language_status: "official"
 (3) Zur arbeitsmedizinischen Betreuung im Sinne der Abs. 1 und 2 zählen die Beratung von Arbeitgeber/innen, Arbeitnehmer/innen, Sicherheitsvertrauenspersonen und Belegschaftsorganen auf dem Gebiet des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung, die Unterstützung der Arbeitgeber/innen bei der Erfüllung ihrer Pflichten auf diesen Gebieten sowie die für die fachliche Leitung des Zentrums notwendigen Koordinations- und Leitungstätigkeiten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12112151","since":"1997-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12112152","since":"2000-01-01"} -->
 
 **Fachpersonal**
 § 2. (1) Im arbeitsmedizinischen Zentrum muß geeignetes Fachpersonal zur fachlichen Unterstützung der Arbeitsmediziner/innen bei der Erfüllung ihrer Aufgaben gemäß § 81 ASchG im erforderlichen Ausmaß beschäftigt werden.
@@ -32,7 +32,7 @@ language_status: "official"
 - 4. Psychologen/Psychologinnen,
 - 5. Chemiker/innen und
 - 6. Personen mit einer entsprechenden Ausbildung auf den Gebieten der Ergonomie, Epidemiologie, Toxikologie sowie anderen für die Tätigkeit im arbeitsmedizinischen Zentrum einschlägigen Gebieten.
-(3) (Anm.: tritt mit 1. Jänner 2000 in Kraft)
+(3) Das Fachpersonal nach Abs. 2 Z 2 und 3 muß eine Ausbildung für arbeitsmedizinisches Fachpersonal in der Dauer von mindestens vier Wochen absolviert haben.
 (4) Fachpersonal ist in dem zur Unterstützung der Arbeitsmediziner/innen notwendigen Ausmaß zu beschäftigen. Als Mindestausmaß für die Beschäftigung des Fachpersonals gilt die Hälfte der Summe der Normalarbeitszeit der Arbeitsmediziner/innen, mindestens aber insgesamt ein Ausmaß von regelmäßig 38 Stunden wöchentlich.
 (5) Bei der Zusammensetzung des Fachpersonals ist eine Vertretung sowohl des Personenkreises nach Abs. 2 Z 2 und 3 als auch des Personenkreises nach Abs. 2 Z 4 bis 6 anzustreben.
 
