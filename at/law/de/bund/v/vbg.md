@@ -1624,7 +1624,7 @@ Sonderausbildung
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12109163","since":"1994-07-20","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 76","id":"NOR12109556","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -1642,6 +1642,9 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 (6) Es treten in Kraft:
 - 1. § 26 Abs. 2 Z 5, § 62, § 63 Abs. 1, § 68 und § 68a Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1995,
 - 2. § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1998.
+(7) Es treten in Kraft:
+- 1. § 1 Abs. 3 lit. f und j, § 6a, § 26 Abs. 2 Z 7 und § 59 Abs. 1 Z 1 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994,
+- 2. § 29e Abs. 1, 2, 4, 5, 5a, 7 und 8 und § 47a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Oktober 1994.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
