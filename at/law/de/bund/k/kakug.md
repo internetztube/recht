@@ -185,7 +185,7 @@ Anstaltsordnung.
 (2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Fakultäten, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Vorstand der Gemeinsamen Einrichtung zu.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40015030","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40015031","since":"2001-07-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 8. (1) Der ärztliche Dienst muß so eingerichtet sein, daß
 - 1. ärztliche Hilfe in der Anstalt jederzeit sofort erreichbar ist;
@@ -197,7 +197,7 @@ Anstaltsordnung.
 - 7. die in der Krankenanstalt tätigen Ärzte sich im erforderlichen Ausmaß fortbilden können;
 - 8. in Krankenanstalten bzw. Organisationseinheiten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, die Ausbildung der Turnusärzte gewährleistet ist.
 (2) Pfleglinge von Krankenanstalten dürfen nur nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft ärztlich behandelt werden.
-(3) Besondere Heilbehandlungen einschließlich operativer Eingriffe dürfen an einem Pflegling nur mit dessen Zustimmung, wenn aber der Pflegling das 18. Lebensjahr noch nicht zurückgelegt hat oder er mangels geistiger Reife oder Gesundheit die Notwendigkeit oder Zweckmäßigkeit der Behandlung nicht beurteilen kann, nur mit Zustimmung seines gesetzlichen Vertreters durchgeführt werden. Die Zustimmung ist nicht erforderlich, wenn die Behandlung so dringend notwendig ist, daß der mit der Einholung der Zustimmung des Pfleglings oder seines gesetzlichen Vertreters oder mit der Bestellung eines gesetzlichen Vertreters verbundene Aufschub das Leben gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre. Über die Notwendigkeit und Dringlichkeit einer Behandlung entscheidet der ärztliche Leiter der Krankenanstalt oder der für die Leitung der betreffenden Anstaltsabteilung verantwortliche Arzt.
+(3) Behandlungen dürfen an einem Pflegling nur mit dessen Zustimmung durchgeführt werden; fehlt dem Pflegling in diesen Angelegenheiten die eigene Handlungsfähigkeit, so ist die Einwilligung seines gesetzlichen Vertreters erforderlich. Die Zustimmung ist nicht erforderlich, wenn die Behandlung so dringend notwendig ist, daß der mit der Einholung der Zustimmung des Pfleglings oder seines gesetzlichen Vertreters oder mit der Bestellung eines gesetzlichen Vertreters verbundene Aufschub das Leben gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre. Über die Notwendigkeit und Dringlichkeit einer Behandlung entscheidet der ärztliche Leiter der Krankenanstalt oder der für die Leitung der betreffenden Anstaltsabteilung verantwortliche Arzt.
 (4) Den Mitgliedern der Ausbildungskommissionen der Ärztekammern in den Bundesländern ist zur Wahrnehmung ihrer Aufgaben der Zutritt zu Krankenanstalten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, zu gestatten, und in alle Unterlagen Einsicht zu gewähren, die die Ausbildung der Turnusärzte betreffen. Weiters sind ihnen alle erforderlichen Auskünfte zu erteilen.
 
 ## § 8a
