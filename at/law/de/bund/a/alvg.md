@@ -84,6 +84,13 @@ language_status: "official"
 § 28. Zum Karenzurlaubsgeld gebühren Familienzuschläge für die im § 20 Abs. 2 angeführten zuschlagsberechtigten Personen, ausgenommen für das neugeborene Kind, sofern die Mutter zum Unterhalt dieser Personen tatsächlich wesentlich beiträgt. Im übrigen ist § 20 Abs. 2 bis 4 sinngemäß anzuwenden. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Familienzuschlag.
 (BGBl. Nr. 289/1976, Art. I Z. 15)
 
+## Art. 2 § 29
+<!-- {"label":"Art. 2 § 29","id":"NOR12098192","since":"1988-01-01"} -->
+
+§ 29. (1) § 16 Abs. 1 lit. a, b, c, e, f und j (Ruhen des Arbeitslosengeldes) sowie § 24 und § 25 (Einstellung und Berichtigung des Arbeitslosengeldes) sind sinngemäß anzuwenden.
+(2) Der Anspruch auf Karenzurlaubsgeld ruht während des Aufenthaltes im Ausland, soweit der Auslandsaufenthalt zwei Monate während eines Karenzurlaubsgeldanspruches (§ 31) überschreitet. Das Arbeitsamt kann jedoch auf Antrag der Mutter das Ruhen des Karenzurlaubsgeldes wegen Auslandsaufenthalt nach Anhörung des zuständigen Vermittlungsausschusses aus berücksichtigungswürdigen Gründen nachsehen.
+(3) Abs. 2 findet auf österreichische Staatsbürgerinnen, die im Ausland beschäftigt und nach diesem Bundesgesetz arbeitslosenversichert waren, keine Anwendung, sofern sie sich während des Karenzurlaubsgeldbezuges im Ausland aufhalten. Zuständig im Sinne des § 44 ist in diesen Fällen das Arbeitsamt Versicherungsdienste in Wien.
+
 ## Art. 2 § 30
 <!-- {"label":"Art. 2 § 30","id":"NOR12098193","since":"1977-12-22"} -->
 
@@ -165,6 +172,13 @@ language_status: "official"
 
 § 62. (1) Die Beiträge zur Arbeitslosenversicherung und die Sonderbeiträge sind durch die Träger der gesetzlichen Krankenversicherung gemeinsam mit dem Beitrag zur Krankenversicherung einzuheben.
 (2) Für den Arbeitslosenversicherungsbeitrag und für den Sonderbeitrag gelten die Vorschriften der gesetzlichen Krankenversicherung über die Berechnung, Fälligkeit, Einzahlung, Eintreibung, Beitragszuschläge, Sicherung, Verjährung und Rückforderung der Pflichtbeiträge entsprechend, soweit sich aus diesem Bundesgesetz nichts Abweichendes ergibt.
+
+## Art. 4 § 63
+<!-- {"label":"Art. 4 § 63","id":"NOR12098231","since":"1988-01-01"} -->
+
+§ 63. (1) Die Träger der Krankenversicherung haben die Beiträge an die vom Bundesminister für soziale Verwaltung bestimmte Stelle abzuführen. Die näheren Bestimmungen über das Verfahren bei Verrechnung und Abfuhr der Beiträge werden durch Verordnung getroffen.
+(2) Soweit die Träger der Krankenversicherung, ausgenommen die Betriebskrankenkassen, an der Durchführung der Arbeitslosenversicherung nach diesem oder einem anderen Bundesgesetz mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung aus den Beiträgen zur Arbeitslosenversicherung in der Höhe eines Hundertsatzes der abgeführten Beiträge. Das Nähere wird in der Verordnung des Bundesministers für Arbeit und Soziales zu § 82 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes geregelt. Dabei ist die Höhe des Hundertsatzes unter Zugrundelegung der Kostenrechnung festzusetzen.
+(3) Der Bundesminister für soziale Verwaltung kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## Art. 5 § 66
 <!-- {"label":"Art. 5 § 66","id":"NOR12098234","since":"1977-12-22"} -->
