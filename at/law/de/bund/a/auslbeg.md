@@ -624,10 +624,10 @@ Abgabenrechtliche Bestimmung
 § 31. Befreiungsscheine, die erstmals für Jugendliche im Sinne des § 15 Abs. 1 Z 3 gemäß § 19 Abs. 7 von Amts wegen ausgestellt werden, sind von den Stempelgebühren befreit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40033785","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+<!-- {"label":"§ 32","id":"NOR40051207","since":"2004-06-01","amended_by":"BGBl. I Nr. 28/2004"} -->
 
-Abschnitt VIII
-Übergangsbestimmungen
+**Abschnitt VIII**
+**Übergangsbestimmungen**
 § 32. (1) Die Nichtanrechnung von Beschäftigungszeiten gemäß dem zweiten Satz des § 14a Abs. 1 gilt nicht für Beschäftigungsverhältnisse, die vor dem 1. Juni 1996 aufgenommen wurden.
 (2) Die vom Arbeitsmarktservice in unmittelbarer Anwendung des ARB Nr. 1/1980 ausgestellten Feststellungsbescheide verlieren mit 1. Jänner 1999 ihre Gültigkeit. Sie sind bis zu diesem Zeitpunkt auf die Höchstzahlen nach diesem Bundesgesetz anzurechnen. Auf Grund eines Feststellungsbescheides vor dem 1. Jänner 1999 eingegangene Arbeitsverhältnisse bleiben unberührt.
 (3) Die Nichtanrechnung von Beschäftigungszeiten als Künstler gemäß § 14a Abs. 1 Z 5 gilt nicht für Beschäftigungsverhältnisse, die vor dem 1. Jänner 1998 eingegangen wurden.
@@ -636,6 +636,7 @@ Abschnitt VIII
 (6) Befreiungsscheine, die vor dem 1. Jänner 2003 nach diesem Bundesgesetz ausgestellt wurden, bleiben bis zum Ablauf ihrer jeweiligen Geltungsdauer gültig.
 (7) Verordnungen, die vor dem 1. Jänner 2003 auf Grund des § 9 FrG erlassen wurden, gelten als Verordnungen gemäß § 5 weiter.
 (8) Beschäftigungsbewilligungen, die vor dem 1. Jänner 2003 gemäß § 9 FrG erteilt wurden, sind Beschäftigungsbewilligungen gemäß § 5 gleichzuhalten.
+(9) § 1 Abs. 2 lit. l und § 18 Abs. 12 bis 16 gelten ab dem 1. Juni 2004 sinngemäß auch für Staatsangehörige der Schweizerischen Eidgenossenschaft und für Arbeitgeber mit Betriebssitz in der Schweizerischen Eidgenossenschaft.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR40051208","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
