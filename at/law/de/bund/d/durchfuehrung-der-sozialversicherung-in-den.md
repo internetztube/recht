@@ -30,7 +30,7 @@ language_status: "official"
 (3) Der Kurs nach Abs. 1 ist auch bei der Ermittlung des Nettoeinkommens zur Feststellung der Ausgleichszulage für Beträge, die in den Zollausschlußgebieten in der Währung der Bundesrepublik Deutschland erzielt werden, heranzuziehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12107339","since":"1993-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40020387","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
 § 4. (1) Die gemäß § 2 in Schilling festzustellenden Leistungen -
 mit Ausnahme von Kinderzuschüssen, Ausgleichszulagen sowie Leistungen
@@ -59,13 +59,13 @@ aufzuwerten. Dabei bedeutet:
 - 1. K den am Tag der Antragstellung jeweils geltenden Wechselkurs (Valuta-Verkauf),
 -
 - 2. K den gemäß § 3 Abs. 1 festgesetzten Kurs.
-(3) Bei der Feststellung von Leistungen aus der gesetzlichen Unfall- und Pensionsversicherung für Leistungsberechtigte, die ihren ordentlichen Wohnsitz außerhalb der Zollausschlußgebiete haben, ist Abs. 1 anzuwenden, wenn Beiträge gemäß § 1 entrichtet wurden.
+(3) Bei der Feststellung von Leistungen aus der gesetzlichen Unfall- und Pensionsversicherung für Leistungsberechtigte, die ihren Hauptwohnsitz außerhalb der Zollausschlußgebiete haben, ist Abs. 1 anzuwenden, wenn Beiträge gemäß § 1 entrichtet wurden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12107340","since":"1993-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40020388","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
-§ 5. (1) Laufende Leistungen aus der gesetzlichen Unfall- und Pensionsversicherung, welche an Leistungsberechtigte zu erbringen sind, die am 1. Juni 1993 ihren ordentlichen Wohnsitz in den Zollausschlußgebieten haben, sind mit Wirksamkeit vom 1. Juli 1993 von Amts wegen durch den zuständigen Träger der gesetzlichen Sozialversicherung in Schillingbeträgen neu festzustellen; hiebei hat die Neufeststellung durch Umrechnung des am 1. Juli 1993 gebührenden DM-Betrages mit dem Wechselkurs S 7,156 für 1 DM zu erfolgen.
-(2) Für Leistungsberechtigte, die am 1. Juni 1993 ihren ordentlichen Wohnsitz außerhalb der Zollausschlußgebiete haben, ist über ihren Antrag, welcher frühestens am 1. Juli 1993 gestellt werden kann, ihre laufende Pension aus der gesetzlichen Pensionsversicherung oder ihre laufende Rente aus der gesetzlichen Unfallversicherung - mit Ausnahme eines Kinderzuschusses, einer Ausgleichszulage oder einer Leistung aus der gesetzlichen Unfallversicherung, die nach festen Beträgen bemessen wurde - mit dem Faktor gemäß § 4 Abs. 1 zu vervielfachen, wenn bei der Leistungsfeststellung zur Bildung der Bemessungsgrundlage in den Zollausschlußgebieten erworbene Beitragsmonate berücksichtigt wurden. Die Erhöhung der Leistung gebührt in allen Fällen ab dem 1. Juli 1993.
+§ 5. (1) Laufende Leistungen aus der gesetzlichen Unfall- und Pensionsversicherung, welche an Leistungsberechtigte zu erbringen sind, die am 1. Juni 1993 ihren Hauptwohnsitz in den Zollausschlußgebieten haben, sind mit Wirksamkeit vom 1. Juli 1993 von Amts wegen durch den zuständigen Träger der gesetzlichen Sozialversicherung in Schillingbeträgen neu festzustellen; hiebei hat die Neufeststellung durch Umrechnung des am 1. Juli 1993 gebührenden DM-Betrages mit dem Wechselkurs S 7,156 für 1 DM zu erfolgen.
+(2) Für Leistungsberechtigte, die am 1. Juni 1993 ihren Hauptwohnsitz außerhalb der Zollausschlußgebiete haben, ist über ihren Antrag, welcher frühestens am 1. Juli 1993 gestellt werden kann, ihre laufende Pension aus der gesetzlichen Pensionsversicherung oder ihre laufende Rente aus der gesetzlichen Unfallversicherung - mit Ausnahme eines Kinderzuschusses, einer Ausgleichszulage oder einer Leistung aus der gesetzlichen Unfallversicherung, die nach festen Beträgen bemessen wurde - mit dem Faktor gemäß § 4 Abs. 1 zu vervielfachen, wenn bei der Leistungsfeststellung zur Bildung der Bemessungsgrundlage in den Zollausschlußgebieten erworbene Beitragsmonate berücksichtigt wurden. Die Erhöhung der Leistung gebührt in allen Fällen ab dem 1. Juli 1993.
 (3) In den Fällen des Anspruches auf Ausgleichszulage zu laufenden Leistungen aus der gesetzlichen Pensionsversicherung, die gemäß Abs. 1 neu festgestellt werden, ist die Ausgleichszulage bei unverändertem maßgebenden Sachverhalt in der am 1. Juli 1993 gemäß Abs. 1 festgestellten Höhe weiterzugewähren. Der weiter zu gewährende Betrag an Ausgleichszulage vermindert sich jedoch in dem Ausmaß, das sich aus einer Änderung des maßgebenden Sachverhaltes ergibt. Als Änderung des maßgebenden Sachverhaltes im Sinne dieser Bestimmung gilt nicht:
 - 1. die Erhöhung einer Leistung aus der gesetzlichen Sozialversicherung auf Grund der Pensionsanpassung;
 - 2. eine Minderung des Nettoeinkommens des Pensionsberechtigten, seines Ehegatten (seiner Ehegattin) oder des gegenüber dem Pensionsberechtigten Unterhaltspflichtigen (§§ 292 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, 149 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes, 140 Abs. 1 des Bauern-Sozialversicherungsgesetzes).
