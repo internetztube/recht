@@ -140,6 +140,237 @@ language_status: "official"
 
 § 58. Der Handlungsbevollmächtigte kann ohne Zustimmung des Inhabers des Handelsgeschäfts seine Handlungsvollmacht auf einen anderen nicht übertragen.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR12021593","since":"1939-03-01"} -->
+
+**Sechster Abschnitt.**
+**Handlungsgehilfen und Handlungslehrlinge.**
+§ 59. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12021594","since":"1939-03-01"} -->
+
+§ 60. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12021595","since":"1939-03-01"} -->
+
+§ 61. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12021596","since":"1939-03-01"} -->
+
+§ 62. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12021597","since":"1939-03-01"} -->
+
+§ 63. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12021598","since":"1939-03-01"} -->
+
+§ 64. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12021599","since":"1939-03-01"} -->
+
+§ 65. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12021600","since":"1939-03-01"} -->
+
+§ 66. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12021601","since":"1939-03-01"} -->
+
+§ 67. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12021602","since":"1939-03-01"} -->
+
+§ 68. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12021603","since":"1939-03-01"} -->
+
+§ 69. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12021604","since":"1939-03-01"} -->
+
+§ 70. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12021605","since":"1939-03-01"} -->
+
+§ 71. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12021606","since":"1939-03-01"} -->
+
+§ 72. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12021607","since":"1939-03-01"} -->
+
+§ 73. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12021608","since":"1939-03-01"} -->
+
+§ 74. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12021609","since":"1939-03-01"} -->
+
+§ 75. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12021610","since":"1939-03-01"} -->
+
+§ 76. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12021611","since":"1939-03-01"} -->
+
+§ 77. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12021612","since":"1939-03-01"} -->
+
+§ 78. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12021613","since":"1939-03-01"} -->
+
+§ 79. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12021614","since":"1939-03-01"} -->
+
+§ 80. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12021615","since":"1939-03-01"} -->
+
+§ 81. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12021616","since":"1939-03-01"} -->
+
+§ 82. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12021617","since":"1939-03-01"} -->
+
+§ 83. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12021618","since":"1939-03-01"} -->
+
+**Siebenter Abschnitt.**
+**Handlungsagenten.**
+§ 84. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12021619","since":"1939-03-01"} -->
+
+§ 85. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12021620","since":"1939-03-01"} -->
+
+§ 86. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12021621","since":"1939-03-01"} -->
+
+§ 87. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12021622","since":"1939-03-01"} -->
+
+§ 88. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12021623","since":"1939-03-01"} -->
+
+§ 89. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12021624","since":"1939-03-01"} -->
+
+§ 90. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12021625","since":"1939-03-01"} -->
+
+§ 91. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12021626","since":"1939-03-01"} -->
+
+§ 92. (Anm.: Dieser Paragraph hat in Österreich nie gegolten, Art. 1 Abs. 1 Z 1 dRGBl. I S 1999/1938.)
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12021627","since":"1939-03-01"} -->
+
+**Achter Abschnitt.**
+**Handelsmäkler.**
+§ 93. (1) Wer gewerbsmäßig für andere Personen, ohne von ihnen auf Grund eines Vertragsverhältnisses ständig damit betraut zu sein, die Vermittlung von Verträgen über Anschaffung oder Veräußerung von Waren oder Wertpapieren, über Versicherungen, Güterbeförderungen, Bodmerei, Schiffsmiete oder sonstige Gegenstände des Handelsverkehrs übernimmt, hat die Rechte und Pflichten eines Handelsmäklers.
+(2) Auf die Vermittlung anderer als der bezeichneten Geschäfte, insbesondere auf die Vermittlung von Geschäften über unbewegliche Sachen, finden, auch wenn die Vermittlung durch einen Handelsmäkler erfolgt, die Vorschriften dieses Abschnitts keine Anwendung.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12021628","since":"1939-03-01"} -->
+
+§ 94. (1) Der Handelsmäkler hat, sofern nicht die Parteien ihm dies erlassen oder der Ortsgebrauch mit Rücksicht auf die Gattung der Ware davon entbindet, unverzüglich nach dem Abschlusse des Geschäfts jeder Partei eine von ihm unterzeichnete Schlußnote zuzustellen, welche die Parteien, den Gegenstand und die Bedingungen des Geschäfts, insbesondere bei Verkäufen von Waren oder Wertpapieren deren Gattung und Menge sowie den Preis und die Zeit der Lieferung, enthält.
+(2) Bei Geschäften, die nicht sofort erfüllt werden sollen, ist die Schlußnote den Parteien zu ihrer Unterschrift zuzustellen und jeder Partei die von der anderen unterschriebene Schlußnote zu übersenden.
+(3) Verweigert eine Partei die Annahme oder Unterschrift der Schlußnote, so hat der Handelsmäkler davon der anderen Partei unverzüglich Anzeige zu machen.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12021629","since":"1939-03-01"} -->
+
+§ 95. (1) Nimmt eine Partei eine Schlußnote an, in der sich der Handelsmäkler die Bezeichnung der anderen Partei vorbehalten hat, so ist sie an das Geschäft mit der Partei, welche ihr nachträglich bezeichnet wird, gebunden, es sei denn, daß gegen diese begründete Einwendungen zu erheben sind.
+(2) Die Bezeichnung der anderen Partei hat innerhalb der ortsüblichen Frist, in Ermangelung einer solchen innerhalb einer den Umständen nach angemessenen Frist zu erfolgen.
+(3) Unterbleibt die Bezeichnung oder sind gegen die bezeichnete Person oder Firma begründete Einwendungen zu erheben, so ist die Partei befugt, den Handelsmäkler auf die Erfüllung des Geschäfts in Anspruch zu nehmen. Der Anspruch ist ausgeschlossen, wenn sich die Partei auf die Aufforderung des Handelsmäklers nicht unverzüglich darüber erklärt, ob sie Erfüllung verlange.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12021630","since":"1939-03-01"} -->
+
+§ 96. Der Handelsmäkler hat, sofern nicht die Parteien ihm dies erlassen oder der Ortsgebrauch mit Rücksicht auf die Gattung der Ware davon entbindet, von jeder durch seine Vermittlung nach Probe verkauften Ware die Probe, falls sie ihm übergeben ist, so lange aufzubewahren, bis die Ware ohne Einwendung gegen ihre Beschaffenheit angenommen oder das Geschäft in anderer Weise erledigt wird. Er hat die Probe durch ein Zeichen kenntlich zu machen.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12021631","since":"1939-03-01"} -->
+
+§ 97. Der Handelsmäkler gilt nicht als ermächtigt, eine Zahlung oder eine andere im Vertrage bedungene Leistung in Empfang zu nehmen.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12021632","since":"1939-03-01"} -->
+
+§ 98. Der Handelsmäkler haftet jeder der beiden Parteien für den durch sein Verschulden entstehenden Schaden.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12021633","since":"1939-03-01"} -->
+
+§ 99. Ist unter den Parteien nichts darüber vereinbart, wer den Mäklerlohn bezahlen soll, so ist er in Ermangelung eines abweichenden Ortsgebrauchs von jeder Partei zur Hälfte zu entrichten.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12021635","since":"1939-03-01"} -->
+
+§ 101. Der Handelsmäkler ist verpflichtet, den Parteien jederzeit auf Verlangen Auszüge aus dem Tagebuche zu geben, die von ihm unterzeichnet sind und alles enthalten, was von ihm in Ansehung des vermittelten Geschäfts eingetragen ist.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12021636","since":"1939-03-01"} -->
+
+§ 102. Im Laufe eines Rechtsstreits kann das Gericht auch ohne Antrag einer Partei die Vorlegung des Tagebuchs anordnen, um es mit der Schlußnote, den Auszügen oder anderen Beweismitteln zu vergleichen.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12021638","since":"1939-03-01"} -->
+
+§ 104. Auf Personen, welche die Vermittlung von Warengeschäften im Kleinverkehre besorgen, finden die Vorschriften über Schlußnoten und Tagebücher keine Anwendung.
+
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12021639","since":"1939-03-01"} -->
 
@@ -518,6 +749,11 @@ Handelsgeschäfte.
 
 § 349. Ein Bürge, für den die Bürgschaft ein Handelsgeschäft ist, haftet als Bürge und Zahler nach § 1357 des österreichischen Bürgerlichen Gesetzbuchs.
 
+## § 350
+<!-- {"label":"§ 350","id":"NOR12021779","since":"1939-03-01"} -->
+
+§ 350. Auf eine Bürgschaft, die auf der Seite des Bürgen ein Handelsgeschäft ist, sind die Formvorschriften des § 1346 Abs. 2 des österreichischen Bürgerlichen Gesetzbuchs nicht anzuwenden.
+
 ## § 351
 <!-- {"label":"§ 351","id":"NOR12021780","since":"1939-03-01"} -->
 
@@ -528,6 +764,11 @@ Handelsgeschäfte.
 
 § 352. (1) Die Höhe der gesetzlichen Zinsen, mit Einschluß der Verzugszinsen, ist bei beiderseitigen Handelsgeschäften fünf vom Hundert für das Jahr. Das Gleiche gilt, wenn für eine Schuld aus einem solchen Handelsgeschäfte Zinsen ohne Bestimmung des Zinsfußes versprochen sind.
 (2) Ist in diesem Gesetzbuche die Verpflichtung zur Zahlung von Zinsen ohne Bestimmung der Höhe ausgesprochen, so sind darunter Zinsen zu fünf vom Hundert für das Jahr zu verstehen.
+
+## § 353
+<!-- {"label":"§ 353","id":"NOR12021783","since":"1939-03-01"} -->
+
+§ 353. Kaufleute unter einander sind berechtigt, für ihre Forderungen aus beiderseitigen Handelsgeschäften vom Tage der Fälligkeit an Zinsen zu fordern. Zinsen von Zinsen können auf Grund dieser Vorschrift nicht gefordert werden.
 
 ## § 354
 <!-- {"label":"§ 354","id":"NOR12021784","since":"1939-03-01"} -->
@@ -553,6 +794,33 @@ Handelsgeschäfte.
 
 § 357. Hat der Gläubiger eines Beteiligten die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was seinem Schuldner als Überschuß aus der laufenden Rechnung zukommt, so können dem Gläubiger gegenüber Schuldposten, die nach der Pfändung durch neue Geschäfte entstehen, nicht in Rechnung gestellt werden. Geschäfte, die auf Grund eines schon vor der Pfändung bestehenden Rechtes oder einer schon vor diesem Zeitpunkte bestehenden Verpflichtung des Drittschuldners vorgenommen werden, gelten nicht als neue Geschäfte im Sinne dieser Vorschrift.
 
+## § 358
+<!-- {"label":"§ 358","id":"NOR12021788","since":"1939-03-01"} -->
+
+§ 358. Bei Handelsgeschäften kann die Leistung nur während der gewöhnlichen Geschäftszeit bewirkt und gefordert werden.
+
+## § 359
+<!-- {"label":"§ 359","id":"NOR12021789","since":"1939-03-01"} -->
+
+§ 359. (1) Ist als Zeit der Leistung das Frühjahr oder der Herbst oder ein in ähnlicher Weise bestimmter Zeitpunkt vereinbart, so entscheidet im Zweifel der Handelsgebrauch des Ortes der Leistung.
+(2) Ist eine Frist von acht Tagen vereinbart, so sind hierunter im Zweifel volle acht Tage zu verstehen.
+
+## § 360
+<!-- {"label":"§ 360","id":"NOR12021790","since":"1939-03-01"} -->
+
+§ 360. Wird eine nur der Gattung nach bestimmte Ware geschuldet, so ist Handelsgut mittlerer Art und Güte zu leisten.
+
+## § 361
+<!-- {"label":"§ 361","id":"NOR12021791","since":"1939-03-01"} -->
+
+§ 361. Maß, Gewicht, Währung, Zeitrechnung und Entfernungen, die an dem Orte gelten, wo der Vertrag erfüllt werden soll, sind im Zweifel als die vertragsmäßigen zu betrachten.
+
+## § 362
+<!-- {"label":"§ 362","id":"NOR12021792","since":"1939-03-01"} -->
+
+§ 362. (1) Geht einem Kaufmanne, dessen Gewerbebetrieb die Besorgung von Geschäften für Andere mit sich bringt, ein Antrag über die Besorgung solcher Geschäfte von jemand zu, mit dem er in Geschäftsverbindung steht, so ist er verpflichtet, unverzüglich zu antworten; sein Schweigen gilt als Annahme des Antrags. Das Gleiche gilt, wenn einem Kaufmann ein Antrag über die Besorgung von Geschäften von jemand zugeht, dem gegenüber er sich zur Besorgung solcher Geschäfte erboten hat.
+(2) Auch wenn der Kaufmann den Antrag ablehnt, hat er die mitgesendeten Waren auf Kosten des Antragstellers, soweit er für diese Kosten gedeckt ist und soweit es ohne Nachteil für ihn geschehen kann, einstweilen vor Schaden zu bewahren.
+
 ## § 364
 <!-- {"label":"§ 364","id":"NOR12021794","since":"1939-03-01"} -->
 
@@ -565,6 +833,15 @@ Handelsgeschäfte.
 
 § 365. (1) In Betreff der Form des Indossaments, in Betreff der Legitimation des Besitzers und der Prüfung der Legitimation sowie in Betreff der Verpflichtung des Besitzers zur Herausgabe, finden die Vorschriften der Artikel 11 bis 13, 36, 74 der Wechselordnung entsprechende Anwendung.
 (2) Ist die Urkunde vernichtet oder abhanden gekommen, so unterliegt sie der Kraftloserklärung im Wege des Aufgebotsverfahrens. Ist das Aufgebotsverfahren eingeleitet, so kann der Berechtigte, wenn er bis zur Kraftloserklärung Sicherheit bestellt, Leistung nach Maßgabe der Urkunde von dem Schuldner verlangen.
+
+## § 366
+<!-- {"label":"§ 366","id":"NOR12021796","since":"1939-03-01"} -->
+
+§ 366. (1) Veräußert oder verpfändet ein Kaufmann im Betriebe seines Handelsgewerbes eine bewegliche Sache, so wird das Eigentum oder Pfandrecht auch dann erworben, wenn die Sache nicht dem Veräußerer oder Verpfänder gehört, es sei denn, daß der Erwerber beim Erwerb nicht in gutem Glauben ist. Der Erwerber ist nicht in gutem Glauben, wenn ihm bekannt oder infolge grober Fahrlässigkeit unbekannt ist, daß die Sache dem Veräußerer oder Verpfänder nicht gehört oder daß der Veräußerer oder der Verpfänder nicht befugt ist, über die Sache für den Eigentümer zu verfügen.
+(2) Ist die Sache mit dem Recht eines Dritten belastet, so erlischt dieses im Fall der Veräußerung mit dem Erwerb des Eigentums, es sei denn, daß der Erwerber beim Erwerb in Ansehung des Rechts des Dritten oder in Ansehung der Befugnis des Veräußerers, ohne Vorbehalt des Rechts über die Sache zu verfügen, nicht in gutem Glauben ist; im Fall der Verpfändung geht das Pfandrecht den Rechten, mit denen die Sache belastet ist, vor, es sei denn, daß der Pfandgläubiger beim Erwerb des Pfandrechts in Anlehnung des Rechts des Dritten oder in Ansehung der Befugnis des Verpfänders, ohne Vorbehalt des Rechts über die Sache zu verfügen, nicht in gutem Glauben ist.
+(3) Das gesetzliche Pfandrecht des Kommissionärs, des Spediteurs, des Lagerhalters und des Frachtführers steht hinsichtlich des Schutzes des guten Glaubens einem gemäß Abs. 1 durch Vertrag erworbenen Pfandrecht gleich.
+(4) An Sachen, die dem Eigentümer gestohlen worden, verlorengegangen oder sonst abhanden gekommen sind, wird auf Grund der vorstehenden Vorschriften Eigentum oder Pfandrecht nicht erworben. Dies gilt jedoch weder für Geld oder Inhaberpapiere noch für Sachen, die im Wege öffentlicher Versteigerung veräußert werden.
+(5) Für den gutgläubigen Erwerber günstigere Vorschriften des österreichischen Rechts bleiben unberührt.
 
 ## § 368
 <!-- {"label":"§ 368","id":"NOR12021798","since":"1939-03-01"} -->
@@ -618,6 +895,12 @@ Handelsgeschäfte.
 
 § 374. Durch die Vorschriften des § 373 werden die Befugnisse nicht berührt, welche dem Verkäufer nach dem Bürgerlichen Gesetzbuche zustehen, wenn der Käufer im Verzuge der Annahme ist.
 
+## § 375
+<!-- {"label":"§ 375","id":"NOR12021805","since":"1939-03-01"} -->
+
+§ 375. (1) Ist bei dem Kaufe einer beweglichen Sache dem Käufer die nähere Bestimmung über Form, Maß oder ähnliche Verhältnisse vorbehalten, so ist der Käufer verpflichtet, die vorbehaltene Bestimmung zu treffen.
+(2) Ist der Käufer mit der Erfüllung dieser Verpflichtung im Verzuge, so kann der Verkäufer die Bestimmung statt des Käufers vornehmen oder gemäß §§ 918, 920 und 921 des österreichischen Bürgerlichen Gesetzbuchs Schadensersatz wegen Nichterfüllung fordern oder vom Vertrage zurücktreten. Im ersteren Falle hat der Verkäufer die von ihm getroffene Bestimmung dem Käufer mitzuteilen und ihm zugleich eine angemessene Frist zur Vornahme einer anderweitigen Bestimmung zu setzen. Wird eine solche innerhalb der Frist von dem Käufer nicht vorgenommen, so ist die von dem Verkäufer getroffene Bestimmung maßgebend.
+
 ## § 376
 <!-- {"label":"§ 376","id":"NOR12021806","since":"1939-03-01"} -->
 
@@ -646,11 +929,22 @@ Handelsgeschäfte.
 § 379. (1) Ist der Kauf für beide Teile ein Handelsgeschäft, so ist der Käufer, wenn er die ihm von einem anderen Orte übersendete Ware beanstandet, verpflichtet, für ihre einstweilige Aufbewahrung zu sorgen.
 (2) Er kann die Ware, wenn sie dem Verderb ausgesetzt und Gefahr im Verzug ist, unter Beobachtung der Vorschriften des § 373 verkaufen lassen.
 
+## § 380
+<!-- {"label":"§ 380","id":"NOR12021810","since":"1939-03-01"} -->
+
+§ 380. (1) Ist der Kaufpreis nach dem Gewichte der Ware zu berechnen, so kommt das Gewicht der Verpackung (Taragewicht) in Abzug, wenn nicht aus dem Vertrag oder dem Handelsgebrauche des Ortes, an welchem der Verkäufer zu erfüllen hat, sich ein anderes ergibt.
+(2) Ob und in welcher Höhe das Taragewicht nach einem bestimmten Ansatz oder Verhältnisse statt nach genauer Ausmittelung abzuziehen ist, sowie, ob und wieviel als Gutgewicht zu Gunsten des Käufers zu berechnen ist oder als Vergütung für schadhafte oder unbrauchbare Teile (Refaktie) gefordert werden kann, bestimmt sich nach dem Vertrag oder dem Handelsgebrauche des Ortes, an welchem der Verkäufer zu erfüllen hat.
+
 ## § 381
 <!-- {"label":"§ 381","id":"NOR12021811","since":"1939-03-01"} -->
 
 § 381. (1) Die in diesem Abschnitte für den Kauf von Waren getroffenen Vorschriften gelten auch für den Kauf von Wertpapieren.
 (2) Sie finden auch Anwendung, wenn aus einem von dem Unternehmer zu beschaffenden Stoffe eine nicht vertretbare bewegliche Sache herzustellen ist.
+
+## § 382
+<!-- {"label":"§ 382","id":"NOR12021812","since":"1939-03-01"} -->
+
+§ 382. § 377 gilt nicht für Viehmängel, für die eine Vermutungsfrist (§ 925 des österreichischen Bürgerlichen Gesetzbuchs) besteht.
 
 ## § 383
 <!-- {"label":"§ 383","id":"NOR12021813","since":"1939-03-01"} -->
@@ -788,6 +1082,12 @@ Handelsgeschäfte.
 (2) Eine Vereinbarung zwischen dem Kommittenten und dem Kommissionär, daß die Erklärung darüber, ob die Kommission durch Selbsteintritt oder durch Abschluß mit einem Dritten ausgeführt sei, später als am Tage der Ausführungsanzeige abgegeben werden dürfe, ist nichtig.
 (3) Widerruft der Kommittent die Kommission und geht der Widerruf dem Kommissionär zu, bevor die Ausführungsanzeige zur Absendung abgegeben ist, so steht dem Kommissionär das Recht des Selbsteintritts nicht mehr zu.
 
+## § 406
+<!-- {"label":"§ 406","id":"NOR12021836","since":"1939-03-01"} -->
+
+§ 406. (1) Die Vorschriften dieses Abschnitts kommen auch zur Anwendung, wenn ein Kommissionär im Betriebe seines Handelsgewerbes ein Geschäft anderer als der im § 383 bezeichneten Art für Rechnung eines Anderen in eigenem Namen zu schließen übernimmt. Das Gleiche gilt, wenn ein Kaufmann, der nicht Kommissionär ist, im Betriebe seines Handelsgewerbes ein Geschäft in der bezeichneten Weise zu schließen übernimmt.
+(2) Als Einkaufs- und Verkaufskommission im Sinne dieses Abschnitts gilt auch eine Kommission, welche die Lieferung einer nicht vertretbaren beweglichen Sache, die aus einem von dem Unternehmer zu beschaffenden Stoffe herzustellen ist, zum Gegenstande hat.
+
 ## § 407
 <!-- {"label":"§ 407","id":"NOR12021837","since":"1939-03-01"} -->
 
@@ -837,6 +1137,11 @@ Handelsgeschäfte.
 (2) Die Verjährung beginnt im Falle der Beschädigung oder Minderung mit dem Ablaufe des Tages, an welchem die Ablieferung stattgefunden hat, im Falle des Verlustes oder der verspäteten Ablieferung mit dem Ablaufe des Tages, an welchem die Ablieferung hätte bewirkt sein müssen.
 (3) Die im Abs. 1 bezeichneten Ansprüche können nach der Vollendung der Verjährung nur aufgerechnet werden, wenn vorher der Verlust, die Minderung, die Beschädigung oder die verspätete Ablieferung dem Spediteur angezeigt oder die Anzeige an ihn abgesendet worden ist. Der Anzeige an den Spediteur steht es gleich, wenn gerichtliche Beweisaufnahme zur Sicherung des Beweises beantragt oder in einem zwischen dem Versender und dem Empfänger oder einem späteren Erwerber des Gutes wegen des Verlustes, der Minderung, der Beschädigung oder der verspäteten Ablieferung anhängigen Rechtsstreite dem Spediteur der Streit verkündet wird.
 (4) Diese Vorschriften finden keine Anwendung, wenn der Spediteur den Verlust, die Minderung, die Beschädigung oder die verspätete Ablieferung des Gutes vorsätzlich herbeigeführt hat.
+
+## § 415
+<!-- {"label":"§ 415","id":"NOR12021845","since":"1939-03-01"} -->
+
+§ 415. Die Vorschriften dieses Abschnitts kommen auch zur Anwendung, wenn ein Kaufmann, der nicht Spediteur ist, im Betriebe seines Handelsgewerbes eine Güterversendung durch Frachtführer oder Verfrachter für Rechnung eines anderen in eigenem Namen zu besorgen übernimmt.
 
 ## § 416
 <!-- {"label":"§ 416","id":"NOR12021846","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
@@ -1064,6 +1369,16 @@ Handelsgeschäfte.
 
 § 450. Die Übergabe des Ladescheins an denjenigen, welcher durch den Schein zur Empfangnahme des Gutes legitimiert wird, hat, wenn das Gut von dem Frachtführer übernommen ist, für den Erwerb von Rechten an dem Gute dieselben Wirkungen wie die Übergabe des Gutes.
 
+## § 451
+<!-- {"label":"§ 451","id":"NOR12021881","since":"1939-03-01"} -->
+
+§ 451. Die Vorschriften der §§ 426 bis 450 kommen auch zur Anwendung, wenn ein Kaufmann, der nicht Frachtführer ist, im Betriebe seines Handelsgewerbes eine Beförderung von Gütern zu Lande oder auf Flüssen oder sonstigen Binnengewässern auszuführen übernimmt.
+
+## § 452
+<!-- {"label":"§ 452","id":"NOR12021882","since":"1939-03-01"} -->
+
+§ 452. Auf die Beförderung von Gütern durch die Postverwaltungen des Reichs und der Bundesstaaten finden die Vorschriften dieses Abschnitts keine Anwendung. Die bezeichneten Postverwaltungen gelten nicht als Kaufleute im Sinne dieses Gesetzbuchs.
+
 ## § 476
 <!-- {"label":"§ 476","id":"NOR12022007","since":"1939-03-01"} -->
 
@@ -1122,6 +1437,128 @@ Handelsgeschäfte.
 <!-- {"label":"§ 488","id":"NOR12022019","since":"1939-03-01"} -->
 
 § 488. Der Reeder als solcher kann wegen eines jeden Anspruchs, ohne Unterschied, ob er persönlich oder nur mit Schiff und Fracht haftet, vor dem Gerichte des Heimatshafens (§ 480) belangt werden.
+
+## § 489
+<!-- {"label":"§ 489","id":"NOR12022020","since":"1939-03-01"} -->
+
+§ 489. (1) Wird von mehreren Personen ein ihnen gemeinschaftlich zustehendes Schiff zum Erwerbe durch die Seefahrt für gemeinschaftliche Rechnung verwendet, so besteht eine Reederei.
+(2) Der Fall, wenn das Schiff einer Handelsgesellschaft gehört, wird durch die Vorschriften über die Reederei nicht berührt.
+
+## § 490
+<!-- {"label":"§ 490","id":"NOR12022021","since":"1939-03-01"} -->
+
+§ 490. Das Rechtsverhältnis der Mitreeder untereinander bestimmt sich zunächst nach dem zwischen ihnen geschlossenen Vertrage. Soweit eine Vereinbarung nicht getroffen ist, finden die nachstehenden Vorschriften Anwendung.
+
+## § 492
+<!-- {"label":"§ 492","id":"NOR12022023","since":"1939-03-01"} -->
+
+§ 492. (1) Durch Beschluß der Mehrheit kann für den Reedereibetrieb ein Korrespondentreeder (Schiffsdirektor, Schiffsdisponent) bestellt werden. Zur Bestellung eines Korrespondentreeders, der nicht zu den Mitreedern gehört, ist ein einstimmiger Beschluß erforderlich.
+(2) Die Bestellung des Korrespondentreeders kann zu jeder Zeit durch Stimmenmehrheit widerrufen werden, unbeschadet des Anspruchs auf die vertragsmäßige Vergütung.
+
+## § 493
+<!-- {"label":"§ 493","id":"NOR12022024","since":"1939-03-01"} -->
+
+§ 493. (1) Im Verhältnisse zu Dritten ist der Korrespondentreeder kraft seiner Bestellung befugt, alle Geschäfte und Rechtshandlungen vorzunehmen, die der Geschäftsbetrieb einer Reederei gewöhnlich mit sich bringt.
+(2) Diese Befugnis erstreckt sich insbesondere auf die Ausrüstung, die Erhaltung und die Verfrachtung des Schiffes, auf die Versicherung der Fracht, der Ausrüstungskosten und der Havereigelder, sowie auf die mit dem gewöhnlichen Geschäftsbetriebe verbundene Empfangnahme von Geld.
+(3) Der Korrespondentreeder ist in demselben Umfange befugt, die Reederei vor Gericht zu vertreten.
+(4) Er ist befugt, den Schiffer anzustellen und zu entlassen; der Schiffer hat sich nur an dessen Anweisungen und nicht auch an die etwaigen Anweisungen der einzelnen Mitreeder zu halten.
+(5) Im Namen der Reederei oder einzelner Mitreeder Wechselverbindlichkeiten einzugehen oder Darlehen aufzunehmen, das Schiff oder Schiffsparten zu verkaufen oder zu verpfänden sowie für das Schiff oder für Schiffsparten Versicherung zu nehmen, ist der Korrespondentreeder nicht befugt, es sei denn, daß ihm eine Vollmacht hierzu besonders erteilt ist.
+
+## § 494
+<!-- {"label":"§ 494","id":"NOR12022025","since":"1939-03-01"} -->
+
+§ 494. (1) Durch ein Rechtsgeschäft, welches der Korrespondentreeder als solcher innerhalb der Grenzen seiner Befugnisse schließt, wird die Reederei dem Dritten gegenüber auch dann berechtigt und verpflichtet, wenn das Geschäft ohne Nennung der einzelnen Mitreeder geschlossen wird.
+(2) Ist die Reederei durch ein von dem Korrespondentreeder abgeschlossenes Geschäft verpflichtet, so haften die Mitreeder in gleichem Umfange (§ 486), als wenn das Geschäft von ihnen selbst geschlossen wäre.
+
+## § 495
+<!-- {"label":"§ 495","id":"NOR12022026","since":"1939-03-01"} -->
+
+§ 495. Eine Beschränkung der im § 493 bezeichneten Befugnisse des Korrespondentreeders kann die Reederei einem Dritten nur entgegensetzen, wenn die Beschränkung dem Dritten zur Zeit des Abschlusses des Geschäfts bekannt war.
+
+## § 496
+<!-- {"label":"§ 496","id":"NOR12022027","since":"1939-03-01"} -->
+
+§ 496. (1) Der Reederei gegenüber ist der Korrespondentreeder verpflichtet, die Beschränkungen einzuhalten, welche von ihr für den Umfang seiner Befugnisse festgesetzt sind; er hat sich ferner nach den gefaßten Beschlüssen zu richten und die Beschlüsse zur Ausführung zu bringen.
+(2) Im Übrigen ist der Umfang seiner Befugnisse auch der Reederei gegenüber nach den Vorschriften des § 493 mit der Maßgabe zu beurteilen, daß er zu neuen Reisen und Unternehmungen, zu außergewöhnlichen Reparaturen sowie zur Anstellung oder zur Entlassung des Schiffers vorher die Beschlüsse der Reederei einzuholen hat.
+
+## § 497
+<!-- {"label":"§ 497","id":"NOR12022028","since":"1939-03-01"} -->
+
+§ 497. Der Korrespondentreeder ist verpflichtet, in den Angelegenheiten der Reederei die Sorgfalt eines ordentlichen Reeders anzuwenden.
+
+## § 498
+<!-- {"label":"§ 498","id":"NOR12022029","since":"1939-03-01"} -->
+
+§ 498. Der Korrespondentreeder hat über seine die Reederei betreffende Geschäftsführung abgesondert Buch zu führen und die dazu gehörigen Belege aufzubewahren. Er hat auch jedem Mitreeder auf dessen Verlangen Kenntnis von allen Verhältnissen zu geben, die sich auf die Reederei, insbesondere auf das Schiff, die Reise und die Ausrüstung, beziehen; er hat ihm jederzeit die Einsicht der die Reederei betreffenden Bücher, Briefe und Papiere zu gestatten.
+
+## § 499
+<!-- {"label":"§ 499","id":"NOR12022030","since":"1939-03-01"} -->
+
+§ 499. Der Korrespondentreeder ist verpflichtet, jederzeit auf Beschluß der Reederei dieser Rechnung zu legen. Die Genehmigung der Rechnung sowie die Billigung der Verwaltung des Korrespondentreeders durch die Mehrheit hindert die Minderheit nicht, ihr Recht geltend zu machen.
+
+## § 500
+<!-- {"label":"§ 500","id":"NOR12022031","since":"1939-03-01"} -->
+
+§ 500. (1) Jeder Mitreeder hat nach dem Verhältnisse seiner Schiffspart zu den Ausgaben der Reederei, insbesondere zu den Kosten der Ausrüstung und der Reparatur des Schiffes, beizutragen.
+(2) Ist ein Mitreeder mit der Leistung seines Beitrags im Verzug und wird das Geld von Mitreedern für ihn vorgeschossen, so ist er diesen zur Entrichtung von Zinsen von dem Zeitpunkte der Vorschüsse an verpflichtet. Durch den Vorschuß wird ein versicherbares Interesse hinsichtlich der Schiffspart für die Mitreeder begründet. Im Falle der Versicherung dieses Interesses hat der säumige Mitreeder die Kosten der Versicherung zu ersetzen.
+
+## § 501
+<!-- {"label":"§ 501","id":"NOR12022032","since":"1939-03-01"} -->
+
+§ 501. (1) Wenn eine neue Reise oder wenn nach der Beendigung einer Reise die Reparatur des Schiffes oder wenn die Befriedigung eines Gläubigers beschlossen worden ist, dem die Reederei nur mit Schiff und Fracht haftet, so kann jeder Mitreeder, welcher dem Beschlusse nicht zugestimmt hat, sich von der Leistung der zur Ausführung des Beschlusses erforderlichen Einzahlungen dadurch befreien, daß er seine Schiffspart ohne Anspruch auf Entgelt aufgibt.
+(2) Der Mitreeder, welcher von dieser Befugnis Gebrauch machen will, muß dies den Mitreedern oder dem Korrespondentreeder binnen drei Tagen nach dem Tage des Beschlusses oder, wenn er bei der Beschlußfassung nicht anwesend und nicht vertreten war, binnen drei Tagen nach der Mitteilung des Beschlusses gerichtlich oder notariell kundgeben.
+(3) Die aufgegebene Schiffspart fällt den übrigen Mitreedern nach dem Verhältnisse der Größe ihrer Schiffsparten zu.
+
+## § 502
+<!-- {"label":"§ 502","id":"NOR12022033","since":"1939-03-01"} -->
+
+§ 502. (1) Die Verteilung des Gewinns und Verlustes geschieht nach der Größe der Schiffsparten.
+(2) Die Berechnung des Gewinns und Verlustes und die Auszahlung des etwaigen Gewinns erfolgt jedesmal nachdem das Schiff in den Heimatshafen zurückgekehrt ist oder nachdem es in einem anderen Hafen seine Reise beendigt hat und die Schiffsmannschaft entlassen ist.
+(3) Außerdem muß auch vor dem erwähnten Zeitpunkte das eingehende Geld, soweit es nicht zu späteren Ausgaben oder zur Deckung von Ansprüchen einzelner Mitreeder an die Reederei erforderlich ist, unter die einzelnen Mitreeder nach dem Verhältnisse der Größe ihrer Schiffsparten vorläufig verteilt und ausgezahlt werden.
+
+## § 504
+<!-- {"label":"§ 504","id":"NOR12022035","since":"1939-03-01"} -->
+
+§ 504. (1) Der Mitreeder, welcher seine Schiffspart veräußert hat, wird, solange die Veräußerung von ihm und dem Erwerber den Mitreedern oder dem Korrespondentreeder nicht angezeigt worden ist, im Verhältnisse zu den Mitreedern noch als Mitreeder betrachtet und bleibt wegen aller vor dieser Anzeige begründeten Verbindlichkeiten als Mitreeder den übrigen Mitreedern verhaftet.
+(2) Der Erwerber der Schiffspart ist jedoch im Verhältnisse zu den übrigen Mitreedern schon seit dem Zeitpunkte der Erwerbung als Mitreeder verpflichtet.
+(3) Er muß die Bestimmungen des Reedereivertrags, die gefaßten Beschlüsse und eingegangenen Geschäfte gleichwie der Veräußerer gegen sich gelten lassen; die übrigen Mitreeder können außerdem alle gegen den Veräußerer als Mitreeder begründeten Verbindlichkeiten in bezug auf die veräußerte Schiffspart gegen den Erwerber zur Aufrechnung bringen, unbeschadet des Rechtes des Erwerbers auf Gewährleistung gegen den Veräußerer.
+
+## § 505
+<!-- {"label":"§ 505","id":"NOR12022036","since":"1939-03-01"} -->
+
+§ 505. (1) Eine Änderung in den Personen der Mitreeder ist ohne Einfluß auf den Fortbestand der Reederei.
+(2) Stirbt ein Mitreeder oder wird der Konkurs über das Vermögen eines Mitreeders eröffnet, so hat dies die Auflösung der Reederei nicht zur Folge.
+(3) Eine Aufkündigung von seiten eines Mitreeders oder eine Ausschließung eines Mitreeders findet nicht statt.
+
+## § 506
+<!-- {"label":"§ 506","id":"NOR12022037","since":"1939-03-01"} -->
+
+§ 506. (1) Die Auflösung der Reederei kann durch Stimmenmehrheit beschlossen werden. Der Beschluß, das Schiff zu veräußern, steht dem Beschlusse der Auflösung gleich.
+(2) Ist die Auflösung der Reederei oder die Veräußerung des Schiffes beschlossen, so muß das Schiff öffentlich verkauft werden. Der Verkauf kann nur geschehen, wenn das Schiff zu einer Reise nicht verfrachtet ist und sich in dem Heimatshafen oder in einem inländischen Hafen befindet. Ist jedoch das Schiff als reparaturunfähig oder reparaturunwürdig kondemniert (§ 479), so kann der Verkauf, auch wenn das Schiff verfrachtet ist, und selbst im Ausland erfolgen. Soll von diesen Vorschriften abgewichen werden, so ist die Zustimmung aller Mitreeder erforderlich.
+
+## § 507
+<!-- {"label":"§ 507","id":"NOR12022038","since":"1939-03-01"} -->
+
+§ 507. (1) Die Mitreeder als solche haften Dritten, wenn ihre persönliche Haftung eintritt, nur nach dem Verhältnisse der Größe ihrer Schiffsparten.
+(2) Ist eine Schiffspart veräußert, so haften für die in der Zeit zwischen der Veräußerung und der im § 504 erwähnten Anzeige etwa begründeten persönlichen Verbindlichkeiten rücksichtlich dieser Schiffspart sowohl der Veräußerer als der Erwerber.
+
+## § 508
+<!-- {"label":"§ 508","id":"NOR12022039","since":"1939-03-01"} -->
+
+§ 508. (1) Die Mitreeder als solche können wegen eines jeden Anspruchs, ohne Unterschied, ob dieser von einem Mitreeder oder von einem Dritten erhoben wird, vor dem Gerichte des Heimatshafens (§ 480) belangt werden.
+(2) Diese Vorschrift kommt auch dann zur Anwendung, wenn die Klage nur gegen einen Mitreeder oder gegen einige Mitreeder gerichtet wird.
+
+## § 509
+<!-- {"label":"§ 509","id":"NOR12022040","since":"1939-03-01"} -->
+
+§ 509. (1) Auf die Vereinigung zweier oder mehrerer Personen, ein Schiff für gemeinschaftliche Rechnung zu erbauen und zur Seefahrt zu verwenden, finden die Vorschriften der §§ 490, 491, 500, 505 sowie des § 507, Abs. 1, und, sobald das Schiff vollendet und von dem Erbauer abgeliefert ist, außerdem die Vorschriften der §§ 503, 504, 506 sowie des § 507, Abs. 2, Anwendung; die Vorschrift des § 500 gilt auch für die Baukosten.
+(2) Ein Korrespondentreeder (§ 492) kann schon vor der Vollendung des Schiffes bestellt werden; er hat in diesem Falle sogleich nach seiner Bestellung in bezug auf den künftigen Reedereibetrieb die Rechte und Pflichten eines Korrespondentreeders.
+
+## § 510
+<!-- {"label":"§ 510","id":"NOR12022041","since":"1939-03-01"} -->
+
+§ 510. (1) Wer ein ihm nicht gehöriges Schiff zum Erwerbe durch die Seefahrt für seine Rechnung verwendet und es entweder selbst führt oder die Führung einem Schiffer anvertraut, wird im Verhältnisse zu Dritten als der Reeder angesehen.
+(2) Der Eigentümer kann denjenigen, welcher aus der Verwendung einen Anspruch als Schiffsgläubiger herleitet, an der Durchführung des Anspruchs nicht hindern, es sei denn, daß die Verwendung ihm gegenüber eine widerrechtliche und der Gläubiger nicht in gutem Glauben war.
 
 ## § 511
 <!-- {"label":"§ 511","id":"NOR12022042","since":"1939-03-01"} -->
@@ -1957,6 +2394,146 @@ In allen diesen Fällen berechtigt jedoch die Verfügung von hoher Hand nur dann
 <!-- {"label":"§ 678","id":"NOR12022215","since":"1939-03-01"} -->
 
 § 678. Die auf das Auswanderungswesen sich beziehenden Landesgesetze werden, auch soweit sie privatrechtliche Vorschriften enthalten, durch die Vorschriften dieses Abschnitts nicht berührt.
+
+## § 679
+<!-- {"label":"§ 679","id":"NOR12022216","since":"1939-03-01"} -->
+
+**Sechster Abschnitt.**
+**Bodmerei.**
+§ 679. Bodmerei im Sinne dieses Gesetzbuchs ist ein Darlehensgeschäft, welches von dem Schiffer als solchem kraft der in diesem Gesetzbuch ihm erteilten Befugnisse unter Zusicherung einer Prämie und unter Verpfändung von Schiff, Fracht und Ladung oder von einem oder mehreren dieser Gegenstände in der Art eingegangen wird, daß der Gläubiger wegen seiner Ansprüche nur an die verpfändeten (verbodmeten) Gegenstände nach der Ankunft des Schiffes an dem Orte sich halten kann, wo die Reise enden soll, für welche das Geschäft eingegangen ist (Bodmereireise).
+
+## § 680
+<!-- {"label":"§ 680","id":"NOR12022217","since":"1939-03-01"} -->
+
+§ 680. (1) Bodmerei kann von dem Schiffer nur in folgenden Fällen eingegangen werden:
+- 1. während sich das Schiff außerhalb des Heimatshafens befindet, zum Zwecke der Ausführung der Reise nach Maßgabe der §§ 528, 538 bis 540, 542;
+- 2. während der Reise im alleinigen Interesse der Ladungsbeteiligten zum Zwecke der Erhaltung und Weiterbeförderung der Ladung nach Maßgabe der §§ 535, 542, 632.
+(2) Im Falle des Abs. 1, Nr. 2, kann der Schiffer die Ladung allein verbodmen, in allen übrigen Fällen kann er zwar das Schiff oder die Fracht allein, die Ladung aber nur zusammen mit dem Schiffe und der Fracht verbodmen.
+(3) In der Verbodmung des Schiffes ohne Erwähnung der Fracht ist die Verbodmung der Fracht nicht enthalten. Werden aber Schiff und Ladung verbodmet, so gilt die Fracht als mitverbodmet.
+(4) Die Verbodmung der Fracht ist zulässig, solange diese der Seegefahr noch nicht entzogen ist.
+(5) Auch die Fracht desjenigen Teiles der Reise, welcher noch nicht angetreten ist, kann verbodmet werden.
+
+## § 681
+<!-- {"label":"§ 681","id":"NOR12022218","since":"1939-03-01"} -->
+
+§ 681. (1) Die Höhe der Bodmereiprämie ist ohne Beschränkung dem Übereinkommen der Parteien überlassen.
+(2) Die Prämie umfaßt in Ermangelung einer entgegenstehenden Vereinbarung auch die Zinsen.
+
+## § 682
+<!-- {"label":"§ 682","id":"NOR12022219","since":"1939-03-01"} -->
+
+§ 682. Über die Verbodmung muß von dem Schiffer ein Bodmereibrief ausgestellt werden. Ist dies nicht geschehen, so hat der Gläubiger diejenigen Rechte, welche ihm zustehen würden, wenn der Schiffer zur Befriedigung des Bedürfnisses ein einfaches Kreditgeschäft eingegangen wäre.
+
+## § 683
+<!-- {"label":"§ 683","id":"NOR12022220","since":"1939-03-01"} -->
+
+§ 683. (1) Der Bodmereigeber kann verlangen, daß der Bodmereibrief enthält:
+- 1. den Namen des Bodmereigläubigers;
+- 2. den Kapitalbetrag der Bodmereischuld;
+- 3. den Betrag der Bodmereiprämie oder den Gesamtbetrag der dem Gläubiger zu zahlenden Summe;
+- 4. die Bezeichnung der verbodmeten Gegenstände;
+- 5. die Bezeichnung des Schiffes und des Schiffers;
+- 6. die Bodmereireise;
+- 7. die Zeit, zu welcher die Bodmereischuld gezahlt werden soll;
+- 8. den Ort, wo die Zahlung erfolgen soll;
+- 9. die Bezeichnung der Urkunde im Texte als Bodmereibrief oder die Erklärung, daß die Schuld als Bodmereischuld eingegangen ist, oder eine andere das Wesen der Bodmerei genügend bezeichnende Erklärung;
+- 10. die Umstände, welche die Eingehung der Bodmerei notwendig gemacht haben;
+- 11. den Tag und den Ort der Ausstellung;
+- 12. die Unterschrift des Schiffers.
+(2) Die Unterschrift des Schiffers ist auf Verlangen in öffentlich beglaubigter Form zu erteilen.
+
+## § 684
+<!-- {"label":"§ 684","id":"NOR12022221","since":"1939-03-01"} -->
+
+§ 684. Auf Verlangen des Bodmereigebers ist der Bodmereibrief, sofern nicht das Gegenteil vereinbart ist, an die Order des Gläubigers oder lediglich an Order zu stellen. Im letzteren Falle ist unter der Order die Order des Bodmereigebers zu verstehen.
+
+## § 685
+<!-- {"label":"§ 685","id":"NOR12022222","since":"1939-03-01"} -->
+
+§ 685. Ist vor der Ausstellung des Bodmereibriefs die Notwendigkeit der Eingehung des Geschäfts von dem deutschen Konsul und in dessen Ermangelung von dem Gericht oder der sonst zuständigen Behörde des Ortes der Ausstellung, sofern es aber auch an einer solchen fehlt, von den Schiffsoffizieren urkundlich bezeugt, so wird angenommen, daß der Schiffer zur Eingehung des Geschäfts in dem vorliegenden Umfange befugt gewesen sei. Es findet jedoch der Gegenbeweis statt.
+
+## § 686
+<!-- {"label":"§ 686","id":"NOR12022223","since":"1939-03-01"} -->
+
+§ 686. (1) Der Bodmereigeber kann die Ausstellung des Bodmereibriefs in mehreren Exemplaren verlangen.
+(2) Werden mehrere Exemplare ausgestellt, so ist in jedem Exemplar anzugeben, wieviele erteilt sind.
+(3) Der Einwand, daß der Schiffer zur Eingehung des Geschäfts überhaupt oder in dem vorliegenden Umfange nicht befugt gewesen sei, ist auch gegen den Indossatar zulässig.
+
+## § 687
+<!-- {"label":"§ 687","id":"NOR12022224","since":"1939-03-01"} -->
+
+§ 687. (1) Die Bodmereischuld ist, sofern nicht in dem Bodmereibriefe selbst eine andere Bestimmung getroffen ist, in dem Bestimmungshafen der Bodmereireise und am achten Tage nach der Ankunft des Schiffes in diesem Hafen zu zahlen.
+(2) Von dem Zahlungstag an laufen Zinsen von der ganzen Bodmereischuld einschließlich der Prämie. Diese Vorschrift findet keine Anwendung, wenn die Prämie nach Zeit bedungen ist; die Zeitprämie läuft aber bis zur Zahlung des Bodmereikapitals.
+
+## § 688
+<!-- {"label":"§ 688","id":"NOR12022225","since":"1939-03-01"} -->
+
+§ 688. (1) Zur Zahlungszeit kann die Zahlung der Bodmereischuld dem legitimierten Inhaber auch nur eines Exemplars des Bodmereibriefs nicht verweigert werden.
+(2) Die Zahlung kann nur gegen Rückgabe dieses Exemplars verlangt werden, auf welchem über die Zahlung zu quittieren ist.
+
+## § 689
+<!-- {"label":"§ 689","id":"NOR12022226","since":"1939-03-01"} -->
+
+§ 689. (1) Melden sich mehrere legitimierte Bodmereibriefsinhaber, so sind sie sämtlich zurückzuweisen, die Gelder, wenn die verbodmeten Gegenstände befreit werden sollen, öffentlich oder, falls dies nicht tunlich ist, sonst in sicherer Weise zu hinterlegen und die Bodmereibriefsinhaber, die sich gemeldet haben, unter Angabe der Gründe des Verfahrens hievon zu benachrichtigen.
+(2) Kann eine öffentliche Hinterlegung nicht erfolgen, so ist der Hinterleger befugt, über sein Verfahren und dessen Gründe eine öffentliche Urkunde errichten zu lassen und die daraus entstehenden Kosten von der Bodmereischuld abzuziehen.
+
+## § 690
+<!-- {"label":"§ 690","id":"NOR12022227","since":"1939-03-01"} -->
+
+§ 690. (1) Dem Bodmereigläubiger fällt weder die große noch die besondere Haverei zur Last.
+(2) Soweit jedoch die verbodmeten Gegenstände durch große oder besondere Haverei zur Befriedigung des Bodmereigläubigers unzureichend werden, hat er den hieraus entstehenden Nachteil zu tragen.
+
+## § 691
+<!-- {"label":"§ 691","id":"NOR12022228","since":"1939-03-01"} -->
+
+§ 691. (1) Jeder der verbodmeten Gegenstände haftet dem Bodmereigläubiger für die ganze Bodmereischuld.
+(2) Sobald das Schiff im Bestimmungshafen der Bodmereireise angekommen ist, kann der Gläubiger die verbodmeten Gegenstände mit Arrest belegen lassen; zur Anordnung des Arrestes ist nicht erforderlich, daß ein Arrestgrund glaubhaft gemacht wird.
+
+## § 692
+<!-- {"label":"§ 692","id":"NOR12022229","since":"1939-03-01"} -->
+
+§ 692. (1) Der Schiffer hat für die Verwahrung und Erhaltung der verbodmeten Gegenstände zu sorgen; er darf ohne dringende Gründe keine Handlung vornehmen, durch welche die Gefahr für den Bodmereigeber eine größere oder eine andere wird, als dieser bei dem Abschlusse des Vertrags voraussetzen mußte.
+(2) Handelt der Schiffer diesen Vorschriften zuwider, so ist er dem Bodmereigläubiger für den daraus entstehenden Schaden verantwortlich (§ 512).
+
+## § 693
+<!-- {"label":"§ 693","id":"NOR12022230","since":"1939-03-01"} -->
+
+§ 693. Verändert der Schiffer willkürlich die Bodmereireise oder weicht er von dem ihr entsprechenden Wege willkürlich ab oder setzt er nach ihrer Beendigung die verbodmeten Gegenstände von neuem einer Seegefahr aus, ohne daß das Interesse des Gläubigers es gebietet, so haftet er dem Gläubiger für die Bodmereischuld insoweit persönlich, als dieser aus den verbodmeten Gegenständen seine Befriedigung nicht erhält, es sei denn, daß die unterbliebene Befriedigung durch die Veränderung der Reise oder die Abweichung oder die neue Seegefahr nicht verursacht ist.
+
+## § 694
+<!-- {"label":"§ 694","id":"NOR12022231","since":"1939-03-01"} -->
+
+§ 694. (1) Der Schiffer darf die verbodmete Ladung vor der Befriedigung oder Sicherstellung des Gläubigers weder ganz noch teilweise ausliefern, widrigenfalls er dem Gläubiger für die Bodmereischuld insoweit persönlich verpflichtet wird, als dieser aus den ausgelieferten Gütern zur Zeit der Auslieferung hätte befriedigt werden können.
+(2) Es wird vermutet, daß der Gläubiger seine vollständige Befriedigung hätte erlangen können.
+
+## § 695
+<!-- {"label":"§ 695","id":"NOR12022232","since":"1939-03-01"} -->
+
+§ 695. Hat der Reeder in den Fällen der §§ 692 bis 694 die Handlungsweise des Schiffers angeordnet, so kommen die Vorschriften des § 512, Abs. 2, 3, zur Anwendung.
+
+## § 696
+<!-- {"label":"§ 696","id":"NOR12022233","since":"1939-03-01"} -->
+
+§ 696. (1) Wird zur Zahlungszeit die Bodmereischuld nicht bezahlt, so kann sich der Gläubiger aus den verbodmeten Gegenständen befriedigen. Die Befriedigung erfolgt nach den für die Zwangsvollstreckung geltenden Vorschriften.
+(2) In Ansehung des Schiffes und der Fracht ist die Klage gegen den Schiffer oder den Reeder zu richten; das gegen den Schiffer ergangene Urteil ist auch gegenüber dem Reeder wirksam. In Ansehung der Ladung ist die Klage vor der Auslieferung gegen den Schiffer zu richten.
+(3) Zum Nachteil eines dritten Erwerbers, der den Besitz der verbodmeten Ladung in gutem Glauben erlangt hat, kann der Gläubiger von seinen Rechten keinen Gebrauch machen.
+
+## § 697
+<!-- {"label":"§ 697","id":"NOR12022234","since":"1939-03-01"} -->
+
+§ 697. Der Empfänger, dem bei der Annahme der verbodmeten Güter bekannt ist, daß auf ihnen eine Bodmereischuld haftet, wird dem Gläubiger für die Schuld bis zum dem Werte, welchen die Güter zur Zeit ihrer Auslieferung haben, insoweit persönlich verpflichtet, als der Gläubiger, falls die Auslieferung nicht erfolgt wäre, aus den Gütern hätte befriedigt werden können.
+
+## § 698
+<!-- {"label":"§ 698","id":"NOR12022235","since":"1939-03-01"} -->
+
+§ 698. (1) Wird vor dem Antritte der Bodmereireise die Unternehmung aufgegeben, so ist der Gläubiger befugt, die sofortige Bezahlung der Bodmereischuld an dem Orte zu verlangen, an welchem die Bodmerei eingegangen ist; er muß sich jedoch eine verhältnismäßige Herabsetzung der Prämie gefallen lassen; bei der Herabsetzung ist vorzugsweise das Verhältnis der bestandenen zu der übernommenen Gefahr maßgebend.
+(2) Wird die Bodmereireise in einem anderen als in ihrem Bestimmungshafen beendet, so ist die Bodmereischuld ohne einen Abzug von der Prämie in diesem anderen Hafen nach dem Ablaufe der vertragsmäßigen und in deren Ermangelung der achttägigen Zahlungsfrist (§ 687) zu zahlen. Die Zahlungsfrist wird von dem Tage der endgültigen Einstellung der Reise berechnet.
+(3) Soweit sich nicht aus den Vorschriften der Abs. 1, 2, ein anderes ergibt, kommen auch in diesen Fällen die Vorschriften der §§ 688 bis 697 zur Anwendung.
+
+## § 699
+<!-- {"label":"§ 699","id":"NOR12022236","since":"1939-03-01"} -->
+
+§ 699. Die Anwendung der Vorschriften dieses Abschnitts wird dadurch nicht ausgeschlossen, daß der Schiffer zugleich Miteigentümer oder Alleineigentümer des Schiffes oder der Ladung oder beider ist oder daß er auf Grund einer besonderen Anweisung der Beteiligten die Bodmerei eingegangen ist.
 
 ## § 700
 <!-- {"label":"§ 700","id":"NOR12022237","since":"1939-03-01"} -->
