@@ -229,7 +229,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (8) Auf den im Abs. 6 genannten Beamten sind die §§ 2 und 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, so anzuwenden, als würde er für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
 (9) Die Abs. 5 bis 8 sind auf einen Beamten, der Abgeordneter eines Landtages ist nur dann anzuwenden, wenn gemäß Art. 95 Abs. 4 B-VG durch Landesverfassungsgesetz eine dem Art. 59a B-VG entsprechende Regelung getroffen wurde.
 (10) Der Monatsbezug des Beamten, dessen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt worden ist, gebührt im halben Ausmaß. Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Wochendienstzeit herabgesetzt worden ist.
-(11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5, § 59b, § 60 Abs. 8 oder § 60a anzuwenden sind, bleiben vom Abs. 10 unberührt.
+(11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5, § 59b, § 60 Abs. 8 oder § 60a anzuwenden sind, bleiben vom Abs. 10 unberührt. Die Dienstzulage nach § 49a entfällt abweichend vom Abs. 10 erster Satz für die Dauer der Herabsetzung der Wochendienstzeit zur Gänze.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12095213","since":"1966-07-13","amended_by":"BGBl. Nr. 109/1966"} -->
@@ -975,6 +975,34 @@ Universitätsprofessor zurückgelegt hätte.
 Vorrückung
 § 49. Ein Universitäts(Hochschul)assistent, der die Lehrbefugnis als Universitätsdozent oder eine gleichzuhaltende künstlerische oder praktische Eignung nicht besitzt, kann nur innerhalb der ersten 12 Jahre seiner Dienstzeit vorrücken. Die Zeit einer nach dieser Bestimmung eingetretenen Hemmung der Vorrückung ist mit Wirkung von dem Tag anzurechnen, an dem der Universitäts(Hochschul)assistent die Lehrbefugnis erwirbt.
 
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR12103564","since":"1988-09-01","amended_by":"BGBl. Nr. 602/1988"} -->
+
+Dienstzulage (Forschungszulage)
+§ 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 75 vH der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Ansprüche nach § 48 Abs. 2 werden durch Abs. 1 nicht berührt.
+(3) Die Dienstzulage (Forschungszulage) beträgt in Hundertsätzen
+des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der
+Allgemeinen Verwaltung für
+1. Ordentliche Universitäts(Hochschul)professoren sowie
+Außerordentliche Universitätsprofessoren gemäß
+§ 154 Z 1 lit. a und b und Z 2 lit. a BDG 1979 ...... 20,0 vH,
+2. Universitäts(Hochschul)assistenten gemäß § 154 Z 1
+lit. c und d und Z 2 lit. b und c BDG 1979 .......... 12,5 vH.
+
+## § 49b
+<!-- {"label":"§ 49b","id":"NOR12103565","since":"1988-09-01","amended_by":"BGBl. Nr. 602/1988"} -->
+
+Aufwandsentschädigung
+§ 49b. Dem Hochschullehrer gebührt eine Aufwandsentschädigung. Sie
+beträgt in Hundertsätzen des Gehaltes der Gehaltsstufe 2 der
+Dienstklasse V der Beamten der Allgemeinen Verwaltung für
+1. Ordentliche Universitäts(Hochschul)professoren sowie
+Außerordentliche Universitätsprofessoren gemäß § 154
+Z 1 lit. a und b und Z 2 lit. a BDG 1979 ............ 4,00 vH,
+2. Universitäts(Hochschul)assistenten gemäß § 154 Z 1
+lit. c und d und Z 2 lit. b und c BDG 1979 .......... 3,50 vH.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12103490","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
@@ -1319,7 +1347,8 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 687 S,
 - 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 1 043 S,
 - 3. an geteilten einklassigen Volksschulen (Sonderschulen) 1 431 S.
-(2) Lehrern an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt für die Dauer dieser Verwendung eine Dienstzulage von 687 S.
+(2) Lehrern an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung eine Dienstzulage von 687 S.
+(2a) Lehrern im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 2 auf sie nicht anzuwenden ist, eine Dienstzulage von 150 S.
 (3) Lehrern an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten haben oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage von 1 043 S; § 58 Abs. 7 gilt sinngemäß.
 (4) Eine Dienstzulage gebührt
 - 1. Klassenlehrern der Verwendungsgruppe L 2a 1 an Volksschulen, die mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2a 1, die als Besuchsschullehrer an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Religionsunterrichts betraut sind,
@@ -1328,24 +1357,26 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
   - a) an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts im Umfang des Unterrichts an Übungsschulen betraut sind,
   - b) als Übungsschullehrer an Pädagogischen Akademien oder als Religionslehrer an Übungsschulen der Religionspädagogischen Akademien verwendet werden,
   - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind,
-- 4. Lehrern der Verwendungsgruppen
+- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen oder Polytechnischen Lehrgängen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in den im Rahmen der Hauptschullehrer-Ausbildung vorgesehenenen Gegenständen 'Werkerziehung/Textiler Bereich' und 'Hauswirtschaft' im Umfang des Unterrichts an Übungsschulen betraut sind,
+- 5. Lehrern der Verwendungsgruppen
   - a) L 3,
   - b) L 2b 1 und
   - c) L 2a 1,
 die an Volks- oder Hauptschulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in einer Fremdsprache im Umfang des Unterrichts an Übungsschulen betraut sind oder
-- 5. Lehrern der Verwendungsgruppen
+- 6. Lehrern der Verwendungsgruppen
   - a) L 3 und
   - b) L 2b 1,
-die an allgemeinbildenden Pflichtschulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts als Lehrer für Werkerziehung (für Schüler der Bildungsanstalt für Arbeitslehrerinnen) oder als Religionslehrer (für Studierende der Religionspädagogischen Akademien) betraut sind.
+die an allgemeinbildenden Pflichtschulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts als Religionslehrer (für Studierende der Religionspädagogischen Akademien) betraut sind.
 (5) Die Dienstzulage gemäß Abs. 4 beträgt,
 - 1. wenn der Unterricht im Umfang des Unterrichts an Übungsschulen erteilt wird,
   - a) im Falle des Abs. 4 Z 1 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 in der gleichen Gehaltsstufe,
   - b) im Falle des Abs. 4 Z 2 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2b 2 in der gleichen Gehaltsstufe,
   - c) im Falle des Abs. 4 Z 3 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Lehrer gebühren würde, wenn er zum Lehrer der Verwendungsgruppe L 1 ernannt worden wäre, mindestens jedoch 825 S,
-  - d) in den Fällen des Abs. 4 Z 4 und 5 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das dem Lehrer gebühren würde, wenn er
-    - aa) im Falle des Abs. 4 Z 4 lit. a und des Abs. 4 Z 5 lit. a zum Lehrer der Verwendungsgruppe L 2b 1 ernannt worden wäre,
-    - bb) im Falle des Abs. 4 Z 4 lit. b und des Abs. 4 Z 5 lit. b zum Lehrer der Verwendungsgruppe L 2a 1 ernannt worden wäre,
-    - cc) im Falle des Abs. 4 Z 4 lit. c zum Lehrer der Verwendungsgruppe L 2a 2 ernannt worden wäre,
+  - d) in den Fällen des Abs. 4 Z 4 bis 6 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das dem Lehrer gebühren würde, wenn er
+    - aa) im Falle des Abs. 4 Z 5
+lit. a und des Abs. 4 Z 6 lit. a zum Lehrer der Verwendungsgruppe L 2b 1 ernannt worden wäre,
+    - bb) im Falle des Abs. 4 Z 4, des Abs. 4 Z 5 lit. b und des Abs. 4 Z 6 lit. b zum Lehrer der Verwendungsgruppe L 2a 1 ernannt worden wäre,
+    - cc) im Falle des Abs. 4 Z 5 lit. c zum Lehrer der Verwendungsgruppe L 2a 2 ernannt worden wäre,
 - 2. wenn der Unterricht im halben Umfang des Unterrichts an einer Übungsschule erteilt wird, die Hälfte des sich gemäß Z 1 ergebenden Betrages.
 (6) Die Dienstzulagen nach den Abs. 1 bis 5 und nach § 59b sind ruhegenußfähig, wenn der Lehrer
 - 1. in den letzten drei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand in einer den Anspruch auf diese Dienstzulage begründenden Verwendung gestanden ist oder
@@ -2525,34 +2556,10 @@ stufe
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161488","since":"1988-09-01"} -->
 
-Artikel IV
-(Anm.: Zu § 48 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Einem Universitäts(Hochschul)assistenten, der sich vor dem 1. Jänner 1978 im Dienststand befunden hat, gebührt zu seinem Gehalt gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 eine ruhegnußfähige Ergänzungszulage auf den jeweiligen Gehalt der entsprechenden Gehaltsstufe des Gehaltes gemäß Abs. 3.
-(2) Einem Universitäts(Hochschul)assistenten, der vor dem 1. Jänner 1978 im Bezug einer Verwendungszulage gemäß § 30a Abs. 1 Z 2 des Gehaltsgesetzes 1956 im Zusammenhang mit § 48 Abs. 8 des Gehaltsgesetzes 1956 in der bis zum 31. Dezember 1977 geltenden Fassung stand, gebührt ab 1. Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs. 1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß § 48 Abs. 2 des Gehaltsgesetzes 1956 und der ihm vor dem 1. Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1. Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs. 3 heranzuziehen.
-(3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
----------------------------------------------------------------------
-Gehaltsstufe Schilling
----------------------------------------------------------------------
-2 16 091
-3 16 091
-4 16 091
-5 16 091
-6 17 276
-7 19 636
-8 20 820
-9 22 003
-10 23 182
-11 24 367
-12 25 548
-13 26 731
-14 27 913
-15 29 094
-16 29 611
-17 30 123
-18 1. und 30 636
-2. Jahr
-18 ab 3. Jahr 31 150
-(4) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 602/1988, zu §§ 49a und 49b, BGBl. Nr. 54/1956)**
+(1) Bei Hochschullehrern, Vertragsassistenten und Mitarbeitern im Lehrbetrieb sind Nebengebühren nach den Verordnungen BGBl. Nr. 267/1973 und BGBl. Nr. 268/1973, letztere in der Fassung der Verordnung BGBl. Nr. 192/1975, die für Zeiträume nach dem 31. August 1988 ausbezahlt worden sind, auf die nach den §§ 49a und 49b des Gehaltsgesetzes 1956, nach den §§ 54a und 54b des Vertragsbedienstetengesetzes 1948 und nach Art. III gebührenden Dienstzulagen (Forschungszulagen) und Aufwandsentschädigungen anzurechnen.
+(2) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, die für Zeiträume vor dem 1. September 1988 erworben worden sind, bleiben unberührt.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161352","since":"1983-09-01"} -->
