@@ -88,7 +88,7 @@ Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre A
 (4) Österreichische Staatsbürgerinnen können freiwillig Dienst im Bundesheer als Soldatinnen leisten und haben das Recht, diesen Dienst zu beenden.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12015120","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 10","id":"NOR12017351","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -116,7 +116,7 @@ Vermessungswesen;
 Angelegenheiten der Bundestheater mit Ausnahme der Bauangelegenheiten; Denkmalschutz; Angelegenheiten des Kultus;
 Volkszählungswesen sowie - unter Wahrung der Rechte der Länder, im eigenen Land jegliche Statistik zu betreiben - sonstige Statistik, soweit sie nicht nur den Interessen eines einzelnen Landes dient;
 Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die nach ihren Zwecken über den Interessenbereich eines Landes hinausgehen und nicht schon bisher von den Ländern autonom verwaltet wurden;
-- 14. Organisation und Führung der Bundespolizei und der Bundesgendarmerie; Regelung der Errichtung und der Organisierung sonstiger Wachkörper, einschließlich ihrer Bewaffnung und des Rechtes zum Waffengebrauch;
+- 14. Organisation und Führung der Bundespolizei und der Bundesgendarmerie; Regelung der Errichtung und der Organisierung sonstiger Wachkörper mit Ausnahme der Gemeindewachkörper; Regelung der Bewaffnung der Wachkörper und des Rechtes zum Waffengebrauch;
 - 15. militärische Angelegenheiten; Kriegsschadenangelegenheiten und Fürsorge für Kriegsteilnehmer und deren Hinterbliebene; Fürsorge für Kriegsgräber; aus Anlaß eines Krieges oder im Gefolge eines solchen zur Sicherung der einheitlichen Führung der Wirtschaft notwendig erscheinende Maßnahmen, insbesondere auch hinsichtlich der Versorgung der Bevölkerung mit Bedarfsgegenständen;
 - 16. Einrichtung der Bundesbehörden und sonstigen Bundesämter;
 Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
@@ -224,12 +224,12 @@ In den auf Grund der Bestimmungen unter lit.b ergehenden Bundesgesetzen kann die
 (8) In den Angelegenheiten gemäß Abs.4 können Bundesgesetze vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12010546","since":"1983-07-01","amended_by":"BGBl. Nr. 175/1983"} -->
+<!-- {"label":"Art. 15","id":"NOR12017352","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Artikel 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
-(3) Die landesgesetzlichen Bestimmungen in den Angelegenheiten des Theater- und Kinowesens sowie der öffentlichen Schaustellungen, Darbietungen und Belustigungen haben für den örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden wenigstens die Überwachung der Veranstaltungen, soweit sie sich nicht auf betriebstechnische, bau- und feuerpolizeiliche Rücksichten erstreckt, und die Mitwirkung in erster Instanz bei Verleihung von Berechtigungen, die in solchen Gesetzen vorgesehen werden, zu übertragen.
-(4) Inwieweit Bundespolizeibehörden in ihrem örtlichen Wirkungsbereich auf dem Gebiete der Straßenpolizei mit Ausnahme der örtlichen Straßenpolizei (Artikel 118 Absatz 3 Z. 4) und auf dem Gebiete der Strom- und Schiffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
+(3) Die landesgesetzlichen Bestimmungen in den Angelegenheiten des Theater- und Kinowesens sowie der öffentlichen Schaustellungen, Darbietungen und Belustigungen haben für den örtlichen Wirkungsbereich von Bundespolizeidirektionen diesen Behörden wenigstens die Überwachung der Veranstaltungen, soweit sie sich nicht auf betriebstechnische, bau- und feuerpolizeiliche Rücksichten erstreckt, und die Mitwirkung in erster Instanz bei Verleihung von Berechtigungen, die in solchen Gesetzen vorgesehen werden, zu übertragen.
+(4) Inwieweit Bundespolizeidirektionen in ihrem örtlichen Wirkungsbereich auf dem Gebiete der Straßenpolizei mit Ausnahme der örtlichen Straßenpolizei (Artikel 118 Absatz 3 Z 4) und auf dem Gebiete der Strom- und Schiffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
 (5) Soweit Akte der Vollziehung in Bausachen bundeseigene Gebäude betreffen, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der kasernenmäßigen Unterbringung von Heeresangehörigen oder sonstigen Bundesbediensteten dienen, fallen diese Akte der Vollziehung in die mittelbare Bundesverwaltung; der Instanzenzug endet beim Landeshauptmann. Die Bestimmung der Baulinie und des Niveaus fällt jedoch auch in diesen Fällen in die Vollziehung des Landes.
 (6) Soweit dem Bund bloß die Gesetzgebung über die Grundsätze vorbehalten ist, obliegt innerhalb des bundesgesetzlich festgelegten Rahmens die nähere Ausführung der Landesgesetzgebung. Das Bundesgesetz kann für die Erlassung der Ausführungsgesetze eine Frist bestimmen, die ohne Zustimmung des Bundesrates nicht kürzer als sechs Monate und nicht länger als ein Jahr sein darf. Wird diese Frist von einem Land nicht eingehalten, so geht die Zuständigkeit zur Erlassung des Ausführungsgesetzes für dieses Land auf den Bund über. Sobald das Land das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft. Sind vom Bundesgesetzgeber keine Grundsätze aufgestellt, so kann die Landesgesetzgebung solche Angelegenheiten frei regeln. Sobald der Bund Grundsätze aufgestellt hat, sind die landesgesetzlichen Bestimmungen binnen der bundesgesetzlich zu bestimmenden Frist dem Grundsatzgesetz anzupassen.
 (7) Wenn ein Akt der Vollziehung eines Landes in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 für mehrere Länder wirksam werden soll, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von sechs Monaten seit dem Anfall der Rechtssache erlassen, geht die Zuständigkeit zu einem solchen Akt auf Antrag eines Landes oder einer an der Sache beteiligten Partei an den zuständigen Bundesminister über. Das Nähere können die nach den Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 ergehenden Bundesgesetze regeln.
@@ -260,7 +260,7 @@ Artikel 16. (1) Die Länder können in Angelegenheiten, die in ihren selbständi
 Artikel 17. Durch die Bestimmungen der Artikel 10 bis 15 über die Zuständigkeit in Gesetzgebung und Vollziehung wird die Stellung des Bundes und der Länder als Träger von Privatrechten in keiner Weise berührt.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR40024395","since":"1997-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 18","id":"NOR40024396","since":"1999-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 18. (1) Die gesamte staatliche Verwaltung darf nur auf Grund der Gesetze ausgeübt werden.
 (2) Jede Verwaltungsbehörde kann auf Grund der Gesetze innerhalb ihres Wirkungsbereiches Verordnungen erlassen.
@@ -283,7 +283,7 @@ Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder
 (4) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird. Die näheren Regelungen sind hinsichtlich der Organe des Bundes sowie der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung in Gesetzgebung und Vollziehung Bundessache, hinsichtlich der Organe der Länder und Gemeinden sowie der durch die Landesgesetzgebung zu regelnden Selbstverwaltung in der Grundsatzgesetzgebung Bundessache, in der Ausführungsgesetzgebung und in der Vollziehung Landessache.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12015122","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 21","id":"NOR40024398","since":"1999-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Bediensteten der Länder, der Gemeinden und der Gemeindeverbände, soweit für alle diese Angelegenheiten im Absatz 2 und Artikel 14 Absatz 2 und Absatz 3 lit. d nicht anderes bestimmt ist. Die in den Angelegenheiten des Dienstrechtes erlassenen Gesetze und Verordnungen der Länder dürfen von den das Dienstrecht regelnden Gesetzen und Verordnungen des Bundes nicht in einem Ausmaß abweichen, daß der gemäß Absatz 4 vorgesehene Wechsel des Dienstes wesentlich behindert wird.
 (2) In den nach Abs. 1 auf dem Gebiete des Dienstvertragsrechtes ergehenden Landesgesetzen dürfen nur Regelungen über die Begründung und Auflösung des Dienstverhältnisses sowie über die sich aus diesem ergebenden Rechte und Pflichten getroffen werden. Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Arbeitnehmerschutzes der Bediensteten (Abs. 1) und der Personalvertretung der Bediensteten der Länder, soweit die Bediensteten nicht in Betrieben tätig sind. Soweit nach diesem Absatz nicht die Zuständigkeit der Länder gegeben ist, fallen die genannten Angelegenheiten in die Zuständigkeit des Bundes.
@@ -461,10 +461,10 @@ Artikel 36. (1) Im Vorsitz des Bundesrates wechseln die Länder halbjährlich in
 (4) Die Landeshauptmänner sind berechtigt, an allen Verhandlungen des Bundesrates teilzunehmen. Sie haben nach den näheren Bestimmungen der Geschäftsordnung des Bundesrates das Recht, auf ihr Verlangen jedesmal zu Angelegenheiten ihres Landes gehört zu werden.
 
 ## Art. 37
-<!-- {"label":"Art. 37","id":"NOR12010776","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 37","id":"NOR12017355","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel37. (1) Zu einem Beschluß des Bundesrates ist, soweit in diesem Gesetz nicht anders bestimmt ist oder in der Geschäftsordnung des Bundesrates für einzelne Angelegenheiten nicht anders festgelegt ist, die Anwesenheit von mindestens einem Drittel der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
-(2) Der Bundesrat gibt sich seine Geschäftsordnung durch den Beschluß. Dieser Beschluß kann nur bei Anwesenheit der Hälfte der Mitglieder mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen gefaßt werden. In der Geschäftsordnung können auch über den inneren Bereich des Bundesrates hinauswirkende Bestimmungen getroffen werden, sofern dies für die Regelung der Geschäftsbehandlung im Bundesrat erforderlich ist. Der Geschäftsordnung kommt die Wirkung eines Bundesgesetzes zu; sie ist durch den Bundeskanzler im Bundesgesetzblatt kundzumachen.
+(2) Der Bundesrat gibt sich seine Geschäftsordnung durch Beschluß. Dieser Beschluß kann nur bei Anwesenheit der Hälfte der Mitglieder mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen gefaßt werden. In der Geschäftsordnung können auch über den inneren Bereich des Bundesrates hinauswirkende Bestimmungen getroffen werden, sofern dies für die Regelung der Geschäftsbehandlung im Bundesrat erforderlich ist. Der Geschäftsordnung kommt die Wirkung eines Bundesgesetzes zu; sie ist durch den Bundeskanzler im Bundesgesetzblatt kundzumachen.
 (3) Die Sitzungen des Bundesrates sind öffentlich. Die Öffentlichkeit kann jedoch gemäß den Bestimmungen der Geschäftsordnung durch Beschluß aufgehoben werden. Die Bestimmungen des Artikels 33 gelten auch für öffentliche Sitzungen des Bundesrates und seiner Ausschüsse.
 
 ## Art. 38
@@ -596,7 +596,7 @@ Art. 51a. (1) Der Bundesminister für Finanzen hat dafür zu sorgen, daß bei de
 - 2. der Bundesminister für Finanzen mit Zustimmung der Bundesregierung vorläufige Ausgabenbindungen für die Dauer von jeweils längstens sechs Monaten oder endgültige Ausgabenbindungen verfügen, sofern dadurch die Erfüllung fälliger Verpflichtungen des Bundes nicht berührt wird.
 
 ## Art. 51b
-<!-- {"label":"Art. 51b","id":"NOR12011522","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 51b","id":"NOR12017356","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Art. 51b. (1) Ausgaben, die im Bundesfinanzgesetz ihrer Art nach nicht vorgesehen sind (außerplanmäßige Ausgaben) oder die eine Überschreitung von Ausgabenansätzen des Bundesfinanzgesetzes erfordern (überplanmäßige Ausgaben), dürfen im Rahmen der Haushaltsführung nur auf Grund bundesfinanzgesetzlicher Ermächtigungen geleistet werden.
 (2) Bei Gefahr im Verzug dürfen jedoch auf Grund einer Verordnung der Bundesregierung im Einvernehmen mit dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates unvorhersehbare und unabweisbare
@@ -614,7 +614,7 @@ erforderlich werden.
 - 2. die notwendig werden, wenn sich im Laufe des Finanzjahres eine wesentliche Änderung der gesamtwirtschaftlichen Entwicklung abzeichnet (Art. 51a Abs. 2) oder
 - 3. die im Hinblick auf die im Bundesfinanzgesetz vorgesehene Gesamtausgabensumme von geringfügiger Bedeutung sind.
 (5) Eine Ausgabenüberschreitung auf Grund der Bestimmungen dieses Artikels darf nur bewilligt werden, wenn die Bedeckung durch Einsparungen oder durch Mehreinnahmen sichergestellt ist.
-(6) Im Verteidigungsfall dürfen für Zwecke der umfassenden Landesverteidigung (Art. 9a B-VG) unabweisliche außerplanmäßige und überplanmäßige Ausgaben innerhalb eines Finanzjahres bis zur Höhe von insgesamt 10 vH der durch Bundesfinanzgesetz vorgesehenen Gesamtausgabensumme auf Grund einer Verordnung der Bundesregierung im Einvernehmen mit dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates geleistet werden. Soweit die Bedeckung solcher Mehrausgaben nicht durch Einsparungen oder durch Mehreinnahmen sichergestellt werden kann, hat die Verordnung der Bundesregierung den Bundesminister für Finanzen zu ermächtigen, durch Eingehen oder Umwandlung von Finanzschulden für die erforderliche Bedeckung zu sorgen.
+(6) Im Verteidigungsfall dürfen für Zwecke der umfassenden Landesverteidigung (Art. 9a) unabweisliche außerplanmäßige und überplanmäßige Ausgaben innerhalb eines Finanzjahres bis zur Höhe von insgesamt 10 vH der durch Bundesfinanzgesetz vorgesehenen Gesamtausgabensumme auf Grund einer Verordnung der Bundesregierung im Einvernehmen mit dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates geleistet werden. Soweit die Bedeckung solcher Mehrausgaben nicht durch Einsparungen oder durch Mehreinnahmen sichergestellt werden kann, hat die Verordnung der Bundesregierung den Bundesminister für Finanzen zu ermächtigen, durch Eingehen oder Umwandlung von Finanzschulden für die erforderliche Bedeckung zu sorgen.
 
 ## Art. 51c
 <!-- {"label":"Art. 51c","id":"NOR12011523","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
@@ -639,9 +639,9 @@ Artikel 52a. (1) Zur Überprüfung von Maßnahmen zum Schutz der verfassungsmä�
 (4) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 
 ## Art. 52b
-<!-- {"label":"Art. 52b","id":"NOR12014185","since":"1993-10-01","amended_by":"BGBl. Nr. 508/1993"} -->
+<!-- {"label":"Art. 52b","id":"NOR12017357","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
-Art. 52b. (1) Zur Überprüfung eines bestimmten Vorganges in einer der Kontrolle des Rechnungshofes unterliegenden Angelegenheit der Bundesgebarung wählt der Ausschuß gemäß Art. 126d Abs. 2 B-VG einen ständigen Unterausschuß. Diesem Unterausschuß muß mindestens ein Mitglied jeder im Hauptausschuß des Nationalrates vertretenen Partei angehören.
+Art. 52b. (1) Zur Überprüfung eines bestimmten Vorganges in einer der Kontrolle des Rechnungshofes unterliegenden Angelegenheit der Bundesgebarung wählt der Ausschuß gemäß Art. 126d Abs. 2 einen ständigen Unterausschuß. Diesem Unterausschuß muß mindestens ein Mitglied jeder im Hauptausschuß des Nationalrates vertretenen Partei angehören.
 (2) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 
 ## Art. 53
@@ -712,14 +712,14 @@ Die Mitglieder gemäß Z 3 bis 5 sind vom Bundespräsidenten zu ernennen, wobei 
 (3) Das Mitglied des Nationalrates oder des Bundesrates, das öffentlich Bediensteter ist, ist verpflichtet, der Kommission jährlich mitzuteilen, welche Regelung es betreffend seine Dienstfreistellung oder Außerdienststellung gemäß Art. 59a getroffen hat und auf welche Weise die von ihm zu erbringende Arbeitsleistung überprüft wird. Für Erhebungen der Kommission gilt Art. 53 Abs. 3 sinngemäß. Die Kommission gibt sich eine Geschäftsordnung. Die Kommission hat jährlich dem Nationalrat – soweit Mitglieder des Bundesrates betroffen sind, dem Bundesrat – einen Bericht zu erstatten, der zu veröffentlichen ist.
 
 ## Art. 60
-<!-- {"label":"Art. 60","id":"NOR12010215","since":"1982-10-01","amended_by":"BGBl. Nr. 354/1982"} -->
+<!-- {"label":"Art. 60","id":"NOR12017358","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Drittes Hauptstück.
 Vollziehung des Bundes.
 A. Verwaltung.
 1. Bundespräsident.
 Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes gewählt; stellt sich nur ein Wahlwerber der Wahl, so ist die Wahl in Form einer Abstimmung durchzuführen. Stimmberechtigt ist jeder zum Nationalrat Wahlberechtigte. Für die Wahl besteht Wahlpflicht in den Bundesländern, in denen dies durch Landesgesetz angeordnet wird. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren und die allfällige Wahlpflicht getroffen. In diesem Bundesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
-(2) Gewählt ist, wer mehr als die Hälfte aller gültigen Stimmen für sich hat. Ergibt sich keine solche Mehrheit, so findet ein zweiter Wahlgang statt. Bei diesem können gültigerweise nur für einen der beiden Wahlwerber, die im ersten Wahlgang die meisten Stimmen erhalten haben, Stimmen abgegeben werden; es kann jedoch jede der zwei Wählergruppen, die diese beiden Wahlwerber aufgestellt haben, für den zweiten Wahlgang an Stelle des von ihr aufgestellten Wahlwerbers eine andere Person namhaft machen.
+(2) Gewählt ist, wer mehr als die Hälfte aller gültigen Stimmen für sich hat. Ergibt sich keine solche Mehrheit, so findet ein zweiter Wahlgang statt. Bei diesem können gültigerweise nur für einen der beiden Wahlwerber, die im ersten Wahlgang die meisten Stimmen erhalten haben, Stimmen abgegeben werden.
 (3) Zum Bundespräsidenten kann nur gewählt werden, wer das Wahlrecht zum Nationalrat hat und vor dem 1. Jänner des Jahres der Wahl das 35. Lebensjahr überschritten hat. Ausgeschlossen von der Wählbarkeit sind Mitglieder regierender Häuser oder solcher Familien, die ehemals regiert haben.
 (4) Das Ergebnis der Wahl des Bundespräsidenten ist vom Bundeskanzler amtlich kundzumachen.
 (5) Das Amt des Bundespräsidenten dauert sechs Jahre. Eine Wiederwahl für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig.
@@ -872,10 +872,10 @@ Artikel 78c. (1) An der Spitze einer Bundespolizeidirektion steht der Polizeidir
 (2) Die Errichtung von Bundespolizeidirektionen und die Festsetzung ihres örtlichen Wirkungsbereiches erfolgen durch Verordnung der Bundesregierung.
 
 ## Art. 78d
-<!-- {"label":"Art. 78d","id":"NOR12013619","since":"1992-01-01","amended_by":"BGBl. Nr. 565/1991"} -->
+<!-- {"label":"Art. 78d","id":"NOR12017359","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel 78d. (1) Wachkörper sind bewaffnete oder uniformierte oder sonst nach militärischem Muster eingerichtete Formationen, denen Aufgaben polizeilichen Charakters übertragen sind. Zu den Wachkörpern sind insbesondere nicht zu zählen: Das zum Schutz einzelner Zweige der Landeskultur, wie der Land- und Forstwirtschaft (Feld-, Flur- und Forstschutz), des Bergbaues, der Jagd, der Fischerei oder anderer Wasserberechtigungen aufgestellte Wachpersonal, die Organe der Marktaufsicht, der Feuerwehr.
-(2) Eine Neuerrichtung eines Gemeindewachkörpers oder eine Änderung seiner Organisation obliegt der Gemeinde; sie sind der Bundesregierung anzuzeigen.
+(2) Im örtlichen Wirkungsbereich einer Bundespolizeidirektion, der eine Bundessicherheitswache beigegeben ist, darf von einer anderen Gebietskörperschaft ein Wachkörper nicht aufgestellt oder unterhalten werden.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR12013620","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
@@ -1080,7 +1080,7 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR12017370","since":"1994-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 102","id":"NOR12017360","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeibehörden, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Artikel 20 Absatz 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Absatz 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden versehen werden:
@@ -1139,12 +1139,12 @@ Artikel 112.
 Nach Maßgabe der Art. 108 bis 111 gelten für die Bundeshauptstadt Wien im übrigen die Bestimmungen des Abschnittes C dieses Hauptstückes mit Ausnahme des Art. 117 Abs. 6 zweiter Satz, des Art. 119 Abs. 4 und des Art. 119a. Art. 142 Abs. 2 lit. e findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
 
 ## Art. 115
-<!-- {"label":"Art. 115","id":"NOR12012633","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 115","id":"NOR12017362","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 C. Gemeinden.
 Artikel 115.
 (1) Soweit in den folgenden Artikeln von Gemeinden die Rede ist, sind darunter die Ortsgemeinden zu verstehen.
-(2) Soweit nicht ausdrücklich eine Zuständigkeit des Bundes festgesetzt ist, hat die Landesgesetzgebung das Gemeinderecht nach den Grundsätzen der folgenden Artikel dieses Abschnittes zu regeln. Die Zuständigkeit zur Regelung der gemäß den Artikeln 118 und 119 von den Gemeinden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
+(2) Soweit nicht ausdrücklich eine Zuständigkeit des Bundes festgesetzt ist, hat die Landesgesetzgebung das Gemeinderecht nach den Grundsätzen der folgenden Artikel dieses Abschnittes zu regeln. Die Zuständigkeit zur Regelung der gemäß den Art. 118, 118a und 119 von den Gemeinden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 (3) Der Österreichische Gemeindebund und der Österreichische Städtebund sind berufen, die Interessen der Gemeinden zu vertreten.
 
 ## Art. 116
@@ -1184,7 +1184,7 @@ Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches k�
 (8) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
 ## Art. 118
-<!-- {"label":"Art. 118","id":"NOR12013623","since":"1992-01-01","amended_by":"BGBl. Nr. 565/1991"} -->
+<!-- {"label":"Art. 118","id":"NOR12017363","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel 118.
 (1) Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land übertragener.
@@ -1206,7 +1206,14 @@ Artikel 118.
 (5) Der Bürgermeister, die Mitglieder des Gemeindevorstandes (Stadtrates, Stadtsenates) und allenfalls bestellte andere Organe der Gemeinde sind für die Erfüllung ihrer dem eigenen Wirkungsbereich der Gemeinde zugehörigen Aufgaben dem Gemeinderat verantwortlich.
 (6) In den Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde das Recht, ortspolizeiliche Verordnungen nach freier Selbstbestimmung zur Abwehr unmittelbar zu erwartender oder zur Beseitigung bestehender, das örtliche Gemeinschaftsleben störender Mißstände zu erlassen, sowie deren Nichtbefolgung als Verwaltungsübertretung zu erklären. Solche Verordnungen dürfen nicht gegen bestehende Gesetze und Verordnungen des Bundes und des Landes verstoßen.
 (7) Auf Antrag einer Gemeinde kann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereiches nach Maßgabe des Artikels 119a Absatz 3 durch Verordnung der Landesregierung beziehungsweise durch Verordnung des Landeshauptmannes auf eine staatliche Behörde übertragen werden. Soweit durch eine solche Verordnung eine Zuständigkeit auf eine Bundesbehörde übertragen werden soll, bedarf sie der Zustimmung der Bundesregierung. Soweit durch eine solche Verordnung des Landeshauptmannes eine Zuständigkeit auf eine Landesbehörde übertragen werden soll, bedarf sie der Zustimmung der Landesregierung. Eine solche Verordnung ist aufzuheben, sobald der Grund für ihre Erlassung weggefallen ist. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach Absatz 6.
-(8) Mitglieder eines Gemeindewachkörpers können mit Zustimmung der Gemeinde von der zuständigen Behörde der allgemeinen staatlichen Verwaltung in den Ländern zur Handhabung des Verwaltungsstrafgesetzes in jenem Umfang ermächtigt werden, in dem dies den Organen des öffentlichen Sicherheitsdienstes zukommt. Diese Ermächtigung kann sich auf alle Angelegenheiten beziehen, die entweder den Organen des öffentlichen Sicherheitsdienstes zur Überwachung zugewiesen sind oder die gesetzlich in den Wirkungsbereich der Gemeinde fallen.
+(8) Die Errichtung eines Gemeindewachkörpers oder eine Änderung seiner Organisation ist der Bundesregierung anzuzeigen.
+
+## Art. 118a
+<!-- {"label":"Art. 118a","id":"NOR12017364","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+
+Artikel 118a
+(1) Durch Bundes- oder Landesgesetz kann bestimmt werden, daß die Angehörigen eines Gemeindewachkörpers mit Zustimmung der Gemeinde zur Besorgung des Exekutivdienstes für die zuständige Behörde ermächtigt werden können.
+(2) Mit Zustimmung der Gemeinde kann die Bezirksverwaltungsbehörde Angehörige eines Gemeindewachkörpers ermächtigen, an der Handhabung des Verwaltungsstrafgesetzes im selben Umfang mitzuwirken wie die übrigen Organe des öffentlichen Sicherheitsdienstes. Diese Ermächtigung kann nur erteilt werden, soweit die Organe des öffentlichen Sicherheitsdienstes in der den Gegenstand des Verwaltungsstrafverfahrens bildenden Angelegenheit die Einhaltung der Verwaltungsvorschriften zu überwachen haben oder soweit diese Angelegenheit im Wirkungsbereich der Gemeinde zu besorgen ist.
 
 ## Art. 119
 <!-- {"label":"Art. 119","id":"NOR12006288","since":"1963-11-22","amended_by":"BGBl. Nr. 267/1963"} -->
@@ -1275,10 +1282,11 @@ Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinde
 (2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Art. 123 Abs. 1.
 
 ## Art. 125
-<!-- {"label":"Art. 125","id":"NOR12005894","since":"1959-07-29","amended_by":"BGBl. Nr. 171/1959"} -->
+<!-- {"label":"Art. 125","id":"NOR12017365","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel 125. (1) Die Beamten des Rechnungshofes ernennt auf Vorschlag und unter Gegenzeichnung des Präsidenten des Rechnungshofes der Bundespräsident; das gleiche gilt für die Verleihung der Amtstitel. Doch kann der Bundespräsident den Präsidenten des Rechnungshofes ermächtigen, Beamte bestimmter Kategorien zu ernennen.
 (2) Die Hilfskräfte ernennt der Präsident des Rechnungshofes.
+(3) Die Diensthoheit des Bundes gegenüber den beim Rechnungshof Bediensteten wird vom Präsidenten des Rechnungshofes ausgeübt.
 
 ## Art. 126
 <!-- {"label":"Art. 126","id":"NOR12003722","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
