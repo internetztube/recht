@@ -28,7 +28,7 @@ language_status: "official"
 (9) Obdachlos ist, wer nirgends Unterkunft genommen hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40016933","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40046251","since":"2004-01-01","amended_by":"BGBl. I Nr. 101/2003"} -->
 
 Meldepflicht und Ausnahmen von der Meldepflicht
 § 2. (1) Wer in einer Wohnung oder in einem Beherbergungsbetrieb Unterkunft nimmt oder eine solche Unterkunft aufgibt, ist zu melden.
@@ -36,8 +36,8 @@ Meldepflicht und Ausnahmen von der Meldepflicht
 - 1. Menschen, denen in einer Wohnung nicht länger als drei Tage Unterkunft gewährt wird;
 - 2. ausländische Staatsoberhäupter, Regierungsmitglieder und diesen vergleichbare Persönlichkeiten sowie deren Begleitpersonen;
 - 3. Fremde, die im Besitz eines gemäß § 84 des Fremdengesetzes 1997, BGBl. I Nr. 75, vom Bundesminister für auswärtige Angelegenheiten ausgestellten gültigen Lichtbildausweises sind, soweit sie in Wohnungen Unterkunft nehmen;
-- 4. Menschen, die auf Grund einer Entscheidung oder Verfügung eines Gerichtes oder einer Verwaltungsbehörde angehalten werden;
-- 5. Fremde, denen in Vollziehung des Bundesbetreuungsgesetzes, BGBl. Nr. 405/1991, Unterkunft in Einrichtungen einer Gebietskörperschaft gewährt wird.
+- 4. Menschen, die auf Grund einer Entscheidung oder Verfügung eines Gerichtes oder einer Verwaltungsbehörde angehalten werden.
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 101/2003)
 (3) Sofern sie nach den Bestimmungen dieses Bundesgesetzes schon anderswo gemeldet sind, sind Menschen nicht zu melden,
 - 1. denen in einer Wohnung nicht länger als zwei Monate unentgeltlich Unterkunft gewährt wird;
 - 2. die als Pfleglinge in einer Krankenanstalt aufgenommen sind;
@@ -310,6 +310,12 @@ Volkszählung 2001
 (3) Zur Überprüfung der Richtigkeit der in den Melderegistern enthaltenen Meldedaten werden gleichzeitig mit der Erhebung der Daten der Volkszählung 2001 die Daten "Name", "Geburtsdatum", "Staatsbürgerschaft" und "Wohnsitze" der Meldepflichtigen ermittelt. Sind diese zum Zeitpunkt der Ermittlung wegen Abwesenheit nicht erfassbar oder zur Auskunftserteilung nicht fähig, so sind Personen, die im gemeinsamen Haushalt wohnen, der Wohnungsinhaber, der Wohnungsvermieter oder der Hauseigentümer, soweit möglich und zumutbar, auskunftspflichtig.
 (4) Ergeben Erhebungen gemäß Abs. 3, dass ein bestimmter Mensch eine Unterkunft aufgegeben hat, ohne sich abzumelden, oder Unterkunft genommen hat, ohne sich anzumelden, ist von der Behörde ohne weiteres Verfahren die Ab- oder Anmeldung von Amts wegen vorzunehmen. Der Betroffene ist von der An- und Abmeldung zu verständigen. Die Abmeldung ist mit dem Ablauf von vier Wochen nach Zustellung der Verständigung über die amtliche Abmeldung bewirkt, sofern der Betroffene innerhalb dieser Frist keine Einwendungen erhebt; erhebt er Einwendungen gilt § 15 Abs. 2 und der Ausgang des Verfahrens ist der Statistik Österreich mitzuteilen.
 (5) Der Bundesminister für Inneres kann der Bundesanstalt Statistik Österreich auf deren Verlangen den Zugriff auf das Zentrale Melderegister in der Weise eröffnen, dass sie, soweit dies zur Erfüllung der ihr bei der Durchführung der Volkszählung 2001 übertragenen Aufgaben erforderlich ist, Meldedaten im Datenfernverkehr unentgeltlich ermitteln und verwenden kann.
+
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR40046252","since":"2004-01-01","amended_by":"BGBl. I Nr. 101/2003"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 21b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in der männlichen Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40017056","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
