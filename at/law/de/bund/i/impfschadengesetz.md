@@ -111,9 +111,10 @@ zu leisten.
 § 8a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12131786","since":"1973-08-01"} -->
+<!-- {"label":"§ 9","id":"NOR12141075","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-§ 9. Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
+§ 9. (1) Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
+(2) § 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12131787","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
