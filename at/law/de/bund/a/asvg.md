@@ -101,6 +101,12 @@ language_status: "official"
 **Meldung der in der Zusatzversicherung Versicherten**
 § 37b. Für die Meldungen der in der Zusatzversicherung in der Unfallversicherung gemäß § 22a Versicherten sind die Grundsätze der §§ 33 und 34 mit der Maßgabe entsprechend anzuwenden, daß die Meldungen von dem Rechtsträger, der die Einbeziehung in die Zusatzversicherung beantragt hat, bei der Allgemeinen Unfallversicherungsanstalt zu erstatten sind; das Nähere ist unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung dieses Versicherungsträgers zu regeln.
 
+## § 37c
+<!-- {"label":"§ 37c","id":"NOR12093482","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Meldung über die Dauer des Präsenzdienstes**
+§ 37c. Das Bundesministerium für Landesverteidigung hat für die im § 8 Abs. 1 Z 1 lit. c genannten Personen den Beginn, das Ende und die Art des Präsenzdienstes sowie den Evidenzbereich dem Hauptverband auf automationsunterstütztem Wege mitzuteilen. Das Nähere über die Art, den Umfang und den Zeitpunkt der Mitteilung hat der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Landesverteidigung durch Verordnung festzusetzen.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12093484","since":"1956-01-01"} -->
 
@@ -313,6 +319,13 @@ language_status: "official"
 (4) Treffen mehrere Rentenansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Rentenansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß (Abs. 1) erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Rentenansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe monatliche Vollrente aus der Unfallversicherung (§ 182a) höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
 (5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Renten(Pensions)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
 
+## § 106
+<!-- {"label":"§ 106","id":"NOR12093571","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Zahlungsempfänger.**
+§ 106. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. In den Fällen des § 361 Abs. 2 dritter Satz ist die Leistung unmittelbar an den Antragsteller auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
+(2) Wird wahrgenommen, daß Waisenrenten oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen.
+
 ## § 108i
 <!-- {"label":"§ 108i","id":"NOR12093583","since":"1986-01-01"} -->
 
@@ -359,6 +372,12 @@ language_status: "official"
 **Leistungen bei Satzungsänderungen.**
 § 127. Durch eine Satzungsänderung kann für Versicherungsfälle, die bereits eingetreten sind, die satzungsmäßige Mehrleistung erhöht, nicht aber herabgesetzt werden.
 
+## § 128
+<!-- {"label":"§ 128","id":"NOR12093607","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Leistungen bei mehrfacher Versicherung.**
+§ 128. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
+
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12093611","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -402,12 +421,33 @@ language_status: "official"
 (5) Die im Zusammenhang mit der Durchführung der Maßnahmen entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 135 Abs. 4 zu ersetzen.
 (6) § 132b Abs. 6 findet bei der Durchführung der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit entsprechend Anwendung.
 
+## § 133
+<!-- {"label":"§ 133","id":"NOR12093617","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**2. UNTERABSCHNITT.**
+**Krankenbehandlung.**
+**Umfang der Krankenbehandlung.**
+§ 133. (1) Die Krankenbehandlung umfaßt:
+- 1. ärztliche Hilfe;
+- 2. Heilmittel;
+- 3. Heilbehelfe.
+(2) Die Krankenbehandlung muß ausreichend und zweckmäßig sein, sie darf jedoch das Maß des Notwendigen nicht überschreiten. Durch die Krankenbehandlung sollen die Gesundheit, die Arbeitsfähigkeit und die Fähigkeit, für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, nach Möglichkeit wiederhergestellt, gefestigt oder gebessert werden. Die Leistungen der Krankenbehandlung werden, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, als Sachleistungen erbracht.
+(3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können als freiwillige Leistungen gewährt werden, wenn sie der vollen Wiederherstellung der Arbeitsfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
+(4) Für Angehörige, die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
+(5) Befindet sich ein Versicherter (Angehöriger) in Anstaltspflege, so besteht für diese Zeit kein Anspruch auf Leistungen der Krankenbehandlung, soweit die entsprechenden Leistungen nach dem Krankenanstaltengesetz, BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind.
+
 ## § 142
 <!-- {"label":"§ 142","id":"NOR12093626","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
 
 **Versagung des Krankengeldes.**
 § 142. (1) Das Krankengeld gebührt nicht für die Dauer der Arbeitsunfähigkeit infolge einer Krankheit, die sich der Versicherte durch schuldhafte Beteiligung an einem Raufhandel zugezogen hat oder die sich als unmittelbare Folge der Trunkenheit oder des Mißbrauches von Suchtgiften erweist.
 (2) In den Fällen des Abs. 1 gebührt den im Inland wohnenden bedürftigen Angehörigen in der im § 123 aufgezählten Reihenfolge, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend vom Versicherten bestritten wurde und sie an der Ursache der Versagung nicht schuldhaft beteiligt waren, die Hälfte des Krankengeldes, das dem Versicherten gebührt hätte.
+
+## § 150a
+<!-- {"label":"§ 150a","id":"NOR12093635","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Kostenersatz bei Organtransplantationen für die Anmelde- und Registrierungskosten**
+§ 150a. Der Versicherungsträger hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung des Trägers der Krankenversicherung geregelt; dabei kann der Träger der Krankenversicherung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 152
 <!-- {"label":"§ 152","id":"NOR12093637","since":"1986-01-01"} -->
@@ -448,34 +488,6 @@ Eine Erhöhung der Geld- und Sachbezüge, die nach dem Beginn der Arbeitsunfähi
 
 **Wochengeld beim Tod der Wöchnerin**
 § 167. Stirbt eine Wöchnerin bei der Entbindung oder während der Dauer des Bezuges des Wochengeldes, so ist dieses bis zum Ablauf der gesetzlichen Höchstdauer an denjenigen weiterzuzahlen, der für den Unterhalt des Kindes sorgt.
-
-## § 169
-<!-- {"label":"§ 169","id":"NOR12093656","since":"1973-01-01"} -->
-
-**8. UNTERABSCHNITT.**
-**Leistungen aus dem Versicherungsfall des Todes.**
-**Bestattungskostenbeitrag**
-§ 169. (1) Beim Tod des Versicherten, des sonst nach § 122 Anspruchsberechtigten oder eines Angehörigen (§ 123) ist ein Bestattungskostenbeitrag zu gewähren. Das gleiche gilt sinngemäß für eine Totgeburt.
-(2) Der Bestattungskostenbeitrag beim Tode des Versicherten oder des sonst nach § 122 Anspruchsberechtigten gebührt auch, wenn der Tod innerhalb eines Jahres nach Erschöpfung des Anspruches auf Krankengeld oder nach dem Ende der Anstaltspflege eingetreten ist und bis zum Zeitpunkt des Todes Arbeitsunfähigkeit bestanden hat.
-
-## § 170
-<!-- {"label":"§ 170","id":"NOR12093657","since":"1983-01-01"} -->
-
-**Anspruchsberechtigte Personen**
-§ 170. (1) Vom Bestattungskostenbeitrag werden die Kosten der Bestattung bestritten. Der entsprechende Betrag wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die im Abs. 2 genannten Personen in der dort angeführten Reihenfolge und unter den dort bezeichneten Voraussetzungen, bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß dem Träger der Krankenversicherung.
-(2) Wurden die Bestattungskosten aufgrund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen, als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Bestattungskostenbeitrag zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
-(3) Besteht Anspruch auf einen Bestattungskostenbeitrag aus der Unfallversicherung nach diesem oder einem anderen Bundesgesetz, so gebührt aus der Krankenversicherung kein Bestattungskostenbeitrag.
-
-## § 171
-<!-- {"label":"§ 171","id":"NOR12093658","since":"1982-01-01"} -->
-
-**Höhe des Bestattungskostenbeitrages**
-§ 171. (1) Der Bestattungskostenbeitrag beträgt beim Tod des Versicherten (des sonst nach § 122 Anspruchsberechtigten) oder eines Angehörigen (§ 123) 6 000 S, im Falle einer Totgeburt 1 000 S.
-(2) Durch die Satzung kann in der Krankenversicherung der Bezieher einer Pension aus der knappschaftlichen Pensionsversicherung der Bestattungskostenbeitrag wie folgt erhöht werden:
-- 1. im Falle des Todes des versicherten Empfängers einer Knappschaftsalterspension, Knappschaftspension oder Knappschaftsvollpension bis zum Dreifachen der monatlichen Pension (Gesamtleistung) ohne Ausgleichszulage, ohne Kinder- und Hilflosenzuschuß und ohne Berücksichtigung von Kürzungs- und Ruhensbestimmungen;
-- 2. im Falle des Todes des versicherten Empfängers einer Witwen(Witwer)pension oder im Falle des Todes des Beziehers einer Waisenpension bis zum Dreifachen dieser Pension;
-- 3. im Falle des Todes des Ehegatten eines Pensionsempfängers bis zu 50 vH oder im Falle des Todes eines sonstigen Angehörigen (§ 123) des versicherten Pensionsempfängers bis zu 20 vH des Bestattungskostenbeitrages nach Z 1.
-(3) Der Bestattungskostenbeitrag darf in den Fällen des Abs. 2 Z 1 und 2 das 30-fache der jeweiligen Höchstbeitragsgrundlage in der Krankenversicherung (§ 45 Abs. 1 lit. a), im Falle des Abs. 2 Z 3 50 vH bzw. 20 vH dieses Betrages nicht übersteigen.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12093661","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
@@ -685,6 +697,18 @@ Eine Erhöhung der Geld- und Sachbezüge, die nach dem Beginn der Arbeitsunfähi
 (2) Die Witwen(Witwer)beihilfe wird, wenn der (die) Verstorbene zur Zeit seines (ihres) Todes mehrere Versehrtenrenten bezogen hat, von dem Unfallversicherungsträger ohne Anspruch auf Ersatz gegen die anderen Unfallversicherungsträger gewährt, der die Rente nach der höchsten Bemessungsgrundlage zu leisten hatte.
 (3) § 217 ist entsprechend anzuwenden.
 
+## § 214
+<!-- {"label":"§ 214","id":"NOR12093709","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**2. UNTERABSCHNITT.**
+**Leistungen im Falle des Todes des Versicherten.**
+**Teilersatz der Bestattungskosten**
+§ 214. (1) Wurde durch einen Arbeitsunfall oder eine Berufskrankheit der Tod des Versehrten verursacht, gebührt ein Teilersatz der Bestattungskosten aus der Unfallversicherung.
+(2) Der Teilersatz der Bestattungskosten gebührt im Ausmaß des fünfzehnten Teiles der Bemessungsgrundlage, mindestens im Ausmaß des Eineinhalbfachen des jeweiligen Richtsatzes für alleinstehende Pensionsberechtigte aus eigener Pensionsversicherung (§ 293 Abs. 1 lit. a bb).
+(3) Der Betrag nach Abs. 2 wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 4 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß dem Träger der Unfallversicherung.
+(4) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtungen von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern, den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+(5) In den Fällen des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
+
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12093713","since":"1956-01-01"} -->
 
@@ -707,6 +731,12 @@ Eine Erhöhung der Geld- und Sachbezüge, die nach dem Beginn der Arbeitsunfähi
 § 219. (1) Bedürftige Eltern (Großeltern) und unversorgte Geschwister des Versicherten, dessen Tod durch einen Arbeitsunfall oder eine Berufskrankheit verursacht wurde, haben Anspruch auf Eltern- beziehungsweise Geschwisterrente von zusammen jährlich 20 v. H. der Bemessungsgrundlage, wenn der Versicherte ihren Lebensunterhalt überwiegend bestritten hat.
 (2) Eltern (Großeltern) und Geschwistern gebührt eine Rente nur insoweit, als die Witwen(Witwer)rente und die Waisenrenten den Höchstbetrag der Hinterbliebenenrenten (§ 220) nicht erschöpfen. Der Anspruch der Eltern geht dem der Großeltern, der Anspruch der Großeltern dem der Geschwister vor.
 (3) Den Eltern (Großeltern) gebührt die Rente für die Dauer ihrer Bedürftigkeit, den unversorgten Geschwistern bis zum vollendeten 18. Lebensjahr. § 252 Abs. 2 ist entsprechend anzuwenden.
+
+## § 220
+<!-- {"label":"§ 220","id":"NOR12093716","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Höchstausmaß der Hinterbliebenenrenten**
+§ 220. Alle Hinterbliebenenrenten dürfen zusammen 80 vH der Bemessungsgrundlage nicht übersteigen und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen. Als Bemessungsgrundlage nach festen Beträgen gemäß § 181 Abs. 2 gilt, wenn eine Witwen(Witwer)rente beteiligt ist, die Bemessungsgrundlage gemäß § 181 Abs. 2 Z 1, in allen übrigen Fällen die Bemessungsgrundlage gemäß § 181 Abs. 2 Z 2. Hiebei ist eine Witwen(Witwer)rente gemäß § 215 Abs. 3 und 4 nicht zu berücksichtigen.
 
 ## § 221
 <!-- {"label":"§ 221","id":"NOR12093718","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -966,6 +996,22 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Beziehungen der Versicherungsträger zu den Trägern der Sozialhilfe**
 **Pflichten der Träger der Sozialhilfe**
 § 323. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
+
+## § 325
+<!-- {"label":"§ 325","id":"NOR12093863","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Ersatzleistungen aus der Krankenversicherung**
+§ 325. (1) Aus den Leistungen der Krankenversicherung gebührt dem Träger der Sozialhilfe Ersatz nur, wenn die Leistung der Sozialhilfe wegen der Krankheit, der Arbeitsunfähigkeit oder der Mutterschaft gewährt wurde, auf die sich der Anspruch des Unterstützten gegen den Träger der Krankenversicherung gründet.
+(2) Leistungen der Sozialhilfe, die wegen Krankheit, Arbeitsunfähigkeit oder Mutterschaft gewährt werden, sind aus den ihnen entsprechenden Leistungen der Krankenversicherung zu ersetzen.
+
+## § 326
+<!-- {"label":"§ 326","id":"NOR12093864","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Ersatzleistungen aus der Unfallversicherung.**
+§ 326. (1) Aus den Leistungen der Unfallversicherung gebührt dem Träger der Sozialhilfe Ersatz nur, wenn die Leistung der Sozialhilfe wegen des Arbeitsunfalles (der Berufskrankheit) gewährt wurde, auf den (die) sich der Anspruch des Unterstützten gegen den Träger der Unfallversicherung gründet.
+(2) Zu ersetzen sind:
+- 1. Kosten der Bestattung aus dem Teilersatz der Bestattungskosten;
+- 2. Leistungen der Sozialhilfe, die wegen des Arbeitsunfalles (der Berufskrankheit) gewährt werden, aus den ihnen entsprechenden Leistungen der Unfallversicherung.
 
 ## § 327
 <!-- {"label":"§ 327","id":"NOR12093865","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
@@ -1243,14 +1289,6 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 § 443. (1) Die Versicherungsträger und der Hauptverband haben für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
 
-## § 444a
-<!-- {"label":"§ 444a","id":"NOR12094006","since":"1983-01-01"} -->
-
-**Liquiditätsreserve**
-§ 444a. (1) Die Träger der Pensionsversicherung haben durch Einlagen im Sinne des § 446 Abs. 1 Z. 4 eine kurzfristig verfügbare Liquiditätsreserve zu bilden. Die Liquiditätsreserve hat am Ende eines Geschäftsjahres ein Vierzehntel des Pensionsaufwandes dieses Jahres zu betragen (Sollbetrag).
-(2) Solange der Sollbetrag nicht erreicht ist, ist jährlich mindestens ein Drittel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses der Liquiditätsreserve zuzuführen.
-(3) Bei Bedarf an flüssigen Mitteln zur Behebung einer vorübergehend ungünstigen Kassenlage ist nach Tunlichkeit die Liquiditätsreserve im notwendigen Ausmaß aufzulösen. Jede Verfügung über die Liquiditätsreserve bedarf der vorhergehenden Genehmigung durch den Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen. Sinkt durch Verfügungen über die Liquiditätsreserve deren Stand unter den Sollbetrag, so ist die Liquiditätsreserve nach Wegfall der vorübergehend ungünstigen Kassenlage in entsprechender Anwendung der Bestimmungen der Abs. 1 und 2 auf das Ausmaß des Sollbetrages zu erhöhen.
-
 ## § 445
 <!-- {"label":"§ 445","id":"NOR12094007","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -1471,6 +1509,13 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 
 **Meldungen und Auskunftspflicht**
 § 479c. Die Bestimmungen im Ersten Teil dieses Bundesgesetzes über Meldungen und Auskunftspflicht gelten mit der Maßgabe, daß die Wiener Stadtwerke – Verkehrsbetriebe auch hinsichtlich der im § 479a Abs. 1 Z. 2 angeführten Versicherten die Verpflichtungen eines Dienstgebers zu erfüllen haben.
+
+## § 479e
+<!-- {"label":"§ 479e","id":"NOR12094072","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Leistungen**
+§ 479e. (1) Die Barleistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit sind unter Anwendung der Bemessungsgrundlage nach § 125 zu bemessen. Bei den im § 479a Abs. 1 Z. 2 angeführten Versicherten ist hiebei der Tageswert der Lohnstufe auf Grund des im Zeitpunkt des Eintrittes des Versicherungsfalles gebührenden Ruhe(Versorgungs)genusses beziehungsweise auf Grund der außerordentlichen, nicht auf einem Rechtsanspruch beruhenden Zuwendung zu berechnen.
+(2) Die im § 479a Abs. 1 Z. 2 angeführten Versicherten haben keinen Anspruch auf Leistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit.
 
 ## § 480
 <!-- {"label":"§ 480","id":"NOR12094073","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
@@ -1894,13 +1939,54 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Aus der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes sind jeweils am 1. April der Jahre 1985 bis 1987 je 100 Millionen Schilling einer gesonderten Rücklage zuzuführen. Diese Rücklage ist ausschließlich für die Stützbeträge gemäß Abs. 1 zu verwenden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161089","since":"1985-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161083","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
 
 **Artikel IV**
-**Jahresausgleichszahlung an Rechtsträger von Krankenanstalten**
-**(Anm.: aus BGBl. Nr. 217/1985, zu BGBl. Nr. 189/1955)**
-(1) Wenn in einem Finanzjahr die Zahl jener in den Krankenanstalten im Sinne des § 1 Abs. 1 des Bundesgesetzes über die Errichtung eines Krankenanstalten-Zusammenarbeitsfonds, BGBl. Nr. 215/1985, auf Rechnung eines Krankenversicherungsträgers geleisteten Pflegetage unter die Anzahl der entsprechenden Pflegetage des Jahres 1984 sinkt, hat der Hauptverband der österreichischen Sozialversicherungsträger den Rechtsträgern der Krankenanstalten, bei denen ein solches Sinken der Zahl der genannten Pflegetage eingetreten ist, eine Jahresausgleichszahlung in der Höhe der Differenz zwischen den von allen Krankenanstalten tatsächlich geleisteten Pflegetagen und der Zahl der entsprechenden Pflegetage des Jahres 1984 zu leisten. Diese Jahresausgleichszahlung ist aber um die Aufwendungen der Krankenversicherungsträger für solche Pflegetage zu vermindern, die dadurch entstanden sind, daß in einer Krankenanstalt die Anzahl der Betten erhöht wurde, obwohl diesbezüglich kein einstimmiger Beschluß in der Fondsversammlung des Krankenanstalten-Zusammenarbeitsfonds zustande gekommen ist.
-(2) Die Aufteilung dieser Jahresausgleichszahlung hat auf die Rechtsträger der genannten Krankenanstalten im Verhältnis ihrer Pflegetageverminderung und entsprechend den für sie gültigen Pflegegebührenersätzen zu erfolgen. Die Abwicklung der Jahresausgleichszahlung hat durch die Geschäftsstelle des Krankenanstalten-Zusammenarbeitsfonds zu erfolgen, und zwar auch für das Jahr vor dem Außerkrafttreten dieser Vereinbarung. Der für die Jahresausgleichszahlung erforderliche Betrag ist von allen Krankenversicherungsträgern im Verhältnis des Schlüssels gemäß Art. II Abs. 2 aufzubringen. Den dem Ausgleichsfonds der Krankenversicherungsträger angehörenden Krankenversicherungsträgern ist ihr Aufwand für die Jahresausgleichszahlung aus Mitteln der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes zu ersetzen.
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 484/1984, zu BGBl. Nr. 189/1955)**
+(1) An die Stelle des in § 73 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 8 lit. b genannten Einbehaltes von 3 vH der Pension (der Pensionssonderzahlung) tritt für jede von der Versicherungsanstalt des österreichischen Bergbaues zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen im Jahre 1986 der Hundertsatz von 1, im Jahre 1987 und bis 30. Juni 1988 der Hundertsatz von 2.
+(2) Die Bestimmungen der §§ 235, 236, 239 Abs. 1, 2 und 3, 247, 250 Abs. 2, 253, 253a Abs. 1, 254 Abs. 1 und 2, 257, 264 Abs. 1, 265 Abs. 4, 266, 267, 269 Abs. 1 und 2, 271 Abs. 1 und 2, 274, 275 Abs. 1, 276, 276a Abs. 1, 277 Abs. 1, 279 Abs. 1 und 2, 289 und 506 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 3, 4, 7, 9, 11, 12, 13, 15, 16, 19 bis 28, 30, 31 und 35 und Art. III Z 4 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1984 liegt.
+(3) Wenn dies für den Versicherten günstiger ist, sind die Bestimmungen des § 94 Abs. 1, 2 und 6 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1984 in Geltung gestandenen Fassung für Fälle des Zusammentreffens eines Pensionsanspruches aus der Pensionsversicherung mit Erwerbseinkommen weiterhin anzuwenden, wenn die Pension im Dezember 1984 geruht hat, solange das zum Ruhen führende Erwerbseinkommen aufgrund ein und derselben Erwerbstätigkeit weiterhin erzielt wird.
+(4) Die Bestimmung des § 236 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 4 ist auf Versicherungsfälle, in denen der Stichtag nach dem 31. Dezember 1984 liegt, sofern der Versicherte nach den am 31. Dezember 1984 in Geltung gestandenen Bestimmungen über die allgemeinen Voraussetzungen keinen Anspruch auf eine Leistung aus den Versicherungsfällen der geminderten Arbeitsfähigkeit bzw. des Alters gehabt hätte, mit der Maßgabe anzuwenden, daß 180 Beitragsmonate, insgesamt aber, wenn der
+| Stichtag im Jahre .... liegt, | Versicherungsmonate |
+| 1985 | 240 |
+| 1986 | 228 |
+| 1987 | 216 |
+| 1988 | 204 |
+| 1989 | 192 |
+erworben sein müssen.
+(5) Personen, die erst aufgrund der Bestimmungen der §§ 235 und 236 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 3 und 4 Anspruch auf eine Leistung aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz erhalten, gebührt diese Leistung ab 1. Jänner 1985, wenn der Versicherungsfall und die besonderen Anspruchsvoraussetzungen vor dem 1. Jänner 1985 eingetreten sind und der Antrag bis 31. Dezember 1985 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(6) Die Bestimmungen des § 238 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 6 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1984 liegt; für die Ermittlung der Bemessungsgrundlage sind anstelle der letzten 120 Versicherungsmonate, wenn der Stichtag im Kalenderjahr 1985 liegt, die letzten 84 Versicherungsmonate, bzw. wenn der Stichtag im Kalenderjahr 1986 liegt, die letzten 108 Versicherungsmonate aus allen Zweigen der Pensionsversicherung heranzuziehen.
+(Anm.: Abs. 7 aufgehoben durch BGBl. Nr. 609/1987)
+(8) Die Bestimmungen der §§ 261, 261a, 284, 284a und 285 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 17, 18, 32 bis 34 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1984 liegt; bei Leistungen aus dem Versicherungsfall des Todes sind die Bestimmungen der §§ 261 Abs. 3 bzw. 284 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 17 bzw. 32 auf Hinterbliebenenpensionen anzuwenden, für die der Stichtag nach dem 31. Dezember 1984 liegt, sofern diese von einer Invaliditäts(Alters)pension bemessen werden, deren Stichtag ebenfalls nach dem 31. Dezember 1984 liegt. Bei der Ermittlung des Ausmaßes von Hinterbliebenenpensionen, bei denen der Stichtag zwar nach dem 31. Dezember 1984 liegt, die sich jedoch von einer Invaliditäts(Alters)pension ableiten, deren Stichtag vor dem 1. Jänner 1985 liegt, finden die Bestimmungen der §§ 261 Abs. 3 bzw. 284 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 17 bzw. 32 keine Anwendung; an ihre Stelle treten die Bestimmungen der §§ 261 Abs. 3, 264 Abs. 1 letzter Satz bzw. 284 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1984 in Geltung gestandenen Fassung.
+(9) Abweichend von Abs. 8 bleiben, wenn dies für den Versicherten günstiger ist, die Bestimmungen der §§ 261, 284 und 285 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1984 in Geltung gestandenen Fassung für Versicherungsfälle, deren Stichtag in den Kalenderjahren 1985 bzw. 1986 liegt, mit der Maßgabe weiterhin anwendbar, daß ein Grundbetragszuschlag nicht gewährt wird und in Fällen der §§ 261 und 284 des Allgemeinen Sozialversicherungsgesetzes an die Stelle des Grundbetrages von 30 vH der Bemessungsgrundlage, wenn der Stichtag im Kalenderjahr 1985 liegt, ein Grundbetrag von 22 vH bzw., wenn der Stichtag im Kalenderjahr 1986 liegt, ein Grundbetrag von 14 vH der Bemessungsgrundlage tritt. In Fällen des § 285 des Allgemeinen Sozialversicherungsgesetzes tritt an die Stelle des Grundbetrages von 15 vH der Bemessungsgrundlage, wenn der Stichtag im Kalenderjahr 1985 liegt, ein Grundbetrag von 11 vH bzw., wenn der Stichtag im Kalenderjahr 1986 liegt, ein Grundbetrag von 7 vH der Bemessungsgrundlage. Kommt hiebei § 239 des Allgemeinen Sozialversicherungsgesetzes zur Anwendung, so gilt Abs. 3 dieser Bestimmung in der am 31. Dezember 1984 geltenden Fassung.
+(10) Beiträge einer weiblichen Versicherten
+- a) zur Weiterversicherung in der Pensionsversicherung von Personen im Sinne des § 18 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes,
+- b) zur Selbstversicherung gemäß § 18 des Allgemeinen Sozialversicherungsgesetzes und
+- c) für den nachträglichen Einkauf von Versicherungszeiten für Zeiten der Kindererziehung(-pflege) gemäß Art. VII des Bundesgesetzes vom 16. Dezember 1978, BGBl. Nr. 684 (33. Novelle zum Allgemeinen Sozialversicherungsgesetz)
+gelten als Beiträge zur Höherversicherung gemäß § 248 des Allgemeinen Sozialversicherungsgesetzes, soweit die durch diese Beiträge erworbenen Beitragszeiten unter Anwendung des § 261a bzw. des § 284a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 18 bzw. 33 zu keiner weiteren Erhöhung des Steigerungsbetrages führen.
+(11) Für Versicherungsfälle mit Stichtag 1. Jänner, 1. Februar, 1. März oder 1. April 1985 sind anstelle der am 1. Jänner 1985 in Kraft tretenden Bestimmungen über die Leistungen der Pensionsversicherung die am 31. Dezember 1984 in Geltung gestandenen Bestimmungen weiterhin anzuwenden, wenn es für den Versicherten günstiger ist.
+(12) Die Bestimmung des § 236 Abs. 1 Z 1 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 4 ist hinsichtlich des Höchstausmaßes der Versicherungsmonate mit der Maßgabe anzuwenden, daß dieses Höchstausmaß bei Versicherungsfällen, wenn der Stichtag
+| im Jahre .... liegt, | Versicherungsmonate |
+| 1985 | 96 |
+| 1986 | 108 |
+| 1987 | 120 |
+| 1988 | 132 |
+| 1989 | 144 |
+| 1990 | 156 |
+| 1991 | 168 |
+beträgt.
+(13) Die Bestimmung des § 236 Abs. 2 Z 1 zweiter Halbsatz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 4 ist hinsichtlich des Höchstausmaßes der Kalendermonate mit der Maßgabe anzuwenden, daß dieses Höchstausmaß bei Versicherungsfällen, wenn der Stichtag
+| im Jahre .... liegt, | Kalendermonate |
+| 1985 | 192 |
+| 1986 | 216 |
+| 1987 | 240 |
+| 1988 | 264 |
+| 1989 | 288 |
+| 1990 | 312 |
+| 1991 | 336 |
+beträgt.
+(14) Die Bestimmungen des § 181 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 28 sind auf Antrag auch auf Leistungsansprüche anzuwenden, die am 1. Jänner 1985 bereits bestehen. Eine sich daraus ergebende Erhöhung des Leistungsanspruches gebührt ab 1. Jänner 1985, wenn der Antrag bis 31. Dezember 1985 bei der Sozialversicherungsanstalt der Bauern gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161096","since":"1987-01-01"} -->
@@ -1914,7 +2000,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 „Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.“
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161095","since":"1987-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161097","since":"1988-01-01","amended_by":"BGBl. Nr. 749/1988"} -->
 
 **Artikel VI**
 **Schlußbestimmungen**
@@ -1924,12 +2010,20 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Abweichend von den Bestimmungen des § 45 des Bauern-Sozialversicherungsgesetzes beträgt für das Jahr 1987 die Aufwertungszahl (§ 45 des Bauern-Sozialversicherungsgesetzes) 1,041.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161091","since":"1986-09-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161098","since":"1988-01-01"} -->
 
 **Artikel VII**
-**Kostenersatz für die Auskunft**
-**(Anm.: aus BGBl. Nr. 71/1986, zu BGBl. Nr. 189/1955)**
-Der Bund hat dem Hauptverband der österreichischen Sozialversicherungsträger die Kosten zu ersetzen, die diesem durch die Übermittlung von Daten an die Gerichte und anderen Justizbehörden entstehen. Dieser Kostenersatz ist von den Bundesministern für Justiz und für soziale Verwaltung nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger einvernehmlich festzusetzen; er kann mit einem Pauschalbetrag festgelegt werden.
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 609/1987, zu BGBl. Nr. 189/1955)**
+(1) Für das Geschäftsjahr 1987 leistet der Bund abweichend von § 80 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung in der Pensionsversicherung einen Beitrag in der Höhe des Betrages, um den 100,2 vH der Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen und die außerordentlichen Zuschüsse des Trägers der Pensionsversicherung als Dienstgeber zur Rückstellung für Pensionszwecke, bei den Erträgen der Bundesbeitrag und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+(2) Abweichend von § 108h des Allgemeinen Sozialversicherungsgesetzes ist die Anpassung der Pensionen im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 vorzunehmen.
+(3) Abweichend von § 108g des Allgemeinen Sozialversicherungsgesetzes ist die Anpassung der Renten im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 vorzunehmen. Renten aus der Unfallversicherung, die nach festen Beträgen bemessen sind, sind nur dann anzupassen, wenn der Versicherungsfall vor dem 1. Jänner 1988 eingetreten ist.
+(4) Abweichend von den §§ 105a Abs. 2, 262 Abs. 2, 283 und 522k Abs. 2 des Allgemeinen Sozialversicherungsgesetzes sind die dort genannten festen Beträge in Verbindung mit § 108i des Allgemeinen Sozialversicherungsgesetzes im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 anzupassen.
+(5) Pensionsberechtigte, die im Jänner 1988 ausschließlich wegen der Verschiebung der Anpassung auf den 1. Juli 1988 Anspruch auf Ausgleichszulage hätten, erhalten den Unterschiedsbetrag zwischen der Summe aus Pension, Nettoeinkommen (§ 292 des Allgemeinen Sozialversicherungsgesetzes) und den gemäß § 294 des Allgemeinen Sozialversicherungsgesetzes zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 293 des Allgemeinen Sozialversicherungsgesetzes) andererseits für die Monate Jänner bis Juni 1988 als Zuschlag zur Pension. Dieser Zuschlag gilt für den Pensionsbezieher als Pensionsbestandteil, ist aber bei der Bemessung eines allfälligen Hilflosenzuschusses außer Betracht zu lassen.
+(6) Der Zuschlag zur Pension nach Abs. 5 ist bei Anwendung der Rechnungsvorschriften nicht als Pensionsaufwand, sondern als Aufwand für Ausgleichszulagen zu verrechnen.
+(7) Im Art. IV Abs. 1 der 40. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 484/1984, wird der Ausdruck „im Jahre 1987“ durch den Ausdruck „im Jahre 1987 und bis 30. Juni 1988“ ersetzt.
+(8) Art. IV Abs. 7 der 40. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 484/1984, wird aufgehoben.
+(9) Bei der Bemessung einer Invaliditätspension (Berufsunfähigkeitspension, Knappschaftsvollpension) nach § 254 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes bzw. Art. VIII Abs. 9 der 37. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 588/1981, bleiben bei der Anwendung des § 238 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 6 und des § 238 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes Beitragsmonate der Pflichtversicherung unberücksichtigt, wenn deren zugehörige Beitragsgrundlage (§ 242 des Allgemeinen Sozialversicherungsgesetzes) die Bemessungsgrundlage der laufenden Leistung, die entsprechend aufzuwerten ist, nicht übersteigt.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161074","since":"1984-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
@@ -1969,7 +2063,7 @@ Art. I Z 1, 2, 4 lit. b, 5, 7, 8 lit. b, 9 lit. a, 10, 11, 13, 14, 19, 21 bis 27
 (3) Art. VII tritt mit dem Beginn des Beitragszeitraumes Jänner 1985 in Kraft und mit dem Ende des Beitragszeitraumes Dezember 1986 außer Kraft.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12161054","since":"1977-01-01"} -->
+<!-- {"label":"Art. 10","id":"NOR12161099","since":"1988-01-01"} -->
 
 **Artikel X**
 **Anwendung des Abgabenänderungsgesetzes 1976**
