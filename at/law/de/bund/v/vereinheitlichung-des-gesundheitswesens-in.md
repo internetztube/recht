@@ -54,13 +54,26 @@ Bis zur endgültigen Regelung der Rechtsverhältnisse der Beamten und Angestellt
 Die Gemeinden haben unter Aufsicht des Bezirkshauptmanns (Gesundheitsamt) Einrichtungen für Zwecke des Gesundheitswesens so lange in dem bisherigen Umfange zu stellen und zu erhalten, bis von dem Bezirkshauptmann (Gesundheitsamt) Einrichtungen, die demselben Zweck dienen, bereitgestellt und erhalten werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12129586","since":"1938-12-01"} -->
+<!-- {"label":"§ 7","id":"NOR40210349","since":"1942-06-16","amended_by":"dRGBl. I S 390/1942"} -->
 
 **§ 7**
-Der Reichsminister des Innern erläßt die zur Durchführung dieser Verordnung erforderlichen Ausführungs- und Überleitungsvorschriften.
+Werden die Aufgaben des staatlichen Gesundheitsamts eines Stadtkreises dem staatlichen Gesundheitsamt eines Landkreises übertragen, so ist dieses insoweit nicht Bestandteil der Behörde des Landrats und hat die Stellung eines selbständigen staatlichen Gesundheitsamts im Sinne des § 1 des Gesetzes; es führt insoweit die Bezeichnung:
+„Staatliches Gesundheitsamt für den Stadtkreis ...“.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12129587","since":"1938-12-01"} -->
+<!-- {"label":"§ 8","id":"NOR40210350","since":"1942-06-16","amended_by":"dRGBl. I S 390/1942"} -->
 
 **§ 8**
+Die Vorschrift des § 6 findet auf Stadtkreise sinngemäß Anwendung.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40210347","since":"1942-06-16","amended_by":"dRGBl. I S 390/1942"} -->
+
+**§ 9**
+Der Reichsminister des Innern erläßt die zur Durchführung dieser Verordnung erforderlichen Ausführungs- und Überleitungsvorschriften.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40210348","since":"1942-06-16","amended_by":"dRGBl. I S 390/1942"} -->
+
+**§ 10**
 Diese Verordnung tritt am 1. Dezember 1938 in Kraft.
