@@ -29,9 +29,10 @@ language_status: "official"
 Ist diesen Erfordernissen nicht entsprochen, so muß der Austretende zur Ergänzung des Fehlenden vorgeladen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40006908","since":"1869-03-11"} -->
+<!-- {"label":"§ 4","id":"NOR40207639","since":"1933-08-26","amended_by":"BGBl. Nr. 379/1933"} -->
 
-§. 4. Die Identität der Person des Anmeldenden, und ob derselbe das vierzehnte Lebensjahr zurückgelegt, und sich in dem erforderlichen Geistes- und Gemüthszustande befinde, hat die Behörde nur dann zu prüfen, wenn Umstände vorliegen, die gegründete Zweifel zu erregen geeignet sind.
+§. 4. Die Behörde hat sich in jedem Falle der Erklärung des Austrittes aus einer Kirche oder Religionsgesellschaft über die Identität der Person des Anmeldenden und ob er das 14. Lebensjahr zurückgelegt hat, Gewißheit zu verschaffen und sich weiters zu vergewissern, ob sich der Austretende im Zeitpunkt der Abgabe der Austrittserklärung nicht etwa in einem Geistes- oder Gemützszustand befunden hat, der die eigene freie Überzeugung ausschließt. Zu diesem Zwecke sind Personen, die die Austrittserklärung abgegeben haben, nach einer angemessenen Frist persönlich zum Amte zu laden, sofern nicht besondere Umstände, wie zum Beispiel Todesgefahr, dies ausschließen.
+Austrittserklärungen, die von mehreren Personen in einer gemeinsamen Eingabe erstattet werden, sind von der Behörde als unzulässig zurückzuweisen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40006909","since":"1869-03-11"} -->
