@@ -195,11 +195,6 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 - 2. Mit der Erlangung des Anspruches auf Ruhebezug erlischt ein außerordentlicher Versorgungsgenuß. Die nach diesem Zeitpunkt allenfalls noch ausgezahlten außerordentlichen Versorgungsgenüsse sind auf die nach den Bestimmungen der Artikel IV und VI gebührenden Ruhebezüge anzurechnen.
 (2) Auf die Hinterbliebenen von obersten Organen sind die Bestimmungen des Abs. 1 sinngemäß anzuwenden.
 
-## Art. 7 § 49
-<!-- {"label":"Art. 7 § 49","id":"NOR12007598","since":"1981-01-01"} -->
-
-§ 49. (Anm.: Aufgehoben durch Art. II Z 17 BG BGBl. Nr. 545/1980.)
-
 ## Art. 9 § 51
 <!-- {"label":"Art. 9 § 51","id":"NOR12007600","since":"1972-07-01"} -->
 
