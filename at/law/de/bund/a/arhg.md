@@ -66,11 +66,11 @@ language_status: "official"
 § 8. Eine vorbeugende Maßnahme im Sinne dieses Bundesgesetzes ist eine mit Freiheitsentziehung verbundene Maßnahme, die durch eine in den Strafgesetzen vorgesehene gerichtliche Entscheidung neben oder an Stelle einer Strafe ausgesprochen wird. Ist die Dauer einer noch zu vollziehenden Maßnahme unbestimmt, so ist von dem gesetzlich zulässigen Höchstmaß auszugehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12031553","since":"1980-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR12039064","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Anwendung der Strafprozeßordnung
 § 9. (1) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, ist die Strafprozeßordnung 1975 sinngemäß anzuwenden.
-(2) Auf das Verfahren zur Auslieferung von Personen sind die §§ 46 bis 50, 100 und 381 bis 392 der Strafprozeßordnung 1975 nicht, § 45 Abs. 2 bis 4 aber nur mit der Maßgabe anzuwenden, daß an die Stelle der Mitteilung der Anklageschrift der Zeitpunkt der Äußerung der Ratskammer (§ 31 Abs. 2) tritt.
+(2) Auf das Verfahren zur Auslieferung von Personen sind die §§ 46 bis 50, 100 und 381 bis 392 sowie § 393 Abs. 3 letzter Satz der Strafprozeßordnung 1975 nicht, § 45 Abs. 2 bis 4 aber nur mit der Maßgabe anzuwenden, daß an die Stelle der Mitteilung der Anklageschrift der Zeitpunkt der Äußerung des Untersuchungsrichters (§ 31 Abs. 2) tritt.
 (3) Von der Verfolgung einer strafbaren Handlung kann der Staatsanwalt absehen, wenn sich die österreichische Strafgerichtsbarkeit nur auf § 65 Abs. 1 Z. 2 des Strafgesetzbuches gründet und öffentliche Interessen dem Absehen von der Verfolgung nicht entgegenstehen, insbesondere eine Bestrafung nicht geboten ist, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 (4) Soll die Überwachung eines von einem ausländischen Gericht Verurteilten übernommen oder die Entscheidung eines ausländischen Gerichtes vollstreckt werden, so kann der Staatsanwalt von der Verfolgung der der ausländischen Verurteilung zugrunde liegenden strafbaren Handlung absehen, wenn anzunehmen ist, daß das inländische Gericht keine erheblich strengere Strafe oder vorbeugende Maßnahme als die vom ausländischen Gericht ausgesprochene verhängen würde.
 
@@ -85,10 +85,10 @@ Anwendung der Strafprozeßordnung
 § 10. Eine Auslieferung von Personen an einen anderen Staat zur Verfolgung wegen einer mit gerichtlicher Strafe bedrohten Handlung oder zur Vollstreckung einer wegen einer solchen Handlung verhängten Freiheitsstrafe oder vorbeugenden Maßnahme ist auf Ersuchen eines anderen Staates nach den Bestimmungen dieses Bundesgesetzes zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12031555","since":"1980-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR12039065","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Strafbare Handlungen, die der Auslieferung unterliegen
-§ 11. (1) Eine Auslieferung zur Verfolgung ist wegen vorsätzlich begangener Handlungen zulässig, die nach dem Recht des ersuchenden Staates mit einer mehr als einjährigen Freiheitsstrafe oder mit einer vorbeugenden Maßnahme dieser Dauer und nach österreichischem Recht mit einer mehr als einjährigen Freiheitsstrafe bedroht sind. Bei der Beurteilung, ob eine strafbare Handlung zu einer Auslieferung Anlaß gibt, ist nicht von den durch § 11 Z. 1 des Jugendgerichtsgesetzes 1961 geänderten Strafdrohungen auszugehen. Ob ein nach österreichischem Recht zur Verfolgung notwendiger Antrag oder eine solche Ermächtigung vorliegt, ist unbeachtlich.
+**Strafbare Handlungen, die der Auslieferung unterliegen**
+§ 11. (1) Eine Auslieferung zur Verfolgung ist wegen vorsätzlich begangener Handlungen zulässig, die nach dem Recht des ersuchenden Staates mit einer mehr als einjährigen Freiheitsstrafe oder mit einer vorbeugenden Maßnahme dieser Dauer und nach österreichischem Recht mit einer mehr als einjährigen Freiheitsstrafe bedroht sind. Bei der Beurteilung, ob eine strafbare Handlung zu einer Auslieferung Anlaß gibt, ist nicht von den durch § 5 Z 4 des Jugendgerichtsgesetzes 1988 geänderten Strafdrohungen auszugehen. Ob ein nach österreichischem Recht zur Verfolgung notwendiger Antrag oder eine solche Ermächtigung vorliegt, ist unbeachtlich.
 (2) Eine Auslieferung zur Vollstreckung ist zulässig, wenn die Freiheitsstrafe oder vorbeugende Maßnahme wegen einer oder mehrerer der in Abs. 1 angeführten strafbaren Handlungen ausgesprochen worden ist und noch mindestens vier Monate zu vollstrecken sind. Mehrere Freiheitsstrafen oder ihre zu vollstreckenden Reste sind zusammenzurechnen.
 (3) Ist nach den Bestimmungen der Abs. 1 oder 2 eine Auslieferung zulässig, so darf zusätzlich auch zur Verfolgung wegen anderer strafbarer Handlungen oder zur Vollstreckung von anderen Freiheitsstrafen oder vorbeugenden Maßnahmen ausgeliefert werden, wenn sonst wegen der Höhe der Strafdrohung (Abs. 1) oder des Ausmaßes der Strafe oder Maßnahme (Abs. 2) nicht ausgeliefert werden dürfte.
 
@@ -170,10 +170,10 @@ ist unzulässig.
 § 21. Eine Auslieferung von Personen, die nach österreichischem Recht oder nach dem Recht des ersuchenden Staates zur Zeit der Tat strafunmündig waren, ist unzulässig.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12031566","since":"1980-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR12039066","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Härtefälle
-§ 22. Eine Auslieferung ist unzulässig, wenn sie die auszuliefernde Person unter Berücksichtigung der Schwere der ihr zur Last gelegten strafbaren Handlung wegen ihres jugendlichen Alters (§ 1 Z. 2 des Jugendgerichtsgesetzes 1961), wegen ihres seit langem bestehenden inländischen Wohnsitzes oder aus anderen schwerwiegenden, in ihren persönlichen Verhältnissen gelegenen Gründen offenbar unverhältnismäßig hart träfe.
+**Härtefälle**
+§ 22. Eine Auslieferung ist unzulässig, wenn sie die auszuliefernde Person unter Berücksichtigung der Schwere der ihr zur Last gelegten strafbaren Handlung wegen ihres jugendlichen Alters (§ 1 Z 2 des Jugendgerichtsgesetzes 1988), wegen ihres seit langem bestehenden inländischen Wohnsitzes oder aus anderen schwerwiegenden, in ihren persönlichen Verhältnissen gelegenen Gründen offenbar unverhältnismäßig hart träfe.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12031567","since":"1980-07-01"} -->
@@ -204,21 +204,22 @@ Auslieferungsersuchen mehrerer Staaten
 (4) Eine Ausfolgung ist jedenfalls unzulässig, wenn zu besorgen ist, daß durch sie die Verfolgung oder Verwirklichung der Rechte dritter Personen vereitelt oder unangemessen erschwert würde.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12031570","since":"1980-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR12039067","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 ZWEITER ABSCHNITT
 Zuständigkeit und Verfahren
 Zuständigkeit des Gerichtshofes erster Instanz
 § 26. (1) Zur Prüfung eines Ersuchens um Auslieferung oder um Verhängung der Auslieferungshaft sowie zur Vorbereitung eines Anbots der Auslieferung ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel die auszuliefernde Person ihren Wohnsitz oder Aufenthalt hat, in Ermangelung eines solchen der Gerichtshof erster Instanz, in dessen Sprengel sie betreten wurde; befindet sie sich in gerichtlicher Haft, so ist der Haftort maßgebend. Ist nach diesen Bestimmungen die Zuständigkeit eines bestimmten Gerichtes nicht feststellbar, so ist das Landesgericht für Strafsachen Wien zuständig, bei Jugendlichen der Jugendgerichtshof Wien.
-(2) Sollen mehrere Personen wegen ihrer Beteiligung an derselben strafbaren Handlung oder wegen strafbarer Handlungen, die miteinander im Zusammenhang stehen, ausgeliefert werden, so ist das Auslieferungsverfahren für alle Personen gemeinsam zu führen. Unter den nach Abs. 1 zuständigen Gerichtshöfen gilt das Zuvorkommen. § 35 des Jugendgerichtsgesetzes 1961 ist sinngemäß anzuwenden.
+(2) Sollen mehrere Personen wegen ihrer Beteiligung an derselben strafbaren Handlung oder wegen strafbarer Handlungen, die miteinander im Zusammenhang stehen, ausgeliefert werden, so ist das Auslieferungsverfahren für alle Personen gemeinsam zu führen. Unter den nach Abs. 1 zuständigen Gerichtshöfen gilt das Zuvorkommen.
+§ 34 des Jugendgerichtsgesetzes 1988 ist sinngemäß anzuwenden.
 (3) Die Bestimmungen der Abs. 1 und 2 gelten auch für die Ausfolgung von Gegenständen im Zusammenhang mit einer Auslieferung. Zur Prüfung eines gesonderten Ersuchens um Ausfolgung von Gegenständen ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel sich der auszufolgende Gegenstand befindet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12031571","since":"1980-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR12039068","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Fahndung
 § 27. (1) Einlangende Ersuchen um Verhängung der Auslieferungshaft sind vom Gericht dahin zu prüfen, ob hinreichende Gründe für die Annahme vorliegen, daß die ihnen zugrunde liegende strafbare Handlung zu einer Auslieferung Anlaß gibt. Bei Vorliegen dieser Voraussetzung ist die Ausforschung der gesuchten Person zu veranlassen und erforderlichenfalls ihre Verwahrung anzuordnen.
-(2) Die Befassung des Gerichtes mit einem im Wege der Internationalen Kriminalpolizeilichen Organisation - INTERPOL - oder sonst im Weg der internationalen kriminalpolizeilichen Amtshilfe einlangenden Ersuchen kann unterbleiben, wenn kein Grund zur Annahme besteht, daß sich die gesuchte Person in Österreich aufhält und das Ersuchen nur zu Fahndungsmaßnahmen Anlaß gibt, die nicht in einem Aufruf an die Bevölkerung zur Mithilfe bestehen.
+(2) Die Befassung des Gerichtes mit einem im Wege eines automationsunterstützt geführten Fahndungssystems, im Wege der Internationalen Kriminalpolizeilichen Organisation - INTERPOL - oder sonst im Wege der internationalen kriminalpolizeilichen Amtshilfe einlangenden Ersuchens kann unterbleiben, wenn kein Grund zur Annahme besteht, daß sich die gesuchte Person in Österreich aufhält und das Ersuchen nur zu Fahndungsmaßnahmen Anlaß gibt, die nicht in einem Aufruf an die Bevölkerung zur Mithilfe bestehen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12031572","since":"1980-07-01"} -->
@@ -228,12 +229,15 @@ Anbot der Auslieferung
 (2) Auf Grund der Mitteilung, daß von einer Befragung nach Abs. 1 abgesehen wird oder daß ein Auslieferungsersuchen nicht rechtzeitig eingelangt ist, hat das Gericht die in Auslieferungshaft befindliche Person unverzüglich zu enthaften, sofern nicht der Staatsanwalt sogleich die Verhängung der Untersuchungshaft beantragt. Die Auslieferungshaft ist im Falle der Verurteilung durch ein inländisches Gericht nach § 38 des Strafgesetzbuches anzurechnen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12031573","since":"1980-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR12039069","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Auslieferungshaft
 § 29. (1) Die Auslieferungshaft darf nur verhängt werden, wenn hinreichende Gründe für die Annahme vorliegen, daß eine im Inland betretene Person eine der Auslieferung unterliegende strafbare Handlung begangen habe. Auf die Auslieferungshaft sind, soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, die Bestimmungen über die Untersuchungshaft sinngemäß anzuwenden.
 (2) Die Auslieferungshaft darf nicht verhängt oder aufrechterhalten werden, wenn die Haftzwecke durch eine gleichzeitige gerichtliche Untersuchungshaft oder Strafhaft erreicht werden können. Der Untersuchungsrichter hat die Abweichungen vom Vollzug der Untersuchungshaft oder der Strafhaft zu verfügen, die für die Zwecke des Auslieferungsverfahrens unentbehrlich sind. Können die Haftzwecke durch eine gleichzeitige Strafhaft nicht erreicht werden oder würde das Auslieferungsverfahren durch die Aufrechterhaltung der Strafhaft wesentlich erschwert, so ist vom Untersuchungsrichter die Auslieferungshaft zu verhängen; damit tritt eine Unterbrechung des Strafvollzuges ein. Die Auslieferungshaft ist auf die durch sie unterbrochene Strafhaft anzurechnen.
-(3) Die Dauer der Auslieferungshaft darf sechs Monate nicht übersteigen. Der Gerichtshof zweiter Instanz kann jedoch auf Antrag des Untersuchungsrichters oder des Staatsanwaltes wegen besonderer Schwierigkeiten oder des besonderen Umfanges des Verfahrens bestimmen, daß die Haft bis zu einem Jahr dauern dürfe. Die zeitliche Beschränkung der Auslieferungshaft entfällt, sobald über das Auslieferungsersuchen entschieden worden ist (§ 34); nach diesem Zeitpunkt sind auch Haftprüfungsverhandlungen nicht mehr durchzuführen.
+(3) Vor der Entscheidung über die Verhängung der Auslieferungshaft ist die auszuliefernde Person über die gegen sie erhobenen Anschuldigungen zu unterrichten und darauf hinzuweisen, daß es ihr freistehe, sich zu äußern oder nicht zur Sache auszusagen und sich zuvor mit einem Verteidiger zu verständigen. Sie ist auch über ihr Recht zu belehren, die Durchführung einer öffentlichen Verhandlung vor dem Gerichtshof zweiter Instanz zu beantragen.
+(4) Wird über eine auszuliefernde Person, die nicht durch einen Verteidiger vertreten ist, die Auslieferungshaft verhängt, so ist ihr sogleich ein Pflichtverteidiger (§ 42 Abs. 2 der Strafprozeßordnung 1975) beizugeben. Dieser hat sie bei der gemäß § 181 Abs. 2 Z 1 der Strafprozeßordnung 1975 durchzuführenden Haftverhandlung und danach so lange zu vertreten, bis ein nach § 41 Abs. 2, 3 oder 4 der Strafprozeßordnung 1975 bestellter Verteidiger einschreitet. Ein solcher ist nicht beizugeben, wenn sich die auszuliefernde Person mit der vereinfachten Auslieferung einverstanden erklärt. Mit dem Einschreiten eines gewählten Verteidigers erlischt die Bestellung des Pflichtverteidigers jedenfalls.
+(5) Die Wirksamkeit des zuletzt ergangenen Beschlusses auf Verhängung oder Fortsetzung der Auslieferungshaft ist durch die Haftfrist nicht mehr begrenzt, wenn und sobald sich die auszuliefernde Person mit der vereinfachten Auslieferung einverstanden erklärt (§ 32) oder der Gerichtshof zweiter Instanz beschließt, daß die Auslieferung zulässig sei (§ 33); Haftverhandlungen von Amts wegen finden danach nicht mehr statt.
+(6) Die auszuliefernde Person ist jedenfalls zu enthaften, wenn sie sich schon ein Jahr in Auslieferungshaft befindet, ohne daß über das Auslieferungsersuchen entschieden worden ist (§ 34). Über sechs Monate hinaus darf die Auslieferungshaft nur dann aufrechterhalten werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs des Verfahrens unvermeidbar ist und es sich bei der der Auslieferung unterliegenden strafbaren Handlung um ein Verbrechen (§ 17 des Strafgesetzbuches) handelt.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12031574","since":"1980-07-01"} -->
@@ -242,19 +246,20 @@ Behandlung einlangender Ersuchen
 § 30. Auslieferungsersuchen sind vom Bundesministerium für Justiz dem zuständigen Gerichtshof erster Instanz zur weiteren Verfügung zuzuleiten. Liegen Umstände zutage, die einer Auslieferung aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe entgegenstehen, oder ist das Ersuchen zur gesetzmäßigen Behandlung ungeeignet, so hat der Bundesminister für Justiz das Ersuchen sogleich abzulehnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12031575","since":"1980-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR12039070","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Verfahren vor dem Gerichtshof erster Instanz
-§ 31. (1) Der Untersuchungsrichter hat die auszuliefernde Person zum Auslieferungsersuchen zu vernehmen. Dabei hat er sie auch über ihre Rechte zu belehren, sich eines Verteidigers zu bedienen (§ 41 der Strafprozeßordnung 1975) sowie die Durchführung einer öffentlichen Verhandlung vor dem Gerichtshof zweiter Instanz zu beantragen. Ob die auszuliefernde Person der ihr zur Last gelegten strafbaren Handlung nach den Auslieferungsunterlagen hinreichend verdächtig ist, ist nur zu prüfen, wenn insoweit erhebliche Bedenken bestehen, insbesondere wenn Beweise vorliegen oder angeboten werden, durch die der Verdacht ohne Verzug entkräftet werden könnte.
-(2) Nach Abschluß etwa erforderlicher Erhebungen durch den Untersuchungsrichter hat die Ratskammer die Akten dem Gerichtshof zweiter Instanz mit einer begründeten Äußerung darüber vorzulegen, ob die Auslieferung zulässig ist.
+§ 31. (1) Der Untersuchungsrichter hat die auszuliefernde Person zum Auslieferungsersuchen zu vernehmen; § 29 Abs. 3 gilt sinngemäß. Ob die auszuliefernde Person der ihr zur Last gelegten strafbaren Handlung nach den Auslieferungsunterlagen hinreichend verdächtig ist, ist nur zu prüfen, wenn insoweit erhebliche Bedenken bestehen, insbesondere wenn Beweise vorliegen oder angeboten werden, durch die der Verdacht ohne Verzug entkräftet werden könnte.
+(2) Nach Abschluß etwa erforderlicher Erhebungen hat der Untersuchungsrichter die Akten dem Gerichtshof zweiter Instanz mit einer begründeten Äußerung darüber vorzulegen, ob die Auslieferung zulässig ist.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12031576","since":"1980-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR12039071","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Vereinfachte Auslieferung
-§ 32. (1) Hat sich die auszuliefernde Person bei ihrer Vernehmung mit der Auslieferung einverstanden erklärt und eingewilligt, ohne Durchführung des förmlichen Auslieferungsverfahrens übergeben zu werden, so hat der Gerichtshof erster Instanz die Akten nach Einholung einer Äußerung des Staatsanwaltes unmittelbar dem Bundesministerium für Justiz zu übermitteln.
+§ 32. (1) Die auszuliefernde Person kann sich auf Grund eines ausländischen Ersuchens um Auslieferung oder um Verhängung der Auslieferungshaft mit der Auslieferung einverstanden erklären und einwilligen, ohne Durchführung eines förmlichen Auslieferungsverfahrens übergeben zu werden. Befindet sich die auszuliefernde Person in Auslieferungshaft, so kann sie diese Einwilligung jedoch frühestens in der gemäß § 181 Abs. 2 Z 1 der Strafprozeßordnung 1975 durchzuführenden Haftverhandlung wirksam abgeben. Die Einwilligung wird jedenfalls nur dann rechtsgültig, wenn sie gerichtlich zu Protokoll gegeben wird.
 (2) Der Untersuchungsrichter hat die auszuliefernde Person zu belehren, daß sie im Fall einer Auslieferung nach Abs. 1 keinen Anspruch auf den Schutz nach § 23 Abs. 1 und 2 oder nach entsprechenden Bestimmungen in zwischenstaatlichen Vereinbarungen habe, und daß sie ihre Einwilligung nur bis zur Anordnung der Übergabe durch den Bundesminister für Justiz wirksam widerrufen könne.
-(3) Die vereinfachte Auslieferung Jugendlicher ist unzulässig.
+(3) Die vereinfachte Auslieferung eines Jugendlichen ist nur zulässig, wenn auch sein gesetzlicher Vertreter zustimmt oder er durch einen Verteidiger vertreten ist.
+(4) Hat sich die auszuliefernde Person mit der vereinfachten Auslieferung einverstanden erklärt, so hat der Untersuchungsrichter die Akten unmittelbar dem Bundesministerium für Justiz vorzulegen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12031577","since":"1980-07-01"} -->
@@ -277,11 +282,11 @@ Bewilligung und Ablehnung der Auslieferung
 (4) Der Bundesminister für Justiz hat seine Entscheidung dem ersuchenden Staat und, abgesehen vom Fall der vereinfachten Auslieferung, auch dem Gerichtshof zweiter Instanz mitzuteilen, der im Weg des Gerichtshofes erster Instanz die Benachrichtigung der auszuliefernden Person und ihres Verteidigers veranlaßt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12031579","since":"1980-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR12039072","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Unterlagen
 § 35. (1) Die Zulässigkeit der Auslieferung ist an Hand des Auslieferungsersuchens und seiner Unterlagen zu prüfen. Diese Unterlagen müssen jedenfalls die Ausfertigung oder die beglaubigte Abschrift oder Ablichtung eines gerichtlichen Haftbefehles, einer Urkunde von gleicher Wirksamkeit oder einer vollstreckbaren verurteilenden Entscheidung umfassen.
-(2) Der Bundesminister für Justiz kann in jeder Lage des Verfahrens von sich aus oder auf Antrag der Ratskammer oder des Gerichtshofes zweiter Instanz von dem um die Auslieferung ersuchenden Staat eine Ergänzung der Unterlagen verlangen und hiefür eine angemessene Frist bestimmen. Bei fruchtlosem Ablauf dieser Frist ist auf Grund der vorhandenen Unterlagen zu entscheiden.
+(2) Der Bundesminister für Justiz kann in jeder Lage des Verfahrens von sich aus oder auf Antrag des Untersuchungsrichters oder des Gerichtshofes zweiter Instanz von dem um die Auslieferung ersuchenden Staat eine Ergänzung der Unterlagen verlangen und hiefür eine angemessene Frist bestimmen. Bei fruchtlosem Ablauf dieser Frist ist auf Grund der vorhandenen Unterlagen zu entscheiden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12031580","since":"1980-07-01"} -->
@@ -396,15 +401,16 @@ Unterlagen
 - 3. die durchzuliefernde Person transportunfähig wird.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12031594","since":"1980-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR12039073","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 IV. HAUPTSTÜCK
 Rechtshilfe für das Ausland
 ERSTER ABSCHNITT
 Voraussetzungen
 Allgemeiner Grundsatz
-§ 50. (1) In Strafverfahren oder Verfahren zur Anordnung vorbeugender Maßnahmen, in Angelegenheiten der Tilgung und des Strafregisters, in Verfahren über die Entschädigung für strafgerichtliche Anhaltung und Verurteilung, in Gnadensachen und in Angelegenheiten des Straf- und Maßnahmenvollzuges kann nach den Bestimmungen dieses Bundesgesetzes auf Ersuchen einer ausländischen Behörde Rechtshilfe geleistet werden.
+§ 50. (1) In Strafsachen einschließlich der Verfahren zur Anordnung vorbeugender Maßnahmen und zum Ausspruch einer vermögensrechtlichen Anordnung sowie der Angelegenheiten der Tilgung und des Strafregisters, der Verfahren über die Entschädigung für strafgerichtliche Anhaltung und Verurteilung, der Gnadensachen und der Angelegenheiten des Straf- und Maßnahmenvollzuges kann nach den Bestimmungen dieses Bundesgesetzes auf Ersuchen einer ausländischen Behörde Rechtshilfe geleistet werden.
 (2) Als Behörde im Sinn des Abs. 1 ist ein Gericht, eine Staatsanwaltschaft oder eine in Angelegenheiten des Straf- oder Maßnahmenvollzuges tätige Behörde anzusehen.
+(3) Rechtshilfe im Sinn des Abs. 1 ist jede Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird. Sie umfaßt auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12031622","since":"1980-07-01"} -->
@@ -447,20 +453,21 @@ Unzulässigkeit der Rechtshilfe
 (2) Die Überstellung unterbricht den Vollzug der Untersuchungs- oder Strafhaft oder der vorbeugenden Maßnahme nicht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12036251","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+<!-- {"label":"§ 55","id":"NOR12039074","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 ZWEITER ABSCHNITT
 Zuständigkeit und Verfahren
 Zuständigkeit zur Erledigung eines Rechtshilfeersuchens
-§ 55. (1) Zur Erledigung eines Rechtshilfeersuchens ist unbeschadet der Abs. 2 und 3 das Bezirksgericht, in den Fällen, in denen die Entscheidung nach der Strafprozeßordnung 1975 der Ratskammer vorbehalten ist, der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Rechtshilfehandlung vorzunehmen ist. Die §§ 22 und 23 des Jugendgerichtsgesetzes 1961 sind sinngemäß anzuwenden. Auskünfte über ein Strafverfahren, über die Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme hat das zuständige Gericht zu erteilen, für Ersuchen um Überlassung von Akten ist die Stelle zuständig, von der die Akten geführt werden. Soll eine im Gefangenenhaus eines Gerichtshofes in Haft befindliche Person vernommen werden, so ist dieser Gerichtshof zuständig. Ist nach diesen Bestimmungen eine Zuständigkeit nicht feststellbar, so ist das Bezirksgericht Innere Stadt Wien, in den Fällen, in denen die Entscheidung dem Gerichtshof erster Instanz vorbehalten ist, das Landesgericht für Strafsachen Wien zuständig.
+§ 55. (1) Zur Erledigung eines Rechtshilfeersuchens ist unbeschadet der Abs. 2 und 3 das Bezirksgericht, in den Fällen, in denen die Entscheidung nach der Strafprozeßordnung 1975 der Ratskammer vorbehalten ist oder in denen um eine Durchsuchung, Beschlagnahme oder einstweilige Verfügung ersucht wird, der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Rechtshilfehandlung vorzunehmen ist. Die §§ 23 und 24 des Jugendgerichtsgesetzes 1988 sind sinngemäß anzuwenden. Wird um Genehmigung einer grenzüberschreitenden Observation ersucht, so ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Grenze voraussichtlich überschritten werden wird; im Fall einer Observation in einem nach Österreich einfliegenden Luftfahrzeug aber der Gerichtshof, in dessen Sprengel der Ort der Landung liegt. Auskünfte über ein Strafverfahren, über die Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme hat das zuständige Gericht zu erteilen, für Ersuchen um Überlassung von Akten ist die Stelle zuständig, von der die Akten geführt werden. Soll eine im Gefangenenhaus eines Gerichtshofes in Haft befindliche Person vernommen werden, so ist dieser Gerichtshof zuständig. Ist nach diesen Bestimmungen eine Zuständigkeit nicht feststellbar, so ist das Bezirksgericht Innere Stadt Wien, in den Fällen, in denen die Entscheidung dem Gerichtshof erster Instanz vorbehalten ist, das Landesgericht für Strafsachen Wien zuständig.
 (2) Befindet sich eine zu überstellende Person in Strafhaft oder im Maßnahmenvollzug, so entscheidet über das Ersuchen um Überstellung das im § 16 des Strafvollzugsgesetzes bezeichnete Gericht durch einen Einzelrichter, ansonsten das Gericht, auf dessen Anordnung die Haft beruht. Die Entscheidung ist dem Bundesministerium für Justiz mitzuteilen. Der Bundesminister für Justiz hat die Überstellung abzulehnen, wenn einer der in den §§ 2 und 3 Abs. 1 angeführten Umstände vorliegt. Die Überstellung zu dem in Betracht kommenden Grenzübergang oder zu dem sonst vereinbarten Übergabeort hat durch Justizwachebeamte zu erfolgen.
 (3) Soll eine in einem anderen Staat in Haft befindliche Person zur Vornahme wichtiger Untersuchungshandlungen, insbesondere zum Zweck ihrer Vernehmung oder Gegenüberstellung, durch das Gebiet der Republik Österreich in einen dritten Staat überstellt werden, so sind die §§ 44, 47 und 49 sinngemäß anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12031599","since":"1980-07-01"} -->
+<!-- {"label":"§ 56","id":"NOR12039075","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Form und Inhalt eines Rechtshilfeersuchens
-§ 56. Rechtshilfe darf nur geleistet werden, wenn dem Ersuchen der Sachverhalt und die rechtliche Beurteilung der dem Ersuchen zugrunde liegenden strafbaren Handlung entnommen werden kann. Bei Zustellersuchen genügt ein Hinweis auf die im ersuchenden Staat anzuwendenden oder angewendeten strafgesetzlichen Bestimmungen. Einem Ersuchen um Durchsuchung von Personen oder Räumen, um Beschlagnahme von Gegenständen oder um Überwachung eines Fernmeldeverkehrs muß die Ausfertigung, beglaubigte Abschrift oder Ablichtung der richterlichen Anordnung beigefügt sein.
+§ 56. (1) Rechtshilfe darf nur geleistet werden, wenn dem Ersuchen der Sachverhalt und die rechtliche Beurteilung der dem Ersuchen zugrunde liegenden strafbaren Handlung entnommen werden kann. Bei Zustellersuchen genügt ein Hinweis auf die im ersuchenden Staat anzuwendenden oder angewendeten strafgesetzlichen Bestimmungen.
+(2) Einem Ersuchen um Durchsuchung von Personen oder Räumen, um Beschlagnahme von Gegenständen oder um Überwachung eines Fernmeldeverkehrs muß die Ausfertigung, beglaubigte Abschrift oder Ablichtung der Anordnung der zuständigen Behörde beigefügt sein. Handelt es sich nicht um die Anordnung eines Gerichts, so muß eine Erklärung der um die Rechtshilfe ersuchenden Behörde vorliegen, daß die für diese Maßnahme erforderlichen Voraussetzungen nach dem im ersuchenden Staat geltenden Recht erfüllt sind.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12031600","since":"1980-07-01"} -->
@@ -470,24 +477,24 @@ Form und Inhalt eines Rechtshilfeersuchens
 (2) Ist das ersuchte Gericht oder die ersuchte Staatsanwaltschaft zur Erledigung nicht zuständig, so ist das Rechtshilfeersuchen an das zuständige Gericht oder an die sonst zuständige Behörde weiterzuleiten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12031601","since":"1980-07-01"} -->
+<!-- {"label":"§ 58","id":"NOR12039076","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Anzuwendende Verfahrensvorschriften
-§ 58. Die Rechtshilfe ist nach den im Inland geltenden Vorschriften über das strafgerichtliche Verfahren zu leisten. Einem Ersuchen um Einhaltung eines bestimmten, davon abweichenden Vorganges ist jedoch zu entsprechen, wenn dieser Vorgang mit den Grundsätzen des österreichischen Strafverfahrens vereinbar ist.
+§ 58. Die Rechtshilfe ist nach den im Inland geltenden Vorschriften über das strafgerichtliche Verfahren zu leisten. Einem Ersuchen um Einhaltung eines bestimmten, davon abweichenden Vorganges ist jedoch zu entsprechen, wenn dieser Vorgang mit den Grundsätzen des österreichischen Strafverfahrens vereinbar ist. Wird Rechtshilfe durch eine Beschlagnahme (§ 143 der Strafprozeßordnung 1975) oder einstweilige Verfügung (§ 144a der Strafprozeßordnung 1975) geleistet, so ist diese zu befristen; hievon ist die ersuchende ausländische Behörde auf dem vorgesehenen Weg zu benachrichtigen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12031602","since":"1980-07-01"} -->
+<!-- {"label":"§ 59","id":"NOR12039077","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Zulassung ausländischer Organe und am Verfahren Beteiligter zu
 Rechtshilfehandlungen
-§ 59. (1) Die Vornahme von Erhebungen und Verfahrenshandlungen nach diesem Bundesgesetz durch ausländische Organe auf dem Gebiet der Republik Österreich ist unzulässig. Dem zuständigen ausländischen Richter, Staatsanwalt und anderen am Verfahren beteiligten Personen sowie ihren Rechtsbeiständen ist jedoch die Anwesenheit und Mitwirkung bei Rechtshilfehandlungen zu gestatten, wenn dies zur sachgemäßen Erledigung des Rechtshilfeersuchens erforderlich erscheint. Die hiezu erforderlichen Dienstverrichtungen ausländischer Organe bedürfen der Bewilligung durch den Bundesminister für Justiz.
+§ 59. (1) Die Vornahme von Erhebungen und Verfahrenshandlungen nach diesem Bundesgesetz durch ausländische Organe auf dem Gebiet der Republik Österreich ist unzulässig. Dem zuständigen ausländischen Richter, Staatsanwalt und anderen am Verfahren beteiligten Personen sowie ihren Rechtsbeiständen ist jedoch die Anwesenheit und Mitwirkung bei Rechtshilfehandlungen zu gestatten, wenn dies zur sachgemäßen Erledigung des Rechtshilfeersuchens erforderlich erscheint. Die hiezu erforderlichen Dienstverrichtungen ausländischer Organe bedürfen, außer im Fall grenzüberschreitender Observationen, der Bewilligung durch den Bundesminister für Justiz.
 (2) Personen, welchen die Anwesenheit bei einer Rechtshilfehandlung nach Abs. 1 gestattet worden ist, dürfen während ihres Aufenthaltes im Inland wegen einer vor ihrer Einreise begangenen Handlung nicht verfolgt, bestraft oder in ihrer persönlichen Freiheit beschränkt werden. Die Verfolgung, Bestrafung oder Beschränkung der persönlichen Freiheit ist aber zulässig,
 - 1. wenn sich die zur Rechtshilfehandlung zugelassene Person nach Abschluß der Rechtshilfehandlung länger als fünfzehn Tage auf dem Gebiet der Republik Österreich aufhält, obwohl sie es verlassen konnte und durfte, oder
 - 2. wenn sie nach Verlassen des Gebietes der Republik Österreich freiwillig zurückkehrt oder rechtmäßig zurückgebracht wird.
 (3) Befindet sich eine zur Rechtshilfehandlung zugelassene Person im Ausland in Haft, so kann sie auf Ersuchen des anderen Staates übernommen werden, wenn die Haft auf der Verurteilung eines zuständigen Gerichtes beruht oder ein auch nach österreichischem Recht anerkannter Haftgrund besteht. Die überstellte Person ist im Inland in Haft zu halten und nach Durchführung der Rechtshilfehandlung unverzüglich zurückzustellen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12031603","since":"1980-07-01"} -->
+<!-- {"label":"§ 60","id":"NOR12039078","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 V. HAUPTSTÜCK
 Übernahme der Strafverfolgung und der Überwachung; Vollstreckung
@@ -496,7 +503,7 @@ ERSTER ABSCHNITT
 Übernahme der Strafverfolgung
 Zuständigkeit und Verfahren
 § 60. (1) Ersuchen um Übernahme der Strafverfolgung sind vom Bundesministerium für Justiz vorläufig zu prüfen. Kann das Ersuchen zu einer Strafverfolgung keinen Anlaß geben, so hat der Bundesminister für Justiz die weitere Behandlung des Ersuchens abzulehnen, andernfalls das Ersuchen der zuständigen Staatsanwaltschaft zu übersenden. Der Bundesminister für Justiz kann in jede Lage des Verfahrens von sich aus oder auf Antrag des Gerichtes oder des Staatsanwaltes von dem um die Übernahme der Strafverfolgung ersuchenden Staat eine Ergänzung der Unterlagen verlangen. Er hat den ersuchenden Staat von den getroffenen Verfügungen und vom Ergebnis eines Strafverfahrens zu verständigen.
-(2) Ist die Strafverfolgung zu übernehmen, eine örtliche Zuständigkeit aber nicht feststellbar und liegt dem Verfahren eine nach österreichischem Recht in die Zuständigkeit der Bezirksgerichte fallende strafbare Handlung zugrunde, so ist das Strafbezirksgericht Wien, ansonsten das Landesgericht für Strafsachen Wien, bei jugendlichen in beiden Fällen aber der Jugendgerichtshof Wien zuständig.
+(2) Ist die Strafverfolgung zu übernehmen, eine örtliche Zuständigkeit aber nicht feststellbar und liegt dem Verfahren eine nach österreichischem Recht in die Zuständigkeit der Bezirksgerichte fallende strafbare Handlung zugrunde, so ist das Bezirksgericht Innere Stadt Wien, ansonsten das Landesgericht für Strafsachen Wien, bei jugendlichen in beiden Fällen aber der Jugendgerichtshof Wien zuständig.
 (3) Gründet sich die österreichische Gerichtsbarkeit ausschließlich auf eine zwischenstaatliche Vereinbarung, so hat das Gericht den Verdächtigen zu den Voraussetzungen für die Übernahme der Strafverfolgung zu vernehmen.
 
 ## § 61
@@ -519,35 +526,38 @@ Zuständigkeit und Verfahren
 § 62. Die Überwachung soll den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abhalten. Soweit es hiezu notwendig oder zweckmäßig ist, sind unter Bedachtnahme auf die ausländische Entscheidung die nach österreichischem Recht hiefür vorgesehenen Maßnahmen (§§ 51 und 52 des Strafgesetzbuches) anzuordnen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12031606","since":"1980-07-01"} -->
+<!-- {"label":"§ 63","id":"NOR12039079","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Zuständigkeit und Verfahren
 § 63. (1) Ersuchen um Übernahme der Überwachung sind vom Bundesministerium für Justiz dem zuständigen Gericht (Abs. 2) zuzuleiten. Kann ein Ersuchen aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe keinen Anlaß zu einer Überwachung geben oder ist das Ersuchen zur gesetzmäßigen Behandlung ungeeignet, so hat der Bundesminister für Justiz die weitere Behandlung des Ersuchens abzulehnen. Er kann in jeder Lage des Verfahrens von sich aus oder auf Antrag des Gerichtes von dem um die Übernahme der Überwachung ersuchenden Staat eine Ergänzung der Unterlagen verlangen.
-(2) Zur Entscheidung über das Ersuchen um Überwachung sowie zur Anordnung der Überwachungsmaßnahmen ist das Gericht örtlich zuständig, in dessen Sprengel der Verurteilte seinen Wohnsitz oder Aufenthalt hat. Liegt der ausländischen Verurteilung eine nach österreichischem Recht in die Zuständigkeit der Bezirksgerichte fallende strafbare Handlung zugrunde, so ist für die Anordnung der erforderlichen Maßnahmen das Bezirksgericht, sonst der Einzelrichter des Gerichtshofes erster Instanz zuständig. Die §§ 22 und 23 des Jugendgerichtsgesetzes 1961 sind sinngemäß anzuwenden. Gegen diesen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die binnen vierzehn Tagen einzubringende Beschwerde an den übergeordneten Gerichtshof offen.
+(2) Zur Entscheidung über das Ersuchen um Überwachung sowie zur Anordnung der Überwachungsmaßnahmen ist das Gericht örtlich zuständig, in dessen Sprengel der Verurteilte seinen Wohnsitz oder Aufenthalt hat. Liegt der ausländischen Verurteilung eine nach österreichischem Recht in die Zuständigkeit der Bezirksgerichte fallende strafbare Handlung zugrunde, so ist für die Anordnung der erforderlichen Maßnahmen das Bezirksgericht, sonst der Einzelrichter des Gerichtshofes erster Instanz zuständig. Die §§ 23 und 24 des Jugendgerichtsgesetzes 1988 sind sinngemäß anzuwenden. Gegen diesen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die binnen vierzehn Tagen einzubringende Beschwerde an den übergeordneten Gerichtshof offen.
 (3) Der Bundesminister für Justiz hat dem ersuchenden Staat die Entscheidung über das Ersuchen um Übernahme der Überwachung auf dem vorgesehenen Weg mitzuteilen und ihn von den auf Grund dieses Ersuchens angeordneten Maßnahmen und deren Ergebnis zu verständigen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12031607","since":"1980-07-01"} -->
+<!-- {"label":"§ 64","id":"NOR12039080","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-DRITTER ABSCHNITT
-Vollstreckung ausländischer strafgerichtlicher Entscheidungen
-Voraussetzungen
-§ 64. (1) Die Vollsteckung oder weitere Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der eine Geld- oder Freiheitsstrafe oder eine vorbeugende Maßnahme rechtskräftig ausgesprochen worden ist, ist auf Ersuchen eines anderen Staates zulässig, wenn
+**DRITTER ABSCHNITT**
+**Vollstreckung ausländischer strafgerichtlicher Entscheidungen**
+**Voraussetzungen**
+§ 64. (1) Die Vollstreckung oder weitere Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der eine Geld- oder Freiheitsstrafe, eine vorbeugende Maßnahme oder eine vermögensrechtliche Anordnung rechtskräftig ausgesprochen worden ist, ist auf Ersuchen eines anderen Staates zulässig, wenn
 - 1. die Entscheidung des ausländischen Gerichtes in einem den Grundsätzen des Art. 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen ist,
-- 2. die Verurteilung wegen einer Handlung erfolgt ist, die nach österreichischem Recht mit gerichtlicher Strafe bedroht ist,
-- 3. die Verurteilung nicht wegen einer der in den §§ 14 und 15 angeführten strafbaren Handlungen erfolgt ist,
-- 4. die Vollstreckung der Strafe, wäre auf sie von einem österreichischen Gericht erkannt worden, noch nicht verjährt wäre,
-- 5. der Verurteilte nicht wegen der Tat im Inland verfolgt wird, rechtskräftig verurteilt oder freigesprochen oder sonst außer Verfolgung gesetzt worden ist,
-- 6. der Verurteilte österreichischer Staatsbürger ist und seinen Wohnsitz oder Aufenthalt im Inland hat und
-- 7. der Verurteilte der inländischen Vollstreckung zugestimmt hat.
-(2) Der Vollzug vorbeugender Maßnahmen ist nur zulässig, wenn das österreichische Recht eine gleichartige Maßnahme vorsieht.
+- 2. die Entscheidung wegen einer Handlung ergangen ist, die nach österreichischem Recht mit gerichtlicher Strafe bedroht ist,
+- 3. die Entscheidung nicht wegen einer der in den §§ 14 und 15 angeführten strafbaren Handlungen ergangen ist,
+- 4. nach österreichischem Recht noch keine Verjährung der Vollstreckbarkeit eingetreten wäre,
+- 5. der durch die Entscheidung des ausländischen Gerichtes Betroffene nicht wegen der Tat im Inland verfolgt wird, rechtskräftig verurteilt oder freigesprochen oder sonst außer Verfolgung gesetzt worden ist.
+(2) Die Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der eine Freiheitsstrafe oder vorbeugende Maßnahme ausgesprochen worden ist, ist nur zulässig, wenn der Verurteilte österreichischer Staatsbürger ist, seinen Wohnsitz oder Aufenthalt im Inland hat und der inländischen Vollstreckung zugestimmt hat.
+(3) Der Vollzug vorbeugender Maßnahmen ist nur zulässig, wenn das österreichische Recht eine gleichartige Maßnahme vorsieht.
+(4) Die Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der vermögensrechtliche Anordnungen getroffen werden, ist nur zulässig, soweit nach österreichischem Recht die Voraussetzungen für eine Geldstrafe, eine Abschöpfung der Bereicherung, einen Verfall oder eine Einziehung vorliegen und eine entsprechende inländische Anordnung noch nicht ergangen ist.
+(5) Die Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der eine Geldstrafe oder eine Abschöpfung der Bereicherung ausgesprochen worden ist, ist überdies nur zulässig, wenn die Einbringung im Inland zu erwarten ist und der Betroffene gehört worden ist, sofern er erreichbar ist.
+(6) Die Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der ein Verfall oder eine Einziehung rechtskräftig ausgesprochen worden ist, ist überdies nur zulässig, wenn sich von der Entscheidung erfaßte Gegenstände oder Vermögenswerte im Inland befinden und der Betroffene gehört worden ist, sofern er erreichbar ist.
+(7) Geldstrafen, abgeschöpfte Geldbeträge, verfallene Vermögenswerte und eingezogene Gegenstände fallen dem Bund zu.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12031608","since":"1980-07-01"} -->
+<!-- {"label":"§ 65","id":"NOR12039081","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Inländische Vollstreckungsentscheidung
-§ 65. (1) Wird die Vollstreckung einer von einem ausländischen Gericht ausgesprochenen Strafe oder vorbeugenden Maßnahme übernommen, so ist unter Bedachtnahme auf diese Strafe oder Maßnahme nach österreichischem Recht die im Inland zu vollstreckende Strafe oder vorbeugende Maßnahme festzusetzen.
-(2) Der Verurteilte darf durch die Übernahme der Vollstreckung nicht ungünstiger gestellt werden als durch die Vollstreckung oder weitere Vollstreckung im anderen Staat.
+**Inländische Vollstreckungsentscheidung**
+§ 65. (1) Wird die Vollstreckung einer ausländischen gerichtlichen Entscheidung in Strafsachen übernommen, so ist unter Bedachtnahme auf die darin ausgesprochene Maßnahme nach österreichischem Recht die im Inland zu vollstreckende Strafe, vorbeugende Maßnahme oder vermögensrechtliche Anordnung zu bestimmen. Ein in einer ausländischen gerichtlichen Entscheidung angeordneter Verfall kann auch im Inland als Verfall vollstreckt werden, wenn nach österreichischem Recht eine Abschöpfung der Bereicherung stattfände.
+(2) Der von der Entscheidung Betroffene darf durch die Übernahme der Vollstreckung nicht ungünstiger gestellt werden als durch die Vollstreckung im anderen Staat.
 (3) Die §§ 38 und 66 des Strafgesetzbuches sind sinngemäß anzuwenden.
 
 ## § 66
@@ -557,12 +567,12 @@ Behandlung einlangender Ersuchen
 § 66. Ersuchen um Vollstreckung ausländischer strafgerichtlicher Entscheidungen sind vom Bundesministerium für Justiz dem zuständigen Gerichtshof erster Instanz (§ 67 Abs. 1) zuzuleiten. Liegen bereits zum Zeitpunkt des Einlangens des Ersuchens Umstände zutage, die eine Übernahme der Vollstreckung aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe unzulässig machen, oder ist das Ersuchen zur gesetzmäßigen Behandlung ungeeignet, so hat der Bundesminister für Justiz das Ersuchen sogleich abzulehnen. Der Bundesminister für Justiz kann in jeder Lage des Verfahrens von sich aus oder auf Antrag des Gerichtshofes erster Instanz von dem um Übernahme der Vollstreckung ersuchenden Staat eine Ergänzung der Unterlagen verlangen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12031610","since":"1980-07-01"} -->
+<!-- {"label":"§ 67","id":"NOR12039082","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Zuständigkeit und Verfahren
-§ 67. (1) Zur Entscheidung über das Ersuchen um Vollstreckung und die Anpassung der vom ersuchenden Staat ausgesprochenen Strafe oder vorbeugenden Maßnahme (§ 65) ist der im § 26 Abs. 1 bezeichnete Gerichtshof erster Instanz zuständig, der in der im § 13 Abs. 3 der Strafprozeßordnung 1975 bezeichneten Zusammensetzung durch Beschluß zu entscheiden hat. Gegen diesen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz offen.
+§ 67. (1) Über das Ersuchen um Vollstreckung und die Anpassung der Strafe, der vorbeugenden Maßnahme oder der Abschöpfung der Bereicherung entscheidet der im § 26 Abs. 1 bezeichnete Gerichtshof erster Instanz, des Verfalls oder der Einziehung jedoch der Gerichtshof erster Instanz, in dessen Sprengel sich der Vermögenswert oder Gegenstand befindet, durch einen Senat von drei Richtern (§ 13 Abs. 3 der Strafprozeßordnung 1975) mit Beschluß. Gegen diesen Beschluß steht dem öffentlichen Ankläger und dem Betroffenen die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz offen.
 (2) Der Bundesminister für Justiz hat dem ersuchenden Staat die Entscheidung über das Ersuchen um Übernahme der Vollstreckung auf dem vorgesehenen Weg mitzuteilen und ihn von der Vollstreckung zu verständigen.
-(3) Nach der Übernahme der Vollstreckung darf ein Strafverfahren wegen der dem Urteil zugrunde liegenden Tat nicht mehr eingeleitet werden.
+(3) Nach der Übernahme der Vollstreckung einer Strafe oder vorbeugenden Maßnahme darf ein Strafverfahren wegen der dem Urteil zugrundeliegenden Tat nicht mehr eingeleitet werden.
 (4) Auf den Vollzug, die bedingte Entlassung und das Gnadenrecht sind die Bestimmungen des österreichischen Rechts anzuwenden.
 (5) Der Vollzug ist jedenfalls zu beenden, wenn die Vollstreckbarkeit der Strafe oder vorbeugenden Maßnahme nach dem Recht des ersuchenden Staates erlischt.
 
@@ -644,29 +654,30 @@ Erwirkung der Übernahme der Strafverfolgung
 (5) Vor einem Ersuchen um Übernahme der Strafverfolgung ist der Verdächtige zu hören, wenn er sich im Inland befindet.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12031618","since":"1980-07-01"} -->
+<!-- {"label":"§ 75","id":"NOR12039083","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Erwirkung der Überwachung
-§ 75. (1) Besteht Anlaß, einen anderen Staat um die Überwachung einer Person zu ersuchen, für die auf Grund der Entscheidung eines inländischen Gerichtes nach den §§ 43, 45, 46 oder 47 des Strafgesetzbuches oder § 13 des Jugendgerichtsgesetzes 1961 eine Probezeit bestimmt worden ist, so hat der Vorsitzende (Einzelrichter) des Gerichtes, das in erster Instanz diese Entscheidung gefällt hat, dem Bundesministerium für Justiz die zur Erwirkung der Überwachung erforderlichen Unterlagen zu übermitteln. Vor einem Ersuchen um Überwachung ist eine Äußerung des Staatsanwaltes einzuholen und der Verurteilte zu hören, wenn er sich im Inland befindet.
+§ 75. (1) Besteht Anlaß, einen anderen Staat um die Überwachung einer Person zu ersuchen, für die auf Grund der Entscheidung eines inländischen Gerichtes nach den §§ 43, 43a, 45, 46 oder 47 des Strafgesetzbuches oder § 13 des Jugendgerichtsgesetzes 1988 eine Probezeit bestimmt worden ist, so hat der Vorsitzende (Einzelrichter) des Gerichtes, das in erster Instanz diese Entscheidung gefällt hat, dem Bundesministerium für Justiz die zur Erwirkung der Überwachung erforderlichen Unterlagen zu übermitteln. Vor einem Ersuchen um Überwachung ist eine Äußerung des Staatsanwaltes einzuholen und der Verurteilte zu hören, wenn er sich im Inland befindet.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12031619","since":"1980-07-01"} -->
+<!-- {"label":"§ 76","id":"NOR12039084","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **Erwirkung der Vollstreckung**
-§ 76. (1) Besteht Anlaß, einen anderen Staat um die Übernahme der Vollstreckung einer rechtskräftig verhängten Strafe oder vorbeugenden Maßnahme zu ersuchen, so hat der Vorsitzende (Einzelrichter) des Gerichtes, das in erster Instanz die Strafe verhängt, die vorbeugende Maßnahme angeordnet oder die bedingte Entlassung widerrufen hat, dem Bundesministerium für Justiz die zur Erwirkung der Übernahme der Vollstreckung erforderlichen Unterlagen zu übermitteln. Der Bundesminister für Justiz hat von der Stellung des Ersuchens abzusehen, wenn anzunehmen ist, daß die Übernahme der Vollstreckung aus Gründen der in den §§ 2, 3 Abs. 1 oder in Abs. 3 Z 2 und 3 genannten Art abgelehnt werden wird.
-(2) Ein Ersuchen um Übernahme der Vollstreckung ist zulässig, wenn
+§ 76. (1) Besteht Anlaß, einen anderen Staat um die Übernahme der Vollstreckung einer rechtskräftigen Entscheidung zu ersuchen, mit der eine Strafe oder vorbeugende Maßnahme ausgesprochen oder widerrufen oder eine Abschöpfung der Bereicherung angeordnet wurde, so hat der Vorsitzende (Einzelrichter) des Gerichtes, das in erster Instanz erkannt hat, dem Bundesministerium für Justiz die zur Erwirkung der Übernahme der Vollstreckung erforderlichen Unterlagen zu übermitteln. Der Bundesminister für Justiz hat von der Stellung des Ersuchens abzusehen, wenn anzunehmen ist, daß die Übernahme der Vollstreckung aus Gründen der in den §§ 2, 3 Abs. 1 oder in Abs. 3 Z 2 und 3 genannten Art abgelehnt werden wird.
+(2) Ein Ersuchen um Übernahme der Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme ist zulässig, wenn
 - 1. sich der Verurteilte im ersuchten Staat befindet und seine Auslieferung nicht erwirkt werden kam oder von der Erwirkung der Auslieferung aus einem anderen Grund abgesehen wird, oder
 - 2. die Vollzugszwecke durch die Vollstreckung oder weitere Vollstreckung im ersuchten Staat besser erreicht werden könnten.
-(3) Um eine Übernahme der Vollstreckung darf nicht ersucht werden, wenn
+(3) Um Übernahme der Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme darf nicht ersucht werden, wenn
 - 1. der Verurteilte österreichischer Staatsbürger ist, es sei denn, daß er seinen Wohnsitz oder Aufenthalt im ersuchten Staat hat und sich dort befindet,
 - 2. zu besorgen ist, daß die Strafe oder vorbeugende Maßnahme in einer den Erfordernissen des Art. 3 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, nicht entsprechenden Weise vollstreckt würde,
 - 3. zu besorgen ist, daß der Verurteilte im Fall seiner Überstellung in den ersuchten Staat dort eine Verfolgung oder Nachteile der im § 19 Z 3 bezeichneten Art zu erwarten hätte, oder
 - 4. zu besorgen ist, daß der Verurteilte im anderen Staat in der Gesamtauswirkung erheblich schlechter gestellt wäre als durch die Vollstreckung oder weitere Vollstreckung im Inland.
-(4) Teilt der ersuchte Staat mit, daß er die Vollstreckung übernimmt, so hat diese im Inland vorläufig auf sich zu beruhen. Kehrt der Verurteilte in das Gebiet der Republik Österreich zurück, ohne daß die im ersuchten Staat auf Grund des Ersuchens um Übernahme der Vollstreckung angeordnete Strafe oder vorbeugende Maßnahme zur Gänze vollstreckt oder für den nicht vollstreckten Teil nachgesehen worden ist, so hat das Gericht den Rest der Strafe oder vorbeugenden Maßnahme vollstrecken zu lassen. Das Gericht hat jedoch von der nachträglichen Vollstreckung abzusehen und dem Verurteilten den Rest der Strafe bedingt oder unbedingt nachzusehen oder ihn aus der vorbeugenden Maßnahme bedingt oder unbedingt zu entlassen, soweit der Verurteilte durch die Vollstreckung in der Gesamtauswirkung ungünstiger gestellt wäre, als wenn die im Ausland stattgefundene Vollstreckung in Österreich stattgefunden hätte.
-(5) Wurde die Vollstreckung einer wegen mehrerer zusammentreffender strafbarer Handlungen verhängten Strafe nur wegen des auf einzelne dieser strafbaren Handlungen entfallenden Teiles erwirkt und wird die Strafe nicht im ersuchten Staat geteilt, so ist § 70 Abs. 3 sinngemäß anzuwenden.
-(6) Auf die im ersuchten Staat zu vollstreckende Strafe bleiben die Bestimmungen des österreichischen Gnadenrechtes weiterhin anwendbar.
-(7) Die Übergabe des Verurteilten an die Behörden des ersuchten Staates hat der Vorsitzende (Abs. 1) in sinngemäßer Anwendung des § 36 Abs. 1 zu veranlassen.
-(8) Vor einem Ersuchen um Übernahme der Vollstreckung ist eine Äußerung des Staatsanwaltes einzuholen und der Verurteilte zu hören, wenn er sich im Inland befindet.
+(4) Ein Ersuchen um Übernahme der Vollstreckung einer Geldstrafe oder der Anordnung einer Abschöpfung der Bereicherung ist zulässig, wenn die Einbringung im ersuchten Staat zu erwarten ist.
+(5) Teilt der ersuchte Staat mit, daß er die Vollstreckung übernimmt, so hat diese im Inland vorläufig auf sich zu beruhen. Kehrt der Verurteilte in das Gebiet der Republik Österreich zurück, ohne daß die im ersuchten Staat auf Grund des Ersuchens um Übernahme der Vollstreckung angeordnete Strafe oder vorbeugende Maßnahme zur Gänze vollstreckt oder für den nicht vollstreckten Teil nachgesehen worden ist, so hat das Gericht den Rest der Strafe oder vorbeugenden Maßnahme vollstrecken zu lassen. Das Gericht hat jedoch von der nachträglichen Vollstreckung abzusehen und dem Verurteilten den Rest der Strafe bedingt oder unbedingt nachzusehen oder ihn aus der vorbeugenden Maßnahme bedingt oder unbedingt zu entlassen, soweit der Verurteilte durch die Vollstreckung in der Gesamtauswirkung ungünstiger gestellt wäre, als wenn die im Ausland stattgefundene Vollstreckung in Österreich stattgefunden hätte.
+(6) Wurde die Vollstreckung einer wegen mehrerer zusammentreffender strafbarer Handlungen verhängten Strafe nur wegen des auf einzelne dieser strafbaren Handlungen entfallenden Teiles erwirkt und wird die Strafe nicht im ersuchten Staat geteilt, so ist § 70 Abs. 3 sinngemäß anzuwenden.
+(7) Auf die im ersuchten Staat zu vollstreckende Strafe oder vermögensrechtliche Anordnung bleiben die Bestimmungen des österreichischen Gnadenrechtes weiterhin anwendbar.
+(8) Die Übergabe des Verurteilten an die Behörden des ersuchten Staates hat der Vorsitzende (Abs. 1) in sinngemäßer Anwendung des § 36 Abs. 1 zu veranlassen.
+(9) Vor einem Ersuchen um Übernahme der Vollstreckung ist eine Äußerung des Staatsanwaltes einzuholen und der Betroffene zu hören, wenn er sich im Inland befindet.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12031620","since":"1980-07-01"} -->
