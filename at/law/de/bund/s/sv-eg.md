@@ -86,6 +86,13 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 **Schlußbestimmungen**
 § 9. Dieses Bundesgesetz tritt an dem Tag in Kraft, an dem die Verordnung für Österreich wirksam wird.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12112327","since":"1996-11-01","amended_by":"BGBl. Nr. 602/1996"} -->
+
+§ 9a. Es treten in Kraft:
+- 1. rückwirkend mit 1. Jänner 1994 § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 602/1996,
+- 2. mit 1. September 1996 § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 602/1996.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12108124","since":"1994-01-01"} -->
 
