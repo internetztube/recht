@@ -52,11 +52,11 @@ Anzuwendende Bestimmungen
 (2) Bei der Eintragung nach Abs. 1 Z 2 und 3 genügt die Bezugnahme auf die beim Firmenbuchgericht eingereichten Urkunden. Im Fall der Z 3 ist zusätzlich auch der geplante neue Sitz der Vereinigung einzutragen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12086703","since":"1995-10-01"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40053039","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 Bekanntmachungen
 § 4. (1) In die Veröffentlichung der Eintragungen ist auch der im Gründungsvertrag angeführte Unternehmensgegenstand aufzunehmen.
-(2) Die Österreichische Staatsdruckerei hat die nach Art. 11 der EWIV-Verordnung zu veröffentlichenden Angaben binnen eines Monats nach der Bekanntmachung im „Amtsblatt zur Wiener Zeitung'' dem Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften mitzuteilen.
+(2) Das Gericht hat die nach Art. 11 der EWIV-Verordnung zu veröffentlichenden Angaben binnen eines Monats nach der Bekanntmachung in der Ediktsdatei (§ 10 Abs. 1 HGB) dem Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften mitzuteilen.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR12086704","since":"1995-10-01"} -->
