@@ -52,6 +52,12 @@ language_status: "official"
 
 § 7. Jeder Bundesminister hat vorzusorgen, daß von nachgeordneten Dienststellen seines Bereiches, die mit der Durchführung wissenschaftlicher Arbeiten betraut sind, sowie von Rechtsträgern, die im Rahmen seines Zuständigkeitsbereiches Mittel zu der Durchführung wissenschaftlicher Arbeiten erhalten, ein jährlicher Bericht vorgelegt wird. Diese Berichte haben die wissenschaftlichen Tätigkeiten und Ergebnisse, die Finanzierung, die Personalsituation, die apparative und räumliche Ausstattung sowie allfällige Bedarfsanalysen, hinsichtlich von vom Bund verschiedenen Rechtsträgern nur, soweit diese Angaben im Zusammenhang mit der vom Bund zur Verfügung gestellten Finanzierung stehen, zu enthalten und sind vom zuständigen Bundesminister dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12120700","since":"1991-08-03","amended_by":"BGBl. Nr. 407/1991"} -->
+
+§ 8. (1) Der Bundesminister für Wissenschaft und Forschung hat dem Nationalrat bis zum 1. Mai eines jeden Jahres unter Bedachtnahme auf die Berichte nach § 4 Abs. 1 lit. c und § 11 Abs. 1 lit. c des Forschungsförderungsgesetzes einen Lagebericht über die aus Bundesmitteln geförderte Forschung in Österreich vorzulegen. Dieser hat insbesondere die jeweils aktuellen Schwerpunkte der Forschungspolitik und der Forschungsförderung zu enthalten.
+(2) Darüber hinaus hat die Bundesregierung dem Nationalrat in Abständen von drei Jahren bis zum 1. Mai des betroffenen Jahres unter Bedachtnahme auf die Berichte nach § 4 Abs. 1 lit. c und § 11 Abs. 1 lit. c des Forschungsförderungsgesetzes einen umfassenden Bericht über die Lage und Bedürfnisse der Forschung in Österreich vorzulegen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12120708","since":"1981-10-03","amended_by":"BGBl. Nr. 448/1981"} -->
 
@@ -289,3 +295,15 @@ Ein sechstes Mitglied ist vom Bundesminister für Wissenschaft und Forschung aus
 <!-- {"label":"§ 35","id":"NOR12120736","since":"1981-07-25"} -->
 
 § 35. § 34 gilt sinngemäß für die Bibliotheks-, Dokumentations- und Informationsdienste der in den §§ 17 bis 33 genannten Einrichtungen sowie für sonstige Einrichtungen des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens des Bundes sowie für solche Einrichtungen der Universitäten und Hochschulen.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12120738","since":"1991-08-03"} -->
+
+**ARTIKEL III**
+**Übergangsregelungen, Inkrafttreten, Vollziehung**
+(1) Der Österreichische Rat für Wissenschaft und Forschung und die Österreichische Konferenz für Wissenschaft und Forschung gemäß Art. I §§ 2 und 4 dieses Bundesgesetzes sind innerhalb von 6 Monaten nach Inkrafttreten dieses Gesetzes zu konstituieren.
+(Anm.: Abs. 2 durch Art. IV Z 2 BGBl. Nr. 434/1982 als nicht mehr geltend festgestellt.)
+(3) § 49 Abs. 4 des Universitäts-Organisationsgesetzes tritt außer Kraft.
+(3a) Die Aufhebung des § 3 Abs. 1 Z 3 und der §§ 4 und 5 durch das Bundesgesetz, BGBl. Nr. 407/1991, tritt am 1. Juli 1991 in Kraft.
+(3b) Ein Bericht gemäß § 8 Abs. 2 in der durch das Bundesgesetz BGBl. Nr. 407/1991 geänderten Fassung ist erstmals im Jahr 1994 zu legen.
+(4) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich Art. I § 8, § 11 Abs. 2 und § 13 Abs. 4 die Bundesregierung, hinsichtlich des Art. I § 2, § 3 Abs. 1 und 3, § 4, § 5 und der §§ 15 und 16 sowie 18 bis 30 und des Art. II Z 1 bis 16 der Bundesminister für Wissenschaft und Forschung, hinsichtlich des Art. II Z 17 der Bundesminister für Finanzen, im übrigen alle Bundesminister nach Maßgabe ihres Wirkungsbereiches betraut.
