@@ -340,7 +340,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40021148","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40046253","since":"2003-11-22","amended_by":"BGBl. I Nr. 101/2003"} -->
 
 Inkrafttreten und Übergangsbestimmungen
 § 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
@@ -349,6 +349,7 @@ Inkrafttreten und Übergangsbestimmungen
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (4) Die §§ 1 Abs. 5, 5a, 8 und 9, 2 Abs. 2 Z 3, 11 Abs. 3, 15a, 16, 16a, 16b, 16c, 17 Abs. 3a und 5, 18 Abs. 2a, 19a, 20 Abs. 3, 21a, 22 Abs. 5, 23 Abs. 4 und 25 in der Fassung des Artikels I des Bundesgesetzes BGBl. I Nr. 28/2001 treten mit 1. April 2001 in Kraft; gleichzeitig treten die §§ 18 Abs. 6 und 20 Abs. 8 außer Kraft.
 (5) Die §§ 1 Abs. 5 und 5a, 3 Abs. 2 bis 4, 4 Abs. 2 bis 4, 4a Abs. 1, 3 und 4, 9, 10 Abs. 7, 11 Abs. 3, 13 Abs. 1, 14 Abs. 1 und 1a, 16 Abs. 6, 16b, 18 Abs. 1 und 6, 19 Abs. 2 sowie 20 Abs. 3, 4 und 5, 22 Abs. 6 sowie die Anlage A in der Fassung des Artikels II des Bundesgesetzes BGBl. I Nr. 28/2001 treten mit dem gemäß § 16b Abs. 4 in der Fassung des Artikels I des Bundesgesetzes BGBl. I Nr. 28/2001 festgelegten Zeitpunkt in Kraft; gleichzeitig treten die §§ 3 Abs. 5, 16c und 20 Abs. 2 außer Kraft.
+(6) § 2 Abs. 2 und § 21b in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2003 treten am 1. Jänner 2004 in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12063650","since":"1992-03-01"} -->
