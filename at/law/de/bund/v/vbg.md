@@ -1624,7 +1624,7 @@ Sonderausbildung
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12109556","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 76","id":"NOR12110116","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -1645,6 +1645,10 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 (7) Es treten in Kraft:
 - 1. § 1 Abs. 3 lit. f und j, § 6a, § 26 Abs. 2 Z 7 und § 59 Abs. 1 Z 1 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994,
 - 2. § 29e Abs. 1, 2, 4, 5, 5a, 7 und 8 und § 47a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Oktober 1994.
+(8) Es treten in Kraft:
+- 1. § 26 Abs. 2b in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Jänner 1994,
+- 2. § 26 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Juli 1994,
+- 3. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2 , § 26 Abs. 2 Z 5 lit. a, § 41 Abs. 1, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 54 Abs. 1, § 61 Abs. 1 und § 70 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Jänner 1995.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
