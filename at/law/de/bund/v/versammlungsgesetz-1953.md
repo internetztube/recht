@@ -54,9 +54,18 @@ language_status: "official"
 § 8. Ausländer dürfen weder als Veranstalter noch als Ordner oder Leiter einer Versammlung zur Verhandlung öffentlicher Angelegenheiten auftreten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12006857","since":"1968-11-21","amended_by":"BGBl. Nr. 392/1968"} -->
+<!-- {"label":"§ 9","id":"NOR40034322","since":"2002-09-01","amended_by":"BGBl. I Nr. 127/2002"} -->
 
-§ 9. An den im § 2 erwähnten Versammlungen dürfen Bewaffnete nicht teilnehmen.
+§ 9. (1) An einer Versammlung dürfen keine Personen teilnehmen,
+- 1. die ihre Gesichtszüge durch Kleidung oder andere Gegenstände verhüllen oder verbergen, um ihre Wiedererkennung im Zusammenhang mit der Versammlung zu verhindern oder
+- 2. die Gegenstände mit sich führen, die ihrem Wesen nach dazu bestimmt sind, die Feststellung der Identität zu verhindern.
+(2) Von der Festnahme einer Person gemäß § 35 Z 3 des Verwaltungsstrafgesetzes 1991 wegen eines Verstoßes gegen Abs. 1 ist abzusehen, wenn der gesetzmäßige Zustand durch Anwendung eines gelinderen Mittels hergestellt werden kann; § 81 Abs. 3 bis 6 des Sicherheitspolizeigesetzes gilt sinngemäß.
+(3) Darüber hinaus kann von der Durchsetzung der Verbote nach Abs. 1 abgesehen werden, wenn eine Gefährdung der öffentlichen Ordnung, Ruhe und Sicherheit nicht zu besorgen ist.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40034323","since":"2002-09-01","amended_by":"BGBl. I Nr. 127/2002"} -->
+
+§ 9a. An den im § 2 erwähnten Versammlungen dürfen Bewaffnete nicht teilnehmen; ebenso dürfen Personen nicht teilnehmen, die Gegenstände bei sich haben, die geeignet sind und den Umständen nach nur dazu dienen, Gewalt gegen Menschen oder Sachen auszuüben.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12004659","since":"1953-08-08"} -->
@@ -110,9 +119,14 @@ language_status: "official"
 § 18. Über Berufungen gegen Verfügungen der Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet die Sicherheitsdirektion in letzter Instanz. Über Berufungen gegen Verfügungen der Sicherheitsdirektionen gemäß § 16 lit. b entscheidet der Bundesminister für Inneres.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40021200","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40034325","since":"2002-09-01","amended_by":"BGBl. I Nr. 127/2002"} -->
 
-§ 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Amtsgebiet einer Bundespolizeibehörde aber von dieser Behörde, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 360 Euro zu ahnden.
+§ 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Amtsgebiet einer Bundespolizeibehörde aber von dieser Behörde, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 720 Euro zu ahnden.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40034326","since":"2002-09-01","amended_by":"BGBl. I Nr. 127/2002"} -->
+
+§ 19a. Wer an einer Versammlung entgegen dem Verbot des § 9 Abs. 1 teilnimmt und bewaffnet ist oder andere Gegenstände gemäß § 9a bei sich hat, wird vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, im Wiederholungsfall mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen bestraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40034328","since":"2002-08-14","amended_by":"BGBl. I Nr. 127/2002"} -->
