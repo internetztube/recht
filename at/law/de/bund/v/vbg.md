@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12106623","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 1","id":"NOR12109550","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -165,7 +165,7 @@ Versetzung
 § 6. Der Vertragsbedienstete kann von Amts wegen an einen anderen Dienstort versetzt werden. Hiebei ist unter Wahrung der dienstlichen Interessen und mit Berücksichtigung der persönlichen Verhältnisse des Bediensteten eine angemessene Übersiedlungsfrist zu gewähren.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12106625","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 6a","id":"NOR12109551","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 6a. (1) Der Dienstgeber kann den Vertragsbediensteten mit seiner Zustimmung
 - 1. zu Ausbildungszwecken oder
@@ -445,12 +445,12 @@ Ansprüche bei Dienstverhinderung
 (10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs. 1 und 7 zuzurechnen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR12095333","since":"1967-01-01","amended_by":"BGBl. Nr. 237/1967"} -->
+<!-- {"label":"§ 24a","id":"NOR12109794","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 24a. (1) Dem Vertragsbediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag für die Dauer eines Kuraufenthaltes Dienstbefreiung zu gewähren, wenn
-- a) ein Sozialversicherungsträger oder ein Landesinvalidenamt die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
-- b) die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte "Kneipp-Kur") besteht und ärztlich überwacht wird.
-(2) Dem Vertragsbediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Vertragsbedienstete zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Landesinvalidenamt nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Landesinvalidenamt oder vom Sozialversicherungsträger satzungsgemäß getragen werden.
+- a) ein Sozialversicherungsträger oder ein Bundesamt für Soziales und Behindertenwesen die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
+- b) die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte „Kneipp-Kur“) besteht und ärztlich überwacht wird.
+(2) Dem Vertragsbediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Vertragsbedienstete zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Bundesamt für Soziales und Behindertenwesen nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Bundesamt für Soziales und Behindertenwesen oder vom Sozialversicherungsträger satzungsgemäß getragen werden.
 (3) Bei einem Vertragsbediensteten, der im Ausland bei einer österreichischen Dienststelle oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Organisation seinen Dienst versieht, gelten die Voraussetzungen der Abs. 1 und 2 auch dann als erfüllt, wenn nach einem Gutachten eines Sozialversicherungsträgers die ärztlichen Voraussetzungen für die Gewährung eines Kuraufenthaltes oder für die Einweisung in ein Genesungsheim vorliegen.
 (4) Eine Dienstfreistellung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
@@ -465,7 +465,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019812","since":"1994-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019813","since":"1994-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -1364,7 +1364,7 @@ Monatsentgelt
 (2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12108383","since":"1992-09-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 59","id":"NOR12109555","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 ABSCHNITT V
 Sonderbestimmungen für Vertragsbedienstete des
