@@ -40,7 +40,7 @@ Auszuschreibende Funktionen und Arbeitsplätze
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112331","since":"1996-07-01","amended_by":"BGBl. Nr. 654/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12112339","since":"1997-01-01","amended_by":"BGBl. Nr. 758/1996"} -->
 
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes:
@@ -63,7 +63,7 @@ Angelegenheiten:
   - a) Arbeitsinspektorate,
   - b) Bundesämter für Soziales und Behindertenwesen;
 - 5. im Bereich des Bundesministeriums für Finanzen:
-  - a) Bundesrechenamt,
+  - a) Bundespensionsamt,
   - b) Finanzlandesdirektionen,
   - c) Finanzprokuratur,
   - d) Österreichisches Postsparkassenamt,
@@ -109,7 +109,7 @@ Generalsekretariat des Österreichischen Bundestheaterverbandes;
 Leitung einer in den Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12109174","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 4","id":"NOR12114049","since":"1997-01-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter §3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
 - 1. der Funktionsgruppe 5 der Verwendungsgruppen A 1, M BO 1 oder M ZO 1 oder
@@ -121,7 +121,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (3) Vor der Betrauung einer Person mit einem Arbeitsplatz der Verwendungsstufen A 1 oder B 1 im Bereich der Österreichischen Bundesforste ist dieser auszuschreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12111922","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12114050","since":"1997-01-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
