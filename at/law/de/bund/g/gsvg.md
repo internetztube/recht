@@ -435,7 +435,7 @@ Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 
 <!-- {"label":"§ 25a","id":"NOR40035447","since":"2003-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
 
 **Vorläufige Beitragsgrundlage**
-§ 25a. (1) Die vorläufige monatliche Beitragsgrundlage ist
+§ 25a. (1) Die vorläufige monatliche Beitragsgrundlage ist, ausgenommen in den Fällen des Abs. 4,
 - 1. wenn eine Pflichtversicherung nach diesem Bundesgesetz im drittvorangegangenen Kalenderjahr nicht bestanden hat,
   - a) für die gemäß § 2 Abs. 1 Z 1 bis 3 Pflichtversicherten die monatliche Beitragsgrundlage gemäß § 25 Abs. 4 Z 1; § 25 Abs. 4 Z 1 letzter Satz ist anzuwenden;
   - b) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die im § 25 Abs. 4 Z 2 genannten Beträge;
@@ -444,7 +444,7 @@ bestehen in einem Kalendermonat Pflichtversicherungen gemäß § 2 Abs. 1 Z 1 bi
 Die vorläufige Beitragsgrundlage darf die in § 25 Abs. 4 und 5 genannten Beträge nicht unter- oder überschreiten.
 (2) Der gemäß Abs. 1 ermittelte Betrag ist zum Zweck der Feststellung der Beiträge um 9,3% zu erhöhen und auf Cent zu runden. Dies gilt insoweit nicht, als dadurch die vorläufige Beitragsgrundlage den in § 25 Abs. 5 genannten Betrag überschreiten würde.
 (3) Die vorläufige Beitragsgrundlage ist, sofern nichts anderes bestimmt ist, in Anwendung der Bestimmungen dieses Bundesgesetzes der Beitragsgrundlage gemäß § 25 gleichzuhalten.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 2/2002)
+(4) In den Fällen des § 25 Abs. 4 Z 1 zweiter Satz (Neuzugangsgrundlage in der Krankenversicherung) wird keine vorläufige Beitragsgrundlage gebildet.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 141/2002)
 
 ## § 26
@@ -659,7 +659,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 <!-- {"label":"§ 43","id":"NOR40022465","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Verwendung der Mittel**
-§ 43. (1) Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+§ 43. (1) Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen. Darüber hinaus hat der Versicherungsträger einmal im Kalenderjahr die Versicherten über die Kosten der von ihnen und ihren Angehörigen im Bereich der Krankenversicherung in Anspruch genommenen Sachleistungen zu informieren.
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, zulässig.
 
 ## § 43a
@@ -1761,8 +1761,12 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 <!-- {"label":"§ 122","id":"NOR40021938","since":"2003-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Bemessungsgrundlage**
-§ 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 143 liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf Cent aufzurunden.
-(2) Bei der Anwendung des Abs. 1 bleiben außer Betracht:
+§ 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127) gemäß Abs. 2 aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 143 liegenden Kalenderjahres, geteilt durch die um ein Sechstel erhöhte Zahl dieser Gesamtbeitragsgrundlagen. Liegen in dem genannten Zeitraum vorläufige Beitragsgrundlagen gemäß § 25a, die zum Stichtag noch nicht gemäß § 25 Abs. 6 nachbemessen worden sind, so gelten diese vorläufigen Beitragsgrundlagen als Beitragsgrundlagen gemäß § 25 Abs. 2. Die Bemessungsgrundlage ist auf Cent aufzurunden.
+(2) Für die Bildung der Bemessungsgrundlage gemäß Abs. 1 sind, wenn der (die) Versicherte am Stichtag (§ 113 Abs. 2) das Regelpensionsalter (§ 130 Abs. 1) bereits erreicht hat, die 180 höchsten monatlichen Gesamtbeitragsgrundlagen heranzuziehen. Liegt der Stichtag vor dem Zeitpunkt der Erreichung des Regelpensionsalters, aber
+- 1. nach Vollendung des 64. Lebensjahres bei Männern bzw. des 59. Lebensjahres bei Frauen, so erhöht sich das Ausmaß von 180 für jeden Kalendermonat, der zwischen dem Stichtag und dem Monatsersten nach Erreichung des Regelpensionsalters liegt, um jeweils 1,
+- 2. vor Vollendung des 64. Lebensjahres bei Männern bzw. des 59. Lebensjahres bei Frauen, so erhöht sich das Ausmaß von 180 um 12 und zusätzlich für je zwei vollendete Kalendermonate, die zwischen dem Stichtag und dem Monatsersten nach Erreichung des 64. Lebensjahres bei Männern bzw. des 59. Lebensjahres bei Frauen liegen, um jeweils 1
+bis zum Höchstausmaß von 216. Fällt der Zeitpunkt der Vollendung des 64. Lebensjahres bzw. des 59. Lebensjahres bzw. des Regelpensionsalters auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des zweiten Satzes. Liegen weniger Beitragsmonate vor, so sind die monatlichen Gesamtbeitragsgrundlagen der vorhandenen Beitragsgrundlagen heranzuziehen.
+(3) Bei der Anwendung des Abs. 1 bleiben außer Betracht:
   - 1. a) Beitragsmonate nach diesem Bundesgesetz, die vor dem 1. Jänner 1958 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
   - b) Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz, die vor dem 1. Jänner 1956 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
   - c) Beitragsmonate nach dem Bauern-Sozialversicherungsgesetz, die vor dem 1. Jänner 1972 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
@@ -1771,7 +1775,8 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 - 4. Beitragsmonate der Pflichtversicherung, die Zeiten nach den §§ 225 Abs. 1 Z 5 zweiter Halbsatz bzw. 226 Abs. 2 lit. c zweiter Halbsatz des Allgemeinen Sozialversicherungsgesetzes enthalten;
 - 5. Beitragsmonate der Pflichtversicherung, die Zeiten enthalten, für die aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer an den Dienstgeber ein besonderer Pensionsbeitrag geleistet worden ist, sofern für diese Zeiten ein Überweisungsbetrag nach § 175 dieses Bundesgesetzes bzw. § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. § 167 des Bauern-Sozialversicherungsgesetzes geleistet worden ist;
 - 6. Beitragsmonate der Pflichtversicherung, die Zeiten des Bezuges einer Lehrlingsentschädigung gemäß § 17 des Berufsausbildungsgesetzes enthalten.
-(3) Die Bemessungsgrundlage nach Abs. 1 ist für alle Versicherungsmonate anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt wird.
+(4) Die Bemessungsgrundlage nach Abs. 1 ist für alle Versicherungsmonate anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt wird.
+(5) Bei Anwendung des Abs. 2 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12113578","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
