@@ -311,7 +311,7 @@ Mitverwendung an einer Schule im Ausland
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12117545","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40010302","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
@@ -352,6 +352,9 @@ mit 1. September 1996.
 - 3. § 2 Abs. 12, § 7 Abs. 1 und § 9 Abs. 2b bis 2g und 3a mit 1. September 1998,
 - 4. die Aufhebung des § 7 Abs. 3 und des § 15 Abs. 11 letzter Satz mit 1. September 1998.
 (15) § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 tritt mit 1. August 1999 in Kraft. Zugleich treten § 13 Abs. 1 und 2 und § 15 Abs. 2 zweiter Satz in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft.
+(16) In der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten in Kraft:
+- 1. § 6, § 8 Abs. 6, § 9 Abs. 3, § 10 Abs. 10 und § 11 Abs. 5 Z 1 mit 1. April 2000,
+- 2. § 1, § 7 Abs. 3, § 9 Abs. 2b und § 13 Abs. 1 mit 1. September 2000.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
