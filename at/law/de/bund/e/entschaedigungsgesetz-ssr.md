@@ -36,12 +36,12 @@ language_status: "official"
 (2) Wurden Vermögenswerte erst nach dem 8. Mai 1945 erworben, so gilt ihr Verlust als an jenem Tag eingetreten, an dem der Erwerb erfolgt ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40220793","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 4","id":"NOR40220794","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 4. Entschädigung ist nicht zu leisten für
 - 1. Vermögenswerte, die einer Maßnahme (§ 1) unterzogen worden sind und in Durchführung des Briefwechsels 1 und 2 zum Vermögensvertrag österreichischen Personen ins Eigentum übertragen oder übergeben wurden;
 - 2. Vermögenswerte, die durch das tschechoslowakische Gesetz vom 30. Mai 1953 über die Geldreform, Nr. 41 Slg., betroffen wurden. Dies gilt jedoch nicht für Aktien und Kuxe, wenn diese gemäß dem tschechoslowakischen Dekret des Präsidenten der Republik vom 20. Oktober 1945, Nr. 95 Slg., registriert und hinterlegt worden sind;
-  - 3. a) Ansprüche aus Lieferungen, Leistungen und Forderungen aller Art, die von Banken im Sinne des Rekonstruktionsgesetzes, BGBl. Nr. 183/1955, und von Unternehmen im Sinne des Art. I des Versicherungswiederaufbaugesetzes BGBl. Nr. 185/1955, als Verlust ausgewiesen wurden, wenn sich diese Ansprüche gegen tschechoslowakische Personen richten, deren Vermögenswerte einer Maßnahme (§ 1) unterzogen worden sind;
+  - 3. a) Ansprüche aus Lieferungen, Leistungen und Forderungen aller Art, die von Kreditinstituten im Sinne des Rekonstruktionsgesetzes, BGBl. Nr. 183/1955, und von Unternehmen im Sinne des Art. I des Versicherungswiederaufbaugesetzes BGBl. Nr. 185/1955, als Verlust ausgewiesen wurden, wenn sich diese Ansprüche gegen tschechoslowakische Personen richten, deren Vermögenswerte einer Maßnahme (§ 1) unterzogen worden sind;
   - b) Ansprüche aus Lieferungen, Leistungen und Forderungen aller Art, wenn sich diese Ansprüche gegen andere als tschechoslowakische Personen richten;
 - 4. Vermögenswerte, soweit für deren Verlust bereits nach den Gesetzen anderer Staaten eine Leistung erbracht wurde oder ein Anspruch auf eine solche Leistung besteht;
 - 5. Ansprüche aus Patentrechten, Marken- und Musterschutzrechten.
