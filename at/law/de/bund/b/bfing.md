@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40010205","since":"1999-04-29","amended_by":"BGBl. I Nr. 69/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40014397","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -38,6 +38,9 @@ language_status: "official"
 - 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen für sonstige Rechtsträger und Sonderkonten des Bundes nach Aufforderung des Bundesministers für Finanzen.
 (2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Finanzierungsvorhaben mit Auswirkungen auf den Bundeshaushalt zu äußern.
 (3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Binnenschifffahrtsfondsgesetzes, BGBl. I Nr. 69/2000, zu besorgen.
+(4) Die Österreichische Bundesfinanzierungsagentur hat nach Aufforderung durch den Bundesminister für Finanzen im Namen und für Rechnung des Bundes unter Beachtung der Ziele gemäß § 2 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986,
+- 1. Kreditoperationen für Länder durchzuführen und abzuschließen und ihnen sodann aus diesen Mitteln Darlehen zu gewähren,
+- 2. Währungstauschverträge abzuschließen, um sodann Verträge mit Ländern einzugehen, um Verpflichtungen aus Kreditoperationen dieser Länder durch inhaltliche Überbindung der Forderungen und Verpflichtungen aus diesen Währungstauschverträgen nachträglich zu ändern.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12051470","since":"1992-12-05"} -->
@@ -103,9 +106,10 @@ language_status: "official"
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12055938","since":"1997-11-01","amended_by":"BGBl. I Nr. 124/1997"} -->
+<!-- {"label":"§ 11","id":"NOR40014398","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (4) (Verfassungsbestimmung) § 2 Abs. 1 Z 6 tritt mit 1. September 1998 außer Kraft.
+(5) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am Tage nach der Kundmachung dieses Bundesgesetzes in Kraft.

@@ -26,7 +26,7 @@ language_status: "official"
 (2) Anhänger mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen gelten als Kraftfahrzeuge im Sinne dieses Gesetzes. Für Anhänger, deren Anzahl die der ziehenden steuerpflichtigen Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen desselben Steuerschuldners übersteigt und die, bezogen auf die gesamte Anzahl der Anhänger des Steuerschuldners, die niedrigere Bemessungsgrundlage aufweisen, ist die Steuer nicht zu erheben. Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind aus dieser Berechnung auszuscheiden; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40007755","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40013796","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Steuerbefreiungen
 § 2. (1) Von der Steuer sind befreit:
@@ -39,7 +39,10 @@ Steuerbefreiungen
 - 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden und ausschließlich von jenen gezogene Anhänger;
 - 8. kraftfahrrechtlich als selbstfahrende Arbeitsmaschine und als Anhänger-Arbeitsmaschine genehmigte Fahrzeuge;
 - 9. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
-- 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der zuständigen Behörde für einen Zeitraum von mindestens 45 Tagen hinterlegt werden; der Tag, an dem die Hinterlegung erfolgt und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen;
+- 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der zuständigen Behörde hinterlegt werden,
+  - - bei Fahrzeugen, deren höchstes zulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, für einen Zeitraum von mindestens zehn Tagen,
+  - - bei anderen Fahrzeugen für einen Zeitraum von mindestens 45 Tagen;
+der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen.
 - 11. Kraftfahrzeuge von Personen, denen eine Steuerbefreiung auf Grund von Staatsverträgen, Gegenseitigkeitserklärungen oder sonst nach den Grundsätzen des zwischenstaatlichen Steuerrechtes zukommt oder auf Grund tatsächlich gewährter Gegenseitigkeit zuerkannt wird;
 - 12. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
   - a) Überreichung einer Abgabenerklärung an das Finanzamt. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; dies gilt auch, wenn der Nachweis über die Körperbehinderung erst nachträglich beigebracht wird;
@@ -75,18 +78,20 @@ Steuerbefreiungen
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40007756","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40013797","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Steuersatz
 § 5. (1) Die Steuer beträgt je Monat bei
 1. Krafträdern je Kubikzentimeter Hubraum
-a) bis 31. Mai 2000 .............................. 0,22 S;
-b) ab 1. Juni 2000 ............................ 0,33 S;
+a) bis 31. Mai 2000 ............................. 0,22 S;
+b) ab 1. Juni 2000 .............................. 0,33 S;
+c) ab 1. Jänner 2001 ............................ 0,0242 Euro;
 - 2. allen anderen Kraftfahrzeugen
   - a) mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen
     - aa) bis 31. Mai 2000 je Kilowatt der um 24 Kilowatt verringerten Motorleistung 5,50 S, mindestens 55 S, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 600 S;
     - bb) ab 1. Juni 2000 je Kilowatt der um 24 Kilowatt verringerten Motorleistung 8,30 S, mindestens 83 S, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 910 S;
-    - cc) für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich ab dem 1. Jänner 1995 die Steuer gemäß sublit. aa und bb um 20 vH, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
+    - cc) ab 1. Jänner 2001 je Kilowatt der um 24 Kilowatt verringerten Motorleistung 0,6 Euro, mindestens 6 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 66 Euro;
+    - dd) für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich ab dem 1. Jänner 1995 die Steuer gemäß sublit. aa, bb und cc um 20 vH, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
 b) mit einem höchsten zulässigen Gesamtgewicht von mehr als
 3,5 Tonnen für jede angefangene Tonne höchstes zulässiges
 Gesamtgewicht
@@ -106,17 +111,26 @@ weniger als 18 Tonnen ........................ 75 S;
 - bei Fahrzeugen mit einem höchsten zulässigen
 Gesamtgewicht von 18 Tonnen oder mehr ........ 85 S,
 höchstens 3 230 S, bei Anhängern
-höchstens 2 550 S.
-Die für einen Anhänger errechnete Monatssteuer ist jeweils um 100 S zu verringern, höchstens jedoch um den Betrag, der für den Anhänger an Steuer zu entrichten ist. Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewicht um die Sattellast zu verringern.
+höchstens 2 550 S;
+    - dd) ab 1. Jänner 2001 bis zum Inkrafttreten einer fahrleistungsabhängigen Maut gemäß § 1 des Bundesstraßenfinanzierungsgesetzes 1996 8,5 Euro, mindestens 73 Euro, höchstens 340 Euro, bei Anhängern höchstens 272 Euro;
+    - ee) ab dem Inkrafttreten einer fahrleistungsabhängigen Maut gemäß § 1 des Bundesstraßenfinanzierungsgesetzes 1996
+      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von weniger als 12 Tonnen 5,09 Euro, mindestens 43,60 Euro;
+      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von 12 Tonnen oder mehr, aber weniger als 18 Tonnen 5,45 Euro;
+      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von 18 Tonnen oder mehr 6,17 Euro, höchstens 246,80 Euro, bei Anhängern höchstens 197,44 Euro.
+Die für einen Anhänger errechnete Monatssteuer ist bis zum 31. Dezember 2000 jeweils um 100 S zu verringern, höchstens jedoch um den Betrag, der für den Anhänger an Steuer zu entrichten ist. Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewicht um die Sattellast zu verringern.
 (2) Für die Steuerberechnung gemäß Abs. 1 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Motorleistung von 50 Kilowatt, im übrigen ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
 (3) Zur Berechnung der Steuer ist der Monat mit 30 Tagen anzusetzen. Angefangene Tage zählen als volle Tage.
 (4) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug, das vorübergehend im Inland benützt wird, beträgt der Tagessteuersatz für:
-1. Krafträder ......................................... 10 S;
-ab 1. Juni 2000 .................................... 15 S;
-2. Personenkraftwagen und Kombinationskraftwagen ...... 20 S;
-ab 1. Juni 2000 .................................... 30 S;
-3. alle übrigen Kraftfahrzeuge ........................ 90 S.
+1. Krafträder ........................................ 10 S;
+ab 1. Juni 2000 ................................... 15 S;
+ab 1. Jänner 2001 ................................. 1,1 Euro;
+2. Personenkraftwagen und Kombinationskraftwagen ..... 20 S;
+ab 1. Juni 2000 ................................... 30 S;
+ab 1. Jänner 2001 ................................. 2,2 Euro;
+3. alle übrigen Kraftfahrzeuge ....................... 90 S;
+ab 1. Jänner 2001 ................................. 13 Euro.
 (5) Der Bundesminister für Finanzen ist ermächtigt, für bestimmte Gruppen von Kraftfahrzeugen mit ausländischem Kennzeichen die gemäß Abs. 4 anzuwendenden Steuersätze mit Verordnung zu erhöhen, um diese Kraftfahrzeuge einer Steuerbelastung zu unterwerfen, die der Belastung entspricht, welcher Kraftfahrzeuge mit inländischem Kennzeichen im Heimatstaat der Kraftfahrzeuge mit ausländischem Kennzeichen unterliegen. Hiebei ist auf alle Abgaben Bedacht zu nehmen, die in dem betreffenden Staat für die Benützung oder das Halten von Kraftfahrzeugen erhoben werden.
+(6) Für Zeiträume nach dem 31. Dezember 2000 ist die zu entrichtende Abgabe in Euro zu berechnen. Der berechnete Steuerbetrag ist auf den nächstliegenden Cent auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet. Die Umrechnung des Steuerbetrages in Schilling hat nach dem vom Rat der Europäischen Union gemäß Artikel 109 I Abs. 4 erster Satz des EG-Vertrages unwiderruflich festgelegten Umrechnungskurs zu erfolgen. Der ermittelte Betrag ist auf den nächstliegenden Groschen auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12053090","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
