@@ -192,13 +192,13 @@ der Ruhegenussbemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist 
 - 2. 40% der Ruhegenußberechnungsgrundlage nach § 5a nicht unterschreiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40021162","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 6a","id":"NOR40043470","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Nebengebührenzulage**
 § 6a. (1) Einem Bundestheaterbediensteten, der Anspruch auf Ruhegenuß hat, gebührt eine Nebengebührenzulage. Bundestheaterbediensteten, die gegen Auftrittshonorar verpflichtet oder bei denen Nebengebühren vertraglich ausgeschlossen waren, gebührt keine Nebengebührenzulage zum Ruhegenuß. Ihren Hinterbliebenen und Angehörigen gebührt keine Nebengebührenzulage zum Versorgungsgenuß.
 (2) Anspruchsbegründende Nebengebühren sind die den Bundestheaterbediensteten zukommenden Nebengebühren für Mehrdienstleistungen (in zeitlicher oder mengenmäßiger Hinsicht), für Erschwernisse oder für Gefährdungen.
 (3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefaßt, der 8,3 v. H. der Ruhegenußberechnungsgrundlage, höchstens jedoch 151,4 Euro beträgt.
-(4) Die Bemessungsgrundlage für die Nebengebührenzulage zum Ruhegenuß beträgt 80 v. H. des der Ruhegenußberechnungsgrundlage entsprechenden Nebengebührendurchschnittssatzes. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5 Abs. 2 ist die Bemessungsgrundlage für die Nebengebührenzulage entsprechend zu kürzen.
+(4) Die Bemessungsgrundlage für die Nebengebührenzulage zum Ruhegenuß beträgt 80 v. H. des der Ruhegenußberechnungsgrundlage entsprechenden Nebengebührendurchschnittssatzes. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5b Abs. 2 ist die Bemessungsgrundlage für die Nebengebührenzulage entsprechend zu kürzen.
 (5) Die Höhe der Nebengebührenzulage zum Ruhegenuß ergibt sich aus der Multiplikation der Bemessungsgrundlage nach Abs. 4 mit dem der Ruhegenußbemessung zugrunde liegenden Hundertsatz.
 (6) Die Nebengebührenzulage zum Versorgungsgenuß beträgt:
 - 1. für den überlebenden Ehegatten den gemäß § 17a dieses Bundesgesetzes in Verbindung mit § 15a Abs. 2, § 15b Abs. 1 und § 15c Abs. 1 des Pensionsgesetzes 1965 ermittelten Hundertsatz,
@@ -261,19 +261,14 @@ des sich nach § 5 Abs. 14 und 15 ergebenden Betrages für je 5,7 Tage der gemä
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12112851","since":"1999-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 11","id":"NOR40043471","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsgenüsse sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweils in Betracht kommenden Anpassungsfaktor nach Abs. 2 zu vervielfachen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
+Die erstmalige Anpassung eines Ruhegenusses ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhegenuss zweitfolgenden Kalenderjahres vorzunehmen.
 (2) Der Anpassungsfaktor entspricht dem für das jeweilige Kalenderjahr gemäß § 108 Abs. 5 und § 108f ASVG festgesetzten Anpassungsfaktor.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12094447","since":"1958-09-01"} -->
-
-**Sonderzahlungen.**
-§ 13. Den Empfängern von Ruhe(Versorgungs)genüssen gebühren Sonderzahlungen unter sinngemäßer Anwendung der für die Bundestheaterbediensteten des Dienststandes der gleichen Verwendungsgruppe geltenden Regelung; hiebei gebühren Beträge, die in einem Hundertsatz festgesetzt sind, mit demselben Hundertsatz, feste Beträge hingegen mit den Hundertsätzen, die der Berechnung des Ruhe(Versorgungs)genusses zugrunde gelegt werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12094449","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
@@ -315,7 +310,7 @@ des Ruhegenusses.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40066965","since":"2002-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 18a","id":"NOR40066966","since":"2003-08-21","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. Nr. 297/1995**
 § 18a. (1) § 3 Abs. 1, § 4 Abs. 1 und § 6 sind auf Bundestheaterbedienstete, die vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer österreichischen Gebietskörperschaft aufgenommen worden sind und seither bis zum Zeitpunkt ihres Ausscheidens aus dem Dienststand oder ihres Todes ununterbrochen in einem Dienstverhältnis zu einer österreichischen Gebietskörperschaft stehen oder unter Wahrung der Anwartschaft auf Ruhegenuß nach diesem Bundesgesetz aus dem Dienstverhältnis ausgeschieden sind, mit folgenden Maßgaben anzuwenden:
@@ -398,11 +393,11 @@ Jahr lit. a lit. b lit. c lit. d lit. e
 § 18d. Anläßlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuß gemäß § 18e zu berechnen. Soweit § 18e nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes sowie die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils geltenden bundesgesetzlichen Vorschriften anzuwenden.
 
 ## § 18e
-<!-- {"label":"§ 18e","id":"NOR40021163","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 18e","id":"NOR40043475","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 18e. (1) Der Vergleichsruhegenuß wird auf der Grundlage der Ruhegenußermittlungsgrundlage ermittelt.
 (2) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußermittlungsgrundlage.
-(3) Als Ruhegenußermittlungsgrundlage gilt, abgesehen von den Bestimmungen der Abs. 5 bis 9, der letzte vertragsmäßig monatlich im voraus gebührende volle Dienstbezug bis zum Höchstausmaß von monatlich 5 096,3 Euro. Der Betrag von 5 096,3 Euro ändert sich jeweils um den gleichen Hundertsatz, um den das Gehalt eines Beamten des Dienststandes der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird. Sonderzulagen, die Kinderzulage, Pauschalien aller Art, Zulagen für besonders bezeichnete Dienstleistungen, insbesondere den Nebengebühren nach § 15 des Gehaltsgesetzes 1956, BGBl. Nr. 54, entsprechende Zulagen, bleiben außer Betracht.
+(3) Als Ruhegenußermittlungsgrundlage gilt, abgesehen von den Bestimmungen der Abs. 5 bis 7, der letzte vertragsmäßig monatlich im voraus gebührende volle Dienstbezug bis zum Höchstausmaß von monatlich 5 096,3 €. Der Betrag von 5 096,3 € ändert sich jeweils um den gleichen Hundertsatz, um den das Gehalt eines Beamten des Dienststandes der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird. Sonderzulagen, die Kinderzulage, Pauschalien aller Art, Zulagen für besonders bezeichnete Dienstleistungen, insbesondere den Nebengebühren nach § 15 des Gehaltsgesetzes 1956, BGBl. Nr. 54, entsprechende Zulagen, bleiben außer Betracht.
 (4) Ist zum Zeitpunkt des Ausscheidens eines Bundestheaterbediensteten aus dem Dienststand der
 - 1. für die nächste Vorrückung oder
 - 2. für das Erreichen der Dienstalterszulage
@@ -418,7 +413,7 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 - 2. 40% der Ruhegenußermittlungsgrundlage nach Abs. 3 nicht unterschreiten.
 
 ## § 18f
-<!-- {"label":"§ 18f","id":"NOR40031418","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 18f","id":"NOR40043476","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 18f. (1) Ist der Ruhegenuß höher als der Vergleichsruhegenuß, gebührt keine Erhöhung des Ruhegenusses nach den Abs. 3 oder 4.
 (2) Ist der Vergleichsruhegenuß höher als der Ruhegenuß, ist die in den Abs. 3 oder 4 vorgesehene Vergleichsberechnung durchzuführen. Ergibt diese Vergleichsberechnung einen Erhöhungsbetrag, ist der Ruhegenuß um diesen Erhöhungsbetrag zu erhöhen.
@@ -431,7 +426,7 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 - 1. Vom Vergleichsruhegenuß ist zunächst der Betrag von 508,7 Euro abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 - 2. Das Ergebnis dieser Division ist auf drei Stellen zu runden und von der Zahl 1 abzuziehen.
 - 3. Ist der Ruhegenuß niedriger als das Produkt des Vergleichsruhegenusses mit der sich aus Z 2 ergebenden Zahl, so entspricht der Erhöhungsbetrag dieser Differenz. Andernfalls gebührt kein Erhöhungsbetrag.
-(5) Die Bundesregierung hat zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr einen Anpassungsfaktor zu ermitteln und kundzumachen, um den die Beträge für die Grenzen gemäß Abs. 3 und 4 und der Divisor in Abs. 4 Z 1 anzupassen sind. Die Höhe des Anpassungsfaktors hat sich am Anpassungsfaktor gemäß § 108f ASVG zu orientieren. Der Bundesminister für öffentliche Leistung und Sport hat den Vorschlag für die Anpassung jedes Jahr bis spätestens 15. November in der Bundesregierung einzubringen. Die Verordnung über die Anpassung ist erstmals im Jahr 2003 zu erlassen.
+(5) Die Bundesregierung hat zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr mit Verordnung einen Anpassungsfaktor festzusetzen, um den die Beträge für die Grenzen gemäß Abs. 3 und 4 und der Divisor in Abs. 4 Z 1 anzupassen sind. Die Höhe des Anpassungsfaktors hat sich am Anpassungsfaktor gemäß § 108f ASVG zu orientieren. Der Anpassungsfaktor ist erstmals für das Jahr 2004 festzusetzen.
 
 ## § 18g
 <!-- {"label":"§ 18g","id":"NOR40035034","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -483,10 +478,10 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 (4) Auf Bundestheaterbedienstete, die bis spätestens 30. Juni 2000 einen Antrag nach § 2a Abs. 1 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 2a Abs. 1 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 18i
-<!-- {"label":"§ 18i","id":"NOR40035038","since":"2001-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 18i","id":"NOR40043479","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 18i. (1) Für zum Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand nicht verbrauchten Urlaub gebührt Bundestheaterbediensteten oder ihren Hinterbliebenen, die Anspruch auf Pensionsversorgung nach diesem Bundesgesetz haben, keine Ersatzleistung nach § 10 des Urlaubsgesetzes, BGBl. Nr. 390/1976.
-(2) § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist
+(2) § 5b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist
 - 1. von Amts wegen auf Ruhegenüsse anzuwenden, die erstmals ab 1. Jänner 2002 gebühren, und
 - 2. auf Antrag auf Ruhegenüsse anzuwenden, die erstmals im Zeitraum zwischen 1. Oktober 2000 bis einschließlich 1. Dezember 2001 gebührten.
 Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend ab dem Anfall neu zu bemessen und eine sich daraus ergebende Differenz im Rahmen der für Bundesbeamte geltenden Verjährungsbestimmungen nachzuzahlen.
@@ -525,7 +520,7 @@ Pensionsbemessung in Sonderfällen
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40035040","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40043482","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -577,6 +572,10 @@ Pensionsbemessung in Sonderfällen
 - 2. § 1 Abs. 3 lit. o und § 18g Abs. 2 Z 5 mit 1. Jänner 2002,
 - 3. § 10 Abs. 2 und 3, § 18c Abs. 2 und 3 und § 18f Abs. 4 Z 1 und Abs. 5 mit 1. Jänner 2003.
 (22) § 1a Abs. 2 und § 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten mit 1. Jänner 2003 in Kraft.
+(23) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
+- 1. § 2, § 2a, § 4 Abs. 3, § 5a Abs. 1, § 5b Abs. 2 und 8, § 6 Abs. 1, § 18c Abs. 2, § 18g Abs. 1, 2 und 7, § 18h Abs. 1, § 18j samt Überschrift, § 18k samt Überschrift und § 22 Abs. 15 mit 1. Jänner 2004,
+- 2. § 2b mit 1. Jänner 2017.
+§ 6 Abs. 3 (Anm.: richtig: § 6 Abs. 3 Z 1 und die Zifferngliederung), § 18a Abs. 1 Z 3, § 18c Abs. 3 und § 18h Abs. 2 treten mit Ablauf des 31. Dezember 2003 außer Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
