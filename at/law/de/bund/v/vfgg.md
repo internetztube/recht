@@ -194,6 +194,26 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 
 § 18. Eingaben, die den Anforderungen der §§ 15 und 17 oder anderen durch dieses Gesetz aufgestellten Formerfordernissen nicht entsprechen, sind, sofern die Mängel voraussichtlich zu beheben sind, vom Referenten dem Einbringer zur Verbesserung innerhalb einer Frist zurückzustellen.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12004573","since":"1984-08-01","amended_by":"BGBl. Nr. 297/1984"} -->
+
+§ 19. (1) Die Erkenntnisse des Verfassungsgerichtshofes werden mit Ausnahme der Erkenntnisse nach § 10 und § 36c nach einer öffentlichen mündlichen Verhandlung geschöpft, zu der der Antragsteller, die Gegenpartei und die etwa sonst Beteiligten zu laden sind.
+(2) Die Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
+(3) Ohne weiteres Verfahren und ohne vorangegangene Verhandlung können in nichtöffentlicher Sitzung auf Antrag des Referenten beschlossen werden:
+- 1. Die Ablehnung der Behandlung einer Beschwerde nach Art. 144 Abs. 2 B-VG.
+- 2. Die Zurückweisung eines Antrages wegen
+  - a) offenbarer Nichtzuständigkeit des Verfassungsgerichtshofes,
+  - b) Versäumung einer gesetzlichen Frist,
+  - c) nicht behobenen Mangels der formellen Erfordernisse,
+  - d) rechtskräftig entschiedener Sache und
+  - e) Mangels der Legitimation.
+- 3. Die Einstellung des Verfahrens wegen Zurücknahme des Antrages oder wegen Klaglosstellung (§ 86).
+(4) Der Verfassungsgerichtshof kann von einer mündlichen Verhandlung absehen, wenn die Schriftsätze der Parteien des verfassungsgerichtlichen Verfahrens und die dem Verfassungsgerichtshof vorgelegten Akten erkennen lassen, daß die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten läßt. Ohne mündliche Verhandlung können ferner in nichtöffentlicher Sitzung auf Antrag des Referenten beschlossen werden:
+- 1. Die Abweisung einer Beschwerde, wenn ein verfassungsgesetzlich gewährleistetes Recht offenkundig nicht verletzt worden ist;
+- 2. die Entscheidung in Rechtssachen, in denen die Rechtsfrage durch die bisherige Rechtsprechung des Verfassungsgerichtshofes bereits genügend klargestellt ist;
+- 3. einer Beschwerde stattzugeben, die zur Aufhebung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages Anlaß gegeben hat.
+(5) Ferner ist durch einen in nichtöffentlicher Sitzung zu fassenden Beschluß - abgesehen von den Fällen, die in diesem Gesetz und in den im § 35 Abs. 1 bezeichneten Gesetzen vorgesehen sind - zu entscheiden, über Anträge auf Vollstreckung der Erkenntnisse des Verfassungsgerichtshofes gemäß Art. 146 Abs. 2 des Bundes-Verfassungsgesetzes und über Anträge auf Kostenbestimmung im Fall einer Einstellung des Verfahrens.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12004574","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
 
@@ -240,6 +260,11 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 
 § 26. (1) Das Erkenntnis ist, wenn möglich, sogleich nach Schluß der mündlichen Verhandlung zu fällen und mit den wesentlichen Entscheidungsgründen sofort mündlich zu verkünden. Die Verkündung des Erkenntnisses ist von der Anwesenheit der Parteien nicht abhängig.
 (2) Wenn das Erkenntnis nicht sofort nach Schluß der mündlichen Verhandlung gefällt werden kann, so wird es entweder mündlich in einer besonderen, den Beteiligten nach Schluß der Verhandlung sofort bekanntzugebenden öffentlichen Tagsatzung verkündet oder nach Ermessen des Gerichtshofes auf schriftlichem Wege durch Zustellung einer Ausfertigung bekanntgemacht.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12004581","since":"1984-08-01","amended_by":"BGBl. Nr. 297/1984"} -->
+
+§ 27. Der Ersatz der Kosten des Verfahrens findet nur statt, wenn er in diesem Gesetz ausdrücklich vorgesehen ist. Wird der Zuspruch von Kosten beantragt, so brauchen regelmäßig anfallende Kosten, insbesondere für den Antrag (die Beschwerde) und für die Teilnahme an Verhandlungen, nicht ziffernmäßig verzeichnet werden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12004582","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
@@ -667,6 +692,16 @@ I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der oberst
 
 § 81. In dem Verfahren über die nach Art. 142 und 143 oder nach Art. 102a Abs. 3 des Bundes-Verfassungsgesetzes erhobenen Anklagen sind, insoweit in diesem Gesetz keine abweichende Bestimmung getroffen ist, die Bestimmungen der Strafprozeßordnung sinngemäß anzuwenden.
 
+## § 82
+<!-- {"label":"§ 82","id":"NOR12004636","since":"1984-08-01","amended_by":"BGBl. Nr. 297/1984"} -->
+
+J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Rechte oder Rechtsverletzungen wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
+§ 82. (1) Die Beschwerde gemäß Art. 144 Abs. 1 des Bundes-Verfassungsgesetzes gegen einen Bescheid kann nur nach Erschöpfung des administrativen Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
+(2) Die Beschwerde gemäß Art. 144 Abs. 1 des Bundes-Verfassungsgesetzes gegen einen in Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ergangenen Verwaltungsakt kann nur innerhalb einer Frist von sechs Wochen erhoben werden. Diese Frist beginnt in dem Zeitpunkt, in dem der Betroffene Kenntnis von der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt erlangt hat, sofern er aber durch diese behindert war, von seinem Beschwerderecht Gebrauch zu machen, mit dem Wegfall dieser Behinderung.
+(3) Die Beschwerde hat den Sachverhalt genau darzulegen und anzugeben, ob sich der Beschwerdeführer in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt erachtet. Die für verfassungs- oder gesetzwidrig erachtete Rechtsvorschrift ist zu bezeichnen. Bei Beschwerden im Sinne des Abs. 2 ist, soweit dies zumutbar ist, auch anzugeben, welches Organ die unmittelbare verwaltungsbehördliche Befehls- und Zwangsgewalt ausgeübt hat und welcher Behörde sie zuzurechnen ist.
+(4) Der angefochtene Bescheid ist in Urschrift, Gleichschrift, Abschrift oder Kopie anzuschließen; der Tag seiner Zustellung ist anzugeben.
+(5) (Anm.: Aufgehoben durch BG BGBl. Nr. 297/1984.)
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12004637","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
 
@@ -692,6 +727,13 @@ I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der oberst
 <!-- {"label":"§ 86","id":"NOR12004640","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
 
 § 86. Wird vor Schluß der Verhandlung über die Beschwerde der Nachweis erbracht, daß der Beschwerdeführer klaglos gestellt erscheint, so hat der Verfassungsgerichtshof nach Einvernehmung des Beschwerdeführers die Beschwerde als gegenstandslos geworden zu erklären und das Verfahren einzustellen.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12004641","since":"1984-08-01","amended_by":"BGBl. Nr. 297/1984"} -->
+
+§ 87. (1) Das Erkenntnis hat auszusprechen, ob eine Verletzung verfassungsgesetzlich gewährleisteter Rechte stattgefunden hat oder ob der Beschwerdeführer wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt worden ist, und hat gegebenenfalls den angefochtenen Verwaltungsakt aufzuheben.
+(2) Wenn der Verfassungsgerichtshof einer Beschwerde stattgegeben hat, sind die Verwaltungsbehörden verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verfassungsgerichtshofes entsprechenden Rechtszustand herzustellen.
+(3) Lehnt der Verfassungsgerichtshof die Behandlung einer Beschwerde ab oder weist er die Beschwerde ab, so hat, wenn bis dahin ein darauf abzielender Antrag des Beschwerdeführers gestellt worden ist, der Verfassungsgerichtshof, wenn dieser Antrag innerhalb von zwei Wochen nach Zustellung der Entscheidung des Verfassungsgerichtshofes gestellt wird, der Referent, auszusprechen, daß die Beschwerde gemäß Art. 144 Abs. 3 B-VG dem Verwaltungsgerichtshof abgetreten wird. Ein solcher Ausspruch hat nicht zu erfolgen, wenn es sich um einen Fall handelt, der nach Art. 133 B-VG von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12004642","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
