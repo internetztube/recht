@@ -190,6 +190,15 @@ Schlußbestimmung.
 § 16. (1) Diese Kaiserliche Verordnung tritt am 1. Jänner 1915 in Wirksamkeit.
 (2) Mit dem Vollzuge ist Mein Justizminister im Einvernehmen mit den übrigen beteiligten Ministern beauftragt.
 
+## Art. 6 § 2
+<!-- {"label":"Art. 6 § 2","id":"NOR40041899","since":"2003-06-14"} -->
+
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 36/2003, zu den §§ 7, 8, 9 und 9a, RGBl. Nr. 337/1914)**
+§ 2. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+- 1. Richtlinie 2001/17/EG über die Sanierung und Liquidation von Versicherungsunternehmen, ABl. Nr. L 110/28 vom 20. April 2001;
+- 2. Richtlinie 2001/24/EG über die Sanierung und Liquidation von Kreditinstituten, ABl. Nr. L 125/15 vom 5. Mai 2001.
+
 ## Art. 11 § 3
 <!-- {"label":"Art. 11 § 3","id":"NOR12160178","since":"1983-01-01"} -->
 
