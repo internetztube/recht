@@ -2676,6 +2676,11 @@ Kann dem in der Klage gestellten Antrage auf Erlassung eines Zahlungsauftrages n
 §. 556.
 In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen Stand und die Wiederaufnahme des Verfahrens zum Nachtheile einer Partei, die in dem Hauptprocesse in gutem Glauben gehandelt hat, nicht statt, wenn diese Partei in der Zwischenzeit ihre wechselmäßigen Ansprüche an Dritte durch Ablauf der Zeit ganz oder zum Theile verloren hat oder doch wegen Kürze der noch übrigen Zeit nicht mehr geltend machen kann.
 
+## § 558
+<!-- {"label":"§ 558","id":"NOR12020704","since":"1955-05-01","amended_by":"BGBl. Nr. 49/1955"} -->
+
+§ 558. Die Vorschriften des § 557 gelten auch für die Geltendmachung von Rückgriffsansprüchen vor Verfall des Wechsels, wenn die in den Art. 43 und 44 des Wechselgesetzes weiters hiefür geforderten Voraussetzungen durch glaubwürdige, der Klage in Urschrift beigelegte Urkunden nachgewiesen sind. Zum Nachweis der Eröffnung des Konkurses (Ausgleichsverfahrens, der Geschäftsaufsicht) genügt die Vorlegung einer der im Art. 44 Abs. 6 des Wechselgesetzes angeführten Bekanntmachungen.
+
 ## § 559
 <!-- {"label":"§ 559","id":"NOR12020705","since":"1934-01-01","amended_by":"BGBl. Nr. 291/1932"} -->
 
