@@ -635,6 +635,11 @@ Für die Begründung des Anspruches gelten die bisherigen Bestimmungen. Der für
 
 § 47a. Auf die Vizepräsidenten des Rechnungshofes, die vor dem 1. Jänner 1995 aus der Funktion geschieden sind, und deren Hinterbliebene sind die bis zum Ablauf des 31. Dezember 1994 für die Vizepräsidenten des Rechnungshofes und deren Hinterbliebene geltenden Vorschriften weiter anzuwenden.
 
+## Art. 7 § 47b
+<!-- {"label":"Art. 7 § 47b","id":"NOR12015544","since":"1995-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+
+§ 47b. Für die Zeit bis zum Ablauf des 31. Dezember 1996 gebühren einem obersten Organ nach § 1 eine Fortzahlung der Bezüge nach § 14 Abs. 1 und eine einmalige Entschädigung nach § 14 Abs. 2 und 3 auch dann nicht, wenn es ab dem 9. Oktober 1994 aus dieser Funktion ausgeschieden ist und danach deshalb zum Mitglied des Nationalrates oder Bundesrates bestellt wird, weil ein Mitglied des Europäischen Parlaments, das gleichzeitig Mitglied des Nationalrates oder des Bundesrates ist, auf das Mandat als Mitglied des Nationalrates oder des Bundesrates verzichtet. Bereits ausbezahlte Beträge sind mit Bescheid zurückzufordern. Auf das neuerliche Ausscheiden ist § 14 Abs. 7 bis 12 anzuwenden.
+
 ## Art. 7 § 47c
 <!-- {"label":"Art. 7 § 47c","id":"NOR12015429","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
