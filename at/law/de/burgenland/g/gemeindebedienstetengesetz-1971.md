@@ -135,12 +135,12 @@ Ein Mitglied muß mindestens vier Jahre als Standesbeamter in einer Gemeinde des
 (3) Über die Zulassung zur Prüfung hat der Vorsitzende der Prüfungskommission mit Bescheid zu entscheiden. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"LBG40010131","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 12a","id":"LBG40010132","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
 
 **§ 12a**
 **Prüfungsverfahren**
 (1) Die Gemeindeverwaltungsdienstprüfung ist schriftlich und mündlich abzulegen und gliedert sich in drei Abschnitte. Der erste Abschnitt der Prüfung ist vor dem zweiten Abschnitt abzulegen.
-(2) Im übrigen ist § 33 Abs. 1 bis 3 BDG 1979 sinngemäß anzuwenden.
+(2) Im übrigen ist § 34 Abs. 1 bis 3 LBDG 1997 sinngemäß anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40010134","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
@@ -210,7 +210,7 @@ beizufügen.
 Hat der Beamte bereits eine andere Dienstprüfung erfolgreich abgelegt, kann der Vorsitzende der Prüfungskommission auf Antrag des Beamten mit Bescheid bestimmen, daß sich die Prüfung nicht auf jene Gegenstände zu erstrecken hat, die für die bereits abgelegte Prüfung zumindest im gleichen Umfang vorgesehen sind wie in der nunmehrigen Prüfung. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40010141","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
+<!-- {"label":"§ 17","id":"LBG40010142","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen über das Disziplinarverfahren**
@@ -218,9 +218,9 @@ Hat der Beamte bereits eine andere Dienstprüfung erfolgreich abgelegt, kann der
 **Disziplinarbehörden**
 Disziplinarbehörden sind
 - 1. der Bürgermeister (Obmann des Gemeindeverbandsausschusses);
-dieser ist zuständig zur vorläufigen Suspendierung (§ 112 BDG 1979) und zur Erlassung von Disziplinarverfügungen (§ 131 BDG 1979) hinsichtlich der Gemeindebeamten;
+dieser ist zuständig zur vorläufigen Suspendierung (§ 128 LBDG 1997) und zur Erlassung von Disziplinarverfügungen (§ 148 LBDG 1997) hinsichtlich der Gemeindebeamten;
 - 2. die Disziplinarkommission für Gemeindebeamte; diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung gegen Suspendierungen hinsichtlich der Gemeindebeamten;
-- 3. die Disziplinaroberkommission für Landesbeamte (§ 8 des Landesbeamtengesetzes 1985); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Gemeindebeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Gemeindebeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
+- 3. die Disziplinaroberkommission für Landesbeamte (§ 117 LBGD 1997); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Gemeindebeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Gemeindebeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40010143","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
@@ -290,7 +290,7 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Gemeindeverbände) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40010175","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 25","id":"LBG40010176","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
 
 **6. Abschnitt**
 **Behörden und deren Wirkungsbereich**
@@ -304,12 +304,12 @@ Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Ge
 - 4. Beförderung in eine höhere Dienstklasse
 - 5. Zuerkennung von Nebengebühren im Sinne des § 15 Gehaltsgesetz 1956, mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
 - 6. Zuerkennung von Geldzuwendungen, auf die kein Rechtsanspruch besteht
-- 7. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Beamten-Dienstrechtsgesetzes 1979.
+- 7. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Landesbeamten-Dienstrechtsgesetzes 1997.
 - 8. Dienstrechtliche Maßnahmen, die für den Fall des Übertrittes oder der Versetzung in den Ruhestand den Anspruch auf höhere Pension bewirken
-- 9. Versetzung in den Ruhestand gem. § 14 des Beamten-Dienstrechtsgesetzes 1979.
+- 9. Versetzung in den Ruhestand gem. § 15 LBDG 1997.
 (3) Hinsichtlich der Gemeindebeamten der Gemeindeverbände übt die dem Bürgermeister zugewiesenen Zuständigkeiten der Obmann des Gemeindeverbandsausschusses und die dem Gemeinderat zugewiesenen Zuständigkeiten der Gemeindeverbandsausschuß aus.
 (4) Der Instanzenzug gegen Bescheide des Obmannes des Gemeindeverbandsausschusses in Angelegenheiten des eigenen Wirkungsbereiches (§ 2) geht an den Gemeindeverbandsausschuß. Der Gemeindeverbandsausschuß übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
-(5) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des Gehaltsgesetzes 1956 (§ 157 Abs. 1) und des Pensionsgesetzes 1965 (§ 41 Abs. 4), die Erlassung von Veordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) sowie die Erlassung von Verordnungen über die Festsetzung des Pensionssicherungsbeitrages auf Grund des Pensionsgesetzes 1965 (§ 13a Abs. 2) obliegt der Landesregierung.
+(5) Die Erlassung von Veordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5), die Erlassung von Verordnungen über die Feststellung der Aufwertungsfaktoren nach dem Pensionsgesetz 1965 (§ 4 Z2) sowie die Erlassung von Verordnungen über die Festsetzung Anpassungsfaktors nach dem Pensionsgesetz 1965 (§ 41 Abs. 3 und § 62h Abs. 5) obliegt der Landesregierung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40010177","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
@@ -467,16 +467,16 @@ zu betragen.
 Die Freistädte Eisenstadt und Rust haben ihre in diesem Teil des Gesetzes geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40010192","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
+<!-- {"label":"§ 41","id":"LBG40010193","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
 
 **2. Abschnitt**
 **Bestimmungen über das Disziplinarverfahren gegen Beamte**
 **§ 41**
 **Disziplinarbehörden**
 Disziplinarbehörden sind
-- 1. der Stadtsenat; dieser ist zuständig zur vorläufigen Suspendierung (§ 112 BDG 1979) und zur Erlassung von Disziplinarverfügungen (§ 131 BDG 1979) hinsichtlich der Beamten der Stadt;
-- 2. die Disziplinarkommission für Landesbeamte (§ 7 des Landesbeamtengesetzes 1985); diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamten der Stadt;
-- 3. die Disziplinaroberkommission für Landesbeamte (§ 8 des Landesbeamtengesetzes 1985); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landesbeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Landesbeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
+- 1. der Stadtsenat; dieser ist zuständig zur virläufigen Suspendierung (§ 128 LBDG 1997) und zur Erlassung von Disziplinarverfügungen (§ 148 LBDG 1997) hinsichtlich der Beamten der Stadt;
+- 2. die Disziplinarkommission für Landesbeamte (§ 116 LBDG 1997), diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamten der Stadt;
+- 3. die Disziplinaroberkommission für Landesbeamte (§ 117 LBDG 1997); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landesbeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Landesbeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG40010194","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
@@ -518,7 +518,7 @@ Disziplinarbehörden sind
 Soweit in diesem Gesetz personenbezogene Ausdrücke in geschlechtsspezifischer Form verwendet werden, gelten sie auch für Personen des jeweils anderen Geschlechts. Sie können, soweit dies sprachlich möglich ist, von Frauen in weiblicher Form geführt werden. Die weibliche Form der Amtstitel “Gemeindeamtmann” und “Gemeindeoberamtmann” ist “Gemeindeamtfrau” bzw. “Gemeindeoberamtfrau”.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG12007379","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 46","id":"LBG40010195","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
 
 **§ 46**
 **Verweisungen auf andere Gesetze**
@@ -526,12 +526,12 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 1. Burgenländische Gemeindeordnung, LGBl. Nr. 37/1965, in der jeweils geltenden Fassung;
 - 2. Landesbeamtengesetz 1985, LGBl. Nr. 48, in der jeweils geltenden Fassung;
 - 3. Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung;
-- 4. Beamten-Dienstrechtsgesetz 1979 - BDG 1979, BGBl. Nr. 333, in der für die Landesbeamten jeweils geltenden Fassung;
+- 4. Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung;
 - 5. Gehaltsgesetz 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung;
 - 6. Pensionsgesetz 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung;
 - 7. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung;
-- 8. Allgemeines Sozialversicherungsgesetz - ASVG - BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 895/1995;
-- 9. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991.
+- 8. Allgemeines Sozialversicherungsgesetz - ASVG - BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 138/1998;
+- 9. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 158/1998.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
