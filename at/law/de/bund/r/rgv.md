@@ -319,31 +319,31 @@ Dienstverrichtungen im Dienstort
 §24. Sind Beamte, die den Grundbetrag der Haushaltszulage beziehen, länger als drei Monate dienstzugeteilt, so steht ihnen nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe zu. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Auf das Familienmitglied sind die §§7 und 8 mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12101762","since":"1985-04-01","amended_by":"BGBl. Nr. 180/1985"} -->
+<!-- {"label":"§ 25","id":"NOR12104831","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 **ABSCHNITT VI**
 **Sonderbestimmungen für Dienstverrichtungen**
 **im Ausland**
-§25.(1) Die Bestimmungen der Abschnitte I bis V sind, soweit in diesem Abschnitt nicht anderes bestimmt ist,
+§25. (1) Die Bestimmungen der Abschnitte I bis V sind, soweit in diesem Abschnitt nicht anderes bestimmt ist,
 - a) auf Dienstreisen in das Ausland, soweit sie nicht von lit.c erfaßt werden,
 - b) auf Dienstreisen von einer im Ausland gelegenen Dienststelle (Dienstverrichtungsstelle) aus, soweit sie nicht von lit.c erfaßt werden,
 - c) auf Dienstreisen nach im Ausland gelegenen Grenzorten,
 - d) auf Dienstverrichtungen im ausländischen Dienstort und
 - e) auf Dienstzuteilungen zu im Ausland gelegenen Dienststellen
 anzuwenden.
-(2) Dienstreisen nach Abs.1 lit.a dürfen nur in dem Umfang angeordnet oder bewilligt werden, in dem sie unter Bedachtnahme auf Zweckmäßigkeit und Sparsamkeit erforderlich sind. Das Vorliegen dieser Voraussetzungen ist im Einvernehmen mit dem Bundeskanzleramt vor Anordnung oder Bewilligung der Dienstreise festzustellen. Aus Gründen der Verwaltungsvereinfachung kann das Bundeskanzleramt für bestimmte Arten von Dienstreisen oder bestimmte Beamtengruppen zustimmen, daß von dem Erfordernis der Herstellung des Einvernehmens im Einzelfall Abstand genommen wird.
+(2) Dienstreisen nach Abs.1 lit.a bedürfen der Bewilligung des zuständigen Bundesministers. Solche Dienstreisen dürfen nur in dem Umfang angeordnet oder bewilligt werden, in dem sie unter Bedachtnahme auf Zweckmäßigkeit und Sparsamkeit erforderlich sind.
 (3) Als Grenzort im Sinne des Abs.1 lit.c gelten die im benachbarten Ausland gelegenen Orte, deren Ortsgrenze von der Bundesgrenze in der Luftlinie nicht mehr als 15 Kilometer entfernt ist.
 (4) Als Dienstreisen im Sinne des Abs.1 lit.c gelten auch Dienstreisen in ein Zollausschlußgebiet.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12103940","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
+<!-- {"label":"§ 25a","id":"NOR12104832","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 §25a. (1) Bei Dienstreisen und Dienstzuteilungen nach §25 Abs.1 sind dem Beamten folgende Nebenkosten zu ersetzen:
 - a) die notwendigen Anschaffungskosten für den Reisepaß;
 - b) die Kosten der Sichtvermerke;
 - c) die Kosten medizinischer Untersuchungen und gesundheitspolizeilich vorgeschriebener oder gesundheitspolizeilich empfohlener Impfungen;
 - d) die Kosten der Lichtbilder für die Reisedokumente mit dem Betrag von 30S je Lichtbild.
-(2) Der Ersatz der im Abs.1 aufgezählten Nebenkosten gebührt dem Beamten auch für die Familienmitglieder, für die er nach §29 Abs.1 Z2, §35b oder §35c Anspruch auf Reisekostenersatz hat.
+(2) Der Ersatz der im Abs.1 aufgezählten Nebenkosten gebührt dem Beamten auch für die Familienmitglieder, für die er nach §29 Abs.1 Z2, §35b, §35c oder §35i Anspruch auf Reisekostenersatz hat.
 
 ## § 25b
 <!-- {"label":"§ 25b","id":"NOR12103441","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -353,10 +353,10 @@ anzuwenden.
 (3) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach §25 Abs.1 lit.a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR12096232","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
+<!-- {"label":"§ 25c","id":"NOR12104833","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 §25c. (1) Das Ausmaß der Reisezulage (§4 Z2) ist unter Bedachtnahme auf die Gebührenstufe, in die der Beamte nach §3 Abs.1 eingereiht ist, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
-(2) Das zuständige Bundesministerium hat im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen die Reisezulage im Einzelfall abweichend von den nach Abs.1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs.1 festgesetzten Reisezulage nicht das Auslangen zu finden vermag.
+(2) Der zuständige Bundesminister hat die Nächtigungsgebühr im Einzelfall abweichend von den nach Abs.1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs.1 festgesetzten Nächtigungsgebühr nicht das Auslangen zu finden vermag.
 (3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs.1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
 (4) Ist für ein Land keine Reisezulage festgesetzt, so hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall zu bestimmen.
 
@@ -447,11 +447,11 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 (2) In Ausnahmefällen kann der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen den Ersatz der Kosten einer Einlagerung von Übersiedlungsgut, soweit diese nicht mehr als vier Jahre dauert, ganz oder zum Teil bewilligen. Einlagerungskosten, die den Wert des eingelagerten Übersiedlungsgutes übersteigen, dürfen nicht ersetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12095291","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
+<!-- {"label":"§ 34","id":"NOR12104834","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 §34. (1) Verheiratete Beamte, die Anspruch auf Übersiedlungsgebühren haben und nach der Versetzung in einen anderen Dienstort einen doppelten Haushalt führen, erhalten nach Maßgabe der folgenden Bestimmungen vom Tage des Dienstantrittes im neuen Dienstort bis zur Erlangung einer zumutbaren Wohnung eine Trennungsgebühr. Sie ist zu versagen, wenn der Beamte das Nichterlangen der Wohnung selbst verschuldet oder wenn aus den Umständen des Falles und den persönlichen Verhältnissen des Beamten hervorgeht, daß er nicht beabsichtigt, den gemeinsamen Haushalt nach der Versetzung weiterzuführen.
 (2) Beamte, die gemäß §22 Abs.2 ab dem 31. Tage der Dienstzuteilung für eine Zuteilungsgebühr in der Höhe von mehr als 25vH der Tagesgebühr und der Nächtigungsgebühr in Betracht kommen, können den verheirateten Beamten gleichgestellt werden.
-(3) Die Trennungsgebühr beträgt für die ersten 30 Tage 100vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr, darüber hinaus bis zu sechs Monaten nach dem Dienstantritt im neuen Dienstort 50vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr. Über diese Zeit hinaus kann dem Beamten eine Trennungsgebühr in der Höhe von 30vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr für weitere zwei Jahre gewährt werden; soll die zuletzt bezogene Trennungsgebühr für einen längeren Zeitraum gewährt werden, so ist die Zustimmung des Bundeskanzleramtes und des Bundesministeriums für Finanzen erforderlich.
+(3) Die Trennungsgebühr beträgt für die ersten 30 Tage 100vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr, darüber hinaus bis zu sechs Monaten nach dem Dienstantritt im neuen Dienstort 50vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr. Über diese Zeit hinaus kann dem Beamten eine Trennungsgebühr in der Höhe von 30vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr für weitere zwei Jahre gewährt werden.
 (4) Beträgt die fahrplanmäßige Fahrzeit für die Strecke von dem der Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum neuen Dienstort und zurück zusammen nicht mehr als zwei Stunden, ohne daß durch die Rückfahrt eine ununterbrochene elfstündige Ruhezeit verhindert wird, so erhält der Beamte an Stelle der Trennungsgebühr einen Trennungszuschuß. Dieser besteht aus
 - a) dem Ersatz der Fahrtauslagen für die Fahrtstrecke und für die notwendige Benützung eines innerstädtischen Massenbeförderungsmittels im neuen Dienstort, höchstens aber der nach Abs.3 zustehenden Nächtigungsgebühr,
 - b) der Tagesgebühr nach Tarif II im Ausmaß der im Abs.3 angegebenen Hundertsätze, wenn die Dauer der Abwesenheit vom Wohnort zwölf Stunden übersteigt; übersteigt die Dauer der Abwesenheit acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer der Abwesenheit fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Die sich bei der Teilung ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet. Als Abwesenheit vom Wohnort gilt die Zeit zwischen der fahrplanmäßigen Abfahrt des Massenbeförderungsmittels im Wohnort und der tatsächlichen Ankunft des Massenbeförderungsmittels im Wohnort.
@@ -485,24 +485,11 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 (2) Der Zuschuß zum Reisekostenersatz gemäß §29 Abs.2 ist von der Reisezulage für das Land zu bemessen, in dem der künftige Dienstort des Beamten liegt.
 
 ## § 35c
-<!-- {"label":"§ 35c","id":"NOR12103444","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 35c","id":"NOR12104835","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 §35c. (1) Wenn außerordentliche Ereignisse im Aufenthaltsland es erfordern, daß die Familienmitglieder des Beamten den Dienstort (Wohnort) verlassen, gebührt dem Beamten für die Familienmitglieder der Reisekostenersatz gemäß §29 Abs.1 Z2 und der Ersatz der Kosten für die Beförderung des Reisegepäcks gemäß §12 vom Dienstort (Wohnort) an den für den zeitweiligen Aufenthalt in Betracht kommenden Ort und zurück, höchstens aber im Ausmaß der Kosten, die entstehen würden, wenn die Familienmitglieder an den letzten Dienstort (Wohnort) im Inland reisen würden.
 (2) Wird der Beamte, dessen Familienmitglieder den Dienstort (Wohnort) verlassen mußten, vor Antritt der Rückreise der Familienmitglieder an einen anderen Dienstort versetzt, so tritt an die Stelle des Kostenersatzes nach Abs.1 der Reisekostenersatz nach §29 Abs.1 Z2 für die Strecke vom Aufenthaltsort der Familienmitglieder an den neuen Dienstort.
-(3) Bezieht der Beamte für ein einziges Kind einen Steigerungsbetrag gemäß §4 des Gehaltsgesetzes1956, so gebührt ihm für die Reise dieses Kindes zum Beamten einmal in jedem Kalenderjahr eine Entschädigung, wenn
-- 1. der Beamte seinen Dienstort im Ausland hat und
-- 2. sich das Kind aus Gründen der Erziehung, einer Ausbildung, einer Krankheit oder eines Gebrechens
-  - a) im Inland,
-  - b) an einem früheren ausländischen Dienstort des Beamten,
-  - c) an einem Ort im Ausland, der dem Dienstort des Beamten näher gelegen ist als der letzte gemeinsame Wohnort im Inland, oder
-  - d) im Heimatland eines der Elternteile
-aufhält.
-(4) Bezieht der Beamte für mehr als ein Kind einen Steigerungsbetrag gemäß §4 des Gehaltsgesetzes1956, so gebührt ihm
-- 1. für die Reise von zwei dieser Kinder zum Beamten oder
-- 2. für die Reise des Beamten und dessen mit ihm im gemeinsamen Haushalt lebenden Ehegatten zum Wohnort dieser Kinder
-einmal in jedem Kalenderjahr eine Entschädigung, wenn für den Beamten die Voraussetzung des Abs.1 Z1 und für die Kinder die Voraussetzung des Abs.1 Z2 zutreffen. Haben die Kinder nicht denselben Wohnort, so gebührt im Falle der Z2 die Entschädigung nur für die Reise zu einem dieser unter Abs.1 Z2 fallenden Wohnorte.
-(5) Die Entschädigung für die in den Abs.3 und 4 angeführten Reisen umfaßt den Ersatz der tatsächlich aufgelaufenen Reisekosten, Flugkosten höchstens jedoch bis zum Ausmaß des billigsten Flugtarifes im Rahmen der IATA-Vereinbarungen zwischen dem Wohnort des Beamten und dem Wohnort des Kindes.
-(6) Der Anspruch auf eine Entschädigung nach den Abs.3 bis 5 entfällt für das Kalenderjahr, in dem dem Beamten Anspruch auf Heimaturlaub entsteht. Der Anspruch bleibt jedoch bestehen, wenn der Beamte den Heimaturlaub im betreffenden Kalenderjahr aus zwingenden dienstlichen Gründen nicht antreten darf; in diesem Fall entfällt der Anspruch auf die Entschädigung jedoch für das Kalenderjahr, in dem der Antritt des Heimaturlaubes nachgeholt wird.
+(3) Wenn und solange die medizinische Versorgung an einem ausländischen Dienstort nicht gewährleistet ist, können dem Beamten, dessen Ehegatten und den mit dem Beamten im gemeinsamen Haushalt lebenden Kindern, für die dem Beamten ein Steigerungsbetrag nach §4 des Gehaltsgesetzes1956 gebührt, auf Antrag die Kosten für die Durchführung jener Reisen an den nächsten geeigneten Ort genehmigt werden, die für die medizinische Versorgung der betreffenden Person notwendig sind. Hiezu zählen auch die Reisekosten für eine allenfalls erforderliche Begleitperson. Soweit es die besonderen Lebensbedingungen erfordern, können dem Beamten auch aus anderen als medizinischen Gründen derartige Reisen genehmigt werden.
 
 ## § 35d
 <!-- {"label":"§ 35d","id":"NOR12099634","since":"1981-09-01","amended_by":"BGBl. Nr. 482/1981"} -->
@@ -539,6 +526,28 @@ zugrunde zu legen.
 § 35h. (1) Stirbt ein Beamter im ausländischen Dienstort, so sind die Kosten der Überführung seiner Leiche an den Bestattungsort im Inland vom Bund zu tragen. Wird die Leiche an einen Bestattungsort im Ausland überführt, so werden die Kosten der Überführung bis zu dem Betrag ersetzt, der aufzuwenden wäre, wenn der Bestattungsort der letzte Dienstort des Verstorbenen im Inland wäre. Die vorstehenden Bestimmungen gelten auch im Falle des Ablebens einer Person im Ausland, für die der Beamte im Zeitpunkt ihres Ablebens im Versetzungsfalle Anspruch auf Reisekostenersatz hätte.
 (2) Wenn die im § 29 Abs. 1 Z 2 und im § 35b Abs. 1 lit. a genannten Personen nach dem Ableben des Beamten vom letzten Dienstort (Wohnort) im Ausland in das Inland übersiedeln, gebühren ihnen zur ungeteilten Hand der Reisekostenersatz nach § 29 Abs. 1 Z 2 sowie der Frachtkostenersatz nach § 30.
 (3) Stirbt der Beamte im Ausland, ohne eine nach Abs. 2 anspruchsberechtigte Person zu hinterlassen, so werden über einen von den Erben binnen sechs Monaten nach erfolgter Einantwortung bei der letzten Dienstbehörde des Verstorbenen einzubringenden Antrag die tatsächlichen Kosten für die Überbringung seines Nachlasses ins Inland insoweit vom Bund getragen, als sie die im § 30 Abs. 1 festgesetzte Höchstgrenze nicht übersteigen.
+
+## § 35i
+<!-- {"label":"§ 35i","id":"NOR12104836","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+
+§35i. (1) Liegt der Dienstort des Beamten im Ausland und hält sich zumindest ein Kind des Beamten, für das ihm nach §4 des Gehaltsgesetzes1956 ein Steigerungsbetrag gebührt, aus Gründen der Erziehung, einer Ausbildung, einer Krankheit oder eines Gebrechens
+- 1. im Inland,
+- 2. an einem früheren ausländischen Dienstort des Beamten,
+- 3. an einem Ort im Ausland im Zusammenhang mit der Krankheit oder dem Gebrechen oder
+- 4. im Heimatland eines der Elternteile
+auf, so gebührt dem Beamten einmal im Jahr eine Entschädigung zur Abdeckung der Kosten der in den Abs.2 bis 4 vorgesehenen Besuchsreisen.
+(2) Nach Abs.1 sind je Kalenderjahr abzugelten:
+- 1. wenn lediglich ein Kind des Beamten die Voraussetzungen des Abs.1 erfüllt,
+  - a) eine Reise dieses Kindes zum Beamten oder,
+  - b) wenn eine solche Reise wegen Krankheit oder Gebrechens des Kindes oder aus einem anderen von der Dienstbehörde als berücksichtigungswürdig anerkannten Grund nicht möglich ist, eine Reise des Beamten und seines im gemeinsamen Haushalt lebenden Ehegatten zum Kind,
+- 2. wenn mindestens zwei Kinder des Beamten die Voraussetzungen des Abs.1 erfüllen,
+  - a) eine Reise jedes dieser Kinder zum Beamten oder,
+  - b) eine Reise des Beamten und seines im gemeinsamen Haushalt lebenden Ehegatten zu diesen Kindern.
+(3) Halten sich die Kinder an verschiedenen Orten auf, so gebührt - ausgenommen im Fall des Abs.1 Z3 - die Entschädigung nur für die Reise zu jeweils einem der Kinder.
+(4) Die Entschädigung für die in den Abs.2 und 3 angeführten Reisen umfaßt den Ersatz der tatsächlich aufgelaufenen Reisekosten, Flugkosten jedoch nur bis zum Ausmaß des billigsten Flugtarifes im Rahmen der IATA-Vereinbarungen zwischen dem Wohnort des Beamten und dem Wohnort des Kindes.
+(5) Der Anspruch auf eine Entschädigung nach den Abs.1 bis 4 entfällt für das Kalenderjahr, in dem für den Beamten der Anspruch auf einen Heimaturlaub entsteht. Der Anspruch auf die Entschädigung entfällt jedoch nicht, wenn der Beamte schriftlich erklärt, daß er diesen Heimaturlaub erst im folgenden Kalenderjahr antreten wird. Eine solche Erklärung bewirkt
+- 1. den Ausschluß des Antrittes des Heimaturlaubes im laufenden Kalenderjahr und
+- 2. den Entfall des Anspruches auf Entschädigung nach den Abs.1 bis 4 für das folgende Kalenderjahr.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12097726","since":"1975-01-01","amended_by":"BGBl. Nr. 304/1975"} -->
