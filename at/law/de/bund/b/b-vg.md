@@ -62,10 +62,18 @@ Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Gebu
 
 Artikel 8. Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheiten bundesgesetzlich eingeräumten Rechte, die Staatssprache der Republik.
 
-## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12002683","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+## Art. 8a
+<!-- {"label":"Art. 8a","id":"NOR12010019","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
 
-Artikel 9. Die allgemein anerkannten Regeln des Völkerrechtes gelten als Bestandteile des Bundesrechtes.
+Art.8a. (1) Die Farben der Republik Österreich sind rot-weiß-rot. Die Flagge besteht aus drei gleichbreiten waagrechten Streifen, von denen der mittlere weiß, der obere und der untere rot sind.
+(2) Das Wappen der Republik Österreich (Bundeswappen) besteht aus einem freischwebenden, einköpfigen, schwarzen, golden gewaffneten und rot bezungten Adler, dessen Brust mit einem roten, von einem silbernen Querbalken durchzogenen Schild belegt ist. Der Adler trägt auf seinem Haupt eine goldene Mauerkrone mit drei sichtbaren Zinnen. Die beiden Fänge umschließt eine gesprengte Eisenkette. Er trägt im rechten Fang eine goldene Sichel mit einwärts gekehrter Schneide, im linken Fang einen goldenen Hammer.
+(3) Nähere Bestimmungen, insbesondere über den Schutz der Farben und des Wappens sowie über das Siegel der Republik werden durch Bundesgesetz getroffen.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12010020","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Artikel 9. (1) Die allgemein anerkannten Regeln des Völkerrechtes gelten als Bestandteile des Bundesrechtes.
+(2) Durch Gesetz oder durch einen gemäß Art. 50 Abs. 1 zu genehmigenden Staatsvertrag können einzelne Hoheitsrechte des Bundes auf zwischenstaatliche Einrichtungen und ihre Organe übertragen und kann die Tätigkeit von Organen fremder Staaten im Inland sowie die Tätigkeit österreichischer Organe im Ausland im Rahmen des Völkerrechtes geregelt werden.
 
 ## Art. 9a
 <!-- {"label":"Art. 9a","id":"NOR12008091","since":"1975-07-09","amended_by":"BGBl. Nr. 368/1975"} -->
@@ -250,10 +258,10 @@ Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder
 (3) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12007824","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 21","id":"NOR12010013","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
 
 Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Bediensteten der Länder, der Gemeinden und der Gemeindeverbände, soweit für alle diese Angelegenheiten im Absatz 2 und Artikel 14 Absatz 2 und Absatz 3 lit. d nicht anderes bestimmt ist. Die in den Angelegenheiten des Dienstrechtes erlassenen Gesetze und Verordnungen der Länder dürfen von den das Dienstrecht regelnden Gesetzen und Verordnungen des Bundes nicht in einem Ausmaß abweichen, daß der gemäß Absatz 4 vorgesehene Wechsel des Dienstes wesentlich behindert wird.
-(2) In den nach Absatz 1 auf dem Gebiete des Dienstvertragsrechtes ergehenden Landesgesetzen dürfen nur Regelungen über die Begründung und Auflösung des Dienstverhältnisses sowie über die sich aus diesem ergebenden Rechte und Pflichten getroffen werden. Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Arbeitnehmerschutzes und der Personalvertretung, soweit die Bediensteten (Absatz 1) nicht in Betrieben tätig sind. Soweit nach diesem Absatz nicht die Zuständigkeit der Länder gegeben ist, fallen die genannten Angelegenheiten in die Zuständigkeit des Bundes.
+(2) In den nach Abs. 1 auf dem Gebiete des Dienstvertragsrechtes ergehenden Landesgesetzen dürfen nur Regelungen über die Begründung und Auflösung des Dienstverhältnisses sowie über die sich aus diesem ergebenden Rechte und Pflichten getroffen werden. Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Arbeitnehmerschutzes der Bediensteten (Abs. 1) und der Personalvertretung der Bediensteten der Länder, soweit die Bediensteten nicht in Betrieben tätig sind. Soweit nach diesem Absatz nicht die Zuständigkeit der Länder gegeben ist, fallen die genannten Angelegenheiten in die Zuständigkeit des Bundes.
 (3) Die Diensthoheit gegenüber den Bediensteten des Bundes wird von den obersten Organen des Bundes, die Diensthoheit gegenüber den Bediensteten der Länder von den obersten Organen der Länder ausgeübt. Gegenüber den beim Rechnungshof Bediensteten wird die Diensthoheit des Bundes vom Präsidenten des Rechnungshofes ausgeübt.
 (4) Die Möglichkeit des Wechsels zwischen dem Dienst beim Bund, den Ländern, den Gemeinden und Gemeindeverbänden bleibt den öffentlichen Bediensteten jederzeit gewahrt. Der Dienstwechsel wird im Einvernehmen der zur Ausübung der Diensthoheit berufenen Stellen vollzogen. Durch Bundesgesetz können besondere Einrichtungen zur Erleichterung des Dienstwechsels geschaffen werden.
 (5) Amtstitel für die Organe des Bundes, der Länder, der Gemeinden und Gemeindeverbände können durch Bundesgesetz einheitlich festgesetzt werden. Sie sind gesetzlich geschützt.
@@ -396,18 +404,18 @@ Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzen
 (2) Die Beschlüsse der Bundesversammlung über eine Kriegserklärung sind vom Bundeskanzler amtlich kundzumachen.
 
 ## Art. 41
-<!-- {"label":"Art. 41","id":"NOR12002715","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 41","id":"NOR12010014","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
 
-**D. Der Weg der Bundesgesetzgebung.**
+D. Der Weg der Bundesgesetzgebung.
 Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat entweder als Anträge seiner Mitglieder oder als Vorlagen der Bundesregierung. Der Bundesrat kann (Anm.: vgl. Art. III Abs. 3 BVG, StGBl. Nr. 232/1945) durch Vermittlung der Bundesregierung Gesetzesanträge im Nationalrat stellen.
-(2) Jeder von 200.000 Stimmberechtigten oder von je der Hälfte der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundesregierung dem Nationalrat zur geschäftsordnungsmäßigen Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
+(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Hauptwahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
 
 ## Art. 42
-<!-- {"label":"Art. 42","id":"NOR12008921","since":"1977-06-23","amended_by":"BGBl. Nr. 323/1977"} -->
+<!-- {"label":"Art. 42","id":"NOR12010015","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
 
-Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich durch dessen Präsidenten dem Bundeskanzler zu übermitteln, der ihn sofort dem Bundesrat bekanntzugeben hat.
+Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich von dessen Präsidenten dem Bundesrat zu übermitteln.
 (2) Ein Gesetzesbeschluß kann, soweit nicht verfassungsgesetzlich anderes bestimmt ist, nur dann beurkundet und kundgemacht werden, wenn der Bundesrat gegen diesen Beschluß keinen mit Gründen versehenen Einspruch erhoben hat.
-(3) Dieser Einspruch muß durch Vermittlung des Bundeskanzlers dem Nationalrat innerhalb acht Wochen nach Einlangen des Gesetzesbeschlusses beim Bundesrat schriftlich mitgeteilt werden.
+(3) Dieser Einspruch muß dem Nationalrat binnen acht Wochen nach Einlangen des Gesetzesbeschlusses beim Bundesrat von dessen Vorsitzenden schriftlich übermittelt werden; er ist dem Bundeskanzler zur Kenntnis zu bringen.
 (4) Wiederholt der Nationalrat seinen ursprünglichen Beschluß bei Anwesenheit von mindestens der Hälfte der Mitglieder, so ist dieser zu beurkunden und kundzumachen. Beschließt der Bundesrat, keinen Einspruch zu erheben oder wird innerhalb der im Absatz 3 festgesetzten Frist kein mit Begründung versehener Einspruch erhoben, so ist der Gesetzesbeschluß zu beurkunden und kundzumachen.
 (5) Gegen Beschlüsse des Nationalrates, die ein Gesetz über die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, die Bewilligung des Bundesvoranschlages, die Genehmigung des Rechnungsabschlusses, die Aufnahme oder Konvertierung von Bundesanleihen oder die Verfügung über Bundesvermögen betreffen, kann der Bundesrat keinen Einspruch erheben. Diese Gesetzesbeschlüsse des Nationalrates sind ohne weiteres zu beurkunden und kundzumachen.
 
@@ -436,11 +444,11 @@ Artikel 46. (1) Das Verfahren für das Volksbegehren und die Volksabstimmung wir
 (3) Der Bundespräsident ordnet die Volksabstimmung an.
 
 ## Art. 47
-<!-- {"label":"Art. 47","id":"NOR12002721","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 47","id":"NOR12010016","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
 
 Artikel 47. (1) Das verfassungsmäßige Zustandekommen der Bundesgesetze wird durch die Unterschrift des Bundespräsidenten beurkundet.
 (2) Die Vorlage zur Beurkundung erfolgt durch den Bundeskanzler.
-(3) Die Beurkundung ist vom Bundeskanzler und von den zuständigen Bundesministern gegenzuzeichnen.
+(3) Die Beurkundung ist vom Bundeskanzler gegenzuzeichnen.
 
 ## Art. 48
 <!-- {"label":"Art. 48","id":"NOR12002722","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -453,6 +461,19 @@ Artikel 48. Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge wer
 Artikel 49. (1) Die Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Ihre verbindende Kraft beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet; dies gilt jedoch nicht für Staatsverträge, die durch Erlassung von Gesetzen zu erfüllen sind (Artikel 50 Absatz 2).
 (2) Anläßlich der Genehmigung von Staatsverträgen gemäß Art. 50 kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile des Staatsvertrages nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind. Ein solcher Beschluß des Nationalrates hat die Kundmachungsweise, die die Zugänglichkeit des Staatsvertrages für die Dauer seiner Geltung gewährleisten muß, anzugeben und ist vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Die verbindende Kraft solcher Staatsverträge beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung des Beschlusses des Nationalrates enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet.
 (3) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
+
+## Art. 49a
+<!-- {"label":"Art. 49a","id":"NOR12010017","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministern ermächtigt, Bundesgesetze mit verbindlicher Wirkung in der geltenden Fassung durch Kundmachung im Bundesgesetzblatt wiederzuverlautbaren.
+(2) Anläßlich der Wiederverlautbarung können
+- 1. überholte terminologische Wendungen richtiggestellt und veraltete Schreibweisen der neuen Schreibweise angepaßt werden;
+- 2. Bezugnahmen auf andere Rechtsvorschriften, die dem Stand der Gesetzgebung nicht mehr entsprechen, sowie sonstige Unstimmigkeiten richtiggestellt werden;
+- 3. Bestimmungen, die durch spätere Rechtsvorschriften aufgehoben oder sonst gegenstandslos geworden sind, als nicht mehr geltend festgestellt werden;
+- 4. Kurztitel und Buchstabenabkürzungen der Titel festgesetzt werden;
+- 5. die Bezeichnungen der Artikel, Paragraphen, Absätze und dergleichen bei Ausfall oder Einbau einzelner Bestimmungen entsprechend geändert und hiebei auch Bezugnahmen darauf innerhalb des Textes der Rechtsvorschrift entsprechend richtiggestellt werden;
+- 6. Übergangsbestimmungen sowie noch anzuwendende frühere Fassungen des betreffenden Bundesgesetzes unter Angabe ihres Geltungsbereiches zusammengefaßt und gleichzeitig mit der Wiederverlautbarung gesondert kundgemacht werden.
+(3) Von dem der Herausgabe der Wiederverlautbarung folgenden Tag an sind alle Gerichte und Verwaltungsbehörden für die danach verwirklichten Tatbestände an den wiederverlautbarten Text des Bundesgesetzes gebunden.
 
 ## Art. 50
 <!-- {"label":"Art. 50","id":"NOR12006363","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
@@ -1205,6 +1226,11 @@ wurde, so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nic
 (5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem eine Verordnung als gesetzwidrig aufgehoben wird, verpflichtet die zuständige oberste Behörde des Bundes oder des Landes zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt am Tage der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt, die sechs Monate, wenn aber gesetzliche Vorkehrungen erforderlich sind, ein Jahr nicht überschreiten darf.
 (6) Ist eine Verordnung wegen Gesetzwidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, daß eine Verordnung gesetzwidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlaßfalles ist jedoch die Verordnung weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist die Verordnung auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlaßfalles anzuwenden.
 
+## Art. 139a
+<!-- {"label":"Art. 139a","id":"NOR12010021","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 139a. Der Verfassungsgerichtshof erkennt über die Frage, ob bei der Wiederverlautbarung einer Rechtsvorschrift die Grenzen der erteilten Ermächtigung überschritten wurden, auf Antrag eines Gerichtes; sofern aber die Wiederverlautbarung der Rechtsvorschrift die Voraussetzung eines Erkenntnisses des Verfassungsgerichtshofes selbst bildet, von Amts wegen; bei Rechtsvorschriften, die vom Bund wiederverlautbart wurden, auch auf Antrag einer Landesregierung, bei Rechtsvorschriften, die von einem Land wiederverlautbart wurden, auch auf Antrag der Bundesregierung. Er erkennt ferner über die Frage, ob bei der Wiederverlautbarung einer Rechtsvorschrift die Grenzen der erteilten Ermächtigung überschritten wurden, auf Antrag einer Person, die dadurch unmittelbar in ihren Rechten verletzt zu sein behauptet, sofern die wiederverlautbarte Rechtsvorschrift ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist. Art. 89 Abs. 2, 3 und 5 sowie Art. 139 Abs. 2 bis 6 sind sinngemäß anzuwenden.
+
 ## Art. 140
 <!-- {"label":"Art. 140","id":"NOR12008238","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
@@ -1258,10 +1284,11 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 Artikel 143. Die Anklage gegen die in Artikel 142 Genannten kann auch wegen strafgerichtlich zu verfolgender Handlungen erhoben werden, die mit der Amtstätigkeit des Anzuklagenden in Verbindung stehen. In diesem Falle wird der Verfassungsgerichtshof allein zuständig; die bei den ordentlichen Strafgerichten etwa bereits anhängige Untersuchung geht auf ihn über. Der Verfassungsgerichtshof kann in solchen Fällen neben dem Artikel 142, Absatz 4, auch die strafgesetzlichen Bestimmungen anwenden.
 
 ## Art. 144
-<!-- {"label":"Art. 144","id":"NOR12008245","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
+<!-- {"label":"Art. 144","id":"NOR12010038","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
 
 Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide der Verwaltungsbehörden, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet. Unter den gleichen Voraussetzungen erkennt der Verfassungsgerichtshof auch über Beschwerden gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person. Die Beschwerde kann erst nach Erschöpfung des Instanzenzuges erhoben werden, sofern ein solcher in Betracht kommt.
-(2) Findet der Verfassungsgerichtshof, daß durch den angefochtenen Bescheid der Verwaltungsbehörde oder durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ein Recht in Sinne des Abs. 1 nicht verletzt wurde und handelt es sich nicht um einen Fall, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof zugleich mit dem abweisenden Erkenntnis auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid oder durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten.
+(2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluß ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat. Die Ablehnung der Behandlung ist unzulässig, wenn es sich um einen Fall handelt, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
+(3) Findet der Verfassungsgerichtshof, daß durch den angefochtenen Bescheid der Verwaltungsbehörde oder durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ein Recht im Sinne des Abs. 1 nicht verletzt wurde, und handelt es sich nicht um einen Fall, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof zugleich mit dem abweisenden Erkenntnis auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid oder durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten. Dies gilt sinngemäß bei Beschlüssen nach Abs. 2.
 
 ## Art. 145
 <!-- {"label":"Art. 145","id":"NOR12002824","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1291,8 +1318,70 @@ Artikel 87, Absätze 1 und 2, und Artikel 88, Absatz 2, Anwendung; die näheren 
 
 Art. 148. Die näheren Bestimmungen über die Organisation und das Verfahren des Verfassungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine vom Verfassungsgerichtshof zu beschließende Geschäftsordnung geregelt.
 
+## Art. 148a
+<!-- {"label":"Art. 148a","id":"NOR12010039","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+SIEBENTES HAUPTSTÜCK
+Volksanwaltschaft
+Art. 148a. (1) Jedermann kann sich bei der Volksanwaltschaft wegen behaupteter Mißstände in der Verwaltung des Bundes einschließlich dessen Tätigkeit als Träger von Privatrechten beschweren, sofern er von diesen Mißständen betroffen ist und soweit ihm ein Rechtsmittel nicht oder nicht mehr zur Verfügung steht. Jede solche Beschwerde ist von der Volksanwaltschaft zu prüfen. Dem Beschwerdeführer sind das Ergebnis der Prüfung sowie die allenfalls getroffenen Veranlassungen mitzuteilen.
+(2) Die Volksanwaltschaft ist berechtigt, von ihr vermutete Mißstände in der Verwaltung des Bundes einschließlich dessen Tätigkeit als Träger von Privatrechten von Amts wegen zu prüfen.
+(3) Die Volksanwaltschaft ist in Ausübung ihres Amtes unabhängig.
+
+## Art. 148b
+<!-- {"label":"Art. 148b","id":"NOR12010040","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148b. (1) Alle Organe des Bundes, der Länder und der Gemeinden haben die Volksanwaltschaft bei der Besorgung ihrer Aufgaben zu unterstützen, ihr Akteneinsicht zu gewähren und auf Verlangen die erforderlichen Auskünfte zu erteilen. Amtsverschwiegenheit besteht nicht gegenüber der Volksanwaltschaft.
+(2) Die Volksanwaltschaft unterliegt der Amtsverschwiegenheit im gleichen Umfang wie das Organ, an das die Volksanwaltschaft in Erfüllung ihrer Aufgaben herangetreten ist. Bei der Erstattung der Berichte an den Nationalrat ist die Volksanwaltschaft zur Wahrung der Amtsverschwiegenheit aber nur insoweit verpflichtet, als dies im Interesse der Parteien oder der nationalen Sicherheit geboten ist.
+
+## Art. 148c
+<!-- {"label":"Art. 148c","id":"NOR12010041","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschäften des Bundes betrauten Organen Empfehlungen für die in einem bestimmten Fall oder aus Anlaß eines bestimmten Falles zu treffenden Maßnahmen erteilen. Das betreffende Organ hat binnen einer bundesgesetzlich zu bestimmenden Frist entweder diesen Empfehlungen zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde.
+
+## Art. 148d
+<!-- {"label":"Art. 148d","id":"NOR12010042","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148d. Die Volksanwaltschaft hat dem Nationalrat jährlich über ihre Tätigkeit zu berichten.
+
+## Art. 148e
+<!-- {"label":"Art. 148e","id":"NOR12010043","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148e. Auf Antrag der Volksanwaltschaft erkennt der Verfassungsgerichtshof über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde.
+
+## Art. 148f
+<!-- {"label":"Art. 148f","id":"NOR12010044","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148f. Entstehen zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, so entscheidet auf Antrag der Bundesregierung oder der Volksanwaltschaft der Verfassungsgerichtshof in nichtöffentlicher Verhandlung.
+
+## Art. 148g
+<!-- {"label":"Art. 148g","id":"NOR12010045","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148g. (1) Die Volksanwaltschaft hat ihren Sitz in Wien. Sie besteht aus drei Mitgliedern, von denen jeweils eines den Vorsitz ausübt. Die Funktionsperiode beträgt sechs Jahre. Eine mehr als einmalige Wiederwahl der Mitglieder der Volksanwaltschaft ist unzulässig.
+(2) Die Mitglieder der Volksanwaltschaft werden vom Nationalrat auf Grund eines Gesamtvorschlages des Hauptausschusses gewählt. Der Hauptausschuß erstellt seinen Gesamtvorschlag bei Anwesenheit von mindestens der Hälfte seiner Mitglieder, wobei die drei mandatsstärksten Parteien des Nationalrates das Recht haben, je ein Mitglied für diesen Gesamtvorschlag namhaft zu machen. Die Mitglieder der Volksanwaltschaft leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
+(3) Der Vorsitz in der Volksanwaltschaft wechselt jährlich zwischen den Mitgliedern in der Reihenfolge der Mandatsstärke der die Mitglieder namhaft machenden Parteien. Diese Reihenfolge wird während der Funktionsperiode der Volksanwaltschaft unverändert beibehalten.
+(4) Im Falle des vorzeitigen Ausscheidens eines Mitgliedes der Volksanwaltschaft hat jene im Nationalrat vertretene Partei, die dieses Mitglied namhaft gemacht hat, ein neues Mitglied namhaft zu machen. Die Neuwahl für den Rest der Funktionsperiode ist gemäß Abs. 2 durchzuführen.
+(5) Die Mitglieder der Volksanwaltschaft müssen zum Nationalrat wählbar sein; sie dürfen während ihrer Amtstätigkeit weder der Bundesregierung noch einer Landesregierung noch einem allgemeinen Vertretungskörper angehören und keinen anderen Beruf ausüben.
+
+## Art. 148h
+<!-- {"label":"Art. 148h","id":"NOR12010046","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148h. (1) Die Beamten der Volksanwaltschaft ernennt auf Vorschlag und unter Gegenzeichnung des Vorsitzenden der Volksanwaltschaft der Bundespräsident; das gleiche gilt für die Verleihung von Amtstiteln. Der Bundespräsident kann jedoch den Vorsitzenden der Volksanwaltschaft ermächtigen, Beamte bestimmter Kategorien zu ernennen. Die Hilfskräfte ernennt der Vorsitzende der Volksanwaltschaft. Der Vorsitzende der Volksanwaltschaft ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
+(2) Die Diensthoheit des Bundes gegenüber den bei der Volksanwaltschaft Bediensteten wird vom Vorsitzenden der Volksanwaltschaft ausgeübt.
+(3) Die Volksanwaltschaft gibt sich eine Geschäftsordnung sowie eine Geschäftsverteilung, in der zu bestimmen ist, welche Aufgaben von den Mitgliedern der Volksanwaltschaft selbständig wahrzunehmen sind. Die Beschlußfassung über die Geschäftsordnung und die Geschäftsverteilung erfordert Einstimmigkeit der Mitglieder der Volksanwaltschaft.
+
+## Art. 148i
+<!-- {"label":"Art. 148i","id":"NOR12010047","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklären. In diesem Falle sind die Art. 148e und 148f sinngemäß anzuwenden.
+(2) Schaffen die Länder für den Bereich der Landesverwaltung Einrichtungen mit gleichartigen Aufgaben wie die Volksanwaltschaft, so kann durch Landesverfassungsgesetz eine den Art. 148e und 148f entsprechende Regelung getroffen werden.
+
+## Art. 148j
+<!-- {"label":"Art. 148j","id":"NOR12010048","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+
+Art. 148j. Nähere Bestimmungen zur Ausführung dieses Hauptstückes sind bundesgesetzlich zu treffen.
+
 ## Art. 149
-<!-- {"label":"Art. 149","id":"NOR12017371","since":"1955-12-31","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 149","id":"NOR12017372","since":"1981-08-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Siebentes Hauptstück.
 Schlußbestimmungen.
@@ -1313,11 +1402,11 @@ Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. Septem
 Artikel 150. Der Übergang zu der durch dieses Gesetz eingeführten bundesstaatlichen Verfassung wird durch ein eigenes, zugleich mit diesem Gesetz in Kraft tretendes Verfassungsgesetz geregelt.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12002830","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 151","id":"NOR12010050","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
 
-Artikel 151. (Anm.: Entfallen.)
+Art.151. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
 
 ## Art. 152
-<!-- {"label":"Art. 152","id":"NOR12002831","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 152","id":"NOR12010051","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
 
-Artikel 152. Mit dem Vollzuge dieses Gesetzes ist die Staatsregierung betraut.
+Art. 152. (Anm.: Aufgehoben durch Art. I, Z 14 BVG, BGBl. Nr. 350/1981)
