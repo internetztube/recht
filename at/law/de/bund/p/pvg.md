@@ -94,7 +94,7 @@ Dienststellenausschüsse
 (3) Bei Anwendung der Abs. 1 und 2 ist die Anzahl der Bundesbediensteten der Dienststelle am Tage der Ausschreibung der Wahl maßgebend. Hiebei sind jene Bundesbediensteten nicht zu berücksichtigen, die dienstzugeteilt sind. Diese Bundesbediensteten sind der Zahl der Bundesbediensteten jener Dienststelle zuzurechnen, der sie angehören. Eine Änderung der Zahl der Bundesbediensteten der Dienststelle ist auf die Anzahl der Mitglieder des Dienststellenausschusses während dessen Tätigkeitsdauer ohne Einfluß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12103041","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 9","id":"NOR12104196","since":"1990-01-01","amended_by":"BGBl. Nr. 85/1989"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -122,7 +122,8 @@ Dienststellenausschüsse
 - c) die beabsichtigte Erstattung einer Disziplinaranzeige oder die beabsichtigte Erlassung einer Disziplinarverfügung und die Art der Beendigung des Disziplinarverfahrens;
 - d) eine Unfallsanzeige;
 - e) die Versetzung eines Bediensteten in den Ruhestand, sofern sie gesetzlich vorgeschrieben ist;
-- f) die gewährten Belohnungen.
+- f) die gewährten Belohnungen;
+- g) die beabsichtigte Ausschreibung einer Funktion oder eines Arbeitsplatzes nach § 5 des Ausschreibungsgesetzes 1989 (AusG), BGBl. Nr. 85, sowie der Wortlaut der Ausschreibung.
 Die Mitteilung hat in den Fällen der lit. a, b und e spätestens zwei Wochen vorher, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginnes zu erfolgen.
 (4) Weiters obliegt es dem Dienststellenausschuß:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
@@ -213,14 +214,14 @@ Zentralausschüsse
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12103046","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 14","id":"NOR12104199","since":"1990-01-01","amended_by":"BGBl. Nr. 85/1989"} -->
 
 § 14. (1) Aufgabe des Zentralausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuß errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
 - b) Vorsorge für ein einheitliches Vorgehen der Dienststellenausschüsse (Vertrauenspersonen) zu treffen;
 - c) in den in § 10 Abs. 7 genannten Fällen tätig zu werden;
 - d) den Zentralwahlausschuß zu bestellen (§ 18 Abs. 2);
-- e) den Leiter der Zentralstelle im Falle des § 27 Abs. 4 zu beraten;
+- e) den Leiter der Zentralstelle im Falle des § 27 Abs. 4 zu beraten und ihm zwischen dem sechsten und vierten Monat vor Ablauf einer befristeten Bestellungsdauer (§ 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76) eine Stellungnahme darüber abzugeben, ob eine Weiterbestellung erfolgen soll;
 - f) in den Fällen der §§ 27 und 28 mitzuwirken.
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
 
@@ -320,6 +321,28 @@ Geschäftsführung des Dienststellenausschusses
 (6) Den Beratungen des Dienststellenausschusses und den Beratungen eines Unterausschusses im Sinne des Abs. 5 können auch sachverständige Bedienstete beigezogen werden, die dem Ausschuß als Mitglieder nicht angehören. Diese Bediensteten dürfen wegen Äußerungen oder Handlungen, die sie als Sachverständige gemacht bzw. gesetzt haben, nur mit Zustimmung des Ausschusses, dem sie beigezogen wurden, dienstrechtlich zur Verantwortung gezogen werden. Im übrigen finden die Bestimmungen des § 28 sinngemäß Anwendung.
 (7) Die näheren Bestimmungen über die Geschäftsführung sind durch Verordnung zu erlassen.
 (8) Der Dienststellenausschuß kann durch Beschluß die Erfüllung einzelner von ihm genau zu umschreibender Aufgaben einem seiner Mitglieder übertragen; ein solcher Beschluß bedarf der Mehrheit von zwei Dritteln der abgegebenen Stimmen. Ist die Übertragung nicht durch einstimmigen Beschluß des Dienststellenausschusses erfolgt, so hat das betraute Mitglied die in der Minderheit gebliebenen Mitglieder des Dienststellenausschusses auf deren Verlangen über seine Tätigkeit zu informieren. Im übrigen hat das betraute Mitglied in jeder Sitzung des Dienststellenausschusses über seine Tätigkeit zu berichten. Das betraute Mitglied handelt hinsichtlich der ihm übertragenen Aufgaben für den Dienststellenausschuß und unterliegt insoweit der Aufsicht der Personalvertretungs-Aufsichtskommission (§ 41).
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12104198","since":"1990-01-01"} -->
+
+**Begutachtungsausschuß**
+§ 22a. (1) Zur Wahrnehmung von Kontrollaufgaben nach Abschnitt VIII AusG ist bei den aufnehmenden Dienststellen aus dem Kreis der Mitglieder der zuständigen Personalvertretungsausschüsse je ein Begutachtungsausschuß zu bilden. Bei Bedarf können auch mehrere Begutachtungsausschüsse gebildet werden. Diese Begutachtungsausschüsse sind auf Funktionsdauer des Personalvertretungsausschusses einzurichten und haben aus je einem Vertreter der im zuständigen Zentralausschuß vertretenen Wählergruppen (Fraktionen) zu bestehen. Diese Vertreter sind unmittelbar von der betreffenden Wählergruppe des Zentralausschusses in den Begutachtungsausschuß zu entsenden und können von ihnen auch jederzeit abberufen und durch einen anderen Vertreter ersetzt werden.
+(2) Jeder Begutachtungsausschuß hat aus mindestens zwei Mitgliedern zu bestehen. Umfaßt der zuständige Zentralausschuß nur eine einzige Wählergruppe, so hat die stimmenstärkste Wählergruppe des zuständigen Personalvertretungsausschusses, die eine andere Bezeichnung als die Wählergruppe des Zentralausschusses aufweist, ebenfalls einen Vertreter in den Begutachtungsausschuß zu entsenden. Ist eine im Zentralausschuß vertretene Wählergruppe im zuständigen Personalvertretungsausschuß nicht vertreten, so kann diese Wählergruppe einen sonstigen Bediensteten ihres Vertrauens in den Begutachtungsausschuß entsenden, der das passive Wahlrecht für den Zentralausschuß besitzt. Dieser Bedienstete soll nach Möglichkeit der aufnehmenden Dienststelle angehören.
+(3) Auf die Einberufung des Begutachtungsausschusses, den Vorsitz, die Protokollführung und die Abstimmung im Begutachtungsausschuß sowie eine allfällige Berichterstattung an den Personalvertretungsausschuß sind die für die Unterausschüsse geltenden Bestimmungen anzuwenden.
+(4) Dem Begutachtungsausschuß obliegt an Stelle des betreffenden Personalvertretungsausschusses
+- 1. die Wahrnehmung der Beobachtertätigkeiten bei Eignungsprüfungen im Sinne des § 22 Abs. 1 Z 2 AusG,
+- 2. bei Aufnahmen nach § 25 AusG die Abgabe einer schriftlichen Stellungnahme darüber, ob das aufnehmende Organ bei der Auswahl des Bewerbers Bestimmungen des AusG verletzt hat.
+Eine Übertragung dieser Aufgaben an den Personalvertretungsausschuß oder an seinen Vorsitzenden ist unzulässig.
+(5) Die aufnehmende Dienststelle hat jede beabsichtigte Aufnahme nach § 25 AusG und die für die Auswahl des Bewerbers maßgebenden Gründe, das sind
+- 1. die Eignung im Sinne des § 23 Abs. 1 Z 1 oder 2 AusG,
+- 2. der Tag des Einlangens des Bewerbungsschreibens,
+- 3. allfällige nach § 25 zweiter Satz AusG zu berücksichtigende soziale Gründe und
+- 4. ein allfälliges Vorliegen von Umständen, die nach § 25 letzter Satz AusG zu berücksichtigen sind,
+spätestens zwei Wochen vorher dem Begutachtungsausschuß des bei ihr errichteten zuständigen Personalvertretungsausschusses bekanntzugeben. Eine Unterschreitung dieser Frist ist nur aus zwingenden dienstlichen Gründen zulässig.
+(6) Den Mitgliedern des Begutachtungsausschusses ist auf Wunsch insoweit in die für die Bewerbung maßgebenden Akten - und zwar auch in die aller Mitbewerber - Einsicht zu gewähren, als dies zur Prüfung der für Auswahl des Bewerbers nach Abs. 5 Z 1 bis 4 maßgebenden Gründe eine wesentliche Voraussetzung bildet.
+(7) Für die Abgabe einer Stellungnahme nach Abs. 4 Z 2 ist abweichend vom Abs. 3 Stimmeneinhelligkeit erforderlich. Kommt eine solche nicht spätestens eine Woche vor der beabsichtigten Aufnahme zustande, so ist jedes einzelne Mitglied des Begutachtungsausschusses zur Abgabe einer eigenen Stellungnahme berechtigt.
+(8) Falls die aufnehmende Stelle trotz Feststellung des Begutachtungsverfahrens oder - im Falle des Abs. 7 zweiter Satz - eines einzelnen Mitgliedes, Bestimmungen des AusG seien nicht eingehalten worden, an der beabsichtigten Aufnahme festhält, so sind dem Begutachtungsausschuß auf dessen Verlangen die Gründe, die hiefür maßgebend waren, mitzuteilen.
+(9) Die im § 9 Abs. 3 lit. a vorgesehene Mitteilungspflicht bei Aufnahmen wird durch die Abs. 1 bis 8 nicht berührt.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12099011","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
