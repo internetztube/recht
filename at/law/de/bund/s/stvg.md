@@ -113,11 +113,11 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (4) Die Anstalten sind als Männer- oder Frauenanstalten oder so zu führen, daß die in derselben Anstalt angehaltenen männlichen und weiblichen Strafgefangenen voneinander getrennt sind. Soweit bestimmte Strafgefangene in besonderen Abteilungen der Anstalten anzuhalten sind, dürfen die Einzelunterbringung in einer besonders gesicherten Zelle (§ 103 Abs. 2 Z. 4), die Anhaltung in einem besonderen Einzelraum (§ 114 Abs. 1) und die Absonderung in einem besonderen Einzelraum (§ 116 Abs. 2) gleichwohl in Räumen vollzogen werden, die sonst auch für andere Strafgefangene bestimmt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12028169","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 9","id":"NOR40014462","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Zuständigkeit**
-§ 9. (1) Freiheitsstrafen, deren Strafzeit ein Jahr übersteigt, sind in der nach § 134 zu bestimmenden Strafvollzugsanstalt zu vollziehen; bis zur Bestimmung der zuständigen Strafvollzugsanstalt ist der Strafvollzug jedoch im Gefangenenhaus eines Gerichtshofes einzuleiten.
-(2) Freiheitsstrafen, deren Strafzeit ein Jahr nicht übersteigt, sind in den Gefangenenhäusern der Gerichtshöfe oder in Strafvollzugsanstalten, Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, ausschließlich in den Gefangenenhäusern der Gerichtshöfe zu vollziehen. Sind Strafen in einer Strafvollzugsanstalt zu vollziehen, die für die Einleitung des Strafvollzuges nicht eingerichtet ist, so ist der Strafvollzug im Gefangenenhaus eines Gerichtshofes einzuleiten. Das gleiche gilt, wenn es dem Verurteilten im Hinblick auf die Entfernung zwischen seinem Wohnsitz oder Aufenthalt (Abs. 3) und der Strafvollzugsanstalt offenbar nicht zumutbar ist, die Strafe in der Strafvollzugsanstalt anzutreten.
+§ 9. (1) Freiheitsstrafen, deren Strafzeit achtzehn Monate übersteigt, sind in der nach § 134 zu bestimmenden Strafvollzugsanstalt zu vollziehen; bis zur Bestimmung der zuständigen Strafvollzugsanstalt ist der Strafvollzug jedoch im Gefangenenhaus eines Gerichtshofes einzuleiten.
+(2) Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, sind in den Gefangenenhäusern der Gerichtshöfe oder in Strafvollzugsanstalten, Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, ausschließlich in den Gefangenenhäusern der Gerichtshöfe zu vollziehen. Sind Strafen in einer Strafvollzugsanstalt zu vollziehen, die für die Einleitung des Strafvollzuges nicht eingerichtet ist, so ist der Strafvollzug im Gefangenenhaus eines Gerichtshofes einzuleiten. Das gleiche gilt, wenn es dem Verurteilten im Hinblick auf die Entfernung zwischen seinem Wohnsitz oder Aufenthalt (Abs. 3) und der Strafvollzugsanstalt offenbar nicht zumutbar ist, die Strafe in der Strafvollzugsanstalt anzutreten.
 (3) Ist der Vollzug einer Freiheitsstrafe im Gefangenenhaus eines Gerichtshofes einzuleiten oder durchzuführen, so ist örtlich zuständig das Gefangenenhaus desjenigen Gerichtshofes, in dessen Sprengel der Verurteilte seinen Wohnsitz hat. Hat der Verurteilte keinen inländischen Wohnsitz, so ist der gewöhnliche Aufenthalt des Verurteilten, in Ermangelung eines solchen Aufenthaltes im Inland aber jeder andere Aufenthalt des Verurteilten im Inland maßgebend. Ist der Verurteilte in gerichtlicher Haft, so ist an Stelle des Wohnsitzes, gewöhnlichen Aufenthaltes oder Aufenthaltes der Ort der Haft maßgebend.
 (4) Besteht für einen Verurteilten kein nach Abs. 3 örtlich zuständiges Gefangenenhaus, so ist der Sitz des Gerichtes maßgebend, das in erster Instanz erkannt hat.
 (5) Das Bundesministerium für Justiz hat durch Verordnung die Sprengel der Anstalten zum Vollzug von Freiheitsstrafen unter Bedachtnahme auf die Grundsätze des Strafvollzuges so festzusetzen, daß die zur Verfügung stehenden Einrichtungen am besten ausgenützt werden können.
@@ -230,14 +230,14 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 - 12. über die bedingte Entlassung und die damit zusammenhängenden Anordnungen, über den Widerruf der bedingten Entlassung und darüber, daß die bedingte Entlassung endgültig geworden ist, soweit in den §§ 179 und 180 nichts anderes bestimmt wird (§§ 46, 48 bis 53 und 56 des Strafgesetzbuches).
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12028177","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 17","id":"NOR40014474","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Gerichtliches Verfahren**
 § 17. (1) Das Gericht hat vor jeder Entscheidung eine Äußerung des Anstaltsleiters, des öffentlichen Anklägers sowie des Verurteilten einzuholen.
 (2) Soweit der Sachverhalt im Hinblick auf den Gesundheitszustand oder die Wesensart des Verurteilten nicht genügend geklärt erscheint, sind vor der Entscheidung auch der in der Anstalt tätige Arzt oder Psychologe und erforderlichenfalls auch andere ärztliche oder psychologische Sachverständige zu hören.
 (3) Das Gericht hat durch Beschluß zu entscheiden. Dieser Beschluß ist stets dem Verurteilten selbst bekanntzumachen. Unbeschadet des § 77 Abs. 2 der Strafprozeßordnung 1960 ist auf Verlangen des Verurteilten eine Ausfertigung der Verfügung seinem Verteidiger (§ 44 der Strafprozeßordnung 1975) zuzustellen.
 (4) Gegen den Beschluß steht dem öffentlichen Ankläger und dem Strafgefangenen die Beschwerde offen. Die Beschwerde ist binnen vierzehn Tagen einzubringen; hat der Verurteilte die Zustellung einer Abschrift der Verfügung an seinen Verteidiger verlangt, so läuft die Frist zur Erhebung der Beschwerde für den Verteidiger vom Tage dieser Zustellung.
-(5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos. Die Entscheidung über die Beschwerde steht dem Gerichtshofe zweiter Instanz zu.
+(5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos. Die Entscheidung über die Beschwerde steht dem Gerichtshofe zweiter Instanz zu.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12037084","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -512,11 +512,16 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (3) Bei unbefriedigender Arbeitsleistung eines Strafgefangenen, die auf Bosheit, Mutwillen oder Trägheit zurückzuführen ist, ist die Arbeitsvergütung nach vorangegangener Ermahnung in einem der Leistungsminderung entsprechenden Ausmaß zu kürzen oder zu entziehen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12037100","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 52","id":"NOR40014476","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
-**Höhe der Arbeitsvergütung**
-§ 52. (1) Die Höhe der Arbeitsvergütung hat sich an dem auf eine Arbeitsstunde entfallenden Bruttoarbeitsentgelt eines mindestens 18 Jahre alten, mit leichten Tätigkeiten beschäftigten Metallhilfsarbeiters ohne Zweckausbildung gemäß dem lohnrechtlichen Teil des Kollektivvertrages für die eisen- und metallerzeugende und -verarbeitende Industrie Österreichs zu orientieren. Sie ist vom Bundesminister für Justiz unter Bedachtnahme auf die erforderliche Qualifikation sowie die Schwere der Arbeit durch Verordnung in fünf Stufen festzusetzen, wobei die Vergütung in der niedrigsten Stufe 60 vH des erwähnten Bruttoarbeitsentgelts und in der höchsten Stufe das Eineinhalbfache der niedrigsten Stufe zu betragen hat.
-(2) Im Falle kollektivvertraglicher Änderungen hat der Bundesminister für Justiz die Arbeitsvergütung innerhalb eines Vierteljahres nach Abschluß der Tarifverhandlungen durch Verordnung anzupassen. Ergeben sich dabei Beträge, die nicht durch 10 g teilbar sind, so sind sie, wenn die Endziffer des ermittelten Betrages wenigstens fünf erreicht, auf den nächsten durch 10 g teilbaren Betrag aufzurunden, andernfalls auf den nächsten durch 10 g teilbaren Betrag abzurunden.
+Höhe der Arbeitsvergütung
+§ 52. (1) Die Höhe der Arbeitsvergütung beträgt für die geleistete Arbeitsstunde
+- a) für leichte Hilfsarbeiten 54,80 S
+- b) für schwere Hilfsarbeiten 61,60 S
+- c) für handwerksgemäße Arbeiten 68,50 S
+- d) für Facharbeiten 75,30 S
+- e) für Arbeiten eines Vorarbeiters 82,20 S.
+(2) Erhöht sich nach dem 1. Jänner 2001 bis zum 1. März eines Kalenderjahres der von der Statistik Österreich errrechnete Tariflohnindex gegenüber dem Stand zum 1. März 2000 in einem Ausmaß, dass eine entsprechende Erhöhung des im Abs. 1 lit. a genannten Betrages 50 g beträgt, so hat der Bundesminister für Justiz durch Verordnung für das folgende Kalenderjahr die im Abs. 1 genannten Beträge entsprechend zu erhöhen. Ergeben sich dabei Beträge, die nicht durch 10 g teilbar sind, so sind sie, wenn die Endziffer des ermittelten Betrages wenigstens fünf erreicht, auf den nächsten durch 10 g teilbaren Betrag aufzurunden, andernfalls auf den nächsten durch 10 g teilbaren Betrag abzurunden.
 (3) Die Arbeitsvergütung kann statt als Zeitvergütung als Stückvergütung gewährt werden, insoweit dadurch ein Anreiz zu Mehrleistung zu erwarten ist. Die Höhe der Stückvergütung ist auf der Grundlage der Zeitvergütung nach Abs. 1 vom Anstaltsleiter mit Genehmigung des Bundesministeriums für Justiz festzusetzen.
 (4) Zeiten, die ein Strafgefangener während seiner Arbeitszeit in therapeutischer Betreuung oder mit Gesprächen im Rahmen der sozialen Betreuung zubringt, gelten bis zu einem Höchstmaß von fünf Stunden pro Woche für die Gewährung der Arbeitsvergütung als Arbeitsstunden.
 
@@ -1245,14 +1250,14 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 129. Strafgefangene, die sich wegen psychischer Besonderheiten nicht für den allgemeinen Strafvollzug eignen, sind unbeschadet des § 133 getrennt von anderen Strafgefangenen zu verwahren und entsprechend ihrem Zustand zu betreuen. § 127 Abs. 2 gilt dem Sinne nach. Würde die Durchführung des Strafvollzuges auf die regelmäßige Art einem solchen Strafgefangenen schaden, so hat der Anstaltsleiter die der Eigenart des Strafgefangenen angepaßten Abweichungen von den Vorschriften dieses Bundesgesetzes anzuordnen. Dabei dürfen jedoch die den Strafgefangenen eingeräumten Rechte nicht beeinträchtigt werden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12028293","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 131","id":"NOR40014486","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Dritter Abschnitt**
-**VOLLZUG VON FREIHEITSSTRAFEN, DEREN STRAFZEIT EIN JAHR ÜBERSTEIGT**
+**VOLLZUG VON FREIHEITSSTRAFEN, DEREN STRAFZEIT ACHTZEHN MONATE ÜBERSTEIGT**
 **Erster Unterabschnitt**
 **Aufnahme**
 **Aufnahme**
-§ 131. (1) Findet sich jemand zur Einleitung des Vollzuges einer Freiheitsstrafe, deren Strafzeit ein Jahr übersteigt, im zuständigen Gefangenenhaus eines Gerichtshofes (§ 9 Abs. 1) während der Amtsstunden ein oder wird er zu diesem Zwecke dorthin vorgeführt oder überstellt, so ist festzustellen, ob er der Verurteilte sei; bejahendenfalls ist er als Strafgefangener aufzunehmen.
+§ 131. (1) Findet sich jemand zur Einleitung des Vollzuges einer Freiheitsstrafe, deren Strafzeit achtzehn Monate übersteigt, im zuständigen Gefangenenhaus eines Gerichtshofes (§ 9 Abs. 1) während der Amtsstunden ein oder wird er zu diesem Zwecke dorthin vorgeführt oder überstellt, so ist festzustellen, ob er der Verurteilte sei; bejahendenfalls ist er als Strafgefangener aufzunehmen.
 (2) Die Vorschriften über die Aufnahme gelten dem Sinne nach auch für die Übernahme eines Verurteilten in den Strafvollzug.
 (3) Weibliche Verurteilte, denen das Recht auf die Pflege und Erziehung ihrer Kinder zusteht, dürfen diese nach Maßgabe des § 74 Abs. 2 bei sich behalten. § 74 Abs. 3 gilt auch für diese Fälle.
 
@@ -1390,12 +1395,12 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (3) Meldet im Falle der mündlichen Verkündung der Entscheidung der Verurteilte oder der Staatsanwalt, sofern er bei der Verkündung anwesend war, binnen drei Tagen nach der Verkündung eine Beschwerde an, so ist dem Beschwerdeführer und auf Verlangen des Verurteilten dessen Verteidiger eine Abschrift des Beschlusses zuzustellen. In diesem Fall kann er die Beschwerde binnen vierzehn Tagen nach Zustellung näher ausführen. Verzichten der Staatsanwalt und der Verurteilte auf Rechtsmittel gegen den Beschluß oder melden sie innerhalb der hiefür offenstehenden Frist kein Rechtsmittel an, so können das Protokoll über die Vernehmungen nach Abs. 1 und 2 und die Ausfertigung des Beschlusses durch einen vom Vorsitzenden und vom Schriftführer zu unterschreibenden Vermerk ersetzt werden, der die Namen der vernommenen und bei der Vernehmung anwesenden Personen sowie in Schlagworten die für die Entscheidung maßgebenden Umstände zu enthalten hat.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12037156","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 153","id":"NOR40014487","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Vierter Abschnitt**
-**VOLLZUG VON FREIHEITSSTRAFEN, DEREN STRAFZEIT EIN JAHR NICHT ÜBERSTEIGT**
+**VOLLZUG VON FREIHEITSSTRAFEN, DEREN STRAFZEIT ACHTZEHN MONATE NICHT ÜBERSTEIGT**
 **Allgemeine Vorschrift**
-§ 153. Für den Vollzug von Freiheitsstrafen, deren Strafzeit ein Jahr nicht übersteigt, gelten die §§ 131 bis 133 und 147 bis 152 dem Sinne nach, soweit im folgenden nichts anderes bestimmt wird.
+§ 153. Für den Vollzug von Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, gelten die §§ 131 bis 133 und 147 bis 152 dem Sinne nach, soweit im folgenden nichts anderes bestimmt wird.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12037157","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
