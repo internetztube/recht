@@ -26,11 +26,6 @@ language_status: "official"
 (2) Gleiches gilt, wenn eine derartige Personengemeinschaft oder juristische Person unter maßgebendem Einfluß von Personen steht, auf die die Bestimmungen des § 2 dieses Bundesgesetzes anwendbar sind.
 (Anm.: Abs. 3 aufgehoben durch VfGH, BGBl. Nr. 209/1954)
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12004671","since":"1953-08-08"} -->
-
-§ 4. Das zuständige Bundesministerium (§ 1 Abs. 1) kann durch Verordnung Bestimmungen über die Auflösung der unter öffentlicher Verwaltung stehenden Unternehmungen treffen. (BGBl. Nr. 24/1950.)
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40252920","since":"1954-09-01","amended_by":"BGBl. Nr. 209/1954"} -->
 
