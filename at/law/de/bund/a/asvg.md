@@ -849,11 +849,13 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160983","since":"1960-05-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160989","since":"1960-11-01"} -->
 
 **Artikel II.**
-**(Anm.: aus BGBl. Nr. 87/1960, zu BGBl. Nr. 189/1955)**
-Die gemäß § 51 Abs. 1 Z. 1 und § 77 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes durch die Satzungen der Krankenversicherungsträger festgesetzten Beitragssätze erhöhen sich mit Beginn der Beitragsperiode Mai 1960 um je 0,3. Diese Erhöhung steht einer Änderung der Beitragssätze durch den Versicherungsträger im Rahmen der Bestimmungen des § 51 Abs. 2 und § 77 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nicht entgegen.
+**Wirksamkeit.**
+**(Anm.: aus BGBl. Nr. 168/1960, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt am 1. November 1960 in Kraft. Den sich aus der Erhöhung der Richtsätze für die Monate November und Dezember 1960 ergebenden Mehraufwand an Ausgleichszulagen trägt der Bund zur Gänze.
+(2) Die auf Grund der Bestimmungen des Art. I gebührende Ausgleichszulage ist von Amts wegen festzustellen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160984","since":"1960-05-01"} -->
