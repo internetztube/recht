@@ -228,6 +228,14 @@ Ein Ehegatte kann Scheidung begehren, wenn die Ehe infolge eines Verhaltens des 
 **Ansteckende oder ekelerregende Krankheit**
 Ein Ehegatte kann Scheidung begehren, wenn der andere an einer schweren ansteckenden oder ekelerregenden Krankheit leidet und ihre Heilung oder die Beseitigung der Ansteckungsgefahr in absehbarer Zeit nicht erwartet werden kann.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR12024794","since":"1938-08-01","amended_by":"BGBl. Nr. 303/1978"} -->
+
+**Auflösung der häuslichen Gemeinschaft**
+§ 55. (1) Ist die häusliche Gemeinschaft der Ehegatten seit drei Jahren aufgehoben, so kann jeder Ehegatte wegen tiefgreifender unheilbarer Zerrüttung der Ehe deren Scheidung begehren. Dem Scheidungsbegehren ist nicht stattzugeben, wenn das Gericht zur Überzeugung gelangt, daß die Wiederherstellung einer dem Wesen der Ehe entsprechenden Lebensgemeinschaft zu erwarten ist.
+(2) Dem Scheidungsbegehren ist auf Verlangen des beklagten Ehegatten auch dann nicht stattzugeben, wenn der Ehegatte, der die Scheidung begehrt, die Zerrüttung allein oder überwiegend verschuldet hat und den beklagten Ehegatten die Scheidung härter träfe als den klagenden Ehegatten die Abweisung des Scheidungsbegehrens. Bei dieser Abwägung ist auf alle Umstände des Falles, besonders auf die Dauer der ehelichen Lebensgemeinschaft, das Alter und die Gesundheit der Ehegatten, das Wohl der Kinder sowie auch auf die Dauer der Aufhebung der häuslichen Gemeinschaft, Bedacht zu nehmen.
+(3) Dem Scheidungsbegehren ist jedenfalls stattzugeben, wenn die häusliche Gemeinschaft der Ehegatten seit sechs Jahren aufgehoben ist.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12024796","since":"1938-08-01"} -->
 
