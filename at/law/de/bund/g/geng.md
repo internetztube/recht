@@ -114,12 +114,6 @@ Vor erfolgter Eintragung in das Firmenbuch besteht die Genossenschaft als solche
 (2) Mit dem Abänderungsbeschlusse wird in gleicher Weise wie mit dem ursprünglichen Vertrage verfahren. Eine Veröffentlichung desselben findet nur insoweit statt, als sich dadurch die in den früheren Bekanntmachungen enthaltenen Bestimmungen ändern.
 (3) Der Beschluß hat keine rechtliche Wirkung, bevor derselbe bei dem Handelsgerichte, in dessen Bezirk die Genossenschaft ihren Sitz hat, in das Firmenbuch eingetragen ist.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR12019870","since":"1991-01-01"} -->
-
-§. 10.
-(Anm.: Aufgehoben durch BGBl. Nr. 10/1991, Art. V Z 5.)
-
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12019871","since":"1873-07-01"} -->
 
