@@ -657,6 +657,13 @@ gewährleisten, auf Ansuchen fördern.
 
 § 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
+## § 39j
+<!-- {"label":"§ 39j","id":"NOR40022130","since":"2001-09-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+
+§ 39j. (Anm.: Abs. 1 bis 6 treten mit 1.1.2002 in Kraft)
+(7) Der Aufwand nach § 49 des Karenzgeldgesetzes, BGBl. I Nr. 47/1997 in der Fassung BGBl. I Nr. 103/2001 ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+(Anm.: Abs. 8 und 9 treten mit 1.1.2002 in Kraft)
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
 
