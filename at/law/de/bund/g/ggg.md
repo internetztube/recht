@@ -206,17 +206,19 @@ Besondere Bestimmungen
 <!-- {"label":"Art. 1 § 16","id":"NOR12039228","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 Bewertung einzelner Streitigkeiten
-§ 16. Die Bemessungsgrundlage beträgt:
+§ 16. (1) Die Bemessungsgrundlage beträgt:
 - 1. 7 950 S bei
   - a) Streitigkeiten über die Dienstbarkeit der Wohnung und über das Ausgedinge sowie arbeitsrechtliche Streitigkeiten, soweit in diesen Fällen nicht ein Geldbetrag verlangt wird;
   - b) gerichtlichen Kündigungen von Bestandverträgen und Aufträgen zur Übergabe oder Übernahme von Bestandgegenständen;
-  - c) Bestandstreitigkeiten soweit nicht ein Geldbetrag verlangt wird, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
+  - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag verlangt wird, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
   - d) Streitigkeiten über die Feststellung der Rechtsunwirksamkeit eines Anerkenntnisses der Vaterschaft auf Grund einer Klage (§ 164a ABGB);
-  - e) Streitigkeiten über die Feststellung der Vaterschaft zu einem unehelichen Kinde (§ 164 c ABGB);
+  - e) Streitigkeiten über die Feststellung der Vaterschaft zu einem unehelichen Kinde (§ 164c ABGB);
   - f) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
-- 2. 26 510 S bei
-  - a) Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen;
-  - b) den im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten aus dem Ehe- und Elternverhältnis.
+- 2. 26 510 S bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
+(2) Bei den im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten aus dem Ehe- und Elternverhältnis bestimmt sich die Höhe der Pauschalgebühren
+- 1. bei zivilgerichtlichen Verfahren erster Instanz nach der Anmerkung 9 zu Tarifpost 1,
+- 2. bei zivilgerichtlichen Rechtsmittelverfahren zweiter Instanz nach der Anmerkung 6 zu Tarifpost 2,
+- 3. bei zivilgerichtlichen Rechtsmittelverfahren dritter Instanz nach der Anmerkung 6 zu Tarifpost 3.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR12037864","since":"1994-12-01","amended_by":"BGBl. Nr. 912/1994"} -->
