@@ -69,7 +69,7 @@ Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebü
 <!-- {"label":"§ 7a","id":"LBG40012528","since":"1993-01-01"} -->
 
 **§ 7a**
-Bei obersten Organen im Sinne des § 1, die eine durch Wahl erworbene Funktion in einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder einem solchen Fonds ausüben, verringert sich der in den §§ 3 bis 5 genannte Bezug um jene Vergütungen (Nettobezug, Nettoaufwandsentschädigung), die sie aus dieser Funktion beziehen.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12005163","since":"1993-01-01","amended_by":"LGBl. Nr. 22/1994"} -->
@@ -151,93 +151,68 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 <!-- {"label":"§ 18","id":"LBG12004508","since":"1993-01-01"} -->
 
 **Abschnitt II**
-**Artikel IV**
 **§ 18**
-(1) Einem Mitglied des Landtages gebührt nach Maßgabe der folgenden Bestimmungen auf Antrag ein monatlicher Ruhebezug, wenn die ruhebezugsfähige Gesamtzeit (§ 19 Abs. 2) mindestens 10 Jahre beträgt.
-(2) § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
+(Anm.: entfallen mit LGBl. Nr. 93/1992)
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40012484","since":"1993-01-01"} -->
 
 **§ 19**
-(1) Der Ruhebezug wird auf der Grundlage des gemäß § 3 festgelegten Bezuges sowie einer allfälligen Amtszulage für die vor dem Ausscheiden innegehabte letzte Funktion (§ 5 Abs. 1), sofern diese Funktion mindestens ein Jahr lang ausgeübt worden ist, und der ruhebezugsfähigen Gesamtzeit ermittelt. Eine Amtszulage ist auch dann bei der Ermittlung des Ruhebezuges zu berücksichtigen, wenn sie zwar nicht vor dem Ausscheiden, jedoch mindestens drei Jahre lang währdne der ruhebezugsfähigen Gesamtzeit gebührt hat. Haben mehrere Amtszulagen gebührt, so ist die höhere Amtszulage bei der Ermittlung des Ruhebezuges zu berücksichtigen, sofern sie mindestens drei Jahre lang gebührt hat.
-(2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
-- a) der Zeit der Funktionsausübung als Mitglied des Landtages,
-- b) der Zeit der Funktionsausübung als Mitglied des Nationalrates, Bundesrates oder eines anderen Landtages, wenn für diese Zeit ein Beitrag nach § 9 Abs. 3 geleistet wird,
-- c) der nach Abs. 3 angerechneten Zeit,
-- d) den nach Abs. 4 angerechneten Zeiten,
-- e) den nach Abs. 5 zugerechneten Zeiträumen.
-Eine mehrfache Berücksichtigung ein und denselben Zeitraumes ist unzulässig.
-(3) Die Zeit von 1934 bis 1945 ist zur Gänze anzurechnen, wenn das Mitglied des Landtages im Jahre 1934 Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den Wahlen im Jahre 1945 neuerlich als Mitglied des Nationalrates oder des Landtages gewählt bzw. von einem neugewählten Landtag in den Bundesrat entsendet wurde.
-(4) Zeiten, die ein Mitglied des Landtages als Landeshauptmann und als sonstiges Mitglied der Landesregierung zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach den Bestimmungen des Artikels VI des Bundesgesetzes BGBl. Nr. 273/1972 bzw. des Artikels V begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
-(5) Die Bestimmungen des § 9 Abs. 1, 2 und 4 bis 6 des Pensionsgesetzes 1965 in der für die landesbeamten jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der ruhegenußfähigen Gesamtdienstzeit die Zeit der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
-(6) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist unter Anwendung der Bestimmungen des § 6 Abs. 3 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung in vollen Jahren auszudrücken.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40012485","since":"1993-01-01"} -->
 
 **§ 20**
-(1) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtzeit von zehn Jahren 50 v.H. des Bezuges nach § 19 Abs. 1. Er erhöht sich für jedes weitere Jahr um 3 v.H. dieses Bezuges
-(2) Der Ruhebezug darf 80 v.H. des Bezuges nicht übersteigen.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40012486","since":"1993-01-01"} -->
 
 **§ 21**
-(1) Der Ruhebezug gebührt dem Mitglied des Landtages von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
-(2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebühr der Ruhebzug von dem der Einbringung des Antrages folgenden Monatsersten an.
-(3) Ein Ruhebezug gebührt frühestens nach so vielen Monaten, als die einmalige Entschädigung nach § 10 Abs. 2 ohne anteilsmäßige Berücksichtigung von Sonderzahlungen durch den im Monat des Ausscheidens gebührenden Bezug teilbar ist.
-(4) Der Ruhebezug wird für die Zeit, während der das ehemalige Mitglied des Landtages Bundespräsident, Mitglied der Bundesregierung, Staatssekretär, Mitglied der Volksanwaltschaft, Landeshauptmann, Präsident oder Vizepräsident des Rechnungshofes, Mitglied einer Landesregierung, Mitglied des Nationalrates, des Bundesrates oder eines anderen Landtages ist, stillgelegt.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40012487","since":"1993-01-01"} -->
 
 **§ 22**
-(1) Den Hinterbliebenen eines Mitgliedes des Landtages gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Landtages am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Für die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge gelten im übrigen die Bestimmungen der §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß.
-(3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Landtages folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40012488","since":"1993-01-01"} -->
 
 **§ 23**
-(1) Der Witwen- und Witwerversorgungsbezug beträgt 60 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindestens aber 42 v.H. des vollen Ruhebezuges nach § 20 Abs. 2.
-(2) Der Waisenversorgungsbezug beträgt
-- a) für jede Halbwaise 12 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtheit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindesten aber 8,4 v.H. des vollen Ruhebezuges nach § 20 Abs. 2,
-- b) für jede Vollwaise 30 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindestens aber 21 v.H. des vollen Ruhebezuges nach § 20 Abs. 2.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG40012489","since":"1993-01-01"} -->
 
 **§ 24**
-Hat ein Mitglied des Landtages, das im Jahre 1934 dieser Körperschaft angehört hat, infolge politischer oder rassischer Verfolgung (§ 1 des Opferfürsorgegesetzes) den Tod gefunden, so gebühren seinen Hinterbliebenen Versorgungsbezüge unter voller Anrechnung der Zeit vom Ausscheiden aus der Körperschaft im Jahre 1934 bis zum 26. April 1945.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"LBG40012490","since":"1993-01-01"} -->
 
 **§ 24a**
-Auf die nach diesem Artikel zustehenden Ansprüche sind § 31 und § 36 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 31 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Landesrates zugrunde zu legen ist.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40012491","since":"1993-01-01"} -->
 
 **§ 25**
-Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. , 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind sinngemäß anzuwenden. Sie sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 26 auszuzahlende Ruhebezug zu bilden hat.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40012492","since":"1993-01-01"} -->
 
 **§ 26**
-(1) Sind in der nach § 19 Abs. 2 zu berücksichtigenden ruhebezugsfähigen Gesamtzeit Zeiträume enthalten, die auch der Ermittlung von gleichartigen Leistungen nach Vorschriften des Bundes oder eines anderen Bundeslandes (das sind sämtliche pensionsrechtlichen Ansprüche, die auf Grund einer Funktionsausübung als Mitglied des Nationalrates, des Bundesrates, eines anderen Landtages, eines Gemeinderates, eines Gemeindevorstandes oder als Bürgermeister erwachsen sind) zugrunde zu legen sind, so gebühren die nach diesem Artikel in Betracht kommenden Leistungen nur unter der Voraussetzung, daß sie höher sind als die gebührenden (ungekürzten) gleichartigen Leistungen anderer Rechträger.
-(2) Ist eine dem Abs 1 entsprechende Einschränkung in den in Betracht kommenden bundes- oder landesgesetzlichen Vorschriften nicht vorgesehen, so gebühren unter den im Abs. 1 normierten Voraussetzungen die nach diesem Artikel in Betracht kommenden Leistungen nur in dem Ausmaß, um das sie höher sind als die seitens anderer Rechtsträger gebührenden (ungekürzten) gleichartigen Leistungen.
-(3) In Fällen, in denen die sonstigen Voraussetzungen des Abs. 1 zutreffen, jedoch die Leistungen des Landes Burgenland und eines anderen Rechtsträgers in gleicher Höhe gebühren, gebühren die nach diesem Artikel in Betracht kommenden Leistungen nur dann, wenn die zuletzt ausgeübte Funktion die eines Mitgliedes des Burgenländischen Landtages war. Ist eine dieser Bestimmung entsprechende Einschränkung in den in Betracht kommenden bundes- oder landesgesetzlichen Vorschriften nicht vorgesehen, so gebühren in solchen Fällen nach diesem Artikel keine Leistungen.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40012493","since":"1993-01-01"} -->
 
 **§ 27**
-(1) Wird ein ehemaliges Mitglied des Landtages, das keinen Anspruch auf einen Ruhebezug erlangt hat, in den Nationalrat oder in einen anderen Landtag gewählt oder in den Bundesrat entsendet, so hat das Land Burgenland auf Antrag des Mitgliedes die nach § 9 geleisteten Beiträge dem Bund oder dem anderen Land zu überweisen. Diese Überwiesung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden bundes- oder landesgesetzlichen Bestimmungen Mitglieder des Nationalrates, des Bundesrates oder des anderen Landtages von ihren Entschädigungen Beiträge mindestens in der im § 9 Abs. 3 vorgesehenen Höhe zu leisten haben. Erreichen diese Beiträge nicht diese Höhe, so ist nur der entsprechende Teil der Überweisung zu leisten.
-(2) Zeiträume der früheren Funktionsausübung als Mitglied des Bgld. Landtages, für die Beiträge dem Bund oder einem anderen Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied es Bgld. Landtages nur dann bei der Ermittlung des Ruhe-(-Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Land Burgenland vom Bund oder dem anderen Land rückerstattet werden.
+(Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40012494","since":"1993-01-01","amended_by":"LGBl. Nr. 93/1992"} -->
