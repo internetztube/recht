@@ -126,6 +126,16 @@ Vervielfältigungsrecht.
 (3) Solchen Schallträgern stehen der wiederholbaren Wiedergabe von Werken dienende Mittel gleich, die ohne Schallaufnahme durch Lochen, Stanzen, Anordnen von Stiften oder auf ähnliche Art hergestellt werden (Drehorgeln, Spieldosen u. dgl.).
 (4) Bei Plänen und Entwürfen zu Werken der bildenden Künste umfaßt das Vervielfältigungsrecht auch das ausschließliche Recht, das Werk danach auszuführen.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12024417","since":"1990-01-01","amended_by":"BGBl. Nr. 601/1988"} -->
+
+Verbreitungsrecht.
+§ 16. (1) Der Urheber hat das ausschließliche Recht, Werkstücke zu verbreiten. Kraft dieses Rechtes dürfen Werkstücke ohne seine Einwilligung weder feilgehalten noch auf eine Art, die das Werk der Öffentlichkeit zugänglich macht, in Verkehr gebracht werden.
+(2) Solange ein Werk nicht veröffentlicht ist, umfaßt das Verbreitungsrecht auch das ausschließliche Recht, das Werk durch öffentliches Anschlagen, Auflegen, Aushängen, Ausstellen oder durch eine ähnliche Verwendung von Werkstücken der Öffentlichkeit zugänglich zu machen.
+(3) Dem Verbreitungsrecht unterliegen Werkstücke nicht, die mit Einwilligung des Berechtigten durch Übertragung des Eigentums in Verkehr gebracht worden sind. Ist aber die Einwilligung nur für ein bestimmtes Gebiet erteilt worden, so bleibt das Recht, die dort in Verkehr gebrachten Werkstücke außerhalb dieses Gebietes zu verbreiten, unberührt; diese Ausnahme gilt nicht für Schallträger, die in einem Mitgliedstaat der Europäischen Wirtschaftsgemeinschaft oder der Europäischen Freihandelsassoziation mit Einwilligung des Berechtigten in Verkehr gebracht worden sind.
+(4) Dem an einem Werke der bildenden Künste bestehenden Verbreitungsrecht unterliegen Werkstücke nicht, die Zugehör einer unbeweglichen Sache sind.
+(5) Wo sich dieses Gesetz des Ausdrucks "ein Werk verbreiten" bedient, ist darunter nur die nach den Absätzen 1 bis 3 dem Urheber vorbehalten Verbreitung von Werkstücken zu verstehen.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024418","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
 
@@ -716,6 +726,12 @@ des Gewinnes.
 (4) Wird ein Werk der Literatur oder Kunst unbefugt vervielfältigt oder verbreitet, so kann der Verletzte, dessen Einwilligung einzuholen gewesen wäre, auch die Herausgabe des Gewinnes verlangen, den der Schädiger durch den schuldhaften Eingriff erzielt hat. Dasselbe gilt, wenn der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst dem § 66 Abs. 1 zuwider oder eine Rundfunksendung dem § 76a zuwider auf einem Bild- oder Schallträger verwertet oder wenn ein Lichtbild dem § 74 zuwider oder ein Schallträger dem § 76 zuwider vervielfältigt oder verbreitet wird.
 (5) Neben einem angemessenen Entgelt (§ 86) oder der Herausgabe des Gewinnes (Absatz 4) kann ein Ersatz des Vermögensschadens nur begehrt werden, soweit er das Entgelt oder den herauszugebenden Gewinn übersteigt.
 
+## § 87b
+<!-- {"label":"§ 87b","id":"NOR12024524","since":"1990-01-01","amended_by":"BGBl. Nr. 601/1988"} -->
+
+Anspruch auf Auskunft
+§ 87b. Wer im Inland Schallträger verbreitet, an denen das Verbreitungsrecht durch Inverkehrbringen in einem Mitgliedstaat der Europäischen Wirtschaftsgemeinschaft oder der Europäischen Freihandelsassoziation erloschen ist (§ 16 Abs. 3), hat dem Berechtigten auf Verlangen richtig und vollständig Auskunft über Hersteller, Inhalt, Herkunftsland und Menge der verbreiteten Schallträger zu geben. Anspruch auf Auskunft hat, wem das Recht, die Schallträger im Inland zu verbreiten, im Zeitpunkt des Erlöschens zugestanden ist.
+
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12024496","since":"1936-07-01"} -->
 
@@ -728,6 +744,13 @@ des Gewinnes.
 
 **Haftung mehrerer Verpflichteter.**
 § 89. Soweit derselbe Anspruch auf ein angemessenes Entgelt (§ 86), auf Schadenersatz (§ 87, Absatz 1 bis 3) oder auf Herausgabe des Gewinnes (§ 87, Absatz 4) gegen mehrere Personen begründet ist, haften sie zur ungeteilten Hand.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12024498","since":"1990-01-01","amended_by":"BGBl. Nr. 601/1988"} -->
+
+**Verjährung.**
+§ 90. (1) Die Verjährung der Ansprüche auf angemessenes Entgelt, angemessene Vergütung, Herausgabe des Gewinnes und Auskunft richtet sich nach den Vorschriften für Entschädigungsklagen.
+(2) Die Ansprüche der einzelnen Anspruchsberechtigten oder Gruppen von Anspruchsberechtigten gegen die Verwertungsgesellschaft verjähren ohne Rücksicht auf die Kenntnis des Anspruchsberechtigten von den die Zahlungspflicht der Verwertungsgesellschaft begründenden Tatsachen in drei Jahren ab diesem Zeitpunkt.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12024499","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
