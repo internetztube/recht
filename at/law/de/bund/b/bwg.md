@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12056752","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12056753","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -64,7 +64,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055599","since":"1997-07-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12056754","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -91,7 +91,7 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 eine Zweigstelle betreiben oder Dienstleistungen erbringen;
 - 8. Drittland: jeder Staat, der nicht dem Europäischen Wirtschaftsraum angehört;
 - 9. zuständige Behörden: diejenigen einzelstaatlichen Behörden in den Mitgliedstaaten, die auf Grund von Rechts- oder Verwaltungsvorschriften die Aufsichtsbefugnis über Kreditinstitute oder Wertpapierfirmen haben;
-- 10. Anfangskapital: Kapital im Sinne von § 23 Abs. 1 Z 1 und 2;
+- 10. Anfangskapital: Kapital gemäß § 23 Abs. 1 Z 1 und 2, abzüglich eines Bilanzverlustes und materieller negativer Ergebnisse im laufenden Geschäftsjahr;
 - 11. Mutterunternehmen: Mutterunternehmen im Sinne von § 244 Abs. 1 und 2 HGB nach Maßgabe folgender Bestimmungen:
   - a) Die Rechtsform und der Sitz sind nicht zu berücksichtigen;
   - b) die Bestimmungen von § 244 Abs. 4 und 5 HGB sind anzuwenden;
@@ -114,7 +114,7 @@ eine Zweigstelle betreiben oder Dienstleistungen erbringen;
 - 21. Kreditinstitute der Zone B: alle Unternehmen, deren Tätigkeit darin besteht, Einlagen oder andere rückzahlbare Gelder des Publikums entgegenzunehmen und Kredite für eigene Rechnung zu gewähren, die in der Zone B zugelassen sind, einschließlich ihrer Zweigstellen in den Mitgliedstaaten;
 - 22. Nichtbank: jeder, der weder Kreditinstitut gemäß Z 20 noch gemäß Z 21 ist;
 - 23. abweichend von § 1 Abs. 1 umfaßt der Begriff „Kreditinstitut“ in den folgenden Bestimmungen alle Kreditinstitute gemäß Z 20 und 21:
-  - a) in Z 9, 16 und 17,
+  - a) in Z 9, 16, 17, 25 und 26,
   - b) in § 21 Abs. 1 Z 1, sofern zumindest eines der beteiligten Kreditinstitute ein Kreditinstitut im Sinne des § 1 Abs. 1 ist,
   - c) in § 21 Abs. 1 Z 2, sofern das Kreditinstitut, das die Stimmrechte oder das Kapital hält oder erwirbt, ein Kreditinstitut im Sinne des § 1 Abs. 1 ist,
   - d) in § 23 Abs. 13 für diejenigen Kreditinstitute, an denen eine Beteiligung gehalten wird,
@@ -217,7 +217,7 @@ nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposte
   - e) anerkannte Börsen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12056894","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 3","id":"NOR12056755","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -227,7 +227,8 @@ nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposte
 - 4. Gebietskörperschaften, soweit sie auf Grund bundes- oder landesgesetzlicher Ermächtigung Kredite oder Darlehen mit Förderungscharakter vergeben;
 - 5. Börsesensale, soweit sie die ihnen gemäß § 35 BörseG erlaubten Geschäfte betreiben;
 - 6. Unternehmen, die Förderungsgesellschaften sind, keine Gelder vom Publikum aufnehmen und zu mindestens 51 vH im Eigentum von öffentlich-rechtlichen Körperschaften stehen, hinsichtlich des Kapitalfinanzierungsgeschäftes;
-- 7. die Oesterreichische Kontrollbank Aktiengesellschaft in bezug auf Rechtsgeschäfte im Rahmen der Ausfuhrförderung gemäß dem Ausfuhrförderungsgesetz 1981 und dem Ausfuhrfinanzierungsförderungsgesetz 1981 hinsichtlich der §§ 22 und 25 bis 27.
+- 7. die Oesterreichische Kontrollbank Aktiengesellschaft in bezug auf Rechtsgeschäfte im Rahmen der Ausfuhrförderung gemäß dem Ausfuhrförderungsgesetz 1981 und dem Ausfuhrfinanzierungsförderungsgesetz 1981 hinsichtlich der §§ 22 und 25 bis 27;
+- 8. der Fonds zur Förderung der wissenschaftlichen Forschung gemäß § 2 Abs. 1 Forschungsförderungsgesetz 1982 - FFG, BGBl. Nr. 434/1982, und der Forschungsförderungsfonds für die gewerbliche Wirtschaft gemäß § 2 Abs. 2 FFG hinsichtlich der von diesen Fonds vergebenen Förderdarlehen.
 (2) Die Bestimmungen des § 25 Abs. 2 bis 14 finden keine Anwendung auf
 - 1. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend Geldmarkt-, Konsortial-, Treuhand- oder Auftragsgeschäfte, insbesondere für den Bund oder andere Gebietskörperschaften und die Finanzierung von Ausfuhrgeschäften betreiben;
 - 2. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend das Garantiegeschäft oder das Kapitalfinanzierungsgeschäft betreiben;
@@ -246,7 +247,7 @@ nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposte
 - 5. Unternehmen, die das Pfandleihgewerbe betreiben;
 - 6. anerkannte Wertpapierfirmen gemäß § 2 Z 31 lit. b und Lokale Firmen, die Geschäfte gemäß Art. 2 Nummer 20 der Richtlinie 93/6/EWG betreiben, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfaßten Geschäfte beschränken;
 dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse (§ 15 Abs. 5 BörseG) getätigten Geschäfte sowie für die im Rahmen der Abwicklung von Börsegeschäften zu tätigenden Geschäfte einer anerkannten Clearingstelle. Diese Ausnahmevorschrift erstreckt sich nicht auf die §§ 39 Abs. 3, 40 und 41; die vorgenannten Unternehmen sind im definierten Umfang ihrer Tätigkeiten auch von der Anwendung der Bestimmungen der Gewerbeordnung ausgenommen.
-(4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, daß an Stelle von 70 Millionen S Anfangskapital 35 Millionen S treten.
+(4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, daß an Stelle von 5 Millionen Euro Anfangskapital 2,5 Millionen Euro treten.
 (5) Wer
 - 1. zur Erbringung des Finanzdienstleistungsgeschäftes (§ 1 Abs. 1 Z 19) berechtigt ist,
 - 2. keine Berechtigung zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 1 bis 18 hat und
@@ -254,7 +255,7 @@ dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse
 gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Bestimmungen dieses Bundesgesetzes, sondern denen des WAG; ausgenommen sind jene Fälle, in denen das WAG Gegenteiliges anordnet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12055601","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12056756","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -270,7 +271,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 (4) Ein ausländisches Kreditinstitut (§ 2 Z 13), das einen Antrag auf Erteilung einer Konzession für den Betrieb einer inländischen Zweigstelle stellt, hat zusätzlich zu den Informationen von Abs. 3 Z 1 bis 3, 5 und 6 folgende Angaben und Unterlagen anzuschließen:
 - 1. Die letzten drei Jahresabschlüsse des Unternehmens;
 - 2. die vom ausländischen Unternehmen betriebenen Geschäfte gemäß § 1 Abs. 1 sowie die Standorte, an denen jene betrieben werden;
-- 3. die den Geschäftsleitern im Inland in Schilling unbeschränkt und ohne Belastung zur freien Verfügung stehende Anfangsdotation;
+- 3. die den Geschäftsleitern im Inland in Euro unbeschränkt und ohne Belastung zur freien Verfügung stehende Anfangsdotation;
 - 4. die Entscheidungsbefugnisse der Leitung der Zweigstelle sowie über die Stellen der Hauptniederlassung, deren Zustimmung zu bestimmten Entscheidungen im Innenverhältnis eingeholt werden muß;
 - 5. eine schriftliche Erklärung der Aufsichtsbehörde der Hauptniederlassung des Unternehmens, wonach seitens dieser gegen die Eröffnung einer Zweigstelle des Unternehmens in Österreich keine Bedenken bestehen.
 (5) Vor Erteilung der Konzession an ein Kreditinstitut hat der Bundesminister für Finanzen die zuständigen Behörden eines anderen Mitgliedstaates über den Antrag zu informieren, wenn
@@ -280,7 +281,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 (6) Vor Erteilung der Konzession an ein Kreditinstitut hat der Bundesminister für Finanzen die Oesterreichische Nationalbank anzuhören. Umfaßt der Konzessionsantrag die Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen (§ 93 Abs. 2), so ist auch die betroffene Einlagensicherungseinrichtung anzuhören.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12055602","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12056757","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 5. (1) Die Konzession ist zu erteilen, wenn:
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
@@ -288,7 +289,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 - 3. die Personen, die eine qualifizierte Beteiligung am Kreditinstitut halten, den im Interesse einer soliden und umsichtigen Führung des Kreditinstitutes zu stellenden Ansprüchen genügen;
 - 4. durch enge Verbindungen des Kreditinstitutes mit anderen natürlichen oder juristischen Personen der Bundesminister für Finanzen an der ordnungsgemäßen Erfüllung seiner Aufsichtspflicht nicht gehindert wird;
 - 4a. Rechts- und Verwaltungsvorschriften eines Drittlandes, denen eine mit dem Kreditinstitut in enger Verbindung stehende natürliche oder juristische Person unterliegt, oder Schwierigkeiten bei der Anwendung dieser Vorschriften den Bundesminister für Finanzen nicht an der ordnungsgemäßen Erfüllung seiner Überwachungspflicht hindern;
-- 5. das Anfangskapital oder die Anfangsdotation mindestens 70 Millionen S beträgt und den Geschäftsleitern unbeschränkt und ohne Belastung in den Mitgliedstaaten zur freien Verfügung steht;
+- 5. das Anfangskapital oder die Anfangsdotation mindestens 5 Millionen Euro beträgt und den Geschäftsleitern unbeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
 - 6. bei keinem der Geschäftsleiter ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 6 GewO 1973 vorliegt;
 - 7. gegen keinen Geschäftsleiter eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung eingeleitet worden ist, bis zu der Rechtskraft der Entscheidung, die das Strafverfahren beendet;
 - 8. die Geschäftsleiter auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb des Kreditinstitutes erforderlichen Eigenschaften und Erfahrungen haben. Die fachliche Eignung eines Geschäftsleiters setzt voraus, daß dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 1 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung eines Kreditinstitutes ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit bei einem Unternehmen vergleichbarer Größe und Geschäftsart nachgewiesen wird;
@@ -356,7 +357,7 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 (6) Zulassungen, die die zuständige Behörde eines Mitgliedstaates entgegen einem Beschluß der Europäischen Kommission oder des Rates der Europäischen Union im Sinne der Abs. 2 und 3 erteilt hat, berechtigen nicht zur Ausübung der Dienstleistungs- und Niederlassungsfreiheit gemäß den §§ 9, 11 und 13.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12055445","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 9","id":"NOR12056758","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
@@ -364,12 +365,12 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 (2) Die Errichtung einer Zweigstelle in Österreich ist zulässig, wenn die zuständige Behörde des Herkunftmitgliedstaates dem Bundesminister für Finanzen alle Angaben über das Kreditinstitut gemäß § 10 Abs. 2 Z 2 bis 4 und Abs. 4 übermittelt hat.
 (3) Nach Übermittlung der Angaben gemäß Abs. 2 kann der Bundesminister für Finanzen binnen zwei Monaten dem Kreditinstitut gemäß Abs. 1 mitteilen:
 - 1. Diejenigen Meldungen gemäß § 74, die er auf Grund des Interesses an einem funktionsfähigen Bankwesen in Österreich über die in Österreich getätigten Geschäfte benötigt;
-- 2. die Bedingungen des Bankwesengesetzes, die das Kreditinstitut gemäß Abs. 7 einzuhalten hat.
+- 2. die Vorschriften, die das Kreditinstitut gemäß Abs. 7 einzuhalten hat.
 (4) Nach der Mitteilung gemäß Abs. 3, spätestens aber nach Ablauf einer zweimonatigen Frist, darf das Kreditinstitut gemäß Abs. 1 die Zweigstelle errichten und den Geschäftsbetrieb aufnehmen.
 (5) Das Kreditinstitut gemäß Abs. 1 hat dem Bundesminister für Finanzen jede Änderung der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 mindestens einen Monat vor der Durchführung dieser Änderung schriftlich anzuzeigen. Der Bundesminister für Finanzen kann sich hierzu gemäß Abs. 3 Z 1 oder 2 äußern.
 (6) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftmitgliedstaates an den Bundesminister für Finanzen, welche der Tätigkeiten nach Z 1 bis 14 des Anhangs zur Richtlinie 89/646/EWG ausgeübt werden sollen.
-(7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 25, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 66 bis 68, 74, 75, 93 Abs. 8, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
-(8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 41, 66 bis 68, 93 Abs. 8, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 25, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74, 75, 93 Abs. 8, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 10 bis 18 WAG und die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 41, 66 bis 68, 93 Abs. 8, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 10 bis 18 WAG und die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR12055604","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -455,10 +456,10 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12055448","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 15","id":"NOR12056759","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
-§ 15. (1) Verletzt ein Kreditinstitut, das seine Tätigkeit in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der §§ 25, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 66 bis 68, 74, 75, 93 Abs. 8, 94 und 95 Abs. 3 und 4 oder der übrigen in § 69 genannten Bundesgesetze oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, so ist ihm, unbeschadet der Anwendung der §§ 96 bis 98 und 99 Z 7, vom Bundesminister für Finanzen aufzutragen, binnen drei Monaten den entsprechenden Zustand herzustellen. Kommt das Kreditinstitut der Aufforderung nicht nach, so hat der Bundesminister für Finanzen die zuständigen Behörden des Herkunftmitgliedstaates davon in Kenntnis zu setzen.
+§ 15. (1) Verletzt ein Kreditinstitut, das seine Tätigkeit in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der §§ 25, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74, 75, 93 Abs. 8, 94 und 95 Abs. 3 und 4 oder der übrigen in § 69 genannten Bundesgesetze oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, so ist ihm, unbeschadet der Anwendung der §§ 96 bis 98 und 99 Z 7, vom Bundesminister für Finanzen aufzutragen, binnen drei Monaten den entsprechenden Zustand herzustellen. Kommt das Kreditinstitut der Aufforderung nicht nach, so hat der Bundesminister für Finanzen die zuständigen Behörden des Herkunftmitgliedstaates davon in Kenntnis zu setzen.
 (2) Verletzt das Kreditinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat der Bundesminister für Finanzen unter gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates und der Europäischen Kommission
 - 1. den verantwortlichen Leitern der Zweigstelle des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen und/oder
 - 2. bei weiteren Verstößen die Aufnahme neuer Geschäftstätigkeiten in Österreich zu untersagen.
@@ -532,7 +533,7 @@ ausgenommen sind Beteiligungen von Kreditinstituten an ihrem Zentralinstitut;
 (3) Bewilligungen gemäß Abs. 1 Z 1 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch dem Bundesministerium für Finanzen und der Oesterreichischen Nationalbank zuzustellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12055607","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22","id":"NOR12056760","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **V. Ordnungsnormen**
 **Solvabilität**
@@ -595,6 +596,7 @@ sofern sie bei diesen nicht Eigenmittel darstellen;
 - 3. Gewicht 50 vH:
   - a) Forderungen, die durch Hypotheken auf Wohneigentum, das vom Kreditnehmer gegenwärtig oder künftig selbst genutzt, vermietet oder Dritten zu einem dieser Zwecke ins Eigentum übertragen wird, im vollen Umfang gesichert sind; ausgenommen jedoch gewerbsmäßige Zimmervermietung;
   - b) jene Rechnungsabgrenzungsposten, für die das Kreditinstitut den Vertragspartner nicht bestimmen kann;
+  - c) hypothekarisch gesicherte Wertpapiere (Instrumente gemäß Abschnitt B Nummer 1 a und b des Anhangs zur Richtlinie 93/22/EWG), die den Forderungen gemäß lit. a oder gemäß § 103 Z 10 lit. f gleichgestellt werden können, die in vollem Umfang und unmittelbar durch einen Bestand an Hypothekardarlehen gesichert sind, die zum Zeitpunkt der Schaffung dieser Wertpapiere in vollem Umfang bedient werden, und entweder unmittelbar von den Anlegern in hypothekarisch gesicherten Wertpapieren oder in ihrem Namen von einem Treuhänder oder bevollmächtigten Vertreter ein akzeptables höherrangiges Grundpfandrecht an den zugrundeliegenden Hypothekenaktiva in einem Umfang gehalten wird, der dem Wertpapierbestand der Anleger entspricht;
 - 4. Investmentfondsanteile, die Miteigentumsrechte vermitteln, können mit den anteiligen Werten aus der Risikogewichtung des Fondsvermögens angesetzt werden; sie können anteilig auch mit jenen Gewichten versehen werden, die sich aus der größtmöglichen Ausnutzung der gemäß Fondsbestimmungen zulässigen höchsten Risikokategorien ergeben;
 - 5. Aktivposten aus dem Leasinggeschäft sind mit dem Barwert der diskontierten Leasingforderungen anzusetzen und mit dem Gewicht des Leasingnehmers zu versehen;
 - 6. der Bundesminister für Finanzen kann durch Verordnung ein Gewicht von 10 vH für jene Forderungen an Kreditinstitute festlegen, die in Österreich auf den Interbankenmarkt und den Markt für öffentliche Anleihen spezialisiert sind, wenn diese Forderungen durch eine Verbindung von Aktivposten, die in Z 1 oder 2 genannt sind, ausreichend gesichert sind; hinsichtlich gleichartiger Forderungen an in Mitgliedstaaten zugelassene Kreditinstitute kann der Bundesminister für Finanzen die Verordnung erlassen, wenn eine Mitteilung der Europäischen Kommission an den Bundesminister für Finanzen vorliegt, wonach die zuständigen Behörden des Ursprungsmitgliedstaates das Vorliegen der zuvor genannten Voraussetzungen bestätigen; der Bundesminister für Finanzen hat die Europäische Kommission über die Erlassung der Verordnungen und die hiefür maßgeblichen Gründe zu unterrichten;
@@ -781,14 +783,14 @@ Das übergeordnete Kreditinstitut hat den Nachweis über die Erfüllung der Bedi
 (5) Das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Marktrisiken einzurichten, in die auch jene Institute einzubeziehen sind, deren Marktrisiken nicht konsolidiert werden.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR12055611","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22d","id":"NOR12056761","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Aufrechnung von Positionsrisiken und Währungsumrechnung**
 § 22d. (1) Der Überschuß der Kaufpositionen des Kreditinstitutes über seine Verkaufspositionen sowie der Verkaufspositionen über die Kaufpositionen in den gleichen Substanzwerten, Schuldtiteln, Wandelschuldverschreibungen (§ 174 Abs. 1 Aktiengesetz 1965 - AktG, BGBl. Nr. 98/1965), Finanzterminkontrakten, Optionen, Optionsscheinen und Fremdoptionsscheinen ist seine Nettoposition in jedem dieser Instrumente. Bei der Berechnung der Nettoposition sind die Positionen in abgeleiteten Instrumenten nach den Verfahren des § 22e Abs. 1 bis 4 als Positionen der zugrundeliegenden oder der fiktiven Wertpapiere zu behandeln.
 (2) Wandelschuldverschreibungen (§ 174 Abs. 1 AktG) sind als Substanzwertpositionen zu erfassen und können gegen Aktien, in die das Wandlungsrecht besteht, aufgerechnet werden, wenn
 - 1. die Frist bis zu jenem Tag, an dem erstmals in Aktien gewandelt werden kann, geringer als drei Monate ist, oder, wenn bereits eine Wandlung möglich war, die Frist bis zur nächstmöglichen Wandlung geringer als ein Jahr ist, und
 - 2. die Wandelschuldverschreibung mit einer Prämie unter 10 vH gehandelt wird; die Prämie errechnet sich aus dem Marktpreis der Wandelschuldverschreibung abzüglich des Marktpreises der Aktie, in die gewandelt werden kann, ausgedrückt in einem Prozentsatz des Marktpreises der Aktie.
-(3) Das Kreditinstitut hat seine Nettopositionen in Originalwährung zu ermitteln. Sodann sind die Nettopositionen, für jede Währung getrennt, zum jeweiligen Devisenkassakurs in Schilling umzurechnen.
+(3) Das Kreditinstitut hat seine Nettopositionen in Originalwährung zu ermitteln. Sodann sind die Nettopositionen, für jede Währung getrennt, zum jeweiligen Devisenkassakurs in Euro umzurechnen.
 
 ## § 22e
 <!-- {"label":"§ 22e","id":"NOR12055612","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -1052,7 +1054,7 @@ Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenomme
 ist nach den Bestimmungen des § 22 zu ermitteln.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12055623","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 23","id":"NOR12056762","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Eigenmittel**
 § 23. (1) Folgende Bestandteile sind den Eigenmitteln zuzurechnen:
@@ -1067,11 +1069,11 @@ der Zwischengewinn im laufenden Geschäftsjahr ist nur dann den offenen Rücklag
 - 6. nachrangiges Kapital gemäß Abs. 8;
 - 7. Neubewertungsreserven gemäß Abs. 9;
 - 8. Haftsummenzuschlag gemäß Abs. 10;
-- 9. kurzfristiges nachrangiges Kapital.
+- 9. kurzfristiges nachrangiges Kapital gemäß Abs. 8a.
 (2) Die Eigenmittelbestandteile gemäß Abs. 1 sind vorweg um die Buchwerte jener Aktivposten zu kürzen, die aus eigener Emission stammen oder die das Kreditinstitut von einer herrschenden Gesellschaft erworben hat.
 (3) Eingezahltes Kapital ist:
 - 1. Bei Personengesellschaften des Handelsrechts das der Gesellschaft gewidmete Kapital zuzüglich der Forderungen der persönlich haftenden Gesellschafter aus dem Geschäftsbetrieb abzüglich Verluste, Entnahmen und Verbindlichkeiten der persönlich haftenden Gesellschafter gegenüber der Gesellschaft;
-- 2. bei Kapitalgesellschaften das eingezahlte Nennkapital;
+- 2. bei Kapitalgesellschaften das eingezahlte Grund- oder Stammkapital;
 - 3. bei Genossenschaften die auf die Geschäftsanteile geleisteten Geldeinlagen;
 - 4. bei Sparkassen das eingezahlte Gründungskapital;
 - 5. bei Landes-Hypothekenbanken und der Pfandbriefstelle der österreichischen Landes-Hypothekenbanken das eingezahlte Kapital;
@@ -1112,7 +1114,7 @@ der Zwischengewinn im laufenden Geschäftsjahr ist nur dann den offenen Rücklag
   - b) die Fondsbestimmungen eine Rücknahmeverpflichtung der Kapitalanlagegesellschaft zum angegebenen Rücknahmepreis enthalten.
 Neubewertungsreserven können nur berücksichtigt werden, wenn in die Berechnung der Unterschiedsbeträge jeweils sämtliche Aktivposten der Z 1 bis 3 einbezogen werden.
 (10) Genossenschaften können die Nachschußpflicht der Genossenschafter als Haftsummenzuschläge den Eigenmitteln zurechnen. Der Haftsummenzuschlag beträgt bei Genossenschaften mit beschränkter Haftung 75 vH des Gesamtbetrages der Satzungsmäßig festgesetzten Nachschußpflicht und bei Genossenschaften mit unbeschränkter Haftung das Doppelte des Gesamtbetrages der gezeichneten Geschäftsanteile. Haftsummen und Geschäftsanteile von Mitgliedern, die zum Schluß des Geschäftsjahres ausscheiden, sind bei der Berechnung des Haftsummenzuschlages nicht zu berücksichtigen.
-(11) Eigenmittel in fremder Währung sind in Schilling umzurechnen. Für an der Wiener Börse amtlich notierte Währungen sind die Mittelkurse am letzten Börsetag, für andere Währungen die Ankaufskurse im österreichischen Freiverkehr zugrunde zu legen.
+(11) Eigenmittel in fremder Währung sind in Euro umzurechnen. Für an der Wiener Börse amtlich notierte Währungen sind die Mittelkurse am letzten Börsetag, für andere Währungen die Ankaufskurse im österreichischen Freiverkehr zugrunde zu legen.
 (12) Eigenmittel gemäß Abs. 1 Z 1 bis 4 müssen dem Kreditinstitut uneingeschränkt und sogleich für die Risiko- oder Verlustdeckung zur Verfügung stehen, sobald sich die betreffenden Risiken oder Verluste ergeben. Die Eigenmittel müssen im Zeitpunkt ihrer Berechnung frei von jeder vorhersehbaren Steuerschuld sein oder angepaßt werden, sofern Ertragsteuern den Betrag verringern, bis zu dem die genannten Eigenmittelbestandteile für die Risiko- oder Verlustabdeckung verwendet werden können.
 (13) Von den Eigenmitteln sind nach Maßgabe des Abs. 14 abzuziehen:
 - 1. Immaterielle Anlagewerte gemäß Position 9 der Aktiva der Anlage 2 zu § 43, Teil 1;
@@ -1139,7 +1141,7 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 (17) (Anm.: aufgehoben durch BGBl. Nr. 445/1996)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12055624","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 24","id":"NOR12056763","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Konsolidierte Eigenmittel**
 § 24. (1) Das übergeordnete Kreditinstitut hat die Bemessungsgrundlage gemäß § 22 Abs. 2, die Positionen des Wertpapier-Handelsbuches nach den Regeln des § 22c, die offenen Devisenpositionen gemäß § 26 und die Eigenmittel (§ 23) der Kreditinstitutsgruppe nach dem Verfahren der Vollkonsolidierung zu konsolidieren. Abweichend ist für nachgeordnete Institute gemäß § 30 Abs. 1 Z 7 das Verfahren der anteilmäßigen Konsolidierung anzuwenden. Eigenmittel des übergeordneten Institutes, die einem gruppenangehörigen nachgeordneten Institut gehören, gelten als eigene Anteile gemäß § 23 Abs. 2.
@@ -1150,14 +1152,14 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 - 4. ein aus der Equity-Bewertung entstehender Unterschiedsbetrag im Sinne des § 264 Abs. 2 HGB.
 (3) Die Abs. 1 und 2 sind nach Maßgabe folgender Bestimmungen anzuwenden:
 - 1. Die Abs. 1 und 2 Z 1 bis 3 für Unternehmen der Kreditinstitutsgruppe;
-- 2. Abs. 2 Z 4 für Beteiligungen an Kredit- und Finanzinstituten, die nicht der Kreditinstitutsgruppe angehören oder nicht freiwillig in die anteilmäßige Konsolidierung (Abs. 4) einbezogen werden;
-- 3. Abs. 2 Z 4 kann einheitlich auch für alle Beteiligungen an Unternehmen angewendet werden, die keine Kredit- oder Finanzinstitute sind; hiebei kann der Beteiligungsbegriff des § 228 Abs. 1 und 2 HGB verwendet und § 263 Abs. 2 HGB (Befreiung einer Beteiligung) in Anspruch genommen werden;
-- 4. die Beträge gemäß Abs. 2 können aus dem letzten festgestellten Konzernabschluß fortgeführt werden, wenn zwischenzeitliche Veränderungen von nur untergeordneter Bedeutung sind.
+- 2. Abs. 2 Z 4 für Beteiligungen an Kreditinstituten, Finanzinstituten, Wertpapierfirmen und Unternehmen mit bankbezogenen Hilfsdiensten, soweit diese nicht der Kreditinstitutsgruppe angehören oder nicht freiwillig in die anteilmäßige Konsolidierung (Abs. 4) einbezogen werden;
+- 3. Abs. 2 Z 4 kann einheitlich auch für alle Beteiligungen an Unternehmen angewendet werden, die keine Kreditinstitute, Finanzinstitute, Wertpapierfirmen oder Unternehmen mit bankbezogenen Hilfsdiensten sind; hierbei kann der Beteiligungsbegriff des § 228 Abs. 1 und 2 HGB verwendet werden und § 263 Abs. 2 HGB (Befreiung einer Beteiligung) in Anspruch genommen werden;
+- 4. die Beträge gemäß Abs. 2 können aus dem letzten Konzernabschluß fortgeführt werden, wenn zwischenzeitliche Veränderungen von nur untergeordneter Bedeutung sind.
 (4) Hält ein Kreditinstitut mittelbar und unmittelbar Anteilsrechte an anderen Kredit- oder Finanzinstituten in Höhe von mehr als 10 vH des Kapitals dieser Institute und sind diese nicht Teil der Kreditinstitutsgruppe, so kann eine anteilmäßige Konsolidierung im Sinne des § 262 HGB vorgenommen werden. Von der anteilmäßigen Konsolidierung darf nur in begründeten Fällen abgewichen werden. Abs. 2 Z 2 und 3 ist anzuwenden.
 (5) Der Bankprüfer des übergeordneten Kreditinstituts hat die Aufstellung über die Konsolidierung der Eigenmittel in den bankaufsichtlichen Prüfungsbericht aufzunehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12055625","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 25","id":"NOR12056764","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Liquidität**
 § 25. (1) Kreditinstitute haben dafür zu sorgen, ihren Zahlungsverpflichtungen jederzeit nachkommen zu können. Sie haben
@@ -1168,16 +1170,16 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 - 5. über Unterlagen zu verfügen, anhand derer sich die finanzielle Lage des Kreditinstitutes jederzeit mit hinreichender Genauigkeit rechnerisch bestimmen läßt; diese Unterlagen sind versehen mit entsprechenden Kommentierungen auf Verlangen dem Bundesminister für Finanzen vorzulegen.
 (2) Kreditinstitute haben in den Monatsausweisen ihre Forderungen und Verbindlichkeiten getrennt nach Kündigungsfristen oder Laufzeiten gemäß der nach § 74 Abs. 5 zu erlassenden Verordnung auszuweisen. Hiebei sind auch die festzinsgebundenen Forderungen und Verbindlichkeiten, deren Zinssätze vertragsgemäß erst nach einer einjährigen Frist geändert werden dürfen, analog in Summe auszuweisen.
 (3) Ungeachtet dieser Verpflichtungen haben Kreditinstitute als Mindesterfordernis flüssige Mittel ersten und zweiten Grades gemäß den Abs. 4 bis 14 zu halten. Soweit dieses Bundesgesetz nichts anderes regelt, sind den angegebenen Laufzeiten die Restlaufzeiten zu Grunde zu legen. Bei der Ermittlung der Restlaufzeiten kann bei denjenigen Kategorien von Forderungen und Verbindlichkeiten, wo abweichende tatsächliche materielle Laufzeiten vorliegen, die zu erwartende Verweildauer herangezogen werden, wenn deren Berechnung nach anerkannten Regeln der Statistik erfolgt.
-(4) Für die Bemessung der flüssigen Mittel ersten Grades sind folgende Schilling-Verpflichtungen maßgebend:
+(4) Für die Bemessung der flüssigen Mittel ersten Grades sind folgende Euro-Verpflichtungen maßgebend:
 - 1. Sichteinlagen von Kreditinstituten sowie Einlagen beim zuständigen Zentralinstitut mit Kündigungsfristen oder Laufzeiten unter 30 Tagen, soweit letztere zur Erfüllung des Abs. 7 dienen;
 - 2. Einlagen von natürlichen und juristischen Personen, die keine Kreditinstitute sind, mit Kündigungsfristen oder Laufzeiten unter sechs Monaten;
 - 3. Taggelder, Termineinlagen und aufgenommene Gelder von Kreditinstituten mit Kündigungsfristen oder Laufzeiten unter sechs Monaten, soweit ihnen nicht Forderungen gegen Kreditinstitute mit Kündigungsfristen oder Laufzeiten unter sechs Monaten gegenüberstehen; ausgenommen sind solche, die flüssige Mittel ersten Grades beim zuständigen Zentralinstitut darstellen; den Termineinlagen stehen Kaufverpflichtungen aus Pensionsgeschäften mit Kreditinstituten zu Terminen unter sechs Monaten sowie Verpflichtungen aus der Ausgabe von Geldmarktzertifikaten gleich, die innerhalb von sechs Monaten fällig werden; den Forderungen stehen Verkaufsverpflichtungen aus Pensionsgeschäften und Forderungen aus Geldmarktzertifikaten gleich, die innerhalb von sechs Monaten fällig werden; Geldmarktzertifikate sind von Kreditinstituten emittierte Schuldverschreibungen, die nur zwischen jenen Kreditinstituten gehandelt werden dürfen, die sich verpflichtet haben, diese Zertifikate nur an Kreditinstitute zu verkaufen;
 - 4. Verpflichtungen aus Pensionsgeschäften mit natürlichen und juristischen Personen, die keine Kreditinstitute sind, mit Kündigungsfristen oder Laufzeiten unter sechs Monaten;
 - 5. Verpflichtungen aus der Annahme gezogener und der Ausstellung eigener Wechsel.
-(5) Von den Schilling-Verpflichtungen gemäß Abs. 4 sind ausgenommen:
+(5) Von den Euro-Verpflichtungen gemäß Abs. 4 sind ausgenommen:
 - 1. Verpflichtungen aus der Refinanzierung von durchlaufenden Krediten, soweit diese fristenkonform erfolgt;
 - 2. Verpflichtungen aus der Refinanzierung von Krediten nach dem Ausfuhrförderungsgesetz, soweit diese fristenkonform erfolgt;
-- 3. Verpflichtungen gegenüber der Oesterreichischen Nationalbank;
+- 3. Verpflichtungen gegenüber der Oesterreichischen Nationalbank und der Europäischen Nationalbank;
 - 4. Verpflichtungen aus Mündelgeldspareinlagen;
 - 5. Bauspareinlagen;
 - 6. Verpflichtungen aus eigenen Emissionen, für die spezielle Deckungswerte bestellt sind.
@@ -1186,34 +1188,34 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 - 2. Valuten in frei konvertierbarer Währung;
 - 3. gemünztes oder ungemünztes Edelmetall;
 - 4. Guthaben bei der Oesterreichischen Nationalbank;
-- 5. Postscheckguthaben in Schilling bei der Österreichischen Postsparkasse;
-- 6. täglich fällige Schilling-Guthaben beim zuständigen Zentralinstitut sowie Schilling-Guthaben beim zuständigen Zentralinstitut mit Kündigungsfristen oder Laufzeiten unter 30 Tagen.
+- 4a. Guthaben bei der Europäischen Zentralbank und bei anderen nationalen Zentralbanken der an der dritten Stufe der Wirtschafts- und Währungsunion teilnehmenden Mitgliedstaaten, soweit diese Guthaben zur Erfüllung der Mindestreservepflicht dienen;
+- 5. Postscheckguthaben in Euro bei der Österreichischen Postsparkasse;
+- 6. täglich fällige Euro-Guthaben beim zuständigen Zentralinstitut sowie Euro-Guthaben beim zuständigen Zentralinstitut mit Kündigungsfristen oder Laufzeiten unter 30 Tagen.
 (7) Flüssige Mittel ersten Grades sind im Kalenderdurchschnitt zu halten. Der Durchschnittsbetrag ergibt sich aus dem arithmetischen Mittel der Tagesstände der Verpflichtungen gemäß Z 1 am Letzten des vorletzten Monats sowie am 7., 15. und 23. des Vormonats, gemäß Z 2 am Letzten des Vormonats sowie am 7., 15. und 23. des laufenden Monats oder des letzten, jeweils vorangegangenen Geschäftstages.
 Folgende Hundertsätze sind anzuwenden:
 - 1. 50 vH der Einlagen bei Zentralinstituten und der Österreichischen Postsparkasse, soweit diese Einlagen zur Erfüllung des Liquiditätserfordernisses ersten Grades eines anderen Kreditinstituts notwendig sind; der Bundesminister für Finanzen kann diesen Hundertsatz durch Verordnung im jeweils nach dem zur Wahrung des Gläubigerschutzes erforderlichen Ausmaß ändern;
-- 2. 10 vH der sonstigen Verpflichtungen gemäß Abs. 4; der Bundesminister für Finanzen kann diesen Hundertsatz innerhalb der Bandbreite von 5 vH bis 20 vH durch Verordnung ändern, wenn dies zur Wahrung des Gläubigerschutzes und zur Aufrechterhaltung der Zahlungsbereitschaft erforderlich ist;
+- 2. 10 vH der sonstigen Verpflichtungen gemäß Abs. 4; der Bundesminister für Finanzen kann diesen Hundertsatz innerhalb der Bandbreite von 0 bis 20 vH durch Verordnung im jeweils nach dem zur Wahrung des Gläubigerschutzes und zur Aufrechterhaltung der Zahlungsbereitschaft erforderlichen Ausmaß ändern;
 - 3. bei der Erlassung von Verordnungen gemäß Z 1 und 2 ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und auf sektorspezifische Gegebenheiten Bedacht zu nehmen.
-(8) Für die Bemessung der flüssigen Mittel zweiten Grades sind folgende Schilling-Verpflichtungen maßgebend:
+(8) Für die Bemessung der flüssigen Mittel zweiten Grades sind folgende Euro-Verpflichtungen maßgebend:
 - 1. Verpflichtungen gemäß Abs. 4;
 - 2. Termineinlagen und aufgenommene Gelder von Kreditinstituten mit Kündigungsfristen oder Laufzeiten ab sechs Monaten bis unter 36 Monaten, soweit ihnen nicht Forderungen gegen Kreditinstitute mit Kündigungsfristen oder Laufzeiten ab sechs Monaten bis unter 36 Monaten gegenüberstehen; Abs. 4 Z 3 gilt sinngemäß;
 - 3. Einlagen von natürlichen und juristischen Personen, die keine Kreditinstitute sind, mit Kündigungsfristen oder Laufzeiten ab sechs Monaten bis unter 36 Monaten;
-- 4. eigene Schilling-Emissionen mit Kündigungsfristen oder Laufzeiten bis unter 36 Monaten;
+- 4. eigene Euro-Emissionen mit Kündigungsfristen oder Laufzeiten bis unter 36 Monaten;
 - 5. Verpflichtungen aus Pensionsgeschäften mit natürlichen und juristischen Personen, die keine Kreditinstitute sind, mit Terminen ab sechs Monaten bis 36 Monaten.
-(9) Von den Schilling-Verpflichtungen gemäß Abs. 8 sind ausgenommen:
+(9) Von den Euro-Verpflichtungen gemäß Abs. 8 sind ausgenommen:
 - 1. Verpflichtungen aus eigenen Emissionen, für die spezielle Deckungswerte bestellt sind;
 - 2. Verpflichtungen aus der Refinanzierung von durchlaufenden Krediten, soweit diese fristenkonform erfolgt;
 - 3. Verpflichtungen aus der Refinanzierung von Krediten nach dem Ausfuhrförderungsgesetz;
-- 4. Verpflichtungen gegenüber der Oesterreichischen Nationalbank;
+- 4. Verpflichtungen gegenüber der Oesterreichischen Nationalbank und der Europäischen Zentralbank;
 - 5. Verpflichtungen aus Mündelgeldspareinlagen;
 - 6. Bauspareinlagen.
-(10) Flüssige Mittel zweiten Grades sind folgende Schilling-Aktivposten:
+(10) Flüssige Mittel zweiten Grades sind folgende Euro-Aktivposten:
 - 1. Schecks;
 - 2. fällige Schuldverschreibungen;
 - 3. fällige Zins-, Gewinnanteil- und Erträgnisscheine;
-- 4. festverzinsliche Wertpapiere, die im amtlichen Handel der Wiener Börse notieren, festverzinsliche Wertpapiere von Emittenten mit Sitz in einem Mitgliedstaat, die im geregelten Freiverkehr oder im sonstigen Handel der Wiener Börse gehandelt werden, sowie bei der Oesterreichischen Nationalbank rediskontfähige Wechsel;
-festverzinsliche Wertpapiere sind für die Bemessung der flüssigen Mittel zweiten Grades mit ihrem Börsekurs anzusetzen;
+- 4. festverzinsliche Wertpapiere, die an einer österreichischen Börse amtlich notieren, festverzinsliche Wertpapiere von Emittenten mit Sitz in einem Mitgliedstaat, die im geregelten Freiverkehr oder im sonstigen Handel an einer österreichischen Börse gehandelt werden dürfen oder die an einem geregelten Markt eines Mitgliedstaates (Art. 16 der Richtlinie 93/22/EWG) zugelassen sind, sowie zur Refinanzierung bei der Oesterreichischen Nationalbank zugelassene Wechsel;
 - 5. Taggelder und Termineinlagen bei Kreditinstituten mit Kündigungsfristen oder Laufzeiten unter sechs Monaten, soweit ihnen nicht Verpflichtungen gegen Kreditinstitute mit Laufzeiten unter sechs Monaten gegenüberstehen und sofern sie nicht als flüssige Mittel ersten Grades zählen; für einem Zentralinstitut angeschlossene Kreditinstitute, die nicht gemäß Abs. 13 zur Lösung des Anschlusses an das Zentralinstitut berechtigt sind, gelten Termineinlagen mit Kündigungsfristen oder Laufzeiten von 30 Tagen bis unter sechs Monate nur dann als flüssige Mittel zweiten Grades, wenn sie beim zuständigen Zentralinstitut gehalten werden; Abs. 4 Z 3 gilt sinngemäß;
-- 6. Kassenscheine der Oesterreichischen Nationalbank;
+- 6. von Banken des Eusopäischen Systems der Zentralbanken emittierte Schuldverschreibungen;
 - 7. der Betrag, um den die durchschnittliche Liquidität ersten Grades die gemäß Abs. 7 erforderliche übersteigt;
 - 8. vom Bundesminister für Finanzen ausgegebene Bundesschatzscheine im Rahmen der Ermächtigung des jeweiligen Bundes-Finanzgesetzes, die nicht gemäß Abs. 4 flüssige Mittel ersten Grades sind, deren Laufzeit sechs bis 36 Monate beträgt;
 - 9. Miteigentumsanteile im Sinne des Investmentfondsgesetzes in der Höhe des Rückgabepreises, wenn
@@ -1225,27 +1227,28 @@ festverzinsliche Wertpapiere sind für die Bemessung der flüssigen Mittel zweit
 (11) In die flüssigen Mittel zweiten Grades gemäß Abs. 10 werden nicht einbezogen:
 - 1. Wertpapiere, die aus eigenen Emissionen stammen;
 - 2. Wertpapiere, die als Deckung oder Ersatzdeckung dienen;
-- 3. Wertpapiere, die Dritten - ausgenommen der Oesterreichischen Nationalbank - verpfändet sind;
-- 4. Wertpapiere, die der Oesterreichischen Nationalbank verpfändet sind, soweit diesem Pfandrecht nicht ein obligatorischer Herausgabeanspruch des Verpfänders entgegensteht;
+- 3. Aktivposten, die Dritten - ausgenommen der Oesterreichischen Nationalbank und der Europäischen Zentralbank - zur Sicherung hingegeben sind;
+- 4. Aktivposten, die der Oesterreichischen Nationalbank und der Europäischen Zentralbank zur Sicherung hingegeben sind, soweit nicht ein obligatorischer Rückgabeanspruch besteht;
 - 5. in Pension gegebene Wertpapiere, die gemäß § 50 Abs. 1 und 2 beim Pensionsgeber bilanziert werden;
 - 6. Wertpapiere, die in Pension genommen wurden;
 - 7. Einlagen, die zur Refinanzierung von Krediten dienen, soweit diese bei der refinanzierten Bank von den Verpflichtungen gemäß Abs. 4 ausgenommen sind.
 (12) Flüssige Mittel zweiten Grades sind jeweils zum Monatsletzten zumindest im Ausmaß von 25 vH der Verpflichtungen gemäß Abs. 10 zum
 15. des gleichen Kalendermonats oder des letzten vorangegangenen
-Geschäftstages zu halten. Der Bundesminister für Finanzen kann diesen Hundertsatz innerhalb einer Bandbreite von 15 vH bis 30 vH durch Verordnung ändern, wenn dies nach den währungs- und kreditpolitischen Verhältnissen zur Aufrechterhaltung der Zahlungsbereitschaft erforderlich ist. Für Verpflichtungen gemäß Abs. 4 vermindert sich der Hundertsatz um den gemäß Abs. 7 Z 2 festgelegten Satz für flüssige Mittel ersten Grades.
-(13) Kreditinstitute, die einem Zentralinstitut angeschlossen sind, haben bei ihrem Zentralinstitut eine Liquiditätsreserve im Ausmaß von 10 vH der Spareinlagen und 20 vH der sonstigen Schilling-Einlagen, höchstens jedoch 14 vH der gesamten Schilling-Einlagen zu halten. Ihr Ausmaß ist jeweils zum Ende der Monate März, Juni, September und Dezember nach dem Stand der Einlagen zu ermitteln und für das jeweils folgende Vierteljahr anzupassen. Sinken die Einlagen um mehr als 20 vH unter den Stand der letzten maßgeblichen Berechnungsgrundlage, so kann das Kreditinstitut eine Anpassung zum nächstfolgenden Monatsletzten verlangen. Diese Liquiditätsreserve zählt zu den flüssigen Mitteln ersten Grades. Sonstige Einlagen sind täglich fällige Gelder des Zahlungsverkehrs (Sichteinlagen), alle Kündigungs- und Festgelder sowie die Einlagen gegen Ausgabe von Kassenscheinen. Die Bestimmungen dieses Absatzes finden auf ein Kreditinstitut, das am 1. März 1979 eine Bilanzsumme von mindestens 40 vH der Bilanzsumme des Zentralinstitutes (ohne das Bauspargeschäft) aufgewiesen hat, keine Anwendung, wenn es diesem erklärt, daß es nach Ablauf von drei Jahren, gerechnet vom Zeitpunkt der Erklärung, den Anschluß an das Zentralinstitut lösen wird. Ab dem Tag des Einlangens der schriftlichen Erklärung, mit der ein solches Kreditinstitut den Anschluß an das Zentralinstitut löst, erlischt die gesetzliche Verpflichtung dieses Kreditinstitutes, das Ausmaß der Liquiditätsreserve quartalsweise anzupassen. Ab diesem Zeitpunkt kann die Liquiditätsreserve stufenweise vermindert werden. Nach Ablauf der Dreijahresfrist kann der Anschluß an das Zentralinstitut aufrechterhalten werden, indem bis zur Höhe der zu diesem Zeitpunkt noch bestehenden Liquiditätsreserve beim Zentralinstitut weiterhin Liquiditätsreserve gehalten werden kann, deren jeweiliges Ausmaß der Oesterreichischen Nationalbank vom Zentralinstitut monatlich zu melden ist.
+Geschäftstages zu halten. Der Bundesminister für Finanzen kann diesen Hundertsatz innerhalb einer Bandbreite von 10 vH bis 30 vH durch Verordnung ändern, wenn dies nach den währungs- und kreditpolitischen Verhältnissen zur Aufrechterhaltung der Zahlungsbereitschaft erforderlich ist. Für Verpflichtungen gemäß Abs. 4 vermindert sich der Hundertsatz um den gemäß Abs. 7 Z 2 festgelegten Satz für flüssige Mittel ersten Grades.
+(13) Kreditinstitute, die einem Zentralinstitut angeschlossen sind, haben bei ihrem Zentralinstitut eine Liquiditätsreserve im Ausmaß von 10 vH der Spareinlagen und 20 vH der sonstigen Euro-Einlagen, höchstens jedoch 14 vH der gesamten Euro-Einlagen zu halten. Ihr Ausmaß ist jeweils zum Ende der Monate März, Juni, September und Dezember nach dem Stand der Einlagen zu ermitteln und für das jeweils folgende Vierteljahr anzupassen. Sinken die Einlagen um mehr als 20 vH unter den Stand der letzten maßgeblichen Berechnungsgrundlage, so kann das Kreditinstitut eine Anpassung zum nächstfolgenden Monatsletzten verlangen. Diese Liquiditätsreserve zählt zu den flüssigen Mitteln ersten Grades. Sonstige Einlagen sind täglich fällige Gelder des Zahlungsverkehrs (Sichteinlagen), alle Kündigungs- und Festgelder sowie die Einlagen gegen Ausgabe von Kassenscheinen. Die Bestimmungen dieses Absatzes finden auf ein Kreditinstitut, das am 1. März 1979 eine Bilanzsumme von mindestens 40 vH der Bilanzsumme des Zentralinstitutes (ohne das Bauspargeschäft) aufgewiesen hat, keine Anwendung, wenn es diesem erklärt, daß es nach Ablauf von drei Jahren, gerechnet vom Zeitpunkt der Erklärung, den Anschluß an das Zentralinstitut lösen wird. Ab dem Tag des Einlangens der schriftlichen Erklärung, mit der ein solches Kreditinstitut den Anschluß an das Zentralinstitut löst, erlischt die gesetzliche Verpflichtung dieses Kreditinstitutes, das Ausmaß der Liquiditätsreserve quartalsweise anzupassen. Ab diesem Zeitpunkt kann die Liquiditätsreserve stufenweise vermindert werden. Nach Ablauf der Dreijahresfrist kann der Anschluß an das Zentralinstitut aufrechterhalten werden, indem bis zur Höhe der zu diesem Zeitpunkt noch bestehenden Liquiditätsreserve beim Zentralinstitut weiterhin Liquiditätsreserve gehalten werden kann, deren jeweiliges Ausmaß der Oesterreichischen Nationalbank vom Zentralinstitut monatlich zu melden ist.
 (14) Der Bundesminister für Finanzen kann die in den Abs. 6 und 10 genannten flüssigen Mittel ersten und zweiten Grades im Wege einer Verordnung durch andere Werte gleicher Flüssigkeit ergänzen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12055626","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 26","id":"NOR12056765","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Offene Devisenpositionen**
-§ 26. (1) Das Eigenmittelerfordernis eines Kreditinstitutes und einer Kreditinstitutsgruppe für offene Devisenpositionen beträgt
-- 1. 8 vH des Nettogesamtbetrages der Devisenpositionen nach Abzug der ausgeglichenen Devisenposition in der Deutschen Mark gegenüber dem Schilling und den ausgeglichenen Positionen in eng verbundenen Währungen,
-- 2. 1,6 vH der ausgeglichenen Devisenposition zwischen der Deutschen Mark und dem Schilling und
-- 3. 4 vH der ausgeglichenen Position in eng verbundenen Währungen; zwei Währungen sind eng verbunden, wenn bei Zugrundelegung der täglichen Wechselkurse für die letzten drei Jahre eine Wahrscheinlichkeit von zumindest 99 vH - oder für die letzten fünf Jahre eine solche von 95 vH - besteht, daß aus gleich hohen und entgegengesetzten Positionen in diesen Währungen über die nächsten zehn Arbeitstage höchstens ein Verlust entsteht, der 4 vH des Wertes der betreffenden ausgeglichenen Position - ausgedrückt in Schilling - beträgt.
-Von der Bemessungsgrundlage gemäß Z 1 ist ein Freibetrag in Höhe von 2 vH der anrechenbaren Eigenmittel des Kreditinstitutes (der Kreditinstitutsgruppe) abzuziehen.
-(2) Der Nettobetrag der offenen Devisenpositionen in jeder einzelnen Währung (einschließlich des Schillings) ist durch vorzeichenabhängige Summierung der Positionen gemäß Z 1 bis 6 zu berechnen:
+§ 26. (1) Das Eigenmittelerfordernis eines Kreditinstitutes und einer Kreditinstitutsgruppe für offene Devisenpositionen ist entweder nach Z 1 und Z 2 oder nach Z 3 zu berechnen und beträgt:
+- 1. 8 vH des Nettogesamtbetrages der Devisenpositionen nach Abzug der ausgeglichenen Positionen in eng verbundenen Währungen, soweit Z 2 angewendet wird;
+- 2. 4 vH der ausgeglichenen Position in eng verbundenen Währungen;
+zwei Währungen sind eng verbunden, wenn bei Zugrundelegung der täglichen Wechselkurse für die letzten drei Jahre eine Wahrscheinlichkeit von zumindest 99 vH - oder für die letzten fünf Jahre eine solche von 95 vH - besteht, daß aus gleich hohen und entgegengesetzten Positionen in diesen Währungen über die nächsten zehn Arbeitstage höchstens ein Verlust entsteht, der 4 vH des Wertes der betreffenden ausgeglichenen Position - ausgedrückt in Euro - beträgt;
+- 3. 8 vH des Nettogesamtbetrages der Devisenpositionen, soweit hinsichtlich der eng verbundenen Währungen Z 2 nicht angewendet wird.
+Von der Bemessungsgrundlage gemäß Z 1 und Z 3 ist ein Freibetrag in Höhe von 2 vH der anrechenbaren Eigenmittel des Kreditinstitutes (der Kreditinstitutsgruppe) abzuziehen.
+(2) Der Nettobetrag der offenen Devisenpositionen in jeder einzelnen Währung (einschließlich des Euro) ist durch vorzeichenabhängige Summierung der Positionen gemäß Z 1 bis 6 zu berechnen:
 - 1. Netto-Kassaposition, das sind alle Aktiva abzüglich aller Passiva einschließlich der aufgelaufenen und noch nicht fälligen Zinsen in der betreffenden Währung; hierbei können Aktivposten, die gemäß § 23 Abs. 13 Z 3 und 4 von den eigenen Eigenmitteln abgezogen wurden, sowie Beteiligungen und Anteile an verbundenen Unternehmen in fremder Währung, diese bewertet wie Anlagevermögen und bis zu 2 vH der anrechenbaren Eigenmittel des Kreditinstitutes (der Kreditinstitutsgruppe), außer Ansatz bleiben; die Überschreitung der Grenze von 2 vH kann vom Bundesminister für Finanzen bewilligt werden, soweit dies aus Gründen der Begrenzung des Währungsrisikos vertretbar ist;
 - 2. Netto-Terminposition, das sind alle ausstehenden Beträge abzüglich aller zu zahlenden Beträge im Rahmen von Devisentermingeschäften einschließlich der Devisen Terminkontrakte und des Kapitalbetrages der Währungs-Swaps, die nicht in der Kassaposition enthalten sind;
 - 3. Garantien, unwiderrufliche Zusagen und vergleichbare Instrumente, die mit hoher Wahrscheinlichkeit in Anspruch genommen werden; die Regreßforderung an den Erstschuldner kann, sofern sie währungsgleich ist, mit ihrem tatsächlichen Wert als Gegenposition angesetzt werden;
@@ -1253,9 +1256,9 @@ Von der Bemessungsgrundlage gemäß Z 1 ist ein Freibetrag in Höhe von 2 vH der
 wird von diesem Ermessen Gebrauch gemacht, ist stetig und je Währung einheitlich so zu verfahren;
 - 5. der mit Hilfe des Delta-Faktors ermittelte Netto-Gegenwert des gesamten Bestandes an Devisenoptionen; Wertanpassungen auf Grund von Verfahren zur Erfassung sonstiger mit Optionen verbundener Risiken gemäß § 22e Abs. 3 können berücksichtigt werden;
 - 6. der Marktwert der nicht unter Z 5 fallenden Optionen;
-- 7. nicht in die Berechnungen gemäß Z 1 bis 6 sind jene Devisenpositionen einzubeziehen, für die der Bestand eines bestimmten Austauschverhältnisses zwischen Schilling und einer anderen Währung (Kursrisiko) durch den Bund garantiert ist.
+- 7. nicht in die Berechnungen gemäß Z 1 bis 6 sind jene Devisenpositionen einzubeziehen, für die der Bestand eines bestimmten Austauschverhältnisses zwischen Euro und einer anderen Währung (Kursrisiko) durch den Bund garantiert ist.
 Bei Berechnung der offenen Nettopositionen in den einzelnen Währungen kann auch der jeweilige Nettomarktwert herangezogen werden.
-(3) Die Nettobeträge in den einzelnen Währungen, dargestellt in Kauf- und Verkaufspositionen, sind zum Kassa-Mittelkurs in Schilling umzurechnen. Danach werden die Kauf- und Verkaufspositionen mit Ausnahme der Position im Schilling getrennt summiert, um den Nettogesamtbetrag der Kaufpositionen und den Nettogesamtbetrag der Verkaufspositionen zu ermitteln. Der höhere dieser beiden Gesamtbeträge ist der Nettogesamtbetrag der Devisenpositionen des Kreditinstitutes. Vereinfachend kann die offene Position im Schilling als Differenz aus den Nettogesamtbeträgen der Kauf- und Verkaufspositionen angegeben werden.
+(3) Die Nettobeträge in den einzelnen Währungen, dargestellt in Kauf- und Verkaufspositionen, sind zum Kassa-Mittelkurs in Euro umzurechnen. Danach werden die Kauf- und Verkaufspositionen mit Ausnahme der Position im Euro getrennt summiert, um den Nettogesamtbetrag der Kaufpositionen und den Nettogesamtbetrag der Verkaufspositionen zu ermitteln. Der höhere dieser beiden Gesamtbeträge ist der Nettogesamtbetrag der Devisenpositionen des Kreditinstitutes. Vereinfachend kann die offene Position im Euro als Differenz aus den Nettogesamtbeträgen der Kauf- und Verkaufspositionen angegeben werden.
 (4) Die Konsolidierung der offenen Devisenpositionen ist wie folgt vorzunehmen:
 - 1. In den Konsolidierungskreis sind jene Institute der Kreditinstitutsgruppe einzubeziehen, für die nach Abzug des Freibetrages gemäß Abs. 1, berechnet auf individueller Basis, ein Nettogesamtbetrag der Devisenpositionen verbleibt; bei gruppenangehörigen Instituten mit Sitz im Ausland gilt dies unter sinngemäßer Anwendung der Bestimmungen dieses Bundesgesetzes;
 - 2. nicht über Z 1 erfaßte gruppenangehörige Institute können in die Konsolidierung einbezogen werden, wenn stetig so verfahren wird;
@@ -1263,7 +1266,7 @@ Bei Berechnung der offenen Nettopositionen in den einzelnen Währungen kann auch
 - 4. unter den Voraussetzungen des § 22c Abs. 4 können auch Devisenpositionen gruppenangehöriger Institute mit Sitz in einem Drittland vorzeichenabhängig zusammengerechnet werden;
 - 5. der Freibetrag gemäß Abs. 1 ist nur bei der konsolidierten Bemessungsgrundlage zu berücksichtigen;
 - 6. das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Devisenpositionen einzurichten, in die auch jene Institute einzubeziehen sind, deren Devisenpositionen nicht konsolidiert werden.
-(5) Der Nettobetrag der offenen Devisenpositionen des Kreditinstitutes in jeder einzelnen fremden Währung darf - nach Umrechnung in Schilling gemäß Abs. 3 - täglich bei Geschäftsschluß 30 vH der anrechenbaren Eigenmittel nicht übersteigen. Die Gesamtheit aller offenen Devisenpositionen darf täglich bei Geschäftsschluß insgesamt 50 vH der anrechenbaren Eigenmittel nicht übersteigen. Aktivposten, die gemäß § 23 Abs. 13 Z 3 und 4 von den eigenen Eigenmitteln abgezogen wurden, Beteiligungen und Anteile an verbundenen Unternehmen nach Maßgabe der Bestimmungen des Abs. 2 Z 1 und Positionen, die wirtschaftlich aus der Schließung einer offenen Devisenposition entstehen, werden auf diese Grenze nicht angerechnet. Macht ein Kreditinstitut hiervon Gebrauch, so hat aus seinen Büchern hervorzugehen, auf welche Positionen sich die Schließung bezieht. Der Bundesminister für Finanzen kann durch Verordnung diesen Hundertsatz um höchstens zehn Prozentpunkte herabsetzen, wenn durch die Entwicklung der Devisenmärkte Risiken entstehen, die in diesen Bestimmungen noch nicht berücksichtigt sind.
+(5) Der Nettobetrag der offenen Devisenpositionen des Kreditinstitutes in jeder einzelnen fremden Währung darf - nach Umrechnung in Euro gemäß Abs. 3 - täglich bei Geschäftsschluß 30 vH der anrechenbaren Eigenmittel nicht übersteigen. Die Gesamtheit aller offenen Devisenpositionen darf täglich bei Geschäftsschluß insgesamt 50 vH der anrechenbaren Eigenmittel nicht übersteigen. Aktivposten, die gemäß § 23 Abs. 13 Z 3 und 4 von den eigenen Eigenmitteln abgezogen wurden, Beteiligungen und Anteile an verbundenen Unternehmen nach Maßgabe der Bestimmungen des Abs. 2 Z 1 und Positionen, die wirtschaftlich aus der Schließung einer offenen Devisenposition entstehen, werden auf diese Grenze nicht angerechnet. Macht ein Kreditinstitut hiervon Gebrauch, so hat aus seinen Büchern hervorzugehen, auf welche Positionen sich die Schließung bezieht. Der Bundesminister für Finanzen kann durch Verordnung diesen Hundertsatz um höchstens zehn Prozentpunkte herabsetzen, wenn durch die Entwicklung der Devisenmärkte Risiken entstehen, die in diesen Bestimmungen noch nicht berücksichtigt sind.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR12055627","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -1332,7 +1335,7 @@ Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind
 eine ordnungsgemäße Erfassung der Risikopositionen nicht mehr gewährleistet erscheinen lassen. Wird gemäß Abs. 6 Z 1 eine wesentliche Änderung angezeigt, ist das Verfahren gemäß Abs. 3 anzuwenden. Unter der Voraussetzung der ordnungsgemäßen Erfassung der Risikopositionen kann bis zur Verfahrensentscheidung das vom Kreditinstitut gewählte Modell weiter angewendet werden. Im Falle der Anzeige gemäß Abs. 6 Z 2 kann der Bundesminister für Finanzen eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12055630","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 27","id":"NOR12056766","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Großveranlagungen**
 § 27. (1) Kreditinstitute und Kreditinstitutsgruppen haben das besondere bankgeschäftliche Risiko einer Großveranlagung jederzeit angemessen zu begrenzen. Ergänzend haben Kreditinstitute, die § 22b Abs. 2 nicht anwenden, das potentielle Veranlagungsrisiko aus Übernahmegarantien für Wertpapiere besonders zu berücksichtigen.
@@ -1358,7 +1361,7 @@ Finanzgeschäfte insoweit hierfür Rückstellungen gebildet wurden;
 - 3. bei Wechselkursgeschäften jene Kredite, die im Rahmen des üblichen Abrechnungsverfahrens für einen Zeitraum von 48 Stunden nach Leistung der Zahlung vergeben werden;
 - 4. bei Wertpapiergeschäften jene Kredite, die im Rahmen des üblichen Abrechnungsverfahrens für einen Zeitraum von fünf Arbeitstagen nach Leistung der Zahlung oder nach Lieferung der Wertpapiere vergeben werden, wobei der frühere Termin maßgeblich ist.
 (2b) Die Veranlagungen bei einer Gruppe verbundener Kunden (Abs. 4) sind durch Addition der gemäß Abs. 2 und 2a berechneten Werte der Einzelkunden der Gruppe zu ermitteln.
-(3) Für die Anwendung des Abs. 7 sind die gemäß Abs. 2 ermittelten Werte mit einem Gewicht von 100 vH zu versehen, sofern sie nicht gemäß den Z 1 bis 4 gesondert zu gewichten sind:
+(3) Für die Anwendung des Abs. 7 sind die gemäß Abs. 2 ermittelten Werte mit einem Gewicht von 100 vH zu versehen, sofern sie nicht gemäß den Z 1 bis 3 gesondert zu gewichten sind:
 - 1. Gewicht Null:
   - a) Großveranlagungen beim Bund, den Ländern, den Gemeinden, Zentralregierungen und Zentralbanken der Zone A und bei den Europäischen Gemeinschaften; hinsichtlich der Länder und Gemeinden hat der Bundesminister für Finanzen die Europäische Kommission zu unterrichten; Großveranlagungen bei Regionalregierungen eines Mitgliedstaates können mit Gewicht Null versehen werden, wenn der betreffende Mitgliedstaat für diese Forderungen ein Gewicht von Null gemäß Art. 4 Abs. 8 der Richtlinie 92/121/EWG nach seinem nationalen Recht vorgesehen hat;
   - b) Großveranlagungen mit ausdrücklicher Haftung des Bundes, der Länder, der Gemeinden, von Zentralregierungen oder Zentralbanken der Zone A und der Europäischen Gemeinschaften sowie von Regionalregierungen eines Mitgliedstaates unter der in lit. a genannten Voraussetzung;
@@ -1392,6 +1395,7 @@ und die durchgerechneten Anschaffungskosten der Beteiligung 5 vH des offen ausge
 - 3. Personengesellschaften des Handelsrechts und ihre persönlich haftenden Gesellschafter;
 - 4. Treugeber und Treuhänder, soweit letzterer für Rechnung des ersteren handelt;
 - 5. der Verpflichtete und seine nahen Angehörigen gemäß § 80 Abs. 3 AktG.
+(4a) Einer Gruppe verbundener Kunden sind auch alle jene Rechtsträger hinzuzurechnen, die über einen der in Abs. 4 Z 1 bis 3 genannten Tatbestände einem Gruppenangehörigen (Abs. 4 Z 1 bis 3) verbunden sind. Dies gilt in gleicher Weise für alle weiteren mit einem Gruppenangehörigen durch einen der Tatbestände nach Abs. 4 Z 1 oder 3 mittelbar verbundenen Rechtsträger. Auf Großveranlagungen beim Bund, bei den Ländern und Gemeinden sowie bei Zentralregierungen der Zonen A und B findet Abs. 4 keine Anwendung.
 (5) Die Großveranlagung kann einem Dritten zugerechnet werden, wenn und insoweit
 - 1. dieser Dritte ausdrücklich, bedingungslos und unmittelbar für die Großveranlagung haftet, sofern auf Grund einer Prüfung durch das Kreditinstitut feststeht, daß dessen Bonität nicht schlechter ist als die des primär Verpflichteten, oder
 - 2. die Großveranlagung durch von diesem Dritten ausgegebene Wertpapiere besichert ist, die an einem anerkannten Wertpapiermarkt regelmäßig tatsächlich gehandelt werden; der Marktwert dieser Wertpapiere muß den Wert der Großveranlagung bei Aktien um 150 vH, bei anderen Wertpapieren um 100 vH, bei Schuldverschreibungen von Kreditinstituten der Zone A und Regionalregierungen, die nicht unter Abs. 3 Z 1 lit. a fallen, um 50 vH übersteigen, sofern nicht Abs. 3 Z 1 lit. c anwendbar ist. Die Wertpapiere dürfen nicht Bestandteil der Eigenmittel des kreditgewährenden Instituts oder der Kreditinstitutsgruppe sein.
@@ -1720,16 +1724,16 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (7) Bei Kreditinstitutsgruppen hat die interne Revision des übergeordneten Kreditinstitutes die Aufgaben der internen Konzernrevision wahrzunehmen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12055466","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 43","id":"NOR12056767","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **XII. Rechnungslegung**
 **Allgemeine Bestimmungen**
 § 43. (1) Die Geschäftsleiter haben für die Gesetzmäßigkeit der Jahresabschlüsse und Konzernabschlüsse sowie der Lageberichte und Konzernlageberichte der Kreditinstitute zu sorgen. Auf die Jahresabschlüsse, die Konzernabschlüsse, die Lageberichte und die Konzernlageberichte sowie deren Prüfung und Offenlegung sind die Bestimmungen des dritten Buches des HGB mit Ausnahme der §§ 207 Abs. 2 letzter Satz, 223 Abs. 6, 224, 226 Abs. 5, 227, 231, 232 Abs. 5, 237 Z 1, 3, 4 und 9, 242, 244 Abs. 6, 246, 248, 249 Abs. 1, 266 Z 1 und 3, 271, 278, 279 und 280a anzuwenden.
 (2) Die Bilanzen sowie die Gewinn- und Verlustrechnungen aller Kreditinstitute mit Ausnahme der Bausparkassen sind entsprechend der Gliederung der in der Anlage enthaltenen Formblätter aufzustellen. Der Konzernabschluß ist gleichfalls entsprechend der Gliederung dieser Formblätter zu erstellen. Die Jahres- und Konzernabschlüsse sind so rechtzeitig aufzustellen, daß die Vorlagefrist des § 44 Abs. 1 eingehalten wird. Eine weitergehende Gliederung der Formblätter ist nur dort zulässig, wo es zur Vermeidung von Unklarheiten erforderlich ist oder wo andere Rechtsvorschriften dies vorsehen. Der Bundesminister für Finanzen kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften dies erfordern.
-(3) Kreditinstitute in österreichischen Zollausschlußgebieten haben abweichend von § 193 Abs. 4 HGB den Jahresabschluß in Deutscher Mark zu erstellen.
+(3) Kreditinstitute in österreichischen Zollausschlußgebieten haben abweichend von § 193 Abs. 4 HGB den Jahresabschluß in Deutscher Mark oder in Euro zu erstellen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12056898","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 44","id":"NOR12056768","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 44. (1) Die geprüften Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte sowie die Prüfungsberichte über die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte einschließlich der bankaufsichtlichen Prüfungsberichte sind von den Kreditinstituten und den Zweigniederlassungen ausländischer Kreditinstitute längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank vorzulegen. Weiters sind von den Kreditinstituten der Oesterreichischen Nationalbank längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres die Daten der Jahresabschlüsse und Konzernabschlüsse in standardisierter Form auf elektronischen Datenträgern zu übermitteln. Die Angaben nach Teil I Punkt 10 (Wertpapieraufsichtsgesetz) des bankaufsichtlichen Prüfberichts sowie allfällige darauf Bezug nehmende Angaben des Bankprüfers dazu in Teil II sind innerhalb der vorgenannten Frist auch der BWA zu übermitteln.
 (2) Zweigniederlassungen ausländischer Kreditinstitute haben überdies die Jahresabschlüsse des ausländischen Kreditinstitutes innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln.
@@ -1737,8 +1741,8 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (4) Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, haben die folgenden Angaben gemäß Z 1 bis 4 durch Bankprüfer prüfen zu lassen und längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln:
 - 1. Erträge und Aufwendungen der Zweigstelle aus den Posten 1, 3, 4, 6, 7, 8 und 18 der Anlage 2 zu § 43, Teil 2;
 - 2. durchschnittlicher Personalstand der Zweigstelle;
-- 3. Gesamtbetrag der der Zweigstelle zuzurechnenden Forderungen und Verbindlichkeiten, aufgeschlüsselt nach denjenigen gegenüber Kreditinstituten und denjenigen gegenüber Kunden sowie Gesamtbetrag dieser Forderungen und Verbindlichkeiten, die auf Schilling lauten;
-- 4. gesamte Aktiva und Gesamtbeträge der Aktivposten 2 bis 6, der Passivposten 1, 2 und 3 sowie der Posten 1 und 2 unter dem Strich der Anlage 2 zu § 43, Teil 1, sowie für die Aktivposten 2, 5 und 6 die Aufschlüsselung der Wertpapiere in Finanzanlagen und Nichtfinanzanlagen.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 126/1998)
+- 4. der Zweigstelle zuzurechnende gesamte Aktiva und Gesamtbeträge der Aktivposten 2 bis 6, der Passivposten 1, 2 und 3 sowie der passivseitigen Posten 1 und 2 unter dem Strich der Anlage 2 zu § 43, Teil 1, sowie für die Aktivposten 2, 5 und 6 der genannten Anlage die Aufschlüsselung der Wertpapiere in Finanzanlagen und Nichtfinanzanlagen.
 (5) Weiters sind von den Zweigstellen von Kreditinstituten und Finanzinstituten aus Mitgliedstaaten in Österreich der Oesterreichischen Nationalbank längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres die geprüften Daten gemäß Abs. 4 in standardisierter Form auf elektronischen Datenträgern zu übermitteln.
 (6) Die Angaben gemäß den Abs. 2, 4 und 5 sind in deutscher Sprache zu erstellen.
 
@@ -1789,7 +1793,7 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (6) Devisentermingeschäfte, Börsentermingeschäfte und ähnliche Geschäfte sowie die Ausgabe eigener Schuldverschreibungen auf abgekürzte Zeit gelten nicht als Pensionsgeschäfte.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12052419","since":"1994-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR12056769","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Vorschriften zu einzelnen Bilanzposten**
 § 51. (1) Kassenbestand sind in- und ausländische gesetzliche Zahlungsmittel. Guthaben bei Zentralnotenbanken und bei Postgiroämtern in den Niederlassungsländern des bilanzierenden Kreditinstitutes sind jederzeit fällige Guthaben bei diesen Stellen. Sonstige Forderungen an diese Stellen sind als Forderungen an Kreditinstitute (Aktivposten 3) oder als Forderungen an Kunden (Aktivposten 4) auszuweisen.
@@ -1801,7 +1805,7 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (7) Verbindlichkeiten gegenüber Kunden sind alle Beträge, die Gläubigern geschuldet werden, die keine Kreditinstitute im Sinne des Abs. 6 sind, und zwar ungeachtet ihrer Bezeichnung im Einzelfall. Ausgenommen sind lediglich die in Form von Schuldverschreibungen oder in anderer Form verbrieften Verbindlichkeiten; diese sind in Passivposten 3 auszuweisen.
 (8) Verbriefte Verbindlichkeiten sind sowohl Schuldverschreibungen als auch Verbindlichkeiten, für die übertragbare Urkunden ausgestellt sind; dazu gehören insbesondere „certificates of deposit“, „bons de caisse“ und Verbindlichkeiten aus eigenen Akzepten und Solawechseln. Als eigene Akzepte gelten nur Akzepte, die vom Kreditinstitut zu seiner eigenen Refinanzierung ausgestellt worden sind und bei denen es erster Zahlungspflichtiger ist.
 (9) Nachrangige Verbindlichkeiten sind verbriefte oder unverbriefte Verbindlichkeiten, die vertragsgemäß im Falle der Liquidation oder des Konkurses erst nach den Forderungen anderer Gläubiger befriedigt werden sollen.
-(10) Das gezeichnete Kapital umfaßt alle Beträge, die entsprechend der Rechtsform des Kreditinstitutes von den Gesellschaftern oder anderen Eigentümern als Kapitaleinlage zur Verfügung gestellt wurden. Das gezeichnete Kapital ist mit dem Nennbetrag auszuweisen. Die nicht eingeforderten ausstehenden Einlagen sind von diesem Posten offen abzusetzen; eingeforderte, aber noch nicht eingezahlte Beträge sind im Aktivposten 13 auszuweisen.
+(10) Das gezeichnete Kapital umfaßt alle Beträge, die entsprechend der Rechtsform des Kreditinstitutes von den Gesellschaftern oder anderen Eigentümern als Kapitaleinlage zur Verfügung gestellt wurden. Das gezeichnete Kapital ist mit dem Nennbetrag auszuweisen, bei nennwertlosen Aktien mit dem auf sie entfallenden Betrag des Grundkapitals. Die nicht eingeforderten ausstehenden Einlagen sind von diesem Posten offen abzusetzen; eingeforderte, aber noch nicht eingezahlte Beträge sind im Aktivposten 13 auszuweisen.
 (11) Kapitalrücklagen sind jene Beträge, die dem Kreditinstitut von den Gesellschaftern oder sonstigen Eigentümern oder Dritten als Eigenkapital zugeführt wurden und nicht gezeichnetes Kapital sind.
 (12) Gewinnrücklagen sind Beträge, die im Geschäftsjahr oder in einem früheren Geschäftsjahr aus dem Jahresüberschuß gebildet worden sind.
 (13) Eventualverbindlichkeiten sind alle Geschäfte, bei denen das Kreditinstitut die Verpflichtungen eines Dritten übernommen hat. Im Anhang sind Art und Betrag jeder Eventualverbindlichkeit anzugeben, die in bezug auf die Gesamttätigkeit des Kreditinstitutes von Bedeutung ist. Die Verbindlichkeiten aus Bürgschaften und Haftung aus der Bestellung von Sicherheiten umfassen alle für Dritte eingegangenen Garantieverpflichtungen und alle als Sicherheit für Verbindlichkeiten Dritter dienenden Vermögensgegenstände, insbesondere Bürgschaften und unwiderrufliche Kreditbriefe.
@@ -1872,14 +1876,14 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (3) Die Differenz zwischen dem Buchwert der Vermögenswerte, der Verbindlichkeiten und der Termingeschäfte und dem Betrag, der sich aus der Umrechnung gemäß den Absätzen 1 und 2 ergibt, ist in der Gewinn- und Verlustrechnung zu erfassen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12055468","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 59","id":"NOR12056770","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Konzernabschluß**
 § 59. (1) Das übergeordnete Kreditinstitut hat für die Kreditinstitutsgruppe einen Konzernabschluß und einen Konzernlagebericht zu erstellen. Für den Umfang der Konsolidierung sind § 30 und die Abs. 2 bis 5 maßgeblich.
 (2) Ein nachgeordnetes Kreditinstitut muß in die Konsolidierung nicht einbezogen werden, wenn der vorübergehende Besitz von Aktien oder Anteilen dieses Unternehmens auf eine finanzielle Stützungsaktion zur Sanierung oder Rettung des gesamten Unternehmens zurückzuführen ist. Wird ein solches Kreditinstitut nicht in den Konzernabschluß einbezogen, so ist dessen Jahresabschluß dem Konzernabschluß beizufügen. In den Anhang sind zusätzliche Angaben über die Art und die Bedingungen der finanziellen Stützung aufzunehmen.
 (3) Auf nachgeordnete Institute, die keine Kreditinstitute sind, ist § 249 Abs. 2 und 3 HGB anwendbar.
 (4) Eine Beteiligung muß in die Kreditinstitutsgruppe nicht einbezogen werden, wenn sich die Einbeziehung ausschließlich durch Anwendung des § 30 Abs. 1 Z 7 ergeben würde.
-(5) § 30 Abs. 4 ist nicht anzuwenden, wenn das Aufsichtsorgan oder eine Minderheit der Anteilseigner, deren Anteile den zehnten Teil des Nennkapitals oder den Nennbetrag von 20 Millionen Schilling erreicht, anderes verlangt.
+(5) § 30 Abs. 4 ist nicht anzuwenden, wenn das Aufsichtsorgan oder eine Minderheit der Anteilseigner, deren Anteile den zehnten Teil des Grund- oder Stammkapitals oder den Nennbetrag von 20 Millionen Schilling erreichen, anderes verlangt.
 (6) Dem Leasing dienendes Anlagevermögen von Leasingunternehmen ist in der Konzernbilanz den einzelnen Forderungskategorien mit dem Barwert der diskontierten Leasingforderungen zuzuordnen.
 
 ## § 60
@@ -1895,13 +1899,13 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (2) Zu Bankprüfern dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht bestellt werden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12055184","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 62","id":"NOR12056771","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 62. Als Ausschließungsgründe sind Umstände anzusehen, die die ordnungsgemäße Prüfung nicht wahrscheinlich erscheinen lassen.
 Ausschließungsgründe liegen insbesondere vor, wenn:
 - 1. Dem Bankprüfer die erforderliche Sachkenntnis und Erfahrung im Bankwesen fehlt;
 - 2. die Haftung für die Revisoren einer genossenschaftlichen Prüfungseinrichtung oder für beeidete Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften nicht durch Beiträge der Mitglieder oder durch Versicherungen angemessen abgedeckt ist;
-- 3. der Bankprüfer Anteile an dem zu prüfenden Kreditinstitut besitzt, die den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von einer Million erreichen;
+- 3. der Bankprüfer Anteile an dem zu prüfenden Kreditinstitut besitzt, die den zwanzigsten Teil des eingezahlten Kapitals oder den Nennbetrag von einer Million Schilling erreichen;
 - 4. der Bankprüfer in den letzten fünf Jahren jeweils mindestens 30 vH der Gesamteinnahmen aus seiner beruflichen Tätigkeit aus der Prüfung und Beratung des zu prüfenden Kreditinstitutes und von Unternehmen, an denen das zu prüfende Kreditinstitut mindestens 20 vH der Anteile besitzt, bezogen hat und dies auch im laufenden Geschäftsjahr zu erwarten ist;
 - 5. seine wirtschaftliche Unabhängigkeit von dem zu prüfenden Kreditinstitut insbesondere deshalb nicht gewährleistet ist, weil dieses zu seiner Finanzierung durch Kapitalbeteiligung oder Kreditgewährung wesentlich beiträgt;
 - 6. die personelle Unabhängigkeit des Bankprüfers von dem zu prüfenden Kreditinstitut insbesondere deshalb nicht gewährleistet ist, weil er eine andere Tätigkeit als die Beratung für das prüfende Kreditinstitut ausübt oder bei der Erfassung von Geschäftsfällen im Rechnungswesen oder bei der Erstellung von Abschlüssen in Belangen mitwirkt, die er selbst prüfen soll;
@@ -1914,7 +1918,7 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 - 13. der Bankprüfer seinen Beruf zusammen mit einer nach den Z 2 bis 12 ausgeschlossenen Person ausübt oder mit dieser gemeinsam die Voraussetzungen der Z 3 oder Z 4 erfüllt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12055638","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 63","id":"NOR12056772","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Dieser kann gegen die Bestellung eines Bankprüfers Widerspruch im Sinne des § 270 Abs. 3 HGB erheben; soweit diese anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
 (2) Die Bestimmungen der §§ 268 bis 270 HGB über die Prüfung des Jahresabschlusses (Konzernabschluß) sind für Kreditinstitute mit der Maßgabe anzuwenden, daß an die Stelle des Abschlußprüfers der Bankprüfer tritt. An den Beratungen der nach Gesetz und Satzung bestehenden Aufsichtsorgane über den Jahresabschluß haben die Bankprüfer als sachverständige Auskunftspersonen teilzunehmen.
@@ -1936,8 +1940,9 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 (5) Das Ergebnis dieser Prüfung ist in einen gesonderten bankaufsichtlichen Prüfungsbericht aufzunehmen. Dieser Bericht ist den Geschäftsleitern, den nach Gesetz oder Satzung bestehenden Aufsichtsorganen der Kreditinstitute gleichzeitig mit dem Prüfungsbericht über den Jahresabschluß so zeitgerecht zu übermitteln, daß die Vorlagefrist des § 44 Abs. 1 eingehalten werden kann.
 (6) Der Bankprüfer hat die Angaben gemäß § 44 Abs. 4 von Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten gemäß § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, zu prüfen. Die Prüfung hat zu umfassen:
 - 1. die Richtigkeit und Übereinstimmung mit dem Jahresabschluß (§ 44 Abs. 3);
-- 2. die Einhaltung der in den §§ 9 Abs. 7, 11 Abs. 5 sowie 13 Abs. 4 genannten Vorschriften.
-(7) Das Ergebnis der Prüfung ist in einen gesonderten bankaufsichtlichen Prüfungsbericht aufzunehmen. Dieser Bericht ist den Geschäftsleitern der Zweigstellen von Kreditinstituten (Finanzinstituten) aus Mitgliedstaaten in Österreich gleichzeitig mit dem Prüfungsbericht über den Jahresabschluß so zeitgerecht zu übermitteln, daß die Vorlagefristen des § 44 Abs. 3 bis 5 eingehalten werden können.
+- 2. die Einhaltung der in den §§ 9 Abs. 7, 11 Abs. 5 sowie 13 Abs. 4 genannten Vorschriften und die Einhaltung der §§ 10 bis 18 WAG.
+(6a) Bei Zweigstellen von Wertpapierfirmen gemäß § 9a ist die Einhaltung der §§ 10 bis 18 WAG zu prüfen und ein Bericht, bestehend aus Teil I Punkt 10 der Verordnung über den bankaufsichtlichen Prüfungsbericht, zu erstellen.
+(7) Das Ergebnis der Prüfung ist in einen gesonderten bankaufsichtlichen Prüfungsbericht aufzunehmen. Dieser Bericht ist den Geschäftsleitern der Zweigstellen von Kreditinstituten (Finanzinstituten) aus Mitgliedstaaten in Österreich gleichzeitig mit dem Prüfungsbericht über den Jahresabschluß so zeitgerecht zu übermitteln, daß die Vorlagefristen des § 44 Abs. 3 bis 5 eingehalten werden können. Der Bericht gemäß Abs. 6a über die Einhaltung der §§ 10 bis 18 WAG durch Wertpapierfirmen gemäß § 9a ist innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres der BWA zu übermitteln.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12055639","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -2026,13 +2031,13 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12055473","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 70","id":"NOR12056773","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 70. (1) Zur Erfüllung seiner Aufgaben nach § 69 Z 1 und 2 kann der Bundesminister für Finanzen unbeschadet der ihm auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen und durch die Bankprüfer und andere Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die zuständigen Prüfungs- und Revisionsverbände und durch sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen; die im § 62 genannten Ausschließungsgründe sind anzuwenden;
 - 2. von den Bankprüfern und von den zuständigen Prüfungs- und Revisionsverbänden Prüfungsberichte und Auskünfte einholen;
 - 3. eigene Prüfer mit der Prüfung von Kreditinstituten, deren Zweigniederlassungen und Repräsentanzen außerhalb Österreichs sowie von Unternehmen der Kreditinstitutsgruppe beauftragen oder der Oesterreichischen Nationalbank (§ 79 Abs. 4) diese Aufgabe in Einzelfällen übertragen; die Übertragung dieser Aufgabe an die Oesterreichische Nationalbank ist nur zulässig, wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist;
-- 4. zur Prüfung von Unternehmen der Kreditinstitutsgruppe sowie von Zweigstellen und Repräsentanzen in Mitgliedstaaten auch die zuständigen Behörden des Aufnahmemitgliedstaates um die Vornahme der Prüfung ersuchen, wenn dies gegenüber einer Prüfung gemäß Z 3 das Verfahren vereinfacht oder beschleunigt oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist; unter diesen Voraussetzungen ist auch die Teilnahme eigener Prüfer oder die Beauftragung der Oesterreichischen Nationalbank an einer von den zuständigen Behörden des Aufnahmemitgliedstaates durchgeführten Prüfung möglich.
+- 4. zur Prüfung von Unternehmen der Kreditinstitutsgruppe sowie von Zweigstellen und Repräsentanzen in Mitgliedstaaten und in solchen Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, auch die zuständigen Behörden des Aufnahmemitgliedstaates um die Vornahme der Prüfung ersuchen, wenn dies gegenüber einer Prüfung gemäß Z 3 das Verfahren vereinfacht oder beschleunigt oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist; unter diesen Voraussetzungen ist auch die Teilnahme eigener Prüfer oder die Beauftragung der Oesterreichischen Nationalbank an einer von den zuständigen Behörden des Aufnahmemitgliedstaates durchgeführten Prüfung zulässig.
 (2) Bei Gefahr für die Erfüllung der Verpflichtungen eines Kreditinstitutes gegenüber seinen Gläubigern, insbesondere für die Sicherheit der ihm anvertrauten Vermögenswerte, kann der Bundesminister für Finanzen zur Abwendung dieser Gefahr befristete Maßnahmen durch Bescheid anordnen die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Er kann durch Bescheid insbesondere
 - 1. Kapital- und Gewinnentnahmen sowie Kapital- und Gewinnausschüttungen ganz oder teilweise untersagen;
 - 2. eine fachkundige Aufsichtsperson (Regierungskommissär) bestellen, die dem Berufsstand der Rechtsanwälte oder der Wirtschaftstreuhänder angehört, und der alle Rechte des Abs. 1 Z 1 und 2 zustehen; die Aufsichtsperson hat
@@ -2047,22 +2052,22 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 4. einen Wirtschaftstreuhänder vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Bestellung eines Rechtsanwaltes oder Wirtschaftstreuhänders nach dem ersten Satz außer Kraft.
 (4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 2 bis 13 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, soweit nicht in erster Instanz der Landeshauptmann zuständig ist, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbanken- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat der Bundesminister für Finanzen
 - 1. dem Kreditinstitut unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist;
-- 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen;
+- 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen, es sei denn, daß dies nach Art und Schwere des Verstoßes unangemessen wäre, und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit des Kreditinstitutes nicht sicherstellen können.
 (5) Alle vom Bundesminister für Finanzen gemäß Abs. 2 angeordneten Maßnahmen ruhen für die Dauer eines Geschäftsaufsichtsverfahrens (XVII. Abschnitt).
 (6) Dem Regierungskommissär ist nach Beendigung seiner Tätigkeit von der Aufsichtsbehörde eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht.
 (7) Die dem Bund durch Maßnahmen nach Abs. 1 Z 1 und 2, Abs. 2 und 6 sowie § 70a Abs. 2 und 3 entstehenden Kosten sind vom betroffenen Kreditinstitut zu ersetzen.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR12055474","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 70a","id":"NOR12056774","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
-§ 70a. (1) Ist das Mutterunternehmen eines Kreditinstitutes ein gemischtes Unternehmen, so ist der Bundesminister für Finanzen unbeschadet der ihm auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute berechtigt, vom Kreditinstitut alle für die Aufsicht erforderlichen Auskünfte über das gemischte Unternehmen als Mutterunternehmen und seine Tochterunternehmen zu verlangen.
+§ 70a. (1) Ist das Mutterunternehmen eines Kreditinstitutes ein gemischtes Unternehmen, so ist der Bundesminister für Finanzen unbeschadet der ihm auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute berechtigt, vom Kreditinstitut alle für die Aufsicht erforderlichen Auskünfte über das gemischte Unternehmen als Mutterunternehmen und seine Tochterunternehmen zu verlangen. Diese Unternehmen haben dem Kreditinstitut alle Unterlagen zur Verfügung zu stellen und alle Auskünfte zu erteilen, damit das Kreditinstitut seiner Auskunftspflicht gegenüber dem Bundesminister für Finanzen nachkommen kann.
 (2) Unbeschadet der auf Grund anderer Bestimmungen dieses Bundesgesetzes bestehenden Befugnisse kann der Bundesminister für Finanzen gemäß § 70 Abs. 1 Z 3 alle gemäß Abs. 1 vom Kreditinstitut zu erteilenden Auskünfte durch eigene Prüfer oder im Wege der Oesterreichischen Nationalbank vor Ort einholen und erteilte Auskünfte nachprüfen; § 71 ist anzuwenden. Mit dieser Prüfung können auch die Bankprüfer, die zuständigen Prüfungs- und Revisionsverbände, Wirtschaftsprüfer oder sonstige vom gemischten Unternehmen unabhängige Sachverständige beauftragt werden.
 (3) Ist das gemischte Unternehmen oder eines seiner Tochterunternehmen ein Unternehmen der Vertragsversicherung mit Sitz im Inland, so ist die Prüfung im Sinne des Abs. 2 von der Versicherungsaufsichtsbehörde vorzunehmen.
 (4) Hat das gemischte Unternehmen oder eines seiner Tochterunternehmen seinen Sitz in einem anderen Mitgliedstaat, so hat das Bundesministerium für Finanzen die zuständigen Behörden des anderen Mitgliedstaates um die Prüfung im Sinne des Abs. 2 zu ersuchen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12055475","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 71","id":"NOR12056775","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 71. (1) Prüfungen gemäß § 70 Abs. 1 Z 3 und 4 sind dem betroffenen Kreditinstitut eine Woche vor Beginn der Prüfung, oder, wenn sonst der Zweck der Prüfung vereitelt werden könnte, mit Beginn der Prüfungshandlungen mitzuteilen. Bei Prüfungen von Zweigstellen und Repräsentanzen in Mitgliedstaaten ist spätestens gleichzeitig die zuständige Behörde des Aufnahmemitgliedstaates von der beabsichtigten Prüfung zu verständigen. Die Prüfungsorgane sind mit einem schriftlichen Prüfungsauftrag zu versehen und haben sich vor Beginn der Prüfung unaufgefordert auszuweisen sowie den Prüfungsauftrag vorzuweisen.
 (2) Die Kreditinstitute haben den Prüfungsorganen die für die Prüfung erforderlichen Unterlagen zur Verfügung zu stellen und ihnen Einsicht in die Bücher, Schriftstücke und Datenträger zu gewähren sowie Auskünfte zu erteilen. Sie haben den Prüfungsorganen innerhalb der üblichen Geschäfts- und Arbeitszeit jederzeit Zutritt zu den Geschäfts- und Arbeitsräumen zu gewähren.
@@ -2070,6 +2075,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 1. den Geschäftsleitern,
 - 2. Mitarbeitern, die von den Geschäftsleitern namhaft gemacht wurden, und
 - 3. von jeder im Unternehmen beschäftigten Person, sofern die zu prüfenden Umstände in den dieser übertragenen Aufgabenbereich fallen,
+- 4. sowie von den Bankprüfern
 verlangen.
 (4) Zur Durchführung der Prüfung sind den Prüfungsorganen vom Kreditinstitut geeignete Räumlichkeiten und Hilfsmittel zur Verfügung zu stellen. Sind Eintragungen oder Aufbewahrungen unter Verwendung von Datenträgern vorgenommen worden, so sind vom Kreditinstitut auf dessen Kosten innerhalb einer angemessenen Frist diejenigen Hilfsmittel zur Verfügung zu stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare dauerhafte Wiedergaben in der benötigten Anzahl beizubringen.
 (5) Die Prüfungsorgane haben bei Prüfungen gemäß § 70 Abs. 1 Z 3 darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
@@ -2084,7 +2090,7 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12055640","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 73","id":"NOR12056776","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen:
@@ -2099,7 +2105,8 @@ verlangen.
 - 9. jede mehr als einen Monat andauernde Nichteinhaltung von Maßstäben, die durch dieses Bundesgesetz gemäß den §§ 22 bis 27 und 29 sowie auf dessen Grundlage erlassener Verordnungen oder Bescheide vorgeschrieben sind;
 - 10. das Ausscheiden aus der Einlagensicherungseinrichtung;
 - 11. den oder die Verantwortlichen für die interne Revision sowie Änderungen in deren Person;
-- 12. das Absinken der anrechenbaren Eigenmittel durch Tilgungs- und Zinszahlungen auf das kurzfristige nachrangige Kapital unter 120 vH des Eigenmittelerfordernisses gemäß § 22 Abs. 1 Z 1 bis 4.
+- 12. das Absinken der anrechenbaren Eigenmittel durch Tilgungs- und Zinszahlungen auf das kurzfristige nachrangige Kapital unter 120 vH des Eigenmittelerfordernisses gemäß § 22 Abs. 1 Z 1 bis 4;
+- 13. das Ausscheiden aus dem Revisionsverband (dritter Abschnitt des Genossenschaftsrevisionsrechtsänderungsgesetzes 1997 - GenRevRÄG 1997, BGBl. I Nr. 127/1997), sofern das Kreditinstitut die Rechtsform einer Genossenschaft hat oder auf Grund einer Einbringung gemäß § 92 (§ 8a Kreditwesengesetz - KWG, BGBl. Nr. 63/1979) einem genossenschaftlichen Revisionsverband angehört.
 (2) Repräsentanzen haben binnen eines Monats dem Bundesminister für Finanzen anzuzeigen:
 - 1. Ihre Eröffnung,
 - 2. den oder die Leiter der Repräsentanz,
@@ -2130,13 +2137,13 @@ der Bundesminister für Finanzen hat den Rat und die Europäische Kommission reg
 (5) Der Bundesminister für Finanzen hat die Gliederung der Monatsausweise und Quartalsberichte durch Verordnung festzusetzen; bei Erlassung dieser Verordnung hat er auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen. Er ist ermächtigt, durch Verordnung auf die Übermittlung nach Abs. 1 und 2 zu verzichten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12056900","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 75","id":"NOR12056777","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Großkreditmeldung**
 § 75. (1) Jedes Kredit- und Finanzinstitut sowie jedes Unternehmen der Vertragsversicherung hat der Oesterreichischen Nationalbank zu melden:
 - 1. Namen und Anschrift der Kreditnehmer, denen sie im Sinne des § 1 Abs. 1 Z 3, 4, 8 und 16 und Abs. 2 Z 1 Kredite, Kreditrahmen oder Promessen von insgesamt mindestens fünf Millionen Schilling oder Schillinggegenwert eingeräumt haben; als Kredite im Sinne dieser Bestimmung gelten auch titrierte Forderungen und die besonderen außerbilanzmäßigen Finanzgeschäfte der Anlage 2 zu § 22; nicht jedoch die in § 22 Abs. 5 Z 6 lit. a genannten Geschäfte;
 - 2. die Höhe der eingeräumten Kredite, Kreditrahmen oder Promessen, ausgenommen die besonderen außerbilanzmäßigen Finanzgeschäfte;
-- 3. die Gruppe verbundener Kunden gemäß § 27 Abs. 4, der Kreditnehmer im Sinne von Abs. 1 angehören; hierbei können Tatbestände gemäß § 27 Abs. 4 Z 2 außer Betracht bleiben.
+- 3. die Gruppe verbundener Kunden gemäß § 27 Abs. 4 und 4a, der Kreditnehmer im Sinne von Z 1 angehören; hierbei können Gruppen gemäß § 27 Abs. 4 Z 1, bei denen das kreditgewährende Kreditinstitut die Konzernmutter ist, sowie Tatbestände gemäß § 27 Abs. 4 Z 2 außer Betracht bleiben.
 (2) Ausgenommen von der Meldepflicht gemäß Abs. 1 sind Kredite, Kreditrahmen und Promessen an den Bund und die Länder.
 (3) Die Oesterreichische Nationalbank hat den jederzeitigen Zugriff des Bundesministeriums für Finanzen auf die Daten gemäß Abs. 1 zu gewährleisten. Auf Anfrage
 - 1. eines Kredit- oder Finanzinstitutes,
@@ -2172,7 +2179,7 @@ Die Weiterleitung dieser Auskünfte kann auch über das Europäische Währungsin
 (9) Dem Staatskommissär und dessen Stellvertreter ist von der Aufsichtsbehörde eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht. Jedem Kreditinstitut, bei dem ein Staatskommissär und dessen Stellvertreter bestellt sind, ist ein von der Aufsichtsbehörde zu bestimmender und an sie zu entrichtender jährlicher Pauschalbetrag (Aufsichtsgebühr) vorzuschreiben. Die Aufsichtsgebühr hat in einem angemessenen Verhältnis zu den mit der Aufsicht verbundenen Aufwendungen zu stehen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12055642","since":"1997-07-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 77","id":"NOR12056778","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Internationale Zusammenarbeit und Datenverarbeitung**
 § 77. (1) Die Erteilung von amtlichen Auskünften durch den Bundesminister für Finanzen an ausländische Bankaufsichtsbehörden ist zulässig, wenn
@@ -2200,32 +2207,34 @@ Die Weiterleitung dieser Auskünfte kann auch über das Europäische Währungsin
 - 16. Großkreditevidenz und vergleichbare Einrichtungen im Ausland;
 - 17. Einlagensicherung;
 - 18. Maßnahmen gemäß § 70 Abs. 2, den Eintritt von Überschuldung oder Zahlungsunfähigkeit, Geschäftsaufsicht, Konkurs und Abwicklung;
-- 19. Meldungen, die von zuständigen Behörden von Mitgliedstaaten gemäß § 2 Z 5 im Rahmen der Zusammenarbeit gemäß den in Abs. 5 genannten Richtlinienbestimmungen eingelangt sind sowie
+- 19. Meldungen, die von zuständigen Behörden von Mitgliedstaaten gemäß § 2 Z 5 und von solchen Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, im Rahmen der Zusammenarbeit gemäß den in Abs. 5 genannten Richtlinienbestimmungen oder Abkommen eingelangt sind sowie
 - 20. Auskünfte, die gemäß Abs. 2 oder gemäß einer zwischenstaatlichen Vereinbarung gemäß § 77a erteilt wurden.
-(5) Die Erteilung von Auskünften und die Übermittlung von Unterlagen einschließlich der Weiterleitung von Daten gemäß Abs. 4 ist im Rahmen der Amtshilfe zulässig sowie an zuständige Behörden von Mitgliedstaaten gemäß § 2 Z 5, soweit dies für die Erfüllung ihrer Aufgaben gemäß Art. 7 Abs. 1 der Richtlinie 77/780/EWG, Art. 12 Abs. 2 der Richtlinie 77/780/EWG in der Fassung der Richtlinie 89/646/EWG und Art. 7 der Richtlinie 92/30/EWG, jeweils in der Fassung der Richtlinie 95/26/EG, erforderlich ist. Der Bundesminister für Finanzen darf jedoch Informationen gemäß Abs. 4 Z 19 nur weiterleiten, wenn dies von der zuständigen Behörde, die die betreffende Information übermittelt hat, ausdrücklich gestattet wurde.
-(6) Wird der Bundesminister für Finanzen von einer zuständigen Behörde eines Mitgliedstaates in Anwendung der Richtlinie 92/30/EWG ersucht, dieser Behörde vorliegende Informationen über
+(5) Die Erteilung von Auskünften und die Übermittlung von Unterlagen einschließlich der Weiterleitung von Daten gemäß Abs. 4 ist im Rahmen der Amtshilfe zulässig sowie an zuständige Behörden von Mitgliedstaaten gemäß § 2 Z 5 und von Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, soweit dies für die Erfüllung ihrer Aufgaben gemäß Art. 7 Abs. 1 der Richtlinie 77/780/EWG, Art. 12 Abs. 2 der Richtlinie 77/780/EWG in der Fassung der Richtlinie 89/646/EWG und Art. 7 der Richtlinie 92/30/EWG, jeweils in der Fassung der Richtlinie 95/26/EG, erforderlich ist. Der Bundesminister für Finanzen darf jedoch Informationen gemäß Abs. 4 Z 19 nur weiterleiten, wenn dies von der zuständigen Behörde, die die betreffende Information übermittelt hat, ausdrücklich gestattet wurde.
+(6) Wird der Bundesminister für Finanzen von einer zuständigen Behörde eines Mitgliedstaates oder eines Drittlandes, mit dem der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, auf Grund der Richtlinie 92/30/EWG oder auf Grund eines solchen Abkommens ersucht, dieser Behörde vorliegende Informationen über
 - 1. ein Kreditinstitut,
 - 2. eine Finanz-Holdinggesellschaft,
 - 3. ein Finanzinstitut,
 - 4. eine Wertpapierfirma,
 - 5. ein Unternehmen mit bankbezogenen Hilfsdiensten,
 - 6. ein gemischtes Unternehmen oder
-- 7. ein Tochterunternehmen der in Z 1 bis 6 genannten Unternehmen
-jeweils mit Sitz im Inland nachzuprüfen, so ist er ermächtigt, die Durchführung der Prüfung durch die zuständige Behörde des Mitgliedstaates zu gestatten, diese Prüfung selbst durchzuführen, andere Behörden in Anwendung des § 72 Abs. 1 im Wege der Amtshilfe darum zu ersuchen oder die Prüfung der Oesterreichischen Nationalbank bei Vorliegen der Voraussetzungen des § 70 Abs. 1 Z 3 zu übertragen.
-§ 71 ist anzuwenden. Ferner können Wirtschaftsprüfer, der Bankprüfer, die zuständigen Prüfungs- und Revisionsverbände oder sonstige vom zu prüfenden Unternehmen unabhängige Sachverständige mit der Prüfung beauftragt werden.
-(7) Falls die zuständigen Behörden des Mitgliedstaates, in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidierter Basis nicht selbst durchführen, können amtliche Auskünfte auch dann erteilt werden und Abkommen nach § 77a geschlossen werden, wenn Informationen an die Behörden weitergeleitet werden, die die Beaufsichtigung auf konsolidierter Basis selbst durchführen. Die Weitergabe solcher Informationen sowie gemäß § 77a Abs. 2 Z 3 ist jedoch nur zulässig, wenn sie ausschließlich Zwecken der konsolidierten Aufsicht dient, und ein der Amtsverschwiegenheit vergleichbarer Geheimnisschutz besteht.
+- 7. ein Tochterunternehmen der in Z 1 bis 6 genannten Unternehmen,
+jeweils mit Sitz im Inland, nachzuprüfen, so ist er ermächtigt, die Durchführung der Prüfung durch die zuständige Behörde des Mitgliedstaates oder des Drittlandes, mit dem der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, zu gestatten, diese Prüfung selbst durchzuführen, andere Behörden in Anwendung des § 72 Abs. 1 im Wege der Amtshilfe darum zu ersuchen oder die Prüfung der Oesterreichischen Nationalbank bei Vorliegen der Voraussetzungen des § 70 Abs. 1 Z 3 zu übertragen. § 71 ist anzuwenden. Ferner können Wirtschaftsprüfer, der Bankprüfer, die zuständigen Prüfungs- und Revisionsverbände oder sonstige vom zu prüfenden Unternehmen unabhängige Sachverständige mit der Prüfung beauftragt werden.
+(7) Falls die zuständigen Behörden
+- 1. des Mitgliedstaates oder
+- 2. des Drittlandes, mit dem der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat,
+in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidierter Basis nicht selbst durchführen, können amtliche Auskünfte auch dann erteilt werden und Abkommen nach § 77a geschlossen werden, wenn Informationen an die Behörden weitergeleitet werden, die die Beaufsichtigung auf konsolidierter Basis selbst durchführen. Die Weitergabe solcher Informationen sowie gemäß § 77a Abs. 2 Z 3 ist jedoch nur zulässig, wenn sie ausschließlich Zwecken der konsolidierten Aufsicht dient, und ein der Amtsverschwiegenheit vergleichbarer Geheimnisschutz besteht.
 (8) Die dem Bund durch Prüfungen gemäß Abs. 6 entstehenden Kosten sind vom geprüften Unternehmen zu ersetzen.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR12055481","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 77a","id":"NOR12056779","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 77a. (1) Es können folgende Abkommen zur Überwachung und Beaufsichtigung der Kreditinstitute geschlossen werden:
 - 1. Abkommen mit anderen Mitgliedstaaten;
 - 2. Abkommen mit Drittländern auf Basis eines Abkommens, das der Rat der Europäischen Union nach Vorschlag der Europäischen Kommission in Anwendung des Art. 8 der Richtlinie 92/30/EWG mit Drittländern geschlossen hat; der Bundesminister für Finanzen kann ferner bei der Europäischen Kommission beantragen, daß diese Verhandlungen für den Abschluß eines Abkommens im Sinne des ersten Halbsatzes in die Wege leitet.
-(2) In den Abkommen gemäß Abs. 1 ist insbesondere zu regeln:
-- 1. Die Zusammenarbeit des Bundesministers für Finanzen mit den zuständigen Behörden der Mitgliedstaaten hinsichtlich des in Art. 7 Abs. 1 der Richtlinie 77/780/EWG, in Art. 12 Abs. 2 der Richtlinie 77/780/EWG in der Fassung der Richtlinie 89/646/EWG und in Art. 7 der Richtlinie 92/30/EWG genannten Informationsaustausches;
-- 2. der Erhalt der Informationen des Bundesministers für Finanzen und der zuständigen Behörden der Mitgliedstaaten, die erforderlich sind, um Kreditinstitute oder Finanz-Holdinggesellschaften, die in einem Mitgliedstaat niedergelassen sind und in einem Drittland eine Tochtergesellschaft in Form eines Kredit- oder Finanzinstitutes haben oder an solchen Kredit- und Finanzinstituten eine Beteiligung halten, auf der Basis der konsolidierten Finanzlage zu beaufsichtigen;
-- 3. die Information der zuständigen Behörden von Drittländern, die erforderlich ist, um Mutterunternehmen mit Sitz in diesem Drittland zu beaufsichtigen, die in einem oder mehreren Mitgliedstaaten eine Tochtergesellschaft in Form eines Kredit- oder Finanzinstitutes haben oder Beteiligungen an solchen Kredit- und Finanzinstituten halten.
+(2) In den Abkommen nach Abs. 1 ist insbesondere zu regeln:
+- 1. Die Zusammenarbeit des Bundesministers für Finanzen mit den zuständigen Behörden der Mitgliedstaaten oder jener Drittländer, mit denen der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, hinsichtlich des in Art. 7 Abs. 1 der Richtlinie 77/780/EWG, in Art. 12 Abs. 2 der Richtlinie 77/780/EWG in der Fassung der Richtlinie 89/646/EWG und in Art. 7 der Richtlinie 92/30/EWG, jeweils in der Fassung der Richtlinie 95/26/EG, genannten Informationsaustausches;
+- 2. der Erhalt der Informationen des Bundesministers für Finanzen und der zuständigen Behörden der Mitgliedstaaten oder jener Drittländer, mit denen der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, die erforderlich sind, um Kreditinstitute oder Finanz-Holdinggesellschaften, die in einem Mitgliedstaat oder in einem Drittland, mit dem der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, niedergelassen sind und in einem sonstigen Drittland eine Tochtergesellschaft in Form eines Kredit- oder Finanzinstituts haben oder an solchen Kredit- und Finanzinstituten eine Beteiligung halten, auf der Basis der konsolidierten Finanzlage zu beaufsichtigen;
+- 3. die Information der zuständigen Behörden von Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, die erforderlich ist, um Mutterunternehmen mit Sitz in diesen Drittländern zu beaufsichtigen, die in einem oder mehreren Mitgliedstaaten eine Tochtergesellschaft in Form eines Kredit- oder Finanzinstitutes haben oder Beteiligungen an solchen Kredit- und Finanzinstituten halten.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12052447","since":"1994-01-01"} -->
@@ -2246,7 +2255,7 @@ für den Zahlungsverkehr mit ihrer Kundschaft vorübergehend geschlossen werden 
 Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem Kontoinhaber strittig sind, kann die Verordnung festlegen, daß der Beweis über das Nichtvorliegen dieser Voraussetzungen vom Kontoinhaber zu erbringen ist, soweit Umstände im Bereich des Kontoinhabers betroffen sind und deshalb die entsprechenden Aufklärungen dem Kreditinstitut nicht zugemutet werden können.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12055482","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 79","id":"NOR12056780","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und ihm auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
@@ -2255,7 +2264,7 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 - 1. Daten gemäß Abs. 2;
 - 2. bankenaufsichtsrelevante Daten auf Grund von Meldungen gemäß § 44 NBG;
 - 3. bankenaufsichtsrelevante Daten in anonymisierter Form auf Grund von Meldungen nach dem Devisengesetz.
-(4) Die Oesterreichische Nationalbank hat ihr übertragene Prüfungen gemäß § 70 Abs. 1 Z 3 in eigener Verantwortung und im eigenen Namen durchzuführen und die Ergebnisse der Prüfungen dem Bundesminister unverzüglich mitzuteilen; weiters hat sie Stellungnahmen des betroffenen Kreditinstitutes unverzüglich dem Bundesminister für Finanzen zu übermitteln.
+(4) Die Oesterreichische Nationalbank hat ihr übertragene Prüfungen gemäß § 70 Abs. 1 Z 3 in eigener Verantwortung und im eigenen Namen durchzuführen und die Ergebnisse der Prüfungen dem Bundesminister unverzüglich mitzuteilen; weiters hat sie Stellungnahmen des betroffenen Kreditinstitutes unverzüglich dem Bundesminister für Finanzen zu übermitteln. Sie ist ermächtigt, dem Bankprüfer des betreffenden Kreditinstituts die erforderlichen Auskünfte über das Ergebnis von ihr durchgeführter Prüfungen zu erteilen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12052449","since":"1994-01-01"} -->
@@ -2370,7 +2379,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen oder vom zuständigen Landeshauptmann zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12055643","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 93","id":"NOR12056781","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **XIX. Einlagensicherung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen, haben der Einlagensicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Einlagensicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2; § 7 Abs. 2 ist anzuwenden.
@@ -2383,7 +2392,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 - 2. über ein Mitgliedsinstitut die Geschäftsaufsicht angeordnet wird (§ 83),
 - 3. hinsichtlich der gesicherten Einlagen eines Mitgliedsinstitutes eine Zahlungseinstellung behördlich verfügt wird oder
 - 4. die zuständigen Behörden des Herkunftmitgliedstaates eines ergänzend freiwillig angeschlossenen Kreditinstitutes (Abs. 7) die im Anhang II zur Richtlinie 94/19/EG vorgesehene Erklärung über die Nichtverfügbarkeit der Einlagen abgegeben haben,
-die Einlagen bis zu einem Höchstbetrag von 260 000 S oder Gegenwert in fremder Währung pro Einleger auf dessen Verlangen und nach Legitimierung innerhalb von drei Monaten ausbezahlt werden; Mehrfachauszahlungen sind nur dann zulässig, wenn gesicherte Einlagen auf legitimierte Gemeinschaftskonten vorliegen oder wenn die aus einem legitimierten Konto berechtigten Einleger ihren Anspruch nachweisen. Liegen auf einem Anderkonto Einlagen für Rechnung anderer Personen vor, so ist die Auszahlung nach den für Mehrfachauszahlungen geltenden Regeln zu gewährleisten. Soziale Härtefälle sowie Kleineinlagen auf legitimierten Konten bis zu einer Höhe von 26 000 S sind zeitlich bevorzugt zu behandeln. Ist ein Strafverfahren im Sinne des Abs. 5 Z 3 anhängig oder wurde die Behörde (§ 6 SPG) gemäß § 41 Abs. 1 in Kenntnis gesetzt, so ist die Auszahlung bis zum rechtskräftigen Abschluß des Strafverfahrens oder bis zur Erklärung der Behörde (§ 6 SPG), daß kein Anlaß zur weiteren Verfolgung besteht, auszusetzen; die Behörde (§ 6 SPG) hat diese Erklärung bei Klärung des Sachverhaltes unverzüglich gegenüber der betroffenen Einlagensicherungseinrichtung abzugeben. Der Einlagensicherungseinrichtung stehen Rückgriffsansprüche gegen das betroffene Kreditinstitut in Höhe der geleisteten Beträge und der nachgewiesenen Kosten zu. Tritt einer der in Z 2 bis 4 genannten Fälle ein, so ist das Kreditinstitut verpflichtet, der Einlagensicherungseinrichtung alle für deren Tätigwerden notwendigen Informationen zu geben, Unterlagen und Personal zur Verfügung zu stellen und den erforderlichen Zugang zu EDV-Anlagen zu ermöglichen. Im Fall der Z 1 trifft diese Verpflichtung den Masseverwalter. Die betreffende Einlagensicherungseinrichtung hat dem Bundesminister für Finanzen unverzüglich anzuzeigen, wenn ein Mitgliedskreditinstitut seinen Verpflichtungen, die sich aus diesem Bundesgesetz ihr gegenüber ergeben, nicht nachkommt.
+die Einlagen bis zu einem Höchstbetrag von 20 000 Euro oder Gegenwert in fremder Währung pro Einleger auf dessen Verlangen und nach Legitimierung innerhalb von drei Monaten ausbezahlt werden; Mehrfachauszahlungen sind nur dann zulässig, wenn gesicherte Einlagen auf legitimierte Gemeinschaftskonten vorliegen oder wenn die aus einem legitimierten Konto berechtigten Einleger ihren Anspruch nachweisen. Liegen auf einem Anderkonto Einlagen für Rechnung anderer Personen vor, so ist die Auszahlung nach den für Mehrfachauszahlungen geltenden Regeln zu gewährleisten. Soziale Härtefälle sowie Kleineinlagen auf legitimierten Konten bis zu einer Höhe von 2 000 Euro sind zeitlich bevorzugt zu behandeln. Ist ein Strafverfahren im Sinne des Abs. 5 Z 3 anhängig oder wurde die Behörde (§ 6 SPG) gemäß § 41 Abs. 1 in Kenntnis gesetzt, so ist die Auszahlung bis zum rechtskräftigen Abschluß des Strafverfahrens oder bis zur Erklärung der Behörde (§ 6 SPG), daß kein Anlaß zur weiteren Verfolgung besteht, auszusetzen; die Behörde (§ 6 SPG) hat diese Erklärung bei Klärung des Sachverhaltes unverzüglich gegenüber der betroffenen Einlagensicherungseinrichtung abzugeben. Der Einlagensicherungseinrichtung stehen Rückgriffsansprüche gegen das betroffene Kreditinstitut in Höhe der geleisteten Beträge und der nachgewiesenen Kosten zu. Tritt einer der in Z 2 bis 4 genannten Fälle ein, so ist das Kreditinstitut verpflichtet, der Einlagensicherungseinrichtung alle für deren Tätigwerden notwendigen Informationen zu geben, Unterlagen und Personal zur Verfügung zu stellen und den erforderlichen Zugang zu EDV-Anlagen zu ermöglichen. Im Fall der Z 1 trifft diese Verpflichtung den Masseverwalter. Die betreffende Einlagensicherungseinrichtung hat dem Bundesminister für Finanzen unverzüglich anzuzeigen, wenn ein Mitgliedskreditinstitut seinen Verpflichtungen, die sich aus diesem Bundesgesetz ihr gegenüber ergeben, nicht nachkommt.
 (4) Für Einlagen von Einlegern, die keine natürlichen Personen sind, ist die Leistungspflicht der Einlagensicherungseinrichtung unbeschadet des in Abs. 3 genannten Höchstbetrages mit 90 vH der gesicherten Einlage begrenzt. Einlagen auf einem Konto, über das zwei oder mehr Personen als Gesellschafter einer offenen Handelsgesellschaft, einer Kommanditgesellschaft, einer Erwerbsgesellschaft, einer Gesellschaft bürgerlichen Rechts oder einer dieser Gesellschaftsformen entsprechenden Gesellschaft nach dem Recht eines Mitgliedstaates oder eines Drittlandes verfügen können, werden bei der Berechnung der Obergrenze des Abs. 3 und bei der Anwendung der Grenze von 90 vH zusammengefaßt und als Einlage eines Einlegers behandelt. Die Einlagensicherungseinrichtung ist berechtigt, Einlagenforderungen mit Forderungen des Kreditinstitutes aufzurechnen. § 19 Abs. 2 KO ist in allen Fällen der Auszahlung gesicherter Einlagen anzuwenden.
 (5) Folgende Einlagen sind von der Sicherung durch die Einlagensicherungseinrichtung ausgeschlossen:
 - 1. Einlagen, die andere Kredit- oder Finanzinstitute im eigenen Namen und auf eigene Rechnung getätigt haben,
@@ -2401,7 +2410,7 @@ die Einlagen bis zu einem Höchstbetrag von 260 000 S oder Gegenwert in fremder 
 - 8. Einlagen anderer Gesellschaften, die verbundene Unternehmen (§ 244 HGB) des betroffenen Kreditinstitutes sind,
 - 9. Einlagen, für die der Einleger vom Kreditinstitut auf individueller Basis Zinssätze oder andere finanzielle Vorteile erhalten hat, die zu einer Verschlechterung der finanziellen Lage des Kreditinstitutes beigetragen haben,
 - 10. Schuldverschreibungen des Kreditinstitutes und Verbindlichkeiten aus eigenen Akzepten und Solawechseln,
-- 11. Einlagen, die nicht auf Schilling, Landeswährung eines Mitgliedstaates oder auf ECU lauten, sowie
+- 11. Einlagen, die nicht auf Euro, Schilling, Landeswährung eines Mitgliedstaates oder auf ECU lauten, sowie
 - 12. Einlagen von Unternehmen, die die Voraussetzungen für große Kapitalgesellschaften im Sinne des § 221 Abs. 3 HGB erfüllen.
 (6) Nach den Abs. 1 bis 5 sind auch jene Einlagen gesichert, die ein Kreditinstitut gemäß § 10 in einem Mitgliedstaat oder in einer Zweigstelle in einem Drittland entgegennimmt. Bezüglich der von einer Zweigstelle in einem Mitgliedstaat entgegengenommenen Einlagen ist die Leistungsverpflichtung der Einlagensicherungseinrichtung zusätzlich dadurch begrenzt, daß sie nicht höher sein darf, als es die Leistung des Einlagensicherungssystems dieses Mitgliedstaates wäre. Gewährleistet die Einlagensicherungseinrichtung in diesem Mitgliedstaat höhere oder weitergehende Sicherung von Einlagen als die Bestimmungen der Abs. 1 bis 5, so gilt für die von der österreichischen Einlagensicherungseinrichtung zu leistende Entschädigung ausschließlich die Regelung dieses Bundesgesetzes.
 (7) Kreditinstitute gemäß § 9 Abs. 1, die in Österreich über eine Zweigstelle sicherungspflichtige Einlagen entgegennehmen, sind, sofern sie in ihrem Heimatland einer Einlagensicherungseinrichtung im Sinne der Richtlinie 94/19/EG angehören, berechtigt, sich der Einlagensicherungseinrichtung jenes Fachverbandes ergänzend zu der Einlagensicherungseinrichtung ihres Heimatlandes anzuschließen, dem sie ihrer Rechtsform nach angehören würden, wenn sie ein österreichisches Kreditinstitut wären; sind sie auf Grund dessen keinem Fachverband zuordenbar, so können sie sich jenem Fachverband anschließen, dessen Mitglieder in ihrer Rechtsform dem betreffenden Kreditinstitut am ähnlichsten sind. Dieser ergänzende Anschluß gilt nur bezüglich der in Österreich entgegengenommenen Einlagen und nur insoweit, als die Abs. 1 bis 5 eine höhere oder weitergehende Sicherung von Einlagen gewährleisten als das Einlagensicherungssystem des Herkunftmitgliedstaates des Kreditinstitutes. Die Einlagensicherungseinrichtung hat die freiwillig ergänzend angeschlossenen Kreditinstitute (§ 9 Abs. 1) zu verpflichten, für den Fall einer Auszahlung gesicherter Einlagen unverzüglich anteilsmäßige Beiträge zu leisten. Bei der Festsetzung der anteilsmäßigen Beiträge ist § 93a sinngemäß anzuwenden. Hierbei darf das freiwillig ergänzend angeschlossene Kreditinstitut nicht schlechter gestellt werden als ein österreichisches Kreditinstitut. Hat ein ergänzend freiwillig angeschlossenes Kreditinstitut mehrere Zweigstellen in Österreich, so sind diese bei der Berechnung der Einlagen gemäß Abs. 2 und bei der Berechnung der Beitragsleistung gemäß § 93a als eine Zweigstelle zu betrachten.
@@ -2506,7 +2515,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 500 000 S zu bestrafen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12055647","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 99","id":"NOR12056782","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 99. Wer
 - 1. es als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes unterläßt, dem Bundesminister für Finanzen die Angaben gemäß § 12 Abs. 3 oder die Anzeige gemäß § 12 Abs. 5 zu übermitteln;
@@ -2515,6 +2524,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 4. beabsichtigt, seine qualifizierte Beteiligung an einem Kreditinstitut derart zu erhöhen, daß die Grenzen von 20 vH, 33 vH oder 50 vH der Stimmrechte oder des Kapitals erreicht oder überschritten werden, oder daß das Kreditinstitut sein Tochterunternehmen wird, und es unterläßt, dies dem Bundesminister für Finanzen zuvor schriftlich gemäß § 20 Abs. 2 anzuzeigen;
 - 5. beabsichtigt, seine qualifizierte Beteiligung an einem Kreditinstitut aufzugeben oder die in § 20 Abs. 2 genannten Grenzen für Beteiligungen an einem Kreditinstitut zu unterschreiten und es unterläßt, dies dem Bundesminister für Finanzen zuvor schriftlich gemäß § 20 Abs. 4 anzuzeigen;
 - 6. als Verantwortlicher (§ 9 VStG) eines nachgeordneten Instituts oder einer übergeordneten Finanz-Holdinggesellschaft dem übergeordneten Kreditinstitut nicht alle für die Konsolidierung erforderlichen Auskünfte gemäß § 30 Abs. 7 erteilt;
+- 6a. als Verantwortlicher (§ 9 VStG) eines gemischten Unternehmens oder dessen Tochterunternehmens dem Kreditinstitut nicht alle Auskünfte gemäß § 70a Abs. 1 erteilt;
 - 7. ohne hiezu berechtigt zu sein die Bezeichnung „Sparbuch“, „Sparbrief“ oder „Sparkassenbuch“ entgegen § 31 Abs. 2 führt;
 - 8. als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes die Pflichten der §§ 40 und 41 Abs. 1 bis 4 verletzt;
 - 9. als Treuhänder nicht seiner Offenlegungsverpflichtung gemäß § 40 Abs. 2 oder § 103 Z 24 nachkommt;
@@ -2553,7 +2563,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (2) Der Täter ist im Falle des Abs. 1 nur auf Antrag des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12052475","since":"1994-01-01"} -->
+<!-- {"label":"§ 102","id":"NOR12056784","since":"1999-01-01"} -->
 
 **XXIII. Umwandlung von Partizipationskapital**
 § 102. (1) Berechtigten aus Partizipationskapital (§ 23 Abs. 4) einer Aktiengesellschaft kann das Recht eingeräumt werden, ihr Partizipationskapital gegen Aktien umzutauschen. Die §§ 146, 149 Abs. 2, 153 und 160 AktG sowie die §§ 2 Abs. 3 bis 5 und 3 Abs. 1 des Kapitalberichtigungsgesetzes sind anzuwenden. Im Beschluß ist festzusetzen:
@@ -2569,7 +2579,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) Hinsichtlich der Prospektpflicht für die Umtauschaktien sind § 3 Abs. 1 Z 7 und 8 und Abs. 2 KMG sowie § 75 Abs. 2 Z 2 BörseG anzuwenden.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12056902","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 103","id":"NOR12056785","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -2602,11 +2612,18 @@ Für Zweigstellen von Finanzinstituten aus Mitgliedstaaten, die zum Zeitpunkt de
 Für Kreditinstitute, die zum 1. Jänner 1997 als Freie Makler von der Wiener Börsekammer gemäß § 57 BörseG bestellt waren, gilt für die Dauer ihrer Bestellung als Freie Makler:
 Erreichen die Eigenmittel dieser Kreditinstitute nicht den für das Anfangskapital festgesetzten Betrag, so darf der ab dem 1. Jänner 1997 erreichte Eigenmittelhöchstbetrag so lange nicht unterschritten werden, bis der für das Anfangskapital geforderte Betrag erreicht ist. Die Bestimmungen der Z 9 lit. b und c über den Wechsel der Kontrolle über das Kreditinstitut und über den Zusammenschluß von Kreditinstituten sind anzuwenden.
 - 10. (zu § 22 Abs. 3)
-  - a) Bis zum 1. Jänner 2001 können Geldforderungen, die durch Pfandbriefe und Kommunalschuldverschreibungen nach den Bestimmungen des Pfandbriefgesetzes 1927, dRGBl. I S 492, und des Hypothekenbankgesetzes idF dRGBl. I S 1574/1938 refinanziert sind und zum Zwecke der Wertpapierdeckung dienen, mit 50 vH gewichtet werden.
-  - b) Vor dem 1. Jänner 1998 begebene Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen, die nach den Bestimmungen des Pfandbriefgesetzes 1927, dRGBl. I S 492, des Hypothekenbankgesetzes idF dRGBl. I S 1574/1938 sowie des Gesetzes vom 27. Dezember 1905 (RGBl. Nr. 213) betreffend fundierte Bankschuldverschreibungen emittiert wurden, sind mit 10 vH zu gewichten.
-  - c) Aktivposten aus Immobilien-Leasinggeschäften, die vor dem 1. Jänner 2001 abgeschlossen werden, sind mit 50 vH zu gewichten, wenn das Leasingobjekt im Inland gelegen ist, gewerblich genutzt wird und der Leasinggeber uneingeschränkt Eigentümer des Leasingobjekts bleibt, bis der Leasingnehmer seine Kaufoption ausübt.
+  - a) Geldforderungen, die durch Pfandbriefe und Kommunalschuldverschreibungen nach den Bestimmungen des Pfandbriefgesetzes 1927, dRGBl. I S 492, und des Hypothekenbankgesetzes idF dRGBl. I S 1574/1938 refinanziert sind und zum Zwecke der Wertpapierdeckung dienen, können mit 50 vH gewichtet werden.
+  - b) Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen, die nach den Bestimmungen des Pfandbriefgesetzes 1927, dRGBl. I S 492, des Hypothekenbankgesetzes idF dRGBl. I S 1574/1938 sowie des Gesetzes vom 27. Dezember 1905 (RGBl. Nr. 213) betreffend fundierte Bankschuldverschreibungen emittiert wurden, sind mit 10 vH zu gewichten.
+  - c) Aktivposten aus Immobilien-Leasinggeschäften sind mit 50 vH zu gewichten, wenn das Leasingobjekt im Inland gelegen ist, gewerblich genutzt wird und der Leasinggeber uneingeschränkt Eigentümer des Leasingobjekts bleibt, bis der Leasingnehmer seine Kaufoption ausübt.
   - d) Kreditinstitute gemäß § 3 Abs. 1 Z 4 können Forderungen an gesetzlich anerkannte Religionsgemeinschaften und diesen nahestehende Institutionen mit 0 vH gewichten, soweit die Forderungen durch vor dem 1. Jänner 1993 begebene Schuldverschreibungen refinanziert sind.
   - e) Kreditinstitute gemäß § 3 Abs. 2 Z 6 können Forderungen an Kreditinstitute desselben Sektors mit 0 vH gewichten, soweit diese durch vor dem 1. Jänner 1993 begebene Schuldverschreibungen refinanziert sind.
+  - f) Darlehen, die in vollem Umfang durch Hypotheken auf Büroräume oder vielseitig nutzbare Geschäftsräume im Hoheitsgebiet eines Mitgliedstaats gesichert sind, der die Gewichtung mit 50 vH erlaubt, können nach Maßgabe der folgenden Bestimmungen mit 50 vH gewichtet werden. Hierbei wird mit einem Risiko von 50 vH der Teil des Darlehens gewichtet, der die nach sublit. aa oder bb berechnete Obergrenze nicht überschreitet. Mit 100 vH wird der Teil des Darlehens gewichtet, der diese Obergrenzen überschreitet. Die Immobilie muß entweder vom Eigentümer genutzt werden oder vermietet sein.
+    - aa) Obergrenze 50 vH des Marktwerts der betreffenden Immobilie:
+Der Marktwert der Immobilie muß von zwei unabhängigen Schätzern berechnet werden, die zum Zeitpunkt der Darlehensgewährung voneinander unabhängige Bewertungen vornehmen. Dem Darlehen ist die niedrigere der beiden Schätzungen zugrunde zu legen. Die Immobilie wird mindestens einmal jährlich von einem Schätzer erneut geschätzt. Im Falle von Darlehen, die eine Million Euro und 5 vH der Eigenmittel des Kreditinstituts nicht überschreiten, wird die Immobilie mindestens alle drei Jahre von einem Schätzer einer erneuten Schätzung unterzogen.
+    - bb) Obergrenze 50 vH des Marktwerts der Immobilie oder 60 vH des Beleihungswertes - je nachdem, welcher Wert niedriger ist - in den Mitgliedstaaten, deren Rechts- oder Verwaltungsvorschriften strenge Kriterien für die Bewertung des Beleihungswertes enthalten:
+Als Beleihungswert gilt der Wert der Immobilie, der von einem Schätzer ermittelt wird, welcher eine sorgfältige Schätzung der künftigen Marktgängigkeit der Immobilie unter Berücksichtigung ihrer langfristig unveränderlichen Merkmale, der normalen und örtlichen Marktbedingungen, ihrer derzeitigen Nutzung sowie angemessener Alternativnutzungen vornimmt. In die Schätzung des Beleihungswertes dürfen keine spekulativen Gesichtspunkte einfließen. Der Beleihungswert ist in transparenter und eindeutiger Weise zu belegen.
+Der Beleihungswert und insbesondere die zugrundeliegenden Annahmen über die Entwicklung des betreffenden Marktes sind mindestens alle drei Jahre oder dann, wenn der Marktwert um mehr als 10 vH sinkt, neu zu schätzen bzw. zu bewerten.
+In den Fällen der sublit. aa und bb gilt als Marktwert der Preis, zu dem die Immobilie im Rahmen eines privaten Vertrags zwischen einem verkaufsbereiten Verkäufer und einem unabhängigen Käufer zum Zeitpunkt der Schätzung verkauft werden könnte, wobei die Annahme zugrunde gelegt wird, daß die Immobilie öffentlich auf dem Markt angeboten wird, daß die Marktbedingungen eine ordnungsgemäße Veräußerung ermöglichen und daß für die Aushandlung des Verkaufs ein im Hinblick auf die Art der Immobilie normaler Zeitraum zur Verfügung steht. Zum 1. Jänner 1999 ausstehende Darlehen können mit einem Risiko von 50 vH gewichtet werden, sofern die in diesem Absatz genannten Voraussetzungen erfüllt sind. In diesem Fall ist die Immobilie spätestens drei Jahre nach dem Zeitpunkt der Umsetzung der Richtlinie nach den vorstehend festgelegten Bewertungskriterien zu schätzen.
 - 11. (zu § 22 Abs. 4)
 Bei Solidarbürgschaften für Emissionen von Kreditinstituten, die vor dem 1. Jänner 1993 begeben worden sind, gilt der institutsinterne Anteil als außerbilanzmäßiges Geschäft mit hohem Kreditrisiko, darüber hinausgehende Solidarbürgschaften sind ein niedriges Kreditrisiko.
 - 11a. (zu § 22b Abs. 4)
@@ -2642,11 +2659,8 @@ ab 1. Jänner 1999: 100 vH
 Der aktivseitige Unterschiedsbetrag aus der Zusammenfassung von Eigenkapital und Beteiligungen im Sinne des § 254 HGB ist für Kredit- und Finanzinstitute, die gemäß § 12a Abs. 1 KWG in der Fassung des Bundesgesetzes BGBl. Nr. 325/1986 nicht Teil der Bankengruppe waren, für die Dauer von längstens zehn Jahren, beginnend mit dem ersten Bilanzstichtag nach dem 1. Jänner 1994, gleichmäßig mit einem jährlich um ein Zehntel abnehmenden Betrag wie eine Beteiligung an einem gruppenfremden Institut anzusehen; § 23 Abs. 13 ist hierauf nicht anzuwenden.
 - 17. (zu § 25)
 Bis zum 31. Dezember 1996 sind Ursprungslaufzeiten maßgeblich.
-- 18. (zu den §§ 25, 26 und 26a)
-Auf
-  - a) Kreditinstitute mit Sitz in österreichischen Zollausschlußgebieten und
-  - b) vor dem 1. Jänner 1992 errichtete Zweigstellen österreichischer Kreditinstitute in den österreichischen Zollausschlußgebieten, deren Hauptniederlassung außerhalb dieser Zollausschlußgebiete liegt,
-sind die §§ 25 Abs. 4 bis 14, 26 und 26a mit der Maßgabe anzuwenden, daß an die Stelle des Schillings die Deutsche Mark tritt. Für Zweigstellen gemäß lit. b gilt dies nur, solange die Bestimmungen der dritten Stufe der Wirtschafts- und Währungsunion in Österreich nicht angewendet werden und sofern die Geschäftsausweitung der betroffenen Zweigstelle das jährliche Bilanzsummenwachstum der Kreditinstitute mit Sitz in dem betreffenden Bundesland in den letzten drei Jahren nicht um mehr als 7,5 Prozentpunkte übersteigt. Für die in lit. a und b genannten Kreditinstitute sind flüssige Mittel zweiten Grades auch festverzinsliche Wertpapiere, die an einem geregelten Markt in Deutschland notieren.
+- 18. (zu § 26 Abs. 1)
+Bei der Zugrundelegung der Wechselkurse gemäß § 26 Abs. 1 Z 2 ist ab dem Zeitpunkt, in dem der Schilling durch den Euro ersetzt wird, für den Zeitraum von drei bzw. fünf Jahren auf die Schwankungen gegenüber der jeweiligen österreichischen Währung abzustellen. Dabei gilt für die Umrechnung von Schilling auf Euro der vom Rat gemäß Art. 109l Absatz 4 Satz 1 des EG-Vertrages unwiderruflich festgelegte Umrechnungskurs.
 - 19. (zu § 26 Abs. 5 und § 26a)
 Für Kreditinstitute gemäß Z 21 lit. a erhöht sich die Bemessungsgrundlage bis zum 31. Dezember 1998 um die Dotationseinlagen, soweit diese nach Z 21 lit. a anrechenbar sind.
 - 20. (zu § 26a Abs. 6)
@@ -2688,7 +2702,9 @@ Die Angabe des effektiven oder des fiktiven Jahreszinssatzes und die Höhe der �
 Kunden, die bestehende Konten auf fremde Rechnung betreiben, haben diesen Umstand und die Identität der Treugeber dem Kredit- oder Finanzinstitut bis zum 31. Dezember 1994 bekanntzugeben sowie nachzuweisen. Die Kredit- und Finanzinstitute haben nach Ablauf dieser Frist bei begründetem Verdacht auf Verletzung der Verpflichtung zur Offenlegung der Konten gemäß § 41 Abs. 1 erster Satz vorzugehen.
 - 25. (zu § 42 Abs. 7)
 § 42 Abs. 7 tritt mit 1. Jänner 1995 in Kraft.
-- 25a. (zu § 44 Abs. 3 bis 6)
+- 25a. (zu § 43 Abs. 3)
+Die Bestimmung ist ab dem Geschäftsjahr nicht mehr anzuwenden, das nach dem 31. Dezember 2001 beginnt.
+- 25b. (zu § 44 Abs. 3 bis 6)
 § 44 Abs. 3 bis 6 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1995 beginnen.
 (Anm.: Z 26 aufgehoben durch BGBl. Nr. 753/1996)
 - 27. (zu § 43, Anlage 2)
@@ -2983,7 +2999,7 @@ Verbindlichkeiten aus Pensionsgeschäften
 - 6. Auslandspassiva
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12055657","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"Anl. 6","id":"NOR12056788","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 Anlage 2
 -------------------------
@@ -3040,6 +3056,9 @@ Zuweisungen zum Fonds für allgemeine Bankrisiken
 ---------------------------------------------------------------------
 VI. JAHRESÜBERSCHUSS/JAHRESFEHLBETRAG
 - 20. Rücklagenbewegung
+darunter:
+Dotierung der Haftrücklage
+Auflösung der Haftrücklage
 ---------------------------------------------------------------------
 VII. JAHRESGEWINN/JAHRESVERLUST
 - 21. Gewinnvortrag/Verlustvortrag
