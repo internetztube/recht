@@ -12,11 +12,114 @@ language_status: "official"
 
 # Gerichtliches Einbringungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12026978","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 1. Das Gericht hat nachstehende Beträge von Amts wegen einzubringen:
+- 1. Gerichts- und Justizverwaltungsgebühren;
+- 2. Geldstrafen aller Art, die von den Gerichten verhängt worden sind oder deren Einbringung nach besonderen Vorschriften den Gerichten obliegt, und von den Gerichten für verfallen erklärte Beträge, einschließlich von Haftungsbeträgen;
+- 3. die Kosten des Strafverfahrens und des Strafvollzuges sowie der Unterbringung nach § 21 Abs. 1 oder 2, § 22 oder § 23 StGB, sofern sie nicht für uneinbringlich erklärt worden sind;
+- 4. die Kosten der Vollstreckung einer Arreststrafe (Haft), die von einem Gericht als Ordnungs-, Mutwillens- oder Zwangsstrafe (Zwangsmittel) oder nach der Verordnung betreffend die Behandlung der Winkelschreiber, RGBl. Nr. 114/1857, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, verhängt worden ist, sofern diese Kosten nicht von einer Partei vorschußweise berichtigt worden sind;
+- 5. in bürgerlichen Rechtssachen alle Kosten, die aus Amtsgeldern berichtigt wurden, sofern sie von einer Partei zu ersetzen sind. Solche Kosten sind insbesondere:
+  - a) die Kosten von Amtshandlungen außerhalb des Gerichtes,
+  - b) die Vollzugs- und Wegegebühren der Gerichtsvollzieher und der gerichtlichen Zusteller,
+  - c) die Gebühren der Zeugen, Sachverständigen, Dolmetsche und Beisitzer,
+  - d) die Einschaltungskosten,
+  - e) die anläßlich einer Beförderung oder Verwahrung von Personen oder Sachen entstandenen Kosten, mit Ausnahme der Belohnung des Verwahrers;
+- 6. die auf Grund besonderer Vorschriften aus Anlaß eines
+gerichtlichen Verfahrens für dritte Personen oder Stellen einzubringenden Beträge, insbesondere
+  - a) die Belohnung des gerichtlichen Zwangsverwalters und die ihm rechtskräftig auferlegten Ersätze sowie die Belohnung des gerichtlich bestellten Verwahrers,
+  - b) die gerichtlich bestimmten Gebühren der Notare für ihre Amtshandlungen, sofern der Notar um ihre Einhebung ersucht,
+  - c) die Kosten der durch einen gerichtlich bestellten Revisor vorgenommenen Revision von Erwerbs- und Wirtschaftsgenossenschaften;
+- 7. in bürgerlichen Rechtssachen die Kosten, die von einer
+ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
+
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR12026979","since":"1985-01-01"} -->
+
+§ 1a. (Anm.: Aufgehoben durch BGBl. Nr. 501/1984, Art. II Z 2.)
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12026981","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 3. In bürgerlichen Rechtssachen soll das Gericht, soweit nicht besondere Vorschriften bestehen, die Vornahme jeder mit Kosten verbundenen Amtshandlung von dem Erlag eines Kostenvorschusses abhängig machen, wenn die Partei, welche die Amtshandlung beantragt oder in deren Interesse sie vorzunehmen ist, nicht die Verfahrenshilfe genießt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12026982","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 4. Von der Einbringung der im § 1 Z 6 genannten Kosten ist abzusehen, wenn die zum Bezuge berechtigte Person oder Stelle darauf verzichtet oder erklärt, die Exekution selbst führen zu wollen
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12026983","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§5. (1) Zur Sicherung des Anspruches auf die im §1 angeführten Beträge steht dem Bunde schon vor der Entscheidung über den Anspruch das Zurückbehaltungsrecht an den in gerichtliche Verwahrung genommenen Geldbeträgen und beweglichen körperlichen Sachen des Zahlungspflichtigen einschließlich der erlegten Kostenvorschüsse zu. Das Zurückbehaltungsrecht unterliegt den gleichen Beschränkungen, die bei der Eintreibung der zu sichernden Beträge zu beachten sind.
+(2) Der Abs.1 gilt sinngemäß auch für Geldbeträge und bewegliche körperliche Sachen, die in die Verwahrung der gerichtlichen Gefangenenhäuser, Strafvollzugsanstalten oder Anstalten nach §21 Abs.1 oder 2, §22 oder §23 StGB genommen werden. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Eigengeldbeträge und bewegliche körperliche Sachen vom Zurückbehaltungsrecht zur Gänze oder zum Teil auszunehmen, wenn und insoweit dies im Interesse des Strafvollzuges gelegen oder erforderlich ist, um den Verwahrungs- und Untersuchungshäftlingen, den Strafgefangenen oder den Untergebrachten die Möglichkeit zu sichern, von den ihnen in den einschlägigen Vorschriften zugestandenen Begünstigungen Gebrauch zu machen.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12026985","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 6a. (1) Der Beschluß gemäß § 21 Abs. 2 GGG, mit dem dem Verpflichteten die Zahlung der in Tarifpost 4 lit. a angeführten Pauschalgebühren aufgetragen wird, kann mit Rekurs angefochten werden. § 65 Abs. 2 und § 78 EO sind sinngemäß mit der Maßgabe anzuwenden, daß ein Rekurs keiner Unterschrift eines Rechtsanwaltes bedarf.
+(2) Das Gericht kann dem Rekursbegehren selbst stattgeben. Im übrigen können fehlerhafte Beschlüsse, die gemäß § 21 Abs. 2 GGG ergangen sind, in sinngemäßer Anwendung des § 419 ZPO berichtigt werden.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12026987","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 7a. Ist der Bundesminister für Justiz zur Entscheidung über eine Justizverwaltungssache zuständig, gelten folgende Abweichungen:
+- a) über den Berichtigungsantrag entscheidet der Bundesminister für Justiz;
+- b) die Einbringung obliegt der Einbringungsstelle beim Oberlandesgericht Wien;
+- c) über Stundung und Nachlaß entscheidet der Bundesminister für Justiz.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12026988","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 8. (1) Der Anspruch des Bundes auf Bezahlung der Gebühren und Kosten und der Anspruch auf Rückerstattung von unrichtig berechneten Gebühren und Kosten verjähren in drei Jahren. Die Verjährungsfristen beginnen mit Ablauf des Jahres zu laufen, in dem der Gebühren- und Kostenanspruch entstanden ist und die Person des Zahlungspflichtigen feststeht, frühestens jedoch mit rechtskräftiger Beendigung des Verfahrens.
+(2) Die Verjährung wird durch die Aufforderung zur Zahlung, die Einbringung eines Ansuchens um Stundung oder Nachlaß und durch jede Eintreibungshandlung unterbrochen.
+(3) Soweit fällige Gerichtsgebühren und Kosten durch eine bücherliche Eintragung gesichert sind, kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Beträge nicht eingewendet werden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12026989","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 9. (1) Die vorgeschriebene Zahlungsfrist kann auf Antrag verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit einer besonderen Härte für den Zahlungspflichtigen verbunden wäre und entweder durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Über den Antrag entscheidet bei Beträgen bis zu 300 000 S der Präsident des Oberlandesgerichtes. Er kann bis zum Betrage von 30 000 S seine Befugnis an den Leiter der Einbringungsstelle übertragen. Bei Beträgen über 300 000 S entscheidet das Bundesministerium für Justiz. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
+(2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlaß im öffentlichen Interesse gelegen ist. Über den Antrag entscheidet bei Beträgen bis zu 300 000 S der Präsident des Oberlandesgerichtes, sonst das Bundesministerium für Justiz.
+(3) § 7 Abs. 2 ist sinngemäß anzuwenden. Über die Aufschiebung der Einbringung entscheidet die Einbringungsstelle.
+(4) Die Entscheidungen nach Abs. 1 und 2 erfolgen im Justizverwaltungsverfahren durch Bescheid; ein Rechtsmittel ist unzulässig. Das Verfahren ist gebührenfrei.
+(5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für Geldstrafen jeder Art und für die für dritte Personen oder Stellen einzubringenden Beträge (§ 1 Z 6).
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12026990","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 10. Nach fruchtlosem Ablauf der im Zahlungsauftrag bestimmten Leistungsfrist (§ 6) verwandelt sich das Zurückbehaltungsrecht (§ 5) in ein gesetzliches Pfandrecht im Range des Zurückbehaltungsrechtes.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12026991","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 11. (1) Ist der Zahlungspflichtige säumig, so ist der geschuldete Betrag im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle beim Oberlandesgericht namens des Bundes einzutreiben.
+(2) Soll nicht nur Zwangsvollstreckung auf bewegliche körperliche Sachen (§§ 249 bis 289 EO) geführt werden, so kann die Einbringungsstelle die Finanzprokuratur ersuchen, die Exekution zu führen.
+(3) Würde der geschuldete Betrag außer der Einhebungsgebühr die Wertgrenze von 50 S nicht übersteigen (Kleinbetrag), so hat die Erlassung eines Zahlungsauftrages zu unterbleiben und es ist von der Eintreibung abzusehen; diese Bestimmung ist jedoch auf Geldstrafen und auf solche Kleinbeträge nicht anzuwenden, die deshalb einzubringen sind, weil der Zahlungspflichtige die Schuld nicht zur Gänze berichtigt hat (Restbeträge).
+(4) Lautet ein Zahlungsauftrag, der in das Ausland zuzustellen wäre, auf einen Betrag, der 400 S nicht übersteigt, so ist von der Zustellung des Zahlungsauftrages und der Eintreibung abzusehen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12026992","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 11a. Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den in Vollziehung dieses Bundesgesetzes an sie ergehenden Ersuchen der Einbringungsstellen sowie der Kostenbeamten der Gerichte im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen; in gleicher Weise haben auch die Sozialversicherungsträger (der Hauptverband) Verwaltungshilfe zu leisten.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12026993","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 12. (1) Geldstrafen dürfen nur insoweit eingetrieben werden, als dadurch der notdürftige Unterhalt des Verpflichteten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
+(2) Kann eine Geldstrafe nicht eingebracht werden, so ist die für diesen Fall bestimmte oder nach § 220 ZPO. oder § 7 StPO 1975 auszusprechende Freiheitsstrafe in Vollzug zu setzen. Wurde eine Geldstrafe nur zum Teil eingebracht, so ist die für den Fall ihrer Uneinbringlichkeit bestimmte Freiheitsstrafe nur im Verhältnis des noch geschuldeten Restes zu vollziehen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12026994","since":"1962-11-01"} -->
 
 § 13. (1) Von der Einbringung der im § 1 angeführten Gebühren und Kosten ist abzusehen, wenn mit Grund angenommen werden darf, daß sie mangels eines Vermögens erfolglos bleiben wird.
 (2) Die Bestimmung des Abs. 1 findet auf die im § 1 Z. 3 genannten Kosten keine Anwendung. Wann von deren Einbringung abzusehen ist, bestimmt die Strafprozeßordnung.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12026995","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 14a. (1) Wenn alle sonstigen Voraussetzungen für die Aufhebung des Konkurses oder die gerichtliche Bestätigung des Ausgleiches erfüllt sind, hat das Konkursgericht (das Ausgleichsgericht) den Masseverwalter (Ausgleichsschuldner) aufzufordern, die Pauschalgebühr nach Tarifpost 6 GGG zu entrichten. Ein Hinweis auf die Rechtsfolgen, die bei Nichtzahlung der Pauschalgebühr eintreten, ist in den Beschluß aufzunehmen. Im Falle eines Ausgleichsverfahrens hat eine Ausfertigung des Beschlusses auch an den Ausgleichsverwalter zu ergehen.
+(2) Beschlüsse des Gerichtes nach Abs. 1 können vom Masseverwalter, vom Ausgleichsschuldner oder vom Ausgleichsverwalter mit Rekurs angefochten werden. Die Rekursfrist beträgt vierzehn Tage. Das Gericht kann dem Rekursbegehren selbst stattgeben. Im übrigen können fehlerhafte Beschlüsse nach Abs. 1 in sinngemäßer Anwendung des § 419 ZPO berichtigt werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12026996","since":"1962-11-01"} -->
@@ -34,6 +137,15 @@ language_status: "official"
 § 17. Das Bundesministerium für Justiz wird ermächtigt:
 1.durch Verordnung nähere Vorschriften, insbesondere über die Einbringung von gerichtlichen Gebühren und Kosten, die Verrechnung der Amts- und Parteiengelder, die Amtswirtschaft bei den Gerichten und deren Überprüfung zu erlassen, und zwar, soweit hiedurch der Wirkungskreis anderer Dienststellen berührt wird, im Einvernehmen mit den beteiligten Bundesministerien; (BGBl. Nr. 98/1960, Art. III Abs. 1 Z 4.)
 2. die in Ausführung dieses Bundesgesetzes getroffenen Bestimmungen in die Geschäftsordnung der Gerichte aufzunehmen, darin noch nähere Bestimmungen zu treffen und die Geschäftsordnung neu zu erlassen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12026999","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 18. (1) Das Verfahren zur Vorschreibung und Einbringung der im § 1 angeführten Beträge sowie der Einhebungsgebühren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden.
+(2) Für diese Verfahren, die mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden, gelten folgende Besonderheiten:
+- 1. Die §§ 11, 12 und 47 Abs. 4 zweiter und dritter Satz des Datenschutzgesetzes, BGBl. Nr. 565/1978, sind nicht anzuwenden; die Betriebsordnung gemäß § 10 des Datenschutzgesetzes ist vom Bundesminister für Justiz zu erlassen;
+- 2. Ausfertigungen bedürfen weder einer Unterschrift noch einer Beglaubigung;
+- 3. der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der Durchführung dieser Verfahren; die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12027000","since":"1962-11-01"} -->
