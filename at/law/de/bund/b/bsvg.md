@@ -1175,6 +1175,12 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Zur Eintreibung des Kostenanteiles ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (7) Zahlungen, die auf Grund anderer gesetzlicher Bestimmungen für den Versicherten geleistet werden, sind auf den vom Versicherten zu entrichtenden Kostenanteil anzurechnen.
 
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR40061346","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+
+**Leistungen bei mehrfacher Versicherung in der Krankenversicherung**
+§ 80a. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den die/der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40034966","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
@@ -1453,6 +1459,12 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 - 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
+
+## § 101a
+<!-- {"label":"§ 101a","id":"NOR40061347","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+
+**Verwendung von Chipkarten**
+§ 101a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40006133","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -3369,6 +3381,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 **Aufsicht des Bundes**
 **Aufsichtsbehörde**
 § 208. (1) Der Versicherungsträger samt seinen Anstalten und Einrichtungen unterliegt der Aufsicht des Bundes. Die Aufsicht ist von der Bundesministerin für Gesundheit und Frauen auszuüben. In Angelegenheiten, die in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, ist von der Bundesministerin für Gesundheit und Frauen das Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz herzustellen.
+(1a) Der Aufsicht des Bundes unterliegen auch die im Rahmen von Finanzierungs- und Betreibermodellen nach § 41 Abs. 2 errichteten (gegründeten) Vereine, Fonds oder Gesellschaften mit beschränkter Haftung bzw. Vereine, Fonds oder Gesellschaften mit beschränkter Haftung, an denen der Versicherungsträger im Rahmen eines solchen Finanzierungs- und Betreibermodells beteiligt ist. Dies gilt jedenfalls so lange, als die Beteiligung des Versicherungsträgers ein Ausmaß von mindestens 50% umfasst oder die Gesellschafts- oder Stimmrechtsanteile mindestens 50% betragen. Im Fall einer Minderheitsbeteiligung des Versicherungsträgers sind die Aufsichtsrechte des Bundes in geeigneter Weise sicherzustellen.
 (2) Die Bundesministerin für Gesundheit und Frauen kann bestimmte Bedienstete ihres Bundesministeriums mit der Aufsicht über den Versicherungsträger betrauen. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz kann zu den Sitzungen der Verwaltungskörper des Versicherungsträgers einen Vertreter zur Wahrung der Interessen in Angelegenheiten, die in seinen Wirkungsbereich fallen, entsenden. Der Bundesminister für Finanzen kann zu den Sitzungen der Verwaltungskörper des Versicherungsträgers einen Vertreter zur Wahrung der finanziellen Interessen des Bundes entsenden. Den mit der Ausübung der Aufsicht bzw. mit der Wahrung der finanziellen Interessen des Bundes betrauten Bediensteten (deren Stellvertretern) sind Aufwandsentschädigungen zu gewähren, deren Höhe 60 vH der niedrigsten Funktionsgebühr (§ 185 Abs. 5) des Vorsitzenden (des Stellvertreters des Vorsitzenden) der Kontrollversammlung des beaufsichtigten Versicherungsträgers entspricht. Bei mehrfacher Aufsichtstätigkeit nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Beamten-Kranken- und Unfallversicherungsgesetz oder dem Notarversicherungsgesetz 1972 gebührt nur eine, und zwar die jeweils höhere Aufwandsentschädigung.
 (3) Der Vertreter der Bundesministerin für Gesundheit und Frauen sowie der Vertreter des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz können gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, welche die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Diese hat die Entscheidung bei einem Einspruch in Angelegenheiten, die in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen. Bei einem Einspruch des Vertreters des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen sowie in Angelegenheiten, die in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen.
 
