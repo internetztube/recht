@@ -232,7 +232,7 @@ Kinderzulage und Fahrtkostenzuschuß
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40012890","since":"2000-11-29","amended_by":"BGBl. I Nr. 120/2000"} -->
+<!-- {"label":"§ 29","id":"NOR40019919","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Aufhebung von Rechtsvorschriften,
 Inkrafttreten und Vollziehung
@@ -241,11 +241,14 @@ Inkrafttreten und Vollziehung
 - 1. § 19 samt Überschrift mit Wirksamkeit vom 1. September 1996,
 - 2. § 14 Abs. 3, § 18 mit Wirksamkeit vom 1. Juni 1997.
 (2a) § 1 Abs. 3, § 22, § 27 und § 29 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2000 treten mit 1. August 2000 in Kraft.
+(2b) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 in Kraft:
+- 1. § 4 Abs. 1, § 17 Abs. 2 und § 18 Abs. 1 und 2 mit 1. Juli 2001,
+- 2. § 17 Abs. 1 mit 1. Jänner 2002.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
 - 3. die Verordnung RGBl. Nr. 5/1911 zum Vollzuge des Gesetzes über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten.
-(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des § 24 im Einvernehmen mit der Bundesministerin für soziale Sicherheit und Generationen betraut.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des § 24 im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160270","since":"1992-03-01"} -->
