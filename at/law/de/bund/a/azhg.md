@@ -13,11 +13,13 @@ language_status: "official"
 # Auslandszulagen- und -hilfeleistungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40017121","since":"2002-01-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40031469","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
+**1. TEIL**
+AUSLANDSZULAGEN
 **1. Abschnitt**
-**Auslandszulage**
 **Anspruch auf Auslandszulage**
+**Anspruchsvoraussetzungen**
 § 1. (1) Bediensteten des Bundes gebührt eine Auslandszulage für die Dauer
 - 1. ihrer Entsendung zu einem Einsatz gemäß § 1 Z 1 lit. a bis c des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997,
 - 2. der inländischen Vor- und Nachbereitung ihrer Entsendung zu einem Einsatz nach Z 1,
@@ -210,39 +212,113 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 (6) Auf Personen, die nach diesem Abschnitt entsandt werden, ist das Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683, anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12017524","since":"1999-04-01"} -->
+<!-- {"label":"§ 16","id":"NOR40031470","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-**3. Abschnitt**
-**Übergangs- und Schlußbestimmungen**
-**Verweisung auf andere Bundesgesetze**
-§ 16. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+**2. TEIL**
+BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
+**1. Abschnitt**
+**Hilfeleistung**
+**Auslobung**
+§ 16. (1) Der zuständige Bundesminister hat den Bund durch Auslobung (§ 860 ABGB) zu verpflichten, nach diesem Bundesgesetz Hinterbliebenen nach entsendeten Personen eine besondere Hilfeleistung zu erbringen. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt II zu verlautbaren.
+(2) Zuständiger Bundesminister nach Abs. 1 ist der zur Durchführung einer Entsendung nach § 3 KSE-BVG zuständige Bundesminister.
+(3) Entsendete Personen im Sinne des 2. Teiles dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 Z 1 lit. a bis c KSE-BVG in das Ausland entsendet sind.
+(4) Hinterbliebene im Sinne dieses Bundesgesetzes sind Ehegatten und Kinder, für die die entsendete Person zu sorgen hatte, wenn ihnen durch deren Tod der Unterhalt entgangen ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40017131","since":"2001-03-31","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40031471","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Art der Hilfeleistung**
+§ 17. Als besondere Hilfeleistung ist eine einmalige Geldleistung an Hinterbliebene der entsendeten Person vorgesehen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40031472","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Voraussetzungen für die Hilfeleistung**
+§ 18. (1) Der Bund hat die besondere Hilfeleistung an Hinterbliebene zu erbringen, wenn die entsendete Person im Auslandseinsatz
+- 1. in unmittelbarer Ausübung ihrer Pflichten im Auslandseinsatz oder
+- 2. durch ein Ereignis, das in einem örtlichen, zeitlichen und ursächlichen Zusammenhang mit den für den Auslandseinsatz maßgebenden gefährlichen Verhältnissen steht,
+zu Tode kommt.
+(2) Wenn der Tod der entsendeten Person durch Selbstmord eingetreten ist, besteht kein Anspruch auf die besondere Hilfeleistung.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40031473","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Ausmaß der Hilfeleistung**
+§ 19. (1) Die besondere Hilfeleistung des Bundes beträgt 109 009,3 €.
+(2) Kommen mehrere Hinterbliebene der entsendeten Person in Betracht, ist die Geldleistung zur ungeteilten Hand zu zahlen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40031474","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Information und Ansuchen**
+§ 20. Der zur Durchführung einer Entsendung nach § 3 KSE-BVG zuständige Bundesminister hat Personen, die für eine Hilfeleistung nach diesem Bundesgesetz in Betracht kommen, über dieses Bundesgesetz zu informieren und deren Ansuchen um eine besondere Hilfeleistung entgegenzunehmen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40031475","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Rückersatz**
+§ 21. (1) Die Hilfeleistung ist nur zu erbringen, wenn sich der Empfänger vorher verpflichtet, eine unberechtigt empfangene Hilfeleistung im Fall des Abs. 3 zu ersetzen und Geldleistungen nach § 22 bis zur Höhe der vom Bund empfangenen Hilfeleistung nach dem 2. Teil dieses Bundesgesetzes unverzüglich an den Bund abzutreten.
+(2) Kommen mehrere Hinterbliebene in Betracht, gebührt die Hilfeleistung nur jenen, die eine Verpflichtungserklärung gemäß Abs. 1 abgeben.
+(3) Eine unberechtigt empfangene Hilfeleistung ist – vorbehaltlich sonstiger bürgerlich-rechtlicher Ansprüche des Bundes – zu ersetzen, wenn die Auszahlung der Geldleistung vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgebender Tatsachen herbeigeführt wurde. Eine Vereinbarung über die Rückerstattung in Teilbeträgen ist zulässig.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40031476","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Abtretung**
+§ 22. Erhalten Hinterbliebene aus Anlass des Ablebens einer entsendeten Person im Auslandseinsatz von der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE), der Europäischen Union oder einer internationalen Organisation, in deren Rahmen der Auslandseinsatz erfolgte, einmalige oder laufende Geldleistungen, sind diese bis zur Höhe der vom Bund empfangenen Hilfeleistung nach dem 2. Teil dieses Bundesgesetzes unverzüglich an den Bund abzutreten.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40031477","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**2. Abschnitt**
+**Finanzielle Bestimmungen**
+**Einkommensteuer- und Gebührenfreiheit der Hilfeleistung**
+§ 23. (1) Die auf Grund des 2. Teiles dieses Bundesgesetzes erbrachte Geldleistung unterliegt nicht der Einkommensteuer.
+(2) Die durch den 2. Teil dieses Bundesgesetzes unmittelbar veranlassten Eingaben sind von den Stempelgebühren befreit.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40031478","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Tragung des Aufwandes**
+§ 24. Der aus dem 2. Teil dieses Bundesgesetzes erwachsende Aufwand einschließlich des Verwaltungsaufwandes ist aus Bundesmitteln zu bestreiten.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40031479","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+3. TEIL
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+Verweisung auf andere Bundesgesetze
+§ 25. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40031480","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Inkrafttreten**
-§ 17. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
+§ 26. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
 (2) § 12 Abs. 4 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
 (4) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
-(3) [Anm.: richtig: (5)] § 1 Abs. 1 Z 2, § 7 Abs. 1 Z 1, § 9, § 14 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. April 2001 in Kraft.
+(5) § 1 Abs. 1 Z 2, § 7 Abs. 1 Z 1, § 9, § 14
+und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. April 2001 in Kraft.
+(6) Der Titel, die Überschriften vor § 1, die §§ 16 bis 24 samt Überschriften, die §§ 25 bis 29 sowie die Überschrift des 3. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. Juli 2002 in Kraft.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR12017526","since":"1999-04-01"} -->
+## § 27
+<!-- {"label":"§ 27","id":"NOR40031481","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Außerkrafttreten von Rechtsvorschriften**
-§ 18. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über Auslandseinsatzzulagen für Angehörige österreichischer Einheiten, die auf Ersuchen internationaler Organisationen zur Hilfeleistung in das Ausland entsandt werden, BGBl. Nr. 365/1991, in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995, außer Kraft.
+§ 27. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über Auslandseinsatzzulagen für Angehörige österreichischer Einheiten, die auf Ersuchen internationaler Organisationen zur Hilfeleistung in das Ausland entsandt werden, BGBl. Nr. 365/1991, in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995, außer Kraft.
 (2) Mit Ablauf des 31. Dezember 2001 tritt § 12 Abs. 5 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
 
-## § 19
-<!-- {"label":"§ 19","id":"NOR12017527","since":"1999-04-01"} -->
+## § 28
+<!-- {"label":"§ 28","id":"NOR40031482","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Übergangsbestimmung**
-§ 19. (1) Auf Personen, die vor dem 1. April 1999 in das Ausland entsandt worden sind, sind bis zum Ablauf ihrer Entsendung die bisherigen Bestimmungen weiter anzuwenden.
+§ 28. (1) Auf Personen, die vor dem 1. April 1999 in das Ausland entsandt worden sind, sind bis zum Ablauf ihrer Entsendung die bisherigen Bestimmungen weiter anzuwenden.
 (2) Für die Anwendbarkeit dieses Bundesgesetzes werden Entsendungen, die nach dem 1. April 1999 verlängert werden, mit dem Tag als abgelaufen gewertet, an dem die Entsendung ohne diese Verlängerung abgelaufen wäre.
+(3) Der 2. Teil dieses Bundesgesetzes ist nur auf Todesfälle von Personen anzuwenden, deren Entsendung nach dem 30. Juni 2002 erfolgte oder nach diesem Zeitpunkt verlängert wurde.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR12017528","since":"1999-04-01"} -->
+## § 29
+<!-- {"label":"§ 29","id":"NOR40031483","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Vollziehung**
-§ 20. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
+§ 29. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, in Angelegenheiten des § 23 jedoch der Bundesminister für Finanzen betraut.
