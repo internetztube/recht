@@ -8125,6 +8125,16 @@ Insonderheit durch Verzögerung der Zahlung.
 - 2. § 45 des Generalsanitätsnormativums vom 2. Jänner 1770, Slg. 1152 Bd. 6, 87, und § 71 des Hofdekrets vom 30. Juni 1837, PGS 65 (Pestpolizeiordnung), werden aufgehoben.
 - 3. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz, mit der Vollziehung des Art. II der Bundesminister für Finanzen betraut.
 
+## Art. 6 § 2
+<!-- {"label":"Art. 6 § 2","id":"NOR12160365","since":"1997-04-01"} -->
+
+**Artikel VI**
+**Löschungsverpflichtung (§ 469a ABGB)**
+**(Anm.: aus BGBl. I Nr. 30/1997, zu § 469a, JGS Nr. 946/1811)**
+§ 2. (1) § 469a ABGB in der Fassung dieses Bundesgesetzes gilt unter der Voraussetzung, daß der Antrag auf Eintragung des der Hypothek im Rang nachfolgenden oder ihr gleichrangigen Rechts nach dem 31. Dezember 1997 beim Grundbuchsgericht eingelangt ist.
+(2) Auf Anträge auf Anmerkung der Löschungsverpflichtung nach § 469a ABGB in der geltenden Fassung, die vor dem 1. Jänner 1998 beim Grundbuchsgericht einlangen, ist § 469a ABGB in der geltenden Fassung anzuwenden.
+(3) Anmerkungen der Löschungsverpflichtung nach § 469a ABGB in der geltenden Fassung kommt weiterhin die in der angeführten Bestimmung vorgesehene Rechtswirkung zu.
+
 ## Art. 6 § 3
 <!-- {"label":"Art. 6 § 3","id":"NOR12160108","since":"1989-07-01"} -->
 
