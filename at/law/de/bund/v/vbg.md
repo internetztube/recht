@@ -13,28 +13,34 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40001973","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40034662","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
 -----------------------
 Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 und 4, die §§ 2b bis 2d oder Abschnitt VII etwas anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind jedoch soweit nicht § 2c ausdrücklich anderes anordnet - die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
-(2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht etwas anderes bestimmt ist.
-(3) Dieses Bundesgesetz findet keine Anwendung
-- 1. auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 1959, BGBl. Nr. 254, das Schauspielergesetz, BGBl. Nr. 441/1922, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
-- 2. auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
-- 3. auf Land- und Forstarbeiter;
-- 4. auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubsgesetzes 1957, BGBl. Nr. 128;
+§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 und 5, die §§ 2b bis 2d oder Abschnitt VII anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind, soweit nicht § 2c ausdrücklich anderes anordnet, die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
+(2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht anderes bestimmt ist.
+(3) Dieses Bundesgesetz ist nicht anzuwenden
+- 1. auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 2002, BGBl. I Nr. 154/2001, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
+- 2. auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Der zuständige Bundesminister kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
+- 3. auf Land- und Forstarbeiter mit Ausnahme der bei der Verwaltung der Bundesgärten ständig verwendeten Arbeiter;
+- 4. auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 363/1989;
 - 5. auf die in Berufsausbildung stehenden Ärzte (§§ 7 und 8 des Ärztegesetzes 1998, BGBl. I Nr. 169);
 - 6. auf Schulärzte und Theaterärzte;
-- 7. auf das technische Personal der Bundestheater;
-- 8. auf Lehrlinge;
-- 9. auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und den Mittelpunkt ihrer Lebensinteressen im Ausland haben; mit diesen Personen sind Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abzuschließen.
-(4) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
+- 7. auf das Küchenpersonal an den Bundeserziehungsanstalten, Bundeskonvikten und Bundesschullandheimen, wenn für dieses Personal der Kollektivvertrag für das Hotel- und Gastgewerbe in Betracht kommt;
+- 8. auf die Angestellten der betriebsähnlichen Verwaltung der Heeres- Land- und Forstwirtschaftsverwaltung Allentsteig;
+- 9. auf Partieführer in der Wildbach- und Lawinenverbauung;
+- 10. auf Lehrlinge;
+- 11. auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und den Mittelpunkt ihrer Lebensinteressen im Ausland haben; mit diesen Personen sind Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abzuschließen.
+(4) Partieführer in der Wildbach- und Lawinenverbauung nach Abs. 3 Z 9 sind Angestellte, die die Aufträge des Gebietsbauleiters oder des örtlichen Bauleiters dadurch ausführen, dass sie vor allem
+- 1. auf den Baustellen nach den ihnen zur Verfügung gestellten Plänen oder den erteilten Aufgaben und Weisungen die Arbeiten der ihnen unterstellten Arbeiter einteilen und diese bei ihrer Tätigkeit anleiten und überwachen oder
+- 2. auf den Bauhöfen für das ordnungsgemäße Lagern und Verwahren der Baustoffe, der Maschinen und Geräte und für die Versorgung der Baustellen verantwortlich sind.
+Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftlich zu bestellen. Die Anstellungserfordernisse, die Dienstpflichten und die arbeits- und lohnrechtlichen Belange sind kollektivvertraglich zu regeln.
+(5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12113033","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40093673","since":"2002-08-10","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Kollektivverträge
 § 2. (1) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 (Anm.: richtig ab 10. 8. 2002: § 1 Abs. 5) durch Verordnung der Bundesregierung von der Anwendung dieses Bundesgesetzes ausgenommen, so bleibt dieses Bundesgesetz bis zu dem Tage rechtsverbindlich, an dem für diese Gruppen ein Kollektivvertrag oder eine Satzung im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, rechtswirksam wird.
@@ -49,7 +55,7 @@ Besetzung von Planstellen
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40010488","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 2b","id":"NOR40034663","since":"2002-08-10"} -->
 
 Eignungsausbildung
 § 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzulegen.
@@ -255,12 +261,6 @@ beinhalten.
 **Bezüge**
 § 8a. (1) Dem Vertragsbediensteten gebühren das Monatsentgelt und allfällige Zulagen (Dienstzulagen, Funktionszulage, Exekutivdienstzulage, Verwaltungsdienstzulage, Erzieherzulage, Ergänzungszulagen, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Kinderzulage, Teuerungszulagen). Soweit in diesem Bundesgesetz Ansprüche nach dem Monatsentgelt zu bemessen sind, sind Dienstzulagen, die Funktionszulage, die Exekutivdienstzulage, die Verwaltungsdienstzulage, die Erzieherzulage, die Pflegedienstzulage, die Pflegedienst-Chargenzulage, die Heeresdienstzulage und Ergänzungszulagen dem Monatsentgelt zuzuzählen.
 (2) Außer dem Monatsentgelt gebührt dem Vertragsbediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsentgeltes und der Kinderzulage, die ihm für den Monat der Auszahlung zustehen. Steht ein Vertragsbediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsentgeltes und der vollen Kinderzulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt beim Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR12096522","since":"1973-07-07"} -->
-
-Entlohnungsgruppen und Dienstzweige
-§ 9. Die Voraussetzungen für die Einreihung in die Entlohnungsschemas und in ihnen in die Entlohnungsgruppen und Dienstzweige - vor allem die erforderliche Vorbildung und Ausbildung - sind nach Maßgabe der dienstlichen Erfordernisse durch Verordnung der Bundesregierung festzustellen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12096241","since":"1971-08-06","amended_by":"BGBl. Nr. 281/1971"} -->
@@ -756,7 +756,7 @@ Sonderurlaub
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40031214","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 29b","id":"NOR40034670","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -766,7 +766,7 @@ Karenzurlaub
 - 3. der zum Vizepräsidenten eines Landesschulrates oder des Stadtschulrates Wien bestellt wird oder
 - 4. der mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, für einen fünf Jahre nicht übersteigenden Zeitraum durch Dienstvertrag betraut wird, wobei neuerliche Betrauungen zulässig sind,
 ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat oder zu einem Organ einer zwischenstaatlichen Einrichtung oder der Bestellung zum Vizepräsidenten oder der Betrauung mit der Funktion eines Generalsekretärs gegen Entfall der Bezüge beurlaubt.
-(3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 Z 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Zeiten von Karenzen nach dem MSchG oder dem VKG.
+(3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Zeiten von Karenzen nach dem MSchG oder dem VKG.
 (4) Abs. 3 gilt nicht für Karenzurlaube,
 - 1. die zur Betreuung
   - a) eines eigenen Kindes,
@@ -2116,11 +2116,11 @@ Krankenanstalt
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40033181","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 57","id":"NOR40034683","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Vertragsprofessoren
 Aufnahme
-§ 57. (1) Vertragsprofessoren sind Bedienstete des Bundes, die die Funktion eines Universitäts(Hochschul)professors (§ 21 UOG 1993, § 23 Abs. 1 lit. a Z 1 UOG, § 22 KUOG, § 9 Abs. 1 Z 1 KH-OG, § 14 AOG) ausüben. Sie stehen in einem zeitlich befristeten (Abs. 2) oder in einem unbefristeten (Abs. 3 und 4) Dienstverhältnis. Das zeitlich befristete Dienstverhältnis ist mit längstens fünf Jahren zu begrenzen, eine einmalige Verlängerung um höchstens fünf Jahre ist zulässig.
+§ 57. (1) Vertragsprofessoren sind Bedienstete des Bundes, die die Funktion eines Universitäts(Hochschul)professors (§ 21 UOG 1993, § 23 Abs. 1 lit. a Z 1 UOG, § 22 KUOG, § 9 Abs. 1 Z 1 KH-OG, § 14 AOG) ausüben. Sie stehen in einem zeitlich befristeten (Abs. 2) oder in einem unbefristeten (Abs. 3) Dienstverhältnis. Das zeitlich befristete Dienstverhältnis ist mit längstens fünf Jahren zu begrenzen, eine einmalige Verlängerung um höchstens fünf Jahre ist zulässig.
 (2) Die Aufnahme in ein zeitlich befristetes Dienstverhältnis darf erfolgen:
 - 1. als Ersatzkraft für einen unter Entfall der Bezüge beurlaubten oder freigestellten (§ 160 BDG 1979) Universitätsprofessor oder
 - 2. als teilbeschäftigter Vertragsprofessor oder
@@ -2128,10 +2128,7 @@ Aufnahme
 - 4. wenn die Personalkosten für den Vertragsprofessor dem Bund von der Universität oder der Universität der Künste oder einer ihrer Einrichtungen aus Mitteln der Teilrechtsfähigkeit (§ 4 Abs. 7 UOG, § 3 Abs. 1a UOG 1993, § 3 Abs. 3 KUOG, § 2 Abs. 5 KH-OG, § 5 Abs. 2 AOG) ersetzt werden oder
 - 5. in den Fällen des § 76 Abs. 2 Z 4 KUOG.
 (3) Das Dienstverhältnis ist in den Fällen des § 76 Abs. 2 Z 4 KUOG unbefristet, wenn die Bestellung zum Gastprofessor ohne zeitliche Begrenzung erfolgt ist.
-(4) Ausschließlich an Universitäten der Künste verwendete Vertragslehrer sind auf ihr Ansuchen unter folgenden Voraussetzungen mit Wirkung vom 1. März 2000 in ein zeitlich unbefristetes Dienstverhältnis als Vertragsprofessor überzuleiten:
-- 1. selbständige Lehrtätigkeit in einem Zentralen Künstlerischen Fach oder einem gleichzuhaltenden künstlerischen Fach der Lehramtsstudien seit dem Wintersemester 1988/89 und im Ausmaß von mindestens neun Semesterstunden einer Lehrverpflichtung gemäß § 194 Abs. 1 Z 2 lit. b BDG 1979 im Sommersemester 1998 oder im Durchschnitt der Studienjahre 1995/96 bis 1997/98;
-- 2. Bestätigung des zuständigen Kollegialorgans der betreffenden Universität der Künste, daß diese selbständige Lehrtätigkeit der Lehrtätigkeit eines (Ordentlichen) Universitätsprofessors gleichwertig ist und weiterhin Bedarf an dieser Lehrtätigkeit im Zentralen Künstlerischen Fach oder im gleichzuhaltenden künstlerischen Fach der Lehramtsstudien besteht.
-Das Ausmaß der Lehrtätigkeit als Vertragsprofessor ist anläßlich der Überstellung festzulegen. Dabei ist vom Ausmaß der Lehrtätigkeit als Vertragslehrer in dem für die Überstellung relevanten Zeitraum auszugehen. Diese Festlegung bedarf der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für öffentliche Leistung und Sport.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (5) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten und Universitäten der Künste zuständigen Bundesministers aufgenommen werden.
 (6) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
 (7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b, 29, 30 Abs. 5 und 6, 35 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
@@ -2145,7 +2142,7 @@ Dienstvertrag und Funktionsbezeichnung
 (2) Der Vertragsprofessor führt die Funktionsbezeichnung „Universitätsprofessor''.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40013566","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 58","id":"NOR40034685","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Entgelt
 § 58. (1) Das Entgelt des vollbeschäftigten Vertragsprofessors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität oder Universität der Künste, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 43 589,1 Euro bis 87 178,2 Euro zu vereinbaren.
@@ -2153,7 +2150,7 @@ Entgelt
 (3) Wird der Vertragsprofessor nur während eines Teiles des Jahres verwendet, ist das Entgelt anteilig zu kürzen.
 (4) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen gemäß § 8a Abs. 2 auszuzahlen.
 (5) Der im Abs. 1 genannte Rahmen sowie der gemäß Abs. 1 vereinbarte Jahresbruttobetrag erhöhen sich jeweils um den Prozentsatz, um den sich das Gehalt der Gehaltsstufe 5 eines Universitätsprofessors (§ 21 UOG 1993, § 22 KUOG) gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 einschließlich einer allfälligen Teuerungszulage nach dem 1. Jänner 2002 erhöht.
-(6) In den Fällen des § 57 Abs. 4 bedarf die Festsetzung des Monatsentgelts gemäß Abs. 1 der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für öffentliche Leistung und Sport.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 
 ## § 58a
 <!-- {"label":"§ 58a","id":"NOR12117494","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -2664,10 +2661,10 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40010594","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 78","id":"NOR40034711","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Exekutivdienstzulage und Vergütungen
-§ 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1, 2, 4, 4a und 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
+**Exekutivdienstzulage und Vergütungen**
+§ 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1 bis 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
 <!-- {"label":"§ 78a","id":"NOR40047762","since":"2001-10-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2713,13 +2710,11 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 81. Die Verjährungsbestimmungen des § 18a sind auf alle im § 18a Abs. 1 und 2 umschriebenen Forderungen anzuwenden, über die bis zum 1. Juli 1997 noch nicht rechtskräftig entschieden worden ist. Dies gilt jedoch nicht für solche Forderungen, die Gegenstand eines am 1. Juli 1997 anhängigen Gerichtsverfahrens sind.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40031292","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 82","id":"NOR40034715","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Übergangsbestimmungen zu § 26
-§ 82. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
-(2) Diese Maßnahme wird wirksam:
-- 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
-- 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
+§ 82. (1) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Wurde ein früheres Bundesdienstverhältnis des Vertragsbediensteten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Vertragsbedienstete im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
 (4) Eine Berücksichtigung nach Abs. 3 ist ausgeschlossen, wenn
 - 1. dem Vertragsbediensteten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
@@ -3038,7 +3033,7 @@ Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40033184","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 100","id":"NOR40034720","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3175,6 +3170,9 @@ mit 30. September 2001,
 - 7. § 49q Abs. 1a, § 54e Abs. 1, § 56e Abs. 1 und § 89 mit 1. Juli 2002,
 - 8. das Inhaltsverzeichnis, soweit es den § 92a samt Überschrift betrifft, § 29a Abs. 4, § 29j samt Überschrift, § 29k samt Überschrift, §§ 29l bis 29n, § 49d Abs. 2 und § 92a samt Überschrift mit 1. September 2002.
 § 25 Abs. 6 ist auf Anzeigen, die ab dem 1. Mai 2002 beim Staatsanwalt oder Gericht einlangen, anzuwenden.
+(33) In der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten in Kraft:
+- 1. § 3 Abs. 1 Z 4 und Abs. 2, § 26 Abs. 1 Z 2, Abs. 3, 3a, 7 und 10, § 29k Abs. 1, § 40 Abs. 1 und 5, § 41 Abs. 1, § 43 samt Überschrift, § 44, § 44a Abs. 4, § 50 Abs. 2, § 60, § 65 Abs. 7, § 66 Abs. 3, § 82 Abs. 16, § 89 Abs. 6 und § 92b samt Überschrift sowie die Aufhebung des § 3 Abs. 4, des § 13 letzter Satz und des § 26 Abs. 5 mit 1. September 2002,
+- 2. die die §§ 25 und 79a betreffenden Zeilen des Inhaltsverzeichnisses, § 2e Abs. 1 und 2, § 25 Abs. 1 bis 4, § 29, § 29g Abs. 6, § 49f Abs. 7, § 49l Abs. 1, § 49s Abs. 2 Z 1, § 55 Abs. 4, § 57 Abs. 7, § 67, § 79a samt Überschrift sowie §§ 81a und 82a jeweils samt Überschrift mit 1. Jänner 2003.
 (34) § 3a, § 35 samt Überschrift, § 49f Abs. 7, § 49k, § 49l Abs. 1, § 49r, § 50 Abs. 2 Z 2, § 54f, § 55 Abs. 4, § 57 Abs. 7, § 58c, § 84 samt Überschrift und § 92c in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 
 ## Art. 2
