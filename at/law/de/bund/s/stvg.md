@@ -360,7 +360,7 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 
 **Ersatz für besondere Aufwendungen und Schäden am Anstaltsgut**
 § 32a. (1) Führt ein Strafgefangener durch eine Flucht oder vorsätzliche Selbstbeschädigung besondere Aufwendungen herbei, so hat er diese zu ersetzen.
-(2) Würde durch den Ersatz für besondere Aufwendungen (Abs. 1) oder für Schäden, die ein Strafgefangener am Anstaltsgut herbeigeführt und nach den Bestimmungen des bürgerlichen Rechtes zu ersetzen hat, der Unterhalt des Ersatzpflichtigen oder der ihm gegenüber Unterhaltsberechtigten oder sein Fortkommen gefährdet, so ist auf die Geltendmachung von Ersatzansprüchen bis zu einem Betrag von 30 000 S ganz oder teilweise zu verzichten. Der Verzicht steht dem Anstaltsleiter zu.
+(2) Würde durch den Ersatz für besondere Aufwendungen (Abs. 1) oder für Schäden, die ein Strafgefangener am Anstaltsgut herbeigeführt und nach den Bestimmungen des bürgerlichen Rechtes zu ersetzen hat, der Unterhalt des Ersatzpflichtigen oder der ihm gegenüber Unterhaltsberechtigten oder sein Fortkommen gefährdet, so ist auf die Geltendmachung von Ersatzansprüchen bis zu einem Betrag von 2 181 Euro ganz oder teilweise zu verzichten. Der Verzicht steht dem Anstaltsleiter zu.
 (3) Zur Sicherung des Ersatzanspruches steht dem Bund schon vor der Entscheidung über den Anspruch ein Zurückbehaltungsrecht an den Verwahrnissen des Strafgefangenen zu. Das Zurückbehaltungsrecht unterliegt den gleichen Beschränkungen, die bei der Eintreibung der zu sichernden Beträge zu beachten sind.
 
 ## § 33
@@ -519,12 +519,12 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 
 Höhe der Arbeitsvergütung
 § 52. (1) Die Höhe der Arbeitsvergütung beträgt für die geleistete Arbeitsstunde
-- a) für leichte Hilfsarbeiten 54,80 S
-- b) für schwere Hilfsarbeiten 61,60 S
-- c) für handwerksgemäße Arbeiten 68,50 S
-- d) für Facharbeiten 75,30 S
-- e) für Arbeiten eines Vorarbeiters 82,20 S.
-(2) Erhöht sich nach dem 1. Jänner 2001 bis zum 1. März eines Kalenderjahres der von der Statistik Österreich errrechnete Tariflohnindex gegenüber dem Stand zum 1. März 2000 in einem Ausmaß, dass eine entsprechende Erhöhung des im Abs. 1 lit. a genannten Betrages 50 g beträgt, so hat der Bundesminister für Justiz durch Verordnung für das folgende Kalenderjahr die im Abs. 1 genannten Beträge entsprechend zu erhöhen. Ergeben sich dabei Beträge, die nicht durch 10 g teilbar sind, so sind sie, wenn die Endziffer des ermittelten Betrages wenigstens fünf erreicht, auf den nächsten durch 10 g teilbaren Betrag aufzurunden, andernfalls auf den nächsten durch 10 g teilbaren Betrag abzurunden.
+- a) für leichte Hilfsarbeiten 3,98 Euro
+- b) für schwere Hilfsarbeiten 4,48 Euro
+- c) für handwerksgemäße Arbeiten 4,98 Euro
+- d) für Facharbeiten 5,47 Euro
+- e) für Arbeiten eines Vorarbeiters 5,97 Euro.
+(2) Erhöht sich nach dem 1. Jänner 2001 bis zum 1. März eines Kalenderjahres der von der Statistik Österreich errechnete Tariflohnindex gegenüber dem Stand zum 1. März 2000 in einem Ausmaß, dass eine entsprechende Erhöhung des im Abs. 1 lit. a genannten Betrages 4 Cent beträgt, so hat der Bundesminister für Justiz durch Verordnung für das folgende Kalenderjahr die im Abs. 1 genannten Beträge entsprechend zu erhöhen.
 (3) Die Arbeitsvergütung kann statt als Zeitvergütung als Stückvergütung gewährt werden, insoweit dadurch ein Anreiz zu Mehrleistung zu erwarten ist. Die Höhe der Stückvergütung ist auf der Grundlage der Zeitvergütung nach Abs. 1 vom Anstaltsleiter mit Genehmigung des Bundesministeriums für Justiz festzusetzen.
 (4) Zeiten, die ein Strafgefangener während seiner Arbeitszeit in therapeutischer Betreuung oder mit Gesprächen im Rahmen der sozialen Betreuung zubringt, gelten bis zu einem Höchstmaß von fünf Stunden pro Woche für die Gewährung der Arbeitsvergütung als Arbeitsstunden.
 
@@ -550,7 +550,7 @@ Höhe der Arbeitsvergütung
 <!-- {"label":"§ 54a","id":"NOR40023080","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 54a. (1) Dem Strafgefangenen stehen das Hausgeld sowie die Hälfte der Rücklage auch für Leistungen an unterhaltsberechtigte Angehörige oder an Personen, die durch die strafbare Handlung in ihren Rechten verletzt worden sind, sowie zur Schuldentilgung zur Verfügung.
-(2) Strafgefangene, die eine Freiheitsstrafe mit einer Strafzeit von mehr als einem Jahr zu verbüßen haben, sind bei Strafantritt und sobald die Rücklage 10 000 S übersteigt, über die nach Abs. 1 bestehenden Verwendungsmöglichkeiten von Hausgeld und Rücklage zu informieren sowie nach Maßgabe der bestehenden Einrichtungen zu einer sinnvollen Verwendung anzuleiten und dabei zu unterstützen.
+(2) Strafgefangene, die eine Freiheitsstrafe mit einer Strafzeit von mehr als einem Jahr zu verbüßen haben, sind bei Strafantritt und sobald die Rücklage 726 Euro übersteigt, über die nach Abs. 1 bestehenden Verwendungsmöglichkeiten von Hausgeld und Rücklage zu informieren sowie nach Maßgabe der bestehenden Einrichtungen zu einer sinnvollen Verwendung anzuleiten und dabei zu unterstützen.
 (3) Außer den Fällen des Abs. 1 sowie des § 54 Abs. 2 dürfen die Strafgefangenen Hausgeld und Rücklage im Vollzug auch für Anschaffungen verwenden, die ihr Fortkommen nach der Entlassung fördern. Die Entscheidung darüber steht dem Anstaltsleiter zu.
 
 ## § 55
@@ -1114,7 +1114,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 <!-- {"label":"§ 113","id":"NOR40023083","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **Geldbuße**
-§ 113. Die Geldbuße darf den Betrag von 2 000 S nicht übersteigen. Sie ist vom Hausgeld in angemessenen Teilbeträgen einzubehalten.
+§ 113. Die Geldbuße darf den Betrag von 145 Euro nicht übersteigen. Sie ist vom Hausgeld in angemessenen Teilbeträgen einzubehalten.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12037136","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1613,8 +1613,8 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 
 Verfahren
 § 180. (1) Für das Verfahren nach einer bedingten Entlassung gilt § 17 dem Sinne nach.
-(2) Vor der Entscheidung über den Widerruf der bedingten Entlassung hat das Gericht stets in die Akten über das Strafverfahren Einsicht zu nehmen und womöglich den Entlassenen, wenn ein Bewährungshelfer bestellt worden ist, auch diesen zu hören. Vor dem Ausspruch, daß die Entlassung endgültig geworden ist, ist der Sicherheitsbehörde, in deren Sprengel sich der Entlassene aufhält, Gelegenheit zur Stellungnahme zu geben. Außerdem ist vor dieser Entscheidung eine Strafregisterauskunft einzuholen und, wenn ein Bewährungshelfer bestellt worden ist, auch dieser zu hören.
-(3) Das Gericht und die Sicherheitsbehörden (§ 177 Abs. 2 der Strafprozeßordnung 1960) können den Entlassenen in vorläufige Verwahrung nehmen, wenn dringender Verdacht besteht, daß Grund zum Widerruf der bedingten Entlassung vorhanden sei, und die Flucht des Entlassenen zu befürchten ist. Die Beschwerde gegen eine vorläufige Verwahrung hat keine aufschiebende Wirkung.
+(2) Vor der Entscheidung über den Widerruf der bedingten Entlassung hat das Gericht stets in die Akten über das Strafverfahren Einsicht zu nehmen und womöglich den Entlassenen, wenn ein Bewährungshelfer bestellt worden ist, auch diesen zu hören. Vor einer beabsichtigten Verlängerung der Probezeit nach den §§ 53 Abs. 4 oder 54 Abs. 3 des Strafgesetzbuches ist ein ärztlicher oder psychologischer Sachverständiger zu hören. Vor dem Ausspruch, daß die Entlassung endgültig geworden ist, ist der Sicherheitsbehörde, in deren Sprengel sich der Entlassene aufhält, Gelegenheit zur Stellungnahme zu geben. Außerdem ist vor dieser Entscheidung eine Strafregisterauskunft einzuholen und, wenn ein Bewährungshelfer bestellt worden ist, auch dieser zu hören.
+(3) Das Gericht und die Sicherheitsbehörden (§ 177 Abs. 2 der Strafprozeßordnung 1960) können den Entlassenen in vorläufige Verwahrung nehmen, wenn dringender Verdacht besteht, daß Grund zum Widerruf der bedingten Entlassung vorhanden sei, und zu befürchten ist, dass der Entlassene fliehen werde oder die Begehung weiterer mit Strafe bedrohter Handlungen unmittelbar bevorstehe. Die Beschwerde gegen eine vorläufige Verwahrung hat keine aufschiebende Wirkung.
 (4) Davon, daß eine bedingte Entlassung endgültig geworden ist, ist die Sicherheitsbehörde des Aufenthaltsortes des Entlassenen zu benachrichtigen.
 
 ## § 181
@@ -1639,6 +1639,15 @@ Verfahren
 § 182. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut. Der Bundesminister für Justiz hat bei der Vollziehung
 - a) der §§ 44 bis 55 und 75 bis 84 das Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
 - b) der §§ 66 bis 74 und 164 bis 170 das Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz zu pflegen.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40023826","since":"2002-01-01"} -->
+
+**Artikel XII**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 32a, 52, 54a, 113 und 180, BGBl. Nr. 144/1969)**
+(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) (Anm.: betrifft das Strafgesetzbuch)
 
 ## Art. 20
 <!-- {"label":"Art. 20","id":"NOR12160215","since":"1988-03-01"} -->
