@@ -27,6 +27,14 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 1a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40006014","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Teilversicherung in der Krankenversicherung**
+§ 4. In der Krankenversicherung sind überdies auf Grund dieses Bundesgesetzes pflichtversichert:
+- 1. die Bezieher einer Pension (Übergangspension) und die Bezieher von Übergangsgeld gemäß § 156, wenn sie nicht gemäß § 2 Abs. 6 dieses Bundesgesetzes oder gemäß § 4 Abs. 1 Z 8 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 3 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes versichert sind, solange sich diese Personen ständig im Inland aufhalten;
+- 2. die im § 2 Abs. 1 Z 2 genannten Personen für die Dauer eines Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990, BGBl. Nr. 305, sofern nicht im Zeitpunkt des Antrittes des Präsenz- oder Ausbildungsdienstes ein Ausnahmegrund gemäß § 5 gegeben war.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40006016","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -53,6 +61,55 @@ language_status: "official"
 (2) Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
 (3) Die Pflichtversicherung in der Pensionsversicherung endet mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich 15. dieses Monates wegfallen, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Eintritt eines Ausnahmegrundes gemäß § 5.
 (4) Die Pflichtversicherung in der Unfallversicherung endet mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40006018","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**2. Unterabschnitt**
+**Freiwillige Versicherung**
+**Weiterversicherung in der Krankenversicherung**
+§ 8. (1) Personen, die aus der Pflichtversicherung nach diesem Bundesgesetz ausscheiden, können sich, solange sie ihren Wohnsitz im Inland haben und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind, weiterversichern, wenn sie in den vorangegangenen zwölf Monaten mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen nach diesem oder einem anderen Bundesgesetz krankenversichert waren. Die Frist von zwölf Monaten verlängert sich um die Zeiten, während derer der Versicherte
+- a) auf Rechnung eines Versicherungsträgers Anstaltspflege erhält oder auf Rechnung eines Versicherungsträgers in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht ist,
+- b) Anspruch auf Pflegegebührenersatz einem Versicherungsträger gegenüber hat,
+- c) Präsenz- oder Ausbildungsdienst auf Grund der Bestimmungen des Wehrgesetzes 1990 leistet, sofern infolge dieser Zeiten nicht schon Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz besteht.
+(2) Das Recht auf Weiterversicherung ist binnen sechs Monaten nach dem Ausscheiden aus der Pflichtversicherung geltend zu machen. Die Frist beginnt jedoch,
+- a) wenn das Ausscheiden aus der Pflichtversicherung in eine der im Abs. 1 lit. a bis c genannten Zeiten fällt, mit dem Ende der in Betracht kommenden Zeit,
+- b) in den Fällen, in denen gemäß § 182 ein Bescheid zu erlassen ist, mit dem rechtskräftigen Abschluß des Verfahrens.
+(3) Die Krankenversicherung kann ferner, wenn sie die im Abs. 1 bezeichnete Mindestdauer erreicht hat, fortgesetzt werden
+- 1. nach dem Tode des Versicherten
+  - a) vom überlebenden Ehegatten oder
+  - b) von einer überlebenden, gemäß § 78 als Angehörige geltenden Person,
+- 2. nach Nichtigerklärung, Aufhebung oder Scheidung der Ehe vom früheren Ehegatten und
+- 3. nach dem Ausscheiden des Versicherten aus der Pflichtversicherung von einer Person, die in diesem Zeitpunkt als Angehörige im Sinne des § 78 Abs. 7 gegolten hat,
+solange die zur Weiterversicherung berechtigte Person ihren Wohnsitz im Inland hat und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert ist. Die Antragsfrist von sechs Monaten beginnt mit dem auf den Tag des Todes bzw. auf den Tag des Ausscheidens aus der Pflichtversicherung bzw. auf den Tag der Rechtskraft der gerichtlichen Entscheidung über die Nichtigerklärung, Aufhebung oder Scheidung der Ehe bzw. in den Fällen des § 2 Abs. 5 auf den Tag der Beendigung des Verlassenschaftsverfahrens folgenden Tag.
+(4) Die Weiterversicherung schließt zeitlich unmittelbar an das Ende der Pflichtversicherung, in den Fällen des Abs. 2 an das Ende der jeweils in Betracht kommenden Zeit an.
+(5) Personen, die gemäß Abs. 1 oder 3 zur Weiterversicherung berechtigt waren, können dieses Recht, wenn sie binnen sechs Monaten nach dem Ausscheiden aus der Pflichtversicherung die Zuerkennung einer Pension (Übergangspension) beantragt haben, auch noch innerhalb von sechs Monaten nach Ablehnung einer Bescheinigung gemäß § 6 Abs. 2 geltend machen. Die Weiterversicherung beginnt in diesem Fall mit dem auf den Tag der Zustellung des Bescheides über die Ablehnung der Bescheinigung gemäß § 6 Abs. 2 folgenden Tag.
+(6) Die Weiterversicherung endet, außer mit dem Wegfall der Voraussetzungen,
+- 1. mit dem Ende des Kalendermonates, in dem der Versicherte seinen Austritt erklärt hat;
+- 2. wenn die Beiträge für zwei Kalendermonate ganz oder teilweise rückständig sind, mit dem Ende des zweiten Kalendermonates, frühestens jedoch mit dem Ablauf des ersten vollen Kalendermonates, nach dem der Antrag auf Weiterversicherung gestellt wurde.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40006019","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Weiterversicherung in der Pensionsversicherung**
+§ 9. (1) Personen, die
+- a) aus der Pflichtversicherung nach diesem Bundesgesetz ausgeschieden sind oder ausscheiden und die
+- b) in den letzten 24 Monaten vor dem Ausscheiden mindestens zwölf oder in den letzten fünf Jahren vor dem Ausscheiden jährlich mindestens drei Versicherungsmonate in einer oder mehreren gesetzlichen Pensionsversicherungen erworben haben,
+sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zuerkannten Anspruch auf eine laufende Leistung, ausgenommen auf eine Hinterbliebenenpension, hatten, können sich in der Pensionsversicherung weiterversichern, solange sie nicht in einer gesetzlichen Pensionsversicherung pflichtversichert sind oder einen bescheidmäßig zuerkannten Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung haben.
+(2) Die Weiterversicherung ist nur für Personen zulässig, die zuletzt in der Pensionsversicherung nach diesem Bundesgesetz versichert waren. Werden die Voraussetzungen für die Weiterversicherung in mehreren Pensionsversicherungen nach diesem oder einem anderen Bundesgesetz erfüllt, ist die Weiterversicherung nur in einer Pensionsversicherung zulässig, wobei es dem Versicherten freisteht, für welche der in Betracht kommenden Pensionsversicherungen er sich entscheidet.
+(3) Das Recht auf Weiterversicherung ist bis zum Ende des sechsten auf das Ausscheiden aus der Pflichtversicherung bzw. auf das Ende des Anspruches auf die laufende Leistung folgenden Monates geltend zu machen. In den Fällen, in denen gemäß § 182 ein Bescheid zu erlassen ist, beginnt diese Frist mit dem rechtskräftigen Abschluß des Verfahrens.
+(4) Der im Abs. 1 genannte Zeitraum, in dem mindestens zwölf Versicherungsmonate erworben sein müssen, und die im Abs. 3 genannte Frist von sechs Monaten verlängern sich
+- a) um Zeiten eines Pensionsbezuges wegen Erwerbsunfähigkeit oder geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung,
+- b) um die Dauer eines Pensionsfeststellungsverfahrens bis zur Zustellung des Feststellungsbescheides bzw. bis zur rechtskräftigen Entscheidung im Leistungsstreitverfahren,
+- c) um Zeiten des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990,
+- d) um Zeiten des ordentlichen oder außerordentlichen Zivildienstes auf Grund der Bestimmungen des Zivildienstgesetzes, BGBl. Nr. 187/1974.
+(5) Personen, die in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz 60 Versicherungsmonate – ausgenommen Zeiten der Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes – erworben haben, können das Recht auf Weiterversicherung jederzeit geltend machen oder eine beendete Weiterversicherung erneuern.
+(6) Die Weiterversicherung beginnt, unbeschadet der Bestimmungen des § 106 Abs. 1 Z. 3 und 4 mit dem Monatsersten, den der Versicherte wählt, spätestens jedoch mit dem Monatsersten, der auf die Antragstellung folgt. Dem Versicherten steht es frei, in der Folge die Monate zu bestimmen, die er durch Beitragsentrichtung als Monate der Weiterversicherung erwerben will.
+(7) Die Weiterversicherung endet außer mit dem Wegfall der Voraussetzungen
+- 1. mit dem Ende des Kalendermonates, in dem der Versicherte seinen Austritt erklärt hat;
+- 2. wenn Beiträge für mehr als sechs aufeinanderfolgende Monate nicht entrichtet sind, mit dem Ende des letzten durch Beitragsentrichtung erworbenen Versicherungsmonates.
+(8) Bei Witwen (Witwern), die den Betrieb des verstorbenen Ehegatten (der verstorbenen Ehegattin) mindestens drei Jahre fortgeführt haben, sind zur Erfüllung der Vorversicherungszeit gemäß Abs. 5 die Pflichtversicherungszeiten, die der verstorbene Ehegatte (die verstorbene Ehegattin) in der Pensionsversicherung nach diesem Bundesgesetz während des Bestandes der Ehe erworben hat oder bei früherem Wirksamkeitsbeginn dieses Bundesgesetzes erworben hätte, den aus der eigenen Pensionsversicherung der Witwe (des Witwers) erworbenen Versicherungszeiten hinzuzurechnen.
+(9) Bei der Ermittlung der Versicherungsmonate gemäß Abs. 1, 5 und 8 ist § 110 entsprechend anzuwenden. Soweit dabei Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz zu berücksichtigen sind, gilt dessen § 231; soweit dabei Versicherungszeiten nach dem Gewerblichen Sozialversicherungsgesetz zu berücksichtigen sind, gilt dessen § 119.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40006020","since":"1986-01-01","amended_by":"BGBl. Nr. 486/1984"} -->
@@ -178,6 +235,14 @@ aufzubringen.
 
 **Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
 § 24b. Der Versicherungsträger hat die in einem Vorschreibungszeitraum bei ihm eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des zweiten auf das Ende des Vorschreibungszeitraumes folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40006038","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Beiträge zur Krankenversicherung während der Leistung des Präsenz- oder Ausbildungsdienstes**
+§ 25. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Versicherten.
+(2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 78 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe zu leisten.
+(3) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 hat der Versicherte keine Beiträge zu einer von ihm eingegangenen Weiterversicherung zu entrichten. In diesem Fall ist Abs. 2 entsprechend anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40006039","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -425,6 +490,12 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 52. (1) Die Verschollenheit ist bei der Anwendung der Bestimmungen dieses Bundesgesetzes dem Tode gleichzuhalten. Als verschollen gilt hiebei, wessen Aufenthalt länger als ein Jahr unbekannt ist, ohne daß Nachrichten darüber vorliegen, ob er in dieser Zeit noch gelebt hat oder gestorben ist, sofern nach den Umständen hiedurch ernstliche Zweifel an seinem Fortleben begründet werden. Als verschollen gilt nicht, wessen Tod nach den Umständen nicht zweifelhaft ist.
 (2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der gemäß Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR40006074","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Ruhen der Leistungsansprüche bei Leistung des Präsenz- oder Ausbildungsdienstes**
+§ 55. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40006075","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
