@@ -55,6 +55,11 @@ ABSCHNITT X
 ---------------------------------
 § 83. (Anm.: Gegenstandslos)
 
+## § 84
+<!-- {"label":"§ 84","id":"NOR12095091","since":"1965-06-01","amended_by":"BGBl. Nr. 124/1965"} -->
+
+§ 84. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 124/1965)
+
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12094261","since":"1956-02-01"} -->
 
