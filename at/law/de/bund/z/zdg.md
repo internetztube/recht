@@ -20,14 +20,14 @@ language_status: "official"
 § 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes besagt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12063466","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 2","id":"NOR12064375","since":"1993-08-26","amended_by":"BGBl. Nr. 597/1993"} -->
 
 § 2. (1) (Verfassungsbestimmung) Der Wehrpflichtige im Sinne des Wehrgesetzes 1990 – WG, BGBl. Nr. 305, der tauglich zum Wehrdienst befunden wurde, kann nach Maßgabe des § 5 Abs. 1, 4 und 5 ausdrücklich erklären,
 - 1. die Wehrpflicht nicht erfüllen zu können, weil er es – von den Fällen der persönlichen Notwehr oder Nothilfe abgesehen – aus Gewissensgründen ablehnt, Waffengewalt gegen andere Menschen anzuwenden und daher bei Leistung des Wehrdienstes in Gewissensnot geraten würde,
 - 2. aus den in Z 1 angeführten Gründen Zivildienst leisten und die Zivildienstpflichten gewissenhaft erfüllen zu wollen und
 - 3. keinem der in § 5a Abs. 1 Z 2 genannten Wachkörper anzugehören.
 Er hat nach Maßgabe der Bestimmungen dieses Bundesgesetzes Zivildienst zu leisten. Die Dauer des Zivildienstes kann die Dauer des Wehrdienstes übersteigen.
-(2) Der Wehrpflichtige hat der Erklärung nach Abs. 1 einen Lebenslauf und eine Strafregisterbescheinigung gemäß § 10 des Strafregistergesetzes 1968, BGBl. Nr. 277, oder den Nachweis über die Einbringung des Antrages auf Ausstellung einer solchen Bescheinigung beizuschließen, deren Ausstellungsdatum nicht länger als einen Monat zurückliegen darf. Mit Rechtskraft des Bescheides, mit dem die rechtsgültige Abgabe der Erklärung nach Abs. 1 festgestellt wird (§ 5 Abs. 4), ist der Wehrpflichtige zivildienstpflichtig. Ein zu diesem Zeitpunkt bestehender Einberufungsbefehl tritt außer Kraft.
+(2) Der Wehrpflichtige hat der Erklärung nach Abs. 1 einen Lebenslauf und eine Strafregisterbescheinigung gemäß § 10 des Strafregistergesetzes 1968, BGBl. Nr. 277, oder den Nachweis über die Einbringung des Antrages auf Ausstellung einer solchen Bescheinigung beizuschließen, deren Ausstellungsdatum nicht länger als einen Monat zurückliegen darf.
 (3) Der Zivildienst (Abschnitt IIa) ist außerhalb des Bundesheeres zu leisten.
 
 ## § 3
