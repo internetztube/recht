@@ -301,6 +301,11 @@ Straf- und Schlußbestimmungen
 
 § 27b. § 11 Abs. 1 lit. c letzter Halbsatz, § 17 Abs. 4 lit. b, § 25 Abs. 1 erster Satz, § 25 Abs. 4 sowie § 28 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 
+## § 27c
+<!-- {"label":"§ 27c","id":"NOR40026727","since":"2002-01-19"} -->
+
+§ 27c. § 11a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40009391","since":"2000-07-12","amended_by":"BGBl. I Nr. 48/2000"} -->
 
