@@ -1216,6 +1216,13 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 **(LGBl. Nr. 9/1996)**
 Artikel I Z 2, 4, 7, 11 und 12 ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38.
 
+## Art. 3
+<!-- {"label":"Art. 3","id":"LBG40007965","since":"1996-09-01","amended_by":"LGBl. Nr. 9/1996"} -->
+
+**Artikel III**
+**(Verfassungsbestimmung) (LGBl. Nr. 9/1996)**
+Dieses Gesetz tritt mit 1. Jänner 1996 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012256","since":"1992-07-01"} -->
 
