@@ -68,13 +68,13 @@ Erfordernisse zur Ausübung der Rechtsanwaltschaft.
 § 4. Wo und in welcher Weise und Art die Rechtsanwaltsprüfung abzulegen ist, wird durch das Rechtsanwaltsprüfungsgesetz, BGBl. Nr. 556/1985, geregelt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40012433","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 5","id":"NOR40045397","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 § 5. (1) Wer die Rechtsanwaltschaft erlangen will, hat unter Nachweis aller gesetzlichen Erfordernisse bei dem Ausschuß der Rechtsanwaltskammer, in deren Sprengel er seinen Kanzleisitz nimmt, unter Angabe des letzteren seine Eintragung in die Liste der Rechtsanwälte zu erwirken.
 (2) Die Eintragung in die Liste ist zu verweigern, wenn der Bewerber eine Handlung begangen hat, die ihn des Vertrauens unwürdig macht. Der Ausschuß hat die notwendigen Erhebungen zu pflegen und, wenn die Eintragung verweigert werden soll, den Bewerber vorher einzuvernehmen.
 (3) Sonst ist, wenn dem Bewerber nicht ein Grund nach strafgesetzlichen Vorschriften oder nach den Bestimmungen dieses Gesetzes entgegensteht, die Eintragung zu bewilligen.
 (4) Inwiefern die Eintragung infolge eines Disziplinarerkenntnisses zu verweigern ist, bestimmen die Disziplinarvorschriften.
-(5) Die erfolgte Eintragung ist dem Oberlandesgericht, dem Obersten Gerichtshof und dem Bundesministerium für Justiz durch den Ausschuß anzuzeigen und im Amtsblatt zur Wiener Zeitung und in der amtlichen Landeszeitung zu veröffentlichen.
+(5) Die erfolgte Eintragung ist dem Oberlandesgericht, dem Obersten Gerichtshof und dem Bundesministerium für Justiz durch den Ausschuß anzuzeigen sowie im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
 (6) Wird die Eintragung wegen Vertrauensunwürdigkeit abgewiesen, so kann ein neuerliches Eintragungsansuchen bei keiner Rechtsanwaltskammer vor Ablauf von drei Jahren seit der rechtskräftigen Abweisung gestellt werden.
 
 ## § 5a
@@ -113,13 +113,53 @@ Rechte und Pflichten der Rechtsanwälte.
 (4) Die Berufsbezeichnung Rechtsanwalt dürfen nur die in den Listen der Rechtsanwaltskammern eingetragenen Personen führen. Andere Personen, die auf Grund ausländischer Vorschriften die Berufsbezeichnung Rechtsanwalt zu führen berechtigt sind, dürfen in der Republik Österreich diese Berufsbezeichnung nur mit dem Hinweis auf den Ort ihres Kanzleisitzes im Ausland führen.
 (5) Wird ein Rechtsanwalt als Mediator tätig, so hat er auch dabei die ihn als Rechtsanwalt treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40045398","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 8a. (1) Der Rechtsanwalt ist verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, deren Art es besonders nahe legt, dass sie mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen könnten, und bei denen er
+- 1. für seine Partei an der Planung oder Durchführung mitwirkt und die Folgendes betreffen:
+  - a) den Kauf oder den Verkauf von Immobilien oder Unternehmen;
+  - b) die Verwaltung von Geld, Wertpapieren oder sonstigen Vermögenswerten, die Eröffnung oder Verwaltung von Bank-, Spar- oder Wertpapierkonten;
+  - c) die Gründung, den Betrieb oder die Verwaltung von Treuhandgesellschaften, Gesellschaften oder ähnlichen Strukturen einschließlich der Beschaffung der zur Gründung, zum Betrieb oder zur Verwaltung von Gesellschaften erforderlichen Mittel; oder
+- 2. in Vertretung seiner Partei Finanz- oder Immobilientransaktionen durchführt.
+(2) Der Rechtsanwalt hat geeignete Kontroll- und Mitteilungsverfahren innerhalb seiner Kanzlei einzuführen, um in den Fällen des Abs. 1 Z 1 und 2 der Durchführung von Geschäften vorzubeugen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen könnten.
+
+## § 8b
+<!-- {"label":"§ 8b","id":"NOR40045399","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 8b. (1) Bei Vorliegen eines der in § 8a Abs. 1 Z 1 und 2 angeführten Geschäfte ist der Rechtsanwalt verpflichtet, die Identität seiner Partei jedenfalls festzustellen
+- 1. bei Anknüpfung eines auf Dauer angelegten Auftragsverhältnisses;
+- 2. bei allen sonstigen Geschäften, bei denen die Auftragssumme (die Bemessungsgrundlage nach den Autonomen Honorar-Richtlinien für Rechtsanwälte) mindestens 15 000 Euro beträgt, und zwar unabhängig davon, ob das Geschäft in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, getätigt wird; ist die Auftragssumme (die Höhe der Bemessungsgrundlage) zunächst nicht bekannt, so ist die Identität festzustellen, sobald absehbar ist oder fest steht, dass die Auftragssumme (die Höhe der Bemessungsgrundlage) voraussichtlich mindestens 15 000 Euro beträgt; oder
+- 3. wenn er den begründeten Verdacht hat, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient.
+Hegt der Rechtsanwalt Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er Gewissheit, dass sie nicht auf eigene Rechnung handelt, so hat er angemessene Maßnahmen zur Einholung von Informationen über die tatsächliche Identität der Personen zu setzen, für deren Rechnung die Partei handelt. Kommt die Partei einem Auskunftsverlangen des Rechtsanwalts im Rahmen seiner Identifizierungsverpflichtung nicht nach, so ist der Bundesminister für Inneres (Bundeskriminalamt) zu verständigen.
+(2) Die Identität einer Partei oder eines Treugebers ist durch persönliche Vorlage eines amtlichen Lichtbildausweises oder - wo dies nicht möglich ist - einen amtlich dokumentierten, in gleicher Weise beweiskräftigen Vorgang festzustellen. Als amtlicher Lichtbildausweis in diesem Sinne gelten von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren, erkennbaren Kopfbild der betreffenden Person versehen sind und den Namen, die Unterschrift und - soweit dies nach dem Recht des ausstellenden Staates vorgesehen ist - auch das Geburtsdatum der Person sowie die ausstellende Behörde enthalten. Schreitet für die Partei ein Vertreter ein, so ist dessen Identität in gleicher Weise festzustellen. Die Vertretungsbefugnis ist anhand geeigneter Bescheinigungen zu überprüfen. Ist die Partei in den Fällen des § 8a Abs. 1 Z 1 und 2 bei Anknüpfung eines auf Dauer angelegten Auftragsverhältnisses oder bei der Durchführung eines Geschäfts nicht physisch anwesend (Ferngeschäft), so hat der Rechtsanwalt geeignete und beweiskräftige Maßnahmen zu ergreifen, um die Identität der Partei verlässlich festzustellen.
+(3) Die Feststellung der Identität kann unterbleiben, wenn die Partei ein Kredit- oder Finanzinstitut ist, das den Vorschriften der Richtlinie 91/308/EWG in der Fassung der Richtlinie 2001/97/EG unterliegt oder welches in einem Drittland ansässig ist, das den Anforderungen dieser Richtlinie gleichwertige Anforderungen stellt.
+(4) Der Rechtsanwalt hat die nach Abs. 2 zur Feststellung der Identität vorgelegten Unterlagen soweit als möglich im Original aufzubewahren. Bei amtlichen Lichtbildausweisen und anderen Unterlagen, deren Aufbewahrung im Original nicht möglich oder nicht tunlich ist, sind Kopien anzufertigen und aufzubewahren.
+
+## § 8c
+<!-- {"label":"§ 8c","id":"NOR40045400","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 8c. (1) Besteht in den Fällen des § 8a Abs. 1 Z 1 und 2 der begründete Verdacht, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient, so hat der Rechtsanwalt hievon unverzüglich den Bundesminister für Inneres (Bundeskriminalamt) in Kenntnis zu setzen (Verdachtsmeldung). Der Rechtsanwalt ist aber nicht zur Verdachtsmeldung hinsichtlich solcher Tatsachen verpflichtet, die er von einer oder über eine Partei im Rahmen der Rechtsberatung oder im Zusammenhang mit ihrer Vertretung vor einem Gericht oder einer diesem vorgeschalteten Behörde oder Staatsanwaltschaft erfahren hat, es sei denn, dass die Partei für den Rechtsanwalt erkennbar die Rechtsberatung offenkundig zum Zweck der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) in Anspruch nimmt. Von einer Verdachtsmeldung oder einer Meldung an den Bundesminister für Inneres (Bundeskriminalamt) nach § 8b darf der Rechtsanwalt seine Partei in Kenntnis setzen, soweit dies notwendig ist, um die Partei von der Vornahme verbotener Handlungen und Unterlassungen abzuhalten, die mit Geldwäsche zusammenhängen könnten.
+(2) Hat der Rechtsanwalt eine Verdachtsmeldung nach Abs. 1 zu erstatten, so darf er das Geschäft nicht vornehmen, bevor er den Bundesminister für Inneres (Bundeskriminalamt) benachrichtigt hat. Der Rechtsanwalt ist berechtigt, vom Bundesminister für Inneres (Bundeskriminalamt) zu verlangen, dass dieser entscheidet, ob gegen die unverzügliche Durchführung des Geschäfts Bedenken bestehen; äußert sich der Bundesminister für Inneres (Bundeskriminalamt) nicht bis zum Ende des folgenden Werktags, so darf das Geschäft unverzüglich durchgeführt werden. Falls der Verzicht auf die Durchführung des Geschäfts aber nicht möglich ist oder durch einen solchen Verzicht die Ermittlung des Sachverhalts oder die Sicherstellung der Vermögenswerte erschwert oder verhindert würde, so hat der Rechtsanwalt dem Bundesminister für Inneres (Bundeskriminalamt) unmittelbar danach die nötige Information zu erteilen.
+(3) Der Bundesminister für Inneres (Bundeskriminalamt) ist ermächtigt, anzuordnen, dass die Durchführung eines solchen Geschäfts zu unterbleiben hat oder vorläufig aufzuschieben ist. Der Bundesminister für Inneres (Bundeskriminalamt) hat den Rechtsanwalt, die Partei und die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Mit der Verständigung des Rechtsanwalts gilt diese Anordnung als erlassen. Die Verständigung der Partei hat den Hinweis zu enthalten, dass sie oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung ihrer Rechte an den unabhängigen Verwaltungssenat zu erheben; auf die in § 67c AVG enthaltenen Bestimmungen für solche Beschwerden ist hinzuweisen. Sobald die Partei von einer solchen Anordnung zu verständigen wäre, darf der Rechtsanwalt seine Partei jedenfalls davon in Kenntnis setzen.
+(4) Der Bundesminister für Inneres (Bundeskriminalamt) hat die Anordnung nach Abs. 3 aufzuheben, sobald die Voraussetzungen für die Erlassung weggefallen sind oder die Staatsanwaltschaft erklärt, dass die Voraussetzungen für die Erlassung einer einstweiligen Verfügung nach § 144a StPO nicht bestehen. Die Anordnung tritt im Übrigen außer Kraft,
+- 1. wenn seit ihrer Erlassung sechs Monate vergangen sind, oder
+- 2. sobald das Gericht über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 144a StPO rechtskräftig entschieden hat.
+
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40012439","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 9","id":"NOR40045401","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 § 9. (1) Der Rechtsanwalt ist verpflichtet, die übernommenen Vertretungen dem Gesetz gemäß zu führen und die Rechte seiner Partei gegen jedermann mit Eifer, Treue und Gewissenhaftigkeit zu vertreten. Er ist befugt, alles, was er nach dem Gesetz zur Vertretung seiner Partei für dienlich erachtet, unumwunden vorzubringen, ihre Angriffs- und Verteidigungsmittel in jeder Weise zu gebrauchen, welche seinem Auftrag, seinem Gewissen und den Gesetzen nicht widerstreiten.
 (1a) Der Rechtsanwalt ist entsprechend den technischen und organisatorischen Möglichkeiten und den Erfordernissen einer geordneten Rechtspflege nach Maßgabe von Richtlinien gemäß § 37 Z 6 verpflichtet, für die zur Wahrung, Verfolgung und Durchsetzung der ihm anvertrauten Interessen notwendigen Einrichtungen, insbesondere um sich im Verkehr mit Gerichten des elektronischen Rechtsverkehrs (§ 89a GOG) zu bedienen, Sorge zu tragen.
 (2) Der Rechtsanwalt ist zur Verschwiegenheit über die ihm anvertrauten Angelegenheiten und die ihm sonst in seiner beruflichen Eigenschaft bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse seiner Partei gelegen ist, verpflichtet. Er hat in gerichtlichen und sonstigen behördlichen Verfahren nach Maßgabe der verfahrensrechtlichen Vorschriften das Recht auf diese Verschwiegenheit.
 (3) Das Recht des Rechtsanwaltes auf Verschwiegenheit nach Abs. 2 zweiter Satz darf durch gerichtliche oder sonstige behördliche Maßnahmen, insbesondere durch Vernehmung von Hilfskräften des Rechtsanwaltes oder dadurch, daß die Herausgabe von Schriftstücken, Bild-, Ton- oder Datenträgern aufgetragen wird oder diese beschlagnahmt werden, nicht umgangen werden; besondere Regelungen zur Abgrenzung dieses Verbotes bleiben unberührt.
+(4) Bei Vorliegen eines der im § 8a Abs. 1 Z 1 und 2 angeführten Geschäfte hat der Rechtsanwalt dem Bundesminister für Inneres (Bundeskriminalamt) auf Anfrage über alle ihm bekannten Umstände Auskunft zu erteilen, soweit dies zur Klärung eines gegen die Partei gerichteten Verdachts auf Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) erforderlich ist. Diese Verpflichtung entfällt unter den in § 8c Abs. 1 zweiter Satz genannten Voraussetzungen.
+(5) Die gutgläubige Mitteilung an den Bundesminister für Inneres (Bundeskriminalamt) gemäß §§ 8b und 8c gilt nicht als Verletzung der Verschwiegenheitspflicht sowie anderer vertraglicher oder durch Rechts- und Verwaltungsvorschriften geregelter Bekanntmachungsbeschränkungen (Geheimhaltungspflichten) und zieht für den Rechtsanwalt keinerlei nachteilige Rechtsfolgen nach sich.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40045402","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 9a. Abweichend von § 40 Abs. 2 BWG gilt bei Anderkonten von Rechtsanwälten, dass die Identität der Personen, auf deren Rechnung die Gelder erliegen, vom Rechtsanwalt festzustellen ist (§ 8b Abs. 2). Informationen über die tatsächliche Identität dieser Personen sind dem Kreditinstitut auf Anforderung bekannt zu geben. Die Unterlagen zum Nachweis von deren Identität sind vom Rechtsanwalt aufzubewahren (§ 8b Abs. 4).
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40012440","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -136,10 +176,12 @@ Rechte und Pflichten der Rechtsanwälte.
 (3) Diese Verpflichtung entfällt, wenn die Partei dem Rechtsanwalt das Mandat widerruft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40012442","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 12","id":"NOR40045403","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 §. 12. (1) Wenn die Vertretung aufgehört hat, ist der Rechtsanwalt verpflichtet, der Partei über Verlangen die ihr gehörigen Urkunden und Acten im Originale auszuhändigen, ist aber berechtigt, falls seine Vertretungskosten nicht berichtigt wären, die zu deren Feststellung nöthigen Abschriften der auszufolgenden Schriftstücke auf Kosten der Partei anzufertigen und zurückzubehalten.
 (2) Schriftenentwürfe, Briefe der Partei an den Rechtsanwalt und andere Handacten, endlich Nachweise über geleistete und ihm noch nicht rückersetzte Zahlungen der Partei auszufolgen, ist der Rechtsanwalt niemals verpflichtet, wohl aber gehalten, derselben auf ihr Verlangen und ihre Kosten Abschriften hievon auszuhändigen. Diese Verpflichtungen, sowie die Verbindlichkeit zur Aufbewahrung der Acten erlöschen nach fünf Jahren, von dem Zeitpuncte an gerechnet, als die Vertretung aufgehört hat.
+(3) Die Verpflichtung zur Aufbewahrung von Unterlagen nach § 8b Abs. 4 endet frühestens nach fünf Jahren von dem Zeitpunkt an gerechnet, an dem das Auftragsverhältnis mit der Partei beendet worden ist.
+(4) Belege und Aufzeichnungen über eines der in § 8a Abs. 1 Z 1 und 2 angeführten Geschäfte sind mindestens fünf Jahre ab Abschluss des betreffenden Geschäfts aufzubewahren.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40012443","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
@@ -206,9 +248,9 @@ Rechte und Pflichten der Rechtsanwälte.
 - c) der Betrieb solcher Beschäftigungen, welche dem Ansehen des Rechtsanwaltsstandes zuwiderlaufen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40012453","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 21","id":"NOR40045404","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§. 21. Die Wahl und Aenderung des Kanzleisitzes ist dem Rechtsanwalt gestattet; jedoch hat er vor seiner Uebersiedlung die Anzeige hievon bei dem Ausschusse seiner Rechtsanwaltskammer, sowie bei jenem des neugewählten Kanzleisitzes zu erstatten. Diese Anzeige ist vom Ausschusse der Rechtsanwaltskammer durch die Wiener und amtliche Landeszeitung kund zu machen und hievon das Oberlandesgericht, der oberste Gerichtshof und das Staatsamt für Justiz in Kenntniß zu setzen.
+§. 21. Die Wahl und Aenderung des Kanzleisitzes ist dem Rechtsanwalt gestattet; jedoch hat er vor seiner Uebersiedlung die Anzeige hievon bei dem Ausschusse seiner Rechtsanwaltskammer, sowie bei jenem des neugewählten Kanzleisitzes zu erstatten. Diese Anzeige ist vom Ausschusse der Rechtsanwaltskammer im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) unverzüglich und allgemein zugänglich zu veröffentlichen und hievon das Oberlandesgericht, der oberste Gerichtshof und das Staatsamt für Justiz in Kenntniß zu setzen.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40022103","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -221,9 +263,10 @@ Rechte und Pflichten der Rechtsanwälte.
 (6) Die Versicherer sind verpflichtet, der zuständigen Rechtsanwaltskammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der zuständigen Rechtsanwaltskammer über solche Umstände Auskunft zu erteilen, und zwar bei sonstigem Fortbestand der Deckungspflicht des Versicherers bis zwei Wochen nach der Verständigung.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40012455","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
+<!-- {"label":"§ 21b","id":"NOR40045405","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§ 21b. Der Rechtsanwalt hat für eine umfassende Ausbildung des Rechtsanwaltsanwärters entsprechend dem Berufsbild des Rechtsanwalts Sorge zu tragen und ihn dementsprechend hauptberuflich zu verwenden.
+§ 21b. (1) Der Rechtsanwalt hat für eine umfassende Ausbildung des Rechtsanwaltsanwärters entsprechend dem Berufsbild des Rechtsanwalts Sorge zu tragen und ihn dementsprechend hauptberuflich zu verwenden.
+(2) Der Rechtsanwalt hat den Rechtsanwaltsanwärter sowie die sonstigen bei ihm Beschäftigten durch geeignete Maßnahmen mit den Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, vertraut zu machen. Diese Maßnahmen schließen unter anderem die Teilnahme des Rechtsanwalts und des Rechtsanwaltsanwärters an besonderen Fortbildungsprogrammen (§ 28 Abs. 2) zur Erkennung mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängender Geschäfte und richtigem Verhalten in solchen Fällen ein.
 
 ## § 21c
 <!-- {"label":"§ 21c","id":"NOR40012456","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
@@ -282,9 +325,10 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (2) Die Rechtsanwaltskammern sind Körperschaften des öffentlichen Rechtes; sie sind berechtigt, das Staatswappen zu führen. Das Amtssiegel einer Rechtsanwaltskammer hat das Staatswappen und als Umschrift die Bezeichnung der Rechtsanwaltskammer zu enthalten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40012462","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 23","id":"NOR40045406","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§. 23. Die Rechtsanwaltskammer besorgt ihre Geschäfte theils unmittelbar in Plenarversammlungen, theils mittelbar durch ihren Ausschuß. Sowohl der Kammer als dem Ausschusse obliegt die Wahrung der Ehre, des Ansehens und der Rechte wie auch die Ueberwachung der Pflichten des Rechtsanwaltsstandes.
+§ 23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte, die in die Liste dieser Rechtsanwaltkammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
+(2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens, der Rechte und der Unabhängigkeit sowie die Überwachung der Pflichten des Rechtsanwaltsstandes.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40012463","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -329,7 +373,7 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (5) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie die Satzungen der Versorgungseinrichtungen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen und die Satzungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40012467","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 28","id":"NOR40045407","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 §. 28. (1) Zu dem Wirkungskreise des Ausschusses gehören:
 - a) die Führung der Rechtsanwaltsliste, insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
@@ -342,7 +386,7 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 - h) die Bestellung eines mittlerweiligen Stellvertreters in den von diesem Gesetz oder dem Disziplinarstatut angeordneten Fällen;
 - i) die Bestellung eines Rechtsanwalts nach den §§ 45 oder 45a und die Entscheidung über Ansprüche nach § 16 Abs. 4;
 - k) die Einberufung der ordentlichen und außerordentlicher Plenarversammlungen der Rechtsanwaltskammer;
-- l) die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen;
+- l) bezogen auf das Bundesland, für das die Rechtsanwaltskammer errichtet wurde, die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen; bezogen auf andere Bundesländer bzw. das ganze Bundesgebiet die Erstattung derartiger Äußerungen an den Österreichischen Rechtsanwaltskammertag;
 - m) die Durchführung, gegebenenfalls die Anerkennung von für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen gemäß den vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien.
 (2) Dem Ausschuß obliegen außerdem alle Aufgaben, die nicht durch Gesetz einem anderen Organ zugewiesen sind.
 (3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß für nötig findet oder wenn es ein Fünftel der Kammermitglieder verlangt.
@@ -393,27 +437,30 @@ Erlöschung der Rechtsanwaltschaft.
 (6) Abs. 1 Z 1 und Abs. 5 gelten sinngemäß für den Verlust der Staatsangehörigkeit zu einem der in § 1 Abs. 3 und § 30 Abs. 5 genannten Staaten. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger eines der in § 1 Abs. 3 und § 30 Abs. 5 genannten Staaten bleibt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40012474","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 35","id":"NOR40045408","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 V. ABSCHNITT
 Österreichischer Rechtsanwaltskammertag
 § 35. (1) Der Österreichische Rechtsanwaltskammertag setzt sich aus den Rechtsanwaltskammern Österreichs zusammen. Er ist eine Körperschaft des öffentlichen Rechtes und hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
 (2) Der Österreichische Rechtsanwaltskammertag ist berechtigt, das Staatswappen zu führen; sein Amtssiegel hat das Staatswappen und die Umschrift "Österreichischer Rechtsanwaltskammertag" zu enthalten.
-(3) Der Österreichische Rechtsanwaltskammertag ist, soweit es die österreichische Rechtsanwaltschaft in ihrer Gesamtheit betrifft, zur Wahrung ihrer Rechte und Angelegenheiten sowie zu ihrer Vertretung berufen.
+(3) Der Österreichische Rechtsanwaltskammertag ist, soweit die österreichische Rechtsanwaltschaft in ihrer Gesamtheit oder über den Wirkungsbereich einer einzelnen Rechtsanwaltskammer hinaus betroffen ist, zur Wahrung ihrer Rechte und Angelegenheiten sowie zu ihrer Vertretung berufen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40012475","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 36","id":"NOR40045409","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 § 36. (1) Dem Österreichischen Rechtsanwaltskammertag obliegen besonders
 - 1. die Erstattung von Gesetzesvorschlägen und Gutachten zu Gesetzesentwürfen sowie die Anzeige von Mängeln der Rechtspflege und Verwaltung bei der zuständigen Stelle und die Erstattung von Vorschlägen zur Verbesserung von Rechtspflege und Verwaltung;
-- 2. die Beschlußfassung über Maßnahmen zur Förderung der Ausübung des Rechtsanwaltsberufs.
+- 2. die Beschlussfassung über Maßnahmen zur Förderung der Ausübung des Rechtsanwaltsberufs, insbesondere
+  - a) zur Erhaltung der Unabhängigkeit des Rechtsanwaltsstandes sowie
+  - b) zur Aus- und Fortbildung;
+- 3. die Vertretung der österreichischen Rechtsanwaltschaft gegenüber anderen Berufsorganisationen des In- und Auslandes mit gleichem oder ähnlichem Aufgabenbereich.
 (2) Hierdurch werden Rechte der Rechtsanwaltskammern nicht berührt.
-(3) Jede Rechtsanwaltskammer kann dem Österreichischen Rechtsanwaltskammertag mit dessen Zustimmung die Verwaltung der Versorgungseinrichtung der Rechtsanwaltskammer sowie die Durchführung und Anerkennung der für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen übertragen.
+(3) Jede Rechtsanwaltskammer kann dem Österreichischen Rechtsanwaltskammertag mit dessen Zustimmung in ihren Aufgabenbereich fallende Angelegenheiten zur Wahrnehmung übertragen, und zwar die Verwaltung der Versorgungseinrichtung der Rechtsanwaltskammer, die Durchführung und Anerkennung der für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen, die Verhandlung und den Abschluss von Versicherungsverträgen und die Führung von Treuhandbüchern.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40012476","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 37","id":"NOR40045410","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§ 37. Der Österreichische Rechtsanwaltskammertag kann Richtlinien erlassen
+§ 37. (1) Der Österreichische Rechtsanwaltskammertag kann Richtlinien erlassen
 - 1. zur Ausübung des Rechtsanwaltsberufs;
 - 2. zur Überwachung der Pflichten des Rechtsanwalts;
 - 2a. für die Ausübung der Tätigkeit eines mittlerweiligen Stellvertreters, insbesondere über seine Rechte und Pflichten dem Rechtsanwalt, dem ehemaligen Rechtsanwalt oder dessen Rechtsnachfolger gegenüber sowie über seine Entlohnung, zur Wahrung der Interessen der betroffenen Parteien und über die Führung der Kanzlei;
@@ -422,11 +469,12 @@ V. ABSCHNITT
 - 4. für die von den Rechtsanwälten für ihre Leistungen zu vereinbarenden Entlohnungen;
 - 5. für die Vergabe von Standesauszeichnungen;
 - 6. zur Festlegung der Verpflichtung nach § 9 Abs. 1a.
+(2) Die vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien sind im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) dauerhaft bereitzustellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40012477","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 38","id":"NOR40045411","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§ 38. Die Organe des Österreichischen Rechtsanwaltskammertags sind die Vertreterversammlung und der Präsidentenrat.
+§ 38. Die Organe des Österreichischen Rechtsanwaltskammertags sind die Vertreterversammlung, der Präsidentenrat und das Präsidium.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40012478","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -436,10 +484,10 @@ V. ABSCHNITT
 (3) Die Vertretung eines Delegierten durch einen anderen derselben oder einer anderen Rechtsanwaltskammer ist zulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40012479","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 40","id":"NOR40045412","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§ 40. (1) Die Vertreterversammlung ist beschlußfähig, wenn mindestens sechs Rechtsanwaltskammern vertreten sind.
-(2) Die Vertreterversammlung faßt ihre Beschlüsse mit einfacher Mehrheit. Hierbei hat jeder Delegierte eine Stimme. Für das Zustandekommen eines Beschlusses ist überdies erforderlich, daß für ihn die Delegierten von mindestens sechs Rechtsanwaltskammern stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag; ist der Vorsitzende nicht auch Delegierter, so hat er nur bei Stimmengleichheit ein Stimmrecht.
+§ 40. (1) Die Vertreterversammlung ist beschlussfähig, wenn mindestens sechs Rechtsanwaltskammern durch die Mehrheit ihrer Delegierten oder deren Bevollmächtigte (§ 39 Abs. 3) vertreten sind.
+(2) Die Vertreterversammlung fasst ihre Beschlüsse mit einfacher Mehrheit. Hierbei hat jeder Delegierte eine Stimme. Für das Zustandekommen eines Beschlusses ist überdies erforderlich, dass für ihn jeweils die Mehrheit der Delegierten von mindestens sechs Rechtsanwaltskammern stimmt. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden (§ 41 Abs. 3) den Ausschlag; ist der Vorsitzende nicht auch Delegierter, so hat er nur bei Stimmengleichheit ein Stimmrecht.
 (3) Der Vertreterversammlung obliegen:
 - 1. die Erlassung von Richtlinien (§ 37);
 - 2. die Wahl des Präsidenten und der Präsidenten-Stellvertreter sowie der Rechnungsprüfer;
@@ -450,21 +498,44 @@ V. ABSCHNITT
 - 7. die Erlassung der Geschäftsordnung des Österreichischen Rechtsanwaltskammertags.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40022107","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 41","id":"NOR40045413","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§ 41. (1) Die Vertreterversammlung wählt aus den Mitgliedern der einzelnen Rechtsanwaltskammern den Präsidenten und zwei Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags. Sie gehören für die Dauer ihres Amtes der Vertreterversammlung auch dann an, wenn sie nicht Delegierte sind, haben jedoch in diesem Fall - vorbehaltlich des § 40 Abs. 2 letzter Satz - kein Stimmrecht.
-(2) Die Amtsdauer des Präsidenten und der Präsidenten-Stellvertreter beträgt drei Jahre. Scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Der § 25 Abs. 2 und 3 gilt sinngemäß. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt § 40 Abs. 1 und 2 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Vertreterversammlung erforderlich ist.
+§41. (1) Die Vertreterversammlung wählt unter den für Beschlüsse erforderlichen Voraussetzungen (§40 Abs.1 und 2) aus den Mitgliedern der einzelnen Rechtsanwaltskammern den Präsidenten und drei Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags. Der Präsident und die drei Präsidenten-Stellvertreter gehören für die Dauer ihres Amtes der Vertreterversammlung auch dann an, wenn sie nicht Delegierte sind, haben jedoch in diesem Fall - vorbehaltlich des §40 Abs.2 letzter Satz - kein Stimmrecht.
+(2) Die Amtsdauer des Präsidenten und der Präsidenten-Stellvertreter beträgt drei Jahre. Scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Der §25 Abs.2 und 3 gilt sinngemäß. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt §40 Abs.1 und 2 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Vertreterversammlung erforderlich ist.
 (3) Der Präsident oder einer der Präsidenten-Stellvertreter führt den Vorsitz in der Vertreterversammlung.
 (4) Der Präsident hat die Vertreterversammlung nach Bedarf, mindestens jedoch einmal jährlich und überdies auf Verlangen von zwei Rechtsanwaltskammern oder von mindestens fünf Delegierten jederzeit einzuberufen. Zwischen Einberufung und Tagung hat ein Zeitraum von mindestens vierzehn Tagen zu liegen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40022108","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 42","id":"NOR40045414","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§ 42. (1) Der Präsidentenrat des Österreichischen Rechtsanwaltskammertags besteht aus dessen Präsidenten, den beiden Präsidenten-Stellvertretern und den Präsidenten der einzelnen Rechtsanwaltskammern. Den Vorsitz im Präsidentenrat führt der Präsident des Österreichischen Rechtsanwaltskammertags. Ist der Präsident einer Rechtsanwaltskammer auch Präsident des Österreichischen Rechtsanwaltskammertags, so vertritt ihn ein Präsidenten-Stellvertreter seiner Rechtsanwaltskammer und übt auch das Stimmrecht dieser Rechtsanwaltskammer aus.
-(2) Im Verhinderungsfall wird der Präsident des Österreichischen Rechtsanwaltskammertags durch einen der Präsidenten-Stellvertreter, der Präsident einer Rechtsanwaltskammer durch einen Präsidenten-Stellvertreter, ist auch dieser verhindert, durch ein vom Präsidenten bevollmächtigtes sonstiges Mitglied des Ausschusses seiner Rechtsanwaltskammer oder durch einen von ihm bevollmächtigten Präsidenten einer anderen Rechtsanwaltskammer vertreten.
+§ 42. (1) Der Präsidentenrat des Österreichischen Rechtsanwaltskammertags besteht aus den Präsidenten der einzelnen Rechtsanwaltskammern. Den Vorsitz im Präsidentenrat führt für jeweils sechs Monate eine Rechtsanwaltskammer. Mitglieder des Präsidiums des Österreichischen Rechtsanwaltskammertags können nicht Mitglied des Präsidentenrates sein.
+(2) Im Verhinderungsfall wird der Präsident einer Rechtsanwaltskammer durch einen Präsidenten-Stellvertreter, ist auch dieser verhindert, durch ein vom Präsidenten bevollmächtigtes sonstiges Mitglied des Ausschusses seiner Rechtsanwaltskammer oder durch einen von ihm bevollmächtigten Präsidenten einer anderen Rechtsanwaltskammer vertreten. Mitglieder des Präsidiums des Österreichischen Rechtsanwaltskammertags können den verhinderten Präsidenten ihrer Rechtsanwaltskammer nicht vertreten, sie können auch nicht zur Vertretung bevollmächtigt werden.
 (3) Der Präsidentenrat ist beschlußfähig, wenn mindestens sechs Rechtsanwaltskammern vertreten sind. Stimmberechtigt sind nur die Vertreter der Rechtsanwaltskammern. Für das Zustandekommen eines Beschlusses im Präsidentenrat ist es erforderlich, daß für ihn die Vertreter von mindestens sechs Rechtsanwaltskammern stimmen. Ein Beschluss kommt jedoch dann nicht zustande, wenn die Vertreter von Rechtsanwaltskammern, die in der Vertreterversammlung gemeinsam über die Mehrheit der Delegierten (§ 39 Abs. 1) verfügen, gegen den zur Beschlussfassung vorgelegten Antrag gestimmt haben. Für einen Antrag des Präsidentenrats an die Vertreterversammlung genügt jedoch die Hälfte der anwesenden stimmberechtigten Mitglieder des Präsidentenrats, jedenfalls aber ist ausreichend, daß vier stimmberechtigte Mitglieder für den Antrag stimmen.
-(4) Dem Präsidentenrat obliegen alle Aufgaben, die nicht gemäß § 40 Abs. 3 der Vertreterversammlung zugewiesen sind oder ihr zur Beschlußfassung zugewiesen werden.
-(5) Der Präsident des Österreichischen Rechtsanwaltskammertags oder einer der Präsidenten-Stellvertreter vertritt den Österreichischen Rechtsanwaltskammertag nach außen, vollzieht die Beschlüsse der Vertreterversammlung und des Präsidentenrats, führt die laufenden Geschäfte und zeichnet die vom Österreichischen Rechtsanwaltskammertag ausgehenden Schriftstücke.
+(4) Beschlüsse des Präsidentenrats können auch auf schriftlichem Wege gefasst werden, wenn alle stimmberechtigten Mitglieder des Präsidentenrats mit der Abstimmung im schriftlichen Wege einverstanden sind.
+(5) Dem Präsidentenrat obliegen
+- 1. die Festlegung der Grundsätze der Standespolitik und der von der österreichischen Rechtsanwaltschaft zu verfolgenden Rechtspolitik;
+- 2. die Genehmigung des vom Präsidium des Österreichischen Rechtsanwaltskammertags der Vertreterversammlung zur Beschlussfassung vorzulegenden Budgets des Österreichischen Rechtsanwaltskammertags;
+- 3. die Überwachung des laufenden Budgetvollzugs sowie die Genehmigung von Umschichtungen innerhalb des Budgets zur Deckung nicht budgetierter Ausgaben;
+- 4. die Überwachung der Tätigkeit des Präsidiums und die Erteilung von Weisungen und Aufträgen an dieses; das Präsidium ist dem Präsidentenrat berichtspflichtig;
+- 5. die Beschlussfassung über Anträge des Präsidiums über Angelegenheiten, in denen im Präsidium keine Einstimmigkeit erzielt werden konnte (§ 42a Abs. 3), wenn auch nur ein Mitglied des Präsidiums eine solche Beschlussfassung durch den Präsidentenrat beantragt.
+(6) Der Präsidentenrat kann die Vornahme einzelner Geschäfte durch das Präsidium oder eines zur Geschäftsführung berechtigten Mitglieds des Präsidiums von seiner Zustimmung abhängig machen.
+(7) Die Mitglieder des Präsidiums des Österreichischen Rechtsanwaltskammertags nehmen an den Sitzungen des Präsidentenrats teil, es sei denn der Präsidentenrat fasst einen gegenteiligen Beschluss. Mitgliedern des Präsidiums kommt kein Stimmrecht im Präsidentenrat zu.
+(8) Der Vorsitzende des Präsidentenrats hat die Sitzungen nach Bedarf einzuberufen, jedenfalls aber auf Verlangen von zwei Mitgliedern des Präsidentenrats oder eines Mitglieds des Präsidiums des Österreichischen Rechtsanwaltskammertags, wobei die Sitzung innerhalb von drei Wochen nach Antragstellung an den Vorsitzenden des Präsidentenrats stattzufinden hat.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40045415","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 42a. (1) Das Präsidium des Österreichischen Rechtsanwaltskammertags besteht aus dem Präsidenten und den drei Präsidenten-Stellvertretern des Österreichischen Rechtsanwaltskammertags. Den Vorsitz im Präsidium führt der Präsident des Österreichischen Rechtsanwaltskammertags, bei Verhinderung ein Präsidenten-Stellvertreter (§ 42b Abs. 2).
+(2) Sitzungen des Präsidiums sind vom Vorsitzenden nach Bedarf einzuberufen, jedenfalls aber auf Verlangen eines Präsidiumsmitglieds, wobei die Sitzung innerhalb von zwei Wochen nach Antragstellung an den Vorsitzenden des Präsidiums stattzufinden hat.
+(3) Das Präsidium ist beschlussfähig, wenn bei ordnungsgemäßer Einberufung mindestens drei Mitglieder anwesend sind. Für das Zustandekommen eines Beschlusses des Präsidiums ist die Zustimmung aller anwesenden Präsidiumsmitglieder erforderlich. Kommt Einstimmigkeit nicht zustande, so ist die Angelegenheit auf Antrag auch nur eines anwesend gewesenen Mitglieds des Präsidiums dem Präsidentenrat vorzulegen (§ 42 Abs. 5 Z 5). Beschlüsse des Präsidiums können auch auf schriftlichem Wege gefasst werden, wenn alle Mitglieder des Präsidiums mit der Abstimmung im schriftlichen Wege einverstanden sind.
+(4) Dem Präsidium obliegen in Gesamtverantwortung alle Aufgaben, die nicht gemäß § 40 Abs. 3 der Vertreterversammlung oder gemäß § 42 Abs. 5 und 6 dem Präsidentenrat vorbehalten sind.
+(5) Das Präsidium hat sich eine Geschäftsverteilung zu geben, die der Zustimmung des Präsidentenrats bedarf. Unbeschadet der Gesamtverantwortung des Präsidiums hat die Geschäftsverteilung zu bestimmen, welches Präsidiumsmitglied für welche Aufgaben verantwortlich ist. Diese Aufgaben sind unter Beachtung der Vorgaben des Budgets, gemäß den vom Präsidentenrat festgelegten Grundsätzen für die Standes- und Rechtspolitik unter Beachtung der Beschlüsse des Präsidentenrats und des Präsidiums des Österreichischen Rechtsanwaltskammertags zu besorgen.
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40045416","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 42b. (1) Der Präsident des Österreichischen Rechtsanwaltskammertags vertritt den Österreichischen Rechtsanwaltskammertag nach außen und vollzieht die Beschlüsse der Vertreterversammlung, des Präsidentenrats und des Präsidiums des Österreichischen Rechtsanwaltskammertags.
+(2) Im Verhinderungsfall oder auf Ersuchen des Präsidenten des Österreichischen Rechtsanwaltskammertags wird dieser durch den von ihm beauftragten, mangels einer solchen Beauftragung durch den nach der Geschäftsordnung des Österreichischen Rechtsanwaltskammertags zuständigen Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags vertreten.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40012482","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
@@ -707,21 +778,12 @@ Bis zur Constituirung der neuen Rechtsanwaltskammern und deren Ausschüsse haben
 Mit der Vollziehung dieses Gesetzes ist der Justizminister beauftragt.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40012510","since":"1986-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR40045815","since":"2003-10-29"} -->
 
 **Artikel VI**
-**Inkrafttreten, Aufhebung von Rechtsvorschriften, Übergangsbestimmungen, Vollziehung**
-**(Anm.: aus BGBl. Nr. 556/1985, zu §§ 7, 7a und 8 Abs. 2, RGBl. Nr. 96/1868)**
-(Anm.: Abs. 1 Inkrafttretensregelung)
-(Anm.: Abs. 2 Außerkrafttretensregelung)
-(3) Für Rechtsanwaltsanwärter, die vor dem 1. Jänner 1986 in die Liste der Rechtsanwaltsanwärter eingetragen waren, es in diesem Zeitpunkt sind oder die praktische Verwendung bei Gericht begonnen haben und bis spätestens 1. Jänner 1987 in die Liste der Rechtsanwaltsanwärter eingetragen worden sind, gelten, sofern sie bis spätestens 1. Jänner 1992 die Eintragung in die Liste der Rechtsanwälte erwirken, hinsichtlich der Dauer der zur Ausübung der Rechtsanwaltschaft erforderlichen praktischen Verwendung die bisherigen Bestimmungen.
-(4) Rechtsanwaltsanwärter, die am 1. Juli 1987 die Voraussetzungen für die Ablegung der Rechtsanwaltsprüfung nach den bisherigen Bestimmungen erfüllt und sich zur Prüfung angemeldet haben, können auf ihren Antrag die Prüfung nach den bisherigen Bestimmungen ablegen.
-(5) Am 1. Jänner 1986 bestehende Eintragungen in die Verteidigerliste bleiben aufrecht.
-(6) Gleiches gilt für in diesem Zeitpunkt bestehende Rechte zur Führung einer öffentlichen Agentie nach den Hofkanzleidekreten vom 16. April 1833, PGS Bd. 61, Nr. 59, und vom 5. Februar 1847, PGS Bd. 75, Nr. 14.
-(7) Bestehende Befugnisse, die in den Berechtigungsumfang von freien Gewerben fallen, bleiben durch § 8 Abs. 2 der Rechtsanwaltsordnung in der Fassung des Art. II Z 4 dieses Bundesgesetzes unberührt.
-(Anm.: Abs. 8 ÜR zum Einführungsgesetz zur Zivilprozeßordnung, RGBl. Nr. 112/1895)
-(9) Die im Art. I § 28 dieses Bundesgesetzes vorgesehene Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Ab diesem Zeitpunkt können auch nach Art. I dieses Bundesgesetzes erforderliche organisatorische Maßnahmen getroffen werden. Die Verordnung und die Maßnahmen können jedoch frühestens mit 1. Juli 1986 in Kraft beziehungsweise in Wirksamkeit gesetzt werden.
-(Anm.: Abs. 10 Vollziehungsregelung)
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 93/2003, zu den §§ 8a, 8b, 8c, 9, 9a, 12 und 21b, RGBl. Nr. 96/1868)**
+Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs. 2 RAO) dieses Bundesgesetzes im Verein mit dem geltenden § 23 RAO und dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) sowie durch Art. V (§§ 36a, 36b, 36c, 37 Abs. 4 und 5, 37a, 49 Abs. 3 und 4 sowie 117 Abs. 1 NO) dieses Bundesgesetzes im Verein mit den geltenden Bestimmungen des X. Hauptstücks der NO wird die Richtlinie 91/308/EWG des Rates, ABl. Nr. L 166 vom 28. Juni 1991, in der Fassung der Richtlinie 2001/97/EG des Europäischen Parlaments und des Rates vom 4. Dezember 2001 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche, ABl. Nr. L 344 vom 28. Dezember 2001, für den Bereich der Notare und Rechtsanwälte umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40030081","since":"2003-01-01"} -->
