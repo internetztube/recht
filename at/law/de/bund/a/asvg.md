@@ -6542,6 +6542,11 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 
 § 562. Die §§ 253a Abs. 1 Z 7 und 276a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten am 1. April 1996 in Kraft.
 
+## § 565
+<!-- {"label":"§ 565","id":"NOR12094184","since":"1996-08-21","amended_by":"BGBl. Nr. 417/1996"} -->
+
+§ 565. § 11 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 417/1996 tritt mit 1. Juli 1996 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
