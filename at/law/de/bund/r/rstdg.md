@@ -1,0 +1,900 @@
+---
+title: "Richter- und Staatsanwaltschaftsdienstgesetz"
+short: "RStDG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 305/1961"
+source_id: "10008187"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Richter- und Staatsanwaltschaftsdienstgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12094553","since":"1962-05-01"} -->
+
+1. TEIL.
+Dienstrecht.
+I. ABSCHNITT.
+Richterlicher Vorbereitungsdienst. Begründung und Auflösung des
+Dienstverhältnisses.
+Aufnahme in das Dienstverhältnis.
+§ 1. (1) Die Aufnahme in den richterlichen Vorbereitungsdienst erfolgt durch Ernennung zum Richteramtsanwärter.
+(2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für den Oberlandesgerichtssprengel zu ernennen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12094554","since":"1962-05-01"} -->
+
+Aufnahmeerfordernisse.
+§ 2. Zum Richteramtsanwärter darf nur ein österreichischer Staatsbürger von ehrenhaftem Vorleben ernannt werden, dessen Handlungsfähigkeit nicht beschränkt ist, der die körperliche und geistige Eignung für den Richterberuf besitzt und die in der juristischen Studien- und Staatsprüfungsordnung vorgesehenen Staatsprüfungen mit Erfolg abgelegt hat.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12094557","since":"1962-05-01"} -->
+
+Pflichtenangelobung des Richteramtsanwärters.
+§ 5. Der Richteramtsanwärter hat bei Antritt seines Dienstes beim Präsidenten des Oberlandesgerichtes folgende Pflichtenangelobung zu leisten:
+Ich gelobe, daß ich die Verfassung und die Gesetze der Republik Österreich unverbrüchlich beachten und meine ganze Kraft in den Dienst der Republik Österreich stellen werde.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12094558","since":"1962-05-01"} -->
+
+Versetzung des Richteramtsanwärters.
+§ 6. Der Richteramtsanwärter kann im dienstlichen Interesse von Amts wegen in einen anderen Oberlandesgerichtssprengel versetzt werden; hiebei ist ihm unter Wahrung der dienstlichen Interessen und mit tunlicher Berücksichtigung seiner persönlichen Verhältnisse eine angemessene Übersiedlungsfrist zu gewähren.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12094560","since":"1962-05-01"} -->
+
+Dienstentlassung infolge Verurteilung.
+§ 8. Wird der Richteramtsanwärter zu einer Strafe verurteilt, die den Verlust des Amtes kraft Gesetzes nach sich zieht, so ist vom Präsidenten des Oberlandesgerichtes die Dienstentlassung zu vollziehen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12094562","since":"1962-05-01"} -->
+
+Gestaltung des Ausbildungsdienstes.
+§ 10. (1) Der Ausbildungsdienst ist so einzurichten, daß der Richteramtsanwärter in sämtlichen Geschäftszweigen des gerichtlichen und des staatsanwaltschaftlichen Dienstes einschließlich des Dienstes in der Geschäftsstelle unterwiesen wird und die zur selbständigen Ausübung des Amtes eines Richters oder Staatsanwaltes erforderlichen Kenntnisse und Fähigkeiten erwerben kann. Der Richteramtsanwärter ist soviel als möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit in Zivil- und in Strafsachen heranzuziehen. Er ist auch als Schriftführer zu beschäftigen, jedoch nur insoweit, als dies mit dem Zweck der Ausbildung vereinbar ist.
+(2) Bei der Gestaltung des Ausbildungsdienstes ist darauf Bedacht zu nehmen, daß dem Richteramtsanwärter zum Studium für die Richteramtsprüfung und seine wissenschaftliche Fortbildung genügend Zeit frei bleibt.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12094563","since":"1962-05-01"} -->
+
+Leitung des Ausbildungsdienstes.
+§ 11. Der Präsident des Oberlandesgerichtes hat den Ausbildungsdienst zu leiten und die Verwendung des Richteramtsanwärters zu bestimmen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12094564","since":"1962-05-01"} -->
+
+Beurteilung der Ausbildung.
+§ 12. Jeder mit der Ausbildung des Richteramtsanwärters betraute Richter oder Beamte hat dessen Leistungen, Ausbildungsstand und Eignung für den Richterberuf schriftlich zu beurteilen. Nach Ablauf der Verwendung des Richteramtsanwärters bei einer Behörde hat deren Vorstand diese Beurteilungen unter Anschluß seiner Stellungnahme dem Präsidenten des Oberlandesgerichtes zu übersenden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12094565","since":"1962-05-01"} -->
+
+Nichteinrechnung in den Ausbildungsdienst.
+§ 13. Die Zeit, während der der Richteramtsanwärter wegen Krankheit, Sonderurlaubes oder Wehrdienstes dem Ausbildungsdienst entzogen ist, wird, soweit sie jährlich zusammen sechs Wochen überschreitet, in die vorgeschriebene Dauer des Ausbildungsdienstes nicht eingerechnet.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12094566","since":"1962-05-01"} -->
+
+Übungskurse zur Ausbildung.
+§ 14. (1) Beim Oberlandesgericht, erforderlichenfalls auch beim Gerichtshof erster Instanz sind Übungskurse zur Ausbildung der Richteramtsanwärter einzurichten.
+(2) Die Übungskurse sollen den Richteramtsanwärter in Stand setzen, seine Rechtskenntnisse praktisch zu verwerten, seine Fähigkeit, Rechtsfälle mündlich und schriftlich darzustellen und zu entscheiden, fördern und sein Verständnis für die gesellschaftlichen und wirtschaftlichen Zusammenhänge und ihre Bedeutung für die Rechtsanwendung wecken.
+(3) Der Richteramtsanwärter soll auch die für den Richter unerläßlichen Kenntnisse auf dem Gebiete der Kriminologie, des Strafvollzuges sowie auf kulturellem und wirtschaftlichem Gebiet erwerben. Zu diesem Zwecke sind besondere Kurse und Übungen abzuhalten.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12094567","since":"1962-05-01"} -->
+
+Einrechnung in den Ausbildungsdienst.
+§ 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12094568","since":"1962-05-01"} -->
+
+Richteramtsprüfung.
+§ 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
+(2) Die Richteramtsprüfung ist schriftlich und mündlich abzulegen. Sie hat mit der schriftlichen Prüfung zu beginnen.
+(3) Gegenstand der schriftlichen Prüfung sind zwei an Hand von Gerichtsakten unter Aufsicht zu verfassende Klausurarbeiten über je ein Thema aus dem Zivil- und dem Strafrecht. Diese Arbeiten sind an zwei verschiedenen Tagen innerhalb eines Zeitraumes von längstens je zehn Stunden anzufertigen. Dem Kandidaten ist die Benützung der Gesetzesausgaben und der literarischen Behelfe gestattet; ausgenommen sind die Sammlungen von Entscheidungen, Sammlungen von Musterbeispielen und Formularbücher.
+(4) Gegenstand der mündlichen Prüfung sind:
+- 1. das Privatrecht;
+- 2. das Handels-, Wechsel- und Scheckrecht;
+- 3. das zivilgerichtliche Verfahren;
+- 4. das Strafrecht und das Strafverfahrensrecht einschließlich des Strafvollzugsrechtes;
+- 5. die Verfassung und die innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz;
+- 6. die Grundzüge des Verfassungs-, Verwaltungs- und des Finanzrechtes sowie des Dienstrechtes der öffentlich-rechtlichen Bediensteten des Bundes.
+(5) Die mündliche Prüfung ist nicht öffentlich und soll mindestens zwei Stunden dauern. Die gleichzeitige Vornahme der Prüfung ist nur mit zwei Kandidaten zulässig; in diesem Falle soll die Prüfung mindestens drei Stunden dauern.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12094570","since":"1962-05-01"} -->
+
+Bestellung der Prüfungskommissäre.
+§ 18. (1) Der Präsident des Oberlandesgerichtes hat spätestens im November des letzten Jahres der Funktionsdauer der Prüfungskommission dem Bundesministerium für Justiz Vorschläge über die zu bestellenden Prüfungskommissäre zu erstatten. Hinsichtlich der Personen, die nicht dem Personalstand des Oberlandesgerichtes angehören, hat er das Einvernehmen mit ihrer Dienststelle zu pflegen.
+(2) Die am Sitze des Oberlandesgerichtes befindliche Rechtsanwaltskammer hat bis Mitte November des letzten Jahres der Funktionsdauer der Prüfungskommission dem Präsidenten des Oberlandesgerichtes Rechtsanwälte ihres Sprengels in der von ihm anzugebenden Anzahl zur Bestellung als Prüfungskommissäre namhaft zu machen. Nach Bedarf kann der Präsident des Oberlandesgerichtes auch eine nicht am Sitze des Oberlandesgerichtes befindliche Rechtsanwaltskammer auffordern, Rechtsanwälte ihres Sprengels zur Bestellung als Prüfungskommissäre vorzuschlagen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12094571","since":"1962-05-01"} -->
+
+Zusammensetzung der Prüfungskommission.
+§ 19. (1) Die mündliche Richteramtsprüfung ist vor fünf Prüfungskommissären abzulegen; mindestens zwei müssen Richter, einer Rechtsanwalt sein. Von den Richtern muß einer Mitglied des Oberlandesgerichtes sein.
+(2) Der Präsident des Oberlandesgerichtes hat für die einzelne Richteramtsprüfung den Vorsitzenden und die anderen Prüfungskommissäre zu bestimmen. Er hat gleichzeitig jene Prüfungskommissäre zu bestimmen, die die schriftlichen Aufgaben zu stellen und zu begutachten haben.
+(3) Wer zu einem Kandidaten in einem der in § 34 angeführten Verhältnisse steht, kann nicht dessen Prüfungskommissär sein.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12094572","since":"1962-05-01"} -->
+
+Ort und Zeit der Richteramtsprüfung.
+§ 20. (1) Die Richteramtsprüfung ist in der Regel bei dem Oberlandesgericht abzulegen, für dessen Sprengel der Richteramtsanwärter ernannt ist. Aus berücksichtigungswürdigen Gründen kann das Bundesministerium für Justiz die Ablegung der Richteramtsprüfung bei einem anderen Oberlandesgericht bewilligen.
+(2) Die Prüfungstermine sind vom Präsidenten des Oberlandesgerichtes nach Bedarf zu bestimmen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12094573","since":"1962-05-01"} -->
+
+Zulassung zur Richteramtsprüfung. Prüfungsurlaub.
+§ 21. (1) Um die Zulassung zur Richteramtsprüfung kann der Richteramtsanwärter frühestens drei Monate vor Ablauf des Ausbildungsdienstes ansuchen. Über die Zulassung hat der Präsident des Oberlandesgerichtes zu entscheiden, für dessen Sprengel der Richteramtsanwärter ernannt ist.
+(2) Die Zulassung zur Richteramtsprüfung ist zu verweigern, wenn der Bewerber den Ausbildungsdienst nicht mit genügendem Erfolg geleistet hat oder bis zum Prüfungsbeginn nicht in der erforderlichen Dauer geleistet haben wird.
+(3) Der zur Richteramtsprüfung zugelassene Richteramtsanwärter hat Anspruch auf einen sechswöchigen Prüfungsurlaub. Der Prüfungsurlaub hat dem Prüfungsbeginn unmittelbar voranzugehen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12094574","since":"1962-05-01"} -->
+
+Ergebnis der Richteramtsprüfung.
+§ 22. (1) Das Prüfungsergebnis ist mit einer der folgenden Noten zu bewerten:
+- 1. ausgezeichnet, bei weit über dem Durchschnitt liegenden, hervorragenden Kenntnissen und Fähigkeiten;
+- 2. sehr gut, bei überdurchschnittlichen Kenntnissen und Fähigkeiten;
+- 3. gut, bei durchschnittlichen Kenntnissen und Fähigkeiten;
+- 4. nicht genügend, bei unterdurchschnittlichen Kenntnissen und Fähigkeiten.
+(2) Die Prüfungskommissäre haben nach der alphabetischen Reihenfolge ihrer Namen abzustimmen, der Vorsitzende jedoch als letzter. Die Entscheidung über das Prüfungsergebnis ist mit absoluter Stimmenmehrheit zu fassen.
+(3) Wird über eine Note keine absolute Stimmenmehrheit erzielt, dann sind die für die jeweils beste Note abgegebenen Stimmen der jeweils schlechteren Note zuzuzählen.
+(4) Lautet die Note auf "nicht genügend", dann ist die Prüfung nicht bestanden.
+(5) Über die Abstimmung und das Prüfungsergebnis ist eine Niederschrift aufzunehmen, die vom Vorsitzenden der Prüfungskommission zu unterschreiben ist.
+(6) Das Prüfungsergebnis ist unmittelbar nach Beendigung der Prüfung vom Vorsitzenden mündlich zu verkünden. Der Präsident des Oberlandesgerichtes hat über das Prüfungsergebnis dem Kandidaten ein Zeugnis auszustellen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12094575","since":"1962-05-01"} -->
+
+Wiederholung der Richteramtsprüfung.
+§ 23. (1) Hat der Kandidat die Prüfung nicht bestanden, so hat die Prüfungskommission mit absoluter Stimmenmehrheit die Frist zu bestimmen, nach deren Ablauf die Prüfung wiederholt werden kann. Diese Frist ist mit mindestens sechs Monaten und höchstens einem Jahr festzusetzen und sowohl in der Niederschrift als auch im Zeugnis über das Prüfungsergebnis zu vermerken.
+(2) Die Richteramtsprüfung darf nur einmal wiederholt werden. § 21 Abs. 3 ist anzuwenden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12094576","since":"1962-05-01"} -->
+
+Gebührenfreiheit der Richteramtsprüfung.
+§ 24. Für die Richteramtsprüfung sind keine Gebühren zu entrichten.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12094580","since":"1962-05-01"} -->
+
+Beginn des Dienstverhältnisses und Dienstantritt.
+§ 28. (1) Das öffentlich-rechtliche Dienstverhältnis zur Republik Österreich beginnt mit dem Tag der Zustellung des Ernennungs(Aufnahme)dekretes, es sei denn, daß in diesem ausdrücklich ein späterer Tag bestimmt ist.
+(2) Der Dienst ist an dem im Dekret bezeichneten Tag und, wenn kein Tag angegeben ist, binnen zwei Wochen nach Zustellung des Dekretes anzutreten. Im Fall eines Verzuges tritt die Aufnahme außer Kraft, wenn das Säumnis nicht binnen einer weiteren Frist von zwei Wochen ausreichend gerechtfertigt wird.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12094591","since":"1962-05-01"} -->
+
+Wahlkommission.
+Durchführung der Wahl.
+§ 39. (1) Zur Durchführung der Wahl ist eine Wahlkommission zu bilden, die aus dem Präsidenten als Vorsitzenden und den zwei rangältesten Mitgliedern des Gerichtshofes besteht.
+(2) Die Wahl ist geheim. Das Wahlrecht ist persönlich auszuüben. Der Richter, der infolge Erkrankung, Beurlaubung oder dienstlicher Abwesenheit an der persönlichen Ausübung des Wahlrechtes verhindert ist, kann einen wahlberechtigten Richter zur Ausübung des Stimmrechtes schriftlich bevollmächtigen; die Vollmacht ist zu den Wahlakten zu nehmen.
+(3) Das Wahlrecht ist durch Übergabe oder Übersendung des nicht unterfertigten, unter Umschlag gehaltenen Stimmzettels an die Wahlkommission auszuüben. Die Richter der Bezirksgerichte außerhalb des Sitzes des Gerichtshofes erster Instanz haben am Wahltag ihre Stimmzettel unter Umschlag dem Vorsteher des Bezirksgerichtes zu übergeben, der sie mit einem Verzeichnis der Richter, die das Stimmrecht ausgeübt haben, unverzüglich an die Wahlkommission einzusenden hat.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12094592","since":"1962-05-01"} -->
+
+Stimmzettel.
+§ 40. (1) Gleichzeitig mit der Bekanntgabe des Zeitpunktes des Beginnes und des Endes der Wahl ist den Richtern ein amtlicher Stimmzettel (Muster in der Anlage) (Anm.: Die Anlage ist nicht darstellbar.) zuzustellen.
+(2) Auf dem Stimmzettel sind durch Druck, Maschinschrift oder sonstige Vervielfältigungen untereinander so viele Zeilen zu setzen und an der linken Seite mit so vielen arabischen Ziffern fortlaufend zu numerieren, als Mitglieder und Ersatzmänner zu wählen sind. Auf der rechten Seite jeder Zeile sind die Wahlpunkte anzugeben. Die Wahlpunkte haben in umgekehrter arithmetischer Reihenfolge zu den links eingesetzten Ziffern zu stehen. Die Mitte jeder Zeile ist für die Ausfüllung durch den Wähler freizuhalten.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12094593","since":"1962-05-01"} -->
+
+Ausfüllung und Wertung des Stimmzettels.
+§ 41. (1) Von den Wahlberechtigten sind auf dem amtlichen Stimmzettel untereinander so viele Namen zu verzeichnen, als Mitglieder und Ersatzmänner zu wählen sind. Hiebei hat eine getrennte Verzeichnung nach Mitgliedern und Ersatzmännern zu unterbleiben. Enthält ein Stimmzettel mehr Namen, als Mitglieder und Ersatzmänner zu wählen sind, so sind die über diese Zahl im Stimmzettel eingesetzten Namen unberücksichtigt zu lassen. Enthält er weniger Namen, so verliert er deshalb seine Gültigkeit nicht. Andere als die amtlichen Stimmzettel sind ungültig.
+(2) Der auf dem Stimmzettel an erster Stelle gereihte Richter erhält so viele Wahlpunkte, als Mitglieder und Ersatzmänner zu wählen sind; der an zweiter und weiterer Stelle gereihte Richter erhält jeweils um einen Wahlpunkt weniger.
+(3) Ist der Name desselben Richters auf einem Stimmzettel mehrmals verzeichnet, so ist er bei der Zählung der Wahlpunkte nur an der Stelle mit der höchsten Zahl der Wahlpunkte zu berücksichtigen.
+(4) Stimmen, die auf einen nicht wählbaren Richter entfallen, sind ungültig.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12094594","since":"1962-05-01"} -->
+
+Zählung und Verzeichnung der Wahlpunkte.
+§ 42. Die Wahlkommission hat die Abgabe des Stimmzettels im Verzeichnis der Wahlberechtigten festzuhalten, nach Schluß der Wahl die auf die einzelnen Richter entfallenden Wahlpunkte zu zählen und die Zahl der Wahlpunkte in der über den Wahlvorgang aufzunehmenden Niederschrift ersichtlich zu machen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12094596","since":"1962-05-01"} -->
+
+Engere Wahl.
+§ 44. (1) In die engere Wahl sind von den im ersten Wahlgang nicht gewählten Richtern mit den verhältnismäßig meisten Wahlpunkten doppelt so viele einzubeziehen, als zu wählen sind. Bei Gleichheit der Zahl der Wahlpunkte entscheidet das vom Vorsitzenden der Wahlkommission zu ziehende Los, wer in die engere Wahl zu bringen ist.
+(2) Stimmen, die bei der engeren Wahl auf einen nicht in die engere Wahl gebrachten Richter entfallen, sind ungültig.
+(3) Bei Durchführung der engeren Wahl sind die Bestimmungen der §§ 37 bis 43 sinngemäß anzuwenden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12094597","since":"1962-05-01"} -->
+
+Beurkundung des Wahlvorganges und Bekanntgabe des Ergebnisses.
+§ 45. (1) Über den Wahlvorgang ist eine Niederschrift aufzunehmen, die alles Wesentliche zu enthalten hat, von den Mitgliedern der Wahlkommission zu unterschreiben und mit dem Verzeichnis der Wahlberechtigten, den abgegebenen Stimmzetteln und den allfälligen Vollmachten bei den Justizverwaltungsakten aufzubewahren ist. Jeder Wahlberechtigte kann in diese Akten Einsicht nehmen.
+(2) Das Ergebnis der Wahl ist den Wahlberechtigten schriftlich mitzuteilen. Außerdem ist es beim Gerichtshof erster Instanz dem Präsidenten des Oberlandesgerichtes, beim Oberlandesgericht und beim Obersten Gerichtshof dem Bundesministerium für Justiz bekanntzugeben.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12094598","since":"1962-05-01"} -->
+
+Anfechtung der Wahl.
+§ 46. (1) Die Wahl kann von jedem Wahlberechtigten binnen zwei Wochen nach Mitteilung des Wahlergebnisses angefochten werden, wenn eine Vorschrift der §§ 38 bis 44 verletzt, ein Richter zu Unrecht von der Wahl ausgeschlossen, zur Wahl zugelassen oder als gewählt erklärt worden ist. Die Anfechtung ist jedoch ausgeschlossen, wenn sie sich auf Gründe stützt, die bereits durch Einspruch nach § 38 Abs. 2 hätten geltend gemacht werden können oder erfolglos geltend gemacht worden sind.
+(2) Über die Anfechtung entscheidet der Personalsenat des Oberlandesgerichtes, beim Obersten Gerichtshof dessen Personalsenat.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12094599","since":"1962-05-01"} -->
+
+Einberufung des Personalsenates.
+§ 47. (1) Die Sitzungen des Personalsenates sind vom Präsidenten des Gerichtshofes, bei Verhinderung des Präsidenten von seinem Stellvertreter einzuberufen.
+(2) Der Personalsenat ist auch auf Verlangen von mindestens zwei gewählten Mitgliedern binnen zwei Wochen einzuberufen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12094600","since":"1962-05-01"} -->
+
+Beschlußfähigkeit des Personalsenates.
+§ 48. Der Personalsenat hat seine Beschlüsse in Vollsitzungen zu fassen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12094602","since":"1962-05-01"} -->
+
+V. ABSCHNITT.
+Standesausweis und Dienstbeschreibung.
+Standesausweis.
+§ 50. (1) Über den Richter ist ein Standesausweis zu führen, in den alle für das Dienstverhältnis im allgemeinen und insbesondere für die Vorrückung und für die Bemessung des Ruhegenusses maßgebenden Umstände einzutragen sind.
+(2) Der Richter hat diese Umstände unmittelbar nach seinem Dienstantritt anzugeben und alle Veränderungen, soweit sie nicht auf Verfügungen einer vorgesetzten Stelle beruhen, anzuzeigen.
+(3) Der Richter hat das Recht, seinen Standesausweis einzusehen und abzuschreiben.
+(4) Nähere Bestimmungen über die Einrichtung des Standesausweises können durch Verordnung des Bundesministeriums für Justiz getroffen werden.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12094604","since":"1962-05-01"} -->
+
+Zuständigkeit für die Dienstbeschreibung.
+§ 52. Für die Dienstbeschreibung ist zuständig:
+- 1. der Personalsenat des Gerichtshofes erster Instanz hinsichtlich der bei diesem Gerichtshof und den unterstellten Bezirksgerichten verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten, der Vizepräsidenten und der Senatsvorsitzenden;
+- 2. der Personalsenat des Oberlandesgerichtes hinsichtlich der von der Bestimmung des Punktes 1 ausgenommenen Richter und der beim Oberlandesgericht verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten und des Vizepräsidenten;
+- 3. der Personalsenat des Obersten Gerichtshofes hinsichtlich der von der Bestimmung des Punktes 2 ausgenommenen Richter und der beim Obersten Gerichtshof verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12094608","since":"1962-05-01"} -->
+
+Dienstbeschreibung durch eine andere Behörde.
+§ 56. Die Dienstbeschreibung der Richter und Richteramtsanwärter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12094609","since":"1962-05-01"} -->
+
+VI. ABSCHNITT.
+Pflichten.
+Allgemeine Pflichten.
+§ 57. (1) Der Richter ist der Republik Österreich zur Treue verpflichtet und hat die Bundesverfassung sowie alle anderen Gesetze unverbrüchlich zu beachten. Er hat sich mit voller Kraft und allem Eifer dem Dienst zu widmen, die Pflichten seines Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die bei Gericht anhängigen Angelegenheiten so rasch wie möglich zu erledigen.
+(2) Soweit sich der Richter nicht in Ausübung seines richterlichen Amtes befindet, hat er den dienstlichen Anordnungen seiner Vorgesetzten Folge zu leisten und bei deren Durchführung die ihm anvertrauten Interessen des Dienstes nach bestem Wissen und Können wahrzunehmen.
+(3) Der Richter hat sich im und außer Dienst vorwurfsfrei zu benehmen und alles zu unterlassen, was das Vertrauen in die richterlichen Amtshandlungen oder die Achtung vor dem Richterstande schmälern könnte. Es ist ihm verboten, einer ausländischen, politische Zwecke verfolgenden Gesellschaft anzugehören.
+(4) Auch im Ruhestand ist der Richter zu einer dem Standesansehen angemessenen Haltung verpflichtet.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12094611","since":"1962-05-01"} -->
+
+Verbot der Geschenkannahme.
+§ 59. Dem Richter ist verboten, Geschenke oder andere Vorteile, die ihm oder seinen Angehörigen mit Rücksicht auf seine Amtsführung mittelbar oder unmittelbar angeboten werden, anzunehmen. Ebenso ist ihm verboten, sich in Beziehung auf seine Amtsführung Geschenke oder andere Vorteile zu verschaffen oder versprechen zu lassen.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12094612","since":"1962-05-01"} -->
+
+Anwesenheit im Amte.
+§ 60. Der Richter hat seine Anwesenheit im Amte derart einzurichten, daß er seinen Amtspflichten ordnungsgemäß nachkommen kann.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12094613","since":"1962-05-01"} -->
+
+Wohnsitz und Aufenthalt.
+§ 61. (1) Der Richter hat seinen Wohnsitz so zu wählen, daß er seinen Dienstpflichten ohne ungewöhnlichen Aufwand an Zeit und Mühe nachkommen kann.
+(2) Der Richter hat seiner Dienststelle seinen jeweiligen Wohnsitz bekanntzugeben. Falls sich der Richter länger als drei Tage außerhalb seines Wohnsitzes aufhält, hat er seiner Dienststelle nach Möglichkeit die Anschrift bekanntzugeben, unter der ihm eine amtliche Verständigung zukommen kann.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12094614","since":"1962-05-01"} -->
+
+Abwesenheit wegen Krankheit oder eines anderen Hindernisses.
+§ 62. (1) Ist der Richter durch Krankheit oder aus anderen stichhältigen Gründen verhindert, seinen Dienst zu versehen, so hat er dies sobald als möglich seiner Dienststelle anzuzeigen und auf deren Verlangen den Grund der Verhinderung in entsprechender Weise zu bescheinigen.
+(2) Der wegen Krankheit vom Dienst abwesende Richter hat sich auf Anordnung seiner Dienststelle einer ärztlichen Untersuchung zu unterziehen.
+(3) Eine durch Krankheit oder aus anderen stichhältigen Gründen verursachte Abwesenheit vom Dienst ist nicht als Urlaub anzusehen und hat eine Schmälerung der Bezüge oder eine Beeinträchtigung der Vorrückung nicht zur Folge.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12094616","since":"1962-05-01"} -->
+
+Nebenbeschäftigung.
+§ 63. (1) Der Richter darf neben seinem Amt keiner Beschäftigung nachgehen und keine Stellung annehmen, die der Würde seines Amtes widerstreiten oder die ihn in der Erfüllung seiner Dienstpflichten behindern oder die Vermutung der Befangenheit in Ausübung des Dienstes hervorrufen könnten.
+(2) Dem Richter ist untersagt, dem Vorstand oder dem Aufsichtsrat einer Kapitalgesellschaft anzugehören.
+(3) Ausnahmsweise kann das Bundesministerium für Justiz gestatten, daß ein Richter dem Vorstand oder dem Aufsichtsrat einer Kapitalgesellschaft ohne Entgelt angehört, wenn dies im unmittelbaren Bundesinteresse gelegen ist oder es sich um Gesellschaften handelt, die ausschließlich die Förderung humanitärer Bestrebungen oder wirtschaftlicher Verhältnisse von öffentlich Bediensteten oder deren Angehörigen zum Zwecke haben.
+(4) Jede erwerbsmäßige Nebenbeschäftigung ist der Dienststelle zu melden.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12094617","since":"1962-05-01"} -->
+
+Anzeige der Verehelichung.
+§ 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12094639","since":"1962-05-01"} -->
+
+Dienstleistung bei Bundesministerien.
+§ 78. Die Zuteilung des Richters zu einem Bundesministerium oder zu einem unmittelbar einem Bundesministerium angegliederten Amt ist nur zulässig, wenn er während der letzten fünf Jahre mindestens sehr gut qualifiziert war.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12094647","since":"1962-05-01"} -->
+
+Wertung der im zeitlichen Ruhestand zugebrachten Zeit.
+§ 86. (1) Die im zeitlichen Ruhestand zugebrachte Zeit ist für die Vorrückung nicht anrechenbar.
+(2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12094648","since":"1962-05-01"} -->
+
+Anspruch auf Versetzung in den dauernden Ruhestand.
+§ 87. Der Richter hat Anspruch auf Versetzung in den dauernden Ruhestand, wenn er das 60. Lebensjahr vollendet hat oder seit mindestens drei Jahren außer Dienst gestellt oder seit mindestens fünf Jahren gemäß § 84 Abs. 1 in den zeitlichen Ruhestand versetzt ist.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12094652","since":"1962-05-01"} -->
+
+Verfahren bei der unfreiwilligen Versetzung in den zeitlichen oder
+dauernden Ruhestand.
+§ 91. (1) Wenn die Gesamtbeurteilung des Richters durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat oder Umstände vorliegen, die die Vermutung seiner Dienstunfähigkeit infolge körperlicher oder geistiger Eigenschaften oder Gebrechen begründen, so ist er schriftlich aufzufordern, binnen einem Monat nach Zustellung der Aufforderung um seine Versetzung in den Ruhestand anzusuchen.
+(2) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter der Bundesminister für Justiz zu erlassen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12094653","since":"1962-05-01"} -->
+
+Unterlassung des Ansuchens um Versetzung in den Ruhestand.
+§ 92. Hat der Richter binnen einem Monat nach Zustellung der Aufforderung um Versetzung in den Ruhestand nicht angesucht, so hat die Stelle, die die Aufforderung erlassen hat, die Beschlußfassung des Dienstgerichtes zu veranlassen.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12094655","since":"1962-05-01"} -->
+
+Kurator.
+§ 94. (1) Bei Vorliegen von Umständen, die die Vermutung begründen, daß der Richter infolge geistiger Gebrechen unfähig ist, seine Angelegenheiten selbst zu besorgen, hat das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht von Amts wegen für das Verfahren bei der unfreiwilligen Versetzung dieses Richters in den zeitlichen oder dauernden Ruhestand einen Kurator aus dem Kreise der Richter zu bestellen, wenn der betroffene Richter eines gesetzlichen Vertreters entbehrt.
+(2) Der Kurator hat für den Richter bis zum Eintreten des gesetzlichen Vertreters am gerichtlichen Verfahren teilzunehmen und, wenn nötig, die Bestellung des gesetzlichen Vertreters durch geeignete Anträge zu veranlassen.
+(3) Ein Richter darf seine Bestellung zum Kurator nur aus wichtigen Gründen binnen zwei Wochen ablehnen. Ob ein Grund als wichtig anzusehen ist, entscheidet das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht. Im übrigen sind auf den Kurator die Vorschriften des § 120 Abs. 3 zweiter Satz und Abs. 4 sinngemäß anzuwenden.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12094657","since":"1962-05-01"} -->
+
+Einstweilige Enthebung.
+§ 96. In dringenden Fällen können sowohl der unmittelbar vorgesetzte Gerichtsvorsteher (Präsident) als auch die übergeordneten Gerichtshofpräsidenten die einstweilige Enthebung verfügen; sie sind verpflichtet, die Sache gleichzeitig und unmittelbar an das zuständige Oberlandesgericht (Obersten Gerichtshof) als Dienstgericht zu verweisen, das ohne Verzug nach Anhörung des Oberstaatsanwaltes (Generalprokurators) über die Enthebung zu entscheiden hat. Mit dieser Entscheidung tritt die einstweilige Enthebung außer Kraft.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12094658","since":"1962-05-01"} -->
+
+Aufhebung der Enthebung.
+§ 97. Die Enthebung ist aufzuheben, sobald ihre Gründe weggefallen sind. Sie endet spätestens mit rechtskräftigem Abschluß des Versetzungsverfahrens.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12094659","since":"1962-05-01"} -->
+
+Rechtsmittel gegen den Beschluß über die Enthebung.
+§ 98. Gegen den Beschluß, mit dem das Oberlandesgericht als Dienstgericht die Enthebung verfügt hat, kann der betroffene Richter, gegen den Beschluß, mit dem es die Enthebung abgelehnt oder aufgehoben hat, der Oberstaatsanwalt Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12094660","since":"1962-05-01"} -->
+
+Altersgrenze; Übertritt in den dauernden Ruhestand.
+§ 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den dauernden Ruhestand.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12094661","since":"1962-05-01"} -->
+
+Auflösung des Dienstverhältnisses.
+§ 100. (1) Der Richter ist berechtigt, seinen Austritt aus dem Dienstverhältnis zu erklären. Diese Erklärung ist schriftlich im Dienstweg einzubringen.
+(2) Die Austrittserklärung bedarf der behördlichen Genehmigung. Sie gilt als genehmigt, wenn die Genehmigung nicht binnen vier Wochen verweigert wird. Die Genehmigung der Austrittserklärung kann an die Bedingung der ordnungsmäßigen Amtsübergabe geknüpft werden.
+(3) Die Genehmigung darf nur verweigert werden, wenn gegen den Richter ein Disziplinarverfahren anhängig ist oder er Geldverbindlichkeiten aus dem Dienstverhältnis zu erfüllen hat.
+(4) Auch der Richter des Ruhestandes kann freiwillig aus diesem Verhältnis austreten.
+(5) Durch den Austritt aus dem Dienst(Ruhestands)verhältnis verliert der Richter alle daraus fließenden Befugnisse, Rechte und Ansprüche sowie alle im Hinblick auf das Dienstverhältnis gewährten außerordentlichen Begünstigungen für sich und seine Angehörigen.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12094664","since":"1962-05-01"} -->
+
+Ordnungsstrafen.
+§ 103. (1) Ordnungsstrafen sind:
+- a) die Ermahnung;
+- b) die Verwarnung.
+(2) Ordnungsstrafen sind in den Standesausweis nicht einzutragen.
+(3) Vor Verhängung einer Ordnungsstrafe ist dem beschuldigten Richter Gelegenheit zu geben, sich schriftlich oder mündlich zu verteidigen.
+(4) Ordnungsstrafen können nur vom Disziplinargericht verhängt werden.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12094665","since":"1962-05-01"} -->
+
+Disziplinarstrafen.
+§ 104. (1) Disziplinarstrafen sind:
+- a) der Verweis;
+- b) die Ausschließung von der Vorrückung;
+- c) die Minderung der Bezüge;
+- d) die Versetzung an einen anderen Dienstort ohne Anspruch auf Übersiedlungsgebühren;
+- e) die Versetzung in den Ruhestand mit gemindertem Ruhegenuß (geminderter Abfertigung);
+- f) die Dienstentlassung.
+(2) Hat der Richter seine Ernennung erschlichen, so ist er im Disziplinarweg zu entlassen.
+(3) Jede Disziplinarstrafe ist in den Standesausweis einzutragen.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12094666","since":"1962-05-01"} -->
+
+Dauer der Ausschließung von der Vorrückung.
+§ 105. Auf Ausschließung von der Vorrückung kann nicht für mehr als drei Jahre erkannt werden.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12094669","since":"1962-05-01"} -->
+
+Dauer der Versetzung in den Ruhestand mit gemindertem Ruhegenuß.
+Ausmaß der Minderung.
+§ 108. (1) Die Versetzung in den Ruhestand mit gemindertem Ruhegenuß ist entweder für eine bestimmte Zeit oder für dauernd auszusprechen; die Minderung des Ruhegenusses (der Abfertigung) ist mit höchstens 25 v.H. festzusetzen.
+(2) Nach Ablauf der im Erkenntnis bestimmten Zeit ist der strafweise in den zeitlichen Ruhestand versetzte Richter so zu behandeln, als wäre er zur Zeit der Rechtskraft des Erkenntnisses auf Grund des § 84 in den zeitlichen Ruhestand versetzt worden.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR12094670","since":"1962-05-01"} -->
+
+Rechtsfolgen der Dienstentlassung.
+§ 109. Mit der Disziplinarstrafe der Dienstentlassung sind die im § 100 Abs. 5 bestimmten Rechtsfolgen verbunden.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR12094671","since":"1962-05-01"} -->
+
+Recht zur Verhängung von Disziplinarstrafen.
+§ 110. Disziplinarstrafen können nur vom Disziplinargericht nach vorangegangener mündlicher Verhandlung durch Erkenntnis verhängt werden.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12094673","since":"1962-05-01"} -->
+
+Besetzung des Disziplinargerichtes.
+§ 112. (1) Das Disziplinargericht hat in einem Senat von fünf Richtern, von denen einer den Vorsitz führt, zu verhandeln und zu entscheiden. Die Vorerhebungen und die Disziplinaruntersuchung sind von einem Mitglied des Disziplinargerichtes als Untersuchungskommissär durchzuführen.
+(2) Der Untersuchungskommissär kann in derselben Sache nicht Mitglied des Disziplinarsenates sein.
+(3) Der Personalsenat des Oberlandesgerichtes (Obersten Gerichtshofes) hat mit Anfang eines jeden Jahres für die ganze Dauer des Jahres einen Disziplinarsenat aus dem Personalstand dieses Gerichtshofes zusammenzusetzen und erforderlichenfalls im Laufe des Jahres zu ergänzen. Zugleich sind der Vorsitzende, seine Stellvertreter, die Ersatzmitglieder und die Untersuchungskommissäre zu bestimmen. Die Zahl der Ersatzmitglieder hat mindestens zwei zu betragen. Sie haben im Falle der Verhinderung von Mitgliedern in den Disziplinarsenat einzutreten.
+(4) Die Zusammensetzung der Disziplinarsenate ist dem Bundesministerium für Justiz, vom Präsidenten des Oberlandesgerichtes auch dem Obersten Gerichtshof anzuzeigen.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12094674","since":"1962-05-01"} -->
+
+Schriftführer.
+§ 113. (1) Jeder Sitzung und jeder mündlichen Verhandlung des Disziplinarsenates ist ein Schriftführer beizuziehen.
+(2) Der Schriftführer ist vom Präsidenten des Oberlandesgerichtes (Präsidenten des Obersten Gerichtshofes) auf Antrag des Vorsitzenden des Disziplinarsenates aus der Zahl der ihm unterstellten Richteramtsanwärter oder Richter zu bestimmen.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12094675","since":"1962-05-01"} -->
+
+Abstimmung.
+§ 114. (1) Der Disziplinarsenat hat seine Beschlüsse mit absoluter Stimmenmehrheit zu fassen. Der Berichterstatter hat zuerst, der Vorsitzende zuletzt abzustimmen. Außerdem haben die dem Dienstrang nach älteren Richter vor den jüngeren abzustimmen.
+(2) Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich wenigstens vier Mitglieder des Senates dafür aussprechen.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12094676","since":"1962-05-01"} -->
+
+Ausschließung und Ablehnung von Gerichtspersonen.
+§ 115. (1) Von der Mitwirkung im Disziplinarverfahren als Richter ist ausgeschlossen, wer selbst Beschuldigter in einem Disziplinarverfahren ist oder eine Disziplinarstrafe noch zu verbüßen hat.
+(2) Im übrigen sind auf die Ausschließung und Ablehnung von Mitgliedern des Disziplinarsenates, des Untersuchungskommissärs und des Schriftführers die Vorschriften der Strafprozeßordnung anzuwenden. Der Beschuldigte hat darüber hinaus das Recht, zwei Mitglieder des Disziplinarsenates auch ohne Angabe von Gründen abzulehnen. Ist bei einem Disziplinarsenat selbst nach Eintritt der Ersatzmitglieder infolge Ausschließung oder Ablehnung die erforderliche Anzahl von Mitgliedern nicht mehr vorhanden, so haben die übrigen Richter des Disziplinargerichtes in der Reihenfolge ihres Dienstranges in den Disziplinarsenat einzutreten.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR12094677","since":"1962-05-01"} -->
+
+Übertragung der Zuständigkeit.
+§ 116. (1) Sind Gründe vorhanden, die die Unbefangenheit des Oberlandesgerichtes bezweifeln lassen, dann kann der Oberste Gerichtshof auf Antrag des Disziplinaranwaltes oder des Beschuldigten die Disziplinarsache einem anderen Oberlandesgericht übertragen. Die Übertragung der Zuständigkeit kann der Oberste Gerichtshof auf Antrag des Disziplinaranwaltes oder des Beschuldigten auch aus Gründen der Zweckmäßigkeit im Interesse des Verfahrens ausnahmsweise verfügen.
+(2) Der Oberste Gerichtshof hat die Disziplinarsache einem anderen Oberlandesgericht zu übertragen, wenn das zuständige Oberlandesgericht infolge Ausschließung oder Ablehnung von Mitgliedern beschlußunfähig geworden ist.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12094678","since":"1962-05-01"} -->
+
+Entscheidung von Zuständigkeitsstreitigkeiten.
+§ 117. Streitigkeiten über die Zuständigkeit der Oberlandesgerichte in Disziplinarsachen hat der Oberste Gerichtshof zu entscheiden.
+
+## § 118
+<!-- {"label":"§ 118","id":"NOR12094679","since":"1962-05-01"} -->
+
+Vertretung der dienstlichen Interessen.
+§ 118. (1) Im Disziplinarverfahren hat die dienstlichen Interessen der Disziplinaranwalt zu vertreten. Disziplinaranwalt ist beim Oberlandesgericht der Oberstaatsanwalt, beim Obersten Gerichtshof der Generalprokurator.
+(2) Der Disziplinaranwalt ist vor jeder Beschlußfassung des Disziplinargerichtes zu hören.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR12094680","since":"1962-05-01"} -->
+
+Ausschließung des Disziplinaranwaltes.
+§ 119. Als Disziplinaranwalt ist ausgeschlossen, wer selbst Beschuldigter in einem Disziplinarverfahren ist oder eine Disziplinarstrafe noch zu verbüßen hat. Im übrigen sind auf die Ausschließung des Disziplinaranwaltes die Vorschriften der Strafprozeßordnung sinngemäß anzuwenden.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR12094681","since":"1962-05-01"} -->
+
+Verteidigung.
+§ 120. (1) Der Beschuldigte kann einen Richter oder eine in die Verteidigerliste eingetragene Person als Verteidiger beiziehen.
+(2) Für die mündliche Verhandlung kann er auch um Bestellung eines Verteidigers durch den Vorsitzenden des Disziplinarsenates ansuchen. In diesem Falle ist als Verteidiger ein Richter zu bestellen.
+(3) Ein Richter ist mit Ausnahme des im vorhergehenden Absatz erwähnten Falles zur Übernahme einer Verteidigung nicht verpflichtet. Er darf eine Belohnung weder ausbedingen noch annehmen und hat gegenüber dem Beschuldigten nur Anspruch auf Vergütung des im Interesse der Verteidigung notwendig oder zweckmäßig gemachten Aufwandes.
+(4) Der Verteidiger ist zur Verschwiegenheit über alle ihm in seiner Eigenschaft als Verteidiger zukommenden vertraulichen Mitteilungen verpflichtet.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR12094682","since":"1962-05-01"} -->
+
+III. ABSCHNITT.
+Disziplinarverfahren.
+Verhängung einer Ordnungsstrafe durch Beschluß.
+§ 121. Erachtet der Disziplinarsenat, daß nur eine als Ordnungswidrigkeit zu ahndende Pflichtverletzung vorliegt, so hat er von der Einleitung des Disziplinarverfahrens abzusehen und ohne mündliche Verhandlung eine Ordnungsstrafe durch Beschluß zu verhängen. Der Beschluß ist zu begründen.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12094683","since":"1962-05-01"} -->
+
+Vorerhebungen.
+§ 122. (1) Vor der Beschlußfassung über die Einleitung oder Ablehnung der Disziplinaruntersuchung kann der Vorsitzende des Disziplinarsenates den Untersuchungskommissär mit der Durchführung von Vorerhebungen beauftragen.
+(2) Der Untersuchungskommissär hat bei Durchführung dieser Vorerhebungen die gleichen Rechte und Pflichten wie in der Disziplinaruntersuchung.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12094684","since":"1962-05-01"} -->
+
+Disziplinaruntersuchung.
+§ 123. (1) Die Disziplinaruntersuchung kann nur durch Beschluß des Disziplinarsenates eingeleitet werden (Einleitungsbeschluß). Vor der Beschlußfassung ist der Beschuldigte durch den Vorsitzenden oder ein von diesem beauftragtes Mitglied des Disziplinarsenates zu hören.
+(2) Im Einleitungsbeschluß sind die Beschuldigungspunkte bestimmt zu bezeichnen.
+(3) In der Disziplinaruntersuchung ist die gegen den Richter erhobene Beschuldigung einer Pflichtverletzung zu prüfen und der Sachverhalt so weit klarzustellen, als es notwendig ist, um das Disziplinarverfahren einstellen oder die Sache zur mündlichen Verhandlung verweisen zu können.
+(4) Ist der Sachverhalt hinreichend geklärt, so kann der Disziplinarsenat die Einleitung der Disziplinaruntersuchung ablehnen oder nach Einvernahme des Beschuldigten mit Zustimmung des Disziplinaranwaltes an Stelle der Einleitung der Disziplinaruntersuchung sofort die Verweisung der Sache zur mündlichen Verhandlung beschließen (Verweisungsbeschluß).
+(5) Die Beschlüsse nach Abs. 4 sind dem Disziplinaranwalt und dem Beschuldigten zuzustellen.
+(6) Mit dem Beschluß auf Einleitung der Disziplinaruntersuchung oder sofortige Verweisung der Sache zur mündlichen Verhandlung ist das Disziplinarverfahren eingeleitet.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12094685","since":"1962-05-01"} -->
+
+Rechtsmittel gegen die Ablehnung der Disziplinaruntersuchung.
+§ 124. Gegen den Beschluß des Oberlandesgerichtes, durch den die Einleitung der Disziplinaruntersuchung ohne Zustimmung des Disziplinaranwaltes abgelehnt wird, kann der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12094686","since":"1962-05-01"} -->
+
+Untersuchungskommissär.
+§ 125. (1) Ist die Einleitung der Disziplinaruntersuchung beschlossen worden, so hat der Vorsitzende des Disziplinarsenates die Akten dem Untersuchungskommissär zuzuleiten.
+(2) Der Untersuchungskommissär hat den Beschuldigten und erforderlichenfalls Zeugen und Sachverständige zu vernehmen und alle zur vollständigen Aufklärung des Sachverhaltes erforderlichen Umstände vom Amts wegen zu erforschen. Die Weigerung des Beschuldigten, einer Ladung Folge zu leisten oder sich zu den Beschuldigungspunkten zu äußern, hat auf das Verfahren keinen Einfluß.
+(3) Auf die Vernehmung von Zeugen und Sachverständigen sind die Vorschriften der Strafprozeßordnung anzuwenden.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR12094687","since":"1962-05-01"} -->
+
+Akteneinsicht während der Disziplinaruntersuchung.
+§ 126. Während der Disziplinaruntersuchung hat der Untersuchungskommissär dem Beschuldigten und seinem Verteidiger Akteneinsicht zu gewähren, soweit er es mit dem Zwecke des Verfahrens vereinbar findet. Hat der Untersuchungskommissär Bedenken, Akteneinsicht zu gewähren, so hat er den Beschluß des Disziplinarsenates einzuholen.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12094688","since":"1962-05-01"} -->
+
+Untersagung der Mitteilung an die Öffentlichkeit.
+§ 127. Mitteilungen an die Öffentlichkeit über den Verlauf und das Ergebnis der Vorerhebungen und der Disziplinaruntersuchung sowie über den Inhalt der Disziplinarakten sind untersagt.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12094689","since":"1962-05-01"} -->
+
+Ausdehnung der Disziplinaruntersuchung.
+§ 128. (1) Beantragt der Disziplinaranwalt im Laufe der Disziplinaruntersuchung ihre Ausdehnung auf neue Beschuldigungspunkte, so hat der Untersuchungskommissär darüber einen Beschluß des Disziplinarsenates einzuholen.
+(2) Gegen den ablehnenden Beschluß des Oberlandesgerichtes kann der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12094690","since":"1962-05-01"} -->
+
+Akteneinsicht nach Abschluß der Disziplinaruntersuchung.
+§ 129. (1) Nach Abschluß der Disziplinaruntersuchung hat der Untersuchungskommissär dem Beschuldigten und seinem Verteidiger Akteneinsicht zu gewähren und sohin die Akten dem Disziplinaranwalt zu übermitteln.
+(2) Beantragt der Beschuldigte oder der Disziplinaranwalt eine Ergänzung der Disziplinaruntersuchung, so hat sie der Untersuchungskommissär vorzunehmen. Hat der Untersuchungskommissär Bedenken, einem solchen Antrag stattzugeben, so hat er den Beschluß des Disziplinarsenates einzuholen.
+(3) Nach Abschluß oder nach Ergänzung der Disziplinaruntersuchung hat der Disziplinaranwalt die Akten mit seinen Anträgen dem Disziplinarsenat zu übermitteln.
+(4) Der Disziplinarsenat kann von Amts wegen die Ergänzung der Disziplinaruntersuchung anordnen.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12094691","since":"1962-05-01"} -->
+
+Einstellungs- und Verweisungsbeschluß.
+§ 130. (1) Erachtet der Disziplinarsenat, daß kein Grund zur Fortsetzung des Disziplinarverfahrens vorliegt, so hat er das Disziplinarverfahren durch Beschluß einzustellen und nach Rechtskraft des Einstellungsbeschlusses bei Vorliegen einer Ordnungswidrigkeit gemäß den Vorschriften des § 121 eine Ordnungsstrafe zu verhängen. Nach Rechtskraft des Einstellungsbeschlusses sind die Akten dem Präsidenten des Oberlandesgerichtes (Obersten Gerichtshofes) zur Einsicht zu übermitteln.
+(2) Im entgegengesetzten Falle hat der Disziplinarsenat die Verweisung der Sache zur mündlichen Verhandlung zu beschließen (Verweisungsbeschluß).
+(3) Im Verweisungsbeschluß sind die Beschuldigungspunkte bestimmt zu bezeichnen.
+(4) Die Beschlüsse nach Abs. 1 und 2 sind dem Disziplinaranwalt und dem Beschuldigten zuzustellen.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR12094692","since":"1962-05-01"} -->
+
+Rechtsmittel gegen den Einstellungsbeschluß.
+§ 131. Gegen den Einstellungsbeschluß des Oberlandesgerichtes kann der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben, sofern er nicht die Einstellung selbst beantragt oder ihr zugestimmt hat.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR12094693","since":"1962-05-01"} -->
+
+Mündliche Verhandlung.
+§ 132. (1) Den Tag der mündlichen Verhandlung hat der Vorsitzende des Disziplinarsenates zu bestimmen und dem Disziplinaranwalt mitzuteilen. Zur mündlichen Verhandlung sind der Beschuldigte unter Übermittlung eines Verzeichnisses der Mitglieder und der Ersatzmitglieder des Disziplinarsenates sowie sein Verteidiger zu laden. Zwischen dem Tag der Zustellung der Ladung des Beschuldigten und dem Tag der mündlichen Verhandlung sollen zwei Wochen liegen.
+(2) Zur mündlichen Verhandlung können vom Vorsitzenden auch Zeugen und Sachverständige geladen oder andere Beweismittel beigeschafft werden.
+(3) Der Vorsitzende hat die mündliche Verhandlung zu eröffnen, zu leiten und zu schließen. Erforderlichenfalls kann er die Fortsetzung der mündlichen Verhandlung auf einen anderen Tag verlegen. Er kann das Wort erteilen und es demjenigen entziehen, der seinen Anordnungen nicht Folge leistet. Er hat die Vernehmungen durchzuführen und die Entscheidungen des Senates zu verkünden. Er hat die zur Aufrechterhaltung der Ruhe und Ordnung bei der mündlichen Verhandlung notwendigen Verfügungen zu treffen.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12094694","since":"1962-05-01"} -->
+
+Ausschluß der Öffentlichkeit.
+§ 133. (1) Die mündliche Verhandlung ist nicht öffentlich. Dem Beschuldigten steht es jedoch frei, die Zulassung von drei Personen seines Vertrauens zu begehren.
+(2) Die Beratungen und Abstimmungen erfolgen in geheimer Sitzung.
+(3) Mitteilungen an die Öffentlichkeit über den Inhalt der mündlichen Verhandlung und des Erkenntnisses sind untersagt.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12094695","since":"1962-05-01"} -->
+
+Gang der mündlichen Verhandlung.
+§ 134. (1) Die mündliche Verhandlung hat mit der Verlesung des Verweisungsbeschlusses zu beginnen. Hierauf ist der Beschuldigte zu vernehmen.
+(2) Nach Einvernahme des Beschuldigten ist das Beweisverfahren durchzuführen. Zu diesem Zwecke kann der Vorsitzende auf Antrag oder von Amts wegen Zeugen und Sachverständige in der mündlichen Verhandlung vernehmen, Urkunden und die in der Disziplinaruntersuchung aufgenommenen Niederschriften verlesen oder verlesen lassen und sonstige Beweise aufnehmen. Erforderlichenfalls kann er auf Antrag oder von Amts wegen Zeugen und Sachverständige durch einen ersuchten Richter vernehmen lassen.
+(3) Auf die Vernehmung von Zeugen und Sachverständigen sind die Vorschriften der Strafprozeßordnung anzuwenden.
+(4) Der Beschuldigte, sein Verteidiger und der Disziplinaranwalt haben das Recht, sich zu den einzelnen vorgebrachten Beweismitteln zu äußern und Fragen an die Zeugen und Sachverständigen zu stellen.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12094696","since":"1962-05-01"} -->
+
+Schlußvorträge.
+§ 135. Nach Schluß des Beweisverfahrens sind der Disziplinaranwalt mit seinen Ausführungen und Anträgen und der Beschuldigte mit seiner Verteidigung zu hören. Einen bestimmten Antrag über die Bemessung der Strafe hat der Disziplinaranwalt nicht zu stellen. Dem Beschuldigten steht das letzte Wort zu.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12094697","since":"1962-05-01"} -->
+
+Erkenntnis des Disziplinargerichtes.
+§ 136. Das Disziplinargericht hat bei Fällung seines Erkenntnisses nur auf das Rücksicht zu nehmen, was in der mündlichen Verhandlung vorgekommen ist; es hat nach seiner freien, aus der gewissenhaften Prüfung aller vorgebrachten Beweismittel gewonnenen Überzeugung zu erkennen.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12094699","since":"1962-05-01"} -->
+
+Niederschrift.
+§ 138. (1) Über die mündliche Verhandlung ist eine Niederschrift aufzunehmen. Sie hat die Namen der Anwesenden und eine Darstellung des Ganges der Verhandlung in allen wesentlichen Punkten zu enthalten.
+(2) Über die Beratung und Abstimmung ist eine gesonderte Niederschrift aufzunehmen, die unter Verschluß zu halten ist.
+(3) Die Niederschriften sind vom Vorsitzenden und vom Schriftführer zu unterschreiben.
+
+## § 139
+<!-- {"label":"§ 139","id":"NOR12094700","since":"1962-05-01"} -->
+
+Rechtsmittel gegen das Erkenntnis.
+§ 139. (1) Gegen das Erkenntnis des Oberlandesgerichtes kann vom Beschuldigten und vom Disziplinaranwalt wegen des Ausspruches über Schuld, Strafe und den Kostenersatz Berufung an den Obersten Gerichtshof erhoben werden.
+(2) In der Berufung sind die Umstände, durch die sie begründet werden soll, bestimmt anzugeben.
+(3) Die Berufung hat aufschiebende Wirkung.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12094701","since":"1962-05-01"} -->
+
+Verfahren vor dem Obersten Gerichtshof.
+§ 140. (1) Der Oberste Gerichtshof hat vorerst zu prüfen, ob die Berufung zulässig und rechtzeitig ist und von einer hiezu befugten Person erhoben wurde.
+(2) Erachtet er eine Ergänzung des Verfahrens für nötig, so hat er sie durch das Oberlandesgericht zu veranlassen; falls aber wesentliche Mängel der mündlichen Verhandlung ihre Wiederholung in erster Instanz erfordern, hat er mit Aufhebung des Erkenntnisses die Sache an das Oberlandesgericht zurückzuverweisen.
+(3) Der Vorsitzende des Disziplinarsenates hat allenfalls nach Ergänzung des Verfahrens den Tag der mündlichen Berufungsverhandlung zu bestimmen. Die mündliche Berufungsverhandlung hat mit der Darstellung des Sachverhaltes durch den vom Vorsitzenden des Disziplinarsenates zu bestimmenden Berichterstatter zu beginnen. Sodann hat der Berufungswerber die Berufung vorzutragen, worauf der Berufungsgegner zu erwidern hat. Dem Beschuldigten steht das letzte Wort zu. Im übrigen sind die für das Disziplinarverfahren in erster Instanz geltenden Vorschriften sinngemäß anzuwenden.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12094702","since":"1962-05-01"} -->
+
+Entscheidung über den Kostenersatz ohne mündliche Verhandlung.
+§ 141. Wenn die Berufung nur die Entscheidung über den Kostenersatz betrifft, hat der Oberste Gerichtshof ohne mündliche Verhandlung zu entscheiden.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12094703","since":"1962-05-01"} -->
+
+Mitteilung des Erkenntnisses.
+§ 142. Das Erkenntnis ist nach Eintritt der Rechtskraft dem Präsidenten des Oberlandesgerichtes (Präsidenten des Obersten Gerichtshofes) zum Zwecke der erforderlichen Veranlassung mitzuteilen.
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR12094704","since":"1962-05-01"} -->
+
+Einstellung des Disziplinarverfahrens.
+§ 143. Das Disziplinarverfahren ist einzustellen, wenn vor Rechtskraft des Erkenntnisses der Beschuldigte stirbt oder ihm der Austritt aus dem Dienstverhältnis bewilligt wird.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12094705","since":"1962-05-01"} -->
+
+Ruhen des Disziplinarverfahrens.
+§ 144. Wird gegen den Richter wegen der ihm zur Last gelegten Pflichtverletzung auch ein strafgerichtliches Verfahren eingeleitet, so ruht das Disziplinarverfahren bis zum Abschluß des strafgerichtlichen Verfahrens.
+
+## § 146
+<!-- {"label":"§ 146","id":"NOR12094707","since":"1962-05-01"} -->
+
+IV. ABSCHNITT.
+Suspendierung.
+Suspendierung ohne mündliche Verhandlung.
+§ 146. Das Disziplinargericht kann ohne mündliche Verhandlung die Suspendierung des Beschuldigten vom Dienst verfügen, wenn dies mit Rücksicht auf die Natur oder Schwere der ihm zur Last gelegten Pflichtverletzung im dienstlichen Interesse liegt oder zur Wahrung des Standesansehens erforderlich erscheint.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12094708","since":"1962-05-01"} -->
+
+Einstweilige Suspendierung.
+§ 147. In dringenden Fällen können sowohl der unmittelbar vorgesetzte Gerichtsvorsteher (Präsident) als auch die übergeordneten Gerichtshofpräsidenten die einstweilige Suspendierung verfügen; sie sind jedoch verpflichtet, die Sache gleichzeitig und unmittelbar an das zuständige Disziplinargericht zu verweisen, das ohne Verzug nach Anhörung des Disziplinaranwaltes über die Suspendierung zu entscheiden hat. Mit dieser Entscheidung tritt die einstweilige Suspendierung außer Kraft.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR12094709","since":"1962-05-01"} -->
+
+Aufhebung der Suspendierung.
+§ 148. Die Suspendierung ist sofort aufzuheben, sobald ihre Gründe entfallen. Sie endet spätestens mit rechtskräftigem Abschluß des Disziplinarverfahrens.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12094710","since":"1962-05-01"} -->
+
+Rechtsmittel gegen den Beschluß über die Suspendierung.
+§ 149. (1) Gegen den Beschluß, mit dem das Oberlandesgericht die Suspendierung verfügt hat, kann der Beschuldigte, gegen den Beschluß, mit dem es die Suspendierung abgelehnt oder aufgehoben hat, der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
+(2) Die Beschwerde hat keine aufschiebende Wirkung.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR12094712","since":"1962-05-01"} -->
+
+V. ABSCHNITT.
+Wiederaufnahme des Disziplinarverfahrens und Wiedereinsetzung in den
+vorigen Stand.
+Wiederaufnahme zum Vorteil des Richters.
+§ 151. Der zu einer Disziplinarstrafe rechtskräftig verurteilte Richter oder nach dessen Tod diejenigen Personen, die für den Fall, daß gesetzliche Erbfolge einträte, als gesetzliche Erben in Betracht kämen, können die Wiederaufnahme auch nach Vollzug der Strafe verlangen, wenn sie neue Tatsachen oder Beweismittel beibringen, die allein oder in Verbindung mit den früher erhobenen Beweisen geeignet sind, den Freispruch, die Verhängung einer Ordnungsstrafe oder einer milderen Disziplinarstrafe zu begründen.
+
+## § 152
+<!-- {"label":"§ 152","id":"NOR12094713","since":"1962-05-01"} -->
+
+Wiederaufnahme zum Nachteil des Richters.
+§ 152. Zum Nachteil des Richters kann das Disziplinarverfahren nur auf Antrag des Disziplinaranwaltes wieder aufgenommen werden, wenn Verjährung noch nicht eingetreten ist und neue Tatsachen oder Beweismittel hervorgekommen sind, die allein oder in Verbindung mit den früher erhobenen Beweisen geeignet sind,
+- a) im Falle der Beendigung des früheren Disziplinarverfahrens durch Einstellung, Freispruch oder Verhängung einer Ordnungsstrafe die Verhängung einer Disziplinarstrafe und
+- b) im Falle der Beendigung des früheren Disziplinarverfahrens durch Verhängung einer Disziplinarstrafe nach § 104 Abs. 1 lit. a, b, c oder d die Verhängung einer Disziplinarstrafe nach § 104 Abs. 1 lit. e oder f zu begründen.
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR12094714","since":"1962-05-01"} -->
+
+Entscheidung über den Antrag auf Wiederaufnahme.
+§ 153. (1) Über den Antrag auf Wiederaufnahme sowie darüber, ob auf Grund dieses Antrages mit dem Vollzug der Disziplinarstrafe innezuhalten ist, hat das Disziplinargericht, das in erster Instanz entschieden hat, ohne mündliche Verhandlung durch Beschluß zu entscheiden. Der Beschluß ist dem Richter oder nach dessen Tod denjenigen Personen, die für den Fall, daß gesetzliche Erbfolge einträte, als gesetzliche Erben in Betracht kämen, und dem Disziplinaranwalt zuzustellen.
+(2) Vor der Beschlußfassung können Vorerhebungen durchgeführt werden. Hiebei sind die Bestimmungen des § 122 sinngemäß anzuwenden.
+(3) Gegen den Beschluß des Oberlandesgerichtes können der Richter oder nach dessen Tod diejenigen Personen, die für den Fall, daß gesetzliche Erbfolge einträte, als gesetzliche Erben in Betracht kämen, und der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12094715","since":"1962-05-01"} -->
+
+Wirkung der Wiederaufnahme.
+§ 154. (1) Durch die Bewilligung der Wiederaufnahme wird das Erkenntnis im Ausspruch über die Strafe und die Kosten zur Gänze, im Ausspruch über die Schuld so weit aufgehoben, als es diejenige Pflichtverletzung betrifft, bezüglich deren die Wiederaufnahme bewilligt worden ist.
+(2) Durch die Wiederaufnahme tritt die Sache in diesem Umfang in den Stand der Disziplinaruntersuchung. Soweit das Erkenntnis im Ausspruch über die Disziplinarstrafe und die Kosten bereits vollzogen worden ist, bleibt der Vollzug vorläufig bis zur rechtskräftigen Erledigung des Disziplinarverfahrens unberührt.
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12094716","since":"1962-05-01"} -->
+
+Erkenntnis nach der Wiederaufnahme.
+§ 155. (1) Das Disziplinargericht, das die Wiederaufnahme zugunsten des Beschuldigten bewilligt hat, kann mit Zustimmung des Disziplinaranwaltes ohne mündliche Verhandlung auf Freispruch oder eine Ordnungsstrafe erkennen.
+(2) Wird der Beschuldigte, zu dessen Gunsten die Wiederaufnahme bewilligt worden ist, neuerlich schuldig erkannt, so kann keine strengere als die im aufgehobenen Erkenntnis verhängte Strafe ausgesprochen werden. Bei der Bemessung der Strafe ist auf die bereits erlittene Strafe Rücksicht zu nehmen.
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR12094717","since":"1962-05-01"} -->
+
+Ersatz der entgangenen Bezüge.
+§ 156. Wird das wiederaufgenommene Disziplinarverfahren eingestellt, der zu einer Disziplinarstrafe verurteilte Richter in diesem Verfahren freigesprochen oder nur zu einer Ordnungsstrafe oder einer milderen Disziplinarstrafe verurteilt, so hat ihm der Bund die durch die aufgehobene Verurteilung entgangenen Bezüge zu ersetzen.
+
+## § 157
+<!-- {"label":"§ 157","id":"NOR12094718","since":"1962-05-01"} -->
+
+Wiedereinsetzung.
+§ 157. (1) Gegen die Versäumung der Frist zur Einbringung eines Rechtsmittels hat der Oberste Gerichtshof dem betroffenen Richter die Wiedereinsetzung zu bewilligen, wenn der Richter nachzuweisen vermag, daß ihm die Einhaltung der Frist ohne sein oder seines Vertreters Verschulden durch unabwendbare Umstände unmöglich gemacht worden ist.
+(2) Der Antrag auf Wiedereinsetzung ist binnen zwei Wochen nach Wegfall des Hindernisses gleichzeitig mit dem Rechtsmittel beim Oberlandesgericht einzubringen. Dieses hat den Antrag dem Disziplinaranwalt zur Äußerung zu übermitteln.
+(3) Eine Wiedereinsetzung wegen Versäumung der Frist zur Stellung des Antrages auf Wiedereinsetzung ist ausgeschlossen.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12094719","since":"1962-05-01"} -->
+
+VI. ABSCHNITT.
+Besondere Bestimmungen für Richter des Ruhestandes.
+Disziplinäre Verantwortlichkeit.
+§ 158. Der im Ruhestand befindliche Richter unterliegt der disziplinären Verantwortlichkeit:
+- 1. wegen eines im aktiven Dienstverhältnis begangenen Dienstvergehens;
+- 2. wegen grober Verletzung der ihm nach diesem Bundesgesetz im Ruhestand obliegenden Verpflichtungen.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR12094720","since":"1962-05-01"} -->
+
+Disziplinarstrafen.
+§ 159. Disziplinarstrafen sind:
+- a) der Verweis;
+- b) die zeitlich beschränkte oder dauernde Minderung des Ruhegenusses um höchstens 25 v.H.;
+bei besonders erschwerenden Umständen
+- c) der Verlust aller aus dem Dienstverhältnis fließenden Rechte und aller Ansprüche auf Ruhe(Versorgungs)genüsse des Richters und seiner Angehörigen zur Hälfte.
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR12094721","since":"1962-05-01"} -->
+
+Disziplinargericht. Disziplinarverfahren.
+§ 160. (1) Zur Durchführung des Disziplinarverfahrens ist das Disziplinargericht zuständig, das unmittelbar vor Beendigung des aktiven Dienstverhältnisses für den Richter zuständig gewesen ist.
+(2) Im übrigen sind die Bestimmungen der Abschnitte I bis V des 2. Teiles dieses Bundesgesetzes für den im Ruhestand befindlichen Richter sinngemäß anzuwenden.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12094722","since":"1962-05-01"} -->
+
+VII. ABSCHNITT.
+Allgemeine Vorschriften über das Disziplinarverfahren.
+Vornahme der Zustellungen.
+§ 161. Für die Vornahme der Zustellungen gelten die Vorschriften der Strafprozeßordnung. Eine öffentliche Aufforderung zum Erscheinen sowie eine amtliche Verlautbarung des Erkenntnisses sind jedoch nicht zulässig.
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12094723","since":"1962-05-01"} -->
+
+Gebührenfreiheit.
+§ 162. Im Disziplinarverfahren sind keine Gebühren zu entrichten.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12094724","since":"1962-05-01"} -->
+
+Begründung und Zustellung von Entscheidungen.
+§ 163. Entscheidungen, gegen die ein Rechtsmittel zulässig ist, sind zu begründen und zuzustellen.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12094725","since":"1962-05-01"} -->
+
+Zulässigkeit von Rechtsmitteln.
+§ 164. (1) Rechtsmittel im Disziplinarverfahren sind nur in den im
+2. Teil dieses Bundesgesetzes vorgesehenen Fällen zulässig. Sie sind binnen zwei Wochen nach Zustellung der Entscheidung beim Oberlandesgericht einzubringen.
+(2) Ein unzulässiges, verspätetes oder von einer nicht befugten Person erhobenes Rechtsmittel ist vom Oberlandesgericht ohne mündliche Verhandlung durch Beschluß zurückzuweisen. Gegen diesen Beschluß können der Beschuldigte und der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
+(3) Wird das Rechtsmittel nicht gemäß Abs. 2 zurückgewiesen, dann ist es samt den Akten dem Obersten Gerichtshof zur Entscheidung vorzulegen. Er hat es zurückzuweisen, wenn das Rechtsmittel unzulässig oder verspätet oder von einer nicht befugten Person erhoben worden ist.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR12094726","since":"1962-05-01"} -->
+
+Fristen.
+§ 165. (1) Die gesetzlichen Fristen sind nicht erstreckbar.
+(2) Die Fristen beginnen mit dem der Zustellung folgenden Tag. Der Beginn oder Lauf einer Frist wird durch Sonntage und Feiertage nicht gehemmt. Fällt das Ende einer Frist auf einen Samstag, einen Sonntag, einen Feiertag oder den Karfreitag, so endet die Frist mit dem nächsten Werktag. Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12094728","since":"1962-05-01"} -->
+
+§ 167. Der Bundesminister für Justiz kann verfügen, daß von der Ausschreibung der erstmalig zu besetzenden Richterposten eines Bezirksgerichtes am Sitz eines Gerichtshofes erster Instanz abgesehen und die Bewerbungsaufforderung in anderer Weise bekanntgemacht wird.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12094729","since":"1962-05-01"} -->
+
+§ 168. (Anm.: Gegenstandslos)
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR12094730","since":"1962-05-01"} -->
+
+§ 169. Personelle Maßnahmen, die im Hinblick auf dieses Bundesgesetz erforderlich sind, können sogleich nach seiner Kundmachung getroffen werden. Sie werden frühestens zugleich mit diesem Bundesgesetz wirksam.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR12094731","since":"1962-05-01"} -->
+
+§ 170. (Anm.: Gegenstandslos)
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12094732","since":"1962-05-01"} -->
+
+§ 171. (Anm.: Gegenstandslos)
+
+## § 172
+<!-- {"label":"§ 172","id":"NOR12094733","since":"1962-05-01"} -->
+
+§ 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR12094734","since":"1962-05-01"} -->
+
+§ 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
+(2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
+- 1. Das Kaiserliche Patent vom 3. Mai 1853, RGBl. Nr. 81 (Gerichtsinstruktion), soweit es durch das Gerichtsorganisationsgesetz 1945, StGBl. Nr. 47, wieder in Kraft gesetzt worden ist, ausgenommen § 70 zweiter Satz.
+- 2. Das Gesetz vom 21. Mai 1868, RGBl. Nr. 46, betreffend die Disziplinarbehandlung der Richter und die unfreiwillige Versetzung derselben auf eine andere Stelle oder in den Ruhestand.
+- 3. Die §§ 4 bis 15, 17 Abs. 1, 19, 25 Abs. 2, 27 Abs. 2 und 44 bis 46 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896 in der Fassung der Vierten Gerichtsentlastungsnovelle, BGBl. Nr. 532/1922, und der Fünften Gerichtsentlastungsnovelle, BGBl. Nr. 83/1925.
+- 4. Die §§ 1 bis 3, 4 Abs. 1 und 4 erster und zweiter Satz, und 5 der Gerichtsverfassungsnovelle, BGBl. Nr. 422/1921.
+- 5. Der Artikel I Abs. 3 der Dienstpragmatik, RGBl. Nr. 15/1914, mit der Maßgabe, daß die §§ 60 bis 62, 65, 66 und 98 für die Dauer ihrer Geltung weiterhin auf Richter sinngemäß anzuwenden sind.
+- 6. Die §§ 2 und 3 Abs. 1 bis 3 der Gerichtsverfassungsnovelle 1947, BGBl. Nr. 71.
+- 7. Die Verordnung des Justizministers vom 15. August 1897, RGBl. Nr. 192, über den richterlichen Vorbereitungsdienst.
+- 8. Die Verordnung des Justizministers vom 1. November 1900, RGBl. Nr. 182, betreffend die Richteramtsprüfungen, in der Fassung der Verordnung des Justizministers vom 28. Oktober 1901, RGBl. Nr. 177, betreffend die Richteramtsprüfungen.
+- 9. Die Verordnung des Bundesministeriums für Justiz vom 21. Dezember 1921, BGBl. Nr. 748, über die Zusammensetzung und den Wirkungskreis der Personalsenate der Gerichtshöfe erster und zweiter Instanz, ausgenommen § 13 Z 2, 4 bis 6 und § 13 Z 3, soweit diese Vorschrift auf Beamte anzuwenden ist, in der Fassung der Verordnung vom 25. Oktober 1926, BGBl. Nr. 315, über die Zusammensetzung der Personalsenate der Gerichtshöfe erster und zweiter Instanz und des Art. IV der Verordnung des Bundesministers für Justiz vom 1. März 1930, BGBl. Nr. 74, womit im Einvernehmen mit den beteiligten Bundesministern und dem Rechnungshof eine neue Geschäftsordnung für die Gerichte I. und II. Instanz (Geo.) erlassen wird.
+- 10. Die Verordnung des Bundeskanzleramtes vom 18. Juni 1925, BGBl. Nr. 192, über die Zusammensetzung und den Wirkungskreis des Personalsenates beim Obersten Gerichtshof, ausgenommen § 7 Z 3 und § 7 Z 4, soweit diese Vorschrift auf Beamte anzuwenden ist.
+- 11. Die §§ 13 Abs. 1, 2, 5, 6, 8, und 28 Abs. 2, soweit diese Vorschriften auf Richter und Richteramtsanwärter anzuwenden sind, sowie § 28 Abs. 1 lit. A Z 1 bis 7 der Verordnung des Bundesministeriums für Justiz vom 9. Mai 1951, BGBl. Nr. 264, womit die Geschäftsordnung für die Gerichte I. und II. Instanz (Geo.) teilweise geändert und neu verlautbart wird, in der Fassung der Verordnung des Bundesministeriums für Justiz vom 24. Juni 1957, BGBl. Nr. 156, womit das I. Hauptstück der Geschäftsordnung für die Gerichte I. und II. Instanz geändert wird.
+(3) Folgende Vorschriften bleiben für die Dauer ihrer Geltung unberührt:
+- 1. Der § 14b des Gerichtsorganisationsgesetzes 1945, StGBl. Nr. 47 in der Fassung des Bundesgesetzes vom 18. Juni 1946, BGBl. Nr. 99, zur Ergänzung des Gerichtsorganisationsgesetzes 1945.
+- 2. Der § 1 des Bundesgesetzes vom 13. Dezember 1960, BGBl. Nr. 306, zur Ergänzung des Gerichtsorganisationsgesetzes vom 27. November 1896, RGBl. Nr. 217.
+(4) Der § 116 der Dienstpragmatik, RGBl. Nr. 15/1914, ist für die Dauer seiner Geltung auf Richter sinngemäß anzuwenden.
+
+## § 174
+<!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
+
+§ 174. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit den beteiligten Bundesministerien betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12094550","since":"1962-05-01"} -->
+
+ARTIKEL I.
+Anwendungsbereich.
+Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12094551","since":"1962-05-01"} -->
+
+ARTIKEL II.
+Richter.
+Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 Bundes-Verfassungsgesetz in der Fassung von 1929 zur Ausübung der Gerichtsbarkeit ernannten Organe.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12094736","since":"1962-05-01"} -->
+
+**Anlage**
+**Muster eines amtlichen Stimmzettels für die Wahl von drei Mitgliedern und drei Ersatzmännern.**
+| Reihung | Name des Richters | Punkte |
+| 1 | 6 |
+| 2 | 5 |
+| 3 | 4 |
+| 4 | 3 |
+| 5 | 2 |
+| 6 | 1 |
