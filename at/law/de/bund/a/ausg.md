@@ -13,16 +13,17 @@ language_status: "official"
 # Ausschreibungsgesetz 1989
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12108831","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 1","id":"NOR40061685","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Abschnitt I
 Bewerbung um die Aufnahme in den Bundesdienst und um Funktionen und Arbeitsplätze
-§ 1. (1) Die Bewerbung um die Aufnahme in den Bundesdienst und die Bewerbung um Funktionen und Arbeitsplätze beim Bund stehen allen österreichischen Staatsbürgern (Inländern) offen.
-(2) Den im Abs. 1 genannten Inländern sind die Staatsangehörigen eines Landes gleichzuhalten, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern.
-(3) Abs. 2 gilt nicht für Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann. Solche Verwendungen sind insbesondere jene, die
+§1. (1) Die Bewerbung um die Aufnahme in den Bundesdienst und die Bewerbung um Funktionen und Arbeitsplätze beim Bund stehen allen österreichischen Staatsbürgern (Inländern) offen.
+(2) Den im Abs.1 genannten Inländern sind die Staatsangehörigen eines Landes gleichzuhalten, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern.
+(3) Abs.2 gilt nicht für Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann. Solche Verwendungen sind insbesondere jene, die
 - 1. die unmittelbare oder mittelbare Teilnahme an der Besorgung hoheitlicher Aufgaben und
 - 2. die Wahrnehmung allgemeiner Belange des Staates
 beinhalten.
+(4) Den in diesem Bundesgesetz angeführten Arbeitsplätzen, bei denen auf die für Beamte geltenden Bewertungs- und Zuordnungsbestimmungen des BDG1979 abgestellt wird, sind Arbeitsplätze von Vertragsbediensteten gleichzuhalten.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12113957","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -41,7 +42,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40061690","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40061691","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -163,17 +164,17 @@ Ständige Begutachtungskommission
 - 5. Bei Bedarf ist die Begutachtungskommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12113964","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 9","id":"NOR40061694","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Abschnitt V
-Tätigkeit der Begutachtungskommission
-Prüfung der Bewerbungsgesuche
-§ 9. (1) Die Begutachtungskommission hat die einlangenden Bewerbungsgesuche, insbesondere die im Sinne des § 6 Abs. 1 darin angeführten Gründe, zu prüfen und sich - soweit erforderlich, auch in Form eines Bewerbungsgespräches - einen Eindruck über die Gesamtpersönlichkeit, die Fähigkeiten, die Motivationen, die Kenntnisse, die Fertigkeiten, die Ausbildung und die Erfahrungen der Bewerber zu verschaffen. Das Bewerbungsgespräch kann
+**Abschnitt V**
+**Tätigkeit der Begutachtungskommission**
+**Prüfung der Bewerbungsgesuche**
+§ 9. (1) Die Begutachtungskommission hat die einlangenden Bewerbungsgesuche, insbesondere die im Sinne des § 6 Abs. 1 darin angeführten Gründe, zu prüfen und sich soweit erforderlich, auch in Form eines Bewerbungsgespräches einen Eindruck über die Gesamtpersönlichkeit, die Fähigkeiten, die Motivationen, die Kenntnisse, die Fertigkeiten, die Ausbildung und die Erfahrungen der Bewerber zu verschaffen. Das Bewerbungsgespräch kann
 - 1. entweder mit jedem einzelnen Bewerber gesondert oder
 - 2. auf Beschluß der Begutachtungskommission in einer Form geführt werden, die einer anderen allgemein anerkannten Methode der Personalauswahl entspricht.
 (2) Steht ein Bewerber in einem Dienstverhältnis zum Bund, so hat die Begutachtungskommission das Recht, in alle Personalunterlagen über den Bewerber Einsicht zu nehmen.
-(3) Die Begutachtungskommission kann auch zur sachgerechten Begutachtung der Bewerber notwendige sachverständige Zeugen wie etwa Vorgesetzte und Mitarbeiter befragen.
-(4) Die Eignung ist insbesondere auf Grund der bisherigen Berufserfahrung und einschlägigen Verwendung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten und - wenn der Bewerber bereits in einem öffentlichen Dienstverhältnis steht - auf Grund der bisher erbrachten Leistungen festzustellen.
+(3) Die Begutachtungskommission kann auch zur sachgerechten Begutachtung der Bewerber notwendige Sachverständige und sachverständige Zeugen wie etwa Vorgesetzte und Mitarbeiter befragen.
+(4) Die Eignung ist insbesondere auf Grund der bisherigen Berufserfahrung und einschlägigen Verwendung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten und wenn der Bewerber bereits in einem öffentlichen Dienstverhältnis steht auf Grund der bisher erbrachten Leistungen festzustellen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12113965","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
