@@ -601,10 +601,10 @@ verwendet werden.
 (3) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Vorlage der dritten Ausfertigung des Begleitdokumentes in Fällen zulassen, in denen der mit einer derartigen Vorlage verbundene Verwaltungsaufwand ausser Verhältnis zu den Vorteilen der Vorlage steht und der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12055413","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 44","id":"NOR40014335","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verzicht auf die Sicherheitsleistung**
-§ 44. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 2 000 S nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Alkoholsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 39 Abs. 1 Z 2.
+§ 44. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 200 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Alkoholsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 39 Abs. 1 Z 2.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12055414","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
