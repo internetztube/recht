@@ -337,9 +337,9 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 43. Zivilrechtliche Ansprüche, die jemand aus dem Disziplinarvergehen des Rechtsanwalts ableitet, können nicht im Disziplinarverfahren geltend gemacht werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12035285","since":"1991-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40058265","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 44. (1) Zustellungen an den Beschuldigten sind zu dessen eigenen Handen vorzunehmen. Eine Zustellung an Kanzleiangestellte des Beschuldigten im Sinn des § 13 Abs. 4 Zustellgesetz ist unzulässig.
+§ 44. (1) Zustellungen an den Beschuldigten sind zu dessen eigenen Handen vorzunehmen. Eine Zustellung durch Hinterlegung gemäß § 17 Zustellgesetz ist zulässig, eine Zustellung an Kanzleiangestellte des Beschuldigten im Sinn des § 13 Abs. 4 Zustellgesetz ist unzulässig.
 (2) Hat der Rechtsanwalt einen Verteidiger bestellt, so ist nur an diesen zuzustellen.
 
 ## § 45
