@@ -570,11 +570,11 @@ Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
 (8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12034486","since":"1989-01-01"} -->
+<!-- {"label":"Art. 10","id":"NOR12037868","since":"1994-10-01"} -->
 
 **Artikel X**
 **Vollziehung**
 Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der Art. I, II, III, IV, VII, VIII und IX der Bundesminister für Justiz, der hinsichtlich des Art. I § 20 Abs. 6 das Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich des Art. I §§ 35 Abs. 4 und 37 das Einvernehmen mit dem Bundesminister für Inneres und hinsichtlich des Art. VIII Abs. 3 zweiter Satz das Einvernehmen mit den Bundesministern für Unterricht, Kunst und Sport und für Wissenschaft und Forschung zu pflegen hat;
 - 2. hinsichtlich des Art. V der Bundesminister für Finanzen und der Bundesminister für Justiz nach Maßgabe des Bundesministeriengesetzes 1986 in der Fassung der Bundesgesetze BGBl. Nr. 78/1987 und 287/1987 und
-- 3. hinsichtlich des Art. VI der Bundesminister für Landesverteidigung.
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 522/1994)
