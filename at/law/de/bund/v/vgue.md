@@ -119,7 +119,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40001628","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40035724","since":"2002-09-21","amended_by":"BGBl. II Nr. 343/2002"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -129,17 +129,12 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (5) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß mit Inkrafttreten dieser Verordnung die gemäß § 112 Abs. 2 Z 1 ASchG als Bundesgesetz in Geltung stehenden § 2 Abs. 2 und 3, § 3 Abs. 1 bis 3, Abs. 4 erster Satz, Abs. 5 und 9, § 4 Abs. 1 letzter Satz, Abs. 2 erster bis dritter Satz und Abs. 3 erster Satz sowie die Anlage der Verordnung über die gesundheitliche Eignung von Arbeitnehmern für bestimmte Tätigkeiten, BGBl. Nr. 39/1974, außer Kraft treten.
 (6) § 2 Abs. 1 Z 1 und 3, § 2 Abs. 1 Z 14, § 2 Abs. 3, § 3 Abs. 1 Z 2, § 3 Abs. 2, § 4 Abs. 1, § 6 Abs. 6, § 10, § 11 (Anm.: Überschrift fehlt) Abs. 5, 6, 7 und 8 sowie Anlage 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 412/1999 treten mit 1. Jänner 2000 in Kraft.
 (7) Folgende gemäß § 195 Abs. 1 des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 38/1999, als Bundesgesetz weitergeltende Bestimmungen, die ausschließlich Belange des Arbeitnehmerschutzes regeln, treten mit Inkrafttreten dieser Verordnung außer Kraft:
-- 1. § 15 Abs. 2, § 16, § 27 Abs. 1 letzter Satz und Anlage 1 der
-Bergpolizeiverordnung über das Grubenrettungswesen, BGBl. Nr.
-21/1972, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975,
-- 2. §§ 288, 326, 326a, 326b und 327 der Allgemeinen
-**Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der**
-**Verordnungen BGBl. Nr. 185/1969, 22/1972, 12/1984, 53/1995,**
-**BGBl. II Nr. 108/1997 und BGBl. II Nr. 134/1997 sowie der**
-Bundesgesetze BGBl. Nr. 259/1975, 355/1990 und 518/1995,
-- 3. Staubschädenbekämpfungsverordnung, BGBl. Nr. 185/1954, in der
-Fassung des Bundesgesetzes BGBl. Nr. 259/1975.
+- 1. § 15 Abs. 2, § 16, § 27 Abs. 1 letzter Satz und Anlage 1 der Bergpolizeiverordnung über das Grubenrettungswesen, BGBl. Nr. 21/1972, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975,
+- 2. §§ 288, 326, 326a, 326b und 327 der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der Verordnungen BGBl. Nr. 185/1969, 22/1972, 12/1984, 53/1995, BGBl. II Nr. 108/1997 und BGBl. II Nr. 134/1997 sowie der Bundesgesetze BGBl. Nr. 259/1975, 355/1990 und 518/1995,
+- 3. Staubschädenbekämpfungsverordnung, BGBl. Nr. 185/1954, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975.
 (8) Durch diese Verordnung wird hinsichtlich der Tätigkeit in mineralgewinnenden Betrieben Art. 8 der Richtlinie 92/104/EWG in österreichisches Recht umgesetzt.
+(9) § 5 Abs. 3 Z 2 und Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 treten mit 1. August 2002 in Kraft.
+(10) § 3a und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 sowie die Ergänzung des Inhaltsverzeichnisses der Anlage 2, Teil I um “Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau” und die Ergänzung der Anlage 2, Teil I um die Untersuchungsrichtlinien für die Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40035725","since":"2002-08-01","amended_by":"BGBl. II Nr. 343/2002"} -->
