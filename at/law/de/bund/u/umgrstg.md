@@ -47,60 +47,60 @@ in der Zeit zwischen dem Verschmelzungsstichtag und dem Tag des Abschlusses des 
 (5) Verschmelzungsstichtag ist der Tag, zu dem die Schlußbilanz aufgestellt ist, die der Verschmelzung zugrunde gelegt wird. Zum Verschmelzungsstichtag ist weiters eine Verschmelzungsbilanz aufzustellen, in der die nach Abs. 1 oder 2 steuerlich maßgebenden Buchwerte oder Werte und das sich daraus ergebende Verschmelzungskapital unter Berücksichtigung nachträglicher Veränderungen im Sinne des Abs. 4 darzustellen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055742","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 3","id":"NOR40043772","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übernehmende Körperschaft**
 § 3. (1) Die übernehmende Körperschaft hat die zum Verschmelzungsstichtag steuerlich maßgebenden Buchwerte im Sinne des § 2 fortzuführen. § 2 Abs. 3 gilt für die übernehmende Körperschaft mit dem Beginn des auf den Verschmelzungsstichtag folgenden Tages.
 (2) Buchgewinne und Buchverluste bleiben bei der Gewinnermittlung außer Ansatz.
 (3) Unabhängig vom Vorliegen eines Buchgewinnes oder -verlustes sind Veränderungen des Betriebsvermögens, die aus der Vereinigung von Aktiven und Passiven (Confusio) stammen, in dem dem Verschmelzungsstichtag folgenden Wirtschaftsjahr zu berücksichtigen.
-(4) Entsteht durch die Verschmelzung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+(4) Entsteht durch die Verschmelzung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12057402","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40043773","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Verlustabzug**
 § 4. § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 ist nach Maßgabe folgender Bestimmungen anzuwenden:
-  - 1. a) Verluste der übertragenden Körperschaft, die bis zum Verschmelzungsstichtag entstanden und noch nicht verrechnet sind, gelten im Rahmen der Buchwertfortführung ab dem dem Verschmelzungsstichtag folgenden Veranlagungszeitraum der übernehmenden Körperschaft insoweit als abzugsfähige Verluste dieser Körperschaft, als sie den übertragenen Betrieben, Teilbetrieben oder nicht einem Betrieb zurechenbaren Vermögensteilen zugerechnet werden können. Voraussetzung ist weiters, daß das übertragene Vermögen am Verschmelzungsstichtag tatsächlich vorhanden ist.
-  - b) Verluste der übernehmenden Körperschaft, die bis zum Verschmelzungsstichtag entstanden und noch nicht verrechnet sind, bleiben abzugsfähig, soweit die Betriebe, Teilbetriebe oder nicht einem Betrieb zurechenbaren Vermögensteile, die die Verluste verursacht haben, am Verschmelzungsstichtag tatsächlich vorhanden sind.
-  - c) Ist in den Fällen der lit. a und b der Umfang der Betriebe, Teilbetriebe oder nicht einem Betrieb zurechenbaren Vermögensteile am Verschmelzungsstichtag gegenüber jenem im Zeitpunkt des Entstehens der Verluste derart vermindert, daß nach dem Gesamtbild der wirtschaftlichen Verhältnisse eine Vergleichbarkeit nicht mehr gegeben ist, ist der von diesen Betrieben, Teilbetrieben oder Vermögensteilen verursachte Verlust vom Abzug ausgeschlossen.
-  - d) Im Falle der Verschmelzung verbundener Körperschaften sind vortragsfähige Verluste der Körperschaft, an der die Beteiligung besteht, um abzugsfähige Teilwertabschreibungen zu kürzen, die die beteiligte Körperschaft auf die Beteiligung in Wirtschaftsjahren, die nach dem 31. Dezember 1990 geendet haben, vorgenommen hat; die Kürzung vermindert sich insoweit, als in der Folge Zuschreibungen erfolgt sind. Die Kürzung hat im Falle der lit. a in dem dem Verschmelzungsstichtag folgenden Veranlagungszeitraum und im Falle der lit. b in dem Veranlagungszeitraum zu erfolgen, in den der Verschmelzungsstichtag fällt. § 12 Abs. 3 Z 2 des Körperschaftsteuergesetzes 1988 gilt im Falle der lit. b ab dem dem Verschmelzungsstichtag folgenden Wirtschaftsjahr und im übrigen mit der Maßgabe, daß in dem Jahr, in dem die Kürzung zu erfolgen hat, zusätzlich der Unterschiedsbetrag zwischen den insgesamt berücksichtigten Teilen der Teilwertabschreibung und dem Kürzungsbetrag im Sinne des ersten Satzes zu berücksichtigen ist.
+- 1. a) Verluste der übertragenden Körperschaft, die bis zum Verschmelzungsstichtag entstanden und noch nicht verrechnet sind, gelten im Rahmen der Buchwertfortführung ab dem dem Verschmelzungsstichtag folgenden Veranlagungszeitraum der übernehmenden Körperschaft insoweit als abzugsfähige Verluste dieser Körperschaft, als sie den übertragenen Betrieben, Teilbetrieben oder nicht einem Betrieb zurechenbaren Vermögensteilen zugerechnet werden können. Voraussetzung ist weiters, daß das übertragene Vermögen am Verschmelzungsstichtag tatsächlich vorhanden ist.
+- b) Verluste der übernehmenden Körperschaft, die bis zum Verschmelzungsstichtag entstanden und noch nicht verrechnet sind, bleiben abzugsfähig, soweit die Betriebe, Teilbetriebe oder nicht einem Betrieb zurechenbaren Vermögensteile, die die Verluste verursacht haben, am Verschmelzungsstichtag tatsächlich vorhanden sind.
+- c) Ist in den Fällen der lit. a und b der Umfang der Betriebe, Teilbetriebe oder nicht einem Betrieb zurechenbaren Vermögensteile am Verschmelzungsstichtag gegenüber jenem im Zeitpunkt des Entstehens der Verluste derart vermindert, daß nach dem Gesamtbild der wirtschaftlichen Verhältnisse eine Vergleichbarkeit nicht mehr gegeben ist, ist der von diesen Betrieben, Teilbetrieben oder Vermögensteilen verursachte Verlust vom Abzug ausgeschlossen.
+- d) Im Falle der Verschmelzung verbundener Körperschaften sind vortragsfähige Verluste der Körperschaft, an der die Beteiligung besteht, um abzugsfähige Teilwertabschreibungen zu kürzen, die die beteiligte Körperschaft auf die Beteiligung in Wirtschaftsjahren, die nach dem 31. Dezember 1990 geendet haben, vorgenommen hat; die Kürzung vermindert sich insoweit, als in der Folge Zuschreibungen erfolgt sind. Eine Kürzung unterbleibt, soweit eine solche nach dem letzten Satz erfolgt ist. Die Kürzung hat im Falle der Verschmelzung auf die Mutterkörperschaft in dem dem Verschmelzungsstichtag folgenden Veranlagungszeitraum und im Falle der Verschmelzung auf die Tochterkörperschaft in dem Veranlagungszeitraum zu erfolgen, in den der Verschmelzungsstichtag fällt. § 12 Abs. 3 Z 2 des Körperschaftsteuergesetzes 1988 gilt im Falle der Verschmelzung auf die Tochterkörperschaft ab dem dem Verschmelzungsstichtag folgenden Wirtschaftsjahr und im Übrigen mit der Maßgabe, dass in dem Jahr, in dem die Kürzung zu erfolgen hat, zusätzlich der Unterschiedsbetrag zwischen den insgesamt berücksichtigten Teilen der Teilwertabschreibung und dem Kürzungsbetrag im Sinne des ersten Satzes zu berücksichtigen ist. Die vorstehenden Bestimmungen gelten sinngemäß auch im Falle der Verschmelzung mittelbar verbundender Körperschaften, soweit abzugsfähige Teilwertabschreibungen auf Verluste zurückzuführen sind, die die mittelbar verbundene Körperschaft erlitten hat.
 - 2. Ein Mantelkauf, der den Abzug von Verlusten ausschließt, liegt auch dann vor, wenn die wesentlichen Änderungen der Struktur zu einem Teil bei der übertragenden und zum anderen Teil bei der übernehmenden Körperschaft erfolgen. Änderungen zum Zwecke der Verbesserung oder Rationalisierung der betrieblichen Struktur im Unternehmenskonzept der übernehmenden Körperschaft stehen Sanierungen im Sinne des § 8 Abs. 4 Z 2 dritter Satz des Körperschaftsteuergesetzes 1988 gleich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12055744","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 5","id":"NOR40043774","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Behandlung der Anteilsinhaber**
-§ 5. (1) Der Austausch von Anteilen an der übertragenden Körperschaft auf Grund der Verschmelzung gilt nicht als Tausch. Zuzahlungen auf Grund handelsrechtlicher Vorschriften gelten beim Empfänger als Veräußerungsentgelt.
+§ 5. (1) Der Austausch von Anteilen an der übertragenden Körperschaft auf Grund der Verschmelzung gilt nicht als Tausch. Zuzahlungen auf Grund handelsrechtlicher Vorschriften kürzen die Anschaffungskosten oder Buchwerte.
 (2) Neue Anteile treten für Zwecke der Anwendung der Fristen der §§ 30 und 31 des Einkommensteuergesetzes 1988 an die Stelle der alten Anteile.
 (3) Geht durch die Verschmelzung die Eigenschaft von Anteilen als Beteiligung im Sinne des § 31 des Einkommensteuergesetzes 1988 unter, gelten diese Anteile bis zum Ende des zehnten Jahres nach Ablauf des Verschmelzungsstichtages als Beteiligung im Sinne des § 31 des Einkommensteuergesetzes 1988.
 (4) Besteht vor dem Austausch weder an der übertragenden noch an der übernehmenden Körperschaft eine Beteiligung im Sinne des § 31 des Einkommensteuergesetzes 1988 und entsteht durch die Verschmelzung eine solche Beteiligung, gilt der höhere gemeine Wert dieser Beteiligung als Anschaffungskosten.
 (5) Unterbleibt die Gewährung von Anteilen, weil die Beteiligungsverhältnisse an der übertragenden und der übernehmenden Körperschaft übereinstimmen (§ 224 Abs. 2 Z 1 des Aktiengesetzes), sind die steuerlich maßgebenden Anschaffungskosten oder Buchwerte der Anteile an der übertragenden Körperschaft den Anteilen an der übernehmenden Körperschaft zuzurechnen.
 (6) Unterbleibt die Gewährung von Anteilen, weil Anteilsinhaber der übertragenden Körperschaft auf die Gewährung verzichten (§ 224 Abs. 2 Z 2 des Aktiengesetzes), ist § 3 Abs. 2 anzuwenden.
 (7) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
-- 1. Entsteht durch eine Verschmelzung im Sinne des § 1 Abs. 1 Z 4 bei einer Körperschaft als Anteilsinhaber eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+- 1. Entsteht durch eine Verschmelzung im Sinne des § 1 Abs. 1 Z 4 bei einer Körperschaft als Anteilsinhaber eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch eine Verschmelzung im Sinne des § 1 Abs. 1 Z 4 die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt der höhere Teilwert zum Verschmelzungsstichtag, abzüglich vorgenommener oder als nach diesem Bundesgesetz vorgenommen geltender Teilwertabschreibungen im Sinne des § 6 Z 2 lit. a des Einkommensteuergesetzes 1988, als Buchwert.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12055745","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 6","id":"NOR40043775","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Sonstige Rechtsfolgen der Verschmelzung**
 § 6. (1) Die übertragende Körperschaft bleibt bis zu ihrem Erlöschen Arbeitgeber im Sinne des § 47 des Einkommensteuergesetzes 1988. Dies gilt auch für die Beurteilung von Tätigkeitsvergütungen als solche im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
-(2) Entsprechen die Beteiligungsverhältnisse nach der Verschmelzung nicht den Wertverhältnissen, gilt der Unterschiedsbetrag, wenn der Wertausgleich nicht auf andere Weise erfolgt, mit dem Beginn des dem Verschmelzungsstichtag folgenden Tages als unentgeltlich zugewendet. Die Wertverhältnisse sind im Zweifel durch das Gutachten eines Sachverständigen nachzuweisen.
+(2) Entsprechen die Beteiligungsverhältnisse nach der Verschmelzung nicht den Wertverhältnissen, gilt der Unterschiedsbetrag, wenn der Wertausgleich nicht auf andere Weise erfolgt, als unentgeltlich zugewendet. Die Wertverhältnisse sind im Zweifel durch das Gutachten eines Sachverständigen nachzuweisen.
 (3) Verschmelzungen nach § 1 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die übernehmende Körperschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein.
 (4) Verschmelzungen nach § 1 sind von den Kapitalverkehrsteuern befreit wenn die übertragende Körperschaft am Tag der Anmeldung des Verschmelzungsbeschlusses zur Eintragung in das Firmenbuch länger als zwei Jahre besteht.
 (5) Werden auf Grund einer Verschmelzung nach § 1 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12057403","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40043776","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Artikel II**
 **Umwandlung**
 **Anwendungsbereich**
 § 7. (1) Umwandlungen im Sinne dieses Bundesgesetzes sind
-- 1. errichtende Umwandlungen nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, BGBl. Nr. 304/1996, wenn ein Betrieb übertragen wird,
+- 1. errichtende Umwandlungen nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, BGBl. Nr. 304/1996, wenn am Umwandlungsstichtag und am Tag des Umwandlungsbeschlusses ein Betrieb vorhanden ist,
 - 2. verschmelzende Umwandlungen nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, BGBl. Nr. 304/1996, wenn
-  - - ein Betrieb übertragen wird oder
-  - - Hauptgesellschafter eine unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallende Körperschaft oder eine ausländische Gesellschaft eines Mitgliedstaates der Europäischen Union, die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S. 1) in der Fassung des Vertrages über den Beitritt Österreichs zur Europäischen Union erfüllt, ist; inländisches Vermögen ist dabei stets wie Betriebsvermögen behandeln,
+  - - am Umwandlungsstichtag und am Tag des Umwandlungsbeschlusses ein Betrieb vorhanden ist oder
+  - - Hauptgesellschafter eine unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallende Körperschaft oder eine ausländische Gesellschaft eines Mitgliedstaates der Europäischen Union, die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S 1) in der jeweils geltenden Fassung erfüllt, ist; inländisches Vermögen ist dabei stets wie Betriebsvermögen eines protokollierten Gewerbetreibenden zu behandeln,
 - 3. vergleichbare Umwandlungen ausländischer Körperschaften im Ausland.
 Die Z 1 bis 3 finden nur insoweit Anwendung, als das Besteuerungsrecht der Republik Österreich hinsichtlich der stillen Reserven einschließlich eines allfälligen Firmenwertes beim Rechtsnachfolger nicht eingeschränkt wird, es sei denn, der Rechtsnachfolger ist eine ausländische Gesellschaft eines Mitgliedstaates der Europäischen Union, die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S 1) in der Fassung des Vertrages über den Beitritt Österreichs zur Europäischen Union erfüllt.
 (2) Rechtsnachfolger sind der Hauptgesellschafter (§ 2 Abs. 1 UmwG), beziehungsweise dessen Gesellschafter (Mitunternehmer), oder die Gesellschafter (Mitunternehmer) der errichteten Personengesellschaft (§ 5 Abs. 1 UmwG).
@@ -122,22 +122,25 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 (5) Umwandlungsstichtag ist der Tag, zu dem die Schlußbilanz aufgestellt ist, die der Umwandlung zugrunde gelegt wird. Zum Umwandlungsstichtag ist weiters eine Umwandlungsbilanz aufzustellen, in der die nach Abs. 1 oder 2 steuerlich maßgebenden Buchwerte oder Werte und das sich daraus ergebende Umwandlungskapital unter Berücksichtigung nachträglicher Veränderungen im Sinne des Abs. 4 darzustellen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40025059","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40043777","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Rechtsnachfolger**
 § 9. (1) Die Rechtsnachfolger haben die zum Umwandlungsstichtag maßgebenden Buchwerte im Sinne des § 8 fortzuführen. § 8 Abs. 3 gilt für die Rechtsnachfolger mit Beginn des dem Umwandlungsstichtag folgenden Tages.
 (2) Auf Buchgewinne und Buchverluste ist § 3 Abs. 2 und 3 anzuwenden.
 (3) Auf einen durch die Umwandlung bewirkten Wechsel der Gewinnermittlungsart ist § 4 Abs. 10 des Einkommensteuergesetzes 1988 anzuwenden. Diese Bestimmung gilt auch für den Fall des durch die Umwandlung bewirkten Ausscheidens von Wirtschaftsgütern aus dem Betriebsvermögen und für Gewinnerhöhungen, die sich aus der Änderung der Besteuerungsgrundsätze ergeben. Ein sich daraus insgesamt ergebender Gewinn ist in dem dem Umwandlungsstichtag folgenden Wirtschaftsjahr zu berücksichtigen; auf Antrag der Rechtsnachfolger ist der Gewinn einschließlich eines steuerwirksamen Buchgewinnes im Sinne des Abs. 2 in den dem Umwandlungsstichtag folgenden drei Wirtschaftsjahren gleichmäßig verteilt zu berücksichtigen.
 (4) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
-- 1. Entsteht durch die Umwandlung eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+- 1. Entsteht durch die Umwandlung eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch die Umwandlung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt der höhere Teilwert zum Umwandlungsstichtag, abzüglich vorgenommener oder als nach diesem Bundesgesetz vorgenommen geltender Teilwertabschreibungen im Sinne des § 6 Z 2 lit. a des Einkommensteuergesetzes 1988, als Buchwert.
 (5) Forderungen und Verbindlichkeiten eines Anteilsinhabers der übertragenden Körperschaft aus Leistungsbeziehungen, die nicht unter Abs. 2 fallen, gelten spätestens mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch im Rahmen der betreffenden Einkunftsart nach § 19 des Einkommensteuergesetzes 1988 als vereinnahmt oder verausgabt.
 (6) Der Unterschiedsbetrag zwischen dem sich aus der der Umwandlung zugrundeliegenden Bilanz (Jahresabschluß oder Schlußbilanz) ergebenden Reinvermögen (vermindert um Gewinnausschüttungen im Sinne des § 8 Abs. 4) und dem eingezahlten und eingeforderten Nennkapital (vermindert um darin enthaltene Gewinnteile im Sinne des § 4 Abs. 12 Z 2 des Einkommensteuergesetzes 1988) und Einlagen im Sinne des § 4 Abs. 12 des Einkommensteuergesetzes 1988 gilt mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch als an die Rechtsnachfolger offen ausgeschüttet. Dabei gilt als Gewinnanteil im Sinne des § 4 Abs. 12 Z 2 des Einkommensteuergesetzes 1988 weiters ein auf Grund einer der Umwandlung vorangegangenen Einbringung nach Art. III oder Abspaltung nach Art. VI bei der übertragenden Körperschaft entstandener Buchverlust, soweit er bei dieser gegen Gewinnanteile im Sinne des § 4 Abs. 12 Z 2 des Einkommensteuergesetzes 1988 verrechnet worden ist. Der Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch gilt als Tag des Zufließens im Sinne des § 95 Abs. 4 Z 1 des Einkommensteuergesetzes 1988.
 (7) Beträge, die auf Grund einer Kapitalerhöhung aus Gesellschaftsmitteln für Anteilsrechte und Freianteile an der übertragenden Körperschaft anzusetzen sind, gelten mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch als auf Grund einer Kapitalherabsetzung rückgezahlt, wenn die in § 32 Z 3 des Einkommensteuergesetzes 1988 genannte Frist von zehn Jahren am Umwandlungsstichtag noch nicht abgelaufen ist. Dieser Tag gilt als Tag des Zufließens im Sinne des § 95 Abs. 4 Z 1 des Einkommensteuergesetzes 1988.
 (8) Mindeststeuern der übertragenden Körperschaft im Sinne des § 24 Abs. 4 des Körperschaftsteuergesetzes 1988, die bis zum Umwandlungsstichtag entstanden und noch nicht verrechnet sind, sind den Rechtsnachfolgern ab dem dem Umwandlungsstichtag folgenden Wirtschaftsjahr in jenem Ausmaß zuzurechnen, das sich aus der Höhe der Beteiligung an der umgewandelten Körperschaft im Zeitpunkt der Eintragung des Umwandlungsbeschlusses in das Firmenbuch ergibt. Dabei sind die Anteile abfindungsberechtigter Anteilsinhaber den Rechtsnachfolgern quotenmäßig zuzurechnen. § 24 Abs. 4 des Körperschaftsteuergesetzes 1988 gilt für natürliche Personen als Rechtsnachfolger mit der Maßgabe, daß die Mindeststeuern im Ausmaß entstehender Einkommensteuerschulden nach Berücksichtigung der in § 46 Abs. 1 des Einkommensteuergesetzes 1988 genannten Beträge anzurechnen sind. § 46 Abs. 2 des Einkommensteuergesetzes 1988 ist nicht anzuwenden.
+(9) Entfällt durch die Umwandlung die Befreiung von nach dem Umwandlungsstichtag angefallenen Kapitalerträgen gemäß § 94 Z 2 oder § 94 Z 5 des Einkommensteuergesetzes 1988, gilt Folgendes:
+- 1. Kapitalerträge im Sinne des § 94 Z 2 des Einkommensteuergesetzes 1988 gelten mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch als zugeflossen.
+- 2. Bei Kapitalerträgen im Sinne des § 94 Z 5 des Einkommensteuergesetzes 1988 ist eine Widerrufserklärung innerhalb einer Woche nach dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch abzugeben. Die Widerrufserklärung ist auf den dem Umwandlungsstichtag folgenden Tag zu beziehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12055749","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40043778","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Verlustabzug**
 § 10. § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 ist nach Maßgabe folgender Bestimmungen anzuwenden:
@@ -145,8 +148,11 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
   - b) Übergehende Verluste sind den Rechtsnachfolgern als Verluste gemäß § 18 Abs. 6 des Einkommensteuergesetzes 1988 oder § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 in jenem Ausmaß zuzurechnen, das sich aus der Höhe der Beteiligung an der umgewandelten Körperschaft im Zeitpunkt der Eintragung des Umwandlungsbeschlusses in das Firmenbuch ergibt. Dabei sind die Anteile abfindungsberechtigter Anteilsinhaber den Rechtsnachfolgern quotenmäßig zuzurechnen.
   - c) Das Ausmaß der nach lit. b maßgebenden Beteiligungen verringert sich um jene Anteile, die im Wege der Einzelrechtsnachfolge, ausgenommen
     - – die Kapitalerhöhung innerhalb des gesetzlichen Bezugsrechtes,
-    - – Erwerbe von Todes wegen und
-    - – Erwerbe eines unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallenden Hauptgesellschafters vor der verschmelzenden Umwandlung,
+    - – Erwerbe von Todes wegen,
+    - – Erwerbe eines unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallenden Hauptgesellschafters
+      - – vor der verschmelzenden Umwandlung oder
+      - – vor der errichtenden Umwandlung, an der neben dem Hauptgesellschafter nur ein Arbeitsgesellschafter teilnimmt, oder
+    - – Erwerbe einer Mitunternehmerschaft als Hauptgesellschafter, an der neben einem Arbeitsgesellschafter nur eine unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallende Körperschaft beteiligt ist,
 erworben worden sind, sofern die Verluste nicht erst in Wirtschaftsjahren entstanden sind, die nach dem Anteilserwerb begonnen haben.
 - 2. § 4 Z 1 und 2 ist auch für eigene Verluste einer Körperschaft anzuwenden, die am Nennkapital der umgewandelten Körperschaft am Tage der Eintragung der Umwandlung in das Firmenbuch mindestens zu einem Viertel beteiligt ist.
 
@@ -161,12 +167,12 @@ erworben worden sind, sofern die Verluste nicht erst in Wirtschaftsjahren entsta
 (5) Werden auf Grund einer Umwandlung nach § 7 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12055751","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40043779","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Artikel III**
 **Einbringung**
 **Anwendungsbereich**
-§ 12. (1) Eine Einbringung im Sinne dieses Bundesgesetzes liegt vor, wenn Vermögen (Abs. 2) auf Grundlage eines Einbringungsvertrages (Sacheinlagevertrages) nach Maßgabe des § 19 einer übernehmenden Körperschaft tatsächlich übertragen wird. Voraussetzung ist, daß das Vermögen am Einbringungsstichtag, jedenfalls aber am Tag des Abschlusses des Einbringungsvertrages, einen positiven Verkehrswert besitzt. Der Einbringende hat den positiven Verkehrswert im Zweifel durch ein Gutachten eines Sachverständigen nachzuweisen.
+§ 12. (1) Eine Einbringung im Sinne dieses Bundesgesetzes liegt vor, wenn Vermögen (Abs. 2) auf Grundlage eines schriftlichen Einbringungsvertrages (Sacheinlagevertrages) nach Maßgabe des § 19 einer übernehmenden Körperschaft tatsächlich übertragen wird. Voraussetzung ist, daß das Vermögen am Einbringungsstichtag, jedenfalls aber am Tag des Abschlusses des Einbringungsvertrages, einen positiven Verkehrswert besitzt. Der Einbringende hat den positiven Verkehrswert im Zweifel durch ein Gutachten eines Sachverständigen nachzuweisen.
 (2) Zum Vermögen zählen nur
 - 1. Betriebe und Teilbetriebe, die der Einkunftserzielung gemäß § 2 Abs. 3 Z 1 bis 3 des Einkommensteuergesetzes 1988 dienen, wenn sie zu einem Stichtag eingebracht werden, zu dem eine Bilanz (§ 4 Abs. 1 des Einkommensteuergesetzes 1988) für den gesamten Betrieb des Einbringenden vorliegt,
 - 2. Mitunternehmeranteile, das sind Anteile an Gesellschaften, bei denen die Gesellschafter als Mitunternehmer anzusehen sind, wenn sie zu einem Stichtag eingebracht werden, zu dem eine Bilanz (§ 4 Abs. 1 des Einkommensteuergesetzes 1988) der Mitunternehmerschaft vorliegt, an der die Beteiligung besteht,
@@ -180,14 +186,14 @@ Zum Begriff des Kapitalanteiles zählt bei vertraglicher Einbeziehung auch der a
 (4) Auf Einbringungen sind die §§ 13 bis 22 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12055752","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 13","id":"NOR40043780","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Einbringungsstichtag**
-§ 13. (1) Einbringungsstichtag ist der Tag, zu dem das Vermögen mit steuerlicher Wirkung auf die übernehmende Körperschaft übergehen soll. Der Stichtag kann auch auf einen Zeitpunkt vor Unterfertigung des Einbringungsvertrages rückbezogen werden, wenn innerhalb der in § 202 Abs. 2 des Handelsgesetzbuches genannten Frist nach Ablauf des Einbringungsstichtages
-- - die Anmeldung der Einbringung im Wege der Sachgründung bzw einer Kapitalerhöhung zur Eintragung in das Firmenbuch und
+§ 13. (1) Einbringungsstichtag ist der Tag, zu dem das Vermögen mit steuerlicher Wirkung auf die übernehmende Körperschaft übergehen soll. Der Stichtag kann auch auf einen Zeitpunkt vor Unterfertigung des Einbringungsvertrages rückbezogen werden. In jedem Fall ist innerhalb einer Frist von neun Monaten nach Ablauf des Einbringungsstichtages (§ 108 der Bundesabgabenordnung)
+- - die Anmeldung der Einbringung im Wege der Sachgründung bzw. einer Kapitalerhöhung zur Eintragung in das Firmenbuch und
 - - in den übrigen Fällen die Meldung der Einbringung bei dem gemäß § 58 der Bundesabgabenordnung für die übernehmende Körperschaft zuständigen Finanzamt
-erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt als Einbringungsstichtag der Tag des Einlangens.
-(2) Einbringungsstichtag kann auch ein Tag sein, an dem das Vermögen dem Einbringenden noch nicht zuzurechnen war, wenn das Vermögen im Erbwege erworben wurde und eine Buchwerteinbringung (§§ 16 und 17) erfolgt.
+vorzunehmen. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem gemäß § 58 der Bundesabgabenordnung für die übernehmende Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen.
+(2) Einbringungsstichtag kann nur ein Tag sein, zu dem das einzubringende Vermögen dem Einbringenden zuzurechnen war. Im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gelten für die Frage der Zurechnung auch die Mitunternehmer als Einbringende. Erfolgt eine Einbringung auf einen Stichtag, zu dem das einzubringende Vermögen dem Einbringenden nicht zuzurechnen war, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem gemäß § 58 der Bundesabgabenordnung für die übernehmende Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen. Die vorstehenden Sätze kommen nicht zur Anwendung, wenn das Vermögen im Erbwege erworben wurde und eine Buchwerteinbringung (§§ 16 und 17) erfolgt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12057405","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
@@ -203,7 +209,7 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 § 15. Bei der Einbringung von Betrieben, Teilbetrieben, Mitunternehmeranteilen und zu einem Betriebsvermögen gehörenden Kapitalanteilen ist zum Einbringungsstichtag eine Einbringungsbilanz aufzustellen, in der das einzubringende Vermögen nach Maßgabe des § 16 und das sich daraus ergebende Einbringungskapital darzustellen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12055753","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 16","id":"NOR40043781","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bewertung von Betriebsvermögen**
 § 16. (1) Der Einbringende hat das in § 15 genannte Vermögen in der Einbringungsbilanz und einzubringende Kapitalanteile im Einbringungsvertrag mit den in § 14 Abs. 1 genannten Werten anzusetzen (Buchwerteinbringung).
@@ -219,9 +225,14 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 - 2. Fallen nicht sämtliche Mitunternehmer unter Abs. 1 oder unter Abs. 2 Z 2, ist abweichend von Z 1 für sämtliche Mitunternehmer Abs. 1 maßgebend. Unabhängig vom Wertansatz in der Einbringungsbilanz ist für die unter Abs. 2 Z 2 fallenden Mitunternehmer und für die im Falle der gemeinsamen Ausübung des Wahlrechtes unter Abs. 3 fallenden Mitunternehmer § 6 Z 14 des Einkommensteuergesetzes 1988 anzuwenden. Die übernehmende Körperschaft hat den Betrag, der sich als Unterschied zwischen dem Buchwertanteil und dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ergibt, wie einen Firmenwert im Sinne des § 8 Abs. 3 des Einkommensteuergesetzes 1988 zu behandeln und ab dem dem Einbringungsstichtag folgenden Wirtschaftsjahr außerbilanzmäßig abzusetzen.
 (5) Abweichend von § 14 Abs. 2 kann bei der Einbringung von Betrieben, Teilbetrieben oder Mitunternehmeranteilen das nach § 14 Abs. 1 anzusetzende Vermögen, sofern die Voraussetzungen des § 12 gewahrt bleiben, in folgender Weise verändert werden:
 - 1. Entnahmen und Einlagen, die in der Zeit zwischen dem Einbringungsstichtag und dem Tag des Abschlusses des Einbringungsvertrages getätigt werden, können an Stelle der Erfassung als Verrechnungsforderung oder -verbindlichkeit gegenüber der übernehmenden Körperschaft zurückbezogen werden. Diese Vorgänge gelten als mit Ablauf des Einbringungsstichtages getätigt, wenn sie in der Einbringungsbilanz durch den Ansatz einer Passivpost für Entnahmen oder einer Aktivpost für Einlagen berücksichtigt werden.
-- 2. Die in Z 1 genannte Passivpost kann den Gesamtbetrag der getätigten Entnahmen insoweit übersteigen, als nach Abzug dieser Passivpost ein positiver Verkehrswert verbleibt. In diesem Fall gilt der übersteigende Teil, soweit er zusammen mit den getätigten Entnahmen 75% des positiven Verkehrswertes des Vermögens am Einbringungsstichtag nicht übersteigt, als mit Ablauf des Einbringungsstichtages entnommen.
+- 2. Neben der in Z 1 genannten Passivpost kann eine weitere Passivpost in folgender Weise gebildet werden:
+  - - Die Bildung ist mit 75% des positiven Verkehrswertes des Vermögens am Einbringungsstichtag nach Berücksichtigung sämtlicher Veränderungen der Z 1, Z 3, Z 4 und Z 5 begrenzt,
+  - - wobei der sich ergebende Betrag um sämtliche Veränderungen der Z 1, Z 3, Z 4 und Z 5 zu kürzen ist.
+Der Endbetrag gilt als mit Ablauf des Einbringungsstichtages entnommen.
 - 3. Bis zum Tag des Abschlusses des Einbringungsvertrages vorhandene Wirtschaftsgüter des Anlagevermögens und Verbindlichkeiten können zurückbehalten werden. Das Zurückbehalten gilt durch die Nichtaufnahme in die Einbringungsbilanz als eine mit Ablauf des Einbringungsstichtages getätigte Entnahme beziehungsweise Einlage, sofern der Vorgang nicht unter Z 4 fällt.
-- 4. Wirtschaftsgüter können im verbleibenden Betrieb des Einbringenden zurückbehalten oder aus demselben zugeführt werden. Diese Vorgänge gelten durch die Nichtaufnahme bzw. Einbeziehung in die Einbringungsbilanz als mit Ablauf des Einbringungsstichtages getätigt.
+- 4. Wirtschaftsgüter können im verbleibenden Betrieb des Einbringenden zurückbehalten oder aus demselben zugeführt werden. Diese Vorgänge gelten durch die Nichtaufnahme bzw. Einbeziehung in die Einbringungsbilanz als mit Ablauf des Einbringungsstichtages getätigt. Für Einbringende unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallende Körperschaften gilt weiters:
+  - - Wirtschaftsgüter können auch dann zurückbehalten werden, wenn ein Betrieb nicht verbleibt.
+  - - Z 2 kann bei handelsrechtlicher Zulässigkeit des Ausweises der Passivpost sinngemäß angewendet werden.
 - 5. Gewinnausschüttungen einbringender Körperschaften, Einlagen im Sinne des § 8 Abs. 1 des Körperschaftsteuergesetzes 1988 und die Einlagenrückzahlung im Sinne des § 4 Abs. 12 des Einkommensteuergesetzes 1988 in dem in Z 1 genannten Zeitraum können auf das einzubringende Vermögen bezogen werden.
 
 ## § 17
@@ -233,14 +244,14 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 (2) Abweichend von Abs. 1 sind Kapitalanteile, bei denen am Einbringungsstichtag ein Besteuerungsrecht der Republik Österreich im Verhältnis zu anderen Staaten oder auf Grund einer Ausnahme von der unbeschränkten Körperschaftsteuerpflicht nicht besteht, auf Antrag mit dem höheren gemeinen Wert anzusetzen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12055755","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40043782","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Die übernehmende Körperschaft**
 § 18. (1) Die übernehmende Körperschaft hat das eingebrachte Vermögen mit den für den Einbringenden nach § 16 maßgebenden Werten anzusetzen. Kapitalanteile, die nicht aus einem Betriebsvermögen eingebracht wurden, sind mit den nach § 17 maßgebenden Werten, höchstens jedoch mit den gemeinen Werten anzusetzen. Die Körperschaft ist im Rahmen einer Buchwerteinbringung für Zwecke der Gewinnermittlung so zu behandeln, als ob sie Gesamtrechtsnachfolger wäre.
 (2) § 14 Abs. 2 gilt für die übernehmende Körperschaft mit Beginn des dem Einbringungsstichtag folgenden Tages, soweit in Abs. 3 und in § 16 Abs. 5 keine Ausnahmen vorgesehen sind. Eine nach § 16 Abs. 5 Z 2 gebildete Passivpost ist, soweit nicht eine rückwirkende Entnahme vorliegt, als versteuerte Rücklage zu behandeln.
 (3) Abweichend von Abs. 2 sind Rechtsbeziehungen des Einbringenden zur übernehmenden Körperschaft im Zusammenhang mit der Beschäftigung, der Kreditgewährung und der Nutzungsüberlassung, soweit sie sich auf das eingebrachte Vermögen beziehen, ab Vertragsabschluß, frühestens jedoch für Zeiträume steuerwirksam, die nach dem Abschluß des Einbringungsvertrages beginnen. Dies gilt im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, auch für die Mitunternehmer. Ausgenommen von den vorangehenden Sätzen sind Entgelte, die sich auf eine Verbindlichkeit auf Grund einer Entnahme im Sinne des § 16 Abs. 5 Z 2 und auf die Überlassung von Anlagevermögen im Sinne des § 16 Abs. 5 Z 3 beziehen, wenn die Entgeltvereinbarung am Tage des Abschlusses des Einbringungsvertrages (Sacheinlagevertrages) getroffen wird.
 (4) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
-- 1. Entsteht durch die Einbringung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+- 1. Entsteht durch die Einbringung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch die Einbringung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt der höhere Teilwert zum Einbringungsstichtag, abzüglich vorgenommener oder als nach diesem Bundesgesetz vorgenommen geltender Teilwertabschreibungen im Sinne des § 6 Z 2 lit. a des Einkommensteuergesetzes 1988, als Buchwert.
 (5) Auf Buchgewinne und Buchverluste ist § 3 Abs. 2 und 3 anzuwenden.
 
@@ -258,11 +269,11 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 (3) Die in Abs. 1 und 2 genannten Anteile und Zuzahlungen müssen dem Einbringenden gewährt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12057407","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40043783","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Die Anteile an der übernehmenden Körperschaft**
 § 20. (1) Neue Anteile gelten mit dem Beginn des dem Einbringungsstichtag folgenden Tages als angeschafft. Soweit eine Kapitalerhöhung nach § 19 nicht erfolgt, gilt die Gegenleistung mit Beginn des dem Einbringungsstichtag folgenden Tages als bewirkt.
-(2) Im Falle der Gewährung von Anteilen im Sinne des § 19 Abs. 1 und Abs. 2 Z 1 und 2 gilt der nach den §§ 16 und 17 maßgebende Wert der Sacheinlage als deren Anschaffungskosten. Zuzahlungen im Sinne des § 19 Abs. 2 Z 3 gelten beim Empfänger unabhängig von der Bewertung des eingebrachten Vermögens als Veräußerungsentgelt.
+(2) Im Falle der Gewährung von Anteilen im Sinne des § 19 Abs. 1 und Abs. 2 Z 1 und 2 gilt der nach den §§ 16 und 17 maßgebende Wert der Sacheinlage als deren Anschaffungskosten. Zuzahlungen im Sinne des § 19 Abs. 2 Z 3 kürzen beim Empfänger die Anschaffungskosten oder Buchwerte.
 (3) Im Falle des § 19 Abs. 2 Z 2 sind bei den abtretenden Gesellschaftern die Anschaffungskosten oder der Buchwert der bisherigen Anteile weiterhin maßgebend. Bei von den Beteiligungsverhältnissen abweichenden Wertverhältnissen ist § 6 Abs. 2 anzuwenden.
 (4) Bei Vorliegen der Voraussetzung des § 19 Abs. 2 Z 5 gilt folgendes:
 - 1. Der nach den §§ 16 und 17 maßgebende Wert der Sacheinlage ist dem steuerlich maßgebenden Wert der bisherigen Anteile des Einbringenden an der übernehmenden Körperschaft zuzuschreiben oder von ihm abzuschreiben. Gehören die Anteile an der übernehmenden Körperschaft nicht zum Betriebsvermögen des Einbringenden, bleibt ein Buchgewinn oder Buchverlust bei der Gewinnermittlung außer Ansatz.
@@ -271,9 +282,9 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 (5) Geht durch die Einbringung die Eigenschaft von Anteilen an der übernehmenden Körperschaft als Beteiligung im Sinne des § 31 des Einkommensteuergesetzes 1988 unter, gelten diese Anteile bis zum Ende des zehnten Jahres nach Ablauf des Einbringungsstichtages als Beteiligung im Sinne des § 31 des Einkommensteuergesetzes 1988. § 30 des Einkommensteuergesetzes 1988 bleibt unberührt.
 (6) Gehören die anläßlich der Einbringung erworbenen Anteile nicht zum Betriebsvermögen, gilt folgendes:
 - 1. Ergibt sich die Möglichkeit der Besteuerung der stillen Reserven nicht schon nach den Bestimmungen des Einkommensteuergesetzes 1988, ist Abs. 5 anzuwenden. Dies gilt auch für Anteile, auf die im Sinne des Abs. 4 Z 1 oder Z 3 zu- oder abgeschrieben wurde, hinsichtlich des zu- oder abgeschriebenen Teiles, im Falle der Z 3 jedoch nur, wenn die Möglichkeit der Besteuerung der stillen Reserven hinsichtlich der Anteile an der einbringenden Körperschaft gegeben war.
-- 2. Ist ein Kapitalanteil eingebracht worden, bei dem die Möglichkeit der Besteuerung der stillen Reserven nach § 31 des Einkommensteuergesetzes 1988 am Tag des Abschlusses des Einbringungsvertrages nicht gegeben war, ist § 5 Abs. 1, 2 und 4 sinngemäß anzuwenden.
+- 2. Ist ein Kapitalanteil eingebracht worden, bei dem die Möglichkeit der Besteuerung der stillen Reserven nach § 31 des Einkommensteuergesetzes 1988 am Tag des Abschlusses des Einbringungsvertrages nicht gegeben war, ist § 5 Abs. 1 und 2 sinngemäß anzuwenden.
 (7) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
-- 1. Entsteht durch eine Einbringung eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der entstandenen oder veränderten Beteiligung der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+- 1. Entsteht durch eine Einbringung eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch eine Einbringung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt der höhere Teilwert zum Einbringungsstichtag, abzüglich vorgenommener oder als nach diesem Bundesgesetz vorgenommen geltender Teilwertabschreibungen im Sinne des § 6 Z 2 lit. a des Einkommensteuergesetzes 1988, als Buchwert.
 (8) Kommt es auf Grund der Einbringung zum Wechsel der Gewinnermittlungsart, ist das sich nach den vorstehenden Absätzen ergebende Ausmaß der Anschaffungskosten oder des Buchwertes der Anteile um jene Beträge zu erhöhen oder zu vermindern, die sich auf Grund von Änderungen des Betriebsvermögens nach § 4 Abs. 10 des Einkommensteuergesetzes 1988 ergeben.
 
@@ -287,58 +298,64 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 - 3. Die Bestimmung des § 4 Z 2 über den Mantelkauf ist zu beachten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12055759","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 22","id":"NOR40043784","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Sonstige Rechtsfolgen der Einbringung**
-§ 22. (1) Weichen die Beteiligungsverhältnisse nach der Einbringung von den Wertverhältnissen ab, ist § 6 Abs. 2 anzuwenden.
-(2) Einbringungen nach § 12 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die übernehmende Körperschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des Einbringenden ein.
-(3) Einbringungen nach § 12 und dafür gewährte Gegenleistungen nach § 19 sind von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragende Vermögen am Tag des Abschlusses des Einbringungsvertrages länger als zwei Jahre als Vermögen des Einbringenden besteht.
-(4) Werden auf Grund einer Einbringung nach § 12 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
+§ 22. (1) Weichen die Beteiligungsverhältnisse nach der Einbringung von den Wertverhältnissen ab, ist § 6 Abs. 2 mit der Maßgabe anzuwenden, dass der Unterschiedsbetrag mit Beginn des dem Einbringungsstichtag folgenden Tages als unentgeltlich zugewendet gilt.
+(2) Entsteht auf Grund der Einbringung von Vermögen im Sinne des § 12 Abs. 2 durch einen Arbeitnehmer einer Körperschaft in diese als Gegenleistung eine wesentliche Beteiligung im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988, bleiben die Bezüge und Vorteile aus dem Dienstverhältnis abweichend von § 14 Abs. 2 bis zur Eintragung der Einbringung in das Firmenbuch, andernfalls bis zum Tag der Meldung im Sinne des § 13 Einkünfte aus nichtselbständiger Arbeit, soweit sie sich auf diese Zeit beziehen.
+(3) Einbringungen nach § 12 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die übernehmende Körperschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des Einbringenden ein.
+(4) Einbringungen nach § 12 und dafür gewährte Gegenleistungen nach § 19 sind von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragende Vermögen am Tag des Abschlusses des Einbringungsvertrages länger als zwei Jahre als Vermögen des Einbringenden besteht.
+(5) Werden auf Grund einer Einbringung nach § 12 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen (Anm. 1).
+(________________
+Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 4. Dezember 2019, G 156/2019-8 der Bundeskanzlerin zugestellt am 30. Dezember 2019, zu Recht erkannt:
+„I. Abs. 5 in der Fassung BGBl. I Nr. 71/2003 wird als verfassungswidrig aufgehoben.
+II. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.“
+Vgl. BGBl. I Nr. 1/2020, kundgemacht am 2.1.2020.)
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12055760","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 23","id":"NOR40043785","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Artikel IV**
 **Zusammenschluß**
 **Anwendungsbereich**
-§ 23. (1) Ein Zusammenschluß im Sinne dieses Bundesgesetzes liegt vor, wenn Vermögen (Abs. 2) ausschließlich gegen Gewährung von Gesellschafterrechten auf Grundlage eines Zusammenschlußvertrages (Gesellschaftsvertrages) einer Personengesellschaft tatsächlich übertragen wird. Voraussetzung ist, daß das übertragene Vermögen am Zusammenschlußstichtag, jedenfalls aber am Tag des Abschlusses des Zusammenschlußvertrages, einen positiven Verkehrswert besitzt. Der Übertragende hat den positiven Verkehrswert im Zweifel durch das Gutachten eines Sachverständigen nachzuweisen.
+§ 23. (1) Ein Zusammenschluss im Sinne dieses Bundesgesetzes liegt vor, wenn Vermögen (Abs. 2) ausschließlich gegen Gewährung von Gesellschafterrechten auf Grundlage eines schriftlichen Zusammenschlussvertrages (Gesellschaftsvertrages) einer Personengesellschaft tatsächlich übertragen wird. Voraussetzung ist, daß das übertragene Vermögen am Zusammenschlußstichtag, jedenfalls aber am Tag des Abschlusses des Zusammenschlußvertrages, einen positiven Verkehrswert besitzt. Der Übertragende hat den positiven Verkehrswert im Zweifel durch das Gutachten eines Sachverständigen nachzuweisen.
 (2) Zum Vermögen zählen nur Betriebe, Teilbetriebe und Mitunternehmeranteile im Sinne des § 12 Abs. 2.
 (3) Personengesellschaften sind Gesellschaften, bei denen die Gesellschafter als Unternehmer (Mitunternehmer) anzusehen sind.
 (4) Auf Zusammenschlüsse sind die §§ 24 bis 26 anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12055761","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 24","id":"NOR40043787","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übertragungsvorgang**
-§ 24. (1) Hinsichtlich des Zusammenschlußstichtages, der Behandlung des Übertragenden und der zum Zwecke der Darstellung des Vermögens erstellten Zusammenschlußbilanz sind die §§ 13 bis 15 sowie § 16 Abs. 1 und 5 anzuwenden. Für den Fall der Übertragung von ausländischen Betrieben, Teilbetrieben und Anteilen an ausländischen Mitunternehmerschaften in Personengesellschaften ist § 16 Abs. 3 anzuwenden. § 13 Abs. 1 ist mit der Maßgabe anzuwenden, daß sich die Firmenbuchzuständigkeit auf die Sachgründung einer einzutragenden Personengesellschaft und auf den Eintritt neuer Gesellschafter in eingetragene Personengesellschaften bezieht und daß an die Stelle des gemäß § 58 der Bundesabgabenordnung zuständigen Finanzamtes die Meldung bei dem gemäß § 54 der Bundesabgabenordnung zuständigen Finanzamt tritt.
+§ 24. (1) Hinsichtlich des Zusammenschlußstichtages, der Behandlung des Übertragenden und der zum Zwecke der Darstellung des Vermögens erstellten Zusammenschlußbilanz sind die §§ 13 bis 15 sowie § 16 Abs. 1 und 5 anzuwenden. Für den Fall der Übertragung von ausländischen Betrieben, Teilbetrieben und Anteilen an ausländischen Mitunternehmerschaften in Personengesellschaften ist § 16 Abs. 3 mit der Maßgabe anzuwenden, dass an die Stelle des gemeinen Wertes die höheren Teilwerte einschließlich selbstgeschaffener unkörperlicher Wirtschaftsgüter treten. § 13 Abs. 1 ist mit der Maßgabe anzuwenden, daß sich die Firmenbuchzuständigkeit auf die Sachgründung einer einzutragenden Personengesellschaft und auf den Eintritt neuer Gesellschafter in eingetragene Personengesellschaften bezieht und daß an die Stelle des gemäß § 58 der Bundesabgabenordnung zuständigen Finanzamtes die Meldung bei dem gemäß § 54 der Bundesabgabenordnung zuständigen Finanzamt tritt.
 (2) Die Buchwertfortführung ist in Anwendung des § 16 Abs. 1 nur zulässig, wenn für die weitere Gewinnermittlung Vorsorge getroffen wird, daß es bei den am Zusammenschluß beteiligten Steuerpflichtigen durch den Vorgang der Übertragung zu keiner endgültigen Verschiebung der Steuerbelastung kommt. Ist nach dem vorstehenden Satz keine Buchwertfortführung zulässig, ist der Teilwert der Wirtschaftsgüter einschließlich selbstgeschaffener unkörperlicher Wirtschaftsgüter anzusetzen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12055762","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 25","id":"NOR40043788","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Die übernehmende Personengesellschaft**
 § 25. (1) Die übernehmende Personengesellschaft hat das übertragene Vermögen mit jenen Werten anzusetzen, die sich beim Übertragenden unter Anwendung des § 16 bei Beachtung des § 24 Abs. 2 ergeben. Sie ist im Rahmen einer Buchwertübertragung für Zwecke der Gewinnermittlung so zu behandeln, als ob sie Gesamtrechtsnachfolger wäre.
-(2) § 14 Abs. 2 gilt für die übernehmende Personengesellschaft mit Beginn des dem Zusammenschlußstichtag folgenden Tages.
+(2) § 14 Abs. 2 gilt für die übernehmende Personengesellschaft mit Beginn des dem Zusammenschlussstichtag folgenden Tages, soweit in § 16 Abs. 5 und § 26 Abs. 2 keine Ausnahmen vorgesehen sind.
 (3) Geht durch den Zusammenschluß die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 unter, gilt der höhere Teilwert zum Zusammenschlußstichtag, abzüglich vorgenommener oder als nach diesem Bundesgesetz vorgenommen geltender Teilwertabschreibungen im Sinne des § 6 Z 2 lit. a des Einkommensteuergesetzes 1988, als Buchwert.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12055763","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 26","id":"NOR40043790","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Sonstige Rechtsfolgen des Zusammenschlusses**
 § 26. (1) Es sind anzuwenden:
-- 1. § 6 Abs. 2 hinsichtlich einer im Zuge der Übertragung auftretenden Verschiebung der Beteiligungsverhältnisse.
+- 1. § 6 Abs. 2 hinsichtlich einer im Zuge der Übertragung auftretenden Verschiebung der Beteiligungsverhältnisse mit der Maßgabe, dass der Unterschiedsbetrag mit Beginn des dem Zusammenschlussstichtag folgenden Tages als unentgeltlich zugewendet gilt.
 - 2. § 22 Abs. 2 hinsichtlich der Umsatzsteuer.
-(2) Nimmt ein Arbeitnehmer des zu übertragenden Betriebes mit einer Vermögenseinlage am Zusammenschluß teil, bleiben die Bezüge und Vorteile aus diesem Dienstverhältnis abweichend von § 14 Abs. 2 bis zur Eintragung des Zusammenschlusses in das Firmenbuch, andernfalls bis zum Tag der Meldung im Sinne des § 24 Abs. 1 Einkünfte aus nichtselbständiger Arbeit, soweit sie sich auf diese Zeit beziehen.
+(2) Nimmt ein Arbeitnehmer des zu übertragenden Betriebes am Zusammenschluß teil, bleiben die Bezüge und Vorteile aus diesem Dienstverhältnis abweichend von § 14 Abs. 2 bis zur Eintragung des Zusammenschlusses in das Firmenbuch, andernfalls bis zum Tag der Meldung im Sinne des § 24 Abs. 1 Einkünfte aus nichtselbständiger Arbeit, soweit sie sich auf diese Zeit beziehen.
 (3) Zusammenschlüsse nach § 23 sind hinsichtlich des übertragenen Vermögens (§ 23 Abs. 2) von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragene Vermögen am Tag des Abschlusses des Zusammenschlußvertrages länger als zwei Jahre als Vermögen des Übertragenden besteht.
 (4) Werden auf Grund eines Zusammenschlusses nach § 23 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12055764","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 27","id":"NOR40043792","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Artikel V**
 **Realteilung**
 **Anwendungsbereich**
-§ 27. (1) Eine Realteilung im Sinne dieses Bundesgesetzes liegt vor, wenn Vermögen (Abs. 2) von Personengesellschaften auf Grundlage eines Teilungsvertrages (Gesellschaftsvertrages) zum Ausgleich untergehender Gesellschafterrechte ohne oder ohne wesentliche Ausgleichszahlung (§ 29 Abs. 2) tatsächlich auf Nachfolgeunternehmer übertragen wird, denen das Vermögen zur Gänze oder teilweise zuzurechnen war. Voraussetzung ist, daß das übertragene Vermögen am Teilungsstichtag, jedenfalls aber am Tag des Abschlusses des Teilungsvertrages, einen positiven Verkehrswert besitzt. Die Personengesellschaft hat den positiven Verkehrswert im Zweifel durch das Gutachten eines Sachverständigen nachzuweisen. Besteht die Personengesellschaft weiter, muß ihr aus der Realteilung Vermögen (Abs. 2) verbleiben.
+§ 27. (1) Eine Realteilung im Sinne dieses Bundesgesetzes liegt vor, wenn Vermögen (Abs. 2 oder 3) von Personengesellschaften auf Grundlage eines schriftlichen Teilungsvertrages (Gesellschaftsvertrages) zum Ausgleich untergehender Gesellschafterrechte ohne oder ohne wesentliche Ausgleichszahlung (§ 29 Abs. 2) tatsächlich auf Nachfolgeunternehmer übertragen wird, denen das Vermögen zur Gänze oder teilweise zuzurechnen war. Voraussetzung ist, daß das übertragene Vermögen am Teilungsstichtag, jedenfalls aber am Tag des Abschlusses des Teilungsvertrages, einen positiven Verkehrswert besitzt. Die Personengesellschaft hat den positiven Verkehrswert im Zweifel durch das Gutachten eines Sachverständigen nachzuweisen. Besteht die Personengesellschaft weiter, muß ihr aus der Realteilung Vermögen (Abs. 2) verbleiben.
 (2) Zum Vermögen zählen nur Betriebe, Teilbetriebe und Mitunternehmeranteile im Sinne des § 12 Abs. 2.
 (3) Abweichend von Abs. 2 gilt folgendes:
 - 1. Liegen bei einem Forstbetrieb keine Teilbetriebe im Sinne des § 12 Abs. 2 Z 1 vor, gilt als Teilbetrieb die Übertragung von Flächen, für die ein gesetzlicher Realteilungsanspruch besteht und die vom Nachfolgeunternehmer für sich als Forstbetrieb geführt werden können.
@@ -354,32 +371,32 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 § 13 Abs. 1 ist mit der Maßgabe anzuwenden, daß sich die Firmenbuchzuständigkeit auf die teilungsbedingte Löschung einer eingetragenen Personengesellschaft und das teilungsbedingte Ausscheiden eines Gesellschafters aus einer solchen bezieht und daß an die Stelle des gemäß § 58 der Bundesabgabenordnung zuständigen Finanzamtes die Meldung bei dem gemäß den §§ 54 bis 56 oder 58 der Bundesabgabenordnung zuständigen Finanzamt tritt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12056882","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 29","id":"NOR40043794","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bewertung des Betriebsvermögens in der Teilungsbilanz**
-§ 29. (1) Bei der Bewertung des Betriebsvermögens in der Teilungsbilanz sind § 14 Abs. 1 und § 16 Abs. 5 anzuwenden. Für den Fall der Übertragung von ausländischen Betrieben, Teilbetrieben und Anteilen an ausländischen Mitunternehmerschaften in Personengesellschaften ist § 16 Abs. 3 anzuwenden. Die Teilung zu Buchwerten (Buchwertteilung) ist nur zulässig, wenn für die weitere Gewinnermittlung Vorsorge getroffen wird, daß es bei den an der Teilung beteiligten Steuerpflichtigen durch den Vorgang der Teilung zu keiner endgültigen Verschiebung der Steuerbelastung kommt. Die dafür bei den Nachfolgeunternehmern eingestellten Ausgleichsposten sind ab dem dem Teilungsstichtag folgenden Wirtschaftsjahr gleichmäßig verteilt auf fünfzehn Wirtschaftsjahre abzusetzen oder aufzulösen. § 24 Abs. 2 letzter Satz ist anzuwenden.
+§ 29. (1) Bei der Bewertung des Betriebsvermögens in der Teilungsbilanz sind § 14 Abs. 1 und § 16 Abs. 5 anzuwenden. Für den Fall der Übertragung von ausländischen Betrieben, Teilbetrieben und Anteilen an ausländischen Mitunternehmerschaften in Personengesellschaften ist § 16 Abs. 3 mit der Maßgabe anzuwenden, dass an die Stelle des gemeinen Wertes die höheren Teilwerte einschließlich selbstgeschaffener unkörperlicher Wirtschaftsgüter treten. Die Teilung zu Buchwerten (Buchwertteilung) ist nur zulässig, wenn für die weitere Gewinnermittlung Vorsorge getroffen wird, daß es bei den an der Teilung beteiligten Steuerpflichtigen durch den Vorgang der Teilung zu keiner endgültigen Verschiebung der Steuerbelastung kommt. Die dafür bei den Nachfolgeunternehmern eingestellten Ausgleichsposten sind ab dem dem Teilungsstichtag folgenden Wirtschaftsjahr gleichmäßig verteilt auf fünfzehn Wirtschaftsjahre abzusetzen oder aufzulösen. § 24 Abs. 2 letzter Satz ist anzuwenden.
 (2) Sind im Hinblick auf die Wertverhältnisse des übertragenen Vermögens Ausgleichszahlungen erforderlich, dürfen sie ein Drittel des Wertes des empfangenen Vermögens des Zahlungsempfängers nicht übersteigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12055766","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 30","id":"NOR40043795","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Der Nachfolgeunternehmer**
 § 30. (1) Der Nachfolgeunternehmer hat das übertragene Vermögen mit jenen Werten anzusetzen, die sich bei der geteilten Personengesellschaft bei Anwendung des § 16 unter Beachtung des § 29 ergeben haben. Er ist im Rahmen einer Buchwertteilung für Zwecke der Gewinnermittlung so zu behandeln, als ob er Gesamtrechtsnachfolger wäre.
-(2) § 14 Abs. 2 gilt für den Nachfolgeunternehmer mit Beginn des dem Teilungsstichtag folgenden Tages.
-(3) Entsteht durch die Realteilung bei einer übernehmenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+(2) § 14 Abs. 2 gilt für den Nachfolgeunternehmer mit Beginn des dem Teilungsstichtag folgenden Tages, soweit in § 16 Abs. 5 keine Ausnahmen vorgesehen sind.
+(3) Entsteht durch die Realteilung bei einer übernehmenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12055765","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40043796","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Sonstige Rechtsfolgen der Realteilung**
 § 31. (1) Es sind anzuwenden:
-- 1. § 6 Abs. 2 hinsichtlich einer im Zuge der Teilung auftretenden Verschiebung im Verhältnis der zuzurechnenden Werte.
+- 1. § 6 Abs. 2 hinsichtlich einer im Zuge der Teilung auftretenden Verschiebung im Verhältnis der zuzurechnenden Werte mit der Maßgabe, dass der Unterschiedsbetrag mit Beginn des dem Teilungsstichtag folgenden Tages als unentgeltlich zugewendet gilt.
 - 2. § 22 Abs. 2 hinsichtlich der Umsatzsteuer.
 (2) Realteilungen nach § 27 sind von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu teilende Vermögen am Tag des Abschlusses des Teilungsvertrages länger als zwei Jahre als Vermögen der zu teilenden Personengesellschaft besteht.
 (3) Werden auf Grund einer Realteilung nach § 27 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen, sofern diese Grundstücke nicht innerhalb der letzten drei Jahre Gegenstand eines nach diesem Bundesgesetz begünstigten Erwerbsvorganges waren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40013746","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 32","id":"NOR40043797","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Artikel VI**
 **Spaltung**
@@ -387,8 +404,12 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 § 32. (1) Spaltungen im Sinne dieses Bundesgesetzes sind
 - 1. Auf- und Abspaltungen zur Neugründung oder zur Aufnahme auf Grund des Bundesgesetzes über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 304/1996, und
 - 2. Spaltungen ausländischer Körperschaften im Ausland auf Grund vergleichbarer Vorschriften,
-wenn nur Vermögen im Sinne des § 12 Abs. 2 auf die neuen oder übernehmenden Körperschaften übertragen wird und soweit das Besteuerungsrecht der Republik Österreich hinsichtlich der stillen Reserven einschließlich eines allfälligen Firmenwertes beim Rechtsnachfolger nicht eingeschränkt wird.
-(2) Auf Spaltungen im Sinne des Abs. 1 sind die §§ 33 bis 38 anzuwenden.
+wenn nur Vermögen im Sinne der Abs. 2 und/oder 3 auf die neuen oder übernehmenden Körperschaften tatsächlich übertragen wird und soweit das Besteuerungsrecht der Republik Österreich hinsichtlich der stillen Reserven einschließlich eines allfälligen Firmenwertes beim Rechtsnachfolger nicht eingeschränkt wird.
+(2) Zum Vermögen zählen Betriebe, Teilbetriebe, Mitunternehmeranteile und Kapitalanteile im Sinne des § 12 Abs. 2.
+(3) Abweichend von Abs. 2 gilt Folgendes:
+- 1. Liegen bei einem Forstbetrieb keine Teilbetriebe im Sinne des § 12 Abs. 2 Z 1 vor, gilt als Teilbetrieb die Übertragung von Flächen, für die ein gesetzlicher Realteilungsanspruch besteht und die von der neuen oder übernehmenden Körperschaft für sich als Forstbetrieb geführt werden können.
+- 2. Liegen bei einem Betrieb, dessen wesentliche Grundlage der Klienten- oder Kundenstock ist, keine Teilbetriebe im Sinne des § 12 Abs. 2 Z 1 vor, gilt bei einer nicht verhältniswahrenden Auf- oder Abspaltung als Teilbetrieb die Übertragung jenes Teiles des Klienten- oder Kundenstocks, der in der spaltenden Körperschaft bereits vor der Spaltung von einem Anteilsinhaber dauerhaft betreut worden ist und in der neuen oder übernehmenden Körperschaft für sich als Betrieb geführt werden kann.
+(4) Auf Spaltungen im Sinne des Abs. 1 sind die §§ 33 bis 38 anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12056883","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
@@ -408,7 +429,7 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 (7) Bei einer Abspaltung bleiben Buchverluste oder Buchgewinne bei der Gewinnermittlung außer Ansatz. § 20 Abs. 4 Z 1 ist anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12055769","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 34","id":"NOR40043798","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Neue oder übernehmende Körperschaften**
 § 34. (1) Die neue oder übernehmende Körperschaft hat die zum Spaltungsstichtag steuerlich maßgebenden Buchwerte im Sinne des § 33 fortzuführen. § 33 Abs. 3 gilt für die neue oder übernehmende Körperschaft mit dem Beginn des auf den Spaltungsstichtag folgenden Tages. § 18 Abs. 2 zweiter Satz und Abs. 3 ist anzuwenden.
@@ -417,32 +438,34 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 - 2. Besitzt die übernehmende Körperschaft Anteile an der abspaltenden Körperschaft, ist Z 1 mit der Maßgabe anzuwenden, daß bei der Ermittlung des Buchgewinnes oder Buchverlustes der steuerlich maßgebende Buchwert der Anteile an der abspaltenden Körperschaft in dem Verhältnis zu vermindern ist, in dem sich der Wert der abspaltenden Körperschaft durch die Abspaltung vermindert hat.
 - 3. Unabhängig vom Vorliegen eines Buchgewinnes oder -verlustes sind Veränderungen des Betriebsvermögens, die aus der Vereinigung von Aktiven und Passiven (Confusio) stammen, in dem dem Spaltungsstichtag folgenden Wirtschaftsjahr zu berücksichtigen.
 (3) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
-- 1. Entsteht durch die Spaltung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+- 1. Entsteht durch die Spaltung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch die Spaltung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt der höhere Teilwert zum Spaltungsstichtag, abzüglich vorgenommener oder als nach diesem Bundesgesetz vorgenommen geltender Teilwertabschreibungen im Sinne des § 6 Z 2 lit. a des Einkommensteuergesetzes 1988, als Buchwert.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12055770","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 35","id":"NOR40043799","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Verlustabzug**
-§ 35. § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 ist nach Maßgabe des § 4 anzuwenden.
+§ 35. § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 ist nach Maßgabe des § 21 anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12055771","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 36","id":"NOR40043800","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Behandlung der Anteilsinhaber bei einer die Beteiligungsverhältnisse wahrenden Spaltung**
+**Behandlung der Anteilsinhaber bei einer verhältniswahrenden**
+**Spaltung**
 § 36. (1) Bei den Anteilsinhabern der spaltenden Körperschaft und im Falle der Spaltung zur Aufnahme auch bei den Anteilsinhabern übernehmender Körperschaften gilt der dem Spaltungsplan oder Spaltungs- und Übernahmevertrag entsprechende Austausch von Anteilen nicht als Tausch.
 (2) Für Spaltungen zur Neugründung gilt folgendes:
-- 1. Bei einer Aufspaltung haben die Anteilsinhaber den Buchwert oder die Anschaffungskosten der Anteile an der spaltenden Körperschaft, abzüglich erhaltener Zuzahlungen der spaltenden Körperschaft (§ 2 Abs. 1 Z 3 SpaltG) fortzuführen und den gewährten Anteilen entsprechend den Wertverhältnissen zuzuordnen.
+- 1. Bei einer Aufspaltung haben die Anteilsinhaber den Buchwert oder die Anschaffungskosten der Anteile an der spaltenden Körperschaft, abzüglich erhaltener Zuzahlungen der beteiligten Körperschaften (§ 2 Abs. 1 Z 3 SpaltG) fortzuführen und den gewährten Anteilen entsprechend den Wertverhältnissen zuzuordnen.
 - 2. Bei einer Abspaltung ist für die Bewertung der Anteile an der spaltenden und den neuen Körperschaften § 20 Abs. 4 Z 3 anzuwenden.
 (3) Bei Auf- und Abspaltungen zur Aufnahme gilt, soweit auf Anteilsinhaber nicht § 33 Abs. 7 und § 34 Abs. 2 anzuwenden ist, die spaltungs- und übernahmsvertragsmäßige Anteilsaufteilung zunächst als Austausch von Anteilen auf Grund einer Auf- oder Abspaltung zur Neugründung, auf den Abs. 2 anzuwenden ist, und nachfolgend als Austausch von Anteilen auf Grund einer Verschmelzung, auf den § 5 anzuwenden ist.
 (4) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
-- 1. Entsteht durch eine Spaltung im Sinne des § 32 Abs. 1 Z 2 bei einer Körperschaft als Anteilsinhaber eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+- 1. Entsteht durch eine Spaltung im Sinne des § 32 Abs. 1 Z 2 bei einer Körperschaft als Anteilsinhaber eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch die Spaltung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt der höhere Teilwert zum Spaltungsstichtag, abzüglich vorgenommener oder als nach diesem Bundesgesetz vorgenommen geltender Teilwertabschreibungen im Sinne des § 6 Z 2 lit. a des Einkommensteuergesetzes 1988, als Buchwert.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12055772","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 37","id":"NOR40043801","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Behandlung der Anteilsinhaber bei einer die Beteiligungsverhältnisse nicht wahrenden Spaltung**
+**Behandlung der Anteilsinhaber bei einer nicht verhältniswahrenden**
+**Spaltung**
 § 37. (1) Bei einer nicht unter § 36 fallenden Auf- oder Abspaltung gilt die spaltungsplanmäßige oder spaltungs- und übernahmsvertragsmäßige Anteilsaufteilung zwischen den Anteilsinhabern der spaltenden Körperschaft als Anteilstausch nach Durchführung einer Spaltung im Sinne des § 36.
 (2) Tauschvorgänge im Sinne des Abs. 1, die ohne oder ohne wesentliche Zuzahlung (Abs. 4) erfolgen, gelten nicht als Veräußerung und Anschaffung. Neue Anteile treten für Zwecke der Anwendung der Fristen der §§ 30 und 31 des Einkommensteuergesetzes 1988 an die Stelle der alten Anteile.
 (3) Der Anteilsinhaber hat den Buchwert oder die Anschaffungskosten der im Sinne des Abs. 1 hingegebenen Anteile fortzuführen und den eingetauschten Anteilen entsprechend den Wertverhältnissen zuzuordnen. § 5 ist anzuwenden.
@@ -462,16 +485,16 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 (6) Werden auf Grund einer Spaltung im Sinne des § 32 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR12056884","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 38a","id":"NOR40043802","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Steuerspaltungen**
 § 38a. (1) Steuerspaltungen im Sinne dieses Bundesgesetzes sind Auf- und Abspaltungen auf Grund eines Spaltungsvertrages (§ 38b) nach Maßgabe der Abs. 2 und 3.
 (2) Eine Aufspaltung im Sinne des Abs. 1 liegt in folgenden Fällen vor:
-- 1. Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in zwei oder mehrere übernehmende Körperschaften, die nicht an der spaltenden Körperschaft beteiligt sind, nach Art. III ein. Der spaltenden Körperschaft verbleiben zu dem in § 20 Abs. 1 genannten Zeitpunkt neben der Gegenleistung im Sinne des § 19 nur liquide Mittel und allfällige restliche Verbindlichkeiten. Die Auflösung der spaltenden Körperschaft wird innerhalb von neun Monaten nach dem Einbringungsstichtag zur Eintragung in das Firmenbuch angemeldet. Im Rahmen der Liquidation der spaltenden Körperschaft kommen die Kapitalanteile und restlichen liquiden Mittel den Anteilsinhabern im Verhältnis ihrer Beteiligungen im Sinne des § 38d oder nach Maßgabe des § 38e zu; dabei dürfen die restlichen liquiden Mittel 10% des gemeinen Wertes des zu verteilenden Gesamtvermögens nicht übersteigen.
+- 1. Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in zwei oder mehrere übernehmende Körperschaften, die nicht an der spaltenden Körperschaft beteiligt sind, nach Art. III ein. § 32 Abs. 3 kann angewendet werden. Der spaltenden Körperschaft verbleiben zu dem in § 20 Abs. 1 genannten Zeitpunkt neben der Gegenleistung im Sinne des § 19 nur liquide Mittel und allfällige restliche Verbindlichkeiten. Die Auflösung der spaltenden Körperschaft wird innerhalb von neun Monaten nach dem Einbringungsstichtag zur Eintragung in das Firmenbuch angemeldet. Im Rahmen der Liquidation der spaltenden Körperschaft kommen die Kapitalanteile und restlichen liquiden Mittel den Anteilsinhabern im Verhältnis ihrer Beteiligungen im Sinne des § 38d oder nach Maßgabe des § 38e zu; dabei dürfen die restlichen liquiden Mittel 10% des gemeinen Wertes des zu verteilenden Gesamtvermögens nicht übersteigen.
 - 2. Die Auflösung der spaltenden Körperschaft wird innerhalb von neun Monaten nach dem letzten Bilanzstichtag zur Eintragung in das Firmenbuch angemeldet. Das Liquidations-Anfangsvermögen (§ 19 Abs. 5 des Körperschaftsteuergesetzes 1988) umfaßt aktivseitig nur Kapitalanteile jeden Ausmaßes, liquide Mittel und Forderungen, wobei mindestens ein Kapitalanteil die Gegenleistung im Sinne des § 19 für eine Einbringung der spaltenden Körperschaft nach Artikel III auf einen Stichtag innerhalb der letzten fünf Jahre vor dem Liquidationseröffnungszeitpunkt darstellt. Den Anteilsinhabern kommen die Kapitalanteile und restliche liquide Mittel im Verhältnis ihrer Beteiligungen im Sinne des § 38d oder nach Maßgabe des § 38e zu. Z 1 letzter Halbsatz ist zu beachten.
 (3) Eine Abspaltung im Sinne des Abs. 1 liegt in folgenden Fällen vor:
-- 1. Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in eine oder mehrere übernehmende Körperschaften, die nicht an der spaltenden Körperschaft beteiligt sind, nach Art. III ein. Die spaltende Körperschaft überträgt die Anteile an der übernehmenden Körperschaft (§ 20) an ihre Anteilsinhaber im Verhältnis ihrer Beteiligungen im Sinne des § 38d oder nach Maßgabe des § 38e.
-- 2. Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in eine oder mehrere übernehmende Körperschaften nach Art. III ein, wobei die Gewährung von Anteilen nach § 19 Abs. 2 Z 5 unterbleibt, weil die Anteile an der spaltenden und übernehmenden Körperschaft in einer Hand vereinigt sind. Die Anteilsinhaber der spaltenden Körperschaft tauschen in der Folge Anteile nach Maßgabe des § 38e.
+- 1. Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in eine oder mehrere übernehmende Körperschaften, die nicht an der spaltenden Körperschaft beteiligt sind, nach Art. III ein. § 32 Abs. 3 kann angewendet werden. Die spaltende Körperschaft überträgt die Anteile an der übernehmenden Körperschaft (§ 20) an ihre Anteilsinhaber im Verhältnis ihrer Beteiligungen im Sinne des § 38d oder nach Maßgabe des § 38e.
+- 2. Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in eine oder mehrere übernehmende Körperschaften nach Art. III ein, wobei die Gewährung von Anteilen nach § 19 Abs. 2 Z 5 unterbleibt, weil die Anteile an der spaltenden und übernehmenden Körperschaft in einer Hand vereinigt sind. § 32 Abs. 3 kann angewendet werden. Die Anteilsinhaber der spaltenden Körperschaft tauschen in der Folge Anteile nach Maßgabe des § 38e.
 (4) Spaltende und übernehmende Körperschaften können nur unbeschränkt steuerpflichtige Kapitalgesellschaften, Erwerbs- und Wirtschaftsgenossenschaften und Versicherungsvereine auf Gegenseitigkeit (§ 1 Abs. 2 des Körperschaftsteuergesetzes 1988) und ausländische Gesellschaften eines Mitgliedstaates der Europäischen Union, die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S. 1) in der Fassung des Vertrages über den Beitritt Österreichs zur Europäischen Union erfüllen, sein, wenn an der spaltenden Körperschaft am Spaltungsstichtag mehr als ein Anteilsinhaber beteiligt ist.
 (5) Auf Spaltungen im Sinne des Abs. 1 sind die §§ 38b bis 38f anzuwenden.
 
@@ -490,14 +513,14 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 § 38c. Bei einer Spaltung im Sinne des § 38a unterbleibt die Besteuerung der stillen Reserven im eingebrachten Vermögen (Art. III) und in den als Gegenleistung (§ 19) gewährten Anteilen sowie die Liquidationsbesteuerung nach § 19 des Körperschaftsteuergesetzes 1988 bezüglich der übertragenen Kapitalanteile im Sinne des § 38a Abs. 2. Der Buchverlust oder Buchgewinn auf Grund der Gewährung von Anteilen bleibt bei der Gewinnermittlung außer Ansatz.
 
 ## § 38d
-<!-- {"label":"§ 38d","id":"NOR12057409","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 38d","id":"NOR40043803","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Behandlung der Anteilsinhaber bei einer die Beteiligungsverhältnisse wahrenden Spaltung**
 § 38d. (1) Bei den Anteilsinhabern der spaltenden Körperschaft unterbleibt die Besteuerung hinsichtlich der übertragenen im Spaltungsvertrag festgelegten Gegenleistung im Sinne des § 38a. Dies gilt auch dann, wenn die spaltende Körperschaft nicht liquidiert wird.
 (2) Die Anteilsinhaber haben den Buchwert oder die Anschaffungskosten der Anteile an der liquidierten Körperschaft, abzüglich liquider Mittel im Sinne des § 38a Abs. 2 und 3 fortzuführen und den gewährten Anteilen zuzuordnen. Kommen den Anteilsinhabern Anteile an übernehmenden Körperschaften zu, ohne daß die spaltende Körperschaft beendigt oder liquidiert wird, ist für die Bewertung der Anteile an der spaltenden und den übernehmenden Körperschaften § 20 Abs. 4 Z 3 anzuwenden.
 (3) Entsteht durch die Spaltung bei einem Anteilsinhaber eine Beteiligung im Sinne des § 31 des Einkommensteuergesetzes 1988, gilt der höhere gemeine Wert dieser Beteiligung abzüglich erhaltender liquider Mittel als Anschaffungskosten.
 (4) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
-- 1. Entsteht durch die Spaltung bei einer Körperschaft als Anteilsinhaber eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
+- 1. Entsteht durch die Spaltung bei einer Körperschaft als Anteilsinhaber eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch die Spaltung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt der höhere Teilwert zum Spaltungsstichtag, abzüglich vorgenommener oder als nach diesem Bundesgesetz vorgenommen geltender Teilwertabschreibungen im Sinne des § 6 Z 2 lit. a des Einkommensteuergesetzes 1988, als Buchwert.
 (5) Gehören die erworbenen Anteile nicht zum Betriebsvermögen und ergibt sich die Möglichkeit der Besteuerung der stillen Reserven nicht schon nach den Bestimmungen des Einkommensteuergesetzes 1988, ist § 20 Abs. 5 anzuwenden. Im Falle einer Aufspaltung nach § 38a Abs. 2 Z 2 tritt dabei an die Stelle des Einbringungsstichtages der in § 19 Abs. 5 des Körperschaftsteuergesetzes 1988 genannte Zeitpunkt.
 
@@ -597,7 +620,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40025060","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40043804","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -622,10 +645,11 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
   - e) In § 10 Z 1 lit. a in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 tritt an die Stelle des Verweises „§ 4 Z 1 lit. a und c“ der Verweis „§ 4 Z 1“.
   - f) In § 21 Z 1 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 tritt an die Stelle des Verweises „§ 4 Z 1 lit. c“ der Verweis „§ 4 Z 1“.
   - g) Die §§ 32 bis 38 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 sind bereits auf Spaltungen auf Grund des Bundesgesetzes über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 304/1996, anzuwenden, die vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 797/1996 im Firmenbuch eingetragen worden sind. § 33 Abs. 6, § 34 Abs. 3 Z 1 und § 36 Abs. 4 Z 1, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, ist auf Spaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 zugrunde gelegt wird.
-  - h) Die §§ 32 bis 38 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 sind, soweit sie sich auf Spaltungen im Sinne des § 32 Abs. 2 und 3 beziehen, letztmalig auf Spaltungen anzuwenden, denen ein Stichtag vor dem 1. Jänner 1997 zugrunde liegt. Die §§ 38a bis 38f in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 sind auf Steuerspaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 und vor dem 1. Jänner 2003 zugrunde gelegt wird.
+  - h) Die §§ 32 bis 38 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 sind, soweit sie sich auf Spaltungen im Sinne des § 32 Abs. 2 und 3 beziehen, letztmalig auf Spaltungen anzuwenden, denen ein Stichtag vor dem 1. Jänner 1997 zugrunde liegt. Die §§ 38a bis 38f in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 sind auf Steuerspaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 und vor dem 1. Jänner 2005 zugrunde gelegt wird.
   - i) Bei Spaltungen im Sinne des § 32 Abs. 2 und Abs. 3 Z 1 in der Fassung vor dem Bundesgesetz, BGBl. Nr. 797/1996, und im Sinne des § 38a Abs. 2 und Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, bei denen der Spaltungsvertrag nach dem 31. Dezember 1996 abgeschlossen wird, unterbleibt abweichend von § 32 Abs. 2 Z 1 in der Fassung vor dem Bundesgesetz, BGBl. Nr. 797/1996, bzw § 38c in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 die Besteuerung nicht hinsichtlich stiller Reserven, die die spaltende Körperschaft nach § 12 des Einkommensteuergesetzes 1988 in der Fassung vor dem Strukturanpassungsgesetz 1996, BGBl. Nr. 201, innerhalb der letzten fünf Jahre vor dem Spaltungsstichtag beziehungsweise vor dem in § 19 Abs. 5 des Körperschaftsteuergesetzes 1988 genannten Zeitpunkt auf Anteile übertragen hat, die auf Anteilsinhaber der spaltenden Körperschaft übergehen. Der nachzuversteuernde Betrag vermindert sich insoweit, als auf Grund der Anwendung des § 12 des Einkommensteuergesetzes 1988 für die Anteile der Ansatz des niedrigeren Teilwertes zu unterbleiben hatte. Die Nachversteuerung hat in dem mit dem Einbringungsstichtag endenden oder dem der Auflösung vorangegangenen Wirtschaftsjahr zu erfolgen.
   - j) Die Aufzeichnungs- und Evidenzhaltungspflicht gemäß § 43 gilt ab 1. Jänner 1997 und erstreckt sich auch auf alle Buchwerte und Anschaffungskosten von Anteilen, die sich auf Grund einer Umgründung im Sinne dieses Bundesgesetzes ergeben haben oder zu übernehmen waren.
 - 7. § 9 Abs. 6 in der Fassung des Abgabenänderungsgesetzes 2001, BGBl. I Nr. 144/2001, ist auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach dem 31. Dezember 2001 zur Eintragung in das Firmenbuch angemeldet wird.
+- 8. § 5 Abs.1, § 10 Z 1 lit. c, § 20 Abs. 2, § 22 Abs. 2, § 32, § 38a Abs. 2 Z 1 und § 38a Abs. 3 Z 1 und Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Umgründungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 2002 zu Grunde liegt.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12051018","since":"1991-12-31"} -->
