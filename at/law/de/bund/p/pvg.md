@@ -12,6 +12,18 @@ language_status: "official"
 
 # Bundes-Personalvertretungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12099006","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+ABSCHNITT I
+Personalvertretung bei den Dienststellen des Bundes.
+Geltungsbereich
+§ 1. (1) Die Bestimmungen dieses Abschnittes gelten, soweit die Abschnitte II, III und V keine Sonderregelungen enthalten, für alle Dienststellen des Bundes, ausgenommen jene Betriebe, die unter die Bestimmungen des II. Teiles des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, fallen.
+(2) Die Personalvertretung im Bereiche der Österreichischen Bundesbahnen sowie der Post- und Telegraphenverwaltung wird unter Berücksichtigung der in diesen Bereichen vorliegenden besonderen Verhältnisse durch ein besonderes Bundesgesetz geregelt.
+(3) Die Bestimmungen dieses Abschnittes finden auf die Richter und auf die Richteramtsanwärter sowie auf jene Bediensteten keine Anwendung, die einer Einheit angehören, die gemäß § 1 des Bundesverfassungsgesetzes vom 30. Juni 1965, BGBl. Nr. 173, über die Entsendung österreichischer Einheiten zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen gebildet wurde.
+(4) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
+(5) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt und die einzelnen Bundesministerien sowie Dienststellen, die keinem Bundesministerium nachgeordnet sind. Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096244","since":"1971-08-06","amended_by":"BGBl. Nr. 284/1971"} -->
 
@@ -19,6 +31,15 @@ Aufgaben der Personalvertretung
 § 2. (1) Die Personalvertretung ist nach Maßgabe der Bestimmungen dieses Bundesgesetzes berufen, die beruflichen, wirtschaftlichen, sozialen, kulturellen und gesundheitlichen Interessen der Bediensteten zu wahren und zu fördern. Sie hat in Erfüllung dieser Aufgaben dafür einzutreten, daß die zugunsten der Bediensteten geltenden Gesetze, Verordnungen, Verträge, Dienstordnungen, Erlässe und Verfügungen eingehalten und durchgeführt werden.
 (2) Die Personalvertretung hat sich bei ihrer Tätigkeit von dem Grundsatze leiten zu lassen, den Bediensteten unter Bedachtnahme auf das öffentliche Wohl zu dienen. Sie hat dabei auf die Erfordernisse eines geordneten, zweckmäßigen und wirtschaftlichen Dienstbetriebes Rücksicht zu nehmen.
 (3) Der Aufgabenbereich anderer gesetzlicher und auf freiwilliger Mitgliedschaft beruhender Berufsvereinigungen (zB Gewerkschaft der öffentlich Bediensteten) wird durch dieses Bundesgesetz nicht berührt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12099007","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+Dienststellenversammlung
+§ 5. (1) In Dienststellen mit mindestens fünf Bediensteten bildet die Gesamtheit der Bediensteten die Dienststellenversammlung.
+(2) Der Dienststellenversammlung obliegt:
+- a) die Behandlung von Berichten des Dienststellenausschusses (Vertrauenspersonen);
+- b) die Beschlußfassung über die Enthebung des Dienststellenausschusses (Vertrauenspersonen).
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12097655","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
@@ -53,6 +74,28 @@ Akteneinsicht
 § 10a. (1) Der Leiter der Dienststelle hat den Personalvertretern die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Erfüllung der der Personalvertretung im § 9 übertragenen Aufgaben erforderlich ist.
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden, Meldungen, Berichte u. dgl.), deren Einsichtnahme durch die Personalvertreter eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde. Die Einsichtnahme in einen Personalakt darf nur mit Zustimmung des betroffenen Bediensteten erfolgen.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12099008","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+§ 12. (1) Aufgabe des Fachausschusses ist es,
+- a) in Angelegenheiten im Sinne des § 9, die über den Wirkungsbereich eines Dienststellenausschusses, nicht jedoch über den Wirkungsbereich des Fachausschusses hinausgehen, mitzuwirken;
+- b) in den Fällen des § 10 Abs. 6 mit dem Leiter der Dienststelle zu beraten, bei der der Fachausschuß bestellt ist;
+- c) den Fachwahlausschuß zu bestellen (§ 17 Abs. 2);
+- d) in den Fällen der §§ 27 und 28 mitzuwirken.
+(2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12099009","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+§ 14. (1) Aufgabe des Zentralausschusses ist es,
+- a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuß errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
+- b) Vorsorge für ein einheitliches Vorgehen der Dienststellenausschüsse (Vertrauenspersonen) zu treffen;
+- c) in den in § 10 Abs. 7 genannten Fällen tätig zu werden;
+- d) den Zentralwahlausschuß zu bestellen (§ 18 Abs. 2);
+- e) den Leiter der Zentralstelle im Falle des § 27 Abs. 3 zu beraten;
+- f) in den Fällen der §§ 27 und 28 mitzuwirken.
+(2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12097657","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
 
@@ -66,6 +109,17 @@ Berufung der Mitglieder der Dienststellenausschüsse
 - a) die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident und der Vizepräsident des Rechnungshofes sowie die Mitglieder einer Landesregierung (des Wiener Stadtsenates),
 - b) anläßlich der Wahl der Dienststellenausschüsse die Leiter jener Dienststellen, bei denen der Dienststellenausschuß errichtet ist, anläßlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anläßlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreter dieser Dienststellenleiter, weiters Bedienstete, die als Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferenten), alle diese, soweit sie maßgebenden Einfluß auf Personalangelegenheiten haben,
 - c) Bedienstete, über die eine über die Disziplinarstrafe des Verweises hinausgehende Disziplinarstrafe verhängt wurde, während der Dauer dieser Strafe.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12099010","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+Wahlausschüsse
+§ 16. (1) Vor jeder Wahl eines Dienststellenausschusses ist bei der Dienststelle ein Dienststellenwahlausschuß zu bilden.
+(2) Der Dienststellenwahlausschuß besteht aus drei, fünf oder sieben Mitgliedern. Die Zahl der Mitglieder ist unter Berücksichtigung der Zahl der vom Dienststellenausschuß vertretenen Bediensteten durch Verordnung zu bestimmen. Für jedes Mitglied ist ein Ersatzmann zu bestellen, der das Mitglied im Verhinderungsfalle vertritt.
+(3) Die Mitglieder des Dienststellenwahlausschusses sind vom Dienststellenausschuß zu bestellen. Bei der Bestellung der Mitglieder des Dienststellenwahlausschusses ist das Stärkeverhältnis der im Dienststellenausschuß vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Dienststellenausschusses, deren Wählergruppe zu berücksichtigen ist.
+(4) Die Mitglieder des Dienststellenwahlausschusses müssen zum Dienststellenausschuß wählbar sein. Ein Bediensteter darf nur einem Wahlausschuß angehören. Der Dienststellenwahlausschuß hat aus seiner Mitte den Vorsitzenden, dessen Stellvertreter und den (die) Schriftführer zu wählen; die Bestimmung des § 22 Abs. 1 letzter Satz findet sinngemäß Anwendung. Die Tätigkeit des Dienststellenwahlausschusses endet im Zeitpunkte des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Dienststellenwahlausschusses.
+(5) Jede für die Wahl des Dienststellen(Fach-, Zentral)ausschusses kandidierende Wählergruppe hat das Recht auf Entsendung einer Vertrauensperson (Wahlzeuge) in den Dienststellenwahlausschuß. Die Wahlzeugen müssen zum Dienststellen(Fach-, Zentral)ausschuß wählbar sein. Sie sind berechtigt, an den Sitzungen des Dienststellenwahlausschusses ohne Stimmrecht teilzunehmen.
+(6) Die Namen der Mitglieder der Wahlausschüsse sind öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, von dem Ausschuß kundzumachen, dem die Bestellung des Wahlausschusses obliegt. § 22 Abs. 2 bis 4 findet mit der Maßgabe sinngemäße Anwendung, daß die erste Sitzung des Dienststellenwahlausschusses von seinem an Lebensjahren ältesten Mitglied, im Falle der Verhinderung oder Säumigkeit dieses Mitgliedes vom jeweils nächstältesten Mitglied, spätestens zwei Wochen nach der Bestellung des Wahlausschusses einzuberufen ist.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12095284","since":"1967-04-14"} -->
@@ -121,10 +175,38 @@ Geschäftsführung des Dienststellenausschusses
 (7) Die näheren Bestimmungen über die Geschäftsführung sind durch Verordnung zu erlassen.
 (8) Der Dienststellenausschuß kann durch Beschluß die Erfüllung einzelner von ihm genau zu umschreibender Aufgaben einem seiner Mitglieder übertragen; ein solcher Beschluß bedarf der Mehrheit von zwei Dritteln der abgegebenen Stimmen. Ist die Übertragung nicht durch einstimmigen Beschluß des Dienststellenausschusses erfolgt, so hat das betraute Mitglied die in der Minderheit gebliebenen Mitglieder des Dienststellenausschusses auf deren Verlangen über seine Tätigkeit zu informieren. Im übrigen hat das betraute Mitglied in jeder Sitzung des Dienststellenausschusses über seine Tätigkeit zu berichten. Das betraute Mitglied handelt hinsichtlich der ihm übertragenen Aufgaben für den Dienststellenausschuß und unterliegt insoweit der Aufsicht der Personalvertretungs-Aufsichtskommission (§ 41).
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12099011","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+Beendigung der Tätigkeit des
+Dienststellen(Fach-, Zentral)ausschusses
+§ 23. (1) Die Tätigkeit des Dienststellen(Fach-, Zentral)ausschusses endet mit Ablauf der Zeit, für die er gewählt wurde.
+(2) Vor Ablauf der im Abs. 1 bezeichneten Zeit endet die Tätigkeit des Dienststellen(Fach-, Zentral)ausschusses:
+- a) wenn die Dienststelle, für die der Dienststellenausschuß gebildet ist, oder die Dienststelle, bei der der Fach(Zentral)ausschuß errichtet ist, aufgelassen wird;
+- b) wenn mehr als die Hälfte der Dienststellen, für die der Fach(Zentral)ausschuß zuständig ist, aufgelassen werden;
+- c) wenn sich die Zahl der bei der letzten Wahl wahlberechtigten Bediensteten um mehr als 25 vH verringert oder vermehrt, wobei Veränderungen aus Gründen der Ausbildung unberücksichtigt bleiben;
+- d) wenn die Zahl seiner Mitglieder unter die Hälfte der festgesetzten Zahl sinkt;
+- e) wenn der Dienststellen(Fach-, Zentral)ausschuß gemäß § 41 Abs. 4 aufgelöst wird;
+- f) wenn der Dienststellen(Fach-, Zentral)ausschuß bei Anwesenheit von mindestens drei Vierteln seiner Mitglieder mit mindestens zwei Dritteln der abgegebenen Stimmen den Rücktritt beschließt;
+- g) wenn die Dienststellenversammlung die Enthebung des Dienststellenausschusses beschließt (§ 5 Abs. 2 lit. b).
+(3) Der Dienststellen(Fach-, Zentral)ausschuß führt nach Ablauf seiner gesetzlichen Tätigkeitsperiode und in den Fällen des Abs. 2 lit. b bis g die Geschäfte bis zum Zusammentritt des neuen Dienststellen(Fach-, Zentral)ausschusses weiter.
+(4) Der die Geschäfte weiterführende Dienststellen(Fach-, Zentral)ausschuß (§ 23 Abs. 3) hat die Beendigung seiner Tätigkeit im Sinne des § 23 Abs. 2 lit. c bis g unverzüglich dem zuständigen Zentralwahlausschuß mitzuteilen; im übrigen ist im Sinne des § 20 vorzugehen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12096246","since":"1971-08-06","amended_by":"BGBl. Nr. 284/1971"} -->
 
 § 24. Vor Ablauf der gesetzlichen Tätigkeitsdauer der Dienststellen(Fach-, Zentral)ausschüsse sind Neuwahlen so rechtzeitig auszuschreiben und durchzuführen, daß die neugewählten Ausschüsse ihre Tätigkeit unmittelbar nach Ablauf der Tätigkeitsdauer der abtretenden Ausschüsse aufnehmen können. In den Fällen des § 23 Abs. 2 lit. b bis g sind Neuwahlen für den Rest der gesetzlichen Tätigkeitsdauer binnen sechs Wochen nach Beendigung der Tätigkeitsdauer des abtretenden Ausschusses auszuschreiben. Eine Wahl der anderen Ausschüsse findet in einem solchen Falle nicht statt.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR12099012","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+§ 24a. (1) Wird eine Dienststelle neu geschaffen oder bestellt der Dienststellenausschuß nicht innerhalb von zwei Wochen nach Beendigung seiner Tätigkeit gemäß § 23 Abs. 1 oder 2 den Dienststellenwahlausschuß, so hat der zuständige Fachausschuß, wenn ein solcher nicht besteht, der zuständige Zentralausschuß, binnen sechs Wochen einen Dienststellenwahlausschuß für diese Dienststelle zu bestellen. Dieser Dienststellenwahlausschuß hat innerhalb von sechs Wochen nach seiner Bestellung die Wahl des Dienststellenausschusses (Vertrauenspersonen) für den Rest der gesetzlichen Tätigkeitsdauer des zuständigen Fach(Zentral)ausschusses auszuschreiben.
+(2) Abs. 1 findet sinngemäß auch in den Fällen Anwendung, in denen kein Wahlausschuß bestellt werden kann, weil die seinerzeitige(n) Wählergruppe(n) nicht mehr besteht (bestehen).
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR12099013","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+§ 24b. Ist in einer Dienststelle, bei der bisher Vertrauenspersonen gewählt wurden, nunmehr gemäß § 8 Abs. 1 ein Dienststellenausschuß zu wählen, so sind die Aufgaben des Dienststellenwahlausschusses vom Dienststellenwahlausschuß bei der übergeordneten Dienststelle wahrzunehmen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12097661","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
@@ -134,6 +216,14 @@ Geschäftsführung des Dienststellenausschusses
 (3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach Beendigung der Funktion als Personalvertreter, Mitglied eines Wahlausschusses oder nach der Beiziehung im Sinne des § 22 Abs. 6 fort.
 (4) Dem Personalvertreter, der die ihm obliegende Verschwiegenheitspflicht verletzt, kann der zuständige Zentralwahlausschuß sein Mandat aberkennen. Erfolgt die Verletzung der Verschwiegenheitspflicht nach dem Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuß, so kann der Zentralwahlausschuß, der für den Personalvertreter zuletzt zuständig war, verfügen, daß der Bedienstete für eine bestimmte Zeit oder für immer als Personalvertreter nicht wählbar ist. Auf das Verfahren vor dem Zentralwahlausschuß finden die Bestimmungen des AVG 1950 Anwendung. Die Verfügung des Zentralwahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12099014","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+§ 27. (1) Ein Personalvertreter und ein Mitglied eines Wahlausschusses dürfen während der Dauer ihrer Funktion nur mit ihrem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Gesetzliche Vorschriften über die Versetzung auf Grund eines Disziplinarverfahrens bleiben unberührt.
+(2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder zeitverpflichteter Soldat ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 lit. i des Vertragsbedienstetengesetzes 1948 zu.
+(3) Spricht sich der Ausschuß gegen die Kündigung oder Entlassung aus (Abs. 2), so geht die Zuständigkeit, das Dienstverhältnis durch Kündigung oder Entlassung zu beenden, auf den Leiter der Zentralstelle über. Dieser hat sich vor dem Ausspruch der Kündigung oder Entlassung mit dem für den Bediensteten zuständigen Zentralausschuß (Zentralwahlausschuß) zu beraten.
+(4) Wird ein Universitäts- bzw. Hochschulassistent zum Personalvertreter gewählt und würde seine Bestellungsdauer während der Funktionsdauer enden, so verlängert sich das Dienstverhältnis unter der Voraussetzung einer entsprechenden einem Weiterbestellungsantrag gleichzuhaltenden Erklärung des Universitäts- bzw. Hochschulassistenten jeweils um einen neuerlichen Weiterbestellungszeitraum im Sinne des § 6 Abs. 3 bzw. 4 des Hochschulassistentengesetzes 1962 jedenfalls aber nicht länger als bis zum Ablauf eines Jahres nach dem Ende der Funktion als Personalvertreter. Eine Verlängerung über die im § 6 Abs. 6 des Hochschulassistentengesetzes 1962 festgesetzten Fristen tritt nur ein, wenn der betreffende Universitäts- bzw. Hochschulassistent die im § 6 Abs. 6 lit. a bzw. lit. b des Hochschulassistentengesetzes 1962 genannten Bedingungen erfüllt. Im Falle des § 6 Abs. 5 des Hochschulassistentengesetzes 1962 wird das Dienstverhältnis nicht verlängert.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12096247","since":"1971-08-06","amended_by":"BGBl. Nr. 284/1971"} -->
@@ -164,6 +254,14 @@ Vertrauenspersonen
 § 30. (1) In Dienststellen, in denen nach § 8 Abs. 1 keine Dienststellenausschüsse gewählt werden, sind, sofern in der Dienststelle mindestens fünf Bundesbedienstete beschäftigt sind, Vertrauenspersonen zu wählen. In Dienststellen mit fünf bis neun Bundesbediensteten ist eine Vertrauensperson, in Dienststellen mit 10 bis 19 Bundesbediensteten sind zwei Vertrauenspersonen zu wählen. Für jede Vertrauensperson ist gleichzeitig ein Ersatzmann zu wählen. Die Bestimmung des § 8 Abs. 3 gilt sinngemäß.
 (2) Die Bestimmungen über die Dienststellenversammlung finden auf Dienststellen, in denen Vertrauenspersonen zu bestellen sind, sinngemäße Anwendung.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12099015","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+§ 31. (1) Die Vertrauenspersonen werden durch Wahl für die Dauer von vier Jahren bestellt. Im übrigen finden auf die Wahl der Vertrauenspersonen die Bestimmungen der §§ 15, 16, 20 und 21 mit der Maßgabe sinngemäße Anwendung, daß keine eigenen Dienststellenwahlausschüsse zu bilden sind und die Aufgaben dieser vom Dienststellenwahlausschuß bei der übergeordneten Dienststelle wahrzunehmen sind.
+(2) Hinsichtlich des Ruhens und der Beendigung der Tätigkeit der Vertrauenspersonen finden die Bestimmungen des § 21, des § 23 und des § 24 sinngemäße Anwendung; die Tätigkeit der Vertrauenspersonen endigt außer in den vorstehend angeführten Fällen auch dann, wenn die Vertrauenspersonen zurücktreten und kein Ersatzmann mehr vorhanden ist. In letzterem Falle ist wie im § 24 zweiter Satz vorgesehen vorzugehen.
+(3) Hinsichtlich der persönlichen Rechte und Pflichten der Vertrauenspersonen finden die Bestimmungen des § 25 Abs. 1, 2 und 4 erster Satz und der §§ 26 bis 28 sinngemäße Anwendung.
+(4) Den Vertrauenspersonen stehen die im § 9 aufgezählten Befugnisse zu. Die Bestimmungen des § 10 finden mit der Maßgabe sinngemäße Anwendung, daß vor der Befassung des Fach- oder Zentralausschusses (§ 10 Abs. 5) die Angelegenheit dem Leiter der sachlich zuständigen übergeordneten Dienststelle vorzulegen ist, der in einem solchen Falle den bei seiner Dienststelle errichteten Dienststellenausschuß anzuhören hat.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12095286","since":"1967-04-14"} -->
 
@@ -182,11 +280,27 @@ Vertrauenspersonen
 § 34. (1) Die gemäß § 4 dieses Bundesgesetzes dem Zentralausschuß obliegenden Aufgaben hat bis zum erstmaligen Zusammentritt dieses Ausschusses der sachlich in Betracht kommende Leiter des Ressorts wahrzunehmen.
 (2) Anläßlich der erstmaligen Wahl der Personalvertretungen obliegt die Bestellung der Wahlausschüsse den Leitern der Dienststellen, bei denen diese Ausschüsse zu bilden sind. Bei der erstmaligen Zusammensetzung der Wahlausschüsse ist davon auszugehen, daß jede für den betreffenden Ausschuß wahlwerbende Gruppe mindestens einen Vertreter entsenden kann, und zwar auch dann, wenn dadurch die in den §§ 16 Abs. 2, 17 Abs. 1 und 18 Abs. 1 festgelegten Zahlen der Mitglieder der Wahlausschüsse überschritten werden.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR12099016","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+ABSCHNITT II
+Sonderbestimmungen für Bundeslehrer
+§ 35. (1) Bundeslehrer, die am Tage der Ausschreibung der Wahl bei einer anderen Dienststelle des Bundes als einer Schule verwendet werden, sind für die Wahl des Dienststellenausschusses bei dieser Dienststelle wahlberechtigt.
+(2) Bundeslehrer, die am Tage der Ausschreibung der Wahl nicht an einer Dienststelle des Bundes verwendet werden, sind nur für die Wahl der nach ihrem Dienstorte zuständigen Fachausschüsse - soweit solche für Bundeslehrer an vergleichbaren Bundesschulen bestehen - und der Zentralausschüsse wahlberechtigt. Hinsichtlich der Bundeslehrer an privaten Pädagogischen und Berufspädagogischen Akademien obliegen die Aufgaben des Dienststellenwahlausschusses dem entsprechenden Zentralwahlausschuß beim Bundesministerium für Unterricht und Kunst. Hinsichtlich der Bundeslehrer an sonstigen Privatschulen obliegen die Aufgaben des Dienststellenwahlausschusses den zuständigen Fachwahlausschüssen bei den Landesschulräten.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12097664","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
 
 § 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft erstreckt sich hinsichtlich jener Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Unterricht und Kunst, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrer zuständig ist.
 (2) § 9 Abs. 1 lit. h findet auf Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR12099017","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+ABSCHNITT IIa
+Sonderbestimmungen für Universitäten und
+Hochschulen künstlerischer Richtung
+§ 36a. An Universitäten, Kunsthochschulen und der Akademie der bildenden Künste in Wien sind Anträge bzw. Maßnahmen des zuständigen Kollegialorganes (der zuständigen akademischen Behörde) den Anträgen bzw. Maßnahmen des Dienststellenleiters gleichzuhalten.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12096248","since":"1971-08-06","amended_by":"BGBl. Nr. 284/1971"} -->
@@ -248,6 +362,21 @@ Vergütung
 
 Verfahren in Begutachtungsangelegenheiten
 § 41d. Die Kommission kann in den Fällen, in denen sie als Gutachter im Sinne des § 10 Abs. 7 tätig wird, zur Ermittlung des dem Gutachten zugrunde zu legenden Sachverhaltes Auskünfte von den sachlich für die Behandlung der Angelegenheit berufenen Organen der Zentralstellen und dem zuständigen Zentralausschuß einholen und zu diesem Zweck auch Auskunftspersonen gemäß den Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950 laden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12099018","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+
+ABSCHNITT V
+Sonderbestimmungen für Landeslehrer
+§ 42. Die Vorschriften der Abschnitte I und IV und des § 36 finden für Dienststellen, an denen Lehrer für öffentliche Pflichtschulen und für land- und forstwirtschaftliche Berufs- und Fachschulen (§ 1 des Landeslehrer-Dienstgesetzes, BGBl. Nr. 245/1962, § 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstgesetzes, BGBl. Nr. 176/1966, § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969) beschäftigt sind, mit der Abweichung sinngemäß Anwendung, daß
+- a) für die Landeslehrer für allgemeinbildende Pflichtschulen eines politischen Bezirkes der Dienststellenausschuß bei der Bezirksverwaltungsbehörde zu errichten ist; die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen für eine Dienststelle findet hiebei sinngemäße Anwendung, wobei der Sitz der einzelnen Personalvertretungen zu bestimmen ist;
+- b) für die Landeslehrer für allgemeinbildende Pflichtschulen, für die Landeslehrer für Berufsschulen und für die Landeslehrer für land- und forstwirtschaftliche Berufs- und Fachschulen je ein Zentralausschuß bei der Landesregierung zu errichten ist;
+- c) der Tätigkeitsbereich der Personalvertretung sich auch auf die Schulbehörden des Bundes erstreckt, soweit es sich um Angelegenheiten handelt, in denen den Schulbehörden des Bundes auf Grund gesetzlicher Vorschriften die Vollziehung zukommt;
+- d) insoweit nach Abschnitt I und IV obersten Bundesorganen (der Personalvertretungs-Aufsichtskommission) Zuständigkeiten zukommen, an deren Stelle - soweit es sich nicht um die Erlassung von Verordnungen handelt - die Landesregierung tritt;
+- e) die Erlassung der Wahl- und Geschäftsordnung der Landesregierung obliegt;
+- f) die Leiter von Schulen in die Zentralausschüsse, die Leiter von allgemeinbildenden Pflichtschulen auch in die Dienststellenausschüsse wählbar sind;
+- g) Landeslehrer, die nicht an öffentlichen Schulen verwendet werden, nur für den nach ihrer dienstrechtlichen Stellung zuständigen Zentralausschuß, die Lehrer für allgemeinbildende Pflichtschulen auch für den nach ihrem Dienstort zuständigen Dienststellenausschuß wahlberechtigt sind;
+- h) die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095288","since":"1967-04-14"} -->
