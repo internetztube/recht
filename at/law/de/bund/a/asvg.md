@@ -59,6 +59,12 @@ language_status: "official"
 **Meldung der freiwillig Versicherten.**
 § 39. Die nach den §§ 16 bis 20 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem zuständigen Versicherungsträger binnen einer Woche zu melden. Die gemäß § 19a Selbstversicherten haben die Meldungen dem zuständigen Krankenversicherungsträger zu erstatten. Diese Meldungen wirken auch für den Bereich der Pensionsversicherung.
 
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR12093489","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
+
+**Besondere Auskunftspflicht der Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben**
+§ 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093498","since":"1956-01-01"} -->
 
@@ -128,6 +134,13 @@ language_status: "official"
 (2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der nach Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
 
+## § 90a
+<!-- {"label":"§ 90a","id":"NOR12093553","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
+
+**Zusammentreffen eines Anspruches auf Versehrtenrente mit einem Anspruch auf Krankengeld.**
+§ 90a. (1) Trifft der Bezug von Krankengeld mit einem Anspruch auf Versehrtenrente aus der Unfallversicherung zusammen, so ruht, wenn die Arbeitsunfähigkeit Folge des Arbeitsunfalles oder der Berufskrankheit ist, die Versehrtenrente für die weitere Dauer des Krankengeldbezuges mit dem Betrag des Krankengeldes; hiebei sind der Bezug von Versehrtengeld dem Anspruch auf Versehrtenrente und die Zeit, für die gemäß § 138 Abs. 1 Anspruch auf Krankengeld nicht besteht, sowie ein ruhender Anspruch auf Krankengeld dem Bezug des Krankengeldes gleichzuhalten.
+(2) Das Ruhen gemäß Abs. 1 tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Arbeitsunfähigkeit gebührte.
+
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12093565","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -178,6 +191,13 @@ language_status: "official"
 
 **Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten).**
 § 131a. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge (§ 338) nicht zur Verfügung, so hat der Versicherungsträger dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Der Versicherungsträger kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12093626","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
+
+**Versagung des Krankengeldes.**
+§ 142. (1) Das Krankengeld gebührt nicht für die Dauer der Arbeitsunfähigkeit infolge einer Krankheit, die sich der Versicherte durch schuldhafte Beteiligung an einem Raufhandel zugezogen hat oder die sich als unmittelbare Folge der Trunkenheit oder des Mißbrauches von Suchtgiften erweist.
+(2) In den Fällen des Abs. 1 gebührt den im Inland wohnenden bedürftigen Angehörigen in der im § 123 aufgezählten Reihenfolge, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend vom Versicherten bestritten wurde und sie an der Ursache der Versagung nicht schuldhaft beteiligt waren, die Hälfte des Krankengeldes, das dem Versicherten gebührt hätte.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12093647","since":"1956-01-01"} -->
@@ -864,6 +884,12 @@ language_status: "official"
 **Bisherige Zuständigkeit in der Krankenversicherung der Rentner.**
 § 519. In der Krankenversicherung der Bezieher einer Rente tritt eine Änderung in der sachlichen Zuständigkeit des bisherigen Trägers der Krankenversicherung nicht ein, wenn die Rente erstmals vor dem 1. Jänner 1956 festgestellt worden ist. Wäre bei Anwendung der Bestimmungen des § 26 über die sachliche Zuständigkeit die Zuständigkeit eines anderen Trägers der Krankenversicherung gegeben, so ist die Änderung auf Antrag des Beziehers der Rente mit Wirksamkeit von dem auf die Antragstellung folgenden Monatsersten durchzuführen.
 
+## § 520
+<!-- {"label":"§ 520","id":"NOR12094123","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
+
+**Meldungen der bisherigen Zahlungs(Leistungs)empfänger.**
+§ 520. Die Bestimmungen der §§ 40 und 43 über die Meldungen und die Auskunftspflicht der Zahlungs(Leistungs)empfänger sind auch auf Empfänger von Leistungen anzuwenden, die nach bisheriger Vorschrift festgestellt worden sind oder werden.
+
 ## § 521
 <!-- {"label":"§ 521","id":"NOR12094124","since":"1956-01-01"} -->
 
@@ -1054,19 +1080,15 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 <!-- {"label":"Art. 3","id":"NOR12161026","since":"1969-01-01"} -->
 
 **Artikel III**
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 6/1968, zu BGBl. Nr. 189/1955)**
-(1) Die erstmaligen Meldungen für Personen, die nach den Bestimmungen dieses Bundesgesetzes der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz am 1. Jänner 1968 unterliegen und nicht schon zur Pflichtversicherung angemeldet sind, sind bis 29. Feber 1968 beim zuständigen Versicherungsträger zu erstatten. Die Bestimmungen der §§ 33 bis 38, 41 bis 43 und 111 bis 113 des Allgemeinen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
-(2) Personen, die am 31. Dezember 1967 nach den in diesem Zeitpunkt geltenden Vorschriften pflichtversichert waren, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr pflichtversichert wären, bleiben pflichtversichert, solange die Beschäftigung, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, weiter ausgeübt wird. Im übrigen sind die Bestimmungen dieses Bundesgesetzes auf eine solche Pflichtversicherung anzuwenden, jedoch kann der Versicherte bis 30. Juni 1968 bei dem für die Einhebung der Beiträge in Betracht kommenden Versicherungsträger den Antrag stellen, aus der Pflichtversicherung ausgeschieden zu werden; einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Monatsersten stattzugeben.
-(3) Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Kranken- oder Unfallversicherung einbezogen werden und die am 1. Jänner 1968 bei einem Versicherungsunternehmen vertragsmäßig kranken- oder unter Einschluß der Arbeitsunfälle unfallversichert sind, können den Versicherungsvertrag bis 30. Juni 1968 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für den Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
-(4) Versicherungsunternehmen, die das Versicherungsgeschäft betreiben, können jene Teile der versicherungstechnischen Rückstellungen, die zufolge Kündigung gemäß Abs. 3 aufzulösen sind, steuerfrei auf eine Sonderrücklage für die Umstellung des Geschäftsbetriebes übertragen. Diese Rücklage ist in den folgenden Geschäftsjahren mit einem Teilbetrag von je 20 v. H. gewinnerhöhend (verlustmindernd) aufzulösen.
-(5) Personen, die nach den am 31. Dezember 1967 in Geltung gestandenen Vorschriften zur Selbstversicherung in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz nicht berechtigt waren, es aber bei früherem Wirksamkeitsbeginn der Bestimmungen des Artikels I Z. 5 lit. a und b dieses Bundesgesetzes gewesen wären, können das Recht auf Selbstversicherung in der Krankenversicherung noch bis zum 29. Feber 1968 geltend machen. Die Selbstversicherung beginnt in diesen Fällen mit dem 1. Jänner 1968.
-(6) Ist die Ehe vor dem 1. Jänner 1968 aufgelöst worden und war die sechsmonatige Frist des § 18 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes am 31. Dezember 1967 noch nicht abgelaufen, kann der Beitritt zur Selbstversicherung in der Krankenversicherung noch bis 29. Feber 1968 erfolgen.
-(7) Wurde ein Dienstnehmer am 31. Dezember 1967 in demselben Beschäftigungsverhältnis vorübergehend, jedoch noch nicht länger als drei Monate in einer Art beschäftigt, die die Zugehörigkeit zu einem anderen Versicherungsträger begründen würde, so bleibt die Zuständigkeit des bisherigen Versicherungsträgers unberührt, sofern die vorübergehende Beschäftigung nicht über den 31. März 1968 hinaus dauert.
-(8) Wird die Höchstdauer des Krankengeldanspruches durch die Satzung auf Grund der Bestimmungen des § 139 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 40 dieses Bundesgesetzes auf 78 Wochen erhöht, so ist diese Satzungsbestimmung ab ihrem Wirksamkeitsbeginn auch auf Fälle anzuwenden, in denen der Krankengeldanspruch am Beginn der 26. Woche vor dem Wirksamkeitsbeginn der Satzungsänderung noch nicht erschöpft war.
-(9) Die Bestimmungen des Art. I Z. 42, 43, 51, 58 und 63 gelten ab 1. Jänner 1968 auch für Versicherungsfälle, die vor dem 1. Jänner 1968 eingetreten sind.
-(10) § 158 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 45 dieses Bundesgesetzes ist auf Antrag auch auf Versicherungsfälle anzuwenden, die vor dem 1. Jänner 1968 eingetreten sind, sofern die Entbindung nach dem 31. Dezember 1967 erfolgt.
-(11) Stillgeld gebührt nach Maßgabe der Bestimmungen des § 163 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1968 geltenden Fassung für die weitere Dauer des Anspruches über den 31. Dezember 1968 hinaus, wenn die Entbindung vor dem 1. Jänner 1969 erfolgt ist.
+**Wirksamkeitsbeginn**
+**(Anm.: aus BGBl. Nr. 17/1969, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, am 1. Jänner 1969 in Kraft.
+(2) Es treten in Kraft
+- a) rückwirkend mit dem 1. Jänner 1962 die Bestimmung des Art. II Abs. 17;
+- b) rückwirkend mit dem 1. Mai 1965 die Bestimmungen des Art. I Z. 20;
+- c) mit dem Beginn der Beitragsperiode Jänner 1969 die Bestimmungen des Art. I Z. 8;
+- d) mit dem 1. März 1969 die Bestimmungen des Art. I Z. 36 bis 40, 43 bis 45 und Art. II Abs. 15.
+(3) § 76a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 12 tritt am 1. Jänner 1969 mit der Maßgabe in Kraft, daß seine Bestimmungen auch für Fälle gelten, in denen die Weiterversicherung vor dem 1. Jänner 1969 begonnen wurde.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161022","since":"1968-01-01"} -->
