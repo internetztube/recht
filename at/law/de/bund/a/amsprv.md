@@ -134,24 +134,29 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Feldkirch in Feldkirch für den Verwaltungsbezirk Feldkirch
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12114177","since":"1998-11-01","amended_by":"BGBl. II Nr. 183/1997"} -->
+<!-- {"label":"§ 4","id":"NOR40028041","since":"2002-02-01","amended_by":"BGBl. II Nr. 23/2002"} -->
 
-§ 4. (1) Im Bereich der LGS Wien sind die regionalen Organisationen nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
-(2) Nach Berufsgruppen und Wirtschaftsklassen sind eingerichtet:
-- 1. Arbeitsmarktservice Bau - Holz (BAU) Wien,
-- 2. Arbeitsmarktservice Bekleidung - Druck - Papier (DRP) Wien,
-- 3. Arbeitsmarktservice Handel - Transport - Verkehr - Landwirtschaft (HTVL) Wien,
-- 4. Arbeitsmarktservice Lebensmittel (LEB) Wien,
-- 5. Arbeitsmarktservice Metall - Chemie (MET) Wien,
-- 6. Arbeitsmarktservice Persönliche Dienste - Gastgewerbe (PD/Ga) Wien.
-(3) Nach Personengruppen sind eingerichtet:
-- 1. Arbeitsmarktservice Berufliche Rehabilitation (BR) Wien,
-- 2. Arbeitsmarktservice Jugendliche (JU) Wien.
-(4) Für die Behandlung von Leistungsangelegenheiten ist das Arbeitsmarktservice Versicherungsdienste (VD) Wien eingerichtet.
-(5) Nach Berufsgruppen und Bezirken sind eingerichtet:
-- 1. Arbeitsmarktservice Angestellte Ost Wien (ANG-O) für die Bezirke 1 bis 4, 10, 11 und 20 bis 22,
-- 2. Arbeitsmarktservice Angestellte West Wien (ANG-W) für die Bezirke 5 bis 9, 12 bis 19 und 23.
-(6) Die regionalen Geschäftsstellen gemäß Abs. 2 bis 4 sind örtlich für ganz Wien zuständig. Die regionalen Geschäftsstellen gemäß Abs. 5 sind für die jeweiligen Bezirke zuständig.
+§ 4. (1) Im Bereich der Landesgeschäftsstelle Wien sind die regionalen Organisationen auch nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
+(2) Nach Bezirken und Wirtschaftsklassen sind eingerichtet:
+- 1. Arbeitsmarktservice Wien Esteplatz, für die Bezirke 1/3/11 mit dem Fachzentrum
+Bank/Versicherung/EDV/Recht/Beratung/Immobilien/Kultur;
+- 2. Arbeitsmarktservice Wien Dresdner Straße, für die Bezirke 2/20 mit dem Fachzentrum Metall/Chemie/Energie/Wasser;
+- 3. Arbeitsmarktservice Wien Redergasse, für die Bezirke 4/5/6/7/8 mit dem Fachzentrum Einzelhandel;
+- 4. Arbeitsmarktservice Wien Währinger Gürtel, für die Bezirke 9/19 mit dem Fachzentrum Gesundheit/Sozialwesen/öffentlicher Dienst;
+- 5. Arbeitsmarktservice Wien Geiselbergstraße, für den 10. Bezirk mit dem Fachzentrum Verkehr/Agrar/Nahrung/Textil/Sachgüter;
+- 6. Arbeitsmarktservice Wien Schönbrunner Straße, für die Bezirke 12/23 mit dem Fachzentrum Personalbereitstellung/Berufliche Rehabilitation
+- 7. Arbeitsmarktservice Wien Hietzinger Kai, für die Bezirke 13/14/15 mit dem Fachzentrum Fremdenverkehr;
+- 8. Arbeitsmarktservice Wien Huttengasse, für die Bezirke 16/17/18 mit dem Fachzentrum Bauwesen;
+- 9. Arbeitsmarktservice Wien Schlosshofer Straße, für den
+- 21. Bezirk mit dem Fachzentrum Großhandel/Werbung/Druck/Foto;
+- 10. Arbeitsmarktservice Wien Prandaugasse, für den 22. Bezirk mit dem Fachzentrum Persönliche Dienste.
+(3) Die Zuständigkeit der regionalen Geschäftsstellen gemäß Abs. 2 richtet sich, soweit Abs. 4 nicht anderes bestimmt,
+- 1. für Personen nach deren Wohnbezirk und
+- 2. für Unternehmen nach deren Zugehörigkeit zur Wirtschaftsklasse des jeweiligen Fachzentrums.
+(4) Das Arbeitsmarktservice Wien Jugendliche ist eingerichtet
+- 1. für Personen, die zum Zeitpunkt der Antragstellung das 21. Lebensjahr noch nicht vollendet haben, und
+- 2. für Unternehmen hinsichtlich der Beschäftigung von Personen (unabhängig vom Lebensalter) auf Lehr- oder Ausbildungsplätzen
+und örtlich für ganz Wien zuständig.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12109659","since":"1995-01-01"} -->
