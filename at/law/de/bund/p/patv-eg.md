@@ -13,7 +13,7 @@ language_status: "official"
 # Patentverträge-Einführungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12031403","since":"1979-02-15"} -->
+<!-- {"label":"§ 1","id":"NOR12040287","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 Begriffsbestimmungen
 § 1. In diesem Bundesgesetz bedeuten
@@ -23,7 +23,8 @@ Begriffsbestimmungen
 - 4. "europäische Patentanmeldung" eine auf Grund des EPÜ eingereichte Anmeldung, in der die Republik Österreich als Vertragsstaat benannt und demgemäß in diesem Staat für die Erfindung Schutz begehrt wird;
 - 5. "europäisches Patent" ein Patent, das auf Grund des EPÜ für die Republik Österreich als benannten Vertragsstaat erteilt wurde;
 - 6. "internationale Anmeldung" eine auf Grund des PCT getätigte Anmeldung, in der die Republik Österreich als Vertragsstaat bestimmt und demgemäß in diesem Staat Schutz für die Erfindung auf Grundlage der internationalen Anmeldung begehrt wird;
-- 7. "PatG" das Patentgesetz 1970, BGBl. Nr. 259/1970, in der jeweils geltenden Fassung.
+- 7. "PatG" das Patentgesetz 1970, BGBl. Nr. 259/1970, in der jeweils geltenden Fassung,
+- 8. „GMG''das Gebrauchsmustergesetz, BGBl. Nr. 211/1994.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12031404","since":"1979-02-15"} -->
@@ -33,12 +34,12 @@ Einreichung beim Österreichischen Patentamt
 § 2. Patentanmeldungen auf Grund des EPÜ können, abgesehen von den in Art. 75 Abs. 1 lit. a EPÜ vorgesehenen Einreichungsstellen, beim Österreichischen Patentamt in einer der nach Art. 14 EPÜ zulässigen Sprache eingereicht werden, wenn zumindest die in Art. 80 lit. a bis c EPÜ bezeichneten Angaben in deutscher, englischer oder französischer Sprache abgefaßt sind. Anmeldungen, die diesen Voraussetzungen nicht entsprechen, gelten als nicht eingereicht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12031405","since":"1979-02-15"} -->
+<!-- {"label":"§ 3","id":"NOR12040288","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
-Bekanntmachung und Auslegung; Unterrichtung der Öffentlichkeit
-§ 3. (1) Gemäß Art. 93 EPÜ veröffentlichte europäische Patentanmeldungen sind samt hiezu eingereichten Übersetzungen (§ 4 Abs. 2) bis zur Erteilung eines europäischen Patentes oder bis zum Untergang der europäischen Patentanmeldung vom Österreichischen Patentamt auszulegen. Im Österreichischen Patentblatt ist ein Hinweis darauf zusammen mit der Angabe der Sprache bekanntzumachen, in der die europäische Patentanmeldung abgefaßt ist. § 101 Abs. 1 und 3 PatG gilt sinngemäß.
+Unterrichtung der Öffentlichkeit
+§ 3. (1) Gemäß Art. 93 EPÜ veröffentlichte europäische Patentanmeldungen sind samt hiezu eingereichten Übersetzungen (§ 4 Abs. 2) bis zur Erteilung eines europäischen Patentes oder bis zum Untergang der europäischen Patentanmeldung vom Österreichischen Patentamt auszulegen. § 101 Abs. 3 PatG gilt sinngemäß.
 (2) Das Europäische Patentblatt, die veröffentlichten europäischen Patentanmeldungen und die europäischen Patentschriften sind im Österreichischen Patentamt zur allgemeinen Einsicht zur Verfügung zu halten.
-(3) Über europäische Patentanmeldungen und europäische Patente sind Verzeichnisse zu führen, die eine rasche und zuverlässige Unterrichtung der Öffentlichkeit über diese Schutzrechte ermöglichen.
+(3) Über veröffentlichte europäische Patentanmeldungen und europäische Patente sind Verzeichnisse zu führen, die eine rasche und zuverlässige Unterrichtung der Öffentlichkeit über diese Schutzrechte ermöglichen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12031406","since":"1979-02-15"} -->
@@ -87,23 +88,23 @@ An das Österreichische Patentamt zu zahlende Jahresgebühren
 (7) Noch nicht fällige Jahresgebühren sind dem Einzahler zurückzuerstatten, wenn auf das Patent verzichtet wird oder wenn das Patent sonst vor Fälligkeit in Wegfall kommt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12031411","since":"1984-12-01","amended_by":"BGBl. Nr. 234/1984"} -->
+<!-- {"label":"§ 9","id":"NOR12040289","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
-Umwandlungsantrag
-§ 9. (1) Auf Antrag des Anmelders einer europäischen Patentanmeldung leitet das Österreichische Patentamt das Verfahren zur Erteilung eines Patentes ein, wenn die europäische Patentanmeldung nach Art. 77 Abs. 5 oder Art. 162 Abs. 4 EPÜ als zurückgenommen gilt.
-(2) Ist der Umwandlungsantrag dem Österreichischen Patentamt übermittelt worden oder, wenn der Antrag beim Österreichischen Patentamt zu stellen war, dort eingereicht worden, so ist der Antragsteller mit Vorbescheid (§ 99 PatG) aufzufordern, innerhalb einer Frist von drei Monaten
-- a) die Anmeldegebühr (§ 166 Abs. 1 PatG) zu bezahlen und erforderlichenfalls
-- b) eine Übersetzung der europäischen Patentanmeldung ins Deutsche einzureichen, und zwar in der ursprünglich eingereichten Fassung sowie gegebenenfalls in einer geänderten Fassung, die der Anmelder dem Erteilungsverfahren vor dem Österreichischen Patentamt zugrunde zu legen wünscht.
-(3) Bei vorschriftsmäßig umgewandelten Patentanmeldungen gilt der Anmeldetag der europäischen Patentanmeldung als Tag der Anmeldung im Sinne des § 87 Abs. 2 PatG.
-(4) Für das auf die umgewandelte Patentanmeldung erteilte Patent sind Jahresgebühren nach § 166 PatG zu zahlen.
+Umwandlung
+§ 9. (1) Auf Antrag des Anmelders einer europäischen Patentanmeldung leitet das Österreichische Patentamt das Verfahren auf Erteilung eines Patentes oder auf Registrierung eines Gebrauchsmusters ein, wenn die europäische Patentanmeldung nach Art. 77 Abs. 5 EPÜ als zurückgenommen gilt (Umwandlungsantrag).
+(2) Ist der Umwandlungsantrag dem Österreichischen Patentamt übermittelt worden oder, wenn der Antrag beim Österreichischen Patentamt zu stellen war, dort eingereicht worden, so ist der Antragsteller aufzufordern, innerhalb einer verlängerbaren Frist von zwei Monaten
+- 1. die Anmeldegebühr (§ 166 Abs. 1 PatG; § 46 Abs. 1 GMG) zu zahlen und
+- 2. wenn die Patentanmeldung nicht in deutscher Sprache eingereicht wurde, eine Übersetzung der europäischen Patentanmeldung ins Deutsche vorzulegen, und zwar der ursprünglich eingereichten Fassung sowie gegebenenfalls einer geänderten Fassung, die der Anmelder dem Verfahren vor dem Österreichischen Patentamt zugrunde zu legen wünscht.
+(3) Wird der Aufforderung gemäß Abs. 2 innerhalb der gesetzten Frist nicht entsprochen, gilt der Antrag als zurückgenommen.
+(4) Bei vorschriftsmäßig umgewandelten Patent- und Gebrauchsmusteranmeldungen gilt der Anmeldetag der europäischen Patentanmeldung als Tag der Anmeldung (§ 87 Abs. 2 PatG; § 13 Abs. 1 GMG). Für die europäische Patentanmeldung beanspruchte Prioritätsrechte bleiben für die umgewandelten Patent- und Gebrauchsmusteranmeldungen erhalten. Auf umgewandelte Patent- und Gebrauchsmusteranmeldungen sind im übrigen die Bestimmungen des PatG und des GMG anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12031412","since":"1984-12-01","amended_by":"BGBl. Nr. 234/1984"} -->
+<!-- {"label":"§ 10","id":"NOR12040290","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 Nichtigkeitsgründe
-§ 10. (1) Europäische Patente können aus den im Art. 138 Abs. 1 lit. a bis d EPÜ einschließlich § 48 Abs. 1 Z 4 PatG vorgesehenen Gründen nichtig erklärt und aus dem im Art. 138 Abs. 1 lit. e EPÜ vorgesehenen Grund aberkannt werden.
+§ 10. (1) Europäische Patente können aus den im Art. 138 Abs. 1 lit. a bis d EPÜ, im § 48 Abs. 1 Z 1 PatG in Verbindung mit § 3 Abs. 2 PatG und im § 48 Abs. 1 Z 3 PatG vorgesehenen Gründen nichtig erklärt und aus dem im Art. 138 Abs. 1 lit. e EPÜ vorgesehenen Grund aberkannt werden.
 (2) Soweit und solange ein Vorbehalt Österreichs gemäß Art. 167 Abs. 2 lit. a EPÜ wirksam ist, können europäische Patente nichtig erklärt werden, soweit sie Schutz für chemische Erzeugnisse als solche, für Nahrungsmittel als solche für Menschen oder für Arzneimittel als solche gewähren, es sei denn, das Patent betrifft ein Verfahren zur Herstellung oder Verwendung eines chemischen Erzeugnisses oder ein Verfahren zur Herstellung eines Nahrungsmittels für Menschen oder eines Arzneimittels.
-(3) Das europäische Patent kann ferner nichtig erklärt werden, wenn sich ergibt, daß die Erfindung Gegenstand eines älteren österreichischen Patentes ist.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 175/1998)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12031413","since":"1979-02-15"} -->
@@ -225,6 +226,17 @@ Zuständigkeit für Erledigungen; Formalprüfer
 **Ergänzende Anwendung des PatG**
 § 24. Auf europäische und internationale Patentanmeldungen sowie auf europäische Patente und auf Verfahren, die diese Schutzrechte betreffen, sind ergänzend zu den Bestimmungen des EPÜ, des PCT und dieses Bundesgesetzes die Vorschriften des PatG sinngemäß anzuwenden.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR12040292","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
+
+**Schluß- und Übergangsbestimmungen**
+§ 24a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR12040293","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
+
+§ 24b. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12040294","since":"1998-12-05","amended_by":"BGBl. I Nr. 175/1998"} -->
 
@@ -236,7 +248,7 @@ Inkrafttreten
 (5) § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1998 tritt mit 1. Juli 1998 in Kraft.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12038447","since":"1996-07-01","amended_by":"BGBl. Nr. 181/1996"} -->
+<!-- {"label":"§ 26","id":"NOR12040295","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 **Außerkrafttreten und Übergangsbestimmungen**
 § 26. (1) (Verfassungsbestimmung) Dieses Bundesgesetz tritt
@@ -245,6 +257,7 @@ Inkrafttreten
 (2) Art. 175 EPÜ bleibt unberührt.
 (3) Art. 66 Abs. 2 PCT bleibt unberührt.
 (4) Auf europäische Patente, die vor Inkrafttreten des § 8 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 181/1996 erteilt worden sind, ist § 8 Abs. 2 in der zuvor geltenden Fassung weiter anzuwenden.
+(5) Auf europäische Patente, deren Anmeldetag vor dem 1. Jänner 1994 liegt, ist § 10 Abs. 1 und 3 in der vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 175/1998 geltenden Fassung weiter anzuwenden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12031430","since":"1979-02-15"} -->
