@@ -13,7 +13,7 @@ language_status: "official"
 # Schulzeitverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12126414","since":"1996-09-28","amended_by":"BGBl. Nr. 514/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40061146","since":"2004-12-28","amended_by":"BGBl. II Nr. 519/2004"} -->
 
 Allgemeine Bestimmungen
 § 1. (1) Diese Verordnung gilt für die
@@ -22,12 +22,12 @@ Allgemeine Bestimmungen
 - 3. Bundes-Berufsschule für Uhrmacher in Karlstein (NÖ),
 - 4. Fachschulen für Sozialberufe,
 - 5. berufsbildenden mittleren und höheren Schulen für Berufstätige,
-- 6. Bauhandwerkerschulen, Meisterschulen und Sonderkurse für Elektrotechnik,
+- 6. Bauhandwerkerschulen und Meisterschulen,
 - 7. Schulen für Fremdenverkehrsberufe,
 - 8. Höhere Lehranstalten für wirtschaftliche Berufe,
 - 9. Höhere land- und forstwirtschaftliche Lehranstalten,
 - 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik.
-(2) Die §§ 2 bis 4 des Schulzeitgesetzes 1985 - mit Ausnahme der darin enthaltenen unmittelbar anwendbaren Verordnungsermächtigungen (§ 2 Abs. 4 Z 2 zweiter Halbsatz, 5 und 7, § 3 Abs. 4, § 4 Abs. 1 zweiter Satz) gelten für die im Abs. 1 genannten Schularten, soweit in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart keine Sonderbestimmungen getroffen werden.
+(2) Die §§ 2 bis 4 des Schulzeitgesetzes 1985 - mit Ausnahme der darin enthaltenen unmittelbar anwendbaren Verordnungsermächtigungen (§ 2 Abs. 4 Z 2 zweiter Halbsatz, 5 und 7, § 4 Abs. 1 zweiter Satz) - gelten für die im Abs. 1 genannten Schularten, soweit in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart keine Sonderbestimmungen getroffen werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12123444","since":"1991-04-12"} -->
@@ -71,15 +71,14 @@ für Uhrmacher in Karlstein, NÖ
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12126415","since":"1996-09-28","amended_by":"BGBl. Nr. 514/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40061149","since":"2004-12-28","amended_by":"BGBl. II Nr. 519/2004"} -->
 
-Sonderbestimmungen für die Bauhandwerkerschulen,
-Meisterschulen für das Malerhandwerk und Sonderkurse für
-Elektrotechnik
+Sonderbestimmungen für die Bauhandwerkerschulen und für
+die Meisterschulen für das Malerhandwerk
 § 7. (1) Die Lehrgänge der Bauhandwerkerschulen haben mindestens 13 volle Unterrichtswochen zu umfassen. Sie beginnen frühestens am 15. November und enden spätestens am 6. April des jeweiligen Schuljahres. Die Festsetzung des Beginnes und der Dauer des Lehrganges erfolgt durch den Schulleiter. Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach § 2 Abs. 4 bis 7 des Schulzeitgesetzes 1985 schulfrei sind.
 (2) Die Lehrgänge der Meisterschulen für das Malerhandwerk beginnen am 3. November; wenn dieser Tag jedoch gemäß § 2 Abs. 4 des Schulzeitgesetzes 1985 schulfrei wäre oder auf einen Samstag fällt, an dem darauffolgenden Werktag. Sie enden am 6. Mai. Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach den Bestimmungen des § 2 Abs. 4 bis 7 des Schulzeitgesetzes 1985 schulfrei sind.
-(3) Für die Sonderkurse für Elektrotechnik ist Beginn und Ende der Lehrgänge von der Schulbehörde erster Instanz innerhalb des Unterrichtsjahres unter Bedachtnahme auf die lehrplanmäßige Dauer der einzelnen Kurse nach den örtlichen Bedürfnissen festzusetzen. Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach den Bestimmungen des § 2 Abs. 4 bis 7 des Schulzeitgesetzes 1985 schulfrei sind.
-(4) Für die in den Abs. 1 bis 3 genannten Schulen bzw. Kurse gelten die Bestimmungen des § 2 Abs. 2 und 4 Z 4 des Schulzeitgesetzes 1985 hinsichtlich der Semesterferien sinngemäß.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 519/2004)
+(4) Für die in Abs. 1 und 2 genannten Schulen gelten die Bestimmungen des § 2 Abs. 2 Z 1 lit. b, 2a und 4 Z 4 des Schulzeitgesetzes 1985.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12125430","since":"1994-05-11","amended_by":"BGBl. Nr. 347/1994"} -->
@@ -100,14 +99,14 @@ für wirtschaftliche Berufe
 § 9. Für die Schüler des III. Jahrganges beginnen die Hauptferien am 1. Juni. Für die Schüler des IV. Jahrganges beginnt das Schuljahr am 1. Montag im Oktober.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12123452","since":"1991-04-12"} -->
+<!-- {"label":"§ 10","id":"NOR40061151","since":"2004-12-28","amended_by":"BGBl. II Nr. 519/2004"} -->
 
 Sonderbestimmungen für die höheren land- und
 forstwirtschaftlichen Lehranstalten
 § 10. (1) Für die höheren land- und forstwirtschaftlichen Lehranstalten gelten hinsichtlich des Schuljahres folgende Sonderbestimmungen:
-- 1. Für die Schüler der III. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen „Allgemeine Landwirtschaft'', „Alpenländische Landwirtschaft'', „Landtechnik'' und „Milchwirtschaft und Lebensmitteltechnologie'' 4 Wochen, in den Fachrichtungen „Wein- und Obstbau'' und „Land- und Hauswirtschaft'' 5 Wochen, in den Fachrichtungen „Gartenbau-, Garten- und Landschaftsgestaltung'', „Gartenbau-Erwerbsgartenbau'' und „Forstwirtschaft'' zehn Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
-- 2. Für die Schüler der IV. Jahrgänge beginnt das Unterrichtsjahr in den Fachrichtungen „Allgemeine Landwirtschaft'', „Alpenländische Landwirtschaft'' und „Landtechnik'' 6 Wochen, in den Fachrichtungen „Wein- und Obstbau'' und „Land- und Hauswirtschaft'' 5 Wochen nach dem im Schulzeitgesetz 1985 geregelten Beginn des Schuljahres.
-- 3. Für die Schüler der IV. Jahrgänge endet das Unterrichtsjahr in der Fachrichtung „Milchwirtschaft und Lebensmitteltechnologie'' 4 Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
+- 1. Für die Schüler der III. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen „Allgemeine Landwirtschaft”, „Alpenländische Landwirtschaft”, „Landtechnik” und „Milchwirtschaft und Lebensmitteltechnologie” 4 Wochen, in den Fachrichtungen „Wein- und Obstbau” und „Land- und Hauswirtschaft” 5 Wochen, in den Fachrichtungen „Gartenbau-, Garten- und Landschaftsgestaltung”, „Gartenbau-Erwerbsgartenbau” und „Forstwirtschaft” zehn Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
+- 2. Für die Schüler der II. Jahrgänge der vierjährigen Sonderformen endet das Unterrichtsjahr vier Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
+- 3. Für die Schüler der IV. Jahrgänge endet das Unterrichtsjahr in der Fachrichtung „Milchwirtschaft und Lebensmitteltechnologie” 4 Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 4. Für die Schüler der II. Jahrgänge in den 4jährigen Sonderformen endet das Unterrichtsjahr 4 Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (2) Folgende Tage des Unterrichtsjahres sind schulfrei: Der 23. Dezember und der 7. Jänner.
 
@@ -126,7 +125,7 @@ forstwirtschaftlichen Lehranstalten
 § 11. Bis zum 31. August 1998 gilt § 8 Z 1 auch für die Aufbaulehrgänge für Fremdenverkehrsberufe und gilt § 8 Z 2 auch für die Kollegs für Fremdenverkehrsberufe.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12126417","since":"1996-09-28","amended_by":"BGBl. Nr. 514/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40061158","since":"2004-12-28","amended_by":"BGBl. II Nr. 519/2004"} -->
 
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Schulzeitverordnung, BGBL. Nr. 262/1965, in der Fassung der Verordnungen BGBl. Nr. 155/1970, 57/1975, 566/1975, 638/1976 und 451/1978 außer Kraft.
@@ -134,3 +133,9 @@ forstwirtschaftlichen Lehranstalten
 - 1. § 8 Z 1 und 2 hinsichtlich der 1. Klasse und des I. Jahrganges mit dem Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt, hinsichtlich der 2. Klasse und des II. Jahrganges mit 1. September 1994, hinsichtlich der 3. Klasse und des III. Jahrganges mit 1. September 1995, hinsichtlich des IV. Jahrganges mit 1. September 1996 und hinsichtlich des V. Jahrganges mit 1. September 1997 sowie
 - 2. § 11 samt Überschrift mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt.
 (4) § 1 Abs. 1 Z 10, § 7 Abs. 1 sowie § 10a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 514/1996 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(5) § 1 Abs. 1 und 2, die Überschrift des § 7, § 7 Abs. 3 und 4 sowie § 10 Abs. 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 519/2004 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 1 Abs. 1 und 2, die Überschrift des § 7, § 7 Abs. 4 und § 10 Abs. 1 Z 2 treten mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft,
+- 2. § 7 Abs. 3 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt außer Kraft,
+- 3. § 10 Abs. 1 Z 1 tritt mit 1. September 2005 in Kraft,
+- 4. § 10 Abs. 1 Z 3 tritt mit 1. September 2006 in Kraft und
+- 5. § 10 Abs. 1 Z 4 und 5 treten mit 1. September 2007 in Kraft.
