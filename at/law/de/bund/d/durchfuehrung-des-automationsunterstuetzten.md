@@ -22,11 +22,12 @@ language_status: "official"
 (2) Daten für Kalenderjahre vor 1994 sind nicht zu übermitteln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12126093","since":"1995-11-09"} -->
+<!-- {"label":"§ 2","id":"NOR40040809","since":"2003-05-10","amended_by":"BGBl. II Nr. 239/2003"} -->
 
 § 2. Folgende Daten des Antragstellers, seiner Eltern und Geschwister sowie seines Ehegatten sind im Rahmen von Verfahren nach dem Studienförderungsgesetz von der Studienbeihilfenbehörde durch Anfrage mittels Datenleitung (Datenträger) direkt bei den Trägern der Sozialversicherung (deren Hauptverband) unter Angabe der jeweiligen Sozialversicherungsnummer zu ermitteln:
 - 1. steuerfreie Einkünfte gemäß § 3 Abs. 1 Z 4 lit. a, c und e EStG 1988 in dem der Antragstellung vorangegangenen Kalenderjahr,
-- 2. anstelle einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, gewährte Krankengelder in dem der Antragstellung vorangegangenen Kalenderjahr.
+- 2. anstelle einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, gewährte Krankengelder in dem der Antragstellung vorangegangenen Kalenderjahr,
+- 3. die Beitragsgrundlage des zum Stichtag bewirtschafteten land- und forstwirtschaftlichen Eigengrundes, die Beitragsgrundlage des zum Stichtag bewirtschafteten land- und forstwirtschaftlichen Pachtgrundes, Einkünfte gemäß § 23 Abs. 4 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, im Betrieb und land- und forstwirtschaftliche Nebeneinkünfte gemäß § 23 Abs. 4b BSVG.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12126094","since":"1995-11-09"} -->
@@ -47,6 +48,7 @@ language_status: "official"
 § 5. Datenübermittlungen nach dieser Verordnung sind ab Inkrafttreten der Verordnung aufzunehmen. Es ist vorzukehren, daß Datenübermittlungen mindestens einmal wöchentlich erfolgen können.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12126097","since":"1995-11-09"} -->
+<!-- {"label":"§ 6","id":"NOR40040810","since":"2003-05-10","amended_by":"BGBl. II Nr. 239/2003"} -->
 
-§ 6. Diese Verordnung tritt zwei Wochen nach Kundmachung in Kraft.
+§ 6. (1) Diese Verordnung tritt zwei Wochen nach Kundmachung in Kraft.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 239/2003 ist auf Anträge auf Studienbeihilfe ab dem Sommersemester 2003 anzuwenden.
