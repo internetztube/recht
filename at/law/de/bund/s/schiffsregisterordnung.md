@@ -27,6 +27,18 @@ language_status: "official"
 **§ 2**
 Die Vorschriften über die sachliche Zuständigkeit der Registerbeamten erläßt der Reichsminister der Justiz, soweit sie nicht in dieser Verordnung enthalten sind, im Verwaltungswege.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12144773","since":"1982-06-24","amended_by":"BGBl. Nr. 279/1982"} -->
+
+**§ 3**
+(1) Seeschiffsregister und Binnenschiffsregister werden getrennt geführt.
+(2) In das Seeschiffsregister werden die Kauffahrteischiffe und anderen Seefahrzeuge (Seeschiffe) eingetragen, die nach §§ 2, 26 des Gesetzes, betreffend das Flaggenrecht der Kauffahrteischiffe, vom 22. Juni 1899 (Reichsgesetzbl. S. 319) in der Fassung des Gesetzes vom 29. Mai 1901 (Reichsgesetzbl. S. 184) zur Führung der Reichsflagge berechtigt sind.
+(3) In das Binnenschiffsregister werden die zur Schiffahrt auf Flüssen und sonstigen Binnengewässern bestimmten Schiffe (Binnenschiffe) eingetragen. Als Binnenschiffe gelten auch Tragflügelboote, Fähren sowie schwimmende Bagger, Kräne, Elevatoren und alle anderen schwimmenden Anlagen und Geräte ähnlicher Art. Es können nur eingetragen werden:
+- 1. Schiffe, die für die Beförderung von Gütern verwendet werden, mit einer Tragfähigkeit von wenigstens 10 Metertonnen;
+- 2. andere Schiffe mit einer Wasserverdrängung von wenigstens 5 Kubikmetern;
+- 3. Schiffe, die eine eigene Triebkraft von wenigstens 50 PS haben;
+- 4. Tankschiffe, Schlepper und Stoßboote.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12144774","since":"1941-01-01"} -->
 
@@ -70,6 +82,20 @@ Jedes Schiff erhält bei der Eintragung eine besondere Stelle im Schiffsregister
 **§ 9**
 Das Schiff wird in das Schiffsregister eingetragen, wenn der Eigentümer es ordnungsmäßig (§§ 11 bis 15) zur Eintragung anmeldet.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12144780","since":"1982-06-24","amended_by":"BGBl. Nr. 279/1982"} -->
+
+**§ 10**
+(1) Zur Anmeldung verpflichtet ist der Eigentümer
+- 1. eines Kauffahrteischiffs, dessen Bruttoraumgehalt 50 Kubikmeter übersteigt;
+- 2. eines Binnenschiffs,
+  - a. das für die Beförderung von Gütern verwendet wird mit einer Tragfähigkeit von wenigstens 20 Metertonnen;
+  - b. das nicht für die Beförderung von Gütern verwendet wird, mit einer Wasserverdrängung von wenigstens 10 Kubikmetern;
+  - c. das eine eigene Triebkraft von wenigstens 100 PS hat;
+  - d. das ein Tankschiff, Schlepper oder Stoßboot ist.
+Von der Anmeldepflicht nach Nr. 1 kann der Reichsminister der Justiz im Einvernehmen mit dem Reichsverkehrsminister durch Verwaltungsverordnung allgemein oder im Einzelfall Ausnahmen zulassen.
+(2) Bei anderen Schiffen, die nach § 3 Abs. 2, 3 in das Schiffsregister eingetragen werden können, steht dem Eigentümer die Anmeldung frei; sind mehrere Miteigentümer vorhanden, so kann jeder von ihnen das Schiff zur Eintragung anmelden.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12144781","since":"1941-01-01"} -->
 
@@ -86,6 +112,18 @@ Das Schiff wird in das Schiffsregister eingetragen, wenn der Eigentümer es ordn
 - 9. bei einer Reederei der Korrespondentreeder;
 - 10. im Fall des § 4 Abs. 3 der Vertreter.
 (2) Ist das Schiff im Inland noch nicht amtlich vermessen, so genügt zu Abs. 1 Nr. 5 die Angabe der Ergebnisse einer im Ausland vorgenommenen Vermessung.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12144782","since":"1982-06-24","amended_by":"BGBl. Nr. 279/1982"} -->
+
+§ 12. Bei der Anmeldung eines Binnenschiffs sind anzugeben
+- 1. der Name, die Nummer und das sonstige Merkzeichen der Schiffs;
+- 2. die Gattung und die Baustoffe des Schiffskörpers;
+- 3. der Heimatort;
+- 4. der Bauort und das Baujahr;
+- 5. die Tragfähigkeit in Metertonnen beziehungsweise die Wasserverdrängung in Kubikmetern und bei Schiffen mit eigener Triebkraft die Art und Leistung der Triebkraft;
+- 6. der Name und die Anschrift des Eigentümers, bei mehreren Eigentümern die Größe der einzelnen Anteile;
+- 7. der Rechtsgrund für den Erwerb des Eigentums.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12144783","since":"1941-01-01"} -->
