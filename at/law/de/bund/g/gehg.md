@@ -592,7 +592,7 @@ Sachleistungen
 (3) und (4) (Anm.: Aufgehoben durch BGBl. Nr. 387/1986 Art. I Z 3)
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR12113889","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 24a","id":"NOR12116717","since":"1997-04-01","amended_by":"BGBl. I Nr. 6/1999"} -->
 
 Vergütung für Dienst- und Naturalwohnungen
 § 24a. (1) Der Beamte hat für eine Wohnung oder eine sonstige Räumlichkeit, die ihm nach § 80 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen überlassen oder zugewiesen worden ist, eine monatliche Vergütung zu leisten. Die Vergütung besteht aus der Grundvergütung und den auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteilen an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten.
@@ -608,8 +608,8 @@ der Hauptmietzins, den der Bund zu leisten hat,
 der Bemessungsgrundlage. Aus wichtigen dienstlichen Gründen kann mit Zustimmung des Bundesministers für Finanzen die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
 (4) Die Grundvergütung für die in Abs. 2 Z 1 genannten Wohnungen und sonstigen Baulichkeiten ist jeweils mit Wirksamkeit der Änderung des Hauptmietzinses neu zu bemessen. Für die unter Abs. 2 Z 2 genannten Wohnungen und sonstigen Baulichkeiten erhöht sich die Grundvergütung in dem Maße, als sich das aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1976 oder des an seine Stelle tretenden Index gegenüber dem 1. Jänner 1987 ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 10 vH des bisher maßgebenden Betrages, der jedoch ohne Bedachtnahme auf Rundungsvorschriften zu ermitteln ist, nicht übersteigen. Ist der neu ermittelte Betrag nicht durch 10 g teilbar, so sind Restbeträge bis 5 g zu vernachlässigen und Restbeträge von mehr als 5 g auf volle 10 g aufzurunden. Die jeweiligen neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten.
 (5) Soweit über das Benützungsentgelt für Grundstücke, Garagen oder PKW-Abstellplätze nicht eine privatrechtliche Vereinbarung getroffen ist, gelten die Abs. 1, 2 und 4 sinngemäß. Das Benützungsentgelt ist
-- 1. für eine Garage in der Höhe des zwanzigfachen,
-- 2. für einen PKW-Abstellplatz in der Höhe des zehnfachen Hauptmietzinses, den der Bund als Vermieter für einen Quadratmeter Nutzfläche einer im Eigentum des Bundes stehenden Wohnung erster Qualität üblicherweise erhalten würde, festzusetzen. Ist die Garage nicht beheizt bzw. der Abstellplatz nicht überdacht, so ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
+- 1. für eine Garage in der Höhe des Zwanzigfachen,
+- 2. für einen PKW-Abstellplatz in der Höhe des Zehnfachen jenes Betrages festzusetzen, der vom Bundesminister für Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR12113898","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
