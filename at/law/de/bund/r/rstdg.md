@@ -539,6 +539,15 @@ Versetzung in den zeitlichen Ruhestand von Amts wegen.
 sofern nicht die Voraussetzungen für die Versetzung in den dauernden Ruhestand vorliegen.
 (2) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst ist eine dazwischenliegende, im Urlaubsverhältnis zugebrachte Zeit nicht als Unterbrechung anzusehen. Eine dazwischenliegende aktive Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen durch Krankheit verursachten Abwesenheit vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer dazwischenliegenden Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Krankheitsdauer die einzelnen Krankheitszeiten zusammenzurechnen.
 
+## § 85
+<!-- {"label":"§ 85","id":"NOR12094646","since":"1979-01-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Prüfung des Fortbestandes der Dienstunfähigkeit.
+Reaktivierung.
+§ 85. (1) Der im zeitlichen Ruhestand befindliche Richter hat seiner letzten Dienststelle jede erwerbsmäßige Tätigkeit vor ihrer Aufnahme zu melden.
+(2) Der wegen Dienstunfähigkeit in den zeitlichen Ruhestand versetzte Richter hat sich auf Anordnung seiner letzten Dienststelle einer ärztlichen Untersuchung zur Prüfung des Fortbestandes seiner Dienstunfähigkeit zu unterziehen. Bei dieser Prüfung ist insbesondere auch auf seine Tätigkeit im zeitlichen Ruhestand Bedacht zu nehmen.
+(3) Erlangt der Richter wieder die Dienstfähigkeit, so kann er auf Grund eines Bewerbungsgesuches oder von Amts wegen, jedoch nach Einholung von Besetzungsvorschlägen der Personalsenate, durch Ernennung auf eine Planstelle der Gehaltsgruppe reaktiviert werden, der er vor der Versetzung in den zeitlichen Ruhestand angehört hat. Von Amts wegen darf der Richter nur durch Ernennung auf eine Planstelle an seinem letzten Dienstort reaktiviert werden.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12094647","since":"1962-05-01"} -->
 
