@@ -44,12 +44,6 @@ Die Kosten dieses Verfahrens sind, soweit sie nicht durch ein ungerechtfertigtes
 (Anm.: Abs. 1 ist gegenstandslos.)
 Nach Ablauf der zehnjährigen Frist kann nur mehr der ganze Hof der Executionsführung unterzogen werden. Zum Zwecke der Vertheilung des Feilbietungserlöses sind aber die einzelnen Liegenschaften oder Gruppen von Liegenschaften, die eine verschiedene Belastung aufweisen, abgesondert zu schätzen und die ermittelten Schätzungswerte der verhältnismäßigen Auftheilung des Meistbotes zugrunde zu legen.
 
-## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12021503","since":"1897-03-24"} -->
-
-Artikel VIII.
-(Anm.: gegenstandslos.)
-
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12021505","since":"1897-03-24"} -->
 
@@ -124,12 +118,6 @@ Das Protokoll über die Urkundenaufnahme ist, sobald auf Grundlage desselben die
 
 **Artikel XIV.**
 Wofern im Mandatsverfahren eine Urkunde, welche gemäß Artikel XI dieses Gesetzes bei Gericht aufgenommen wurde, im Originale beizubringen wäre, wird das Original durch eine beglaubigte Abschrift des bezüglichen Protokolles ersetzt. Übrigens steht hiebei den Parteien frei, falls das Processgericht zugleich das Grundbuchsgericht ist, bei welchem sich die Originalurkunde in Aufbewahrung befindet (Artikel XIII), sich lediglich auf diese Urkunde zu berufen, und hat sodann der Richter selbe von amtswegen zu berücksichtigen; die gesetzliche Verpflichtung zur Beibringung einer Abschrift der Urkunde für die Gegenpartei bleibt jedoch unberührt.
-
-## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12021523","since":"1897-03-24"} -->
-
-Artikel XV.
-(Anm.: gegenstandslos.)
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR12021524","since":"1897-03-24"} -->
