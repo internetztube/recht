@@ -529,6 +529,34 @@ automationsunterstützt geführte Grundbuch und in das zentrale Gewerberegister 
 (2) Die Aufsicht erstreckt sich auf die Einhaltung der gesetzlichen Bestimmungen und der Geschäftsordnung, ferner auf die Gebarung und wichtige Fragen der Geschäftsführung. Die mit der Aufsicht betrauten Bediensteten sind berechtigt, an den Sitzungen der Verwaltungsorgane mit beratender Stimme teilzunehmen. Sie können in alle für die Gebarung maßgebenden Unterlagen Einsicht nehmen.
 (3) Zur Deckung der durch die Aufsicht nach Abs. 1 erwachsenden Kosten hat die Urlaubs- und Abfertigungskasse durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Verwaltung nach Anhörung der Urlaubs- und Abfertigungskasse zu bestimmen.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40040302","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+**ABSCHNITT VIa**
+**MITARBEITERVORSORGEKASSE**
+**Geltungsbereichsabgrenzung**
+§ 33a. (1) Für Arbeitnehmer gemäß § 1 in Betrieben (Unternehmungen) gemäß § 2 Abs. 2, die am 1. Jänner 2003 diesem Bundesgesetz unterliegen, gelten hinsichtlich des Abfertigungsanspruchs die Bestimmungen des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, soweit im Folgenden nichts anderes bestimmt ist.
+(2) Die Bestimmungen des Abschnittes III gelten weiterhin für Arbeitnehmer, die am 31. Dezember 2002 die Voraussetzungen des § 13b erfüllen oder diese am 31. Dezember 2002 nicht erfüllen, aber bereits Beschäftigungswochen nach den §§ 5 und 6 erworben haben und die Voraussetzungen des § 13b bis zum 31. Dezember 2005 erfüllen. Arbeitnehmer, die die Voraussetzungen des § 13b innerhalb des Drei-Jahres-Zeitraumes wegen einer länger als 22 Wochen dauernden Unterbrechung der Beschäftigung beim selben Arbeitgeber oder wegen der Aufnahme eines Arbeitsverhältnisses zu einem anderen Arbeitgeber nicht mehr erfüllen können, unterliegen mit Beginn jenes Arbeitsverhältnisses, das auf die länger als 22 Wochen dauernde Unterbrechung folgt, oder mit Beginn eines Arbeitsverhältnisses zu einem anderen Arbeitgeber den Bestimmungen des BMVG.
+(3) Lehrlinge, die am 1. Jänner 2003 in einem Lehrverhältnis stehen, unterliegen mit diesem Tag den Bestimmungen des BMVG. Die im Lehrverhältnis erworbenen Beschäftigungszeiten sind anzurechnen.
+(4) Arbeitnehmer, die vor dem 1. Jänner 2003 ihr Lehrverhältnis beendet haben und die Voraussetzungen des § 13c Abs. 6 erfüllen, unterliegen den Bestimmungen des Abschnittes III. Arbeitnehmer, die vor dem 1. Jänner 2003 ihr Lehrverhältnis beendet haben, aber die Voraussetzungen des § 13c Abs. 6 nicht erfüllen, unterliegen mit diesem Tag den Bestimmungen des Abschnittes III, wobei die Voraussetzungen des § 13b als erfüllt gelten. Mit 1. Jänner 2003 sind die Zeiten des Lehrverhältnisses sowie die Beschäftigungszeiten bei jenem Arbeitgeber, zu dem am 1. Jänner 2003 ein Arbeitsverhältnis besteht, für den Abfertigungsanspruch anrechenbare Beschäftigungswochen. Diese Anrechnung von Lehrzeiten findet nicht statt, wenn der Arbeitnehmer im Zeitraum vom 1. Jänner 2000 bis 31. Dezember 2002 keine Beschäftigungswochen nach den §§ 5 und 6 erworben hat.
+(5) Mit der Geltendmachung einer Abfertigung nach dem Abschnitt III scheidet der Arbeitnehmer aus dem Geltungsbereich der Bestimmungen des Abschnittes III aus und unterliegt im Hinblick auf zukünftige Abfertigungsansprüche den Bestimmungen des BMVG.
+
+## § 33b
+<!-- {"label":"§ 33b","id":"NOR40040303","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+Errichtung einer Mitarbeitervorsorgekasse
+§ 33b. (1) Die Urlaubs- und Abfertigungskasse ist berechtigt und verpflichtet, eine Mitarbeitervorsorgekasse nach den Bestimmungen des BMVG zu errichten und zu betreiben, die im Alleineigentum der Urlaubs- und Abfertigungskasse steht.
+(2) Die Errichtung der Mitarbeitervorsorgekasse sowie die Ausübung sämtlicher Gesellschafterrechte obliegt den Verwaltungsorganen des Sachbereiches der Abfertigungsregelung.
+(3) Das Anfangskapital gemäß § 3 Abs. 7 Bankwesengesetz, BGBl. Nr. 532/1993, ist aus dem Sachbereich der Abfertigungsregelung zu finanzieren. Dies gilt auch für die gemäß § 20 Abs. 1 BMVG jederzeit notwendigen Eigenmittel.
+(4) § 5 Abs. 1 Z 13 Bankwesengesetz, BGBl. Nr. 532/1993, ist mit der Maßgabe anzuwenden, dass Geschäftsleiter auch sein kann, wer einen Hauptberuf in der Urlaubs- und Abfertigungskasse ausübt oder - unbeschadet eines anderen Hauptberufes - eine Funktion in einem Verwaltungsorgan der Urlaubs- und Abfertigungskasse innehat.
+
+## § 33c
+<!-- {"label":"§ 33c","id":"NOR40040304","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+**Wirkungsbereich**
+§ 33c. (1) Arbeitgeber, die Betriebe (Unternehmungen) gemäß § 2 Abs. 2 betreiben und Arbeitnehmer gemäß § 1 beschäftigen, für die hinsichtlich des Abfertigungsanspruchs gemäß § 33a das BMVG anzuwenden ist, sind verpflichtet, für diese Arbeitnehmer jedenfalls der Mitarbeitervorsorgekasse nach § 33b beizutreten; §§ 9, 10 und 12 BMVG kommen nicht zur Anwendung; § 11 BMVG ist mit der Maßgabe anzuwenden, dass an die Stelle des Beitrittsvertrages eine Information der Mitarbeitervorsorgekasse für diese Arbeitgeber tritt, die die in § 11 Abs. 2 Z 2 sowie 4 bis 6 festgelegten Punkte beinhaltet.
+(2) Der Mitarbeitervorsorgekasse nach § 33b können auch andere Arbeitgeber bzw. die in Abs. 1 genannten Arbeitgeber bezüglich anderer Arbeitnehmergruppen beitreten, wobei die entsprechenden Bestimmungen des BMVG anzuwenden sind.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40040305","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
 
@@ -544,6 +572,12 @@ automationsunterstützt geführte Grundbuch und in das zentrale Gewerberegister 
 
 **Weitergeltung von Vereinbarungen**
 § 36. Den Bestimmungen dieses Bundesgesetzes unterliegen auch Arbeitnehmer in Betrieben (Unternehmungen), auf die vor dem Inkrafttreten dieses Bundesgesetzes das Bauarbeiter-Urlaubsgesetz 1957 auf Grund von Vereinbarungen angewendet wurde, obwohl der Betrieb (Unternehmung) der Art nach nicht unter den Geltungsbereich dieses Bundesgesetzes fällt.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40040309","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+**Verweisungen**
+§ 38. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40040310","since":"1973-01-01"} -->
