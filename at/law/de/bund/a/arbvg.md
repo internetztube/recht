@@ -12,6 +12,19 @@ language_status: "official"
 
 # Arbeitsverfassungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12096969","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
+
+I. TEIL
+Kollektive Rechtsgestaltung
+Geltungsbereich
+§ 1. (1) Die Bestimmungen des I. Teiles gelten - soweit im folgenden nicht anderes bestimmt ist - für Arbeitsverhältnisse aller Art, die auf einem privatrechtlichen Vertrag beruhen.
+(2) Ausgenommen von den Bestimmungen des 1. bis 4. Hauptstückes sind
+- 1. Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter, auf die Abschnitt 3 des Art. I des Landarbeitsgesetzes, BGBl. Nr. 140/1948, Anwendung findet;
+- 2. Arbeitsverhältnisse, die dem Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, unterliegen;
+- 3. Arbeitsverhältnisse zum Bund, zu den Ländern, Gemeindeverbänden und Gemeinen sowie zu den von diesen Gebietskörperschaften verwalteten Betrieben, Unternehmungen, Anstalten, Stiftungen und Fonds, für die auf Grund eines Gesetzes Vorschriften Anwendung finden, die den wesentlichen Inhalt des Arbeitsvertrages zwingend festlegen.
+(3) Die Bestimmungen des 5. Hauptstückes gelten nur für Betriebe, die den Bestimmungen des II. Teiles unterliegen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096970","since":"1974-07-01"} -->
 
@@ -133,6 +146,22 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 § 30. (1) Betriebsvereinbarungen sind vom Betriebsinhaber oder vom Betriebsrat im Betrieb aufzulegen oder an sichtbarer für alle Arbeitnehmer zugänglicher Stelle anzuschlagen.
 (2) Enthält die Betriebsvereinbarung keine Bestimmung über ihren Wirksamkeitsbeginn, so tritt ihre Wirkung mit dem auf den Tag der Unterzeichnung folgenden Tag ein.
 (3) Nach Wirksamwerden der Betriebsvereinbarung ist vom Betriebsinhaber den für den Betrieb zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer je eine Ausfertigung der Betriebsvereinbarung zu übermitteln.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12097001","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
+
+II. TEIL
+Betriebsverfassung
+1. HAUPTSTÜCK
+ALLGEMEINE BESTIMMUNGEN
+Geltungsbereich
+§ 33. (1) Die Bestimmungen des II. Teiles gelten für Betriebe aller Art. (2) Unter die Bestimmungen des II. Teiles fallen nicht
+- 1. die Betriebe der Land- und Forstwirtschaft, sofern sie nicht Betriebe des Bundes, der Länder, der Gemeindeverbände oder der Gemeinden sind;
+- 2. die Behörden, Ämter und sonstigen Verwaltungsstellen des Bundes, der Länder, Gemeindeverbände und Gemeinden;
+- 3. die Post- und Telegraphenverwaltung, der Wirtschaftskörper Österreichische Bundesbahnen und Eisenbahnen im Sinne des § 1 I
+Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszweigen (Kraftfahr-, Schiffahrts-, Straßenbahnlinien und Seilbahnen);
+- 4. die öffentlichen Unterrichts- und Erziehungsanstalten, sofern für sie die Bestimmungen des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, gelten;
+- 5. die privaten Haushalte.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12097005","since":"1974-07-01"} -->
@@ -303,6 +332,12 @@ Autonome Geschäftsordnung
 - 4. Beschlußfassung über die Enthebung des Zentralbetriebsrates;
 - 5. Beschlußfassung über die Fortsetzung der Tätigkeitsdauer des Zentralbetriebsrates (§ 82 Abs. 4).
 
+## § 83
+<!-- {"label":"§ 83","id":"NOR12097053","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
+
+**Geschäftsführung**
+§ 83. Auf die Geschäftsführung des Zentralbetriebsrates sind die Vorschriften der §§ 66 Abs. 1 bis 4, 6 und 8, 67, 68, 69 Abs. 1 bis 3 und 5, 70 Z 1 und 4 und 71 sinngemäß anzuwenden. Die Errichtung geschäftsführender Ausschüsse durch Geschäftsordnung (§ 69 Abs. 4) ist nicht zulässig.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12097054","since":"1974-07-01"} -->
 
@@ -421,6 +456,21 @@ Staatliche Wirtschaftskommission
 (3) Der Arbeitnehmer behält in Kalenderjahren, in die Zeiten einer Bildungsfreistellung gemäß Abs. 1 fallen, den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1972, BGBl. Nr. 440/1972, in dem Ausmaß, das dem um die Dauer der Bildungsfreistellung verkürzten Kalenderjahr entspricht.
 (4) Soweit sich Ansprüche eines Arbeitnehmers nach der Dauer der Dienstzeit richten, sind Zeiten einer Bildungsfreistellung gemäß Abs. 1, während der das Arbeitsverhältnis bestanden hat, auf die Dauer der Dienstzeit anzurechnen.
 
+## § 129
+<!-- {"label":"§ 129","id":"NOR12097104","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
+
+Aufgaben und Befugnisse des Jugendvertrauensrates
+§ 129. (1) Der Jugendvertrauensrat ist berufen, die wirtschaftlichen, sozialen, gesundheitlichen und kulturellen Interessen der jugendlichen Arbeitnehmer des Betriebes wahrzunehmen. Besteht im Betrieb ein Betriebsrat, so hat der Jugendvertrauensrat, sofern Abs. 3 nicht anderes bestimmt, seine Aufgaben im Einvernehmen mit dem Betriebsrat wahrzunehmen. § 39 ist sinngemäß anzuwenden.
+(2) In Erfüllung dieser Aufgabe hat der Jugendvertrauensrat den Betriebsrat zu beraten und zu unterstützen, der seinerseits verpflichtet ist, dem Jugendvertrauensrat bei der Wahrnehmung der besonderen Belange der jugendlichen Arbeitnehmer beizustehen.
+(3) In Wahrnehmung der Interessen der jugendlichen Arbeitnehmer ist der Jugendvertrauensrat insbesondere berufen:
+- 1. Bei allen Angelegenheiten, die die Interessen der jugendlichen Arbeitnehmer des Betriebes betreffen, beim Betriebsrat und, sofern ein solcher nicht besteht, beim Betriebsinhaber entsprechende Maßnahmen zu beantragen und auf die Beseitigung von Mängeln hinzuwirken;
+- 2. darüber zu wachen, daß die Vorschriften, die für das Arbeitsverhältnis jugendlicher Arbeitnehmer gelten, eingehalten werden, und über wahrgenommene Mängel dem Betriebsrat, dem Betriebsinhaber und erforderlichenfalls den zum Schutz jugendlicher Arbeitnehmer eingerichteten Stellen Mitteilung zu machen und auf Beseitigung dieser Mängel hinzuwirken;
+- 3. an den Unterweisungen gemäß § 24 des Bundesgesetzes über die Beschäftigung von Kindern und Jugendlichen, BGBl. Nr. 146/1948, durch ein Mitglied teilzunehmen;
+- 4. Vorschläge in Fragen der Berufsausbildung und der beruflichen Weiterbildung jugendlicher Arbeitnehmer zu erstatten;
+- 5. an den Beratungen zwischen Betriebsrat (Betriebsausschuß) und Betriebsinhaber (§§ 92, 94 Abs. 2 letzter Satz und Abs. 4, 109 Abs. 1) durch ein Mitglied teilzunehmen;
+- 6. an den Sitzungen des Betriebsrates (Betriebsausschusses) mit beratender Stimme teilzunehmen (§ 128 Abs. 4 und 5).
+(4) Der Betriebsrat und der Betriebsinhaber sind verpflichtet, dem Jugendvertrauensrat die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen.
+
 ## § 131
 <!-- {"label":"§ 131","id":"NOR12097106","since":"1974-07-01"} -->
 
@@ -442,6 +492,16 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 (4) Senderanlagen von Unternehmen des Rundfunk- und Fernsehrundfunkverkehrs gelten nicht als Betriebe im Sinne des § 34 Abs. 1. § 35 ist auf sie nicht anzuwenden.
 (5) Beschäftigt ein Schiffahrts- oder Flugunternehmen dauernd mindestens fünf Arbeitnehmer ganz oder überwiegend im Schiffs- oder Flugdienst, so kann für diese Arbeitnehmergruppe ein eigener Betriebsrat gewählt werden. In diesem Falle sind innerhalb dieser Gruppe die Bestimmungen über getrennte Betriebsräte der Arbeiter und der Angestellten nicht anzuwenden. In Betrieben, in denen ein Betriebsrat für die im Schiffs- und Flugdienst beschäftigten Arbeitnehmer besteht, bildet er mit den sonst im Betrieb bestehenden Betriebsräten den Betriebsausschuß; die §§ 76 und 77 sind sinngemäß anzuwenden.
 
+## § 134a
+<!-- {"label":"§ 134a","id":"NOR12097117","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
+
+**Land- und forstwirtschaftliche Betriebe des Bundes, der Länder, der Gemeindeverbände und der Gemeinden**
+§ 134a. (1) Auf land- und forstwirtschaftliche Betriebe des Bundes, der Länder, der Gemeindeverbände und der Gemeinden sind die Bestimmungen des II. Teiles dieses Bundesgesetzes anzuwenden, soweit im folgenden nicht anderes bestimmt wird.
+(2) § 35 Abs. 1 findet mit der Maßgabe Anwendung, daß Arbeitsstätten, in denen dauernd mehr als 10 Arbeitnehmer beschäftigt sind, einem selbständigen Betrieb gleichgestellt werden können.
+(3) § 85 Abs. 1 findet mit der Maßgabe Anwendung, daß die Zentralbetriebsratsumlage höchstens 30 Prozent der Betriebsratsumlage betragen darf.
+(4) § 97 Abs. 3 findet mit der Maßgabe Anwendung, daß die Bestimmung des § 97 Abs. 1 Z 7 in Betrieben, in denen dauernd nicht mehr als 35 Arbeitnehmer beschäftigt werden, nicht anzuwenden ist.
+(5) Sind die Betriebe eines land- und forstwirtschaftlichen Unternehmens des Bundes auf mehrere Bundesländer verteilt, so findet § 117 Abs. 3 mit der Maßgabe Anwendung, daß für jedes Bundesland, in dem die Zahl der in den Betrieben dieses Unternehmens beschäftigten Arbeitnehmer 400 übersteigt, auf Antrag des Zentralbetriebsrates ein Mitglied desselben oder ein Betriebsratsmitglied aus einem dieser Betriebe unter Fortzahlung des Entgelts von der Arbeitsleistung freizustellen ist.
+
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12097144","since":"1974-07-01"} -->
 
@@ -461,6 +521,13 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 - 6. das Jugendvertrauensrätegesetz, BGBl. Nr. 287/1972;
 in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung ihre Wirksamkeit.
 (2) Soweit in anderen Bundesgesetzen auf die durch dieses Bundesgesetz aufgehobenen Vorschriften verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12097148","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
+
+**Weitergelten von Gesetzen**
+§ 163. (1) Für Dienststellen im Sinne des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, die bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes unter den Geltungsbereich des Artikels III des Kollektivvertragsgesetzes, BGBl. Nr. 76/1947, fallen, bleibt dieser weiter in Kraft.
+(2) Für nicht land- und forstwirtschaftliche Betriebe, die von einer Gemeinde unmittelbar geführt werden (Regiebetriebe), bleibt das Betriebsrätegesetz, BGBl. Nr. 97/1947, bis zum 30. Juni 1976 in Kraft. Bis zu diesem Zeitpunkt sind die Bestimmungen des II. Teiles auf solche Betriebe nicht anzuwenden.
 
 ## § 164
 <!-- {"label":"§ 164","id":"NOR12097149","since":"1974-07-01"} -->
