@@ -2337,6 +2337,12 @@ Von den begünstigten letzten Anordnungen.
 
 § 617. Die von einem Erblasser seinem Kinde zur Zeit, da es noch keine Nachkommenschaft hatte, gemachte Substitution erlischt, wenn dasselbe erbfähige Nachkommen hinterlassen hat.
 
+## § 646
+<!-- {"label":"§ 646","id":"NOR12018371","since":"1938-10-01"} -->
+
+**Unterschied eines Fideicommisses von Stiftungen.**
+§ 646. Von den Substitutionen unterscheiden sich die Stiftungen, wodurch die Einkünfte von Capitalien, Grundstücken oder Rechten zu gemeinnützigen Anstalten, als: für geistliche Pfründen, Schulen, Kranken- oder Armenhäuser, oder, zum Unterhalte gewisser Personen auf alle folgende Zeiten bestimmt werden. Die Vorschriften über Stiftungen sind in den politischen Verordnungen enthalten.
+
 ## § 647
 <!-- {"label":"§ 647","id":"NOR12018372","since":"1812-01-01"} -->
 
