@@ -199,6 +199,35 @@ Versetzung
 
 § 35. Für Beamte, die im Bezug der Trennungsgebühr stehen, findet § 24 sinngemäß Anwendung.
 
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR12096237","since":"1971-04-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+**ABSCHNITT VIIa**
+**Auslandsversetzungen**
+§35a. Bei Versetzungen vom Inland in das Ausland, vom Ausland in das Inland oder im Ausland sind, soweit in diesem Abschnitt nicht etwas anderes bestimmt ist, die Bestimmungen des Abschnittes VII mit Ausnahme des §35 anzuwenden.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR12096238","since":"1971-04-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+§35b. (1) Der Reisekostenersatz nach §29 Abs.1 lit.b gebührt außerdem
+- a) für ein Kind, für das der Beamte nicht mehr Anspruch auf einen Steigerungsbetrag nach §4 des Gehaltsgesetzes1956 hat, vorausgesetzt, daß der Beamte anläßlich der Versetzung in den bisherigen Dienstort den Reisekostenersatz für dieses Kind erhalten hat und das Kind in den Dienstort (Wohnort) des Beamten übersiedelt;
+- b) für die Ehefrau auch dann, wenn sich der Beamte erst nach der Versetzung an seinen Dienstort verehelicht hat und die Ehefrau in den Dienstort des Beamten übersiedelt ist.
+(2) Der Zuschuß zum Reisekostenersatz gemäß §29 Abs.2 ist von der Reisezulage für das Land zu bemessen, in dem der künftige Dienstort des Beamten liegt.
+
+## § 35c
+<!-- {"label":"§ 35c","id":"NOR12096265","since":"1971-04-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+§35c. (1) Wenn außerordentliche Ereignisse im Aufenthaltsland es erfordern, daß die Familienmitglieder des Beamten den Dienstort (Wohnort) verlassen, gebührt dem Beamten für die Familienmitglieder der Reisekostenersatz gemäß §29 Abs.1 lit.b und der Ersatz der Kosten für die Beförderung des Reisegepäcks gemäß §12 vom Dienstort (Wohnort) an den für den zeitweiligen Aufenthalt in Betracht kommenden Ort und zurück, höchstens aber im Ausmaß der Kosten, die entstehen würden, wenn die Familienmitglieder an den letzten Dienstort (Wohnort) im Inland reisen würden.
+(2) Wird der Beamte, dessen Familienmitglieder den Dienstort (Wohnort) verlassen mußten, vor Antritt der Rückreise der Familienmitglieder an einen anderen Dienstort versetzt, so tritt an die Stelle des Kostenersatzes nach Abs.1 der Reisekostenersatz nach §29 Abs.1 lit.b für die Strecke vom Aufenthaltsort der Familienmitglieder an den neuen Dienstort.
+(3) Hält sich ein Kind eines Beamten, der seinen Dienstort im Ausland hat und dem für dieses Kind gemäß §4 des Gehaltsgesetzes1956 ein Steigerungsbetrag gebührt, aus Gründen der Erziehung, Ausbildung, einer Krankheit oder eines Gebrechens im Inland auf, so gebührt dem Beamten für den Besuch des Kindes oder für die Reise des Kindes zum Beamten einmal in jedem Kalenderjahr eine Entschädigung. Die Entschädigung umfaßt den Ersatz der tatsächlichen Reisekosten, höchstens jedoch der billigsten Flugklasse auf der kürzesten Strecke zwischen dem gewöhnlichen Aufenthaltsort des Kindes und dem Dienstort des Beamten.
+(4) Der Anspruch auf die Entschädigung nach Abs.3 entfällt für das Kalenderjahr, in dem der Beamte einen Heimaturlaub antritt.
+
+## § 35e
+<!-- {"label":"§ 35e","id":"NOR12096239","since":"1971-04-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+§35e. (1) Die Umzugsvergütung beträgt in den Fällen des §32 Abs.2 lit.a 30vH, in den Fällen des §32 Abs.2 lit.b 80vH und in den Fällen des §32 Abs.2 lit.c und d 100vH des Monatsbezuges zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956), der für den Monat gebührt, in dem die Übersiedlung stattfindet.
+(2) §32 Abs.3 ist mit der Abweichung anzuwenden, daß an die Stelle des Hundertsatzes von 20vH der Hundertsatz 40vH tritt und daß vom Monatsbezug zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956) auszugehen ist.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12093291","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
