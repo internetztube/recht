@@ -589,13 +589,6 @@ Auf die in Gemäßheit dieses Gesetzes errichteten Erwerbs- und Wirthschaftsgeno
 **§. 92.**
 Wenn eine Genossenschaft Unternehmungen betreiben will, zu welchen eine staatliche Bewilligung (Concession) gesetzlich erforderlich ist, bleibt sie zur Erwirkung dieser Bewilligung nach den bestehenden Vorschriften verpflichtet.
 
-## § 93
-<!-- {"label":"§ 93","id":"NOR12019956","since":"1989-08-01"} -->
-
-§. 93.
-(1) Die staatliche Bewilligung ist insbesondere zur Ausgabe von Pfandbriefen, von Schuldverschreibungen, die auf Inhaber lauten, und von verzinslichen Casseanweisungen, sowie zum Betriebe von Versicherungsgeschäften erforderlich.
-(2) Die Bewilligung zu diesen Unternehmungen wird vom Ministerium des Inneren im Einvernehmen mit den anderen betheiligten Ministerien ertheilt.
-
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12019957","since":"1873-07-01"} -->
 
