@@ -559,6 +559,12 @@ Kategorie D 14 Jahre;
 **Radargeräte**
 § 13.09. Es dürfen nur für die Schiffahrt auf dem Bodensee geeignete, von der Behörde zugelassene Radargeräte verwendet werden.
 
+## § 1311
+<!-- {"label":"§ 1311","id":"NOR40057138","since":"1992-01-01","amended_by":"BGBl. Nr. 538/1991"} -->
+
+**Motoren und Gemischschmierung**
+§ 13.11. Motoren mit Gemischschmierung dürfen nur dann verwendet werden, wenn der Kraftstoff nicht mehr als 2% Öl enthält (Mischungsverhältnis 1 : 50).
+
 ## § 1312
 <!-- {"label":"§ 1312","id":"NOR40057140","since":"1976-04-01"} -->
 
