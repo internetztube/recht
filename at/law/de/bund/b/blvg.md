@@ -295,10 +295,10 @@ Mitverwendung an einer Schule im Ausland
 (5) Die Beschäftigung von Lehrern in der Betreuung der individuellen Lernzeit und in der Betreuung der Freizeit im Betreuungsteil ganztägiger Schulformen ist ausgenommen die vertretungsweise Betreuung nur mit Zustimmung des Lehrers zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40035089","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40043127","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Übergangs- und Schlußbestimmungen
-§ 13. (1) An mittleren und höheren Schulen können für Lehrer, die mit der Implementierung der Software-Komponenten, die für die Vollziehung des Dienst- und Besoldungsrechtes der Lehrer erforderlich sind, an den Schulen betraut sind, in den Unterrichtsjahren 2001/2002 und 2002/2003 je Schule in die Lehrverpflichtung eingerechnet werden:
+§ 13. (1) An mittleren und höheren Schulen können für Lehrer, die mit der Implementierung der Software-Komponenten, die für die Vollziehung des Dienst- und Besoldungsrechtes der Lehrer erforderlich sind, an den Schulen betraut sind, in den Unterrichtsjahren 2003/2004 und 2004/2005 je Schule in die Lehrverpflichtung eingerechnet werden:
 - 1. bis zu einer Wochenstunde der Lehrverpflichtungsgruppe II bei bis zu zehn Klassen,
 - 2. bis zu zwei Wochenstunden der Lehrverpflichtungsgruppe II bei elf bis 19 Klassen,
 - 3. bis zu drei Wochenstunden der Lehrverpflichtungsgruppe II ab 20 Klassen.
