@@ -12,6 +12,21 @@ language_status: "official"
 
 # Zuweisung der NÖ Umland-Bezirksgerichte Wiens zu NÖ Gerichtshöfen
 
+## Art. 10 § 1
+<!-- {"label":"Art. 10 § 1","id":"NOR12014349","since":"1997-01-01"} -->
+
+**Artikel X**
+**Zuweisung der niederösterreichischen Umland-Bezirksgerichte Wiens zu niederösterreichischen Gerichtshöfen**
+§ 1. Die Sprengel der nachstehenden Gerichtshöfe erster Instanz umfassen überdies die Sprengel folgender Bezirksgerichte:
+- 1. der des Landesgerichts Sankt Pölten denjenigen des Bezirksgerichts Purkersdorf;
+- 2. der des Landesgerichts Korneuburg diejenigen der Bezirksgerichte Bruck an der Leitha, Groß-Enzersdorf, Hainburg an der Donau, Klosterneuburg und Schwechat;
+- 3. der des Landesgerichts Wiener Neustadt denjenigen des Bezirksgerichts Mödling.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR12014350","since":"1997-01-01"} -->
+
+§ 2. Die bisherigen sachlichen und örtlichen Zuständigkeiten des Landesgerichts für Zivilrechtssachen Wien, des Arbeits- und Sozialgerichts Wien, des Handelsgerichts Wien, des Landesgerichts für Strafsachen Wien und des Jugendgerichtshofs Wien für die in § 1 genannten Bezirksgerichtssprengel werden aufgehoben.
+
 ## Art. 11 § 1
 <!-- {"label":"Art. 11 § 1","id":"NOR12014351","since":"1993-02-12"} -->
 
