@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40027187","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40034077","since":"2002-08-07","amended_by":"BGBl. I Nr. 114/2002"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -2376,6 +2376,14 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) Die im § 1 Abs. 1 Z 17 bezeichneten Personen sind bis zum Ablauf des 31. Dezember 2004 von der Kranken- und Unfallversicherung nach diesem Bundesgesetz ausgenommen, wenn das ihnen aus einem oder mehreren Dienstverhältnissen (Funktionen) im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 Z 2 ASVG genannten Betrag nicht übersteigt.
 (3) Als ausdrücklich verlangte Barzahlungen im Sinne des § 45 Abs. 5 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2002 gelten auch Barzahlungen von Leistungen, die bereits vor dem 1. Jänner 2002 im Wege der Barzahlung erbracht wurden und nach diesem Zeitpunkt weiter zu erbringen sind.
 (4) Durch die Erstellung eines Psychotherapiekonzeptes nach § 597 Abs. 5 ASVG wird die Gültigkeit bereits bestehender Verträge über die Erbringung psychotherapeutischer Leistungen nicht berührt.
+
+## § 205
+<!-- {"label":"§ 205","id":"NOR40034096","since":"2002-08-21","amended_by":"BGBl. I Nr. 144/2002"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 144/2002 (30. Novelle)**
+§ 205. Es treten in Kraft:
+- 1. mit 1. September 2002 die §§ 7 Abs. 3, 20b Abs. 2, 26 Abs. 4, 56 Abs. 3 Z 1, 93 Abs. 3c und Abs. 4, 132 Abs. 2, 133 Abs. 4, 152 Abs. 1 und 2 sowie 200 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2002;
+- 2. mit 1. Jänner 2004 die §§ 1 Abs. 1 Z 18 und 21 sowie Abs. 2, 5 Abs. 1 Z 1, 6 Abs. 1 Z 1, 13 Abs. 1 Z 7, 19 Abs. 1 Z 7, 26 Abs. 1 Z 4, Überschrift zu Abschnitt VI im Ersten Teil, 30a Einleitung, Überschrift zum 3. Unterabschnitt im Abschnitt II des Zweiten Teils, 84, 93 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2002.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
