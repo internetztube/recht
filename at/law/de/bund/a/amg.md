@@ -887,7 +887,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (2) Abs. 1 gilt sinngemäß für klinische Prüfungen von Arzneimitteln, die dazu bestimmt sind, den Eintritt einer Schwangerschaft zu ermöglichen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12137138","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
+<!-- {"label":"§ 45","id":"NOR12142279","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 § 45. (1) Die klinische Prüfung eines Arzneimittels darf an Wehrpflichtigen, die einen Präsenzdienst leisten, nicht durchgeführt werden.
 (2) Die klinische Prüfung eines Arzneimittels darf an Personen, die auf gerichtliche oder behördliche Anordnung angehalten oder gemäß dem Unterbringungsgesetz untergebracht sind oder für die ein Sachwalter bestellt ist, nicht durchgeführt werden, es sei denn, es sind die Voraussetzungen des § 43 gegeben.
@@ -1467,13 +1467,13 @@ außer Kraft.
 (3) Mit dem Inkrafttreten der Verordnung gemäß § 62a Abs. 1 tritt die Apothekenbetriebsordnung, BGBl. II Nr. 171/1934, in der Fassung der Verordnungen BGBl. Nr. 24/1936, dRGBl. I S 1611/1938, dRGBl. I S 47/1941 und BGBl. Nr. 240/1991 außer Kraft.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12133260","since":"1984-04-01"} -->
+<!-- {"label":"§ 87","id":"NOR12141061","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
 § 87. Durch dieses Bundesgesetz werden nicht berührt:
 - 1. das Apothekengesetz, RGBl. Nr. 5/1907,
 - 2. das Arzneibuchgesetz, BGBl. Nr. 195/1980,
 - 3. das Rezeptpflichtgesetz, BGBl. Nr. 413/1972,
-- 4. das Suchtgiftgesetz, BGBl. Nr. 234/1951,
+- 4. das Suchtmittelgesetz, BGBl. I Nr. 112/1997,
 - 5. das Giftgesetz, BGBl. Nr. 235/1951,
 - 6. das Strahlenschutzgesetz, BGBl. Nr. 227/1969,
 - 7. das Arzneiwareneinfuhrgesetz, BGBl. Nr. 179/1970,
