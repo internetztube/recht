@@ -49,11 +49,11 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (8) Personen, die sowohl im Bundesgebiet als auch im Ausland einen Wohnsitz haben, haben nur dann Anspruch auf Familienbeihilfe, wenn sie den Mittelpunkt ihrer Lebensinteressen im Bundesgebiet haben und sich die Kinder ständig im Bundesgebiet aufhalten. Eine Person hat den Mittelpunkt ihrer Lebensinteressen in dem Staat, zu dem sie die engeren persönlichen und wirtschaftlichen Beziehungen hat.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12095362","since":"1992-01-01","amended_by":"BGBl. Nr. 367/1991"} -->
+<!-- {"label":"§ 2a","id":"NOR12095458","since":"1995-07-01","amended_by":"BGBl. Nr. 367/1991"} -->
 
 § 2a. (1) Gehört ein Kind zum gemeinsamen Haushalt der Eltern, so geht der Anspruch des Elternteiles, der den Haushalt überwiegend führt, dem Anspruch des anderen Elternteiles vor. Bis zum Nachweis des Gegenteils wird vermutet, daß die Mutter den Haushalt überwiegend führt.
 (2) In den Fällen des Abs. 1 kann der Elternteil, der einen vorrangigen Anspruch hat, zugunsten des anderen Elternteiles verzichten. Der Verzicht kann auch rückwirkend abgegeben werden, allerdings nur für Zeiträume, für die die Familienbeihilfe noch nicht bezogen wurde. Der Verzicht kann widerrufen werden.
-(3) Gehört ein Kind zum gemeinsamen Haushalt der Eltern und erfüllt der Elternteil, der die Familienbeihilfe bis 31. Dezember 1991 bezogen hat, nicht die Voraussetzungen des Abs. 1, so wird vermutet, daß der vorrangig anspruchsberechtigte Elternteil zugunsten jenes Elternteiles, der die Familienbeihilfe bezieht, verzichtet hat. Die Antragstellung des nach Abs. 1 vorrangig anspruchsberechtigten Elternteiles gilt als Widerruf des Verzichtes.
+(Anm.: Abs. 3 aufgehoben durch § 50a Abs. 7 idF BGBl. Nr. 511/1994)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095363","since":"1992-01-01","amended_by":"BGBl. Nr. 367/1991"} -->
