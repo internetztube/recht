@@ -76,15 +76,15 @@ im Werkverkehr und in allen sonstigen Fällen den Beförderer.
 § 8. Die Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes obliegt dem Landeshauptmann.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12152654","since":"1991-02-22"} -->
+<!-- {"label":"§ 9","id":"NOR40031656","since":"2002-06-26","amended_by":"BGBl. I Nr. 95/2002"} -->
 
-Strafbestimmung
+**Strafbestimmung**
 § 9. Wer
 - 1. eine diesem Bundesgesetz unterliegende Beförderung ohne Bescheinigung (§ 4 Abs. 1, § 6 Abs. 2) vornimmt,
 - 2. bei Straßenfahrzeugen weder die Bescheinigung noch eine Fotokopie derselben im Fahrzeug mitführt oder auf Verlangen dem mit der Kontrolle beauftragten Organ vorzeigt, noch ein in Anlage 1 Anhang 3 ATP abgebildetes Zulassungsschild an dem Beförderungsmittel angebracht hat,
 - 3. für die Beförderung der in den Anlagen 2 und 3 ATP bezeichneten leicht verderblichen Lebensmittel andere als die in Art. 1 ATP genannten Beförderungsmittel verwendet, sofern dies nicht auf Grund der zu erwartenden Temperaturen für die Aufrechterhaltung der in den Anlagen 2 und 3 festgesetzten Temperaturbedingungen offensichtlich überflüssig ist,
 - 4. die in den Anlagen 2 und 3 ATP festgesetzten Temperaturbedingungen nicht einhält,
-begeht, sofern nicht eine gerichtlich strafbare Handlung vorliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 60 000 S zu bestrafen.
+begeht, sofern nicht eine gerichtlich strafbare Handlung vorliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 4 360 Euro zu bestrafen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12152655","since":"1991-02-22"} -->
