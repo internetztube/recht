@@ -69,7 +69,7 @@ language_status: "official"
 <!-- {"label":"Art. 2 § 7","id":"NOR12079041","since":"1994-01-01"} -->
 
 **Aufzeichnungen der Unternehmen**
-§ 7. (1) (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
+§ 7. (1) Unternehmen haben über die Daten, die sie auf Grund einer Verordnung nach diesem Bundesgesetz zu melden haben, übersichtliche und leicht überprüfbare Aufzeichnungen zu führen und gehörig legitimierten Organen der mit der Vollziehung dieses Bundesgesetzes betrauten Behörden während der Geschäftszeit die Einsichtnahme in diese Aufzeichnungen zu gewähren. Die Aufzeichnungen müssen vollständig sein und der Wahrheit entsprechen. Der Bundesminister für wirtschaftliche Angelegenheiten kann Inhalt und Form dieser Aufzeichnungen durch Verordnung näher regeln, soweit dies zur Durchführung dieses Bundesgesetzes erforderlich ist.
 (2) Soweit dies zur Erfüllung der Verpflichtungen der Republik Österreich auf Grund des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) erforderlich ist, sind die Unternehmen zur Auskunft an die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden verpflichtet.
 
 ## Art. 2 § 8
@@ -91,8 +91,8 @@ language_status: "official"
 **Strafbestimmungen**
 § 10. Wer
 - 1. einer auf Grund des § 1 Abs. 2, des § 2 Abs. 2 oder des § 7 Abs. 1 erlassenen Verordnung,
-- 2. (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
-- 3. (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
+- 2. den Bestimmungen des § 7 Abs. 1 über die Pflicht zur Führung von Aufzeichnungen und zur Gewährung der Einsichtnahme in diese oder
+- 3. der Auskunftspflicht gemäß § 7 Abs. 2
 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 Schilling, im Wiederholungsfall mit Geldstrafe bis zu 100 000 Schilling zu bestrafen.
 
 ## Art. 2 § 11
