@@ -123,7 +123,7 @@ BWG;
 (2) Der Bundesminister für Finanzen kann auf Antrag einer Bausparkasse im Einzelfall von der Pflicht zur Bildung einer getrennten Zuteilungsmasse absehen, wenn dadurch die Interessen der Bausparer nicht beeinträchtigt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12056104","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
+<!-- {"label":"§ 10","id":"NOR12056908","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
 
 **Sicherstellung der Darlehen**
 § 10. (1) Bauspardarlehen, Garantien gemäß § 2 Abs. 1 Z 5 und Zwischendarlehen, soweit diese nicht durch Abtretung von Rechten aus Bausparverträgen besichert werden, sowie Forderungen aus sonstigen Gelddarlehen gemäß § 2 Abs. 1 Z 2 lit. b sind durch Einverleibung eines Pfandrechtes auf einer Liegenschaft zu sichern. Die Beleihung darf höchstens 80 vH des Verkehrswertes betragen.
@@ -135,7 +135,7 @@ BWG;
 - 4. Haftungsübernahme durch eine der unter Z 3 genannten Körperschaften,
 - 5. Abtretung von Ansprüchen aus Lebensversicherungen bis zu 80 vH des Rückkaufwertes gegenüber einem zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen eines Mitgliedstaates;
 - 6. Haftungsübernahme durch eine Gemeinde,
-- 7. Abtretung von Ansprüchen gemäß § 17 Wohnungsgemeinnützigkeitsgesetz, BGBl. Nr. 319/1979, oder vergleichbarer Ansprüche von Miet- oder sonstigen Nutzungsberechtigten auf Rückzahlung von Beträgen, die zur Finanzierung des Bauvorhabens geleistet wurden,
+- 7. Abtretung von Ansprüchen gemäß § 17 Wohnungsgemeinnützigkeitsgesetz, BGBl. Nr. 139/1979, oder vergleichbarer Ansprüche von Miet- oder sonstigen Nutzungsberechtigten auf Rückzahlung von Beträgen, die zur Finanzierung des Bauvorhabens geleistet wurden,
 - 8. Abtretung und Halten von Pfandrechten auf Liegenschaften gemäß § 1422 ABGB durch Kreditinstitute eines Mitgliedstaates (§ 2 Z 5 BWG),
 - 9. Abtretung von Baurechten und Rechten an Bauwerken, die nicht im Eigentum des Grundeigentümers stehen (Superädifikate), soweit diese Rechte im Inland gelegene Grundstücke betreffen.
 (4) Von einer Besicherung durch Pfandrechte oder Ersatzsicherheiten kann abgesehen werden,
