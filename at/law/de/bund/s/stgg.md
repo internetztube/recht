@@ -86,6 +86,11 @@ Niemand kann zu einer kirchlichen Handlung oder zur Theilnahme an einer kirchlic
 
 Artikel 15. Jede gesetzlich anerkannte Kirche und Religionsgesellschaft hat das Recht der gemeinsamen öffentlichen Religionsübung, ordnet und verwaltet ihre inneren Angelegenheiten selbständig, bleibt im Besitze und Genusse ihrer für Cultus-, Unterrichts- und Wohlthätigkeitszwecke bestimmten Anstalten, Stiftungen und Fonde, ist aber, wie jede Gesellschaft, den allgemeinen Staatsgesetzen unterworfen.
 
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR12000860","since":"1920-07-16"} -->
+
+Artikel 16. Den Anhängern eines gesetzlich nicht anerkannten Religionsbekenntnisses ist die häusliche Religionsübung gestattet, in soferne dieselbe weder rechtswidrig, noch sittenverletzend ist.
+
 ## Art. 17
 <!-- {"label":"Art. 17","id":"NOR12000056","since":"1867-12-23"} -->
 
