@@ -69,6 +69,11 @@ language_status: "official"
 § 8. Das zuständige Bundesministerium (§ 1 Abs. 1) kann die Tätigkeit der öffentlichen Verwalter jederzeit überprüfen oder durch ihm geeignet erscheinende Personen oder Körperschaften überprüfen lassen.
 (BGBl. Nr. 24/1950.)
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12007841","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 9. Auf die öffentlichen Verwalter finden in Ausübung ihrer Tätigkeit die Bestimmungen der §§ 302 bis 313 des Strafgesetzbuches Anwendung.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12004676","since":"1953-08-08"} -->
 
@@ -187,6 +192,12 @@ language_status: "official"
 **Strafbestimmungen.**
 § 27. (1) Zuwiderhandlungen gegen die Bestimmungen dieses Bundesgesetzes oder der auf Grund desselben ergangenen Verordnungen werden, sofern nicht ein nach anderen Gesetzen strenger zu ahndender Tatbestand vorliegt, im Verwaltungsstrafverfahren mit Geldstrafe bis zu 5000 S oder mit Arrest bis zu drei Monaten bestraft.
 (2) Der Gegenwert aus einem nach §§ 10 und 12 dieses Bundesgesetzes nichtigen Rechtsgeschäft kann zugunsten der Republik Österreich für verfallen erklärt werden.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12007842","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 28. Wer als öffentlicher Verwalter oder öffentliche Aufsichtsperson eines Unternehmens Geschäfts- oder Betriebsgeheimnisse, die ihm in dieser Eigenschaft anvertraut oder sonst zugänglich geworden sind, zum Nachteil des Unternehmens unbefugt an andere mitteilt oder dazu benützt, um sich selbst oder einem anderen Vorteile zu verschaffen, wird mit Freiheitsstrafe bis zu zwei Jahren bestraft. Mit dieser Freiheitsstrafe kann auch eine Geldstrafe bis zur Höhe von 300.000 S verbunden werden.
+(BGBl. Nr. 160/1952, Art. II Z. 1.)
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12004693","since":"1953-08-08"} -->
