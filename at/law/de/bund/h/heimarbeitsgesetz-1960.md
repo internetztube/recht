@@ -112,6 +112,17 @@ language_status: "official"
 **Regelung für Zwischenmeister und Mittelspersonen**
 § 19. Auf Zwischenmeister und Mittelspersonen, die unter die Bestimmungen des § 3 oder des § 4 fallen, finden hinsichtlich des Feiertagsentgeltes die Vorschriften des § 18 Anwendung, jedoch kann durch Heimarbeitsgesamtvertrag oder Heimarbeitstarif die Höhe des Zuschlages mit einem anderen Hundertsatz und der Zeitpunkt, in dem der Zuschlag zu leisten ist, abweichend festgesetzt werden.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12094756","since":"1984-01-01","amended_by":"BGBl. Nr. 84/1983"} -->
+
+**Abschnitt 2**
+**Urlaub**
+**Urlaubsanspruch und Urlaubsausmaß**
+§ 20. (1) Der Heimarbeiter erwirbt auf Grund eines ununterbrochenen Beschäftigungsverhältnisses in der Dauer von jeweils mindestens sechs Monaten einen Anspruch auf Urlaub. Bei Ermittlung des Urlaubsanspruches verbleibende Teile von Beschäftigungsmonaten zählen auf den nächsten Urlaubsanspruch.
+(2) Der Zeitraum, der das den Urlaubsanspruch begründende Beschäftigungsverhältnis (Abs. 1) unter Berücksichtigung allfälliger Unterbrechungen im Sinne des § 20a Abs. 1 umfaßt, wird als Urlaubszeitraum bezeichnet. Der Urlaubszeitraum umfaßt nur volle Beschäftigungsmonate. Er beginnt für den ersten Urlaubsanspruch mit der Aufnahme des Beschäftigungsverhältnisses, für jeden folgenden Urlaubsanspruch mit dem Ende des Tages, mit dem der vorhergehende Urlaubszeitraum schließt.
+(3) Das Ausmaß des Urlaubes beträgt für jeden Monat des Beschäftigungsverhältnisses, für den ein Urlaubsanspruch nicht verbraucht wurde, zweieinhalb Werktage; hat das Beschäftigungsverhältnis ununterbrochen mehr als 25 Jahre (300 Monate) gedauert, so erhöht sich das Urlaubsausmaß auf drei Werktage.
+(4) Steht der Heimarbeiter zu mehreren Auftraggebern (Zwischenmeistern, Mittelspersonen) in einem Beschäftigungsverhältnis, so ist der Urlaubsanspruch gegenüber jeder einzelnen dieser Personen gesondert zu beurteilen.
+
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12094757","since":"1977-01-01","amended_by":"BGBl. Nr. 391/1976"} -->
 
@@ -408,6 +419,23 @@ S. 441,
 
 **Vollziehung**
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 24, 39 Abs. 4, 58a, 61 Abs. 2, soweit die Entbindung von der Verschwiegenheitspflicht des Vorsitzenden (Stellvertreters) der Berufungskommission in Frage kommt, der Bundesminister für Justiz, hinsichtlich des § 63 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Verwaltung betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161141","since":"1984-01-01"} -->
+
+**ARTIKEL II**
+**Übergangsbestimmungen**
+**(aus BGBl. Nr. 84/1983, zu § 20 und 22, BGBl. Nr. 105/1961)**
+(1) Das Urlaubsausmaß gemäß Artikel I Z 1 und das Urlaubsentgelt gemäß Artikel I Z 2 gebühren erstmals für jenen Urlaubszeitraum (§ 20 Abs. 2), der im Jahr 1986 beginnt; der Zuschlag gemäß Artikel I Z 3 (§ 26 Abs. 2 zweiter und dritter Satz) gebührt erstmals im Jahr 1986.
+(2) Ab dem Urlaubszeitraum, der im Jahr 1984 beginnt, beträgt das Urlaubsausmaß:
+- 1. zwei Werktage für jeden Monat des Beschäftigungsverhältnisses, für den ein Urlaubsanspruch nicht verbraucht wurde, zusätzlich einem Werktag für jeweils sechs Monate, wobei das Urlaubsentgelt 8,67 vH beträgt;
+- 2. zweieinhalb Werktage für jeden Monat des Beschäftigungsverhältnisses, für den ein Urlaubsanspruch nicht verbraucht wurde, sofern das Beschäftigungsverhältnis ununterbrochen mehr als 20 Jahre (240 Monate), aber noch nicht mehr als 25 Jahre (300 Monate) gedauert hat, wobei das Urlaubsentgelt 10 vH beträgt;
+- 3. zweieinhalb Werktage für jeden Monat des Beschäftigungsverhältnisses, für den ein Urlaubsanspruch nicht verbraucht wurde, zusätzlich einem Werktag für jeweils sechs Monate, sofern das Beschäftigungsverhältnis ununterbrochen mehr als 25 Jahre (300 Monate) gedauert hat, wobei das Urlaubsentgelt 10,67 vH beträgt.
+(3) Ab dem Urlaubszeitraum, der im Jahr 1985 beginnt, beträgt das Urlaubsausmaß:
+- 1. zwei Werktage für jeden Monat des Beschäftigungsverhältnisses, für den ein Urlaubsanspruch nicht verbraucht wurde, zusätzlich einem Urlaubstag für jeweils drei Monate, wobei das Urlaubsentgelt 9,33 vH beträgt;
+- 2. zweieinhalb Werktage für jeden Monat des Beschäftigungsverhältnisses, für den ein Urlaubsanspruch nicht verbraucht wurde, sofern das Beschäftigungsverhältnis ununterbrochen mehr als 20 Jahre (240 Monate), aber noch nicht mehr als 25 Jahre (300 Monate) gedauert hat, wobei das Urlaubsentgelt 10 vH beträgt;
+- 3. zweieinhalb Werktage für jeden Monat des Beschäftigungsverhältnisses, für den ein Urlaubsanspruch nicht verbraucht wurde, zusätzlich einem Urlaubstag für jeweils drei Monate, sofern das Beschäftigungsverhältnis ununterbrochen mehr als 25 Jahre (300 Monate) gedauert hat, wobei das Urlaubsentgelt 11,33 vH beträgt.
+(4) Der Zuschlag gemäß § 26 Abs. 2 zweiter und dritter Satz für Zwischenmeister und Mittelspersonen beträgt für das Jahr 1984 8,67 vH und für das Jahr 1985 9,33 vH.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161140","since":"1975-07-01"} -->
