@@ -39,6 +39,12 @@ Artikel I
 
 § 4. Ehemalige Bundesbedienstete, die im Genuß einer Überbrückungshilfe, einer Karenzurlaubshilfe oder einer erweiterten Überbrückungshilfe stehen, sind nach den Bestimmungen der §§ 32 Abs. 1, 33, 34 Abs. 1 und 2, 35 und 36 Abs. 1 erster Halbsatz des Arbeitslosenversicherungsgesetzes 1958 krankenversichert und bei der Gebietskrankenkasse ihres Wohnortes versicherungszuständig; das gleiche gilt für ehemalige Bedienstete, die solche Leistungen nach landesgesetzlichen Vorschriften erhalten, die der in den §§ 1 bis 3 getroffenen Regelung entsprechen.
 
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR12095083","since":"1964-08-06","amended_by":"BGBl. Nr. 187/1964"} -->
+
+§ 5. (1) Für den Anspruch auf Kinderbeihilfe und Wohnungsbeihilfe sind die Überbrückungshilfe, die Karenzurlaubshilfe und die erweiterte Überbrückungshilfe, soweit diese Leistungen nach diesem Bundesgesetz bzw. nach landesgesetzlichen Vorschriften, die der in den §§ 1 bis 3 getroffenen Regelung entsprechen, gewährt werden, den Einkünften aus der Arbeitslosenversicherung im Sinne des § 1 Abs. 1 Z 2 des Kinderbeihilfengesetzes, BGBl. Nr. 31/1950, oder des § 3 lit. e des Wohnungsbeihilfengesetzes, BGBl. Nr. 229/1951, in der Fassung des BGBl. Nr. 305/1960 gleichzuhalten.
+(2) (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 187/1964)
+
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12094886","since":"1963-07-27"} -->
 
