@@ -99,10 +99,12 @@ Aufgaben der Zollverwaltung
 - - die Vollziehung des Zollrechts,
 - - die Vollziehung der Gemeinsamen Marktordnungsorganisation einschließlich der Ausfuhrerstattungen, soweit die Zollbehörden zuständig sind,
 - - die Vollziehung der Verbrauchsteuervorschriften,
+- - die Erhebung des Altlastenbeitrages,
 - - die Vollziehung der gemäß § 9 übertragenen Kontrollbefugnisse,
 - - die Vollziehung der Verbote und Beschränkungen im Sinn des § 29,
-- - die zwischenstaatliche Amtshilfe (Abschnitt G).
-- - die Vollziehung der mit dem Ausländerbeschäftigungsgesetz und Arbeitsvertragsrechts-Anpassungsgesetz zugewiesenen Aufgaben.
+- - die Betrugsbekämpfung (§ 4 Abs. 2 Z 15),
+- - die zwischenstaatliche Amtshilfe (Abschnitt G),
+- - die Vollziehung der mit dem Ausländerbeschäftigungsgesetz und Arbeitsvertragsrecht-Anpassungsgesetz sowie dem § 89 Abs. 3 des Einkommensteuergesetzes zugewiesenen Aufgaben.
 (2) Die Organisation der Zollbehörden und Zollstellen sowie ihre sachlichen und örtlichen Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz, BGBl. Nr. 18/1975, soweit in diesem Bundesgesetz oder in den Verbrauchsteuergesetzen nicht besondere Regelungen getroffen werden. Ergibt sich nach diesen Bestimmungen keine örtliche Zuständigkeit, so gilt § 69 BAO.
 (3) Für Zwecke der Betrugsbekämpfung haben die Zollbehörden eine regelmäßige Analyse der ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten vorzunehmen, um die Zollkontrollen auf jene Maßnahmen zu beschränken, die notwendig sind, um die Einhaltung des Zollrechts und die Zollaufsicht (Abschnitt C) zu gewährleisten.
 
@@ -1251,6 +1253,13 @@ samt den zu diesen Bundesgesetzen jeweils ergangenen Verordnungen. Diese Rechtsv
 (5) Der Bundeskanzler hat den Tag des Inkrafttretens nach Abs. 1 im Bundesgesetzblatt kundzumachen.
 (6) Bezugnahmen in anderen bundesgesetzlichen Vorschriften auf die in den Abs. 2 und 3 bezeichneten Rechtsvorschriften oder auf darin geregelte Einrichtungen oder Maßnahmen gelten als Bezugnahmen auf das Zollrecht (§ 1 Abs. 2 und § 2 Abs. 1).
 (7) Verordnungen aufgrund dieses Bundesgesetzes können schon vor seinem Inkrafttreten erlassen werden, dürfen aber frühestens gleichzeitig mit den gesetzlichen Bestimmungen in Kraft treten.
+(8) Bezugnahmen in anderen bundesgesetzlichen Vorschriften auf die Zollwache, auf Zollwacheorgane oder auf Einrichtungen der Zollwache gelten als Bezugnahmen auf die Zollverwaltung, auf Zollorgane oder auf Einrichtungen der Zollverwaltung. Dies gilt jedoch nicht für:
+- – Bundesministeriengesetz-Novelle 2003
+- – § 123 Abs. 2a KFG,
+- – § 10 Abs. 1 Z 4 Containersicherheitsgesetz,
+- – § 29 Bundesstraßen-Mautgesetz,
+- – Wachebediensteten-Hilfeleistungsgesetz, BGBl. Nr. 177/1992,
+- – Bundes-Personalvertretungsgesetz.
 ____________________________________
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
