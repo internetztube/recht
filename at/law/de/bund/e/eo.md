@@ -335,12 +335,6 @@ Die Vertheilungsmasse bilden:
 §. 228.
 Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens bei der letzten Vertheilungstagsatzung nachgewiesen wird, dass das Verfahren zur Rechtfertigung der Vormerkung sich im Zuge befindet, oder wenn zu dieser Zeit die Frist für die Einleitung dieses Verfahrens noch nicht abgelaufen ist.
 
-## § 230
-<!-- {"label":"§ 230","id":"NOR12021153","since":"1898-01-01"} -->
-
-**§. 230.**
-(Anm.: Gegenstandslos durch § 11 Z 1 der V dRGBl. I S 37/1942; siehe nunmehr §§ 131 ff GBG 1955 BGBl. Nr. 39/1955.)
-
 ## § 238
 <!-- {"label":"§ 238","id":"NOR12021161","since":"1898-01-01"} -->
 
