@@ -74,6 +74,7 @@ nach den Bestimmungen des § 4 zu erledigen.
 § 7. Auf das Verfahren der ordentlichen Beschwerde sind die §§ 6 Abs. 1, 7, 13 Abs. 3, 14, 21 bis 33, 71 bis 73 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, sinngemäß anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12060586","since":"1982-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40026877","since":"2002-01-05","amended_by":"BGBl. II Nr. 3/2002"} -->
 
-§ 8. Diese Verordnung tritt am 1. Jänner 1982 in Kraft.
+§ 8. (1) Diese Verordnung tritt am 1. Jänner 1982 in Kraft.
+(2) § 6 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 3/2002 tritt mit 1. Jänner 2002 in Kraft.
