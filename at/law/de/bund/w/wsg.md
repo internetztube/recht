@@ -38,13 +38,6 @@ language_status: "official"
 **Zumutbarkeit geförderter Arbeiten**
 § 40. Im Falle einer Förderung nach diesem Bundesgesetz finden die Bestimmungen des § 4 Abs. 4 und des § 8 Abs. 2 und 3 Mietrechtsgesetz auch auf Objekte Anwendung, für die sie nach § 1 Abs. 4 Mietrechtsgesetz nicht gelten würden.
 
-## § 41
-<!-- {"label":"§ 41","id":"NOR12149476","since":"1989-01-01"} -->
-
-Kontrollrechte des Bundes
-§ 41. (1) (Anm.: Aufgehoben durch Art. III BG, BGBl. Nr. 692/1988)
-(2) (Anm.: Aufgehoben durch Art. II Abs. 3 Z 3 BVG, BGBl. Nr. 640/1987)
-
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161770","since":"1988-07-30"} -->
 
