@@ -31,14 +31,14 @@ soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes (§49 Abs.1
 - b) des Tabak-, Salz- und Alkoholmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12043722","since":"1987-12-01","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 3","id":"NOR12055708","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 §3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im §1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im §2 lit.a angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art. (2) Zu den Nebenansprüchen gehören insbesondere
 - a) die Abgabenerhöhungen,
 - b) der Verspätungszuschlag,
 - c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs- und Ordnungsstrafen sowie die Kosten der Ersatzvornahme,
 - d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, der Säumniszuschlag und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
-(3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Vorschriften der Bundesabgabenordnung und aller Gesetze, die Abgaben im Sinn des Abs.1 sowie Monopole (§2 lit.b) regeln oder sichern.
+(3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Bundesabgabenordnung sowie alle Abgaben im Sinn des Abs.1 und Monopole (§2 lit.b) regelnden oder sichernden unmittelbar wirksamen Rechtsvorschriften der Europäischen Union und Bundesgesetze.
 (4) Die von den Abgabenbehörden des Bundes zu Beiträgen zu erhebenden Nebenansprüche sind Einnahmen des Bundes.
 (5) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
@@ -133,9 +133,9 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 §16. Stehen Wirtschaftsgüter, die einem gewerblichen oder einem land- und forstwirtschaftlichen Unternehmen dienen, nicht im Eigentum des Unternehmers (Mitunternehmers), sondern im Eigentum einer an der Körperschaft wesentlich beteiligten Person, so haftet der Eigentümer der Wirtschaftsgüter mit diesen Gütern für die Abgaben, bei denen sich die Abgabepflicht auf den Betrieb des Unternehmens gründet. Eine Person gilt als wesentlich beteiligt, wenn sie zu mehr als einem Viertel am Kapital der Körperschaft beteiligt ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12043788","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 17","id":"NOR12055709","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
-§17. Gegenstände, die einer Verbrauchsteuer unterliegen, haften ohne Rücksicht auf die Rechte Dritter für den Betrag der darauf ruhenden Abgaben. Die Haftung beginnt mit der Entstehung des Abgabenanspruches (§4 Abs.2 lit.d und Abs.3) und endet mit seinem Erlöschen.
+§ 17. Gegenstände, die einer Verbrauchsteuer unterliegen, haften ohne Rücksicht auf die Rechte Dritter für den Betrag der darauf ruhenden Abgaben. Die Haftung beginnt mit der Entstehung des Abgabenanspruches und endet mit seinem Erlöschen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12043789","since":"1962-01-01"} -->
@@ -298,11 +298,11 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 (2) Eine Körperschaft, die sich auf die Zusammenfassung, insbesondere Leitung ihrer Unterverbände beschränkt, dient gemeinnützigen, mildtätigen oder kirchlichen Zwecken, wenn alle Unterverbände gemeinnützigen, mildtätigen oder kirchlichen Zwecken dienen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12043812","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 41","id":"NOR12055710","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
-§41. (1) Die Satzung der Körperschaft muß eine ausschließliche und unmittelbare Betätigung für einen gemeinnützigen, mildtätigen oder kirchlichen Zweck ausdrücklich vorsehen und diese Betätigung genau umschreiben; als Satzung im Sinn der §§41 bis 43 gilt auch jede andere sonst in Betracht kommende Rechtsgrundlage einer Körperschaft.
-(2) Eine ausreichende Bindung der Vermögensverwendung im Sinn des §39 Z5 liegt vor, wenn der Zweck, für den das Vermögen bei Auflösung oder Aufhebung der Körperschaft oder bei Wegfall ihres bisherigen Zweckes zu verwenden ist, in der Satzung (Abs.1) so genau bestimmt wird, daß auf Grund der Satzung geprüft werden kann, ob der Verwendungszweck als gemeinnützig, mildtätig oder kirchlich anzuerkennen ist.
-(3) Wird eine Satzungsbestimmung, die eine Voraussetzung der Abgabenbegünstigung betrifft, nachträglich geändert, ergänzt, eingefügt oder aufgehoben, so hat dies die Körperschaft dem zuständigen Finanzamt binnen einem Monat bekanntzugeben.
+§ 41. (1) Die Satzung der Körperschaft muß eine ausschließliche und unmittelbare Betätigung für einen gemeinnützigen, mildtätigen oder kirchlichen Zweck ausdrücklich vorsehen und diese Betätigung genau umschreiben; als Satzung im Sinn der §§ 41 bis 43 gilt auch jede andere sonst in Betracht kommende Rechtsgrundlage einer Körperschaft.
+(2) Eine ausreichende Bindung der Vermögensverwendung im Sinn des § 39 Z 5 liegt vor, wenn der Zweck, für den das Vermögen bei Auflösung oder Aufhebung der Körperschaft oder bei Wegfall ihres bisherigen Zweckes zu verwenden ist, in der Satzung (Abs. 1) so genau bestimmt wird, daß auf Grund der Satzung geprüft werden kann, ob der Verwendungszweck als gemeinnützig, mildtätig oder kirchlich anzuerkennen ist.
+(3) Wird eine Satzungsbestimmung, die eine Voraussetzung der Abgabenbegünstigung betrifft, nachträglich geändert, ergänzt, eingefügt oder aufgehoben, so hat dies die Körperschaft binnen einem Monat jenem Finanzamt bekanntzugeben, das für die Festsetzung der Umsatzsteuer der Körperschaft zuständig ist oder es im Falle der Umsatzsteuerpflicht der Körperschaft wäre.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12043813","since":"1962-01-01"} -->
@@ -775,12 +775,12 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 102. Wenn wichtige Gründe hiefür vorliegen, hat die Abgabenbehörde die schriftlichen Ausfertigungen mit Zustellnachweis zuzustellen. Bei Vorliegen besonders wichtiger Gründe ist die Zustellung zu eigenen Handen des Empfängers zu bewirken.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12043701","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 103","id":"NOR12055711","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 §103. (1) Ungeachtet einer Zustellungsbevollmächtigung sind Vorladungen (§91) dem Vorgeladenen zuzustellen. Im Einhebungsverfahren ergehende Erledigungen können aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung und Beschleunigung des Verfahrens, trotz Vorliegens einer Zustellungsbevollmächtigung wirksam dem Vollmachtgeber unmittelbar zugestellt werden.
 (2) Eine Zustellungsbevollmächtigung ist Abgabenbehörden gegenüber unwirksam, wenn sie sich nicht auf alle dem Vollmachtgeber zugedachten Erledigungen erstreckt, die im Zuge eines Verfahrens ergehen oder Abgaben betreffen, hinsichtlich derer die Gebarung gemäß §213 zusammengefaßt verbucht wird.
 (3) Wird durch einen Bescheid gemäß den §§299 oder 300 eine Klaglosstellung (§33 Verwaltungsgerichtshofgesetz1985, BGBl. Nr.10; §86 Verfassungsgerichtshofgesetz1953, BGBl. Nr.85) bewirkt, so gilt insoweit die gegenüber dem Verwaltungsgerichtshof oder dem Verfassungsgerichtshof wirksame Zustellungsbevollmächtigung auch gegenüber der den Bescheid erlassenden Abgabenbehörde als erteilt.
-(4) Wird ein Anbringen von mehreren Personen gemeinsam eingebracht, so kann, soweit nicht §101 anzuwenden ist, aus den im Abs.1 angeführten Gründen der an erster Stelle genannten Person mit Wirkung für alle Personen, die das Anbringen gestellt haben, zugestellt werden, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(4) (Anm.: aufgehoben durch BGBl. Nr.797/1996)
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12043877","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -913,12 +913,12 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 §124. Wer nach Handelsrecht oder anderen gesetzlichen Vorschriften zur Führung und Aufbewahrung von Büchern oder Aufzeichnungen verpflichtet ist, hat diese Verpflichtungen auch im Interesse der Abgabenerhebung zu erfüllen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12054061","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 125","id":"NOR12055712","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 125. (1) Soweit sich eine Verpflichtung zur Buchführung nicht schon aus § 124 ergibt, sind Unternehmer
 - a) für einen Betrieb oder wirtschaftlichen Geschäftsbetrieb (§ 31), dessen Umsatz in zwei aufeinanderfolgenden Kalenderjahren jeweils fünf Millionen Schilling, bei Lebensmitteleinzelhändlern und Gemischtwarenhändlern jeweils acht Millionen Schilling, überstiegen hat, oder
 - b) für einen land- und forstwirtschaftlichen Betrieb, dessen Wert zum 1. Jänner eines Jahres zwei Millionen Schilling überstiegen hat,
-verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu führen und auf Grund jährlicher Bestandsaufnahmen regelmäßig Abschlüsse zu machen. Als Unternehmer im Sinn dieser Bestimmung gilt jedenfalls eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer im Sinn der einkommensteuerrechtlichen Vorschriften anzusehen sind; diesfalls sind die Umsätze des Gesellschafters maßgeblich, dem die Unternehmerstellung im Sinn der umsatzsteuerrechtlichen Vorschriften zukommt. Umsätze im Sinn der lit. a sind Umsätze gemäß § 1 Abs. 1 Z 1 und 2 Umsatzsteuergesetz 1994 zuzüglich der Umsätze aus im Ausland ausgeführten Leistungen. Keine Umsätze im Sinn der lit. a sind jedoch Umsätze gemäß § 6 Abs. 1 Z 8 und 9 Umsatzsteuergesetz 1994, nicht unmittelbar dem Betriebszweck oder dem Zweck des wirtschaftlichen Geschäftsbetriebes dienende Umsätze gemäß § 10 Abs. 2 Z 4 Umsatzsteuergesetz 1994, Umsätze, die - wären sie im Inland ausgeführt worden - unter § 6 Abs. 1 Z 8 und 9 Umsatzsteuergesetz 1994 und, wenn sie nicht unmittelbar dem Betriebszweck oder dem Zweck des wirtschaftlichen Geschäftsbetriebes dienen, unter § 10 Abs. 2 Z 4 Umsatzsteuergesetz 1994 fallen würden, Umsätze aus selbständiger Arbeit im Sinn der einkommensteuerrechtlichen Vorschriften, Umsätze aus Geschäftsveräußerungen im Sinn des § 4 Abs. 7 Umsatzsteuergesetz 1994 sowie bei der Erzielung von Entschädigungen im Sinn des § 32 Z 1 Einkommensteuergesetz 1988 und aus besonderen Waldnutzungen im Sinn der einkommensteuerrechtlichen Vorschriften ausgeführte Umsätze. Als Wert im Sinn der lit. b ist der um den Wert der Zupachtungen erhöhte und um den Wert der Verpachtungen verminderte Einheitswert in seiner zuletzt maßgeblichen Höhe anzusetzen, wobei der Ermittlung des Wertes der Zupachtungen und Verpachtungen der nach der Art der Nutzung der betroffenen Flächen maßgebliche, bei der Feststellung des Einheitswertes des Betriebes angewendete Hektarsatz und in Ermangelung eines solchen der bei der Feststellung des Einheitswertes des Verpächterbetriebes für die verpachteten Flächen angewendete Hektarsatz, den das Finanzamt auf Anfrage dem Pächter mitzuteilen hat, zugrunde zu legen ist. Im Einheitswertbescheid ausgewiesene Abschläge und Zuschläge (§ 40 Bewertungsgesetz 1955) sind entsprechend zu berücksichtigen. Ist auf den Pachtgegenstand ein Hektarsatz nicht anzuwenden, so ist insoweit der darauf entfallende Ertragswert zugrunde zu legen. Eine Berücksichtigung der Abschläge und Zuschläge sowie des Ertragswertes hat bei der Wertermittlung nur insoweit zu erfolgen als das Finanzamt diese Werte auf Antrag, erforderlichenfalls von Amts wegen festgestellt hat.
+verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu führen und auf Grund jährlicher Bestandsaufnahmen regelmäßig Abschlüsse zu machen. Als Unternehmer im Sinn dieser Bestimmung gilt eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer im Sinn der einkommensteuerlichen Vorschriften anzusehen sind, auch dann, wenn ihr umsatzsteuerrechtlich keine Unternehmereigenschaft zukommt; diesfalls sind die Umsätze des Gesellschafters maßgeblich, dem die Unternehmereigenschaft zukommt. Umsätze im Sinn der lit. a sind Umsätze gemäß § 1 Abs. 1 Z 1 und 2 Umsatzsteuergesetz 1994 zuzüglich der Umsätze aus im Ausland ausgeführten Leistungen. Keine Umsätze im Sinn der lit. a sind jedoch nicht unmittelbar dem Betriebszweck oder dem Zweck des wirtschaftlichen Geschäftsbetriebes dienende Umsätze, die unter § 6 Abs. 1 Z 8 und 9 und § 10 Abs. 2 Z 4 Umsatzsteuergesetz 1994 fallen oder - wären sie im Inland ausgeführt worden - fallen würden, Umsätze aus selbständiger Arbeit im Sinn der einkommensteuerrechtlichen Vorschriften, Umsätze aus Geschäftsveräußerungen im Sinn des § 4 Abs. 7 Umsatzsteuergesetz 1994, bei der Erzielung von Entschädigungen im Sinn des § 32 Z 1 Einkommensteuergesetz 1988 ausgeführte Umsätze und Umsätze aus besonderen Waldnutzungen im Sinn der einkommensteuerrechtlichen Vorschriften. Als Wert im Sinn der lit. b ist der um den Wert der Zupachtungen erhöhte und um den Wert der Verpachtungen verminderte Einheitswert in seiner zuletzt maßgeblichen Höhe anzusetzen, wobei der Ermittlung des Wertes der Zupachtungen und Verpachtungen der nach der Art der Nutzung der betroffenen Flächen maßgebliche, bei der Feststellung des Einheitswertes des Betriebes angewendete Hektarsatz und in Ermangelung eines solchen der bei der Feststellung des Einheitswertes des Verpächterbetriebes für die verpachteten Flächen angewendete Hektarsatz, den das Finanzamt auf Anfrage dem Pächter mitzuteilen hat, zugrunde zu legen ist. Im Einheitswertbescheid ausgewiesene Abschläge und Zuschläge (§ 40 Bewertungsgesetz 1955) sind entsprechend zu berücksichtigen. Ist auf den Pachtgegenstand ein Hektarsatz nicht anzuwenden, so ist insoweit der darauf entfallende Ertragswert zugrunde zu legen. Eine Berücksichtigung der Abschläge und Zuschläge sowie des Ertragswertes hat bei der Wertermittlung nur insoweit zu erfolgen als das Finanzamt diese Werte auf Antrag, erforderlichenfalls von Amts wegen festgestellt hat.
 (2) Sind die Voraussetzungen des Abs. 1 lit. a erfüllt, so tritt die Verpflichtung nach Abs. 1 mit Beginn des darauf zweitfolgenden Kalenderjahres ein, sofern sie nicht gemäß Abs. 4 aufgehoben wird. Eine nach Abs. 1 lit. a eingetretene Verpflichtung erlischt, wenn die dort genannte Grenze in zwei aufeinanderfolgenden Kalenderjahren nicht überschritten wird, mit Beginn des darauffolgenden Kalenderjahres.
 (3) Wird die Grenze des Abs. 1 lit. b am 1. Jänner eines Jahres überschritten, so tritt die Verpflichtung nach Abs. 1, sofern sie nicht gemäß Abs. 4 aufgehoben wird, mit Beginn des darauf zweitfolgenden Kalenderjahres ein, wobei für die Wertermittlung im Sinn des Abs. 1 nur solche Bescheide maßgeblich sind, die vor dem genannten 1. Jänner ergangen sind. Dies gilt entsprechend bei Nichtüberschreiten der Grenze des Abs. 1 lit. b am 1. Jänner eines Jahres für das Erlöschen der Verpflichtung nach Abs. 1 mit der Maßgabe, daß die Verpflichtung bereits mit Beginn dieses Kalenderjahres erlischt.
 (4) Macht der Unternehmer glaubhaft, daß die Grenzen des Abs. 1 lit. a oder lit. b nur vorübergehend und auf Grund besonderer Umstände überschritten worden sind, so hat das Finanzamt auf Antrag eine nach Abs. 2 oder 3 eingetretene Verpflichtung aufzuheben.
@@ -1527,9 +1527,9 @@ A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
 (6) (Anm.: aufgehoben durch BGBl. Nr.681/1994)
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12043986","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 211","id":"NOR12055713","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
-§211. (1) Abgaben gelten in nachstehend angeführten Fällen als entrichtet:
+§ 211. (1) Abgaben gelten in nachstehend angeführten Fällen als entrichtet:
 - a) bei Barzahlungen am Tag der Zahlung, bei Abnahme von Bargeld durch den Vollstrecker am Tag der Abnahme;
 - b) bei Einzahlungen mit Erlagschein am Tag, der sich aus dem Tagesstempel des Aufgabepostamtes ergibt;
 - c) bei Einzahlung durch Postanweisung,
@@ -1537,12 +1537,11 @@ A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
   - 2. wenn der eingezahlte Betrag auf das Postscheckkonto der empfangsberechtigten Kasse überwiesen wird, am Tag der Überweisung durch das Abgabepostamt;
 - d) bei Überweisung auf das Postscheckkonto oder ein sonstiges Konto der empfangsberechtigten Kasse am Tag der Gutschrift;
 - e) bei Einziehung einer Abgabe durch Postauftrag am Tag der Einlösung;
-- f) bei Zahlung mit Scheck an dem in lit.a oder lit.d bezeichneten Tag, je nachdem der Scheck bar oder im Verrechnungsweg eingelöst wird;
-- g) bei Umbuchung oder Überrechnung von Guthaben (§215) eines Abgabepflichtigen auf Abgabenschuldigkeiten desselben Abgabepflichtigen am Tag der Entstehung der Guthaben, auf Abgabenschuldigkeiten eines anderen Abgabepflichtigen am Tag der nachweislichen Antragstellung, frühestens jedoch am Tag der Entstehung der Guthaben;
-- h) bei Entrichtung in Wertzeichen (Stempelmarken) mit der vorschriftsmäßigen Verwendung der Wertzeichen;
-- i) bei Entrichtung durch Hingabe von Wertpapieren nach Maßgabe der gesetzlichen Vorschriften, die diese Entrichtungsform gestatten.
-(2) Erfolgt in den Fällen des Abs.1 lit.c die Auszahlung oder Überweisung durch das Abgabepostamt oder in den Fällen des Abs.1 lit.d die Gutschrift auf dem Postscheckkonto oder dem sonstigen Konto der empfangsberechtigten Kasse zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der zur Entrichtung einer Abgabe zustehenden Frist, so hat die Verspätung ohne Rechtsfolgen zu bleiben; in den Lauf der dreitägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24.Dezember nicht einzurechnen.
-(3) Erfolgt in den Fällen des Abs.1 lit.f die Gutschrift auf Grund eines Schecks im Verrechnungsweg, so gilt Abs.2 sinngemäß.
+- f) bei Zahlung mit Scheck an dem in lit. a oder lit. d bezeichneten Tag, je nachdem der Scheck bar oder im Verrechnungsweg eingelöst wird;
+- g) bei Umbuchung oder Überrechnung von Guthaben (§ 215) eines Abgabepflichtigen auf Abgabenschuldigkeiten desselben Abgabepflichtigen am Tag der Entstehung der Guthaben, auf Abgabenschuldigkeiten eines anderen Abgabepflichtigen am Tag der nachweislichen Antragstellung, frühestens jedoch am Tag der Entstehung der Guthaben;
+- h) bei Entrichtung in Wertzeichen (Stempelmarken) mit der vorschriftsmäßigen Verwendung der Wertzeichen.
+(2) Erfolgt in den Fällen des Abs. 1 lit. c die Auszahlung oder Überweisung durch das Abgabepostamt oder in den Fällen des Abs. 1 lit. d die Gutschrift auf dem Postscheckkonto oder dem sonstigen Konto der empfangsberechtigten Kasse zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der zur Entrichtung einer Abgabe zustehenden Frist, so hat die Verspätung ohne Rechtsfolgen zu bleiben; in den Lauf der dreitägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen.
+(3) Erfolgt in den Fällen des Abs. 1 lit. f die Gutschrift auf Grund eines Schecks im Verrechnungsweg, so gilt Abs. 2 sinngemäß.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
@@ -1777,11 +1776,6 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 
 § 233. (1) Der Sicherstellungsauftrag ist Grundlage für das finanzbehördliche und gerichtliche Sicherungsverfahren.
 (2) Auf Grund eines Sicherstellungsauftrages hat das Gericht auf Antrag der Abgabenbehörde ohne Bescheinigung der Gefahr und ohne Sicherheitsleistung die Exekution zur Sicherstellung des Abgabenbetrages bis zu dessen Vollstreckbarkeit zu bewilligen. Der Sicherstellungsauftrag kann zusammen mit der Verständigung von der gerichtlichen Exekutionsbewilligung zugestellt werden.
-
-## § 234
-<!-- {"label":"§ 234","id":"NOR12044010","since":"1962-01-01"} -->
-
-§234. Wird die Zwangsversteigerung einer Liegenschaft bewilligt, auf der ein Pfandrecht für eine nach gesetzlicher Vorschrift in mehreren Jahresraten zahlbare Abgabe grundbücherlich vorgemerkt ist, so gelten für die Meistbotverteilung die Jahresraten, die bis dahin nach gesetzlicher Vorschrift noch nicht fällig waren und im Meistbot Deckung finden, als am Tag der Meistbotverteilung fällig und ihre Vormerkung als gerechtfertigt (§228 Exekutionsordnung). Hinsichtlich dieser Jahresraten besteht ein Anspruch auf Berichtigung durch Barzahlung aus der Verteilungsmasse mit dem auf den Tag der Meistbotverteilung zu berechnenden Gegenwartswert. Der Gegenwartswert ist die Summe der fällig gestellten Raten, vermindert um jährlich 4% des Nennbetrages jeder Rate vom Tag der Meistbotverteilung bis zu ihrem ursprünglichen Fälligkeitstag.
 
 ## § 235
 <!-- {"label":"§ 235","id":"NOR12044011","since":"1962-01-01"} -->
@@ -2246,9 +2240,9 @@ B. Sonstige Maßnahmen.
 §301. Auf die Ausübung der gemäß den §§299 und 300 der Behörde zustehenden Rechte steht niemandem ein Anspruch zu.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR12050441","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 302","id":"NOR12055714","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
-§302. (1) Abgesehen von den Fällen des §209a Abs.2 sind Maßnahmen gemäß den §§293, 293a, 293b, 294, 295, 298 und 299 Abs.4 nur bis zum Ablauf der Verjährungsfrist und Maßnahmen gemäß §299 Abs.1 und 2 nur bis zum Ablauf eines Jahres nach Eintritt der Rechtskraft des Bescheides zulässig. Davon abweichend sind Maßnahmen gemäß §293 ungeachtet des Eintritts der Verjährung jedenfalls noch innerhalb eines Jahres nach Eintritt der Rechtskraft des zu berichtigenden Bescheides zulässig.
+§302. (1) Abgesehen von den Fällen des §209a Abs.2 sind Maßnahmen gemäß den §§293, 293a, 293b, 294, 295, 298 und 299 Abs.4 nur bis zum Ablauf der Verjährungsfrist und Maßnahmen gemäß §299 Abs.1 und 2 nur bis zum Ablauf eines Jahres nach Eintritt der Rechtskraft des Bescheides zulässig. Davon abweichend sind Maßnahmen gemäß §293 ungeachtet des Eintritts der Verjährung jedenfalls noch innerhalb eines Jahres nach Eintritt der Rechtskraft des zu berichtigenden Bescheides und Klaglosstellungen (Abs.2) bis zum Ablauf von fünf Jahren nach Eintritt der Rechtskraft des angefochtenen Bescheides zulässig.
 (2) Eine Klaglosstellung (§33 Verwaltungsgerichtshofgesetz1985, BGBl. Nr.10; §86 Verfassungsgerichtshofgesetz1953, BGBl. Nr.85) durch Aufhebung des beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof mit Beschwerde angefochtenen Bescheides gemäß den §§299 oder 300 darf in jedem Abgabenverfahren nur einmal erfolgen.
 
 ## § 303
@@ -2293,24 +2287,24 @@ eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 (3) Durch die Aufhebung des die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor seiner Wiederaufnahme befunden hat.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR12053989","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
+<!-- {"label":"§ 308","id":"NOR12055715","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 3. Wiedereinsetzung in den vorigen Stand.
 §308. (1) Gegen die Versäumung einer Frist (§§108 bis 110) ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die die Abgabenbehörde schon früher für unzureichend befunden hat, um die Verlängerung der versäumten Frist zu bewilligen.
-(3) Der Antrag auf Wiedereinsetzung muß binnen Monatsfrist nach Aufhören des Hindernisses bei der Abgabenbehörde eingebracht werden, bei der die Frist wahrzunehmen war. Gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
+(3) Der Antrag auf Wiedereinsetzung muß binnen Monatsfrist nach Aufhören des Hindernisses bei der Abgabenbehörde, bei der die Frist wahrzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Antrages auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz (§276 Abs.1) bei der Abgabenbehörde erster oder zweiter Instanz eingebracht werden. Spätestens gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
 (4) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag (Abs.2) unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung örtlich zuständig ist.
 (5) (Anm.: aufgehoben durch BGBl. Nr.680/1994)
 
 ## § 309
-<!-- {"label":"§ 309","id":"NOR12043719","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 309","id":"NOR12055716","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
-§309. Nach Ablauf eines Jahres, vom Ende der versäumten Frist an gerechnet, ist ein Antrag auf Wiedereinsetzung in den vorigen Stand nicht mehr zulässig.
+§ 309. Nach Ablauf von fünf Jahren, vom Ende der versäumten Frist an gerechnet, ist ein Antrag auf Wiedereinsetzung in den vorigen Stand nicht mehr zulässig.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR12050443","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 310","id":"NOR12055717","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
-§310. (1) Zur Entscheidung über den Antrag auf Wiedereinsetzung in den vorigen Stand ist die Abgabenbehörde, bei der die versäumte Handlung vorzunehmen war, bei Versäumung einer Berufungsfrist die Abgabenbehörde erster Instanz berufen.
+§310. (1) Zur Entscheidung über den Antrag auf Wiedereinsetzung in den vorigen Stand ist die Abgabenbehörde, bei der die versäumte Handlung vorzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Antrages auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz (§276 Abs.1) die Abgabenbehörde erster Instanz berufen.
 (2) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über den Antrag auf Wiedereinsetzung der zuletzt örtlich zuständig gewordenen Abgabenbehörde zu.
 (3) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintritt der Versäumung befunden hat. Soweit die versäumte Handlung erst die Einleitung eines Verfahrens zur Folge gehabt hätte, ist durch die Bewilligung der Wiedereinsetzung die ursprünglich versäumte Handlung als rechtzeitig vorgenommen anzusehen.
 
