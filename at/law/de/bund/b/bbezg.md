@@ -195,7 +195,10 @@ sind nach den für Bundesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 **Anrechnungsbetrag**
 § 13. (1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Bundesgesetz, so hat der Bund an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten. Als Pensionsversicherungsträger gelten auch die Versorgungseinrichtungen der gesetzlichen beruflichen Vertretungen der nach § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, von der Pensionsversicherung ausgenommenen Personen.
 (2) War das Organ bis zu dem im Abs. 1 angeführten Zeitpunkt nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten.
-(3) Der Anrechnungsbetrag beträgt 23,6% der Beitragsgrundlage gemäß § 12 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
+(3) Der Anrechnungsbetrag beträgt
+- 1. für Organe der im § 12 Abs. 1a angeführten Geburtsjahrgänge 22,8%,
+- 2. für alle übrigen Organe 23,6%
+der Beitragsgrundlage gemäß § 12 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
 (4) Der Anrechnungsbetrag ist binnen sechs Monaten nach dem im Abs. 1 angeführten Zeitpunkt zu leisten.
 
 ## § 14
