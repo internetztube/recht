@@ -109,6 +109,15 @@ Die Zahlung des dem Angestellten zukommenden fortlaufenden Gehaltes hat spätest
 
 § 17b. Der Angestellte verliert den Anspruch auf Urlaub, wenn er ohne wichtigen Grund vorzeitig austritt oder wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft.
 
+## Art. 1 § 17c
+<!-- {"label":"Art. 1 § 17c","id":"NOR12092425","since":"1958-06-07"} -->
+
+§ 17c. (1) Der Dienstgeber hat Aufzeichnungen zu führen, aus denen hervorgeht
+  - a) der Zeitpunkt des Dienstantrittes des Angestellten und die Dauer des dem Angestellten zustehenden bezahlten Jahresurlaubes,
+  - b) die Zeit, in der der Angestellte seinen bezahlten Jahresurlaub genommen hat, und
+  - c) das Entgelt, das der Angestellte für die Dauer des bezahlten Jahresurlaubes erhalten hat.
+(2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn die dort verlangten Angaben aus Aufzeichnungen hervorgehen, die der Dienstgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
+
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12092387","since":"1921-07-01"} -->
 
