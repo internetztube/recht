@@ -16,3 +16,8 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR12096263","since":"1971-12-08"} -->
 
 § 2. Mit dem Inkrafttreten dieser Verordnung wird der § 2 Abs. 3 der Schulleiter-Zulagenverordnung 1966, BGBl. Nr. 192, aufgehoben.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12097873","since":"1976-11-19","amended_by":"BGBl. Nr. 608/1976"} -->
+
+§ 3. (Anm.: Gegenstandslos)
