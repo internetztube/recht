@@ -41,10 +41,10 @@ language_status: "official"
 - 2. insoweit Anspruch auf Vergütung der Erdgasabgabe gemäß §3 Abs.2 des Erdgasabgabegesetzes oder auf Vergütung der Kohleabgabe gemäß §3 Abs.2 des Kohleabgabegesetzes besteht.
 
 ## Art. 62 § 4
-<!-- {"label":"Art. 62 § 4","id":"NOR40043904","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 62 § 4","id":"NOR40047874","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 §4. (1) Dieses Bundesgesetz tritt mit dem Inkrafttreten des Erdgasabgabegesetzes und des Elektrizitätsabgabegesetzes in Kraft.
 §2 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 tritt mit 1.Jänner 2002 in Kraft. §2 Abs.1 und §3 Z1 in der Fassung des BGBl.I Nr.158/2002 ist auf Sachverhalte anzuwenden, die nach dem 31.Dezember 2001 und vor dem 1.Jänner 2003 stattfinden.
 (2) Mit der Vollziehung ist der Bundesminister für Finanzen betraut.
 (3) Das Energieabgabenvergütungsgesetz in der Fassung vor dem BGBl.I Nr.71/2003 ist auf Sachverhalte anzuwenden, die vor dem 1.Jänner 2004 stattfinden.
-(4) Das Energieabgabenvergütungsgesetz in der Fassung des BGBl.I Nr.71/2003 ist auf Sachverhalte anzuwenden, die nach dem 31.Dezember 2003 stattfinden.
+(4) Das Energieabgabenvergütungsgesetz in der Fassung des BGBl.I Nr.71/2003 ist auf Sachverhalte anzuwenden, die nach dem 31.Dezember 2003 stattfinden. Der Vergütungsbetrag setzt sich im selben Verhältnis zusammen wie die eingesetzten Energieträger.
