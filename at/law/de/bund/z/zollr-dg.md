@@ -160,12 +160,13 @@ Amtsplatz
 (2) Soweit der nach Abs. 1 Verpflichtete nicht schon nach den haushaltsrechtlichen Vorschriften des Bundes Anspruch auf eine Vergütung hat, sind ihm die aus der Erfüllung der Verpflichtung nach Abs. 1 zweiter Satz erwachsenden Selbstkosten auf Antrag von der Zollbehörde zu vergüten; zur Vereinfachung der Abrechnung können hiefür auch auf Grund der durchschnittlichen Selbstkosten berechnete Pauschalsätze angewendet werden. Wird zwischen dem Verpflichteten und der Zollbehörde keine Einigung erzielt, so hat der Bundesminister für Finanzen über den Kostenersatz mit Bescheid abzusprechen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12053818","since":"1995-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR12057314","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 **Bewaffnung und Zwangsbefugnisse**
 § 14. (1) Soweit es für die Ausübung besonderer Aufgaben der Zollorgane oder zu ihrem eigenen Schutz erforderlich ist, sind den betroffenen Zollorganen Dienstwaffen zur Verfügung zu stellen.
 (2) Beim Waffengebrauch haben die Zollorgane die im Waffengebrauchsgesetz 1969, ausgenommen in dessen §§ 11 bis 14, den Organen der öffentlichen Sicherheit eingeräumten Befugnisse und Verpflichtungen wahrzunehmen. Der mit Lebensgefährdung verbundene Gebrauch einer Waffe gegen Menschen und der scharfe Einsatz eines Diensthundes gegen Menschen sind auch zur Erzwingung der rechtmäßigen Festnahme oder zur Verhinderung des Entkommens einer rechtmäßig festgehaltenen Person zulässig, die überwiesen oder dringend verdächtig ist, ein vorsätzliches Finanzvergehen, ausgenommen eine Finanzordnungswidrigkeit, begangen zu haben, wenn Grund zu der Annahme besteht, daß sie eine Waffe oder ein anderes Mittel, dessen Wirkung der einer Waffe gleichkommt, bei sich führen und zum Widerstand benützen wird.
 (3) Versucht eine von Zollorganen vorschriftsmäßig angerufene Person sich der Amtshandlung durch die Flucht in ein Gebäude, in einen anderen geschlossenen Raum oder auf ein zum Hauswesen gehöriges, eingefriedetes Grundstock zu entziehen, so sind die Zollorgane bei Gefahr im Verzug ohne Einholung einer besonderen Ermächtigung befugt, zu fordern, daß das Gebäude, der geschlossene Raum oder das zum Hauswesen gehörige eingefriedete Grundstück, wenn sie gesperrt sind, geöffnet und den Zollorganen der Eintritt ermöglicht wird, um die entflohene Person samt den allenfalls mitgeführten Waren anzuhalten und der gesetzlichen Amtshandlung zu unterziehen. Wird die Öffnung verweigert, so sind die Zollorgane befugt, die Öffnung zu bewirken. Über die Gründe und das Ergebnis der Amtshandlung ist dem Betroffenen auf sein Verlangen sofort oder zumindest binnen 24 Stunden eine Bescheinigung auszufolgen.
+(4) Soweit sich für Zollorgane außerhalb des Grenzkontrollbereichs (§ 7 GrekoG) bei Wahrnehmung der ihnen sonst obliegenden Aufgaben der Verdacht einer mit mehr als sechsmonatigen Freiheitsstrafe bedrohten strafbaren Handlung ergibt, sind diese Organe ermächtigt, die keinen Aufschub duldenden Maßnahmen für die Sicherheitsbehörde zu setzen, wenn wegen Gefahr im Verzug das Einschreiten von Organen des öffentlichen Sicherheitsdienstes nicht abgewartet werden kann; sie haben dabei die Befugnisse und Verpflichtungen von Organen des öffentlichen Sicherheitsdienstes. Die nächstgelegene Sicherheitsdienststelle ist unverzüglich von den getroffenen Maßnahmen in Kenntnis zu setzen; festgenommene Menschen und beschlagnahmte Sachen sind ihr zu übergeben. Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für Inneres dafür Sorge zu tragen, daß die Zollorgane, insbesondere die Angehörigen der mobilen Einheiten (§ 8) über die erforderliche Schulung verfügen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12053819","since":"1995-01-01"} -->
@@ -297,13 +298,14 @@ Beschlagnahme von Waren
 (5) Abs. 1 bis 3 erstrecken sich auch auf Geschäftsunterlagen. Werden diese bloß automationsunterstützt gehalten, so können die Zollorgane verlangen, daß die die Geschäftsunterlagen bildenden Daten ausgedruckt oder sonst in einer allgemein lesbaren Form ausgefolgt werden. Die Bestimmungen über die Beschlagnahme beziehen sich dabei auch auf die die Daten enthaltenden Träger und Geräte.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12053831","since":"1995-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR12057315","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-**Nämlichkeitszeichen, Zollverschluß**
+Nämlichkeitszeichen, Zollverschluß
 § 27. (1) Zur Ausübung der zollamtlichen Überwachung können Waren mit Nämlichkeitszeichen versehen oder unter Verschluß gelegt werden. Ausländische Zollverschlüsse sowie private Verschlüsse können statt eigener Verschlüsse anerkannt werden, wenn sie dieselbe Sicherung gewährleisten, und sind sodann den Verschlüssen im Sinn des ersten Satzes gleichgestellt.
 (2) Durch die Verwendung von Verschlüssen und Nämlichkeitszeichen dürfen die Waren nicht beschädigt und die zulässige Verwendung der Waren nicht beeinträchtigt werden.
 (3) An Packstücken, Laderäumen und Räumlichkeiten dürfen Verschlüsse nur angebracht oder anerkannt werden, wenn damit gewährleistet ist, daß Waren weder eingebracht noch entnommen werden können, ohne den Verschluß zu verletzen oder sonst sichtbare Spuren am Verschluß oder an den Wandungen zu hinterlassen.
 (4) Soweit dies in völkerrechtlichen Vereinbarungen vorgesehen ist, kann für Beförderungsmittel, die im Verkehr über die Zollgrenze eingesetzt werden, das Vorliegen der Voraussetzungen des Abs. 3 allgemein durch Ausstellung eines Verschlußanerkenntnisses festgestellt werden. Für die Ausstellung ist das Hauptzollamt der Finanzlandesdirektion zuständig, in deren Bereich der Antragsteller seinen Wohnsitz oder Sitz hat.
+(5) Wenn der Verdacht besteht, daß mit einem verschlossenen Beförderungsmittel gerichtlich strafbare Handlungen grenzüberschreitend begangen werden und dessen Öffnung zur Durchführung der Amtshandlung erforderlich ist, sind außerhalb des Amtsplatzes einer Zollstelle auch Organe des öffentlichen Sicherheitsdienstes ermächtigt, Verschlüsse zu öffnen, wenn wegen Gefahr im Verzug das Einschreiten eines Zollorgans nicht abgewartet werden kann. Nach dem Abschluß der Amtshandlung haben die Organe des öffentlichen Sicherheitsdienstes dafür Sorge zu tragen, daß die zollamtliche Überwachung der beförderten Waren durch Zollorgane sichergestellt werden kann; hiezu haben sie die zuständige Finanzlandesdirektion zu verständigen. Diese hat den einschreitenden Organen des öffentlichen Sicherheitsdienstes mitzuteilen, wie eine möglichst schnelle Übernahme der zollamtlichen Überwachung durch Zollorgane sichergestellt wird.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR12056527","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
@@ -1304,11 +1306,11 @@ ____________________________________
 § 133. Beruht eine Leistung, die nach dem Beitritt erbracht wird, auf einem Vertrag, der vor dem genannten Zeitpunkt geschlossen worden ist, so kann, falls nach der geänderten Rechtslage ein anderer Abgabensatz anzuwenden ist als zum Zeitpunkt des Vertragsabschlusses, eine Vertragspartei von der anderen einen anderen angemessenen Ausgleich der daraus sich ergebenden Mehr- oder Minderbelastung verlangen, es sei denn, die Parteien haben ausdrücklich oder schlüssig anderes vereinbart. Ist die Höhe der Mehr- oder Minderbelastung strittig, so ist § 273 ZPO (richterliche Ermessensentscheidung) entsprechend anzuwenden.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12055238","since":"1996-09-01","amended_by":"BGBl. Nr. 422/1996"} -->
+<!-- {"label":"§ 134","id":"NOR12057317","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 § 134. (1) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich des § 9 Abs. 1 und des § 47 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister,
-- 2. hinsichtlich des § 15a Abs. 8, des § 31 Abs. 3, des § 32 Abs. 2 und des § 35 Abs. 2, 3 und 4, soweit jeweils das Einschreiten von Sicherheitsbehörden oder Sicherheitsorganen des Bundes vorgesehen ist, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen.
+- 2. hinsichtlich des § 15a Abs. 8, des § 27 Abs. 5, des § 31 Abs. 3, des § 32 Abs. 2 und des § 35 Abs. 2, 3 und 4, soweit jeweils das Einschreiten von Sicherheitsbehörden oder Sicherheitsorganen des Bundes vorgesehen ist, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
 - 3. hinsichtlich des § 13 Abs. 1 der Bundesminister für Finanzen und, soweit dort vorgesehen, der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr,
 - 3a. hinsichtlich des § 15a Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Inneres,
 - 4. hinsichtlich des § 33 die Bundesregierung,
