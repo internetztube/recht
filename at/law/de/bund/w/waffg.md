@@ -23,7 +23,7 @@ language_status: "official"
 - 2. bei der Jagd oder beim Schießsport zur Abgabe von Schüssen verwendet zu werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12066039","since":"1997-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40018712","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
 
 **Schußwaffen**
 § 2. (1) Schußwaffen sind Waffen, mit denen feste Körper (Geschosse) durch einen Lauf in eine bestimmbare Richtung verschossen werden können; es sind dies:
@@ -31,7 +31,7 @@ language_status: "official"
 - 2. genehmigungspflichtige Schußwaffen (Kategorie B, §§ 19 bis 23);
 - 3. meldepflichtige Schußwaffen (Kategorie C, §§ 30 bis 32);
 - 4. sonstige Schußwaffen (Kategorie D, § 33).
-(2) Die Bestimmungen über Schußwaffen gelten auch für Lauf, Trommel, Verschluß und andere diesen entsprechende Teile von Schußwaffen, sofern sie verwendungsfähig und nicht Kriegsmaterial sind. Sie gelten jedoch nicht für Einsteckläufe mit Kaliber unter 5,7 mm.
+(2) Die Bestimmungen über Schußwaffen gelten auch für Lauf, Trommel, Verschluß und andere diesen entsprechende Teile von Schußwaffen - auch wenn sie Bestandteil eines anderen Gegenstandes geworden sind -, sofern sie verwendungsfähig und nicht Kriegsmaterial sind. Sie gelten jedoch nicht für Einsteckläufe mit Kaliber unter 5,7 mm.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12066040","since":"1997-07-01"} -->
@@ -427,6 +427,16 @@ vgl. BGBl. I Nr. 90/2026).
 (7) War das verbliebene Kriegsmaterial nicht zu vernichten und keinem Berechtigten auszufolgen, so geht es nach Ablauf von drei Jahren ab der Sicherstellung in das Eigentum des Bundes über.
 (8) Den Finder meldepflichtiger Waffen trifft die Meldepflicht gemäß § 30 Abs. 1 mit dem Erwerb des Nutzungsrechtes (§ 392 ABGB).
 
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40018713","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
+
+**Vernichten von Waffen oder Kriegsmaterial**
+§ 42a. (1) Der Bundesminister für Landesverteidigung kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung bestimmen, welche Arten von Kriegsmaterial oder sonstige Waffen des Bundesheeres, die von diesem nicht mehr benötigt werden,
+- 1. im Hinblick auf völkerrechtliche Verpflichtungen, außenpolitische Interessen oder im Interesse der öffentlichen Sicherheit jedenfalls zu vernichten sind oder,
+- 2. sofern diese nicht unter Z 1 fallen, im Interesse der Sparsamkeit und Wirtschaftlichkeit der Verwaltung vernichtet werden können, wenn keine andere Art der Verwertung möglich ist.
+(2) Waffen und Kriegsmaterial, dessen Eigentum nach diesem Bundesgesetz auf den Bund übergegangen ist und die in wissenschaftlicher oder geschichtlicher Beziehung oder in sonstiger Fachtätigkeit von Interesse sind, können den hiefür in Österreich bestehenden staatlichen Einrichtungen oder Sammlungen zur Verfügung gestellt werden. Für alle sonstigen Waffen und Kriegsmaterial gilt Abs. 3.
+(3) Durch Verordnung gemäß Abs. 1 bestimmtes Kriegsmaterial und sonstige Waffen des Bundesheeres sowie Waffen und Kriegsmaterial gemäß Abs. 2, das nicht staatlichen Einrichtungen oder Sammlungen zur Verfügung gestellt wurde, hat der Bundesminister für Landesverteidigung zu vernichten.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12066080","since":"1997-07-01"} -->
 
@@ -621,13 +631,14 @@ Der Versuch ist strafbar.
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Waffengesetzes 1986 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12066098","since":"1997-07-01"} -->
+<!-- {"label":"§ 61","id":"NOR40018714","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
 
 **Vollziehung**
 § 61. Mit der Vollziehung ist betraut hinsichtlich
 - 1. des § 16 Abs. 1 die Bundesregierung;
 - 2. der §§ 11 Abs. 4 und 50 Abs. 1 bis 3 der Bundesminister für Justiz;
 - 3. der §§ 5 und 18 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres;
+- 3a. des § 42a der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Finanzen;
 - 4. der übrigen Bestimmungen der Bundesminister für Inneres, und zwar hinsichtlich
   - a) der §§ 17 Abs. 3, 30, 31 und 34 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
   - b) des § 39 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen;
