@@ -270,10 +270,10 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 - 3. sich am 17. Jänner 2001 ausschließlich und unmittelbar im Eigentum des Bundes oder einer, unmittelbar oder mittelbar, im Alleineigentum des Bundes stehenden juristischen Person des öffentlichen oder privaten Rechts befanden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40016515","since":"2001-05-28"} -->
+<!-- {"label":"§ 29","id":"NOR40055252","since":"2004-08-11","amended_by":"BGBl. I Nr. 108/2004"} -->
 
 **Antragsfrist**
-§ 29. Anträge an die Schiedsinstanz sind bis spätestens 24 Monate ab Konstituierung der Schiedsinstanz oder spätestens ein Jahr nach der Abgabe des Schlussberichts der österreichischen Historikerkommission schriftlich beim Fonds einzubringen.
+§ 29. Anträge an die Schiedsinstanz sind bis spätestens 31. Dezember 2004 schriftlich beim Fonds einzubringen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40016516","since":"2001-05-28"} -->
