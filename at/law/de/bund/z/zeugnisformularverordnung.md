@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40000147","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40030605","since":"2002-05-18","amended_by":"BGBl. II Nr. 187/2002"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -123,7 +123,7 @@ I. Jahrgang einer berufsbildenden höheren Schule.”;
 „Er/Sie erfüllt hinsichtlich des/der
 Pflichtgegenstandes/Pflichtgegenstände
 ......................... die Aufnahmsvoraussetzungen in die
-1. Klasse einer höheren Anstalt für Lehrerbildung und der
+1. Klasse einer höheren Anstalt der Lehrerbildung und der
 Erzieherbildung.”;
 9. bei Beendigung der allgemeinen Schulpflicht gemäß § 3 des
 Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der jeweils
@@ -182,12 +182,19 @@ des Schulunterrichtsgesetzes mit . . . . . . . . . . . . . . .
 gemäß § 33 Abs. 2 lit. e des Schulunterrichtsgesetzes
 aufgehört, Schüler/Schülerin dieser Schule zu sein.”;
 15a. wenn ein Schüler die erste Stufe einer berufsbildenden
-mittleren oder höheren Schule oder einer höheren Anstalt
-der Lehrer- und Erzieherbildung mit vier oder mehr „Nicht
-genügend” in Pflichtgegenständen abgeschlossen hat (§ 33
-Abs. 2 lit. f des Schulunterrichtsgesetzes):
-„Er/Sie hat infolge des Abschlusses in ..............
-Pflichtgegenständen mit „Nicht genügend” gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.”
+mittleren oder höheren Schule oder einer höheren Anstalt der
+Lehrerbildung und der Erzieherbildung mit vier oder mehr
+“Nicht genügend” in Pflichtgegenständen abgeschlossen hat
+(§ 33 Abs. 2 lit. f und § 82a des Schulunterrichtsgesetzes):
+“Er/Sie ist zum einmaligen Wiederholen der 1. Klasse/des
+I. Jahrganges/des 1. Semesters (... Schulstufe) berechtigt,
+sofern alle Aufnahmsbewerber für diese erste Stufe an der
+betreffenden Schule gemäß § 5 des Schulunterrichtsgesetzes
+aufgenommen werden können; andernfalls hört er/sie in Folge
+des Abschlusses in ...... Pflichtgegenständen mit ,Nicht
+genügend` gemäß § 33 Abs. 2 lit. f des
+Schulunterrichtsgesetzes auf, Schüler/Schülerin dieser
+Schule zu sein.”
 - 16. wenn der Schüler von der Teilnahme an einer verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit wurde:
 „Er/Sie wurde von der Teilnahme an der verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit.”;
 - 17. wenn der Schüler auf Grund der Beurteilung über die zuletzt besuchte Schulstufe im ablaufenden Schuljahr zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt wäre, die Berechtigung jedoch gemäß § 27 Abs. 2 letzter Satz des Schulunterrichtsgesetzes gegeben ist:
@@ -240,7 +247,7 @@ unterrichtet worden.”
 (2) Beim Religionsbekenntnis ist von Amts wegen die
 Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder
 Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich
-eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken;
+eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken.
 (3) Für das vorläufige Jahreszeugnis gemäß § 22 Abs. 5 des
 Schulunterrichtsgesetzes gelten die Bestimmungen für das
 Jahreszeugnis, doch ist im Zeugnisformular vor dem Wort
@@ -356,17 +363,14 @@ Sonderbestimmungen
 (2) Bei Schulversuchen gemäß § 131a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung der Bundesgesetze BGBl. Nr. 327/1988 und BGBl. Nr. 408/1991 ist anstelle des Vermerkes gemäß Abs. 1 im Jahreszeugnis, Abschlußzeugnis sowie in der Schulbesuchsbestätigung jener Schulart, an der der Schulversuch geführt wird, bei den Unterrichtsgegenständen und Unterrichtsveranstaltungen der für das behinderte Kind gewählte Lehrplan (einschließlich der Schulstufe) insoweit zu vermerken, als er vom Lehrplan der Versuchsschule und der Schulstufe der Versuchsklasse abweicht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40000150","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40030606","since":"2002-05-18","amended_by":"BGBl. II Nr. 187/2002"} -->
 
-Übergangsbestimmungen
-§ 11. (1) Abweichend von § 3 Abs. 1 Z 15a ist in die Jahreszeugnisse bis einschließlich zum Schuljahr 2000/01 für den Fall, dass ein Schüler die erste Stufe einer berufsbildenden mittleren oder höheren Schule oder einer höheren Anstalt der Lehrerbildung und der Erzieherbildung mit vier oder mehr „Nicht genügend” abgeschlossen hat (§ 82a des Schulunterrichtsgesetzes), folgender Vermerk aufzunehmen:
-„Er/Sie ist gemäß § 82a des Schulunterrichtsgesetzes zum
-einmaligen Wiederholen der 1. Klasse/des I. Jahrganges/des
-1. Semesters (... Schulstufe) berechtigt.”
+**Übergangsbestimmungen**
+§ 11. (1) (Anm.: aufgehoben durch BGBl. II Nr. 187/2002)
 (2) Zeugnisformulare gemäß § 2 sind spätestens ab dem Schuljahr 2005/06 unter Zugrundelegung der Neuregelung der deutschen Rechtschreibung abzufassen. Zeugnisformulare, die in der alten Rechtschreibung abgefasst sind, können bis zum Ablauf des 31. August 2005 verwendet werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40000151","since":"1999-09-15","amended_by":"BGBl. II Nr. 320/1999"} -->
+<!-- {"label":"§ 12","id":"NOR40030607","since":"2002-05-18","amended_by":"BGBl. II Nr. 187/2002"} -->
 
 Inkrafttreten
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -378,6 +382,9 @@ Inkrafttreten
 - 2. die Anlage 2 sowie der Entfall des § 3 Abs. 1 Z 18 mit 1. September 1997.
 (6) § 2 Abs. 4, § 3 Abs. 1 Z 1b, § 3 Abs. 6a und § 6 Abs. 3 Z 7 dieser Verordnung sowie die Anlagen 6 und 7 zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 401/1997 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) § 2 Abs. 1, 6 und 10, § 3 Abs. 1 Z 3a, 8a, 8b, 8c und 21, § 3 Abs. 2, § 4 samt Überschrift, § 6 Abs. 3 Z 3a, 4, 5 und 6, § 11 samt Überschrift sowie die Anlagen 2, 3, 5, 5a, 6, 7, 10, 11 und 12 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 320/1999 treten mit 1. September 1999 in Kraft.
+(8) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlage 2 zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 187/2002 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 3 Abs. 1 Z 8c und Z 15a, § 3 Abs. 2 sowie die Anlage 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 11 Abs. 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -386,40 +393,10 @@ Inkrafttreten
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40000152","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
+<!-- {"label":"Anl. 2","id":"NOR40030608","since":"2002-05-18","amended_by":"BGBl. II Nr. 187/2002"} -->
 
-..................................................................
-Bezeichnung und Standort der Schule
-Schuljahr ......./.........
-Jahreszeugnis
-für ................................................................
-Familien- und Vorname(n)
-geboren am ............. Religionsbekenntnis ......................
-Schüler/Schülerin der/des .....Klasse/Jahrganges (.......Schulstufe)
-Schulart (Schulform bzw. Fachrichtung) .............................
-Verhalten in der Schule ............................................
---------------------------------------------------------------------
-Pflichtgegenstände *)/Beurteilung
---------------------------------------------------------------------
---------------------------------------------------------------------
-Er/Sie hat an folgenden verbindlichen Übungen teilgenommen:
---------------------------------------------------------------------
---------------------------------------------------------------------
-Freigegenstände/Beurteilung
---------------------------------------------------------------------
---------------------------------------------------------------------
-Er/Sie hat an folgenden unverbindlichen Übungen teilgenommen:
---------------------------------------------------------------------
---------------------------------------------------------------------
-................................., am ......... .................
-............................... Rund- ............................
-Schulleiter siegel Klassen-/Jahrgangsvorstand
-------------------
-*) Bei Abweichen vom Lehrplan der oben angeführten Schulart bzw. Schulstufe ist der entsprechende Lehrplan anzuführen.
-Beurteilungsstufen: Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
-Beurteilungsstufen für die Beurteilung des Verhaltens in der Schule:
-Sehr zufrieden stellend, Zufrieden stellend, Wenig zufrieden stellend, Nicht zufrieden stellend.
-Hauptschule, Polytechnische Schule: Deutsch, Lebende Fremdsprache und Mathematik zusätzlich zu den Beurteilungsstufen 1., 2. oder 3. Leistungsgruppe.
+**Anlage 2**
+(Anm.: Das Jahreszeugnis und die Änderung, BGBl. II Nr. 187/2002, sind als PDF dokumentiert.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40000153","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
