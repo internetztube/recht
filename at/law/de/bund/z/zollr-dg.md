@@ -984,10 +984,10 @@ ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfrei
 §96. Für die Anwendung des Artikels 104 Abs.1 zweiter Gedankenstrich der Zollbefreiungsverordnung gilt §67 Abs.2 sinngemäß.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12053901","since":"1995-01-01"} -->
+<!-- {"label":"§ 97","id":"NOR40061882","since":"2005-03-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§ 97. (1) Die in Artikel 112 der Zollbefreiungsverordnung enthaltene Einfuhrabgabenfreiheit für Treibstoffe in den Hauptbehältern von anderen Nutzfahrzeugen als Omnibussen und von Spezialcontainern (Artikel 112 Abs. 2 Buchstaben a, c und d der Zollbefreiungsverordnung) ist auf eine Menge von insgesamt höchstens 200 Litern je Fahrzeug oder Spezialcontainer beschränkt.
-(2) Sind für die im Hinblick auf Abs. 1 einfuhrabgabepflichtigen Treibstoffe neben dem Zoll auch andere Einfuhrabgaben zu entrichten, so kann das Zollamt zur Vereinfachung des Verfahrens einheitliche Bemessungsgrundlagen und alle Einfuhrabgaben umfassende Pauschalsätze anwenden, wenn der Anmelder keine Festsetzung der einzelnen Einfuhrabgaben verlangt. Die Verrechnung der einzelnen Einfuhrabgaben entsprechend den für sie anzuwendenden finanzgesetzlichen Ansätzen ist sicherzustellen.
+§97. (1) Der Bundesminister für Finanzen kann die Einfuhrabgabenfreiheit für Treibstoffe in den Hauptbehältern von anderen Nutzfahrzeugen als Omnibussen und von Spezialcontainern mit Verordnung auf eine Menge von insgesamt höchstens 200 Litern je Fahrzeug, Spezialcontainer und Reise beschränken (Artikel113 ZBefrVO).
+(2) Sind für die im Hinblick auf Abs.1 einfuhrabgabepflichtigen Treibstoffe neben dem Zoll auch andere Einfuhrabgaben zu entrichten, so kann das Zollamt zur Vereinfachung des Verfahrens einheitliche Bemessungsgrundlagen und alle Einfuhrabgaben umfassende Pauschalsätze anwenden, wenn der Anmelder keine Festsetzung der einzelnen Einfuhrabgaben verlangt. Die Verrechnung der einzelnen Einfuhrabgaben entsprechend den für sie anzuwendenden finanzgesetzlichen Ansätzen ist sicherzustellen.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40047826","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -1056,9 +1056,9 @@ Höhe der Kommissionsgebühren
 - 4. wenn die Kosten den voraussichtlichen Erlös aus der Verwertung der Waren erreichen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40019001","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 105","id":"NOR40061883","since":"2005-03-01"} -->
 
-§ 105. Verwaltungsabgaben in Höhe des Dreifachen der nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostenersätze sind zur Abgeltung des Verwaltungsaufwandes und zum Ausgleich der dem Betroffenen aus der ordnungsgemäßen Durchführung des Verfahrens sonst erwachsenden Kosten zu entrichten, wenn eine Gestellungspflicht verletzt worden ist.
+§ 105. Verwaltungsabgaben in Höhe des Doppelten der nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostenersätze sind im Zollverfahren der vorübergehenden Verwendung zur Abgeltung des Personalaufwandes und zum Ausgleich der dem Betroffenen aus der ordnungsgemäßen Durchführung des Verfahrens sonst erwachsenden Kosten zu entrichten, wenn eine Gestellungspflicht verletzt worden ist.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40047827","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -1074,10 +1074,10 @@ Höhe der Kommissionsgebühren
 § 107. Der aus der Erteilung von Auskünften nach § 7 Abs. 3 erwachsende Personal- und Sachaufwand entsprechend den aufgewendeten Stunden oder Teilen von Stunden ist zu ersetzen. Zur Berechnung des Personalaufwandes sind die nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostensätze heranzuziehen. Zur Berechnung des Sachaufwandes hat der Bundesminister für Finanzen nach den durchschnittlichen auf eine Stunde bezogenen Kosten des Einsatzes der automationsunterstützten Datenverarbeitung Pauschalsätze mit Verordnung zu bestimmen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40047828","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 108","id":"NOR40061884","since":"2005-03-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Abgabenerhöhung
-§ 108. (1) Entsteht außer den Fällen des Abs. 2 eine Zollschuld nach den Artikeln 202 bis 205 oder 210 oder 211 ZK oder ist eine Zollschuld gemäß Artikel 220 ZK nachzuerheben, dann ist eine Abgabenerhöhung zu entrichten, die dem Betrag entspricht, der für den Zeitraum zwischen dem Entstehen der Zollschuld und dem der buchmäßigen Erfassung, bei Nacherhebung gemäß Art. 220 ZK zwischen der Fälligkeit der ursprünglich buchmäßig erfassten Zollschuld und der buchmäßigen Erfassung der nachzuerhebenden Zollschuld, an Säumniszinsen angefallen wäre. Dies gilt nicht, wenn und soweit die Zollbehörde selbst ein überwiegendes Verschulden an der Entstehung der Zollschuld oder an der Nacherhebung oder am entstandenen Nebenanspruch trifft. Die Verpflichtung zur Entrichtung der Verwaltungsabgaben nach § 105 bleibt unberührt.
+**Abgabenerhöhung**
+§ 108. (1) Entsteht außer den Fällen des Abs. 2 eine Zollschuld nach den Artikeln 202 bis 205 oder 210 oder 211 ZK oder ist eine Zollschuld gemäß Artikel 220 ZK nachzuerheben, dann ist eine Abgabenerhöhung zu entrichten, die dem Betrag entspricht, der für den Zeitraum zwischen dem Entstehen der Zollschuld und dem der buchmäßigen Erfassung, bei Nacherhebung gemäß Art. 220 ZK zwischen der Fälligkeit der ursprünglich buchmäßig erfassten Zollschuld und der buchmäßigen Erfassung der nachzuerhebenden Zollschuld, an Säumniszinsen angefallen wäre. Dies gilt nicht, wenn und soweit die Zollbehörde selbst ein überwiegendes Verschulden an der Entstehung der Zollschuld oder an der Nacherhebung oder am entstandenen Nebenanspruch trifft. § 80 Abs. 1 ist sinngemäß anwendbar. Die Verpflichtung zur Entrichtung der Verwaltungsabgaben nach § 105 bleibt unberührt.
 (2) Durch Entrichtung einer Abgabenerhöhung in Höhe des verkürzten Eingangs- oder Ausgangsabgabenbetrages kann sich ein Reisender, der hinsichtlich mitgeführter Waren eine Zollzuwiderhandlung begeht, von der Verfolgung eines dadurch begangenen Finanzvergehens befreien, wenn der auf die Waren entfallende Eingangs- oder Ausgangsabgabenbetrag nicht mehr als 400 Euro beträgt und der Reisende schriftlich auf die Einbringung eines Rechtsbehelfs (§§ 85a ff.) und auf einen Antrag nach Artikel 236 ZK verzichtet. Dies gilt nicht, wenn die Überlassung der Waren wegen Fehlens der gesetzlichen Voraussetzungen nicht zulässig ist. Die Regelung ist auch anwendbar, wenn keine Eingangs- oder Ausgangsabgaben zu erheben sind.
 
 ## § 109
