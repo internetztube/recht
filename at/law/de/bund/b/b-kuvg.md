@@ -664,6 +664,13 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (3) Bei den im § 1 Abs. 1 Z. 6, 8 bis 11, 13 und 15 genannten Personen beziehen sich die beruflichen Maßnahmen der Rehabilitation auf jenen Beruf, den diese Personen vor Erlangung der Funktion ausgeübt haben, auf Grund der sie unter die Bestimmungen dieses Bundesgesetzes fallen.
 (4) Während der Dauer einer beruflichen Ausbildung kann die Versicherungsanstalt dem Versehrten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 56) leisten, soweit billigerweise anzunehmen ist, daß der Versehrte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
 
+## § 99b
+<!-- {"label":"§ 99b","id":"NOR12095582","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Übertragung der Durchführung von beruflichen Maßnahmen der Rehabilitation**
+§ 99b. (1) Die Versicherungsanstalt kann die Durchführung von beruflichen Maßnahmen der Rehabilitation dem Arbeitsmarktservice übertragen. Sie hat dem Arbeitsmarktservice die ausgewiesenen tatsächlichen Kosten zu ersetzen.
+(2) Die Versicherungsanstalt und das Arbeitsmarktservice können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
+
 ## § 99c
 <!-- {"label":"§ 99c","id":"NOR12095583","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
 
@@ -1239,6 +1246,11 @@ gebühren.
 **ABSCHNITT VI**
 **Bedienstete**
 § 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß § 460 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes auch auf den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt anzuwenden ist.
+
+## § 159b
+<!-- {"label":"§ 159b","id":"NOR12095658","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+§ 159b. Die Versicherungsnummer nach § 31 Abs. 3 Z 14 des Allgemeinen Sozialversicherungsgesetzes sowie die bei den Sozialversicherungsträgern (beim Hauptverband der österreichischen Sozialversicherungsträger) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden.
 
 ## § 159c
 <!-- {"label":"§ 159c","id":"NOR12095659","since":"1986-01-01"} -->
