@@ -48,9 +48,9 @@ language_status: "official"
 (3) Fehlt die im Abs. 1 lit. f angeführte Angabe, so hat der Apotheker dies nach Feststellung zu ergänzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40034569","since":"2002-09-01","amended_by":"BGBl. I Nr. 139/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40043907","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 4. (1) Ein Rezept verliert seine Gültigkeit, wenn die erste Abgabe nicht spätestens einen Monat nach dem auf ihm angegebenen Ausstellungsdatum erfolgt, jedenfalls aber sechs Monate nach dem Ausstellungsdatum.
+§ 4. (1) Ein Rezept verliert zwölf Monate nach seinem Ausstellungsdatum seine Gültigkeit, sofern nicht der Verschreibende einen kürzeren Gültigkeitszeitraum auf dem Rezept vermerkt hat, oder die erste Abgabe nicht spätestens einen Monat nach dem auf dem Rezept angegebenen Ausstellungsdatum erfolgt.
 (2) Sofern vom Verschreibenden auf dem Rezept nichts anderes vermerkt ist, darf die Abgabe fünfmal wiederholt werden. Die wiederholte Abgabe ist verboten, wenn das Arzneimittel auf Grund der gemäß § 1 erlassenen Verordnungen einer solchen Abgabebeschränkung (Wiederholungsverbot) unterworfen ist und der Verschreibende auf dem Rezept nicht ausdrücklich die wiederholte Abgabe angeordnet hat.
 (3) Bei jeder Abgabe eines rezeptpflichtigen Arzneimittels ist auf dem Rezept die Bezeichnung der Apotheke, der Tag der Abgabe und das Kennzeichen des Expedierenden zu vermerken.
 (4) Die Abgabe eines rezeptpflichtigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften des § 3 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
