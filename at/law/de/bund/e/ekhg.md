@@ -172,3 +172,13 @@ Aufhebung bisheriger Vorschriften.
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 69/1968, zu den §§ 2, 12, 13, 15, 16, 22 und 24, BGBl. Nr. 48/1959)**
 Dieses Bundesgesetz ist nur auf Unfälle anzuwenden, die sich nach seinem Inkrafttreten ereignen. Für Unfälle, die sich vorher ereignet haben, gelten die bisherigen Vorschriften.
+
+## Art. 35
+<!-- {"label":"Art. 35","id":"NOR12160203","since":"1976-04-01"} -->
+
+**Artikel XXXV**
+**(Anm.: aus BGBl. Nr. 91/1976, zu den §§ 15 und 16, BGBl. Nr. 48/1959)**
+- 1. Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, mit dem 1. April 1976 in Kraft.
+(Anm.: Z 2 bis 7 ÜR zu den Artikeln der Sammelnovelle, BGBl. Nr. 91/1976.)
+- 8. Die Art. XXI Z 1 bis 3, XXIII uns XXX gelten nicht für Unfälle, die sich vor Inkrafttreten dieses Bundesgesetzes ereignet haben.
+(Anm.: Z 9 und 10 ÜR zu den Artikeln der Sammelnovelle, BGBl. Nr. 91/1976.)
