@@ -324,13 +324,13 @@ Artikel 27. (1) Die Gesetzgebungsperiode des Nationalrates dauert vier Jahre, vo
 (2) Der neugewählte Nationalrat ist vom Bundespräsidenten längstens innerhalb dreißig Tagen nach der Wahl einzuberufen. Diese ist von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat am Tag nach dem Ablauf des vierten Jahres der Gesetzgebungsperiode zusammentreten kann.
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR12012623","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 28","id":"NOR12014183","since":"1993-10-01","amended_by":"BGBl. Nr. 508/1993"} -->
 
 Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu einer ordentlichen Tagung ein, die nicht vor dem 15. September beginnen und nicht länger als bis zum 15. Juli des folgenden Jahres währen soll.
 (2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat zu einer außerordentlichen Tagung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen zwei Wochen nach Eintreffen des Verlangens beim Bundespräsidenten zusammentritt; die Einberufung bedarf keiner Gegenzeichnung. Zur Einberufung einer außerordentlichen Tagung auf Antrag von Mitgliedern des Nationalrates oder auf Antrag des Bundesrates ist ein Vorschlag der Bundesregierung nicht erforderlich.
 (3) Der Bundespräsident erklärt die Tagungen des Nationalrates auf Grund Beschlusses des Nationalrates für beendet.
 (4) Bei Eröffnung einer neuen Tagung des Nationalrates innerhalb der gleichen Gesetzgebungsperiode werden die Arbeiten nach dem Stand fortgesetzt, in dem sie sich bei der Beendigung der letzten Tagung befunden haben. Bei Beendigung einer Tagung können einzelne Ausschüsse vom Nationalrat beauftragt werden, ihre Arbeiten fortzusetzen.
-(5) Innerhalb einer Tagung beruft der Präsident des Nationalrates die einzelnen Sitzungen ein. Wenn innerhalb einer Tagung die im Bundesgesetz über die Geschäftsordnung des Nationalrates festgesetzte Anzahl der Mitglieder des Nationalrates oder die Bundesregierung es verlangt, ist der Präsident verpflichtet, eine Sitzung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen fünf Tagen nach Eintreffen des Verlangens beim Präsidenten zusammentritt.
+(5) Innerhalb einer Tagung beruft der Präsident des Nationalrates die einzelnen Sitzungen ein. Wenn innerhalb einer Tagung die im Bundesgesetz über die Geschäftsordnung des Nationalrates festgesetzte Anzahl der Mitglieder des Nationalrates oder die Bundesregierung es verlangt, ist der Präsident verpflichtet, eine Sitzung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen acht Tagen nach Eintreffen des Verlangens beim Präsidenten zusammentritt.
 (6) Für den Fall, daß die gewählten Präsidenten des Nationalrates an der Ausübung ihres Amtes verhindert oder deren Ämter erledigt sind, hat das Bundesgesetz über die Geschäftsordnung des Nationalrates Sonderbestimmungen über die Einberufung des Nationalrates zu treffen.
 
 ## Art. 29
@@ -553,11 +553,12 @@ Art. 51c. (1) Die Mitwirkung des Nationalrates an der Haushaltsführung gemäß 
 (2) Der Bundesminister für Finanzen hat dem im Abs. 1 genannten Ausschuß des Nationalrates über die gemäß Art. 51a Abs. 2 sowie Art. 51b Abs. 2 bis 4 getroffenen Maßnahmen vierteljährlich zu berichten. Weitere Berichte sind diesem Ausschuß nach Maßgabe besonderer bundesgesetzlicher Vorschriften zu übermitteln.
 
 ## Art. 52
-<!-- {"label":"Art. 52","id":"NOR12006074","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
+<!-- {"label":"Art. 52","id":"NOR12014184","since":"1993-10-01","amended_by":"BGBl. Nr. 508/1993"} -->
 
 Artikel 52. (1) Der Nationalrat und der Bundesrat sind befugt, die Geschäftsführung der Bundesregierung zu überprüfen, deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen sowie ihren Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben.
-(2) Jedes Mitglied des Nationalrates und des Bundesrates ist befugt, in den Sitzungen des Nationalrates oder des Bundesrates kurze mündliche Anfragen an die Mitglieder der Bundesregierung zu richten.
-(3) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, sowie durch die Geschäftsordnung des Bundesrates getroffen.
+(2) Kontrollrechte gemäß Abs. 1 bestehen gegenüber der Bundesregierung und ihren Mitgliedern auch in bezug auf Unternehmungen, an denen der Bund mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist und die der Kontrolle des Rechnungshofes unterliegen. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen gleichzuhalten. Dies gilt auch für Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
+(3) Jedes Mitglied des Nationalrates und des Bundesrates ist befugt, in den Sitzungen des Nationalrates oder des Bundesrates kurze mündliche Anfragen an die Mitglieder der Bundesregierung zu richten.
+(4) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, sowie durch die Geschäftsordnung des Bundesrates getroffen.
 
 ## Art. 52a
 <!-- {"label":"Art. 52a","id":"NOR12013615","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
@@ -566,6 +567,12 @@ Artikel 52a. (1) Zur Überprüfung von Maßnahmen zum Schutz der verfassungsmä�
 (2) Die ständigen Unterausschüsse sind befugt, von den zuständigen Bundesministern alle einschlägigen Auskünfte und Einsicht in die einschlägigen Unterlagen zu verlangen. Dies gilt nicht für Auskünfte und Unterlagen, insbesondere über Quellen, deren Bekanntwerden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde.
 (3) Die ständigen Unterausschüsse können auch außerhalb der Tagungen des Nationalrates zusammentreten, wenn sich die Notwendigkeit hiezu ergibt.
 (4) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+
+## Art. 52b
+<!-- {"label":"Art. 52b","id":"NOR12014185","since":"1993-10-01","amended_by":"BGBl. Nr. 508/1993"} -->
+
+Art. 52b. (1) Zur Überprüfung eines bestimmten Vorganges in einer der Kontrolle des Rechnungshofes unterliegenden Angelegenheit der Bundesgebarung wählt der Ausschuß gemäß Art. 126d Abs. 2 B-VG einen ständigen Unterausschuß. Diesem Unterausschuß muß mindestens ein Mitglied jeder im Hauptausschuß des Nationalrates vertretenen Partei angehören.
+(2) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 
 ## Art. 53
 <!-- {"label":"Art. 53","id":"NOR12008099","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
