@@ -12,15 +12,8 @@ language_status: "official"
 
 # Nationalbankgesetz 1984
 
-## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12048268","since":"1984-02-01"} -->
-
-ARTIKEL I
-Allgemeine Bestimmungen
-§ 1. Die Rechtsverhältnisse der Oesterreichischen Nationalbank werden nach Maßgabe dieses Bundesgesetzes geordnet.
-
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12048269","since":"1984-02-01"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12056940","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 § 2. (1) Die Oesterreichische Nationalbank ist eine Aktiengesellschaft; sie ist die Notenbank der Republik Österreich.
 (2) Sie hat die Aufgabe, den Geldumlauf in Österreich zu regeln und für den Zahlungsausgleich mit dem Ausland Sorge zu tragen.
@@ -32,21 +25,23 @@ des Auslandes erhalten bleibt.
 den volkswirtschaftlichen Erfordernissen Rechnung tragende Verteilung
 der von ihr der Wirtschaft zur Verfügung zu stellenden Kredite zu
 sorgen.
+(5) Sie hat ferner die Errichtung und die Aufrechterhaltung geeigneter Zahlungsverkehrssysteme zu unterstützen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12048270","since":"1984-02-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR12056942","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 3. Die Oesterreichische Nationalbank kann sich - unbeschadet der
-Aufrechterhaltung ihrer vollen Handlungsfreiheit bei Erfüllung ihrer
-Aufgaben im Rahmen dieses Bundesgesetzes - organisatorisch und
-finanziell an den internationalen Einrichtungen beteiligen, die mit
-der Kooperation der Notenbanken zusammenhängen oder sonst die
-internationale Zusammenarbeit auf währungs- und kreditpolitischem
-Gebiete zum Ziele haben und fördern; für die gleichen Zwecke kann sie
-im eigenen Namen und für eigene Rechnung auch an den Maßnahmen oder
-Transaktionen solcher Einrichtungen, an denen ihr selbst oder der
-Republik Österreich Beteiligungen zustehen, teilnehmen.
-(BGBl. Nr. 276/1969, Art. I Z 1)
+§ 3. (1) Die Oesterreichische Nationalbank kann sich - unbeschadet
+der Aufrechterhaltung ihrer vollen Handlungsfreiheit bei Erfüllung
+ihrer Aufgaben im Rahmen dieses Bundesgesetzes -
+organisatorisch und finanziell an den internationalen Einrichtungen
+beteiligen, die mit der Kooperation der Notenbanken
+zusammenhängen oder sonst die internationale Zusammenarbeit auf
+währungs- und kreditpolitischem Gebiete zum Ziele haben und
+fördern; für die gleichen Zwecke kann sie im eigenen Namen und für
+eigene Rechnung auch an den Maßnahmen oder Transaktionen solcher
+Einrichtungen, an denen ihr selbst oder der Republik Österreich
+Beteiligungen zustehen, teilnehmen.
+(2) Die Oesterreichische Nationalbank kann sich an in- und ausländischen Unternehmungen beteiligen, soweit dies der Erfüllung der ihr gesetzlich übertragenen Aufgaben dient; sie kann sich insbesondere auch an solchen Einrichtungen beteiligen, deren Zweck auf die Errichtung oder Aufrechterhaltung geeigneter Zahlungsverkehrssysteme gerichtet ist.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12048271","since":"1984-02-01"} -->
@@ -58,14 +53,9 @@ beobachten hat, ist auf die Wirtschaftspolitik der Bundesregierung
 Bedacht zu nehmen.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12048272","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR12056945","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 5. (1) Die Banknoten und die Aktien der Oesterreichischen
-Nationalbank werden so gezeichnet, daß dem Firmenwortlaut
-„Oesterreichische Nationalbank'' der Präsident, ein Generalrat und
-der Generaldirektor ihre Unterschrift beifügen. Falls der Präsident
-oder der Generaldirektor verhindert sind, zeichnen ihre
-Stellvertreter.
+§ 5. (1) Die Banknoten und die Aktien der Oesterreichischen Nationalbank werden so gezeichnet, daß dem Firmenwortlaut „Oesterreichische Nationalbank'' der Präsident, ein Generalrat und der Gouverneur ihre Unterschrift beifügen. Falls der Präsident oder der Gouverneur verhindert sind, zeichnen ihre Stellvertreter.
 (2) In folgenden Fällen wird die Firma der Bank vom Präsidenten und einem weiteren Mitglied des Generalrates gezeichnet:
 - 1. Stellungnahmen zu Gesetzentwürfen (§ 21 Z 1);
 - 2. Verlautbarungen betreffend die Festsetzung des Zinsfußes im Eskont- und Darlehensgeschäft (§ 21 Z 2);
@@ -77,9 +67,9 @@ Stellvertreter.
 (5) Die Bank führt in ihrem Siegel das Wappen der Republik Österreich; sie ist nicht verpflichtet, ihre Firma oder ihre geschäftsführenden Organe im Firmenbuch eintragen zu lassen.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12048273","since":"1984-02-01"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR12056947","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 6. Die Bank hat ihren Sitz in Wien, wo sich die Hauptanstalt befindet. In den Hauptstädten der Bundesländer sind Zweiganstalten zu errichten. Zur Errichtung anderer Zweiganstalten oder deren Auflassung bedarf es der Zustimmung des Bundesministers für Finanzen.
+§ 6. Die Oesterreichische Nationalbank hat ihren Sitz in Wien, wo sich die Hauptanstalt befindet. In den Hauptstädten der Bundesländer können Zweiganstalten errichtet werden.
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12048274","since":"1984-02-01"} -->
@@ -90,29 +80,28 @@ Stellvertreter.
 (4) Hinsichtlich der Zulässigkeit der Übermittlung von Daten im Sinne des § 7 Abs. 2 DSG, BGBl. Nr. 565/1978, an die Oesterreichische Nationalbank ist diese den Organen des Bundes gleichzustellen. (BGBl. Nr. 47/1981, Art. I Z 3)
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12048275","since":"1984-02-01"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR12056949","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 ARTIKEL II
 Grundkapital und Aktionäre
 § 8. (1) Das Grundkapital der Bank beträgt 150 Millionen Schilling und ist in 150 000 auf Namen lautende Aktien zu je 1 000 Schilling zerlegt. Die Bank kann Sammelstücke in Abschnitten zu 100, 500 und 1 000 Aktien ausgeben.
-(2) Die Namen der Aktionäre werden bei der Oesterreichischen Nationalbank in ein Aktienbuch eingetragen.
-(3) Die Übertragung der Aktienrechte erfolgt durch die Eintragung im Aktienbuch und die gleichzeitige Umschreibung der Aktien.
+(2) Die Namen der Aktionäre werden bei der Oesterreichischen Nationalbank in ein Aktienbuch eingetragen. Im Verhältnis zur Oesterreichischen Nationalbank gilt als Aktionär, wer als solcher im Aktienbuch eingetragen ist.
+(3) Jede Übertragung von Aktien bedarf zu ihrer Rechtswirksamkeit der ausdrücklichen Zustimmung der Generalversammlung.
 (4) Der auf die Aktien entfallende Gewinn wird bei Fälligkeit an die Aktionäre ausgeschüttet.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12048276","since":"1984-02-01"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR12056951","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 9. (1) Aktionäre können nur österreichische Staatsbürger sowie juristische Personen und Unternehmen sein, die ihren Sitz in Österreich haben.
-(2) Die Hälfte des Grundkapitals wird vom Bund gezeichnet. Das hiezu erforderliche Kapital kann in der Weise aufgebracht werden, daß der Gegenwert des der Nationalbank zukommenden Währungsgoldes, der von der Bundesschuld abzuschreiben ist, um den für die Zeichnung der Aktien erforderlichen Betrag vermindert wird.
-(3) Welche Personen und Unternehmen zur Zeichnung des restlichen Grundkapitals der Bank zugelassen sind, bestimmt die Bundesregierung.
+§ 9. (1) Aktionäre können nur österreichische Staatsbürger oder juristische Personen oder Personengesellschaften des Handelsrechts sein, die ihren Sitz und ihre Hauptverwaltung in Österreich haben und deren Anteile sich weder unmittelbar noch mittelbar mehrheitlich in ausländischer Hand befinden. Fällt eine dieser Voraussetzungen für einen Aktionär weg, so ist er verpflichtet, diesen Umstand unverzüglich dem Generalrat mitzuteilen und seine Aktien zu veräußern. Seine sämtlichen Aktionärsrechte ruhen ab dem Wegfall einer der im ersten Satz genannten Voraussetzungen. Für die Übertragung der Aktien ist § 8 Abs. 3 anzuwenden. Kommt es innerhalb von vier Monaten nach Wegfall einer der im ersten Satz genannten Voraussetzungen zu keiner rechtswirksamen Übertragung der Aktien, so hat die Übertragung an einen von der Generalversammlung zu bestimmenden Erwerber nach Einholung von dessen Zustimmung zu erfolgen. Dieser hat dem Aktionär den Verkaufswert der Aktie gemäß § 62 Abs. 3 Aktiengesetz zu zahlen.
+(2) Die Hälfte des Grundkapitals wird vom Bund gehalten.
 
 ## Art. 3 § 10
-<!-- {"label":"Art. 3 § 10","id":"NOR12048277","since":"1984-02-01"} -->
+<!-- {"label":"Art. 3 § 10","id":"NOR12056952","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 ARTIKEL III
 Generalversammlung
-§ 10. (1) Die regelmäßige Generalversammlung der Aktionäre findet innerhalb der ersten vier Monate eines jeden Geschäftsjahres statt. (BGBl. Nr. 276/1969, Art. I Z 3)
-(2) Auf schriftliches Verlangen von Aktionären mit mindestens einem Viertel des Grundkapitals ist die Abhaltung einer außerordentlichen Generalversammlung binnen 30 Tagen anzuberaumen.
+§ 10. (1) Die regelmäßige Generalversammlung der Aktionäre findet innerhalb der ersten vier Monate eines jeden Geschäftsjahres statt.
+(2) Auf schriftliches Verlangen von Aktionären mit mindestens einem Viertel des Grundkapitals sowie zwecks Beschlußfassung über die Zustimmungserteilung zur Aktienübertragung (§ 8 Abs. 3) ist, sofern dies nicht im Rahmen der regelmäßigen Generalversammlung erledigt werden kann, die Abhaltung einer außerordentlichen Generalversammlung binnen 30 Tagen anzuberaumen, wobei die Frist mit Einlangen der entsprechenden schriftlichen Anträge bei der Oesterreichischen Nationalbank beginnt.
 (3) Die Einberufung der Generalversammlung erfolgt auf Grund eines Beschlusses des Generalrates durch Kundmachung der Bank mindestens 21 Tage vor ihrer Abhaltung.
 
 ## Art. 3 § 11
@@ -146,14 +135,15 @@ Generalversammlung
 (BGBl. Nr. 276/1969, Art. I Z 4)
 
 ## Art. 3 § 16
-<!-- {"label":"Art. 3 § 16","id":"NOR12048283","since":"1984-02-01"} -->
+<!-- {"label":"Art. 3 § 16","id":"NOR12056956","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 § 16. Der Wirkungskreis der Generalversammlung umfaßt:
 - 1. die Entgegennahme des Berichtes des Generalrates über die Geschäftsführung des abgelaufenen Geschäftsjahres;
 - 2. die Genehmigung des Rechnungsabschlusses und Erteilung der Entlastung an den Generalrat und das Direktorium nach Anhörung des Berichtes der Rechnungsprüfer;
 - 3. die Beschlußfassung über die Verwendung des bilanzmäßigen Überschusses und Festsetzung des an die Aktionäre zu verteilenden Gewinnanteiles;
-- 4. die Wahl von sechs Mitgliedern des Generalrates und vier Rechnungsprüfern;
-- 5. die Beschlußfassung über andere von Aktionären eingebrachte Anträge.
+- 4. die Erteilung der Zustimmung zur Übertragung von Aktien der Oesterreichischen Nationalbank (§ 8 Abs. 3);
+- 5. die Wahl von sechs Mitgliedern des Generalrates und vier Rechnungsprüfern;
+- 6. die Beschlußfassung über andere von Aktionären eingebrachte Anträge.
 
 ## Art. 3 § 17
 <!-- {"label":"Art. 3 § 17","id":"NOR12048284","since":"1984-02-01"} -->
@@ -175,37 +165,37 @@ Generalversammlung
 (BGBl. Nr. 276/1969, Art. I Z 6)
 
 ## Art. 4 § 20
-<!-- {"label":"Art. 4 § 20","id":"NOR12048287","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 20","id":"NOR12056959","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 ARTIKEL IV
 Leitung und Verwaltung der Bank
 A. Generalrat
-§ 20. Dem Generalrat obliegt die oberste Leitung und Überwachung der gesamten Geschäftsführung und der Verwaltung des gesamten Vermögens der Bank. Das Direktorium der Bank (§§ 32 bis 36) berichtet periodisch, und zwar in der Regel monatlich, dem Generalrat über die Abwicklung und den Stand der Geschäfte, über die Lage des Geld-, Kapital- und Devisenmarktes, über wichtige geschäftliche Vorfälle, über alle für die Beurteilung der Währungs- und Wirtschaftslage bedeutsamen Vorgänge, über die zur Kontrolle der gesamten Gebarung getroffenen Verfügungen sowie über sonstige, den Betrieb betreffende Vorkommnisse von Bedeutung.
+§ 20. (1) Dem Generalrat obliegt die oberste Leitung und Überwachung der gesamten Geschäftsführung und der Verwaltung des gesamten Vermögens der Bank. Das Direktorium der Bank (§§ 32 bis 36) berichtet periodisch, und zwar in der Regel monatlich, dem Generalrat über die Abwicklung und den Stand der Geschäfte, über die Lage des Geld-, Kapital- und Devisenmarktes, über wichtige geschäftliche Vorfälle, über alle für die Beurteilung der Währungs- und Wirtschaftslage bedeutsamen Vorgänge, über die zur Kontrolle der gesamten Gebarung getroffenen Verfügungen sowie über sonstige, den Betrieb betreffende Vorkommnisse von Bedeutung.
+(2) Der Generalrat hat bei Wahrnehmung seiner Aufgaben auf die von der EZB gemäß Art. 109l Abs. 1 EG-Vertrag zur Aufnahme ihrer vollen Tätigkeit getroffenen Vorkehrungen Bedacht zu nehmen. Sofern die Vorbereitungsarbeiten der EZB innerstaatliche Durchführungsmaßnahmen erforderlich machen, ist dafür das Direktorium zuständig. Es ist hiebei weisungsfrei. Der Generalrat darf keine Beschlüsse fassen, die diese Vorbereitungs- und Umsetzungsmaßnahmen beeinträchtigen könnten.
 
 ## Art. 4 § 21
-<!-- {"label":"Art. 4 § 21","id":"NOR12048288","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 21","id":"NOR12056961","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 § 21. Der Beschlußfassung durch den Generalrat sind insbesondere vorbehalten:
 - 1. die Festlegung der allgemeinen Richtlinien der Währungs- und Kreditpolitik sowie die Stellungnahme zu Gesetzentwürfen, soweit diese wichtige Fragen der Währungs- und Kreditpolitik betreffen;
-(BGBl. Nr. 276/1969, Art. I Z 7 lit. a)
 - 2. die Festsetzung des Zinsfußes im Eskont- und Darlehensgeschäft (§§ 48 und 51);
-- 3. die Bestimmung des Gesamtrahmens für Offenmarkttransaktionen im Sinne der §§ 54 und 55; (BGBl. Nr. 276/1969, Art. I Z 7 lit. b)
-- 4. die Festsetzung der Höhe der Mindestreserven, die die mindestreservepflichtigen Unternehmungen zu halten haben (§ 43), sowie die Festlegung näherer Durchführungsbestimmungen hiezu; (BGBl. Nr. 276/1969, Art. I Z 7 lit. c)
+- 3. die Bestimmung des Gesamtrahmens für Offenmarkttransaktionen im Sinne der §§ 54 und 55;
+- 4. die Festsetzung der Höhe der Mindestreserven, die die mindestreservepflichtigen Unternehmungen zu halten haben (§ 43), sowie die Festlegung näherer Durchführungsbestimmungen hiezu;
 - 5. die Neuaufnahme und die Auflassung von Geschäftszweigen;
 - 6. die Errichtung oder Auflassung von Zweiganstalten (§ 6);
-- 7. die Beteiligung der Bank an internationalen Einrichtungen und deren Maßnahmen oder Transaktionen im Sinne des § 3; (BGBl. Nr. 276/1969, Art. I Z 7 lit. d; BGBl. Nr. 47/1981, Art. I Z 4)
-- 8. die Anrufung eines Schiedsgerichtes gemäß § 41; (BGBl. Nr. 47/1981, Art. I Z 4)
-- 9. die Ausgabe neuer Banknoten und die Festsetzung der Fristen, nach deren Ablauf die Banknoten ihre gesetzliche Zahlkraft verlieren sowie in denen einberufene Banknoten umzuwechseln sind (§§ 61 und 66); (BGBl. Nr. 276/1969, Art. I Z 8; BGBl. Nr. 47/1981, Art. I Z 4)
-- 10. die Genehmigung des Rechnungsabschlusses zwecks Vorlage an die Generalversammlung (§ 68) und die Genehmigung des Kostenvoranschlages für das nächste Geschäftsjahr; (BGBl. Nr. 47/1981, Art. I Z 4)
-- 11. der An- und Verkauf unbeweglichen Vermögens; (BGBl. Nr. 47/1981, Art. I Z 4)
-- 12. die Bewilligung von Auslagen, die nicht im Kostenvoranschlag des betreffenden Jahres vorgesehen sind; (BGBl. Nr. 47/1981, Art. I Z 4)
-- 13. die Festsetzung des Gehaltes des Präsidenten und der Aufwandsentschädigung der Vizepräsidenten; (BGBl. Nr. 47/1981, Art. I Z 4)
-- 14. die Ernennung des Generaldirektors, des Generaldirektorstellvertreters, der übrigen Mitglieder des Direktoriums, des Direktors der Wertpapierdruckerei und der Direktorenstellvertreter sowie ihre Pensionierung, Kündigung oder Entlassung. Die Ernennung kann auf höchstens fünf Jahre vorgenommen werden; erfolgt sie auf eine bestimmte längere Zeit, auf unbestimmte Zeit oder ohne Zeitangabe, ist sie fünf Jahre wirksam. Eine wiederholte Ernennung ist zulässig; (BGBl. Nr. 47/1981, Art. I Z 4 und 5)
-- 15. die Beschlußfassung über die für die Bediensteten der Bank maßgebenden Dienst- und Arbeitsordnungen sowie die die Besoldung und Pensionsbezüge der Bediensteten regelnden Vorschriften (§ 38). (BGBl. Nr. 47/1981, Art. I Z 4)
-- 16. Der Generalrat gibt sich selbst eine Geschäftsordnung und setzt jene für das Direktorium fest; er kann in seiner Geschäftsordnung bestimmen, daß die ihm vorbehaltenen Agenden, insbesondere jene der Z 3, in einem von ihm gewählten Unterausschuß behandelt werden. Diese Unterausschüsse haben in der Sitzung des Generalrates zu berichten. (BGBl. Nr. 47/1981, Art. I Z 4)
+- 7. die Beteiligung der Oesterreichischen Nationalbank an internationalen Einrichtungen und deren Maßnahmen oder Transaktionen sowie an sonstigen in- und ausländischen Unternehmungen im Sinne des § 3.
+- 8. die Anrufung eines Schiedsgerichtes gemäß § 41;
+- 9. die Ausgabe neuer Banknoten und die Festsetzung der Fristen, nach deren Ablauf die Banknoten ihre gesetzliche Zahlkraft verlieren sowie in denen einberufene Banknoten umzuwechseln sind (§§ 61 und 66);
+- 10. die Genehmigung des Rechnungsabschlusses zwecks Vorlage an die Generalversammlung (§ 68) und die Genehmigung des Kostenvoranschlages für das nächste Geschäftsjahr;
+- 11. der An- und Verkauf unbeweglichen Vermögens;
+- 12. die Bewilligung von Auslagen, die nicht im Kostenvoranschlag des betreffenden Jahres vorgesehen sind;
+- 13. die Festsetzung des Gehaltes des Präsidenten und der Aufwandsentschädigung der Vizepräsidenten;
+- 14. die Erstattung von unverbindlichen Dreiervorschlägen an die Bundesregierung für die Ernennung der Mitglieder des Direktoriums durch den Bundespräsidenten nach Durchführung einer Ausschreibung, sowie der Abschluß der Dienstverträge mit den Mitgliedern des Direktoriums;
+- 15. die Beschlußfassung über die für die Bediensteten der Bank maßgebenden Dienst- und Arbeitsordnungen sowie die die Besoldung und Pensionsbezüge der Bediensteten regelnden Vorschriften (§ 38).
+- 16. Der Generalrat gibt sich selbst eine Geschäftsordnung und setzt jene für das Direktorium fest; er kann in seiner Geschäftsordnung bestimmen, daß die ihm vorbehaltenen Agenden, insbesondere jene der Z 3, in einem von ihm gewählten Unterausschuß behandelt werden. Diese Unterausschüsse haben in der Sitzung des Generalrates zu berichten.
 
 ## Art. 4 § 22
-<!-- {"label":"Art. 4 § 22","id":"NOR12053071","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"Art. 4 § 22","id":"NOR12056963","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 § 22. (1) Der Generalrat besteht aus dem Präsidenten, zwei Vizepräsidenten und elf weiteren Mitgliedern.
 (2) Der Präsident, die beiden Vizepräsidenten und weitere fünf Mitglieder des Generalrates werden ernannt, die anderen sechs Mitglieder des Generalrates werden gewählt.
@@ -216,31 +206,31 @@ A. Generalrat
 - 4. der Landwirtschaft und
 - 5. der Angestellten- und Arbeiterschaft
 befinden.
-(4) Im aktiven Dienst des Bundes oder eines Landes stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates oder eines Landtages, der Bundesregierung oder einer Landesregierung können dem Generalrat nicht angehören. Die Einschränkung hinsichtlich im aktiven Dienst des Bundes stehender Personen gilt nicht für Universitätsprofessoren der Rechts- und der Wirtschaftswissenschaften. Von den Mitgliedern des Generalrates dürfen nicht mehr als vier hauptberuflich der Verwaltung von Kreditinstituten angehören; sie können nicht dem Präsidium angehören.
+(4) Im aktiven Dienst des Bundes, eines Landes oder eines Organes der Europäischen Gemeinschaft stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates, eines Landtages oder des Europäischen Parlamentes, der Bundesregierung, einer Landesregierung oder der Europäischen Kommission können dem Generalrat nicht angehören. Die Einschränkung hinsichtlich im aktiven Dienst des Bundes stehender Personen gilt nicht für Universitätsprofessoren der Rechts- und der Wirtschaftswissenschaften. Von den Mitgliedern des Generalrates dürfen nicht mehr als vier hauptberuflich der Verwaltung von Kreditinstituten angehören; sie können nicht dem Präsidium angehören.
 (5) Das nach § 40 ArbVG, BGBl. Nr. 22/1974, zuständige Belegschaftsorgan ist berechtigt, zu Verhandlungen über Personal-, Sozial- und Wohlfahrtsangelegenheiten zwei Vertreter zu entsenden. Diese Vertreter haben bei Ausübung ihrer Befugnisse dieselben Rechte und Pflichten wie die Mitglieder des Generalrates.
 
 ## Art. 4 § 23
-<!-- {"label":"Art. 4 § 23","id":"NOR12048290","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 23","id":"NOR12056965","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 23. (1) Der Präsident wird vom Bundespräsidenten auf die Dauer von fünf Jahren ernannt. Der abtretende Präsident kann wieder ernannt werden. Der Präsident kann während seiner Amtsdauer vom Bundespräsidenten nur dann abberufen werden, wenn er die Voraussetzungen seiner Ernennung verloren hat oder durch länger als ein Jahr an der Ausübung seiner Funktion behindert ist.
-(2) Der Präsident bezieht aus den Mitteln der Bank ein Gehalt, dessen Höhe vom Generalrat festzusetzen und vom Bundesminister für Finanzen zu genehmigen ist.
+§ 23. (1) Der Präsident wird vom Bundespräsidenten auf die Dauer von fünf Jahren ernannt. Der abtretende Präsident kann wieder ernannt werden. Der Präsident kann während seiner Amtsdauer vom Bundespräsidenten nur abberufen werden, wenn eine der Ernennungsvoraussetzungen nach § 22 Abs. 3 erster Satz oder eine der Voraussetzungen für die Ausübung des Amtes nach § 22 Abs. 4 nicht mehr erfüllt wird oder wenn der Präsident eine schwere Verfehlung begangen hat. Als Verlust der Voraussetzungen für die Ausübung des Amtes gilt auch die Verhinderung des Präsidenten an der Ausübung seiner Funktion für einen ein Jahr übersteigenden Zeitraum.
+(2) Der Präsident bezieht aus den Mitteln der Oesterreichischen Nationalbank ein Gehalt, dessen Höhe vom Generalrat festzusetzen ist.
 (3) Der Präsident führt in allen Sitzungen des Generalrates den Vorsitz. Er kontrolliert die Durchführung der Beschlüsse des Generalrates und übt in dessen Namen die ständige Überwachung der Verwaltung des Vermögens und des gesamten Geschäftsbetriebes der Bank aus. Er kann gegen Entscheidungen des Direktoriums über Gegenstände der laufenden Geschäftsführung und der inneren Verwaltung Einspruch erheben. Wird zwischen dem Präsidenten und dem Direktorium keine Einigung erzielt, so wird die Angelegenheit dem Generalrat zur Beschlußfassung vorgelegt.
 (4) Im Falle seiner Verhinderung wird der Präsident in allen seinen Funktionen vom ersten Vizepräsidenten und, falls auch dieser verhindert sein sollte, vom zweiten Vizepräsidenten vertreten.
 
 ## Art. 4 § 24
-<!-- {"label":"Art. 4 § 24","id":"NOR12048291","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 24","id":"NOR12056967","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 24. (1) Der erste und der zweite Vizepräsident werden von der Bundesregierung auf die Dauer von fünf Jahren ernannt. Die abtretenden Vizepräsidenten können wieder ernannt werden. Ein Vizepräsident kann während seiner Amtsdauer von der Bundesregierung nur dann abberufen werden, wenn er die Voraussetzungen seiner Ernennung verloren hat oder durch länger als ein Jahr an der Ausübung seiner Funktion behindert ist.
-(2) Die Vizepräsidenten beziehen aus den Mitteln der Bank eine Aufwandsentschädigung, die vom Generalrat festzusetzen und vom Bundesminister für Finanzen zu genehmigen ist.
+§ 24. (1) Der erste und der zweite Vizepräsident werden von der Bundesregierung auf die Dauer von fünf Jahren ernannt. Die abtretenden Vizepräsidenten können wieder ernannt werden. Ein Vizepräsident kann während seiner Amtsdauer von der Bundesregierung nur abberufen werden, wenn eine der Ernennungsvoraussetzungen nach § 22 Abs. 3 erster Satz oder eine der Voraussetzungen für die Ausübung des Amtes nach § 22 Abs. 4 nicht mehr erfüllt wird oder wenn der Vizepräsident eine schwere Verfehlung begangen hat oder durch länger als ein Jahr an der Ausübung seiner Funktion verhindert ist. Als Verlust der Voraussetzungen für die Ausübung des Amtes gilt auch die Verhinderung des Vize-Präsidenten an der Ausübung seiner Funktion für einen ein Jahr übersteigenden Zeitraum.
+(2) Die Vizepräsidenten beziehen aus den Mitteln der Oesterreichischen Nationalbank eine Aufwandsentschädigung, die vom Generalrat festzusetzen ist.
 
 ## Art. 4 § 25
-<!-- {"label":"Art. 4 § 25","id":"NOR12048292","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 25","id":"NOR12056969","since":"1998-05-03"} -->
 
 § 25. (1) Fünf Mitglieder des Generalrates werden von der Bundesregierung auf die Dauer von fünf Jahren ernannt, die abtretenden Mitglieder des Generalrates können wieder ernannt werden.
 (2) Falls ein ernanntes Mitglied des Generalrates während seiner Funktionsperiode ausscheidet, hat die Bundesregierung ein neues Mitglied des Generalrates zu ernennen.
 (3) Falls ein von der Generalversammlung gewähltes Mitglied während seiner Funktionsperiode ausscheidet, ist durch die Generalversammlung ein neues Mitglied zu wählen. Für diese Wahl ist § 18 sinngemäß anzuwenden.
 (4) Die Reihe des Ausscheidens der Mitglieder des Generalrates richtet sich nach ihrer Funktionsdauer. Ausgeschiedene Mitglieder des Generalrates können wieder gewählt werden.
-(5) Ein Mitglied des Generalrates, das die für seine Ernennung oder Wahl geforderten Voraussetzungen verliert, wird als ausgeschieden betrachtet.
+(5) Ein Mitglied des Generalrates, das die für seine Ernennung oder Wahl geforderten Voraussetzungen nicht mehr erfüllt oder eine schwere Verfehlung begangen hat, ist, sofern es von der Generalversammlung gewählt wurde, von der Generalversammlung, sofern es ernannt wurde, von der Bundesregierung abzuberufen. Als Verlust der Voraussetzung für die Ausübung des Amtes gilt auch die Verhinderung an der Ausübung der Funktion für einen ein Jahr übersteigenden Zeitraum.
 
 ## Art. 4 § 26
 <!-- {"label":"Art. 4 § 26","id":"NOR12048293","since":"1984-02-01"} -->
@@ -255,10 +245,10 @@ befinden.
 (2) Der Präsident und die Vizepräsidenten leisten diese Angelobung dem Bundespräsidenten, die anderen Mitglieder des Generalrates leisten sie dem Präsidenten der Bank, bekräftigen sie mit ihrem Handschlag und fertigen hierüber eine Urkunde aus.
 
 ## Art. 4 § 28
-<!-- {"label":"Art. 4 § 28","id":"NOR12048295","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 28","id":"NOR12056970","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 § 28. (1) Der Generalrat wird durch den Präsidenten, und zwar in der Regel einmal im Monat, einberufen.
-(2) Auf schriftliches Verlangen von vier Generalratsmitgliedern oder auf Verlangen des Generaldirektors oder des Staatskommissärs muß binnen acht Tagen eine Sitzung des Generalrates einberufen werden.
+(2) Auf schriftliches Verlangen von vier Generalratsmitgliedern oder auf Verlangen des Gouverneurs oder des Staatskommissärs muß binnen acht Tagen eine Sitzung des Generalrates einberufen werden.
 (3) Zu den Sitzungen des Generalrates sind sämtliche Mitglieder und der Staatskommissär unter Angabe der Tagesordnung mittels eingeschriebenen oder persönlich zugestellten Briefes einzuladen.
 
 ## Art. 4 § 29
@@ -270,52 +260,56 @@ befinden.
 (4) Die Beschlüsse werden mit einfacher Stimmenmehrheit gefaßt. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. (BGBl. Nr. 276/1969, Art. I Z 9)
 
 ## Art. 4 § 30
-<!-- {"label":"Art. 4 § 30","id":"NOR12048297","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 30","id":"NOR12056973","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 § 30. (1) In den Verhandlungsprotokollen sind die Namen der anwesenden und vertretenen Mitglieder des Generalrates und die gefaßten Beschlüsse anzuführen. Dem Staatskommissär und jedem anwesenden Mitglied des Generalrates steht es frei, seine vom Mehrheitsbeschluß abweichende Meinung zu Protokoll zu geben.
-(2) Die Verhandlungsprotokolle werden vom Vorsitzenden, vom Generaldirektor und vom Staatskommissär, falls er in der Sitzung anwesend war, gefertigt.
+(2) Die Verhandlungsprotokolle werden vom Vorsitzenden, vom Gouverneur und vom Staatskommissär, falls er in der Sitzung anwesend war, gefertigt.
 
 ## Art. 4 § 31
-<!-- {"label":"Art. 4 § 31","id":"NOR12048298","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 31","id":"NOR12056975","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 31. (1) Wenn in Angelegenheiten, die der Beschlußfassung des Generalrates vorbehalten sind (§ 21), eine Verfügung sich als dringend notwendig erweist, so kann diese auf Grund des Beschlusses eines Exekutivkomitees getroffen werden, dem der Präsident, die beiden Vizepräsidenten, der Generaldirektor und der Generaldirektorstellvertreter angehören. Die Sitzungen dieses Komitees werden vom Präsidenten aus eigenem Antrieb oder über Antrag eines der Mitglieder einberufen. Es ist beschlußfähig, wenn mindestens zwei Mitglieder des Präsidiums und der Generaldirektor oder der Generaldirektorstellvertreter anwesend sind. Beschlüsse des Komitees werden mit Stimmenmehrheit gefaßt.
+§ 31. (1) Wenn in Angelegenheiten, die der Beschlußfassung des Generalrates vorbehalten sind (§ 21), eine Verfügung sich als dringend notwendig erweist, so kann diese auf Grund des Beschlusses eines Exekutivkomitees getroffen werden, dem der Präsident, die beiden Vizepräsidenten, der Gouverneur und der Vize-Gouverneur angehören. Die Sitzungen dieses Komitees werden vom Präsidenten aus eigenem Antrieb oder über Antrag eines der Mitglieder einberufen. Es ist beschlußfähig, wenn mindestens zwei Mitglieder des Präsidiums und der Gouverneur oder der Vize-Gouverneur anwesend sind. Beschlüsse des Komitees werden mit Stimmenmehrheit gefaßt.
 (2) Die gefaßten Beschlüsse sind dem Generalrat in seiner nächsten Sitzung zur Kenntnis zu bringen, dem es vorbehalten bleibt, gemäß § 21 im Gegenstand neuerlich Beschluß zu fassen.
 
 ## Art. 4 § 32
-<!-- {"label":"Art. 4 § 32","id":"NOR12048299","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 32","id":"NOR12056977","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 B. Direktorium
 § 32. (1) Das Direktorium leitet den gesamten Dienstbetrieb und führt die Geschäfte der Bank nach diesem Bundesgesetz und den vom Generalrat aufgestellten Richtlinien. Es trifft in allen Angelegenheiten des Betriebes und der Geschäftsführung, die nicht der Beschlußfassung des Generalrates vorbehalten sind (§ 21), selbständig die Entscheidung.
-(2) Das Direktorium hat dem Generalrat die im § 20 vorgesehenen oder sonstige von ihm abverlangte Berichte zu erstatten und ist berechtigt, durch den Generaldirektor Anträge jeder Art an den Generalrat zu stellen.
-(3) Das Direktorium stellt die Bediensteten der Bank an, soweit deren Anstellung nicht dem Generalrat vorbehalten ist. Dem Direktorium obliegt auch die Pensionierung, Kündigung oder Entlassung der Bediensteten der Bank. (BGBl. Nr. 276/1969, Art. I Z 10)
-(4) Das Direktorium vertritt die Bank gerichtlich und außergerichtlich. (BGBl. Nr. 276/1969, Art. I Z 10)
+(2) Das Direktorium hat dem Generalrat die im § 20 vorgesehenen oder sonstige von ihm abverlangte Berichte zu erstatten und ist berechtigt, durch den Gouverneur Anträge jeder Art an den Generalrat zu stellen.
+(3) Das Direktorium stellt die Dienstnehmer der Oesterreichischen Nationalbank an, soweit deren Ernennung nicht dem Bundespräsidenten vorbehalten ist. Dem Direktorium obliegt auch die Pensionierung, Kündigung oder Entlassung der von ihm angestellten Bediensteten.
+(4) Das Direktorium vertritt die Bank gerichtlich und außergerichtlich.
 
 ## Art. 4 § 33
-<!-- {"label":"Art. 4 § 33","id":"NOR12048300","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 33","id":"NOR12056979","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 33. (1) Das Direktorium besteht aus dem Generaldirektor, dem Generaldirektorstellvertreter und mindestens zwei bis höchstens vier Direktoren.
-(2) Die Mitglieder des Direktoriums sind verpflichtet, die ihnen zukommenden Geschäfte und Obliegenheiten nach bestem Wissen und Gewissen zu besorgen und die Geschäfte in der Weise zu führen, daß die Bank in die Lage versetzt wird, die ihr nach diesem Bundesgesetz obliegenden Aufgaben zu erfüllen. Die Direktoren geloben dem Präsidenten durch Handschlag, ihre Pflichten zu erfüllen, und unterfertigen die Angelobungsurkunde, deren Wortlaut vom Generalrat festgesetzt wird. Die Mitglieder des Direktoriums nehmen an den Sitzungen des Generalrates mit beratender Stimme teil.
+§ 33. (1) Das Direktorium besteht aus dem Gouverneur, dem Vize-Gouverneur und zwei weiteren Mitgliedern.
+(2) Die Mitglieder des Direktoriums werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung erfolgt jeweils auf die Dauer von fünf Jahren; eine Wiederernennung ist zulässig.
+(3) Mitglieder des Direktoriums dürfen ihre Funktion nur hauptberuflich ausüben und können nur Personen sein, welche die österreichische Staatsbürgerschaft besitzen und vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind. Im aktiven Dienst des Bundes, eines Landes oder eines Organes der Europäischen Gemeinschaft stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates, eines Landtages oder des Europäischen Parlaments, der Bundesregierung, einer Landesregierung oder der Europäischen Kommission können dem Direktorium nicht angehören. Die Mitglieder des Direktoriums dürfen auch sonst keiner Tätigkeit nachgehen, die ihre Unabhängigkeit beeinträchtigen würde.
+(4) Die Mitglieder des Direktoriums können aus ihrem Amt nur entlassen werden, wenn sie eine der Voraussetzungen für die Ausübung ihres Amtes (Abs. 3) nicht mehr erfüllen oder eine schwere Verfehlung begangen haben. Als Verlust der Voraussetzungen für die Ausübung des Amtes gilt auch die Verhinderung eines Direktoriumsmitglieds an der Ausübung seiner Funktion für einen ein Jahr übersteigenden Zeitraum.
+(5) Die Mitglieder des Direktoriums sind verpflichtet, die ihnen zukommenden Geschäfte und Obliegenheiten nach bestem Wissen und Gewissen zu besorgen und die Geschäfte in der Weise zu führen, daß die Oesterreichische Nationalbank in die Lage versetzt wird, die ihr nach diesem Bundesgesetz obliegenden Aufgaben zu erfüllen. Die Mitglieder des Direktoriums nehmen an den Sitzungen des Generalrates mit beratender Stimme teil.
 
 ## Art. 4 § 34
-<!-- {"label":"Art. 4 § 34","id":"NOR12048301","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 34","id":"NOR12056980","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 34. (1) Der Generaldirektor führt die Oberleitung sämtlicher Geschäftszweige. Er erstattet in den Sitzungen des Generalrates Bericht und legt dem Generalrat jene Anträge des Direktoriums vor, die der Beschlußfassung des Generalrates vorbehalten sind.
-(2) Der Generaldirektor berichtet dem Präsidenten über die Geschäftsbewegung, Betriebsmittel und die Situation der Bank und hat ihm alle vom Direktorium dem Generalrat zu unterbreitenden Anträge rechtzeitig zur Kenntnis zu bringen.
-(3) Im Falle der Verhinderung wird der Generaldirektor vom Generaldirektorstellvertreter oder in dessen Abwesenheit vom rangältesten Direktoriumsmitglied vertreten.
+§ 34. (1) Der Gouverneur ist Mitglied des EZB-Rates (Art. 109a Abs. 1 EG-Vertrag, Art. 10 ESZB/EZB-Statut) und des Erweiterten Rates der EZB (Art. 45 ESZB/EZB-Statut). Er und sein Vertreter sind bei Wahrnehmung dieser Funktionen weder an Beschlüsse des Direktoriums noch an solche des Generalrates gebunden und unterliegen auch sonst keinerlei Weisungen.
+(2) Der Gouverneur führt die Oberleitung sämtlicher Geschäftszweige. Er erstattet in den Sitzungen des Generalrates Bericht und legt dem Generalrat jene Anträge des Direktoriums vor, die der Beschlußfassung des Generalrates vorbehalten sind.
+(3) Der Gouverneur berichtet dem Präsidenten über die Geschäftsbewegung, Betriebsmittel und die Situation der Bank und hat ihm alle vom Direktorium dem Generalrat zu unterbreitenden Anträge rechtzeitig zur Kenntnis zu bringen.
+(4) Im Falle der Verhinderung wird der Gouverneur vom Vize-Gouverneur oder in dessen Abwesenheit von dem Direktoriumsmitglied mit der längsten Funktionsdauer vertreten; trifft letzteres auf mehrere Direktoriumsmitglieder zu, so kommt die Vertretung dem an Lebensjahren ältesten Direktoriumsmitglied zu.
 
 ## Art. 4 § 35
-<!-- {"label":"Art. 4 § 35","id":"NOR12048302","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 35","id":"NOR12056982","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 § 35. (1) Die Geschäfte des Direktoriums werden in einzelne Geschäftszweige geteilt, an deren Spitze je ein Direktor steht.
-(2) Den einzelnen Direktoren obliegt die selbständige Behandlung und Erledigung jener Geschäfte, deren Führung ihnen durch die Geschäftsordnung für das Direktorium, durch Beschluß des Direktoriums oder durch Verfügung des Generaldirektors übertragen worden ist.
-(3) Im Falle der Verhinderung eines Mitgliedes des Direktoriums wird dieses in allen ihm als Leiter eines Geschäftszweiges zustehenden Funktionen durch den vom Generalrat bestellten Direktorstellvertreter vertreten. Ist auch dieser verhindert, so hat das Direktorium über die Vertretung einen Beschluß zu fassen. (BGBl. Nr. 276/1969, Art. I Z 11)
+(2) Den einzelnen Direktoren obliegt die selbständige Behandlung und Erledigung jener Geschäfte, deren Führung ihnen durch die Geschäftsordnung für das Direktorium, durch Beschluß des Direktoriums oder durch Verfügung des Gouverneurs übertragen worden ist.
+(3) Das Direktorium kann für den Fall der vorübergehenden Verhinderung eines seiner Mitglieder ein anderes Mitglied des Direktoriums zu dessen Stellvertreter bestimmen.
 
 ## Art. 4 § 36
-<!-- {"label":"Art. 4 § 36","id":"NOR12048303","since":"1984-02-01"} -->
+<!-- {"label":"Art. 4 § 36","id":"NOR12056984","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 36. (1) Das Direktorium tritt je nach Bedarf zu Sitzungen zusammen, die vom Generaldirektor einberufen und unter dessen Vorsitz abgehalten werden. Der Präsident hat das Recht, an den Sitzungen teilzunehmen und führt in diesem Fall den Vorsitz. Die Teilnahme der Vizepräsidenten an den Sitzungen des Direktoriums regelt die Geschäftsordnung.
+§ 36. (1) Das Direktorium tritt je nach Bedarf zu Sitzungen zusammen, die vom Gouverneur einberufen und unter dessen Vorsitz abgehalten werden. Der Präsident hat das Recht, an den Sitzungen teilzunehmen und führt in diesem Fall den Vorsitz. Die Teilnahme der Vizepräsidenten an den Sitzungen des Direktoriums regelt die Geschäftsordnung.
 (2) Das Direktorium ist beschlußfähig, wenn wenigstens zwei Direktoren und der Vorsitzende anwesend sind.
-(3) Bei der Abstimmung steht dem Generaldirektor und jedem Direktor (oder in Abwesenheit eines Direktors dessen Stellvertreter) je eine Stimme zu. Bei Stimmengleichheit entscheidet in den vom Generaldirektor geleiteten Sitzungen die Stimme des Generaldirektors. In den Sitzungen, in denen der Präsident den Vorsitz führt, steht diesem eine Stimme nur bei Stimmengleichheit zu.
+(3) Bei der Abstimmung steht dem Gouverneur und jedem Direktor (oder in Abwesenheit eines Direktors dessen Stellvertreter) je eine Stimme zu. Bei Stimmengleichheit entscheidet in den vom Gouverneur geleiteten Sitzungen die Stimme des Gouverneurs. In den Sitzungen, in denen der Präsident den Vorsitz führt, steht diesem eine Stimme nur bei Stimmengleichheit zu.
 
 ## Art. 5 § 37
 <!-- {"label":"Art. 5 § 37","id":"NOR12048304","since":"1984-02-01"} -->
@@ -349,14 +343,16 @@ Verhältnis zum Bund, zu den Ländern und zu den Gemeinden
 § 40. (Entfällt; Abschnitt A Art. III Z 3 der Kundmachung)
 
 ## Art. 7 § 41
-<!-- {"label":"Art. 7 § 41","id":"NOR12048308","since":"1984-02-01"} -->
+<!-- {"label":"Art. 7 § 41","id":"NOR12056989","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 41. (1) Der Bund, die Länder und die Gemeinden dürfen die Mittel der Bank in keiner Weise, also weder mittelbar noch unmittelbar, für ihre Zwecke in Anspruch nehmen, ohne daß sie den Gegenwert in Gold oder Devisen leisten. Die Bank hat jedoch für Zwecke der Kassenführung des Bundes auf Verlangen des Bundesministers für Finanzen kurzfristige Bundesschatzscheine bis zu einem Betrag zu eskontieren, der 5 vH der Bruttojahreseinnahmen des Bundes aus öffentlichen Abgaben, die sich aus dem zuletzt verlautbarten vorläufigen Gebarungserfolg ergeben, nicht überschreiten darf. (BGBl. Nr. 276/1969, Art. I Z 13)
-(2) Der Bund darf während der Dauer der Tätigkeit der Bank kein staatliches Papiergeld ausgeben und selbst keine Maßnahmen treffen, die geeignet sind, die Bank an der Erfüllung der ihr obliegenden Verpflichtungen zu hindern.
-(3) Wegen Verletzung der in den vorangehenden zwei Absätzen festgesetzten Verbote kann der Generalrat in seiner Gesamtheit sowie jedes einzelne Mitglied des Generalrates ein Schiedsgericht anrufen, das innerhalb von drei Tagen mit Ausschluß jedes weiteren Rechtszuges zu entscheiden hat, ob die angefochtenen Verfügungen zu unterbleiben haben oder aufrecht bleiben.
-(4) Das Schiedsgericht besteht aus dem Präsidenten des Obersten Gerichtshofes, der den Vorsitz führt, und vier Mitgliedern, wovon je zwei von der Bundesregierung und von der Bank ernannt werden.
-(5) Das Schiedsgericht faßt nach vorheriger Anhörung des Bundesministers für Finanzen und des Generalrates seine Beschlüsse mit absoluter Stimmenmehrheit.
-(6) Für das Verfahren vor dem Schiedsgericht gelten sinngemäß die Vorschriften der Zivilprozeßordnung.
+**Verbot von Kreditfazilitäten für öffentliche Einrichtungen**
+§ 41. (1) Überziehungs- und andere Kreditfazilitäten bei der Oesterreichischen Nationalbank für Organe oder Einrichtungen der Europäischen Gemeinschaft, für Zentralregierungen, regionale oder lokale Gebietskörperschaften oder für andere öffentlich-rechtliche Körperschaften, sonstige Einrichtungen des öffentlichen Rechts oder öffentliche Unternehmer der EG-Mitgliedstaaten sind gemäß Artikel 104 EG-Vertrag in Verbindung mit der Verordnung (EG) Nr. 3603/93 des Rates vom 13.12.1993 (ABl. Nr. L 332/1 vom 31.12.1993) ebenso verboten wie der unmittelbare Erwerb von Schuldtiteln von diesen Stellen durch die Oesterreichische Nationalbank. Dieses Verbot gilt nicht für Kreditinstitute in öffentlichem Eigentum; diese werden, was die Bereitstellung von Zentralbankgeld betrifft, wie private Kreditinstitute behandelt.
+(2) Der Bund, die Länder und die Gemeinden dürfen auch sonst die Mittel der Oesterreichischen Nationalbank in keiner Weise, und zwar weder mittelbar noch unmittelbar, für ihre Zwecke in Anspruch nehmen, ohne daß sie den Gegenwert in Gold oder Devisen leisten.
+(3) Der Bund darf während der Dauer der Tätigkeit der Bank kein staatliches Papiergeld ausgeben und selbst keine Maßnahmen treffen, die geeignet sind, die Bank an der Erfüllung der ihr obliegenden Verpflichtungen zu hindern.
+(4) Wegen Verletzung der in den vorangehenden zwei Absätzen festgesetzten Verbote kann der Generalrat in seiner Gesamtheit sowie jedes einzelne Mitglied des Generalrates ein Schiedsgericht anrufen, das innerhalb von drei Tagen mit Ausschluß jedes weiteren Rechtszuges zu entscheiden hat, ob die angefochtenen Verfügungen zu unterbleiben haben oder aufrecht bleiben.
+(5) Das Schiedsgericht besteht aus dem Präsidenten des Obersten Gerichtshofes, der den Vorsitz führt, und vier Mitgliedern, wovon je zwei von der Bundesregierung und von der Bank ernannt werden.
+(6) Das Schiedsgericht faßt nach vorheriger Anhörung des Bundesministers für Finanzen und des Generalrates seine Beschlüsse mit absoluter Stimmenmehrheit.
+(7) Für das Verfahren vor dem Schiedsgericht gelten sinngemäß die Vorschriften der Zivilprozeßordnung.
 
 ## Art. 7 § 42
 <!-- {"label":"Art. 7 § 42","id":"NOR12048309","since":"1984-02-01"} -->
@@ -366,16 +362,16 @@ Verhältnis zum Bund, zu den Ländern und zu den Gemeinden
 (3) Die Bundesverwaltung wird ihren Geldverkehr nach Tunlichkeit bei der Bank konzentrieren und die Durchführung ihrer Gold- und Devisenoperationen der Bank übertragen.
 
 ## Art. 8 § 43
-<!-- {"label":"Art. 8 § 43","id":"NOR12053072","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"Art. 8 § 43","id":"NOR12056991","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 ARTIKEL VIII
 Verhältnis zu den Kreditinstituten
 § 43. (1) Die Oesterreichische Nationalbank kann Unternehmungen, die Bankgeschäfte betreiben (in der Folge „mindestreservepflichtige Unternehmungen'' genannt), zur Erfüllung der Zielsetzungen des § 2 Abs. 2 bis 4 verpflichten, gemäß den folgenden Absätzen bestimmte Aktiva als Mindestreserve zu halten.
-(2) Die Höhe der Mindestreserve wird durch Hundertsätze (Mindestreservesätze) der Verpflichtungen der mindestreservepflichtigen Unternehmungen aus der Entgegennahme fremder Gelder bestimmt; hiebei haben Verpflichtungen gegenüber anderen nach diesen Vorschriften mindestreservepflichtigen Unternehmungen außer Betracht zu bleiben. Als Verpflichtungen aus der Entgegennahme fremder Gelder gelten auch Verpflichtungen aus der Emission von Wertpapieren, soweit diese keine Anteilsrechte verkörpern. Sofern auf effektive Fremdwährung lautende Verpflichtungen in die Mindestreservebemessung einbezogen werden, hat dies nur insoweit zu geschehen, als diese Verpflichtungen die Summe der auf effektive Fremdwährung lautenden Forderungen der einzelnen mindestreservepflichtigen Unternehmung im Berichtszeitraum übersteigen.
-(3) Die Mindestreservesätze sind vom Bestand der der Mindestreservebemessung zugrunde liegenden Verpflichtungen zu berechnen; bei Fremdwährungsverpflichtungen können sie - falls eine besondere Liquiditätsbindung geboten ist - außer vom Bestand zusätzlich noch von deren Zuwachs berechnet werden.
-(4) Die Mindestreservesätze werden von der Oesterreichischen Nationalbank unter Bedachtnahme auf die jeweiligen währungs- und kreditpolitischen Verhältnisse festgesetzt. Sie dürfen 25 vH für Sichtverbindlichkeiten sowie 15 vH für befristete Verpflichtungen und Spareinlagen nicht überschreiten; für Fremdwährungsverpflichtungen kann bei der Berechnung der Mindestreserve vom Bestand ein Mindestreservesatz bis zu 25 vH und bei der Berechnung vom Zuwachs zusätzlich bis zu 50 vH des Zuwachses festgesetzt werden. Innerhalb der in diesem Absatz angeführten Grenzen kann die Oesterreichische Nationalbank die Mindestreservesätze für einzelne Gruppen von mindestreservepflichtigen Unternehmungen unter Bedachtnahme auf deren Struktur, Geschäftstätigkeit, Größe und Aufgaben, ferner für einzelne Arten von Verpflichtungen unter Bedachtnahme auf deren Befristung oder auf die Art der Verfügungsmöglichkeit des Gläubigers, in Zollausschlußgebieten auch unter Bedachtnahme auf besondere dort bestehende wirtschaftliche und finanzielle Gegebenheiten verschieden hoch bemessen. In Zollausschlußgebieten hat bei der Einbeziehung von Verpflichtungen, die auf die dort umlaufende Fremdwährung lauten, in die Mindestreservebemessung die in Abs. 2 vorgesehene Saldierung zu unterbleiben.
+(2) Die Höhe der Mindestreserve wird durch Hundertsätze (Mindestreservesätze) der Verpflichtungen der mindestreservepflichtigen Unternehmungen aus der Entgegennahme fremder Gelder bestimmt; hiebei haben Verpflichtungen gegenüber anderen nach diesen Vorschriften mindestreservepflichtigen Unternehmungen außer Betracht zu bleiben. Als Verpflichtungen aus der Entgegennahme fremder Gelder gelten auch Verpflichtungen aus der Emission von Wertpapieren, soweit diese keine Anteilsrechte verkörpern.
+(3) Die Mindestreservesätze sind - je nach den Erfordernissen der Liquiditätsbindung - vom Bestand der der Mindestreservebemessung zugrundeliegenden Verpflichtungen, von deren Zuwachs oder von beidem zu berechnen.
+(4) Die Mindestreservesätze werden von der Oesterreichischen Nationalbank unter Bedachtnahme auf die jeweiligen währungs- und kreditpolitischen Verhältnisse festgesetzt. Sie dürfen 25 vH für Sichtverbindlichkeiten sowie 15 vH für befristete Verpflichtungen und Spareinlagen nicht überschreiten. Innerhalb der in diesem Absatz angeführten Grenzen kann die Oesterreichische Nationalbank die Mindestreservesätze für einzelne Gruppen von mindestreservepflichtigen Unternehmungen unter Bedachtnahme auf deren Struktur, Geschäftstätigkeit, Größe und Aufgaben, ferner für einzelne Arten von Verpflichtungen unter Bedachtnahme auf deren Befristung oder auf die Art der Verfügungsmöglichkeit des Gläubigers, in Zollausschlußgebieten auch unter Bedachtnahme auf besondere dort bestehende wirtschaftliche und finanzielle Gegebenheiten verschieden hoch bemessen.
 (5) Der für die Berechnung vom Zuwachs an Verbindlichkeiten maßgebende Stichtag wird von der Oesterreichischen Nationalbank bestimmt; er darf nicht weiter als ein Jahr vor dem Inkrafttreten der Vorschreibung der Mindestreserve auf Zuwachsbasis zurückliegen.
-(6) Die Mindestreserve ist, soweit im folgenden nicht anderes bestimmt ist, in Guthaben bei der Oesterreichischen Nationalbank zu halten. Von mindestreservepflichtigen Unternehmungen auf Postscheckkonten gehaltene Guthaben werden auf die Mindestreserve angerechnet. Mindestreservepflichtige Unternehmungen, die einem Zentralinstitut angeschlossen sind, haben die Mindestreserve bei ihrem zuständigen Zentralinstitut zu halten. Die Österreichische Postsparkasse und die Zentralinstitute haben für die bei ihnen gehaltenen Mindestreserven in gleicher Höhe Guthaben bei der Oesterreichischen Nationalbank oder gemäß § 41 begebene Bundesschatzscheine als Mindestreserve in der von der Oesterreichischen Nationalbank unter Bedachtnahme auf das jeweils notwendige Ausmaß der Liquiditätsbindung bestimmten Zusammensetzung zu halten.
+(6) Die Mindestreserve ist, soweit im folgenden nicht anderes bestimmt ist, in Guthaben bei der Oesterreichischen Nationalbank zu halten. Von mindestreservepflichtigen Unternehmungen auf Postscheckkonten gehaltene Guthaben werden auf die Mindestreserve angerechnet. Mindestreservepflichtige Unternehmungen, die einem Zentralinstitut angeschlossen sind, können die Mindestreserve auch bei ihrem zuständigen Zentralinstitut halten. Die Österreichische Postsparkasse und die Zentralinstitute haben für die bei ihnen gehaltenen Mindestreserven in gleicher Höhe Guthaben bei der Oesterreichischen Nationalbank als Mindestreserve in der von der Oesterreichischen Nationalbank unter Bedachtnahme auf das jeweils notwendige Ausmaß der Liquiditätsbindung bestimmten Zusammensetzung zu halten.
 (7) Die Oesterreichische Nationalbank stellt fest, ob die mindestreservepflichtigen Unternehmungen über Aktiva der in Abs. 6 genannten Art (Mindestreserve-Ist) in jenem Ausmaß verfügen, das ihre Verpflichtung zum Halten einer Mindestreserve (Mindestreserve-Soll) erfordert. Das Mindestreserve-Soll eines Berichtszeitraumes ist erfüllt, wenn ihm ein zumindest gleich hohes Mindestreserve-Ist gegenübersteht.
 (8) Die Oesterreichische Nationalbank hat mindestreservepflichtigen Unternehmungen, die ihr Mindestreserve-Soll nicht im Sinne des Abs. 7 erfüllen, eine Verzinsung des Fehlbetrages bis zu 5 vH pro Jahr über dem jeweiligen Eskontzinsfuß für jeweils 30 Tage vorzuschreiben.
 (9) Die Oesterreichische Nationalbank ist berechtigt, Durchführungsbestimmungen über den näheren Inhalt der im Mindestreserveverfahren gemäß obiger Bestimmungen verwendeten Begriffe, für die Ermittlung des Mindestreserve-Soll und des Mindestreserve-Ist sowie für das Halten von Mindestreserven zu erlassen. In diesen Durchführungsbestimmungen ist auch festzustellen, welche Verbindlichkeiten bei Errechnung des Mindestreserve-Soll im Hinblick auf ihre Art zur Erfüllung der im Abs. 1 genannten Zielsetzungen nicht berücksichtigt werden müssen.
@@ -403,17 +399,18 @@ Staatsaufsicht
 (2) Für die Zusammensetzung des Schiedsgerichtes und das Verfahren vor dem Schiedsgericht gilt § 41 Abs. 4 bis 6.
 
 ## Art. 10 § 47
-<!-- {"label":"Art. 10 § 47","id":"NOR12048314","since":"1984-02-01"} -->
+<!-- {"label":"Art. 10 § 47","id":"NOR12056995","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 ARTIKEL X
 Geschäfte der Bank
 § 47. Die Bank ist berechtigt:
 - 1. Wechsel, Wertpapiere und Zinsscheine zu eskontieren und weiter zu begeben (§§ 48 und 49);
 - 2. Darlehen gegen Pfand zu erteilen (§§ 51 bis 53);
-- 3. auf dem offenen Markt festverzinsliche, zum amtlichen Börsehandel zugelassene Schuldverschreibungen und vom Bund ausgestellte Schatzscheine und Schatzwechsel zu kaufen und zu verkaufen (§ 54) sowie eigene Kassenscheine zu begeben und rückzulösen (§ 55); (BGBl. Nr. 276/1969, Art. I Z 17 lit. a)
-- 4. Gold zu kaufen und zu verkaufen; (BGBl. Nr. 47/1981, Art. I Z 10)
-- 5. das Devisen- und Valutengeschäft zu betreiben (§ 56); (BGBl. Nr. 276/1969, Art. I Z 17 lit. b)
-- 6. das Depositen-, Einlagen- und Girogeschäft zu betreiben (§§ 57 bis 59); (BGBl. Nr. 276/1969, Art. I Z 17 lit. c)
+- 3. zum amtlichen Handel an einer inländischen Börse zugelassene Schuldverschreibungen, vom Bund ausgestellte Schatzscheine, Schatzwechsel sowie Geldmarktpapiere auf dem offenen Markt zu kaufen und zu verkaufen (§ 54) sowie eigene Kassenscheine zu begeben und rückzulösen (§ 55);
+- 4. Gold zu kaufen, zu verkaufen, zu halten und zu verwalten;
+dies schließt auch den Einsatz neuer Finanzinstrumente zur Absicherung von Goldpositionen ein;
+- 5. das Devisen- und Valutengeschäft zu betreiben (§ 56);
+- 6. das Depositen-, Einlagen- und Girogeschäft zu betreiben (§§ 57 bis 59);
 - 7. kommissionsweise Geschäfte zu besorgen (§ 60).
 
 ## Art. 10 § 48
@@ -460,17 +457,15 @@ B. Darlehensgeschäft
 § 53. Die Bank betrachtet den Inhaber eines von der Hauptanstalt oder einer Zweiganstalt ausgefertigten Pfandscheines als berechtigt, jede überhaupt zulässige Veränderung mit dem Pfand vorzunehmen und dieses auszulösen. Die Bank prüft die Echtheit der erforderlichen Unterschriften nicht und übernimmt keine Haftung für deren Echtheit.
 
 ## Art. 10 § 54
-<!-- {"label":"Art. 10 § 54","id":"NOR12048321","since":"1984-02-01"} -->
+<!-- {"label":"Art. 10 § 54","id":"NOR12057002","since":"1998-05-03"} -->
 
 C. Offenmarktgeschäft
-(BGBl. Nr. 47/1981, Art. I Z 14)
 § 54. (1) Die Oesterreichische Nationalbank ist berechtigt, aus währungspolitischen Gründen auf dem offenen Markt zu kaufen und zu verkaufen:
 - 1. festverzinsliche, zum amtlichen Börsehandel zugelassene Schuldverschreibungen des Bundes, der Länder und der Gemeinden sowie festverzinsliche, zum amtlichen Börsehandel zugelassene Schuldverschreibungen, die von einer der vorgenannten Körperschaften verbürgt sind;
 - 2. kurz- und mittelfristige, verzinsliche und unverzinsliche Schatzscheine oder Schatzwechsel des Bundes;
 - 3. sonstige festverzinsliche, zum amtlichen Börsehandel zugelassene Schuldverschreibungen, die durch Beschluß des Generalrates für belehnbar erklärt wurden.
 (2) Die Bank setzt nach den jeweiligen währungspolitischen Verhältnissen die Bedingungen für den Kauf und Verkauf fest.
-(3) Ein Kauf gemäß Abs. 1 darf nicht dazu dienen, dem Bund, den Ländern oder den Gemeinden entgegen § 41 Abs. 1 Kredithilfe zu leisten.
-(BGBl. Nr. 276/1969, Art. I Z 22)
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 60/1998)
 
 ## Art. 10 § 55
 <!-- {"label":"Art. 10 § 55","id":"NOR12048322","since":"1984-02-01"} -->
@@ -480,11 +475,10 @@ C. Offenmarktgeschäft
 (BGBl. Nr. 276/1969, Art. I Z 23)
 
 ## Art. 10 § 56
-<!-- {"label":"Art. 10 § 56","id":"NOR12048323","since":"1984-02-01"} -->
+<!-- {"label":"Art. 10 § 56","id":"NOR12057003","since":"1998-05-03"} -->
 
 D. Devisen- und Valutengeschäft
-§ 56. Die Bank ist berechtigt, Wechsel, Schecks und Auszahlungen auf auswärtige Plätze sowie ausländische Noten und Münzen, ferner im Inland zahlbare, nicht auf inländische Währung lautende Wechsel im Inland und im Ausland zu kaufen und zu verkaufen, Schecks und Anweisungen auf auswärtige Plätze abzugeben, dem Zahlungsverkehr mit dem Ausland dienende Konten zu führen, im Ausland Inkassi zu besorgen und Zahlungen für fremde Rechnung zu leisten, die zur Führung dieses Geschäftszweiges erforderlichen Guthaben zu halten und die zu ihrer fruchtbringenden Anlegung notwendigen geschäftlichen Transaktionen durchzuführen.
-(BGBl. Nr. 276/1969, Art. I Z 24)
+§ 56. Die Bank ist berechtigt, Wechsel, Schecks und Auszahlungen auf auswärtige Plätze sowie ausländische Noten und Münzen, ferner im Inland zahlbare, nicht auf inländische Währung lautende Wechsel im Inland und im Ausland zu kaufen und zu verkaufen, Schecks und Anweisungen auf auswärtige Plätze abzugeben, dem Zahlungsverkehr mit dem Ausland dienende Konten zu führen, im Ausland Inkassi zu besorgen und Zahlungen für fremde Rechnung zu leisten, die zur Führung dieses Geschäftszweiges erforderlichen Guthaben zu halten und die zu ihrer fruchtbringenden Anlegung notwendigen geschäftlichen Transaktionen durchzuführen. Dies schließt auch den Einsatz neuer Finanzinstrumente sowohl zur Absicherung von Devisenpositionen als auch aus währungspolitischen Erwägungen ein.
 
 ## Art. 10 § 57
 <!-- {"label":"Art. 10 § 57","id":"NOR12048324","since":"1986-11-21"} -->
@@ -517,28 +511,31 @@ F. Kommissionsgeschäft
 § 60. Die Bank ist berechtigt, kommissionsweise Inkassi zu besorgen, für fremde Rechnung nach eingegangener barer Deckung Wertpapiere aller Art, Edelmetalle, Devisen und Valuten zu kaufen und nach vorheriger Lieferung zu verkaufen.
 
 ## Art. 11 § 61
-<!-- {"label":"Art. 11 § 61","id":"NOR12048328","since":"1984-02-01"} -->
+<!-- {"label":"Art. 11 § 61","id":"NOR12057004","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 ARTIKEL XI
 Banknoten
 § 61. (1) Die Bank hat das ausschließliche Recht, Banknoten auszugeben.
 (2) Die Noten der Bank sind gesetzliche Zahlungsmittel und müssen zum vollen Nennwert unbeschränkt angenommen werden, soweit die Verpflichtung nicht in bestimmten Zahlungsmitteln zu erfüllen ist.
 (3) Der Betrag, auf den die einzelnen Banknoten lauten, bedarf der Zustimmung des Bundesministers für Finanzen.
-(4) Vor Ausgabe einer neuen Form von Banknoten hat die Bank deren genaue Beschreibung im Amtsblatt zur Wiener Zeitung zu veröffentlichen. (BGBl. Nr. 276/1969, Art. I Z 27)
+(4) Vor Ausgabe einer neuen Form von Banknoten hat die Bank deren genaue Beschreibung im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
+(5) Die Oesterreichische Nationalbank besitzt das ausschließliche Recht, in Österreich Banknoten herzustellen oder herstellen zu lassen. Die Oesterreichische Nationalbank ist weiters berechtigt, Wertpapiere, sonstige Wertträger und Formulare, die besonderen Sicherheitsanforderungen genügen müssen, herzustellen.
 
 ## Art. 11 § 62
-<!-- {"label":"Art. 11 § 62","id":"NOR12048329","since":"1984-02-01"} -->
+<!-- {"label":"Art. 11 § 62","id":"NOR12057006","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 § 62. (1) Der Gesamtumlauf, nämlich der Notenumlauf, die von der Bank begebenen Kassenscheine sowie die sofort fälligen buchmäßigen Verbindlichkeiten der Bank, muß, insoweit er nicht durch die Bundesschuld gedeckt ist, durch folgende Aktiven voll gedeckt sein:
-- 1. durch Gold; (BGBl. Nr. 47/1981, Art. I Z 16)
+- 1. durch Gold und Forderungen auf Lieferung von Gold;
 - 2. durch Devisen und Valuten;
-- 3. durch die Forderungen der Oesterreichischen Nationalbank aus Beteiligungen, Maßnahmen oder Transaktionen im Sinne des § 3;
-- 4. durch eskontierte Wechsel und sonstige eskontierte Wertpapiere (§§ 41, 48 und 49);
+- 3. durch Forderungen aus Beständen an Sonderziehungsrechten des Internationalen Währungsfonds sowie aus der Beteiligung am Internationalen Währungsfonds und andere Forderungen der Oesterreichischen Nationalbank aus Beteiligungen, Maßnahmen oder Transaktionen im Sinne des § 3 Abs. 1;
+- 4. durch eskontierte Wechsel und sonstige eskontierte Wertpapiere (§§ 48 und 49);
 - 5. durch erteilte Darlehen gegen Pfand (§ 51);
-- 6. durch angekaufte Schuldverschreibungen, Schatzanweisungen oder Schatzwechsel (§ 54);
-- 7. durch im Inland zahlbare Wechsel, die auf ausländische Währung lauten, im übrigen aber dem § 48 entsprechen;
-- 8. durch den Bestand der Bank an umlauffähigen österreichischen Scheidemünzen.
-(BGBl. Nr. 276/1969, Art. I Z 28)
+- 6. durch angekaufte Schuldverschreibungen, Schatzanweisungen oder
+Schatzwechsel (§ 54);
+- 7. durch im Inland zahlbare Wechsel, die auf ausländische Währung
+lauten, im übrigen aber dem § 48 entsprechen;
+- 8. durch den Bestand der Bank an umlauffähigen österreichischen
+Scheidemünzen.
 (2) Die Oesterreichische Nationalbank hat Gold- und Devisenbestände in einer Höhe zu halten, wie es zur Regelung des Zahlungsverkehrs mit dem Ausland und zur Aufrechterhaltung des Wertes der Währung erforderlich ist.
 
 ## Art. 11 § 63
@@ -594,19 +591,19 @@ Rechnungslegung
 (4) Die Verpflichtung zur Bildung und Auflösung der in Abs. 1 Z 1 genannten Reserve richtet sich nach der Risikoeinschätzung bei den valutarischen Beständen. Auflösungen sind über Gewinn- und Verlustkonto zu verrechnen.
 
 ## Art. 12 § 70
-<!-- {"label":"Art. 12 § 70","id":"NOR12048337","since":"1984-02-01"} -->
+<!-- {"label":"Art. 12 § 70","id":"NOR12057014","since":"1998-05-03"} -->
 
 § 70. (1) Die Bank hat den Stand ihrer Aktiven und Passiven vom 7., 15., 23. und Letzten jeden Monats längstens am siebenten Werktag nach diesen Terminen zu veröffentlichen (Wochenausweise).
 (2) Der zur Veröffentlichung bestimmte Stand der Aktiven und der Passiven der Bank hat zu enthalten:
-- 1. Auf der Aktivseite:
-  - a) den Stand an Gold; (BGBl. Nr. 47/1981, Art. I Z 19)
-  - b) den Stand an Devisen und Valuten; (BGBl. Nr. 47/1981, Art. I Z 19)
-  - c) Forderungen aus Beteiligungen, Maßnahmen oder Transaktionen im Sinne des § 3;
-  - d) den Stand an österreichischen Scheidemünzen;
+- 1. Auf der Aktivseite
+  - a) den Bestand an Gold und die Forderungen auf die Lieferung von Gold;
+  - b) den Stand an Devisen und Valuten;
+  - c) die Forderungen aus Beständen an Sonderziehungsrechten des Internationalen Währungsfonds sowie aus der Beteiligung am Internationalen Währungsfonds und andere Forderungen der Oesterreichischen Nationalbank aus Beteiligungen, Maßnahmen oder Transaktionen im Sinne des § 3 Abs. 1;
+  - d) den Stand an österreichischen Scheidemünzen gemäß § 62 Abs. 1 Z 8;
   - e) den Stand der eskontierten Wechsel und sonstigen eskontierten Wertpapiere;
-  - f) den Stand der Darlehen gegen Pfand;
-  - g) den Stand der eskontierten Bundesschatzscheine;
-  - h) den Stand der gemäß § 54 angekauften Schuldverschreibungen, Schatzanweisungen oder Schatzwechsel;
+  - f) den Stand der sonstigen im Inland zahlbaren Wechsel, die den Voraussetzungen des § 48 entsprechen;
+  - g) den Stand der Darlehen gegen Pfand;
+  - h) den Stand der gemäß § 54 angekauften Schuldverschreibungen, Schatzscheine, Schatzwechsel und Geldmarktpapiere;
   - i) den Stand der Bundesschuld;
   - j) die anderen Aktiven.
 - 2. Auf der Passivseite:
@@ -616,7 +613,6 @@ Rechnungslegung
   - d) die Giroverbindlichkeiten und die sonstigen sofort fälligen buchmäßigen Verbindlichkeiten;
   - e) Verbindlichkeiten aus begebenen Kassenscheinen (§ 55);
   - f) die sonstigen Passiven.
-(BGBl. Nr. 276/1969, Art. I Z 33)
 
 ## Art. 13 § 71
 <!-- {"label":"Art. 13 § 71","id":"NOR12048338","since":"1984-02-01"} -->
@@ -711,24 +707,24 @@ Strafbestimmungen
 (BGBl. Nr. 276/1969, Art. I Z 38)
 
 ## Art. 16 § 83
-<!-- {"label":"Art. 16 § 83","id":"NOR12053086","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"Art. 16 § 83","id":"NOR12057022","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 ARTIKEL XVI
 Übergangs- und Schlußbestimmungen
 § 83. (1) Zur Erleichterung der Finanzierung von ERP-Investitionskrediten kann die Oesterreichische Nationalbank Finanzwechsel mit dreimonatiger Laufzeit bis zu der im § 3 Abs. 2 des ERP-Fonds-Gesetzes, BGBl. Nr. 207/1962, festgelegten Höchstsumme in Eskont nehmen und als Deckung im Sinne des § 62 Abs. 1 verwenden.
 (2) Die Wechsel müssen die Unterschriften des Kreditnehmers und eines gemäß § 13 des ERP-Fonds-Gesetzes ermächtigten Kreditinstitutes aufweisen. Der Eskont dieser Wechsel kann solange prolongiert werden, bis der Kredit abgedeckt oder in eine andere Form der Finanzierung übergeleitet wird.
+(3) Die Oesterreichische Nationalbank ist berechtigt, die vom ERP-Fonds zu gewährenden Kredite auch in anderer besicherter Form als durch Eskontierung von Finanzwechseln zu finanzieren. Auf eine derartige Finanzierung finden die Bestimmungen des § 3 Abs. 5 ERP-Fonds-Gesetz, BGBl. Nr. 207/1962, hinsichtlich der Verlustabdeckungspflicht des Fonds sowie des § 12 ERP-Fonds-Gesetz hinsichtlich des Rechts des Fonds zur Zinssatzfestsetzung sinngemäß Anwendung.
 
 ## Art. 16 § 84
-<!-- {"label":"Art. 16 § 84","id":"NOR12048351","since":"1984-02-01"} -->
+<!-- {"label":"Art. 16 § 84","id":"NOR12057024","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 84. (1) Die Besitzer von Aktien der Oesterreichischen Nationalbank, welche nicht auf Grund der Verordnung vom 23. April 1938, dRGBl. I S. 405, gegen 4 1/2%ige Schatzanweisungen des Deutschen Reiches umgetauscht worden sind, erhalten gegen Ablieferung der Aktien bei der Oesterreichischen Nationalbank einen Betrag von 500 S je Aktie.
-(2) Vermögensvermehrungen, die durch Entschädigungen für abgelieferte Aktien (Abs. 1) eintreten, unterliegen nicht den Steuern vom Einkommen und vom Ertrag.
-(BGBl. Nr. 276/1969, Art. I Z 40 und 41)
+**Andere Rechtsvorschriften und sprachliche Gleichbehandlung**
+§ 84. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nicht ausdrücklich etwas anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 16 § 85
-<!-- {"label":"Art. 16 § 85","id":"NOR12048352","since":"1984-02-01"} -->
+<!-- {"label":"Art. 16 § 85","id":"NOR12057025","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 85. Mit Ablauf des 23. September 1955 verlieren die bisherigen Satzungen der Oesterreichischen Nationalbank sowie Art. II des Notenbank-Überleitungsgesetzes, StGBl. Nr. 45/1945 - mit Ausnahme des § 4 - ihre Wirksamkeit.
+§ 85. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## Art. 16 § 86
 <!-- {"label":"Art. 16 § 86","id":"NOR12048353","since":"1984-02-01"} -->
@@ -736,18 +732,27 @@ ARTIKEL XVI
 § 86. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 79 Abs. 1 und 81 der Bundesminister für Justiz, im übrigen der Bundesminister für Finanzen betraut.
 
 ## Art. 16 § 87
-<!-- {"label":"Art. 16 § 87","id":"NOR12048354","since":"1991-12-07","amended_by":"BGBl. Nr. 625/1991"} -->
+<!-- {"label":"Art. 16 § 87","id":"NOR12057027","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 87. § 43 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 625/1991 tritt mit 1. Jänner 1992 in Kraft.
+Allgemeine Übergangsbestimmungen
+§ 87. 1. (Anm.: Tritt am 1.1.1999 in Kraft, vgl. § 89 Abs. 3 idF BGBl. I Nr. 60/1998)
+- 2. (Anm.: Tritt am 1.1.1999 in Kraft, vgl. § 89 Abs. 3 idF BGBl. I Nr. 60/1998)
+- 3. (zu §§ 33 und 34) Die Ernennungen von Mitgliedern des Direktoriums, welche an dem Tag, an dem der Rat in der Zusammensetzung der Staats- und Regierungschefs gemäß Art. 109j Abs. 4 EG-Vertrag bestätigt, welche Mitgliedstaaten die notwendigen Voraussetzungen für die Einführung einer einheitlichen Währung erfüllen, in Geltung stehen, werden in ihrer Laufzeit nicht berührt. Bis zur Neuernennung des Gouverneurs durch den Bundespräsidenten werden die Funktionsbezeichnungen Generaldirektor und Generaldirektor Stellvertreter beibehalten und wird die Funktion gemäß § 34 Abs. 1 vom Präsidenten des Generalrates und im Falle seiner Verhinderung von seinem Vertreter wahrgenommen. § 34 Abs. 1 zweiter Satz ist anzuwenden. Die Neuernennung des Gouverneurs hat spätestens am 15. Juli 1998 mit Wirksamkeit vom 1. September 1998 zu erfolgen.
+- 4. (Anm.: Tritt am 1.1.1999 in Kraft, vgl. § 89 Abs. 3 idF BGBl. I Nr. 60/1998)
+- 5. (Anm.: Tritt am 1.1.1999 in Kraft, vgl. § 89 Abs. 3 idF BGBl. I Nr. 60/1998)
+- 6. (Anm.: Tritt am 1.1.1999 in Kraft, vgl. § 89 Abs. 3 idF BGBl. I Nr. 60/1998)
+- 7. (Anm.: Tritt am 1.1.1999 in Kraft, vgl. § 89 Abs. 3 idF BGBl. I Nr. 60/1998)
+- 8. (Anm.: Tritt am 1.1.1999 in Kraft, vgl. § 89 Abs. 3 idF BGBl. I Nr. 60/1998)
 
 ## Art. 16 § 88
-<!-- {"label":"Art. 16 § 88","id":"NOR12057029","since":"1998-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"Art. 16 § 88","id":"NOR12057030","since":"1998-05-03"} -->
 
-Bis zur Teilnahme an der dritten Stufe der WWU geltende
-Bestimmungen
+**Bis zur Teilnahme an der dritten Stufe der WWU geltende**
+**Bestimmungen**
 § 88. (1) Auf Geschäftsjahre, deren Bilanzstichtag nach dem 31. Dezember 1997 und vor dem Beitritt Österreichs zur dritten Stufe der WWU ohne Ausnahmeregelung im Sinne des Artikels 109k EG-Vertrag liegt, ist § 67 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 mit folgender Änderung anzuwenden:
 (Anm.: Die Änderung wurde eingearbeitet)
-(2) (Anm.: Tritt am 3.5.1998 in Kraft, vgl § 89 Abs. 1 idF BGBl. I Nr. 60/1998)
+(2) Bis zu dem Tag, ab dem Österreich an der dritten Stufe der WWU ohne Ausnahmeregelung im Sinne des Art. 109k EG-Vertrag teilnimmt, sind die Bestimmungen des Nationalbankgesetzes in der Fassung der Bestimmungen des BGBl. I Nr. 60/1998, welche vor dem ersten Tag der Teilnahme Österreichs an der WWU in Kraft getreten sind, mit folgenden Änderungen anzuwenden:
+(Anm.: Die Änderungen wurden eingearbeitet)
 
 ## Art. 16 § 89
 <!-- {"label":"Art. 16 § 89","id":"NOR12057031","since":"1998-04-25","amended_by":"BGBl. I Nr. 60/1998"} -->
