@@ -47,6 +47,12 @@ language_status: "official"
 **Meldung in der Krankenversicherung der Rentner.**
 § 38. Die Träger der Pensionsversicherung haben alle für den Beginn und das Ende der Krankenversicherung des Rentners maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung dem zuständigen Träger der Krankenversicherung unverzüglich bekanntzugeben.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12093485","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**Meldung der freiwillig Versicherten.**
+§ 39. Die nach den §§ 16 bis 20 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem zuständigen Versicherungsträger binnen einer Woche zu melden. Die gemäß § 19a Selbstversicherten haben die Meldungen dem zuständigen Krankenversicherungsträger zu erstatten. Diese Meldungen wirken auch für den Bereich der Pensionsversicherung.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12093496","since":"1956-01-01"} -->
 
@@ -105,6 +111,27 @@ language_status: "official"
 **Entstehen der Leistungsansprüche.**
 § 85. Die Ansprüche auf die Leistungen aus der Kranken-, Unfall- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die im Zweiten, Dritten und Vierten Teil dieses Bundesgesetzes hiefür vorgesehenen Voraussetzungen erfüllt werden.
 
+## § 87
+<!-- {"label":"§ 87","id":"NOR12093548","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**Verschollenheit.**
+§ 87. (1) Die Verschollenheit ist bei der Anwendung der Bestimmungen dieses Bundesgesetzes dem Tode gleichzuhalten. Als verschollen gilt hiebei, wessen Aufenthalt länger als ein Jahr unbekannt ist, ohne daß Nachrichten darüber vorliegen, ob er in dieser Zeit noch gelebt hat oder gestorben ist, sofern nach den Umständen hiedurch ernstliche Zweifel an seinem Fortleben begründet werden. Als verschollen gilt nicht, wessen Tod nach den Umständen nicht zweifelhaft ist.
+(2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
+(3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der nach Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12093565","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen.**
+§ 101. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12093590","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+§ 112. (1) Die Bestimmungen des § 111 sind auf Dienstgeber beziehungsweise deren Bevollmächtigte entsprechend anzuwenden, die der von ihnen nach § 34 Abs. 2 übernommenen Pflicht zur Vorlage von Entgeltlisten nicht oder nicht rechtzeitig nachkommen oder in diesen Listen unwahre Angaben machen oder die die Bestätigung nach § 361 Abs. 3 nicht oder nicht rechtzeitig ausstellen. Die Bestimmungen des § 111 sind auch auf Betriebsinhaber oder deren Beauftragte entsprechend anzuwenden, die das Betreten beziehungsweise Besichtigen des Betriebes (Anstalt, Einrichtung und dergleichen) durch fachkundige Organe der Träger der Unfallversicherung (§ 187 Abs. 2) verweigern.
+(2) Die Bestimmungen des § 111 sind auch auf andere als die im § 111 bezeichneten Personen bei Verstößen gegen die ihnen auf Grund dieses Bundesgesetzes obliegende Melde-, Anzeige- und Auskunftspflicht anzuwenden.
+(3) Für Geldstrafen, die über einen Bevollmächtigten verhängt werden, haftet der Dienstgeber zur ungeteilten Hand mit dem Bestraften.
+
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12093598","since":"1956-01-01"} -->
 
@@ -116,12 +143,25 @@ language_status: "official"
 **Leistungen bei Satzungsänderungen.**
 § 127. Durch eine Satzungsänderung kann für Versicherungsfälle, die bereits eingetreten sind, die satzungsmäßige Mehrleistung erhöht, nicht aber herabgesetzt werden.
 
+## § 131a
+<!-- {"label":"§ 131a","id":"NOR12093611","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten).**
+§ 131a. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge (§ 338) nicht zur Verfügung, so hat der Versicherungsträger dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Der Versicherungsträger kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
+
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12093647","since":"1956-01-01"} -->
 
 **Heilmittel und Heilbehelfe.**
 § 160. (1) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 136 und 137 gewährt.
 (2) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagetücher, wasserundurchlässige Einlagen, Hautpulver und dergleichen) beigestellt werden.
+
+## § 180
+<!-- {"label":"§ 180","id":"NOR12093667","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**Besondere Bemessungsgrundlage für Personen unter 30 Jahren.**
+§ 180. (1) Befand sich der Versicherte zur Zeit des Eintrittes des Versicherungsfalles noch in einer Berufs- oder Schulausbildung, so wird von dem Zeitpunkt ab, in dem die begonnene Ausbildung voraussichtlich abgeschlossen gewesen wäre, die Bemessungsgrundlage jeweils nach der Beitragsgrundlage errechnet, die für Personen gleicher Ausbildung durch Kollektivvertrag festgesetzt ist oder sonst von ihnen in der Regel erreicht wird; hiebei sind solche Erhöhungen der Beitragsgrundlage nicht zu berücksichtigen, die der Versicherte erst nach Vollendung seines 30. Lebensjahres erreicht hätte.
+(2) Die Bestimmung des Abs. 1 ist entsprechend für Versicherte anzuwenden, die zur Zeit des Eintrittes des Versicherungsfalles noch nicht 30 Jahre alt waren, sofern die Errechnung der Bemessungsgrundlage auf diese Art für den Versicherten günstiger ist.
 
 ## § 185
 <!-- {"label":"§ 185","id":"NOR12093675","since":"1956-01-01"} -->
@@ -192,6 +232,22 @@ language_status: "official"
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
 
+## § 278
+<!-- {"label":"§ 278","id":"NOR12093800","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**Begriff der Dienstunfähigkeit.**
+§ 278. Als dienstunfähig gilt der Versicherte, der infolge seines körperlichen oder geistigen Zustandes weder imstande ist, die von ihm bisher verrichtete Tätigkeit noch andere im wesentlichen gleichartige und nicht erheblich geringer entlohnte Tätigkeiten von Personen mit ähnlicher Ausbildung sowie gleichwertigen Kenntnissen und Fähigkeiten in knappschaftlichen Betrieben auszuüben.
+
+## § 281
+<!-- {"label":"§ 281","id":"NOR12093803","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**Bergmannstreuegeld.**
+§ 281. (1) Fällt eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters mit Ausnahme des Knappschaftssoldes an, so besteht auch Anspruch auf die einmalige Leistung des Bergmannstreuegeldes, wenn der Versicherte mindestens ein volles Jahr einer Gewinnungshauertätigkeit oder einer ihr gleichgestellten Tätigkeit (Abs. 3) aufweist und während dieses Jahres Knappschaftssold bezogen hat oder beziehen hätte können.
+(2) Sind im Zeitpunkte des Todes des Versicherten die Voraussetzungen für den Anspruch auf Bergmannstreuegeld gemäß Abs. 1, mit Ausnahme des Anfalles einer der dort bezeichneten Leistungen, gegeben, so steht dieser Anspruch den Angehörigen, die nach dem Versicherten Anspruch auf Hinterbliebenenrente aus der Pensionsversicherung haben, und zwar im Verhältnis der Höhe ihrer Renten zu. Sind solche Angehörige nicht vorhanden, gebührt das Bergmannstreuegeld der Reihe nach folgenden Angehörigen, wenn der Versicherte deren Unterhalt vorwiegend bestritten hat: dem Ehegatten, den übrigen Kindern, den Eltern, den Geschwistern; mehreren hienach anspruchsberechtigten Angehörigen gebührt das Bergmannstreuegeld zu gleichen Teilen.
+(3) Als Gewinnungshauertätigkeit oder ihr gleichgestellte Tätigkeit gelten die in der Anlage 10 zu diesem Bundesgesetz bezeichneten Arbeiten unter den dort angeführten Voraussetzungen. Eine solche Arbeit gilt für einen nicht dienstunfähigen Versicherten nicht als unterbrochen,
+- a) wenn er aus betrieblichen Gründen eine sonstige Tätigkeit nicht länger als drei Monate im Kalenderjahr ausübt, oder
+- b) wenn er als Mitglied des Betriebsrates von diesen Arbeiten freigestellt worden ist.
+
 ## § 282
 <!-- {"label":"§ 282","id":"NOR12093804","since":"1956-01-01"} -->
 
@@ -238,6 +294,19 @@ language_status: "official"
 **Geltendmachung des Ersatzanspruches.**
 § 319. (1) Ist die Einzelabrechnung der Ersatzansprüche zwischen Versicherungsträgern zugelassen, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger geltend zu machen.
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
+
+## § 320b
+<!-- {"label":"§ 320b","id":"NOR12093857","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**3. UNTERABSCHNITT.**
+**Sonstige Ersatzansprüche der Versicherungsträger untereinander.**
+§ 320b. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
+
+## § 328
+<!-- {"label":"§ 328","id":"NOR12093866","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+
+**Abgeltung des Ersatzanspruches bei Krankenbehandlung.**
+§ 328. Kosten einer mit Arbeitsunfähigkeit verbundenen Krankenbehandlung (§§ 133 bis 137) sind mit einem Betrag abzugelten, der für jeden Tag der Dauer einer solchen Behandlung im Ausmaß des halben Krankengeldes (§ 141 Abs. 1) zu leisten ist.
 
 ## § 336
 <!-- {"label":"§ 336","id":"NOR12093874","since":"1956-01-01"} -->
@@ -554,12 +623,6 @@ language_status: "official"
 - 1. Ist das Ausscheiden vor dem 1. August 1951 erfolgt, so ist der Berechnung des Überweisungsbetrages das Entgelt zugrunde zu legen, das der Dienstnehmer im letzten Monat vor dem Ausscheiden bezogen hätte, wenn er in der gleichen Dienststellung und mit der gleichen für die Vorrückung in höhere Bezüge anrechenbaren Dienstzeit erst im August 1951 ausgeschieden wäre.
 - 2. Der Überweisungsbetrag ist höchstens von einem Entgelt von 1800 S, wenn aber das Ausscheiden nach dem 31. Juli 1954 erfolgte, höchstens von einem Entgelt von 2400 S zu berechnen.
 
-## § 504
-<!-- {"label":"§ 504","id":"NOR12094102","since":"1956-01-01"} -->
-
-**Erwerb einer fremden Staatsbürgerschaft.**
-§ 504. Österreichischen Staatsbürgern, die in der im § 500 Abs. 1 angeführten Zeit aus einem der dort angeführten Gründe ausgewandert sind und nach der Auswanderung die Staatsbürgerschaft eines fremden Staates erworben und hiedurch die österreichische Staatsbürgerschaft verloren haben, sind die im § 228 Abs. 1 Z. 1 angeführten Ersatzzeiten bei Zutreffen der sonstigen Voraussetzungen anzurechnen.
-
 ## § 505
 <!-- {"label":"§ 505","id":"NOR12094103","since":"1956-01-01"} -->
 
@@ -586,11 +649,11 @@ language_status: "official"
 **Aufkündigung von Versicherungsverträgen.**
 § 508. Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Kranken- oder Unfallversicherung einbezogen werden und die am 1. Jänner 1956 bei einem Versicherungsunternehmen vertragsmäßig kranken- oder unter Einschluß der Arbeitsunfälle unfallversichert sind, können den Versicherungsvertrag bis 30. Juni 1956 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
 
-## § 510
-<!-- {"label":"§ 510","id":"NOR12094111","since":"1958-07-01"} -->
+## § 509
+<!-- {"label":"§ 509","id":"NOR12094110","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
-**Befreiung von der bestehenden Meisterkrankenversicherung.**
-§ 510. Nach diesem Bundesgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit pflichtversicherte Personen sind – unbeschadet der Bestimmungen des § 5 Abs. 1 Z. 10 und des § 7 Z. 2 lit. b über die Stückmeister – von einer nach den Bestimmungen über die Meisterkrankenversicherung bestehenden Pflichtversicherung befreit, sofern sie einen diesbezüglichen Antrag an den Träger der Meisterkrankenversicherung stellen. Die Befreiung wirkt von dem Monatsersten an, der auf den Antrag folgt. Mit dem Wirksamkeitsbeginn der Befreiung erlischt auch eine allenfalls bestehende Familien- oder Angehörigenversicherung beim Träger der Meisterkrankenversicherung.
+**Einbeziehung von bisher durch Gewährung der Krankenpflege betreuten Personen in die Krankenversicherung.**
+§ 509. Gruppen von Personen, für welche die Träger der Krankenversicherung auf Grund von Anordnungen, die nach bisherigen Rechtsvorschriften erlassen worden sind, die Krankenpflege zu übernehmen hatten, gelten mit dem 1. Jänner 1956 als gemäß § 9 in die Krankenversicherung einbezogen. Für die Durchführung der Krankenversicherung dieser Personen gelten die Vorschriften des § 10 Abs. 5, des § 12 Abs. 4, des § 36 Abs. 1 Z. 4, des § 75 und des Zweiten Teiles dieses Bundesgesetzes.
 
 ## § 511
 <!-- {"label":"§ 511","id":"NOR12094112","since":"1956-01-01"} -->
@@ -718,12 +781,6 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (5) Die Höhe des Hilflosenzuschusses zu Renten aus der Pensionsversicherung bestimmt sich nach dem gemäß Abs. 2 jeweils gebührenden Rentenbetrag.
 (6) Auf Grund der Neubemessung beziehungsweise Neuberechnung der Renten aus der Pensionsversicherung gemäß den §§ 522f und 522g sowie der Neubemessung von Renten aus der Unfallversicherung gemäß § 522h ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 nicht vorzunehmen. Die sich gemäß Abs. 2 und § 522h ergebenden Mehrbeträge vermindern jedoch eine zu der Rente aus der Pensionsversicherung gebührende Ausgleichszulage.
 
-## § 524
-<!-- {"label":"§ 524","id":"NOR12094139","since":"1956-01-01"} -->
-
-**Ausschluß der Anwendung des § 362 Abs. 2.**
-§ 524. § 362 Abs. 2 ist nicht anzuwenden, wenn der Antrag auf Zuerkennung einer Invaliditäts- oder Knappschaftsvollrente mangels Vorliegens der Invalidität im Jahre 1955 durch rechtskräftige Entscheidung abgelehnt worden ist.
-
 ## § 525
 <!-- {"label":"§ 525","id":"NOR12094140","since":"1956-01-01"} -->
 
@@ -748,11 +805,11 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 **Ruhen von Leistungsansprüchen bei Auslandsaufenthalt.**
 § 528a. Werden Renten aus der Pensionsversicherung auf Grund zwischenstaatlicher Übereinkommen nach dem Stande vom 1. Jänner 1956 für Zeiten des Auslandsaufenthaltes des Berechtigten gezahlt, so wird dazu die Ausgleichszulage nicht gewährt, solange nicht durch spätere zwischenstaatliche Übereinkommen anderes bestimmt wird.
 
-## § 530
-<!-- {"label":"§ 530","id":"NOR12094147","since":"1956-01-01"} -->
+## § 529a
+<!-- {"label":"§ 529a","id":"NOR12094146","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
-**Zusammentreffen eines Ruhe(Versorgungs)genußanspruches aus einem pensionsversicherungsfreien Dienstverhältnis mit einem Rentenanspruch aus der Pensionsversicherung.**
-§ 530. Ist die Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis vor dem 1. Jänner 1956 unter der Bedingung erfolgt, daß der aus der Pensionsversicherung erwachsende Rentenanspruch auf den Ruhe(Versorgungs)genußanspruch angerechnet wird, so ist auf den Rentenanspruch, wenn er unter Anwendung des bisherigen Rechtes festgestellt ist, § 6 Abs. 2 lit. b und Abs. 4 des Rentenbemessungsgesetzes, BGBl. Nr. 151/1954, sonst § 93 des vorliegenden Bundesgesetzes beim Zusammentreffen mit dem Ruhe(Versorgungs)genußanspruch nicht anzuwenden.
+**Behandlung von Versicherungszeiten, die beim ehemaligen Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz erworben wurden.**
+§ 529a. Bei Versicherten, die dem ehemaligen Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz beziehungsweise der Arbeiter-Pensionskasse der Stadtgemeinde als Mitglieder angehört haben, gelten Zeiten, die nach den „Überleitungsbestimmungen vom Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz in die Rentenversicherung nach der Reichsversicherungsordnung“ bei der Bemessung der Rentenleistung zu berücksichtigen sind und gemäß Punkt 17 der angeführten Überleitungsbestimmungen von der Landesversicherungsanstalt Graz mittels Bescheides anerkannt wurden, als Versicherungszeiten im Sinne des § 226.
 
 ## § 533
 <!-- {"label":"§ 533","id":"NOR12094150","since":"1956-01-01"} -->
@@ -768,31 +825,6 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 **Regelung der Beziehungen der Träger der Sozialversicherung und ihrer Verbände zu den im Sechsten Teil genannten Vertragspartnern.**
 § 534. (1) Bis zum Inkrafttreten der auf Grund der Bestimmungen dieses Bundesgesetzes abgeschlossenen Verträge mit den Ärzten und anderen Vertragspartnern zur Erbringung der Sachleistungen der Krankenversicherung sind für die Regelung dieser Beziehungen die im Zeitpunkt der Kundmachung dieses Bundesgesetzes geltenden Verträge maßgebend, soweit diese Verträge nicht den Bestimmungen des § 343 über die Auflösung des Vertragsverhältnisses widersprechen.
 (2) Die Bestimmungen über die Entscheidung von Streitigkeiten aus Verträgen mit den Vertragspartnern sind auch bei Streitigkeiten aus Verträgen, die vor dem 1. Jänner 1956 abgeschlossen worden sind, entsprechend anzuwenden.
-
-## § 535
-<!-- {"label":"§ 535","id":"NOR12094152","since":"1956-01-01"} -->
-
-**4. UNTERABSCHNITT.**
-**Übergangsbestimmungen zum Siebenten Teil (Verfahren) und zum Achten Teil (Aufbau der Verwaltung).**
-**Anwendung der Verfahrensbestimmungen.**
-§ 535. (1) Die Bestimmungen dieses Bundesgesetzes über das Verfahren sind auch auf Verfahren anzuwenden, die am 1. Jänner 1956 anhängig sind. Ist in einem so anhängigen Verfahren ein anderer Versicherungsträger oder eine andere Behörde zur weiteren Durchführung des Verfahrens zuständig, so ist die Sache an diesen (diese) abzugeben.
-(2) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei den Schiedsgerichten der Sozialversicherung anhängigen Verfahren sind nach den Bestimmungen des 3. und 4. Unterabschnittes des Abschnittes II des Siebenten Teiles dieses Bundesgesetzes unter Bedachtnahme auf die folgenden Abweichungen fortzusetzen:
-- a) die beim Schiedsgericht der Sozialversicherung gegen einen Feststellungsbescheid des Versicherungsträgers erhobene Berufung gilt vom Zeitpunkt ihrer Einbringung als Klage im Sinne des § 383 Abs. 2. Mit dem gleichen Zeitpunkt treten die Wirkungen des § 384 ein;
-- b) die Bestimmung des ersten Satzes des § 383 Abs. 2 ist nicht anzuwenden;
-- c) ein vor einem Schiedsgericht der Sozialversicherung anhängiges Verfahren, in dem Ruhen des Verfahrens eingetreten ist, ist nur fortzusetzen, wenn eine der beiden Parteien innerhalb von drei Monaten nach dem Wirksamkeitsbeginn dieses Bundesgesetzes einen Antrag auf Fortsetzung dieses Verfahrens stellt.
-(3) Sofern durch dieses Bundesgesetz Ansprüche auf Leistungen für Versicherungsfälle vor seinem Wirksamkeitsbeginn eingeräumt werden, steht die Rechtskraft bereits erlassener Bescheide der Anwendung dieser Bestimmungen nicht entgegen.
-(4) Die am 31. Dezember 1955 im Amte befindlichen Beisitzer der Schiedsgerichte scheiden mit 31. Dezember 1956 aus ihrem Amt aus.
-
-## § 536
-<!-- {"label":"§ 536","id":"NOR12094153","since":"1956-01-01"} -->
-
-**Amtsdauer der Verwaltungskörper.**
-§ 536. (1) Die Amtsdauer der am 31. Dezember 1955 im Amte befindlichen Verwaltungskörper endet am 31. Dezember 1958. § 425 zweiter und dritter Satz gelten entsprechend.
-(2) Die Bestimmungen des § 427 Abs. 2, wonach die Mitglieder der Landesstellenausschüsse und die Versicherungsvertreter in den Rentenausschüssen gleichzeitig der Hauptversammlung anzugehören haben, treten mit 1. Jänner 1959 in Kraft.
-(3) Soweit nach den Bestimmungen dieses Bundesgesetzes bei einem Versicherungsträger (Verband) eine Erhöhung der Zahl der Mitglieder der Verwaltungskörper eintritt, sind diese Verwaltungskörper in der Weise zu ergänzen, daß die erforderlichen Versicherungsvertreter von den örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber aus der Mitte der Hauptversammlung neu bestellt werden. Die Amtsdauer endet auch für diese Versicherungsvertreter mit 31. Dezember 1958.
-(4) Unbeschadet der Bestimmungen des Abs. 3 werden beim Hauptverband die am 31. Dezember 1955
-- a) dem Vorstand angehörenden Versicherungsvertreter Mitglieder der Hauptversammlung,
-- b) dem vom Vorstand gemäß § 31 Sozialversicherungs-Überleitungsgesetz 1953 eingesetzten Präsidialausschuß angehörenden Versicherungsvertreter Mitglieder des Vorstandes.
 
 ## § 537
 <!-- {"label":"§ 537","id":"NOR12094154","since":"1956-01-01"} -->
@@ -869,19 +901,62 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 Sind die Voraussetzungen für den Anspruch auf Witwenrente in diesen Fällen am 1. Jänner 1961 bereits erfüllt, so gebührt die Witwenrente ab diesem Tag, wenn der Antrag bis zum 30. Juni 1961 gestellt wird.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12160986","since":"1960-05-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12160993","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
 **Artikel V.**
-**(Anm.: aus BGBl. Nr. 87/1960, zu BGBl. Nr. 189/1955)**
-Für die Zeit vom 1. Mai 1960 bis 31. Dezember 1960 erhöht sich der Bauschbetrag gemäß § 319a um 16⅔ Millionen Schilling.
+**Wirksamkeitsbeginn.**
+**(Anm.: aus BGBl. Nr. 294/1960, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit nichts anderes bestimmt wird, am 1. Jänner 1961 in Kraft.
+(2) Es treten in Kraft
+- a) mit Beginn der Beitragsperiode Jänner 1961 die Bestimmungen des Art. I Z. 1 bis 3, 7, 9 und 10 lit. a;
+- b) rückwirkend mit 1. Dezember 1960 die Bestimmungen des Art. I Z. 50.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
+(4) Die Bestimmungen des Art. I Z. 16 treten mit der Maßgabe in Kraft, daß im Monat Mai 1961 eine Rentensonderzahlung aus der Pensionsversicherung nur in der Höhe des Betrages der halben für den Monat April 1961 ausgezahlten Rente einschließlich der Zuschüsse und der Ausgleichszulage, jedoch ohne die Wohnungsbeihilfe gebührt.
+(5) Die Bestimmungen des Art. I Z. 33, 34, 41, 42 und 44 gelten nur für Leistungen, wenn der Stichtag (§ 223 Abs. 2 Allgemeines Sozialversicherungsgesetz) nach dem 31. Dezember 1960 liegt.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12160987","since":"1960-05-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12160994","since":"1962-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
 
 **Artikel VI.**
 **(Anm.: aus BGBl. Nr. 87/1960, zu BGBl. Nr. 189/1955)**
 (1) Die zur Entrichtung der Kranken(Zahnbehandlungs)scheingebühr vom Hauptverband der österreichischen Sozialversicherungsträger beziehungsweise von den Stempelverschleißämtern der Bundesfinanzverwaltung abgegebenen Wertmarken sind, soweit sie nicht verbraucht wurden, bis 31. Dezember 1960 einzulösen.
 (2) Das Nähere kann durch eine Verordnung des Bundesministeriums für Finanzen im Einvernehmen mit dem Bundesministerium für soziale Verwaltung bestimmt werden.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12160995","since":"1962-01-01"} -->
+
+**Artikel VII.**
+**Schlußbestimmungen.**
+**(Anm.: aus BGBl. Nr. 13/1962, zu BGBl. Nr. 189/1955)**
+(1) Die im Allgemeinen Sozialversicherungsgesetz als Renten bezeichneten Leistungen aus der Pensionsversicherung erhalten die Bezeichnung Pensionen, die auf solche Leistungen Anspruchsberechtigten die Bezeichnung Pensionisten.
+(2) Die Bestimmung des Art. V Abs. 3 des Bundesgesetzes vom 5. Dezember 1960, BGBl. Nr. 294, wird aufgehoben.
+(3) Ist infolge einer nach dem 31. Dezember 1960 eingetretenen Verringerung des Gesamteinkommens die Ausgleichszulage gemäß § 296 des Allgemeinen Sozialversicherungsgesetzes neu festzustellen und ergäbe sich durch die Neufeststellung eine Verminderung der Ausgleichszulage, so verbleibt dem Berechtigten die Ausgleichszulage in der bisherigen Höhe.
+(4) Die auf Grund der Bestimmungen des Art. IV Z. 41 und 42 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+(5) In den Fällen, in denen ein Dienstnehmer nach dem 31. Dezember 1955 aus dem pensionsversicherungsfreien Dienstverhältnis ausgeschieden ist, sind vom Dienstgeber geleistete Beiträge zur Weiterversicherung in der Pensionsversicherung auf den Überweisungsbetrag anzurechnen, wenn die Beiträge für eine Zeit entrichtet wurden, die der Berechnung des Überweisungsbetrages zugrunde gelegt wurde.
+(6) Ist die Frist zur Stellung eines Antrages nach § 308 des Allgemeinen Sozialversicherungsgesetzes vor dem 1. Jänner 1962 abgelaufen, ohne daß innerhalb dieser Frist ein Antrag auf Leistung des Überweisungsbetrages gestellt worden ist, so ist der Antrag noch bis zum 31. Dezember 1962 zulässig.
+(7) Der gemäß § 472 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes durch die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen festgesetzte Beitragssatz erhöht sich ab 1. Jänner 1962 auf 5,1 v. H. der Bemessungsgrundlage. Diese Erhöhung steht einer Änderung des Beitragssatzes durch den Versicherungsträger im Rahmen der Bestimmung des § 472 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes nicht entgegen.
+(8) Knappschaftsrenten mit einem vor dem 1. Jänner 1961 liegenden Stichtag, die nicht schon nach den Vorschriften des § 522f des Allgemeinen Sozialversicherungsgesetzes neu zu bemessen sind, sind in entsprechender Anwendung des § 285 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes neu zu berechnen (neu zu bemessen).
+(9) Im Bereich der knappschaftlichen Pensionsversicherung sind nur die Renten, für die die Bestimmungen des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes gemäß § 522 Abs. 1 und 2 des Allgemeinen Sozialversicherungsgesetzes nicht gelten, soweit sie nach den vor dem 1. Sozialversicherungs-Neuregelungsgesetz, BGBl. Nr. 86/1952, in Geltung gestandenen Bestimmungen bemessen worden sind und soweit es sich nicht um Hinterbliebenenrenten nach Rentenberechtigten handelt, die nach dem 31. März 1952 gestorben sind und die im Zeitpunkt des Todes noch keinen Anspruch auf eine Invalidenrente oder Knappschaftsvollrente hatten, nach den Bestimmungen des § 522f Abs. 2 bis 7 des Allgemeinen Sozialversicherungsgesetzes neu zu bemessen.
+(10) Die Amtsdauer der am 31. Dezember 1962 im Amt befindlichen Verwaltungskörper der Landwirtschaftskrankenkasse für das Burgenland endet am 31. Dezember 1963.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160996","since":"1962-01-01"} -->
+
+**Artikel VIII.**
+**Wirksamkeitsbeginn.**
+**(Anm.: aus BGBl. Nr. 13/1962, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit nichts anderes bestimmt wird, am 1. Jänner 1962 in Kraft.
+(2) Es treten in Kraft
+- a) rückwirkend mit dem 1. Jänner 1956 die Bestimmungen des Art. V Z. 67;
+- b) rückwirkend mit dem 1. Juli 1958 die Bestimmung des Art. IV Z. 24;
+- c) rückwirkend mit dem 1. Jänner 1961 die Bestimmungen des Art. IV Z. 13 lit. a, 17, 21, 37 lit. a, 50 bis 53, des Art. V Z. 69 lit. a, 71 und 78 (letztere nur hinsichtlich der Anlage 11 zum Allgemeinen Sozialversicherungsgesetz) und des Art. VII Abs. 3, 8 und 9;
+- d) mit dem Beginn der Beitragsperiode Jänner 1962 die Bestimmungen des Art. I Z. 21 bis 28;
+- e) mit dem 1. Jänner 1963 die Bestimmungen des Art. V Z. 37;
+- f) mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes die Bestimmungen des Art. II Z. 23 und des Art. V Z. 50 lit. c gegenüber den Ländern für die Ausführungsgesetzgebung.
+(3) Die Ausführungsgesetze der Länder zu den grundsatzgesetzlichen Bestimmungen dieses Bundesgesetzes (Art. II Z. 23 und Art. V Z. 50 lit. c) sind binnen sechs Monaten ab Kundmachung dieses Bundesgesetzes zu erlassen.
+(4) Die Bestimmungen des Art. I Z. 41 treten mit der Maßgabe in Kraft, daß den Überweisungen von Mitteln an den Unterstützungsfonds im Jahre 1962 die Gebarungsüberschüsse beziehungsweise die Einnahmen an Versicherungsbeiträgen des Jahres 1960 zugrunde zu legen sind.
+(5) Die Bestimmung des Art. IV Z. 24 tritt mit der Maßgabe in Kraft, daß es in den Fällen, in denen Versicherungszeiten der im § 251a Abs. 3 Z. 9 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Art bei der Feststellung des Ausmaßes der Leistung bereits berücksichtigt sind, hiebei zu verbleiben hat; überwiesene Bauschbeträge sind nicht zu erstatten.
+(6) Die Bestimmung des Art. IV Z. 50 tritt, soweit es sich um die Anrechnung von nach dem 18. Lebensjahr gelegenen Ersatzzeiten nach § 5 Abs. 2 des Bundesgesetzes vom 18. Juli 1956, BGBl. Nr. 153, durch den Dienstgeber handelt, rückwirkend mit dem 19. Juli 1956 in Kraft.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12094189","since":"1956-01-01"} -->
