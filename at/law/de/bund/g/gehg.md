@@ -529,7 +529,7 @@ Besoldung der im Ausland verwendeten Beamten
 Der Anspruch kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
 (2) Die Kaufkraftausgleichszulage ist nach dem Verhältnis der Kaufkraft des Schillings im Inland zur Kaufkraft des Schillings im Gebiet des ausländischen Dienstortes des Beamten zu bemessen. Sie ist in einem Hundertsatz des Monatsbezuges, der Sonderzahlung und der Auslandsverwendungszulage festzusetzen.
 (3) Bei der Bemessung der Auslandsverwendungszulage und des Auslandsaufenthaltszuschusses ist auf folgende Umstände billige Rücksicht zu nehmen:
-- 1. auf die dienstrechtliche Stellung und die dienstliche Verwendung des Beamten,
+- 1. auf die dienstliche Verwendung des Beamten,
 - 2. auf seine Familienverhältnisse,
 - 3. auf die Kosten der Erziehung und Ausbildung seiner Kinder und
 - 4. auf die besonderen Lebensverhältnisse im ausländischen Dienst- und Wohnort.
@@ -847,6 +847,34 @@ Verwendungszulage
 (5) Durch eine Verwendungszulage nach Abs. 4 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 35% dieser Verwendungszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Verwendung auf einem Arbeitsplatz einer höheren Verwendungsgruppe die Verwendung auf einem Arbeitsplatz einer höheren Verwendungsgruppe für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR12110714","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Verwendungsänderung und Versetzung
+§ 35. (1) Wird ein Beamter durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 3 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
+- 1. eine niedrigere Funktionszulage vorgesehen, so gebührt ihm für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, anstelle der bisherigen Funktionszulage die für die neue Funktion vorgesehene Funktionszulage,
+- 2. keine Funktionszulage vorgesehen, so entfällt für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, die bisherige Funktionszulage ersatzlos.
+(2) Wird der Beamte von einem Arbeitsplatz aus Gründen abberufen, die vom Beamten nicht zu vertreten sind, und war in diesen Fällen der bisherige Arbeitsplatz des Beamten
+- 1. in der Verwendungsgruppe A 1 der Funktionsgruppe 2,
+- 2. in der Verwendungsgruppe A 2 der Funktionsgruppe 3,
+- 3. in der Verwendungsgruppe A 3 der Funktionsgruppe 3,
+- 4. in der Verwendungsgruppe A 4 der Funktionsgruppe 2,
+oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordnet, so gebührt dem Beamten auf dem nach Abs. 1 zugewiesenen Arbeitsplatz zumindest die gemäß Z 1 bis 4 für seine Verwendungsgruppe vorgesehene Funktionszulage, es sei denn, der Beamte hat einer niedrigeren Einstufung schriftlich zugestimmt.
+(3) Erfolgt die Verwendungsänderung oder die Versetzung aus Gründen, die vom Beamten nicht zu vertreten sind, und wird dem Beamten kein neuer Arbeitsplatz zugewiesen, gebührt ihm
+- 1. die Funktionszulage der im Abs. 2 vorgesehenen Funktionsgruppe, wenn er zuvor dieser Funktionsgruppe oder einer höheren Funktionsgruppe derselben Verwendungsgruppe
+angehört hat,
+- 2. keine Funktionszulage, wenn er zuvor einer niedrigeren als der im Abs. 2 angeführten Funktionsgruppe oder der Grundlaufbahn angehört hat.
+(4) Hat der Beamte die Gründe für die Versetzung oder die Verwendungsänderung zu vertreten, gelten die Abs. 2 und 3 mit der Maßgabe, daß bei der Bemessung des Monatsbezuges die Grundlaufbahn der betreffenden Verwendungsgruppe an die Stelle der im Abs. 2 Z 1 bis 4 angeführten Funktionsgruppen tritt.
+(5) Gründe, die vom Beamten nicht zu vertreten sind, sind insbesondere
+- 1. Organisationsänderungen und
+- 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
+(6) Endet der Zeitraum einer befristeten Ernennung eines Beamten ohne Weiterbestellung oder wird der Beamte von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe A 1 abberufen und ist in diesen Fällen für die neue Verwendung ein niedrigeres Fixgehalt oder kein Fixgehalt vorgesehen,
+- 1. so gebührt dem Beamten für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, abweichend von Abs. 1 anstelle des bisherigen Fixgehaltes der für die neue Verwendung vorgesehene Monatsbezug,
+- 2. so gebührt bei einer Abberufung aus Gründen, die vom Beamten nicht zu vertreten sind, sowie im Falle der Nichtweiterbestellung zumindest die Funktionszulage der Funktionsgruppe 4.
+(6a) Solange der Beamte der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2, 3 Z 1 oder 6 Z 2 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
+(7) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen abweichend von den Abs. 1 und 6 mit dem betreffenden Monatsersten wirksam.
+(8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12110162","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
@@ -946,44 +974,18 @@ Verwendungsabgeltung
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12110715","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
-UNTERABSCHNITT B
-Beamte in handwerklicher Verwendung
------------------------------------
-Gehalt
-§ 39. (1) Das Gehalt des Beamten in handwerklicher Verwendung wird durch die Verwendungsgruppe, die Dienstklasse und in ihr durch die Gehaltsstufe bestimmt.
-(2) Es kommen in Betracht für Beamte
-der Verwendungsgruppen P 1 und P 2 - die Dienstklassen III
-und IV,
-der Verwendungsgruppen P 3 bis P 5 - die Dienstklasse III.
-§ 28 Abs. 2 zweiter und dritter Satz ist sinngemäß anzuwenden.
-(3) Das Gehalt beträgt in der Dienstklasse III
----------------------------------------------------------------------
-in der Verwendungsgruppe
--------------------------------------------------------
-in der P 1 P 2 P 3 P 4 P 5
-Gehaltsstufe -------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-1 12 825 12 530 12 233 11 938 11 644
-2 13 179 12 825 12 499 12 147 11 808
-3 13 532 13 120 12 766 12 352 11 970
-4 13 888 13 416 13 032 12 559 12 132
-5 14 242 13 712 13 298 12 766 12 292
-6 14 598 14 007 13 562 12 972 12 456
-7 14 950 14 300 13 829 13 179 12 619
-8 15 305 14 598 14 094 13 387 12 781
-9 15 658 14 892 14 361 13 592 12 943
-10 16 013 15 187 14 625 13 799 13 107
-11 16 370 15 483 14 892 14 007 13 269
-12 16 749 15 779 15 157 14 213 13 432
-13 17 135 16 075 15 421 14 420 13 592
-14 17 535 16 370 15 688 14 625 13 756
-15 - 16 684 15 956 14 834 13 918
-16 - 17 006 16 221 15 039 14 082
-17 - 17 633 16 964 15 246 14 242
-18 - - - 15 454 14 406
-(4) Für das Gehalt der Dienstklasse IV sind die im § 28 Abs. 3 für diese Dienstklasse vorgesehenen Gehaltsstufen und Gehaltsansätze maßgebend.
-(5) Das Gehalt beginnt, soweit im folgenden nichts anderes bestimmt ist, mit der Gehaltsstufe 1. In der Dienstklasse IV beginnt das Gehalt mit der Gehaltsstufe 3. Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
+Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
+Verwendungszulage und Verwendungsabgeltung
+§ 39. (1) Die Bemessung
+- 1. der Funktionszulage und der Verwendungszulage nach § 34 und
+- 2. - wenn ein Beamter des Allgemeinen Verwaltungsdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Exekutivdienstes oder des Militärischen Dienstes verwendet wird - der Funktionsabgeltung und der Verwendungsabgeltung nach § 38 bedarf der Zustimmung des Bundeskanzlers. Im Fall der Z 2 ist eine den Bemessungskriterien der §§ 37 und 38 entsprechende Abgeltungshöhe vorzusehen.
+(2) In der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 138 BDG 1979 gebührt nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 34 oder eine Verwendungsabgeltung nach § 38, wenn der Beamte im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut ist.
+(3) Für denselben Zeitraum kann dem Beamten nur eine einzige nach den §§ 37 und 38 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
+(4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionsabgeltung oder Verwendungsabgeltung gebühren. Wird die Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt die Funktionsabgeltung oder Verwendungsabgeltung ausschließlich dem Beamten, der diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
+(5) Maßgebend für den Anspruch auf Funktionsabgeltung und auf Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Allgemeinen Verwaltungsdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Allgemeinen Verwaltungsdienst angehört.
+(6) Werden Beamte des Allgemeinen Verwaltungsdienstes im Jahre 1995 auf einem Arbeitsplatz der Verwendungsgruppen B oder A verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 34 und die Verwendungsabgeltung nach § 38 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden. In diesem Fall ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die dem Beamten gebührte, wenn er der Besoldungsgruppe der Beamten der Allgemeinen Verwaltung und der Beamten in handwerklicher Verwendung angehörte. Dabei entsprechen
+- 1. der Verwendungsgruppe A 3 die Verwendungsgruppe C,
+- 2. den Verwendungsgruppen A 4 und A 5 die Verwendungsgruppe D.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12109216","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2147,28 +2149,24 @@ der betreffenden Verwendungsgruppe ergibt.
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12110716","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
-Dienstzulagen
-§ 76. (1) Den Berufsoffizieren gebührt eine ruhegenußfähige
-Dienstzulage. Die Dienstzulage beträgt
----------------------------------------------------------------------
-in den bei Führung eines Amtstitels, der Dienstzulage
-Dienst- einem der nachstehend angeführten ----------------
-klassen Amtstitel vergleichbar ist Schilling
----------------------------------------------------------------------
-Fähnrich 857
-III ----------------------------------------------------------
-und Leutnant 1 071
-IV ----------------------------------------------------------
-Oberleutnant 1 285
-----------------------------------------------------------
-Hauptmann 1 496
----------------------------------------------------------------------
-ab der Dienstklasse V 1 671
-(2) Bei Anwendung des Abs. 1 ist ein Militärkapellmeister mit einer in der Verwendungsgruppe H 2 tatsächlich zurückgelegten Dienstzeit
-von weniger als drei Jahren einem Leutnant,
-von mindestens drei, aber weniger als acht Jahren einem Oberleutnant,
-von mindestens acht Jahren oder ab der Ernennung in die Dienstklasse IV einem Hauptmann
-gleichzuhalten.
+Verwendungsänderung und Versetzung
+§ 76. (1) Wird ein Beamter des Exekutivdienstes durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 3 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
+- 1. eine niedrigere Funktionszulage vorgesehen, so gebührt ihm für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, anstelle der bisherigen Funktionszulage die für die neue Funktion vorgesehene Funktionszulage,
+- 2. keine Funktionszulage vorgesehen, so entfällt für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, die bisherige Funktionszulage ersatzlos.
+(2) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen mit dem betreffenden Monatsersten wirksam.
+(3) Erfolgt die Verwendungsänderung oder die Versetzung aus Gründen, die vom Beamten des Exekutivdienstes nicht zu vertreten sind, und war der bisherige Arbeitsplatz des Beamten
+- 1. in der Verwendungsgruppe E 1 der Funktionsgruppe 3,
+- 2. in der Verwendungsgruppe E 2a der Funktionsgruppe 5
+oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordnet, so gebührt dem Beamten auf dem nach Abs. 1 zugewiesenen Arbeitsplatz zumindest die gemäß Z 1 oder 2 für seine Verwendungsgruppe vorgesehene Funktionszulage, es sei denn, der Beamte hat einer niedrigeren Einstufung schriftlich zugestimmt.
+(4) Erfolgt die Verwendungsänderung oder die Versetzung aus Gründen, die vom Beamten des Exekutivdienstes nicht zu vertreten sind, und wird dem Beamten kein neuer Arbeitsplatz zugewiesen, gebührt ihm
+- 1. die Funktionszulage der im Abs. 3 vorgesehenen Funktionsgruppe, wenn er zuvor dieser Funktionsgruppe oder einer höheren Funktionsgruppe derselben Verwendungsgruppe angehört hat,
+- 2. keine Funktionszulage, wenn er zuvor einer niedrigeren als der im Abs. 3 angeführten Funktionsgruppe oder der Grundlaufbahn angehört hat.
+(5) Hat der Beamte des Exekutivdienstes die Gründe für die Versetzung oder die Verwendungsänderung zu vertreten, gelten die Abs. 3 und 4 mit der Maßgabe, daß bei der Bemessung des Monatsbezuges die Grundlaufbahn der betreffenden Verwendungsgruppe an die Stelle der im Abs. 3 Z 1 oder 2 angeführten Funktionsgruppen tritt.
+(6) Gründe, die vom Beamten des Exekutivdienstes nicht zu vertreten sind, sind insbesondere
+- 1. Organisationsänderungen und
+- 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
+(6a) Solange der Beamte des Exekutivdienstes der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 3 oder 4 Z 1 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese ans Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
+(7) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten des Exekutivdienstes für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 6 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12110186","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -2243,8 +2241,19 @@ Verwendungsabgeltung
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12110717","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
-Pensionsbeitrag
-§ 80. Die Bestimmungen des § 22 sind auf die zeitverpflichteten Soldaten nicht anzuwenden.
+Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
+Verwendungszulage und Verwendungsabgeltung
+§ 80. (1) Die Bemessung
+- 1. der Funktionszulage und der Verwendungszulage nach § 75 und
+- 2. - wenn ein Beamter des Exekutivdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Militärischen Dienstes verwendet wird - der Funktionabgeltung und der Verwendungsabgeltung nach § 79
+bedarf der Zustimmung des Bundeskanzlers. Im Fall der Z 2 ist eine den Bemessungskriterien der §§ 78 und 79 entsprechende Abgeltungshöhe vorzusehen.
+(2) Für denselben Zeitraum kann dem Beamten des Exekutivdienstes nur eine einzige nach den §§ 78 und 79 anspruchbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
+(3) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionsabgeltung oder Verwendungsabgeltung gebühren.
+(4) Maßgebend für den Anspruch auf die Funktionsabgeltung und auf die Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Exekutivdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Exekutivdienst angehört.
+(5) Werden Beamte des Exekutivdienstes im Jahre 1995 auf einem Arbeitsplatz der Verwendungsgruppe W 1 verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 75 und die Verwendungsabgeltung nach § 79 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden. In diesem Fall ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die dem Beamten des Exekutivdienstes gebührte, wenn er der Besoldungsgruppe der Wachebeamten angehörte. Dabei entsprechen
+- 1. der Verwendungsgruppe E 2a die Verwendungsgruppe W 2,
+- 2. der Verwendungsgruppe E 2b, wenn der Beamte die Ernennungserfordernisse für die Verwendungsgruppe W 2 erfüllt, die Verwendungsgruppe W 2, ansonsten die Verwendungsgruppe
+W 3.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12110187","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -2966,6 +2975,23 @@ GL GL GL GL GL
 (8) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Verwendungsabgeltung.
 (9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist.
 
+## § 97
+<!-- {"label":"§ 97","id":"NOR12110719","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
+Verwendungszulage und Verwendungsabgeltung
+§ 97. (1) Die Bemessung
+- 1. der Funktionszulage und der Verwendungszulage nach § 92 und
+- 2. - wenn eine Militärperson vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Exekutivdienstes verwendet wird - der Funktionabgeltung und der Verwendungsabgeltung nach § 96
+bedarf der Zustimmung des Bundeskanzlers. Im Fall der Z 2 ist eine den Bemessungskriterien der §§ 95 und 96 entsprechende Abgeltungshöhe vorzusehen.
+(2) In der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 148 BDG 1979 gebührt nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 92 oder eine Verwendungsabgeltung nach § 96, wenn die Militärperson im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut ist.
+(3) Für denselben Zeitraum kann der Militärperson nur eine einzige nach den §§ 95 und 96 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt sie zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
+(4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einer Militärperson eine Funktionsabgeltung oder Verwendungsabgeltung gebühren.
+(5) Maßgebend für den Anspruch auf Funktionsabgeltung und auf Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Militärischen Dienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Militärischen Dienst angehört.
+(6) Werden Militärpersonen im Jahre 1995 auf einem Arbeitsplatz der Verwendungsgruppen H 1 oder H 2 verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 92 und die Verwendungsabgeltung nach § 96 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden. In diesem Fall ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die der Militärperson gebührte, wenn er der Besoldungsgruppe der Beamten der Allgemeinen Verwaltung und der Beamten in handwerklicher Verwendung angehörte. Dabei entsprechen
+- 1. den Verwendungsgruppen M BUO 1 und M ZUO 1 die Verwendungsgruppe C,
+- 2. den Verwendungsgruppen M BUO 2, M ZUO 2 und M ZCh die Verwendungsgruppe D.
+
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12110196","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
@@ -3091,6 +3117,219 @@ Außerordentliche Vorrückung und Dienstalterszulage
 § 104. (1) Dem Beamten, der fünf Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe. Diese außerordentliche Vorrückung gilt als Vorrückung im Sinne des § 5 Abs. 2 des Pensionsgesetzes 1965.
 (2) Dem Beamten, der fünf Jahre Anspruch auf die außerordentliche Vorrückung gehabt hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß des Eineinhalbfachen der außerordentlichen Vorrückung.
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12110720","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Dienstzulage, Dienstabgeltung
+§ 105. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
+---------------------------------------------------------------------
+in den Gehaltsstufen ab der
+auf Arbeitsplätzen in der ---------------------- Gehalts-
+der Verwendungs- Dienstzulagen- 1 bis 10 11 bis 14 stufe 15
+gruppe gruppe -----------------------------------
+Schilling
+---------------------------------------------------------------------
+S 13 595 25 957 41 532
+1 11 974 14 967 26 940
+PT 1 1b 8 980 14 967 26 940
+2 8 980 11 974 23 944
+3 8 231 11 225 14 967
+3b 7 481 10 477 14 967
+---------------------------------------------------------------------
+S 12 322 17 493 21 741
+1 7 481 10 477 12 722
+1b 1 498 6 735 12 722
+PT 2 2 2 994 6 735 8 980
+2b 1 048 2 994 8 980
+3 1 498 2 994 5 987
+3b 1 048 2 994 5 987
+---------------------------------------------------------------------
+1 1 498 2 994 4 491
+1b 1 048 2 994 4 491
+PT 3 2 1 048 2 095 3 142
+3 747 1 197 1 645
+---------------------------------------------------------------------
+PT 4 1 669 973 1 420
+---------------------------------------------------------------------
+PT 5 1 299 449 601
+(2) Den Dienstzulagengruppen werden folgende Richtfunktionen zugewiesen:
+1. in der Verwendungsgruppe PT 1:
+1.1. in der Dienstzulagengruppe S:
+1.1.1. im Verwaltungsdienst:
+Leiter einer Gruppe in einer Post- und Telegraphendirektion,
+1.1.2. im Fernmeldedienst:
+Leiter des Fernmeldetechnischen Zentralamtes,
+1.1.3. in der Fernmeldehoheitsverwaltung:
+Leiter einer Abteilung im Fernmeldezentralbüro,
+1.2. in der Dienstzulagengruppe 1:
+1.2.1. im Postautodienst:
+Leiter der Postautoleitung Wien,
+1.2.2. im Fernmeldedienst:
+Leiter des Fernmeldebetriebsamtes Wien, Graz oder Linz,
+1.3. in der Dienstzulagengruppe 1b:
+1.3.1. im Verwaltungsdienst:
+Leiter eines Referates in der Generaldirektion für die Post- und Telegraphenverwaltung,
+1.3.2. in der Fernmeldehoheitsverwaltung:
+Leiter eines Referates im Fernmeldezentralbüro,
+1.4. in der Dienstzulagengruppe 2:
+1.4.1. im Verwaltungsdienst:
+Leiter einer Abteilung in einer Post- und Telegraphendirektion,
+1.4.2. im Postautodienst:
+Leiter einer Postautoleitung (ausgenommen Wien),
+1.4.3. im Fernmeldedienst:
+Leiter eines Fernmeldebetriebsamtes (ausgenommen Wien, Graz, Linz),
+1.4.4. in der Fernmeldehoheitsverwaltung:
+Leiter eines Fernmeldebüros,
+1.5. in der Dienstzulagengruppe 3:
+1.5.1. im Verwaltungsdienst:
+Referent A in der Generaldirektion für die Post- und Telegraphenverwaltung,
+1.5.2. im Postautodienst:
+Postautodienst - Controller A,
+1.5.3. im Fernmeldedienst:
+Stellvertreter des Leiters eines Fernmeldebetriebsamtes,
+1.5.4. in der Fernmeldehoheitsverwaltung:
+Referent A im Fernmeldezentralbüro,
+1.6. in der Dienstzulagengruppe 3b:
+1.6.1. im Verwaltungsdienst:
+Leiter eines Referates in einer Abteilung einer Post- und Telegraphendirektion,
+2. in der Verwendungsgruppe PT 2:
+2.1. in der Dienstzulagengruppe S:
+2.1.1. im Verwaltungsdienst:
+Leiter des Fernmeldegebührenamtes,
+2.2. in der Dienstzulagengruppe 1:
+2.2.1. im Verwaltungsdienst:
+Referent A in einer Post- und Telegraphendirektion,
+2.2.2. im Postdienst:
+Leiter eines Postamtes I. Klasse, erster Stufe,
+2.2.3. im Postautodienst:
+Leiter einer Abteilung in einer Postautoleitung
+2.2.4. im Fernmeldedienst:
+Leiter der Technischen Stelle in einem Fernmeldebetriebsamt,
+2.2.5. in der Fernmeldehoheitsverwaltung:
+Referent A im Fernmeldebüro,
+2.3. in der Dienstzulagengruppe 1b:
+2.3.1. im Verwaltungsdienst:
+Referent B in der Generaldirektion für die Post- und Telegraphenverwaltung und Referent B 1 in einer Post- und Telegraphendirektion,
+2.3.2. in der Fernmeldehoheitsverwaltung:
+Referent B im Fernmeldezentralbüro,
+2.4. in der Dienstzulagengruppe 2:
+2.4.1. im Verwaltungsdienst:
+Stellvertreter des Leiters des Rechenzentrums,
+2.4.2. im Postdienst:
+Leiter eines Postamtes I. Klasse, zweiter Stufe,
+2.4.3. im Postautodienst:
+Leiter einer Postautostelle I,
+2.4.4. im Fernmeldedienst:
+Leiter eines Betriebsbezirkes mit mehr als 15 000 Teilnehmern oder eines Betriebsbezirkes B in einem Fernmeldebetriebsamt,
+2.4.5. in der Fernmeldehoheitsverwaltung:
+Leiter der Funküberwachungsstelle Wien,
+2.5. in der Dienstzulagengruppe 2b:
+2.5.1. im Verwaltungsdienst:
+Referent B 2 in einer Post- und Telegraphendirektion,
+2.5.2. im Fernmeldedienst:
+Referent in gehobener technischer Verwendung im Fernmeldetechnischen Zentralamt,
+2.5.3. in der Fernmeldehoheitsverwaltung:
+Referent B in gehobener technischer Verwendung im Frequenzbüro und im Zulassungsbüro,
+2.6. in der Dienstzulagengruppe 3:
+2.6.1. im Verwaltungsdienst:
+Leiter der RZ-Planung,
+2.6.2. im Postdienst:
+Leiter eines Postamtes I. Klasse, dritter Stufe,
+2.6.3. im Postautodienst:
+Leiter einer Postautostelle II,
+2.6.4. im Fernmeldedienst:
+Leiter eines Kabelmeß- und -instandhaltungsdienstes,
+2.6.5. in der Fernmeldehoheitsverwaltung:
+Leiter einer Funküberwachungsstelle (ausgenommen Wien),
+2.7. in der Dienstzulagengruppe 3b:
+2.7.1. im Verwaltungsdienst:
+Referent B 3 in einer Post- und Telegraphendirektion,
+2.7.2. in der Fernmeldehoheitsverwaltung:
+Referent B in einem Fernmeldebüro,
+3. in der Verwendungsgruppe PT 3:
+3.1. in der Dienstzulagengruppe 1:
+3.1.1. im Verwaltungsdienst:
+Anwendungsorganisator im Rechenzentrum,
+3.1.2. im Postdienst:
+Leiter eines Postamtes II. Klasse, erster Stufe,
+3.1.3. im Postautodienst:
+Leiter einer Postautostelle III,
+3.1.4. im Fernmeldedienst:
+Leiter einer Planungsgruppe in einer Bau- und Planungsstelle für Kommunikationstechnik,
+3.1.5. in der Fernmeldehoheitsverwaltung:
+Leiter eines Funküberwachungsbereiches,
+3.2. in der Dienstzulagengruppe 1b:
+3.2.1. im Verwaltungsdienst:
+Referent B 4 in einer Post- und Telegraphendirektion,
+3.3. in der Dienstzulagengruppe 2:
+3.3.1. im Verwaltungsdienst:
+Programmierer im Rechenzentrum,
+3.3.2. im Postdienst:
+Leiter eines Postamtes II. Klasse, zweiter Stufe,
+3.3.3. im Postautodienst:
+Leiter einer Postautostelle IV,
+3.3.4. im Fernmeldedienst:
+Meßspezialist,
+3.3.5. in der Fernmeldehoheitsverwaltung:
+Leiter der EDV- und Evidenzstelle in einer Funküberwachungsstelle,
+3.4. in der Dienstzulagengruppe 3:
+3.4.1. im Postdienst:
+Leiter eines Postamtes II. Klasse, dritter Stufe,
+3.4.2. im Postautodienst:
+Leiter einer Postautostelle V,
+3.4.3. im Fernmeldedienst:
+Systemtechniker/OES im Turnusdienst mit regelmäßigem Nachtdienst,
+4. in der Verwendungsgruppe PT 4:
+4.1. in der Dienstzulagengruppe 1:
+4.1.1. im Postdienst:
+Leiter eines Postamtes II. Klasse, Stufe 4b,
+4.1.2. im Fernmeldedienst:
+Heimaufsicht in einem Lehrlingswohnheim,
+5. in der Verwendungsgruppe PT 5:
+5.1. in der Dienstzulagengruppe 1:
+5.1.1. im Postdienst:
+Leiter eines Postamtes III. Klasse.
+(3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen.
+(4) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
+(5) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
+---------------------------------------------------------------------
+auf Arbeitsplätzen in der
+der Verwendungs- Dienstzulagen- für die Verwendung Schilling
+gruppe gruppe als (im)
+---------------------------------------------------------------------
+A Bautruppführer 897
+PT 5 -------------------------------------------------
+B Lehrmeister in einer
+Lehrwerkstätte 1 994
+---------------------------------------------------------------------
+Dienst des Facharbeiters
+als Vorarbeiter, der im
+einschlägigen Lehrberuf
+verwendet wird und mit
+A der Überwachung der 449
+PT 7 Tätigkeit anderer
+Arbeiter beauftragt ist
+-------------------------------------------------
+B Omnibuslenkerdienst 2 184
+---------------------------------------------------------------------
+A Omnibuslenkerdienst 2 184
+-------------------------------------------------
+PT 8 Landzustelldienst,
+B Codierer bei
+automatischen
+Verteilanlagen 449
+Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt auch dann, wenn der Beamte infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
+(6) Durch Verordnung können weitere Verwendungen der Verwendungsgruppe PT 5 der Anwendung des Abs. 5 unterstellt werden, wenn sie hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung der im Abs. 5 angeführten Verwendung eines Bautruppführers gleichzuhalten sind. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen. Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
+(7) Übt ein Beamter der Post- und Telegraphenverwaltung eine im Abs. 2 oder 5 angeführte oder gemäß Verordnung nach Abs. 3 oder 6 gleichzuhaltende Verwendung mindestens durch 29 aufeinanderfolgende Kalendertage aus, ohne in die betreffende Dienstzulagengruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung im Ausmaß der Dienstzulage, die sich nach den entsprechenden Bestimmungen des Abs. 2 oder des Abs. 5 ergibt. Hat der Beamte bereits Anspruch auf eine Dienstzulage, so gebührt die Dienstabgeltung nur in dem diese Dienstzulage übersteigenden Ausmaß. Abs. 4 ist anzuwenden.
+(7a) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 7 zu laufen.
+(8) Auf Beamte, die mit der vertretungsweisen Wahrnehmung wechselnder Arbeitsplätze betraut sind, sind Abs. 7 und 7 a und gegebenenfalls § 106 Abs. 3 mit der Maßgabe anzuwenden, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Dienstabgeltung und einer allfälligen Verwendungsabgeltung nach § 106 Abs. 2 ist je nach ausgeübter Tätigkeit anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
+(9) Die Abs. 1 bis 8 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
+(10) Übt ein Beamter der Post- und Telegraphenverwaltung eine im § 103 Abs. 5 angeführte Funktion nicht dauernd, aber mindestens durch 29 aufeinanderfolgende Kalendertage aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung in der Höhe von 50% des Unterschiedsbetrages von
+- 1. seinem Gehalt (einschließlich einer allfälligen Dienstzulage und der nach § 12b zu berücksichtigenden Zulagen) oder
+- 2. seinem Fixgehalt
+und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt höheren Fixgehalt.
+(11) Gebührt die Dienstabgeltung nur für einen Teil des Monats oder ändert sich im Laufe des Monats die Höhe der Dienstabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Dienstabgeltung.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12110200","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -3560,6 +3799,24 @@ Omnibuslenkerzulage
 - 1. solange er ständig als Omnibuslenker verwendet wird,
 - 2. wenn er infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
 eine Omnibuslenkerzulage von 778 S.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR12110722","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Beamte in Unteroffiziersfunktion
+§ 131. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 2 357 S.
+(2) § 98 ist auf die im Abs. 1 angeführten Beamten mit der Maßgabe anzuwenden, daß
+- 1. die Höhe der Truppendienstzulage 528 S beträgt und
+- 2. sich die Truppendienstzulage für Beamte, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990 befähigt sind und als Militärpilot verwendet werden, um das Fünffache des im § 98 Abs. 2 Z 1 genannten Betrages erhöht.
+(3) Die §§ 123 und 124 sind auf die im Abs. 1 angeführten Beamten mit der Maßgabe anzuwenden, daß
+- 1. Sanitätsunteroffiziere mit
+  - a) einer im Krankenpflegegesetz vorgesehenen Ausbildung für den Krankenpflegefachdienst oder
+  - b) der erfolgreich abgelegten Prüfung für Unteroffiziere des Truppendienstes mit der Fachrichtung „Sanitätsdienst'' und einschlägiger Verwendung Beamten des Krankenpflegefachdienstes und
+- 2. Sanitätschargen mit
+  - a) einer im Krankenpflegegesetz vorgesehenen Ausbildung für einen der Sanitätshilfsdienste oder
+  - b) der erfolgreich abgeschlossenen Sanitätsgrundausbildung oder einer weiteren erfolgreich abgeschlossenen Sanitätsausbildung im Bundesheer
+und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes entsprechen.
+(4) § 13 Abs. 1 ist auf die im Abs. 1 angeführten Beamten mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12109284","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
