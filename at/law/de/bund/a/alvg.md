@@ -210,7 +210,8 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 - c) Zeiten des Bezuges von Wochengeld oder Krankengeld aus einer Krankenversicherung auf Grund eines arbeitslosenversicherungspflichtigen Beschäftigungsverhältnisses;
 - d) bei Dienstverhältnissen von Arbeitern, die mindestens eine volle Woche gedauert haben und an einem Freitag oder Samstag enden, der darauffolgende Samstag und Sonntag oder darauffolgende Sonntag;
 - e) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling;
-- f) Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde.
+- f) Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde;
+- g) Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit.
 (5) Ausländische Beschäftigungs- oder Versicherungszeiten sind auf die Anwartschaft anzurechnen, soweit dies durch zwischenstaatliche Abkommen oder internationale Verträge geregelt ist. Bei dieser Berücksichtigung ausländischer Beschäftigungs- oder Versicherungszeiten ist die Zurücklegung einer Mindestbeschäftigungszeit im Inland vor der Geltendmachung des Arbeitslosengeldes nicht erforderlich, wenn der Arbeitslose
 - 1. vor seiner letzten Beschäftigung im Ausland insgesamt mindestens 15 Jahre seinen Wohnsitz oder gewöhnlichen Aufenthalt in Österreich gehabt hat oder
 - 2. zwecks Familienzusammenführung nach Österreich übersiedelt ist und sein hier lebender Ehegatte insgesamt mindestens 15 Jahre seinen Wohnsitz oder gewöhnlichen Aufenthalt in Österreich hat und
