@@ -12,6 +12,28 @@ language_status: "official"
 
 # Luxemburger Anrechnungs- und Anerkennungsverordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12121802","since":"1990-08-15","amended_by":"BGBl. Nr. 528/1990"} -->
+
+**I. ABSCHNITT**
+**Studien an den luxemburgischen „Cours Universitaires“**
+§ 1. (1) Luxemburgischen Studierenden werden die in Luxemburg absolvierten „Cours Universitaires“ auf die vorgeschriebene Dauer eines ordentlichen Studiums der im folgenden genannten österreichischen Studienrichtungen voll angerechnet und die an den „Cours Universitaires“ abgelegten Prüfungen als Teilprüfungen beziehungsweise Prüfungsteile der im folgenden genannten österreichischen Studienrichtungen anerkannt, wenn der erfolgreiche Abschluß durch das „Certificat“ der luxemburgischen „Cours Universitaires“ nachgewiesen wird.
+| Luxemburgische Studien an den „Cours Universitaires“: | Österreichische Studienrichtungen: |
+| Section de philosophie et de psychologie | Philosophie |
+| Section de philologie classique | Klassische Philologie (Latein) |
+| Section de lettres romanes | Französisch |
+| Section de lettres allemandes | Deutsche Philologie |
+| Section de lettres anglaises | Anglistik und Amerikanistik |
+| Section d'histoire | Geschichte |
+| Section de geographie | Geographie |
+| Section pour les etudes du groupe chimie – biologie (CB) | Biologie Biologie und Erdwissenschaften (Lehramt an höheren Schulen) Chemie Erdwissenschaften Technische Chemie Forst- und Holzwirtschaft Kulturtechnik und Wasserwirtschaft Landwirtschaft |
+| Section des etudes medicales (ME) | Veterinärmedizin |
+| Section pour les etudes du groupe mathematiques – physique (MP) | Chemie Mathematik Physik Maschinenbau Technische Chemie Technische Mathematik Technische Physik Bergwesen Erdölwesen Gesteinshüttenwesen Hüttenwesen Kunststofftechnik Montanmaschinenwesen Werkstoffwissenschaften Studienversuch Computerwissenschaften |
+| Section des etudes pharmaceutiques (PH) | Pharmazie |
+| Sciences economiques | Sozial- und wirtschaftswissenschaftliche Studienrichtungen |
+| Studienversuch Angewandte Betriebswirtschaft Studienversuch Angewandte Informatik |
+(2) Der Vorsitzende der zuständigen österreichischen Studienkommission hat die Anrechnung sowie das Ausmaß der Anerkennung gemäß Abs. 1 mit Bescheid festzustellen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12121803","since":"1986-11-01"} -->
 
@@ -23,6 +45,46 @@ language_status: "official"
 - e) Histologie und Embryologie: Anrechnung der Vorlesungen Histologie I und Embryologie sowie der Histologieübungen I.
 Die übrigen Lehrveranstaltungen aus dem Prüfungsfach Anatomie und dem Prüfungsfach Histologie und Embryologie müssen nachgeholt werden. Die Lehrveranstaltungen aus den Prüfungsfächern Biochemie für Mediziner und Medizinische Physiologie müssen zur Gänze nachgeholt werden. Die Teilprüfungen des ersten Rigorosums aus den Prüfungsfächern Anatomie, Histologie und Embryologie, Biochemie für Mediziner sowie Medizinische Physiologie müssen abgelegt werden.
 (2) Der Vorsitzende der zuständigen österreichischen Studienkommission hat die Anrechnung sowie das Ausmaß der Anerkennung gemäß Abs. 1, insbesondere den Umfang der im Abs. 1 lit. d und e genannten Lehrveranstaltungen, mit Bescheid festzustellen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12121804","since":"1990-08-15","amended_by":"BGBl. Nr. 528/1990"} -->
+
+§ 3. Hinsichtlich solcher Studien, die nicht in den §§ 1 oder 2 zugeordnet sind, richtet sich eine Anrechnung von Studien und Anerkennung von Prüfungen nach § 21 des Allgemeinen Hochschul-Studiengesetzes in der jeweils geltenden Fassung.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12121805","since":"1990-08-15","amended_by":"BGBl. Nr. 528/1990"} -->
+
+**II. ABSCHNITT**
+**Studien am luxemburgischen „Institut Superieur de Technologie“**
+§ 4. (1) Luxemburgischen Studierenden werden die am „Institut Superieur de Technologie“ in Luxemburg absolvierten Studien auf die vorgeschriebene Dauer eines ordentlichen Studiums der im folgenden genannten österreichischen Studienrichtungen voll angerechnet und die am „Institut Superieur de Technologie“ abgelegten Prüfungen als erste Diplomprüfung der im folgenden genannten österreichischen Studienrichtungen anerkannt, wenn der erfolgreiche Abschluß durch das „Diplome“ des „Institut Superieur de Technologie“ nachgewiesen wird.
+| Luxemburgische Studien am „Institut Superieur de Technologie“: | Österreichische Studienrichtungen: |
+| Section de genie civil | Bauingenieurwesen Wirtschaftsingenieurwesen – Bauwesen |
+| Section de mecanique | Maschinenbau |
+| Section d'electrotechnique | Elektrotechnik |
+| Section de l'informatique appliquee | Informatik |
+(2) In den angeführten österreichischen Studienrichtungen sind folgende Lehrveranstaltungen des ersten Studienabschnittes nachzuholen:
+- 1. Bauingenieurwesen und Wirtschaftsingenieurwesen – Bauwesen:
+| Lehrveranstaltungen aus dem Prüfungsfach: | Zahl der Semesterwochenstunden: |
+| Mathematik ............................................................ | 8-10 |
+- 2. Maschinenbau:
+| Lehrveranstaltungen aus den Prüfungsfächern: | Zahl der Semesterwochenstunden |
+| Mathematik ............................................................ | 2-7 |
+| Darstellende Geometrie ......................................... | 9 |
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 528/1990)
+- 4. Informatik:
+| Lehrveranstaltungen aus dem Prüfungsfach: | Zahl der Semesterwochenstunden |
+| Algebra .................................................................. | 14 |
+Über alle in den Z 1 bis 4 genannten Prüfungsfächern sind Teilprüfungen (Prüfungsteile) abzulegen.
+(3) Die am „Institut Superieur de Technologie“ durchgeführten Studien und abgelegten Prüfungen, die über die Anforderungen der ersten Diplomprüfung einer der im Abs. 1 genannten österreichischen Studienrichtungen hinausgehen, werden auf das Studium des zweiten Studienabschnittes dieser österreichischen Studienrichtung angerechnet beziehungsweise als Teilprüfungen (Prüfungsteile) der zweiten Diplomprüfung anerkannt.
+(4) Der Vorsitzende der zuständigen österreichischen Studienkommission hat mit Bescheid
+- a) die Anrechnung sowie das Ausmaß der Anerkennung gemäß Abs. 1 festzustellen;
+- b) die Art und den Umfang der gemäß Abs. 2 zu besuchenden Lehrveranstaltungen sowie eine angemessene Frist für die Ablegung der entsprechenden Teilprüfungen (Prüfungsteile) festzulegen; diese Frist hat spätestens mit dem Antreten zum zweiten Teil der zweiten Diplomprüfung zu enden;
+- c) die Anrechnung sowie das Ausmaß der Anerkennung gemäß Abs. 3 festzustellen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12121806","since":"1990-08-15","amended_by":"BGBl. Nr. 528/1990"} -->
+
+§ 5. Hinsichtlich solcher Studien, die nicht im § 4 Abs. 1 zugeordnet sind, richtet sich eine Anrechnung von Studien beziehungsweise Anerkennung von Prüfungen nach § 21 des Allgemeinen Hochschul-Studiengesetzes in der jeweils geltenden Fassung.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12121807","since":"1986-11-01"} -->
