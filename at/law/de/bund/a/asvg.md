@@ -6459,7 +6459,7 @@ Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2001, unter Be
   - c) für Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes nach § 35 AMSG ein Betrag in der Höhe von 22,8% der Aufwendungen für diese Beihilfe, ausgenommen der Aufwand für die Kranken- und Unfallversicherung der BezieherInnen dieser Beihilfe, aus Mitteln der Arbeitslosenversicherung;
   - d) für Zeiten nach § 227a dieses Bundesgesetzes, nach § 116a GSVG und nach § 107a BSVG ein Betrag in der Höhe von 22,8% des Betrages nach § 293 Abs. 1 lit. a sublit. bb für jeden Ersatzmonat der Kindererziehung, in dem Anspruch auf Kinderbetreuungsgeld nach dem KBGG oder auf Karenzgeld oder Teilzeitbeihilfe nach dem KGG besteht, aus Mitteln des Ausgleichsfonds für Familienbeihilfen;
   - e) für Zeiten des Wehrdienstes als Zeitsoldat der Abgeltungsbetrag nach § 49 Abs. 5 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31;
-  - f) für Zeiten der Leistung des Ausbildungsdienstes gemäß § 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes, § 116 Abs. 1 Z 3 des Gewerblichen Sozialversicherungsgesetzes und § 107 Abs. 1 Z 3 des Bauern-Sozialversicherungsgesetzes ein Betrag in der Höhe von 22,8% der Beitragsgrundlage von 454,13 € für jeden Monat dieser Wehrdienstleistung der in Betracht kommenden Personen aus Mitteln des Bundesministeriums für Landesverteidigung; an die Stelle des Betrages von 454,13 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108 Abs. 1) vervielfachte Betrag;
+  - f) für Zeiten der Leistung des Ausbildungsdienstes gemäß § 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes, § 116 Abs. 1 Z 3 des Gewerblichen Sozialversicherungsgesetzes und § 107 Abs. 1 Z 3 des Bauern-Sozialversicherungsgesetzes ein Betrag in der Höhe von 22,8% der Beitragsgrundlage von 454,13 € (Anm. 1) für jeden Monat dieser Wehrdienstleistung der in Betracht kommenden Personen aus Mitteln des Bundesministeriums für Landesverteidigung; an die Stelle des Betrages von 454,13 € (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108 Abs. 1) vervielfachte Betrag;
 - 2. zur Abgeltung bzw. teilweisen Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern auf Grund der Gewährung von vorzeitigen Alterspensionen (Knappschaftsalterspensionen) bei Arbeitslosigkeit erwachsen, die im § 6 Abs. 3 AMPFG genannten Beträge.
 (4) Zur Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung der Ersatzzeiten gemäß § 227 Abs. 1 Z 11, § 228 Abs. 1 Z 1 lit. b sowie § 228 Abs. 1 Z 7 und 8 erwachsen, ist an den Ausgleichsfonds nach Abs. 1 aus Mitteln der Kriegsopferversorgung sowie aus Mitteln der Opferfürsorge jeweils ein jährlicher Pauschbetrag zu überweisen. Ausmaß und Fälligkeit dieser Pauschbeträge werden durch ein besonderes Bundesgesetz bestimmt.
 (5) Der Hauptverband hat für jedes Geschäftsjahr von den Erträgen an Zusatzbeiträgen (Abs. 2 lit. a) zunächst insgesamt 5 vH an die Sozialversicherungsanstalt der gewerblichen Wirtschaft und an die Sozialversicherungsanstalt der Bauern, beide Anstalten als Träger der Pensionsversicherung, zu überweisen. Die verbleibenden Mittel gemäß Abs. 2 abzüglich der Ersätze gemäß § 70 dieses Bundesgesetzes, gemäß § 127b des Gewerblichen Sozialversicherungsgesetzes und gemäß § 118b des Bauern-Sozialversicherungsgesetzes sowie sonstiger Ausgaben sind an die Träger der Pensionsversicherung nach diesem Bundesgesetz zu überweisen. Die Überweisung an die Pensionsversicherungsträger ist nach den sich gemäß Abs. 7 ergebenden Aufteilungsschlüsseln vorzunehmen.
@@ -6467,10 +6467,20 @@ Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2001, unter Be
 (7) Die Aufteilungsschlüssel gemäß Abs. 5 für ein Geschäftsjahr sind – getrennt für die Träger der Pensionsversicherung nach diesem Bundesgesetz bzw. nach dem Gewerblichen Sozialversicherungsgesetz und dem Bauern-Sozialversicherungsgesetz – unter Zugrundelegung des Verhältnisses, in welchem der nicht gedeckte Aufwand des zweitvorangegangenen Geschäftsjahres aller Pensionsversicherungsträger nach diesem Bundesgesetz bzw. der Pensionsversicherungsträger der Selbständigen auf die einzelnen Träger entfällt, festzusetzen. Die Aufteilungsschlüssel sind auf zwei Dezimalstellen zu runden. Die vorläufigen Aufteilungsschlüssel des Geschäftsjahres 2001 gelten für dieses Geschäftsjahr als endgültig.
 (8) Nicht gedeckter Aufwand gemäß Abs. 7 ist der Betrag, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß § 80 Abs. 1 dieses Bundesgesetzes, gemäß § 34 Abs. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes und gemäß § 31 Abs. 2 und 3 des Bauern-Sozialversicherungsgesetzes, die Ersätze für Ausgleichszulagen und die Überweisung gemäß Abs. 5 außer Betracht zu lassen. Der nicht gedeckte Aufwand eines Geschäftsjahres ist von jedem Pensionsversicherungsträger nach Abs. 1 bis zum 30. April des folgenden Jahres dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
 (9) Der Hauptverband hat aus den Mitteln des Ausgleichsfonds jährlich einen Betrag in der Höhe des Aufwandes für Arbeitslosengeld, einschließlich allfälliger Familienzuschläge sowie der Beiträge zur Kranken- und Pensionsversicherung, für Bezieher von Arbeitslosengeld, die die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen (§ 23 Abs. 3 AlVG) an die Gebarung Arbeitsmarktpolitik zu überweisen.
-(10) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jährlich bis zum 31. Oktober, erstmals für das Kalenderjahr 1999 bis zum 31. Oktober 2000, der Bundesregierung einen Bericht über
+(10) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jedes fünfte Kalenderjahr, beginnend mit dem Kalenderjahr 2005, jeweils bis zum 31. Oktober, der Bundesregierung einen Bericht über
 - 1. das Ausmaß der im abgelaufenen Kalenderjahr erworbenen Ersatzzeiten zur Sichtbarmachung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung dieser Versicherungszeiten erwachsen, sowie
 - 2. die sich im abgelaufenen Kalenderjahr für die Träger der Pensionsversicherung aus der Wanderversicherung gemäß den §§ 251a dieses Bundesgesetzes, 129 GSVG und 120 BSVG ergebenden Änderungen der Leistungszuständigkeit
 vorzulegen.
+(_____________________
+Anm. 1: gemäß BGBl. II Nr. 339/2017 für 2018: 629,12 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 641,70 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 661,59 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 683,42 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 697,77 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 719,40 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 744,58 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 791,49 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 849,27 €)
 
 ## § 448
 <!-- {"label":"§ 448","id":"NOR40080760","since":"2003-05-01","amended_by":"BGBl. I Nr. 131/2006"} -->
@@ -6888,11 +6898,12 @@ haben.
 
 **Anwendung von Bestimmungen des Zweiten, Fünften, Sechsten, Siebenten und Achten Teiles**
 § 472b. In der Krankenversicherung nach § 472 sind entsprechend anzuwenden:
-- 1. § 119 über die Gewährung der Leistungen bei Arbeitsunfällen und Berufskrankheiten;
-- 2. die Bestimmungen der §§ 315 bis 319a über die Ersatzansprüche im Verhältnis zwischen Kranken- und Unfallversicherung sowie die Bestimmung des § 320b über sonstige Ersatzansprüche der Versicherungsträger untereinander;
-- 3. die Bestimmungen des Sechsten Teiles über die Beziehungen zu den Vertragspartnern;
-- 4. die Bestimmungen des Siebenten Teiles über das Verfahren;
-- 5. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung; bei der Entsendung der Versicherungsvertreter in die Verwaltungskörper ist darauf Bedacht zu nehmen, daß die nach § 472 versicherten Dienstnehmer durch eine ihrer Zahl entsprechende Anzahl von Versicherungsvertretern vertreten sind.
+- 1. Abschnitt VI des Ersten Teiles und Abschnitt I des Zweiten Teiles für Ansprüche nach § 472 Abs. 2 Z 4;
+- 2. § 119 über die Gewährung der Leistungen bei Arbeitsunfällen und Berufskrankheiten;
+- 3. die Bestimmungen der §§ 315 bis 319a über die Ersatzansprüche im Verhältnis zwischen Kranken- und Unfallversicherung sowie die Bestimmung des § 320b über sonstige Ersatzansprüche der Versicherungsträger untereinander;
+- 4. die Bestimmungen des Sechsten Teiles über die Beziehungen zu den Vertragspartnern;
+- 5. die Bestimmungen des Siebenten Teiles über das Verfahren;
+- 6. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung; bei der Entsendung der Versicherungsvertreter in die Verwaltungskörper ist darauf Bedacht zu nehmen, daß die nach § 472 versicherten Dienstnehmer durch eine ihrer Zahl entsprechende Anzahl von Versicherungsvertretern vertreten sind.
 
 ## § 473
 <!-- {"label":"§ 473","id":"NOR12094061","since":"1974-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
