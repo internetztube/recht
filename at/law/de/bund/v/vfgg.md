@@ -766,7 +766,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 § 88. Der Partei, die unterliegt oder die den Beschwerdeführer klaglos gestellt hat, kann auf Antrag der Ersatz der Prozeßkosten auferlegt werden. Das gleiche gilt sinngemäß für den Fall, daß der Beschwerdeführer die Beschwerde vor der mündlichen Verhandlung zurückzieht, ohne klaglos gestellt worden zu sein.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12015882","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 89","id":"NOR12016268","since":"1997-01-11","amended_by":"BGBl. I Nr. 3/1997"} -->
 
 **Dritter Abschnitt**
 **Schlußbestimmungen**
@@ -779,6 +779,8 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 - 1. § 5b Abs. 2 und § 5c Abs. 1 mit 1. Mai 1996,
 - 2. § 5h mit 1. Juni 1996.
 (6) Auf Mitglieder des Verfassungsgerichtshofes, deren Amtsenthebung vor dem 16. Februar 1996 eingeleitet wurde, ist § 5b Abs. 2 in der bis zum Ablauf des 30. April 1996 geltenden Fassung anzuwenden.
+(Anm.: Abs. 7 wurde nicht vergeben)
+(8) § 5e Abs. 2 und § 5h Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/1997 treten mit 1. Jänner 1997 in Kraft.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12014163","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
