@@ -841,7 +841,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40030006","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40031572","since":"2002-06-26","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -909,6 +909,7 @@ Strafbestimmungen
 (65) Die §§ 6, 7, 9, 12, 14, 15, 18, 21, 33, 36, 42, 52 und 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
 (66) Die §§ 36 Abs. 6 und 52 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten rückwirkend mit 1. Jänner 2002 in Kraft.
 (67) Die §§ 1 Abs. 2, 15 Abs. 8, 22, 26, 26a und 36 Abs. 8 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
+(68) Die §§ 15 Abs. 1, 21 Abs. 1 sowie 29 bis 32 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40022453","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
