@@ -640,7 +640,7 @@ dem Behinderteneinstellungsgesetz
 § 64a. Besitzt der Richter einen Bescheid nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, so hat er dies seiner Dienstbehörde bekanntzugeben.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12103658","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 65","id":"NOR12107127","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 VII. ABSCHNITT.
 Planstellen und Gehaltsgruppen.
@@ -651,13 +651,13 @@ Planstelle gruppe
 ---------------------------------------------------------------------
 Richter des Bezirksgerichtes
 Vorsteher des Bezirksgerichtes
-Richter des Landes-, Handels-, Kreisgerichtes, des
+Richter des Landes-, Handelsgerichtes, des
 Jugendgerichtshofes und des Arbeits- und
 Sozialgerichtes
-Vizepräsident des Landes-, Handels-, I
-Kreisgerichtes, des Jugendgerichtshofes und des
+Vizepräsident des Landes-, Handelsgerichtes, I
+des Jugendgerichtshofes und des
 Arbeits- und Sozialgerichtes
-Präsident des Landes-, Handels-, Kreisgerichtes,
+Präsident des Landes-, Handelsgerichtes,
 des Jugendgerichtshofes und des Arbeits- und
 Sozialgerichtes
 ---------------------------------------------------------------------
