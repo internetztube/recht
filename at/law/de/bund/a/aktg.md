@@ -334,13 +334,10 @@ Als Gesamtschuldner mit den Gründern und den Personen, für deren Rechnung die 
 Mitglieder des Vorstands und des Aufsichtsrats, die bei der Gründung ihre Sorgfaltspflicht außer acht lassen, sind der Gesellschaft für den ihr daraus entstehenden Schaden als Gesamtschuldner verantwortlich; sie sind dafür verantwortlich, daß eine zur Annahme von Einzahlungen auf die Aktien bestimmte Stelle (§ 49 Abs. 3) hiezu geeignet ist, namentlich die eingezahlten Beträge zur freien Verfügung des Vorstands stehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12027288","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 42","id":"NOR40021071","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-§. 42. Verantwortlichkeit der Gründungsprüfer
-(1) Die Gründungsprüfer, ihre Gehilfen und die bei der Prüfung mitwirkenden gesetzlichen Vertreter einer Prüfungsgesellschaft sind zur gewissenhaften und unparteiischen Prüfung und zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die sie bei der Wahrnehmung ihrer Obliegenheiten erfahren haben. Wer seine Obliegenheiten verletzt, ist der Gesellschaft zum Ersatz des daraus entstehenden Schadens verpflichtet, mehrere Personen haften als Gesamtschuldner.
-(2) Die Ersatzpflicht von Personen, die fahrlässig gehandelt haben, beschränkt sich auf fünf Millionen Schilling für eine Prüfung; dies gilt auch dann, wenn an der Prüfung mehrere Personen beteiligt gewesen oder mehrere zum Ersatz verpflichtende Handlungen begangen worden sind, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich gehandelt haben.
-(3) Die Verpflichtung zur Verschwiegenheit besteht, wenn eine Prüfungsgesellschaft Gründungsprüfer ist, auch gegenüber dem Aufsichtsrat und den Mitgliedern des Aufsichtsrats der Prüfungsgesellschaft. Der Vorsitzende des Aufsichtsrats der Prüfungsgesellschaft und sein Stellvertreter dürfen jedoch die von der Prüfungsgesellschaft erstatteten Berichte einsehen, die dabei erlangten Kenntnisse aber nur verwerten, soweit es die Erfüllung der Überwachungspflicht des Aufsichtsrats fordert.
-(4) Die Ersatzpflicht nach diesen Vorschriften kann durch Vertrag weder ausgeschlossen noch beschränkt werden.
+**Verantwortlichkeit der Gründungsprüfer**
+§ 42. Für die Ersatzpflicht des Gründungsprüfers gilt § 275 Abs. 1 bis 4 HGB sinngemäß.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12027289","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1969,7 +1966,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (2) Der Abs. 1 gilt nicht für Aktionäre, die auf diese Ansprüche verzichtet haben.
 
 ## § 225j
-<!-- {"label":"§ 225j","id":"NOR12040546","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 225j","id":"NOR40021330","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Verzinsung barer Zuzahlungen, Ausgabe zusätzlicher Aktien**
 § 225j. (1) Zugesprochene oder auf Grund eines Vergleichs zustehende bare Zuzahlungen sind ab dem der Eintragung der Verschmelzung folgenden Tag mit jährlich zwei von Hundert über dem zu diesem Zeitpunkt geltenden Diskontsatz der Oesterreichischen Nationalbank zu verzinsen.
@@ -2255,24 +2252,29 @@ Für den Umtausch der Geschäftsanteile gegen Aktien gilt § 67, bei Zusammenleg
 (8) Die Abwicklung der Geschäfte der inländischen Zweigniederlassung hat unter sinngemäßer Anwendung der Bestimmungen über die Abwicklung von Aktiengesellschaften zu erfolgen.“
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR12027500","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 255","id":"NOR40021073","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **DREIZEHNTER TEIL**
 **Strafbestimmung**
-§ 255. Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied des Vorstands oder des Aufsichtsrats oder als Abwickler
-- 1. in Darstellungen, in Übersichten über den Vermögensstand der Gesellschaft, insbesondere in Jahresabschlüssen, in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft oder in Vorträgen oder Auskünften in der Hauptversammlung die Verhältnisse der Gesellschaft unrichtig wiedergibt oder erhebliche Umstände verschweigt,
-- 2. in Auskünften, die nach § 272 HGB einem Abschlußprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Gesellschaft unrichtig wiedergibt oder sonst falsche Angaben macht oder
-- 3. über die im Anhang (§§ 236 bis 240 HGB) oder im Lagebericht (§ 243 HGB) anzugeben den Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
+§ 255. (1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied des Vorstandes oder des Aufsichtsrates, Beauftragter oder Abwickler
+- 1. in Berichten, Darstellungen und Übersichten betreffend die Gesellschaft oder mit ihr verbundene Unternehmen, die an die Öffentlichkeit oder an die Gesellschafter gerichtet sind, wie insbesondere Jahresabschluss (Konzernabschluss) und Lagebericht (Konzernlagebericht),
+- 2. in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft,
+- 3. in Vorträgen oder Auskünften in der Hauptversammlung,
+- 4. in Auskünften, die nach § 272 HGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
+- 5. in Berichten, Darstellungen und Übersichten an den Aufsichtsrat oder seinen Vorsitzenden
+die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erhebliche Umstände, auch wenn sie nur einzelne Geschäftsfälle betreffen, unrichtig wiedergibt, verschleiert oder verschweigt.
+(2) Ebenso ist zu bestrafen, wer als Mitglied des Vorstandes oder als Abwickler einen gemäß § 81 Abs. 1 angesichts einer drohenden Gefährdung der Liquidität der Gesellschaft gebotenen Sonderbericht nicht erstattet.
+(3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12038760","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 258","id":"NOR40021331","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 258. Zwangsstrafen
 (1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 38, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR12040550","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 259","id":"NOR40021332","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **VIERZEHNTER TEIL**
 **Sonderbestimmungen für öffentliche Verkehrsunternehmungen,**
@@ -2294,7 +2296,7 @@ Für den Umtausch der Geschäftsanteile gegen Aktien gilt § 67, bei Zusammenleg
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 HGB sinngemäß, die §§ 268 bis 273 und 276 HGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40021075","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 262","id":"NOR40021333","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2309,7 +2311,7 @@ ERSTER ABSCHNITT
 (7) § 42 und § 255 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft; § 42 ist auf Gründungsprüfungen anzuwenden, über die der Bericht nach dem 31. Dezember 2002 erstattet wird.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR12038761","since":"1996-07-01"} -->
+<!-- {"label":"§ 263","id":"NOR12027508","since":"1966-01-01"} -->
 
 **Nach dem Schillingeröffnungsbilanzengesetz umgestellte**
 **und nicht umgestellte Gesellschaften**
