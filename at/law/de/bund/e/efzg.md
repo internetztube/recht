@@ -176,7 +176,7 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (3) Die Krankenversicherungsträger haben hinsichtlich des Erstattungsfonds für jedes Geschäftsjahr einen Voranschlag und einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Hauptverband vorzulegen.
 
 ## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR12114941","since":"1998-07-01","amended_by":"BGBl. I Nr. 112/1998"} -->
+<!-- {"label":"Art. 1 § 15","id":"NOR12114943","since":"2000-01-01"} -->
 
 **Erstattungsfonds des Hauptverbandes**
 § 15. (1) Beim Hauptverband ist ein Erstattungsfonds zu errichten, der eine ausgeglichene Gebarung der bei den Krankenversicherungsträgern errichteten Erstattungsfonds (§ 14) zu gewährleisten hat. Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. § 14 Abs. 2 ist entsprechend anzuwenden.
@@ -185,10 +185,6 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 - 1. durch die von den Krankenversicherungsträgern gemäß § 14 Abs. 1 abzuführenden Überschüsse der Erstattungsfonds;
 - 2. durch sonstige Einnahmen.
 (4) Der Hauptverband hat die zur Deckung der bei den Erstattungsfonds der einzelnen Krankenversicherungsträger ausgewiesenen Gebarungsabgänge und zur Auffüllung der Rücklage (§ 14 Abs. 1) notwendigen Beträge aus dem bei ihm errichteten Erstattungsfonds zu überweisen (Erstattungsausgleich). Auf diese Beträge kann der Hauptverband über begründeten Antrag des Krankenversicherungsträgers Vorschüsse im erforderlichen Ausmaß gewähren.
-(5) Aus den Mitteln des Erstattungsfonds sind in den Jahren 1998 und 1999 folgende Beträge an den Hauptverband zu leisten:
-- 1. 60 Millionen Schilling am 1. Juli 1998;
-- 2. 120 Millionen Schilling am 1. Jänner 1999;
-- 3. 120 Millionen Schilling am 1. Juli 1999.
 
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR12097404","since":"1977-01-01"} -->
