@@ -977,6 +977,12 @@ Inkrafttreten
 - 8. hinsichtlich des § 99 Z 2 lit. f der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Justiz;
 - 9. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Justiz.
 
+## Art. 3 § 2
+<!-- {"label":"Art. 3 § 2","id":"NOR12160081","since":"1993-01-15"} -->
+
+**(Anm.: aus BGBl. Nr. 28/1993, zu § 58a, BGBl. Nr. 104/1985)**
+§ 2. Dieses Bundesgesetz ist auf Streitsachen anzuwenden, in denen die zugrundeliegenden Klagen nach dem 31. Dezember 1992 bei Gericht eingelangt sind.
+
 ## Art. 40
 <!-- {"label":"Art. 40","id":"NOR12160053","since":"1989-08-01"} -->
 
