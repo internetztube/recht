@@ -338,10 +338,10 @@ der Beitragsgrundlage.
 (2) Der Bund hat an die Versicherungsanstalt für jeden Angehörigen (§ 56) des im Präsenz- oder Ausbildungsdienst stehenden Versicherten einen Pauschalbetrag in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe zu leisten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12095487","since":"1983-01-01","amended_by":"BGBl. Nr. 78/1983"} -->
+<!-- {"label":"§ 23","id":"NOR12117790","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Einzahlung der Beiträge**
-§ 23. Die Versicherungsbeiträge samt den Zuschlägen des Dienstgebers sind von diesem bei der Versicherungsanstalt bis zum 15. eines jeden Kalendermonates einzuzahlen, die Sonderbeiträge samt den Zuschlägen des Dienstgebers binnen 14 Tagen nach dem Fälligwerden der Sonderzahlungen. Für nicht rechtzeitig eingezahlte Beiträge und Zuschläge sind Verzugszinsen in der sich nach § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Höhe zu entrichten. Soweit die Versicherungsanstalt Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen ua.) einhebt, wird sie auch dann als deren Vertreter tätig, wenn sie alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden.
+§ 23. Die Versicherungsbeiträge samt den Zuschlägen des Dienstgebers sind von diesem bei der Versicherungsanstalt bis zum 15. eines jeden Kalendermonates einzuzahlen, die Sonderbeiträge samt den Zuschlägen des Dienstgebers binnen 14 Tagen nach dem Fälligwerden der Sonderzahlungen. Für nicht rechtzeitig eingezahlte Beiträge und Zuschläge sind Verzugszinsen in der sich nach § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Höhe zu entrichten. Soweit die Versicherungsanstalt Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen ua.) einhebt, wird sie auch dann als deren Vertreter tätig, wenn sie alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren, Gerichts- und Justizverwaltungsgebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12095488","since":"1967-07-01"} -->
@@ -588,12 +588,13 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Renten verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12095514","since":"1986-01-01","amended_by":"BGBl. Nr. 115/1986"} -->
+<!-- {"label":"§ 44","id":"NOR12117791","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Aufrechnung**
 § 44. (1) Die Versicherungsanstalt darf auf die von ihr zu erbringenden Geldleistungen aufrechnen:
-- 1. von Trägern der gesetzlichen Sozialversicherung zu Unrecht erbrachte, vom Anspruchsberechtigten rückzuerstattende Leistungen, soweit das Recht auf Rückforderung nicht verjährt ist;
-- 2. von Trägern der gesetzlichen Sozialversicherung gewährte Vorschüsse (§ 368 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes).
+- 1. vom Anspruchsberechtigten einem Versicherungsträger nach diesem oder einem anderen Bundesgesetz geschuldete fällige Beiträge (einschließlich Verzugszinsen, sonstiger Nebengebühren, Gerichts- und Justizverwaltungsgebühren), soweit das Recht auf Einforderung nicht verjährt ist;
+- 2. von Trägern der gesetzlichen Sozialversicherung zu Unrecht erbrachte, vom Anspruchsberechtigten rückzuerstattende Leistungen, soweit das Recht auf Rückforderung nicht verjährt ist;
+- 3. von Trägern der gesetzlichen Sozialversicherung gewährte Vorschüsse (§ 368 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes).
 (2) Die Aufrechnung nach Abs. 1 Z. 1 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
