@@ -54,15 +54,15 @@ language_status: "official"
 (2) Abs. 1 gilt sinngemäß für Schulnachrichten gemäß § 19 Abs. 2 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der jeweils geltenden Fassung sowie für Schulbesuchsbestätigungen im Sinne des genannten Bundesgesetzes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12125549","since":"1994-08-20"} -->
+<!-- {"label":"§ 6","id":"NOR12127952","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
 § 6. (Grundsatzbestimmung) (1) Volksschulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen bzw. ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzungen für die Errichtung einer solchen Schule sind das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
 (2) Die im Schuljahr 1993/94 gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40/1937, geführten zweisprachigen Volksschulen sind als Volksschulen gemäß § 3 Abs. 1 Z 2 dieses Bundesgesetzes einzurichten. Ferner sind Schulen als Volksschulen gemäß § 3 Abs. 1 Z 2 dieses Bundesgesetzes einzurichten, wenn sie vor dem Schuljahr 1993/94 gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 als zweisprachige Schulen bestanden haben, aufgelassen worden sind und wieder neu errichtet werden.
 (3) Neben den gemäß Abs. 2 festgelegten Schulen sind jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht kommende Volksschulen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im § 1 Abs. 1 festgelegten Rechtsanspruches besteht. Hiebei genügt für Volksschulen ein nachhaltiger Bedarf an einer Klasse (auch Schulstufen übergreifend). Bei der Feststellung des Bedarfes ist davon auszugehen, daß ab der folgenden Anzahl von Anmeldungen geführt werden darf:
-- 1. eine Vorschulgruppe (mit einem Unterricht an drei Tagen) ab vier Anmeldungen,
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 136/1998)
 - 2. eine Vorschulklasse ab sieben Anmeldungen,
 - 3. eine Klasse auf der 1. bis 4. Schulstufe ab sieben Anmeldungen.
-(4) Die Zahl der Schüler an einer zweisprachigen Volksschulklasse darf sieben Schüler nicht unterschreiten und 20 Schüler nicht übersteigen; Vorschulgruppen mit einem Unterricht an drei Tagen dürfen ab vier Schüler geführt werden.
+(4) Die Zahl der Schüler an einer zweisprachigen Volksschulklasse darf sieben Schüler nicht unterschreiten und 20 Schüler nicht übersteigen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12125550","since":"1994-08-20"} -->
@@ -71,38 +71,38 @@ language_status: "official"
 (2) Für die gemäß § 6 Abs. 2 eingerichteten Volksschulen sind Pflichtsprengel festzusetzen. Für Schüler, die nicht im Pflichtsprengel wohnen und die zum zweisprachigen Unterricht angemeldet werden, kann ein über den Pflichtsprengel hinausgehender Berechtigungssprengel festgelegt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12125551","since":"1994-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR12127953","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
-3. Abschnitt
-Hauptschulen und Polytechnische Lehrgänge
-§ 8. (1) Neben den allgemeinen Formen der Hauptschule und des Polytechnischen Lehrganges mit deutscher Unterrichtssprache sind im Burgenland insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Hauptschulen und Polytechnischen Lehrgängen oder Klassen an Hauptschulen und Polytechnischen Lehrgängen zu führen:
-- 1. Hauptschulen und Polytechnische Lehrgänge mit kroatischer oder ungarischer Unterrichtssprache,
-- 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die in Hauptschulen und Polytechnischen Lehrgängen mit deutscher Unterrichtssprache eingerichtet sind.
+**3. Abschnitt**
+**Hauptschulen und Polytechnische Schulen**
+§ 8. (1) Neben den allgemeinen Formen der Hauptschule und der Polytechnischen Schule mit deutscher Unterrichtssprache sind im Burgenland insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Hauptschulen und Polytechnischen Schulen oder Klassen an Hauptschulen und Polytechnischen Schulen zu führen:
+- 1. Hauptschulen und Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache,
+- 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die in Hauptschulen und Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichtet sind.
 Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig geführten Hauptschulen oder Hauptschulklassen in dieser Form weiterhin zu führen, sofern die Voraussetzungen des § 10 Abs. 4 gegeben sind.
-(2) An den Hauptschulen und Polytechnischen Lehrgängen mit kroatischer oder ungarischer Unterrichtssprache ist der Unterricht auf allen Schulstufen in kroatischer bzw. ungarischer Unterrichtssprache zu erteilen, doch ist die deutsche Sprache als Pflichtgegenstand mit sechs Wochenstunden zu führen. Sowohl in Kroatisch bzw. Ungarisch als auch in Deutsch sind Leistungsgruppen zu bilden.
-(3) An den in Hauptschulen und Polytechnischen Lehrgängen mit deutscher Unterrichtssprache eingerichteten Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache ist die kroatische Sprache bzw. die ungarische Sprache auf allen Schulstufen mit vier Wochenstunden als leistungsdifferenzierter Pflichtgegenstand zu führen.
+(2) An den Hauptschulen und Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache ist der Unterricht auf allen Schulstufen in kroatischer bzw. ungarischer Unterrichtssprache zu erteilen, doch ist die deutsche Sprache als Pflichtgegenstand mit sechs Wochenstunden zu führen. Sowohl in Kroatisch bzw. Ungarisch als auch in Deutsch sind Leistungsgruppen zu bilden.
+(3) An den in Hauptschulen und Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichteten Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache ist die kroatische Sprache bzw. die ungarische Sprache auf allen Schulstufen mit vier Wochenstunden als leistungsdifferenzierter Pflichtgegenstand zu führen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12125552","since":"1994-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR12127954","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
-§ 9. (1) Der Besuch des Unterrichts an Hauptschulen und Polytechnischen Lehrgängen mit kroatischer oder ungarischer Unterrichtssprache oder der Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache bedarf einer Anmeldung. Die Anmeldung hat anläßlich der Aufnahme in die Schule zu erfolgen und ist auch zu Beginn der folgenden Schuljahre zulässig.
+§ 9. (1) Der Besuch des Unterrichts an Hauptschulen und Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache oder der Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache bedarf einer Anmeldung. Die Anmeldung hat anläßlich der Aufnahme in die Schule zu erfolgen und ist auch zu Beginn der folgenden Schuljahre zulässig.
 (2) Die Anmeldung gemäß Abs. 1 wirkt bis zum Austritt aus der Schule und kann vorher nur zum Ende eines Schuljahres widerrufen werden. Sie ist beim Schulleiter einzubringen.
 (3) § 5 ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12125553","since":"1994-08-20"} -->
+<!-- {"label":"§ 10","id":"NOR12127955","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
-§ 10. (Grundsatzbestimmung) (1) Hauptschulen und Polytechnische Lehrgänge mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen bzw. ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und die Sicherung des Bestandes dieser Schule.
-(2) An Hauptschulen und Polytechnischen Lehrgängen, die im Einzugsbereich von gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland geführten zweisprachigen Volksschulen liegen, sind Abteilungen gemäß § 8 Abs. 1 Z 2 einzurichten.
-(3) Neben den gemäß Abs. 2 festgelegten Schulen sind jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht kommende Hauptschulen und Polytechnischen Lehrgängen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im § 1 Abs. 1 festgelegten Rechtsanspruches besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Hauptschulen und Polytechnische Lehrgänge gemäß § 8 Abs. 1 Z 1 und einer Abteilung auf jeder Schulstufe für Hauptschulen und Polytechnische Lehrgänge gemäß § 8 Abs. 1 Z 2. Bei der Feststellung des Bedarfes ist davon auszugehen, daß ab der folgenden Anzahl von Anmeldungen geführt werden darf:
+§ 10. (Grundsatzbestimmung) (1) Hauptschulen und Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen bzw. ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und die Sicherung des Bestandes dieser Schule.
+(2) An Hauptschulen und Polytechnischen Schulen, die im Einzugsbereich von gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland geführten zweisprachigen Volksschulen liegen, sind Abteilungen gemäß § 8 Abs. 1 Z 2 einzurichten.
+(3) Neben den gemäß Abs. 2 festgelegten Schulen sind jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht kommende Hauptschulen und Polytechnischen Schulen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im § 1 Abs. 1 festgelegten Rechtsanspruches besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Hauptschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 1 und einer Abteilung auf jeder Schulstufe für Hauptschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 2. Bei der Feststellung des Bedarfes ist davon auszugehen, daß ab der folgenden Anzahl von Anmeldungen geführt werden darf:
 - 1. eine Klasse ab neun Anmeldungen,
 - 2. eine Abteilung an Hauptschulen ab fünf Anmeldungen.
 (4) Die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig geführten Hauptschulen oder Hauptschulklassen sind weiterhin zu führen, sofern die Voraussetzungen der äußeren Organisation (insbesondere der Schülerzahlen) im wesentlichen jenen des Schulversuches entsprechen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12125554","since":"1994-08-20"} -->
+<!-- {"label":"§ 11","id":"NOR12127956","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
-§ 11. (Grundsatzbestimmung) Für die Hauptschulen und Polytechnischen Lehrgänge gemäß § 8 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich Burgenlands erfaßt wird.
+§ 11. (Grundsatzbestimmung) Für die Hauptschulen und Polytechnischen Schulen gemäß § 8 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich Burgenlands erfaßt wird.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12125555","since":"1994-09-01"} -->
@@ -126,23 +126,23 @@ Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig g
 (4) Personen, die die Reife- und Befähigungsprüfung an einer Bildungsanstalt für Kindergartenpädagogik oder die Befähigungsprüfung für Kindergärtnerinnen abgelegt haben, und Personen, die die Lehramtsprüfung an einer Pädagogischen Akademie abgelegt haben, können das zusätzliche Angebot gemäß Abs. 1 bzw. 2 als außerordentliche Schüler besuchen und ergänzende Prüfungen ablegen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12125557","since":"1994-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR12127957","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
-6. Abschnitt
-Besondere sprachbildende Angebote
+**6. Abschnitt**
+**Besondere sprachbildende Angebote**
 § 14. (1) Im Burgenland ist auch an den nicht durch in den Abschnitten 2 bis 4 genannten Schularten insbesondere für österreichische Staatsbürger der kroatischen oder ungarischen Volksgruppe nach Maßgabe des Bedarfs eine zusätzliche Ausbildung in Kroatisch und Ungarisch zu ermöglichen. In gleicher Weise ist eine zusätzliche Ausbildung im Romanes für die burgenländischen Roma zu ermöglichen.
-(2) Im Sinne des Abs. 1 ist an Schularten (Formen, Fachrichtungen), an denen eine lebende Fremdsprache Pflichtgegenstand ist und nicht eine bestimmte Fremdsprache im Hinblick auf das Ausbildungsziel verlangt wird, Kroatisch und Ungarisch wahlweise zu den anderen Fremdsprachen anzubieten. Dies gilt sinngemäß für die verbindliche Übung „Lebende Fremdsprache'' in der Grundschule.
-(3) Im Sinne des Abs. 1 sind an Hauptschulen, an Sonderschulen, an Polytechnischen Lehrgängen, an mittleren und höheren Schulen sowie an den Akademien Kroatisch, Ungarisch und Romanes als Freigegenstände anzubieten.
+(2) Im Sinne des Abs. 1 ist an Schularten (Formen, Fachrichtungen), an denen eine lebende Fremdsprache Pflichtgegenstand ist und nicht eine bestimmte Fremdsprache im Hinblick auf das Ausbildungsziel verlangt wird, Kroatisch und Ungarisch wahlweise zu den anderen Fremdsprachen anzubieten. Dies gilt sinngemäß für die verbindliche Übung „Lebende Fremdsprache“ in der Grundschule.
+(3) Im Sinne des Abs. 1 sind an Hauptschulen, an Sonderschulen, an Polytechnischen Schulen, an mittleren und höheren Schulen sowie an den Akademien Kroatisch, Ungarisch und Romanes als Freigegenstände anzubieten.
 (4) Die Verpflichtungen gemäß Abs. 1 bis 3 gelten für die öffentlichen Schulen sowie für jene privaten Schulen, für die der Bund den Lehrer-Personalaufwand trägt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12125558","since":"1994-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR12127958","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
-7. Abschnitt
-Schulaufsicht
+**7. Abschnitt**
+**Schulaufsicht**
 § 15. Beim Landesschulrat für Burgenland ist eine Abteilung für die Angelegenheiten
-- 1. der Volks- und Hauptschulen sowie der Polytechnischen Lehrgänge mit kroatischer oder ungarischer Unterrichtssprache,
-- 2. des Unterrichtes in kroatischer oder ungarischer Unterrichtssprache an zweisprachigen Volksschulen (Volksschulklassen) und an den Hauptschulabteilungen sowie Abteilungen der Polytechnischen Lehrgänge für den Unterricht in kroatischer oder ungarischer Sprache,
+- 1. der Volks- und Hauptschulen sowie der Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache,
+- 2. des Unterrichtes in kroatischer oder ungarischer Unterrichtssprache an zweisprachigen Volksschulen (Volksschulklassen) und an den Hauptschulabteilungen sowie Abteilungen der Polytechnischen Schulen für den Unterricht in kroatischer oder ungarischer Sprache,
 - 3. der zweisprachigen allgemeinbildenden höheren Schule sowie
 - 4. des Unterrichtes in Kroatisch, Ungarisch und Romanes an anderen Schulen
 einzurichten.
@@ -168,15 +168,18 @@ einzurichten.
 (2) (Grundsatzbestimmung) Soweit § 7 des Burgenländischen Landesschulgesetzes 1937 Bestimmungen der äußeren Schulorganisation enthält, ist er außer Kraft zu setzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12125563","since":"1994-08-20"} -->
+<!-- {"label":"§ 19","id":"NOR12127959","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
 § 19. (1) (Verfassungsbestimmung) § 1 dieses Bundesgesetzes tritt mit 1. September 1994 in Kraft.
 (2) Der § 2 Abs. 1, die §§ 3 bis 5, 8, 9, 12 bis 17 und der § 18 Abs. 1 treten mit 1. September 1994 in Kraft.
 (3) Der § 2 Abs. 2, die §§ 6, 7, 10, 11 und der § 18 Abs. 2 dieses Bundesgesetzes treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Die Ausführungsgesetze sind innerhalb von sechs Monaten zu erlassen.
+(4) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 136/1998 treten wie folgt in Kraft:
+- 1. Die Überschrift des 3. Abschnittes, § 8 Abs. 1, 2 und 3, § 9 Abs. 1, § 14 Abs. 3, § 15 Z 1 und 2 und § 20 Abs. 2 und 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. der Entfall des § 6 Abs. 3 Z 1, § 6 Abs. 4, § 10 Abs. 1, 2 und 3 sowie § 11 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsbestimmungen sind mit 1. September 1999 in Kraft zu setzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12125564","since":"1994-08-20"} -->
+<!-- {"label":"§ 20","id":"NOR12127960","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
 
 § 20. (1) (Verfassungsbestimmung) Mit der Vollziehung des § 1 und des § 19 Abs. 1 dieses Bundesgesetzes ist die Bundesregierung betraut.
-(2) Mit der Vollziehung des § 2 Abs. 1, der §§ 3 bis 5, 8, 9, 12 bis 17 und des § 18 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Unterricht und Kunst betraut.
-(3) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Unterricht und Kunst betraut.
+(2) Mit der Vollziehung des § 2 Abs. 1, der §§ 3 bis 5, 8, 9, 12 bis 17 und des § 18 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
+(3) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
