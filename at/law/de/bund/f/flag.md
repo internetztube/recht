@@ -349,7 +349,7 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie Bestätigungen der Lehrberechtigten gemäß § 30p Abs. 2 sind von den Stempelgebühren befreit.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12110422","since":"1995-08-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 31","id":"NOR12112140","since":"1997-08-01","amended_by":"BGBl. Nr. 433/1996"} -->
 
 **ABSCHNITT Ic**
 **Unentgeltliche Schulbücher**
@@ -363,7 +363,7 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 (5) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache oder wegen der Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes) als außerordentliche Schüler geführt werden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12110423","since":"1995-08-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 31a","id":"NOR12112141","since":"1997-08-01","amended_by":"BGBl. Nr. 433/1996"} -->
 
 § 31a. (1) Als für den Unterricht notwendige Schulbücher gelten Schulbücher einfachster Ausstattung, die zum Gebrauch als Lehrbuch für die jeweilige Schulart und Schulstufe schulbehördlich zugelassen sind und von der Schule als zur Durchführung des Unterrichtes erforderlich bestimmt wurden, sowie die lehrplanmäßig erforderlichen Religionslehrbücher gleicher Ausstattung. Bestehen für einen berufsbildenden Unterricht keine schulbehördlich zugelassenen Schulbücher, gelten auch entsprechende Fachbücher als für den Unterricht notwendige Schulbücher, sofern die Notwendigkeit von der für die Schule zuständigen Schulbehörde erster Instanz bestätigt wird.
 (2) Die einfachste Ausstattung eines Schulbuches ist gegeben, wenn sie bei sorgfältiger Behandlung des Schulbuches die Gebrauchsfähigkeit während der vorgesehenen Benützungsdauer gewährleistet; sie hat den pädagogischen Erfordernissen Rechnung zu tragen.
@@ -405,9 +405,9 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 § 31f. Die zur Durchführung der Bestimmungen dieses Abschnittes erforderlichen Eingaben und Amtshandlungen sind von den Stempelgebühren befreit.
 
 ## § 31g
-<!-- {"label":"§ 31g","id":"NOR12110427","since":"1995-08-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 31g","id":"NOR12111657","since":"1997-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 31g. Insoweit dem Bund für die Auflage und Ausgabe der Schulbuchbelege für die Anschaffung der Schulbücher und der Erlagscheine für den Selbstbehalt Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+§ 31g. Insoweit dem Bund für die Auflage und Ausgabe der Schulbuchbelege, für Vordrucke und Erlagscheine zur Abgabe der Schulbücher und für Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
 
 ## § 31h
 <!-- {"label":"§ 31h","id":"NOR12110428","since":"1995-08-01","amended_by":"BGBl. Nr. 297/1995"} -->
