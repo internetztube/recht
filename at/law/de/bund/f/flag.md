@@ -1025,6 +1025,12 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (2) § 41 Abs. 4 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist erstmals für den Monat Jänner 2004 anzuwenden.
 (3) § 30m Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nach dem 31. August 2003 anzuwenden.
 
+## § 50w
+<!-- {"label":"§ 50w","id":"NOR40055682","since":"2004-08-11","amended_by":"BGBl. I Nr. 110/2004"} -->
+
+§ 50w. (1) Die §§ 30a Abs. 1 Schlussteil, Abs. 2 Schlussteil, 30d Abs. 1, 30d Abs. 2 erster Satz, § 30f Abs. 4 zweiter Satz und 39f in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2004 treten mit 1. September 2004 in Kraft.
+(2) Die §§ 30f Abs. 6, 30h Abs. 2 dritter und vierter Satz, 31c Abs. 2 zweiter Satz, 31c Abs. 4, 31c Abs. 5 zweiter Satz, 31c Abs. 6 erster und zweiter Satz, 31d Abs. 4 vierter Satz und 31e zweiter und dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2004 treten mit 1. Mai 2004 in Kraft; sie gelten auch für vor dem 1. Mai 2004 eingebrachte Anbringen.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40036155","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
 
