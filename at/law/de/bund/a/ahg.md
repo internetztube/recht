@@ -13,12 +13,13 @@ language_status: "official"
 # Amtshaftungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12003782","since":"1949-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR12012970","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
-I. Abschnitt.
-Haftpflicht.
+**I. Abschnitt.**
+| Haftpflicht. |
 § 1. (1) Der Bund, die Länder, die Bezirke, die Gemeinden, sonstige Körperschaften des öffentlichen Rechts und die Träger der Sozialversicherung - im folgenden Rechtsträger genannt - haften nach den Bestimmungen des bürgerlichen Rechts für den Schaden am Vermögen oder an der Person, den die als ihre Organe handelnden Personen in Vollziehung der Gesetze durch ein rechtswidriges Verhalten wem immer schuldhaft zugefügt haben; dem Geschädigten haftet das Organ nicht. Der Schaden ist nur in Geld zu ersetzen.
-(2) Organe im Sinne dieses Bundesgesetzes sind alle physischen Personen, wenn sie in Vollziehung der Gesetze (Gerichtsbarkeit oder Verwaltung) handeln, gleichviel, ob sie dauernd oder vorübergehend oder für den einzelnen Fall bestellt sind ob sie gewählte, ernannte oder sonstwie bestellte Organe sind und ob ihr Verhältnis zum Rechtsträger nach öffentlichem oder privatem Recht zu beurteilen ist.
+(2) Organe im Sinne dieses Bundesgesetzes sind alle physischen Personen, wenn sie in Vollziehung der Gesetze (Gerichtsbarkeit oder Verwaltung) handeln, gleichviel, ob sie dauernd oder vorübergehend oder für den einzelnen Fall bestellt sind, ob sie gewählte, ernannte oder sonstwie bestellte Organe sind und ob ihr Verhältnis zum Rechtsträger nach öffentlichem oder privatem Recht zu beurteilen ist.
+(3) Mit dem im Abs. 1 genannten Rechtsträger haftet zur ungeteilten Hand auch derjenige, als dessen Organ die handelnde Person gewählt, ernannt oder sonstwie bestellt worden ist. Hat dieser Rechtsträger auf Grund dieser Haftung Zahlungen geleistet, so hat er an den im Abs. 1 genannten Rechtsträger einen Anspruch auf Rückersatz.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12003783","since":"1949-02-01"} -->
@@ -45,10 +46,10 @@ Haftpflicht.
 § 5. Das Organ kann dem Anspruch auf Rückersatz alle Einwendungen entgegensetzen, die der Rechtsträger nicht ausgeführt hat, und sich dadurch von dem Rückersatz in dem Maße befreien, als diese Einwendungen, wenn von ihnen gehörig Gebrauch gemacht worden wäre, eine andere Entscheidung über das Schadenersatzbegehren veranlaßt haben würden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12003787","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+<!-- {"label":"§ 6","id":"NOR12012971","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
-§ 6. (1) Ersatzansprüche nach § 1 verjähren in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekanntgeworden ist, keinesfalls aber vor einem Jahr nach Rechtskraft einer rechtsverletzenden Entscheidung oder Verfügung. Ist dem Geschädigten der Schaden nicht bekanntgeworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Ersatzanspruch erst nach zehn Jahren nach der Entstehung des Schadens. Die Verjährung wird durch die Aufforderung gemäß § 8 für die dort bestimmte Frist oder, wenn die Aufforderung innerhalb dieser Frist beantwortet wird, bis zur Zustellung dieser Antwort an den Geschädigten gehemmt.
-(2) Rückersatzansprüche nach § 3 verjähren in sechs Monaten nach Ablauf des Tages, an dem der Rechtsträger den Ersatzanspruch dem Geschädigten gegenüber anerkannt hat oder rechtskräftig zu Ersatz verurteilt worden ist.
+§ 6. (1) Ersatzansprüche nach § 1 Abs. 1 verjähren in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekanntgeworden ist, keinesfalls aber vor einem Jahr nach Rechtskraft einer rechtsverletzenden Entscheidung oder Verfügung. Ist dem Geschädigten der Schaden nicht bekanntgeworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Ersatzanspruch erst nach zehn Jahren nach der Entstehung des Schadens. Die Verjährung wird durch die Aufforderung gemäß § 8 für die dort bestimmte Frist oder, wenn die Aufforderung innerhalb dieser Frist beantwortet wird, bis zur Zustellung dieser Antwort an den Geschädigten gehemmt.
+(2) Rückersatzansprüche nach § 1 Abs. 3 und § 3 verjähren in sechs Monaten nach Ablauf des Tages, an dem der Rechtsträger den Ersatzanspruch dem Geschädigten gegenüber anerkannt hat oder rechtskräftig zum Ersatz verurteilt worden ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12003788","since":"1982-07-01","amended_by":"BGBl. Nr. 204/1982"} -->
@@ -56,26 +57,29 @@ Haftpflicht.
 § 7. Wenn österreichische Staatsangehörige in einem fremden Staat Ersatzansprüche im Sinne dieses Bundesgesetzes überhaupt nicht oder nicht unter den gleichen Bedingungen geltend machen können wie Angehörige des betreffenden Staates, und wenn ihren Interessen auch nicht in anderer Weise durch den betreffenden Staat Rechnung getragen wird, kann die Bundesregierung durch Verordnung festlegen, daß den Angehörigen des betreffenden Staates Ansprüche auf Grund dieses Bundesgesetzes nicht zustehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12003789","since":"1949-02-01"} -->
+<!-- {"label":"§ 8","id":"NOR12012972","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
-II. Abschnitt.
-Verfahren.
-§ 8. Der Geschädigte hat zunächst den Rechtsträger, gegen den er den Ersatzanspruch geltend machen will, zur Anerkennung des Ersatzanspruches schriftlich aufzufordern. Kommt dem Geschädigten binnen drei Monaten nach Einlangen dieser Aufforderung beim Rechtsträger eine Erklärung über sein Begehren nicht zu oder wird innerhalb dieser Frist der Ersatz ganz oder zum Teile verweigert, so kann er den Ersatzanspruch durch Klage gegen den Rechtsträger geltend machen.
+**II. Abschnitt.**
+| Verfahren. |
+§ 8. (1) Der Geschädigte soll den Rechtsträger, gegen den er den Ersatzanspruch geltend machen will, zunächst schriftlich auffordern, ihm binnen einer Frist von drei Monaten eine Erklärung zukommen zu lassen, ob er den Ersatzanspruch anerkennt oder den Ersatz ganz oder zum Teil ablehnt. Das im § 9 genannte Gericht kann dem Ersatzwerber für dieses Aufforderungsverfahren nach den Bestimmungen der ZPO über die Verfahrenshilfe einen Rechtsanwalt beigeben.
+(2) Hat der Geschädigte den Rechtsträger zur Anerkennung eines Anspruches nicht oder nicht hinreichend deutlich aufgefordert oder die Klage vor Ablauf der Frist von drei Monaten erhoben oder den Anspruch erst im Laufe des Rechtsstreites geltend gemacht, so steht dem Rechtsträger, soweit er den Ersatzanspruch anerkennt oder erfüllt, für die Dauer von drei Monaten ab Geltendmachung, längstens jedoch bis zum Schluß der mündlichen Streitverhandlung, Kostenersatz nach § 45 ZPO zu.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12012703","since":"1989-01-01","amended_by":"BGBl. Nr. 233/1988"} -->
+<!-- {"label":"§ 9","id":"NOR12012973","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 § 9. (1) Zur Entscheidung über die Klage des Geschädigten gegen den Rechtsträger auf Ersatz ist in erster Instanz das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht, in dessen Sprengel die Rechtsverletzung begangen wurde, ausschließlich zuständig.
-(2) Vorbehaltlich des Abs. 4 erstreckt sich für den Anwendungsbereich dieses Bundesgesetzes der Sprengel des Landesgerichtes auf das Bundesland, in dem sich das Landesgericht befindet.
-(3) Die Gerichtsbarkeit wird ohne Rücksicht auf den Wert des Streitgegenstandes durch Senate ausgeübt.
-(4) Vorbehaltlich des Abs. 5 ist auf Klagen des Rechtsträgers gegen das schuldtragende Organ auf Rückersatz das Arbeits- und Sozialgerichtsgesetz anzuwenden.
-(5) Wird der Ersatzanspruch aus einer Verfügung des Präsidenten eines Gerichtshofes erster Instanz oder eines Oberlandesgerichts oder aus einem kollegialen Beschluß eines dieser Gerichtshöfe abgeleitet, die nach den Bestimmungen dieses Bundesgesetzes unmittelbar oder im Instanzenzuge zuständig wären, so ist ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache vom übergeordneten Gericht zu bestimmen.
-(6) Der Geschädigte kann den Ersatz des Schadens, den ihm ein Organ eines im § 1 dieses Bundesgesetzes genannten Rechtsträgers in Vollziehung des Gesetzes, zugefügt hat, gegen das Organ im ordentlichen Rechtsweg nicht geltend machen.
+(2) Vorbehaltlich des Abs. 3 erstreckt sich für den Anwendungsbereich dieses Bundesgesetzes der Sprengel des Landesgerichtes auf das Bundesland, in dem sich das Landesgericht befindet.
+(3) Vorbehaltlich des Abs. 4 ist auf Klagen des Rechtsträgers gegen das schuldtragende Organ auf Rückersatz das Arbeits- und Sozialgerichtsgesetz anzuwenden.
+(4) Wird der Ersatzanspruch aus einer Verfügung des Präsidenten eines Gerichtshofes erster Instanz oder eines Oberlandesgerichts oder aus einem kollegialen Beschluß eines dieser Gerichtshöfe abgeleitet, die nach den Bestimmungen dieses Bundesgesetzes unmittelbar oder im Instanzenzuge zuständig wären, so ist ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache vom übergeordneten Gericht zu bestimmen.
+(5) Der Geschädigte kann den Ersatz des Schadens, den ihm ein Organ eines im § 1 dieses Bundesgesetzes genannten Rechtsträgers in Vollziehung des Gesetzes, zugefügt hat, gegen das Organ im ordentlichen Rechtsweg nicht geltend machen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12003791","since":"1949-02-01"} -->
+<!-- {"label":"§ 10","id":"NOR12012974","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
-§ 10. (1) Der beklagte Rechtsträger hat den Organen, die er für den Rückersatzanspruch haftbar erachtet, den Streit zu verkünden (§ 21 ZPO.). Diese können dem Rechtsstreit als Nebenintervenienten beitreten (§ 17 ZPO.).
+§ 10. (1) Der beklagte Rechtsträger hat
+- 1. den Rechtsträgern, die er nach § 1 Abs. 1 und
+- 2. den Organen, die er für den Rückersatzanspruch
+für haftbar erachtet, den Streit zu verkünden (§ 21 ZPO). Diese können dem Rechtsstreit als Nebenintervenienten beitreten (§ 17 ZPO.).
 (2) Hat der Rechtsträger einem Organ den Streit verkündet, so hat der Vorsitzende des Senates die für das Organ zuständige Dienstbehörde von der Klage zu benachrichtigen. Diese Behörde hat dem Gericht in angemessener Frist mitzuteilen, ob ein Disziplinarverfahren bereits eingeleitet wurde oder nunmehr eingeleitet wird.
 (3) In der Klage gegen das schuldtragende Organ auf Rückersatz kann der Rechtsträger beantragen, daß gegen den Beklagten ein Zahlungsauftrag (Mandat) erlassen werde. Über diesen Antrag ist in sinngemäßer Anwendung der §§ 550 bis 554 ZPO. zu verfahren.
 
@@ -158,3 +162,30 @@ Auf Schadensfälle, die vor dem Inkrafttreten dieses Bundesgesetzes eingetreten 
 **Verwaltungsmaßnahmen**
 **(Anm.: aus BGBl. Nr. 233/1988, zu § 9 Abs. 2, BGBl. Nr. 20/1949)**
 § 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag (Anm.: das ist der 12. Mai 1988) an können organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I bis VII vorbereitet und Durchführungsverordnungen erlassen werden; sie dürfen aber erst mit dem im § 1 genannten Zeitpunkt (Anm.: das ist der 1. Jänner 1989) in Wirksamkeit gesetzt werden.
+
+## Art. 40
+<!-- {"label":"Art. 40","id":"NOR12160054","since":"1989-08-01"} -->
+
+**Artikel XL**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu den §§ 1, 6, 8, 9 und 10, BGBl. Nr. 20/1949)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. August 1989 in Wirksamkeit gesetzt werden.
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12160055","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu den §§ 1, 6, 8, 9 und 10, BGBl. Nr. 20/1949)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.: Z 2 bis Z 6: Betrifft andere Gesetzesnovellen.)
+- 7. Anzuwenden sind auf Verfahren, in denen die Klagen bei Gericht angebracht werden
+  - a) nach dem 31. Juli 1989 die Art. V Z 1 (§ 5 NotO), IX Z 1 lit. b (§ 49 JN), 3 (§ 55 JN) und 6 (§ 104 JN), X Z 1 (§ 27 ZPO), 2 (§ 29 ZPO), 14 (§ 451 ZPO), 18 (§ 465 ZPO) und 34 (§ 520 ZPO), XI Z 1 (§ 74 EO), XXII Z 4 (§ 9 AHG), XXX Z 2 (§ 8 StEG) sowie XXXVI Z 5 (§ 31 GGG) und 7 (Anmerkungen zu den TP 1, 2, 3 und 4 GGG);
+  - b) in der Zeit nach dem 31. Juli 1989 und vor dem 1. Juli 1991 die Art. IX Z 2 lit. a (§§ 49, 51 und 52 JN) und X Z 13 lit. a (§ 448 ZPO);
+  - c) nach dem 30. Juni 1991 die Art. XXIX Z 2 (§ 23 RATG) und XXXVI Z 6 (Anm. 2a zur TP 1 GGG);
+  - d) in der Zeit nach dem 30. Juni 1991 und vor dem 1. Juli 1993 die Art. IX Z 2 lit. b (§§ 49, 51 und 52 JN) und X Z 13 lit. b (§ 448 ZPO);
+  - e) nach dem 30. Juni 1993 die Art. IX Z 2 lit. c (§§ 49, 51 und 52 JN) und X Z 13 lit. c (§ 448 ZPO).
+- 8. Die Art. X Z 7 (§ 332 ZPO), XVI Z 1 (§ 116 KO), XXII Z 3 (hinsichtlich des § 8 Abs. 1 zweiter Satz AHG) und Art. XXVII Z 1 (§ 2 GEG 1962) sind anzuwenden, wenn das Datum des Beschlusses, der Art. X Z 3 (§ 54 a ZPO), wenn das Datum der Kostenentscheidung nach dem 31. Juli 1989 liegt.
+(Anm.: Z 9: Betrifft andere Gesetzesnovellen.)
+- 10. Die Art. X Z 10 (§ 415 ZPO) und 11 (§ 417 ZPO), XXII Z 1 (§ 1 AHG), 2 (§ 6 AHG), 3 (hinsichtlich des § 8 Abs. 1 erster Satz und Abs. 2 AHG) und 5 (§ 10 AHG) sowie XXXVIII (§ 7 Polizeibefugnis-EntschädigungsG) sind anzuwenden, wenn die mündliche Streitverhandlung erster Instanz nach dem 31. Juli 1989 geschlossen worden ist.
+(Anm.: Z 11 bis Z 19: Betrifft andere Gesetzesnovellen.)
