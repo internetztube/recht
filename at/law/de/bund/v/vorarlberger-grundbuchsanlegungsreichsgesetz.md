@@ -39,10 +39,10 @@ Der gerichtlichen oder notariellen Legalisirung der Unterschriften von Privaturk
 (2) Die vom Gemeindeausschusse verlangte Bestellung eines Legalisators, der die gesetzliche Eignung besitzt (§. 3), kann nicht verweigert werden.
 
 ## Art. 4 § 3
-<!-- {"label":"Art. 4 § 3","id":"NOR12022792","since":"1900-03-15"} -->
+<!-- {"label":"Art. 4 § 3","id":"NOR12037614","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
-§. 3.
-Zum Amte eines Legalisators ist nur derjenige geeignet, welcher nach dem Gesetze nicht von der Wählbarkeit zum Mitgliede eines Gemeindeausschusses ausgeschlossen ist, welcher ferner in dem Gebiete, auf welches sich seine Amtswirksamkeit erstrecken soll, seinen ordentlichen Wohnsitz hat und von welchem nach seinen Eigenschaften und Verhältnissen eine verlässliche und dem Zwecke entsprechende Erfüllung seiner Aufgabe zu erwarten ist.
+**§. 3.**
+Zum Amte eines Legalisators ist nur derjenige geeignet, welcher nach dem Gesetze nicht von der Wählbarkeit zum Mitgliede eines Gemeindeausschusses ausgeschlossen ist, welcher ferner in dem Gebiete, auf welches sich seine Amtswirksamkeit erstrecken soll, seinen Hauptwohnsitz hat und von welchem nach seinen Eigenschaften und Verhältnissen eine verlässliche und dem Zwecke entsprechende Erfüllung seiner Aufgabe zu erwarten ist.
 
 ## Art. 4 § 4
 <!-- {"label":"Art. 4 § 4","id":"NOR12022793","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -96,10 +96,10 @@ Der Präsident des Gerichtshofes erster Instanz bestimmt den Tag des Beginnes de
 (4) In Angelegenheiten, bei denen es sich um Werte von nicht mehr als 3 000 S handelt und die im Sinne des § 34 GBG. 1955 als geringfügige Grundbuchssachen erscheinen, entfällt die Entrichtung jeder Legalisirungs- und Stempelgebür.
 
 ## Art. 4 § 11
-<!-- {"label":"Art. 4 § 11","id":"NOR12022800","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"Art. 4 § 11","id":"NOR12037615","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 §. 11.
-(1) Der Legalisator besorgt bei Ausübung seines Amtes Geschäfte der Justizverwaltung und untersteht der Aufsicht des Bezirksgerichtes, in dessen Sprengel er seinen ordentlichen Wohnsitz hat (§. 3), und der Disciplinargewalt des Präsidenten des Gerichtshofes erster Instanz.
+(1) Der Legalisator besorgt bei Ausübung seines Amtes Geschäfte der Justizverwaltung und untersteht der Aufsicht des Bezirksgerichtes, in dessen Sprengel er seinen Hauptwohnsitz hat (§. 3), und der Disciplinargewalt des Präsidenten des Gerichtshofes erster Instanz.
 (2) Dieser ist ermächtigt, den Legalisator wegen Ordnungswidrigkeiten in Geldstrafen bis zu 3 000 S zu Gunsten des Armenfondes des Wohnsitzes des Legalisators zu verfällen, nöthigenfalls dessen Suspension vom Dienste zu verfügen, und wenn sich ergeben sollte, daß der Legalisator die Eignung zu dem Amte nicht besitzt, sowie im Falle erwiesener Vertrauensunwürdigkeit dessen Entlassung auszusprechen.
 (3) Gegen Verfügungen des Präsidenten des Gerichtshofes erster Instanz kann der Legalisator die Beschwerde an den Oberlandesgerichtspräsidenten ergreifen.
 (4) Die Beschwerde ist binnen 14 Tagen nach Zustellung der betreffenden Verfügung bei dem Bezirksgerichte zu überreichen.
