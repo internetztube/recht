@@ -291,6 +291,11 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 § 31. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
+## Art. 1 § 32
+<!-- {"label":"Art. 1 § 32","id":"NOR40014544","since":"2000-12-30","amended_by":"BGBl. I Nr. 136/2000"} -->
+
+§ 32. § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
+
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR12039208","since":"1998-01-01"} -->
 
