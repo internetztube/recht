@@ -573,6 +573,11 @@ ________________________
 - 7. die Republik Lettland bis 31. Dezember 2009 und
 - 8. die Republik Litauen bis 31. Dezember 2009.
 
+## § 44g
+<!-- {"label":"§ 44g","id":"NOR40060224","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
+
+§ 44g. § 4 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 
