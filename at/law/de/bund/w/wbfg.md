@@ -59,14 +59,14 @@ Begriffsbestimmungen
 - 17. als ökologische Funktionsfähigkeit die Fähigkeit zur Aufrechterhaltung des Wirkungsgefüges zwischen dem in einem Gewässer und seinem Umland gegebenen Lebensraum und seiner organismischen Besiedelung entsprechend der natürlichen Ausprägung des betreffenden Gewässertyps.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12133984","since":"1986-01-01","amended_by":"BGBl. Nr. 487/1985"} -->
+<!-- {"label":"§ 3","id":"NOR40022822","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 Allgemeine Voraussetzungen der Gewährung und Bereitstellung von
 Bundes- und Fondsmitteln
 § 3. (1) Die Gewährung und Bereitstellung von Bundes- und Fondsmitteln ist davon abhängig, daß
 - 1. die zur Förderung beantragten Maßnahmen den vom zuständigen Bundesminister erlassenen technischen Richtlinien (Abs. 2) entsprechen und die Unterlagen hiefür entweder von einem Bauamt oder von einer Fachabteilung einer Gebietskörperschaft in ihrem Wirkungsbereich oder von einer befugten Person verfaßt sind;
 - 2. die Unterlagen für die Maßnahmen von der zuständigen Dienststelle des Bundes oder des Landes begutachtet sind;
-- 3. die betreffenden Bauten oder Bauabschnitte erst nach Einbringung des Antrages auf Gewährung von Bundes- oder Fondsmitteln beim zuständigen Bundesministerium, nach Zustimmung des zuständigen Bundesministers zum Projekt oder zum Sammelverzeichnis bei den unter Abs. 6 genannten Maßnahmen und nach Abschluß der erforderlichen behördlichen Bewilligungsverfahren in Angriff genommen werden; hievon ausgenommen sind erforderliche Vorleistungen, Sofortmaßnahmen der Wildbach- und Lawinenverbauung sowie des Flußbaues mit einem Kostenerfordernis bis zu 750 000 S sowie Sofortmaßnahmen zur Wasserversorgung oder Abwasserentsorgung, die wegen eines außergewöhnlichen Notstandes oder auf Grund behördlichen Auftrages gemäß § 122 des Wasserrechtsgesetzes 1959 erforderlich sind, sofern sie vor Beginn der über Vorleistungen hinausgehenden Bauarbeiten dem Bundesministerium für Bauten und Technik angezeigt wurden; die Sofortmaßnahmen des Flußbaues sind vor ihrer Durchführung dem Bundesministerium für Land- und Forstwirtschaft anzuzeigen;
+- 3. die betreffenden Bauten oder Bauabschnitte erst nach Einbringung des Antrages auf Gewährung von Bundes- oder Fondsmitteln beim zuständigen Bundesministerium, nach Zustimmung des zuständigen Bundesministers zum Projekt oder zum Sammelverzeichnis bei den unter Abs. 6 genannten Maßnahmen und nach Abschluß der erforderlichen behördlichen Bewilligungsverfahren in Angriff genommen werden; hievon ausgenommen sind erforderliche Vorleistungen, Sofortmaßnahmen der Wildbach- und Lawinenverbauung sowie des Flußbaues mit einem Kostenerfordernis bis zu 55 000 Euro sowie Sofortmaßnahmen zur Wasserversorgung oder Abwasserentsorgung, die wegen eines außergewöhnlichen Notstandes oder auf Grund behördlichen Auftrages gemäß § 122 des Wasserrechtsgesetzes 1959 erforderlich sind, sofern sie vor Beginn der über Vorleistungen hinausgehenden Bauarbeiten dem Bundesministerium für Bauten und Technik angezeigt wurden; die Sofortmaßnahmen des Flußbaues sind vor ihrer Durchführung dem Bundesministerium für Land- und Forstwirtschaft anzuzeigen;
 - 4. die Maßnahmen gemäß § 1 Abs. 1 Z 2 lit. a und b sowie Z 3 erst nach Zustimmung des zuständigen Bundesministers in Angriff genommen werden;
 - 5. bei umfangreichen Bauten und solchen, zu deren Durchführung die Koordinierung mehrerer Auftragnehmer erforderlich ist, eine fachkundige, von den Auftragnehmern unabhängige örtliche Bauleitung vom Bauherrn eingerichtet und bei Gewährung von Fondsmitteln auch auf seine Rechnung tätig wird;
 - 6. bei Vergabe von Leistungen die vom zuständigen Bundesminister erlassenen Vergaberichtlinien (Abs. 3) eingehalten werden;
@@ -90,12 +90,12 @@ Bundes- und Fondsmitteln
 - 4. Prüfung der Angebote;
 - 5. Grundsätze und Kriterien für die Zuschlagserteilung;
 - 6. abgestufte Maßnahmen für den Fall der Nichteinhaltung der Richtlinien des Bundesministers für Bauten und Technik, insbesondere die Kürzung der Fondshilfe.
-(4) Die technischen Richtlinien und die Vergaberichtlinien sind im „Amtsblatt zur Wiener Zeitung'' kundzumachen.
+(4) Die technischen Richtlinien und die Vergaberichtlinien sind im „Amtsblatt zur Wiener Zeitung” kundzumachen.
 (5) Auf Anfrage sind dem Förderungswerber jene Regionalstudien und generellen Projekte bekanntzugeben, die vom zuständigen Bundesminister der Beurteilung des Förderungsansuchens zugrunde gelegt werden.
 (6) Zur Erwirkung der Zustimmung nach Abs. 1 Z 3 genügt
-- 1. bei Instandhaltungs- und Betriebsmaßnahmen (§§ 8 und 28), bei Sofortmaßnahmen der Wildbach- und Lawinenverbauung (§ 9) mit einem Kostenerfordernis unter 750 000 S, bei Sofort- und örtlichen Uferschutz- und Regulierungsmaßnahmen sowie bei Sanierung von Rutschungen (§§ 6, 9 und 10) mit einem Kostenerfordernis unter 1,5 Millionen Schilling sowie bei Meliorationen (§ 10) bis zu einer Fläche von 40 ha Ausmaß, für deren Kostentragung oder Förderung der Bundesminister für Land- und Forstwirtschaft zuständig ist,
+- 1. bei Instandhaltungs- und Betriebsmaßnahmen (§§ 8 und 28), bei Sofortmaßnahmen der Wildbach- und Lawinenverbauung (§ 9) mit einem Kostenerfordernis unter 55 000 Euro, bei Sofort- und örtlichen Uferschutz- und Regulierungsmaßnahmen sowie bei Sanierung von Rutschungen (§§ 6, 9 und 10) mit einem Kostenerfordernis unter 110 000 Euro sowie bei Meliorationen (§ 10) bis zu einer Fläche von 40 ha Ausmaß, für deren Kostentragung oder Förderung der Bundesminister für Land- und Forstwirtschaft zuständig ist,
 - 2. bei Anlagen zur Einzelwasserversorgung
-und Einzelabwasserentsorgung gemäß § 13 Abs. 1 mit einem Kostenerfordernis unter 500 000 S
+und Einzelabwasserentsorgung gemäß § 13 Abs. 1 mit einem Kostenerfordernis unter 40 000 Euro
 die Vorlage eines Sammelverzeichnisses der zuständigen Landes- oder Bundesdienststelle.
 (7) Im Sammelverzeichnis sind die unter Abs. 6 genannten Maßnahmen nach Gewässer, Ort und Art sowie Jahreskostenerfordernis genau zu bezeichnen. Bei Betriebsmaßnahmen und Kleinmeliorationen genügt die Angabe des Jahreskostenerfordernisses. Einzelbauvorhaben (§§ 6, 9 und 10) dürfen eine Bauzeit von zwei Jahren nicht übersteigen, müssen für sich abgeschlossen sein und keiner Ergänzung bedürfen. Über alle auf Grund der Sammelverzeichnisse bewilligten Bundesmittel ist bis spätestens Ende des folgenden Jahres dem Bundesminister für Land- und Forstwirtschaft ein Verwendungsnachweis vorzulegen, der den technischen Richtlinien zu entsprechen hat.
 
@@ -375,10 +375,10 @@ Vorsorge- und Ersatzmaßnahmen, Stau- und Versuchsanlagen
 (8) Für Maßnahmen zur Sicherung und Verbesserung der ökologischen Funktionsfähigkeit der Gewässer, soweit sie auch den in § 1 Abs. 1 Z 1 lit. a oder b genannten Zielen dienen und die auf einem Grundsatzkonzept oder einem generellen Projekt beruhen, sind die §§ 5 bis 9 sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12134010","since":"1986-01-01","amended_by":"BGBl. Nr. 487/1985"} -->
+<!-- {"label":"§ 27","id":"NOR40022823","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 Forschung
-§ 27. Forschungsvorhaben, die den in § 1 Abs. 1 Z 1 lit. e und f angeführten Zwecken dienen, ohne unter die §§ 25 und 26, soweit sie die Förderung aus Fondsmitteln betreffen, zu fallen, können ganz oder teilweise aus Fondsmitteln bestritten werden. Hiefür dürfen jährlich höchstens 20 Millionen Schilling verwendet werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
+§ 27. Forschungsvorhaben, die den in § 1 Abs. 1 Z 1 lit. e und f angeführten Zwecken dienen, ohne unter die §§ 25 und 26, soweit sie die Förderung aus Fondsmitteln betreffen, zu fallen, können ganz oder teilweise aus Fondsmitteln bestritten werden. Hiefür dürfen jährlich höchstens 1 450 000 Euro verwendet werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12134011","since":"1986-01-01","amended_by":"BGBl. Nr. 487/1985"} -->
