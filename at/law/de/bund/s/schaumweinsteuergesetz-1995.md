@@ -36,12 +36,12 @@ language_status: "official"
 (3) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch die Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12053282","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40014088","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Steuersätze
 § 3. (1) Die Schaumweinsteuer beträgt für einen Hektoliter Schaumwein
-- 1. ausgenommen der in Z 2 angeführten Waren, 2 000 S,
-- 2. der Unterpositionen 2206 00 31 und 2206 00 39 der Kombinierten Nomenklatur mit einem vorhandenen Alkoholgehalt von nicht mehr als 8,5% vol, 1 000 S.
+- 1. ausgenommen der in Z 2 angeführten Waren, 144 Euro,
+- 2. mit einem vorhandenen Alkoholgehalt von weniger als 7% vol. 72 Euro.
 (2) Der Berechnung der Steuer für Schaumwein, der sich in einer Umschließung befindet, die nach Handelsbrauch mit an den Verbraucher übergeht, ist die Menge zugrunde zu legen, welche dem Rauminhalt (Nenninhalt) der unmittelbaren Umschließung des Schaumweins entspricht.
 
 ## § 4
@@ -224,10 +224,10 @@ verwendet werden.
 (3) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Vorlage der dritten Ausfertigung des Begleitdokuments in Fällen zulassen, in denen der mit einer derartigen Vorlage verbundene Verwaltungsaufwand außer Verhältnis zu den Vorteilen der Vorlage steht und der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12055349","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40014098","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Verzicht auf die Sicherheitsleistung
-§ 18. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 1 000 S nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Schaumweinsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 13 Abs. 1 Z 2.
+**Verzicht auf die Sicherheitsleistung**
+§ 18. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 100 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Schaumweinsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 13 Abs. 1 Z 2.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12055350","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -469,14 +469,14 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 (3) Auf Zwischenerzeugnisse sind vorbehaltlich des §42 die §§1 Abs.2 bis 5, 2 Abs.2 und 3 sowie die §§4 bis 39 sinngemäß anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40007945","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40014108","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Steuersätze
 § 41. (1) Die Zwischenerzeugnissteuer beträgt 73 Euro je Hektoliter. Für Zwischenerzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Zwischenerzeugnissteuer 1 000 S je Hektoliter.
 (2) Abweichend von Abs. 1 beträgt die Steuer für Zwischenerzeugnisse
 - 1. in Flaschen mit Schaumweinstopfen, der durch eine besondere Haltevorrichtung befestigt ist, oder
 - 2. die bei + 20 Grad C einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von 3 bar oder mehr aufweisen,
-145 Euro je Hektoliter. Für in Z 1 und 2 angeführte Zwischenerzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Zwischenerzeugnissteuer 2 000 S je Hektoliter.
+144 Euro je Hektoliter. Für in Z 1 und 2 angeführte Zwischenerzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Zwischenerzeugnissteuer 2 000 S je Hektoliter.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40014109","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
