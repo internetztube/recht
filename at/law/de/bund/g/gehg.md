@@ -32,13 +32,15 @@ Besoldungsrechtliche Einteilung der Beamten
 - 2. Richteramtsanwärter, Richter und Staatsanwälte,
 - 3. Hochschullehrer,
 - 4. Lehrer,
-- 5. Beamte des Schulaufsichtsdienstes,
+  - 5. a) Schul- und Fachinspektoren,
+  - b) Beamte des Schulaufsichtsdienstes,
   - 6. a) Exekutivdienst,
   - b) Wachebeamte,
   - 7. a) Militärischer Dienst,
   - b) Berufsoffiziere,
 - 8. Beamte des Post- und Fernmeldewesens,
-- 9. Beamte des Krankenpflegedienstes.
+- 9. Beamte des Krankenpflegedienstes,
+- 10. Beamte der Post- und Fernmeldehoheitsverwaltung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12110466","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -194,7 +196,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 - 1. Verwendungsgruppen A 1 bis A 7, B, C, D, E, P 1 bis P 5, L 2b,
 L 3, E 1, E 2a, E 2b, E 2c, W 1 bis W 3, M BO 1, M BO 2,
 M BUO 1, M B UO 2, M ZO 1, M ZO 2, M ZUO 1, M ZUO 2, M ZCh,
-H 2, PT 1 bis PT 9 und K 1 bis K 6;
+H 2, PT 1 bis PT 9, PF 1 bis PF 9 und K 1 bis K 6;
 - 2. Verwendungsgruppen L 2a;
 - 3. Verwendungsgruppen A, L PA, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte, Universitäts(Hochschul)dozenten und Universitäts(Hochschul)assistenten.
 (3) Wird ein Beamter aus einer Besoldungs- oder Verwendungsgruppe in eine gleichwertige oder höhere Besoldungs- oder Verwendungsgruppe derselben Ziffer des Abs. 2 überstellt,so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte.
@@ -2939,7 +2941,7 @@ Vergütung im militärluftfahrttechnischen Dienst
 ABSCHNITT IX
 Beamte des Post- und Fernmeldewesens
 Anwendungsbereich und Gehalt
-§ 103. (1) Dieser Abschnitt ist auf die Beamten der Post und Telekom Austria Aktiengesellschaft (PTA) oder eines Unternehmens, an dem die PTA zumindest mehrheitlich beteiligt ist, und, soweit im § 228 Abs. 1 BDG 1979 nicht anderes bestimmt ist, auf die Beamten in der Post- und Fernmeldehoheitsverwaltung anzuwenden. Der Begriff „Post- und Fernmeldehoheitsverwaltung” umfaßt alle Verwendungen bei der Obersten Post- und Fernmeldebehörde, in den nachgeordneten Fernmeldebüros, im Frequenz- und Zulassungsbüro sowie im Postbüro.
+§ 103. (1) Dieser Abschnitt ist auf die Beamten der Post und Telekom Austria Aktiengesellschaft (PTA) oder eines Unternehmens, an dem die PTA zumindest mehrheitlich beteiligt ist, anzuwenden.
 (2) Das Gehalt des Beamten des Post- und Fernmeldewesens wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
 --------------------------------------------------------------------
 in der Verwendungsgruppe
@@ -2977,16 +2979,16 @@ Schilling
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12116459","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
-Außerordentliche Vorrückung und Dienstalterszulage
-§ 104. (1) Dem Beamten, der fünf Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe.
-(2) Dem Beamten, der fünf Jahre Anspruch auf die außerordentliche Vorrückung gehabt hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß des Eineinhalbfachen der außerordentlichen Vorrückung.
+**Außerordentliche Vorrückung und Dienstalterszulage**
+§ 104. (1) Dem Beamten, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe.
+(2) Dem Beamten, der vier Jahre Anspruch auf die außerordentliche Vorrückung gehabt hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß des Eineinhalbfachen der außerordentlichen Vorrückung. Die Dienstalterszulage gebührt jedenfalls ab dem neunten Jahr nach Erreichen der Gehaltsstufe 17.
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12116460","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 Dienstzulage
-§ 105. (1) Dem Beamten des Post- und Fernmeldewesens im PTA-Bereich gebührt eine ruhegenußfähige Dienstzulage, wenn er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3 BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Sie beträgt:
+§ 105. (1) Dem Beamten des Post- und Fernmeldewesens gebührt eine ruhegenußfähige Dienstzulage, wenn er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3 BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Sie beträgt:
 -------------------------------------------------------------------
 in den Gehaltsstufen ab der
 --------------------------Gehaltsstufe
@@ -3018,23 +3020,8 @@ PT 3 1b 1 074 3 069 4 603
 PT 4 1 686 997 1 456
 -------------------------------------------------------------------
 PT 5 1 306 460 616
-(2) Dem Beamten des Post- und Fernmeldewesens in der Post- und Fernmeldehoheitsverwaltung gebührt eine ruhegenußfähige Dienstzulage, wenn er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3a BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Sie beträgt:
--------------------------------------------------------------------
-in den Gehaltsstufen ab der
---------------------------Gehaltsstufe
-auf Arbeitsplätzen in der 1 bis 10 11 bis 14 15
-der Verwendungs- Dienstzu-
-gruppe lagen- ---------------------------------
-gruppe Schilling
---------------------------------------------------------------------
-S 13 106 25 023 40 038
-PT 1 1b 8 657 14 428 25 970
-2 8 657 11 544 23 082
-3 7 935 10 821 14 428
-Für die Beamten der Dienstzulagengruppen 1 bis 3b der Verwendungsgruppe PT 2 und der Dienstzulagengruppen 1 und 2 der Verwendungsgruppe PT 3 der Fernmeldehoheitsverwaltung richten sich die Ansprüche auf Dienstzulage nach Abs. 1.
-(3) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Es gelten
-- 1. für die Beamten des PTA-Bereiches 35% und
-- 2. für die Beamten der Post- und Fernmeldehoheitsverwaltung 30,89% dieser Dienstzulage als Abgeltung für zeitliche Mehrleistungen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 161/1999)
+(3) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 35% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Dem Beamten des Post- und Fernmeldewesens, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 -------------------------------------------------------------------
 auf Arbeitsplätzen in der
@@ -3507,10 +3494,110 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 **Beamte des Post- und Fernmeldewesens**
 § 117. Wird ein Beamter gemäß § 249 BDG 1979 in die Besoldungsgruppe der Beamten des Post- und Fernmeldewesens übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der Anwendung des § 107 ergibt. § 12b Abs. 3 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 105 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
+## § 117a
+<!-- {"label":"§ 117a","id":"NOR12116461","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+
+Unterabschnitt D
+Beamte der Post- und Fernmeldehoheitsverwaltung
+Anwendungsbereich und Gehalt
+§ 117a. (1) Dieser Abschnitt ist auf die Beamten in der Post- und Fernmeldehoheitsverwaltung anzuwenden. Der Begriff „Post- und Fernmeldehoheitsverwaltung'' umfaßt alle Verwendungen bei der Obersten Post- und Fernmeldebehörde, in den nachgeordneten Fernmeldebüros, im Frequenz- und Zulassungsbüro sowie im Postbüro.
+(2) Das Gehalt des Beamten der Post- und Fernmeldehoheitsverwaltung wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+-----------------------------------------------------------
+in der
+Gehalts- PF 9 PF 8 PF 7 PF 6 PF 5 PF 4 PF 3 PF 2 PF 1
+stufe -----------------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 14743 15350 15492 15987 15987 17986 17986 17986 21733
+2 14865 15499 15690 16158 16158 18367 18367 18367 21733
+3 14992 15675 15911 16385 17180 18823 18823 18823 21733
+4 15128 15877 16160 16672 17233 19354 19366 19366 22853
+5 15274 16108 16435 17009 17390 19955 19997 20473 24040
+6 15423 16365 16737 17408 17652 20624 20712 21203 25293
+7 15582 16647 17066 17868 18032 21360 21519 22045 26618
+8 15748 16960 17421 18402 18517 22164 22408 22993 28007
+9 15920 17298 17810 18992 19113 23036 23385 24055 29463
+10 16102 17661 18233 19641 19814 23978 24446 25227 30985
+11 16291 18067 18685 20349 20623 24983 25599 26509 32579
+12 16487 18503 19164 21118 21541 26058 26841 27901 34234
+13 16691 18968 19672 21942 22567 27198 28166 29406 35961
+14 16901 19459 20206 22827 23701 28406 29573 31019 37756
+15 17121 19979 20765 23772 24941 29682 31071 32746 39613
+16 17348 20527 21355 24774 26291 31029 32657 34585 41540
+17 17582 21101 21971 25836 27745 32440 34328 36530 43536
+(3) Das Gehalt des Beamten der Post- und Fernmeldehoheitsverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1.
+
+## § 117b
+<!-- {"label":"§ 117b","id":"NOR12116462","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+
+**Außerordentliche Vorrückung und Dienstalterszulage**
+§ 117b. (1) Dem Beamten, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe.
+(2) Dem Beamten, der vier Jahre Anspruch auf die außerordentliche Vorrückung gehabt hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß des Eineinhalbfachen der außerordentlichen Vorrückung. Die Dienstalterszulage gebührt jedenfalls ab dem neunten Jahr nach Erreichen der Gehaltsstufe 17.
+(3) Die §§ 8 und 10 sind anzuwenden.
+
+## § 117c
+<!-- {"label":"§ 117c","id":"NOR12116463","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+
+Funktionszulage
+§ 117c. (1) Dem Beamten der Post- und Fernmeldehoheitsverwaltung gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 249b Abs. 3 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Sie beträgt:
+--------------------------------------------------------------------
+in den Gehaltsstufen ab der
+auf Arbeitsplätzen in der ------------------------ Gehalts-
+der Verwendungs- Funktions- 1 bis 10 11 bis 14 stufe 15
+gruppe gruppe ------------------------------------
+Schilling
+--------------------------------------------------------------------
+S 13 106 25 023 40 038
+PF 1 1b 8 657 14 428 25 970
+2 8 657 11 544 23 082
+3 7 935 10 821 14 428
+--------------------------------------------------------------------
+S 12 630 17 930 22 285
+1 7 668 10 739 13 040
+1b 1 535 6 903 13 040
+PF 2 2 3 069 6 903 9 205
+2b 1 074 3 069 9 205
+3 1 535 3 069 6 137
+3b 1 074 3 069 6 137
+--------------------------------------------------------------------
+1 1 535 3 069 4 603
+PF 3 1b 1 074 3 069 4 603
+2 1 074 2 147 3 221
+3 766 1 227 1 686
+--------------------------------------------------------------------
+PF 4 1 686 997 1 456
+--------------------------------------------------------------------
+PF 5 1 306 460 616
+(2) Durch die für die Verwendungsgruppe PF 1 und für die Funktionsgruppe S der Verwendungsgruppe PF 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(3) Dem Meßmechaniker in einer Funküberwachungsstelle, der dauernd mit der Ausübung dieser Verwendung betraut ist, gebührt eine ruhegenußfähige Funktionszulage in der Höhe von 919 S.
+(4) Die Abs. 1 bis 3 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, in die der Beamte ernannt ist.
+
+## § 117d
+<!-- {"label":"§ 117d","id":"NOR12116464","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+
+Funktionsabgeltung
+§ 117d. (1) Übt ein Beamter der Post- und Fernmeldehoheitsverwaltung eine nach § 249b Abs. 3 BDG 1979 einer Funktionsgruppe zugeordnete Verwendung mindestens durch 29 aufeinanderfolgende Kalendertage aus, ohne in die betreffende Funktionsgruppe ernannt zu sein, gebührt ihm hiefür eine nicht ruhegenußfähige Funktionsabgeltung im Ausmaß der Funktionszulage, die sich nach den entsprechenden Bestimmungen des § 117c ergibt. Hat der Beamte bereits Anspruch auf eine Funktionszulage, so gebührt die Funktionsabgeltung nur in dem diese Funktionszulage übersteigenden Ausmaß. § 117c Abs. 2 ist anzuwenden.
+(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
+(3) Die Abs. 1 und 2 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, in die der Beamte ernannt ist.
+(4) Gebührt die Funktionsabgeltung nur für einen Teil des Monats oder ändert sich im Laufe des Monats die Höhe der Funktionsabgeltung, entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Funktionsabgeltung.
+
+## § 117e
+<!-- {"label":"§ 117e","id":"NOR12116465","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+
+Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
+§ 117e. (1) Dem Beamten der Post- und Fernmeldehoheitsverwaltung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem Arbeitsplatz einer höherwertigen Verwendungsgruppe verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt - außer im Falle des Abs. 2 - 50% des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
+(2) Ist für die dauernde Verwendung in der Verwendungsgruppe PF 2 eine niedrigere Funktionszulage als jene, die dem Beamten in der niedrigeren Verwendungsgruppe gebührt, vorgesehen, so beträgt die ruhegenußfähige Verwendungszulage 50% des Betrages, der sich aus dem Unterschiedsbetrag zwischen den Gehältern nach Abs. 1 nach Abzug des Unterschiedsbetrages zwischen den Funktionszulagenansprüchen der niedrigeren und der höheren Verwendungsgruppe ergibt.
+(3) Abs. 1 ist auf Beamte, die solche Tätigkeiten mindestens durch 29 aufeinanderfolgende Kalendertage ausüben, ohne in die betreffende Funktionsgruppe ernannt zu sein, mit der Maßgabe anzuwenden, daß hiefür anstelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Eine in der niedrigeren Verwendungsgruppe gebührende Funktionszulage ist vor Ermittlung des Differenzbetrages dem Gehalt der niedrigeren Verwendungsgruppe zuzuzählen.
+(4) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 3 zu laufen.
+(5) Gebührt die Verwendungsabgeltung nur für einen Teil des Monats oder ändert sich im Laufe des Monats die Höhe der Verwendungsabgeltung, entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Verwendungsabgeltung.
+(6) Wird ein Beamter, der vorübergehend auf einem Arbeitsplatz einer höheren Verwendungsgruppe seiner Besoldungsgruppe verwendet wurde, unmittelbar daran anschließend auf diesem Arbeitsplatz dauernd verwendet und würde der für die dauernde Verwendung vorgesehene Monatsbezug den für die bisherige vorübergehende Verwendung vorgesehenen Monatsbezug (zuzüglich Verwendungsabgeltung) unterschreiten, gebührt dem Beamten eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage im Ausmaß des Unterschiedsbetrages.
+
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12116466","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
-UNTERABSCHNITT D
+UNTERABSCHNITT E
 Beamte der Allgemeinen Verwaltung und Beamte in handwerklicher
 Verwendung
 Gehalt
@@ -5003,6 +5090,18 @@ Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeit
 
 Vollziehung
 § 162. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12116470","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+
+**Unterabschnitt I**
+**Beamte des Schulaufsichtsdienstes**
+**Überleitung in andere Verwendungsgruppen**
+§ 164. (1) Wird ein Beamter gemäß § 275 BDG 1979 in die Besoldungsgruppe „Schul- und Fachinspektoren“ übergeleitet, gebührt ihm die besoldungsrechtliche Stellung, die sich ergeben würde, wenn er die Zeit, in der er
+- 1. die Funktion eines Schulinspektors oder
+- 2. im vollen Ausmaß seiner Verwendung die Funktion eines Fachinspektors
+ausgeübt hat, in der der betreffenden Verwendung entsprechenden Verwendungsgruppe der Besoldungsgruppe „Schul- und Fachinspektoren“ zurückgelegt hätte. § 65 Abs. 4 ist dabei anzuwenden.
+(2) Die Anwendung des § 12b ist im Fall einer solchen Überleitung ausgeschlossen.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12117455","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
