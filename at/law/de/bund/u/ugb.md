@@ -1157,11 +1157,11 @@ Umschreibung
 (2) Der Jahresabschluß hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Anhang die erforderlichen zusätzlichen Angaben zu machen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR12040484","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 223","id":"NOR40017651","since":"2001-05-01","amended_by":"BGBl. I Nr. 41/2001"} -->
 
 **Allgemeine Grundsätze für die Gliederung**
 § 223. (1) Die einmal gewählte Form der Darstellung, insbesondere die Gliederung der aufeinanderfolgenden Bilanzen und Gewinn- und Verlustrechnungen, ist beizubehalten. Ein Abweichen von diesem Grundsatz ist nur unter Beachtung der im § 222 Abs. 2 umschriebenen Zielsetzung zulässig. Die Abweichungen sind im Anhang anzugeben und zu begründen.
-(2) Im Jahresabschluß ist zu jedem Posten der entsprechende Betrag des vorangegangenen Geschäftsjahrs zumindest in vollen 100 Euro anzugeben; dies gilt auch für die gesondert anzumerkenden Posten. Sind die Beträge nicht vergleichbar, so ist dies im Anhang anzugeben und zu erläutern. Wird der Vorjahresbetrag angepaßt, so ist auch dies im Anhang anzugeben und zu erläutern.
+(2) Im Jahresabschluß ist zu jedem Posten der entsprechende Betrag des vorangegangenen Geschäftsjahrs zumindest in vollen 1 000 Euro anzugeben; dies gilt auch für die gesondert anzumerkenden Posten. Sind die Beträge nicht vergleichbar, so ist dies im Anhang anzugeben und zu erläutern. Wird der Vorjahresbetrag angepaßt, so ist auch dies im Anhang anzugeben und zu erläutern.
 (3) Betreibt eine Gesellschaft mehrere Geschäftszweige und bedingt dies die Gliederung des Jahresabschlusses nach verschiedenen Gliederungsvorschriften, so hat die Gesellschaft den Jahresabschluß nach der für den wirtschaftlich bedeutendsten Geschäftszweig vorgeschriebenen Gliederung aufzustellen und nach der für seine anderen Geschäftszweige jeweils vorgeschriebenen Gliederung zu ergänzen; dies ist zu begründen. Die Abweichung ist im Anhang anzugeben und zu begründen.
 (4) Eine weitere Untergliederung der Posten ist zulässig; dabei ist jedoch die vorgeschriebene Gliederung zu beachten. Zusätzliche Posten dürfen hinzugefügt werden, wenn ihr Inhalt nicht von einem vorgeschriebenen Posten gedeckt wird. Die Aufnahme weiterer zusätzlicher Posten ist geboten, soweit es zur Erreichung der im § 222 Abs. 2 umschriebenen Zielsetzung erforderlich ist. Die Postenbezeichnungen sind auf die tatsächlichen Inhalte zu verkürzen.
 (5) Fällt ein Vermögensgegenstand oder eine Verbindlichkeit unter mehrere Posten der Bilanz, so ist die Zugehörigkeit auch zu anderen Posten bei dem Posten, unter dem der Ausweis erfolgt ist, zu vermerken oder im Anhang anzugeben, wenn dies zur Aufstellung eines klaren und übersichtlichen Jahresabschlusses erforderlich ist.
@@ -1487,7 +1487,7 @@ ferner Name, Sitz und Rechtsform der Unternehmen, deren unbeschränkt haftender 
 - 4. die im § 231 Abs. 2 Z 10 und Abs. 3 Z 9 enthaltenen Erträge sowie die im § 231 Abs. 2 Z 14 und Abs. 3 Z 13 enthaltenen Aufwendungen aus Gewinngemeinschaften.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12021959","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 239","id":"NOR40017652","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 **Pflichtangaben über Organe und Arbeitnehmer**
 § 239. (1) Der Anhang hat über Organe und Arbeitnehmer insbesondere anzuführen:
@@ -1934,18 +1934,20 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 § 276. Bei Meinungsverschiedenheiten zwischen dem Abschlußprüfer und der Gesellschaft über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Gesellschaftsvertrags oder der Satzung über den Jahresabschluß, Lagebericht, Konzernabschluß oder Konzernlagebericht entscheidet auf Antrag des Abschlußprüfers oder der gesetzlichen Vertreter der Gesellschaft ausschließlich der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR12040496","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 277","id":"NOR40017653","since":"2001-05-01","amended_by":"BGBl. I Nr. 41/2001"} -->
 
 **ZWEITER TITEL**
 **Offenlegung, Veröffentlichung und Vervielfältigung,**
 **Prüfung durch das Firmenbuchgericht**
 **Offenlegung**
 § 277. (1) Die gesetzlichen Vertreter von Kapitalgesellschaften haben den Jahresabschluß und den Lagebericht nach seiner Behandlung in der Hauptversammlung (Generalversammlung), jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung beim Firmenbuchgericht des Sitzes der Kapitalgesellschaft einzureichen; innerhalb derselben Frist sind der Bericht des Aufsichtsrats, der Vorschlag über die Verwendung des Ergebnisses und der Beschluß über dessen Verwendung einzureichen. Werden zur Wahrung dieser Frist der Jahresabschluß und der Lagebericht ohne die anderen Unterlagen eingereicht, so sind der Bericht und der Vorschlag nach ihrem Vorliegen, die Beschlüsse nach der Beschlußfassung und der Vermerk nach der Erteilung unverzüglich einzureichen. Wird der Jahresabschluß bei nachträglicher Prüfung oder Feststellung geändert, so ist auch diese Änderung einzureichen.
-(2) Der Vorstand einer großen Aktiengesellschaft (§ 221 Abs. 3) hat die Veröffentlichung des Jahresabschlusses unmittelbar nach seiner Behandlung in der Hauptversammlung, jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung im „Amtsblatt zur Wiener Zeitung“ zu veranlassen. Der Nachweis über die Veranlassung dieser Veröffentlichung ist gleichzeitig mit den in Abs. 1 bezeichneten Unterlagen beim Firmenbuchgericht einzureichen. Bei der Veröffentlichung ist das Firmenbuchgericht und die Firmenbuchnummer anzugeben. Dies gilt auch für allfällige Änderungen (Abs. 1 letzter Satz).
-(3) In der Veröffentlichung können alle Posten in vollen 100 Euro angegeben werden.
-(4) Die gesetzlichen Vertreter von Kapitalgesellschaften haben zusammen mit den Einreichungen gemäß Abs. 1 und 2 die Merkmale bekanntzugeben, die für die Einordnung gemäß § 221 erforderlich sind. Der Bundesminister für Justiz kann hiefür durch Verordnung ein Formblatt festlegen.
+(2) Der Vorstand einer großen Aktiengesellschaft (§ 221 Abs. 3) hat die Veröffentlichung des Jahresabschlusses unmittelbar nach seiner Behandlung in der Hauptversammlung, jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung im „Amtsblatt zur Wiener Zeitung” zu veranlassen. Der Nachweis über die Veranlassung dieser Veröffentlichung ist gleichzeitig mit den in Abs. 1 bezeichneten Unterlagen beim Firmenbuchgericht einzureichen. Bei der Veröffentlichung ist das Firmenbuchgericht und die Firmenbuchnummer anzugeben. Dies gilt auch für allfällige Änderungen (Abs. 1 letzter Satz).
+(3) In der Veröffentlichung können alle Posten in vollen 1 000 Euro angegeben werden.
+(4) Die gesetzlichen Vertreter von Kapitalgesellschaften haben spätestens mit den Einreichungen gemäß Abs. 1 und 2 oder auf dem Jahresabschluss selbst anzugeben, in welche der Größenklassen des § 221 Abs. 1 bis 3 die Gesellschaft unter Bedachtnahme auf § 221 Abs. 4 im betreffenden Geschäftsjahr einzuordnen ist.
 (5) Bei der Einreichung der Unterlagen gemäß Abs. 1 beim Firmenbuchgericht sind drei weitere Ausfertigungen des Jahresabschlusses anzuschließen. Das Firmenbuchgericht hat unverzüglich ein Stück des Jahresabschlusses der nach dem Sitz der Gesellschaft zuständigen Wirtschaftskammer sowie zwei Stück des Jahresabschlusses der Österreichischen Bundesarbeitskammer zu senden. Diese Bestimmung gilt nicht für die Jahresabschlüsse kleiner Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1).
 (6) Sonstige Veröffentlichungs- und Informationspflichten bleiben unberührt.
+(7) Bei Einreichungen, die nach Maßgabe der technischen Möglichkeiten im Weg des elektronischen Rechtsverkehrs vorgenommen werden, ist Abs. 5 nicht anzuwenden. Elektronisch eingereichte Jahresabschlüsse sind in die Datenbank des Firmenbuchs (§ 29 Abs. 2 FBG) aufzunehmen. Solche Jahresabschlüsse hat das Gericht nach ihrer Aufnahme in die Datenbank in elektronischer Form der Wirtschaftskammer Österreich und der Österreichischen Bundesarbeitskammer zu übermitteln; dies gilt jedoch nicht für die Jahresabschlüsse von kleinen Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1). Die Übermittlung kann blockweise, zumindest einmal wöchentlich, geschehen.
+(8) Die Oesterreichische Nationalbank ist berechtigt, von der BundesrechenzentrumGmbH die elektronische Übermittlung elektronisch eingereichter Jahresabschlüsse gegen kostendeckendes Entgelt zu verlangen, soweit sie diese Daten zur Erfüllung der ihr gesetzlich oder gemeinschaftsrechtlich zugewiesenen Aufgaben benötigt. Sie ist weiters berechtigt, die Daten an die Bundesanstalt Statistik Österreich weiterzugeben, soweit diese die Daten zur Erfüllung der ihr gesetzlich oder gemeinschaftsrechtlich zugewiesenen Aufgaben benötigt.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12038660","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
