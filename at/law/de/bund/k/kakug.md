@@ -17,6 +17,22 @@ language_status: "official"
 
 §5. Die Verpachtung einer Krankenanstalt, ihre Übertragung auf einen anderen Rechtsträger und jede Änderung ihrer Bezeichnung bedarf gleichfalls der Bewilligung der Landesregierung (§3 Abs.2 lit.d).
 
+## § 8b
+<!-- {"label":"§ 8b","id":"NOR12130351","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+
+§ 8b. (1) Der Rechtsträger der Krankenanstalt hat eine fachlich geeignete Person zur Wahrnehmung der technischen Sicherheit und des einwandfreien Funktionierens der in der Krankenanstalt verwendeten medizinisch-technischen Geräte und technischen Einrichtungen zu bestellen (Technischer Sicherheitsbeauftragter). Die Bestellung ist der Landesregierung anzuzeigen.
+(2) Der Technische Sicherheitsbeauftragte hat die medizinischtechnischen Geräte und die technischen Einrichtungen der Krankenanstalt zum Schutz der in Behandlung stehenden Personen regelmäßig zu überprüfen bzw. für solche Überprüfungen zu sorgen. Er hat ferner für die Beseitigung von Gefahren, die sich aus festgestellten Mängeln ergeben, sowie für die Behebung der Mängel zu sorgen. Vom Ergebnis der Überprüfungen bzw. von festgestellten Mängeln und deren Behebung sind unverzüglich der ärztliche Leiter (§ 7 Abs. 1) und der Verwalter (§ 11 Abs. 1) in Kenntnis zu setzen.
+(3) Der Technische Sicherheitsbeauftragte hat bei seiner Tätigkeit mit den zur Wahrnehmung des Schutzes des Lebens oder der Gesundheit von Menschen nach den Bestimmungen des Strahlenschutzgesetzes, BGBl. Nr. 227/1969, und des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, bestellten Personen zusammenzuarbeiten.
+(4) Der Technische Sicherheitsbeauftragte hat ferner den ärztlichen Leiter und den Verwalter in allen Fragen der Betriebssicherheit und des einwandfreien Funktionierens der medizinisch-technischen Geräte und der technischen Einrichtungen zu beraten. Er ist auch bei allen Planungen für Neu-, Zu- und Umbauten der Krankenanstalt sowie bei der Anschaffung von medizinisch-technischen Geräten und technischen Einrichtungen zuzuziehen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12130354","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+
+Verschwiegenheitspflicht.
+§ 9. (1) Für die in Krankenanstalten beschäftigten Personen sowie für die Mitglieder von Kommissionen gemäß § 8c besteht Verschwiegenheitspflicht, sofern ihnen nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Verschwiegenheitspflicht auferlegt ist. Die Verpflichtung zur Verschwiegenheit erstreckt sich auf alle die Krankheit betreffenden Umstände sowie auf die persönlichen, wirtschaftlichen und sonstigen Verhältnisse der Pfleglinge, die den Anstaltsangehörigen in Ausübung ihres Berufes bekannt geworden sind; bei Eingriffen nach § 62a auch auf die Person des Spenders und des Empfängers.
+(2) Die Verschwiegenheitspflicht besteht nicht, wenn die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege gerechtfertigt ist.
+(3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Verschwiegenheitspflicht zu erlassen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12130365","since":"1957-01-08"} -->
 
@@ -33,6 +49,16 @@ Verleihung des Öffentlichkeitsrechtes.
 § 17. (1) Das Öffentlichkeitsrecht wird von der Landesregierung verliehen. Die Verleihung des Öffentlichkeitsrechtes ist auf geeignete Weise zu verlautbaren.
 (2) Bei Erweiterung einer öffentlichen Krankenanstalt durch Einrichtung einer neuen Abteilung oder eines neuen Ambulatoriums, bei ihrer Verlegung und bei sonstigen erheblichen Veränderungen in ihrem Betriebe sind die Voraussetzungen für das Öffentlichkeitsrecht erneut zu überprüfen. Der Fortbestand oder das Erlöschen des Öffentlichkeitsrechtes ist im Sinne des Abs. 1 zu verlautbaren.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12130371","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+
+Arzneimittelvorrat.
+§ 20. (1) In öffentlichen Krankenanstalten, in denen Anstaltsapotheken nicht bestehen, muß ein hinlänglicher Vorrat an Arzneimitteln, die nach der Eigenart der Krankenanstalt gewöhnlich erforderlich sind, angelegt sein. Für die Bezeichnung und Verwahrung sind die für die ärztlichen Hausapotheken geltenden Vorschriften sinngemäß anzuwenden. Eine Anfertigung oder sonstige Zubereitung von Arzneien ist nicht zulässig. Arzneien dürfen an die Pfleglinge nur unter der Verantwortung eines Arztes verabreicht werden.
+(2) Der Arzneimittelvorrat ist hinsichtlich der vorschriftsmäßigen Aufbewahrung und Beschaffenheit der einzelnen Arzneimittel vom Amtsarzt der Bezirksverwaltungsbehörde, allenfalls, soweit nicht die Gebietskörperschaften als Anstaltsträger über eigene Fachkräfte verfügen, unter Beiziehung eines Fachbeamten der Bundesanstalt für chemische und pharmazeutische Untersuchungen in Wien, mindestens einmal in zwei Jahren zu überprüfen.
+(3) Die Rechtsträger öffentlicher Krankenanstalten haben, wenn sie keine Anstaltsapotheke betreiben, die Arzneimittel aus inländischen Apotheken (§§ 1 und 35 des Apothekengesetzes, RGBl. Nr. 5/1907) zu beziehen.
+(4) Öffentliche Krankenanstalten, die keine Anstaltsapotheke betreiben, haben Konsiliarapotheker zu bestellen, wenn durch die beliefernde Apotheke die Erfüllung der im Abs. 5 genannten Aufgaben nicht gewährleistet ist. Zum Konsiliarapotheker darf nur ein Magister der Pharmazie bestellt werden, der die Berechtigung zur Ausübung der fachlichen Tätigkeit im Apothekenbetrieb nach erfolgter praktischer Ausbildung erlangt hat und zumindest im überwiegenden Ausmaß in einer inländischen Apotheke tätig und in der Lage ist, die im Abs. 5 genannten Aufgaben zu erfüllen. Die Bestellung bedarf der Genehmigung der Landesregierung.
+(5) Der Konsiliarapotheker hat den Arzneimittelvorrat der Krankenanstalt hinsichtlich der vorschriftsmäßigen Aufbewahrung und Beschaffenheit der Arzneimittel mindestens einmal vierteljährlich zu überprüfen und allfällige Mängel dem ärztlichen Leiter der Krankenanstalt zu melden; diesen hat er ferner in allen Arzneimittelangelegenheiten fachlich zu beraten und zu unterstützen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12130372","since":"1957-01-08"} -->
 
@@ -48,6 +74,11 @@ Leichenöffnung (Obduktion).
 § 25. (1) Die Leichen der in öffentlichen Krankenanstalten verstorbenen Pfleglinge sind zu obduzieren, wenn die Obduktion sanitätspolizeilich oder gerichtlich angeordnet worden oder zur Wahrung anderer öffentlicher oder wissenschaftlicher Interessen, insbesondere wegen diagnostischer Unklarheit des Falles oder wegen eines vorgenommenen operativen Eingriffes, erforderlich ist.
 (2) Liegt keiner der in Abs. 1 erwähnten Fälle vor und hat der Verstorbene nicht schon bei Lebzeiten einer Obduktion zugestimmt, darf eine Obduktion nur mit Zustimmung der nächsten Angehörigen vorgenommen werden.
 (3) Über jede Obduktion ist eine Niederschrift aufzunehmen und entsprechend zu verwahren.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR12130382","since":"1988-06-16"} -->
+
+§ 28b. (Anm.: aufgehoben durch BGBl. Nr. 282/1988)
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12130385","since":"1957-01-08"} -->
@@ -71,6 +102,28 @@ Leichenöffnung (Obduktion).
 **Allgemeine Vorschriften.**
 § 39. (1) Private Krankenanstalten sind Krankenanstalten, die das Öffentlichkeitsrecht nicht besitzen. Sie können auch von physischen Personen errichtet und betrieben werden.
 (2) Die Rechte und Pflichten, die sich aus der Aufnahme in eine private Krankenanstalt ergeben, sind nach den Bestimmungen des bürgerlichen Rechtes zu beurteilen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12130400","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+
+§ 40. (1) Für die Errichtung und den Betrieb privater Krankenanstalten gelten die Bestimmungen der Hauptstücke A und B zur Gänze und die des Hauptstückes C wie folgt:
+- a) In Bundesländern, in denen öffentliche Krankenanstalten in einem ihrer Größe und der Zahl der Bevölkerung entsprechenden Ausmaße nicht bestehen, sind die von einer Gebietskörperschaft betriebenen Krankenanstalten zu verpflichten, Personen im Sinne des § 22 Abs. 2, 3 und 4 in Krankenanstaltspflege zu nehmen.
+- b) Leichenöffnungen (§ 25) dürfen nur mit Zustimmung der nächsten Angehörigen des Verstorbenen und nur dann, wenn ein geeigneter Raum vorhanden ist, vorgenommen werden. Über jede Leichenöffnung ist eine Niederschrift aufzunehmen.
+- c) Die §§ 16, 23 Abs. 1, 24 Abs. 2, 26, 27, 32 und 35 Abs. 3; die §§ 27a und 28 Abs. 3 finden nur für gemeinnützige Krankenanstalten (§ 16) Anwendung.
+- d) Der § 20 mit der Maßgabe, daß Krankenanstalten, deren Betrieb die Erzielung eines Gewinnes bezweckt, die Arzneimittel aus einer inländischen öffentlichen Apotheke zu beziehen haben.
+(2) Durch die Landesgesetzgebung können nähere Vorschriften darüber erlassen werden, ob, unter welchen Voraussetzungen und in welchem Umfang bei den von physischen Personen betriebenen Krankenanstalten Fortbetriebsrechte zulässig sind.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12130405","since":"1988-06-16"} -->
+
+§ 45. (Anm.: aufgehoben durch BGBl. Nr. 282/1988)
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12130407","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+
+**Hauptstück B.**
+**Besondere Vorschriften für Pflegegebührenforderungen.**
+(Anm.: § 47 aufgehoben durch BGBl. Nr. 282/1988)
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12130422","since":"1957-01-08"} -->
@@ -131,3 +184,11 @@ zum Zwecke der Transplantation
 - 6. das Gesetz vom 15. Juli 1920, StGBl. Nr. 327, über die Errichtung, die Erhaltung und den Betrieb öffentlicher Heil- und Pflegeanstalten (Krankenanstaltengesetz), in der Fassung des Bundesgesetzes vom 3. Februar 1923, BGBl. Nr. 72;
 - 7. das Bundesgesetz vom 18. Juli 1924, BGBl. Nr. 255, betreffend die Verwaltung der Wiener Fondskrankenanstalten (Fondskrankenanstaltengesetz);
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40011636","since":"1988-06-16"} -->
+
+**Artikel VI**
+**(Anm.: aus BGBl. Nr. 282/1988, zu §§ 8b, 9, 20, 28b und 40, BGBl. Nr. 1/1957)**
+(1) Die Länder haben die Ausführungsgesetze zu Art. I, III und V innerhalb von sechs Monaten vom Tag der Kundmachung dieses Bundesgesetzes zu erlassen. Die Ausführungsbestimmungen zu Art. I Z 21 und Art. V sind mit 1. Jänner 1988 in Kraft zu setzen. Die Ausführungsbestimmungen zu Art. III sind mit dem Zeitpunkt des Außerkrafttretens der in Art. IV Abs. 2 genannten Vereinbarung in Kraft zu setzen.
+(2) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist der Bundeskanzler betraut.
