@@ -204,7 +204,7 @@ Suchtstofflabor der Vereinten Nationen
 § 21. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40048549","since":"2003-12-31","amended_by":"BGBl. II Nr. 606/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40062276","since":"2005-02-18","amended_by":"BGBl. II Nr. 40/2005"} -->
 
 Anhang
 - 1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
@@ -279,4 +279,5 @@ Temazepam
 Tetrazepam
 Triazolam
 Vinylbital
+Zolpidem
 die Salze der unter 2. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist
