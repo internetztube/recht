@@ -359,11 +359,11 @@ stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stift
 (2) Unbeschadet der im § 12 Abs. 2 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß die Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes oder anderer österreichischer Rechtsvorschriften ausgeschlossen hätten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12113998","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 23","id":"NOR12114754","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 23. (1) § 15 Abs. 1a und Abs. 2 dritter Satz ist nicht anzuwenden.
 (2) Soweit in dienst- und besoldungsrechtlichen Vorschriften nicht anderes bestimmt ist, bescheidmäßig nicht anderes verfügt oder vertraglich nicht anderes vereinbart worden ist, bleibt die Zeit eines Karenzurlaubes gemäß § 15 Abs. 1 bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht. § 15 Abs. 2 letzter Satz findet Anwendung.
-(3) § 15c ist auf Ordentliche Universitäts(Hochschul)professorinnen, auf Lehrerinnen, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamtinnen des Schulaufsichtsdienstes nicht anzuwenden.
+(3) § 15c ist auf Lehrerinnen, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamtinnen des Schulaufsichtsdienstes nicht anzuwenden.
 (4) § 15c Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 LLDG 1985) und Klassenlehrerinnen nicht anzuwenden. Die übrigen Bestimmungen des § 15c sind auf diese Beamtinnen mit folgenden Abweichungen anzuwenden:
 - 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß einer Herabsetzung bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung) zulässig.
 - 2. Das Ausmaß der Herabsetzung ist so festzulegen, daß die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung) ein ganzzahliges Stundenausmaß (bei Lehrerinnen ganze Unterrichtsstunden) umfaßt. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung)
