@@ -443,6 +443,24 @@ Wenn nach den darüber bestehenden gesetzlichen Vorschriften die Abhandlung übe
 (1) Welche Gerichte zur Bestellung eines Curators für einzelne Streitsachen oder Geschäfte berufen sind, ist nach den für einzelne Fälle von Curatelen erlassenen besonderen Vorschriften, nach den Bestimmungen des bürgerlichen Rechtes und endlich nach den für das gerichtliche Verfahren geltenden Bestimmungen zu beurtheilen.
 (2) In Ermanglung einer anderweitigen Vorschrift ist für die Bestellung eines Curators das Bezirksgericht zuständig, bei welchem die um die Bestellung eines Curators ansuchende Partei zur Zeit des Ansuchens ihren allgemeinen Gerichtsstand in Streitsachen hat.
 
+## § 113a
+<!-- {"label":"§ 113a","id":"NOR12020906","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+Annahme an Kindesstatt.
+§ 113a. (1) Zur Bewilligung der Annahme an Kindesstatt ist das zur Führung der Vormundschaft oder Pflegschaft über das Wahlkind berufene Gericht, in Ermangelung eines solchen das Bezirksgericht zuständig, in dessen Sprengel das Wahlkind seinen gewöhnlichen Aufenthalt hat. Fehlt ein solcher im Inland, so ist das Bezirksgericht zuständig, in dessen Sprengel der Annehmende, im Falle der Annahme durch Ehegatten einer von ihnen, seinen gewöhnlichen Aufenthalt hat, in Ermangelung eines solchen das Bezirksgericht Innere Stadt Wien.
+(2) Die vorstehenden Bestimmungen gelten für den Widerruf der Bewilligung und die Aufhebung der Wahlkindschaft sinngemäß.
+
+## § 113b
+<!-- {"label":"§ 113b","id":"NOR12020907","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+§ 113b. (1) Für die Bewilligung der Annahme an Kindesstatt ist die inländische Gerichtsbarkeit gegeben, wenn
+- 1. der Annehmende, im Falle der Annahme durch Ehegatten einer von ihnen, oder das Wahlkind österreichischer Staatsbürger ist oder
+- 2. auch nur eine dieser Personen staatenlos ist und ihren gewöhnlichen Aufenthalt, bei Fehlen eines solchen ihren Aufenthalt im Inland hat.
+(2) Außer den Fällen des Abs. 1 ist die inländische Gerichtsbarkeit nur gegeben, wenn
+- 1. der Annehmende, im Falle der Annahme durch Ehegatten einer von ihnen, und das Wahlkind ihren gewöhnlichen Aufenthalt im Inland haben oder
+- 2. nur eine dieser Personen ihren gewöhnlichen Aufenthalt im Inland hat und überdies entweder die inländische Vormundschafts- oder Pflegschaftsgerichtsbarkeit für das Wahlkind gegeben ist oder keiner der Staaten, denen eine der genannten Personen angehört, in dieser Sache Gerichtsbarkeit für die Annahme an Kindesstatt gewährt.
+(3) Die vorstehenden Bestimmungen gelten für den Widerruf der Bewilligung und die Aufhebung der Wahlkindschaft sinngemäß.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12020914","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
 

@@ -221,6 +221,77 @@ language_status: "official"
 **c) durch Begünstigung des Landesfürsten.**
 § 162. Die uneheliche Geburt kann einem Kinde an seiner bürgerlichen Achtung und an seinem Fortkommen keinen Abbruch thun. Zu diesem Ende bedarf es keiner besondern Begünstigung des Landesfürsten, wodurch das Kind als ein eheliches erklärt wird. Nur die Aeltern können um solche ansuchen, wenn sie das Kind gleich einem ehelichen der Standesvorzüge oder des Rechtes an dem frey vererblichen Vermögen theilhaft machen wollen. In Rücksicht auf die übrigen Familien-Glieder hat diese Begünstigung keine Wirkung.
 
+## § 179
+<!-- {"label":"§ 179","id":"NOR12017895","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+**Dem Rechtsverhältnisse zwischen Aeltern und Kindern ähnliche Verbindungen:**
+**1. Annahme an Kindesstatt**
+§ 179. (1) Eigenberechtigte Personen, die den ehelosen Stand nicht feierlich angelobt haben, können an Kindesstatt annehmen. Durch die Annahme an Kindesstatt wird die Wahlkindschaft begründet.
+(2) Die Annahme eines Wahlkindes durch mehr als eine Person, sei es gleichzeitig, sei es, solange die Wahlkindschaft besteht, nacheinander, ist nur zulässig, wenn die Annehmenden miteinander verheiratet sind. Ehegatten dürfen in der Regel nur gemeinsam annehmen. Ausnahmen sind zulässig, wenn das leibliche Kind des anderen Ehegatten angenommen werden soll, wenn ein Ehegatte nicht annehmen kann, weil er die gesetzlichen Voraussetzungen hinsichtlich der Eigenberechtigung oder des Alters nicht erfüllt, wenn sein Aufenthalt seit mindestens einem Jahr unbekannt ist, wenn die Ehegatten seit mindestens drei Jahren die eheliche Gemeinschaft aufgegeben haben oder wenn ähnliche und besonders gewichtige Gründe die Annahme durch nur einen der Ehegatten rechtfertigen.
+(3) Personen, denen die Sorge für das Vermögen des anzunehmenden Wahlkindes durch behördliche Verfügung anvertraut ist, können dieses so lange nicht annehmen, als sie nicht von dieser Pflicht entbunden sind. Sie müssen vorher Rechnung gelegt und die Bewahrung des anvertrauten Vermögens nachgewiesen haben.
+
+## § 179a
+<!-- {"label":"§ 179a","id":"NOR12017896","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+**Form; Eintritt der Wirksamkeit.**
+§ 179a. (1) Die Annahme an Kindesstatt kommt durch schriftlichen Vertrag zwischen dem Annehmenden und dem Wahlkind und durch gerichtliche Bewilligung auf Antrag eines Vertragsteiles zustande. Sie wird im Fall ihrer Bewilligung mit dem Zeitpunkt der vertraglichen Willenseinigung wirksam. Stirbt der Annehmende nach diesem Zeitpunkt, so hindert dies die Bewilligung nicht.
+(2) Das nicht eigenberechtigte Wahlkind schließt den Vertrag durch seinen gesetzlichen Vertreter, dieser bedarf hiezu keiner gerichtlichen Genehmigung. Verweigert der gesetzliche Vertreter seine Einwilligung, so hat das Gericht sie auf Antrag des Annehmenden oder des Wahlkindes zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+
+## § 180a
+<!-- {"label":"§ 180a","id":"NOR12017898","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+Bewilligung.
+§ 180a. (1) Die Annahme ist zu bewilligen, wenn eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht oder hergestellt werden soll. Sie muß dem Wohle des nicht eigenberechtigten Wahlkindes dienen. Ist das Wahlkind eigenberechtigt, so muß ein gerechtfertigtes Anliegen des Annehmenden oder des Wahlkindes vorliegen.
+(2) Die Bewilligung ist, außer bei Fehlen der Vorraussetzungen des Abs. 1, zu versagen, wenn ein überwiegendes Anliegen eines leiblichen Kindes des Annehmenden entgegensteht, insbesondere dessen Unterhalt oder Erziehung gefährdet wäre; im übrigen sind wirtschaftliche Belange nicht zu beachten, außer der Annehmende handelt in der ausschließlichen oder überwiegenden Absicht, ein leibliches Kind zu schädigen.
+
+## § 182
+<!-- {"label":"§ 182","id":"NOR12019244","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+**Wirkungen.**
+§ 182. (1) Zwischen dem Annehmenden und dessen Nachkommen einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits entstehen mit diesem Zeitpunkt die gleichen Rechte, wie sie durch die eheliche Abstammung begründet werden.
+(2) Wird das Wahlkind durch Ehegatten als Wahleltern angenommen, so erlöschen mit den im § 182a bestimmten Ausnahmen die nicht bloß in der Verwandtschaft an sich (§ 40) bestehenden familienrechtlichen Beziehungen zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits mit diesem Zeitpunkt. Wird das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen, so erlöschen diese Beziehungen lediglich hinsichtlich des leiblichen Vaters (der leiblichen Mutter) und dessen (deren) Verwandten; insoweit danach diese Beziehungen aufrecht bleiben würden, hat das Gericht, wenn der in Frage kommende Elternteil darin eingewilligt hat, das Erlöschen diesem Elternteil gegenüber auszusprechen; das Erlöschen wirkt vom Zeitpunkt der Abgabe der Einwilligungserklärung, frühestens jedoch vom Zeitpunkt des Wirksamwerdens der Annahme.
+
+## § 182b
+<!-- {"label":"§ 182b","id":"NOR12017902","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+§ 182b. (1) Die im Erbrecht begründeten Rechte zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits bleiben aufrecht.
+(2) Bei der gesetzlichen Erbfolge in das Vermögen des Wahlkindes in der zweiten Linie gehen die Wahleltern und deren Nachkommen einerseits den leiblichen Eltern und deren Nachkommen andererseits vor; ist das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen worden und sind sowohl der Wahlvater (die Wahlmutter) oder dessen (deren) Nachkommen als auch die leibliche Mutter (der eheliche Vater) oder deren (dessen) Nachkommen vorhanden, so fällt der Nachlaß je zur Hälfte auf den Stamm des Wahlvaters (der Wahlmutter) und den der leiblichen Mutter (des ehelichen Vaters).
+
+## § 184
+<!-- {"label":"§ 184","id":"NOR12017905","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+**Widerruf und Aufhebung.**
+§ 184. (1) Die gerichtliche Bewilligung ist vom Gericht mit rückwirkender Kraft zu widerrufen:
+1. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn beim Abschluß des Annahmevertrages der Annehmende nicht eigenberechtigt gewesen ist, außer er hat nach der Erlangung seiner Eigenberechtigung zu erkennen gegeben, daß er die Wahlkindschaft fortsetzen wolle;
+2. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn ein nicht eigenberechtigtes Wahlkind selbst den Annahmevertrag geschlossen hat, außer es hat der gesetzliche Vertreter oder nach Erlangung der Eigenberechtigung das Wahlkind nachträglich zugestimmt oder das Gericht die verweigerte nachträgliche Zustimmung des gesetzlichen Vertreters im Sinne des § 179a Abs. 2 ersetzt;
+3. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn das Wahlkind durch mehr als eine Person angenommen worden ist, außer die Annehmenden sind im Zeitpunkt der Bewilligung miteinander verheiratet gewesen;
+4. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn der Annahmevertrag ausschließlich oder vorwiegend in der Absicht geschlossen worden ist, dem Wahlkind die Führung des Familiennamens des Wahlvaters oder der Wahlmutter zu ermöglichen oder den äußeren Schein einer Wahlkindschaft zur Verdeckung rechtswidriger geschlechtlicher Beziehungen zu schaffen;
+5. auf Antrag eines Vertragsteiles, wenn der Annahmevertrag nicht schriftlich geschlossen worden ist und seit dem Eintritt der Rechtskraft des Bewilligungsbeschlusses nicht mehr als fünf Jahre verstrichen sind.
+(2) Hat einer der Vertragsteile den Widerrufsgrund (Abs. 1 Z 1 bis 3 und 5) bei Abschließung des Annahmevertrages nicht gekannt, so gilt in seinem Verhältnis zum anderen Vertragsteil der Widerruf insoweit als Aufhebung (§ 184a), als er dies beansprucht.
+(3) Einem Dritten, der im Vertrauen auf die Gültigkeit der Annahme an Kindesstatt vor dem Widerruf Rechte erworben hat, kann nicht eingewendet werden, daß die Bewilligung widerrufen worden ist. Zum Nachteil eines der Vertragsteile, der den Widerrufsgrund bei Abschließung des Annahmevertrages nicht gekannt hat, kann ein Dritter nicht die Wirkungen des Widerrufes beanspruchen.
+
+## § 184a
+<!-- {"label":"§ 184a","id":"NOR12017906","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+§ 184a. (1) Die Wahlkindschaft ist vom Gericht aufzuheben:
+- 1. wenn die Erklärung eines Vertragsteiles oder eines Zustimmungsberechtigten durch List oder ungerechte und gegründete Furcht veranlaßt worden ist und der Betroffene die Aufhebung binnen Jahresfrist nach Entdeckung der Täuschung oder Wegfall der Zwangslage beantragt;
+- 2. von Amts wegen, wenn die Aufrechterhaltung der Wahlkindschaft das Wohl des nicht eigenberechtigten Wahlkindes ernstlich gefährden würde;
+- 3. auf Antrag des Wahlkindes, wenn die Aufhebung nach Auflösung oder Nichtigerklärung der Ehe der Wahleltern oder nach dem Tode des Wahlvaters (der Wahlmutter) dem Wohle des Wahlkindes dient und nicht einem gerechtfertigten Anliegen des (der) von der Aufhebung betroffenen, wenn auch bereits verstorbenen Wahlvaters (Wahlmutter) widerspricht;
+- 4. wenn der Wahlvater (die Wahlmutter) und das eigenberechtigte Wahlkind die Aufhebung beantragen.
+(2) Besteht die Wahlkindschaft gegenüber einem Wahlvater und einer Wahlmutter, so darf die Aufhebung im Sinne des Abs. 1 nur beiden gegenüber bewilligt werden; die Aufhebung gegenüber einem von ihnen allein ist nur im Falle der Auflösung oder Nichtigerklärung ihrer Ehe zulässig.
+
+## § 185
+<!-- {"label":"§ 185","id":"NOR12017907","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+§ 185. (1) Mit dem Eintritt der Rechtskraft des Aufhebungsbeschlusses erlöschen die durch die Annahme zwischen dem Wahlvater (der Wahlmutter) und dessen (deren) Nachkommen einerseits und dem Wahlkind und dessen Nachkommen andererseits begründeten Rechtsbeziehungen.
+(2) Mit diesem Zeitpunkt leben die familienrechtlichen Beziehungen zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen Nachkommen andererseits, soweit sie nach dem § 182 erloschen sind, wieder auf.
+(3) Mit dem im Abs. 1 genannten Zeitpunkt sind hinsichtlich des Wahlkindes und dessen minderjährigen Nachkommen die namensrechtlichen Wirkungen der Annahme so anzusehen, als wären sie nicht eingetreten.
+
+## § 185a
+<!-- {"label":"§ 185a","id":"NOR12017908","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+
+§ 185a. Ein Widerruf oder eine Aufhebung aus anderen als den in den §§ 184 und 184a angeführten Gründen ist unzulässig; ebenso eine vertragliche Einigung oder ein Rechtsstreit über die Anfechtung des Annahmevertrages.
+
 ## § 188
 <!-- {"label":"§ 188","id":"NOR12017911","since":"1812-01-01"} -->
 
