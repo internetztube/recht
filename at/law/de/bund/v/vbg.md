@@ -111,6 +111,16 @@ Im Ausland verwendete Vertragsbedienstete
 (3) Bei einem Vertragsbediensteten, der im Ausland bei einer österreichischen Dienststelle oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Organisation seinen Dienst versieht, gelten die Voraussetzungen der Abs. 1 und 2 auch dann als erfüllt, wenn nach einem Gutachten eines Sozialversicherungsträgers die ärztlichen Voraussetzungen für die Gewährung eines Kuraufenthaltes oder für die Einweisung in ein Genesungsheim vorliegen.
 (4) Eine Dienstfreistellung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12096056","since":"1970-09-01","amended_by":"BGBl. Nr. 246/1970"} -->
+
+Vorschuß und Geldaushilfe
+§ 25. (1) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auf Ansuchen ein Vorschuß bis zur Höhe des zweifachen Monatsentgeltes gewährt werden. Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
+(2) Der Vorschuß ist durch Abzug vom gebührenden Monatsentgelt längstens binnen 18 Monaten hereinzubringen; bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Vertragsbediensteten billige Rücksicht zu nehmen. Der Vertragsbedienstete kann den Vorschuß auch vorzeitig zurückzahlen. Scheidet der Vertragsbedienstete aus dem Dienstverhältnis aus, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem ausscheidenden Vertragsbediensteten zustehenden Geldleistungen herangezogen werden.
+(3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des zweifachen Monatsentgeltes übersteigt oder der binnen einem Zeitraum von mehr als 18 Monaten zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für Finanzen erforderlich.
+(4) Die Bestimmungen der Abs. 1 bis 3 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
+(5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12094513","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
 
