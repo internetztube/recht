@@ -23,7 +23,7 @@ language_status: "official"
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12125545","since":"1994-09-01"} -->
 
-§ 2. (1) (Anm.: tritt mit 1. 9. 1994 in Kraft)
+§ 2. (1) Für die in diesem Bundesgesetz genannten Schulen gelten die für die allgemeinen Formen dieser Schulen vorgesehenen gesetzlichen Regelungen, soweit im Folgenden nicht anderes bestimmt wird.
 (2) (Grundsatzbestimmung) Für die in diesem Bundesgesetz genannten öffentlichen Pflichtschulen gelten hinsichtlich der äußeren Organisation die für die allgemeinen Formen dieser Schulen vorgesehenen Grundsatzbestimmungen, soweit im folgenden keine besonderen Grundsatzbestimmungen bestehen.
 
 ## § 3
@@ -162,9 +162,9 @@ einzurichten.
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12125562","since":"1994-09-01"} -->
 
-8. Abschnitt
-Schlußbestimmungen
-§ 18. (1) (Anm.: tritt mit 1. 9. 1994 in Kraft)
+**8. Abschnitt**
+**Schlußbestimmungen**
+§ 18. (1) § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40/1937, tritt – soweit nicht Abs. 2 anzuwenden ist – mit Ablauf des 31. August 1994 außer Kraft.
 (2) (Grundsatzbestimmung) Soweit § 7 des Burgenländischen Landesschulgesetzes 1937 Bestimmungen der äußeren Schulorganisation enthält, ist er außer Kraft zu setzen.
 
 ## § 19
