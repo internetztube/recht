@@ -2022,6 +2022,27 @@ Aus dem Umstande, dass die von einer ausländischen Behörde vorgenommene Beweis
 (1) Gegen Beschlüsse, durch welche angebotene Beweise zurückgewiesen, Beweisaufnahmen angeordnet oder einem beauftragten Richter übertragen oder zum Zwecke der Beweisaufnahme Ersuchschreiben erlassen werden, ferner gegen Beschlüsse, durch welche Fragen der Parteien bei der Beweisaufnahme zurückgewiesen werden, endlich gegen Beschlüsse, durch welche die Benützung eines Beweises nach §. 279, Absatz 2, bewilligt oder ausgeschlossen oder eine nach §. 286, Absatz 2, in Antrag gebrachte Ergänzung der Beweisaufnahme verweigert wird, ist ein abgesondertes Rechtsmittel nicht zulässig.
 (2) Beschlüsse, durch welche die stenographische Aufzeichnung einer Beweisaufnahme gestattet, dem Beweisführer die Bestellung eines Ersuchschreibens gemäß §. 283, Absatz 1, übertragen, oder für die Beweisaufnahme oder für die Vorlage der Acten über eine außerhalb des Geltungsgebietes dieses Gesetzes stattfindende Beweisaufnahme eine Frist bestimmt wird, ferner Beschlüsse, durch welche die Ergänzung oder Wiederholung einer Beweisaufnahme angeordnet wird, können durch ein Rechtsmittel überhaupt nicht angefochten werden.
 
+## § 291a
+<!-- {"label":"§ 291a","id":"NOR40046906","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
+
+**Beweisaufnahme im Ausland**
+§ 291a. (1) Liegen die Voraussetzungen für die Beweisaufnahme durch ein ersuchtes ausländisches Gericht vor, so kann das Prozessgericht auf Antrag einer Partei im Ausland an der Beweisaufnahme des ersuchten Gerichtes teilnehmen oder an dessen Stelle selbst Beweis aufnehmen, wenn
+- 1. dies völker- oder gemeinschaftsrechtlich zulässig und unter Bedachtnahme auf den Reiseaufwand und die tatsächlichen Verhältnisse im betreffenden Staat zumutbar ist,
+- 2. auf Grund außergewöhnlicher Umstände, etwa wegen der besonderen Schwierigkeit des Beweisthemas oder der über das gewöhnliche Maß hinausgehenden Bedeutung eines persönlichen Eindrucks, eine Beweisaufnahme nur durch das ersuchte Gericht nicht ausreicht und
+- 3. die voraussichtlichen Kosten der auswärtigen Amtshandlung und damit allfällig verbundener Dolmetscherkosten als Vorschuss bei Gericht erliegen; das ist nicht erforderlich, wenn allen Parteien, die nach § 3 GEG einen Kostenvorschuss zu erlegen hätten, Verfahrenshilfe gemäß § 64 Abs. 1 Z 1 lit. b und c gewährt wurde.
+(2) Zur Frage, ob eine Amtshandlung außerhalb des Geltungsbereichs der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, zulässig ist, ist vorweg eine Erklärung des Bundesministers für Justiz einzuholen. Dieser hat zuvor das Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten herzustellen. Ansuchen um Beweisaufnahme sind in diesem Fall im Wege des Bundesministeriums für Justiz zu stellen.
+
+## § 291b
+<!-- {"label":"§ 291b","id":"NOR40046907","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
+
+§ 291b. (1) Eine Amtshandlung nach § 291a ist durch abgesondert anfechtbaren Beschluss anzuordnen. Ein dagegen erhobener Rekurs hat aufschiebende Wirkung.
+(2) Gegen die Abweisung eines Antrags nach § 291a Abs. 1 ist kein abgesondertes Rechtsmittel zulässig.
+
+## § 291c
+<!-- {"label":"§ 291c","id":"NOR40046908","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
+
+§ 291c. Die Bestimmungen des § 291a Abs. 1 Z 2 und 3 sowie des § 291b sind auf eine im Ausland stattfindende Befundaufnahme durch einen Sachverständigen nicht anzuwenden.
+
 ## § 292
 <!-- {"label":"§ 292","id":"NOR12020428","since":"1898-01-01"} -->
 

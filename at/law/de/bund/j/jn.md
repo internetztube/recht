@@ -332,11 +332,28 @@ Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung de
 (Anm.: Z 3 aufgehoben durch Art. II Z 10 BGBl. Nr. 135/1983.)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12020816","since":"1898-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40046887","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
 
-§. 39.
+**§. 39.**
 (1) Die begehrte Rechtshilfe ist nach den Vorschriften der für das ersuchte Gericht verbindlichen Gesetze zu gewähren. Soweit es nach diesen Gesetzen zulässig ist, hat das ersuchte Gericht alle zur Erfüllung des Ersuchens erforderlichen Vorkehrungen und Verfügungen von amtswegen zu treffen.
 (2) Bei Gewährung der Rechtshilfe von den Vorschriften der im Inlande geltenden Gesetze abzuweichen ist nur dann gestattet, wenn ausdrücklich ersucht wurde, bei den vorzunehmenden Handlungen einen bestimmten, durch das ausländische Recht geforderten Vorgang einzuhalten, und dieser Vorgang durch keine Vorschrift der inländischen Gesetzgebung verboten erscheint.
+(3) Auf die Teilnahme des ersuchenden Gerichtes an der Beweisaufnahme ist Art. 12 der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, auch dann entsprechend anzuwenden, wenn es sich um kein Gericht eines Mitgliedstaates im Sinne dieser Verordnung handelt.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40046888","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
+
+**Beweisaufnahme durch ausländische Gerichte**
+§ 39a. (1) Eine unmittelbare Beweisaufnahme durch ausländische Gerichte ist im Inland nur zulässig, wenn sie vom Bundesminister für Justiz genehmigt wurde.
+(2) Außerhalb des Geltungsbereichs der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, ist die Genehmigung zu erteilen, wenn
+- 1. die Gegenseitigkeit gewährleistet ist,
+- 2. die beabsichtigte Beweisaufnahme nicht gegen Grundwertungen der österreichischen Rechtsordnung einschließlich der Bestimmungen der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), BGBl. Nr. 210/1958, verstößt,
+- 3. sichergestellt ist, dass alle von der Beweisaufnahme betroffenen Personen freiwillig mitwirken und dass das ausländische Gericht im Inland keine Zwangsmaßnahmen setzt, sowie
+- 4. die beabsichtigte Beweisaufnahme nicht völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich zuwiderläuft; insofern ist vor Abgabe der Erklärung das Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten herzustellen.
+(3) Die Genehmigung kann davon abhängig gemacht werden, dass das nach § 37 Abs. 2 zuständige Gericht an der Beweisaufnahme teilnimmt. Droht bei dieser Beweisaufnahme
+- 1. im Geltungsbereich der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, ein Verstoß gegen deren Art. 17 Abs. 2 oder Abs. 5 lit. c oder
+- 2. außerhalb des Geltungsbereichs der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, ein Verstoß gegen Abs. 2 Z 2 und 3,
+so hat dieses Gericht die Beweisaufnahme insofern zu untersagen.
+(4) Das nach § 37 Abs. 2 zuständige Gericht hat auf Ersuchen des ausländischen Gerichtes bei der Durchführung der Beweisaufnahme tatsächliche Unterstützung zu gewähren.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12020817","since":"1898-01-01"} -->
