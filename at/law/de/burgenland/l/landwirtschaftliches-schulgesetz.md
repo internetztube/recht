@@ -26,7 +26,7 @@ Dieses Gesetz gilt für land- und forstwirtschaftliche Schulen einschließlich d
 - d) Schülerheime, die ausschließlich oder vorwiegend für Schüler der unter den lit. a bis c genannten Schulen bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12006383","since":"1985-07-30"} -->
+<!-- {"label":"§ 2","id":"LBG40009597","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
 
 **§ 2**
 **Gliederung der land- und forstwirtschaftlichen Schulen**
@@ -40,6 +40,7 @@ Dieses Gesetz gilt für land- und forstwirtschaftliche Schulen einschließlich d
 - b) die Schüler zu demokratischen, heimatverbundenen, sittlich und religiös gefestigten und sozial denkenden Staatsbürgern heranzubilden und
 - c) die Allgemeinbildung der Schüler zu erweitern und zu vertiefen.
 (4) Land- und forstwirtschaftliche Schulen, die vom Land errichtet und erhalten werden, sind öffentliche, andere sind private Schulen. Die gleiche Regel gilt sinngemäß für Schülerheime.
+(5) Land- und forstwirtschaftliche Betriebe, die öffentlichen Berufs- und Fachschulen angeschlossen sind, dienen der praktischen und theoretischen Unterweisung von Schülern und der land- und forstwirtschaftlichen Versuchstätigkeit. Diese Betriebe sind, soweit es die Aufgabenstellung zuläßt, kostengünstig und gewinnorientiert zu führen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12002827","since":"1985-07-30"} -->
@@ -133,7 +134,7 @@ Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung
 (5) Der Schülerheimbeitrag ist von jenen Personen zu leisten, die nach den landarbeitsrechtlichen oder sonstigen Vorschriften für die aus dem Schulbesuch erwachsenden Kosten aufzukommen haben. Ist dieser Beitrag im Hinblick auf die Einkommens-, Vermögens- und Familienverhältnisse des Beitragspflichtigen nicht oder nur teilweise zumutbar, können nichtrückzahlbare Beihilfen aus Landesmitteln in entsprechender Höhe gewährt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12002830","since":"1985-07-30"} -->
+<!-- {"label":"§ 11","id":"LBG40009604","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
 
 **§ 11**
 **Lehrpläne**
@@ -143,12 +144,13 @@ Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung
 - b) Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel);
 - c) die Aufteilung des Lehrstoffes und der Unterrichtsstunden auf die einzelnen Schulstufen.
 (3) Neben den Pflichtgegenständen können alternative Pflichtgegenstände, Freigegenstände, unverbindliche Übungen sowie Förderunterricht vorgesehen werden. In den Lehrplänen kann auch bestimmt werden, daß zwei oder mehrere der vorgesehenen Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände (Gegenstandsgruppen) zu führen sind.
-(4) In den Lehrplänen können die Unterrichtsgegenstände bestimmt werden, in denen aus organisatorischen oder erzieherischen Gründen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Schülerzahl in einer Schülergruppe darf acht nicht unterschreiten.
+(4) In den Lehrplänen können die Unterrichtsgegenstände bestimmt werden, in denen aus organisatorischen oder erzieherischen Gründen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Anzahl der Schüler einer Schülergruppe soll 15 nicht überschreiten und 8 nicht unterschreiten. Sofern pädagogische, personelle, sicherheitstechnische, räumliche oder ausstattungsbedingte Umstände es erfordern, kann die Schulbehörde ein Überschreiten dieser Zahl oder ein Unterschreiten auf höchstens 6 zulassen.
 (5) Im Sinne dieses Gesetzes sind zu verstehen:
 - a) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler Pflicht ist; der Religionsunterricht ist Pflichtgegenstand, sofern nicht auf Grund des § 1 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, eine schriftliche Abmeldung erfolgt ist;
 - b) unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen (Gegenstandsgruppen) gewählt werden muß und der damit gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
 - c) unter Freigegenständen jene Unterrichtsgegenstände und unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung zu Beginn des Schuljahres erforderlich ist und die nicht wie Pflichtgegenstände gewertet werden;
-- d) unter Förderunterricht jene Unterrichtsstunden, deren Besuch nicht verpflichtend ist und die nicht gewertet werden werden für solche Schüler, die zusätzlich zu den Pflichtgegenständen (lit. a und b) eines weiteren Lernangebotes bedürfen.
+- d) unter Förderunterricht jene Unterrichtsstunden, deren Besuch nicht verpflichtend ist und die nicht gewertet werden werden für solche Schüler, die zusätzlich zu den Pflichtgegenständen (lit. a und b) eines weiteren Lernangebotes bedürfen;
+- e) unter Praxis jene lehrplanmäßigen Übungen, in einem Wirtschaftsbetrieb, die der nachhaltigen Sicherung der im praktischen Unterricht erworbenen Kenntnisse und Fertigkeiten dienen, die von allen Schülern zurückgelegt werden müssen und in denen die Leistungen des Schülers nicht beurteilt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12002831","since":"1985-07-30"} -->
@@ -161,32 +163,40 @@ Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung
 (4) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehren auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12006389","since":"1985-07-30"} -->
+<!-- {"label":"§ 13","id":"LBG40009605","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
 
 **§ 13**
 **Klassenschülerzahl**
 (1) Eine Klasse darf nur geführt werden, wenn die Schülerzahl mindestens 18 beträgt. Die Schulbehörde kann diese Zahl auf 12 herabsetzen, wenn die Bildungsaufgabe der Schule in anderer Weise nicht erfüllt werden kann.
-(2) Die Zahl der Schüler in einer Klasse soll 36 nicht überschreiten. Wenn die Einhaltung dieser Klassenschülerzahl aus nicht behebbaren personellen und räumlichen Gründen undurchführbar ist, kann die Klassenschülerzahl mit Zustimmung der Schulbehörde auf erhöht werden.
+(2) Die Zahl der Schüler in einer Klasse darf 30 nicht überschreiten. Wenn die Einhaltung dieser Schülerzahl aus nicht behebbaren personellen und räumlichen Gründen undurchführbar ist, kann die Klassenschülerzahl mit Zustimmung der Schulbehörde auf 36 erhöht werden.
 (3) Die Schulbehörde hat durch Verordnung zu bestimmen, bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand, ein Freigegenstand oder eine unverbindliche Übung sowie bei welcher Mindestzahl von Schülern ein Förderunterricht abzuhalten ist. Sie hat überdies zu bestimmen, bei Unterschreitung welcher Mindestzahl von teilnehmenden Schülern ein Freigegenstand oder eine unverbindliche Übung ab Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist. Sofern die Mindestzahl für die Führung der erwähnten Unterrichtsveranstaltungen in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"LBG12002832","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+
+**§ 13a**
+**Unterrichtsteilung**
+Werden zwei Fachrichtungen innerhalb einer Klasse alternativ geführt, so ist die lehrplanmäßig erforderliche Teilung des Unterrichtes in den alternativ zu führenden Gegenständen in der 1. Schulstufe von einer Mindestteilnehmerzahl von 12 Schülern je Fachrichtung abhängig zu machen. Wird diese Zahl unterschritten, so ist für die Weiterführung die Zustimmung der Schulbehörde einzuholen. Hiebei darf eine Mindestteilnehmerzahl von 6 Schülern nicht unterschritten werden.
+
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12002833","since":"1985-07-30"} -->
+<!-- {"label":"§ 14","id":"LBG40009607","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
 
 **§ 14**
 **Schuljahr**
 (1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
 (2) Bei den ganzjährigen Fachschulen besteht das Schuljahr aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr besteht aus zwei Semestern und den Semesterferien. Das erste Semester beginnt mit dem Schuljahr und endet am ersten Montag im Feber. Das zweite Semester beginnt am zweiten Montag im Feber und endet mit Beginn der Hauptferien.
-(3) Bei den saisonmäßigen und lehrgangsmäßigen Berufs- und Fachschulen besteht das Schuljahr aus dem Unterrichtsjahr, der unterrichtsfreien Zeit und den Hauptferien.
-(4) Die Hauptferien beginnen an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt; sie enden mit dem Beginn des nächsten Schuljahres.
+(3) Abweichend von Abs. 2 kann die Schulbehörde für die ganzjährigen Fachschulen aus öffentlichen Interesse durch Verordnung den Anfang der Semesterferien um eine Woche verlegen.
+(4) Bei den saisonmäßigen und lehrgangsmäßigen Berufs- und Fachschulen besteht das Schuljahr aus dem Unterrichtsjahr, der unterrichtsfreien Zeit und den Hauptferien.
+(5) Die Hauptferien beginnen an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt; sie enden mit dem Beginn des nächsten Schuljahres.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12002834","since":"1985-07-30"} -->
+<!-- {"label":"§ 15","id":"LBG40009608","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
 
 **§ 15**
 **Schulfreie Tage im Unterrichtsjahr**
 (1) Schulfrei sind folgende Tage des Unterrichtsjahres:
 - a) die Sonntage und gesetzlichen Feiertage, der Allerseelentag und der 11. November als Festtag des Landespatrons;
-- b) als Weihnachtsferien die Tage vom 24. Dezember bis einschließlich 6. Jänner;
+- b) als Weihnachtsferien die Tage vom 24. Dezember bis einschließlich 6. Jänner, weiters der 23. Dezember, wenn er auf einen Montag fällt; überdies können der 23. Dezember sowie der 7. Jänner, wenn es für einzelne Schüler zweckmäßig ist, von der Schulbehörde durch Verordnung schulfrei erklärt werden;
 - c) die Tage vom Montag bis einschließlich Samstag der Semesterferien (§ 14 Abs. 2);
 - d) als Osterferien die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern;
 - e) als Pfingstferien die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten;
@@ -195,6 +205,7 @@ Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung
 - a) aus Anlässen des schulischen und öffentlichen Lebens, aus wirtschaftlichen oder organisatorischen Gründen, für Elternsprechtage und religiöse Übungen insgesamt bis zu sechs Unterrichtstage;
 - b) bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen, die unumgänglich notwendigen Zeiten.
 (3) Werden gemäß Abs. 2 lit. b insgesamt mehr als sechs Unterrichtstage schulfrei erklärt, kann die Schulbehörde anordnen, daß die darüber hinaus entfallenen Unterrichtstage durch Verlängerung des Unterrichtsjahres bei Verkürzung der unterrichtsfreien Zeit oder der Hauptferien eingebracht werden; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
+(4) Im Lehrplan kann vorgesehen werden, daß die Praxis auch in der schulfreien Zeit und in den Hauptferien zu leisten ist. Weiters kann vorgesehen werden, daß die Praxis auch außerhalb des elterlichen Betriebes als Fremdpraxis zu leisten ist, wenn hiefür geeignete Betriebe in ausreichender Zahl vorhanden sind. Die Landesregierung hat mit Verordnung festzulegen, unter welchen persönlichen und ausstattungsmäßigen Voraussetzungen ein Betrieb als geeignet anzusehen ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG12006390","since":"1985-07-30"} -->
@@ -269,7 +280,7 @@ Waldwirtschaft, Landwirtschaft;
 (2) Das Unterrichtsausmaß in den Pflichtgegenständen ist mit mindestens 600 und höchstens 1000 Unterrichtsstunden festzusetzen. Die Gesamtunterrichtsstunden sind auf die Schulstufen unter Bedachtnahme auf die Möglichkeit des Übertrittes nach der ersten Schulstufe in eine berufsschulersetzende Fachschule zu verteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12006391","since":"1985-07-30"} -->
+<!-- {"label":"§ 19","id":"LBG40009610","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
 
 **3. Abschnitt**
 **Fachschulen**
@@ -286,21 +297,23 @@ Waldwirtschaft, Landwirtschaft;
   - ff) Fischereiwirtschaft,
   - gg) Geflügelwirtschaft,
   - hh) Bienenwirtschaft,
-- c) Forstwirtschaft.
-(2) Die Fachschule ist in den einzelnen Schulstufen vollschulartig in der Organisationsform einer
+- c) Landwirtschaft mit Weinbau und Gemüsebau
+- d) Forstwirtschaft.
+(2) Mit Zustimmung der Schulbehörde können die in Abs. 1 angeführten Fachrichtungen in den einzelnen Klassen nebeneinander (alternativ) geführt werden, wenn dies auf Grund der Strukur der landwirtschaftlichen Betriebe im Einzugsbereich einer Schule erforderlich ist und wenn die Schülerzahl für eine gesonderte Führung von Klassen je Fachrichtung nicht ausreicht.
+(3) Die Fachschule ist in den einzelnen Schulstufen vollschulartig in der Organisationsform einer
 - a) ganzjährigen Schule oder
 - b) saisinmäßigen Schule mit einem auf eine bestimmte Jahreszeit zusammengezogenen Unterricht
 zu führen.
-(3) Die Fachschulen können je nach Organisationsform und Aufbau ein bis vier Schulstufen umfassen, wobei jeder Schulstufe eine Klasse zu entsprechen hat.
-(4) Die Fachschulen gliedern sich nach ihrem Aufbau in
+(4) Die Fachschulen können je nach Organisationsform und Aufbau ein bis vier Schulstufen umfassen, wobei jeder Schulstufe eine Klasse zu entsprechen hat.
+(5) Die Fachschulen gliedern sich nach ihrem Aufbau in
 - a) Fachschulen, die erst nach Erfüllung der Berufsschulpflicht besucht werden können (§ 20 Abs. 2 lit. a);
 - b) Fachschulen, in denen auch die Berufsschulpflicht erfüllt wrden kann (§ 20 Abs. 2 lit. b);
 - c) Fachschulen zur Ausbildung für die Führung eines Haushalts, in denen das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann (§ 20 Abs. 2 lit. c);
 - d) Fachschulen, in denen das neunte Schuljahr der allgemeinen Schulpflicht und die Berufsschulpflicht erfüllt werden kann (§ 20 Abs. 2 lit.d)l.
-(5) Fachschulen im Sinne des Abs. 4 lit. c sind als “Ländliche Haushaltungsschule” zu bezeichnen.
+(6) Fachschulen im Sinne des Abs. 4 lit. c sind als “Ländliche Haushaltungsschule” zu bezeichnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12006392","since":"1985-07-30"} -->
+<!-- {"label":"§ 20","id":"LBG40009612","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
 
 **§ 20**
 **Lehrplan**
@@ -328,8 +341,7 @@ Geflügelzucht und Geflügelhaltung, Betriebsformen der Geflügelhaltung;
 Bienenkunde;
 - k) für die Fachrichtung Forstwirtschaft:
 Waldbau, Forsttechnik und Baukunde, Meßkunde und Holzverwertung, Forstschutz;
-- l) ergänzend zu lit. a bis l jene naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtsgegenstände, die im Hinblick auf
-die voraussichtlich künftige Berufstätigkeit der Schüler erforderlich sind.
+- l) ergänzend zu lit. a bis k jene naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtsgegenstände sowie jene Praxiszeiten, die zur Erfüllung der Bildungsaufgabe der Fachschule der betreffenden Fachrichtung erforderlich sind.
 (2) Die Zahl der Unterrichtsstunden in den Pflichtgegenständen ist je nach Aufgabe und Organisationsform der Fachschule festzusetzen:
 - a) für Fachschulen im Sinne des § 19 Abs. 4 lit. a mit mindestens 1 300 und höchstens 1 500 Unterrichtsstunden, verteilt auf eine oder zwei Schulstufen;
 - b) für Fachschulen im Sinne des § 19 Abs. 4 lit. b mindestens 1 800 Unterrichtsstunden und höchstens 2 400 Unterrichtsstuden, verteilt auf mindestens zwei Schulstufen;
@@ -338,7 +350,7 @@ die voraussichtlich künftige Berufstätigkeit der Schüler erforderlich sind.
 (3) Im Lehrplan der Fachschule können durch Verordnung alternative Pflichtgegenstände oder Freigegenstände insoweit vorgesehen werden, als die Erteilung des Unterrichtes in diesen Gegenständen im Hinblick auf die allgemeine Entwicklung (Stand der Wissenschaft, Strukturwandel in der Landwirtschaft) zweckmäßig erscheint oder für die Berufstätigkeit in den Produktionsverhältnissen, unter denen Schüler ihren künftigen Beruf voraussichtlich ausüben werden, Hilfe bieten kann.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12006393","since":"1985-07-30"} -->
+<!-- {"label":"§ 21","id":"LBG40009614","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
 
 **§ 21**
 **Aufnahmevoraussetzungen**
@@ -348,8 +360,8 @@ die voraussichtlich künftige Berufstätigkeit der Schüler erforderlich sind.
 - c) die Fachschuleignung (geistige Eignung);
 - d) die Erklärung des Einverständnisses zur internatsmäßigen Unterbringung.
 (2) Die körperliche Eignung ist gegeben, wenn der Aufnahmewerber in der Lage ist, an den im Lehrplan vorgesehenen Unterrichtsveranstaltungen teilzunehmen. Sie ist durch eine ärztliches Zeugnis nachzuweisen.
-(3) Die Fachschuleignung ist gegeben, wenn die erfolgreiche Teilnahme an den Unterrichtsveranstaltungen erwartet werden kann und wird durch Eignungsprüfung festgestellt. Die Eignung ist jedoch als gegeben anzunehmen, wenn der Aufnahmewerber in jener Schulstufe, an welche die Fachschule anschließt, einen günstigen Schulerfolg erzielt; ein solcher liegt vor, wenn das Abschlußzeugnis der in Betracht kommenden Schulstufe in keinem Pflichtgegenstand die Note “Nicht genügend” enthält und überdies keinen schlechteren Notendurchschnitt als 2,8 in den Pflichtgegenständen aufweist, wobei jeweils die Noten aus Fremdsprachen, Geometrischem Zeichnen und Kurzschrift außer Betracht bleiben.
-(4) Mit der Aufnahme in die Fachschule ist die internatsmäßige Unterbringung im Schülerheim verbunden. Die Schulbehörde kann ausnahmsweise externen Schulbesuch zu bewilligen, wenn das Schülerheim überfüllt ist und für die Unterbringung des Schülers am Sitze der Schule oder in nächster Nähe vorgesorft wurde. Ein externer Schulbesuch ist auch zu bewilligen, wenn der Schüler am Sitze der Schule seinen ordentlichen Wohnsitz hat.
+(3) Die Fachschuleignung ist gegeben, wenn die erfolgreiche Teilnahme an den Unterrichtsveranstaltungen erwartet werden kann; sie wird durch Eignungsprüfung festgestellt. Die Eignung ist jedoch als gegeben anzunehmen, wenn der Aufnahmewerber in jener Schulstufe, an welche die Fachschule anschließt, einen günstigen Schulerfolg erzielt hat. Ein solcher liegt vor, wenn das Abschlußzeugnis der achten Schulstufe in keinem Pflichtgegenstand die Note “Nicht genügend” enthält, wobei jeweils die Noten aus Fremdsprachen, Geometrischem Zeichnen und Kurzschrift außer Betracht zu bleiben haben.
+(4) Mit der Aufnahme in die Fachschule ist die internatsmäßige Unterbringung im Schülerheim verbunden. Die Schulbehörde kann ausnahmsweise externen Schulbesuch zu bewilligen, wenn das Schülerheim überfüllt ist oder dem aufzunehmenden Schüler der tägliche Schulweg zugemutet werden kann.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12002837","since":"1985-07-30"} -->
