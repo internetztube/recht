@@ -343,7 +343,7 @@ Mitverwendung an einer Schule im Ausland
 (11) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
 - 1. § 5, § 7 Abs. 1, § 8 Abs. 4 und 5 und
 - 2. die Aufhebung des § 7 Abs. 3
-mit 1. September 1996. § 7 Abs. 1 und 3 in der bis zum Ablauf des 31. August 1996 geltenden Fassung tritt mit 1. September 1998 wieder in Kraft.
+mit 1. September 1996.
 (12) § 14a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 und die Aufhebung des § 8 Abs. 8 und 9 durch das Bundesgesetz BGBl. I Nr. 61/1997 treten mit 1. Juli 1997 in Kraft.
 (13) § 4 und § 9 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit 1. September 1998 in Kraft. § 4 Abs. 2 und die Absatzbezeichnung des § 4 Abs. 1 treten mit Ablauf des 31. August 2003 außer Kraft.
 (14) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
