@@ -1,0 +1,18 @@
+---
+title: "Abkürzung und Emblem - Hochkommissar für Flüchtlinge"
+short: "Abkürzung und Emblem - Hochkommissar für Flüchtlinge"
+type: "kundmachungen"
+first_published: "BGBl. II Nr. 99/1998"
+source_id: "10003562"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Abkürzung und Emblem - Hochkommissar für Flüchtlinge
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40143061","since":"1998-03-27"} -->
+
+Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 109/1993, wird im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten kundgemacht, daß die Abkürzung (in Englisch und Französisch) und das Emblem des Hochkommissars für Flüchtlinge, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind.
