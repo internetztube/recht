@@ -95,13 +95,12 @@ language_status: "official"
 - 4. der Antrag auf Todeserklärung vom Ehegatten des Verschollenen gestellt wird und dieser Ehegatte entweder österreichischer Staatsbürger ist oder seinen gewöhnlichen Aufenthalt im Inland hat und zur Zeit der Eheschließung mit dem Verschollenen österreichischer Staatsbürger gewesen ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12025202","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 13","id":"NOR40046955","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Abschnitt III.**
 **Todeserklärung.**
 (§§ 1, 2, 3, 4,6, § 8 Abs. 1 und 2 des Gesetzes vom 16. Februar 1883, RGBl. Nr. 20, betreffend das Verfahren zum Zwecke der Todeserklärung und der Beweisführung des Todes, in der Fassung des Gesetzes vom 31. März 1918, RGBl. Nr. 129:)
-§ 13. (1) Zur Todeserklärung eines Verschollenen ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel der Verschollene seinen letzten inländischen gewöhnlichen Aufenthalt gehabt hat, sonst das Landesgericht für Zivilrechtssachen Wien.
-(2) Die Verhandlung und Entscheidung obliegt einem Einzelrichter. [§ 4 Abs. 2 des Bundesgesetzes vom 14. Juli 1921, BGBl. Nr. 422 (Gerichtsverfassungsnovelle).]
+§ 13. Zur Todeserklärung eines Verschollenen ist das Bezirksgericht zuständig, in dessen Sprengel der Verschollene seinen letzten gewöhnlichen Aufenthalt im Inland hatte, sonst das Bezirksgericht Innere Stadt Wien.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12025203","since":"1951-01-27"} -->
@@ -127,15 +126,15 @@ language_status: "official"
 (2) Dem Kurator obliegt insbesondere, die zur Auffindung des Verschollenen geeigneten Nachforschungen zu pflegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12025207","since":"1951-01-27"} -->
+<!-- {"label":"§ 18","id":"NOR40046956","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 18. (1) Erachtet das Gericht das Vorhandensein der gesetzlichen Erfordernisse der Todeserklärung als in einer für die Einleitung des weiteren Verfahrens ausreichenden Weise dargetan, so hat es ein Edikt zu erlassen. In das Edikt ist insbesondere aufzunehmen:
 - a) die Bezeichnung dessen, welcher das Ansuchen um Todeserklärung gestellt hat;
 - b) die Aufforderung an den Verschollenen, sich bis zum Ablauf der Ediktalfrist (Abs. 4) zu melden, widrigenfalls er für tot erklärt werden könne;
 - c) die Aufforderung an alle, dem Gerichte oder, wenn ein Kurator bestellt ist, diesem bis zum Ablauf der Ediktalfrist (Abs. 4) Nachrichten über den Verschollenen zu geben.
 (2) Zugleich ist anzukündigen, daß die Entscheidung über das Gesuch um Todeserklärung nach Ablauf der Ediktalfrist (Abs. 4) erfolgen werde.
-(3) Das Edikt ist an der Gerichtstafel anzuschlagen und einmal in die für amtliche Kundmachungen bestimmte Zeitung einzuschalten. Das Gericht kann anordnen, daß das Edikt auch in anderen Zeitungen veröffentlicht und an bestimmten Orten ortsüblich kundgemacht werde sowie daß wiederholte Veröffentlichungen des Edikts stattfinden. Stehen überwiegende Gründe der öffentlichen Ordnung der Bekanntmachung des Edikts durch eine Zeitung entgegen, so hat das Gericht davon abzusehen.
-(4) Der Tag, an dem die Ediktalfrist endet, ist in dem Edikt anzugeben und so zu bestimmen, daß nach der Einschaltung des Edikts in die amtliche Zeitung oder, wenn diese nach Abs. 3 Satz 3 zu unterbleiben hat, nach dem Anschlag des Edikts an der Gerichtstafel mindestens sechs Wochen und, wenn nicht besondere Gründe vorliegen, höchstens ein Jahr verstreichen muß; die Ediktalfrist kann von Amts wegen verlängert werden.
+(3) Der Inhalt des Edikts ist in die Ediktsdatei aufzunehmen. Im Übrigen ist § 117 Abs. 2 ZPO sinngemäß anzuwenden.
+(4) Der Tag, an dem die Ediktalfrist endet, ist in dem Edikt anzugeben und so zu bestimmen, dass nach der Aufnahme des Edikts in die Ediktsdatei mindestens sechs Wochen und, wenn nicht besondere Gründe vorliegen, höchstens ein Jahr verstreichen muss; die Ediktalfrist kann von Amts wegen verlängert werden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12025208","since":"1951-01-27"} -->
@@ -229,3 +228,11 @@ language_status: "official"
 <!-- {"label":"§ 29","id":"NOR12025218","since":"1951-01-27"} -->
 
 § 29. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für Justiz, im Falle des § 4 Abs. 4 im Einvernehmen mit dem Bundesministerium für Inneres, betraut.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046958","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 13, 18 und 27a, BGBl. Nr. 23/1951)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
