@@ -33,7 +33,7 @@ language_status: "official"
 (2) Alle richtigen Antworten aus den Teilbereichen „Allgemeine Fragen mit Verkehrszeichen und Vorrang“ sowie „Klassenspezifische Fragen“ sind getrennt auszuwerten. Die Prüfung gilt als bestanden, wenn insgesamt mindestens 80 Prozent und für die „Klassenspezifischen Fragen“ mindestens 60 Prozent der höchstmöglichen Punkteanzahl erreicht wurden; bei den „Klassenspezifischen Fragen“ der Klassen C, C+E, D, D+E sowie F (ausgenommen F in Verbindung mit anderen Klassen) und der Unterklassen C1 und C1+E müssen jedoch ebenfalls mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden. Wurde die erforderliche Punkteanzahl auch nur in einem Teilbereich nicht erreicht, so gilt die gesamte Prüfung als nicht bestanden und muß zur Gänze wiederholt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40010432","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40050720","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Abhaltung der theoretischen Fahrprüfung**
 § 3. (1) Die computerunterstützte theoretische Prüfung ist in gemäß § 36 Abs. 1 Z 1 lit. a des Bundesgesetzes über den Führerschein (Führerscheingesetz - FSG), BGBl. I Nr. 120/1997, ermächtigten Prüfungsstellen abzuhalten. Der Bundesminister für Wissenschaft und Verkehr hat die amtlich zugelassenen elektronischen Datenträger für die Prüfung beizustellen.
@@ -44,12 +44,12 @@ language_status: "official"
 (3) Im Bereich des Bundeslandes Wien kann ohne Ermächtigung zusätzlich eine Prüfungsstelle mit höchstens 15 Computerplätzen von der Bundespolizeidirektion Wien eingerichtet werden.
 (4) Eine gemäß § 36 Abs. 1 Z 1 lit. a FSG ermächtigte Prüfungsstelle ist verpflichtet, jeden von der Behörde zugewiesenen Prüfungskandidaten anzunehmen, unabhängig davon, in welcher Fahrschule dieser die Ausbildung absolviert hat. Diesem Kandidaten ist überdies rechtzeitig Gelegenheit zu geben, auf den Übungsgeräten der Fahrschule den Prüfungsablauf zu üben.
 (5) Für die theoretische Fahrprüfung hat der Landeshauptmann eine geeignete Aufsichtsperson aus dem Personalstand einer Gebietskörperschaft oder der Liste der bestellten Fahrprüfer zu bestellen oder durch die Behörde bestellen zu lassen. Die Aufsichtsperson hat bei jedem Kandidaten die Identität festzustellen, bevor das Prüfprogramm beginnt. Nach Beendigung der Prüfung hat die Aufsichtsperson die Prüfungsergebnisse der Kandidaten einzusammeln, die Prüfsummen darauf zu überprüfen, den Ergebnisausdruck zu unterschreiben und den Kandidaten das Ergebnis bekanntzugeben. Ist die Prüfsumme auf einem Ergebnisausdruck eines Kandidaten falsch, so ist diesem die Prüfung nicht anzurechnen. Die Prüfungsergebnisse und der dazugehörige Datenträger sind der Behörde zu übermitteln, die die Ergebnisse im Akt festzuhalten hat.
-(6) Die Behörde hat einer Person mit Verständnis- oder Leseschwierigkeiten auf deren Antrag die mündliche Ablegung der Prüfung zu bewilligen, wenn der Antragsteller durch ein psychologisches Gutachten nachweist, daß er nicht lesen oder gelesene Texte nicht verstehen kann. Der Landeshauptmann hat hierbei einen Fahrprüfer beizustellen, der mit dem Kandidaten die für die Prüfung vorgegebenen Fragen am Bildschirm mündlich durchgeht und erforderlichenfalls die Eingaben für den Kandidaten vornimmt. Die Prüfungszeit ist für diese Form der Prüfung entsprechend zu verlängern. Der Kandidat hat die zusätzlichen Kosten dieses Fahrprüfers gemäß § 15 Abs. 1 Z 2 zu ersetzen. Durch dieses Prüfungsgespräch dürfen andere Kandidaten nicht bei ihrer Prüfung gestört werden.
+(6) Die Behörde hat einer Person mit Verständnis- oder Leseschwierigkeiten auf deren Antrag die mündliche Ablegung der Prüfung zu bewilligen, wenn der Antragsteller durch ein psychologisches Gutachten nachweist, daß er nicht lesen oder gelesene Texte nicht verstehen kann. Der Landeshauptmann hat hierbei einen Fahrprüfer beizustellen, der mit dem Kandidaten die für die Prüfung vorgegebenen Fragen am Bildschirm mündlich durchgeht und erforderlichenfalls die Eingaben für den Kandidaten vornimmt. Die Prüfungszeit ist für diese Form der Prüfung entsprechend zu verlängern. Der Kandidat hat die zusätzlichen Kosten dieses Fahrprüfers gemäß § 15 Abs. 1 Z 3 zu ersetzen. Durch dieses Prüfungsgespräch dürfen andere Kandidaten nicht bei ihrer Prüfung gestört werden.
 (7) Personen, die auf Grund körperlicher Behinderungen den Computer nicht bedienen können, ist eine geeignete Person beizustellen, die die Antworten entsprechend der Anweisung des Kandidaten eingibt.
 (8) Bei gehörlosen oder stark schwerhörigen Personen ist die Prüfungszeit entsprechend zu verlängern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12157987","since":"1997-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40050721","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Allgemeine Prüfungsinhalte**
 § 4. Die theoretische Fahrprüfung muß jedenfalls Fragen aus folgenden Themenbereichen enthalten:
@@ -59,9 +59,9 @@ language_status: "official"
 - 4. Fahrtauglichkeit
 - 5. Allgemeine Fahrordnung
 - 6. Verhalten im Ortsgebiet und auf Freilandstraßen
-- 7. Gefahren, Fahrtechnik, Verhalten nach Verkehrsunfällen
+- 7. Fahrtechnik, Verhalten nach Verkehrsunfällen
 - 8. Fahrzeugtechnik
-- 9. Fahrgeschwindigkeit
+- 9. Fahrgeschwindigkeit und Fahren auf Sicht
 - 10. Überholen
 - 11. Bewegen im Verkehr
 - 12. Lenkerpflichten, ruhender Verkehr, Dokumente
@@ -69,89 +69,147 @@ language_status: "official"
 - 14. Kreuzungen
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12157988","since":"1997-11-01"} -->
+<!-- {"label":"§ 5","id":"NOR40050722","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Inhalte der klassenspezifischen Fragen**
-§ 5. Hinsichtlich der angestrebten Fahrzeugklassen haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
-- 1. die für die betreffende Fahrzeugklasse maßgeblichen Verkehrsvorschriften und Pflichten des Lenkers
-- 2. das Verhalten, wie insbesondere:
-  - - Partnerkunde
-  - - Fahrstreifenwahl
-- 3. das ausreichende Verständnis für die Fahrzeugtechnik, wie insbesondere:
-  - - Funktion
-  - - Fehlererkennung und Fehlerbegrenzung
-  - - einfache Wartung zur Funktionstüchtigkeit
-jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, Fahrwerk, Verbindungseinrichtungen und Bremsen für Zugfahrzeug und Anhänger
-- 4. die Fahrphysik und die Ladung, wie insbesondere die Ladetechnik und die Ladungssicherung hinsichtlich verschiedener Fahrzeugarten
-- 5. das umweltbewußte und wirtschaftliche Fahren unter Berücksichtigung der Verkehrssicherheit
-- 6. die Routenwahl und das Lesen von Straßenkarten.
+§ 5. (1) Hinsichtlich der Klasse A haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+- 1. die für die Klasse A maßgeblichen Rechtsvorschriften,
+- 2. das Verhalten bei Personenbeförderung und Verwenden von Anhängern,
+- 3. spezielle Fahrzeugtechnik,
+- 4. Gefahrenlehre,
+- 5. Fahrtechnik und Blickverhalten,
+- 6. Bekleidung und Schutzausrüstung.
+(2) Hinsichtlich der Klasse B haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+- 1. die für die Klasse B maßgeblichen Rechtsvorschriften,
+- 2. das Verhalten bei Personenbeförderung und Verwenden von Anhängern,
+- 3. Gefahrenlehre.
+(3) Hinsichtlich der Klasse C und der Unterklasse C1 haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+- 1. die für die Klasse C und die Unterklasse C1 maßgeblichen führerscheinrechtlichen und sonstigen Rechtsvorschriften,
+- 2. die erforderlichen Kenntnisse über besondere Fahrzeuge und Aufbauten,
+- 3. das Verhalten bei Eisenbahnkreuzungen,
+- 4. die erforderlichen Kenntnisse über Langgut- und Wirtschaftsfuhren,
+- 5. die auf dem Fahrzeug anzubringenden Aufschriften,
+- 6. Beladung und Ladungssicherung,
+- 7. Gefahrenlehre,
+- 8. spezielle Fahrzeugtechnik.
+(4) Hinsichtlich der Klasse D haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+- 1. die für die Klasse D maßgeblichen führerscheinrechtlichen und sonstigen Rechtsvorschriften,
+- 2. die erforderlichen Kenntnisse über die Ausstattung und den Aufbau des Omnibusses,
+- 3. Gefahrenlehre,
+- 4. spezielle Fahrzeugtechnik.
+(5) Hinsichtlich der Klassen B+E, C+E, D+E und der Unterklasse C1+E haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+- 1. Anhängerbremsen,
+- 2. Anhängerlenkung,
+- 3. Beladung und Ladungssicherung,
+- 4. Fahrgestell und Aufbauten,
+- 5. elektrische Anlage,
+- 6. Gefahrenlehre,
+- 7. spezielle Fahrzeugtechnik.
+(6) Hinsichtlich der Klasse F haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+- 1. die für die Klasse F maßgeblichen Rechtsvorschriften,
+- 2. die für die Zugmaschine wesentliche Fahrzeugtechnik (Bremse, Elektrische Anlage, Fahrwerk, Motor, Kraftübertragung),
+- 3. die für die Bremse des Anhängers erforderlichen Kenntnisse,
+- 4. Fahrtechnik,
+- 5. Beladung und Ladungssicherung,
+- 6. Gefahrenlehre.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40010440","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40050723","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Praktische Fahrprüfung**
-§ 6. (1) Bei der praktischen Fahrprüfung ist festzustellen, ob der Kandidat imstande ist,
-- 1. auch praktisch nachzuprüfen, ob das von ihm zu lenkende Kraftfahrzeug den kraftfahrrechtlichen Vorschriften entspricht; bei Bewerbern um eine Lenkberechtigung für die Klassen B+E, C+E, D+E und F sowie die Unterklasse C1+E muß sich die Überprüfung auch auf den mit dem Fahrzeug zu ziehenden Anhänger erstrecken. Diese Überprüfung hat sich insbesondere auf die Lenkvorrichtung, die Kupplung, die Bremsanlagen, die Scheinwerfer, Leuchten und Rückstrahler, die Reifen und die dem Betrieb des Fahrzeuges dienenden Kontrolleinrichtungen zu erstrecken;
+§ 6. (1) Die praktische Fahrprüfung ist anhand des für die jeweilige Klasse vorgesehenen Prüfungsprotokolls gemäß der Anlage abzunehmen und hat folgende Teile zu umfassen:
+- 1. Überprüfung am Fahrzeug,
+- 2. Übungen im Langsamfahrbereich,
+- 3. Fahren im Verkehr,
+- 4. Besprechung von erlebten Situationen.
+Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzulaufen, jedoch ist es zulässig, die Übungen im Langsamfahrbereich (Z 2) vor der Überprüfung am Fahrzeug (Z 1) durchzuführen.
+(2) Im Rahmen der Überprüfung am Fahrzeug (Abs. 1 Z 1) sind je angestrebter Klasse mindestens drei der im Prüfungsprotokoll gemäß der Anlage jeweils in Abschnitt A. genannten Themenbereiche stichprobenartig zu überprüfen. Bei der Klasse A hat in den drei überprüften Themenbereichen jedenfalls der Themenbereich “Rangieren ohne Motor” enthalten zu sein. Bei den Klassen B+E, C+E, D+E sowie der Unterklasse C1+E hat in den drei überprüften Themenbereichen jedenfalls der Themenbereich “Anhänger an-, abschließen” enthalten zu sein; beim Ankuppeln des Anhängers dürfen das Zugfahrzeug und der Anhänger nicht in einer Linie stehen.
+(3) Im Rahmen der Übungen im Langsamfahrbereich (Abs. 1 Z 2) für die Klassen A, C, D, B+E, C+E, D+E sowie die Unterklassen C1 und C1+E sind die in Abschnitt B. des Prüfungsprotokolls zur jeweiligen Klasse gemäß der Anlage enthaltenen Übungen durchzuführen. Bei der praktischen Fahrprüfung für die Klasse B sind von den in Abschnitt B. des Prüfungsprotokolls enthaltenen Übungen mindestens drei zu überprüfen, wobei das Umkehren und die Parklücke jedenfalls durchzuführen sind. Bei der Klasse A sind über die im Prüfungsprotokoll enthaltenen Übungen hinausgehend folgende Übungen zu absolvieren:
+- 1. eine Fahrübung bei einer Geschwindigkeit von mindestens 30 km/h,
+- 2. einem Hindernis bei einer Geschwindigkeit von mindestens 50 km/h auszuweichen und
+- 3. Gefahrenbremsung bei einer Geschwindigkeit von mindestens 50 km/h.
+Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage oder mit einem anderen geeigneten technischen Hilfsmittel zu überprüfen. Die Fahrübungen für alle Klassen können auch auf einem geeigneten Übungsplatz durchgeführt werden.
+(4) Im Rahmen der Prüfungsfahrt im Verkehr (Abs. 1 Z 3) sind die Fähigkeiten des Kandidaten anhand der in Abschnitt C. des Prüfungsprotokolls zur jeweiligen Klasse genannten Themenbereiche zu beurteilen. Die Prüfungsfahrt ist unter den am Prüfungsort und in seiner näheren Umgebung zur Verfügung stehenden Straßenverkehrsverhältnissen, wenn möglich auch auf Freilandstraßen oder auf Autobahnen, vorzunehmen. An der Prüfungsfahrt muss zumindest ein Fahrprüfer und eine Lehrperson der Fahrschule, an der der Kandidat ausgebildet worden ist, teilnehmen. Bei Kandidaten, die gemäß § 122, § 122a KFG 1967 oder § 19 FSG ausgebildet wurden, haben entweder eine Lehrperson der Fahrschule und/oder der Ausbildner und/oder ein Begleiter teilzunehmen. Wird die Prüfungsfahrt für die Klassen A oder F mit einer Zugmaschine, einem Kraftrad oder einem Kraftfahrzeug ohne geeigneten Sitz für zu befördernde Personen durchgeführt, so darf der Kandidat auch von einem anderen Fahrzeug aus oder sonst in geeigneter Weise überwacht werden. Der während der Prüfungsfahrt neben dem Kandidaten Sitzende muss die Lenkberechtigung für die Klasse, für die der Kandidat die Lenkberechtigung beantragt hat, besitzen, wobei eine Lenkberechtigung für die Klasse C zur Teilnahme an Fahrprüfungen für die Klasse D berechtigt.
+(5) Der Fahrprüfer hat dem Kandidaten während der Prüfungsfahrt die zu fahrende Strecke jeweils rechtzeitig anzugeben. Er hat sein Augenmerk besonders darauf zu richten, ob der Kandidat die Betätigungsvorrichtungen richtig handhabt und eine entsprechende Bereitschaft zur Verkehrsanpassung und ausreichendes Verständnis für Partner im Verkehr zeigt sowie Verständnis für die verschiedenen Verkehrslagen besitzt. Hierbei ist insbesondere festzustellen, ob der Kandidat die im § 4 angeführten Vorschriften beim Lenken des Kraftfahrzeuges einzuhalten vermag. Die Weisungen des Fahrprüfers sind so deutlich zu erteilen, dass Missverständnisse oder Verwechslungen nicht zu erwarten sind. Er darf nur Weisungen erteilen, durch deren Befolgung bei richtigem Verhalten des Kandidaten und anderer Straßenbenützer voraussichtlich eine Gefährdung der Verkehrssicherheit nicht eintreten kann. Die Befolgung eines Auftrages zu einem verbotenen Verhalten darf nicht zu Ungunsten des Kandidaten gewertet werden.
+(6) Im Zuge der praktischen Prüfung hat der Prüfer bei Zweifeln an einer ausreichenden Verkehrssinnbildung des Kandidaten auch konkret während der Prüfungsfahrt unmittelbar vorher erlebte Situationen aus dem Bereich Gefahrenlehre mit dem Kandidaten zu besprechen (Abs. 1 Z 4) und die richtigen Verhaltensketten zu hinterfragen. Ist der Kandidat nicht in der Lage, im Gespräch die Zweifel des Prüfers zu beseitigen, so ist der Fahrfehler anzurechnen. Dies gilt auch für Personen, die die Fahrprüfung gemäß § 23 Abs. 3 Z 4 FSG ablegen und die deutsche Sprache nicht oder unzureichend beherrschen und auf die Beiziehung eines Dolmetschers verzichtet haben. Für dieses Gespräch ist an geeigneter Stelle zu halten. Die Unterbrechung der Prüfungsfahrt darf höchstens fünf Minuten betragen und ist nicht auf die vorgeschriebene Fahrtdauer der Prüfungsfahrt anzurechnen. Wurden im Zuge der Prüfungsfahrt keine Fahrfehler begangen, die eine Besprechung erforderlich machen, so kann von der Besprechung der erlebten Situationen abgesehen werden.
+(7) Bei der praktischen Fahrprüfung ist festzustellen, ob der Kandidat imstande ist,
+- 1. auch praktisch nachzuprüfen, ob das von ihm zu lenkende Kraftfahrzeug den kraftfahrrechtlichen Vorschriften entspricht; bei Bewerbern um eine Lenkberechtigung für die Klassen B+E, C+E, D+E und F sowie die Unterklasse C1+E muss sich die Überprüfung auch auf den mit dem Fahrzeug zu ziehenden Anhänger erstrecken. Diese Überprüfung hat sich insbesondere auf die Lenkvorrichtung, die Kupplung, die Bremsanlagen, die Scheinwerfer, Leuchten und Rückstrahler, die Reifen und die dem Betrieb des Fahrzeuges dienenden Kontrolleinrichtungen zu erstrecken;
 - 2. die für das Lenken des Fahrzeuges richtige Sitzstellung einzunehmen, den Motor in Gang zu setzen und die Lenkvorrichtung, die Bremsanlagen und die übrigen in Betracht kommenden Vorrichtungen richtig und sicher zu betätigen;
 - 3. eine gegebene Fahrtrichtung einzuhalten, auftauchenden Hindernissen auszuweichen, das Fahrzeug richtig einzuordnen, richtig zu überholen, mit der Betriebsbremsanlage des Fahrzeuges schnell anzuhalten, auf Steigungen und Gefällen anzufahren, rückwärts zu fahren und zu wenden sowie in Parklücken einzufahren und
-- 4. sich den Verkehrsvorschriften der Straßenverkehrsordnung entsprechend zu verhalten.
-(2) Fahrübungen gemäß § 11 Abs. 4 Z 2 FSG können auch auf einem geeigneten Übungsplatz durchgeführt werden. Die Prüfungsfahrt ist unter den am Prüfungsort und in seiner näheren Umgebung zur Verfügung stehenden Straßenverkehrsverhältnissen, wenn möglich auch auf Freilandstraßen oder auf Autobahnen, vorzunehmen. Bei der Prüfungsfahrt muß zumindest ein Fahrprüfer in dem Kraftwagen Platz nehmen. Wird die Prüfungsfahrt mit einer Zugmaschine, einem Kraftrad oder einem Kraftfahrzeug ohne geeigneten Sitz für zu befördernde Personen durchgeführt, so darf der Kandidat auch von einem anderen Fahrzeug aus oder sonst in geeigneter Weise überwacht werden. Der während der Prüfungsfahrt neben dem Kandidaten Sitzende muß die Lenkberechtigung für die Klasse, für die der Kandidat die Lenkberechtigung beantragt hat, besitzen, wobei eine Lenkberechtigung für die Klasse C zur Teilnahme an Fahrprüfungen für die Klasse D berechtigt.
-(3) Der Fahrprüfer hat dem Kandidaten während der Prüfungsfahrt die zu fahrende Strecke jeweils rechtzeitig anzugeben. Er hat sein Augenmerk besonders darauf zu richten, ob der Kandidat die Betätigungsvorrichtungen richtig handhabt und eine entsprechende Bereitschaft zur Verkehrsanpassung und ausreichendes Verständnis für Partner im Verkehr zeigt sowie Verständnis für die verschiedenen Verkehrslagen besitzt. Hierbei ist insbesondere festzustellen, ob der Kandidat die im § 4 angeführten Vorschriften beim Lenken des Kraftfahrzeuges einzuhalten vermag. Die Weisungen des Fahrprüfers sind so deutlich zu erteilen, daß Mißverständnisse oder Verwechslungen nicht zu erwarten sind. Er darf nur Weisungen erteilen, durch deren Befolgung bei richtigem Verhalten des Kandidaten und anderer Straßenbenützer voraussichtlich eine Gefährdung der Verkehrssicherheit nicht eintreten kann. Die Befolgung eines Auftrages zu einem verbotenen Verhalten darf nicht zu Ungunsten des Kandidaten gewertet werden.
-(4) Im Zuge der praktischen Prüfung hat der Prüfer bei Zweifeln an einer ausreichenden Verkehrssinnbildung des Kandidaten auch konkret während der Prüfungsfahrt unmittelbar vorher erlebte Situationen aus dem Bereich Gefahrenlehre mit dem Kandidaten zu besprechen und die richtigen Verhaltensketten zu hinterfragen. Ist der Kandidat nicht in der Lage, im Gespräch die Zweifel des Prüfers zu beseitigen, so ist der Fahrfehler anzurechnen. Dies gilt auch für Personen, die die Fahrprüfung gemäß § 23 Abs. 3 Z 5 FSG ablegen und die deutsche Sprache nicht oder unzureichend beherrschen und auf die Beiziehung eines Dolmetschers verzichtet haben. Für dieses Gespräch ist an geeigneter Stelle zu halten. Die Unterbrechung der Prüfungsfahrt darf höchstens fünf Minuten betragen und ist nicht auf die vorgeschriebene Fahrtdauer der Prüfungsfahrt anzurechnen.
-(5) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten. Am Ende der Prüfung sind Prüfungsdauer und -strecke in das Prüfungsprotokoll gemäß der Anlage einzutragen sowie die Wertung „bestanden” oder „nicht bestanden”. Im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls auszuhändigen.
-(6) Die praktische Fahrprüfung darf vorzeitig abgebrochen werden:
+- 4. sich den Verkehrsvorschriften entsprechend zu verhalten.
+(8) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten. Am Ende der Prüfung sind Prüfungsdauer und -strecke in das Prüfungsprotokoll gemäß der Anlage einzutragen sowie die Wertung “bestanden” oder “nicht bestanden”. Im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls auszuhändigen.
+(9) Die praktische Fahrprüfung darf vorzeitig abgebrochen werden:
 - 1. wenn der Kandidat durch seine Verhaltensweise (Verletzung von grundlegenden Verkehrsregeln) andere Verkehrsteilnehmer auf schwere Weise gefährdet hat oder eine solche Situation nur durch das Eingreifen des neben dem Kandidaten Sitzenden verhindert werden konnte;
 - 2. wenn sich die Gefährdung konkret ausgewirkt hat (Zusammenstoß);
 - 3. wenn berechtigte Zweifel an der gesundheitlichen Eignung bestehen;
 - 4. wenn der Kandidat es verlangt;
-- 5. zusätzlich bei Prüfungen für die Klasse A: wenn der Kandidat im Langsamfahrbereich stürzt oder so schwere Fahrfehler begeht, daß seine persönliche Sicherheit beim Fahren im Verkehr gefährdet erscheinen muß.
-(7) Die praktische Fahrprüfung ist abzubrechen, wenn dem Kandidaten nicht zugemutet werden kann, die Fahrt wegen eines unvorhergesehenen Ereignisses, wie etwa unverschuldeter Unfall, Witterungseinflüsse, Fahrzeugdefekt u. dgl., fortzusetzen. In diesem Fall kann der Kandidat bei der folgenden praktischen Prüfung verlangen, nur das Fahren im Verkehr zu wiederholen, falls die Überprüfungen am Fahrzeug und die Fahrübungen gemäß § 11 Abs. 4 Z 1 und 2 FSG abgelegt wurden.
-(8) An der Prüfungsfahrt hat eine Lehrperson der Fahrschule, an der der Kandidat ausgebildet worden ist, teilzunehmen. Bei Kandidaten, die gemäß §§ 122, 122a KFG 1967 oder § 19 FSG ausgebildet wurden, haben entweder eine Lehrperson der Fahrschule oder der Ausbildner oder ein Begleiter teilzunehmen.
+- 5. zusätzlich bei Prüfungen für die Klasse A: wenn der Kandidat im Langsamfahrbereich stürzt oder so schwere Fahrfehler begeht, dass seine persönliche Sicherheit beim Fahren im Verkehr gefährdet erscheinen muss.
+(10) Die praktische Fahrprüfung ist abzubrechen, wenn dem Kandidaten nicht zugemutet werden kann, die Fahrt wegen eines unvorhergesehenen Ereignisses, wie etwa unverschuldeter Unfall, Witterungseinflüsse oder Fahrzeugdefekt, fortzusetzen. In diesem Fall kann der Kandidat bei der folgenden praktischen Prüfung verlangen, nur das Fahren im Verkehr zu wiederholen, falls die Überprüfungen am Fahrzeug und die Fahrübungen gemäß § 11 Abs. 4 Z 1 und 2 FSG abgelegt wurden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40010443","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40050724","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Prüfungsfahrzeuge**
-§ 7. (1) Fahrzeuge, auf denen die Fahrprüfung abgelegt wird, müssen den nachstehenden Mindesterfordernissen genügen:
+§ 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C und D, sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal aufweist.
+(2) Fahrzeuge, auf denen die Fahrprüfung abgelegt wird, müssen den nachstehenden Mindesterfordernissen genügen:
 1. Klasse A:
 1.1. Vorstufe A: Krafträder ohne Beiwagen mit
 - a) einem Hubraum von mehr als 120 ccm,
-- b) einer Motorleistung zwischen 15 und 25 kW,
+- b) einer Motorleistung zwischen 14 und 25 kW,
 - c) einer Bauartgeschwindigkeit von mindestens 100 km/h und
 - d) einem mechanisch schaltbaren Getriebe ohne automatische Kupplung;
 1.2. direkter Zugang: Krafträder ohne Beiwagen mit
 - a) einer Motorleistung von mindestens 35 kW,
 - b) einem mit dem Fuß schaltbaren Getriebe und
 - c) einem Hubraum von mindestens 485 ccm;
-1.3. bei Motorrädern mit Beiwagen muß der Beiwagen mit Vorrichtungen ausgerüstet sein, mit denen der im Beiwagen Sitzende die Kupplung und die auf das Hinterrad wirkende Bremse betätigen kann.
-2. Klasse B: vierrädrige Fahrzeuge der Klasse B, mit einer Bauartgeschwindigkeit von mindestens 100 km/h;
+1.3. bei Motorrädern mit Beiwagen muss der Beiwagen mit Vorrichtungen ausgerüstet sein, mit denen der im Beiwagen Sitzende die Kupplung und die auf das Hinterrad wirkende Bremse betätigen kann;
+2. (Anm.: Tritt mit 1. 10. 2006 in Kraft)
 2.1. Klasse B+E: Fahrzeugkombinationen, bestehend aus
 - a) einem Prüfungsfahrzeug der Klasse B gemäß Z 2 und
-- b) einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 1 000 kg und einer Beladung von mindestens 40% der zulässigen Nutzlast, wobei das Gesamtgewicht jedoch mindestens 500 kg betragen muss. Der Anhänger darf überdies nicht vom Berechtigungsumfang des jeweiligen Prüfungsfahrzeuges der Klasse B umfasst sein.
+- b) einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1 000 kg, wobei die Gesamtmasse jedoch mindestens 800 kg betragen muss. Der Anhänger hat aus einem geschlossenen Körper zu bestehen, mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist und darf überdies nicht vom Berechtigungsumfang des jeweiligen Prüfungsfahrzeuges der Klasse B umfasst sein;
 - 3. Klasse C: Fahrzeuge der Klasse C mit
-  - a) einer zulässigen Gesamtmasse von mindestens 10 000 kg,
-  - b) einer Länge von mindestens 7 m,
-  - c) einer Breite von mindestens 2,4 m,
-  - d) einem Radstand von mindestens 3,5 m,
-  - e) einem mehrstufigen Gruppengetriebe,
-  - f) mindestens zwei Plätzen für zu befördernde Personen und
-  - g) einer Bauartgeschwindigkeit von mindestens 80 km/h;
-3.1. Klasse C+E: entweder Sattelkraftfahrzeuge oder Kombinationen aus einem Prüfungsfahrzeug der Klasse C gemäß Z 3 und einem Anhänger mit einer Länge von mindestens 4 m, die
-- a) eine zulässige Gesamtmasse von mindestens 18 000 kg haben,
-- b) eine Gesamtlänge von mindestens 12 m aufweisen und
-- c) deren Bauartgeschwindigkeit mindestens 80 km/h beträgt;
+  - a) einer höchsten zulässigen Gesamtmasse von mindestens 12 000 kg,
+  - b) einer Gesamtmasse von mindestens 10 000 kg,
+  - c) einer Länge von mindestens 8 m,
+  - d) einer Breite von mindestens 2,4 m,
+  - e) einem mehrstufigen Gruppengetriebe mit mindestens 8 Vorwärtsgängen,
+  - f) einem Antiblockiersystem,
+  - g) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff,
+  - h) mindestens zwei Plätzen für zu befördernde Personen,
+  - i) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist und
+  - j) einer Bauartgeschwindigkeit von mindestens 80 km/h;
+3.1. Klasse C+E: entweder Sattelkraftfahrzeuge oder Kombinationen aus einem Prüfungsfahrzeug der Klasse C gemäß Z 3 und einem Anhänger mit einer Länge von mindestens 7,5 m, die
+- a) eine höchste zulässige Gesamtmasse von mindestens 20 000 kg und eine Gesamtmasse von mindestens 15 000 kg haben,
+- b) eine Gesamtlänge von mindestens 14 m aufweisen,
+- c) eine Breite von mindestens 2,4 m aufweisen,
+- d) eine Bauartgeschwindigkeit von mindestens 80 km/h aufweisen,
+- e) mit einem mehrstufigen Gruppengetriebe mit mindestens 8 Vorwärtsgängen,
+- f) einem Antiblockiersystem,
+- g) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff ausgestattet sind und
+- h) einen Frachtraum aufweisen, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
 3.2. Unterklasse C1: Fahrzeuge der Unterklasse C1 mit
-- a) einer zulässigen Gesamtmasse von mindestens 4 000 kg,
-- b) einer Gesamtlänge von mindestens 5 m,
-- c) einer Breite von mindestens 2,3 m und
-- d) einer Bauartgeschwindigkeit von mindestens 80 km/h;
-3.3. Unterklasse C1+E: Kombinationen aus einem Prüfungsfahrzeug der Unterklasse C1 gemäß Z 3.2. und einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 2 000 kg und
-- a) einer Gesamtlänge von mindestens 8 m sowie
-- b) einer Bauartgeschwindigkeit von mindestens 80 km/h.
-- 4. Klasse D: Fahrzeuge der Klasse D mit einer Länge von mindestens 9 m und einer Bauartgeschwindigkeit von mindestens 80 km/h;
-4.1. Klasse D+E: Kombinationen aus einem Prüfungsfahrzeug der Klasse D gemäß Z 4 und einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 1 250 kg und einer Bauartgeschwindigkeit von mindestens 80 km/h.
-(2) Praktische Prüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit Anhänger abzunehmen, dessen Gesamtmasse mindestens 1 000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist; die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein.
-(3) Die praktische Prüfung für die Klasse G ist auf dem Fahrzeug dieser Klasse, das der Kandidat nach Erwerb der Lenkberechtigung voraussichtlich häufig lenken wird, oder auf einem gleichartigen Fahrzeug abzunehmen.
+- a) einer höchsten zulässigen Gesamtmasse von mindestens 4 000 kg,
+- b) einer Länge von mindestens 5 m,
+- c) einer Bauartgeschwindigkeit von mindestens 80 km/h,
+- d) einem Antiblockiersystem,
+- e) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff und
+- f) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
+3.3. Unterklasse C1+E: Kombinationen aus einem Prüfungsfahrzeug der Unterklasse C1 gemäß Z 3.2. und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von 800 kg und
+- a) einer Gesamtlänge von mindestens 8 m,
+- b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
+- c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
+- 4. Klasse D: Fahrzeuge der Klasse D mit
+  - a) einer Länge von mindestens 10 m,
+  - b) einer Breite von mindestens 2,4 m,
+  - c) einem Antiblockiersystem,
+  - d) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff und
+  - e) einer Bauartgeschwindigkeit von mindestens 80 km/h;
+4.1. Klasse D+E: Kombinationen aus einem Prüfungsfahrzeug der Klasse D gemäß Z 4 und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von 800 kg und
+- a) einer Breite von mindestens 2,4 m,
+- b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
+- c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens 2 m breit und 2 m hoch ist.
+(3) Praktische Prüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit Anhänger abzunehmen, dessen Gesamtmasse mindestens 1000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist; die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein.
+(4) (Anm.: Tritt mit 1. 10. 2005 in Kraft)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40010448","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
@@ -167,13 +225,14 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (4) Abs. 2 erster Satz gilt jedoch nicht für Fahrprüfer der Klasse A, die bereits gemäß § 126 KFG 1967 als Sachverständige für diese Klasse bestellt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12158905","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40050727","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Voraussetzungen für die Bestellung zum Fahrprüfer**
 § 9. (1) Zum Fahrprüfer darf nur bestellt werden,
 - 1. wer das 27. Lebensjahr vollendet hat,
 - 2. ein in Österreich gültiges Reifeprüfungszeugnis oder ein gleichwertiges Reifeprüfungszeugnis aus dem EWR besitzt,
-- 3. seit mindestens fünf Jahren die Lenkberechtigung für die Klasse B besitzt, sowie seit mindestens drei Jahren zusätzlich die Lenkberechtigung für die Klasse, für die er die Fahrprüfung abnehmen will,
+- 3. seit mindestens fünf Jahren die Lenkberechtigung für die Klasse B besitzt,
+- 3a. zusätzlich die Lenkberechtigung für die Klasse besitzt, für die er die Fahrprüfung abnehmen will sowie zumindest zwei Jahre als Fahrprüfer für die Klasse B tätig war,
 - 4. während mindestens drei Jahren nachweislich ein Kraftfahrzeug gelenkt hat,
 - 5. innerhalb der letzten drei Jahre vor der Bestellung nicht wegen eines schweren Verkehrsdeliktes gemäß § 7 FSG bestraft wurde und
 - 6. dessen besondere Eignung gemäß § 10 vom Landeshauptmann in geeigneter Weise festgestellt wurde. Beim Nachweis einer mindestens zehnjährigen fachlichen Tätigkeit als Fahrlehrer kann der Landeshauptmann vom Erfordernis der Z 2 Nachsicht erteilen, wenn auf Grund der übrigen Berufslaufbahn anzunehmen ist, daß eine besondere Eignung für eine korrekte Beurteilung des sicheren Lenkens vorliegt.
@@ -219,14 +278,14 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (2) Bei Verdacht auf schwere Unzulänglichkeiten bei der Abnahme einer praktischen Fahrprüfung durch einen Fahrprüfer oder wenn seine Prüfungsprotokolle mangelhaft begründet sind, ist der Fahrprüfer vom Landeshauptmann auf seine Eignung zu überprüfen und allenfalls seiner Funktion zu entheben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40010449","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40050728","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **3. Abschnitt**
 **Zulassung zur Fahrprüfung und Gebühren**
 **Zulassung zur praktischen Fahrprüfung**
 § 14. (1) Zur theoretischen und praktischen Fahrprüfung ist ein Kandidat nur zuzulassen, wenn er seine Identität gegenüber dem Fahrprüfer oder der Aufsichtsperson und die Entrichtung der Prüfungsgebühr gemäß § 15 Abs. 1 nachweist. Die Behörde kann jedoch nach Maßgabe der technischen und organisatorischen Möglichkeiten gestatten, die Entrichtung der Prüfungsgebühr erst anlässlich der Ausfolgung des Führerscheines nachzuweisen; wird in einem solchen Fall die Prüfungsgebühr nicht ohne weiteres entrichtet, so ist sie von der Behörde vorzuschreiben.
 (2) Zur praktischen Fahrprüfung für die Klassen B+E, C+E, D+E oder für die Unterklasse C1+E ist nur zuzulassen, wer die praktische Fahrprüfung für die Klasse oder Unterklasse des Zugfahrzeuges bestanden hat.
-(3) (Anm.: aufgehoben durch BGBl. II Nr. 111/1998)
+(3) Strebt ein Kandidat für die Fahrprüfung neben der Klasse B auch eine oder mehrere der Klassen C, C+E, D, D+E oder die Unterklassen C1 oder C1+E an, so darf die praktische Fahrprüfung für die Klasse B nicht am selben Tag stattfinden wie jene für die Klasse (n) C, C+E, D, D+E oder die Unterklassen C1 oder C1+E.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40026972","since":"2002-01-12","amended_by":"BGBl. II Nr. 15/2002"} -->
@@ -247,14 +306,15 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (4) Für die Deckung des Aufwandes (Organisation, Gebührenabrechnung, Fahrprüferbestellung, Fahrprüferfortbildung) stehen dem Landeshauptmann oder der von diesem hiefür bestellten Stelle diejenigen Gebührenanteile zu, die nicht gemäß Abs. 3 anderweitig zuzuordnen sind, einschließlich der verfallenen Prüfungsgebühren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12158914","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 17","id":"NOR40050729","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
-**Prüfungsfahrzeuge**
+**Prüfungsfahrzeuge - Übergangsbestimmungen**
 § 17. (1) Bis zum 1. März 1998 dürfen als Prüfungsfahrzeuge für die Klasse C Fahrzeuge der Klasse C verwendet werden, deren zulässige Gesamtmasse weniger als 10 000 kg, aber mehr als 7 500 kg beträgt.
 (2) Bis zum 1. Juli 1998 dürfen als Prüfungsfahrzeuge für die Klasse D auch Fahrzeuge der Klasse D verwendet werden, die eine Länge von mindestens 8 m aufweisen. Bis zum 1. Juli 1999 ist für Prüfungsfahrzeuge für die Klasse D § 63a Abs. 1 KDV, BGBl. Nr. 399/1967, in der Fassung BGBl. II Nr. 78/1998 nicht anzuwenden.
+(3) Prüfungsfahrzeuge für die Klassen C, D, B+E, C+E, D+E sowie die Unterklassen C1 und C1+E, die nicht den Anforderungen des § 7 Abs. 2 Z 2.1. bis 4.1. in der Fassung BGBl. II Nr. 115/2004 entsprechen, dürfen bis zum 1. Oktober 2013 verwendet werden, sofern sie der bisherigen Rechtslage entsprechen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40026973","since":"2002-01-12","amended_by":"BGBl. II Nr. 15/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40050730","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 18. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
@@ -262,6 +322,8 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (3) Mit dem Inkrafttreten dieser Verordnung treten die §§ 36, 37, 37a, 37b, 38 und 66 Abs. 1 Z 7 und 8 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
 (4) § 16 dieser Verordnung tritt mit Ablauf des 31. Juli 1998 außer Kraft.
 (5) § 15 Abs. 1 und Abs. 3 in der Fassung BGBl. II Nr. 15/2002 tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzblattes folgenden Tag, in Kraft.
+(6) Die in § 6 Abs. 3 dritter Satz in der Fassung BGBl. II Nr. 115/2004 genannten Übungen im Langsamfahrbereich für die Klasse A sind ab 1. Oktober 2008 durchzuführen.
+(7) § 7 Abs. 2 Z 2 in der Fassung BGBl. II Nr. 115/2004 tritt mit 1. Oktober 2006 in Kraft. § 7 Abs. 4 in der Fassung BGBl. II Nr. 115/2004 tritt am 1. Oktober 2005 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40010452","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
