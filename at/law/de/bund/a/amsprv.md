@@ -179,3 +179,8 @@ und örtlich für ganz Wien zuständig.
 
 § 8. (1) § 4 in der Fassung der Verordnung BGBl. II Nr. 23/2002 tritt mit 1. Februar 2002 in Kraft.
 (2) § 3 in der Fassung der Verordnung BGBl. II Nr. 23/2002 tritt mit 1. Juli 2002 in Kraft.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40040062","since":"2003-03-15","amended_by":"BGBl. II Nr. 183a/2003"} -->
+
+§ 9. § 3 Z 4 in der Fassung der Verordnung BGBl. II Nr. 183a/2003 tritt mit 17. März 2003 in Kraft.
