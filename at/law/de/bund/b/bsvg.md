@@ -69,6 +69,17 @@ language_status: "official"
 § 15. (1) Die Sozialversicherungsanstalt der Bauern ist eine Körperschaft des öffentlichen Rechtes und hat Rechtspersönlichkeit. Sie ist berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR40006026","since":"1991-12-28","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**ABSCHNITT IV**
+**Meldungen und Auskunftspflicht**
+**Meldungen der Pflichtversicherten**
+§ 16. (1) Die im § 2 Abs. 1 Z. 1 genannten Personen haben für sich selbst und für die im § 2 Abs. 1 Z 2 und 3 bezeichneten Personen binnen einem Monat nach Eintritt der Voraussetzungen für die Pflichtversicherung beim Versicherungsträger eine Anmeldung zu erstatten und die angemeldeten Personen binnen einem Monat nach dem Ende der Pflichtversicherung abzumelden.
+(2) Die Meldepflichtigen haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung innerhalb der im Abs. 1 festgesetzten Frist dem Versicherungsträger zu melden.
+(3) Die Meldepflichtigen können die Erfüllung der ihnen gemäß den Abs. 1 und 2 obliegenden Pflichten auf Bevollmächtigte übertragen. Name und Anschrift dieser Bevollmächtigten sind unter deren Mitfertigung dem Versicherungsträger bekanntzugeben.
+(4) Die Meldepflichten für die im § 2 Abs. 6 genannten Pflichtversicherten obliegen dem Träger der Einrichtung, in der die Ausbildung erfolgt.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40006027","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
 
@@ -604,6 +615,13 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 
 **Aufhebung bisheriger Vorschriften**
 § 240. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Bauern-Pensionsversicherung und die Bauern-Krankenversicherung außer Kraft.
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR40006357","since":"1991-12-28","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Wirksamkeitsbeginn**
+§ 242. (1) Dieses Bundesgesetz tritt am 1. Jänner 1979 in Kraft.
+(2) Zur Vorbereitung der Durchführung können schon vor dem 1. Jänner 1979 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen sowie Verordnungen erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1979 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
