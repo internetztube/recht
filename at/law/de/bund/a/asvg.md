@@ -6852,7 +6852,8 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 
 **2. UNTERABSCHNITT.**
 **Unfallversicherung.**
-(Anm.: § 476 aufgehoben durch BGBl. Nr. 201/1967)
+**Präventionsbeirat**
+§ 476. Zur Information des Bundesministers für Wissenschaft und Verkehr über Organisation und Tätigkeit des Präventionszentrums der Versicherungsanstalt der österreichischen Eisenbahnen hat diese einen Präventionsbeirat einzurichten.
 
 ## § 477
 <!-- {"label":"§ 477","id":"NOR12094065","since":"1956-01-01"} -->

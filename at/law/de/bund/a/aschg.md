@@ -37,13 +37,12 @@ language_status: "official"
 - 9. die bergbautechnischen Aspekte des Suchens und Erforschens von Vorkommen geothermischer Energie sowie des Gewinnens der Erdwärme, soweit hiezu Stollen, Schächte oder mehr als 100 m tiefe Bohrlöcher benützt werden, des Untersuchens des Untergrundes auf Eignung zum Lagern von Materialien in unterirdischen Hohlräumen, bei deren Herstellung und Benützung, des Suchens von geologischen Strukturen, die sich zur Aufnahme von einzubringenden Stoffen eignen, des Erforschens von in Betracht kommenden Strukturen, des Einbringens der Stoffe in die geologischen Strukturen und des Lagerns in diesen sowie der Benützung von Grubenbauen eines stillgelegten Bergwerks zu anderen Zwecken als dem Gewinnen mineralischer Rohstoffe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12108899","since":"1995-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12116690","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Begriffsbestimmungen**
-§ 2. (1) Arbeitnehmer im Sinne dieses Bundesgesetzes sind alle Personen, die im Rahmen eines Beschäftigungs- oder Ausbildungsverhältnisses tätig sind. Geistliche Amtsträger gesetzlich anerkannter Kirchen und Religionsgesellschaften sind keine Arbeitnehmer im Sinne dieses Bundesgesetzes.
+§ 2. (1) Arbeitnehmer im Sinne dieses Bundesgesetzes sind alle Personen, die im Rahmen eines Beschäftigungs- oder Ausbildungsverhältnisses tätig sind. Geistliche Amtsträger gesetzlich anerkannter Kirchen und Religionsgesellschaften sind keine Arbeitnehmer im Sinne dieses Bundesgesetzes. Arbeitgeber im Sinne dieses Bundesgesetzes ist jede natürliche oder juristische Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft, die als Vertragspartei des Beschäftigungs- oder Ausbildungsverhältnisses mit dem Arbeitnehmer die Verantwortung für das Unternehmen oder den Betrieb trägt.
 (2) Belegschaftsorgane im Sinne dieses Bundesgesetzes sind die nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, errichteten Organe der Arbeitnehmerschaft sowie die nach bundes- oder landesgesetzlichen Vorschriften oder nach sonstigen Vorschriften errichteten Organe der Personalvertretung.
-(3) Arbeitsstätten im Sinne dieses Bundesgesetzes sind Arbeitsstätten in Gebäuden und Arbeitsstätten im Freien. Baustellen im Sinne dieses Bundesgesetzes sind zeitlich begrenzte oder ortsveränderliche Baustellen, an denen Hoch- und Tiefbauarbeiten durchgeführt werden. Dazu zählen insbesondere folgende Arbeiten:
-Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltungs-, Maler- und Reinigungsarbeiten, Sanierung. Auswärtige Arbeitsstellen im Sinne dieses Bundesgesetzes sind alle Orte außerhalb von Arbeitsstätten, an denen andere Arbeiten als Bauarbeiten durchgeführt werden.
+(3) Arbeitsstätten im Sinne dieses Bundesgesetzes sind Arbeitsstätten in Gebäuden und Arbeitsstätten im Freien. Mehrere auf einem Betriebsgelände gelegene oder sonst im räumlichen Zusammenhang stehende Gebäude eines Arbeitgebers zählen zusammen als eine Arbeitsstätte. Baustellen im Sinne dieses Bundesgesetzes sind zeitlich begrenzte oder ortsveränderliche Baustellen, an denen Hoch- und Tiefbauarbeiten durchgeführt werden. Dazu zählen insbesondere folgende Arbeiten: Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltungs-, Maler- und Reinigungsarbeiten, Sanierung. Auswärtige Arbeitsstellen im Sinne dieses Bundesgesetzes sind alle Orte außerhalb von Arbeitsstätten, an denen andere Arbeiten als Bauarbeiten durchgeführt werden.
 (4) Arbeitsplatz im Sinne dieses Bundesgesetzes ist der räumliche Bereich, in dem sich Arbeitnehmer bei der von ihnen auszuübenden Tätigkeit aufhalten.
 (5) Arbeitsmittel im Sinne dieses Bundesgesetzes sind alle Maschinen, Apparate, Werkzeuge, Geräte und Anlagen, die zur Benutzung durch Arbeitnehmer vorgesehen sind. Zu den Arbeitsmitteln gehören insbesondere auch Beförderungsmittel zur Beförderung von Personen oder Gütern, Aufzüge, Leitern, Gerüste, Dampfkessel, Druckbehälter, Feuerungsanlagen, Behälter, Silos, Förderleitungen, kraftbetriebene Türen und Tore sowie Hub-, Kipp- und Rolltore.
 (6) Arbeitsstoffe im Sinne dieses Bundesgesetzes sind alle Stoffe, Zubereitungen und biologischen Agenzien, die bei der Arbeit verwendet werden. Als „Verwenden“ gilt auch das Gewinnen, Erzeugen, Anfallen, Entstehen, Gebrauchen, Verbrauchen, Bearbeiten, Verarbeiten, Abfüllen, Umfüllen, Mischen, Beseitigen, Lagern, Aufbewahren, Bereithalten zur Verwendung und das innerbetriebliche Befördern.
@@ -305,7 +304,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (6) Arbeitsstätten und Baustellen, in/auf denen Arbeitnehmer bei Ausfall der künstlichen Beleuchtung in besonderem Maß Gefahren ausgesetzt sind, müssen mit einer ausreichenden Sicherheitsbeleuchtung ausgestattet sein.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12108918","since":"1995-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR12115190","since":"1999-01-01"} -->
 
 **Arbeitsstätten in Gebäuden**
 § 21. (1) Arbeitsstätten in Gebäuden müssen eine der Nutzungsart entsprechende Konstruktion und Festigkeit aufweisen.
@@ -348,7 +347,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (4) Für Gebäude auf Baustellen, in denen Arbeitsplätze eingerichtet sind, gilt § 21 Abs. 1 bis 5. Für Räume auf Baustellen, in denen ständige Arbeitsplätze eingerichtet sind, wie Büros und Werkstätten, gilt § 22 Abs. 2 bis 7 und Abs. 8 erster und zweiter Satz. Für Räume auf Baustellen, in denen zwar keine ständigen Arbeitsplätze eingerichtet sind, in denen aber vorübergehend Arbeiten verrichtet werden, gilt § 23 Abs. 1 bis 5.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12113621","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 25","id":"NOR12115191","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
 
 **Brandschutz und Explosionsschutz**
 § 25. (1) Arbeitgeber müssen geeignete Vorkehrungen treffen, um das Entstehen eines Brandes und im Falle eines Brandes eine Gefährdung des Lebens und der Gesundheit der Arbeitnehmer zu vermeiden.
@@ -391,7 +390,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (9) Den Arbeitnehmern ist Trinkwasser oder ein anderes gesundheitlich einwandfreies, alkoholfreies Getränk zur Verfügung zu stellen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12113622","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 28","id":"NOR12115192","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
 
 **Sozialeinrichtungen in Arbeitsstätten**
 § 28. (1) Den Arbeitnehmern sind für den Aufenthalt während der Arbeitspausen geeignete Aufenthaltsräume zur Verfügung zu stellen, wenn
@@ -566,7 +565,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (6) Arbeitgeber müssen in regelmäßigen Zeitabständen ermitteln, ob explosionsgefährliche oder brandgefährliche Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration vorliegen, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen vorzunehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12108939","since":"1995-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR12115739","since":"1998-11-01","amended_by":"BGBl. II Nr. 237/1998"} -->
 
 **Ersatz und Verbot von gefährlichen Arbeitsstoffen**
 § 42. (1) Krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende und biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 dürfen nicht verwendet werden, wenn ein gleichwertiges Arbeitsergebnis erreicht werden kann
@@ -841,10 +840,10 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (8) Arbeitgeber haben ein Verzeichnis jener Arbeitnehmer zu führen, die Tätigkeiten im Sinne des Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12113628","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 63","id":"NOR12116691","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Nachweis der Fachkenntnisse**
-§ 63. (1) Der Nachweis der Fachkenntnisse gemäß § 62 ist durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder durch ein Zeugnis einer anderen Einrichtung zu erbringen, die hiezu vom Bundesminister für Arbeit und Soziales ermächtigt wurde.
+§ 63. (1) Der Nachweis der Fachkenntnisse gemäß § 62 ist durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder durch ein Zeugnis einer anderen Einrichtung zu erbringen, die hiezu vom Bundesminister für Arbeit, Gesundheit und Soziales oder, wenn diese Einrichtung oder deren Betreiber der Aufsicht der Verkehrs-Arbeitsinspektion unterliegt, vom Bundesminister für Wissenschaft und Verkehr ermächtigt wurde.
 (2) Die Ermächtigung ist zu erteilen, wenn die Gewähr dafür gegeben ist, daß die notwendigen Fachkenntnisse in entsprechender Weise vermittelt werden. Die Ermächtigung ist unter Auflagen zu erteilen, wenn dies zur Gewährleistung einer ordnungsgemäßen Vermittlung der Fachkenntnisse erforderlich ist. Die Ermächtigung ist zu widerrufen, wenn gegen die Bestimmungen dieses Bundesgesetzes oder der dazu erlassenen Verordnungen über die Vermittlung der Fachkenntnisse verstoßen wurde, die Auflagen nicht eingehalten werden, oder wenn die Voraussetzungen für die Ermächtigung nicht mehr vorliegen.
 (3) Zur Vermittlung der Fachkenntnisse zur Durchführung von Sprengarbeiten sind von der Unterrichtsanstalt oder ermächtigten Einrichtung nur Auszubildende zuzulassen, die eine Bescheinigung der Bundespolizeidirektion oder, außerhalb des örtlichen Wirkungsbereiches der Bundespolizeidirektionen, der Bezirksverwaltungsbehörde über ihre Verläßlichkeit beibringen. Zur Beurteilung der Verläßlichkeit nach diesem Bundesgesetz ist sinngemäß § 6 des Waffengesetzes 1986, BGBl. Nr. 443, heranzuziehen, wobei auch entsprechend schwerwiegende Verwaltungsübertretungen zu berücksichtigen sind.
 (4) Der Nachweis der Fachkenntnisse ist von der zuständigen Behörde zu entziehen, wenn die betreffende Person zur Durchführung der betreffenden Arbeiten geistig oder körperlich nicht mehr geeignet ist. Gleiches gilt, wenn auf Grund besonderer Vorkommnisse, zB eines Fehlverhaltens, das zu einem Unfall geführt hat, eine sichere Durchführung der Arbeiten durch die betreffende Person nicht mehr gewährleistet ist. Der Entzug des Nachweises ist dem Arbeitgeber, dem zuständigen Arbeitsinspektorat sowie jener Unterrichtsanstalt oder Einrichtung, die den Nachweis ausgestellt hat, bekanntzugeben.
@@ -966,7 +965,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (2) Für persönliche Schutzausrüstungen, die in Betrieben verwendet werden, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen und auf die die Gewerbeordnung 1994, BGBl. Nr. 194, nicht anzuwenden ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für öffentliche Wirtschaft und Verkehr getroffen werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12108970","since":"1995-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR12116692","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
@@ -979,7 +978,7 @@ Diese Verpflichtung kann erfüllt werden:
 (2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse gemäß § 74 nachweisen.
 (3) Sicherheitsfachkräfte sind bei Anwendung ihrer Fachkunde weisungsfrei.
 (4) Arbeitgeber sind verpflichtet, den Sicherheitsfachkräften das für die Durchführung ihrer Aufgaben notwendige Hilfspersonal sowie die erforderlichen Räume, Ausstattung und Mittel zur Verfügung zu stellen.
-(5) Bei Inanspruchnahme eines sicherheitstechnischen Zentrums, das über eine aufrechte Feststellung gemäß § 75 Abs. 2 verfügt, entfällt die Verpflichtung der Arbeitgeber zur Beistellung des Hilfspersonals, der Ausstattung und Mittel. Bei Inanspruchnahme externer Sicherheitsfachkräfte oder eines sicherheitstechnischen Zentrums, das über keine Feststellung gemäß § 75 Abs. 2 verfügt, entfällt diese Verpflichtung der Arbeitgeber insoweit, als die externen Sicherheitsfachkräfte oder das Zentrum nachweislich das erforderliche Hilfspersonal, die erforderliche Ausstattung und die erforderlichen Mittel beistellen.
+(5) Bei Inanspruchnahme eines sicherheitstechnischen Zentrums entfällt die Verpflichtung der Arbeitgeber zur Beistellung des Hilfspersonals, der Ausstattung und der Mittel. Bei Inanspruchnahme externer Sicherheitsfachkräfte entfällt diese Verpflichtung der Arbeitgeber insoweit, als die externen Sicherheitsfachkräfte nachweislich das erforderliche Hilfspersonal, die erforderliche Ausstattung und die erforderlichen Mittel beistellen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12108971","since":"1995-06-01"} -->
@@ -993,14 +992,23 @@ Diese Verpflichtung kann erfüllt werden:
 (4) Zur Fachausbildung sind nur Personen zuzulassen, die über ausreichende Grundkenntnisse auf technischem Gebiet und ausreichende betriebliche Erfahrungen verfügen. Personen, die diese Grundkenntnisse nicht durch den erfolgreichen Abschluß einer geeigneten Ausbildung nachweisen, dürfen erst nach erfolgreicher Ablegung einer Aufnahmeprüfung zur Fachausbildung zugelassen werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12108972","since":"1995-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR12116693","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Sicherheitstechnische Zentren**
-§ 75. (1) Ein sicherheitstechnisches Zentrum im Sinne dieses Bundesgesetzes liegt vor, wenn im Zentrum
-- 1. mindestens zwei vollzeitbeschäftigte Sicherheitsfachkräfte beschäftigt werden, die die erforderlichen Fachkenntnisse nachweisen,
-- 2. das erforderliche Fach- und Hilfspersonal beschäftigt wird und
-- 3. die für eine ordnungsgemäße sicherheitstechnische Betreuung erforderlichen Einrichtungen, Geräte und Mittel vorhanden sind.
-(2) Der Bundesminister für Arbeit und Soziales hat auf Antrag des Betreibers eines Zentrums festzustellen, ob die Voraussetzungen gemäß Abs. 1 vorliegen. Bei Wegfall der Voraussetzungen ist diese Feststellung zu widerrufen. Der Bundesminister für Arbeit und Soziales hat jährlich eine Liste jener sicherheitstechnischen Zentren zu erstellen, die über eine aufrechte Feststellung nach dem ersten Satz verfügen, und diese den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer sowie auf Anfrage auch sonstigen Personen zu übermitteln. Diese Liste hat zu enthalten: Bezeichnung des Zentrums, Anschrift, Telefonnummer, Name des Leiters.
+§ 75. (1) Für den Betrieb eines sicherheitstechnischen Zentrums im Sinne dieses Bundesgesetzes müssen folgende Voraussetzungen erfüllt sein:
+- 1. Die sicherheitstechnische Leitung des Zentrums muß einer Sicherheitsfachkraft übertragen sein, die die erforderlichen Fachkenntnisse nachweist und die sicherheitstechnische Betreuung im Ausmaß der wöchentlichen Normalarbeitszeit ausübt.
+- 2. Im Zentrum müssen weitere Sicherheitsfachkräfte beschäftigt werden, die die erforderlichen Fachkenntnisse nachweisen, sodaß gewährleistet ist, daß das Zentrum regelmäßig eine sicherheitstechnische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Sicherheitsfachkräften anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden.
+- 3. Im Zentrum muß das erforderliche Fach- und Hilfspersonal beschäftigt werden.
+- 4. Im Zentrum müssen die für eine ordnungsgemäße sicherheitstechnische Betreuung erforderlichen Einrichtungen, Geräte und Mittel vorhanden sein.
+(2) Der Betreiber eines sicherheitstechnischen Zentrums hat dem Bundesminister für Arbeit, Gesundheit und Soziales zu melden:
+- 1. spätestens vier Wochen vor Aufnahme des Betriebes eines Zentrums: Zeitpunkt der beabsichtigten Inbetriebnahme, Bezeichnung des Zentrums, Name des Leiters, Anschrift und Telefonnummer des Zentrums,
+- 2. nach Aufnahme des Betriebes: allfällige Änderungen der Angaben nach Z 1,
+- 3. die allfällige Beendigung der Tätigkeit des Zentrums.
+(3) Das zuständige Arbeitsinspektorat hat auf Grund der Meldung nach Abs. 2 Z 1 unverzüglich zu überprüfen, ob die Voraussetzungen nach Abs. 1 vorliegen. Ergibt die Überprüfung, daß die Voraussetzungen nach Abs. 1 nicht erfüllt sind, hat das Arbeitsinspektorat den Betreiber schriftlich zur Behebung der Mängel vor Aufnahme des Betriebes des Zentrums aufzufordern. Wird ein sicherheitstechnisches Zentrum betrieben, ohne die Voraussetzungen nach Abs. 1 zu erfüllen, hat das Arbeitsinspektorat Strafanzeige an die zuständige Verwaltungsstrafbehörde zu erstatten. § 9 Abs. 4 und 5 sowie §§ 11 und 13 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27, gelten sinngemäß. Das Arbeitsinspektorat hat den zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer
+- 1. Gelegenheit zu geben, an der Überprüfung teilzunehmen,
+- 2. gegebenenfalls eine Kopie der Aufforderung zur Behebung der Mängel zu übermitteln und
+- 3. mitzuteilen, ob die Voraussetzungen nach Abs. 1 vorliegen oder ob Strafanzeige erstattet wurde.
+(4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jährlich eine Liste der sicherheitstechnischen Zentren zu erstellen und sie den Interessenvertretungen der Arbeitgeber und Arbeitnehmer sowie auf Anfrage auch sonstigen Personen zu übermitteln. Diese Liste hat zu enthalten: Namen der Betreiber, Namen der Leiter, Anschriften, Telefonnummern und Bezeichnung der Zentren. In diese Liste sind alle sicherheitstechnischen Zentren aufzunehmen, bei denen die Prüfung gemäß Abs. 3 ergeben hat, daß sie die Voraussetzungen nach Abs. 1 erfüllen. Erfolgt eine rechtskräftige Bestrafung im Sinne des § 130 Abs. 6 Z 1, so ist das betreffende Zentrum aus der Liste zu streichen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12108973","since":"1995-01-01"} -->
@@ -1026,11 +1034,11 @@ Diese Verpflichtung kann erfüllt werden:
 - 3. die Belegschaftsorgane auf Verlangen beraten.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12113631","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 77","id":"NOR12116694","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Mindesteinsatzzeit der Sicherheitsfachkräfte**
-§ 77. (1) Sicherheitsfachkräfte sind in dem zur Erfüllung ihrer Aufgaben erforderlichen Ausmaß, mindestens aber im Ausmaß der Mindesteinsatzzeit, zu beschäftigen.
-(2) Die Mindesteinsatzzeit richtet sich nach der Anzahl der Arbeitnehmer, die in einer Arbeitsstätte von einem Arbeitgeber beschäftigt werden. Die auf Baustellen und auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte, diesem Bundesgesetz entsprechende sicherheitstechnische Betreuung eingerichtet ist. Teilzeitbeschäftigte Arbeitnehmer sind bei der Berechnung der Anzahl der Arbeitnehmer entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen.
+§ 77. (1) Sicherheitsfachkräfte sind in dem zur Erfüllung ihrer Aufgaben erforderlichen Ausmaß, mindestens aber im Ausmaß der Mindesteinsatzzeit, zu beschäftigen, sofern § 77a nicht anderes bestimmt.
+(2) Die Mindesteinsatzzeit richtet sich nach der Anzahl der Arbeitnehmer, die in einer Arbeitsstätte von einem Arbeitgeber beschäftigt werden. Die auf Baustellen und auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte, diesem Bundesgesetz entsprechende sicherheitstechnische Betreuung eingerichtet ist. Teilzeitbeschäftigte Arbeitnehmer sind bei der Berechnung der Anzahl der Arbeitnehmer entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl richtet sich die Mindesteinsatzzeit nach der vorhersehbaren durchschnittlichen Arbeitnehmerzahl pro Jahr.
 (3) Die Mindesteinsatzzeit beträgt je nach der Anzahl der Arbeitnehmer pro Kalenderjahr:
 Anzahl der Arbeitnehmer: Stunden:
 11 bis 15 ............................................... 13
@@ -1046,7 +1054,7 @@ Anzahl der Arbeitnehmer: Stunden:
 91 bis 100 ............................................... 96
 101 bis 150 ............................................... 126
 (4) Diese Mindesteinsatzzeit erhöht sich bei 151 bis 1 000 Arbeitnehmern für je weitere 50 Arbeitnehmer jeweils um 50 Stunden pro Kalenderjahr. Bei einer Arbeitnehmeranzahl von 1 001 bis 1 100 beträgt die Mindesteinsatzzeit 1 048 Stunden pro Kalenderjahr. Diese Mindesteinsatzzeit erhöht sich für je weitere 100 Arbeitnehmer jeweils um 72 Stunden pro Kalenderjahr.
-(5) Die jährliche Mindesteinsatzzeit ist unter Berücksichtigung der betrieblichen Verhältnisse aufzuteilen, wobei jeder Teil mindestens vier Stunden betragen muß. Bei Arbeitsstätten mit weniger als 51 Arbeitnehmern hat die Aufteilung so zu erfolgen, daß auf jedes Kalenderhalbjahr mindestens ein Viertel der jährlichen Mindesteinsatzzeit entfällt, bei den übrigen Arbeitsstätten in der Weise, daß auf jedes Kalendervierteljahr mindestens ein Achtel der jährlichen Mindesteinsatzzeit entfällt.
+(5) Die jährliche Mindesteinsatzzeit ist unter Berücksichtigung der betrieblichen Verhältnisse aufzuteilen. Jeder Teil muß mindestens vier Stunden betragen. Auf jedes Kalendervierteljahr muß mindestens ein Achtel der jährlichen Mindesteinsatzzeit entfallen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl kann vom letzten Satz abgewichen werden.
 (6) In die Mindesteinsatzzeit darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
 - 1. die Beratung und Unterstützung des Arbeitgebers in Angelegenheiten gemäß § 76 Abs. 3,
 - 2. die Beratung der Arbeitnehmer, der Sicherheitsvertrauenspersonen und der Belegschaftsorgane in Angelegenheiten der Arbeitssicherheit und der menschengerechten Arbeitsgestaltung,
@@ -1058,29 +1066,79 @@ Anzahl der Arbeitnehmer: Stunden:
 - 7. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet der Arbeitssicherheit und der Arbeitsgestaltung und
 - 8. die Koordination der Tätigkeit mehrerer Sicherheitsfachkräfte.
 
-## § 78
-<!-- {"label":"§ 78","id":"NOR12108975","since":"1995-01-01"} -->
+## § 77a
+<!-- {"label":"§ 77a","id":"NOR12116695","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
-**Sicherheitstechnische und arbeitsmedizinische Betreuung von Kleinbetrieben**
-§ 78. (1) Arbeitgeber können selbst einen Teil der Aufgaben der Sicherheitsfachkräfte wahrnehmen, wenn sie
-- 1. regelmäßig weniger als 25 Arbeitnehmer beschäftigen,
-- 2. ausreichende Kenntnisse auf dem Gebiet der Sicherheit und des Gesundheitsschutzes nachweisen und
-- 3. eine externe Sicherheitsfachkraft oder ein sicherheitstechnisches Zentrum im Ausmaß von mindestens der halben Mindesteinsatzzeit nach § 77 Abs. 3 in Anspruch nehmen.
-(2) Arbeitgeber können selbst zur Gänze die Aufgaben der Sicherheitsfachkräfte wahrnehmen, wenn
-- 1. sie regelmäßig weniger als 25 Arbeitnehmer beschäftigen,
-- 2. sie die erforderlichen Fachkenntnisse gemäß § 74 nachweisen, und
-- 3. dies im Hinblick auf die Art der Tätigkeit und die bestehenden Gefahren vertretbar ist.
-(3) Werden in einer Arbeitsstätte regelmäßig sechs bis zehn Arbeitnehmer beschäftigt, so muß nachweislich mindestens zweimal im Kalenderjahr eine gemeinsame Begehung durch eine Sicherheitsfachkraft und einen Arbeitsmediziner erfolgen. Arbeitgeber haben dafür zu sorgen, daß bei dieser Begehung alle Arbeitnehmer anwesend sind, soweit sie nicht durch Urlaub, Krankenstand oder sonstige wichtige persönliche Gründe oder zwingende betriebliche Gründe verhindert sind.
-(4) Für Arbeitsstätten, in denen regelmäßig bis zu fünf Arbeitnehmer beschäftigt werden, haben externe Sicherheitsfachkräfte und Arbeitsmediziner eine gemeinsame Begehung zur Ermittlung und Beurteilung im Sinne des § 4 vorzunehmen und dann unter Berücksichtigung der festgestellten Gefahren festzulegen, in welchen Zeitabständen künftig gemeinsame Begehungen erforderlich sind. Diese Zeitabstände sind in die Sicherheits- und Gesundheitsschutzdokumente aufzunehmen. Sobald sich die der Ermittlung und Beurteilung zugrundeliegenden Gegebenheiten ändern, hat aber jedenfalls eine neuerliche gemeinsame Begehung zu erfolgen.
+**Begehungen in Arbeitsstätten mit bis zu 50 Arbeitnehmern**
+§ 77a. (1) In Arbeitsstätten mit bis zu 50 Arbeitnehmern hat die sicherheitstechnische und arbeitsmedizinische Betreuung in Form von Begehungen durch eine Sicherheitsfachkraft und durch einen Arbeitsmediziner zu erfolgen.
+(2) Regelmäßige Begehungen haben mindestens in den in Z 1 und 2 genannten Zeitabständen sowohl durch eine Sicherheitsfachkraft als auch durch einen Arbeitsmediziner, nach Möglichkeit gemeinsam, zu erfolgen. Diese Begehungen haben sich auf alle Aspekte von Sicherheit und Gesundheitsschutz bei der Arbeit in der Arbeitsstätte, einschließlich aller dazugehöriger Baustellen und auswärtigen Arbeitsstellen, zu beziehen:
+- 1. in Arbeitsstätten mit 1 bis 10 Arbeitnehmern: mindestens einmal in zwei Kalenderjahren,
+- 2. in Arbeitsstätten mit 11 bis 50 Arbeitnehmern: mindestens einmal im Kalenderjahr.
+(3) Darüber hinaus sind weitere Begehungen je nach Erfordernis zu veranlassen. Bezieht sich eine aus Anlaß der in §§ 76 Abs. 3 und 81 Abs. 3 genannten Fälle veranlaßte Begehung auf alle Aspekte von Sicherheit und Gesundheitsschutz, gilt diese als Begehung nach Abs. 2.
+(4) Arbeitgeber haben bei Begehungen nach Abs. 2 und 3 dafür zu sorgen, daß nach Möglichkeit alle Arbeitnehmer anwesend sind, soweit sie nicht durch Urlaub, Krankenstand oder sonstige wichtige persönliche Gründe oder zwingende betriebliche Gründe verhindert sind.
+(5) Für die Ermittlung der Arbeitnehmerzahl ist maßgeblich, wie viele Arbeitnehmer regelmäßig in der Arbeitsstätte beschäftigt werden. Für Arbeitsstätten mit wechselnder Arbeitnehmerzahl gelten die Bestimmungen für Arbeitsstätten mit bis zu 50 Arbeitnehmern auch dann, wenn die vorhersehbare durchschnittliche Arbeitnehmerzahl pro Jahr nicht mehr als 50 Arbeitnehmer beträgt und an nicht mehr als 30 Tagen im Jahr mehr als 75 Arbeitnehmer in der Arbeitsstätte beschäftigt werden. Die Bestimmungen für Arbeitsstätten mit bis zu 50 Arbeitnehmern gelten auch dann, wenn in einer Arbeitsstätte bis zu 53 Arbeitnehmer beschäftigt werden, sofern die Zahlengrenze von 50 Arbeitnehmern nur deshalb überschritten wird, weil in dieser Arbeitsstätte Lehrlinge oder begünstigte Behinderte im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, beschäftigt werden.
+(6) Arbeitnehmer, die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigt werden, sind bei der Ermittlung der Arbeitnehmerzahl jener Arbeitsstätte zuzurechnen, der sie organisatorisch zugehören, im Zweifel dem Unternehmenssitz. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte sicherheitstechnische und arbeitsmedizinische Betreuung nach den §§ 77 und 82 eingerichtet ist.
+(7) Abs. 5 letzter Satz gilt nicht für Arbeitsstätten, die vorwiegend der Ausbildung Jugendlicher oder der Beschäftigung Behinderter dienen, wie Lehrwerkstätten oder geschützte Werkstätten.
+(8) Im Fall des Abs. 5 letzter Satz sind Begehungen im Sinne des Abs. 3 zusätzlich aus dem Erfordernis der spezifischen Aspekte von Sicherheit und Gesundheitsschutz der Lehrlinge oder der begünstigten Behinderten zu veranlassen.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12116696","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+
+**Sicherheitstechnische und arbeitsmedizinische Betreuung**
+**in Arbeitsstätten mit bis zu 50 Arbeitnehmern**
+§ 78. (1) Die sicherheitstechnische Betreuung in Arbeitsstätten mit bis zu 50 Arbeitnehmern kann erfolgen:
+- 1. durch Bestellung von Sicherheitsfachkräften gemäß § 73,
+- 2. durch Inanspruchnahme eines Präventionszentrums des zuständigen Trägers der Unfallversicherung gemäß § 78a, sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt, oder
+- 3. durch den Arbeitgeber selbst nach Maßgabe des § 78b (Unternehmermodell).
+(2) Die arbeitsmedizinische Betreuung in Arbeitsstätten mit bis zu 50 Arbeitnehmern kann erfolgen:
+- 1. durch Bestellung von Arbeitsmedizinern gemäß § 79 oder
+- 2. durch Inanspruchnahme eines Präventionszentrums des zuständigen Trägers der Unfallversicherung gemäß § 78a, sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt.
+(3) Abs. 1 Z 2 und Abs. 2 Z 2 gelten nicht, wenn ein Präventionszentrum die Betreuung gemäß § 78a Abs. 2 letzter Satz ablehnt. Abs. 1 Z 3 gilt nicht, wenn der Arbeitgeber zweimal rechtskräftig gemäß § 130 Abs. 1 lit. 27b bestraft wurde.
+(4) Die Arbeitgeber haben die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, von ihrer Absicht, für eine Arbeitsstätte ein Präventionszentrum in Anspruch zu nehmen oder die sicherheitstechnische Betreuung selbst durchzuführen, zu informieren und mit ihnen darüber zu beraten.
+
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR12116697","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+
+**Präventionszentren der Unfallversicherungsträger**
+§ 78a. (1) Für die sicherheitstechnische und arbeitsmedizinische Betreuung der Arbeitnehmer in Arbeitsstätten mit bis zu 50 Arbeitnehmern hat der zuständige Träger der Unfallversicherung Präventionszentren einzurichten. Diesen Präventionszentren müssen Sicherheitsfachkräfte mit den Fachkenntnissen nach § 74 und Arbeitsmediziner mit der Ausbildung nach § 79 Abs. 2, das erforderliche Fach- und Hilfspersonal und die zur arbeitsmedizinischen und sicherheitstechnischen Betreuung erforderlichen Einrichtungen, Geräte und Mittel zur Verfügung stehen. Der zuständige Träger der Unfallversicherung hat sich dabei vorrangig externer Präventivfachkräfte und sicherheitstechnischer und arbeitsmedizinischer Zentren zu bedienen, die die Betreuungsleistungen in seinem Auftrag zu erbringen haben.
+(2) Die Präventionszentren haben Verlangen der Arbeitgeber auf Begehung und Betreuung unter Berücksichtigung der Dringlichkeit so bald als möglich, bei Gefahr im Verzug unverzüglich, nachzukommen und darüber hinaus nach pflichtgemäßem Ermessen den Arbeitgebern von sich aus die sicherheitstechnische und arbeitsmedizinische Betreuung für Arbeitsstätten mit bis zu 50 Arbeitnehmern anzubieten. Die Präventionszentren können die Betreuung ablehnen, wenn ihnen der Arbeitgeber die erforderlichen Informationen und Unterlagen gemäß § 76 Abs. 2 oder § 82 Abs. 2 nicht zur Verfügung stellt.
+(3) Nimmt der Arbeitgeber ein Präventionszentrum in Anspruch, sind die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, berechtigt, direkt beim zuständigen Unfallversicherungsträger Auskunftserteilung, Beratung und Zusammenarbeit und erforderlichenfalls Begehungen durch ein Präventionszentrum zu verlangen. Die Präventionszentren haben die Quelle solcher Verlangen als vertraulich zu behandeln. Abs. 2 erster Halbsatz gilt sinngemäß.
+(4) Die §§ 76 Abs. 1 bis 3, 81 Abs. 1 bis 3, 84 Abs. 1 und 4, 85 Abs. 1 und § 86 gelten sinngemäß. Weiters gilt § 85 Abs. 3 sinngemäß mit der Maßgabe, daß die Sicherheitsvertrauenspersonen und Belegschaftsorgane auch beizuziehen sind, wenn die Begehungen nicht gemeinsam erfolgen.
+(5) Das Präventionszentrum hat nach jeder Begehung dem Arbeitgeber die Begehungsergebnisse und allfällige Vorschläge zur Verbesserung der Arbeitsbedingungen in bezug auf Sicherheit und Gesundheitsschutz, allenfalls unter Bekanntgabe einer Dringlichkeitsreihung, schriftlich bekanntzugeben. Der Arbeitgeber hat diese Verbesserungsvorschläge sowie sonstige vom Präventionszentrum übermittelte Informationen und Unterlagen den Belegschaftsorganen und den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, sind die Verbesserungsvorschläge des Präventionszentrums sowie allfällige sonstige Informationen und Unterlagen an geeigneter Stelle zur Einsichtnahme durch die Arbeitnehmer aufzulegen. Der Arbeitgeber hat die Verbesserungsvorschläge bei der Festlegung von Maßnahmen nach § 4 Abs. 3 und Abs. 4 zu berücksichtigen.
+(6) Die zuständigen Arbeitsinspektorate und das Bundesministerium für Wissenschaft und Verkehr sind verpflichtet, dem zuständigen Träger der Unfallversicherung für die Erfüllung der durch dieses Bundesgesetz übertragenen Aufgaben mindestens einmal pro Kalenderjahr folgende Daten der von ihnen im jeweiligen Zuständigkeitsbereich erfaßten Arbeitsstätten mit bis zu 50 Arbeitnehmern zu übermitteln:
+- 1. Namen oder sonstige Bezeichnung der Arbeitgeber,
+- 2. Wirtschaftszweigklassifikationen gemäß ÖNACE 1995,
+- 3. Anschriften der Arbeitsstätten.
+(7) Der zuständige Träger der Unfallversicherung ist verpflichtet, dem Bundesministerium für Arbeit, Gesundheit und Soziales und dem Bundesministerium für Wissenschaft und Verkehr mindestens einmal pro Kalenderjahr folgende Daten der von ihm erfaßten Arbeitsstätten mit bis zu 50 Arbeitnehmern, für die ein Präventionszentrum in Anspruch genommen wird, zu übermitteln, soweit diese Arbeitsstätten in deren jeweiligen Zuständigkeitsbereich fallen:
+- 1. Namen oder sonstige Bezeichnung der Arbeitgeber,
+- 2. Wirtschaftszweigklassifikationen gemäß ÖNACE 1995,
+- 3. Anschriften der Arbeitsstätten und
+- 4. Angabe des Datums von Besichtigungen der Arbeitsstätten.
+(8) Des weiteren hat der zuständige Träger der Unfallversicherung dem Bundesministerium für Arbeit, Gesundheit und Soziales und dem Bundesministerium für Wissenschaft und Verkehr unter Berücksichtigung des jeweiligen Zuständigkeitsbereiches einmal jährlich Namen und Anschriften jener externen Präventivfachkräfte und sicherheitstechnischen und arbeitsmedizinischen Zentren, die mit der Durchführung von Betreuungsleistungen gemäß Abs. 1 beauftragt wurden, zu übermitteln.
+
+## § 78b
+<!-- {"label":"§ 78b","id":"NOR12116698","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+
+**Unternehmermodell**
+§ 78b. (1) Arbeitgeber können selbst die Aufgaben der Sicherheitsfachkräfte gemäß § 76 Abs. 1, § 84 Abs. 1 und 3, § 85 Abs. 1 und 2 und § 86 Abs. 1 und 2 wahrnehmen, wenn sie
+- 1. insgesamt nicht mehr als 50 Arbeitnehmer beschäftigen und die erforderlichen Fachkenntnisse gemäß § 74 nachweisen oder
+- 2. insgesamt nicht mehr als 25 Arbeitnehmer beschäftigen und ausreichende Kenntnisse auf dem Gebiet der Sicherheit und des Gesundheitsschutzes für die jeweilige Arbeitsstätte nachweisen.
+(2) Die Kenntnisse im Sinne des Abs. 1 Z 2 müssen
+- 1. insbesondere die Grundsätze auf den Gebieten der Organisation und Methoden des betrieblichen Arbeitnehmerschutzes, der Ergonomie, der Sicherheit von Arbeitssystemen, der gefährlichen Arbeitsstoffe sowie der Ermittlung und Beurteilung von Gefahren umfassen und
+- 2. durch eine Ausbildungseinrichtung, die eine gemäß § 74 Abs. 2 anerkannte Fachausbildung durchführt, bescheinigt sein.
+(3) Voraussetzung für die Bescheinigung nach Abs. 2 Z 2 ist der erfolgreiche Abschluß
+- 1. einer mindestens 72 Unterrichtseinheiten zu je 50 Minuten umfassenden Ausbildung auf den in Abs. 2 genannten Gebieten und
+- 2. von jeweils mindestens 14 Unterrichtseinheiten zu je 50 Minuten umfassenden Weiterbildungen in Abständen von längstens drei Jahren.
+(4) Soweit ein Arbeitgeber über sonstige Ausbildungsnachweise auf den in Abs. 2 Z 1 angeführten Gebieten verfügt, kann der zuständige Träger der Unfallversicherung diese Ausbildungsnachweise als gänzlichen oder teilweisen Ersatz für die Ausbildung nach Abs. 3 anerkennen. In diesem Fall sind die Kenntnisse nach Abs. 2 Z 1 durch eine den Richtlinien des zuständigen Trägers der Unfallversicherung entsprechende Prüfung durch eine Ausbildungseinrichtung nach Abs. 2 Z 2 zu bescheinigen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12113632","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 79","id":"NOR12116699","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Bestellung von Arbeitsmedizinern**
 § 79. (1) Arbeitgeber haben Arbeitsmediziner zu bestellen. Diese Verpflichtung kann erfüllt werden:
 - 1. durch Beschäftigung von geeigneten Ärzten im Rahmen eines Arbeitsverhältnisses (betriebseigene Arbeitsmediziner) oder
 - 2. durch Inanspruchnahme externer Arbeitsmediziner oder
-- 3. durch Inanspruchnahme eines bewilligten arbeitsmedizinischen Zentrums.
+- 3. durch Inanspruchnahme eines arbeitsmedizinischen Zentrums.
 (2) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1984, BGBl. Nr. 373, berechtigt sind und eine vom Bundesminister für Gesundheit und Konsumentenschutz anerkannte arbeitsmedizinische Ausbildung gemäß § 14 des Ärztegesetzes 1984 absolviert haben.
 (3) Die Bestimmungen des Ärztegesetzes bleiben unberührt.
 (4) Arbeitgeber sind verpflichtet, das für die arbeitsmedizinische Betreuung notwendige Fach- und Hilfspersonal zu beschäftigen.
@@ -1089,19 +1147,23 @@ Anzahl der Arbeitnehmer: Stunden:
 (7) Bei Inanspruchnahme eines arbeitsmedizinischen Zentrums entfällt die Verpflichtung der Arbeitgeber zur Beschäftigung von Fach- und Hilfspersonal und zur Bereitstellung der notwendigen Ausstattung und Mittel. Bei Inanspruchnahme externer Arbeitsmediziner entfällt diese Verpflichtung der Arbeitgeber insoweit, als diese Arbeitsmediziner nachweislich das notwendige Fach- und Hilfspersonal und die notwendige Ausstattung und die notwendigen Mittel beistellen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12108977","since":"1995-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR12116700","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Arbeitsmedizinische Zentren**
-§ 80. (1) Der Betrieb eines arbeitsmedizinischen Zentrums bedarf einer Bewilligung durch den Bundesminister für Arbeit und Soziales. Vor Erteilung der Bewilligung sind der Bundesminister für Gesundheit, Sport und Konsumentenschutz, die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer und die österreichische Ärztekammer anzuhören.
-(2) Die Bewilligung ist auf Antrag des Betreibers zu erteilen, wenn
-- 1. die ärztliche Leitung einem Arzt übertragen ist, der über die erforderliche Ausbildung verfügt und die arbeitsmedizinische Betreuung im Ausmaß der wöchentlichen Normalarbeitszeit ausübt,
-- 2. im Zentrum weitere Ärzte beschäftigt werden, die über die erforderliche Ausbildung verfügen, sodaß gewährleistet ist, daß das Zentrum regelmäßig eine arbeitsmedizinische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Ärzten anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden,
-- 3. im Zentrum das erforderliche Fach- und Hilfspersonal beschäftigt wird und
-- 4. im Zentrum die für eine ordnungsgemäße arbeitsmedizinische Betreuung erforderlichen Einrichtungen, Geräte und Mittel vorhanden sind.
-(3) Die Bewilligung kann unter Auflagen und Bedingungen erteilt werden, wenn dies zur Sicherstellung einer ordnungsgemäßen arbeitsmedizinischen Betreuung erforderlich ist. Die Bewilligung kann auf die arbeitsmedizinische Betreuung von Arbeitsstätten bestimmter Art eingeschränkt werden, wenn dies auf Grund der vorhandenen Personalausstattung, Einrichtungen, Geräte und Mittel geboten erscheint.
-(4) Die Bewilligung ist zu befristen, wenn im Zeitpunkt der Bewilligung noch nicht ausreichend beurteilt werden kann, ob zusätzliche Auflagen und Bedingungen zur Sicherstellung einer ordnungsgemäßen arbeitsmedizinischen Betreuung erforderlich sind (befristeter Probebetrieb). Wird vor Ablauf der Befristung ein Antrag auf unbefristete Bewilligung gestellt, ist eine neuerliche Befristung dieser Bewilligung nicht zulässig.
-(5) Die Bewilligung ist zu widerrufen, wenn die Voraussetzungen nach Abs. 2 nicht mehr vorliegen oder die vorgeschriebenen Auflagen nicht eingehalten werden.
-(6) Der Bundesminister für Arbeit und Soziales hat jährlich eine Liste der arbeitsmedizinischen Zentren mit aufrechter Bewilligung zu erstellen und den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer sowie auf Anfrage auch sonstigen Personen zu übermitteln. Diese Liste hat zu enthalten: Bezeichnung des Zentrums, Anschrift, Telefonnummer, Name des Leiters.
+§ 80. (1) Für den Betrieb eines arbeitsmedizinischen Zentrums im Sinne dieses Bundesgesetzes müssen folgende Voraussetzungen erfüllt sein:
+- 1. Die ärztliche Leitung des Zentrums muß einem Arzt übertragen sein, der über die erforderliche Ausbildung verfügt und die arbeitsmedizinische Betreuung im Ausmaß der wöchentlichen Normalarbeitszeit ausübt.
+- 2. Im Zentrum müssen weitere Ärzte beschäftigt werden, die über die erforderliche Ausbildung verfügen, sodaß gewährleistet ist, daß das Zentrum regelmäßig eine arbeitsmedizinische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Ärzten anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden.
+- 3. Im Zentrum muß das erforderliche Fach- und Hilfspersonal beschäftigt werden.
+- 4. Im Zentrum müssen die für eine ordnungsgemäße arbeitsmedizinische Betreuung erforderlichen Einrichtungen, Geräte und Mittel vorhanden sein.
+(2) Der Betreiber eines arbeitsmedizinischen Zentrums hat dem Bundesminister für Arbeit, Gesundheit und Soziales zu melden:
+- 1. spätestens vier Wochen vor Aufnahme des Betriebes eines Zentrums: Zeitpunkt der beabsichtigten Inbetriebnahme, Bezeichnung des Zentrums, Name des Leiters, Anschrift und Telefonnummer des Zentrums,
+- 2. nach Aufnahme des Betriebes: allfällige Änderungen der Angaben nach Z 1,
+- 3. die allfällige Beendigung der Tätigkeit des Zentrums.
+(3) Das zuständige Arbeitsinspektorat hat auf Grund der Meldung nach Abs. 2 Z 1 unverzüglich zu überprüfen, ob die Voraussetzungen nach Abs. 1 vorliegen. Ergibt die Überprüfung, daß die Voraussetzungen nach Abs. 1 nicht erfüllt sind, hat das Arbeitsinspektorat den Betreiber schriftlich zur Behebung der Mängel vor Aufnahme des Betriebes des Zentrums aufzufordern. Wird ein arbeitsmedizinisches Zentrum betrieben, ohne die Voraussetzungen nach Abs. 1 zu erfüllen, hat das Arbeitsinspektorat Strafanzeige wegen Übertretung im Sinne des § 130 Abs. 6 Z 2 an die zuständige Verwaltungsstrafbehörde zu erstatten. § 9 Abs. 4 und 5 sowie §§ 11 und 13 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27/1993, gelten sinngemäß. Das Arbeitsinspektorat hat den zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sowie der Österreichischen Ärztekammer
+- 1. Gelegenheit zu geben, an der Überprüfung teilzunehmen,
+- 2. gegebenenfalls eine Kopie der Aufforderung zur Behebung der Mängel zu übermitteln und
+- 3. mitzuteilen, ob die Voraussetzungen vorliegen oder ob Strafanzeige erstattet wurde.
+(4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jährlich eine Liste der arbeitsmedizinischen Zentren zu erstellen und sie den Interessenvertretungen der Arbeitgeber und Arbeitnehmer, der Österreichischen Ärztekammer sowie auf Anfrage auch sonstigen Personen zu übermitteln. Diese Liste hat zu enthalten: Namen der Betreiber, Namen der Leiter, Anschriften, Telefonnummern und Bezeichnung der Zentren. In diese Liste sind alle arbeitsmedizinischen Zentren aufzunehmen, die eine Meldung nach Abs. 2 Z 1 erstattet haben und bei denen die Prüfung gemäß Abs. 3 ergeben hat, daß sie die Voraussetzungen nach Abs. 1 erfüllen. Erfolgt eine rechtskräftige Bestrafung im Sinne des § 130 Abs. 6 Z 2, so ist das betreffende Zentrum aus der Liste zu streichen.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12108978","since":"1995-01-01"} -->
@@ -1129,11 +1191,11 @@ Anzahl der Arbeitnehmer: Stunden:
 (5) Arbeitgeber haben dafür zu sorgen, daß alle Arbeitnehmer sich auf Wunsch einer regelmäßigen geeigneten Überwachung der Gesundheit je nach den Gefahren für ihre Sicherheit und Gesundheit am Arbeitsplatz durch die Arbeitsmediziner unterziehen können. Die Regelungen über besondere Eignungs- und Folgeuntersuchungen bleiben unberührt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12113633","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 82","id":"NOR12116701","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Mindesteinsatzzeit der Arbeitsmediziner**
-§ 82. (1) Arbeitsmediziner sind in dem zur Erfüllung ihrer Aufgaben erforderlichen Ausmaß, mindestens aber im Ausmaß der Mindesteinsatzzeit, zu beschäftigen.
-(2) Die Mindesteinsatzzeit richtet sich nach der Anzahl der Arbeitnehmer, die von einem Arbeitgeber in einer Arbeitsstätte beschäftigt werden. Die auf Baustellen und auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte diesem Bundesgesetz entsprechende arbeitsmedizinische Betreuung eingerichtet ist. Teilzeitbeschäftigte Arbeitnehmer sind bei der Berechnung der Anzahl der Arbeitnehmer entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen.
+§ 82. (1) Arbeitsmediziner sind in dem zur Erfüllung ihrer Aufgaben erforderlichen Ausmaß, mindestens aber im Ausmaß der Mindesteinsatzzeit, zu beschäftigen, sofern § 77a nicht anderes bestimmt.
+(2) Die Mindesteinsatzzeit richtet sich nach der Anzahl der Arbeitnehmer, die in einer Arbeitsstätte von einem Arbeitgeber beschäftigt werden. Die auf Baustellen und auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte, diesem Bundesgesetz entsprechende arbeitsmedizinische Betreuung eingerichtet ist. Teilzeitbeschäftigte Arbeitnehmer sind bei der Berechnung der Anzahl der Arbeitnehmer entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl richtet sich die Mindesteinsatzzeit nach der vorhersehbaren durchschnittlichen Arbeitnehmerzahl pro Jahr.
 (3) Die Mindesteinsatzzeit beträgt je nach der Anzahl der Arbeitnehmer pro Kalenderjahr:
 Anzahl der Arbeitnehmer: Stunden:
 11 bis 15 ............................................. 9
@@ -1149,7 +1211,7 @@ Anzahl der Arbeitnehmer: Stunden:
 91 bis 100 ............................................. 64
 101 bis 150 ............................................. 84
 (4) Diese Mindesteinsatzzeit erhöht sich bei 151 bis 1 000 Arbeitnehmern für je weitere 50 Arbeitnehmer jeweils um 33 Stunden pro Kalenderjahr. Bei einer Arbeitnehmeranzahl von 1 001 bis 1 100 beträgt die Mindesteinsatzzeit 711 Stunden pro Kalenderjahr. Diese Mindesteinsatzzeit erhöht sich für je weitere 100 Arbeitnehmer jeweils um 66 Stunden pro Kalenderjahr.
-(5) Die jährliche Mindesteinsatzzeit ist unter Berücksichtigung der betrieblichen Verhältnisse aufzuteilen, wobei jeder Teil mindestens drei Stunden betragen muß. Bei Arbeitsstätten mit weniger als 51 Arbeitnehmern hat die Aufteilung so zu erfolgen, daß auf jedes Kalenderhalbjahr mindestens ein Viertel der jährlichen Mindesteinsatzzeit entfällt, bei den übrigen Arbeitsstätten in der Weise, daß auf jedes Kalendervierteljahr mindestens ein Achtel der jährlichen Mindesteinsatzzeit entfällt.
+(5) Die jährliche Mindesteinsatzzeit ist unter Berücksichtigung der betrieblichen Verhältnisse aufzuteilen. Jeder Teil muß mindestens drei Stunden betragen. Auf jedes Kalendervierteljahr muß mindestens ein Achtel der jährlichen Mindesteinsatzzeit entfallen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl kann vom letzten Satz abgewichen werden.
 (6) In die Mindesteinsatzzeit darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
 - 1. die Beratung und Unterstützung des Arbeitgebers in den Angelegenheiten gemäß § 81 Abs. 3,
 - 2. die Beratung der Arbeitnehmer, der Sicherheitsvertrauenspersonen und der Belegschaftsorgane in Angelegenheiten des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung,
@@ -1164,18 +1226,21 @@ Anzahl der Arbeitnehmer: Stunden:
 - 10. die Koordination der Tätigkeit mehrerer Arbeitsmediziner.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12108980","since":"1995-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR12116702","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Gemeinsame Bestimmungen**
 § 83. (1) Die nachstehenden Bestimmungen gelten für Sicherheitsfachkräfte und Arbeitsmediziner gleichermaßen. Sicherheitsfachkräfte und Arbeitsmediziner werden im folgenden als Präventivfachkräfte bezeichnet.
 (2) Wenn ein Arbeitsschutzausschuß besteht, ist er vor der Bestellung von Präventivfachkräften anzuhören.
-(3) Arbeitgeber haben dem zuständigen Arbeitsinspektorat Namen und Einsatzzeit der Präventivfachkräfte mitzuteilen.
+(3) Arbeitgeber haben dem zuständigen Arbeitsinspektorat zu melden:
+- 1. für Arbeitsstätten mit mehr als 50 Arbeitnehmern: die Namen der Präventivfachkräfte oder die Bezeichnung der in Anspruch genommenen Zentren sowie deren jeweilige Einsatzzeiten,
+- 2. für Arbeitsstätten mit bis zu 50 Arbeitnehmern, sofern nicht ein Präventionszentrum in Anspruch genommen wird: die Namen der Präventivfachkräfte oder die Bezeichnung der in Anspruch genommenen Zentren oder den Namen der natürlichen Person, die das Unternehmermodell gemäß § 78b wahrnimmt,
+- 3. Änderungen der gewählten Betreuungsform, jeden Wechsel der Präventivfachkräfte sowie wesentliche Änderungen der Einsatzzeit.
 (4) Die Bestellung von Präventivfachkräften hat jeweils für eine Arbeitsstätte samt allen dazugehörigen Baustellen und auswärtigen Arbeitsstellen zu erfolgen. Übersteigt die Mindesteinsatzzeit die betriebliche Normalarbeitszeit, sind weitere Präventivfachkräfte in der zur Erfüllung der Mindesteinsatzzeit erforderlichen Anzahl zu bestellen. Wenn die Einsatzzeit die betriebliche Normalarbeitszeit nicht übersteigt, darf sie auf mehrere Präventivfachkräfte aufgeteilt werden, wenn dies aus organisatorischen oder fachlichen Gründen zweckmäßig ist.
 (5) Abweichend von Abs. 4 darf eine gesonderte Bestellung von Präventivfachkräften für Baustellen erfolgen, wenn dies aus organisatorischen oder fachlichen Gründen zweckmäßig ist.
 (6) Abs. 4 und 5 gilt auch bei Inanspruchnahme eines Zentrums. Werden mehrere betriebseigene Sicherheitsfachkräfte bestellt, ist einer von ihnen die Leitung zu übertragen. Gleiches gilt bei Bestellung mehrerer betriebseigener Arbeitsmediziner. Bei Bestellung mehrerer Präventivfachkräfte und bei Inanspruchnahme eines Zentrums neben betriebseigenen oder externen Präventivfachkräften ist für deren Zusammenarbeit und Koordination zu sorgen.
 (7) Betriebseigene Präventivfachkräfte bzw. deren Leitung sind unmittelbar dem Arbeitgeber oder der für die Einhaltung der Arbeitnehmerschutzvorschriften sonst verwaltungsstrafrechtlich verantwortlichen Person zu unterstellen.
 (8) Arbeitgeber haben den betriebseigenen Präventivfachkräften Gelegenheit zu geben, die für ihre Tätigkeit erforderlichen Fachkenntnisse zu erweitern.
-(9) Die Bestellung von Präventivfachkräften enthebt die Arbeitgeber nicht von ihrer Verantwortlichkeit für die Einhaltung der Arbeitnehmerschutzvorschriften. Den Präventivfachkräften kann die Verantwortlichkeit für die Einhaltung von Arbeitnehmerschutzvorschriften nicht rechtswirksam übertragen werden. §§ 15 und 130 Abs. 4 gelten auch für betriebseigene Präventivfachkräfte.
+(9) Weder die Bestellung von Präventivfachkräften noch die Inanspruchnahme eines Präventionszentrums noch die Anwendung des Unternehmermodells gemäß § 78b enthebt die Arbeitgeber von ihrer Verantwortlichkeit für die Einhaltung der Arbeitnehmerschutzvorschriften. Den Präventivfachkräften kann die Verantwortlichkeit für die Einhaltung von Arbeitnehmerschutzvorschriften nicht rechtswirksam übertragen werden. §§ 15 und 130 Abs. 4 gelten auch für betriebseigene Präventivfachkräfte.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12113634","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
@@ -1215,38 +1280,34 @@ Anzahl der Arbeitnehmer: Stunden:
 (4) Wenn kein Arbeitsschutzausschuß besteht, hat der Arbeitgeber im Falle einer Mitteilung nach Abs. 2 gegenüber dem Arbeitsinspektorat binnen vier Wochen zu den Beanstandungen schriftlich Stellung zu nehmen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12108986","since":"1995-01-01"} -->
+<!-- {"label":"§ 89","id":"NOR12116703","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Zentren der Unfallversicherungsträger**
 § 89. (1) Der Bundesminister für Arbeit und Soziales kann durch Verordnung die Allgemeine Unfallversicherungsanstalt beauftragen, sicherheitstechnische Zentren und arbeitsmedizinische Zentren einzurichten und zu betreiben, wenn dies für eine ausreichende sicherheitstechnische und arbeitsmedizinische Betreuung geboten ist.
-(2) Für sicherheitstechnische Zentren gemäß Abs. 1 gilt § 75 Abs. 1. Arbeitsmedizinische Zentren gemäß Abs. 1 müssen die Anforderungen des § 80 Abs. 2 erfüllen.
+(2) Für sicherheitstechnische Zentren gemäß Abs. 1 gilt § 75 Abs. 1. Arbeitsmedizinische Zentren gemäß Abs. 1 müssen die Anforderungen des § 80 Abs. 1 erfüllen.
 (3) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann durch Verordnung die Versicherungsanstalt der österreichischen Eisenbahnen für ihren Zuständigkeitsbereich beauftragen, sicherheitstechnische Zentren oder arbeitsmedizinische Zentren einzurichten und zu betreiben. Abs. 1 und 2 ist sinngemäß anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12108987","since":"1995-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR12116704","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Verordnungen über Präventivdienste**
-§ 90. (1) Der Bundesminister für Arbeit und Soziales hat in Durchführung des 7. Abschnittes durch Verordnung näher zu regeln:
-- 1. die Voraussetzungen für die Anerkennung einer Fachausbildung für Sicherheitsfachkräfte, die Durchführung der Fachausbildung und die Voraussetzungen für die Zulassung zur Fachausbildung, wobei in der Verordnung Übergangsregelungen für die bei Inkrafttreten der Verordnung bereits tätigen Sicherheitsfachkräfte vorzusehen sind,
-- 2. das notwendige Fach- und Hilfspersonal für Sicherheitsfachkräfte und Arbeitsmediziner,
-- 3. die Voraussetzungen für sicherheitstechnische Zentren sowie für die Bewilligung von arbeitsmedizinischen Zentren,
-- 4. die Zusammensetzung des Arbeitsschutzausschusses, wobei sicherzustellen ist, daß die Anzahl der Mitglieder nach § 88 Abs. 3 Z 1 und 2 der Anzahl der Mitglieder nach § 88 Abs. 3 Z 5 und 6 entspricht,
+§ 90. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat in Durchführung des 7. Abschnittes durch Verordnung näher zu regeln:
+- 1. die Voraussetzungen für die Anerkennung einer Fachausbildung für Sicherheitsfachkräfte, die Durchführung der Fachausbildung und die Voraussetzungen für die Zulassung zur Fachausbildung, wobei in der Verordnung Übergangsregelungen für die bei Inkrafttreten der Verordnung bereits tätigen Sicherheitsfachkräfte vorzusehen sind;
+- 2. das notwendige Fach- und Hilfspersonal für Sicherheitsfachkräfte und Arbeitsmediziner;
+- 3. die Voraussetzungen für sicherheitstechnische und arbeitsmedizinische Zentren;
+- 4. die Zusammensetzung des Arbeitsschutzausschusses, wobei sicherzustellen ist, daß die Anzahl der Mitglieder nach § 88 Abs. 3 Z 1 und 2 der Anzahl der Mitglieder nach § 88 Abs. 3 Z 5 und 6 entspricht;
 - 5. die Entsendung von Vertretern in den zentralen Arbeitsschutzausschuß.
-(2) Der Bundesminister für Arbeit und Soziales hat durch Verordnung abweichend von § 77 Abs. 3 und 4 für bestimmte Tätigkeiten, die mit einer besonderen Unfallgefahr verbunden sind, eine höhere Mindesteinsatzzeit der Sicherheitsfachkräfte und für Tätigkeiten, die mit besonders geringen Unfallgefahren verbunden sind, eine geringere Mindesteinsatzzeit festzulegen.
-(3) Der Bundesminister für Arbeit und Soziales hat unter Berücksichtigung der Art der Tätigkeiten und der bestehenden Gefahren durch Verordnung festzulegen,
-- 1. welche Kenntnisse im Sinne des § 78 Abs. 1 Z 2 für eine teilweise Wahrnehmung der Aufgaben der Sicherheitsfachkräfte durch die Arbeitgeber erforderlich sind und
-- 2. in welchen Unternehmenssparten Arbeitgeber selbst zur Gänze die Aufgaben der Sicherheitsfachkräfte gemäß § 78 Abs. 2 wahrnehmen können.
-(4) Der Bundesminister für Arbeit und Soziales hat durch Verordnung abweichend von § 78 Abs. 3 für bestimmte Tätigkeiten, die mit einer besonderen Gefahr für Sicherheit und Gesundheit verbunden sind, ein geringeres Intervall und für Tätigkeiten, die mit besonders geringen Gefahren für Sicherheit und Gesundheit verbunden sind, ein höheres Intervall für die gemeinsame Begehung festzulegen.
-(5) Der Bundesminister für Arbeit und Soziales hat durch Verordnung für bestimmte Tätigkeiten, die mit besonderen Gesundheitsgefahren verbunden sind, sowie für Arbeitsstätten, in denen regelmäßig Nachtarbeit geleistet wird, abweichend von § 82 Abs. 3 und 4 eine höhere Mindesteinsatzzeit der Arbeitsmediziner festzulegen.
-(6) Der Bundesminister für Arbeit und Soziale kann durch Verordnung zulassen, daß die Gesamteinsatzzeit der Präventivfachkräfte abweichend von §§ 77 und 82 auf Sicherheitsfachkräfte und Arbeitsmediziner aufgeteilt wird, wenn die Betreuung durch ein Zentrum erfolgt, das sowohl über eine Feststellung gemäß § 75 Abs. 2 als auch über eine Bewilligung gemäß § 80 verfügt, wenn dies unter Bedachtnahme auf die bestehenden Gefahren für Sicherheit und Gesundheit für eine sachgerechte Betreuung zielführend ist.
+(2) Der Bundesminister für Arbeit, Gesundheit und Soziales hat durch Verordnung abweichend von § 77 Abs. 3 und 4 für Arbeitsstätten, in denen besonders hohe Unfallgefahren bestehen, höhere Mindesteinsatzzeiten der Sicherheitsfachkräfte und für Arbeitsstätten, in denen geringe Unfallgefahren bestehen, niedrigere Mindesteinsatzzeiten festzulegen.
+(3) Der Bundesminister für Arbeit, Gesundheit und Soziales hat durch Verordnung abweichend von § 82 Abs. 3 und 4 für Arbeitsstätten, in denen besonders hohe Gesundheitsgefahren bestehen, und für Arbeitsstätten, in denen regelmäßig Nachtarbeit geleistet wird, höhere Mindesteinsatzzeiten der Arbeitsmediziner festzulegen, sowie für Arbeitsstätten, in denen geringe Gesundheitsgefahren bestehen, sobald gesicherte Erkenntnisse für entsprechend den Gesundheitsgefahren differenzierte Mindesteinsatzzeiten vorliegen, niedrigere Mindesteinsatzzeiten festzulegen.
+(4) Der Bundesminister für Arbeit, Gesundheit und Soziales kann durch Verordnung zulassen, daß die Gesamteinsatzzeit der Präventivfachkräfte abweichend von §§ 77 und 82 auf Sicherheitsfachkräfte und Arbeitsmediziner aufgeteilt wird, wenn dies unter Bedachtnahme auf die bestehenden Gefahren für Sicherheit und Gesundheit für eine sachgerechte Betreuung zielführend ist.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12108988","since":"1995-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR12116705","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **8. Abschnitt**
 **Behörden und Verfahren**
 **Arbeitnehmerschutzbeirat**
-§ 91. (1) Zur Beratung des Bundesministers für Arbeit und Soziales in grundsätzlichen Fragen der Sicherheit und des Gesundheitsschutzes bei der Arbeit ist ein Arbeitnehmerschutzbeirat einzurichten.
+§ 91. (1) Zur Beratung des Bundesministers für Arbeit, Gesundheit und Soziales in grundsätzlichen Fragen der Sicherheit und des Gesundheitsschutzes bei der Arbeit und zu seiner Information über Organisation und Tätigkeit der Präventionszentren der Träger der Unfallversicherung ist ein Arbeitnehmerschutzbeirat einzurichten.
 (2) Dem Arbeitnehmerschutzbeirat gehören neben dem Zentral-Arbeitsinspektor bzw. bei Verhinderung dessen Vertretung an:
 - 1. ein Vertreter des Verkehrs-Arbeitsinspektorates,
 - 2. zwei Vertreter der Bundesarbeitskammer,
@@ -1608,17 +1669,18 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (6) Die bei Inkrafttreten dieses Bundesgesetzes als Sicherheitstechniker im Sinne des § 21 des Arbeitnehmerschutzgesetzes tätigen Personen gelten als Sicherheitsfachkräfte im Sinne dieses Bundesgesetzes, die in der betriebsärztlichen Betreuung im Sinne des § 22 des Arbeitnehmerschutzgesetzes tätigen Ärzte gelten als Arbeitsmediziner im Sinne dieses Bundesgesetzes, ohne daß eine neuerliche Bestellung und Meldung zu erfolgen hat.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12113648","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 116","id":"NOR12116706","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Sonstige Übergangsbestimmungen für Präventivdienste**
 § 116. (1) § 74 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Fachausbildung der Sicherheitsfachkräfte in Kraft.
 (2) § 75 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über sicherheitstechnische Zentren in Kraft.
 (3) Für arbeitsmedizinische Zentren gilt folgendes:
-- 1. Arbeitsmedizinische Zentren, die gemäß § 22c Abs. 2 des Arbeitnehmerschutzgesetzes (ANSchG) ermächtigt wurden, gelten als bewilligte arbeitsmedizinische Zentren im Sinne dieses Bundesgesetzes.
-- 2. Eine gemäß § 22c Abs. 2 ANSchG erteilte Ermächtigung ist vom Bundesminister für Arbeit und Soziales zu widerrufen, wenn der Betreiber des Zentrums nicht binnen 6 Monaten nach Inkrafttreten dieses Bundesgesetzes den Nachweis erbringt, daß die Voraussetzungen gemäß § 80 Abs. 2 erfüllt werden.
-- 3. Nach Inkrafttreten einer Verordnung nach diesem Bundesgesetz über arbeitsmedizinische Zentren sind Ermächtigungen gemäß § 22c Abs. 2 ANSchG und Bewilligungen gemäß § 80 dieses Bundesgesetzes durch den Bundesminister für Arbeit und Soziales zu widerrufen, wenn das Zentrum die in der Verordnung festgelegten sachlichen und personellen Voraussetzungen nicht erfüllt.
+- 1. Arbeitsmedizinische Zentren, die am 1. Jänner 1999 über eine aufrechte Ermächtigung gemäß § 22c Abs. 2 des Arbeitnehmerschutzgesetzes (ANSchG), BGBl. Nr. 234/1972, oder über eine aufrechte Bewilligung gemäß § 80 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 12/1999 verfügen, sind in die Liste der arbeitsmedizinischen Zentren gemäß § 80 Abs. 4 aufzunehmen, sofern nicht Z 2 anzuwenden ist.
+- 2. Beim Bundesministerium für Arbeit, Gesundheit und Soziales am 1. Jänner 1999 anhängige Verwaltungsverfahren nach § 116 Abs. 3 Z 3 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 12/1999 sind einzustellen. Die vom Betreiber vorgelegten Nachweise sind dem zuständigen Arbeitsinspektorat abzutreten und von diesem nach § 80 Abs. 3 zu behandeln.
+- 3. Am 1. Jänner 1999 beim Bundesministerium für Arbeit, Gesundheit und Soziales anhängige Verwaltungsverfahren zur Bewilligung eines arbeitsmedizinischen Zentrums gemäß § 80 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 12/1999 sind einzustellen. Der Antrag samt allfälligen vom Betreiber vorgelegten Nachweisen ist dem zuständigen Arbeitsinspektorat abzutreten und von diesem nach § 80 Abs. 3 zu behandeln.
 (4) § 88 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die den Arbeitsschutzausschuß regelt, in Kraft. Bis zu diesem Zeitpunkt gelten §§ 12 bis 14 der Verordnung BGBl. Nr. 2/1984 als Bundesgesetz mit der Maßgabe, daß jeweils „Betrieb“ durch „Arbeitsstätte“ ersetzt wird und daß jeweils die Sicherheitsfachkräfte an die Stelle der Leiter und des Fachpersonals des sicherheitstechnischen Dienstes und die Arbeitsmediziner an die Stelle des Leiters und des Fachpersonals der betriebsärztlichen Betreuung treten.
-,(5) Bescheide gemäß § 21 Abs. 2 und § 22 Abs. 2 des Arbeitnehmerschutzgesetzes werden mit 1. Jänner 1995 gegenstandslos. Bescheide gemäß § 21 Abs. 6 sowie gemäß § 22c Abs. 4 zweiter Satz, Abs. 5 und Abs. 6 des Arbeitnehmerschutzgesetzes werden mit Inkrafttreten einer Verordnung über Mindesteinsatzzeiten gemäß § 90 Abs. 2 und 5 dieses Bundesgesetzes gegenstandslos.
+(5) Bescheide gemäß § 21 Abs. 2 und § 22 Abs. 2 des Arbeitnehmerschutzgesetzes werden mit 1. Jänner 1995 gegenstandslos. Bescheide gemäß § 21 Abs. 6 sowie gemäß § 22c Abs. 4 zweiter Satz, Abs. 5 und Abs. 6 des Arbeitnehmerschutzgesetzes werden mit Inkrafttreten einer Verordnung über Mindesteinsatzzeiten gemäß § 90 Abs. 2 und 5 dieses Bundesgesetzes gegenstandslos.
+(6) Arbeitgeber, die über Kenntnisse auf dem Gebiet der Sicherheit und des Gesundheitsschutzes für die jeweilige Arbeitsstätte gemäß § 78b Abs. 2 Z 1 verfügen, dürfen das Unternehmermodell gemäß § 78b Abs. 1 Z 2 ohne Nachweis ausreichender Kenntnisse durch eine Bescheinigung gemäß § 78b Abs. 2 Z 2 oder § 78b Abs. 4 bis längstens 31. Dezember 1999 anwenden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12113649","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
@@ -1791,7 +1853,7 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 § 129. In jeder Arbeitsstätte ist ein Abdruck dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen. Diese Auflagepflicht gilt sinngemäß für jene Baustellen, die gemäß § 97 zu melden sind.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12113653","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 130","id":"NOR12116707","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
 **Strafbestimmungen**
 § 130. (1) Eine Verwaltungsübertretung, die mit Geldstrafe von 2 000 S bis 100 000 S, im Wiederholungsfall mit Geldstrafe von 4 000 S bis 200 000 S zu bestrafen ist, begeht, wer als Arbeitgeber entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
@@ -1821,7 +1883,9 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 - 24. die Verpflichtungen betreffend Lärm oder sonstigen Einwirkungen und Belastungen verletzt,
 - 25. die Verpflichtungen betreffend Bildschirmarbeit verletzt,
 - 26. die Verpflichtungen betreffend persönliche Schutzausrüstungen oder Arbeitskleidung verletzt,
-- 27. die Verpflichtung zur Bestellung oder zur Beiziehung von Sicherheitsfachkräften oder von Arbeitsmedizinern verletzt, sie nicht im erforderlichen Ausmaß beschäftigt, ihnen die erforderlichen Informationen und Unterlagen nicht zur Verfügung stellt, oder nicht dafür sorgt, daß sie ihre gesetzlichen Aufgaben erfüllen,
+- 27. die Verpflichtung zur Bestellung oder zur Beiziehung von Sicherheitsfachkräften oder von Arbeitsmedizinern verletzt, sie nicht im erforderlichen Ausmaß beschäftigt, ihnen die erforderlichen Informationen und Unterlagen nicht zur Verfügung stellt, oder nicht dafür sorgt, daß sie ihre gesetzlichen Aufgaben erfüllen, sofern kein Präventionszentrum gemäß § 78 Abs. 1 in Anspruch genommen wurde,
+- 27a. die Verpflichtung zur Anforderung oder zur Beiziehung des von ihm in Anspruch genommenen Präventionszentrums des zuständigen Unfallversicherungsträgers verletzt,
+- 27b. die Aufgaben nach § 84 Abs. 1 und 3 sowie § 85 Abs. 2 nicht ordnungsgemäß wahrnimmt, sofern er als Form der sicherheitstechnischen Betreuung das Unternehmermodell gewählt hat,
 - 28. die Verpflichtung zur Beschäftigung von Fach- und Hilfspersonal für die sicherheitstechnische oder arbeitsmedizinische Betreuung oder die Verpflichtung zur Beistellung der notwendigen Räume, Ausstattung oder Mittel verletzt,
 - 29. die Verpflichtungen betreffend den Arbeitsschutzausschuß oder den zentralen Arbeitsschutzausschuß verletzt,
 - 30. eine Arbeitsstätte errichtet, betreibt oder ändert, ohne daß die erforderliche Arbeitsstättenbewilligung vorliegt,
@@ -1840,9 +1904,9 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 - 1. den nach dem 9. Abschnitt weitergeltenden Bestimmungen zuwiderhandelt, oder
 - 2. die nach dem 9. Abschnitt weitergeltenden bescheidmäßigen Vorschreibungen nicht einhält.
 (6) Eine Verwaltungsübertretung, die mit Geldstrafe von 2 000 S bis 100 000 S, im Wiederholungsfall mit Geldstrafe von 4 000 S bis 200 000 S zu bestrafen ist, begeht, wer
-- 1. ein sicherheitstechnisches Zentrum, das über keinen Feststellungsbescheid gemäß § 75 Abs. 2 verfügt, betreibt, ohne die Voraussetzungen nach § 75 Abs. 1 zu erfüllen,
-- 2. ein arbeitsmedizinisches Zentrum ohne Bewilligung gemäß § 80 betreibt,
-- 3. die Auskunftspflicht nach § 84 Abs. 4 verletzt.
+- 1. ein sicherheitstechnisches Zentrum betreibt, ohne die Voraussetzungen nach § 75 Abs. 1 zu erfüllen,
+- 2. ein arbeitsmedizinisches Zentrum betreibt, ohne die Voraussetzungen nach § 80 Abs. 1 zu erfüllen,
+- 3. die Meldepflichten nach § 75 Abs. 2 oder § 80 Abs. 2 oder die Auskunftspflicht nach § 84 Abs. 4 verletzt.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR12113654","since":"1997-01-11","amended_by":"BGBl. I Nr. 9/1997"} -->
@@ -1866,10 +1930,3 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 - 5. zur Vollziehung des § 63 Abs. 3, soweit er sich auf Bescheinigung über die Verläßlichkeit bezieht, und des § 63 Abs. 5 der Bundesminister für Inneres,
 - 6. soweit es sich um Betriebe oder Tätigkeiten handelt, die der Gewerbeordnung 1994 unterliegen, hat der Bundesminister für Arbeit und Soziales Verordnungen nach den § 39 Abs. 1 und 2 sowie § 72 Abs. 1 Z 5 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen,
 - 7. im übrigen der Bundesminister für Arbeit und Soziales.
-
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12109034","since":"1995-01-01"} -->
-
-**Artikel VI**
-**Beratungsdienste**
-Zur Erfüllung der Verpflichtung der Einführung und regelmäßigen Durchführung arbeitsmedizinischer und sicherheitstechnischer Beratung bietet der Bund für Arbeitsstätten, in denen regelmäßig bis 50 Arbeitnehmer beschäftigt werden, in Zusammenarbeit mit dem zuständigen Unfallversicherungsträger Beratungsdienste an. Hat sich ein Arbeitgeber erfolglos bemüht, diese Dienste in Anspruch zu nehmen, liegt keine Verletzung seiner Verpflichtungen nach Artikel 1 §§ 73, 78 und 79 vor.
