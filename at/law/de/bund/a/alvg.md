@@ -908,7 +908,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40053751","since":"2004-07-15","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40059666","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -987,9 +987,10 @@ Strafbestimmungen
 (76) Die §§ 15 Abs. 1 Z 2 und Abs. 3 Z 4, 22 Abs. 3, 23 Abs. 3, 25 mit Ausnahme des Abs. 2, 33 Abs. 1 und 4, 39a Abs. 1 und 66a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 (77) Die §§ 12 Abs. 3, 21a und 25 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft und gelten für die Beurteilung von Sachverhalten, die sich nach Ablauf des 31. Juli 2004 ereignet haben. Auf Sachverhalte, die sich vor dem 1. August 2004 ereignet haben, sind diese Bestimmungen in der bis zum Ablauf des 31. Juli 2004 geltenden Fassung weiter anzuwenden.
 (78) Die §§ 9, 10, 11, 14 Abs. 4, 17, 26 Abs. 1 Z 1, 40 Abs. 3, 43a Abs. 1, 45, 46 und 71 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. Jänner 2005 in Kraft und gelten für die Beurteilung von Sachverhalten, die sich nach Ablauf des 31. Dezember 2004 ereignet haben. Auf Sachverhalte, die sich vor dem 1. Jänner 2005 ereignet haben, sind diese Bestimmungen in der bis zum Ablauf des 31. Dezember 2004 geltenden Fassung weiter anzuwenden.
+(79) Die §§ 3 Abs. 3, 40 Abs. 2, § 42 Abs. 1 und 2 und 43a Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40044069","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40059669","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1001,7 +1002,7 @@ Strafbestimmungen
 (7) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 (8) Die §§ 6, 27, 28, 40 Abs. 1, 44 Abs. 1 Z 3 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit Ablauf des 31. Dezember 1999 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden. Für die Bemessung des Grundbetrages des Arbeitslosengeldes nach dem Bezug einer Solidaritätsprämie gilt § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997.
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 71/2003)
-(10) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit Ablauf des 31. Dezember 2004 außer Kraft; er ist jedoch auf laufende Fälle weiter anzuwenden.
+(10) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit Ablauf des 31. Dezember 2005 außer Kraft; er ist jedoch auf laufende Fälle weiter anzuwenden.
 (11) Abschnitt 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 31. Dezember 2001 außer Kraft; auf Ansprüche auf Sondernotstandshilfe, die bereits vor dem 1. Jänner 2002 zuerkannt wurden oder Elternteile betreffen, deren Kind vor dem 1. Juli 2000 geboren wurde, sind die §§ 6 und 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 weiter anzuwenden.
 
 ## Art. 7 § 81
