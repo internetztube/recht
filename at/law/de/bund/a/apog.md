@@ -23,6 +23,15 @@ language_status: "official"
 **Arten der öffentlichen Apotheken.**
 Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) sind entweder konzessionierte oder Realapotheken.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12128914","since":"1960-04-16","amended_by":"BGBl. Nr. 86/1960"} -->
+
+**§ 7.**
+**Regelung des Betriebes Arzneitaxe.**
+Insoweit die Bestimmungen dieses Gesetzes nicht bereits Vorschriften über den Betrieb der Apotheken enthalten, hat die Regelung dieses Betriebes im Verordnungswege zu erfolgen.
+Hiezu gehört insbesondere die Erlassung von Vorschriften darüber, welche Artikel in einer Apotheke geführt werden dürfen und welche Artikel vorrätig gehalten werden müssen, ferner die Festsetzung des Maximalpreises für die vorbezeichneten Artikel und deren Verpackung sowie die Bestimmung des Maximalentgeltes für die im Betriebe der Apotheke geleisteten Arbeiten (Arzneitaxe).
+Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe für den Bedarf der öffentlichen Armenversorgung, für den Bedarf von Kranken- und Humanitätsanstalten und Krankenkassen sowie für Personen, deren Armut durch ein behördliches Zeugnis bestätigt ist, Bedacht zu nehmen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12128917","since":"1907-01-10"} -->
 
