@@ -204,7 +204,7 @@ Vorstudien
 (2) Der Nachweis des günstigen Studienerfolges muß spätestens bis zum Ende der Antragsfrist erworben werden, um einen Anspruch auf Studienbeihilfe für das jeweilige Semester zu begründen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12126645","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
+<!-- {"label":"§ 17","id":"NOR12128348","since":"1998-10-01","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 Studienwechsel
 § 17. (1) Ein günstiger Studienerfolg liegt nicht vor, wenn der Studierende
@@ -216,6 +216,7 @@ Studienwechsel
 - 2. Studienwechsel, die durch ein unabwendbares Ereignis ohne Verschulden des Studierenden zwingend herbeigeführt wurden,
 - 3. Studienwechsel, die unmittelbar nach Absolvierung der Reifeprüfung einer höheren Schule erfolgen, wenn für das während des Besuchs der höheren Schule betriebene Studium keine Studienbeihilfe bezogen wurde,
 - 4. die Aufnahme eines Doktoratsstudiums gemäß § 15 Abs. 3.
+(3) Nicht als Studienwechsel im Sinne des § 17 Abs. 1 Z 1 und 2 gilt der Wechsel von der Studienrichtung Medizin zur Studienrichtung Zahnmedizin für Studierende, die die Studienrichtung Medizin vor dem Studienjahr 1998/99 aufgenommen haben und den Studienwechsel spätestens im Sommersemester 2001 vornehmen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12126646","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
@@ -905,7 +906,7 @@ Strafbestimmungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12126663","since":"1997-08-15","amended_by":"BGBl. I Nr. 98/1997"} -->
+<!-- {"label":"§ 75","id":"NOR12128386","since":"1998-10-01","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -923,6 +924,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (12) Für Studierende, die ein Doktoratsstudium spätestens im Wintersemester 1997/98 aufgenommen haben, ist § 15 Abs. 2 in der vor dem 1. August 1997 geltenden Fassung anzuwenden.
 (13) Für bis Ende September 1997 durchgeführte Ferialtätigkeiten ist § 8 Abs. 4 Z 4 in der bisher geltenden Fassung anzuwenden.
 (14) § 49 Abs. 4 ist auf Berufstätigkeiten anzuwenden, die ab dem 1. Oktober 1997 erfolgen.
+(15) Die gesamte Anspruchsdauer gemäß § 18 Abs. 1 verlängert sich durch den Übertritt auf neue Studienpläne gemäß § 80 Abs. 3 UniStG nur insoweit, als sich dies aus der längeren Studiendauer oder der höheren Zahl von Studienabschnitten ergibt.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12125541","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
@@ -942,7 +944,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12127354","since":"1998-06-19","amended_by":"BGBl. I Nr. 77/1998"} -->
+<!-- {"label":"§ 78","id":"NOR12128389","since":"1998-10-01","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -958,3 +960,5 @@ Vollziehung
 (10) Der § 3 Abs. 5, der § 20 Abs. 1, der § 49 Abs. 1 und der § 78 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/1998 treten mit 1. März 1998 in Kraft.
 (11) Der § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/1998 tritt mit 1. September 1998 in Kraft.
 (12) Der § 30 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/1998 tritt mit 1. Jänner 1999 in Kraft.
+(Anm.: Abs. 13 tritt mit 13.1.1999 in Kraft)
+(14) Der § 17 Abs. 3, § 75 Abs. 15 und der § 78 Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. Oktober 1998 in Kraft.
