@@ -49,7 +49,7 @@ Geltungsbereich
 (2) Aus Anlaß der mit dem Inkrafttreten dieses Bundesgesetzes eintretenden Arbeitszeitverkürzung darf das Entgelt der betroffenen Arbeitnehmer nicht gekürzt werden (Lohnausgleich). Ein nach Stunden bemessenes Entgelt ist dabei in dem gleichen Verhältnis zu erhöhen, in dem die Arbeitszeit verkürzt wird. Akkord-, Stück- und Gedinglöhne sowie auf Grund anderer Leistungslohnarten festgelegte Löhne sind entsprechend zu berichtigen. Durch Kollektivvertrag kann eine andere Regelung des Lohnausgleiches vereinbart werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12095919","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 4","id":"NOR12112120","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
 
 Andere Verteilung der Normalarbeitszeit
 § 4. (1) Die nach § 3 zulässige wöchentliche Normalarbeitszeit kann nach Maßgabe der folgenden Absätze abweichend von der nach § 3 Abs. 1 zulässigen tägliche Normalarbeitszeit verteilt werden.
@@ -60,8 +60,8 @@ Andere Verteilung der Normalarbeitszeit
 (5) Die Wochenarbeitszeit des Personals von Verkaufsstellen im Sinne des Ladenschlußgesetzes, BGBl. Nr. 156/1958, und sonstiger Arbeitnehmer des Handels kann in den einzelnen Wochen eines Durchrechnungszeitraumes von vier Wochen bis zu 44 Stunden ausgedehnt werden, wenn innerhalb dieses Zeitraumes die durchschnittliche Wochenarbeitszeit die nach § 3 zulässige Dauer bzw. die durch Kollektivvertrag festgelegte Normalarbeitszeit nicht überschreitet. Eine Verlängerung des Durchrechnungszeitraumes von vier Wochen kann durch Kollektivvertrag zugelassen werden. Der Kollektivvertrag kann auch die Betriebsvereinbarung und den Einzeldienstvertrag zur Verlängerung des Durchrechnungszeitraumes ermächtigen.
 (6) Der zur Erreichung der durchschnittlichen Normalarbeitszeit nach Abs. 5 im Durchrechnungszeitraum erforderliche Zeitausgleich ist unter Berücksichtigung der jeweiligen Betriebserfordernisse zusammenhängend zu gewähren. Ein Zeitausgleich von mehr als 4 Stunden kann in zwei Teilen gewährt werden, wobei ein Teil mindestens vier Stunden zu betragen hat.
 (7) Für Lenker und Beifahrer von Kraftfahrzeugen sowie Kutscher gelten, soweit nicht durch Kollektivvertrag etwas anderes bestimmt wird, die Abs. 5 und 6 mit der Maßgabe, daß der Durchrechnungszeitraum nur zwei Wochen beträgt.
-(8) Für Arbeitnehmer, auf welche die Abs. 5 bis 7 keine Anwendung finden, kann durch Kollektivvertrag zugelassen werden, daß die Normalarbeitszeit innerhalb eines mehrwöchigen Zeitraumes so verteilt wird, daß sie im wöchentlichen Durchschnitt die nach § 3 zulässige Dauer nicht überschreitet.
-(9) Im Falle einer anderen Verteilung der Normalarbeitszeit nach Abs. 2, 3a, 4, 5, 7 und 8 darf die tägliche Normalarbeitszeit neun Stunden, im Falle einer anderen Verteilung der Normalarbeitszeit nach Abs. 3 zehn Stunden nicht überschreiten.
+(8) Für Arbeitnehmer, auf welche die Abs. 5 bis 7 keine Anwendung finden, kann durch Kollektivvertrag zugelassen werden, daß die Normalarbeitszeit innerhalb eines mehrwöchigen Zeitraumes so verteilt wird, daß sie im wöchentlichen Durchschnitt die nach § 3 zulässige Dauer nicht überschreitet. Für Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972, kann der Kollektivvertrag den Durchrechnungszeitraum bis auf ein Jahr ausdehnen.
+(9) Im Falle einer anderen Verteilung der Normalarbeitszeit nach Abs. 2, 3a, 4, 5, 7 und 8 darf die tägliche Normalarbeitszeit neun Stunden, im Falle einer anderen Verteilung der Normalarbeitszeit nach Abs. 3 sowie einer anderen Verteilung der Normalarbeitszeit nach Abs. 3a zweiter Satz für Betriebe gemäß § 2 Abs. 2a BUAG zehn Stunden nicht überschreiten.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR12095954","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
