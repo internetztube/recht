@@ -671,7 +671,7 @@ gewährt werden.
 (5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12117004","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 52","id":"NOR40011950","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Leistungen**
 § 52. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
@@ -680,8 +680,8 @@ gewährt werden.
 - 3. aus dem Versicherungsfall der Mutterschaft:
   - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern (§ 76);
   - b) Heilmittel und Heilbehelfe (§ 77);
-  - c) Pflege in einer Krankenanstalt (§ 78);
-  - d) Sonderwochengeld (§ 79).
+  - c) Pflege in einer Krankenanstalt (§ 78).
+(Anm.: lit. d aufgehoben durch BGBl. I Nr. 101/2000)
 (Anm.: lit. e aufgehoben durch BGBl. Nr. 592/1981)
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 612/1987)
 Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft werden auch die notwendigen Reise(Fahrt)- und Transportkosten (§§ 82 und 83) gewährt.
@@ -848,18 +848,16 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 5 gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12095539","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 64","id":"NOR40011954","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Heilmittel**
 § 64. (1) Die Heilmittel umfassen
 - 1. die notwendigen Arzneien und
 - 2. die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken übernommen.
-(3) Für den Bezug eines jeden Heilmittels auf Rechnung der Versicherungsanstalt ist, soweit im folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 42 S (Anm. 1) zu zahlen. Werden mehrere Heilmittel auf einem Rezept verordnet, so sind so oft 42 S zu zahlen, als Heilmittel bezogen werden. An die Stelle des Betrages von 42 S tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1998, der unter Bedachtnahme auf § 108 Abs. 9 des Allgemeinen Sozialversicherungsgesetzes mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung der Versicherungsanstalt zu zahlen.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist, soweit im Folgenden nichts anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 55 S zu zahlen. An die Stelle des Betrages von 55 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung der Versicherungsanstalt zu zahlen.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der Anspruchsberechtigten nach Maßgabe der Richtlinien des Hauptverbandes von der Einhebung der Rezeptgebühr abzusehen oder eine bereits entrichtete Rezeptgebühr rückzuerstatten.
-(___________________
-Anm. 1: gemäß BGBl. Nr. 764/1996 für 1997: 42 S)
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12095540","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -1047,20 +1045,6 @@ für 2001: 203 S)
 
 **Pflege in einer Krankenanstalt**
 § 78. Für die Entbindung ist Pflege in einer Krankenanstalt zu gewähren; die Bestimmungen der §§ 59, 67 und 68 sind hiebei entsprechend anzuwenden.
-
-## § 79
-<!-- {"label":"§ 79","id":"NOR12117805","since":"1999-08-01"} -->
-
-**Sonderwochengeld**
-§ 79. (1) Das Sonderwochengeld beträgt 70 v. H. der Bemessungsgrundlage nach Abs. 3 und wird frühestens mit dem Tag der Entbindung ausbezahlt.
-(2) Im Falle einer Totgeburt gebührt das Sonderwochengeld im Ausmaß von 45 v. H. der Bemessungsgrundlage nach Abs. 3.
-(3) Als Bemessungsgrundlage gilt die Beitragsgrundlage (§ 19) im Monat der Entbindung, für Versicherte gemäß § 1 Abs. 1 Z 17 die Beitragsgrundlage im Monat vor Eintritt des Versicherungsfalles, zuzüglich eines Sechstels dieser Beitragsgrundlage, höchstens jedoch eines Sechstels der Höchstbeitragsgrundlage.
-
-## § 81
-<!-- {"label":"§ 81","id":"NOR12117006","since":"1999-01-01"} -->
-
-**Sonderwochengeld beim Tod der Wöchnerin**
-§ 81. Stirbt eine Wöchnerin bei der Entbindung oder innerhalb von drei Monaten danach, so wird das gebührende Sonderwochengeld an denjenigen gezahlt, der für den Unterhalt des Kindes sorgt.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12095562","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -2224,7 +2208,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 183. § 24b in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 tritt mit 1. Jänner 1997 in Kraft.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR12116125","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 184","id":"NOR40016215","since":"2000-10-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Schlußbestimmungen zu Art. IV des 2. Sozialrechts-Änderungsgesetzes 1996, BGBl. Nr. 764**
 § 184. (1) Es treten in Kraft:
