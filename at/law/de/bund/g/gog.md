@@ -790,6 +790,13 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 (2) Führt das Gericht alle im Antrag genannten Verfahrenshandlungen binnen vier Wochen nach dessen Einlangen durch und verständigt es hievon die Partei, so gilt der Antrag als zurückgezogen, wenn nicht die Partei binnen vierzehn Tagen nach Zustellung der Verständigung erklärt, ihren Antrag aufrechtzuerhalten.
 (3) Die Entscheidung über den Antrag nach Abs. 1 hat der übergeordnete Gerichtshof durch einen Senat von drei Berufsrichtern, von denen einer den Vorsitz zu führen hat, mit besonderer Beschleunigung zu fällen; liegt keine Säumnis des Gerichtes vor, so ist der Antrag abzuweisen. Die Entscheidung ist unanfechtbar.
 
+## § 91a
+<!-- {"label":"§ 91a","id":"NOR40058169","since":"2005-01-01"} -->
+
+Verwendung technischer Einrichtungen zur Wort- und Bildübertragung
+bei der Beweisaufnahme
+§ 91a. Das Gericht kann in zivilgerichtlichen Verfahren nach Maßgabe der technischen Möglichkeiten und unter Berücksichtigung der Verfahrensökonomie statt der Einvernahme durch einen ersuchten Richter eine unmittelbare Beweisaufnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen.
+
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12014802","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
