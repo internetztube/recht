@@ -275,11 +275,13 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 (3) Nach einer gemäß Absatz 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR12006974","since":"1969-07-30","amended_by":"BGBl. Nr. 269/1969"} -->
+<!-- {"label":"Art. 30","id":"NOR12007697","since":"1973-08-10","amended_by":"BGBl. Nr. 391/1973"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
-(3) Die Ernennung der Angestellten der Kanzlei des Präsidenten des Nationalrates steht dem Präsidenten des Nationalrates zu. Ihm kommen auch alle übrigen Befugnisse in Personalangelegenheiten der Angestellten seiner Kanzlei zu; er ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
+(3) Zur Besorgung der parlamentarischen Hilfsdienste und der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommmt.
+(4) Die Ernennung der Angestellten der Parlamentsdirektion steht dem Präsidenten des Nationalrates zu. Ihm kommen auch alle übrigen Befugnisse in Personalangelegenheiten dieser Angestellten zu; er ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
+(5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Angestellte der Parlamentsdirektion zur Dienstleistung zuweisen.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR12002705","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
