@@ -88,28 +88,11 @@ language_status: "official"
 (2) Der Anspruch des Dienstnehmers auf den verhältnismäßigen Anteil des Ernteertrages wird binnen vierzehn Tagen nach Einbringung der Ernte fällig.
 (3) Es kann vereinbart werden, daß dem Dienstnehmer an Stelle des ihm gebührenden Ernteanteiles eine entsprechende Vergütung in Geld zu leisten ist.
 
-## § 15a
-<!-- {"label":"§ 15a","id":"NOR12092548","since":"1946-09-27"} -->
+## § 15
+<!-- {"label":"§ 15","id":"NOR12092518","since":"1977-01-01","amended_by":"BGBl. Nr. 390/1976"} -->
 
-§ 15a. (1) Während des Urlaubes behält der Dienstnehmer den Anspruch auf das Entgelt.
-(2) Der Berechnung des Urlaubsentgeltes nach Abs. (1) ist der Gehalt zugrunde zu legen, der sich aus der für den Dienstnehmer geltenden Normalarbeitszeit ergibt.
-(3) Ist Verpflegung vereinbart und nimmt sie der Dienstnehmer während des Urlaubes nicht in Anspruch, so ist ihm an ihrer Stelle ein Betrag in der Höhe seiner auf die Dauer des Urlaubes entfallenden Geldbezüge zu vergüten.
-(4) Die Bezüge nach Abs. (1) bis (3) sind bei Antritt des Urlaubes für die ganze Urlaubsdauer im voraus zu bezahlen.
-(5) Das Urlaubsentgelt ist der Exekution entzogen, soweit sie nicht Unterhaltsansprüche betrifft.
-
-## § 15b
-<!-- {"label":"§ 15b","id":"NOR12092549","since":"1946-09-27"} -->
-
-§ 15b. Der Dienstnehmer verliert den Anspruch auf Urlaub, wenn er ohne wichtigen Grund vorzeitig austritt oder wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft.
-
-## § 15c
-<!-- {"label":"§ 15c","id":"NOR12092550","since":"1958-06-07"} -->
-
-§ 15c. (1) Der Dienstgeber hat Aufzeichnungen zu führen, aus denen hervorgeht
-  - a) der Zeitpunkt des Dienstantrittes des Dienstnehmers und die Dauer des dem Dienstnehmer zustehenden bezahlten Jahresurlaubes,
-  - b) die Zeit, in der der Dienstnehmer seinen bezahlten Jahresurlaub genommen hat, und
-  - c) das Entgelt, das der Dienstnehmer für die Dauer des bezahlten Jahresurlaubes erhalten hat.
-(2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn die dort verlangten Angaben aus Aufzeichnungen hervorgehen, die der Dienstgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
+**Urlaub**
+§ 15. Dem Dienstnehmer gebührt in jedem Dienstjahr ein ununterbrochener Urlaub, auf den die Vorschriften des Art. I Abschnitt 1 des Bundesgesetzes vom 7. Juli 1976 betreffend die Vereinheitlichung des Urlaubsrechtes und die Einführung einer Pflegefreistellung, BGBl. Nr. 390, anzuwenden sind.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092519","since":"1923-11-01"} -->
