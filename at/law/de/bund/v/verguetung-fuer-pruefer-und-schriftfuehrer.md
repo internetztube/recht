@@ -13,19 +13,19 @@ language_status: "official"
 # Vergütung für Prüfer und Schriftführer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12159594","since":"1999-03-31"} -->
+<!-- {"label":"§ 1","id":"NOR40024839","since":"2002-01-01","amended_by":"BGBl. II Nr. 388/2001"} -->
 
-§ 1. Dem Vorsitzenden der Funkerprüfungskommission gebührt für jeden zur Prüfung angetretenen Kandidaten eine Vergütung von 350 S.
+§ 1. Dem Vorsitzenden der Funkerprüfungskommission gebührt für jeden zur Prüfung angetretenen Kandidaten eine Vergütung von 25,44 Euro.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12159595","since":"1999-03-31"} -->
+<!-- {"label":"§ 2","id":"NOR40024840","since":"2002-01-01","amended_by":"BGBl. II Nr. 388/2001"} -->
 
-§ 2. Dem anderen Mitglied der Funkerprüfungskommission gebührt für jeden zur Prüfung angetretenen Kandidaten eine Vergütung von 500 S.
+§ 2. Dem anderen Mitglied der Funkerprüfungskommission gebührt für jeden zur Prüfung angetretenen Kandidaten eine Vergütung von 36,34 Euro.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12159596","since":"1999-03-31"} -->
+<!-- {"label":"§ 3","id":"NOR40024841","since":"2002-01-01","amended_by":"BGBl. II Nr. 388/2001"} -->
 
-§ 3. Dem Schriftführer gebührt für jeden zur Prüfung angetretenen Kandidaten eine Vergütung von 120 S.
+§ 3. Dem Schriftführer gebührt für jeden zur Prüfung angetretenen Kandidaten eine Vergütung von 8,72 Euro.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12159597","since":"1999-03-31"} -->

@@ -41,21 +41,15 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Amtshandlung jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12159610","since":"1999-04-23"} -->
+<!-- {"label":"§ 6","id":"NOR40024870","since":"2002-01-01","amended_by":"BGBl. II Nr. 388/2001"} -->
 
 § 6. Die Gebühr beträgt
-1. für die Anerkennung eines ausländischen
-Funker-Zeugnisses (§ 8 Abs. 2 FZG) .................. 650 S,
-2. für die Zweitausfertigung eines Funker-Zeugnisses
-oder einer Anerkennung (§ 10 FZG) ................... 200 S,
-3. für die Ablegung der Prüfung (§ 13 FZG) ............. 1 400 S,
-4. für die Ablegung einer Ergänzungsprüfung (§ 15 Abs. 2
-FZG) ................................................ 1 100 S,
-5. für die Ermächtigung zur Ausstellung von
-Ausbildungsbestätigungen (§ 16 FZG) ................. 1 200 S,
-6. für sonstige Amtshandlungen, die im überwiegenden
-Privatinteresse der Partei liegen, soweit nicht eine
-andere Tarifpost angewendet werden kann ............. 150 S.
+- 1. für die Anerkennung eines ausländischen Funker-Zeugnisses (§ 8 Abs. 2 FZG) 47,24 Euro,
+- 2. für die Zweitausfertigung eines Funker-Zeugnisses oder einer Anerkennung (§ 10 FZG) 14,53 Euro,
+- 3. für die Ablegung der Prüfung (§ 13 FZG) 101,74 Euro,
+- 4. für die Ablegung einer Ergänzungsprüfung (§ 15 Abs. 2 FZG) ....................................... 79,94 Euro,
+- 5. für die Ermächtigung zur Ausstellung von Ausbildungsbestätigungen (§ 16 FZG) 87,21 Euro,
+- 6. für sonstige Amtshandlungen, die im überwiegenden Privatinteresse der Partei liegen, soweit nicht eine andere Tarifpost angewendet werden kann 10,90 Euro.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40024871","since":"2001-11-10","amended_by":"BGBl. II Nr. 388/2001"} -->
