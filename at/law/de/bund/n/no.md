@@ -276,6 +276,14 @@ Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von
 (4) Der Ausschluß oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
 (5) Die Versicherer sind verpflichtet, der Notariatskammer unaufgefordert und umgehend jeden Umstand, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, sowie jeden Versicherungsfall, der eine Befriedigung von Schadenersatzforderungen durch den Versicherer ausgelöst hat, zu melden und auf Verlangen der Notariatskammer darüber Auskunft zu erteilen, und zwar bei sonstigem Fortbestand der Deckungspflicht des Versicherers bis zwei Wochen nach der Verständigung.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR40015680","since":"2000-01-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+
+§ 31. (1) Der Notar hat seine Berufstätigkeit in der an seinem Amtssitz eröffneten Kanzlei (§ 18 Abs. 1) auszuüben. Außerhalb dieser Kanzlei darf er eine Berufstätigkeit ausüben, wenn es das Geschäft erfordert oder, in Fällen der Notwendigkeit, besonderen Dringlichkeit oder eines besonderen Vertrauensverhältnisses, von der Partei verlangt wird.
+(2) Die Notariatskammer kann den Notar unter Berücksichtigung des Bedarfes der Bevölkerung verpflichten, außerhalb des Ortes seines Amtssitzes regelmäßig Amtstage abzuhalten.
+(3) Der Notar ist berechtigt, einen im Ausland bestellten Notar auf dessen Ersuchen bei seinen Amtsgeschäften zu unterstützen und sich zu diesem Zweck in das Ausland zu begeben, soweit nicht die Vorschriften des betreffenden Staates entgegenstehen (kollegiale Hilfe). Er hat hiebei die ihm nach österreichischem Recht obliegenden Berufspflichten zu beachten. Ein im Ausland bestellter Notar darf nur auf Ersuchen eines inländischen Notars im Geltungsbereich dieses Gesetzes kollegiale Hilfe leisten; der erste Satz gilt entsprechend. Er hat hiebei die für einen österreichischen Notar geltenden Berufspflichten zu beachten.
+(4) Der Notar hat seine Kanzlei durch ein Amtsschild zu bezeichnen, welches das österreichische Wappen, den Vor- und Zunamen des Notars mit einem Hinweis auf die Eigenschaft als öffentlicher Notar und im Fall einer Notar-Partnerschaft deren Firma zu enthalten hat. Die Namen anderer Personen dürfen auf dem Amtsschild nicht angeführt sein. Es darf aber von der Notariatskammer zugelassene Zusatzbezeichnungen und Bildzeichen enthalten.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40015681","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
