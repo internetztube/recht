@@ -12,6 +12,20 @@ language_status: "official"
 
 # Pauschalvergütung für den verlängerten Dienstplan und einer pauschalierten Aufwandsentschädigung für bestimmte Angehörige des Bundesheeres
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12110028","since":"1995-09-15"} -->
+
+§ 1. Den Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, gebührt eine monatliche Pauschalvergütung für den verlängerten Dienstplan sowie eine pauschalierte Aufwandsentschädigung nach Maßgabe der folgenden Bestimmungen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12110029","since":"1995-09-15"} -->
+
+§ 2. Die Pauschalvergütung für den verlängerten Dienstplan der Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, beträgt monatlich
+- 1. für Offiziere 5,07 vH,
+- 2. für Unteroffiziere 4,14 vH,
+- 3. für Chargen 1,07 vH
+des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nach § 118 Abs. 3 des Gehaltsgesetzes 1956.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12110030","since":"1995-09-01"} -->
 
@@ -19,3 +33,14 @@ language_status: "official"
 - 1. am Grundausbildungslehrgang für die Verwendungsgruppe H 2 oder
 - 2. an der Truppenoffiziersausbildung
 teilnehmen, beträgt monatlich 18,55 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nach § 118 Abs. 3 des Gehaltsgesetzes 1956.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12110031","since":"1995-09-15"} -->
+
+§ 4. Die pauschalierte Aufwandsentschädigung beträgt für Offiziere und Unteroffiziere monatlich 200 S und für Chargen 110 S.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12110032","since":"1995-09-15"} -->
+
+§ 5. (1) § 3 tritt mit 1. September 1995 in Kraft.
+(2) Die Verordnung des Bundesministers für Landesverteidigung über die Festsetzung der Pauschalvergütung für den verlängerten Dienstplan und einer pauschalierten Aufwandsentschädigung für bestimmte Angehörige des Bundesheeres, BGBl. Nr. 24/1975, tritt außer Kraft.
