@@ -265,9 +265,13 @@ Der Bundesminister für Arbeit, Gesundheit und Soziales kann hinsichtlich der pr
 Diese Tätigkeiten sind, sofern sie für eigene Patienten vorgenommen werden, von den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, ausgenommen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40022838","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40031585","since":"2002-06-26"} -->
 
-§ 17. (1) Die selbstständige Ausübung des zahnärztlichen Berufes ist ausschließlich Zahnärzten und Fachärzten für Zahn-, Mund- und Kieferheilkunde vorbehalten. Die selbstständige Ausübung des zahnärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform der eingetragenen Erwerbsgesellschaft zulässig. Tätigkeiten gemäß § 16 Abs. 3 Z 1 und 2 sind auch in zahnärztlichen Gruppenpraxen auf Patienten der jeweiligen Gruppenpraxis beschränkt. Ärzte für Allgemeinmedizin dürfen zahnärztliche Tätigkeiten nur in dringenden Fällen ausüben.
+§ 17. (1) Die selbständige Ausübung des zahnärztlichen Berufes ist ausschließlich
+- 1. Zahnärzten und
+- 2. Fachärzten für Zahn-, Mund- und Kieferheilkunde, die das Studium der gesamten Heilkunde vor dem 1. Jänner 1994 begonnen haben,
+vorbehalten. Die selbstständige Ausübung des
+zahnärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform der eingetragenen Erwerbsgesellschaft zulässig. Tätigkeiten gemäß § 16 Abs. 3 Z 1 und 2 sind auch in zahnärztlichen Gruppenpraxen auf Patienten der jeweiligen Gruppenpraxis beschränkt. Ärzte für Allgemeinmedizin dürfen zahnärztliche Tätigkeiten nur in dringenden Fällen ausüben.
 (2) Die selbständige Ausübung des zahnärztlichen Berufes besteht in der eigenverantwortlichen Ausführung der im § 16 Abs. 1 und 2 umschriebenen Tätigkeiten, gleichgültig, ob solche Tätigkeiten freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt werden.
 (3) Die in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde befindlichen Ärzte (Turnusärzte in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde) sind lediglich zur unselbständigen Ausübung der im § 16 Abs. 1 und 2 umschriebenen Tätigkeiten unter Anleitung und Aufsicht der ausbildenden, zur selbständigen Ausübung zahnärztlicher Tätigkeiten berechtigten Ärzte berechtigt.
 (4) Anderen als den in den Abs. 1 und 3 genannten Personen ist jede Ausübung des zahnärztlichen Berufes verboten.
@@ -2278,9 +2282,9 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 § 206. Auf Turnusärzte, die eine praktische Ausbildung zum Arzt für Allgemeinmedizin vor dem 1. Jänner 1995 begonnen haben, ist § 7 Abs. 4 nicht anzuwenden. Solche Turnusärzte können jedoch einen Teil der praktischen Ausbildung in der Dauer von sechs Monaten in Einrichtungen, die der medizinischen Erstversorgung dienen, insbesondere in Lehrpraxen freiberuflich tätiger Ärzte für Allgemeinmedizin oder in für die Ausbildung zum Arzt für Allgemeinmedizin anerkannten Lehrgruppenpraxen, in für die Ausbildung zum Arzt für Allgemeinmedizin anerkannten Lehrambulatorien, in geeigneten Ambulanzen von als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin anerkannten Krankenanstalten oder in vergleichbaren Einrichtungen absolvieren. Soweit es mit der Erreichung des Ausbildungszieles auf den einzelnen Gebieten vereinbar ist, können weitere sechs Monate in solchen Einrichtungen oder auch in anerkannten Lehrpraxen freiberuflich tätiger Fachärzte oder in für die Ausbildung zum Facharzt anerkannten Lehrambulatorien, die nicht der medizinischen Erstversorgung dienen, absolviert werden. Die anrechenbare Gesamtdauer der in Einrichtungen der medizinischen Erstversorgung, sonstigen Lehrpraxen bzw. Lehrgruppenpraxen oder Lehrambulatorien absolvierten praktischen Ausbildung beträgt insgesamt höchstens zwölf Monate.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40022972","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 207","id":"NOR40031586","since":"2002-06-26","amended_by":"BGBl. I Nr. 91/2002"} -->
 
-§ 207. Auf Turnusärzte, die ihre praktische Ausbildung zum Arzt für Allgemeinmedizin oder Facharzt eines Sonderfaches der Heilkunde vor dem 1. Jänner 1997 begonnen haben und diese vor dem 31. Dezember 2004 beenden, sind die Ausbildungserfordernisse gemäß § 4 Abs. 4 Z 2 und Abs. 5 Z 2 nicht anzuwenden. Dies gilt nicht für Personen, die den ärztlichen Beruf gemäß §§ 4 Abs. 7, 32 und 33 auszuüben beabsichtigen.
+§ 207. Auf Turnusärzte, die ihre praktische Ausbildung zum Arzt für Allgemeinmedizin oder Facharzt eines Sonderfaches der Heilkunde vor dem 1. Jänner 1997 begonnen haben und diese vor dem 31. Dezember 2006 beenden, sind die Ausbildungserfordernisse gemäß § 4 Abs. 4 Z 2 und Abs. 5 Z 2 nicht anzuwenden. Dies gilt nicht für Personen, die den ärztlichen Beruf gemäß §§ 4 Abs. 7, 32 und 33 auszuüben beabsichtigen.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40022973","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -2325,7 +2329,7 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 § 213. Die Bestimmungen des dritten Hauptstückes dieses Bundesgesetzes sind ab dem Inkrafttreten dieses Bundesgesetzes auch auf die zu diesem Zeitpunkt bereits anhängigen Disziplinarverfahren anzuwenden.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40029493","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 214","id":"NOR40031762","since":"2002-06-26","amended_by":"BGBl. I Nr. 91/2002"} -->
 
 § 214. (1) Soweit sich Bestimmungen dieses Bundesgesetzes auf Zahnärzte im Sinne der §§ 18 Abs. 3 oder 19 beziehen, treten diese mit 1. Jänner 1999 in Kraft.
 (2) Durchführungsverordnungen zu diesem Bundesgesetz dürfen bereits vor Inkrafttreten dieses Bundesgesetzes erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
@@ -2340,6 +2344,7 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 (11) Im § 199 Abs. 3 wird die Wortfolge “Geldstrafe bis zu 30 000 S” durch die Wortfolge “Geldstrafe bis zu 2 180 Euro” ersetzt.
 (12) Die Abs. 7 bis 12 sowie weiters § 91 Abs. 5 erster Satz, § 95 Abs. 1, § 109 Abs. 5 erster Satz, § 133 Abs. 1 erster Satz, § 139 Abs. 1 Z 2, § 187 Abs. 3 zweiter Satz, § 192 Abs. 1 letzter Satz, § 197 Abs. 2 und § 199 Abs. 1, 2 und 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle), treten mit 1. Jänner 2002 in Kraft.
 (12) §§ 9, 10, 11, 12, 12a, 13, 13a, 15 Abs. 4, 22 Abs. 3, 24, 25, 28, 32, 33, 35, 35a, 39 Abs. 2 und 3, 118 Abs. 3 Z 8 und § 210 Abs. 6 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. Die zu diesem Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen. § 49 Abs. 1 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+(13) § 214 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2002 tritt mit 1. August 2002 in Kraft.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR40022978","since":"2002-06-01"} -->
