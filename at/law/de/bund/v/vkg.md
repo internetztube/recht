@@ -159,8 +159,14 @@ beginnen.
 § 9. (1) Lehnt der Arbeitgeber der Mutter, Adoptiv- oder Pflegemutter eine Teilzeitbeschäftigung ab und nimmt die Mutter keine Karenz für diese Zeit in Anspruch, so kann der Arbeitnehmer für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes, Karenz in Anspruch nehmen.
 (2) Der Arbeitnehmer hat Beginn und Dauer der Karenz unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40033113","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+**Austritt aus Anlass der Geburt eines Kindes**
+§ 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40022237","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40033114","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
 § 10. (1) Für Bedienstete, die in einem
@@ -203,6 +209,9 @@ RDG.
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn der Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
 - 2. im § 8 Abs. 10 die Verweisung auf die §§ 10 Abs. 3 bis 7, 12 Abs. 2 und 4 und 13 MSchG mit den Änderungen anzuwenden sind, die sich aus den §§ 20 bis 22 MSchG ergeben.
 (15) § 7b Abs. 2 ist auf Richter nicht anzuwenden.
+(16) § 9a ist nicht anzuwenden auf
+- 1. öffentlich-rechtliche Dienstnehmer und
+- 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12104514","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
