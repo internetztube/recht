@@ -33,7 +33,7 @@ Begriffsbestimmungen
 (3) Im übrigen gelten die Begriffsbestimmungen des § 1 Z 8 bis 16 und des § 2 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, in der jeweils geltenden Fassung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12108433","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12114498","since":"1998-04-16","amended_by":"BGBl. II Nr. 121/1998"} -->
 
 Meldung von Bauarbeiten
 § 3. (1) Dem zuständigen Arbeitsinspektorat ist nachweislich Meldung zu erstatten, wenn Bauarbeiten im Sinne dieser Verordnung ausgeführt werden, die voraussichtlich länger als fünf Arbeitstage dauern.
@@ -52,7 +52,7 @@ Meldung von Bauarbeiten
 - 4. Sandstrahlarbeiten gemäß § 126,
 - 5. Arbeiten auf Dächern, bei denen die Absturzhöhe mehr als 5,00 m beträgt,
 in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich länger als fünf Arbeitstage dauern.
-(6) Meldungen nach Abs. 1, 3 und 4 sind spätestens eine Woche vor Arbeitsbeginn zu erstatten. In Katastrophenfällen, bei unaufschiebbaren Arbeiten oder bei kurzfristig zu erledigenden Aufträgen ist die Meldung spätestens am Tage des Arbeitsbeginnes zu erstatten.
+(6) Meldungen nach Abs. 1, 4 und 5 sind spätestens eine Woche vor Arbeitsbeginn zu erstatten. In Katastrophenfällen, bei unaufschiebbaren Arbeiten oder bei kurzfristig zu erledigenden Aufträgen ist die Meldung spätestens am Tage des Arbeitsbeginnes zu erstatten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12108434","since":"1995-01-01"} -->
@@ -402,7 +402,7 @@ Schutz gegen Absturz
 (8) Bei Arbeiten an, über oder in Gewässern ist, sofern Ertrinkungsgefahr besteht, jedem Arbeitnehmer eine geeignete Schwimmweste oder eine gleichwertige Schutzausrüstung zur Verfügung zu stellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12108024","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 31","id":"NOR12114500","since":"1998-04-16","amended_by":"BGBl. II Nr. 121/1998"} -->
 
 **4. ABSCHNITT**
 **Erste-Hilfe-Leistung, sanitäre Vorkehrungen und sonstige Einrichtungen**
@@ -412,7 +412,7 @@ Schutz gegen Absturz
 (3) Eine ausführliche Anleitung zur Ersten-Hilfe-Leistung sowie für länger als 5 Tage dauernde Baustellen Vermerke mit den Namen der gemäß Abs. 5 für die Erste-Hilfe-Leistung ausgebildeten Personen sowie je nach den Erfordernissen Vermerke über Unfallmeldestelle, Krankentransportmittel, Ärzte und Krankenanstalten, müssen in jedem Behälter gemäß Abs. 2 enthalten oder neben diesem angebracht sein.
 (4) Auf Baustellen, auf denen von einem Arbeitgeber mindestens 20 Arbeitnehmer beschäftigt werden, müssen geeignete Einrichtungen für den Transport von Verletzten, wie Tragbahren, Krankentransport- oder Hängematten oder Bergetücher, in ausreichender Zahl bereitgestellt werden. Diese Einrichtungen müssen leicht zugänglich, der Aufbewahrungsort muß dauerhaft und deutlich gekennzeichnet sowie gegen Verunreinigung und Nässe geschützt sein.
 (5) Werden von einem Arbeitgeber auf einer Baustelle mindestens fünf Arbeitnehmer beschäftigt, soll eine Person für die Erste-Hilfe-Leistung nachweislich ausgebildet sein. Werden auf einer Baustelle von einem Arbeitgeber regelmäßig mehr als 19, aber nicht mehr als 29 Arbeitnehmer beschäftigt, müssen mindestens 2 Personen für die Erste-Hilfe-Leistung nachweislich ausgebildet sein. Für je weitere 10 regelmäßig auf der Baustelle beschäftigte Arbeitnehmer muß mindestens eine zusätzliche Person für die Erste-Hilfe-Leistung nachweislich ausgebildet sein.
-(6) Eine Ausbildung in Erster-Hilfe-Leistung gemäß Abs. 5 ist dann als ausreichend anzusehen, wenn sie mindestens 16 Stunden umfaßt und nach den vom Österreichischen Roten Kreuz hiefür ausgearbeiteten Lehrplänen erfolgt oder wenn es sich um eine andere zumindest gleichwertige Ausbildung handelt, wie eine solche im Rahmen der Grundwehrdienstausbildung im Österreichischen Bundesheer. Die Ausbildung in Erster-Hilfe-Leistung ist spätestens nach jeweils zehn Jahren zu wiederholen. Übungen in Erster-Hilfe-Leistung sind in Abständen von längstens fünf Jahren abzuhalten, wobei neue Erkenntnisse auf dem Gebiet der Ersten-Hilfe-Leistung zu berücksichtigen sind.
+(6) Eine Ausbildung in Erster-Hilfe-Leistung gemäß Abs. 5 ist dann als ausreichend anzusehen, wenn sie mindestens 16 Stunden umfaßt und nach den vom Österreichischen Roten Kreuz hiefür ausgearbeiteten Lehrplänen erfolgt oder wenn es sich um eine andere zumindest gleichwertige Ausbildung handelt, wie eine solche im Rahmen des Präsenz- oder Ausbildungsdienstes beim Bundesheer. Die Ausbildung in Erster-Hilfe-Leistung ist spätestens nach jeweils zehn Jahren zu wiederholen. Übungen in Erster-Hilfe-Leistung sind in Abständen von längstens fünf Jahren abzuhalten, wobei neue Erkenntnisse auf dem Gebiet der Ersten-Hilfe-Leistung zu berücksichtigen sind.
 (7) Auf Baustellen mit besonderen Gefahren hat die zuständige Behörde die Bereitstellung entsprechender Einrichtungen für die ärztliche Erstversorgung, wie Elektrokardiographen, Defibrillatoren oder Infusionsgeräte, sowie eine den Erfordernissen entsprechende bestimmte Ausbildung in Erster-Hilfe-Leistung vorzuschreiben. Ferner hat die zuständige Behörde entsprechende Maßnahmen aufzutragen, damit für einen möglichst raschen Transport Verletzter oder Erkrankter und für deren rasche Behandlung Vorsorge getroffen wird.
 (8) Auf Baustellen, auf denen giftige, ätzende oder infektiöse Arbeitsstoffe verwendet werden, muß zur raschen Beseitigung von Verunreinigungen der Haut oder Schleimhaut eine Waschgelegenheit und überdies ein betriebsbereiter Wasseranschluß mit Schlauch und Handbrause vorhanden sein. Beim Verwenden ätzender Arbeitsstoffe müssen ferner auch sofort einsatzbereite Augenduschen oder Augenspülflaschen bereitstehen.
 (9) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als einen Arbeitstag mit Arbeiten mit geringer Unfallgefahr beschäftigt, finden die Abs. 2, 3, 7 und 8 keine Anwendung. Der Arbeitgeber hat jedoch geeignetes Material für die Erstversorgung zur Verfügung zu stellen.
@@ -1962,11 +1962,10 @@ Abweichungen
 § 157. (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12108027","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 158","id":"NOR12114504","since":"1998-04-16","amended_by":"BGBl. II Nr. 121/1998"} -->
 
-Ausnahmen, Abweichungen
-§ 158. (1) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
-(2) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
+**Abweichungen für kurzfristige Bauarbeiten.**
+§ 158. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. Nr. 450/1994)
 (3) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als fünf Tage beschäftigt, finden die §§ 32 bis 41 dieser Verordnung keine Anwendung. Der Arbeitgeber hat jedoch im gebotenem Umfang unter Berücksichtigung der örtlichen Gegebenheiten für notwendige Maßnahmen im Sinn der §§ 32 bis 41 dieser Verordnung zu sorgen.
 
 ## § 159
@@ -1991,10 +1990,10 @@ Auflegen von Vorschriften, Vormerken und Nachweisen
 (5) Anstelle der in Abs. 4 Z 1 genannten Nachweise und Berechnungen können auch die sich aus diesen Berechnungen ergebenden von der fachkundigen Person verfaßten Arbeitsanweisungen auf der Baustelle zur Einsichtnahme aufliegen.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12109977","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 161","id":"NOR12114506","since":"1998-04-16","amended_by":"BGBl. II Nr. 121/1998"} -->
 
-Strafbestimmungen
-§ 161. (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
+**Strafbestimmungen**
+§ 161. Übertretungen dieser Verordnung sind nach § 130 Abs. 5 Z 1 ASchG zu bestrafen.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12108592","since":"1995-01-01"} -->
@@ -2017,7 +2016,8 @@ Strafbestimmungen
 § 163. Gemäß § 33 Abs. 4 ANSchG wird festgestellt, daß die Verordnung vom 10. November 1954, BGBl. Nr. 267, über Vorschriften zum Schutz des Lebens und der Gesundheit von Dienstnehmern bei Ausführung von Bauarbeiten, Bauneben- und Bauhilfsarbeiten, in der Fassung der Verordnung BGBl. Nr. 501/1973 und BGBl. Nr. 39/1974, mit Ablauf des 31. Dezember 1994 außer Kraft tritt.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12108594","since":"1995-01-01"} -->
+<!-- {"label":"§ 164","id":"NOR12114508","since":"1998-04-16","amended_by":"BGBl. II Nr. 121/1998"} -->
 
 Inkrafttreten
-§ 164. Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
+§ 164. (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
+(2) § 157 in der Fassung BGBl. II Nr. 121/1998 tritt mit 1. Mai 1998 in Kraft.
