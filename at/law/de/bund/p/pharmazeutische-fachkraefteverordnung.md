@@ -12,12 +12,189 @@ language_status: "official"
 
 # Pharmazeutische Fachkräfteverordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12129280","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 1. (1) Das pharmazeutische Fachpersonal umfaßt alle in öffentlichen oder in Anstaltsapotheken verwendeten Pharmazeuten.
+(2) Hiezu gehören:
+- 1. Magister der Pharmazie, welche die Berechtigung zur Ausübung der fachlichen Tätigkeit im Apothekenbetriebe nach erfolgter praktischer Ausbildung erlangt haben (vertretungsberechtigte Apotheker);
+- 2. Magister der Pharmazie, welche die zum Antritt der fachlichen Tätigkeit (§ 3 Abs. 2 des Gesetzes RGBl. Nr. 5/1907 und § 1 des Bundesgesetzes BGBl. Nr. 127/1925) im § 5 Abs. 1 geforderte fachliche Ausbildung genießen (Aspiranten);
+- 3. Pharmazeuten, welche die praktische Prüfung für den Apothekerberuf (Tirozinalprüfung oder Vorexamen) abgelegt, aber das pharmazeutische Studium in der Folge nicht vollendet haben (Dispensanten).
+(3) Die Verwendung von Ausländern im Apothekendienste ist grundsätzlich verboten. Ausnahmen können im Einzelfalle nach Anhörung der zuständigen Standesvertretungen und für deren Geltungsbereich vom Bundesministerium für soziale Verwaltung auf bestimmte Zeit bewilligt werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12129281","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 2. (1) Nur pharmazeutischen Fachkräften darf überlassen werden:
+- a) die Anfertigung von Arzneien und Arzneimitteln nach ärztlicher Verschreibung (Rezeptur);
+- b) die Abgabe von Arzneien und Arzneimitteln im Kleinverkehr;
+- c) die Abgabe von an die ärztliche Verschreibung gebundenen Arzneien auf Vorrat (Elaboration);
+- d) die Ergänzung der Vorräte von an die ärztliche Verschreibung gebundenen Arzneien und Arzneimitteln in der Offizin (Defektur).
+(2) Dispensanten und Aspiranten dürfen zu den im Absatz 1, a und e, angeführten Arbeiten nur unter Beaufsichtigung des Inhabers (verantwortlichen Leiters) der Apotheke oder eines vertretungsberechtigten Apothekers (§ 1, Abs. 2 Z 1) zugelassen werden.
+(3) Zur Hilfeleistung bei der Anfertigung von Arzneimitteln auf Vorrat außerhalb der Offizin sowie zur Ergänzung der Vorräte von Arzneimitteln, deren Abgabe an die ärztliche Verschreibung nicht gebunden ist, in der Offizin kann auch das nichtpharmazeutische Hilfspersonal, jedoch nur unter Beaufsichtigung der in Absatz 2 genannten Aufsichtspersonen herangezogen werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12129282","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 3. Bei Ausübung des Dienstes in einer öffentlichen oder Anstaltsapotheke haben der verantwortliche Leiter und die pharmazeutischen Fachkräfte deutlich sichtbar ein Dienstabzeichen zu tragen; das Dienstabzeichen hat aus einem rot-weiß-roten Emailschild in Wappenform mit abgerundeter Unterseite, von etwa 2 1/2 cm Breite und 3 1/2 cm Länge, verziert durch eine verchromte Äskulap-Schlange im weißen Feld und mit der Aufschrift „Apotheker-Dienstabzeichen“ zu bestehen. Das Dienstabzeichen darf anderen als den im ersten Satz genannten Personen nicht überlassen und von solchen Personen nicht getragen werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12129283","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 4. (1) Die vorgeschriebene fachliche Ausbildung (§ 5 Abs. 1) hat in öffentlichen oder Anstaltsapotheken zu erfolgen, die hiezu geeignet sind und unter der Leitung eines zur Ausbildung geeigneten Apothekenleiters stehen.
+(2) In einem Betrieb darf jeweils nur ein Aspirant ausgebildet werden. Die Ausbildung eines zweiten Aspiranten ist jedoch zulässig, wenn ein Aspirant seine Ausbildung unterbrochen hat oder diese verlängert wurde.
+(3) Der Apothekenleiter hat von der beabsichtigten Aufnahme eines Aspiranten 14 Tage vor dessen Eintritt im Wege der zuständigen Landesgeschäftsstelle der Apothekerkammer der Bezirksverwaltungsbehörde mittels des Formblattes Muster A/1 eine Voranmeldung zu erstatten. Die Landesgeschäftsstelle hat binnen einer Woche die Voranmeldung der Bezirksverwaltungsbehörde mit ihrer Äußerung darüber vorzulegen, ob die Apotheke oder der Apothekenleiter zur Ausbildung von Aspiranten geeignet ist. Die Bezirksverwaltungsbehörde hat im Falle der Nichteignung den Apothekenleiter und den Aspiranten binnen einer Woche mit Bescheid zu verständigen, daß sie die Voranmeldung ablehnt.
+(4) Der Apothekenleiter hat die Aufnahme und den Austritt eines Aspiranten binnen drei Tagen mittels des Formblattes Muster A/2 der Pharmazeutischen Gehaltskasse zu melden. Dem Formblatt sind die Geburtsurkunde, die Nachweise über die österreichische Staatsbürgerschaft und die Erlangung des akademischen Grades eines Magisters der Pharmazie anzuschließen. Die Pharmazeutische Gehaltskasse hat je eine Abschrift an die zuständige Bezirksverwaltungsbehörde und die zuständige Landesgeschäftsstelle der Apothekerkammer zu übermitteln. Die Landesgeschäftsstelle hat je eine mit ihrer Bestätigung versehene Abschrift des Formblattes an den Apothekenleiter und den Aspiranten zu übermitteln. Die Bestätigung ist nicht zu erteilen, wenn die vorgeschriebenen Nachweise nicht vorgelegt wurden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12129284","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 5. (1) Die Ausbildungszeit dauert ein Jahr.
+(2) Auf die Ausbildungszeit sind nur Zeiten
+- a) des gesetzlichen bzw. des kollektivvertraglichen Urlaubs und
+- b) von Dienstverhinderungen infolge Krankheit bis zu einer Gesamtdauer von zwei Wochen
+anzurechnen.
+(3) Eine Unterbrechung ist nur in begründeten Fällen zulässig. Eine Unterbrechung, die nicht infolge Präsenzdienstleistung oder Beschäftigungsverbot und Karenzurlaub nach dem Mutterschutzgesetz erfolgt, bedarf der Bewilligung durch das Bundesministerium für soziale Verwaltung. Vor Erteilung der Bewilligung ist die zuständige Landesgeschäftsstelle der Apothekerkammer zu hören.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12129285","since":"1937-01-01","amended_by":"BGBl. Nr. 380/1936"} -->
 
 § 6. (1) Der zur Ausbildung berechtigte Apothekenleiter ist verpflichtet, den Aspiranten in allen Zweigen der fachlichen Tätigkeit auszubilden.
 (2) Während der Ausbildungszeit hat sich der Aspirant der praktischen Ausbildung für den Apothekerberuf ausschließlich zu widmen.
 (3) Aspiranten sind bis zur Beendigung der Ausbildungszeit oder bis zur Ablegung der Wiederholungsprüfung (§ 15) weiter zu beschäftigen. Die vorzeitige Auflösung des Dienstverhältnisses ist nur aus wichtigen Gründen (§§ 25 bis 32 des Angestelltengesetzes, B. G. Bl. Nr. 292/1921) zulässig. Als wichtiger Grund für die vorzeitige Auflösung des Dienstverhältnisses ist insbesondere anzusehen, wenn die Bezirksverwaltungsbehörde nachträglich den Apothekenbetrieb für nicht geeignet zur Ausbildung von Aspiranten erklärt (§ 4, Absätze 1 und 3).
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12129286","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 7. (1) Dem Aspiranten ist von dem zur Ausbildung berechtigten Apothekenleiter über die in der Apotheke zugebrachte Ausbildungszeit ein Zeugnis auszustellen, welches von der zuständigen Landesgeschäftsstelle der Apothekerkammer zu bescheinigen ist.
+(2) Der Bescheinigung des Zeugnisses hat im Falle des Austrittes die ordnungsgemäße Abmeldung (§ 4, Absatz 4) vorauszugehen.
+(3) Wird von der Landesgeschäftsstelle der Apothekerkammer die Bescheinigung verweigert, so hat dies unter Angabe der Gründe spätestens binnen einer Woche nach Einreichung des Zeugnisses zu erfolgen. Die Verweigerung der Bescheinigung durch die Landesgeschäftsstelle der Apothekerkammer kann sowohl vom Aspiranten als auch von dem zur Ausbildung berechtigten Apothekenleiter mittels Berufung angefochten werden, über welche die Bezirksverwaltungsbehörde entscheidet.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12129287","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 8. (1) Die Aspiranten sind von der Österreichischen Apothekerkammer in steter und genauer Evidenz zu führen.
+(2) Das zu führende Evidenzprotokoll hat zu enthalten:
+- a) Vor- und Zuname, Geburtsort und Geburtsdatum des Aspiranten.
+- b) Ort, Jahr und Tag der Erlangung des akademischen Grades eines Magisters der Pharmazie.
+- c) Jahr und Tag der Aufnahme des Aspiranten.
+- d) Name und Anschrift der Apotheke, in welcher die Praxis zurückgelegt wird, sowie den Namen des zur Ausbildung berechtigten Apothekenleiters.
+- e) Ort, Jahr und Tag des Austrittes aus der Apotheke, beziehungsweise der abgelegten praktischen Prüfung für den Apothekerberuf.
+(3) In einer Anmerkungsrubrik sind die Vorlage und Rückmittlung der gemäß § 4, Absatz 4, erforderlichen Urkunden sowie allfällige Unterbrechungen der Ausbildungszeit, der vorzeitige Austritt oder der Wechsel der Apotheke festzuhalten.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12129288","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 9. (1) Der Aspirant der Pharmazie hat unter Vorlage des im § 7 vorgeschriebenen Zeugnisses und unter Erlag der festgesetzten Prüfungstaxe bei der zuständigen Landesgeschäftsstelle der Apothekerkammer um Zulassung zur Ablegung der praktischen Prüfung für den Apothekerberuf spätestens einen Monat vor Ablauf seiner Ausbildungszeit (§ 5) schriftlich anzusuchen. Eine freiwillige Ausdehnung der Vorbereitungszeit ist nicht gestattet. Ebenso ist die Verwendung eines Aspiranten im Betriebe einer Apotheke über das Maß der Vorbereitungszeit, unbeschadet einer durch die Prüfungskommission angeordneten Verlängerung der Ausbildungszeit (§ 15, Absatz 3), hinaus untersagt.
+(2) Das Apothekergremium hat den Aspiranten und den zu seiner Ausbildung berechtigten Apothekenleiter längstens innerhalb einer Woche schriftlich zu verständigen, ob das Ansuchen genehmigt oder abgewiesen wird. Im Falle der Abweisung des Gesuches sind die Abweisungsgründe in der Erledigung anzuführen. Eine abweisende Erledigung der Landesgeschäftsstelle der Apothekerkammer kann sowohl vom Aspiranten als auch von dem zu seiner Ausbildung berechtigten Apothekenleiter mittels Berufung angefochten werden, über die die politische Bezirksbehörde entscheidet.
+(3) Das der Landesgesschäftsstelle der Apothekerkammer kann dem Aspiranten über sein Ansuchen aus besonders berücksichtigungswürdigen Gründen noch vor Ablauf seiner Ausbildungszeit die vorzeitige Ablegung der Prüfung bewilligen; durch diese Bewilligung darf eine Verkürzung der Ausbildungszeit nicht eintreten. Wurde von der Landesgeschäftsstelle der Apothekerkammer die Zulassung zur Prüfung bewilligt, so ist ohne Verzug gleichzeitig mit der dahingehenden Erledigung dem Aspiranten und dem zur Ausbildung berechtigten Apothekenleiter Zeit und Ort der abzuhaltenden Prüfung mitzuteilen. Keinesfalls darf die Prüfung später als 30 Tage nach Vollendung der Ausbildungszeit angesetzt werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12129289","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 10. (1) Die Prüfungskommission besteht aus einem Vertreter der Abteilung der selbständigen Apotheker als Vorsitzenden und aus je einem Vertreter der Abteilung der selbständigen Apotheker und der Abteilung der angestellten Apotheker als Prüfer. Für den Vorsitzenden und die Prüfer ist je ein Stellvertreter zu bestellen.
+(2) Außerdem hat der leitende Sanitätsbeamte des Landes oder der von ihm bestellte Stellvertreter als Regierungsvertreter der Prüfung beizuwohnen. Der Regierungsvertreter hat den ordnungsgemäßen Vorgang der Prüfung zu überwachen.
+(3) Als Ort des praktischen Teiles der Prüfung ist eine öffentliche oder Anstaltsapotheke von der Landesgeschäftsstelle der Apothekerkammer zu bestimmen. Als Ort des mündlichen Teiles der Prüfung kann auch eine andere geeignete Räumlichkeit von der Landesgeschäftsstelle der Apothekerkammer bestimmt werden.
+(4) Die Landesgeschäftsstelle der Apothekerkammer ist berechtigt, einen Aspiranten der Prüfungskommission einer anderen Landesgeschäftsstelle zuzuweisen, falls die zuständige Bezirksverwaltungsbehörde und die zur Prüfung in Aussicht genommene Landesgeschäftsstelle einer solchen Zuweisung zustimmen. In diesem Fall ist das Ansuchen des Aspiranten um Zulassung zur Prüfung (§ 9) der Landesgeschäftsstelle, bei welcher die Prüfung stattfinden soll, zu übermitteln.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12129290","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 11. (1) Die Fachprüfung für den Apothekerberuf umfaßt einen praktischen und einen mündlichen Teil.
+(2) Gegenstand des praktischen Teils der Prüfung bildet die pharmazeutische Technik bei der Rezeptur, Defektur, Elaboration und bei der Warenprüfung sowie die Arzneimittelabgabe.
+(3) Gegenstand des mündlichen Teils der Prüfung bilden
+- a) das Arzneibuch,
+- b) Kenntnisse der Arzneifertigpräparate und Apothekenwaren,
+- c) die Benützung fachwissenschaftlicher Nachschlagwerke,
+- d) die für das Apothekenwesen bedeutsamen Rechtsvorschriften einschließlich des Arbeits- und Sozialrechtes,
+- e) Preisbildung (Taxierung),
+- f) Grundzüge der Betriebswirtschafts- und Steuerlehre.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12129291","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 12. (1) Bei dem praktischen Teil der Prüfung ist folgender Vorgang einzuhalten:
+- a) der Aspirant hat unter Aufsicht eines Mitgliedes der Prüfungskommission nach vorgelegten Rezepten mindestens eine Arznei herzustellen.
+- b) Der Aspirant hat mindestens ein pharmazeutisches Präparat, welches in der vorgeschriebenen Prüfungsdauer hergestellt werden kann, im Laboratorium zuzubereiten. Hiebei ist auch festzustellen, ob der Aspirant mit den Einrichtungen eines Apothekenlaboratoriums vertraut ist und ob er insbesondere die im Arzneibuch angeordneten Verfahren sowie die darin zur Anwendung vorgeschriebenen Apparate, Einrichtungen und Vorrichtungen ordnungsgemäß zu benützen versteht.
+(2) Beim mündlichen Teil der Prüfung ist folgender Vorgang einzuhalten:
+- a) Der Aspirant hat die Kenntnis der im Arzneibuch enthaltenen Bestimmungen nachzuweisen und darzutun, daß er in der Lage ist, sich des Arzneibuches als Nachschlagewerk zu bedienen.
+- b) Der Aspirant hat an Hand vorgelegter Präparate oder Verschreibungen gegebenenfalls unter Benützung fachwissenschaftlicher Literatur, über deren Zusammensetzung und Wirkungsweise unter Berücksichtigung der Nebenwirkungen, Auskunft zu geben.
+- c) Der Aspirant hat die Fähigkeit nachzuweisen, sich fachwissenschaftlicher Werke zu bedienen.
+- d) Bei der Prüfung aus pharmazeutischer Rechtskunde soll insbesondere auf Grundkenntnisse der die Berufsvertretung der Apotheker, die Errichtung und Betriebsführung der Apotheken, das Arzneibuch, die Arzneitaxe, den Arzneimittel-, Gift- und Suchtgiftverkehr, die Berufsausbildung und -ausübung des pharmazeutischen Fachpersonals, die Pharmazeutische Gehaltskasse, das Arbeits- und Sozialrecht betreffenden Rechtsvorschriften Gewicht gelegt werden.
+- e) Vorgelegte Rezepte sind an Hand der Arzneitaxe zu taxieren. Die Kenntnis der Preisbildung von Arzneimitteln und anderen in Apotheken vorrätig gehaltenen Waren ist an Hand der jeweils geltenden Grundsätze nachzuweisen.
+- f) Der Aspirant hat Übersichtskenntnisse über die Grundzüge der Betriebswirtschafts- und Steuerlehre, soweit diese für die ordnungsgemäße Betriebsführung einer Apotheke von Bedeutung sind, nachzuweisen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12129292","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 13. (1) Die praktische Prüfung eines Aspiranten darf in ihrer Gesamtheit nicht mehr als vier Stunden in Anspruch nehmen. Eine Unterbrechung ist zulässig, darf jedoch nicht mehr als eine Stunde betragen.
+(2) Die Gesamtdauer der mündlichen Prüfung eines Aspiranten darf zwei Stunden nicht überschreiten.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12129293","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 14. (1) Über die Prüfung sowie die Wiederholungsprüfung ist eine Verhandlungsschrift zu führen, in welcher festzuhalten ist, aus welchen Gegenständen der Aspirant geprüft wurde und wer für jeden einzelnen Gegenstand der Prüfer war. Überdies sind in der Verhandlungsschrift wichtige Vorkommnisse - wie Unterbrechung der Prüfung und deren Zeitausmaß sowie allfällige Bemerkungen des Regierungsvertreters, deren Aufnahme in die Verhandlungsschrift von diesem verlangt wird - festzuhalten.
+(2) Nach beendeter Prüfung hat jeder einzelne Prüfer unter Namensfertigung das Ergebnis der Prüfung in der Verhandlungsschrift zu bescheinigen. Jeder Prüfer hat seine Beurteilung der Kenntnisse des Aspiranten kurz und ohne Begründung zusammenzufassen in den Worten:
+- a) ausgezeichnet befähigt,
+- b) gut befähigt,
+- c) befähigt oder
+- d) nicht befähigt.
+(3) Die Verhandlungsschrift ist mit einer Gesamtbeurteilung abzuschließen, für die die Mehrheit der von den Prüfern niedergelegten Einzelbeurteilungen maßgebend ist. Bei Stimmengleichheit entscheidet der Vorsitzende. Die Verhandlungsschrift ist vom Vorsitzenden, den Prüfern und vom Regierungsvertreter zu fertigen. Das Ergebnis der Prüfung ist dem Aspiranten durch ein Zeugnis zu bescheinigen (Muster C), welches von der zuständigen Landesgeschäftsstelle der Apothekerkammer auszustellen und von allen Mitgliedern der Prüfungskommission zu fertigen ist.
+(4) Die Verhandlungsschriften über die Fachprüfungen und Wiederholungsprüfungen werden bei der zuständigen Landesgeschäftsstelle der Apothekerkammer verwahrt.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12129294","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 15. (1) Hat der Aspirant aus einem oder mehreren Gegenständen nicht entsprochen, ist die Prüfung aus diesem Gegenstand, sonst aber die gesamte Prüfung, zu wiederholen. In diesen Fällen hat die Prüfungskommission die Ausbildungszeit zu verlängern. Eine solche Verlängerung darf nicht mehr als sechs Monate betragen. Die Prüfungskommission kann bestimmen, daß die dem Aspiranten auferlegte verlängerte Ausbildungszeit bei einem anderen, zur Ausbildung berechtigten Apothekenleiter zuzubringen ist. In diesem Falle hat der Aspirant um die Zulassung zur Wiederholung der Prüfung bei derjenigen Landesgeschäftsstelle der Apothekerkammer, bei der er erstmalig geprüft wurde, anzusuchen. Hinsichtlich derartiger Gesuche haben die Bestimmungen des § 9 sinngemäß Anwendung zu finden.
+(2) Auf Wiederholungsprüfungen haben die Bestimmungen der §§ 12, 13, 14 und 15 sinngemäß Anwendung zu finden.
+(3) Eine zweite Wiederholung ist zulässig.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12129295","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 16. (1) Der Apothekenleiter hat den Dienstantritt und den Austritt eines vertretungsberechtigten Apothekers oder Dispensanten (§ 1 Abs. 2 Z 1 und 3) binnen drei Tagen mittels de Formblattes Muster A/2 bei der Pharmazeutischen Gehaltskasse zu melden. Diese hat binnen einer Woche zwei Abschriften an die Österreichische Apothekerkammer weiterzuleiten.
+(2) Die im § 1, Absatz 2, Z 1 und 3, genannten Personen haben über Verlangen der im Absatz 1 genannten Stellen das Magisterdiplom, das Zeugnis über die Ablegung der praktischen Prüfung für den Apothekerberuf (allenfalls das Zeugnis über die Aspiranten- oder Tirozinalprüfung), ferner die Zeugnisse und Nachweise über ihre Dienstzeiten und den Nachweis der österreichischen Bundesbürgerschaft in Ur- oder beglaubigter Abschrift beizubringen.
+(3) Die Österreichische Apothekerkammer hat die mit ihrer Bestätigung versehenen Abschriften an den Apothekenleiter und nebst den etwa beigebrachten Urkunden (Abs. 2) an den angemeldeten Pharmazeuten zu übermitteln.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12129296","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 17. (1) Die im § 1 Abs. 1 Z 1 und 3 genannten berufstätigen Dienstnehmer sind bei der Österreichischen Apothekerkammer in steter Evidenz zu halten.
+(2) Überdies ist für jede einzelne Apotheke ein besonderes nominelles Verzeichnis der daselbst angestellten Pharmazeuten zu führen.
+(3) Die Bezirksverwaltungsbehörde kann jederzeit in die Evidenzen nach Abs. 1 und 2 Einsicht nehmen oder sich einzelne Evidenzen in Abschrift vorlegen lassen. Derartige Abschriften sind von der Österreichischen Apothekerkammer zu besorgen und zu beglaubigen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12129297","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+
+§ 18. Als fachliche Tätigkeit im Sinne des § 3 des Gesetzes RGBl. Nr. 5/1907 darf unbeschadet einer im Laufe eines Jahres durch Gesetz oder Kollektivvertrag festgesetzten Urlaubszeit oder einer sechs Monate nicht überschreitenden und durch ärztliches Zeugnis nachgewiesenen Erkrankung nur die fortlaufende Dienstleistung in einer öffentlichen oder Anstaltsapotheke angerechnet werden, wobei Teildienstleistungen verhältnismäßig anzurechnen sind.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12129298","since":"1971-07-01"} -->
+
+§ 19. (Anm.: Aufgehoben durch BGBl. Nr. 221/1971.)
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12129299","since":"1971-07-01"} -->
+
+§ 20. (1) (Anm.: Aufgehoben durch BGBl. Nr. 221/1971 Art. I.)
+(2) (Anm.: Aufgehoben durch BGBl. Nr. 221/1971 Art. I.)
+(3) (Anm.: Aufgehoben durch BGBl. Nr. 221/1971 Art. I.)
+(4) (Anm.: Aufgehoben durch BGBl. Nr. 221/1971 Art. I.)
+(5) (Anm.: Aufgehoben durch BGBl. Nr. 221/1971 Art. I.)
+(6) Mit dem Geltungsbeginne dieser Verordnung treten außer Kraft:
+- a) Die Verordnungen des Ministers des Innern vom 17. Juni 1907, R. G. Bl. Nr. 148, vom 5. März 1912, R. G. Bl. Nr. 47, und vom 23. September 1914, R. G. Bl. Nr. 256.
+- b) Die Vollzugsanweisung des deutschösterreichischen Staatsamtes
+für Volksgesundheit vom 18. Februar 1919, St. G. Bl. Nr. 135.
+- c) Die Vollzugsanweisung der Staatsämter für Inneres und Unterricht
+sowie für soziale Verwaltung vom 25. Februar 1920, St. G. Bl. Nr. 90.
+- d) Die Verordnungen des Bundesministeriums für soziale Verwaltung:
+vom 14. September 1921, B. G. Bl. Nr. 514,
+vom 26. Mai 1922, B. G. Bl. Nr. 306,
+vom 8. Dezember 1922, B. G. Bl. Nr. 37 aus 1923,
+vom 19. Jänner 1923, B. G. Bl. Nr. 47,
+vom 28. Juli 1925, B. G. Bl. Nr. 259,
+vom 22. Juni 1926, B. G. Bl. Nr. 158, und
+vom 9. Dezember 1926, B. G. Bl. Nr. 366.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12129300","since":"1937-01-01"} -->
@@ -26,9 +203,43 @@ language_status: "official"
 | (§ 4, Absatz 3.) |
 (Anm.: Muster A/1 wird nicht dargestellt, es wird auf das BGBl. Nr. 380/1936 verwiesen.)
 
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12129301","since":"1971-07-01"} -->
+
+**Muster A 2**
+(Anm.: Muster A 2 wird nicht dargestellt, es wird auf das BGBl. Nr. 221/1971 verwiesen.)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12129302","since":"1971-07-01"} -->
+
+Muster B
+----------
+(Anm.: aufgehoben durch BGBl. Nr. 221/1971)
+
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12129303","since":"1937-01-01"} -->
 
 **Muster C**
 | (§ 14, Absatz 3.) |
 (Anm.: Muster C wird nicht dargestellt, es wird auf das BGBl. Nr. 380/1936 verwiesen.)
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR12129306","since":"1971-07-01"} -->
+
+Muster F
+----------
+(Anm.: aufgehoben durch BGBl. Nr. 221/1971)
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR12129307","since":"1971-07-01"} -->
+
+Muster G
+----------
+(Anm.: aufgehoben durch BGBl. Nr. 221/1971)
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR12129308","since":"1971-07-01"} -->
+
+Muster H
+----------
+(Anm.: aufgehoben durch BGBl. Nr. 221/1971)
