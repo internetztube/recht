@@ -128,11 +128,11 @@ befinden.
 (2) Der § 5 Abs. 2 und die §§ 6 bis 8, 10 bis 14, 15 Abs. 2 und die §§ 17 bis 20 und 23 Eisenbahn- und Kraftfahrzeughaftpflichtgesetz, BGBl. Nr. 48/1959, gelten sinngemäß.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40022136","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40055793","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
 
 **Haftungsgrenzen**
 § 11. (1) Die in diesem Bundesgesetz festgesetzte Haftung ist hinsichtlich jedes schädigenden Vorgangs in folgender Weise begrenzt:
-- 1. hinsichtlich der Tötung oder der Verletzung von Menschen mit einem Kapitalsbetrag von 292 000 Euro oder mit einem Rentenbetrag von jährlich 17 520 Euro für den einzelnen Verletzten; im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis ist die Haftung mit dem Dreifachen dieser Beträge begrenzt;
+- 1. hinsichtlich der Tötung oder der Verletzung von Menschen mit einem Kapitalsbetrag von 800 000 Euro oder mit einem Rentenbetrag von jährlich 48 000 Euro für den einzelnen Verletzten; im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis ist die Haftung mit dem Dreifachen dieser Beträge begrenzt;
 - 2. hinsichtlich der Schäden an Sachen mit einem Betrag von 8 760 000 Euro, auch wenn mehrere Sachen beschädigt worden sind; sind Schäden an Liegenschaften darunter, so erhöht sich dieser Betrag auf 18 250 000 Euro, wobei der Mehrbetrag von 9 490 000 Euro nur für den Ersatz dieser Schäden verwendet werden darf.
 (2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 (3) Unberührt bleiben Vorschriften, nach welchen der in § 10 genannte Haftpflichtige für den verursachten Schaden in weiterem Umfang als nach den Bestimmungen dieses Bundesgesetzes haftet oder nach denen ein anderer zum Schadenersatz verpflichtet ist.
@@ -433,13 +433,13 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (5) Diese Bestimmungen finden auf ein strafbares Verhalten nur insofern Anwendung, als dieses nicht in die gerichtliche Zuständigkeit fällt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40025766","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40055794","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 43. (1) Bestehende Berechtigungen für die Ausübung von Tätigkeiten, für die gemäß § 3 eine Konzession erforderlich ist, gelten als Konzessionen im Sinne dieses Bundesgesetzes; sofern solche Berechtigungen nicht auf bestimmte Leitungswege, auf bestimmte Durchsatzkapazitäten und auf bestimmte Anschlußstellen eingeschränkt sind, gelten sie jedoch nur für jene Leitungswege, Durchsatzkapazitäten und Anschlußstellen von Rohrleitungsanlagen, für die am Tage der Kundmachung dieses Bundesgesetzes Errichtungsbewilligungen vorliegen.
 (2) Bestehende Genehmigungen oder Bewilligungen, die sich ihrem Wesen nach als Genehmigungen zur Errichtung von Rohrleitungsanlagen oder als Betriebsaufnahmebewilligungen im Sinne des § 17 darstellen, gelten als Genehmigungen zur Errichtung oder als Betriebsaufnahmebewilligungen im Sinne dieses Gesetzes.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 151/2001)
-(5) Die Bestimmungen des § 15 finden auf vor Inkrafttreten dieses Bundesgesetzes bestellte Betriebsleiter keine Anwendung.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2004)
 (6) Für die Änderung und Erweiterung solcher Rohrleitungsanlagen, für die eine Genehmigung zur Errichtung und eine Betriebsaufnahmebewilligung vorliegt, ist eine Genehmigung zur Errichtung und Inbetriebnahme erforderlich, soweit die Änderung und Erweiterung über den Rahmen der für die Rohrleitungsanlage oder deren Änderung oder Erweiterung erteilten Genehmigung zur Errichtung und Betriebsaufnahmebewilligung oder einer erteilten Genehmigung zur Errichtung und Inbetriebnahme hinausgehen.
 (7) Für Rohrleitungsanlagen, für die eine Genehmigung zur Errichtung und eine Betriebsaufnahmebewilligung vorliegt, ist
 - 1. § 33 Abs. 1 Z 1 mit der Maßgabe anzuwenden, dass die gänzliche oder teilweise Einstellung des Betriebes der Rohrleitungsanlage zu verfügen ist, wenn eine wesentliche Voraussetzung der Betriebsaufnahmebewilligung nicht mehr vorliegt, und
