@@ -12,6 +12,12 @@ language_status: "official"
 
 # Postsparkassengesetz 1969
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12069408","since":"1983-02-17","amended_by":"BGBl. Nr. 80/1983"} -->
+
+§ 2. (1) Der Bund hat im Namen und auf Rechnung der Österreichischen Postsparkasse durch die Post im Postscheck- und Postsparverkehr Einzahlungen entgegenzunehmen und Auszahlungen zu leisten. Die Bestimmungen über die von der Post für die Österreichische Postsparkasse zu besorgenden Geschäfte sind von der Österreichischen Postsparkasse mit Zustimmung des Bundesministers für Verkehr zu erlassen.
+(2) Für die Leistungen der Post im Sinne des Abs. 1 hat die Österreichische Postsparkasse dem Bund eine angemessene jährliche Vergütung zu entrichten. Die Höhe der Vergütung ist nach den für die Leistungen der Post auflaufenden Kosten zu berechnen und einvernehmlich zwischen dem Bundesminister für Verkehr und der Österreichischen Postsparkasse festzulegen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12069409","since":"1970-01-01"} -->
 
@@ -38,6 +44,17 @@ Das Österreichische Postsparkassenamt
 (3) Der Gouverneur (§ 8 Abs. 2), in seinem Verhinderungsfalle der
 1. bzw. 2. Vizegouverneur, übt gegenüber den Bediensteten des Österreichischen Postsparkassenamtes die Obliegenheiten eines Leiters der Dienstbehörde aus; hinsichtlich der dort verwendeten Vertragsbediensteten des Bundes vertritt er den Bund als Dienstgeber des privaten Rechtes.
 (4) Den Personalaufwand des Österreichischen Postsparkassenamtes hat die Österreichische Postsparkasse dem Bund zu ersetzen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12069414","since":"1983-02-17"} -->
+
+**Leitung der Österreichischen Postsparkasse**
+§ 8. (1) An der Spitze der Österreichischen Postsparkasse steht der Vorstand; ihm obliegt die Leitung der geschäftlichen Gebarung und des gesamten Betriebes. Durch Handlungen des Vorstandes wird die Österreichische Postsparkasse nach außen hin berechtigt und verpflichtet. Im Innenverhältnis ist der Vorstand an die Beschlüsse des Verwaltungsrates (§§ 9 ff) gebunden. Insofern bestimmte Entscheidungen und Verfügungen in diesem Bundesgesetz nicht anderen Organen vorbehalten sind, fallen sie in den Wirkungskreis des Vorstandes.
+(2) Der Vorstand besteht aus dem Gouverneur und zwei Vizegouverneuren.
+(3) Zur Zeichnung für die Österreichische Postsparkasse sind zwei Vorstandsmitglieder gemeinsam berechtigt. Die vom Vorstand zu beschließende Geschäftsordnung hat vorzusehen, unter welchen Voraussetzungen ein Vorstandsmitglied zusammen mit einem anderen Bediensteten für die Postsparkasse verbindlich zeichnet. Zur Vornahme der zum gewöhnlichen Geschäftsbetrieb der Österreichischen Postsparkasse gehörigen Geschäfte sind auf Grund der Geschäftsordnung Bevollmächtigte zu bestellen. Die Geschäftsordnung ist im Postsparkassengebäude durch Aushang allgemein bekanntzumachen.
+(4) Der Staatskommissär (§ 4) und seine Stellvertreter sind zu allen Sitzungen des Vorstandes einzuladen; desgleichen ein Vertreter der Oesterreichischen Nationalbank, der an diesen Sitzungen mit beratender Stimme teilnimmt.
+(5) Die Sitzungen des Vorstandes finden unter dem Vorsitz des Gouverneurs, in seiner Verhinderung unter Vorsitz eines Vizegouverneurs statt. Der Vorstand ist beschlußfähig, wenn mindestens zwei Vorstandsmitglieder anwesend sind. Er faßt seine Beschlüsse mit Mehrheit; bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
+(6) Wenn im Vorstand Angelegenheiten behandelt werden, welche die Mitwirkung der Post erfordern, ist ein Vertreter des Bundesministers für Verkehr einzuladen, der an diesen Sitzungen mit beratender Stimme teilnimmt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12069415","since":"1970-01-01"} -->
@@ -79,6 +96,17 @@ ABSCHNITT III
 Geschäftsbetrieb
 § 14. Im Scheck- und Überweisungsverkehr der Österreichischen Postsparkasse kann für jede physische oder juristische Person oder Personengesellschaft des Handelsrechtes, Behörde oder Anstalt ein Scheckkonto (Postscheckkonto) eröffnet werden.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12069421","since":"1983-02-17","amended_by":"BGBl. Nr. 80/1983"} -->
+
+§ 15. (1) Die Österreichische Postsparkasse hat an ihren Schaltern, ihren Zweigstellen sowie durch die Post Geldbeträge als Spareinlagen auf Postsparbücher zu übernehmen, die eingelegten Gelder zu verzinsen und sie bei Kündigung des Verfügungsberechtigten gegen Vorlage des Postsparbuches zurückzuzahlen.
+(2) Sparer kann jede physische oder juristische Person oder Personengesellschaft des Handelsrechtes werden. Das Postsparbuch lautet auf den Sparer; dieser hat seine Identität nachzuweisen.
+(3) Die Ausstellung des Postsparbuches kann für den Sparer von einer anderen, eine Einlage leistenden Person (Erleger) beantragt werden. Auch der Erleger hat seine Identität nachzuweisen (Abs. 2); er ist solange allein verfügungsberechtigt, als nicht der Sparer unter Vorlage des Postsparbuches und Nachweis seiner Berechtigung sowie seiner Identität das Verfügungsrecht in Anspruch nimmt, welches er sodann ausschließlich besitzt.
+(4) Die Abtretung einer Einlage auf einem Postsparbuch an einen anderen ist der Österreichischen Postsparkasse gegenüber nur wirksam, wenn der Abtretende vor der Österreichischen Postsparkasse oder vor einem Postamt unter Vorlegung seines Postsparbuches eine Abtretungserklärung abgibt und der Abtretungsempfänger gleichzeitig erklärt, die Abtretung anzunehmen.
+(5) Der Verfügungsberechtigte hat den Verlust des Postsparbuches der Österreichischen Postsparkasse unverzüglich anzuzeigen. Diese hat durch Aufgebot öffentlich bekanntzugeben, daß nach Ablauf eines Monates vom Tag der Veröffentlichung das Postsparbuch für nichtig erklärt wird, sofern innerhalb dieser Frist kein Anspruch erhoben wird. Das Aufgebot erfolgt durch Aushang in der Dauer eines Monates bei der Stelle, welche das Postsparbuch ausgestellt hat. Nachdem das Postsparbuch von der Österreichischen Postsparkasse für nichtig erklärt worden ist, kann aus diesem niemand mehr Ansprüche stellen. Der Sparer erhält über sein Guthaben ein neues Postsparbuch.
+(6) Wird innerhalb der Aufgebotsfrist von dritter Seite ein Anspruch geltend gemacht, ist das Aufgebot gegenstandslos. Die Beteiligten sind auf den ordentlichen Rechtsweg zu verweisen.
+(7) Die Österreichische Postsparkasse kann mit Zustimmung des Bundesministers für Verkehr und verstaatlichte Unternehmungen mit ausländischen Postverwaltungen vertraglich vereinbaren, daß Einlagen auf ausländische Postsparbücher und Rückzahlungen aus diesen im Gebiet der Republik Österreich und Einlagen auf österreichische Postsparbücher und Rückzahlungen aus diesen im Ausland erfolgen.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12069423","since":"1970-01-01"} -->
 
@@ -99,6 +127,14 @@ Geschäftsbetrieb
 <!-- {"label":"§ 21","id":"NOR12069427","since":"1970-01-01"} -->
 
 § 21. Zur Deckung ihres Aufwandes ist die Österreichische Postsparkasse berechtigt, ihren Kunden geleistete Dienste und gelieferte Drucksorten in Rechnung zu stellen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12069428","since":"1983-02-17","amended_by":"BGBl. Nr. 80/1983"} -->
+
+§ 22. (1) Die Österreichische Postsparkasse kann die Aufnahme von Geschäftsverbindungen ohne Angabe von Gründen ablehnen.
+(2) Die Österreichische Postsparkasse haftet, ausgenommen im Falle eines vorsätzlichen Verschuldens, weder für die rechtzeitige Buchung von Einzahlungen noch für die rechtzeitige Ausführung von Aufträgen jeder Art, sondern lediglich für die eingezahlten Beträge.
+(3) (Anm.: Aufgehoben durch § 36 Abs. 6, BGBl. Nr. 63/1979.)
+(4) (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 80/1983.)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12069430","since":"1970-01-01"} -->
