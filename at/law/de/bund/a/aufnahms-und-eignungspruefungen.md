@@ -27,7 +27,7 @@ language_status: "official"
 § 2. Die Aufnahms- und Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 19, 21 bis 28, 30 bis 38, 40 bis 44 und 52 bis 54, die körperliche Eignung nach den §§ 14a und 46 bis 50 und die Eignung in künstlerischer Hinsicht nach § 20 festzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12127020","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 4","id":"NOR12128718","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
 
 2. ABSCHNITT
 Eignungsprüfung an den Anstalten der Lehrerbildung und der Erzieherbildung
@@ -35,61 +35,38 @@ Umfang der Eignungsprüfung
 § 4. Die Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik hat zu umfassen:
 - 1. schriftliche Prüfungen,
 - 2. mündliche Prüfungen,
-- 3. praktische Prüfungen.
+- 3. nach Maßgabe des § 5 Abs. 5 eine praktische Prüfung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12127021","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
-
-Prüfungsgebiete der Eignungsprüfung an den Bildungsanstalten
-für Kindergartenpädagogik
-§ 5. (1) Im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik ist eine schriftliche Prüfung abzulegen:
-- 1. in Deutsch,
-- 2. in Mathematik.
-Sofern schriftliche Prüfungen mit „Nicht genügend'' beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen. Darüber hinaus ist eine praktische Prüfung abzulegen.
-(2) Die schriftlichen Prüfungen in Deutsch und Mathematik entfallen, wenn diese Pflichtgegenstände in der 4. Klasse der allgemeinbildenden höheren Schule oder in der I. Leistungsgruppe der Hauptschule zumindest mit „Genügend'' oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut'' beurteilt worden sind.
-(3) Die schriftliche Prüfung in Deutsch besteht aus einem Aufsatz mit einer Themenstellung, die allgemeinen altersgemäßen Interessen entspricht. Sie dient der Feststellung, ob der Aufnahmsbewerber über
-- 1. eine altersgemäße Sprachbeherrschung,
-- 2. grammatikalische Grundkenntnisse und
-- 3. entsprechende Sicherheit in der Schreibrichtigkeit verfügt.
-Die Arbeitszeit hat eine Stunde zu betragen.
-(4) Die schriftliche Prüfung in Mathematik hat vier voneinander unabhängige Aufgaben zu umfassen. Sie dient der Feststellung des logischen Denkvermögens durch Überprüfung der Fähigkeit, mathematische Gesetzmäßigkeiten (von Zahlen und Raumgebilden) zu erkennen, sowie der Sicherheit und Geläufigkeit im Zahlenrechnen. Die Arbeitszeit hat eine Stunde zu betragen.
-(5) Die mündliche Prüfung in Deutsch und in Mathematik dient der ergänzenden Beurteilung der bei der schriftlichen Prüfung festgestellten Fähigkeiten.
-(6) Die Aufgaben für die schriftliche und die mündliche Prüfung sind dem Lehrplan für die I. Leistungsgruppe der 4. Klasse der Hauptschule für die Pflichtgegenstände Deutsch bzw. Mathematik zu entnehmen, wobei auf die Anforderungen in der Bildungsanstalt für Kindergartenpädagogik Bedacht zu nehmen ist.
-(7) Die praktische Prüfung dient der Überprüfung der
-- 1. musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien, sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
-- 2. Gestaltungsfähigkeit auf dem Gebiet des Werkens und bildnerischen Gestaltens,
-- 3. körperlichen Gewandtheit und Belastbarkeit,
-- 4. sozialen Kontakt- und verbalen Kommunikationsfähigkeit.
-Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
-
-## § 5a
-<!-- {"label":"§ 5a","id":"NOR12119893","since":"1994-07-29"} -->
-
-Prüfungsgebiete der Eignungsprüfung für Kollegs an Bildungsanstalten
-für Kindergartenpädagogik
-§ 5a. Im Rahmen der Eignungsprüfung ist eine praktische Prüfung gemäß § 5 Abs. 7 abzulegen.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12119894","since":"1994-07-29","amended_by":"BGBl. Nr. 575/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12128719","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
 
 Prüfungsgebiete der Eignungsprüfung an den Bildungsanstalten für
+Kindergartenpädagogik und an den Bildungsanstalten für
 Sozialpädagogik
-§ 6. (1) Für die an der Bildungsanstalt für Sozialpädagogik abzulegende Eignungsprüfung sind die Abs. 1 bis 5 des § 5 anzuwenden.
-(2) Die Aufgaben für die schriftliche und die mündliche Prüfung sind dem Lehrplan für die I. Leistungsgruppe der 4. Klasse der Hauptschule für die Pflichtgegenstände Deutsch bzw. Mathematik zu entnehmen, wobei auf die Anforderungen der Bildungsanstalt für Sozialpädagogik Bedacht zu nehmen ist.
-(3) Die praktische Prüfung dient der Überprüfung der
-- 1. musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien, sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
-- 2. Fähigkeit zu schöpferischem Gestalten,
-- 3. körperlichen Gewandtheit und Belastbarkeit,
-- 4. Fähigkeit, einfache auf die Hort- und Heimpraxis bezogene Aufgaben zu lösen,
-- 5. sozialen Kontakt- und verbalen Kommunikationsfähigkeit.
-Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
+§ 5. (1) Im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik ist eine schriftliche Prüfung abzulegen:
+- 1. in Deutsch,
+- 2. in Lebender Fremdsprache,
+- 3. in Mathematik.
+Sofern schriftliche Prüfungen mit „Nicht genügend'' beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen. Zusätzlich ist nach Maßgabe des Abs. 5 eine praktische Prüfung abzulegen.
+(2) Die schriftlichen Prüfungen in Deutsch, Lebender Fremdsprache und Mathematik entfallen, wenn diese Pflichtgegenstände in der
+4. Klasse der allgemein bildenden höheren Schule oder in der
+I. Leistungsgruppe der Hauptschule zumindest mit „Genügend'' oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut'' beurteilt worden sind oder in der II. Leistungsgruppe der Hauptschule mit „Befriedigend'' beurteilt worden sind und die Klassenkonferenz der Hauptschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird.
+(3) Auf die Arbeitszeit der schriftlichen und mündlichen Prüfungen findet § 35 Anwendung.
+(4) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen.
+(5) Die praktische Prüfung ist abzulegen, wenn in keinem der in Abs. 1 genannten Prüfungsgebiete eine Einzelbeurteilung mit „Nicht genügend'' erfolgte. Sie dient der Feststellung, ob der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich
+- 1. der musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien, sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
+- 2. der Fähigkeit zu schöpferischem Gestalten,
+- 3. der körperlichen Gewandtheit und Belastbarkeit,
+- 4. der Kontakt- und Kommunikationsfähigkeit
+geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR12119895","since":"1994-07-29"} -->
+## § 6
+<!-- {"label":"§ 6","id":"NOR12128720","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
 
-Prüfungsgebiete der Eignungsprüfung für Kollegs an Bildungsanstalten
-für Sozialpädagogik
-§ 7. Im Rahmen der Eignungsprüfung ist eine praktische Prüfung gemäß § 6 Abs. 3 abzulegen.
+Prüfungsgebiete der Eignungsprüfung für Kollegs an
+Bildungsanstalten für Kindergartenpädagogik und für Kollegs an
+Bildungsanstalten für Sozialpädagogik
+§ 6. Im Rahmen der Eignungsprüfung ist eine praktische Prüfung gemäß § 5 Abs. 5 abzulegen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
@@ -132,13 +109,13 @@ Durchführung der mündlichen und der praktischen Prüfung
 (4) Für die Prüfung ist jeweils nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungszeit darf für ein Prüfungsgebiet 20 Minuten nicht überschreiten, sofern nicht eine weitere Frage gemäß Abs. 2 gestellt wurde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12127022","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 12","id":"NOR12128721","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
 
 Beurteilung der Leistungen bei der Eignungsprüfung
 § 12. (1) Die Leistungen des Prüfungskandidaten bei der Eignungsprüfung sind bei jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7 und 9, des § 12 Abs. 1 Z 4, der §§ 13 und 14, des § 15 Abs. 1 lit. a und Abs. 2 bis 4, des § 16 Abs. 1 Z 1 und 4 und Abs. 2 sowie § 23a der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, in der geltenden Fassung Anwendung.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden'' oder wegen mangelnder Eignung „nicht bestanden'' hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
 (3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften schriftlichen Prüfungsarbeiten und die den Prüfungskandidaten im Rahmen der mündlichen und der praktischen Prüfung gestellten Aufgaben allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
-(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben.
+(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekannt zu geben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekannt zu geben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, sind ihm die Einzelbeurteilungen sowie die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme auf sein Verlangen schriftlich bekannt zu geben.
 (5) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
 
 ## § 13
@@ -162,6 +139,12 @@ Beurteilung der Leistungen bei der Eignungsprüfung
 **Feststellung der körperlichen Eignung im Rahmen der Eignungsprüfung**
 § 14a. (1) Zur Feststellung der körperlichen Eignung des Aufnahmsbewerbers ist im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik eine schulärztliche Untersuchung durchzuführen, in deren Rahmen auch eine Aussage über den Grad etwaiger Sprachfehler und deren Behebbarkeit zu treffen ist. Hilfsbefunde von Fachärzten bzw. von Diplomierten Logopäden können eingeholt werden. Bei unbehebbaren Sprachfehlern ist die körperliche Eignung nicht gegeben.
 (2) Sofern die Feststellung gemäß Abs. 1 ergibt, daß der Aufnahmsbewerber körperlich nicht geeignet ist, ist ihm dies zugleich mit der Bekanntgabe der Gesamtbeurteilung (§ 12 Abs. 4) schriftlich mitzuteilen.
+
+## § 14b
+<!-- {"label":"§ 14b","id":"NOR12128722","since":"1999-05-01"} -->
+
+**Berechtigungen**
+§ 14b. Die erfolgreiche Ablegung einer Eignungsprüfung gemäß § 4 und § 5 an einer Bildungsanstalt für Kindergartenpädagogik sowie einer Bildungsanstalt für Sozialpädagogik gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie in die 5. Klasse einer allgemein bildenden höheren Schule.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12127024","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
@@ -198,11 +181,11 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Die Konferenz der Prüfer kann bei Festsetzung des Prüfungsergebnisses für die Aufnahme in eine berufsbildende höhere Schule mit „nicht bestanden“ auf Grund der Leistung des Prüfungskandidaten bei der Aufnahmsprüfung unter Berücksichtigung der bisherigen Schulleistungen feststellen, daß die Aufnahmsprüfung für berufsbildende mittlere Schulen „bestanden“ wurde.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12127028","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 19","id":"NOR12128723","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
 
-Berechtigungen
+**Berechtigungen**
 § 19. (1) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden mittleren Schule sowie die Feststellung gemäß § 18 Abs. 2 gelten als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren Schulen (einschließlich der Forstfachschule).
-(2) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden höheren Schule gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie in die 5. Klasse einer allgemeinbildenden höheren Schule (§§ 30 ff.).
+(2) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden höheren Schule gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen, in die 5. Klasse einer allgemein bildenden höheren Schule sowie als Eignungsprüfung im entsprechenden Prüfungsgebiet an den höheren Anstalten der Lehrerbildung und der Erzieherbildung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12127029","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
@@ -373,10 +356,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12127035","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 40","id":"NOR12128724","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
 
-Berechtigungen
-§ 40. Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 30 und § 31 Abs. 1 gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen.
+**Berechtigungen**
+§ 40. Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 30 und § 31 Abs. 1 gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie als Eignungsprüfung im entsprechenden Prüfungsgebiet an den höheren Anstalten der Lehrerbildung und der Erzieherbildung.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12119929","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
