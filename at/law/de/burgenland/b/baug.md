@@ -104,7 +104,7 @@ Für Bauführungen dürfen nur geeignete und dem Stand der Technik entsprechende
 (9) Wenn eine auf Grund der vorstehenden oder entsprechender früherer Bestimmungen abgetretene Grundfläche später als Verkehrsfläche entwidmet wird, ist sie dem vorherigen Eigentümer bzw. dessen Rechtsnachfolger anzubieten; wenn dieser das Angebot annimmt und wenn für die Abtretung eine Entschädigung geleistet wurde, hat er eine den nunmehrigen Geldwertverhältnissen angepaßte Rückzahlung zu leisten. Für die geleistete Entschädigung sind keine Zinsen zu berechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12006735","since":"1998-02-01"} -->
+<!-- {"label":"§ 9","id":"LBG40002154","since":"2001-10-05","amended_by":"LGBl. Nr. 42/2001"} -->
 
 **§ 9**
 **Kostenbeiträge für Aufschließungsmaßnahmen**
@@ -215,7 +215,7 @@ Im Bauverfahren werden folgende Arten von Bauvorhaben unterschieden:
 - 2. sonstige Gründe vorliegen, die die Durchführung eines Baubewilligungsverfahrens erfordern.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12006744","since":"1998-02-01"} -->
+<!-- {"label":"§ 18","id":"LBG40002155","since":"2001-10-05","amended_by":"LGBl. Nr. 42/2001"} -->
 
 **§ 18**
 **Baubewilligung und Bewilligungsverfahren**
@@ -280,7 +280,7 @@ begründet (privatrechtliche Einwendung), so hat die Baubehörde einen gütliche
 (2) Als öffentliche Interessen gelten insbesondere solche der Landesverteidigung, der öffentlichen Sicherheit, der Raumplanung, der Dorferneuerung, des Umweltschutzes, der Verkehrssicherheit oder der Gesundheit.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12006750","since":"1998-02-01"} -->
+<!-- {"label":"§ 24","id":"LBG40002156","since":"2001-10-05","amended_by":"LGBl. Nr. 42/2001"} -->
 
 **V. Abschnitt**
 **Durchführung des Bauvorhabens und Bauaufsicht**
@@ -372,12 +372,12 @@ Eine Nichtigerklärung ist nur zulässig:
 - 2. in allen übrigen Fällen innerhalb von vier Wochen nach Baubeginn.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG12006760","since":"1998-02-01"} -->
+<!-- {"label":"§ 34","id":"LBG40002031","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 34**
 **Strafen**
 (1) Eine Verwaltungsübertretung begeht, wer als Bauwerber, Bauträger, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten oder als Planverfasser oder Bausachverständiger gegen dieses Gesetz verstößt, den auf Grund dieses Gesetzes erlassenen Verordnungen zuwiderhandelt, von einer Baubewilligung abweicht oder diesen rechtswidrigen Zustand aufrecht erhält.
-(2) Diese Übertretungen werden mit Geldstrafe bis zu S 300.000,--, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen bestraft, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist.
+(2) Diese Übertretungen werden mit Geldstrafe bis zu 22.000 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen bestraft, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist.
 (3) Hat der Täter vorsätzlich gehandelt oder ist er schon wiederholt wegen Übertretungen dieses Gesetzes bestraft worden, kann unter Berücksichtigung der Verhältnismäßigkeit mit der Strafe gleichzeitig der Verfall jener Baustoffe, Werkzeuge und Baueinrichtungen ausgesprochen werden, die Gegenstand oder Mittel der Übertretung waren.
 (4) Eine Verwaltungsübertretung nach den vorgehenden Bestimmungen liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 (5) Strafbehörde erster Instanz ist die Bezirksverwaltungsbehörde.

@@ -22,11 +22,12 @@ language_status: "official"
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe der Gemeinden” bezeichnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12006979","since":"1998-07-01"} -->
+<!-- {"label":"§ 2","id":"LBG40002136","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
-2. Abschnitt
-Bezüge und Sonderzahlungen
-§ 2. (1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt S 100.000,-.
+**2. Abschnitt**
+**§ 2**
+**Bezüge und Sonderzahlungen**
+(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.267,30 Euro.
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
@@ -47,13 +48,13 @@ Bezüge und Sonderzahlungen
 Außer den Bezügen gebührt dem Organ der Gemeinde für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von einem Sechstel der Summe der Bezüge, die ihm nach diesem Gesetz für das betreffende Kalendervierteljahr tatsächlich zustehen (13. und 14. Monatsbezug).
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12006982","since":"1998-07-01"} -->
+<!-- {"label":"§ 5","id":"LBG40002137","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 5**
 **Auszahlung der Bezüge und der Sonderzahlung**
 (1) Die Bezüge sind im voraus am Anfang eines jeden Monats auszuzahlen. Ist der Auszahlungstag kein Arbeitstag, sind die Bezüge und die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen.
-(3) Das Organ der Gemeinde hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ist der auszuzahlende Nettobetrag nicht durch 10 g teilbar, sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
+(3) Das Organ der Gemeinde hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Der auszuzahlende Nettobetrag ist auf volle 10 Cent zu runden; dabei sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG12006983","since":"1998-07-01"} -->
@@ -192,13 +193,13 @@ Der Gemeinderat kann den mit anderen besonderen Aufgaben betrauten Mitgliedern d
 Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitlichen Bezug bis jeweils zur Höhe von 2 % des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12006999","since":"1998-07-01"} -->
+<!-- {"label":"§ 22","id":"LBG40002138","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
-6. Abschnitt
-Gemeinsame Bestimmungen für die Organe
-der Gemeinden
-Sitzungsgeld
-§ 22. Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sofern sie nicht einen Bezug nach den §§ 6 bis 21 erhalten - für die Teilnahme an einer Sitzung ein Sitzungsgeld in der Höhe von 400 S.
+**6. Abschnitt**
+**Gemeinsame Bestimmungen für die Organe der Gemeinden**
+**§ 22**
+**Sitzungsgeld**
+Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sofern sie nicht einen Bezug nach den §§ 6 bis 21 erhalten - für die Teilnahme an einer Sitzung ein Sitzungsgeld in der Höhe von 29,10 Euro.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG12007000","since":"1998-07-01"} -->
@@ -223,7 +224,7 @@ Ermittlung der Einwohnerzahlen
 § 25. Als Einwohnerzahl gilt die Zahl der nach dem endgültigen Ergebnis der jeweils letzten Volkszählung vom Österreichischen Statistischen Zentralamt veröffentlichten Wohnbevölkerung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12007003","since":"1998-07-01"} -->
+<!-- {"label":"§ 26","id":"LBG40002202","since":"2002-01-01","amended_by":"LGBl. Nr. 13/2002"} -->
 
 7. Abschnitt
 Pensionsversicherungsbeitrag der Bürgermeister
@@ -232,7 +233,7 @@ Pensionsversicherungsbeitrag
 (2) Abs. 1 und die §§ 27 und 28 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12007004","since":"1998-07-01"} -->
+<!-- {"label":"§ 27","id":"LBG40002203","since":"2002-01-01","amended_by":"LGBl. Nr. 13/2002"} -->
 
 Anrechnungsbetrag
 § 27. (1) Endet der Anspruch auf Bezüge nach diesem Gesetz, so hat die Gemeinde an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.

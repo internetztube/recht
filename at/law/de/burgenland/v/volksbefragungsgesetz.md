@@ -121,7 +121,7 @@ Am vierzehnten Tag vor dem Tag der Volksbefragung ist die in § 7 vorgesehene Ku
 Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 40 bis 53 der Landtagswahlordnung 1978 sinngemäß, § 46 jedoch mit der Maßgabe, daß Abstimmungszeugen von jeder im Landtag vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12002526","since":"1982-10-04"} -->
+<!-- {"label":"§ 12","id":"LBG40002112","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 12**
 **Amtlicher Stimmzettel**
@@ -134,7 +134,7 @@ unterhalb des Wortlautes der Frage auf der linken Seite das Wort „ja“ und da
 - d) wenn in der Frage zwei oder mehrere Entscheidungsmöglichkeiten zur Wahl gestellt werden, auf der linken Seite untereinander deutlich voneinander abgesetzt die verschiedenen zur Wahl gestellten Entscheidungsmöglichkeiten und auf der rechten Seite jeweils daneben einen Kreis.
 (3) Finden im selben Zeitraum zwei oder mehrere Volksbefragungen statt (§ 7 Absatz 3), so sind die für jede Volksbefragung bestimmten amtlichen Stimmzettel aus deutlich unterscheidbarem verschiedenfarbigem Papier herzustellen.
 (4) Die Landeswahlbehörde hat die amtlichen Stimmzettel den Gemeinde- und Sprengelwahlbehörden über die Bezirkshauptmannschaften und Gemeinden, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Stimmberechtigten im Bereich der Wahlbehörden zu übermitteln. Eine ausreichende Reserve ist den Bezirksverwaltungsbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Abstimmungstag zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
-(5) Wer unbefugt amtliche Stimmzettel oder wer mit amtlichen Stimmzetteln gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, mit einer Geldstrafe bis zu 3.000,-- Schilling, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
+(5) Wer unbefugt amtliche Stimmzettel oder wer mit amtlichen Stimmzetteln gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
 (6) Der Strafe nach Absatz 5 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Volksbefragung bestimmt sind, auf irgend eine Weise kennzeichnet.
 
 ## § 13
@@ -218,12 +218,12 @@ Innerhalb einer Woche vom Tag der Verlautbarung (§ 17) an können die in den Wa
 (2) Das Ergebnis der Volksbefragung unter Angabe der Zahl der für jede Entscheidungsmöglichkeit abgegebenen gültigen Stimmen ist von der Landesregierung im Landesamtsblatt zu verlautbaren.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12002535","since":"1982-10-04"} -->
+<!-- {"label":"§ 21","id":"LBG40002113","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **VI. Schlußbestimmungen**
 **§ 21**
 **Strafen**
-Wer in der Antragsliste eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3.000,-- Schilling, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+Wer in der Antragsliste eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12002536","since":"1982-10-04"} -->

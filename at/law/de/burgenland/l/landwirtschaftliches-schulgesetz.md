@@ -1320,13 +1320,13 @@ Der Schulerhalter muß über Schulräume, die baulich und einrichtungsmäßig de
 (3) In Ausübung der Aufsicht können die Organe der Schulbehörde, soweit dies zur Wahrnehmung der der Schulbehörde übertragenen Zuständigkeiten erforderlich ist, die Schul- oder Heimliegenschaften betreten, als Beobachter am Unterricht teilnehmen, vom Schulerhalter alle zur Wahrnehmung der Aufsicht erforderlichen Auskünfte verlangen sowie in die Schulakten Einsicht nehmen und die zur Durchführung des Lehrplanes notwendigen Lehrmittel überprüfen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40009625","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 99","id":"LBG40002108","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **VI. Hauptstück**
 **Schlußbestimmungen**
 **§ 99**
 **Strafbestimmungen**
-(1) Wer den Bestimmungen des § 7 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10 000 S zu bestrafen.
+(1) Wer den Bestimmungen des § 7 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 730 Euro zu bestrafen.
 (2) Wer
 - a) eine Privatschule ohne Anzeige oder nach Untersagung der Führung eröffnet oder nach Erlöschen oder Untersagung des Rechtes zur Schulführung weiterführt (§§ 91 und 92);
 - b) der Schulbehörde trotz Aufforderung die beabsichtigte Bezeichnung der Privatschule nicht anzeigt (§ 93 Abs. 1) oder eine andere als die Bezeichnung verwendet, die er angezeigt hat (§ 93 Abs. 1 oder 3), oder der Aufforderung nach § 93 Abs. 2 oder 5 nicht nachkommt;
@@ -1335,7 +1335,7 @@ Der Schulerhalter muß über Schulräume, die baulich und einrichtungsmäßig de
 - e) den Organen der Schulbehörde die Durchführung der Aufsicht erschwert oder verhindert (§ 98 Abs. 2);
 - f) die gemäß § 88 Abs. 4, § 89 Abs. 6 und § 94 Abs. 1 zu erstattenden Anzeigen unterläßt;
 - g) ein Schülerheim nach Untersagung der Führung trotz weiteren Vorliegens der beanstandeten Mängel weiterführt (§ 94 Abs. 2),
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30 000 S zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2.200 Euro zu bestrafen.
 
 ## § 100
 <!-- {"label":"§ 100","id":"LBG12002905","since":"1985-07-30"} -->

@@ -124,12 +124,12 @@ Die Feldschutzorgane sind unbeschadet ihrer Aufgabe gemäß § 7 Abs. 1 und ihre
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12003372","since":"1989-03-09"} -->
+<!-- {"label":"§ 12","id":"LBG40002036","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **IV. Abschnitt**
 **Straf- und Schlußbestimmungen**
 **§ 12**
-(1) Wer den Bestimmungen der §§ 2 - 6 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strenger Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu S 15.000,- zu bestrafen.
+(1) Wer den Bestimmungen der §§ 2 - 6 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strenger Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1.100 Euro zu bestrafen.
 (2) Gegenstände, auf die sich die strafbare Handlung bezieht, oder der Erlös daraus sowie Werkzeuge, die der Beschuldigte bei Begehung der Verwaltungsübertretung bei sich hatte und die gewöhnlich zur Gewinnung von Feldfrüchten verwendet werden, können für verfallen erklärt werden.
 
 ## § 13

@@ -198,10 +198,10 @@ Die Aufzeichnungen sind 10 Jahre hindurch, gerechnet nach der letzten Eintragung
 Behörde im Sinne dieses Gesetzes ist die Bezirksverwaltungsbehörde.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40001081","since":"2000-12-16","amended_by":"LGBl. Nr. 75/2000"} -->
+<!-- {"label":"§ 15","id":"LBG40002033","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 15**
-(1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 2.000,-- S bis 100.000,-- S, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von vier Tagen bis sechs Wochen zu bestrafen, wer
+(1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 145 Euro bis 7.300 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von vier Tagen bis sechs Wochen zu bestrafen, wer
 - a) als Betreiber einer Anlage Klärschlamm oder Müllkompost zur Aufbringung auf landwirtschaftlichen Böden abgibt, ohne Zeugnisse gemäß § 6 Abs. 3 oder ein Gutachten gemäß § 6 Abs. 4 eingeholt zu haben;
 - b) gegen eine Verpflichtung gemäß § 6 Abs. 9 verstößt;
 - c) gegen ein Verbot gemäß § 7 verstößt;
@@ -210,7 +210,7 @@ annimmt;
 - e) kein Abnehmerverzeichnis führt, es nicht zehn Jahre hindurch aufbewahrt oder unvollständige oder unrichtige Eintragungen vornimmt (§ 9 Abs. 1 lit. e);
 - f) den gemäß § 9 Abs. 2 und 3 auferlegten Verpflichtungen zuwiderhandelt;
 - g) den in Verordnungen oder Bescheiden, welche auf Grund des dritten Abschnittes dieses Gesetzes erlassen wurden, enthaltenen Geboten oder Verboten zuwiderhandelt.
-(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 500,- S bis 30.000,- S zu bestrafen, wer
+(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 36 Euro bis 2.200 Euro zu bestrafen, wer
 - a) Gülle und Jauche entgegen der Bestimmung des § 3 Abs. 1 Z 5 aufbringt oder entgegen der Bestimmung des § 3 Abs. 1 Z 6 verbringt;
 - b) Dünge- oder Bewirtschaftungspläne nicht einhält (§ 3 Abs. 5);
 - c) in Düngeverordnungen gemäß § 4 enthaltenen Beschränkungen

@@ -89,11 +89,11 @@ Bescheinigungen auszustellen.
 (10) Zu kennzeichnende Arten und Formen der Kennzeichen können durch Verordnung der Landesregierung näher bestimmt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12003912","since":"1991-03-01"} -->
+<!-- {"label":"§ 6","id":"LBG40002128","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 6**
 **Strafbestimmungen**
-(1) Eine Übertretung begeht und ist, wenn keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu S 100.000,- zu bestrafen, wer
+(1) Eine Übertretung begeht und ist, wenn keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7.300 Euro zu bestrafen, wer
 - a) vorsätzlich durch unrichtige oder unvollständige Angaben eine nach diesem Gesetz auszustellende Bescheinigung erschleicht, eine solche fälscht, verfälscht oder mißbräuchlich verwendet;
 - b) der Nachweis- und Meldepflicht gemäß § 4 Abs. 1 und 2 nicht nachkommt;
 - c) ein Kennzeichen gemäß § 5 nicht anbringen läßt, unzulässigerweise entfernt, fälscht, verfälscht oder mißbräuchlich verwendet;

@@ -416,13 +416,13 @@ Die Prüfungsniederschrift ist bei der land- und forstwirtschaftlichen Lehrlings
 (8) Soweit in diesem Gesetz auf die Richtlinie 92/51/EWG verwiesen wird, ist diese als Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG, ABl. Nr. L 209 vom 24.7.1992, S. 25, zuletzt geändert durch die Richtlinie 95/43/EG der Kommission zur Änderung der Richtlinie 92/51/EWG, ABl Nr. L184 vom 3.8.1995, S. 21, anzuwenden. Soweit in diesem Gesetz auf die Richtlinie 89/48/EWG verwiesen wird, ist diese als Richtlinie 89/48/EWG des Rates vom 21. Dezember 1998 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen, Abl. Nr. L19 vom 24. Jänner 1989, S. 16, anzuwenden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG12004663","since":"1993-06-28"} -->
+<!-- {"label":"§ 31","id":"LBG40002110","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **7. Abschnitt**
 **Straf-, Übergangs- und Schlußbestimmungen**
 **§ 31**
 **Strafbestimmungen**
-Wer eine in diesem Gesetz vorgesehene Berufsbezeichnung unbefugt führt, begeht, sofern die Tat nicht nach einer anderen Vorschrift einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu S 5.000,-- zu bestrafen.
+Wer eine in diesem Gesetz vorgesehene Berufsbezeichnung unbefugt führt, begeht, sofern die Tat nicht nach einer anderen Vorschrift einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 360 Euro zu bestrafen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12004664","since":"1993-06-28"} -->

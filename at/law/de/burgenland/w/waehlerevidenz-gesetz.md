@@ -98,10 +98,11 @@ und der Gemeinde-Wählerevidenz
 Die gemäß § 6 und § 7 mit dem Einspruchs- und Berufungsverfahren befaßten Wahlbehörden sind die nach den landesgesetzlichen Wahlvorschriften jeweils im Amt befindlichen, gleichnamigen Wahlbehörden. Sie sind von ihrem Vorsitzenden zur Entscheidung über die eingelangten Einsprüche und Berufungen nach Bedarf einzuberufen. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der landesgesetzlichen Wahlvorschriften anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12005794","since":"1996-01-01"} -->
+<!-- {"label":"§ 10","id":"LBG40002153","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
-Strafbestimmungen
-§ 10. Mit einer Geldstrafe bis zu S 6.000,- ist von der Bezirksverwaltungsbehörde zu bestrafen, wer
+**§ 10**
+**Strafbestimmungen**
+Mit einer Geldstrafe bis zu 440 Euro ist von der Bezirksverwaltungsbehörde zu bestrafen, wer
 - 1. offensichtlich mutwillig Einspruch erhebt (§ 6 Abs. 1) oder
 - 2. auf den Wähleranlageblättern wissentlich unwahre Angaben macht.
 

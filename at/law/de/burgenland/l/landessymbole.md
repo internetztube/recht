@@ -122,13 +122,13 @@ Die würdige Verwendung des Landeswappens oder von Teilen desselben, die nicht a
 Die Kenntnisse des Textes und der Melodie der Landeshymne sollen in der Bevölkerung verbreitet, ihr Singen und Spielen in würdiger Form gefördert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40012620","since":"1991-03-05"} -->
+<!-- {"label":"§ 13","id":"LBG40002093","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **III. Abschnitt**
 **Straf-, Schluß- und Übergangsbestimmungen**
 **§ 13**
 **Strafbestimmungen**
-Als Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis S 7.000,--, im Falle der Uneinbringlichkeit mit Arrest bis zu 6 Wochen zu bestrafen:
+Als Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis 2.200 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu 6 Wochen zu bestrafen:
 - 1. die Verwendung der Farben, das Hissen, Aufstellen, Anbringen oder Tragen der Flagge des Burgenlandes in einer das Ansehen des Burgenlandes herabsetzenden Art oder entgegen einer gemäß § 5 Abs. 2 ausgesprochenen Untersagung;
 - 2. die Nichteinhaltung von gemäß § 7 Abs. 2 bescheidmäßig vorgeschriebenen Auflagen, jede Zuwiderhandlung gegen die Bestimmungen des § 7 Abs. 5, soweit es sich nicht um Angelegenheiten handelt, die in Gesetzgebung und Vollziehung Bundessache sind (z. B. auf dem Gebiet des Gewerbewesens, der Bekämpfung des unlauteren Wettbewerbes und des Schutzes von Marken und anderen Warenbezeichnungen) sowie jeder Mißbrauch einer Berechtigung zur Führung des Landeswappens;
 - 3. jede Verwendung des Landeswappens, durch die das Ansehen des Wappens selbst oder des Burgenlandes in der Öffentlichkeit herabgesetzt wird;

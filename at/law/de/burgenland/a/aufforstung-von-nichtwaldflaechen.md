@@ -33,14 +33,15 @@ language_status: "official"
 Die Grundeigentümer der anzupflanzenden Grundstücke, die Nutzungsberechtigten dieser Grundstücke, soweit sie zu einer solchen Maßnahme privatrechtlich befugt sind und die Eigentümer und Nutzungsberechtigten der angrenzenden Grundstücke haben im Verfahren nach diesem Gesetz Parteistellung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12003377","since":"1989-03-09"} -->
+<!-- {"label":"§ 4","id":"LBG40002030","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 4**
 Wer
 - a) eine Kulturumwandlung im Sinne des § 1 Abs. 1 ohne Bewilligung vornimmt;
 - b) die erteilten Auflagen im Sinne des § 2 Abs. 1 nicht erfüllt;
-- c) einem Auftrag gemäß § 5 Abs. 1 nicht oder nicht fristgerecht nachkommt
-ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis S 30.000,-- zu bestrafen.
+- c) einem Auftrag gemäß § 5 Abs. 1 nicht oder nicht fristgerecht
+nachkommt
+ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis 2.200 Euro bestrafen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12003378","since":"1989-03-09"} -->

@@ -23,13 +23,13 @@ Der Landtag hat beschlossen:
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe” bezeichnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12007103","since":"1998-07-01"} -->
+<!-- {"label":"§ 2","id":"LBG40002071","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **2. Abschnitt**
 **Bezüge und Sonderzahlungen**
 **§ 2**
 **Ausgangsbetrag**
-(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt S 100.000,--.
+(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.267,30 Euro.
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
@@ -107,13 +107,13 @@ besteht.
 (6) Im übrigen gelten die Bestimmungen dieses Gesetzes über die Bezüge auch für die Bezugsfortzahlung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12007108","since":"1998-07-01"} -->
+<!-- {"label":"§ 7","id":"LBG40002072","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 7**
 **Auszahlung der Bezüge und der Sonderzahlung**
 (1) Die Bezüge sind im voraus am Anfang eines jeden Monates auszuzahlen. Ist der Auszahlungstag kein Arbeitstag, sind die Bezüge und die Sonderzahlungen am vorhergehenden Arbeitstag auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen.
-(3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ist der auszuzahlende Nettobetrag nicht durch 10 g teilbar, sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
+(3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ergeben sich bei Berechnung des demgemäß gebührenden Nettobetrags Centbeträge, so sind diese Beträge auf volle 10 Cent zu runden; dabei sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12007109","since":"1998-07-01"} -->
@@ -151,7 +151,7 @@ sind nach den für Landesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 (3) Die Abs. 1 und 2 sind auf Dienstreisen insoweit nicht anzuwenden, als ihre Kosten vom Land unmittelbar getragen werden (Staatsreisen).
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12007112","since":"1998-07-01"} -->
+<!-- {"label":"§ 11","id":"LBG40002206","since":"2002-01-01","amended_by":"LGBl. Nr. 14/2002"} -->
 
 **4. Abschnitt**
 **Pensionsversicherung**
@@ -161,7 +161,7 @@ sind nach den für Landesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 (2) Abs. 1 und die §§ 12 und 13 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12007113","since":"1998-07-01"} -->
+<!-- {"label":"§ 12","id":"LBG40002207","since":"2002-01-01","amended_by":"LGBl. Nr. 14/2002"} -->
 
 **§ 12**
 **Anrechnungsbetrag**

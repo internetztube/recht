@@ -769,18 +769,18 @@ Die von der Gemeinde oder vom Verband nach diesem Gesetz zu besorgenden Aufgaben
 Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach dem VIII. Abschnitt erforderlichen Auskünfte zu erteilen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40000617","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
+<!-- {"label":"§ 69","id":"LBG40002127","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **X. Abschnitt**
 **Straf-, Übergangs- und Schlußbestimmungen**
 **§ 69**
 **Strafbestimmungen**
 (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
-- 1. mit einer Geldstrafe von S 10.000,-- bis S 500.000,--, wer
+- 1. mit einer Geldstrafe von 730 Euro bis 36.000 Euro, wer
   - a) entgegen § 29 Abs. 1 bewilligungspflichtige Abfallbehandlungsanlagen ohne abfallrechtliche Bewilligung errichtet, betreibt oder wesentlich ändert;
   - b) entgegen § 30 Abs. 5 mit der Errichtung und dem Betrieb einer Anlage vor Eintritt der Rechtskraft der abfallrechtlichen Bewilligung beginnt oder die Auflagen nicht einhält;
   - c) einem ihm gemäß § 33 oder § 34 erteilten Auftrag zuwiderhandelt;
-- 2. mit einer Geldstrafe von S 1.000,-- bis S 100.000,--, wer
+- 2. mit einer Geldstrafe von 73 Euro bis 7.300 Euro, wer
   - a) betriebliche Abfälle nicht entsprechend einem Bescheid der Bezirksverwaltungsbehörde gemäß § 21 Abs. 2 oder entgegen einer Verordnung der Landesregierung gemäß § 21 Abs. 3 erfaßt oder behandelt;
   - b) entgegen § 21 Abs. 2 den vorgeschriebenen Nachweis nicht erbringt;
   - c) eine Anzeige gemäß § 23 Abs. 1 oder gemäß § 37 Abs. 4 nicht oder nicht rechtzeitig erstattet oder die Tätigkeit vor Kenntnisnahme (§ 23 Abs. 1), vor Ablauf der Frist oder vor einer Feststellung, dass das Vorhaben nicht untersagt wird (§ 37 Abs. 5) oder trotz Untersagung durch die Behörde aufnimmt,
@@ -790,7 +790,7 @@ Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach d
   - g) die gemäß § 33 oder § 34 vorgeschriebenen Auflagen nicht einhält;
   - h) entgegen § 41 Abs. 1 Abfälle ablagert;
   - i) entgegen § 69 Abs. 3 einem Auftrag zur Wiederherstellung des gesetzmäßigen Zustandes nicht nachkommt;
-- 3. mit einer Geldstrafe von S 500,-- bis S 50.000,--, wer
+- 3. mit einer Geldstrafe von 36 Euro bis 3.600 Euro, wer
   - a) einer nach § 6 Abs. 1 erlassenen Verordnung über die getrennte Erfassung und Behandlung von bestimmten Abfallarten zuwiderhandelt;
   - b) entgegen § 11 Abs. 1 oder § 13 Abs. 1 die Sammlung, Beförderung und Behandlung des Haushalts- oder Sperrmülls nicht durch die öffentliche Müllabfuhr besorgen läßt;
   - c) entgegen § 15 ungeeignete Müllsammelgefäße verwenden oder den Vorschriften über die Reinigung der Müllsammelgefäße zuwiderhandelt;

@@ -344,13 +344,13 @@ Mobilheimplätze dürfen nur errichtet und betrieben werden, wenn die für die E
 (4) § 16 Abs. 3 findet mit der Maßgabe Anwendung, daß die Bezirksverwaltungsbehörde neben der Sperre des gesamten Mobilheimplatzes bei Nichtbefolgung von Aufträgen durch den Betreiber auch die Sperre von einzelnen Aufstellplätzen verfügen kann.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG12006382","since":"1997-06-28","amended_by":"LGBl. Nr. 33/1997"} -->
+<!-- {"label":"§ 29","id":"LBG40009481","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **4. Abschnitt**
 **Straf- und Übergangsbestimmungen**
 **§ 29**
 **Strafbestimmungen**
-(1) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30.000 Schilling, im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht,
+(1) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2.200 Euro, im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht,
 - 1. wer einen Camping- oder Mobilheimplatz ohne Bewilligung errichtet, wesentlich ändert oder betreibt;
 - 2. wer Campingplatzbenützer über die zulässige Höchstzahl (§ 8 Abs. 3 Z 1) aufnimmt;
 - 3. wer als Inhaber eines Camping- oder Mobilheimplatzes oder als Verantwortlicher einer Vorschrift der §§ 12, 13, 14, 15 Abs. 2 und 3 und 17 Abs. 2 zuwiderhandelt;
@@ -359,7 +359,7 @@ Mobilheimplätze dürfen nur errichtet und betrieben werden, wenn die für die E
 - 6. wer einer Vorschrift über die Anmeldung von Zeltlagern (§ 18 Abs. 3) zuwiderhandelt;
 - 7. wer einen Aufstellplatz nicht an eine Wasserversorgungsanlage oder an eine bewilligte Abwasserbeseitigungsanlage anschließt;
 - 8. wer sonst einen Camping- oder Mobilheimplatz entgegen einer Bestimmung des Bewilligungs- oder Betriebsbewilligungsbescheides betreibt.
-(2) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10.000 Schilling, im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht, wer als Benützer eines Mobilheimplatzes den Bestimmungen der §§ 23 Abs. 2 oder 3, 24, 25 Abs. 2 oder 3 oder 26 Abs. 2 oder 4 zuwiderhandelt.
+(2) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 730 Euro, im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht, wer als Benützer eines Mobilheimplatzes den Bestimmungen der §§ 23 Abs. 2 oder 3, 24, 25 Abs. 2 oder 3 oder 26 Abs. 2 oder 4 zuwiderhandelt.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG12002710","since":"1983-03-01"} -->

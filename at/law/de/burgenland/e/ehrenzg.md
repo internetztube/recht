@@ -38,6 +38,7 @@ Die näheren Bestimmungen über die Form des Ehrenzeichens, seine Stufen und die
 Für die Verleihung des Ehrenzeichens ist nach Maßgabe des Landes-Verwaltungsabgabengesetzes eine Verwaltungsabgabe einzuheben. Die Landesregierung ist ermächtigt, auch Bestimmungen darüber zu treffen, unter welchen Voraussetzungen eine Befreiung von der Entrichtung der Verwaltungsabgabe gewährt wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12000483","since":"1961-10-06"} -->
+<!-- {"label":"§ 5","id":"LBG40002135","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
-§ 5. Wer das Ehrenzeichen des Landes Burgenland unbefugt trägt oder sich unbefugt als mit dem Ehrenzeichen des Landes Burgenland ausgezeichnet ausgibt, begeht eine Verwaltungsübertretung und wird von der Bezirksverwaltungsbehörde mit Geld bis zu S 3.000,- oder mit Arrest bis zu zwei Wochen bestraft.
+**§ 5**
+Wer das Ehrenzeichen des Landes Burgenland unbefugt trägt oder sich unbefugt als mit dem Ehrenzeichen des Landes Burgenland ausgezeichnet ausgibt, begeht eine Verwaltungsübertretung und wird von der Bezirksverwaltungsbehörde mit Geld bis zu 220 Euro oder mit Arrest bis zu zwei Wochen bestraft.

@@ -86,15 +86,16 @@ sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenau
 (2) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12007304","since":"1999-06-29","amended_by":"LGBl. Nr. 36/1999"} -->
+<!-- {"label":"§ 8","id":"LBG40002037","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 8**
 **Familienzuschuß**
 (1) Der Familienzuschuß wird ab Antragstellung längstens auf die Dauer von zwölf aufeinanderfolgenden Monaten und bis zur Vollendung des 3. Lebensjahres gewährt. Er kann ab Antragstellung auch rückwirkend für drei Lebensmonate des Kindes gewährt werden, sofern die Förderungsvoraussetzungen für den gesamten Förderungszeitraum vorliegen.
 (2) Grundsätzlich wird der Familienzuschuß, der aus einer monatlichen finanziellen Zuwendung besteht, für jedes Kind im 3. Lebensjahr gewährt.
 (3) In jenen Fällen, in denen kein Anspruch auf Karenzurlaubsgeld besteht, kann der Familienzuschuß auch im 1. oder 2. Lebensjahr des Kindes beantragt werden.
-(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von S 8.200,-- nicht übersteigt. Die Landesregierung wird ermächtigt, durch Verordnung eine Anpassung dieses Betrages vorzunehmen, der sich nach dem in der jeweils geltenden Fassung der aufgrund der §§ 292 g und 292 f Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Gesetzes BGBl. I Nr. 30/1998, erlassenen Verordnung enthaltenen niedrigsten monatlichen Nettolohn zu orientieren hat.
-(5) Der Familienzuschuß beträgt mindestens S 790,-- und höchstens S 2.640,--. Die Höhe ist aus der Anlage zu diesem Gesetz zu entnehmen. Die Landesregierung hat diese Beträge im Falle einer Anpassung des Betrages nach Abs. 4 im Verordnungswege möglichst verhältnismäßig anzugleichen.
+(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von 600 Euro nicht übersteigt. Die Landesregierung wird ermächtigt, durch Verordnung eine Anpassung dieses Betrages vorzunehmen, der sich nach dem in der jeweils geltenden Fassung der aufgrund der §§ 292 g und 292 f Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Gesetzes BGBl. I Nr. 30/1998, erlassenen Verordnung enthaltenen niedrigsten monatlichen Nettolohn zu orientieren hat.
+(5) Der Familienzuschuß beträgt mindestens 57,50 Euro und höchstens 192 Euro. Die Höhe ist aus der Anlage zu diesem Gesetz zu entnehmen.
+Die Landesregierung hat diese Beträge im Falle einer Anpassung des Betrages nach Abs. 4 im Verordnungswege möglichst verhältnismäßig anzugleichen.
 (6) Das gewichtete Pro-Kopf-Einkommen der Familie ergibt sich aus dem anrechenbaren Familieneinkommen, geteilt durch den Gewichtungsfaktor.
 (7) Die Landesregierung wird ermächtigt, im Verordnungswege eine Anpassung der Beträge nach Abs. 4 und Abs. 5 im Hinblick auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel vorzunehmen.
 
@@ -200,19 +201,19 @@ Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insb
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG12007305","since":"1999-06-29","amended_by":"LGBl. Nr. 36/1999"} -->
+<!-- {"label":"Anl. 1","id":"LBG40002038","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **Anlage zu § 8**
-**Familienzuschuß nach gewichtetem Pro-Kopf-Einkommen**
+**Familienzuschuss nach gewichtetem Pro-Kopf-Einkommen**
 | monatlicher Zuschuß | gewichtetes Pro-Kopf-Einkommen |
-| S 2.640,-- | S 7.060,-- |
-| S 2.455,-- | S 7.210,-- |
-| S 2.270,-- | S 7.300,-- |
-| S 2.085,-- | S 7.380,-- |
-| S 1.900,-- | S 7.540,-- |
-| S 1.715,-- | S 7.620,-- |
-| S 1.530,-- | S 7.710,-- |
-| S 1.345,-- | S 7.880,-- |
-| S 1.160,-- | S 7.950,-- |
-| S 975,-- | S 8.030,-- |
-| S 790,-- | S 8.20,-- |
+| 196,60 Euro | 525,40 Euro |
+| 182,80 Euro | 537 Euro |
+| 169 Euro | 543,50 Euro |
+| 155,20 Euro | 549,40 Euro |
+| 141,40 Euro | 561,70 Euro |
+| 127,60 Euro | 567,50 Euro |
+| 113,80 Euro | 574,10 Euro |
+| 100 Euro | 586,40 Euro |
+| 86,50 Euro | 592,20 Euro |
+| 72,70 Euro | 598,10 Euro |
+| 58,90 Euro | 610,40 Euro |

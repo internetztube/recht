@@ -204,11 +204,11 @@ In den Fällen des § 13 kommen die Vorschriften über das Verfahren zur Zusamme
 (4) Die Einräumung eines landwirtschaftlichen Bringungsrechtes als eines bloß persönlichen Rechtes kann von der Bestellung einer Sicherheit für die mit der Ausübung des Bringungsrechtes verbundenen vermögensrechtlichen Nachteile abhängig gemacht werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12000247","since":"1949-07-23"} -->
+<!-- {"label":"§ 24","id":"LBG40002109","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **Übertretungen und Strafen.**
 **§ 24.**
-(1) Jede Übertretung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Anordnungen wird, insoferne nicht der Tatbestand einer gerichtlich strafbaren Handlung vorliegt, als Verwaltungsübertretung von der Agrarbehörde erster Instanz mit einer Geldstrafe bis zu 500 S, im Nichteinbringungsfalle mit Arrest bis zu vier Wochen, bei erschwerenden Umständen oder im Falle der Wiederholung an Stelle oder neben der Geldstrafe mit Arrest bis zu vier Wochen geahndet.
+(1) Jede Übertretung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Anordnungen wird, insoferne nicht der Tatbestand einer gerichtlich strafbaren Handlung vorliegt, als Verwaltungsübertretung von der Agrarbehörde erster Instanz mit einer Geldstrafe bis zu 36 Euro, im Nichteinbringungsfalle mit Arrest bis zu vier Wochen, bei erschwerenden Umständen oder im Falle der Wiederholung an Stelle oder neben der Geldstrafe mit Arrest bis zu vier Wochen geahndet.
 (2) Der im Absatz 1 bezeichneten Strafe unterliegt auch, wer ohne Zustimmung der Agrarbehörde oder des Berechtigten vorsätzlich oder fahrlässig im Sinne des § 20, Abs. 2, angebrachte Zeichen, Marken (Pflöcke, Steine) und Signale entfernt.
 (3) Im Straferkenntnisse ist auch über die aus der Verwaltungsübertretung abgeleiteten privatrechtlichen Ansprüche zu entscheiden (§ 57, VStG.)
 

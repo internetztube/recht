@@ -791,14 +791,15 @@ Die im Verfahren nach diesem Gesetz erforderlichen Eingaben und sonstigen Schrif
 Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 lit. b und 51 Abs. 1 geforderte Anzahl der zum Gemeinderat Wahlberechtigten ist die Anzahl der anläßlich der letzten Wahl zum jeweiligen Gemeinderat endgültig Wahlberechtigten und für die im § 61 Abs. 1 geforderte Anzahl die Anzahl der in den abgeschlossenen Stimmlisten (§ 58) eingetragenen Stimmberechtigten maßgebend.
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG12003234","since":"1988-10-12"} -->
+<!-- {"label":"§ 67","id":"LBG40002139","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
+**§ 67**
 **Strafbestimmungen**
-§ 67. (1) Eine Übertretung begeht, wer
+(1) Eine Übertretung begeht, wer
 - a) sich vorsätzlich mehr als einmal in Antragslisten für eine Volksbefragung (§ 10) oder Volksabstimmung (§ 53) oder in Unterstützungslisten für eine Bürgerinitiative (§ 47) einträgt oder auf einer dieser Listen eine Unterschrift fälscht,
 - b) den Verboten der §§ 25 und 58 über die Werbung für die Abstimmung, die Ansammlung von Menschen und das Tragen von Waffen zuwiderhandelt,
 - c) die Anordnungen des Leiters der Wahlbehörde zur Aufrechterhaltung der Ruhe und Ordnung bei der Abstimmungshandlung nicht befolgt (§§ 27 und 58),
 - d) Wörter, Bemerkungen oder Zeichen auf Stimmkuverts anbringt (§§ 31 und 58),
 - e) unbefugt amtliche Stimmzettel (§§ 32 und 59) oder dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt.
-(2) Übertretungen nach Abs. 1 sind, wenn keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde bis zu 10000 S, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen.
+(2) Übertretungen nach Abs. 1 sind, wenn keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde bis zu 730 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen.
 (3) Bei Übertretungen nach Abs. 1 lit. e können die betreffenden Stimmzettel für verfallen erklärt werden.

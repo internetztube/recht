@@ -183,11 +183,11 @@ Die Gemeinden haben ihre in den §§ 4 und 9 Abs. 4 geregelten Aufgaben im eigen
 Gegen Entscheidungen der Bezirksverwaltungsbehörden ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12000911","since":"1965-03-18"} -->
+<!-- {"label":"§ 19","id":"LBG40002032","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 19**
 **Strafbestimmungen**
-(1) Wer den Bestimmungen des § 3 Abs. 1 und 4, der §§ 5, 6, 8 und 9 Abs. 1 und 2, des § 10 Abs. 1 und 2, des § 11 Abs. 1, der §§ 12, 13 Abs. 1 und 2, des § 14 Abs. 1 und 2, des § 17 Abs. 2, 3 und 4 zuwider handelt, ist von der Bezirksverwaltungsbehörde mit Geld bis zu S 3.000,- im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen, zu bestrafen.
+(1) Wer den Bestimmungen des § 3 Abs. 1 und 4, der §§ 5, 6, 8 und 9 Abs. 1 und 2, des § 10 Abs. 1 und 2, des § 11 Abs. 1, der §§ 12, 13 Abs. 1 und 2, des § 14 Abs. 1 und 2, des § 17 Abs. 2, 3 und 4 zuwider handelt, ist von der Bezirksverwaltungsbehörde mit Geld bis zu 220 Euro im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen, zu bestrafen.
 (2) Mit dem Straferkenntnis kann auch der Ersatz des offenkundig durch die strafbare Handlung verursachten Schadens auferlegt werden.
 
 ## § 20

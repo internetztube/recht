@@ -1190,7 +1190,7 @@ Wenn Funktionen nach diesem Gesetz von Frauen ausgeübt werden, so kann die weib
 Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständigkeiten der Landesregierung, der Landeswahlbehörde und der Bezirkswahlbehörden und mit Ausnahme der Strafbestimmungen, solche des eigenen Wirkungsbereiches der Gemeinde.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG12004476","since":"1992-07-01"} -->
+<!-- {"label":"§ 109","id":"LBG40002043","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 109**
 **Strafbestimmungen**
@@ -1200,7 +1200,7 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 - 3. die Anordnungen des Leiters der Wahlbehörde zur Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung nicht befolgt (§ 51),
 - 4. Wörter, Bemerkungen oder Zeichen auf Wahlkuverts anbringt (§ 56 Abs. 2),
 - 5. unbefugt amtliche Stimmzettel (§§ 57, 73 Abs. 3 und 96) oder dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt.
-(2) Übertretungen nach Abs. 1 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 10.000 S zu bestrafen.
+(2) Übertretungen nach Abs. 1 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 730 Euro zu bestrafen.
 (3) Bei Übertretungen nach Abs. 1 Z 5 können die betreffenden Stimmzettel für verfallen erklärt werden.
 
 ## § 110

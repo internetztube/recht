@@ -1203,7 +1203,7 @@ Solange die Gesamtkosten des Verfahrens nicht feststehen, sind Vorschüsse zulä
 (4) Für die Einbringung rückständiger Geldleistungen gilt das Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 472/1995. Zur Eintreibung solcher Geldleistungen wird den Zusammenlegungs-, Flurbereinigungs- und Agrargemeinschaften als den Anspruchsberechtigten die Einbringung im Verwaltungswege (politische Exekution) gewährt.
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40009675","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 106","id":"LBG40002052","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **Übertretungen und Strafen**
 **§ 106**
@@ -1211,8 +1211,8 @@ Solange die Gesamtkosten des Verfahrens nicht feststehen, sind Vorschüsse zulä
 - a) Einrichtungen, Zeichen oder Markierungen, die zur Vorbereitung oder Durchführung einer agrarischen Operation dienen, beschädigt, beseitigt, versetzt, unkenntlich macht oder zerstört;
 - b) den von der Agrarbehörde nach diesem Gesetz getroffenen Anordnungen, insbesondere den auf Grund dieses Gesetzes erlassenen Verordnungen und Bescheiden, zuwiderhandelt;
 - c) die Organe der Agrarbehörde oder die von der Agrarbehörde ermächtigten Personen bei der Ausübung ihrer nach diesem Gesetz zuständigen Befugnisse abhält oder behindert,
-begeht eine Verwaltungsübertretung und wird unbeschadet einer allfälligen strafgerichtlichen Ahndung mit einer Geldstrafe bis zu S 30.000,-- oder Arrest bis zu sechs Wochen bestraft.
-(2) Wer die Vollversammlungen, Vorstands- oder Ausschußsitzungen von Agrargemeinschaften, Zusammenlegungs-, Erhaltungs- oder Flurbereinigungsgemeinschaften durch ungebührliches Verhalten stört, weiters, wer seinen Pflichten als Mitglied oder Organ einer Agrargemeinschaft trotz Aufforderung der Agrarbehörde nicht nachkommt, begeht eine Verwaltungsübertretung und wird mit einer Geldstrafe bis zu S 1.000,-- oder Arrest bis zu zwei Wochen bestraft.
+begeht eine Verwaltungsübertretung und wird unbeschadet einer allfälligen strafgerichtlichen Ahndung mit einer Geldstrafe bis zu 2.200 Euro oder Arrest bis zu sechs Wochen bestraft.
+(2) Wer die Vollversammlungen, Vorstands- oder Ausschußsitzungen von Agrargemeinschaften, Zusammenlegungs-, Erhaltungs- oder Flurbereinigungsgemeinschaften durch ungebührliches Verhalten stört, weiters, wer seinen Pflichten als Mitglied oder Organ einer Agrargemeinschaft trotz Aufforderung der Agrarbehörde nicht nachkommt, begeht eine Verwaltungsübertretung und wird mit einer Geldstrafe bis zu 73 Euro oder Arrest bis zu zwei Wochen bestraft.
 (3) Im Straferkenntnis ist auch über die aus der Verwaltungsübertretung abgeleiteten privatrechtlichen Ansprüche zu entscheiden (§ 57 des Verwaltungsstrafgesetzes 1991 - VStG, BGBl. Nr. 52, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 620/1995).
 
 ## § 107

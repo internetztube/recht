@@ -337,7 +337,7 @@ mitzuwirken.
 Alle nach diesem Gesetz zur Rettung Verpflichteten haben diese in jenem Umfang zu leisten als sie ohne Gefährdung der eigenen und der persönlichen Sicherheit der ihnen hiebei unterstellten Personen in der Lage sind.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG12003033","since":"1986-04-01"} -->
+<!-- {"label":"§ 35","id":"LBG40002056","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 35**
 **Strafbestimmungen**
@@ -352,8 +352,8 @@ dieses Gesetzes betrauten Organen die zur Katastrophenbekämpfung erforderlichen
 - 7. sich entgegen den Vorschriften des § 24 Abs. 2 so verhält, daß hiedurch Einsatzmaßnahmen behindert werden;
 - 8. mutwillig den Einsatz des Katastrophenhilfsdienstes veranlaßt oder einen Umstand herbeiführt, der den Einsatz des Katastrophenhilfsdienstes zur Folge hat;
 - 9. den in den auf Grund dieses Gesetzes ergangenen Verordnungen oder Bescheiden festgelegten Geboten oder Verboten zuwiderhandelt.
-(2) Die Verwaltungsübertretungen nach Abs. 1 werden mit Geldstrafen bis zu S 30.000,- von der Bezirksverwaltungsbehörde bestraft.
-(3) Bei erschwerenden Umständen kann eine Geldstrafe bis zu S 100.000,- verhängt werden.
+(2) Die Verwaltungsübertretungen nach Abs. 1 werden mit Geldstrafen bis zu 2.200 Euro von der Bezirksverwaltungsbehörde bestraft.
+(3) Bei erschwerenden Umständen kann eine Geldstrafe bis zu 7.300 Euro verhängt werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG12003034","since":"1986-04-01"} -->

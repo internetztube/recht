@@ -94,11 +94,11 @@ Name und Wohnort des Buschenschenkers, Betriebsstandort (Erzeugungsstätte), die
 (2) Die Gemeinde kann jedoch die Ausübung des Buschenschankes jederzeit untersagen, wenn ein Umstand eintritt oder hervorkommt, der gemäß Abs. 1 zur Untersagung verpflichtet hätte.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12002296","since":"1979-09-27"} -->
+<!-- {"label":"§ 10","id":"LBG40002039","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 10**
 **Strafbestimmungen**
-(1) Wer den Bestimmungen der §§ 2, 3, 4, 5, 6, 7 und 8 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu S 5.000,- zu bestrafen.
+(1) Wer den Bestimmungen der §§ 2, 3, 4, 5, 6, 7 und 8 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 360 Euro zu bestrafen.
 (2) Im Falle einer Bestrafung nach Abs. 1 oder einer solchen wegen unbefugter Ausübung des Gastgewerbes nach den Vorschriften der Gewerbeordnung hat die Bezirksverwaltungsbehörde dem Buschenschenker die Ausübung des Buschenschankes dann zu untersagen, wenn nach den Umständen des Einzelfalles eine Wiederholungsgefahr zu erkennen ist, so insbesondere bei wiederholter einschlägiger Bestrafung. Die Untersagung kann auf die Dauer des jeweilig laufenden Buschenschankes oder auch auf einen nach Monaten oder Jahren kalendermäßig zu bemessenden Zeitraum ausgesprochen werden, jedoch darf der Untersagungszeitraum zwei Jahre nicht übersteigen. Von der Untersagung ist die Gemeinde zu verständigen.
 
 ## § 11

@@ -216,18 +216,18 @@ Die Geltendmachung von Ansprüchen der Gemeinde gemäß § 17, die Entgegennahme
 Unter Behörde nach diesem Gesetz ist die im Sinne des Fortgesetzes 1975 zuständige Behörde zu verstehen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12003115","since":"1987-09-17"} -->
+<!-- {"label":"§ 23","id":"LBG40002053","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **Strafbestimmungen**
 **§ 23**
 (1) Wer
-  - a) 1. entgegen § 11 eine Windschutzanlage aufläßt;
+- a) 1. entgegen § 11 eine Windschutzanlage aufläßt;
   - 2. die Meldung von Waldbränden oder die Weitergabe dieser Meldung entgegen § 13 nicht durchführt;
   - 3. entgegen § 15 bei Waldbränden nicht Hilfe leistet oder die zur Brandbekämpfung erforderlichen Hilfsmittel nicht beistellt;
   - 4. Holz oder andere Gegenstände entgegen § 19 im Hochwasserabflußbereich eines Wildbaches lagert;
-  - b) 1. Nutzungen in Windschutzanlagen entgegen § 9 vornimmt;
+- b) 1. Nutzungen in Windschutzanlagen entgegen § 9 vornimmt;
   - 2. die Wiederbewaldung entgegen § 10 nicht oder nicht rechtzeitig vornimmt;
-  - c) 1. entgegen § 9 nicht rechtzeitig den geplanten Beginn der Fällungen in Windschutzanlagen anmeldet;
+- c) 1. entgegen § 9 nicht rechtzeitig den geplanten Beginn der Fällungen in Windschutzanlagen anmeldet;
   - 2. entgegen § 19 bei Fällungen nicht die nötigen Vorkehrungen trifft,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
-(2) Diese Übertretungen sind in den Fällen der lit. a) mit einer Geldstrafe bis zu S 60.000,-, der lit. b) mit einer Geldstrafe bis zu S 30.000,-, der lit. c) mit einer Geldstrafe bis zu S 3.000,- zu ahnden.
+(2) Diese Übertretungen sind in den Fällen der lit. a) mit einer Geldstrafe bis zu 4.360 Euro, der lit. b) mit einer Geldstrafe bis zu 2.200 Euro, der lit. c) mit einer Geldstrafe bis zu 220 Euro zu ahnden.

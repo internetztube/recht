@@ -210,11 +210,11 @@ Innerhalb einer Woche vom Tag der Verlautbarung (§ 19 Absatz 2) an kann das von
 (2) Die Landesregierung hat das Volksbegehren unverzüglich dem Landtag zur geschäftsordnungsmäßigen Behandlung zu übermitteln.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12002560","since":"1982-10-04"} -->
+<!-- {"label":"§ 23","id":"LBG40002111","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 23**
 **Strafen**
-Wer in der Antragsliste eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3.000 Schilling, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+Wer in der Antragsliste eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12002561","since":"1982-10-04"} -->

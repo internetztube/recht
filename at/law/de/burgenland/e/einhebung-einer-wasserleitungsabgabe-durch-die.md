@@ -35,7 +35,7 @@ Gemeinden, die entweder für sich allein oder im Verband mit anderen eine Wasser
 Wurde für eine Baulichkeit bereits vor dem Inkrafttreten dieses Gesetzes ein Betrag entrichtet, der als Abgabe im Sinne dieses Gesetzes anzusehen wäre, verringert sich die Abgabe um den bereits bezahlten Betrag. Ist dieser höher als die von der Gemeinde auf Grund dieses Gesetzes vorgeschriebene Abgabe, ist der Mehrbetrag zurückzuzahlen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40009521","since":"1974-07-01","amended_by":"LGBl. Nr. 19/1974"} -->
+<!-- {"label":"§ 4","id":"LBG40002151","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **IV. Ausmaß der Abgabe**
 **§ 4**
@@ -43,8 +43,7 @@ Wurde für eine Baulichkeit bereits vor dem Inkrafttreten dieses Gesetzes ein Be
 (2) Die Berechnungsfläche wird in der Weise ermittelt, daß die Hälfte der verbauten Fläche mit der um eins erhöhten Zahl der an die öffentliche Wasserleitung angeschlossenen Geschosse multipliziert wird.
 In der Berechnungsfläche sind Nebenräume, die nicht unmittelbar der Erzeugung, dem Vertrieb oder einer Dienstleistung dienen, sowie landwirtschaftliche Nebengebäude (wie Scheunen, Ställe, Kammern u. dgl.) nicht einzubeziehen.
 (3) Der Einheitssatz ist durch Gemeinderatsbeschluß festzusetzen; er darf 20 v.H. jenes Betrages, der unter Zugrundelegung der im Zeitpunkte des Gemeinderatsbeschlusses für die gesamte Wasserleitungsanlage erforderlichen Baukosten auf den laufenden Meter des Wasserleitungsnetzes (Hauptleitung ohne Anschlußleitung) durchschnittlich entfällt, nicht übersteigen. Die vom Gemeinderat der Ermittlung des Einheitssatzes zugrundegelegten Baukosten sowie die Länge des Wasserleitungsnetzes sind öffentlich kundzumachen. Bei Gemeinden, die einem Wasserleitungsverband angehören, ist neben etwaigen anderen Baukosten jener Beitrag als Baukostenbeitrag im Sinne dieses Gesetzes anzusehen, den die Gemeinde selbst an den Verband zu entrichten hat.
-(4) Unbeschadet der vorstehenden Bestimmungen über die Berechnung der Abgabe darf diese für Wohngebäude den Höchstbetrag von 12.000,-
-S nicht übersteigen. Bei Wohngebäuden mit mehr als zwei Wohnungen sowie bei zusammengehörigen Wohnhausanlagen mit mehr als zwei Wohnungen in verschiedenen Gebäuden erhöht sich der Höchstbetrag für jede weitere Wohnung um 6.000,- S. Bei Anschlußleitungen, deren Herstellungskosten die durchschnittlichen Kosten einer Anschlußleitung um mehr als 50 Prozent übersteigen, erhöht sich die Abgabe um die gesamten Mehrkosten.
+(4) Unbeschadet der vorstehenden Bestimmungen über die Berechnung der Abgabe beträgt darf diese für Wohngebäude den Höchstbetrag von 870 Euro nicht übersteigen. Bei Wohngebäuden mit mehr als zwei Wohnungen sowie bei zusammengehörigen Wohnhausanlagen mit mehr als zwei Wohnungen in verschiedenen Gebäuden erhöht sich der Höchstbetrag für jede weitere Wohnung um 435 Euro. Bei Anschlußleitungen, deren Herstellungskosten die durchschnittlichen Kosten einer Anschlußleitung um mehr als 50 Prozent übersteigen, erhöht sich die Abgabe um die gesamten Mehrkosten.
 (5) Nach jedem Um- und Zubau von Baulichkeiten ist das Ausmaß der Abgabe nach den vorstehenden Bestimmungen neu zu berechnen. Bei der danach vorzunehmenden Abgabenvorschreibung ist ein früher bezahlter Betrag (§ 3) oder der auf Grund dieses Gesetzes vorgeschriebene und bereits entrichtete Betrag in Abzug zu bringen.
 
 ## § 5

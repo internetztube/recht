@@ -530,15 +530,15 @@ Es ist verboten:
 (5) Die Bezirksverwaltungsbehörde hat die Ausstellung von Fischereigastkarten für einen angemessenen Zeitraum, längstens jedoch für die Dauer von zwei Jahren zu verweigern oder bereits ausgestellte Fischereigastkarten ohne Rückersatz der hiefür erlegten Abgaben einzuziehen, wenn der Fischereiausübungsberechtigte wegen Übertretung der Vorschriften dieses Gesetzes hinsichtlich der Fischereigastkarte bestraft wurde.
 
 ## § 63c
-<!-- {"label":"§ 63c","id":"LBG12000315","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
+<!-- {"label":"§ 63c","id":"LBG40002050","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 63c.**
 (1) Für die Ausstellung der Fischereikarten und Fischereigastkarten sind folgende Abgaben zu entrichten:
-- a) für die für das laufende Kalenderjahr ausgestellte Fischereikarte S 20,-,
-- b) für die für drei aufeinanderfolgende Kalenderjahre ausgestellte Fischereikarte S 50,-
+- a) für die für das laufende Kalenderjahr ausgestellte Fischereikarte 1,45 Euro
+- b) für die für drei aufeinanderfolgende Kalenderjahre ausgestellte Fischereikarte 3,60 Euro
 und
-- c) für die Fischereigastkarte S 5,-.
-(2) Für die Ausstellung eines Duplikates der Fischereikarte ist eine Abgabe von S 5,- zu entrichten.
+- c) für die Fischereigastkarte 35 Cent.
+(2) Für die Ausstellung eines Duplikates der Fischereikarte ist eine Abgabe von 36 Cent zu entrichten.
 (3) Die Abgaben fließen dem Lande zu.
 
 ## § 64
@@ -621,11 +621,11 @@ Gegen Bescheide der Bezirksverwaltungsbehörden steht die Berufung an die Landes
 Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze erfolgenden Amtshandlungen besondere Verwaltungsabgaben auf Grund des Gesetzes vom 3. Juli 1929, LGBl. Nr. 60, einzuheben sind und welche Tarifsätze hiebei zur Anwendung kommen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40010316","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
+<!-- {"label":"§ 73","id":"LBG40002051","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **VII. Übertretungen und Strafen**
 **§ 73.**
-(1) Übertretungen dieses Gesetzes werden, soferne die Tat nicht nach anderen Gesetzen mit einer strengeren Strafe bedroht ist, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit einer Geldstrafe bis zu S 3.000,- oder Arrest bis zu 6. Wochen bestraft.
+(1) Übertretungen dieses Gesetzes werden, soferne die Tat nicht nach anderen Gesetzen mit einer strengeren Strafe bedroht ist, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit einer Geldstrafe bis zu 220 Euro oder Arrest bis zu 6. Wochen bestraft.
 (2) Bei Übertretungen, die von Fischereiberechtigten selbst beim Fischfange oder von Händlern und Wirten durch unstatthafte Feilhaltung, Verabreichung oder Versendung von Fischen begangen werden, kann zugleich auf den Verfall der wider die Vorschriften gefangenen, feilgehaltenen, verabreichten oder versendeten Fische erkannt werden.
 (3) Bei Übertretungen, die mit Anwendung verbotener Fischereigeräte oder Vertilgungsmittel begangen wurden, kann auf deren Verfall erkannt werden, ohne Unterschied, ob sie dem Übertreter gehören oder nicht.
 (4) Bei Übertretungen der Vorschriften des § 63 dieses Gesetzes kann auf den Verfall der gefangenen Fische und der Fischereigeräte erkannt werden.

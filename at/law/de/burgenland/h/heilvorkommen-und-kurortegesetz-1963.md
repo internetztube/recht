@@ -352,11 +352,11 @@ Für folgende Personen wird eine Ermäßigung der Kurtaxe im nachstehenden Ausma
 | c) | Personen, die von einem Sozialversicherungsträger eingewiesen werden | 25 % |
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40010552","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 25","id":"LBG40002065","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 25**
 **Ausmaß und Berechnung der Kurtaxen**
-(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens 15 und höchstens 30 Schilling. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
+(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens ein und höchstens 2,10 Euro. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§ 17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
 (2) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigem Aufenthalt der Ankunfts- und Abreisetag als 1 Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu 3 Monaten berechnet werden.
 
 ## § 26
@@ -496,7 +496,7 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 - e) die Entschädigung für enteignete Grundstücke hat in erster Linie durch ein entsprechendes Ersatzgrundstück zu erfolgen. Auf Verlangen des Eigentümers ist das ganze Grundstück abzulösen, wenn der nach einer Enteignung verbleibende Rest nicht mehr zweckentsprechend zu nutzen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40010563","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 37","id":"LBG40002066","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 37**
 **Strafbestimmungen**
@@ -505,8 +505,8 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 - b) Produkte von Heilvorkommen entgegen den Bestimmungen des § 10 vertreibt bzw. versendet oder
 - c) eine Kuranstalt oder Kureinrichtung ohne Bewilligung entgegen den Bestimmungen des § 31 betreibt, oder
 - d) die Bestimmungen der Verschwiegenheitspflicht gemäß § 34 verletzt.
-(2) Übertretungen nach Abs. 1 sind mit Geldstrafe bis zu S 30.000,-, im Falle der Uneinbringlichkeit der Geldstrafe mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
-(3) Produkte, die entgegen den Bestimmungen dieses Gesetzes vertriebenoder versendet werden, und Werbematerial, das den Bestimmungen dieses Gesetzes nicht entspricht, sind für verfallen zu erklären.
+(2) Übertretungen nach Abs. 1 sind mit Geldstrafe bis zu 2.200 Euro, im Falle der Uneinbringlichkeit der Geldstrafe mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
+(3) Produkte, die entgegen den Bestimmungen dieses Gesetzes vertrieben oder versendet werden, und Werbematerial, das den Bestimmungen dieses Gesetzes nicht entspricht, sind für verfallen zu erklären.
 (4) Geldstrafen und der Erlös verfallener Gegenstände aus in einem Kurort begangenen Verwaltungsübertretungen (Abs. 1) haben dem in Betracht kommenden Kurfonds zuzufließen.
 
 ## § 38

@@ -130,12 +130,12 @@ Spätestens drei Monate nach Anschluß an die öffentliche Kanalisationsanlage h
 (7) Für jeden nach Abs. 1 oder 2 zu entsorgenden Bau oder sonstige Anlage ist ein Schmutzwasserabfuhrnachweis zu führen, der insbesondere die Bezeichnung und das Fassungsvermögen jedes Schmutzwasserbehälters, das Datum der jeweiligen Schmutzwasserabholung, die abgeholte Schmutzwassermenge sowie die Bestätigung der Abholung zu enthalten hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12003831","since":"1990-03-31"} -->
+<!-- {"label":"§ 10","id":"LBG40002057","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 10**
 **Strafbestimmungen**
-(1) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit Geldstrafe von 5.000 S bis 50.000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht, wer seine Verpflichtung zur Einleitung der Abwässer in die bewilligte öffentliche Kanalisationsanlage nicht erfüllt (§ 2 Abs. 1 und § 3).
-(2) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit Geldstrafe von 1.000 S bis 10.000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu drei Tagen zu bestrafen ist, begeht, wer
+(1) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit Geldstrafe von 360 Euro bis 3.600 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht, wer seine Verpflichtung zur Einleitung der Abwässer in die bewilligte öffentliche Kanalisationsanlage nicht erfüllt (§ 2 Abs. 1 und § 3).
+(2) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit Geldstrafe von 73 Euro bis 730 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu drei Tagen zu bestrafen ist, begeht, wer
 - 1. den Kanalanschluß entgegen der Festlegung durch die Behörde herstellt oder herstellen läßt (§ 5 Abs. 2);
 - 2. den Kanalanschluß entgegen den Bestimmungen des § 5 Abs. 3 bis 5 errichtet;
 - 3. Verstopfungen von Hauskanälen oder Anschlußkanälen nicht unverzüglich dem Kanalisationsunternehmer anzeigt oder deren Behebung nicht unverzüglich veranlaßt (§ 5 Abs. 6);

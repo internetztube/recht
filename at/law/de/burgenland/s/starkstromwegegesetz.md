@@ -235,7 +235,7 @@ Die im Zuge eines elektrizitätsrechtlichen Verfahrens getroffenen Übereinkomme
 Behörde im Sinne dieses Gesetzes ist die Landesregierung. Die Durchführung von Strafverfahren obliegt in I. Instanz den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12001616","since":"1971-03-16"} -->
+<!-- {"label":"§ 23","id":"LBG40002122","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 23**
 **Strafbestimmungen**
@@ -244,7 +244,7 @@ Behörde im Sinne dieses Gesetzes ist die Landesregierung. Die Durchführung von
 - b) wer Auflagen in Bescheiden, die nach diesem Gesetze erlassen werden, nicht erfüllt;
 - c) wer die Anzeige der dauernden Außerbetriebnahme einer bewilligten elektrischen Leitungsanlage unterläßt (§ 9 Abs. 4);
 - d) wer die Abtragungspflicht nach § 10 Abs. 5 nicht erfüllt.
-(2) Verwaltungsübertretungen nach Abs. 1 lit. a und b sind mit Geldstrafe bis zu 30.000 Schilling, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen, Verwaltungsübertretungen nach Abs. 1 lit. c und d mit Geldstrafen bis zu 10.000 Schilling, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen von der Bezirksverwaltungsbehörde zu bestrafen.
+(2) Verwaltungsübertretungen nach Abs. 1 lit. a und b sind mit Geldstrafe bis zu 2.200 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen, Verwaltungsübertretungen nach Abs. 1 lit. c und d mit Geldstrafen bis zu 730 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen von der Bezirksverwaltungsbehörde zu bestrafen.
 (3) Wurde eine elektrische Leitungsanlage, deren Errichtung, Änderung oder Erweiterung bewilligungspflichtig ist, ohne Bewilligung errichtet, geändert oder erweitert, so beginnt die Verjährung erst nach Beseitigung des gesetzwidrigen Zustandes.
 
 ## § 24

@@ -328,7 +328,7 @@ Die Organe der Bundesgendarmerie haben - ausgenommen Fälle des § 25 Abs. 1 Z 1
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 10 Abs. 3 bis 6, 11; 14 Abs. 3.; 17 Abs. 1; 19; 20) fallen in deren eigenen Wirkungsbereich.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12007313","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
+<!-- {"label":"§ 25","id":"LBG40002116","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **IX. Abschnitt**
 **§ 25**
@@ -352,9 +352,9 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 
 - 16. Gegenstände der in § 10 Abs. 7 Z 3 erwähnten Art in Veranstaltungsstätten einbringt (§ 10 Abs. 9).
 - 17. als Veranstalter von pferdesportlichen Veranstaltungen nach den näheren Bestimmungen des § 25a Pferde, die in einem österreichischen Zuchtbuch eingetragen sind oder sonst ihren Ursprung in Österreich haben, gegenüber Pferden, die in einem anderen Mitgliedsstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in einem Zuchtbuch eingetragen sind oder sonst dort ihren Ursprung haben, bevorzugt behandelt oder eine solche Behandlung zulässt.
 (2) Übertretungen nach Abs. 1 sind, sofern keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde
-- 1. in den Fällen der Z 2 bis 8 und Z 12 bis 17 mit Geldstrafe bis zu S 20.000,--,
-- 2. in den Fällen der Z 1 und 9 mit Geldstrafe bis zu S 50.000,--,
-- 3. in den Fällen der Z 10 und 11 mit Geldstrafe bis zu S 200.000,--
+- 1. in den Fällen der Z 2 bis 8 und Z 12 bis 17 mit Geldstrafe bis zu 1.450 Euro,
+- 2. in den Fällen der Z 1 und 9 mit Geldstrafe bis zu 3.600 Euro,
+- 3. in den Fällen der Z 10 und 11 mit Geldstrafe bis zu 14.500 Euro
 zu bestrafen.
 (3) Der Versuch ist strafbar.
 (4) Im Wiederholungsfall oder bei Vorliegen sonstiger erschwerender Umstände können Gegenstände, die zur Begehung einer Verwaltungsübertretung verwendet wurden, nach Maßgabe des § 17 VStG für verfallen erklärt werden. Beim gesetzwidrigen Betrieb von Spielapparaten unterliegt auch der darin befindliche Inhalt dem Verfall.

@@ -69,14 +69,14 @@ unterliegen.
 (2) Die Bestimmungen dieses Gesetzes gelten ferner nicht für Grenzbäume.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12003385","since":"1989-03-09"} -->
+<!-- {"label":"§ 7","id":"LBG40002141","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 7**
 Wer
 - a) in geringerer als der zulässigen Entfernung von der Grenze eines Grundstückes Bäume, Sträucher oder Weinstöcke pflanzt,
 - b) bei Umwandlung einer Weingartenkultur oder bei Nachpflanzungen den vorgeschriebenen Abstand zur Nachbargrenze nicht einhält,
 - c) Umzäunungen von Grundstücken entgegen § 5 in geringerer als der vorgeschriebenen Entfernung errichtet,
-ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu S 15.000,- zu betrafen.
+ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1.090 Euro zu betrafen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12003386","since":"1989-03-09"} -->

@@ -102,10 +102,10 @@ Das Aufsuchen von Dienststellen und Anstalten des Bundes, des Landes, der Gemein
 (2) Die Landesregierung hat die von ihr erteilten Sammelbewilligungen im Landesamtsblatt für das Burgenland kundzumachen. Die Bezirksverwaltungsbehörden haben die Landesregierung und die Gemeinden, auf deren Gebiet sich die Sammelbewilligung erstreckt, vor Beginn der Sammlung von der erteilten Bewilligung zu benachrichtigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12001559","since":"1969-12-31"} -->
+<!-- {"label":"§ 10","id":"LBG40002123","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 10**
-(1) Übertretungen des § 2 Abs. 1, § 5 Abs. 3 - 6, § 6, § 7 und § 8 Abs. 2 werden von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu S 3.000,- oder mit Arrest bis zu zwei Wochen oder mit Verfall des Sammlungsergebnisses bestraft. Bei Überwiegen erschwerender Umstände sind diese Strafen nebeneinander zu verhängen. Der Verfall des Sammlungsergebnisses ist auch auszusprechen, wenn keine bestimmte Person verfolgt oder bestraft werden kann.
+(1) Übertretungen des § 2 Abs. 1, § 5 Abs. 3 - 6, § 6, § 7 und § 8 Abs. 2 werden von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 220 Euro oder mit Arrest bis zu zwei Wochen oder mit Verfall des Sammlungsergebnisses bestraft. Bei Überwiegen erschwerender Umstände sind diese Strafen nebeneinander zu verhängen. Der Verfall des Sammlungsergebnisses ist auch auszusprechen, wenn keine bestimmte Person verfolgt oder bestraft werden kann.
 (2) Unbeschadet einer etwaigen strafgerichtlichen Ahndung unterliegt der im Abs. 1 festgesetzten Strafe auch, wer in Ausnützung des Wohltätigkeitssinnes der Bevölkerung und ihrer Bereitwilligkeit zu spenden, bei der Durchführung einer Sammlung wider besseres Wissen Angaben macht oder Mitteilungen verbreiten läßt, die geeignet sind, die um Spenden angesprochenen Personen irrezuführen.
 (3) Die Geldstrafen, die verfallenen Geldbeträge und der Erlös verfallener Gegenstände fließen dem Land zu.
 

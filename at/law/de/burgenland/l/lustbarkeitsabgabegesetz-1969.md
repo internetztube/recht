@@ -109,15 +109,15 @@ Der Gemeinderat setzt die Höhe der Abgabe in vollen Hundertteilen des Eintritts
 (2) Die als Kartensteuer eingehobene Lustbarkeitsabgabe von ständigen Theater- und Lichtspielunternehmungen ist am 15. jeden Monates für den Vormonat fällig und auf Grund einer Lustbarkeitsabgabeerklärung des Abgabeschuldners beim Gemeindeamt (Magistrat) zu entrichten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40001053","since":"2000-11-28","amended_by":"LGBl. Nr. 71/2000"} -->
+<!-- {"label":"§ 10","id":"LBG40002102","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **III. Pauschalabgabe**
 **Höhe der Abgabe**
 **§ 10**
 (1) Für Volksbelustigungen (§ 2 Abs. 1 Z 3) beträgt die Pauschalabgabe pro Tag das Zwanzigfache des Einzelpreises oder Einsatzes.
-(2) Für das Halten eines Schau-, Scherz-, Spiel-, Geschicklichkeits- oder ähnlichen Apparates an öffentlichen Orten, in Gastgewerbebetrieben sowie in sonstigen jedermann zugänglichen Räumen beträgt die Pauschalabgabe pro Monat das Zweihundertfache des höchstmöglichen Einsatzes, für das Halten von automatischen Kegelbahnen, soweit ein von der Gemeinde plombiertes Zählwerk eingebaut ist, bis zu 10 v.H. des Einspielergebnisses, sonst S 400.- monatlich für jede Bahn. Die Pauschalabgabe von monatlich S 400,-- pro Apparat gilt auch für das Halten eines Dart- und Billardapparates.
-(3) Für Veranstaltungen, die ohne Ausgabe von Eintrittskarten in öffentlichen oder für den Veranstaltungszweck besonders in Anspruch genommenen Räumlichkeiten oder im Freien stattfinden, wird die Abgabe nach der Größe der benützten Zuschauerfläche bemessen und beträgt für je angefangene 10 m2 S 15,-, für Veranstaltungen im Freien die Hälfte.
-(4) Für das Halten einer Vorrichtung zur mechanischen Wiedergabe von Musikstücken oder Deklamationen (Musikautomaten, Plattenspieler, Lautsprecheranlagen und dergleichen) an öffentlichen Orten, in Gastgewerbebetrieben sowie in sonstigen jedermann zugänglichen Räumen beträgt die Abgabe S 25,- für je angefangene 10 m2 des benützten Raumes pro Monat; Rundfunk- und Fernsehgeräte gelten nicht als Vorrichtung in diesem Sinne.
+(2) Für das Halten eines Schau-, Scherz-, Spiel-, Geschicklichkeits- oder ähnlichen Apparates an öffentlichen Orten, in Gastgewerbebetrieben sowie in sonstigen jedermann zugänglichen Räumen beträgt die Pauschalabgabe pro Monat das Zweihundertfache des höchstmöglichen Einsatzes, für das Halten von automatischen Kegelbahnen, soweit ein von der Gemeinde plombiertes Zählwerk eingebaut ist, bis zu 10 v.H. des Einspielergebnisses, sonst 29,05 Euro monatlich für jede Bahn. Die Pauschalabgabe von monatlich 29,05 Euro pro Apparat gilt auch für das Halten eines Dart- und Billardapparates.
+(3) Für Veranstaltungen, die ohne Ausgabe von Eintrittskarten in öffentlichen oder für den Veranstaltungszweck besonders in Anspruch genommenen Räumlichkeiten oder im Freien stattfinden, wird die Abgabe nach der Größe der benützten Zuschauerfläche bemessen und beträgt für je angefangene 10 m2 1,05 Euro, für Veranstaltungen im Freien die Hälfte.
+(4) Für das Halten einer Vorrichtung zur mechanischen Wiedergabe von Musikstücken oder Deklamationen (Musikautomaten, Plattenspieler, Lautsprecheranlagen und dergleichen) an öffentlichen Orten, in Gastgewerbebetrieben sowie in sonstigen jedermann zugänglichen Räumen beträgt die Abgabe 1,80 Euro für je angefangene 10 m2 des benützten Raumes pro Monat; Rundfunk- und Fernsehgeräte gelten nicht als Vorrichtung in diesem Sinne.
 (5) Für Veranstaltungen, bei denen weder Eintrittskarten ausgegeben noch die Höhe der Abgabe nach den vorstehenden Bestimmungen festgesetzt werden kann, beträgt die Lustbarkeitsabgabe höchstens 25 v. H. der Bruttoeinnahmen. Ihre Höhe wird vom Gemeinderat festgesetzt (§ 6 Abs. 2).
 
 ## § 11
@@ -136,7 +136,7 @@ Die Pauschalabgabe für Einzelveranstaltungen ist am Tage nach der Veranstaltung
 Zur Entrichtung der Lustbarkeitsabgabe ist der Unternehmer der Veranstaltung, bei gewerbsmäßigen Betrieben der Betriebsinhaber (Pächter) verpflichtet. Im Falle des § 10 Abs. 2 ist Abgabenschuldner der Eigentümer des Apparates; der Inhaber der benützten Räume oder Grundstücke haftet jedoch neben dem Eigentümer des Apparates als Gesamtschuldner.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40009594","since":"1983-10-07","amended_by":"LGBl. Nr. 29/1983"} -->
+<!-- {"label":"§ 13","id":"LBG40002103","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **Strafen**
 **§ 13**
@@ -147,7 +147,7 @@ Wer
 - c) die Teilnahme an Vergnügungsveranstaltungen, für die die Lösung von Eintrittskarten vorgesehen sind, ohne die gem. § 8 (1) erforderliche Vorweisung und Entwertung der Eintrittskarte gestattet;
 - d) den gem. § 8 (3) zu führenden Nachweis über die ausgegebenen Karten weniger als 3 Monate aufbewahrt oder der Gemeinde auf ihr Verlangen nicht vorlegt;
 - e) die gem. §§ 9 und 11 abzugebende Lustbarkeitsabgabeerklärung nicht oder nicht rechtzeitig beim Gemeindeamt (Magistrat) vorlegt.
-(2) Die Verwaltungsübertretung wird im Falle des Abs. 1 lit. a mit Geld bis zum Fünffachen des hinterzogenen, verkürzten oder der Verkürzung ausgesetzten Abgabebetrages, im Falle der Uneinbringlichkeit mit Arrest bis zu einem Monat, in den übrigen Fällen mit Geld bis zu S 5.000,-, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen geahndet.
+(2) Die Verwaltungsübertretung wird im Falle des Abs. 1 lit. a mit Geld bis zum Fünffachen des hinterzogenen, verkürzten oder der Verkürzung ausgesetzten Abgabebetrages, im Falle der Uneinbringlichkeit mit Arrest bis zu einem Monat, in den übrigen Fällen mit Geld bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen geahndet.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG12001391","since":"1969-12-31"} -->

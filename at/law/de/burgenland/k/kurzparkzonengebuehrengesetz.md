@@ -23,11 +23,11 @@ language_status: "official"
 (4) Als Parken im Sinne dieses Gesetzes gilt das Stehenlassen eines Fahrzeuges, das nicht durch die Verkehrslage oder durch sonstige wichtige Umstände erzwungen ist, für mehr als zehn Minuten oder über die Dauer der Durchführung einer Ladetätigkeit hinaus.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12004312","since":"1992-07-01"} -->
+<!-- {"label":"§ 2","id":"LBG40002082","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 2**
 **Höhe der Kurzparkzonengebühr**
-(1) Die Höhe der Kurzparkzonengebühr ist vom Gemeinderat durch Verordnung festzusetzen. Sie darf höchstens zehn Schilling für jede angefangene halbe Stunde betragen.
+(1) Die Höhe der Kurzparkzonengebühr ist vom Gemeinderat durch Verordnung festzusetzen. Sie darf höchstens 73 Cent für jede angefangene halbe Stunde betragen.
 (2) Die Kurzparkzonengebühr ist für alle gebührenpflichtigen Kurzparkzonen in einer Gemeinde in gleicher Höhe festzusetzen.
 
 ## § 3
@@ -137,7 +137,7 @@ Der Nettoertrag der Kurzparkzonengebühr ist für öffentliche Verkehrsflächen 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12004323","since":"1992-07-01"} -->
+<!-- {"label":"§ 13","id":"LBG40002083","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
 
 **§ 13**
 **Strafen**
@@ -145,8 +145,8 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wi
 - 1. durch Handlungen oder Unterlassungen die Abgabe hinterzieht oder fahrlässig verkürzt,
 - 2. der Auskunftspflicht gemäß § 5 nicht nachkommt,
 - 3. sonstigen Geboten oder Verboten der auf Grund dieses Gesetzes erlassenen Verordnungen zuwiderhandelt,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 3.000 S zu bestrafen.
-(2) Bei allen Übertretungen gemäß Abs. 1 können mit Organstrafverfügung Geldstrafen bis zu 300 S eingehoben werden.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 220 Euro zu bestrafen.
+(2) Bei allen Übertretungen gemäß Abs. 1 können mit Organstrafverfügung Geldstrafen bis zu 22 Euro eingehoben werden.
 (3) Die Geldstrafen fließen der Gemeinde zu, in deren Gebiet die Abgabepflicht entstanden ist.
 
 ## § 14
