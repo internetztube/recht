@@ -259,6 +259,23 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (3) Aus der Pensionsversicherung gebühren in den Fällen des Abs. 1 den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an den im Abs. 1 bezeichneten Handlungen, im Falle der Z. 2 durch rechtskräftiges Strafurteil, festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenpensionen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
 (4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
+## § 58
+<!-- {"label":"§ 58","id":"NOR12098534","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
+§ 58. (1) Die Leistungsansprüche ruhen
+- 1. in der Kranken- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 83) bzw. mitversicherter Familienangehöriger (§ 10), für den die Leistung gewährt wird, eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches in einer der dort genannten Anstalten angehalten wird;
+- 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft;
+- 3. in der Pensionsversicherung überdies, solange sich der Anspruchsberechtigte im Ausland aufhält.
+(2) Das Ruhen von Pensionsansprüchen gemäß Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt oder der Auslandsaufenthalt in einem Kalenderjahr nicht zwei Monate überschreitet.
+(3) Im Falle des Abs. 1 Z. 3 tritt ferner das Ruhen nicht ein,
+- 1. wenn durch ein zwischenstaatliches Übereinkommen oder durch eine Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, zur Wahrung der Gegenseitigkeit anderes bestimmt wird;
+- 2. wenn der Versicherungsträger dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt;
+- 3. wenn der Berechtigte in der Zeit vom 4. März 1933 bis 9. Mai 1945 aus politischen oder religiösen Gründen oder aus Gründen der Abstammung ausgewandert ist.
+(4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland mitversicherte Familienangehörige (§ 10) oder Angehörige gemäß § 83, so sind die für diese Angehörigen vorgesehenen Leistungen zu gewähren.
+(5) Hat ein Versicherter, dessen Leistungsanspruch in der Pensionsversicherung ruht, im Inland einen Ehegatten oder Kinder im Sinne des § 128, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten Anspruch auf Hinterbliebenenpension hätten, eine Pension in der Höhe der halben ruhenden Pension mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Pension gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Pension gebühren. Der Anspruch steht dem Ehegatten vor den Kindern zu.
+(6) Leistungen gemäß Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 57 Abs. 4 gilt entsprechend.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12098540","since":"1984-01-01","amended_by":"BGBl. Nr. 591/1983"} -->
 
@@ -271,6 +288,16 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 **Wirksamkeitsbeginn von Änderungen in den Pensionsansprüchen**
 § 64. (1) Die Erhöhung von Pensionen gebührt nur für die Zeit ab Anmeldung des Anspruches. Die Waisenpensionen und Kinderzuschüsse werden über das 18. Lebensjahr hinaus (§ 128) jedoch auch für die Zeit der Erfüllung der Voraussetzungen für diese Leistungen vor der Anmeldung des Anspruches weitergewährt, längstens jedoch bis zu drei Monaten vor der Anmeldung; das gleiche gilt für die Erhöhung von Waisenpensionen sowie für die Erhöhung von Pensionen infolge Zuerkennung von Kinderzuschüssen.
 (2) Die Herabsetzung einer Pension wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Pensionisten oder seines Kindes (§ 128 Abs. 2 Z. 2) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12098542","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Übertragung und Verpfändung von Leistungsansprüchen**
+§ 65. (1) Die Ansprüche auf Geldleistungen nach diesem Bundesgesetz können unbeschadet der Bestimmungen des Abs. 3 rechtswirksam nur in folgenden Fällen übertragen oder verpfändet werden:
+- 1. zur Deckung von Vorschüssen, die dem Anspruchsberechtigten von Sozialversicherungsträgern oder von einem Träger der Sozialhilfe auf Rechnung der Versicherungsleistung nach deren Anfall, jedoch vor deren Flüssigmachung gewährt wurden;
+- 2. zur Deckung von gesetzlichen Unterhaltsansprüchen gegen den Anspruchsberechtigten mit der Maßgabe, daß § 291b EO sinngemäß anzuwenden ist.
+(2) Der Anspruchsberechtigte kann mit Zustimmung des Versicherungsträgers seine Ansprüche auf Geldleistungen auch in anderen als den im Abs. 1 angeführten Fällen ganz oder teilweise rechtswirksam übertragen; der Versicherungsträger darf die Zustimmung nur erteilen, wenn die Übertragung im Interesse des Anspruchsberechtigten oder seiner nahen Angehörigen gelegen ist.
+(3) Die nicht auf Geldleistungen gerichteten Ansprüche sowie die Anwartschaften nach diesem Bundesgesetz können weder übertragen noch verpfändet werden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12098543","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -296,16 +323,6 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (2) Die Aufrechnung gemäß Abs. 1 Z. 1, 2 und 4 ist in der Pensionsversicherung nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung aus der Pensionsversicherung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1, 2 und 4 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 591/1983)
-
-## § 74
-<!-- {"label":"§ 74","id":"NOR12098551","since":"1979-01-01"} -->
-
-**Hilflosenzuschuß**
-§ 74. (1) Beziehern einer Pension, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt zu der Pension ein Hilflosenzuschuß. Zu einer Waisenpension wird Hilflosenzuschuß frühestens ab dem Zeitpunkt gewährt, in dem die Waise das 14. Lebensjahr vollendet hat.
-(2) Der Hilflosenzuschuß gebührt im halben Ausmaß der Pension, jedoch mindestens 1608 S und höchstens 2207 S monatlich; an die Stelle des Betrages von 1608 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag. An die Stelle des Betrages von 2207 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem um 0,5 erhöhten halben Anpassungsfaktor (§ 47) vervielfachte Betrag. Bei der Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse außer Betracht.
-(3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
-(4) Treffen mehrere Pensionsansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Pensionsansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Pensions(Renten)ansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe Vollrente aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
-(5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Pensions(Renten)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12098552","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
@@ -1064,7 +1081,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 § 258. Die Abs. 1 und 2 des § 150 in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161315","since":"1993-05-27"} -->
+<!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
 **Artikel II**
 **Schlußbestimmung**
