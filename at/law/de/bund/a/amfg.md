@@ -743,6 +743,19 @@ S. 786, sowie alle auf Grund dieser Bestimmungen ergangenen Verordnungen und Ano
 S. 903.
 (2) Die Vorschriften der §§ 198 bis 201 und 300a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, des § 98a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, BGBl. Nr. 292/1957, und des § 96 des Bauern-Pensionsversicherungsgesetzes, BGBl. Nr. 28/1970, bleiben unberührt.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12095914","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+
+Inkrafttreten und Vollziehung
+§ 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Bundesministerium für soziale Verwaltung betraut.
+(3) Die Vertretung des Bundes als Träger von Privatrechten gemäß §§ 19 bis 39 obliegt dem Bundesministerium für soziale Verwaltung.
+(4) Die §§ 27a und 35a in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
+(5) Die §§ 16 und 29 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 und 45a in der Fassung der Bundesgesetze BGBl. Nr. 18/1993 und 502/1993 treten mit 1. August 1993 in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
+zu einem späteren Zeitpunkt erfolgen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161208","since":"1991-12-28"} -->
 
