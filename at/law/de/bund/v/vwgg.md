@@ -13,14 +13,14 @@ language_status: "official"
 # Verwaltungsgerichtshofgesetz 1985
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12011186","since":"1985-01-05"} -->
+<!-- {"label":"§ 1","id":"NOR12015242","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
 
 **I. ABSCHNITT**
 **Einrichtung des Verwaltungsgerichtshofes**
 **Mitglieder**
 § 1. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern (Senatspräsidenten und Räten).
 (2) Die Ernennungsvorschläge, insoweit sie gemäß Art. 134 Abs. 2 B-VG durch die Vollversammlung des Verwaltungsgerichtshofes zu erstatten sind, werden vom Präsidenten dem Bundeskanzler übermittelt.
-(3) Für die Dienstposten der Senatspräsidenten und Räte sind die Dreiervorschläge auf Grund einer vorangegangenen allgemeinen Bewerbung zu erstatten. Die Ausschreibung dieser Dienstposten zur allgemeinen Bewerbung obliegt dem Präsidenten nach gepflogenem Einvernehmen mit dem Bundeskanzler; sie ist sowohl in das „Amtsblatt zur Wiener Zeitung“ als auch in die für amtliche Kundmachungen bestimmten Landeszeitungen aufzunehmen.
+(3) Die offenen Stellen des Präsidenten, des Vizepräsidenten, der Senatspräsidenten und der Räte des Verwaltungsgerichtshofes sind im „Amtsblatt zur Wiener Zeitung“ und in den für amtliche Kundmachungen bestimmten Landeszeitungen zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung obliegt hinsichtlich des Präsidenten und des Vizepräsidenten dem Bundeskanzler, im übrigen dem Präsidenten des Verwaltungsgerichtshofes nach gepflogenem Einvernehmen mit dem Bundeskanzler.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12011187","since":"1985-01-05"} -->
@@ -69,10 +69,11 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 § 8. Der Präsident leitet den Verwaltungsgerichtshof. Er wird im Verhinderungsfall vom Vizepräsidenten und, wenn auch dieser verhindert ist, vom rangältesten sonstigen in Wien anwesenden Mitglied des Gerichtshofes vertreten. Dies gilt auch, wenn die Stelle des Präsidenten oder des Vizepräsidenten unbesetzt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12011194","since":"1985-01-05"} -->
+<!-- {"label":"§ 9","id":"NOR12015243","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
 
 § 9. (1) Zu den Leitungsgeschäften gehören neben den im vorliegenden Bundesgesetz dem Präsidenten übertragenen Aufgaben die nähere Regelung des Dienstbetriebes nach den hiefür geltenden Vorschriften und die Dienstaufsicht über das gesamte Personal. Der Präsident hat insbesondere unter Bedachtnahme auf einen ordnungsgemäßen Geschäftsgang die Tage festzusetzen, an denen die Senate zur Beratung und Verhandlung zusammenzutreten haben.
 (2) Dem Präsidenten obliegt es auch, bei voller Wahrung der richterlichen Unabhängigkeit der Mitglieder auf eine möglichst einheitliche Rechtsprechung Bedacht zu nehmen.
+(3) Zur Entgegennahme von Eingaben kann eine gemeinsame Einrichtung mit dem Verfassungsgerichtshof geschaffen werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12011195","since":"1985-01-05"} -->
@@ -96,30 +97,28 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (5) Die Vollversammlung kann für den Rest des Jahres, soweit dies für den ordnungsgemäßen Geschäftsgang notwendig ist, die Geschäftsverteilung ändern, wenn Veränderungen im Personalstand eingetreten sind oder dies wegen Überbelastung eines Senates oder einzelner Mitglieder notwendig ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12011197","since":"1985-01-05"} -->
+<!-- {"label":"§ 12","id":"NOR12015244","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
 
-§ 12. (1) Senate, die nur aus dem Vorsitzenden, dem Berichter und dem rangältesten der übrigen Mitglieder des Fünfersenates bestehen (Dreiersenate), haben zu entscheiden (BGBl. Nr. 298/1984, Art. I Z 3)
+§ 12. (1) Senate, die nur aus dem Vorsitzenden, dem Berichter und dem rangältesten der übrigen Mitglieder des Fünfersenates bestehen (Dreiersenate), haben zu entscheiden
   - 1. a) über die Zurückweisung von Beschwerden und von Anträgen, die nicht durch den Berichter zu erledigen sind (§ 14 Abs. 2);
   - b) über die Einstellung des Verfahrens;
-  - c) (Entfällt; BGBl. Nr. 298/1984, Art. I Z 4)
+  - c) (Entfällt)
   - d) über einen Antrag auf Wiederaufnahme des Verfahrens, wenn er ein Verfahren betrifft, das durch den Dreiersenat abgeschlossen wurde;
   - e) über den Antrag auf Wiedereinsetzung in den vorigen Stand, wenn noch kein Verfahren anhängig war oder er ein Verfahren betrifft, das durch den Dreiersenat abgeschlossen wurde;
   - f) über den Antrag auf Aufwandersatz, der erst nach Abschluß des Verfahrens gestellt wird;
   - g) über Einwendungen gegen den Anspruch aus einem Erkenntnis oder Beschluß des Verwaltungsgerichtshofes, soweit sie auf den Anspruch aufhebenden oder hemmenden Tatsachen beruhen, die erst nach Entstehen des Exekutionstitels eingetreten sind;
-- 2. auf Antrag des Vorsitzenden oder des Berichters über Beschwerden, in denen die Rechtsfrage besonders einfach oder durch die bisherige Rechtsprechung klargestellt ist. (BGBl. Nr. 298/1984, Art. I Z 5)
+- 2. auf Antrag des Vorsitzenden oder des Berichters über Beschwerden, in denen die Rechtsfrage besonders einfach oder durch die bisherige Rechtsprechung klargestellt ist.
 (2) Für die Zusammensetzung der Dreiersenate gilt der zweite Satz des § 11 Abs. 4 sinngemäß.
-(3) Das Verfahren ist im Fünfersenat fortzusetzen, wenn es der Dreiersenat beschließt.
-(4) Wurde über die Beschwerde oder über den Antrag bereits im Fünfersenat beraten, so bleibt dieser zur Entscheidung auch in den Fällen des Abs. 1 zuständig.
-(BGBl. Nr. 203/1982, Art. I Z 2)
+(3) Das Verfahren ist im Fünfersenat fortzusetzen, wenn es der Dreiersenat oder der Strafsenat beschließt.
+(4) Wurde über die Beschwerde oder über den Antrag bereits im Fünfersenat beraten, so bleibt dieser zur Entscheidung auch in den Fällen des Abs. 1 und in Verwaltungsstrafsachen zuständig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12011198","since":"1985-01-05"} -->
+<!-- {"label":"§ 13","id":"NOR12015245","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
 
-§ 13. (1) Der Fünfersenat ist durch vier, der Strafsenat durch sechs weitere Mitglieder (§ 11 Abs. 3) zu verstärken (verstärkter Senat), wenn er mit Beschluß ausspricht, (BGBl. Nr. 298/1984, Art. I Z 6)
+§ 13. (1) Der Fünfersenat ist durch vier weitere Mitglieder (§ 11 Abs. 3) zu verstärken (verstärkter Senat), wenn er mit Beschluß ausspricht,
 - 1. daß die Entscheidung ein Abgehen von der bisherigen Rechtsprechung des Verwaltungsgerichtshofes bedeuten würde;
 - 2. daß die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird.
-(2) Eine Beschlußfassung auf Verstärkung des Senates im Sinne des Abs. 1 ist für Entscheidungen über den Aufwandersatz nicht zulässig. (BGBl. Nr. 298/1984, Art. I Z 7)
-(BGBl. Nr. 203/1982, Art. I Z 3)
+(2) Eine Beschlußfassung auf Verstärkung des Senates im Sinne des Abs. 1 ist für Entscheidungen über den Aufwandersatz nicht zulässig.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12011199","since":"1985-01-05"} -->
@@ -222,9 +221,11 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (3) Hat die Partei innerhalb der Frist zur Erhebung der Beschwerde die Bewilligung der Verfahrenshilfe beantragt (§ 61), so beginnt für sie die Frist zur Erhebung der Beschwerde mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verwaltungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Frist zur Erhebung der Beschwerde mit der Zustellung des abweisenden Beschlusses an die Partei.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12013203","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
+<!-- {"label":"§ 27","id":"NOR12015246","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
 
-§ 27. Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 132 B-VG kann erst erhoben werden, wenn die oberste Behörde, die im Verwaltungsverfahren, sei es im Instanzenzug, sei es im Weg eines Antrages auf Übergang der Entscheidungspflicht, bzw. der unabhängige Verwaltungssenat, der nach Erschöpfung des Instanzenzuges, sei es durch Berufung oder im Weg eines Antrages auf Übergang der Entscheidungspflicht, angerufen werden konnte, von einer Partei angerufen worden ist und nicht binnen sechs Monaten in der Sache entschieden hat. Die Frist läuft von dem Tag, an dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war.
+§ 27. (1) Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 132 B-VG kann erst erhoben werden, wenn die oberste Behörde, die im Verwaltungsverfahren, sei es im Instanzenzug, sei es im Wege eines Antrages auf Übergang der Entscheidungspflicht, oder der unabhängige Verwaltungssenat, der nach Erschöpfung des Instanzenzuges, sei es durch Berufung oder im Wege eines Antrages auf Übergang der Entscheidungspflicht, angerufen werden konnte, von einer Partei angerufen worden ist und nicht binnen sechs Monaten, wenn aber das das einzelne Gebiet der Verwaltung regelnde Gesetz für den Übergang der Entscheidungspflicht eine längere Frist vorsieht, nicht binnen dieser in der Sache entschieden hat. Die Frist läuft von dem Tag, an dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war.
+(2) Wenn von der Behörde, bevor eine Säumnisbeschwerde eingebracht wurde, ein Antrag beim Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG oder beim Gerichtshof der Europäischen Gemeinschaften ein Antrag auf Vorabentscheidung eingebracht und auch den Parteien des Verfahrens zugestellt wurde, dann ist eine Säumnisbeschwerde bis zur Beendigung des Verfahrens unzulässig.
+(3) Die Dauer eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG oder eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Gemeinschaften ist in die Entscheidungsfristen nach Abs. 1 nicht einzurechnen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12013204","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
@@ -329,6 +330,14 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 § 38. (1) Das Verfahren ist auch dann fortzuführen, wenn die im § 36 Abs. 1 und 8 angeführten Schriftsätze nicht eingebracht oder die Akten nicht vorgelegt wurden.
 (2) Die Behörde hat die Akten vorzulegen. Unterläßt sie dies, so kann der Verwaltungsgerichtshof, wenn er die Behörde auf diese Säumnisfolge vorher ausdrücklich hingewiesen hat, auf Grund der Behauptungen des Beschwerdeführers erkennen.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 330/1990)
+
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR12015247","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
+
+Einholen einer Vorabentscheidung des Gerichtshofes der Europäischen
+Gemeinschaften
+§ 38a. (1) Hat der Verwaltungsgerichtshof den auch den Parteien zuzustellenden Beschluß gefaßt, dem Gerichtshof der Europäischen Gemeinschaften eine Frage zur Vorabentscheidung nach Art. 177 des EG-Vertrages, Art. 41 des EGKS-Vertrages oder Art. 150 des EAG-Vertrages vorzulegen, so darf der Verwaltungsgerichtshof bis zum Einlangen der Vorabentscheidung nur solche Handlungen vornehmen und nur solche Entscheidungen und Verfügungen treffen, die durch die Vorabentscheidung nicht beeinflußt werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(2) Ist die beantragte Vorabentscheidung noch nicht ergangen und ist die Bestimmung nicht mehr anzuwenden, die den Gegenstand des Vorabentscheidungsantrages bildet, so ist dieser Antrag unverzüglich zurückzuziehen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12011224","since":"1985-01-05"} -->
@@ -509,12 +518,11 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (4) Soweit die Abs. 1 und 2 nicht anderes bestimmen, gelten die allgemeinen Bestimmungen über den Aufwandersatz auch für das wiederaufgenommene Verfahren.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12011240","since":"1985-01-05"} -->
+<!-- {"label":"§ 55","id":"NOR12015248","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
 
-§ 55. (1) In den Fällen einer Säumnisbeschwerde, in denen der Verwaltungsgerichtshof gemäß § 42 Abs. 5 vorgeht, ist die Frage des Anspruches auf Aufwandersatz (§ 47) so zu beurteilen, wie wenn der Beschwerdeführer obsiegende Partei im Sinne des § 47 Abs. 1 wäre. Im Fall einer Säumnisbeschwerde, in dem das Verfahren wegen Nachholung des versäumten Bescheides eingestellt wurde, ist der Pauschbetrag für den Ersatz des Schriftsatzaufwandes in der Verordnung gemäß § 49 Abs. 1 um die Hälfte niedriger festzusetzen als der sonst auf Grund dieser Bestimmung für den Ersatz des Schriftsatzaufwandes festzustellende Pauschbetrag.
+§ 55. (1) In den Fällen einer Säumnisbeschwerde, in denen der Verwaltungsgerichtshof gemäß § 42 Abs. 4 vorgeht, ist die Frage des Anspruches auf Aufwandersatz (§ 47) so zu beurteilen, wie wenn der Beschwerdeführer obsiegende Partei im Sinne des § 47 Abs. 1 wäre. Im Fall einer Säumnisbeschwerde, in dem das Verfahren wegen Nachholung des versäumten Bescheides eingestellt wurde, ist der Pauschbetrag für den Ersatz des Schriftsatzaufwandes in der Verordnung gemäß § 49 Abs. 1 um die Hälfte niedriger festzusetzen als der sonst auf Grund dieser Bestimmung für den Ersatz des Schriftsatzaufwandes festzustellende Pauschbetrag.
 (2) Abs. 1 ist nicht anzuwenden, wenn die belangte Behörde Gründe nachzuweisen vermag, die eine fristgerechte Erlassung des Bescheides unmöglich gemacht haben, und diese Gründe von ihr dem Beschwerdeführer vor der Einbringung der Säumnisbeschwerde bekanntgegeben worden sind.
 (3) Abs. 1 ist weiters nicht anzuwenden, wenn die Verzögerung der behördlichen Entscheidung ausschließlich auf das Verschulden der Partei zurückzuführen war.
-(BGBl. Nr. 316/1976, Art. I Z 22)
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12011241","since":"1985-01-05"} -->
@@ -550,12 +558,13 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 § 60. Durch die §§ 47 bis 59 wird der § 68 nicht berührt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12011246","since":"1985-01-05"} -->
+<!-- {"label":"§ 61","id":"NOR12015249","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
 
 **Verfahrenshilfe**
 § 61. (1) Für die Voraussetzungen und die Wirkungen der Bewilligung der Verfahrenshilfe gelten die Vorschriften über das zivilgerichtliche Verfahren sinngemäß. Die Bewilligung der Verfahrenshilfe schließt das Recht ein, daß der Partei ohne weiteres Begehren zur Abfassung und Unterfertigung der Beschwerde oder des Antrages nach den §§ 45 und 46 und zur Vertretung bei der Verhandlung (§ 40) ein Rechtsanwalt beigegeben wird.
 (2) Hat der Verwaltungsgerichtshof die Verfahrenshilfe bewilligt (§ 14), so hat er den Ausschuß der nach dem gewöhnlichen Aufenthalt der Partei zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuß einen Rechtsanwalt zum Vertreter bestelle.
-(BGBl. Nr. 569/1973, Art. V Z 3)
+(3) Wird gemäß § 45 Abs. 4 der Rechtsanwaltsordnung anstelle des bisher beigegebenen Rechtsanwaltes ein anderer Rechtsanwalt zur Verfahrenshilfe bestellt, so hat die Rechtsanwaltskammer den Verwaltungsgerichtshof hievon unverzüglich unter Beischluß eines Zustellnachweises in Kenntnis zu setzen.
+(4) Hat der Verfassungsgerichtshof eine Beschwerde gemäß Art. 144 Abs. 3 B-VG an den Verwaltungsgerichtshof abgetreten, so gilt eine von ihm bewilligte Verfahrenshilfe und die Bestellung eines Rechtsanwaltes auch für das verwaltungsgerichtliche Verfahren.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12011247","since":"1985-01-05"} -->
@@ -566,10 +575,10 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 (BGBl. Nr. 203/1982, Art. I Z 11)
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12011248","since":"1985-01-05"} -->
+<!-- {"label":"§ 63","id":"NOR12015250","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
 
-**Vollstreckung**
-§ 63. (1) Wenn der Verwaltungsgerichtshof einer Beschwerde gemäß Art. 131 oder 131a B-VG stattgegeben hat, sind die Verwaltungsbehörden verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtshofes entsprechenden Rechtszustand herzustellen. (BGBl. Nr. 316/1976, Art. I Z 23)
+| Vollstreckung |
+§ 63. (1) Wenn der Verwaltungsgerichtshof einer Beschwerde gemäß Art. 131 B-VG stattgegeben hat, sind die Verwaltungsbehörden verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtshofes entsprechenden Rechtszustand herzustellen.
 (2) In den Erkenntnissen, mit denen der Verwaltungsgerichtshof in der Sache selbst entscheidet, hat er auch selbst das Gericht oder die Verwaltungsbehörde zu bestimmen, die das Erkenntnis zu vollstrecken hat. Das Vollstreckungsverfahren richtet sich nach den für die hiezu bestimmte Gerichts- oder Verwaltungsbehörde sonst geltenden Vorschriften. Ist als Vollstreckungsbehörde ein Gericht bestimmt worden, so bildet das Erkenntnis des Verwaltungsgerichtshofes den Exekutionstitel.
 
 ## § 64
