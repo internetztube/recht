@@ -628,7 +628,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12040592","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 64","id":"NOR40008251","since":"2000-07-01","amended_by":"BGBl. I Nr. 34/2000"} -->
 
 Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze
 des Tatorts bestraft werden
@@ -636,7 +636,7 @@ des Tatorts bestraft werden
 - 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§ 124), Hochverrat (§ 242), Vorbereitung eines Hochverrats (§ 244), staatsfeindliche Verbindungen (§ 246), Angriffe auf oberste Staatsorgane (§§ 249 bis 251), Landesverrat (§§ 252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§ 259 und 260);
 - 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Z. 4) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter begeht;
 - 3. falsche Beweisaussage vor Gericht (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
-- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), ausbeuterische Schlepperei (§ 104a), Menschenhandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a Abs. 1) und die nach den §§ 28 Abs. 2 bis 5, 31 Abs. 2 sowie 32 Abs. 2 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a Abs. 1) und die nach den §§ 28 Abs. 2 bis 5, 31 Abs. 2 sowie 32 Abs. 2 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
 - 4a. schwerer sexueller Mißbrauch von Unmündigen (§ 206), sexueller Mißbrauch von Unmündigen (§ 207) und pornographische Darstellungen mit Unmündigen nach § 207a Abs. 1 und 2, wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
 - 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
 - 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
@@ -980,14 +980,6 @@ Entführung einer unmündigen Person
 Sklavenhandel
 § 104. (1) Wer Sklavenhandel treibt, ist mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer bewirkt, daß ein anderer versklavt oder in eine sklavereiähnliche Lage gebracht wird oder daß sich ein anderer in Sklaverei oder eine sklavereiähnliche Lage begibt.
-
-## § 104a
-<!-- {"label":"§ 104a","id":"NOR12039050","since":"1997-03-01"} -->
-
-Ausbeuterische Schlepperei
-§ 104a. (1) Wer eine Person durch Täuschung über die Möglichkeiten, sich als Fremder in einem Staat niederzulassen oder dort einer erlaubten Erwerbstätigkeit nachzugehen, zur rechtswidrigen Einreise in einen Staat sowie dazu verleitet, für deren Förderung ein Entgelt zu entrichten oder sich zur Entrichtung eines Entgelts zu verpflichten, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer einer Person zum Zweck ihrer Ausbeutung in einem anderen Staat als in dem, dessen Staatsangehörigkeit sie besitzt oder in dem sie ihren gewöhnlichen Aufenthalt hat, die rechtswidrige Einreise in einen Staat verschafft.
-(3) Wer die Tat gewerbsmäßig oder als Mitglied einer Bande oder einer kriminellen Organisation begeht oder durch die Tat viele Menschen schädigt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist der Täter zu bestrafen, wenn die Tat den Tod eines Menschen zur Folge hat.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12029648","since":"1975-01-01"} -->
@@ -2441,10 +2433,10 @@ Verbrecherisches Komplott
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12039302","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
+<!-- {"label":"§ 278","id":"NOR40008252","since":"2000-07-01","amended_by":"BGBl. I Nr. 34/2000"} -->
 
 Bandenbildung
-§ 278. (1) Wer sich mit zwei oder mehreren anderen mit dem Vorsatz verbindet, daß von einem oder mehreren Mitgliedern dieser Verbindung fortgesetzt Morde (§ 75) oder andere erhebliche Gewalttaten gegen Leib und Leben, erpresserische Entführungen (§ 102), Überlieferungen an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), ausbeuterische Schlepperei (§ 104a), Raubüberfälle (§ 142), Erpressungen (§ 144), Geldwäscherei (§ 165), gemeingefährliche strafbare Handlungen nach den §§ 169, 171, 173, 176, 177a, 177b, 185 oder 186 oder Menschenhandel (§ 217), strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen (§§ 232 bis 239), nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien oder nach den §§ 28 Abs. 2 bis 5 oder 31 Abs. 2 des Suchtmittelgesetzes strafbare Handlungen ausgeführt werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 278. (1) Wer sich mit zwei oder mehreren anderen mit dem Vorsatz verbindet, daß von einem oder mehreren Mitgliedern dieser Verbindung fortgesetzt Morde (§ 75) oder andere erhebliche Gewalttaten gegen Leib und Leben, erpresserische Entführungen (§ 102), Überlieferungen an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Raubüberfälle (§ 142), Erpressungen (§ 144), Geldwäscherei (§ 165), gemeingefährliche strafbare Handlungen nach den §§ 169, 171, 173, 176, 177a, 177b, 185 oder 186 oder Menschenhandel (§ 217), strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen (§§ 232 bis 239), nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien oder nach den §§ 28 Abs. 2 bis 5 oder 31 Abs. 2 des Suchtmittelgesetzes oder nach § 104 Abs. 2 bis 5 des Fremdengesetzes strafbare Handlungen ausgeführt werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Hat die Verbindung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied dieser Verbindung zu bestrafen, wenn sich die Verbindung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, daß sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen Bandenbildung nicht zu bestrafen, wer freiwillig von der Verbindung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Verbindung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, daß die aus der Verbindung entstandene Gefahr beseitigt wird.
 
 ## § 278a
