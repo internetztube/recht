@@ -971,11 +971,12 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (3) Die Arbeiterkammern und die Bundesarbeitskammer sind berechtigt, die zur Vertretung der Arbeitnehmerinteressen erforderlichen Daten im Sinne des Datenschutzgesetzes an kollektivvertragsfähige freiwillige Berufsvereinigungen zu übermitteln. Diese dürfen die übermittelten Daten nicht weitergeben.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12105865","since":"1992-01-01"} -->
+<!-- {"label":"§ 93","id":"NOR12109529","since":"1995-01-01","amended_by":"BGBl. Nr. 661/1994"} -->
 
 **Verhältnis zu Behörden und Körperschaften**
 § 93. (1) (Verfassungsbestimmung) Behörden und Ämter des Bundes, der Länder, der Gemeinden, die Handelskammern, die Landwirtschaftskammern und alle sonstigen auf Grund gesetzlicher Bestimmungen zur Vertretung wirtschaftlicher Interessen berufenen oder auf Grund freier Vereinbarung hiezu errichteten Körperschaften sowie die Einrichtungen der Sozialversicherung sind, soweit nicht besondere gesetzliche Vorschriften entgegenstehen, verpflichtet, den Arbeiterkammern und der Bundesarbeitskammer auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Zu dem gleichen Verhalten gegenüber den vorgenannten Behörden und Körperschaften sind die Arbeiterkammern und die Bundesarbeitskammer verpflichtet.
 (2) Entwürfe von Gesetzen sind vor ihrer Einbringung in die jeweilige gesetzgebende Körperschaft der zuständigen Arbeiterkammer, wenn sie jedoch den Zuständigkeitsbereich einer Arbeiterkammer überschreiten, der Bundesarbeitskammer zur Stellungnahme, beziehungsweise Begutachtung, zu übermitteln. Das gleiche gilt für Verordnungen und Kundmachungen vor ihrer Erlassung, soweit sie den Aufgabenbereich der Arbeiterkammern berühren. Den Arbeiterkammern beziehungsweise der Bundesarbeitskammer ist hiefür eine ausreichende Frist einzuräumen.
+(3) Die Bundesarbeitskammer ist unverzüglich über alle Vorhaben betreffend die Rechtssetzung im Rahmen der Europäischen Union zu unterrichten und ihr insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Richtlinien, Verordnungen oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12105866","since":"1992-01-01"} -->
