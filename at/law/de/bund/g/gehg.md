@@ -738,7 +738,7 @@ Verwendungszulage, Verwendungsabgeltung
 <!-- {"label":"§ 30b","id":"NOR12107780","since":"1992-09-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Pflegedienstzulage
-§ 30b. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes, BGBl. Nr. 102/1961, oder des Hebammengesetzes 1963, BGBl. Nr. 3/1964 (beide in der jeweils geltenden Fassung), berechtigt sind, gebührt für die Dauer der einschlägigen Verwendung eine ruhegenußfähige Pflegedienstzulage.
+§ 30b. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes, BGBl. Nr. 102/1961, oder des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, oder des Hebammengesetzes 1963, BGBl. Nr. 3/1964, berechtigt sind, gebührt für die Dauer der einschlägigen Verwendung eine ruhegenußfähige Pflegedienstzulage.
 (2) Die Pflegedienstzulage beträgt monatlich
 - 1. für Beamte der Sanitätshilfsdienste 511 S,
 - 2. für Beamte der medizinisch-technischen Dienste 1.342 S,
