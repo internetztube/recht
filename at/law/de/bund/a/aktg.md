@@ -501,6 +501,20 @@ Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist 
 § 85. Stellvertreter von Vorstandsmitgliedern
 Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertreter.
 
+## § 86
+<!-- {"label":"§ 86","id":"NOR12027331","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+
+**ZWEITER ABSCHNITT**
+**Aufsichtsrat**
+**§ 86. Zusammensetzung des Aufsichtsrats**
+(1) Der Aufsichtsrat besteht aus drei Mitgliedern. Die Satzung kann eine höhere Zahl festsetzen. Die Höchstzahl der Aufsichtsratsmitglieder beträgt bei Gesellschaften mit einem Grundkapital
+bis zu 5,000.000 S sieben,
+von mehr als 5,000.000 S zwölf,
+von mehr als 50,000.000 S zwanzig.
+(2) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Aktiengesellschaften und Gesellschaften mit beschränkter Haftung Aufsichtsratsmitglied ist. Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder einer Bank, die mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat. Sitze, die dieselbe Person in den Aufsichtsräten von Aktiengesellschaften und von Gesellschaften mit beschränkter Haftung innehat, sind zusammenzurechnen.
+(3) Ein Vorstandsmitglied einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten von Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind.
+(4) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
+
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12027333","since":"1966-01-01"} -->
 
@@ -1324,7 +1338,7 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 (3) Sind bis 31. Dezember 1983 in den Fällen des § 95 Abs. 5 Z 1, 2 und 4 bis 6 des Aktiengesetzes 1965 und § 30 j Abs. 5 Z 1, 2 und 4 bis 6 des Gesetzes über Gesellschaften mit beschränkter Haftung keine Betragsgrenzen festgestellt worden, so sind ab diesem Zeitpunkt alle in den vorerwähnten Bestimmungen genannten Geschäfte der Zustimmung des Aufsichtsrats zu unterwerfen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12027519","since":"1966-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40269136","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
 
 **Anlage 1**
 **I. Formblatt für den Jahresabschluß von Aktiengesellschaften, bei denen die Erwerbung oder Ausübung einer eisenbahnrechtlichen Konzession zum Gegenstand des Unternehmens gehört (§ 259 Abs. 1)**
@@ -1370,7 +1384,7 @@ III. Umlaufvermögen:
 - 11. Wechsel;
 - 12. Schecks;
 - 13. Kassenbestand, Postscheckguthaben und Giroguthaben bei der Oesterreichischen Nationalbank;
-- 14. andere Guthaben bei Kreditunternehmungen;
+- 14. andere Guthaben bei Banken;
 - 15. sonstige Forderungen.
 IV. Posten, die der Rechnungsabgrenzung dienen.
 V. Reinverlust:
@@ -1402,7 +1416,7 @@ VII. Verbindlichkeiten:
 - 7. Verbindlichkeiten aus der Annahme von gezogenen Wechseln und der Ausstellung eigener Wechsel:
   - a) kurzfristige,
   - b) langfristige;
-- 8. Verbindlichkeiten gegenüber Kreditunternehmungen;
+- 8. Verbindlichkeiten gegenüber Banken;
 - 9. sonstige Verbindlichkeiten.
 VIII. Posten, die der Rechnungsabgrenzung dienen.
 IX. Reingewinn:
