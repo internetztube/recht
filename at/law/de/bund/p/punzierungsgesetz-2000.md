@@ -394,9 +394,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 2. die Verordnung des Bundesministers für Finanzen über den Feingehalt der Edelmetallgegenstände (Durchführungsverordnung zum Punzierungsgesetz), BGBl. Nr. 385/1967.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40017042","since":"2001-04-01"} -->
+<!-- {"label":"§ 33","id":"NOR40051397","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
 
-§ 33. Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
+§ 33. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
+(2) § 20 Abs. 4, 5 und 9 sowie § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2004 treten mit 1. Mai 2004 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40017043","since":"2001-04-01"} -->
