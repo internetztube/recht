@@ -26,7 +26,7 @@ Dieses Gesetz gilt für land- und forstwirtschaftliche Schulen einschließlich d
 - d) Schülerheime, die ausschließlich oder vorwiegend für Schüler der unter den lit. a bis c genannten Schulen bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40009597","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 2","id":"LBG40009598","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 2**
 **Gliederung der land- und forstwirtschaftlichen Schulen**
@@ -36,9 +36,10 @@ Dieses Gesetz gilt für land- und forstwirtschaftliche Schulen einschließlich d
 - b) die Schüler zu demokratischen, heimat- und berufsverbundenen, sittlich und religiös gefestigten und sozial denkenden Staatsbürgern heranzubilden,
 - c) die Allgemeinbildung der Schüler entsprechend ihrer künftigen Berufstätigkeit zu erweitern und zu vertiefen sowie insbesondere auch die Grundlage für die spätere fachliche Weiterbildung der Schüler zu schaffen.
 (3) Die Fachschule ist eine mittlere Schule. Sie hat folgende Aufgaben:
-- a) die Schüler auf die selbständige Führung eines land- und forstwirtschaftlichen Betriebes oder Haushaltes und auf die Ausübung einer sonstigen verantwortlichen Tätigkeit in der Land- und Forstwirtschaft oder einem ihrer Sondergebiete durch Vermittlung von Fachkenntnissen und Fertigkeiten vorzubereiten,
-- b) die Schüler zu demokratischen, heimatverbundenen, sittlich und religiös gefestigten und sozial denkenden Staatsbürgern heranzubilden und
-- c) die Allgemeinbildung der Schüler zu erweitern und zu vertiefen.
+- a) die Schüler durch Vermittlung von Fachkenntnissen und Fertigkeiten auf die selbständige Führung eines land- und forstwirtschaftlichen Betriebes oder Haushaltes und auf die Ausübung einer sonstigen verantwortlichen Tätigkeit in der Land- und Forstwirtschaft vorzubereiten und sie in die Lage zu versetzen, die Aufgaben der Land- und Forstwirtschaft im ländlichen Raum zu erfüllen,
+- b) die Schüler zu demokratischen, heimatverbundenen, sittlich und religiös gefestigten und sozialdenkenden Staatsbürgern heranzubilden,
+- c) die Allgemeinbildung der Schüler zu erweitern und zu vertiefen und
+- d) die Bildung und Beratung der Absolventen zwecks Erfüllung ihrer Aufgaben im ländlichen Raum (lit. a) samt Durchführung damit zusammenhängender Leistungen und Untersuchungen sicherzustellen.
 (4) Land- und forstwirtschaftliche Schulen, die vom Land errichtet und erhalten werden, sind öffentliche, andere sind private Schulen. Die gleiche Regel gilt sinngemäß für Schülerheime.
 (5) Land- und forstwirtschaftliche Betriebe, die öffentlichen Berufs- und Fachschulen angeschlossen sind, dienen der praktischen und theoretischen Unterweisung von Schülern und der land- und forstwirtschaftlichen Versuchstätigkeit. Diese Betriebe sind, soweit es die Aufgabenstellung zuläßt, kostengünstig und gewinnorientiert zu führen.
 
@@ -55,25 +56,23 @@ Dieses Gesetz gilt für land- und forstwirtschaftliche Schulen einschließlich d
 Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung einer Berufs- oder Fachschule sinngemäß anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12006384","since":"1986-09-01"} -->
+<!-- {"label":"§ 4","id":"LBG40009599","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 4**
 **Schulpflichtiger Personenkreis**
-(1) Zum Besuch der land- und forstwirtschaftlichen Berufsschule sind spätestens mit der Vollendung des 16. Lebensjahres die in der Land- und Forstwirtschaft einschließlich ihrer Sondergebiete tätigen Jugendlichen beiderlei Geschlechts verpflichtet, wenn sie keine andere Schule besuchen oder nicht in einer anderen Berufsausbildung stehen. Die land- und forstwirtschaftliche Berufsschulpflicht endet - unbeschadet der Bestimmungen des Abs. 2 - spätestens mit der Vollendung des 18. Lebensjahres.
-(2) Land- und forstwirtschaftliche Lehrlinge haben die Berufsschule während des Lehrverhältnisses zu besuchen, soweit sie diese Schule nicht bereits in Erfüllung der Schulpflicht gemäß Abs. 1 besucht haben.
-(3) Eine Tätigkeit in der Land- und Forstwirtschaft liegt dann vor, wenn der Jugendliche den Hauptteil seiner Arbeitskraft der Land- und Forstwirtschaft zur Verfügung stellt.
+Land- und forstwirtschaftliche Lehrlinge haben die Berufsschule während des Lehrverhältnisses zu besuchen, soweit sie die Schulpflicht dieser Fachrichtung nicht bereits vor Beginn oder während des Lehrverhältnisses erfolgreich abgeschlossen haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12006385","since":"1986-09-01"} -->
+<!-- {"label":"§ 5","id":"LBG40009600","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 5**
 **Erfüllung der Schulpflicht**
-(1) Land- und forstwirtschaftliche Lehrlinge haben die dem Lehrverhältnis entsprechenden Fachrichtungen der Berufsschule zu besuchen. Berufsschulspflichtige, die in keinem Lehrverhältnis stehen, haben die Berufsschule jener Fachrichtung zu besuchen, die ihrer Arbeitstätigkeit am ehesten entspricht. Im Zweifel entscheidet die Schulbehörde.
+(1) Land- und forstwirtschaftliche Lehrlinge haben die dem Lehrverhältnis entsprechenden Fachrichtungen der Berufsschule zu besuchen.
 (2) Besteht eine Berufsschule mit der Fachrichtung des Ausbildungszweiges nicht oder hat der Berufsschulpflichtige keine Möglichkeit, eine Berufsschule einschlägiger Fachrichtung zu besuchen, so hat er seiner Schulpflicht in einer Berufsschule mit der Fachrichtung “Landwirtschaft” nachzukommen.
 (3) Die Berufsschulpflicht kann auch durch den Besuch einer Fachschule der gleichen Fachrichtung erfüllt werden, und zwar:
-- a) durch den Besuch einer Fachschule im Sinne des § 19 Abs. 4 lit. b,
-- b) durch den Besuch der ersten und zweiten Schulstufe einer Fachschule im Sinne des § 19 Abs. 4 lit. d,
-- c) nach Erfüllung der allgemeinen Schulpflicht durch den Besuch der ersten Schulstufe einer Fachschule im Sinne des § 19 Abs. 4 lit. d.
+- a) durch den Besuch einer Fachschule, die den Besuch der Berufsschule ersetzt (§ 19 Abs. 6 lit. b),
+- b) durch den Besuch der ersten und zweiten Schulstufe einer Fachschule, in der das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann und die in mehreren Schulstufen geführt wird (§ 19 Abs. 6 lit. c),
+- c) nach Erfüllung der allgemeinen Schulpflicht durch den Besuch der ersten Schulstufe einer Fachschule, in der das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann und die in mehreren Schulstufen geführt wird (§ 19 Abs. 6 lit. c).
 (4) Die Schulbehörde kann aus organisatorischen Gründen oder zur Gewährleistung einer entsprechenden schulischen Ausbildung (Abs. 1) durch Verordnung bestimmen, daß die Berufsschulpflichtigen ihrer Schulpflicht im Sinne des Abs. 3 lit. a oder c nachzukommen haben. Die Erfüllung der Voraussetzungen gemäß § 21 Abs. 3 ist in diesem Fall nicht erforderlich.
 (5) Insoweit der Besuch der Fachschule die Berufsschule ersetzt, hat der Schüler im Falle des Ausschlusses oder vorzeitigen Austrittes aus der Fachschule die Berufsschule bis zum Ende der Schulpflicht zu besuchen.
 (6) Die in der Berufsschule (Fachschule) eines anderen Bundeslandes zurückgelegte Schulzeit ist unter Bedachtnahme auf die Bestimmungen der Abs. 1 bis 3 und 5 für die Erfüllung der Berufsschulpflicht anzurechnen.
@@ -89,34 +88,28 @@ Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung
 (3) Die Schulbehörde hat die Gemeinde, in deren Schulpflichtmatrik der Berufsschulpflichtige geführt wird, von der Befreiung bzw. deren Widerruf zu verständigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12006386","since":"1986-09-01"} -->
+<!-- {"label":"§ 7","id":"LBG40009601","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 7**
 **Verantwortlichkeit für die Erfüllung der Schulpflicht**
-(1) Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, insbesondere für den regelmäßigen Schulbesuch und die Einhaltung der Schulordnung durch den Schüler zu sorgen. Minderjährige Berufsschulpflichtige treten hinsichtlich dieser Pflichten neben die Erziehungsberechigten. Handelt es sich um eigenberechtigte Berufsschulpflichtige, treffen sie diese Pflichten selbst. Sofern der Berufsschulpfichtige im Haushalt des Arbeitgebers (Lehrberechtigten) wohnt, tritt dieser hinsichtlich der im ersten Satz genannten Pflichten an die Stelle der Erziehungsberechtigten.
-(2) Der Arbeitgebern (Lehrberechtigter, Betriebsinhaber) des Schulpflichtigen hat Beginn und Ende des Beschäftigungsverhältnisses binnen zwei Wochen der für die Führung der Schulpflichtmatrik zuständigen Gemeinde zu melden.
+Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, insbesondere für den regelmäßigen Schulbesuch und die Einhaltung der Schulordnung durch den Schüler zu sorgen. Minderjährige Berufsschulpflichtige treten hinsichtlich dieser Pflichten neben die Erziehungsberechigten. Handelt es sich um eigenberechtigte Berufsschulpflichtige, treffen sie diese Pflichten selbst. Sofern der Berufsschulpfichtige im Haushalt des Arbeitgebers (Lehrberechtigten) wohnt, tritt dieser hinsichtlich der im ersten Satz genannten Pflichten an die Stelle der Erziehungsberechtigten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12006387","since":"1985-07-30"} -->
+<!-- {"label":"§ 8","id":"LBG40009602","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 8**
-**Schulpflichtmatrik für die Berufsschule**
-(1) Jede Gemeinde hat eine Schulpflichtmatrik für die Berufsschule anzulegen und zu führen. In der Schulpflichtmatrik sind alle Schulpflichtigen (§ 4) zu erfassen, die in der Gemeinde ihren ordentlichen Wohnsitz haben. Die Gemeinden sind verpflichtet, der Schulbehörde die Schulpflichtigen spätestens sechs Wochen vor Schulbeginn zu melden.
-(2) Die Berufsschulleitungen haben der Gemeinde, in deren Schulpflichtmatrik der Berufsschulpflichtige geführt wird, den Schuleintritt und den Schulaustritt anzuzeigen.
-(3) Die Erziehungsberechtigten und die Arbeitgeber sind verpflichtet, die Schulpflichtigen der Gemeinde zu melden und Auskünfte zu erteilen. Die Gemeinde hat diese Auskünfte unverzüglich der Schulbehörde zu übermitteln, soweit dies nicht bereits gemäß Abs. 1 erfolgt ist.
-(4) Die Bezirksverwaltungsbehörde - die Schulbehörde in den Freistädten Eisenstadt und Rust - hat darüber zu wachen, daß alle Schulpflichtigen erfaßt werden. Sie hat im Zweifelsfalle von Amts wegen oder auf Antrag der Meldung Verpflichteten über das Bestehen der Schulpflicht zu entscheiden.
+(Anm.: entfallen laut LGBl. Nr. 38/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12006388","since":"1986-09-01"} -->
+<!-- {"label":"§ 9","id":"LBG40009603","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 9**
 **Zuweisung an die Berufsschule**
 (1) Voraussetzung für die Aufnahme eines Schülers in eine öffentliche Berufsschule ist eine Zuweisung durch die Schulbehörde.
-(2) Der Schulpflichtige ist spätestens mit Vollendung des 16. Lebensjahres an eine bestimmte Berufsschule (Abs. 4) zur Erfüllung der Schulpflicht zuzuweisen, sofern die Berufsschulpflicht nicht später eintritt oder festgestellt wird.
-(3) Die Zuweisung hat so rechtzeitig zu erfolgen, daß es dem Schulpflichtigen möglich ist, ab dem festgesetzten Schulbeginn seiner Schulpflicht an der bestimmten Berufsschule nachzukommen. Gleiches gilt bei Zuweisung während des Unterrichtsjahres wegen Stillegung einer Berufsschule, vorübergehender Unterrichtseinstellung oder wegen eines Ausschlusses auf Grund schulrechtlicher Vorschriften. Durch eine spätere Zuweisung erlischt die frühere.
-(4) Bei der Zuweisung des Schulpflichtigen ist auf eine zweckentsprechende Erfüllung der Schulpflicht, insbesondere auf die in Betracht kommende Fachrichtung und die Entfernung der Berufsschule vom Beschäftigungsort des Schulpflichtigen Bedacht zu nehmen.
-(5) Schulpflichtige, die ihrer Schulpflicht nicht an einer privaten land- und forstwirtschaftlichen Berufsschule, an einer land- und forstwirtschaftlichen Fachschule oder an einer in einem anderen Bundesland befindlichen Berufsschule (Fachschule) nachkommen, sind verpflichtet, jene Berufsschule zu besuchen, der sie zugewiesen werden.
-(6) Die Landesregierung wird ermächtigt, durch Vereinbarung mit anderen Ländern die Erfüllung der Schulpflicht durch Schüler anderer Bundesländer an burgenländischen Schulen sowie die Erfüllung der Schulpflicht durch burgenländische Schüler an Schulen anderer Länder zu ermöglichen. Im letzteren Fall hat die Schulbehörde durch Verordnung zu bestimmen, daß alle Schulpflichtigen einer bestimmten Fachrichtung oder die Schüler aus bestimmten Gebieten des Burgenlandes ihrer Schulpflicht an einer solchen Schule zu erfüllen haben. Die in Betracht kommenden Schulpflichtigen sind an diese Schule zuzuweisen.
+(2) Die Zuweisung hat so rechtzeitig zu erfolgen, daß es dem Schulpflichtigen möglich ist, ab dem festgesetzten Schulbeginn seiner Schulpflicht an der bestimmten Berufsschule nachzukommen. Gleiches gilt bei Zuweisung während des Unterrichtsjahres wegen Stillegung einer Berufsschule, vorübergehender Unterrichtseinstellung oder wegen eines Ausschlusses auf Grund schulrechtlicher Vorschriften. Durch eine spätere Zuweisung erlischt die frühere.
+(3) Bei der Zuweisung des Schulpflichtigen ist auf eine zweckentsprechende Erfüllung der Schulpflicht, insbesondere auf die in Betracht kommende Fachrichtung und die Entfernung der Berufsschule vom Beschäftigungsort des Schulpflichtigen Bedacht zu nehmen.
+(4) Schulpflichtige, die ihrer Schulpflicht nicht an einer privaten land- und forstwirtschaftlichen Berufsschule, an einer land- und forstwirtschaftlichen Fachschule oder an einer in einem anderen Bundesland befindlichen Berufsschule (Fachschule) nachkommen, sind verpflichtet, jene Berufsschule zu besuchen, der sie zugewiesen werden.
+(5) Die Landesregierung wird ermächtigt, durch Vereinbarung mit anderen Ländern die Erfüllung der Schulpflicht durch Schüler anderer Bundesländer an burgenländischen Schulen sowie die Erfüllung der Schulpflicht durch burgenländische Schüler an Schulen anderer Länder zu ermöglichen. Im letzteren Fall hat die Schulbehörde durch Verordnung zu bestimmen, daß alle Schulpflichtigen einer bestimmten Fachrichtung oder die Schüler aus bestimmten Gebieten des Burgenlandes ihrer Schulpflicht an einer solchen Schule zu erfüllen haben. Die in Betracht kommenden Schulpflichtigen sind an diese Schule zuzuweisen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12002829","since":"1985-07-30"} -->
@@ -163,11 +156,11 @@ Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung
 (4) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehren auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40009605","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 13","id":"LBG40009606","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 13**
 **Klassenschülerzahl**
-(1) Eine Klasse darf nur geführt werden, wenn die Schülerzahl mindestens 18 beträgt. Die Schulbehörde kann diese Zahl auf 12 herabsetzen, wenn die Bildungsaufgabe der Schule in anderer Weise nicht erfüllt werden kann.
+(1) Eine Klasse darf nur geführt werden, wenn die Schülerzahl mindestens 18 beträgt. Die Schulbehörde kann diese Zahl auf 12 herabsetzen, wenn die Bildungsaufgabe der Schule in anderer Weise nicht erfüllt werden kann. Wird eine Schule in drei oder mehr Schulstufen geführt, so darf mit Zustimmung der Schulbehörde ab der zweiten Schulstufe eine Klasse auch dann geführt werden, wenn die Zahl zwölf nicht erreicht und die Zahl sechs nicht unterschritten wird.
 (2) Die Zahl der Schüler in einer Klasse darf 30 nicht überschreiten. Wenn die Einhaltung dieser Schülerzahl aus nicht behebbaren personellen und räumlichen Gründen undurchführbar ist, kann die Klassenschülerzahl mit Zustimmung der Schulbehörde auf 36 erhöht werden.
 (3) Die Schulbehörde hat durch Verordnung zu bestimmen, bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand, ein Freigegenstand oder eine unverbindliche Übung sowie bei welcher Mindestzahl von Schülern ein Förderunterricht abzuhalten ist. Sie hat überdies zu bestimmen, bei Unterschreitung welcher Mindestzahl von teilnehmenden Schülern ein Freigegenstand oder eine unverbindliche Übung ab Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist. Sofern die Mindestzahl für die Führung der erwähnten Unterrichtsveranstaltungen in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
 
@@ -208,12 +201,12 @@ Werden zwei Fachrichtungen innerhalb einer Klasse alternativ geführt, so ist di
 (4) Im Lehrplan kann vorgesehen werden, daß die Praxis auch in der schulfreien Zeit und in den Hauptferien zu leisten ist. Weiters kann vorgesehen werden, daß die Praxis auch außerhalb des elterlichen Betriebes als Fremdpraxis zu leisten ist, wenn hiefür geeignete Betriebe in ausreichender Zahl vorhanden sind. Die Landesregierung hat mit Verordnung festzulegen, unter welchen persönlichen und ausstattungsmäßigen Voraussetzungen ein Betrieb als geeignet anzusehen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12006390","since":"1985-07-30"} -->
+<!-- {"label":"§ 16","id":"LBG40009609","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 16**
 **Unterrichtsstunden**
 (1) Die durch den Lehrplan bestimmte Gesamtwochenstundenzahl ist vom Schulleiter möglichst gleichmäßig auf die einzelnen Unterrichtstage der Woche aufzuteilen.
-(2) Die Schulbehörde kann aus wirtschaftlichen oder organisatorischen Gründen durch Verordnung bestimmen, daß in einzelnen oder allen Schulen der erforderliche vollschulartige Unterricht (§ 17 Abs. 2 lit. b und § 19 Abs. 2) auf fünf Tage in der Woche unter Wahrung der im Lehrplan vorgesehenen Gesamtwochenstundenzahl zusammengezogen wird.
+(2) Die Schulbehörde kann aus wirtschaftlichen oder organisatorischen Gründen durch Verordnung bestimmen, daß in einzelnen oder allen Schulen der erforderliche vollschulartige Unterricht (§ 17 Abs. 2 lit. b und § 19 Abs. 4) auf fünf Tage in der Woche unter Wahrung der im Lehrplan vorgesehenen Gesamtwochenstundenzahl zusammengezogen wird.
 (3) Die Schulbehörde kann aus organisatorischen oder erzieherischen Gründen durch Verordnung bestimmen, daß Unterrichtsgegenstände ganz oder teilweise als zusammengezogener Unterricht zeitlich geschlossen in Kursform unterrichtet werden. Dieser Unterricht kann auch außerhalb der Schule stattfinden.
 (4) Der Unterricht darf nicht vor sieben Uhr beginnen und am Vormittag höchstens fünf Unterrichtsstunden, wenn mindestens drei Stunden auf praktischen Unterricht entfallen, höchstens sechs Unterrichtsstunden dauern. Zwischen dem Vormittags- und Nachmittagsunterricht hat ein Zeitraum von mindestens einer Unterrichtsstunde zuzüglich der dazugehörigen Pause zu liegen. Der Nachmittagsunterricht darf nicht länger als bis 18 Uhr dauern. Am Samstag darf der Unterricht höchstens sechs Unterrichtsstunden, längstens aber bis 14 Uhr dauern.
 (5) An Schulen, denen zur Durchführung des praktischen Unterrichtes ein Lehr- und Versuchsbetrieb angeschlossen ist, darf der praktische Unterricht frühestens um sechs Uhr begonnen werden und hat spätestens um 20 Uhr zu enden.
@@ -280,7 +273,7 @@ Waldwirtschaft, Landwirtschaft;
 (2) Das Unterrichtsausmaß in den Pflichtgegenständen ist mit mindestens 600 und höchstens 1000 Unterrichtsstunden festzusetzen. Die Gesamtunterrichtsstunden sind auf die Schulstufen unter Bedachtnahme auf die Möglichkeit des Übertrittes nach der ersten Schulstufe in eine berufsschulersetzende Fachschule zu verteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40009610","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 19","id":"LBG40009611","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **3. Abschnitt**
 **Fachschulen**
@@ -297,23 +290,24 @@ Waldwirtschaft, Landwirtschaft;
   - ff) Fischereiwirtschaft,
   - gg) Geflügelwirtschaft,
   - hh) Bienenwirtschaft,
-- c) Landwirtschaft mit Weinbau und Gemüsebau
+  - ii) Pferdewirtschaft;
+- c) Landwirtschaft mit Wein-, Obst- und Gemüsebau;
 - d) Forstwirtschaft.
-(2) Mit Zustimmung der Schulbehörde können die in Abs. 1 angeführten Fachrichtungen in den einzelnen Klassen nebeneinander (alternativ) geführt werden, wenn dies auf Grund der Strukur der landwirtschaftlichen Betriebe im Einzugsbereich einer Schule erforderlich ist und wenn die Schülerzahl für eine gesonderte Führung von Klassen je Fachrichtung nicht ausreicht.
-(3) Die Fachschule ist in den einzelnen Schulstufen vollschulartig in der Organisationsform einer
+(2) Die Fachschule kann auch als fachbereichsübergreifende Fachschule geführt werden. Darüber hinaus können mit Verordnung der Landesregierung Fachschulen eingerichtet werden, die den regionalen Entwicklungsmöglichkeiten in der Land- und Forstwirtschaft Rechnung tragen.
+(3) Mit Zustimmung der Schulbehörde können die in Abs. 1 angeführten Fachrichtungen in den einzelnen Klassen nebeneinander (alternativ) geführt werden, wenn dies aufgrund der Struktur der landwirtschaftlichen Betriebe im Einzugsbereich einer Schule erforderlich ist und wenn die Schülerzahl für eine gesonderte Führung von Klassen je Fachrichtung nicht ausreicht.
+(4) Die Fachschule ist in den einzelnen Schulstufen vollschulartig in der Organisationsform einer
 - a) ganzjährigen Schule oder
-- b) saisinmäßigen Schule mit einem auf eine bestimmte Jahreszeit zusammengezogenen Unterricht
+- b) saisonmäßigen Schule mit einem auf eine bestimmte Jahreszeit zusammengezogenen Unterricht
 zu führen.
-(4) Die Fachschulen können je nach Organisationsform und Aufbau ein bis vier Schulstufen umfassen, wobei jeder Schulstufe eine Klasse zu entsprechen hat.
-(5) Die Fachschulen gliedern sich nach ihrem Aufbau in
-- a) Fachschulen, die erst nach Erfüllung der Berufsschulpflicht besucht werden können (§ 20 Abs. 2 lit. a);
-- b) Fachschulen, in denen auch die Berufsschulpflicht erfüllt wrden kann (§ 20 Abs. 2 lit. b);
-- c) Fachschulen zur Ausbildung für die Führung eines Haushalts, in denen das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann (§ 20 Abs. 2 lit. c);
-- d) Fachschulen, in denen das neunte Schuljahr der allgemeinen Schulpflicht und die Berufsschulpflicht erfüllt werden kann (§ 20 Abs. 2 lit.d)l.
-(6) Fachschulen im Sinne des Abs. 4 lit. c sind als “Ländliche Haushaltungsschule” zu bezeichnen.
+(5) Die Fachschulen können je nach Organisationsform und Aufbau ein bis vier Schulstufen umfassen, wobei jeder Schulstufe eine Klasse zu entsprechen hat.
+(6) Die Fachschulen gliedern sich nach ihrem Aufbau in
+- a) Fachschulen, in denen das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann;
+- b) Fachschulen, die den Besuch der Berufsschule ersetzen;
+- c) Fachschulen, in denen das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann und die in mehreren Schulstufen geführt werden;
+- d) Fachschulen, die auf eine vorgelagerte Berufsausbildung oder eine nach der Erfüllung der allgemeinen Schulpflicht erfolgte Schulausbildung aufbauen (weiterführende Fachschulen).
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40009612","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 20","id":"LBG40009613","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 20**
 **Lehrplan**
@@ -339,29 +333,32 @@ Fischkunde, Fischzucht und Teichwirtschaft;
 Geflügelzucht und Geflügelhaltung, Betriebsformen der Geflügelhaltung;
 - j) für die Fachrichtung Bienenwirtschaft:
 Bienenkunde;
-- k) für die Fachrichtung Forstwirtschaft:
+- k) für die Fachrichtung Pferdewirtschaft:
+Pferdehaltung, Veterinärkunde, Reit- und Fahrtheorie;
+- l) für die Fachrichtung Forstwirtschaft:
 Waldbau, Forsttechnik und Baukunde, Meßkunde und Holzverwertung, Forstschutz;
-- l) ergänzend zu lit. a bis k jene naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtsgegenstände sowie jene Praxiszeiten, die zur Erfüllung der Bildungsaufgabe der Fachschule der betreffenden Fachrichtung erforderlich sind.
+- m) ergänzend zu lit. a bis l jene naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtsgegenstände sowie jene Praxiszeiten, die zur Erfüllung der Bildungsaufgabe der Fachschule der betreffenden Fachrichtung erforderlich sind.
 (2) Die Zahl der Unterrichtsstunden in den Pflichtgegenständen ist je nach Aufgabe und Organisationsform der Fachschule festzusetzen:
-- a) für Fachschulen im Sinne des § 19 Abs. 4 lit. a mit mindestens 1 300 und höchstens 1 500 Unterrichtsstunden, verteilt auf eine oder zwei Schulstufen;
-- b) für Fachschulen im Sinne des § 19 Abs. 4 lit. b mindestens 1 800 Unterrichtsstunden und höchstens 2 400 Unterrichtsstuden, verteilt auf mindestens zwei Schulstufen;
-- c) für Fachschulen im Sinne des § 19 Abs. 4 lit. c mindestens 1 300 und höchstens 1 500 Unterrichtsstunden in einer Schulstufe;
-- d) für Fachschulen im Sinne des § 19 Abs. 4 lit. d mindestens 2 800 und höchstens 4 500 Unterrichtsstunden, verteilt auf zwei bis vier Schulstufen, wobei die erste mindestens 1 300 Unterrichtsstunden zu umfassen hat.
+- a) für alle Fachrichtungen: Religion, Deutsch, Lebende
+Fremdsprache, Mathematik, politische Bildung, Rechtskunde, Wirtschaftskunde, Betriebswirtschaft und Buchführung, Maschinschreiben, Elektronische Daten- und Textverarbeitung, Lebenskunde, Leibesübungen;
+- b) für Fachschulen im Sinne des § 19 Abs. 6 lit. b mit mindestens 1 800 Unterrichtsstunden, verteilt auf mindestens zwei Schulstufen;
+- c) für Fachschulen im Sinne des § 19 Abs. 6 lit. c mit mindestens 2 400 Unterrichtsstunden, wobei im ersten Schuljahr mindestens 1 300 Unterrichtsstunden vorzusehen sind;
+- d) für Fachschulen im Sinne des § 19 Abs. 6 lit. d mit mindestens 500 Unterrichtsstunden.
 (3) Im Lehrplan der Fachschule können durch Verordnung alternative Pflichtgegenstände oder Freigegenstände insoweit vorgesehen werden, als die Erteilung des Unterrichtes in diesen Gegenständen im Hinblick auf die allgemeine Entwicklung (Stand der Wissenschaft, Strukturwandel in der Landwirtschaft) zweckmäßig erscheint oder für die Berufstätigkeit in den Produktionsverhältnissen, unter denen Schüler ihren künftigen Beruf voraussichtlich ausüben werden, Hilfe bieten kann.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40009614","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 21","id":"LBG40009615","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 21**
 **Aufnahmevoraussetzungen**
 (1) Voraussetzungen für die Aufnahme in die Fachschule sind:
-- a) die Erfüllung der allgemeinen Schulpflicht, soweit diese nicht durch den Besuch der Fachschule erfüllt werden kann; bei Fachschulen gemäß § 19 Abs. 4 lit. a die Erfüllung der Berufsschulpflicht;
+- a) die Erfüllung der allgemeinen Schulpflicht, in den Fällen des § 19 Abs. 6 lit. a und c die Erfüllung b) der ersten acht Jahre der allgemeinen Schulpflicht;
 - b) die körperliche Eignung;
-- c) die Fachschuleignung (geistige Eignung);
+- c) die geistige Eignung (Fachschuleignung);
 - d) die Erklärung des Einverständnisses zur internatsmäßigen Unterbringung.
 (2) Die körperliche Eignung ist gegeben, wenn der Aufnahmewerber in der Lage ist, an den im Lehrplan vorgesehenen Unterrichtsveranstaltungen teilzunehmen. Sie ist durch eine ärztliches Zeugnis nachzuweisen.
-(3) Die Fachschuleignung ist gegeben, wenn die erfolgreiche Teilnahme an den Unterrichtsveranstaltungen erwartet werden kann; sie wird durch Eignungsprüfung festgestellt. Die Eignung ist jedoch als gegeben anzunehmen, wenn der Aufnahmewerber in jener Schulstufe, an welche die Fachschule anschließt, einen günstigen Schulerfolg erzielt hat. Ein solcher liegt vor, wenn das Abschlußzeugnis der achten Schulstufe in keinem Pflichtgegenstand die Note “Nicht genügend” enthält, wobei jeweils die Noten aus Fremdsprachen, Geometrischem Zeichnen und Kurzschrift außer Betracht zu bleiben haben.
-(4) Mit der Aufnahme in die Fachschule ist die internatsmäßige Unterbringung im Schülerheim verbunden. Die Schulbehörde kann ausnahmsweise externen Schulbesuch zu bewilligen, wenn das Schülerheim überfüllt ist oder dem aufzunehmenden Schüler der tägliche Schulweg zugemutet werden kann.
+(3) Die Fachschuleignung ist gegeben, wenn die erfolgreiche Teilnahme an den Unterrichtsveranstaltungen erwartet werden kann; sie wird durch Eignungsprüfung festgestellt. Die Eignung ist jedoch als gegeben anzunehmen, wenn der Aufnahmewerber in jener Schulstufe, an welche die Fachschule anschließt, einen günstigen Schulerfolg erzielt hat. Ein solcher liegt vor, wenn das Abschlußzeugnis der achten Schulstufe in keinem Pflichtgegenstand die Note “Nicht genügend” enthält, wobei jeweils die Noten aus Fremdsprachen - ausgenommen Englisch -, Geometrisches Zeichnen und Kurzschrift außer Betracht zu bleiben haben.
+(4) Mit der Aufnahme in die Fachschule ist die internatsmäßige Unterbringung im Schülerheim verbunden. Die Schulbehörde kann ausnahmsweise externen Schulbesuch bewilligen, wenn das Schülerheim überfüllt ist oder dem aufzunehmenden Schüler der tägliche Schulweg zugemutet werden kann.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12002837","since":"1985-07-30"} -->
@@ -401,7 +398,7 @@ Waldbau, Forsttechnik und Baukunde, Meßkunde und Holzverwertung, Forstschutz;
 Die in einer Fachschule eines anderen Bundeslandes zurückgelegte Schulzeit ist von der Schulbehörde auf die Zeit des Besuches einer Fachschule gleicher oder verwandter Fachrichtung nach Maßgabe der Vergleichbarkeit des Unterrichtsausmaßes anzurechnen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12006394","since":"1985-07-30"} -->
+<!-- {"label":"§ 26","id":"LBG40009616","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **III. Hauptstück**
 **Ordnung von Unterricht und Erziehung für die öffentlichen Berufs- und Fachschulen**
@@ -413,7 +410,7 @@ Die in einer Fachschule eines anderen Bundeslandes zurückgelegte Schulzeit ist 
 - a) die gesetzlichen Aufnahmevoraussetzungen für die betreffende Schulart und Schulstufe erfüllt,
 - b) die Unterrichtssprache so weit beherrscht, daß er dem Unterricht zu folgen vermag, und
 - c) die gesundheitliche und körperliche Eignung für die betreffende Schulart besitzt, zu deren Feststellung im Zweifelsfalle ein Gutachten des Schularztes oder Amtsarztes einzuholen ist.
-(2) Die Aufnahme als ordentlicher Schüler während des Unterrichtsjahres bedarf - ausgenommen im Falle einer Zuweisung gemäß § 9 Abs. 3 und § 75 Abs. 5 - der Bewilligung der Schulbehörde. Die Bewilligung ist zu erteilen, wenn wichtige in der Person des Schülers oder seiner Erziehungsberechtigten liegende Gründe gegeben sind.
+(2) Die Aufnahme als ordentlicher Schüler während des Unterrichtsjahres bedarf - ausgenommen im Falle einer Zuweisung gemäß § 9 Abs. 2 und § 75 Abs. 5 - der Bewilligung der Schulbehörde. Die Bewilligung ist zu erteilen, wenn wichtige in der Person des Schülers oder seiner Erziehungsberechtigten liegende Gründe gegeben sind.
 (3) Wenn der Aufnahmewerber vorher Schüler einer anderen Schule war, darf eine Aufnahme als ordentlicher Schüler nur erfolgen, wenn er ein Abschlußzeugnis oder ein Zeugnis bzw. eine Besuchsbestätigung mit Abgangsklausel der bisher besuchten Schule vorlegt.
 (4) Ein Aufnahmewerber, der die Aufnahme in eine Schulstufe der Berufs- oder Fachschule anstrebt,
 - a) ohne durch das Zeugnis einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Berufs- oder Fachschule gleicher Fachrichtung zur Aufnahme in die betreffende Schulstufe berechtigt zu sein, ferner
@@ -466,7 +463,7 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 (3) Der Schulleiter kann aus wichtigen Gründen den fallweisen Austausch von Unterrichtsstunden bewilligen (Stundentausch). Die Schüler sind von einem Stundentausch rechtzeitig in Kenntnis zu setzen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG12006395","since":"1985-07-30"} -->
+<!-- {"label":"§ 31","id":"LBG40009617","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 31**
 **Pflichtgegenstände**
@@ -475,6 +472,7 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 (3) Auf Ansuchen des Schülers oder von Amts wegen hat der Schulleiter einen Schüler von der Teilnahme an einzelnen Pflichtgegenständen zu befreien, wenn dieser aus gesundheitlichen Gründen daran nicht teilnehmen kann. Der Schulleiter kann im Zweifelsfall hiefür die Vorlage eines ärztlichen Zeugnisses verlangen. Die Schulbehörde hat durch Verordnung festzulegen, in welchen Pflichtgegenständen eine solche Befreiung ohne oder mit Auflage von Prüfungen und für welche Höchstdauer ohne Verlust der Eigenschaft eines ordentlichen Schülers zulässig ist.
 (4) Die Schulbehörde hat einen Schüler auf sein Ansuchen von der Teilnahme an einzelnen Pflichtgegenständen zu befreien, wenn er durch Vorlage eines Zeugnisses über den erfolgreichen Abschluß einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule gleicher oder größerer Bildungshöhe nachweist, daß er einen lehrplanmäßig gleichen Pflichtgegenstand bereits mit Erfolg besucht hat.
 (5) Für die Berufsschulen gelten an Stelle der Abs. 3 und 4 die Bestimmungen des § 6.
+(6) An Fachschulen, die auf eine vorgelagerte Berufs- bzw. Schulausbildung aufbauen (§ 19 Abs. 6 lit. d), können unter Bedachtnahme auf die bisherige Ausbildung vorgesehene Pflichtgegenstände entfallen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12002845","since":"1985-07-30"} -->
@@ -613,6 +611,17 @@ Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
 (8) Wenn ein Schüler aus einer Schule zu einem Zeitpunkt ausscheidet, in dem über das Ergebnis des Schulbesuches ein Jahreszeugnis noch nicht ausgestellt werden kann, ist ihm eine Schulbesuchsbestätigung auszustellen, die die Angaben nach Abs. 2 lit. a bis c und i sowie die Beurteilung der bis zu diesem Zeitpunkt vom Schüler erbrachten Leistungen zu enthalten hat.
 (9) Außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbetätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"LBG12007460","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+
+**§ 41a**
+**Abschlußprüfung**
+(1) Ein Schüler einer vierstufigen schulpflichtersetzenden Fachschule ist berechtigt zum Erwerb besonderer Qualifikationen seine Ausbildung zusätzlich durch eine Abschlußprüfung am Ende der vierten Schulstufe zu beenden. Die Abschlußprüfung ist öffentlich und umfaßt eine mündliche und eine praktische Prüfung.
+(2) Die Schulbehörde hat nach den Aufgaben und dem Lehrplan der Fachschulen die Prüfungsgebiete und die Prüfungsform festzulegen.
+(3) Vorsitzender der Prüfungskommission für die Abschlußprüfung ist der Landesschulinspektor für das landwirtschaftliche Schulwesen; weitere Mitglieder sind der Schulleiter, drei Lehrer und zwei Beisitzer. Die Beisitzer müssen Absolventen einer Landwirtschaftlichen Fachschule jener Fachrichtung sein, die der Prüfungskandidat besucht. Lehrer und Beisitzer sind vom Schulleiter zu bestellen.
+(4) Der Prüfungskandidat hat “bestanden”, wenn keine Beurteilung mit “Nicht genügend” festgesetzt wurde.
+(5) Eine “nicht bestandene” Prüfung darf höchstens zweimal wiederholt werden.
+
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12002855","since":"1985-07-30"} -->
 
@@ -727,11 +736,11 @@ Die Schulbehörde hat durch Verordnung die näheren Vorschriften über das Verha
 (4) Im Rahmen der Mitwirkung an der Erziehung kann das Verhalten des Schülers außerhalb der Schule berücksichtigt werden; hiebei dürfen nur Maßnahmen gemäß Abs. 1 und § 52 gesetzt werden. Eine Bestrafung für ein Verhalten, das Anlaß zu Maßnahmen der Erziehungsberechtigten, der Jugendwohlfahrtsbehörden, sonstiger Verwaltungsbehörden oder der Gerichte ist, ist unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG12006396","since":"1985-07-30"} -->
+<!-- {"label":"§ 52","id":"LBG40009618","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 52**
 **Verständigungspflichten der Schule**
-Wenn es die Erziehungssituation eines Schülers erfordert, haben der Klassenvorstand oder der Schulleiter das Einvernehmen mit den Erziehungsberechtigten zu pflegen. Wenn die Erziehungsberechtigten ihre Pflichten offenbar nicht erfüllen, hat der Schulleiter das zuständige Pflegschaftsgericht (Vormundschaftsgericht), falls voraussichtlich die Voraussetzungen zur Anordnung der Erziehungshilfe nach § 25 des Burgenländischen Jugendwohlfahrtsgesetzes, LGBl. Nr. 2/1958 in der jeweils geltenden Fassung, gegeben sind, die zuständige Bezirksverwaltungsbehörde (Jugendamt) zu verständigen. Das zuständige Pflegschaftsgericht (Vormundschaftsgericht) ist ferner zu verständigen, wenn die Erfüllung der Aufgabe der Schule durch die Uneinigkeit der Erziehungsberechtigten gefährdet erscheint.
+Wenn es die Erziehungssituation eines Schülers erfordert, haben der Klassenvorstand oder der Schulleiter das Einvernehmen mit den Erziehungsberechtigten zu pflegen. Wenn die Erziehungsberechtigten ihre Pflichten offenbar nicht erfüllen, hat der Schulleiter das zuständige Pflegschaftsgericht (Vormundschaftsgericht), falls voraussichtlich die Voraussetzungen zur Anordnung der Erziehungshilfe nach § 31 des Burgenländischen Jugendwohlfahrtsgesetzes, LGBl. Nr. 32/1992, in der jeweils geltenden Fassung, gegeben sind, die zuständige Bezirksverwaltungsbehörde (Jugendamt) zu verständigen. Das zuständige Pflegschaftsgericht (Vormundschaftsgericht) ist ferner zu verständigen, wenn die Erfüllung der Aufgabe der Schule durch die Uneinigkeit der Erziehungsberechtigten gefährdet erscheint.
 
 ## § 53
 <!-- {"label":"§ 53","id":"LBG12002865","since":"1985-07-30"} -->
@@ -793,7 +802,7 @@ Die Bestimmunen der §§ 47 bis 53 sind auf außerordentliche Schüler sinngemä
 (5) In Schulen, an denen ein ständiger Stellvertreter des Schulleiters bestellt ist, hat dieser den Schulleiter bei der Erfüllung seiner Aufgaben zu unterstützen. Die ihm im einzelnen obliegenden Pflichten sind durch Dienstanweisung der Schulbehörde festzulegen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG12006397","since":"1985-07-30"} -->
+<!-- {"label":"§ 59","id":"LBG40009619","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 59**
 **Lehrerkonferenzen**
@@ -802,7 +811,7 @@ Die Bestimmunen der §§ 47 bis 53 sind auf außerordentliche Schüler sinngemä
 (3) Die Lehrerkonferenzen sind zur Erfüllung der ihnen durch die Rechtsvorschriften übertragenen Aufgaben oder zur Beratung gemeinsamer Fragen der Unterrichts- und Erziehungsarbeit oder zur beruflichen Fortbildung der Lehrer durchzuführen.
 (4) Die Einberufung von Lehrerkonferenzen steht dem Schulleiter zu. Darüber hinaus können Klassenkonferenzen vom Klassenvorstand jeweils mit Zustimmung des Schulleiters einberufen werden.
 (5) Der Schulleiter (Klassenvorstand) ist verpflichtet, Lehrerkonferenzen einzuberufen, wenn dies ein Drittel der für die Teilnahme an den Lehrerkonferenzen jeweils in Betracht kommenden Lehrer (Abs. 2) verlangt. In diesen Fällen ist die im Abs. 4 vorgesehene Zustimmung zu erteilen. Der Schulleiter (Klassenvorstand) ist ferner verpflichtet, in den Lehrerkonferenzen jene Angelegenheiten zu beraten, deren Behandlung von einem Drittel der für die Teilnahme an den Lehrerkonferenzen jeweils in Betracht kommenden Lehrer (Abs. 2) verlangt wird.
-(6) Für einen Beschluß einer Lehrerkonferenz ist die Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder und die Mehrheit der abgegebenen Stimmen erforderlich. Dem Vorsitzenden und jedem Mitglied kommt eine Stimme zu. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Stimmübertragungen sind ungültig. Stimmenthaltungen gelten außer im Falle der Befangenheit (§ 7 AVG 1950) als Zustimmung. Über den Verlauf einer Lehrerkonferenz ist eine schriftliche Aufzeichnung zu führen.
+(6) Für einen Beschluß einer Lehrerkonferenz ist die Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder und die Mehrheit der abgegebenen Stimmen erforderlich. Dem Vorsitzenden und jedem Mitglied kommt eine Stimme zu. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Stimmübertragungen sind ungültig. Stimmenthaltungen gelten außer im Falle der Befangenheit (§ 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. Nr. 471/1995) als Zustimmung. Über den Verlauf einer Lehrerkonferenz ist eine schriftliche Aufzeichnung zu führen.
 (7) Der Schulleiter kann jederzeit den Vorsitz in einer Klassenkonferenz übernehmen. In diesem Falle kommt ihm beschließende Stimme nur dann zu, wenn er Mitglied der Klassenkonferenz ist. Bei Stimmengleichheit hat er jedoch das Entscheidungsrecht.
 (8) Die Klassenkonferenzen für mehrere Klassen können auch in der Weise abgehalten werden, daß die Lehrer aller in Betracht kommenden Klassen eine gemeinsame Sitzung abhalten, wobei aber bei der Beratung der Angelegenheiten einer Klasse nur die Lehrer dieser Klasse Stimmrecht haben.
 
@@ -939,11 +948,11 @@ Zur Pflege und Förderung der zwischen den berufsbildenden Schulen und dem Wirts
 (4) In den Fällen, in denen die Erziehungsberechtigten von der Befugnis des Abs. 2 und 3 Gebrauch machen, erstreckt sich ihre Handlungsbefugnis auch auf die Einbringung von Rechtsmitteln im Verwaltungsverfahren und von Beschwerden beim Verwaltungsgerichtshof und Verfassungsgerichtshof.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG12006398","since":"1985-07-30"} -->
+<!-- {"label":"§ 69","id":"LBG40009620","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 69**
 **Verfahren**
-(1) Die Schulbehörde hat in den auf Grund der Bestimmungen dieses Gesetzes von ihr durchzuführenden Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz 1950 anzuwenden, sofern nicht in den §§ 71 Abs. 2 bis 4, 73 Abs. 3 und 4 sowie 74 abweichende Regelungen getroffen werden.
+(1) Die Schulbehörde hat in den auf Grund der Bestimmungen dieses Gesetzes von ihr durchzuführenden Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. Nr. 471/1995, anzuwenden, sofern nicht in den §§ 71 Abs. 2 bis 4, 73 Abs. 3 und 4 sowie 74 abweichende Regelungen getroffen werden.
 (2) Soweit Verwaltungsverfahren auf Grund der Bestimmungen dieses Gesetzes von anderen Organen als der Schulbehörde (Schulleiter, Lehrerkonferenz, Prüfungskommission) durchzuführen sind, gelten die Regelungen gemäß Abs. 3.
 (3) In den nachstehend angeführten Angelegenheiten sind in Verfahren die Bestimmungen der §§ 70, 71 Abs. 1, 72 und 73 Abs. 1 und 2 anzuwenden:
 - a) Zulassung zu Eignungsprüfungen (§ 22);
@@ -1011,7 +1020,7 @@ eine Berufung an die Schulbehörde zulässig. Die Berufung ist innerhalb einer W
 (4) In den Fällen des § 71 Abs. 2 hat die Schulbehörde über die Berufung binnen drei Wochen nach deren Einlangen bei der Schule den Bescheid zu erlassen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG12006399","since":"1985-07-30"} -->
+<!-- {"label":"§ 74","id":"LBG40009621","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **§ 74**
 **Schulverzeichnisse, Protokolle, Formblätter, Ersatzbestätigungen für verlorene Zeugnisse**
@@ -1019,13 +1028,13 @@ eine Berufung an die Schulbehörde zulässig. Die Berufung ist innerhalb einer W
 (2) Die Ausstellung einer Ersatzbestätigung für ein verlorenes Zeugnis einer Berufs- oder Fachschule, die im Burgenland ihren Sitz hat oder hatte, kann bei der Schulbehörde beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
 (3) Dem Ansuchen sind anzuschließen:
 - a) Geburtsurkunde;
-- b) Staatsbürgerschaftsnachweis und Nachweis des ordentlichen Wohnsitzes;
+- b) Staatsbürgerschaftsnachweis und Nachweis des Wohnsitzes im Sinne des § 24 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung;
 - c) Angaben über Beweismittel, aus denen der seinerzeitige Erwerb des Zeugnisses hervorgeht.
 (4) Die Ersatzbestätigung ist auszustellen, wenn sich der Erwerb des Zeugnisses im Ermittlungsverfahren zweifelsfrei ergibt. Andernfalls ist der Antrag abzuweisen.
 (5) Mit einer gemäß Abs. 4 ausgestellten Ersatzbestätigung sind die gleichen Berechtigungen wie mit dem verlorenen Zeugnis verbunden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG12006400","since":"1985-07-30"} -->
+<!-- {"label":"§ 75","id":"LBG40009622","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **IV. Hauptstück**
 **Schulerhaltung, Schulverwaltung, Schulaufsicht**
@@ -1033,7 +1042,7 @@ eine Berufung an die Schulbehörde zulässig. Die Berufung ist innerhalb einer W
 **Errichtung, Erhaltung und Auflassung von öffentlichen Berufs- und Fachschulen**
 **§ 75**
 **Errichtung und Auflassung von Schulen**
-(1) Öffentliche Berufsschulen sind unter Bedachtnahme auf eine voraussichtlich ständige Zahl von 36 Schülern in solcher Zahl zu errichten, daß alle berufsschulpflichtigen eine ihrer Fachrichtung entsprechende Schule besuchen können. Hiebei ist auch auf die Möglichkeiten der §§ 5 Abs. 2 und 9 Abs. 6 Bedacht zu nehmen. In der Errichtungsverordnung (§ 3 Abs. 1) kann die Angliederung eines Schülerheimes angeordnet werden, um Schulpflichtigen, denen der Schulweg nicht zumutbar ist, den Schulbesuch zu ermöglichen oder diesen zu erleichtern.
+(1) Öffentliche Berufsschulen sind unter Bedachtnahme auf eine voraussichtlich ständige Zahl von 36 Schülern in solcher Zahl zu errichten, daß alle berufsschulpflichtigen eine ihrer Fachrichtung entsprechende Schule besuchen können. Hiebei ist auch auf die Möglichkeiten der §§ 5 Abs. 2 und 9 Abs. 5 Bedacht zu nehmen. In der Errichtungsverordnung (§ 3 Abs. 1) kann die Angliederung eines Schülerheimes angeordnet werden, um Schulpflichtigen, denen der Schulweg nicht zumutbar ist, den Schulbesuch zu ermöglichen oder diesen zu erleichtern.
 (2) Öffentliche Fachschulen sind in solcher Zahl zu errichten, daß alle eine Fachausbildung anstrebenden, im Burgenland wohnhaften Personen, der Besuch einer Fachschule ermöglicht wird. In der Errichtungsverordnung ist die Angliederung eines Schülerheimes und erforderlichenfalls die Angliederung eines Lehr- oder Versuchsbetriebes anzuordnen. Die Landesregierung wird ermächtigt, Vereinbarungen mit anderen Ländern über den Besuch burgenländischer Fachschulen durch Schüler anderer Bundesländer sowie über den Besuch von Fachschulen anderer Bundesländer durch burgenländische Schüler zu treffen.
 (3) Die Schulbehörde hat durch Verordnung die Auflassung einer Schule zu verfügen, wenn die Voraussetzungen für die Errichtung der Schule nicht mehr gegeben sind. Die Auflassung erstreckt sich auch auf ein angegliedertes Schülerheim oder einen Lehr- oder Versuchsbetrieb.
 (4) Die Schulbehörde kann durch Verordnung eine Schule stillegen, wenn
@@ -1311,13 +1320,13 @@ Der Schulerhalter muß über Schulräume, die baulich und einrichtungsmäßig de
 (3) In Ausübung der Aufsicht können die Organe der Schulbehörde, soweit dies zur Wahrnehmung der der Schulbehörde übertragenen Zuständigkeiten erforderlich ist, die Schul- oder Heimliegenschaften betreten, als Beobachter am Unterricht teilnehmen, vom Schulerhalter alle zur Wahrnehmung der Aufsicht erforderlichen Auskünfte verlangen sowie in die Schulakten Einsicht nehmen und die zur Durchführung des Lehrplanes notwendigen Lehrmittel überprüfen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG12006401","since":"1985-07-30"} -->
+<!-- {"label":"§ 99","id":"LBG40009625","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
 
 **VI. Hauptstück**
 **Schlußbestimmungen**
 **§ 99**
 **Strafbestimmungen**
-(1) Wer der Meldepflicht gemäß § 7 Abs. 2 bzw. der Melde- und Auskunftspflicht gemäß § 8 Abs. 3 nicht nachkommt oder sonst den Bestimmungen des § 7 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10 000 S zu bestrafen.
+(1) Wer den Bestimmungen des § 7 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10 000 S zu bestrafen.
 (2) Wer
 - a) eine Privatschule ohne Anzeige oder nach Untersagung der Führung eröffnet oder nach Erlöschen oder Untersagung des Rechtes zur Schulführung weiterführt (§§ 91 und 92);
 - b) der Schulbehörde trotz Aufforderung die beabsichtigte Bezeichnung der Privatschule nicht anzeigt (§ 93 Abs. 1) oder eine andere als die Bezeichnung verwendet, die er angezeigt hat (§ 93 Abs. 1 oder 3), oder der Aufforderung nach § 93 Abs. 2 oder 5 nicht nachkommt;
