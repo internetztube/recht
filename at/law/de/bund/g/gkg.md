@@ -30,11 +30,11 @@ language_status: "official"
 (3) Bei Besorgung der ihm aufgetragenen Amtshandlungen kommt dem Notar die Bezeichnung Gerichtskommissär zu. Als Gerichtskommissär ist er Beamter im Sinn des Strafgesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12028599","since":"1970-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR12036324","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
 
 **Notwendige Bestellung. Bestellung in anderen Fällen**
 § 2. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die folgenden Amtshandlungen einem Notar aufzutragen:
-- 1. die im § 1 Abs. 1 Z 1 Buchstabe a bezeichneten Amtshandlungen, sofern die Todfallsaufnahme vom Abhandlungsgericht zu veranlassen ist und in der Gemeinde, in der der Erblasser seinen Wohnsitz gehabt hat, ein Notar seinen Amtssitz hat;
+- 1. die im § 1 Abs. 1 Z 1 Buchstabe a bezeichneten Amtshandlungen, sofern die Todfallsaufnahme vom Abhandlungsgericht zu veranlassen ist;
 - 2. die im § 1 Abs. 1 Z 1 Buchstabe b und Z 2 Buchstabe a bezeichneten Amtshandlungen.
 (2) Die im § 1 Abs. 1 Z 2 Buchstabe b angeführten Amtshandlungen dürfen einem Notar nur übertragen werden, wenn dies wegen des Umfanges oder der Schwierigkeit der einzelnen Amtshandlung oder wegen der Notwendigkeit beträchtlicher Vorarbeiten dem Vorteil der Sache dient.
 
