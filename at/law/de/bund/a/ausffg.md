@@ -23,6 +23,14 @@ language_status: "official"
 
 § 6. Über das Ausmaß der auf Grund dieses Bundesgesetzes übernommenen Haftungen sowie über die Abwicklung der infolge Inanspruchnahme von Haftungen geleisteten Zahlungen und Rückflüsse hat der Bundesminister für Finanzen dem Hauptausschuß des Nationalrates vierteljährlich zu berichten.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12073209","since":"1988-01-01","amended_by":"BGBl. Nr. 651/1987"} -->
+
+§ 7. (1) Das Haftungsentgelt sowie alle Eingänge zu Schadenszahlungen sind von der Oesterreichischen Kontrollbank Aktiengesellschaft als Bevollmächtigter des Bundes (§ 5 Abs. 1) zu vereinnahmen und laufend einem Konto des Bundes bei der Oesterreichischen Kontrollbank Aktiengesellschaft gutzuschreiben. Die Oesterreichische Kontrollbank Aktiengesellschaft ist ermächtigt, die ihr zustehende Entschädigung diesem Konto anzulasten.
+(2) Wird der Bund aus Haftungen gemäß §§ 1 und 2 in Anspruch genommen oder sind zur Abwendung von Haftungsfällen Zinsen und Kosten aufzuwenden, ist das jeweilige Guthaben auf dem Konto des Bundes für Zahlungen heranzuziehen. Ist kein Guthaben vorhanden, hat der Bund sonstige Budgetmittel für diese Zahlungen zur Verfügung zu stellen.
+(3) Solange das Guthaben nicht für Zahlungen verwendet wird, ist der diesem Guthaben entsprechende Betrag im Exportfinanzierungsverfahren der Oesterreichischen Kontrollbank Aktiengesellschaft einzusetzen.
+(4) (Anm.: Aufgehoben durch BGBl. Nr. 651/1987)
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12073210","since":"1981-06-01"} -->
 
