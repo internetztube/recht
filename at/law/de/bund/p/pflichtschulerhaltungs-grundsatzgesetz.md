@@ -95,12 +95,12 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 69/1971.)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12118183","since":"1971-03-13","amended_by":"BGBl. Nr. 69/1971"} -->
+<!-- {"label":"§ 12","id":"NOR12126281","since":"1996-07-13","amended_by":"BGBl. Nr. 332/1996"} -->
 
 § 12. (1) Gebäude, einzelne Räume oder sonstige Liegenschaften dürfen für Schulzwecke nur in Verwendung genommen werden, wenn die nach dem Ausführungsgesetz zuständige Behörde unter Mitwirkung des Landes- oder Bezirksschulrates die Bewilligung hiefür erteilt. Im Bewilligungsverfahren hat eine durch Augenschein vorzunehmende Überprüfung durch eine Kommission stattzufinden, der jedenfalls ein Beamter der Schulaufsicht, ein Amts- oder Schularzt und ein Beamter des höheren Baudienstes angehören.
 (2) Einer Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landes- oder Bezirksschulrates bedarf - unbeschadet der baurechtlichen Vorschriften - überdies der Bauplan der Herstellung sowie jeder baulichen Umgestaltung eines Schulgebäudes oder sonstiger Schulliegenschaften.
 (3) Nach rechtskräftig gewordener Bewilligung gemäß Absatz 1 dürfen die in Betracht kommenden Baulichkeiten und Liegenschaften - soweit sich aus den Absätzen 4 und 5 nichts anderes ergibt - nur mehr für Schulzwecke verwendet werden.
-(4) Baulichkeiten und Liegenschaften, die gemäß Absatz 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer, wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur mit vorheriger Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landes- oder Bezirksschulrates zuführen.
+(4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer, wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur zuführen, wenn dadurch die Verwendung für Schulzwecke nicht beeinträchtigt wird.
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landesschulrates aufgehoben werden. Die nach dem Ausführungsgesetz zuständige Behörde kann nach Anhörung des Landesschulrates die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
 
 ## § 13
@@ -151,7 +151,7 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12118190","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+<!-- {"label":"§ 19","id":"NOR12126282","since":"1996-07-13","amended_by":"BGBl. Nr. 332/1996"} -->
 
 Abschnitt IV.
 Gemeinsame Bestimmungen.
@@ -159,6 +159,7 @@ Gemeinsame Bestimmungen.
 (2) Die Ausführungsgesetze der Bundesländer sind binnen eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
 (3) § 4, § 8 Abs. 2 und § 13 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. Nr. 515/1993 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung dieser Novelle im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind hinsichtlich des § 4 und des § 8 Abs. 2 mit 1. September 1993 in Kraft zu setzen.
 (4) § 1 Abs. 2, § 10, § 11 Abs. 1 sowie § 14 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 515/1993 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen.
+(5) § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 332/1996 tritt gegenüber den Ländern für die Ausführungsgesetzgebung mit 1. September 1996 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
