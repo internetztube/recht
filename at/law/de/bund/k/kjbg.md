@@ -186,6 +186,12 @@ Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, 
 (3a) Durch Kollektivvertrag kann für das Gastgewerbe abweichend von Abs. 3 die Beschäftigung Jugendlicher an aufeinanderfolgenden Sonntagen innerhalb eines vom Kollektivvertrag festzulegenden Zeitraumes von höchstens 23 Wochen pro Kalenderjahr zugelassen werden. Innerhalb eines Kalenderjahres dürfen die Jugendlichen jedoch höchstens an 23 Sonntagen beschäftigt werden. In diese Zahl ist die Hälfte der Sonntage einzurechnen, die in die Zeit des Besuchs einer lehrgangs- oder saisonmäßigen Berufsschule fallen.
 (4) In Betrieben, auf die das Feiertagsruhegesetz Anwendung findet, gilt für die Bezahlung der Feiertage und der an Feiertagen geleisteten Arbeit, soweit sie nach diesem Bundesgesetz oder den hiezu erlassenen Durchführungsvorschriften zugelassen ist, das Feiertagsruhegesetz.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR12112841","since":"1997-10-01","amended_by":"BGBl. I Nr. 126/1997"} -->
+
+**Sonderregelung für den 8.Dezember**
+§18a. Die Beschäftigung von Jugendlichen am 8.Dezember in Verkaufsstellen gemäß §1 Abs.1 und 3 des Öffnungszeitengesetzes, BGBl. Nr.50/1992, kann durch Kollektivvertrag zugelassen werden, wenn der 8.Dezember auf einen Werktag fällt. Der Jugendliche hat das Recht, die Beschäftigung am 8.Dezember auch ohne Angabe von Gründen abzulehnen. Kein Jugendlicher darf wegen der Weigerung, am 8.Dezember der Beschäftigung nachzugehen, benachteiligt werden.
+
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12113246","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
@@ -337,7 +343,7 @@ beschäftigt werden, gelten die Bestimmungen der Abschnitte 3 bis 5 für Jugendl
 (2) Als eigene Kinder im Sinne dieses Bundesgesetzes gelten Kinder (Abs.1), die mit jenem, der sie beschäftigt, im gemeinsamen Haushalt leben und mit ihm bis zum dritten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Stiefkindern oder Wahlkindern stehen. Alle übrigen Kinder gelten als fremde Kinder.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12113244","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR12112840","since":"1997-10-01","amended_by":"BGBl. I Nr. 126/1997"} -->
 
 **Nachtruhe**
 §17. (1) Jugendliche dürfen in der Nachtzeit von 20 bis sechs Uhr nicht beschäftigt werden.
@@ -346,22 +352,29 @@ beschäftigt werden, gelten die Bestimmungen der Abschnitte 3 bis 5 für Jugendl
 (3a) In mehrschichtigen Betrieben dürfen Jugendliche ab 5 Uhr beschäftigt werden, wenn bei einem späteren Arbeitsbeginn keine zumutbare Möglichkeit zur Erreichung des Betriebes gegeben ist. Dies gilt nicht für Jugendliche unter 15 Jahren (§2 Abs.1a).
 (4) Bei Musikaufführungen, Theatervorstellungen, sonstigen Aufführungen und bei Foto-, Film-, Fernseh- und Tonaufnahmen dürfen Jugendliche bis 23 Uhr beschäftigt werden.
 (5) In Backwaren-Erzeugungsbetrieben, die nicht unter das Bäckereiarbeiter/innengesetz1996 fallen, dürfen Lehrlinge im Lehrberuf „Bäcker“, die das 15. Lebensjahr vollendet haben, ab 4 Uhr mit Arbeiten, die der Berufsausbildung dienen, beschäftigt werden.
-(6) Jugendliche, die im Krankenpflegefachdienst nach dem Krankenpflegegesetz, BGBl. Nr.102/1961, ausgebildet werden, dürfen im letzten Jahr ihrer Ausbildung, soweit dies für die Erreichung des Ausbildungszweckes erforderlich ist, unter folgenden Voraussetzungen während der Nachtzeit beschäftigt werden (Nachtdienst):
+(6) Jugendliche, die im gehobenen Dienst für Gesundheits- und Krankenpflege nach dem Gesundheits- und Krankenpflegegesetz, BGBl.I Nr.108/1997, ausgebildet werden, dürfen im letzten Jahr ihrer Ausbildung, soweit dies für die Erreichung des Ausbildungszweckes erforderlich ist, unter folgenden Voraussetzungen während der Nachtzeit beschäftigt werden (Nachtdienst):
 - 1. die Höchstzahl der Nachtdienste darf im Ausbildungsjahr nicht mehr als 30 betragen;
 - 2. die Höchstzahl der Nachtdienste darf pro Monat nicht mehr als fünf betragen;
 - 3. die Leistung aufeinanderfolgender Nachtdienste ist nicht zulässig;
-- 4. Nachtdienst darf nur unter Aufsicht einer Diplomkrankenschwester oder eines Diplomkrankenpflegers geleistet werden;
+- 4. Nachtdienst darf nur unter Aufsicht einer diplomierten Gesundheits- und Krankenschwester oder eines diplomierten Gesundheits- und Krankenpflegers geleistet werden;
 - 5. nach dem Nachtdienst ist eine Ruhezeit von mindestens zwölf Stunden zu gewähren.
 (7) Soweit die Abs.3a bis 6 eine Beschäftigung zwischen 22 und 6 Uhr zulassen, dürfen Jugendliche in dieser Zeit nur regelmäßig beschäftigt werden, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Untersuchung gemäß §51 des Arbeitnehmer/innenschutzgesetzes (ASchG), BGBl. Nr.450/1994, oder vergleichbarer österreichischer Rechtsvorschriften durchgeführt wurde.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12113245","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR12112842","since":"1997-10-01","amended_by":"BGBl. I Nr. 126/1997"} -->
 
 **Wochenfreizeit**
-§19. (1) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von zwei Kalendertagen, in die der Sonntag zu fallen hat, zu gewähren; diese Wochenfreizeit hat - mit Ausnahme von Tätigkeiten gemäß §18 Abs.2 - spätestens um 13 Uhr am Samstag, für Jugendliche, die mit unbedingt notwendigen Abschlußarbeiten gemäß §12 Abs.2 beschäftigt sind, spätestens um 15 Uhr am Samstag zu beginnen.
-(2) Werden Jugendliche am Samstag beschäftigt, so dürfen diese Jugendlichen am Montag in der darauffolgenden Kalenderwoche nicht beschäftigt werden. Ist der Montag Berufsschultag, dürfen Jugendliche an einem anderen Arbeitstag (Dienstag bis Freitag) der auf die Samstagsarbeit folgenden Kalenderwoche nicht beschäftigt werden. Jugendliche, die in der auf die Samstagsarbeit folgenden Woche zur Gänze die Berufsschule besuchen, dürfen in der Kalenderwoche vor oder nach dem Ende des Berufsschulbesuchs an einem anderen Arbeitstag (Montag bis Freitag) dieser Kalenderwoche nicht beschäftigt werden.
+§19. (1) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von zwei Kalendertagen zu gewähren. Diese Wochenfreizeit hat den Sonntag zu umfassen, soweit an diesem Sonntag nicht die Beschäftigung gemäß §18 zulässig ist, und - mit Ausnahme von Tätigkeiten gemäß §18 Abs.2 - spätestens um 13 Uhr am Samstag, für Jugendliche, die mit unbedingt notwendigen Abschlußarbeiten gemäß §12 Abs.2 beschäftigt sind, spätestens um 15 Uhr am Samstag zu beginnen.
+(1a) Wenn dies aus organisatorischen Gründen notwendig oder im Interesse der Jugendlichen gelegen ist, müssen die beiden Kalendertage der Wochenfreizeit nicht aufeinanderfolgen. Soweit der Kollektivvertrag nicht anderes bestimmt, muß jener Teil der Wochenfreizeit, in den der Sonntag fällt, mindestens 43 Stunden betragen. Die Teilung von Wochenfreizeiten gemäß Abs.3 ist unzulässig.
+(2) Werden Jugendliche - abgesehen von den Fällen des Abs.1a - am Samstag beschäftigt, so dürfen diese Jugendlichen am Montag in der darauffolgenden Kalenderwoche nicht beschäftigt werden. Ist der Montag Berufsschultag, dürfen Jugendliche an einem anderen Arbeitstag (Dienstag bis Freitag) der auf die Samstagsarbeit folgenden Kalenderwoche nicht beschäftigt werden. Jugendliche, die in der auf die Samstagsarbeit folgenden Woche zur Gänze die Berufsschule besuchen, dürfen in der Kalenderwoche vor oder nach dem Ende des Berufsschulbesuchs an einem anderen Arbeitstag (Montag bis Freitag) dieser Kalenderwoche nicht beschäftigt werden.
 (3) Jugendliche, die am Samstag und gemäß §18 Abs.2 unmittelbar darauf auch am Sonntag beschäftigt werden, haben Anspruch auf eine ununterbrochene Freizeit in der der Sonntagsarbeit folgenden Woche von zwei zusammenhängenden Kalendertagen. Jugendliche, die gemäß §18 Abs.2 nur am Sonntag beschäftigt werden, haben Anspruch auf eine ununterbrochene Freizeit in der der Sonntagsarbeit folgenden Woche von 43 Stunden.
 (4) Jugendliche im Gastgewerbe haben Anspruch auf eine ununterbrochene wöchentliche Freizeit von zwei zusammenhängenden Kalendertagen. Dies gilt nicht, wenn eine Wochenfreizeit von mindestens 43 Stunden, in die der Sonntag fällt, eingehalten wird und in die folgende Arbeitswoche ein betrieblicher Sperrtag fällt, an dem der Jugendliche nicht beschäftigt wird.
+(5) Für Jugendliche, die in den Lehrberufen Bäcker, Konditor, Fleischer oder Molkereifachmann ausgebildet und überwiegend mit der Be- oder Verarbeitung von frischen Lebensmitteln beschäftigt werden, kann der Kollektivvertrag eine Verkürzung der Wochenfreizeit gemäß Abs.1 und 2 zulassen, wenn durch andere Maßnahmen die Erholungsbedürfnisse der Jugendlichen sichergestellt sind. Dabei darf in den einzelnen Wochen die zusammenhängende Ruhezeit 43 Stunden nicht unterschreiten. Abs.1 zweiter Satz ist anzuwenden.
+(6) Kommt ein Kollektivvertrag gemäß Abs.5 für Jugendliche zur Anwendung, die in Betrieben ausgebildet werden, in denen auch Tätigkeiten des Gastgewerbes im Sinne des §142 der Gewerbeordnung1994, BGBl. Nr.194, ausgeübt werden, ist zu vereinbaren, ob für den jeweiligen Jugendlichen entweder
+- 1. die Sonderregelung des Kollektivvertrags nach Abs.5 oder
+- 2. die Sonderregelungen für das Gastgewerbe des §18 Abs.2 und 3a sowie §19 Abs.4
+zur Anwendung kommt. Die Vereinbarung ist im Verzeichnis der Jugendlichen (§26) festzuhalten.
+(7) Für Jugendliche, die nicht unter Abs.4 oder 5 fallen, kann der Kollektivvertrag abweichend von Abs.1 bis 2 zulassen, daß bei Vorliegen organisatorischer Gründe oder im Interesse der Jugendlichen das Ausmaß der Wochenfreizeit in einzelnen Wochen auf 43 zusammenhängende Stunden verkürzt werden kann, wenn die durchschnittliche Wochenfreizeit in einem durch Kollektivvertrag festzulegenden Durchrechnungszeitraum mindestens 48 Stunden beträgt. Abs.1 zweiter Satz ist anzuwenden.
 
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR12113248","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
