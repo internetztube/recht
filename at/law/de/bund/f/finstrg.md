@@ -1469,15 +1469,14 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (6) Ist die Wiederaufnahme des Verfahrens über Antrag bewilligt worden, so darf die Entscheidung im wiederaufgenommenen Verfahren nicht ungünstiger lauten als die Entscheidung des früheren Verfahrens. Überzeugt sich die Finanzstrafbehörde aus Anlaß der Wiederaufnahme, daß auch ein anderer Beschuldigter oder Nebenbeteiligter antragsberechtigt gewesen wäre (§ 165 Abs. 3), so hat sie so vorzugehen, als wäre auch von diesen Personen ein Antrag auf Wiederaufnahme des Verfahrens eingebracht worden.
 
 ## Art. 1 § 167
-<!-- {"label":"Art. 1 § 167","id":"NOR12043197","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 167","id":"NOR12048886","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 **2. Wiedereinsetzung in den vorigen Stand.**
-§ 167. (1) Gegen die Versäumung einer Frist oder einer mündlichen Verhandlung ist auf Antrag des Beschuldigten oder der Nebenbeteiligten eines anhängigen oder abgeschlossenen Finanzstrafverfahrens die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn der Antragsteller glaubhaft macht, daß er durch ein unvorhergesehenes oder unabwendbares Ereignis ohne sein Verschulden verhindert war, die Frist einzuhalten oder zur Verhandlung zu erscheinen.
+§ 167. (1) Gegen die Versäumung einer Frist oder einer mündlichen Verhandlung ist auf Antrag des Beschuldigten oder der Nebenbeteiligten eines anhängigen oder abgeschlossenen Finanzstrafverfahrens die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn der Antragsteller durch die Versäumung einen Rechtsnachteil erleidet und glaubhaft macht, daß er durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten oder zur Verhandlung zu erscheinen. Daß dem Beschuldigten oder dem Nebenbeteiligten ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) Der Antrag auf Wiedereinsetzung muß binnen Monatsfrist nach Aufhören des Hindernisses bei der Behörde gestellt werden, bei der die Frist wahrzunehmen war oder die Verhandlung stattfinden sollte. Diese ist auch zur Entscheidung über den Antrag berufen.
 (3) Im Fall der Versäumung einer Frist hat der Antragsteller die versäumte Handlung gleichzeitig mit dem Wiedereinsetzungsantrag nachzuholen.
-(4) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrages findet keine Wiedereinsetzung in den vorigen Stand statt.
-(5) Die Behörde, die über den Wiedereinsetzungsantrag zu entscheiden hat, kann diesem aufschiebende Wirkung beilegen.
-(6) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die schon früher für unzureichend befunden worden sind, um die Verlängerung der versäumten Frist oder die Verlegung der versäumten Verhandlung zu bewilligen.
+(4) Die Behörde, die über den Wiedereinsetzungsantrag zu entscheiden hat, kann diesem aufschiebende Wirkung beilegen.
+(5) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die schon früher für unzureichend befunden worden sind, um die Verlängerung der versäumten Frist oder die Verlegung der versäumten Verhandlung zu bewilligen.
 
 ## Art. 1 § 168
 <!-- {"label":"Art. 1 § 168","id":"NOR12043198","since":"1959-01-01"} -->
