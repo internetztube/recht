@@ -1,0 +1,90 @@
+---
+title: "Bundeskriminalamt-Gesetz"
+short: "BKA-G"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 22/2002"
+source_id: "20001745"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundeskriminalamt-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40027526","since":"2002-01-01"} -->
+
+**Einrichtung des Bundeskriminalamtes**
+§ 1. Für Zwecke einer wirksamen bundesweiten Bekämpfung gerichtlich strafbarer Handlungen und zur Wahrnehmung zentraler Funktionen im Bereich der internationalen polizeilichen Kooperation besteht das Bundeskriminalamt als Organisationseinheit der Generaldirektion für die öffentliche Sicherheit (§ 6 Abs. 1 Sicherheitspolizeigesetz).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40027527","since":"2002-01-01"} -->
+
+**Organisation des Bundeskriminalamtes**
+§ 2. (1) An der Spitze des Bundeskriminalamtes steht der Direktor.
+(2) Der Direktor bestimmt unter Bedachtnahme auf die Wirtschaftlichkeit und Zweckmäßigkeit der Aufgabenerfüllung die organisatorische Gliederung des Bundeskriminalamtes.
+(3) Der Direktor hat im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die dem Bundeskriminalamt gemäß § 4 und sonst nach der Geschäftseinteilung des Bundesministeriums für Inneres übertragenen Angelegenheiten auf die Organisationseinheiten des Bundeskriminalamtes aufzuteilen (Geschäftseinteilung).
+(4) Auf Grund der Geschäftseinteilung kann niemand ein Recht geltend machen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40027528","since":"2002-01-01"} -->
+
+**Geschäftsordnung des Bundeskriminalamtes**
+§ 3. Der Direktor des Bundeskriminalamtes hat festzulegen, wem die Genehmigung von Entscheidungen für den Bundesminister für Inneres im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall der Verhinderung obliegt (Geschäftsordnung). Hiebei kann im Interesse einer raschen Geschäftsbehandlung auch vorgesehen werden, dass der von der Geschäftsordnung Ermächtigte andere besonders geeignete Bedienstete des Bundeskriminalamtes mit der Genehmigung bestimmter Angelegenheiten betrauen kann.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40027529","since":"2002-01-01"} -->
+
+**Zentralstellenaufgaben des Bundeskriminalamtes**
+§ 4. (1) Das Bundeskriminalamt führt zur Erfüllung der dem Bundesminister für Inneres übertragenen Aufgaben der internationalen polizeilichen Kooperation das Nationale Zentralbüro der Internationalen Kriminalpolizeilichen Organisation - INTERPOL, die Nationale Europol-Stelle und das Sirene Büro.
+(2) Das Bundeskriminalamt erfüllt für den Bundesminister für Inneres folgende zentrale Aufgaben:
+- 1. die Bekämpfung von Geldwäscherei nach dem Bankwesengesetz, dem Börsegesetz 1989 und dem Wertpapieraufsichtsgesetz,
+- 2. die Sicherung und allfällige Vernichtung von aufgefundenem Kriegsmaterial gemäß § 42 Abs. 5 Waffengesetz 1996 und
+- 3. die Entgegennahme von Wahrnehmungen gemäß § 18 Abs. 3 Suchtmittelgesetz und Erstattung von Mitteilungen und Meldungen gemäß § 24 Abs. 1 Z 4 und Abs. 2 Suchtmittelgesetz.
+(3) Sofern sich der Bundesminister für Inneres Angelegenheiten der Sicherheits- oder Kriminalpolizei vorbehält, obliegt deren Besorgung dem Bundeskriminalamt, es sei denn, der Bundesminister für Inneres betraut in der Geschäftseinteilung des Bundesministeriums für Inneres eine andere Organisationseinheit mit deren Wahrnehmung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40027530","since":"2002-01-01"} -->
+
+**Vorbehalt der Erfüllung kriminalpolizeilicher Aufgaben**
+§ 5. (1) Sofern dies im Interesse der Wirtschaftlichkeit und Zweckmäßigkeit gelegen ist, kann sich der Bundesminister für Inneres bestimmte Angelegenheiten der Kriminalpolizei (Abs. 2), insbesondere wenn für das kriminalpolizeiliche Einschreiten besondere Ausbildung oder Sachmittel erforderlich sind oder die Tatbegehung regelmäßig Anknüpfungspunkte in mehreren Bundesländern bietet, zur Besorgung vorbehalten.
+(2) Kriminalpolizei im Sinne dieses Bundesgesetzes ist die Wahrnehmung von Aufgaben im Dienste der Strafrechtspflege, insbesondere die Aufklärung strafbarer Handlungen nach den Bestimmungen der Strafprozessordnung 1975.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40027531","since":"2002-01-01"} -->
+
+**Anhörungsrecht des Bundeskriminalamtes**
+§ 6. Der Direktor des Bundeskriminalamtes ist zu hören:
+- 1. in Angelegenheiten des kriminaltechnischen und erkennungsdienstlichen Sachaufwandes, die für die Besorgung des kriminalpolizeilichen Exekutivdienstes von grundsätzlicher Bedeutung sind,
+- 2. in grundsätzlichen, die Organisation und Führung der Kriminalpolizei betreffenden Angelegenheiten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40027532","since":"2002-01-01"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 7. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40027533","since":"2002-01-01"} -->
+
+**In-Kraft-Treten**
+§ 8. Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40027534","since":"2002-01-01"} -->
+
+**Verordnungen**
+§ 9. Verordnungen können auf Grund dieses Bundesgesetzes bereits nach seiner Kundmachung erlassen werden, dürfen jedoch nicht vor diesem in Kraft treten.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40027535","since":"2002-01-01"} -->
+
+**Verweisungen**
+§ 10. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40027536","since":"2002-01-01"} -->
+
+**Vollziehung**
+§ 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
