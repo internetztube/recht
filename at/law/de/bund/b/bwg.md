@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12056753","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 1","id":"NOR40028722","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -29,7 +29,7 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
   - a) ausländischen Zahlungsmitteln (Devisen- und Valutengeschäft);
   - b) Geldmarktinstrumenten;
   - c) Finanzterminkontrakten (Futures) einschließlich gleichwertigen Instrumenten mit Barzahlung und Kauf- und Verkaufsoptionen auf die in lit. a und d bis f genannten Instrumente einschließlich gleichwertigen Instrumenten mit Barzahlung (Termin- und Optionsgeschäft);
-  - d) Zinsterminkontrakten, Zinsausgleichsvereinbarungen (Forward Rate Agreements, FRA), Zins- und Devisenswaps sowie Swaps auf Substanzwerte oder auf Aktienindices („equity swaps“);
+  - d) Zinsterminkontrakten, Zinsausgleichsvereinbarungen (Forward Rate Agreements, FRA), Zins- und Devisenswaps sowie Swaps auf Substanzwerte oder auf Aktienindices („equity swaps”);
   - e) Wertpapieren (Effektengeschäft);
   - f) von lit. b bis e abgeleiteten Instrumenten,
 sofern der Handel nicht für das Privatvermögen erfolgt.
@@ -52,6 +52,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
   - a) die Beratung über die Veranlagung von Kundenvermögen;
   - b) die Verwaltung von Kundenportefeuilles mit Verfügungsvollmacht im Auftrag des Kunden;
   - c) die Vermittlung von Geschäftsgelegenheiten zum Erwerb oder zur Veräußerung von einem oder mehrerer der in Z 7 lit. b bis f genannten Instrumente;
+- 20. die Ausgabe von elektronischem Geld (E-Geldgeschäft)
 (2) Ein Finanzinstitut ist, wer kein Kreditinstitut im Sinne des Abs. 1 ist und berechtigt ist, eine oder mehrere der folgenden Tätigkeiten gewerbsmäßig durchzuführen, sofern er diese als Haupttätigkeit betreibt:
 - 1. Der Abschluß von Leasingverträgen (Leasinggeschäft);
 - 2. der schaltermäßige Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und der schaltermäßige Verkauf von ausländischen Geldsorten sowie von Reiseschecks (Wechselstubengeschäft);
@@ -64,7 +65,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40020537","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40028723","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -220,10 +221,11 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 54. Gamma-Risiko: die Sensitivität des Deltafaktors gegenüber Preisänderungen des Basisinstruments;
 - 55. Vega-Risiko: die Sensitivität des Optionspreises gegenüber Schwankungen der Volatilität des Basisinstruments;
 - 56. Szenario-Matrix-Methode: die Ermittlung der Optionsrisiken mit Hilfe einer Neubewertung von Optionsrisiken anhand unterschiedlicher Szenarien;
-- 57. Kreditrisiko: das Risiko, das in der Gefahr eines teilweisen oder vollständigen Ausfalls vertraglich vereinbarter Zahlungen besteht; § 51 Abs. 14 bleibt unberührt.
+- 57. Kreditrisiko: das Risiko, das in der Gefahr eines teilweisen oder vollständigen Ausfalls vertraglich vereinbarter Zahlungen besteht; § 51 Abs. 14 bleibt unberührt;
+- 58. Elektronisches Geld (E-Geld): gegen Eintausch von “kleinen” Geldbeträgen auf elektronischem Datenträger gespeicherter Geldwert, der von anderen Unternehmen als der ausgebenden Stelle als Zahlungsmittel akzeptiert wird. Der auf elektronischen Datenträgern gespeicherte E-Geldwert darf pro Kunde und E-Geld-Institut (§ 1 E-Geldgesetz) den Betrag von 2 000 Euro nicht überschreiten. Der Eintauschpreis darf nicht geringer sein als der Wert des ausgegebenen E-Geldbetrages. Die Entgegennahme des Geldbetrages stellt dann keine Entgegennahme von Einlagen oder anderen rückzahlbaren Geldern im Sinne von Artikel 3 der Richtlinie 2000/12/EG oder das Einlagengeschäft gemäß § 1 Abs. 1 Z 1 dar, wenn der entgegengenommene Betrag unmittelbar gegen E-Geld eingetauscht wird. E-Geld fällt nicht unter § 1 Abs. 1 Z 6; E-Geld ist keine Einlage und fällt nicht unter § 93 Abs. 2 und 2a.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40014702","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40028724","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -259,6 +261,7 @@ dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse
 - 2. keine Berechtigung zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 1 bis 18 hat und
 - 3. wessen Berechtigung zur Erbringung des Finanzdienstleistungsgeschäftes sich nicht auf die §§ 9 ff gründet,
 gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Bestimmungen dieses Bundesgesetzes, sondern denen des WAG; ausgenommen sind jene Fälle, in denen das WAG Gegenteiliges anordnet.
+(6) Auf Kreditinstitute, die eine Konzession ausschließlich zum Betrieb des E-Geldgeschäfts beantragen, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass an die Stelle von 5 Millionen Euro Anfangskapital 1 Million Euro treten, und auf Kreditinstitute, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigt sind, ist § 1 Abs. 3, § 25 Abs. 2 bis 14 sowie § 29 nicht anzuwenden; auf Zulassungen, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigen, ist § 8 Abs. 1 Z 1 nicht anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40020538","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -288,7 +291,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 (7) Die FMA ist berechtigt, im Einzelfall durch Kundmachung im ,Amtsblatt zur Wiener Zeitung` oder in einem anderen bundesweit verbreiteten Bekanntmachungsblatt die Öffentlichkeit zu informieren, dass ein namentlich genanntes Unternehmen zur Vornahme bestimmter Bankgeschäfte nicht berechtigt ist. Die FMA hat auf individuelle Anfrage in angemessener Frist Auskünfte über den Konzessionsumfang von Kreditinstituten zu erteilen. Die FMA hat bis zum 1. Jänner 2004 eine Datenbank aufzubauen, die Informationen über den aktuellen Umfang der bestehenden Konzessionen der Kreditinstitute enthält, und hat über Internet eine Abfrage dieser Daten zu ermöglichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40020539","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40028725","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 § 5. (1) Die Konzession ist zu erteilen, wenn:
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
@@ -308,6 +311,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 - 14. der Sitz und die Hauptverwaltung im Inland liegen.
 (2) Ein Kreditinstitut und jede gemäß § 94 geschützte Bezeichnung dürfen als Firma oder Geschäftszweig nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Die Vorlage der Bescheide entfällt, soweit der Betrieb von Bankgeschäften nach § 9, § 11, § 13 oder § 103 Z 5 zulässig ist. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch der FMA und der Oesterreichischen Nationalbank zuzustellen. Die FMA hat dem zuständigen Gericht die gemäß § 9 Abs. 2 und 5, § 11 Abs. 3 und § 13 Abs. 3 erhaltenen Angaben zu übermitteln.
 (3) Im Falle der Konzessionserteilung zum Betrieb einer Zweigstelle eines ausländischen Kreditinstitutes in Österreich hat die FMA eine Ausfertigung des Bescheides der Aufsichtsbehörde der Hauptniederlassung zu übermitteln.
+(4) Eine Konzession gemäß § 1 Abs. 1 Z 20 darf an einen Konzessionswerber dann nicht erteilt werden, wenn dieser auch über eine andere Konzession nach § 1 Abs. 1 verfügt. Dies gilt dann nicht, wenn der Konzessionswerber bereits über eine Konzession nach § 1 Abs. 1 Z 1 und 3 verfügt oder gleichzeitig mit der Konzession gemäß § 1 Abs. 1 Z 20 eine Konzession gemäß § 1 Abs. 1 Z 1 und 3 erhält.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40020540","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -364,11 +368,11 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 (6) Zulassungen, die die zuständige Behörde eines Mitgliedstaates entgegen einem Beschluß der Europäischen Kommission oder des Rates der Europäischen Union im Sinne der Abs. 2 und 3 erteilt hat, berechtigen nicht zur Ausübung der Dienstleistungs- und Niederlassungsfreiheit gemäß den §§ 9, 11 und 13.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40020546","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40028726","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
-§ 9. (1) Die in Z 1 bis 14 des Anhangs zur Richtlinie 89/646/EWG angeführten Tätigkeiten dürfen nach Maßgabe der Abs. 2 bis 8 von einem in einem Mitgliedstaat zugelassenen Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG, das seinen Sitz in dem betreffenden Mitgliedstaat hat, in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit seine Zulassung es dazu berechtigt.
+§ 9. (1) Die in Z 1 bis 14 des Anhangs I der Richtlinie 2000/12/EG angeführten Tätigkeiten dürfen nach Maßgabe der Abs. 2 bis 8 von einem in einem Mitgliedstaat zugelassenen Kreditinstitut im Sinne von Art. 1 Nummer 1 Unterabsatz 1 der Richtlinie 2000/12/EG, das seinen Sitz in dem betreffenden Mitgliedstaat hat, in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit seine Zulassung es dazu berechtigt. Für E-Geld-Institute im Sinne des Art. 1 Nummer 1 Unterabsatz 1 lit. b der Richtlinie 2000/12/EG, die gemäß Art. 8 der Richtlinie 2000/46/EG freigestellt sind, gilt der erste Satz nicht. Für E-Geld-Institute, die keine Kreditinstitute im Sinne von Art. 1 Nummer 1 Unterabsatz 1 lit. a der Richtlinie 2000/12/EG sind, gilt der erste Satz mit der Maßgabe, dass ein Tätigwerden in Österreich nicht die in § 1 Abs. 2 E-Geldgesetz beschriebenen Tätigkeiten erfasst.
 (2) Die Errichtung einer Zweigstelle in Österreich ist zulässig, wenn die zuständige Behörde des Herkunftmitgliedstaates der FMA alle Angaben über das Kreditinstitut gemäß § 10 Abs. 2 Z 2 bis 4 und Abs. 4 übermittelt hat.
 (3) Nach Übermittlung der Angaben gemäß Abs. 2 kann die FMA binnen zwei Monaten dem Kreditinstitut gemäß Abs. 1 mitteilen:
 - 1. Diejenigen Meldungen gemäß § 74, die er auf Grund des Interesses an einem funktionsfähigen Bankwesen in Österreich über die in Österreich getätigten Geschäfte benötigt;
@@ -2118,10 +2122,10 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40020660","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 69","id":"NOR40028727","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **XIV. Aufsicht**
-§ 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes und des Beteiligungsfondsgesetzes durch
+§ 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes und des E-Geldgesetzes durch
 - 1. Kreditinstitute gemäß § 1 Abs. 1,
 - 2. Kreditinstitute gemäß § 1 Abs. 1, die im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in anderen Mitgliedstaaten tätig werden, nach Maßgabe des § 16 Abs. 1,
 - 3. in einem Mitgliedstaat zugelassene Kreditinstitute im Sinne von Art. 1 Nr. 1 erster Gedankenstrich der Richtlinie 2000/12/EG, die ihren Sitz in dem betreffenden Mitgliedstaat haben und im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in Österreich tätig werden, nach Maßgabe des § 15 und
@@ -2145,7 +2149,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (7) Sind auf ein Kreditinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40028881","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 70","id":"NOR40028728","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 § 70. (1) Zur Erfüllung ihrer Aufgaben nach § 69 Z 1 und 2 kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen und durch die Bankprüfer und andere Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die zuständigen Prüfungs- und Revisionsverbände und durch sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen; die im § 62 genannten Ausschließungsgründe sind anzuwenden; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2758,7 +2762,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (8) Der Bankprüfer hat die ordnungsmäßige Abwicklung der Einziehung, insbesondere die korrekte Ermittlung der Zuzahlung gemäß Abs. 3 und des Abfindungsbetrages gemäß Abs. 4 sowie die Erfüllung des Abs. 7 zu bestätigen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40014764","since":"2001-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 103","id":"NOR40028733","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -2855,10 +2859,7 @@ Kreditinstitute, die vor dem 1. Jänner 1998 die besondere Bewilligung des Bunde
   - d) ein positives Kurzgutachten der Oesterreichischen Nationalbank liegt vor; diese hat stichprobenweise die Erfüllung einzelner der in § 26b Abs. 3 Z 1 bis 3 sowie in § 26b Abs. 5 Z 1 genannten Anforderungen zu prüfen und auf Grund der Prüfungsergebnisse eine Aussage über die Wahrscheinlichkeit der Tauglichkeit des Modells abzugeben; die Oesterreichische Nationalbank hat auch zu prüfen, ob Zweifel an der Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen bestehen.
 Die Zustimmung des Bundesministers für Finanzen erlischt, wenn über den Antrag auf Erteilung einer besonderen Bewilligung gemäß § 26b Abs. 3 mit rechtskräftigem Bescheid abgesprochen wurde.
 - 21. (zu § 27)
-  - a) Für
-    - aa) Zweigniederlassungen von ausländischen Kreditinstituten und
-    - bb) Kreditinstitute, die sich zu mindestens 74 vH im Besitz eines oder mehrerer Kreditinstitute im Sinne von § 2 Z 20 lit. b und c sowie Z 21 befinden,
-deren Bilanzsumme zu höchstens 25 vH aus gemäß § 93 Abs. 2 und 5 gesicherten Einlagen besteht und die zum 31. Dezember 1993 zum Betrieb von Bankgeschäften gemäß § 4 KWG berechtigt waren, sowie für deren Kreditinstitutsgruppe gilt folgende Regelung: Zusätzlich zu den anrechenbaren Eigenmitteln für die Errechnung der Grenze der einzelnen und der Gesamtheit aller Großveranlagungen kann bis zum 31. Dezember 1998 höchstens 10,5 vH der Aktivposten gezählt werden, sofern in dieser Höhe Dotationseinlagen bestehen. Dotationseinlagen sind Einlagen, die der Zweigniederlassung oder dem Kreditinstitut von den an ihr beteiligten in sublit. aa genannten Kreditinstituten bzw. aus deren Kreditinstitutsgruppe oder Hauptniederlassungen zur Verfügung gestellt werden. Diese Dotationseinlagen sind nur insoweit zu berücksichtigen, als die Zweigniederlassung oder das Kreditinstitut, die die Großveranlagung vornehmen, die Dotationseinlage mindestens zur Hälfte in Guthaben bei der Oesterreichischen Nationalbank, in Scheckguthaben bei der Österreichischen Postsparkasse oder in Form von mündelsicheren Anlagen (§§ 230 ff. ABGB) halten und über eine Patronatserklärung der an ihr beteiligten Kreditinstitute verfügen.
+(Anm.: lit. a aufgehoben durch BGBl. I Nr. 45/2002)
   - b) Bis zum 31. Dezember 1998 sind als Großveranlagung jene Aktivposten, außerbilanzmäßigen Geschäfte und besonderen außerbilanzmäßigen Finanzgeschäfte anzusehen, deren gemäß § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 ermittelter Wert 15 vH der anrechenbaren Eigenmittel des Kreditinstitutes bzw. der Kreditinstitutsgruppe erreicht und mindestens 7 Millionen Schilling beträgt.
   - c) Bis zum 31. Dezember 1998 gelten als Obergrenze für die einzelne Großveranlagung gemäß § 27 Abs. 7 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 an Stelle der dort genannten Hundertsätze von 25 vH und 20 vH die Hundertsätze von 40 vH und 30 vH.
   - d) Großveranlagungen, die zum 1. Jänner 1995 vertraglich in einer Höhe eingeräumt waren, die den Hundertsatz von 40 vH überschritten haben, können zur Erfüllung der Vertragsbedingungen durch das Kreditinstitut bis zum Ende der vertraglich vereinbarten Laufzeit unter den nachstehenden Voraussetzungen gemäß sublit. aa bis dd weiterlaufen:
