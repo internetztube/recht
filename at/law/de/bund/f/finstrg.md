@@ -287,6 +287,13 @@ Zum XX. Hauptstück.
 (2) Hat das Gericht die Strafe für Finanzvergehen, zu deren Ahndung die Finanzstrafbehörde zuständig wäre, nach dem ersten Absatz bestimmt, so sind mit dieser Bestrafung nicht die Folgen einer gerichtlichen Verurteilung, sondern nur die einer Ahndung durch die Finanzstrafbehörde verbunden; dies ist im Urteil festzustellen.
 (3) Die Bestimmungen der Abs. 1 und 2 sind dem Sinne nach anzuwenden, wenn die Wiederaufnahmsbewilligung zwar den strafbestimmenden Wertbetrag unberührt läßt, aber Gründe für die Zuständigkeit der Finanzstrafbehörde sprechen.
 
+## Art. 1 § 225
+<!-- {"label":"Art. 1 § 225","id":"NOR12043257","since":"1959-01-31"} -->
+
+§ 225. (1) Die Wiederaufnahme des Strafverfahrens nach § 354 StPO. kann nach dem Tode des Verurteilten jeder seiner Erben begehren.
+(2) Auch wenn der Verurteilte nach bewilligter Wiederaufnahme gestorben ist, oder wenn die Wiederaufnahme erst nach seinem Tode bewilligt worden ist, hat das Gericht die Geldstrafe und den Wertersatz nach dem ersten Absatz des § 224 zu bestimmen. Rechtsmittel gegen den Strafausspruch kann in diesem Fall jeder ergreifen, der die Wiederaufnahme begehrt hat.
+(3) Die Wiederaufnahme des Verfahrens wegen Unzuständigkeit des Gerichtes (§ 221) darf das Gericht nach dem Tode des Verurteilten nicht bewilligen.
+
 ## Art. 1 § 226
 <!-- {"label":"Art. 1 § 226","id":"NOR12043258","since":"1959-01-01"} -->
 
