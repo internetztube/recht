@@ -1062,11 +1062,13 @@ S. 18, (Beitreibungsrichtlinie).
 (3) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12054568","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 120","id":"NOR12055237","since":"1996-08-21","amended_by":"BGBl. Nr. 422/1996"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
-§ 120. (1) Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union in Kraft *1). Die §§ 2, 5a, 12 Abs. 1, § 21 Abs. 1, § 24 Abs. 1, § 25 Abs. 1, § 26 Abs. 1 Nr. 2 (Anm.: richtig: Z 2), § 31 Abs. 5, §§ 35, 37, 38, 38a, 40, 43, 47, 48 Abs. 4, §§ 50, 54 Abs. 2, § 59 Abs. 5, § 62 Abs. 3, § 63 Abs. 1 und 3, § 68a, § 72 Abs. 3 und 5, §§ 82, 86 Abs. 2 und 3, § 91 Abs. 1, §§ 92, 93 Abs. 3, §§ 94, 95, 97a, 98 Abs. 4, § 118 Abs. 1, § 120 Abs. 1 und 2, § 134 Abs. 1 Nr. 1 und 2 (Anm.: richtig: Z 1 und 2) in der Fassung des Bundesgesetzes BGBl. Nr. 516/1995 treten am 1. August 1995 in Kraft, sind jedoch auch auf alle Fälle anzuwenden, welche zu diesem Zeitpunkt noch nicht rechtskräftig entschieden wurden; rechtskräftig entschiedene Fälle sind auf Antrag entsprechend den geänderten Bestimmungen zu entscheiden.
+§ 120. (1) Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union in Kraft *1). Die §§ 2, 5a, 12 Abs. 1, § 21 Abs. 1, § 24 Abs. 1, § 25 Abs. 1, § 26 Abs. 1 Nr. 2 (Anm.: richtig: Z 2), § 31 Abs. 5, §§ 35, 37, 38, 38a, 40, 43, 47, 48 Abs. 4, §§ 50, 54 Abs. 2, § 59 Abs. 5, § 62 Abs. 3, § 63 Abs. 1 und 3, § 68a, § 72 Abs. 3 und 5, §§ 82, 86 Abs. 2 und 3, § 91 Abs. 1, §§ 92, 93 Abs. 3, §§ 94, 95, 97a, 98 Abs. 4, § 118 Abs. 1, § 120 Abs. 1 und 2, § 134 Abs. 1 Nr. 1 und 2 (Anm.: richtig: Z 1 und 2) in der Fassung des Bundesgesetzes BGBl. Nr. 516/1995 treten am 1. August 1995 in Kraft, sind jedoch auch auf alle Fälle anzuwenden, welche zu diesem Zeitpunkt noch nicht rechtskräftig entschieden wurden.
+(1a) Rechtskräftig entschiedene Fälle sind auf Antrag entsprechend den geänderten Bestimmungen zu entscheiden.
+(1b) Die §§ 12 Abs. 4, 15a, 20 Abs. 4 und 134 Abs. 1 Z 2 und 3a in der Fassung des BGBl. Nr. 422/1996 treten mit 1. September 1996 in Kraft.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
