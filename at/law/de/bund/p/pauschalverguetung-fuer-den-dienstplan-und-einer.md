@@ -13,9 +13,9 @@ language_status: "official"
 # Pauschalvergütung für den Dienstplan und einer Aufwandsentschädigung für den rechtskundigen Dienstes bei Bundespolizeibehörden
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12097584","since":"1975-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40024973","since":"2002-01-01","amended_by":"BGBl. II Nr. 392/2001"} -->
 
-§ 1. Den im § 1 der Verordnung der Bundesregierung vom 10. Dezember 1974, BGBl. Nr. 799, angeführten Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden gebührt eine monatliche Pauschalvergütung für den verlängerten Dienstplan in der Höhe von 6.01 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung und eine pauschalierte monatliche Aufwandsentschädigung in der Höhe von 260 S.
+§ 1. Den im § 1 der Verordnung der Bundesregierung vom 10. Dezember 1974, BGBl. Nr. 799, angeführten Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden gebührt eine monatliche Pauschalvergütung für den verlängerten Dienstplan in der Höhe von 6.01 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung und eine pauschalierte monatliche Aufwandsentschädigung in der Höhe von 18,9 €.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40024975","since":"2001-11-10","amended_by":"BGBl. II Nr. 392/2001"} -->
