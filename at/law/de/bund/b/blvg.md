@@ -241,7 +241,7 @@ Mitverwendung an einer Schule im Ausland
 § 13. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12107152","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 14","id":"NOR12107438","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 14. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 12 Abs. 1 enthaltene Zitierung.
@@ -251,6 +251,7 @@ Mitverwendung an einer Schule im Ausland
 - 1. § 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Februar 1993,
 - 2. § 8 und § 12 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1993.
 (6) § 6, § 7 Abs. 1, § 9 Abs. 3 und § 10 Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
+(7) § 3 Abs. 15 in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 tritt mit 1. September 1993 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12105357","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
