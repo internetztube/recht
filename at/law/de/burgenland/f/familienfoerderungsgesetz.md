@@ -178,6 +178,13 @@ zu beraten.
 **Geschäftsführung**
 Die Geschäfte des Familienbeirates führt der Vorsitzende. Das erforderliche Personal und die entsprechenden Hilfsmittel sind dem Familienbeirat im Rahmen des Amtes der Landesregierung beizustellen.
 
+## § 17
+<!-- {"label":"§ 17","id":"LBG40007771","since":"1992-07-01"} -->
+
+**§ 17**
+**Geschäftsordnung**
+Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insbesondere über die Einberufung und Beschlußfassung, sind durch Verordnung der Landesregierung zu regeln.
+
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12004231","since":"1992-01-01"} -->
 
