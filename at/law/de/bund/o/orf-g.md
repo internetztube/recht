@@ -62,15 +62,16 @@ language_status: "official"
 § 2d. Der Österreichische Rundfunk hat bis zum 30. Juni eines jeden Jahres der Bundesregierung einen Bericht über die Durchführung des § 2b Abs. 1 und des § 2c im vorangegangenen Kalenderjahr zu übermitteln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12010883","since":"1984-09-29"} -->
+<!-- {"label":"§ 3","id":"NOR12017390","since":"1999-01-06","amended_by":"BGBl. I Nr. 1/1999"} -->
 
 § 3. (1) Der Österreichische Rundfunk hat unter Mitwirkung aller Studios für mindestens drei Programme des Hörfunks und mindestens zwei Programme des Fernsehens zu sorgen, wobei anzustreben ist, daß alle zum Betrieb eines Rundfunkempfanggerätes (Hörfunk und Fernsehen) berechtigten Bewohner des Bundesgebietes gleichmäßig und ständig in bezug auf Programm- und Empfangsqualität nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit angemessen versorgt werden.
 (2) Eines der Programme des Hörfunks ist ein Regionalprogramm, das von den Länderstudios gestaltet wird. In den Programmen des Fernsehens sind die Interessen der Länder zu berücksichtigen. Die Beiträge werden von den Landesintendanten festgelegt.
+(3) Das vierte Hörfunkprogramm, dessen Versorgungsgrad sich nach § 2 des Regionalradiogesetzes, BGBl. Nr. 506/1993, bestimmt, hat vorwiegend fremdsprachig zu sein.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12010884","since":"1984-09-29"} -->
+<!-- {"label":"§ 4","id":"NOR12017391","since":"1999-01-06","amended_by":"BGBl. I Nr. 1/1999"} -->
 
-§ 4. Der Österreichische Rundfunk hat im Auftrag der Bundesregierung und auf Rechnung des Bundes unter Bedachtnahme auf § 2 Abs. 1 einen ausreichenden Auslandsdienst auf Kurzwelle zu gestalten und zu besorgen. Mit der Leitung des Auslandsdienstes ist vom Generalintendanten im Einvernehmen mit der Bundesregierung ein Intendant des Auslandsdienstes unter Bedachtnahme auf die §§ 13 und 14 zu betrauen.
+§ 4. Der Österreichische Rundfunk hat im Auftrag der Bundesregierung und auf Rechnung des Bundes unter Bedachtnahme auf § 2 Abs. 1 einen ausreichenden Auslandsdienst zu gestalten und zu besorgen. Mit der Leitung des Auslandsdienstes ist vom Generalintendanten im Einvernehmen mit der Bundesregierung ein Intendant des Auslandsdienstes unter Bedachtnahme auf die §§ 13 und 14 zu betrauen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12017392","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
@@ -107,14 +108,15 @@ Hörfunkwerbesendungen dürfen im Jahresdurchschnitt die tägliche Dauer von ins
 (5) Die Übertragung von Gottesdiensten, Sendungen religiösen Inhalts und Kindersendungen darf nicht durch Werbung unterbrochen werden. Nachrichten, Magazine über das aktuelle Zeitgeschehen und Dokumentarfilme, die eine programmierte Sendezeit von weniger als 30 Minuten haben, dürfen nicht durch Werbung unterbrochen werden. Beträgt ihre programmierte Sendezeit mindestens 30 Minuten, so gelten die Bestimmungen der vorangegangenen Absätze.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR12014171","since":"1994-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 5c","id":"NOR12017394","since":"1999-01-06"} -->
 
 § 5c. Fernsehwerbung darf nicht
 - 1. die Menschenwürde verletzen,
 - 2. Diskriminierungen nach Rasse, Geschlecht oder Nationalität enthalten,
 - 3. religiöse oder politische Überzeugungen verletzen,
-- 4. Verhaltensweisen fördern, die die Gesundheit oder Sicherheit gefährden, und
-- 5. Verhaltensweisen fördern, die den Schutz der Umwelt gefährden.
+- 4. Verhaltensweisen fördern, die die Gesundheit oder Sicherheit gefährden,
+- 5. Verhaltensweisen fördern, die den Schutz der Umwelt gefährden, und
+- 6. rechtswidrige Praktiken fördern.
 
 ## § 5d
 <!-- {"label":"§ 5d","id":"NOR12017395","since":"1999-01-01"} -->
@@ -521,7 +523,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 36. § 2a Abs. 2 bis 4, § 2b Abs. 1, § 2d, § 5, § 5b Abs. 1 und Abs. 5, § 5d Abs. 1 und 2, § 5g Abs. 2 und 3, § 5f (Anm.: von Novelle nicht betroffen), § 5h, § 8, § 12 Abs. 4, § 25 Abs. 4, § 27 Abs. 1, 3, 4 und 5, § 29 Abs. 6 (Anm.: von Novelle nicht betroffen), § 29a, § 30 Abs. 1, § 32 (Anm.: von Novelle nicht betroffen), §§ 33 bis 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/1999 treten mit 1. Jänner 1999 in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160103","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+<!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
 
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 505/1993, zu § 5, BGBl. Nr. 379/1984)**
