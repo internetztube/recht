@@ -2691,7 +2691,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40053907","since":"2004-07-16","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 254","id":"NOR40062843","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 VII. Teil
 Wirksamkeitsbeginn und Vollziehung
@@ -2724,9 +2724,17 @@ Wirksamkeitsbeginn und Vollziehung
 (14) § 105 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Jänner 2004 in Kraft und gilt für Arbeitnehmer, die nach dem 31. Dezember 2003 eingestellt wurden.
 (15) § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 tritt mit 1. Jänner 2004 in Kraft.
 (16) § 40 Abs. 4c, § 110 Abs. 6, § 113 Abs. 2 Z 8 und 9, Abs. 4 Z 7 und 8, Abs. 5 Z 7 und 8 sowie die Bestimmungen des VI. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2004 treten mit 8. Oktober 2004 in Kraft.
+(17) Die §§ 31 Abs. 7 und 97 Abs. 1 Z 18b und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 treten mit 23. September 2005 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40062844","since":"2005-02-16"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 8/2005, zu den §§ 31 und 97, BGBl. Nr. 22/1974)**
+Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161246","since":"1987-01-01"} -->
