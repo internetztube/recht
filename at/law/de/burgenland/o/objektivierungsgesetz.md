@@ -45,7 +45,7 @@ language_status: "official"
 (2) Zur Feststellung der Eignung von Bewerbern ist beim Amt der Burgenländischen Landesregierung eine Kommission einzurichten (Objektivierungskommission).
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40012663","since":"1988-10-13"} -->
+<!-- {"label":"§ 4","id":"LBG12006459","since":"1997-10-01","amended_by":"LGBl. Nr. 57/1997"} -->
 
 **§ 4**
 (1) Die Objektivierungskommission setzt sich aus drei Dienstgebervertretern und drei Dienstnehmervertretern zusammen.
@@ -55,7 +55,8 @@ language_status: "official"
 (5) Die Funktionsdauer der Objektivierungskommission fällt mit jener des Landtages zusammen. Die entsendungsberechtigte Stelle hat binnen einem Monat nach der Neuwahl des Landtages die Mitglieder in die Objektivierungskommission zu entsenden.
 (6) Die Funktionsdauer des richterlichen Mitgliedes beträgt zwei Jahre.
 (7) Für jedes entsendete Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen.
-(8) (Verfassungsbestimmung) Die Mitglieder der Kommission sind bei der Ausübung der Funktion an keine Weisungen gebunden.
+(7a) Eine von der Landesregierung zu bestellende Landesbedienstete, die der für Frauenfragen zuständigen Abteilung des Amtes der Landesregierung zur Dienstleistung zugewiesen ist, hat das Recht, an den Sitzungen der Objektivierungskommission mit beratender Stimme teilzunehmen. Diese Tätigkeit ist ein unbesoldetes Ehrenamt. § 5 Abs. 1, 2 lit. c, 3 und 4, § 7 Abs. 6 zweiter Satz und § 9 Abs. 6 sind anzuwenden.
+(8) (Verfassungsbestimmung) Die Mitglieder der Kommission und die nach Abs. 7a bestellte Dienstnehmerin sind bei der Ausübung der Funktion an keine Weisungen gebunden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12003184","since":"1988-10-13"} -->
@@ -88,10 +89,12 @@ Die Objektivierungskommission kann bei Bedarf Sachverständige oder Auskunftsper
 (6) Die Objektivierungskommission hat auf Grund der Stellungnahmen gemäß Abs. 1 oder der Testergebnisse gemäß Abs. 2 sowie des Objektivierungskataloges (§ 10) die Aufnahmewerber zu beurteilen. Zur Beurteilung der Eignung der Aufnahmewerber sind der Objektivierungskommission die Bewerbungsunterlagen sowie allfällige weitere Beurteilungsgrundlagen, den einzelnen Kommissionsmitgliedern die Liste der Bewerber, ohne unnötigen Aufschub zu übermitteln. Die Aufnahmewerber können von der Objektivierungskommission auch zu einer persönlichen Aussprache eingeladen werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40012667","since":"1988-10-13"} -->
+<!-- {"label":"§ 8","id":"LBG12006460","since":"1997-10-01","amended_by":"LGBl. Nr. 57/1997"} -->
 
 **§ 8**
-Die Kommission hat die Eignung der vorhandenen Bewerber zu prüfen und auf Grund dieser Prüfung eine Aufnahmeempfehlung abzugeben. Die Empfehlung hat zum Ausdruck zu bringen, ob ein Bewerber geeignet erscheint, die mit der in Aussicht genommenen Planstelle verbundenen Anforderungen zu erfüllen. Sind mehrere Bewerber vorhanden, hat die Kommission in der Aufnahmeempfehlung eine Reihung vorzunehmen.
+(1) Die Kommission hat die Eignung der vorhandenen Bewerber zu prüfen und auf Grund dieser Prüfung eine Aufnahmeempfehlung abzugeben. Die Empfehlung hat zum Ausdruck zu bringen, ob ein Bewerber geeignet erscheint, die mit der in Aussicht genommenen Planstelle verbundenen Anforderungen zu erfüllen. Sind mehrere Bewerber vorhanden, hat die Kommission in der Aufnahmeempfehlung eine Reihung vorzunehmen.
+(2) Die Objektivierungskommission hat bei der Erstellung des Reihungsvorschlages auf die Vorgaben des Frauenförderprogrammes soweit Bedacht zu nehmen, als dem nicht fachliche, persönliche oder soziale Auswahlkriterien (§ 10 Abs. 2) entgegenstehen.
+(3) Die Aufnahmeempfehlung und der Reihungsvorschlags sind zu begründen. Im Reihungsvorschlag ist insbesondere anzugeben, ob für die Reihung fachliche, persönliche oder soziale Kriterien oder Kriterien der Frauenförderung maßgeben waren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12003186","since":"1988-10-13"} -->
@@ -139,3 +142,10 @@ Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher form a
 **§ 14**
 Die Landesregierung hat dem Landtag jährlich über die auf Grund dieses Gesetzes unter Befassung der Objektivierungskommission getätigten Erstaufnahmen, über Erstaufnahmen gemäß § 1 Abs. 2 Z 2 und über Bestellungen gemäß § 12 zu berichten.
 Insbesonders sind in diesem Bericht, im Falle der Abweichung von der durch die Objektivierungskommission vorgenommenen Reihung (§ 8), die hiefür maßgebenden Gründe anzuführen.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40007967","since":"1997-10-01","amended_by":"LGBl. Nr. 57/1997"} -->
+
+**Artikel II**
+**(Verfassungsbestimmung) (LGBl. Nr. 57/1997)**
+Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
