@@ -1,0 +1,2224 @@
+---
+title: "Prüf- und Begutachtungsstellenverordnung"
+short: "PBStV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 78/1998"
+source_id: "10012794"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Prüf- und Begutachtungsstellenverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12158725","since":"1998-03-13"} -->
+
+**1. Abschnitt**
+**Besondere Überprüfung**
+**Einrichtungen für die Überprüfung**
+§ 1. (1) Der Landeshauptmann hat den Sachverständigen gemäß § 125 KFG 1967, bei denen ein Gutachten gemäß § 57 Abs. 2 KFG 1967 eingeholt wird, folgende Einrichtungen zur Verfügung zu stellen:
+- 1. eine Prüfhalle am Ort der Prüfung mit einem entsprechend großen davor befindlichen Stauraum und mit einer Prüfstraße deren Ausmaß die ordnungsgemäße und zweckmäßige Prüfung sicherstellt;
+- 2. für jede Prüfstraße eine Hebebühne oder eine Prüfgrube ausreichender Größe mit geeigneten Beleuchtungsvorrichtungen und, soweit dies erforderlich ist, mit Belüftungsvorrichtungen sowie eine Vorrichtung für das Anheben eines Fahrzeuges an einer Achse;
+- 3. einen Rollenbremsprüfstand mit schreibender Anzeige und Registriermöglichkeit des Pedaldruckes, bei Druckluftbremsanlagen des eingesteuerten Überdruckes, der folgende Eigenschaften besitzt:
+  - a) Meßbereich:
+Der Meßbereich darf pro Rad bei Achslasten von nicht mehr als 2 500 kg eine Bremskraft von 7 500 N und bei Achslasten von nicht mehr als 13 000 kg von 40 000 N nicht überschreiten.
+  - b) Meßgenauigkeit bei der Kalibrierung:
+Die Fehlergrenze für die Anzeige der Bremskraft darf im gesamten Meßbereich +-10 vH des Sollwertes nicht überschreiten, darf jedoch im unteren Bereich +-3 vH des Anzeigeendwertes erreichen. Die Anzeigen zweier Meßgeräte für die Räder einer Achse dürfen bei gleicher Meßgröße nur um 5 vH der größeren Anzeige und um 1,5 vH des Skalenendwertes voneinander abweichen.
+  - c) Nullpunkt:
+Der Nullpunkt der Anzeige der Bremskraft muß am Prüfstand ohne Last nachstellbar sein.
+  - d) Anzeigewert:
+Die Anzeige des Meßwertes muß während der Prüfung aus dem Fahrzeug heraus vom Prüfer ablesbar sein.
+  - e) Reibungskoeffizient:
+Der Reibungskoeffizient zwischen den Rollen und den Fahrzeugrädern darf unter allen Betriebsbedingungen nicht kleiner als 0,5 sein.
+- 4. ein schreibendes Bremsverzögerungsmeßgerät;
+- 5. ein Gerät zur Prüfung der Rad-Achsaufhängung ohne Entlastung der Achse (Spieldetektor);
+- 6. ein Scheinwerfereinstellgerät, das die Einstellung und die Prüfung der Einstellung der Scheinwerfer nach den Bestimmungen für die Einstellung von Scheinwerfern an Kraftfahrzeugen erlaubt (Richtlinie 76/756/EWG). Die Hell/Dunkelgrenze muß bei Tageslicht (ohne direkte Sonneneinstrahlung) leicht erkennbar sein;
+- 7. ein Gerät für das Messen der Profiltiefe der Reifen;
+- 8. eine Wiegeeinrichtung zur Bestimmung der Radlasten;
+- 9. ein Gerät für die Messung des Kohlenmonoxidgehaltes der Auspuffgase, das einer vom Bundesminister für Wissenschaft und Verkehr als geeignet anerkannten Type angehört;
+- 10. einen Schallpegelmesser gemäß Richtlinie 70/157/EWG;
+- 11. ein Schließwinkel-Meßgerät (Schließwinkelverstellung);
+- 12. wahlweise ein Anlaßstrommeßgerät, einen Kompressionsmesser oder einen HC-Messer;
+- 13. ein Stroboskop mit Verstellwinkeleinrichtung (Zündlichtpistole) oder ein gleichwertiges Meßgerät mit digitaler Anzeige und Bezugsmarkengeber;
+- 14. ein Oszilloskop oder einen digitalen Zündspannungsbedarfanzeiger;
+- 15. Einrichtungen für die Prüfung von Druckluftbremsanlagen;
+- 16. einen Meßplatz gemäß Anlage 1d zur Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967;
+- 17. ein Filtergerät für die Bestimmung der Schwärzungszahl des Auspuffgases, sofern nicht ein geeignetes Trübungsmeßgerät gemäß Z 19 vorhanden ist;
+- 18. ein zur Bestimmung der Luftzahl geeignetes Gerät, das einer vom Bundesminister für Wissenschaft und Verkehr als geeignet anerkannten Type angehört;
+- 19. ein zur Ermittlung des Absorptionsbeiwertes gemäß Z 8.2.2 des Mängelkataloges (Anlage 6) geeignetes Trübungsmeßgerät, das einer vom Bundesminister für Wissenschaft und Verkehr als geeignet anerkannten Type oder einer Type mit EWG-Bauartzulassung angehört.
+Geräte nach Z 9, Z 18 und Z 19 müssen durch einen vom Landeshauptmann anerkannten Fachbetrieb für die Wartung und Kalibrierung von solchen Geräten, durch einen befugten Ziviltechniker oder eine staatlich akkreditierte Prüfstelle, eine staatlich akkreditierte Überwachungsstelle oder eine staatlich akkreditierte Kalibrierstelle überprüft sein; die Überprüfung darf nicht mehr als ein Jahr zurückliegen. Für jedes Gerät ist ein Betriebsbuch zu führen, in das die Ergebnisse der Überprüfungen und Kalibrierungen einzutragen sind. Das Betriebsbuch ist mindestens zwei Jahre, gerechnet vom Tag der letzten Eintragung an, aufzubewahren und auf Verlangen der Ermächtigungsbehörde von den gemäß § 57 Abs. 4 KFG 1967 Ermächtigten dieser vorzulegen.
+(2) Die Anforderungen des Abs. 1 gelten auch für die erforderlichen Einrichtungen der gemäß § 57 Abs. 4 KFG 1967 ermächtigten Stellen.
+(3) Das gemäß § 57 Abs. 1 KFG 1967 abzugebende Gutachten ist auf einem Formblatt auszustellen. Die Inhalte der Prüfpositionen müssen zumindest dem Muster der Anlage 1 entsprechen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12158726","since":"1998-03-13"} -->
+
+Kostenersatz für die besondere Überprüfung und die Prüfung an Ort
+und Stelle
+§ 2. (1) Der Kostenersatz gemäß § 56 Abs. 4 KFG 1967 beträgt:
+Für die Prüfung
+1. eines nicht unter Z 2 bis 8 fallenden Kraftfahrzeuges
+oder Anhängers ...................................... 510 S,
+2. a) eines Taxis,
+b) eines Mietwagens, sofern er nicht unter Z 5 fällt,
+c) eines Lastkraftwagens mit einem höchsten
+zulässigen Gesamtgewicht von nicht mehr als
+3 500 kg,
+d) eines Sattelzugfahrzeuges mit einem höchsten
+zulässigen Gesamtgewicht von nicht mehr als
+3 500 kg,
+e) eines Spezialkraftwagens mit einem höchsten
+zulässigen Gesamtgewicht von nicht mehr als
+3 500 kg,
+f) eines Sonderkraftfahrzeuges mit einem höchsten
+zulässigen Gesamtgewicht von nicht mehr als
+3 500 kg oder
+g) einer Zugmaschine mit einer Bauartgeschwindigkeit
+von mehr als 40 km/h ............................. 570 S,
+3. a) eines Lastkraftwagens mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 3 500 kg,
+jedoch nicht mehr als 18 000 kg,
+b) eines Sattelzugfahrzeuges mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 3 500 kg,
+jedoch nicht mehr als 18 000 kg,
+c) eines Spezialkraftwagens mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 3 500 kg,
+jedoch nicht mehr als 18 000 kg, oder
+d) eines Sonderkraftfahrzeuges mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 3 500 kg,
+jedoch nicht mehr als 18 000 kg .................. 900 S,
+4. a) eines Lastkraftwagens mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 18 000 kg,
+jedoch nicht mehr als 26 000 kg,
+b) eines Sattelzugfahrzeuges mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 18 000 kg,
+jedoch nicht mehr als 26 000 kg,
+c) eines Spezialkraftwagens mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 18 000 kg,
+jedoch nicht mehr als 26 000 kg,
+d) eines Sonderkraftfahrzeuges mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 18 000 kg,
+jedoch nicht mehr als 26 000 kg, oder
+e) eines Gelenkkraftfahrzeuges ...................... 1 000 S,
+5. a) eines Lastkraftwagens mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 26 000 kg,
+b) eines Sattelzugfahrzeuges mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 26 000 kg,
+c) eines Spezialkraftwagens mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 26 000 kg,
+d) eines Sonderkraftfahrzeuges mit einem höchsten
+zulässigen Gesamtgewicht von mehr als 26 000 kg .. 1 200 S,
+6. eines Omibusses (Anm.: richtig: Omnibusses) ......... 1 000 S,
+7. a) eines Anhängers mit einem höchsten zulässigen
+Gesamtgewicht von nicht mehr als 3 500 kg oder
+b) eines Kraftrades ................................. 200 S,
+8. a) eines Anhängers mit einem höchsten zulässigen
+Gesamtgewicht von mehr als 3 500 kg,
+b) eines Sonderanhängers oder
+c) einer Zugmaschine mit einer Bauartgeschwindigkeit
+von nicht mehr als 40 km/h ....................... 280 S,
+9. eines Invalidenkraftfahrzeuges ...................... 40 S.
+Bei den in Z 3, 4, 5, 6 und 8 angeführten Fahrzeugen erhöht sich der
+angeführte Betrag jeweils um 200 S, wenn das Fahrzeug eine
+Fremdkraftbremsanlage aufweist.
+(2) Der Kostenersatz gemäß § 58 Abs. 4 KFG 1967 für die Benützung
+der technischen Einrichtungen beträgt, sofern über den
+Fahrzeugzustand ein Gutachten ausgestellt wird, für die Prüfung
+1. ob mit dem Fahrzeug mehr Lärm, Rauch, übler Geruch
+oder schädliche Luftverunreinigungen verursacht
+werden, als bei ordnungsgemäßem Zustand und
+sachgemäßem Betrieb unvermeidbar ist, ............... 100 S,
+2. der Wirksamkeit der Teile und
+Ausrüstungsgegenstände eines Fahrzeuges,
+die bei seinem Betrieb betätigt
+werden und für die Verkehrs- oder
+Betriebssicherheit von Bedeutung sind, bei
+a) Krafträdern ............................ 100 S,
+b) Fahrzeugen mit einem höchsten zulässigen
+Gesamtgewicht von nicht mehr als
+3 500 kg ............................... 300 S,
+c) Fahrzeugen mit einem höchsten zulässigen
+Gesamtgewicht von mehr als 3 500 kg .... 200 S pro Achse,
+höchstens jedoch ....................... 1 000 S
+pro Fahrzeugkombination.
+Dieser Kostenersatz ist von der Behörde, in derem Wirkungsbereich die Prüfung durchgeführt wurde, einzuheben.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12158727","since":"1998-03-13"} -->
+
+**2. Abschnitt**
+**Wiederkehrende Begutachtung**
+**Geeignetes Personal**
+§ 3. (1) Ziviltechniker des einschlägigen Fachgebietes, Vereine oder zur Reparatur von Kraftfahrzeugen oder Anhängern berechtigte Gewerbetreibende dürfen nur dann gemäß § 57a Abs. 2 des Kraftfahrgesetzes 1967 zur wiederkehrenden Begutachtung von Kraftfahrzeugen oder Anhängern ermächtigt werden, wenn der Ziviltechniker, Verein oder der Gewerbetreibende für jede Begutachtungsstelle oder für mehrere innerhalb eines Kreises mit einem Durchmesser von nicht mehr als 50 km liegende Begutachtungsstellen über mindestens eine zur Durchführung der wiederkehrenden Begutachtung geeignete Person verfügt; als geeignet gilt eine Person, bei der mindestens eine der folgenden Voraussetzungen gegeben ist:
+- 1. Diplom der Fakultät für Maschinenbau oder Elektrotechnik einer österreichischen Technischen Universität oder der Studienrichtung Montanmaschinenwesen der Montanuniversität, unbeschadet zwischenstaatlicher Vereinbarungen über die gegenseitige Anerkennung akademischer Grade;
+- 2. erfolgreich bestandene Reifeprüfung an einer österreichischen Höheren technischen Lehranstalt maschinen- oder elektrotechnischer Richtung und mindestens dreijährige Tätigkeit im Kraftfahrwesen;
+- 3. Besitz der Befähigung für die selbständige Ausübung des Kraftfahrzeug-Technikergewerbes oder für die Begutachtung von
+  - a) Krafträdern,
+  - b) Anhängern, mit denen eine Geschwindigkeit von 25 km/h überschritten werden darf und die
+    - aa) nur eine Achse oder zwei Achsen mit einem Radstand bis zu 1 m haben und deren höchstes zulässiges Gesamtgewicht 1 700 kg nicht überschreitet,
+    - bb) landwirtschaftliche Anhänger sind oder
+    - cc) dazu bestimmt sind, mit Krafträdern, ausgenommen Motorfahrrädern, gezogen zu werden,
+  - c) Zugmaschinen mit einer Bauartgeschwindigkeit von mehr als 25 km/h, aber nicht mehr als 40 km/h,
+  - d) landwirtschaftlichen selbstfahrenden Arbeitsmaschinen mit einer Bauartgeschwindigkeit von mehr als 30 km/h,
+  - e) Motorkarren mit einer Bauartgeschwindigkeit von mehr als 25 km/h eines Gewerbes, das zur Reparatur dieser Fahrzeuge berechtigt, wie insbesondere das Landmaschinentechnikergewerbe;
+- 4. Eintragung in eine Liste allgemein beeideter gerichtlicher Sachverständiger für das Kraftfahrwesen, und zwar für kraftfahrtechnische Angelegenheiten, oder
+- 5. Besitz einer den in den Z 1 bis 4 angeführten Ausbildungen oder Berechtigungen gleichwertigen Ausbildung oder Berechtigung.
+(2) Der Landeshauptmann kann sich erforderlichenfalls in geeigneter Form davon überzeugen, ob die geeignete Person auch tatsächlich die für die Begutachtung der jeweils in Frage kommenden Fahrzeuge nötigen Sachkenntnisse besitzt.
+(3) Der Ziviltechniker des einschlägigen Fachgebietes, Verein oder zur Reparatur von Kraftfahrzeugen oder Anhängern berechtigte Gewerbetreibende muß gewährleisten können, daß die zur Durchführung der wiederkehrenden Begutachtung geeignete Person (Abs. 1), während der Begutachtungstätigkeit von allen von ihr zu leitenden Begutachtungsstellen so leicht und rasch erreichbar ist, daß sie die Begutachtungstätigkeit ausreichend durchführen kann.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12158728","since":"1998-03-13"} -->
+
+**Einrichtungen für die Begutachtung**
+§ 4. (1) Ziviltechniker des einschlägigen Fachgebietes, Vereine oder zur Reparatur von Kraftfahrzeugen oder Anhängern berechtigte Gewerbetreibende müssen für jede Begutachtungsstelle wenigstens über folgende Einrichtungen verfügen:
+- 1. eine Prüfhalle oder einen für die Aufnahme eines Fahrzeuges ausreichenden Begutachtungsplatz, der für landwirtschaftliche selbstfahrende Arbeitsmaschinen nicht gedeckt sein muß,
+- 2. sofern sich die Ermächtigung nicht nur auf die wiederkehrende Begutachtung von einspurigen Krafträdern und Motorrädern mit Beiwagen bezieht, eine Hebebühne oder Prüfgrube ausreichender Größe mit geeigneten Beleuchtungsvorrichtungen und, soweit dies erforderlich ist, Belüftungsvorrichtungen sowie eine Vorrichtung für das Anheben eines Fahrzeuges an einer Achse,
+- 3. wenn sich die Ermächtigung bezieht auf
+  - a) Fahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg, einen Rollenbremsprüfstand mit schreibender Anzeige und Registriermöglichkeit des Pedaldruckes, bei Druckluftbremsanlagen des eingesteuerten Überdruckes, der folgende Eigenschaften besitzt:
+    - aa) Meßbereich:
+Der Meßbereich darf pro Rad bei Achslasten von nicht mehr als 2 500 kg eine Bremskraft von 7 500 N und bei Achslasten von nicht mehr als 13 000 kg von 40 000 N nicht überschreiten.
+    - bb) Meßgenauigkeit bei der Kalibrierung:
+Die Fehlergrenze für die Anzeige der Bremskraft darf im gesamten Meßbereich +-10 vH des Sollwertes nicht überschreiten, darf jedoch im unteren Bereich +-3 vH des Anzeigeendwertes erreichen. Die Anzeigen zweier Meßgeräte für die Räder einer Achse dürfen bei gleicher Meßgröße nur um 5 vH der größeren Anzeige und um 1,5 vH des Skalenendwertes voneinander abweichen.
+    - cc) Nullpunkt:
+Der Nullpunkt der Anzeige der Bremskraft muß am Prüfstand ohne Last nachstellbar sein.
+    - dd) Anzeigewert:
+Die Anzeige des Meßwertes muß während der Prüfung aus dem Fahrzeug heraus vom Prüfer ablesbar sein.
+    - ee) Reibungskoeffizient:
+Der Reibungskoeffizient zwischen den Rollen und den Fahrzeugrädern darf unter allen Betriebsbedingungen nicht kleiner als 0,5 sein.
+  - b) Lastkraftwagen sowie Spezialkraftwagen mit einem höchsten zulässigen Gesamtgewicht von mehr als 2 800 kg, ein Rollenbremsprüfstand gemäß lit. a, bei dem jedoch die Registriermöglichkeit der Bremskräfte nicht erforderlich ist, oder ein mindestens gleichwertiger Plattenbremsprüfstand,
+  - c) Motordreiräder, Personenkraftwagen, Kombinationskraftwagen und Anhänger, mit denen eine Geschwindigkeit von 25 km/h überschritten werden darf und die
+    - aa) nur eine Achse oder zwei Achsen mit einem Radstand bis zu 1 m haben und deren höchstes zulässiges Gesamtgewicht 1 700 kg nicht überschreitet,
+    - bb) landwirtschaftliche Anhänger sind oder
+    - cc) dazu bestimmt sind, mit Krafträdern, ausgenommen Motorfahrrädern, gezogen zu werden;
+einen Rollenbremsprüfstand gemäß lit. a, bei dem jedoch die Registriermöglichkeit der Bremskräfte und die Anzeige des Pedaldruckes oder des bei Druckluftbremsen eingesteuerten Überdruckes nicht erforderlich ist, oder einen wenigstens gleichwertigen Plattenbremsprüfstand; die Anzeige des Meßwertes während der Prüfung eines Anhängers muß vom Lenkerplatz des Zugfahrzeuges aus nicht ablesbar sein,
+  - d) Zugmaschinen mit einer Bauartgeschwindigkeit von mehr als 25 km/h, landwirtschaftliche selbstfahrende Arbeitsmaschinen mit einer Bauartgeschwindigkeit von mehr als 30 km/h, oder Motorkarren mit einer Bauartgeschwindigkeit von mehr als 25 km/h:
+ein schreibendes Bremsverzögerungsmeßgerät;
+- 4. ein Scheinwerfereinstellgerät, das die Einstellung und die Prüfung der Einstellung der Scheinwerfer nach den Bestimmungen für die Einstellung von Scheinwerfern an Kraftfahrzeugen erlaubt (Richtlinie 76/756/EWG); die Hell/Dunkelgrenze muß bei Tageslicht (ohne direkte Sonneneinstrahlung) leicht erkennbar sein;
+- 5. ein Gerät für das Messen der Profiltiefe der Reifen;
+- 6. ein Gerät für die Messungen des Kohlenmonoxidgehaltes der Auspuffgase, das einer vom Bundesminister für Wissenschaft und Verkehr als geeignet anerkannten Type angehört;
+- 7. ein Schließwinkel-Meßgerät (Schließwinkelverstellung);
+- 8. wahlweise ein Anlaßstrommeßgerät, einen Kompressionsmesser oder einen HC-Messer;
+- 9. ein Stroboskop mit Verstellwinkeleinrichtung (Zündlichtpistole) oder ein gleichwertiges Meßgerät mit digitaler Anzeige und Bezugsmarkengeber;
+- 10. ein Oszilloskop oder einen digitalen Zündspannungsbedarfanzeiger;
+- 11. ein Filtergerät für die Bestimmung der Schwärzungszahl des Auspuffgases; dies gilt jedoch nicht für die ausschließliche Ermächtigung zur Begutachtung von Fahrzeugen mit Fremdzündungsmotoren, oder wenn bereits ein geeignetes Trübungsmeßgerät gemäß Z 13 vorhanden ist;
+- 12. ein Gerät zur Bestimmung der Luftzahl, das einer vom Bundesminister für Wissenschaft und Verkehr als geeignet anerkannten Type angehört;
+- 13. ein zur Ermittlung des Absorptionsbeiwertes gemäß Z 8.2.2 des Mängelkataloges (Anlage 6) geeignetes Trübungsmeßgerät, das einer vom Bundesminister für Wissenschaft und Verkehr als geeignet anerkannten Type oder einer Type mit EWG-Bauartzulassung angehört.
+Geräte nach Z 6, Z 12 und Z 13 müssen durch einen vom Landeshauptmann anerkannten Fachbetrieb für die Wartung und Kalibrierung von solchen Geräten, durch einen befugten Ziviltechniker oder eine staatlich akkreditierte Prüfstelle, eine staatlich akkreditierte Überwachungsstelle oder eine staatlich akkreditierte Kalibrierstelle überprüft sein; die Überprüfung darf nicht mehr als ein Jahr zurückliegen. Für jedes Gerät ist ein Betriebsbuch zu führen, in das die Ergebnisse der Überprüfungen und Kalibrierungen einzutragen sind. Das Betriebsbuch ist zwei Jahre, gerechnet vom Tag der letzten Eintragung an, aufzubewahren und auf Verlangen der Ermächtigungsbehörde dieser vorzulegen. Z 4, Z 6 bis 13 gelten nicht für die ausschließliche Ermächtigung zur Begutachtung von Anhängern, Z 6, Z 10 und Z 12 nicht für die ausschließliche Ermächtigung zur Begutachtung von Fahrzeugen mit Selbstzündungsmotor.
+(2) Wenn sich die Ermächtigung bezieht auf Fahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg, muß die Begutachtungsstelle zusätzlich verfügen über
+- 1. ein schreibendes Bremsverzögerungsmeßgerät,
+- 2. eine Wiegeeinrichtung zur Bestimmung der Radlasten,
+- 3. einen Schallpegelmesser gemäß Richtlinie 70/157/EWG,
+- 4. Einrichtungen für die Prüfung von Druckluftbremsanlagen,
+- 5. einen Meßplatz gemäß Anlage 1d zur Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399,
+- 6. ein Gerät zur Prüfung der Rad-Achs-Aufhängung ohne Entlastung der Achse (Spieldetektor).
+(3) Wenn sich die Ermächtigung bezieht auf Lastkraftwagen sowie Spezialkraftwagen mit einem höchsten zulässigen Gesamtgewicht von mehr als 2 800 kg, muß die Begutachtungsstelle zusätzlich über ein Gerät zur Prüfung der Rad-Achs-Aufhängung ohne Entlastung der Achse (Spieldetektor) verfügen.
+(4) Wird die Begutachtung in einer Landesprüfstelle oder in der Bundesprüfanstalt für Kraftfahrzeuge durchgeführt, so müssen die in Abs. 1 bis Abs. 3 genannten Einrichtungen auch in diesen Stellen vorhanden sein.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12158729","since":"1998-03-13"} -->
+
+**Begutachtungsformblatt**
+§ 5. (1) Das auf Grund der wiederkehrenden Begutachtung gemäß § 57a Abs. 4 des Kraftfahrgesetzes 1967 auszustellende Gutachten ist auf einem Begutachtungsformblatt auszustellen. Die Inhalte der Prüfpositionen müssen zumindest dem Muster der Anlage 1 entsprechen. Für Fahrzeuge der Klassen M1, N1, L, O1, O2, Lof, Zugmaschinen, landwirtschaftliche selbstfahrende Arbeitsmaschinen, Motorkarren und Sonderkraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3 500 kg kann auch ein Begutachtungsformblatt gemäß Muster der Anlage 2 verwendet werden. Auf dem Begutachtungsformblatt muß die ermächtigte Stelle nachvollziehbar erkennbar sein. Dies hat jedenfalls durch Verwendung des vom Landeshauptmann ausgefolgten Begutachtungsstellenstempels (Abs. 3) zu erfolgen. Das Layout der Begutachtungsformblätter bedarf der Genehmigung durch den Bundesminister für Wissenschaft und Verkehr.
+(2) Zur Begutachtung von Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 t ermächtigte Stellen müssen ab 1. Juli 1999 sicherstellen, daß die Erstellung des Begutachtungsformblattes automationsunterstützt erfolgt und daß die solcherart erstellten und ausgefüllten Formblätter EDV-mäßig verarbeitbar sind.
+(3) Der Landeshauptmann hat den zur wiederkehrenden Begutachtung ermächtigten Stellen eine Begutachtungsstellennummer zuzuweisen. Weiters hat der Landeshauptmann auf Antrag diesen Stellen gegen Ersatz der Gestehungskosten einen Begutachtungsstellenstempel, aus dem die zugewiesene Begutachtungsstellennummer ersichtlich ist, auszufolgen. Der Begutachtungsstellenstempel muß dem Muster der Anlage 3 entsprechen. Im Falle der Zurücklegung oder des Widerrufes der Ermächtigung ist der Begutachtungsstellenstempel unverzüglich dem Landeshauptmann abzuliefern. Die Ablieferung begründet keinen Anspruch auf Entschädigung.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12158730","since":"1998-03-13"} -->
+
+**Begutachtungsplakette**
+§ 6. (1) Die Begutachtungsplaketten gemäß § 57a Abs. 5 KFG 1967 müssen unbeschadet der Fälle des Abs. 2 nach dem Muster 1 der Anlage 4 (Anm.: Anlage 4 nicht darstellbar) (grün) ausgeführt sein.
+(2) Für
+1. Elektrofahrzeuge,
+2. Fahrzeuge der Klasse M1 und N1, die den Bestimmungen des § 1d
+Abs. 1 Z 3 der Kraftfahrgesetz-Durchführungsverordnung (KDV)
+1967 idF der Verordnung BGBl. Nr. 214/1995 (40. Novelle zur KDV
+1967) sowie
+3. Fahrzeuge der Klasse M tief 1 und N tief 1, die den
+Bestimmungen des § 1d Abs. 1 Z 3 der
+Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967 idF der
+Verordnung BGBl. Nr. 362/1987 (22. Novelle zur KDV 1967), wobei
+für Fahrzeuge mit Selbstzündungsmotor, die vor dem 31. Dezember
+1986 genehmigt worden sind, ein NO tief x-Wert von 0,93 g/km
+maßgebend ist, entsprechen,
+4. Krafträder, die folgende Abgasgrenzwerte nicht überschreiten,
+--------------------------------------------------------------------
+gemessen Kohlen- Kohlen- Stickoxid
+nach monoxid wasser- NO tief x
+CO stoff
+HC
+--------------------------------------------------------------------
+Motorfahrräder KDV Anlage 1,
+Kap. I 1,2 g/km 1,0 g/km 0,2 g/km
+--------------------------------------------------------------------
+andere Krafträder KDV Anlage 1,
+Kap. II 5,0 g/km 0,5 g/km 0,2 g/km
+- 5. Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg, die den Bestimmungen des § 1d Abs. 1 Z 5 der Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967 idF der Verordnung BGBl. II Nr. 80/1997 (42. KDV- Novelle) entsprechen, und
+- 6. Anhänger
+müssen Begutachtungsplaketten nach dem Muster 2 der Anlage 4 (weiß) ausgeführt sein. Bestehen Bedenken, ob das Fahrzeug in eine der oben angeführten Kategorien fällt, so ist eine Begutachtungsplakette gemäß Abs. 1 (Muster 1 der Anlage 4) (Anm.: Anlage 4 nicht darstellbar) anzubringen.
+(3) Auf den Begutachtungsplaketten ist das Kennzeichen des Fahrzeuges in dem am Kopf der Plakette befindlichen weißen Feld durch Lochmarkierung anzubringen; dies gilt nicht für Fahrzeuge, die gemäß § 57a Abs. 1b KFG 1967 von den Gebietskörperschaften oder Unternehmungen selbst begutachtet werden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12158731","since":"1998-03-13"} -->
+
+**Beschaffenheit der Begutachtungsplakette**
+§ 7. (1) Begutachtungsplaketten müssen aus einer lichtechten, wetterfesten, schlagfesten, widerstandsfähigen und PVC-freien Folie bestehen und der innerste Kreis muß als Chromhologramm ausgeführt sein, das dauernd fest mit der Folie verbunden ist und das Bundeswappen mit der Umschrift „Republik Österreich“ zu enthalten hat.
+(2) Die Folie muß folgende Voraussetzungen erfüllen:
+- 1. sie muß aus einem im Licht eines Scheinwerfers weiß oder gelb rückstrahlenden Stoff bestehen,
+- 2. ihre rückstrahlenden Teile müssen vollständig unter einer glatten Oberfläche liegen und hinsichtlich ihrer Rückstrahlwirkung den Anforderungen der Anlage 5 entsprechen,
+- 3. sie muß so beschaffen sein, daß sie nach ihrer Anbringung an einer lackierten oder blanken Fläche starrer Teile des Fahrzeuges nur abgelöst werden kann, indem die Folie in Stücke zerteilt wird, deren Fläche erheblich kleiner als die Begutachtungsplakette ist,
+- 4. sie muß auf der Rückseite mit einer bis zur Anbringung am Fahrzeug geschützten, vorbeschichteten, druckempfindlichen, zur Anbringung an starren Teilen des Fahrzeuges bei Temperaturen von nicht weniger als -5 ºC geeigneten Klebeschicht versehen sein, die Haftung am Fahrzeug muß innerhalb eines Temperaturbereiches von -35 ºC bis +70 ºC gewährleistet sein,
+- 5. sie muß mit einem vom Bundesminister für Wissenschaft und Verkehr festgesetzten Wasserzeichen versehen sein, das unter den Außenschichten der Folie angebracht ist und ohne Zerstörung der Folie weder durch chemische noch durch mechanische Einwirkungen entfernt werden kann,
+- 6. sie muß auf dem an ihrem Kopf befindlichen weißen Feld eine aus lateinischen Großbuchstaben und arabischen Ziffern bestehende fortlaufende Numerierung tragen, die zur nachträglichen Ermittlung des Erzeugers der Plakette geeignet ist,
+- 7. sie muß die Prüfvorschrift nach Anlage 5 erfüllen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12158732","since":"1998-03-13"} -->
+
+**Ermächtigung zur Herstellung von Begutachtungsplaketten**
+§ 8. (1) Die Ermächtigung zur Herstellung von Begutachtungsplaketten (§ 57a Abs. 7 KFG 1967) kann nur erteilt werden, wenn der Antragsteller die Gewerbeberechtigung zur Ausübung des Gewerbes der Schilderhersteller und des Gewerbes der Kunststoffverarbeiter besitzt. Bei juristischen Personen muß der gewerberechtliche Geschäftsführer diese Voraussetzungen erfüllen.
+(2) Weiters muß der Antragsteller, bei juristischen Personen der gewerberechtliche Geschäftsführer, über folgende zusätzliche Kenntnisse und Fähigkeiten, die zur Erfüllung der mit dieser Bewilligung verbundenen Aufgaben erforderlich sind, verfügen:
+- 1. Beschneiden, Stanzen und Perforieren von Metall- und Kunststoffverbundfolien,
+- 2. Siebdruck auf Metall- und Kunststoffverbundfolien,
+- 3. Heißprägetechnik und thermische Einfärbung auf Metall- und Kunststoffverbundfolien mit den für die Begutachtungsplakettenherstellung erforderlichen Farben,
+- 4. besondere Fähigkeiten und Kenntnisse in der Leitung von Produktionsbetrieben, wobei vor allem auf folgende Schwerpunkte zu achten ist:
+4.1 integrierte Serien- und Einzelproduktion,
+4.2 Organisation und Leitung von Produktionen, die hohen Sicherheitsanforderungen unterliegen,
+4.3 geordnete und kontrollierte Bestell- und Lieferorganisation.
+(3) Der Hersteller der Begutachtungsplakette hat in diese über Anordnung der bestellenden Behörde das Kennzeichen der mit der Begutachtungsplakette gemeinsam zu liefernden Kennzeichentafel in die Begutachtungsplakette einzuperforieren und der Kennzeichentafel beizupacken. Der Hersteller der Begutachtungsplakette hat den von ihm belieferten Behörden kostenlos eine Maschine zum Anbringen der Kennzeichenperforation beizustellen und diese kostenlos zu warten und betriebsfähig zu halten sowie für die Dauer dieser Arbeiten unentgeltlich eine Ersatzmaschine zur Verfügung zu stellen. Der Hersteller der Begutachtungsplakette hat weiters in angemessenem Zeitraum den ermächtigten Vereinen und Gewerbetreibenden kostenlos eine Software zur Erfassung der Daten des Begutachtungsformblattes zur Verfügung zu stellen. Diese Leistungen sind Bestandteil der Herstellungskosten.
+(4) Das Entgelt für den Hersteller wird mit 15 S pro Begutachtungsplakette mit Chromhologramm festgesetzt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12158733","since":"1998-03-13"} -->
+
+**Anbringung der Begutachtungsplakette**
+§ 9. (1) Die Begutachtungsplakette muß so am Fahrzeug angebracht sein, daß das Jahr und der Monat der vorgeschriebenen nächsten wiederkehrenden Begutachtung des Fahrzeuges durch je eine in den zugehörigen Feldern der Plakette angebrachte Lochmarkierung nach dem Anbringen der Begutachtungsplakette auf dem Fahrzeug deutlich sichtbar ist.
+(2) Die Begutachtungsplakette muß am Fahrzeug so angebracht sein, daß ihr unterster Punkt nicht weniger als 40 cm und ihr oberster Punkt nicht mehr als 190 cm über der Fahrbahn liegt. Die Begutachtungsplakette darf nur angebracht sein
+- a) bei Kraftwagen und mehrspurigen Krafträdern mit karosserieartigem Aufbau im rechten Seitenbereich der Windschutzscheibe; bei klappbaren Windschutzscheiben sowie bei Fahrzeugen mit Windschutzscheiben, die eine Anbringung der Begutachtungsplakette innerhalb der oben angeführten Maße nicht gestatten, an der rechten Seite vor der vordersten Türöffnung,
+- b) bei anderen als in der lit. a angeführten Krafträdern an der rechten Seitenwand des in der Längsmittelebene oder rechts von dieser angebrachten Scheinwerfers des Fahrzeuges oder in der Nähe dieses Scheinwerfers,
+- c) bei Anhängern an der Deichsel oder neben der Deichsel rechts von der Längsmittelebene des Fahrzeuges, bei Sattelanhängern an der Vorderseite rechts von der Längsmittelebene des Fahrzeuges.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12158734","since":"1998-03-13"} -->
+
+**3. Abschnitt**
+**Durchführung der Überprüfung und Begutachtung von Fahrzeugen**
+**Mängelgruppen**
+§ 10. (1) Für die Überprüfung gemäß §§ 56 und 57 KFG 1967 und Begutachtung gemäß § 57a KFG 1967 von Fahrzeugen sind die zutreffenden Positionen des Kataloges der Prüfpositionen gemäß Anlage 6 zu prüfen.
+(2) Es sind folgende Mängelgruppen zu unterscheiden, wobei Vorschriftsmängel nur bei Fahrzeugprüfungen gemäß § 56 KFG 1967 oder bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg in Betracht zu ziehen sind:
+- 1. Ohne Mängel:
+Fahrzeuge, die keine Mängel aufweisen, die nicht übermäßigen Lärm, Rauch, üblen Geruch oder schädliche Luftverunreinigungen verursachen und die den gesetzlichen Vorschriften entsprechen.
+- 2. Leichte Mängel (LM):
+Fahrzeuge mit Mängeln, die keinen nennenswerten Einfluß auf die Verkehrs- und Betriebssicherheit des Fahrzeuges haben, nicht übermäßigen Lärm, Rauch, üblen Geruch oder schädliche Luftverunreinigungen verursachen und bei denen eine kurzzeitige Abweichung von den gesetzlichen Vorschriften hingenommen werden kann. Diese Fahrzeuge weisen dann die Voraussetzung zur Erlangung einer Begutachtungsplakette gemäß § 57a Abs. 5 KFG 1967 bzw. der Bestätigung gemäß § 57 Abs. 6 KFG 1967 auf. Bei Fahrzeugen mit leichten Mängeln ist der Fahrzeuglenker oder Zulassungsbesitzer darauf hinzuweisen, daß diese Mängel behoben werden müssen.
+- 3. Schwere Mängel (SM):
+Fahrzeuge mit Mängeln, die die Verkehrs- und Betriebssicherheit des Fahrzeuges beeinträchtigen oder Fahrzeuge, die übermäßigen Lärm, Rauch, üblen Geruch oder schädliche Luftverunreinigungen verursachen. Diese Fahrzeuge weisen nicht die Voraussetzung zur Erlangung einer Begutachtungsplakette gemäß § 57a Abs. 5 KFG 1967 bzw. der Bestätigung gemäß § 57 Abs. 6 KFG 1967 auf. Bei Fahrzeugen mit schweren Mängeln ist der Fahrzeuglenker oder Zulassungsbesitzer darauf hinzuweisen, daß diese Mängel bei der nächsten in Betracht kommenden Werkstätte behoben werden müssen.
+- 4. Mängel mit Gefahr im Verzug (GV):
+Fahrzeuge mit Mängeln, die zu einer direkten und unmittelbaren Gefährdung der Verkehrssicherheit führen oder mit denen eine unzumutbare Belästigung durch Lärm, Rauch, üblem Geruch oder schädliche Luftverunreinigungen verursacht werden. Der Lenker des Fahrzeuges ist darauf hinzuweisen, daß das Fahrzeug auf Grund des festgestellten Mangels nicht verkehrs- und betriebssicher ist. Solche Mängel sind umgehend zu beheben.
+- 5. Vorschriftsmangel (VM):
+Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigten Zustand. Diese Fahrzeuge weisen nicht die Voraussetzungen zur Erlangung einer Begutachtungsplakette gemäß § 57a KFG 1967 oder der Bestätigung gemäß § 57 Abs. 6 KFG 1967 auf. Bei Fahrzeugen mit Vorschriftsmängeln ist der Fahrzeuglenker bzw. Zulassungsbesitzer darauf hinzuweisen, daß das Fahrzeug umgehend in einen vorschriftskonformen Zustand zu versetzen ist. Gegebenenfalls hat der Zulassungsbesitzer die Änderung am Fahrzeug dem zuständigen Landeshauptmann gemäß § 33 KFG 1967 anzuzeigen.
+(3) Die Zuordnung der festgestellten Mängel in die einzelnen Mängelgruppen hat nach Anlage 6 zu erfolgen.
+(4) Die Fahrzeugbegutachtung hat entsprechend einem vom Bundesminister für Wissenschaft und Verkehr genehmigten Mängelkatalog zu erfolgen. Dieser Mängelkatalog ist entsprechend dem jeweiligen Stand der Technik zu ergänzen.
+(5) Bei Prüfungen an Ort und Stelle gemäß § 58 KFG 1967 ist bezüglich der Mängelbeurteilung nach Abs. 2 und 3 sowie Anlage 6 vorzugehen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12158735","since":"1998-03-13"} -->
+
+**4. Abschnitt**
+**Prüfung von Fahrtschreibern oder Kontrollgeräten und Geschwindigkeitsbegrenzern**
+**Prüfung von Fahrtschreibern oder Kontrollgeräten**
+§ 11. (1) Die Ermächtigung zur Prüfung von Fahrtschreibern gem. § 24 Abs. 5 KFG 1967 oder von Kontrollgeräten gemäß § 24 Abs. 7 KFG 1967 darf nur erteilt werden, wenn die Prüfstelle wenigstens über folgende Einrichtungen verfügt:
+- 1. geeigneter und in einem Mitgliedstaat der EU zur Eichung zugelassener Rollenprüfstand mit Anzeige der abgerollten Wegstrecke oder eine mindestens 20 m lange gerade und ebene Meßstrecke; der Rollenprüfstand muß durch einen vom Landeshauptmann anerkannten Betrieb für die Wartung und Kalibrierung von solchen Geräten, durch einen befugten Ziviltechniker oder eine staatlich autorisierte Prüf- oder Kalibrierstelle überprüft sein; die Überprüfung darf nicht mehr als zwei Jahre zurückliegen; die Aufzeichnungen über die Kalibrierungen sind aufzubewahren und auf Verlangen der Ermächtigungsbehörde dieser vorzulegen,
+- 2. geeichte Prüfgeräte für den Fahrtschreiber für die Geschwindigkeits- und Wegstreckenmessung sowie für den entsprechenden Aufschrieb,
+- 3. geeichtes Meßgerät für die Wegdrehzahl „w“ (Anzahl der Umdrehungen oder Impulse am Eingang der Fahrtschreiberanlage auf einer Wegstrecke von 1 km),
+- 4. Auswertgerät mit Lupe für Schaublattprüfungen,
+- 5. Uhrenprüfgerät (kann auch in Meßgeräten integriert sein),
+- 6. Prüfschablonen zur Feststellung von Schreibstiftverbiegungen,
+- 7. Plombiereinrichtungen mit dem Plombierungszeichen (Zange und Schlagwerkzeug),
+- 8. Reifenfüllanlage und geeichtes Reifenluftdruckmeßgerät und
+- 9. Werkzeuge und weitere Meßgeräte nach Angabe der Hersteller der zu prüfenden Fahrtschreibermarken.
+(2) Die für die ordnungsgemäße Durchführung der Prüfung geeigneten Personen müssen die hiefür erforderlichen Erfahrungen auf den Gebieten der Kraftfahrzeugtechnik, Elektronik und der Feinmechanik besitzen. Sie müssen nachweislich an einem mindestens zweitägigen Lehrgang (Aufbaulehrgang) eines Fahrtschreiber-Kontrollgeräteherstellers mit Erfolg teilgenommen haben. Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen müssen nach dem Aufbaulehrgang mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion und Prüfung von Fahrtschreibern/Kontrollgeräten (Fortbildungslehrgang) mit Erfolg teilnehmen. Darüber ist der Behörde auf Verlangen ein Nachweis vorzulegen.
+(3) Die Prüfung der Fahrtschreiberanlage gemäß § 24 Abs. 4 KFG 1967/des Kontrollgerätes gemäß § 24 Abs. 7 KFG 1967 hat jedenfalls zu umfassen:
+- 1. Prüfung des Gerätes:
+Der Fahrtschreiber muß einer als eichfähig anerkannten Type angehören.
+Das Kontrollgerät muß einer Type mit EG-Bauartgenehmigung angehören.
+- 2. Prüfung der Angleichung an das Kraftfahrzeug:
+2.1 Gerätekonstante „k“ (Anzahl der Umdrehungen oder Impulse
+am Eingang des Fahrtschreibers auf einer Wegstrecke von 1 km) des Gerätes feststellen,
+2.2 Bestimmung der Wegdrehzahl „w“,
+2.3 Kontrolle der Übersetzung der Angleichgetriebe:
+Die Wegdrehzahl „w“ muß an die Gerätekonstante „k“ innerhalb +-2% angeglichen sein,
+3. Bei der Prüfung nach Z 2 ist die Messung des Fahrzeuges wie folgt vorzunehmen:
+3.1 mit unbeladenem Fahrzeug im fahrbereiten Zustand nur mit einem Fahrer besetzt,
+3.2 verkehrssichere Fahrzeugreifen mit dem vom Fahrzeughersteller empfohlenen Innendruck,
+3.3 geradlinige Bewegung des Fahrzeuges auf ebener Straße mit einer Geschwindigkeit von mindestens 3 km/h und nicht mehr als 15 km/h oder auf einem geeichten Rollenprüfstand mit einer Geschwindigkeit von mindestens 2,5 km/h und nicht mehr als 50 km/h.
+- 4. Die Antriebsteile sind auf betriebssichere Montage und einwandfreie Funktion zu prüfen.
+- 5. Untersuchung des Fahrtschreibers/Kontrollgerätes auf Eigenfehler.
+5.1 Schaublatt mit Fahrzeugdaten und Datum ausfüllen und in den Fahrtschreiber/das Kontrollgerät einlegen,
+5.2 Fahrtschreiber/Kontrollgerät mit geeichtem Prüfgerät kontrollieren, ob die nachstehenden Fehlergrenzen eingehalten werden,
+5.2.1 für die Wegstrecke: +-1% bei einer Wegstrecke von mindestens 1 km,
+5.2.2 für die Geschwindigkeit: tatsächliche Geschwindigkeit +-3 km/h,
+5.2.3 für die Zeit: +-2 Minuten pro Tag oder +-10 Minuten nach sieben Tagen.
+6. Schreiben eines Prüfdiagramms:
+6.1 drei Meßwerte je nach höchstem Geschwindigkeitsmeßbereich
+anfahren (zB 40, 80, 120 für Meßbereich 125 km/h),
+6.2 Leitliniendiagramm aufzeichnen: kurzzeitiges Hochfahren bis zum Endwert, nach etwa 60 Sekunden möglichst schneller Abfall der Geschwindigkeit bis zum Stillstand, wieder Hochfahren bis zum Endwert, anschließend auf drei Geschwindigkeiten absenken, wobei auf jeder etwa 60 Sekunden zu verharren ist. Sofern das Gerät mit einer Selbstdiagnose ausgerüstet ist, ist diese nach den Angaben des Herstellers zu überprüfen,
+6.3 Prüfschaublatt durch Auswertgerät mit Lupe kontrollieren.
+(4) Nach jeder Prüfung des Fahrtschreibers oder des Kontrollgerätes ist ein Prüfnachweis gemäß Anlage 7 (Anm.: Anlage 7 nicht darstellbar) auszustellen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind darin festzuhalten.
+(5) Fahrtschreiber/Kontrollgeräte sind nach jeder Prüfung mit einem leicht zugänglichen Einbauschild am Fahrtschreiber/Kontrollgerät zu versehen, welches gleichzeitig die Bescheinigung der Überprüfung darstellt. Dieses Einbauschild muß mindestens folgende Angaben aufweisen:
+- Name, Anschrift oder Firmenzeichen des Ermächtigten mit Angabe
+des Plombierungszeichens
+- Wegimpulszahl des Kraftfahrzeuges in der Form „W = ... Imp/km“
+oder „W = ... U/km“
+- wirksamer Reifenumfang in der Form „l = ... mm“
+- Datum der Prüfung
+- die letzten acht Zeichen der Fahrgestellnummer.
+(6) Die überprüfende Stelle hat ein Verzeichnis zu führen, in das jede durchgeführte Prüfung einzutragen ist und das jeweils mindestens folgende Angaben zu enthalten hat:
+- - Zulassungsbesitzer
+- - Hersteller des Kraftfahrzeuges
+- - die letzten acht Zeichen der Fahrgestellnummer
+- - Wegdrehzahl/Wegimpulszahl des Kraftfahrzeuges
+- - wirksamer Reifenumfang
+- - Datum der Prüfung
+- - Datum der Anbringung des Einbauschildes, sofern das Schild erneuert wird.
+Das Verzeichnis ist fünf Jahre aufzubewahren und dem zuständigen Organ auf Verlangen vorzulegen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12158736","since":"1998-03-13"} -->
+
+**Ausrüstung und Personal der Prüfstellen für Geschwindigkeitsbegrenzer**
+§ 12. (1) Die Ermächtigung zum nachträglichen Einbau (§ 24a Abs. 6 KFG 1967) und zur Prüfung (§ 24a Abs. 5 KFG 1967) von Geschwindigkeitsbegrenzern darf nur erteilt werden, wenn die Prüfstelle neben der bestehenden Ermächtigung zum Einbau und zur Prüfung von Fahrtschreiberanlagen und Kontrollgeräten auch über geeignetes Personal (Abs. 2) und die erforderlichen Einrichtungen (Abs. 4) verfügt.
+(2) Die für die ordnungsgemäße Durchführung der Einbauten oder Prüfung geeigneten Personen müssen die hiefür erforderlichen Erfahrungen auf den Gebieten der Kraftfahrzeugtechnik, Elektronik und der Feinmechanik besitzen. Sie müssen nachweislich an einem mindestens zweitägigen Lehrgang (Aufbaulehrgang) des Geschwindigkeitsbegrenzerherstellers mit nachstehenden Lehrinhalten mit Erfolg teilgenommen haben:
+- - Gesetzliche Bestimmungen
+- - Aufbau, Funktion, Einbau und Prüfung von Geschwindigkeitsbegrenzern im Zusammenwirken mit spezifischen Fahrzeugteilen einzelner Fahrzeugmarken und Fahrzeugtypen
+- - Auswirkungen des Geschwindigkeitsbegrenzers auf die Umwelt und eventuell entstehende Sicherheitsrisiken.
+Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen müssen nach dem Aufbaulehrgang mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion, Einbau und Prüfung von Geschwindigkeitsbegrenzern (Fortbildungslehrgang) mit Erfolg teilnehmen. Darüber ist der Behörde auf Verlangen ein Nachweis vorzulegen.
+(3) Die Prüfung darf nur hinsichtlich solcher Geschwindigkeitsbegrenzer und Fahrzeuge vorgenommen werden, für die das Personal entsprechend geschult ist (Abs. 2).
+(4) Folgende Prüfgeräte, Einrichtungen und Ausstattungen müssen neben der Ausrüstung nach § 11 zur Verfügung stehen:
+- - Prüfmittel für die Überprüfung der elektronischen und mechanischen Teile des zu prüfenden Geschwindigkeitsbegrenzers nach Angabe des jeweiligen Geschwindigkeitsbegrenzerherstellers oder des Fahrzeugherstellers
+- - Werkzeuge und weitere Meßgeräte nach Angabe des Geschwindigkeitsbegrenzerherstellers oder des Fahrzeugherstellers.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12158737","since":"1998-03-13"} -->
+
+**Prüfung von Geschwindigkeitsbegrenzern**
+§ 13. (1) Jede Prüfung des Geschwindigkeitsbegrenzers im Sinne des § 24a Abs. 4 KFG 1967 hat sich darauf zu erstrecken, ob Einbau, Zustand, Meßgenauigkeit und Arbeitsweise des Geschwindigkeitsbegrenzers die richtige Wirkung ergeben.
+(2) Die Prüfung ist nach Vorgaben und unter Zuhilfenahme der Prüfgeräte des Geschwindigkeitsbegrenzerherstellers oder des Fahrzeugherstellers durchzuführen.
+(3) Nach jeder Prüfung des Geschwindigkeitsbegrenzers ist ein Prüfnachweis gemäß Anlage 7 auszustellen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind festzuhalten.
+(4) Die Bescheinigung über die Überprüfung des Geschwindigkeitsbegrenzers hat durch das am Fahrtschreiber oder Kontrollgerät angebrachte, leicht zugängliche Einbauschild zu erfolgen. Dieses Einbauschild ist um die Angabe der eingestellten Geschwindigkeit v tief set zu ergänzen.
+(5) Bei Geschwindigkeitsbegrenzern, deren eingestellte Geschwindigkeit v tief set niedriger ist als die nach § 24a KFG 1967 zulässige, ist im Fahrerhaus an gut sichtbarer Stelle ein Schild mit der eingestellten Geschwindigkeit v tief set anzubringen.
+(6) Die überprüfende Stelle hat das Verzeichnis gemäß § 11 Abs. 5 mit der Angabe der eingestellten Geschwindigkeit v tief set zu ergänzen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12158738","since":"1998-03-13"} -->
+
+**5. Abschnitt**
+**Schlußbestimmungen**
+**Übergangsbestimmungen**
+§ 14. (1) Wurden bei Fahrzeugprüfungen vor dem 1. März 1998 Mängel festgestellt, die eine Nachprüfung des Fahrzeuges notwendig machen, so ist für diese Nachprüfung auch nach dem 1. März 1998 ein Kostenbeitrag gemäß § 55 Abs. 4 KFG 1967 idF vor der 19. KFG-Novelle zu entrichten.
+(2) Für Fahrzeuge mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3 500 kg, die bisher gemäß § 57a KFG 1967 idF vor der 19. KFG-Novelle wiederkehrend zu begutachten waren, kann das bisherige Begutachtungsformblatt gemäß Anlage 4b zur KDV 1967 noch bis längstens 28. Februar 1999 verwendet werden.
+(3) Für Fahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg, kann das bisher verwendete Formblatt für Gutachten noch bis längstens 28. Februar 1999 verwendet werden.
+(4) Begutachtungsformblätter ohne Begutachtungsstellennummer und ohne Begutachtungsstellenstempel dürfen noch bis 31. August 1998 ausgestellt werden.
+(5) Fahrzeuge, deren in den Monaten Jänner oder Februar 1998 gemäß § 55 KFG 1967 idF vor der 19. KFG-Novelle fällig gewordene behördliche Prüfung unterblieben ist, sind ab 1. März 1998 zu begutachten. Solche Fahrzeuge dürfen noch bis längstens 30. Juni 1998 ohne Begutachtungsplakette verwendet werden.
+(6) Vorhandene grüne Begutachtungsplaketten dürfen noch bis 31. August 1998 an Anhängern angebracht werden. Anhänger mit grünen Begutachtungsplaketten dürfen noch bis längstens 31. Dezember 2001 verwendet werden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12158739","since":"1998-03-13"} -->
+
+**Inkrafttreten**
+§ 15. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. März 1998 in Kraft.
+(2) Mit Inkrafttreten dieser Verordnung treten § 1d Abs. 2, 3 und 4, § 19c, § 19d Abs. 2 bis 7, § 19e sowie die §§ 26c und 28a einschließlich der Anlagen 3m, 4b, 4c, 4d und 4e der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, idF BGBl. II Nr. 427/1997 außer Kraft und in § 67 Abs. 1 Z 1.11.1 und Z 1.11.2 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, idF BGBl. II Nr. 427/1997 entfällt jeweils die Wortfolge „gemäß § 19c Abs. 2“.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12158740","since":"1998-03-13"} -->
+
+**Anlage 1**
+(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12158741","since":"1998-03-13"} -->
+
+**Anlage 2**
+(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12158742","since":"1998-03-13"} -->
+
+**Anlage 3**
+(Anm.: Anlage 3 ist als PDF dokumentiert.)
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR12158743","since":"1998-03-13"} -->
+
+**Anlage 4**
+**(§ 6)**
+/Dokumente/Bundesnormen/NOR12158743/image001.png
+/Dokumente/Bundesnormen/NOR12158743/image002.png
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR12158744","since":"1998-03-13"} -->
+
+Anlage 5
+(§ 7)
+PRÜFVORSCHRIFT FÜR FOLIEN, DIE ZUR HERSTELLUNG VON
+BEGUTACHTUNGSPLAKETTEN DIENEN
+ANWENDUNGSBEREICH:
+Diese Prüfvorschrift gilt für selbstklebende, retroreflektierende Folien, mittels derer Begutachtungsplaketten gemäß § 57a Abs. 5 KFG 1967 hergestellt werden. Die Prüfvorschrift ist ein Teil der bei der Ermächtigung zur Herstellung gemäß § 57a Abs. 7 KFG 1967 vorgeschriebenen Auflagen und dient zur Sicherstellung der in § 7 angegebenen technischen Materialeigenschaften. Die Prüfvorschrift wird unter Berücksichtigung des Standes der Technik laufend aktualisiert. Die zur Herstellung der Begutachtungsplaketten ermächtigten Personen werden vom Bundesminister für Wissenschaft und Verkehr über Änderungen der Prüfvorschriften, die Auswirkungen auf die Herstellung haben, in Kenntnis gesetzt.
+- 1. ANTRAG
+Der Antrag auf Prüfung ist vom Inhaber der Fabriks- oder Handelsmarke oder von seinem ordentlich bevollmächtigten Vertreter in Österreich einzureichen; dem Antrag sind beizufügen:
+eine technische Beschreibung der Folie mit Angaben über
+  - - das System der Klebeschicht (chemische Zusammensetzung),
+  - - den Foliengrundkörper,
+  - - die rückstrahlend wirkenden Elemente,
+die Art der Anbringung des Schutzzeichens,
+  - - Oberfläche der Folie,
+Funktion der Sicherheitssysteme gegen Fälschung und Wiederaufbringung nach Ablösen der Folie, Gebrauchsanweisung über das Verkleben (vor allem Temperaturbereich, Vorbehandlung des Untergrundes, Aufbringung),
+  - - folgende Prüfmusterfolien
+4 Folienstücke in der Größe von 70 mm x 50 mm, Ecken mit Radius = 5 +-2 mm abgerundet (in der Folge als Art. 1 bezeichnet),
+2 Folienstücke 200 mm x 150 mm (in der Folge als Art. 2 bezeichnet).
+Diese Folienstücke müssen frei von Knicken und anderen Beschädigungen, die ihre Funktion beeinträchtigen könnten, sein. Die Klebeschicht der Folie muß mit dem in der Serienherstellung verwendeten abziehbaren Schutzsystem abgedeckt sein.
+- 2. BESCHAFFENHEIT DER FOLIE
+Die Folie muß auf der Vorderseite retroreflektierend sein und auf der Rückseite eine haltbare, druckempfindliche und selbstklebende Beschichtung aufweisen. Diese Klebeschicht muß bis zum Gebrauch mit einem ohne Zuhilfenahme von Hilfsmitteln abziehbaren Schutzsystem abgedeckt sein.
+Die rückstrahlend wirkenden Teile der Folie müssen vollständig unter einer glatten Oberfläche liegen; diese darf keine durch Augenschein erkennbaren Poren, Risse, Schuppen, Flecken oder Verwerfungen aufweisen.
+Die Folie muß ein vom Bundesminister für Wissenschaft und Verkehr genehmigtes Schutzzeichen aufweisen.
+Das Schutzzeichen
+  - a) muß unter den Außenschichten der Folie angebracht und so beschaffen sein, daß es ohne Zerstörung der Folie weder durch chemische noch mechanische Einwirkungen entfernt werden kann,
+  - b) muß bei der Anleuchtung mit diffusem Licht (Tageslicht oder ausreichende Straßenbeleuchtung) und bei Anleuchtwinkeln von mehr als 45 Grad im Lichtbündel (zB Beleuchtung mit einer Taschenlampe) eindeutig ohne Hilfsmittel erkennbar sein, darf bei Anleuchtwinkeln von annähernd 0 Grad im Lichtbündel (zB Beleuchtung mit einer Taschenlampe) bei ausreichend kleinem Beobachtungswinkel nicht erkennbar sein.
+Das Schutzzeichen darf auf fertiggestellte retroreflektierende Folien nicht nachträglich angebracht werden.
+- 3. PRÜFUNGEN
+3.1 Prüfung auf mechanische Beständigkeit
+3.1.1 Stoß- und Schlagfestigkeit
+- a) Vorbereitung des Prüfmusters
+Ein Folienmuster Art. 1 ist nach den Angaben des Herstellers auf mit Acryllack lackiertes ebenes Stahlblech mit 0,75 mm Dicke aufzukleben und 24 Stunden bei 23 ºC +-5 ºC und 40 bis 70% relativer Feuchte zu lagern.
+- b) Durchführung
+Anschließend sind auf diesem Prüfmuster auf der Folienseite fünf Schlagversuche nach DIN 51155-G durchzuführen.
+Prüfkraft: 45 N
+Unterlage: ebenes Stahlblech, 1,5 mm dick
+Ort der Aufschlagpunkte: mindestens 10 mm vom Folienrand
+entfernt
+mindestens 10 mm von den
+benachbarten Aufschlagpunkten
+entfernt
+- c) Anforderungen
+Eine Stunde nach der Stoß- und Schlagfestigkeitsprüfung dürfen außerhalb eines Umkreises von 5 mm keine Risse der Folie oder Ablösungen vom Untergrund auftreten.
+3.2 Prüfling der optischen Wirkung
+Vorbereitung der Prüfmuster
+Die zwei Folienmuster Art. 2 sind auf mit schwarzem Acryllack lackiertem Blech blasen- und faltenfrei aufzukleben und 24 Stunden bei 23 ºC +-5 ºC und 40 bis 70% relativer Feuchte zu lagern.
+3.2.1 Farbe und Folie
+Die Prüfmuster dürfen bei Beleuchtung der Folienoberfläche mit CIE-Normlichtart D 65 bei einem Anleuchtwinkel von 45 ºC zur Normalen (45/0 Grad Geometrie) und visuellem Vergleich der Farbe mit der Reflexfarbenkarte RAL 9019 reflexreinweiß keine wesentlichen Abweichungen der Farbmerkmale aufweisen. Im Zweifelsfall sind die trichromatischen Koordinaten beider Prüfmuster zu bestimmen.
+Diese müssen innerhalb des durch die folgenden Punkte
+bezeichneten Bereiches liegen:
+X1 = 0,305 Y1 = 0,305
+X2 = 0,355 Y2 = 0,355
+X3 = 0,335 Y3 = 0,375
+X4 = 0,285 Y4 = 0,325
+3.2.2 Rückstrahlwirkung
+Die spezifischen Rückstrahlwerte R' der Folie müssen bei Messung mit CIE-Normlichtart A, einem Beobachtungswinkel von 1/3 Grad und bei in der gleichen Ebene befindlichen Lichteinfalls- und Beobachtungswinkel über den in der folgenden Tabelle angegebenen Werten liegen:
+Lichteinfallswinkel spez. Lichtstrahlwert R'
+cd/lx.m2
+50 Grad 52
+20 Grad 40
+R' = I/E.A
+R' = spezifischer Rückstrahlwert in cd/lx. m2
+I = Lichtstärke des vom rückstrahlenden Material in die
+Beobachtungsrichtung rückgestrahlten Lichtes in cd
+E = Beleuchtungsstärke am rückstrahlenden Material bei
+senkrechtem Lichteinfall in lx
+A = Flächeninhalt des rückstrahlenden Materials in m2
+Meßentfernung: mindestens 10 m
+3.3 Widerstandsfähigkeit gegen äußere Einflüsse
+Ein Prüfmuster ist nacheinander den Prüfungen nach 3.3.1 und 3.3.2 zu unterziehen. Nach jeder Prüfung ist der spezifische Rückstrahlwert R' zu bestimmen. Dieser darf nicht geringer als 90 vH des R' vor der jeweiligen Prüfung sein. Weiters ist nach jeder Prüfung die Farbe des Prüfmusters visuell zu prüfen. Es darf keine durch Augenschein feststellbare Farbveränderung festgestellt werden.
+Vorbereitung des Prüfmusters: 2 Folienstücke Art. 1 sind auf mit schwarzem Acryllack lackiertem Blech unter Beachtung der Angaben des Herstellers blasen- und faltenfrei aufzukleben. Anschließend sind die Farben und R' der beiden Muster zu bestimmen.
+Ein Muster (in der Folge als M 1 bezeichnet) wird nacheinander den Prüfungen ausgesetzt, das zweite Muster (M 2) dient für visuelle Vergleiche bezüglich der Farbe.
+3.3.1 Prüfung der Licht- und Witterungsbeständigkeit
+Das Muster M 1 ist in einem Prüfgerät mit gefilterter Xenon-Bestrahlung und Beregnung in Anlehnung an DIN 53387 zu prüfen.
+Prüfdauer: 100 Stunden Hellbetrieb
+Prüfzyklen: 25 Minuten regenfreies Intervall
+5 Minuten Beregnung
+relative Luftfeuchtigkeit im Prüfraum zirka 50% im regenfreien
+Intervall.
+Anschließend ist R' zu bestimmen und die Farbe visuell mit M 2 zu vergleichen.
+3.3.2 Prüfung der chemischen Beständigkeit
+Prüfung in verstärkter Industrieatmosphäre:
+Das Muster M 1 ist nach DIN 50018 mit 2 I SO2 je 300 l Prüfraum je Zyklus und der Prüfdauer von zwei Zyklen zu je 24 Stunden zu prüfen.
+Anschließend ist R' zu bestimmen und die Farbe visuell mit M 2
+zu vergleichen.
+Prüfung auf chemische Einflüsse:
+Auf das Muster M 1 ist bei einer Raumtemperatur von 23 ºC +-5 ºC und relativer Luftfeuchtigkeit von 40 bis 70% großflächig eine Mischung aus 98 Gewichtsprozent Schmieröl und 2 Gewichtsprozent Graphit aufzubringen.
+Nach einer Stunde ist das Prüfmuster mit einem mit handelsüblichem Ottokraftstoff getränkten Baumwollappen zu reinigen.
+Anschließend ist R' zu bestimmen und die Farbe visuell mit M 2 zu vergleichen.
+3.4 Sicherheit gegen Mißbrauch und Haftung der Folie
+3.4.1 Prüfung des Schutzzeichens
+Die Eigenschaften nach Z 2 lit. a und b sind durch Augenschein an einem Muster Art. 2 zu prüfen.
+3.4.2 Prüfung der Haftung der Folie
+Die Prüfung hat in Anlehnung an DIN 53289 zu erfolgen. Anschließend an den Schälversuch müssen folgende Effekte aufgetreten sein:
+- a) Die Folie muß im Bereich bis 5 cm abgeschälter Länge zur Gänze reißen, oder
+- b) es muß im abgeschälten Bereich das Schutzzeichen deutlich erkennbar beschädigt sein; dies ist nach Z 2 lit. b zu prüfen, dh. das Schutzzeichen muß bei visueller Prüfung nach Z 2 lit. c eindeutig sichtbar sein, oder es müssen durch Augenschein deutlich erkennbare Veränderungen des Folienkörpers (Risse, Schuppen an der Oberfläche der Folie, deutliche Verwerfungen, Stauchungen des Folienkörpers) aufgetreten sein.
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR12158745","since":"1998-03-13"} -->
+
+Anlage 6
+(§ 10)
+Katalog der Prüfpositionen
+Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in
+eine der Mängelgruppen. Die Entscheidung über die Zuordnung in die
+entsprechende Mängelgruppe liegt in der pflichtgemäßen Entscheidung
+des für die Prüfung oder Begutachtung verantwortlichen Organs.
+Prüfnummern
+für Formblatt
+Anlage 1 Anlage 2 Position Zuordnung Anmerkung
+1 Mängelgruppe Bremsanlage
+1.1 Mechanischer Zustand und
+Funktion
+1.1.1 603) Bremspedallagerung
+621) (Betätigungseinrichtung)
+schwergängig (bei
+ausreichender Wirkung der
+Betriebsbremse) LM,SM
+Lagerung ausgeschlagen SM
+Verschleiß/Spiel zu groß SM
+Lagerung gebrochen GV
+1.1.2 603 Zustand des Pedals und
+Weg der Bremsbetätigungs-
+einrichtung
+Weg übermäßig oder keine
+ausreichende Wegreserve
+vorhanden SM,GV
+604 Freigängigkeit der Bremse
+beeinträchtigt, Bremse
+löst nicht einwandfrei SM,GV
+Antirutschvorrichtung auf
+dem Bremspedal fehlt, ist
+locker oder übermäßig
+abgenützt SM
+Bruchgefahr, nicht
+betätigbar GV
+1.1.3 811) Vakuumpumpe oder
+621) Kompressor und Behälter
+übermäßige Dauer um
+Druck/Vakuum für eine
+ausreichende Bremswirkung
+aufzubauen SM
+Luftdruck bzw. Vakuum für
+mind. 2 Bremsungen nach
+Ansprechen der
+Warneinrichtung
+unzureichend (auch bei
+ungenauer
+Manometeranzeige) SM
+bei nicht ereichter
+(Anm.: richtig:
+erreichter)
+Hilfsbremswirkung GV
+spürbarer Druckabfall
+durch Luftaustritt oder
+hörbarer Luftaustritt SM,GV
+1.1.4 811 Druckwarnanzeige,
+Manometer arbeitet
+fehlerhaft oder ist
+schadhaft SM
+1.1.5 811 Handbremsventil
+Betätigungseinrichtung
+gebrochen oder
+beschädigt, übermäßiger
+Verschleiß SM
+Ventil arbeitet
+fehlerhaft SM
+Betätigungseinrichtung
+unsicher an
+Ventilspindel befestigt
+oder Ventilkörper
+ungenügend gesichert SM
+Verbindungen locker oder
+Leckage im System SM
+Funktion ungenügend SM
+nicht feststellbar GV
+1.1.6 612 Feststellbremse,
+-bremshebel, -ratsche
+Feststellratsche hält
+nicht ausreichend SM,GV
+übermäßiger Verschleiß an
+Hebellagerung oder an
+Ratschenvorrichtung SM
+übermäßiger Hebelweg
+infolge falscher
+Einstellung SM
+1.1.7 Bremsventile (Fußventile,
+Druckregler, Regelventile
+usw.)
+beschädigt, übermäßiger
+Luftaustritt SM,GV
+571 übermäßiger Ölaustritt
+aus Kompressor SM
+unsicher
+befestigt/unsachgemäß
+montiert SM
+571 Austritt von Hydraulik-
+bremsflüssigkeit GV
+Funktion mangelhaft SM,GV
+1.1.8 811 Kupplungsköpfe für
+Anhängerbremsen
+Absperrhähne oder
+selbstabsperrendes
+Kupplungskopfventil
+schadhaft SM
+unsicher
+befestigt/unsachgemäß
+montiert SM
+übermäßige Leckage SM
+1.1.9 811 Energievorratsbehälter,
+Druckluftbehälter
+beschädigt, korrodiert,
+undicht LM,SM,
+GV
+Entwässerungseinrichtung
+ohne Funktion SM
+unsicher
+befestigt/unsachgemäß
+montiert LM,SM,
+GV
+Behälterschild/Aufschrift
+fehlt/unlesbar SM,VM
+unsachgemäße Reparatur SM,GV
+übermäßig Wasser/Öl in
+den Behältern SM
+1.1.10 621 Bremskraftverstärker,
+Hauptbremszylinder
+(hydraulische Anlagen)
+Bremskraftverstäker
+schadhaft oder ohne
+Wirkung SM
+Hauptbremszylinder
+schadhaft oder undicht SM,GV
+Hauptbremszylinder
+unsicher befestigt SM,GV
+Bremsflüssigkeitsvorrat
+unzureichend SM,GV
+Abdeckung für
+Ausgleichsbehälter des
+Hauptbremszylinders fehlt SM
+Bremsflüssigkeitswarn-
+licht leuchtet oder ist
+defekt SM
+Warnanzeige für
+Bremsflüssigkeitsstand
+arbeitet fehlerhaft SM
+Bremsflüssigkeit
+offensichtlich
+verschmutzt SM
+- Bremsflüssigkeit
+Siedepunkt (unter
+150 ºC bzw.
+Wasseranteil 2%) SM
+1.1.11 621 Bremsleitungen
+Ausfall- oder
+Bruchgefahr GV
+undichte Leitungen oder
+Kupplungskopfanschlüsse SM,GV
+beschädigt oder übermäßig
+korrodiert SM
+falsche Verlegung SM,GV
+unsachgemäß repariert SM,GV
+Prüfanschluß fehlt oder
+defekt SM
+1.1.12 621 Bremsschläuche
+Ausfall- oder Bruchgefahr GV
+Beschädigung,
+Scheuerstellen,
+Bremsschläuche zu kurz,
+verdreht eingebaut SM,GV
+undichte Schläuche oder
+Anschlüsse SM,GV
+Ausbeulung des Schlauchs
+unter Druck GV
+Porosität SM,GV
+1.1.13 621 Bremsbeläge, -klötze
+übermäßiger Verschleiß SM,GV
+verschmutzt (Öl, Fett
+usw.) SM,GV
+falscher Belag,
+Ausfallsgefahr SM,GV
+1.1.14 621 Bremstrommeln,
+Bremsscheiben
+übermäßiger Verschleiß,
+übermäßige Riefenbildung,
+Risse, ungenügend
+gesichert oder gebrochen SM,GV
+verschmutzt (Öl, Fett
+usw.) SM,GV
+Bremsträger locker GV
+unrund (über 20%) SM
+Abänderungen SM,GV,
+VM
+1.1.15 604) Bremsseile,
+621) Bremszugstangen,
+Bremshebel, Bremsgestänge
+Seile beschädigt,
+unsachgemäß verlegt SM,GV
+Ausfallgefahr SM,GV
+übermäßiger Verschleiß
+oder übermäßige Korrosion SM,GV
+Seil- oder
+Zugstangenverbindung
+ungenügend gesichert SM,GV
+Seilführung schadhaft LM,SM
+Ummantelung der Seilhülle
+gebrochen LM
+Beeinträchtigungen der
+Freigängigkeit der
+Bremsanlage SM
+übermäßige Hebel-,
+Zugstangen- oder
+Gestängewege infolge
+falscher Einstellung oder
+übermäßigen Verschleißes SM
+1.1.16 621 Radbremszylinder
+(einschließlich
+Federspeicherzylinder)
+gerissen oder beschädigt SM,GV
+undicht SM,GV
+unsicher
+befestigt/unsachgemäß
+montiert SM,GV
+übermäßig korrodiert SM,GV
+übermäßiger Weg des
+Kolbens oder der Membrane SM,GV
+Staubschutz fehlt oder
+ist übermäßig beschädigt SM
+schwergängig SM,GV
+1.1.17 621 Bremskraftregler
+Gestänge defekt SM,GV
+falsch eingestellt SM,GV
+festgefressen, unwirksam SM,GV
+fehlt SM,GV,
+VM
+undicht SM,GV
+1.1.18 621 Automatische
+Gestängesteller
+festgefressen oder zu
+großer Weg infolge
+übermäßigen Verschleißes
+oder falscher Einstellung SM,GV
+schadhaft SM
+1.1.19 - Retarder (soweit
+vorhanden oder
+erforderlich)
+unsichere Verbindungen
+oder Befestigungen SM
+schadhaft SM
+1.1.20 621 Auflaufeinrichtung
+Staubmanschette gerissen
+oder fehlt SM
+Führung übermäßiges Spiel SM
+Dämpfer/-lagerung
+schadhaft SM
+festgefressen GV
+Rückfahrsperre bei
+Vorwärtsfahrt nicht
+selbstlösend SM,GV
+Abreißseil schadhaft oder
+fehlt SM
+1.2 Betriebsbremse
+Wirkung und Wirksamkeit
+1.2.1 602 Wirkung (schrittweise
+Steigerung bis zur
+maximalen Bremskraft)
+ungenügende Bremskraft an
+einem oder mehreren
+Rädern SM,GV
+Bremskraft an einem Rad
+beträgt weniger als 80%
+der größten an einem
+anderen Rad der selben
+Achse gemessenen
+Bremskraft. SM,GV
+(Im Fall der Prüfung auf
+der Straße für Fahrzeuge,
+die nicht auf
+Bremsenprüfständen
+geprüft werden können:
+übermäßige Abweichung des
+Fahrzeugs von der
+Geraden)
+604 Bremskraft nicht
+abstufbar (Rupfen) SM,GV
+Verlustzeit der Bremse an
+einem Rad zu lang SM
+übermäßige
+Bremskraftschwankungen
+auf Grund verzogener
+Trommeln oder Scheiben SM Anmerkung:
+Die Unrundheit
+bezieht sich
+auf die
+Bremskraft-
+schwankung
+innerhalb
+mehrerer
+Radumdrehungen
+bei konstanter
+Betätigungs-
+kraft bzw.
+konstantem
+eingesteuerten
+(hydraulischem
+oder
+pneumatischem)
+Druck. Diese
+ist bei einem
+konstanten
+eingesteuerten
+Druck zwischen
+1 und 3 bar
+bei
+pneumatischen
+Bremsanlagen
+zu messen. Bei
+nicht
+pneumatischen
+Bremssystemen
+ist sinngemäß
+vorzugehen.
+Unrundheit
+F F
+max-min
+in % = -------
+Fmax
+* 100
+Fmax = größte
+aufgetretene
+Bremskraft
+Fmin =
+kleinste
+aufgetrenene
+Bremskraft
+Bei einer
+Unrundheit von
+mehr als 20%
+ist eine
+übermäßige
+Bremskraft-
+schwankung
+anzunehmen.
+1.2.2 601 Wirksamkeit Anmerkung:
+Abbremswirkung, bezogen Die Abbrems-
+auf die zulässige wirkung
+Höchstmasse oder, im Fall bezieht sich
+von Sattelanhängern, auf Fahrzeugen
+die Summe der zulässigen der
+Achslasten, wenn - Klassen M1
+durchführbar, von weniger und N1 auf
+als den folgenden Werten: SM das Höchst-
+gewicht
+(Pedalkraft-
+messung und
+Hochrechnung
+erforder-
+lich)
+- Klassen M2,
+M3, N2, N3,
+O3 und O4
+und
+Zugmaschinen
+auf das
+Höchst-
+gewicht, bei
+Sattelan-
+hängern auf
+die Summe
+der Achs-
+höchstlasten
+(Hochrech-
+nung oder
+Ballastie-
+rung bzw.
+Niederspan-
+nen erfor-
+derlich,
+Hochrechnung
+siehe ÖNORM
+V5046),
+- Klasse O mit
+Auflauf-
+bremsanlage
+auf das
+Höchst-
+gewicht
+(Ballastie-
+rung oder
+Niederspan-
+nen erfor-
+derlich),
+- Klassen L
+auf das
+tatsächliche
+Gesamtge-
+wicht zum
+Zeitpunkt
+der Prüfung.
+Die
+Hochrechnung
+bzw. Balla-
+stierung ist
+nicht
+erforderlich
+bei Fahrzeugen
+der
+Klassen N2,
+N3, O3 und O4,
+wenn
+nachgewiesen
+wird, daß das
+Fahrzeug zum
+Zeitpunkt der
+Prüfung alle
+Bestimmungen
+über die
+Verteilung der
+Bremskraft auf
+die Achsen und
+über die
+Kompatibilität
+zwischen
+Zugfahrzeugen
+und Anhängern
+im
+vorgeführten
+Zustand
+einhält („EG-
+Brems-
+bänder”).
+Mindestbremswirksamkeit:
+Klasse M1, N1: 50%
+Klasse M2, M3: 50% 48% bei
+Fahrzeugen,
+die nicht mit
+ABV
+ausgerüstet
+sind oder mit
+erstmaliger
+Zulassung vor
+dem 1. Oktober
+1991
+Klasse N2, N3: 45% 43% bei
+Fahrzeugen mit
+erstmaliger
+Zulassung vor
+dem 1. Jänner
+1989
+Klasse O: 43% 40% bei
+Fahrzeugen mit
+erstmaliger
+Zulassung vor
+dem 1. Jänner
+1989
+Zugmaschinen (25 bis
+40 km/h)
+bei Hinterradbremse: 30%
+bei hydraulisch
+abschaltbarem
+Allradantrieb
+(zuschaltbar): 40%
+Klassen L (beide
+Bremsanlagen)
+Klasse L1: 42%
+Klasse L2: 40%
+Klasse L3: 50%
+Klasse L4: 46%
+Klasse L5: 44%
+Klassen L
+(Hinterradbrems-
+anlage): 25%
+oder die Bremskraft
+liegt unter dem vom
+Fahrzeughersteller
+für die
+Fahrzeugachse
+festgelegten
+Bezugswerten SM
+Abbremswirkung der
+Betriebsbremse, bezogen
+auf die zulässige
+Höchstmasse oder, im Fall
+von Sattelanhängern, auf
+die Summe der zulässigen
+Achslasten, wenn
+durchführbar, von weniger
+als der Hälfte der für
+die Betriebsbremsanlage
+geforderten
+Mindestbremswirksamkeit: GV
+1.3 611 Hilfsbremse
+Wirkung und Wirksamkeit
+(falls getrennte Anlage)
+1.3.1 611 Wirkung
+Bremse(n) einseitig ohne
+Wirkung SM,GV
+Bremskraft an einem Rad
+beträgt weniger als 80%
+der größten an einem
+anderen Rad der selben
+Achse gemessenen
+Bremskraft SM
+Bremskraft nicht
+abstufbar (Rupfen) SM,GV
+Automatische Bremsanlage
+bei Anhängern unwirksam SM
+1.3.2 611 Wirksamkeit siehe
+für alle Fahrzeugklassen Anmerkung zu
+eine Abbremswirkung von 1.2.2
+weniger als 50% der
+Mindestwirksamkeit der
+Betriebsbremse gemäß
+1.2.2 bezogen auf die
+zulässige Höchstmasse
+oder, im Fall von
+Sattelanhängern, auf die
+Summe der zulässigen
+Achslasten; bei
+Fahrzeugen der
+Klassen N1, N2 und N3
+jedoch 2,2 m/s2 SM
+1.4 611 Feststellbremse
+Wirkung und Wirksamkeit
+1.4.1 611 Wirkung siehe
+Bremskraft an einem Rad Anmerkung zu
+beträgt weniger als 50% 1.2.2
+der größten an einem
+anderen Rad der selben
+Achse gemessenen
+Bremskraft. SM
+für alle Fahrzeugklassen
+eine Abbremswirkung von
+weniger als 18% in bezug
+auf die zulässige
+Gesamtmasse oder für
+Kraftfahrzeuge weniger
+als 12% bezogen auf die
+höchstzulässige Masse des
+Kraftwagenzuges, je
+nachdem, welcher Wert
+höher ist SM,GV
+1.5 Retarder und Motorbremse
+Wirkung
+Bremskraft nicht
+abstufbar (Retarder) SM
+schadhaft SM
+1.6 Blockierverhinderer
+Warneinrichtung arbeitet
+fehlerhaft SM
+schadhaft SM
+In der
+Fahrzeugkombination nicht
+betriebsfähig SM
+2 Lenkvorrichtung und
+Lenkrad
+2.1 Mechanischer Zustand
+2.1.1 332 Endanschlag der Lenkung
+fehlt oder ohne Wirkung SM,GV
+verstellt LM,SM
+verformt SM
+2.1.2 331 Schwergängigkeit
+schwergängig SM,GV
+klemmt SM,GV
+Fahrzeug nicht sicher
+lenkbar GV
+2.1.3 332 Lenksäule
+Lagerung schadhaft oder
+zu großes Spiel SM
+Lenksäule gelockert oder
+Ausfallgefahr SM, GV
+Höhenverstellung nicht
+fixierbar SM
+Lenkkopflager-Gabelkopf-
+lagerspiel zu groß oder
+zu gering (schwergängig) SM
+Gabelkopflager
+ausgeschlagen SM,GV
+2.1.4 331 Lenkgetriebe
+Mangel an den
+Staubmaschetten SM
+Undichtheit LM,SM
+Getriebebefestigung lose,
+Aufnahmeteil gerissen SM,GV
+Spiel LM,SM
+Ausfallgefahr GV
+Lenkgetriebedeckel
+und/oder Einstellschraube
+locker SM
+2.1.5 332 Lenkgelenke ungenügende
+Sicherung der
+Lenkungsteile SM
+Spiel LM,SM
+Gefahr des Lösens der
+Verbindung GV
+Gummimanschetten fehlen
+oder stark beschädigt SM
+2.1.6 332 Lenkgestänge, Lenkseile,
+Spurstange, Lenkhebel
+Risse SM,GV
+mangelhafte Befestigung SM
+sonstige Beschädigungen LM,SM,
+GV
+2.1.7 331 Lenkhilfe
+Funktion beeinträchtigt SM,GV
+Leitungen, Schläuche
+beschädigt, undicht SM,GV
+Flüssigkeitsstand im
+Vorratsbehälter SM,GV
+2.1.8 331 Lenkungsdämpfer
+mangelhaft LM,SM
+2.1.9 911 Drehkranz
+gelockert SM,GV
+zu großes Spiel SM,GV
+2.2 333 Lenkrad/Lenker
+Beschädigung, Bruch,
+Risse LM,SM,
+GV
+Befestigung mangelhaft SM,GV
+Bauart, Abmessungen SM,GV,
+VM
+2.3 331 Lenkungsspiel am
+Lenkradumfang zu groß LM,SM,
+GV
+3 Sichtverhältnisse
+3.1 231 Sichtfeld Anmerkung:
+Sichtfeld
+gemäß
+Richtlinie
+78/318/EWG
+Sichtfeld beeinträchtigt LM,SM,
+GV
+Mängel an der
+Sonnenblende LM
+stark behindernde
+Aufkleber an Front- und
+Heckscheibe SM,VM
+Beeinträchtigung des
+Sichtfeldes durch
+Aufbauten SM,GV,
+VM
+3.2 231 Scheiben
+kein Sicherheitsglas
+(ausgenommen genehmigt)
+SM,VM
+Windschutzscheibe
+durchgehend gesprungen SM
+Windschutzscheibe im
+Hauptsichtbereich des
+Fahrers sichtbehindernd
+zerkratzt oder gesprungen SM
+Einfärbung der Scheibe
+durch Folien oder Lacke
+(außer bei vorliegender
+Genehmigung) SM,VM
+Windschutzscheibe
+geringfügig gesprungen
+oder zerkratzt, außerhalb
+des Sichtfeldes des
+Fahrers LM
+Heckscheibe u./o. hintere
+Seitenscheiben Sicht
+beeinträchtigt und
+zweiter Außenspiegel
+nicht vorhanden LM,VM
+3.3 241 Rückspiegel (Innen- oder
+Außenspiegel)
+fehlt oder nicht
+ausreichend wirksam SM,VM Verkehr hinter
+oder neben dem
+Fahrzeug nur
+auf einer
+Seite
+beobachtbar
+Risse oder Sprünge LM
+Spiegel beschädigt oder
+blind LM weniger als
+10% der Fläche
+blind
+Spiegel durchgehend
+gesprungen SM
+Befestigung mangelhaft LM,SM
+3.4 221 Scheibenwischer
+Wischer arbeitet zu
+schnell oder zu langsam SM
+Wischerblätter fehlen,
+unbrauchbar oder
+schadhaft SM
+Gestänge/Wischerachsen
+stark ausgeschlagen SM
+Heckscheibenwischer
+defekt oder unwirksam LM
+3.5 221 Scheibenwascher
+(Windschutzscheibe)
+fehlt oder unwirksam SM
+3.6 251 Defroster
+nicht funktionsfähig LM,SM
+4 Leuchten, Rückstrahler
+und sonstige elektrische
+Anlagen
+4.1 101 Scheinwerfer für Fern-
+und Abblendlicht
+4.1.1 101 Zustand und Funktion
+Scheinwerfer fehlt, ohne
+oder ungenügende Funktion SM
+Scheinwerfer bei
+Kraftwagen nicht
+paarweise SM
+Scheinwerfer links und
+rechts verschiedener
+Bauart SM
+102 Anbau nicht
+vorschriftsmäßig SM,VM
+102 Summe der Kennzahlen
+über 75 SM,VM Fahrzeuge mit
+erstmaliger
+Zulassung bis
+3/1997 über
+100
+Befestigung unzureichend SM
+4.1.2 101 Einstellung
+Scheinwerfer zu hoch oder
+zu niedrig SM
+Leuchtweitenregulierung
+defekt LM,SM
+4.1.3 102 Schalter
+beschädigt LM
+Schaltfehler SM
+101 Fernlichtkontrolleuchte
+defekt oder fehlt,
+Schaltfehler SM,VM
+4.1.4 101 Optischer Wirkungsgrad
+Scheinwerfergläser fehlen
+oder erheblich beschädigt SM
+Streuscheibe geringfügig
+gesprungen LM
+Reflektor leicht
+angegriffen LM weniger als
+ca. 10% der
+Fläche
+Reflektor fehlt, blind,
+verrostet SM mehr als ca.
+10% der Fläche
+Scheinwerfer innen
+verschmutzt oder naß SM
+Falsche Glühlampe SM,VM zB H4 mit
+Streuscheibe oder Zwischenringen
+Lampe verdreht eingebaut SM
+Verminderung der
+Lichtaustrittsfläche
+durch Klebestreifen oder
+Gummidichtungen SM
+Veränderung der
+Streuscheibe (zB Lack
+oder Folie) SM,VM
+Scheinwerfer desselben
+Paares mit Licht
+verschiedener Farbe SM,VM
+Abdeckung durch Anbauten SM,VM
+4.2 Begrenzungs-, Umriß-,
+Seitenmarkierungs- und
+Schlußleuchten
+4.2.1 103 Zustand und Funktion
+Begrenzungsleuchten
+fehlen oder sind ohne
+Funktion SM
+Umrißleuchten fehlen oder
+sind ohne Funktion SM
+104 Schlußleuchten fehlen
+oder sind ohne Funktion SM
+104 Erhebliche Abweichungen
+von den
+Anbringungsvorschriften SM,VM
+103 Abdeckung durch Anbauten SM,VM
+Schaltfehler SM
+Anbaugeräte oder
+Fahrzeugteile ragen um
+mehr als 40 cm seitlich
+über die Leuchten hinaus SM,VM
+4.2.2 103) Lichtfarbe und optischer
+Wirkungsgrad
+104) alle Begrenzungs- oder
+Schlußleuchten in der
+Wirkung erheblich
+beeinträchtigt oder Farbe
+nicht vorschriftsmäßig SM,VM
+Leuchtscheibe fehlt SM
+Leuchtscheibe geringfügig
+gesprungen LM
+Leuchtscheibe gesprungen
+oder ausgebrochen SM
+Veränderung der
+Streuscheibe (zB Lack
+oder Folie) SM,VM
+offensichtlich falsche
+Glühlampe SM,VM
+ausgebleichte
+Leuchtscheiben LM
+4.3 107 Bremsleuchten
+4.3.1 107 Zustand und Funktion
+alle Leuchten ohne
+Funktion oder in der
+Wirkung erheblich
+beeinträchtigt SM,GV
+falsche Montage der
+Leuchten SM,VM
+Fehlt, Kraftwagen oder
+Anhängern nicht paarweise
+(ausgenommen
+3. Bremsleuchte) SM,VM
+ohne Funktion SM
+Sichtbereich
+beeinträchtigt durch
+Anbauten SM,VM
+4.3.2 107 Lichtfarbe und optischer
+Wirkungsgrad
+Farbe oder Glühlampen
+nicht vorschriftsmäßig SM,VM
+offensichtlich falsche
+Lampe SM,VM
+Leuchtscheibe geringfügig
+gesprungen LM
+Leuchtscheibe fehlt,
+durchgehend gesprungen
+oder ausgebrochen SM
+Leuchtscheibe
+offensichtlich
+nachträglich eingefärbt
+(zB Lack oder Folie) SM,VM
+4.4 106 Fahrtrichtungsanzeiger
+4.4.1 106 Zustand und Funktion
+alle Leuchten ohne
+Funktion oder in der
+Wirkung erheblich
+beeinträchtigt SM
+eine fehlt, ohne Funktion
+oder in der Wirkung
+erheblich beeinträchtigt SM
+Erhebliche Abweichung
+von den
+Anbringungsvorschriften SM,VM
+Abdeckung durch Anbauten SM,VM
+Schaltfehler SM
+Warnblinklicht
+(Warnblinkanlage) LM,SM
+4.4.2 106 Lichtfarbe und optischer
+Wirkungsgrad
+Farbe nicht
+vorschriftsmäßig SM,VM
+Leuchtscheibe fehlt SM
+Leuchtscheibe geringfügig
+gesprungen LM
+Leuchtscheibe durchgehend
+gesprungen oder
+ausgebrochen SM
+Veränderung der
+Streuscheibe (zB Lack
+oder Folie) SM,VM
+offensichtlich falsche
+Glühlampe SM,VM
+4.4.3 106 Schalterbeschädigt LM
+weder optische noch
+akustische Anzeige SM,VM
+Schalter bleibt nicht in
+Einschaltstellung SM
+Kontrolleinrichtung für
+Anhängerbetrieb fehlt LM,VM
+4.4.4 106 Blinkfrequenzweniger als
+60 oder mehr als
+120 Perioden pro Minute SM
+4.5 102 Nebelscheinwerfer und
+Nebelschlußleuchten
+4.5.1 102) Anbringung
+109) nicht vorschriftsmäßig SM,VM
+4.5.2 102 Zustand und Funktion
+alle oder eine Leuchte
+ohne Funktion oder in der
+Wirkung beeinträchtigt SM
+Schaltfehler SM
+109 Nebelschlußleuchte
+keine Kontrolleuchte SM,VM
+109 Schaltfehler SM
+4.5.3 Lichtfarbe und optischer
+Wirkungsgrad
+109 Farbe nicht
+vorschriftsmäßig SM,VM
+102 Nebelscheinwerfer
+falsch eingestellt SM
+102 Reflektor fehlt, blind,
+verrostet SM
+Streuscheibe fehlt,
+durchgehend gesprungen
+oder ausgebrochen SM
+Scheinwerfer innen
+verschmutzt oder naß SM
+Streuscheibe verdreht
+eingebaut SM
+Scheinwerfer mit Licht
+verschiedener Farbe SM,VM
+Veränderung der
+Streuscheibe (zB Lack
+oder Folie) SM,VM
+109 Nebelschlußleuchte
+Veränderung der
+Streuscheibe (zB Lack
+oder Folie) SM,VM
+Streuscheibe fehlt,
+durchgehend gesprungen
+oder ausgebrochen SM
+4.6 110 Rückfahrscheinwerfer
+4.6.1 110 Zustand und Funktion
+alle oder eine Leuchte
+ohne Funktion oder in der
+Wirkung beeinträchtigt SM
+falsche elektrische
+Schaltung SM
+sonstige Mängel zB nicht
+vorschriftsmäßig LM,SM,
+VM
+4.6.2 110 Lichtfarbe und optischer
+Wirkungsgrad
+Farbe nicht
+vorschriftsmäßig SM,VM
+blendet SM
+4.7 108 Beleuchtung für das
+hintere Kennzeichen fehlt LM
+sonstige Mängel zB nicht
+vorschriftsmäßig LM,SM,
+VM
+weißes Licht nach hinten SM
+4.8 105 Rückstrahler
+4.8.1 105 Zustand und Farbe
+vorgeschriebene
+Rückstrahler fehlen oder
+sind verdeckt angebracht SM,VM
+Rückstrahler bei
+Kraftwagen und Anhängern
+nicht paarweise
+angebracht SM,VM
+Farbe oder Form stimmt
+nicht SM,VM
+verdrehte Anbringung SM
+erhebliche Abweichung von
+den
+Anbringungsvorschriften SM,VM
+Rückstrahler geringfügig
+gesprungen LM
+Rückstrahler durchgehend
+gesprungen SM
+4.9 106 Funktionsanzeiger
+vorgeschriebene
+Funktionsanzeiger fehlen
+oder sind nicht
+funktionsfähig LM,SM,
+VM
+4.10 111 Elektrische Verbindungen
+zwischen ziehendem
+Fahrzeug und Anhänger
+oder Sattelanhänger
+Verbindungseinrichtung
+fehlt vollständig oder
+teilweise SM
+falsche Schaltung oder
+Funktionsfehler in der
+elektrischen Schaltung SM
+mangelhafte Verbindung
+von elektrischen
+Leitungen LM,SM
+schadhafte Leitungen SM
+4.11 111 elektrische Leitungen
+mangelhafte Verlegung LM,SM
+schadhaft SM
+4.12 sonstige Leuchten und
+rückstrahlende Flächen
+Anbau bzw. Farbe
+unzulässig SM,VM
+5 Achsen, Räder, Reifen und
+Aufhängungen
+5.1 Achsen
+5.1.1 312) Achskörper
+313) Bruch GV
+Achskörper angerissen,
+verbogen, erhebliche
+Korrosion SM,GV
+unsachgemäße Reparatur SM,GV
+Gummielemente fehlen oder
+funktionslos SM
+5.1.2 312) Achsaufhängung
+313) ungenügende Befestigung,
+erhebliches Spiel SM,GV
+Aufhängung ausgeschlagen
+oder verformt SM,GV
+312 Vorderradgabel sichtbar
+verzogen SM,GV
+312) Schwingenlagerung
+ausgeschlagen SM,GV
+313) Gummielemente fehlen oder
+funktionslos SM
+Fangseil fehlt oder
+unbrauchbar SM
+5.1.3 322 Federung, Stabilisator
+Bruch, funktionslos SM,GV
+Beschädigung SM
+übermäßiger Verschleiß LM,SM
+Aufhängung oder
+Befestigung ausgeschlagen LM,SM,
+GV
+Befestigungen fehlen,
+gebrochen, stark
+korrodiert oder locker SM,GV
+unsachgemäße
+Veränderungen am Fahrwerk
+(Tieferlegungen) SM,GV
+5.1.4 323 Stoßdämpfer
+fehlt SM,GV
+Wirkungslosigkeit SM,GV
+Wirkungsbeeinträchtigung LM,SM
+Undichtheit LM,SM
+Kolbenstangenschutz
+gebrochen oder defekt LM
+Befestigung locker oder
+beschädigt SM
+5.1.5 311 Radlager
+Beschädigung SM,GV
+zu großes Spiel LM,SM
+übermäßiges Spiel GV
+erhebliches Laufgeräusch SM
+5.2 Räder/Felgen und Reifen
+5.2.1 402 Räder(Felgen)
+Riß oder Bruch GV
+verbogene oder
+beschädigte Räder LM,SM
+falsche
+Radmuttern/Radschrauben SM
+einzelne
+Radmuttern/Radschrauben
+fehlen oder lose SM,GV
+Rad für das Fahrzeug
+offensichtlich nicht
+geeignet SM,GV
+für den Reifen
+offensichtlich zu große
+oder zu kleine Felge SM,GV
+erhebliche Deformation
+des Felgenhornes, starker
+Schlag SM,GV
+Felgenbohrungen
+ausgeleiert oder
+eingerissen SM,GV
+Spurverbreiterung mittels
+Distanzbolzen oder
+Distanzscheibe SM,GV
+Speichen locker oder
+fehlen SM,GV
+Sicherungen bei geteilten
+Felgen fehlen oder
+schadhaft SM
+Felge nicht der
+Genehmigung entsprechend VM
+5.2.2 401 Bereifung
+Schäden SM,GV
+Profiltiefe nicht
+ausreichend SM,GV
+Reifen verschiedener
+Bauart montiert SM
+Winterreifen nicht
+achsweise SM
+Spikesreifen nicht auf
+allen Rädern SM
+unterschiedliche
+Reifendimensionen SM Ausnahme:
+unterdimensionierte Genehmigt
+Reifen in Bezug auf
+Größe, Tragfähigkeit oder
+Bauartgeschwindigkeit SM,GV,
+VM
+Behinderung des Schwenk-
+oder
+Einfederungsbereiches auf
+Grund zu großer
+Reifendimension SM,GV
+Scheuerstellen am Reifen
+und im Radkasten SM,GV
+Veränderung der größten
+Breite des Fahrzeuges
+(Reifen dürfen nicht über
+die Kotflügel
+hinausragen) SM,VM
+ECE-Zeichen fehlt SM,VM
+Reifen entsprechen nicht
+der Genehmigung SM,VM
+Fzge M1, N1, O1, O2
+PKW-Winterreifen (ausgen.
+Spikesreifen) mit mehr
+als 4 mm (Gürtelreifen)
+bzw. 5 mm
+(Diagonalreifen)
+Profiltiefe nicht auf
+allen Rädern LM
+fehlendes
+Geschwindigkeitssymbol,
+wenn
+Geschwindigkeitsindex des
+Winterreifens geringer
+als die
+Bauartgeschwindigkeit des
+Fahrzeuges LM,VM
+nachgeschnittene Reifen
+bei M1 oder L SM
+unsachgemäß
+nachgeschnittene Reifen,
+zB. Karkasse am bei Zwillings-
+Nutengrund sichtbar GV bereifung,
+wenn nur ein
+Reifen
+betroffen: SM
+unregelmäßige Abnützung
+der Lauffläche LM
+Reifen entlüftet,
+erheblich zu geringer
+Luftdruck LM,SM
+5.3 Aufhängungen
+5.3.1 312) Traggelenk
+313) ungenügende Sicherung SM
+Spiel LM,SM
+Gefahr des Lösens der
+Verbindung GV
+Gummimanschetten fehlen
+oder stark beschädigt SM
+5.3.2 312) Quer-, Schräg- und
+Längslenker
+313) Risse, verbogen, stark
+korrodiert GV
+unsachgemäß repariert SM,GV
+Spiel LM,SM
+ungenügende Befestigung,
+erhebliches Spiel SM,GV
+6 Fahrgestell, am
+Fahrgestell befestigte
+Teile
+6.1 Fahrgestell oder
+Fahrgestellrahmen und
+daran befestigte Teile
+6.1.1 301) Rahmen und sonstige
+tragende Teile
+341) Allgemeiner Zustand Bruch
+oder Riß SM,GV
+erhebliche Verbiegungen SM,GV
+302) erhebliche
+341) Korrosionsschäden mit
+wesentlicher Schwächung
+der Bauteile SM,GV
+geringe
+Korrosionsschäden, die
+kein Erneuern des
+Bauteils oder Verwendung
+spezieller
+Reparaturbleche erfordern LM,SM
+unsachgemäße Verbindungen SM,GV
+mehrere Rahmenniete oder
+-schrauben gelockert oder
+gebrochen SM,GV
+Schäden bei einzelnen
+Nieten oder Schrauben LM
+6.1.2 501 Abgasführungen und
+Schalldämpfer
+Auspuffanlage oder
+Leitungen stark undicht SM
+Aufhängung beschädigt SM
+leicht undicht,
+mangelhafte Befestigung LM,SM
+6.1.3 543) Kraftstoffbehälter und
+-leitungen
+541) undicht SM,GV
+ungeeignete Befestigung
+des Behälters SM
+mangelhafte Verlegung der
+Kraftstoffleitung LM,SM,
+GV
+Tankverschluß fehlt SM,GV
+Kraftstoffbehälter
+deformiert LM,SM
+6.1.4 307 Abmessungen und Zustand
+des Unterfahrschutzes und
+Seitenunterfahrschutzes
+bei Lastkraftwagen und
+Anhängern in den
+Abmessungen unzureichend SM,VM
+Befestigung lose LM,SM
+verbogen LM
+6.1.5 401 Halterung des Ersatzrades
+Befestigung lose SM
+Sicherung des Ersatzrades
+fehlt SM
+6.1.6 Verbindungseinrichtungen
+am Zugfahrzeug, Anhänger
+und Sattelanhänger
+361 Fahrzeugverbindende
+Einrichtungen
+(Anhängekupplung,
+Sattelkupplung)
+schadhaft, in der
+Funktion beeinträchtigt SM,GV
+übermäßiges Spiel
+(Verschleißgrenze
+überschritten) SM,GV
+unzureichende Befestigung SM,GV
+Sicherung defekt oder
+fehlt GV
+Typenschild fehlt LM,VM
+911 Zugeinrichtung am
+Anhänger
+Befestigung gelockert,
+zu großes Spiel SM,GV
+schadhafte Sicherung der
+Befestigung SM,GV
+Zuggabel/Zugrohr stark
+verbogen oder angerissen SM,GV
+Zuggabel/Zugrohr
+unzulässig oder
+unsachgemäß
+reparaturgeschweißt SM,GV
+Höheneinstellung fehlt
+oder unzureichend SM
+Kugelpfanne nicht
+arretierbar oder
+sicherbar SM,GV
+Sicherungsverbindung
+fehlt oder unbrauchbar SM
+6.1.7 Abschleppeinrichtung
+vo/hi
+fehlt oder unbrauchbar
+(falls erforderlich) VM
+6.2 Führerhaus und Karosserie
+6.2.1 Allgemeiner Zustand
+351 gefährdende Fahrzeugteile
+innen oder außen LM,SM
+nicht genehmigte
+Veränderungen (Zu- oder
+Anbauten) VM
+307 Laderaumboden, Wände,
+Rungen, Verschlüsse
+ungenügende Befestigung SM
+starke Beschädigungen SM
+307 Laderaumplane, Gestell,
+Verschlüsse
+Spriegelgestell
+beschädigt LM,SM
+unzureichende Befestigung SM
+Bordwandverschlüsse
+schadhaft LM,SM
+304 Korrosionsschäden an
+tragenden Teilen LM,SM
+343 Radabdeckungen fehlen SM
+Radabdeckungen nicht
+ausreichend wirksam LM,SM
+6.2.2 307 Befestigung
+Kippmechanismus des
+Führerhauses beschädigt
+oder ausgeschlagen LM,SM
+Sicherung fehlt oder
+unzureichend SM,GV
+Niederspannvorrichtung
+fehlt oder wirkungslos SM
+Hydraulik- oder
+Druckluftteil undicht LM,SM
+Luftleiteinrichtungen
+(Spoiler) unzureichende
+Befestigung LM,SM
+6.2.3 306 Türen und Schlösser
+unbeabsichtigtes Öffnen
+möglich SM,GV
+Tür fehlt SM,VM
+Tür durchgerostet LM,SM
+Tür schließt schlecht LM
+Fronthaubenfanghaken
+funktionslos oder fehlt SM,VM
+Scharniere beschädigt SM
+6.2.4 304 Boden
+Korrosionsschäden LM,SM
+6.2.5 342 Sitze
+Sitzbefestigung
+unzureichend SM,GV
+keine sichere
+Lehnenbefestigung oder
+Arretierung SM,GV
+nicht vorschriftsmäßige
+Sitzausführung SM
+Sitzpolster schadhaft LM
+Haltegriffe fehlen oder
+locker SM,VM
+Kopfstütze fehlt oder
+nicht arretierbar SM,VM
+701 Pedale oder
+Betätigungseinrichtungen
+Pedale nicht gleitsicher LM
+- sonstige Mängel LM,SM
+6.2.6 307 Trittstufen
+Trittstufen oder
+Einstiege
+falsche Anbringung (zu
+hoch) SM,VM
+nicht gleitsicher LM,SM
+beschädigt SM
+6.3 324 Kraftübertragung (Motor,
+Kupplung, Getriebe,
+Kardanwelle,
+Differenzial, Halbachsen)
+Kupplung rutscht, nicht
+lösbar SM,GV
+Rückwärtsgang defekt SM,GV
+Risse (zB Hardyscheibe) SM,GV
+Starke Abnützung der
+Gelenke und Lagerung SM,GV
+Gelenke locker oder
+Befestigungsschrauben
+fehlen SM,GV
+Halbachsmaschetten fehlen
+oder durchgehend gerissen SM
+7 Sonstige Ausstattungen
+soweit vorgeschrieben
+7.1 Sicherheitsgurte
+7.1.1 271 Sicherheit des Einbaus
+lose SM
+7.1.2 271 Zustand der Gurte
+fehlen oder unbrauchbar SM,VM
+beschädigt LM,SM
+unzul. Anbringung VM
+7.1.3 271 Betrieb
+Retraktor nicht
+funktionsfähig SM
+Schloß nicht
+funktionsfähig SM
+Gurtstrammer
+offensichtlich defekt LM,SM
+7.2 - Feuerlöscher, falls
+erforderlich
+fehlt SM
+Befestigung mangelhaft LM,SM
+Überprüfungsfrist
+abgelaufen LM,SM
+7.3 306 Schlösser und
+Diebstahlsicherung
+fehlt oder mangelhafte
+Funktion SM,GV
+7.4 002 Warndreieck
+fehlt oder beschädigt LM,VM
+7.5 003 Verbandzeug
+fehlt oder unvollständig LM,VM
+7.6 802 Unterlegkeil(e) für
+Räder, falls erforderlich
+fehlen, unbrauchbar SM
+Unterbringung mangelhaft SM
+7.7 201 Schallzeichen
+funktionslos SM
+zu laut, zu leise SM
+Folgetonhorn (ausgen.
+Einsatzfahrzeuge) SM
+falsche Lage der
+Betätigungsvorrichtung SM
+7.8 261 Geschwindigkeitsmesser
+funktionslos SM
+bei Krafträdern: Glas des
+Geschwindigkeitsmessers
+gesprungen LM
+7.9 261 Fahrtschreiber/
+Kontrollgerät
+(Vorhandensein und
+Verplombung)
+Einbauschild ungültig,
+fehlt SM
+- offensichtliche Mängel an
+der Verplombung des
+Fahrtschreibers und/oder
+der sonstigen
+Sicherungseinrichtungen SM
+- Prüfnachweis fehlt bzw.
+offensichtliche
+Abweichungen SM,VM
+7.9.1 - Fahrtschreiber/
+Kontrollgerät (Funktion)
+offensichtlich falsche
+oder mangelhafte
+Aufzeichnung SM
+7.10 - Geschwindigkeitsbegrenzer
+nicht gemäß RiLi 92/6/EWG
+eingebaut SM
+Einbauschild ungültig,
+fehlt SM
+offensichtliche Mängel an
+der Verplombung des
+Geschwindigkeits-
+begrenzers und/oder der
+sonstigen
+Sicherungseinrichtungen
+gegen unbefugte Eingriffe
+verletzt SM
+Prüfnachweis fehlt bzw.
+offensichtliche
+Abweichungen SM,VM
+7.10.1 - Geschwindigkeitsbegrenzer
+(Funktion)
+offensichtlich
+mangelhafte Funktion SM
+7.11 111 Befestigung der Batterie
+unsachgemäß, lose SM
+7.11.1 111 Batterietrennschalter
+fehlt, Anbringung
+mangelhaft, unwirksam SM
+7.12 543 Gasanlage
+Betriebsbuch fehlt SM
+Nachweis der Genehmigung
+fehlt SM
+Eintragungen über
+Überprüfung des
+Flüssiggasbehälters
+fehlen SM
+Bedenken gegen die
+Betriebssicherheit der
+Gasanlage SM
+7.13 701 Ständer-Fußrasten
+Rückholfeder fehlt,
+gebrochen oder zu schwach SM
+Kippständer fehlt oder
+unbrauchbar SM
+Seitenständer
+vorschriftswidrig VM
+Ständer in Fahrtstellung
+nicht fixiert SM
+Fußrasten fehlen, stark
+verbogen, nicht
+arretierbar SM
+Fußrastenoberfläche glatt LM
+7.14 702 Kette
+Locker SM,GV
+unzulässig abgenützt SM,GV
+Kettenschloß unsachgemäß
+montiert SM
+Kettenritzel oder
+Kettenrad stark abgenützt SM,GV
+Kettenritzel oder
+Kettenrad offensichtlich
+nicht serienmäßig SM,VM
+703 Kettenspannvorrichtung
+fehlt SM,GV
+Kettenspannvorrichtung
+locker, beschädigt,
+Sicherung fehlt SM
+704 Kettenschutz fehlt SM,GV
+Kettenschutz locker,
+verbogen SM
+7.15 801 Zapfwellenabdeckung
+fehlt, gebrochen LM,SM
+7.16 307 Kipp- bzw.
+Ladevorrichtung
+Prüfnachweis fehlt SM,VM
+offensichtliche Mängel LM,SM
+7.17 111 Anlaßvorrichtung
+ohne Funktion SM
+7.18 342 Haltegriffe
+fehlt oder beschädigt SM
+7.19 543 Druckbehälter
+-bescheinigungen fehlen SM
+7.20 401 Ersatzrad, falls
+erforderlich
+fehlt oder unbrauchbar SM,VM
+7.21 - Kennzeichnungstafeln
+fehlen, unbrauchbar SM,VM
+falsche Anbringung LM,VM
+7.22 - Aufschriften/
+Geschwindigkeitsschild
+fehlt LM,VM
+8 Umweltbelästigungen
+8.1 501 Lärmentwicklung
+Auspuffanlage undicht,
+schadhaft LM,SM
+Originalanlage geändert,
+ersetzt, Genehmigung
+nicht nachgewiesen VM
+Stand- und/oder
+Fahrgeräusch
+offensichtlich erheblich
+über dem zulässigen Wert SM
+Sonstige lärmrelevante
+Bauteile schadhaft,
+fehlen SM
+Lärmarmnachweis fehlt
+oder abgelaufen VM
+8.2 Auspuffabgase
+8.2.1 562) Kraftfahrzeuge mit
+561 Motoren mit Fremdzündung
+(Ottomotoren)
+a) ohne moderne
+Abgasreinigungsanlage
+wie zB
+Dreiwege-Katalysator
+mit
+Lambdasondenregelung
+Auspuffanlage undicht SM
+CO-Gehalt über vom
+Hersteller angegebenen
+Wert bzw. über
+3,5 Vol.% SM
+564 Verdichtung/HC-Gehalt
+über vom Hersteller
+angegebenen Wert bzw.
+über 600 ppm SM
+563) b) mit moderner
+561) Abgasreinigungsanlage
+562) wie zB
+Dreiwege-Katalysator
+mit
+Lambdasondenregelung
+Auspuffanlage undicht
+oder unvollständig SM
+erforderliche
+Ausrüstung zur
+Abgasreinigung fehlt
+zur Gänze oder
+teilweise SM
+CO-Gehalt im Leerlauf
+höher als 0,5 Vol.% SM
+bei erhöhter
+Leerlaufdrehzahl ohne
+Last von mind.
+2 000 min hoch -1:
+CO-Gehalt von mehr als
+0,3 Vol.% SM
+Lambda kleiner
+als 0,97 oder größer
+als 1,03 SM
+564 Verdichtung/HC-Gehalt
+über 60 ppm SM
+562 c) Krafträder außer
+Motorfahrräder
+CO-Gehalt im Leerlauf
+höher als 4,5 Vol.% SM
+Ausgenommen Motoren
+mit
+Kurbelgehäusespülung
+565 d) übermäßige
+Rauchentwicklung SM
+531 e) Zündanlage
+Fliehkraftverstellung/
+Unterdruckverstellung
+Kondensator/Zündspule/
+Verteiler/Zündkabel
+Kerzenstecker/
+Zündkerze defekt SM
+Zündkerze offensichtl.
+falscher Wärmewert SM
+Unterbrecher stark
+verschlissen SM
+Unterdruckschläuche
+porös/undicht LM,SM
+Zündzeitpunkt mehr als
+3 Grad abweichend SM von Sollwert
+bei Herstel-
+lerangabe
+Schließwinkel mehr als
+5 Grad abweichend SM von Sollwert
+bei Herstel-
+lerangabe
+542 f) Luftfilter Anmerkung
+siehe Pos. 542
+unsachgemäß
+befestigt/lose LM,SM
+Filtereinsatz fehlt
+oder nicht
+funktionstüchtig SM
+Filtereinsatz
+verschmutzt LM,SM
+8.2.2 502 Kraftfahrzeuge mit
+Motoren mit Selbstzündung
+(Dieselmotoren)
+Absorptionsbeiwert
+bei Saugmotoren über
+2,5 m hoch -1 SM
+bei Turbomotoren über
+3,0 m hoch -1 SM
+bei Fahrzeugen mit
+erstmaliger Zulassung vor
+dem 1. Jänner 1980:
+mehr als
+1 Bacharacheinheit über
+dem Genehmigungswert,
+ohne Genehmigungswert
+mehr als
+6 Bacharacheinheiten SM
+565 b) Übermäßige
+Rauchentwicklung SM
+542 c) Luftfilter
+unsachgemäß
+befestigt/lose LM,SM
+Filtereinsatz fehlt
+oder nicht
+funktionstüchtig SM
+Filtereinsatz
+verschmutzt LM,SM
+8.3 531 Funkentstörung
+offensichtlich mangelhaft SM
+8.4 571 Flüssigkeitsverlust
+Ölverlust
+(kontinuierliche
+Tropfenbildung) LM,SM,
+GV
+Austritt gefährlicher
+Flüssigkeiten SM,GV
+9 zusätzliche Prüfpunkte
+für Fahrzeuge, die der
+Fahrgastbeförderung
+dienen
+9.1 - Notausstieg(e)
+(einschließlich Hammer
+zum Einschlagen der
+Scheiben),
+Notausstiegshinweis-
+schilder
+fehlen SM
+9.2 - Heizung
+ohne Funktion SM
+Gefahr durch Motorabgase GV
+9.3 - Lüftung
+ohne Funktion SM
+Gefahr durch Motorabgase GV
+9.4 - Ausstattung der Sitze
+Sitze mangelhaft
+befestigt, beschädigt SM
+Sitzbezüge beschädigt LM
+Sitzplatzanzahl über der
+genehmigten GV
+9.5 - Innenbeleuchtung
+fehlt, ausgefallen SM
+einzelne Lampen
+ausgefallen LM
+10 001 Identifizierung des
+Fahrzeuges
+10.1 - Kennzeichentafeln
+nicht fest angebracht
+oder schlecht lesbar LM,SM
+nicht annähernd senkrecht
+angebracht SM
+Kennzeichen bildet Teil
+der Radabdeckung (Krad) LM,SM
+10.2 001 Fahrgestellnummer
+fehlt, unvollständig,
+nicht lesbar, nicht
+original SM,VM
+10.3 Motortype
+fehlt, unvollständig,
+nicht lesbar, nicht der
+Fahrzeuggenehmigung
+entsprechend SM,VM
+Anmerkung:
+Eintragung von „-” unter Spalte „Anlage 2” wenn Position nicht vorgesehen
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR12158746","since":"1998-03-13"} -->
+
+**Anlage 7**
+**(§ 11 Abs. 4, § 13 Abs. 3)**
+(Anm.: Anlage 7 ist als PDF dokumetiert.)
