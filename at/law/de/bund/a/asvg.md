@@ -121,7 +121,8 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - a) hinsichtlich einer Beschäftigung (Ausbildung), die die Teilversicherung in der Kranken- und in der Pensionsversicherung gemäß § 8 Abs. 1 Z 5 begründet;
   - b) die gemäß § 8 Abs. 1 Z 1 lit. e in der Krankenversicherung teilversichert sind;
 - 12. in einem befristeten öffentlich-rechtlichen Dienstverhältnis ohne Pensionsanwartschaft zu einem Land (zur Gemeinde Wien) stehende Mitglieder von unabhängigen Verwaltungssenaten, wenn sie zum Zweck der Ausübung der Mitgliedschaft zum unabhängigen Verwaltungssenat in einem pensionsversicherungsfreien Dienstverhältnis gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und die Zeit dieses Karenzurlaubes für den Ruhegenuß wirksam ist;
-(Anm.: Z 13 bis 15 aufgehoben durch BGBl. I Nr. 139/1997)
+- 13. Erntehelfer nach § 18 Abs. 3 Z 2 des Fremdengesetzes 1997, BGBl. I Nr. 75;
+(Anm.: Z 14 und 15 aufgehoben durch BGBl. I Nr. 139/1997)
 (2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn es
 - 1. für eine kürzere Zeit als einen Kalendermonat vereinbart ist und für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens 287 S (Anm. 1), insgesamt jedoch von höchstens 3 740 S (Anm. 2) gebührt oder
 - 2. für mindestens einen Kalendermonat oder auf unbestimmte Zeit vereinbart ist und im Kalendermonat kein höheres Entgelt als 3 740 S (Anm. 2) gebührt.
@@ -134,7 +135,9 @@ Auch gilt eine Beschäftigung als Hausbesorger nach dem Hausbesorgergesetz, BGBl
 An die Stelle der im ersten Satz genannten Beträge treten ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (_______________
 Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 305 S
-Anm. 2: für 2000: 3 977 S)
+gemäß BGBl. II Nr. 421/2000 für 2001: 313 S
+Anm. 2: für 2000: 3 977 S
+für 2001: 4 076 S)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12093441","since":"1956-01-01"} -->
@@ -152,7 +155,7 @@ Anm. 2: für 2000: 3 977 S)
   - c) Personen, die bei der Post- und Telegraphenverwaltung in einem vertraglichen Dienstverhältnis stehen und Teilnehmer am ehemaligen Provisionsfonds für Postboten und ihre Hinterbliebenen, BGBl. Nr. 375/1926, waren, sofern sie in die Provisionsanwartschaft des Bundes rückübernommen wurden;
   - d) die provisionsberechtigten ständigen Forstarbeiter der Österreichischen Bundesforste;
   - e) die Rechtsanwaltsanwärter;
-(Anm.: lit. f aufgehoben durch BGBl. Nr. 411/1996)
+  - f) die Erntehelfer nach § 18 Abs. 3 Z 2 des Fremdengesetzes 1997;
 - 2. in der Unfall- und Pensionsversicherung
   - a) Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z. 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder von unabhängigen Verwaltungssenaten gemäß § 5 Abs. 1 Z 12 –, wenn
     - aa) sie in dieser Beschäftigung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter versichert sind oder wenn ihnen durch eine eigene Krankenfürsorgeeinrichtung des Dienstgebers mindestens die Leistungen der Krankenversicherung öffentlich Bediensteter gesichert sind und
@@ -7719,7 +7722,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (18) § 299 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
 (19) Für Personen, die am 1. September 1996 das 60. Lebensjahr (bei Männern) bzw. das 55. Lebensjahr (bei Frauen) bereits vollendet haben, sind die Bestimmungen über die Pensionsberechnung nach der am 31. August 1996 geltenden Rechtslage weiterhin anzuwenden, sofern dies für den Versicherten (die Versicherte) günstiger ist.
 (20) Bei Versicherungsfällen mit einem Stichtag vom 1. September 1996 bis zum 1. Dezember 1996 ist § 551 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 mit der Maßgabe anzuwenden, daß an die Stelle der für die Bemessung der Pension maßgeblichen Bestimmungen, die ab 1. Juli 1993 gegolten haben, jene Bestimmungen treten, die am 1. September 1996 gemäß dem Bundesgesetz BGBl. Nr. 201/1996 in Kraft treten; § 551 Abs. 9 in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 ist mit der Maßgabe anzuwenden, daß anstelle der Pension, die auf Grund der ab 1. Juli 1993 geltenden Rechtslage gebühren würde, jene Pension tritt, die ab 1. September 1996 gebühren würde.
-(21) Für weibliche Versicherte, die am 1. September 1996 das 55. Lebensjahr bereits vollendet haben, ist § 253d in Verbindung mit § 236 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
+(Anm.: Abs. 21 aufgehoben durch BGBl. I Nr. 99/2001)
 (22) Für Personen, denen vor dem 1. Jänner 1996 ein Arbeitslosengeld gemäß § 18 Abs. 2 lit. c des Arbeitslosenversicherungsgesetzes 1977 in der am 31. Juli 1993 geltenden Fassung zuerkannt wurde, ist § 253d Abs. 1 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
 
 ## § 564
@@ -8098,6 +8101,12 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 
 **Schlussbestimmung zu Art. 25 des Bundesgesetzes BGBl. I Nr. 26/2000**
 § 585. § 80a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
+
+## § 587
+<!-- {"label":"§ 587","id":"NOR40024086","since":"2000-07-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 35/2000**
+§ 587. § 7 Z 1 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2000 tritt mit 1. Juli 2000 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
