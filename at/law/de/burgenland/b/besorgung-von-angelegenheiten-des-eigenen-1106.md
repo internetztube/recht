@@ -13,7 +13,7 @@ language_status: "official"
 # Besorgung von Angelegenheiten des eigenen Wirkungsbereiches von Gemeinden aus dem Bereich der örtlichen Baupolizei
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40018717","since":"1998-10-24","amended_by":"LGBl. Nr. 68/1998"} -->
+<!-- {"label":"Art. 1","id":"LBG40018718","since":"1999-06-29","amended_by":"LGBl. Nr. 37/1999"} -->
 
 Auf Antrag der nachstehenden Gemeinden wird gemäß § 51 Abs. 4 Burgenländische Gemeindeordnung die Besorgung folgender Angelegenheiten des eigenen Wirkungsbereiches dieser Gemeinden aus dem Bereich der örtlichen Baupolizei auf die jeweils angeführte örtlich zuständige Bezirkshauptmannschaft übertragen; diese Übertragung bezieht sich nicht auf bundeseigene Gebäude, die öffentlichen Zwecken dienen (Art. 15 Abs. 5 B-VG):
 - 1. Baubewilligung und Benützungsbewilligung in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;
@@ -24,7 +24,7 @@ Auf Antrag der nachstehenden Gemeinden wird gemäß § 51 Abs. 4 Burgenländisch
 Angelegenheiten der Gemeinden Donnerskirchen (bezieht sich nur auf Bauten im Grünland), Großhöflein, Hornstein, Klingenbach, Leithaprodersdorf, Müllendorf, Neufeld an der Leitha, Oslip, Purbach am Neusiedler See, Steinbrunn, Stotzing, Wulkaprodersdorf und Zillingtal
 auf die Bezirkshauptmannschaft Eisenstadt-Umgebung;
 **II. Bezirk Güssing**
-Angelegenheiten der Gemeinden Bocksdorf, Gerersdorf-Sulz, Großmürbisch, Heiligenbrunn, Inzenhof, Kleinmürbisch, Neuberg im Burgenland, Neustift bei Güssing, Stegersbach, Stinatz, Strem, Tschanigraben und Wörterberg
+Angelegenheiten der Gemeinden Bocksdorf, Großmürbisch, Heiligenbrunn, Inzenhof, Kleinmürbisch, Neuberg im Burgenland, Neustift bei Güssing, Stegersbach, Stinatz, Strem, Tschanigraben und Wörterberg
 auf die Bezirkshauptmannschaft Güssing;
 **III. Bezirk Jennersdorf**
 Angelegenheiten der Gemeinden Eltendorf, Heiligenkreuz im Lafnitztal, Minihof-Liebau und Neuhaus am Klausenbach
