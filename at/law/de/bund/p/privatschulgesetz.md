@@ -121,6 +121,32 @@ Das Öffentlichkeitsrecht darf an Privatschulen vor ihrem lehrplanmäßig vollen
 (1) Den gesetzlich anerkannten Kirchen und Religionsgesellschaften sind für die mit dem Öffentlichkeitsrecht ausgestatteten konfessionellen Privatschulen nach Maßgabe der folgenden Bestimmungen Subventionen zum Personalaufwand zu gewähren.
 (2) Unter konfessionellen Privatschulen sind die von den gesetzlich anerkannten Kirchen und Religionsgesellschaften und von ihren Einrichtungen erhaltenen Schulen sowie jene von Vereinen, Stiftungen und Fonds erhaltenen Schulen zu verstehen, die von der zuständigen kirchlichen (religionsgesellschaftlichen) Oberbehörde als konfessionelle Schulen anerkannt werden.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12118599","since":"1971-09-01","amended_by":"BGBl. Nr. 290/1972"} -->
+
+**§ 18. Ausmaß der Subventionen**
+(1) Als Subvention sind den gesetzlich anerkannten Kirchen und Religionsgesellschaften für die konfessionellen Schulen jene Lehrerdienstposten zur Verfügung zu stellen, die zur Erfüllung des Lehrplanes der betreffenden Schule erforderlich sind (einschließlich des Schulleiters und der von den Lehrern an vergleichbaren öffentlichen Schulen zu erbringenden Nebenleistungen), soweit das Verhältnis zwischen der Zahl der Schüler und der Zahl der Lehrer der betreffenden konfessionellen Schule im wesentlichen jenem an öffentlichen Schulen gleicher oder vergleichbarer Art und vergleichbarer örtlicher Lage entspricht.
+(2) Die gemäß Abs. 1 den einzelnen konfessionellen Schulen zukommenden Lehrerdienstposten hat die zuständige Schulbehörde auf Antrag der für die Schule entsprechend dem § 17 Abs. 2 in Betracht kommenden Kirche oder Religionsgesellschaft festzustellen.
+(3) Die gesetzlich anerkannte Kirche oder Religionsgesellschaft hat Umstände, die eine Auswirkung auf die Anzahl der einer konfessionellen Schule zukommenden Lehrerdienstposten zur Folge haben können, unverzüglich der zuständigen Schulbehörde zu melden.
+(4) Die zuständige Schulbehörde hat bei Änderung der Voraussetzungen nach Abs. 1 die Anzahl der der Schule zukommenden Lehrerdienstposten neu festzustellen.
+(5) Wenn für eine konfessionelle Schule
+- a) erstmals um das Öffentlichkeitsrecht angesucht wurde oder
+- b) im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen und nicht gemäß § 16 Abs. 1 entzogen worden ist sowie für das laufende Schuljahr um die Verleihung des Öffentlichkeitsrechtes angesucht wurde,
+ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft so zu behandeln, als ob ihr das Öffentlichkeitsrecht bereits verliehen worden wäre. Wird das Öffentlichkeitsrecht jedoch nicht verliehen, so hat die gesetzlich anerkannte Kirche oder Religionsgesellschaft dem Bund den durch die Subventionierung entstandenen Aufwand zu ersetzen.
+(6) Die Feststellung der den einzelnen konfessionellen Schulen zukommenden Lehrerdienstposten wird mit Beginn des auf die Einbringung des Antrages gemäß Abs. 2 und die Änderung der maßgeblichen Voraussetzungen folgenden Monatsersten wirksam, sofern der Antrag jedoch für ein bevorstehendes Schuljahr oder einen bevorstehenden Teil eines Schuljahres vorgelegt wird, frühestens mit Beginn des Schuljahres beziehungsweise des Teiles des Schuljahres.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12118600","since":"1971-09-01","amended_by":"BGBl. Nr. 290/1972"} -->
+
+**§ 19. Art der Subventionierung.**
+(1) Die Subventionen zum Personalaufwand sind nach Maßgabe der Bestimmungen dieses Abschnittes zu gewähren:
+- a) durch Zuweisung von Bundeslehrern oder Bundesvertragslehrern durch den Bund als lebende Subventionen an die Schule, soweit es sich nicht um eine in lit. b genannte Schule handelt, oder
+- b) durch Zuweisung von Landeslehrern oder Landesvertragslehrern durch das Land als lebende Subventionen an Volks-, Haupt- und Sonderschulen, polytechnische Lehrgänge und Berufsschulen.
+(2) Die Kosten der Subventionen zum Personalaufwand sind auch in den Fällen des Abs. 1 lit. b vom Bund zu tragen.
+(3) Ist die Zuweisung eines Lehrers nach Abs. 1 nicht möglich, so hat der Bund für den unterrichtenden Lehrer eine Vergütung in der Höhe der Entlohnung zu leisten, die diesem Lehrer zustehen würde, wenn er entsprechend der Art der betreffenden Schule entweder Bundes- oder Landesvertragslehrer wäre. Erfüllt dieser Lehrer die Anstellungserfordernisse nicht, ist die Vergütung in der Höhe der Entlohnung festzusetzen, die in gleichartigen Fällen in der Regel Bundes(Landes)vertragslehrern gegeben wird. Der Bund hat auch die für einen solchen Lehrer für den Dienstgeber auf Grund gesetzlicher Vorschriften anfallenden Leistungen bis zu der der Vergütung entsprechenden Höhe zu ersetzen. Durch die Zahlung der Vergütung wird ein Dienstverhältnis zum Bund nicht begründet.
+(4) Die Vergütung gemäß Abs. 3 ist an den unterrichtenden Lehrer auszuzahlen. Sofern der Lehrer jedoch Angehöriger eines Ordens oder einer Kongregation der katholischen Kirche ist und die Schule, an der er unterrichtet, von diesem Orden oder dieser Kongregation erhalten wird, ist die Vergütung an den Schulerhalter zu zahlen.
+(5) Wird einer konfessionellen Schule das Öffentlichkeitsrecht rückwirkend verliehen und wurde kein Antrag gemäß § 18 Abs. 5 gestellt, ist der in Betracht kommenden gesetzlich anerkannten Kirche oder Religionsgesellschaft für diese Schule der Lehrerpersonalaufwand zu ersetzen, den der Schulerhalter für die dort unterrichtenden Lehrer geleistet hat, höchstens jedoch im Ausmaß des Betrages, der bei Anwendung der Abs. 3 und 4 bezahlt worden wäre.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118601","since":"1962-11-01"} -->
 
