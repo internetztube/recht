@@ -41,11 +41,12 @@ Ortsverwaltungsteile, Stadtbezirke
 Bei der Durchführung von Volksbefragungen und Volksabstimmungen haben die Gemeindewahlbehörden, Stadtwahlbehörden, Sprengelwahlbehörden und Sonderwahlbehörden mitzuwirken, die nach der Gemeindewahlordnung jeweils im Amt sind. Wahlsprengel, die anläßlich der letzten Wahl zum Gemeinderat gebildet wurden, sind Abstimmungssprengel nach diesem Gesetz. Im übrigen sind auf diese Wahlbehörden die betreffenden Bestimmungen der Gemeindewahlordnung sinngemäß anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40010593","since":"1988-10-12"} -->
+<!-- {"label":"§ 4","id":"LBG12006107","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Fristen
-§ 4. (1) Der Beginn und der Lauf einer in diesem Gesetz vorgesehenen Frist wird durch Samstage, Sonntage, Feiertage oder den Karfreitag nicht behindert. Fällt das Ende der Frist auf einen solchen Tag, ist der nächste Werktag als letzter Tag der Frist anzusehen.
-(2) Für die Berechnung der Fristen gilt § 32 Allgemeinen Verwaltungsverfahrensgesetz 1950. Die Tage des Postenlaufes werden in die Frist eingerechnet.
+**§ 4**
+**Fristen**
+(1) Der Beginn und der Lauf einer in diesem Gesetz vorgesehenen Frist wird durch Samstage, Sonntage, Feiertage oder den Karfreitag nicht behindert. Fällt das Ende der Frist auf einen solchen Tag, ist der nächste Werktag als letzter Tag der Frist anzusehen.
+(2) Für die Berechnung der Fristen gilt § 32 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. Nr. 471/1995. Die Tage des Postenlaufes werden in die Frist eingerechnet.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12003191","since":"1988-10-12"} -->
@@ -76,17 +77,18 @@ Fristen
 Der Bürgermeister führt den Vorsitz in der Gemeindeversammlung. Er eröffnet, leitet und schließt die Gemeindeversammlung und erteilt das Wort. Er kann Rednern, die vom Gegenstand abweichen oder beleidigende Äußerungen abgeben, das Wort entziehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40010594","since":"1988-10-12"} -->
+<!-- {"label":"§ 8","id":"LBG12006108","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-III. Hauptstück
-Volksbefragung
-1. Abschnitt
-Allgemeine Bestimmungen
-Durchführung
-§ 8. (1) In den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann zur Erforschung des Willens der Gemeindemitglieder über grundsätzliche Fragen der Gemeindeverwaltung sowie über Planungen und Projektierungen eine Volksbefragung durchgeführt werden.
+**III. Hauptstück**
+**Volksbefragung**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**§ 8**
+**Durchführung**
+(1) In den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann zur Erforschung des Willens der Gemeindemitglieder über grundsätzliche Fragen der Gemeindeverwaltung sowie über Planungen und Projektierungen eine Volksbefragung durchgeführt werden.
 (2) Eine Volksbefragung kann nach der Bedeutung des Gegenstandes für die ganze Gemeinde oder für Teile der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) abgehalten werden.
 (3) Eine Volksbefragung ist durchzuführen, wenn sie
-- a) vom Gemeinderat für die ganze Gemeinde oder für einen Ortsverwaltungsteil (Stadtbezirk) oder
+- a) vom Bürgermeister oder vom Gemeinderat für die ganze Gemeinde oder für einen Ortsverwaltungsteil (Stadtbezirk) oder
 - b) von mindestens 20 v.H. der zum Gemeinderat Wahlberechtigten oder
 - c) für einen Ortsverwaltungsteil (Stadtbezirk) von mindestens 20 v.H., jedoch nicht weniger als 50 der im Ortsverwaltungsteil (Stadtbezirk) zum Gemeinderat Wahlberechtigten
 verlangt wird.
@@ -112,17 +114,18 @@ Bevollmächtigten, der die Unterzeichner des Antrages vertritt, und eines weiter
 (3) Der Antrag auf Durchführung einer Volksbefragung kann bis zur Entscheidung durch den Gemeinderat (§ 11 Abs. 1) vom Bevollmächtigten zurückgezogen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40010595","since":"1988-10-12"} -->
+<!-- {"label":"§ 10","id":"LBG12006109","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Antragslisten
-§ 10. (1) Die Antragsteller (§ 8 Abs. 3 lit. b und c) haben in die Antragslisten ihre eigenhändige Unterschrift und ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres ordentlichen Wohnsitzes in leserlicher Schrift einzutragen.
+**§ 10**
+**Antragslisten**
+(1) Die Antragsteller (§ 8 Abs. 3 lit. b und c) haben in die Antragslisten ihre eigenhändige Unterschrift und ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres Wohnsitzes im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl Nr. 54, in der jeweils geltenden Fassung, in leserlicher Schrift einzutragen.
 (2) Die Antragslisten sind fortlaufend zu numerieren. Sie haben vor der ersten Eintragung zu enthalten:
 - a) den als Frage formulierten Gegenstand der Volksbefragung,
 - b) die Erklärung, daß über den Gegenstand die Durchführung einer Volksbefragung verlangt wird,
 - c) eine Begründung.
 Auf den weiteren angeschlossenen Blättern genügt der Hinweis auf den Gegenstand der Volksbefragung.
 (3) Jeder Antragsteller darf sich nur einmal in die Antragslisten eintragen. Mehrfacheintragungen gelten als eine Eintragung.
-(4) Die Antragsteller müssen am Tag der Einbringung des Antrages (§ 9 Abs. 1) das 19. Lebensjahr vollendet haben und dürfen nicht vom Wahlrecht zum Gemeinderat ausgeschlossen sein.
+(4) Die Antragsteller müssen am Tag der Einbringung des Antrages (§ 9 Abs. 1) das 18. Lebensjahr vollendet haben und dürfen nicht vom Wahlrecht zum Gemeinderat ausgeschlossen sein.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12003195","since":"1988-10-12"} -->
@@ -136,13 +139,27 @@ Auf den weiteren angeschlossenen Blättern genügt der Hinweis auf den Gegenstan
 (5) Wenn infolge festgestellter Ungültigkeit von Eintragungen in den Antragslisten die erforderliche Anzahl von Antragstellern nicht erreicht wird, hat der Gemeinderat den Bevollmächtigten hievon nachweislich zu verständigen. Der Bevollmächtigte kann innerhalb von zwei Wochen nach der Verständigung ergänzende Antragslisten (§ 10) vorlegen.
 (6) Die Entscheidung des Gemeinderates ist dem Bevollmächtigten unverzüglich nachweislich zuzustellen. Überdies ist die Entscheidung durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
 
-## § 12
-<!-- {"label":"§ 12","id":"LBG40010596","since":"1988-10-12"} -->
+## § 11a
+<!-- {"label":"§ 11a","id":"LBG12007437","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-3. Abschnitt
-Vorbereitung der Volksbefragung
-Anordnung
-§ 12. (1) Der Gemeinderat hat innerhalb von vier Wochen durch Verordnung eine Volksbefragung anzuordnen, wenn er die Durchführung einer Volksbefragung verlangt oder wenn er dem Antrag auf Durchführung einer Volksbefragung gemäß § 11 Abs. 2 stattgegeben hat.
+**§ 11a**
+**Antrag des Bürgermeisters, Entscheidung über den Antrag**
+(1) Der Antrag des Bürgermeisters auf Durchführung einer Volksbefragung ist an den Gemeinderat zu richten und beim Gemeindeamt (Magistrat) einzubringen. Der Antrag hat die in § 9 Abs. 2 lit. a bis d angeführten Angaben und die eigenhändige Unterschrift des Bürgermeisters zu enthalten.
+(2) Der Gemeinderat hat über den Antrag des Bürgermeisters innerhalb von vier Wochen, im Falle des Abs. 5 innerhalb von acht Wochen, nach Einlangen des Antrages beim Gemeindeamt (Magistrat) mit Bescheid zu entscheiden. Während der Beratung und Beschlußfassung hat der Vizebürgermeister den Vorsitz zu führen.
+(3) Dem Antrag ist stattzugeben, wenn die nach Abs. 1 sowie nach den §§ 1 Abs. 2 und 8 Abs. 1 geforderten Voraussetzungen erfüllt sind.
+(4) Liegen die Voraussetzungen nach Abs. 3 nicht vor und ist der Bürgermeister auch einem Verbesserungsauftrag (Abs. 5) nicht fristgerecht nachgekommen, ist der Antrag abzuweisen.
+(5) Bei Vorliegen von verbesserungsfähigen Mängeln (§ 9 Abs. 2 lit. c und d sowie das Fehlen der Unterschrift) hat der Gemeinderat dem Bürgermeister die Verbesserung innerhalb einer Frist von zwei Wochen aufzutragen.
+(6) Die Entscheidung des Gemeinderates ist dem Bürgermeister unverzüglich nachweislich zuzustellen. Überdies ist die Entscheidung durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
+(7) Der Antrag auf Durchführung einer Volksbefragung kann bis zur Entscheidung durch den Gemeinderat (Abs. 2) vom Bürgermeister zurückgezogen werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG12006110","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+
+**3. Abschnitt**
+**Vorbereitung der Volksbefragung**
+**§ 12**
+**Anordnung**
+(1) Der Gemeinderat hat innerhalb von vier Wochen durch Verordnung eine Volksbefragung anzuordnen, wenn er die Durchführung einer Volksbefragung verlangt oder wenn er dem Antrag auf Durchführung einer Volksbefragung gemäß § 11 Abs. 2 oder § 11a Abs. 3 stattgegeben hat.
 (2) Die Verordnung hat zu enthalten:
 - a) den Tag der Abstimmung, der ein Sonntag oder ein gesetzlicher Feiertag innerhalb von drei Monaten nach Kundmachung der Verordnung (Abs. 3) sein muß,
 - b) die Frage einschließlich allfälliger Entscheidungsmöglichkeiten,
@@ -159,17 +176,19 @@ Anordnung
 Die Verordnung über die Anordnung der Volksbefragung und eine Information über den Zweck und die Wirkung der Volksbefragung sind in den letzten vier Wochen vor dem Tag der Abstimmung im Gemeindeamt (Magistrat) während der Amtsstunden zur öffentlichen Einsichtnahme aufzulegen. Überdies müssen die Verordnung und die Informationen am Tag der Abstimmung in jedem Abstimmungslokal aufliegen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40010597","since":"1988-10-12"} -->
+<!-- {"label":"§ 14","id":"LBG12006111","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Stimmberechtigung
-§ 14. (1) Stimmberechtigt sind alle Gemeindemitglieder, die am Stichtag (§ 12 Abs. 2 lit. d) das Wahlrecht zum Gemeinderat besitzen. Bei einer Volksbefragung für einen Teil der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) muß der Stimmberechtigte im betreffenden Teil der Gemeinde seinen ordentlichen Wohnsitz haben.
+**§ 14**
+**Stimmberechtigung**
+(1) Stimmberechtigt sind alle Gemeindemitglieder, die am Stichtag (§ 12 Abs. 2 lit. d) das Wahlrecht zum Gemeinderat besitzen. Bei einer Volksbefragung für einen Teil der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) muß der Stimmberechtigte im betreffenden Teil der Gemeinde seinen Wohnsitz im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, haben.
 (2) Jeder Stimmberechtigte hat eine Stimme.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40010598","since":"1988-10-12"} -->
+<!-- {"label":"§ 15","id":"LBG12006112","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Stimmlisten
-§ 15. (1) Nach Anordnung der Volksbefragung haben die Gemeinden zur Erfassung der Stimmberechtigten des Abstimmungsgebietes Stimmlisten anzulegen, die auf Grund der Wählerevidenz zu erstellen sind. in die Stimmlisten sind außer den bereits in der Wählerevidenz eingetragenen Wahlberechtigten auch noch alle österreichischen Staatsbürger aufzunehmen, die am Stichtag (§ 12 Abs. 2 lit. d) das 19. Lebensjahr vollendet haben und nicht vom Wahlrecht ausgeschlossen sind.
+**§ 15**
+**Stimmlisten**
+(1) Nach Anordnung der Volksbefragung haben die Gemeinden zur Erfassung der Stimmberechtigten des Abstimmungsgebietes Stimmlisten anzulegen, die aufgrund der Gemeinde-Wählerevidenz (§ 3 des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung) zu erstellen sind.
 (2) Die Stimmlisten sind nach Ortschaften, Ortsverwaltungsteilen, Straßen- und Hausnummern, wenn aber eine Gemeinde in Abstimmungssprengel eingeteilt ist, auch nach Abstimmungssprengeln anzulegen.
 (3) Jeder Stimmberechtigte darf nur einmal in den Stimmlisten eingetragen sein.
 
@@ -183,13 +202,14 @@ Stimmlisten
 (3) Vom ersten Tag der Auflegung an dürfen Änderungen in den Stimmlisten nur mehr auf Grund des Einspruchsverfahrens vorgenommen werden. Ausgenommen hievon ist die Behebung von Formgebrechen, wie Schreibfehlern und dergleichen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40010599","since":"1988-10-12"} -->
+<!-- {"label":"§ 17","id":"LBG12006113","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Einsprüche gegen die Stimmlisten
-§ 17. (1) Innerhalb der Einsichtsfrist (§ 16 Abs. 1) kann jeder Staatsbürger, der entweder in den Stimmlisten eingetragen ist oder für sich das Stimmrecht im Abstimmungsgebiet in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen die Stimmlisten wegen Aufnahme vermeintlich Nichtstimmberechtigter oder wegen Nichtaufnahme vermeintlich Stimmberechtigter mündlich, schriftlich, telegrafisch oder fernschriftlich Einspruch erheben.
-(2) Einsprüche gegen die Stimmlisten sind, falls sie schriftlich, telegrafisch oder fernschriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Einsprüche müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist erhoben werden oder einlangen.
+**§ 17**
+**Einsprüche gegen die Stimmlisten**
+(1) Innerhalb der Einsichtsfrist (§ 16 Abs. 1) kann jeder österreichische Staatsbürger und jeder Angehörige eines anderen Mitgliedsstaates der Europäischen Union, der entweder in den Stimmlisten eingetragen ist oder für sich das Stimmrecht im Abstimmungsgebiet in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen die Stimmlisten wegen Aufnahme vermeintlich Nichtstimmberechtigter oder wegen Nichtaufnahme vermeintlich Stimmberechtigter mündlich oder schriftlich Einspruch erheben.
+(2) Einsprüche gegen die Stimmlisten sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Einsprüche müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist erhoben werden oder einlangen.
 (3) Hat der Einspruch das Aufnahmebegehren eines vermeintlich Stimmberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege anzuschließen. Wird im Einspruch die Streichung eines vermeintlich Nichtstimmberechtigten begehrt, ist der Grund hiefür anzugeben.
-(4) Die Gemeindewahlbehörde (Stadtwahlbehörde) hat die Personen, gegen deren Aufnahme in die Stimmlisten Einspruch erhoben wurde, hievon spätestens am Tage nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich, schriftlich, telegrafisch oder fernschriftlich Einwendungen an die Gemeindewahlbehörde (Stadtwahlbehörde) zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen drei Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) eingebracht oder vorgebracht werden. Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis.
+(4) Die Gemeindewahlbehörde (Stadtwahlbehörde) hat die Personen, gegen deren Aufnahme in die Stimmlisten Einspruch erhoben wurde, hievon spätestens am Tage nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde (Stadtwahlbehörde) zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen drei Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) eingebracht oder vorgebracht werden. Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12003198","since":"1988-10-12"} -->
@@ -438,14 +458,15 @@ ausgegebenen amtlichen Stimmzettel,
 (5) Die Niederschrift und die Abstimmungsakten der Sprengelwahlbehörden bilden den Abstimmungsakt der Gemeindewahlbehörde (Stadtwahlbehörde).
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40010600","since":"1988-10-12"} -->
+<!-- {"label":"§ 38","id":"LBG12006114","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-8. Abschnitt
-Gemeinsame Bestimmungen für das Abstimmungs- und Ermittlungsverfahren
-Vertrauenspersonen
-§ 38. (1) Die zustellungsbevollmächtigten Vertreter der im Gemeinderat vertretenen Wahlparteien und der Bevollmächtigte (§ 9 Abs. 2 lit. e) haben das Recht, zur Abstimmungshandlung und zum Ermittlungsverfahren der Wahlbehörden je eine Vertrauensperson zu entsenden.
+**8. Abschnitt**
+**Gemeinsame Bestimmungen für das Abstimmungs- und Ermittlungsverfahren**
+**§ 38**
+**Vertrauenspersonen**
+(1) Die zustellungsbevollmächtigten Vertreter der im Gemeinderat vertretenen Wahlparteien, der Bürgermeister im Falle eines von ihm gestellten Antrages und der Bevollmächtigte (§ 9 Abs. 2 lit. e) haben das Recht, zur Abstimmungshandlung und zum Ermittlungsverfahren der Wahlbehörden je eine Vertrauensperson zu entsenden.
 (2) Die Vertrauenspersonen sind berechtigt, während der Abstimmungszeit im Abstimmungslokal sowie bei den Sitzungen der Wahlbehörden im Rahmen des Ermittlungsverfahrens anwesend zu sein. Ein Einfluß auf das Verfahren steht ihnen nicht zu.
-(3) Die Vertrauenspersonen haben sich mit einer von den zustellungsbevollmächtigten Vertretern der Wahlparteien oder vom Bevollmächtigten ausgestellten Bescheinigung auszuweisen.
+(3) Die Vertrauenspersonen haben sich mit einer von den zustellungsbevollmächtigten Vertretern der Wahlparteien, vom Bürgermeister oder vom Bevollmächtigten ausgestellten Bescheinigung auszuweisen.
 (4) Die Abs. 1 bis 3 sind sinngemäß auf die Sonderwahlbehörden anzuwenden.
 
 ## § 39
@@ -467,20 +488,23 @@ Vertrauenspersonen
 Die Gemeindewahlbehörde (Stadtwahlbehörde) hat das Gesamtergebnis der Abstimmung im Abstimmungsgebiet unverzüglich durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40010601","since":"1988-10-12"} -->
+<!-- {"label":"§ 41","id":"LBG12006115","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Anfechtung
-§ 41. (1) Gegen das Abstimmungsergebnis kann sowohl wegen behaupteter Unrichtigkeit der ziffernmäßigen Ermittlung des Ergebnisses als auch wegen angeblich gesetzwidriger Vorgänge im Abstimmungsverfahren, die auf das Abstimmungsergebnis von Einfluß sein konnten, Einspruch erhoben werden.
+**§ 41**
+**Anfechtung**
+(1) Gegen das Abstimmungsergebnis kann sowohl wegen behaupteter Unrichtigkeit der ziffernmäßigen Ermittlung des Ergebnisses als auch wegen angeblich gesetzwidriger Vorgänge im Abstimmungsverfahren, die auf das Abstimmungsergebnis von Einfluß sein konnten, Einspruch erhoben werden.
 (2) Zur Erhebung des Einspruches sind berechtigt:
 - a) die zustellungsbevollmächtigten Vertreter der im Gemeinderat vertretenen Wahlparteien,
 - b) der Bevollmächtigte (§ 9 Abs. 2 lit. e).
+- c) der Bürgermeister im Falle eines von ihm gestellten Antrages.
 (3) Der Einspruch ist an den Gemeinderat zu richten, beim Gemeindeamt (Magistrat) innerhalb von zwei Wochen nach Kundmachung des Abstimmungsergebnisses (Anschlag an der Amtstafel) einzubringen und hat eine Begründung zu enthalten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40010602","since":"1988-10-12"} -->
+<!-- {"label":"§ 42","id":"LBG12006126","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Entscheidung über den Einspruch
-§ 42. (1) Über den Einspruch hat der Gemeinderat binnen drei Monaten mit Bescheid zu entscheiden.
+**§ 42**
+**Entscheidung über den Einspruch**
+(1) Über den Einspruch hat der Gemeinderat binnen drei Monaten mit Bescheid zu entscheiden. Wird ein Einspruch vom Bürgermeister erhoben (§ 41 Abs. 2 lit. c), hat der Vizebürgermeister den Vorsitz zu führen.
 (2) Stellt der Gemeinderat eine Unrichtigkeit in der ziffernmäßigen Ermittlung des Abstimmungsergebnisses fest, hat er das Abstimmungsergebnis richtigzustellen.
 (3) Stellt der Gemeinderat eine Rechtswidrigkeit des Verfahrens fest, hat er das Abstimmungs- und Ermittlungsverfahren insoweit aufzuheben, als die Rechtswidrigkeit auf das Abstimmungsergebnis von Einfluß sein konnte, und auszusprechen, welche Teile des Verfahrens zu wiederholen sind.
 (4) Die Entscheidung ist dem Einspruchswerber nachweislich zuzustellen, durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
@@ -526,17 +550,19 @@ bevollmächtigten Stellvertreters, unter Angabe des Familien- und Vornamens, des
 (4) Die Bürgerinitiative kann vom Antragsteller bis zur Vorlage an das zuständige Gemeindeorgan (§ 48 Abs. 4) zurückgezogen werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40010603","since":"1988-10-12"} -->
+<!-- {"label":"§ 46","id":"LBG12006116","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Unterstützungsberechtigung, Stichtag
-§ 46. (1) Zur Unterstützung einer Bürgerinitiative sind alle Gemeindemitglieder berechtigt, die am Stichtag das 19. Lebensjahr vollendet haben und nicht vom Wahlrecht zum Gemeindrat ausgeschlossen sind. Bei einer Bürgerinitiative für einen Teil der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) muß das die Bürgerinitiative unterstützende Gemeindemitglied im betreffenden Teil der Gemeinde seinen ordentlichen Wohnsitz haben.
+**§ 46**
+**Unterstützungsberechtigung, Stichtag**
+(1) Zur Unterstützung einer Bürgerinitiative sind alle Gemeindemitglieder berechtigt, die am Stichtag das 18. Lebensjahr vollendet haben und nicht vom Wahlrecht zum Gemeinderat ausgeschlossen sind. Bei einer Bürgerinitiative für einen Teil der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) muß das die Bürgerinitiative unterstützende Gemeindemitglied im betreffenden Teil der Gemeinde seinen Wohnsitz im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, haben.
 (2) Als Stichtag gilt der Tag der Einbringung der Bürgerinitiative beim Gemeindeamt (Magistrat).
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40010604","since":"1988-10-12"} -->
+<!-- {"label":"§ 47","id":"LBG12006117","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Unterstützungslisten
-§ 47. (1) Gemeindemitglieder, die die Bürgerinitiative unterstützen, haben ihre eigenhändige Unterschrift und ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres ordentlichen Wohnsitzes in Unterstützungslisten einzutragen.
+**§ 47**
+**Unterstützungslisten**
+(1) Gemeindemitglieder, die die Bürgerinitiative unterstützen, haben ihre eigenhändige Unterschrift und ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres Wohnsitzes im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, in Unterstützungslisten einzutragen.
 (2) Die Unterstützungslisten sind fortlaufend zu numerieren. Sie haben vor der ersten Eintragung zu enthalten:
 - a) den vollen Wortlaut der Bürgerinitiative (§ 45 Abs. 2),
 - b) die Erklärung, daß die Unterzeichner durch ihre Eintragung die Bürgerinitiative unterstützen.
@@ -568,28 +594,29 @@ unterstützt wird.
 (2) Die Entscheidung des zuständigen Gemeindeorgans ist vom Bürgermeister durch Anschlag an der Amtstafel kundzumachen und dem Antragsteller nachweislich zuzustellen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40010605","since":"1988-10-12"} -->
+<!-- {"label":"§ 50","id":"LBG12006118","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-V. Hauptstück
-Volksabstimmung
-1. Abschnitt
-Allgemeine Bestimmungen
-Durchführung
-§ 50. (1) Das Recht der Volksabstimmung ist das Recht der Gemeindemitglieder zu entscheiden, ob ein Beschluß des Gemeinderates in den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Geltung erlangen soll.
+**V. Hauptstück**
+**Volksabstimmung**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**§ 50**
+**Durchführung**
+(1) Das Recht der Volksabstimmung ist das Recht der Gemeindemitglieder zu entscheiden, ob ein Beschluß des Gemeinderates in den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Geltung erlangen soll.
 (2) Eine Volksabstimmung ist durchzuführen, wenn sie
 - a) anläßlich der Beschlußfassung vom Gemeinderat oder
-- b) von mindestens 25 vH der zum Gemeinderat Wahlberechtigten
-schriftlich
+- b) vom Bürgermeister oder von mindestens 25 vH der zum Gemeinderat Wahlberechtigten schriftlich
 verlangt wird.
 (3) Alle Beschlüsse des Gemeinderates, die Gegenstand einer Volksabstimmung sein können, sind unverzüglich nach Beschlußfassung durch Anschlag an der Amtstafel kundzumachen. Solche Beschlüsse erlangen, wenn keine Anzeige gemäß § 51 Abs. 1 eingebracht wird, frühestens nach Ablauf einer Woche nach Kundmachung Geltung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40010606","since":"1988-10-12"} -->
+<!-- {"label":"§ 51","id":"LBG12006119","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-2. Abschnitt
-Volksabstimmung auf Grund eines Antrages
-Anzeige über die Einbringung eines Antrages
-§ 51. (1) Die Einbringung eines Antrages auf Durchführung einer Volksabstimmung (§ 52) ist von mindestens fünf v.H. der zum Gemeinderat Wahlberechtigten innerhalb einer Woche nach Kundmachung des Gemeinderatsbeschlusses (§ 50 Abs. 3) dem Gemeinderat anzuzeigen. Die Anzeige ist beim Gemeindeamt (Magistrat) einzubringen.
+**2. Abschnitt**
+**Volksabstimmung auf Grund eines Antrages**
+**§ 51**
+**Anzeige von Gemeindemitgliedern über die Einbringung eines Antrages**
+(1) Die Einbringung eines Antrages auf Durchführung einer Volksabstimmung (§ 52) ist von mindestens fünf v.H. der zum Gemeinderat Wahlberechtigten innerhalb einer Woche nach Kundmachung des Gemeinderatsbeschlusses (§ 50 Abs. 3) dem Gemeinderat anzuzeigen. Die Anzeige ist beim Gemeindeamt (Magistrat) einzubringen.
 (2) Die Anzeige hat zu enthalten:
 - a) die Bezeichnung und das Datum des Gemeinderatsbeschlusses, über den ein Antrag auf Durchführung einer Volksabstimmung eingebracht wird,
 - b) die Namhaftmachung eines Antragsberechtigten als Bevollmächtigten und eines weiteren als sein Stellvertreter, unter Angabe des Familien- und Vornamens, des Geburtsdatums und der Wohnadresse,
@@ -599,36 +626,38 @@ Anzeige über die Einbringung eines Antrages
 (5) Liegen die Voraussetzungen nach Abs. 4 nicht vor, gilt die Anzeige als nicht eingebracht. Der Bevollmächtigte (Abs. 2 lit. b) ist hievon unverzüglich nachweislich in Kenntnis zu setzen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40010607","since":"1988-10-12"} -->
+<!-- {"label":"§ 52","id":"LBG12006120","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Antrag auf Durchführung einer Volksabstimmung
-§ 52. (1) Der Antrag auf Durchführung einer Volksabstimmung ist an den Gemeinderat zu richten und innerhalb von zwei Monaten nach Kundmachung des Gemeinderatsbeschlusses (§ 50 Abs. 3) beim Gemeindeamt (Magistrat) einzubringen.
+**§ 52**
+**Antrag von Gemeindemitgliedern auf Durchführung einer Volksabstimmung**
+(1) Der Antrag auf Durchführung einer Volksabstimmung ist an den Gemeinderat zu richten und innerhalb von zwei Monaten nach Kundmachung des Gemeinderatsbeschlusses (§ 50 Abs. 3) beim Gemeindeamt (Magistrat) einzubringen.
 (2) Der Antrag hat zu enthalten:
 - a) die Bezeichnung und das Datum des Gemeinderatsbeschlusses,
 - b) das ausdrückliche Verlangen auf Durchführung einer Volksabstimmung,
 - c) eine Begründung,
-- d) die Bezeichnung des Bevollmächtigten und seines Stellvertreters
-(§ 51 Abs. 2 lit. b),
+- d) die Bezeichnung des Bevollmächtigten und seines Stellvertreters (§ 51 Abs. 2 lit. b),
 - e) die eigenhändige Unterschrift des Bevollmächtigten und seines Stellvertreters.
 (3) Der Antrag auf Durchführung einer Volksabstimmung kann bis zur Entscheidung durch den Gemeinderat (§ 54 Abs. 1) vom Bevollmächtigten zurückgezogen werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40010608","since":"1988-10-12"} -->
+<!-- {"label":"§ 53","id":"LBG12006121","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Antragslisten
-§ 53. (1) Die Antragsteller (§ 50 Abs. 2 lit. b) haben in die Antragslisten ihre eigenhändige Unterschrift und ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres ordentlichen Wohnsitzes in leserlicher Schrift einzutragen.
+**§ 53**
+**Antragslisten**
+(1) Die zum Gemeinderat wahlberechtigten Antragsteller (§ 50 Abs. 2 lit. b) haben in die Antragslisten ihre eigenhändige Unterschrift und ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres Wohnsitzes im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, in leserlicher Schrift einzutragen.
 (2) Die Antragslisten sind fortlaufend zu numerieren und haben auf jedem Blatt zu enthalten:
 - a) die Bezeichnung und das Datum des Gemeinderatsbeschlusses,
 - b) die Erklärung, daß über den Gemeinderatsbeschluß die Durchführung einer Volksabstimmung verlangt wird.
 (3) Jeder Antragsteller darf sich nur einmal in die Antragslisten eintragen. Mehrfacheintragungen gelten als eine Eintragung.
-(4) Die Antragsteller müssen am Tag der Einbringung der Anzeige über die Einbringung eines Antrages auf Durchführung einer Volksabstimmung (§ 51 Abs. 1) das 19. Lebensjahr vollendet haben und dürfen nicht vom Wahlrecht zum Gemeinderat ausgeschlossen sein.
+(4) Die Antragsteller müssen am Tag der Einbringung der Anzeige über die Einbringung eines Antrages auf Durchführung einer Volksabstimmung (§ 51 Abs. 1) das 18. Lebensjahr vollendet haben und dürfen nicht vom Wahlrecht zum Gemeinderat ausgeschlossen sein.
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG40010609","since":"1988-10-12"} -->
+<!-- {"label":"§ 54","id":"LBG12006122","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Entscheidung über den Antrag
-§ 54. (1) Der Gemeinderat hat über den Antrag auf Durchführung einer Volksabstimmung innerhalb von vier Wochen, in den Fällen der Abs. 5 und 6 innerhalb von acht Wochen, nach Einlangen des Antrages beim Gemeindeamt (Magistrat) mit Bescheid zu entscheiden.
-(2) Werden unabhängig voneinander mehrere Anträge auf Durchführung einer Volksabstimmung über denselben Gemeinderatsbeschluß gestellt, sind die gültigen Eintragungen sämtlicher Anträge zusammenzuzählen. In diesem Fall kommte jedem Antragsberechtigten, welcher in den einzelnen Anträgen als Bevollmächtigter namhaft gemacht wurde, die Rechtsstellung eines Bevollmächtigten zu.
+**§ 54**
+**Entscheidung über den Antrag**
+(1) Der Gemeinderat hat über den Antrag auf Durchführung einer Volksabstimmung innerhalb von vier Wochen, in den Fällen der Abs. 5 und 6 innerhalb von acht Wochen, nach Einlangen des Antrages beim Gemeindeamt (Magistrat) mit Bescheid zu entscheiden.
+(2) Werden unabhängig voneinander mehrere Anträge auf Durchführung einer Volksabstimmung über denselben Gemeinderatsbeschluß gestellt, sind die gültigen Eintragungen sämtlicher Anträge zusammenzuzählen, wenn die in den einzelnen Anträgen als Bevollmächtigte namhaft gemachten Antragsberechtigten zustimmen und diese einen Gesamtbevollmächtigten und Stellvertreter namhaft machen. Trifft dies nicht zu, hat der Gemeinderat über jeden Antrag gesondert gemäß Abs. 1 zu entscheiden.
 (3) Dem Antrag ist stattzugeben, wenn die nach den §§ 1 Abs. 2, 50 Abs. 1 und 2 lit. b, 51 Abs. 4, 52 und 53 geforderten Voraussetzungen erfüllt sind.
 (4) Liegen die Voraussetzungen nach Abs. 3 nicht vor und wurde auch einem Verbesserungsauftrag (Abs. 5) und der Vorlage ergänzender Antragslisten (Abs. 6) nicht fristgerecht nachgekommen, ist der Antrag abzuweisen.
 (5) Bei Vorliegen von verbesserungsfähigen Mängeln (§ 52 Abs. 2 lit. a, c bis e) hat der Gemeinderat dem Bevollmächtigten die Verbesserung innerhalb einer Frist von zwei Wochen aufzutragen.
@@ -636,18 +665,33 @@ Entscheidung über den Antrag
 (7) Die Entscheidung des Gemeinderates ist dem Bevollmächtigten unverzüglich nachweislich zuzustellen. Überdies ist die Entscheidung durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
 (8) Der Gemeinderatsbeschluß, über den die Durchführung einer Volksabstimmung verlangt wird, erlangt im Falle des Abs. 4 nach Ablauf des Tages der Kundmachung der Entscheidung (Abs. 7) Geltung.
 
-## § 55
-<!-- {"label":"§ 55","id":"LBG40010610","since":"1988-10-12"} -->
+## § 54a
+<!-- {"label":"§ 54a","id":"LBG12007436","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-3. Abschnitt
-Vorbereitungs-, Abstimmungs- und Ermittlungsverfahren
-Anordnung
-§ 55. (1) Der Gemeindrat hat innerhalb von vier Wochen durch Verordnung eine Volksabstimmung anzuordnen, wenn er die Durchführung einer Volksabstimmung verlangt oder wenn er dem Antrag auf Durchführung einer Volksabstimmung gemäß § 54 Abs. 3 stattgegeben hat.
+**§ 54a**
+**Antrag des Bürgermeisters auf Durchführung einer Volksabstimmung, Entscheidung über den Antrag**
+(1) Der Antrag des Bürgermeisters auf Durchführung einer Volksabstimmung ist an den Gemeinderat zu richten und innerhalb einer Woche nach Kundmachung des Gemeinderatsbeschlusses (§ 50 Abs. 3) beim Gemeindeamt (Magistrat) einzubringen. Der Antrag hat die in § 52 Abs. 2 lit. a bis c angeführten Angaben und die eigenhändige Unterschrift des Bürgermeisters zu enthalten.
+(2) Liegen die Voraussetzungen nach Abs. 1 sowie den §§ 1 Abs. 2 und 50 Abs. 1 vor, erlangt der betreffende Gemeinderatsbeschluß vorerst keine Geltung.
+(3) Der Gemeinderat hat über den Antrag des Bürgermeisters innerhalb von vier Wochen, im Falle des Abs. 6 innerhalb von acht Wochen, nach Einlangen des Antrages beim Gemeindeamt (Magistrat) mit Bescheid zu entscheiden. Während der Beratung und Beschlußfassung hat der Vizebürgermeister den Vorsitz zu führen.
+(4) Dem Antrag ist stattzugeben, wenn die nach Abs. 1 sowie nach den §§ 1 Abs. 2 und 50 Abs. 1 geforderten Voraussetzungen erfüllt sind.
+(5) Liegen die Voraussetzungen nach Abs. 4 nicht vor und ist der Bürgermeister auch einem Verbesserungsauftrag (Abs. 6) nicht fristgerecht nachgekommen, ist der Antrag abzuweisen.
+(6) Bei Vorliegen von verbesserungsfähigen Mängeln (§ 52 Abs. 2 lit. a und c sowie das Fehlen der Unterschrift) hat der Gemeinderat dem Bürgermeister die Verbesserung innerhalb einer Frist von zwei Wochen aufzutragen.
+(7) Die Entscheidung des Gemeinderates ist dem Bürgermeister unverzüglich nachweislich zuzustellen. Überdies ist die Entscheidung durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
+(8) Der Gemeinderatsbeschluß, über den die Durchführung einer Volksabstimmung verlangt wird, erlangt im Falle des Abs. 5 nach Ablauf des Tages der Kundmachung der Entscheidung (Abs. 7) Geltung.
+(9) Der Antrag auf Durchführung einer Volksabstimmung kann bis zur Entscheidung des Gemeinderates (Abs. 3) vom Bürgermeister zurückgezogen werden.
+
+## § 55
+<!-- {"label":"§ 55","id":"LBG12006123","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+
+**3. Abschnitt**
+**Vorbereitungs-, Abstimmungs- und Ermittlungsverfahren**
+**§ 55**
+**Anordnung**
+(1) Der Gemeindrat hat innerhalb von vier Wochen durch Verordnung eine Volksabstimmung anzuordnen, wenn er die Durchführung einer Volksabstimmung verlangt oder wenn er dem Antrag auf Durchführung einer Volksabstimmung gemäß § 54 Abs. 3 oder § 54a Abs. 4 stattgegeben hat.
 (2) Die Verordnung hat zu enthalten:
 - a) den Tag der Abstimmung, der ein Sonntag oder ein gesetzlicher Feiertag innerhalb von drei Monaten nach Kundmachung der Verordnung (Abs. 3) sein muß,
 - b) den vollen Wortlaut des Gemeinderatsbeschlusses,
-- c) die Frage, ob der Beschluß des Gemeinderates Geltung erlangen
-soll,
+- c) die Frage, ob der Beschluß des Gemeinderates Geltung erlangen soll,
 - d) den Stichtag, der jedoch nicht vor dem Tag der Anordnung der Abstimmung liegen darf.
 (3) Die Verordnung ist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
 (4) Die Durchführung mehrerer Volksabstimmungen an einem Tag ist zulässig. Als Tag der Abstimmung darf kein Tag festgesetzt werden, an dem eine Wahl zu einem allgemeinen Vertretungskörper oder die Wahl des Bundespräsidenten stattfindet.
@@ -667,12 +711,11 @@ Stimmberechtigung
 (2) Jeder Stimmberechtigte hat eine Stimme.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40010611","since":"1988-10-12"} -->
+<!-- {"label":"§ 58","id":"LBG12006124","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Stimmlisten, Abstimmungsverfahren
-§ 58. Für die Anlegung und Auflegung der Stimmlisten, die Einsprüche, die Entscheidung über Einsprüche, die Richtigstellung und den Abschluß der Stimmlisten, die Ausübung des Stimmrechtes und das Abstimmungsverfahren gelten die §§ 15 bis 31 sinngemäß mit der Maßgabe, daß
-- a) im § 15 Abs. 1 an die Stelle des Klammerausdruckes "§ 12 Abs. 2 lit. d" der Klammerausdruck "§ 55 Abs. 2 lit.d" tritt,
-- b) im § 16 Abs. 1 anstelle des Zitates "§ 12 Abs. 3" die Zitierung "§ 55 Abs. 3" tritt.
+**§ 58**
+**Stimmlisten, Abstimmungsverfahren**
+Für die Anlegung und Auflegung der Stimmlisten, die Einsprüche, die Entscheidung über Einsprüche, die Richtigstellung und den Abschluß der Stimmlisten, die Ausübung des Stimmrechtes und das Abstimmungsverfahren gelten die §§ 15 bis 31 sinngemäß mit der Maßgabe, daß im § 16 Abs. 1 anstelle des Zitates “§ 12 Abs. 3” das Zitat “§ 55 Abs. 3” tritt.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG12003227","since":"1988-10-12"} -->
@@ -697,10 +740,11 @@ Für die Gültigkeit und Ungültigkeit des Stimmzettels, das Ermittlungsverfahre
 - b) in den §§ 38 Abs. 1 und 41 Abs. 2 lit. b an die Stelle des Klammerausdruckes „§ 9 Abs. 2 lit. e“ jeweils der Klammerausdruck „§ 52 Abs. 2 lit. d“ tritt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40010612","since":"1988-10-12"} -->
+<!-- {"label":"§ 61","id":"LBG12006125","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
 
-Wirkung der Volksabstimmung
-§ 61. (1) Ist das Verfahren abgeschlossen und haben an der Volksabstimmung mindestens 50 vH der zum Gemeinderat Wahlberechtigten teilgenommen und lautet mehr als die Hälfte der abgegebenen gültigen Stimmen auf "Nein", wird der der Volksabstimmung unterzogene Beschluß des Gemeinderates nicht wirksam.
+**§ 61**
+**Wirkung der Volksabstimmung**
+(1) Ist das Verfahren abgeschlossen und haben an der Volksabstimmung mindestens 40 vH der zum Gemeinderat Wahlberechtigten teilgenommen und lautet mehr als die Häflte der abgegebenen gültigen Stimmen auf “Nein”, wird der der Volksabstimmung unterzogene Beschluß des Gemeinderates nicht wirksam
 (2) Liegt nach Abschluß des Verfahrens ein Abstimmungsergebnis gemäß Abs. 1 nicht vor, erlangt der der Volksabstimmung unterzogene Beschluß des Gemeinderates frühestens
 - a) nach Ablauf des letzten Tages der Einspruchsfrist (§ 41 Abs. 3), wenn kein Einspruch eingebracht wurde,
 - b) wenn ein Einspruch eingebracht und § 42 Abs. 3 nicht angewendet wurde, nach Ablauf des Tages der Kundmachung der Entscheidung gemäß § 42 Abs. 4
