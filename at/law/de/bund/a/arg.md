@@ -287,16 +287,16 @@ kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feier
 (3) In Betrieben (Anstalten) von Gebietskörperschaften und sonstigen juristischen Personen des öffentlichen Rechts können dienstrechtliche Vorschriften, die den wesentlichen Inhalt des Arbeitsverhältnisses zwingend festlegen, Regelungen im Sinne der Abs.1 und 2 treffen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12100009","since":"1984-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR12117227","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
-**Sonderbestimmungen für bestimmte Arbeitnehmer in öffentlichen**
-**Apotheken und Anstaltsapotheken**
-§ 21. (1) Für angestellte Apothekenleiter und pharmazeutische Fachkräfte in öffentlichen Apotheken oder Anstaltsapotheken kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden.
+**Sonderbestimmungen für bestimmte Arbeitnehmer in öffentlichen Apotheken und Anstaltsapotheken**
+§ 21. (1) Für angestellte Apothekenleiter und andere vertretungsberechtigte Apotheker in öffentlichen Apotheken oder Anstaltsapotheken kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden.
 (2)
 - 1. Die wöchentliche Ruhezeit darf in einzelnen Wochen 36 Stunden unterschreiten oder ganz unterbleiben, wenn in einem kollektivvertraglich festgelegten Zeitraum eine durchschnittliche Ruhezeit von 36 Stunden erreicht wird. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
 - 2. Die Lage der Ersatzruhe kann abweichend von § 6 festgelegt werden.
 - 3. In Ausnahmefällen kann zur Aufrechterhaltung der Arzneimittelversorgung eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
-(3) In Betrieben von Gebietskörperschaften können dienstrechtliche Vorschriften, welche den wesentlichen Inhalt des Arbeitsverhältnisses zwingend regeln, Regelungen im Sinne der Abs. 1 und 2 treffen.
+(3) Bei Arbeitsleistungen in Apotheken, die ununterbrochenen Bereitschaftsdienst in Ruferreichbarkeit gemäß § 8 Abs. 3 des Apothekengesetzes, RGBl. Nr. 5/1907 versehen, darf Ruferreichbakreit nur während zwei wöchentlichen Ruhezeiten pro Monat vereinbart werden. Der Kollektivvertrag kann zulassen, daß Ruferreichbarkeit innerhalb eines Zeitraumes von drei Monaten während sechs wöchentlichen Ruhezeiten vereinbart werden kann. Diese Bestimmung gilt nicht für Vertreter von alleinarbeitenden Apothekenleitern.
+(4) In Betrieben von Gebietskörperschaften können dienstrechtliche Vorschriften, die den wesentlichen Inhalt des Arbeitsverhältnisses zwingend regeln, Regelungen im Sinne der Abs. 1 bis 3 treffen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12100010","since":"1984-07-01"} -->
@@ -387,10 +387,10 @@ Behördenzuständigkeit und Verfahrensvorschriften
 (4) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12113681","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 27","id":"NOR12117228","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 Strafbestimmungen
-§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 18, 22b, 22c Satz 2, 22d und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
+§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 22b, 22c Satz 2, 22d und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
 (1a) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 6 Abs. 1 Unterabsatz 2 bis 4, Art. 8 Abs. 3 bis 6 oder Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 nicht gewähren.
 (2) Besteht bei einer Bezirksverwaltungsbehörde (Berghauptmannschaft) der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach der Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.

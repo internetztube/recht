@@ -172,17 +172,18 @@ Arbeitsbedarfes
 (4) Die Arbeitszeit gemäß § 5a Abs. 1 kann um eine halbe Stunde ausgedehnt werden, wenn dies zur Arbeitsübergabe unbedingt erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12113698","since":"1998-01-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 9","id":"NOR12117221","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 Höchstgrenzen der Arbeitszeit
 § 9. (1) Die Tagesarbeitszeit darf zehn Stunden und die Wochenarbeitszeit 50 Stunden nicht überschreiten, sofern die Abs. 2 bis 4 nicht anderes bestimmen. Diese Höchstgrenzen der Arbeitszeit dürfen auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Normalarbeitszeit mit Arbeitszeitverlängerungen nicht überschritten werden.
-(2) Die Tagesarbeitszeit darf im Falle des § 14 Abs. 2 (Verlängerung der Arbeitszeit für Lenker) zehn Stunden überschreiten und in den Fällen der §§ 4a Abs. 3 (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 6 (erhöhter Arbeitsbedarf), 8 Abs. 2 und 5 (Vor- und Abschlußarbeiten) und 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
-(3) Die Wochenarbeitszeit darf in den Fällen der §§ 4c (Dekadenarbeit) und 14 Abs. 2 (Verlängerung der Arbeitszeit für Lenker) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf) und 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(2) Die Tagesarbeitszeit darf im Falle des § 14 Abs. 2 (Verlängerung der Arbeitszeit für Lenker) zehn Stunden überschreiten und in den Fällen der §§ 4a Abs. 3 (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 6 (erhöhter Arbeitsbedarf), 8 Abs. 2 und 4 (Vor- und Abschlußarbeiten), 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) und 19a Abs. 2 (Apotheken) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(3) Die Wochenarbeitszeit darf in den Fällen der §§ 4c (Dekadenarbeit) und 14 Abs. 2 (Verlängerung der Arbeitszeit für Lenker) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf), 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) und 19a Abs. 2 und 6 (Apotheken) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
 (4) Ist nach den Bestimmungen dieses Bundesgesetzes eine Wochenarbeitszeit von mehr als 48 Stunden zulässig, darf die durchschnittliche Wochenarbeitszeit innerhalb eines Durchrechnungszeitraumes von 17 Wochen 48 Stunden nicht überschreiten. Der Kollektivvertrag kann eine Verlängerung des Durchrechnungszeitraumes bis auf 26 Wochen zulassen. Der Kollektivvertrag kann eine Verlängerung des Durchrechnungszeitraumes bis auf 52 Wochen bei Vorliegen von technischen oder arbeitsorganisatorischen Gründen zulassen.
 (5) Abs. 4 ist nicht anzuwenden bei
-- 1. Verlängerung der Arbeitszeit bei Arbeitsbereitschaft (§§ 5 und 7 Abs. 3)
-- 2. Verlängerung der Arbeitszeit bei besonderen Erholungsmöglichkeiten (§§ 5a und 8 Abs. 4) und
-- 3. Verlängerung der Arbeitszeit gemäß § 14 Abs. 2.
+- 1. Verlängerung der Arbeitszeit bei Arbeitsbereitschaft (§§ 5 und 7 Abs. 3),
+- 2. Verlängerung der Arbeitszeit bei besonderen Erholungsmöglichkeiten (§§ 5a und 8 Abs. 4),
+- 3. Verlängerung der Arbeitszeit gemäß § 14 Abs. 2 und
+- 4. Verlängerung der Arbeitszeit gemäß § 19a Abs. 2.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12113699","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -352,11 +353,25 @@ Sonderbestimmungen für Arbeitnehmer in Betrieben des
 (Anm.: § 19 aufgehoben durch BGBl. I Nr. 8/1997)
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR12095935","since":"1975-01-06","amended_by":"BGBl. Nr. 2/1975"} -->
+<!-- {"label":"§ 19a","id":"NOR12117222","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 Sonderbestimmungen für bestimmte Arbeitnehmer in öffentlichen
-Apotheken und Anstaltsapotheken
-§ 19a. Für Arbeitnehmer, die als angestellte Apothekenleiter oder als pharmazeutische Fachkräfte in öffentlichen Apotheken und Anstaltsapotheken beschäftigt sind und deren Arbeitsleistung Bereitschaftszeiten einschließt, können durch Kollektivvertrag abweichend von den §§ 2, 3, 5 Abs. 1, 7 und 12 besondere Regelungen über das Ausmaß der Wochenarbeitsleistung, über die Verlängerung der Arbeitszeit bei Vorliegen eines erhöhten Arbeitsbedarfes, über die Bewertung von Bereitschaftszeiten als Arbeitszeit, über Ruhezeiten sowie über die Art und Höhe der Abgeltung dieser Zeiten getroffen werden.
+Apotheken
+§ 19a. (1) Für Arbeitnehmer, die als Apothekenleiter oder als andere vertretungsberechtigte Apotheker in öffentlichen Apotheken beschäftigt sind, gelten die Bestimmungen dieses Bundesgesetzes mit den folgenden Abweichungen.
+(2) Für Arbeitnehmer, in deren Arbeitszeit wegen des Bereitschaftsdienstes der Apotheken gemäß § 8 Abs. 2 des Apothekengesetzes, RGBl. Nr. 5/1907, regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt, kann der Kollektivvertrag zulassen:
+- 1. verlängerte Dienste von bis zu 32 Stunden; der Kollektivvertrag kann eine weitere Verlängerung von bis zu zwei Stunden für Arbeitnehmer zulassen, die an beiden Tagen des verlängerten Dienstes einen Bereitschaftsdienst während der Mittagssperre leisten,
+- 2. an Wochenenden verlängerte Dienste von bis zu 48 Stunden,
+- 3. innerhalb eines Durchrechnungszeitraumes von bis zu 13 Wochen eine durchschnittliche Wochenarbeitszeit von bis zu 60 Stunden und
+- 4. in einzelnen Wochen des Durchrechnungszeitraumes eine Wochenarbeitszeit von bis zu 72 Stunden, wobei eine Wochenarbeitszeit von mehr als 60 Stunden höchstens in vier aufeinanderfolgenden Wochen zulässig ist.
+(3) Bei Arbeitszeiten gemäß Abs. 2 kann der Kollektivvertrag Abweichungen von § 6 Abs. 1 zulassen.
+(4) Verlängerte Dienste von bis zu 24 Stunden sind durch zwei, von bis zu 32 Stunden durch drei und von mehr als 32 Stunden durch vier Ruhepausen von jeweils mindestens 30 Minuten zu unterbrechen. Ist die Gewährung einer Ruhepause aus organisatorischen Gründen nicht möglich, ist innerhalb der nächsten zehn Kalendertage eine Ruhezeit entsprechend zu verlängern.
+(5) Bei verlängerten Diensten von mehr als 13 Stunden ist innerhalb der nächsten 13 Kalenderwochen eine Ruhezeit um jenes Ausmaß, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch jeweils um elf Stunden zu verlängern.
+(6) Für Arbeitnehmer, in deren Arbeitszeit nicht in erheblichem Umfang Arbeitsbereitschaft fällt, kann der Kollektivvertrag unbeschadet der nach § 7 Abs. 1 zulässigen Überstunden bis zu zehn weitere Überstunden zulassen.
+(7) Für Arbeitnehmer in Apotheken, die ununterbrochene Bereitschaftsdienste in Ruferreichbarkeit gemäß § 8 Abs. 3 des Apothekengesetzes versehen, darf Ruferreichbarkeit an 15 Tagen pro Monat vereinbart werden. Der Kollektivvertrag kann zulassen, daß Ruferreichbarkeit innerhalb eines Zeitraumes von 13 Kalenderwochen an 45 Tagen, jedoch höchstens an 30 aufeinanderfolgenden Tagen vereinbart werden kann.
+(8) Leistet ein Arbeitnehmer während eines Bereitschaftsdienstes gemäß Abs. 7 Arbeiten, kann
+- 1. die Tagesarbeitszeit bis auf zwölf Stunden ausgedehnt werden. Innerhalb von zwei Wochen muß ein entsprechender Ausgleich erfolgen;
+- 2. die tägliche Ruhezeit unterbrochen werden. Beträgt ein Ruhezeitteil mindestens acht Stunden, so ist innerhalb von zwei Wochen eine andere Ruhezeit um vier Stunden, in allen übrigen Fällen um sechs Stunden zu verlängern.
+(9) Für Arbeitnehmer, die als Vertreter für alleinarbeitende Apothekenleiter beschäftigt werden, sind ununterbrochene Bereitschaftsdienste in Ruferreichbarkeit höchstens in vier aufeinanderfolgenden Wochen zulässig. Nach einer solchen Bereitschaftsperiode ist ein arbeitsfreier Ausgleichszeitraum von zwei Tagen pro Woche der Vertretung zu gewähren. Das Dienstverhältnis endet frühestens nach Ende des Ausgleichszeitraumes. Der Abs. 8 Z 1 zweiter Satz und Z 2 zweiter Satz sind nicht anzuwenden.
 
 ## § 19b
 <!-- {"label":"§ 19b","id":"NOR12113708","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -433,12 +448,12 @@ Abbau von Zeitguthaben
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12113714","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 20","id":"NOR12117223","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 Abschnitt 7
 Ausnahmen
 Außergewöhnliche Fälle
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 14 bis 15b, 15e, 16, 18, 19c Abs. 4 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 14 bis 15b, 15e, 16, 18, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -525,25 +540,26 @@ Aufzeichnungs- und Auskunftspflicht
 (7) In der Abrechnung gemäß § 78 Abs. 5 EStG 1988 sind die geleisteten Überstunden auszuweisen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12113718","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 27","id":"NOR12117224","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 Behördenzuständigkeit und Verfahrensvorschriften
 § 27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Bescheide nach den Bestimmungen dieses Bundesgesetzes sind zu widerrufen, wenn die entsprechenden Voraussetzungen weggefallen sind.
 (3) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales, gegen Bescheide einer Berghauptmannschaft der Bundesminister für wirtschaftliche Angelegenheiten.
-(4) Meldungen nach §§ 7 Abs. 3, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+(4) Meldungen nach §§ 7 Abs. 4, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12113719","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 28","id":"NOR12117225","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
-- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 18 Abs. 2 oder 3, § 19a oder § 20a Abs. 2 Z 1 hinaus einsetzen;
-- 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5 nicht gewähren;
-- 3. die tägliche Ruhezeit gemäß § 12 Abs. 1 bis 2b, § 19a, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 nicht gewähren;
-- 4. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 3, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Auflagepflichten gemäß § 24, die Aushangpflicht gemäß § 25, die Aufzeichnungspflichten gemäß § 26 Abs. 1 bis 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
-- 5. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten oder
-- 6. Bescheide gemäß § 4 Abs. 1, § 5 Abs. 3, § 11 Abs. 1, 5 und 6 oder § 12 Abs. 4 nicht einhalten,
-- 7. Arbeitnehmer entgegen § 20a Abs. 1 zur Rufbereitschaft heranziehen oder den Ausgleich gemäß § 20a Abs. 2 Z 1 nicht gewähren,
+- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
+- 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5 oder § 19a Abs. 4 nicht gewähren;
+- 3. die tägliche Ruhezeit gemäß § 12 Abs. 1 bis 2b, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 oder Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 1 nicht gewähren;
+- 4. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Auflagepflichten gemäß § 24, die Aushangpflicht gemäß § 25, die Aufzeichnungspflichten gemäß § 26 Abs. 1 bis 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
+- 5. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten;
+- 6. Bescheide gemäß § 4 Abs. 1, § 5 Abs. 3, § 11 Abs. 1, 5 und 6 oder § 12 Abs. 4 nicht einhalten;
+- 7. Arbeitnehmer entgegen § 19a Abs. 7 zur Ruferreichbarkeit oder § 20a Abs. 1 zur Rufbereitschaft heranziehen oder
+- 8. Arbeitnehmer entgegen § 19a Abs. 9 beschäftigen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 300 S bis 6 000 S zu bestrafen.
 (1a) Arbeitgeber und deren Bevollmächtigte, die
 - 1. die tägliche Ruhezeit gemäß § 15a oder § 15b Abs. 2 und 3 nicht gewähren;
