@@ -52,7 +52,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 **Begünstigungen, Fürsorge- und Entschädigungsmaßnahmen.**
 § 2. (1) Bis zu dem Zeitpunkte, in dem die staatsfinanziellen Bedingungen eine endgültige, dem Verdienste, beziehungsweise den Leiden der in § 1 genannten Opfer angemessene Regelung zulassen, werden Begünstigungen und Fürsorgemaßnahmen gewährt, und zwar:
 - a) Begünstigungen:
-  - 1. auf dem Gebiete der Renten- und Unfallversicherung (§ 5);
+  - 1. auf dem Gebiet der Unfall- und Pensionsversicherung und der Pflegevorsorge (§§ 5 und 5a);
   - 2. bei Gründung, Wiederaufrichtung oder Stützung der wirtschaftlichen Existenz (§ 6);
   - 3. bei Vergebung von Geschäftsstellen der Klassenlotterie, Lottokollekturen und Tabakverschleißgeschäften (§ 7);
   - 4. bei Vergebung und Zuweisung von Wohnungen, Siedlerstellen und Kleingärten (§ 8);
@@ -91,8 +91,14 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12107187","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
-**Begünstigungen auf dem Gebiete der Unfall- und Rentenversicherung.**
-§ 5. Inhabern einer Amtsbescheinigung oder eines Opferausweises werden besondere Begünstigungen auf dem Gebiete der Unfall- und Rentenversicherung nach Maßgabe der einschlägigen Sozialversicherungsvorschriften gewährt.
+**Begünstigungen auf dem Gebiet der Unfall- und Pensionsversicherung und der Pflegevorsorge**
+§ 5. Inhabern einer Amtsbescheinigung oder eines Opferausweises werden besondere Begünstigungen auf dem Gebiete der Unfall- und Pensionsversicherung nach Maßgabe der einschlägigen Sozialversicherungsvorschriften gewährt.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12107188","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+§ 5a. (1) Die Ansprüche von Berechtigten nach diesem Bundesgesetz auf Pflegegeld werden durch das Bundespflegegeldgesetz (BPGG), BGBl. Nr. 110/1993, geregelt.
+(2) Personen im Sinne der Z 1 bis 6 des § 3 Abs. 1 BPGG, die in der im § 500 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, angeführten Zeit und aus den dort angeführten Gründen auswanderten und hilflos im Sinne des § 105a ASVG in der bis 30. Juni 1993 geltenden Fassung sind, haben auf Antrag und unter den sonstigen Voraussetzungen des BPGG Anspruch auf eine monatliche Leistung in der jeweiligen Höhe eines Pflegegeldes der Stufe 2, wenn sich ihr gewöhnlicher Aufenthalt auf Grund dieser Auswanderung im Ausland befindet. Die Zuständigkeit zur Entscheidung über diese Ansprüche und das Verfahren richten sich nach dem BPGG.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12105935","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
@@ -351,7 +357,7 @@ Verfahrensbestimmungen.
 (3) In Vorschriften, in denen auf das Opferfürsorgegesetz vom 17. Juli 1945, St. G. Bl. Nr. 90, Bezug genommen ist, tritt an die Stelle dieses Hinweises der Hinweis auf das vorliegende Bundesgesetz.
 (4) Anhängige Verfahren sind nach den Bestimmungen dieses Bundesgesetzes zu erledigen. Die Bescheide nach dem Gesetz vom 17. Juli 1945, St. G. Bl. Nr. 90, sind nach den Bestimmungen dieses Bundesgesetzes und seiner Durchführungsbestimmung von Amts wegen zu überprüfen und erforderlichenfalls neu zu erlassen.
 (5) Die bisher auf Grund des Gesetzes vom 17. Juli 1945, St. G. Bl. Nr. 90, erlassenen Bescheide und Amtsbescheinigungen und die auf Grund derselben erworbenen Rechtsansprüche behalten insoweit Wirksamkeit, als nicht das in Abs. (4) angeordnete Überprüfungsverfahren ihre Änderung notwendig macht.
-(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministern betraut.
+(6) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Arbeit und Soziales und die beteiligten Bundesminister betraut.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12106923","since":"1993-01-13","amended_by":"BGBl. Nr. 17/1993"} -->
