@@ -155,7 +155,7 @@ Vorschußpflichten und Abrechnung
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40044003","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40053757","since":"2004-07-15","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 Inkrafttreten
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -182,6 +182,8 @@ Inkrafttreten
 (21) § 1 Abs. 2, § 6 und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2003 in Kraft.
 (22) § 2 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Jänner 2004 in Kraft.
 (23) § 5b Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Jänner 2004 in Kraft und gilt bei Auflösung von Dienstverhältnissen nach dem 31. Dezember 2003.
+(24) § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 tritt mit 1. Jänner 2004 in Kraft.
+(25) § 5a Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 tritt mit 1. August 2004 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40017953","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
