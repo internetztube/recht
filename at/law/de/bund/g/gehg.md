@@ -60,6 +60,23 @@ Vorschuß und Geldaushilfe
 Dienstzulagen
 § 67. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesministerium für Unterricht im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
 
+## § 71
+<!-- {"label":"§ 71","id":"NOR12096054","since":"1970-09-01","amended_by":"BGBl. Nr. 245/1970"} -->
+
+Betrauung mit Aufgaben der Schulaufsicht
+§ 71. (1) Wird ein Lehrer mit der Funktion eines Beamten des Schulaufsichtsdienstes betraut, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage ist gleich dem Unterschiedsbetrag zwischen seinem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), auf den er Anspruch hätte, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre. Das gleiche gilt sinngemäß, wenn ein Beamter des Schulaufsichtsdienstes mit der Funktion eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
+(2) Wird ein Lehrer mit der Fachinspektion für einzelne Gegenstände betraut, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage, die vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nach Maßgabe seines Aufgabenkreises festgesetzt wird. Die Dienstzulage darf den Unterschiedsbetrag zwischen seinem Gehalt
+(einschließlich der ruhegenußfähigen Zulagen) und dem Gehalt
+(einschließlich der ruhegenußfähigen Zulagen), der dem Lehrer gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes ernannt worden wäre, nicht übersteigen; bei Lehrern der Verwendungsgruppe L 3 tritt an die Stelle des Gehaltes der entsprechenden Verwendungsgruppe der Beamten des Schulaufsichtsdienstes der Gehalt der Lehrer der Verwendungsgruppe L 2a 2 in der gleichen Gehaltsstufe.
+(3) Die Dienstzulagen nach Abs. 1 und 2 sind für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer (Beamte des Schulaufsichtsdienstes) im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht. Von diesen Dienstzulagen und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR12096055","since":"1970-09-01","amended_by":"BGBl. Nr. 245/1970"} -->
+
+§ 71a. (1) Wird ein Lehrer als Landesjugendreferent oder als Volksbildungsreferent bestellt, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage, die vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nach Maßgabe seines Aufgabenkreises festgesetzt wird. Die Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), der dem Lehrer gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre, nicht übersteigen.
+(2) Die Dienstzulage nach Abs. 1 ist für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht. Von dieser Dienstzulage und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+(3) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, für die Abs. 1 und 2 sinngemäß anzuwenden sind.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12095056","since":"1964-08-01","amended_by":"BGBl. Nr. 153/1964"} -->
 
