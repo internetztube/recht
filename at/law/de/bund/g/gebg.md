@@ -116,7 +116,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40007758","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40007950","since":"2000-07-01","amended_by":"BGBl. I Nr. 29/2000"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -311,7 +311,9 @@ geltenden Fassung, eingerichtete Zulassungsstellen;
 - 24. Ansuchen um Ausstellung und Vornahme der im § 14 Tarifpost 8
 Abs. 1 und 2, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren
-Anwendung.
+Anwendung;
+- 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen
+in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung.
 Tarifpost 7
 Protokolle (Niederschriften)
 (1) 1. Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie
@@ -545,7 +547,9 @@ der An- oder Abmeldung auf den Meldezetteln angebracht werden;
 - 22. Zeugnisse, die von gemäß § 40a KFG 1967, BGBl. Nr. 267, in der
 jeweils geltenden Fassung, eingerichteten Zulassungsstellen in Erfüllung der ihnen übertragenen Aufgaben ausgestellt werden;
 - 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher
-Vorschriften von den Zollbehörden ausgestellt oder anerkannt werden.
+Vorschriften von den Zollbehörden ausgestellt oder anerkannt werden;
+- 24. Bescheinigungen in Angelegenheiten der Verordnung (EG)
+Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung.
 (Anm.: Tarifpost 15)
 - 15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl.
