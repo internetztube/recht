@@ -117,10 +117,10 @@ language_status: "official"
 (4) Für den Fall, daß die nach Abs.2, gegebenenfalls Abs.3 verlangten Urkunden zur ordnungsgemäßen Beurkundung des Todes nicht ausreichen, gilt §9 Abs.4 und 5 dieser Verordnung sinngemäß für die nächsten Angehörigen des Verstorbenen anstelle der Eltern des Kindes.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12060815","since":"1984-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40023966","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
-§ 12. (1) Die Familiennamen, die Vornamen und der Wohnort der Eltern eines totgeborenen Kindes sind in das Feld „Sonstige Angaben'' einzutragen.
-(2) Der Tag der Geburt ist mit „totgeboren am . . .'' anzugeben; das Feld „Zeitpunkt und Ort des Todes'' ist nicht auszufüllen.
+§12. (1) Die Familiennamen, die Vornamen und der Wohnort der Eltern eines totgeborenen Kindes sind in das Feld „Sonstige Angaben” einzutragen.
+(2) Im Feld “Zeitpunkt und Ort des Todes” ist der Tag der Totgeburt mit “totgeboren am: (Tag, Monat, Jahr und Uhrzeit)” und der Ort mit der genauen Ortsbezeichnung anzugeben; das Feld “Tag und Ort der Geburt” ist nicht auszufüllen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12062492","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
@@ -150,13 +150,13 @@ language_status: "official"
 (4) In den Verzeichnissen dürfen außer dem Tag und dem Ort des Ereignisses (Geburt, Eheschließung, Tod) nur die Familiennamen und Vornamen der Personen, auf die sich die Eintragung bezieht (Kind, Ehegatten, Verstorbener), und deren Wohngemeinde (letzte Wohngemeinde des Verstorbenen) angegeben werden; die Anführung der Eltern des Kindes und der Wohnanschrift ist unzulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12062493","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"§ 17","id":"NOR40023967","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 Zu § 38
 § 17. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat die Geburt mitzuteilen:
 - 1. der Staatsbürgerschaftsevidenzstelle, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
 - 2. dem Jugendwohlfahrtsträger;
-- 3. dem Österreichischen Statistischen Zentralamt.
+- 3. der Bundesanstalt "Statistik Österreich".
 (2) Die Personenstandsbehörde, die das Ehebuch führt, hat die Eheschließung mitzuteilen:
 - 1. der Personenstandsbehörde, die das Geburtenbuch der Ehegatten führt;
 - 2. der Personenstandsbehörde, die das Geburtenbuch eines gemeinsamen als unehelich beurkundeten Kindes führt; Angaben, die die Verständigung nach § 54 Abs. 5 des Gesetzes erleichtern und von der zur Mitteilung verpflichteten Behörde ohne besonderen Aufwand ermittelt werden können, sind anzufügen;
@@ -164,7 +164,7 @@ Zu § 38
 - 4. der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
 - 5. der Bundespolizeidirektion Wien, wenn sich der Familienname des Mannes geändert hat;
 - 6. dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist und sich sein Familienname geändert hat;
-- 7. dem Österreichischen Statistischen Zentralamt;
+- 7. der Bundesanstalt "Statistik Österreich";
 - 8. der Wählerevidenz, wenn sich der Familienname des Ehegatten geändert hat, dieser österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat.
 (3) Die Personenstandsbehörde, die das Sterbebuch führt, hat den Tod mitzuteilen:
 - 1. der Personenstandsbehörde, die das Geburtenbuch des Verstorbenen führt;
@@ -175,14 +175,16 @@ Zu § 38
 - 6. dem Verlassenschaftsgericht;
 - 7. dem Jugendwohlfahrtsträger, wenn der Verstorbene minderjährig war;
 - 8. dem Militärkommando, wenn der verstorbene Mann österreichischer Staatsbürger war, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 51. Lebensjahr vollendet, noch nicht abgelaufen ist;
-- 9. dem Österreichischen Statistischen Zentralamt.
-(4) Totgeburten sind von der in Abs. 3 genannten Personenstandsbehörde dem Österreichischen Statistischen Zentralamt mitzuteilen.
+- 9. der Bundesanstalt "Statistik Österreich";
+- 10. der Gebietskrankenkasse ihres Zuständigkeitsbereiches;
+- 11. dem örtlichen Führerscheinregister des Hauptwohnsitzes, wenn eine Person das 16. Lebensjahr vollendet hat.
+(4) Totgeburten sind von der in Abs. 3 genannten Personenstandsbehörde der Bundesanstalt "Statistik Österreich" mitzuteilen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12065500","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40023968","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 § 18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen
-- 1. die Anerkennung der Vaterschaft zu einem minderjährigen unehelichen Kind dem Jugendwohlfahrtsträger;
+- 1. die Anerkennung der Vaterschaft zu einem minderjährigen Kind dem Jugendwohlfahrtsträger;
 - 2. die Eheschließung der Eltern eines unehelichen Kindes, wenn es minderjährig und die Vaterschaft des Ehemannes nicht bereits festgestellt ist, dem Jugendwohlfahrtsträger; wenn es aus anderen als Altersgründen nicht voll geschäftsfähig ist, dem Sachwalterschaftsgericht;
 - 3. die Legitimation durch nachfolgende Ehe
   - a) der Personenstandsbehörde, die das Ehebuch des Legitimierten führt, wenn sich der Familienname (Geschlechtsname) eines oder beider Ehegatten geändert hat;
@@ -228,24 +230,24 @@ Zu § 38
 - 6. dem Militärkommando, wenn der Antragsteller, der Ehegatte oder das minderjährige Kind männlichen Geschlechts und österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR12062495","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"§ 18a","id":"NOR40023969","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
-§ 18a. Die Gemeinde Wien hat die Anerkennung der Vaterschaft zu einem minderjährigen unehelichen Kind, dessen Geburt nicht in einem inländischen Geburtenbuch eingetragen ist, dem Jugendwohlfahrtsträger mitzuteilen, sofern das Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen seinen Aufenthalt im Inland hat.
+§ 18a. Die Gemeinde Wien hat die Anerkennung der Vaterschaft (§ 163c ABGB/§ 163e ABGB) zu einem minderjährigen Kind, dessen Geburt nicht in einem inländischen Geburtenbuch eingetragen ist, dem Jugendwohlfahrtsträger mitzuteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12065202","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"§ 19","id":"NOR40023970","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
-§ 19. (1) Mitteilungen an die Personenstandsbehörden haben zu enthalten:
+§19. (1) Mitteilungen an die Personenstandsbehörden haben zu enthalten:
 - 1. die Bezeichnung der Eintragung, auf die sich die Mitteilung bezieht;
 - 2. Familiennamen, gemeinsame Familiennamen, Vornamen sowie Tag, Ort und Eintragung der Geburt, auf die sich die Mitteilung bezieht;
 - 3. die Bezeichnung des Vorgangs, der Anlaß der Mitteilung ist, gegebenenfalls den Tag des Eintritts der Rechtskraft oder der Wirkung.
-(2) Mitteilungen an andere Behörden, das Österreichische Statistische Zentralamt ausgenommen, haben die Angaben nach Abs. 1 Z 2 und 3 sowie die Wohnanschrift der in der Mitteilung angeführten Personen zu enthalten.
-(3) Für die Mitteilung der Geburt an das Österreichische Statistische Zentralamt ist der Vordruck nach Anlage 1a (Lebendgeburt) bzw. 2a (Totgeburt) dieser Verordnung, für die Mitteilung des Todes der Vordruck nach Anlage 9a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.), für die Mitteilung der Eheschließung ein besonderer für diesen Zweck bestimmter Vordruck zu verwenden.
+(2) Mitteilungen an andere Behörden, die Bundesanstalt “Statistik Österreich” ausgenommen, haben die Angaben nach Abs.1 Z2 und 3 sowie die Wohnanschrift der in der Mitteilung angeführten Personen zu enthalten.
+(3) Für die Mitteilung der Geburt an die Bundesanstalt “Statistik Österreich” ist der Vordruck nach Anlage 1a (Lebendgeburt) bzw. 2a (Totgeburt) dieser Verordnung, für die Mitteilung des Todes der Vordruck nach Anlage 9a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.), für die Mitteilung der Eheschließung ein besonderer für diesen Zweck bestimmter Vordruck zu verwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12062496","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"§ 20","id":"NOR40023971","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
-§ 20. (1) Der Personenstandsbehörde, die das Geburtenbuch führt, sind mitzuteilen:
+§20. (1) Der Personenstandsbehörde, die das Geburtenbuch führt, sind mitzuteilen:
 - 1. vom Gericht
   - a) die Feststellung der Vaterschaft zu dem Kind durch Urteil;
   - b) die Feststellung der Unwirksamkeit eines Vaterschaftsanerkenntnisses oder eines Vaterschaftsfeststellungsurteiles;
@@ -258,10 +260,11 @@ Zu § 38
 - 2. vom Landeshauptmann die Festsetzung des Familiennamens des Kindes sowie der Eltern, wenn sich die namensrechtliche Wirkung auf das Kind erstreckt;
 - 3. von der Staatsbürgerschaftsevidenzstelle jede ihr bekannt werdende Änderung der Staatsangehörigkeit des Kindes.
 (2) Der Personenstandsbehörde, die das Ehebuch führt, sind mitzuteilen:
-- 1. vom Bundesminister für Justiz die Anerkennung einer ausländischen Entscheidung, durch die die Ehe geschieden, aufgehoben, für nichtig erklärt oder durch die das Bestehen oder Nichtbestehen der Ehe festgestellt worden ist;
-- 2. vom Gericht eine Entscheidung, durch die die Ehe geschieden, aufgehoben, für nichtig erklärt oder durch die das Bestehen oder Nichtbestehen der Ehe festgestellt worden ist;
-- 3. vom Landeshauptmann die Festsetzung des Familiennamens eines (beider) Ehegatten;
-- 4. von der Staatsbürgerschaftsevidenzstelle jede ihr bekannt werdende Änderung der Staatsangehörigkeit des Ehegatten, wenn dessen Geburt nicht in einem inländischen Geburtenbuch beurkundet ist.
+- 1. vom Gericht
+  - a) die Anerkennung einer ausländischen Entscheidung, durch die die Ehe geschieden, aufgehoben, für nichtig erklärt oder durch die das Bestehen oder Nichtbestehen der Ehe festgestellt worden ist;
+  - b) eine Entscheidung, durch die die Ehe geschieden, aufgehoben, für nichtig erklärt oder durch die das Bestehen oder Nichtbestehen der Ehe festgestellt worden ist;
+- 2. vom Landeshauptmann die Festsetzung des Familiennamens eines (beider) Ehegatten;
+- 3. von der Staatsbürgerschaftsevidenzstelle jede ihr bekannt werdende Änderung der Staatsangehörigkeit eines Ehegatten, wenn dessen Geburt nicht in einem inländischen Geburtenbuch beurkundet ist.
 (3) Mitteilungspflichten an die Personenstandsbehörde auf Grund anderer Rechtsvorschriften bleiben unberührt.
 (4) Die Mitteilung hat, wenn die verpflichtete Behörde dazu in der Lage ist, zu enthalten:
 - 1. die Bezeichnung der Eintragung, auf die sich die Mitteilung bezieht;
@@ -269,26 +272,25 @@ Zu § 38
 - 3. die Bezeichnung des Vorgangs, der Anlaß der Mitteilung ist, gegebenenfalls den Tag des Eintritts der Rechtskraft oder der Wirkung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12065199","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"§ 21","id":"NOR40023972","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
-Zu §§ 42 bis 44
-§ 21. (1) Verlobte, deren Personalstatut das österreichische Recht ist, haben zur Beurteilung ihrer Ehefähigkeit vorzulegen:
+**Zu §§42 bis 44**
+§21. (1) Verlobte, deren Personalstatut das österreichische Recht ist, haben zur Beurteilung ihrer Ehefähigkeit vorzulegen:
 - 1. wenn sie ledig und voll geschäftsfähig sind,
   - a) eine Abschrift aus dem Geburtenbuch, deren Ausstellung nicht länger als sechs Monate zurückliegt, oder eine einer solchen entsprechende Urkunde;
   - b) den Staatsbürgerschaftsnachweis;
-  - c) den Nachweis des Hauptwohnsitzes, gegebenenfalls auch des Aufenthaltes;
-  - d) gegebenenfalls den Gerichtsbeschluß über die Volljährigerklärung;
-- 2. wenn sie beschränkt geschäftsfähig oder nicht ehemündig sind, außer den in Z 1 angeführten Urkunden:
-  - a) männliche Verlobte zwischen 18 und 19 Jahren und weibliche Verlobte zwischen 15 und 16 Jahren den Gerichtsbeschluß über die Ehemündigerklärung;
-  - b) Verlobte unter 19 Jahren die Einwilligung des gesetzlichen Vertreters und der Erziehungsberechtigten oder den Gerichtsbeschluß, mit dem die Einwilligung ersetzt wird;
-  - c) Verlobte, denen ein Sachwalter nach § 273 ABGB bestellt worden ist, dessen Einwilligung oder den Gerichtsbeschluß, mit dem die Einwilligung ersetzt wird;
-- 3. wenn sie bereits verheiratet waren, außer den in Z 1 oder 2 angeführten Urkunden die Heiratsurkunden aller früheren Ehen und den Nachweis über deren Auflösung oder Nichtigerklärung (Sterbeurkunde; mit der Rechtskraftbestätigung versehene gerichtliche Entscheidung über die Todeserklärung oder die Herstellung des Todesbeweises des anderen Ehegatten oder über die Scheidung, Aufhebung oder Nichtigerklärung der früheren Ehe; Bescheid des Bundesministers für Justiz über die Anerkennung der ausländischen Eheentscheidung, sofern nicht ein Gericht des Staates entschieden hat, dem beide Ehegatten zur Zeit der Entscheidung angehört haben).
-(2) Verlobte, deren Personalstatut nicht das österreichische Recht ist, haben außer den in Abs. 1 Z 1 angeführten Urkunden vorzulegen:
+  - c) den Nachweis des Hauptwohnsitzes, gegebenenfalls auch des Aufenthaltes.
+- 2. wenn sie beschränkt geschäftsfähig oder nicht ehemündig sind, außer den in Z1 angeführten Urkunden:
+  - a) Verlobte zwischen dem 16. und 18. Lebensjahr den Gerichtsbeschluss über die Ehemündigerklärung,
+  - b) Verlobte unter 18 Jahren die Einwilligung des gesetzlichen Vertreters und der Person, der Pflege und Erziehung zustehen oder den Gerichtsbeschluss, mit dem die Einwilligung ersetzt wird,
+  - c) Verlobte, denen ein Sachwalter nach §273 ABGB bestellt worden ist, dessen Einwilligung oder den Gerichtsbeschluß, mit dem die Einwilligung ersetzt wird;
+- 3. wenn sie bereits verheiratet waren, außer den in Z1 oder 2 angeführten Urkunden die Heiratsurkunden aller früheren Ehen und den Nachweis über deren Auflösung oder Nichtigerklärung (Sterbeurkunde; mit der Rechtskraftbestätigung versehene gerichtliche Entscheidung über die Todeserklärung oder die Herstellung des Todesbeweises des anderen Ehegatten oder über die Scheidung, Aufhebung oder Nichtigerklärung der früheren Ehe sowie über die Anerkennung der ausländischen Eheentscheidung, sofern nicht ein Gericht des Staates entschieden hat, dem beide Ehegatten zur Zeit der Entscheidung angehört haben, oder die Verordnung [EG] Nr.1347/2000 des Rates vom 29.Mai 2000 über die Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Ehesachen und in Verfahren betreffend die elterliche Verantwortung für die gemeinsamen Kinder der Ehegatten [Abl. L 2000/160, 19] - Brüssel II - Verordnung - anwendbar ist, wonach Entscheidungen in Ehesachen, die nach In-Kraft-Treten der Verordnung [1.März 2001] in Mitgliedstaaten [außer Dänemark] getroffen worden sind, weder einer Anerkennung durch das Bundesministerium für Justiz noch durch das Gericht bedürfen. Bei einer gerichtlichen Entscheidung über die Anerkennung einer ausländischen Eheentscheidung ist die Rechtskraftbestätigung nicht erforderlich, wenn dem Rekurs nach §12 AußStrG die hemmende Wirkung aberkannt wurde).
+(2) Verlobte, deren Personalstatut nicht das österreichische Recht ist, haben außer den in Abs.1 Z1 angeführten Urkunden vorzulegen:
 - 1. Eine Bestätigung ihrer Ehefähigkeit, wenn sie nach dem Recht, das für sie nach ihrem Personalstatut maßgebend ist, eine solche Bestätigung erlangen können;
-- 2. im Fall einer ausländischen Eheentscheidung den Bescheid des Bundesministers für Justiz über die Anerkennung, sofern nicht ein Gericht des Staates entschieden hat, dem beide Ehegatten zur Zeit der Entscheidung angehört haben;
+- 2. im Fall einer ausländischen Eheentscheidung die mit der Rechtskraftbestätigung versehene gerichtliche Entscheidung über die Anerkennung, sofern nicht ein Gericht des Staates entschieden hat, dem beide Ehegatten zur Zeit der Entscheidung angehört haben, oder die Verordnung (EG) Nr.1347/2000 des Rates vom 29.Mai 2000 über die Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Ehesachen und in Verfahren betreffend die elterliche Verantwortung für die gemeinsamen Kinder der Ehegatten (Abl. L 2000/160, 19) - Brüssel II - Verordnung - anwendbar ist, wonach Entscheidungen in Ehesachen, die nach In-Kraft-Treten der Verordnung (1.März 2001) in Mitgliedstaaten (außer Dänemark) getroffen worden sind, weder einer Anerkennung durch das Bundesministerium für Justiz noch durch das Gericht bedürfen. Die Rechtskraftbestätigung ist nicht erforderlich, wenn dem Rekurs nach §12 AußStrG die hemmende Wirkung aberkannt wurde;
 - 3. weitere Urkunden, die nach dem Recht, das für sie auf Grund ihres Personalstatutes maßgebend ist, für die Eheschließung erforderlich sind.
-(3) Eine Pflicht zur Vorlage von Urkunden nach Abs. 1 und 2 besteht nicht, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in die bei der ermittelnden Behörde (Dienststelle) befindlichen Personenstandsbücher und Sammelakten festgestellt werden können. Andererseits haben die Verlobten auf Verlangen weitere Urkunden oder Nachweise vorzulegen, wenn die allgemein verlangten Urkunden zur Beurteilung der Ehefähigkeit oder für Eintragungen in den Personenstandsbüchern im Zusammenhang mit der Eheschließung nicht ausreichen.
-(4) Kann ein Verlobter eine Bestätigung der Ehefähigkeit (Abs. 2 Z 1) nicht beibringen, obwohl er sie erlangen könnte, so ist eine Rechtsauskunft des Landeshauptmannes (§ 50 des Gesetzes) einzuholen. Das gleiche gilt, wenn der Standesbeamte trotz der vorgelegten Urkunden rechtliche Zweifel an der Ehefähigkeit hat.
+(3) Eine Pflicht zur Vorlage von Urkunden nach Abs.1 und 2 besteht nicht, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in die bei der ermittelnden Behörde (Dienststelle) befindlichen Personenstandsbücher und Sammelakten festgestellt werden können. Andererseits haben die Verlobten auf Verlangen weitere Urkunden oder Nachweise vorzulegen, wenn die allgemein verlangten Urkunden zur Beurteilung der Ehefähigkeit oder für Eintragungen in den Personenstandsbüchern im Zusammenhang mit der Eheschließung nicht ausreichen.
+(4) Kann ein Verlobter eine Bestätigung der Ehefähigkeit (Abs.2 Z1) nicht beibringen, obwohl er sie erlangen könnte, so ist eine Rechtsauskunft des Landeshauptmannes (§50 des Gesetzes) einzuholen. Das gleiche gilt, wenn der Standesbeamte trotz der vorgelegten Urkunden rechtliche Zweifel an der Ehefähigkeit hat.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12065203","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
@@ -348,18 +350,19 @@ Zu §§ 42 bis 44
 § 30. Bei der Beglaubigung einer Urkunde durch die Bezirksverwaltungsbehörde oder der Überbeglaubigung durch den Landeshauptmann ist die Echtheit der Unterschrift und des Amtssiegels der Behörde, die die Urkunde ausgestellt oder beglaubigt hat, sowie die Eigenschaft des Unterzeichners zu bestätigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12065503","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40023973","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
-Zu § 53
-§ 31. (1) Ist eine Erklärung nach § 53 Abs. 1 Z 1 bis 6 des Gesetzes in ein Personenstandsbuch einzutragen, hat der Erklärende, wenn er dazu in der Lage ist, die für die Eintragung benötigten Urkunden und sonstigen Nachweise vorzulegen.
-(2) Der Standesbeamte hat für die Beurkundung und Beglaubigung der in Abs. 1 genannten Erklärungen Vordrucke nach den Anlagen 13 bis 18 zu verwenden. Bei Einsatz automationsunterstützter Datenverarbeitung können Ausdrucke verwendet werden, die zwar nach Inhalt und Reihenfolge den angeführten Anlagen entsprechen, aber nur die von der jeweiligen Amtshandlung her in Betracht kommenden Angaben enthalten.
+**Zu §53**
+§31. (1) Ist eine Erklärung nach §53 Abs.1 Z1 bis 6 des Gesetzes in ein Personenstandsbuch einzutragen, hat der Erklärende, wenn er dazu in der Lage ist, die für die Eintragung benötigten Urkunden und sonstigen Nachweise vorzulegen.
+(2) Der Standesbeamte hat für die Beurkundung und Beglaubigung der in Abs.1 genannten Erklärungen Vordrucke nach den Anlagen 13 bis 20 zu verwenden. Bei Einsatz automationsunterstützter Datenverarbeitung können Ausdrucke verwendet werden, die zwar nach Inhalt und Reihenfolge den angeführten Anlagen entsprechen, aber nur die von der jeweiligen Amtshandlung her in Betracht kommenden Angaben enthalten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12065206","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"§ 32","id":"NOR40023974","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
-Zu § 54
-§ 32. (1) Wird die Erklärung dem Standesbeamten übermittelt, so ist auf der Erklärung der Tag des Einlangens festzuhalten.
-(2) Ist die Geburt oder die Ehe nicht in einem inländischen Geburtenbuch oder Ehebuch eingetragen, so hat der Standesbeamte die Entgegennahme der Erklärung gemäß § 54 Abs. 2 Z 6 des Gesetzes zu bestätigen.
+**Zu §54**
+§32. (1) Wird die Erklärung dem Standesbeamten übermittelt, so ist auf der Erklärung der Tag des Einlangens festzuhalten.
+(2) Ist die Geburt oder die Ehe nicht in einem inländischen Geburtenbuch oder Ehebuch eingetragen, so hat der Standesbeamte die Entgegennahme der Erklärung gemäß §54 Abs.2 Z6 des Gesetzes zu bestätigen.
+(3) Bedarf ein Vorgang zu seiner Wirkung auf den Personenstand Erklärungen, die noch nicht vorliegen, so hat die Personenstandsbehörde die zur Abgabe der Erklärungen berechtigten Personen hiezu einzuladen oder die Person, auf die sich die Eintragung bezieht, einzuladen, die Erklärungen der Personenstandsbehörde zu übermitteln.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12065504","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
@@ -375,59 +378,29 @@ Zu §55
 §34. Diese Verordnung tritt mit 1.Jänner 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12065208","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 1","id":"NOR40023975","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 Anlage 1
 -------------
 Vorderseite
-(Anm.: Anlage 1 (Vorderseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 1 (Vorderseite) nicht darstellbar!)
 Anlage 1
 -------------
 Rückseite
-(Anm.: Anlage 1 (Rückseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 1 (Rückseite) nicht darstellbar!)
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR40001614","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
+<!-- {"label":"Anl. 1a","id":"NOR40023976","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 Anlage 1a
--------------
 Vorderseite
-(Anm.: Anlage 1a (Vorderseite) nicht darstellbar)
-MUSTER
+(Anm.: Anlage (Formular) nicht darstellbar!)
 Anlage 1a
-(Rückseite)
-Hinweise für den Anzeigenden
-Die Geburt eines Kindes ist innerhalb einer Woche der nach dem Ort der Geburt zuständigen Personenstandsbehörde anzuzeigen (§ 18 PStG).
-Die Anzeige der Geburt obliegt der Reihe nach:
-- 1. dem Leiter der Krankenanstalt, in der das Kind geboren worden
-ist;
-- 2. dem Arzt oder der Hebamme, die bei der Geburt anwesend waren;
-- 3. dem Vater oder der Mutter, wenn sie dazu innerhalb der
-Anzeigefrist imstande sind;
-- 4. der Behörde oder der Dienststelle der Bundesgendarmerie, die
-Ermittlungen über die Geburt durchführt;
-- 5. sonstigen Personen, die von der Geburt auf Grund eigener
-Wahrnehmungen Kenntnis haben.
-Die Anzeige hat, soweit der Anzeigenpflichtige dazu in der Lage ist, alle Angaben zu enthalten, die für Eintragungen in den Personenstandsbüchern benötigt werden.
-Für die Beurkundung werden benötigt:
-- 1. die Heiratsurkunde der Eltern des ehelichen oder die
-Geburtsurkunde (gegebenenfalls auch Heiratsurkunde) der Mutter
-des unehelichen Kindes; gegebenenfalls der Nachweis der Auflösung
-(Nichtigerklärung) der Ehe;
-- 2. der Nachweis des akademischen Grades (Verleihungsurkunde oder
-inländische Personenstandsurkunde mit akademischem Grad);
-- 3. der Nachweis der Staatsangehörigkeit der Eltern (der Mutter);
-- 4. der Nachweis des Hauptwohnsitzes der Eltern (der Mutter);
-- 5. die Erklärung über die Vornamensgebung;
-- 6. die Geburtsbestätigung, wenn die Anzeige nicht vom Leiter einer
-Krankenanstalt erstattet wird.
-Der Standesbeamte kann die Vorlage weiterer Urkunden und Nachweise verlangen, wenn die allgemein verlangten Urkunden und Nachweise zur ordnungsgemäßen Beurkundung nicht ausreichen.
-(Anm.: Muster (Formular) nicht darstellbar)
+Rückseite
+(Anm.: Anlage (Formular) nicht darstellbar!)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40001615","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
+<!-- {"label":"Anl. 2","id":"NOR40023977","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 MUSTER Anlage 2
 (Vorderseite)
@@ -475,7 +448,7 @@ der Geburt *2) Kind *2)
 o ledig o verheiratet o verwitwet o geschieden o ehelich
 o unehelich
 --------------------------------------------------------------------
-Tag und Ort der Eheschließung sowie Behörde und Nr. der
+Tag und Ort der Eheschließung sowie Behörde und Nr.der
 Ehe Eintragung
 der
 Mut- ---------------------------------------------------------------
@@ -497,68 +470,12 @@ Eingetragen am:
 Staatsangehörigkeit des Vaters (kein Nachweis erforderlich)
 ---------------------------------------------------------------
 Staatsangehörigkeit der Mutter (kein Nachweis erforderlich)
-(Rückseite)
---------------------------------------------------------------------
-o Wir geben o Ich gebe o den (die) Vornamen o keine Vornamen *2)
-.............................................. für das Kind bekannt.
-o Ich versichere, dass der andere Elternteil damit einverstanden
-ist. *2)
-Datum und Unterschrift der Eltern (eines Elternteiles)
---------------------------------------------------------------------
-Hinweise für den Anzeigenden
-Die Geburt eines totgeborenen Kindes ist spätestens am folgenden Werktag der nach dem Ort der Geburt zuständigen Personenstandsbehörde anzuzeigen (§§ 18 und 27 PStG).
-Die Anzeige der Geburt obliegt der Reihe nach:
-- 1. dem Leiter der Krankenanstalt, in der das Kind geboren worden
-ist;
-- 2. dem Arzt oder der Hebamme, die bei der Geburt anwesend waren;
-- 3. dem Vater oder der Mutter, wenn sie dazu innerhalb der
-Anzeigefrist imstande sind;
-- 4. der Behörde oder der Dienststelle der Bundesgendarmerie, die
-Ermittlungen über die Geburt durchführt;
-- 5. sonstigen Personen, die von der Geburt auf Grund eigener
-Wahrnehmungen Kenntnis haben.
-Die Anzeige hat, soweit der Anzeigenpflichtige dazu in der Lage ist, alle Angaben zu enthalten, die für Eintragungen in den Personenstandsbüchern benötigt werden.
-Für die Beurkundung werden benötigt:
-- 1. die Heiratsurkunde der Eltern des ehelichen oder die
-Geburtsurkunde (gegebenenfalls auch Heiratsurkunde) der Mutter
-des unehelichen Kindes; gegebenenfalls der Nachweis der Auflösung
-(Nichtigerklärung) der Ehe;
-- 2. der Nachweis des akademischen Grades (Verleihungsurkunde oder
-inländische Personenstandsurkunde mit akademischem Grad);
-- 3. der Nachweis des Hauptwohnsitzes der Eltern (der Mutter);
-- 4. die Erklärung über die wunschgemäße Vornamensgebung;
-- 5. die Geburts- und Todesbestätigung, wenn die Anzeige nicht vom
-Leiter einer Krankenanstalt erstattet wird (siehe untenstehendes
-Feld).
-Der Standesbeamte kann die Vorlage weiterer Urkunden und Nachweise verlangen, wenn die allgemein verlangten Urkunden und Nachweise zur ordnungsgemäßen Beurkundung nicht ausreichen.
---------------------------------------------------------------------
-Geburts- und Todesbestätigung
-Die Todgeburt des auf der Vorderseite dieser Geburtsanzeige näher
-bezeichneten Kindes wird bestätigt.
-(Unterschrift des Arztes/ (Unterschrift des Arztes) *4)
-der Hebamme) *3)
---------------------------------------------------------------------
-VOM ANZEIGENDEN NICHT AUSZUFÜLLEN!
---------------------------------------------------------------------
-Erledigungsvermerke
-o Eintragung im Namensverzeichnis (P 5.2 und 5.3 DA). o Mitteilung an das Statistische Zentralamt (§ 17 Abs. 4 PStV). o zum Sammelakt (P 3.1 DA).
-(Datum) (Standesbeamter)
---------------------------------------------------------------------
-*1) Anschift der Krankenanstalt oder der Wohnung, in der das Kind
-geboren worden ist, sonst möglichst genaue Bezeichnung des Geburtsortes
-*2) Zutreffendes bitte ankreuzen
-*3) Zur Ausstellung der Geburtsbestätigung ist der Arzt oder die
-Hebamme verpflichtet, die bei oder nach der Geburt Beistand
-geleistet haben. Die Bestätigung ist nicht erforderlich, wenn die
-Geburt vom Leiter einer Krankenanstalt angezeigt wird (§ 9 Abs. 4
-PStG).
-*4) Zur Ausstellung der Todesbestätigung ist der Arzt verpflichtet,
-der die Totenbeschau vorgenommen hat. Die Bestätigung ist nicht
-erforderlich, wenn der Tod vom Leiter einer Krankenanstalt
-angezeigt wird (§ 9 Abs. 4 PStG).
+Anlage 2
+Rückseite
+(Anm.: Anlage (Formular) nicht darstellbar!)
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR40001616","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
+<!-- {"label":"Anl. 2a","id":"NOR40023978","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 MUSTER Anlage 2a
 (Vorderseite)
@@ -604,7 +521,7 @@ der Geburt *2) Kind *2)
 o ledig o verheiratet o verwitwet o geschieden o ehelich
 o unehelich
 --------------------------------------------------------------------
-Tag und Ort der Eheschließung sowie Behörde und Nr. der
+Tag und Ort der Eheschließung sowie Behörde und Nr.der
 Ehe Eintragung
 der
 Mut- ---------------------------------------------------------------
@@ -626,35 +543,9 @@ Eingetragen am:
 Staatsangehörigkeit des Vaters (kein Nachweis erforderlich)
 ---------------------------------------------------------------
 Staatsangehörigkeit der Mutter (kein Nachweis erforderlich)
-(Rückseite)
-(Anm.: Muster (Formular) nicht darstellbar)
-Hinweise für den Anzeigenden
-Die Geburt eines tot geborenen Kindes ist spätestens am folgenden Werktag der nach dem Ort der Geburt zuständigen Personenstandsbehörde anzuzeigen (§§ 18 und 27 PStG).
-Die Anzeige der Geburt obliegt der Reihe nach:
-- 1. dem Leiter der Krankenanstalt, in der das Kind geboren worden
-ist;
-- 2. dem Arzt oder der Hebamme, die bei der Geburt anwesend waren;
-- 3. dem Vater oder der Mutter, wenn sie dazu innerhalb der
-Anzeigefrist imstande sind;
-- 4. der Behörde oder der Dienststelle der Bundesgendarmerie, die
-Ermittlungen über die Geburt durchführt;
-- 5. sonstigen Personen, die von der Geburt auf Grund eigener
-Wahrnehmungen Kenntnis haben.
-Die Anzeige hat, soweit der Anzeigenpflichtige dazu in der Lage ist, alle Angaben zu enthalten, die für Eintragungen in den Personenstandsbüchern benötigt werden.
-Für die Beurkundung einer Totgeburt werden benötigt:
-- 1. die Heiratsurkunde der Eltern des ehelichen oder die
-Geburtsurkunde (gegebenenfalls auch die Heiratsurkunde) der
-Mutter des unehelichen Kindes; gegebenenfalls der Nachweis der
-Auflösung (Nichtigerklärung) der Ehe;
-- 2. der Nachweis des Hauptwohnsitzes der Eltern (der Mutter);
-- 3. die Geburts- und die Todesbestätigung, wenn die Anzeige nicht vom
-Leiter einer Krankenanstalt erstattet wird (siehe unten stehendes
-Feld).
-Der Standesbeamte kann die Vorlage weiterer Urkunden und Nachweise verlangen, wenn die allgemein verlangten Urkunden und Nachweise zur ordnungsgemäßen Beurkundung der Totgeburt nicht ausreichen.
-(Anm.: Muster (Formular) nicht darstellbar)
---------------------------------------------------------------------
-*1) Anschift der Krankenanstalt oder der Wohnung, in der das Kind geboren worden ist, sonst möglichst genaue Bezeichnung des Geburtsortes
-*2) Zutreffendes bitte ankreuzen
+Anlage 2a
+Rückseite
+(Anm.: Anlage (Formular) nicht darstellbar!)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12065210","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
@@ -763,28 +654,24 @@ Anlage 5
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12065211","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 6","id":"NOR40023979","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 Anlage 6
 ---------------------
 1. Blatt Vorderseite
-(Anm.: Anlage 6 (1. Blatt Vorderseite) nicht darstellbar, es wird
-daher auf die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 6 (1. Blatt Vorderseite) nicht darstellbar!)
 Anlage 6
 ---------------------
 1. Blatt Rückseite
-(Anm.: Anlage 6 (1. Blatt Rückseite) nicht darstellbar, es wird
-daher auf die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 6 (1. Blatt Rückseite) nicht darstellbar!)
 Anlage 6
 ---------------------
 2. Blatt Vorderseite
-(Anm.: Anlage 6 (2. Blatt Vorderseite) nicht darstellbar, es wird
-daher auf die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 6 (2. Blatt Vorderseite) nicht darstellbar!)
 Anlage 6
 ---------------------
 2. Blatt Rückseite
-(Anm.: Anlage 6 (2. Blatt Rückseite) nicht darstellbar, es wird
-daher auf die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 6 (2. Blatt Rückseite) nicht darstellbar!)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR12065507","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
@@ -946,32 +833,28 @@ Vermerke
 ---------------------------------------------------------------------
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12065215","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 9","id":"NOR40023980","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 Anlage 9
 -------------
 Vorderseite
-(Anm.: Anlage 9 (Vorderseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 9 (Vorderseite) nicht darstellbar!)
 Anlage 9
 -------------
 Rückseite
-(Anm.: Anlage 9 (Rückseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 9 (Rückseite) nicht darstellbar!)
 
 ## Anl. 9a
-<!-- {"label":"Anl. 9a","id":"NOR12065216","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 9a","id":"NOR40023981","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 Anlage 9a
 -------------
 Vorderseite
-(Anm.: Anlage 9a (Vorderseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 9a (Vorderseite) nicht darstellbar!)
 Anlage 9a
 -------------
 Rückseite
-(Anm.: Anlage 9a (Rückseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 9a (Rückseite) nicht darstellbar!)
 
 ## Anl. 10
 <!-- {"label":"Anl. 10","id":"NOR12065217","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
@@ -981,11 +864,24 @@ die gedruckte Form des BGBl. verwiesen.)
 (Anm.: Anlage 10 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 10a
-<!-- {"label":"Anl. 10a","id":"NOR12062504","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"Anl. 10a","id":"NOR40023982","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
-Anlage 10a
-----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Anlage 10a**
+**MERKBLATT**
+für die Verlassenschaftsabhandlung
+Die Personenstandsbehörden sind verpflichtet, das für den Wohnort eines Verstorbenen zuständige Bezirksgericht vom Todesfall zu verständigen.
+Die Todesfallsaufnahme wird durch den hiefür zuständigen öffentlichen Notar als Gerichtskommissär errichtet.
+Es empfiehlt sich, zur Todesfallsaufnahme - soweit vorhanden - folgende Unterlagen vorzubereiten und mitzubringen:
+- 1. Namen, Adressen, Stand und Geburtsdaten der nächsten Verwandten,
+- 2. Standesdokumente*1) des Verstorbenen,
+- 3. letztwillige Verfügungen,
+- 4. Beschlüsse über die Betrauung mit der Obsorge (Vormundschaft), Beschlüsse über die Bestellung zum Sachwalter,
+- 5. letzte Pensionsabschnitte des Verstorbenen,
+- 6. kurze Aufstellung und Belege über den Nachlass, Bank-, Spar- und Wertpapierkonten, Versicherungsbelege, insbesondere Lebensversicherungspolizzen, Grundbuchsauszüge, Grundbesitzbögen und Einheitswertbescheide, Übergabsverträge, Firmenbuchauszüge, KFZ-Papiere, etc.
+- 7. Aufstellung und Belege über Schulden sowie Auslagen anlässlich der letzten Krankheit, des Todesfalles und des Begräbnisses.
+Eine sorgfältige Vorbereitung der Todesfallsaufnahme vereinfacht das Verlassenschaftsverfahren.
+---------------------------------------------------------------------
+*1) Vor allem Abschrift aus dem Sterbebuch, Geburtsurkunde, ggf. Heiratsurkunde, Staatsbürgerschaftsnachweis, Meldezettel.
 
 ## Anl. 11
 <!-- {"label":"Anl. 11","id":"NOR12065510","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
@@ -1173,57 +1069,11 @@ die gedruckte Form des BGBl. verwiesen.)
 (Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR12065513","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
+<!-- {"label":"Anl. 16","id":"NOR40023983","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 Anlage 16
-------------
-(Rückseite)
-MUSTER
----------------------------------------------------------------------
-Nach § 93a ABGB kann eine Person, deren Ehe durch Tod oder Scheidung/Aufhebung aufgelöst ist, einen früheren Familiennamen, so sie einen (bislang verdeckten) Geschlechtsnamen hat, auch diesen, wieder aufnehmen.
-Ein Familienname, der von einem früheren Ehegatten aus geschiedener oder aufgehobener Ehe abgeleitet wird, darf nur wieder angenommen werden, wenn aus dieser früheren Ehe Nachkommenschaft vorhanden ist. Alle Erklärungen sind in öffentlicher oder öffentlich beglaubigter Urkunde gegenüber dem zuständigen Standesbeamten abzugeben. Zuständig zur Entgegennahme ist der Standesbeamte, der das Ehebuch führt; falls die Ehe im Ausland geschlossen wurde, der Standesbeamte des Standesamtes Wien-Innere Stadt (§ 54 Abs. 2 Z 6 PStG). Zur Beurkundung (Beglaubigung) der Erklärungen ist jeder Standesbeamte berechtigt.
-Die angeführten Erklärungen können gemäß § 13 IPR-Gesetz nur dann wirksam abgegeben werden, wenn das Personalstatut (§ 9, gegebenenfalls auch 3 5 Gesetzes) des Namensträgers das österreichische Recht ist.
-Aktenvermerk
-Vorgelegt wurden:
-Staatsbürgerschaftsnachweis des Ehegatten, der den früheren
-Familiennamen wieder annehmen will
-O -------------------------------------------------------------------
-Heiratsurkunde der letzten Eheschließung
-O -------------------------------------------------------------------
-Urteil über die Scheidung oder Aufhebung dieser Ehe, gegebenenfalls
-auch Bescheid des Bundesministers für Justiz üer (Anm.: richtig:
-über) die Anerkennung der ausländischen Eheentscheidung (Original
-oder beglaubigte Abschrift) bzw. Sterbeurkunde des Ehegatten.
-O -------------------------------------------------------------------
-Heiratsurkunde der Ehe, durch deren Eingehung der wiederanzunehmende
-Name erworben wurde
-(nur bei Wiederannahme eines früheren Ehenamens)
-O -------------------------------------------------------------------
-Urteil über die Scheidung oder Aufhebung der Ehe, gegebenenfalls auch
-Bescheid des Bundesministers für Justiz,
-bzw. Sterbeurkunde des Ehegatten
-O -------------------------------------------------------------------
--------------------------------------------------------------------
-Nachweis, daß lebende Nachkommenschaft aus dieser Ehe vorhanden ist
-(z.B. Abschrift neueren Datums aus dem Geburtenbuch des Nachkommens
-oder Meldebestätigung)
-O -------------------------------------------------------------------
------------------ -----------------
-(Datum) (Standesbeamter)
-Erledigungsvermerke
-O Vermerk im Ehebuch (P 27.2.1. DA)
-O Eintragung im Namensverzeichnis (P 5.4 DA)
-O Ausstellung einer Bestätigung (§ 32 Abs. 2 PStV)
-O Ablichtung zum Sammelakt (Zweitbuch) (P 3.2.2. und 39 DA)
-O Mitteilung an Staatsbürgerschaftsevidenzstelle (§ 18 Abs (Anm.:
-richtig: Abs.) 2 Z 2
-lit. a PStV
-O Mitteilung an Wählerevidenz (§ 18 Abs. 2 Z 2 lit. c PStV)
-O Mitteilung an Bundespolizeidirektion Wien EKF (§ 28 Abs. 2 Z 2
-lit. b PStV
-O Mitteilung an Militärkommando (§ 18 Abs. 2 Z 2 lit. d PStV)
------------------ -----------------
-(Datum) (Standesbeamter)
+Rückseite
+(Anm.: Anlage (Formular) nicht darstellbar!)
 
 ## Anl. 17
 <!-- {"label":"Anl. 17","id":"NOR12065514","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
@@ -1267,105 +1117,35 @@ O Mitteilung an Militärkommando (§18 Abs.1 Z7 lit.d PStV)
 (Datum) (Standesbeamter)
 
 ## Anl. 18
-<!-- {"label":"Anl. 18","id":"NOR12065515","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
+<!-- {"label":"Anl. 18","id":"NOR40023984","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
 
 Anlage 18
-------------
-(Vorderseite)
-MUSTER
-O BEURKUNDUNG O BEGLAUBIGUNG DER ANERKENNUNG DER VATERSCHAFT
-O MITTEILUNG DER ANERKENNUNG DER VATERSCHAFT
-UND HINWEIS AUF DAS WIDERSPRUCHSRECHT (Bitte Rückseite beachten!)
-Zutreffendes bitte ankreuzen x
----------------------------------------------------------------------
-Aufgenommen vor (Behörde und Tag)
----------------------------------------------------------------------
-Leiter der Amtshandlung und anwesende Beteiligte
----------------------------------------------------------------------
-Gegenstand der Verhandlung: Anerkennung der Vaterschaft
-Anerkennender (Familienname, ggf. gemeinsamer Familienname und
-Vornamen; Tag, Ort und Eintragung der Geburt; Staatsangehörigkeit;
-Beruf; Wohnanschrift; Religionszugehörigkeit)
----------------------------------------------------------------------
-Gesetzliche(r) Vertreter des Anerkennenden (Familienname und
-Vornamen; Beruf; Wohnanschrift - Behörde)
-O kraft Gesetzes
-O auf Grund des Beschlusses des Bezirksgerichtes (Bezeichnung, Tag
-und GZ)
----------------------------------------------------------------------
-Kind (Familienname, ggf. gemeinsamer Familienname und Vornamen; Tag -
-bei einem ungeborenen Kind voraussichtlicher Tag -, Ort und
-Eintragung der Geburt; Staatsangehörigkeit; Beruf; Wohnanschrift;
-Religionszugehörigkeit)
----------------------------------------------------------------------
-Mutter (Familienname, ggf. gemeinsamer Familienname und Vornamen;
-Tag, Ort und Eintragung der Geburt; Staatsangehörigkeit; Beruf;
-Wohnanschrift; Religionszugehörigkeit)
-Gesetzliche(r) Vertreter des Kindes
----------------------------------------------------------------------
-O Mutter
-O Andere(r) gesetzliche(r) Vertreter (Familienname und Vornamen;
-Beruf; Wohnanschrift - Behörde)
-O kraft Gesetzes
-O auf Grund des Beschlusses des Bezirksgerichtes (Bezeichnung, Tag
-und GZ)
----------------------------------------------------------------------
-Der Anerkennende erklärt:
-1. Ich anerkenne die Vaterschaft zu dem Kind.
-2. Ich habe der Mutter des Kindes (möglichst Angabe des Zeitpunktes)
-beigewohnt.
--------------------------------
-(Unterschrift des Anerkennenden)
-Der (Die) gesetzliche(n)
-Vertreter des Anerkennenden
-willigt (willigen)
-in dessen Anerkennungserklärung
-ein. Vor mir:
----------------------------- --------------------------------
-(Unterschrift der (des) (Standesbeamter - nur bei
-gesetzlichen Vertreter(s)) Beurkundung)
----------------------------------------------------------------------
+Vorderseite
+(Anm.: Anlage (Formular) nicht darstellbar!)
 Anlage 18
-------------
-(Rückseite)
-MUSTER
----------------------------------------------------------------------
-BEGLAUBIGUNG
-Die eigenhändige Unterschrift des Anerkennenden, ggf. der (des)
-gesetzlichen Vertreters (Familiennamen und Vornamen)
-wird hiemit beglaubigt
----------------------- ----------------- -------------------
-(Personenstandsbehörde) (Ort und Tag der (Standesbeamter)
-Beglaubigung)
----------------------------------------------------------------------
----------------------------------------------------------------------
-Dem (Der)
-ÜBERMITTLUNG
----------------------------
-(Personenstandsbehörde)
-O wird diese Ausfertigung unter Hinweis auf § 163c Abs. 1 zweiter Satz ABGB sowie § 54 Abs. 2 und 3 PStG unter Anschluß von drei Abschriften übermittelt.
-O Die Angaben des Anerkennenden zu seiner Person stimmen mit der von ihm vorgelegten Geburtsurkunde überein.
------------------------ ---------------------
-(Datum) (Standesbeamter)
----------------------------------------------------------------------
----------------------------------------------------------------------
-Behörde
---------------------------------- VERSTÄNDIGUNG DER
-An
-----------------------------------------------------
-(Familienname und Vornamen, Wohnanschrift - Behörde) Sie werden als O Mutter O Kind O gesetzliche(r) Vertreter des Kindes vom umseitigen Vaterschaftsanerkenntnis verständigt und darauf hingewiesen, daß Sie innerhalb eines Jahres ab Kenntnis gegen dieses Vaterschaftsanerkenntnis bei Gericht Widerspruch erheben können. Diese Frist beginnt, wenn Sie nicht schon vorher von dem Vaterschaftsanerkenntnis Kenntnis erhalten haben, jedenfalls mit dieser Verständigung.
-Die Mutter muß den Widerspruch in jedem Fall selbst erklären, bedarf jedoch der Einwilligung ihrer (ihres) gesetzlichen Vertreter(s), wenn sie nicht voll geschäftsfähig, vor allem wenn sie minderjährig ist. Das nicht voll geschäftsfähige, vor allem des minderjährige Kind muß den Widerspruch durch seine(n) gesetzlichen Vertreter erklären, der (die) jedoch der Zustimmung des Kindes bedarf (bedürfen), wenn es mündig ist, d. h. das 14. Lebensjahr vollendet hat. Das voll geschäftsfähige Kind muß den Widerspruch selbst erklären.
------------------------ ---------------------
-(Datum) (Standesbeamter)
----------------------------------------------------------------------
----------------------------------------------------------------------
-ERLEDIGUNGSVERMERK der zur Entgegennahme zuständigen Personenstandsbehörde:
-O Vermerk im Geburtenbuch (P 26.1.1 DA)
-O Bestätigung über Entgegennahme des Vaterschaftsanerkenntnisses
-(§ 32 Abs. 2 PStV)
-O Verständigung der Widerspruchsberechtigten (§ 54 Abs. 4 PStG)
-O Mitteilung an Jugendwohlfahrtsträger (§ 18 Abs. 1 Z 1 PStV)
-O Ausfertigung zum Sammelakt (Zweitbuch) (P 3.2.1 und 39 DA)
------------------------ ---------------------
-(Datum) (Standesbeamter)
----------------------------------------------------------------------
+Rückseite
+(Anm.: Anlage (Formular) nicht darstellbar!)
+
+## Anl. 18a
+<!-- {"label":"Anl. 18a","id":"NOR40023985","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
+
+**Anlage 18a**
+(Anm.: Anlage (Formular) nicht darstellbar!)
+
+## Anl. 18b
+<!-- {"label":"Anl. 18b","id":"NOR40023986","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
+
+**Anlage 18b**
+(Anm.: Anlage (Formular) nicht darstellbar!)
+
+## Anl. 19
+<!-- {"label":"Anl. 19","id":"NOR40023987","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
+
+**Anlage 19**
+(Anm.: Anlage (Formular) nicht darstellbar!)
+
+## Anl. 20
+<!-- {"label":"Anl. 20","id":"NOR40023988","since":"2001-09-12","amended_by":"BGBl. II Nr. 338/2001"} -->
+
+**Anlage 20**
+(Anm.: Anlage (Formular) nicht darstellbar!)
