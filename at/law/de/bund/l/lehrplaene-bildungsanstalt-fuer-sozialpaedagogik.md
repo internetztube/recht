@@ -57,6 +57,11 @@ hinsichtlich des 3. Semesters mit 1. September 1997 und
 hinsichtlich des 4. Semesters mit 1. Februar 1998
 außer Kraft.
 
+## Art. 3 § 4
+<!-- {"label":"Art. 3 § 4","id":"NOR40042159","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
+
+§ 4. Artikel IIa sowie jeweils der Abschnitt I (Allgemeine Bestimmungen) und der Abschnitt IV (Stundentafel) der Anlagen I, II und III dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 treten mit 1. September 2003 in Kraft.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12112041","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
 
