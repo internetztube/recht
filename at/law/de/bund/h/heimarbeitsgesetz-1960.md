@@ -112,6 +112,35 @@ language_status: "official"
 **Regelung für Zwischenmeister und Mittelspersonen**
 § 19. Auf Zwischenmeister und Mittelspersonen, die unter die Bestimmungen des § 3 oder des § 4 fallen, finden hinsichtlich des Feiertagsentgeltes die Vorschriften des § 18 Anwendung, jedoch kann durch Heimarbeitsgesamtvertrag oder Heimarbeitstarif die Höhe des Zuschlages mit einem anderen Hundertsatz und der Zeitpunkt, in dem der Zuschlag zu leisten ist, abweichend festgesetzt werden.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR12094757","since":"1977-01-01","amended_by":"BGBl. Nr. 391/1976"} -->
+
+**Anrechnungsbestimmungen**
+§ 20a. (1) Für die Bemessung des Urlaubsausmaßes sind Beschäftigungsverhältnisse und Zeiten eines Arbeitsverhältnisses bei demselben Auftraggeber (Arbeitgeber), die keine längeren Unterbrechungen als jeweils drei Monate aufweisen, zusammenzurechnen. Diese Zusammenrechnung unterbleibt jedoch, wenn die Unterbrechung des Beschäftigungsverhältnisses dadurch eingetreten ist, daß es der Heimarbeiter ohne wichtigen Grund vorzeitig aufgelöst hat oder die Unterbrechung des Arbeitsverhältnisses durch eine Kündigung des Arbeitsverhältnisses seitens des Arbeitnehmers, durch einen vorzeitigen Austritt ohne wichtigen Grund oder eine vom Arbeitnehmer verschuldete Entlassung eingetreten ist.
+(2) Für die Bemessung des Urlaubsausmaßes sind anzurechnen:
+- 1. die in einem anderen Beschäftigungsverhältnis (Arbeitsverhältnis) im Inland zugebrachte Beschäftigungszeit (Dienstzeit), sofern sie mindestens je sechs Monate gedauert hat;
+- 2. die über die Erfüllung der allgemeinen Schulpflicht hinausgehende Zeit eines Studiums an einer inländischen allgemeinbildenden höheren oder einer berufsbildenden mittleren oder höheren Schule oder einer Akademie im Sinne des Schulorganisationsgesetzes 1962, BGBl. Nr. 242, oder an einer diesen gesetzlich geregelten Schularten vergleichbaren Schule, in dem für dieses Studium nach den schulrechtlichen Vorschriften geltenden Mindestausmaß, höchstens jedoch im Ausmaß von vier Jahren. Als Zeitpunkt des möglichen Studienabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzusehen. Zeiten des Studiums an einer vergleichbaren ausländischen Schule sind wie inländische Schulzeiten anzurechnen, wenn das Zeugnis einer solchen ausländischen Schule im Sinne der Europäischen Konvention über die Gleichwertigkeit von Reifezeugnissen (BGBl. Nr. 44/1957) oder eines entsprechenden internationalen Abkommens für die Zulassung zu den Universitäten als einem inländischen Reifezeugnis gleichwertig anzusehen ist oder wenn es nach den Bestimmungen des Schulunterrichtsgesetzes (Bundesgesetz vom 6. Feber 1974, BGBl. Nr. 139) über die Nostrifikation ausländischer Zeugnisse nostrifiziert werden kann;
+- 3. die gewöhnliche Dauer eines mit Erfolg abgeschlossenen Hochschulstudiums bis zum Höchstausmaß von fünf Jahren;
+- 4. Zeiten, für welche eine Haftentschädigung gemäß § 13a Abs. 1 oder § 13c Abs. 1 des Opferfürsorgegesetzes 1947, BGBl. Nr. 183, gebührt. Diese Anrechnung findet nicht statt, soweit ein Arbeitsverhältnis während der Haft aufrechtgeblieben und aus diesem Grund für die Urlaubsdauer zu berücksichtigen ist;
+- 5. Zeiten der Tätigkeit als Entwicklungshelfer für eine Entwicklungshilfeorganisation im Sinne des § 1 Abs. 2 des Bundesgesetzes vom 10. Juli 1974, BGBl. Nr. 474;
+- 6. Zeiten einer im Inland zugebrachten selbständigen Erwerbstätigkeit, sofern sie mindestens je sechs Monate gedauert hat.
+(3) Zeiten nach Abs. 2 Z 1, 5 und 6 sind insgesamt nur bis zum Höchstausmaß von fünf Jahren anzurechnen. Zeiten nach Z 2 sind darüber hinaus bis zu einem Höchstausmaß von weiteren zwei Jahren anzurechnen.
+(4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR12094759","since":"1977-01-01","amended_by":"BGBl. Nr. 391/1976"} -->
+
+**Erkrankung während des Urlaubes**
+§ 21a. (1) Erkrankt (verunglückt) ein Heimarbeiter während des Urlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so werden auf Werktage fallende Tage der Erkrankung, an denen der Heimarbeiter durch die Erkrankung arbeitsunfähig war, auf das Urlaubsausmaß nicht angerechnet, wenn die Erkrankung länger als drei Kalendertage gedauert hat.
+(2) Übt ein Heimarbeiter während seines Urlaubes eine dem Erholungszweck widersprechende Erwerbstätigkeit aus, so findet Abs. 1 keine Anwendung, wenn die Erkrankung (der Unglücksfall) mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
+(3) Der Heimarbeiter hat dem Auftraggeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Heimarbeiter zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederaufnahme der Beschäftigung hat der Heimarbeiter ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Heimarbeiter während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Heimarbeiter diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12094761","since":"1977-01-01","amended_by":"BGBl. Nr. 391/1976"} -->
+
+**Ablöseverbot**
+§ 22a. Vereinbarungen zwischen Auftraggeber und Heimarbeiter, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Auftraggebers vorsehen, sind rechtsunwirksam.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12094770","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
 
