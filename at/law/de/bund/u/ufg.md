@@ -51,7 +51,7 @@ language_status: "official"
 § 5. Zur Durchführung von Maßnahmen nach diesem Bundesgesetz können entweder Annuitäten- und Zinsenzuschüsse oder Investitionszuschüsse, für laufende Altlastensanierungs- oder -sicherungsmaßnahmen gemäß § 30 Z 1 und 3 auch sonstige Zuschüsse, gewährt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12141272","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12141887","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen nach diesem Bundesgesetz werden aufgebracht
@@ -60,7 +60,7 @@ language_status: "official"
 - 3. für Zwecke der Altlastensanierung (§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung).
 (2) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 2000 jeweils Förderungen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) höchstens in dem Ausmaß zusagen, das insgesamt dem Barwert von jährlich 3 900 Millionen Schilling entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen Vorjahr als Vorgriff auf das Folgejahr an Förderungen zugesagt werden.
 (2a) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 2000 zusätzlich zu den Förderungen nach Abs. 2 im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff.) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 2 300 Millionen Schilling entspricht.
-(2b) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 bis 2000 zusätzlich zu den Förderungen nach Abs. 2 und 2a im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff.) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 2 000 Millionen Schilling entspricht.
+(2b) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 bis 2000 zusätzlich zu den Förderungen nach Abs. 2 und 2a im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 3 000 Millionen Schilling entspricht.
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
 (3) Der Aufwand für Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 5 und 6 sowie § 30 Z 3 und 4 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen.
 (4) Der Bundesminister für Umwelt, Jugend und Familie kann für Förderungen nach diesem Bundesgesetz zusätzlich auch Mittel aus den EU-Strukturfonds heranziehen.
@@ -447,7 +447,7 @@ VI. Abschnitt:
 § 36. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12141270","since":"1998-01-01","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 37","id":"NOR12141888","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
@@ -459,7 +459,7 @@ VII. Abschnitt:
 - b) Ansuchen nach § 18 Abs. 1 bis 4 und Art. 11 WBFG erledigen, sofern sie bis 31. Dezember 1992 eingebracht wurden. In diesen Fällen dürfen die Förderungswerber bei wirtschaftlicher Betrachtungsweise nicht besser gestellt werden, als sie bei einer Neuantragstellung nach § 19 dieses Bundesgesetzes zum seinerzeitigen Zeitpunkt der Antragstellung nach § 18 WBFG gestellt gewesen wären;
 - c) Stundungen gewähren, Laufzeiten verlängern, Sicherheiten freigeben und Verzugszinsen nachlassen.
 (5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen.
-(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 4 300 Millionen Schilling zu bedecken.
+(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 5 300 Millionen Schilling einschließlich der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 für die Abwicklung der Sondertranchen entstehenden Kosten zu bedecken.
 (5b) Der Fonds ist ermächtigt, vorbereitende wirtschaftliche Analysen für Maßnahmen anzustellen, welche Auswirkungen auf den Finanzstatus zur Folge haben.
 (5c) Nach Abschluß der vorbereitenden wirtschaftlichen Analysen ist der Fonds im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, aushaftende Darlehensforderungen gemäß WBFG zu verkaufen. Durch den Verkauf bleibt die Befreiung von den Rechtsgebühren gemäß § 8 Abs. 2 UWFG unberührt.
 (5d) Soweit die Forderungen gemäß Abs. 5c nicht verkauft werden, kann der Fonds Darlehensschuldnern aushaftender Forderungen, soweit diese die noch nicht fällige Darlehensschuld durch Leistung eines einmaligen Tilgungsbetrages vorzeitig zurückzahlen, einen Nachlaß gewähren. Dabei ist der Barwert nach finanzmathematischen Methoden zu berechnen. Der Fonds hat die Vorgangsweise hinsichtlich der Tilgungen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Das Ansuchen auf vorzeitige Rückzahlung ist bei der Geschäftsführung des Fonds einzubringen.
