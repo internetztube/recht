@@ -1063,6 +1063,12 @@ Rückgabe nicht verbrauchter Sprengstoffe und Zündmittel.
 § 156. (1) Die nicht verbrauchten Sprengstoffe und Zündmittel müssen von Sprengörtern unter Tage, wenn diese länger als 32 Stunden außer Belegung stehen, über Tage jedesmal nach beendeter Schicht, in den im § 154 Abs. 2 genannten Behältern in den Ausgaberaum zurückgebracht werden.
 (2) Die Berghauptmannschaft kann für die Rückstellung der Sprengstoffe und Zündmittel eine kürzere oder längere Zeitspanne als 32 Stunden festsetzen, wenn dies im Hinblick auf die Sicherheit der Aufbewahrung oder die Lagerbeständigkeit der Sprengstoffe und Zündmittel erforderlich oder zulässig erscheint.
 
+## § 157
+<!-- {"label":"§ 157","id":"NOR40008755","since":"1997-07-01","amended_by":"BGBl. II Nr. 108/1997"} -->
+
+**5. Schießarbeit.**
+§ 157. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
+
 ## § 158
 <!-- {"label":"§ 158","id":"NOR40008756","since":"1975-10-01"} -->
 
@@ -1161,6 +1167,11 @@ Elektrische Zündung.
 <!-- {"label":"§ 171","id":"NOR40008769","since":"1975-10-01"} -->
 
 § 171. Elektrische Zünder dürfen nur mit einer Zündmaschine und aus gedeckter Stellung gezündet werden. Das Zünden mittels Starkstromes oder anderer Stromquellen ist verboten.
+
+## § 172
+<!-- {"label":"§ 172","id":"NOR40008770","since":"1997-07-01"} -->
+
+§ 172. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
 
 ## § 173
 <!-- {"label":"§ 173","id":"NOR40008771","since":"1975-10-01"} -->
@@ -1855,6 +1866,21 @@ Verbot der Schießarbeit.
 Fluchtörter.
 § 281. In schlagwetter- und kohlenstaubgefährdeten Gruben ist für jedes Sprengort ein Fluchtort zu bestimmen und als solches zu bezeichnen. Dieses Fluchtort darf nicht im ausziehenden Wetterstrom des Sprengortes liegen.
 
+## § 282
+<!-- {"label":"§ 282","id":"NOR40008880","since":"1997-07-01"} -->
+
+§ 282. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
+
+## § 283
+<!-- {"label":"§ 283","id":"NOR40008881","since":"1997-07-01"} -->
+
+§ 283. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
+
+## § 284
+<!-- {"label":"§ 284","id":"NOR40008882","since":"1997-07-01"} -->
+
+§ 284. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
+
 ## § 285
 <!-- {"label":"§ 285","id":"NOR40008883","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -1981,6 +2007,61 @@ Fernsprechverbindung.
 5. Lärmverhütung.
 § 314. Lärm von Maschinen und Geräten, der das Erkennen von Gefahren erschwert, ist möglichst zu verhindern.
 
+## § 315
+<!-- {"label":"§ 315","id":"NOR40008913","since":"1997-07-01"} -->
+
+§ 315. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 316
+<!-- {"label":"§ 316","id":"NOR40008914","since":"1997-07-01"} -->
+
+§ 316. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 317
+<!-- {"label":"§ 317","id":"NOR40008915","since":"1997-07-01"} -->
+
+§ 317. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 318
+<!-- {"label":"§ 318","id":"NOR40008916","since":"1997-07-01"} -->
+
+§ 318. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 319
+<!-- {"label":"§ 319","id":"NOR40008917","since":"1997-07-01"} -->
+
+§ 319. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 320
+<!-- {"label":"§ 320","id":"NOR40008918","since":"1997-07-01"} -->
+
+§ 320. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 321
+<!-- {"label":"§ 321","id":"NOR40008919","since":"1997-07-01"} -->
+
+§ 321. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 322
+<!-- {"label":"§ 322","id":"NOR40008920","since":"1997-07-01"} -->
+
+§ 322. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 323
+<!-- {"label":"§ 323","id":"NOR40008921","since":"1997-07-01"} -->
+
+§ 323. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 324
+<!-- {"label":"§ 324","id":"NOR40008922","since":"1997-07-01"} -->
+
+§ 324. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
+## § 325
+<!-- {"label":"§ 325","id":"NOR40008923","since":"1997-07-01"} -->
+
+§ 325. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
+
 ## § 328
 <!-- {"label":"§ 328","id":"NOR40008928","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -2097,6 +2178,11 @@ Sanitäre Einrichtungen.
 <!-- {"label":"§ 345","id":"NOR40008945","since":"1975-10-01"} -->
 
 § 345. Bohrhämmer sind mit besonderen Vorrichtungen zu halten oder zu stützen, soweit es die Arbeit zuläßt.
+
+## § 346
+<!-- {"label":"§ 346","id":"NOR40008946","since":"1997-07-01"} -->
+
+§ 346. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
 
 ## § 347
 <!-- {"label":"§ 347","id":"NOR40008947","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
