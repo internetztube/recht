@@ -360,10 +360,13 @@ Erfolgt keine Antragstellung gemäß Z 1 oder Bekanntgabe des Preises gemäß Z 
 ## Art. 1 § 15c
 <!-- {"label":"Art. 1 § 15c","id":"NOR40026530","since":"2000-07-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
-**Sonstige nachträgliche Übertragung in das Eigentum**
-§ 15c. (1) Beabsichtigt eine Bauvereinigung die nachträgliche Übertragung von Wohnungen oder Geschäftsräumen in das Eigentum (Miteigentum) oder die Einräumung des Wohnungseigentums, kann sie nach insgesamt zehnjähriger Überlassung in Miete oder sonstige Nutzung ohne das Vorliegen der weiteren Voraussetzungen des § 15b Abs. 1 die Mieter oder sonstigen Nutzungsberechtigten unter Setzung einer Frist von sechs Monaten zur Antragstellung einladen.
-(2) Auf Grund eines Antrages gemäß Abs. 1 hat die Bauvereinigung binnen drei Monaten die gerichtliche Festsetzung des Preises für die nachträgliche Übertragung in das Wohnungseigentum zu beantragen. Sagt die Bauvereinigung dem Mieter oder sonstigen Nutzungsberechtigten binnen drei Monaten nach Rechtskraft der Entscheidung schriftlich die Einräumung des Wohnungseigentumsrechtes an seiner Wohnung (Geschäftsraum) zu und nimmt der Mieter oder sonstige Nutzungsberechtigte diese Zusage binnen weiterer drei Monate schriftlich an, wird er zu diesem Zeitpunkt Wohnungseigentumsbewerber im Sinne des § 23 des Wohnungseigentumsgesetzes 1975.
-(3) Im übrigen gilt § 15b Abs. 3 bis 7.
+Anspruch auf nachträgliche Übertragung in das Wohnungseigentum
+§ 15c. Der Mieter oder sonstige Nutzungsberechtigte hat bei Vorliegen der Voraussetzungen des § 15b einen Anspruch auf Übertragung der Wohnung (des Geschäftsraumes) in das Wohnungseigentum:
+- a) bei unter Zuhilfenahme öffentlicher Mittel errichteten Wohnungen (Geschäftsräumen), wenn die Förderung aufrecht ist und neben dem Entgelt nach dem 30. Juni 2000 ein Einmalbetrag im Ausmaß von mehr als 50 € pro Quadratmeter Nutzfläche eingehoben worden ist:
+  - 1. aus Anlass der erstmaligen Überlassung zur Finanzierung von Grund- und/oder Baukosten, sofern die Zusicherung der öffentlichen Förderungsmittel nach dem 30. Juni 2000 erfolgt ist,
+  - 2. aus Anlass einer späteren Überlassung zur Finanzierung von Grundkosten, sofern bis zum Ablauf einer zehnjährigen Miet- oder Nutzungsdauer keine Umfinanzierung gemäß § 17a Abs. 1 erfolgt ist,
+- b) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+Der Satz in der Höhe von 50 € gemäß lit. a vermindert oder erhöht sich jeweils zum 1. April entsprechend den durchschnittlichen Änderungen des von der Statistik Österreich für das vorangegangene Jahr verlautbarten Verbraucherpreisindex 1996 oder eines an seine Stelle getretenen Index.
 
 ## Art. 1 § 15d
 <!-- {"label":"Art. 1 § 15d","id":"NOR40008347","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
