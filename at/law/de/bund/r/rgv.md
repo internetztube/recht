@@ -160,6 +160,35 @@ Versetzung
 
 § 35. Für Beamte, die im Bezug der Trennungsgebühr stehen, findet § 24 sinngemäß Anwendung.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12093291","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§37. (1) Der Amtsvorstand hat die Reiserechnung einzusehen und auf ihr zu vermerken, ob ein amtlicher Auftrag für die Dienstreise (Dienstverrichtung im Dienstort) oder eine Dienstzuteilung vorlag und die Bestimmungen dieser Verordnung eingehalten wurden. Dies gilt sinngemäß auch für Übersiedlungen.
+(2) Der Rechnungsleger ist für die Richtigkeit der Angaben in der Reiserechnung, der Amtsvorstand für die Richtigkeit des von ihm beigesetzten Vermerkes verantwortlich.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12093292","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§38. Die anweisende Dienststelle überprüft die Reiserechnung und veranlaßt ohne Verzug die Auszahlung des gebührlich befundenen Betrages.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12093293","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+II. HAUPTSTÜCK
+Sonderbestimmungen
+Gendarmeriedienst
+§39. Der normale Sicherheitsdienst und Patrouillendienst im Überwachungsrayon begründet einen Anspruch auf Tagesgebühr nur dann, wenn die mit der Dienstleistung verbundene Dauer der Abwesenheit von der Dienststelle acht Stunden übersteigt; hiebei gebührt für jede in Anspruch genommene Nachtunterkunft eine Nächtigungsgebühr.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12093294","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§40. Die im §4 festgesetzten Gebühren kommen dem Gendarmeriebeamten nach Maßgabe der besonderen, hinsichtlich der Benützung des Vorspannes und der vorübergehenden Einquartierung jeweils geltenden Verfügungen zu.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12093295","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§41. Einlieferungen und Vorführungen sind in der niedrigsten Wagen(Schiffs)klasse des Massenbeförderungsmittels zu bewirken. Zur Rückreise nach der Einlieferung oder Vorführung gebührt dem Gendarmeriebeamten die seiner Gebührenstufe zukommende Wagen(Schiffs)klasse.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12093296","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
