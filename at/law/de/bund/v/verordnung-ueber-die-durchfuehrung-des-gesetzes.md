@@ -59,12 +59,6 @@ Das Gesuch um Eintragung des Baurechtes ist im Lastenblatte der Grundbuchseinlag
 Bilden die Parzellen, an denen das Baurecht eingeräumt wird, nur einen Teil des Grundbuchskörpers, so sind sie abzuschreiben und in eine neue Grundbuchseinlage zu übertragen, in deren Lastenblatt das Gesuch um Eintragung des Baurechtes anzumerken ist.
 Das weitere Verfahren wird durch die §§ 13 und 14 des Gesetzes vom 26. April 1912, R. G. Bl. Nr. 86, bestimmt. Wenn die Parzellen, an denen das Baurecht eingeräumt wird, in eine neue Grundbuchseinlage übertragen werden, ist in dem Beschlusse, mit dem gemäß § 13, Absatz 2 des Gesetzes zur Anmeldung der ein Vorzugsrecht genießenden Abgaben aufgefordert wird, auch die Grundbuchseinlage anzugeben, von der diese Parzellen abgeschrieben wurden.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR12023198","since":"1930-04-08"} -->
-
-§ 8.
-(Anm.: aufgehoben durch Art. X Abs. 2 Z 3 der V, BGBl. Nr. 74/1930)
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12023199","since":"1912-07-27"} -->
 
@@ -89,12 +83,6 @@ Das Grundbuchsgericht hat über alle Baurechtseinlagen ein alphabetisches Verzei
 - 2. Zahl der Baurechtseinlage;
 - 3. Name der Katastralgemeinde;
 - 4. Anmerkung.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12023202","since":"1930-04-08"} -->
-
-§ 12.
-(Anm.: aufgehoben durch Art. X Abs. 2 Z 3 der V, BGBl. Nr. 74/1930)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12023203","since":"1912-07-27"} -->
