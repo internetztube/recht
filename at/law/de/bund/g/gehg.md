@@ -637,10 +637,10 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) (Anm.: aufgehoben durch BGBl. I Nr. 87/2001)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40047532","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 22","id":"NOR40060185","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Pensionsbeitrag
-§ 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
+§ 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
 (2) Der Pensionsbeitrag beträgt 12,55% der Bemessungsgrundlage. Diese besteht aus
 - 1. dem Gehalt und
 - 2. den als ruhegenussfähig erklärten Zulagen,
@@ -5454,7 +5454,7 @@ Einmalige Abfindung
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40047652","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 175","id":"NOR40060188","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5722,6 +5722,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 
 - 3a. die Aufhebung des § 82 Abs. 5 letzter Satz mit 1. Mai 2004,
 - 4. § 61b Abs. 3 mit 1. September 2004,
 - 5. § 7 Abs. 2 und 3, § 12c Abs. 2, § 13c Abs. 5, § 16a Abs. 5, § 21 Abs. 8, § 37 Abs. 8, § 38 Abs. 8, § 78 Abs. 7, § 79 Abs. 8, § 95 Abs. 9, § 96 Abs. 8, § 105a Abs. 6, § 106 Abs. 3b, § 117d Abs. 4, § 117e Abs. 5 und § 122 Abs. 4 mit 1. Jänner 2005.
+(46) § 20c Abs. 3, § 22 Abs. 1a bis 2a und Abs. 15 sowie die Aufhebung des § 20c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
