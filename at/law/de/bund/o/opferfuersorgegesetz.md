@@ -209,14 +209,14 @@ ab 1.1.2005: 1 235,40 €)
 (Anm.: Abs. 15 aufgehoben durch BGBl. Nr. 352/1970)
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40019738","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 11a","id":"NOR40065060","since":"2005-01-01","amended_by":"BGBl. I Nr. 48/2005"} -->
 
 **Anpassung von Versorgungsleistungen**
 § 11a. (1) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich des Opferfürsorgegesetzes mit Verordnung für verbindlich zu erklären. Der aus dem Ausgleichstaxfonds bereitgestellte Betrag (§ 6 Z 5), die Zulage (§ 11 Abs. 2) und das Sterbegeld (§ 12a) sind mit Wirkung vom 1. Jänner eines jeden Jahres mit diesem Anpassungsfaktor zu vervielfachen.
 (2) Die Regelung des Abs. 1 gilt auch für die Unterhaltsrenten (§ 11 Abs. 5), sofern keine über die Vervielfachung mit dem Anpassungsfaktor hinausgehende Erhöhung des Richtsatzes gemäß § 293 Abs. 1 lit. a ASVG stattfindet. Erfolgt eine derartige besondere Erhöhung des Richtsatzes, sind die Unterhaltsrenten gemäß § 11 Abs. 5 lit. a und b um den Betrag zu erhöhen, um den der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG erhöht wird und die Unterhaltsrente gemäß § 11 Abs. 5 lit. c um den Betrag, um den der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. aa ASVG erhöht wird.
 (3) Die Anpassung ist in der Weise vorzunehmen, dass der im § 6 Z 5 angeführte Betrag und die im § 11 Abs. 2 und 5 sowie im § 12a Abs. 1 angeführten Beträge mit Wirkung vom 1. Jänner 2002 gemäß Abs. 1 und 2 zu vervielfachen bzw. zu erhöhen und auf Beträge von vollen 10 Cent zu runden sind; hiebei sind Beträge unter 5 Cent zu vernachlässigen und Beträge von 5 Cent an auf 10 Cent zu ergänzen. Mit Wirkung vom 1. Jänner der folgenden Jahre ist der Erhöhung der für das jeweils vorangegangene Jahr ermittelte Betrag zugrunde zu legen.
 (4) Der Bundesminister für Arbeit und Soziales hat die sich aus Abs. 3 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
-(5) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung oder eine Ausgleichszulage nach den sozialversicherungsrechtlichen Bestimmungen ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
+(5) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
 
 ## § 11b
 <!-- {"label":"§ 11b","id":"NOR12105770","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -226,11 +226,11 @@ ab 1.1.2005: 1 235,40 €)
 (2) Mit Zustimmung des Landeshauptmannes, der vorher die Rentenkommission zu hören hat, kann der Versorgungsberechtigte beim Vorliegen berücksichtigungswürdiger Gründe seine Versorgungsgebühren ganz oder zum Teil abtreten oder verpfänden. Die Zustimmung gilt als erteilt, wenn der Landeshauptmann binnen drei Monaten nicht abschlägig entschieden hat und dem Abtretungsbegehren entsprochen wurde.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR12092779","since":"1981-01-01","amended_by":"BGBl. Nr. 582/1980"} -->
+<!-- {"label":"§ 11c","id":"NOR40065061","since":"2005-01-01","amended_by":"BGBl. I Nr. 48/2005"} -->
 
 **Rentenkommissionen.**
 § 11c. (1) Über Anträge auf Zuerkennung von Renten gemäß § 11 entscheidet der Landeshauptmann nach Anhören einer beim Amt der Landesregierung gebildeten Rentenkommission.
-(2) Die Mitglieder der Rentenkommissionen werden vom Bundesminister für soziale Verwaltung bestellt. Jede Rentenkommission besteht aus acht Mitgliedern und der erforderlichen Anzahl von Stellvertretern. Je zwei Mitglieder (deren Stellvertreter) sind vom Landeshauptmann und von der zuständigen Finanzlandesdirektion vorzuschlagen. Von den weiteren Mitgliedern ist je ein Mitglied (dessen Stellvertreter) von den Landesleitungen der ÖVP-Kameradschaft der politisch Verfolgten, des Bundes sozialistischer Freiheitskämpfer und Opfer des Faschismus, des Bundesverbandes österreichischer Widerstandskämpfer und Opfer des Faschismus (KZ-Verband) und von der örtlich zuständigen Israelitischen Kultusgemeinde vorzuschlagen.
+(2) Die Mitglieder der Rentenkommissionen werden vom Bundesminister für soziale Verwaltung bestellt. Jede Rentenkommission besteht aus acht Mitgliedern und der erforderlichen Anzahl von Stellvertretern. Je zwei Mitglieder (deren Stellvertreter) sind vom Landeshauptmann und vom Bundesminister für Finanzen vorzuschlagen. Von den weiteren Mitgliedern ist je ein Mitglied (dessen Stellvertreter) von den Landesleitungen der ÖVP-Kameradschaft der politisch Verfolgten, des Bundes sozialistischer Freiheitskämpfer und Opfer des Faschismus, des Bundesverbandes österreichischer Widerstandskämpfer und Opfer des Faschismus (KZ-Verband) und von der örtlich zuständigen Israelitischen Kultusgemeinde vorzuschlagen.
 (3) Der Bundesminister für soziale Verwaltung kann Mitglieder (Stellvertreter) der Rentenkommission ihrer Funktion entheben; zur Enthebung von Mitgliedern (Stellvertretern), die auf Vorschlag der im Abs. 2 genannten Organisationen bestellt wurden, bedarf es eines Antrages der in Betracht kommenden Organisation.
 (4) Den Vorsitzenden der Rentenkommission und seinen Stellvertreter bestimmt der Landeshauptmann aus den auf seinen Vorschlag bestellten Mitgliedern. Die Geschäftsordnung der Rentenkommission erläßt der Bundesminister für soziale Verwaltung.
 
