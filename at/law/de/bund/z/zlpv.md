@@ -148,18 +148,14 @@ Kunstflug-, Sichtnachtflug-, Sprechfunk-, Instrumentenflug- und Lehrberechtigung
 (2) Wer sich um die Ausstellung eines Zivilluftfahrerscheines bewirbt, hat eine Bestätigung einer Zivilluftfahrerschule über die durchgeführte Ausbildung beizubringen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12146356","since":"1958-10-16"} -->
+<!-- {"label":"§ 6","id":"NOR40012277","since":"2000-10-18","amended_by":"BGBl. II Nr. 338/2000"} -->
 
 § 6. Mindestalter.
 (1) Es müssen vollendet haben:
-das 16. Lebensjahr:
-Segelflieger,
-das 17. Lebensjahr:
-Privatpiloten, Privat-Hubschrauberpiloten, Freiballonfahrer und Fallschirmspringer,
-das 18. Lebensjahr:
-Berufspiloten, Berufs-Hubschrauberpiloten, Bordfunker und Bordtelephonisten,
-das 21. Lebensjahr:
-Zivilluftfahrer mit einer Instrumentenflugberechtigung, Zivilfluglehrer, alle anderen Zivilluftfahrer und das sonstige zivile Luftfahrtpersonal.
+- 1. das 16. Lebensjahr: Segelflieger und Fallschirmspringer,
+- 2. das 17. Lebensjahr: Privatpiloten, Privat-Hubschrauberpiloten und Freiballonfahrer
+- 3. das 18. Lebensjahr: Berufspiloten, Berufs-Hubschrauberpiloten, Bordfunker und Bordtelefonisten,
+- 4. das 21. Lebensjahr: Zivilluftfahrer mit einer Instrumentenflugberechtigung, Zivilfluglehrer, alle anderen Zivilluftfahrer und das sonstige zivile Luftfahrtpersonal.
 (2) Personen, die sich um eine Sonderberechtigung (§ 112) bewerben, müssen jenes Mindestalter erreicht haben, das für die Erteilung der betreffenden Sonderberechtigung mit Rücksicht auf die Besonderheiten des Zivilluftfahrzeuges und die Möglichkeiten seiner Verwendung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stand der Wissenschaft entsprechend vom Bundesamt für Zivilluftfahrt festzulegen ist.
 
 ## § 7
@@ -206,11 +202,12 @@ Bordtechniker und Bordnavigatoren.
 - c) wenn sie innerhalb von drei Jahren nicht mindestens einmal an einem die Luftfahrtmedizin zum Gegenstand habenden Kurs, Seminar oder einer sonstigen einschlägigen Veranstaltung im Inland oder im Ausland teilgenommen haben. Der Nachweis über die erfolgreiche Teilnahme ist dem Bundesamt für Zivilluftfahrt zu erbringen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12146360","since":"1979-01-01","amended_by":"BGBl. Nr. 549/1978"} -->
+<!-- {"label":"§ 10","id":"NOR40012278","since":"2000-10-18","amended_by":"BGBl. II Nr. 338/2000"} -->
 
 § 10. Gültigkeitsdauer der Ausweise.
 (1) Die Gültigkeitsdauer von Zivilluftfahrt-Personalausweisen und Flugschülerausweisen beträgt, vom Zeitpunkt der Ausstellung gerechnet,
-- a) 24 Monate für Privatpiloten, Privat-Hubschrauberpiloten, Freiballonfahrer, Segelflieger, Fallschirmspringer, Luftfahrzeugwarte, Luftfahrzeugwarte I. Klasse, Flugdienstberater und Flugschüler,
+- a) 24 Monate für Privatpiloten, Privat-Hubschrauberpiloten, Freiballonfahrer, Segelflieger, Luftfahrzeugwarte, Luftfahrzeugwarte I. Klasse,
+Flugdienstberater und Flugschüler,
 - b) 12 Monate für Berufspiloten, Berufs-Hubschrauberpiloten, Luftschiffpiloten, Bordnavigatoren, Bordfunker, Bordtelephonisten und Bordtechniker,
 - c) 6 Monate für Berufspiloten I. Klasse und Linienpiloten.
 (2) Die Gültigkeitsdauer der Instrumentenflugberechtigung beträgt für Berufspiloten I. Klasse und Linienpiloten sechs Monate, für alle übrigen Zivilluftfahrer zwölf Monate, vom Zeitpunkt der Erteilung gerechnet.
@@ -218,6 +215,7 @@ Bordtechniker und Bordnavigatoren.
 (4) Anerkennungsscheine gelten unbeschadet der Bestimmungen des Abs. 1 nicht länger als der anerkannte ausländische Ausweis.
 (5) Bei Personen im Alter von mehr als 45 Jahren verkürzt sich die Gültigkeitsdauer der in Abs. 1 lit. a bezeichneten Ausweise mit Ausnahme von Luftfahrzeugwartscheinen, Luftfahrzeugwartscheinen I. Klasse und Flugdienstberaterscheinen auf zwölf Monate und der in Abs. 1 lit. b bezeichneten Ausweise auf sechs Monate.
 (6) Das Bundesamt für Zivilluftfahrt hat auch vor Ablauf der Gültigkeitsdauer eines Ausweises ein fliegerärztliches Sachverständigengutachten über die Tauglichkeit (§ 9 Abs. 1 und 2) oder von der zuständigen Prüfungskommission (§ 15) ein Gutachten über die fachliche Befähigung einzuholen, wenn begründete Zweifel an dem Weiterbestand der Tauglichkeit beziehungsweise der fachlichen Befähigung bestehen. Zivilluftfahrer haben das Vorliegen von Umständen, die es im Hinblick auf die Bestimmungen des Anhanges I zweifelhaft erscheinen lassen, ob ihre Tauglichkeit noch gegeben ist, unverzüglich dem Bundesamt für Zivilluftfahrt anzuzeigen, und die Bestimmungen im § 3 Abs. 2 Luftverkehrsregeln 1967 in der jeweils geltenden Fassung zu beachten.
+(7) Ein Fallschirmspringerschein ist so lange und insoweit gültig, als der Inhaber die in § 110 angeführten Voraussetzungen für eine Aufrechterhaltung der Berechtigungen nachweislich erfüllt. Inhaber von Berechtigungen gemäß §§ 109 und 111 haben darüber hinaus ein nicht mehr als 24 Monate altes fliegerärztliches Sachverständigengutachten, in dem die Tauglichkeit des Inhabers gemäß § 8 Abs. 1 lit. b bescheinigt ist, nachzuweisen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12146361","since":"1958-10-16"} -->
@@ -243,7 +241,7 @@ Die Gültigkeitsdauer von Ausweisen und Berechtigungen im Sinne dieser Verordnun
 Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 2) für die in § 10 bezeichneten Zeiträume vom Bundesamt für Zivilluftfahrt auf Antrag zu erneuern, wenn die Voraussetzungen für die Erteilung hinsichtlich der Verläßlichkeit und der Tauglichkeit weiterhin gegeben sind und der Bewerber nachweist, daß er die Voraussetzungen für die Verlängerung der Gültigkeitsdauer seiner Berechtigungen (§ 11) und, soweit im Besonderen Teil außerdem besondere Voraussetzungen für die Erneuerung der ruhenden Berechtigungen vorgesehen sind, auch diese erfüllt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12146364","since":"1958-10-16"} -->
+<!-- {"label":"§ 14","id":"NOR40012279","since":"2000-10-18","amended_by":"BGBl. II Nr. 338/2000"} -->
 
 § 14. Flugschülerausweise.
 (1) Der Flugschülerausweis berechtigt den Flugschüler, unter unmittelbarer Aufsicht eines Zivilfluglehrers, der die vom Flugschüler angestrebte Berechtigung selbst besitzt,
@@ -253,11 +251,12 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 (2) Ein Flugschülerausweis ist nicht erforderlich für die Ausbildung zum Luftfahrzeugwart, zum Luftfahrzeugwart I. Klasse oder zum Flugdienstberater.
 (3) Der Flugschülerausweis wird ersetzt
 - a) durch jeden gültigen, für den Bewerber ausgestellten Zivilluftfahrerschein oder
-- b) zur Ausführung der für die Erneuerung ruhender Berechtigungen erforderlichen Prüfungsflüge und Alleinflüge über Land (Abs. 4) durch den zu erneuernden Zivilluftfahrerschein.
+- b) zur Ausführung der für die Erneuerung ruhender Berechtigungen erforderlichen Prüfungsflüge und Alleinflüge über Land (Abs. 4) durch den zu erneuernden Zivilluftfahrerschein oder
+- c) für Fallschirmabsprünge zu Schulungszwecken durch ein nicht mehr als zwölf Monate altes fliegerärztliches Sachverständigengutachten, in dem die Tauglichkeit des Bewerbers gemäß § 8 Abs. 1 lit. b bescheinigt ist.
 (4) Ist für die Erlangung eines Zivilluftfahrerscheines die Ausführung von Flügen allein an Bord (Alleinflügen) außerhalb eines Übungsbereiches (Alleinflügen über Land) erforderlich, so hat das Bundesamt für Zivilluftfahrt die Berechtigung zur Ausführung der erforderlichen Alleinflüge über Land innerhalb des Bundesgebietes auf dem Flugschülerausweis zu bescheinigen, wenn der Bewerber die zur Erlangung des angestrebten Ausweises erforderliche theoretische und praktische Prüfung abgelegt hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12146365","since":"1958-10-16"} -->
+<!-- {"label":"§ 15","id":"NOR40012280","since":"2000-10-18","amended_by":"BGBl. II Nr. 338/2000"} -->
 
 § 15. Arten der Prüfungskommissionen.
 (1) Das Bundesministerium für Verkehr und Elektrizitätswirtschaft hat beim Bundesamt für Zivilluftfahrt folgende Prüfungskommissionen für Zivilluftfahrtpersonal zu bilden:
@@ -269,7 +268,7 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 - f) eine Prüfungskommission für Berufs-Hubschrauberpiloten,
 - g) eine Prüfungskommission für Luftschiffpiloten,
 - h) eine Prüfungskommission für Freiballonfahrer,
-- i) eine Prüfungskommission für Fallschirmspringer,
+- i) (Anm.: aufgehoben durch BGBl. II Nr. 338/2000),
 - j) eine Prüfungskommission für Sonderpiloten,
 - k) eine Prüfungskommission für Bordnavigatoren,
 - l) eine Prüfungskommission für Bordfunker,
@@ -283,7 +282,7 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 - b) eine Prüfungskommission für Hubschrauberfluglehrer,
 - c) eine Prüfungskommission für Luftschifffluglehrer und Freiballonfluglehrer,
 - d) eine Prüfungskommission für Segelfluglehrer,
-- e) eine Prüfungskommission für Fallschirmsprunglehrer,
+- e) (Anm.: aufgehoben durch BGBl. II Nr. 338/2000),
 - f) eine Prüfungskommission für Lehrer des technischen Bedienungspersonals und
 - g) eine Prüfungskommission für Lehrer des sonstigen zivilen Luftfahrtpersonals.
 (3) Bei Bedarf sind mehrere Prüfungskommissionen der gleichen Art zu bilden.
@@ -1299,81 +1298,91 @@ ausgeführt hat. Für Motorflugzeugpiloten genügen Segelflüge von insgesamt we
 (4) Für die Verlängerung der Lehrberechtigung für Segelflieger hat der Bewerber nachzuweisen, daß er während der Gültigkeitsdauer seines Segelfliegerscheines im Sinne des Abs. 3 lit. c als Segelfluglehrer tätig war.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12146453","since":"1958-10-16"} -->
+<!-- {"label":"§ 103","id":"NOR40012281","since":"2000-10-18"} -->
 
 6. Fallschirmspringer.
-§ 103. Grundberechtigung für Fallschirmspringer.
-Der Fallschirmspringerschein berechtigt zu nicht der Eigenrettung dienenden Absprüngen mit Fallschirmen jener Typen, für welche die praktische Prüfung für Fallschirmspringer gemäß § 106 Abs. 1 abgelegt worden ist, jedoch nur aus einer Höhe von mehr als 400 m über Platz und nur mit automatischer Auslösung (Grundberechtigung für Fallschirmspringer).
+Grundberechtigung für Fallschirmspringer
+§ 103. Der Fallschirmspringerschein berechtigt zu nicht der Eigenrettung dienenden Absprüngen aus Luftfahrzeugen mit Fallschirmen üblicher Bauart bei Tag und Sichtflugwetterbedingungen aus einer Höhe von mindestens 600 m über Platz unter Mitführen eines Reservefallschirms sowie dazu, Hauptfallschirme üblicher Bauart zu packen und instandzuhalten (Grundberechtigung für Fallschirmspringer).
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12146454","since":"1958-10-16"} -->
+<!-- {"label":"§ 104","id":"NOR40012282","since":"2000-10-18"} -->
 
-§ 104. Bewerbung um einen Fallschirmspringerschein.
-(1) Wer sich um einen Fallschirmspringerschein bewirbt, muß nachweisen, daß er während der letzten sechs Monate vor der Antragstellung mindestens zehn Fallschirmabsprünge mit automatischer Auslösung aus einer Höhe von wenigstens 500 m und höchstens 800 m über Platz ausgeführt hat. Die Absprünge müssen an verschiedenen Tagen und bei verschiedenen Bodenwindgeschwindigkeiten bis zu acht Metern in der Sekunde ausgeführt worden sein.
-(2) In der gemäß Abs. 1 erforderlichen Anzahl von Fallschirmabsprüngen müssen ab dem sechsten Absprung fünf Zielsprünge in einen Kreis von 200 m Durchmesser und ein Absprung mit Öffnen des Rettungsschirmes (Brustschirmes) enthalten sein.
+Ausbildung
+§ 104. Wer sich um einen Fallschirmspringerschein bewirbt, muss vor Ablegung der Prüfung gemäß §§ 105 und 106 nachweisen, dass er im Rahmen einer Zivilluftfahrerschule innerhalb der letzten 24 Monate vor der Antragstellung mindestens acht Fallschirmabsprünge mit automatischer Auslösung aus einer Höhe von mindestens 800 m über Platz oder anstelle der Absprünge mit automatischer Auslösung solche mit Handauslösung im Rahmen einer die Absprünge mit automatischer Auslösung ersetzenden besonderen Ausbildung aus Höhen von mehr als 1000 m über Platz und mindestens 20 weitere Absprünge mit Handauslösung aus einer Höhe von mehr als 1 000 m über Platz mit unterschiedlichen Verzögerungszeiten ausgeführt hat.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12146455","since":"1958-10-16"} -->
+<!-- {"label":"§ 105","id":"NOR40012283","since":"2000-10-18"} -->
 
-§ 105. Theoretische Fallschirmspringerprüfung.
-Gegenstände der theoretischen Prüfung (§ 18) für Fallschirmspringer sind insbesondere:
-- a) Fallschirmkunde unter besonderer Berücksichtigung jener Type, auf die sich die Berechtigung erstrecken soll (insbesondere technische Kenntnisse, Wartung und Pflege, Legen und Packen, Handhabung von Fallschirmen vor dem Absprung, während des Absprunges und nach dem Absprung),
-- b) Verhaltensmaßregeln bei Absprüngen im allgemeinen und unter besonderen Umständen, insbesondere in Notfällen,
-- c) Bestimmung des Zeitpunktes des Absprunges unter besonderer Berücksichtigung der für Fallschirmabsprünge notwendigen Vorsichtsmaßnahmen und der Wind- und Wetterverhältnisse,
-- d) Organisation und Aufgaben der Flugsicherung,
-- e) Luftfahrtrecht in dem Umfange, wie es für Fallschirmspringer von Bedeutung ist (insbesondere die Luftverkehrsvorschriften und das Luftfahrthaftpflicht- und Luftfahrtversicherungsrecht),
-- f) erste Hilfe bei Unfällen.
+Theoretische Fallschirmspringerprüfung
+§ 105. Gegenstände der theoretischen Prüfung für Fallschirmspringer sind insbesondere:
+- 1. Fallschirmkunde unter besonderer Berücksichtigung aller Typen üblicher Bauart (insbesondere technische Kenntnisse, Handhabung von Fallschirmen vor dem Absprung, während des Absprunges und nach dem Absprung, Legen und Packen sowie Wartung und Pflege von Hauptfallschirmen),
+- 2. Verhaltensmaßregeln bei Absprüngen im Allgemeinen und unter besonderen Umständen, insbesondere in Notfällen,
+- 3. Bestimmung des Zeitpunkts des Absprunges unter besonderer Berücksichtigung der für Fallschirmsprünge notwendigen Vorsichtsmaßnahmen und der Wind- und Wetterverhältnisse,
+- 4. Aerodynamik für Fallschirme,
+- 5. Luftfahrtrecht sowie Organisation und Aufgaben der Flugsicherung in dem Umfang, wie es für Fallschirmspringer von Bedeutung ist (insbesondere die Luftverkehrsvorschriften und das Luftfahrthaftpflicht- und Luftfahrtversicherungsrecht),
+- 6. erste Hilfe bei Unfällen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12146456","since":"1958-10-16"} -->
+<!-- {"label":"§ 106","id":"NOR40012284","since":"2000-10-18"} -->
 
-§ 106. Praktische Fallschirmspringerprüfung.
-(1) Bei der praktischen Prüfung (§ 19) für Fallschirmspringer hat der Bewerber einen Fallschirmabsprung aus einer Höhe von wenigstens 500 m und höchstens 800 m über Platz mit einem Fallschirm jener Type, auf die sich die Grundberechtigung erstrecken soll, mit automatischer Auslösung auszuführen.
-(2) Der Absprung ist unter Sichtflugwetterbedingungen und bei einer Bodengeschwindigkeit von nicht mehr als sechs Meter in der Sekunde auszuführen. Der Bewerber hat alle technischen Vorbereitungsarbeiten und Beendigungsarbeiten selbständig durchzuführen.
+Praktische Fallschirmspringerprüfung
+§ 106. (1) Bei der praktischen Prüfung für Fallschirmspringer hat der Bewerber einen Fallschirmabsprung mit Handauslösung aus einer Höhe von wenigstens 1 500 m über Platz mit einem Fallschirm üblicher Bauart mit einer Verzögerung von mindestens zwölf Sekunden auszuführen, wobei der Bewerber seine Fähigkeit zum Packen und Instandhalten des Hauptfallschirms und zur kontrollierten und sicheren Abwicklung des Sprunges sowohl während des Freifalls als auch während der Schirmfahrt und der Landung nachzuweisen hat.
+(2) Der Absprung ist unter Sichtflugwetterbedingungen und einer mittleren Bodenwindgeschwindigkeit von nicht mehr als 8 m/sec in ein Landefeld von 100 m Durchmesser durchzuführen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12146457","since":"1958-10-16"} -->
+<!-- {"label":"§ 107","id":"NOR40012285","since":"2000-10-18"} -->
 
-§ 107. Erweiterung der Grundberechtigung für
-Fallschirmspringer.
-Die Grundberechtigung für Fallschirmspringer ist auf Antrag um die Berechtigung zu erweitern, Absprünge mit Fallschirmen einer anderen Type auszuführen, für die der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nachgewiesen hat. Die theoretische Zusatzprüfung umfaßt die in § 105 lit. a bis c bezeichneten Gegenstände unter besonderer Berücksichtigung jener Typen, auf die sich die Erweiterung der Berechtigung erstrecken soll. Die praktische Zusatzprüfung besteht darin, daß der Bewerber mit einem Fallschirm jener Type, auf die sich die Erweiterung der Berechtigung erstrecken soll, die in § 106 bezeichnete Prüfungsaufgabe auszuführen hat.
+Erweiterung der Grundberechtigung für Fallschirmspringer
+§ 107. (1) Die Grundberechtigung für Fallschirmspringer ist auf Antrag um die Berechtigung zu erweitern, Absprünge mit Fallschirmen einer anderen Type als die üblicher Bauart auszuführen, für die der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nachgewiesen hat.
+(2) Die theoretische Zusatzprüfung umfasst die in § 105 Z 1 bis 4 bezeichneten Gegenstände unter besonderer Berücksichtigung jener Type, auf die sich die Erweiterung der Berechtigung erstrecken soll. Die praktische Zusatzprüfung besteht darin, dass der Bewerber mit einem Fallschirm jener Type, auf die sich die Erweiterung der Berechtigung erstrecken soll, die in § 106 bezeichnete Prüfungsaufgabe auszuführen hat.
+
+## § 107a
+<!-- {"label":"§ 107a","id":"NOR40012287","since":"2000-10-18"} -->
+
+Packberechtigung
+§ 107a. Fallschirmspringern und Segelfliegern ist die besondere Berechtigung zu erteilen, andere als Hauptfallschirme (Reservefallschirme, Lastenfallschirme, Rettungsfallschirme uä.) zu packen und instandzuhalten, wenn sie die fachliche Befähigung dazu nachgewiesen haben.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12146458","since":"1958-10-16"} -->
+<!-- {"label":"§ 108","id":"NOR40012286","since":"2000-10-18"} -->
 
-§ 108. Fallschirmabsprünge mit Handauslösung.
-(1) Fallschirmspringern ist auf Antrag die besondere Berechtigung zu erteilen, Absprünge mit Fallschirmen jener Typen, auf die sich die Berechtigungen gemäß §§ 103 und 107 erstrecken, mit Handauslösung auszuführen, wenn sie die in Abs. 2 angeführten Voraussetzungen erfüllen und ihre fachliche Befähigung hiefür bei einer praktischen Zusatzprüfung nach den Bestimmungen des Abs. 3 nachgewiesen haben.
-(2) Wer sich um eine Berechtigung gemäß Abs. 1 bewirbt, muß mindestens zehn Absprünge mit Handauslösung, davon mindestens fünf Zielabsprünge in einen Kreis von 200 m Durchmesser und zwei Absprünge mit Öffnen des Rettungsschirmes, ausgeführt haben. Von diesen zehn Absprüngen müssen mindestens zwei Absprünge mit neun bis elf Sekunden Verzögerung ausgeführt worden sein. Unter Verzögerung ist die Zeit vom Absprung bis zum Öffnen des Fallschirmes zu verstehen. Die Absprünge müssen an verschiedenen Tagen und bei verschiedenen Bodengeschwindigkeiten bis zu acht Metern in der Sekunde ausgeführt worden sein.
-(3) Die praktische Zusatzprüfung besteht darin, daß der Bewerber einen Fallschirmabsprung aus einer Höhe von ungefähr 800 m über Platz mit Handauslösung auszuführen hat. Die Bestimmungen des § 106 Abs. 2 gelten sinngemäß.
+Sichtnachtsprungberechtigung
+§ 108. Fallschirmspringern ist die besondere Berechtigung zu erteilen, Fallschirmabsprünge bei Nacht unter Sichtflugwetterbedingungen auszuführen, wenn der Bewerber nachweist, dass er nach mindestens 100 Absprüngen mit Handauslösung bei Tag mindestens drei Absprünge bei Nacht unter Sichtflugwetterbedingungen unter Aufsicht eines Fallschirmsprunglehrers mit Sichtnachtsprungberechtigung ausgeführt und die erforderlichen theoretischen Kenntnisse über den Nachtsprungbetrieb gegenüber dem Fallschirmsprunglehrer nachgewiesen hat.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12146459","since":"1958-10-16"} -->
+<!-- {"label":"§ 109","id":"NOR40012288","since":"2000-10-18"} -->
 
-§ 109. Fallschirmabsprünge aus geringer Höhe.
-(1) Fallschirmspringern ist auf Antrag die besondere Berechtigung zu erteilen, Absprünge aus einer Höhe von weniger als 400 m über Platz auszuführen, wenn sie nach Erlangung der besonderen Berechtigung gemäß § 108 Abs. 1 mindestens 20 Fallschirmabsprünge mit Handauslösung ausgeführt und ihre fachliche Befähigung bei einer praktischen Zusatzprüfung nach den Bestimmungen des Abs. 2 nachgewiesen haben.
-(2) Die praktische Zusatzprüfung besteht darin, daß der Bewerber zwei Fallschirmabsprünge mit wenigstens 15 Sekunden Verzögerung auszuführen hat.
+Tandemfallschirmberechtigung
+§ 109. Fallschirmspringern ist die besondere Berechtigung zu erteilen, Tandemfallschirmabsprünge (Fallschirmabsprünge mit Passagier mit dazu geeigneten Fallschirmsystemen) durchzuführen, sofern der Bewerber
+- 1. die Fallschirmsprunglehrerprüfung bestanden hat,
+- 2. mindestens 500 Fallschirmabsprünge und mindestens sieben Stunden Freifallzeit absolviert und
+- 3. die fachliche Befähigung zu Tandemfallschirmabsprüngen gegenüber einem Fallschirmsprunglehrer mit besonderer Berechtigung nach § 111 Abs. 5 nachgewiesen hat.
+Die Berechtigung ist auf jene Systeme zu beschränken, für die der Bewerber seine fachliche Befähigung nachgewiesen hat.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12146460","since":"1958-10-16"} -->
+<!-- {"label":"§ 110","id":"NOR40012289","since":"2000-10-18"} -->
 
-§ 110. Verlängerung und Erneuerung der Berechtigungen
-für Fallschirmspringer.
-(1) Für die Verlängerung einer Berechtigung gemäß den §§ 103 und 107 (Absprünge mit automatischer Auslösung) hat der Bewerber nachzuweisen, daß er innerhalb der letzten 24 Monate vor der Antragstellung mindestens sechs Fallschirmabsprünge mit automatischer oder mit Handauslösung, davon mindestens drei in den letzten sechs Monaten mit Fallschirmen jener Typen ausgeführt hat, auf die sich die zu verlängernde Berechtigung erstreckt.
-(2) Für die Verlängerung einer besonderen Berechtigung gemäß § 108 Abs. 1 (Absprünge mit Handauslösung) hat der Bewerber nachzuweisen, daß er während der letzten 24 Monate vor der Antragstellung mindestens sechs Fallschirmabsprünge mit Handauslösung ausgeführt hat, davon mindestens drei mit Verzögerungen bis zu zehn Sekunden. Von diesen sechs Absprüngen müssen mindestens drei in den letzten sechs Monaten mit Fallschirmen jener Typen, auf die sich die zu verlängernde Berechtigung erstreckt, ausgeführt worden sein.
-(3) Für die Verlängerung einer besonderen Berechtigung gemäß § 109 Abs. 1 hat der Bewerber nachzuweisen, daß er innerhalb der letzten 24 Monate vor der Antragstellung mindestens drei Fallschirmabsprünge aus einer Höhe von weniger als 400 m über Platz ausgeführt hat. Diese Fallschirmabsprünge sind auf die Fallschirmabsprünge gemäß Abs. 1 und 2 anzurechnen.
-(4) Für die Erneuerung ruhender Berechtigungen für Fallschirmspringer hat der Bewerber seine fachliche Befähigung bei einer Prüfung nach den Bestimmungen gemäß den §§ 105, 106, 107, 108 Abs. 3 beziehungsweise 109 Abs. 2 nachzuweisen.
+Aufrechterhaltung und Erneuerung der Berechtigungen für
+Fallschirmspringer
+§ 110. (1) Für die Aufrechterhaltung einer Berechtigung nach den §§ 103 und 107 hat der Fallschirmspringer nachzuweisen, dass er innerhalb der letzten 24 Monate mindestens 20 Fallschirmabsprünge mit Handauslösung, davon mindestens zehn in den letzten zwölf Monaten mit Fallschirmen jener Typen ausgeführt hat, auf die sich seine Berechtigung erstreckt.
+(2) Für die Aufrechterhaltung der besonderen Berechtigung nach § 108 hat der Fallschirmspringer nachzuweisen, dass er neben den Voraussetzungen nach Abs. 1 während der letzten 24 Monate mindestens zwei Fallschirmabsprünge bei Nacht ausgeführt hat.
+(3) Für die Aufrechterhaltung der besonderen Berechtigung nach § 109 hat der Fallschirmspringer nachzuweisen, dass er neben den Voraussetzungen nach Abs. 1 während der letzten 24 Monate mindestens je 50 Tandemfallschirmabsprünge mit den Systemen, auf die sich seine Berechtigung erstreckt, davon mindestens 20 innerhalb der letzten zwölf Monate ausgeführt hat oder im Rahmen eines Überprüfungssprunges den Weiterbestand seiner fachlichen Befähigung gegenüber einem Fallschirmsprunglehrer mit besonderer Berechtigung nach § 111 Abs. 5 nachgewiesen hat, der ihm darüber eine schriftliche Bestätigung auszustellen hat.
+(4) Für die Aufrechterhaltung der besonderen Berechtigung nach § 107a, die auch bei einem Ruhen der Grundberechtigung möglich ist, hat der Berechtigte nachzuweisen, dass er während der letzten 24 Monate mindestens 25 Fallschirme, die nicht Hauptfallschirme sind, gepackt oder einen von der zuständigen Behörde genehmigten Lehrgang absolviert hat.
+(5) Werden die Voraussetzungen der Abs. 1 bis 4 nicht mehr erfüllt, tritt Ruhen der Berechtigung ein. Die zuständige Behörde hat stichprobenartige Kontrollen durchzuführen.
+(6) Für die Erneuerung ruhender Berechtigungen für Fallschirmspringer hat der Bewerber seine fachliche Befähigung bei einer Prüfung nach den Bestimmungen der §§ 105, 106, 107, 108 und 109 nachzuweisen, nachdem er die erforderliche Ausbildung unter Aufsicht eines entsprechenden Fallschirmsprunglehrers absolviert hat. Ruht der Fallschirmspringerschein oder die besondere Berechtigung für weniger als zwei Jahre genügt für eine Erneuerung der Berechtigungen nach den §§ 103, 107 und 108 der unter Aufsicht eines entsprechenden Fallschirmsprunglehrers erbrachte Nachweis der Voraussetzungen nach den Absätzen 1 und 2. Der Fallschirmsprunglehrer hat darüber eine schriftliche Bestätigung auszustellen. Für die Erneuerung der Berechtigung nach § 109 hat der Fallschirmspringer den Fortbestand seiner Befähigung gegenüber einem Fallschirmsprunglehrer mit besonderer Berechtigung nach § 111 Abs. 5 nachzuweisen, der ihm darüber eine schriftliche Bestätigung auszustellen hat.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12146461","since":"1958-10-16"} -->
+<!-- {"label":"§ 111","id":"NOR40012290","since":"2000-10-18"} -->
 
-§ 111. Lehrberechtigung für Fallschirmspringer.
-(1) Der Fallschirmsprunglehrer ist berechtigt, Fallschirmspringer auszubilden, und zwar hinsichtlich der Grundberechtigung und jener Erweiterungen derselben sowie jener besonderen Berechtigungen, die er selbst besitzt (Lehrberechtigung für Fallschirmspringer).
-(2) Die Lehrberechtigung für Fallschirmspringer ist auf Antrag zu erteilen, wenn der Bewerber die in Abs. 3 angeführten Voraussetzungen erfüllt und seine fachliche Befähigung hiefür bei einer Prüfung nach den Bestimmungen des § 20 nachgewiesen hat (Fallschirmsprunglehrerprüfung).
-(3) Der Bewerber muß nachweisen, daß er
-- a) einen gültigen Fallschirmspringerschein mit den besonderen Berechtigungen gemäß den §§ 108 und 109 besitzt,
-- b) mindestens 30 Fallschirmabsprünge nach Erlangung des Fallschirmspringerscheines ausgeführt hat, wobei Verzögerungszeiten bis zu 20 Sekunden erreicht worden sein müssen, und
-- c) innerhalb von zwölf Monaten nach Ablegung der Fallschirmsprunglehrerprüfung unter Aufsicht eines Fallschirmsprunglehrers drei Flugschüler bis zur Erlangung des Fallschirmspringerscheines ausgebildet hat.
-(4) Für die Verlängerung der Lehrberechtigung für Fallschirmspringer hat der Bewerber nachzuweisen, daß er während der Gültigkeitsdauer seines Fallschirmspringerscheines drei Flugschüler bis zur Erlangung des Fallschirmspringerscheines ausgebildet hat.
+Fallschirmsprunglehrer
+§ 111. (1) Der Fallschirmsprunglehrer ist berechtigt, Fallschirmspringer auszubilden und zwar hinsichtlich der Grundberechtigung und jener Erweiterungen derselben sowie jener besonderen Berechtigungen, die er selbst besitzt (Lehrberechtigung für Fallschirmspringer). Davon ausgenommen ist lediglich eine Ausbildung zur Erlangung einer besonderen Berechtigung nach § 109, für die auch der Fallschirmsprunglehrer einer besonderen Berechtigung bedarf.
+(2) Die Lehrberechtigung für Fallschirmspringer ist auf Antrag zu erteilen, wenn der Bewerber die in Abs. 3 angeführten Voraussetzungen erfüllt und seine fachliche Befähigung hiefür bei einer Prüfung nachgewiesen hat (Fallschirmsprunglehrerprüfung).
+(3) Der Bewerber muss nachweisen, dass er
+- 1. einen bereits mindestens drei Jahre lang gültigen Fallschirmspringerschein besitzt,
+- 2. über eine ausreichende fallschirmspringerische Erfahrung verfügt und
+- 3. innerhalb von zwölf Monaten nach Ablegung der Fallschirmsprunglehrerprüfung unter Aufsicht eines Fallschirmsprunglehrers drei Flugschüler sowohl theoretisch als auch praktisch ausgebildet hat.
+(4) Einem Bewerber ist auf Antrag die besondere Berechtigung zu erteilen, Flugschüler ohne vorangehende Absprünge mit automatischer Auslösung bei Absprüngen mit Handauslösung auszubilden, wobei die Ausbildungsmethode jeweils einzeln festzulegen ist, wenn er die fachliche Befähigung dazu nachweist.
+(5) Einem Bewerber ist auf Antrag die besondere Berechtigung zu erteilen, Fallschirmspringer zur Erlangung der besonderen Berechtigung nach § 109 auszubilden, wenn er die fachliche Befähigung dazu nachweist. Die Berechtigung ist auf jene Systeme zu beschränken, für die der Bewerber seine fachliche Befähigung nachgewiesen hat.
+(6) Für die Aufrechterhaltung der Lehrberechtigung für Fallschirmspringer hat der Fallschirmsprunglehrer nachzuweisen, dass er während der letzten 24 Monate theoretische und praktische Ausbildungstätigkeit durchgeführt hat. Eine besondere Berechtigung nach Abs. 4 gilt nur dann als weiterhin aufrecht, wenn der Fallschirmsprunglehrer während der letzten 24 Monate mindestens 30 Absprünge mit Flugschülern nach der entsprechenden Ausbildungsmethode durchgeführt hat oder den Fortbestand seiner fachlichen Befähigung bei einer Überprüfung durch einen Fallschirmsprunglehrer mit besonderer Berechtigung gemäß § 111 Abs. 4 nachgewiesen hat, der ihm darüber eine schriftliche Bestätigung auszustellen hat. Die besondere Berechtigung nach Abs. 5 bleibt nur solange aufrecht, als der Fallschirmsprunglehrer auch über eine gültige Berechtigung nach § 109 verfügt.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12146462","since":"1958-10-16"} -->
