@@ -343,12 +343,10 @@ Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres. Der für die
 **§ 42**
 Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bundesgesetz vom 9. Juli 1972, BGBl. Nr. 273, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
 
-## Art. 3
-<!-- {"label":"Art. 3","id":"LBG40012531","since":"1979-01-01","amended_by":"LGBl. Nr. 21/1979"} -->
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40012529","since":"1980-01-01","amended_by":"LGBl. Nr. 12/1981"} -->
 
-**Artikel III**
-**(laut LGBl. Nr. 21/1979)**
-(1) Die Bezüge, die dem Landeshauptmannstellvertreter und den Landesräten gebühren, sind für die Zeit vom 1. Jänner 1979 bis 31. Dezember 1979 folgendermaßen zu berechnen:
-- 1. Soweit diese Bezüge insgesamt den jeweiligen Gehalt eines landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, nicht übersteigen, sind sie von dem einem solchen Beamten im Jahre 1979 gebührenden Gehalt zu ermitteln;
-- 2. soweit diese Bezüge den unter Z 1 genannten Gehalt übersteigen, sind sie von dem einem solchen Beamten im Jahre 1977 gebührenden Gehalt zu ermitteln.
+**Artikel II**
+**(laut LGBl. Nr. 12/1981)**
+(1) Für die Zeit vom 1 Jänner 1980 bis 31. Dezember 1980 beträgt der Bezug des Landeshauptmann-Stellvertreters 170 v.H., der eines Landesrates 153 v.H. des Gehaltes eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6.
 (2) Abs. 1 ist bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß Abschnitt II und III des Burgenländischen Bezügegesetzes gebühren, sinngemäß anzuwenden.
