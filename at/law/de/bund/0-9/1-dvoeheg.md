@@ -27,6 +27,12 @@ language_status: "official"
 **Wiederholung der Eheschließung**
 Das Verbot der Doppelehe (§ 8 des Ehegesetzes) steht einer Wiederholung der Eheschließung nicht entgegen, wenn die Ehegatten Zweifel an der Gültigkeit oder an dem Fortbestand ihrer Ehe hegen.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12024663","since":"1977-01-01"} -->
+
+§ 15
+(Anm.: Aufgehoben durch Art. V Z 2 BGBl. Nr. 331/1976.)
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024665","since":"1938-08-01"} -->
 
