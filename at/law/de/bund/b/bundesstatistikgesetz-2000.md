@@ -79,20 +79,21 @@ Angeordnete Statistiken und Erhebungen
 (4) Sind in einer Anordnung gemäß Abs. 1 Z 1 oder 2 nicht alle Regelungen gemäß Abs. 3 Z 1 bis 12 ausreichend enthalten, so sind die noch erforderlichen durch Verordnung festzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12067237","since":"2000-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40042660","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Zulässigkeit der Anordnung von personenbezogenen Erhebungen
-§ 5. (1) Durch Verordnung darf eine personenbezogene Erhebung nur über jene Gegenstände angeordnet werden,
-- 1. die in einer Anordnung gemäß § 4 Abs. 1 Z 1 oder Z 2 oder
+**Zulässigkeit der Anordnung von personenbezogenen Erhebungen**
+§5. (1) Durch Verordnung darf eine personenbezogene Erhebung nur über jene Gegenstände angeordnet werden,
+- 1. die in einer Anordnung gemäß §4 Abs.1 Z1 oder Z2 oder
 - 2. die in der Anlage I zu diesem Bundesgesetz angeführt sind.
-(2) In den Fällen des Abs. 1 ist die Anordnung einer personenbezogenen Erhebung durch Verordnung im übrigen nur dann zulässig, wenn dies für einen der folgenden Zwecke unerläßlich ist:
+(2) In den Fällen des Abs.1 ist die Anordnung einer personenbezogenen Erhebung durch Verordnung im übrigen nur dann zulässig, wenn dies für einen der folgenden Zwecke unerläßlich ist:
 - 1. Überprüfung der Erfüllung der Auskunftspflicht;
 - 2. Berichtigung oder Vervollständigung von Auskünften;
-- 3. Zusammenführung von Daten über dieselbe statistische Einheit bei einer statistischen Erhebung, die auf verschiedene Arten (§ 6) erfolgt;
-- 4. Erstellung, Ergänzung und Berichtigung der Register gemäß § 25 Abs. 3;
-- 5. Erstellung von Verlaufsstatistiken auf Grund einer Anordnung gemäß § 4 Abs. 1 Z 1 oder 2;
-- 6. Sicherstellung der Prüftätigkeit internationaler Organe, die von diesen auf Grund eines völkerrechtlich verbindlichen internationalen Rechtsaktes vorgenommen werden kann.
-(3) Die Anordnung einer personenbezogenen Erhebung von Daten, aus denen die rassische und ethnische Herkunft, politische Meinungen, religiöse oder philosophische Überzeugungen oder die Gewerkschaftszugehörigkeit hervorgehen, sowie von Daten über die Gesundheit oder das Sexualleben durch Verordnung ist unzulässig. Die personenbezogene Erhebung derartiger Daten bedarf einer ausdrücklichen Anordnung durch Bundesgesetz oder durch einen Rechtsakt gemäß § 4 Abs. 1 Z 1. Gleiches gilt für Daten, die für Zwecke
+- 3. Zusammenführung von Daten über dieselbe statistische Einheit bei einer statistischen Erhebung, die auf verschiedene Arten (§6) erfolgt;
+- 4. Erstellung, Ergänzung und Berichtigung der Register gemäß §25 Abs.3;
+- 5. Erstellung von Verlaufsstatistiken auf Grund einer Anordnung gemäß §4 Abs.1 Z1 oder 2;
+- 6. Sicherstellung der Prüftätigkeit internationaler Organe, die von diesen auf Grund eines völkerrechtlich verbindlichen internationalen Rechtsaktes vorgenommen werden kann;
+- 7. Entlastung der Respondenten bei wiederholten zeitnahen statistischen Erhebungen in der Art der Befragung über die gleichen Erhebungsmerkmale, soweit nicht sensible Daten im Sinne des §4 Z2 des Datenschutzgesetzes2000 erhoben werden.
+(3) Die Anordnung einer personenbezogenen Erhebung von Daten, aus denen die rassische und ethnische Herkunft, politische Meinungen, religiöse oder philosophische Überzeugungen oder die Gewerkschaftszugehörigkeit hervorgehen, sowie von Daten über die Gesundheit oder das Sexualleben durch Verordnung ist unzulässig. Die personenbezogene Erhebung derartiger Daten bedarf einer ausdrücklichen Anordnung durch Bundesgesetz oder durch einen Rechtsakt gemäß §4 Abs.1 Z1. Gleiches gilt für Daten, die für Zwecke
 - 1. des Schutzes der verfassungsmäßigen Einrichtungen der Republik Österreich oder
 - 2. der Sicherung der Einsatzbereitschaft des Bundesheeres oder
 - 3. der Sicherstellung der Interessen der umfassenden Landesverteidigung oder
@@ -128,12 +129,11 @@ erhoben wurden.
 (4) Bei Erhebungen gemäß § 6 Abs. 1 Z 1, 2 oder 3 kann anstelle einer Stichprobenerhebung eine Vollerhebung durchgeführt werden, wenn eine Stichprobenziehung auf Grund des damit verbundenen Aufwandes nicht zweckmäßig ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12067240","since":"2000-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40042661","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Anordnungen durch Verordnung
-§ 8. (1) Die Verordnungen gemäß § 4 Abs. 3 und 4 sowie §§ 5 bis 7 sind von dem nach dem Gegenstand der Erhebung gemäß § 2 Abs. 1 Z 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, zuständigen Bundesminister zu erlassen. Sind nach dem Gegenstand der Erhebung auf Grund des Bundesministeriengesetzes 1986 mehrere Bundesminister zuständig, so ist die Verordnung von diesen gemeinsam zu erlassen. Ist die betreffende Statistik oder die statistische Erhebung von der Bundesanstalt „Statistik Österreich'' zu erstellen oder durchzuführen, bedarf es außerdem des Einvernehmens mit dem Bundeskanzler.
-(2) Bei der Anordnung gemäß § 4 Abs. 1 Z 3 bedarf es nicht des Einvernehmens mit dem Bundeskanzler, wenn die betreffende Statistik oder statistische Erhebung keine wesentliche Voraussetzung für die volkswirtschaftliche Gesamtrechnung oder für die Erfüllung von Verpflichtungen aus innerstaatlich unmittelbar wirksamen internationalen Rechtsakten ist und der betreffende Bundesminister der Bundesanstalt die Kosten gemäß § 32 Abs. 4 Z 1 ersetzt.
-(3) Vor Erlassung von Verordnungen gemäß § 5 Abs. 1 Z 2 ist der Datenschutzrat zu hören.
+**Anordnungen durch Verordnung**
+§ 8. (1) Die Verordnungen gemäß § 4 Abs. 3 und 4 sowie §§ 5 bis 7 sind von dem nach dem Gegenstand der Erhebung gemäß § 2 Abs. 1 Z 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, zuständigen Bundesminister zu erlassen. Sind nach dem Gegenstand der Erhebung auf Grund des Bundesministeriengesetzes 1986 mehrere Bundesminister zuständig, so ist die Verordnung von diesen gemeinsam zu erlassen. Ist die betreffende Statistik oder die statistische Erhebung von der Bundesanstalt „Statistik Österreich“ zu erstellen oder durchzuführen, bedarf es außerdem des Einvernehmens mit dem Bundeskanzler.
+(2) Vor Erlassung von Verordnungen gemäß § 5 Abs. 1 Z 2 ist der Datenschutzrat zu hören.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12067241","since":"2000-01-01"} -->
@@ -384,25 +384,26 @@ Zuordnung und Verwendung von Klassifizierungen
 (3) Die Verwendung von personenbezogenen Statistikdaten ist auch für wissenschaftliche Zwecke unzulässig.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40023947","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40042664","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Entgeltlichkeit der Leistungen
 § 32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
 (2) Die Höhe der Entgelte und Kostenersätze sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen.
-(3) Für die Leistungen gemäß § 23 Abs. 1 werden Kostenersätze geleistet, die auf Basis des jährlich gemäß § 39 erstellten mehrjährigen Arbeits- und Budgetprogramms festgelegt werden. Die Bundesanstalt erhält die Kostenersätze für die tatsächlich erbrachten Leistungen.
+(3) Der Bundesanstalt werden die Kosten
+- 1. für die Aufgaben gemäß § 23 Abs. 1 Z 2 bis 8 sowie für die in Anlage II angeführten statistischen Erhebungen und Statistiken in den zum 31. Dezember 2002 für die Volkswirtschaftliche Gesamtrechnung notwendigen oder in Rechtsakten gemäß § 4 Abs. 1 Z 1 und 2 oder in Verordnungen gemäß § 4 Abs. 4 vorgesehenen Ausmaßen und Periodizitäten pauschal durch den Betrag gemäß Abs. 5 und
+- 2. für die übrigen Aufgaben gemäß § 23 Abs. 1 entsprechend Abs. 2
+ersetzt.
 (4) Die Kostenersätze gemäß Abs. 3 haben zu leisten:
-- 1. bei Statistiken und statistischen Erhebungen, deren Durchführung durch Verordnung ohne Einvernehmen mit dem Bundeskanzler gemäß § 8 Abs. 2 angeordnet wurde, die anordnenden Bundesminister;
-- 2. bei Wahrnehmung der Aufgaben gemäß § 23 Abs. 1 Z 9 der für diese Aufgaben zuständige Bundesminister;
-- 3. für die übrigen Aufgaben gemäß § 23 Abs. 1 der Bundeskanzler.
-(5) Der Bund leistet den Kostenersatz gemäß Abs. 4 Z 3 in Form eines Jahrespauschalbetrages. Der Pauschalbetrag beträgt ab dem 1. Jänner 2000 jährlich 50,391 Millionen Euro. Solange Abs. 8 nicht zur Anwendung gelangt, sind in diesem Jahrespauschalbetrag auch die Kostenersätze gemäß Abs. 4 Z 1 und 2 abgegolten.
+- 1. für Statistiken und statistische Erhebungen der nach dem Gegenstand der Statistik oder Erhebung gemäß § 2 Abs. 1 Z 2 des Bundesministeriengesetzes 1986 zuständige Bundesminister, soweit diese über Abs. 3 Z 1 hinausgehen;
+- 2. für Aufgaben gemäß § 23 Abs. 1 Z 9 der für diese Aufgabe zuständige Bundesminister;
+- 3. für die Aufgaben gemäß Abs. 3 Z 1 der Bundeskanzler.
+(5) Der Pauschalbetrag beträgt ab dem 1. Jänner 2000 jährlich 50,391 Millionen Euro.
 (6) Zusätzlich zum jeweiligen Jahrespauschalbetrag gemäß Abs. 5 leistet der Bund der Bundesanstalt zur Abdeckung der Aufwendungen in der Startphase für EDV-Investitionen, für die Einrichtung von Datenbanken, für Zusatzaufwendungen, die durch die neue Rechtsform und Anfangsinvestitionen, die durch zusätzliche Aufgaben bedingt sind, folgende Beträge:
 - 1. im Jahr 2000: 42,4 Millionen Schilling;
 - 2. im Jahr 2001: 35 Millionen Schilling;
 - 3. im Jahr 2002: 1,453 Millionen Euro.
-(7) Zusätzlich zu den Beträgen gemäß Abs. 5 und 6 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel erhöhte Aufwendungen unter der Voraussetzung vergüten, daß dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Bundesanstalt und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
-(8) Der Jahrespauschalbetrag gemäß Abs. 5 verringert sich
-- 1. in jenem Ausmaß, in dem die zuständigen Bundesminister einen Kostenersatz gemäß Abs. 4 Z 1 oder 2 für Aufgaben leisten, deren Kosten bei der Berechnung des Pauschalbetrages bereits berücksichtigt wurden, oder
-- 2. wenn sich dies aus dem gemäß § 53 Abs. 4 Z 5 genehmigten Arbeits- und Budgetprogramm ergibt.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
 (9) Den Bundesministern, die Kostenersätze gemäß Abs. 4 Z 1 und 2 zu leisten haben, ist auf Verlangen Einsicht in die Unterlagen über die Berechnung der Kostenersätze zu gewähren. Die Kostenersätze sind nach Maßgabe des Bedarfs quartalsweise im voraus anzuweisen.
 (10) Für Leistungen gemäß § 23 Abs. 2 und § 29 Abs. 1 ist von der Bundesanstalt ein Entgelt zu vereinbaren, das die mit der Vertragserfüllung verbundenen zusätzlichen Kosten deckt.
 (11) Eine Finanzierung der Aufgaben gemäß § 23 Abs. 2 durch Mittel aus den Aufgaben gemäß § 23 Abs. 1 ist unzulässig.
@@ -838,34 +839,35 @@ Errichtung
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40023949","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 73","id":"NOR40042668","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Inkrafttreten, Übergangsbestimmungen
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesstatistikgesetz 1965, BGBl. Nr. 91, außer Kraft. Bis zum Ablauf des 31. Dezember 2002 sind jedoch § 2 Abs. 2 bis 5, § 3 Abs. 2, § 4 Abs. 2, § 7 Abs. 1 und Abs. 4 bis 6, § 8 sowie § 9 des Bundesstatistikgesetzes 1965 auf die Verordnungen gemäß Abs. 3 anzuwenden.
-(3) Die Verordnungen gemäß Anhang II gelten in der jeweils geltenden Fassung auf Grundlage des Bundesstatistikgesetzes 1965 bis zum Ablauf des 31. Dezember 2002 weiter, sofern sie nicht vorher aufgehoben oder entsprechend diesem Gesetz abgeändert wurden. Dies gilt auch für Verordnungen, die bis zum 31. Dezember 1999 auf Grundlage des Bundesstatistikgesetzes 1965 erlassen werden. In Verordnungen enthaltene Anordnungen von personenbezogenen Erhebungen von Daten gemäß § 5 Abs. 3 treten mit dem Inkrafttreten dieses Bundesgesetzes außer Kraft. Die Statistiken über die Gegenstände „Preise”, „Einkommen”, „Steuern und Gebarungen”, „Kindertagesheime, Schulen und Hochschulen”, „Forschung und Entwicklung” sowie „Umwelt- und Energieberichterstattung” können bis Ablauf des 31. Dezember 2002 auf den bisherigen Rechtsgrundlagen im bisherigen Umfang fortgeführt werden.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
 (4) Die Verordnung über die Statistische Zentralkommission und Fachbeiräte, BGBl. Nr. 31/1966, gilt als Verordnung gemäß § 65 Abs. 2 weiter. Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes berufenen Mitglieder und Ersatzmitglieder der Statistischen Zentralkommission und die Mitglieder der Fachbeiräte gelten nach diesem Bundesgesetz bestellt.
 (5) § 23 Abs. 2 lit. c des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, findet auf den zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes tätigen Zentralausschuß beim Bundeskanzleramt keine Anwendung.
 (6) Die Vorkehrungen für die Möglichkeit der Auskunftspflicht auf elektronischem Wege gemäß § 28 und die Veröffentlichung über das Internet gemäß § 30 Abs. 1 haben bis 31. Dezember 2001 abgeschlossen zu sein.
-(7) Die zum 31. Dezember 1999 geltenden Verwaltungsübereinkommen, auf Grund der das Österreichische Statistische Zentralamt für andere Bundesdienststellen Dienstleistungen erbringt, gelten als vertragliche Vereinbarungen mit der Bundesanstalt bis spätestens 31. Dezember 2002 weiter. Weiters hat die Bundesanstalt bis spätestens 31. Dezember 2002 gegen Kostenersatz die EDV-Dienstleistungen für das Datenverarbeitungsregister zu erbringen.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
 (8) Investitionsmehrkosten der Bundesanstalt, die durch die Anwendbarkeit des ArbeitnehmerInnenschutzgesetzes verursacht sind, sowie die durch die Konsumerhebung und durch die Großzählung 2001 der Bundesanstalt zusätzlich erwachsenden Kosten werden der Bundesanstalt nach Bedarf durch den Bund gesondert ersetzt, soweit sie nicht bereits beim Kostenersatz gemäß § 32 berücksichtigt wurden.
 (9) § 32 Abs. 5 und Abs. 6 Z 3 sowie § 66 Abs. 1 in der Fassung BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
+(9) § 5 Abs. 2, § 8 Abs. 2, § 32 Abs. 3 bis 5, 7 und 8, § 73 Abs. 3, 7 und 9, § 74 Z 9 sowie die Anlage II in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2003 in Kraft. Mit 31. März 2004 tritt das Bundesgesetz über den Beirat für die Statistik des Außenhandels beim Österreichischen Statistischen Zentralamt, BGBl. Nr. 11/1947, außer Kraft. Die zum 31. März 2004 dem Beirat für die Statistik des Außenhandels angehörenden Mitglieder werden zu Mitgliedern der Wirtschaftskurie.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12067306","since":"2000-01-01"} -->
+<!-- {"label":"§ 74","id":"NOR40042670","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Vollziehung
-§ 74. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. Hinsichtlich der §§ 23 bis 31, § 32 Abs. 1 bis 3 sowie Abs. 9 bis 13, §§ 36 bis 38, § 39 Abs. 1 bis 6 und Abs. 8, §§ 40 bis 43, § 44 Abs. 1, Abs. 2 Z 1 und Abs. 5 bis 8, §§ 45 bis 47, § 48 Abs. 1, Abs. 2 Z 1, Abs. 5 bis 9, §§ 50 bis 52, § 53 Abs. 1 Z 2, § 55, § 56 Abs. 1 bis 5 und Abs. 7, § 57, § 61, § 63 Abs. 1, Abs. 2 Z 1, 2, 4 und 5, Abs. 3 Z 2, Abs. 6 und 7, §§ 64 und 65, §§ 68 bis 72 der Bundeskanzler;
-- 2. hinsichtlich des § 35 und des § 60 Abs. 1 und Abs. 2, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, der Bundesminister für Finanzen;
-- 3. hinsichtlich des § 17 Abs. 3 und 4 sowie § 60 Abs. 2, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
-- 4. hinsichtlich der §§ 58, 59 und 62 Abs. 1 der Bundesminister für Arbeit, Gesundheit und Soziales;
-- 5. hinsichtlich des § 32 Abs. 4 Z 3, Abs. 5 bis 8, § 39 Abs. 7 und § 53 Abs. 5 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
-- 6. hinsichtlich des § 33 und § 56 Abs. 6 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler;
-- 7. hinsichtlich des § 34 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für wirtschaftliche Angelegenheiten;
-- 8. hinsichtlich des § 8 Abs. 1 letzter Satz der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler;
-- 9. hinsichtlich des § 11 Abs. 4 zweiter Satz und des § 32 Abs. 4 Z 1 und 2 der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen;
-- 10. hinsichtlich des § 19 Abs. 1 letzter Satz und des § 47 Abs. 3 die Bundesregierung;
+**Vollziehung**
+§74. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. Hinsichtlich der §§23 bis 31, §32 Abs.1 bis 3 sowie Abs.9 bis 13, §§36 bis 38, §39 Abs.1 bis 6 und Abs.8, §§40 bis 43, §44 Abs.1, Abs.2 Z1 und Abs.5 bis 8, §§45 bis 47, §48 Abs.1, Abs.2 Z1, Abs.5 bis 9, §§50 bis 52, §53 Abs.1 Z2, §55, §56 Abs.1 bis 5 und Abs.7, §57, §61, §63 Abs.1, Abs.2 Z1, 2, 4 und 5, Abs.3 Z2, Abs.6 und 7, §§64 und 65, §§68 bis 72 der Bundeskanzler;
+- 2. hinsichtlich des §35 und des §60 Abs.1 und Abs.2, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, der Bundesminister für Finanzen;
+- 3. hinsichtlich des §17 Abs.3 und 4 sowie §60 Abs.2, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
+- 4. hinsichtlich der §§58, 59 und 62 Abs.1 der Bundesminister für Arbeit, Gesundheit und Soziales;
+- 5. hinsichtlich des §32 Abs.4 Z3, Abs.5 bis 8, §39 Abs.7 und §53 Abs.5 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
+- 6. hinsichtlich des §33 und §56 Abs.6 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler;
+- 7. hinsichtlich des §34 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für wirtschaftliche Angelegenheiten;
+- 8. hinsichtlich des §8 Abs.1 letzter Satz der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler;
+- 9. hinsichtlich des §11 Abs.4 zweiter Satz und des §32 Abs.4 Z1 und 2 sowie Abs.12 der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen;
+- 10. hinsichtlich des §19 Abs.1 letzter Satz und des §47 Abs.3 die Bundesregierung;
 - 11. im übrigen der Bundeskanzler oder der jeweils zuständige Bundesminister.
 
 ## Anl. 1
@@ -893,138 +895,109 @@ Vollziehung
 - 18. Gesamtrechnungen
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12067308","since":"2000-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40042671","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Anlage II
-BGBl. Nr. 334/1967 Verordnung des Bundesministers für soziale
-Verwaltung, des Bundesministers für Handel,
-Gewerbe und Industrie, des Bundesministers
-für Land- und Forstwirtschaft und des
-Bundesministers für Bauten und Technik vom
-21. Juli 1967, mit der Stichprobenerhebungen
-über Arbeitskräfte, Wohnungen sowie sonstige
-Räumlichkeiten und deren Bewohner
-(Mikrozensus) angeordnet werden.
-BGBl. II Nr. 251/1998 Verordnung des Bundesministers für Land- und
-Forstwirtschaft über eine
-Agrarstrukturerhebung 1999.
-BGBl. Nr. 101/1994 Verordnung des Bundesministers für Land- und
-Forstwirtschaft über Erhebungen des Anbaues
-auf dem Ackerland (Anbaustichprobe).
-BGBl. II Nr. 294/1997 Verordnung des Bundesministers für Land- und
-Forstwirtschaft und des Bundesministers für
-wirtschaftliche Angelegenheiten betreffend
-die Erhebung der Gartenbaubetriebe.
-BGBl. II Nr. 293/1997 Verordnung des Bundesministers für Land- und
-Forstwirtschaft betreffend die Erhebung des
-Feldgemüseanbaues.
-BGBl. Nr. 699/1996 Verordnung des Bundesministers für Land- und
-Forstwirtschaft betreffend die Erhebung von
-Obstanlagen.
-BGBl. Nr. 853/1994 Verordnung des Bundesministers für Land- und
-Forstwirtschaft und des Bundesministers für
-wirtschaftliche Angelegenheiten über die
-Erhebung der Weinernte, des Weinbestandes
-und der Weinlagerkapazität.
-BGBl. II Nr. 451/1998 Verordnung des Bundesministers für Land- und
-Forstwirtschaft über Viehzwischenzählungen
-in den Jahren 1999 und 2000.
-BGBl. Nr. 43/1989 Verordnung des Bundesministers für Land- und
-Forstwirtschaft und des Bundesministers für
-wirtschaftliche Angelegenheiten vom
-3. Jänner 1989 mit der Erhebungen in
-Geflügelbrütereien und -schlächtereien
-angeordnet werden.
-BGBl. Nr. 601/1992 Verordnung des Bundesministers für Land- und
-Forstwirtschaft und des Bundesministers für
-wirtschaftliche Angelegenheiten über die
-Erhebung der Weingartenflächen, der
-Weinernte, des Weinbestandes und der
-Weinlagerkapazität.
-BGBl. II Nr. 4/1997 Verordnung des Bundesministers für Land- und
-Forstwirtschaft über Erhebungen der
-Aquakulturproduktion.
-BGBl. Nr. 826/1995 Verordnung des Bundesministers für
-wirtschaftliche Angelegenheiten und des
-Bundesministers für Land- und
-Forstwirtschaft, mit der statistische
-Erhebungen über die konjunkturelle
-Entwicklung des Bergbaus, der Gewinnung von
-Steinen und Erden, der Sachgütererzeugung,
-der Energie- und Wasserversorgung sowie des
-Bauwesens angeordnet werden.
-BGBl. II Nr. 445/1998 Verordnung des Bundesministers für
-wirtschaftliche Angelegenheiten, der
-Bundesministerin für Arbeit, Gesundheit und
-Soziales, des Bundesministers für Justiz,
-des Bundesministers für Land- und
-Forstwirtschaft, der Bundesministerin für
-Unterricht und kulturelle Angelegenheiten,
-des Bundesministers für Wissenschaft und
-Verkehr und des Bundesministers für
-Finanzen, mit der statistische Erhebungen
-über die Leistung und Struktur der
-Produktion- und Dienstleistungsbereiche
-angeordnet werden (Leistungs- und
-Strukturerhebungs-Verordnung).
-BGBl. Nr. 825/1995 Verordnung des Bundesministers für
-wirtschaftliche Angelegenheiten und des
-Bundesministers für Gesundheit und
-Konsumentenschutz, mit der statistische
-Erhebungen über die konjunkturelle
-Entwicklung des Handels angeordnet werden.
-BGBl. II Nr. 443/1998 Verordnung des Bundesministers für
-wirtschaftliche Angelegenheiten und des
-Bundesministers für Land- und
-Forstwirtschaft, mit der statistische
-Erhebungen über den Gütereinsatz im
-produzierenden Bereich angeordnet werden.
-BGBl. Nr. 402/1971 Verordnung des Bundesministers für Verkehr
-vom 28. September 1971, mit der statistische
-Erhebungen über die Binnenschiffahrt
-angeordnet werden.
-BGBl. Nr. 284/1986 Verordnung des Bundesministers für Handel,
-Gewerbe und Industrie vom 23. Mai 1986 über
-statistische Erhebungen auf dem Gebiet des
-Fremdenverkehrs
-(Fremdenverkehrsstatistik-Verordnung 1986).
-BGBl. II Nr. 50/1998 Verordnung des Bundesministers für
-wirtschaftliche Angelegenheiten, mit der
-statistische Erhebungen bei privaten
-Haushalten im Bereich des Tourismus
-angeordnet werden
-(Tourismus-Nachfragestatistikverordnung).
-BGBl. Nr. 19/1991 Verordnung des Bundesministers für
-wirtschaftliche Angelegenheiten über
-statistische Erhebungen betreffend
-bestehende Häuser und die darin befindlichen
-Wohnungen und sonstigen Räumlichkeiten
-(Häuser- und Wohnungszählung 1991).
-BGBl. Nr. 342/1979 Verordnung des Bundesministers für Bauten
-und Technik vom 12. Juli 1979 über
-wohnbaustatistische Erhebungen
-(Wohnbaustatistikverordnung 1980).
-BGBl. II Nr. 385/1997 Verordnung der Bundesministerin für Arbeit,
-Gesundheit und Soziales über die
-Durchführung der statistischen Erhebung über
-Struktur und Verteilung der Verdienste.
-BGBl. Nr. 383/1967 Verordnung des Bundesministeriums für
-Handel, Gewerbe und Industrie vom
-28. November 1967 betreffend statistische
-Erhebungen über Brennstoffe.
-BGBl. Nr. 362/1975 Verordnung des Bundesministers für Handel,
-Gewerbe und Industrie vom 23. Juni 1975
-betreffend die Durchführung statistischer
-Erhebungen über die Elektrizitätswirtschaft.
-BGBl. Nr. 230/1995 Verordnung des Bundesministers für
-wirtschaftliche Angelegenheiten betreffend
-statistische Erhebungen über die Lagerung
-und den Vertrieb von Erdöl und
-Erdölerzeugnissen
-(Erdölstatistik-Verordnung 1995).
-BGBl. Nr. 5/1966 Verordnung des Bundesministers für Handel
-und Wiederaufbau vom 10. Jänner 1966 über
-die statistische Erfassung von
-Personenunfällen durch elektrischen Strom
-sowie durch Blitzschlag.
-(Anm.: bereits aufgehoben durch BGBl. Nr. 103/1993 mit 31. März 1993)
+| Anlage II |
+| Erhebung/Statistik | Periodizität |
+| Agrarstrukturerhebung (Stichprobe) | 2-Jahres-Zyklus |
+| Agrarstrukturerhebung (Vollerhebung) | 10-Jahres-Zyklus |
+| Allgemeine Viehzählung (Stichprobe) | jährlich |
+| Allgemeine Viehzählung (Vollerhebung) | 10-Jahres-Zyklus |
+| Anbau auf dem Ackerland | jährlich |
+| Aquakulturen | jährlich |
+| Außenhandelsstatistik EXTRASTAT | monatlich |
+| Außenhandelsstatistik INTRASTAT | monatlich |
+| Baukostenindex für Wohnhaus- und Siedlungsbau | monatlich |
+| Baupreisindex für Hoch- und Tiefbau | vierteljährlich |
+| Begutachtung §57a Kraftfahrgesetz | jährlich |
+| Bestand und Zulassung von Kraftfahrzeugen | monatlich |
+| Bevölkerungsstände und Bevölkerungsprognosen | jährlich |
+| Bildungswesen-Statistik | jährlich |
+| Studienanfänger- und Absolventenbefragung (Universitäten, Hochschulen) | laufend |
+| Binnenschifffahrtsstatistik | monatlich |
+| Demographische Synthesen | jährlich |
+| Demographische Tafeln | jährlich |
+| Energiestatistik: | Energiebilanzen | jährlich |
+| Erhebung der Energie produzierender Bereich | 2-Jahres-Zyklus |
+| Mikrozensus Sonderprogramm Energieeinsatz der Haushalte | 2-Jahres-Zyklus |
+| Erhebung von Obstanlagen | 5-Jahres-Zyklus |
+| Ernteerhebung (Ernteberichterstattung) | monatlich |
+| Erwerbsstatistik: | Erwerbstätigkeit, Arbeitsmarkt, | monatlich |
+| Sozialversicherung |
+| Abgestimmte Erwerbsstatistik | jährlich |
+| Erzeugerpreisindex für Sachgüter | monatlich |
+| Europäische Arbeitskostenerhebung | 4-Jahres-Zyklus |
+| Europäische Verdienststrukturerhebung | 4-Jahres-Zyklus |
+| Europäischer Arbeitskostenindex (LCI) | vierteljährlich |
+| Forschung- und Entwicklungsstatistik (FE) | im Unternehmenssektor |
+| (Firmeneigener Bereich) | 2-Jahres-Zyklus |
+| Forschung- und- Entwicklungsstatistik (FE) | - in allen volkswirtschaftlichen Sektoren (mit Ausnahme des Unternehmenssektors, firmeneigener Bereich) | 2-Jahres-Zyklus |
+| Forschung- und Entwicklungsstatistik (FE) | -Jahresauswertungen | jährlich |
+| Futtermittelbilanzen | jährlich |
+| Gebarungsstatistik - öffentlichen Sektor | jährlich |
+| Gebäude- und Wohnbaustatistik | vierteljährlich |
+| Geflügelproduktion | monatlich |
+| Gerichtliche Kriminalstatistik | jährlich |
+| Großhandelspreisindex | monatlich |
+| Gütereinsatz im Produzierenden Bereich | jährlich |
+| HarmonisierterVerbraucherpreisindex: | laufend | monatlich |
+| Revision | 5-Jahres-Zyklus |
+| Investitionsgüterpreisindex | laufend |
+| Jagdstatistik | jährlich |
+| Konjunkturerhebung im Produzierenden Bereich | monatlich |
+| Konjunkturerhebung im Dienstleistungsbereich: | Groß- und Einzelhandel | monatlich |
+| Sonstige Dienstleistungen | vierteljährlich |
+| Konsumerhebung | 5-Jahres-Zyklus |
+| Krankenbewegung (Spitalsentlassungsstatistik) | jährlich |
+| Krebsstatistik (-register) | jährlich |
+| Land- und forstwirtschaftliche Erzeugerpreise | monatlich |
+| Land- und forstwirtschaftliche Gesamtrechnung | jährlich |
+| Laufende Einkommensstatistiken | jährlich |
+| Leistungs- und Strukturerhebung | jährlich |
+| Lenkerberechtigungen | jährlich |
+| LFBIS (= Land- und forstwirtschaftliches Betriebs-Informations-System) | laufend |
+| Luftverkehrsstatistik | monatlich |
+| Milcherzeugung und -verwendung | monatlich |
+| Mikrozensus: | Grundprogramm | vierteljährlich |
+| Sonderprogramm Arbeitskräfteerhebung | jährlich |
+| Arbeitskräfteerhebung-ad-hoc-Modul | jährlich |
+| Natürliche Bevölkerungsbewegung einschließlich Todesursachen | monatlich |
+| Ökopunktestatistik | vierteljährlich |
+| Produktionsindizes | monatlich |
+| Produktivitätsindizes | monatlich |
+| Räumliche Gliederungen für statistische Auswertungen | laufend |
+| Register: |
+| Unternehmensregister | laufend |
+| INTRASTAT Unternehmensregister | laufend |
+| Gebäuderegister | laufend |
+| Land- und forstwirtschaftliches Register | laufend |
+| Bildungsstandregister | laufend |
+| Registerzählung - Großzählung 2011 (Vorbereitung und Probezählung) | laufend |
+| Rinderzählung (Stichprobe) | halbjährlich |
+| Schienengüterverkehrsstatistik | monatlich |
+| Schlachtungsstatistik (Schlachtgewichte, Fleischanfall, Schlachtungen) | monatlich |
+| Schweinezählung (Stichprobe) | halbjährlich |
+| Statistik der Aktiengesellschaften | jährlich |
+| Statistische Klassifikationen | laufend |
+| Steuerstatistik | jährlich |
+| Straßengüterverkehrsstatistik | vierteljährlich |
+| Tariflohnindex: | laufend | monatlich |
+| Revision | 10-Jahres-Zyklus |
+| Tourismusstatistik: | Kapazität der Beherbergungsbetriebe | jährlich |
+| Ankünfte und Übernachtungen | monatlich |
+| Mikrozensus-Sonderprogramm Urlaubsreisen der Österreicher | jährlich |
+| Urlaubs- und Geschäftsreisen der Österreicher | vierteljährlich |
+| Volkswirtschaftliche Gesamtrechnungen: |
+| VGR-Jahresrechnung | jährlich |
+| VGR-Quartalsrechnung | vierteljährlich |
+| Input-Output-Statistik | jährlich |
+| EU-Eigenmittelberechnungsgrundlagen | jährlich |
+| Regionale Konten und Indikatoren | jährlich/ad hoc |
+| Volkswirtschaftliche Sektorkonten und Staat: | vierteljährlich/halb-jährlich/jährlich |
+| Sektorkonten Staat-Quartalsrechnung | vierteljährlich |
+| Maastricht-Indikatoren | halbjährlich |
+| Wanderungsstatistik aus dem ZMR | jährlich |
+| Weinernte, Weinvorräte | monatlich |
+| Weingartengrunderhebung | 10-Jahres-Zyklus |
+| Weingartenzwischenerhebung | jährlich |
+| Wohnbaukosten, Wohnbaufinanzierung | jährlich |
