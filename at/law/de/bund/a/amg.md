@@ -1,0 +1,490 @@
+---
+title: "Arzneimittelgesetz"
+short: "AMG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 185/1983"
+source_id: "10010441"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Arzneimittelgesetz
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12133167","since":"1984-04-01"} -->
+
+**Anforderungen an Arzneimittel**
+§ 3. Es ist verboten, Arzneimittel in Verkehr zu bringen, bei denen es nach dem jeweiligen Stand der wissenschaftlichen Erkenntnisse und nach den praktischen Erfahrungen nicht als gesichert erscheint, daß sie bei bestimmungsgemäßem Gebrauch keine schädliche Wirkung haben, die über ein nach den Erkenntnissen der medizinischen Wissenschaft vertretbares Maß hinausgeht.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12133169","since":"1984-04-01"} -->
+
+§ 5. Der Bundesminister für Gesundheit und Umweltschutz hat zur Gewährleistung der Arzneimittelsicherheit, zur Hintanhaltung schädlicher Wirkungen im Sinne des § 3 und zur Sicherung der Qualität im Sinne des § 4 durch Verordnung nähere Bestimmungen über die Verwendung bestimmter Stoffe, Zubereitungen aus Stoffen, Verfahren oder Gegenstände zur Herstellung und Kontrolle von Arzneimitteln und über das Inverkehrbringen von Arzneimitteln zu erlassen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12133170","since":"1984-04-01"} -->
+
+**Irreführung**
+§ 6. (1) Es ist verboten, Arzneimittel in Verkehr zu bringen, die den Tatsachen nicht entsprechende Angaben oder sonst zur Irreführung geeignete Bezeichnungen oder Aufmachungen aufweisen.
+(2) Es ist ferner verboten, im Zusammenhang mit dem Inverkehrbringen von Arzneimitteln über diese den Tatsachen nicht entsprechende oder zur Irreführung geeignete Angaben zu machen.
+(3) Eine Irreführung liegt insbesondere dann vor, wenn
+- 1. den Arzneimitteln eine Wirksamkeit beigemessen wird, die nach dem jeweiligen Stand der wissenschaftlichen Erkenntnis oder nach den praktischen Erfahrungen nicht hinreichend belegt ist, oder
+- 2. fälschlich der Eindruck erweckt wird, daß ein Erfolg mit Sicherheit zu erwarten ist oder daß nach bestimmungsgemäßem oder längerem Gebrauch keine schädlichen Wirkungen eintreten, oder
+- 3. die Bezeichnung oder Aufmachung zur Verwechslung geeignet ist.
+(4) Es ist ferner verboten, Gegenstände anzukündigen oder in Verkehr zu bringen, die zur Anwendung am oder im menschlichen Körper bestimmt sind und die nach Art und Form der Ankündigung oder des Inverkehrbringens geeignet sind, beim Verbraucher fälschlich die Erwartung zu erwecken, diese Gegenstände seien selbst Arzneimittel oder arzneilich wirksam oder sie enthielten Arzneimittel oder auf sie wäre ein Arzneimittel aufgebracht.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12133173","since":"1984-04-01"} -->
+
+§ 9. (1) Homöopathische Arzneispezialitäten dürfen auch ohne Gebrauchsinformation in Verkehr gebracht werden.
+(2) Wird eine homöopathische Arzneispezialität mit einer Gebrauchsinformation in Verkehr gebracht, so gilt § 8 mit der Maßgabe, daß sie keine Angaben gemäß § 8 Abs. 2 Z 8 und 9 enthalten darf. Zusätzlich hat die Gebrauchsinformation einen Hinweis darauf zu enthalten, daß es sich um eine homöopathische Arzneispezialität handelt.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12133179","since":"1984-04-01"} -->
+
+§ 12. Arzneispezialitäten bedürfen keiner Zulassung, wenn
+- 1. diese zur Durchführung der nichtklinischen oder der klinischen Prüfungen bestimmt sind,
+- 2. ein zur selbständigen Berufsausübung im Inland berechtigter Arzt oder Tierarzt bescheinigt, daß die Arzneispezialität zur Abwehr einer Lebensbedrohung oder schweren gesundheitlichen Schädigung dringend benötigt wird und dieser Erfolg mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand der Wissenschaft voraussichtlich nicht erzielt werden kann, oder
+- 3. die Arzneispezialität zur medizinischen Behandlung für den Fall eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1978, BGBl. Nr. 150, benötigt wird und der Erfolg dieser Behandlung mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand der Wissenschaft voraussichtlich nicht erzielt werden kann.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12133198","since":"1984-04-01"} -->
+
+**Arzneispezialitätenregister**
+§ 27. (1) Jede zugelassene Arzneispezialität ist unter einer fort laufenden Nummer (Zulassungsnummer) in ein vom Bundesministerium für Gesundheit und Umweltschutz zu führendes Register (Arzneispezialitätenregister) einzutragen.
+(2) In das Arzneispezialitätenregister ist jede Änderung oder Aufhebung einer Zulassung einzutragen.
+(3) Jede in das Arzneispezialitätenregister eingetragene Zulassung, deren Änderung oder Aufhebung ist unverzüglich, spätestens aber zwei Monate nach deren Rechtswirksamkeit zu veröffentlichen.
+(4) Der Bundesminister für Gesundheit und Umweltschutz hat durch Verordnung nähere Bestimmungen über die Führung des Arzneispezialitätenregisters, Art und Umfang der Eintragungen und über die Art der Veröffentlichung zu erlassen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12133199","since":"1984-04-01"} -->
+
+**III. ABSCHNITT**
+**Klinische Prüfung**
+**Allgemeine Voraussetzungen**
+§ 28. Klinische Prüfungen von Arzneimitteln dürfen ausschließlich der Entwicklung neuer medizinischer Möglichkeiten, insbesondere von Therapie, Prophylaxe und Diagnostik dienen und nur dann durchgeführt werden, wenn eine Verbesserung der bestehenden Möglichkeiten zu erwarten ist.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12133200","since":"1984-04-01"} -->
+
+§ 29. (1) Bei der Planung, Anlage und Durchführung klinischer Prüfungen sind die gesundheitlichen Risken und Belastungen für die Person, an der die klinische Prüfung durchgeführt wird, so gering wie möglich zu halten.
+(2) Die klinische Prüfung von Arzneimitteln darf nur durchgeführt werden, wenn die Risken, die mit ihr für jene Person verbunden sind, an der sie durchgeführt wird, gemessen an der erwarteten Bedeutung des Ergebnisses der Prüfung für die Medizin vertretbar sind und die nicht auszuschließende Gefahr einer Beeinträchtigung der Gesundheit dieser Person
+- 1. nicht erheblich ist oder
+- 2. überwogen wird von dem von der Anwendung des Arzneimittels
+anzunehmenden Vorteil für ihre Gesundheit.
+(3) Die klinische Prüfung von Arzneimitteln darf abgesehen von den Fällen des § 46 an Personen weiblichen Geschlechts nur durchgeführt oder fortgesetzt werden, wenn vor Beginn der klinischen Prüfung und in ausreichender Wiederholung während der klinischen Prüfung ein Arzt das Nichtvorliegen einer Schwangerschaft festgestellt hat.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12133201","since":"1984-04-01"} -->
+
+§ 30. Die klinische Prüfung eines Arzneimittels darf nur durchgeführt werden, wenn
+- 1. Angaben über relevante physikalische und chemische Daten oder biologische Eigenschaften sowie über die angewendete Arzneimitteltechnologie vorliegen und
+- 2. aussagefähige Ergebnisse angemessener nichtklinischer Prüfungen vorliegen, die entsprechend dem jeweiligen Stand der Wissenschaften durchgeführt wurden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12133202","since":"1984-04-01"} -->
+
+§ 31. Für die Planung, Anlage, Durchführung und Auswertung klinischer Prüfungen sind wissenschaftlich fundierte Methoden und Einrichtungen zu wählen, die in bezug auf die Fragestellung relevant und aussagekräftige Ergebnisse erwarten lassen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12133203","since":"1984-04-01"} -->
+
+**Prüfungsleiter, Qualifikation und Pflichten**
+§ 32. (1) Klinische Prüfungen von Arzneimitteln dürfen nur unter der verantwortlichen Leitung eines Arztes (Prüfungsleiter) durchgeführt werden, der
+- 1. zur selbständigen Ausübung des ärztlichen Berufes im Inland berechtigt ist,
+- 2. über entsprechende Kenntnisse und Erfahrungen auf dem Gebiet der klinischen Prüfung von Arzneimitteln verfügt,
+- 3. über entsprechende Kenntnisse und Erfahrungen auf dem vorgesehenen Indikationsgebiet verfügt und
+- 4. über Kenntnisse auf den einschlägigen Gebieten der nichtklinischen Medizin, insbesondere auch über Planung, Durchführung und biostatistische Auswertung klinischer Prüfungen von Arzneimitteln verfügt. Falls er auf einem dieser Teilgebiete nicht die entsprechenden Kenntnisse und Erfahrungen besitzt, sind von ihm einschlägige Fachkräfte mitverantwortlich beizuziehen.
+(2) Der Prüfungsleiter hat dem ärztlichen Leiter der Krankenanstalt (§ 7 Abs. 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957), an der die klinische Prüfung durchgeführt werden soll, seine Eignung im Sinne des Abs. 1 nachzuweisen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12133204","since":"1984-04-01"} -->
+
+§ 33. Der Prüfungsleiter hat in eigener Verantwortung zu entscheiden, ob die vorgesehene klinische Prüfung entsprechend diesem Bundesgesetz gerechtfertigt ist.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12133205","since":"1984-04-01"} -->
+
+§ 34. Klinische Prüfungen von Arzneimitteln dürfen, sofern es sich um die Erstanwendung am Menschen im Geltungsbereich dieses Bundesgesetzes handelt, nur durchgeführt werden, wenn dem Prüfungsleiter und dem ärztlichen Leiter der Krankenanstalt, an der die klinische Prüfung durchgeführt werden soll, ein Gutachten des Arzneimittelbeirates (§ 49) darüber vorliegt, ob das zu prüfende Arzneimittel die Voraussetzungen für die Durchführung einer klinischen Prüfung gemäß diesem Bundesgesetz erfüllt. Als Erstanwendung gilt auch die erstmalige Anwendung eines Arzneimittels am Menschen in einer neuen Art der Anwendung.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12133206","since":"1984-04-01"} -->
+
+§ 35. Der Arzneimittelbeirat hat seinem Gutachten gemäß § 34 zumindest die Unterlagen und Informationen im Sinne der §§ 30 und 36 Abs. 1 zugrunde zu legen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12133207","since":"1984-04-01"} -->
+
+§ 36. (1) Der Prüfungsleiter hat sich über die Unterlagen gemäß § 30 persönlich mit der gebührenden Sorgfalt zu informieren. Er hat sich insbesondere durch einen mit den nichtklinischen Prüfungen vertrauten Wissenschaftler über die Ergebnisse dieser Prüfungen und die voraussichtlich mit der klinischen Prüfung verbundenen Risken informieren zu lassen.
+(2) Die Informationspflicht gemäß Abs. 1 besteht für die gesamte Dauer der klinischen Prüfung für alle neuen Unterlagen und Ergebnisse im Sinne des § 30 sowie Erkenntnisse aus anderen klinischen Prüfungen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12133208","since":"1984-04-01"} -->
+
+§ 37. Der Prüfungsleiter hat der klinischen Prüfung einen Untersuchungsplan zugrunde zu legen, der Auswertbarkeit und Reproduzierbarkeit der Ergebnisse der klinischen Prüfung gewährleistet und alle für die Fragestellung relevanten Kriterien zu enthalten hat.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12133209","since":"1984-04-01"} -->
+
+§ 38. Der Prüfungsleiter hat vorzusorgen, daß zugunsten der Person, an der eine klinische Prüfung durchgeführt werden soll, eine Versicherung abgeschlossen wird, die alle Schäden abdeckt, die infolge der Durchführung einer klinischen Prüfung an Leben oder Gesundheit entstehen können.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12133210","since":"1984-04-01"} -->
+
+§ 39. Der Prüfungsleiter hat vorzusorgen, daß bei einem Zwischenfall unverzüglich entsprechende Gegenmaßnahmen eingeleitet werden können.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12133214","since":"1984-04-01"} -->
+
+**Einwilligung**
+§ 43. Die klinische Prüfung eines Arzneimittels darf, sofern die §§ 44 und 45 nichts anderes bestimmen, nur durchgeführt werden, wenn
+- 1. die Person, an der sie durchgeführt werden soll, durch einen Arzt über Wesen, Bedeutung, Tragweite und Gefahren der klinischen Prüfung aufgeklärt worden ist,
+- 2. die Person, an der sie durchgeführt werden soll, sofern sie weiblichen Geschlechts ist, durch einen Arzt darüber informiert wurde, daß während der klinischen Prüfung eine Schwangerschaft zu vermeiden ist und der vermutete Eintritt einer Schwangerschaft einem an der klinischen Prüfung beteiligten Arzt sofort zu melden ist, und
+- 3. die Person, an der sie durchgeführt werden soll, nachweislich ihre Einwilligung hiezu erteilt und nicht widerrufen hat; diese Einwilligung ist nur wirksam, wenn die Person, die sie abgibt,
+  - a) geschäftsfähig und in der Lage ist, Wesen, Bedeutung, Tragweite und Gefahren der klinischen Prüfung einzusehen und ihren Willen danach zu bestimmen und
+  - b) nicht auf gerichtliche oder behördliche Anordnung angehalten ist.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12133215","since":"1984-04-01"} -->
+
+**Schutz bestimmter Personengruppen**
+§ 44. Die klinische Prüfung eines Arzneimittels darf an Minderjährigen nur durchgeführt werden, wenn
+- 1. das Arzneimittel, das geprüft wird, zum Erkennen, zur Heilung, Linderung oder Verhütung von Krankheiten bei Minderjährigen bestimmt ist,
+- 2. die Anwendung des Arzneimittels nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei dem Minderjährigen, an dem die klinische Prüfung durchgeführt wird, Krankheiten oder Verlauf zu erkennen, zu heilen oder zu lindern oder ihn vor Krankheiten zu schützen,
+- 3. die klinische Prüfung an Erwachsenen nach den Erkenntnissen der medizinischen Wissenschaft keine ausreichenden Prüfungsergebnisse erwarten läßt,
+- 4. die Einwilligung hiezu durch den Erziehungsberechtigten, hat der Minderjährige mehrere Erziehungsberechtigte, durch einen von ihnen, nachweislich erteilt wurde und dieser durch einen Arzt über Wesen, Bedeutung, Tragweite und Gefahren der klinischen Prüfung aufgeklärt worden ist,
+- 5. im Fall des § 29 Abs. 2 Z 2 zusätzlich die Einwilligung des Vormundschaftsgerichtes erteilt wurde und
+- 6. die Einwilligung hiezu auch durch den Minderjährigen, an dem die klinische Prüfung durchgeführt werden soll, nachweislich erteilt wurde, sofern der Minderjährige in der Lage ist, Wesen, Bedeutung, Tragweite und Gefahren der klinischen Prüfung einzusehen und seinen Willen danach zu bestimmen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12133216","since":"1984-04-01"} -->
+
+§ 45. (1) Die klinische Prüfung eines Arzneimittels darf an einer Person, die an einer Krankheit leidet, nur durchgeführt werden, wenn
+- 1. Ergebnisse von klinischen Prüfungen des Arzneimittels an Personen, die an keiner Krankheit leiden, vorliegen und
+- 2. die Anwendung des Arzneimittels nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei der Person, an der die klinische Prüfung durchgeführt werden soll, die Krankheit oder deren Verlauf zu erkennen, zu heilen oder zu lindern oder sie vor weiteren Krankheiten zu schützen.
+(2) Die klinische Prüfung darf an Personen, die an einer Krankheit leiden, auch ohne Vorliegen der Voraussetzung gemäß Abs. 1 Z 1 durchgeführt werden, wenn die klinische Prüfung an Personen, die an keiner Krankheit leiden,
+- 1. gemäß § 29 Abs. 2 nicht durchgeführt werden darf oder
+- 2. kein aussagefähiges Ergebnis erwarten läßt.
+(3) Ist eine Person infolge einer Krankheit voll oder beschränkt entmündigt oder infolge einer Krankheit auf gerichtliche oder behördliche Anordnung angehalten, darf an ihr eine klinische Prüfung gemäß Abs. 1 nur dann durchgeführt werden, wenn das zu prüfende Arzneimittel zur Anwendung bei dieser Krankheit vorgesehen ist.
+(4) Die klinische Prüfung an einer Person im Sinne des Abs. 3 darf nur durchgeführt werden, wenn die Einwilligung hiezu
+- 1. durch den gesetzlichen Vertreter nachweislich erteilt wurde und dieser durch einen Arzt über Wesen, Bedeutung, Tragweite und Gefahren der klinischen Prüfung aufgeklärt worden ist,
+- 2. im Fall des § 29 Abs. 2 Z 2 zusätzlich die Einwilligung des Pflegschaftsgerichtes erteilt wurde und
+- 3. die Einwilligung hiezu auch durch die Person im Sinne des Abs. 3 nachweislich erteilt wurde, sofern sie in der Lage ist, Wesen, Bedeutung, Tragweite und Gefahren der klinischen Prüfung einzusehen und ihren Willen danach zu bestimmen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12133217","since":"1984-04-01"} -->
+
+§ 46. Die klinische Prüfung eines Arzneimittels darf an einer Schwangeren nur durchgeführt werden, wenn
+- 1. das Arzneimittel, das geprüft wird, zum Erkennen, zur Heilung, Linderung oder Verhütung von Krankheiten bei Schwangeren oder ungeborenen Kindern bestimmt ist,
+- 2. die Anwendung des Arzneimittels nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei der Schwangeren, an der die klinische Prüfung durchgeführt wird, oder bei ihrem ungeborenen Kind Krankheiten oder deren Verlauf zu erkennen, zu heilen oder zu lindern oder diese vor Krankheiten zu schützen,
+- 3. nach den Erkenntnissen der medizinischen Wissenschaft die Durchführung der klinischen Prüfung voraussichtlich keine Risken für das ungeborene Kind mit sich bringt und
+- 4. die klinische Prüfung nach den Erkenntnissen der medizinischen Wissenschaft nur an Schwangeren ausreichende Prüfungsergebnisse erwarten läßt.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12133219","since":"1984-04-01"} -->
+
+**Widerruf der Einwilligung**
+§ 47. Die Einwilligung zur Durchführung der klinischen Prüfung darf jederzeit widerrufen werden. Sind für die Durchführung der klinischen Prüfung an einer Person nach den vorstehenden Bestimmungen mehrere Einwilligungen erforderlich, so darf die klinische Prüfung an dieser Person nicht fortgesetzt werden, wenn auch nur eine dieser Einwilligungen widerrufen wird.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12133220","since":"1984-04-01"} -->
+
+**Verordnungsermächtigung**
+§ 48. Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, hat der Bundesminister für Gesundheit und Umweltschutz durch Verordnung nähere Bestimmungen über die Voraussetzungen und die Durchführung der klinischen Prüfung und der nichtklinischen Prüfung von Arzneimitteln zu erlassen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12133222","since":"1984-04-01"} -->
+
+**V. ABSCHNITT**
+**Werbebeschränkungen**
+**Allgemeine Bestimmungen**
+§ 50. (1) Arzneimittelwerbung darf nur für
+- 1. zugelassene Arzneispezialitäten oder
+- 2. Arzneimittel, die im Arzneibuch im Sinne des § 1 Arzneigebuchgesetz genannt sind,
+betrieben werden.
+(2) Arzneimittelwerbung darf weder Aussagen noch bildliche Darstellungen enthalten, die
+- 1. dem Arzneimittel eine über seine tatsächliche Wirkung hinausgehende Wirkung beilegen,
+- 2. fälschlich den Eindruck erwecken, daß ein Erfolg regelmäßig erwartet werden kann, oder
+- 3. im Widerspruch zur Kennzeichnung, Gebrauchs- oder Fachinformation stehen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12133226","since":"1984-04-01"} -->
+
+§ 53. (1) Arzneimittelwerbung, die für Verbraucher bestimmt ist, bedarf der Zulassung durch den Bundesminister für Gesundheit und Umweltschutz.
+(2) Dem Antrag auf Zulassung ist, sofern die Werbung in Druckschriften erfolgen soll, ein wort- und zeichengetreuer Entwurf der Werbung, sofern sie über akustische oder audiovisuelle Medien erfolgen soll, der Werbeträger in der beantragten Form anzuschließen. Darüber hinaus sind jene Unterlagen vorzulegen, die eine Beurteilung der in der Werbung enthaltenen Angaben ermöglichen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12133228","since":"1984-04-01"} -->
+
+§ 55. Arzneimittelwerbung für apothekeneigene Arzneispezialitäten, die für Verbraucher bestimmt ist, darf nur im Rahmen des Apothekenbetriebes erfolgen, in dem die Arzneispezialität ganz oder überwiegend hergestellt wird.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12133233","since":"1984-04-01"} -->
+
+**Abgrenzungskommission**
+§ 60. (1) Zur Beratung des Bundesministers für Gesundheit und Umweltschutz und des Bundesministers für Handel, Gewerbe und Industrie in Fragen der Abgrenzung der Verkaufsrechte im Sinne des § 59 ist beim Bundesministerium für Gesundheit und Umweltschutz eine Kommission (Abgrenzungskommission) einzurichten.
+(2) Der Abgrenzungskommission haben als Mitglieder anzugehören:
+- 1. der Vorstand eines österreichischen Universitätsinstitutes für Pharmakologie,
+- 2. der Vorstand eines österreichischen Universitätsinstitutes für Pharmakognosie,
+- 3. zwei Vertreter der Bundeskammer der gewerblichen Wirtschaft,
+- 4. ein Vertreter der Österreichischen Apothekerkammer,
+- 5. ein Vertreter der Österreichischen Ärztekammer,
+- 6. ein Vertreter der Bundeskammer der Tierärzte Österreichs,
+- 7. ein Vertreter des Österreichischen Arbeiterkammertages,
+- 8. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger und
+- 9. der Leiter der Bundesstaatlichen Anstalt für experimentellpharmakologische und balneologische Untersuchungen.
+(3) Die Mitglieder der Abgrenzungskommission sind vom Bundesminister für Gesundheit und Umweltschutz für die Dauer von fünf Jahren zu bestellen. Hinsichtlich der in Abs. 2 Z 3 bis 8 genannten Vertreter steht den betreffenden Institutionen das Vorschlagsrecht zu.
+(4) Der Bundesminister für Gesundheit und Umweltschutz hat für die in Abs. 3 genannte Zeit einen Beamten seines Ministeriums mit dem Vorsitz in der Abgrenzungskommission zu betrauen.
+(5) Für jedes Mitglied der Abgrenzungskommission sowie für den Vorsitzenden ist ein Stellvertreter zu bestellen.
+(6) Alle Mitglieder sowie der Vorsitzende und ihre Stellvertreter haben beschließende Stimme. Stellvertreter haben ein solches Stimmrecht nur bei Verhinderung jener Personen, die sie vertreten.
+(7) Die Beratungen der Abgrenzungskommission sind nach einer vom Bundesminister für Gesundheit und Umweltschutz und vom Bundesminister für Handel, Gewerbe und Industrie gemeinsam zu erlassenden Geschäftsordnung zu führen.
+(8) Die Tätigkeit in der Abgrenzungskommission ist ehrenamtlich. Allfällige Reisekosten sind den Mitgliedern der Abgrenzungskommission oder deren Stellvertretern nach der höchsten Gebührenstufe der Reisegebührenvorschrift 1955 zu ersetzen.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12133235","since":"1984-04-01"} -->
+
+**VII. ABSCHNITT**
+**Betriebsvorschriften**
+**Betriebsordnung**
+§ 62. (1) Soweit es geboten ist, um die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel und die Versorgung mit Arzneimitteln zu gewährleisten, hat der Bundesminister für Gesundheit und Umweltschutz durch Verordnung Betriebsordnungen für die Betriebe der Hersteller, Depositeure, Arzneimittel-Großhändler, Arzneimittel-Vollgroßhändler und Drogisten zu erlassen.
+(2) Nicht als Betriebe im Sinne des Abs. 1 gelten
+- 1. Apotheken, in denen Arzneimittel ausschließlich zur unmittelbaren Abgabe an den Verbraucher hergestellt werden,
+- 2. nuklearmedizinische Institutionen oder Laboratorien, die radioaktive Arzneimittel ausschließlich zum Zwecke der unmittelbaren Anwendung am Patienten herstellen oder diese Arzneimittel an Inhaber einer Bewilligung für den Umgang mit radioaktiven Stoffen gemäß dem Strahlenschutzgesetz abgeben, sowie
+- 3. Sanitätseinrichtungen des Bundesheeres, in denen für die ärztliche Versorgung der Angehörigen des Bundesheeres Arzneimittel hergestellt werden.
+(3) Die Verordnung gemäß Abs. 1 hat insbesondere nähere Bestimmungen zu enthalten über
+- 1. Herstellen und Inverkehrbringen von Arzneimitteln,
+- 2. Art und Umfang der Kontrolle von Arzneimitteln, wie Führung eines Kontrollabors,
+- 3. Anforderungen an die Hygiene,
+- 4. Beschaffenheit, Größe, Ausstattung, Widmung und Lage der Betriebsräume sowie deren Einrichtung,
+- 5. Beschaffenheit der technischen Ausrüstung,
+- 6. Beschaffenheit der Arbeitskleidung,
+- 7. Beschaffenheit und Kennzeichnung der Behältnisse,
+- 8. Führung und Aufbewahrung von Vormerkungen, Aufzeichnungen, Berichten, Proben und sonstigen Nachweisen,
+- 9. Beschaffenheit und Haltung der bei der Herstellung der Arzneimittel verwendeten Tiere,
+- 10. Dienstbereitschaft für Arzneimittel-Vollgroßhändler,
+- 11. Lager- und Vorratshaltung,
+- 12. Rücknahme, Kennzeichnung, Aussonderung oder Vernichtung von nicht verkehrsfähigen Arzneimitteln.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12133236","since":"1984-04-01"} -->
+
+**Bewilligung**
+§ 63. (1) In Betrieben im Sinne des § 62 Abs. 1 dürfen das Herstellen, das Inverkehrbringen und die Kontrolle von Arzneimitteln erst auf Grund einer Bewilligung des Bundesministers für Gesundheit und Umweltschutz aufgenommen werden.
+(2) Dem Ansuchen auf Erteilung der Bewilligung sind alle zur Beurteilung des Vorliegens der Voraussetzungen im Sinne des § 64 Abs. 1 erforderlichen Unterlagen, insbesondere über
+- 1. Art und Umfang der beabsichtigten Tätigkeit,
+- 2. Beschaffenheit, Größe, Ausstattung, Widmung und Lage der Betriebsräume sowie deren Einrichtung und
+- 3. die Beschaffenheit der technischen Ausrüstung,
+anzuschließen.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12133237","since":"1984-04-01"} -->
+
+§ 64. (1) Die Bewilligung gemäß § 63 Abs. 1 ist zu erteilen, wenn der Betriebsordnung entsprochen wird und auf Grund der Ausstattung die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleistet ist.
+(2) Der Bundesminister für Gesundheit und Umweltschutz kann auch einen Probebetrieb anordnen, wenn dies zur Beurteilung des Vorliegens der Voraussetzungen im Sinne des Abs. 1 erforderlich ist.
+(3) Die Bewilligung ist erforderlichenfalls unter Vorschreibung solcher Auflagen zu erteilen, deren Erfüllung die für den Schutz der Gesundheit und des Lebens von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleisten soll.
+(4) Der Bundesminister für Gesundheit und Umweltschutz kann auch eine eingeschränkte Bewilligung im Sinne des § 63 Abs. 1 erteilen, wenn die Voraussetzungen für die Erteilung einer solchen Bewilligung nur in diesem eingeschränkten Ausmaß vorliegen.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12133238","since":"1984-04-01"} -->
+
+§ 65. Soll nach Erteilung der Bewilligung gemäß § 63 Abs. 1 eine Änderung hinsichtlich des Herstellens, des Inverkehrbringens oder der Kontrolle der Arzneimittel vorgenommen werden, die Auswirkungen auf die Beschaffenheit der Arzneimittel oder das Produktions- oder Vertriebsprogramm haben kann, so bedarf auch diese Änderung einer Bewilligung im Sinne des § 63 Abs. 1.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12133239","since":"1984-04-01"} -->
+
+§ 66. Ergibt sich nach Erteilung der Bewilligung gemäß § 63 Abs. 1 oder § 65, daß trotz Einhaltung der vorgeschriebenen Auflagen die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel nicht ausreichend gewährleistet ist, so hat der Bundesminister für Gesundheit und Umweltschutz andere oder zusätzliche Auflagen vorzuschreiben.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12133242","since":"1984-04-01"} -->
+
+§ 69. (1) In Fällen drohender Gefahr für die Gesundheit von Mensch oder Tier durch Arzneimittel hat der Bundesminister für Gesundheit und Umweltschutz entsprechend dem Ausmaß der Gefährdung
+- 1. die gänzliche oder teilweise Schließung des Betriebes, die Stillegung technischer Einrichtungen oder sonstige, das Inverkehrbringen von Arzneimitteln oder Stoffen hindernde Maßnahmen zu verfügen oder
+- 2. Auflagen vorzuschreiben, um die Einhaltung der Vorschriften dieses Bundesgesetzes oder auf Grund dieses Bundesgesetzes erlassener Verordnungen zu gewährleisten.
+(2) In Fällen unmittelbar drohender Gefahr durch Arzneimittel können Maßnahmen gemäß Abs. 1 auch ohne vorausgegangenes Verfahren oder vor Erlassung eines Bescheides an Ort und Stelle getroffen werden; hierüber ist jedoch binnen zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12133243","since":"1984-04-01"} -->
+
+§ 70. (1) Mit der Leitung eines Kontrollabors im Sinne des § 62 Abs. 3 Z 2 dürfen nur Personen betraut werden, welche die hiefür erforderliche wissenschaftliche Berufsvorbildung erlangt und eine entsprechende praktische Ausbildung absolviert haben.
+(2) Der Bundesminister für Gesundheit und Umweltschutz hat durch Verordnung nähere Vorschriften darüber zu erlassen, welche wissenschaftliche Berufsvorbildung und praktische Ausbildung der Leiter eines Kontrollabors nachzuweisen hat.
+(3) In der Verordnung nach Abs. 2 ist für die wissenschaftliche Berufsvorbildung jedenfalls zu bestimmen, daß der Leiter eines Kontrollabors ein Universitätsstudium aus den Studienrichtungen Pharmazie, Chemie, Biologie, Medizin, Veterinärmedizin, Lebensmitteltechnologie oder Gärungstechnik erfolgreich abgeschlossen haben muß.
+(4) In der Verordnung nach Abs. 2 ist für die praktische Ausbildung jedenfalls zu bestimmen, daß eine zwei- bis fünfjährige Tätigkeit auf dem Gebiet der Arzneimittelprüfung nachzuweisen ist.
+(5) Der Bundesminister für Gesundheit und Umweltschutz kann auf Antrag von dem Erfordernis der Bestellung des Leiters eines Kontrollabors im Sinne des § 62 Abs. 3 Z 2 Ausnahmen gewähren, wenn dies auf Grund der Betriebsgröße und der Produktpalette im Hinblick auf die Arzneimittelsicherheit und den Schutz von Gesundheit von Mensch oder Tier gerechtfertigt erscheint.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12133245","since":"1984-04-01"} -->
+
+**VIII. ABSCHNITT**
+**Pharmareferent**
+**Qualifikation**
+§ 72. (1) Die Tätigkeit eines Pharmareferenten darf nur von Personen ausgeübt werden, die
+- 1. ein Universitätsstudium aus den Studienrichtungen Medizin, Veterinärmedizin oder Pharmazie erfolgreich abgeschlossen haben oder
+- 2. durch eine Prüfung nachgewiesen haben, daß ihre Berufsvorbildung im Hinblick auf die Tätigkeit eines Pharmareferenten der Berufsvorbildung gemäß Z 1 gleichzuhalten ist.
+(2) Die Prüfung gemäß Abs. 1 Z 2 ist vor einer beim Bundesministerium für Gesundheit und Umweltschutz einzurichtenden Prüfungskommission abzulegen.
+(3) Der Bundesminister für Gesundheit und Umweltschutz hat durch Verordnung nähere Vorschriften über die Zusammensetzung der Prüfungskommission, die Prüfungsfächer, die Prüfungsvoraussetzungen und die Durchführung der Prüfung zu erlassen.
+(4) In der Verordnung nach Abs. 3 ist jedenfalls zu bestimmen, daß
+- 1. der Prüfungskommission als Mitglieder vom Bundesminister für Gesundheit und Umweltschutz zu bestellende Sachverständige aus den in Z 2 genannten Fachgebieten sowie je ein Vertreter der Bundeskammer der gewerblichen Wirtschaft, des Österreichischen Arbeiterkammertages und der Österreichischen Ärztekammer als Beisitzer anzugehören haben,
+- 2. die Prüfung zumindest die Fächer
+  - a) Allgemeine Grundlagen der Physik und Chemie,
+  - b) Anatomie und Physiologie,
+  - c) Pathologie,
+  - d) Hygiene, Medizinische Mikrobiologie und Parasitologie,
+  - e) Pharmakologie und Arzneiformenlehre,
+  - f) Pharmazeutische Chemie und Pharmakognosie und
+  - g) Arzneimittelrecht
+zu umfassen hat, und
+- 3. Voraussetzung zur Ablegung der Prüfung zumindest das Vorliegen einer Berechtigung zum Besuch einer österreichischen Universität als ordentlicher Hörer darstellt.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12133246","since":"1984-04-01"} -->
+
+**Pflichten**
+§ 73. (1) Pharmareferenten haben in Ausübung ihrer Tätigkeit die Angaben, die die Fachinformation gemäß § 10 zu enthalten hat, uneingeschränkt zu vermitteln. Aussagen, die durch den Inhalt der Fachinformation nicht gedeckt sind, sind unzulässig.
+(2) Pharmareferenten sind verpflichtet, ihnen zur Kenntnis gelangende Informationen im Sinne des § 75 unverzüglich ihrem Auftraggeber zu übermitteln.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12133247","since":"1984-04-01"} -->
+
+§ 74. Pharmareferenten dürfen bei Ausübung ihrer Tätigkeit keine Bestellungen von Arzneimitteln entgegennehmen.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12133248","since":"1984-04-01"} -->
+
+**IX. ABSCHNITT**
+**Kontrolle von Arzneimitteln**
+**Meldepflicht**
+§ 75. (1) Ärzte, Tierärzte, Apotheker, Dentisten und Gewerbetreibende, die zur Ausübung einer Konzession gemäß §§ 220, 221, 222 oder 223 der Gewerbeordnung 1973 berechtigt sind, haben Informationen über Arzneimittel hinsichtlich
+- 1. Arzneimittelzwischenfällen,
+- 2. Arzneimittelmißbrauch,
+- 3. bisher unbekannter Nebenwirkungen,
+- 4. des vermehrten Auftretens bekannter Nebenwirkungen,
+- 5. bisher unbekannter Gegenanzeigen,
+- 6. bisher unbekannter Gewöhnung,
+- 7. bisher unbekannter Unverträglichkeiten oder Wechselwirkungen mit anderen Arzneimitteln, Lebensmitteln, Verzehrprodukten oder kosmetischen Mitteln oder
+- 8. Qualitätsmängeln,
+die ihnen auf Grund ihrer beruflichen Tätigkeit bekanntgeworden sind, unverzüglich dem Bundesministerium für Gesundheit und Umweltschutz zu melden sowie alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
+(2) Betrifft die Meldung eine zugelassene Arzneispezialität, so hat das Bundesministerium für Gesundheit und Umweltschutz den Zulassungsinhaber darüber zu informieren.
+(3) Soweit dies zur Gewährleistung der Einheitlichkeit der Meldungen geboten ist, hat der Bundesminister für Gesundheit und Umweltschutz unter Bedachtnahme auf die Erfordernisse einer eingehenden und raschen Information durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der Meldungen sowie der zu verwendenden Vordrucke zu erlassen.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12133251","since":"1984-04-01"} -->
+
+§ 78. (1) Kommen dem Bundesministerium für Gesundheit und Umweltschutz Tatsachen zur Kenntnis, auf Grund derer zu besorgen ist, daß ein im Verkehr befindliches Arzneimittel eine Gefährdung von Leben oder Gesundheit von Mensch oder Tier darstellt, hat der Bundesminister für Gesundheit und Umweltschutz entsprechend dem Ausmaß der Gefährdung alle notwendigen Maßnahmen zu verfügen, die das Inverkehrbringen oder die Verwendung dieses Arzneimittels hindern oder beschränken.
+(2) Der Bundesminister für Gesundheit und Umweltschutz kann Maßnahmen gemäß Abs. 1 auch ohne vorausgegangenes Verfahren oder vor Erlassen eines Bescheides treffen; hierüber ist jedoch innerhalb von zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12133252","since":"1984-04-01"} -->
+
+**X. ABSCHNITT**
+**Gebühren**
+§ 79. (1) Der Bundesminister für Gesundheit und Umweltschutz hat im Einvernehmen mit dem Bundesminister für Finanzen die Gebühren für die nach diesem Bundesgesetz vorzunehmenden Untersuchungen und Begutachtungen - entsprechend den erfahrungsgemäß im Durchschnitt hiebei erwachsenden Kosten - in einem Tarif festzulegen. Die Erlassung und Änderung des Tarifs ist im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Ausfertigungen des Tarifs sind vom Bundesministerium für Gesundheit und Umweltschutz auf Verlangen gegen Ersatz der Kosten abzugeben.
+(2) Der Tarif hat für jene Untersuchungen und Begutachtungen, deren Durchführung auf Grund eines Parteienantrages erforderlich ist, eine Mindestgebühr, die als Vorschuß zu erlegen ist, zu enthalten.
+(3) Ergibt sich auf Grund dieses Bundesgesetzes die Notwendigkeit von Untersuchungen und Begutachtungen, für die ein Tarif nicht festgesetzt ist, so sind die tatsächlich entstandenen Kosten vorzuschreiben.
+(4) Der Bundesminister für Gesundheit und Umweltschutz kann im Einzelfall davon Abstand nehmen, für bestimmte Untersuchungen und Begutachtungen Gebühren einzuheben, wenn diese auf Grund eines Parteienantrages durchzuführen sind und die Interessen der Volksgesundheit an diesem Antrag das Parteieninteresse erheblich übersteigen.
+(5) Die Gebühren laut Tarif und die Kosten nach Abs. 3 sind Barauslagen gemäß § 76 AVG 1950.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12133253","since":"1984-04-01"} -->
+
+**XI. ABSCHNITT**
+**Automationsunterstützter Datenverkehr**
+§ 80. (1) Die für die Vollziehung dieses Bundesgesetzes benötigten Daten im Sinne des § 3 Z 1 Datenschutzgesetz, BGBl. Nr. 565/1978, dürfen zum Zwecke des automationsunterstützten Datenverkehrs ermittelt und verarbeitet werden.
+(2) Der Bundesminister für Gesundheit und Umweltschutz ist ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten im Sinne des § 3 Z 1 Datenschutzgesetz zu übermitteln an
+- 1. die Dienststellen des Bundesministeriums für Gesundheit und Umweltschutz,
+- 2. den Arzneimittelbeirat, die Abgrenzungskommission sowie Sachverständige, soweit ihnen in Vollziehung dieses Bundesgesetzes Aufgaben zugewiesen werden,
+- 3. das Österreichische Bundesinstitut für Gesundheitswesen, Universitätsinstitute und sonstige der Forschung dienende Institutionen, soweit sie im Interesse der Volksgesundheit tätig sind, und
+- 4. die Österreichische Apothekerkammer, die Österreichische Ärztekammer und den Hauptverband der österreichischen Sozialversicherungsträger,
+soweit diese Daten eine wesentliche Voraussetzung für die ihnen gesetzlich übertragenen Aufgaben bilden.
+(3) Der Bundesminister für Gesundheit und Umweltschutz ist ferner ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten im Sinne des § 3 Z 1 Datenschutzgesetz zu übermitteln an
+- 1. Krankenanstalten, Ärzte, Tierärzte, Dentisten und Apotheker, soweit sie Arzneimittel in Verkehr bringen oder anwenden und die sichere Anwendung oder der Schutz des Lebens oder der Gesundheit von Mensch oder Tier es erfordern, und
+- 2. internationale Organisationen, sofern eine völkerrechtliche Verpflichtung zur Übermittlung der Daten an diese besteht.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12133254","since":"1984-04-01"} -->
+
+§ 81. Die Ausfertigungen der nach diesem Bundesgesetz vorgesehenen Bescheide und Bescheinigungen, die im Wege elektronischer Datenverarbeitungsanlagen oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12133255","since":"1984-04-01"} -->
+
+**XII. ABSCHNITT**
+**Verschwiegenheitspflicht**
+§ 82. Alle mit Aufgaben im Rahmen der Vollziehung dieses Bundesgesetzes betrauten Personen sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus dieser Tätigkeit bekanntgewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12133258","since":"1984-04-01"} -->
+
+§ 85. (1) Der Bundesminister für Gesundheit und Umweltschutz kann die Zulassung einer Arzneispezialität aufheben, wenn der Zulassunginhaber mindestens dreimal wegen ein und derselben im § 83 Z 1 und 2 und § 84 Z 4, 6, 7 und 9 genannten Übertretung bestraft wurde.
+(2) Der Bundesminister für Gesundheit und Umweltschutz kann eine Bewilligung gemäß § 63 Abs. 1 aufheben, wenn der Bewilligungsinhaber mindestens dreimal wegen ein und derselben im § 84 Z 10 bis 14 und 18 genannten Übertretung bestraft wurde.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12133259","since":"1984-04-01"} -->
+
+**XIV. ABSCHNITT**
+**Übergangs- und Schlußbestimmungen**
+§ 86. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten
+- 1. die Spezialitätenordnung, BGBl. Nr. 99/1947, und
+- 2. § 224 Abs. 1 bis 3 der Gewerbeordnung 1973
+außer Kraft.
+(2) Mit dem Inkrafttreten der Verordnung gemäß § 59 Abs. 3 treten die Abgrenzungsverordnungen, RGBl. Nr. 152/1883, RGBl. Nr. 97/1886 und RGBl. Nr. 188/1895, außer Kraft.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12133260","since":"1984-04-01"} -->
+
+§ 87. Durch dieses Bundesgesetz werden nicht berührt:
+- 1. das Apothekengesetz, RGBl. Nr. 5/1907,
+- 2. das Arzneibuchgesetz, BGBl. Nr. 195/1980,
+- 3. das Rezeptpflichtgesetz, BGBl. Nr. 413/1972,
+- 4. das Suchtgiftgesetz, BGBl. Nr. 234/1951,
+- 5. das Giftgesetz, BGBl. Nr. 235/1951,
+- 6. das Strahlenschutzgesetz, BGBl. Nr. 227/1969,
+- 7. das Arzneiwareneinfuhrgesetz, BGBl. Nr. 179/1970,
+- 8. das Gesundheitsschutzgesetz, BGBl. Nr. 163/1952,
+- 9. das Futtermittelgesetz, BGBl. Nr. 97/1952,
+- 10. das Preisgesetz, BGBl. Nr. 260/1976,
+- 11. das Tierversuchsgesetz, BGBl. Nr. 184/1974,
+- 12. das Gesetz betreffend die Abwehr und Tilgung von Tierseuchen, RGBl. Nr. 177/1909,
+- 13. das Bundesgesetz gegen den unlauteren Wettbewerb , BGBl. Nr. 531/1923,
+- 14. das Markenschutzgesetz 1970, BGBl. Nr. 260, und
+- 15. das Musterschutzgesetz 1970, BGBl. Nr. 261.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12133264","since":"1984-04-01"} -->
+
+§ 91. (1) Anträge auf Zulassung einer Arzneispezialität, die entsprechend den Bestimmungen der Spezialitätenordnung vor Inkrafttreten dieses Bundesgesetzes gestellt wurden und über die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht entschieden ist, sind als Anträge im Sinne des § 13 zu behandeln.
+(2) Den Anträgen im Sinne des Abs. 1 sind Unterlagen gemäß § 15 Abs. 1 Z 4 bis 6 nachzureichen. Ansonsten sind der Entscheidung über diese Anträge jene Unterlagen zugrunde zu legen, die nach den Bestimmungen der Spezialitätenordnung ausreichend waren.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12133265","since":"1984-04-01"} -->
+
+§ 92. Betriebe im Sinne des § 62 Abs. 1, in denen zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Tätigkeiten im Sinne des § 63 Abs. 1 ausgeübt werden, gelten als bewilligt gemäß § 63.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12133266","since":"1984-04-01"} -->
+
+§ 93. (1) Der Bundesminister für Gesundheit und Umweltschutz kann dem Leiter eines Kontrollabors das Erfordernis der wissenschaftlichen Berufsvorbildung gemäß § 70 oder einer Verordnung gemäß § 70 Abs. 2 nachsehen, wenn dieser
+- 1. nachweisen kann, daß er während der letzten fünf Jahre vor dem Inkrafttreten dieses Bundesgesetzes die Tätigkeit des Leiters eines Kontrollabors im Sinne des § 62 Abs. 3 Z 2 ausgeübt hat,
+- 2. eine wissenschaftliche Berufsvorbildung und eine praktische Ausbildung nachweisen kann, auf Grund derer keine Beeinträchtigung der Arzneimittelsicherheit durch seine Tätigkeit als Leiter eines Kontrollabors zu erwarten ist, und
+- 3. die Gewährung der Nachsicht binnen sechs Monaten nach Inkrafttreten dieses Bundesgesetzes beantragt hat.
+(2) Der Leiter eines Kontrollabors darf bis zur Entscheidung über seinen rechtzeitig eingebrachten Antrag gemäß Abs. 1 seine Tätigkeit im bisherigen Umfang weiter ausüben.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12133267","since":"1984-04-01"} -->
+
+§ 94. Pharmareferenten, welche die Voraussetzungen des § 72 Abs. 1 nicht erfüllen, dürfen ihre Tätigkeit weiter ausüben, wenn sie
+- 1. nachweisen können, daß sie während des letzten Jahres vor dem Inkrafttreten dieses Bundesgesetzes die Tätigkeit eines Pharmareferenten ausgeübt haben, und
+- 2. die weitere Ausübung ihrer Tätigkeit als Pharmareferent dem Bundesministerium für Gesundheit und Umweltschutz binnen sechs Monaten nach Inkrafttreten dieses Bundesgesetzes melden.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12133269","since":"1984-04-01"} -->
+
+§ 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) Anträge nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag eingebracht werden.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12133270","since":"1984-04-01"} -->
+
+§ 96. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Umweltschutz, hinsichtlich des § 59 Abs. 3 und des § 60 Abs. 7 gemeinsam mit dem Bundesminister für Handel, Gewerbe und Industrie und hinsichtlich des § 79 Abs. 1 der Bundesminister für Gesundheit und Umweltschutz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
