@@ -920,6 +920,14 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 **(Anm.: aus BGBl. I Nr. 70/2004, zu § 34, BGBl. Nr. 281/1990)**
 Durch dieses Bundesgesetz wird die Richtlinie 2002/87/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2002 über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG des Europäischen Parlaments und des Rates (ABl. Nr. L 035 vom 11. 2. 2003, S. 1) in österreichisches Recht umgesetzt.
 
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR40061643","since":"2004-12-31"} -->
+
+**Artikel VIII**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 161/2004, zu Anlage 1, BGBl. Nr. 281/1990)**
+§ 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), ABl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12078313","since":"1992-01-11","amended_by":"BGBl. Nr. 20/1992"} -->
 
@@ -952,7 +960,7 @@ Körperschaften öffentlichen Rechts sind berechtigt, Pensionskassen im Sinne de
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40043834","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40061642","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 Anlage 1
 --------------------
@@ -1026,7 +1034,9 @@ a) Personalaufwand
 - Löhne - ............
 - Gehälter - ............
 - Aufwendungen für
-Abfertigungen - ............
+Abfertigungen und
+Leistungen an betriebliche
+Mitarbeitervorsorgekassen - ............
 - Aufwendungen für
 Altersversorgung - ............
 - Aufwendungen für
@@ -1099,7 +1109,7 @@ b) Auflösungen
 - 13. Bilanzgewinn/-verlust +- -----------
 --------------
 ---------------------------------------------------------------------
-*1) Die mit Fußnote „1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
+*1) Die mit Fußnote “1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40043835","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
