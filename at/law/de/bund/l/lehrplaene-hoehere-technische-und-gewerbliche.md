@@ -13,12 +13,12 @@ language_status: "official"
 # Lehrpläne - Höhere technische und gewerbliche Lehranstalten
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12102652","since":"1987-10-10","amended_by":"BGBl. Nr. 487/1987"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12103781","since":"1988-08-10","amended_by":"BGBl. Nr. 437/1988"} -->
 
 § 1. Für die nachstehend genannten Höheren technischen und gewerblichen Lehranstalten werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Höhere Lehranstalt für Chemie - Ausbildungszweig: Technische Chemie (Anlagen 1 und 1.2.1)
 - 2. Höhere Lehranstalt für Chemie - Ausbildungszweig: Biochemie, Biotechnologie und Gentechnik (Anlagen 1 und 1.2.3)
-- 3. Höhere Lehranstalt für Chemie - Ausbildungszweig Leder- und Naturstofftechnologie (Anlagen 1 und 1.2.4)
+- 3. Höhere Lehranstalt für Chemie - Ausbildungszweig: Leder- und Naturstofftechnologie (Anlagen 1 und 1.2.4)
 - 4. Höhere Lehranstalt für Elektrotechnik - Ausbildungszweig:
 Energietechnik und Leistungselektronik (Anlagen 1 und 1.3.1)
 - 5. Höhere Lehranstalt für Elektrotechnik - Ausbildungszweig:
@@ -29,8 +29,17 @@ Nachrichtentechnik (Anlagen 1 und 1.3.2)
 Informatik (Anlagen 1 und 1.3.2.1)
 - 8. Höhere Lehranstalt für Elektronik - Ausbildungszweig:
 Biomedizinische Technik (Anlagen 1 und 1.3.2.2)
-- 9. Höhere Lehranstalt für Fremdenverkehrsberufe - Aufbaulehrgang (Anlage 7.7)
-- 10. Höhere Lehranstalt für Mode und Bekleidungstechnik - Aufbaulehrgang (Anlage 7.8)
+- 9. Höhere Lehranstalt für Berufstätige für Elektrotechnik (Anlagen 2 und 2.3.1)
+- 10. Höhere Lehranstalt für Berufstätige für Elektronik (Anlagen 2 und 2.3.2)
+- 11. Höhere Lehranstalt - Kolleg Elektrotechnik (Anlagen 3 und 3.3.1)
+- 12. Höhere Lehranstalt - Kolleg Elektronik (Anlagen 3 und 3.3.2)
+- 13. Höhere Lehranstalt - Kolleg Mode und Bekleidungstechnik (Anlagen 3 und 3.7)
+- 14. Höhere Lehranstalt für Berufstätige - Kolleg Elektrotechnik (Anlagen 4 und 4.3.1)
+- 15. Höhere Lehranstalt für Berufstätige - Kolleg Elektronik (Anlagen 4 und 4.3.2)
+- 16. Höhere Lehranstalt - Aufbaulehrgang Elektronik (Anlagen 7 und 7.3.2)
+- 17. Höhere Lehranstalt für Fremdenverkehrsberufe - Aufbaulehrgang (Anlage 7.7)
+- 18. Höhere Lehranstalt für Mode und Bekleidungstechnik - Aufbaulehrgang (Anlage 7.8)
+- 19. Höhere Lehranstalt für Berufstätige - Aufbaulehrgang Elektronik (Anlagen 8 und 8.3.2).
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12102653","since":"1986-09-01"} -->
@@ -44,11 +53,21 @@ Artikel II
 Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 224/1965, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 551/1984, werden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht in den Anlagen 1 bis 6 dieses Bundesgesetzes erfaßt sind, im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen in die in der Rubrik „Lehrverpflichtungsgruppe'' der Stundentafel angeführten Lehrverpflichtungsgruppe eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 des genannten Bundesgesetzes erfaßt sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12102655","since":"1986-09-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161970","since":"1988-08-10"} -->
 
 Artikel III
-(1) Diese Verordnung tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) für den I. Jahrgang mit 1. September 1986, den II. Jahrgang mit 1. September 1987, den III. Jahrgang mit 1. September 1988, den IV. Jahrgang mit 1. September 1989 und den V. Jahrgang mit 1. September 1990 in Kraft.
-(2) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten und ihre Sonderformen, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984, enthaltenen Lehrpläne der Höheren Lehranstalt für Elektrotechnik (Anlage 1.3.1) sowie der Höheren Lehranstalt für elektrische Nachrichtentecknik und Elektronik (Anlage 1.3.2) außer Kraft.
+(Anm.: Zu den Anlagen 2, 2.3.1, 2.3.2, 3, 3.3.1, 3.3.2,
+3.7, 4, 4.3.1, 4.3.2, 7, 7.3.2, 8, 8.3.2, BGBl. Nr. 412/1986)
+(1) Diese Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) tritt wie folgt in Kraft:
+- 1. für den I. Jahrgang und das 1. Semester mit 1. September 1988,
+- 2. für das 2. Semester mit Beginn des zweiten Semesters des Schuljahres 1988/89,
+- 3. für den II. Jahrgang und das 3. Semester mit 1. September 1989,
+- 4. für das 4. Semester mit Beginn des zweiten Semesters des Schuljahres 1989/90,
+- 5. für den III. Jahrgang und das 5. Semester mit 1. September 1990,
+- 6. für das 6. Semester mit Beginn des zweiten Semesters des Schuljahres 1990/91,
+- 7. für den IV. Jahrgang mit 1. September 1991 und
+- 8. für den V. Jahrgang mit 1. September 1992.
+(2) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten und ihre Sonderformen, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984 enthaltenen Lehrpläne der Höheren Lehranstalt für Berufstätige für Elektrotechnik (Anlage 2.2), der Höheren Lehranstalt für Berufstätige für elektrische Nachrichtentechnik und Elektronik (Anlage 2.3), des Kollegs für Elektrotechnik (Anlage 3.3.1) und des Kollegs für elektrische Nachrichtentechnik und Elektronik (Anlage 3.3.2) außer Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12102656","since":"1986-09-01"} -->
@@ -57,7 +76,7 @@ Artikel III
 Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 324/1975, bekanntgemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12102657","since":"1986-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12103782","since":"1988-08-10","amended_by":"BGBl. Nr. 437/1988"} -->
 
 Anlage 1
 ------------
@@ -125,7 +144,8 @@ Neutestamentliche Zeitgeschichte.
 Lesen eines Evangeliums in Auswahl.
 Themen aus der Geschichte der mittelalterlichen Kirche:
 „Christliches Abendland''.
-Germanenmission und frühes Christentum in Österreich. Kirchliche Erneuerungsversuche (Institution und Evangelium). Papsttum (Macht und Gnade).
+Germanenmission und frühes Christentum in Österreich. Kirchliche Erneuerungsversuche (Institution und Evangelium).
+Papsttum (Macht und Gnade).
 Der evangelische Gottesdienst:
 Sinn und Aufbau.
 Die Heilige Schrift als Wort Gottes; Schrift und Überlieferung.
@@ -157,7 +177,8 @@ Sexus-Eros-Agape.
 Verantwortung für Leib und Seele.
 Hygiene, Sport, Tanz, Genußmittel, Unterhaltung.
 Euthanasie, Schutz des keimenden Lebens, Selbstmord, Todesstrafe.
-Schutz des Leibes und Lebens: Verkehrsunfälle, Unfallverhütung. Krankheit, Tod, Auferstehung.
+Schutz des Leibes und Lebens: Verkehrsunfälle, Unfallverhütung.
+Krankheit, Tod, Auferstehung.
 Umgang mit der Bibel.
 IV. Jahrgang:
 Die Welt der Religionen:
@@ -177,8 +198,7 @@ Der Christ in der modernen Welt:
 Evangelium und Weltanschauungen.
 Die christliche Verantwortung für die Völker.
 Das Mühen um den Frieden.
-Die Sorge für Verachtete, Verfolgte und Notleidende.
-Die Bedeutung der kirchlichen Handlungen im menschlichen Leben.
+Die Sorge für Verachtete, Verfolgte und Notleidende. Die Bedeutung der kirchlichen Handlungen im menschlichen Leben.
 V. Jahrgang:
 Die Kirche und die Kirchen:
 Heiligungs- und Erweckungsbewegungen.
@@ -187,7 +207,8 @@ Bekenntniskirche.
 Ökumenische Bewegung.
 Evangelische Gemeinde und Kirche in Österreich.
 Der Christ im Staat - Kirche und Staat:
-Christ und Politik (Römer Kap. 13, Offenbarung Kap. 13). Kirchenstaat, Staatskirche; Trennung von Staat und Kirche. Staat und Kirche in Partnerschaft (Protestantengesetz 1961).
+Christ und Politik (Römer Kap. 13, Offenbarung Kap. 13). Kirchenstaat, Staatskirche; Trennung von Staat und Kirche.
+Staat und Kirche in Partnerschaft (Protestantengesetz 1961).
 Christliche Verantwortung in Familie und Gesellschaft:
 Die industrielle und technische Massengesellschaft. Arbeit, Arbeitswelt, Beruf, Berufswahl.
 Ehe und Ehelosigkeit.
@@ -198,9 +219,38 @@ Christliche Liebe oder Humanität.
 Christliche Hoffnung oder Fortschrittsglaube.
 Vielfältiger Dienst in der Gemeinde.
 Katechismus und Bekenntnisschriften (in Auswahl).
-- c) Altkatholischer Religionsunterricht
-Der altkatholische Religionsunterricht wird im allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen zu verwenden.
-- d) Islamischer Religionsunterricht
+- c. Altkatholischer Religionsunterricht
+Allgemeine und didaktische Grundsätze:
+Der altkatholische Religionsunterricht wird maßgeblich als Gruppenunterricht gemäß § 7 a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt.
+Das Zusammenziehen von Schülern mehrerer Klassen und Schulen macht es notwendig, daß der Unterrichtsstoff, wie er vom vorliegenden Lehrplan für die einzelnen Klassen vorgesehen ist, im besonderen für die eingerichteten Religionsunterrichtsgruppen auch in einer jährlichen Wechselfolge angewendet wird.
+Es ist erstrebenswert, mit einer höchstmöglichen Organisationsform den größtmöglichen Bildungs- und Lehrertrag zu erzielen.
+Die im allgemeinen gültigen didaktischen Grundsätze sind auch für den Religionsunterricht anzuwenden, soweit dessen Eigenart es zuläßt.
+Allgemeines Bildungsziel:
+Der Religionsunterricht baut auf dem Bildungs- und Lernerfolg, der bis zur 8. Schulstufe erzielt wurde, auf und soll einen Einblick in das religiöse Leben der Christenheit gewähren.
+Dabei sind die kulturgeschichtlichen Voraussetzungen zu beachten. Es soll außerdem eine Vertiefung des Verständnisses für die Lehre der Kirche erzielt werden. Auf Grund der dahingehend angestrebten Bildung und der zu erzielenden Kenntnisse sollen die jungen Menschen in Fragen des religiösen Lebens zu einem selbständigen Urteilen, zu einer duldsamen und aufgeschlossenen Haltung befähigt werden, die von einer gesicherten Einführung in das Leben der Kirche, der menschlichen Gesellschaft und ihrer Ordnung ausgeht.
+Bildungs- und Lehraufgaben einschließlich Lehrstoff:
+I. Jahrgang
+Überblick über die religionsgeschichtliche Situation zur Zeitenwende. Jesus, sein Leben und sein Wirken, die Anfänge des Christentums. Die Entwicklung des Gemeindelebens.
+Die Persönlichkeit des Apostels Paulus; sein Leben und sein Wirken. Das nachpaulinische Zeitalter und die Zeit der Verfolgung bis zum „Mailänder Edikt''.
+II. Jahrgang
+Die Entwicklung der abendländischen Kirche zum Konzil von Nicäa bis zur Kirchenversammlung von Konstanz unter der besonderen Beobachtung der Voraussetzungen für die Kirchenspaltung des 11. Jahrhunderts und für die Entstehung der Kirche von England.
+III. Jahrgang
+Die Reformatoren und die Kirchen der Reformation. Die Gegenreformation. Die kirchliche Entwicklung bis zur Gegenwart.
+Äußerer Anlaß zu der Entstehung altkatholischer Bistümer.
+Der Altkatholizismus als Reform im altkirchlichen Sinn. Die Utrechter Union. Die Altkatholische Kirche in Österreich. Die Kirchengemeinschaft mit den anglikanischen Kirchen und die Beziehungen zu den Kirchen der Ökumene.
+IV. Jahrgang
+Angestrebt wird eine fundierte Anwendung aller Grundsätze des Glaubens und der Sittlichkeit, die sich für das Leben des einzelnen in der christlichen Gemeinde aus den Anschauungen des Christentums ergeben.
+Lektüre und Besprechung ausgewählter Kapitel aus der Bibel. Die Auswahl hat vor allem solche Stellen zu berücksichtigen, die für den Glauben und die Lebensführung besondere Bedeutung haben.
+V. Jahrgang
+Unter Bedacht auf die vorauszusetzenden Ergebnisse des bisherigen Religionsunterrichtes ist eine Auswahl hinsichtlich der Grundzüge des Glaubens und der Sittlichkeit in geschichtlicher Schau zu bieten.
+Nachstehende Themen sind dabei vorgesehen:
+- 1. Gott und seine Offenbarung,
+- 2. die Heilsmittel der Kirche,
+- 3. die Erlösung,
+- 4. die Liebe als Grundlage der christlichen Sittlichkeit, mit Berücksichtigung der Situation im Alten und Neuen Testament,
+  - d) Israelitischer Religionsunterricht
+Die Bekanntmachung im BGBl. Nr. 295/1967 in der Fassung BGBl. Nr. 53/1970 gilt sinngemäß.
+- e) Islamischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
 IV. BILDUNGS- UND LEHRAUFGABE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE;
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
@@ -233,7 +283,8 @@ Einfache Schlüsse. Sinnzusammenhänge. Zulässige und unzulässige Verallgemein
 Auseinandersetzung mit Texten:
 Vergleich literarischer Werke desselben Themenkreises an Beispielen aus dem deutschsprachigen, insbesondere österreichischen Schrifttum des 19. und des 20. Jahrhunderts. Anwendung einfacher Analyseformen (Thema, Motiv, Stoff, Umraum, Handlung). Funktionen der Massenmedien. Journalistische Textsorten.
 Arbeitstechniken:
-Informationsbeschaffung, Informationsauswertung. Benützung von Bibliotheken. Arbeitsplanung.
+Informationsbeschaffung, Informationsauswertung. Benützung von
+Bibliotheken. Arbeitsplanung.
 III. Jahrgang (2 Wochenstunden):
 Sprachnormen:
 Fachsprache der Berufspraxis, Synonymik (insbesondere bei Fachbegriffen).
@@ -245,7 +296,8 @@ Gestaltungskriterien der Massenmedien (Zielgruppen, Bildsprache, journalistische
 Kulturelle Entwicklungen und Zusammenhänge:
 Der deutsche Sprachraum von der Aufklärung bis einschließlich der Romantik.
 Arbeitstechniken:
-Arbeitsteilige Verfahren zur Informationsbeschaffung und -auswertung. Grundsätze der Gruppenarbeit.
+Arbeitsteilige Verfahren zur Informationsbeschaffung und
+-auswertung. Grundsätze der Gruppenarbeit.
 IV. Jahrgang (2 Wochenstunden):
 Sprachgestaltung:
 Analysen und Stellungnahmen zu Problemen, wobei der Schüler Objektivität, Toleranz und Humor einbringen soll (mündlich und schriftlich). Interview. Statement. Fachreferat. Streitgespräch. Arbeitszeugnis. Brief an Institutionen.
@@ -312,14 +364,16 @@ Technik und Hilfswissenschaften:
 Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege einfacher Objekte). Mathematik der technischen Fachliteratur; Datenverarbeitung.
 IV. Jahrgang (2 Wochenstunden):
 Alltag und Aktuelles:
-Kontroversielle Themen von vorwiegend lokaler oder regionaler Bedeutung.
+Kontroversielle Themen von vorwiegend lokaler oder regionaler
+Bedeutung.
 Wirtschaft und Arbeitswelt:
 Betriebliche Organisation im Fachgebiet (Strukturen, Probleme).
 Technik:
 Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege komplexer Objekte; Anwendungen).
 V. Jahrgang (2 Wochenstunden):
 Alltag und Aktuelles:
-Kontroversielle Themen von vorwiegend nationaler oder globaler Bedeutung.
+Kontroversielle Themen von vorwiegend nationaler oder globaler
+Bedeutung.
 Wirtschaft und Arbeitswelt:
 Volkswirtschaftliche und sozialpolitische Aspekte des Fachgebietes.
 Technik:
@@ -348,7 +402,9 @@ Emanzipationsbestrebungen des Bürgertums; Entwicklung des modernen Staatsgedank
 Auswirkung der Aufklärung auf Gesellschaft, Kultur und Wissenschaft:
 Europäische Großmächte im 18. Jahrhundert (Rußland, Preußen, Österreich, Frankreich, England). Entstehung der USA; Französische Revolution und Empire. Nationalismus, Liberalismus. Wissenschaft, Erfindungen, industrielle Revolution; Entstehung der Industriegesellschaft. Arbeitnehmerbewegungen.
 Europa nach Napoleon:
-Das Metternichsche Staatensystem. Romantik und Biedermeier. Revolutionen von 1848. Einigungsbestrebungen (Deutschland, Italien); Hochkapitalismus; Kolonialpolitik.
+Das Metternichsche Staatensystem. Romantik und Biedermeier.
+Revolutionen von 1848. Einigungsbestrebungen (Deutschland, Italien);
+Hochkapitalismus; Kolonialpolitik.
 Europa 1900-1914:
 Politische Interessen der Großmächte, Bündnissysteme. Wirtschaft- und Sozialstruktur. Kulturelle Strömungen, wissenschaftlich-technisches Weltbild.
 V. Jahrgang (2 Wochenstunden):
@@ -361,7 +417,9 @@ Ursachen, politische und militärische Entwicklung. Das nationalsozialistische D
 Die Welt seit 1945:
 Wiederaufbau, Friedensverträge, Bündnissysteme und wirtschaftliche Zusammenschlüsse. Ost-West-Konflikt. Dekolonisation, Staatengründungen. Internationale Organisationen. Bewegung der Blockfreien. Revolution und Umstürze; Stellvertreterkriege. Rassen- und Religionsprobleme, Entwicklung der Weltwirtschaft; Probleme der Entwicklungsländer; Nord-Süd-Beziehungen; multinationale Konzerne. Technische Entwicklung. Kulturelle Strömungen.
 Österreich von 1945 bis 1955:
-Zweite Republik, Besatzung, Wiederaufbau. Industriebeschlagnahmen, Verstaatlichung. Innenpolitische Krise 1950. Sozialpartnerschaft. Staatsvertrag, immerwährende Neutralität.
+Zweite Republik, Besatzung, Wiederaufbau. Industriebeschlagnahmen,
+Verstaatlichung. Innenpolitische Krise 1950. Sozialpartnerschaft.
+Staatsvertrag, immerwährende Neutralität.
 Österreich seit 1955:
 Innen-, Außen- und Sozialpolitik. Entwicklung der Sozial- und Wirtschaftsstruktur. Umfassende Landesverteidigung. Kulturelle Strömungen, wissenschaftlich-technische Leistungen. Aktuelle politische Probleme.
 Sozialkunde:
@@ -383,7 +441,8 @@ I. Jahrgang (2 Wochenstunden):
 Landschafts- und Humanökologie:
 Ökologisches Wirkungsgefüge (Klima, Relief, Boden, Pflanzenkleid). Landschaftsgürtel der Erde (Entstehung, Lage, Verteilung). Wechselwirkungen zwischen Ökosystemen und dem wirtschaftenden Menschen.
 Bevölkerung:
-Darstellung des Bevölkerungsgeschehens. Demographische Strukturen und Prozesse. Kapazitätsgrenzen.
+Darstellung des Bevölkerungsgeschehens. Demographische Strukturen
+und Prozesse. Kapazitätsgrenzen.
 Gesellschafts- und Wirtschaftssysteme:
 Die 1., 2. und 3. Welt. Überstaatliche Machtkonzentrationen (wirtschaftliche, politische, militärische). Verflechtung von Machtinteressen.
 II. Jahrgang (2 Wochenstunden):
@@ -392,7 +451,8 @@ Merkmale, Probleme; Unterentwicklung (historische, räumliche, sozioökonomische
 Weltwirtschaft:
 Internationale Verflechtungen. Nord-Süd-Konflikt (Gründe, Lösungsmöglichkeiten).
 Entwickelte Länder:
-Wirtschaftsregionen (Entstehungsfaktoren, Entwicklungen). Regionale Strukturveränderungen (Ursachen, wirtschaftliche und räumliche Auswirkungen).
+Wirtschaftsregionen (Entstehungsfaktoren, Entwicklungen). Regionale
+Strukturveränderungen (Ursachen, wirtschaftliche und räumliche Auswirkungen).
 Verstädterung:
 Ursachen. Probleme.
 Raumordnung:
@@ -411,11 +471,15 @@ IV. Jahrgang (2 Wochenstunden):
 Betriebswirtschaft:
 Unternehmens- und Betriebsformen, betriebliche Organisation.
 Rechnungswesen:
-Gesetzliche Grundlagen. Prinzip der doppelten Buchhaltung. Kostenrechnung.
+Gesetzliche Grundlagen. Prinzip der doppelten Buchhaltung.
+Kostenrechnung.
 Schriftverkehr:
-Posteingang und Postversand; Ablagetätigkeiten. Warenverkehr, Zahlungsverkehr, Schriftverkehr mit Behörden, Schriftverkehr bei Postensuche.
+Posteingang und Postversand; Ablagetätigkeiten. Warenverkehr,
+Zahlungsverkehr, Schriftverkehr mit Behörden, Schriftverkehr bei
+Postensuche.
 Volkswirtschaft:
-Wirtschaftsordnungen. Volkswirtschaftlicher Kreislauf; Markt; Geld, Währung; Konjunktur. Außenhandel.
+Wirtschaftsordnungen. Volkswirtschaftlicher Kreislauf; Markt; Geld,
+Währung; Konjunktur. Außenhandel.
 V. Jahrgang (2 Wochenstunden):
 Unternehmerrecht:
 Privatrecht, Handelsrecht (Kaufmann, Handelsregister, Dienstleistungen, Handelsgeschäfte, Handelskauf). Gewerberecht (Antritt und Ausübung eines Gewerbes). Schutz geistigen Eigentums.
@@ -458,7 +522,8 @@ Volkstänze und einfache Gemeinschaftstänze.
 Für Schülerinnen: Gehen, Laufen, Hüpfen und Springen nach einfachen Rhythmen, ebenso räumlich geordnet, auch mit Anpassung an die Partnerin und an die Gruppen. Verbinden dieser Vorformen zu einfachen Tanzspielen nach gegebener oder improvisierter Musik. Schwünge, auch mit Handgeräten, ebenso zeitlich und räumlich geordnet.
 Wanderungen und Schikurse:
 Wanderungen mit einer Gehleistung bis fünf Stunden für eine Ganztagswanderung. Anleiten zu zweckmäßiger Ausrüstung und Verpflegung und zu richtigem Verhalten in der Natur. Orientierungsläufe und Geländespiele.
-Schikurse: Grundschule und Lehrgang für Fortgeschrittene; Verhalten im Gelände und im Heim.
+Schikurse: Grundschule und Lehrgang für Fortgeschrittene; Verhalten
+im Gelände und im Heim.
 Gesundheitslehre:
 Anleitung zu gesunder Lebensführung im besonderen hinsichtlich Ernährung, Genußgifte, Kleidung, Arbeit und Ruhe, Freizeit.
 III. Jahrgang (2 Wochenstunden):
@@ -466,7 +531,8 @@ IV. und. V. Jahrgang (je 1 Wochenstunde):
 Kräftigungs-, Schmeidigungs- und Lösungsübungen:
 Ausgleichsübungen soweit erforderlich. Übungen zur Leistungsverbesserung, abgestimmt auf ausgewählte Übungszweige und auf den persönlichen Bedarf.
 Haltungs- und bewegungsformende Übungen:
-Anleitung zu bewußter Arbeit an Einzelheiten des Bewegungsvorganges im Sinne einer Feinformung.
+Anleitung zu bewußter Arbeit an Einzelheiten des Bewegungsvorganges
+im Sinne einer Feinformung.
 Leistungsübungen (einschließlich Kunststücke):
 Grundübungen wie bisher unter Berücksichtigung der Sportformen und der persönlichen Eigenheiten in der Ausführungsweise. Schülerinnen:
 Wettläufe bis 100 m, Kugelstoß 4 kg. Schüler: Wettläufe 100 m (für Geübte auch 1 000 m), Dauerläufe ohne Schnelligkeitsanforderung bis 2 000 m (für Geübte auch bis 5 000 m).
@@ -476,9 +542,11 @@ Schwimmen: Feinformung an der individuell günstigen Schwimmart. Dauerschwimmen 
 Streckentauchen etwa 10 m, Tieftauchen etwa 3 m.
 Rettungsschwimmen.
 Winterübungen: Schifahren: Vervollkommnung des Fahrkönnens. Einführung in Technik und Taktik des Torlaufes, Abfahrtslaufes und Langlaufes. Schiwanderungen.
-Eislaufen: Einige Formen des Schulelaufens und Tanzens. Laufen über längere Strecken. Eishockey (Schüler).
+Eislaufen: Einige Formen des Schulelaufens und Tanzens. Laufen über
+längere Strecken. Eishockey (Schüler).
 Spiele und Tänze:
-Spiele: Einführen in ein weiteres Kampfspiel. Vervollkommnung von Technik und Taktik. Übungen im Schiedsrichtern.
+Spiele: Einführen in ein weiteres Kampfspiel. Vervollkommnung von
+Technik und Taktik. Übungen im Schiedsrichtern.
 Tänze und tänzerisches Gruppenspiel (einschließlich Vorformen):
 Weitere Volks- und Gemeinschaftstänze. Für Schülerinnen: Feinere Bewegungsführung im Raum und in der Zeit, allein und in kleineren Gruppen. Selbständiges Gestalten von Bewegungsverbindungen mit Bällen, Schnüren und Reifen und anderen Handgeräten mit der Partnerin oder in der Gruppe.
 Wanderungen und Schikurse:
@@ -509,7 +577,8 @@ Die Schreibmaschine:
 Bedienung aller Einrichtungen.
 II. Jahrgang (2 Wochenstunden):
 Zehn-Finger-Tastschreiben:.
-Abschrift und Schreiben nach Diktat und allgemeinen Angaben mit erhöhter Geschwindigkeit.
+Abschrift und Schreiben nach Diktat und allgemeinen Angaben mit
+erhöhter Geschwindigkeit.
 Die Schreibmaschine:
 Farbbandwechsel, Typen- und Maschinenreinigung.
 Normen und Usancen:
@@ -563,11 +632,15 @@ V. Jahrgang (2 Wochenstunden):
 Dienstleistungsbereiche:
 Geld- und Kreditwesen, Versicherungswesen, Personen- und Güterbeförderung.
 Zahlungsverkehr:
-Rechtliche Grundlagen; in- und ausländische Zahlungsmittel; Zahlungsvermittlung durch die Post und durch Geldinstitute. Mahnwesen.
+Rechtliche Grundlagen; in- und ausländische Zahlungsmittel;
+Zahlungsvermittlung durch die Post und durch Geldinstitute.
+Mahnwesen.
 Steuerrecht:
-Umsatzsteuer; Einkommensteuer, Gewerbesteuer, Körperschaftsteuer; Lohnsummensteuer, Grundsteuer.
+Umsatzsteuer; Einkommensteuer, Gewerbesteuer, Körperschaftsteuer;
+Lohnsummensteuer, Grundsteuer.
 Lohn- und Gehaltsverrechnung:
-Rechtliche Grundlagen; Berechnung, Verbuchung. Verkehr mit Behörden und Sozialversicherungsträgern.
+Rechtliche Grundlagen; Berechnung, Verbuchung. Verkehr mit Behörden
+und Sozialversicherungsträgern.
 Büromaschinen und Organisationsmittel:
 Aufgaben, Arten, Pflege.
 Geschäftsfälle:
