@@ -105,7 +105,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, f
   - a) sich in einem Karenzurlaub nach dem Eltern-Karenzurlaubsgesetz (EKUG), BGBl. Nr. 651/1989, oder nach gleichartigen österreichischen Rechtsvorschriften befindet oder
   - b) das Dienst-(Ausbildungs-, Lehr-)verhältnis aus Anlaß der Geburt des Kindes gelöst hat oder
 - 2. Arbeitslosengeld, Notstandshilfe oder Karenzgeld bezieht.
-(2) In allen Fällen ist weiters Voraussetzung, daß die Mutter (§ 2 Abs. 1), wenn auch sie Anspruch auf Karenzgeld nach österreichischen Vorschriften oder auf Teilzeitbeihilfe nach dem Betriebshilfegesetz (BHG), BGBl. Nr. 359/1982, hat, auf die Inanspruchnahme zur Gänze oder für einen bestimmten Zeitraum unwiderruflich verzichtet hat.
+(2) In allen Fällen ist weiters Voraussetzung, daß die Mutter (§ 2 Abs. 1), wenn auch sie Anspruch auf Karenzgeld nach österreichischen Vorschriften oder auf Teilzeitbeihilfe nach dem Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, oder nach dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, hat, auf die Inanspruchnahme zur Gänze oder für einen bestimmten Zeitraum unwiderruflich verzichtet hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12113729","since":"1997-07-01"} -->
@@ -216,7 +216,7 @@ ASVG;
 - 1. alleinstehende Elternteile (§ 16),
 - 2. verheiratete Mütter oder verheiratete Väter nach Maßgabe des § 17,
 - 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 18 und 4. Frauen oder Männer, die allein oder mit ihrem Ehegatten ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen oder in Pflege genommen haben, nach Maßgabe des § 17 Abs. 3.
-(2) Voraussetzung für die Gewährung des Zuschusses ist, daß Karenzgeld oder Teilzeitbeihilfe für unselbständig erwerbstätige Mütter nach diesem Bundesgesetz oder Teilzeitbeihilfe gemäß Art. I § 4a BHG zuerkannt worden ist.
+(2) Voraussetzung für die Gewährung des Zuschusses ist, daß Karenzgeld oder Teilzeitbeihilfe für unselbständig erwerbstätige Mütter nach diesem Bundesgesetz oder Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG zuerkannt worden ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12113739","since":"1997-07-01"} -->
@@ -266,8 +266,8 @@ ASVG;
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12112657","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-**Teilzeitbeihilfe gemäß BHG**
-§ 23. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß BHG beträgt 41,10 S täglich.
+**Teilzeitbeihilfe für selbständig erwerbstätige Mütter**
+§ 23. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß § 99 BSVG oder § 102b GSVG beträgt 41,10 S täglich.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12113747","since":"1997-07-01"} -->
@@ -308,7 +308,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 **Verfahren**
 **Zuständigkeit**
 § 34. (1) In Angelegenheiten des Karenzgeldes, der Teilzeitbeihilfe für unselbständig erwerbstätige Mütter und des Zuschusses zu diesen Leistungen sind die Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) zuständig. Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz, mangels eines solchen nach dem gewöhnlichen Aufenthaltsort der Antragstellerin (des Antragstellers). In den Fällen des § 9 Abs. 2 Z 1 ist die Wiener Gebietskrankenkasse zuständig. Änderungen in der örtlichen Zuständigkeit werden mit dem dem Tag der Meldung der Wohnsitzänderung folgenden Monatsersten wirksam.
-(2) Für den Anspruch auf Zuschuß zur Teilzeitbeihilfe gemäß BHG ist der für die Gewährung dieser Teilzeitbeihilfe zuständige Träger der Krankenversicherung zuständig.
+(2) Für den Anspruch auf Zuschuß zur Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG ist der für die Gewährung dieser Teilzeitbeihilfe zuständige Träger der Krankenversicherung zuständig.
 (3) In Angelegenheiten der Wiedereinstellungsbeihilfe ist die gemäß den §§ 26 und 30 ASVG zuständige Gebietskrankenkasse zuständig.
 
 ## § 35
