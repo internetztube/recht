@@ -440,3 +440,24 @@ des der wiedereingestellten Arbeitnehmerin (des wiedereingestellten Arbeitnehmer
 (3) Endet das Arbeitsverhältnis, das Anlaß für eine Beihilfe nach Abs. 2 war, nach der Wiedereinstellung durch Verschulden oder durch Kündigung des Arbeitgebers vor Ablauf eines Jahres nach dem Ende des gesetzlichen Kündigungsschutzes (vier Wochen), ist die Beihilfe nach Abs. 2 zur Gänze zurückzuzahlen.
 (4) Anträge auf Beihilfen nach diesem Artikel sind bei dem Arbeitsamt einzubringen, in dessen Sprengel der Standort des Betriebes gelegen ist. Der Antrag ist spätestens innerhalb von drei Monaten nach der erfolgten Wiedereinstellung (Abs. 2) zu stellen.
 (5) Die vorstehenden Bestimmungen gelten nicht für den Bund, die Länder, die Gemeindeverbände und die Gemeinden sowie einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder eines solchen Fonds, sowie für Körperschaften des öffentlichen Rechts.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR12161537","since":"1990-07-14"} -->
+
+Artikel XXIV
+Inkrafttreten und Vollziehung (Anm.: zu BGBl. Nr. 609/1977)
+(1) Die Art. I bis VIII und die Art. XI bis XXII treten mit 1. Juli 1990 in Kraft, soweit Abs. 3 nichts anderes bestimmt.
+(2) (Anm.: betrifft das Landarbeitsgesetz 1984, BGBl. Nr. 287/1984)
+(3) Ansprüche nach diesem Bundesgesetz haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Juli 1990 und der Kundmachung dieses Bundesgesetzes erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Juli 1990 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
+(4) (Anm.: Inkrafttretensbestimmung)
+(5) Abs. 3 gilt nicht für die Anwendung
+- 1. des § 22 Abs. 4 des Gehaltsgesetzes 1956 auf Karenzurlaube nach § 75 a BDG 1979 und
+- 2. der §§ 76 und 81 der Bundesforste-Dienstordnung 1986 auf Karenzurlaube nach § 56 a der Bundesforste-Dienstordnung 1986.
+(6) Abs. 3 gilt für die Anwendung
+- 1. der §§ 35, 55 und 65 a des Vertragsbedienstetengesetzes 1948 nur hinsichtlich der Anspruchsfälle des § 35 Abs. 3 Z 3 und 4 des Vertragsbedienstetengesetzes 1948 und
+- 2. der §§ 67 und 95 c der Bundesforste-Dienstordnung 1986 nur hinsichtlich der Anspruchsfälle des § 67 Abs. 3 Z 3 und 4 der Bundesforste-Dienstordnung 1986.
+(7) (Anm.: betrifft das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955)
+(8) (Anm.: betrifft das Betriebshilfegesetz, BGBl. Nr. 359/1982)
+(9) (Anm.: Inkrafttretensbestimmung)
+(10) (Anm.: Vollziehungsklausel)
+(11) Mit der Vollziehung des Art. XXI ist der Bundesminister für Arbeit und Soziales betraut.
