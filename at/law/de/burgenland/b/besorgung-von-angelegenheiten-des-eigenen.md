@@ -13,7 +13,7 @@ language_status: "official"
 # Besorgung von Angelegenheiten des eigenen Wirkungsbereiches von Gemeinden aus dem Bereich der örtlichen Baupolizei
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG12004553","since":"1992-03-26"} -->
+<!-- {"label":"Art. 1","id":"LBG40018696","since":"1995-11-22","amended_by":"LGBl. Nr. 72/1995"} -->
 
 **I.**
 - 1. Baubewilligung und Benützungsbewilligung in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;
@@ -37,17 +37,17 @@ auf die Bezirkshauptmannschaft Neusiedl am See.
   - f) Bezirk Oberpullendorf
 Angelegenheiten der Gemeinde Kaisersdorf
 auf die Bezirkshauptmannschaft Oberpullendorf.
-  - g) Bezirk Oberwart
-Angelegenheiten der Gemeinde Pinkafeld
-auf die Bezirkshauptmannschaft Oberwart.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG12004554","since":"1992-03-26"} -->
+<!-- {"label":"Art. 2","id":"LBG40018697","since":"1995-11-22","amended_by":"LGBl. Nr. 72/1995"} -->
 
 **II.**
 - 1. Baubewilligung und Benützungsbewilligung für Bauten in Grünflächen (§ 16 des Burgenländischen Raumplanungsgesetzes);
 - 2. Bauplatzerklärung für Bauplätze in Grünflächen, soweit eine solche im Zeitpunkt des Antrages auf Erteilung der Baubewilligung noch nicht vorliegt;
 - 3. Durchführung aller baubehördlichen Verfahren und aller in der Bgld. Bauordnung normierten Maßnahmen bei mangelhafter und nicht bewilligter Bauführung sowie bei Baugebrechen in den Angelegenheiten nach Z 1 bis 2:
-Bezirk Oberpullendorf
+a) Bezirk Oberpullendorf
 Angelegenheiten der Gemeinde Oberpullendorf
-auf die Bezirkshauptmannschaft Oberpullendorf.
+auf die Bezirkshauptmannschaft Oberpullendorf
+b) Bezirk Oberwart
+Angelegenheiten der Gemeinde Pinkafeld
+auf die Bezirkshauptmannschaft Oberwart
