@@ -16,3 +16,21 @@ language_status: "official"
 <!-- {"label":"§ 1","id":"LBG12005744","since":"1995-08-03"} -->
 
 § 1. Im Interesse der Förderung des Tourismus wird der Regionalverband Mittelburgenland errichtet.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG12006229","since":"1996-10-04","amended_by":"LGBl. Nr. 77/1996"} -->
+
+§ 2. Diesem Regionalverband gehören die örtlichen Tourismusverbände der folgenden Gemeinden an:
+Deutschkreutz
+Frankenau-Unterpullendorrf
+Horitschon
+Kobersdorf
+Lackenbach
+Lockenhaus
+Lutzmannsburg
+Neckmarkt
+Neutal
+Oberpullendorf
+Piringsdorf
+Steinberg-Dörfl
+Stoob
