@@ -37,7 +37,7 @@ language_status: "official"
 (6) Wird eine Geldstrafe verhängt, so ist gleichzeitig für den Fall ihrer Unvereinbringlichkeit eine Arreststrafe zu bemessen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40005327","since":"1919-09-01"} -->
+<!-- {"label":"§ 3","id":"LBG40010419","since":"1920-05-04","amended_by":"RGBl.Nr. 193/1920"} -->
 
 **II. Gebührenrechtliche Bestimmungen**
 **§ 3**
@@ -52,7 +52,7 @@ language_status: "official"
 Der Gewinst, der bei einer Wette erzielt wird, welche aus Anlass einer sportlichen Veranstaltung vom Totalisateur vermittelt oder beim Buchmacher abgeschlossen wurde, unterliegt einer Gebühr (Gewinstgebühr) nach Maßgabe des diesem Gesetze angeschlossenen Tarifes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40005329","since":"1919-09-01"} -->
+<!-- {"label":"§ 5","id":"LBG40010420","since":"1920-05-04","amended_by":"RGBl.Nr. 193/1920"} -->
 
 **§ 5**
 (1) Der Buchmacher hat an Stelle der Gebühren von den ihm aus den einzelnen Wetten zufließenden Gewinnen eine jährliche Pauschalgebühr von 25 Prozent des sich für ihn in dem betreffenden Kalenderjahre ergebenden Gesamtgewinnes zu entrichten.
@@ -126,6 +126,12 @@ Jede Übertretung der in den §§ 3 bis 9 enthaltenen Vorschriften oder der zur 
 (1) Werden Wetten aus Anlass sportlicher Veranstaltungen gewerbemäßig von Personen angeschlossen denen die im § 1 vorgesehene Bewilligung nicht zusteht, oder wird bei dem Anschlusse solcher Wetten die behördliche Bewilligung überschritten, so finden auf diese Wetten die Bestimmungen der §§ 3 bis 12 und 14 sinngemäße Anwendung.
 (2) Ist im Falle eines derartigen unbefugten Wettbetriebes der Gebührenpflichtige in Ermangelung einer geregelten Buchführung oder sonstiger ausreichenden Behelfe nicht imstande, die für die Gebührenermittlung erforderlichen Grundlagen zu liefern, so hat er die von ihm geschätzten Ermittlungsgrundlagen der Finanzbehörde anzugeben und danach die Gebühren zu entrichten. Unterlässt der Gebührenpflichtige diese Angabe oder trägt die Finanzbehörde Bedenken, den geschätzten Betrag als richtig anzunehmen, so ist sie berechtigt, ihrerseits eine Schätzung vorzunehmen, und danach die Gebühren einzuheben. Der Gebührenpflichtige ist zur Auskunft über die für die Schätzung erheblichen tatsächlichen Verhältnisse und zur Vorlage der sich hierauf beziehenden Ausschreibungen verpflichtet.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"LBG40005338","since":"1920-05-04","amended_by":"LGBl. Nr. 193/1920"} -->
+
+**§ 13a**
+Die Bestimmungen des § 11 des Gesetzes vom 31. März 1890, R. G. Bl. Nr. 53, werden hinsichtlich der Gebühren von Totalisateur- und Buchmacherwetten dahin abgeändert, dass die Belohnung der Anzeiger 20 Prozent der über das Maß der ordentlichen Gebühr eingeschlossenen Beträge (Gebührenerhöhung, Geldstrafe, Ordnungsstrafe) ausmacht.
+
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40005339","since":"1919-09-01"} -->
 
@@ -153,7 +159,7 @@ Die denselben Gegenstand wie dieses Gesetz betreffenden älteren Vorschriften tr
 Mit dem Vollzuge dieses Gesetzes, welches am zehnten Tage nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung von Übergangsbestimmungen sind die Staatsämter für Finanzen und für Inneres und Unterricht betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40014494","since":"1919-09-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40005343","since":"1920-05-04","amended_by":"RGBl.Nr. 193/1920"} -->
 
 **Tarif der Gewinstgebühr**
 **(§ 4 des Gesetzes)**
