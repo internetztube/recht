@@ -581,11 +581,11 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Bundespolizeibehörden eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff. des Strafvollzugsgesetzes über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
 
 ## § 53d
-<!-- {"label":"§ 53d","id":"NOR12063154","since":"1991-02-01"} -->
+<!-- {"label":"§ 53d","id":"NOR12064421","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 **Vollzug in gerichtlichen Gefangenenhäusern und Strafvollzugsanstalten**
-§ 53d. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind auf den Vollzug von Freiheitsstrafen in gerichtlichen Gefangenenhäusern oder Strafvollzugsanstalten die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit ein Jahr nicht übersteigt, mit Ausnahme der §§ 31 Abs. 2, 32 Abs. 5, 6 und 7, 45 Abs. 1, 54 Abs. 4, 115, 127, 128, 132 Abs. 4 und 149 Abs. 1 und 4 sinngemäß anzuwenden, soweit dies nicht zu Anlaß und Dauer der von der Verwaltungsbehörde verhängten Freiheitsstrafe außer Verhältnis steht. Die Entscheidungen des Vollzugsgerichtes stehen dem Einzelrichter zu.
-(2) Soweit Häftlinge eine Arbeitsvergütung zu erhalten haben, ist sie ihnen zur Gänze als Hausgeld (§ 54 Abs. 2 des Strafvollzugsgesetzes) gutzuschreiben.
+§ 53d. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind auf den Vollzug von Freiheitsstrafen in gerichtlichen Gefangenenhäusern oder Strafvollzugsanstalten die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit ein Jahr nicht übersteigt, mit Ausnahme der §§ 31 Abs. 2, 32, 45 Abs. 1, 54 Abs. 3, 115, 127, 128, 132 Abs. 4 und 149 Abs. 1 und 4 sinngemäß anzuwenden, soweit dies nicht zu Anlaß und Dauer der von der Verwaltungsbehörde verhängten Freiheitsstrafe außer Verhältnis steht. Die Entscheidungen des Vollzugsgerichtes stehen dem Einzelrichter zu.
+(2) Soweit Häftlinge eine Arbeitsvergütung zu erhalten haben, ist ihnen diese nach Abzug des Vollzugskostenbeitrages (§ 32 Abs. 2 erster Fall und Abs. 3 des Strafvollzugsgesetzes) zur Gänze als Hausgeld gutzuschreiben.
 (3) Wird eine Freiheitsstrafe nach § 53 Abs. 2 in einer Strafvollzugsanstalt vollzogen, so bleiben die im Strafvollzug gewährten Vergünstigungen und Lockerungen auch für den Vollzug der durch eine Verwaltungsbehörde verhängten Freiheitsstrafe aufrecht.
 
 ## § 53e
@@ -628,10 +628,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 54c. Gegen die Entscheidung über Anträge auf Aufschub oder Unterbrechung des Strafvollzuges (§ 54a) oder auf Zahlungserleichterungen (§ 54b Abs. 3) ist kein Rechtsmittel zulässig.
 
 ## § 54d
-<!-- {"label":"§ 54d","id":"NOR12063160","since":"1991-02-01"} -->
+<!-- {"label":"§ 54d","id":"NOR12064422","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 **Kosten des Vollzuges von Freiheitsstrafen**
-§ 54d. (1) Häftlinge haben für jeden Hafttag einen Beitrag zu den Kosten des Vollzuges in der im Strafvollzugsgesetz für Strafgefangene vorgesehenen Höhe zu leisten. Eine solche Verpflichtung entfällt für jeden Tag, an dem der Häftling im Interesse einer Gebietskörperschaft nützliche Arbeit leistet.
+§ 54d. (1) Außer dem Fall des § 53d Abs. 2 haben Häftlinge für jeden Hafttag einen Beitrag zu den Kosten des Vollzuges in der im § 32 Abs. 2 zweiter Fall des Strafvollzugsgesetzes vorgesehenen Höhe zu leisten. Eine solche Verpflichtung entfällt für jeden Tag, an dem der Häftling im Interesse einer Gebietskörperschaft nützliche Arbeit leistet, oder soweit ihn daran, daß er keine solche Arbeit leistet, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft.
 (2) Der Kostenbeitrag ist nach Beendigung des Vollzuges durch Bescheid, im Fall des Vollzuges in einem gerichtlichen Gefangenenhaus oder einer Strafvollzugsanstalt durch Bescheid des Vollzugsgerichtes vorzuschreiben, wenn er nicht ohne weiteres geleistet wird oder offenkundig uneinbringlich ist. Der Kostenbeitrag ist nach den Bestimmungen des VVG über die Einbringung von Geldleistungen, im Fall der Vorschreibung durch das Vollzugsgericht nach den für die Einbringung gerichtlich festgesetzter Kostenbeiträge geltenden Bestimmungen, einzutreiben.
 (3) Die Kostenbeiträge fließen der Gebietskörperschaft zu, die den Aufwand für den Strafvollzug zu tragen hatte.
 

@@ -2479,7 +2479,7 @@ Unpfändbare Forderungen.
 - 13. Nachzahlungen der Differenz bei Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, Beihilfen der Arbeitsmarktverwaltung, die zur Deckung des Lebensunterhalts gewährt werden, und nicht vom Pensionsversicherungsträger gewährten gesetzlichen Pensionsvorschüssen, sofern sie 5 000 S nicht übersteigen;
 - 14. Leistungen nach dem Kriegsopferversorgungsgesetz und dem Opferfürsorgegesetz;
 - 15. Leistungen der Tuberkulosehilfe, soweit es sich nicht um regelmäßige Geldbeihilfen handelt;
-- 16. Ansprüche auf die Arbeitsvergütung nach dem Strafvollzugsgesetz und daraus herrührende Beträge.
+- 16. Ansprüche auf die Arbeitsvergütung nach dem Strafvollzugsgesetz und daraus herrührende Beträge während der Haft, soweit sie nicht unter § 291d fallen.
 (2) Die Unpfändbarkeit gilt nicht, wenn die Exekution wegen einer Forderung geführt wird, zu deren Begleichung die Leistung widmungsgemäß bestimmt ist.
 (3) Die Unpfändbarkeit von Renten und Beihilfen nach Abs. 1 Z 14 gilt nicht bei einer Exekution wegen einer Forderung nach § 291b Abs. 1 Z 1.
 
@@ -2616,6 +2616,7 @@ Beschränkt pfändbare einmalige Leistungen
 - 6. dem Übergangsbetrag,
 hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate, für die diese einmalige Leistung gewährt wird, entspricht, mindestens jedoch der unpfändbare Freibetrag für einen Monat.
 (3) Abs. 1 Satz 1 ist auch auf sonstige einmalige Leistungen anzuwenden, wenn diese beschränkt pfändbare Forderungen im Sinn des § 290a sind, die nicht von § 290a Abs. 2 erfaßt werden.
+(4) Vom Anspruch auf Auszahlung des Entlassungsgeldes (§ 54 Abs. 5, § 150 Abs. 3 und § 156 Abs. 3 StVG) hat dem Verpflichteten das Sechsfache des unpfändbaren Freibetrags nach § 291a Abs. 3 Z 1 und Abs. 4 Z 1 zu verbleiben.
 
 ## § 291e
 <!-- {"label":"§ 291e","id":"NOR12021225","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
