@@ -136,6 +136,18 @@ Verbreitungsrecht.
 (4) Dem an einem Werke der bildenden Künste bestehenden Verbreitungsrecht unterliegen Werkstücke nicht, die Zugehör einer unbeweglichen Sache sind.
 (5) Wo sich dieses Gesetz des Ausdrucks "ein Werk verbreiten" bedient, ist darunter nur die nach den Absätzen 1 bis 3 dem Urheber vorbehalten Verbreitung von Werkstücken zu verstehen.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR12036603","since":"1994-01-01","amended_by":"BGBl. Nr. 93/1993"} -->
+
+**Vermieten und Verleihen**
+§ 16a. (1) § 16 Abs. 3 gilt nicht für das Vermieten (Abs. 3) von Werkstücken.
+(2) § 16 Abs. 3 gilt für das Verleihen (Abs. 3) von Werkstücken mit der Maßgabe, daß der Urheber einen Anspruch auf angemessene Vergütung hat. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
+(3) Im Sinn dieser Bestimmung ist unter Vermieten die zeitlich begrenzte, Erwerbszwecken dienende Gebrauchsüberlassung zu verstehen, unter Verleihen die zeitlich begrenzte, nicht Erwerbszwecken dienende Gebrauchsüberlassung durch eine der Öffentlichkeit zugängliche Einrichtung (Bibliothek, Bild- oder Schallträgersammlung, Artothek und dergleichen).
+(4) Die Abs. 1 und 2 gelten nicht
+- 1. für das Vermieten und Verleihen zum Zweck der Rundfunksendung (§ 17) sowie des öffentlichen Vortrags und der öffentlichen Aufführung und Vorführung (§ 18),
+- 2. für Werke der angewandten Kunst (des Kunstgewerbes).
+(5) Gestattet ein Werknutzungsberechtigter oder der nach § 38 Abs. 1 berechtigte Filmhersteller gegen Entgelt anderen das Vermieten oder Verleihen von Werkstücken, so hat der Urheber gegen den Werknutzungsberechtigten beziehungsweise den Filmhersteller einen unverzichtbaren Anspruch auf einen angemessenen Anteil an diesem Entgelt. Steht der Vergütungsanspruch für das Verleihen von Werkstücken nach dem Gesetz oder auf Grund eines Vertrages einem anderen zu, so hat der Urheber einen unverzichtbaren Anspruch auf einen angemessenen Anteil an der Vergütung.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024418","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
 
