@@ -53,11 +53,11 @@ Aufnahmeverfahren
 § 4. Über die Ernennung zum Richteramtsanwärter ist ein Dekret auszufertigen, in dem die Planstelle anzugeben und darauf hinzuweisen ist, daß das Dienstverhältnis provisorisch ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12094557","since":"1962-05-01"} -->
+<!-- {"label":"§ 5","id":"NOR12116583","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Pflichtenangelobung des Richteramtsanwärters.
 § 5. Der Richteramtsanwärter hat bei Antritt seines Dienstes beim Präsidenten des Oberlandesgerichtes folgende Pflichtenangelobung zu leisten:
-Ich gelobe, daß ich die Verfassung und die Gesetze der Republik Österreich unverbrüchlich beachten und meine ganze Kraft in den Dienst der Republik Österreich stellen werde.
+Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unverbrüchlich beachten und meine ganze Kraft in den Dienst der Republik stellen werde.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12103633","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -98,9 +98,9 @@ Dauer und Ablauf des Ausbildungsdienstes
 (5) Der Präsident des Oberlandesgerichtes hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen dem Richteramtsanwärter Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit des Richters oder des Staatsanwaltes von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter dieser Dienststellen, zu veranstalten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12106081","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 9a","id":"NOR12116584","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Ausbildung beim Rechtsanwalt
+Ausbildung beim Rechtsanwalt.
 § 9a. (1) Der Ausschuß der Rechtsanwaltskammer hat eine Liste der Rechtsanwälte zu führen, die bereit sind, einen Richteramtsanwärter in ihre Kanzlei aufzunehmen, und Gewähr für eine ordnungsgemäße Ausbildung des Richteramtsanwärters bieten. Der Ausschuß der Rechtsanwaltskammer hat dem örtlich zuständigen Präsidenten des Oberlandesgerichtes im Jänner jedes Jahres eine Ausfertigung dieser Liste zu übermitteln. Änderungen in dieser Liste sind vom Ausschuß der Rechtsanwaltskammer unverzüglich dem Präsidenten des Oberlandesgerichtes mitzuteilen.
 (2) Die Zuteilung zum Rechtsanwalt obliegt dem Präsidenten des Oberlandesgerichtes; sie ist nur innerhalb des Oberlandesgerichtssprengels zulässig, für den der Richteramtsanwärter ernannt ist. Zwischen Rechtsanwalt und Richteramtsanwärter darf kein Angehörigkeitsverhältnis im Sinne des § 34 bestehen.
 (3) Die Ausbildung beim Rechtsanwalt darf frühestens nach dem zweiten Jahr des Ausbildungsdienstes beginnen. Die Zuteilung ist so vorzunehmen, daß in diesen Ausbildungsabschnitt nicht die Zeit des Prüfungsurlaubes und der Ablegung der Richteramtsprüfung fällt.
@@ -108,16 +108,16 @@ Ausbildung beim Rechtsanwalt
 (5) Während der Zuteilung bleibt das öffentlich-rechtliche Dienstverhältnis des Richteramtsanwärters zum Bund aufrecht; zwischen Richteramtsanwärter und Rechtsanwalt wird kein Dienstverhältnis begründet. Der Rechtsanwalt haftet für den Richteramtsanwärter als seinen Erfüllungsgehilfen nach den Bestimmungen des bürgerlichen Rechts. Das Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965, findet sinngemäß Anwendung. Das Amtshaftungsgesetz, BGBl. Nr. 20/1949, und das Organhaftpflichtgesetz, BGBl. Nr. 181/1967, sind nicht anzuwenden.
 (6) Während der Zuteilung hat der Richteramtsanwärter die Vertretungsbefugnis eines substitutionsberechtigten Rechtsanwaltsanwärters (§ 15 Abs. 2 der Rechtsanwaltsordnung, RGBl. Nr. 96/1868). Der Ausschuß der Rechtsanwaltskammer hat dem Richteramtsanwärter eine Urkunde auszustellen, wonach dieser für die Dauer der Zuteilung gemäß § 15 Abs. 2 der Rechtsanwaltsordnung vertretungsbefugt ist (große Legitimationsurkunde).
 (7) Der Rechtsanwalt ist verpflichtet, den Richteramtsanwärter im Rahmen seiner Haftpflichtversicherung (§ 21a der Rechtsanwaltsordnung) mitzuversichern.
-(8) Der Rechtsanwalt hat für jeden in seiner Kanzlei oder in seinem Auftrag verbrachten Arbeitstag des Richteramtsanwärters 75 vH eines Zweiundzwanzigstels des Gehaltes (§ 65a) und der Dienstzulage (§ 68a Abs. 1 Z 1) eines Richteramtsanwärters an den Präsidenten des Oberlandesgerichtes zu überweisen. Bei Richteramtsanwärtern mit Herabsetzung der Auslastung nach § 76a oder mit Teilauslastung nach § 15c des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221/1979, oder § 8 des Eltern-Karenzurlaubsgesetzes - EKUG, BGBl. Nr. 651/1989, beide in der jeweils geltenden Fassung, ist von den gemäß § 76d Abs. 1 halbierten Ansätzen auszugehen. Die Überweisung hat jeweils bis längstens 20. des nächsten Kalendermonates zu erfolgen. Dem Rechtsanwalt ist es untersagt, dem Richteramtsanwärter für dessen Tätigkeit ein Entgelt zu geben; ebenso ist es dem Richteramtsanwärter untersagt, für seine Tätigkeit beim Rechtsanwalt von diesem oder von anderen Personen ein Entgelt anzunehmen.
+(8) Der Rechtsanwalt hat für jeden in seiner Kanzlei oder in seinem Auftrag verbrachten Arbeitstag des Richteramtsanwärters 75 vH eines Zweiundzwanzigstels des Gehaltes (§ 67) eines Richteramtsanwärters an den Präsidenten des Oberlandesgerichtes zu überweisen. Bei Richteramtsanwärtern mit Herabsetzung der Auslastung nach § 76a oder mit Teilauslastung nach § 15c des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221, oder § 8 des Eltern-Karenzurlaubsgesetzes - EKUG, BGBl. Nr. 651/1989, ist von den gemäß § 76d Abs. 1 halbierten Ansätzen auszugehen. Die Überweisung hat jeweils bis längstens 20. des nächsten Kalendermonates zu erfolgen. Dem Rechtsanwalt ist es untersagt, dem Richteramtsanwärter für dessen Tätigkeit ein Entgelt zu geben; ebenso ist es dem Richteramtsanwärter untersagt, für seine Tätigkeit beim Rechtsanwalt von diesem oder von anderen Personen ein Entgelt anzunehmen.
 (9) Der Richteramtsanwärter hat die Anordnungen des Rechtsanwaltes, die ihm im Rahmen der Ausbildung erteilt werden, zu befolgen, es sei denn, die Befolgung würde gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen. Ein pflichtwidriges Verhalten des Richteramtsanwärters ist vom Rechtsanwalt dem Präsidenten des Oberlandesgerichtes anzuzeigen. Der 2. Teil dieses Bundesgesetzes ist auf den Richteramtsanwärter auch für die Zeit seiner Ausbildung beim Rechtsanwalt anzuwenden.
 (10) Für die Zuteilung zum Rechtsanwalt sind die Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133, über die Dienstzuteilung anzuwenden, wobei die Kanzlei des Rechtsanwaltes als Dienststelle des Bundes gilt. Reisen, die der Richteramtsanwärter während der Zuteilung zum Rechtsanwalt zum Zweck der Teilnahme an Kursen, Übungen, Seminaren, Exkursionen und anderen derartigen im Rahmen des Ausbildungsdienstes festgesetzten Veranstaltungen unternimmt, gelten nach Maßgabe der Reisegebührenvorschrift 1955 als Dienstreisen. Für Reisen, die der Richteramtsanwärter im Rahmen seiner Verwendung beim Rechtsanwalt unternimmt, hat er ausschließlich gegenüber dem Rechtsanwalt einen zivilrechtlichen Anspruch auf Ersatz des Mehraufwandes, wobei sich Umfang und Höhe dieses Anspruches nach der Reisegebührenvorschrift 1955 richten. Soweit Fahrausweise vom Rechtsanwalt zur Verfügung gestellt werden, entfällt der Anspruch auf Reisekostenvergütung. Der Richteramtsanwärter hat Fahrpreisermäßigungen für öffentliche Verkehrsmittel in Anspruch zu nehmen, sofern für allfällige Kosten von Berechtigungsausweisen oder für allfällige, von der einzelnen Reise unabhängige Vorauszahlungen der Rechtsanwalt aufkommt.
 (11) Auf Ersuchen des Rechtsanwaltes oder des Richteramtsanwärters ist die Ausbildung des Richteramtsanwärters beim Rechtsanwalt vorzeitig zu beenden. Der Präsident des Oberlandesgerichtes hat in diesem Fall die Zuteilung unverzüglich aufzuheben und hievon den Ausschuß der Rechtsanwaltskammer zu verständigen.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR12106082","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 9b","id":"NOR12116585","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Ausbildung beim Notar
-§ 9b. (1) Auf die Ausbildung des Richteramtsanwärters beim Notar ist § 9a mit Ausnahme des Abs. 6 mit der Maßgabe anzuwenden, daß an die Stelle des Ausschusses der Rechtsanwaltskammer die Notariatskammer und an die Stelle der Verweisung auf § 21a der Rechtsanwaltsordnung die Verweisung auf § 22 der Notariatsordnung, RGBl. Nr. 75/1871, treten.
+**Ausbildung beim Notar**
+§ 9b. (1) Auf die Ausbildung des Richteramtsanwärters beim Notar ist § 9a mit Ausnahme des Abs. 6 mit der Maßgabe anzuwenden, daß an die Stelle des Ausschusses der Rechtsanwaltskammer die Notariatskammer und an die Stelle der Verweisung auf § 21a der Rechtsanwaltsordnung die Verweisung auf § 30 der Notariatsordnung, RGBl. Nr. 75/1871, treten.
 (2) § 118 Abs. 1 der Notariatsordnung ist sinngemäß anzuwenden. Geschäfte der im § 118 Abs. 2 der Notariatsordnung aufgezählten Art können dem Richteramtsanwärter nicht aufgetragen werden.
 
 ## § 10
@@ -279,18 +279,18 @@ Die restliche Zeit der Rechtspraxis kann in jeder der im § 15 genannten Verwend
 § 27. Über jede Ernennung ist ein Dekret auszufertigen, in dem die Planstelle und die Gehaltsgruppe anzugeben sind.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12094580","since":"1962-05-01"} -->
+<!-- {"label":"§ 28","id":"NOR12116586","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Beginn des Dienstverhältnisses und Dienstantritt.
 § 28. (1) Das öffentlich-rechtliche Dienstverhältnis zur Republik Österreich beginnt mit dem Tag der Zustellung des Ernennungs(Aufnahme)dekretes, es sei denn, daß in diesem ausdrücklich ein späterer Tag bestimmt ist.
-(2) Der Dienst ist an dem im Dekret bezeichneten Tag und, wenn kein Tag angegeben ist, binnen zwei Wochen nach Zustellung des Dekretes anzutreten. Im Fall eines Verzuges tritt die Aufnahme außer Kraft, wenn das Säumnis nicht binnen einer weiteren Frist von zwei Wochen ausreichend gerechtfertigt wird.
+(2) Der Dienst ist an dem im Dekret bezeichneten Tag und, wenn kein Tag angegeben ist, binnen zwei Wochen nach Zustellung des Dekretes anzutreten. Im Fall eines Verzuges tritt die Aufnahme außer Kraft, wenn die Säumnis nicht binnen einer weiteren Frist von zwei Wochen ausreichend gerechtfertigt wird.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12094581","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 29","id":"NOR12116587","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Diensteid des Richters.
 § 29. (1) Der Richter hat bei Antritt seiner ersten Planstelle folgenden Diensteid zu leisten:
-Ich schwöre, daß ich die Verfassung und die Gesetze der Republik Österreich unverbrüchlich beachten und meine ganze Kraft in den Dienst der Republik Österreich stellen werde.
+Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung unverbrüchlich beachten und meine ganze Kraft in den Dienst der Republik stellen werde.
 (2) Für die Abnahme des Diensteides ist zuständig:
 - 1. der Präsident des Oberlandesgerichtes hinsichtlich der ihm unterstellten Richter der Bezirksgerichte, der Gerichtshöfe erster Instanz und des Oberlandesgerichtes;
 - 2. der Präsident des Obersten Gerichtshofes hinsichtlich der Richter dieses Gerichtshofes mit Ausnahme der Vizepräsidenten des Obersten Gerichtshofes;
@@ -340,17 +340,17 @@ Besetzungsvorschläge.
 (4) Das Protokoll über die Anhörung der Gleichbehandlungsbeauftragten oder ihre Äußerung ist dem Besetzungsvorschlag anzuschließen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12107797","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 33","id":"NOR12116588","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Grundsätze für die Erstattung der Besetzungsvorschläge
-§ 33. (1) Jeder Besetzungsvorschlag hat, wenn genügend geeignete Bewerber auftreten, mindestens drei Personen, wenn aber mehr als eine Planstelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind. Für jeden in den Besetzungsvorschlag aufgenommenen Bewerber, dessen letzte Ernennung noch nicht 18 Monate zurückliegt, erhöht sich die Mindestzahl der vorzuschlagenden Bewerber um eine Person.
-(2) Die Aufnahme in den Besetzungsvorschlag und die Reihung im Besetzungsvorschlag hat ausgehend von den Kriterien des § 54 Abs. 1 nach Maßgabe der Eignung der einzelnen Bewerber für die ausgeschriebene Planstelle zu erfolgen. Bei gleicher Eignung entscheidet, sofern nichts anderes bestimmt ist, die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit.
+**Grundsätze für die Erstattung der Besetzungsvorschläge**
+§33. (1) Jeder Besetzungsvorschlag hat, wenn genügend geeignete Bewerber auftreten, mindestens drei Personen, wenn aber mehr als eine Planstelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind. Für jeden in den Besetzungsvorschlag aufgenommenen Bewerber, dessen letzte Ernennung noch nicht 18 Monate zurückliegt, erhöht sich die Mindestzahl der vorzuschlagenden Bewerber um eine Person.
+(2) Die Aufnahme in den Besetzungsvorschlag und die Reihung im Besetzungsvorschlag hat ausgehend von den Kriterien des §54 Abs.1 nach Maßgabe der Eignung der einzelnen Bewerber für die ausgeschriebene Planstelle zu erfolgen. Sofern gesetzlich nichts anderes bestimmt ist, entscheidet bei gleicher Eignung die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit; bei einem Besetzungsvorschlag für die Planstelle eines Senatspräsidenten des Oberlandesgerichtes oder des Obersten Gerichtshofes sind zwischen Bewerbern, die bereits auf Richterplanstellen bei dem betreffenden Gerichtshof ernannt sind, die für die Vorrückung in höhere Bezüge maßgebenden Dienstzeiten nur soweit entscheidend, als sie bei dem betreffenden Gerichtshof zurückgelegt worden sind.
 (3) Bei der Erstattung von Besetzungsvorschlägen für Planstellen beim Obersten Gerichtshof ist bei gleicher Eignung, sofern nichts anderes bestimmt ist, Bewerbern aus unterrepräsentierten Oberlandesgerichtssprengeln der Vorzug zu geben.
-(4) § 4 des Bundes-Gleichbehandlungsgesetzes ist mit der Maßgabe anzuwenden, daß von der „Herabsetzung der Wochendienstzeit'' auch die „Herabsetzung der Auslastung'' und von der „Teilbeschäftigung'' auch die „Teilauslastung'' erfaßt sind.
+(4) §4 des Bundes-Gleichbehandlungsgesetzes ist mit der Maßgabe anzuwenden, daß von der „Herabsetzung der Wochendienstzeit“ auch die „Herabsetzung der Auslastung“ und von der „Teilbeschäftigung“ auch die „Teilauslastung“ erfaßt sind.
 (5) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen und sich in der Begründung über das Maß der Eignung jedes einzelnen Bewerbers zu äußern.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12107798","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 34","id":"NOR12117531","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Hindernis des Angehörigenverhältnisses
 § 34. (1) Bei demselben Bezirksgericht dürfen Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis oder ein anderes im § 75b Abs. 2 aufgezähltes Angehörigenverhältnis besteht, nicht ernannt oder verwendet werden.
@@ -556,13 +556,13 @@ Standesausweis.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 507/1994)
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12094605","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+<!-- {"label":"§ 53","id":"NOR12116589","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Entwurf und Festsetzung der Dienstbeschreibung.
 § 53. (1) Der Berichterstatter des Personalsenates hat die Dienstbeschreibung nach den Fragepunkten des § 54 schriftlich zu entwerfen.
 (2) Der Personalsenat hat die Dienstbeschreibung nach Prüfung des schriftlichen Entwurfes festzusetzen. Hält er ergänzende Aufklärungen für geboten, so kann er die ihm erforderlich erscheinenden Ermittlungen durchführen.
 (3) Vor der Beschlußfassung über die Dienstbeschreibung der bei den Bezirksgerichten verwendeten Richter ist eine Äußerung des Gerichtsvorstehers einzuholen und der Vorsitzende des Rechtsmittelsenates, erforderlichenfalls durch Beiziehung zur Beratung, anzuhören.
-(4) Ist gegen den Richter wegen eines in den Beurteilungszeitraum fallenden Verhaltens ein Disziplinarverfahren eingeleitet worden (§ 123 Abs. 6), so ist das Dienstbeschreibungsverfahren vor dem Personalsenat bis zur rechtskräftigen Beendigung des Disziplinarverfahrens zu unterbrechen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12103655","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -602,12 +602,12 @@ Dienstbeschreibung durch eine andere Behörde.
 § 56. Die Dienstbeschreibung der Richter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12094609","since":"1962-05-01"} -->
+<!-- {"label":"§ 57","id":"NOR12116590","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 VI. ABSCHNITT.
 Pflichten.
 Allgemeine Pflichten.
-§ 57. (1) Der Richter ist der Republik Österreich zur Treue verpflichtet und hat die Bundesverfassung sowie alle anderen Gesetze unverbrüchlich zu beachten. Er hat sich mit voller Kraft und allem Eifer dem Dienst zu widmen, die Pflichten seines Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die bei Gericht anhängigen Angelegenheiten so rasch wie möglich zu erledigen.
+§ 57. (1) Der Richter ist der Republik Österreich zur Treue verpflichtet und hat die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Er hat sich mit voller Kraft und allem Eifer dem Dienst zu widmen, die Pflichten seines Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die bei Gericht anhängigen Angelegenheiten so rasch wie möglich zu erledigen.
 (2) Soweit sich der Richter nicht in Ausübung seines richterlichen Amtes befindet, hat er den dienstlichen Anordnungen seiner Vorgesetzten Folge zu leisten und bei deren Durchführung die ihm anvertrauten Interessen des Dienstes nach bestem Wissen und Können wahrzunehmen.
 (3) Der Richter hat sich im und außer Dienst vorwurfsfrei zu benehmen und alles zu unterlassen, was das Vertrauen in die richterlichen Amtshandlungen oder die Achtung vor dem Richterstande schmälern könnte. Es ist ihm verboten, einer ausländischen, politische Zwecke verfolgenden Gesellschaft anzugehören.
 (4) Auch im Ruhestand ist der Richter zu einer dem Standesansehen angemessenen Haltung verpflichtet.
@@ -710,56 +710,56 @@ Meldepflichten
 (3) Im Disziplinar- und im Dienstgerichtsverfahren ist der Dienstweg nicht einzuhalten; ebenso nicht bei Beschwerden an den Verfassungs- und Verwaltungsgerichtshof.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12107821","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 65","id":"NOR12116591","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 VII. ABSCHNITT.
 Rechte.
-Planstellen und Gehaltsgruppen.
-§ 65. (1) Für Richter sind nachstehende Planstellen und Gehaltsgruppen oder feste Gehälter vorgesehen:
----------------------------------------------------------------------
-Gehalts-
-Planstelle gruppe
----------------------------------------------------------------------
-Richter des Bezirksgerichtes
-Vorsteher des Bezirksgerichtes
-Richter des Landes-, Handelsgerichtes, des
-Jugendgerichtshofes und des Arbeits- und
-Sozialgerichtes
-Vizepräsident des Landes-, Handelsgerichtes, I
-des Jugendgerichtshofes und des
-Arbeits- und Sozialgerichtes
-Präsident des Landes-, Handelsgerichtes,
+Planstellen und ihre besoldungsrechtliche Zuordnung
+§ 65. Für Richter sind nachstehende Planstellen und Gehaltsgruppen oder feste Gehälter vorgesehen:
+--------------------------------------------------------------------
+Planstelle Gehaltsgruppe
+--------------------------------------------------------------------
+1. Richter für den Sprengel des
+Oberlandesgerichtes (Sprengelrichter)
+2. Richter des Bezirksgerichtes R 1a
+3. Vorsteher/Richter des Bezirksgerichtes
+4. Vorsteher des Bezirksgerichtes
+--------------------------------------------------------------------
+5. Richter des Landes-, des Handelsgerichtes,
+des Jugendgerichtshofes und des Arbeits- und
+Sozialgerichtes R 1b
+6. Vizepräsident des Landes-, des Handelsgerichtes,
 des Jugendgerichtshofes und des Arbeits- und
 Sozialgerichtes
----------------------------------------------------------------------
-Richter des Oberlandesgerichtes
-Senatspräsident des Oberlandesgerichtes II
-Vizepräsident des Oberlandesgerichtes
----------------------------------------------------------------------
-Präsident des Oberlandesgerichtes festes
-Gehalt
----------------------------------------------------------------------
-Hofrat des Obersten Gerichtshofes III
-Senatspräsident des Obersten Gerichtshofes
----------------------------------------------------------------------
-Vizepräsident des Obersten Gerichtshofes festes
-Präsident des Obersten Gerichtshofes Gehalt
----------------------------------------------------------------------
-(2) Zusätzlich zu den im Abs. 1 vorgesehenen Planstellen der Gehaltsgruppe I können Planstellen auch mit Richtern für den Sprengel des Oberlandesgerichtes (Sprengelrichter) besetzt werden. Die Zahl der Sprengelrichter eines Oberlandesgerichtssprengels darf 2 vH der bei den Bezirksgerichten und Gerichtshöfen erster Instanz systemisierten Richterplanstellen nicht übersteigen. Die Verwendung der Sprengelrichter in der Gerichtsbarkeit ist vom Außensenat des Oberlandesgerichtes zu bestimmen; dieser kann sie nur bei den unterstellten Gerichten für folgende Aufgaben einsetzen:
+7. Präsident des Landes-, des Handelsgerichtes, des
+Jugendgerichtshofes und des Arbeits- und
+Sozialgerichtes
+--------------------------------------------------------------------
+8. Richter des Oberlandesgerichtes
+9. Senatspräsident des Oberlandesgerichtes R 2
+10. Vizepräsident des Oberlandesgerichtes
+--------------------------------------------------------------------
+11. Präsident des Oberlandesgerichtes festes Gehalt
+--------------------------------------------------------------------
+12. Hofrat des Obersten Gerichtshofes R 3
+13. Senatspräsident des Obersten Gerichtshofes
+--------------------------------------------------------------------
+14. Vizepräsident des Obersten Gerichtshofes festes Gehalt
+15. Präsident des Obersten Gerichtshofes
+
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR12116592","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+
+Sprengelrichter
+§ 65a. (1) Die Zahl der Sprengelrichter eines Oberlandesgerichtssprengels darf 2 vH der bei den Bezirksgerichten und Gerichtshöfen erster Instanz systemisierten Richterplanstellen nicht übersteigen. Die Verwendung der Sprengelrichter in der Gerichtsbarkeit ist vom Außensenat des Oberlandesgerichtes zu bestimmen; dieser kann sie nur bei den unterstellten Gerichten für folgende Aufgaben einsetzen:
 - 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Richtern,
 - 2. Vertretung von Richtern hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
 - 3. Entlastung von Richtern, in deren Gerichtsabteilungen Rückstände bestehen oder zu entstehen drohen,
-- 4. Vertretung von Richtern, die von einem Erkenntnis nach Art. 88 Abs. 2 B-VG betroffen sind, sowie von suspendierten oder enthobenen Richtern.
-Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
-
-## § 65a
-<!-- {"label":"§ 65a","id":"NOR12112743","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
-
-Gehalt des Richteramtsanwärters
-§ 65a. Das Gehalt des Richteramtsanwärters beträgt 22 296 S.
+- 4. Vertretung von suspendierten oder enthobenen Richtern.
+(2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12112744","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 66","id":"NOR12116665","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
@@ -816,90 +816,41 @@ Ein festes Gehalt gebührt
 - 2. er Mitglied eines unabhängigen Verwaltungssenates war und keinen Anspruch auf Ruhebezug hatte.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12110070","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 67","id":"NOR12116666","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
 Dienstalterszulage
 § 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 4 097 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind auf diesen Zeitraum anzuwenden.
 (2) Für die im § 66 Abs. 2 letzter Satz angeführten Richter fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre gemäß § 66 Abs. 3, 4 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12111456","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 68","id":"NOR12116667","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
 Dienstzulage.
 § 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12111458","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-§ 68a. (1) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I:
-Hundertsatz
-1. Richteramtsanwärter ohne Prüfung ..................... 5,22
-2. Richteramtsanwärter mit Prüfung ...................... 7,87
-3. Richter, soweit sie nicht in Z 4 bis 8 angeführt sind 26,53
-4. a) Vorsteher des Bezirksgerichtes Innere Stadt Wien,
-b) Richter der Gehaltsgruppe II ab der Gehaltsstufe 13 40,64
-5. a) Präsidenten eines Gerichtshofes erster Instanz,
-soweit sie nicht unter Z 6 angeführt sind,
-b) Vizepräsidenten eines Oberlandesgerichtes,
-c) Richter der Gehaltsgruppe III bis einschließlich
-der Gehaltsstufe 12 ............................... 49,97
-6. a) Präsident des Landesgerichtes für Zivilrechtssachen
-Wien,
-b) Präsident des Landesgerichtes für Strafsachen Wien,
-c) Richter der Gehaltsgruppe III ab der
-Gehaltsstufe 13 ................................... 59,38
-7. a) Präsidenten eines Oberlandesgerichtes,
-b) Vizepräsidenten des Obersten Gerichtshofes ........ 68,71
-8. Präsident des Obersten Gerichtshofes ................. 78,12.
-(2) Den Richtern der Gehaltsgruppe III sowie dem Präsidenten und den Vizepräsidenten des Obersten Gerichtshofes gebührt zur Dienstzulage gemäß Abs. 1 ein Zuschlag von 10,07% des Gehaltes eines Richters der Gehaltsstufe 13 der Gehaltsgruppe III.
-(3) Richtern, die auf eine Planstelle eines Gerichtshofes erster Instanz ernannt sind und dort verwendet werden oder zur Dienstleistung zu einer anderen Justizbehörde in den Ländern zugeteilt sind, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 8,58% des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I.
-(4) Folgenden Richtern gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 1 in Hundertsätzen des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I:
-Hundertsatz
-1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind ...... 8,58
-2. a) Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind,
-und Vorsteher des Exekutionsgerichtes Wien,
-b) Vizepräsidenten eines Gerichtshofes erster Instanz,
-c) Vizepräsidenten eines Oberlandesgerichtes ......... 11,35
-3. a) Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind,
-ausgenommen der Vorsteher des Bezirksgerichtes
-Innere Stadt Wien,
-b) Präsidenten eines Gerichtshofes erster Instanz .... 14,12
-4. Präsidenten eines Oberlandesgerichtes ................ 28,24.
+**Ernennung eines Staatsanwaltes zum Richter**
+§ 68a. Wird ein Staatsanwalt zum Richter ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 66 Abs. 1 letzter Satz oder Abs. 11 anderes ergibt.
 
 ## § 68b
-<!-- {"label":"§ 68b","id":"NOR12104315","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
+<!-- {"label":"§ 68b","id":"NOR12116597","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Überstellung
-§ 68b. Durch die Ernennung eines Staatsanwaltes zum Richter ändern sich, sofern sich nicht aus § 66 Abs. 2 oder 12 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+**Überstellung**
+§ 68b. Wird ein Beamter einer anderen Besoldungsgruppe zum Richter ernannt, so bestimmen sich seine Gehaltsstufe und sein Vorrückungstermin nach der Zeit, die für seine Vorrückung als Richter gemäß § 66 maßgebend gewesen wäre.
 
 ## § 68c
-<!-- {"label":"§ 68c","id":"NOR12094625","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
-
-§ 68c. (1) Wird ein Beamter einer anderen Besoldungsgruppe zum Richter ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Richter gemäß § 66 Abs. 3 und 6 bis 9 maßgebend gewesen wäre.
-(2) Im Falle einer Überstellung nach Abs. 1 kann der Richter auch in eine höhere als die Gehaltsgruppe I ernannt werden.
-
-## § 68d
-<!-- {"label":"§ 68d","id":"NOR12110071","since":"1995-01-01"} -->
-
-§ 68d. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 724 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 und 14 sind auf diesen Zeitraum anzuwenden.
-(3) Abs. 2 ist auf die im § 66 Abs. 2 letzter Satz genannten Richter anzuwenden, wenn deren gemäß § 66 Abs. 3 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 2 erforderliche Dauer erreicht.
-
-## § 68e
-<!-- {"label":"§ 68e","id":"NOR12107444","since":"1993-07-01"} -->
+<!-- {"label":"§ 68c","id":"NOR12116598","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Aufwandsentschädigung
-§ 68e. Den Richtern gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1 für
-Hundertsatz
-1. Richter der Gehaltsstufen 1 bis 3 ........... 1,37
-2. Richter der Gehaltsstufen 4 bis 6 ........... 1,64
-3. alle übrigen Richter ........................ 2,50
+§ 68c. Den Richtern gebührt eine Aufwandsentschädigung. Sie
+beträgt für
+1. Richter der Gehaltsgruppen R 1a und R 1b ............. 500 S,
+2. alle übrigen Richter ................................. 620 S.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12107824","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 69","id":"NOR12117532","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Personalverzeichnis
 § 69. (1) Für die Richter im Bereich einer Dienstbehörde erster Instanz ist jährlich mit 1. Jänner ein Personalverzeichnis anzulegen.
@@ -914,7 +865,7 @@ Personalverzeichnis
 (3) Jeder Richter ist berechtigt, das für den Bereich seiner Dienstbehörde angelegte Verzeichnis einzusehen. Auf sein Verlangen ist ihm eine Ausfertigung des Personalverzeichnisses gegen Kostenersatz zu überlassen. Den Mitgliedern der Personalsenate und den ständig mit Personalangelegenheiten der Richter befaßten Bediensteten ist das Personalverzeichnis unentgeltlich beizustellen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12094628","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 70","id":"NOR12117533","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Amtskleid.
 § 70. (1) Dem Richter ist bei seiner ersten Ernennung ein Amtskleid aus Bundesmitteln beizustellen.
@@ -930,18 +881,20 @@ Amtskleid.
 (5) Die näheren Bestimmungen über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides hat das Bundesministerium für Justiz durch Verordnung zu erlassen.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR12103668","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 70a","id":"NOR12116599","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Naturalwohnung
+**Naturalwohnung**
 § 70a. (1) Dem Richter kann im Rahmen des Dienstverhältnisses eine Naturalwohnung zugewiesen werden. Durch die Zuweisung wird kein Bestandverhältnis begründet. Die Zuweisung oder der Entzug einer Naturalwohnung hat durch Bescheid zu erfolgen.
 (2) Jede bauliche Veränderung der Naturalwohnung, die sich nicht aus dem gewöhnlichen Gebrauch ergibt, bedarf der Zustimmung der Dienstbehörde.
+(2a) Die Dienstbehörde hat die Naturalwohnung zu entziehen, wenn das Dienstverhältnis aus einem anderen Grund als dem des Todes des Richters aufgelöst wird.
 (3) Die Dienstbehörde kann die Naturalwohnung entziehen, wenn
-- 1. der Richter an einen anderen Dienstort ernannt wird oder aus dem Dienststand ausscheidet,
+- 1. der Richter an einen anderen Dienstort ernannt wird oder aus dem Dienststand ausscheidet, ohne daß das Dienstverhältnis aufgelöst wird,
 - 2. ein Verhalten gesetzt wird, das einen Kündigungsgrund nach § 30 Abs. 2 Z 3 des Mietrechtsgesetzes 1981, BGBl. Nr. 520, darstellen würde,
 - 3. die Wohnung auf eine Art verwendet werden soll, die in höherem Maße den Interessen des Bundes dient als die gegenwärtige Verwendung,
 - 4. der Richter die Naturalwohnung oder Teile derselben dritten Personen überlassen hat.
 (4) Ist eine Naturalwohnung entzogen worden, ist sie innerhalb der ortsüblichen Frist zu räumen. Die Räumungsfrist kann, wenn es das dienstliche Interesse erfordert, bis auf einen Monat herabgesetzt werden. Eine Verlängerung der Räumungsfrist bis auf insgesamt ein Jahr ist zulässig, wenn der Richter glaubhaft macht, daß es ihm nicht gelungen ist, innerhalb der Räumungsfrist eine andere Wohnmöglichkeit zu erhalten.
-(5) Die Dienstbehörde kann dem Richter, der an einen anderen Dienstort ernannt wurde, dem Richter des Ruhestandes oder den Hinterbliebenen des Richters, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, so lange die tatsächliche Benützung der Naturalwohnung gestatten, als diese nicht für einen Justizbediensteten dringend benötigt wird. Die Abs. 1 bis 4 gelten sinngemäß.
+(4a) Wird die Naturalwohnung nicht innerhalb der Räumungsfrist geräumt, so ist der Bescheid nach dem Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53, zu vollstrecken.
+(5) Die Dienstbehörde kann dem Richter, der an einen anderen Dienstort ernannt wurde, dem Richter des Ruhestandes oder den Hinterbliebenen des Richters, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, so lange die tatsächliche Benützung der Naturalwohnung gestatten, als diese nicht für einen Justizbediensteten dringend benötigt wird. Die Abs. 1 bis 4a sind anzuwenden.
 (6) Die Abs. 1 bis 5 gelten sinngemäß auch für Grundstücke, Hausgärten, Garagen und Abstellplätze, es sei denn, daß für die Benützung eine privatrechtliche Vereinbarung maßgebend ist.
 
 ## § 71
@@ -953,7 +906,7 @@ Urlaubsanspruch.
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12107825","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 72","id":"NOR12117534","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Urlaubsausmaß.
 § 72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
@@ -1098,7 +1051,7 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) (Anm.: aufgehoben durch BGBl.I Nr.61/1997)
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR12114078","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 76b","id":"NOR12117535","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 76b. (1) Der regelmäßige Dienst des Richters kann auf seinen Antrag auf die Hälfte ermäßigt werden (Herabsetzung der Auslastung), wenn
 - 1. dies zur Pflege oder Betreuung naher Angehöriger oder zur Betreuung eines schulpflichtigen Kindes (§ 76a Abs. 1) notwendig ist,
@@ -1118,9 +1071,9 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR12114080","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 76d","id":"NOR12116601","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-§ 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach § 68e gebühren im halben Ausmaß, wenn
+§ 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im halben Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
 - 2. er eine Teilauslastung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
@@ -1129,10 +1082,10 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 - 1. an die Stelle des Begriffes der Herabsetzung der regelmäßigen Wochendienstzeit der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
 (4) Ein Zuschlag gemäß § 16 Gehaltsgesetz 1956 für zusätzliche Dienstleistungen (zB auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft) gebührt nur dann, wenn damit das Ausmaß des regelmäßigen Dienstes bei voller Auslastung überschritten wird.
-(5) § 12 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, ist mit der Maßgabe anzuwenden, daß bei einem Richter an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung und an die Stelle des Begriffes der wöchentlichen Normalarbeitszeit der Begriff des regelmäßigen Dienstes treten.
+(5) Die §§ 12 und 13 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, sind mit der Maßgabe anzuwenden, daß bei einem Richter an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung und an die Stelle des Begriffes der wöchentlichen Normalarbeitszeit der Begriff des regelmäßigen Dienstes treten.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12107826","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 77","id":"NOR12117536","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 VIII. ABSCHNITT.
 Änderung der Verwendung, des Dienstverhältnisses und Auflösung des
@@ -1162,34 +1115,33 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 79. Die §§ 17 bis 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßgabe anzuwenden, daß anstelle der Bestimmungen über die Verfügung im § 17 Abs. 4 BDG 1979 § 82 anzuwenden ist und bei Anwendung des § 17 Abs. 5 BDG 1979 als Dienstbehörde das im § 82 angeführte Dienstgericht tätig wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12113089","since":"1997-07-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 82","id":"NOR12116604","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 **Unfreiwillige Versetzung auf eine andere Planstelle**
 § 82. (1) Der Richter ist auf Grund eines Erkenntnisses des Dienstgerichtes auf eine andere Planstelle derselben Gehaltsgruppe zu versetzen, wenn
 - 1. vom Richter nicht verschuldete, außerhalb seiner Amtsausübung gelegene Umstände sein Ansehen und seine Tätigkeit auf seiner Planstelle dauernd so schwer beeinträchtigen, daß das Verbleiben des Richters auf seiner Planstelle der Rechtspflege zum Abbruch gereichen würde;
 - 2. der Richter ein Angehörigenverhältnis im Sinne des § 34 zu einem anderen, bei demselben Bezirksgericht ernannten Richter begründet hat oder sich von einem solchen Richter an Kindesstatt hat annehmen lassen;
 - 3. die weitere Tätigkeit als Richter gemäß § 6a Abs. 2 des Unvereinbarkeitsgesetzes 1983, BGBl. Nr. 330, unzulässig ist.
-(2) Ist die Versetzung des Richters auf eine andere Planstelle aus den im Abs. 1 Z 3 genannten Gründen nicht möglich, hat das Dienstgericht dies mit Beschluß auszusprechen. Der Richter ist sodann für die Dauer der Mandatsausübung außer Dienst zu stellen.
+(2) Ist die Versetzung des Richters auf eine andere Planstelle aus den im § 6a Abs. 2 letzter Satz des Unvereinbarkeitsgesetzes 1983 genannten Gründen nicht möglich, hat das Dienstgericht dies mit Beschluß auszusprechen. Der Richter ist sodann für die Dauer der Mandatsausübung außer Dienst zu stellen.
 (3) Für eine Entscheidung gemäß Abs. 1 Z 3 oder Abs. 2 ist der Oberste Gerichtshof als Dienstgericht zuständig.
 (4) Die vorstehenden Bestimmungen finden auf Richter des Verwaltungsgerichtshofes mit der Maßgabe Anwendung, daß das Dienstgericht die Vollversammlung des Verwaltungsgerichtshofes ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12111935","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 83","id":"NOR12116605","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Anspruch auf Versetzung in den zeitlichen Ruhestand.
-§ 83. Der Richter hat Anspruch auf Versetzung in den zeitlichen Ruhestand, wenn er dienstunfähig ist.
-
-## § 84
-<!-- {"label":"§ 84","id":"NOR12107830","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
-
-Versetzung in den zeitlichen Ruhestand von Amts wegen.
-§ 84. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn
+Versetzung in den zeitlichen Ruhestand
+§ 83. (1) Der Richter, der das 60. Lebensjahr noch nicht vollendet hat, ist in den zeitlichen Ruhestand zu versetzen, wenn
 - 1. er infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
 - 2. er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
-- 3. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird,
-sofern nicht die Voraussetzungen für die Versetzung in den dauernden Ruhestand vorliegen.
-(2) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst ist eine dazwischenliegende, im Urlaubsverhältnis zugebrachte Zeit nicht als Unterbrechung anzusehen. Eine dazwischenliegende aktive Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen durch Krankheit verursachten Abwesenheit vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer dazwischenliegenden Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Krankheitsdauer die einzelnen Krankheitszeiten zusammenzurechnen.
-(3) Solange ein in den zeitlichen Ruhestand versetzter Richter Mitglied eines unabhängigen Verwaltungssenates ist, ruht sein allfälliger Anspruch auf einen Ruhebezug. Diesem Richter steht auch keine Abfertigung zu.
+- 3. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird.
+(2) Die Versetzung in den zeitlichen Ruhestand hat von Amts wegen nach § 91 oder auf Antrag des Richters zu erfolgen.
+(3) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst sind zwischenzeitige Abwesenheiten aus anderen Gründen nicht als Unterbrechung anzusehen. Eine zwischenzeitige Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen Zeit der Abwesenheiten vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer zwischenzeitigen Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Abwesenheit die einzelnen Abwesenheitszeiten zusammenzurechnen.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12116606","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+
+**Ruhen des Anspruches auf Ruhebezug**
+§ 84. Solange ein in den zeitlichen Ruhestand versetzter Richter Mitglied eines unabhängigen Verwaltungssenates ist, ruht sein allfälliger Anspruch auf einen Ruhebezug. Diesem Richter steht auch keine Abfertigung zu.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12105235","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -1201,25 +1153,25 @@ Reaktivierung.
 (3) Erlangt der Richter wieder die Dienstfähigkeit oder scheidet ein im zeitlichen Ruhestand befindlicher Richter aus einem unabhängigen Verwaltungssenat aus, so kann er auf Grund eines Bewerbungsgesuches oder von Amts wegen, jedoch nach Einholung von Besetzungsvorschlägen der Personalsenate, durch Ernennung reaktiviert werden. Von Amts wegen darf der Richter nur durch Ernennung auf eine Planstelle an seinem letzten Dienstort und seiner letzten Gehaltsgruppe reaktiviert werden. Der Bundesminister für Justiz hat darauf hinzuwirken, daß dem Richter, der wegen seiner Tätigkeit in einem unabhängigen Verwaltungssenat in den zeitlichen Ruhestand versetzt worden ist, der Wechsel auf eine entsprechende Planstelle eines Richters gewahrt bleibt.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12094647","since":"1962-05-01"} -->
+<!-- {"label":"§ 86","id":"NOR12116607","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Wertung der im zeitlichen Ruhestand zugebrachten Zeit.
-§ 86. (1) Die im zeitlichen Ruhestand zugebrachte Zeit ist für die Vorrückung nicht anrechenbar.
+§ 86. (1) Die im zeitlichen Ruhestand zugebrachten Zeiten sind - abweichend vom § 14 des Gehaltsgesetzes 1956 - soweit anzurechnen, als sie der Richter als befristet bestelltes Mitglied eines unabhängigen Verwaltungssenates verbracht hat und aus dieser Mitgliedschaft keinen Anspruch auf Ruhegenuß hat.
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12105236","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 87","id":"NOR12116608","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Anspruch auf Versetzung in den dauernden Ruhestand.
-§ 87. Der Richter hat Anspruch auf Versetzung in den dauernden Ruhestand, wenn er das 60. Lebensjahr vollendet hat oder seit mindestens drei Jahren außer Dienst gestellt oder seit mindestens fünf Jahren gemäß § 84 Abs. 1 Z 1 oder 2 in den zeitlichen Ruhestand versetzt ist.
+Anspruch auf Versetzung in den dauernden Ruhestand
+§ 87. Der Richter hat Anspruch auf Versetzung in den dauernden Ruhestand, wenn er das 60. Lebensjahr vollendet hat.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12094649","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+<!-- {"label":"§ 88","id":"NOR12116609","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Versetzung in den dauernden Ruhestand von Amts wegen.
+Versetzung in den dauernden Ruhestand von Amts wegen
 § 88. Der Richter ist in den dauernden Ruhestand zu versetzen, wenn
-- a) er wegen Krankheit oder körperlicher oder geistiger Eigenschaften oder Gebrechen dauernd dienstunfähig ist und das 60. Lebensjahr vollendet hat;
-- b) seine Gesamtbeurteilung durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat.
+- 1. er das 60. Lebensjahr vollendet hat und er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
+- 2. seine Gesamtbeurteilung für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12105237","since":"1991-01-01"} -->
@@ -1246,11 +1198,11 @@ Ruhestand
 - 2. der Oberste Gerichtshof hinsichtlich aller übrigen Richter und als Rechtsmittelgericht hinsichtlich der in Z 1 genannten Richter.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12105239","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 91","id":"NOR12116610","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Aufforderung an den Richter
-§ 91. (1) Wenn die Gesamtbeurteilung des Richters durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat oder Umstände vorliegen, die die Vermutung seiner Dienstunfähigkeit infolge körperlicher oder geistiger Eigenschaften oder Gebrechen begründen, so ist er schriftlich aufzufordern, binnen einem Monat nach Zustellung der Aufforderung um seine Versetzung in den Ruhestand anzusuchen.
-(2) Ein Richter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, hat seine Versetzung in den zeitlichen Ruhestand zu beantragen. Kommt er dieser Pflicht nicht nach, so ist er schriftlich aufzufordern, binnen einer Woche nach Zustellung der Aufforderung seine Versetzung in den Ruhestand zu beantragen.
+**Aufforderung an den Richter**
+§ 91. (1) Wenn die Gesamtbeurteilung des Richters für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet oder Umstände vorliegen, die die Vermutung begründen, daß der Richter die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt, so ist er schriftlich aufzufordern, binnen einem Monat nach Zustellung der Aufforderung seine Versetzung in den Ruhestand zum frühestmöglichen Wirksamkeitstermin (§ 89a) zu beantragen.
+(2) Ein Richter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, hat seine Versetzung in den zeitlichen Ruhestand mit Wirksamkeit des Beginns dieses Dienstverhältnisses zu beantragen. Kommt er dieser Pflicht nicht nach, so ist er schriftlich aufzufordern, binnen einer Nachfrist von einer Woche ab Zustellung der Aufforderung seine Versetzung in den Ruhestand zum frühstmöglichen Wirksamkeitstermin (§ 89a) zu beantragen.
 (3) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter der Bundesminister für Justiz zu erlassen.
 
 ## § 92
@@ -1307,7 +1259,7 @@ Altersgrenze; Übertritt in den dauernden Ruhestand.
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den dauernden Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12105245","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 100","id":"NOR12116651","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Auflösung des Dienstverhältnisses
 § 100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -1318,13 +1270,13 @@ Auflösung des Dienstverhältnisses
 - 5. Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates.
 (2) Den Austritt aus dem Dienstverhältnis kann der Richter nur schriftlich erklären. Die Erklärung wird frühestens mit Ablauf des auf die Einbringung nächstfolgenden Kalendermonates, ansonsten mit Ablauf des in der Erklärung angegebenen Kalendermonates wirksam.
 (3) Die Austrittserklärung kann vom Richter bis spätestens einen Monat vor ihrem Wirksamkeitsbeginn widerrufen werden. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im ,Amtsblatt zur Wiener Zeitung' zur Besetzung ausgeschrieben worden ist.
-(4) Die Bestimmungen über den Austritt sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
+(4) Abs. 1 Z 1, 5 und 6, und die Abs. 2 und 3 sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
 - 1. Disziplinarstrafe nach § 159 lit. c,
 - 2. Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe. Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge der Verurteilung bedingt nachgesehen wird, es sei denn, daß die Nachsicht widerrufen wird.
 (5) Durch die Auflösung des Dienstverhältnisses erlöschen, soweit gesetzlich nicht anderes bestimmt ist, alle aus dem Dienstverhältnis sich ergebenden Anwartschaften, Rechte und Befugnisse des Richters und seiner Angehörigen. Ansprüche des Richters, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses beziehen, bleiben unberührt.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12094662","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+<!-- {"label":"§ 101","id":"NOR12116612","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 2. TEIL.
 Disziplinarrecht.
@@ -1334,6 +1286,9 @@ Verhängung von Disziplinar- und Ordnungsstrafen.
 § 101. (1) Über den Richter, der seine Standes- oder Amtspflichten verletzt, ist eine Disziplinarstrafe zu verhängen, wenn die Pflichtverletzung mit Rücksicht auf die Art oder Schwere der Verfehlung, auf die Wiederholung oder auf andere erschwerende Umstände ein Dienstvergehen darstellt. Liegt kein Dienstvergehen, aber doch eine als Ordnungswidrigkeit zu ahndende Pflichtverletzung vor, ist eine Ordnungsstrafe zu verhängen.
 (2) Bei Bestimmung der Disziplinar- oder Ordnungsstrafe ist im einzelnen Fall auf die Schwere des Dienstvergehens oder der Ordnungswidrigkeit und die daraus entstandenen Nachteile sowie auf den Grad des Verschuldens und das gesamte bisherige Verhalten des Richters Bedacht zu nehmen.
 (3) Vom Ausspruch über die Verhängung einer Disziplinarstrafe kann abgesehen werden, wenn dies ohne Verletzung dienstlicher Interessen möglich ist und nach den Umständen des Falles und nach der Persönlichkeit des Richters angenommen werden kann, daß ein Schuldspruch allein genügen wird, den Richter von weiteren Verfehlungen abzuhalten. Wird der Richter eines vor Ablauf von drei Jahren ab Rechtskraft dieses Erkenntnisses begangenen weiteren Dienstvergehens für schuldig erkannt, so ist bei der Bemessung der Strafe der früher gefällte Schuldspruch zu berücksichtigen, sofern das Dienstvergehen auf der gleichen schädigenden Neigung beruht.
+(4) Einer Pflichtverletzung nach Abs. 1 sind gleichzuhalten
+- 1. eine in einem früheren öffentlich-rechtlichen Dienst- oder Ausbildungsverhältnis begangene Pflichtverletzung und
+- 2. die wissentliche Täuschung über die Erfüllung unmittelbarer oder mittelbarer gesetzlicher Voraussetzungen für das Richteramt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12094663","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
@@ -1385,18 +1340,18 @@ Dauer der Minderung der Bezüge.
 (2) Tritt der Richter vor Ende der Strafdauer in den Ruhestand, so vermindert sich der Ruhegenuß für den Rest der Strafdauer in dem durch das Erkenntnis festgesetzten Ausmaß.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12094668","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 107","id":"NOR12116613","since":"1999-01-01"} -->
 
 Ausschluß von der Ernennung in eine höhere Gehaltsgruppe
 § 107. Wurde auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge erkannt, so kann der Richter vor Ablauf der Ausschließung oder der Minderung in eine höhere Gehaltsgruppe nicht ernannt werden.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12105246","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 108","id":"NOR12116614","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Dauer der Versetzung in den Ruhestand mit gemindertem Ruhegenuß.
 Ausmaß der Minderung.
 § 108. (1) Die Versetzung in den Ruhestand mit gemindertem Ruhegenuß ist entweder für eine bestimmte Zeit oder für dauernd auszusprechen; die Minderung des Ruhegenusses (der Abfertigung) ist mit höchstens 25 v.H. festzusetzen.
-(2) Nach Ablauf der im Erkenntnis bestimmten Zeit ist der strafweise in den zeitlichen Ruhestand versetzte Richter so zu behandeln, als wäre er zur Zeit der Rechtskraft des Erkenntnisses auf Grund des § 84 Abs. 1 Z 1 oder 2 in den zeitlichen Ruhestand versetzt worden.
+(2) Nach Ablauf der im Erkenntnis bestimmten Zeit ist der strafweise in den zeitlichen Ruhestand versetzte Richter so zu behandeln, als wäre er zur Zeit der Rechtskraft des Erkenntnisses auf Grund des § 83 Abs. 1 Z 1 oder 2 in den zeitlichen Ruhestand versetzt worden.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12094670","since":"1962-05-01"} -->
@@ -1411,14 +1366,17 @@ Recht zur Verhängung von Disziplinarstrafen.
 § 110. Disziplinarstrafen können nur vom Disziplinargericht nach vorangegangener mündlicher Verhandlung durch Erkenntnis verhängt werden.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12094672","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 111","id":"NOR12116615","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 II. ABSCHNITT.
 Disziplinargericht und Parteien.
 Disziplinargericht
 § 111. Als Disziplinargericht ist zuständig:
-- 1. das Oberlandesgericht für alle in seinem Sprengel ernannten Richteramtsanwärter und Richter mit Ausnahme der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und der beim Oberlandesgericht ernannten Richter;
-- 2. der Oberste Gerichtshof für alle übrigen Richter.
+- 1. das Oberlandesgericht Wien für alle im Sprengel des Oberlandesgerichtes Graz ernannten Richteramtsanwärter und Richter mit Ausnahme des Präsidenten und des Vizepräsidenten des Oberlandesgerichtes,
+- 2. das Oberlandesgericht Graz für alle im Sprengel des Oberlandesgerichtes Wien ernannten Richteramtsanwärter und Richter mit Ausnahme des Präsidenten und des Vizepräsidenten des Oberlandesgerichtes,
+- 3. das Oberlandesgericht Linz für alle im Sprengel des Oberlandesgerichtes Innsbruck ernannten Richteramtsanwärter und Richter mit Ausnahme des Präsidenten und des Vizepräsidenten des Oberlandesgerichtes,
+- 4. das Oberlandesgericht Innsbruck für alle im Sprengel des Oberlandesgerichtes Linz ernannten Richteramtsanwärter und Richter mit Ausnahme des Präsidenten und des Vizepräsidenten des Oberlandesgerichtes,
+- 5. der Oberste Gerichtshof für die Richter des Obersten Gerichtshofes und für die Präsidenten und Vizepräsidenten der Oberlandesgerichte.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12094673","since":"1962-05-01"} -->
@@ -1437,18 +1395,18 @@ Schriftführer.
 (2) Der Schriftführer ist vom Präsidenten des Oberlandesgerichtes (Präsidenten des Obersten Gerichtshofes) auf Antrag des Vorsitzenden des Disziplinarsenates aus der Zahl der ihm unterstellten Richteramtsanwärter oder Richter zu bestimmen.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12094675","since":"1962-05-01"} -->
+<!-- {"label":"§ 114","id":"NOR12116616","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Abstimmung.
-§ 114. (1) Der Disziplinarsenat hat seine Beschlüsse mit absoluter Stimmenmehrheit zu fassen. Der Berichterstatter hat zuerst, der Vorsitzende zuletzt abzustimmen. Außerdem haben die dem Dienstrang nach älteren Richter vor den jüngeren abzustimmen.
+§ 114. (1) Der Disziplinarsenat hat seine Beschlüsse mit absoluter Stimmenmehrheit zu fassen. Der Berichterstatter hat zuerst, der Vorsitzende zuletzt abzustimmen. Die anderen Mitglieder haben nach dem Lebensalter abzustimmen und zwar die älteren vor den jüngeren.
 (2) Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich wenigstens vier Mitglieder des Senates dafür aussprechen.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12094676","since":"1962-05-01"} -->
+<!-- {"label":"§ 115","id":"NOR12116617","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Ausschließung und Ablehnung von Gerichtspersonen.
 § 115. (1) Von der Mitwirkung im Disziplinarverfahren als Richter ist ausgeschlossen, wer selbst Beschuldigter in einem Disziplinarverfahren ist oder eine Disziplinarstrafe noch zu verbüßen hat.
-(2) Im übrigen sind auf die Ausschließung und Ablehnung von Mitgliedern des Disziplinarsenates, des Untersuchungskommissärs und des Schriftführers die Vorschriften der Strafprozeßordnung anzuwenden. Der Beschuldigte hat darüber hinaus das Recht, zwei Mitglieder des Disziplinarsenates auch ohne Angabe von Gründen abzulehnen. Ist bei einem Disziplinarsenat selbst nach Eintritt der Ersatzmitglieder infolge Ausschließung oder Ablehnung die erforderliche Anzahl von Mitgliedern nicht mehr vorhanden, so haben die übrigen Richter des Disziplinargerichtes in der Reihenfolge ihres Dienstranges in den Disziplinarsenat einzutreten.
+(2) Im übrigen sind auf die Ausschließung und Ablehnung von Mitgliedern des Disziplinarsenates, des Untersuchungskommissärs und des Schriftführers die Vorschriften der Strafprozeßordnung anzuwenden. Der Beschuldigte hat darüber hinaus das Recht, zwei Mitglieder des Disziplinarsenates auch ohne Angabe von Gründen abzulehnen. Ist bei einem Disziplinarsenat selbst nach Eintritt der Ersatzmitglieder infolge Ausschließung oder Ablehnung die erforderliche Anzahl von Mitgliedern nicht mehr vorhanden, so haben die übrigen Richter des Disziplinargerichtes in der Reihenfolge ihres Lebensalters in den Disziplinarsenat einzutreten.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12094677","since":"1962-05-01"} -->
@@ -1477,10 +1435,10 @@ Ausschließung des Disziplinaranwaltes.
 § 119. Als Disziplinaranwalt ist ausgeschlossen, wer selbst Beschuldigter in einem Disziplinarverfahren ist oder eine Disziplinarstrafe noch zu verbüßen hat. Im übrigen sind auf die Ausschließung des Disziplinaranwaltes die Vorschriften der Strafprozeßordnung sinngemäß anzuwenden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12094681","since":"1962-05-01"} -->
+<!-- {"label":"§ 120","id":"NOR12116618","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Verteidigung.
-§ 120. (1) Der Beschuldigte kann einen Richter oder eine in die Verteidigerliste eingetragene Person als Verteidiger beiziehen.
+§ 120. (1) Der Beschuldigte kann einen Richter des Dienst- oder Ruhestandes oder eine in die Verteidigerliste eingetragene Person als Verteidiger beiziehen.
 (2) Für die mündliche Verhandlung kann er auch um Bestellung eines Verteidigers durch den Vorsitzenden des Disziplinarsenates ansuchen. In diesem Falle ist als Verteidiger ein Richter zu bestellen.
 (3) Ein Richter ist mit Ausnahme des im vorhergehenden Absatz erwähnten Falles zur Übernahme einer Verteidigung nicht verpflichtet. Er darf eine Belohnung weder ausbedingen noch annehmen und hat gegenüber dem Beschuldigten nur Anspruch auf Vergütung des im Interesse der Verteidigung notwendig oder zweckmäßig gemachten Aufwandes.
 (4) Der Verteidiger ist zur Verschwiegenheit über alle ihm in seiner Eigenschaft als Verteidiger zukommenden vertraulichen Mitteilungen verpflichtet.
@@ -1519,7 +1477,7 @@ Rechtsmittel gegen die Ablehnung der Disziplinaruntersuchung.
 § 124. Gegen den Beschluß des Oberlandesgerichtes, durch den die Einleitung der Disziplinaruntersuchung ohne Zustimmung des Disziplinaranwaltes abgelehnt wird, kann der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12094686","since":"1962-05-01"} -->
+<!-- {"label":"§ 125","id":"NOR12117538","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Untersuchungskommissär.
 § 125. (1) Ist die Einleitung der Disziplinaruntersuchung beschlossen worden, so hat der Vorsitzende des Disziplinarsenates die Akten dem Untersuchungskommissär zuzuleiten.
@@ -1651,10 +1609,10 @@ Mitteilung des Erkenntnisses.
 § 142. Das Erkenntnis ist nach Eintritt der Rechtskraft dem Präsidenten des Oberlandesgerichtes (Präsidenten des Obersten Gerichtshofes) zum Zwecke der erforderlichen Veranlassung mitzuteilen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR12094704","since":"1962-05-01"} -->
+<!-- {"label":"§ 143","id":"NOR12116619","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Einstellung des Disziplinarverfahrens.
-§ 143. Das Disziplinarverfahren ist einzustellen, wenn vor Rechtskraft des Erkenntnisses der Beschuldigte stirbt oder ihm der Austritt aus dem Dienstverhältnis bewilligt wird.
+**Einstellung des Disziplinarverfahrens**
+§ 143. Das Disziplinarverfahren ist einzustellen, wenn der Beschuldigte vor Rechtskraft des Erkenntnisses stirbt oder aus dem Dienstverhältnis austritt.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR12094705","since":"1962-05-01"} -->
@@ -1824,11 +1782,11 @@ Fristen.
 (2) Die Fristen beginnen mit dem der Zustellung folgenden Tag. Der Beginn oder Lauf einer Frist wird durch Sonntage und Feiertage nicht gehemmt. Fällt das Ende einer Frist auf einen Samstag, einen Sonntag, einen Feiertag oder den Karfreitag, so endet die Frist mit dem nächsten Werktag. Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12106096","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 166","id":"NOR12116620","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 3. TEIL.
 Übergangs- und Schlußvorschriften.
-§ 166. Einen Antrag nach § 76a Abs. 1 kann der Richter hinsichtlich eines Kindes, das vor dem 1. Juli 1992 geboren ist, bis zum 1. September 1992 auch ohne Einhaltung der im § 76a Abs. 4 festgelegten Frist stellen.
+§ 166. Auf Disziplinarverfahren, die vor dem 1. Jänner 1999 eingeleitet worden sind, ist bis zu deren erstinstanzlichem Abschluß § 111 in der bis zum Ablauf des 31. Dezember 1998 geltenden Fassung anzuwenden.
 
 ## § 166a
 <!-- {"label":"§ 166a","id":"NOR12111936","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
@@ -1842,32 +1800,50 @@ Karenzurlaub
 § 166b. Auf Karenzurlaube, die gemäß § 75 in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 75 in dieser Fassung weiterhin anzuwenden.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12107834","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 167","id":"NOR12116621","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-§ 167. (1) Die nach diesem Bundesgesetz dem Außensenat des Oberlandesgerichtes und dem Außensenat des Obersten Gerichtshofes übertragenen Aufgaben haben bis einschließlich 31. Dezember 1995 der Personalsenat des Oberlandesgerichtes bzw. der Personalsenat des Obersten Gerichtshofes wahrzunehmen.
-(2) Die Personalsenate sind mit 1. Jänner 1996 auch bei jenen Gerichtshöfen neu zu bilden, bei denen die Funktionsperiode des Personalsenates mit Ablauf des 31. Dezember 1995 noch nicht ablaufen würde.
-(3) Sprengelrichter dürfen frühestens mit Wirksamkeit vom 1. Juli 1996 ernannt werden.
+**Überleitung der Richter der Gehaltsgruppen I bis III in die Gehaltsgruppen R 1a bis R 3**
+§ 167. (1) Ein Richter des Dienststandes, der einer der Gehaltsgruppen I bis III angehört, kann durch eine schriftliche Erklärung nach Maßgabe der im § 65 festgelegten Zuordnung seiner Planstelle seine Überleitung in die Gehaltsgruppen R 1a bis R 3 bewirken. Eine solche Erklärung ist rechtsunwirksam, wenn ihr der Richter eine Bedingung beifügt.
+(2) Wird die Erklärung bis zum Ablauf des Jahres 1999 abgegeben, wird die Überleitung mit 1. Jänner 1999 oder mit dem in der Erklärung angegebenen Monatsersten des Jahres 1999 wirksam. Wird die Erklärung erst nach dem Jahr 1999 abgegeben, wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
+(3) Die Gehaltsstufe und der Vorrückungstermin eines nach Abs. 1 in die Gehaltsgruppe R 1a bis R 3 übergeleiteten Richters bestimmen sich nach der Zeit, die für die Vorrückung des Richters nach § 66 maßgebend gewesen wäre. Eine (allfällige) Dienstzulage steht dem übergeleiteten Richter nur nach Maßgabe des § 68 und eine (allfällige) Ergänzungszulage nur nach Maßgabe des § 66 Abs. 12 zu. Die Aufwandsentschädigung des übergeleiteten Richters bestimmt sich nach § 68c.
+(4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR12094729","since":"1962-05-01"} -->
+<!-- {"label":"§ 168","id":"NOR12116668","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
 § 168. (Anm.: Gegenstandslos)
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR12094730","since":"1962-05-01"} -->
+<!-- {"label":"§ 169","id":"NOR12117539","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 169. Personelle Maßnahmen, die im Hinblick auf dieses Bundesgesetz erforderlich sind, können sogleich nach seiner Kundmachung getroffen werden. Sie werden frühestens zugleich mit diesem Bundesgesetz wirksam.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR12094731","since":"1962-05-01"} -->
+<!-- {"label":"§ 170","id":"NOR12116671","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
 § 170. (Anm.: Gegenstandslos)
 
-## § 171
-<!-- {"label":"§ 171","id":"NOR12107446","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+## § 170a
+<!-- {"label":"§ 170a","id":"NOR12116627","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-§ 171. (1) Bei Richtern, die vor dem 1. Juli 1990 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 2 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
-(2) Bei Richtern, die vor dem 1. Juli 1991 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 3 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrunde zu legen.
+**Aufwandsentschädigung der Richter der Gehaltsgruppen I bis III**
+§ 170a. Den Richtern der Gehaltsgruppen I bis III gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I:
+| Hundertsatz |
+| 1. Richter der Gehaltsstufen 1 bis 3 | 1,37 |
+| 2. Richter der Gehaltsstufen 4 bis 6 | 1,64 |
+| 3. alle übrigen Richter der Gehaltsgruppen I bis III | 2,50. |
+
+## § 170b
+<!-- {"label":"§ 170b","id":"NOR12116628","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+
+**Ernennung eines Staatsanwaltes der Gehaltsgruppen I bis III zum Richter**
+§ 170b. Wird ein Staatsanwalt der Gehaltsgruppen I bis III zum Richter ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 66 Abs. 1 letzter Satz oder § 168 Abs. 6 anderes ergibt.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12116629","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+
+§ 171. (1) Bei Richtern, die vor dem 1. Juli 1990 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrunde zu legen.
+(2) Bei Richtern, die vor dem 1. Juli 1991 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrunde zu legen.
 (3) Bei Richtern, die vor dem 1. Jänner 1993 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 4 in der Fassung des Art. VII Z 7 des Bundesgesetzes BGBl. Nr. 518/1993 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
 (4) Bei Richtern, die vor dem 1. Juli 1993 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 4 in der Fassung des Art. VII Z 8 des Bundesgesetzes BGBl. Nr. 518/1993 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
 (5) Die Abs. 1 bis 4 gelten für Hinterbliebene nach solchen Richtern für die Bemessung des Versorgungsgenusses.
@@ -1878,9 +1854,9 @@ Karenzurlaub
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12114742","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 173","id":"NOR12116652","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-§ 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
+§ 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
 - 1. Das Kaiserliche Patent vom 3. Mai 1853, RGBl. Nr. 81 (Gerichtsinstruktion), soweit es durch das Gerichtsorganisationsgesetz 1945, StGBl. Nr. 47, wieder in Kraft gesetzt worden ist, ausgenommen § 70 zweiter Satz.
 - 2. Das Gesetz vom 21. Mai 1868, RGBl. Nr. 46, betreffend die Disziplinarbehandlung der Richter und die unfreiwillige Versetzung derselben auf eine andere Stelle oder in den Ruhestand.
@@ -1936,25 +1912,25 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 - 2. § 89a samt Überschrift mit 1. September 1998.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
+<!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-§ 174. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit den beteiligten Bundesministerien betraut.
+§ 174. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12094550","since":"1962-05-01"} -->
+<!-- {"label":"Art. 1","id":"NOR12116579","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 ARTIKEL I.
 Anwendungsbereich.
-Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
+(1) Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
+(2) Auf die Richter des Verwaltungsgerichtshofes sind die in § 7 des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, angeführten Bestimmungen des Richterdienstgesetzes mit der Maßgabe anzuwenden, daß in den §§ 65, 66 und 168 die Worte „des Obersten Gerichtshofes'' durch die Worte „des Verwaltungsgerichtshofes'' ersetzt werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161534","since":"1990-06-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12116580","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-**Artikel II**
-**(Anm.:aus BGBl. Nr. 259/1990, zu §§ 63, 63a, 66, 146, 150, BGBl. Nr. 305/1961)**
-(1) Dieses Bundesgesetz tritt mit 1. Juni 1990 in Kraft.
-(2) Bestehende Eintragungen von Richtern in die von den Präsidenten der Gerichtshöfe I. Instanz zu führenden Sachverständigenlisten sind zu löschen.
-(3) Übt der Richter im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Nebentätigkeit aus, so hat er um die Zustimmung der Dienstbehörde binnen drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes anzusuchen.
+ARTIKEL II.
+Richter.
+Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung
+der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12107785","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -1966,13 +1942,13 @@ Richteramtsanwärter.
 (3) Ein Richteramtsanwärter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12107786","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"Art. 4","id":"NOR12116581","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Artikel IV
-Gleichbehandlung
+**ArtikelIV**
+**Gleichbehandlung**
 (1) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
-(2) Im Anwendungsbereich dieses Bundesgesetzes ist - unbeschadet von Sonderregelungen zur Gleichbehandlung in diesem Bundesgesetz - das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, auch bei der Erstattung von Besetzungsvorschlägen anzuwenden.
-(3) Soweit das Bundes-Gleichbehandlungsgesetz auf Verwendungsgruppen abstellt, bilden Richter und Richteramtsanwärter je eine Verwendungsgruppe. Funktionen im Sinne des Bundes-Gleichbehandlungsgesetzes sind die Planstellen der Präsidenten und Vizepräsidenten der Gerichtshöfe, der Richter der Gehaltsgruppen II und III sowie der Vorsteher der Bezirksgerichte.
+(2) Im Anwendungsbereich dieses Bundesgesetzes ist - unbeschadet von Sonderregelungen zur Gleichbehandlung in diesem Bundesgesetz - das Bundes-Gleichbehandlungsgesetz, BGBl. Nr.100/1993, auch bei der Erstattung von Besetzungsvorschlägen anzuwenden.
+(3) Soweit das Bundes-Gleichbehandlungsgesetz auf Verwendungsgruppen abstellt, bilden Richter und Richteramtsanwärter je eine Verwendungsgruppe. Funktionen im Sinne des Bundes-Gleichbehandlungsgesetzes sind die Planstellen der Präsidenten und Vizepräsidenten der Gerichtshöfe, der Richter der Gehaltsgruppen R 2, R 3, II und III sowie der Vorsteher der Bezirksgerichte.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12107787","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -1992,15 +1968,11 @@ Soweit eine derartige Verarbeitung nicht als Standardverarbeitung im Sinne des �
 (3) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von Abs. 1 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161491","since":"1988-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12116582","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-**Artikel VII**
-**(Anm.: aus BGBl. Nr. 230/1988, zu §§ 66 und 68a, BGBl. Nr. 305/1961)**
-(1) Umfaßt bei einem Richter oder bei einem Staatsanwalt, der in der Zeit vom 1. Juli 1979 bis einschließlich 31. Dezember 1987 aus dem Dienststand ausgeschieden ist, der der Ermittlung seines Ruhegenusses bzw. des Versorgungsgenusses seiner Hinterbliebenen zugrunde liegende ruhegenußfähige Monatsbezug eine Dienstzulage, so tritt an die Stelle der Dienstzulage die Ergänzungszulage nach § 66 Abs. 14 des Richterdienstgesetzes bzw. nach § 42 Abs. 5 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes.
-(2) Umfaßt bei einem Richter oder bei einem Staatsanwalt, der vor dem 1. Jänner 1988 aus dem Dienststand ausgeschieden ist, der der Ermittlung seines Ruhegenusses bzw. des Versorgungsgenusses seiner Hinterbliebenen zugrunde liegende ruhegenußfähige Monatsbezug eine Verwendungszulage nach § 68a des Richterdienstgesetzes oder nach § 45 des Gehaltsgesetzes 1956, jeweils in der Fassung vor diesem Bundesgesetz bzw. nach Art. II Abs. 6 der 7. Pensionsgesetz-Novelle, BGBl. Nr. 558/1980, so ist diese Verwendungszulage auch ab dem 1. Jänner 1988 der Ermittlung des Ruhegenusses bzw. Versorgungsgenusses zugrunde zu legen.
-(3) Die Verwendungszulage nach Abs. 2 erhöht sich jeweils um den Hundertsatz, um den sich das Gehalt der Gehaltsstufe 1 der Gehaltsgruppe I der Richter erhöht.
-(4) Nebengebühren, die auf Grund der im Art. VIII Abs. 2 dieses Bundesgesetzes angeführten Verordnungen (Anm.: Das sind die Verordnung, BGBl. Nr. 240/1979, über die Pauschalierung der Überstundenvergütungen für Richteramtsanwärter und Richter sowie die Verordnung, BGBl. Nr. 241/1979, über die Pauschalierung der Überstundenvergütungen für Staatsanwälte) für Zeiträume nach dem 31. Dezember 1987 ausbezahlt worden sind, sind auf die nach § 68a des Richterdienstgesetzes bzw. nach § 44 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, gebührenden Dienstzulagen anzurechnen.
-(5) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz in der Fassung vor diesem Bundesgesetz, die für Zeiträume vor dem 1. Jänner 1988 erworben worden sind, bleiben unberührt.
+Artikel VII
+Mitwirkung bei Ernennungen
+Bei der Besetzung von Planstellen ist § 3 Abs. 6 und 7 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sinngemäß anzuwenden.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161137","since":"1979-07-01"} -->
