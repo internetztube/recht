@@ -19,9 +19,9 @@ Artikel I
 Auf Grund des § 3 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr. 140/1974, wird verordnet:
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40005409","since":"2000-01-01","amended_by":"BGBl. II Nr. 82/2000"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40054476","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
-§ 1. Für die nachstehend angeführten Lehrgänge zur Ausbildung von Leibeserziehern und Sportlehrern werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen.
+§ 1. Für die nachstehend angeführten Lehrgänge zur Ausbildung von Leibeserziehern und Sportlehrern werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1)
 - 2. Lehrgang zur Ausbildung von Leibeserziehern an Schulen (Anlage A.2)
 - 3. Lehrgang zur Ausbildung von Tennislehrern (Anlage A.3)
@@ -40,28 +40,36 @@ Auf Grund des § 3 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserz
 - 16. Lehrgang zur Ausbildung von Trainern für Sportschießen/Pistole (Anlage B.7)
 - 17. Lehrgang zur Ausbildung von Trainern für Allgemeine Körperausbildung (Anlage B.8)
 - 18. Lehrgang zur Ausbildung von Lehrwarten (Anlage C.1)
-- 19. Lehrgang zur Ausbildung von Skitourenwarten (Anlage C.2)
-- 20. Lehrgang zur Ausbildung von Skilehrwarten (Anlage C.3)
-- 21. Lehrgang zur Ausbildung von Lehrwarten für Skilanglauf und Skiwandern (Anlage C.4)
-- 22. Lehrgang zur Ausbildung von Lehrwarten für Kinderskilauf und Jugendskirennlauf (Anlage C.5)
-- 23. Lehrgang zur Ausbildung von Lehrwarten für Hochalpin (Anlage C.6)
-- 24. Lehrgang zur Ausbildung von Lehrwarten für Alpin (Anlage C.7)
-- 25. Lehrgang zur Ausbildung von Lehrwarten für Wandern (Anlage C.8)
-- 26. Lehrgang zur Ausbildung von Lehrwarten für Sportschießen/Gewehr (Anlage C.9)
-- 27. Lehrgang zur Ausbildung von Lehrwarten für Sportschießen/Pistole (Anlage C.10)
-- 28. Lehrgang zur Ausbildung von Lehrwarten für Hockey, Kunstschwimmen, Rudern, Sportkegeln, Kinderturnen und Bogenschießen (Anlage C.11)
-- 29. Lehrgang zur Ausbildung von Lehrwarten für die Sportausübung von Amputierten, Blinden, Rollstuhlfahrern, Spastikern oder geistig Behinderten (Anlage C.12)
-- 30. Lehrgang zur Ausbildung von Reitinstruktoren (Anlage C.13)
-- 31. Lehrgang zur Ausbildung von Voltigierinstruktoren (Anlage C.14)
-- 32. Lehrgang zur Ausbildung von Instruktoren für Gespannfahren (Anlage C.15)
-- 33. Lehrgang zur Ausbildung von Lehrwarten Fit/Jugend (Anlage C.16)
-- 34. Lehrgang zur Ausbildung von Lehrwarten Fit/Erwachsene (Anlage C.17)
-- 35. Lehrgang zur Ausbildung von Lehrwarten Fit/Senioren (Anlage C.18)
-- 36. Lehrgang zur Ausbildung von Lehrwarten Fit/allgemein (Anlage C.19)
-- 37. Lehrgang zur Ausbildung von Fußballinstruktoren (Anlage C.20)
-- 38. Lehrgang zur Ausbildung von Instruktoren für Snowboarden (Anlage C.21)
-- 39. Lehrgang zur Ausbildung von Sportjugendleitern (Anlage D.1)
-- 40. Lehrgang zur Ausbildung von Sportbadewarten (Anlage D.2)
+- 19. Lehrgang zur Ausbildung von Instruktoren für Skitouren (Anlage C.2.1)
+- 20. Lehrgang zur Ausbildung von Instruktoren für Skihochtouren (Anlage C.2.2)
+- 21. Lehrgang zur Ausbildung von Instruktoren für Snowboardtouren (Anlage C.2.3)
+- 22. Lehrgang zur Ausbildung von Skiinstruktoren (Anlage C.3)
+- 23. Lehrgang zur Ausbildung von Lehrwarten für Skilanglauf und Skiwandern (Anlage C.4)
+- 24. Lehrgang zur Ausbildung von Lehrwarten für Kinderskilauf und Jugendskirennlauf (Anlage C.5)
+- 25. Lehrgang zur Ausbildung von Instruktoren für Hochtouren (Anlage C.6)
+- 26. Lehrgang zur Ausbildung von Instruktoren für Klettern alpin (Anlage C.7)
+- 27. Lehrgang zur Ausbildung von Instruktoren für Wandern (Anlage C.8.1)
+- 28. Lehrgang zur Ausbildung von Instruktoren für Winterwandern (Anlage C.8.2)
+- 29. Lehrgang zur Ausbildung von Lehrwarten für Sportschießen/Gewehr (Anlage C.9)
+- 30. Lehrgang zur Ausbildung von Lehrwarten für Sportschießen/Pistole (Anlage C.10)
+- 31. Lehrgang zur Ausbildung von Lehrwarten für Hockey, Kunstschwimmen, Rudern, Sportkegeln, Kinderturnen und Bogenschießen (Anlage C.11)
+- 32. Lehrgang zur Ausbildung von Lehrwarten für die Sportausübung von Amputierten, Blinden, Rollstuhlfahrern, Spastikern oder geistig Behinderten (Anlage C.12)
+- 33. Lehrgang zur Ausbildung von Reitinstruktoren (Anlage C.13)
+- 34. Lehrgang zur Ausbildung von Voltigierinstruktoren (Anlage C.14)
+- 35. Lehrgang zur Ausbildung von Instruktoren für Gespannfahren (Anlage C.15)
+- 36. Lehrgang zur Ausbildung von Lehrwarten Fit/Jugend (Anlage C.16)
+- 37. Lehrgang zur Ausbildung von Lehrwarten Fit/Erwachsene (Anlage C.17)
+- 38. Lehrgang zur Ausbildung von Lehrwarten Fit/Senioren (Anlage C.18)
+- 39. Lehrgang zur Ausbildung von Lehrwarten Fit/allgemein (Anlage C.19)
+- 40. Lehrgang zur Ausbildung von Fußballinstruktoren (Anlage C.20)
+- 41. Lehrgang zur Ausbildung von Instruktoren für Snowboarden (Anlage C.21)
+- 42. Lehrgang zur Ausbildung von Tennisinstruktoren (Anlage C.22)
+- 43. Lehrgang zur Ausbildung von Instruktoren für Sportklettern/Breitensport (Anlage C.23)
+- 44. Lehrgang zur Ausbildung von Instruktoren für Sportklettern/Leistungssport (Anlage C.24)
+- 45. Lehrgang zur Ausbildung von Instruktoren für Mountainbike (Anlage C.25)
+- 46. Lehrgang zur Ausbildung von Instruktoren für Kinder- und Jugendfußball (Anlage C.26)
+- 47. Lehrgang zur Ausbildung von Sportjugendleitern (Anlage D.1)
+- 48. Lehrgang zur Ausbildung von Sportbadewarten (Anlage D.2)”
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR40054477","since":"2004-07-16","amended_by":"BGBl. II Nr. 286/2004"} -->
@@ -680,730 +688,496 @@ Behandlung der im Gegenstand „Methodik der Leibesübungen an Schulen'' angefü
 Exemplarische Behandlung von methodischen Einzelfragen, soweit sie für die schulischen Leibesübungen relevant sind.
 
 ## Anl. 1/3
-<!-- {"label":"Anl. 1/3","id":"NOR12124250","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 1/3","id":"NOR40054478","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage A.3
-------------
-TENNISLEHRERAUSBILDUNG
+**TENNISLEHRERAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Tennislehrern hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Tennislehrers vertraut zu machen.
+Der Lehrgang zur Ausbildung von Tennislehrern hat in einem zweisemestrigen Bildungsgang unter Bezugnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Tennislehrers vertraut zu machen.
 Tennislehrer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, sowohl den planmäßigen Aufbau der Grundschule im Tennisunterricht zu gestalten als auch die Betreuung und Unterweisung von Fortgeschrittenen und Leistungssportlern im Tennis durchzuführen.
 II. STUNDENTAFEL
-(Gesamtstunden und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß bei einem Unterricht während des
-gesamten Semesters, daneben in Klammern das gesamte Stundenausmaß im
-Falle der Einbeziehung von Formen des Fernunterrichtes angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß bei Wochen- ausmaß bei
-stunden Einbe- stunden Einbe-
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände. Die Aufteilung der Stunden innerhalb der
+einzelnen Semester erfolgt durch den Schulleiter.)
+____________________________________________________________________
+1. Semester 2. Semester Summe
+____________________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion ........... 1,0 (5,0) - -
-2. Deutsch ............ - - 1,0 (5,0)
-3. Lebende Fremdsprache 2,0 (10,0) 1,0 (5,0)
-4. Politische Bildung
-und
-Organisationslehre . 0,5 (2,5) - -
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ............ - - - -
-6. Geschichte des
-Sports ............. 0,5 (2,5) - -
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitserziehung) 2,0 (10,0) 1,5 (7,5)
-8. Erste Hilfe ........ - - 1,5 (7,5)
-9. Sportpsychologie und
-Lebenskunde ........ 1,5 (7,5) - -
-10. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ...... - - 1,0 (5,0)
-11. Allgemeine Diadaktik
-(Anm.: richtig:
-Didaktik)
-und Methodik ....... 3,0 (15,0) - -
-12. Allgemeine
-Bewegungslehre ..... 2,0 (10,0) - -
-13. Allgemeine
-Trainingslehre ..... - - 2,0 (10,0)
-14. Spezielle Methodik
-und Didaktik ....... 2,0 (10,0) 1,0 (5,0)
-15. Spezielle
-Bewegungslehre ..... 1,5 (7,5) 1,5 (7,5)
-16. spezielle
-Trainingslehre ..... - - 1,5 (7,5)
-17. Übungsstätten und
-Gerätekunde ........ - - 1,0 (5,0)
-18. Regelkunde und
-Wettspielordnung ... - - - -
+1. Religion ................... 5 - 5
+2. Deutsch .................... - 2,5 2,5
+3. Lebende Fremdsprache ....... 5 - 5
+4. Betriebskunde und
+Kaufmännisches Rechnen ..... - 5 5
+5. Sportbiologie (Funktionelle
+Anatomie, Physiologie und
+Gesundheitserziehung) ...... 7,5 - 7,5
+6. Erste Hilfe ................ - 5 5
+7. Sportpsychologie und
+Lebenskunde ................ - 5 5
+8. Allgemeine Pädagogik,
+Didaktik und Methodik ...... 2,5 - 2,5
+9. Spezielle Methodik und
+Didaktik ................... 12,5 - 12,5
+10. Allgemeine Bewegungslehre
+und Biomechanik ............ 2,5 - 2,5
+11. Spezielle Bewegungslehre und
+Biomechanik ................ 7,5 7,5 15
+12. Allgemeine Trainingslehre .. 7,5 - 7,5
+13. Spezielle Trainingslehre ... 7,5 15 22,5
+14. Seminar für Fachfragen ..... 5 5 10
+15. Spezielle Organisationslehre 7,5 - 7,5
+16. Wettkampfbestimmungen und
+Regelkunde ................. - 2,5 2,5
+____________________________________________________________________
+70 47,5 117,5
 II. Praxis
-19. Allgemeine
-praktisch-methodische
-Übungen ............ - - 2,0 (10,0)
-20. Spezielle praktische
-Übungen ............ 1,0 (5,0) 1,0 (5,0)
-21. Spezielle
-praktisch-methodische
-Übungen ............ 5,0 (25,0) 5,0 (25,5)
-22. Massage *1)......... - - - -
----------------------------------------------
-22,0 (110,0) 21,0 (105,0)
-=============================================
----------------------------------------------------------------------
-3. Semester
-(Gesamtausmaß
-Wochen- bei Einbeziehung Summe
-stunden des
-Fernunter-
-richtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-I. Theorie
-1. Religion ........... - - 1,0 (5,0)
-2. Deutsch ............ - - 1,0 (5,0)
-3. Lebende Fremdsprache - - 3,0 (15,0)
-4. Politische Bildung
-und Organisationslehre - - 0,5 (2,5)
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ............ 2,0 (10,0) 2,0 (10,0)
-6. Geschichte des Sports - - 0,5 (2,5)
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitserziehung) - - 3,5 (17,5)
-8. Erste Hilfe ........ - - 1,5 (7,5)
-9. Sportpsychologie und
-Lebenskunde ........ 1,5 (7,5) 3,0 (15,0)
-10. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ...... - - 1,0 (5,0)
-11. Allgemeine Diadaktik
-(Anm.: richtig:
-Didaktik)
-und Methodik ....... - - 3,0 (15,0)
-12. Allgemeine
-Bewegungslehre ..... - - 2,0 (10,0)
-13. Allgemeine
-Trainingslehre ..... 2,0 (10,0) 4,0 (20,0)
-14. Spezielle Methodik
-und Didaktik ....... - - 3,0 (15,0)
-15. Spezielle
-Bewegungslehre ..... 1,0 (5,0) 4,0 (20,0)
-16. spezielle
-Trainingslehre ..... 2,5 (12,5) 4,0 (20,0)
-17. Übungsstätten und
-Gerätekunde ........ - - 1,0 (5,0)
-18. Regelkunde und
-Wettspielordnung ... 1,0 (5,0) 1,0 (5,0)
-II. Praxis
-19. Allgemeine
-praktisch-methodische
-Übungen ............ 1,0 (5,0) 3,0 (15,0)
-20. Spezielle praktische
-Übungen ............ - - 2,0 (10,0)
-21. Spezielle
-praktisch-methodische
-Übungen ............ 5,0 (25,5) 15,0 (75,0)
-22. Massage *1)......... 3,0 (15,0) 3,0 (15,0)
----------------------------------------------
-19,0 (95,0) 62,0 (310,0)
-=============================================
-B. Unterrichtspraxis
-Zwischen den einzelnen Semestern sind je 25 Trainingseinheiten bei
-einem dem Österreichischen Tennisverband angeschlossenen Verein zu
-erbringen.
-III. ALLGEMEINE BESTIMMUNGEN UND
-DIDAKTISCHE GRUNDSÄTZE
-Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächern, auf die spätere Berufsausbildung des Tennislehrers Bedacht zu nehmen. Der Lehrstoff ist sportbezogen darzubieten, wobei die Verwendung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis beitragen soll.
-Fächerübergreifender Unterricht ist anzustreben, und auf Querverbindungen in den einzelnen Gegenständen ist hinzuweisen.
+17. Allgemeine praktisch –
+methodische Übungen ........ 10 7,5 17,5
+18. Spezielle praktische Übungen 5 7,5 12,5
+19. Spezielle praktisch –
+methodische Übungen ........ 25 30 55
+20. Massage .................... - 12,5 12,5
+____________________________________________________________________
+40,0 57,5 97,5
+____________________________________________________________________
+Summe: 110 105 215
+____________________________________________________________________
+III. Unterrichtspraxis
+Zwischen dem 1. und dem 2. Semester sind 20 Stunden Praxis bei einem staatlich geprüften Tennislehrer zu erbringen.
+III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächern, auf die spätere Tätigkeit des Tennislehrers Bedacht zu nehmen. Der Lehrstoff ist sportbezogen darzubieten, wobei die Verwendung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis beitragen soll. Fächerübergreifender Unterricht ist anzustreben und auf Querverbindungen zwischen einzelnen Gegenständen ist hinzuweisen.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
-Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Siehe Sportlehrerausbildung (Anlage A.1)
+Siehe Anlage A. 1 Abschnitt IV.
 Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anhang A angegebene Lehrstoff ist zu kürzen und zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
-Siehe Abschnitt IV.
-- 2. Deutsch
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
-Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse. Einführung in die Sportterminologie.
+Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Berichte; Sprecherziehung; Bewegungsbeschreibungen; Schreibung der wichtigsten Fremdwörter, die im Sport häufig Verwendung finden; Berichte über spezielle Themen des Tennissports.
-- 3. Lebende Fremdsprache
+- 2. Semester
+Referate und Präsentationen zu sportrelevanten Themen; Diskussionen; Verhalten bei Interviews.
+3. LEBENDE FREMDSPRACHE
 Bildungs- und Lehraufgabe:
-Verbesserung der Sprechfertigkeit; Einführung in die Sportsprache.
+Verbesserung der Sprachfertigkeit und Einführung in die Sportsprache.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Festigung der grammatikalischen Grundregeln; Schulung der Aussprache und des sprachlichen Ausdrucks; Frage und Antwort; Wechselrede; einfachste Konversation im Hinblick auf die spätere Unterrichtserteilung; Alltagssprache mit Bezug zum Sport.
-- 2. Semester (1 Wochenstunde)
-Erweiterung des sportspezifischen Wortschatzes; Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
-- 4. Politische Bildung und Organisationslehre
+- 1. Semester
+Konversation im Hinblick auf die spätere Unterrichtserteilung; Erweiterung des sportspezifischen Wortschatzes; Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
+- 4. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
 Bildungs- und Lehraufgabe:
-Verständnis für das politische und soziale Leben in der Gegenwart in bezug auf das österreichische Volk und die Republik. Wecken des Willens zur politischen Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
+Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und sportlichen Betrieb erforderlich sind.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Verschiedene Staatsformen; Wesen und Aufgaben der Republik mit besonderer Betonung der österreichischen Verhältnisse; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport; Kompetenzfrage im österreichischen Sport; Vereinswesen und Aufbau des Sports in Österreich mit besonderer Berücksichtigung des Tennissports; Gesetzeslage auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
-- 5. Betriebskunde und Kaufmännisches Rechnen
+- 2. Semester
+Wirtschaftliche Betriebsführung; Versicherungsfragen; Sportmanagement; Sportmarketing; Steuerfragen.
+- 5. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
 Bildungs- und Lehraufgabe:
-Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und im sportlichen Betrieb erforderlich sind.
+Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training nach den biologischen Grundsätzen gestalten zu können. Wissen um die Eigengesetzlichkeit des organischen Lebens und Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Tennislehrberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene. Verstehen der Problematik des Dopings.
 Lehrstoff:
-- 3. Semester (2 Wochenstunden)
-Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 1. Semester
+Aufbau und Funktion der Zelle; Gewebelehre; Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Niere; Harnwege (Anatomie, Physiologie);
+Hormonsystem; Doping: Bestimmungen, Arten, Auswirkungen;
+Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Testverfahren und Interpretation; Spezialthemen (Wiederherstellung, Massage, Sauna); Grundlage der Sporthygiene und ihre Anwendung in der Praxis.
+6. ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Aufzeigen der wichtigsten historischen Tatsachen des Sports.
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Kurzer Überblick über die Entwicklung des Sports vom Ursprung bis in die heutige Zeit; einzelne Schwerpunkte und die hiefür verantwortlichen Hintergründe; die Olympischen Spiele in der Antike und Neuzeit; geschichtliche Entwicklung des Tennissports unter besonderer Berücksichtigung Österreichs.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
-Bildungs- und Lehraufgabe:
-Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training den biologischen Grundsätzen nach richtig gestalten zu können.
-Wissen um die Eigengesetzlichkeit des organischen Lebens. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Tennislehrberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene. Verstehen der Problematik des Dopings.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Aufbau und Funktion der Zelle; Gewebelehre; Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Niere, Harnwege (Anatomie, Physiologie); Hormonsystem; Doping: Bestimmungen, Arten, Auswirkungen.
-- 2. Semester (1,5 Wochenstunden)
-Wiederholung wichtiger Teilgebiete; Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Testverfahren und Interpretation; Spezialthemen (Wiederherstellung, Massage, Sauna); Grundlage der Sporthygiene und ihre Anwendung in der Praxis.
-- 8. Erste Hilfe
-Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
-Lehrstoff:
-- 2. Semester (1,5 Wochenstunden)
-Erkennen von Sportverletzungen und lebensbedrohlichen Zuständen (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.) sowie die richtige Versorgung mit besonderer Berücksichtigung der Herzmassage und Atemspende; praktische Durchführung von Maßnahmen in der Ersten Hilfe; Verbandslehre.
-- 9. Sportpsychologie und Lebenskunde
+- 2. Semester
+Erkennen von Sportverletzungen und lebensbedrohlichen Zuständen (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw. ) sowie die richtige Versorgung mit besonderer Berücksichtigung der Herzmassage und Atemspende; praktische Durchführung von Maßnahmen in der Ersten Hilfe; Verbandslehre; Versorgung sportspezifischer Verletzungen.
+- 7. SPORTPSYCHOLOGIE UND LEBENSKUNDE
 Bildungs- und Lehraufgabe:
 Einführung in die psychologischen Grundbegriffe aus dem Bereich der Verhaltens-, Lern- und Entwicklungspsychologie. Übertragung auf das Gebiet des sportlichen Trainings und der einzelnen Trainingsphasen. Wissen um eine sinnvolle Lebensgestaltung.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Motivation und Einstellung; Lernen; Gruppendynamik und Führungsverhalten; Wettkampfbetreuung.
-- 3. Semester (1,5 Wochenstunden)
-Psychoregulative Maßnahmen (Streß, Angst, Aggression); Konfliktlösung und Gesprächsführung.
-- 10. Audiovisuelle Hilfsmittel und Fachliteratur
+- 2. Semester
+Gruppendynamik und Führungsverhalten; psychoregulative Maßnahmen (Stress, Angst, Aggression); Konfliktlösung und Gesprächsführung.
+- 8. ALLGEMEINE PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
-Wissen um einen sinnvollen Gebrauch audiovisueller Hilfsmittel und Werten der entsprechenden Fachliteratur.
+Verstehen der Grundsätze der Didaktik und Methodik des Sports sowie Wissen um die Erkenntnisse zur kritischen Wertbestimmung des Sports und einer sinnvollen und zielführenden Trainingsgestaltung.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.) und der einschlägigen Fachliteratur, wobei auch ausländische Literatur heranzuziehen ist.
-- 11. Allgemeine Didaktik und Methodik
+- 1. Semester
+Methoden des Unterrichts; Führungsstile, Schulungsmethoden für verschiedene leistungsbestimmende Faktoren.
+- 9. SPEZIELLE METHODIK UND DIDAKTIK
 Bildungs- und Lehraufgabe:
-Verstehen der Grundsätze der Didaktik und Methodik des Sports sowie Wissen um die Erkenntnis zur kritischen Wertbestimmung des Sports und einer sinnvollen und zielführende Trainingsgestaltung.
+Vermittlung der Grundsätze der Lehrmethode.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-Einführung in die Grundbegriffe der Didaktik und Methodik; Ziele der Erziehung; Faktoren und Methoden des Unterrichts; methodische Hilfsmitel (Anm.: richtig: Hilfsmittel); Gliederung einer Trainingseinheit.
-- 12. Allgemeine Bewegungslehre
+- 1. Semester
+Unterrichtsplanung; Organisation des Gruppenunterrichts; Aufstellungs- und Betriebsformen im Gruppenunterricht (Schule und Verein); Tennis im Seniorenalter; Tennisvariationen (Beach-, Snow- und Streettennis).
+- 10. ALLGEMEINE BEWEGUNGSLEHRE UND BIOMECHANIK
 Bildungs- und Lehraufgabe:
-Verstehen von allgemeinen Bewegungsabläufen und ihre Beeinflussung sowie ihre kritische Beurteilung. Wissen um die spartenspezifischen Bewegungen, ihre Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken im Tennissport.
+Verstehen von allgemeinen Bewegungsabläufen sowie ihre kritische Beurteilung. Wissen um die spartenspezifischen Bewegungen und deren Beeinflussung sowie ihre kritische Beurteilung im Hinblick auf ein erfolgreiches Wirken im Tennissport.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Allgemeine Gesetze und Prinzipien der Sportmotorik; sportmotorische Grundeigenschaften und komplexe sportmotorische Eigenschaften sowie deren Beurteilung aus der Sicht der Bewegungslehre Bewegungseigenschaften; Einführung in die Biomechanik sportlicher Bewegungen; Bewegungsanalysen.
-- 13. Allgemeine Trainingslehre
+- 1. Semester
+Allgemeine Gesetze und Prinzipien der Sportmotorik; sportmotorische Grundeigenschaften und komplexe sportmotorische Eigenschaften sowie deren Beurteilung aus der Sicht der Bewegungslehre; Bewegungseigenschaften; Einführung in die Biomechanik sportlicher Bewegungen; Bewegungsanalysen; Testverfahren.
+- 11. SPEZIELLE BEWEGUNGSLEHRE UND BIOMECHANIK
 Bildungs- und Lehraufgabe:
-Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes
-Training vorzubereiten und durchzuführen.
+Vermittlung der Bewegungslehre der Grund- und Spezialschläge.
 Lehrstoff:
-- 2. Semester (2 Wochenstunden)
-Begriffsbestimmungen; Faktoren der sportlichen Leistungsfähigkeit; Setzen von Trainingsreizen - Belastungsmerkmale, Anpassungsvermögen - Überkompensation Trainingsbelastungsmethoden - Übertraining, Überforderung; Trainingsgrundsätze; allgemeine und spezielle Trainingsmittel.
-- 3. Semester (2 Wochenstunden)
-Planung und Kontrolle des Trainings (Trainingsbuch, Trainingsplan, Tests usw.); Eignungsdiagnostik, Nachwuchstraining - Belastungsfähigkeit bei Kindern und Jugendlichen; kinder- und jugendadäquates Training.
-- 14. Spezielle Methodik und Didaktik
+- 1. Semester
+Bewegungsmöglichkeiten in den Gelenken und Gelenkbeanspruchungen bei den einzelnen Schlag- und Bewegungstechniken;
+Variationsmöglichkeiten innerhalb der einzelnen Schlagtechniken;
+Möglichkeiten der Schlagoptimierung (Ansatzpunkte und Methoden).
+- 2. Semester
+Schlaganalyse; Funktionsanalyse; Bewegungsanalyse; Korrekturmethoden; Schlaganalysen im Leistungstraining anhand von Fallbeispielen; Bewegungsstruktur im Leistungstraining anhand von Fallbeispielen.
+- 12. ALLGEMEINE TRAININGSLEHRE
 Bildungs- und Lehraufgabe:
-Verstehen der didaktischen und methodischen Erfordernisse im Tennis.
+Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes Training vorzubereiten und durchzuführen.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Organisationsformen des Gruppenunterrichtes bei Kindern, Jugendlichen und Erwachsenen; variable Unterrichtsgestaltung unter Beachtung der gruppendynamischen Prinzipien.
-- 2. Semester (1 Wochenstunde)
-Intensivierungsmöglichkeiten des Unterrichts; Organisationsformen der verschiedenen Unterrichtsangebote (zB Kurse) in bezug auf Ausbildungsstand und Alter.
-- 15. Spezielle Bewegungslehre
+- 1. Semester
+Faktoren der sportlichen Leistungsfähigkeit; Setzen von Trainingsreizen - Belastungsmerkmale; Anpassungsvermögen; Trainingsbelastungsmethoden; Trainingsgrundsätze; allgemeine und spezielle Trainingsmittel; Planung und Kontrolle des Trainings (Trainingsbuch, Trainingsplan, Tests usw.); Belastungsfähigkeit bei Kindern und Jugendlichen.
+- 13. SPEZIELLE TRAININGSLEHRE
 Bildungs- und Lehraufgabe:
-Verstehen der spartenspezifischen Bewegungsabläufe und ihre Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken.
+Vermittlung des Grund- und Spezialwissens über Leistungsentwicklung; Trainings- und Wettkampfplanung. Trainingsinhalte der Trainingsabschnitte und Trainingsmethoden.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Grundlegende Erkenntnisse der Bewegungslehre des Tennis, Bewegungsabläufe der Grundschläge und System der Bewegungsanalyse.
-- 2. Semester (1,5 Wochenstunden)
-Bewegungsabläufe der Spezialschläge und Aufzeigen individueller Variationsmöglichkeiten.
-- 3. Semester (1 Wochenstunde)
-Schlagabstimmung im Leistungstennis.
-Analyse von komplizierten Bewegungsabläufen; sportmotorische Eigenarten und spezielle Bewegungseigenschaften der Sparte. Spezielle Fragen und Probleme der Biomechanik; spezielle Testverfahren und Probleme der Technikschulung.
-- 16. Spezielle Trainingslehre
+- 1. Semester
+Aufbau des Modelltrainings; das Drilltraining; Schlagoptimierung; taktisches Spezialwissen anhand von Modellsituationen; Einführung ins Coaching; tennisspezifisches Konditionstraining im Nachwuchsbereich; tennisspezifische Konditionstests.
+- 2. Semester
+Spezielle leistungsbestimmende psychische Faktoren; Methoden des mentalen Trainings; Trainings- und Wettkampfplanung; Trainings- und Wettkampfaufzeichnungen (Trainingsbuch); Wettkampftraining für Leistungsspieler in Vereinen; Kinder- und Jugendtraining.
+- 14. SEMINAR FÜR FACHFRAGEN
 Bildungs- und Lehraufgabe:
-Erarbeiten der speziellen trainingsmethodischen Kenntnisse und Ausbilden von methodischen Fähigkeiten zur Trainingsplanung und -gestaltung im Tennis.
+Verarbeitung von aktuellen und spartenspezifischen Themen als Vorbereitung auf die Unterrichtstätigkeit.
 Lehrstoff:
-- 2. Semester (1,5 Wochenstunden)
-Eingehen auf spezielle Fragen und Probleme der Sparte Tennis;
-konkrete Maßnahmen für das spartenspezifische Training;
-Trainingsgestaltung mit besonderer Berücksichtigung des spezifischen Konditionstrainings; Erkennen von Fehlern und Maßnahmen zur Korrektur.
-- 3. Semester (2,5 Wochenstunden)
-Analyse der Trainingsplanung und ihre Auswertung; Leistungskontrolle - Testprotokolle; Schulungsmethoden der trainierbaren, leistungsbestimmenden Faktoren (Kondition, Technik, Taktik); Schwerpunktarbeit; taktische Grundsätze unter verschiedenen Bedingungen; das Wettspiel - seine Vorbereitung - Lenkung und Auswertung; Wechselbeziehung von Technik und Kondition.
-- 17. Übungsstätten und Gerätekunde
+- 1. Semester
+Spartenspezifische aktuelle Themen.
+- 2. Semester
+Spartenspezifische aktuelle Themen.
+- 15. SPEZIELLE ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Wissen um die Gestaltung von Sportstätten sowie die Verwendung und Pflege der Geräte in der Sparte Tennis.
+Vermittlung des Wissens über grundlegende und effiziente Organisationsformen in modernen Vereinen und Tennisschulen unter Berücksichtigung der verschiedensten Wirkungsebenen.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Ausreichendes Wissen über die Sportstätten, ihren Aufbau und ihre Errichtung; Maßnahmen zur Vermeidung von Problemen und Störungen der Natur und Umwelt bei der Errichtung von Sportstätten; Aufbau, Handhabung und Pflege der Geräte, die in der Sparte Tennis Verwendung finden, mit besonderer Berücksichtigung der verschiedenen Materialien; Fragen der Gesundheit in Hinblick auf Geräte und Sportstätten.
-- 18. Wettkampfbestimmungen und Regelkunde
+- 1. Semester
+Moderne Vereinsarbeit; Kinder- und Jugendarbeit in Vereinen; Tennisschulen und Tenniscamps; Systeme zur Abwicklung von Turnieren auf Vereinsebene und im Campbetrieb; Ranglistensysteme.
+- 2. Semester
+Marketing und Sponsoring; Zusammenarbeit Tennisschule-Verein-Schule; Tennislehrer im Tourismus; Tennislehrer im Breitensport.
+- 16. WETTKAMPFBESTIMMUNGEN UND REGELKUNDE
 Bildungs- und Lehraufgabe:
-Sicherheit in der Anwendung des Regelwissens auch im Hinblick auf
-taktische Maßnahmen.
+Vermittlung der aktuellen Regelkunde und Wettspielordnung.
 Lehrstoff:
-- 3. Semester (1 Wochenstunde)
-Bestimmungen und Vorschriften der Sparte Tennis im Detail und ihre Anwendung im Wettkampf; Organisationsfragen für die Durchführung von Wettkämpfen (Spiele, Turniere usw.).
-- 19. Allgemeine praktisch-methodische Übungen
+Tennisregeln und Wettspielordnung.
+- 17. ALLGEMEINE PRAKTISCH - METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Einführung in die diversen Formen der allgemeinen und speziellen
-Konditionsschulung.
+Einführung in die diversen Formen der allgemeinen und speziellen Konditionsschulung.
 Lehrstoff:
-- 2. Semester (2 Wochenstunden)
-Ausgewählte Unterrichtsverfahren in den sportlichen Grundtätigkeiten; Betriebs- und Organisationsformen im konditionellen sportlichen Training.
-- 3. Semester (1 Wochenstunde)
+- 1. Semester
+Schulung von bestimmten Konditionselementen; Schaffung bestimmter psycho-physischer Voraussetzungen.
+- 2. Semester
 Konditionsschulung im Bereich der leistungsbestimmenden konditionellen Belastungskomponenten für den Tennissport; tennisspezifische sportmotorische Tests.
-- 20. Spezielle praktische Übungen
+- 18. SPEZIELLE PRAKTISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Verbessern des Eigenkönnens für einwandfreies Vorzeigen.
+Verbesserung der Demonstrationsfähigkeit und Schlagsicherheit (Tests).
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Verbessern der Grundschläge in Technik und Sicherheit.
-- 2. Semester (1 Wochenstunde)
-Verbessern der Spezialschläge in Technik und Sicherheit.
-- 21. Spezielle praktisch-methodische Übungen
+- 1. Semester
+Funktionstests (Aufschlag, Vorhand Topspin, Rückhand Slice, Vorhand und Rückhand Volley); Fähigkeit, alle geschnittenen Schläge und Spezialschläge zu demonstrieren.
+- 2. Semester
+Weiterführung der im 1. Semester begonnenen Inhalte.
+- 19. SPEZIELLE PRAKTISCH – METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Wissen um ein methodisch einwandfreies und auf den letzten Erkenntnissen beruhendes Tennistraining, auch im Kinder- und Gruppenunterricht.
+Vermittlung des praktisch-methodischen Grund- und Spezialwissens im Anfänger-, Fortgeschrittenen- und Hochleistungstraining.
 Lehrstoff:
-- 1. Semester (5 Wochenstunden)
-Vor- und Grundschulung in Einzel- und Gruppenunterricht; Tests; Fehlerdiagnose und Therapie.
-- 2. Semester (5 Wochenstunden)
-Fortgeschrittenenschulung und Schulung der Spezialschläge; Tests.
-- 3. Semester (5 Wochenstunden)
-Wettkampftraining und Möglichkeiten der Trainingsintensivierung.
-- 22. Massage
+- 1. Semester
+Trainerbeurteilungen; Einsatz von methodischen Hilfsmitteln; das Zuspiel; Bewegungsanalysen. Leistungstraining: Methoden der Schlagoptimierung; Methoden und Belastungen im Drilltraining;
+Steigerung der Trainingsanforderungen anhand einer Trainingstabelle (Systematik); Aufbau des Modelltrainings anhand der 6 Grundmodelle;
+tennisspezifisches Schnelligkeits- und Schnellkrafttraining (praktische Beispiele); tennisspezifisches Schnelligkeitsausdauertraining (praktische Beispiele);
+tennisspezifisches Gewandtheitstraining; tennisspezifisches Ausdauertraining; taktisches Training; Einführung ins Coaching;
+Funktionsanalysen (anhand einer Tabelle) und Bewegungsanalysen (Videoanalysen); Matchanalysen.
+- 2. Semester
+Weiterführung der im 1. Semester begonnen Inhalte.
+20. MASSAGE
 Bildungs- und Lehraufgabe:
 Vermittlung von theoretischen und praktischen Kenntnissen zur Durchführung der Massage.
 Lehrstoff:
-- 3. Semester (3 Wochenstunden)
-Theoretische Einführung in die Grundbegriffe (Wirkungsmechanismus, Verbote, Mittel usw.); Vertrautmachen mit den einzelnen Massagegriffen.
-Erlernen der Ganzmassage durch Aneinanderreihen der Griffe; Kurzmassage, Teilmassage, Selbstmassage; regenerative Maßnahmen.
----------------------------------------------------------------------
-*1) wird in Kursform durchgeführt
+- 2. Semester
+Theoretische Einführung in die Grundbegriffe (Wirkungsmechanismus, Verbote, Mittel usw.); Vertrautmachen mit den einzelnen Massagegriffen; Erlernen der Ganzmassage durch Aneinanderreihen der Griffe; Kurzmassage; Teilmassage; Selbstmassage; regenerative Maßnahmen.
 
 ## Anl. 1/4
-<!-- {"label":"Anl. 1/4","id":"NOR12124657","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
+<!-- {"label":"Anl. 1/4","id":"NOR40054479","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage A.4
---------------
 REITLEHRERAUSBILDUNG
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Reitlehrern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Reitlehrers vertraut zu machen. Reitlehrer im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Experte, der befähigt ist, erwerbsmäßig Reitunterricht in allen Altersstufen zu erteilen und darüber hinaus qualifiziert ist, Pferde auszubilden und Leistungs- und Spitzensportler insbesonders im und nach dem Wettkampf zu betreuen.
+Der Lehrgang zur Ausbildung von Reitlehrern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Reitlehrers vertraut zu machen. Reitlehrer im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Experte, der befähigt ist, erwerbsmäßig Reitunterricht in allen Altersstufen zu erteilen und darüber hinaus qualifiziert ist, Pferde auszubilden und Leistungs- und Spitzensportler insbesondere im und nach dem Wettkampf zu betreuen.
 II. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß und daneben in Klammer das gesamte
-Stundenausmaß im Falle der Einbeziehung des Fernunterrichtes
-angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß bei Wochen- ausmaß bei
-stunden Einbe- stunden Einbe-
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
+Unterrichtsgegenstände. Die Aufteilung der Stunden innerhalb der
+einzelnen Semester erfolgt durch den Schulleiter.)
+____________________________________________________________________
+1. Sem. 2. Sem. 3. Sem. 4. Sem. Summe
+____________________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion ............. 1,0 (5,0) 1,0 (5,0)
-2. Deutsch .............. - - 0,5 (2,5)
-3. Lebende Fremdsprache - - 1,0 (5,0)
+1. Religion ............... 5,0 5,0 -- -- 10,0
+2. Deutsch ................ -- 7,5 -- -- 7,5
+3. Lebende Fremdsprache ... -- 10,0 -- -- 10,0
 4. Politische Bildung und
-Organisationslehre ... 1,0 (5,0) - -
+Organisationslehre ..... 5,0 -- -- -- 5,0
 5. Betriebskunde und
-Kaufmännisches Rechnen - - 1,5 (7,5)
+Kaufmännisches Rechnen . -- 7,5 -- -- 7,5
 6. Geschichte der
 Leibesübungen (des
-Sports) .............. - - - -
+Sports) ................ -- 2,5 -- -- 2,5
 7. Sportbiologie
 (Funktionelle Anatomie,
 Physiologie und
-Gesundheitserziehung) 2,0 (10,0) 1,0 (5,0)
-8. Erste Hilfe .......... - - - -
+Gesundheitserziehung) .. 10,0 5,0 -- -- 15,0
+8. Erste Hilfe ............ -- 10,0 -- 10,0 20,0
 9. Sportpsychologie und
-Lebenskunde .......... - - 1,0 (5,0)
-10. Pädagogik, Didaktik und
-Methodik ............. 1,0 (5,0) 1,5 (7,5)
+Lebenskunde ............ -- 10,0 -- -- 10,0
+10. Pädagogik, Didaktik,
+Methodik ............... 5,0 7,5 -- 5,0 17,5
 11. Bewegungslehre und
-Biomechanik .......... - - 1,0 (5,0)
-12. Trainingslehre ....... - - 1,0 (5,0)
-13. Reittheorie .......... 2,0 (10,0) 2,0 (10,0)
+Biomechanik ............ -- 10,0 -- -- 10,0
+12. Trainingslehre ......... -- 12,5 -- -- 12,5
+13. Reittheorie ............ 10,0 -- 25,0 10,0 45,0
 14. Sattel- und
-Zaumzeugkunde ........ 1,0 (5,0) - -
-15. Pferdehaltung ........ 1,0 (7,5) 0,5 (2,5)
+Zaumzeugkunde .......... 5,0 -- -- -- 5,0
+15. Pferdehaltung und
+Sportstättenbau ........ 5,0 5,0 -- -- 10,0
 16. Exterieurlehre und
-Veterinärkunde ....... 1,0 (5,0) 1,0 (5,0)
+Veterinärkunde ......... 7,5 7,5 -- 5,0 20,0
 17. Organisation des
-Reitsports, Turnierwesen 1,0 (5,0) - -
+Reitsports, Turnierwesen 5,0 5,0 -- -- 10,0
 18. Audiovisuelle
 Hilfsmittel und
-Fachliteratur ........ - - - -
-19. Seminar für Fachfragen 1,0 (5,0) - -
+Fachliteratur .......... -- 2,5 -- -- 2,5
+19. Seminar für Fachfragen . -- 5,0 -- -- 5,0
+____________________________________________________________________
+57,5 112,5 25,0 30,0 225,0
 II. Praxis
 20. Praktische
-Übungen/Dressur ...... 2,0 (10,0) - -
+Übungen/Dressur ........ 10,0 -- -- -- 10,0
 21. Praktische
-Übungen/Springen ..... 2,0 (10,0) - -
-22. Praktische Übungen ... - - 2,0 (10,0)
+Übungen/Springen ....... 10,0 -- -- -- 10,0
+22. Praktische Übungen ..... -- -- 35,0 25,0 60,0
 23. Praktisch-methodische
-Übungen/Dressur ...... 3,0 (15,0) - -
+Übungen/Dressur ........ 15,0 -- -- -- 15,0
 24. Praktisch-methodische
-Übungen/Springen ..... 3,0 (15,0) - -
+Übungen/Springen ....... 15,0 -- -- -- 15,0
 25. Praktisch-methodische
-Übungen .............. - - 5,0 (25,0)
-26. Konditionsschulung ... - - - -
-27. Voltigieren .......... - - - -
--------------------------------------------
-22,5 (112,5) 20,0 (100,0)
-===========================================
----------------------------------------------------------------------
-3. Semester 4. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß Wochen- ausmaß bei
-stunden bei stunden bei
-Einbe- Einbe- Summe
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-I. Theorie
-1. Religion ........ - - - - 2,0 (10,0)
-2. Deutsch ......... 1,0 (5,0) - - 1,5 (7,5)
-3. Lebende
-Fremdsprache .... 1,0 (5,0) - - 2,0 (10,0)
-4. Politische Bildung
-und
-Organisationslehre - - - - 1,0 (5,0)
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ......... - - - - 1,5 (7,5)
-6. Geschichte der
-Leibesübungen
-(des Sports) .... 0,5 (2,5) - - 0,5 (2,5)
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheits-
-erziehung) ...... - - - - 3,0 (15,0)
-8. Erste Hilfe ..... 2,0 (10,0) 2,0 (10,0) 4,0 (20,0)
-9. Sportpsychologie
-und Lebenskunde - - 1,0 (5,0) 2,0 (10,0)
-10. Pädagogik, Didaktik
-und Methodik .... - - 1,0 (5,0) 3,5 (17,5)
-11. Bewegungslehre
-und Biomechanik . 1,0 (5,0) - - 2,0 (10,0)
-12. Trainingslehre .. 1,5 (7,5) - - 2,5 (12,5)
-13. Reittheorie ..... 2,0 (10,0) 3,0 (15,0) 9,0 (45,0)
-14. Sattel- und
-Zaumzeugkunde ... - - - - 1,0 (5,0)
-15. Pferdehaltung ... 0,5 (2,5) - - 2,5 (12,5)
-16. Exterieurlehre und
-Veterinärkunde .. 0,5 (2,5) 0,5 (2,5) 3,0 (15,0)
-17. Organisation des
-Reitsports,
-Turnierwesen .... 1,0 (5,0) - - 2,0 (10,0)
-18. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ... 0,5 (2,5) - - 0,5 (2,5)
-19. Seminar für
-Fachfragen ...... - - - - 1,0 (5,0)
-II. Praxis
-20. Praktische
-Übungen/Dressur - - - - 2,0 (10,0)
-21. Praktische
-Übungen/Springen - - - - 2,0 (10,0)
-22. Praktische Übungen 5,0 (25,0) 5,0 (25,0) 12,0 (60,0)
-23. Praktisch-
-methodische
-Übungen/Dressur - - - - 3,0 (15,0)
-24. Praktisch-
-methodische
-Übungen/Springen - - - - 3,0 (15,0)
-25. Praktisch-
-methodische Übungen 5,0 (25,0) 7,0 (35,0) 17,0 (85,0)
-26. Konditionsschulung 2,0 (10,0) - - 2,0 (10,0)
-27. Voltigieren ..... - - 3,0 (15,0) 3,0 (15,0)
-------------------------------------------------
-23,5 (117,5) 22,5 (112,5) 88,5 (442,5)
-================================================
-B. Unterrichtspraxis
-Zwischen den einzelnen Semestern ist eine achtmonatige Praxis an
-einer behördlich genehmigten Reitschule oder bei einem dem
-Bundesfachverband für Reiten und Fahren angeschlossenen Reitverein
-zu erbringen.
-C. Freigegenstände
-- 28. Exkursionen (in Kursform) in allen Semestern nach
-Vereinbarung.
+Übungen ................ -- -- 45,0 35,0 80,0
+26. Konditionsschulung ..... -- 10,0 -- -- 10,0
+27. Voltigieren ............ -- -- -- 15,0 15,0
+____________________________________________________________________
+50,0 10,0 80,0 75,0 215,0
+____________________________________________________________________
+Summe: 107,5 122,5 105,0 105,0 440,0
+____________________________________________________________________
+III. Unterrichtspraxis
+Zwischen dem 1. und 3., sowie 3. und 4. Semester ist eine mindestens achtmonatige Praxis an einer behördlich genehmigten Reitschule oder bei einem dem Bundesfachverband für Reiten und Fahren angeschlossenen Reitverein zu erbringen.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Der Bildungsgang wird in vier Semestern durchgeführt. Um Spitzenleistungen vorzubereiten und zu erreichen, sind unter Verwendung moderner Erkenntnisse und Erfahrungen spezielle Methoden und Maßnahmen notwendig, mit denen die Lehrgangsteilnehmer eingehendst vertraut zu machen sind. Im Fernunterricht ist der Lehrgangsteilnehmer verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lehrhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben in Umfang und Inhalt dem Lehrstoff eines normalen Unterrichtsjahres zu entsprechen. Das festgelegte Lehrziel muß auch im Fernunterricht erreicht werden.
-In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zur Selbständigkeit anzuregen.
+Der Bildungsgang wird in vier Semestern durchgeführt. Um Spitzenleistungen vorzubereiten und zu erreichen, sind unter Verwendung moderner Erkenntnisse und Erfahrungen spezielle Methoden und Maßnahmen notwendig, mit denen die Lehrgangsteilnehmer eingehend vertraut zu machen sind. In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zur Selbständigkeit anzuregen.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
-Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Siehe Sportlehrerausbildung (Anlage A.1)
+Siehe Anlage A. 1 Abschnitt IV.
 Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu
-raffen.
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
 V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
-Siehe Abschnitt IV.
-- 2. Deutsch
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse. Einführung in die Sportterminologie.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Eingaben an Behörden, Berichte über vorgeschriebene Themen, Referate und Diskussionen über allgemeine Sachgebiete des Sports.
-- 3. Semester (1 Wochenstunde)
-Festigung der mündlichen und schriftlichen Ausdrucksweise, Berichte über spezielle Sportthemen, Referate und Diskussionen.
-- 3. Lebende Fremdsprache
+- 2. Semester
+Festigung der mündlichen und schriftlichen Ausdrucksweise; Eingaben an Behörden; Berichte über vorgeschriebene Themen (spezielle Sportthemen); Referate und Diskussionen über allgemeine Sachgebiete des Sports.
+3. LEBENDE FREMDSPRACHE
 Bildungs- und Lehraufgabe:
-Verbesserung der Sprechfertigkeit; Einführung in die Sportsprache.
+Verbesserung der Sprechfertigkeit und Einführung in die Sportsprache.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Festigung der grammatikalischen Grundregeln; Schulung der Aussprache und des sprachlichen Ausdrucks; Frage und Antwort; Wechselrede; einfachste Konversation im Hinblick auf die spätere Unterrichtserteilung; Alltagssprache mit Bezug zum Sport.
-- 3. Semester (1 Wochenstunde)
-Erweiterung des sportspezifischen Wortschatzes; Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
-- 4. Politische Bildung und Organisationslehre
+- 2. Semester
+Festigung der grammatikalischen Grundregeln; Schulung der Aussprache und des sprachlichen Ausdrucks; Frage und Antwort; Wechselrede; einfachste Konversation im Hinblick auf die spätere Unterrichtserteilung; Erweiterung des sportspezifischen Wortschatzes; Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
+- 4. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Verständnis für das politische und soziale Leben in der Gegenwart in bezug auf das österreichische Volk und die Republik. Wecken des Willens zu politischer Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zu politischer Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Verschiedene Staatsformen; Wesen und Aufgaben der Republik mit besonderer Betonung der österreichischen Verhältnisse; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport; Kompetenzfrage im österreichischen Sport; Vereinswesen und Aufbau der einzelnen Sportinstitutionen; Gesetzeslage auf Bundes- und Landesebene; Einrichtungen des Sports auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
-- 5. Betriebskunde und Kaufmännisches Rechnen
+- 1. Semester
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Reitsports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 5. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
 Bildungs- und Lehraufgabe:
-Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und im sportlichen Betrieb erforderlich sind.
+Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken. Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und im sportlichen Betrieb erforderlich sind.
 Lehrstoff:
-- 2. Semester (1,5 Wochenstunden)
+- 2. Semester
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
 Bildungs- und Lehraufgabe:
-Aufzeigen der wichtigsten historischen Tatsachen des Sports.
+Aufzeigen wichtiger historischer und gesellschaftlicher Grundlagen des Sports.
 Lehrstoff:
-- 3. Semester (0,5 Wochenstunden)
+- 2. Semester
 Kurzer Überblick über die Entwicklung des Sports vom Ursprung bis in die heutige Zeit; einzelne Schwerpunkte und die hiefür verantwortlichen Hintergründe; die Olympischen Spiele in der Antike und Neuzeit. In allen Bereichen ist auf den Reitsport Bezug zu nehmen.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+- 7. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
 Bildungs- und Lehraufgabe:
-Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training den biologischen Grundsätzen nach richtig gestalten zu können.
-Wissen um die Eigengesetzlichkeit des organischen Lebens. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Reitlehrerberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene. Verstehen der Problematik des Dopings.
+Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training nach den biologischen Grundsätzen richtig gestalten zu können. Wissen um die Eigengesetzlichkeit des organischen Lebens. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Reitlehrerberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene. Verstehen der Problematik des Dopings.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Aufbau und Funktion der Zelle; Gewebelehre. Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel. Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Niere, Harnwege (Anatomie, Physiologie); Hormonsystem; Doping: Bestimmungen, Arten, Auswirkungen.
-- 2. Semester (1 Wochenstunde)
+- 1. Semester
+Aufbau und Funktion der Zelle; Gewebelehre; Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Niere, Harnwege (Anatomie, Physiologie); Hormonsystem; Doping: Bestimmungen, Arten, Auswirkungen.
+- 2. Semester
 Wiederholung wichtiger Teilgebiete; Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Testverfahren und Interpretation; Spezialthemen (Wiederherstellung, Massage, Sauna);
 Grundlage der Sporthygiene und ihre Anwendung in der Praxis;
 spartenspezifische Probleme im Training, in der Leistungsdiagnostik und im Testverfahren.
-- 8. Erste Hilfe
+8. ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
 Lehrstoff:
-- 3. Semester (2 Wochenstunden)
+- 2. Semester
 Allgemeine Richtlinien; lebensbedrohliche Situationen;
 Wiederbelebung; praktische Maßnahmen in der Ersten Hilfe;
 Verbandslehre.
-- 4. Semester (2 Wochenstunden)
+- 4. Semester
 Wiederholung wichtiger Teilgebiete; spezifische Reitsportverletzungen und die hiefür notwendigen Maßnahmen.
-- 9. Sportpsychologie und Lebenskunde
+- 9. SPORTPSYCHOLOGIE UND LEBENSKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die Voraussetzung für eine entsprechende Trainings- und Wettkampfbetreuung sowie eine sinnvolle Lebensgestaltung.
+Wissen um die psychologischen Voraussetzungen für eine effiziente Trainings- und Wettkampfbetreuung sowie eine sinnvolle Lebensgestaltung.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers Lernen; Motivation; Grundkenntnisse der Gruppenarbeit.
-- 3. Semester (1 Wochenstunde)
-Psychoregulative Maßnahmen (Streß, Angst, Aggression);
-Konfliktlösung und Gesprächsführung.
-Wettkampfbetreuung; Gruppendynamik und Führungsverhalten;
-spartenspezifische Schwerpunkte.
-- 10. Pädagogik, Didaktik und Methodik
+- 2. Semester
+Motivation und Einstellung; Lernen; Gruppendynamik und Führungsverhalten; Wettkampfbetreuung; psychoregulative Maßnahmen (Stress, Angst, Aggression); Konfliktlösung und Gesprächsführung.
+- 10. PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
 Verständnis für die grundlegenden Erkenntnisse der Pädagogik, Didaktik und Methodik des Sports sowie Wissen um die Erkenntnisse zur kritischen Wertbestimmung des Sports und einer sinnvollen und zielführenden Trainingsgestaltung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Grundbegriffe der Pädagogik, Didaktik und Methodik; Ziele der Erziehung; der Trainer als Erzieher.
-Grundsätze der Methoden; methodische Hilfsmittel; Gliederung einer Trainingseinheit.
-- 2. Semester (1,5 Wochenstunden)
+- 1. Semester
+Grundbegriffe der Pädagogik, Didaktik und Methodik; Ziele der Erziehung; Grundsätze der Methoden; methodische Hilfsmittel; Gliederung einer Trainingseinheit.
+- 2. Semester
 Methodische Verfahren; Organisation des Unterrichts; Führungsstile; Schulungsmethoden für verschiedene leistungsbestimmende Faktoren.
-- 4. Semester (1 Wochenstunde)
+- 4. Semester
 Unterrichtsanalyse (Lehrmethoden, Unterrichtsplanung, Planung und Verwendung methodischer Hilfen).
-- 11. Bewegungslehre und Biomechanik
+- 11. BEWEGUNGSLEHRE UND BIOMECHANIK
 Bildungs- und Lehraufgabe:
 Verständnis für allgemeine Bewegungsabläufe und ihre Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken im Training.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Allgemeine Gesetze und Prinzipien der Sportmotorik sowie deren Beurteilung aus der Sicht der Bewegungslehre.
-Bewegungseigenschaften; Bewegungslehre in der Halle; Videometrie.
-- 3. Semester (1 Wochenstunde)
-Einführung in die Biomechanik sportlicher Bewegungen; Bewegungsanalysen; Erstellung und Wertung von Bewegungsdiagrammen.
-- 12. Trainingslehre
+- 2. Semester
+Allgemeine Gesetze und Prinzipien der Sportmotorik sowie deren Beurteilung aus der Sicht der Bewegungslehre;
+Bewegungseigenschaften; Bewegungslehre in der Halle; Videometrie;
+Einführung in die Biomechanik sportlicher Bewegungen;
+Bewegungsanalysen; Erstellung und Wertung von Bewegungsdiagrammen.
+12. TRAININGSLEHRE
 Bildungs- und Lehraufgabe:
-Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes
-Training vorzubereiten und durchzuführen.
+Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes Training vorzubereiten und durchzuführen.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Training; Trainingslehre.
-Leistungsbestimmende Faktoren; Gesetz der funktionellen Anpassung;
-Belastungskomponenten.
-Trainingsziele - Trainingsinhalte; Trainingsmittel;
-Trainingsmethoden; Training der motorischen Eigenschaften.
-- 3. Semester (1,5 Wochenstunden)
-Inhalte (Übungsformen) zur Entwicklung der sportlichen Leistungsfähigkeit - umfassende Behandlung der einzelnen Trainingsmethoden und Durchleuchten ihrer physiologischen Hintergründe; eingehende Behandlung des Trainings der konditionellen Komponenten; Wechselbeziehung der motorischen Eigenschaften zueinander; Trainingsplanung; Trainingssteuerung; Regeneration; Leistungstests.
-- 13. Reittheorie
+- 2. Semester
+Training; Trainingslehre; leistungsbestimmende Faktoren; Gesetz der funktionellen Anpassung; Belastungskomponenten; Trainingsziele - Trainingsinhalte; Trainingsmittel; Trainingsmethoden; Training der motorischen Eigenschaften; Trainingsplanung; Trainingssteuerung; Inhalte (Übungsformen) zur Entwicklung der sportlichen Leistungsfähigkeit - umfassende Behandlung der einzelnen Trainingsmethoden und Durchleuchten ihrer physiologischen Hintergründe; eingehende Behandlung des Trainings der konditionellen Komponenten; Wechselbeziehung der motorischen Eigenschaften zueinander; Regeneration; Leistungstests.
+13. REITTHEORIE
 Bildungs- und Lehraufgabe:
-Volle Beherrschung der Reitlehre, Erstellen von Ausbildungsplänen für Anfänger und Fortgeschrittene sowie von Ausbildungsprogrammen für Pferde.
+Volle Beherrschung der Reitlehre. Erstellen von Ausbildungsplänen
+für Anfänger und Fortgeschrittene
+sowie von Ausbildungsprogrammen für Pferde.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Anfängerunterricht, Reitkommandos und Hufschlagfiguren, Sitz des Reiters, Einwirkung des Reiters, Zusammenwirkung und Anwendung der Hilfen, reiterliche Ausdrücke, Gangarten, Longieren, Ausbildung des jungen Pferdes bis Klasse L in Dressur und Springen, Ausbildungspläne.
-- 2. Semester (2 Wochenstunden)
-Vertiefung des Lehrstoffes des 1. Semesters und Ausbildung bis Klasse LM in Dressur oder Springen bzw. Klasse L in der Vielseitigkeit.
-- 3. Semester (2 Wochenstunden)
-Vertiefung des Lehrstoffes des 2. Semesters und Ausbildung bis Klasse M in Dressur, Springen oder Vielseitigkeit, Ausbildungspläne.
-- 4. Semester (3 Wochenstunden)
+- 1. Semester
+Anfängerunterricht; Reitkommandos und Hufschlagfiguren; Sitz des Reiters; Einwirkung des Reiters; Zusammenwirkung und Anwendung der Hilfen; reiterliche Ausdrücke; Gangarten; Longieren; Ausbildung des jungen Pferdes bis Klasse L in Dressur und Springen; Ausbildungspläne.
+- 3. Semester
+Theoretische Grundlagen für die Ausbildung von Reiter und Pferd bis Klasse M in Dressur oder Springen oder Vielseitigkeit.
+- 4. Semester
 Ausbildung in den bisher nicht absolvierten Sparten (Dressur, Springen oder Vielseitigkeit) bis Klasse M.
-- 14. Sattel- und Zaumzeugkunde
+- 14. SATTEL- UND ZAUMZEUGKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die wichtigsten Arten der Zaumzeuge und Sättel, deren Anpassung und Pflege, Hilfszügel und deren Verwendung.
+Wissen um die wichtigsten Arten der Zaumzeuge und Sättel, deren Anpassung und Pflege, um Hilfszügel und deren Verwendung, um Spezialgebisse und um Longierausrüstung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Sattelkunde, Zäumungen, Gebisse, Hilfszügel, Sattelpflege, Ausrüstung für das Pferd beim Transport, Einrichtung einer Sattelkammer.
-- 15. Pferdehaltung
+- 1. Semester
+Sattelkunde; Zäumungen; Gebisse; Hilfszügel; Longiergeräte; Sattel- und Zaumzeugpflege; Einrichtung einer Sattelkammer.
+- 15. PFERDEHALTUNG UND SPORTSTÄTTENBAU
 Bildungs- und Lehraufgabe:
-Wissen über die Ernährung, Unterbringung und Pflege des Pferdes, Organisation des Stalldienstes, Pferdetransportes und Tierschutzbestimmungen.
+Wissen über die Ernährung, Unterbringung und Pflege des Pferdes, über Tierschutzbestimmungen und Sportstättenbau.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Futtermittel, deren Lagerung und Anwendung, Füttern und Tränken, Pferdepflege, Stallarbeit, Organisation des Stalldienstes, Hufbeschlag.
-- 2. Semester (0,5 Wochenstunden)
-Vertiefung des Lehrstoffes des 1. Semesters, Diätische Futtermittel, Bandagieren, Pflege des Langhaares, Hufpflege.
-- 3. Semester (0,5 Wochenstunden) Tierschutzbestimmungen, Pferdetransport, Errichtung von
-behelfsmäßigen Unterkünften für Turnierpferde, Errichtung und Wartung von Stallanlagen, Pflege der Reitflächen, Sportstättenbau.
-- 16. Exterieurlehre und Veterinärkunde
+- 1. Semester
+Pferdehaltung; Stallbau; Fütterungslehre.
+- 2. Semester
+Pferdepflege; Pferdetransport; Tierschutzbestimmungen; Straßenverkehrsordnung; Sportstättenbau und -pflege.
+- 16. EXTERIEURLEHRE UND VETERINÄRKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die Exterieurlehre; Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
+Wissen um die Exterieurlehre. Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Exterieur der Pferde, Farben, Abzeichen, Pferderassen; Anatomie und Physiologie des Pferdes, Bewegungsapparat und Hufbeschlag, Pferdekrankheiten und ihre vorsorgliche Behandlung, Erste Hilfe bei Pferden, Verbände.
-- 2. Semester (1 Wochenstunde)
-Beurteilung eines Pferdes, Beurteilung des Ganges; Gewährsmängel, Bestimmung des Alters, Kenntnisse der Anatomie und Physiologie des Pferdes.
-- 3. Semester (0,5 Wochenstunden) Veterinärmedizinische Grundlagen für richtiges Training eines Pferdes. Doping.
-- 4. Semester (0,5 Wochenstunden)
+- 1. Semester
+Skelett; Huferkrankungen; Hufbeschlag; Verdauungssystem; Atmungssystem; Herz-Kreislaufsystem.
+- 2. Semester
+Exterieur; Beurteilung des Pferdes im Stand und in der Bewegung;
+Zahnalterbestimmung; Lahmheiten; Erkrankungen des Verdauungsapparates; Erkrankungen der Atemwege;
+Infektionskrankheiten; anzeigepflichtige Seuchen; rechtliche Bestimmungen beim Pferdekauf; Impfpläne; Doping.
+- 4. Semester
 Wiederholen und Festigen des Stoffes.
-- 17. Organisation des Reitsports, Turnierwesen
+- 17. ORGANISATION DES REITSPORTS, TURNIERWESEN
 Bildungs- und Lehraufgabe:
-Internationale und nationale Organisationen des Reitsports, Österreichische Turnierordnung. Parcours- und Geländebau, Straßenverkehrsordnung.
+Internationale und nationale Organisationen des Reitsports, Österreichische Turnier-, Ausbildungs- und Prüfungsordnung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Organisation und Aufgaben der Federation Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reitsport; Bestimmungen der Österreichischen Turnierordnung, Straßenverkehrsordnung.
-- 3. Semester (1 Wochenstunde)
-Organisation und Durchführung eines Turniers, Einführung in den Parcours- und Geländebau.
-- 18. Audiovisuelle Hilfsmittel und Fachliteratur
+- 1. Semester
+Organisation und Aufgaben der Fédération Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reitsport; Bestimmungen der Österreichischen Ausbildungs- und Prüfungsordnung und allgemeine Bestimmungen der Österreichischen Turnierordnung.
+- 2. Semester
+Besondere Bestimmungen der Österreichischen Turnierordnung.
+- 18. AUDIOVISUELLE HILFSMITTEL UND FACHLITERATUR
 Bildungs- und Lehraufgabe:
 Wissen um einen sinnvollen Gebrauch audiovisueller Hilfsmittel und Werten der entsprechenden Fachliteratur.
 Lehrstoff:
-- 3. Semester (0,5 Wochenstunden)
-Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.), einschlägige Fachliteratur, wobei auch ausländische Literatur heranzuziehen ist.
-- 19. Seminar für Fachfragen
+- 2. Semester
+Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.); einschlägige Fachliteratur, wobei auch ausländische Literatur heranzuziehen ist.
+- 19. SEMINAR FÜR FACHFRAGEN
 Bildungs- und Lehraufgabe:
-Aufbereitung von spartenspezifischen Themen mit Schwerpunkt
-Behindertenreitsport.
+Aufbereitung von spartenspezifischen Themen mit Schwerpunkt Behindertenreitsport.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Information über den Behindertenreitsport;
-Ausbildungsmöglichkeiten im Behindertenreitsport und heilpädagogischen Voltigieren; Auswahl und Ausbildungskriterien eines Therapiepferdes; Kontraindikationen sowie andere spartenspezifische Themen.
-- 20. Praktische Übungen/Dressur
+- 2. Semester
+Information über und Ausbildungsmöglichkeiten im Behindertenreitsport; Auswahl und Ausbildungskriterien eines Therapiepferdes; andere spartenspezifische Themen.
+- 20. PRAKTISCHE ÜBUNGEN/DRESSUR
 Bildungs- und Lehraufgabe:
-Vorstellen eines Dressurpferdes, Arbeiten an der Longe.
+Vorstellen eines Dressurpferdes und Arbeiten an der Longe.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Dressurreiten der Klasse L, Arbeit an der Longe mit einem jungen und mit einem Korrekturpferd.
-- 21. Praktische Übungen/Springen
+- 1. Semester
+Dressurreiten der Klasse L; Arbeit an der Longe mit einem jungen und mit einem Korrekturpferd.
+- 21. PRAKTISCHE ÜBUNGEN/SPRINGEN
 Bildungs- und Lehraufgabe:
-Vorstellen eines Springpferdes, Arbeit an der Longe.
+Vorstellen eines Springpferdes und Arbeit an der Longe.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Springreiten der Klasse L, Arbeit an der Longe mit einem Springpferd, Freispringen.
-- 22. Praktische Übungen
+- 1. Semester
+Springreiten der Klasse L; Arbeit an der Longe mit einem Springpferd; Freispringen.
+- 22. PRAKTISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Vorstellen von Pferden, Arbeit an der Longe.
+Vorstellen von Pferden und Arbeit an der Longe.
 Lehrstoff:
-- 2. Semester (2 Wochenstunden)
-Dressur- bzw. Springreiten der Klasse L/M bzw. Vielseitigkeitsreiten der Klasse L - nach Wahl.
-- 3. Semester (5 Wochenstunden)
-Dressur- bzw. Springreiten der Klasse M bzw. Vielseitigkeitsreiten der Klasse M.
-- 4. Semester (5 Wochenstunden)
-Dressur- und Springreiten der Klasse M oder Dressur- und Vielseitigkeitsreiten der Klasse M, Korrektur eines Pferdes.
-- 23. Praktisch-methodische Übungen/Dressur
+- 3. Semester
+Dressur- oder Spring- oder Vielseitigkeitsreiten bis Klasse M.
+- 4. Semester
+Dressur- und Springreiten der Klasse M oder Dressur- und Vielseitigkeitsreiten der Klasse M; Korrektur eines Pferdes.
+- 23. PRAKTISCH-METHODISCHE ÜBUNGEN/DRESSUR
 Bildungs- und Lehraufgabe:
 Wissen um die Praxis des Unterrichts im Dressurreiten.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-Unterrichtserteilung bis zu den Anforderungen der Klasse L, Ausbildung eines Anfängerreiters an der Longe, Korrektur eines Reiters an der Longe.
-- 24. Praktisch-methodische Übungen/Springen
+- 1. Semester
+Unterrichtserteilung bis zu den Anforderungen der Klasse L; Ausbildung eines Anfängerreiters an der Longe; Korrektur eines Reiters an der Longe.
+- 24. PRAKTISCH-METHODISCHE ÜBUNGEN/SPRINGEN
 Bildungs- und Lehraufgabe:
 Wissen um die Praxis des Unterrichts im Springreiten.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-Unterrichtserteilung bis zu den Anforderungen der Klasse L, Ausbildung und Korrektur des Springstils des Reiters.
-- 25. Praktisch-methodische Übungen
+- 1. Semester
+Unterrichtserteilung bis zu den Anforderungen der Klasse L; Ausbildung und Korrektur des Springstils des Reiters.
+- 25. PRAKTISCH-METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
 Wissen um die Praxis des Übungsbetriebes.
 Lehrstoff:
-- 2. Semester (5 Wochenstunden)
-Erteilen von Unterricht nach den Anforderungen der Klasse L/M in Dressur oder Springen oder der Klasse L in Vielseitigkeit.
-- 3. Semester (5 Wochenstunden)
+- 3. Semester
 Erteilen von Unterricht nach den Anforderungen der Klasse M in Dressur oder Springen oder Vielseitigkeit.
-- 4. Semester (7 Wochenstunden)
+- 4. Semester
 Erteilen von Unterricht nach den Anforderungen der Klasse M im Dressur- und Springreiten oder Dressur- und Vielseitigkeitsreiten.
-- 26. Konditionsschulung
+26. KONDITIONSSCHULUNG
 Bildungs- und Lehraufgabe:
-Wissen um die verschiedenen Formen der Zweckgymnastik, des Konditionstrainings bzw. des Fitneßsports als Voraussetzung für einen spartengerechten Unterricht.
+Wissen um die verschiedenen Formen der Zweckgymnastik, des Konditionstrainings bzw. des Fitnesssports als Voraussetzung für einen spartengerechten Unterricht.
 Lehrstoff:
-- 3. Semester (2 Wochenstunden)
-Praktische Maßnahmen (zB Betriebs- und Organisationsformen), die für das Erarbeiten der richtigen Voraussetzungen zum Ausüben der Sportsparte notwendig sind. Anlegen eines speziellen Übungsschatzes.
-- 27. Voltigieren
+- 2. Semester
+Praktische Maßnahmen (zB Betriebs- und Organisationsformen), die für das Erarbeiten der richtigen Voraussetzungen zum Ausüben der Sportsparte notwendig sind; Anlegen eines speziellen Übungsschatzes.
+27. VOLTIGIEREN
 Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen der Voltigierlehre, Wissen um die Praxis
-des Übungsbetriebes.
+Wissen um die Grundlagen der Voltigierlehre und um die Praxis des Übungsbetriebes.
 Lehrstoff:
-- 4. Semester (3 Wochenstunden)
-Grund- und Pflichtübungen, Planung des Voltigierunterrichtes, Unterricht in den Grundübungen und Pflichtübungen, Voltigiergymnastik.
-- 28. Exkursionen
-Bildungs- und Lehraufgabe:
-Erweitern des Fachwissens.
-Lehrstoff:
-1., 2. und 3. Semester (nach Vereinbarung)
-Lehrausgänge in einschlägige Industriebetriebe, Zuchtanstalten, Reiteinrichtungen usw.
+- 4. Semester
+Grund- und Pflichtübungen; Planung des Voltigierunterrichtes;
+Unterricht in den Grundübungen und Pflichtübungen;
+Voltigiergymnastik.
 
 ## Anl. 1/5
 <!-- {"label":"Anl. 1/5","id":"NOR12124252","since":"1992-09-01"} -->
@@ -1730,1544 +1504,814 @@ Lehrstoff:
 Lehrausgänge in einschlägige Industriebetriebe, Zuchtinstitutionen, Reitschulen mit Voltigiergruppen usw.
 
 ## Anl. 1/6
-<!-- {"label":"Anl. 1/6","id":"NOR12124253","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 1/6","id":"NOR40054480","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage A.6
---------------
 AUSBILDUNG VON LEHRERN FÜR GESPANNFAHREN
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrern für Gespannfahren hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrers für Gespannfahren vertraut zu machen. Lehrer für Gespannfahren im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und auf den Leistungssport vorzubereiten.
 II. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß und daneben in Klammern das gesamte
-Stundenausmaß im Falle der Einbeziehung des Fernunterrichtes
-angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß bei Wochen- ausmaß bei
-stunden Einbe- stunden Einbe-
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
+Unterrichtsgegenstände. Die Aufteilung der Stunden innerhalb der
+einzelnen Semester erfolgt durch den Schulleiter.)
+____________________________________________________________________
+1. Semester 2. Semester 3. Semester Summe
+____________________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion ........... 1,0 (5,0) - -
-2. Deutsch ............ 0,5 (2,5) - -
-3. Lebende Fremdsprache - - 0,5 (2,5)
+1. Religion ............ 5,0 - - 5,0
+2. Deutsch ............. 2,5 - - 2,5
+3. Lebende Fremdsprache - 2,5 - 2,5
 4. Politische Bildung
 und
-Organisationslehre 0,5 (2,5) - -
+Organisationslehre .. 2,5 - - 2,5
 5. Betriebskunde und
 Kaufmännisches
-Rechnen ............ 0,5 (2,5) - -
+Rechnen ............. 2,5 - - 2,5
 6. Geschichte der
-Leibesübungen
-(des Sports) ....... 0,5 (2,5) - -
+Leibesübungen (des
+Sports) ............. 2,5 - - 2,5
 7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitserziehung) 2,0 (10,0) 1,0 (5,0)
-8. Erste Hilfe ........ - - 1,0 (5,0)
+(funktionelle
+Anatomie, Physiologie
+und Gesundheitslehre) 10,0 5,0 - 15,0
+8. Erste Hilfe ......... - 5,0 - 5,0
 9. Sportpsychologie und
-Lebenskunde ........ 1,0 (5,0) - -
+Lebenskunde ......... 5,0 - 5,0 10,0
 10. Pädagogik, Didaktik
-und Methodik ....... 0,5 (2,5) 1,0 (5,0)
+und Methodik ........ 2,5 5,0 5,0 12,5
 11. Trainings- und
-Bewegungslehre ..... 1,0 (5,0) 1,0 (5,0)
-12. Fahrtheorie ........ 2,0 (10,0) 2,0 (10,0)
+Bewegungslehre ...... 5,0 5,0 - 10,0
+12. Fahrtheorie ......... 10,0 10,0 5,0 25,0
 13. Beschirrungs- und
-Wagenkunde ......... 1,0 (5,0) 0,5 (2,5)
-14. Pferdehaltung ...... 1,0 (5,0) 0,5 (2,5)
+Wagenkunde .......... 5,0 2,5 5,0 12,5
+14. Pferdehaltung ....... 5,0 2,5 - 7,5
 15. Exterieurlehre und
-Veterinärkunde ..... 1,5 (7,5) 2,0 (10,0)
+Veterinärkunde ...... 7,5 10,0 2,5 20,0
 16. Organisation des
 Reit- und Fahrsports,
 Turnierwesen und
-Sportstättenbau .... 1,0 (5,0) 1,0 (5,0)
+Sportstättenbau ..... 5,0 5,0 7,5 17,5
 17. Audiovisuelle
 Hilfsmittel und
-Fachliteratur ...... - - 0,5 (2,5)
+Fachliteratur ....... - 2,5 - 2,5
 18. Seminar für
-Fachfragen.......... 0,5 (2,5) 1,0 (5,0)
+Fachfragen .......... 2,5 5,0 5,0 12,5
+____________________________________________________________________
+72,5 60,0 35,0 167,5
 II. Praxis
-19. Praktische Übungen 2,0 (10,0) 9,0 (45,0)
+19. Praktische Übungen .. 10,0 45,0 30,0 85,0
 20. Praktisch-methodische
-Übungen ............ 6,0 (30,0) 6,0 (30,0)
-21. Konditionsschulung - - 0,5 (2,5)
----------------------------------------------
-22,5 (112,5) 27,5 (137,5)
-=============================================
----------------------------------------------------------------------
-3. Semester
-(Gesamtausmaß
-Wochen- bei Einbeziehung Summe
-stunden des
-Fernunter-
-richtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-I. Theorie
-1. Religion ........... - - 1,0 (5,0)
-2. Deutsch ............ - - 0,5 (2,5)
-3. Lebende Fremdsprache - - 0,5 (2,5)
-4. Politische Bildung
-und Organisationslehre - - 0,5 (2,5)
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ............ - - 0,5 (2,5)
-6. Geschichte der
-Leibesübungen
-(des Sports) ....... - - 0,5 (2,5)
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitserziehung) - - 3,0 (15,0)
-8. Erste Hilfe ........ - - 1,0 (5,0)
-9. Sportpsychologie und
-Lebenskunde ........ 1,0 (5,0) 2,0 (10,0)
-10. Pädagogik, Didaktik
-und Methodik ....... 1,0 (5,0) 2,5 (12,5)
-11. Trainings- und
-Bewegungslehre ..... - - 2,0 (10,0)
-12. Fahrtheorie ........ 1,0 (5,0) 5,0 (25,0)
-13. Beschirrungs- und
-Wagenkunde ......... 1,0 (5,0) 2,5 (12,5)
-14. Pferdehaltung ...... - - 1,5 (7,5)
-15. Exterieurlehre und
-Veterinärkunde ..... 0,5 (2,5) 4,0 (20,0)
-16. Organisation des
-Reit- und Fahrsports,
-Turnierwesen und
-Sportstättenbau .... 1,5 (7,5) 3,5 (17,5)
-17. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ...... - - 0,5 (2,5)
-18. Seminar für
-Fachfragen ......... 1,0 (5,0) 2,5 (12,5)
-II. Praxis
-19. Praktische Übungen 6,0 (30,0) 17,0 (85,0)
-20. Praktisch-methodische
-Übungen ............ 8,0 (40,0) 20,0 (100,0)
-21. Konditionsschulung - - 0,5 (2,5)
----------------------------------------------
-21,0 (105,0) 71,0 (355,0)
-=============================================
-B. Unterrichtspraxis
-Zwischen den einzelnen Semestern ist eine viermonatige Praxis an
-einer behördlich genehmigten Reitschule und/oder Schule für
-Gespannfahren oder bei einem dem Bundesfachverband für Reiten und
-Fahren angeschlossenen Reit- und/oder Fahrverein zu erbingen
-(Anm.: richtig: erbringen).
-C. Freigegenstände
-- 22. Exkursionen (in Kursform) während der Semester nach Vereinbarung.
+Übungen ............. 30,0 30,0 40,0 100,0
+21. Konditionsschulung .. - 2,5 - 2,5
+____________________________________________________________________
+40,0 77,5 70,0 187,5
+____________________________________________________________________
+Summe: 112,5 137,5 105,0 355,0
+____________________________________________________________________
+III. Unterrichtspraxis
+Zwischen den einzelnen Semestern ist eine viermonatige Praxis an einer behördlich genehmigten Reitschule und/oder Schule für Gespannfahren oder bei einem dem Bundesfachverband für Reiten und Fahren angeschlossenen Reit- und/oder Fahrverein zu erbringen.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Der Bildungsgang wird in drei Semestern durchgeführt. Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgefürhrt (Anm.: richtig: durchgeführt) werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
-In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrers für Gespannfahren Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
+Der Bildungsgang wird in drei Semestern durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrers für Gespannfahren Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
-Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-siehe Sportlehrerausbildung (Anlage A.1)
+Siehe Anlage A. 1 Abschnitt IV.
 Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu raffen.
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
 V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
-Siehe Abschnitt IV.
-- 2. Deutsch
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Verbessern des mündlichen und schriftlichen Ausdrucks.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Abfassen von Berichten und Eingaben an Behörden, Aufbau von Referaten, Schreiben von wichtigen Fremdwörtern und Ausdrücken im Fahrsport. Hinweise auf die einschlägige Fachliteratur.
-- 3. Lebende Fremdsprache
+- 1. Semester
+Abfassen von Berichten und Eingaben an Behörden; Referate und Diskussionen (sportrelevante Themen); Umgang mit der Fachterminologie im Fahrsport.
+- 3. LEBENDE FREMDSPRACHE
 Bildungs- und Lehraufgabe:
-Verbesserung der Sprechfertigkeit; Einführung in die Sportsprache.
+Verbesserung der Sprechfertigkeit. Einführung in die Sportsprache.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Einfache grammatikalische Regeln, Erweitern des fachspezifischen Wortschatzes.
-- 4. Politische Bildung und Organisationslehre
+- 2. Semester
+Einfache grammatikalische Regeln; Erweitern des fachspezifischen Wortschatzes.
+- 4. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Hinführen zum Verständnis für und zum verantwortungsvollen Gebrauch von staatsbürgerlichen und sportpolitischen Institutionen.
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zu politischer Mitverantwortung. Wissen um den Aufbau des österreichischen Sports.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Stellenwert und Organisation des Sports im Rahmen der bundesstaatlichen demokratischen Staatsform Österreichs; organisatorischer Aufbau und gesetzliche Verankerung des Sports.
-- 5. Betriebskunde und kaufmännisches Rechnen
+- 1. Semester
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Fahrsports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 5. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
 Bildungs- und Lehraufgabe:
-Anleitung zur ökonomischen Führung eines Betriebes (Vereins, usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge.
+Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+- 1. Semester
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+- 1. Semester
 Entwicklung des Sports mit besonderer Berücksichtigung des Fahrsports; die Olympischen Spiele in der Antike und Neuzeit.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+- 7. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
 Bildungs- und Lehraufgabe:
-Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Lehrers für Gespannfahren im Breiten- und Gesundheitssport; Hinweise auf den Leistungssport; Genaue Kenntnis des menschlichen Körpers und seiner Funktionen; Erkennen und Vermeiden von Störungen am Bewegungsapparat; Verständnis für die Grenzen der menschlichen Leistungsfähigkeit; Wissen um grundsätzliche Fragen der Sporthygiene; Verstehen der Problematik des Dopings.
+Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Lehrers für Gespannfahren im Breiten- und Gesundheitssport mit Hinweisen auf den Leistungssport. Vermittlung genauer Kenntnis des menschlichen Körpers, um Störungen am Bewegungsapparat und seinen Funktionen erkennen und vermeiden zu können. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, Wissen um grundsätzliche Fragen der Sporthygiene und Verstehen der Problematik des Dopings.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+- 1. Semester
 Aufbau des Skeletts und des Stütz- und Bewegungsapparates; Aufbau und Funktion der Zelle; Gewebelehre; Muskel und Muskelstoffwechsel; Herz und Kreislauf; Doping: Bestimmungen, Arten, Auswirkungen.
-- 2. Semester (1 Wochenstunde)
+- 2. Semester
 Wiederholen wichtiger Teile; Entstehung einer Bewegung; Herz und Kreislauf; Ernährung und Verdauung; Nervensystem; physiologische Besonderheiten der Altersgruppen; Schäden am Bewegungsapparat; Muskelfunktionen; Tests; Leistungsdiagnostik; Hygiene im Sport.
-- 8. Erste Hilfe
+8. ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um in Ernstfall
-Hilfe leisten zu können.
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport eines Verletzten; Verbandslehre.
-- 9. Sportpsychologie und Lebenskunde
+- 2. Semester
+Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich, usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport eines Verletzten; Verbandslehre.
+- 9. SPORTPSYCHOLOGIE UND LEBENSKUNDE
 Bildungs- und Lehraufgabe:
 Wissen um eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+- 1. Semester
 Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit.
-- 3. Semester (1 Wochenstunde)
+- 3. Semester
 Wettkampfbetreuung; Gruppendynamik und Führungsverhalten;
-Psychoregulation; Konfliktlösung und Gesprächsführung;
+Psychoregulation; Konfliktlösnug und Gesprächsführung;
 spartenspezifische Schwerpunkte.
-- 10. Pädagogik, Didaktik und Methodik
+- 10. PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
-Wissen um richtige Maßnahmen zur Führung und Ausbildung von
-Erwachsenen und Jugendlichen.
+Wissen um richtige Maßnahmen zur Führung und Ausbildung von Erwachsenen und Jugendlichen.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+- 1. Semester
 Grundbegriffe der Pädagogik, Didaktik und Methodik mit Hinweisen auf den Fahrsport.
-- 2. Semester (1 Wochenstunde)
-Erziehungsziele; der Lehrer für Gespannfahren als Erzieher; Gliederung einer Trainingseinheit; Lehrmethoden, methodische Hilfsmittel.
-- 3. Semester (1 Wochenstunde)
+- 2. Semester
+Erziehungsziele; der Lehrer als Erzieher; Gliederung einer Trainingseinheit; Lehrmethoden; methodische Hilfsmittel.
+- 3. Semester
 Unterrichtsanalyse (Lehrmethoden, Unterrichtsplanung, Planung und Verwendung methodischer Hilfen).
-- 11. Trainings- und Bewegungslehre
+- 11. TRAININGS- UND BEWEGUNGSLEHRE
 Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen für die Vorbereitung und Durchführung eines sachgemäßen Übungsbetriebes und um trainingstheoretische Grundlagen für die Trainingsplanung und -gestaltung sowie um die Grundlagen der Bewegungslehre und der spartenspezifischen Bewegungsabläufe.
+Wissen um die Grundlagen für die Vorbereitung und Durchführung eines sachgemäßen Übungsbetriebes und um trainingstheoretische Grundlagen für die Trainingsplanung und –gestaltung sowie um die Grundlagen der Bewegungslehre und der spartenspezifischen Bewegungsabläufe.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Leistungsbestimmende Faktoren; funktionelle Anpassung; Belastungskomponenten.
-Trainingsziele, -inhalte, -mittel und -methoden; Training der motorischen Eigenschaften.
-Entwicklung der sportlichen Leistungsfähigkeit; Besonderheiten im Übungsbetrieb mit Jugendlichen.
-Trainingsplanung; Regeneration; Testverfahren.
-- 2. Semester (1 Wochenstunde)
+- 1. Semester
+Leistungsbestimmende Faktoren; funktionelle Anpassung; Belastungskomponenten; Trainingsziele, -inhalte, -mittel und -methoden; Training der motorischen Eigenschaften; Entwicklung der sportlichen Leistungsfähigkeit; Besonderheiten im Übungsbetrieb mit Jugendlichen; Trainingsplanung; Regeneration; Testverfahren.
+- 2. Semester
 Sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit, Ästhetik usw.); sportmotorische Grundeigenschaften und sportmotorische Eigenschaften (Kraft, Schnelligkeit, Ausdauer usw.); Bewegungseigenschaften (Grob- und Feinkoordination usw.) und ihre Verbesserung.
-- 12. Fahrtheorie
+12. FAHRTHEORIE
 Bildungs- und Lehraufgabe:
 Wissen über die Bewegungslehre und Mechanik des Pferdes sowie die Grundzüge der Fahrlehre. Erstellung von Ausbildungsplänen. Didaktik des Fahrens. Grundsätze des Systems Achenbach und der ungarischen Fahrweise sowie Wissen um den Ausbildungsgang von der Remonte zum Wagenpferd.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Fahrlehrgerät, Gangarten des Wagenpferdes, Straßenverkehrsordnung, Grundsätze des Ein - und Zweispännigfahrens nach dem System Achenbach und dem ungarischen Fahrstil, Korrektur von Fahrfehlern und Unarten.
-- 2. Semester (2 Wochenstunden)
-Unterricht am Fahrlehrgerät (4spännig), Grundsätze des Vierspännigfahrens nach dem System Achenbach und dem ungarischen Fahrstil. Erstellen von Ausbildungsplänen für Wagenpferde und den Fahrunterricht, Straßenverkehrsordnung.
-- 3. Semester (1 Wochenstunde)
-Die ungarischen Fahrzügel und ihre Anwendung, Verwendung und Wirkung der Doppellonge. Ausbildungsgang des jungen Wagenpferdes.
-- 13. Beschirrungs- und Wagenkunde
+- 1. Semester
+Fahrlehrgerät; Gangarten des Wagenpferdes; Straßenverkehrsordnung; Grundsätze des Ein- und Zweispännigfahrens nach dem System Achenbach und dem ungarischen Fahrstil; Korrektur von Fahrfehlern und Unarten.
+- 2. Semester
+Unterricht am Fahrlehrgerät (vierspännig); Grundsätze des Vierspännigfahrens nach dem System Achenbach und dem ungarischen Fahrstil; Erstellen von Ausbildungsplänen für Wagenpferde und den Fahrunterricht; Straßenverkehrsordnung.
+- 3. Semester
+Die ungarischen Fahrzügel und ihre Anwendung; Verwendung und Wirkung der Doppellonge; Ausbildungsgang des jungen Wagenpferdes.
+- 13. BESCHIRRUNGS- UND WAGENKUNDE
 Bildungs- und Lehraufgabe:
 Kenntnisse der Beschirrung und Anspannungsarten für Ein-, Zwei- und Vierspänner. Kennen der Hauptteile des Wagens und der einzelnen Wagentypen sowie der Sonderanspannungen.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Brustblatt- und Kummetgeschirre für Ein- und Zweispänner, Fahrzäume und Gebisse. Hilfszügel und Peitschen. Pflege und Reinigung der Geschirre und des Wagens. An- und Abschirren, An- und Ausspannen eines Ein- und Zweispänners. Hauptbestandteile und Einzelteile eines Wagens.
-- 2. Semester (0,5 Wochenstunden)
-Beschirrung und Anspannen eines Viererzuges. Vertiefen des Wissens in der Wagenkunde. Behelfsmäßige Instandsetzung der Wagen und der Geschirre. Longierausrüstung (einfache Longe und Doppellonge).
-- 3. Semester (1 Wochenstunde)
+- 1. Semester
+Brustblatt- und Kummetgeschirre für Ein- und Zweispänner; Fahrzäume und Gebisse; Hilfszügel und Peitschen; Pflege und Reinigung der Geschirre und des Wagens; An- und Abschirren; An- und Ausspannen eines Ein- und Zweispänners; Hauptbestandteile und Einzelteile eines Wagens.
+- 2. Semester
+Beschirrung und Anspannen eines Viererzuges; Vertiefen des Wissens in der Wagenkunde; Behelfsmäßige Instandsetzung der Wagen und der Geschirre; Longierausrüstung (einfache Longe und Doppellonge).
+- 3. Semester
 Beschirrung und Anspannung von Tandem, Rondom, Einhorn, ungarischem Fünfergespann, römischem Kampfwagen und Sechserzug.
-- 14. Pferdehaltung
+14. PFERDEHALTUNG
 Bildungs- und Lehraufgabe:
-Wissen um die Ernährung, Unterbringung und Pflege des Pferdes, der Organisation des Stalldienstes, der Tierschutzbestimmungen und des Pferdetransportes.
+Wissen um die Ernährung, Unterbringung und Pflege des Pferdes, um die Organisation des Stalldienstes, die Tierschutzbestimmungen und den Pferdetransport.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Futtermittel, deren Lagerung und Anwendung, Füttern und Tränken, Pferdepflege, Stallarbeit, Organisation des Stalldienstes.
-- 2. Semester (0,5 Wochenstunden)
-Bandagieren, Pflege des Langhaares, Hufpflege, Hufbeschlag, Tierschutzbestimmungen, Transport von Pferden und Fahrzeug. Wartung von Stallanlagen und Anlagen für Fahrbewerbe.
-- 15. Exterieurlehre und Veterinärkunde
+- 1. Semester
+Futtermittel, deren Lagerung und Anwendung; Füttern und Tränken; Pferdepflege; Stallarbeit; Organisation des Stalldienstes.
+- 2. Semester
+Bandagieren; Pflege des Langhaares; Hufpflege; Hufbeschlag; Tierschutzbestimmungen; Transport von Pferden und Fahrzeug; Wartung von Stallanlagen von und Anlagen für Fahrbewerbe.
+- 15. EXTERIEURLEHRE UND VETERINÄRKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die Exterieurlehre; Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
+Wissen um die Exterieurlehre. Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Exterieur der Pferde, Farben, Abzeichen, Pferderassen; Anatomie und Physiologie des Pferdes. Bewegungsapparat und Hufbeschlag, Pferdekrankheiten und ihre vorsorgliche Behandlung. Erste Hilfe bei Pferden, Verbände.
-- 2. Semester (2 Wochenstunden)
-Beurteilung eines Pferdes, Beurteilung des Ganges; Gewährsmängel, Bestimmung des Alters, Kenntnisse der Anatomie und Physiologie des Pferdes; Doping.
-- 3. Semester (0,5 Wochenstunden) Veterinärmedizinische Grundlagen für richtiges Training eines Pferdes.
-Festigen des Stoffes des 1. und 2. Semesters; Zusammenstellung eines Viererzuges.
-- 16. Organisation des Reit- und Fahrsports, Turnierwesen und Sportstättenbau
+- 1. Semester
+Exterieur des Pferdes; Farben, Abzeichen, Pferderassen; Anatomie und Physiologie des Pferdes; Bewegungsapparat und Hufbeschlag; Pferdekrankheiten und ihre vorsorgliche Behandlung; erste Hilfe bei Pferden; Verbände.
+- 2. Semester
+Beurteilung eines Pferdes; Beurteilung des Ganges; Gewährsmängel; Bestimmung des Alters; Kenntnisse der Anatomie und Physiologie des Pferdes; Doping.
+- 3. Semester
+Veterinärmedizinische Grundlagen für richtiges Training eines Pferdes. Festigen des Stoffes des 1. und 2. Semesters; Zusammenstellung eines Viererzuges.
+- 16. ORGANISATION DES REIT- UND FAHRSPORTS, TURNIERWESEN UND
+SPORTSTÄTTENBAU
 Bildungs- und Lehraufgabe:
 Wissen um die internationalen und nationalen Organisationen des Fahrsports, die Österreichische Turnierordnung, den Parcours- und Geländebau und die Straßenverkehrsordnung.
-- 1. Semester (1 Wochenstunde)
-Organisation und Aufgaben der Federation Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reit- und Fahrsport, Bestimmungen der Österreichischen Turnierordnung.
-- 2. Semester (1 Wochenstunde)
-Organisation und Durchführung eines Fahr-Turniers, Einführung in den Parcours- und Geländebau.
-- 3. Semester (1,5 Wochenstunden)
-Wiederholen des Lehrstoffes des 1. und 2. Semesters. Reglement General und Reglement Particulier der FEI.
-- 17. Audiovisuelle Hilfsmittel und Fachliteratur
+Lehrstoff:
+- 1. Semester
+Organisation und Aufgaben der Fédération Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reit- und Fahrsport; Bestimmungen der Österreichischen Turnierordnung.
+- 2. Semester
+Organisation und Durchführung eines Fahr-Turniers; Einführung in den Parcours- und Geländebau.
+- 3. Semester
+Wiederholen des Lehrstoffes des 1. und 2. Semesters; Règlement General und Règlement Particulier der Fédération Equestre Internationale.
+- 17. AUDIOVISUELLE HILFSMITTEL UND FACHLITERATUR
 Bildungs- und Lehraufgabe:
-Wissen um den Gebrauch der audiovisuellen Hilfsmittel und der
-einschlägigen Fachliteratur.
-Lehrstoff
-- 2. Semester (0,5 Wochenstunden)
-Audiovisuelle Hilfsmittel und ihre Verwendung in der Praxis. Spezielle Fachliteratur.
-- 18. Seminar für Fachfragen
+Wissen um den Gebrauch der audiovisuellen Hilfsmittel und der einschlägigen Fachliteratur.
+Lehrstoff:
+- 2. Semester
+Audiovisuelle Hilfsmittel und ihre Verwendung in der Praxis; spezielle Fachliteratur.
+- 18. SEMINAR FÜR FACHFRAGEN
 Bildungs- und Lehraufgabe:
 Wissen um spezielle Themen des Gespannfahrens.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden) Wettkampfkonditionierung.
-- 2. Semester (1 Wochenstunde)
-Typische Verletzungen, ihre Vermeidung und Behandlung, Betreuung vor, während und nach dem Wettkampf.
-- 3. Semester (1 Wochenstunde)
+- 1. Semester
+Wettkampfkonditionierung.
+- 2. Semester
+Typische Verletzungen, ihre Vermeidung und Behandlung; Betreuung vor, während und nach dem Wettkampf.
+- 3. Semester
 Spezielle Themen des Fahrwesens.
-- 19. Praktische Übungen
+19. PRAKTISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Vorstellen und Fahren eines Ein-, Zwei- und Vierspänners im Straßenverkehr, im Gelände. Dressur- und Hindernisfahren, Ausbildung an der Doppellonge auch von Remonten.
+Vorstellen und Fahren eines Ein-, Zwei- und Vierspänners im Straßenverkehr und im Gelände. Dressur- und Hindernisfahren. Ausbildung an der Doppellonge auch von Remonten.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Fahren eines Ein- und Zweispänners im Straßenverkehr, in der Dressur und zwischen Hindernissen. Arbeit an der Doppellonge mit einem ausgebildeten Pferd.
-- 2. Semester (9 Wochenstunden)
-Fahren eines Zweispänners in Dressurklasse A bis M, Fahren eines Viererzuges im Straßenverkehr, im Gelände, in der Dressur und zwischen Hindernissen. Arbeit an der Doppellonge (3 Stufen) mit einem ausgebildeten Fahrpferd und einer Remonte.
-- 3. Semester (6 Wochenstunden)
-Anspannen und Fahren mit den Sonderanspannungsarten, Ausbildung einer Remonte.
-- 20. Praktisch-methodische Übungen
+- 1. Semester
+Fahren eines Ein- und Zweispänners im Straßenverkehr, in der Dressur und zwischen Hindernissen; Arbeit an der Longe und an der Doppellonge mit einem ausgebildeten Pferd.
+- 2. Semester
+Fahren eines Zweispänners in Dressur Klasse L bis S; Fahren im Straßenverkehr, im Gelände, in der Dressur und zwischen Hindernissen; Arbeit an der Longe und an der Doppellonge mit einem ausgebildeten Fahrpferd und einer Remonte.
+- 3. Semester
+Anspannen von und Fahren mit Viererzug und Sonderanspannungsarten; Ausbildung einer Remonte.
+- 20. PRAKTISCH-METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Wissen um die Praxis des Übungbetriebes.
+Wissen um die Praxis des Übungsbetriebes.
 Lehrstoff:
-- 1. Semester (6 Wochenstunden)
-Erteilen von Unterricht am Fahrlehrgerät und am Bock, am Ein- und Zweispänner in Dressur, Straßenverkehr und im Gelände sowie zwischen Hindernissen.
-- 2. Semester (6 Wochenstunden)
-Unterrichtserteilung am Fahrlehrgerät und am Bock für Vierspänner sowie Unterrichtserteilung an der Doppellonge.
-- 3. Semester (8 Wochenstunden)
-Unterricht am Bock für Sonderanspannungen und an der Doppellonge mit Remonten.
-- 21. Konditionsschulung
+- 1. Semester
+Erteilen von Unterricht am Fahrlehrgerät und auf dem Bock, am Ein- und Zweispänner in Dressur, im Straßenverkehr und im Gelände sowie zwischen Hindernissen.
+- 2. Semester
+Unterrichtserteilung am Fahrlehrgerät (ein-, zwei- und vierspännig) und auf dem Bock in Dressur; Gelände inklusive Fahren von Marathonhindernissen; Hindernisfahren für Ein- und Zweispänner sowie Unterrichtserteilung bezüglich Doppellonge und Vorbereitung von Turnieranfängern (Ein- und Zweispänner).
+- 3. Semester
+Unterricht auf dem Bock für Viererzug und Sonderanspannungen und an der Doppellonge mit Remonten.
+- 21. KONDITIONSSCHULUNG
 Bildungs- und Lehraufgabe:
 Einführen in die diversen Formen der Zweckgymnastik des Konditionstrainings.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Schaffen der konditionellen Voraussetzungen zum Ausüben des Fahrsports. Verbessern der Kondition durch Betriebs- und Organisationsformen, Anlegen eines Übungsschatzes.
-- 22. Exkursionen
-Bildungs- und Lehraufgabe:
-Erweitern des Fachwissens.
-Lehrstoff:
-- 1. und 2. Semester (nach Vereinbarung)
-Lehrausgänge in einschlägige Industriebetriebe, Zuchtinstitutionen, Reitschulen mit Fahrbetrieb.
+- 2. Semester
+Schaffen der konditionellen Voraussetzungen zum Ausüben des Fahrsports; Verbessern der Kondition durch Betriebs- und Organisationsformen; Anlegen eines Übungsschatzes.
 
 ## Anl. 1/7
-<!-- {"label":"Anl. 1/7","id":"NOR12124254","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 1/7","id":"NOR40054481","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage A.7
---------------
-AUSBILDUNG VON BERG- UND SKIFÜHRERN
+**AUSBILDUNG VON BERG- UND SKIFÜHRERN**
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Berg- und Skiführern hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf den § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer mit der erzieherischen, fachlichen und verantwortungsvollen Aufgabe eines Berg- und Skiführers vertraut zu machen.
+Der Lehrgang zur Ausbildung von Berg- und Skiführern hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf den § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer mit der erzieherischen, fachlichen und verantwortungsvollen Aufgaben eines Berg- und Skiführers vertraut zu machen.
 Berg- und Skiführer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, eine mit dritten Personen vereinbarte Tour sicher und fachkundig zu leiten oder einen dem alpinen Lehrwesen entsprechenden Unterricht im Alpinwesen vorzubereiten und zu leiten.
 II. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß und daneben in Klammern das gesamte
-Stundenausmaß im Falle der Einbeziehung von Formen des
-Fernunterrichts angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß bei Wochen- ausmaß bei
-stunden Einbe- stunden Einbe- Summe
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
+Unterrichtsgegenstände. Die Aufteilung der Stunden innerhalb der
+einzelnen Semester erfolgt durch den Schulleiter.)
+____________________________________________________________________
+1. Semester 2. Semester Summe
+____________________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion ....... 1,0 (5,0) - - 1,0 (5,0)
-2. Deutsch ........ 1,0 (5,0) - - 1,0 (5,0)
-3. Lebende
-Fremdsprache ... 2,0 (10,0) - - 2,0 (10,0)
-4. Politische
-Bildung und
-Organisations-
-lehre .......... 0,5 (2,5) - - 0,5 (2,5)
-5. Betriebskunde
-und
-Kaufmännisches
-Rechnen ........ 1,5 (7,5) - - 1,5 (7,5)
-6. Geschichte des
-Sports (der
-Alpinistik ..... 0,5 (2,5) - - 0,5 (2,5)
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheits-
-erziehung) ..... 1,5 (7,5) - - 1,5 (7,5)
-8. Erste Hilfe .... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-9. Sportpsychologie
-und Lebenskunde 1,5 (7,5) - - 1,5 (7,5)
-10. Pädagogik,
-Didaktik,
-Methodik,
-Tourenplanung
-und -führung ... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-11. Bewegungslehre
-und Biomechanik 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
-12. Trainingslehre 1,0 (5,0) - - 1,0 (5,0)
-13. Alpine Gefahren
-und Unfallkunde 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-14. Wetterkunde .... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-15. Orientierungs-
-und Kartenkunde 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-16. Schnee- und
-Lawinenkunde ... 3,0 (15,0) 1,0 (5,0) 4,0 (20,0)
-17. Gerätekunde und
-Ausrüstung ..... 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
-18. Biwakkunde ..... - - 0,5 (2,5) 0,5 (2,5)
-19. Gletscherkunde - - 0,5 (2,5) 0,5 (2,5)
-20. Alpine
-Geographie
-und Geologie ... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-21. Tier- und
-Pflanzenwelt,
-Natur- und
-Umweltschutz ... 1,0 (5,0) - - 1,0 (5,0)
-22. Skilanglauf und
-Skiwandern ..... 0,5 (2,5) - - 0,5 (2,5)
+1. Religion .................... 5,0 - 5,0
+2. Deutsch ..................... 2,5 - 2,5
+3. Lebende Fremdsprache ........ 10,0 - 10,0
+4. Politische Bildung und
+Organisationslehre .......... 2,5 - 2,5
+5. Betriebskunde, Kaufmännisches
+Rechnen und Berufskunde ..... 2,5 2,5 5,0
+6. Geschichte des Sports (der
+Alpinistik) ................. 2,5 - 2,5
+7. Sportbiologie (Funktionelle
+Anatomie, Physiologie und
+Gesundheitserziehung) ....... 5,0 2,5 7,5
+8. Erste Hilfe ................. 5,0 5,0 10,0
+9. Sportpsychologie und
+Lebenskunde ................. 5,0 2,5 7,5
+10. Pädagogik, Didaktik,
+Methodik, Tourenplanung und
+–führung .................... 10,0 5,0 15,0
+11. Bewegungslehre und
+Biomechanik ................. 5,0 5,0 10,0
+12. Trainingslehre .............. 5,0 5,0 10,0
+13. Alpine Gefahren und
+Unfallkunde ................. 7,5 7,5 15,0
+14. Wetterkunde ................. 5,0 2,5 7,5
+15. Orientierungs- und
+Kartenkunde ................. 5,0 - 5,0
+16. Schnee- und Lawinenkunde
+(Theorie) ................... 5,0 5,0 10,0
+17. Gerätekunde und Ausrüstung .. 5,0 2,5 7,5
+18. Biwakkunde .................. - 2,5 2,5
+19. Gletscherkunde .............. 2,5 - 2,5
+20. Alpine Geographie und
+Geologie .................... 5,0 - 5,0
+21. Tier- und Pflanzenwelt,
+Natur- und Umweltschutz ..... 5,0 2,5 7,5
+22. Skilanglauf und Skiwandern .. 2,5 - 2,5
+____________________________________________________________________
+102,5 50,0 152,5
 II. Praxis
-23. Schnee- und
-Lawinenkunde ... 3,0 (15,0) 2,0 (10,0) 5,0 (25,0)
-24. Felsausbildung 20,0 (100,0) - - 20,0 (100,0)
-25. Eisausbildung .. - - 20,0 (100,0) 20,0 (100,0)
-26. Skiführeraus-
-bildung ........ - - 18,0 (90,0) 18,0 (90,0)
-27. Bergrettungs-
-übungen ........ 3,0 (15,0) 5,0 (25,0) 8,0 (40,0)
-28. Bergwandern .... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-29. Skilanglauf und
-Skiwandern ..... 3,0 (15,0) - - 3,0 (15,0)
-30. Alpiner Skilauf 5,0 (25,0) - - 5,0 (25,0)
--------------------------------------------------
-58,0 (290,0) 55,0 (275,0) 113,0 (565,0)
-=================================================
-B. Unterrichtspraxis
+23. Lawinenfachkurs ............. 40,0 0 40,0
+24. Felsausbildung mit
+Sportklettern ............... 100,0 0 100,0
+25. Eisausbildung mit
+Eisfallklettern ............. 30,0 75,0 105,0
+26. Skiführerausbildung ......... 0 70,0 70,0
+27. Bergrettungsübungen ......... 15,0 15,0 30,0
+28. Bergwandern ................. 2,5 0 2,5
+29. Praktisch-methodische Übungen 7,5 7,5 15,0
+30. Alpiner Skilauf ............. 25,0 - 25,0
+____________________________________________________________________
+220,0 167,5 387,5
+____________________________________________________________________
+Summe: 322,5 217,5 540,0
+____________________________________________________________________
+III. Unterrichtspraxis
 Zwischen dem 1. und 2. Semester ist eine zweiwöchige Praxis bei
 einem Berg- und (oder) Skiführer im Sinne der jeweiligen
 landesgesetzlichen Bestimmungen zu erbringen.
-C. Freigegenstände
-31. Aktuelle Fachgebiete ....... - (in 8 - 10tägigen Lehrgängen)
-32. Exkursionen ................ - (in beiden Semestern nach
-Vereinbarung)
+B. Freigegenstände
+31. Aktuelle Fachgebiete ........ 20 20 40
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Der Bildungsgang wird in zwei Semestern durchgeführt. Im ersten Semester wird neben der theoretischen auch die alpine und nordische Ski- und Felsausbildung durchgeführt. Das erste Semester beinhaltet die allgemeinen Grundlagen des Bergführens; in der Skiausbildung werden die Grundlagen von Skilanglauf und Skiwandern, in der Felsausbildung die speziellen Probleme des sehr verantwortungsvollen Berg- und Skiführerberufes behandelt, die praktisch-methodische Vertiefung des Lehrstoffes (Tourenplanung und -führung), Festigung des Eigenkönnens und Perfektionierung der Bergrettungsmethodik.
-Um Spezialleistungen vorzubereiten und zu erreichen, sind für die Alpinistik spezielle Methoden, moderne Erkenntnisse und Erfahrungen notwendig, mit denen die Lehrgangsteilnehmer vertraut zu machen sind.
-Das zweite Semester der Ausbildung beschäftigt sich mit der Eisausbildung und der Skiführertätigkeit. Zentrale Themen sind die Orientierung und, speziell im Winter, die praktische Lawinenkunde.
-Sollte der Lehrgang unter Einbeziehung von Fernunterricht durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
-In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Berg- und Skiführers Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen ist hinzuweisen.
-In den praktischen Übungen sind mehtodische (Anm.: richtig: methodische) Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Der Bildungsgang wird in zwei Semestern durchgeführt. Im ersten Semester wird neben der theoretischen auch die alpine und nordische Ski-, Eis- und Felsausbildung durchgeführt. Das erste Semester beinhaltet die allgemeinen Grundlagen des Bergführens die praktisch-methodische Vertiefung des Lehrstoffes (Tourenplanung und – führung), die Festigung des Eigenkönnens und die Perfektionierung der Bergrettungstechnik; in der Skiausbildung werden die Grundlagen des alpinen Skilaufs, Skilanglaufs und Skiwanderns, in der Eisausbildung die Grundtechniken, in der Felsausbildung die speziellen Probleme des sehr verantwortungsvollen Berg- und Skiführerberufes behandelt.
+Um spezielle Kenntnisse, Fähigkeiten und Fertigkeiten vorzubereiten und zu erreichen, sind für die Alpinistik spezielle Methoden, moderne Erkenntnisse und Erfahrungen notwendig, mit denen die Lehrgangsteilnehmer vertraut zu machen sind.
+Das zweite Semester der Ausbildung beinhaltet schwerpunktmäßig die Canyoning-, Sportkletter-, Eis- und Skiführerausbildung.
+In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Berg- und Skiführers Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung modernster Lehrmittel darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
-Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Wie Anlage A.1
+Siehe Anlage A. 1 Abschnitt IV.
 Lehrstoff:
-Aus dem in Anlage A.1 angegebenen Lehrstoff sind jene Themen auszuwählen, die in besonderer Weise dem Berufsbild entsprechen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES
-- 1. Religion
-Siehe Abschnitt IV.
-- 2. Deutsch
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Verbesserung des mündlichen und schriftlichen Ausdruckes.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+- 1. Semester
 Einführung in die Fachterminologie; Protokollführung; Führung von Diskussionen und Referaten; Schriftverkehr mit Behörden.
-- 3. Lebende Fremdsprache
+- 3. LEBENDE FREMDSPRACHE
 Bildungs- und Lehraufgabe:
-Verbessern der Sprechfertigkeit; Einführung in die Sportsprache.
+Verbessern der Sprechfertigkeit zur Ausübung des Bergführerberufes.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Festigung der grammatikalischen Grundregeln; Schulung der Aussprache und des sprachlichen Ausdrucks; Frage und Antwort; Wechselrede. Planmäßiger Aufbau eines sportspezifischen Wort- und Phrasenschatzes.
-Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
-Führerliteratur und alpine Fachausdrücke; Alltagssprache mit Bezug zum Sport.
-- 4. Politische Bildung und Organisationslehre
+- 1. Semester
+Festigung der grammatikalischen Grundregeln; Schulung der Aussprache und des sprachlichen Ausdrucks; Frage und Antwort;
+Wechselrede; Planmäßiger Aufbau eines berufsspezifischen Wort- und Phrasenschatzes; Führerliteratur und alpine Fachausdrücke;
+Alltagssprache mit Bezug zum Sport.
+- 4. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Hinführen zum Verständnis für und zum verantwortungsvollen Gebrauch von staatsbürgerlichen und sportpolitischen Institutionen.
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zur politischen Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sportes.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Stellenwert und Organisation des Sports im Rahmen der bundesstaatlichen demokratischen Staatsform Österreichs; organisatorischer Aufbau und gesetzliche Verankerung des Sports.
-- 5. Betriebskunde, Kaufmännisches Rechnen und Berufskunde
+- 1. Semester
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Berg- und Skiführerwesens und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+Lehrstoff:
+- 1. Semester
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Tennissports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 5. BETRIEBSKUNDE, KAUFMÄNNISCHES RECHNEN UND BERUFSKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die Organisation und Leitung eines Betriebes. Verstehen der Vorgänge im Wirtschaftsleben, Kenntnisse der einschlägigen Rechtsvorschriften insbesondere bei alpinen Unfällen.
-Vermitteln von mathematischen Kenntnissen, die zum Lösen von Aufgaben der Biomechanik notwendig sind.
+Wissen um die Organisation und Leitung eines Betriebes, Verstehen der Vorgänge im Wirtschaftsleben und Kenntnisse der einschlägigen Rechtsvorschriften insbesondere bei alpinen Unfällen. Vermitteln von mathematischen Kenntnissen, die zum Lösen von Aufgaben der Biomechanik notwendig sind.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Begriffe der Betriebsführung, der Güterverwaltung, Grundsätze des Vertragswesens, Versicherungsfragen, Rechtsvorschriften für die Berufsausübung; Einschlägige Ausschnitte aus dem Strafgesetz, Behandlung abgeschlossener Gerichtsverfahren von alpinen Unfällen mit Bergführern; Einführung in die Buchführung an Hand einfacher, facheinschlägiger Beispiele; Grundrechnungsarten, kaufmännisches Rechnen.
-- 6. Geschichte des Sports (der Alpinistik)
+- 1. Semester
+Begriffe der Betriebsführung und der Güterverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Rechtsvorschriften für die Berufsausübung; Einschlägige Ausschnitte aus dem Strafgesetz; Behandlung abgeschlossener Gerichtsverfahren von alpinen Unfällen mit Bergführern; Einführung in die Buchführung an Hand einfacher, facheinschlägiger Beispiele; Grundrechnungsarten; kaufmännisches Rechnen.
+- 2. Semester
+Vertiefung und Erweiterung der im 1. Semester behandelten Fachgebiete.
+- 6. GESCHICHTE DES SPORTS (DER ALPINISTIK)
 Bildungs- und Lehraufgabe:
-Wissen um die historischen Grundlagen des Sports. Entwicklung des Alpinismus.
+Wissen um wichtige historische Grundlagen des Sports und die Entwicklung des Alpinismus.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Historische Entwicklung des Sports, Erschließungsgebiete der Alpen an Hand markanter Beispiele; bekannteste Gipfelbesteigungen unserer Heimat, Entwicklung des Bergführerwesens; Geschichte der alpinen Vereine; außereuropäische Erschließung - Expedition; Angabe einer Standardliteratur für den Bergführer.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+- 1. Semester
+Historische Entwicklung des Sports; Erschließungsgebiete der Alpen an Hand markanter Beispiele; bekannteste Gipfelbesteigungen;
+Entwicklung des Bergführerwesens; Geschichte der alpinen Vereine;
+außereuropäische Erschließung – Expeditionen; Angabe einer Standardliteratur für den Bergführer.
+- 7. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
 Bildungs- und Lehraufgabe:
 Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Berg- und Skiführers. Genaue Kenntnisse des menschlichen Körpers und seiner Funktionen. Erkennen und Vermeiden von Störungen am Bewegungsapparat. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit. Wissen um grundsätzliche Fragen der Sporthygiene. Verstehen der Problematik des Dopings.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
+- 1. Semester
 Aufbau und Funktion der Zelle; Gewebelehre; Aufbau des Skeletts und des Stütz- und Bewegungsapparates; Entstehung einer Bewegung;
-Muskel und Muskelstoffwechsel; Herz und Kreislauf; Ernährung und Verdauung; Nervensystem; physiologische Besonderheiten der Altersgruppen; Schäden am Bewegungsapparat; Muskelfunktionen; Tests;
+Muskel und Muskelstoffwechsel; Herz- und Kreislauf; Ernährung und Verdauung; Nervensystem; physiologische Besonderheiten der Altersgruppen; Schäden am Bewegungsapparat; Muskelfunktionen; Tests;
 Leistungsdiagnostik; Hygiene im Sport; Doping: Bestimmungen, Arten, Auswirkungen.
-- 8. Erste Hilfe
+- 2. Semester
+Vertiefung und Erweiterung der im 1. Semester erworbenen Kenntnisse.
+8. ERSTE HILFE
+Bildungs- und Lehraufgabe:
 Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall Hilfe leisten zu können.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzeschlag, Sonnenstich usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung des Verletzten; Flugrettungsübungen.
-- 2. Semester (1 Wochenstunde)
-Wiederholung wichtiger Teilgebiete; Hinweise auf spezifische Verletzungen beim Bergsteigen, deren Vermeidung bzw. entsprechende Versorgung; Ergänzungen durch praktische Übungen (zB Flugrettungseinsatz usw.)
-- 9. Sportpsychologie und Lebenskunde
+- 1. Semester
+Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung und Atemspende; Lagerung des Verletzten; Flugrettungsübungen.
+- 2. Semester
+Wiederholung wichtiger Teilgebiete; Hinweise auf spezifische Verletzungen beim Bergsteigen, Canyoning und Sportklettern, deren Vermeidung bzw. entsprechende Versorgung; Ergänzungen durch praktische Übungen (z. B. Flugrettungseinsatz usw.).
+- 9. SPORTPSYCHOLOGIE UND LEBENSKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
+Wissen um eine adäquate Betreuung der dem Bergführer anvertrauten Personen sowie um eine sinnvolle Lebensführung.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit; Wettkampfbetreuung.
-- 10. Pädagogik, Didaktik, Methodik, Tourenplanung und -führung
+- 1. Semester
+Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit der zu Führenden; Persönlichkeit des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit; Wettkampfbetreuung.
+- 2. Semester
+Führungsverhalten; Gruppendynamik; psychoregulative Maßnahmen (z. B. Stress, Angst).
+- 10. PÄDAGOGIK, DIDAKTIK, METHODIK, TOURENPLANUNG UND –FÜHRUNG
 Bildungs- und Lehraufgabe:
-Verstehen der grundlegenden Erkenntnisse der Pädagogik sowie der Grundsätze der Didaktik und Methodik des Sports. Bewährung in der Gruppenführung bei psychischen und physischen Belastungen.
+Verstehen der grundlegenden Erkenntnisse der Pädagogik sowie der Grundsätze der Didaktik und Methodik zur Vermittlung allgemeiner und spezieller Lehrinhalte des Bergsteigens. Bewährung in der Gruppenführung bei psychischen und physischen Belastungen.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Ausgewählte Kapitel aus der Sportpädagogik; Tourenführung;
-Faktoren und Methoden des Unterrichts, Lehrmethoden, Führungsstile;
-methodische Hilfen allgemeiner und spezieller Art beim Lernen motorischer Fertigkeiten und Verbessern motorischer Eigenschaften.
-- 2. Semester (1 Wochenstunde)
-Gruppenführung im winterlichen Gelände; die verschiedenen Planungsmittel bei Tourenausschreibungen.
-- 11. Bewegungslehre und Biomechanik
+- 1. Semester
+Ausgewählte Kapitel aus der Pädagogik; Tourenführung, Lehrmethoden; Führungsstile; methodische Hilfen allgemeiner und spezieller Art beim Lernen motorischer Fertigkeiten und Verbessern motorischer Eigenschaften.
+- 2. Semester
+Vertiefung der im 1. Semester gelehrten Inhalte; Spezielle Gruppenführung im alpinen Gelände sowie im Bereich Canyoning und Sportklettern; spezielle Hinweise zur Beachtung bei Tourenausschreibungen.
+- 11. BEWEGUNGSLEHRE UND BIOMECHANIK
 Bildungs- und Lehraufgabe:
-Wissen um die Grundlage der Bewegungslehre und Biomechanik unter
-besonderer Berücksichtigung des Bergsteigens.
+Wissen um die Grundlage der Bewegungslehre und Biomechanik unter besonderer Berücksichtigung der ganzen Breite des Bergsteigens.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Physikalische Grundlagen des Bergsteigens (innere und äußere Kräfte, Körperschwerpunkt); Grundlage der Bewegungssteuerung (Koordination); psychische Einflüsse auf die Bewegungssteuerung; Bewegungseigenschaften (Rhythmus, Dynamik, Präzision); motorische Entwicklung.
-- 2. Semester (0,5 Wochenstunden)
-Erweiterung und Vertiefung der Teilgebiete.
-- 12. Trainingslehre
+- 1. Semester
+Physikalische Grundlagen des Bergsteigens (innere und äußere Kräfte, Körperschwerpunkt); Grundlage der Bewegungssteuerung (Koordination); physische Einflüsse auf die Bewegungssteuerung; Bewegungseigenschaften (Rhythmus, Dynamik, Präzision); motorische Entwicklung.
+- 2. Semester
+Erweiterung und Vertiefung der Teilgebiete (Sportklettern, Canyoning, Eisfallklettern).
+12. TRAININGSLEHRE
 Bildungs- und Lehraufgabe:
 Wissen um die Grundlagen der Trainingslehre unter besonderer Berücksichtigung des Bergsteigens. Wissen um sportartspezifische Inhalte der Trainingslehre.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Leistungsbestimmende Merkmale des Bergsteigens und Möglichkeiten zur Verbesserung dieser Merkmale (Kraft, Ausdauer - Ökonomie, Gelenkigkeit, koordinative Fähigkeiten - Gleichgewicht usw.);
-Belastungsgrundsätze, Belastungsmethoden; Leistungskontrollen;
+- 1. Semester
+Leistungsbestimmende Merkmale des Bergsteigens und Möglichkeiten zur Verbesserung dieser Merkmale (Kraft, Ausdauer – Ökonomie, Gelenkigkeit, koordinative Fähigkeiten – Gleichgewicht usw.);
+Belastungsgrundsätze; Belastungsmethoden; Leistungskontrollen;
 Grundlagen der Trainingsplanung; praktische Übungseinheiten.
-- 13. Alpine Gefahren und Unfallkunde
+- 2. Semester
+Erweiterung und Vertiefung der erworbenen Kenntnisse und spezielle Anwendung im Bereich Sportklettern.
+- 13. ALPINE GEFAHREN UND UNFALLKUNDE
 Bildungs- und Lehraufgabe:
-Kenntnisse über alpine Gefahren und ihre Bedingungsfaktoren.
-Erkennen und Verhütung.
+Kenntnisse über alpine Gefahren und ihre Bedingungsfaktoren. Erkennen und Verhütung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Erkennen, Bewältigen und Vermeiden von Gefahren, die vom Menschen verursacht, die witterungs-, gelände- oder materialbedingt sind;
-Verhalten in Unfallsituationen und bei Unfällen.
-- 2. Semester (1 Wochenstunde)
-Lawinengefahr; Strahlungsschäden; Hitze/Kälte; Wächten, Spalten;
-Ertrinken; Beurteilung des Geländes in bezug auf Absturzgefahr;
+- 1. Semester
+Erkennen, Bewältigen und Vermeiden von Gefahren, die vom Menschen verursacht, die witterungs-, gelände- oder materialbedingt sind; Verhalten in Unfallsituationen und Rechtsfolgen bei Alpinunfällen.
+- 2. Semester
+Lawinengefahr; Strahlungsschäden; Hitze/Kälte; Wächten; Spalten;
+Ertrinken; Beurteilung des Geländes in Bezug auf Absturzgefahr;
 Schlechtwetter und Orientierungsprobleme.
-- 14. Wetterkunde
+14. WETTERKUNDE
 Bildungs- und Lehraufgabe:
-Grundkenntnisse der Klimatologie, grundlegende Klimagürtel der Erde.
+Grundkenntnisse der Klimatologie; Wissen um die Zusammenhänge von Wetterabläufen.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Großklima, lokale Klimaunterschiede, Unterschiede Klima - Wetter, Wettervorhersage - Einfluß auf Tourenvorhaben; der Luftdruck, der Föhn; Wetterzeichen und deren Deutungen; das Gewitter.
-- 2. Semester (1 Wochenstunde)
-Wiederholung wichtiger Teilgebiete mit besonderer Berücksichtigung von Ursachen und den Folgen spätwinterlicher und spätsommerlicher Wetterlagen auf die Tourenplanung.
-- 15. Orientierungs- und Kartenkunde
+- 1. Semester
+Wetterelemente (Temperatur, Feuchtigkeit, Luftdruck, Wind, Niederschlag); Frontsysteme (Hoch, Tief usw.); Gewitter; Großwetterlagen; typische Alpenwetterlagen; Interpretation der Vorhersagen.
+- 2. Semester
+Wiederholung wichtiger Teilgebiete mit besonderer Berücksichtigung der Ursachen und der Folgen von Wetterlagen auf die Tourenplanung (speziell für das Canyoning).
+- 15. ORIENTIERUNGS- UND KARTENKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die Grundsätze des Kartenlesens und die Funktion von
-Orientierungsgeräten.
+Wissen um die Grundsätze des Kartenlesens und die Funktion von Orientierungsgeräten.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Die Karte: Maßstab, Inhalt, Übersichtlichkeit, Verwendungszweck; Werdegang der Kartografie, Alpenvereinskarte, Vergleich verschiedener Kartenzwecke. Natürliche und künstliche Orientierungshilfen; Funktion der künstlichen Orientierungshilfen, Kartenlesen; Orientierungslauf.
-- 2. Semester (1 Wochenstunde)
-Standort- und Zielbestimmung mittels verschiedener Verfahren, Anlegen und Durchführung von Touren nach Marschskizzen.
-- 16. Schnee- und Lawinenkunde
+- 1. Semester
+Die Karte: Maßstab, Inhalt, Übersichtlichkeit, Verwendungszweck;
+Werdegang der Kartografie; Alpenvereinskarte; Vergleich verschiedener Kartenzwecke; natürliche und künstliche Orientierungshilfen; Funktion der künstlichen Orientierungshilfen;
+Kartenlesen; Orientierungslauf.
+- 16. SCHNEE- UND LAWINENKUNDE (THEORIE)
 Bildungs- und Lehraufgabe:
-Verstehen der physikalischen und meteorologischen Voraussetzungen
-der Schneedecke zum Entstehen von Lawinen.
+Verstehen der physikalischen und meteorologischen Voraussetzungen der Schneedecke zum Entstehen von Lawinen.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-Grundlagenunterricht zum Thema Schnee, Messen von Schneeprofilen, Schneefestigkeitsmessung; Einfluß von Wind und Temperatur; Hangrichtung und -neigung als Lawinenindikator.
-- 2. Semester (1 Wochenstunde)
-Praxisbezogene Lawinenkunde im Rahmen der verschiedenen Touren - Anlegen einer lawinensicheren Spur; Vorbeugungsmaßnahmen bei Lawinengefahr, Kameradenhilfe, organisierter Sucheinsatz bei Lawinenverschütteten.
-- 17. Gerätekunde und Ausrüstung
+- 1. Semester
+Grundlagenunterricht zum Thema Schnee; Messen von Schneeprofilen;
+Schneefestigkeitsmessung; Einfluss von Wind und Temperatur;
+Hangrichtung und –neigung als Lawinenindikator; Methoden zur Erfassung der Lawinensituation.
+- 2. Semester
+Praxisbezogene Lawinenkunde im Rahmen der verschiedenen Touren – Anlegen einer lawinensicheren Spur; Vorbeugemaßnahmen bei Lawinengefahr; Kameradenhilfe; organisierter Sucheinsatz bei Lawinenverschütteten; Abfassung einer Fachbereichsarbeit; Interpretation des Lawinenlageberichtes.
+- 17. GERÄTEKUNDE UND AUSRÜSTUNG
 Bildungs- und Lehraufgabe:
 Wissen um die Verwendung und Pflege der speziellen Geräte.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+- 1. Semester
 Funktionstüchtigkeit und Belastbarkeitsgrenzen der Ausrüstung; Pflege der Ausrüstung; ausreichende Kenntnisse über die Herstellung und das Material der Ausrüstung; internationale Normen.
-- 2. Semester (0,5 Wochenstunden)
+- 2. Semester
 Handhabung von technischen Geräten (Funkgeräte usw.); Bekleidung.
-- 18. Biwakkunde
+18. BIWAKKUNDE
 Bildungs- und Lehraufgabe:
 Bewältigung von Extremsituationen bei einem Zwangsbiwak.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
+- 2. Semester
 Auswahl des Biwakplatzes; Bau von funktionstüchtigen Iglus, Schneehöhlen und Schneegräben; Ausstattung des Biwaks; Ermittlung der Funktionstüchtigkeit der verschiedenen Bauarten auf einer Biwaktour.
-- 19. Gletscherkunde
+19. GLETSCHERKUNDE
 Bildungs- und Lehraufgabe:
 Wissen um die Gletschertätigkeit.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Entstehung der Gletscher; Teile der Gletscher, Gletscherarten; die wichtigsten Gletscher der Alpen; historische Vergletscherungen.
-- 20. Alpine Geographie und Geologie
+- 1. Semester
+Entstehung der Gletscher; Teile der Gletscher; Gletscherarten; die wichtigsten Gletscher der Alpen; historische Vergletscherungen.
+- 20. ALPINE GEOGRAPHIE UND GEOLOGIE
 Bildungs- und Lehraufgabe:
-Verstehen der Grundlagen des geologischen Aufbaus der Alpen und
-der hochalpinen Landschaften.
+Verstehen der Grundlagen des geologischen Aufbaus der Alpen und der hochalpinen Landschaften.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Topographie der Alpen, Entstehung der Alpen, geologischer Aufbau der Ostalpen; geomorphologische Grundbegriffe; Talbildungen.
-- 2. Semester (1 Wochenstunde)
-Überblick über alpine Gebiete außerhalb Europas; Bergsteigermöglichkeiten in Europa.
-- 21. Tier- und Pflanzenwelt, Natur- und Umweltschutz
+- 1. Semester
+Topografie der Alpen; Entstehung der Alpen; geologischer Aufbau der Ostalpen; geomorphologische Grundbegriffe; Talbildungen.
+- 21. TIER- UND PFLANZENWELT, NATUR- UND UMWELTSCHUTZ
 Bildungs- und Lehraufgabe:
 Beitrag des Bergführers zur Erhaltung des alpinen Lebens- und Erholungsraumes.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Der alpine und hochalpine Lebensraum; Vegetationszonen; Einfluß des Gesteins auf die Pflanzenwelt; Erstellen eines Herbariums; Naturschutz, Umweltschutz; einschlägige bundes- und landesgesetzliche Vorschriften.
-- 22. Skilanglauf und Skiwandern
+- 1. Semester
+Der alpine und hochalpine Lebensraum; Vegetationszonen; Einfluss des Gesteins auf die Pflanzenwelt; Erstellen eines Herbariums.
+- 2. Semester
+Naturschutz; Umweltschutz; einschlägige bundes- und landesgesetzliche Vorschriften.
+- 22. SKILANGLAUF UND SKIWANDERN
 Bildungs- und Lehraufgabe:
 Wissen um den sportlichen Skilanglauf und das Skiwandern.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Ausrüstung, Gerätekunde und -pflege, Wachsen; Verschiedene Lauftechniken und Bewegungsarten auf Loipen und im freien Gelände.
-- 23. Schnee- und Lawinenkunde
+- 1. Semester
+Ausrüstung; Gerätekunde und –pflege; Wachsen; Verschiedene Lauftechniken und Bewegungsarten auf Loipen und im freien Gelände.
+- 23. LAWINENFACHKURS
 Bildungs- und Lehraufgabe:
-Wissen um lawinenbildende Faktoren. Praktische Urteils- und Handlungsfähigkeit in bezug auf die Lawinengefahr.
+Wissen um lawinenbildende Faktoren. Praktische Urteils- und Handlungsfähigkeit in Bezug auf die Lawinengefahr.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-Schnee; Bildung und Umwandlung des Schnees; Aufbau der Schneedecke und Meßmethoden; Aufnahme von Schneeprofilen und deren Auswertung; Einfluß von Gelände, Bewuchs und Witterung auf den Schneedeckenaufbau unter besonderer Berücksichtigung der hochwinterlichen Verhältnisse.
-Lawinen und Tourengebiet (geomorphologische und klimatische Eigenheiten, Erschließung); Lawinenbildung und Wirkung, Beurteilung der Lawinengefahr, das künstliche Auslösen von Lawinen, Lawinenzonenplan; Orientierung über bauliche Schutzmaßnahmen, touristische Schutz- und Vorsichtsmaßnahmen; Ursache von Lawinenunfällen; Lawinenunfälle in der Rechtsprechung; organisatorische Lawinenschutzmaßnahmen für Skigebiete, Siedlungen, Verkehrswege uä.; Rettungsmittel; Wetter und Schneedecke, Erste Hilfe bei Lawinenunfällen; praktische Übungen, Aufnahme von Schnee- und Rammprofilen und deren Auswertung; künstliche Auslösung von Lawinen;
-praktische Anwendung der Vorsichts- und Schutzmaßnahmen (Geländebeurteilung, Routenwahl, lawinengemäßes Verhalten);
-Suchmethoden - Arbeit auf der Lawine, Kameradenhilfe, planmäßiger Lawineneinsatz.
-- 2. Semester (2 Wochenstunden)
-Festigung der Fähigkeit zur selbständigen Beurteilung und Bewältigung der Lawinengefahr unter Einbeziehung der örtlichen Verhältnisse.
-- 24. Felsausbildung
+- 1. Semester
+Schnee; Bildung und Umwandlung des Schnees; Aufbau der Schneedecke und Messmethoden; Aufnahme von Schneeprofilen und deren Auswertung; Einfluss von Gelände, Bewuchs und Witterung auf den Schneedeckenaufbau unter besonderer Berücksichtigung der hochwinterlichen Verhältnisse. Lawinen und Tourengebiet (geomorphologische und klimatische Eigenheiten, Erschließung); Lawinenbildung und Wirkung; Beurteilung der Lawinengefahr; das künstliche Auslösen von Lawinen; Lawinenzonenplan; Orientierung über bauliche Schutzmaßnahmen; touristische Schutz- und Vorsichtsmaßnahmen; Ursache von Lawinenunfällen; Lawinenunfälle in der Rechtssprechung; organisatorische Lawinenschutzmaßnahmen für Skigebiete, Siedlungen, Verkehrswege uä.; Rettungsmittel; Wetter und Schneedecke; Erste Hilfe bei Lawinenunfällen; praktische Übungen;
+Aufnahme von Schnee- und Rammprofilen und deren Auswertung;
+künstliche Auslösung von Lawinen; praktische Anwendung der Vorsichts- und Schutzmaßnahmen (Geländebeurteilung, Routenwahl, lawinengemäßes Verhalten); Suchmethoden – Arbeit auf der Lawine; Kameradenhilfe;
+planmäßiger Lawineneinsatz.
+- 24. FELSAUSBILDUNG MIT SPORTKLETTERN
 Bildungs- und Lehraufgabe:
-Verbessern des Eigenkönnens zum Erfassen spezieller methodischer
-Maßnahmen.
+Verbessern des Eigenkönnens zum Erfassen spezieller methodischer Maßnahmen.
 Lehrstoff:
-- 1. Semester (20 Wochenstunden)
-Anseilarten, Seilknoten, Kletterschulung - Begehen verschiedener Kletterstellen im Auf- und Abstieg; Schulung und Verbesserung des Eigenkönnens; Ausschöpfen sämtlicher Möglichkeiten von Sicherungen und Sicherungsmethoden; Rückzug oder Abstieg mit einem Gast; Abseilarten, Klettertouren verschiedener Schwierigkeitsgrade; Führung und Betreuung eines Gastes im alpinen Gelände - praktisch-methodische Übungen.
-- 25. Eisausbildung
+- 1. Semester
+Anseilarten; Seilknoten; Kletterschulung – Begehen verschiedener Kletterstellen im Auf- und Abstieg; Schulung und Verbesserung des Eigenkönnens; Ausschöpfen sämtlicher Möglichkeiten von Sicherungen und Sicherungsmethoden; Rückzug oder Abstieg mit einem Gast;
+Abseilarten; Klettertouren verschiedener Schwierigkeitsgrade;
+Führung und Betreuung eines Gastes im alpinen Gelände – praktischmethodische Übungen.
+- 25. EISAUSBILDUNG MIT EISFALLKLETTERN
 Bildungs- und Lehraufgabe:
-Beherrschung der verschiedenen Führungsmaßnahmen im vereisten und
-kombinierten Gelände. Verbessern des Eigenkönnens.
+Beherrschung der verschiedenen Führungsmaßnahmen im vereisten und kombinierten Gelände. Verbessern des Eigenkönnens.
 Lehrstoff:
-- 2. Semester (20 Wochenstunden)
-Gehen im steilen und harten Schnee mit und ohne Pickel, verschiedene Gehtechniken; Eisklettern mit Seilsicherung, Sicherungsmethoden; Verschiedene Sicherungsmittel und Verankerungen für einen Standplatz, Begehen von Gletschern und Gletscherbrüchen; Eistouren verschiedener Schwierigkeitsgrade; Führung und Betreuung eines Gastes - praktisch-methodische Übungen.
-- 26. Skiführerausbildung
+- 1. Semester
+Gehen im steilen und harten Schnee mit und ohne Pickel;
+verschiedene Gehtechniken; Eisklettern mit Seilsicherung;
+Sicherungsmethoden; Verschiedene Sicherungsmittel und Verankerungen für einen Standplatz; Begehen von Gletschern und Gletscherbrüchen;
+Eistouren verschiedener Schwierigkeitsgrade; Führung und Betreuung eines Gastes – praktisch-methodische Übungen.
+- 2. Semester
+Vertiefung und Erweiterung der im 1. Semester erworbenen Kenntnisse; spezielle Anwendung in den Bereichen Eisfallklettern und im kombinierten Gelände.
+- 26. SKIFÜHRERAUSBILDUNG
 Bildungs- und Lehraufgabe:
 Verbessern des Eigenkönnens sowie Vertrautmachen mit der Problematik des Skiführens.
 Lehrstoff:
-- 2. Semester (18 Wochenstunden)
-Skitouren mit Gipfelbesteigungen, Befahren von Steilflanken, Begehen und Befahren von Gletschern und Gletscherbrüchen; Begehen von winterlichen Graten, Firn- und Eisflanken im Auf- und Abstieg; Anlegen von idealen Aufstiegsspuren, Fahren in allen Schneearten, Anlegen von Abfahrtsspuren für schwächere Fahrer oder für eine Gruppe; Seilfahren, Führung und Betreuung eines Gastes bzw. einer Gruppe praktisch-methodische Übungen.
-- 27. Bergrettungsübungen
+- 2. Semester
+Skitouren mit Gipfelbesteigungen; Befahren von Steilflanken;
+Begehen und Befahren von Gletschern und Gletscherbrüchen; Begehen von winterlichen Graten, Firn- und Eisflanken im Auf- und Abstieg;
+Anlegen von idealen Aufstiegsspuren; Fahren in allen Schneearten;
+Anlegen von Abfahrtsspuren für schwächere Fahrer oder für eine Gruppe; Seilfahren; Führung und Betreuung eines Gastes bzw. einer Gruppe – praktisch-methodische Übungen.
+- 27. BERGRETTUNGSÜBUNGEN
 Bildungs- und Lehraufgabe:
-Erlernen und Perfektionieren der behelfsmäßigen
-Bergrettungsmethoden.
+Erlernen und Perfektionieren der behelfsmäßigen Bergrettungsmethoden.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-- 2. Semester (5 Wochenstunden)
-Behelfsmäßige Bergrettung, planmäßige Bergrettung; Bau und Gebrauch von behelfsmäßigen Bergrettungsgeräten; Zusammenarbeit mit Rettungsorganisationen - Bergrettung, Lawinenhundestaffel, Flugrettung.
-- 28. Bergwandern
+- 1. Semester
+- 2. Semester
+Behelfsmäßige Bergrettung; planmäßige Bergrettung; Bau und Gebrauch von behelfsmäßigen Bergrettungsgeräten; Zusammenarbeit mit Rettungsorganisationen (Bergrettung, Lawinenhundestaffel, Flugrettung).
+28. BERGWANDERN
 Bildungs- und Lehraufgabe:
 Führung von Wandergruppen im alpinen und hochalpinen Gelände.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Führungsaufgaben beim Gruppenbergsteigen; die Animation des Gastes; Behandlung verschiedener Gefahrenquellen; Alternativprogramme bei Schlechtwetter.
-- 2. Semester (1 Wochenstunde)
-Festigung und Anwendung unter den gegebenen Bedingungen.
-- 29. Skilanglauf und Skiwandern
+- 1. Semester
+Führungsaufgaben im alpinen und hochalpinen Gelände; Beachtung der Gefahrenquellen.
+- 29. PRAKTISCH-METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Festigung der Fertigkeiten im Skilanglauf.
+Wissen um Durchführung, Organisation und Inhalte einer allgemeinen körperlichen Vorbereitung auf das Bergsteigen.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-Erlernen und Festigen der Langlauftechniken und Anwendung im Gelände unter Einbeziehung des Skiwanderns.
-- 30. Alpiner Skilauf
-- 1. Semester (5 Wochenstunden)
-Siehe Anlage A.8, Gegenstand 24, mit Setzen von Schwerpunkten.
-- 31. Aktuelle Fachgebiete
+- 1. Semester
+Methoden und Inhalte zur Verbesserung der aeroben Ausdauer, der Kraftausdauer, der Gelenkigkeit, des Gleichgewichts und der Gewandtheit bzw. der koordinativen Fähigkeiten.
+- 2. Semester
+Vertiefung der im 1. Semester erworbenen Kenntnisse; Erstellen von bergspezifischen Trainingsprogrammen (Dehnungsübungen, Krafttraining, koordinative Schulung).
+30. ALPINER SKILAUF
+Bildungs- und Lehraufgabe:
+Erweiterung des Fachwissens und –könnens.
+- 1. Semester
+Siehe Anlage A.8, Unterrichtsgegenstand Skilauf (Unterrichtspraxis und Eigenkönnen im alpinen Skilauf), mit Setzen von Schwerpunkten.
+- 31. AKTUELLE FACHGEBIETE
 Bildungs- und Lehraufgabe:
 Erweiterung des Fachwissens und -könnens.
 Lehrstoff:
 - 1. und 2. Semester
-den jeweiligen Fachgebieten angepaßt (zB Sportklettern).
-- 32. Exkursionen
-Bildungs- und Lehraufgabe:
-Erweiterung des Fachwissens.
-Lehrstoff:
-- 1. und 2. Semester (nach Vereinbarung)
-Exkursionen zu Herstellern von Bergsportartikeln und zu einschlägigen Industriebetrieben.
+den jeweiligen Fachgebieten angepasst (z. B. Snowboarden, Canyoning).
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR40005422","since":"2000-01-01","amended_by":"BGBl. II Nr. 82/2000"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40054482","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage A.8
-----------------
 SKILEHRER- UND SKIFÜHRERAUSBILDUNG
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Skilehrern und Skiführern hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Skilehrers vertraut zu machen. Die Ausgebildeten müssen in der Lage sein, nach dem österreichischen Skilehrplan zu unterrichten. Skilehrer und Skiführer im Sinne dieser Verordnung sind nach den folgenden Bestimmungen ausgebildete und qualifizierte Fachlehrer für den erwerbsmäßigen Skiunterricht, die befähigt sind, einen dem österreichischen Skilehrplan entsprechenden Unterricht in allen Altersstufen zu erteilen.
+Der Lehrgang zur Ausbildung von Skilehrern und Skiführern hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Skilehrers vertraut zu machen. Die Ausgebildeten müssen in der Lage sein, nach dem österreichischen Skilehrplan zu unterrichten. Skilehrer und Skiführer im Sinne dieser Verordnung sind nach den folgenden Bestimmungen ausgebildete und qualifizierte Fachlehrer für den erwerbsgemäßen Skiunterricht, die befähigt sind, einen dem österreichischen Skilehrplan entsprechenden Unterricht in allen Altersstufen zu erteilen.
 II. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß bei einem Unterricht während des
-gesamten Semesters, daneben in Klammer das gesamte Stundenausmaß im
-Falle des Einbeziehens von Formen des Fernunterrichtes angegeben.)
+(Gesamtstundenzahl der einzelnen Unterrichtsgegenstände)
 ____________________________________________________________________
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß Wochen- ausmaß
-stunden bei Einbe- stunden bei Einbe- Summe
-ziehung ziehung
-des Fern- des Fern-
-unter- unter-
-richts) richts)
+1. Semester 2. Semester Summe
 ____________________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion .... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-2. Deutsch ..... - - 0,5 (2,5) 0,5 (2,5)
-3. Englisch *1) . 6,0 (30,0) 4,0 (20,0) 10,0 (50,0)
-Zweite
-lebende
-Fremdsprache
-*1) .......... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-4. Englisch *1) . 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-Zweite
-lebende
-Fremdsprache
-*1) .......... 6,0 (30,0) 4,0 (20,0) 10,0 (50,0)
-5. Politische
-Bildung und
-Organisati-
-onslehre .... - - 0,5 (2,5) 0,5 (2,5)
-6. Betriebskunde
-und Kauf-
-männisches
-Rechnen ..... 1,0 (0,5) 0,5 (2,5) 1,5 (7,5)
-7. Geschichte
-der
-Leibesübungen
-(des Sports) - - 1,0 (5,0) 1,0 (5,0)
-8. Gerätekunde
-und Sport-
-stättenbau .. 1,0 (5,0) - - 1,0 (5,0)
-9. Erste Hilfe . 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-10. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie
-und Gesund-
-heits-
-erziehung) .. 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-11. Pädagogik,
-Didaktik und
-Methodik .... 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
-12. Bewegungs-
-lehre und
-Biomechanik . 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
-13. Trainings-
-lehre ....... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-14. Topographie
-der
-Skigebiete .. 0,5 (2,5) - - 0,5 (2,5)
-15. Skiseminar *2) 2,0 (10,0) 2,0 (10,0) 4,0 (20,0)
-Skilauf und
-Umwelt *2) ... 1,0 (5,0) 1,5 (7,5) 2,5 (12,5)
-16. Skiseminar *2) 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
-Skilauf und
-Umwelt *2) ... 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
-___________________________________________________
-20,5 (102,5) 21,0 (105,0) 41,5 (207,5)
+1. Religion .................... 5,0 5,0 10,0
+2. Deutsch ..................... 9,0 10,0 19,0
+3. Fremdsprache *1) ............ 30,0 20,0 50,0
+4. Politische Bildung und
+Organisationslehre .......... 3,0 0,0 3,0
+5. Betriebskunde ............... 5,0 5,0 10,0
+6. Geschichte der Leibesübungen
+und des Skilaufs ............ 0,0 6,0 6,0
+7. Materialkunde und
+(Übungs)Geländebau .......... 7,0 5,0 12,0
+8. Erste Hilfe ................. 4,0 4,0 8,0
+9. Sportbiologie (funktionelle
+Anatomie, Physiologie und
+Gesundheitserziehung) ....... 6,0 4,0 10,0
+10. Pädagogik, Didaktik und
+Methodik .................... 10,0 15,0 25,0
+11. Bewegungslehre und
+Biomechanik ................. 10,0 15,0 25,0
+12. Trainingslehre .............. 6,0 5,0 11,0
+13. Skiseminar .................. 10,0 8,0 18,0
+____________________________________________________________________
+105,0 102,0 207,0
 II. Praxis
-17. Allgemeine
-praktisch-
-methodische
-Übungen ..... 2,0 (10,0) 2,0 (10,0) 4,0 (20,0)
-18. Skilauf
-(Unterrichts-
-praxis und
-Eigenkönnen
-im alpinen
-Skilauf ..... 24,0 (120,0) 24,0 (120,0) 48,0 (240,0)
-19. Alpinaus-
-bildung ..... 11,0 (55,0) - - 11,0 (55,0)
-___________________________________________________
-Summe: 57,5 287,5 47,0 235,0 104,5 522,5
----------------------------------------------------------------------
-*1) Die Gegenstandsblöcke 3 und 4 sind alternativ anzubieten.
-*2) Die Gegenstandsblöcke 15 und 16 sind alternativ anzubieten.
----------------------------------------------------------------------
+14. Fitnesstraining für
+Schneesportarten
+(praktisch-methodische
+Übungen) .................... 10,0 10,0 20,0
+15. Skilauf und alternative
+Schneesportarten
+(Unterrichtspraxis und
+Eigenkönnen) *2) ............
+15a Skilauf und alternative
+Schneesportarten
+(Eigenkönnen) ............... 78,0 78,0 156,0
+15b Schilauf und alternative
+Schneesportarten (spezielle
+praktisch-methodische
+Übungen) .................... 42,0 42,0 84,0
+16. Alpinausbildung ............. 56,0 0,0 56,0
+____________________________________________________________________
+176,0 120,0 296,0
+____________________________________________________________________
+Summe: 291,0 232,0 523,0
+____________________________________________________________________
 III. Unterrichtspraxis
-Zwischen dem 1. und 2. Semester ist an Skischulen im Sinne der landesgesetzlichen Regelungen eine sechsmonatige Unterrichtspraxis zu absolvieren. Davon können bis zu vier Monate durch eine entsprechend lange Praxis vor dem Eintritt in den Ausbildungslehrgang ersetzt werden.
+Zwischen dem 1. und 2. Semester ist an Skischulen im Sinne der landesgesetzlichen Regelungen eine 6-monatige Unterrichtspraxis zu absolvieren. Davon können bis zu 4 Monate durch eine entsprechend lange Praxis vor dem Eintritt in den Ausbildungslehrgang ersetzt werden.
 B. Freigegenstände
-20. Exkursion in beiden Semestern nach Vereinbarung
-21. Skiführerausbildung I: wird in einem neuntägigen Lehrgang vor
-der Skiführerausbildung II durchgeführt.
-- 22. Skiführerausbildung II: wird im Anschluss an den erfolgreichen
-Abschluss der Skiführerausbildung I in
-einem 14-tägigen Ausbildungs- und Prüfungslehrgang durchgeführt.
+17. Exkursion in beiden Semestern nach Vereinbarung
+18. Skiführerausbildung I: wird in einem 9-tägigen Lehrgang vor
+der Skiführerausbildung II
+durchgeführt. Der positive Abschluss
+ist Voraussetzung für den Eintritt in
+die Skiführerausbildung II
+19. Skiführerausbildung II: wird in einem 14-tägigen Ausbildungs-
+und Prüfungslehrgang durchgeführt.
+____________________________________________________________________
+*1) Die Auswahl der Sprache ist vor Beginn der Ausbildung einvernehmlich festzulegen.
+*2) Der Unterrichtsgegenstand teilt sich in die zwei angeführten Einzelbereiche, jedem ist die jeweils angegebene Stundenzahl zuzuweisen.
+_____________________________________________________________________
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Der Bildungsgang wird in zwei Semestern durchgeführt. Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehen des Fernunterrichtes erreicht werden.
+Der Bildungsgang wird in zwei Semestern durchgeführt. Der sinnvolle Einsatz von Formen des elearnings oder mobile learnings ist zu prüfen. Sollte ein Lehrgang unter Einbeziehung solcher Lehr- und Lernformen durchgeführt werden, so ist zu Beginn des Bildungsganges eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen sind so zu gestalten, dass Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muss auch bei Einbeziehen dieser Lehr- und Lernformen erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
-Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächern, auf die spätere Berufsausübung des Skilehrers bzw. Skiführers Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filme, Videos, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen.
-Im Teil II, Praxis, sind methodische Hinweise zu geben, und die Schüler sind zu Selbständigkeit anzuregen.
+Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächern, auf die spätere Berufsausübung des Skilehrers bzw. Skiführers Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial (Filme, Videos, Demonstrationen usw.) zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen.
+Im Teil II, Praxis, sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+(Bekanntgabe gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
-Der Lehrplan für den Religionsunterricht im Lehrplan zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+Der Lehrplan für den Religionsunterricht im Lehrplan zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen ist.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Siehe Sportlehrerausbildung (Anlage A.1)
+Siehe Sportlehrerausbildung (Anlage A.1).
 Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anhang A.1 angegebene Lehrstoff ist zu kürzen und zu
-raffen.
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
 V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
+1. RELIGION
 Siehe Abschnitt IV.
-- 2. Deutsch
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
-Möglichst große Sicherheit im Gebrauch der deutschen Sprache in Wort und Schrift, besonders im Hinblick auf die Bedürfnisse des späteren Berufslebens.
+Möglichst große Sicherheit im Gebrauch der deutschen Sprache in Wort und Schrift, besonders im Hinblick auf die Bedürfnisse des späteren Berufslebens. Kommunikation als wesentliche Grundlage der Berufsausübung.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Festigen des mündlichen und schriftlichen Ausdrucks. Schulung der verbalen Kommunikationsfähigkeit als wesentliche Grundlage des Umgangs mit Gästen. Grundregeln der Rhetorik. Leitung von Diskussionen. Berichte zu vorgegebenen Themen. Eingaben an Behörden.
-- 3. und 4. Englisch
+- 1. Semester
+Festigen des mündlichen und schriftlichen Ausdrucks, Eingaben an Behörden, Berichte zu vorgegebenen Themen, Grundregeln der Rhetorik, Schulung der verbalen Kommunikationsfähigkeit.
+- 2. Semester
+Weitere Schulung der verbalen Kommunikationsfähigkeit und rhetorischer Regeln als wesentliche Grundlage des Umgangs mit Gästen, Rollengespräche, Planspiele, Gesprächsführung; Leitung von Diskussionen.
+3. FREMDSPRACHE
 Bildungs- und Lehraufgabe:
-Erwerb des Wort- und Phrasenschatzes, der es dem Schüler ermöglicht, sich in der Fremdsprache zu verständigen. Von der Formen- und Satzlehre ist soviel zu unterrichten, dass der Teilnehmer für seinen Beruf ausreichende Sprachkenntnisse aufweist.
+Erwerb des Wort- und Phrasenschatzes, der es dem Schüler ermöglicht, sich in der Fremdsprache zu verständigen. Von der Formen- und Satzlehre ist soviel zu bringen, dass der Teilnehmer in der Lage ist, praktische Aufgaben zu bewältigen und für seinen Beruf ausreichende Kenntnisse zu erwerben.
 Lehrstoff:
-- 1. Semester (6,0 Wochenstunden - Block 1 bzw. 1,0 Wochenstunden - Block 2)
-Schulung der Aussprache durch Auswahl geeigneter Texte. Aufbau eines speziellen Wort- und Phrasenschatzes. Einfache sachbezogene Texte. Schulung des Hör- und Leseverständnisses durch geeignete Texte mit Sachbezug. Ausbau der notwendigen Grammatik, um dem Schüler Wendigkeit im Ausdruck zu vermitteln. Behandeln einfacher Gebiete des täglichen Lebens, die teilweise mit dem Sport im Zusammenhang stehen. Fachausdrücke des Unterrichtes.
-- 2. Semester (4,0 Wochenstunden - Block 1 bzw. 1,0 Wochenstunden - Block 2)
-Vertiefung der im ersten Semester behandelten Stoffgebiete durch Konversationsübungen und Erweiterung des Wortschatzes. Intensive Beschäftigung mit sportspezifischen Themen.
-- 3. und 4. Zweite lebende Fremdsprache
-Bildungs- und Lehraufgabe:
-Erwerb des Wort- und Phrasenschatzes, der es dem Schüler ermöglicht, sich in der Fremdsprache zu verständigen. Von der Formen- und Satzlehre ist soviel zu unterrichten, dass der Teilnehmer für seinen Beruf ausreichende Sprachkenntnisse aufweist.
-Lehrstoff:
-- 1. Semester (1,0 Wochenstunden - Block 1 bzw. 6,0 Wochenstunden - Block 2)
-Schulung der Aussprache durch Auswahl geeigneter Texte. Aufbau eines speziellen Wort- und Phrasenschatzes. Einfache sachbezogene Texte. Ausbau der notwendigen Grammatik, um dem Schüler Wendigkeit im Ausdruck zu vermitteln. Behandeln einfacher Gebiete des täglichen Lebens, die teilweise mit dem Sport im Zusammenhang stehen. Fachausdrücke des Unterrichtes.
-- 2. Semester (1,0 Wochenstunden - Block 1 bzw. 4,0 Wochenstunden - Block 2)
-Vertiefung der im ersten Semester behandelten Stoffgebiete durch Konversationsübungen und Erweiterung des Wortschatzes. Intensive Beschäftigung mit sportspezifischen Themen.
-- 5. Politische Bildung und Organisationslehre
+- 1. Semester
+Schulung in der Aussprache durch Auswahl geeigneter Texte. Aufbau eines speziellen Wort- und Phrasenschatzes. Einfache sachbezogene Texte.
+Ausbau der notwendigen Grammatik, um dem Schüler Wendigkeit im Ausdruck zu vermitteln. Behandeln einfacher Gebiete des täglichen Lebens, die teilweise mit dem Sport im Zusammenhang stehen. Fachausdrücke des Unterrichtes.
+- 2. Semester
+Vertiefung der im ersten Semester behandelten Stoffgebiete durch Konversationsübungen und Erweiterung des Wortschatzes; intensive Beschäftigung mit sport- und skisportspezifischen Themen.
+- 4. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
 Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zu politischer Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sportes.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Stellung des Staates zum Sport. Kompetenzfrage im österreichischen Sport. Aufbau des Sportwesens mit besonderer Berücksichtigung des Skilehrwesens und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
-- 6. Betriebskunde und Kaufmännisches Rechnen
+- 1. Semester
+Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Skilehrwesens und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+5. BETRIEBSKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die Organisation und Leitung eines Betriebes. Verstehen der Vorgänge im Wirtschaftsleben. Erziehen zu wirtschaftlichem Denken. Kenntnisse der einschlägigen Rechtsvorschriften insbesondere der Rechte und Pflichten der Skilehrer. Vermitteln von mathematischen Kenntnissen die zum Lösen von Aufgaben im wirtschaftlichen Bereich im Rahmen eines Skischulbetriebes erforderlich sind.
+Wissen um die Organisation und Leitung eines Betriebes. Verstehen der Vorgänge im Wirtschaftsleben. Erziehen zu wirtschaftlichem Denken. Kenntnisse der einschlägigen Rechtsvorschriften, insbesondere der Rechte und Pflichten der Skilehrer. Vermitteln von mathematischen Kenntnissen, die zum Lösen von Aufgaben im wirtschaftlichen Bereich im Rahmen eines Skischulbetriebes erforderlich sind.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+- 1. Semester
 Grundsätze des Arbeits- und Sozialrechtes; straf- und zivilrechtliche Folgen; Vertragswesen, Verantwortlichkeit des Skilehrers.
-- 2. Semester (0,5 Wochenstunden)
-Grundbegriffe der Steuerlehre und des Rechnungswesens. Einführung in das Skischulmanagement und die Verhaltenstechniken zur Berufsausübung.
-- 7. Geschichte der Leibesübungen (des Sports)
+- 2. Semester
+Grundbegriffe der Steuerlehre und des Rechnungswesens. Einführung in das Skischulmanagement und die Verhaltenstechnik zur Berufsausübung.
+- 6. GESCHICHTE DER LEIBESÜBUNGEN (SKIGESCHICHTE)
 Bildungs- und Lehraufgabe:
-Verstehen der historischen Grundlagen des Skisports mit besonderen Hinweisen auf Österreich soll zu einem verstärkten Kritikbewußtsein führen.
+Verstehen der historischen Grundlagen des Skisports mit besonderen Hinweisen auf Österreich soll zu einem verstärkten Kritikbewusstsein führen.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
+- 2. Semester
 Überblick über die Entwicklung des Skisports. Darlegung der einzelnen Schwerpunkte und Perioden sowie Aufzeigen der hiefür verantwortlichen Hintergründe.
-- 8. Gerätekunde und Sportstättenbau
+- 7. MATERIALKUNDE UND (ÜBUNGS)GELÄNDEBAU
 Bildungs- und Lehraufgabe:
-Wissen um den modernen Sportstättenbau und die Gerätekunde zur Anwendung im späteren Beruf.
+Wissen um den Stand der modernen Materialentwicklung und die Bereitstellung und Pflege adäquater Übungsmöglichkeiten für alle Bereiche des Unterrichts.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+- 1. Semester
 Grundsätze für die Präparierung von Rennpisten und Durchführung von Skiwettkämpfen. Kenntnisse und zweckmäßige Verwendung der Skiausrüstung; Pflege und Wartung derselben zur Erhaltung ihrer Funktionstüchtigkeit.
-- 9. Erste Hilfe
+- 2. Semester
+Grundsätze für die Anlage und Präparierung von Übungsparcours, Rennpisten und für die Durchführung von Skiwettkämpfen. Pflege und Wartung der Skiausrüstung zur Erhaltung ihrer Funktionstüchtigkeit.
+8. ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
+Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall Hilfe leisten zu können.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+- 1. Semester
 Erkennen von Verletzungen und lebensbedrohlichen Zuständen (Unterkühlung, Schock, Hitzschlag usw.) sowie die richtige Versorgung mit besonderer Berücksichtigung der Herzmassage, Atemspende und Lagerung des Verletzten.
-- 2. Semester (1 Wochenstunde)
+- 2. Semester
 Wiederholung wichtiger Teilgebiete. Hinweise auf spezifische Skilaufverletzungen, deren Vermeidung bzw. entsprechende Versorgung.
-- 10. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+- 9. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
 Bildungs- und Lehraufgabe:
 Genaue Kenntnisse des menschlichen Körpers und seiner Funktionen, um sportliche Aufgaben anatomisch richtig stellen zu können. Spezielle Hinweise auf die Erfordernisse in der Sparte. Wissen um die Eigengesetzlichkeit des organischen Lebens, Verständnis für die Grenzen der menschlichen Leistungsfähigkeit; Wissen um eine sinnvolle Lebensgestaltung; Körperpflege, Gesunderhaltung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+- 1. Semester
 Aufbau und Funktion der Zelle, Gewebelehre. Gelenke und Knochenverbindungen. Muskel und Muskelstoffwechsel. Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Harnwege.
-- 2. Semester (1 Wochenstunde)
+- 2. Semester
 Grundlagen der Sport- und Leistungsphysiologie, der Sporthygiene und ihre Anwendung in der Praxis, persönliche Lebensführung und Lebensgestaltung.
-- 11. Pädagogik, Didaktik und Methodik
+- 10. PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
 Verstehen der grundlegenden Erkenntnisse der Pädagogik sowie der Grundsätze der Didaktik und Methodik des Sports und Wissen um die Erkenntnisse zur kritischen Wertbestimmung des Sportes. Wecken des Verständnisses für die Dynamik einer Gruppe sowie Entwickeln von Fähigkeiten, mit Einzelpersonen und mit einer Gruppe zu arbeiten.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+- 1. Semester
 Grundlage der allgemeinen Methodik, Persönlichkeitseigenschaften des Skilehrers, Gruppenführung, Gruppendynamik, Konfliktbewältigung; methodische Hilfsmittel zur Informationsübermittlung und zur Erleichterung des motorischen Lernvorganges; methodische Maßnahmen in den einzelnen Lernstufen.
-- 2. Semester (3 Wochenstunden)
-Wiederholung wichtiger Teilgebiete. Fortsetzen der Unterrichtsanalyse (Lehrmethoden, Unterrichtsplanung, Planung und Verwendung methodischer Hilfen). Vorbereitung und Planung des Unterrichts, Unterrichtszielkontrolle, Intensivierung des Unterrichts. Unterrichtliche Maßnahmen zur Förderung des Sicherheitsdenkens.
-- 12. Bewegungslehre und Biomechanik
+- 2. Semester
+Wiederholung wichtiger Teilgebiete. Fortsetzen der Unterrichtsanalyse (Lehrmethoden, Unterrichtsplanung, Planung und Verwendung methodischer Hilfen). Vorbereitung und Planung des Unterrichts, Unterrichtszielkontrolle, Intensivierung des Unterrichts. Unterrichtliche Maßnahmen zur Förderung des Sicherheitsdenkers.
+- 11. BEWEGUNGSLEHRE UND BIOMECHANIK
 Bildungs- und Lehraufgabe:
 Wissen um die Bewegungsabläufe und ihre Beeinflussung. Verstehen der Grundprinzipien der Biomechanik und des motorischen Lernens.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+- 1. Semester
 Allgemeine Gesetze und Prinzipien der Sportmotorik; sportmotorische Eigenschaften sowie Beurteilung aus der Sicht der Bewegungslehre. Bewegungseigenschaften und ihre Verbesserung.
-- 2. Semester (3 Wochenstunden)
+- 2. Semester
 Grundlegende Erkenntnisse der Bewegungslehre des Skilaufs. Spezielle Fragen und Probleme der Biomechanik, Testverfahren und Probleme der Technikschulung.
-- 13. Trainingslehre
+12. TRAININGSLEHRE
 Bildungs- und Lehraufgabe:
-Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes
-Training vorzubereiten und durchzuführen.
+Erreichen der Fähigkeit, selbstständig ein wirksames und sachgemäßes Training vorzubereiten und durchzuführen.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+- 1. Semester
 Begriffsbestimmungen, Faktoren der sportlichen Leistungsfähigkeit, Setzen von Trainingsreizen, Trainingsgrundsätze, Training grundlegender Eigenschaften, allgemeine Trainingsplanung.
-- 2. Semester (1 Wochenstunde)
+- 2. Semester
 Maßnahmen für den sportspezifischen Unterricht bzw. für das Training. Auf der Basis der allgemeinen Grundlagen der Trainingslehre ist auf spezielle Fragen und Probleme der Sparte Skilauf einzugehen.
-- 14. Topographie der Skigebiete
+- 13. SKISEMINAR (AKTUELLE FACHGEBIETE)
 Bildungs- und Lehraufgabe:
-Wissen über die verschiedene Beschaffenheit der Skigebiete.
+Erziehung zu einer eigenen Meinungsbildung. Analysieren und Werten von spartenspezifischen Themen als Vorbereitung auf die Berufsausbildung. Aktuelle Entwicklungen im Tourismus. Die spezielle Umweltproblematik. Wissen über die Skischul-Betriebsordnung.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Betrachtung der österreichischen Skigebiete und Vergleich mit Gebieten in anderen Ländern.
-- 15. und 16. Skiseminar
+- 1. Semester
+Referate und Diskussionen über aktuelle Sachfragen (zB Tourismus, Skilehrwesen, Hotellerie, Seilbahnwirtschaft, Wintersportindustrie; Skilauf und Umwelt), Topographie der Skigebiete.
+- 2. Semester
+Spezielle Berufsfragen (Weiterbildung, Berufsmöglichkeiten, Leistungserhebungen, Massenmedien, Skilauf und Umwelt usw.); Grundsätze für den Umgang mit Schülern aller Altersstufen sowie mit Gleichgestellten und Vorgesetzten. Internationale Entwicklungen und Einflüsse auf Österreich im Bereich des Tourismus und des Skilaufs.
+- 14. FITNESSTRAINING FÜR SCHNEESPORTARTEN
 Bildungs- und Lehraufgabe:
-Erziehung zu einer eigenen Meinungsbildung. Analysieren und Werten von spartenspezifischen Themen als Vorbereitung auf die Berufsausbildung. Wissen über die Skischul-Betriebsordnung.
+Verbesserung der sportlichen Leistungsfähigkeit; Wissen um die diversen Formen der allgemeinen und speziellen Konditions- und Technikschulung unter besonderer Berücksichtigung des relevanten Aufwärmens; Wissen um den Wert spezieller regenerativer und ausgleichender Übungen sowie Dehnungsübungen und des Nachbelastungstrainings.
 Lehrstoff:
-- 1. Semester (2,0 Wochenstunden - Block 1 und 2)
-Referate und Diskussionen über aktuelle Sachfragen (zB: Skilehrwesen, Hotellerie, Seilbahnwirtschaft, Wintersportindustrie).
-- 2. Semester (2,0 Wochenstunden - Block 1 bzw. 3,0 Wochenstunden - Block 2)
-Spezielle Berufsfragen (Weiterbildung, Berufsmöglichkeiten, Leistungserhebungen, Massenmedien usw.); Grundsätze für den Umgang mit Schülern aller Altersstufen sowie mit Gleichgestellten und Vorgesetzten. Internationale Entwicklungen und Einflüsse auf Österreich im Bereich des Skilaufs.
-- 15. und 16. Skilauf und Umwelt
-Bildungs- und Lehraufgabe:
-Wissen um die allgemeinen und speziellen Umweltprobleme und deren
-Lösungsversuche.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde - Block 1 und 2)
-Naturräumliche Grundlagen österreichischer Skigebiete. Einfluß der verschiedenen Wirtschaftszweige auf die Umwelt der Skigebiete. Internationale Entwicklungen und deren Auswirkungen auf unsere Umwelt in Wintersportgebieten.
-- 2. Semester (1,5 Wochenstunden - Block 1 bzw. 0,5 Wochenstunden - Block 2)
-Behandlung der Probleme, die sich durch die Faktoren Aufstiegshilfen, Pistenbau, Pistenpräparierung, Beschneiung, Gletscherskilauf, Tourenskilauf, Abfall und Verkehr ergeben, Maßnahmen, welche die Belastungen der Natur verringern bzw. vermeiden helfen, ohne die positiven Werte des Skisports zu schmälern.
-- 17. Allgemeine praktisch-methodische Übungen
-Bildungs- und Lehraufgabe:
-Verbesserung der sportlichen Leistungsfähigkeit; Wissen um die diversen Formen der allgemeinen und speziellen Konditionsschulung und Technikschulung unter besonderer Berücksichtigung des skilaufrelevanten Aufwärmens und spezieller regenerativer und ausgleichender Übungen sowie Dehnungsübungen und Nachbelastungstraining.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+- 1. Semester
 Ausgewählte Unterrichtsverfahren in den sportlichen Grundtätigkeiten; Betriebs- und Organisationsformen im konditionellen sportlichen Training; allgemeine Konditionsschulung und Technikschulung. Allgemeine und spezielle Aufwärmübungen; verschiedene Formen der Kreislaufaktivierung und Erwärmung bestimmter Muskelgruppen und Gelenksbereiche; allgemeine und spezielle Dehnungs- und Ausgleichsübungen.
-- 2. Semester (2 Wochenstunden)
+- 2. Semester
 Konditionsschulung im Bereich der leistungsbestimmenden Belastungskomponenten für den Skisport; Hinweise auf Schädigungsmöglichkeiten im sportlichen Training; Möglichkeiten zur Kontrolle des Trainingszustandes.
-- 18. Skilauf (Unterrichtspraxis und Eigenkönnen im alpinen Skilauf)
+- 15. SKILAUF UND ALTERNATIVE SCHNEESPORTARTEN (UNTERRICHTSPRAXIS UND EIGENKÖNNEN)
 Bildungs- und Lehraufgabe:
-Die in den Lehrbereichen angesprochenen Lehrinhalte, in der Folge „Österreichischer Skilehrplan” genannt, sind als jenes praktische Eigenkönnen (spezielles Fertigkeitsniveau) sicherzustellen, das zur personen- und sachgerechten Demonstration spezieller Bewegungsabläufe zum Zweck des visuellen Lernens erforderlich ist (zB Demonstration von wichtigen Bewegungselementen, von fehlerhaften Bewegungsabläufen,
-..). IN GLEICHER WEISE IST DIE UNTERRICHTSPRAKTISCHE ERFAHRUNG
-einschließlich sprachlicher, organisatorischer und pädagogischer Fähigkeiten zu vermitteln.
+Die in den Lehrbereichen angesprochenen Lehrinhalte (in der Folge „Österreichischer Skilehrplan“ genannt) sind als jenes praktische Eigenkönnen (spezielles Fertigkeitsniveau) sicher zu stellen, das zur personen- und sachgerechten Demonstration spezieller Bewegungsabläufe zum Zweck des visuellen Lernens erforderlich ist (zB Demonstration von wichtigen Bewegungselementen, von fehlerhaften Bewegungsabläufen, ...). In gleicher Weise ist die unterrichtspraktische Anwendung einschließlich sprachlicher, organisatorischer und pädagogischer Fähigkeiten zu vermitteln.
+Als alternative Schneesportarten sind jene heranzuziehen, die über mehrere Jahre hinweg breite Akzeptanz genießen, wie zB Snowboarden, Telemarken, Langlaufen, Shortcarven mit Kurzgleitern, usw.
 Lehrstoff:
-1. und 2. Semester (je 24 Wochenstunden)
-Lehrbereich: Gewöhnen an das Gerät
-Der künftige Lehrer soll Maßnahmen
-treffen können, daß Schüler
-- Geräte kennen und gebrauchen Ski anschnallen, Stöcke
-können; richtig fassen, ...
-- Geräte kontrollieren können;
-- Einschränkungen und Erweiterungen
-der gewohnten Fortbewegung durch
-die Skiausrüstung erfahren. zB Skiheben links, rechts.
-Seitsteigen links, rechts.
-Umtreten (Drehpunkt
-Skiende, Skischaufel,
-...). Niedersetzen -
-Aufstehen.
-- Im Stehen. Vorlage - Rücklage.
-- Im Gehen und Laufen. zB Gleitschritte mit und
-ohne Stockhilfe.
-Doppelstockschub.
-- Im Aufsteigen. Treppenschritte.
-Grätenschritte.
-Gelände: eben, leicht
-wellig; auch ohne Stöcke
-üben; aus den angebotenen
-Übungen nach Bedarf und
-Fähigkeit der Schüler
-auswählen und ähnliche
-Übungen selber finden. Die
-Übungen können auch in
-spielerischer Form
-(Staffel, Fangspiele, ...)
-und an (zB Karussell) oder
-mit geeigneten Geräten (zB
-Stangen, Bälle, Reife,
-Schnüre) durchgeführt
-werden.
-Nach Möglichkeit
-Torstangen
-(Richtungsänderungen,
-Wendepunkte,
-Abgrenzungen, ...)
-verwenden.
-Lehrbereich: Schußfahren/Gleiten Vorerst nur
-Grundstandsicherheit:
-Schußfahren nicht
-perfektionieren; es wird
-später ständig mitgeübt.
-Auch schräg über den Hang
-(Schrägfahren).
-Der künftige Lehrer soll Maßnahmen zB Fahren in mittlerer,
-treffen können, durch welche die aufrechter und tiefer
-Schüler unter Erhaltung des Körperstellung.
-Gleichgewichtes erfahren: Mit Stockschieben.
-- Beschleunigung (Versteilung); Mit wechselweisem Skiheben
-- Bremsen (Verflachung); (Skiende; Skispitze;
-- Reibung; links; rechts). Aus der
-- Führungskräfte; Spur steigen.
-- Angstabbau; Mit Umtreten (Bogentreten)
-- Geschwindigkeit. im Auslauf.
-Spielerisches Üben mit
-geeigneten Geräten
-(Torstange, Ball, ...).
-Weniger begabte Schüler
-brauchen vermehrt Übungen
-auf dem Anfängerhang:
-Sanft geneigter Hang,
-womöglich mit ebenem
-Startplatz und sanftem
-Übergang in den Auslauf.
-Schußfahren (auch
-Schrägfahren) in
-abwechslungsreichem
-Gelände üben.
-Auch Losfahren im Hang;
-dabei besonders auf
-gesicherten Auslauf
-achten!
-Der künftige Lehrer soll Maßnahmen Bewegungsbereites
-treffen können, daß Schüler mit Verhalten: Sprung-, Knie-
-liftähnlichen Einrichtungen und und Hüftgelenke leicht
-geeigneten Liften fahren. gebeugt; Ski offen
-(hüftbreit) führen;
-gleichmäßige Belastung der
-Fußsohlen („satter
-Sohlenstand”).
-Beim Stürzen nicht auf die
-Skienden setzen.
-Lehrbereich: Pflug
-Der künftige Lehrer soll Maßnahmen
-setzen können, welche Schüler
-befähigen,
-- die Skier (auf den Innenkanten) zB im Stehen Pflugstellung
-ins Rutschen zu bringen; einnehmen.
-- durch Vergrößerung des Kantwinkels Schuß - Pflug im Auslauf.
-und/oder des Pflugwinkels zu Schuß - Pflug im Hang.
-bremsen; Pflug im Wechsel: schmal -
-breit (langsam und rasch).
-- im Pflug beweglich zu bleiben. Pflug - Bogentreten im
-Auslauf.
-Bremspflug.
-Mit Begabten nicht alle
-Übungen durchmachen.
-Ziel der Übungen ist nur
-die Vorbereitung des
-Pflugbogens.
-Hüftbreite Skistellung
-beim Schußfahren
-erleichtert das Öffnen zum
-Pflug.
-Durch Streckdrehen der
-Beine Skienden
-hinausdrehen.
-Lehrbereich: Pflugbogen
-Der künftige Lehrer soll Maßnahmen
-setzen können, daß die Schüler
-- zum ersten Mal in Pflugstellung zB Pflugbogen im Auslauf.
-Kurven fahren, indem sie ungleiche Stärkeres Belasten des
-Führungskräfte erzeugen (durch Außenskis (zB
-stärkeres Aufkanten und Belasten Gewichtsverlagerung,
-des Außenskis; durch stärkeres Außenbein strecken,
-Belasten des Innenskiendes); Innenskispitze heben,
-Skiwechsel) und/oder
-stärkeres Kanten des
-Außenskis (zB Außenknie
-nach innen drücken, Becken
-nach innen verlagern).
-Pflugbögen im Hang
-aneinanderreihen.
-Pflugwinkel verringern,
-Außenski dosiert kanten -
-besseres Steuern.
-Pflugbögen auch deutlich
-über die Fallinie fahren.
-Pflugbögen mit
-unterschiedlichen Radien
-fahren; allmählich rasch
-wechseln.
-Kurze Pflugbögen auch mit
-höherem Tempo fahren.
-Rhythmisch
-aneinanderreihen.
-- später Pflugbögen so rhythmisch Belasten des Außenskis
-aneinanderreihen, daß sie von einer durch Tiefgehen, um den
-Kurvenlage in die andere gekippt folgenden Pflugbogen
-werden (durch zusätzlichen auszulösen.
-Druckaufbau). Fahrtrichtung vorgeben (zB
-durch Torstangen,
-Skistöcke, Spur, Zuruf,
-Markierung, ...);
-Liftfahren erlernen.
-Geländefahren mit
-Pflugbögen.
-Lehrbereich: Vom Pflugbogen zum Schwingen Sorgfältige Wahl des
-Übungsgeländes: flache bis
-mittelsteile Hänge,
-ungegliedert. Bei eisiger
-Piste und Kunstschnee sind
-grundsätzlich flachere
-Hänge zu wählen.
-Der künftige Lehrer soll Maßnahmen zB Aus dem Schrägfahren
-setzen können, jene Schüler, die noch Skienden talwärts drehen:
-Pflugbögen als Einzelbögen (Schwung zum Hang) -
-aneinanderreihen, über Schwünge mit Schwung bergwärts -
-Bergstemme zum Schwingen mit Talstemme Bremsen lernen.
-zu bringen. Abschwingen aus dem Pflug
-(Pflugschwung).
-Auch mit Stockeinsatz.
-Schwünge mit Bergstemme:
-mit zunehmendem Tempo; mit
-kleinerer Winkelstellung;
-mit früherem Beidrehen;
-mit kürzeren Radien; über
-leichte Buckel.
-Torstangen: gleiche,
-später ungleiche Abstände.
-Schwingen mit beidseitigem
-Stemmen (Einpflügen) und
-Beidrehen.
-Schwung bergwärts (Schwung
-zum Hang) - Talstemme -
-Schwung talwärts.
-Schwingen mit Talstemme
-(Radien verkürzen).
-Auch mit Stockeinsatz.
-X-beiniges Ausstemmen (zB
-beim Schwingen aus der
-Bergstemme).
-Tiefwippen und damit
-deutliches Belasten (zB
-beim Schwingen aus der
-Talstemme).
-- Verhindern des Wegrutschens des X-beiniger Abstoß.
-Talskis beim Abstoß. Tiefwippen und Aufkanten
-Druckfassen; zB beim
-Schwingen aus einem
-Schlittschuhschritt).
-- Verhindern des zögernden und zB Verkürzen des Radius
-unsicheren Schwungwechsels. gegen Schwungende mit
-Tiefwippen zum Wechsel der
-Kurvenlage.
-Anschließendes Erheben als
-Vorbereitung für das
-nächste Tiefwippen.
-Dem weniger Geschickten
-erleichtert dieses Erheben
-das Drehen der Skier.
-- Verhindern des Abrutschens der zB Dosiertes Abfangen der
-Skienden in der Steuerphase. Tiefbewegung und
-zunehmender Druckaufbau
-über die gesamte
-Steuerphase.
-Verstärkter Druck auf die
-Skienden.
-Verstärkte
-Vor(Dreh)Seit-Beuge:
-„Hüftknick”.
-Die
-Belastungsveränderungen
-seitlich und tief/hoch
-dominieren;
-Belastungsveränderungen
-vorwärts/rückwärts sind
-immer mit den beiden
-kombiniert. Passive
-Belastungsveränderungen
-treten beim Schwingen
-ähnlich wie beim
-Buckelpistenfahren auf.
-Beim Drehen
-- Abbau des Rotierens beim zB Halten auf Zuruf
-Schwungauslösen. (Hockey-Stopp). Rasche
-Folge zweier
-wechselseitiger
-Hockey-Stopps.
-Fixieren des Rumpfes (zB
-Stangen, Schultersperre,
-Beckensperre).
-Beim Steuern
-- Verhindern des unkontrollierten Stärkeres Kanten des
-Rutschens nach dem Beidrehen (infolge Außenskis und Beidrehen
-falscher Beckenstellung); des Innenskis durch
-ausschließliches Drehen
-des Innenbeines.
-Innenski dosiert
-mitbelasten.
-- Abbau einer ständigen Rücklage. Kurze Schwünge und bei
-jedem Schwungwechsel
-springen.
-Weiter aus der Fallinie
-fahren.
-Beim Umkanten
-- Fördern der gleichzeitigen Bewußt Radien am
-Umkantbewegung. Schwungende verkürzen,
-Druckaufbau zum Wechseln
-der Kurvenlage. Talbein
-rasch beugen und
-Skischaufel in die
-kommende Schwungrichtung
-drehen.
-Beim Stockeinsatz
-- Wählen des richtigen Zeitpunktes; Beim Schwingen ohne Öffnen
-der Skier unterstützt der
-Stockeinsatz das Umkanten
-und Drehen.
-Beim Schwingen mit Öffnen
-der Skier unterstützt der
-Stockeinsatz das
-Beidrehen.
-- Verhindern zu langen Stützens auf Fahren ohne Stöcke.
-den Stock. Fahren um Torstangen.
-Lehrbereich: Stangenfahren
-Der Lehrer soll Maßnahmen setzen können, Im Hinblick auf die
-daß Schüler das Fahren auf die Zielrichtung
-Stangenabstände abstimmen lernen. Torlauf/Riesentorlauf und
-aus Sicherheitsgründen
-Torstangen verwenden.
-Die erlernten Arten des
-Schwingens sollen um
-Stangen und durch Tore
-gefahren werden.
-Der künftige Lehrer soll Maßnahmen Winkelstellung der Skier
-setzen können, jene Schüler, die schon verringern.
-Pflugbögen so aneinanderreihen können, Für geschickte Schüler:
-daß ein Pflugbogen den nächsten ergibt, Schaufel des werdenden
-durch wechselweises Beugen und Strecken Innenskis vorschieben, in
-der Beine zum Schwingen mit möglichst die kommende
-gleichzeitiger Umkantbewegung zu Schwungrichtung drehen.
-bringen. Mit Stockeinsatz fahren.
-Um Torstangen fahren.
-Horizontale und vertikale
-Abstände verändern.
-Fahrgeschwindigkeit
-erhöhen.
-Wedeln in offener
-Skiführung.
-Der künftige Lehrer soll Maßnahmen Druckaufbau fördern durch:
-setzen können, Schüler über das Schwung bergwärts -
-Schwingen mit Talstemme zum Schwingen Stoppen mit Hilfe der
-mit bewußtem Druckaufbau und mit Talstemme.
-möglichst gleichzeitiger Umkantbewegung Schwung bergwärts -
-zu bringen. Talstemme - Hochspringen.
-Schwingen mit Talstemme;
-bewußter Druckaufbau durch
-Abstoppen des Tiefgehens;
-Stockeinsatz (Innenfaust
-in Fahrtrichtung) zum
-Beidrehen des Innenskis.
-Schwingen: Skier
-beidbeinig drehen -
-aufkanten und durch
-Tiefgehen belasten
-(Stockeinsatz).
-Schwungradien variieren.
-Auch Kurzschwingen.
-Der künftige Lehrer soll Maßnahmen In wechselndem Gelände
-setzen können, daß Schüler erfahren, wie fahren. Auch auf steileren
-die erlernten Bewegungen angewendet Hängen und Buckelpisten
-werden können: fahren.
-- den Situationen angepaßt; Unterschiedliche
-Betriebsformen wählen (zB
-hintereinander fahren, im
-Rudel fahren, in
-Kleingruppen, eigene Spur
-suchen).
-Unterschiedliche
-Schneearten (zB
-Übungstiefschnee).
-- dem Sicherheitsbedürfnis angepaßt. Fahrgeschwindigkeit,
-Schwungradien und
-Schwungarten bewußt
-wechseln.
-(zB Schrägrutschen,
-Girlanden, ...).
-Lehrbereich: Schwingen (und Kurzschwingen)
-Der künftige Lehrer soll Maßnahmen
-setzen können, daß Schülern die
-Bewegungselemente bewußter werden:
-- Einnehmen von unterschiedlichen Die Bewegungselemente
-Skistellungen; finden sich beim Schwingen
-(Schwungwechsel) aus der
-Stemm-, Parallel- und
-Scherstellung der Skier.
-Möglichkeiten: oben
-öffnen, unten öffnen.
-- Druckaufbau. Der Läufer wird beim
-Schwingen gegen den/die
-Ski gedrückt; es entsteht
-Druck. Verstärkt er
-zusätzlich diesen Druck,
-spricht man von (bewußtem)
-Druckaufbau.
-zB durch
-Stärkeres Aufkanten des
-Skis/der Skier und/oder
-Radius gegen Schwungende
-verkürzen.
-Hochbelasten: Innenski
-anheben und/oder Strecken
-des Außenbeines; Strecken
-beider Beine.
-Tiefbelasten: Betontes,
-schnelles Beugen, vor
-allem der Knie- und
-Hüftgelenke (Tiefwippen).
-Auch kombiniert mit
-folgendem Hochbelasten.
-Der künftige Lehrer soll Maßnahmen
-setzen können, daß bei den Schülern
-unrichtige Ausführungen verhindert bzw.
-abgebaut werden:
-Bei Belastungsänderungen
-- Kantengriff des Außenskis verbessern; zB Außenski bewußt
-belasten und
-aufkanten.
-Einwärtsdrücken des
-Außenknies.
-- nur auf einem Ski schwingen können; Kurzschwingen auf einem
-Ski; auch anderen Ski
-abschnallen, ...
-- Bögen und Schwünge rückwärts fahren Flachen Hang wählen,
-können; Übungen vorsichtig
-aufbauen,
-zB Rückwärtsfahren im
-Pflug.
-Pflugbogen rückwärts.
-Schwingen rückwärts aus
-bergseitiger Stemme.
-Parallelschwingen
-rückwärts mit betontem
-Hochentlasten.
-- die Skier um 360 Grad drehen können. zB Skiwalzer.
-Auch mit Partner.
-Lehrbereich: Skilauf (und Bergwelt)
-erfahren und erleben
-Der künftige Lehrer soll Maßnahmen
-setzen können, daß Schüler
-- Befriedigung und Freude über Vergleich von
-zunehmend gelungene und sichere Videoaufnahmen. Fahren im
-Bewegungsabläufe erfahren, den unterschiedlichen Gelände;
-aktuellen Könnensstand genießen Fahren in verschiedenen
-können; Schneearten; Fahren mit
-unterschiedlicher
-Geschwindigkeit.
-- Geschwindigkeit steigern und Kurze bekannte Strecken
-beherrschen können; mit hohem Tempo
-durchfahren.
-Verschiedene Fahrlinien
-wählen.
-Verwenden von Torstangen:
-der Spur des Skilehrers
-folgen.
-Herausforderung durch
-schwierige Situationen
-(Steilheit, Enge,
-Buckelpiste,
-Schlechtschnee, Eis usw.)
-mit Hilfe des Lehrers
-annehmen lernen.
-- Geschwindigkeit und Schwungform dem Für das betreffende
-gewählten Gelände anpassen können; Gelände weniger geeignete
-Schwünge langsam fahren.
-Einer Spur folgen und
-Schwünge gezeigt bekommen.
-Gelände mit adäquater
-Technik bewältigen: zB auf
-weiten Hängen eher längere
-Schwünge, an engeren
-Stellen eher
-kurzschwingen.
-- Leistungsfähigkeit (-grenzen) erleben Situationen einschätzen
-und sich danach verhalten können; und Ausgang von Handlungen
-bewerten lernen.
-Eigenverantwortung und
-Verantwortung für andere
-mit Hilfe der Lehrer
-entwickeln; zB durch
-geeignetes Tempo auf
-überfüllter Piste wählen;
-Buckel am Tempolimit und
-mit Temporeserve fahren.
-Aufteilen in Kleingruppen
-- die/der erste führt -,
-mit Aufgabenstellungen.
-Im Rudel fahren; einzeln
-unter Beobachtung der
-anderen Gruppenmitglieder
-abfahren; Hinweis auf
-Fehlverhalten;
-Nachbereitung.
-- Wohlbefinden beim Sporttreiben Ausgleich von Spannungen.
-(mit anderen) erfahren können; Sensibilität für die
-Stimmung und Konstellation
-der Gruppe entwickeln.
-- Bergwelt erleben können; Hinweisen auf wechselnde
-Stimmungen und
-Wetterlagen; Hinweisen auf
-die Veränderungen des
-Schnees; Vergleich der
-Wetterlage mit dem
-Wetterbericht.
-Hinweisen auf Ausblick,
-Berggipfel; Schönheit auch
-im Detail: zB
-Lichtreflexion im Schnee,
-...
-Aufzeigen von Einflüssen
-des (Massen)Skilaufs auf
-die Landschaft.
-Zum richtigen Verhalten
-beim Skilauf abseits der
-Piste führen.
-- Gefahren erkennen und sich Hinweisen auf
-gefahrenbewußt verhalten können. rücksichtsloses,
-gefährdendes Verhalten
-anderer.
-Kritisches Beobachten und
-Beurteilen des Verhaltens
-von Skiläufern auf einem
-Hangabschnitt, auch im
-Zusammenhang mit
-Pistenleitsystemen,
-Markierungen und
-Hinweisschildern.
-Auf versteckte, nicht
-offensichtliche Gefahren
-hinweisen; Folgen
-aufzeigen; Fehlverhalten
-erkennen.
-- um Einzelstangen; Mit regelmäßigen, aber
-geringen seitlichen
-Abständen; mit
-regelmäßigen seitlichen
-Abständen; mit
-unregelmäßigen seitlichen
-Abständen.
-Auf Zeit fahren.
-Gegen Partner fahren.
-Später auch im
-gegliederten Gelände
-fahren.
-- durch Tore. Zuerst durch offene,
-regelmäßig gesteckte Tore
-fahren, später durch Tore
-mit versetzten
-Außenstangen fahren.
-Fahren durch eine Folge
-von offenen und blinden
-Toren, in zuerst
-regelmäßigen, später
-variierten Abständen.
-Fahren durch Schrägtore.
-Auf Zeit fahren.
-Gegen Partner fahren
-(einfacher
-Parallelslalom). Auch zB
-durch breitere Tore mit
-größeren Abständen
-(Riesentorlauf):
-Mit regelmäßigen, dann
-unregelmäßigen Abständen.
-In zuerst ungegliederten,
-dann gegliederten Hängen.
-Auf längeren Strecken.
-Ist ein Faktor schwierig
-(Strecke, Schnee oder
-steiler Hang), ist ein
-geringerer
-Schwierigkeitsgrad der
-anderen Faktoren zu
-wählen.
-Lehrbereich: Springen
-Der Lehrer soll Maßnahmen setzen können, Sicherheitsorientierter
-daß Schüler an Unebenheiten (Kanten, Übungsaufbau und unter
-Wellen und Schanzen) springen lernen Absicherung des
-durch: Übungsgeländes (Auslauf)
-sind Voraussetzung.
-Im Schuß.
-- Überfahren; Mit Anheben eines Beines.
-Mit Anhocken der Beine.
-- Abspringen; Beidbeinig abspringen.
-In der Luft Beine
-anhocken; grätschen;
-spreizen.
-In der Hocke springen.
-Springen während der
-Schrägfahrt.
-Zum Sprung mit einem
-Schwung anfahren.
-Schwung rechtzeitig
-beenden.
-- Überspringen. Über mehrere Schanzen
-hintereinander springen.
-Über Buckel, Wellen,
-Hindernisse.
-Vorspringen.
-Lehrbereich: Spielerische Formen
-Der Lehrer soll Maßnahmen setzen können, Das Übungsgut soll immer
-daß Schüler je nach Geschicklichkeit und im Anschluß an das
-jeweiligem Könnensstand auch Erlernen der
-entsprechenden
-Bewegungselemente
-angeboten werden.
-- andere Geräte zur Fortbewegung auf zB Langlaufski (im
-Schnee benützen können; alpinen Gelände), Monoski,
-Snowboard, Swingbo,
-Firngleiter, ...
-- auf den Innenski schwingen können. zB durch: Schrägfahren auf
-dem Bergski - Talski heben
-(Spitze auf dem Schnee);
-dann: Schrägfahren auf dem
-Bergski - Talbein seitlich
-wegspreizen; dann:
-Schrägfahren auf dem
-Bergski - Standwaage;
-dann: Schrägfahren auf dem
-Bergski - Talski vor- und
-zurückschwingen; dann:
-Innenskischwung -
-Reuelschwung.
-Klammerschwung.
-Radien variieren.
-Kurzschwingen auf dem
-Innenski (Charleston).
-------------------
-- 19. Alpinausbildung
+- 1. und 2. Semester
+Die Lehrinhalte im alpinen Schilauf sind in die Fertigkeitsbereiche Grundstufe, Fortbildung und Meisterstufe geordnet. Die Lehrziele der Grundstufe und der Fortbildung sind hierarchisch und aufbauend organisiert, die Meisterstufe öffnet sich allen situationsgerechten Anwendungen. Die alternativen Schneeund Gleitsportarten, sind auf dem jeweiligen Fertigkeitsniveau Gegenstand der Unterrichtsarbeit in den Lehrbereichen Grundstufe, Fortgeschrittene und Meisterstufe. Die angeführten Lehrziele bilden jeweils Knotenpunkte des Lernprozesses.
+Alpines Skifahren
+Grundlage in allen Lehrbereichen ist das alpine Fahrverhalten.
+Lehrbereich Grundstufe – Skifahren Lernen
+Einführung, Schuss, Pflug, Kurven, Kanten-Rutschen, Carven – Grundstufe.
+Lehrbereich Fortgeschrittene – paralleles Skisteuern Verwendung der Skistöcke, paralleles Skisteuern in langen und kurzen Radien, Carven- lange Radien,Carven- kurze Radien.
+Lehrbereich Meisterstufe – frei Verfügen und vielseitig Anwenden Funcarven, Racecarven, Rennlauf, Gelände (Steilhänge, Buckel, Tiefschnee), Schönskilauf und Formation, Freeriden, Technikprogramm, Alternative Schneesportarten.
+Alternative Schneesportarten
+Erlernen der Kernbewegungen, gleiten – steuern – springen, bremsen und anhalten, variieren von Geschwindigkeit, Dynamik (Krafteinsatz) und Fahrrichtung (vorwärts – rückwärts), vielseitiges Anwenden der erlernten Fertigkeiten in verschiedenen Situationen (Piste, Geländer, Schneepark), Sicherheitsaspekte der jeweiligen Bereiche.
+16. ALPINAUSBILDUNG
 Bildungs- und Lehraufgabe:
-Verbesserung des Eigenkönnens im Hinblick auf die speziellen
-Berufsanforderungen (alpine Verhältnisse).
+Verbesserung des Eigenkönnens im Hinblick auf die speziellen Anforderungen für das Führen einer Gruppe im freien, nicht organisierten Skiraum unter Berücksichtigung des alpinen Geländes.
 Lehrstoff:
-- 1. Semester (11 Wochenstunden)
-Planung und Durchführung von verschiedenen Tourenprogrammen, Geländewahl in Aufstieg und Abfahrt, Schulung der den Gelände-, Schnee- und Wetterverhältnissen angepaßten Abfahrtstechnik. Kenntnisse und zweckmäßige Verwendung der Alpinausrüstung im Gelände. Praktische Schnee- und Lawinenkunde, Kartenkunde und Orientierung, Wetterkunde.
-- 21. (Anm.: richtig: 20.) Exkursionen
+- 1. Semester
+  - a) Theoretische Fächer: Wetterkunde, Schnee- und Lawinenkunde (Schneeprofil), Orientierung (Kartenlesen usw.), Tourenvorbereitung und –planung, Rettungsmaßnahmen - Unfallmeldung, Natur- und Umweltkunde, Kennen lernen verschiedener Lawinensuchgeräte;
+  - b) Praktische Fächer (Durchführung verschiedener Touren): Führen einer Gruppe im freien, nicht gesicherten und nicht organisierten Skiraum, richtiges Verhalten während der Abfahrt (Anstieg) im freien Skiraum, Erstellen eines Schneeprofils, Organisation einer praktischen Lawinensuche - Alarmmeldung, situationsgerechtes Verhalten während der gesamten Tour, Orientierung an Hand von technischen und natürlichen Hilfsmitteln;
+17. EXKURSION
 Bildungs- und Lehraufgabe:
 Erweiterung des Fachwissens.
 Lehrstoff:
-- 1. und 2. Semester (nach Vereinbarung)
-Lehrausgänge zur Anwendung und Festigung des theoretischen Lehrstoffes, Besuch von einschlägigen Industriebetrieben.
-- 22. (Anm.: richtig: 21.) Skiführerausbildung I
+- 1. und 2. Semester
+Lehrgänge zur Anwendung und Festigung des theoretischen Lehrstoffes, Besuch von einschlägigen Industriebetrieben.
+- 18. SKIFÜHRERAUSBILDUNG I
 Bildungs- und Lehraufgabe:
-Die angehenden Skiführer sollen bei hochwinterlichen Verhältnissen mit den Problemen der Schneekunde und Lawinengefahr besonders praxisbezogen vertraut gemacht werden. Erwerb von Grundkenntnissen in Fels- und Eisgehen sowie Bergrettungstechnik.
-Von Kandidaten, welche die Skiführerausbildung anstreben, sind Grundkenntnisse im Skitourengehen aufzuweisen, die erwarten lassen, daß das Ausbildungsziel erreicht wird.
+Die angehenden Skiführer sollen bei hochwinterlichen Verhältnissen mit den Problemen der Schneekunde und Lawinengefahr besonders praxisbezogen vertraut gemacht werden. Erwerb von Grundkenntnissen im Fels- und Eisgehen sowie Bergrettungstechnik.
+Von Kandidaten, welche die Skiführerausbildung anstreben, sind Grundkenntnisse im Skitourengehen aufzuweisen, die erwarten lassen, dass das Ausbildungsziel erreicht wird.
 Lehrstoff:
-A. Theoretische Lehrfächer:
+A) Theoretische Lehrfächer:
 Wetterkunde, Geologie und Aufbau der Alpen, Tourenführung und Lehrtätigkeit der Skiführer, Fauna und Flora der Gebirgswelt, Natur- und Umweltschutz, alpine Geographie, alpine Geschichte und Literatur. Materialkunde der Alpinausrüstung für hochalpine Zwecke.
-B. Praktische Lehrfächer:
+B) Praktische Lehrfächer:
 Hochalpiner Skilauf, Tourenführung, Praxis der Schnee- und Lawinenkunde. Grundausbildung in Fels und Eis.
 - a) Schneekunde:
   - 1. Fester Niederschlag, Entstehung und Formen, Messungen
@@ -3286,8 +2330,8 @@ Lawinenarten und Charakteristiken, künstliche Auslösung von Lawinen, Beispiele
   - 2. abseits gesicherter Pisten.
 - f) Bergrettungsübungen:
 Grundkenntnisse über die modernen Bergrettungsmethoden.
-- g) Vermittlung von Grundkenntnissen von Einführungs- und Sicherungsmethoden in Fels und Eis.
-  - 23. (Anm.: richtig: 22.) Skiführerausbildung II
+- g) Vermittlung von Grundkenntnissen über Einführungs- und Sicherungsmethoden in Fels und Eis.
+19. SKIFÜHRERAUSBILDUNG II
 Bildungs- und Lehraufgabe:
 Einweisung in das Wissen um den Skilauf im Hochgebirge bei spätwinterlichen Verhältnissen. Schulung des Skibergsteigens.
 Lehrstoff:
@@ -3295,19 +2339,19 @@ A. Theoretische Lehrfächer:
 Alpine Gefahren, spezielle Schnee- und Lawinenkunde des Spätwinters, Orientierung in den hochalpinen Regionen, Erste Hilfe unter hochalpinen Verhältnissen, Tourenplanung und Tourenführung, Ausrüstung, Biwak (Biwaktour).
 Bergsteigen im kombinierten Gelände.
 B. Praktische Lehrfächer:
-    - 1. Hochalpiner Skilauf:
-      - a) Anlegen von Aufstiegsspuren, Gehen mit und ohne Felle.
-      - b) Skitechnik nach dem Österreichischen Skilehrplan, jedoch mit besonderer Berücksichtigung des „hochalpinen Skilaufes”.
-    - 2. Anlegen einer Abfahrtsspur für schwächere Fahrer oder eine Gruppe in gutem und schlechtem Schnee.
-    - 3. Tourenführung, Skitouren mit Gipfelbesteigungen, Befahren von Steilflanken.
-    - 4. Winterbergsteigen: Begehen von winterlichen Graten (Fels- und Schneegrat).
-    - 5. Bergrettung: Spaltensturz mit und ohne Skier, Bergung aus der Spalte, Seilrolle, Flaschenzug, Kameradenhilfe, Steigbügel, Prusiken. Abtransport mit Skischlitten und Akja.
-    - 6. Flugrettung.
-    - 7. Seilfahren in der Seilschaft und am fixen Geländeseil, jedoch wirklichkeitsnahe Anwendung in spaltenreichem Gelände.
-    - 8. Orientierungsmärsche: praktische Anwendung von Karte und Bussole, Höhenmesser, Marschskizzen.
-    - 9. Praktische Übungen in Schnee- und Lawinenkunde: Lehrtouren verbunden mit Anschauungsunterricht, richtiges Verhalten, Lawinenverschütteten-Suchgeräte, Untersuchungen der Schneedecke.
-  - 10. Lehrauftritt: Der Kandidat bekommt ein Thema aus dem praktischen oder theoretischen Lehrstoff zugewiesen und muß darüber ein freies, maximal fünf Minuten dauerndes Referat halten.
-  - 11. Biwaktour.
+- 1. Hochalpiner Skilauf:
+  - a) Anlegen von Aufstiegsspuren, Gehen mit Fellen und ohne Felle.
+  - b) Skitechnik nach dem Österreichischen Skilehrplan, jedoch mit besonderer Berücksichtigung des „hochalpinen Skilaufes“.
+- 2. Anlegen einer Abfahrtsspur für schwächere Fahrer oder eine Gruppe in gutem und schlechtem Schnee.
+- 3. Tourführung, Skitouren mit Gipfelbesteigungen, Befahren von Steilflanken.
+- 4. Winterbergsteigen: Begehen von winterlichen Graten (Fels- und Schneegarten).
+- 5. Bergrettung: Spaltensturz mit und ohne Skier, Bergung aus der Spalte, Seilrolle, Flaschenzug, Kameradenhilfe, Steigbügel, Prusiken. Abtransport mit Skischlitten und Akja.
+- 6. Flugrettung.
+- 7. Seilfahren in der Seilschaft und am fixen Geländeseil, jedoch wirklichkeitsnahe Anwendung in spaltenreichem Gelände.
+- 8. Orientierungsmärsche: praktische Anwendung von Karte und Bussole, Höhenmesser, Marschskizzen.
+- 9. Praktische Übungen in Schnee- und Lawinenkunde: Lehrtouren verbunden mit Anschauungsunterricht, richtiges Verhalten, Lawinenverschütteten-Suchgeräte, Untersuchungen der Schneedecke.
+- 10. Lehrauftritt: Der Kandidat bekommt ein Thema aus dem praktischen oder theoretischen Lehrstoff zugewiesen und muss darüber ein freies, maximal fünf Minuten dauerndes Referat halten.
+- 11. Biwaktour.
 
 ## Anl. 1/9
 <!-- {"label":"Anl. 1/9","id":"NOR40005424","since":"2000-01-01","amended_by":"BGBl. II Nr. 82/2000"} -->
@@ -4917,374 +3961,271 @@ Massagemäßige Betreuung des Skisportlers zur Vermeidung von Unterkühlung der 
 *1) Wird in Kursform durchgeführt.
 
 ## Anl. 2/5
-<!-- {"label":"Anl. 2/5","id":"NOR12124660","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
+<!-- {"label":"Anl. 2/5","id":"NOR40054483","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage B.5
---------------
 REITTRAINERAUSBILDUNG FÜR DRESSUR, SPRINGEN ODER VIELSEITIGKEIT
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Reittrainern hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Reittrainers vertraut zu machen. Reittrainer im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Experte, der befähigt ist, erwerbsmäßig Reitunterricht in allen Altersstufen zu erteilen und darüber hinaus qualifiziert ist, Pferde auszubilden und Leistungs- und Spitzensportler insbesonders im und nach dem Wettkampf zu betreuen.
+Der Lehrgang zur Ausbildung von Reittrainern hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Reittrainers vertraut zu machen. Reittrainer im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Experte, der befähigt ist, erwerbsmäßig Reitunterricht in allen Altersstufen zu erteilen und darüber hinaus qualifiziert ist, Pferde auszubilden und Leistungs- und Spitzensportler insbesondere im und nach dem Wettkampf zu betreuen.
 II. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand zuerst das Wochenstundenausmaß bei einem Unterricht während des gesamten Semesters, daneben in Klammern das gesamte Stundenausmaß im Falle einer Einbeziehung von Formen des Fernunterrichtes angegeben).
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß bei Wochen- ausmaß bei
-stunden Einbe- stunden Einbe-
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände. Die Aufteilung der Stunden innerhalb der
+einzelnen Semester erfolgt durch den Schulleiter.)
+____________________________________________________________________
+1. Semester 2. Semester 3. Semester Summe
+____________________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion ............. 1,0 (5,0) 1,0 (5,0)
-2. Deutsch .............. - - 0,5 (2,5)
-3. Lebende Fremdsprache . - - 1,0 (5,0)
-4. Politische Bildung und
-Organisationslehre ... 1,0 (5,0) - -
-5. Betriebskunde und
-Kaufmännisches Rechnen - - 1,5 (7,5)
-6. Geschichte der
-Leibesübungen (des
-Sports) .............. - - - -
-7. Sportbiologie
-(Funktionelle Anatomie,
-Physiologie und
-Gesundheitserziehung) 2,0 (10,0) 1,0 (5,0)
-8. Erste Hilfe .......... - - - -
-9. Sportpsychologie und
-Lebenskunde .......... - - 1,0 (5,0)
-10. Pädagogik, Didaktik und
-Methodik ............. 1,0 (5,0) 1,5 (7,5)
-11. Bewegungslehre und
-Biomechanik .......... - - 1,0 (5,0)
-12. Trainingslehre ....... - - 1,0 (5,0)
-13. Reittheorie .......... 2,0 (10,0) 2,0 (10,0)
-14. Sattel- und
-Zaumzeugkinde ........ 1,0 (5,0) - -
-(Anm.: richtig:
-Zaumzeugkunde)
-15. Pferdehaltung ........ 1,5 (7,5) 0,5 (2,5)
-16. Exterieurlehre und
-Veterinärkunde ....... 1,0 (5,0) 1,0 (5,0)
-17. Organisation des
-Reitsports, Turnierwesen
-und Sportstättenbau .. 1,0 (5,0) - -
-18. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ........ - - - -
-19. Seminar für Fachfragen 1,0 (5,0) - -
-II. Praxis
-20. Praktische Übungen/
-Dressur .............. 2,0 (10,0) - -
-21. Praktische Übungen/
-Springen ............. 2,0 (10,0) - -
-22. Praktische Übungen ... - - 2,0 (10,0)
-23. Praktis-methodische
-(Anm.: richtig:
-Praktisch-)
-Übungen/Dressur ...... 3,0 (15,0) - -
-24. Praktisch-methodische
-Übungen/Springen ..... 3,0 (15,0) - -
-25. Praktisch-methodische
-Übungen .............. - - 5,0 (25,0)
-26. Konditionsschulung ... - - - -
--------------------------------------------
-22,5 (112,5) 20,0 (100,0)
-===========================================
----------------------------------------------------------------------
-3. Semester
-(Gesamtausmaß
-Wochen- bei Einbeziehung Summe
-stunden des
-Fernunter-
-richtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-I. Theorie
-1. Religion ........... - - 2,0 (10,0)
-2. Deutsch ............ 1,0 (5,0) 1,5 (7,5)
-3. Lebende Fremdsprache 1,0 (5,0) 2,0 (10,0)
+1. Religion ............ 5,0 5,0 - 10,0
+2. Deutsch ............. - 7,5 - 7,5
+3. Lebende Fremdsprache - 10,0 - 10,0
 4. Politische Bildung
-und Organisationslehre - - 1,0 (5,0)
+und
+Organisationslehre .. 5,0 - - 5,0
 5. Betriebskunde und
 Kaufmännisches
-Rechnen ............ - - 1,5 (7,5)
+Rechnen ............. - 7,5 - 7,5
 6. Geschichte der
-Leibesübungen
-(des Sports) ....... 0,5 (2,5) 0,5 (2,5)
+Leibesübungen (des
+Sports) ............. - 2,5 - 2,5
 7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitserziehung) - - 3,0 (15,0)
-8. Erste Hilfe ........ 2,0 (10,0) 2,0 (10,0)
+(funktionelle
+Anatomie, Physiologie
+und Gesundheitslehre) 10,0 5,0 - 15,0
+8. Erste Hilfe ......... - 10,0 - 10,0
 9. Sportpsychologie und
-Lebenskunde ........ 1,0 (5,0) 2,0 (10,0)
+Lebenskunde ......... - 10,0 - 10,0
 10. Pädagogik, Didaktik
-und Methodik ....... - - 2,5 (12,5)
+und Methodik ........ 5,0 7,5 - 12,5
 11. Bewegungslehre und
-Biomechanik ........ 1,0 (5,0) 2,0 (10,0)
-12. Trainingslehre ..... 1,5 (7,5) 2,5 (12,5)
-13. Reittheorie ........ 3,0 (15,0) 7,0 (35,0)
+Biomechanik ......... - 10,0 - 10,0
+12. Trainingslehre ...... - 12,5 - 12,5
+13. Reittheorie ......... 10,0 - 25,0 35,0
 14. Sattel- und
-Zaumzeugkinde ...... - - 1,0 (5,0)
-(Anm.: richtig:
-Zaumzeugkunde)
-15. Pferdehaltung ...... 0,5 (2,5) 2,5 (12,5)
+Zaumzeugkunde ....... 5,0 - - 5,0
+15. Pferdehaltung und
+Sportstättenbau ..... 5,0 5,0 - 10,0
 16. Exterieurlehre und
-Veterinärkunde ..... 0,5 (2,5) 2,5 (12,5)
+Veterinärkunde ...... 7,5 7,5 - 15,0
 17. Organisation des
 Reitsports,
 Turnierwesen und
-Sportstättenbau .... 1,0 (5,0) 2,0 (10,0)
+Sportstättenbau ..... 5,0 5,0 - 10,0
 18. Audiovisuelle
 Hilfsmittel und
-Fachliteratur ...... 0,5 (2,5) 0,5 (2,5)
+Fachliteratur ....... - 2,5 - 2,5
 19. Seminar für
-Fachfragen ......... - - 1,0 (5,0)
+Fachfragen .......... - 5,0 - 5,0
+57,5 112,5 25,0 195,0
+____________________________________________________________________
 II. Praxis
-20. Praktische Übungen/
-Dressur ............ - - 2,0 (10,0)
-21. Praktische Übungen/
-Springen ........... - - 2,0 (10,0)
-22. Praktische Übungen 5,0 (25,0) 7,0 (35,0)
-23. Praktis-methodische
-(Anm.: richtig:
-Praktisch-)
-Übungen/Dressur .... - - 3,0 (15,0)
+20. Praktische
+Übungen/Dressur ..... 10,0 - - 10,0
+21. Praktische
+Übungen/Springen .... 10,0 - - 10,0
+22. Praktische Übungen .. - - 35,0 35,0
+23. Praktisch-methodische
+Übungen/Dressur ..... 15,0 - - 15,0
 24. Praktisch-methodische
-Übungen/Springen ... - - 3,0 (15,0)
+Übungen/Springen .... 15,0 - - 15,0
 25. Praktisch-methodische
-Übungen ............ 5,0 (25,0) 10,0 (50,0)
-26. Konditionsschulung 2,0 (10,0) 2,0 (10,0)
----------------------------------------------
-25,5 (127,5) 68,0 (340,0)
-=============================================
-B. Unterrichtspraxis
-Zwischen den einzelnen Semestern ist eine achtmonatige Praxis an
-einer behördlich genehmigten Reitschule oder bei einem dem
-Bundesfachverband für Reiten und Fahren angeschlossenen Reitverein zu
-erbringen.
-C. Freigegenstand
-- 27. Exkursion (in Kursform) in allen Semestern nach Vereinbarung
+Übungen ............. - - 45,0 45,0
+26. Konditionsschulung .. - 10,0 - 10,0
+____________________________________________________________________
+50,0 10,0 80,0 140,0
+____________________________________________________________________
+Summe: 107,5 122,5 105,0 335,0
+____________________________________________________________________
+III. Unterrichtspraxis
+Zwischen dem 1. und 3. Semester ist eine mindestens achtmonatige Praxis an einer behördlich genehmigten Reitschule oder bei einem dem Bundesfachverband für Reiten und Fahren angeschlossenen Reitverein zu erbringen.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Der Bildungsgang wird in drei Semestern durchgeführt. Um Spitzenleistungen vorzubereiten und zu erreichen, sind unter Verwendung moderner Erkenntnisse und Erfahrungen spezielle Methoden und Maßnahmen notwendig, mit denen die Lehrgangsteilnehmer eingehendst vertraut zu machen sind. Im Fernunterricht ist der Lehrgangsteilnehmer verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben in Umfang und Inhalt dem Lehrstoff eines normalen Unterrichtsjahres zu entsprechen. Das festgelegte Lehrziel muß auch im Fernunterricht erreicht werden.
-In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zu Selbständigkeit anzuregen.
+Der Bildungsgang wird in drei Semestern durchgeführt. Um Spitzenleistungen vorzubereiten und zu erreichen, sind unter Verwendung moderner Erkenntnisse und Erfahrungen spezielle Methoden und Maßnahmen notwendig, mit denen die Lehrgangsteilnehmer eingehendst vertraut zu machen sind.
+In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zur Selbständigkeit anzuregen.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
-Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Siehe Sportlehrerausbildung (Anlage A.1)
+Siehe Anlage A. 1 Abschnitt IV.
 Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu
-raffen.
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
 V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
-Siehe Abschnitt IV.
-- 2. Deutsch
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse. Einführung in die Sportterminologie.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Eingaben an Behörden, Berichte über vorgeschriebene Themen, Referate und Diskussionen über allgemeine Sachgebiete des Sports.
-- 3. Semester (1 Wochenstunde)
-Festigung der mündlichen und schriftlichen Ausdrucksweise, Berichte über spezielle Sportthemen, Referate und Diskussionen.
-- 3. Lebende Fremdsprache
+- 2. Semester
+Festigung der mündlichen und schriftlichen Ausdrucksweise; Eingaben an Behörden; Berichte über vorgeschriebene Themen (spezielle Sportthemen); Referate und Diskussionen über allgemeine Sachgebiete des Sports.
+3. LEBENDE FREMDSPRACHE
 Bildungs- und Lehraufgabe:
-Verbesserung der Sprechfertigkeit; Einführung in die Sportsprache.
+Verbesserung der Sprechfertigkeit. Einführung in die Sportsprache.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Festigung der grammatikalischen Grundregeln; Schulung der Aussprache und des sprachlichen Ausdrucks; Frage und Antwort; Wechselrede; einfachste Konversation im Hinblick auf die spätere Unterrichtserteilung; Alltagssprache mit Bezug zum Sport.
-- 3. Semester (1 Wochenstunde)
-Erweiterung des sportspezifischen Wortschatzes; Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
-- 4. Politische Bildung und Organisationslehre
+- 2. Semester
+Festigung der grammatikalischen Grundregeln; Schulung der Aussprache und des sprachlichen Ausdrucks; Frage und Antwort; Wechselrede; einfachste Konversation im Hinblick auf die spätere Unterrichtserteilung; Erweiterung des sportspezifischen Wortschatzes; Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
+- 4. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Verständnis für das politische und soziale Leben in der Gegenwart in bezug auf das österreichische Volk und die Republik. Wecken des Willens zu politischer Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zu politischer Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Verschiedene Staatsformen; Wesen und Aufgaben der Republik mit besonderer Betonung der österreichischen Verhältnisse; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport; Kompetenzfrage im österreichischen Sport; Vereinswesen und Aufbau der einzelnen Sportinstitutionen; Gesetzeslage auf Bundes- und Landesebene; Einrichtungen des Sports auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
-- 5. Betriebskunde und Kaufmännisches Rechnen
+- 1. Semester
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Reitsports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 5. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
 Bildungs- und Lehraufgabe:
-Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und im sportlichen Betrieb erforderlich sind.
+Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken. Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und im sportlichen Betrieb erforderlich sind.
 Lehrstoff:
-- 2. Semester (1,5 Wochenstunden)
+- 2. Semester
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
 Bildungs- und Lehraufgabe:
-Aufzeigen der wichtigsten historischen Tatsachen des Sports.
+Aufzeigen wichtiger historischen und gesellschaftlicher Grundlagen des Sports.
 Lehrstoff:
-- 3. Semester (0,5 Wochenstunden)
+- 2. Semester
 Kurzer Überblick über die Entwicklung des Sports vom Ursprung bis in die heutige Zeit; einzelne Schwerpunkte und die hiefür verantwortlichen Hintergründe; die Olympischen Spiele in der Antike und Neuzeit. In allen Bereichen ist auf den Reitsport Bezug zu nehmen.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+- 7. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE, UND GESUNDHEITSERZIEHUNG)
 Bildungs- und Lehraufgabe:
-Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training den biologischen Grundsätzen nach richtig gestalten zu können.
-Wissen um die Eigengesetzlichkeit des organischen Lebens. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Trainerberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene. Verstehen der Problematik des Dopings.
+Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training nach den biologischen Grundsätzen richtig gestalten zu können. Wissen um die Eigengesetzlichkeit des organischen Lebens. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Trainerberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene. Verstehen der Problematik des Dopings.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+- 1. Semester
 Aufbau und Funktion der Zelle; Gewebelehre; Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Niere, Harnwege (Anatomie, Physiologie); Hormonsystem; Doping: Bestimmungen, Arten, Auswirkungen.
-- 2. Semester (1 Wochenstunde)
-Wiederholung wichtiger Teilgebiete; Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Testverfahren und Interpretation; Spezialthemen (Wiederherstellung, Massage, Sauna); Grundlage der Sporthygiene und ihre Anwendung in der Praxis. Spartenspezifische Probleme im Training, in der Leistungsdiagnostik und im Testverfahren.
-- 8. Erste Hilfe
+- 2. Semester
+Wiederholung wichtiger Teilgebiete; Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Testverfahren und Interpretation; Spezialthemen (Wiederherstellung, Massage, Sauna);
+Grundlage der Sporthygiene und ihre Anwendung in der Praxis;
+spartenspezifische Probleme im Training, in der Leistungsdiagnostik und im Testverfahren.
+8. ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
 Lehrstoff:
-- 3. Semester (2 Wochenstunden)
+- 2. Semester
 Allgemeine Richtlinien; lebensbedrohliche Situationen;
 Wiederbelebung; praktische Maßnahmen in der Ersten Hilfe;
 Verbandslehre.
-- 9. Sportpsychologie und Lebenskunde
+- 9. SPORTPSYCHOLOGIE UND LEBENSKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die Voraussetzung für eine entsprechende Trainings- und Wettkampfbetreuung sowie eine sinnvolle Lebensgestaltung.
+Wissen um die psychologischen Voraussetzungen für eine effiziente Trainings- und Wettkampfbetreuung sowie eine sinnvolle Lebensgestaltung.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Motivation und Einstellung; Lernen; Gruppendynamik und Führungsverhalten; Wettkampfbetreuung.
-- 3. Semester (1 Wochenstunde)
-Psychoregulative Maßnahmen (Streß, Angst, Aggression); Konfliktlösung und Gesprächsführung.
-- 10. Pädagogik, Didaktik und Methodik
+- 2. Semester
+Motivation und Einstellung; Lernen; Gruppendynamik und Führungsverhalten; Wettkampfbetreuung; psychoregulative Maßnahmen (Stress, Angst, Aggression); Konfliktlösung und Gesprächsführung.
+- 10. PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
 Verständnis für die grundlegenden Erkenntnisse der Pädagogik, Didaktik und Methodik des Sports sowie Wissen um die Erkenntnisse zur kritischen Wertbestimmung des Sports und einer sinnvollen und zielführenden Trainingsgestaltung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Grundbegriffe der Pädagogik, Didaktik und Methodik; Ziele der Erziehung; der Trainer als Erzieher.
-Grundsätze der Methoden; methodische Hilfsmittel; Gliederung einer Trainingseinheit.
-- 2. Semester (1,5 Wochenstunden)
+- 1. Semester
+Grundbegriffe der Pädagogik, Didaktik und Methodik; Ziele der Erziehung; der Trainer als Erzieher; Grundsätze der Methoden; methodische Hilfsmittel; Gliederung einer Trainingseinheit.
+- 2. Semester
 Methodische Verfahren; Organisation des Unterrichts; Führungsstile; Schulungsmethoden für verschiedene leistungsbestimmende Faktoren.
-- 11. Bewegungslehre und Biomechanik
+- 11. BEWEGUNGSLEHRE UND BIOMECHANIK
 Bildungs- und Lehraufgabe:
 Verständnis für allgemeine Bewegungsabläufe und ihre Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken im Training.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Allgemeine Gesetze und Prinzipien der Sportmotorik sowie deren Beurteilung aus der Sicht der Bewegungslehre.
-Bewegungseigenschaften; Bewegungslehre in der Halle; Videometrie.
-- 3. Semester (1 Wochenstunde)
-Einführung in die Biomechanik sportlicher Bewegungen; Bewegungsanalysen; Erstellung und Wertung von Bewegungsdiagrammen.
-- 12. Trainingslehre
+- 2. Semester
+Allgemeine Gesetze und Prinzipien der Sportmotorik sowie deren Beurteilung aus der Sicht der Bewegungslehre;
+Bewegungseigenschaften; Bewegungslehre in der Halle; Videometrie;
+Einführung in die Biomechanik sportlicher Bewegungen;
+Bewegungsanalysen; Erstellung und Wertung von Bewegungsdiagrammen.
+12. TRAININGSLEHRE
 Bildungs- und Lehraufgabe:
-Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes
-Training vorzubereiten und durchzuführen.
+Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes Training vorzubereiten und durchzuführen.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Training; Trainingslehre; leistungsbestimmende Faktoren; Gesetz der funktionellen Anpassung; Belastungskomponenten.
-Trainingsziele - Trainingsinhalte; Trainingsmittel; Trainingsmethoden; Training der motorischen Eigenschaften.
-- 2. Semester (1,5 Wochenstunden)
-Inhalte (Übungsformen) zur Entwicklung der sportlichen Leistungsfähigkeit - umfassende Behandlung der einzelnen Trainingsmethoden und Durchleuchten ihrer physiologischen Hintergründe; eingehende Behandlung des Trainings der konditionellen Komponenten; Wechselbeziehung der motorischen Eigenschaften zueinander; Trainingsplanung; Trainingssteuerung; Regeneration; Leistungstests.
-- 13. Reittheorie
+- 2. Semester
+Training; Trainingslehre; leistungsbestimmende Faktoren; Gesetz der funktionellen Anpassung; Belastungskomponenten; Trainingsziele - Trainingsinhalte; Trainingsmittel; Trainingsmethoden; Training der motorischen Eigenschaften; Trainingsplanung; Trainingssteuerung; Inhalte (Übungsformen) zur Entwicklung der sportlichen Leistungsfähigkeit - umfassende Behandlung der einzelnen Trainingsmethoden und Durchleuchten ihrer physiologischen Hintergründe; eingehende Behandlung des Trainings der konditionellen Komponenten; Wechselbeziehung der motorischen Eigenschaften zueinander; Regeneration; Leistungstests.
+13. REITTHEORIE
 Bildungs- und Lehraufgabe:
 Volle Beherrschung der Reitlehre, Erstellen von Ausbildungsplänen für Anfänger und Fortgeschrittene sowie von Ausbildungsprogrammen für Pferde.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Anfängerunterricht, Reitkommandos und Hufschlagfiguren, Sitz des Reiters, Einwirkung des Reiters, Zusammenwirkung und Anwendung der Hilfen, reiterliche Ausdrücke, Gangarten, Longieren, Ausbildung des jungen Pferdes bis Klasse L in Dressur und Springen, Ausbildungspläne.
-- 2. Semester (2 Wochenstunden)
-Vertiefung des Lehrstoffes des 1. Semesters und Ausbildung bis Klasse L/M in Dressur oder Springen bzw. Klasse L in der Vielseitigkeit.
-- 3. Semester (3 Wochenstunden)
-Vertiefung des Lehrstoffes des 2. Semesters und Ausbildung bis Klasse M in Dressur, Springen oder Vielseitigkeit, Ausbildungspläne.
-- 14. Sattel- und Zaumzeugkunde
+- 1. Semester
+Anfängerunterricht; Reitkommandos und Hufschlagfiguren; Sitz des Reiters; Einwirkung des Reiters; Zusammenwirkung und Anwendung der Hilfen; reiterliche Ausdrücke; Gangarten; Longieren; Ausbildung des jungen Pferdes bis Klasse L in Dressur und Springen; Ausbildungspläne.
+- 3. Semester
+Theoretische Grundlagen für die Ausbildung von Reiter und Pferd bis Klasse M in Dressur oder Springen oder Vielseitigkeit.
+- 14. SATTEL- UND ZAUMZEUGKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die wichtigsten Arten der Zaumzeuge und Sättel, deren Anpassung und Pflege, Hilfszügel und deren Verwendung.
+Wissen um die wichtigsten Arten der Zaumzeuge und Sättel, deren Anpassung und Pflege, um Hilfszügel und deren Verwendung, um Spezialgebisse und um die Longierausrüstung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Sattelkunde, Zäumungen, Gebisse, Hilfszügel, Sattelpflege, Ausrüstung für das Pferd beim Transport, Einrichtung einer Sattelkammer.
-- 15. Pferdehaltung
+- 1. Semester
+Sattelkunde; Zäumungen; Gebisse; Hilfszügel; Longiergeräte; Sattel- und Zaumzeugpflege; Einrichtung einer Sattelkammer.
+- 15. PFERDEHALTUNG UND SPORTSTÄTTENBAU
+Bildungs- und Lehraufgabe
+Wissen über die Ernährung, Unterbringung und Pflege des Pferdes, über Tierschutzbestimmungen und Sportstättenbau.
+Lehrstoff:
+- 1. Semester
+Pferdehaltung; Stallbau; Fütterungslehre.
+- 2. Semester
+Pferdepflege; Pferdetransport; Tierschutzbestimmungen; Straßenverkehrsordnung; Sportstättenbau und –pflege.
+- 16. EXTERIEURLEHRE UND VETERINÄRKUNDE
 Bildungs- und Lehraufgabe:
-Wissen über die Ernährung, Unterbringung und Pflege des Pferdes, Organisation des Stalldienstes, Pferdetransportes und Tierschutzbestimmungen.
+Wissen um die Exterieurlehre. Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Futtermittel, deren Lagerung und Anwendung, Füttern und Tränken, Pferdepflege, Stallarbeit, Organisation des Stalldienstes, Hufbeschlag.
-- 2. Semester (0,5 Wochenstunden)
-Vertiefung des Lehrstoffes des 1. Semesters, diätische Futtermittel, Bandagieren, Pflege des Langhaares, Hufpflege.
-- 3. Semester (0,5 Wochenstunden) Tierschutzbestimmungen, Pferdetransport, Errichtung von
-behelfsmäßigen Unterkünften für Turnierpferde, Errichtung und Wartung von Stallanlagen, Pflege der Reitflächen, Sportstättenbau.
-- 16. Exterieurlehre und Veterinärkunde
+- 1. Semester
+Skelett; Huferkrankungen; Hufbeschlag; Verdauungssystem; Atmungssystem; Herz-Kreislaufsystem.
+- 2. Semester
+Exterieur; Beurteilung des Pferdes im Stand und in der Bewegung;
+Zahnalterbestimmung; Lahmheiten; Erkrankungen des Verdauungsapparates; Erkrankungen der Atemwege;
+Infektionskrankheiten; anzeigepflichtige Seuchen; rechtliche Bestimmungen beim Pferdekauf; Impfpläne; Doping.
+- 17. ORGANISATION DES REITSPORTS, TURNIERWESEN UND SPORTSTÄTTENBAU
 Bildungs- und Lehraufgabe:
-Wissen um die Exterieurlehre; Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
+Internationale und nationale Organisationen des Reitsports. Österreichische Turnier-, Ausbildungs- und Prüfungsordnung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Exterieur der Pferde, Farben, Abzeichen, Pferderassen; Anatomie und Physiologie des Pferdes, Bewegungsapparat und Hufbeschlag, Pferdekrankheiten und ihre vorsorgliche Behandlung, Erste Hilfe bei Pferden, Verbände.
-- 2. Semester (1 Wochenstunde)
-Beurteilung eines Pferdes, Beurteilung des Ganges; Gewährsmängel, Bestimmung des Alters, Kenntnisse der Anatomie und Physiologie des Pferdes; Doping.
-- 3. Semester (0,5 Wochenstunden) Veterinärmedizinische Grundlagen für richtiges Training eines Pferdes; Doping.
-- 17. Organisation des Reitsports, Turnierwesen
-Bildungs- und Lehraufgabe:
-Internationale und nationale Organisationen des Reitsports.
-Österreichische Turnierordnung. Parcours- und Geländebau, Straßenverkehrsordnung.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Organisation und Aufgaben der Federation Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reitsport; Information über den Behindertenreitsport; Bestimmungen der Österreichischen Turnierordnung, Straßenverkehrsordnung.
-- 3. Semester (1 Wochenstunde)
-Organisation und Durchführung eines Turniers, Einführung in den Parcours- und Geländebau.
-- 18. Audiovisuelle Hilfsmittel und Fachliteratur
+- 1. Semester
+Organisation und Aufgaben der Fédération Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reitsport; Bestimmungen der Österreichischen Ausbildungs- und Prüfungsordnung und allgemeine Bestimmungen der Österreichischen Turnierordnung.
+- 2. Semester
+Besondere Bestimmungen der Österreichischen Turnierordnung.
+- 18. AUDIOVISUELLE HILFSMITTEL UND FACHLITERATUR
 Bildungs- und Lehraufgabe:
 Wissen um einen sinnvollen Gebrauch audiovisueller Hilfsmittel und Werten der entsprechenden Fachliteratur.
 Lehrstoff:
-- 3. Semester (0,5 Wochenstunden)
-Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.), einschlägige Fachliteratur, wobei auch ausländische Literatur heranzuziehen ist.
-- 19. Seminar für Fachfragen
+- 2. Semester
+Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.); einschlägige Fachliteratur, wobei auch ausländische Literatur heranzuziehen ist.
+- 19. SEMINAR FÜR FACHFRAGEN
 Bildungs- und Lehraufgabe:
-Aufbereitung von spartenspezifischen Themen mit Schwerpunkt
-Behindertenreitsport.
+Aufbereitung von spartenspezifischen Themen mit Schwerpunkt Behindertenreitsport.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Information über den Behindertenreitsport;
-Ausbildungsmöglichkeiten im Behindertenreitsport und heilpädagogischen Voltigieren; Auswahl und Ausbildungskriterien eines Therapiepferdes; Kontraindikationen sowie andere spartenspezifische Themen.
-- 20. Praktische Übungen/Dressur
+- 2. Semester
+Information über und Ausbildungsmöglichkeiten im Behindertenreitsport; Auswahl und Ausbildungskriterien eines Therapiepferdes; andere spartenspezifische Themen.
+- 20. PRAKTISCHE ÜBUNGEN/DRESSUR
 Bildungs- und Lehraufgabe:
-Vorstellen eines Dressurpferdes, Arbeiten an der Longe.
+Vorstellen eines Dressurpferdes und Arbeiten an der Longe.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Dressurreiten der Klasse L, Arbeit an der Longe mit einem jungen und mit einem Korrekturpferd.
-- 21. Praktische Übungen/Springen
+- 1. Semester
+Dressurreiten der Klasse L; Arbeit an der Longe mit einem jungen und mit einem Korrekturpferd.
+- 21. PRAKTISCHE ÜBUNGEN/SPRINGEN
 Bildungs- und Lehraufgabe:
-Vorstellen eines Springpferdes, Arbeit an der Longe.
+Vorstellen eines Springpferdes und Arbeit an der Longe.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Springreiten der Klasse L, Arbeit an der Longe mit einem Springpferd, Freispringen.
-- 22. Praktische Übungen
+- 1. Semester
+Springreiten der Klasse L; Arbeit an der Longe mit einem Springpferd; Freispringen.
+22. PRAKTISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Vorstellen von Pferden, Arbeit an der Longe.
+Vorstellen von Pferden und Arbeit an der Longe.
 Lehrstoff:
-- 2. Semester (2 Wochenstunden)
-Dressur- bzw. Springreiten der Klasse L/M bzw. Vielseitigkeitsreiten der Klasse L - nach Wahl.
-- 3. Semester (5 Wochenstunden)
-Dressur- bzw. Springreiten der Klasse M bzw. Vielseitigkeitsreiten der Klasse M.
-- 23. Praktisch-methodische Übungen/Dressur
+- 3. Semester
+Dressur- oder Spring- oder Vielseitigkeitsreiten bis Klasse M.
+- 23. PRAKTISCH - METHODISCHE ÜBUNGEN/DRESSUR
 Bildungs- und Lehraufgabe:
 Wissen um die Praxis des Unterrichts im Dressurreiten.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-Unterrichtserteilung bis zu den Anforderungen der Klasse L, Ausbildung eines Anfängerreiters an der Longe, Korrektur eines Reiters an der Longe.
-- 24. Praktisch-methodische Übungen/Springen
+- 1. Semester
+Unterrichtserteilung bis zu den Anforderungen der Klasse L; Ausbildung eines Anfängerreiters an der Longe; Korrektur eines Reiters an der Longe.
+- 24. PRAKTISCH - METHODISCHE ÜBUNGEN/SPRINGEN
 Bildungs- und Lehraufgabe:
 Wissen um die Praxis des Unterrichts im Springreiten.
 Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-Unterrichtserteilung bis zu den Anforderungen der Klasse L, Ausbildung und Korrektur des Springstils des Reiters.
-- 25. Praktisch-methodische Übungen
+- 1. Semester
+Unterrichtserteilung bis zu den Anforderungen der Klasse L; Ausbildung und Korrektur des Springstils
+des Reiters.
+- 25. PRAKTISCH - METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
 Wissen um die Praxis des Übungsbetriebes.
 Lehrstoff:
-- 2. Semester (5 Wochenstunden)
-Erteilen von Unterricht nach den Anforderungen der Klasse L/M in Dressur oder Springen oder der Klasse L in Vielseitigkeit.
-- 3. Semester (5 Wochenstunden)
+- 3. Semester
 Erteilen von Unterricht nach den Anforderungen der Klasse M in Dressur oder Springen oder Vielseitigkeit.
-- 26. Konditionsschulung
+26. KONDITIONSSCHULUNG
 Bildungs- und Lehraufgabe:
-Wissen um die verschiedenen Formen der Zweckgymnastik, des Konditionstrainings bzw. des Fitneßsports als Voraussetzung für einen spartengerechten Unterricht.
+Wissen um die verschiedenen Formen der Zweckgymnastik, des Konditionstrainings bzw. des Fitnesssports als Voraussetzung für einen spartengerechten Unterricht.
 Lehrstoff:
-- 3. Semester (2 Wochenstunden)
-Praktische Maßnahmen (zB Betriebs- und Organisationsformen), die für das Erarbeiten der richtigen Voraussetzungen zum Ausüben der Sportsparte notwendig sind. Anlegen eines speziellen Übungsschatzes.
-- 27. Exkursionen
-Bildungs- und Lehraufgabe:
-Erweitern des Fachwissens.
-Lehrstoff:
-1., 2. und 3. Semester (nach Vereinbarung)
-Lehrausgänge in einschlägige Industriebetriebe, Zuchtanstalten, Reiteinrichtungen usw.
+- 2. Semester
+Praktische Maßnahmen (zB Betriebs- und Organisationsformen), die für das Erarbeiten der richtigen Voraussetzungen zum Ausüben der Sportsparte notwendig sind; Anlegen eines speziellen Übungsschatzes.
 
 ## Anl. 2/6
 <!-- {"label":"Anl. 2/6","id":"NOR12124261","since":"1992-09-01"} -->
@@ -6250,274 +5191,222 @@ Lehrstoff:
 Übungen zur Verbesserung des Eigenkönnens in der Sparte.
 
 ## Anl. 3/02
-<!-- {"label":"Anl. 3/02","id":"NOR12124661","since":"1993-03-06"} -->
+<!-- {"label":"Anl. 3/02","id":"NOR40054738","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
-Anlage C.2
---------------
-AUSBILDUNG ZUM SKITOURENWART
+Anlage C.2.2
+**INSTRUKTORENAUSBILDUNG FÜR SKIHOCHTOUREN**
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Skitourenwarten hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf den § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Skitourenwartes vertraut zu machen.
-Skitourenwart im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, einen entsprechenden Grundlagenunterricht im alpinen Skilauf mit besonderer Berücksichtigung der im Tourenskilauf zur Anwendung gelangenden Fahrtechniken zu gestalten sowie Skitouren zu planen und zu leiten.
+Der Lehrgang zur Ausbildung von Instruktoren für Skihochtouren hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zu Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Instruktors für Skihochtouren vertraut zu machen. Instruktor für Skihochtouren im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, Skihochtouren - einschließlich des Begehens von Gletschern und kurzen Gipfelanstiegen im Fels - zu planen und zu leiten.
+Die Aufgabe des Instruktors für Skihochtouren ist es, selbständige Bergsteiger mit hoher Eigenverantwortlichkeit und gut entwickeltem Risikobewusstsein auszubilden.
+Bei allen Bezeichnungen, wie zB Instruktor, Teilnehmer, Leibeserzieher sind in gleicher Weise weibliche und männliche Personen angesprochen.
 II. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-das Wochenstundenausmaß bei einem Unterricht während eines ganzen
-Semesters, daneben in Klammern das gesamte Stundenausmaß im Falle der
-Einbeziehung von Formen des Fernunterrichtes angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß Wochen- ausmaß bei
-stunden bei stunden bei
-Einbe- Einbe- Summe
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
+____________________________________________________________________
+1. Semester 2. Semester Summe
+____________________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion ........ 1,0 (5,0) - - 1,0 (5,0)
-2. Deutsch ......... 0,5 (2,5) - - 0,5 (2,5)
-3. Lebende
-Fremdsprache .... 1,0 (5,0) - - 1,0 (5,0)
-4. Politische Bildung
-und
-Organisationslehre 0,5 (2,5) - - 0,5 (2,5)
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ......... 0,5 (2,5) - - 0,5 (2,5)
-6. Geschichte der
-Leibesübungen
-(des Sports) .... 0,5 (2,5) - - 0,5 (2,5)
-7. Gerätekunde und
-Ausrüstung ...... 1,5 (7,5) - - 1,5 (7,5)
-8. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitser-
-ziehung ......... 2,0 (10,0) 0,5 (2,5) 2,5 (12,5)
-9. Erste Hilfe ..... - - 1,5 (7,5) 1,5 (7,5)
-10. Sportpsychologie
-und Lebenskunde 1,5 (7,5) - - 1,5 (7,5)
-11. Pädagogik, Didaktik
-und Methodik .... 1,0 (5,0) 1,0 (5,0) 2,5 (12,5)
-12. Bewegungslehre
-und Biomechanik 1,5 (7,5) 1,0 (5,0) 2,5 (12,5)
-13. Trainingslehre .. 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-14. Alpinkunde und
-alpine Unfallkunde 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-15. Schnee- und
-Lawinenkunde .... 2,0 (10,0) 2,5 (12,5) 4,5 (22,5)
-16. Führungstechnik 1,0 (5,0) 3,0 (15,0) 4,0 (20,0)
-17. Orientierungs-
-und Kartenkunde 1,0 (5,0) 3,0 (15,0) 4,0 (20,0)
-18. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ... 0,5 (2,5) - - 0,5 (2,5)
-19. Skilauf und
-Umwelt .......... 1,0 (5,0) - - 1,0 (5,0)
+1. Religion ................... 5 - 5
+2. Deutsch .................... 3 - 3
+3. Politische Bildung und
+Organisationslehre ......... 2 - 2
+4. Rechtliche Grundlagen ...... 3 - 3
+5. Sportbiologie und Erste
+Hilfe ...................... 12 3 15
+6. Trainings- und
+Bewegungslehre ............. 8 - 8
+7. Pädagogik, Didaktik und
+Methodik ................... 4 - 4
+8. Sportpsychologie ........... 10 4 14
+9. Orientierungs- und
+Kartenkunde ................ 8 4 12
+10. Risikomanagement und
+Unfallkunde ................ 3 2 5
+11. Wetterkunde ................ 5 - 5
+12. Naturkunde und Ökologie .... 2 2 4
+13. Gerätekunde und Ausrüstung . 2 1 3
+14. Sicherungstheorie .......... 0 3 3
+15. Schnee- und Lawinenkunde ... 12 4 16
+____________________________________________________________________
 II. Praxis
-20. Alpines
-Skilaufen/Skifahren 7,0 (35,0) 8,0 (40,0) 15,0 (75,0)
-21. Praktisch-
-methodische
-Übungen ......... 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
-22. Bergrettungsübungen 1,0 (5,0) 3,0 (15,0) 4,0 (20,0)
-------------------------------------------------
-29,0 (145,0) 28,5 (142,5) 57,5 (287,5)
-================================================
-B. Unterrichtspraxis
-Nachweis über 5 geführte Skitouren unter Aufsicht eines staatlich
-geprüften Skitourenwartes oder staatlich geprüften Skiführers;
-Ausarbeiten von repräsentativen Schneeprofilen mit Aufzeichnungen
-über den jeweiligen Winterverlauf; Analyse eines Alpinunfalles.
-C. Freigegenstand
-23. Praktikum ....... 3,0 (15,0) 3,0 (15,0) 6,0 (30,0)
+16. Praktische Übungen ......... 6 - 6
+17. Praktisch-methodische
+Übungen .................... 14 6 20
+18. Skitouren .................. 50 40 90
+19. Bergrettungstechnik ........ 8 16 24
+____________________________________________________________________
+Summe: 157 85 242
+____________________________________________________________________
+B. Freigegenstände
+Aktuelle Fachgebiete im
+Ausmaß von ................. 10 10 20
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
-In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Lehrwartes Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLAN FÜR DEN RELIGIONSUNTERRICHT
+In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen -
+besonders in den theoretischen - ist auf die spätere Lehr- und Führungstätigkeit des Instruktors für Skihochtouren Bedacht zu nehmen.
+Der sinnvolle Einsatz von Formen des e-learnings oder mobile learnings ist zu prüfen. Sollte ein Lehrgang unter Einbeziehung solcher Lehr- und Lernformen durchgeführt werden, so ist zu Beginn des Bildungsganges eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen sind so zu gestalten, dass Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muss auch bei Einbeziehen dieser Lehr- und Lernformen erreicht werden.
+Der Lehrstoff ist unter Heranziehung von Anschauungsmaterial wie Filme, Demonstrationen usw. zum besseren Verständnis und zur leichteren Anwendung in der Praxis darzubieten.
+Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
-Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Wie Anlage A.1
+Siehe Sportlehrerausbildung (Anlage A.1).
 Lehrstoff:
-Aus dem in Anlage A.1 angegebenen Lehrstoff sind jene Themen auszuwählen, die in besonderer Weise dem Berufsbild entsprechen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES
-- 1. Religion
+Siehe Anlage A.1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und zu
+raffen.
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
+1. RELIGION
 Siehe Abschnitt IV.
-- 2. Deutsch
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
-Verbesserung des mündlichen und schriftlichen Ausdrucks.
+Verbesserung des mündlichen und schriftlichen Ausdruckes, Erwerb von Kenntnissen für Präsentationen und Moderationen.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Schreibung von wichtigen Fremdwörtern und Sportausdrücken;
-Schulung des mündlichen Ausdrucks durch Referate und Diskussionen;
-Schriftverkehr mit Behörden; Referate und Diskussionen über spezielle Sportthemen.
-- 3. Lebende Fremdsprache
+- 1. Semester:
+Einführung in die Fachterminologie; Protokollführung; Moderations- und Präsentationstechniken, Referate; Schriftverkehr mit Behörden.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Verbessern der Sprechfertigkeit. Einführung in die Sportsprache.
+Verständnis für das politische und soziale Leben der Gegenwart in Bezug auf das österreichische Staatswesen auch im europäischen Zusammenhang. Erwerb von Kenntnissen zum Verständnis sportpolitischer Institutionen.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Festigung der einfachen grammatikalischen Regeln; Erweiterung des fachspezifischen Wortschatzes; einfachste Konversation im Hinblick auf die spätere Unterrichtserteilung.
-- 4. Politische Bildung und Organisationslehre
+Wesen und Aufgabe der Republik mit Betonung der österreichischen Verhältnisse; Österreich im Rahmen der europäischen Union; gesetzliche Verankerung des Sportes und des Instruktorenwesens unter besonderer Berücksichtigung des Bergsportes; Organisation der alpinen Vereine.
+4. RECHTLICHE GRUNDLAGEN
 Bildungs- und Lehraufgabe:
-Hinführen zum Verständnis für und zum verantwortungsvollen Gebrauch von staatsbürgerlichen und sportpolitischen Institutionen.
+Wissen um die rechtlichen Aspekte des Bergsportes.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Stellenwert und Organisation des Sports im Rahmen der bundesstaatlichen demokratischen Staatsform Österreichs; organisatorischer Aufbau und gesetzliche Verankerung des Sports.
-- 5. Betriebskunde und Kaufmännisches Rechnen
+- 1. Semester:
+Gesetzliche Grundlagen des Bergsportes bzw. des Freizeitrechtes (Wegefreiheit) in Österreich; Pflichten und Rechte der Instruktoren; Klärung der Begriffe Sorgfaltsmaßstab, Fahrlässigkeit; Schadensfälle und Haftungsfragen im Straf- und Zivilrecht; Versicherung.
+- 5. SPORTBIOLOGIE UND ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge.
+Vermittlung von Kenntnissen und Maßnahmen in Erster Hilfe. Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Instruktors.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 1. Semester:
+Unfallmanagement; typische Verletzungen und lebensbedrohende Zustände; Sofortbergung, Lagerung und Transport eines Verletzten;
+Wundversorgung; Sonne-, Hitze-, Kälteschäden; Reanimation;
+Tapeverbände.
+Aufbau des Skeletts, des Stütz- und Bewegungsapparates; Entstehung einer Bewegung; Herz und Kreislauf; Ernährung und Verdauung;
+Entwicklung der sportlichen Leistungsfähigkeit; altersbedingte Besonderheiten im Übungsbetrieb; Schäden am Bewegungsapparat;
+sportmotorische Tests; Hygiene im Sport.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters, erweitert um den Bereich Höhenmedizin.
+- 6. TRAININGS- UND BEWEGUNGSLEHRE
 Bildungs- und Lehraufgabe:
-Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
+Wissen um die Grundlagen der Bewegungslehre und der sportartspezifischen Inhalte der Trainingslehre.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Entwicklung des Sports mit besonderer Berücksichtigung der Sparte; die Olympischen Spiele in der Antike und Neuzeit.
-- 7. Gerätekunde und Wettkampfbestimmungen
+- 1. Semester:
+Physikalische Grundlagen des Bergsportes; Grundlagen der Bewegungssteuerung (Koordination); psychische Einflüsse auf die Bewegungssteuerung; Bewegungseigenschaften (Rhythmus, Dynamik, Präzision); motorische Entwicklung; leistungsbestimmende Merkmale und Möglichkeiten zur Verbesserung von Kraft, Ausdauer, Beweglichkeit, koordinativen Fähigkeiten, Gleichgewicht usw.;
+Belastungsgrundsätze, Belastungsmethoden; Leistungskontrollen;
+Grundlagen der Trainingsplanung.
+- 7. PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
-Wissen um die Verwendung und Pflege der speziellen Geräte
-(Ausrüstung).
+Aneignen von didaktischen und methodischen Prinzipien beim Vermitteln spezieller Lerninhalte des Bergsportes.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Pflege der verschiedenen Geräte und deren Aufbau mit besonderer Berücksichtigung der Materialien.
-- 8. Sportbiologie (Funktionelle Anatomie, Physiologie, Gesundheitserziehung)
+- 1. Semester:
+Abgrenzung der Aufgabenbereiche von Pädagogik, Didaktik und Methodik; die Rolle des Instruktors als Erzieher und Begleiter; Methoden zum Erwerb von Wissen und Können.
+Einführung in die Grundlagen motorischen, kognitiven und emotionalen Lernens; Erarbeiten von Methoden zur Unterstützung und Festigung des Wissens- und Könnenserwerbes in diesen Bereichen; Vorstellen und Erarbeiten verschiedener Formen des Übungsbetriebes.
+8. SPORTPSYCHOLOGIE
 Bildungs- und Lehraufgabe:
-Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Skitourenwarts. Kenntnis des menschlichen Körpers und seiner Funktionen. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit. Verstehen der Problematik des Dopings.
+Erwerb von Kompetenz in der Einnahme der Leitungsfunktion und des damit verbundenen passenden Führungshandelns.
+Wissen um gruppendynamische Modelle und den sich daraus ergebenden Konsequenzen für das Leiten von Gruppen.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Aufbau und Funktion der Zelle; Gewebelehre; Aufbau des Skeletts und des Stütz- und Bewegungsapparates; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herz und Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Doping: Bestimmungen, Arten, Auswirkungen.
-- 2. Semester (0,5 Wochenstunden)
-Wiederholung und Festigung des Stoffes des 1. Semesters; Entwicklung der sportlichen Leistungsfähigkeit; physiologische Besonderheiten der Altersgruppen; Tests; Leistungsdiagnostik; Hygiene im Sport.
-- 9. Erste Hilfe
+1 Semester:
+Reflexion des persönlichen Zuganges zu den Themen Leiten und Führen; Führungstheorien; Funktion und Rolle; Motivation.
+Beschreiben von Gruppenprozessen anhand von ausgewählten Modellen der Gruppendynamik; Interventionen in schwierigen Gruppensituationen und damit verbundenes adäquates Leiterverhalten.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters.
+- 9. ORIENTIERUNGS- UND KARTENKUNDE
 Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
+Wissen um die Grundlagen der Orientierung und Funktionalität von technischen Orientierungshilfen.
 Lehrstoff:
-- 2. Semester (1,5 Wochenstunden)
-Erkennen von Verletzungen und lebensbedrohlichen Zuständen (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung von Verletzten; Herzmassage und Atemspende; Lagerung und Transport eines Verletzten mit besonderer Berücksichtigung von Bergunfällen; Verbandslehre.
-- 10. Sportpsychologie und Lebenskunde
+- 1. Semester:
+Eigenschaften, Gliederung, Funktion der Karte; kartografische Gestaltungsmöglichkeiten (Maßstab, Schrift, Höhenlinien, Signaturen etc.); Kartenrandangaben; Funktion und Handhabung technischer Orientierungshilfen (Bussole, Höhenmesser, GPS); Methoden zur Orientierung im Gelände.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters.
+- 10. RISIKOMANAGEMENT UND UNFALLKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
+Bergsport als Risikosport erkennen und reflektieren, Risikobewusstsein fördern.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit; Wettkampfbetreuung.
-- 11. Pädagogik, Didaktik und Methodik
+- 1. Semester:
+Analyse von Bergsportunfällen, Unfallstatistik, Unfall-Ursachenforschung; Strategien zur Risikominimierung, Standardmaßnahmen, Risiko und Gesellschaft, Theorien der menschlichen Risikobereitschaft.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters im Hinblick auf Gletscher- und Kletterunfälle.
+11. WETTERKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um richtige Maßnahmen zur Führung und Ausbildung von
-Erwachsenen und Jugendlichen.
+Wissen um grundlegende Zusammenhänge des Wettergeschehens; Wissen um die Bedeutung des Wetterberichts.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Ziele der Erziehung; Faktoren und Methoden des Unterrichtes; Ziel- und Inhaltsbestimmungen; Unterrichtsanalyse (Lehrer-, Schüler- und Inhaltsbeziehung, Lehrmethoden, Unterrichtsplanung und -kontrolle); methodische Hilfen allgemeiner Art. 2. Semester (1 Wochenstunde)
-Festigung des Stoffes des 1. Semesters mit besonderer Betonung der
-methodischen Hilfen spezieller Art.
-- 12. Bewegungslehre und Biomechanik
+- 1. Semester:
+Physikalische Grundlagen (Luftdruck Temperatur, Feuchtigkeit);
+wetterbestimmende Luftmassen; Wind; Niederschlag; Frontsysteme;
+Wolkenformen und Wettererscheinungen (Gewitter und Blitz);
+Großwetterlage; typische Alpinwetterlagen; Wetterprognose (Informationsmöglichkeiten und Interpretation, entsprechendes Handeln).
+- 12. NATURKUNDE UND ÖKOLOGIE
 Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen der Bewegungslehre mit Berücksichtigung spartenspezifischer Bewegungsabläufe zum Verständnis der Sportmotorik.
+Wissen um die Entstehung und ökologische Bedeutung der Alpen; Pflanzen und Tiere in diesem Lebensraum.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit, Ästhetik usw.); sportmotorische Grundeigenschaften und sportmotorische Eigenschaften (Kraft, Schnelligkeit, Ausdauer usw.); Bewegungseigenschaften (Grob- und Feinkoordination usw.) und ihre Verbesserung; einfache Testverfahren.
-- 2. Semester (1 Wochenstunde)
-Anwendung der im 1. Semester erworbenen Kenntnisse in Theorie und Praxis; einfache Fragen der Biomechanik; spezielle Fragen der Bewegungslehre und Biomechanik.
-- 13. Trainingslehre
+- 1. Semester:
+Geologischer Aufbau (Gliederung) der Ostalpen, Pflanzen und Tiere als Gestaltungselement geführter Touren, Umweltschutz, Gletscher, geografische und naturkundliche Fachliteratur.
+- 2. Semester:
+Entstehung und physikalische Eigenschaften von Gestein und Gletschereis, Gletscher- und Gesteinsbewegung, spezielle Erscheinungsformen in Fels und bei Vergletscherungen (Moränen, Spalten, Tor, Bach, Schliff) und deren Bedeutung für den Bergsport. Typologie der Gesteinsarten und Gletscher.
+- 13. GERÄTEKUNDE UND AUSRÜSTUNG
 Bildungs- und Lehraufgabe:
-Grundlegende Kenntnisse zum besseren Verständnis der Grundsportarten und der praktischen Anwendung der Sportmotorik im Training.
+Wissen um Angebot und Funktionalität der modernen Skitourenausrüstung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Faktoren der sportlichen Leistungsfähigkeit, Anpasssungsvermögen (Anm.: richtig: Anpassungsvermögen), Trainingsbelastungsmethoden, Belastungsmerkmale, Trainingsgrundsätze, allgemeine und spezielle Trainingsmittel, Trainingsplanung und Trainingskontrolle.
-- 2. Semester (1 Wochenstunde)
-Methoden der Sparte mit besonderer Berücksichtigung des Trainingsaufbaues in bezug auf eine einzelne Trainingseinheit sowie auf eine längere Trainingsperiode.
-- 14. Alpinkunde und alpine Unfallkunde
+- 1. Semester:
+Beurteilung des Angebots in Bezug auf Funktionalität; richtiger Umgang mit der Ausrüstung und deren sachgemäße Wartung.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters, erweitert um die Bereiche Gletscher- und Felsausrüstung.
+14. SICHERUNGSTHEORIE
 Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen der Berg- und Gletscherkunde mit besonderer Betonung alpiner Gefahren und deren Verhütung.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Einfluß des Wetters auf Planung und Durchführung von Skitouren;
-Wissen um die unfallbildenden Faktoren, Vermeidung bzw. Bewältigung gefährlicher Situationen; Handeln in Notsituationen, Biwakkunde;
-Erstellen von Unfallanalysen, Rechtsproblematik.
-- 2. Semester (1 Wochenstunde)
-Festigung und Anwendung des Lehrstoffes des 1. Semesters unter den Bedingungen des Hochgebirges; Notfalltraining; praktische Durchführung eines Biwaks.
-- 15. Schnee- und Lawinenkunde
+Wissen um eine funktionierende Sicherungskette und deren physikalische Gesetzmäßigkeiten; Kriterien für den Einsatz verschiedener Führungstechniken.
+Lehrstoff
+- 2. Semester:
+Grundbegriffe der Physik (Bruchlast, Sturzfaktor, Fangstoß, Bremskraft); Knoten und Anseilen; Belastbarkeit von Sicherungsmitteln und Fixpunkten in der Sicherungskette; der Bohrhaken; die Einsatzkriterien und die Vor- und Nachteile verschiedener Führungstechniken (zB Seilschaftsklettern, Verkürztes Seil, Kurzes Seil, Seiltransport).
+- 15. SCHNEE- UND LAWINENKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um lawinenbildende Faktoren, Urteils- und Handlungsfähigkeit in bezug auf die Lawinengefahr.
+Wissen um die Entstehung und Umwandlung von Schnee; Wissen um die Entstehung und Auslösung von Lawinen; Wissen um Strategien zur Reduzierung des Restrisikos.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Einfluß von Wetter und Geländebeschaffenheit auf die Lawinenbildung, Beurteilung der Lawinengefahr, richtiges Handeln bei möglicher Lawinengefahr.
-- 2. Semester (2,5 Wochenstunden)
-Festigung der Fähigkeit zur selbständigen Beurteilung und Bewältigung der Lawinengefahr.
-- 16. Führungstechnik
+- 1. Semester:
+Entstehung und Ablagerung von Schnee; Umwandlungen (physikalische Theorien dazu, Einflussfaktoren, etc.); Aufbau der Schneedecke (Schichten, Spannungen und Festigkeiten in der Schneedecke, etc.); Lawinenbildung (Arten und Entstehung von Lawinen, geländebedingte Faktoren, etc.); Auslösung von Lawinen; moderne Strategien zur Risikominimierung; grundsätzlicher Sicherheitsrahmen für das Führen von Gruppen auf Skitouren.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters.
+16. PRAKTISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Planung und Durchführung von Skitouren in Mittel- und Hochgebirge mit Gipfelbesteigungen nach pädagogischen Zielsetzungen unter Berücksichtigung der Maßnahmen, die für die Sicherheit der Teilnehmer erforderlich sind.
+Wissen um Durchführung, Organisation und Inhalte einer allgemeinen körperlichen Vorbereitung für den Bergsport.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Spuranlage und Tempowahl beim Aufsteigen und Abfahren; lawinengemäßes Verhalten.
-- 2. Semester (3 Wochenstunden)
-Festigung und Anwendung des Lehrstoffes des 1. Semesters unter den Bedingungen des Hochgebirges.
-- 17. Orientierungs- und Kartenkunde
+- 1. Semester:
+Methoden und Inhalte zur Verbesserung der aeroben Ausdauer, der Kraftausdauer, der Beweglichkeit, von Gleichgewicht und Gewandtheit bzw. koordinativen Fähigkeiten; ausgewählte bergsportspezifische Trainingsprogramme.
+- 17. PRAKTISCH-METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Grundsätze der Orientierung im winterlichen Gelände. Gebrauch der Orientierungshilfsmittel.
+Wissen um die Umsetzung der in den theoretischen Fächern erarbeiteten Kenntnisse in die Praxis des Skitourenführens.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Standort- und Zielbestimmungen, Kartenlesen, Anlegen von Weg- und Marschskizzen.
-- 2. Semester (3 Wochenstunden)
-Festigung und Anwendung des Lehrstoffes des 1. Semesters unter den Bedingungen des Hochgebirges.
-- 18. Audiovisuelle Hilfsmittel und Fachliteratur
+- 1. Semester:
+Praktisch-methodische Übungen in Form von Lehrauftritten (mit anschließenden Reflexionen) zur Umsetzung der in den theoretischen und praktischen Fächern erworbenen Kenntnisse.
+- 2. Semester:
+Praktisch-methodische Übungen in Form von Lehrauftritten (mit anschließenden Reflexionen) zur Umsetzung der in den theoretischen und praktischen Fächern erworbenen Kenntnisse unter besonderer Berücksichtigung der für Skihochtouren relevanten Lehrinhalte.
+18. SKITOUREN
 Bildungs- und Lehraufgabe:
-Wissen um den Gebrauch audiovisueller Hilfsmittel und
-einschlägiger Fachliteratur.
+Risikobewusste und auf die jeweilige Gruppe abgestimmte Führungs- und Ausbildungsarbeit auf Skitouren. Wissen um die Vorbereitung (Tourenplanung) und Nachbereitung von Skitouren.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Audiovisuelle Hilfsmittel und ihre Verwendung in der Praxis; spartenspezifische Fachliteratur.
-- 19. Skilauf und Umwelt
+- 1. Semester:
+Festigung und Verbesserung des Eigenkönnens; Skitechnik; Geländebeurteilung; Spuranlage; Erkennen von potentiellen Gefahrenbereichen; grundsätzlicher Sicherheitsrahmen; Organisation der Gruppe in Aufstieg und Abfahrt; Gruppenführung (pädagogisch/psychologisch) in der Praxis; Tourenplanung.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters, erweitert um die Bereiche Begehen von Gletscher und Graten sowie Sicherungstechnik am Fels.
+- 19. BERGRETTUNGSTECHNIK
 Bildungs- und Lehraufgabe:
-Verständnis für die Veränderungen und Belastung der Umwelt durch den Skisport; Wissen um Lösungsansätze zur Vermeidung weiterer Schädigungen.
+Beherrschen der Ortung und Bergung von Verschütteten aus Lawinen. Beherrschen behelfsmäßiger Rettungstechniken in Gletscher und Fels.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Schadensursachen, die durch die Verkehrsmittel (Auto usw.), die Infrastruktur, den Pistenbau, die Erzeugung von Kompaktschnee entstehen; Probleme, die durch den Varianten- und Tourenskilauf sowie durch den Skilanglauf verursacht werden.
-Maßnahmen, welche die Belastungen der Natur verringern bzw. vermeiden helfen, ohne die positiven Werte zu schmälern.
-- 20. Alpines Skilaufen/Skifahren
-- 1. Semester (7 Wochenstunden)
-- 2. Semester (8 Wochenstunden)
-Siehe Anlage A.8, Gegenstand 24
-- 21. Praktisch-methodische Übungen
-Bildungs- und Lehraufgabe:
-Wissen um die Praxis des Unterrichts- bzw. Übungsbetriebes.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Ausgewählte Unterrichtsverfahren, Lernmethoden, methodische Reihen, Betriebs- und Organisationsformen, methodische Hilfsmittel.
-- 2. Semester (3 Wochenstunden)
-Siehe Lehrstoff 1. Semester, jedoch ergänzt durch Lehrauftritte, in denen dem Hochgebirge angepaßte Skitechniken mit der Gruppe zu erarbeiten sind.
-- 22. Bergrettungsübungen
-Bildungs- und Lehraufgabe:
-Umfassendes Beherrschen der behelfsmäßigen Bergrettungstechniken.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Auffinden und Bergung aus Lawinen sowie Abtransport von Verletzten.
-- 2. Semester (3 Wochenstunden)
-Spaltenbergung, Flugrettung.
-- 23. Praktikum
-Bildungs- und Lehraufgabe:
-Festigung des spartenspezifischen Eigenkönnens.
-Lehrstoff:
-- 1. Semester (3 Wochenstunden)
-- 2. Semester (3 Wochenstunden)
-Verbessern des Eigenkönnens durch Üben.
+- 1. Semester:
+Funktion verschiedener Verschüttetensuchgeräte (Vor- und Nachteile analoger und digitaler Geräte); Suchstrategien mit den verschiedenen Verschüttetensuchgeräten; Sondieren und Schaufeln; Strategien bei Mehrfachverschüttungen; Bergung und Abtransport (Vorbereitung für Helikopterabtransport).
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters; Selbstrettung und Kameradenrettung in Fels und Eis (Gletscher).
 
 ## Anl. 3/03
-<!-- {"label":"Anl. 3/03","id":"NOR12124265","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/03","id":"NOR40054484","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage C.3
 --------------
-AUSBILDUNG VON SKILEHRWARTEN
+SKIINSTRUKTORENAUSBILDUNG
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Skilehrwarten hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Skilehrwartes vertraut zu machen. Skilehrwart im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, einen dem österreichischen Skilehrplan entsprechenden Übungsbetrieb im Skilauf im Breitensport zu leiten und im Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -7139,692 +6028,525 @@ Lehrstoff:
 Übungen zur Verbesserung des Eigenkönnens in der Sparte.
 
 ## Anl. 3/06
-<!-- {"label":"Anl. 3/06","id":"NOR12124268","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/06","id":"NOR40054485","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage C.6
---------------
-LEHRWARTEAUSBILDUNG FÜR HOCHALPIN
+**INSTRUKTORENAUSBILDUNG FÜR HOCHTOUREN**
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Lehrwarten/Hochalpin hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Lehrwartes/Hochalpin vertraut zu machen. Lehrwart/Hochalpin im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, Bergfahrten - von der Grundschule des Bergsteigens bis zu Touren im mittleren Schwierigkeitsbereich III, auch unter Zuhilfenahme von Skiern - durchzuführen. Die Aufgabe des Lehrwartes/Hochalpin ist es, selbständige Bergsteiger mit hoher Eigenverantwortlichkeit und gut entwickeltem Sicherheitsbewußtsein auszubilden.
+Der Lehrgang zur Ausbildung von Instruktoren für Hochtouren hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Instruktors für Hochtouren vertraut zu machen. Instruktor für Hochtouren im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte, fachkundige Person, die befähigt ist, Personen (Gruppen) bei Bergfahrten – von der Grundschule des Bergsteigens bis zu Touren im vergletscherten Hochgebirge – zu betreuen. Die Aufgabe des Instruktors für Hochtouren ist es, selbständige Bergsteiger mit hoher Eigenverantwortlichkeit und gut entwickeltem Risikobewusstsein auszubilden.
+Bei allen Bezeichnungen, wie zB Instruktor, Teilnehmer, Leibeserzieher sind in gleicher Weise weibliche und männliche Personen angesprochen.
 II. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß und daneben in Klammern das gesamte
-Stundenausmaß im Falle der Einbeziehung von Formen des
-Fernunterrichtes angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß Wochen- ausmaß bei
-stunden bei stunden bei
-Einbe- Einbe- Summe
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
+__________________________________________________________
+Stunden
+__________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion ........ 1,0 (5,0) - - 1,0 (5,0)
-2. Deutsch ......... 0,5 (2,5) - - 0,5 (2,5)
-3. Lebende
-Fremdsprache .... - - 1,0 (5,0) 1,0 (5,0)
-4. Politische Bildung
-und
-Organisationslehre 0,5 (2,5) - - 0,5 (2,5)
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ......... 0,5 (2,5) - - 0,5 (2,5)
-6. Geschichte des
-Sports (Bergsports) 0,5 (2,5) - - 0,5 (2,5)
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitser-
-ziehung) ........ 2,0 (10,0) 0,5 (2,5) 2,5 (12,5)
-8. Erste Hilfe ..... - - 1,5 (7,5) 1,5 (7,5)
-9. Sportpsychologie
-und Lebenskunde - - 1,5 (7,5) 1,5 (7,5)
-10. Trainingslehre
-und
-Bewegungslehre .. 1,0 (5,0) - - 1,0 (5,0)
-11. Pädagogik, Didaktik
-und Methodik .... 1,0 (5,0) - - 1,0 (5,0)
-12. Tourenplanung ... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-13. Alpine Gefahren
-und Unfallkunde 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
-14. Sicherungstheorie 0,5 (2,5) 0,5 (2,5) 1,0 (5,0)
-15. Gerätekunde und
-Ausrüstung ...... 0,5 (2,5) 0,5 (2,5) 1,0 (5,0)
-16. Geographie und
-Naturkunde ...... 1,0 (5,0) - - 1,0 (5,0)
-17. Wetterkunde ..... 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
-18. Kartenkunde und
-Orientierung .... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-19. Gletscherkunde .. 0,5 (2,5) - - 0,5 (2,5)
-20. Schnee und
-(Anm.: richtig:
-Schnee-)
-Lawinenkunde .... - - 4,0 (20,0) 4,0 (20,0)
-II. Praxis
-21. Felsausbildung .. 6,0 (30,0) - - 6,0 (30,0)
-22. Eisausbildung ... 6,0 (30,0) - - 6,0 (30,0)
-23. Winterausbildung - - 8,0 (40,0) 8,0 (40,0)
-24. Praktische Übungen 1,0 (5,0) - - 1,0 (5,0)
-25. Praktisch-
-methodische
-Übungen ......... 2,0 (10,0) 1,0 (5,0) 3,0 (15,0)
-26. Bergrettungs-
-übungen ......... 5,0 (25,0) 3,0 (15,0) 8,0 (40,0)
-------------------------------------------------
-33,5 (167,5) 24,5 (122,5) 58,0 (290,0)
-================================================
-III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Das 1. Semester der zweisemestrigen Ausbildung umfaßt neben dem theoretischen Block die Grundschule des Bergsteigens. Darin werden vor allem die wichtigsten alpinen Verhaltensregeln vermittelt.
-Das 2. Semester umfaßt praktische und praktisch-methodische Übungen in anspruchsvollerem alpinen Gelände, auch unter winterlichen Verhältnissen.
-Sollte der Lehrgang unter Einbeziehung des Fernunterrichts durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
-In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen ist auf die spätere Berufsausübung des Lehrwartes Hochalpin Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
-- a) Katholischer Religionsunterricht
-Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
-- b) Evangelischer Religionsunterricht
-Bildungs- und Lehraufgabe:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu
-raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
-Siehe Abschnitt IV.
-- 2. Deutsch
-Bildungs- und Lehraufgabe:
-Verbesserung des mündlichen und schriftlichen Ausdruckes.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Einführung in die Fachterminologie; Protokollführung; Führung von Diskussionen und Referaten; Schriftverkehr mit Behörden.
-- 3. Lebende Fremdsprache
-Bildungs- und Lehraufgabe:
-Verbesserung der Sprechfertigkeit. Einführung in die Sportsprache.
-Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Schulung der Aussprache und des sprachlichen Ausdruckes; Auswahl von alpinen Fachausdrücken; einfachste Konversation.
-- 4. Politische Bildung und Organisationslehre
-Bildungs- und Lehraufgabe:
-Hinführen zum Verständnis für und zum verantwortungsvollen Gebrauch von staatsbürgerlichen und sportpolitischen Institutionen.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Stellenwert und Organisation des Sports im Rahmen der bundesstaatlichen demokratischen Staatsform Österreichs; organisatorischer Aufbau und gesetzliche Verankerung des Sports.
-- 5. Betriebskunde und Kaufmännisches Rechnen
-Bildungs- und Lehraufgabe:
-Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.)
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Grundbegriffe der Betriebsführung, Grundrechnungsarten, Einführung in die Buchführung anhand einfacher facheinschlägiger Beispiele; Kalkulationen, Sponsorentum, Werbung, Haftung usw.
-- 6. Geschichte des Sports (Bergsports)
-Bildungs- und Lehraufgabe:
-Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Entwicklung des Sports mit besonderer Berücksichtigung der Sparte; die Olympischen Spiele in der Antike und Neuzeit.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
-Bildungs- und Lehraufgabe:
-Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Lehrwarts; Kenntnisse des menschlichen Körpers und seiner Funktionen; Verständnis für die Grenzen der menschlichen Leistungsfähigkeit; Wissen um die Hygiene im Sport; Verstehen der Problematik des Dopings.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Aufbau und Funktion der Zelle, Gewebelehre, Aufbau des Skeletts und des Stütz- und Bewegungsapparates; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herz und Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem.
-- 2. Semester (0,5 Wochenstunden)
-Wiederholung und Festigung des Stoffes des 1. Semesters; Entwicklung der sportlichen Leistungsfähigkeit; physiologische Besonderheiten der Altersgruppen; Tests; Leistungsdiagnostik; Hygiene im Sport; Doping: Bestimmung, Arten, Auswirkungen.
-- 8. Erste Hilfe
-Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
-Lehrstoff:
-- 2. Semester (1,5 Wochenstunden)
-Erkennen von Verletzungen und lebensbedrohlichen Zuständen (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung von Verletzten; Herzmassage und Atemspende; Lagerung und Transport eines Verletzten mit besonderer Berücksichtigung von Bergunfällen; Verbandslehre.
-- 9. Sportpsychologie und Lebenskunde
-Bildungs- und Lehraufgabe:
-Wissen um eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
-Lehrstoff:
-- 2. Semester (1,5 Wochenstunden)
-Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit; Wettkampfbetreuung.
-- 10. Trainingslehre und Bewegungslehre
-Bildungs- und Lehraufgabe:
-Wissen um Grundlagen der Bewegungslehre und Biomechanik unter besonderer Berücksichtigung der ganzen Breite des Bergsteigens; Wissen um sportartspezifische Inhalte der Trainingslehre.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Physikalische Grundsätze des Bergsteigens (innere und äußere Kräfte, Körperschwerpunkt); Grundlagen der Bewegungssteuerung (Koordination), psychische Einflüsse auf die Bewegungssteuerung, Bewegungseigenschaften (Dynamik, Präzision, Rhythmus); Ökonomie der Bewegung, motorische Entwicklung (Kinderbergsteigen);
-leistungsbestimmende Merkmale des Bergsteigens (motorische Eigenschaften) und Möglichkeiten zur Verbesserung dieser Merkmale;
-Belastungsgrundsätze, Belastungsmethoden; Grundlagen der Trainingsplanung, Periodisierung, Leistungskontrollen, spezielle Probleme der Höhenanpassung; psychoregulatives Training.
-- 11. Pädagogik, Didaktik und Methodik
-Bildungs- und Lehraufgabe:
-Wissen um Maßnahmen zur Vermittlung spezieller Lerninhalte des Bergsteigens.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Grundbegriffe der Pädagogik, Didaktik und Methodik; Erziehungsziele; der Lehrwart als Erzieher; Lehrmethoden, Führungsstile.
-Methodische Hilfsmittel zur Informationsübermittlung und zur Erleichterung des motorischen Lernvorganges, grundlegende Voraussetzungen des motorischen Lernvorganges; methodische Maßnahmen auf den einzelnen Lernstufen; Betriebsformen (Stationsbetrieb, Frontalbetrieb usw.).
-- 12. Tourenplanung
-Bildungs- und Lehraufgabe:
-Wissen über die Auswahl von Tourenzielen in Fels und Eis in bezug auf alpintechnische Schwierigkeiten. Verhältnisse und Wetterentwicklung.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Dauer, Abänderung/Abbruch/Rückzug, Stützpunkte (Biwak), Anreise/Rückreise, Gestaltung der Ausschreibung/Vorbesprechung, Festlegen der Teilnehmerzahl; Alpinliteratur, Karten; Beurteilung der eigenen Leistungsfähigkeit und der der Teilnehmer.
-- 2. Semester (1 Wochenstunde)
-Beurteilung von Tourenzielen im Winter unter besonderer Berücksichtigung der Lawinengefahr und der Wetterentwicklung.
-- 13. Alpine Gefahren und Unfallkunde
-Bildungs- und Lehraufgabe:
-Wissen um die Gefahren beim Bergsteigen in Fels und Eis.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Erkennen, Bewältigen und Vermeiden von Gefahren, die vom Menschen verursacht, die witterungsbedingt, geländebedingt oder materialbedingt sind; Verhalten in Unfallsituationen und bei Unfällen.
-- 2. Semester (0,5 Wochenstunden)
-Lawinengefahr, Strahlungsschäden, Hitze/Kälte, Wächte, Spalte, Ertrinken, Beurteilung des Geländes in bezug auf Absturzgefahr, Schlechtwetter und Orientierungsprobleme.
-- 14. Sicherungstheorie
-Bildungs- und Lehraufgabe:
-Wissen um die physikalischen Gesetzmäßigkeiten, die in der Sicherungskette wirksam werden.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden) Belastungsbegriffe (z.B. Bruchlast, Sturzfaktor, Fangstoß, Fangimpuls), dynamisches Sichern, Belastbarkeit von Zwischensicherungen, Haltekraft von Sicherungsmitteln.
-- 2. Semester (0,5 Wochenstunden)
-Verankerungen in Schnee, Haltekraft von Sicherungsmitteln im Schnee.
-- 15. Gerätekunde und Ausrüstung
-Bildungs- und Lehraufgabe:
-Wissen um Angebot und um die Funktionalität der speziellen
-Bergsportausrüstung.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Maßeinheiten, nationale und internationale Normung von Bergsportausrüstung; Beurteilung des Angebotes in bezug auf Funktionalität und Preis/Leistungsverhältnis; sachgerechtes Warten der Ausrüstung.
-- 2. Semester (0,5 Wochenstunden)
-Winterliche Bergsportgeräte und Ausrüstung.
-- 16. Geographie und Naturkunde
-Bildungs- und Lehraufgabe:
-Wissen über die Alpen, ihre Entstehung und Besiedlung sowie ihre
-Tier- und Pflanzenwelt.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Gliederung der Ostalpen in bezug auf den geologischen Aufbau, Tier- und Pflanzenwelt der Ostalpen; Naturschutz, Umweltschutz.
-Einführung in die geographische und naturkundliche Literatur.
-- 17. Wetterkunde
-Bildungs- und Lehraufgabe:
-Wissen um die groben Zusammenhänge des Wetterablaufes.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Wetterelemente (Temperatur, Feuchtigkeit, Luftdruck), Wind, Niederschlag, Frontsysteme (Hoch, Tief), Großwetterlage, typische Alpenwetterlagen; Interpretation der Vorhersagen.
-- 2. Semester (0,5 Wochenstunden)
-Alpenwetterlage im Winter; Niederschlagsverteilung im Winter.
-- 18. Kartenkunde und Orientierung
-Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen des Kartenlesens und die Funktion der
-künstlichen Orientierungshilfen.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Eigenschaften und Gliederung einer Karte, kartographische Gestaltungsmöglichkeiten (Kartenmaßstab, Kartenschrift, Höhenlinien, Signaturen usw.); Kartenrandangaben (z.B. Gletscherstand); Funktion und Verwendung der künstlichen Orientierungshilfen (Kompaß, Höhenmesser).
-- 2. Semester (1 Wochenstunde)
-Orientierung unter besonderer Berücksichtigung der Verhältnisse im winterlichen Hochgebirge; Marschtabelle, Marschskizze, Spezialkarte für Skibergsteigen.
-- 19. Gletscherkunde
-Bildungs- und Lehraufgabe:
-Wissen um Entstehung und Eigenschaften der Gletscher.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Entstehung von Gletschereis, physikalische Eigenschaften des Eises, Gletscherbewegung, spezielle Erscheinungsformen bei Vergletscherungen (z.B. Moränen, Spalten, Tor, Bach, Schliff); Typologie der Gletscher; historische Gletscher.
-- 20. Schnee- und Lawinenkunde
-Bildungs- und Lehraufgabe:
-Wissen um Entstehung und Umwandlung von Schnee; Wissen um Entstehung, Auslösung und Auswirkungen von Lawinen; Methoden zur Beurteilung der Lawinengefahr.
-Lehrstoff:
-- 2. Semester (4 Wochenstunden)
-Entstehung und Ablagerung von Schnee, physikalische Eigenschaften, Umwandlung, Aufbau der Schneedecke; Lawinenbildung (Arten von Lawinen), geländebedingte Faktoren, Zustand der Schneedecke (Einflüsse des Wetters, des Menschen); Beobachtung des Geländes und der sichtbaren Erscheinungsformen der Schneedecke, Schichtprofil, Rutschkeil, Rutschblock, Schnelltests (zB Stocktest, Schaufeltest).
-- 21. Felsausbildung
-Bildungs- und Lehraufgabe:
-Sichere Ausbildungs- und Führungsarbeit im Fels im oberen
-- 3. Schwierigkeitsgrad.
-Lehrstoff:
-- 1. Semester (6 Wochenstunden)
-Verbessern des Eigenkönnens im Felsklettern, Routenfindung, Standplatzwahl; methodische Übungen zum Felsklettern, Aufbau der Sicherungskette im Fels, Klettern in der Seilschaft, Führen im Fels, Abseilen, diverse Rückzugstechniken.
-- 22. Eisausbildung
-Bildungs- und Lehraufgabe:
-Sichere Führungs- und Ausbildungsarbeit im Eis und Schnee im
-oberen 3. Schwierigkeitsgrad.
-Lehrstoff:
-- 1. Semester (6 Wochenstunden)
-Verbessern des Eigenkönnens im Steigen und Klettern im Eis; Aufbau der Sicherungskette in Schnee und Eis; Gehen, Führen; Ausbilden am Gletscher; spezielle Eisgeräte; Rückzug im Eis, Übungstouren.
-- 23. Winterausbildung
-Bildungs- und Lehraufgaben:
-Beherrschen der Tourenführung und der Unterweisung beim
-Winterbergsteigen.
-Lehrstoff:
-- 2. Semester (8 Wochenstunden)
-Verbessern des Eigenkönnens im alpinen Skilauf; Maßnahmen zur Vermittlung bei Tourenfindung und Spurenanlage bei Begehung von winterlichen Eisflanken und Felsgraten; praktische Beurteilung der Lawinengefahr.
-- 24. Praktische Übungen
-Bildungs- und Lehraufgaben:
-Wissen und Durchführung, Organisation und Inhalte einer allgemeinen körperlichen Vorbereitung auf das Bergsteigen.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Methoden und Inhalte zur Verbesserung der aeroben Ausdauer, der Kraftausdauer, der Gelenkigkeit, des Gleichgewichts und der Gewandtheit bzw. der koordinativen Fähigkeiten; ausgewählte bergspezifische Trainingsprogramme: Dehnungsübungen, Krafttraining, koordinative Schulung.
-- 25. Praktisch-methodische Übungen
-Bildungs- und Lehraufgaben:
-Wissen um die Umsetzung der Grundlagen der Orientierung und der Wetterkunde in die Praxis.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Praktisch-methodische Übungen zur Anwendung der im theoretischen Unterricht erlernten Grundlagen in Orientierung und Wetterkunde.
-- 2. Semester (1 Wochenstunde)
-Wie 1. Semester, jedoch Anwendung im hochalpinen Gelände.
-- 26. Bergrettungsübungen
-Bildungs- und Lehraufgaben:
-Umfassendes Beherrschen der behelfsmäßigen Rettungsmethoden.
-Lehrstoff:
-- 1. Semester (5 Wochenstunden)
-Selbstrettung, Kameradenrettung, Abtransport, Hubschrauberbergung in Fels, Eis, Firn.
-- 2. Semester (3 Wochenstunden)
-Wie 1. Semester, aber im winterlichen Hochgebirge; zusätzlich Notbiwak; Arbeit mit Verschüttetensuchgeräten.
-
-## Anl. 3/07
-<!-- {"label":"Anl. 3/07","id":"NOR12124269","since":"1992-09-01"} -->
-
-Anlage C.7
---------------
-LEHRWARTEAUSBILDUNG FÜR ALPIN
-I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Lehrwarten Alpin hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrwartes Alpin vertraut zu machen. Lehrwart Alpin im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, Personen im weglosen Gelände, im Fels im Schwierigkeitsgrad +II, in Eispassagen mittlerer Steilheit (30 Grad - 45 Grad) auf Klettersteigen und Gletscherwanderungen zu betreuen und zu führen.
-II. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß und daneben in Klammern das gesamte
-Stundenausmaß im Falle der Einbeziehung von Formen des
-Fernunterrichts angegeben.)
----------------------------------------------------------------------
-(Gesamtausmaß
-Wochenstunden bei Einbeziehung des
-Fernunterrichtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-1. Theorie
-1. Religion ................. 1,0 (5,0)
-2. Deutsch .................. 0,5 (2,5)
+1. Religion ............................... 5
+2. Deutsch ................................ 3
 3. Politische Bildung und
-Organisationslehre ....... 0,5 (2,5)
-4. Betriebskunde und
-Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte des Sports
-(des Bergsports) ......... 0,5 (2,5)
-6. Sportbiologie (Funktionelle
-Anatomie, Physiologie und
-Gesundheitserziehung) .... 1,0 (5,0)
-7. Erste Hilfe .............. 1,5 (7,5)
-8. Sportpsychologie und
-Lebenskunde .............. 1,5 (7,5)
-9. Pädagogik, Didaktik und
-Methodik ................. 1,0 (5,0)
-10. Trainingslehre und
-Bewegungslehre ........... 2,0 (10,0)
-11. Tourenplanung ............ 1,0 (5,0)
-12. Alpine Gefahren und
-Unfallkunde .............. 1,0 (5,0)
-13. Sicherungstheorie ........ 0,5 (2,5)
-14. Gerätekunde und
-Ausrüstung ............... 0,5 (2,5)
-15. Geographie und Naturkunde 1,0 (5,0)
-16. Wetterkunde .............. 1,0 (5,0)
-17. Kartenkunde und Orientierung 1,0 (5,0)
-18. Gletscherkunde ........... 0,5 (2,5)
+Organisationslehre ..................... 2
+4. Rechtliche Grundlagen .................. 3
+5. Sportbiologie und Erste Hilfe .......... 12
+6. Trainings- und Bewegungslehre .......... 8
+7. Pädagogik, Didaktik und Methodik ....... 4
+8. Sportpsychologie ....................... 10
+9. Orientierungs- und Kartenkunde ......... 8
+10. Risikomanagement und Unfallkunde ....... 4
+11. Wetterkunde ............................ 5
+12. Naturkunde und Ökologie ................ 5
+13. Gerätekunde und Ausrüstung ............. 2
+14. Sicherungstheorie ...................... 4
+__________________________________________________________
 II. Praxis
-19. Praktische Übungen ....... 1,0 (5,0)
-20. Praktisch-methodische
-Übungen .................. 2,0 (10,0)
-21. Felsausbildung ........... 6,0 (30,0)
-22. Eisausbildung ............ 2,0 (10,0)
-23. Bergrettungsübungen ...... 3,0 (15,0)
--------------------------------------
-30,5 (152,5)
-=====================================
+15. Praktische Übungen ..................... 6
+16. Praktisch-methodische Übungen .......... 10
+17. Hochtouren Fels und Eis ................ 45
+18. Bergrettungstechnik .................... 18
+__________________________________________________________
+Summe: 154
+__________________________________________________________
+B. Freigegenstände
+Aktuelle Fachgebiete im Ausmaß von 10 Stunden.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Sollte der Lehrgang unter Einbeziehung des Fernunterrichts durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgbe (Anm.: richtig: Ausgabe) des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
-In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Lehrwartes Alpin Bedacht zu nehmen. Der Lehrstoff ist zum bessern Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Fächern sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Lehr- und Führungstätigkeit des Instruktors für Hochtouren Bedacht zu nehmen.
+Der sinnvolle Einsatz von Formen des e-learnings oder mobile learnings ist zu prüfen. Sollte ein Lehrgang unter Einbeziehung solcher Lehr- und Lernformen durchgeführt werden, so ist zu Beginn des Bildungsganges eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen sind so zu gestalten, dass Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muss auch bei Einbeziehen dieser Lehr- und Lernformen erreicht werden.
+Der Lehrstoff ist unter Heranziehung von Anschauungsmaterial wie Filme, Demonstrationen usw. zum besseren Verständnis und zur leichteren Anwendung in der Praxis darzubieten.
+Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Siehe Sportlehrerausbildung (Anlage A.1)
+Siehe Sportlehrerausbildung (Anlage A.1).
 Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu
-raffen.
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
 V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES
-- 1. Religion
+1. RELIGION
 Siehe Abschnitt IV.
-- 2. Deutsch
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
-Verbesserung des mündlichen und schriftlichen Ausdruckes.
+Verbesserung des mündlichen und schriftlichen Ausdruckes. Erwerb von Kenntnissen für Präsentationen und Moderationen.
 Lehrstoff:
-(0,5 Wochenstunden)
-Einführung in die Fachterminologie; Protokollführung; Führung von Diskussionen und Referaten; Schriftverkehr mit Behörden.
-- 3. Politische Bildung und Organisationslehre
+Einführung in die Fachterminologie; Protokollführung; Moderations- und Präsentationstechniken, Referate; Schriftverkehr mit Behörden.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Hinführen zum Verständnis für und zum verantwortungsvollen Gebrauch von staatsbürgerlichen und sportpolitischen Institutionen.
+Verständnis für das politische und soziale Leben der Gegenwart in Bezug auf das österreichische Staatswesen auch im europäischen Zusammenhang. Erwerb von Kenntnissen zum Verständnis sportpolitischer Institutionen.
 Lehrstoff:
-(0,5 Wochenstunden)
-Stellenwert und Organisation des Sports im Rahmen der bundesstaatlichen demokratischen Staatsform Österreichs; organisatorischer Aufbau und gesetzliche Verankerung des Sports.
-- 4. Betriebskunde und kaufmännisches Rechnen
+Wesen und Aufgabe der Republik mit Betonung der österreichischen Verhältnisse; Österreich im Rahmen der europäischen Union; gesetzliche Verankerung des Sportes und des Instruktorenwesens unter besonderer Berücksichtigung des Bergsportes; Organisation der alpinen Vereine.
+4. RECHTLICHE GRUNDLAGEN
 Bildungs- und Lehraufgabe:
-Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.).
+Wissen um die rechtlichen Aspekte des Bergsportes.
 Lehrstoff:
-(0,5 Wochenstunden)
-Grundbegriffe der Betriebsführung, Grundrechnungsarten, Einführung in die Buchführung anhand einfacher, facheinschlägiger Beispiele; Kalkulationen, Sponsorentum, Werbung, Haftung usw.
-- 5. Geschichte des Sports (des Bergsports)
+Gesetzliche Grundlagen des Bergsportes bzw. des Freizeitrechtes (Wegefreiheit) in Österreich; Pflichten und Rechte der Instruktoren; Klärung der Begriffe Sorgfaltsmaßstab, Fahrlässigkeit; Schadensfälle und Haftungsfragen im Straf- und Zivilrecht; Versicherung.
+- 5. SPORTBIOLOGIE UND ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
+Vermittlung von Kenntnissen und Maßnahmen in Erster Hilfe. Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Instruktors.
 Lehrstoff:
-Entwicklung des Sports mit besonderer Berücksichtigung der Sparte;
-die Olympischen Spiele in der Antike und Neuzeit.
-- 6. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+Unfallmanagement; typische Verletzungen und lebensbedrohende Zustände; Sofortbergung, Lagerung und Transport eines Verletzten;
+Wundversorgung; Sonne-, Hitze-, Kälteschäden; Reanimation;
+Tapeverbände.
+Aufbau des Skeletts, des Stütz- und Bewegungsapparates; Entstehung einer Bewegung; Herz und Kreislauf; Ernährung und Verdauung;
+Entwicklung der sportlichen Leistungsfähigkeit; altersbedingte Besonderheiten im Übungsbetrieb; Schäden am Bewegungsapparat;
+sportmotorische Tests; Hygiene im Sport; Höhenbergsteigen.
+- 6. TRAININGS- UND BEWEGUNGSLEHRE
 Bildungs- und Lehraufgabe:
-Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Lehrwarts; Kenntnisse des menschlichen Körpers und seiner Funktionen; Verständnis für die Grenzen der menschlichen Leistungsfähigkeit; Wissen um die Hygiene im Sport; Verstehen der Problematik des Dopings.
+Wissen um die Grundlagen der Bewegungslehre und der sportartspezifischen Inhalte der Trainingslehre.
 Lehrstoff:
-(1 Wochenstunde)
-Aufbau des Skeletts und des Stütz- und Bewegungsapparates;
-Entstehung einer Bewegung; Herz und Kreislauf; Ernährung und Verdauung; Entwicklung der sportlichen Leistungsfähigkeit;
-Besonderheiten im Übungsbetrieb mit Jugendlichen; Schäden am Bewegungsapparat; Tests; Hygiene im Sport; Doping: Bestimmungen, Arten, Auswirkungen.
-- 7. Erste Hilfe
-Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
-Lehrstoff:
-(1,5 Wochenstunden)
-Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport eines Verletzten; Verbandslehre.
-- 8. Sportpsychologie und Lebenskunde
-Bildungs- und Lehraufgabe:
-Wissen um eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
-Lehrstoff:
-(1,5 Wochenstunden)
-Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit; Wettkampfbetreuung.
-- 9. Padagogik (Anm.: richtig: Pädagogik), Didaktik und Methodik
-Bildungs- und Lehraufgabe:
-Wissen über Maßnahmen zur Vermittlung spezieller Inhalte des Bergsteigens.
-Lehrstoff:
-(1 Wochenstunde)
-Grundbegriffe der Pädagogik, Didaktik und Methodik;
-Erziehungsziele; Persönlichkeitseigenschaften eines Lehrwartes Alpin;
-methodische Hilfsmittel zur Informationsübermittlung und zur Erleichterung des motorischen Lernvorganges, grundlegende Voraussetzungen des motorischen Lernvorganges, methodische Maßnahmen auf den einzelnen Lernstufen, Betriebsformen (Stationsbetrieb, Frontalbereich usw.), mentales Training.
-- 10. Trainingslehre und Bewegungslehre
-Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen der Bewegungslehre und Biomechanik unter besonderer Berücksichtigung des Bergsteigens, Wissen um sportartspezifische Inhalte der Trainingslehre.
-Lehrstoff:
-(2 Wochenstunden)
-Physikalische Grundlagen des Bergsteigens (innere und äußere Kräfte, Körperschwerpunkt); Grundlagen der Bewegungssteuerung (Koordination); psychische Einflüsse auf die Bewegungssteuerung, Bewegungseigenschaften (Rhythmus, Dynamik, Präzision); motorische Entwicklung; leistungsbestimmende Merkmale des Bergsteigens und Möglichkeiten zur Verbesserung der Merkmale (Kraft, Ausdauer - Ökonomie, Gelenkigkeit, koordinative Fähigkeit - Gleichgewicht usw.);
+Physikalische Grundlagen des Bergsportes, Grundlagen der Bewegungssteuerung (Koordination); psychische Einflüsse auf die Bewegungssteuerung; Bewegungseigenschaften (Rhythmus, Dynamik, Präzision); motorische Entwicklung; leistungsbestimmende Merkmale und Möglichkeiten zur Verbesserung von Kraft, Ausdauer, Beweglichkeit, koordinativen Fähigkeiten, Gleichgewicht usw.;
 Belastungsgrundsätze, Belastungsmethoden; Leistungskontrollen;
 Grundlagen der Trainingsplanung.
-- 11. Tourenplanung
+- 7. PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
-Wissen über die Auswahl von Tourenzielen in Fels und Eis in bezug auf alpintechnische Schwierigkeiten. Verhältnisse und Wetterentwicklung.
+Aneignen von didaktischen und methodischen Prinzipien beim Vermitteln spezieller Lerninhalte des Bergsportes.
 Lehrstoff:
-(1 Wochenstunde)
-Dauer, Abänderung/Abbruch/Rückzug, Stützpunkte (Biwak), Anreise/Rückreise, Gestaltung der Ausschreibung/Vorbesprechung, Festlegen der Teilnehmerzahl; Alpinliteratur; Karten; Beurteilung der eigenen Leistungsfähigkeit und der der Teilnehmer.
-- 12. Alpine Gefahren und Unfallkunde
+Abgrenzung der Aufgabenbereiche von Pädagogik, Didaktik und Methodik; die Rolle des Instruktors als Erzieher und Begleiter;
+Methoden zum Erwerb von Wissen und Können. Einführung in die Grundlagen motorischen, kognitiven und emotionalen Lernens;
+Erarbeiten von Methoden zur Unterstützung und Festigung des Wissens- und Könnenserwerbes in diesen Bereichen; Vorstellen und Erarbeiten verschiedener Formen des Übungsbetriebes.
+8. SPORTPSYCHOLOGIE
 Bildungs- und Lehraufgabe:
-Wissen um die Gefahren beim Bergsteigen in Fels und Eis.
+Erwerb von Kompetenz in der Einnahme der Leitungsfunktion und des damit verbundenen passenden Führungshandelns. Wissen um gruppendynamische Modelle und den sich daraus ergebenden Konsequenzen für das Leiten von Gruppen.
 Lehrstoff:
-(1 Wochenstunde)
-Erkennen, Bewältigen und Vermeiden von Gefahren, die vom Menschen verursacht, die witterungsbedingt, geländebedingt oder materialbedingt sind, Verhalten in Unfallsituationen und bei Unfällen.
-- 13. Sicherungstheorie
+Reflexion des persönlichen Zuganges zu den Themen Leiten und Führen; Führungstheorien; Funktion und Rolle; Motivation. Beschreiben von Gruppenprozessen anhand von ausgewählten Modellen der Gruppendynamik; Interventionen in schwierigen Gruppensituationen und damit verbundenes adäquates Leiterverhalten.
+- 9. ORIENTIERUNGS- UND KARTENKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die physikalischen Gesetzmäßigkeiten, die in der Sicherungskette wirksam werden.
+Wissen um die Grundlagen der Orientierung und Funktionalität von technischen Orientierungshilfen.
 Lehrstoff:
-(0,5 Wochenstunden)
-Belastungsbegriffe (zB Bruchlast, Sturzfaktor, Fangstoß, Fangimpuls); dynamisches Sichern, Belastbarkeit von Zwischensicherungen; Haltekraft von Sicherungsmitteln.
-- 14. Gerätekunde und Ausrüstung
+Eigenschaften, Gliederung, Funktion der Karte; kartographische Gestaltungsmöglichkeiten (Maßstab, Schrift, Höhenlinien, Signaturen etc.); Kartenrandangaben; Funktion und Handhabung technischer Orientierungshilfen (Bussole, Höhenmesser und GPS); Methoden zur Orientierung im Gelände.
+- 10. RISIKOMANAGEMENT UND UNFALLKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um Angebot und um die Funktionalität der speziellen
-Bergsportausrüstung.
+Bergsport als Risikosport erkennen und reflektieren, Risikobewusstsein fördern.
 Lehrstoff:
-(0,5 Wochenstunden)
-Maßeinheiten, nationale und internationale Normung von Bergsportausrüstung; Beurteilung des Angebotes in bezug auf Funktionalität und Preis/Leistungsverhältnis; sachgerechtes Warten der Ausrüstung.
-- 15. Geographie und Naturkunde
+Analyse von Bergsportunfällen, Unfallstatistik, Unfall-Ursachenforschung; Strategien zur Risikominimierung, Standardmaßnahmen; Risiko und Gesellschaft; Theorien der menschlichen Risikobereitschaft.
+11. WETTERKUNDE
 Bildungs- und Lehraufgabe:
-Wissen über die Alpen, ihre Entstehung und Besiedlung sowie ihre
-Tier- und Pflanzenwelt.
+Wissen um grundlegende Zusammenhänge des Wettergeschehens; Wissen um die Bedeutung des Wetterberichts.
 Lehrstoff:
-(1 Wochenstunde)
-Gliederung der Ostalpen in bezug auf den geologischen Aufbau; Tier- und Pflanzenwelt der Ostalpen; Naturschutz, Umweltschutz. Einführung in die geographische und naturkundliche Literatur.
-- 16. Wetterkunde
+Physikalische Grundlagen (Luftdruck, Temperatur, Feuchtigkeit);
+wetterbestimmende Luftmassen; Wind; Niederschlag; Frontsysteme;
+Wolkenformen und Wettererscheinungen (Gewitter und Blitz);
+Großwetterlage; typische Alpinwetterlagen; Wetterprognose (Informationsmöglichkeiten und Interpretation, entsprechendes Handeln).
+- 12. NATURKUNDE UND ÖKOLOGIE
 Bildungs- und Lehraufgabe:
-Wissen um die groben Zusammenhänge des Wetterablaufes.
+Wissen um die Entstehung und ökologische Bedeutung der Alpen; Pflanzen und Tiere in diesem Lebensraum.
 Lehrstoff:
-(1 Wochenstunde)
-Wetterelemente (Temperatur, Feuchtigkeit, Luftdruck), Wind, Niederschlag, Frontsysteme (Hoch, Tief), Großwetterlage, typische Alpenwetterlagen; Interpretation der Vorhersagen.
-- 17. Kartenkunde und Orientierung
+Geologischer Aufbau (Gliederung) der Ostalpen, Pflanzen und Tiere als Gestaltungselement geführter Touren, Umweltschutz, Gletscher, geografische und naturkundliche Fachliteratur.
+- 13. GERÄTEKUNDE UND AUSRÜSTUNG
 Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen des Kartenlesens und der Funktion der
-künstlichen Orientierungshilfen.
+Wissen um Angebot und Funktionalität der modernen Bergsportausrüstung.
 Lehrstoff:
-(1 Wochenstunde)
-Eigenschaften und Gliederung einer Karte, kartographische Gestaltungsmöglichkeiten (Kartenmaßstab, Kartenschrift, Höhenlinien, Signaturen usw.); Kartenrandangaben (zB Gletscherstand); Funktion und Verwendung der künstlichen Orientierungshilfen (Kompaß, Höhenmesser).
-- 18. Gletscherkunde
+Normen für Bergsportausrüstung; Beurteilung des Angebotes in Bezug auf Funktionalität, richtiger Umgang mit der Ausrüstung und deren sachgemäße Wartung.
+14. SICHERUNGSTHEORIE
 Bildungs- und Lehraufgabe:
-Wissen um Entstehung und Eigenschaften der Gletscher.
+Wissen um eine funktionierende Sicherungskette und deren physikalische Gesetzmäßigkeiten; Kriterien für den Einsatz verschiedener Führungstechniken.
 Lehrstoff:
-(0,5 Wochenstunden)
-Entstehung von Gletschereis, physikalische Eigenschaften des Eises, Gletscherbewegung, spezielle Erscheinungsformen bei Vergletscherungen (zB Moränen, Spalten, Tor, Bach, Schliff); Typologie der Gletscher; historische Gletscher.
-- 19. Praktische Übungen
+Grundbegriffe der Physik (Bruchlast, Sturzfaktor, Fangstoß, Bremskraft); Knoten und Anseilen; Belastbarkeit von Sicherungsmitteln und Fixpunkten in der Sicherungskette; der Bohrhaken; die Einsatzkriterien und die Vor- und Nachteile verschiedener Führungstechniken (zB Seilschaftsklettern, Verkürztes Seil, Kurzes Seil, Seiltransport).
+15. PRAKTISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Wissen um Durchführung, Organisation und Inhalte einer allgemeinen
-körperlichen Vorbereitung auf das Bergsteigen.
+Wissen um Durchführung, Organisation und Inhalte einer allgemeinen körperlichen Vorbereitung für den Bergsport.
 Lehrstoff:
-(1 Wochenstunde)
-Methoden und Inhalte zur Verbesserung der aeroben Ausdauer, der Kraftausdauer, der Gelenkigkeit, des Gleichgewichts und der Gewandtheit bzw. der koordinativen Fähigkeiten; ausgewählte bergspezifische Trainingsprogramme: Dehnungsübungen, Krafttraining, koordinative Schulung.
-- 20. Praktisch-methodische Übungen
+Methoden und Inhalte zur Verbesserung der aeroben Ausdauer, der Kraftausdauer, der Beweglichkeit, von Gleichgewicht und Gewandtheit bzw. koordinativen Fähigkeiten; ausgewählte bergsportspezifische Trainingsprogramme.
+- 16. PRAKTISCH–METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Wissen um die Umsetzung der Grundlagen der Orientierung und der Wetterkunde in die Praxis.
+Wissen und Umsetzung von Methoden und Inhalten zum Erlernen, Festigen, Verbessern der für den/die Bergsport/Hochtouren relevanten Wissens- und Könnensbereiche.
 Lehrstoff:
-(2 Wochenstunden)
-Praktisch-methodische Übungen zur Anwendung der im theoretischen Unterricht erlernten Grundlagen in Orientierung und Wetterkunde.
-- 21. Felsausbildung
+Aufbau methodischer Übungsreihen und Übungsbetrieb zu grundlegenden Techniken des Bergsportes (Erlernen, Festigen, Verbessern der Klettertechnik in Fels und Eis; Steigeisengehen; Gehen in weglosem Gelände; Abseilen und Ablassen; Sicherungskette in Fels und Eis).
+- 17. HOCHTOUREN FELS UND EIS
 Bildungs- und Lehraufgabe:
-Sichere Ausbildungs- und Führungsarbeit im Fels im oberen
-- 2. Schwierigkeitsgrad.
+Risikobewusste Führungs- und Ausbildungsarbeit auf Hochtouren.
 Lehrstoff:
-(6 Wochenstunden)
-Verbessern des Eigenkönnens im Felsklettern, Routenfindung, Standplatzwahl; methodische Übungen zum Felsklettern, Aufbau der Sicherungskette im Fels, Klettern in der Seilschaft, Führen im Fels, Abseilen, einfache Rückzugsmethoden.
-- 22. Eisausbildung
+Festigung und Verbesserung des Eigenkönnens in Fels und Eis;
+Routenwahl und Routenfindung; Thematik Standortwahl Standplatz;
+Standplatzbau und Sicherungskette; Klettern und Gehen in Seilschaft;
+Führen auf Hochtouren; Abseilen; Rückzugstechniken;
+Standardmaßnahmen; Übungstouren; Problemsituationen und mögliche Lösungsansätze bei Führungstouren.
+18. BERGRETTUNGSTECHNIK
 Bildungs- und Lehraufgabe:
-Sichere Ausbildungs- und Führungsarbeit im Begehen von Gletschern,
-Schnee und Eisflanken (bis ca. 45 Grad Steilheit).
+Beherrschen behelfsmäßiger Rettungstechniken im Fels und das Wissen um organisierte Rettung.
 Lehrstoff:
-(2 Wochenstunden)
-Gehen und Steigen in Schnee und Eis; Anwendung der speziellen Eisausrüstung (zB Pickel, Steigeisen); Verbessern des Eigenkönnens; Eckensteintechnik, Stütz- und Ankertechnik, Pickelbremse; Aufbau der Sicherungskette in Schnee und Eis; Führungstechnik auf dem Gletscher und in Schnee- und Eisflanken.
-- 23. Bergrettungsübungen
+Selbstrettung; Kameradenrettung; Bergung und Abtransport; Helikopterbergung.
+
+## Anl. 3/07
+<!-- {"label":"Anl. 3/07","id":"NOR40054486","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+
+Anlage C.7
+**INSTRUKTORENAUSBILDUNG FÜR KLETTERN-ALPIN**
+I. ALLGEMEINES BILDUNGSZIEL
+Der Lehrgang zur Ausbildung von Instruktoren für Klettern-Alpin hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Instruktors für Klettern-Alpin vertraut zu machen. Instruktor für Klettern-Alpin im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte, fachkundige Person, die befähigt ist, Personen (Gruppen) an natürlichen und künstlichen Kletteranlagen zu betreuen, in weglosem Gelände, auf Klettersteigen und alpinen Kletterrouten zu führen. Die Aufgabe des Instruktors für Klettern-Alpin ist es, selbständige Kletterer mit hoher Eigenverantwortlichkeit und gut entwickeltem Risikobewusstsein auszubilden.
+Bei allen Bezeichnungen, wie zB Instruktor, Teilnehmer, Leibeserzieher sind in gleicher Weise weibliche und männliche Personen angesprochen.
+II. STUNDENTAFEL
+__________________________________________________________
+Stunden
+__________________________________________________________
+A. Pflichtgegenstände
+I. Theorie
+1. Religion ............................... 5
+2. Deutsch ................................ 3
+3. Politische Bildung und
+Organisationslehre ..................... 2
+4. Rechtliche Grundlagen .................. 3
+5. Sportbiologie und Erste Hilfe .......... 12
+6. Trainings- und Bewegungslehre .......... 8
+7. Pädagogik, Didaktik und Methodik ....... 4
+8. Sportpsychologie ....................... 10
+9. Orientierungs- und Kartenkunde ......... 6
+10. Risikomanagement und Unfallkunde ....... 4
+11. Wetterkunde ............................ 5
+12. Naturkunde und Ökologie ................ 4
+13. Gerätekunde und Ausrüstung ............. 4
+14. Sicherungstheorie ...................... 4
+__________________________________________________________
+II. Praxis
+15. Praktische Übungen ..................... 6
+16. Praktisch-methodische Übungen .......... 14
+17. Klettern-Alpin ......................... 45
+18. Bergrettungstechnik .................... 15
+__________________________________________________________
+Summe: 154
+__________________________________________________________
+B. Freigegenstände
+Aktuelle Fachgebiete im Ausmaß von 10 Stunden.
+III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen -
+besonders in den theoretischen - ist auf die spätere Lehr- und Führungstätigkeit des Instruktors für Klettern-Alpin Bedacht zu nehmen.
+Der sinnvolle Einsatz von Formen des e-learnings oder mobile learnings ist zu prüfen. Sollte ein Lehrgang unter Einbeziehung solcher Lehr- und Lernformen durchgeführt werden, so ist zu Beginn des Bildungsganges eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen sind so zu gestalten, dass Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muss auch bei Einbeziehen dieser Lehr- und Lernformen erreicht werden.
+Der Lehrstoff ist unter Heranziehung von Anschauungsmaterial wie Filme, Demonstrationen usw. zum besseren Verständnis und zur leichteren Anwendung in der Praxis darzubieten.
+Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+- b) Katholischer Religionsunterricht
+Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+- a) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Beherrschen einfacher Bergemethoden in Fels, Eis und Schnee.
+Siehe Sportlehrerausbildung (Anlage A.1).
 Lehrstoff:
-(3 Wochenstunden)
-Selbstrettung, Kameradenrettung, Abtransport, Hubschrauberrettung.
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
+1. RELIGION
+Siehe Abschnitt IV.
+2. DEUTSCH
+Bildungs- und Lehraufgabe:
+Verbesserung des mündlichen und schriftlichen Ausdruckes, Erwerb von Kenntnissen für Präsentationen und Moderationen.
+Lehrstoff:
+Einführung in die Fachterminologie; Protokollführung; Moderations- und Präsentationstechniken, Referate; Schriftverkehr mit Behörden.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
+Bildungs- und Lehraufgabe:
+Verständnis für das politische und soziale Leben der Gegenwart in Bezug auf das österreichische Staatswesen auch im europäischen Zusammenhang. Erwerb von Kenntnissen zum Verständnis sportpolitischer Institutionen.
+Lehrstoff:
+Wesen und Aufgabe der Republik mit Betonung der österreichischen Verhältnisse; Österreich im Rahmen der europäischen Union; gesetzliche Verankerung des Sportes und des Instruktorenwesens unter besonderer Berücksichtigung des Bergsportes; Organisation der alpinen Vereine.
+4. RECHTLICHE GRUNDLAGEN
+Bildungs- und Lehraufgabe:
+Wissen um die rechtlichen Aspekte des Bergsportes.
+Lehrstoff:
+Gesetzliche Grundlagen des Bergsportes bzw. des Freizeitrechtes (Wegefreiheit) in Österreich; Pflichten und Rechte der Instruktoren; Klärung der Begriffe Sorgfaltsmaßstab, Fahrlässigkeit; Schadensfälle und Haftungsfragen im Straf- und Zivilrecht; Versicherung.
+- 5. SPORTBIOLOGIE UND ERSTE HILFE
+Bildungs- und Lehraufgabe:
+Vermittlung von Kenntnissen und Maßnahmen in Erster Hilfe. Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Instruktors.
+Lehrstoff:
+Unfallmanagement; typische Verletzungen und lebensbedrohende Zustände; Sofortbergung, Lagerung und Transport eines Verletzten;
+Wundversorgung; Sonne-, Hitze-, Kälteschäden; Reanimation;
+Tapeverbände.
+Aufbau des Skeletts, des Stütz- und Bewegungsapparates; Entstehung einer Bewegung; Herz und Kreislauf; Ernährung und Verdauung;
+Entwicklung der sportlichen Leistungsfähigkeit; altersbedingte Besonderheiten im Übungsbetrieb; Schäden am Bewegungsapparat;
+sportmotorische Tests; Hygiene im Sport.
+- 6. TRAININGS- UND BEWEGUNGSLEHRE
+Bildungs- und Lehraufgabe:
+Wissen um die Grundlagen der Bewegungslehre und der sportartspezifischen Inhalte der Trainingslehre.
+Lehrstoff:
+Physikalische Grundlagen des Bergsportes, Grundlagen der Bewegungssteuerung (Koordination); psychische Einflüsse auf die Bewegungssteuerung; Bewegungseigenschaften (Rhythmus, Dynamik, Präzision); motorische Entwicklung; leistungsbestimmende Merkmale und Möglichkeiten zur Verbesserung von Kraft, Ausdauer, Beweglichkeit, koordinativen Fähigkeiten, Gleichgewicht usw.;
+Belastungsgrundsätze, Belastungsmethoden; Leistungskontrollen;
+Grundlagen der Trainingsplanung.
+- 7. PÄDAGOGIK, DIDAKTIK UND METHODIK
+Bildungs- und Lehraufgabe:
+Aneignen von didaktischen und methodischen Prinzipien beim Vermitteln spezieller Lerninhalte des Bergsportes.
+Lehrstoff:
+Abgrenzung der Aufgabenbereiche von Pädagogik, Didaktik und Methodik; die Rolle des Instruktors als Erzieher und Begleiter;
+Methoden zum Erwerb von Wissen und Können. Einführung in die Grundlagen motorischen, kognitiven und emotionalen Lernens;
+Erarbeiten von Methoden zur Unterstützung und Festigung des Wissens- und Könnenserwerbes in diesen Bereichen; Vorstellen und Erarbeiten verschiedener Formen des Übungsbetriebes.
+8. SPORTPSYCHOLOGIE
+Bildungs- und Lehraufgabe:
+Erwerb von Kompetenz in der Einnahme der Leitungsfunktion und des damit verbundenen passenden Führungshandelns. Wissen um gruppendynamische Modelle und den sich daraus ergebenden Konsequenzen für das Leiten von Gruppen.
+Lehrstoff:
+Reflexion des persönlichen Zuganges zu den Themen Leiten und Führen; Führungstheorien; Funktion und Rolle; Motivation. Beschreiben von Gruppenprozessen anhand von ausgewählten Modellen der Gruppendynamik; Interventionen in schwierigen Gruppensituationen und damit verbundenes adäquates Leiterverhalten.
+- 9. ORIENTIERUNGS- UND KARTENKUNDE
+Bildungs- und Lehraufgabe:
+Wissen um die Grundlagen der Orientierung und Funktionalität von Orientierungshilfen.
+Lehrstoff:
+Eigenschaften und Gliederung einer Karte, kartographische Gestaltungsmöglichkeiten (Maßstab, Schrift, Höhenlinien, Signaturen etc.); Kartenrandangaben; Funktion und Handhabung technischer Orientierungshilfen (Bussole, Höhenmesser und GPS); Methoden zur Orientierung im Gelände.
+- 10. RISIKOMANAGEMENT UND UNFALLKUNDE
+Bildungs- und Lehraufgabe:
+Bergsport als Risikosport erkennen und reflektieren, Risikobewusstsein fördern.
+Lehrstoff:
+Analyse von Bergsportunfällen, Unfallstatistik, Unfall-Ursachenforschung; Strategien zur Risikominimierung, Standardmaßnahmen; Risiko und Gesellschaft; Theorien der menschlichen Risikobereitschaft.
+11. WETTERKUNDE
+Bildungs- und Lehraufgabe:
+Wissen um grundlegende Zusammenhänge des Wettergeschehens; Wissen um die Bedeutung und Interpretation des Wetterberichts.
+Lehrstoff:
+Physikalische Grundlagen (Luftdruck, Temperatur, Feuchtigkeit);
+wetterbestimmende Luftmassen; Wind; Niederschlag; Frontsysteme;
+Wolkenformen und Wettererscheinungen (Gewitter und Blitz);
+Großwetterlage; typische Alpinwetterlagen; Wetterprognose (Informationsmöglichkeiten und Interpretation, entsprechendes Handeln).
+- 12. NATURKUNDE UND ÖKOLOGIE
+Bildungs- und Lehraufgabe:
+Wissen um die Entstehung und ökologische Bedeutung der Alpen; Pflanzen und Tiere in diesem Lebensraum.
+Lehrstoff:
+Geologischer Aufbau (Gliederung) der Ostalpen, Pflanzen und Tiere als Gestaltungselement geführter Touren, Umweltschutz, geografische und naturkundliche Fachliteratur.
+- 13. GERÄTEKUNDE UND AUSRÜSTUNG
+Bildungs- und Lehraufgabe:
+Wissen um Angebot und Funktionalität der Bergsportausrüstung.
+Lehrstoff:
+Normen für Bergsportausrüstung; Beurteilung des Angebotes in Bezug auf Funktionalität, richtiger Umgang mit der Ausrüstung und deren sachgemäße Wartung.
+14. SICHERUNGSTHEORIE
+Bildungs- und Lehraufgabe:
+Wissen um eine funktionierende Sicherungskette und deren physikalische Gesetzmäßigkeiten; Kriterien für den Einsatz verschiedener Führungstechniken.
+Lehrstoff:
+Grundbegriffe der Physik (Bruchlast, Sturzfaktor, Fangstoß, Bremskraft); Knoten und Anseilen; Belastbarkeit von Sicherungsmitteln und Fixpunkten in der Sicherungskette; der Bohrhaken; die Einsatzkriterien und die Vor- und Nachteile verschiedener Führungstechniken (zB Seilschaftsklettern; Verkürztes Seil, Kurzes Seil, Seiltransport).
+15. PRAKTISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Wissen um Durchführung, Organisation und Inhalte einer allgemeinen körperlichen Vorbereitung für den Bergsport.
+Lehrstoff:
+Methoden und Inhalte zur Verbesserung der aeroben Ausdauer, der Kraftausdauer, der Beweglichkeit, von Gleichgewicht und Gewandtheit bzw. koordinativen Fähigkeiten; ausgewählte bergsportspezifische Trainingsprogramme.
+- 16. PRAKTISCH-METHODISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Wissen und Umsetzung von Methoden und Inhalten zum Erlernen, Festigen, Verbessern der für den Bergsport/Klettern relevanten Wissens- und Könnensbereiche.
+Lehrstoff:
+Aufbau methodischer Übungsreihen und Übungsbetrieb zu grundlegenden Techniken des Bergsportes (Erlernen, Festigen, Verbessern der Klettertechnik im Fels; Gehen in weglosem Gelände; Abseilen und Ablassen; Sicherungskette im Fels).
+17. KLETTERN-ALPIN
+Bildungs- und Lehraufgabe:
+Sichere Ausbildungs- und Führungsarbeit auf Kletterrouten.
+Lehrstoff:
+Sichern und Klettern im Vor- und Nachstieg, Festigung und Verbesserung des Eigenkönnens im Fels und auf künstlichen Kletteranlagen; Führen im Fels; Queren von Firnfeldern;
+Standplatzbau; Sicherungskette; Standardmaßnahmen; Abseilen;
+Rückzugstechniken; Problemsituationen und mögliche Lösungsansätze bei Führungstouren.
+18. BERGRETTUNGSTECHNIK
+Bildungs- und Lehraufgabe:
+Beherrschen behelfsmäßiger Rettungstechniken im Fels und das Wissen um organisierte Rettung.
+Lehrstoff:
+Selbstrettung; Kameradenrettung; Bergung und Abtransport; Helikopterbergung.
 
 ## Anl. 3/08
-<!-- {"label":"Anl. 3/08","id":"NOR12124270","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/08","id":"NOR40054741","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
-Anlage C.8
---------------
-LEHRWARTEAUSBILDUNG FÜR WANDERN
+Anlage C.8.2
+**INSTRUKTORENAUSBILDUNG FÜR WINTERWANDERN**
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Lehrwarten für Wandern hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrwartes für Wandern vertraut zu machen. Lehrwart für Wandern im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, Wanderungen auf markierten Wegen oder in weglosem Gelände ohne unmittelbare Absturzgefahr selbständig zu planen und durchzuführen.
+Der Lehrgang zur Ausbildung von Instruktoren für Winterwandern hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors für Winterwandern vertraut zu machen. Instruktor für Winterwandern im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte, fachkundige Person, die befähigt ist, Wanderungen auf markierten Routen oder in weglosem Gelände ohne unmittelbare Absturzgefahr auch unter Zuhilfenahme von Schneeschuhen selbständig zu planen und zu leiten.
+Die Aufgabe des Instruktors für Winterwandern ist es, selbständige Wanderer mit hoher Eigenverantwortlichkeit und gut entwickeltem Risikobewusstsein auszubilden.
+Bei allen Bezeichnungen, wie zB Instruktor, Teilnehmer, Leibeserzieher sind in gleicher Weise weibliche und männliche Personen angesprochen.
 II. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß und daneben in Klammern das gesamte
-Stundenausmaß im Falle der Einbeziehung von Formen des
-Fernunterrichts angegeben.)
----------------------------------------------------------------------
-(Gesamtausmaß
-Wochenstunden bei Einbeziehung des
-Fernunterrichtes)
----------------------------------------------------------------------
+____________________________________________________________________
+1. Semester 2. Semester Summe
+____________________________________________________________________
 A. Pflichtgegenstände
-1. Theorie
-1. Religion ................. 1,0 (5,0)
-2. Deutsch .................. 0,5 (2,5)
+I. Theorie
+1. Religion ................... 5 - 5
+2. Deutsch .................... 3 - 3
 3. Politische Bildung und
-Organisationslehre ....... 0,5 (2,5)
-4. Betriebskunde und
-Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
-6. Sportbiologie (Funktionelle
-Anatomie, Physiologie und
-Gesundheitserziehung) .... 1,0 (5,0)
-7. Erste Hilfe .............. 1,5 (7,5)
-8. Sportpsychologie und
-Lebenskunde .............. 1,5 (7,5)
-9. Pädagogik, Didaktik und
-Methodik ................. 1,0 (5,0)
-10. Trainingslehre und
-Bewegungslehre ........... 2,0 (10,0)
-11. Tourenplanung ............ 1,0 (5,0)
-12. Kartenkunde und
-Orientierung ............. 1,5 (7,5)
-13. Gefahren- und Unfallkunde 1,0 (5,0)
-14. Wetterkunde .............. 0,5 (2,5)
-15. Geographie und Naturkunde 1,5 (7,5)
+Organisationslehre ......... 2 - 2
+4. Rechtliche Grundlagen ...... 3 - 3
+5. Sportbiologie und Erste
+Hilfe ...................... 12 3 15
+6. Trainings- und
+Bewegungslehre ............. 10 - 10
+7. Pädagogik, Didaktik und
+Methodik ................... 4 2 6
+8. Sportpsychologie ........... 10 2 12
+9. Orientierungs- und
+Kartenkunde ................ 8 2 10
+10. Risikomanagement und
+Unfallkunde ................ 3 2 5
+11. Wetterkunde ................ 5 2 7
+12. Naturkunde und Ökologie .... 8 - 8
+13. Gerätekunde und Ausrüstung . 2 2 4
+14. Schnee- und Lawinenkunde ... - 5 5
+____________________________________________________________________
 II. Praxis
-16. Praktische Übungen ....... 2,0 (10,0)
-17. Praktisch-methodische
-Übungen .................. 7,0 (35,0)
--------------------------------------
-24,5 (122,5)
-=====================================
+15. Praktische Übungen ......... 10 - 10
+16. Praktisch-methodische
+Übungen .................... 10 5 15
+17. Winterwandern .............. 30 20 50
+18. Bergrettungstechnik ........ - 5 5
+____________________________________________________________________
+Summe: 125 50 175
+____________________________________________________________________
+B. Freigegenstände
+Aktuelle Fachgebiete im
+Ausmaß von ................. 10 10 20
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
-In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrwartes für Wandern Bedacht zu nehmen. Der Lehrstoff ist unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis und zur leichteren Anwendung in der Praxis darzubieten.
+In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen -
+besonders in den theoretischen - ist auf die spätere Lehr- und Führungstätigkeit des Instruktors für Winterwandern Bedacht zu nehmen.
+Der sinnvolle Einsatz von Formen des e-learnings oder mobile learnings ist zu prüfen. Sollte ein Lehrgang unter Einbeziehung solcher Lehr- und Lernformen durchgeführt werden, so ist zu Beginn des Bildungsganges eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen sind so zu gestalten, dass Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muss auch bei Einbeziehen dieser Lehr- und Lernformen erreicht werden.
+Der Lehrstoff ist unter Heranziehung von Anschauungsmaterial wie Filme, Demonstrationen usw. zum besseren Verständnis und zur leichteren Anwendung in der Praxis darzubieten.
 Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Siehe Sportlehrerausbildung (Anlage A.1)
+Siehe Sportlehrerausbildung (Anlage A.1).
 Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu
-raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES
-- 1. Religion
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
+1. RELIGION
 Siehe Abschnitt IV.
-- 2. Deutsch
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
-Verbesserung des mündlichen und schriftlichen Ausdruckes.
+Verbesserung des mündlichen und schriftlichen Ausdruckes, Erwerb von Kenntnissen für Präsentationen und Moderationen.
 Lehrstoff:
-(0,5 Wochenstunden)
-Einführung in die Fachterminologie; Protokollführung; Führung von Diskussionen und Referaten; Schriftverkehr mit Behörden.
-- 3. Politische Bildung und Organisationslehre
+- 1. Semester:
+Einführung in die Fachterminologie; Protokollführung; Moderations- und Präsentationstechniken, Referate; Schriftverkehr mit Behörden.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Hinführen zum Verständnis für und zum verantwortungsvollen Gebrauch von staatsbürgerlichen und sportpolitischen Institutionen.
+Verständnis für das politische und soziale Leben der Gegenwart in Bezug auf das österreichische Staatswesen auch im europäischen Zusammenhang. Erwerb von Kenntnissen zum Verständnis sportpolitischer Institutionen.
 Lehrstoff:
-(0,5 Wochenstunden)
-Stellenwert und Organisation des Sports im Rahmen der bundesstaatlichen demokratischen Staatsform Österreichs; organisatorischer Aufbau und gesetzliche Verankerung des Sports.
-- 4. Betriebskunde und Kaufmännisches Rechnen
+Wesen und Aufgabe der Republik mit Betonung der österreichischen Verhältnisse; Österreich im Rahmen der europäischen Union; gesetzliche Verankerung des Sportes und des Instruktorenwesens unter besonderer Berücksichtigung des Bergsportes; Organisation der alpinen Vereine.
+4. RECHTLICHE GRUNDLAGEN
 Bildungs- und Lehraufgabe:
-Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge.
+Wissen um die rechtlichen Aspekte des Bergsportes.
 Lehrstoff:
-(0,5 Wochenstunden)
-Grundbegriffe der Betriebsführung, Grundrechnungsarten, Einführung in die Buchführung anhand einfacher, facheinschlägiger Beispiele, Kalkulationen, Sponsorentum, Werbung, Haftung usw.
-- 5. Geschichte der Leibesübungen (des Sports)
+- 1. Semester:
+Gesetzliche Grundlagen des Bergsportes bzw. des Freizeitrechtes (Wegefreiheit) in Österreich; Pflichten und Rechte der Instruktoren; Klärung der Begriffe Sorgfaltsmaßstab, Fahrlässigkeit; Schadensfälle und Haftungsfragen im Straf- und Zivilrecht; Versicherung.
+- 5. SPORTBIOLOGIE UND ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
+Vermittlung von Kenntnissen und Maßnahmen in Erster Hilfe.Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Instruktors.
 Lehrstoff:
-(0,5 Wochenstunden)
-Entwicklung des Sports mit besonderer Berücksichtigung der Sparte;
-die Olympischen Spiele in der Antike und Neuzeit.
-- 6. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+- 1. Semester:
+Unfallmanagement; typische Verletzungen und lebensbedrohende Zustände; Sofortbergung, Lagerung und Transport eines Verletzten;
+Wundversorgung; Sonne-, Hitze-, Kälteschäden; Reanimation;
+Tapeverbände.
+Aufbau des Skeletts, des Stütz- und Bewegungsapparates; Entstehung einer Bewegung; Herz und Kreislauf; Ernährung und Verdauung;
+Entwicklung der sportlichen Leistungsfähigkeit; altersbedingte Besonderheiten im Übungsbetrieb; Schäden am Bewegungsapparat;
+sportmotorische Tests; Hygiene im Sport.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters unter besonderer Berücksichtigung der Aspekte des Winterwanderns.
+- 6. TRAININGS- UND BEWEGUNGSLEHRE
 Bildungs- und Lehraufgabe:
-Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Lehrwarts. Kenntnis des menschlichen Körpers und seiner Funktionen. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit. Wissen um die Hygiene im Sport. Verstehen der Problematik des Dopings.
+Wissen um die Grundlagen der Bewegungslehre unter besonderer Berücksichtigung des Skitourengehens; Wissen um sportartspezifische Inhalte der Trainingslehre.
 Lehrstoff:
-(1 Wochenstunde)
-Aufbau des Skeletts und des Stütz- und Bewegungsapparates;
-Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herz und Kreislauf; Ernährung und Verdauung; Entwicklung der sportlichen Leistungsfähigkeit; Besonderheiten im Übungsbetrieb mit Jugendlichen;
-Schäden am Bewegungsapparat; Tests; Hygiene im Sport; Doping:
-Bestimmungen, Arten, Auswirkungen.
-- 7. Erste Hilfe
+- 1. Semester:
+Physikalische Grundlagen des Bergsportes, Grundlagen der Bewegungssteuerung (Koordination); psychische Einflüsse auf die Bewegungssteuerung; Bewegungseigenschaften (Rhythmus, Dynamik, Präzision); motorische Entwicklung; leistungsbestimmende Merkmale bei Skitouren und Möglichkeiten zur Verbesserung von Kraft, Ausdauer, Beweglichkeit, koordinativen Fähigkeiten, Gleichgewicht usw.; Belastungsgrundsätze, Belastungsmethoden; Leistungskontrollen; Grundlagen der Trainingsplanung.
+- 7. PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
+Aneignen von didaktischen und methodischen Prinzipien beim Vermitteln spezieller Lerninhalte des Bergsportes
 Lehrstoff:
-(1,5 Wochenstunden)
-Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport eines Verletzten; Verbandslehre.
-- 8. Sportpsychologie und Lebenskunde
+- 1. Semester:
+Abgrenzung der Aufgabenbereiche von Pädagogik, Didaktik und Methodik; die Rolle des Instruktors als Erzieher und Begleiter; Methoden zum Erwerb von Wissen und Können.
+Einführung in die Grundlagen motorischen, kognitiven und emotionalen Lernens; Erarbeiten von Methoden zur Unterstützung und Festigung des Wissens- und Könnenserwerbes in diesen Bereichen; Vorstellen und Erarbeiten verschiedener Formen des Übungsbetriebes.
+- 2. Semester:
+Wiederholung und Vertiefung des 1. Semesters unter Berücksichtigung der Aspekte des Winterwanderns.
+8. SPORTPSYCHOLOGIE
 Bildungs- und Lehraufgabe:
-Wissen um eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
+Erwerb von Kompetenz in der Einnahme der Leitungsfunktion und des damit verbundenen passenden Führungshandelns. Wissen um gruppendynamische Modelle und den sich daraus ergebenden Konsequenzen für das Leiten von Gruppen.
 Lehrstoff:
-(1,5 Wochenstunden)
-Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit; Wettkampfbetreuung.
-- 9. Pädagogik, Didaktik und Methodik
+- 1. Semester:
+Reflexion des persönlichen Zuganges zu den Themen Leiten und Führen; Führungstheorien; Funktion und Rolle; Motivation. Beschreiben von Gruppenprozessen anhand von ausgewählten Modellen der Gruppendynamik; Interventionen in schwierigen Gruppensituationen und damit verbundenes adäquates Leiterverhalten.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters unter besonderer Berücksichtigung der Aspekte des Winterwanderns.
+- 9. ORIENTIERUNGS- UND KARTENKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um richtige Maßnahmen zur Führung und Ausbildung von
-Erwachsenen und Jugendlichen.
+Wissen um die Grundlagen der Orientierung und Funktionalität von technischen Orientierungshilfen.
 Lehrstoff:
-(1 Wochenstunde)
-Grundbegriffe der Pädagogik, Didaktik und Methodik; Erziehungsziele; der Lehrwart als Erzieher; Lehrmethoden, methodische Hilfsmittel.
-Planung mit besonderer Berücksichtigung der Aufgabenstellung der Sparte Wandern.
-- 10. Trainingslehre und Bewegungslehre
+- 1. Semester:
+Eigenschaften und Gliederung einer Karte (Kartenmaßstab, Kartenschrift, Höhenlinien, Signaturen usw.). Funktion und Verwendung der technischen Orientierungshilfen (Bussole, Höhenmesser, GPS); Übungen im Kartenlesen.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters, erweitert um das Erkennen von Routenmöglichkeiten für das Winterwandern aus der Karte.
+- 10. RISIKOMANAGEMENT UND UNFALLKUNDE
 Bildungs- und Lehraufgabe:
-Wissen über spartenspezifische Bewegungsabläufe und über leistungsbestimmende Merkmale des Wanderns. Wissen über biologische Anpassungsvorgänge durch Wandern.
+Bergsport als Risikosport erkennen und reflektieren, Risikobewusstsein fördern.
 Lehrstoff:
-(2 Wochenstunden)
-Grundlage der Bewegungssteuerung (Koordination), psychische Einflüsse auf die Koordination; Bewegungsökonomie und Rhythmus;
-sportmotorische Eigenschaften (Kraft, Ausdauer, Beweglichkeit, koordinative Fähigkeiten), Grundlagen der motorischen Entwicklung;
-Grundsätze der Trainingsbelastung, Belastungsmethoden; Möglichkeiten zur Verbesserung der motorischen Eigenschaften; spezielle Probleme der Vorbereitung auf Wanderungen; Leistungskontrollen im Ausdauerbereich.
-- 11. Tourenplanung:
+- 1. Semester:
+Analyse von Bergsportunfällen, Unfallstatistik, Unfall-Ursachenforschung; Strategien zur Risikominimierung, Standardmaßnahmen; Risiko und Gesellschaft; Theorien der menschlichen Risikobereitschaft.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters, erweitert um die speziellen Gefahrenbereiche beim Winterwandern (Lawinengefahr, Abrutschgefahr, etc.).
+11. WETTERKUNDE
 Bildungs- und Lehraufgabe:
-Wissen über die Festlegung von Wanderzielen unter Berücksichtigung der Entscheidungshilfen, der Qualifikation und der Voraussetzungen der Teilnehmer. Wissen um Angebot und Funktionalität der speziellen Wanderausrüstung.
+Wissen um grundlegende Zusammenhänge des Wettergeschehens; Wissen um die Bedeutung des Wetterberichts.
 Lehrstoff:
-(1 Wochenstunde)
-Beurteilung von Wanderungen in bezug auf Dauer, Gefahren, Gestaltungsmöglichkeiten, Abbruch/Änderungen, Stützpunkte/Meldestellen, An- und Rückreise.
-Verwendung von Alpinliteratur, Kartenmaterial, Auskünften;
-Beurteilung der eigenen Leistungsfähigkeit und der der Teilnehmer;
-wanderadäquate Ausrüstung und Geräte.
-Gestaltung einer Vorbesprechung bzw. Erstellung einer Ausschreibung.
-- 12. Kartenkunde und Orientierung
+- 1. Semester:
+Physikalische Grundlagen (Luftdruck Temperatur, Feuchtigkeit);
+wetterbestimmende Luftmassen; Wind; Niederschlag; Frontsysteme;
+Wolkenformen und Wettererscheinungen (Gewitter und Blitz);
+Großwetterlage; typische Alpinwetterlagen; Wetterprognose (Informationsmöglichkeiten und Interpretation, entsprechendes Handeln).
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters, erweitert um besondere Aspekte des Winters.
+- 12. NATURKUNDE UND ÖKOLOGIE
 Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen des Kartenlesens und der Funktion der
-künstlichen Orientierungshilfen.
+Wissen um die Entstehung und ökologische Bedeutung der Alpen; Pflanzen und Tiere in diesem Lebensraum.
 Lehrstoff:
-(1,5 Wochenstunden)
-Eigenschaften und Gliederung einer Karte (Kartenmaßstab, Kartenschrift, Höhenlinien, Signaturen usw.). Funktion und Verwendung der künstlichen Orientierungshilfen (Kompaß, Höhenmesser); Übungen im Kartenlesen.
-- 13. Gefahren- und Unfallkunde
+- 1. Semester:
+Geologischer Aufbau (Gliederung) der Ostalpen, Pflanzen und Tiere als Gestaltungselement geführter Touren, Umweltschutz, Gletscher, geografische und naturkundliche Fachliteratur.
+- 13. GERÄTEKUNDE UND AUSRÜSTUNG
 Bildungs- und Lehraufgabe:
-Wissen um Gefahren beim Wandern, um das Verhalten in Unfallsituationen und um die Analyse der unfallkundlichen Forschungstätigkeit.
+Wissen um Angebot und Funktionalität der modernen Ausrüstung für das Winterwandern.
 Lehrstoff:
-(1 Wochenstunde)
-Erkennen, Bewältigen und Vermeiden von Gefahren, die vom Menschen verursacht, die witterungsbedingt und geländebedingt sind. Verhalten in Unfallsituationen, rechtliche Verantwortung des Gruppenleiters; Erhebung von Unfällen, statistische Auswertung und Unfallanalyse.
-- 14. Wetterkunde
+- 1. Semester:
+Bekleidung (Schichtenprinzip), Schuhe, Stöcke, Rucksäcke.
+- 2. Semester:
+Aufbau, Einsatzbereiche, Vor- und Nachteile verschiedener Schneeschuhmodelle (in Verbindung mit Schuhen und Bindungen); Aufbau und Funktion von Verschüttetensuchgeräten, Sonden und Schaufeln.
+- 14. SCHNEE- UND LAWINENKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die groben Zusammenhänge des Wetterablaufes.
+Wissen um die Entstehung und Umwandlung von Schnee; Wissen um die Entstehung und Auslösung von Lawinen.
 Lehrstoff:
-(0,5 Wochenstunden)
-Wetterelemente (Temperatur, Feuchtigkeit, Luftdruck), Wind, Niederschlag, Frontsysteme (Hoch, Tief), Großwetterlage, typische Alpenwetterlagen, Interpretation der Vorhersagen.
-- 15. Geographie und Naturkunde
+- 2. Semester:
+Entstehung und Ablagerung von Schnee; Umwandlungen; Aufbau der Schneedecke (Schichten, Spannungen und Festigkeiten in der Schneedecke, etc.); Lawinenbildung (Arten und Entstehung von Lawinen, geländebedingte Faktoren, etc.); Auslösung von Lawinen; grundsätzlicher Sicherheitsrahmen für das Führen von Gruppen auf Winterwanderungen.
+- 15. PRAKTISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Wissen über die Entstehung, Besiedlung und Erschließung der Alpen und über ausgewählte Inhalte der Tier- und Pflanzenkunde.
+Durchführung, Organisation und Inhalte einer allgemeinen körperlichen Vorbereitung für den Bergsport.
 Lehrstoff:
-(1,5 Wochenstunden)
-Gliederung der Ostalpen in bezug auf den geologischen Aufbau; Beispiele aus der Besiedlungsgeschichte; Auswirkungen des Alpentourismus aus geographischer Sicht; Umfang mit geographischer Literatur.
-Erkennen von Pflanzen und Tieren (Tierspuren); Naturschutz, Umweltschutz.
-- 16. Praktische Übungen
+- 1. Semester:
+Methoden und Inhalte zur Verbesserung der aeroben Ausdauer, der Kraftausdauer, der Beweglichkeit, von Gleichgewicht und Gewandtheit bzw. koordinativen Fähigkeiten; ausgewählte bergsportspezifische Trainingsprogramme.
+- 16. PRAKTISCH–METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Sicheres Gehen auf Wegen, Steigen und im weglosen Gelände, richtiges Verhalten beim Ausgleiten; allgemeine Körpergrundausbildung.
+Wissen um die Umsetzung der in den theoretischen Fächern erarbeiteten Kenntnisse in die Praxis des Wanderns.
 Lehrstoff:
-(2 Wochenstunden)
-Gehen auf weichem und hartem Untergrund.
-Verhalten bei Ausgleiten (auf Gras, Schnee); Inhalte und Trainingsmethoden zur Verbesserung der motorischen Ausdauer; ausgewählte Übungen zur Verbesserung der Beweglichkeit und der Kraft (Hauptbeanspruchungsmuskulatur); Möglichkeiten zur Kontrolle des Trainingszustandes.
-- 17. Praktisch-methodische Übungen
+- 1. Semester:
+Praktisch-methodische Übungen in Form von Lehrauftritten (mit anschließenden Reflexionen) zur Umsetzung der in den theoretischen und praktischen Fächern erworbenen Kenntnisse.
+- 2. Semester:
+Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters unter besonderer Berücksichtigung der Aspekte des Winterwanderns und der dabei verwendeten Sportgeräte (Schneeschuhe).
+17. WINTERWANDERN
 Bildungs- und Lehraufgabe:
-Wissen um das Umsetzen der in der Theorie erarbeiteten Gestaltungsmöglichkeiten von Wanderungen in die Praxis.
+Wissen um die Vorbereitung, Durchführung und Nachbereitung von Wanderungen.
 Lehrstoff:
-(7 Wochenstunden)
-Übungen zur Kartenkunde und Orientierung (Vergleich Karte/Gelände), Wetterbeobachtung, Gestaltung von Übungswanderungen mit inhaltlichen Schwerpunkten (zB Pflanzenkunde, Geologie, Kunstgeschichte, Heimatkunde), Gefahrenbeobachtung, Beurteilung und Besprechung in Hinblick auf Absturzgefahr; Tourenplanung und Tourenführung in der Praxis.
+- 1. Semester:
+Tourenplanung mit Soll/Ist-Vergleich, Führen und Ausbilden im Gelände, situationsspezifische und meteorologische Gegebenheiten; Ausschreibungskriterien (Leistungsfähigkeit, Anzahl, Ausrüstungslisten etc.).
+- 2. Semester:
+Geländebeurteilung im Winter; Spuranlage; Erkennen und Meiden von potentiellen Gefahrenbereichen; grundsätzlicher Sicherheitsrahmen; Organisation der Gruppe.
+- 18. BERGRETTUNGSTECHNIK
+Bildungs- und Lehraufgabe:
+Beherrschen der Ortung und Bergung von Verschütteten aus Lawinen.
+Lehrstoff:
+- 2. Semester:
+Funktion verschiedener Verschüttetensuchgeräte (Vor- und Nachteile analoger und digitaler Geräte); Suchstrategien mit den verschiedenen Verschüttetensuchgeräten; Sondieren und Schaufeln; Strategien bei Mehrfachverschüttungen; Bergung und Abtransport (Vorbereitung für Helikopterabtransport).
 
 ## Anl. 3/09
 <!-- {"label":"Anl. 3/09","id":"NOR12124271","since":"1992-09-01"} -->
@@ -9067,262 +7789,225 @@ Lehrstoff:
 Lehrausgänge in einschlägige Industriebetriebe, Zuchtinstitutionen, Reitschulen mit Voltigiergruppen usw.
 
 ## Anl. 3/15
-<!-- {"label":"Anl. 3/15","id":"NOR12124277","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/15","id":"NOR40054487","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
 
 Anlage C.15
----------------
 AUSBILDUNG VON INSTRUKTOREN FÜR GESPANNFAHREN
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Instruktoren für Gespannfahren hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Fahrinstruktors vertraut zu machen. Instruktor für Gespannfahren im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, Fahrunterricht in allen Alterstufen (Anm.: richtig: Altersstufen) zu erteilen.
+Der Lehrgang zur Ausbildung von Instruktoren für Gespannfahren hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Fahrinstruktors vertraut zu machen. Instruktor für Gespannfahren im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, Fahrunterricht für Ein- und Zweispänner in allen Altersstufen zu erteilen.
 II. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß und daneben in Klammern das gesamte
-Stundenausmaß im Falle der Einbeziehung des Fernunterrichtes
-angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß Wochen- ausmaß bei
-stunden bei stunden bei
-Einbe- Einbe- Summe
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
+Unterrichtsgegenstände. Die Aufteilung der Stunden innerhalb der
+einzelnen Semester erfolgt durch den Schulleiter.)
+____________________________________________________________________
+1. Semester 2. Semester Summe
+____________________________________________________________________
 A. Pflichtgegenstände
 I. Theorie
-1. Religion ........ 1,0 (5,0) - - 1,0 (5,0)
-2. Deutsch ......... 0,5 (2,5) - - 0,5 (2,5)
-3. Lebende
-Fremdsprache .... - - 0,5 (2,5) 0,5 (2,5)
-4. Politische Bildung
-und
-Organisationslehre 0,5 (2,5) - - 0,5 (2,5)
+1. Religion ................... 5,0 - 5,0
+2. Deutsch .................... 2,5 - 2,5
+3. Lebende Fremdsprache ....... - 2,5 2,5
+4. Politische Bildung und
+Organisationslehre ......... 2,5 - 2,5
 5. Betriebskunde und
-Kaufmännisches
-Rechnen ......... 0,5 (2,5) - - 0,5 (2,5)
-6. Geschichte der
-Leibesübungen
-(des Sports) .... 0,5 (2,5) - - 0,5 (2,5)
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheits-
-erziehung) ...... 2,0 (10,0) 1,0 (5,0) 3,0 (15,0)
-8. Erste Hilfe ..... - - 1,0 (5,0) 1,0 (5,0)
-9. Sportpsychologie
-und Lebenskunde 1,0 (5,0) - - 1,0 (5,0)
-10. Pädagogik, Didaktik
-und Methodik .... 0,5 (2,5) 1,0 (5,0) 1,5 (7,5)
+Kaufmännisches Rechnen ..... 2,5 - 2,5
+6. Geschichte der Leibesübungen
+(des Sports) ............... 2,5 - 2,5
+7. Sportbiologie (funktionelle
+Anatomie, Physiologie und
+Gesundheitslehre) .......... 10,0 5,0 15,0
+8. Erste Hilfe ................ - 5,0 5,0
+9. Sportpsychologie und
+Lebenskunde ................ 5,0 - 5,0
+10. Pädagogik, Didaktik und
+Methodik ................... 2,5 5,0 7,5
 11. Trainings- und
-Bewegungslehre .. 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-12. Fahrtheorie ..... 2,0 (10,0) 2,0 (10,0) 4,0 (20,0)
-13. Beschirrungs- und
-Wagenkunde ...... 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
-14. Pferdehaltung ... 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
+Bewegungslehre ............. 5,0 5,0 10,0
+12. Fahrtheorie ................ 10,0 10,0 20,0
+13. Beschirrungs- und Wagenkunde 5,0 2,5 7,5
+14. Pferdehaltung .............. 5,0 2,5 7,5
 15. Exterieurlehre und
-Veterinärkunde .. 1,5 (7,5) 2,0 (10,0) 3,5 (17,5)
-16. Organisation des
-Reit- und
-Fahrsports,
-Turnierwesen und
-Sportstättenbau 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
-17. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ... - - 0,5 (2,5) 0,5 (2,5)
-18. Seminar für
-Fachfragen ...... 0,5 (2,5) 1,0 (5,0) 1,5 (7,5)
+Veterinärkunde ............. 7,5 10,0 17,5
+16. Organisation des Reit- und
+Fahrsports, Turnierwesen und
+Sportstättenbau ............ 5,0 5,0 10,0
+17. Audiovisuelle Hilfsmittel
+und Fachliteratur .......... - 2,5 2,5
+18. Seminar für Fachfragen ..... 2,5 5,0 7,5
+____________________________________________________________________
+72,5 60,0 132,5
 II. Praxis
-19. Praktische
-Übungen ......... 2,0 (10,0) 9,0 (45,0) 11,0 (55,0)
-20. Praktisch-
-methodische
-Übungen ......... 6,0 (30,0) 6,0 (30,0) 12,0 (60,0)
-21. Konditionsschulung - - 0,5 (2,5) 0,5 (2,5)
-------------------------------------------------
-22,5 (112,5) 27,5 (137,5) 50,0 (250,0)
-================================================
-B. Unterrichtspraxis
-Zwischen dem 1. und 2. Semester ist eine viermonatige Praxis an
-einer behördlich genehmigten Reitschule und/oder Schule für
-Gespannfahren oder bei einem dem Bundesfachverband für Reiten und
-Fahren angeschlossenen Reit- und Fahrverein zu erbringen.
-C. Freigegenstand
-- 22. Exkursionen (in Kursform) während der Semester nach Vereinbarung.
+19. Praktische Übungen ......... 10,0 45,0 55,0
+20. Praktisch-methodische
+Übungen .................... 30,0 30,0 60,0
+21. Konditionsschulung ......... - 2,5 2,5
+____________________________________________________________________
+40,0 77,5 117,5
+____________________________________________________________________
+Summe: 112,5 137,5 250,0
+____________________________________________________________________
+III. Unterrichtspraxis
+Zwischen dem 1. und 2. Semester ist eine viermonatige Praxis an einer behördlich genehmigten Reitschule und/oder Schule für Gespannfahren oder bei einem dem Bundesfachverband für Reiten und Fahren angeschlossenen Reit- und Fahrverein zu erbringen.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Der Bildungsgang wird in zwei Semestern durchgeführt. Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
-In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Reitinstruktors Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
+Der Bildungsgang wird in zwei Semestern durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Reitinstruktors Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
-Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 - b) Evangelischer Religionsunterricht
 Bildungs- und Lehraufgabe:
-Siehe Sportlehrerausbildung (Anlage A.1)
+Siehe Anlage A. 1 Abschnitt IV.
 Lehrstoff:
-Siehe Sportlehrerausbildung (Anlage A.1)
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu
-raffen.
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
 V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE;
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
-Siehe Abschnitt IV.
-- 2. Deutsch
+2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Verbesserung des mündlichen und schriftlichen Ausdrucks.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Abfassen von Berichten und Eingaben an Behörden, Aufbau von Referaten, Schreiben von wichtigen Fremdwörtern und Ausdrücken im Reitsport. Hinweise auf die einschlägige Fachliteratur.
-- 3. Lebende Fremdsprache
+- 1. Semester
+Abfassen von Berichten und Eingaben an Behörden; Referate und Diskussionen zu sportrelevanten Themen; Umgang mit der Fachterminologie.
+3. LEBENDE FREMDSPRACHE
 Bildungs- und Lehraufgabe:
 Verbessern der Sprechfertigkeit; Einführung in die Sportsprache.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Einfache grammatikalische Regeln, Erweitern des fachspezifischen Wortschatzes.
-- 4. Politische Bildung und Organisationslehre
+- 2. Semester
+Einfache grammatikalische Regeln; Erweitern des fachspezifischen Wortschatzes.
+- 4. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
 Bildungs- und Lehraufgabe:
-Hinführen zum Verständnis für und zum verantwortungsvollen Gebrauch von staatsbürgerlichen und sportpolitischen Institutionen.
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zur politischen Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Stellenwert und Organisation des Sports im Rahmen der bundesstaatlichen demokratischen Staatsform Österreichs; organisatorischer Aufbau und gesetzliche Verankerung des Sports.
-- 5. Betriebskunde und Kaufmännisches Rechnen
+- 1. Semester
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Fahrsports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 5. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
 Bildungs- und Lehraufgabe:
 Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
-Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 1. Semester
+Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen;
+Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV);
+formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
+- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
 Bildungs- und Lehraufgabe:
-Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
+Vermittlung der wichtigen historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+- 1. Semester
 Entwicklung des Sports mit besonderer Berücksichtigung des Reitsports; die Olympischen Spiele in der Antike und Neuzeit.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+- 7. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
 Bildungs- und Lehraufgabe:
-Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Lehrwarts im Breiten- und Gesundheitssport; Hinweise auf den Leistungssport; genaue Kenntnis des menschlichen Körpers und seiner Funktionen; Erkennen und Vermeiden von Störungen am Bewegungsapparat; Verständnis für die Grenzen der menschlichen Leistungsfähigkeit; Wissen um grundsätzliche Fragen der Sporthygiene; Verstehen der Problematik des Dopings.
+Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Instruktors im Breiten- und Gesundheitssport mit Hinweisen auf den Leistungssport. Vermittlung genauer Kenntnis des menschlichen Körpers und seiner Funktionen, um Störungen am Bewegungsapparat erkennen und vermeiden zu können; Verständnis für die Grenzen der menschlichen Leistungsfähigkeit; Wissen um grundsätzliche Fragen der Sporthygiene; Verstehen der Problematik des Dopings.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+- 1. Semester
 Aufbau des Skeletts und des Stütz- und Bewegungsapparates; Aufbau und Funktion der Zelle; Gewebelehre; Muskel und Muskelstoffwechsel; Herz und Kreislauf; Doping: Bestimmungen, Arten, Auswirkungen.
-- 2. Semester (1 Wochenstunde)
+- 2. Semester
 Wiederholen wichtiger Teile; Entstehung einer Bewegung; Herz und Kreislauf; Ernährung und Verdauung; Nervensystem; physiologische Besonderheiten der Altersgruppen; Schäden am Bewegungsapparat; Muskelfunktionen; Tests; Leistungsdiagnostik; Hygiene im Sport.
-- 8. Erste Hilfe
+8. ERSTE HILFE
 Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
 Lehrstoff:
-- 2. Semester (1 Wochenstunde)
-Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport eines Verletzten; Verbandslehre.
-- 9. Sportpsychologie und Lebenskunde
+- 2. Semester
+Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich, usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport eines Verletzten; Verbandslehre.
+- 9. SPORTPSYCHOLOGIE UND LEBENSKUNDE
 Bildungs- und Lehraufgabe:
 Wissen um eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+- 1. Semester
 Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit; Wettkampfbetreuung.
-- 10. Pädagogik, Didaktik und Methodik
+- 10. PÄDAGOGIK, DIDAKTIK UND METHODIK
 Bildungs- und Lehraufgabe:
-Wissen um richtige Maßnahmen zur Führung und Ausbildung von
-Erwachsenen und Jugendlichen.
+Wissen um richtige Maßnahmen zur Führung und Ausbildung von Erwachsenen und Jugendlichen.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+- 1. Semester
 Grundbegriffe der Pädagogik, Didaktik und Methodik mit Hinweisen auf den Reitsport.
-- 2. Semester (1 Wochenstunde)
-Erziehungsziele, der Reitinstruktor als Erzieher; Gliederung einer Trainingseinheit; Lehrmethoden, methodische Hilfsmittel.
-- 11. Trainings- und Bewegungslehre
+- 2. Semester
+Erziehungsziele; der Reitinstruktor als Erzieher; Gliederung einer Trainingseinheit; Lehrmethoden; methodische Hilfsmittel.
+- 11. TRAININGS- UND BEWEGUNGSLEHRE
 Bildungs- und Lehraufgabe:
-Wissen um die Grundlagen für die Vorbereitung und Durchführung eines sachgemäßen Übungsbetriebes und um trainingstheoretische Grundlagen für die Trainingsplanung und -gestaltung sowie um die Grundlagen der Bewegungslehre und der spartenspezifischen Bewegungsabläufe.
+Wissen um die Grundlagen für die Vorbereitung und Durchführung eines sachgemäßen Übungsbetriebes und um trainingstheoretische Grundlagen für die Trainingsplanung und –gestaltung sowie um die Grundlagen der Bewegungslehre und der spartenspezifischen Bewegungsabläufe.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Leistungsbestimmende Faktoren; funktionelle Anpassung; Belastungskomponenten.
-Trainingsziele, -inhalte, -mittel und -methoden; Training der motorischen Eigenschaften.
-Entwicklung der sportlichen Leistungsfähigkeit; Besonderheiten im Übungsbetrieb mit Jugendlichen.
-Trainingsplanung; Regeneration; Testverfahren.
-- 2. Semester (1 Wochenstunde)
+- 1. Semester
+Leistungsbestimmende Faktoren; funktionelle Anpassung; Belastungskomponenten; Trainingsziele, -inhalte, -mittel und -methoden; Training der motorischen Eigenschaften; Entwicklung der sportlichen Leistungsfähigkeit; Besonderheiten im Übungsbetrieb mit Jugendlichen; Trainingsplanung; Regeneration; Testverfahren.
+- 2. Semester
 Sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit, Ästhetik usw.); sportmotorische Grundeigenschaften und sportmotorische Eigenschaften (Kraft, Schnelligkeit, Ausdauer usw.); Bewegungseigenschaften (Grob- und Feinkoordination usw.) und ihre Verbesserung.
-- 12. Fahrtheorie
+12. FAHRTHEORIE
 Bildungs- und Lehraufgabe:
 Wissen über die Bewegungslehre und Mechanik des Pferdes sowie die Grundzüge der Fahrlehre. Erstellen von Ausbildungsplänen. Didaktik des Gespannfahrens.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Fahrlehrgerät, Gangarten des Wagenpferdes, Straßenverkehrsordnung, Grundsätze des Ein- und Zweispännigfahrens nach dem System Achenbach und dem ungarischen Fahrstil, Korrektur von Fahrfehlern und Unarten.
-- 2. Semester (2 Wochenstunden)
-Unterricht am Fahrlehrgerät (4spännig), Grundsätze des Vierspännigfahrens nach dem System Achenbach und dem ungarischen Fahrstil. Erstellen von Ausbildungsplänen für Wagenpferde und den Fahrunterricht, Straßenverkehrsordnung.
-- 13. Beschirrungs- und Wagenkunde
+- 1. Semester
+Fahrlehrgerät; Gangarten des Wagenpferdes; Straßenverkehrsordnung; Grundsätze des Ein- und Zweispännigfahrens nach dem System Achenbach und dem ungarischen Fahrstil; Korrektur von Fahrfehlern und Unarten.
+- 2. Semester
+Unterricht am Fahrlehrgerät (4spännig); Grundsätze des Vierspännigfahrens nach dem System Achenbach und dem ungarischen Fahrstil; Erstellen von Ausbildungsplänen für Wagenpferde und den Fahrunterricht, Straßenverkehrsordnung.
+- 13. BESCHIRRUNGS- UND WAGENKUNDE
 Bildungs- und Lehraufgabe:
 Kenntnisse der Beschirrung und Anspannungsarten für Ein-, Zwei- und Vierspänner. Kennen der Hauptteile des Wagens und der einzelnen Wagentypen.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Brustblatt- und Kummetgeschirre für Ein- und Zweispänner, Fahrzäume und Gebisse. Hilfszügel und Peitschen. Pflege und Reinigung der Geschirre und des Wagens. An- und Abschirren, An- und Ausspannen eines Ein- und Zweispänners. Haubestandteile und Einzelteile eines Wagens.
-- 2. Semester (0,5 Wochenstunden)
-Beschirrung und Anspannen eines Viererzuges. Vertiefen des Wissens in der Wagenkunde. Behelfsmäßige Instandsetzung der Wagen und der Geschirre. Longierausrüstung (einfache Longe und Doppellonge).
-- 14. Pferdehaltung
+- 1. Semester
+Brustblatt- und Kummetgeschirre für Ein- und Zweispänner; Fahrzäume und Gebisse; Hilfszügel und Peitschen; Pflege und Reinigung der Geschirre und des Wagens; An- und Abschirren; An- und Ausspannen eines Ein- und Zweispänners; Hauptbestandteile und Einzelteile eines Wagens.
+- 2. Semester
+Beschirrung und Anspannen eines Viererzuges; Vertiefen des Wissens in der Wagenkunde; behelfsmäßige Instandsetzung der Wagen und der Geschirre; Longierausrüstung (einfache Longe und Doppellonge).
+14. PFERDEHALTUNG
 Bildungs- und Lehraufgabe:
-Wissen um die Ernährung, Unterbringung und Pflege des Pferdes, der Organisation des Stalldienstes, der Tierbestimmungen und des Pferdetransportes.
+Wissen um die Ernährung, Unterbringung und Pflege des Pferdes, der Organisation des Stalldienstes, der Tierschutzbestimmungen und des Pferdetransportes.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Futtermittel, deren Lagerung und Anwendung, Füttern und Tränken, Pferdepflege, Stallarbeit, Organisation des Stalldienstes.
-- 2. Semester (0,5 Wochenstunden)
-Bandagieren, Pflege des Langhaares, Hufpflege, Hufbeschlag, Tierschutzbestimmungen, Transport von Pferden und Fahrzeug. Wartung von Stallanlagen und Anlagen für Fahrbewerbe.
-- 15. Exterieurlehre und Veterinärkunde
+- 1. Semester
+Futtermittel und deren Lagerung und Anwendung; Füttern und Tränken; Pferdepflege; Stallarbeit; Organisation des Stalldienstes.
+- 2. Semester
+Bandagieren; Pflege des Langhaares; Hufpflege; Hufbeschlag; Tierschutzbestimmungen; Transport von Pferden und Fahrzeug; Wartung von Stallanlagen und Anlagen für Fahrbewerbe.
+- 15. EXTERIEURLEHRE UND VETERINÄRKUNDE
 Bildungs- und Lehraufgabe:
-Wissen um die Exterieurlehre; Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
+Wissen um die Exterieurlehre und Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
 Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
-Exterieur des Pferdes, Farben, Abzeichen, Pferderassen; Anatomie und Physiologie des Pferdes, Bewegungsapparat und Hufbeschlag, Pferdekrankheiten und ihre vorsorgliche Behandlung, Erste Hilfe bei Pferden, Verbände.
-- 2. Semester (2 Wochenstunden)
-Beurteilung eines Pferdes, Beurteilung des Ganges; Gewährsmängel, Bestimmung des Alters, Kenntnisse der Anatomie und Physiologie des Pferdes.
-- 16. Organisation des Reit- und Fahrsports, Turnierwesen und Sportstättenbau
+- 1. Semester
+Exterieur des Pferdes; Farben; Abzeichen; Pferderassen; Anatomie und Physiologie des Pferdes; Bewegungsapparat und Hufbeschlag; Pferdekrankheiten und ihre vorsorgliche Behandlung; erste Hilfe bei Pferden; Verbände.
+- 2. Semester
+Beurteilung eines Pferdes; Beurteilung des Ganges; Gewährsmängel; Bestimmung des Alters; Kenntnisse der Anatomie und Physiologie des Pferdes.
+- 16. ORGANISATION DES REIT- UND FAHRSPORTS, TURNIERWESEN UND
+SPORTSTÄTTENBAU
 Bildungs- und Lehraufgabe:
 Wissen um die internationalen und nationalen Organisationen des Fahrsports, die Österreichische Turnierordnung, den Parcours- und Geländebau und die Straßenverkehrsordnung.
 Lehrstoff:
-- 1. Semester (1 Wochenstunde)
-Organisation und Aufgaben der Federation Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reit- und Fahrsport, Bestimmungen der Österreichischen Turnierordnung.
-- 2. Semester (1 Wochenstunde)
-Organisation und Durchführung eines Fahr-Turniers, Einführung in den Parcours- und Geländebau.
-- 17. Audiovisuelle Hilfsmittel und Fachliteratur
+- 1. Semester
+Organisation und Aufgaben der Fédération Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reit- und Fahrsport; Bestimmungen der Österreichischen Turnierordnung.
+- 2. Semester
+Organisation und Durchführung eines Fahr-Turniers; Einführung in den Parcours- und Geländebau.
+- 17. AUDIOVISUELLE HILFSMITTEL UND FACHLITERATUR
 Bildungs- und Lehraufgabe:
-Wissen um den Gebrauch der audiovisuellen Hilfsmittel und der
-einschlägigen Fachliteratur.
+Wissen um den Gebrauch der audiovisuellen Hilfsmittel und der einschlägigen Fachliteratur.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
+- 2. Semester
 Audiovisuelle Hilfsmittel und ihre Verwendung in der Praxis. Spezielle Fachliteratur.
-- 18. Seminar für Fachfragen
+- 18. SEMINAR FÜR FACHFRAGEN
 Bildungs- und Lehraufgabe:
 Wissen um spezielle Themen des Gespannfahrens.
 Lehrstoff:
-- 1. Semester (0,5 Wochenstunden) Wettkampfkonditionierung.
-- 2. Semester (1 Wochenstunde)
-Typische Verletzungen, ihre Vermeidung und Behandlung, Betreuung vor, während und nach dem Wettkampf.
-- 19. Praktische Übungen
+- 1. Semester
+Wettkampfkonditionierung.
+- 2. Semester
+Typische Verletzungen, ihre Vermeidung und Behandlung; Betreuung vor, während und nach dem Wettkampf.
+19. PRAKTISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
-Vorstellen eines Ein-, Zweispänners, Viererzuges im Straßenverkehr, im Gelände. Dressur- und Hindernisfahren. Ausbildung an der Doppellonge.
+Vorstellen eines Ein-, Zweispänners im Straßenverkehr, im Gelände. Dressur- und Hindernisfahren. Ausbildung an der Longe und Doppellonge.
 Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Fahren eines Ein- und Zweispänners im Straßenverkehr, in der Dressur und zwischen Hindernissen. Arbeit an der Doppellonge mit einem ausgebildeten Pferd.
-- 2. Semester (9 Wochenstunden)
-Fahren eines Zweispänners in Dressurklasse A bis M, Fahren eines Viererzuges im Straßenverkehr, im Gelände, in der Dressur und zwischen Hindernissen. Arbeit an der Doppellonge (3 Stufen) mit einem ausgebildeten Fahrpferd und einer Remonte.
-- 20. Praktisch-methodische Übungen
+- 1. Semester
+Fahren eines Ein- und Zweispänners im Straßenverkehr, in der Dressur und zwischen Hindernissen; Arbeit an der Longe und Doppellonge mit einem ausgebildeten Pferd.
+- 2. Semester
+Fahren eines Zweispänners in Dressur Klasse L bis S; Fahren im Straßenverkehr, im Gelände, in der Dressur und zwischen Hindernissen; Arbeit an der Longe und Doppellonge mit einem ausgebildeten Fahrpferd und einer Remonte.
+- 20. PRAKTISCHE-METHODISCHE ÜBUNGEN
 Bildungs- und Lehraufgabe:
 Wissen um die Praxis des Übungsbetriebes.
 Lehrstoff:
-- 1. Semester (6 Wochenstunden)
+- 1. Semester
 Erteilen von Unterricht am Fahrlehrgerät und am Bock, am Ein- und Zweispänner in Dressur, im Straßenverkehr und im Gelände sowie zwischen Hindernissen.
-- 2. Semester (6 Wochenstunden)
-Unterrichtserteilung am Fahrlehrgerät und am Bock für Vierspänner sowie Unterrichtserteilung an der Doppellonge.
-- 21. Konditionsschulung
+- 2. Semester
+Unterrichtserteilung am Fahrlehrgerät (ein- zwei- und vierspännig) und am Bock in Dressur; Gelände inklusive Fahren von Marathonhindernissen; Hindernisfahren für Ein- und Zweispänner sowie Unterrichtserteilung bezüglich Doppellonge und die Vorbereitung von Turnieranfängern (Ein- und Zweispänner).
+- 21. KONDITIONSSCHULUNG
 Bildungs- und Lehraufgabe:
 Einführen in die diversen Formen der Zweckgymnastik des Konditionstrainings.
 Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Schaffen der konditionellen Voraussetzungen zum Ausüben des Fahrsports. Verbessern der Kondition durch Betriebs- und Organisationsformen, Anlegen eines Übungsschatzes.
-- 22. Exkursionen
-Bildungs- und Lehraufgabe:
-Erweitern des Fachwissens.
-Lehrstoff:
-- 1. und 2. Semester (nach Vereinbarung)
-Lehrausgänge in einschlägige Industriebetriebe, Zuchtinstitutionen, Reitschulen mit Fahrbetrieb.
+- 2. Semester
+Schaffen der konditionellen Voraussetzungen zum Ausüben des Fahrsports; Verbessern der Kondition durch Betriebs- und Organisationsformen; Anlegen eines Übungsschatzes.
 
 ## Anl. 3/16
 <!-- {"label":"Anl. 3/16","id":"NOR12124278","since":"1992-09-01"} -->
@@ -10439,6 +9124,800 @@ im Lehrbereich Schwungformen
 Schüler zum Schwingen mit zusätzlichen Drehbewegungen und stärkerer Innenlage geführt werden.
 im Lehrbereich Stangenfahren und Boardercross
 Schüler das Fahren auf die Stangenabstände abstimmen lernen sowie das Fahren über Wellen, durch Buckeln oder durch Steilkurven erlernen.
+
+## Anl. 3/22
+<!-- {"label":"Anl. 3/22","id":"NOR40054488","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+
+Anlage C.22
+INSTRUKTORAUSBILDUNG FÜR TENNIS
+I. ALLGEMEINES BILDUNGSZIEL
+Der Lehrgang zur Ausbildung von Instruktoren für Tennis hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern das Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors für Tennis vertraut zu machen.
+Instruktor für Tennis im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb und Unterricht im Tennis mit leistungs- und breitensportlicher Zielsetzung vorzubereiten und zu leiten.
+II. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände. Die Aufteilung der Stunden erfolgt durch den
+Schulleiter.)
+__________________________________________________________
+Stunden
+__________________________________________________________
+A. Pflichtgegenstände
+I. Theorie
+1. Religion ............................... 5
+2. Deutsch ................................ 2,5
+3. Politische Bildung und
+Organisationslehre ..................... 2,5
+4. Betriebskunde und Kaufmännisches
+Rechnen ................................ 2,5
+5. Geschichte der Leibesübungen (des
+Sports) ................................ 2,5
+6. Sportbiologie (Funktionelle Anatomie,
+Physiologie und Gesundheitserziehung) .. 12,5
+7. Erste Hilfe ............................ 5
+8. Sportpsychologie und Lebenskunde ....... 5
+9. Pädagogik, Didaktik und Methodik ....... 5
+10. Spezielle Pädagogik, Methodik und
+Didaktik ............................... 15
+11. Allgemeine Bewegungslehre und
+Biomechanik ............................ 5
+12. Spezielle Bewegungslehre und Biomechanik 10
+13. Allgemeine Trainingslehre .............. 10
+14. Spezielle Trainingslehre ............... 7,5
+15. Audiovisuelle Hilfsmittel und
+Fachliteratur .......................... 2,5
+16. Seminar für Fachfragen ................. 5
+17. Übungsstätten und Gerätekunde .......... 2,5
+18. Wettkampfbestimmungen und Regelkunde ... 2,5
+__________________________________________________________
+105
+II. Praxis
+19. Allgemeine praktische Übungen .......... 7,5
+20. Allgemeine praktisch-methodische Übungen 7,5
+21. Spezielle praktische Übungen ........... 10
+22. Spezielle praktisch-methodische Übungen 35
+__________________________________________________________
+57,5
+__________________________________________________________
+Summe: 162,5
+__________________________________________________________
+III. Pflichtpraktikum
+Nachweis einer 20-stündigen Praxiszeit zwischen Eintritt in die Ausbildung und kommissioneller Abschlussprüfung.
+III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+Der Bildungsgang wird in einem Semester durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Instruktors Tennis Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Fächern sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+- a) Katholischer Religionsunterricht
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+- b) Evangelischer Religionsunterricht
+Bildungs- und Lehraufgabe:
+Siehe Anlage A. 1 Abschnitt IV.
+Lehrstoff:
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+AUFTEILUNG DES LEHRSTOFFES
+2. DEUTSCH
+Bildungs- und Lehraufgabe:
+Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse; Einführung in die Sportterminologie.
+Lehrstoff:
+Sprecherziehung und Referate zu sportrelevanten Themen; Bewegungsbeschreibungen; Schreibung der wichtigsten Fremdwörter, die im Sport häufig Verwendung finden; Berichte über spezielle Themen des Tennissports.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
+Bildungs- und Lehraufgabe:
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zur politischen Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sportes.
+Lehrstoff:
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Tennissports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 4. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
+Bildungs- und Lehraufgabe:
+Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und sportlichen Betrieb erforderlich sind.
+Lehrstoff:
+Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens.
+- 5. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+Bildungs- und Lehraufgabe:
+Vermittlung der historischen und gesellschaftlichen Grundlagen des Tennissports.
+Lehrstoff:
+Überblick über die Entwicklung des Sports vom Ursprung bis in die heutige Zeit unter besonderer Berücksichtigung Österreichs; einzelne Schwerpunkte und die hiefür verantwortlichen Hintergründe; die Olympischen Spiele in der Antike und Neuzeit.
+- 6. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
+Bildungs- und Lehraufgabe:
+Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training nach den biologischen Grundsätzen richtig gestalten zu können. Wissen um die Eigengesetzlichkeit des organischen Lebens und Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Tennislehrberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene. Verstehen der Problematik des Dopings.
+Lehrstoff:
+Aufbau und Funktion der Zelle; Gewebelehre; Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Niere und Harnwege (Anatomie, Physiologie); Hormonsystem; Doping (Bestimmungen, Arten, Auswirkungen).
+7. ERSTE HILFE
+Bildungs- und Lehraufgabe:
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
+Lehrstoff:
+Erkennen von Sportverletzungen und lebensbedrohlichen Zuständen (Unterkühlung, Schock, Hitzschlag, Sonnen stich usw.) sowie die richtige Versorgung mit besonderer Berücksichtigung der Herzmassageund Atemspende; praktische Durchführung von Maßnahmen in der Ersten Hilfe; Verbandslehre.
+- 8. SPORTPSYCHOLOGIE UND LEBENSKUNDE
+Bildungs- und Lehraufgabe:
+Einführung in die psychologischen Grundbegriffe aus dem Bereich der Verhaltens-, Lern- und Entwicklungspsychologie. Übertragung auf das Gebiet des sportlichen Trainings und der einzelnen Trainingsphasen. Wissen um eine sinnvolle Lebensgestaltung.
+Lehrstoff:
+Motivation und Einstellung; Lernen; Gruppendynamik und Führungsverhalten; Wettkampfbetreuung.
+- 9. PÄDAGOGIK, DIDAKTIK UND METHODIK
+Bildungs- und Lehraufgabe:
+Verstehen der Grundsätze der Didaktik und Methodik des Sports sowie Wissen um die Erkenntnisse zur kritischen Wertbestimmung des Sports und einer sinnvollen und zielführenden Trainingsgestaltung.
+Lehrstoff:
+Grundbegriffe der Pädagogik, Didaktik und Methodik mit Hinweisen auf die Sparte; Ziele der Erziehung; methodische Hilfsmittel; Gliederung einer Trainingseinheit.
+- 10. SPEZIELLE PÄDAGOGIK, METHODIK UND DIDAKTIK
+Bildungs- und Lehraufgabe:
+Vermittlung der Grundsätze der österreichischen Lehrmethode.
+Lehrstoff:
+Grundsätze und Erziehungsziele des österreichischen Tennisunterrichts; der strukturidente Lernprozess; die Lernstufen der Leistungsentwicklung; Aufstellungs- und Betriebsformen im Gruppenunterricht; Langzeit- und Intensivunterricht; Inhalte und Organisation von Intensivkursen; Gliederung einer Übungseinheit; Gliederung von Stundenschwerpunkten; Unterrichtshilfen; Tennis im Nachwuchsbereich; Tennis im Erwachsenenalter.
+- 11. ALLGEMEINE BEWEGUNGSLEHRE UND BIOMECHANIK
+Bildungs- und Lehraufgabe:
+Verstehen von allgemeinen Bewegungsabläufen sowie ihre kritische Beurteilung. Wissen um die spartenspezifischen Bewegungen und um Möglichkeiten ihrer Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken im Tennissport.
+Lehrstoff:
+Allgemeine Gesetze und Prinzipien der Sportmotorik; sportmotorische Grundeigenschaften und komplexe sportmotorische Eigenschaften sowie deren Beurteilung aus der Sicht der Bewegungslehre; Bewegungseigenschaften.
+- 12. SPEZIELLE BEWEGUNGSLEHRE UND BIOMECHANIK
+Bildungs- und Lehraufgabe:
+Vermittlung der Bewegungslehre der Grund- und Spezialschläge.
+Lehrstoff:
+Biomechanische Grundsätze (Bewegungsansatz, Bewegungsübertragung, Phasenstruktur, Vorspannung usw.); Formen der Beinarbeit beim Laufen und Schlagen; Bewegungsbeschreibung der räumlichzeitlichen, energetisch dynamischen Bewegungsstruktur der geraden und geschnittenen Schläge; alles über den Drall (physikalische Erklärungen); Flugbahnen und Schlagwinkel (physikalische Erklärung);
+Bewegungsbeschreibungen des räumlichen und zeitlichen dynamischen Ablaufes der geschnittenen Schläge; Einführung in die Schlaganalyse;
+Einführung in die Fehlerkorrektur im technischen Lernprozess.
+- 13. ALLGEMEINE TRAININGSLEHRE
+Bildungs- und Lehraufgabe:
+Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes Training vorzubereiten und durchzuführen.
+Lehrstoff:
+Begriffsbestimmungen; Faktoren der sportlichen Leistungsfähigkeit; Setzen von Trainingsreizen - Belastungsmerkmale; Anpassungsvermögen -
+Überkompensation; Trainingsbelastungsmethoden - Übertraining, Überforderung; Trainingsgrundsätze; allgemeine und spezielle Trainingsmittel.
+- 14. SPEZIELLE TRAININGSLEHRE
+Bildungs- und Lehraufgabe:
+Vermittlung des Grund- und Spezialwissens über Trainings- und Wettkampfplanung. Trainingsinhalte der Trainingsabschnitte und Trainingsmethoden.
+Lehrstoff:
+Inhalte der einzelnen konditionellen Trainingsbereiche in den verschiedenen Entwicklungsabschnitten (Nachwuchsbereich); Einführung ins Drilltraining; Einführung ins Modelltraining; der langfristige und systematische Aufbau des Schlagtrainings; taktisches Grundwissen; der Einstieg ins psychische Training; Einführung in die Trainings- und Wettkampfplanung.
+- 15. AUDIOVISUELLE HILFSMITTEL UND FACHLITERATUR
+Bildungs- und Lehraufgabe:
+Wissen um einen sinnvollen Gebrauch audiovisueller Hilfsmittel und Werten der entsprechenden Fachliteratur.
+Lehrstoff:
+Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.) und der einschlägigen Fachliteratur, wobei auch ausländische Literatur heranzuziehen ist.
+16. SEMINAR FÜR FACHFRAGEN
+Bildungs- und Lehraufgabe:
+Verarbeitung von spartenspezifischen Themen als Vorbereitung auf die Unterrichtstätigkeit.
+Lehrstoff:
+Spartenspezifische Schwerpunkte und Themen.
+- 17. ÜBUNGSSTÄTTEN UND GERÄTEKUNDE
+Bildungs- und Lehraufgabe:
+Vermittlung des Grundwissens über Platzbau, Platzpflege, Beläge und Ausrüstung.
+Lehrstoff:
+Der Sandplatz (Bau und Pflege); Schläger; Bälle; Bespannung; Ausrüstung.
+- 18. WETTKAMPFBESTIMMUNGEN UND REGELKUNDE
+Bildungs- und Lehraufgabe:
+Vermittlung der aktuellen Regelkunde und Wettspielordnung.
+Lehrstoff:
+Tennisregeln und Wettspielordnung.
+- 19. ALLGEMEINE PRAKTISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Wissen um Inhalte und Organisation einer allgemeinen körperlichen Vorbereitung für Tennis und dessen praktische Anwendung.
+Lehrstoff:
+Übungen zur Verbesserung der motorischen Eigenschaften bzw. der koordinativen Fähigkeiten.
+- 20. ALLGEMEINE PRAKTISCH-METHODISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Einführung in die diversen Formen der allgemeinen und speziellen Konditionsschulung.
+Lehrstoff:
+Ausgewählte Unterrichtsverfahren in den sportlichen Grundtätigkeiten; Betriebs- und Organisationsformen im konditionellen sportlichen Training.
+- 21. SPEZIELLE PRAKTISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Verbesserung der Demonstrationsfähigkeit und Schlagsicherheit (Tests).
+Lehrstoff:
+Tennisspezifische Tests (Vorhand und Rückhand Drive, Aufschlag, Vorhand und Rückhand Volley, Vorhand Topspin, Rückhand Slice); Fähigkeit, alle geraden Schläge zu demonstrieren.
+- 22. SPEZIELLE PRAKTISCH–METHODISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Vermittlung des praktisch-methodischen Grund- und Spezialwissens im Anfänger- und Fortgeschrittenentraining.
+Lehrstoff:
+Anfänger und Fortgeschrittenentraining: Tennisspezifische Aufwärmprogramme; das Einschlagen; koordinative Übungen mit und ohne Ball; Aufstellungs- und Betriebsformen im Gruppenunterricht;
+Methodik der geraden Schläge; Methodik der geschnittenen Schläge;
+Funktionsanalysen (Tests); Stundenschwerpunkte der Stabilisierungsphase im Anfänger- und Fortgeschrittenenunterricht; Tennis im Nachwuchsbereich; Tennis im Erwachsenenalter.
+
+## Anl. 3/23
+<!-- {"label":"Anl. 3/23","id":"NOR40054489","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+
+Anlage C.23
+INSTRUKTORAUSBILDUNG FÜR SPORTKLETTERN/BREITENSPORT
+I. ALLGEMEINES BILDUNGSZIEL
+Der Lehrgang zur Ausbildung von Instruktoren Sportklettern/Breitensport hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors vertraut zu machen. Instruktor im Sinne der Verordnung ist eine nach folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, freudvolles, spielerisches und sicheres Klettertraining mit Anfängern aller Altersstufen sowie Nachwuchssportlern als Grundausbildung für eine spätere Wettkampfteilnahme vorzubereiten und durchzuführen. Auf die sicherheitstechnischen Besonderheiten des Kletterns an natürlichen und künstlichen Wänden ist in der Ausbildung einzugehen.
+II. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände. Die Aufteilung der Stunden erfolgt durch den
+Schulleiter.)
+__________________________________________________________
+Stunden
+__________________________________________________________
+A. Pflichtgegenstände
+I. Theorie
+1. Religion ............................... 5,0
+2. Deutsch ................................ 2,5
+3. Politische Bildung und
+Organisationslehre ..................... 2,5
+4. Betriebskunde und Kaufmännisches
+Rechnen ................................ 2,5
+5. Geschichte der Leibesübungen (des
+Sports) ................................ 2,5
+6. Sportbiologie (Funktionelle Anatomie,
+Physiologie und Gesundheitserziehung) .. 15,0
+7. Erste Hilfe ............................ 7,5
+8. Sportpsychologie und Lebenskunde ....... 7,5
+9. Pädagogik, Didaktik und Methodik ....... 10,0
+10. Bewegungslehre und Biomechanik ......... 10,0
+11. Trainingslehre ......................... 20,0
+12. Audiovisuelle Hilfsmittel und
+Fachliteratur .......................... 2,5
+13. Seminar für Fachfragen ................. 5,0
+14. Gerätekunde und Wettkampfbestimmungen .. 2,5
+__________________________________________________________
+95,0
+II. Praxis
+15. Praktische Übungen ..................... 25,0
+16. Praktisch-methodische Übungen .......... 30,0
+__________________________________________________________
+55,0
+__________________________________________________________
+Summe: 150,0
+__________________________________________________________
+III. Pflichtpraktikum
+Außerhalb des Unterrichtes im Ausmaß von 20 Stunden.
+B. Freigegenstände
+Aktuelle Fachgebiete im Ausmaß von 20 Stunden.
+III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+Der Bildungsgang wird in einem Semester durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Instruktors Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+- a) Katholischer Religionsunterricht
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+- b) Evangelischer Religionsunterricht
+Bildungs- und Lehraufgabe:
+Siehe Anlage A. 1 Abschnitt IV.
+Lehrstoff:
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+AUFTEILUNG DES LEHRSTOFFES
+2. DEUTSCH
+Bildungs- und Lehraufgabe:
+Verbesserung des mündlichen und schriftlichen Ausdruckes.
+Lehrstoff:
+Einführung in die Fachterminologie; Protokollführung; Führung von Diskussionen und Referaten; Schriftverkehr mit Behörden, Bewegungsbeschreibung von Techniken im Sportklettern; Verbalisieren von Bewegungstechniken.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
+Bildungs- und Lehraufgabe:
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zur politischen Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
+Lehrstoff:
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Klettersports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 4. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
+Bildungs- und Lehraufgabe:
+Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge. Die rechtliche Stellung eines Instruktors für Sportklettern.
+Lehrstoff:
+Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV); Haftungsfragen im Sport (Freigelände und Kletterhalle); Unfallanalysen; Aufsichtspflicht.
+- 5. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+Bildungs- und Lehraufgabe:
+Vermittlung wichtiger historischer und gesellschaftlicher Grundlagen des Sports.
+Lehrstoff:
+Entwicklung des Sports mit besonderer Berücksichtigung der Sportart Sportklettern; die Olympischen Spiele in der Antike und Neuzeit.
+- 6. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
+Bildungs- und Lehraufgabe:
+Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Instruktors im Breiten- und Gesundheitssport. Genaue Kenntnis des menschlichen Körpers und seiner Funktionen als Grundlage zur Erkennung und Vermeidung von Störungen am Bewegungsapparat. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit und Wissen um grundsätzliche Fragen der Sporthygiene.
+Lehrstoff:
+Aufbau des Skelettes und des Stütz- und Bewegungsapparates; Verletzungsprophylaxe; besondere Belastungsprobleme in der Sportart Sportklettern; Muskulatur und Muskelstoffwechsel; Herz und Kreislauf; Ernährung und Verdauung; Nervensystem; Schäden am Bewegungsapparat.
+7. ERSTE HILFE
+Bildungs- und Lehraufgabe:
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
+Lehrstoff:
+Sportarttypische Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich, Schädel-Hirn-Trauma, Wirbelsäulenverletzungen, usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport von Verletzten; behelfsmäßige Verbände; Inhalt eines Verbandspaketes.
+- 8. SPORTPSYCHOLOGIE UND LEBENSKUNDE
+Bildungs- und Lehraufgabe:
+Wissen um eine adäquate psychologische Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
+Lehrstoff:
+Einführung in die angewandte Sportpsychologie; lernpsychologische Grundlagen des Trainings; Motivation (Interaktion/Transaktion – Instruktor/Sportler); Angst – Angstkontrolle; Atmungsschulung – Atmungsspiele; Wettkampfbetreuung.
+- 9. PÄDAGOGIK, DIDAKTIK UND METHODIK
+Bildungs- und Lehraufgabe:
+Wissen um richtige Maßnahmen zur Führung und Ausbildung von Erwachsenen und Jugendlichen.
+Lehrstoff:
+Grundbegriffe der Pädagogik, Didaktik und Methodik mit Hinweisen auf die spezielle Sparte Sportklettern; Erziehungsziele; der Instruktor als Erzieher; Aufbau und Gliederung akzentuierter Trainingseinheiten; die Arbeit mit Kletteranfängern - organisatorische und lernmethodische Probleme; methodische Hilfsmittel; methodische Übungsreihen; Ganzheitsmethode - Teilmethode; Organisationsformen (Betriebsweisen, Betriebsformen); Stundenmodelle; Planung von Kletterwochen; Erstellen eines Rahmenplanes.
+- 10. BEWEGUNGSLEHRE UND BIOMECHANIK
+Bildungs- und Lehraufgabe:
+Wissen um die Grundlagen der Bewegungslehre mit Berücksichtigung kletterspezifischer Bewegungsabläufe.
+Lehrstoff:
+Definitionen; Aufgaben der Bewegungslehre; motorisches Lernen als zentrales Problem im Anfänger- und Grundlagentraining;
+sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit etc.);
+Bewegungsmerkmale; Verbesserung der Bewegungsbeobachtung durch verschiedene Verfahren (zB Videoanalyse und -auswertung);
+Bewegungssteuerung - Koordination; die motorische Entwicklung.
+11. TRAININGSLEHRE
+Bildungs- und Lehraufgabe:
+Verstehen und Erkennen der sportartspezifischen Merkmale der Sportart Sportklettern. Entwicklung der Fähigkeit, zielgerichtetes Training sowohl für Jugendliche als auch für Erwachsene im Breitensport planen und ausführen zu können.
+Lehrstoff:
+Faktoren der sportlichen Leistungsfähigkeit; biologische Grundlagen und Prinzipien der Entwicklung der sportlichen Leistungsfähigkeit; besondere Probleme und Trainingsmethoden im Kindertraining und im breitensportlich orientierten Klettertraining;
+Leistungsdiagnostik und ihre Bedeutung für die Trainingssteuerung;
+Trainingsarten (Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination, Technik, Taktik usw.); regenerative Maßnahmen; die langfristige Entwicklung der sportlichen Leistungsfähigkeit.
+- 12. AUDIOVISUELLE HILFSMITTEL UND FACHLITERATUR
+Bildungs- und Lehraufgabe:
+Wissen um den Gebrauch audiovisueller Hilfsmittel und einschlägiger Fachliteratur.
+Lehrstoff:
+Audiovisuelle Hilfsmittel und ihre Verwendung in der Praxis; spartenspezifische Fachliteratur.
+- 13. SEMINAR FÜR FACHFRAGEN
+Bildungs- und Lehraufgabe:
+Verarbeitung von spartenspezifischen Themen als Vorbereitung auf die Unterrichtstätigkeit.
+Lehrstoff:
+Spartenspezifische Schwerpunkte und Themen; Sicherheitsstandards im Sportklettern; Sportklettern und Umwelt.
+- 14. GERÄTEKUNDE UND WETTKAMPFBESTIMMUNGEN
+Bildungs- und Lehraufgabe:
+Wissen um die Gestaltung der Sportstätten sowie die Verwendung und Pflege der Geräte im Sportklettern.
+Lehrstoff:
+Ausstattung und Einrichtung von Kletterwänden; Material- und Gerätekunde (Gurte, Seile, Schlingen, Haken, Schuhe, Sicherungsgeräte, Griffe usw.); Organisation von Wettkämpfen (regional - schulisch).
+15. PRAKTISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Verbessern des Eigenkönnens. Klettern im Schwierigkeitsgrad 7 (6b) Rotpunkt ist als praktisches Eigenkönnen während des Ausbildungsganges zu erbringen. Vermittlung der behelfsmäßigen Bergrettungstechniken.
+Lehrstoff:
+Vielseitige und alternative Trainings- und Übungsformen;
+Übungsformen zur Erwärmung am Beginn einer Trainingseinheit;
+allgemein kräftigende Übungen (Funktionsgymnastik, Hypertrophietraining); Übungsformen zur Verbesserung der Beweglichkeit; Training der Grundlagenausdauer;
+Schnelligkeitstraining; Spielformen zur Verbesserung konditioneller und koordinativer Fähigkeiten; Übungsformen zur Verbesserung der verschiedenen koordinativen Fähigkeiten (Gleichgewichtstraining, einfache Formen des Jonglierens, Training an Turngeräten usw.).
+Seil- und Sicherungstechnik (Spiele, Staffeln, Kletterabzeichen);
+improvisierte Bergrettungstechniken (Seilrolle, Prusik, Flaschenzug); alternative Kletterprogramme in der Turnhalle;
+elementare Klettertechniken auf mittlerem Niveau (Einführung in alle Klettertechniken - Treten, Greifen, Fortbewegen, Spreizen, Stemmen, Piazen, Manteln, Foot hook, Eindrehen, Steigen); methodische Übungsreihen und Trainingsmöglichkeiten an Balken, Boulderwand, Kletterwand; Spiele an der Kletterwand; Bewegungsanalyse - Phasenstruktur; Klettern an natürlichen Wänden (Geländewahl, kindgerechtes Absichern von Routen, Übungsreihen - speziell für natürliche Wände).
+- 16. PRAKTISCH-METHODISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Wissen um einen auf den neuesten Erkenntnissen aufbauenden Übungsbetrieb; Organisation, Planung und Durchführung von sicheren und freudvollen Programmen.
+Lehrstoff:
+Lehrmethoden; Trainingsmethoden des Grundlagenabschnitts;
+Einführung in den Routenbau; Organisation von Kletterwänden (Schwierigkeiten, Farbmarkierungen, Übersicht, Hakenabstände usw.);
+Sicherungs- und Sturztraining in Verbindung mit psychologischen Themen; selbständiges Organisieren und Leiten eines Übungsbetriebes sowohl im Bereich allgemein entwickelnder Übungen als auch im speziellen Bereich des Sportkletterns; Ausarbeiten von speziellen, zielorientierten Stundenmodellen; Lehrproben - praktische Erfahrung mit Trainingsgruppen (Kinder bzw. Anfängergruppen).
+Pflichtpraktikum
+Bildungs- und Lehraufgabe:
+Festigung des spartenspezifischen Eigenkönnens.
+Lehrstoff:
+Übungen zur Verbesserung des Eigenkönnens in der Sportart Sportklettern.
+
+## Anl. 3/24
+<!-- {"label":"Anl. 3/24","id":"NOR40054490","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+
+Anlage C.24
+INSTRUKTORAUSBILDUNG FÜR SPORTKLETTERN/LEISTUNGSSPORT
+I. ALLGEMEINES BILDUNGSZIEL
+Der Lehrgang zur Ausbildung von Instruktoren für Sportklettern/Leistungssport hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors für Sportklettern/Leistungssport vertraut zu machen. Instruktor für Sportklettern/Leistungssport im Sinne der Verordnung ist eine nach folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, Nachwuchskletterer auf eine Wettkampfteilnahme vorzubereiten und bei den Wettkämpfen zu betreuen. Dabei ist besonders auf die Sicherheitsaspekte in der Sportart Sportklettern und die besonderen organisatorischen Fragen des Übungsbereiches einzugehen.
+II. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände. Die Aufteilung der Stunden erfolgt durch den
+Schulleiter.)
+__________________________________________________________
+Stunden
+__________________________________________________________
+A. Pflichtgegenstände
+I. Theorie
+1. Religion ............................... 5,0
+2. Deutsch ................................ 2,5
+3. Politische Bildung und
+Organisationslehre ..................... 2,5
+4. Betriebskunde und Kaufmännisches
+Rechnen ................................ 2,5
+5. Geschichte der Leibesübungen (des
+Sports) ................................ 2,5
+6. Sportbiologie (Funktionelle Anatomie,
+Physiologie und Gesundheitserziehung) .. 15,0
+7. Erste Hilfe ............................ 7,5
+8. Sportpsychologie und Lebenskunde ....... 12,5
+9. Pädagogik, Didaktik und Methodik ....... 15,0
+10. Bewegungslehre und Biomechanik ......... 15,0
+11. Trainingslehre ......................... 35,0
+12. Audiovisuelle Hilfsmittel und
+Fachliteratur .......................... 5,0
+13. Seminar für Fachfragen ................. 10,0
+14. Gerätekunde und Wettkampfbestimmungen .. 7,5
+__________________________________________________________
+137,5
+II. Praxis
+15. Praktische Übungen ..................... 40,0
+16. Praktisch-methodische Übungen .......... 50,0
+__________________________________________________________
+90,0
+__________________________________________________________
+Summe: 227,5
+__________________________________________________________
+III. Pflichtpraktikum
+Außerhalb des Unterrichtes im Ausmaß von 20 Stunden.
+B. Freigegenstände
+Aktuelle Fachgebiete im Ausmaß von 20 Stunden.
+III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+Der Bildungsgang wird in einem Semester durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Instruktors Bedacht zu
+nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+- a) Katholischer Religionsunterricht
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+- b) Evangelischer Religionsunterricht
+Bildungs- und Lehraufgabe:
+Siehe Anlage A. 1 Abschnitt IV.
+Lehrstoff:
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+AUFTEILUNG DES LEHRSTOFFES
+2. DEUTSCH
+Bildungs- und Lehraufgabe:
+Verbesserung des mündlichen und schriftlichen Ausdruckes.
+Lehrstoff:
+Einführung in die Fachterminologie; Protokollführung; Führung von Diskussionen und Referaten; Schriftverkehr mit Behörden; Bewegungsbeschreibung von Techniken im Sportklettern; Verbalisieren von Bewegungstechniken.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
+Bildungs- und Lehraufgabe:
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zur politischen Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
+Lehrstoff:
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Klettersports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 4. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
+Bildungs- und Lehraufgabe:
+Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge. Die rechtliche Stellung eines Instruktors für Sportklettern.
+Lehrstoff:
+Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV); Haftungsfragen im Sport (Freigelände und Kletterhalle); Unfallanalysen; Aufsichtspflicht.
+- 5. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+Bildungs- und Lehraufgabe:
+Vermittlung wichtiger historischer und gesellschaftlicher Grundlagen des Sports.
+Lehrstoff:
+Entwicklung des Sports mit besonderer Berücksichtigung der Sportart Sportklettern; die Olympischen Spiele in der Antike und Neuzeit.
+- 6. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
+Bildungs- und Lehraufgabe:
+Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Instruktors im Breiten- und Gesundheitssport. Genaue Kenntnis des menschlichen Körpers und seiner Funktionen als Grundlage zur Erkennung und Vermeidung von Störungen am Bewegungsapparat. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit. Wissen um grundsätzliche Fragen der Sporthygiene.
+Lehrstoff:
+Aufbau des Skelettes und des Stütz- und Bewegungsapparates; Verletzungsprophylaxe; besondere Belastungsprobleme in der Sportart Sportklettern; Muskulatur und Muskelstoffwechsel; Herz und Kreislauf; Ernährung und Verdauung; Nervensystem; Schäden am Bewegungsapparat.
+7. ERSTE HILFE
+Bildungs- und Lehraufgabe:
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
+Lehrstoff:
+Sportarttypische Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich, Schädel-Hirn-Trauma, Wirbelsäulenverletzungen, usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport von Verletzten; behelfsmäßige Verbände; Inhalt eines Verbandspaketes.
+- 8. SPORTPSYCHOLOGIE UND LEBENSKUNDE
+Bildungs- und Lehraufgabe:
+Wissen um eine adäquate psychologische Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung. Vermittlung von Kenntnissen und Methoden zur optimalen Trainings- und Wettkampfbetreuung von Spitzensportlern.
+Lehrstoff:
+Einführung in die angewandte Sportpsychologie; lernpsychologische Grundlagen des Trainings; Motivation (Interaktion/Transaktion – Instruktor/Sportler); Angst – Angstkontrolle; Atmungsschulung – Atmungsspiele; psychologische Trainingsmethoden;
+Wettkampfpsychologie; mentales Training; Coaching; Entspannungs- und Aktivierungsmethoden.
+- 9. PÄDAGOGIK, DIDAKTIK UND METHODIK
+Bildungs- und Lehraufgabe:
+Wissen um richtige Maßnahmen zur Führung und Ausbildung von Erwachsenen und Jugendlichen. Wissen um die Belastbarkeit von Kindern und Jugendlichen.
+Lehrstoff:
+Grundbegriffe der Pädagogik, Didaktik und Methodik mit Hinweisen auf die spezielle Sparte Sportklettern; Erziehungsziele; Aufbau und Gliederung akzentuierter Trainingseinheiten; methodische Hilfsmittel; methodische Übungsreihen; Ganzheitsmethode - Teilmethode; Organisationsformen (Betriebsweisen, Betriebsformen);
+Stundenmodelle; Planung von Kletterwochen; spezielle pädagogische Probleme der Wettkampfvorbereitung und -teilnahme; Anthropologie;
+entwicklungsgemäße Spezialisierung; Entwicklungsstufen.
+- 10. BEWEGUNGSLEHRE UND BIOMECHANIK
+Bildungs- und Lehraufgabe:
+Wissen um die Grundlagen der Bewegungslehre mit Berücksichtigung kletterspezifischer Bewegungsabläufe. Wissen um die sportartspezifischen Techniken und Grundlagen der biomechanischen Bewegungsanalyse.
+Lehrstoff:
+Definitionen; Aufgaben der Bewegungslehre; motorisches Lernen als zentrales Problem; sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit etc.); Bewegungsmerkmale; Verbesserung der Bewegungsbeobachtung durch verschiedene Verfahren (z.B. Videoanalyse und -auswertung); Bewegungssteuerung - Koordination; Techniktraining; Fehleranalyse und -korrektur; Technikanalysen und ausgewählte biomechanische Messverfahren.
+11. TRAININGSLEHRE
+Bildungs- und Lehraufgabe:
+Verstehen und Erkennen der sportartspezifischen Merkmale der Sportart Sportklettern. Entwicklung der Fähigkeit, ein zielgerichtetes Training sowohl für Jugendliche als auch für Erwachsene planen und ausführen zu können. Verstehen der wichtigsten trainingsmethodischen Maßnahmen in den einzelnen Disziplinen der Sportart Sportklettern unter besonderer Berücksichtigung des zeitlichen Aspektes.
+Lehrstoff:
+Faktoren der sportlichen Leistungsfähigkeit; biologische Grundlagen und Prinzipien der Entwicklung der sportlichen Leistungsfähigkeit; besondere Probleme und Trainingsmethoden im Kindertraining; Leistungsdiagnostik und ihre Bedeutung für die Trainingssteuerung; Trainingsarten (Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination, Technik, Taktik usw.); regenerative Maßnahmen; die langfristige Entwicklung der sportlichen Leistungsfähigkeit; spezielle physiologische Grundlagen der Leistungsentwicklung; Muskelphysiologie; Verletzungsprophylaxe;
+spezielle Trainingsmethoden in den Disziplinen Bouldern, Projektklettern, on sight, Balkentraining, Systemtraining; spezielle konditionelle und koordinative Vorbereitung; Taktiktraining;
+Trainingsplanung - zeitliche und organisatorische Aspekte.
+- 12. AUDIOVISUELLE HILFSMITTEL UND FACHLITERATUR
+Bildungs- und Lehraufgabe:
+Wissen um den Gebrauch und den Einsatz audiovisueller Hilfsmittel und einschlägiger Fachliteratur. Wissen um die Möglichkeiten des Einsatzes von audiovisuellen Hilfsmitteln als Unterstützung im Trainingsprozess.
+Lehrstoff:
+Audiovisuelle Hilfsmittel und ihre Verwendung in der Praxis;
+spartenspezifische Fachliteratur Sportklettern; Videoanalyse;
+EDV-unterstützte Trainingsauswertung und -dokumentation;
+Möglichkeiten der Information über neueste Trends in der Sporttheorie.
+- 13. SEMINAR FÜR FACHFRAGEN
+Bildungs- und Lehraufgabe:
+Verarbeitung von spartenspezifischen Themen als Vorbereitung auf die Unterrichtstätigkeit.
+Lehrstoff:
+Spartenspezifische Schwerpunkte und Themen; Sicherheitsstandards im Sportklettern; Sportklettern und Umwelt; Ernährung; Massage; Taping (Fingertape); Erarbeiten einer Seminararbeit mit selbstgewählter, spezieller Themenstellung.
+- 14. GERÄTEKUNDE UND WETTKAMPFBESTIMMUNGEN
+Bildungs- und Lehraufgabe:
+Wissen um die Gestaltung der Sportstätten sowie die Verwendung und Pflege der Geräte im Sportklettern. Kenntnisse der Wettkampfbestimmungen zur Vorbereitung der Nachwuchssportler und zur Organisation und Leitung einfacher Wettkämpfe.
+Lehrstoff:
+Ausstattung und Einrichtung von Kletterwänden; Material- und Gerätekunde (Gurte, Seile, Schlingen, Haken, Schuhe, Sicherungsgeräte, Griffe usw.); Wettkampfbestimmungen und Wettkampforganisation (regional - schulisch).
+15. PRAKTISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Verbesserung des Eigenkönnens, Erarbeiten spezieller trainingsmethodischer Maßnahmen zur Entwicklung der kletterspezifischen Leistungskomponenten und Vermittlung der behelfsmäßigen Bergrettungstechniken.
+Lehrstoff:
+Vielseitige und alternative Trainings- und Übungsformen;
+Übungsformen zur Erwärmung am Beginn einer Trainingseinheit;
+allgemein kräftigende Übungen (Funktionsgymnastik, Hypertrophietraining); Übungsformen zur Verbesserung der Beweglichkeit; Training der Grundlagenausdauer;
+Schnelligkeitstraining; Spielformen zur Verbesserung konditioneller und koordinativer Fähigkeiten; Übungsformen zur Verbesserung der verschiedenen koordinativen Fähigkeiten (Gleichgewichtstraining, einfache Formen des Jonglierens, Training an Turngeräten usw.).
+Seil- und Sicherungstechnik (Spiele, Staffeln, Kletterabzeichen);
+improvisierte Bergrettungstechniken (Seilrolle, Prusik, Flaschenzug); alternative Kletterprogramme in der Turnhalle;
+elementare Klettertechniken auf mittlerem Niveau (Einführung in alle Klettertechniken - Treten, Greifen, Fortbewegen, Spreizen, Stemmen, Piazen, Manteln, Foot hook, Eindrehen, Steigen); methodische Übungsreihen und Trainingsmöglichkeiten an Balken, Boulderwand, Kletterwand; Spiele an der Kletterwand; Bewegungsanalyse - Phasenstruktur; Klettern an natürlichen Wänden (Geländewahl, kindgerechtes Absichern von Routen, Übungsreihen - speziell für natürliche Wände).
+Trainingsmethoden und Übungsformen zur Verbesserung spezieller konditioneller und koordinativer Komponenten; Techniktraining; Berücksichtigung aller Wettkampfdisziplinen - on sight, afterwork, Boulder, Balken, Fels; Routenbau.
+- 16. PRAKTISCH-METHODISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Wissen um einen auf den neuesten Erkenntnissen aufbauenden Übungsbetrieb. Organisation, Planung und Durchführung von sicheren und freudvollen Programmen. Anwenden der Erkenntnisse der theoretischen Unterrichtsfächer in der Trainingspraxis und selbständiges Leiten von speziellen Trainingseinheiten.
+Lehrstoff:
+Lehrmethoden; Trainingsmethoden des Grundlagenabschnitts;
+Einführung in den Routenbau; Organisation von Kletterwänden (Schwierigkeiten, Farbmarkierungen, Übersicht, Hakenabstände usw.);
+Sicherungs- und Sturztraining in Verbindung mit psychologischen Themen; selbständiges Organisieren und Leiten eines Übungsbetriebes sowohl im Bereich allgemein entwickelnder Übungen als auch im speziellen Bereich des Sportkletterns; Ausarbeiten von speziellen, zielorientierten Stundenmodellen; Lehrproben - praktische Erfahrung mit Trainingsgruppen (Kinder bzw. Anfängergruppen); spezielle Trainingsmethoden und deren sicherheitstechnische Aspekte; Organisation von Trainingseinheiten im Sinne von wettkampfspezifischem Training.
+Pflichtpraktikum
+Bildungs- und Lehraufgabe:
+Festigung des spartenspezifischen Eigenkönnens.
+Lehrstoff:
+Übungen zur Verbesserung des Eigenkönnens in der Sportart Sportklettern.
+
+## Anl. 3/25
+<!-- {"label":"Anl. 3/25","id":"NOR40054491","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+
+Anlage C.25
+INSTRUKTORAUSBILDUNG MOUNTAINBIKE
+I. ALLGEMEINES BILDUNGSZIEL
+Der Lehrgang zur Ausbildung von Instruktoren hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors vertraut zu machen. Instruktor im Sinne der Verordnung ist eine nach folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und im Leistungssport vorzubereiten.
+II. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände. Die Aufteilung der Stunden erfolgt durch den
+Schulleiter.)
+__________________________________________________________
+Stunden
+__________________________________________________________
+A. Pflichtgegenstände
+I. Theorie
+1. Religion ............................... 5,0
+2. Deutsch ................................ 2,5
+3. Politische Bildung und
+Organisationslehre ..................... 2,5
+4. Betriebskunde und Kaufmännisches Rechnen 2,5
+5. Geschichte der Leibesübungen (des
+Sports) ................................ 2,5
+6. Sportbiologie (Funktionelle Anatomie,
+Physiologie und Gesundheitserziehung) .. 15,0
+7. Erste Hilfe ............................ 7,5
+8. Sportpsychologie und Lebenskunde ....... 7,5
+9. Pädagogik, Didaktik und Methodik ....... 10,0
+10. Bewegungslehre und Biomechanik ......... 10,0
+11. Trainingslehre ......................... 20,0
+12. Audiovisuelle Hilfsmittel und
+Fachliteratur .......................... 5,0
+13. Seminar für Fachfragen ................. 7,5
+14. Gerätekunde und Wettkampfbestimmungen .. 12,5
+15. Tourenplanung .......................... 5,0
+__________________________________________________________
+115,0
+II. Praxis
+16. Praktische Übungen ..................... 25,0
+17. Praktisch-methodische Übungen .......... 30,0
+__________________________________________________________
+55,0
+__________________________________________________________
+Summe: 170,0
+B. Pflichtpraktikum
+Außerhalb des Unterrichtes im Ausmaß von 20 Stunden.
+__________________________________________________________
+C. Freigegenstände
+Aktuelle Fachgebiete im Ausmaß von 20 Stunden.
+III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+Der Bildungsgang wird in einem Semester durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Instruktors Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+- a) Katholischer Religionsunterricht
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+- b) Evangelischer Religionsunterricht
+Bildungs- und Lehraufgabe:
+Siehe Anlage A. 1 Abschnitt IV.
+Lehrstoff:
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+AUFTEILUNG DES LEHRSTOFFES
+2. DEUTSCH
+Bildungs- und Lehraufgabe:
+Verbesserung des mündlichen und schriftlichen Ausdruckes.
+Lehrstoff:
+Einführung in die Fachterminologie; Protokollführung; Führung von Diskussionen und Referaten; Schriftverkehr mit Behörden.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
+Bildungs- und Lehraufgabe:
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zur politischen Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
+Lehrstoff:
+Verschiedene Staatsformen; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Mountainbikens und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+- 4. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
+Bildungs- und Lehraufgabe:
+Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge.
+Lehrstoff:
+Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
+- 5. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+Bildungs- und Lehraufgabe:
+Vermittlung der wichtigsten historischen und gesellschaftlichen Grundlagen des Sports.
+Lehrstoff:
+Entwicklung des Sports mit besonderer Berücksichtigung der Sparte; die Olympischen Spiele in der Antike und Neuzeit.
+- 6. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
+Bildungs- und Lehraufgabe:
+Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training nach den biologischen Grundsätzen richtig gestalten zu können. Wissen um die Eigengesetzlichkeit des organischen Lebens und Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit bei der Tätigkeit als Instruktor darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene und Verstehen der Problematik des Dopings.
+Lehrstoff:
+Aufbau und Funktion der Zelle; Gewebelehre; Aufbau des Skelettes und des Stütz- und Bewegungsapparates; Entstehung einer Bewegung;
+Muskel und Muskelstoffwechsel; Herz und Kreislauf; Ernährung und Verdauung; Nervensystem; physiologische Besonderheiten der Altersgruppen; Schäden am Bewegungsapparat; Muskelfunktionen; Tests;
+Leistungsdiagnostik; Hygiene im Sport; Doping: Bestimmungen, Arten, Auswirkungen.
+7. ERSTE HILFE
+Bildungs- und Lehraufgabe:
+Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
+Lehrstoff:
+Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport eines Verletzten; Verbandslehre.
+- 8. SPORTPSYCHOLOGIE UND LEBENSKUNDE
+Bildungs- und Lehraufgabe:
+Wissen um eine adäquate psychologische Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
+Lehrstoff:
+Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers bzw. des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit; Wettkampfbetreuung.
+- 9. PÄDAGOGIK, DIDAKTIK UND METHODIK
+Bildungs- und Lehraufgabe:
+Wissen um richtige Maßnahmen zur Führung und Ausbildung von Erwachsenen und Jugendlichen.
+Lehrstoff:
+Grundbegriffe der Pädagogik, Didaktik und Methodik mit Hinweisen auf die Sparte; Erziehungsziele; der Instruktor als Erzieher; Gliederung einer Trainingseinheit; Lehrmethoden; methodische Hilfsmittel.
+- 10. BEWEGUNGSLEHRE UND BIOMECHANIK
+Bildungs- und Lehraufgabe:
+Wissen um die Grundlagen der Bewegungslehre mit Berücksichtigung spartenspezifischer Bewegungsabläufe zum Verständnis der Sportmotorik.
+Lehrstoff:
+Sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit, Ästhetik usw.); sportmotorische Grundeigenschaften und sportmotorische Eigenschaften (Kraft, Schnelligkeit, Ausdauer usw.); Bewegungseigenschaften (Grob- und Feinkoordination usw.) und ihre Verbesserung; einfache Testverfahren; Einführung in die Biomechanik.
+11. TRAININGSLEHRE
+Bildungs- und Lehraufgabe:
+Verstehen und Erkennen der sportartspezifischen Merkmale einzelner Sportarten. Die Fähigkeit entwickeln, ein zielgerichtetes Training sowohl für Jugendliche als auch für Erwachsene im Breiten- und Leistungssport zu planen und ausführen zu können.
+Lehrstoff:
+Begriffsbestimmungen; Faktoren der sportlichen Leistungsfähigkeit;
+Entwicklung der sportlichen Leistungsfähigkeit im Nachwuchstraining –
+Belastungsfähigkeit von Kindern, Jugendlichen und Erwachsenen;
+kinder- und jugendadäquates Training; Eignungsdiagnostik – Tests;
+Belastungsmerkmale (bzw. Belastungskomponenten);
+Trainingsgrundsätze; Belastungsmethoden, -mittel (allgemein und speziell), - planung, -kontrolle; Übertraining – Überforderung – Überkompensation; Leistungsdiagnostik und ihre Bedeutung für die Trainingssteuerung; regenerative Maßnahmen.
+- 12. AUDIOVISUELLE HILFSMITTEL UND FACHLITERATUR
+Bildungs- und Lehraufgabe:
+Wissen um den Gebrauch audiovisueller Hilfsmittel und einschlägiger Fachliteratur.
+Lehrstoff:
+Audiovisuelle Hilfsmittel und ihre Verwendung in der Praxis; spartenspezifische Fachliteratur.
+- 13. SEMINAR FÜR FACHFRAGEN
+Bildungs- und Lehraufgabe:
+Verarbeitung von spartenspezifischen Themen als Vorbereitung auf die Unterrichtstätigkeit.
+Lehrstoff:
+Spartenspezifische Schwerpunkte und Themen; angewandte Gerätekunde; sachgerechtes Warten der Ausrüstung; Reparatur von Tourenschäden (zB Patschen kleben, Kette nieten, ...); Einstellen und Reparatur von Bremsen und Schaltung; Rechtsfragen; Radfahren im Wald - haftungsrechtliche Fragen.
+- 14. GERÄTEKUNDE UND WETTKAMPFBESTIMMUNGEN
+Bildungs- und Lehraufgabe:
+Wissen um das Angebot und um die Funktionalität der speziellen Mountainbike Ausrüstung sowie deren Verwendung und Pflege, Sicherheit in der Anwendung des Regelwissens auch im Hinblick auf taktische Maßnahmen.
+Lehrstoff:
+Beurteilung des Angebotes in Bezug auf Funktionalität und Preis/Leistungsverhältnis; spartenspezifische Geräte mit besonderer Berücksichtigung der Materialien; Bestimmungen und Vorschriften der Sparte und ihre Anwendung im Wettkampf; Organisationsfragen für die Durchführung verschiedener Wettkämpfe.
+15. TOURENPLANUNG
+Bildungs- und Lehraufgabe:
+Wissen über die Auswahl von Tourenzielen in den Bergen in Bezug auf verschiedenartige Schwierigkeiten (Verhältnisse und Wetterentwicklung) und um die Gefahren beim Mountainbiken im Gelände (hochalpin, alpin, Wald). Wissen um die groben Zusammenhänge des Wetterablaufes, um die Grundlagen des Kartenlesens und die Funktion der künstlichen Orientierungshilfen.
+Lehrstoff:
+Dauer; Abänderung/Abbruch/Rückzug, Stützpunkte; Anreise/Rückreise;
+Gestaltung der Ausschreibung und Vorbesprechung einer Tour;
+Alpinliteratur; Karten; Beurteilung der eigenen Leistungsfähigkeit und der der Teilnehmer; Erkennen, Bewältigen und Vermeiden von Gefahren, die vom Menschen verursacht, die witterungsbedingt, geländebedingt oder materialbedingt sind; Verhalten in Unfallsituationen und bei Unfällen; Wetterelemente (Temperatur, Feuchtigkeit, Luftdruck); Wind, Niederschlag, Frontsysteme (Hoch, Tief); Großwetterlage, typische Alpenwetterlagen; Interpretation der Vorhersagen; Eigenschaften und Gliederung einer Karte;
+kartografische Gestaltungsmöglichkeiten (Kartenmaßstab, Kartenschrift, Höhenlinien, Signaturen usw.); Kartenrandangaben;
+Funktion und Verwendung der künstlichen Orientierungshilfen (Kompass, Höhenmesser).
+- 16. PRAKTISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Verbessern des Eigenkönnens in verschiedenen Sportarten zur Erfassung spezieller methodischer Maßnahmen.
+Lehrstoff:
+Übungen zur Verbesserung der grundmotorischen Eigenschaften; Fertigkeiten und spartenspezifischen Fähigkeiten im Hinblick auf ihre Verwendung im Übungsbetrieb.
+- 17. PRAKTISCH-METHODISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Wissen um einen auf den letzten Erkenntnissen beruhenden Übungsbetrieb.
+Lehrstoff:
+Lehrmethoden; Trainingsaufbau in der Praxis; spartenspezifische Unterrichtsverfahren; Lehrproben.
+Pflichtpraktikum
+Bildungs- und Lehraufgabe:
+Festigung des Eigenkönnens.
+Lehrstoff:
+Übungen zur Verbesserung des Eigenkönnens.
+
+## Anl. 3/26
+<!-- {"label":"Anl. 3/26","id":"NOR40054492","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+
+Anlage C.26
+**INSTRUKTORENAUSBILDUNG FÜR KINDER- UND JUGENDFUSSBALL**
+I. ALLGEMEINES BILDUNGSZIEL
+Der Lehrgang zur Ausbildung von Instruktoren für Kinder- und Jugendfußball hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors für Kinder- und Jugendfußball vertraut zu machen.
+Instruktor für Kinder- und Jugendfußball im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte, fachkundige Person, die befähigt ist, fachliches Wissen und methodisches Können im Bereich der Grundschule zu vermitteln und Spieler im Kinder- und Jugendbereich vor, im und nach dem Wettkampf zu betreuen.
+II. STUNDENTAFEL
+__________________________________________________________
+Stunden
+__________________________________________________________
+A. Pflichtgegenstände
+I. Theorie
+1. Religion ............................... 5
+2. Deutsch ................................ 3
+3. Politische Bildung und
+Organisationslehre ..................... 2
+4. Sportbiologie (Funktionelle Anatomie,
+Physiologie und Gesundheitserziehung ... 8
+5. Erste Hilfe ............................ 4
+6. Sportpsychologie und Lebenskunde ....... 8
+7. Pädagogik, Didaktik und Methodik ....... 16
+8. Bewegungslehre und Biomechanik ......... 8
+9. Allgemeine Trainingslehre .............. 8
+10. Spezielle Trainingslehre ............... 8
+11. Wettkampfbestimmungen und Regelkunde ... 2
+12. Seminar für Fachfragen ................. 3
+__________________________________________________________
+II. Praxis
+13. Praktische Übungen ..................... 20
+14. Praktisch-methodische Übungen .......... 30
+__________________________________________________________
+Summe: 125
+__________________________________________________________
+B. Freigegenstände
+Aktuelle Fachgebiete im Ausmaß von 10 Stunden.
+III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen -
+besonders in den theoretischen - ist auf die spätere Lehr- und Führungstätigkeit des Instruktors für Jugendfußball Bedacht zu nehmen.
+Der sinnvolle Einsatz von Formen des e-learnings oder mobile learnings ist zu prüfen. Sollte ein Lehrgang unter Einbeziehung solcher Lehr- und Lernformen durchgeführt werden, so ist zu Beginn des Bildungsganges eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen sind so zu gestalten, dass Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muss auch bei Einbeziehen dieser Lehr- und Lernformen erreicht werden.
+Der Lehrstoff ist unter Heranziehung von Anschauungsmaterial wie Filme, Demonstrationen usw. zum besseren Verständnis und zur leichteren Anwendung in der Praxis darzubieten.
+Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+- a) Katholischer Religionsunterricht
+Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+- b) Evangelischer Religionsunterricht
+Bildungs- und Lehraufgabe:
+Siehe Sportlehrerausbildung (Anlage A.1).
+Lehrstoff:
+Siehe Anlage A. 1 Abschnitt IV.
+Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+zu raffen.
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
+1. RELIGION
+Siehe Abschnitt IV.
+2. DEUTSCH
+Bildungs- und Lehraufgabe:
+Verbesserung des mündlichen und schriftlichen Ausdruckes.
+Lehrstoff:
+Einführung in die Fachterminologie, Protokollführung, Führung von Diskussionen und Referaten, Schriftverkehr mit Behörden.
+- 3. POLITISCHE BILDUNG UND ORGANISATIONSLEHRE
+Bildungs- und Lehraufgabe:
+Verständnis für das politische und soziale Leben der Gegenwart in Bezug auf das österreichische Staatswesen auch im europäischen Zusammenhang. Erwerb von Kenntnissen zum Verständnis und zum Gebrauch sportpolitischer Institutionen.
+Lehrstoff:
+Wesen und Aufgabe der Republik mit Betonung der österreichischen Verhältnisse; Österreich im Rahmen der europäischen Union; organisatorischer Aufbau und gesetzliche Verankerung des Sportes.
+- 4. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
+Bildungs- und Lehraufgabe:
+Kenntnis des menschlichen Körpers und seiner Funktionen; Wissen um die Eigengesetzlichkeiten des organischen Lebens; Verständnis für die Grenzen und Möglichkeiten der menschlichen Leistungsfähigkeit.
+Lehrstoff:
+Muskel –und Muskelstoffwechsel; Anatomie des menschlichen Körpers;
+Ernährung; Herz-Kreislaufsystem; Nervensystem; Doping;
+Leistungsdiagnostik; Hygiene im Sport; Besonderheiten in der Entwicklung von Nachwuchssportlern.
+5. ERSTE HILFE
+Bildungs- und Lehraufgabe:
+Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall Hilfe leisten zu können.
+Lehrstoff:
+Lebensbedrohliche Situationen; Wiederbelebung; Erste Hilfemaßnahmen bei typischen Verletzungen im Fußballsport.
+- 6. SPORTPSYCHOLOGIE UND LEBENSKUNDE
+Bildungs- und Lehraufgabe:
+Wissen um die Voraussetzung für eine entsprechende Trainings- und Wettkampfbetreuung; Wissen um eine sinnvolle Lebensgestaltung.
+Lehrstoff:
+Motivation und Einstellung; Lernen; Konfliktmanagement; Wettkampfbetreuung; Theoretische Inhalte über den Aufbau von Selbstbewusstsein,.
+- 7. PÄDAGOGIK,DIDAKTIK,METHODIK
+Bildungs- und Lehraufgabe:
+Verständnis für die grundlegenden Erkenntnisse der Pädagogik, die Grundsätze der Didaktik und die Methodik des Sports sowie Wissen um die Erkenntnisse zur kritischen Wertbestimmung des Sports und einer sinnvollen Trainingsgestaltung.
+Lehrstoff:
+Einführung in die Grundkenntnisse der Pädagogik, Didaktik und Methodik; der Trainer als Begleiter und Berater in der Persönlichkeitsentwicklung; Erziehung zur Selbständigkeit; Gruppendynamik und Führungsverhalten; Arbeiten mit handlungsorientierten Zielen; Organisation des Unterrichtes bzw. Trainings; Feedbacktraining.
+- 8. BEWEGUNGSLEHRE UND BIOMECHANIK
+Bildungs- und Lehraufgabe:
+Verständnis für allgemeine Bewegungsabläufe und ihre Beeinflussung sowie ihre kritische Beurteilung; Wissen um die fußballsportspezifischen Bewegungen, ihre Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken im Fußballsport.
+Lehrstoff:
+Allgemeine Gesetze und Prinzipien der Sportmotorik; Analyse fußballspezifischer Bewegungen und Techniken.
+- 9. ALLGEMEINE TRAININGSLEHRE
+Bildungs- und Lehraufgabe:
+Erreichen der Fähigkeit, selbständig ein wirksames und entwicklungsadäquates Training vorzubereiten und durchzuführen.
+Lehrstoff:
+Leistungsbestimmende Faktoren; Gesetz der funktionellen Anpassung;
+Belastungskomponenten; die Bedeutung der koordinativen Fähigkeiten;
+Besonderheiten des Nachwuchstrainings; die sportmotorischen Grundeigenschaften und ihre spezielle Bedeutung im Fußballsport.
+- 10. SPEZIELLE TRAININGSLEHRE
+Bildungs- und Lehraufgabe:
+Verständnis für die speziellen trainingstheoretischen Kenntnisse und Gestaltungsmöglichkeiten im Nachwuchsfußball.
+Lehrstoff:
+Entwicklungsgemäßes Technik-, Konditions- und Taktiktraining;
+Schulung taktischer Grundsätze unter verschiedensten Bedingungen;
+Trainingsplanung im Nachwuchsfußball.
+- 11. WETTKAMPFBESTIMMUNGEN UND REGELKUNDE
+Bildungs- und Lehraufgaben:
+Sicherheit im Anwenden des Regelwissens im Hinblick auf taktische Maßnahmen.
+Lehrstoff:
+Bestimmungen und Vorschriften der Sparte Fußball im Detail und ihre Anwendung im Wettkampf mit besonderer Berücksichtigung der Situation im Nachwuchs.
+12. SEMINAR FÜR FACHFRAGEN
+Bildungs- und Lehraufgabe:
+Wissen um spezielle Themen der Sparte.
+Lehrstoff:
+Aktuelle Themen der Sparte.
+13. PRAKTISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Verbesserung des Eigenkönnens zur Erfassung spezieller methodischer Maßnahmen in allen Bereichen der Technik, Taktik und Kondition.
+Lehrstoff:
+Verbesserung der Basistechniken und sportmotorischen Grundeigenschaften.
+- 14. PRAKTISCH-METHODISCHE ÜBUNGEN
+Bildungs- und Lehraufgabe:
+Einführung in ein methodisch einwandfreies und auf den Entwicklungsstand der Sportler abgestimmtes Fußballtraining.
+Lehrstoff:
+Methodischer Aufbau von verschiedenen Übungsformen aus den wesentlichen Trainingselementen; Organisation des Trainings; Erkennen und Korrektur von Fehlern.
 
 ## Anl. 4/1
 <!-- {"label":"Anl. 4/1","id":"NOR12124282","since":"1992-09-01"} -->
