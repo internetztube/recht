@@ -17,6 +17,12 @@ language_status: "official"
 
 § 1. Versammlungen sind nach Maßgabe der Bestimmungen dieses Gesetzes gestattet.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12006855","since":"1968-11-21","amended_by":"BGBl. Nr. 392/1968"} -->
+
+§ 2. (1) Wer eine Volksversammlung oder überhaupt eine allgemein zugängliche Versammlung ohne Beschränkung auf geladene Gäste veranstalten will, muß dies wenigstens 24 Stunden vor der beabsichtigten Abhaltung unter Angabe des Zweckes, des Ortes und der Zeit der Versammlung der Behörde (§ 16) schriftlich anzeigen. Die Anzeige muß spätestens 24 Stunden vor dem Zeitpunkt der beabsichtigten Versammlung bei der Behörde einlangen.
+(2) Die Behörde hat auf Verlangen über die Anzeige sofort eine Bescheinigung zu erteilen. Die Anzeige unterliegt keiner Stempelgebühr.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12006447","since":"1965-04-14","amended_by":"BGBl. Nr. 69/1965"} -->
 
@@ -37,10 +43,20 @@ language_status: "official"
 
 § 6. Versammlungen, deren Zweck den Strafgesetzen zuwiderläuft oder deren Abhaltung die öffentliche Sicherheit oder das öffentliche Wohl gefährdet, sind von der Behörde zu untersagen.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12006856","since":"1968-11-21","amended_by":"BGBl. Nr. 392/1968"} -->
+
+§ 7. Während der Nationalrat, der Bundesrat, die Bundesversammlung oder ein Landtag versammelt ist, darf im Umkreis von 300 m von ihrem Sitze keine Versammlung unter freiem Himmel stattfinden.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12004658","since":"1953-08-08"} -->
 
 § 8. Ausländer dürfen weder als Veranstalter noch als Ordner oder Leiter einer Versammlung zur Verhandlung öffentlicher Angelegenheiten auftreten.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12006857","since":"1968-11-21","amended_by":"BGBl. Nr. 392/1968"} -->
+
+§ 9. An den im § 2 erwähnten Versammlungen dürfen Bewaffnete nicht teilnehmen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12004659","since":"1953-08-08"} -->
@@ -52,6 +68,11 @@ language_status: "official"
 
 § 11. (1) Für die Wahrung des Gesetzes und für die Aufrechterhaltung der Ordnung in einer Versammlung haben zunächst deren Leiter und Ordner Sorge zu tragen.
 (2) Sie haben gesetzwidrigen Äußerungen oder Handlungen sofort entgegenzutreten. Wenn ihren Anordnungen keine Folge geleistet wird, ist die Versammlung durch deren Leiter aufzulösen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12006858","since":"1968-11-21","amended_by":"BGBl. Nr. 392/1968"} -->
+
+§ 12. Der Behörde steht es frei, zu jeder Versammlung der im § 2 erwähnten Art einen, nach Umständen auch mehrere Vertreter zu entsenden, denen ein angemessener Platz in der Versammlung nach ihrer Wahl eingeräumt und auf Verlangen Auskunft über die Person der Antragsteller und Redner gegeben werden muß.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12004661","since":"1953-08-08"} -->
