@@ -13,7 +13,7 @@ language_status: "official"
 # Teilpensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40031423","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40048638","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Artikel 13**
 **Bundesgesetz über das Zusammentreffen von öffentlich-rechtlichen**
@@ -24,7 +24,7 @@ Pensionsansprüchen mit Erwerbseinkommen (Teilpensionsgesetz)
 - 1. Pension: jede wiederkehrende Leistung, die
   - a) Beamtinnen oder Beamten des Ruhestandes auf Grund eines öffentlich-rechtlichen Dienstverhältnisses zum Bund oder zu Fonds, Stiftungen oder Anstalten, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind oder
   - b) Bundestheaterbediensteten auf Grund des Bundestheater-Pensionsgesetzes, BGBl. Nr. 159/1958,
-gebührt;
+gebührt, mit Ausnahme der Kinderzulage;
 - 2. Vollpension: Pension in ungekürzter Höhe vor Anwendung des § 2;
 - 3. Pensionistin oder Pensionist: Person, die Anspruch auf eine oder mehrere Pensionen hat;
 - 4. Erwerbseinkommen:
@@ -47,7 +47,7 @@ wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß �
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen nach Maßgabe der technisch-organisatorischen Möglichkeiten mit Verordnung zu bestimmen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043124","since":"2003-12-31","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40048639","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **2. Abschnitt**
 **Zusammentreffen von Pension und Erwerbseinkommen**
@@ -77,6 +77,7 @@ von allen weiteren Beträgen ................ 50%.
   - b) noch das Erwerbseinkommen
 überschreiten.
 - 5. Die um den Ruhensbetrag gemäß Z 3 und 4 gekürzte Vollpension ergibt die Teilpension.
+- 6. Bemessungsgrundlage für die Sonderzahlung ist der im jeweiligen Sonderzahlungsmonat gebührende ungekürzte Ruhebezug.
 (3) Mit Ablauf des Monates, in dem die Pensionistin oder der Pensionist sein 65. Lebensjahr vollendet, wandelt sich der Anspruch auf Teilpension wieder in einen Anspruch auf Vollpension.
 
 ## § 3
