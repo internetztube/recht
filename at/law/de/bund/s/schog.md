@@ -114,6 +114,12 @@ zu führen.
 **Sonderformen der Hauptschule**
 § 19. Als Sonderformen können Hauptschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12118429","since":"1993-05-14","amended_by":"BGBl. Nr. 323/1993"} -->
+
+**Klassenschülerzahl**
+§ 21. Die Klassenschülerzahl an der Hauptschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12118430","since":"1983-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
 
@@ -127,6 +133,16 @@ zu führen.
 
 **§ 26. Lehrer.**
 Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12118435","since":"1993-05-14","amended_by":"BGBl. Nr. 323/1993"} -->
+
+§ 27. Klassenschülerzahl
+(1) Die Zahl der Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 8, die Zahl der Schüler in einer Klasse einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 10 und die Zahl der Schüler in einer Klasse einer sonstigen Sonderschule darf 15 nicht übersteigen.
+(2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie jedenfalls 10 nicht übersteigen darf.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
+(4) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen. In einer Vorschulgruppe darf die Zahl der Schüler 4, in einer Vorschulgruppe an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 3 nicht unterschreiten.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12118437","since":"1989-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
@@ -158,6 +174,12 @@ Werkerziehung (technischer Bereich), Werkerziehung (textiler Bereich – Wohnen)
 
 **§ 31. Organisationsformen**
 Der Polytechnische Lehrgang ist als selbständige Schule zu führen. Ist die Schülerzahl für die Führung als selbständige Schule zu gering, so kann der Polytechnische Lehrgang in organisatorischem Zusammenhang mit einer sonstigen allgemeinbildenden Pflichtschule geführt werden.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12118442","since":"1993-05-14","amended_by":"BGBl. Nr. 323/1993"} -->
+
+§ 33. Klassenschülerzahl
+Die Klassenschülerzahl am Polytechnischen Lehrgang darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Für Polytechnische Lehrgänge, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12118443","since":"1963-09-01"} -->
@@ -221,6 +243,18 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (1) Die Berufsschulen umfassen so viele Schulstufen (Schuljahre), wie es der Dauer des Lehrverhältnisses (Ausbildungsverhältnisses im Sinne des § 30 Berufsausbildungsgesetz, BGBl. Nr. 142/1969) entspricht, wobei jeder Schulstufe – soweit es die Schülerzahl zuläßt – eine Klasse zu entsprechen hat.
 (2) § 11 Abs. 2 findet Anwendung.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12118458","since":"1993-05-14","amended_by":"BGBl. Nr. 323/1993"} -->
+
+**§ 49. Organisationsformen der Berufsschulen.**
+(1) Die Berufsschulen sind als Berufsschulen für einen oder mehrere Lehrberufe zu führen.
+(2) Die Berufsschulen sind – bei gleichem Unterrichtsausmaß – zu führen:
+- a) als ganzjährige Berufsschulen mit mindestens einem vollen Schultag oder mindestens zwei halben Schultagen in der Woche; oder
+- b) als lehrgangsmäßige Berufsschulen mit einem in jeder Schulstufe mindestens acht – in Schulstufen, die einem halben Jahr des Lehrverhältnisses entsprechen, mindestens vier – Wochen dauernden Unterricht; die dem halben Jahr des Lehrverhältnisses entsprechende Unterrichtszeit kann auch auf die vorhergehenden Schulstufen aufgeteilt werden; oder
+- c) als saisonmäßige Berufsschulen mit einem auf eine bestimmte Jahreszeit zusammengezogenen Unterricht.
+(3) Sofern der Unterricht an ganzjährigen Berufsschulen einen Tag in der Woche überschreitet, kann vorgesehen werden, daß der den einen Tag in der Woche überschreitende Unterricht zur Gänze oder teilweise blockmäßig geführt werden darf.
+(4) Im Falle einer Unterbrechung des Lehrganges an einer lehrgangsmäßigen Berufsschule aus Anlaß von Ferien ist die volle Gesamtdauer des lehrplanmäßig vorgesehenen Unterrichtes anzustreben; keinesfalls darf die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten werden.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12118459","since":"1962-08-09"} -->
 
@@ -228,6 +262,14 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (1) Der Unterricht in den Berufsschulklassen ist durch Fachlehrer zu erteilen.
 (2) Für jede Berufsschule sind ein Leiter, nach Maßgabe der dienstrechtlichen Vorschriften auch ein Stellvertreter des Leiters, sowie die erforderlichen weiteren Lehrer zu bestellen.
 (3) Die Bestimmung des § 13 Abs. 3 findet Anwendung.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12118460","since":"1993-05-14","amended_by":"BGBl. Nr. 323/1993"} -->
+
+§ 51. Klassenschülerzahl.
+(1) Die Klassenschülerzahl an der Berufsschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung der Verfachlichung oder zur Aufnahme der Berufsschulpflichtigen) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden.
+(2) Die Ausführungsgesetzgebung hat zu bestimmen, daß der Unterricht in den sprachlichen und praktischen Unterrichtsgegenständen statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Ausführungsgesetzgebung kann ferner weitere Unterrichtsgegenstände bestimmen, in denen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12118461","since":"1987-09-01","amended_by":"BGBl. Nr. 335/1987"} -->
