@@ -156,13 +156,14 @@ Der Gegenstand der Lieferung kann durch Beauftragte vor der Beförderung oder Ve
 (4) Hat der Unternehmer eine Lieferung als steuerfrei behandelt, obwohl die Voraussetzungen nach Abs. 1 nicht vorliegen, so ist die Lieferung dennoch als steuerfrei anzusehen, wenn die Inanspruchnahme der Steuerbefreiung auf unrichtigen Angaben des Abnehmers beruht und der Unternehmer die Unrichtigkeit dieser Angaben auch bei Beachtung der Sorgfalt eines ordentlichen Kaufmanns nicht erkennen konnte. In diesem Fall schuldet der Abnehmer die entgangene Steuer. In Abholfällen hat der Unternehmer die Identität des Abholenden festzuhalten.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40034477","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"Art. 11","id":"NOR40048954","since":"2003-12-31","amended_by":"BGBl. I Nr. 134/2003"} -->
 
 **Ausstellung von Rechnungen in besonderen Fällen**
 Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er zur Ausstellung von Rechnungen verpflichtet, in denen er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 4 und 6 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
 (2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 oder über sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 4 und 6 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
 (3) Rechnungen über die innergemeinschaftlichen Lieferungen von neuen Fahrzeugen an die nicht in Art. 1 Abs. 2 Z 2 genannten Erwerber müssen die in Art. 1 Abs. 8 und 9 bezeichneten Merkmale enthalten. Das gilt auch in den Fällen des Art. 2.
 (4) Führt der Unternehmer Leistungen im Sinne des Art. 19 Abs. 1 Z 3 aus, für die der Leistungsempfänger die Steuer schuldet, ist in den Rechnungen auf die Steuerschuldnerschaft des Leistungsempfängers hinzuweisen. Die Vorschrift über den gesonderten Steuerausweis in einer Rechnung (§ 11 Abs. 1) findet keine Anwendung.
+(5) § 11 Abs. 6 gilt nicht für Rechnungen über innergemeinschaftliche Lieferungen.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12054642","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
@@ -245,11 +246,11 @@ Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren 
 (11) Der Unternehmer im Sinne des § 2 hat für jeden Voranmeldungszeitraum in der Voranmeldung (§ 21 Abs. 1 und 2) die Bemessungsgrundlagen seiner innergemeinschaftlichen Lieferungen und seiner Lieferungen im Sinne des Art. 25 Abs. 5 gesondert zu erklären. Die Angaben sind in dem Voranmeldungszeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Lieferung ausgestellt wird, spätestens jedoch in dem Voranmeldungszeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Lieferung folgende Monat endet. Der zweite Satz gilt für die Steuererklärung (§ 21 Abs. 4) entsprechend.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR12054647","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
+<!-- {"label":"Art. 24","id":"NOR40048959","since":"2003-12-31","amended_by":"BGBl. I Nr. 134/2003"} -->
 
-**Innergemeinschaftlicher Warenverkehr mit Gebrauchtgegenständen,Kunstgegenständen, Sammlungsstücken und Antiquitäten**
+**Innergemeinschaftlicher Warenverkehr mit Gebrauchtgegenständen, Kunstgegenständen, Sammlungsstücken und Antiquitäten**
 Art. 24. (1) Die Differenzbesteuerung gemäß § 24 findet keine Anwendung,
-- a) auf die Lieferung und den Eigenverbrauch eines Gegenstandes, den der Wiederverkäufer innergemeinschaftlich erworben hat, wenn auf die Lieferung des Gegenstandes an den Wiederverkäufer die Steuerbefreiung für innergemeinschaftliche Lieferungen im übrigen Gemeinschaftsgebiet angewendet worden ist,
+- a) auf die Lieferung eines Gegenstandes, den der Wiederverkäufer innergemeinschaftlich erworben hat, wenn auf die Lieferung des Gegenstandes an den Wiederverkäufer die Steuerbefreiung für innergemeinschaftliche Lieferungen im übrigen Gemeinschaftsgebiet angewendet worden ist,
 - b) auf die innergemeinschaftliche Lieferung neuer Fahrzeuge im Sinne des Art. 1 Abs. 8 und 9.
 (2) Der innergemeinschaftliche Erwerb unterliegt nicht der Umsatzsteuer, wenn auf die Lieferung der Gegenstände an den Erwerber im Sinne des Art. 1 Abs. 2 im übrigen Gemeinschaftsgebiet die Differenzbesteuerung (§ 24) angewendet worden ist.
 (3) Die Anwendung des Art. 3 Abs. 3 und die Steuerbefreiung für innergemeinschaftliche Lieferungen (Art. 7 Abs. 1) sind bei der Differenzbesteuerung (§ 24) ausgeschlossen.
