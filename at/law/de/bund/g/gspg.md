@@ -98,7 +98,7 @@ wenn
 (2) Die Ausspielungen nach den §§ 6 bis 12 können ein- oder mehrstufig durchgeführt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12050477","since":"1990-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR12052640","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
 **Übertragung von Ausspielungen**
 **Konzession**
@@ -108,7 +108,8 @@ wenn
 - 2. keine Eigentümer (Gesellschafter) hat, die über einen beherrschenden Einfluß verfügen und durch deren Einfluß eine Zuverlässigkeit in ordnungspolitischer Hinsicht nicht gewährleistet ist,
 - 3. einen Aufsichtsrat und ein eingezahltes Stamm- bzw. Grundkapital von mindestens 300 Millionen Schilling hat,
 - 4. Geschäftsleiter bestellt, die auf Grund entsprechender Vorbildung fachlich geeignet sind, über die für den ordnungsgemäßen Geschäftsbetrieb erforderlichen Eigenschaften und Erfahrungen verfügen und gegen die kein Ausschließungsgrund nach § 13 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, vorliegt und
-- 5. auf Grund der Umstände (insbesondere Erfahrungen, Kenntnisse und Eigenmittel) erwarten läßt, daß er für den Bund den besten Abgabenertrag (Konzessionsabgabe und Wettgebühren) erzielt.
+- 5. auf Grund der Umstände (insbesondere Erfahrungen, Kenntnisse und Eigenmittel) erwarten läßt, daß er für den Bund den besten Abgabenertrag (Konzessionsabgabe und Wettgebühren) erzielt sowie
+- 6. bei dem die Struktur des allfälligen Konzerns, dem der oder die Eigentümer, die eine qualifizierte Beteiligung an dem Unternehmen halten, angehören, eine wirksame Aufsicht über den Konzessionär nicht behindert.
 (3) Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen, sie kann mit Nebenbestimmungen versehen sein, wenn dies im öffentlichen Interesse, insbesondere der Sicherung der Entrichtung der Konzessionsabgaben und der Wettgebühren liegt. Im Konzessionsbescheid ist insbesondere festzusetzen:
 - 1. Die Dauer der Konzession; diese ist mit längstens 15 Jahren zu begrenzen;
 - 2. die Höhe und Art der zu leistenden Sicherstellung; diese ist mit mindestens 10 vH des Grund- oder Stammkapitals des Konzessionärs festzusetzen; die finanziellen Verpflichtungen des Konzessionärs gegenüber dem Bund und den Spielern sind hiebei zu berücksichtigen.
@@ -120,11 +121,16 @@ wenn
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit der Spieldurchführung nicht sicherstellen können.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12050478","since":"1990-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR12052641","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
-Beteiligungen des Konzessionärs und der Geschäftsleiter
-§ 15. (1) Der Konzessionär darf keine Filialbetriebe errichten und Beteiligungen im In- und Ausland nur mit Bewilligung des Bundesministers für Finanzen erwerben. Die Bewilligung darf nicht erteilt werden, wenn eine Beeinträchtigung des Aufkommens des Bundes aus Konzessionsabgabe oder Wettgebühren zu erwarten ist.
-(2) Die Geschäftsleiter des Konzessionärs dürfen Beteiligungen an Betrieben, die ausschließlich oder überwiegend im Glücksspielwesen tätig sind, nur mit Bewilligung des Bundesministers für Finanzen erwerben. Die Bewilligung darf nicht erteilt werden, wenn durch die Beteiligung ein Nachteil für den Bund oder den Konzessionär zu erwarten ist.
+**Beteiligungen des Konzessionärs und der Geschäftsleiter**
+§15. (1) Der Konzessionär darf keine Filialbetriebe außerhalb Österreichs errichten. Der Erwerb von qualifizierten Beteiligungen des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Eine qualifizierte Beteiligung im Sinne dieser Bestimmung ist das direkte oder indirekte Halten eines Anteiles am Eigenkapital eines anderen Unternehmens, dessen Jahresabschluß gemäß §244 HGB in den Konzernabschluß des Konzessionärs einzubeziehen ist. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Aufkommens des Bundes aus Konzessionsabgabe oder Wettgebühren zu erwarten ist und die qualifizierte Beteiligung außerhalb Österreichs in Ländern, mit denen kein Doppelbesteuerungsabkommen besteht, unmittelbar vom Konzessionär oder mittelbar von einem Beteiligungsunternehmen mit Sitz in Österreich gehalten wird.
+(2) Der Konzessionär hat dem Bundesminister für Finanzen jedes Überschreiten der Grenze von 25vH der Stimmrechte oder des Kapitals einer unmittelbaren oder mittelbaren Beteiligung unverzüglich schriftlich anzuzeigen. Der Bundesminister für Finanzen kann die Aufgabe dieser Beteiligung innerhalb einer angemessenen Frist verlangen, wenn eine Beeinträchtigung des Aufkommens des Bundes aus Konzessionsabgabe oder Wettgebühren zu erwarten ist.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12052642","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+
+§15a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Aufkommens des Bundes aus Konzessionsabgabe oder Wettgebühren zu erwarten ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12051255","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
@@ -224,7 +230,7 @@ Sportförderung
 (3) Die Mittel nach Abs. 1 und 2 erhöhen sich um jenen Betrag, um den der dem Toto nach dem Verhältnis der Wetteinsätze des Totos zu den gesamten Wetteinsätzen der vom Konzessionär nach den §§ 6 bis 8 durchgeführten Ausspielungen zuzurechnende Anteil am jährlichen Abgabenertrag des Bundes die Mittel nach Abs. 1 und 2 übersteigt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12050484","since":"1990-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR12052644","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
 Spielbanken
 Konzession
@@ -234,7 +240,8 @@ Konzession
 - 2. keine Aktionäre hat, die über einen beherrschenden Einfluß verfügen und durch deren Einfluß eine Zuverlässigkeit in ordnungspolitischer Hinsicht nicht gewährleistet ist,
 - 3. über ein eingezahltes Grundkapital von mindestens 100 Millionen Schilling verfügt,
 - 4. Geschäftsleiter bestellt, die auf Grund entsprechender Vorbildung fachlich geeignet sind, über die für den ordnungsgemäßen Geschäftsbetrieb erforderlichen Eigenschaften und Erfahrungen verfügen und gegen die kein Ausschließungsgrund nach § 13 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, vorliegt und
-- 5. nach den Umständen (insbesondere Erfahrungen, Kenntnisse und Eigenmittel) erwarten läßt, daß er unter Beachtung der Vorschriften dieses Bundesgesetzes über den Schutz der Spielteilnehmer für die Gebietskörperschaften den besten Spielbankabgabenertrag erzielt.
+- 5. auf Grund der Umstände (insbesondere Erfahrungen, Kenntnisse und Eigenmittel) erwarten läßt, daß er unter Beachtung der Vorschriften dieses Bundesgesetzes über den Schutz der Spielteilnehmer für die Gebietskörperschaften den besten Spielbankabgabenertrag erzielt sowie
+- 6. bei dem die Struktur des allfälligen Konzerns, dem der oder die Eigentümer, die eine qualifizierte Beteiligung an dem Unternehmen halten, angehören, eine wirksame Aufsicht über den Konzessionär nicht behindert.
 (3) Vor der Entscheidung über den Antrag ist dem Bundesland und der Gemeinde, in deren Bereich eine Spielbank errichtet werden soll, Gelegenheit zur Stellungnahme zu geben.
 (4) Insgesamt dürfen höchstens zwölf Konzessionen im Sinne des Abs. 1 erteilt werden. Für das Gebiet einer Gemeinde darf nur eine Konzession erteilt werden.
 (5) Treten mehrere Konzessionswerber, die die Voraussetzungen des Abs. 2 Z 1 bis 4 erfüllen, gleichzeitig auf, so hat der Bundesminister für Finanzen auf Grund des Abs. 2 Z 5 zu entscheiden.
@@ -260,19 +267,26 @@ diese ist mit mindestens 10vH des Grundkapitals des Konzessionärs festzusetzen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Einhaltung dieses Bundesgesetzes nicht sicherstellen können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12050487","since":"1990-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR12052645","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
-Beteiligungen des Konzessionärs und der Geschäftsleiter
-§ 24. (1) Der Konzessionär darf keine Filialbetriebe im Ausland errichten und Beteiligungen im In- und Ausland nur mit Bewilligung des Bundesministers für Finanzen erwerben. Die Bewilligung darf nicht erteilt werden, wenn eine Beeinträchtigung des Spielbankabgabeaufkommens zu erwarten ist.
-(2) Die Geschäftsleiter des Konzessionärs dürfen Beteiligungen an Betrieben, die ausschließlich oder überwiegend im Glücksspielwesen tätig sind, nur mit Bewilligung des Bundesministers für Finanzen erwerben. Die Bewilligung darf nicht erteilt werden, wenn durch die Beteiligung ein Nachteil für den Bund oder den Konzessionär zu erwarten ist.
+**Beteiligungen des Konzessionärs und der Geschäftsleiter**
+§24. (1) Der Konzessionär darf keine Filialbetriebe außerhalb Österreichs errichten. Der Erwerb von qualifizierten Beteiligungen (§15 Abs.1) des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankabgabeaufkommens zu erwarten ist und die qualifizierte Beteiligung außerhalb Österreichs in Ländern, mit denen kein Doppelbesteuerungsabkommen besteht, unmittelbar vom Konzessionär oder mittelbar von einem Beteiligungsunternehmen mit Sitz in Österreich gehalten wird. Qualifizierte Beteiligungen außerhalb Österreichs in Ländern, mit denen kein Doppelbesteuerungsabkommen besteht, sind spätestens ab 1.Jänner 1997 in einer dieser Bestimmung entsprechenden Weise zu halten.
+(2) Der Konzessionär hat dem Bundesminister für Finanzen jedes Überschreiten der Grenze von 25vH der Stimmrechte oder des Kapitals einer unmittelbaren oder mittelbaren Beteiligung unverzüglich schriftlich anzuzeigen. Der Bundesminister für Finanzen kann die Aufgabe dieser Beteiligung innerhalb einer angemessenen Frist verlangen, wenn eine Beeinträchtigung des Spielbankabgabeaufkommens zu erwarten ist.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR12052646","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+
+§ 24a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankenabgabeaufkommens zu erwarten ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12050488","since":"1990-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR12052647","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
 Spielbankbesucher
 § 25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität ausreichend nachgewiesen haben. Personen in Uniform haben nur in Ausübung ihres Dienstes oder mit Zustimmung der Spielbankleitung Zutritt.
 (2) Die Spielbankleitung kann Personen ohne Angabe von Gründen vom Besuch der Spielbank ausschließen.
 (3) Ergeben sich begründete Anhaltspunkte dafür, daß einem Inländer seine Vermögens- oder Einkommensverhältnisse die Teilnahme am Spiel nicht oder nur in einem beschränkten Ausmaß gestatten, so hat die Spielbankleitung diesem den Besuch der Spielbank dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
+(4) Den Spielbankbesuchern ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
+(5) Ergeben sich begründete Anhaltspunkte dafür, daß eine Person technische Hilfsmittel im Sinne des Abs. 4 mit sich führt, so hat die Spielbankleitung diese vom Besuch der Spielbank auszuschließen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12050489","since":"1990-01-01"} -->
@@ -334,6 +348,12 @@ Aufsicht
 § 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen zu bemessen.
 (2) Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes unbeschadet des Abs. 1 bei der Spielbankunternehmung einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Der geprüfte Jahresabschluß, der Geschäftsbericht und der Prüfungsbericht über den Jahresabschluß sind dem Bundesminister für Finanzen binnen sechs Monaten nach Abschluß des Geschäftsjahres zu übermitteln.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12052650","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+
+**Erhebung von Landes- und Gemeindeabgaben**
+§ 31a. (Grundsatzbestimmung) Die Länder und Gemeinden dürfen die Konzessionäre nach den §§ 14 und 21 und deren Spielteilnehmer nicht mit besonderen Landes- und Gemeindeabgaben belasten, denen ausschließlich die Konzessionäre oder deren Spielteilnehmer unterliegen. Bei Landes- und Gemeindeabgaben, die neben den Konzessionären oder deren Spielteilnehmern auch andere Steuerpflichtige erfassen, dürfen die Konzessionäre oder deren Spielteilnehmer sowohl nach dem Steuergegenstand als auch nach dem Steuersatz nicht umfangreicher als die anderen Abgabepflichtigen steuerlich belastet werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12050495","since":"1990-01-01"} -->
@@ -487,7 +507,7 @@ Spielgeheimnis
 - 4. wenn der Spielteilnehmer der Offenbarung des Geheimnisses ausdrücklich zustimmt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12051270","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 52","id":"NOR12052651","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
 Straf- und Verfahrensbestimmungen
 § 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen,
@@ -496,28 +516,29 @@ Straf- und Verfahrensbestimmungen
 - 3. wer die Bewilligungsbedingungen eines genehmigten Glücksspieles nicht einhält;
 - 4. wer ein Glücksspiel trotz Untersagung oder nach Zurücknahme der Spielbewilligung durchführt;
 - 5. wer Glücksspielapparate oder Glücksspielautomaten, die dem Glücksspielmonopol unterliegen, außerhalb einer Spielbank betreibt (Veranstalter) oder zugänglich macht (Inhaber);
-- 6. wer Glücksspiele, die nicht in Form einer Ausspielung durchgeführt werden und die dem Glücksspielmonopol unterliegen, außerhalb einer Spielbank durchführt.
+- 6. wer Glücksspiele, die nicht in Form einer Ausspielung durchgeführt werden und die dem Glücksspielmonopol unterliegen, außerhalb einer Spielbank durchführt;
+- 7. wer in einer Spielbank technische Hilfsmittel mit sich führt, die geeignet sind, sich selbst oder anderen einen Spielvorteil zu verschaffen.
 (2) Gegenstände, mit deren Hilfe in das Glücksspielmonopol eingegriffen wurde, unterliegen, sofern sie nicht gemäß § 54 einzuziehen sind, dem Verfall.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12050516","since":"1990-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR12052652","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
-§ 53. (1) Besteht der Verdacht, daß mit Glücksspielapparaten oder Glücksspielautomaten, mit denen in das Glücksspielmonopol des Bundes eingegriffen wird, fortgesetzt gegen § 52 Abs. 1 Z 5 verstoßen wird oder wird fortgesetzt oder wiederholt mit solchen gegen § 52 Abs. 1 Z 5 verstoßen, so kann die Behörde deren Beschlagnahme anordnen, und zwar sowohl wenn der Verfall als auch wenn die Einziehung vorgesehen ist.
-(2) Die Organe der öffentlichen Aufsicht können die in Abs. 1 genannten Gegenstände auch aus eigener Macht vorläufig in Beschlag nehmen, um unverzüglich sicherzustellen, daß die Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 nicht fortgesetzt begangen oder wiederholt werden. Sie haben darüber dem Betroffenen sofort eine Bescheinigung auszustellen oder, wenn ein solcher am Aufstellungsort nicht anwesend ist, dort zu hinterlassen, und der Behörde die Anzeige zu erstatten. In der Bescheinigung sind der Eigentümer der Gegenstände, der Veranstalter und der Inhaber aufzufordern, sich binnen vier Wochen bei der Behörde zu melden; außerdem ist auf die Möglichkeit einer selbständigen Beschlagnahme (Abs. 3) hinzuweisen. Tritt bei dieser Amtshandlung der Eigentümer der Gegenstände, der Veranstalter oder der Inhaber auf, so sind ihm die Gründe der Beschlagnahme bekanntzugeben.
+§ 53. (1) Besteht der Verdacht, daß mit Glücksspielapparaten oder Glücksspielautomaten, mit denen in das Glücksspielmonopol des Bundes eingegriffen wird, fortgesetzt gegen § 52 Abs. 1 Z 5 verstoßen wird oder wird fortgesetzt oder wiederholt mit solchen gegen § 52 Abs. 1 Z 5 verstoßen, oder besteht der Verdacht, daß durch die Verwendung technischer Hilfsmittel gegen § 52 Abs. 1 Z 7 verstoßen wird oder wird fortgesetzt oder wiederholt mit solchen gegen § 52 Abs. 1 Z 7 verstoßen, so kann die Behörde die Beschlagnahme dieser Glücksspielapparate, Glücksspielautomaten und technischen Hilfsmittel anordnen, und zwar sowohl wenn der Verfall als auch wenn die Einziehung vorgesehen ist.
+(2) Die Organe der öffentlichen Aufsicht können die in Abs. 1 genannten Gegenstände auch aus eigener Macht vorläufig in Beschlag nehmen, um unverzüglich sicherzustellen, daß die Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 und 7 nicht fortgesetzt begangen oder wiederholt werden. Sie haben darüber im Falle des § 52 Abs. 1 Z 5 dem Betroffenen sofort eine Bescheinigung auszustellen oder, wenn ein solcher am Aufstellungsort nicht anwesend ist, dort zu hinterlassen und der Behörde die Anzeige zu erstatten. In der Bescheinigung sind der Eigentümer der Gegenstände, der Veranstalter und der Inhaber aufzufordern, sich binnen vier Wochen bei der Behörde zu melden; außerdem ist auf die Möglichkeit einer selbständigen Beschlagnahme (Abs. 3) hinzuweisen. Tritt bei dieser Amtshandlung der Eigentümer der Gegenstände, der Veranstalter oder der Inhaber auf, so sind ihm die Gründe der Beschlagnahme bekanntzugeben.
 (3) Die Behörde hat in den Fällen des Abs. 2 unverzüglich das Verfahren zur Erlassung des Beschlagnahmebescheides einzuleiten und Ermittlungen zur Feststellung von Identität und Aufenthalt des Eigentümers der Gegenstände, des Veranstalters und des Inhabers zu führen. Soweit nach der vorläufigen Beschlagnahme keine dieser Personen binnen vier Wochen ermittelt werden kann oder sich keine von diesen binnen vier Wochen meldet oder die genannten Personen zwar bekannt, aber unbekannten Aufenthaltes sind, so kann auf die Beschlagnahme selbständig erkannt werden, wenn im übrigen die Voraussetzungen dafür vorliegen. Die Zustellung des Bescheides kann in einem solchen Fall durch öffentliche Bekanntmachung erfolgen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12050517","since":"1990-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR12052653","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
-§ 54. (1) Gegenstände, mit denen gegen § 52 Abs. 1 Z 5 verstoßen wird, sind zur Verhinderung weiterer Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 einzuziehen, wenn ihr Eigentümer, der Veranstalter oder der Inhaber innerhalb der letzten fünf Jahre (§ 55 VStG) bereits einmal wegen einer Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 bestraft wurde.
+§ 54. (1) Gegenstände, mit denen gegen § 52 Abs. 1 Z 5 oder Z 7 verstoßen wird, sind zur Verhinderung weiterer Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 oder Z 7 einzuziehen, wenn ihr Eigentümer, der Veranstalter oder der Inhaber innerhalb der letzten fünf Jahre (§ 55 VStG) bereits einmal wegen einer Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 oder Z 7 bestraft wurde.
 (2) Die Entscheidung über die Einziehung ist in der Regel im Straferkenntnis zu treffen. Dieses Straferkenntnis ist auch all jenen der Behörde bekannten Personen zuzustellen, die ein Recht auf die von der Einziehung bedrohten Gegenstände haben oder ein solches geltend machen und kann, soweit die Einziehung betroffen ist, von ihnen mit Berufung angefochten werden.
-(3) Gegenstände, die von der Einziehung bedroht sind und auf die eine an der strafbaren Handlung nicht beteiligte Person Rechtsansprüche hat, dürfen nur eingezogen werden, wenn die betreffende Person keine Gewähr dafür bietet, daß die Gegenstände nicht zur Begehung von Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 verwendet werden.
-(4) Kann keine bestimmte Person verfolgt oder bestraft werden, so kann, ohne daß eine rechtskräftige Verwaltungsstrafe wegen Verstoßes gegen § 52 Abs. 1 Z 5 im Sinne des Abs. 1 vorliegt, auf die Einziehung auch selbständig erkannt werden, wenn mit den Gegenständen gegen § 52 Abs. 1 Z 5 verstoßen wurde. Die Zustellung solcher Bescheide hat durch öffentliche Bekanntmachung zu erfolgen.
+(3) Gegenstände, die von der Einziehung bedroht sind und auf die eine an der strafbaren Handlung nicht beteiligte Person Rechtsansprüche hat, dürfen nur eingezogen werden, wenn die betreffende Person keine Gewähr dafür bietet, daß die Gegenstände nicht zur Begehung von Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 oder Z 7 verwendet werden.
+(4) Kann keine bestimmte Person verfolgt oder bestraft werden, so kann, ohne daß eine rechtskräftige Verwaltungsstrafe wegen Verstoßes gegen § 52 Abs. 1 Z 5 oder Z 7 im Sinne des Abs. 1 vorliegt, auf die Einziehung auch selbständig erkannt werden, wenn mit den Gegenständen gegen § 52 Abs. 1 Z 5 oder Z 7 verstoßen wurde. Die Zustellung solcher Bescheide hat durch öffentliche Bekanntmachung zu erfolgen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12050518","since":"1990-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR12052654","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
-§ 55. (1) Beschlagnahmte Gegenstände, die nicht eingezogen werden und die auch nicht gemäß § 17 Abs. 1 oder 2 VStG für verfallen erklärt werden können, sind demjenigen, der ihren rechtmäßigen Erwerb nachweist, dann herauszugeben, wenn keiner der an der Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 Beteiligten (Veranstalter, Inhaber) innerhalb der letzten fünf Jahre (§ 55 VStG) schon einmal wegen einer solchen Verwaltungsübertretung bestraft worden ist. Die Herausgabe hat mit dem Hinweis zu erfolgen, daß im Falle einer weiteren Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 die Gegenstände, mit denen gegen § 52 Abs. 1 Z 5 verstoßen wird, eingezogen werden. Davon ist auch der Eigentümer der herausgegebenen Gegenstände zu verständigen, soweit er ermittelbar ist und ihm die Gegenstände nicht herausgegeben wurden.
+§ 55. (1) Beschlagnahmte Gegenstände, die nicht eingezogen werden und die auch nicht gemäß § 17 Abs. 1 oder 2 VStG für verfallen erklärt werden können, sind demjenigen, der ihren rechtmäßigen Erwerb nachweist, dann herauszugeben, wenn keiner der an der Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 oder Z 7 Beteiligten (Veranstalter, Inhaber) innerhalb der letzten fünf Jahre (§ 55 VStG) schon einmal wegen einer solchen Verwaltungsübertretung bestraft worden ist. Die Herausgabe hat mit dem Hinweis zu erfolgen, daß im Falle einer weiteren Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 oder Z 7 die Gegenstände, mit denen gegen § 52 Abs. 1 Z 5 oder Z 7 verstoßen wird, eingezogen werden. Davon ist auch der Eigentümer der herausgegebenen Gegenstände zu verständigen, soweit er ermittelbar ist und ihm die Gegenstände nicht herausgegeben wurden.
 (2) Sind beschlagnahmte Gegenstande gemäß Abs. 1 innerhalb eines Zeitraumes von drei Jahren nach Rechtskraft der Bestrafung niemanden herauszugeben, so gehen sie in das Eigentum des Bundes über.
 (3) Geld, das sich in beschlagnahmten Gegenständen befindet, ist dem Veranstalter auf die Geldstrafe anzurechnen, ansonsten auszufolgen. Meldet sich der Veranstalter innerhalb eines Zeitraumes von drei Jahren nach Bestrafung oder nach selbständiger Einziehung nicht bei der Behörde, so geht das Geld in das Eigentum des Bundes über.
 
