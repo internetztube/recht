@@ -244,22 +244,6 @@ C+E, C1+E und D+E je Klasse oder Unterklasse ........... 700 S
 - 3. für die entgangenen Dienstleistungen eines Fahrprüfers, der die Tätigkeit während seiner Dienstzeit ausübt, der Gebietskörperschaft, der dieser angehört, 65 vH der Gebühren der in Abs. 1 genannten Beträge.
 (4) Für die Deckung des Aufwandes (Organisation, Gebührenabrechnung, Fahrprüferbestellung, Fahrprüferfortbildung) stehen dem Landeshauptmann oder der von diesem hiefür bestellten Stelle diejenigen Gebührenanteile zu, die nicht gemäß Abs. 3 anderweitig zuzuordnen sind, einschließlich der verfallenen Prüfungsgebühren.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR12158911","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
-
-**4. Abschnitt**
-**Übergangs- und Schlußbestimmungen**
-**Mündliche theoretische Fahrprüfung**
-§ 16. (1) Personen, die vor dem 25. Mai 1998 bereits einmal die theoretische Prüfung mündlich abgelegt haben, können diese auf Antrag wieder mündlich ablegen.
-(2) Für die mündliche theoretische Fahrprüfung gelten folgende Vorschriften:
-- 1. Für die mündliche Prüfung gemäß § 126 KFG 1967 bestellte rechtskundige und technische Sachverständige dürfen diese auch für Führerscheinklassen, für die sie selbst nicht die Lenkberechtigung besitzen, abnehmen.
-- 2. Mündliche Prüfungen dürfen ohne Anwesenheit des jeweils anderen Prüfers abgenommen werden, auf Verlangen des Kandidaten kann jedoch eine Vertrauensperson des Kandidaten der Prüfung beiwohnen.
-- 3. Der Prüfer hat die Fragen leicht verständlich, eindeutig und so zu stellen, daß der Kandidat bei Vorhandensein der erforderlichen Kenntnisse klar und eindeutig antworten kann. Die Fragen dürfen nur einen bestimmten, eindeutig umrissenen Prüfungsgegenstand betreffen; sie können auch unter Verwendung geeigneter Behelfe, wie insbesondere von Modellen, Plänen und bildlichen Darstellungen, gestellt werden, wenn dadurch das Prüfungsziel leichter erreicht werden kann. Die Fragen sind so zu wählen, daß sich der Prüfer ein Urteil über den Umfang der Kenntnisse des Prüfungswerbers hinsichtlich des gesamten Prüfungsstoffes bilden kann.
-- 4. Eine Frage ist als richtig beantwortet zu werten, wenn die Antwort erkennen läßt, daß der Prüfungswerber den Gegenstand der Frage hinsichtlich seines Sinnes und Inhaltes so erfaßt hat, daß er voraussichtlich imstande sein wird, die betreffende Vorschrift zu befolgen oder daß der Prüfungswerber über die für das sichere Lenken von Kraftfahrzeugen und das richtige Verhalten bei den im Straßenverkehr zu erwartenden besonderen Umständen und Gefahren erforderlichen Kenntnisse verfügt und sie erfolgreich praktisch anwenden kann. Das Fehlen darüber hinausgehender Kenntnisse und Fähigkeiten darf nicht zu Ungunsten des Prüfungswerbers gewertet werden. Eine Frage ist auch als falsch beantwortet zu werten, wenn der Prüfungswerber in seiner Antwort angibt, daß in einer konkreten Verkehrslage ein bestimmtes Verhalten vorgeschrieben ist, obwohl dieses Verhalten weder vorgeschrieben noch aus Gründen der Verkehrs- und Betriebssicherheit geboten ist.
-- 5. Das Gutachten gemäß § 10 Abs. 1 FSG über die theoretische fachliche Befähigung ist von einem rechtskundigen und von einem technischen Sachverständigen gemeinsam zu erstatten.
-- 6. Sind die Prüfer hinsichtlich der Wiederholungsfrist für eine nicht bestandene Prüfung verschiedener Ansicht, so ist die eine längere Frist vertretende Ansicht maßgebend.
-- 7. Die Vergütung gemäß § 129 Abs. 1 lit. a KFG 1967 für die Sachverständigen gebührt nur für die mündliche theoretische Fahrprüfung; für die praktische Fahrprüfung ist die Vergütung gemäß § 15 zu leisten.
-
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12158914","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
