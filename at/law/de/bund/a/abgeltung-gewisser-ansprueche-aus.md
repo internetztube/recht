@@ -92,7 +92,7 @@ Die Beifügung einer religiösen Beteuerung ist zulässig.
 (3) Die Gutachten sind für die Kommission bindend, solange nicht von ihr auf Grund des vom Bundesministerium für Finanzen beantragten neuerlichen Gutachtens über die gleiche Rechtsfrage von dem vorherigen Gutachten abgegangen wird.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12006281","since":"1963-12-31"} -->
+<!-- {"label":"§ 12","id":"NOR12014968","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 § 12. Die Kommission hat Anträge gemäß § 6 insbesondere zurückzuweisen, wenn sie feststellt, daß
 - a) die Anmeldung nicht spätestens am 29. Juni 1963 beim Fonds eingelangt ist;
@@ -102,7 +102,7 @@ Die Beifügung einer religiösen Beteuerung ist zulässig.
 - e) ein Verpflichteter (§ 8 des Siebenten Rückstellungsgesetzes) derzeit noch fortbesteht oder zur Zeit, in der nach diesem Rückstellungsgesetz Ansprüche erhoben werden konnten, noch vorhanden war, es sei denn, daß ein Verpflichteter auf Grund gesetzlicher Vorschriften bereits an Dritte erfüllt hatte;
 - f) der Anmelder laut einer Mitteilung des Hilfsfonds (Hilfsfondsgesetz, BGBl. Nr. 25/1956, und Bundesgesetz vom 13. Juni 1962, BGBl. Nr. 178, mit dem das Hilfsfondsgesetz ergänzt wird) von diesem eine Zuwendung erhalten hat;
 - g) der Antrag auf Entscheidung der Kommission nicht binnen einer Frist von vier Wochen nach Zustellung der Mitteilung (des Anbotes) des Fonds (§ 2) an den Fonds (§ 6) gerichtet worden ist;
-- h) Ansprüche von Erben angemeldet wurden (§ 2 Abs. 2 des Bundesgesetzes BGBl. Nr. 187/1962), die nicht am 18. Juli 1962 den ordentlichen Wohnsitz im Gebiete der Republik Österreich hatten.
+- h) Ansprüche von Erben angemeldet wurden (§ 2 Abs. 2 des Bundesgesetzes BGBl. Nr. 187/1962), die nicht am 18. Juli 1962 den Hauptwohnsitz im Gebiete der Republik Österreich hatten.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12006282","since":"1963-12-31"} -->

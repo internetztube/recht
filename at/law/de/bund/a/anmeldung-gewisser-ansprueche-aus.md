@@ -18,12 +18,12 @@ language_status: "official"
 § 1. Die Bestimmungen dieses Bundesgesetzes regeln die Anmeldung von Ansprüchen aus Dienstverhältnissen in der Privatwirtschaft, die nach dem Siebenten Rückstellungsgesetz, BGBl. Nr. 207/1949, deshalb nicht geltend gemacht werden konnten, weil ein Verpflichteter nicht vorhanden war oder weil der Dienstgeber (Nachfolger) oder die Pensionseinrichtung auf Grund gesetzlicher Verpflichtungen bereits an Dritte erfüllt hatte (§ 8 Abs. 3 des Siebenten Rückstellungsgesetzes).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12006118","since":"1962-07-18"} -->
+<!-- {"label":"§ 2","id":"NOR12014967","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 § 2. (1) Anmeldeberechtigt sind Personen, die
 - a) bei Zutreffen der Voraussetzungen des § 1 des Siebenten Rückstellungsgesetzes innerhalb von sechs Monaten nach Beendigung des Dienstverhältnisses entweder keine oder nur eine solche Beschäftigung erhalten haben, deren Entlohnung um mindestens 20 vom Hundert geringer als die des beendigten Dienstverhältnisses war, und
 - b) keine Zuwendung aus dem Hilfsfonds (BGBl. Nr. 25/1956 und 178/1962) erhalten haben oder erhalten können.
-(2) Ist ein Anmeldeberechtigter (Abs. 1) vor dem Inkrafttreten dieses Bundesgesetzes verstorben, so können seine Erben (Vermächtnisnehmer) nur dann eine Anmeldung einbringen, wenn auf den Verstorbenen die Voraussetzungen nach Abs. 1 lit. a zugetroffen sind und sie selbst am Tage des Inkrafttretens dieses Bundesgesetzes den ordentlichen Wohnsitz im Gebiete der Republik Österreich haben.
+(2) Ist ein Anmeldeberechtigter (Abs. 1) vor dem Inkrafttreten dieses Bundesgesetzes verstorben, so können seine Erben (Vermächtnisnehmer) nur dann eine Anmeldung einbringen, wenn auf den Verstorbenen die Voraussetzungen nach Abs. 1 lit. a zugetroffen sind und sie selbst am Tage des Inkrafttretens dieses Bundesgesetzes den Hauptwohnsitz im Gebiete der Republik Österreich haben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12006119","since":"1962-07-18"} -->
