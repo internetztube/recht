@@ -1108,7 +1108,7 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung auf Grund des § 76a Abs. 5 oder des § 76b Abs. 3 und 4 nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 oder vom § 76b Abs. 3 erster Satz die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR12106095","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 76d","id":"NOR12110639","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach § 68e gebühren im halben Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
@@ -1119,7 +1119,7 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 - 1. an die Stelle des Begriffes der Herabsetzung der Wochendienstzeit auf die Hälfte der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
 (4) Ein Zuschlag gemäß § 16 Gehaltsgesetz 1956 für zusätzliche Dienstleistungen (zB auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft) gebührt nur dann, wenn damit das Ausmaß des regelmäßigen Dienstes bei voller Auslastung überschritten wird.
-(5) § 11c des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, ist mit der Maßgabe anzuwenden, daß bei einem Richter an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung und an die Stelle des Begriffes der wöchentlichen Normalarbeitszeit der Begriff des regelmäßigen Dienstes treten.
+(5) § 12 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, ist mit der Maßgabe anzuwenden, daß bei einem Richter an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung und an die Stelle des Begriffes der wöchentlichen Normalarbeitszeit der Begriff des regelmäßigen Dienstes treten.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12107826","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
