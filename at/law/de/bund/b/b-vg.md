@@ -1071,9 +1071,9 @@ er ist vom Antragsteller sofort der zuständigen Landesregierung oder der Bundes
 (6) Die Bestimmung des Artikels 89 Absatz 1 gilt nicht für die Prüfung der Verfassungsmäßigkeit von Gesetzen durch den Verfassungsgerichtshof.
 
 ## Art. 141
-<!-- {"label":"Art. 141","id":"NOR12002532","since":"1930-01-03"} -->
+<!-- {"label":"Art. 141","id":"NOR12003041","since":"1931-04-05","amended_by":"BGBl. Nr. 103/1931"} -->
 
-Artikel 141. (1) Der Verfassungsgerichtshof erkennt über Anfechtungen von Wahlen zum Nationalrat, zum Länder- und Ständerat, zu den Landtagen und allen anderen allgemeinen Vertretungskörpern und auf Antrag eines dieser Vertretungskörper auf Erklärung des Mandatsverlustes eines seiner Mitglieder.
+Artikel 141. (1) Der Verfassungsgerichtshof erkennt über Anfechtungen der Wahl des Bundespräsidenten, von Wahlen zum Nationalrat, zum Länder- und Ständerat und zu den Landtagen sowie auf Antrag eines dieser gesetzgebenden Vertretungskörper auf Erklärung des Mandatsverlustes eines seiner Mitglieder. Er erkennt auch über Anfechtungen von Wahlen zu allen anderen allgemeinen Vertretungskörpern, ferner auf Antrag eines dieser Vertretungskörper auf Erklärung des Mandatsverlustes eines seiner Mitglieder, schließlich über Anfechtung von Bescheiden der Verwaltungsbehörden, durch die der Verlust der Mitgliedschaft zu diesen Vertretungskörpern ausgesprochen wurde, nach Erschöpfung des administrativen Instanzenzuges. In dem Verfahren vor den Verwaltungsbehörden hat der Vertretungskörper Parteistellung.
 (2) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren oder Volksabstimmungen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muß.
 
 ## Art. 142
