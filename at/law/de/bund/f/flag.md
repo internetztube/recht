@@ -28,6 +28,14 @@ language_status: "official"
 § 11. (1) Begehren für dasselbe Kind beide Elternteile, zu deren gemeinsamen Haushalt das Kind gehört, die Familienbeihilfe, so ist sie dem Elternteil zu gewähren, der das Kind überwiegend pflegt. Eine rückwirkende Gewährung der Familienbeihilfe (§ 10 Abs. 3) ist nur für Zeiträume zulässig, für die die Familienbeihilfe für das Kind noch von keinem Anspruchsberechtigten bezogen worden ist.
 (2) Ein Anspruchsberechtigter kann zugunsten eines anderen Anspruchsberechtigten auf die Familienbeihilfe verzichten, wenn dieser die Familienbeihilfe für dasselbe Kind begehrt; der Verzicht kann widerrufen werden.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12095376","since":"1981-01-01","amended_by":"BGBl. Nr. 269/1980"} -->
+
+§ 12. (1) Das Vormundschafts- oder Pflegschaftsgericht hat eine geeignete Person zu ermächtigen, die Familienbeihilfe an Stelle des Anspruchsberechtigten in Empfang zu nehmen, wenn dieser zum Unterhalt oder zur Pflege des minderjährigen Kindes, für welches ihm die Familienbeihilfe gewährt wird, nicht angemessen beiträgt. Das Gericht hat von Amts wegen zu entscheiden, wenn es Kenntnis dieser Voraussetzungen erlangt.
+(2) Das Gericht hat den Beschluß nach Abs. 1 nach Eintritt der Rechtskraft dem Wohnsitzfinanzamt des Anspruchsberechtigten (§ 13 Abs. 1) zuzuleiten. Das Finanzamt hat sodann die Auszahlung der Familienbeihilfe an die durch das Gericht ermächtigte Person zu verfügen.
+(3) Erstreckt sich die Auszahlungsverfügung gemäß Abs. 2 nicht auf die gesamte, dem Anspruchsberechtigten zustehende Familienbeihilfe, sondern nur auf die Familienbeihilfe für einzelne Kinder, so sind die aus Gründen des Alters oder einer erheblichen Behinderung vorgesehenen Erhöhungen den Kindern zuzurechnen, für welche die Erhöhungen gewährt werden.
+(4) Das Gericht hat die Ermächtigung gemäß Abs. 1 zu widerrufen oder abzuändern, wenn sich die Voraussetzungen geändert haben; sind die Voraussetzungen für die Gewährung der Familienbeihilfe überhaupt weggefallen, verliert der Beschluß seine Wirksamkeit.
+
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR12095377","since":"1978-01-01","amended_by":"BGBl. Nr. 646/1977"} -->
 
