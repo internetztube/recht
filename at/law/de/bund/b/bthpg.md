@@ -139,7 +139,7 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (5) Der Ruhegenuß darf die Ruhegenußbemessungsgrundlage und den letzten vollen Dienstbezug, verringert um den Pensionsbeitrag, nicht übersteigen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12094440","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
+<!-- {"label":"§ 6a","id":"NOR12110033","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 **Nebengebührenzulage**
 § 6a. (1) Einem Bundestheaterbediensteten, der Anspruch auf Ruhegenuß hat, gebührt eine Nebengebührenzulage. Bundestheaterbediensteten, die gegen Auftrittshonorar verpflichtet oder bei denen Nebengebühren vertraglich ausgeschlossen waren, gebührt keine Nebengebührenzulage zum Ruhegenuß. Ihren Hinterbliebenen und Angehörigen gebührt keine Nebengebührenzulage zum Versorgungsgenuß.
@@ -232,6 +232,15 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 
 **Allgemeine Pensionsvorschriften.**
 § 17. Sofern dieses Bundesgesetz nichts anderes bestimmt, sind die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils geltenden bundesgesetzlichen Vorschriften sinngemäß anzuwenden.
+
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR12107235","since":"1995-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
+
+**Waisenversorgungsgenuß**
+§ 17b. Der Waisenversorgungsgenuß beträgt
+- 1. für jede Halbwaise 24%,
+- 2. für jede Vollwaise 36%
+des Ruhegenusses.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12094452","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
