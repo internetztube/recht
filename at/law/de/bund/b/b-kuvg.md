@@ -20,6 +20,13 @@ language_status: "official"
 **An- und Abmeldung durch die Dienstgeber**
 § 11. Die Dienstgeber (§ 13) haben jeden von ihnen beschäftigten, in der Kranken- oder Unfallversicherung Versicherten binnen einer Woche nach Beginn der Versicherung bei der Versicherungsanstalt anzumelden und binnen einer Woche nach dem Ende der Versicherung bei dieser abzumelden.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12095473","since":"1971-01-01","amended_by":"BGBl. Nr. 388/1970"} -->
+
+**Meldung von Änderungen**
+§ 12. (1) Die Dienstgeber (§ 13) haben während des Bestandes der Versicherung jede für diese bedeutsame Änderung im Dienstverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Gehaltsanspruches, Antritt und Dauer eines Urlaubes gegen Einstellung der Bezüge, binnen einer Woche der Versicherungsanstalt zu melden.
+(2) Die Versicherungsanstalt kann mit dem Dienstgeber (§ 13) ein schriftliches Übereinkommen treffen, wonach er an Stelle der in Abs. 1 vorgeschriebenen Meldungen Listen an den Zahltagen oder nach Ablauf eines jeden Kalendermonates vorlegt. Die Versicherungsanstalt kann für diese Listen Vordrucke auflegen.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12095477","since":"1967-07-01"} -->
 
@@ -41,6 +48,14 @@ language_status: "official"
 
 **Abzug des Versichertenbeitrages**
 § 24. Der auf den Versicherten entfallende Beitragsteil ist vom Dienstgeber monatlich von den Bezügen des Versicherten abzuziehen. Soweit die Beiträge des Versicherten auf diesem Wege nicht eingebracht werden können, belasten sie den Dienstgeber. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Bezugszahlung nicht mehr Beiträge abgezogen werden, als auf zwei Kalendermonate entfallen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12095491","since":"1971-01-01","amended_by":"BGBl. Nr. 388/1970"} -->
+
+**2. UNTERABSCHNITT**
+**Mittel der Unfallversicherung**
+**Beitragspflicht**
+§ 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12095500","since":"1967-07-01"} -->
@@ -288,11 +303,14 @@ language_status: "official"
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161169","since":"1969-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161171","since":"1971-01-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 24/1969, zu BGBl. Nr. 200/1967)**
-Personen, die nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 284/1968 in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen wurden und die bei einem Versicherungsunternehmen am 1. Juli 1968 vertragsmäßig unter Einschluß von Dienstunfällen unfallversichert sind, können den Versicherungsvertrag bis zum 31. Dezember 1969 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten. Über Verlangen des Versicherungsunternehmens ist der Bestand der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz nachzuweisen.
+**(Anm.: aus BGBl. Nr. 388/1970, zu BGBl. Nr. 200/1967)**
+(1) Ehrenamtlich tätige Bewährungshelfer, die nach den Bestimmungen dieses Bundesgesetzes in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen werden und die bei einem Versicherungsunternehmen am 1. Jänner 1971 vertragsmäßig unter Einschluß von Dienstunfällen unfallversichert sind, können den Versicherungsvertrag bis zum 31. Dezember 1971 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Das Recht der Aufkündigung steht auch privaten Vereinigungen, denen die Führung der Bewährungshilfe übertragen ist, hinsichtlich der von ihnen für ehrenamtlich tätige Bewährungshelfer abgeschlossenen Versicherungsverträge zu, sofern diese Personen nach den Bestimmungen dieses Bundesgesetzes in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen werden. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten. Über Verlangen des Versicherungsunternehmens ist der Bestand der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz nachzuweisen.
+(2) Die erstmaligen Meldungen der Beitragsgrundlage für die nur in der Unfallversicherung Pflichtversicherten sind von den Dienstgebern bis 31. Jänner 1971 zu erstatten. Die Beiträge zur Unfallversicherung für die Monate Jänner und Feber 1971 sind bei der Versicherungsanstalt bis zum 15. März 1971 einzuzahlen.
+(3) Die von der Versicherungsanstalt für das Kalenderjahr 1970 eingehobenen Vorschüsse auf die Beiträge zur Unfallversicherung sind nach den vor dem 1. Jänner 1971 in Geltung gestandenen Vorschriften bis 30. September 1971 abzurechnen.
+(4) Personen, die im Monat Dezember 1970 Anspruch auf eine laufende Geldleistung aus der Unfallversicherung haben, gebührt diese Geldleistung ab 1. Jänner 1971 für die weitere Anspruchsdauer in der sich bei früherem Wirksamkeitsbeginn der Bestimmung des § 93 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 11 lit. b dieses Bundesgesetzes ergebenden Höhe, wenn dies für den Leistungsempfänger günstiger ist.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161167","since":"1968-07-01"} -->
