@@ -1122,7 +1122,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 § 216. Wer Eintragungen oder Aufbewahrungen in der Form des § 189 Abs. 3 vorgenommen hat muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, die benötigte Anzahl ohne Hilfsmittel lesbarer, dauerhafter Wiedergaben beibringen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR12038631","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 221","id":"NOR40009645","since":"2000-07-12","amended_by":"BGBl. I Nr. 61/2000"} -->
 
 **ZWEITER ABSCHNITT**
 **Ergänzende Vorschriften für Kapitalgesellschaften**
@@ -1131,12 +1131,12 @@ ERSTER TITEL
 Größenklassen
 Umschreibung
 § 221. (1) Kleine Kapitalgesellschaften sind solche, die mindestens zwei der drei nachstehenden Merkmale nicht überschreiten:
-- 1. 37 Millionen Schilling Bilanzsumme;
-- 2. 74 Millionen Schilling Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
+- 1. 3,125 Millionen Euro Bilanzsumme;
+- 2. 6,250 Millionen Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
 - 3. im Jahresdurchschnitt 50 Arbeitnehmer.
 (2) Mittelgroße Kapitalgesellschaften sind solche, die mindestens zwei der drei in Abs. 1 bezeichneten Merkmale überschreiten und mindestens zwei der drei nachstehenden Merkmale nicht überschreiten:
-- 1. 150 Millionen Schilling Bilanzsumme;
-- 2. 300 Millionen Schilling Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
+- 1. 12,5 Millionen Euro Bilanzsumme;
+- 2. 25 Millionen Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
 - 3. im Jahresdurchschnitt 250 Arbeitnehmer.
 (3) Große Kapitalgesellschaften sind solche, die mindestens zwei der drei in Abs. 2 bezeichneten Merkmale überschreiten. Eine Kapitalgesellschaft gilt stets als groß, wenn Aktien oder andere von ihr ausgegebene Wertpapiere an einer Börse in einem Mitgliedstaat der Europäischen Union oder eines Vertragsstaats des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, zum amtlichen Handel zugelassen oder in den geregelten Freiverkehr einbezogen sind.
 (4) Die Rechtsfolgen der Größenmerkmale (Abs. 1 bis Abs. 3 erster Satz) treten ab dem folgenden Geschäftsjahr ein, wenn diese Merkmale
@@ -1593,19 +1593,19 @@ jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minder
 (3) Der Bundesminister für Justiz kann durch Verordnung feststellen, welche Voraussetzungen Konzernabschlüsse und Konzernlageberichte im einzelnen erfüllen müssen, um Abs. 1 Z 3 zu entsprechen. Dies kann auch durch die Bezeichnung bestimmter Rechnungslegungsgrundsätze geschehen, bei deren Anwendung Abs. 1 Z 3 entsprochen wird.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR12038649","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 246","id":"NOR40009646","since":"2000-07-12","amended_by":"BGBl. I Nr. 61/2000"} -->
 
 **Größenabhängige Befreiungen**
 § 246. (1) Ein Mutterunternehmen ist von der Pflicht, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, befreit, wenn
 - 1. am Abschlußstichtag seines Jahresabschlusses und am vorhergehenden Abschlußstichtag
 mindestens zwei der drei nachstehenden Merkmale zutreffen:
-  - a) Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 450 Millionen Schilling.
-  - b) Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 900 Millionen Schilling.
-  - c) Das Mutterunternehmen und die Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 500 Arbeitnehmer beschäftigt; oder
+  - a) Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 15 Millionen Euro.
+  - b) Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 30 Millionen Euro.
+  - c) Das Mutterunternehmen und die Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt; oder
 - 2. am Abschlußstichtag eines von ihm aufzustellenden Konzernabschlusses und am vorhergehenden Abschlußstichtag mindestens zwei der drei nachstehenden Merkmale zutreffen:
-  - a) Die Bilanzsumme übersteigt nicht 375 Millionen Schilling.
-  - b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 750 Millionen Schilling.
-  - c) Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 500 Arbeitnehmer beschäftigt.
+  - a) Die Bilanzsumme übersteigt nicht 12,5 Millionen Euro.
+  - b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 25 Millionen Euro.
+  - c) Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt.
 (2) Die Rechtsfolgen der Merkmale gemäß Abs. 1 Z 1 und 2 treten, wenn diese Merkmale an den Abschlußstichtagen von zwei aufeinanderfolgenden Geschäftsjahren zutreffen, ab dem folgenden Geschäftsjahr ein.
 (3) Abs. 1 ist nicht anzuwenden, wenn am Abschlußstichtag Aktien oder andere von dem Mutterunternehmen oder einem in den Konzernabschluß des Mutterunternehmens einbezogenen Tochterunternehmens ausgegebene Wertpapiere an einer Börse in einem Mitgliedstaat der Europäischen Union oder eines Vertragsstaats des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, zum amtlichen Handel zugelassen oder in den geregelten Freiverkehr einbezogen sind.
 (4) § 221 Abs. 7 gilt sinngemäß für die in Abs. 1 Z 1 und 2 angeführten Merkmale.
@@ -5553,10 +5553,11 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR12040144","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 906","id":"NOR40009647","since":"2000-07-12","amended_by":"BGBl. I Nr. 61/2000"} -->
 
 **Inkrafttreten**
-§ 906. § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
+§ 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
+(2) Die durch das Bundesgesetz BGBl. I Nr. 61/2000 geänderten Schwellenwerte des § 221 Abs. 1 und 2 und des § 246 Abs. 1 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1999 beginnen.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160376","since":"1999-03-27"} -->
