@@ -252,11 +252,10 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160457","since":"1963-06-02"} -->
+<!-- {"label":"Art. 3","id":"NOR12160462","since":"1983-09-01"} -->
 
-**Artikel III.**
-**(Anm.: aus BGBl. Nr. 115/1963, zu den §§ 16, 28 und 34, BGBl. Nr. 267/1957)**
-(1) Die Bestimmungen des Artikels I Z 2 und 3 sind erstmals anzuwenden
-- a) auf Wechsel, die zwei Monate nach Inkrafttreten dieses Bundesgesetzes im Inland dem Wechselnehmer übergeben oder mit einem Indossament oder mit einem Akzept versehen werden;
-- b) auf unvollständige Wechsel, die zwei Monate nach Inkrafttreten dieses Bundesgesetzes im Inland vervollständigt werden.
-(Anm.: Abs. 2 gegenstandslos)
+**ARTIKEL III**
+**Gebührenrechtliche Bestimmungen**
+**(Anm.: aus BGBl. Nr. 170/1983, zu § 14 TP 2, BGBl. Nr. 267/1957)**
+A. Der Erwerb der Staatsbürgerschaft durch Erklärung nach Artikel II ist von den Stempelgebühren gemäß § 14 TP 2 Gebührengesetz 1957 befreit.
+(Anm.: B. Änderung des Gebührengesetzes, BGBl. Nr. 267/1957.)
