@@ -27,10 +27,10 @@ language_status: "official"
 (2) Ein Anspruch auf Entschädigung nach diesem Gesetz besteht ferner nicht für Anteilsrechte an den in der Anlage aufgezählten Kapitalgesellschaften.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40220759","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 3","id":"NOR40220760","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 3. (1) Die Höhe der Entschädigung wird in Schillingen, soweit im folgenden nichts anderes bestimmt ist, mit dem Zweidreiviertelfachen des Nennwertes, auf den die verstaatlichten Anteilsrechte am 16. September 1946 gelautet haben, fortgesetzt.
-(2) Für verstaatlichte Anteilsrechte an Banken wird die Entschädigung mit dem Eineinhalbfachen des Nennwertes, auf den die Anteilsrechte am 16. September 1946 gelautet haben, festgesetzt.
+(2) Für verstaatlichte Anteilsrechte an Kreditinstituten wird die Entschädigung mit dem Eineinhalbfachen des Nennwertes, auf den die Anteilsrechte am 16. September 1946 gelautet haben, festgesetzt.
 (3) Zu der sich nach Abs. 1 und 2 ergebenden Entschädigung (Grundentschädigung) sind 32 v. H. zur Befriedigung aller Zinsenansprüche für die Zeit vom 16. September 1946 bis 31. Dezember 1954 sowie zur Abgeltung aller sonstigen Ansprüche aus dem früheren Eigentum an den verstaatlichten Anteilsrechten zuzuschlagen (Zuschlag).
 (4) Die Entschädigung (Abs. 1 bis 3) ist ab 1. Jänner 1955 mit 4 v. H. jährlich zu verzinsen.
 
@@ -58,9 +58,9 @@ language_status: "official"
 (3) Der Anspruch auf Entschädigung erlischt – außer im Falle des Abs. 2 zweiter Satz –, wenn er nicht innerhalb der Anmeldefrist angemeldet oder wenn eine fehlerhafte oder unvollständige Anmeldung nicht innerhalb von drei Monaten nach schriftlicher Aufforderung zur Verbesserung berechtigt wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40220761","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 7","id":"NOR40220762","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
-§ 7. (1) Die Banken, bei denen die Anmeldungen durchgeführt worden sind (Anmeldestellen), haben die von ihnen als bereinigt gekennzeichneten Wertpapiere, die einen Entschädigungsanspruch nach diesem Bundesgesetz verkörpern, der Österreichischen Kontrollbank Aktiengesellschaft in Wien einzuliefern; soweit gemäß den Bestimmungen des Wertpapierbereinigungsgesetzes für bereinigte Stücke Ersatzstücke auszugeben wären, werden diese durch die Sammelurkunde gemäß § 18 Abs. 4 des Wertpapierbereinigungsgesetzes ersetzt.
+§ 7. (1) Die Kreditinstitute, bei denen die Anmeldungen durchgeführt worden sind (Anmeldestellen), haben die von ihnen als bereinigt gekennzeichneten Wertpapiere, die einen Entschädigungsanspruch nach diesem Bundesgesetz verkörpern, der Österreichischen Kontrollbank Aktiengesellschaft in Wien einzuliefern; soweit gemäß den Bestimmungen des Wertpapierbereinigungsgesetzes für bereinigte Stücke Ersatzstücke auszugeben wären, werden diese durch die Sammelurkunde gemäß § 18 Abs. 4 des Wertpapierbereinigungsgesetzes ersetzt.
 (2) Das Bundesministerium für Finanzen hat für bereinigte Wertpapiere binnen zwei Monaten nach ihrer Einlieferung, frühestens einen Monat nach Ablauf der Anmeldefrist, die nach diesem Bundesgesetz zustehende Entschädigung den Anmeldestellen im Wege der Österreichischen Kontrollbank Aktiengesellschaft zugunsten der Entschädigungsberechtigten zur Verfügung zu stellen. Mit der Verrechnung der Entschädigung zwischen der Österreichischen Kontrollbank Aktiengesellschaft und der Anmeldestelle ist die Entschädigungspflicht des Bundes nach § 1 Abs. 1 erfüllt.
 (3) Wird für ein eingeliefertes Wertpapier innerhalb der Frist nach Abs. 2 eine Entschädigung gemäß Abs. 2 nicht geleistet, so hat die Österreichische Kontrollbank Aktiengesellschaft die Anmeldestelle und diese den Anmelder davon ungesäumt mittels eingeschriebenen Briefes zu verständigen. Der Anmelder kann – bei sonstigem Anspruchsverlust – innerhalb von fünf Jahren nach Empfang dieser Verständigung den behaupteten Anspruch gegen den Bund im ordentlichen Rechtswege geltend machen.
 (4) Für die den Nachzüglern (§ 5 Abs. 5) als Entschädigung gebührenden Bundesschuldverschreibungen gilt § 19 Abs. 2 des Wertpapierbereinigungsgesetzes sinngemäß.
@@ -93,10 +93,10 @@ language_status: "official"
 § 11. Das entschädigungspflichtige Bundesland kann die Entschädigung in von ihm auszugebenden, mindestens vierprozentigen und ab 1. Jänner 1955 in längstens zehn Jahren tilgbaren Schuldverschreibungen, in Bundesschuldverschreibungen (§ 4) oder in Bargeld leisten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40220763","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 12","id":"NOR40220764","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 12. (1) Die Österreichische Kontrollbank Aktiengesellschaft hat das entschädigungspflichtige Bundesland unverzüglich nach der Wertpapier-Einlieferung (§ 7 Abs. 1) von deren Ergebnis zu verständigen.
-(2) Das entschädigungspflichtige Bundesland hat für bereinigte Wertpapiere binnen zwei Monaten nach ihrer Einlieferung, frühestens einen Monat nach Ablauf der Anmeldefrist, die nach diesem Bundesgesetz zustehende Entschädigung den Anmeldestellen im Wege der Österreichischen Kontrollbank Aktiengesellschaft zugunsten der Entschädigungsberechtigten zur Verfügung zu stellen. Die Österreichische Kontrollbank Aktiengesellschaft hat dagegen die bereinigten Wertpapiere (Sammelurkunde) dem Bundesland auszufolgen. Mit der Verrechnung der Entschädigung zwischen der Österreichischen Kontrollbank Aktiengesellschaft und der Bank (Anmeldestelle) ist die Entschädigungspflicht des Bundeslandes nach § 9 Abs. 1 erfüllt.
+(2) Das entschädigungspflichtige Bundesland hat für bereinigte Wertpapiere binnen zwei Monaten nach ihrer Einlieferung, frühestens einen Monat nach Ablauf der Anmeldefrist, die nach diesem Bundesgesetz zustehende Entschädigung den Anmeldestellen im Wege der Österreichischen Kontrollbank Aktiengesellschaft zugunsten der Entschädigungsberechtigten zur Verfügung zu stellen. Die Österreichische Kontrollbank Aktiengesellschaft hat dagegen die bereinigten Wertpapiere (Sammelurkunde) dem Bundesland auszufolgen. Mit der Verrechnung der Entschädigung zwischen der Österreichischen Kontrollbank Aktiengesellschaft und dem Kreditinstitut (Anmeldestelle) ist die Entschädigungspflicht des Bundeslandes nach § 9 Abs. 1 erfüllt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12068661","since":"1954-08-27"} -->

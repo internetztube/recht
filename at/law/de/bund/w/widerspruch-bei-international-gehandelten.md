@@ -40,10 +40,10 @@ language_status: "official"
 (3) Über die Anträge ist durch den Einzelrichter im Verfahren außer Streitsachen zu entscheiden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40220773","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 4","id":"NOR40220774","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 4. (1) Auf Grund eines Antrags nach § 3 Abs. 1 ist auszusprechen, daß die internationale Veröffentlichung einzustellen ist, wenn der derzeitige Inhaber glaubhaft macht, daß er das Papier rechtmäßig und gutgläubig erworben hat.
-(2) Dem rechtmäßigen Erwerb durch den derzeitigen Inhaber steht die Hinterlegung des Wertpapiers vor der internationalen Veröffentlichung bei einer inländischen Bank gleich, die den Wertpapiergiroverkehr betreibt und Wertpapiere gleicher Art ohne nummernmäßige Übereinstimmung zurückgeben kann.
+(2) Dem rechtmäßigen Erwerb durch den derzeitigen Inhaber steht die Hinterlegung des Wertpapiers vor der internationalen Veröffentlichung bei einem inländischen Kreditinstitut gleich, die den Wertpapiergiroverkehr betreibt und Wertpapiere gleicher Art ohne nummernmäßige Übereinstimmung zurückgeben kann.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12031254","since":"1979-02-11"} -->
