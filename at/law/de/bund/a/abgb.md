@@ -3345,6 +3345,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 844. Servituten, Grenzzeichen und die zum gemeinschaftlichen Gebrauche nötigen Urkunden sind keiner Teilung fähig. Die Urkunden werden, wenn sonst nichts im Wege steht, bei dem ältesten Teilhaber niedergelegt. Die übrigen erhalten auf ihre Kosten beglaubigte Abschriften. Die Grunddienstbarkeiten bestehen mangels Vereinbarung zugunsten aller Teile fort; jedoch darf die Dienstbarkeit dadurch nicht erweitert oder für das dienstbare Gut beschwerlicher werden. Kommt die Ausübung der Dienstbarkeit nur einzelnen Teilen zugute, so erlischt das Recht hinsichtlich der übrigen Teile.
 
+## § 845
+<!-- {"label":"§ 845","id":"NOR12018568","since":"1969-01-01","amended_by":"BGBl. Nr. 306/1968"} -->
+
+§ 845. Bei Teilungen der Grundstücke sind die gegenseitigen Grenzen durch entsprechende Grenzzeichen auf eine deutliche und unwandelbare Art zu bezeichnen.
+
 ## § 846
 <!-- {"label":"§ 846","id":"NOR12018569","since":"1812-01-01"} -->
 
@@ -3392,6 +3397,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 853. (1) Die Kosten des Verfahrens sind von den Nachbarn nach Maß ihrer Grenzlinien zu bestreiten. Der Antragsteller hat die Kosten des Verfahrens zu tragen, wenn sich aus der Verhandlung ergibt, daß die Grenzerneuerung oder Grenzberichtigung nicht notwendig war, weil die Grenze nicht bestritten oder hinlänglich kenntlich gewesen ist, oder weil die anderen Beteiligten zur außergerichtlichen Vermarkung bereit waren. Die Kosten einer Vertretung hat der Vertretene selbst zu tragen.
 (2) Wenn das Verfahren durch Störung des ruhigen Besitzes veranlaßt wurde, kann das Gericht die Kosten ganz oder teilweise der Partei auferlegen, die den Streit veranlaßt hat.
+
+## § 853a
+<!-- {"label":"§ 853a","id":"NOR12018578","since":"1969-01-01","amended_by":"BGBl. Nr. 306/1968"} -->
+
+§ 853a. Für Grenzen von Grundstücken, die im Grenzkataster enthalten sind, finden die Bestimmungen der §§ 850 bis 853 keine Anwendung.
 
 ## § 854
 <!-- {"label":"§ 854","id":"NOR12019264","since":"1812-01-01"} -->
