@@ -175,7 +175,7 @@ Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, a
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 6 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12100119","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
+<!-- {"label":"§ 12a","id":"NOR12103416","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Überstellung
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
@@ -204,7 +204,7 @@ Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit
 (6) Wird ein Beamter in eine niedrigere Verwendungsgruppe überstellt, so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben hätte, wenn er die in der bisherigen Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der niedrigeren Verwendungsgruppe zurückgelegt hätte.
 (7) Ist ein Beamter in eine höhere Besoldungs- oder Verwendungsgruppe überstellt worden und wird er nachher in eine niedrigere Verwendungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Verwendungsgruppe in der Verwendungsgruppe geblieben wäre, aus der er in die höhere Besoldungs- oder Verwendungsgruppe überstellt worden ist.
 (8) Bei Überstellungen nach den Abs. 3, 4, 6 und 7 und bei einer Änderung der besoldungsrechtlichen Stellung nach Abs. 5 ist die in der höchsten Gehaltsstufe einer Besoldungs- oder Verwendungsgruppe oder einer Dienstklasse, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, verbrachte Zeit bis zum Ausmaß von vier Jahren für die Vorrückung und den Anfall der Dienstalterszulage zu berücksichtigen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(9) Ist der jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als der Gehalt, der dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf diesen Gehalt. Ist jedoch der Gehalt, den der Beamte bei einer Überstellung in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe erhält, niedriger als der bisherige Gehalt, so gebührt dem Beamten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf den bisherigen Gehalt. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulage nach § 82c - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen.
+(9) Ist der jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als der Gehalt, der dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf diesen Gehalt. Ist jedoch der Gehalt, den der Beamte bei einer Überstellung in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe erhält, niedriger als der bisherige Gehalt, so gebührt dem Beamten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf den bisherigen Gehalt. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulage nach § 82c - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulagen nach §§ 44 und 82c dieses Bundesgesetzes sowie nach §§ 68 und 68a des Richterdienstgesetzes - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12102963","since":"1987-12-01","amended_by":"BGBl. Nr. 237/1987"} -->
@@ -815,7 +815,7 @@ Richteramtsanwärter und Richter
 § 41. Die besoldungsrechtlichen Sonderbestimmungen für Richteramtsanwärter und Richter sind im Richterdienstgesetz geregelt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12102973","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
+<!-- {"label":"§ 42","id":"NOR12103417","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 UNTERABSCHNITT B
 Staatsanwälte
@@ -854,7 +854,7 @@ Das Gehalt des Leiters der Generalprokuratur beträgt 63 090 S.
 - 3. Gehaltsgruppe III: Stellvertreter des Leiters der Generalprokuratur, Erste Stellvertreter des Leiters der Generalprokuratur.
 (3) Durch die Ernennung eines Staatsanwaltes zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich - sofern sich nicht aus Abs. 1 letzter Satz oder Abs. 4 anderes ergibt - die Gehaltsstufe und der Vorrückungstermin nicht. Abweichend vom ersten Satz gebührt jedoch dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe; eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt nach Maßgabe der gemäß Abs. 6 für die Vorrückung maßgebenden Dienstzeit.
 (4) Dem Leiter der Oberstaatsanwaltschaft und dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft gebührt zumindest der Gehalt der Gehaltsstufe 13. Die Vorrückung in die Gehaltsstufe 14 erfolgt nach Maßgabe der gemäß Abs. 6 für die Vorrückung maßgebenden Dienstzeit. Bei Ernennung auf eine Staatsanwaltsplanstelle anderer Art gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 6 für die Vorrückung maßgebenden Dienstzeit ergeben.
-(5) (Anm.: Aufgehoben durch BGBl. Nr. 164/1986)
+(5) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II. Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 (6) Für die Vorrückung der Staatsanwälte ist die Dienstzeit maßgebend, die sich aus der Anwendung der §§ 8 und 10 und der Bestimmungen über den Vorrückungsstichtag ergibt, soweit sie vier Jahre übersteigt. § 66 Abs. 3 und 4 des Richterdienstgesetzes ist sinngemäß anzuwenden.
 
 ## § 43
@@ -865,30 +865,43 @@ Dienstalterszulage
 (2) Für den Leiter der Generalprokuratur fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem seine Dienstzeit, die gemäß § 42 Abs. 6 für die Vorrückung maßgebend ist, die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12098812","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 44","id":"NOR12103419","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Dienstzulage
-§ 44. (1) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenußfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
-(2) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenußfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
+§ 44. (1) Den Staatsanwälten gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsgruppe I, Gehaltsstufe 1:
+Hundert-
+satz
+1. Staatsanwälte, soweit sie nicht unter Z 2 bis 6
+angeführt sind ......................................... 39,8
+2. a) Leiter einer Staatsanwaltschaft, die nicht unter Z 3
+oder 4 angeführt ist,
+b) Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft ab dem zweiten Jahr nach dem
+Anfall der Gehaltsstufe 13 .......................... 47,5
+3. a) Leiter einer Staatsanwaltschaft am Sitz eines
+Oberlandesgerichtes, soweit sie nicht unter Z 4
+angeführt ist,
+b) Leiter der Staatsanwaltschaft Klagenfurt,
+c) Leiter der Staatsanwaltschaft Salzburg,
+d) Erste Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft .............................. 58,4
+4. a) Leiter der Staatsanwaltschaft Wien,
+b) Leiter einer Oberstaatsanwaltschaft,
+c) Stellvertreter des Leiters der Generalprokuratur .... 69,4
+5. Erste Stellvertreter des Leiters der Generalprokuratur . 80,3
+6. Leiter der Generalprokuratur ........................... 91,3
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12102975","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
+<!-- {"label":"§ 45","id":"NOR12103420","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Verwendungszulage
-§ 45. (1) Eine ruhegenußfähige Verwendungszulage gebührt
-- 1. im Ausmaß von 7 495 S
-  - a) dem Leiter einer Staatsanwaltschaft, die nicht unter Z 2 oder 3 angeführt ist und
-  - b) dem Stellvertreter des Leiters der Oberstaatsanwaltschaft ab dem zweiten Jahr nach dem Anfall der Gehaltsstufe 13;
-- 2. im Ausmaß von 9 369 S
-  - a) dem Leiter der Staatsanwaltschaft am Sitz eines Oberlandesgerichts, soweit sie nicht unter Z 3 angeführt ist, dem Leiter der Staatsanwaltschaft Klagenfurt sowie dem Leiter der Staatsanwaltschaft Salzburg und
-  - b) dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft;
-- 3. im Ausmaß von 11 241 S
-  - a) dem Leiter der Staatsanwaltschaft Wien,
-  - b) dem Leiter der Oberstaatsanwaltschaft und
-  - c) dem Stellvertreter des Leiters der Generalprokuratur;
-- 4. im Ausmaß von 13 117 S dem Ersten Stellvertreter des Leiters der Generalprokuratur;
-- 5. im Ausmaß von 14 990 S dem Leiter der Generalprokuratur.
-(2) Durch die Verwendungszulage gelten alle Mehrleistungen des Staatsanwaltes in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte der Verwendungszulage gilt als Abgeltung für zeitliche Mehrleistungen.
+Aufwandsentschädigung
+§ 45. Den Staatsanwälten gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsgruppe I, Gehaltsstufe 1:
+Hundert-
+satz
+1. Staatsanwälte der Gehaltsstufen 1 bis 3 ................ 1,46
+2. Staatsanwälte der Gehaltsstufen 4 bis 6 ................ 1,75
+3. alle übrigen Staatsanwälte ............................. 2,63
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12102442","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
@@ -2487,11 +2500,15 @@ An Schulen, die mit der besonderen Berücksichtigung der musischen oder sportlic
 Die Dienstzulage beträgt im Fall der Z 1 50 vH und im Fall der Z 2 75 vH der im § 59b Abs. 3 zweiter Satz des Gehaltsgesetzes 1956 für die betreffende Verwendungsgruppe vorgesehenen Dienstzulage. Ergeben sich bei der Anwendung dieser Hundertsätze Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161444","since":"1987-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161469","since":"1988-01-01"} -->
 
-Artikel VII
-(Anm.: Zu den §§ 28 ff des Gehaltsgesetzes BGBl. Nr. 54/1956)
-Die für die Zeiträume nach Ablauf des Jahres 1986 ausgezahlten Bezüge sind auf die nach diesem Bundesgesetz für dieselben Zeiträume gebührenden Bezüge anzurechnen. Diese Regelung gilt sinngemäß auch für pensionsrechtliche Geldansprüche.
+**Artikel VII**
+**(Anm.: aus BGBl. Nr. 230/1988, zu §§ 42, 44 und 45, BGBl. Nr. 54/1956)**
+(1) Umfaßt bei einem Richter oder bei einem Staatsanwalt, der in der Zeit vom 1. Juli 1979 bis einschließlich 31. Dezember 1987 aus dem Dienststand ausgeschieden ist, der der Ermittlung seines Ruhegenusses bzw. des Versorgungsgenusses seiner Hinterbliebenen zugrunde liegende ruhegenußfähige Monatsbezug eine Dienstzulage, so tritt an die Stelle der Dienstzulage die Ergänzungszulage nach § 66 Abs. 14 des Richterdienstgesetzes bzw. nach § 42 Abs. 5 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes.
+(2) Umfaßt bei einem Richter oder bei einem Staatsanwalt, der vor dem 1. Jänner 1988 aus dem Dienststand ausgeschieden ist, der der Ermittlung seines Ruhegenusses bzw. des Versorgungsgenusses seiner Hinterbliebenen zugrunde liegende ruhegenußfähige Monatsbezug eine Verwendungszulage nach § 68a des Richterdienstgesetzes oder nach § 45 des Gehaltsgesetzes 1956, jeweils in der Fassung vor diesem Bundesgesetz bzw. nach Art. II Abs. 6 der 7. Pensionsgesetz-Novelle, BGBl. Nr. 558/1980, so ist diese Verwendungszulage auch ab dem 1. Jänner 1988 der Ermittlung des Ruhegenusses bzw. Versorgungsgenusses zugrunde zu legen.
+(3) Die Verwendungszulage nach Abs. 2 erhöht sich jeweils um den Hundertsatz, um den sich das Gehalt der Gehaltsstufe 1 der Gehaltsgruppe I der Richter erhöht.
+(4) Nebengebühren, die auf Grund der im Art. VIII Abs. 2 dieses Bundesgesetzes angeführten Verordnungen (Anm.: Das sind die Verordnung, BGBl. Nr. 240/1979, über die Pauschalierung der Überstundenvergütungen für Richteramtsanwärter und Richter sowie die Verordnung, BGBl. Nr. 241/1979, über die Pauschalierung der Überstundenvergütungen für Staatsanwälte) für Zeiträume nach dem 31. Dezember 1987 ausbezahlt worden sind, sind auf die nach § 68a des Richterdienstgesetzes bzw. nach § 44 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, gebührenden Dienstzulagen anzurechnen.
+(5) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz in der Fassung vor diesem Bundesgesetz, die für Zeiträume vor dem 1. Jänner 1988 erworben worden sind, bleiben unberührt.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161445","since":"1986-08-01"} -->
