@@ -436,7 +436,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (4) Erkrankt oder stirbt der Beamte während der Dienstzuteilung, so finden sinngemäß die Bestimmungen des §14 Abs.2 und 3 Anwendung.
 (5) Wird der Beamte einer in seinem Wohnort gelegenen Dienststelle zugeteilt, so hat er weder auf eine Reisekostenvergütung noch auf die in den Abs.1 und 2 angeführten Gebühren einen Anspruch.
 (6) Im Falle einer Dienstzuteilung gemäß §38a Abs.1 des Beamten-Dienstrechtsgesetzes1979 (BDG1979), BGBl. Nr.333, sind die aus diesem Grund anfallenden Reisegebühren vom anfordernden Ressort zu tragen.
-(7) Ein Beamter, der nach dem 30.Juni 1998 gemäß §39a BDG1979 für einen zumindest zweijährigen Zeitraum ins Ausland entsandt wird, hat Anspruch auf Übersiedlungsgebühren gemäß den §§28 bis 33 für die Übersiedlung ins Ausland und aus Anlaß der Beendigung der Entsendung für die Übersiedlung ins Inland, wenn er tatsächlich übersiedelt.
+(7) Ein Beamter, der nach dem 30.Juni 1998 gemäß §39a BDG1979 für einen zumindest zweijährigen Zeitraum ins Ausland entsandt wird, hat Anspruch auf Übersiedlungsgebühren gemäß den §§28 bis 32 für die Übersiedlung ins Ausland und aus Anlaß der Beendigung der Entsendung für die Übersiedlung ins Inland, wenn er tatsächlich übersiedelt.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12108006","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -513,8 +513,12 @@ anzuwenden.
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40061589","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-§26. (1) Bei Dienstzuteilungen vom Inland an eine im Ausland gelegene Dienststelle - ausgenommen Grenzorte - gebührt anstelle der Zuteilungsgebühr eine Vergütung gemäß §21 des Gehaltsgesetzes1956.
-(2) Bei Dienstzuteilungen von einer im Ausland gelegenen Dienststelle an eine andere im Ausland gelegene Dienststelle beträgt die Zuteilungsgebühr für jeden Tag der Dienstzuteilung 50vH der Tagesgebühr und 100vH der Nächtigungsgebühr, die für den Zuteilungsort festgesetzt ist.
+§ 26. (1) Bei Dienstzuteilungen vom Inland an eine im Ausland gelegene Dienststelle ausgenommen Grenzorte gebührt anstelle der Zuteilungsgebühr eine Vergütung gemäß § 21 des Gehaltsgesetzes 1956.
+Auf die Vergütung sind anzuwenden:
+- 1. bei einer Dienstzuteilung in der Dauer von weniger als zwei Jahren § 21a Z 1 bis 6, § 21b und § 21c GehG;
+- 2. bei einer Dienstzuteilung in der Dauer von mindestens zwei Jahren die §§ 21a bis 21d und 21f GehG.
+Wird eine Dienstzuteilung nach Z 1 auf die Dauer von insgesamt mindestens zwei Jahren verlängert, ist für den Zeitraum der Verlängerung Z 2 anzuwenden. § 17 Abs. 4 des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut, BGBl. I Nr. 129/1999, wird davon jedoch nicht berührt.
+(2) Bei Dienstzuteilungen von einer im Ausland gelegenen Dienststelle an eine andere im Ausland gelegene Dienststelle beträgt die Zuteilungsgebühr für jeden Tag der Dienstzuteilung 50 vH der Tagesgebühr und 100 vH der Nächtigungsgebühr, die für den Zuteilungsort festgesetzt ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12109190","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -615,7 +619,7 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 
 **ABSCHNITT VIIa**
 **Auslandsversetzungen**
-§35a. Bei Versetzungen vom Inland in das Ausland, vom Ausland in das Inland oder im Ausland sind, soweit in diesem Abschnitt nicht etwas anderes bestimmt ist, die Bestimmungen des Abschnittes VII mit Ausnahme des §35 anzuwenden.
+§ 35a. Bei Versetzungen vom Inland in das Ausland, vom Ausland in das Inland oder im Ausland sind, soweit in diesem Abschnitt nicht etwas anderes bestimmt ist, die Bestimmungen des Abschnittes VII mit Ausnahme der §§ 33 bis 35 anzuwenden.
 
 ## § 35b
 <!-- {"label":"§ 35b","id":"NOR12110401","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -645,21 +649,8 @@ zuerkannt werden. Das Gewicht oder die Ladefläche der anläßlich der Übersied
 ## § 35e
 <!-- {"label":"§ 35e","id":"NOR40061591","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-§35e. (1) Die Umzugsvergütung beträgt in den Fällen des §32 Abs.2 Z1 30%, in den Fällen des §32 Abs.2 Z2 80% und in den Fällen des §32 Abs.2 Z3 und 4 100% des Monatsbezuges zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956), der für den Monat gebührt, in dem die Übersiedlung stattfindet.
-(2) §32 Abs.3 ist mit der Abweichung anzuwenden, daß an die Stelle des Hundertsatzes von 20vH der Hundertsatz 40vH tritt und daß vom Monatsbezug zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956) auszugehen ist.
-
-## § 35f
-<!-- {"label":"§ 35f","id":"NOR12100174","since":"1984-01-01"} -->
-
-§35f. Bei Versetzungen vom Ausland in das Inland ist für die Bemessung der Mietzinsentschädigung die in §33 Abs.1 enthaltene Frist von 14 Tagen nicht anzuwenden.
-
-## § 35g
-<!-- {"label":"§ 35g","id":"NOR12100175","since":"1984-01-01"} -->
-
-§35g. Der Berechnung der Trennungsgebühr gemäß §34 sind
-- a) bei Versetzungen vom Inland in das Ausland die Tagesgebühr (Tarif I) nach §13 Abs.1 und
-- b) bei Versetzungen im Ausland oder vom Ausland in das Inland die Reisezulage (Tages- und Nächtigungsgebühr) des Landes, in dem der bisherige Dienstort des Beamten liegt,
-zugrunde zu legen.
+§ 35e. (1) Die Umzugsvergütung beträgt in den Fällen des § 32 Abs. 2 Z 1 30%, in den Fällen des § 32 Abs. 2 Z 2 80% und in den Fällen des § 32 Abs. 2 Z 3 und 4 100% des Monatsbezuges zuzüglich der Auslandsverwendungszulage und der Kaufkraftausgleichszulage (§§ 21a und 21b GehG), der für den Monat gebührt, in dem die Übersiedlung stattfindet.
+(2) § 32 Abs. 3 ist mit der Abweichung anzuwenden, daß an die Stelle des Hundertsatzes von 20 vH der Hundertsatz 40 vH tritt und daß vom Monatsbezug zuzüglich der Auslandsverwendungszulage und der Kaufkraftausgleichszulage (§§ 21a und 21b GehG) auszugehen ist.
 
 ## § 35h
 <!-- {"label":"§ 35h","id":"NOR12103445","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -692,11 +683,11 @@ auf, so gebührt dem Beamten einmal im Jahr eine Entschädigung zur Abdeckung de
 <!-- {"label":"§ 35j","id":"NOR40061592","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Heimaturlaub**
-§35j. (1) Verbringt der Beamte seinen Heimaturlaub (§73 BDG1979) zumindest über einen geschlossenen Zeitraum von zwei Wochen in Österreich, hat er einmal für sich, seinen Ehegatten und jedes seiner Kinder, für das eine Kinderzulage gemäß §4 GehG gebührt, Anspruch auf Ersatz
+§ 35j. (1) Verbringt der Beamte seinen Heimaturlaub (§ 73 BDG 1979) zumindest über einen geschlossenen Zeitraum von zwei Wochen in Österreich, hat er für sich, seinen Ehegatten und jedes seiner Kinder, für das eine Kinderzulage gemäß § 4 GehG gebührt, Anspruch auf Ersatz
 - 1. der nachgewiesenen Reisekosten bis zum Höchstmaß des billigsten Flugtarifes im Rahmen der IATA-Vereinbarungen und
 - 2. der nachgewiesenen Gepäcktransportkosten pro Person bis zum Höchstmaß der tarifmäßigen Kosten im Rahmen der IATA Vereinbarungen für insgesamt 30 kg begleitetes Reisegepäck
-zwischen seinem ausländischen Dienst- und Wohnort und Österreich.
-(2) Für Personen, für die der Beamte im selben Kalenderjahr bereits eine Entschädigung gemäß §35i beansprucht hat, entfällt der Ersatz der Kosten nach Abs.1 Z1.
+zwischen seinem ausländischen Dienst- und Wohnort und Österreich. Bei geteiltem Verbrauch des Heimaturlaubes gebührt der Kostenersatz insgesamt nur einmal.
+(2) Für Personen, für die der Beamte im selben Kalenderjahr bereits eine Entschädigung gemäß § 35i beansprucht hat, entfällt der Ersatz der Kosten nach Abs. 1 Z 1.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12108010","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
