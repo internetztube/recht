@@ -645,12 +645,14 @@ keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40034589","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Vorschuß und Geldaushilfe
-§ 23. (1) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auf Antrag ein Vorschuß bis zur Höhe des dreifachen Monatsbezuges gewährt werden. Ist das Dienstverhältnis noch provisorisch, so ist die Höhe des Vorschusses mit dem Betrag begrenzt, der dem Beamten im Falle des Ausscheidens aus dem Dienstverhältnis als Abfertigung gebühren würde (§ 27 Abs. 1). Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
-(2) Der Vorschuß ist durch Abzug von den gebührenden Bezügen längstens binnen vier Jahren hereinzubringen; bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Beamten billige Rücksicht zu nehmen. Der Beamte kann den Vorschuß auch vorzeitig zurückzahlen. Scheidet der Beamte aus dem Dienststand aus, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem ausscheidenden Beamten zustehenden Geldleistungen herangezogen werden.
-(3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des dreifachen Monatsbezuges übersteigt oder der binnen einem Zeitraum von mehr als vier Jahren zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für öffentliche Leistung und Sport erforderlich.
-(4) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
-(5) Dem Beamten, gegen den Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, ist für die ihm nachweislich zu seiner zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf seinen Antrag eine Geldaushilfe bis zur Höhe des dreifachen Gehalts (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu gewähren, wenn
+**Vorschuß und Geldaushilfe**
+§ 23. (1) Dem Beamten kann auf Antrag ein Vorschuss bis zur Höhe von höchstens 7 300 € gewährt werden, wenn er
+- 1. unverschuldet in Notlage geraten ist oder
+- 2. sonst berücksichtigungswürdige Gründe vorliegen.
+Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht werden.
+(2) Der Vorschuss ist durch Abzug von den gebührenden Bezügen längstens binnen 120 Monaten hereinzubringen. Scheidet der Beamte vor Tilgung des Vorschusses aus dem Dienststand aus, so sind zur Rückzahlung die ihm zustehenden Geldleistungen heranzuziehen.
+(3) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
+(4) Dem Beamten, gegen den Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, ist für die ihm nachweislich zu seiner zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf seinen Antrag eine Geldaushilfe bis zur Höhe des dreifachen Gehalts (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu gewähren, wenn
 - 1. nach Mitteilung des Staatsanwaltes die Anzeige zurückgelegt oder
 - 2. das Strafverfahren eingestellt oder
 - 3. der Beamte freigesprochen
@@ -2350,13 +2352,13 @@ _____________________________________________________________
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40034622","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Vergütung für die Schul- und Fachinspektion
-§ 66. (1) Dem Beamten der Besoldungsgruppe „Schul- und Fachinspektoren” gebührt eine nicht ruhegenußfähige monatliche Vergütung in der Höhe von 3,5% seines Gehaltes.
+**Vergütung für die Schul- und Fachinspektion**
+§ 66. (1) Dem Beamten der Besoldungsgruppe „Schul- und Fachinspektoren“ gebührt eine nicht ruhegenußfähige monatliche Vergütung in der Höhe von 3,5% seines Gehaltes.
 (2) Auf die nach Abs. 1 gebührende Vergütung sind anzuwenden:
 - 1. § 15 Abs. 1 letzter Satz,
 - 2. § 15 Abs. 4 und 5,
-- 3. § 15a Abs. 2 und
-- 4. die für die nebengebührenzulagenrechtliche Behandlung von Überstunden maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
+- 3. § 15a Abs. 2.
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 
 ## § 67
@@ -2682,23 +2684,20 @@ Die Verordnung bedarf der Zustimmung des Bundesministers für öffentliche Leist
 (6) Auf die nach Abs. 1 und Abs. 3 Z 1 gebührende Vergütung sind anzuwenden:
 - 1. § 15 Abs. 1 letzter Satz,
 - 2. § 15 Abs. 4 und 5,
-- 3. § 15a Abs. 2 und
-- 4. die für die nebengebührenzulagenrechtliche Behandlung der Gefahrenzulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
-(6a) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
-(7) Die für die nebengebührenzulagenrechtliche Behandlung der Gefahrenzulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes sind auch auf den Erhöhungsbetrag nach den Abs. 2 und 4 anzuwenden.
+- 3. § 15a Abs. 2. 4. (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+(7) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (8) Die Abs. 1 bis 7 sind auf die Teilnehmer an der kursmäßigen Grundausbildung an der Justizwachschule nicht anzuwenden.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40034628","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Vergütung für Erschwernisse und Aufwendungen des
-Exekutivdienstes im Nachtdienst
+**Vergütung für Erschwernisse und Aufwendungen des Exekutivdienstes im Nachtdienst**
 § 82a. (1) Dem Beamten des Exekutivdienstes gebührt für die mit seiner dienstlichen Tätigkeit im Nachtdienst verbundenen Erschwernisse und als Ersatz der in diesem Zusammenhang anfallenden Aufwendungen anstelle der in den §§ 19a und 20 vorgesehenen Nebengebühren für jede Stunde tatsächlich geleisteter dienstlicher Tätigkeit während der Nachtzeit (22.00 Uhr bis 6.00 Uhr) eine Vergütung von 1,025 Promille des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil dieser Vergütung.
 (2) Auf diese Vergütung sind anzuwenden:
 - 1. § 15 Abs. 1 letzter Satz,
 - 2. § 15 Abs. 5,
-- 3. § 15a Abs. 2 und
-- 4. die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
+- 3. § 15a Abs. 2.
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 
 ## § 82b
 <!-- {"label":"§ 82b","id":"NOR12117417","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -3482,6 +3481,12 @@ vorgesehene Wertsicherung.
 § 24a auf Beamte des Ruhestandes oder Hinterbliebene des Beamten,
 die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung des Bundesministers für öffentliche Leistung und Sport die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
 
+## § 112i
+<!-- {"label":"§ 112i","id":"NOR40034642","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+**Vorschuss**
+§ 112i. § 23 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist auf Vorschüsse anzuwenden, die ab dem 1. Jänner 2003 beantragt werden. Auf Vorschüsse, die vor diesem Zeitpunkt beantragt wurden, ist § 23 Abs. 1 bis 3 in der bis zum 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
+
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40034644","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
@@ -3567,8 +3572,19 @@ b) Sonn- und Feiertagsentschädigung ................. 2,91%.”
 ## § 113c
 <!-- {"label":"§ 113c","id":"NOR40034647","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Außerdienststellung
-§ 113c. (1) Auf Zeiträume, die vor dem 1. August 1996 liegen und in denen ein Beamter wegen Ausübung eines Mandates im Nationalrat, im Bundesrat oder in einem Landtag gemäß § 17 Abs. 3 und 5 BDG 1979 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung außer Dienst gestellt war, sind die §§ 2 und 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, so anzuwenden, als würde dieser Beamte für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
+Ruhegenußfähigkeit von Fixgehältern
+§ 113c. (1) Auf die Bemessung des Ruhegenusses eines Beamten sind anstelle der für die Pensionsbemessung maßgebenden sonstigen Bestimmungen dieses Bundesgesetzes und des Pensionsgesetzes 1965 die für die Pensionsbemessung maßgebenden Bestimmungen dieses Bundesgesetzes und des Pensionsgesetzes 1965 in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden, wenn dieser Beamte
+- 1. im Dezember 2002 oder in den Jahren 2003, 2004, 2005 oder 2006 aus dem Dienststand ausscheidet,
+- 2. für wenigstens einen Kalendermonat seiner Laufbahn ein Fixgehalt nach den §§ 31 oder 87 bezogen hat und
+- 3. eine nach den §§ 32 oder 88 in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung für die Ruhegenußfähigkeit des Fixgehaltes maßgebende Zeit von weniger als neun Jahren aufweist.
+(2) Bei der Anwendung des Abs. 1 Z 3 ist der für die Ruhegenußfähigkeit des Fixgehaltes maßgebenden Zeit jene Zeit gleichzuhalten, die für die Ruhegenußfähigkeit des Fixgehaltes ausschließlich aus dem Grund nicht mehr zu berücksichtigen ist, weil am letzten Tag des Dienststandes der letzte Bezug eines Fixgehaltes länger als drei Jahre zurückliegt.
+(3) Die Abs. 1 und 2 gelten auch für die Bemessung von Versorgungsgenüssen nach den von Abs. 1 - allenfalls in Verbindung mit Abs. 2 - erfaßten Beamten.
+
+## § 113d
+<!-- {"label":"§ 113d","id":"NOR40034648","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+**Außerdienststellung**
+§ 113d. (1) Auf Zeiträume, die vor dem 1. August 1996 liegen und in denen ein Beamter wegen Ausübung eines Mandates im Nationalrat, im Bundesrat oder in einem Landtag gemäß § 17 Abs. 3 und 5 BDG 1979 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung außer Dienst gestellt war, sind die §§ 59 und 60 des Pensionsgesetzes 1965, so anzuwenden, als würde dieser Beamte für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
 (2) Beamte, die am 1. September 2000 Mitglieder des Verfassungsgerichtshofes sind, können einen Antrag nach § 22 Abs. 13 nur bis 30. September 2001 stellen. Wird ein solcher Antrag nicht gestellt, ist die Zeit ab der Außerdienststellung nach Art. 147 Abs. 2 vierter Satz B-VG nicht für zeitabhängige Rechte zu berücksichtigen.
 
 ## § 113e
