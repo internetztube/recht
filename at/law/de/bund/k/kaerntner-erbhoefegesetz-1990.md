@@ -95,10 +95,10 @@ language_status: "official"
 § 10. Schließt der als Übernehmer berufene überlebende Miteigentümer eines Erbhofs mit einem anderen Miterben eine Vereinbarung, wonach diesem sowohl der erledigte Hofanteil als auch der Anteil des Überlebenden zufallen sollen, so ist dieser Miterbe Anerbe im Sinn dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12034995","since":"1990-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40047212","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Erbteilung
-§ 11. (1) Die Erbteilung erfolgt durch ein vom Verlassenschaftsgericht zu genehmigendes Erbübereinkommen zwischen dem Übernehmer und den übrigen Miterben. Läßt sich keine Einigung erzielen, so hat das Verlassenschaftsgericht die Erbteilung selbst durchzuführen.
+**Erbteilung**
+§ 11. (1) Die Erbteilung erfolgt durch ein vom Verlassenschaftsgericht zu genehmigendes Erbübereinkommen zwischen dem Übernehmer und den übrigen Miterben. Läßt sich keine Einigung erzielen, so hat das Verlassenschaftsgericht nach Durchführung einer mündlichen Verhandlung die Erbteilung selbst vorzunehmen.
 (2) Hiebei wird der Erbhof (Hofanteil) dem Übernehmer zugewiesen, der bis zur Höhe des Übernahmswertes Schuldner der Verlassenschaft wird. Anstelle des Erbhofs (Hofanteils) ist dieser Betrag in die Erbteilung als Forderung der Verlassenschaft einzubeziehen. Die übrigen Miterben sind in Geld abzufinden. Der Erbhof (Hofanteil) scheidet mit der Rechtskraft des Zuweisungsbeschlusses aus der Verlassenschaft aus.
 (3) Diejenigen übrigen Miterben, die auf dem Erbhof mitgearbeitet haben, haben Anspruch auf angemessene Abgeltung ihrer in den letzten drei Jahren vor dem Tod des Erblassers geleisteten Dienste; dabei ist auf Art, Umfang und Dauer der Mitarbeit und auf die örtlichen Verhältnisse Bedacht zu nehmen. Können sich die Miterben nicht einigen, so hat das Verlassenschaftsgericht die Mitarbeit bei der Bestimmung der Abfindungsansprüche nach billigem Ermessen zu berücksichtigen.
 
@@ -207,3 +207,17 @@ Erbteilung
 <!-- {"label":"§ 26","id":"NOR12035010","since":"1990-01-01"} -->
 
 § 26. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 23 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40047213","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 11, BGBl. Nr. 658/1989)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 14
+<!-- {"label":"Art. 32 § 14","id":"NOR40047214","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 11, BGBl. Nr. 658/1989)**
+§ 14. § 11 Kärntner Erbhöfegesetz 1990 in der Fassung dieses Bundesgesetzes ist in Verlassenschaftssachen anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden oder werden konnten.
