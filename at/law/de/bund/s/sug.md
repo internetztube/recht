@@ -130,6 +130,28 @@ Sozialversicherungsgesetzes bzw. § 120 des Bauern-Sozialversicherungsgesetzes l
 
 § 19. Die im Zeitpunkt der Beendigung des Dienstverhältnisses bestandene Leistungszugehörigkeit und Leistungszuständigkeit gemäß den §§ 245 und 246 des Allgemeinen Sozialversicherungsgesetzes bleibt gewahrt, auch wenn nach Beendigung eines Dienstverhältnisses im Sinne des § 1 Abs. 1 Z 1 lit. b Versicherungszeiten in einem anderen Zweig der Pensionsversicherung erworben werden.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12096611","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Artikel IV
+Schlußbestimmungen
+(1) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 10. März 1967, BGBl. Nr. 117, über die Gewährung einer Sonderunterstützung an im Kohlenbergbau beschäftigte Personen im Falle ihrer Arbeitslosigkeit in der Fassung der Novellen BGBl. Nr. 262/1967, BGBl. Nr. 238/1969 und BGBl. Nr. 166/1972 außer Kraft.
+(2) Personen, die vor Eintritt der Arbeitslosigkeit in einem Dienstverhältnis zu einem knappschaftlichen Betrieb im Sinne des § 15 Abs. 2 und 3 Z 1 ASVG standen, haben Anspruch auf Sonderunterstützung gemäß § 1 Abs. 1 Z 1, sofern sie die sonstigen im Abs. 1 genannten Voraussetzungen erfüllen.
+(3) Abweichend von § 1 Abs. 1 Z 1 lit. a haben die im Abs. 2 angeführten Personen Anspruch auf Sonderunterstützung, wenn sie im Zeitpunkt der Beendigung des Dienstverhältnisses das 50. Lebensjahr vollendet haben.
+(4) § 12 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12096612","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Artikel V
+Wirksamkeitsbeginn
+(1) Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(2) Artikel IV Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
+(3) § 1 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
+(4) § 14 tritt mit Ablauf des 30. Juni 1994 außer Kraft.
+(5) Die §§ 2, 7 Abs. 2, 8 und 10 erster Satz in der Fassung des Bundesgesetzes. BGBl. Nr. 314/1994 treten zu dem Zeitpunkt in Kraft, zu dem der Bundesminister für Arbeit und Soziales durch Verordnung gemäß § 74 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, feststellt, daß die erforderlichen Voraussetzungen erfüllt sind. § 11 tritt zu diesem Zeitpunkt außer Kraft. Vom 1. Juli 1994 bis zu diesem Zeitpunkt sind die §§ 2, 7 Abs. 2, 8, 10 erster Satz und 11 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 mit der Maßgabe weiterhin anzuwenden, daß ab 1. Juli 1994 die Aufgaben und Befugnisse des Arbeitsamtes der jeweiligen regionalen Geschäftsstelle des Arbeitsmarktservice obliegen.
+(6) Mit dem Inkrafttreten des § 8 gehen auf die Pensionsversicherungsträger alle hoheitlichen Rechte und Pflichten über, die vor diesem Zeitpunkt im Bereich der Sonderunterstützung von den Arbeitsämtern bzw. regionalen Geschäftsstellen des Arbeitsmarktservice ausgeübt wurden. Insbesondere sind Leistungen weiter zu gewähren, noch nicht rechtskräftig abgeschlossene Verfahren fortzuführen und wirken Verpfändungen und Übertragungen der Leistungen sowie Aufrechnungen in bisheriger Weise weiter.
+
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12096613","since":"1974-01-01"} -->
 
