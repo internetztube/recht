@@ -528,7 +528,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. die Betriebskrankenkassen
   - a) für Beschäftigte in Betrieben, für die sie errichtet sind, und für die in den Einrichtungen der Betriebskrankenkassen zur Krankenbehandlung Beschäftigten;
   - b) für die Bezieher einer Rente aus einer Pensionsversicherung, soweit nicht die Rente von der Versicherungsanstalt der österreichischen Eisenbahnen oder der Versicherungsanstalt des österreichischen Bergbaues ausgezahlt wird, und zwar die Betriebskrankenkasse, die für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Rentenanspruches zuständig war, wenn aber der Bezieher der Rente im Zeitpunkt des Entstehens des Rentenanspruches selbstversichert war, nur unter der Voraussetzung, daß diese Selbstversicherung bei der Betriebskrankenkasse bestanden hat;
-  - c) für Personen, die unmittelbar vor Antritt des ordentlichen oder außerordentlichen Präsenzdienstes die Voraussetzungen der lit. a erfüllt hatten;
+  - c) für die Bezieher einer Pension aus der Pensionsversicherung der Angestellten, wenn die Betriebskrankenkasse für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Pensionsanspruches zuständig war oder wäre;
+  - d) für Personen, die unmittelbar vor Antritt des ordentlichen oder außerordentlichen Präsenzdienstes die Voraussetzungen der lit. a erfüllt hatten;
 - 4. die Versicherungsanstalt der österreichischen Eisenbahnen
   - a) für die bei den öffentlichen Eisenbahnen im Sinne des Eisenbahngesetzes 1957, BGBl. Nr. 60, mit Ausnahme der Kleinseilbahnen, ferner bei deren Eigenbetrieben und den für den Bau, Betrieb und Verkehr dienenden Hilfseinrichtungen sowie bei den Schlaf- und Speisewagenbetrieben Beschäftigten, soweit nicht eine Betriebskrankenkasse zuständig ist;
   - b) für die bei der Versicherungsanstalt der österreichischen Eisenbahnen Beschäftigten;
