@@ -37,7 +37,7 @@ Die Gemeinden und die Sanitätskreise (§ 7) haben ihre in diesem Gesetz geregel
 (2) Die für Gemeindeärzte getroffenen dienstrechtlichen Regelungen dieses Gesetzes sind, soferne nicht anderes bestimmt wird, auch auf Kreisärzte anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12001627","since":"1972-01-01"} -->
+<!-- {"label":"§ 4","id":"LBG40014439","since":"1980-07-01","amended_by":"LGBl. Nr. 28/1980"} -->
 
 **§ 4**
 **Anstellungserfordernisse**
@@ -52,7 +52,7 @@ Berufes als praktischer Arzt.
 - b) Ärzte, deren Handlungsfähigkeit beschränkt ist,
 - c) Ärzte, die im Zeitpunkte des Ablaufes der Bewerbungsfrist das 50. Lebensjahr überschritten haben.
 (3) Ärzten, die zum Zeitpunkte des Ablaufes der Bewerbungsfrist das 55. Lebensjahr noch nicht erreicht haben, kann die Nachsicht von der Überschreitung der in Abs. 2 lit. c festgesetzten Altersgrenze erteilt werden, wenn sich kein Arzt um die Anstellung bewirbt, der das 50. Lebensjahr nicht überschritten hat.
-(4) Auf Gemeindeärzte des Dienststandes und auf Gemeindeärzte, die gemäß § 23 Abs. 2 in den zeitlichen Ruhestand versetzt worden sind, findet Abs. 2 lit. c und Abs. 3 keine Anwendung.
+(4) Auf Gemeindeärzte des Dienststandes und auf Gemeindeärzte, die gemäß § 23 Abs. 2 in den Ruhestand versetzt worden sind, findet Abs. 2 lit. c und Abs. 3 keine Anwendung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12001632","since":"1972-01-01"} -->
@@ -255,12 +255,12 @@ gesetzlichen Vorschriften den Amtsverlust zur Folge hat,
 Scheidet ein definitiver Gemeindearzt aus dem im § 21 Abs. 1 Ziff. 7 angeführten Grund ohne Anspruch auf Ruhegenuß aus dem Dienststand aus, gebührt ihm eine Abfertigung in der Höhe der einem Bundesbeamten gemäß § 27 Abs. 1 Ziff. 2 lit. a des Gehaltsgesetzes 1956, BGBl. Nr. 54, gebührenden Abfertigung. Als Monatsbezug im Sinne dieser Bestimmung gilt der jeweilige Anfangsgehalt eines Landesbeamten der Verwendungsgruppe A.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12001676","since":"1972-01-01"} -->
+<!-- {"label":"§ 23","id":"LBG40010201","since":"1980-07-01","amended_by":"LGBl. Nr. 28/1980"} -->
 
 **§ 23**
 **Dienstrechtliche Stellung des Gemeindearztes bei Änderung der Kreiseinteilung**
 (1) Durch das Ausscheiden von Gemeinden aus dem Sanitätskreis oder durch die Einbeziehung weiterer Gemeinden in den Sanitätskreis wird das Dienstverhältnis der Kreisärzte nicht berührt.
-(2) Gemeinde- oder Kreisärzte, deren Dienstposten durch Änderung der Kreiseinteilung (§ 7) aufgelassen werden, sind, soferne sie einen Anspruch auf Ruhegenuß besitzen, in den zeitlichen Ruhestand zu versetzen; ansonsten sind sie zu entlassen.
+(2) Gemeinde- oder Kreisärzte, deren Dienstposten durch Änderung der Kreiseinteilung (§ 7) aufgelassen werden, sind, sofern sie einen Anspruch auf Ruhegenuß besitzen, in den Ruhestand zu versetzen; ansonsten sind sie zu entlassen.
 (3) Abs. 2 ist insoweit nicht anzuwenden, als durch die Änderung der Kreiseinteilung neue Dienstposten von Gemeinde- oder Kreisärzten geschaffen werden. In diesem Falle sind die Gemeinde- bzw. Kreisärzte, deren Dienstposten aufgelassen wurden, von der Gemeinde bzw. dem Sanitätskreise, bei welchem sie sich um die Verleihung des neugeschaffenen Dienstpostens bewerben, nach Maßgabe freier Dienstposten anzustellen, wobei der Gemeinderat (Sanitätsausschuß) unter mehreren Bewerbern die Wahl hat. Eine solche Bewerbung ist binnen vier Wochen nach Verlautbarung der Verordnung, mit welcher die Änderung der Kreiseinteilung verfügt wurde, einzubringen. Die betroffenen Gemeinde- bzw. Kreisärzte sind auf die Möglichkeit der Bewerbung unter Hinweis auf die Rechtsfolgen nachweislich aufmerksam zu machen. Die Unterlassung der fristgemäßen Bewerbung gilt als Austritt aus dem Dienstverhältnis gemäß § 21 Abs. 1 Ziff. 2 mit Ablauf der Bewerbungsfrist.
 (4) Auf die Anstellung eines Gemeinde- oder Kreisarztes gemäß Abs. 3 finden die §§ 4 Abs. 2 lit. c und 5 Abs. 1 erster Satz und Abs. 3 keine Anwendung.
 
@@ -272,13 +272,13 @@ Scheidet ein definitiver Gemeindearzt aus dem im § 21 Abs. 1 Ziff. 7 angeführt
 Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und hinsichtlich der Verjährung des Anspruches auf rückständige Leistungen und des Rechtes auf Rückforderung zu Unrecht entrichteter Leistungen finden die Bestimmungen der §§ 13 a und 13 b des Gehaltsgesetzes 1956 in der Fassung der 15. Geheltsgesetz-Novelle, BGBl. Nr. 109/1966, sinngemäß Anwendung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12006097","since":"1972-01-01"} -->
+<!-- {"label":"§ 25","id":"LBG40010203","since":"1980-07-01","amended_by":"LGBl. Nr. 28/1980"} -->
 
 **4. Abschnitt**
 **Pensionsansprüche**
 **§ 25**
 **Anwendung besonderer Bestimmungen**
-(1) Soweit dieses Gesetz nicht anderes bestimmt, sind die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, die §§ 76, 77, 79 Abs. 1, 80 Abs. 2, 81 und 82 der Dienstpragmatik, RGBl. Nr. 15/1914, ferner die §§ 45j und 67 Abs. 1 und 2 des Gehaltsüberleitungsgeetzes, BGBl. Nr. 22/1947, in der jeweils gür Landesbeamte geltenden Fassung sinngemäß anzuwenden. Die in diesen Bestimmungen enthaltenen Vorschriften über die Zuständigkeit von Bundesorganen sind nicht anzuwenden.
+(1) Soweit dieses Gesetz nicht anderes bestimmt, sind die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, sowie die §§ 13, 14 Abs. 1 und 3 bis 6, 16 Abs. 1 Z 1, Abs. 2 und 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, in der jeweils für Landesbeamte geltenden Fassung sinngemäß anzuwenden. Die in diesen Bestimmungen enthaltenen Vorschriften über die Zuständigkeit von Bundesorganen sind nicht anzuwenden.
 (2) Abweichend von den Bestimmungen des Abs. 1 besteht kein Anspruch auf Ruhe- bzw. Versorgungsgenuß, wenn die in einem Dienstverhältnis zu einer oder mehreren Gemeinden bzw. Sanitätskreisen verbrachten Zeiten im Zeitpunkte des Ausscheidens aus dem Dienststand weniger als volle fünf Jahre betragen. Die Bestimmung des § 6 Abs. 3 des Pensionsgesetzes 1965 findet auf die Berechnung dieser Dienstzeit keine Anwendung.
 
 ## § 26
@@ -326,13 +326,13 @@ Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und 
 (2) Scheidet ein im Sinne des Abs. 1 neuerlich angestellter Gemeindearzt aus dem Dienststand aus, so sind ihm die im Ruhestand verbrachten Zeiten auf Antrag als Ruhegenußvordienstzeiten voll anzurechnen. Im übrigen bleiben die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, in der für Landesbeamte jeweils geltenden Fassung, unberührt.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40010208","since":"1972-01-01"} -->
+<!-- {"label":"§ 31","id":"LBG40010215","since":"1980-07-01","amended_by":"LGBl. Nr. 28/1980"} -->
 
 **5. Abschnitt**
 **Ahndung von Pflichtverletzungen**
 **§ 31**
 **Disziplinarverfahren**
-Auf das Disziplinarverfahren gegen Gemeindeärzte finden, soweit in diesem Gesetz nicht anderes bestimmt wird, die Bestimmungen des V. Abschnittes der Dienstpragmatik, RGBl. Nr. 15/1914, in der für Landesbeamte jeweils geltenden Fassung sinngemäße Anwendung.
+Auf das Disziplinarverfahren gegen Gemeindeärzte finden, soweit in diesem Gesetz nicht anderes bestimmt wird, die Bestimmungen des 9. Abschnittes des Allgemeinen Teiles des Beamten-Dienstrechtsgesetzes 1979, in der für Landesbeamte jeweils geltenden Fassung sinngemäße Anwendung.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12001679","since":"1972-01-01"} -->
