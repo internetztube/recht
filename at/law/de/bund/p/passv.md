@@ -35,9 +35,9 @@ language_status: "official"
 Zwischen den Seiten 2 und 3 ist eine Plastikfolie angebracht, die nach dem Bedrucken der Seite 2 (Personaldaten und maschinenlesbare Zone) mit dieser verschweißt wird. Die maschinenlesbare Zone erstreckt sich mit einer Höhe von 2,1 cm entlang des unteren, 12,5 cm langen Randes der Seite 2.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12065441","since":"1996-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40027987","since":"2002-01-09","amended_by":"BGBl. II Nr. 6/2002"} -->
 
-§ 5. Personalausweise werden nach dem Muster der Anlage F (Anm.: Anlage nicht darstellbar) ausgestellt.
+§5. Personalausweise werden als Karte auf Kunststoffbasis nach Wahl des Antragstellers mit oder ohne Datenträger (§3 Abs.4 Passgesetz1992) nach den Mustern der Anlage F ausgestellt. Für die Herstellung des Dokumentes sind Verfahren zu wählen, wie sie in der Europäischen Union für die fälschungssichere Gestaltung von Dokumenten vorgesehen sind.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12065442","since":"1996-01-01"} -->
@@ -90,12 +90,10 @@ Anlage E
 gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12065449","since":"1996-01-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40027989","since":"2002-01-09","amended_by":"BGBl. II Nr. 6/2002"} -->
 
-Anlage F
-------------
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+**Anlage F**
+(Anm.: Anlage F ist als PDF dokumentiert.)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR12065450","since":"1996-01-01"} -->
