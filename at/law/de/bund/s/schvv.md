@@ -1,0 +1,160 @@
+---
+title: "Schulveranstaltungenverordnung 1995"
+short: "SchVV"
+type: "verordnungen"
+first_published: "BGBl. Nr. 498/1995"
+source_id: "10009986"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Schulveranstaltungenverordnung 1995
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12125986","since":"1995-09-01"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Aufgabe von Schulveranstaltungen**
+§ 1. (1) Schulveranstaltungen sind schulautonom vorzubereiten und durchzuführen. Sie dienen der Ergänzung des lehrplanmäßigen Unterrichtes. Diese hat zu erfolgen durch:
+- 1. unmittelbaren und anschaulichen Kontakt zum wirtschaftlichen, gesellschaftlichen und kulturellen Leben (zB Betriebserkundungen oder andere Begegnungen mit der Arbeitswelt, Wettbewerbe, Besuch von Museen, Besuch von politischen Einrichtungen, Besuch von Ausstellungen, Besuch von Bühnenaufführungen, Veranstaltungen zur Vermittlung einer praxisnahen Berufsorientierung, Kontakte mit ausländischen Partnern),
+- 2. die Förderung der musischen Anlagen der Schüler (insbesondere musikalische Veranstaltungen) und
+- 3. die körperliche Ertüchtigung der Schüler (die Förderung der Bewegungsfähigkeit und Bewegungsbereitschaft sowie die Verbesserung der motorischen Leistungsfähigkeit der Schüler zB durch Wanderungen, Sportwochen, Bewegungsangebote im Zusammenhang mit anderen Formen von Schulveranstaltungen).
+Im Rahmen der Z 1 bis 3 sind gemeinschaftserzieherische Aufgaben wahrzunehmen. Weiters kann eine praktische Auseinandersetzung mit Bildungsgütern, die im Rahmen des lehrplanmäßigen Unterrichtes nicht oder nur unvollkommen nähergebracht werden können, sowie eine Vertiefung bestimmter Lehrplaninhalte erfolgen (zB Besuch von Schulungszentren, Sprachlabors, Bibliotheken). An den Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik sind darüber hinaus didaktisch-methodische Kenntnisse zu vermitteln.
+(2) Als Schulveranstaltungen kommen insbesondere in Betracht:
+- 1. Lehrausgänge,
+- 2. Exkursionen,
+- 3. Wandertage, Sporttage,
+- 4. Berufspraktische Tage bzw. Berufspraktische Wochen,
+- 5. Sportwochen (zB Wintersportwochen, Sommersportwochen),
+- 6. Projektwochen (zB Wien-Aktion, Musikwochen, Ökologiewochen, Intensivsprachwochen, Kreativwochen, Schüleraustausch, Fremdsprachenwochen, Abschlußlehrfahrten).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12125987","since":"1995-09-01"} -->
+
+**Planung von Schulveranstaltungen**
+§ 2. (1) Bei der Planung von Schulveranstaltungen ist auf die Zielsetzungen des § 1 Abs. 1, auf die Sicherheit und die körperliche Leistungsfähigkeit der Schüler sowie auf die Zahl der für die Durchführung der Schulveranstaltungen zur Verfügung stehenden Lehrer und sonstigen Begleitpersonen sowie auf die finanzielle Leistungsfähigkeit der Schüler (Unterhaltspflichtigen) Bedacht zu nehmen.
+(2) Schulveranstaltungen dürfen nicht durchgeführt werden, wenn
+- 1. sie nicht der Ergänzung des lehrplanmäßigen Unterrichtes dienen,
+- 2. sie die Erfüllung des Lehrplanes beeinträchtigen,
+- 3. für die an der Veranstaltung nicht teilnehmenden Schüler kein Unterricht angeboten werden kann,
+- 4. die durch die Veranstaltung erwachsenden Kosten nicht dem Grundsatz der Sparsamkeit und Angemessenheit entsprechen,
+- 5. der ordnungsgemäße Ablauf der Veranstaltung nicht gegeben erscheint, insbesondere bei Gefährdung der körperlichen Sicherheit oder der Sittlichkeit der Schüler, oder
+- 6. eine ausreichende finanzielle Bedeckung nicht gegeben ist.
+(3) Der Schulleiter hat einen fachlich geeigneten Lehrer der betreffenden Schule mit der Leitung der Schulveranstaltung zu beauftragen. Dem Leiter einer Schulveranstaltung obliegen insbesondere die Vorbereitung, Durchführung und Auswertung der Veranstaltung, ihre Koordination im Rahmen der Schule und die Kontakte mit außerschulischen Stellen.
+(4) Der Schulleiter hat weiters neben dem Leiter der Veranstaltung (Abs. 3) in Absprache mit diesem anstaltseigene geeignete Lehrer oder andere geeignete Personen als Begleitpersonen in folgender Anzahl festzulegen:
+- 1. bei Schulveranstaltungen in der Dauer von bis zu einem Tag bis zur 4. Schulstufe eine Begleitperson bei mehr als 15 teilnehmenden Schülern und
+- 2. bei Schulveranstaltungen in der Dauer von bis zu einem Tag ab der 5. Schulstufe und bei mehrtägigen Schulveranstaltungen
+  - a) mit überwiegend leibeserziehlichen Inhalten je eine Begleitperson ab 12 bis 16 teilnehmenden Schülern und für je weitere 12 bis 16 teilnehmende Schüler,
+  - b) mit überwiegend projektbezogenen Inhalten je eine Begleitperson ab 17 bis 22 teilnehmenden Schülern und für je weitere 17 bis 22 teilnehmende Schüler und
+  - c) mit überwiegend sprachlichen Schwerpunkten je eine Begleitperson ab 23 bis 27 teilnehmenden Schülern und für je weitere 23 bis 27 teilnehmende Schüler.
+Bei Veranstaltungen bis zu einem Tag kann der Schulleiter, bei mehrtägigen Veranstaltungen das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß (§ 63a und § 64 des Schulunterrichtsgesetzes) abweichende Festlegungen treffen.
+(5) Die Festlegung der Zahl der Begleitpersonen gemäß Abs. 4 Z 2 lit. a bis c sowie eine von Abs. 4 Z 1 und 2 abweichende Festlegung der Zahl der Begleitpersonen gemäß Abs. 4 letzter Satz hat vorwiegend im Hinblick auf die Gewährleistung der Sicherheit der Schüler sowie auf den pädagogischen Ertrag der Veranstaltung zu erfolgen, wobei auf
+- 1. die Schulstufe und die Schulart,
+- 2. die Zusammensetzung der Klasse (zB Integrationsklasse) und die Reife der Schüler sowie
+- 3. die Art und den Inhalt der Veranstaltung
+Bedacht zu nehmen ist. Weiters sind die Grundsätze der Sparsamkeit, der Wirtschaftlichkeit und der Zweckmäßigkeit zu beachten.
+(6) Die Leistung Erster Hilfe muß gewährleistet sein.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12125988","since":"1995-09-01"} -->
+
+**Kostenbeiträge**
+§ 3. (1) Kostenbeiträge dürfen nur für Fahrt (einschließlich Aufstiegshilfen), Nächtigung, Verpflegung, Eintritte, Kurse, Vorträge, Arbeitsmaterialien, die leihweise Überlassung von Gegenständen, Kosten im Zusammenhang mit der Erkrankung eines Schülers sowie für Versicherungen eingehoben werden.
+(2) Die durch eine Schulveranstaltung den Erziehungsberechtigten voraussichtlich erwachsenden Kosten sind diesen unter Bedachtnahme auf gewährte oder mögliche Unterstützungsbeiträge rechtzeitig bekanntzugeben. Über die von den Erziehungsberechtigten zu tragenden Kosten für mehrtägige Veranstaltungen entscheidet das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß.
+(3) Vereinbarungen zB mit Beherbergungsbetrieben oder Transportunternehmen sollen die Bezeichnung der Schulveranstaltung und ihre konkrete Zielsetzung sowie Regelungen für den Rücktrittsfall enthalten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12125989","since":"1995-09-01"} -->
+
+**Arten der Schulveranstaltungen**
+§ 4. Schulveranstaltungen sind:
+- 1. Veranstaltungen bis zu einem Tag und
+- 2. mehrtägige Veranstaltungen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12125990","since":"1995-09-01"} -->
+
+**2. Abschnitt**
+**Veranstaltungen bis zu einem Tag**
+**Dauer und Ausmaß**
+§ 5. (1) Veranstaltungen bis zu einem Tag dauern jeweils entweder bis zu fünf Stunden oder höchstens einen Tag. Sie dürfen höchstens in folgendem Ausmaß durchgeführt werden:
+| Schulstufe/Schulart | Ausmaß (bis zu 5 Stunden) | Ausmaß (mehr als 5 Stunden) |
+| Vorschulstufe, 1. und 2. Schulstufe | in dem unter Bedachtnahme auf die Anforderungen des Lehrplanes erforderlichen Ausmaß | – |
+| 3. und 4. Schulstufe | je Schulstufe 13 | – |
+| 5. bis 8. Schulstufe | je Schulstufe 9 | je Schulstufe 2 |
+| Polytechnischer Lehrgang | 10 | 4 |
+| Berufsschule | je Schulstufe 6 | je Schulstufe 2 |
+| ab der 9. Schulstufe (außer Polytechnischer Lehrgang und Berufsschule) | je Schulstufe 9 | je Schulstufe 4 |
+(2) Abweichend von Abs. 1 darf in der 3. und in der 4. Schulstufe sowie in der Berufsschule jeweils höchstens eine bis zu fünf Stunden dauernde Veranstaltung länger als fünf Stunden dauern, wenn aus regionalen Gründen und im Hinblick auf die Aufgabenstellung der Veranstaltung sowie in bezug auf den Lehrplan mit der Dauer von fünf Stunden das Auslangen nicht gefunden werden kann.
+(3) Wenn mit dem gemäß Abs. 1 zur Verfügung stehenden Ausmaß nicht das Auslangen gefunden wird, können solche Veranstaltungen im Rahmen des gemäß § 8 für mehrtägige Schulveranstaltungen zur Verfügung stehenden und noch nicht konsumierten Ausmaßes durchgeführt werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12125991","since":"1995-09-01"} -->
+
+**Entscheidung über die Durchführung**
+§ 6. Ziel, Inhalt und Dauer von Veranstaltungen bis zu einem Tag sind vom Schulleiter oder den von ihm bestimmten Lehrern festzulegen. Auf das Recht des Klassen- oder Schulforums bzw. des Schulgemeinschaftsausschusses (§ 63a Abs. 2 Z 2 lit. c und § 64 Abs. 2 Z 2 lit. c des Schulunterrichtsgesetzes) sowie der Schüler (§§ 57a und 58 des Schulunterrichtsgesetzes) ist Bedacht zu nehmen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12125992","since":"1995-09-01"} -->
+
+**Richtlinien für die Durchführung**
+§ 7. (1) Die Schüler und die Erziehungsberechtigten sind rechtzeitig vor Beginn der Veranstaltung über die näheren Umstände zu informieren (zB konkrete Dauer, allfälliger Treffpunkt außerhalb der Schule, Fahrpläne, Ausrüstungsgegenstände, Bekleidung, finanzielles Erfordernis).
+(2) Auf die Gewährleistung der Sicherheit der Schüler ist besonders zu achten. Ein sicherheitsorientiertes Verhalten der Schüler ist anzustreben.
+(3) Die Schüler sind auf relevante Rechtsvorschriften wie zB Schulunterrichtsrecht, Jugendschutz, Straßenverkehrsordnung, Bestimmungen des Arbeitnehmerschutzes und arbeitshygienische Vorschriften hinzuweisen. Auf die Einhaltung dieser relevanten Rechtsvorschriften ist zu achten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12125993","since":"1995-09-01"} -->
+
+**3. Abschnitt**
+**Mehrtägige Veranstaltungen**
+**Ausmaß**
+§ 8. (1) Mehrtägige Veranstaltungen dürfen höchstens in folgendem Ausmaß durchgeführt werden:
+| Schulstufe/Schulart | Ausmaß in Kalendertagen |
+| Vorschulstufe, 1. und 2. Schulstufe | – |
+| 3. und 4. Schulstufe | insgesamt 7 |
+| 5. bis 8. Schulstufe | insgesamt 28 (an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung insgesamt 35, davon mindestens 7 Tage mit Schwerpunktbezug) |
+| Polytechnischer Lehrgang | 12 |
+| Berufsschule | insgesamt 3 |
+| ab der 9. Schulstufe (außer Polytechnischer Lehrgang und Berufsschule) | je Schulstufe 6 (an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung zusätzlich 6 mit Schwerpunktbezug), wobei eine Zusammenfassung unter Anrechnung auf das Gesamtausmaß zulässig ist |
+Von den mehrtägigen Schulveranstaltungen ist im Zeitraum der 5. bis 8. Schulstufe sowie im Zeitraum ab der 9. Schulstufe jeweils mindestens eine Veranstaltung bewegungsorientiert durchzuführen.
+(2) Sofern für die Durchführung von Auslandsveranstaltungen mit dem auf Grund des Abs. 1 zur Verfügung stehendem Ausmaß nicht das Auslangen gefunden wird, kann die Schulbehörde erster Instanz im Rahmen der zur Verfügung stehenden finanziellen und personellen Möglichkeiten ab der 9. Schulstufe (außer Polytechnischer Lehrgang) insgesamt bis zu 15 Kalendertage zusätzlich bewilligen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12125994","since":"1995-09-01"} -->
+
+**Entscheidung über die Durchführung**
+§ 9. (1) Über Ziel, Inhalt, Dauer und allenfalls erforderliche Durchführungsbestimmungen von mehrtägigen Veranstaltungen gemäß § 4 Z 2 entscheidet das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß gemäß § 63a und § 64 des Schulunterrichtsgesetzes.
+(2) Die Einbeziehung einer Klasse in eine mehrtägige Veranstaltung setzt die Teilnahme von zumindest 70% der Schüler der Klasse voraus. Sofern sich die Schulveranstaltung hauptsächlich auf Unterrichtsgegenstände bezieht, die in Schülergruppen unterrichtet werden, setzt die Einbeziehung einer Schülergruppe in eine mehrtägige Veranstaltung die Teilnahme von zumindest 70% der Schüler dieser Gruppe voraus. Mit Bewilligung der Schulbehörde erster Instanz kann die Prozentzahl unterschritten werden, sofern wegen der gerechtfertigten Nichtteilnahme von Schülern die Durchführung der Veranstaltung nicht gewährleistet ist und kein Mehraufwand verursacht wird.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12125995","since":"1995-09-01"} -->
+
+**Richtlinien für die Durchführung**
+§ 10. (1) Die Schüler und die Erziehungsberechtigten sind rechtzeitig vor Beginn der Veranstaltung über die näheren Umstände zu informieren (zB konkrete Dauer, Adresse der Unterkunft, Fahrpläne, Ausrüstungsgegenstände, Bekleidung, finanzielles Erfordernis). Die Schüler sind weiters mit den Informationen über das Reiseziel vertraut zu machen.
+(2) Bei der Auswahl der Unterkünfte sind das Vorhandensein geeigneter Aufenthaltsräume sowie ausreichender sanitärer Anlagen zu beachten. Die gleichzeitige Unterbringung von Schülerinnen und Schülern in einer Unterkunft ist nur dann zulässig, wenn für die Nächtigung eine räumliche Trennung (einschließlich der sanitären Anlagen) nach Geschlechtern gewährleistet ist. Bei Gemeinschaftsunterkünften ist eine gesonderte Unterbringung ohne Möglichkeit der Aufsichtsführung durch Lehrer oder Begleitpersonen nicht zulässig.
+(3) Auf die Gewährleistung der Sicherheit der Schüler ist besonders zu achten. Ein sicherheitsorientiertes Verhalten der Schüler ist anzustreben. Auf spezielle Gewohnheiten, Gebräuche und Gefahren, die mit dem Besuch eines auswärtigen Reisezieles verbunden sind, ist hinzuweisen.
+(4) Die Schüler sind auf relevante Rechtsvorschriften wie zB Schulunterrichtsrecht, Jugendschutz, Straßenverkehrsordnung, Bestimmungen des Arbeitnehmerschutzes und arbeitshygienische Vorschriften hinzuweisen. Auf die Einhaltung dieser relevanten Rechtsvorschriften ist zu achten.
+(5) Stört ein Schüler den geordneten Ablauf einer Schulveranstaltung in schwerwiegender Weise oder wird durch sein Verhalten die eigene oder die körperliche Sicherheit der anderen Teilnehmer gefährdet, so kann der Leiter der Schulveranstaltung den Schüler von der weiteren Teilnahme an der Schulveranstaltung ausschließen. In diesem Fall sind der Schulleiter und die Erziehungsberechtigten des betreffenden Schülers unverzüglich in Kenntnis zu setzen. Die Erziehungsberechtigten sind vor der Durchführung einer mehrtägigen Schulveranstaltung verpflichtet, eine Erklärung darüber abzugeben, ob sie im Falle des Ausschlusses ihres Kindes mit dessen Heimfahrt ohne Begleitung einverstanden sind, oder für eine Beaufsichtigung während der Heimfahrt Sorge tragen werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12125996","since":"1995-09-01"} -->
+
+**4. Abschnitt**
+**Schlußbestimmungen**
+**Übergangsbestimmung**
+§ 11. Bereits für das Schuljahr 1995/96 festgelegte Schulveranstaltungen dürfen auch dann durchgeführt werden, wenn diese die in den §§ 5 und 8 vorgesehenen Ausmaße überschreiten und die finanzielle Bedeckung gegeben ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12125997","since":"1995-09-01"} -->
+
+**Inkrafttreten**
+§ 12. Diese Verordnung tritt mit 1. September 1995 in Kraft.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12125998","since":"1995-09-01"} -->
+
+**Außerkrafttreten**
+§ 13. Mit dem Inkrafttreten dieser Verordnung treten die Verordnung BGBl. Nr. 397/1990, in der Fassung der Verordnung BGBl. Nr. 137/1991, sowie die Anlagen zu dieser Verordnung außer Kraft.
