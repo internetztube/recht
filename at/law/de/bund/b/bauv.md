@@ -329,6 +329,22 @@ Schutz gegen Absturz
 (7) Schutzausrüstungen gemäß Abs. 1 sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
 (8) Bei Arbeiten an, über oder in Gewässern ist, sofern Ertrinkungsgefahr besteht, jedem Arbeitnehmer eine geeignete Schwimmweste oder eine gleichwertige Schutzausrüstung zur Verfügung zu stellen.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12108024","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**4. ABSCHNITT**
+**Erste-Hilfe-Leistung, sanitäre Vorkehrungen und sonstige Einrichtungen**
+**Erste-Hilfe-Leistung**
+§ 31. (1) Auf jeder Baustelle muß bei Verletzungen oder plötzlichen Erkrankungen Erste Hilfe geleistet werden können. Nötigenfalls ist der Verletzte oder Erkrankte sofort einer ärztlichen Behandlung zuzuführen.
+(2) Für die Erste-Hilfe-Leistung müssen gemäß der ÖNORM Z 1020 „Verbandskästen für Betriebe und Einzelschutzräume“ vom 1. Juni 1989 entsprechende Mittel in einer ausreichenden Zahl von staubdicht schließenden Behältern, jederzeit gebrauchsfertig und in hygienisch einwandfreiem Zustand bereitgestellt sein. Die Behälter müssen entsprechend gekennzeichnet sein. Die Kennzeichnung hat deutlich und dauerhaft zu erfolgen. Bei der Ausstattung der Behälter ist insbesondere auf die Art der Arbeitsvorgänge, Arbeitsverfahren und Arbeitsstoffe, auf die Arbeitsweise sowie auf die Zahl der Arbeitnehmer Bedacht zu nehmen. Erforderlichenfalls sind Mittel zur Ersten-Hilfe-Leistung für Augenverletzungen, Verbrennungen und Knochenbrüche zur Verfügung zu stellen.
+(3) Eine ausführliche Anleitung zur Ersten-Hilfe-Leistung sowie für länger als 5 Tage dauernde Baustellen Vermerke mit den Namen der gemäß Abs. 5 für die Erste-Hilfe-Leistung ausgebildeten Personen sowie je nach den Erfordernissen Vermerke über Unfallmeldestelle, Krankentransportmittel, Ärzte und Krankenanstalten, müssen in jedem Behälter gemäß Abs. 2 enthalten oder neben diesem angebracht sein.
+(4) Auf Baustellen, auf denen von einem Arbeitgeber mindestens 20 Arbeitnehmer beschäftigt werden, müssen geeignete Einrichtungen für den Transport von Verletzten, wie Tragbahren, Krankentransport- oder Hängematten oder Bergetücher, in ausreichender Zahl bereitgestellt werden. Diese Einrichtungen müssen leicht zugänglich, der Aufbewahrungsort muß dauerhaft und deutlich gekennzeichnet sowie gegen Verunreinigung und Nässe geschützt sein.
+(5) Werden von einem Arbeitgeber auf einer Baustelle mindestens fünf Arbeitnehmer beschäftigt, soll eine Person für die Erste-Hilfe-Leistung nachweislich ausgebildet sein. Werden auf einer Baustelle von einem Arbeitgeber regelmäßig mehr als 19, aber nicht mehr als 29 Arbeitnehmer beschäftigt, müssen mindestens 2 Personen für die Erste-Hilfe-Leistung nachweislich ausgebildet sein. Für je weitere 10 regelmäßig auf der Baustelle beschäftigte Arbeitnehmer muß mindestens eine zusätzliche Person für die Erste-Hilfe-Leistung nachweislich ausgebildet sein.
+(6) Eine Ausbildung in Erster-Hilfe-Leistung gemäß Abs. 5 ist dann als ausreichend anzusehen, wenn sie mindestens 16 Stunden umfaßt und nach den vom Österreichischen Roten Kreuz hiefür ausgearbeiteten Lehrplänen erfolgt oder wenn es sich um eine andere zumindest gleichwertige Ausbildung handelt, wie eine solche im Rahmen der Grundwehrdienstausbildung im Österreichischen Bundesheer. Die Ausbildung in Erster-Hilfe-Leistung ist spätestens nach jeweils zehn Jahren zu wiederholen. Übungen in Erster-Hilfe-Leistung sind in Abständen von längstens fünf Jahren abzuhalten, wobei neue Erkenntnisse auf dem Gebiet der Ersten-Hilfe-Leistung zu berücksichtigen sind.
+(7) Auf Baustellen mit besonderen Gefahren hat die zuständige Behörde die Bereitstellung entsprechender Einrichtungen für die ärztliche Erstversorgung, wie Elektrokardiographen, Defibrillatoren oder Infusionsgeräte, sowie eine den Erfordernissen entsprechende bestimmte Ausbildung in Erster-Hilfe-Leistung vorzuschreiben. Ferner hat die zuständige Behörde entsprechende Maßnahmen aufzutragen, damit für einen möglichst raschen Transport Verletzter oder Erkrankter und für deren rasche Behandlung Vorsorge getroffen wird.
+(8) Auf Baustellen, auf denen giftige, ätzende oder infektiöse Arbeitsstoffe verwendet werden, muß zur raschen Beseitigung von Verunreinigungen der Haut oder Schleimhaut eine Waschgelegenheit und überdies ein betriebsbereiter Wasseranschluß mit Schlauch und Handbrause vorhanden sein. Beim Verwenden ätzender Arbeitsstoffe müssen ferner auch sofort einsatzbereite Augenduschen oder Augenspülflaschen bereitstehen.
+(9) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als einen Arbeitstag mit Arbeiten mit geringer Unfallgefahr beschäftigt, finden die Abs. 2, 3, 7 und 8 keine Anwendung. Der Arbeitgeber hat jedoch geeignetes Material für die Erstversorgung zur Verfügung zu stellen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12108462","since":"1995-01-01"} -->
 
@@ -1597,6 +1613,41 @@ Betonpumpen, Verteilermaste
 **Instandhaltung**
 § 150. Arbeitsplätze und die Zugänge zu diesen, Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel, Aufenthaltsräume, Unterkünfte, sanitäre Einrichtungen sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind in gutem und sicherem Zustand zu erhalten.
 
+## § 151
+<!-- {"label":"§ 151","id":"NOR12108026","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+Abnahmeprüfungen und wiederkehrende Prüfungen
+§ 151. (1) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung sind in den im I. und II. Hauptstück vorgesehenen Fällen durch Abnahmeprüfungen und wiederkehrende Prüfungen auf ihren ordnungsgemäßen Zustand in besonderer Weise zu prüfen.
+(2) Einrichtungen und Betriebsmittel, die zum Personentransport verwendet werden, wie fahrbare Arbeitssitze, Hubarbeitsbühnen und Hubstapler mit Arbeitskorb, sind vor ihrer Inbetriebnahme, nach größeren Instandsetzungen oder wesentlichen Änderungen einer Abnahmeprüfung und in regelmäßigen Abständen, mindestens einmal jährlich, einer wiederkehrenden Prüfung zu unterziehen, auch wenn im I. und II. Hauptstück keine solchen Prüfungen vorgesehen sind. Über diese Prüfungen sind Vormerke zu führen.
+(3) Folgende Abnahmeprüfungen sind durch Ziviltechniker des hiefür in Betracht kommenden Fachgebietes, durch fachkundige Organe des Technischen Überwachungs-Vereines oder durch Amtssachverständige (Anm.: Die Worte „durch Amtssachverständige'' entfallen.) durchzuführen:
+- 1. bei Einrichtungen und Betriebsmitteln gemäß Abs. 2,
+- 2. bei Hängegerüsten (§ 61 Abs. 4),
+- 3. bei kraftbetriebenen mechanischen Leitern und mechanischen Leitern mit Arbeitskörben (§ 79 Abs. 5),
+- 4. bei Dachdeckerfahrstühlen (§ 89 Abs. 4),
+- 5. bei Einrichtungen zum Befördern von Personen beim Schornsteinbau (§ 91 Abs. 7),
+- 6. bei Betriebsmitteln bei Untertagebauarbeiten (§ 98 Abs. 3),
+- 7. bei Kranen (§ 136 Abs. 1),
+- 8. bei Arbeitskörben und Rettungskörben (§ 138 Abs. 1),
+- 9. bei Bauaufzügen (§ 139 Abs. 8 und § 141 Abs. 3),
+- 10. bei Baggern (§ 145 Abs. 8) und
+- 11. bei Verteilermasten (§ 147 Abs. 7).
+(4) Folgende Abnahmeprüfungen sind von den in Abs. 3 genannten Personen oder von sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können:
+- 1. bei elektrischen Anlagen (§ 13 Abs. 3),
+- 2. bei mechanischen Leitern, die nicht in Abs. 3 angeführt sind (§ 79 Abs. 5), und
+- 3. bei Winden, Hub- und Zuggeräten (§ 136 Abs. 4).
+(5) Folgende wiederkehrende Prüfungen sind von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes, fachkundigen Organen des Technischen Überwachungs-Vereines oder Amtssachverständigen (Anm.: Die Worte „oder Amtssachverständigen'' entfallen.) durchzuführen:
+- 1. bei Einrichtungen und Betriebsmitteln gemäß Abs. 2,
+- 2. bei fahrbaren und verfahrbaren Hängegerüsten (§ 61 Abs. 4),
+- 3. bei kraftbetriebenen mechanischen Leitern und mechanischen Leitern mit Arbeitskörben (§ 79 Abs. 5),
+- 4. bei Dachdeckerfahrstühlen (§ 89 Abs. 4),
+- 5. bei Einrichtungen zur Beförderung von Personen im Schornsteinbau (§ 91 Abs. 7),
+- 6. bei Betriebsmitteln bei Untertagebauarbeiten (§ 98 Abs. 3),
+- 7. bei Kranen zur Beförderungen von Arbeits- und Rettungskörben (§ 136 Abs. 3),
+- 8. bei Arbeits- und Rettungskörben (§ 138 Abs. 1) und
+- 9. bei Bauaufzügen mit Personenbeförderung (§ 141 Abs. 3).
+(6) Alle übrigen im I. und II. Hauptstück vorgesehenen wiederkehrenden Prüfungen sind von den in Abs. genannten Personen oder von sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können. Bei Kranen (§ 136 Abs. 2), Bauaufzügen ohne Personenbeförderung (§ 139 Abs. 8) und Verteilermasten (§ 147 Abs. 7) sind die wiederkehrenden Prüfungen zumindestens alle drei Jahre von den in Abs. 5 genannten Personen oder von Technischen Büros einschlägiger Fachrichtungen durchzuführen.
+(7) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung, für die Abnahmeprüfungen oder wiederkehrende Prüfungen vorgeschrieben sind, dürfen erst verwendet werden, wenn diese Prüfungen durchgeführt und die dabei festgestellten Mängel beseitigt wurden.
+
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12108583","since":"1995-01-01"} -->
 
@@ -1641,6 +1692,22 @@ Unterweisung
 - 2. aus gesundheitlichen Gründen persönliche Schutzausrüstungen nicht verwenden können (§ 5 Abs. 2), oder
 - 3. mit dem Lenken von Fahrzeugen gemäß § 5 Abs. 5 beauftragt sind und Umstände auftreten, die ihre Lenkfähigkeit in Frage stellen.
 
+## § 157
+<!-- {"label":"§ 157","id":"NOR12109976","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+V. HAUPTSTÜCK
+Behördliche Maßnahmen zum Schutz der Arbeitnehmer, Ausnahmen,
+Abweichungen
+§ 157. (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12108027","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+Ausnahmen, Abweichungen
+§ 158. (1) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
+(2) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
+(3) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als fünf Tage beschäftigt, finden die §§ 32 bis 41 dieser Verordnung keine Anwendung. Der Arbeitgeber hat jedoch im gebotenem Umfang unter Berücksichtigung der örtlichen Gegebenheiten für notwendige Maßnahmen im Sinn der §§ 32 bis 41 dieser Verordnung zu sorgen.
+
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12108589","since":"1995-01-01"} -->
 
@@ -1661,6 +1728,12 @@ Auflegen von Vorschriften, Vormerken und Nachweisen
 - 5. Brandalarmpläne und Brandschutzordnungen gemäß § 46 Abs. 2 und
 - 6. Gutachten gemäß § 94 Abs. 2.
 (5) Anstelle der in Abs. 4 Z 1 genannten Nachweise und Berechnungen können auch die sich aus diesen Berechnungen ergebenden von der fachkundigen Person verfaßten Arbeitsanweisungen auf der Baustelle zur Einsichtnahme aufliegen.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12109977","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+Strafbestimmungen
+§ 161. (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12108592","since":"1995-01-01"} -->
