@@ -26,3 +26,10 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR40013775","since":"2000-12-30"} -->
 
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40026715","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+
+**In-Kraft-Treten**
+§ 4. (1) Dieses Bundesgesetz ist am 30. Dezember 2000 in Kraft getreten.
+(2) § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.

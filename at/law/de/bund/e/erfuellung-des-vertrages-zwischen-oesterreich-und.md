@@ -42,3 +42,9 @@ language_status: "official"
 **Vollziehung**
 § 4. (1) Mit der Vollziehung dieses Bundesgesetzes ist, ausgenommen die Vollziehung des § 1 Abs. 5, der Bundesminister für öffentliche Wirtschaft und Verkehr betraut, hinsichtlich des § 1 Abs. 2 Z 2 und des § 1 Abs. 4, soweit Einschränkungen im Interesse der Volkswirtschaft erforderlich sind, im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten.
 (2) Mit der Vollziehung des § 1 Abs. 5 ist der Bundesminister für Finanzen betraut.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40026756","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+
+**In-Kraft-Treten**
+§ 5. § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
