@@ -1226,7 +1226,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) Die Dienstzulagen nach den Abs. 2 bis 7 und die Ergänzungszulage nach Abs. 8 sind für die Bemessung des Ruhegenusses anrechenbar. Im Falle des Abs. 7 ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12101093","since":"1984-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 59","id":"NOR12101772","since":"1984-09-01","amended_by":"BGBl. Nr. 268/1985"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter an Kunsthochschulen (Kunsthochschul-Organisationsgesetz) sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 1 799 S.
@@ -2389,12 +2389,19 @@ Artikel V
 - 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Gehaltsstufe vorgesehene Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161384","since":"1984-07-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161408","since":"1984-09-01"} -->
 
 Artikel VI
-(Anm.: Zu § 34 Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Die dienst- und besoldungsrechtliche Stellung der Beamten, die am 1. Juli 1984 der Spanischen Reitschule angehören und die deswegen in die Verwendungsgruppe B überstellt werden, weil sie die im Art. I Z 3 angeführten Ernennungserfordernisse am 1. Juli 1984 erfüllen, ist unter sinngemäßer Anwendung des § 34 Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54, festzusetzen.
-(2) Den im Abs. 1 angeführten Beamten gebühren für die Zeit vom 1. Juli 1984 bis zum Wirksamwerden der Festsetzung der dienst- und besoldungsrechtlichen Stellung nach Abs. 1 an Stelle ihrer Bezüge die Bezüge, die diesen Beamten gebührt hätten, wenn die Festsetzung ihrer dienst- und besoldungsrechtlichen Stellung nach Abs. 1 mit Wirkung vom 1. Juli 1984 erfolgt wäre.
+(Anm.: Bis 31.12.1984 zu § 59 Abs. 14a GG 1956, ab 1.1.1985 zu
+§ 59 Abs. 2 GG 1956)
+(1) In der Zeit vom 1. 1. September 1984 bis zum 31. Dezember 1984 ist § 59 Abs. 14 a Z 2 lit. a und Z 3 lit. a des Gehaltsgesetzes 1956,
+2. 1. Jänner 1985 bis zum 31. August 1985 ist § 59 b Abs. 2 Z 2
+lit. a und Z 3 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator zwar nicht die Unterrichtstätigkeit der Lehrer für die dort vorgesehenen fünf Schülergruppen, sondern lediglich für drei Schülergruppen zu koordinieren hat. Die Dienstzulage beträgt in diesem Fall 60 vH der dort vorgesehenen Dienstzulage.
+(2) In der Zeit vom 1. 1. September 1984 bis zum 31. Dezember 1984 ist § 59 Abs. 14 a Z 2 lit. a und Z 3 lit. a des Gehaltsgesetzes 1956,
+2. 1. Jänner 1985 bis zum 31. August 1986 ist § 59 b Abs. 2 Z 2
+lit. a und Z 3 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator zwar nicht die Unterrichtstätigkeit der Lehrer für die dort vorgesehenen fünf Schülergruppen, sondern lediglich für vier Schülergruppen zu koordinieren hat. Die Dienstzulage beträgt in diesem Fall 80 vH der dort vorgesehenen Dienstzulage.
+(3) Ergeben sich bei der Anwendung der Abs. 1 oder 2 Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+(4) (Anm.: Zu § 41 Abs. 2 VBG)
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161343","since":"1983-09-01"} -->
