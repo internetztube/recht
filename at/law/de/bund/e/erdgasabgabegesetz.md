@@ -71,13 +71,13 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners sowie des Netzbetreibers zuständigen Finanzamt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40018119","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40043844","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Aufzeichnungspflichten und Rechnungslegungspflichten**
 § 7. (1) Der Abgabenschuldner gemäß § 4 Abs. 1 sowie der Netzbetreiber gemäß § 4 Abs. 2 sind verpflichtet, Aufzeichnungen zu führen, aus denen sich die gelieferte oder verbrauchte bzw. weitergeleitete Menge Erdgas ergibt.
 (2) Der Abgabenschuldner sowie der Netzbetreiber sind verpflichtet, im Falle der Lieferung bzw. Weiterleitung von Erdgas dem Empfänger spätestens in der Jahresabrechung die Erdgasabgabe offen auszuweisen.
 (3) Der Empfänger der Lieferung des Erdgases hat dem Abgabenschuldner sowie dem Netzbetreiber die weiterverrechnete Erdgasabgabe zu ersetzen. Zahlt der Empfänger des Erdgases an den Netzbetreiber das Netznutzungsentgelt und die Erdgasabgabe, so gelten die Zahlungen als im entsprechenden Verhältnis geleistet. Für nicht vollständig gezahlte Erdgasabgabe besteht keine Haftung des Netzbetreibers, wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat. Der Empfänger einer Wärmelieferung, die durch Erdgas bewirkt wird, hat dem Lieferer die durch die Erdgasabgabe bewirkte Kostenerhöhung zu ersetzen.
-(4) Völkerrechtlich privilegierte Personen und Einrichtungen sind von der Erdgasabgabe befreit.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40043845","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
