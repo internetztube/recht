@@ -554,7 +554,7 @@ Allgemeine Bestimmungen.
 (4) (Anm.: Aufgehoben durch Art. I Z 24 lit. b BG, BGBl. Nr. 335/1975)
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40018923","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40047370","since":"2004-01-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 II. Hauptstück.
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
@@ -564,7 +564,7 @@ A. Zuständigkeit.
 - b) für Abgabenhehlerei und Monopolhehlerei die unter lit. a bezeichneten Zollämter, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
 - c) (Anm.: aufgehoben durch BGBl. Nr. 681/1994)
 - d) in den Fällen des § 52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
-- e) in den Fällen der §§ 39 und 40 die Finanzämter für Gebühren und Verkehrsteuern in Wien, Linz, Salzburg, Graz, Klagenfurt und Innsbruck sowie das Finanzamt Feldkirch, wenn diese Finanzvergehen im Bereich der diesen Finanzämtern übergeordneten Finanzlandesdirektionen begangen oder entdeckt worden sind;
+- e) in den Fällen der §§ 39 und 40 die Finanzämter Freistadt Rohrbach Urfahr, Salzburg-Land, Graz-Umgebung, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in den Ländern, in denen sie ihren Sitz haben, begangen oder entdeckt worden sind, und das Finanzamt für Gebühren und Verkehrsteuern in Wien, wenn diese Finanzvergehen in den Ländern Wien, Niederösterreich und Burgenland begangen oder entdeckt worden sind;
 - f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgabenvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
 - g) für die unter lit. a und b angeführten Finanzvergehen im vereinfachten Verfahren gemäß § 146 außer den unter lit. a bezeichneten Zollämtern auch alle anderen Zollämter, wenn sie solche Finanzvergehen entdecken oder auf andere Weise von ihnen zuerst Kenntnis erlangen.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde erster Instanz,
@@ -616,11 +616,11 @@ Die Durchführung des Rechtsmittelverfahrens vor der mündlichen Verhandlung obl
 (3) Wenn zwei Spruch- oder Berufungssenate die Zuständigkeit zur Durchführung der mündlichen Verhandlung und zur Entscheidung in demselben Strafverfahren in Anspruch nehmen oder ablehnen, so hat jener Senat das Verfahren weiterzuführen, der zuerst mit der Sache befaßt wurde.
 
 ## Art. 1 § 65
-<!-- {"label":"Art. 1 § 65","id":"NOR40032068","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 65","id":"NOR40047373","since":"2004-01-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 B. Spruchsenate und Berufungssenate.
 § 65. (1) Spruchsenate haben bei folgenden Finanzämtern und Zollämtern zu bestehen:
-- a) beim Finanzamt für den ersten Bezirk in Wien als Organ sämtlicher Finanzämter der Länder Wien und Niederösterreich, beim Finanzamt Eisenstadt als Organ sämtlicher Finanzämter des Landes Burgenland,
+- a) beim Finanzamt Wien 1 als Organ sämtlicher Finanzämter der Länder Wien, Niederösterreich und Burgenland,
 beim Finanzamt Linz als Organ sämtlicher Finanzämter des Landes Oberösterreich,
 beim Finanzamt Salzburg-Stadt als Organ sämtlicher Finanzämter des Landes Salzburg,
 beim Finanzamt Graz-Stadt als Organ sämtlicher Finanzämter des Landes Steiermark,
