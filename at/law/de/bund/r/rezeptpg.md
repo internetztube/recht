@@ -13,9 +13,9 @@ language_status: "official"
 # Rezeptpflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12131596","since":"1990-06-30","amended_by":"BGBl. Nr. 363/1990"} -->
+<!-- {"label":"§ 1","id":"NOR40027755","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
 
-§ 1. (1) Arzneimittel, die auch bei bestimmungsmäßigem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche oder tierärztliche Überwachung angewendet werden, dürfen nach Maßgabe der Vorschriften dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen in Apotheken nur auf Grund ärztlicher Verschreibung (Rezept eines Arztes oder Tierarztes) abgegeben werden. Solche Arzneimittel dürfen an Dentisten über deren eigene Verschreibung insoweit abgegeben werden, als sie gemäß § 2 lit. c des Dentistengesetzes, BGBl. Nr. 90/1949, zur Verschreibung solcher Arzneimittel berechtigt sind.
+§ 1. (1) Arzneimittel, die auch bei bestimmungsmäßigem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden, dürfen nach Maßgabe der Vorschriften dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen in Apotheken nur auf Grund ärztlicher, zahnärztlicher oder tierärztlicher Verschreibung (Rezept eines Arztes, Zahnarztes, Dentisten oder Tierarztes) abgegeben werden. Solche Arzneimittel dürfen an Dentisten über deren eigene Verschreibung insoweit abgegeben werden, als sie gemäß § 2 lit. c des Dentistengesetzes, BGBl. Nr. 90/1949, zur Verschreibung solcher Arzneimittel berechtigt sind.
 (2) Arzneimittel im Sinne des Abs. 1 dürfen, sofern es sich nicht um die Abgabe durch Hersteller, Depositeuere oder Arzneimittelgroßhändler (§§ 57 und 58 des Arzneimittelgesetzes) handelt, nur in Apotheken zur Abgabe bereitgehalten, angeboten oder abgegeben werden.
 
 ## § 2
@@ -24,6 +24,11 @@ language_status: "official"
 § 2. (1) Der Bundesminister für Gesundheit und Umweltschutz hat unter Bedachtnahme auf den jeweiligen Stand der medizinischen Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel auch bei bestimmungsmäßigem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche oder tierärztliche Überwachung angewendet werden, und in welchem Umfang sie der Abgabebeschränkung nach § 1 unterliegen.
 (2) Der Bundesminister für Gesundheit und Umweltschutz hat ferner, ungeachtet der Bestimmung des Abs. 1 bei der Zulassung einer pharmazeutischen Spezialität eine Abgabebeschränkung nach § 1 festzusetzen, wenn dies nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der pharmazeutischen Spezialität notwendig ist.
 (3) Der Bundesminister für Gesundheit und Umweltschutz hat ungeachtet der Bestimmung des Abs. 1 bei der Zulassung einer pharmazeutischen Spezialität festzustellen, daß diese nicht einer Abgabebeschränkung nach § 1 unterliegt, wenn nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der pharmazeutischen Spezialität diese das Leben oder die Gesundheit von Menschen oder Tieren bei bestimmungsmäßigem Gebrauch nicht gefährden kann.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40027756","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+
+§ 2a. Es ist verboten, Arzneimittel im Sinne des § 5a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, zu Zwecken des Dopings zu verschreiben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12131598","since":"1973-01-01"} -->
@@ -78,9 +83,14 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Wer ein rezeptpflichtiges Arzneimittel außerhalb einer Apotheke erwirbt, ist nicht wegen Anstiftung oder Beihilfe zu einer Übertretung nach Abs. 1 Z 2 strafbar; es kann jedoch auf den Verfall des Arzneimittels selbständig erkannt werden.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12131602","since":"1990-06-30","amended_by":"BGBl. Nr. 363/1990"} -->
+<!-- {"label":"§ 6a","id":"NOR40027757","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
 
-§ 6a. Die Bundesgendarmerie, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitsorgane dieser Behörden, haben bei der Vollziehung des § 6 Abs. 1 Z 2 als Organe der Bezirksverwaltungsbehörde durch
+§ 6a. Wer ein Arzneimittel, das nicht Suchtmittel im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, ist, entgegen § 2a verschreibt, damit das Arzneimittel zum Zweck des Dopings verwendet wird, ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40027758","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+
+§ 6b. Die Bundesgendarmerie, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitsorgane dieser Behörden, haben bei der Vollziehung des § 6 Abs. 1 Z 2 als Organe der Bezirksverwaltungsbehörde durch
 - 1. Überwachung der Einhaltung dieser Bestimmung und
 - 2. Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 mitzuwirken.
@@ -89,6 +99,11 @@ mitzuwirken.
 <!-- {"label":"§ 7","id":"NOR12141066","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
 § 7. Dieses Bundesgesetz findet auf Arzneimittel, die ein Suchtgift im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, in der jeweils geltenden Fassung enthalten, keine Anwendung.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40027759","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+
+§ 7a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40027760","since":"2002-01-23","amended_by":"BGBl. I Nr. 33/2002"} -->
@@ -99,9 +114,10 @@ mitzuwirken.
 (4) § 1 Abs. 1, § 2a, die §§ 6a und 6b sowie § 7a und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002, treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12131605","since":"1972-11-24"} -->
+<!-- {"label":"§ 9","id":"NOR40027761","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
 
-§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Umweltschutz, hinsichtlich des § 5 Abs. 4, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung, betraut.
+§ 9. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in Abs. 2 nicht anderes bestimmt ist, der Bundesminister für soziale Sicherheit und Generationen betraut, und zwar hinsichtlich des § 5 Abs. 4, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur.
+(2) Mit der Vollziehung des § 6a dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161721","since":"1998-06-19"} -->
