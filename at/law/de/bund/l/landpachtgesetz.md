@@ -116,18 +116,19 @@ language_status: "official"
 (3) Hängt die Entscheidung über die Verlängerung der Dauer eines Landpachtvertrages von der Feststellung der angemessenen Höhe des Pachtzinses ab, so hat das Gericht die Höhe des angemessenen Pachtzinses vor der Beendigung des Verfahrens durch Beschluß festzustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12131365","since":"1970-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40047092","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
 ABSCHNITT III
 Außerstreitiges Verfahren
-§ 12. Über Anträge nach diesem Bundesgesetz entscheidet das Bezirksgericht, in dessen Sprengel der Pachtgegenstand ganz oder zum größeren Teil liegt. Für sein Verfahren gelten die allgemeinen Bestimmungen über das Verfahren außer Streitsachen mit folgenden Abweichungen:
-- 1. Sind zur Entscheidung Ermittlungen oder Beweisaufnahmen notwendig, so hat der Entscheidung eine mündliche Verhandlung voranzugehen.
-- 2. Die Bestimmungen der Zivilprozeßordnung über die Protokolle, über die Aufnahme von Beweisen und über das Rechtsmittel des Rekurses - mit Ausnahme der Bestimmung über die Unterfertigung eines schriftlichen Rekurses durch einen Rechtsanwalt - sind anzuwenden.
-- 3. Über Fragen, deren Beurteilung die Kenntnis der landwirtschaftlichen Verhältnisse erfordert, ist eine Stellungnahme der Landwirtschaftskammer des Bundeslandes einzuholen, in dem der Pachtgegenstand ganz oder zum größeren Teile liegt. Die Stellungnahme kann schriftlich oder durch einen von der Landwirtschaftskammer entsendeten Vertreter mündlich abgegeben werden. Wird die Stellungnahme schriftlich abgegeben, so ist die Landwirtschaftskammer verpflichtet, auf Verlangen des Gerichtes durch einen von ihr entsendeten Vertreter über die schriftliche Stellungnahme mündliche Aufklärungen zu geben oder diese bei der mündlichen Verhandlung zu erläutern.
-- 4. Inwieweit die Kosten des Verfahrens von einer Partei zu ersetzen oder unter die Parteien zu teilen sind, entscheidet das Gericht unter sinngemäßer Anwendung der §§ 41 ff. der Zivilprozeßordnung. Die Kosten rechtsfreundlicher Vertretung hat jede Partei selbst zu tragen.
-- 5. Eine Verweisung auf den Rechtsweg findet nicht statt.
-- 6. Die Entscheidungen werden erst mit der Rechtskraft wirksam.
-- 7. Falls ein Antrag im Sinne dieses Bundesgesetzes mittels eines Schriftsatzes gestellt wird, sind so viele Ausfertigungen des Schriftsatzes zu überreichen, daß jedem Gegner eine Ausfertigung zugestellt und überdies eine für die Gerichtsakten zurückbehalten werden kann.
+§ 12. Über Anträge nach diesem Bundesgesetz entscheidet das Bezirksgericht, in dessen Sprengel der Pachtgegenstand ganz oder zum größeren Teil liegt. Für das Verfahren gelten die allgemeinen Bestimmungen über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen mit folgenden Besonderheiten:
+- 1. In erster und zweiter Instanz können die Parteien selbst vor Gericht handeln und sich durch jede eigenberechtigte Person vertreten lassen. In dritter Instanz müssen sich die Parteien entweder durch einen Rechtsanwalt oder einen Notar vertreten lassen.
+- 2. Die Beweise sind in mündlicher Verhandlung vor dem erkennenden Gericht aufzunehmen, sofern nicht die Aufnahme eines Beweises durch einen ersuchten oder beauftragten Richter angeordnet wird.
+- 3. Über Fragen, deren Beurteilung die Kenntnis der landwirtschaftlichen Verhältnisse erfordert, ist eine Stellungnahme der Landwirtschaftskammer des Bundeslandes einzuholen, in dem der Pachtgegenstand ganz oder zum größeren Teil liegt. Die Stellungnahme kann schriftlich oder durch einen von der Landwirtschaftskammer entsendeten Vertreter mündlich abgegeben werden. Wird die Stellungnahme schriftlich abgegeben, so ist die Landwirtschaftskammer verpflichtet, auf Verlangen des Gerichts durch einen von ihr entsendeten Vertreter über die schriftliche Stellungnahme mündliche Aufklärungen zu geben oder diese bei der mündlichen Verhandlung zu erläutern.
+- 4. Die Entscheidung in der Sache ergeht mit Sachbeschluss. § 44 AußStrG ist nicht anzuwenden.
+- 5. Im Rekursverfahren sind abweichend von § 49 AußStrG neu vorgebrachte Tatsachen und neu angebotene Beweismittel - außer zur Dartuung oder Widerlegung der geltend gemachten Rekursgründe - nicht zu berücksichtigen. § 46 Abs. 3 und § 52 Abs. 2 letzter Halbsatz AußStrG sind nicht anzuwenden.
+- 6. Die Frist für den Rekurs gegen einen Sachbeschluss und für die Rekursbeantwortung hiezu beträgt abweichend von § 46 Abs. 1 und § 48 Abs. 2 AußStrG vier Wochen.
+- 7. Für die Zulässigkeit des Revisionsrekurses gelten die §§ 62 bis 64 AußStrG mit der Maßgabe, dass Entscheidungsgegenstände nach diesem Bundesgesetz rein vermögensrechtlicher Natur sind und dass die gemäß § 62 Abs. 3 und 5 und § 63 Abs. 1 AußStrG maßgebliche Wertgrenze 10 000 Euro beträgt. Die Frist für den Revisionsrekurs oder die Zulassungsvorstellung gegen einen Sachbeschluss und für den Revisionsrekurs gegen einen Aufhebungsbeschluss (§ 64 AußStrG) sowie für die Revisionsrekursbeantwortung hiezu beträgt abweichend von § 63 Abs. 2, § 65 Abs. 1 und § 68 Abs. 1 AußStrG vier Wochen. Der Revisionsrekurs und die Revisionsrekursbeantwortung haben abweichend von § 65 Abs. 3 Z 5 und § 68 Abs. 1 AußStrG die Unterschrift eines Rechtsanwalts oder eines Notars zu enthalten.
+- 8. Die Bestimmung des § 79 AußStrG ist nicht anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12131366","since":"1970-01-01"} -->
@@ -197,3 +198,12 @@ Außerstreitiges Verfahren
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40047093","since":"2005-01-01"} -->
+
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 113/2003, zu § 12, BGBl. Nr. 451/1969)**
+§ 2. (1) Dieses Bundesgesetz ist – soweit im Folgenden nicht anderes bestimmt wird – auch auf Verfahren anzuwenden, die vor seinem In-Kraft-Treten anhängig geworden sind.
+(2) Die Bestimmungen über die Vertretung in zweiter und dritter Instanz (§ 37 Abs. 3 Z 9 MRG, § 52 Abs. 2 Z 6 WEG 2002, § 12 Z 1 des Landpachtgesetzes) sowie über das Rekurs- und das Revisionsrekursverfahren (§ 37 Abs. 3 Z 14 bis 16 MRG, § 12 Z 5 bis 7 des Landpachtgesetzes) sind nur dann anzuwenden, wenn das Datum der angefochtenen Entscheidung nach dem 31. Dezember 2004 liegt. Auf alle vorher ergangenen Entscheidungen sind die bisher in Geltung gestandenen Vorschriften über Rechtsmittel und die Vertretung im Rechtsmittelverfahren weiter anzuwenden.
+(Anm.: Abs. 3 und 4 betreffen andere Rechtsvorschriften)
