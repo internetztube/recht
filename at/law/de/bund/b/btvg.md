@@ -136,11 +136,11 @@ vereinbarter vorzeitiger Übernahme des Gebäudes oder der Wohnung.
 (3) Das Pfandrecht nach Abs. 1 und 2 kann auch auf einen Höchstbetrag lauten, bis zu dem die Deckung reichen soll.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12039326","since":"1997-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12040938","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
 
 **Bestellung eines Treuhänders**
 § 12. (1) Der Bauträger ist verpflichtet, spätestens bei der Unterfertigung des Bauträgervertrags einen Treuhänder zu bestellen, dessen Tätigkeit erst mit dem Ende der Sicherungspflicht des Bauträgers (§ 7 Abs. 5) dem jeweiligen Erwerber gegenüber endet. Auf die Bestellung des Treuhänders kann nur verzichtet werden, wenn für alle allfälligen Rückforderungsansprüche des Erwerbers eine schuldrechtliche Sicherung (§ 8) bestellt wird.
-(2) Als Treuhänder kann nur ein Rechtsanwalt (eine Rechtsanwalts-Partnerschaft) oder ein Notar (eine Notar-Partnerschaft) bestellt werden.
+(2) Als Treuhänder kann nur ein Rechtsanwalt (eine Rechtsanwalts-Partnerschaft) oder ein Notar bestellt werden.
 (3) Der Treuhänder hat außer den Verpflichtungen aus diesem Bundesgesetz, aus anderen Vorschriften oder aus Vertrag insbesondere die Pflicht,
 - 1. den Erwerber über die Natur des Vertrags und die wesentlichen Vertragspunkte in rechtlicher Hinsicht zu belehren und
 - 2. die Erfüllung der Sicherungspflicht des Bauträgers nach diesem Bundesgesetz zu überwachen und
