@@ -741,7 +741,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 66a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40029425","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 66b","id":"NOR40034174","since":"2002-08-10","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 **Inkrafttreten**
 § 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -755,6 +755,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (9) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Jänner 2000 in Kraft. § 54d in der Fassung desselben Bundesgesetzes tritt mit 1. Jänner 1997 in Kraft.
 (10) § 9 Abs. 4, § 12 Abs. 2, § 13, § 37 Abs. 2 und 6, § 37a Abs. 1, Abs. 2 Z 2, Abs. 3 und Abs. 5, § 47 Abs. 1 und 2, § 48 Abs. 1 Z 2, § 49a Abs. 1, § 50 Abs. 1 und 6, § 51 Abs. 1, § 51c, § 51e Abs. 3 Z 3, § 54a Abs. 3 und § 64 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft. Zugleich tritt § 54c außer Kraft.
 (11) § 21 Abs. 1a und 1b, § 24, § 51c und § 51e Abs. 3 Z 3 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Gesetzes folgenden Tag, in Kraft.
+(12) Die §§ 4 Abs. 2, 47, 49a Abs. 1 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2002 treten mit 1. August 2002 in Kraft. Zugleich tritt § 52b letzter Satz außer Kraft.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->

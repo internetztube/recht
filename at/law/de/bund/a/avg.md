@@ -865,7 +865,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 81. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 78 ist die Bundesregierung betraut. Mit der Vollziehung des § 78 ist, unbeschadet der Zuständigkeit der Bundesregierung zur Erlassung von Verordnungen auf Grund des § 78 Abs. 2, der Bundesminister für Finanzen betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40029420","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 82","id":"NOR40034168","since":"2002-08-10","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -882,6 +882,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 - 1. § 13 Abs. 4a und 9, § 14 Abs. 8, § 17 Abs. 1 letzter Satz, § 39 Abs. 2a, § 40 Abs. 1 letzter Satz, § 58a, § 67a Abs. 1, § 73 Abs. 1 letzter Satz in der Fassung des Verwaltungsreformgesetzes 2001 treten mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzes folgenden Tag, in Kraft. Die §§ 39 Abs. 2a, 40 Abs. 1 letzter Satz, 58a und 73 Abs. 1 letzter Satz in der Fassung des Verwaltungsreformgesetzes 2001 sind auf Verfahren, die zum In-Kraft-Tretens-Zeitpunkt anhängig sind, nicht anzuwenden.
 - 2. § 67h in der Fassung des Verwaltungsreformgesetzes 2001 tritt mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des genannten Gesetzes folgenden Monatsersten, in Kraft. Er ist auf Verfahren, die zum In-Kraft-Tretens-Zeitpunkt anhängig sind, nicht anzuwenden.
 - 3. § 36 Abs. 2 in der Fassung des Verwaltungsreformgesetzes 2001 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Monatsersten, spätestens jedoch mit 1. November 2002 in Kraft.
+(12) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2002 tritt mit 1. Jänner 2003 in Kraft. § 67a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2002 tritt mit 1. Jänner 2003 in Kraft, ist jedoch auf in diesem Zeitpunkt beim unabhängigen Verwaltungssenat im Land anhängige Verfahren nicht anzuwenden.
 _____________________________________________________________________
 **Anmerkung zu Abs. 7**
 **Etwaige materielle Derogationen von Rechtsvorschriften**
@@ -891,7 +892,7 @@ I. Folgende Rechtsvorschriften des Bundes erscheinen seit dem 1. Jänner 1999 ga
 20.13.27
 Eisenbahnenteignungsgesetz
 BGBl. Nr. 71/1954;
-§ 12 Abs. 3, die Wortfolge “und ordnet, wenn es ihn zur Ausführung für geeignet erachtet, die Bau- und Enteignungsverhandlung (§ 11) an“;
+§ 12 Abs. 3, die Wortfolge “und ordnet, wenn es ihn zur Ausführung für geeignet erachtet, die Bau- und Enteignungsverhandlung (§ 11) an“ (die Derogationswirkung ist mit 1. 1. 2005 aufgehoben, vgl. Art. XIII Z 7, BGBl. I Nr. 112/2003);
 60.03.02/011
 Bundeseinigungsamt-Geschäftsordnung
 BGBl. Nr. 415/1987
@@ -915,7 +916,7 @@ BGBl. Nr. 440/1975
 81.01.01
 Wasserrechtsgesetz 1959
 BGBl. Nr. 215/1959
-§§ 33b Abs. 10, 33c Abs. 4, 5 und 8;
+§§ 33b Abs. 10, 33c Abs. 4, 5 und 8 (ab 23. 12. 2012: § 33c Abs. 3, 4 und 7);
 82.02.24
 Gentechnikgesetz 1994
 BGBl. Nr. 510/1994;
