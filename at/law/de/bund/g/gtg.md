@@ -313,12 +313,13 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluß der in der Anlage 1 hie
 - 2. über Anträge auf Genehmigung erstmaliger Arbeiten in der Sicherheitsstufe 2 im großen Maßstab, sofern diese Arbeiten nicht zu Entwicklungszwecken dienen oder nicht mit zumindest zwei Arten von Schranken im Sinne des § 4 Z 7 durchgeführt werden, weiters über Anträge auf Genehmigung erstmaliger Arbeiten in der Sicherheitsstufe 3 im großen Maßstab, sofern diese Arbeiten nicht zu Entwicklungszwecken dienen, weiters über Anträge auf Genehmigung erstmaliger Arbeiten mit GVO in der Sicherheitsstufe 4 im kleinen Maßstab oder in der Sicherheitsstufe 4 im großen Maßstab, weiters über Anträge auf Genehmigung weiterer Arbeiten in der Sicherheitsstufe 3 im großen Maßstab, sofern diese Arbeiten nicht zu Entwicklungszwecken dienen, und über jeden Antrag auf Genehmigung weiterer Arbeiten in der Sicherheitsstufe 4 im großen Maßstab ein Anhörungsverfahren durchzuführen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12137666","since":"1995-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR12142353","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Behördliche Entscheidung**
 § 23. (1) Die Genehmigung zur Durchführung von Arbeiten mit GVO gemäß § 20 ist zu erteilen, wenn
-- 1. sichergestellt ist, daß vom Betreiber insbesondere im Hinblick auf die Sicherheitsausstattung der gentechnischen Anlage die sich aus den Bestimmungen dieses Abschnittes und der darauf beruhenden Verordnungen ergebenden Verpflichtungen für die vorgesehenen Arbeiten mit GVO erfüllt werden und diese Arbeiten nach dem Stand von Wissenschaft und Technik durchgeführt werden, und
-- 2. gewährleistet ist, daß die nach dem Stand von Wissenschaft und Technik für die erforderliche Sicherheitsstufe notwendigen Vorkehrungen getroffen sind und deshalb nachteilige Folgen für die Sicherheit (§ 1 Z 1) nicht zu erwarten sind.
+- 1. sichergestellt ist, daß vom Betreiber insbesondere im Hinblick auf die Sicherheitsausstattung der gentechnischen Anlage die sich aus den Bestimmungen dieses Abschnittes und der darauf beruhenden Verordnungen ergebenden Verpflichtungen für die vorgesehenen Arbeiten mit GVO erfüllt werden und diese Arbeiten nach dem Stand von Wissenschaft und Technik durchgeführt werden,
+- 2. gewährleistet ist, daß die nach dem Stand von Wissenschaft und Technik für die erforderliche Sicherheitsstufe notwendigen Vorkehrungen getroffen sind und deshalb nachteilige Folgen für die Sicherheit (§ 1 Z 1) nicht zu erwarten sind, und
+- 3. der Betreiber den Nachweis einer Haftpflichtversicherung nach § 79j Abs. 1 zweiter oder dritter Satz vorlegt.
 (2) Die Durchführung von Arbeiten mit GVO gemäß § 19 sowie von Arbeiten mit GVO gemäß § 20 ist zu untersagen, wenn eine oder mehrere der gemäß Abs. 1 genannten Voraussetzungen nicht gegeben sind.
 (3) Die Behörde hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, den Zeitraum, innerhalb dessen eine Arbeit mit GVO durchgeführt werden darf, zu befristen oder für die Durchführung der Arbeiten und für die für die Sicherheit (§ 1 Z 1) der gentechnischen Anlage maßgeblichen Teile bestimmte geeignete Bedingungen oder Auflagen vorzuschreiben. Arbeiten mit GVO zu Entwicklungszwecken sind mit längstens drei Jahren zu befristen.
 
@@ -492,12 +493,13 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 (2) Die Gemeinden gemäß Abs. 1 Z 2 und 3 sind auf Grund der ihnen zukommenden Parteistellung, jede von diesen im Rahmen der jeweils von ihr gemäß § 43 Abs. 1 und 2 erhobenen Einwendungen, berechtigt, die Einhaltung von Rechtsvorschriften, die der Sicherheit (§ 1 Z 1) innerhalb ihres jeweiligen örtlichen Zuständigkeitsbereichs dienen, im behördlichen Verfahren zur Genehmigung der Freisetzung geltend zu machen. Das Bundesland gemäß Abs. 1 Z 6 ist auf Grund der ihm zukommenden Parteistellung im Rahmen der von ihm gemäß § 43 Abs. 1 und 2 erhobenen Einwendungen berechtigt, die Einhaltung von Rechtsvorschriften, die der Sicherheit (§ 1 Z 1) innerhalb seines jeweiligen Zuständigkeitsbereichs dienen, im behördlichen Verfahren zur Genehmigung der Freisetzung geltend zu machen. Der Eigentümer des Grundstückes gemäß Abs. 1 Z 4 und dessen Nachbarn gemäß Abs. 1 Z 5, jeder von ihnen im Rahmen der jeweils von ihm gemäß § 43 Abs. 1 und 2 erhobenen Einwendungen, sind berechtigt, die Einhaltung der Rechtsvorschriften, die der Sicherheit seiner eigenen Gesundheit und der seiner Nachkommenschaft dienen, als subjektives öffentliches Recht im behördlichen Verfahren geltend zu machen, Rechtsmittel zu ergreifen und beim Verwaltungsgerichtshof sowie beim Verfassungsgerichtshof Beschwerde einzubringen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12137683","since":"1995-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR12142355","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Behördliche Entscheidung**
 § 40. (1) Die Behörde hat über Anträge gemäß § 37 Abs. 2 binnen 90 Tagen ab Eingang des Antrages zu entscheiden. Die Genehmigung ist zu erteilen, wenn
-- 1. sichergestellt ist, daß vom Betreiber die sich aus den Bestimmungen des Teiles A dieses Abschnittes und der darauf beruhenden Verordnungen ergebenden Verpflichtungen für die vorgesehene Freisetzung erfüllt und diese Freisetzung nach dem Stand von Wissenschaft und Technik durchgeführt wird, und
-- 2. gewährleistet ist, daß die nach dem Stand von Wissenschaft und Technik notwendigen Vorkehrungen getroffen sind und deshalb nachteilige Folgen für die Sicherheit (§ 1 Z 1) nicht zu erwarten sind.
+- 1. sichergestellt ist, daß vom Betreiber die sich aus den Bestimmungen des Teiles A dieses Abschnittes und der darauf beruhenden Verordnungen ergebenden Verpflichtungen für die vorgesehene Freisetzung erfüllt und diese Freisetzung nach dem Stand von Wissenschaft und Technik durchgeführt wird,
+- 2. gewährleistet ist, daß die nach dem Stand von Wissenschaft und Technik notwendigen Vorkehrungen getroffen sind und deshalb nachteilige Folgen für die Sicherheit (§ 1 Z 1) nicht zu erwarten sind, und
+- 3. der Betreiber den Nachweis einer Haftpflichtversicherung nach § 79j Abs. 1 zweiter oder dritter Satz vorlegt.
 (2) Die Behörde hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, den Zeitraum, innerhalb dessen eine Freisetzung durchgeführt werden darf, zu befristen oder für die Durchführung und erforderlichenfalls auch für die Überwachung nach der Durchführung bestimmte geeignete Bedingungen und Auflagen vorzuschreiben.
 
 ## § 41
@@ -868,6 +870,81 @@ und nur dann durchgeführt werden, wenn nach dem Stand von Wissenschaft und Tech
 **Klinische Prüfung nach dem Arzneimittelgesetz**
 § 79. Eine nach diesem Bundesgesetz durchgeführte klinische Prüfung gilt als klinische Prüfung nach dem Arzneimittelgesetz.
 
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR12142360","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**IVa. Abschnitt**
+**Zivilrechtliche Haftung**
+**Personen- und Sachschäden**
+§ 79a. (1) Wird bei Arbeiten mit GVO (§ 4 Z 4) oder bei deren Freisetzung (§ 4 Z 20) als Folge der durch die gentechnische Veränderung bewirkten Eigenschaften des Organismus ein Mensch getötet, am Körper verletzt oder an der Gesundheit geschädigt oder eine körperliche Sache beschädigt, so hat der Betreiber (§ 4 Z 18) den Schaden zu ersetzen. Der Betreiber haftet für Arbeiten und Freisetzungen auch dann, wenn bereits eine Genehmigung für die Freisetzung oder für das Inverkehrbringen erteilt worden ist, solange das Erzeugnis (§ 54 Abs. 1) noch nicht zulassungsgemäß in Verkehr gebracht worden ist.
+(2) Die Haftung des Betreibers erstreckt sich auch auf Schäden, die auf die durch die gentechnische Veränderung bewirkten Eigenschaften des GVO in Verbindung mit dessen sonstigen gefährlichen Eigenschaften zurückzuführen sind.
+
+## § 79b
+<!-- {"label":"§ 79b","id":"NOR12142361","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Beeinträchtigung der Umwelt**
+§ 79b. Ist der Schaden an einer körperlichen Sache auch eine wesentliche Beeinträchtigung der Umwelt (§ 101a Abs. 1) und ist eine Wiederherstellung des vorigen Zustandes durch den haftpflichtigen Betreiber nicht tunlich oder findet sich dieser nicht zur Wiederherstellung bereit, so gebührt dem Geschädigten auch dann der Ersatz der Kosten der Wiederherstellung, wenn diese Kosten den Wert der beschädigten Sache übersteigen. Der Geschädigte kann die Wiederherstellungskosten vorschußweise verlangen, hat eine Vorschußleistung in einem den Wert der beschädigten Sache übersteigenden Ausmaß jedoch zurückzuerstatten, wenn er nicht innerhalb angemessener Zeit den vorigen Zustand wiederherstellt.
+
+## § 79c
+<!-- {"label":"§ 79c","id":"NOR12142362","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Ausschluß der Haftung**
+§ 79c. Die Haftung des Betreibers ist ausgeschlossen, wenn der Schaden
+- 1. durch eine Kriegshandlung, ähnliche Feindseligkeiten, einen Bürgerkrieg, einen Aufstand oder ein außergewöhnliches, unabwendbares und in seinen Folgen zumutbarerweise nicht vermeidbares Naturereignis,
+- 2. durch einen in Schädigungsabsicht handelnden, nicht bei der Tätigkeit nach § 79a mitwirkenden Dritten trotz Einhaltung aller nach der Art der Tätigkeit gemäß §§ 10 und 45 gebotenen Sicherheitsmaßnahmen oder
+- 3. in Befolgung einer Rechtsvorschrift oder einer besonderen behördlichen Anordnung oder Zwangsmaßnahme
+verursacht worden ist.
+
+## § 79d
+<!-- {"label":"§ 79d","id":"NOR12142363","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Beweiserleichterung**
+§ 79d. Ist ein GVO, der Gegenstand einer Tätigkeit nach § 79a war, nach den Umständen des Einzelfalls geeignet, den Schaden herbeizuführen, so wird vermutet, daß er den Schaden als Folge seiner durch die gentechnische Veränderung bewirkten Eigenschaften verursacht hat. Die Vermutung ist widerlegt, wenn es der Betreiber als wahrscheinlich dartut, daß der Schaden nicht durch diese Eigenschaften verursacht oder im Sinn des § 79a Abs. 2 mitverursacht worden ist.
+
+## § 79e
+<!-- {"label":"§ 79e","id":"NOR12142364","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Haftung, Rückgriff und Ausgleich bei mehreren Betreibern**
+§ 79e. (1) Sind mehrere Personen nach diesem Bundesgesetz oder anderen Rechtsvorschriften haftpflichtig, so haften sie, sofern sich die den einzelnen Haftpflichtigen zuzurechnenden Schäden nicht auseinanderhalten lassen, zur ungeteilten Hand. Gleiches gilt, wenn mehrere Betreiber eine schädigende Tätigkeit nacheinander ausgeübt haben und sich die den einzelnen Haftpflichtigen zuzurechnenden Schäden nicht auseinanderhalten lassen. Jeder Haftpflichtige haftet jedoch dem Grunde und dem Umfang nach nur nach den für ihn geltenden Bestimmungen.
+(2) Sind mehrere Personen nach diesem Bundesgesetz oder anderen Rechtsvorschriften haftpflichtig, so hängen im Verhältnis zueinander die Verpflichtung zum Ersatz und dessen Umfang von den Umständen des Einzelfalls ab, insbesondere davon, inwieweit der Schaden zumindest mit Wahrscheinlichkeit vom einen oder anderen Haftpflichtigen verschuldet oder sonst verursacht worden ist. Gleiches gilt für die gegenseitige Ersatzpflicht. Jeder Haftpflichtige haftet jedoch dem Grunde und dem Umfang nach nur nach den für ihn geltenden Bestimmungen.
+
+## § 79f
+<!-- {"label":"§ 79f","id":"NOR12142365","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Auskunft**
+§ 79f. (1) Liegen Umstände vor, die die Annahme begründen, daß ein Schaden durch GVO als Folge von deren durch die gentechnische Veränderung bewirkten Eigenschaften verursacht worden ist, so hat der Geschädigte gegen jeden Betreiber, dessen Tätigkeit nach § 79a örtlich sowie nach der Art der GVO als Ursache allgemein in Betracht kommt, einen Anspruch auf Auskunft. Der Betreiber hat über die für seine Haftung nach § 79a maßgeblichen Gesichtspunkte seiner Tätigkeit, insbesondere über die dabei hergestellten, verwendeten, vermehrten, gelagerten, zerstörten, entsorgten oder freigesetzten GVO sowie deren Eigenschaften und Wirkungen, Auskunft zu erteilen. Der Anspruch auf Auskunft besteht nicht, soweit der Betreiber darlegt, daß die Auskunft zur Beurteilung, ob und in welchem Ausmaß der Schaden durch die durch die gentechnische Veränderung bewirkten Eigenschaften dieses GVO verursacht worden ist, nicht erforderlich ist.
+(2) Der Betreiber, dessen Haftung in Anspruch genommen worden ist, hat gegen jeden anderen Betreiber, auf dessen Tätigkeit die in Abs. 1 genannten Voraussetzungen zutreffen, Anspruch auf Auskunft nach Abs. 1.
+(3) Ein Anspruch auf Auskunft besteht nicht, soweit der Betreiber bei Abwägung aller maßgeblichen Interessen durch die Erteilung der Auskunft unverhältnismäßig belastet würde, insbesondere wegen der dafür notwendigen Aufwendungen, wegen einer ihm deshalb drohenden strafgerichtlichen Verfolgung oder wegen der dazu erforderlichen Preisgabe eines im Verhältnis zum Schaden wesentlich bedeutsameren Geschäfts- oder Betriebsgeheimnisses.
+(4) Der Betreiber, der auf Auskunft oder dessen Haftung in Anspruch genommen worden ist, hat gegen den Geschädigten Anspruch auf Auskunft, soweit dies zur Beurteilung erforderlich ist, ob und in welchem Ausmaß der Schaden durch den Geschädigten oder andere Verursacher herbeigeführt worden ist, und soweit der Geschädigte bei Abwägung aller maßgeblichen Interessen durch die Erteilung der Auskunft nicht unverhältnismäßig belastet würde.
+(5) Durch außergerichtliche Verhandlungen über die Erteilung einer Auskunft sowie durch ein gerichtliches Verfahren zur Durchsetzung des Auskunftsanspruchs ist die Fortsetzung der Verjährung eines Anspruchs nach diesem Abschnitt gehemmt.
+
+## § 79g
+<!-- {"label":"§ 79g","id":"NOR12142366","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+§ 79g. (1) Eine nach § 79f erlangte Auskunft darf nur zur Durchsetzung von Ansprüchen nach diesem Abschnitt verwendet werden.
+(2) Werden in einem gerichtlichen Verfahren Geschäfts- oder Betriebsgeheimnisse oder sonst der Inhalt von Auskünften nach § 79f erörtert oder Beweise dazu aufgenommen, so ist auf Antrag einer der Parteien die Öffentlichkeit auszuschließen.
+
+## § 79h
+<!-- {"label":"§ 79h","id":"NOR12142367","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Anwendung des ABGB**
+§ 79h. (1) Soweit in diesem Abschnitt nicht anderes bestimmt ist, ist auf die darin vorgesehenen Ansprüche das allgemeine bürgerliche Gesetzbuch anzuwenden.
+(2) Der Betreiber haftet auch in den Fällen, in denen Ersatzansprüche für Schäden, die durch GVO als Folge von deren durch die gentechnische Veränderung bewirkten Eigenschaften verursacht worden sind, nach den allgemeinen Vorschriften des bürgerlichen Rechts zu beurteilen sind, für das Verschulden der Personen, die mit seinem Willen bei der Tätigkeit nach § 79a mitgewirkt haben, soweit diese Mitwirkung für den Schaden ursächlich gewesen ist.
+(3) Trifft den Geschädigten oder jemanden, dessen Verhalten er zu vertreten hat, ein Verschulden, so ist § 1304 ABGB sinngemäß anzuwenden.
+
+## § 79i
+<!-- {"label":"§ 79i","id":"NOR12142368","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Sonstige Ersatzansprüche**
+§ 79i. Bestimmungen des allgemeinen bürgerlichen Gesetzbuchs und anderer Vorschriften, nach denen Schäden in anderem Umfang oder von anderen Personen als nach diesem Bundesgesetz zu ersetzen sind, bleiben unberührt.
+
+## § 79j
+<!-- {"label":"§ 79j","id":"NOR12142369","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Deckungsvorsorge**
+§ 79j. (1) Der Betreiber einer Tätigkeit nach § 79a hat in einer Art und in einem Ausmaß, wie sie im redlichen Geschäftsverkehr üblich sind, durch Eingehen einer Versicherung oder in anderer geeigneter Weise dafür Vorsorge zu treffen, daß Schadenersatzpflichten nach diesem Abschnitt erfüllt werden können. Besteht die Tätigkeit in Arbeiten mit GVO der Sicherheitsstufe 3 im großen Maßstab oder in der Freisetzung von GVO in einem kleinen Ausmaß (§ 36 Abs. 1 Z 1), so muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 9 800 000 S für jeden Schadensfall bestehen. Besteht die Tätigkeit in Arbeiten mit GVO der Sicherheitsstufe 4 oder in der Freisetzung von GVO in einem großen Ausmaß (§ 36 Abs. 1 Z 2), so muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 56 000 000 S für jeden Schadensfall bestehen. Die Haftpflichtversicherung muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen sein; darauf muß österreichisches Recht anzuwenden sein. Zuständige Stelle im Sinne des § 158c Abs. 2 Versicherungsvertragsgesetz 1958 ist die Behörde nach § 100.
+(2) Eine Verpflichtung zur Deckungsvorsorge besteht nicht, wenn der Bund oder ein Land Betreiber ist.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12137723","since":"1994-07-13"} -->
 
@@ -1111,9 +1188,9 @@ zu enthalten hat. Die Kommission hat die dabei beobachteten Entwicklungen im Hin
 - 2. im übrigen der Bundesminister für Gesundheit, Sport und Konsumentenschutz.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12137744","since":"1995-01-01"} -->
+<!-- {"label":"§ 101","id":"NOR12142374","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
-**Kontrollen**
+**Kontrollen, Wiederherstellung der Umwelt**
 § 101. (1) Die Organe der Behörde sind befugt, an Orten, bei denen Grund zur Annahme besteht, daß
 - 1. Arbeiten mit GVO durchgeführt werden,
 - 2. GVO freigesetzt werden,
@@ -1124,6 +1201,14 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (2) Die Nachschau ist, außer bei Gefahr im Verzug, während der üblichen Geschäfts- oder Betriebsstunden und unter Beiziehung eines verantwortlichen Betriebsangehörigen vorzunehmen. Es ist darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betreibers sowie jeder nicht unbedingt erforderliche Eingriff in Rechte Dritter vermieden wird.
 (3) Der Betreiber sowie jedermann, der GVO in Verkehr bringt, hat die Kontrollen und Probenziehungen zu dulden, die erforderliche Unterstützung zu leisten, alle zur Kontrolle und Probenziehung erforderlichen Auskünfte zu erteilen und alle für die Untersuchungs- und Überwachungsmaßnahmen notwendigen Hilfsmittel und Informationen, wie insbesondere Sonden - soweit vorhanden -, Sequenzangaben und dergleichen zur Verfügung zu stellen.
 (4) Im Falle einer Probenziehung ist nach Möglichkeit eine Gegenprobe auszufolgen. Für die entnommene Probe ist auf Verlangen eine von der Behörde zu bestimmende Entschädigung in der Höhe des Materialwertes vom Bund zu leisten. Die Entschädigung entfällt, wenn auf Grund dieser Probe eine bestimmte Person bestraft worden ist oder wenn die Behörde durch Bescheid feststellt, daß - ohne daß eine bestimmte Person bestraft worden ist - der objektive Tatbestand einer Übertretung dieses Bundesgesetzes verwirklicht worden ist und die Entnahme der Probe zur Erhebung dieses Sachverhaltes beigetragen hat.
+
+## § 101a
+<!-- {"label":"§ 101a","id":"NOR12142375","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Wiederherstellung der Umwelt**
+§ 101a. (1) Wird bei Arbeiten mit GVO oder bei deren Freisetzung die Umwelt durch Eigenschaften der GVO, die durch gentechnische Veränderungen bewirkt sind, so wesentlich beeinträchtigt, daß die Sicherheit nach § 1 Z 1 nicht gewährleistet ist, so hat die Behörde dem Betreiber insoweit die zur Wiederherstellung der Umwelt oder zur Verhinderung weiterer Umweltbeeinträchtigungen erforderlichen Maßnahmen aufzutragen. Bei Gefahr im Verzug hat die Behörde die erforderlichen Maßnahmen selbst zu veranlassen (§ 103); gleiches gilt, wenn der Betreiber nicht festgestellt werden kann oder aus rechtlichen oder anderen Gründen zur Durchführung der erforderlichen Maßnahmen nicht imstande ist. Die Behörde hat dem Betreiber den Ersatz der Kosten der von ihr veranlaßten Maßnahmen aufzuerlegen.
+(2) Wird durch Maßnahmen nach Abs. 1 in die Rechte Dritter eingegriffen, so haben diese solche Eingriffe, insbesondere das Benützen und Betreten von Grundstücken insoweit zu dulden, als sich dies als unbedingt notwendig erweist.
+(3) Wer durch Maßnahmen nach Abs. 1 sein Grundstück, seine dinglichen Rechte, seine obligatorischen Nutzungsrechte oder seine Nutzungsrechte im Sinne des Grundsatzgesetzes 1951, BGBl. Nr. 103, nicht auf die Art oder in dem Umfang nutzen kann, wie es ihm auf Grund bestehender Rechte zusteht, ist dafür vom Betreiber angemessen zu entschädigen. Die Höhe der Entschädigung ist, sofern darüber kein Einvernehmen erzielt werden kann, von der Behörde festzusetzen, wobei die §§ 18 bis 20a Bundesstraßengesetz 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung sinngemäß anzuwenden sind. Eine Berufung gegen die Entscheidung über die Höhe der Entschädigung ist nicht zulässig. Den Parteien steht es jedoch frei, binnen drei Monaten nach der Erlassung des Bescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu beantragen, in dessen Sprengel die Umweltbeeinträchtigung eingetreten ist. Mit dieser Befassung des Bezirksgerichts tritt der Bescheid über die Höhe der Entschädigung außer Kraft.
 
 ## § 101b
 <!-- {"label":"§ 101b","id":"NOR12142376","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
@@ -1238,7 +1323,7 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (7) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits begonnene klinische Prüfungen zum Zweck der somatischen Gentherapie sind weiterhin bis zu ihrer Beendigung zulässig. Wer solche klinische Prüfungen durchführt, hat diesen Umstand binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde schriftlich zu melden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12142382","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 109","id":"NOR12142383","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Strafbestimmungen, Beschlagnahme, Verfall**
 § 109. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 000 Schilling zu bestrafen, wer
@@ -1308,7 +1393,7 @@ Der Versuch ist strafbar.
 (2) Durch dieses Bundesgesetz werden andere bundesgesetzliche Vorschriften in ihrer Geltung nicht berührt.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12142384","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 111","id":"NOR12142385","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Vollziehung**
 § 111. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
