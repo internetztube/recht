@@ -104,6 +104,12 @@ Durchführung der Arbeitsvermittlung
 § 26a. (1) Die Beschaffung von Wohnplätzen im Sinne des § 19 Abs. 1 lit. j und des § 20 Abs. 10 kann gemeinnützigen Wohnbauvereinigungen übertragen werden, sofern durch diese der angestrebte Erfolg gewährleistet erscheint.
 (2) Die Vorschriften des § 26 Abs. 2 bis 7 gelten sinngemäß.
 
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR12095873","since":"1974-04-01"} -->
+
+§ 26b. (1) Die Schaffung oder Ausstattung von Kindergartenplätzen kann durch eine finanzielle Unterstützung gefördert werden, wenn eine solche Maßnahme geeignet ist, den im § 19 Abs. 1 lit. l umschriebenen Zweck zu erreichen.
+(2) Die Vorschriften des § 26 Abs. 2 bis 7 gelten sinngemäß.
+
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12095877","since":"1973-05-01"} -->
 
