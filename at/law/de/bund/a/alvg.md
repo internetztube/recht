@@ -17,6 +17,17 @@ language_status: "official"
 
 § 2. Für die Versicherung der in Heimarbeit beschäftigten Personen gilt § 1 Abs. 1 nur insoweit, als nicht durch Verordnung abweichende, die Eigenart dieser Beschäftigungsverhältnisse berücksichtigende Bestimmungen getroffen werden. Diese können sich auf die Meldungen, den Beginn und das Ende der Versicherungspflicht, die Berechnung, Einhebung und Einzahlung der Versicherungsbeiträge sowie auf die Voraussetzungen des Anspruches auf die Versicherungsleistungen beziehen. (BGBl. Nr. 17/1962, Art. I Z. 7; BGBl. Nr. 289/1976, Art. I Z. 2)
 
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR12098165","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+§ 3. (1) Personen, die in einer Grenzzone Österreichs ihren ständigen Wohnsitz oder gewöhnlichen Aufenthalt haben und zur Ausübung einer Beschäftigung als Dienstnehmer im Gebiet eines Nachbarstaates mindestens einmal wöchentlich die Grenze hin und zurück überschreiten (Grenzgänger), können durch Verordnung des Bundesministers für soziale Verwaltung in die Arbeitslosenversicherung einbezogen werden, wenn die von ihnen ausgeübte Beschäftigung ihrer Art nach im Inland arbeitslosenversicherungspflichtig wäre und die Einbeziehung in die Arbeitslosenversicherung im Interesse des sozialpolitischen Schutzes der Dienstnehmer geboten erscheint.
+(2) Für die Arbeitslosenversicherung der Grenzgänger gilt dieses Bundesgesetz nach Maßgabe der folgenden Bestimmungen:
+- a) Bei Ermittlung der Anwartschaftszeit sind auch Dienstverhältnisse im Nachbarstaat, soweit sie dem Abs. 1 entsprechen, zu berücksichtigen.
+- b) Die Arbeitslosenversicherungspflicht beginnt jeweils mit der Aufnahme einer Beschäftigung gemäß Abs. 1, soweit jedoch eine solche Beschäftigung vor Inkrafttreten der Verordnung, mit der die Grenzgänger in die Arbeitslosenversicherungspflicht einbezogen worden sind, aufgenommen wurde, mit dem Tage des Inkrafttretens dieser Verordnung. Die Arbeitslosenversicherungspflicht endet mit dem Ende des Beschäftigungsverhältnisses. Den Beitrag zur Arbeitslosenversicherung haben die Versicherten selbst zu tragen.
+- c) Die in die Arbeitslosenversicherung einbezogenen Grenzgänger haben den Antritt und die Beendigung einer Beschäftigung gemäß Abs. 1 dem nach ihrem Wohnort oder dem Ort ihres gewöhnlichen Aufenthaltes örtlich zuständigen Träger der gesetzlichen Krankenversicherung zu melden, die zur Durchführung der Arbeitslosenversicherung erforderlichen Unterlagen beizubringen und den Arbeitslosenversicherungsbeitrag an den Träger der gesetzlichen Krankenversicherung zu entrichten.
+- d) Sind für Grenzgänger die Meldung zur gesetzlichen Krankenversicherung und die Einhebung des Beitrages zu dieser anders geregelt als für im Inland beschäftigte Dienstnehmer, so kann durch Verordnung angeordnet werden, daß diese Regelung auch für die Durchführung der Arbeitslosenversicherung gilt.
+(3) Der Bundesminister für Arbeit und Soziales kann durch Verordnung Personengruppen von österreichischen Staatsbürgern, die im Interesse Österreichs Hilfe im Ausland leisten, zur freiwilligen Selbstversicherung in der Arbeitslosenversicherung zulassen. Die Selbstversicherung beginnt mit Antragstellung, frühestens ab Beginn der Tätigkeit, und endet mit Ende der Tätigkeit. Für die freiwillige Selbstversicherung in der Arbeitslosenversicherung ist die für das Land Wien bestehende Gebietskrankenkasse örtlich zuständig. § 61 (Arbeitslosenversicherungsbeitrag) gilt sinngemäß. Liegt kein Entgelt im Sinne des § 49 des Allgemeinen Sozialversicherungsgesetzes vor, so ist als täglicher Arbeitsverdienst der dreifache Betrag des im § 44 Abs. 6 lit. b des Allgemeinen Sozialversicherungsgesetzes angeführten Betrages als Berechnungs- und Beitragsgrundlage (§§ 21 und 61 Abs. 1 und 2) anzunehmen.
+
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12098166","since":"1977-12-22"} -->
 
@@ -53,6 +64,12 @@ language_status: "official"
 (2) Der Arbeitslose ist, wenn sich Zweifel über die Arbeitsfähigkeit ergeben, verpflichtet, sich auf Anordnung des Arbeitsamtes ärztlich untersuchen zu lassen. Weigert er sich, dieser Anordnung Folge zu leisten, so erhält er für die Dauer der Weigerung kein Arbeitslosengeld. (BGBl. Nr. 17/1962, Art. I Z. 11)
 (3) Die ärztlichen Gutachten der Arbeitsämter einerseits und der Sozialversicherungsträger anderseits sind, soweit es sich um die Beurteilung der Arbeitsfähigkeit handelt, gegenseitig anzuerkennen. Die erforderlichen Maßnahmen trifft der Bundesminister für soziale Verwaltung nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger. (BGBl. Nr. 17/1962, Art. I Z. 11)
 
+## Art. 2 § 10
+<!-- {"label":"Art. 2 § 10","id":"NOR12098172","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+§ 10. (1) Wenn der Arbeitslose sich weigert, eine ihm vom Arbeitsamt zugewiesene zumutbare Beschäftigung anzunehmen, oder die Annahme einer solchen Beschäftigung vereitelt, verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf die Weigerung folgenden vier Wochen, den Anspruch auf Arbeitslosengeld. Liegt im Zeitraum eines Jahres vor dem Beginn eines Anspruchsverlustes bereits ein früherer Anspruchsverlust, so beträgt der im ersten Satz genannte Zeitraum sechs Wochen, im Falle von zwei oder mehr Anspruchsverlusten acht Wochen. Das gleiche gilt, wenn der Arbeitslose sich ohne wichtigen Grund weigert, einem Auftrag zur Nach(Um)schulung zu entsprechen, oder durch sein Verschulden den Erfolg der Nach(Um)schulung vereitelt.
+(2) Der Ausschluß vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB Aufnahme einer anderen Beschäftigung, ganz oder teilweise nachzusehen. Vor dieser Nachsicht sowie vor Erlassung einer Entscheidung gemäß Abs. 1 ist der Vermittlungsausschuß des Arbeitsamtes anzuhören.
+
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR12098173","since":"1977-12-22"} -->
 
@@ -70,6 +87,18 @@ language_status: "official"
 § 17. (1) Sofern sämtliche Voraussetzungen für den Anspruch auf Arbeitslosengeld erfüllt sind und der Anspruch auf Arbeitslosengeld nicht gemäß § 16 ruht, gebührt das Arbeitslosengeld ab dem Tag der Geltendmachung.
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 (BGBl. Nr. 289/1976, Art. I Z. 9)
+
+## Art. 2 § 20
+<!-- {"label":"Art. 2 § 20","id":"NOR12098182","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+**Ausmaß des Arbeitslosengeldes**
+§ 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen.
+(2) Familienzuschläge sind für Ehegatten (Lebensgefährten), Eltern und Großeltern, Kinder und Enkel, Stiefkinder, Wahlkinder und Pflegekinder (zuschlagsberechtigte Personen) zu gewähren, wenn der Arbeitslose zum Unterhalt dieser Personen tatsächlich wesentlich beiträgt und
+- 1. für den Angehörigen ein Anspruch auf Familienbeihilfe besteht und dieser kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielt, das einen im § 5 Abs. 1 erster Satz des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der geltenden Fassung angeführten Betrag übersteigt, oder
+- 2. für den Angehörigen kein Anspruch auf Familienbeihilfe besteht und dieser kein Einkommen erzielt, das einen im § 5 Abs. 1 erster Satz des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der geltenden Fassung angeführten Betrag übersteigt.
+Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten.
+(3) Für eine zuschlagsberechtigte Person ist der Familienzuschlag nur einmal zu gewähren. Tragen mehr als ein Arbeitsloser zum Unterhalt dieser Person tatsächlich wesentlich bei, so gebührt der Familienzuschlag jenem Arbeitslosen, in dessen Haushalt die zuschlagsberechtigte Person wohnt bzw. jenem Arbeitslosen, der die zuschlagsberechtigte Person überwiegend betreut.
+(4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person 16,60 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
 
 ## Art. 2 § 24
 <!-- {"label":"Art. 2 § 24","id":"NOR12098186","since":"1977-12-22"} -->
@@ -117,10 +146,39 @@ language_status: "official"
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat das Arbeitsamt zu erstatten. Der Bundesminister für soziale Verwaltung kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
 (BGBl. Nr. 289/1976, Art. I Z. 18)
 
+## Art. 2 § 43
+<!-- {"label":"Art. 2 § 43","id":"NOR12098210","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+§ 43. (1) Die Bestimmungen über die Krankenversicherung beim Ausscheiden aus einer durch eine Beschäftigung begründeten Pflichtversicherung und anschließender Erwerbslosigkeit sind auf Leistungsbezieher, die aus dem Bezug von Leistungen nach diesem Bundesgesetz ausscheiden, anzuwenden; der Anspruch des aus dem Leistungsbezug ausgeschiedenen Leistungsbeziehers auf die Pflichtleistungen der Krankenversicherungen durch eine Selbstversicherung im Sinne des Abs. 2 bleibt unberührt.
+(2) Leistungsbeziehern, die vor dem Beginn des Leistungsbezuges krankenversichert waren und aus dem Leistungsbezug nach diesem Bundesgesetz ausscheiden, können die frühere Krankenversicherung freiwillig fortsetzen. Hiefür gelten die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Selbstversicherung in der Krankenversicherung. § 16 Abs. 3 erster Satz des Allgemeinen Sozialversicherungsgesetzes ist auch dann anzuwenden, wenn der Antrag auf Selbstversicherung in der Krankenversicherung innerhalb von sechs Wochen nach Ablehnung einer Leistung nach diesem Bundesgesetz gestellt wird und der Antrag auf eine Leistung nach diesem Bundesgesetz innerhalb von sechs Wochen nach Ende des letzten arbeitslosenversicherungspflichtigen Beschäftigungsverhältnisses geltend gemacht wird.
+
+## Art. 2 § 43a
+<!-- {"label":"Art. 2 § 43a","id":"NOR12098211","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+§ 43a. (1) Zur Abgeltung des Aufwandes der Träger der Krankenversicherung auf Grund des § 122 Abs. 2 Z 2 lit. b des Allgemeinen Sozialversicherungsgesetzes ist aus Mitteln der Arbeitslosenversicherung für jeweils ein Kalenderjahr bis spätestens Ende Feber des darauffolgenden Jahres an den jeweils zuständigen Träger der Krankenversicherung ein Betrag zu entrichten, der vom Bundesministerium für Arbeit und Soziales unter Heranziehung folgender Kriterien zu berechnen ist:
+- 1. Zahl der Tage gemäß § 122 Abs. 2 Z 2 lit. b des Allgemeinen Sozialversicherungsgesetzes auf der Grundlage der Ruhensbescheide nach § 16 Abs. 1 lit. l,
+- 2. tägliche Beitragsgrundlage gemäß § 44 Abs. 6 lit. b des Allgemeinen Sozialversicherungsgesetzes und
+- 3. davon der Beitrag gemäß § 51 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes.
+(2) Abs. 1 gilt sinngemäß zur Abgeltung des Aufwandes der Träger der Krankenversicherung auf Grund des § 122 Abs. 2 Z 2 lit. c des Allgemeinen Sozialversicherungsgesetzes.
+
 ## Art. 3 § 45
 <!-- {"label":"Art. 3 § 45","id":"NOR12098213","since":"1977-12-22"} -->
 
 § 45. Streitigkeiten über die Arbeitslosenversicherungspflicht oder über Beiträge zur Arbeitslosenversicherung sind in dem für die gesetzliche Krankenversicherung geltenden Verfahren zu entscheiden. In diesem Verfahren kommt den Landesarbeitsämtern Parteistellung zu.
+
+## Art. 3 § 49
+<!-- {"label":"Art. 3 § 49","id":"NOR12098217","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+**Kontrollmeldungen**
+§ 49. (1) Zur Sicherung des Anspruches auf den Bezug von Arbeitslosengeld bzw. Notstandshilfe hat sich der Arbeitslose monatlich mindestens einmal bei dem nach seinem Wohnort zuständigen Arbeitsamt unter Vorweisung der Meldekarte persönlich zu melden. Je nach der Situation auf dem Arbeitsmarkt kann das Arbeitsamt die Einhaltung von Kontrollmeldungen gänzlich nachsehen, die Zahl der einzuhaltenden Kontrollmeldungen herabsetzen oder öftere Kontrollmeldungen vorschreiben. Das Arbeitsamt kann auch öftere Kontrollmeldungen vorschreiben, wenn der begründete Verdacht besteht, daß das Arbeitslosengeld bzw. die Notstandshilfe nicht gebührt. Die näheren Bestimmungen über die Kontrollmeldungen trifft das Landesarbeitsamt. Das Landesarbeitsamt kann auch andere Stellen als Meldestellen bezeichnen.
+(2) Ein Arbeitsloser, der trotz Belehrung über die Rechtsfolgen eine Kontrollmeldung unterläßt, ohne sich mit triftigen Gründen zu entschuldigen, erhält vom Tage der versäumten Kontrollmeldung an bis zur Geltendmachung des Fortbezuges kein Arbeitslosengeld bzw. keine Notstandshilfe. Ist die Frage strittig, ob ein triftiger Grund für die Unterlassung der Kontrollmeldung vorliegt, so ist der Vermittlungsausschuß des Arbeitsamtes anzuhören.
+
+## Art. 3 § 50
+<!-- {"label":"Art. 3 § 50","id":"NOR12098218","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+**Anzeigen**
+§ 50. (1) Wer Arbeitslosengeld bezieht, ist verpflichtet, den Eintritt in ein Arbeitsverhältnis, jede andere für das Fortbestehen und das Ausmaß seines Anspruches maßgebende Änderung seiner wirtschaftlichen Verhältnisse sowie jede Wohnungsänderung dem Arbeitsamt ohne Verzug, spätestens jedoch binnen einer Woche seit dem Eintritt des Ereignisses, anzuzeigen. Bei Bezug von Arbeitslosengeld gemäß § 18 Abs. 5 trifft die Anzeigepflicht auch den Träger der Einrichtung.
+(2) Das Arbeitsamt ist berechtigt, das Vorliegen der Anspruchsvoraussetzungen durch zweckdienliche Erhebungen zu überprüfen.
 
 ## Art. 3 § 51
 <!-- {"label":"Art. 3 § 51","id":"NOR12098219","since":"1988-01-01","amended_by":"BGBl. Nr. 615/1987"} -->
@@ -226,6 +284,13 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 § 67. Hat ein Sozialhilfeträger einen Arbeitslosen für einen Zeitraum unterstützt und wird dem Arbeitslosen das Arbeitslosengeld (die Notstandshilfe) später für diese Zeit bewilligt, so hat das Arbeitsamt dem Sozialhilfeträger die Sozialhilfeleistung zu erstatten, jedoch nicht über den Betrag des Arbeitslosengeldes (der Notstandshilfe) hinaus. Das Arbeitsamt kann dafür dem Arbeitslosen die Beträge, zu deren Erstattung es verpflichtet ist, auf das Arbeitslosengeld (die Notstandshilfe) anrechnen. Das Arbeitsamt kann die Erstattung dem Sozialhilfeträger insoweit verweigern, als es das Arbeitslosengeld (die Notstandshilfe) bereits ausgezahlt hat, ohne die Vorleistung des Sozialhilfeträgers gekannt zu haben.
 (BGBl. Nr. 289/1976, Art. I Z. 30)
 
+## Art. 6 § 69
+<!-- {"label":"Art. 6 § 69","id":"NOR12098237","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+**Rechtshilfe und Auskunftspflicht**
+§ 69. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung, die Urlaubskasse der Arbeiter in der Bauwirtschaft, die gesetzlichen Interessenvertretungen sowie die Berufsvereinigungen der Dienstgeber und der Dienstnehmer sind verpflichtet, die Landesarbeitsämter und die Arbeitsämter in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 3 Z 15 ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beträge, mit denen sie versichert waren, an die Arbeitsämter, Landesarbeitsämter sowie an das Bundesministerium für Arbeit und Soziales zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden. § 321 des Allgemeinen Sozialversicherungsgesetzes gilt auch zwischen den Arbeitsämtern bzw. Landesarbeitsämtern und den Versicherungsträgern (dem Hauptverband).
+(2) Die Betriebsinhaber sind verpflichtet, den Landesarbeitsämtern und den Arbeitsämtern alle zur Durchführung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
+
 ## Art. 6 § 70
 <!-- {"label":"Art. 6 § 70","id":"NOR12098238","since":"1977-12-22"} -->
 
@@ -234,6 +299,13 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (BGBl. Nr. 261/1967, Art. I Z. 13)
 (2) Die §§ 76 bis 78 des AVG 1950 und die auf Grund dieser Bestimmungen erlassenen Verordnungen sind im Verfahren nach diesem Bundesgesetz nicht anzuwenden.
 (BGBl. Nr. 92/1959, Art. 6 lit. d)
+
+## Art. 6 § 71
+<!-- {"label":"Art. 6 § 71","id":"NOR12098239","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+
+**Strafbestimmungen**
+§ 71. (1) Dienstgeber oder deren Beauftragte, die die Ausstellung der im § 46 Abs. 4 vorgesehenen Bestätigungen grundlos verweigern, in den Bestätigungen wissentlich unwahre Angaben machen oder der ihnen nach § 69 Abs. 2 obliegenden Auskunftspflicht nicht nachkommen, werden, sofern die Tat nicht nach einem anderen Gesetz einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 30 S bis 3000 S oder mit Arrest von einem Tag bis zu drei Monaten bestraft.
+(2) Wer vorsätzlich Leistungen der Arbeitslosenversicherung in Anspruch nimmt oder genießt, ohne dazu berechtigt zu sein, oder zu solchen Mißbräuchen anstiftet oder Hilfe leistet, wird, sofern die Tat nicht nach einem anderen Gesetz einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 30 S bis 3000 S oder mit Arrest von einem Tag bis zu drei Monaten bestraft.
 
 ## Art. 6 § 72
 <!-- {"label":"Art. 6 § 72","id":"NOR12098240","since":"1977-12-22"} -->
