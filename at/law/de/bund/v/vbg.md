@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12103194","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 1","id":"NOR12104869","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -94,7 +94,7 @@ ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende ve
 (3) Teilnehmerinnen gebührt für die Zeit, während der sie in sinngemäßer Anwendung des § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 an der Eignungsausbildung nicht teilnehmen können, kein Ausbildungsbeitrag, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe des vollen Ausbildungsbeitrages erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf den vollen Ausbildungsbeitrag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12103016","since":"1987-06-20","amended_by":"BGBl. Nr. 238/1987"} -->
+<!-- {"label":"§ 3","id":"NOR12104870","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Aufnahme
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -233,7 +233,7 @@ Schilling
 (4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt der sonstigen vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12094482","since":"1956-01-03","amended_by":"BGBl. Nr. 174/1959"} -->
+<!-- {"label":"§ 12","id":"NOR12104871","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 § 12. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 174/1959)
 
@@ -452,7 +452,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12105364","since":"1990-06-20","amended_by":"BGBl. Nr. 364/1991"} -->
+<!-- {"label":"§ 26","id":"NOR12105365","since":"1990-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -504,7 +504,7 @@ Anspruch auf Erholungsurlaub
 (2) Der erstmalige Anspruch auf Erholungsurlaub entsteht, wenn das Dienstverhältnis ununterbrochen sechs Monate gedauert hat.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12103459","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 27a","id":"NOR12104873","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Ausmaß des Erholungsurlaubes
 § 27a. (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr
@@ -576,10 +576,10 @@ Erkrankung während des Erholungsurlaubes
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten auch für den Vertragsbediensteten, der infolge eines Unfalles dienstunfähig war.
 
 ## § 27h
-<!-- {"label":"§ 27h","id":"NOR12098103","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+<!-- {"label":"§ 27h","id":"NOR12104519","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Verfall des Erholungsurlaubes
-§ 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein.
+§ 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12098092","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
@@ -590,12 +590,18 @@ Verhinderung des Urlaubsantrittes
 (2) Für die durch eine unvorhergesehene Rückberufung vom Erholungsurlaub verursachten Reisen sind die Reisekosten nach den Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu vergüten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR12098093","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+<!-- {"label":"§ 28a","id":"NOR12104520","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Entschädigung für den Erholungsurlaub
 § 28a. (1) Der Vertragsbedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
 (2) Die Urlaubsentschädigung gebührt in der Höhe jenes Teiles des Monatsentgeltes und der Haushaltszulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist.
-(3) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn der Vertragsbedienstete
+(3) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch
+- 1. Entlassung ohne Verschulden des Vertragsbediensteten,
+- 2. begründeten vorzeitigen Austritt des Vertragsbediensteten,
+- 3. Kündigung durch den Dienstgeber oder
+- 4. einvernehmliche Auflösung,
+so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, für den Vertragsbediensteten überwiegend maßgebend war.
+(4) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn der Vertragsbedienstete
 - 1. in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
 - 2. ohne wichtigen Grund vorzeitig austritt,
 - 3. aus seinem Verschulden entlassen wird oder
@@ -635,7 +641,7 @@ Sonderurlaub
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR12104008","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 29b","id":"NOR12104874","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -653,7 +659,7 @@ des Vertragsbediensteten gewährt wird und nicht vor Ablauf eines Jahres nach de
 (7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 
 ## § 29c
-<!-- {"label":"§ 29c","id":"NOR12098097","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+<!-- {"label":"§ 29c","id":"NOR12104875","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Pflegeurlaub
 § 29c. (1) Der Vertragsbedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet der Bestimmungen des § 29a, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
@@ -740,7 +746,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12104009","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 35","id":"NOR12104522","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Abfertigung
 § 35. (1) Dem Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -753,18 +759,19 @@ Abfertigung
 - 6. wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt (§ 34 Abs. 5);
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
 - 8. wenn das Dienstverhältnis gemäß § 30 Abs. 1 lit. c oder d endet.
-(3) Abweichend vom Abs. 2 gebührt eine Abfertigung
-- 1. einem Vertragsbediensteten, wenn
-  - a) er verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt,
-  - b) er innerhalb von sechs Monaten nach der Geburt
-    - aa) eines eigenen Kindes,
-    - bb) eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes oder
-    - cc) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das im Zeitpunkt des Ausscheidens noch lebt, seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt,
-- 2. einem Vertragsbediensteten, wenn das Dienstverhältnis
-  - a) bei Männern nach Vollendung des 65. Lebensjahres, bei Frauen nach Vollendung des 60. Lebensjahres oder
-  - b) wegen Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung
-durch den Dienstnehmer gekündigt wird und das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat.
-Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 1 lit. b kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 lit. a der Anspruch des älteren Ehegatten, in den Fällen der Z 1 lit. b der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
+(3) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten, wenn er
+- 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt oder
+- 2. innerhalb von sechs Monaten nach der
+  - a) Geburt eines eigenen Kindes oder
+  - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das erste Lebensjahr noch nicht vollendet hat, oder
+  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das das erste Lebensjahr noch nicht vollendet hat und das im Zeitpunkt des Ausscheidens noch lebt, das Dienstverhältnis kündigt oder
+- 3. spätestens drei Monate vor Ablauf eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt oder
+- 4. während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG das Dienstverhältnis kündigt.
+(3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
+(3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
+- 1. bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
+- 2. wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung
+durch den Vertragsbediensteten gekündigt wird und das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
@@ -781,7 +788,10 @@ des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses geb
 - 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
 Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
 (6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
-(7) Wird ein Vertragsbediensteter, der gemäß Abs. 3 Z 1 lit. a das Dienstverhältnis gekündigt oder der gemäß Abs. 3 Z 1 lit. b seinen vorzeitigen Austritt erklärt hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß Abs. 3 Z 1 lit. a oder b erhaltene Abfertigung zurückzuerstatten.
+(7) Wird ein Vertragsbediensteter, der gemäß Abs. 3
+- 1. das Dienstverhältnis gekündigt oder
+- 2. seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt
+hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12095275","since":"1966-07-13","amended_by":"BGBl. Nr. 110/1966"} -->
@@ -802,7 +812,7 @@ Anwendungsbereich
 (4) Der Besetzung einer freien Planstelle eines Vertragslehrers hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren ist § 203 Abs. 2 bis 6 BDG 1979 anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12099893","since":"1981-09-01","amended_by":"BGBl. Nr. 350/1982"} -->
+<!-- {"label":"§ 38","id":"NOR12104877","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Dienstvertrag
 § 38. (1) Der Vertragslehrer gilt als vollbeschäftigt (§ 4 Abs. 2 lit. e), wenn seine Wochenstundenanzahl das Ausmaß der Lehrverpflichtung erreicht, die für seine Fachgruppe oder für die seiner Entlohnungsgruppe entsprechende Verwendungsgruppe der im öffentlich-rechtlichen Dienstverhältnis stehenden Lehrer jeweils festgesetzt ist. Bei Vertragslehrern, die als Erzieher verwendet werden, ist das Ausmaß der ihrer Tätigkeit entsprechenden Wochenstundenanzahl eines Lehrers im Dienstvertrag festzulegen. Für diese Festlegung ist § 10 Abs. 1 des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 244/ 1965, anzuwenden.
@@ -1051,12 +1061,12 @@ Vertragsassistenten
 (5) Außer in den Fällen des Abs. 3 können Personen als Vertragsassistenten abweichend von § 3 mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen aufgenommen werden, die die österreichische Staatsbürgerschaft nicht besitzen. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12104010","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 52","id":"NOR12104523","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist jeweils mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich.
 (2) Das Höchstausmaß der Gesamtverwendungsdauer des Vertragsassistenten beträgt vier Jahre. In die Gesamtverwendungsdauer sind bis zu einem Höchstausmaß von einem Jahr Zeiten
-- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 sowie eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG und
+- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 MSchG sowie eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§2 bis 5 und 9 EKUG und
 - 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
 nicht einzurechnen.
 (3) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Forschung.
@@ -1106,10 +1116,10 @@ Aufwandsentschädigung
 3 Z 1 und Abs. 4 ................................... 1,75 vH.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12103205","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 55","id":"NOR12104524","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Abfertigung des Vertragsassistenten
-§ 55. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 Z 1 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
+§ 55. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12104078","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
@@ -1124,13 +1134,14 @@ Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
 (3) Auf Mitarbeiter im Lehrbetrieb ist der Abschnitt I mit Ausnahme des § 4 Abs. 4, des § 26, des § 30 Abs. 5 und 6 und des § 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12104011","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 57","id":"NOR12104525","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Verwendungsdauer und Beschäftigungsausmaß
 § 57. (1) Das Dienstverhältnis der Mitarbeiter im Lehrbetrieb ist jeweils mit einem Jahr zu befristen; eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Das Dienstverhältnis darf insgesamt höchstens bis zu einer Gesamtverwendungsdauer von vier Jahren verlängert werden.
 (2) In die Gesamtverwendungsdauer nach Abs. 1 zweiter Satz sind bis zu einem Höchstausmaß von einem Jahr Zeiten
-- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 sowie eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG und
-- 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes nicht einzurechnen.
+- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 MSchG sowie eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG und
+- 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
+nicht einzurechnen.
 (3) Das Beschäftigungsausmaß der Mitarbeiter im Lehrbetrieb darf
 - 1. bei Studienassistenten (wissenschaftlichen oder künstlerischen Hilfskräften) die Hälfte des für Vollbeschäftige vorgeschriebenen Ausmaßes und
 - 2. bei Demonstratoren ein Drittel des für Vollbeschäftigte vorgeschriebenen Ausmaßes
@@ -1144,7 +1155,7 @@ Monatsentgelt
 (2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12103209","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 59","id":"NOR12104879","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 ABSCHNITT V
 Übergangs- und Schlußbestimmungen
@@ -1182,7 +1193,7 @@ ABSCHNITT V
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12103472","since":"1988-10-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 64","id":"NOR12104880","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 § 64. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 (2) Abs. 1 gilt nicht für die im § 1 Abs. 1 lit. e, im § 27b Abs. 1 Z 4 und im Abschnitt V (ausgenommen § 62) enthaltenen Zitierungen.
@@ -1193,10 +1204,11 @@ ABSCHNITT V
 § 65. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12104012","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 65a","id":"NOR12104526","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Übergangsbestimmung zu § 35
-§ 65a. Hat eine Vertragsbedienstete eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
+§ 65a. (1) Hat eine Vertragsbedienstete eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
+(2) Hat ein Vertragsbediensteter eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12103216","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
@@ -1237,7 +1249,7 @@ Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Die
 (2) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, die für Zeiträume vor dem 1. September 1988 erworben worden sind, bleiben unberührt.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161487","since":"1990-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161449","since":"1987-01-01"} -->
 
 Artikel V
 (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
