@@ -162,6 +162,15 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (2) Für jede Berufsschule sind ein Leiter, nach Maßgabe der dienstrechtlichen Vorschriften auch ein Stellvertreter des Leiters, sowie die erforderlichen weiteren Lehrer zu bestellen.
 (3) Die Bestimmung des § 13 Abs. 3 findet Anwendung.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR12118461","since":"1987-09-01","amended_by":"BGBl. Nr. 335/1987"} -->
+
+**Abschnitt II.**
+**Berufsbildende mittlere Schulen.**
+**Allgemeine Bestimmungen.**
+§ 52. Aufgabe der berufsbildenden mittleren Schulen.
+Die berufsbildenden mittleren Schulen haben die Aufgabe, den Schülern jenes fachliche grundlegende Wissen und Können zu vermitteln, das unmittelbar zur Ausübung eines Berufes auf gewerblichem, technischem, kunstgewerblichem, kaufmännischem oder hauswirtschaftlichem und sonstigem wirtschaftlichen oder sozialem Gebiet befähigt. Zugleich haben sie die erworbene Allgemeinbildung in einer der künftigen Berufstätigkeit des Schülers angemessenen Weise zu erweitern und zu vertiefen.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12118462","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
 
@@ -169,6 +178,18 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (1) Die berufsbildenden mittleren Schulen schließen an die 8. Schulstufe an und umfassen je nach ihrer Art eine bis vier Schulstufen (9., 10., 11. und 12. Schulstufe).
 (2) Jeder Schulstufe hat eine Klasse zu entsprechen.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die in den folgenden Bestimmungen vorgesehenen Sonderformen, Lehrgänge und Kurse sowie für die Fachschulen für Sozialberufe.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12118463","since":"1987-09-01","amended_by":"BGBl. Nr. 335/1987"} -->
+
+**§ 54. Arten der berufsbildenden mittleren Schulen.**
+(1) Berufsbildende mittlere Schulen sind:
+- a) Gewerbliche, technische und kunstgewerbliche Fachschulen,
+- b) Handelsschulen,
+- c) Fachschulen für wirtschaftliche Berufe,
+- d) Fachschulen für Sozialberufe,
+- e) Sonderformen der in a bis d genannten Arten.
+(2) Berufsbildende mittlere Schulen können aus dem Grunde der fachlichen Zusammengehörigkeit berufsbildenden höheren Schulen eingegliedert werden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12118464","since":"1986-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
@@ -185,6 +206,15 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (2) Für jede berufsbildende mittlere Schule sind, sofern sie nicht nach § 54 Abs. 2 einer berufsbildenden höheren Schule eingegliedert ist, ein Leiter sowie die erforderlichen Lehrer, im Falle der Gliederung in Fachabteilungen auch Abteilungsvorstände zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
 
+## § 65
+<!-- {"label":"§ 65","id":"NOR12118476","since":"1987-09-01","amended_by":"BGBl. Nr. 335/1987"} -->
+
+**Abschnitt III.**
+**Berufsbildende höhere Schulen.**
+**Allgemeine Bestimmungen.**
+**Aufgabe der berufsbildenden höheren Schulen**
+§ 65. Die berufsbildenden höheren Schulen haben die Aufgabe, den Schülern eine höhere allgemeine und fachliche Bildung zu vermitteln, die sie zur Ausübung eines gehobenen Berufes auf technischem, gewerblichem, kunstgewerblichem, kaufmännischem oder hauswirtschaftlichem und sonstigem wirtschaftlichen Gebiet befähigt und sie zugleich zur Hochschulreife zu führen.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12118477","since":"1983-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
 
@@ -192,6 +222,16 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (1) Die berufsbildenden höheren Schulen schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe).
 (2) Jeder Schulstufe hat ein Jahrgang, sofern die Schulstufe ein Semester umfaßt, eine Klasse zu entsprechen.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die berufsbildenden höheren Schulen für Berufstätige, Kollegs und Speziallehrgänge.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12118478","since":"1987-09-01","amended_by":"BGBl. Nr. 335/1987"} -->
+
+**§ 67. Arten der berufsbildenden höheren Schulen.**
+Berufsbildende höhere Schulen sind:
+- a) Höhere technische und gewerbliche (einschließlich kunstgewerblicher) Lehranstalten,
+- b) Handelsakademien,
+- c) Höhere Lehranstalten für wirtschaftliche Berufe,
+- d) Sonderformen der in a bis c genannten Arten.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12118479","since":"1986-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
@@ -206,6 +246,20 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (1) Der Unterricht in den Klassen der berufsbildenden höheren Schulen ist durch Fachlehrer zu erteilen.
 (2) Für jede berufsbildende höhere Schule sind ein Leiter und die erforderlichen Lehrer sowie im Falle der Gliederung in Fachabteilungen Abteilungsvorstände zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12118489","since":"1987-09-01","amended_by":"BGBl. Nr. 335/1987"} -->
+
+**§ 78. Berufsbildende höhere Bundesschulen.**
+(1) Die öffentlichen berufsbildenden höheren Schulen sind als „Berufsbildende höhere Bundesschulen“ zu bezeichnen.
+(2) Die einzelnen Arten und Sonderformen der berufsbildenden höheren Bundesschulen haben folgende Bezeichnungen zu führen:
+Höhere technische Bundeslehranstalt,
+Höhere gewerbliche Bundeslehranstalt,
+Höhere Bundes-Lehr- und Versuchsanstalt,
+Bundeshandelsakademie,
+Höhere Bundeslehranstalt für wirtschaftliche Berufe.
+(3) Zur näheren Kennzeichnung einer höheren technischen oder gewerblichen Bundeslehranstalt kann überdies die Fachrichtung angeführt werden. Umfaßt eine Höhere technische oder gewerbliche Bundeslehranstalt mehrere Fachabteilungen, so sind diese mit dem Ausdruck „Höhere Abteilung für ... (Anführung der Fachrichtung)“ zu bezeichnen.
+(4) Bei berufsbildenden höheren Bundesschulen für Berufstätige ist der im Abs. 2 angeführten Bezeichnung der Ausdruck „für Berufstätige“ anzufügen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12118490","since":"1976-09-01"} -->
