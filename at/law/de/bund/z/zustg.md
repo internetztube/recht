@@ -22,6 +22,11 @@ language_status: "official"
 (2) Für die Zustellung von Schriftstücken der Gerichte und Verwaltungsbehörden durch Organe der Post gelten, soweit nicht dieses Bundesgesetz selbst Regelungen trifft, die Vorschriften über die Zustellung von Postsendungen.
 (3) Bei Zustellungen ohne Zustellnachweis durch Organe der Post gelten neben den Vorschriften über die Zustellung von Postsendungen nur die §§ 6, 7, 8 Abs. 1, 9 bis 12 und sinngemäß auch § 26 Abs. 2 dieses Bundesgesetzes.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR12062811","since":"1991-01-01"} -->
+
+§ 1a. Wenn die Mitteilung behördlicher Erledigungen telegraphisch, fernschriftlich, im Wege automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise an den Empfänger erfolgt, so gilt dies als Zustellung. Hiebei gelten die §§ 6, 7, 8 und 9 sinngemäß sowie die §§ 24 und 26 Abs. 2. Für telegraphische Übermittlungen gilt überdies § 18 sinngemäß.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12060663","since":"1983-03-01"} -->
 
@@ -189,10 +194,10 @@ language_status: "official"
 (4) Die so hinterlegte Sendung gilt mit dem ersten Tag der Hinterlegung als zugestellt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12060685","since":"1983-03-01"} -->
+<!-- {"label":"§ 24","id":"NOR12062812","since":"1991-01-01","amended_by":"BGBl. Nr. 357/1990"} -->
 
 **Unmittelbare Ausfolgung bei der Behörde**
-§ 24. Ein bereits versandbereites Schriftstück kann dem Empfänger unmittelbar bei der Behörde gegen eine schriftliche Übernahmebestätigung ausgefolgt werden.
+§ 24. Ein bereits versandbereites Schriftstück oder eine von der erlassenden Behörde einer anderen Dienststelle unter Einsatz automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise mitgeteilte Erledigung kann dem Empfänger unmittelbar bei dieser Dienststelle gegen eine schriftliche Übernahmsbestätigung ausgefolgt werden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12060686","since":"1983-03-01"} -->
@@ -202,11 +207,11 @@ language_status: "official"
 (2) Die Behörde kann die öffentliche Bekanntmachung in anderer geeigneter Weise ergänzen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12060687","since":"1983-03-01"} -->
+<!-- {"label":"§ 26","id":"NOR12062813","since":"1991-01-01","amended_by":"BGBl. Nr. 357/1990"} -->
 
 **Zustellung ohne Zustellnachweis**
 § 26. (1) Dieser Abschnitt gilt sinngemäß auch für Zustellungen ohne Zustellnachweis, die durch Organe der Behörde oder der Gemeinde vorgenommen werden. Das zuzustellende Schriftstück gilt als zugestellt, wenn es in den für die Abgabestelle bestimmten Briefkasten (Briefeinwurf, Hausbrieffach) eingelegt oder an der Abgabestelle zurückgelassen wurde.
-(2) Zustellungen im Sinne des Abs. 1 gelten als mit dem dritten Werktag nach der Übergabe an die Gemeinde oder den behördlichen Zusteller bewirkt, es sei denn, es wäre behauptet, die Zustellung sei nicht oder zu einem späteren Zeitpunkt vorgenommen worden. Im Zweifel obliegt es der Behörde, die Tatsache und den Zeitpunkt der Zustellung nachzuweisen. War der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 im Zeitpunkt der Zustellung vorübergehend von der Abgabestelle abwesend, so wird die Zustellung erst mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
+(2) Zustellungen im Sinne des Abs. 1 gelten als mit dem dritten Werktag nach der Übergabe an die Gemeinde oder den behördlichen Zusteller bewirkt, es sei denn, es wäre behauptet, die Zustellung sei nicht oder zu einem späteren Zeitpunkt vorgenommen worden. In den Fällen der Mitteilung des Inhalts von Erledigungen im Wege automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise gilt die Zustellung im Zeitpunkt der Mitteilung als bewirkt. Im Zweifel obliegt es der Behörde, die Tatsache und den Zeitpunkt der Zustellung nachzuweisen. War der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 im Zeitpunkt der Zustellung vorübergehend von der Abgabestelle abwesend, so wird die Zustellung erst mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam. Dies gilt im Falle der Mitteilung des Inhalts von Erledigungen im Wege automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise auch dann, wenn die Mitteilung an eine Stelle erfolgt ist, die außerhalb einer Abgabestelle im Sinne des § 4 liegt und der Empfänger überdies von den Abgabestellen im Sinne des § 4 abwesend war.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12060688","since":"1983-03-01"} -->
@@ -215,12 +220,12 @@ language_status: "official"
 § 27. Die Bundesregierung hat durch Verordnung die Formulare für Zustellvorgänge festzulegen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12060689","since":"1983-03-01"} -->
+<!-- {"label":"§ 28","id":"NOR12062814","since":"1991-01-01","amended_by":"BGBl. Nr. 357/1990"} -->
 
 **ABSCHNITT III**
 **Schlußbestimmungen**
 § 28. (1) Dieses Bundesgesetz tritt mit 1. März 1983 in Kraft.
 (2) Soweit in Verfahrensvorschriften auf Bestimmungen über Angelegenheiten des Zustellwesens hingewiesen ist, die in diesem Bundesgesetz geregelt sind, sind sie als Hinweis auf die entsprechenden Bestimmungen dieses Bundesgesetzes zu verstehen.
-(3) Der § 59 Abs. 5 des Zollgesetzes 1955, BGBl. Nr. 129, bleibt unberührt.
+(3) Der § 59 Abs. 6 des Zollgesetzes 1988, BGBL. Nr. 644, sowie der § 89 d Abs. 2 des Gerichtsorganisationsgesetzes, RGBL. Nr. 217/1896, zuletzt geändert durch das Bundesgesetz BGBL. Nr. 343/1989, bleiben unberührt.
 (4) Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
 (5) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
