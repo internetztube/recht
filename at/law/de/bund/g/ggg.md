@@ -1106,11 +1106,12 @@ automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betr
 und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten) und Amtsbestätigungen (Zeugnisse) werden erst ausgefertigt, wenn die Gebühr hiefür beigebracht wird.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160273","since":"1992-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40047086","since":"2003-12-17"} -->
 
 **Artikel III**
-**(Anm.: aus BGBl. Nr. 694/1991, zu den §§ 2, 4, 6a, 7, 16, 17, 19, 31a, 32, BGBl. Nr. 501/1984)**
-Dieses Bundesgesetz tritt mit dem 1. Jänner 1992 in Kraft. Es ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem Inkrafttreten dieses Bundesgesetzes begründet wird.
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 115/2003, zu den §§ 2, 4, 6a, 16, 32 und Art. VI, BGBl. Nr. 501/1984)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Treten die notwendigen organisatorischen und personellen Maßnahmen getroffen werden.
 
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12160264","since":"1991-01-01"} -->
@@ -1131,7 +1132,7 @@ Dieses Bundesgesetz tritt mit dem 1. Jänner 1992 in Kraft. Es ist auf alle Schr
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40047083","since":"2003-12-13","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"Art. 6","id":"NOR40047084","since":"2003-12-17","amended_by":"BGBl. I Nr. 115/2003"} -->
 
 ARTIKEL VI
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -1163,9 +1164,10 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 15k. Anmerkung 6 zur Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft. Diese Bestimmung ist anzuwenden, wenn die Veröffentlichung nach dem 31. Dezember 2001 erfolgt.
 - 15l. Die Änderung der Anmerkung 6 zur Tarifpost 10 durch das Bundesgesetz BGBl. I Nr. 41/2001 sowie die Anmerkung 15a zur Tarifpost 10 treten mit 1. Mai 2001 in Kraft. Einreichungen gemäß §§ 277 bis 281 HGB, die vor dem 1. Jänner 2002 bei Gericht einlangen, unterliegen - abweichend von Z 15k zweiter Satz - auch dann einer Veröffentlichungsgebühr von 1 500 S, wenn die Veröffentlichung erst nach dem 31. Dezember 2001 erfolgt; § 10 Abs. 2 zweiter Satz HGB in der Fassung des Budgetbegleitgesetzes 2001, BGBl. I Nr. 142/2000, ist auf diese Einreichungen nicht anzuwenden. Der zweite Satz der Anmerkung 6 zur Tarifpost 10 tritt mit Ablauf des 31. Dezember 2001 wieder außer Kraft; er ist jedoch noch auf alle elektronischen Einreichungen gemäß §§ 277 bis 281 HGB anzuwenden, die noch vor dem 1. Jänner 2002 bei Gericht einlangen.
 - 16. Die durch die Euro-Gerichtsgebühren-Novelle, BGBl. I Nr. 131/2001, geänderten Bestimmungen sind auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird. Verordnungen mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Treten erlassen werden, jedoch frühestens mit 1. Jänner 2002 in Kraft treten.
-- 17. §§ 2, 4 und 8 sowie die Tarifposten 6, 11, 14 und 15 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2002 treten mit 1. Juli 2002 in Kraft.
-- 18. §§ 2 und 31 sowie Tarifpost 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2003 treten mit 1. Jänner 2004 in Kraft.
+- 17. §§ 2, 4 und 8 sowie die Tarifposten 6, 11, 14 und 15 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2002 treten mit 1. Juli 2002 in Kraft. § 31a GGG ist auf die mit dem Bundesgesetz BGBl. I Nr. 75/2002 eingeführten Justizverwaltungsgebührenbeträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der geänderten Gebührenbeträge die für März 2001 verlautbarte Indexzahl des von der Bundesanstalt Statistik Österreich veröffentlichten Verbraucherpreisindex 2000 ist.
+- 18. §§ 2 und 31 sowie Tarifpost 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2003 treten mit 1. Jänner 2004 in Kraft. § 31a GGG ist auf die mit dem Bundesgesetz BGBl. I Nr. 29/2003 eingeführten Justizverwaltungsgebührenbeträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der geänderten Gebührenbeträge die für März 2001 verlautbarte Indexzahl des von der Bundesanstalt Statistik Österreich veröffentlichten Verbraucherpreisindex 2000 ist.
 - 19. §§ 15, 16, 28 und 29 sowie die Tarifposten 1, 8, 12, 14 und 15 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2003 treten mit 1. Jänner 2005 in Kraft. In ihrer dadurch geänderten Fassung sind die genannten Bestimmungen auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 31. Dezember 2004 begründet wird. § 31a GGG ist auf die mit dem Bundesgesetz BGBl. I Nr. 112/2003 zahlenmäßig geänderten Gerichtsgebührenbeträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der geänderten Gebührenbeträge die für März 2001 verlautbarte Indexzahl des von der Bundesanstalt Statistik Österreich veröffentlichten Verbraucherpreisindex 2000 ist.
+- 20. §§ 2, 4, 6a und 16 sowie die Tarifposten 12 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2003 treten mit 1. Jänner 2004 in Kraft. § 31a GGG ist auf den mit dem Bundesgesetz BGBl. I Nr. 115/2003 geschaffenen Justizverwaltungsgebührenbetrag von 150 Euro (Tarifpost 14 Z 3a) mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung des geänderten Gebührenbetrags die für März 2001 verlautbarte Indexzahl des von der Bundesanstalt Statistik Österreich veröffentlichen Verbraucherpreisindex 2000 ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
