@@ -64,17 +64,17 @@ Beginn.
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12035846","since":"1992-01-01","amended_by":"BGBl. Nr. 694/1991"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR12036425","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 II. Art der Gebührenentrichtung
 § 4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§ 2 Z 1 lit. a, d, e, h, Z 2 und 7) begründet, so können die Gebühren durch Verwendung von Gerichtskostenmarken, durch Freistempelabdrucke, durch Einzahlung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung beim Rechnungsführer (bei der Kasse) dieses Gerichtes entrichtet werden. Wird zur Abfrage aus einer Datenbank eine Übermittlungsstelle in Anspruch genommen, so hat die Verordnung, die die Gebühren bestimmt, auch Art und Zeitpunkt der Entrichtung zu bestimmen; in diesem Fall sind die Gebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
 (2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können Gebühren auch
 - 1. durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten, wenn die Gebühren im Einzelfall 1 000 S übersteigen; in diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs. 3) auf dem Schriftsatz nachzuweisen; auf dem Beleg sind der Vermerk Gerichtsgebühren anzubringen und die am Verfahren beteiligten Parteien genau zu bezeichnen; für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich;
 - 2. durch Abbuchung und Einziehung entrichten, wenn
-  - a) die kontoführende Stelle (Bank, Postsparkasse) zur Abbuchung der Gebühren auf das dafür bestimmte Justizkonto ermächtigt ist und
+  - a) die kontoführende Stelle (Kreditinstitut, Postsparkasse) zur Abbuchung der Gebühren auf das dafür bestimmte Justizkonto ermächtigt ist und
   - b) die Eingabe einen Hinweis auf die erteilte Abbuchungsermächtigung, die Angabe des Kontos, von dem die Gebühren einzuziehen sind und allenfalls den höchstens abzubuchenden Betrag enthält.
 (3) Als Beleg dient
-- a) der von einem Postamt oder einer Bank bestätigte Zahlungsbeleg in Urschrift oder Ablichtung oder
+- a) der von einem Postamt oder einem Kreditinstitut bestätigte Zahlungsbeleg in Urschrift oder Ablichtung oder
 - b) eine Gleichschrift des spätestens zugleich mit dem Schriftsatz abzusendenden Überweisungsauftrages, wenn darauf der Parteienvertreter oder die öffentlich-rechtliche Körperschaft mit Datum und Unterschrift bestätigt, daß der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
 (4) Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung (Abs. 2 Z 2) zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden.
 (5) Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände des Abbuchungs- und Einziehungsverfahrens zu regeln, hiefür ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten den Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
@@ -341,14 +341,14 @@ D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN
 (4) Der Anspruch auf Rückzahlung erlischt drei Jahre nach Ablauf des Kalenderjahres, in dem die Gebühr entrichtet wurde.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12035107","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR12036427","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 E. FEHLBETRÄGE UND HAFTUNG
 § 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder die Einziehung erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen.
 (2) Für den Mehrbetrag nach Abs. 1 haften als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen die Bevollmächtigten und die gesetzlichen Vertreter, die den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Gebühr begründet wird, verfaßt oder überreicht haben.
 (3) Eine Verpflichtung zur Entrichtung des im Abs. 1 angeführten Mehrbetrages entsteht aber nicht, wenn
 - a) die Gerichtsgebühren spätestens am Tag der Überreichung der Eingabe auf das Postscheck(Sonder)konto des Gerichtes eingezahlt werden oder
-- b) im Fall der Überweisung der Gerichtsgebühren der Überweisungsauftrag spätestens am Tag der Überreichung der Eingabe von der Bank (§ 1 Abs. 1 KWG) entgegengenommen und der Betrag innerhalb von 10 Tagen nach dem jeweiligen im § 2 angeführten Zeitpunkt dem Postscheck(Sonder)konto des Gerichtes gutgeschrieben wird.
+- b) im Fall der Überweisung der Gerichtsgebühren der Überweisungsauftrag spätestens am Tag der Überreichung der Eingabe von dem Kreditinstitut (§ 1 Abs. 1 KWG) entgegengenommen und der Betrag innerhalb von 10 Tagen nach dem jeweiligen im § 2 angeführten Zeitpunkt dem Postscheck(Sonder)konto des Gerichtes gutgeschrieben wird.
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
 
 ## Art. 1 § 31a
