@@ -97,12 +97,9 @@ dienen,
 § 8. Der Bundesminister für Finanzen wird ermächtigt, der Gesellschaft für die im § 1b Abs. 1 genannten Zwecke Zuschüsse zu gewähren. Die Höhe der entsprechenden Mittel wird durch Gesetz festgelegt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12046665","since":"1977-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR12057106","since":"1998-07-01","amended_by":"BGBl. I Nr. 89/1998"} -->
 
-§ 9. (1) Dieses Bundesgesetz tritt mit 1. Juli 1977 in Kraft.
-(2) Mit Ablauf des 30. Juni 1977 erlischt die dem Bundesminister für Finanzen in den §§ 1, 3 und 6 des Bundesgesetzes vom 23. Jänner 1969 betreffend die Förderung der Finanzierung von Entwicklungs- und Erneuerungsinvestitionen, BGBl. Nr. 56/1969, in der Fassung der Bundesgesetze BGBl. Nr. 54/1971 und 461/1971 eingeräumte Ermächtigung zur Übernahme von Nachbürgschaften für Ausfallsbürgschaften der Entwicklungs- und Erneuerungsfonds-Gesellschaft mit beschränkter Haftung und für die Übernahme von Garantien namens des Bundes. Die Rechtsgültigkeit der bis zum 30. Juni 1977 übernommen Nachbürgschaften und Garantien bleibt hievon unberührt.
-(3) Mit 1. Juli 1977 wird der Firmenname der "Entwicklungs- und Erneuerungsfonds-Gesellschaft mit beschränkter Haftung" auf "Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung" geändert. Die noch offenen verbürgten Kredite sind auf den Haftungsrahmen gemäß § 1 Abs. 2 nicht anzurechnen.
-(4) Alle bis zum Inkrafttreten dieses Bundesgesetzes bei der Entwicklungs- und Erneuerungsfonds-Gesellschaft mit beschränkter Haftung eingegangenen und noch unerledigten Anträge auf Übernahme der Ausfallsbürgschaft sind als Anträge auf Garantieübernahme durch die Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung zu behandeln.
+§ 9. Dieses Bundesgesetz tritt mit 1. Juli 1977 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12050954","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
@@ -130,14 +127,29 @@ Abschnitt II - Ost-West-Fonds
 § 12. Die Gesellschaft ist ermächtigt, im Rahmen der ihr gemäß § 1b Abs. 2 zur Verfügung gestellten Mittel die Kosten für Konsulenten zu übernehmen, die für die Projektsbeurteilung und Projektsbetreuung im Zusammenhang mit dem Erwerb von Beteiligungen oder sonstigen Investitionen im Ausland durch Unternehmungen mit Sitz oder Betriebsstätte im Inland eingesetzt werden können.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12050957","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
+<!-- {"label":"§ 13","id":"NOR12057107","since":"1998-07-01","amended_by":"BGBl. I Nr. 89/1998"} -->
 
-§ 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 7 Abs. 3 der Bundesminister für Justiz betraut.
+**Abschnitt III – Kapitalgarantien**
+§ 13. Für fondsgebundene und kapitalmarktbezogene Garantien (Kapitalgarantien) der Gesellschaft, welche keine Beihilfeelemente im Sinne des Europäischen Beihilfekontrollrechts enthalten, wird zum Zwecke der Verbesserung der Aufbringung von Eigenkapital und Fremdkapital über die Kapitalmärkte ein weiterer Garantierahmen (§ 14) geschaffen. Für die Übernahme der Verpflichtungen durch den Bund hat die Gesellschaft ein angemessenes Entgelt zu leisten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12055253","since":"1996-08-21","amended_by":"BGBl. Nr. 424/1996"} -->
+<!-- {"label":"§ 14","id":"NOR12057108","since":"1998-07-01","amended_by":"BGBl. I Nr. 89/1998"} -->
 
-§ 14. § 1 Abs. 1 bis 3, § 1b, § 2 Abs. 1, § 7 Abs. 4, § 8, § 11 und § 12 in der Fassung des Bundesgesetzes BGBl. Nr. 424/1996 treten mit 1. August 1996 in Kraft. § 1a, § 1b Abs. 3 und 4 sowie § 7 Abs. 5 treten mit 1. August 1996 außer Kraft.
+§ 14. (1) Der Bundesminister für Finanzen ist zur Verbesserung der Kapitalaufbringung für Finanzierungen gemäß Abs. 2 ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus kapitalmarktbezogenen und fondsgebundenen Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Kapitalgarantien genannt) Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft oder aus Mitteln der Deckungsrücklage gemäß § 2 Abs. 1 gedeckt werden können.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 10 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
+- 1. die von der Gesellschaft zu übernehmenden Kapitalgarantien entweder im Zusammenhang mit der Finanzierung von Unternehmen mit Sitz oder Betriebsstätte im Inland zum Zwecke der Aufbringung von Eigenkapital oder langfristigem Fremdkapital oder im Zusammenhang mit der Finanzierung von Beteiligungen oder sonstigen Investitionen außerhalb des EWR übernommen werden;
+- 2. auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen und rechtlichen Verhältnisse der Finanzierenden und der Unternehmen, Beteiligungen oder sonstigen Investitionen, zu deren Finanzierung die Kapitalgarantien übernommen werden, zu erwarten ist, daß das garantierte Eigenkapital werthaltig bleibt oder die garantierten Verbindlichkeiten während der Laufzeit der Garantie vereinbarungsgemäß erfüllt werden können und
+- 3. die Gesamtlaufzeit der Garantie 20 Jahre nicht übersteigt.
+(3) Für die Übernahme der Garantien gemäß Abs. 2 hat die Gesellschaft nichtdiskriminierende Richtlinien zu erlassen, die sicherstellen, daß die Kapitalgarantien keine Beihilfeelemente im Sinne des europäischen Beihilfenkontrollrechtes enthalten, die der Zustimmung durch den Bundesminister für Finanzen bedürfen und insbesondere nachstehende Regelungen enthalten müssen:
+- 1. Kriterien für die zu finanzierenden Unternehmen;
+- 2. Kriterien für die finanzierenden Unternehmen oder Finanzanleger;
+- 3. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien und gegebenenfalls zu vereinbarenden Gegenleistungen;
+- 4. Grundsätze der Festlegung von Garantie- und Bearbeitungsentgelten.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12057109","since":"1998-07-01","amended_by":"BGBl. I Nr. 89/1998"} -->
+
+§ 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 7 Abs. 3 der Bundesminister für Justiz betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160529","since":"1981-08-01"} -->
