@@ -12,11 +12,31 @@ language_status: "official"
 
 # Abgabenexekutionsordnung
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12160398","since":"1961-07-01"} -->
+## § 1
+<!-- {"label":"§ 1","id":"NOR12042237","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
 
-**(Anm.: aus BGBl. Nr. 159/1961, zu den §§ 55 Z 4 und 57, BGBl. Nr. 104/1949)**
-§ 2. Eine vor dem Inkrafttreten dieses Bundesgesetzes angeordnete Pfändung beschränkt sich für Leistungen, die nach dem Ersten des auf den Wirksamkeitsbeginn dieses Bundesgesetzes folgenden Monates zu entrichten sind, auf die nach diesem Bundesgesetz zulässige Höhe. Auf Antrag des Abgabenschuldners hat die Abgabenbehörde, die die Pfändung angeordnet hat, die Pfändungsverfügung entsprechend zu ändern. Der Drittschuldner kann nach dem Inhalte der früheren Pfändungsverfügung mit befreiender Wirkung leisten, bis ihm die geänderte Pfändungsverfügung zugestellt wird.
+**I. HAUPTSTÜCK.**
+**Allgemeine Grundsätze.**
+§ 1. Die Bestimmungen dieses Bundesgesetzes gelten in Angelegenheiten der von den Abgabenbehörden des Bundes zu erhebenden Abgaben im Sinne des § 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, sind die Bestimmungen der Bundesabgabenordnung auch im Vollstreckungsverfahren anzuwenden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12042238","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+§ 2. (1) Die Bestimmungen dieses Bundesgesetzes gelten nach Maßgabe des Abs. 2 sinngemäß auch in Angelegenheiten der von den Abgabenbehörden der Länder, der Gemeindeverbände und der Gemeinden zu erhebenden öffentlichen Abgaben, Beiträge und Nebenansprüche. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, sind die landesgesetzlichen Abgabenverfahrensvorschriften auch im Vollstreckungsverfahren anzuwenden.
+(2) Im Verfahren nach diesem Bundesgesetz bei den im Abs. 1 genannten Behörden gelten nachstehende Abweichungen:
+- a) Betreibender Gläubiger ist die abgabenberechtigte Körperschaft.
+- b) Vollstreckungsbehörde ist die nach den besonderen Vorschriften mit der Vollstreckung betraute Behörde. Sie kann die Bezirksverwaltungsbehörde um die Durchführung der Vollstreckung ersuchen.
+- c) Die in lit. b bezeichneten Behörden haben die Aufgaben zu besorgen, die nach diesem Bundesgesetz den Finanzämtern obliegen.
+- d) Als Exekutionstitel kommen neben den im § 4 genannten Rückstandsausweisen auch noch Zahlungsaufträge in Betracht, die mit der Bestätigung der Vollstreckbarkeit versehen sind.
+- e) Die zugunsten mehrerer Abgabengläubiger (Abs. 1) bei derselben Vollstreckungshandlung begründeten Pfandrechte stehen im Rang gleich. Soweit die durch Vollstreckungsmaßnahmen verursachten Barauslagen beim Abgabenschuldner nicht eingebracht werden können, sind sie von allen Abgabengläubigern nach dem Verhältnis ihrer vollstreckbaren Abgabenforderungen zu tragen; nach dem gleichen Verhältnis ist auch ein nicht zureichender Verkaufserlös zu verwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12042239","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+§ 3. (1) Die von den Abgabenbehörden des Bundes, der Länder, der Gemeindeverbände und der Gemeinden zu erhebenden öffentlichen Abgaben, Beiträge und Nebenansprüche werden nach Maßgabe der Abs. 2 und 3 im finanzbehördlichen oder gerichtlichen Vollstreckungsverfahren eingebracht.
+(2) Eine Vollstreckung auf bewegliche körperliche Sachen, auf grundbücherlich nicht sichergestellte Geldforderungen und auf Ansprüche auf Herausgabe und Leistung beweglicher körperlicher Sachen kann im finanzbehördlichen oder gerichtlichen Vollstreckungsverfahren durchgeführt werden.
+(3) Bei allen übrigen Vollstreckungsarten ist nur ein gerichtliches Vollstreckungsverfahren zulässig. Die Durchführung eines solchen Verfahrens schließt die gleichzeitige Durchführung eines finanzbehördlichen oder gerichtlichen Vollstreckungsverfahrens gemäß Abs. 2 nicht aus. Das Offenbarungseidverfahren obliegt nur den Gerichten.
+(4) Finanzbehördliche Vollstreckungsverfahren im Sinne dieses Bundesgesetzes sind jene Verfahren, die die Abgabenbehörden (Abs. 1) zur Einbringung und Sicherung öffentlicher Abgaben selbst durchzuführen haben.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12042240","since":"1950-01-01"} -->
@@ -30,11 +50,28 @@ language_status: "official"
 **Exekutionstitel.**
 § 4. Als Exekutionstitel für die Vollstreckung von Abgabenansprüchen kommen die über Abgaben ausgestellten Rückstandsausweise in Betracht.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12042241","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+**Durchführung der Vollstreckung.**
+§ 5. (1) Vollstreckungsbehörde erster Instanz ist das Finanzamt, dem die Einhebung der Abgabe obliegt. Sie kann jedoch, wenn es im Interesse der Zweckmäßigkeit, der Kostenersparnis sowie der Vereinfachung und Beschleunigung des Verfahrens gelegen ist, auch andere Finanzämter oder Zollämter, in deren Amtsbereich die Vollstreckungshandlung vorzunehmen ist, um Durchführung der Vollstreckung ersuchen. Die in diesem Bundesgesetz für Finanzämter vorgesehenen Vorschriften gelten sinngemäß auch für die Zollämter.
+(2) Das Finanzamt hat die Vollstreckung von Amts wegen einzuleiten und durchzuführen; es bedient sich hiebei der Vollstrecker.
+(3) Die Vollstrecker haben sich zu Beginn der Amtshandlung (vor Durchführung der erteilten Aufträge) unaufgefordert über ihre Person auszuweisen und eine Ausfertigung des Auftrages der Abgabenbehörde auf Durchführung der Vollstreckung (Vollstreckungsauftrag) auszuhändigen.
+(4) Die Vollstrecker sind berechtigt, die durch die Vollstreckung zu erzwingenden Zahlungen und sonstigen Leistungen entgegenzunehmen; sie haben deren Empfang zu bestätigen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12042242","since":"1950-01-01"} -->
 
 § 6. (1) Der Vollstrecker ist befugt, soweit es der Zweck der Vollstreckung erheischt, die Wohnung des Abgabenschuldners, dessen Behältnisse und, wenn nötig, mit entsprechender Schonung der Person, selbst die von ihm getragenen Kleider zu durchsuchen. Verschlossene Haus- und Zimmertüren und verschlossene Behältnisse darf er zum Zwecke der Vollstreckung eröffnen lassen. Falls jedoch weder der Abgabenschuldner noch eine zu seiner Familie gehörige oder eine von ihm zur Obsorge bestellte erwachsene Person anwesend wäre, sind den vorerwähnten Vollstreckungshandlungen zwei vertrauenswürdige, großjährige Personen als Zeugen beizuziehen.
 (2) Der Vollstrecker kann behufs Beseitigung eines ihm entgegengesetzten Widerstandes die Unterstützung der Organe des öffentlichen Sicherheitsdienstes unmittelbar in Anspruch nehmen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12042243","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+§ 7. (1) Soweit erforderlich, können im finanzbehördlichen Vollstreckungsverfahren mehrere der in § 3 Abs. 2 genannten Vollstreckungsarten gleichzeitig angewendet werden.
+(2) Die Vollstreckung darf nicht in weiterem Umfange vollzogen werden, als es zur Verwirklichung des Anspruches notwendig ist.
+(3) Auf die bis zur Befriedigung voraussichtlich noch erwachsenden Kosten ist Bedacht zu nehmen.
+(4) Die Verfügungen des Vollstreckungsverfahrens können, sofern dieses Bundesgesetz nichts anderes bestimmt, schon vor Ablauf der Rechtsmittelfrist in Vollzug gesetzt werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12042244","since":"1950-01-01"} -->
@@ -52,6 +89,11 @@ language_status: "official"
 § 9. (1) An Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit dürfen Vollstreckungshandlungen nur in dringlichen Fällen mit Erlaubnis des Vorstandes des Finanzamtes oder seines Vertreters vorgenommen werden.
 (2) Die Verfügung, durch die die Erlaubnis erteilt wird, ist dem Abgabenschuldner auf Verlangen bei der Vollstreckungshandlung in schriftlicher Fassung vorzuweisen.
 (3) Die Erteilung dieser Erlaubnis kann durch ein Rechtsmittel nicht angefochten werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12042246","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+§ 10. In der Wohnung einer die Exterritorialität in Österreich genießenden Person dürfen Vollstreckungshandlungen nur mit Zustimmung des Bundesministeriums für Auswärtige Angelegenheiten vorgenommen werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12042247","since":"1950-01-01"} -->
@@ -83,6 +125,13 @@ language_status: "official"
 (3) Für die Klage ist das Bezirksgericht zuständig, in dessen Sprengel sich zur Zeit der Anbringung der Klage die Gegenstände ganz oder zum Teil befinden, an welchen die behaupteten Rechte bestehen sollen.
 (4) Wenn der Klage rechtskräftig stattgegeben wird, ist die Vollstreckung einzustellen.
 (5) Die Bewilligung der Aufschiebung obliegt diesfalls dem Gericht (§ 44 E. O.).
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12042251","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+**Berichtigung des Exekutionstitels.**
+§ 15. (1) Im Exekutionstitel (§ 4) unterlaufene offenbare Unrichtigkeiten sind von Amts wegen oder auf Antrag des Abgabenschuldners zu berichtigen.
+(2) Eine gesetzwidrig oder irrtümlich erteilte Bestätigung der Vollstreckbarkeit ist vom Finanzamt, das den Exekutionstitel ausgestellt hat, von Amts wegen oder auf Antrag des Abgabenschuldners aufzuheben. Mit diesem Antrag kann der Antrag auf Einstellung oder Aufschiebung der Vollstreckung verbunden werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12042252","since":"1950-01-01"} -->
@@ -133,6 +182,11 @@ language_status: "official"
 **Verfahren.**
 § 21. (1) Über die durch den Vollstrecker vorgenommenen Vollstreckungshandlungen ist von demselben eine kurze Niederschrift aufzunehmen.
 (2) Die Niederschrift hat Ort und Zeit der Aufnahme, die Namen des Abgabenschuldners und der bei der Vollstreckungshandlung anwesenden beteiligten Personen, den Gegenstand und eine Angabe der wesentlichen Vorgänge zu enthalten. Insbesondere ist jede bei Vornahme einer Vollstreckungshandlung vom Abgabenschuldner oder für denselben geleistete Zahlung in der Niederschrift zu beurkunden. Die Niederschrift ist vom Vollstrecker zu unterschreiben.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12042258","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+§ 22. Im Vollstreckungsverfahren ergehende Erledigungen können dem Abgabenschuldner wirksam auch dann unmittelbar zugestellt werden, wenn er eine im Inland wohnhafte Person zum Empfang von Schriftstücken bevollmächtigt hat.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12042259","since":"1950-01-01"} -->
@@ -341,6 +395,36 @@ language_status: "official"
 (2) Arbeitseinkommen sind die Dienst- und Versorgungsbezüge, Arbeits- und Dienstlöhne, Ruhegelder und ähnliche nach dem einstweiligen oder dauernden Ausscheiden aus dem Dienst- oder Arbeitsverhältnis gewährte fortlaufende Einkünfte, ferner Hinterbliebenenbezüge sowie sonstige Vergütungen für Dienstleistungen aller Art, die die Erwerbstätigkeit des Abgabenschuldners vollständig oder zu einem wesentlichen Teil in Anspruch nehmen.
 (3) Die Pfändung des in Geld zahlbaren Arbeitseinkommens erfaßt alle Vergütungen, die dem Abgabenschuldner aus der Arbeits- oder Dienstleistung zustehen, ohne Rücksicht auf ihre Benennung oder Berechnungsart.
 
+## § 54
+<!-- {"label":"§ 54","id":"NOR12042290","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+**Dem Arbeitseinkommen gleichgestellte Bezüge.**
+§ 54. Die für das Arbeitseinkommen erlassenen Vorschriften gelten auch für die folgenden Bezüge, soweit sie in Geld zahlbar sind
+- 1. Bezüge, die ein Dienstnehmer zum Ausgleich für Wettbewerbsbeschränkungen für die Zeit nach Beendigung seines Dienstverhältnisses beanspruchen kann;
+- 2. Renten, die auf Grund von Versicherungsverträgen gewährt werden, wenn diese Verträge zur Versorgung des Versicherungsnehmers oder seiner unterhaltsberechtigten Angehörigen eingegangen sind;
+- 3. Außerordentliche Zuwendungen, Zulagen, Versorgungsgenüsse und sonstige nicht auf Rechtsansprüchen beruhende Bezüge.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12042293","since":"1963-01-01"} -->
+
+**Pfändungsschutz für Arbeitseinkommen.**
+§ 57. Das Arbeitseinkommen unterliegt im gleichen Ausmaß nicht der Pfändung, als es nach den für das gerichtliche Lohnpfändungsverfahren bestehenden Vorschriften der Pfändung entzogen ist.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12042294","since":"1963-01-01"} -->
+
+**Berechnung des pfändbaren Arbeitseinkommens.**
+§ 58. Für die Berechnung des pfändbaren Arbeitseinkommens gilt folgendes:
+- 1. Nicht mitzurechnen sind
+  - a) die nach § 55 der Pfändung entzogenen Bezüge,
+  - b) Beträge, die unmittelbar auf Grund abgabenrechtlicher oder sozialrechtlicher Vorschriften zur Erfüllung gesetzlicher Verpflichtungen des Abgabenschuldners abzuführen sind,
+  - c) Beiträge, die der Abgabenschuldner an seine gesetzliche Interessenvertretung zu entrichten hat,
+  - d) Beiträge, die der Abgabenschuldner an ein Unternehmen der privaten Krankenversicherung leistet, soweit sie den Rahmen des Üblichen nicht übersteigen.
+- 2. Mehrere Arbeitseinkommen sind zusammenzurechnen. Der unpfändbare Grundbetrag ist in erster Linie dem Arbeitseinkommen zu entnehmen, das die wesentliche Grundlage der Lebenshaltung des Abgabenschuldners bildet. Das Finanzamt hat auf Antrag des Abgabenschuldners zu bestimmen, mit welchem Betrag der der Pfändung unterliegende Teil auf die einzelnen Arbeitseinkommen aufzuteilen ist.
+- 3. Erhält der Abgabenschuldner neben seinem in Geld zahlbaren Einkommen auch Naturalleistungen, so sind Geld- und Naturalleistungen zusammenzurechnen. In diesem Fall ist der in Geld zahlbare Betrag insoweit pfändbar, als der nach § 57 unpfändbare Teil des Gesamteinkommens durch den Wert der dem Abgabenschuldner verbleibenden Naturalleistungen gedeckt ist.
+- 4. Das der Pfändung unterliegende Arbeitseinkommen des Abgabenschuldners ist für die Berechnung des pfändbaren Teiles nach den für das gerichtliche Lohnpfändungsverfahren bestehenden Vorschriften abzurunden.
+- 5. Trifft eine Pfändung, eine Abtretung oder eine sonstige Verfügung wegen eines der im § 6 des Lohnpfändungsgesetzes, BGBl. Nr. 51/1955, bezeichneten Ansprüche mit einer Pfändung wegen eines sonstigen Anspruches zusammen, so sind auf die Unterhaltsansprüche zunächst die gemäß § 6 des Lohnpfändungsgesetzes der Pfändung in erweitertem Umfang unterliegenden Teile des Arbeitseinkommens zu verrechnen. Die Verrechnung nimmt auf Antrag eines Beteiligten das Exekutionsgericht vor. Der Drittschuldner kann, solange ihm eine Entscheidung des Exekutionsgerichtes nicht zugestellt ist, nach dem Inhalt der ihm bekannten Pfändungsbeschlüsse, Abtretungen und sonstige Verfügungen mit befreiender Wirkung leisten.
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12042295","since":"1950-01-01"} -->
 
@@ -362,6 +446,14 @@ geboten ist.
 **Mittelbares Arbeitseinkommen.**
 § 61. (1) Hat sich der Empfänger der vom Abgabenschuldner geleisteten Arbeiten oder Dienste verpflichtet, Leistungen an einen Dritten zu bewirken, die nach Lage der Verhältnisse ganz oder teilweise eine Vergütung für die Leistung des Abgabenschuldners darstellen, so kann der Anspruch des Drittberechtigten insoweit auf Grund des Schuldtitels gegen den Abgabenschuldner gepfändet werden, wie wenn der Anspruch dem Abgabenschuldner zustände. Die Pfändung des Vergütungsanspruchs des Abgabenschuldners umfaßt ohne weiteres den Anspruch des Drittberechtigten. Der Pfändungsbescheid ist dem Drittberechtigten ebenso wie dem Abgabenschuldner zuzustellen.
 (2) Leistet der Abgabenschuldner einem Dritten in einem ständigen Verhältnis Arbeiten oder Dienste, die nach Art und Umfang üblicherweise vergütet werden, unentgeltlich oder gegen eine unverhältnismäßig geringe Vergütung, so gilt im Verhältnis zu dem Empfänger der Arbeits- und Dienstleistungen eine angemessene Vergütung als geschuldet. Bei der Prüfung, ob diese Voraussetzungen vorliegen, sowie bei der Bemessung der Vergütung ist auf alle Umstände des Einzelfalls, insbesondere die Art der Arbeits- oder Dienstleistung, die verwandtschaftlichen oder sonstigen Beziehungen zwischen dem Dienstberechtigten und dem Dienstverpflichteten und die wirtschaftliche Leistungsfähigkeit des Dienstberechtigten, Rücksicht zu nehmen.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12042298","since":"1963-01-01"} -->
+
+**Sonderfälle.**
+§ 62. (1) Ist eine nicht wiederkehrend zahlbare Vergütung für persönlich geleistete Arbeiten oder Dienste gepfändet, so hat das Finanzamt dem Abgabenschuldner auf Antrag so viel zu belassen, als er während eines angemessenen Zeitraums für seinen notwendigen Unterhalt und den seines Ehegatten, seines früheren Ehegatten, seiner unterhaltsberechtigten Verwandten oder eines unehelichen Kindes bedarf. Bei der Entscheidung sind die wirtschaftlichen Verhältnisse des Abgabenschuldners, insbesondere seine sonstigen Verdienstmöglichkeiten, frei zu würdigen. Dem Abgabenschuldner ist nicht mehr zu belassen, als ihm nach freier Schätzung des Finanzamtes verbleiben würde, wenn sein Arbeitseinkommen aus laufendem Arbeits- oder Dienstlohn bestände.
+(2) Die Vorschriften des Abs. (1) gelten entsprechend für Vergütungen, die für die Gewährung von Wohngelegenheit oder eine sonstige Sachbenutzung geschuldet werden, wenn die Vergütung zu einem nicht unwesentlichen Teil als Entgelt für neben der Sachbenutzung gewährte Dienstleistungen anzusehen ist.
+(Anm.: Abs. 3 aufgehoben durch Art. I Z 14 BG, BGBl. Nr. 53/1963.)
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12042301","since":"1950-01-01"} -->
@@ -514,20 +606,6 @@ II. TEIL.
 
 § 82. Die näheren Bestimmungen zu den §§ 80 und 81 werden durch Verordnung getroffen.
 
-## § 83
-<!-- {"label":"§ 83","id":"NOR12042318","since":"1950-01-01"} -->
-
-**IV. TEIL**
-**Vollstreckung und Sicherung der nicht durch Finanzämter eingehobenen Landes- und Gemeindeabgaben.**
-§ 83. (1) Für die Vollstreckung und Sicherung der Abgaben der Länder, der Stadt Wien, der Gemeindeverbände und der Gemeinden, die durch eigene Organe dieser Körperschaften eingehoben werden, und für das Zusammentreffen der zugunsten dieser Abgaben geführten Vollstreckungen mit gerichtlichen Vollstreckungen sind die Vorschriften des I. bis III. Teiles dieses Hauptstückes sinngemäß anzuwenden.
-(2) Es gelten hiebei die folgenden Abweichungen:
-1. Betreibender Gläubiger ist die abgabenberechtigte Körperschaft.
-2. Vollstreckungsbehörde ist die nach den besonderen Vorschriften mit der Vollstreckung betraute Behörde; sie kann die Bezirksverwaltungsbehörde um die Durchführung der Vollstreckung ersuchen.
-3. Die in Z. 2 bezeichnete Behörde hat die Aufgaben zu besorgen, die nach dem I. bis III. Teil dieses Hauptstückes den Finanzämtern obliegen. Vollstreckungsbehörde zweiter Instanz ist die der Vollstreckungsbehörde (Z. 2) im Instanzenzug vorgesetzte Behörde.
-4. Die in § 79, Abs. (2), dem Finanzamt auferlegte Verpflichtung, das Verwertungsverfahren dem Gericht zu überlassen, trifft die in Z. 2 bezeichnete Vollstreckungsbehörde.
-5. Als Exekutionstitel kommen neben den in § 4 genannten Rückstandsausweisen auch noch Zahlungsaufträge in Betracht, die mit der Bestätigung der Vollstreckbarkeit versehen sind.
-6. Die zugunsten mehrerer Abgabengläubiger [Abs. (1)] bei der gleichen Vollstreckungshandlung begründeten Pfandrechte stehen im Rang einander gleich. Die Kosten der Verwahrung sind von allen Abgabengläubigern nach dem Verhältnis ihrer vollstreckbaren Abgabenforderungen zu tragen. Ein Verkaufserlös ist nach dem Rang der Pfandrechte zu verwenden.
-
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12042319","since":"1950-01-01"} -->
 
@@ -555,6 +633,31 @@ II. TEIL.
 § 86. (1) Die Pfändung erfolgt durch das Finanzamt oder die andere Vollstreckungsbehörde [§ 85, Abs. (1)] getrennt nach den hiefür geltenden Vorschriften.
 (2) Insoweit eine Forderung zur Einziehung einem Gläubiger überwiesen wurde, ist eine neuerliche Überweisung an einen anderen Gläubiger unstatthaft.
 (3) Die näheren Bestimmungen zu den Abs. (1) und (2) werden durch Verordnung getroffen.
+
+## § 86a
+<!-- {"label":"§ 86a","id":"NOR12042322","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+**IV. HAUPTSTÜCK.**
+**Ersatzvornahme, unmittelbarer Zwang und Verwertung sonstiger Pfandrechte an beweglichen Sachen.**
+§ 86a. (1) Wenn der nach den Abgabenvorschriften zu einer Arbeits- oder Naturalleistung Verpflichtete dieser Pflicht nicht oder nicht vollständig nachgekommen ist, so kann die mangelnde Leistung nach vorheriger Androhung auf Gefahr und Kosten des Verpflichteten bewerkstelligt werden (Ersatzvornahme).
+(2) Die Abgabenbehörde kann in einem solchen Fall dem Verpflichteten die Vorauszahlung der voraussichtlichen Kosten gegen nachträgliche Verrechnung auftragen.
+
+## § 86b
+<!-- {"label":"§ 86b","id":"NOR12042323","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+§ 86b. Sofern die Abgabenvorschriften nicht anderes bestimmen, kann der einer behördlichen Anordnung entsprechende Zustand durch Anwendung unmittelbaren Zwanges hergestellt werden, wenn die Anordnung auf andere Weise nicht oder nicht rechtzeitig durchsetzbar wäre.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12042324","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+§ 87. Die Verwertung von beweglichen Sachen, die nach Abgabenvorschriften für eine Abgabenschuld haften oder als Sicherheit dienen, hat unter sinngemäßer Anwendung der Vorschriften über die Verwertung beweglicher körperlicher Sachen (§§ 37 bis 52) zu erfolgen.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12042325","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+
+**V. HAUPTSTÜCK.**
+**Übergangs- und Schlußbestimmungen.**
+§ 88. Die im Zeitpunkt des Wirksamkeitsbeginnes dieses Bundesgesetzes anhängigen Vollstreckungsverfahren sind nach den Vorschriften dieses Bundesgesetzes weiter zu führen.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12042329","since":"1950-01-01"} -->
