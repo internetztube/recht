@@ -173,7 +173,7 @@ In einem Senate von zehn stimmführenden Mitgliedern des Gerichtshofes unter dem
 - 4. (Anm.: Aufgehoben durch Art. VI Z 1 BG, BGBl. Nr. 222/1929)
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12012756","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 37","id":"NOR12013577","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 §. 37.
 (1) Außer den Fällen, welche die Strafprocessordnung und die für die Ausübung der Gerichtsbarkeit in bürgerlichen Rechtsfragen geltenden Gesetze bezeichnen, bedarf bei Gerichtshöfen erster Instanz keiner Beschlussfassung des Senates:
@@ -192,10 +192,10 @@ In einem Senate von zehn stimmführenden Mitgliedern des Gerichtshofes unter dem
 - 9. Verwahrungsaufträge und Erfolglassungen, die der Bewirkung des Umtausches verloster Effecten, der Behebung neuer Couponsbögen, der Durchführung manipulativer depositenämtlicher Maßnahmen oder der Bewirkung des Erlages der festgesetzten Sicherheitsleistung für die Processkosten und deren Erfolglassung nach Beendigung des Verfahrens dienen;
 - 10. die Ertheilung von Bestätigungen über die gesetzmäßige Beschaffenheit der Handelsbücher;
 - 11. in Angelegenheiten der Gerichtsbarkeit außer Streitsachen (Kaiserliches Patent vom 9. August 1854, R. G. Bl. Nr. 208) alle Verfügungen, welche die Eröffnung oder die Leitung des Verfahrens und die Vorbereitung der meritorischen Beschlußfassung betreffen oder welche keinen entscheidenden Einfluss auf die Rechte der Parteien nehmen und nach dem Gesetze zweifellos sind, sowie die Bestimmung der Zeugen- und Sachverständigengebühren;
-- 12. Die Aufforderung der Beteiligten zur Bewirkung der vorgeschriebenen Anmeldungen zum Handels- und Genossenschaftsregister, mit Einschluß der Verhängung von Ordnungsstrafen, die Anordnung der im Handels- und Genossenschaftsregister von Amts wegen zu vollziehenden Anmerkungen, die Bewilligung amtlicher Zeugnisse aus dem Handels- und Genossenschaftsregister oder dessen Urkunden, sowie alle Verfügungen, welche bloß die Leitung des Verfahrens und die Vorbereitung der meritorischen Beschlußfassung betreffen oder deren Erledigung nach dem Gesetze zweifellos ist. Die Aufsicht über die Ausführung der Registereintragungen obliegt dem Vorsitzenden des Senates oder dem von ihm damit betrauten Richter.
+- 12. (Anm.: aufgehoben durch BGBl. Nr. 10/1991)
 - 13. die Erledigung der gerichtlichen Aufkündigung einer Hypothekarforderung;
 - 14. Beschwerden gegen Angestellte der Gerichtskanzlei, Vollstreckungsbeamte und Gerichtsdiener zur Abhilfe gegen Verweigerung oder Verzögerung der ihnen aufgetragenen Amtshandlungen oder wegen des von ihnen bei solchen Amtshandlungen beobachteten Verfahrens, sofern die Beschwerde beim Gerichte und nicht bei den im §. 78 bezeichneten Personen angebracht ist.
-(2) Die unter Z 1 bis 14 aufgezählten Geschäfte werden vom Vorsitzenden oder dem beauftragten Mitglied des Senats als Einzelrichter erledigt, die unter Z 11 und 12 genannten Geschäfte jedoch nur dann, wenn nicht auf seinen Antrag der Senat ihre Erledigung übernimmt.
+(2) Die unter Z 1 bis 11 sowie 13 und 14 aufgezählten Geschäfte werden vom Vorsitzenden oder dem beauftragten Mitglied des Senats als Einzelrichter erledigt, die unter Z 11 genannten Geschäfte jedoch nur dann, wenn nicht auf seinen Antrag der Senat ihre Erledigung übernimmt.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12012985","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -304,11 +304,9 @@ Die Ordnung des Dienstverhältnisses der in der Gerichtskanzlei beschäftigten P
 (3) Bei Gerichten, für welche keine eigenen Grundbuchsbeamten bestellt oder bei welchen die ernannten Grundbuchsführer verhindert sind, kann die Besorgung der Grundbuchsführung, falls hiefür geprüfte Personen nicht vorhanden sind, ausnahmsweise und vorübergehend auch Beamten der Gerichtskanzlei übertragen werden, welche die Grundbuchsführerprüfung nicht abgelegt haben. In diesen Fällen hat der Bezirksrichter die Geschäftsführung des Grundbuches besonders zu überwachen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12000177","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 55","id":"NOR12013578","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-§. 55.
-Die Einzeichnung der Eintragungen ins Handels- und Genossenschaftsregister, die Führung der Beilagenbücher und Nachschlageregister, die Überwachung und Feststellung der gehörigen Veröffentlichung der Registereintragungen sowie die Besorgung aller anderen mit der Führung der Handels- und Genossenschaftsregister zusammenhängenden Kanzleigeschäfte (Ertheilung amtlicher Abschriften und Zeugnisse aus dem Register, Aufbewahrung der Registeracten) wird der Gerichtskanzlei zugewiesen.
-(Anm.: Aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
+§ 55. Die Vornahme der verfügten Eintragungen in das Firmenbuch, die Anordnung, welche Unterlagen in die Urkundensammlung aufzunehmen sind, sowie die Überwachung und Feststellung der gehörigen Veröffentlichungen von Firmenbucheintragungen sind Aufgaben des Rechtspflegers. Soweit der Richter als Rechtsprechungsorgan einschreitet oder die Entscheidung an sich zieht, stehen ihm auch die vorstehend angeführten Aufgaben zu. Die Führung der Register und die Besorgung aller anderen mit der Führung des Firmenbuchs zusammenhängenden Kanzleigeschäfte sind jedenfalls Aufgaben der Geschäftsstelle.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12012993","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -533,12 +531,13 @@ Elektronische Eingaben und Erledigungen
 (2) Elektronisch übermittelte gerichtliche Erledigungen und Eingaben (§ 89a Abs. 2) gelten als zugestellt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind.
 
 ## § 89e
-<!-- {"label":"§ 89e","id":"NOR12012879","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89e","id":"NOR12013579","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 89e. (1) Personenbezogene Daten im Sinne des Datenschutzgesetzes dürfen nur zur Führung zusammenhängender Verfahren sowie zu statistischen Zwecken verknüpft werden. Die §§ 11 und 12 des Datenschutzgesetzes, BGBl. Nr. 565/1978, sind nicht anzuwenden.
 (2) Der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der elektronischen Übermittlung von Eingaben und Erledigungen, sofern der Fehler entstanden ist
 - 1. bei Daten, die an das Gericht übermittelt worden sind, ab ihrem Einlangen beim Bundesrechenamt;
-- 2. bei Daten, die vom Gericht zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers; die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+- 2. bei Daten, die vom Gericht zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers;
+die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
 ## § 89f
 <!-- {"label":"§ 89f","id":"NOR12012883","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -599,6 +598,16 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 
 §. 99.
 Mit dem Vollzuge dieses Gesetzes ist Mein Justizminister beauftragt. Derselbe hat alle zu dessen Durchführung erforderlichen Verordnungen und Anordnungen zu erlassen.
+
+## Art. 23
+<!-- {"label":"Art. 23","id":"NOR12160069","since":"1991-01-01"} -->
+
+**Artikel XXIII**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 10/1991, zu § 55, BGBl. Nr. 217/1896)**
+(1) bis (10) (Anm.: die Absätze 1 bis 10 betreffen das Firmenbuchgesetz)
+(11) Die §§ 3 bis 11, 13 Abs. 2 und 29 bis 37 FBG, die §§ 9, 13, 13a des HGB in der Fassung des Art. II dieses Bundesgesetzes, die §§ 29 Abs. 2 Z 3, 33 Abs. 1 Z 3, 91, 233 Abs. 7, 240 Abs. 1 zweiter Satz, 249 des AktG in der Fassung des Art. III dieses Bundesgesetzes, die §§ 9 Abs. 2 Z 2, 3 und 4, 12 und 30f GmbHG in der Fassung des Art. IV dieses Bundesgesetzes, die §§ 5b, 6, 24b des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften in der Fassung des Art. V dieses Bundesgesetzes, Art. 6 Nr. 7 Abs. 2 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich in der Fassung des Art. VII dieses Bundesgesetzes, § 38 des VAG in der Fassung des Art. X dieses Bundesgesetzes, § 120 Abs. 2 und 3 der Jurisdiktionsnorm in der Fassung des Art. XII dieses Bundesgesetzes, § 55 des Gerichtsorganisationsgesetzes in der Fassung des Art. XIII dieses Bundesgesetzes sowie Art. XXII Abs. 3 dritter Satz sind auf einen Rechtsträger ab dem Zeitpunkt seiner vollständigen Übertragung (Abs. 5) anzuwenden.
+(12) (Anm.: betrifft andere Rechtsvorschriften)
 
 ## Art. 40
 <!-- {"label":"Art. 40","id":"NOR12160047","since":"1989-08-01"} -->
