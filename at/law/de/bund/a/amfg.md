@@ -758,9 +758,9 @@ S. 903.
 (5) Für das Jahr 1992 ist abweichend vom § 64 Abs. 2 Z 5 AlVG der Voranschlag des Fonds auf der Grundlage des Bundesvoranschlages 1992 zu erstellen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161206","since":"1988-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161209","since":"1992-12-30"} -->
 
 **Artikel IV**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. Nr. 616/1987, zu § 25c, BGBl. Nr. 31/1969)**
-Die Verordnung gemäß § 25 c Abs. 3 des Arbeitsmarktförderungsgesetzes hat weiters vorzusehen, wie die Beiträge für jene Beihilfenempfänger, die im Zeitpunkt des Inkrafttretens der Verordnung eine Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c des Arbeitsmarktförderungsgesetzes beziehen, abzurechnen sind, und wie die entsprechenden Meldungen zu erstatten sind. Abweichend von den Vorschriften des Allgemeinen Sozialversicherungsgesetzes ist für die Erstattung dieser Meldungen nach Möglichkeit ein automationsunterstütztes Verfahren vorzusehen und auf schriftliche Einzelmeldungen zu verzichten.
+**Sonderbestimmung zum Arbeitsmarktförderungsgesetz**
+**(Anm.: aus BGBl. Nr. 835/1992, zu § 51 Abs. 3, BGBl. Nr. 31/1969 idF BGBl. Nr. 681/1991)**
+Abweichend von § 51 Abs. 3 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 685/1991, sind die Verwaltungskosten der Landesarbeitsämter und Arbeitsämter für das Jahr 1993 zur Gänze aus Mitteln der Arbeitslosenversicherung zu bestreiten.
