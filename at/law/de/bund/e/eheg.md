@@ -659,6 +659,12 @@ Dritter Abschnitt
 Sondervorschriften für Österreich
 § 99. (Anm.: Aufgehoben durch Art. II Z 5 BGBl. Nr. 566/1983.)
 
+## § 102
+<!-- {"label":"§ 102","id":"NOR12024843","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+§ 102. (1) Unter Geschäftsunfähigen sind Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, zu verstehen.
+(2) Unter beschränkt Geschäftsfähigen sind Minderjährige über sieben Jahre und Personen zu verstehen, denen ein Sachwalter nach § 273 ABGB bestellt ist.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12024845","since":"1938-08-01"} -->
 
