@@ -57,7 +57,8 @@ language_status: "official"
 (3) Auszüge aus dem Halbleiterschutzregister umfassen nicht die gemäß § 9 Abs. 2 Z 2 des Halbleiterschutzgesetzes vorgelegten Unterlagen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12034581","since":"1988-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR12038776","since":"1996-08-22","amended_by":"BGBl. Nr. 439/1996"} -->
 
-Inkrafttreten
-§ 6. Diese Verordnung tritt mit 1. Oktober 1988 in Kraft.
+**Inkrafttreten**
+§ 6. (1) Diese Verordnung tritt mit 1. Oktober 1988 in Kraft.
+(2) § 2 Abs. 1 und 4 in der Fassung der Verordnung BGBl. Nr. 439/1996 tritt mit Inkrafttreten der Halbleiterschutzgesetz-Novelle 1996, BGBl. Nr. 428/1996, in Kraft.
