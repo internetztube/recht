@@ -43,7 +43,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12056044","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 4","id":"NOR40007751","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Ausnahmen von der Besteuerung**
 § 4. (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -52,7 +52,7 @@ language_status: "official"
   - b) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei Versorgungseinrichtungen der Kammern selbständig Erwerbstätiger sowie bei der Pharmazeutischen Gehaltskasse für Österreich eingegangen werden,
   - c) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei von Gebietskörperschaften für ihre Bediensteten geschaffenen Versorgungseinrichtungen eingegangen werden, soweit auf Grund öffentlich-rechtlicher Vorschriften eine Verpflichtung zum Eingehen einer solchen Versicherung besteht;
 - 3. für eine Versicherung, die bei Vereinigungen öffentlich-rechtlicher Körperschaften eingegangen wird, um Aufwendungen dieser Körperschaften für Ruhe- und Versorgungsgenüsse auszugleichen;
-- 4. für eine Versicherung von Vieh aus kleinen Viehhaltungen, wenn die Versicherungssumme 50.000 S nicht übersteigt;
+- 4. für eine Versicherung von Vieh aus kleinen Viehhaltungen, wenn die Versicherungssumme 3 650 Euro nicht übersteigt;
 - 5. für eine Versicherung von Vieh bei einem kleinen Viehversicherungsverein;
 - 6. für Feuerversicherungen durch bäuerliche Brandschadenunterstützungsvereine, die vorwiegend die Gewährung von Sachleistungen zum Gegenstand haben;
 - 7. für eine Rückversicherung;
@@ -68,7 +68,7 @@ language_status: "official"
 - 5. Invalidenkraftfahrzeuge;
 - 6. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
 - 7. Krafträder, deren Hubraum 100 Kubikzentimeter nicht übersteigt;
-- 8. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, hinterlegt werden, ab dem der Hinterlegung folgenden Tag bis zum Tag, der der Wiederausfolgung vorangeht;
+- 8. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der zuständigen Behörde für einen Zeitraum von mindestens 45 Tagen hinterlegt werden; der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen;
 - 9. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
   - a) Überreichung einer Abgabenerklärung an das Finanzamt im Wege des Versicherers. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; wird der Nachweis der Körperbehinderung erst nachträglich beigebracht, ist die Berechnung der motorbezogenen Versicherungssteuer auf den Zeitpunkt der Überreichung der Abgabenerklärung zu berichtigen;
   - b) Nachweis der Körperbehinderung durch
@@ -98,7 +98,7 @@ language_status: "official"
 (7) Bei der Berechnung der Steuer für die einzelne Versicherung sind die vom Versicherungsentgelt und von der Versicherungssumme zu berechnende Versicherungssteuer sowie die motorbezogene Versicherungssteuer jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet. Beträge ab einschließlich 50 Groschen aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12057819","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40007752","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -114,19 +114,15 @@ language_status: "official"
   - a) im Fall einer Kapitalversicherung einschließlich einer fondsgebundenen Lebensversicherung oder einer Rentenversicherung vor Ablauf von zehn Jahren ab Vertragsabschluß ein Rückkauf erfolgt und die Versicherung dem Steuersatz des Abs. 1 Z 1 lit. b unterlegen hat;
   - b) im Fall einer Rentenversicherung, bei der der Beginn der Rentenzahlungen vor Ablauf von zehn Jahren ab Vertragsabschluß vereinbart ist, diese mit einer Kapitalzahlung abgefunden wird.
 Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehenden Versicherungsvertrages, der dem Steuersatz des Abs. 1 Z 1 lit. b unterliegt, auf insgesamt mehr als das Zweifache der ursprünglichen Versicherungssumme gegen eine nicht laufende, im wesentlichen gleichbleibende Prämienzahlung für die Frage der Versicherungssteuerpflicht gemäß Abs. 1 Z 1 lit. a als selbständiger Abschluß eines neuen Versicherungsvertrages. Wird das Zweifache der Versicherungssumme erst nach mehrmaligen Aufstockungen überschritten, so unterliegt das gezahlte Versicherungsentgelt für die vorangegangenen Aufstockungen nachträglich einer weiteren Versicherungssteuer von 7 vH.
-(2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 20 Groschen für je 1000 S der Versicherungssumme oder einen Teil davon.
-(3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer) bei
-- a) Krafträdern um 0,22 S je Kubikzentimeter Hubraum;
-- b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, um 5,50 S je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens um 55 S, bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen höchstens aber um 600 S. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die Steuer ab dem 1. Jänner 1995 um 20 vH, sofern nicht nachgewiesen wird, daß das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
-- 2. Die Steuer ermäßigt sich, wenn das Versicherungsentgelt
-  - a) in den Fällen der Z 1 lit. a
-    - – vierteljährlich zu entrichten ist, auf 0,216 S;
-    - – halbjährlich zu entrichten ist, auf 0,212 S;
-    - – jährlich zu entrichten ist, auf 0,20 S;
-  - b) in den Fällen der Z 1 lit. b
-    - – vierteljährlich zu entrichten ist, auf 5,40 S, mindestens 54 S; bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen beträgt die Steuer höchstens 590 S;
-    - – halbjährlich zu entrichten ist, auf 5,30 S, mindestens 53 S; bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen beträgt die Steuer höchstens 580 S;
-    - – jährlich zu entrichten ist, auf 5 S, mindestens 50 S; bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen beträgt die Steuer höchstens 550 S.
+(2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 0,2 Promille der Versicherungssumme.
+(3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer), wenn das Versicherungsentgelt jährlich zu entrichten ist, bei
+- a) Krafträdern um 0,022 Euro je Kubikzentimeter Hubraum;
+- b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, um 0,55 Euro je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens um 5,50 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen höchstens aber um 60 Euro. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
+- 2. Die motorbezogene Versicherungssteuer gemäß Z 1 erhöht sich, wenn das Versicherungsentgelt
+  - – halbjährlich zu entrichten ist, um 6%;
+  - – vierteljährlich zu entrichten ist, um 8%;
+  - – monatlich zu entrichten ist, um 10%.
+- 2a. Der in Euro berechnete Steuerbetrag ist auf den nächstliegenden Cent auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet. Die Umrechnung der gemäß Z 1 und Z 2 in Euro sowie der nach den beiden ersten Sätzen zu berechnenden Steuerbeträge in Schilling hat nach dem vom Rat der Europäischen Union gemäß Art. 123 Abs. 4 erster Satz des EG-Vertrages unwiderruflich festgelegten Umrechnungskurs zu erfolgen. Der ermittelte Betrag ist auf den nächstliegenden Schilling auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet.
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
 - 4. Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
 - 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
@@ -159,7 +155,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (6) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 2 und 3), haben auf Anforderung dem Finanzamt für Gebühren und Verkehrsteuern in Wien ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12057820","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 9","id":"NOR40007753","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Erstattung der Steuer**
 § 9. (1) Wird das Versicherungsentgelt ganz oder zum Teil zurückgezahlt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt oder die Versicherungssumme herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre. Versicherer (§ 7 Abs. 1) und Bevollmächtigte (§ 7 Abs. 1 und 2), die zur Entrichtung der Steuer verpflichtet sind, können den Erstattungsbetrag selbst berechnen und vom Gesamtsteuerbetrag absetzen.
@@ -167,7 +163,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 - 1. bei Erstattung der Prämienreserve im Falle des § 176 des Gesetzes über den Versicherungsvertrag;
 - 2. in sonstigen Fällen der Erstattung von Prämienreserve;
 - 3. wenn die Prämienrückgewähr ausdrücklich versichert war.
-(3) Ist bei der Zahlung eines Versicherungsentgeltes für eine Rentenversicherung der Versicherungsnehmer über 60 Jahre alt oder erwerbsunfähig oder nicht nur vorübergehend verhindert, seinen Lebensunterhalt durch eigenen Erwerb zu bestreiten, so wird die Steuer für dieses Versicherungsentgelt auf Antrag erstattet, wenn die versicherte Jahresrente den Betrag von 4800 S nicht übersteigt. Die Erstattung ist ausgeschlossen, wenn der Versicherungsnehmer bei demselben Versicherer mehrere Rentenversicherungen abgeschlossen hat und der Gesamtbetrag der versicherten Jahresrenten 4800 S übersteigt.
+(3) Ist bei der Zahlung eines Versicherungsentgeltes für eine Rentenversicherung der Versicherungsnehmer über 60 Jahre alt oder erwerbsunfähig oder nicht nur vorübergehend verhindert, seinen Lebensunterhalt durch eigenen Erwerb zu bestreiten, so wird die Steuer für dieses Versicherungsentgelt auf Antrag erstattet, wenn die versicherte Jahresrente den Betrag von 350 Euro nicht übersteigt. Die Erstattung ist ausgeschlossen, wenn der Versicherungsnehmer bei demselben Versicherer mehrere Rentenversicherungen abgeschlossen hat und der Gesamtbetrag der versicherten Jahresrenten 350 Euro übersteigt.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12056050","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
@@ -183,7 +179,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 § 11. Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12057821","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 12","id":"NOR40007754","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -206,6 +202,14 @@ die vor dem 1. Jänner 1997 fällig geworden sind, sind die Bestimmungen über d
 - 12. § 8 Abs. 1 erster Satz in der Fassung vor dem Bundesgesetz
 BGBl. I Nr. 130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1. Jänner 1998 vereinnahmt werden. § 8 Abs. 1a ist erstmalig auf Anmeldungszeiträume anzuwenden, die nach dem 31. Oktober 1999 beginnen.
 - 13. § 6 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist hinsichtlich der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 auf Versicherungsentgelte anzuwenden, die für Zeiträume nach dem 31. Dezember 1999 geleistet werden.
+- 14. § 4 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. I
+Nr. 26/2000 ist auf die motorbezogene Versicherungssteuer für Kraftfahrzeuge anzuwenden, deren Zulassungsschein und Kennzeichentafeln nach dem 31. Mai 2000 hinterlegt werden.
+- 15. § 6 Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist auf die Zahlung von Versicherungsentgelten anzuwenden, die
+  - a) nach dem 31. Mai 2000 fällig werden und Versicherungszeiträume betreffen, die nach dem 31. Mai 2000 liegen;
+  - b) vor dem 1. Juni 2000 fällig geworden sind, dann und unter Anrechnung der motorbezogenen Versicherungssteuer in der Fassung vor diesem Bundesgesetz insoweit, als die Zahlung des Versicherungsentgeltes Versicherungszeiträume betrifft, die nach dem 31. Mai 2000 liegen.
+Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
+  - c) Versicherungsentgelte gemäß lit. a entfällt, die vor dem 1. Juli 2000 fällig werden und auf die § 6 Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 nicht angewendet wurde, im Ausmaß des Unterschiedsbetrages zwischen der Steuer in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 und der Steuer in der Fassung vor diesem Bundesgesetz,
+  - d) Versicherungsentgelte gemäß lit. b entfällt, bei Aufforderung an den Versicherer zu entrichten. Die §§ 38 und 39 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Abweichend von § 8 Abs. 1 hat der Versicherer die motorbezogene Versicherungssteuer gemäß lit. c spätestens am 15. September 2000 (Fälligkeitstag) und die motorbezogene Versicherungssteuer gemäß lit. d spätestens am 15. November 2000 (Fälligkeitstag) zu entrichten. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 des Versicherungsvertragsgesetzes 1958 bestimmt hat. Bescheide über die Bewilligung auf Pauschalbesteuerung (§ 5 Abs. 4) der motorbezogenen Versicherungssteuer gelten mit der Maßgabe weiter, dass auf die Zahlung des Versicherungsentgeltes für Kraftfahrzeuge, die in das Pauschalverfahren einbezogen sind, lit. a und b entsprechend anzuwenden ist.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
