@@ -1,0 +1,363 @@
+---
+title: "Verfassungsgerichtshofgesetz 1953"
+short: "VfGG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 85/1953"
+source_id: "10000245"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Verfassungsgerichtshofgesetz 1953
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12004547","since":"1953-07-05"} -->
+
+**Erster Abschnitt Organisation des Verfassungsgerichtshofes.**
+§ 1. Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12004548","since":"1953-07-05"} -->
+
+§ 2. (1) Der Verfassungsgerichtshof wählt aus seiner Mitte auf die Dauer von drei Jahren ständige Referenten. Der Vizepräsident kann auch mit der Funktion eines ständigen Referenten betraut werden. Solange keine Wahl vorgenommen werden kann, bestellt die fehlenden ständigen Referenten der Präsident des Verfassungsgerichtshofes.
+(2) Der Präsident oder der Vizepräsident, wenigstens zwei der ständigen Referenten und wenigstens zwei Ersatzmitglieder müssen ihren Wohnsitz in Wien haben.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12004549","since":"1953-07-05"} -->
+
+§ 3. (1) Die Leitung des Verfassungsgerichtshofes steht dem Präsidenten zu; er führt den Vorsitz bei den Verhandlungen und Beratungen.
+(2) Im Falle seiner Verhinderung hat ihn der Vizepräsident zu vertreten.
+(3) Ist auch dieser verhindert, so übernimmt die Leitung das in Wien anwesende an Jahren älteste Mitglied des Verfassungsgerichtshofes.
+(4) Die Bestimmungen der Abs. 2 und 3 gelten auch, wenn die Stelle des Präsidenten unbesetzt ist.
+(5) Der Präsident kann dem Vizepräsidenten auch, abgesehen vom Falle des Abs. 2, den Vorsitz bei Verhandlungen und Beratungen übertragen. Der Vizepräsident ist berechtigt, an den Verhandlungen, in denen er nicht den Vorsitz führt, als Stimmführer teilzunehmen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12004562","since":"1953-07-05"} -->
+
+§ 8. (1) Die Mitglieder des Verfassungsgerichtshofes geloben vor dem Antritt ihres Amtes die unverbrüchliche Beobachtung der Verfassung und aller anderen Gesetze der Republik sowie die gewissenhafte Erfüllung ihrer Pflichten.
+(2) Der Präsident und der Vizepräsident legen das Gelöbnis in die Hand des Bundespräsidenten, die Mitglieder und Ersatzmitglieder in die Hand des Präsidenten des Verfassungsgerichtshofes ab.
+(3) Die Beifügung einer religiösen Beteuerung zu den nach den Abs. 1 und 2 abzulegenden Gelöbnissen ist zulässig.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12004563","since":"1953-07-05"} -->
+
+§ 9. Die Erteilung eines Urlaubes an den Präsidenten oder Vizepräsidenten ist dem Bundespräsidenten vorbehalten. Den Mitgliedern und Ersatzmitgliedern des Verfassungsgerichtshofes wird der Urlaub vom Präsidenten des Gerichtshofes erteilt.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12004564","since":"1953-07-05"} -->
+
+§ 10. (1) Ein Mitglied oder Ersatzmitglied ist durch Erkenntnis des Verfassungsgerichtshofes vom Amt zu entheben:
+- a) wenn ein Umstand eintritt, der nach Art. 147 Abs. 4 des Bundes-Verfassungsgesetzes ausschließt, daß das Mitglied (Ersatzmitglied) dem Verfassungsgerichtshof weiter angehöre,
+- b) wenn die Voraussetzungen des Art. 147 Abs. 7 des Bundes-Verfassungsgesetzes gegeben sind,
+- c) wenn sich das Mitglied (Ersatzmitglied) durch sein Verhalten in oder außer dem Amte der Achtung und des Vertrauens, die sein Amt erfordert, unwürdig gezeigt oder die Verpflichtung zur Amtsverschwiegenheit gröblich verletzt hat, oder
+- d) wenn das Mitglied (Ersatzmitglied) durch körperliche oder geistige Gebrechen zur Erfüllung seiner Amtspflicht untauglich wird.
+(2) Das Verfahren zur Enthebung eines Mitgliedes (Ersatzmitgliedes) vom Amte kann in den im Abs. 1 unter lit. a bis c angeführten Fällen nur auf Grund eines nach Vernehmung dieses Mitgliedes (Ersatzmitgliedes) durch den Präsidenten oder das vom Präsidenten damit betraute Mitglied des Verfassungsgerichtshofes gefaßten Beschlusses des Verfassungsgerichtshofes eingeleitet werden. Der Beschluß wird in nichtöffentlicher Sitzung nach Anhörung des Generalprokurators gefaßt und hat die Anschuldigungspunkte bestimmt zu bezeichnen. Der Verfassungsgerichtshof kann auch in nichtöffentlicher Sitzung die vorläufige Enthebung eines Mitgliedes, gegen das das Verfahren eingeleitet wird, vom Amte verfügen. Auf das weitere Verfahren finden die Vorschriften der §§ 15, 16, 18 bis 23 des Richterdisziplinargesetzes vom 21. Mai 1868, RGBl. Nr. 46, sinngemäß Anwendung. Stellt eine Pflichtverletzung eine gerichtlich strafbare Handlung dar, gelten sinngemäß die Vorschriften der §§ 33 und 34 des letztbezogenen Gesetzes.
+(3) Auf das Verfahren im Falle des Abs. 1 lit. d finden die Bestimmungen des § 52 Abs. 2 und des § 53 des erwähnten Richterdisziplinargesetzes sinngemäß Anwendung.
+(4) Ein Erkenntnis des Verfassungsgerichtshofes nach Abs. 1 kann nur mit einer Mehrheit von wenigstens zwei Dritteln der Mitglieder beschlossen werden und hat auf Enthebung des Mitgliedes (Ersatzmitgliedes) vom Amte zu lauten. Im Falle des Abs. 1 lit. b hat sich der Verfassungsgerichtshof auf die Feststellung zu beschränken, daß das Mitglied (Ersatzmitglied) drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat; diese Feststellung steht einem Erkenntnis auf Enthebung vom Amte gleich.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12004565","since":"1953-07-05"} -->
+
+§ 11. Wenn eine Stelle im Verfassungsgerichtshof erledigt ist, hat der Präsident dies dem Bundeskanzler mitzuteilen, der wegen Einholung des für diese Stelle erforderlichen Vorschlages (Art. 147 Abs. 2 des Bundes-Verfassungsgesetzes) das Notwendige zu veranlassen hat.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12004566","since":"1953-07-05"} -->
+
+§ 12. (1) Die Ablehnung eines Mitgliedes in einer vor dem Verfassungsgerichtshof zur Verhandlung gelangenden Angelegenheit ist nicht zulässig.
+(2) Ein Mitglied des Verfassungsgerichtshofes ist von der Ausübung seines Amtes ausgeschlossen:
+- a) in den Fällen, in denen ein Richter nach den in diesem Gesetze bezogenen Prozeßgesetzen ausgeschlossen wäre;
+- b) wenn es in der dem Verfassungsgerichtshofe vorliegenden Angelegenheit an der Erlassung eines Bescheides im Verwaltungsverfahren mitgewirkt hat.
+(3) Von der Verhandlung und Entscheidung über eine Wahlanfechtung sind die Mitglieder ausgeschlossen, die in der Sache an der Entscheidung einer Wahlbehörde teilgenommen haben.
+(4) Bei der Prüfung der Gesetzmäßigkeit einer Verordnung sind die Mitglieder ausgeschlossen, die zur Zeit der Erlassung dieser Verordnung der Bundesregierung oder der betreffenden Landesregierung angehört haben. Bei der Prüfung der Verfassungsmäßigkeit von Gesetzen sind die Mitglieder ausgeschlossen, die der gesetzgebenden Körperschaft, die das betreffende Gesetz beschlossen hat, zur Zeit des Gesetzesbeschlusses angehört haben. Ebenso sind bei der Prüfung der Verfassungsmäßigkeit von Gesetzen des Bundes auch die Mitglieder ausgeschlossen, die dem Bundesrat zur Zeit des Gesetzesbeschlusses angehört haben.
+(5) Bei der Prüfung der Gesetzmäßigkeit einer Verordnung oder der Verfassungsmäßigkeit eines Gesetzes sind, wenn die Prüfung auf Antrag eines Gerichtes durchzuführen ist, die Mitglieder ausgeschlossen, die dem antragstellenden Gericht angehören.
+(6) Ob ein Ausschließungsgrund vorliegt, entscheidet der Verfassungsgerichtshof selbst, und zwar in nichtöffentlicher Sitzung.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12004567","since":"1953-07-05"} -->
+
+§ 13. (1) Die Angelegenheiten, die das dem Verfassungsgerichtshof angehörende Verwaltungspersonal und die sachlichen Erfordernisse betreffen, werden unter der Verantwortlichkeit des Bundeskanzlers geführt.
+(2) Vor allen Ernennungen, die das Verwaltungspersonal betreffen, ist der aus dem Präsidenten, dem Vizepräsidenten und den ständigen Referenten des Verfassungsgerichtshofes bestehende Personalsenat zu hören.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12004568","since":"1953-07-05"} -->
+
+§ 14. (1) Der Verfassungsgerichtshof beschließt seine Geschäftsordnung selbst. Sie ist durch den Bundeskanzler kundzumachen.
+(2) In der Geschäftsordnung wird auch geregelt, welche Mittel - abgesehen von der Verhängung von Mutwillens- und Ordnungsstrafen nach § 28 - dem Präsidenten bei der Handhabung der Geschäftsordnung und zur Aufrechterhaltung der Ruhe und Ordnung bei den Verhandlungen und Beratungen des Verfassungsgerichtshofes zur Verfügung stehen.
+(3) Der Verfassungsgerichtshof verfaßt nach Abschluß eines jeden Jahres einen Bericht über seine Tätigkeit und die hiebei gesammelten Erfahrungen und teilt diesen Bericht dem Bundeskanzler mit.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12004569","since":"1953-07-05"} -->
+
+Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
+1. Allgemeine Vorschriften.
+§ 15. (1) Die an den Verfassungsgerichtshof gemäß Art. 137 bis 145 des Bundes-Verfassungsgesetzes gerichteten Anträge sind schriftlich zu stellen.
+(2) Der Antrag hat zu enthalten die Bezugnahme auf den Artikel des Bundes-Verfassungsgesetzes, auf Grund dessen der Verfassungsgerichtshof angerufen wird, die Darstellung des Sachverhaltes, aus dem der Antrag hergeleitet wird, und ein bestimmtes Begehren.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12004570","since":"1953-07-05"} -->
+
+§ 16. Der Präsident weist jede anfallende Rechtssache einem ständigen Referenten zu. Er kann aber ausnahmsweise auch ein anderes Mitglied des Verfassungsgerichtshofes mit einem Referat betrauen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12004572","since":"1953-07-05"} -->
+
+§ 18. Eingaben, die den Anforderungen der §§ 15 und 17 oder anderen durch dieses Gesetz aufgestellten Formerfordernissen nicht entsprechen, sind, sofern die Mängel voraussichtlich zu beheben sind, vom Referenten dem Einbringer zur Verbesserung innerhalb einer Frist zurückzustellen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12004575","since":"1953-07-05"} -->
+
+§ 21. (1) Eine Verhandlung, die anberaumt ist, kann nur aus erheblichen Gründen verlegt werden. Für einen darauf gerichteten Antrag ist die Zustimmung der Gegenpartei weder erforderlich noch ausreichend.
+(2) Die Verlegung wird durch den Gerichtshof beschlossen, wenn dieser versammelt ist, sonst von dem Präsidenten verfügt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12004576","since":"1953-07-05"} -->
+
+§ 22. Der Präsident ordnet die Verhandlung an. Sie ist durch Anschlag an der Amtstafel und durch die “Wiener Zeitung” vorher kundzumachen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12004577","since":"1953-07-05"} -->
+
+§ 23. Das Ausbleiben der Geladenen steht der Verhandlung und Entscheidung nicht entgegen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12004578","since":"1953-07-05"} -->
+
+§ 24. (1) Der Bund, die Länder, die Bezirke und die Gemeinden sowie die Behörden dieser Gebietskörperschaften, ebenso auch die von Organen dieser Körperschaften verwalteten Stiftungen, Fonds und Anstalten werden durch bevollmächtigte Organe vertreten.
+(2) Die Parteien können unbeschadet der Bestimmung des § 17 Abs. 2 ihre Sache vor dem Verfassungsgerichtshofe selbst führen oder sich durch einen Rechtsanwalt vertreten lassen.
+(3) Die Finanzprokuratur ist befugt, im Verfahren vor dem Verfassungsgerichtshofe die im § 2 Abs. 1 Z 1 bis 4 und Abs. 2 des Prokuraturgesetzes, StGBl. Nr. 172/1945, genannten Rechtsträger zu vertreten und zum Schutz öffentlicher Interessen gemäß § 1 Abs. 3 des Prokuraturgesetzes einzuschreiten, soweit sie von den zuständigen Verwaltungsorganen oder der zuständigen Aufsichtsbehörde damit betraut ist. Die Betrauung bedarf keines besonderen Nachweises. (StGBl. Nr. 172/1945, § 7 Abs. 1 in der Fassung von BGBl. Nr. 154/1948, Art. I Z 6.)
+(4) Die Vertretung durch einen Rechtsanwalt oder durch die Finanzprokuratur schließt nicht aus, daß auch die Parteien selbst erscheinen und im eigenen Namen Erklärungen abgeben.
+(5) Die für die Parteien auftretenden Organe und Vertreter haben ihre Bevollmächtigung nachzuweisen.
+(6) Durch Verordnung der Bundesregierung wird bestimmt, ob und für welche in den Abs. 1 und 3 bezeichneten Vertreter das Tragen von Amtskleidern bei den Verhandlungen des Verfassungsgerichtshofes vorgeschrieben oder für zulässig erklärt wird.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12004579","since":"1953-07-05"} -->
+
+§ 25. Die Verhandlung beginnt mit dem Vortrag des Referenten. Sein Bericht hat den aus den Akten sich ergebenden Sachverhalt, den Wortlaut der von den Parteien gestellten Anträge und das Ergebnis der etwa gepflogenen Erhebungen zu enthalten. Die in den schriftlichen Eingaben enthaltenen Rechtsausführungen sind nur dann vorzulesen, wenn die Eingabe von einer Partei herrührt, die zur Verhandlung nicht erschienen ist, oder wenn eine der erschienenen Parteien die Verlesung verlangt.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12004580","since":"1953-07-05"} -->
+
+§ 26. (1) Das Erkenntnis ist, wenn möglich, sogleich nach Schluß der mündlichen Verhandlung zu fällen und mit den wesentlichen Entscheidungsgründen sofort mündlich zu verkünden. Die Verkündung des Erkenntnisses ist von der Anwesenheit der Parteien nicht abhängig.
+(2) Wenn das Erkenntnis nicht sofort nach Schluß der mündlichen Verhandlung gefällt werden kann, so wird es entweder mündlich in einer besonderen, den Beteiligten nach Schluß der Verhandlung sofort bekanntzugebenden öffentlichen Tagsatzung verkündet oder nach Ermessen des Gerichtshofes auf schriftlichem Wege durch Zustellung einer Ausfertigung bekanntgemacht.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12004583","since":"1953-07-05"} -->
+
+§ 29. (1) Über die Verhandlung ist ein Protokoll zu führen; es hat den Namen des Vorsitzenden, der anwesenden Stimmführer des Verfassungsgerichtshofes, die erschienenen Parteien und deren Vertreter sowie die wesentlichen Vorkommnisse der Verhandlung, insbesondere die von den Parteien gestellten Anträge, zu enthalten.
+(2) Über die nichtöffentliche Beratung und Abstimmung ist ein besonderes Protokoll zu führen. Jedes Protokoll ist von dem Vorsitzenden und dem Schriftführer zu unterschreiben.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12004584","since":"1953-07-05"} -->
+
+§ 30. (1) Die Beratung und Abstimmung sind nicht öffentlich.
+(2) Die Beratung beginnt mit der Antragstellung des Referenten, worauf die Wechselrede eingeleitet wird. Nach Abschluß der Wechselrede erfolgt die Abstimmung.
+(3) Der Vorsitzende stellt fest, in welcher Ordnung über die gestellten Anträge abgestimmt werden soll. Auf Antrag eines Stimmführers ist hierüber vom Gerichtshof ein Beschluß einzuholen. Die Stimmführer haben ihre Stimmen nach dem Lebensalter vom ältesten angefangen, abzugeben.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12004586","since":"1953-07-05"} -->
+
+§ 32. (1) Hat sich für keine Meinung die zu einem Beschluß erforderliche Stimmenmehrheit ergeben, ist die Umfrage zu wiederholen.
+(2) Ergibt sich auch hiebei nicht die erforderliche Stimmenmehrheit, ist eine neue Abstimmung vorzunehmen, bei der die gestellten Anträge nötigenfalls in mehrere Fragepunkte zu zerlegen sind.
+(3) Der über einen Punkt gefaßte Beschluß ist der Beratung und Beschlußfassung über alle folgenden Punkte in der Art zugrunde zu legen, daß ihn auch die Stimmführer, die dem früheren Beschluß nicht zugestimmt haben, als Grundlage anzunehmen und danach weiter abzustimmen haben.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12004587","since":"1953-07-05"} -->
+
+§ 33. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung einer Frist kann nur in den Fällen des Art. 144 des Bundes-Verfassungsgesetzes stattfinden. Über einen solchen Antrag entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12004588","since":"1953-07-05"} -->
+
+§ 34. Eine Wiederaufnahme des Verfahrens kann nur in den Fällen der Art. 137, 143 und 144 des Bundes-Verfassungsgesetzes stattfinden. Über ihre Zulässigkeit entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12004589","since":"1953-07-05"} -->
+
+§ 35. (1) Soweit dieses Gesetz keine anderen Bestimmungen enthält, sind die Bestimmungen der Zivilprozeßordnung und des Einführungsgesetzes zur Zivilprozeßordnung sinngemäß anzuwenden.
+(2) Insbesondere finden die Bestimmungen dieser Gesetze auch auf die Berechnung von Fristen Anwendung; die Tage des Postenlaufes werden in die Fristen nicht eingerechnet.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12004590","since":"1953-07-05"} -->
+
+§ 36. Für Exekutionen, die auf Grund des Art. 146 Abs. 1 des Bundes-Verfassungsgesetzes durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12004592","since":"1953-07-05"} -->
+
+§ 38. Die Klage kann auch auf Feststellung des Bestehens oder Nichtbestehens eines Rechtes oder Rechtsverhältnisses gerichtet werden, wenn die klagende Partei ein rechtliches Interesse daran hat, daß das Recht oder das Rechtsverhältnis alsbald festgestellt werde.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12004593","since":"1953-07-05"} -->
+
+§ 39. (1) Eine Ausfertigung der Klage samt deren Beilagen ist der beklagten Partei mit dem Auftrage zuzustellen, innerhalb einer bestimmten Frist eine Gegenschrift einzubringen. Die Frist ist mit mindestens zwei Wochen zu bemessen.
+(2) Zur Vorbereitung der Verhandlung kann den Parteien auch die Erstattung weiterer Äußerungen und Gegenäußerungen innerhalb zu bestimmender Fristen freigestellt werden.
+(3) Eine Verlängerung dieser Fristen kann nur aus erheblichen Gründen bewilligt werden; die Zustimmung der Gegenpartei ist hiezu weder erforderlich noch ausreichend.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12004594","since":"1953-07-05"} -->
+
+§ 40. Nach Einlangen der Gegenschrift und weiterer etwa verlangter Äußerungen oder nach Ablauf der Fristen beraumt der Präsident die Verhandlung an.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12004597","since":"1953-07-05"} -->
+
+§ 43. (1) Ist ein Kompetenzkonflikt dadurch entstanden, daß der Verwaltungsgerichtshof und ein anderes Gericht oder der Verwaltungsgerichtshof und der Verfassungsgerichtshof selbst oder endlich ein ordentliches und ein anderes Gericht (Art. 138 Abs. 1 lit. b des Bundes-Verfassungsgesetzes) die Entscheidung derselben Sache in Anspruch genommen haben (bejahender Kompetenzkonflikt), so hat der Verfassungsgerichtshof nur dann ein Erkenntnis zu fällen, wenn von dem Gericht oder von einem der genannten Gerichtshöfe ein rechtskräftiger Spruch in der Hauptsache noch nicht gefällt ist.
+(2) Hat ein Gericht bereits einen rechtskräftigen Spruch in der Hauptsache gefällt, so bleibt die alleinige Zuständigkeit dieses Gerichtes aufrecht.
+(3) Lag ein rechtskräftiger Spruch in der Hauptsache noch nicht vor, so ist das Verfahren zur Entscheidung des Kompetenzkonfliktes einzuleiten, sobald der Verfassungsgerichtshof von dem Entstehen des Konfliktes, sei es durch Anzeige eines im Abs. 1 bezeichneten Gerichtes oder der an der Sache beteiligten Behörden oder Parteien, sei es durch den Inhalt seiner eigenen Akten, Kenntnis erlangt.
+(4) Die im Abs. 3 genannten Behörden sind zu dieser Anzeige verpflichtet.
+(5) Die Einleitung des Verfahrens beim Verfassungsgerichtshof unterbricht das bei dem betreffenden Gericht anhängige Verfahren bis zur Entscheidung des Kompetenzkonfliktes.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12004598","since":"1953-07-05"} -->
+
+§ 44. Während der Unterbrechung kann die Aufschiebung einer bewilligten Exekution, die Exekution zur Sicherstellung, eine einstweilige Verfügung oder deren Aufschiebung von dem zuständigen Gerichte nach Maßgabe der Bestimmungen der Exekutionsordnung bewilligt werden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12004599","since":"1953-07-05"} -->
+
+§ 45. Zur Verhandlung sind die beteiligten Parteien zu laden. Den beteiligten Behörden, einschließlich der Gerichte, ist das Erscheinen freizustellen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12004600","since":"1953-07-05"} -->
+
+§ 46. (1) Der Antrag auf Entscheidung eines Kompetenzkonfliktes, der dadurch entstand, daß in derselben Sache ein Gericht und eine Verwaltungsbehörde oder der Verwaltungsgerichtshof und ein anderes Gericht oder der Verwaltungsgerichtshof und der Verfassungsgerichtshof oder ein ordentliches Gericht und ein anderes Gericht (Art. 138 Abs. 1 lit. a und b des Bundes-Verfassungsgesetzes) die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur von der beteiligten Partei gestellt werden.
+(2) Zur Verhandlung ist die beteiligte Partei zu laden. Den beteiligten Behörden, einschließlich der Gerichte, ist das Erscheinen freizustellen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12004601","since":"1953-07-05"} -->
+
+§ 47. (1) Entsteht ein Kompetenzkonflikt zwischen zwei Ländern oder zwischen einem Land und dem Bund (Art. 138 Abs. 1 lit. c des Bundes-Verfassungsgesetzes) dadurch, daß jedes der Länder oder das Land und der Bund das Verfügungs- oder Entscheidungsrecht in derselben Verwaltungsangelegenheit beansprucht haben (bejahender Kompetenzkonflikt), so kann jede der beteiligten Regierungen den Antrag auf Entscheidung stellen.
+(2) Der Antrag ist binnen der Frist von vier Wochen nach Ablauf des Tages zu stellen, an dem die antragstellende Regierung von dem Kompetenzkonflikt amtlich Kenntnis erlangt hat.
+(3) Die antragstellende Regierung hat sofort der beteiligten Regierung den Antrag mitzuteilen.
+(4) Die Anrufung des Verfassungsgerichtshofes hat die Unterbrechung des bei den Verwaltungsbehörden anhängigen Verfahrens zur Folge.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12004602","since":"1953-07-05"} -->
+
+§ 48. Die am Verfahren beteiligten Personen sind berechtigt, im Fall eines Kompetenzkonfliktes gemäß den §§ 42, 43 und 47 an die zur Antragstellung berufene Verwaltungs- oder Gerichtsbehörde das Begehren zu richten, den Antrag auf Entscheidung des Kompetenzkonfliktes im Sinne des Gesetzes zu stellen. Wird diesem Antrag binnen einer Frist von vier Wochen nicht entsprochen, so ist die Partei selbst berechtigt, den Antrag auf Entscheidung des Kompetenzkonfliktes binnen weiteren vier Wochen beim Verfassungsgerichtshof zu stellen.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12004603","since":"1953-07-05"} -->
+
+§ 49. Zur Verhandlung sind die beteiligten Regierungen und die an der Sache beteiligten Parteien zu laden.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12004604","since":"1953-07-05"} -->
+
+§ 50. (1) Entsteht ein Kompetenzkonflikt (Art. 138 Abs. 1 lit. c des Bundes-Verfassungsgesetzes) dadurch, daß zwei Länder oder ein Land und der Bund das Verfügungs- oder Entscheidungsrecht in derselben Verwaltungsangelegenheit abgelehnt haben (verneinender Kompetenzkonflikt), so kann die abgewiesene Partei den Antrag auf Entscheidung stellen.
+(2) Zur Verhandlung sind der Antragsteller und die beteiligten Regierungen zu laden.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12004605","since":"1953-07-05"} -->
+
+§ 51. Das Erkenntnis des Verfassungsgerichtshofes über die Kompetenz hat auch die Aufhebung der diesem Erkenntnis entgegenstehenden behördlichen Akte auszusprechen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12004607","since":"1953-07-05"} -->
+
+b) In den Fällen des Art. 138 Abs. 2 des Bundes-Verfassungsgesetzes.
+§ 53. Der Antrag im Sinne des Art. 138 Abs. 2 des Bundes-Verfassungsgesetzes hat die Feststellung zu begehren, ob eine Angelegenheit nach Gesetzgebung oder Vollziehung in die Zuständigkeit des Bundes oder der Länder fällt.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12004608","since":"1953-07-05"} -->
+
+§ 54. Handelt es sich um die Zuständigkeit der Gesetzgebung, dann hat der Antrag einen Gesetzentwurf zu enthalten, der den Gegenstand der Beschlußfassung in einer gesetzgebenden Körperschaft bilden soll.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12004609","since":"1953-07-05"} -->
+
+§ 55. Handelt es sich um die Zuständigkeit der Vollziehung, dann hat der Antrag zu enthalten:
+- a) bei Verordnungen: den Entwurf der in Aussicht genommenen Verordnung und die Bezeichnung der Behörde, von der die Verordnung erlassen werden soll;
+- b) bei sonstigen Akten der Vollziehung: den gegebenen Tatbestand, der einer Regelung unterzogen werden soll, und die Angabe der Behörde, von der der Bescheid ergehen soll.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12004610","since":"1953-07-05"} -->
+
+§ 56. (1) Das Erkenntnis des Verfassungsgerichtshofes über einen Antrag nach § 53 wird nach öffentlicher mündlicher Verhandlung gefällt.
+(2) Zur Verhandlung sind außer der antragstellenden Regierung die Bundesregierung und sämtliche Landesregierungen mit dem Beifügen zu laden, daß es ihnen freisteht, an der Verhandlung teilzunehmen.
+(3) Zugleich mit der Anberaumung der Verhandlung werden die nichtantragstellenden Regierungen aufgefordert, eine schriftliche Äußerung über den Gegenstand dem Verfassungsgerichtshofe so rechtzeitig vorzulegen, daß diese Äußerung spätestens eine Woche vor der Verhandlung dem Verfassungsgerichtshofe vorliegt.
+(4) Der Verfassungsgerichtshof faßt seine Feststellung in einem Rechtssatz zusammen. Der Rechtssatz ist vom Bundeskanzler unverzüglich im Bundesgesetzblatte kundzumachen.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12004613","since":"1953-07-05"} -->
+
+§ 59. (1) Das Erkenntnis des Verfassungsgerichtshofes ist tunlichst binnen einem Monat nach Einlangen des Antrages zu fällen.
+(2) Wird die Verordnung als gesetzwidrig erkannt, so hat das Erkenntnis auszusprechen, ob der ganze Inhalt der Verordnung oder ob bestimmte Stellen gesetzwidrig sind.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12004615","since":"1953-07-05"} -->
+
+§ 61. Diese Bestimmungen finden sinngemäß Anwendung, wenn der Verfassungsgerichtshof über die Gesetzwidrigkeit einer Verordnung von Amts wegen (Art. 139 Abs. 1 des Bundes-Verfassungsgesetzes) zu erkennen hat.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12004619","since":"1953-07-05"} -->
+
+§ 65. Diese Bestimmungen finden sinngemäß Anwendung, wenn der Verfassungsgerichtshof über die Verfassungsmäßigkeit eines Gesetzes von Amts wegen (Art. 140 Abs. 1 des Bundes-Verfassungsgesetzes) zu entscheiden hat.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12004622","since":"1953-07-05"} -->
+
+§ 68. (1) Die Wahlanfechtung muß binnen vier Wochen nach Beendigung des Wahlverfahrens, wenn aber in dem betreffenden Wahlgesetz ein Instanzenzug vorgesehen ist, binnen vier Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides eingebracht sein. Sie muß mit allen von ihr berufenen, in Urschrift oder Abschrift anzuschließenden Behelfen belegt sein.
+(2) Der Verfassungsgerichtshof hat eine Ausfertigung der eingebrachten Wahlanfechtung der nach der in Betracht kommenden Wahlordnung höchsten Wahlbehörde mit dem Auftrag zu übermitteln, die Wahlakten binnen einer bestimmten Frist vorzulegen. Dieser Wahlbehörde steht es frei, eine Gegenschrift spätestens bei Vorlage der Wahlakten zu erstatten.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12004623","since":"1953-07-05"} -->
+
+§ 69. (1) Zur öffentlichen mündlichen Verhandlung vor dem Verfassungsgerichtshofe sind außer der anfechtenden Partei alle Wählergruppen (Parteien) zu laden, die an der Bewerbung zu der angefochtenen Wahl teilgenommen haben, oder die sonst nach der betreffenden Wahlordnung zur Anfechtung der Wahl berechtigten Parteien. Der im § 68 Abs. 2 bezeichneten Wahlbehörde ist die Entsendung eines Vertreters freizustellen.
+(2) Besteht die in der Wahlanfechtung behauptete Rechtswidrigkeit des Wahlverfahrens darin, daß eine nicht wählbare Person für gewählt erklärt oder einer wählbaren Person die Wählbarkeit zu Unrecht aberkannt worden ist, ist auch diese Person zu laden.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12004627","since":"1953-07-05"} -->
+
+§ 73. Wird eine Anklage auch gemäß Art. 143 des Bundes-Verfassungsgesetzes erhoben, so sind in der Anklageschrift die dem Beschuldigten zur Last gelegten strafbaren Handlungen nach allen ihren gesetzlichen, die Anwendung eines bestimmten Strafsatzes bedingenden Merkmalen, ihre gesetzliche Benennung und die Stellen des Strafgesetzes, deren Anwendung beantragt wird, anzuführen.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12004628","since":"1953-07-05"} -->
+
+§ 74. (1) Der Anordnung der öffentlichen mündlichen Verhandlung hat eine Voruntersuchung voranzugehen.
+(2) Diese Voruntersuchung führt ein vom Präsidenten aus den Mitgliedern des Verfassungsgerichtshofes bestellter Untersuchungsrichter.
+(3) Beamte sind bei ihrer Vernehmung durch den Untersuchungsrichter und in der öffentlichen mündlichen Verhandlung der Pflicht zur Amtsverschwiegenheit entbunden.
+(4) Die Untersuchung ist mit tunlichster Beschleunigung durchzuführen.
+(5) Die Voruntersuchung ist einzustellen, wenn die Körperschaft, die die Anklage erhoben hat oder bei einer Anklage nach Art. 142 Abs. 2 lit. d oder nach Art. 102a Abs. 3 des Bundes-Verfassungsgesetzes die Bundesregierung die Zurückziehung der Anklage beschlossen hat. Hierüber entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12004629","since":"1953-07-05"} -->
+
+§ 75. (1) Nach geschlossener Voruntersuchung legt der Untersuchungsrichter die Akten dem Präsidenten des Verfassungsgerichtshofes vor, der die öffentliche mündliche Verhandlung anzuordnen hat.
+(2) Der Tag der öffentlichen mündlichen Verhandlung ist derart zu bestimmen, daß dem Angeklagten, insoweit er nicht selbst eine Abkürzung begehrt, zur Vorbereitung seiner Verteidigung eine Frist von wenigstens zwei Wochen bleibt.
+(3) Zur öffentlichen mündlichen Verhandlung sind sowohl der Angeklagte als dessen Verteidiger (Anm.: richtig: als auch dessen Verteidiger) sowie die mit der Vertretung der Anklage Beauftragten zu laden.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12004630","since":"1953-07-05"} -->
+
+§ 76. Der Untersuchungsrichter ist von der Mitwirkung bei der öffentlichen mündlichen Verhandlung ausgeschlossen.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12004631","since":"1953-07-05"} -->
+
+§ 77. Die Öffentlichkeit der mündlichen Verhandlung darf nur wegen Gefährdung der Sicherheit des Staates ausgeschlossen werden.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12004632","since":"1953-07-05"} -->
+
+§ 78. Die öffentliche mündliche Verhandlung beginnt mit der Verlesung der Anklage durch den Schriftführer.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12004633","since":"1953-07-05"} -->
+
+§ 79. (1) Wenn der Angeklagte verurteilt wird, hat der Verfassungsgerichtshof in der Regel auch über geltendgemachte Ersatzansprüche zu erkennen.
+(2) Das Urteil kann sich darauf beschränken, die Verpflichtung zur Ersatzleistung auszusprechen und die Feststellung des Betrages dem ordentlichen Rechtsweg vorzubehalten.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12004634","since":"1953-07-05"} -->
+
+§ 80. (1) Die Anklage muß beim Verfassungsgerichtshof binnen einem Jahr nach dem Tag erhoben werden, an dem die beschuldigte Person aus der Amtstätigkeit geschieden ist, auf die sich die zu erhebende Anklage beziehen würde.
+(2) In die einjährige Frist ist in den Fällen des Art. 142 Abs. 2 lit. a bis c des Bundes-Verfassungsgesetzes die Zeit von dem Tag, an dem der Antrag auf Erhebung der Anklage in dem zuständigen Vertretungskörper gestellt worden ist, bis zur endgültigen Beschlußfassung über diesen Antrag - jedoch höchstens in der Dauer von sechs Monaten - nicht einzurechnen.
+(3) Das Verfahren über eine beschlossene Anklage wird durch den Ablauf der Gesetzgebungsperiode des betreffenden Vertretungskörpers und bei einer Anklage nach Art. 142 Abs. 2 lit. d oder nach Art. 102a Abs. 3 des Bundes-Verfassungsgesetzes durch das Ausscheiden der Bundesregierung aus dem Amte nicht gehindert.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12004635","since":"1953-07-05"} -->
+
+§ 81. In dem Verfahren über die nach Art. 142 und 143 oder nach Art. 102a Abs. 3 des Bundes-Verfassungsgesetzes erhobenen Anklagen sind, insoweit in diesem Gesetz keine abweichende Bestimmung getroffen ist, die Bestimmungen der Strafprozeßordnung sinngemäß anzuwenden.
