@@ -219,3 +219,8 @@ Strafbestimmungen
 - 5. hinsichtlich des § 21, soweit er sich auf § 15 Abs. 2 bezieht, der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz,
 - 6. hinsichtlich des § 27, soweit er sich auf die Bundesverwaltungsabgaben bezieht, die Bundesregierung, soweit er sich auf die Gerichts- und Justizverwaltungsgebühren bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Finanzen und
 - 7. hinsichtlich der übrigen Bestimmungen der Bundesminister für Inneres.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40021194","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+§ 31. Die §§ 23 und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
