@@ -8968,6 +8968,13 @@ Dabei sind jeweils außer Acht zu lassen:
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
   - – 1. Jänner 1959 bis 31. Dezember 1959 59. Lebensjahr.
 
+## § 622
+<!-- {"label":"§ 622","id":"NOR40059876","since":"2004-12-31","amended_by":"BGBl. I Nr. 152/2004"} -->
+
+**Schlussbestimmungen zu Art. II des Bundesgesetzes BGBl. I Nr. 152/2004**
+§ 622. (1) Die §§ 33 Abs. 1 und 1a sowie 41 Abs. 4 Z 2 und 3 sowie Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2004 und die Aufhebung des § 41 Abs. 2 treten zu dem Zeitpunkt in Kraft, in dem der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz mit Verordnung feststellt, dass die zur Erfüllung der Anmeldeverpflichtung nach § 33 Abs. 1a Z 1 erforderlichen technischen Mittel zur Verfügung stehen.
+(2) § 114 tritt mit Ablauf des 28. Februar 2005 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
@@ -8990,14 +8997,12 @@ Dabei sind jeweils außer Acht zu lassen:
 (Anm.: Abs. 5 bis 10 betreffen andere Rechtsvorschriften)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161113","since":"1991-04-01"} -->
+<!-- {"label":"Art. 6","id":"NOR40059884","since":"2004-12-31"} -->
 
 **Artikel VI**
-**Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 157/1991, zu BGBl. Nr. 189/1955)**
-(1) Der Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, zuletzt geändert mit dem Bundesgesetz BGBl. Nr. 24/1991, hat an den Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g des Allgemeinen Sozialversicherungsgesetzes) unbeschadet des § 64 Abs. 4 AlVG 1,25 Milliarden Schilling am 20. April 1991 und 1,25 Milliarden Schilling am 20. September 1991 zu überweisen.
-(2) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) 1 Milliarde Schilling am 20. November 1991 zu überweisen.
-(3) Abweichend von den Bestimmungen des § 51 Abs. 1 Z 2 des Allgemeinen Sozialversicherungsgesetzes beträgt ab Beginn des Beitragszeitraumes Juli 1991 bis zum Ende des Beitragszeitraumes Dezember 1992 der Beitragssatz in der Unfallversicherung 1,3 vH der allgemeinen Beitragsgrundlage.
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 152/2004, zu den §§ 33, 41 und 114, BGBl. Nr. 189/1955)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161110","since":"1991-01-01"} -->
