@@ -118,11 +118,11 @@ language_status: "official"
 (4) Der Inhalt der Sendung und der Name des Absenders ist stets anzugeben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12129811","since":"1948-04-15"} -->
+<!-- {"label":"§ 17","id":"NOR40024584","since":"2002-01-01","amended_by":"BGBl. II Nr. 361/2001"} -->
 
 **VIII. Strafbestimmungen.**
-§ 17. (1) Zuwiderhandlungen gegen § 11, Abs. (7), und gegen § 15 dieser Verordnung werden gemäß § 39 des Gesetzes vom 14. April 1913, R. G. Bl. Nr. 67, betreffend die Verhütung und Bekämpfung übertragbarer Krankheiten, in der Fassung des Gesetzes vom 3. Dezember 1925, B. G. Bl. Nr. 449, von den Bezirksverwaltungsbehörden mit Geld bis zu 4000 Schilling oder mit Arrest bis zu vier Wochen bestraft.
-(2) Sonstigen Handlungen oder Unterlassungen, die dieser Verordnung zuwiderlaufen, werden, soweit nicht die Bestimmungen des Strafgesetzes Anwendung finden, gemäß § 40 des im Abs. (1) genannten Gesetzes von den Bezirksverwaltungsbehörden mit Geld bis zu 400 Schilling oder mit Arrest bis zu 14 Tagen bestraft.
+§ 17. (1) Zuwiderhandlungen gegen § 11, Abs. (7), und gegen § 15 dieser Verordnung werden gemäß § 39 des Gesetzes vom 14. April 1913, R. G. Bl. Nr. 67, betreffend die Verhütung und Bekämpfung übertragbarer Krankheiten, in der Fassung des Gesetzes vom 3. Dezember 1925, B. G. Bl. Nr. 449, von den Bezirksverwaltungsbehörden mit Geld bis zu 290 € oder mit Arrest bis zu vier Wochen bestraft.
+(2) Sonstigen Handlungen oder Unterlassungen, die dieser Verordnung zuwiderlaufen, werden, soweit nicht die Bestimmungen des Strafgesetzes Anwendung finden, gemäß § 40 des im Abs. (1) genannten Gesetzes von den Bezirksverwaltungsbehörden mit Geld bis zu 29 € oder mit Arrest bis zu 14 Tagen bestraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12129812","since":"1948-04-15"} -->
