@@ -95,6 +95,25 @@ Desgleichen werden verzeichnet
 
 § 9. Die näheren Vorschriften über die Anlegung und Auflegung der Listen, das hiebei einzuhaltende Verfahren sowie über das Rechtsmittelverfahren werden durch Verordnung getroffen.
 
+## Art. 3 § 7
+<!-- {"label":"Art. 3 § 7","id":"NOR12159987","since":"1955-12-31"} -->
+
+**ARTIKEL III.**
+**Übergangsbestimmungen.**
+**(Anm.: aus BGBl. Nr. 285/1955, zu den §§ 24 bis 26, StGBl. Nr. 13/1945)**
+§ 7. (1) Wenn in gesetzlichen Vorschriften, die durch das vorliegende Bundesgesetz nicht aufgehoben oder ausdrücklich abgeändert werden, Bestimmungen enthalten sind, die sich auf die Volksgerichte beziehen, sind sie auf die an die Stelle der Volksgerichte tretenden ordentlichen Gerichte zu beziehen.
+(2) (Verfassungsbestimmung.) Das gleiche gilt für verfassungsgesetzliche Vorschriften, in denen Bestimmungen enthalten sind, die sich auf die Volksgerichte beziehen.
+
+## Art. 3 § 8
+<!-- {"label":"Art. 3 § 8","id":"NOR12159988","since":"1955-12-31"} -->
+
+**(Anm.: aus BGBl. Nr. 285/1955, zu den §§ 24 bis 26, StGBl. Nr. 13/1945)**
+§ 8. (1) Ist am Tage des Inkrafttretens dieses Bundesgesetzes ein Verfahren wegen der im § 2 Abs. 1 bezeichneten Verbrechen oder ein selbständiges Verfahren (§ 24 Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947) schon eingeleitet, aber noch nicht beendet, und wäre nach dem neuen Recht der Gerichtshof erster Instanz, der bisher als Volksgericht einschritt, örtlich unzuständig (§§ 51, 52, 54 StPO.), so steht das weitere Verfahren – wenn eine Anklageschrift bereits eingebracht ist, ohne Rücksicht auf die Bestimmung des § 219 StPO. – dem örtlich zuständigen Gerichtshof erster Instanz (Geschwornengericht) zu.
+(2) Ist das Verfahren vor dem Volksgericht durch Urteil oder Einstellung beendet, so steht das weitere Verfahren dem Gerichtshof erster Instanz zu, der als Volksgericht bisher eingeschritten ist.
+(3) Überprüfungen nach dem Überprüfungsgesetz, BGBl. Nr. 4/1946, können bis zum 31. Dezember 1956 angeordnet werden.
+(4) Hebt der Oberste Gerichtshof nach dem Inkrafttreten dieses Bundesgesetzes ein Volksgerichtsurteil nach § 3 des Überprüfungsgesetzes auf, so verweist er die Sache an den örtlich zuständigen, oder wenn er dies für zweckdienlich erachtet, an einen anderen Gerichtshof erster Instanz (Geschwornengericht).
+(5) Ein Verfahren wegen der im § 2 angeführten Verbrechen oder ein selbständiges Verfahren (§ 24 Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947), das nach den Bestimmungen der §§ 292 und 352 bis 362 StPO. neu durchzuführen ist, steht dem nach den §§ 51, 52, 54 StPO. örtlich zuständigen Gerichtshof erster Instanz (Geschwornengericht) zu.
+
 ## Art. 3 § 12
 <!-- {"label":"Art. 3 § 12","id":"NOR12003487","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
 
@@ -202,6 +221,22 @@ von der Verpflichtung zur Entrichtung der Sühneabgabe (IX. Hauptstück des Nati
 
 § 23. Bezüge welcher Art immer, die aus Mitteln des Staates, der Länder (Stadt Wien), der Gemeinden oder öffentlich-rechtlicher Körperschaften wegen einer Betätigung für die NSDAP oder einen ihrer Wehrverbände (SS, SA, NSKK, NSFK) gewährt worden sind, beispielsweise die Bezüge der sogenannten Opfer der Bewegung und ihrer Hinterbliebenen, oder die sogenannten Wiedergutmachungsbeträge, werden sofort eingestellt; die erhaltenen Beträge sind von den Empfängern oder deren Rechtsnachfolgern sofort zu erstatten.
 Der Nachlaß von Verbindlichkeiten, insbesondere von Steuer- und Abgabeschulden an den Staat, die Länder (Stadt Wien), die Gemeinden, öffentlich-rechtliche Körperschaften sowie der Österreichischen (Anm.: richtig: Oesterreichischen) Nationalbank und Anstalten, der mit Rücksicht auf eine Tätigkeit für die NSDAP oder einen ihrer Wehrverbände (SS, SA, NSKK, NSFK) oder mit Rücksicht auf die Zugehörigkeit zu ihnen gewährt worden ist, ist unwirksam. Auch diese Beträge sind sofort zu erstatten.
+
+## Art. 5 § 24
+<!-- {"label":"Art. 5 § 24","id":"NOR12003500","since":"1955-12-31"} -->
+
+**Artikel V: Volksgerichte**
+§ 24. (Anm.: aufgehoben durch Art. II, § 3 des BG, BGBl. Nr. 285/1955)
+
+## Art. 5 § 25
+<!-- {"label":"Art. 5 § 25","id":"NOR12003501","since":"1955-12-31"} -->
+
+§ 25. (Anm.: aufgehoben durch Art. II, § 3 des BG, BGBl. Nr. 285/1955)
+
+## Art. 5 § 26
+<!-- {"label":"Art. 5 § 26","id":"NOR12003502","since":"1955-12-31"} -->
+
+§ 26. (Anm.: aufgehoben durch Art. II, § 3 des BG, BGBl. Nr. 285/1955)
 
 ## Art. 6 § 27
 <!-- {"label":"Art. 6 § 27","id":"NOR12003503","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
