@@ -630,7 +630,7 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 (2) Liegt der Sitz des Rechtsträgers im Ausland, so bestimmt sich die Zuständigkeit für eine Klage gegen ihn nach dem Ort, an dem sich die Geschäftsleitung befindet.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12062070","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 43","id":"NOR12062132","since":"1991-01-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
 **Abschnitt VII**
 **Zivildienstkommission und Zivildienstoberkommission**
@@ -724,13 +724,6 @@ sinngemäßer Anwendung des GebAG 1975 über die Gebühren der Vertrauenspersone
 (2) Gegen die Bescheide der Zivildienstkommission ist die Berufung an die Zivildienstoberkommission zulässig. Die Zivildienstoberkommission entscheidet in oberster Instanz; ihre Bescheide unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
 (3) Das Bundesministerium für Inneres hat dem zuständigen Militärkommando (§ 5 Abs. 2) den Ausgang des Verfahrens nach Eintritt der Rechtskraft der Entscheidung (Abs. 2) unverzüglich mitzuteilen. (BGBl. Nr. 459/1984, Art. II Z 19)
 (BGBl. Nr. 496/1980, Art. II Z 57)
-
-## § 53a
-<!-- {"label":"§ 53a","id":"NOR12062074","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
-
-§ 53a. (1) Im Verfahren vor der Zivildienstoberkommission in den Fällen des § 43 Abs. 3 Z 6 ist das VStG 1950 anzuwenden, soweit in diesem Bundesgesetz nicht anders bestimmt ist.
-(2) Gegen Straferkenntnisse der Bezirksverwaltungsbehörden in den Fällen der §§ 60 bis 69 ist die Berufung an die Zivildienstoberkommission zulässig. Die Zivildienstoberkommission entscheidet in oberster Instanz. Gegen die in diesen Fällen ergangenen Berufungsbescheide der Zivildienstoberkommission ist die Beschwerde an den Verwaltungsgerichtshof zulässig.
-(3) Die Bezirksverwaltungsbehörden haben über Ersuchen der Zivildienstoberkommission in den Fällen des § 43 Abs. 3 Z 6 mittelbar Beweisaufnahmen und Erhebungen (§ 55 Abs. 1 AVG 1950) durchzuführen, soweit dies für die Entscheidung der Zivildienstoberkommission erforderlich ist.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12062075","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
