@@ -239,6 +239,13 @@ language_status: "official"
 (3) Das Protokoll ist vom Schriftführer des Dienststellenausschusses (von der Vertrauensperson) sowie vom Vorsitzenden der Dienststellenversammlung zu unterfertigen.
 (4) Jedem Bediensteten der Dienststelle ist auf sein Verlangen Einsicht in das Protokoll zu gewähren.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12097715","since":"1975-10-17","amended_by":"BGBl. Nr. 526/1975"} -->
+
+**ABSCHNITT IV**
+**Geschäftsführung der Wahlausschüsse**
+§ 30. Auf die Geschäftsführung der Wahlausschüsse finden die Bestimmungen der Abschnitte I und VI mit der Maßgabe sinngemäße Anwendung, daß der Zentralwahlausschuß im Wahlprüfungsverfahren (§ 20 Abs. 13 des Bundes-Personalvertretungsgesetzes) und im Verfahren gemäß § 21 Abs. 6 und § 26 Abs. 4 des Bundes-Personalvertretungsgesetzes aus seiner Mitte einen Berichterstatter bestimmen kann, dem die Vorbereitung der Beschlußfassung, insbesondere die Ausarbeitung des Bescheidentwurfes, und die Antragstellung im Ausschuß obliegt.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12095717","since":"1968-01-27"} -->
 
@@ -246,3 +253,19 @@ language_status: "official"
 **Tätigkeit der Personalvertreter**
 § 31. (1) Die Bediensteten sind berechtigt, Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen bei jedem Mitglied des für sie zuständigen Dienststellenausschusses vorzubringen.
 (2) Die Personalvertreter haben Anfragen der Bediensteten zu beantworten oder ihrem Perssonalvertretungsausschuß weiterzugeben. Über Wünsche, Beschwerden, Anzeigen und Anregungen der Bediensteten haben die Personalvertreter jedenfalls dem Ausschuß, dem sie angehören, zu berichten, sofern dies vom Bediensteten verlangt wird.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12097716","since":"1975-10-17","amended_by":"BGBl. Nr. 526/1975"} -->
+
+**ABSCHNITT VI**
+**Wechsel der Ausschußfunktionäre**
+§ 32. (1) Die Wahl der Ausschußfunktionäre (Obmann, Stellvertreter des Obmannes und Schriftführer) erfolgt für die Tätigkeitsdauer des Personalvertretungsausschusses.
+(2) Wird ein Ausschußfunktionär durch Beschluß des Personalvertretungsausschusses seiner Funktion enthoben, so ist gleichzeitig ein neuer Funktionär zu wählen.
+(3) Im Falle des Verzichtes auf die Funktion im Ausschuß sowie in den Fällen des Ruhens (§ 21 Abs. 1 und 2 des Bundes-Personalvertretungsgesetzes) und des Erlöschens (§ 21 Abs. 3 des Bundes-Personalvertretungsgesetzes) der Mitgliedschaft des Funktionärs zum Ausschuß hat der Personalvertretungsausschuß unverzüglich durch Wahl für einen Nachfolger in der Funktion zu sorgen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12097717","since":"1975-10-17","amended_by":"BGBl. Nr. 526/1975"} -->
+
+**ABSCHNITT VII**
+**Wahrung der Zuständigkeit und Verständigung des Zentralwahlausschusses**
+§ 33. Fällt eine beim Dienststellenausschuß (Vertrauenspersonen) anhängig gemachte Angelegenheit nicht in den Wirkungsbereich der Dienststelle, bei der der Dienststellenausschuß (Vertrauenspersonen) errichtet ist, so hat der Dienststellenausschuß die Angelegenheit unter Übermittlung sämtlicher Unterlagen dem zuständigen Personalvertretungsausschuß mitzuteilen.
