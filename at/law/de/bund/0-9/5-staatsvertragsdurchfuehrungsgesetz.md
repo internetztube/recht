@@ -19,10 +19,10 @@ language_status: "official"
 § 1. Vermögenschaften, Rechte und Interessen, die am 8. Mai 1945 im Eigentum einer deutschen physischen oder juristischen Person (§ 2 des 1. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 165/1956) gestanden sind und einer solchen Person oder ihrem Rechtsnachfolger auf Grund einer zwischenstaatlichen Regelung im Zusammenhang mit dem Staatsvertrag, betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, vom 15. Mai 1955, BGBl. Nr. 152, übertragen werden, gelten für Zwecke der Besteuerung vom Einkommen, Ertrag, Vermögen und Umsatz als am Tage des Inkrafttretens des vorgenannten Staatsvertrages übereignet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12005818","since":"1958-02-07"} -->
+<!-- {"label":"§ 2","id":"NOR12013407","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 2. (1) Wurden oder werden eine Kapitalgesellschaft, der ein Unternehmen (Betrieb) gemäß § 18 Abs. 1 des 1. Staatsvertragsdurchführungsgesetzes gehört, und eine oder mehrere Kapitalgesellschaften spätestens bis 31. Juli 1958 mit Wirkung zum Stichtag ihrer Schillingeröffnungsbilanz verschmolzen, so unterliegt der Übergang des Vermögens der übertragenden Gesellschaft weder der Umsatzsteuer noch der Grunderwerbssteuer.
-(2) In den Verschmelzungsfällen nach Abs. 1 gelten die in der Zeit vom Stichtag der Schillingeröffnungsbilanz (Verschmelzungsbilanz) bis zum Zeitpunkte der Eintragung der Verschmelzung in das Handelsregister getätigten Geschäfte bereits als Geschäfte der übernehmenden Gesellschaft.
+(2) In den Verschmelzungsfällen nach Abs. 1 gelten die in der Zeit vom Stichtag der Schillingeröffnungsbilanz (Verschmelzungsbilanz) bis zum Zeitpunkte der Eintragung der Verschmelzung in das Firmenbuch getätigten Geschäfte bereits als Geschäfte der übernehmenden Gesellschaft.
 (3) Die Verschmelzung gemäß Abs. 1 löst Kapitalsverkehrssteuern nicht aus.
 
 ## § 3
@@ -40,12 +40,12 @@ language_status: "official"
 (2) Die Bestimmungen des Abs. 1 gelten sinngemäß für Personengesellschaften.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12005821","since":"1958-02-07"} -->
+<!-- {"label":"§ 5","id":"NOR12013408","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 5. (1) Wird in einem gerichtlichen Verfahren, das auf die Nichtigerklärung oder Feststellung der Nichtigkeit eines Beschlusses oder einer Verfügung gerichtet ist, eine Einwendung gemäß § 4 Abs. 1 erhoben, so kann der Kläger das Klagebegehren auf Ersatz des ihm durch den Beschluß oder die Verfügung zugefügten Schadens ändern; liegen die Voraussetzungen für die Einwendung vor, so ist auf Ersatz zu erkennen, wenn der Schaden durch ein schuldhaftes, rechtswidriges Verhalten des öffentlichen Verwalters verursacht wurde.
 (2) Wenn das Gericht glaubt, das Vorliegen der Voraussetzungen gemäß § 4 Abs. 1 verneinen zu müssen, hat es vom Bundesministerium für Finanzen eine Äußerung einzuholen, die im Einvernehmen mit den beteiligten Bundesministerien abzugeben ist.
 (3) Wird dem geänderten Klagebegehren stattgegeben, so steht dem Beklagten ein Rückgriffsanspruch gegen den öffentlichen Verwalter zu.
-(4) Der Anspruch auf Schadenersatz verjährt, wenn die Klage auf Nichtigerklärung oder Feststellung der Nichtigkeit nicht innerhalb von drei Jahren ab Fassung des Beschlusses oder der Verfügung (§ 4), bei Beschlüssen oder Verfügungen, die in das Handelsregister einzutragen sind, ab Eintragung in das Handelsregister eingebracht wurde.
+(4) Der Anspruch auf Schadenersatz verjährt, wenn die Klage auf Nichtigerklärung oder Feststellung der Nichtigkeit nicht innerhalb von drei Jahren ab Fassung des Beschlusses oder der Verfügung (§ 4), bei Beschlüssen oder Verfügungen, die in das Firmenbuch einzutragen sind, ab Eintragung in das Firmenbuch eingebracht wurde.
 (5) Schadenersatz kann nicht begehrt werden, wenn die Geltendmachung eines solchen Anspruches nach zwischenstaatlichen Vereinbarungen ausgeschlossen ist.
 
 ## Art. 4

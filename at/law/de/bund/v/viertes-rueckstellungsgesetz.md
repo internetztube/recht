@@ -19,9 +19,9 @@ language_status: "official"
 (2) Wenn die Änderung oder Löschung der Firma nur durch eine vorangegangene Entziehung [§ 1, Abs. (1), des Dritten Rückstellungsgesetzes] von Beteiligungen ermöglicht worden ist, ist sie als unter nationalsozialistischem Zwang erfolgt anzusehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12003573","since":"1947-08-09"} -->
+<!-- {"label":"§ 2","id":"NOR12013411","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-§ 2. Geänderte Firmen können mit dem früheren Wortlaut fortgeführt und wieder in das Handelsregister eingetragen werden. Die Vorschriften der §§ 18, 19 und 30 H. G. B., § 4, Abs. (1), Satz 1, Aktiengesetz, § 5, Abs. (1), Satz 1 und 2, des Gesetzes über Gesellschaften mit beschränkter Haftung, und § 4 des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften finden in diesem Falle keine Anwendung.
+§ 2. Geänderte Firmen können mit dem früheren Wortlaut fortgeführt und wieder in das Firmenbuch eingetragen werden. Die Vorschriften der §§ 18, 19 und 30 H. G. B., § 4, Abs. (1), Satz 1, Aktiengesetz, § 5, Abs. (1), Satz 1 und 2, des Gesetzes über Gesellschaften mit beschränkter Haftung, und § 4 des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften finden in diesem Falle keine Anwendung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12003574","since":"1947-08-09"} -->

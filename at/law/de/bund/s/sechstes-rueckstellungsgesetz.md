@@ -66,9 +66,9 @@ language_status: "official"
 (2) Die nach Abs. (1) zuerkannten Begünstigungen sind durch einen Antrag an das Patentamt innerhalb einer Frist von sechs Monaten nach Eintritt der Rechtskraft der Entscheidung der Rückstellungskommission in Anspruch zu nehmen. Dem Antrag ist eine mit der Bestätigung der Rechtskraft versehene Ausfertigung der Entscheidung der Rückstellungskommission anzuschließen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12003738","since":"1949-09-04"} -->
+<!-- {"label":"§ 8","id":"NOR12013409","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-§ 8. (1) Wird ein Unternehmen auf Grund des § 3, Abs. (1), des Vierten Rückstellungsgesetzes vom 21. Mai 1947, B. G. Bl. Nr. 143, mit dem früheren Firmenwortlaut in das Handelsregister eingetragen, so ist nur dieses Unternehmen berechtigt, die im Markenschutz-Überleitungsgesetz (Marken-ÜG.) vom 9. Mai 1947, B. G. Bl. Nr. 125, vorgesehenen Anträge hinsichtlich der für die gelöschte Firma eingetragen gewesenen Marken (Warenzeichen) zu stellen.
+§ 8. (1) Wird ein Unternehmen auf Grund des § 3, Abs. (1), des Vierten Rückstellungsgesetzes vom 21. Mai 1947, B. G. Bl. Nr. 143, mit dem früheren Firmenwortlaut in das Firmenbuch eingetragen, so ist nur dieses Unternehmen berechtigt, die im Markenschutz-Überleitungsgesetz (Marken-ÜG.) vom 9. Mai 1947, B. G. Bl. Nr. 125, vorgesehenen Anträge hinsichtlich der für die gelöschte Firma eingetragen gewesenen Marken (Warenzeichen) zu stellen.
 (2) Registrierungen, die entgegen den Bestimmungen des Abs. (1) vorgenommen wurden, können binnen drei Jahren nach erfolgter Registrierung von Amts wegen oder auf Antrag gelöscht werden.
 
 ## § 9
