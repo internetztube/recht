@@ -103,10 +103,10 @@ language_status: "official"
 (4) Die Mitglieder und Ersatzmitglieder einer Kommission dürfen ein als solches bezeichnetes Geschäfts- oder Betriebsgeheimnis, das ihnen in dieser Eigenschaft anvertraut worden oder zugänglich geworden ist, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12141273","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 11","id":"NOR12141263","since":"1998-01-01","amended_by":"BGBl. I Nr. 96/1997"} -->
 
-§ 11. (1) Mit der Abwicklung der Förderungen kann ein sachlich und fachlich geeigneter Rechtsträger (Abwicklungsstelle) gemäß einem mit dem Bundesminister für Umwelt, Jugend und Familie im Einvernehmen mit dem Bundesminister für Finanzen abzuschließenden Vertrag betraut werden.
-(2) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, für den Zeitraum bis zum 31. Dezember 1997 mit der Österreichischen Kommunalkredit AG einen Vertrag nach Abs. 1 abzuschließen.
+§ 11. (1) Mit der Abwicklung der Förderungen wird die Österreichische Kommunalkredit AG als Abwicklungsstelle betraut. Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Österreichischen Kommunalkredit AG abzuschließen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 96/1997)
 (3) Der Vertrag hat insbesondere zu regeln
 - 1. die Aufbereitung und Prüfung der Förderungsansuchen gemäß den Bestimmungen dieses Gesetzes und den jeweiligen Richtlinien;
 - 2. die Übermittlung der aufbereiteten Förderungsansuchen an die entsprechende Kommission zur Beratung des Bundesministers für Umwelt, Jugend und Familie hinsichtlich der Förderungsentscheidung;
@@ -447,12 +447,12 @@ VI. Abschnitt:
 § 36. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12141274","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 37","id":"NOR12141270","since":"1998-01-01","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
 § 37. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der jeweils geltenden Fassung (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der jeweils geltenden Fassung, bestehen.
-(2) Der Fonds wird mit Inkrafttreten dieses Bundesgesetzes vom Bundesminister für Umwelt, Jugend und Familie vertreten. Dabei kann sich der Bundesminister für Umwelt, Jugend und Familie zur Abwicklung der Geschäfte einer Geschäftsführung bedienen. Zur Geschäftsführung kann die gemäß § 11 betraute Abwicklungsstelle bestellt werden.
+(2) Der Fonds wird mit Inkrafttreten dieses Bundesgesetzes vom Bundesminister für Umwelt, Jugend und Familie vertreten. Dabei hat sich der Bundesminister für Umwelt, Jugend und Familie zur Abwicklung der Geschäfte der gemäß § 11 betrauten Abwicklungsstelle als Geschäftsführung zu bedienen.
 (3) Die Aufgaben der Wasserwirtschaftsfondskommission (§ 21 WBFG) werden von der Kommission in Angelegenheiten der Siedlungswasserwirtschaft (§ 7 Z 1) wahrgenommen.
 (4) Der Fonds kann
 - a) Nachförderungen auf Grund bestehender Zusagen wegen Kostenerhöhungen oder bei Kläranlagen auch wegen Katalogsänderungen durchführen;
