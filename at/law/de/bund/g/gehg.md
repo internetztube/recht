@@ -4606,7 +4606,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12112973","since":"1997-12-30","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 161","id":"NOR12115492","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4753,7 +4753,7 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
 - 2. die §§ 48 und 49 samt Überschriften, § 50 (soweit er sich nicht auf Universitäts(Hochschul)dozenten bezieht) und § 50a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 mit 1. März 1998,
 - 3. die Aufhebung der §§ 53 und 53a in der Fassung der Bundesgesetze BGBl. Nr. 201/1996 und 375/1996 durch Bundesgesetz BGBl. I Nr. 109/1997 mit 1. Oktober 1997.
 (25) § 52a in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 tritt mit 1. Oktober 1997 in Kraft und mit Ablauf des 28. Februar 1998 außer Kraft.
-(Anm.: Abs. 26 wurde nicht vergeben)
+(26) § 4 Abs. 6, § 12 Abs. 2 Z 2, § 15 Abs. 7 Z 2 und § 22 Abs. 10 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 (27) Die §§ 105 und 105a samt Überschriften und § 113b Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/1997 treten mit 1. Juli 1997 in Kraft.
 (28) In der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten in Kraft:
 - 1. § 20c Abs. 3 mit 1. Mai 1996,
