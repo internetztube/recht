@@ -446,7 +446,7 @@ Geltendmachung des Anfechtungsrechtes.
 Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort an den Gemeinschuldner abgesendet und von diesem noch nicht vollständig bezahlt worden sind, zurückfordern, es sei denn, daß sie schon vor der Konkurseröffnung am Ablieferungsorte angekommen und in die Gewahrsame des Gemeinschuldners oder einer anderen Person für ihn gelangt sind (Verfolgungsrecht).
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12039480","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 46","id":"NOR12040940","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 **Masseforderungen**
 §46. (1) Masseforderungen sind:
@@ -460,7 +460,7 @@ Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort 
 - 5. unbeschadet der Z3 alle Ansprüche aus Rechtshandlungen des Masseverwalters;
 - 6. die Ansprüche aus einer grundlosen Bereicherung der Masse;
 - 7. die Kosten einer einfachen Bestattung des Gemeinschuldners;
-- 8. die Kosten der bevorrechteten Gläubigerschutzverbände, soweit sie für die Vorbereitung eines Zwangsausgleichs sowie für die Ermittlung und Sicherung des Vermögens im Konkurs oder im Konkurseröffnungsverfahren zum Vorteil aller Gläubiger zweckmäßig aufgewendet wurden.
+- 8. die Belohnung der bevorrechteten Gläubigerschutzverbände.
 (2) Wird der Konkurs als Anschlußkonkurs eröffnet, so sind Masseforderungen die in Abs.1 sowie die in §23 Abs.1 AO bezeichneten Forderungen und Forderungen aus Rechtshandlungen des Schuldners oder des für ihn handelnden Ausgleichsverwalters, die ihnen nach der Ausgleichsordnung zur Fortführung des Unternehmens gestattet sind.
 
 ## § 47
@@ -782,7 +782,7 @@ Bekanntmachung der Eröffnung des Konkurses.
 Das Konkursgericht hat zu veranlassen, daß die Konkurseröffnung im öffentlichen Buche bei den Liegenschaften und Forderungen des Gemeinschuldners und erforderlichenfalls auch in den Schiffs- und Patentregistern sowie in den gegen den Gemeinschuldner aufgenommenen Pfändungsprotokollen unter Ersichtlichmachung des Tages der Konkurseröffnung angemerkt wird.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR12023319","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 77a","id":"NOR12040943","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 **Eintragungen und Löschungen im Firmenbuch**
 §77a. (1) Ist die Firma des Gemeinschuldners im Firmenbuch eingetragen, so hat das Konkursgericht folgende Eintragungen im Firmenbuch zu veranlassen:
@@ -792,7 +792,7 @@ Das Konkursgericht hat zu veranlassen, daß die Konkurseröffnung im öffentlich
 - 4. einstweilige Vorkehrungen nach §73;
 - 5. den Namen des Masseverwalters, des besonderen Verwalters nach §86 und des vertretungsbefugten oder ermächtigten Sachwalters nach §157;
 - 6. die Ablehnung der Konkurseröffnung mangels hinreichenden Vermögens.
-(2) Ändern sich die in Abs.1 Z3 bis 5 angeführten Tatsachen oder wird der Konkurs nach §79 aufgehoben, so hat das Konkursgericht die Löschung dieser Eintragungen im Firmenbuch zu veranlassen.
+(2) Ändern sich die in Abs.1 Z3 bis 5 angeführten Tatsachen oder wird der Konkurs nach §79 aufgehoben, so hat das Konkursgericht die Löschung dieser Eintragungen im Firmenbuch zu veranlassen. Nach Ablauf von fünf Jahren nach Aufhebung des Konkurses hat das Firmenbuchgericht sämtliche Eintragungen nach Abs.1 Z1 bis 5 auf Antrag des Schuldners zu löschen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12036404","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -851,11 +851,77 @@ Organe des Konkursverfahrens.
 - 2. ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12023324","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 82","id":"NOR12040944","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
-Ansprüche des Masseverwalters.
-§82.
-Der Masseverwalter hat Anspruch auf Ersatz seiner baren Auslagen sowie auf eine Belohnung für seine Mühewaltung. Der Masseverwalter kann den Ersatz von Auslagen, die ihm dadurch erwachsen, daß er Dritte (§81 Abs.4) heranzieht, nur verlangen, wenn das Gericht zugestimmt hat.
+Entlohnung des Masseverwalters
+§82. (1) Der Masseverwalter hat Anspruch auf eine Entlohnung
+zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Die
+Entlohnung beträgt in der Regel
+von den ersten 300000S der Bemessungsgrundlage ............ 20%,
+von dem Mehrbetrag bis zu 1 400000S ....................... 15%,
+von dem Mehrbetrag bis zu 7000000S ....................... 10%,
+von dem Mehrbetrag bis zu 14000000S ...................... 8%,
+von dem Mehrbetrag bis zu 28000000S ...................... 6%,
+von dem Mehrbetrag bis zu 42000000S ...................... 4%,
+von dem Mehrbetrag bis zu 84000000S ...................... 2%
+und von dem darüber hinausgehenden Betrag ................... 1%,
+mindestens jedoch 28000S.
+(2) Bemessungsgrundlage nach Abs.1 ist der bei der Verwertung erzielte Bruttoerlös, um dessen Einbringlichmachung sich der Masseverwalter verdient gemacht hat, einschließlich der bei Verwertung von Sondermassen der Konkursmasse zufließenden Beträge und unter Abzug der Beträge, die aus der Masse an den Masseverwalter oder an Dritte (§81 Abs.4) geleistet wurden.
+(3) Für die Fortführung des Unternehmens gebührt dem Masseverwalter ab Vorlage des Kostenvoranschlags eine besondere Entlohnung, die den vom Masseverwalter nach §125a angesprochenen Betrag nicht um mehr als 15% überschreiten darf.
+(4) Der Masseverwalter kann den Ersatz von Auslagen, die ihm dadurch erwachsen sind, daß er Dritte (§81 Abs.4) heranzieht, nur verlangen, wenn das Gericht zugestimmt hat.
+
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR12040945","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+
+**Entlohnung bei Zwangsausgleich**
+§ 82a. (1) Bei Annahme eines Zwangsausgleichs beträgt die Entlohnung des Masseverwalters in der Regel
+von den ersten 700 000 S des zur Befriedigung der Konkursgläubiger erforderlichen Betrags... 4%,
+von dem Mehrbetrag bis zu 7 000 000 S ...................................................................................... 3%,
+von dem Mehrbetrag bis zu 21 000 000 S .................................................................................... 2%
+und von dem darüber hinausgehenden Betrag .............................................................................. 1%,
+mindestens jedoch 28 000 S.
+(2) Wurden auch Erlöse im Sinn des § 82 erzielt, so gebührt dem Masseverwalter auch eine Entlohnung nach § 82. Die Mindestentlohnung nach § 82 Abs. 1 steht ihm jedoch nicht zu.
+
+## § 82b
+<!-- {"label":"§ 82b","id":"NOR12040946","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+
+**Erhöhung der Entlohnung**
+§82b. Die Regelentlohnung nach §§82 und 82a erhöht sich, soweit dies unter Berücksichtigung außergewöhnlicher Umstände geboten ist, und zwar insbesondere im Hinblick auf
+- 1. die Größe und Schwierigkeit des Verfahrens,
+- 2. den mit der Bearbeitung der Arbeitsverhältnisse verbundenen besonderen Aufwand,
+- 3. den mit der Prüfung der Aus- und Absonderungsrechte verbundenen besonderen Aufwand oder
+- 4. den für die Konkursgläubiger erzielten besonderen Erfolg.
+
+## § 82c
+<!-- {"label":"§ 82c","id":"NOR12040947","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+
+**Verminderung der Entlohnung**
+§82c. Die Regelentlohnung nach §§82 und 82a vermindert sich, soweit dies unter Berücksichtigung außergewöhnlicher Umstände geboten ist, und zwar insbesondere im Hinblick auf
+- 1. die Einfachheit des Verfahrens,
+- 2. die geringe Anzahl der Arbeitnehmer,
+- 3. die Tatsache, daß der Masseverwalter auf bestehende Strukturen des gemeinschuldnerischen Unternehmens zurückgreifen konnte oder
+- 4. die Tatsache, daß der erzielte Erfolg nicht auf die Tätigkeit des Masseverwalters zurückzuführen war, sondern auf Leistungen des Gemeinschuldners oder Dritter.
+
+## § 82d
+<!-- {"label":"§ 82d","id":"NOR12040948","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+
+Entlohnung bei Verwertung einer Sondermasse
+§82d. Für die besondere Verwaltung, Verwertung und Verteilung
+einer Sondermasse gebührt dem Masseverwalter eine besondere
+Entlohnung. Sie beträgt in der Regel
+1. bei gerichtlicher Veräußerung von den ersten
+3 500000S des bei der Verwertung der Sondermasse
+erzielten, nicht in die gemeinschaftliche Konkursmasse
+fließenden Erlöses ................................... 3%,
+von dem Mehrbetrag bis zu 14000000S ............... 2%
+und von dem darüber hinausgehenden Betrag ............ 1%;
+2. bei anderer Verwertungsart von den ersten 3 500000 S
+des bei der Verwertung der Sondermasse erzielten,
+nicht in die gemeinschaftliche Konkursmasse fließenden
+Erlöses .............................................. 4%,
+von dem Mehrbetrag bis zu 14000000S ............... 2,75%
+und von dem darüber hinausgehenden Betrag ............ 1,5%.
+§§82b und 82c gelten sinngemäß.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12023325","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -896,6 +962,18 @@ Besondere Verwalter.
 §87. (1) Das Konkursgericht kann den Masseverwalter aus wichtigen Gründen von Amts wegen oder auf Antrag entheben.
 (2) Ein Enthebungsantrag kann jederzeit von jedem Mitglied des Gläubigerausschusses gestellt werden. Die erste und jede spätere zur Verhandlung dieses Gegenstands einberufene Gläubigerversammlung (§91 Abs.1) können die Enthebung beantragen. Der Enthebungsantrag ist zu begründen.
 (3) Vor der Entscheidung hat das Gericht die Mitglieder des Gläubigerausschusses, und, wenn tunlich, den Masseverwalter zu vernehmen.
+
+## § 87a
+<!-- {"label":"§ 87a","id":"NOR12040949","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+
+**Belohnung der bevorrechteten Gläubigerschutzverbände**
+§87a. (1) Die bevorrechteten Gläubigerschutzverbände haben für ihre Tätigkeit zur Unterstützung des Gerichts sowie für die Vorbereitung eines Zwangsausgleichs bzw. für die Ermittlung und Sicherung des Vermögens zum Vorteil aller Gläubiger einen Anspruch auf Belohnung zuzüglich Umsatzsteuer. Diese beträgt für alle am Verfahren teilnehmenden bevorrechteten Gläubigerschutzverbände gemeinsam in der Regel
+- 1. 10% der dem Masseverwalter nach §§82 bis 82c zugesprochenen Nettoentlohnung, wenn es zu einer Verteilung an die Konkursgläubiger kommt, und
+- 2. 15% der dem Masseverwalter nach §§82 bis 82c zugesprochenen Nettoentlohnung bei Annahme eines Zwangsausgleichs.
+(2) Die Belohnung ist unter den bevorrechteten Gläubigerschutzverbänden in der Regel wie folgt aufzuteilen:
+- 1. 30% der Belohnung sind gleichteilig aufzuteilen;
+- 2. 70% der Belohnung sind nach Anzahl der vom jeweiligen bevorrechteten Gläubigerschutzverband vertretenen Gläubiger unter denjenigen bevorrechteten Gläubigerschutzverbänden aufzuteilen, die nicht überwiegend Gläubiger vertreten, deren Forderungen kraft Gesetzes großteils auf eine Garantieeinrichtung übergegangen sind.
+(3) Von der Regelbelohnung kann das Gericht unter sinngemäßer Anwendung der §§82b und 82c abweichen.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12023330","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1165,10 +1243,10 @@ Die Bestimmungen der §§110 und 112 gelten auch für die Fortsetzung und Entsch
 (4) Können ein Unternehmen oder einzelne Unternehmensbereiche nicht fortgeführt werden, so hat der Gläubigerausschuß auf Vorschlag des Masseverwalters und mit Genehmigung des Gerichts die für die Beteiligten günstigste Art der Verwertung des Unternehmens oder einzelner Unternehmensbereiche zu bestimmen; hiebei ist stets zu prüfen, ob statt der Abwicklung des Vermögens eine andere Art der Verwertung, insbesondere die Gesamtveräußerung des Unternehmens oder einzelner Unternehmensbereiche, vorteilhafter ist.
 
 ## § 114b
-<!-- {"label":"§ 114b","id":"NOR12039506","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 114b","id":"NOR12040951","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 **Inhalt der Berichtstagsatzung**
-§114b. (1) Der Masseverwalter hat in der Berichtstagsatzung zu berichten, ob die Voraussetzungen für eine sofortige Schließung des gesamten Unternehmens oder einzelner Unternehmensbereiche, eine auf bestimmte Zeit befristete Fortführung oder eine Fortführung auf einstweilen unbestimmte Zeit gegeben sind sowie ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird.
+§114b. (1) Der Masseverwalter hat in der Berichtstagsatzung zu berichten, ob die Voraussetzungen für eine sofortige Schließung des gesamten Unternehmens oder einzelner Unternehmensbereiche, eine auf bestimmte Zeit befristete Fortführung oder eine Fortführung auf einstweilen unbestimmte Zeit gegeben sind sowie ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird. In der Begründung seines Berichts hat der Masseverwalter in einer der Größe und Bedeutung des Falles angemessenen Weise auf die Markt-, Unternehmens- und Finanzlage einzugehen.
 (2) Sind die Voraussetzungen für eine Fortführung auf einstweilen unbestimmte Zeit gegeben und entspricht ein Zwangsausgleich, dessen Erfüllung voraussichtlich möglich ist, dem gemeinsamen Interesse der Konkursgläubiger, so hat das Konkursgericht nach Anhörung der Konkursgläubiger mit Beschluß die Fortführung auszusprechen und dem Gemeinschuldner auf dessen Antrag eine Frist zum Zwangsausgleichsantrag einzuräumen. Der Beschluß ist auch dem Bundesamt für Soziales und Behindertenwesen zuzustellen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig. Die Frist darf 14 Tage nicht übersteigen. Währenddessen darf das Unternehmen nicht verwertet werden.
 
 ## § 114c
@@ -1218,7 +1296,7 @@ Dringliche Fälle.
 (2) In dringenden Fällen kann auf Antrag des Masseverwalters die Vornahme der in den §§116 und 117 bezeichneten Rechtshandlungen und Geschäfte vom Konkursgerichte bewilligt werden.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12039510","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 119","id":"NOR12040953","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 Gerichtliche Veräußerung.
 §119.
@@ -1228,10 +1306,11 @@ Gerichtliche Veräußerung.
 - 2. die Rechtsfolgen einer Versäumung der in den §§145, Absatz 1, und 188, Absatz 2, E. O. bezeichneten Fristen im Versteigerungsverfahren treten nicht ein;
 - 3. die Vorschriften der §§151, Absatz 3, 200, Z3, und 282 E. O., wonach vor Ablauf eines halben Jahres beziehungsweise von drei Monaten vom Versteigerungstermine oder seit der Einstellung eine neue Versteigerung nicht beantragt werden kann, finden keine Anwendung;
 - 4. die Einhaltung der in den §§140, Absatz 1, und 169, Absatz 2, E. O. bestimmten Zwischenfristen für die Vornahme der Schätzung und der Versteigerung ist nicht erforderlich;
-- 5. die Vorschriften des §142, Absatz 1, E. O. über das Unterbleiben einer Schätzung finden Anwendung, wenn eine Schätzung im Laufe des Verfahrens vorgenommen wurde.
+- 5. die Vorschriften des §142, Absatz 1, E. O. über das Unterbleiben einer Schätzung finden Anwendung, wenn eine Schätzung im Laufe des Verfahrens vorgenommen wurde;
+- 6. der Kostenersatz des Masseverwalters für die Veräußerung einer Sondermasse richtet sich nach §82d.
 (3) Die Veräußerung und die Verteilung des Erlöses unter die Absonderungsgläubiger ist durch das Exekutionsgericht vorzunehmen.
 (4) Der Masseverwalter kann in jedes gegen den Gemeinschuldner im Zuge befindliche Zwangsvollstreckungsverfahren als betreibender Gläubiger eintreten.
-(5) Bei natürlichen Personen kann der Gläubigerausschuß mit Genehmigung des Konkursgerichts beschließen, daß von der Veräußerung von Forderungen, deren Eintreibung keinen ausreichenden Erfolg verspricht, und von der Veräußerung von Sachen unbedeutenden Wertes abzusehen sei und daß diese Forderungen und Sachen dem Gemeinschuldner zur freien Verfügung überlassen werden.
+(5) Der Gläubigerausschuß kann mit Genehmigung des Konkursgerichts beschließen, daß von der Veräußerung von Forderungen, deren Eintreibung keinen ausreichenden Erfolg verspricht, und von der Veräußerung von Sachen unbedeutenden Wertes abzusehen sei und daß diese Forderungen und Sachen dem Gemeinschuldner zur freien Verfügung überlassen werden.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR12023362","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1279,16 +1358,23 @@ Ist der Masseverwalter zugleich als Zwangsverwalter bestellt, so hat er über di
 (3) Bei Verweigerung oder Verzögerung der Leistung können die Massegläubiger sich an das Konkursgericht um Abhilfe wenden oder ihre Ansprüche mit Klage gegen den Masseverwalter geltend machen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12039512","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 125","id":"NOR12040954","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 Insbesondere:
 a) Ansprüche des Masseverwalters.
 §125.
-(1) Der Masseverwalter hat bei Beendigung seiner Tätigkeit seine Ansprüche auf Ersatz der baren Auslagen sowie auf Belohnung für seine Mühewaltung beim Konkursgericht anzumelden. Das Konkursgericht kann dem Masseverwalter jederzeit auftragen, seine Ansprüche bekanntzugeben.
-(2) Über die Ansprüche des Masseverwalters hat das Konkursgericht nach Einvernehmung des Gläubigerausschusses zu entscheiden; die Entscheidung ist dem Masseverwalter, dem Gemeinschuldner und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung durch Rekurs anfechten; das Gericht zweiter Instanz entscheidet endgültig.
+(1) Der Masseverwalter hat bei Beendigung seiner Tätigkeit seine Ansprüche auf Entlohnung sowie auf Ersatz der Barauslagen beim Konkursgericht geltend zu machen. Dabei hat er die für die Bemessung der Entlohnung maßgebenden Umstände, insbesondere die Bemessungsgrundlage für die Entlohnung und die Verdienstlichkeit seiner Tätigkeit, nachvollziehbar darzustellen. Das Konkursgericht kann dem Masseverwalter jederzeit auftragen, seine Ansprüche bekanntzugeben.
+(2) Über die Ansprüche des Masseverwalters hat das Konkursgericht nach Einvernehmung des Gläubigerausschusses und des Gemeinschuldners zu entscheiden. Es hat die Entlohnung entsprechend den Bestimmungen der §§82, 82a, 82b und 82c mit einem Pauschalbetrag festzusetzen. Die Entscheidung ist dem Masseverwalter, dem Gemeinschuldner und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung mit Rekurs anfechten. Das Gericht zweiter Instanz entscheidet endgültig.
 (3) Auf die Ansprüche des Masseverwalters können vom Konkursgericht nach Einvernehmung des Gläubigerausschusses Vorschüsse bewilligt werden.
 (4) Kosten des Masseverwalters, die er anläßlich der gerichtlichen Veräußerung von Sachen und der Verteilung des Erlöses beim Exekutionsgerichte zu beanspruchen hat, sind von diesem festzusetzen.
-(5) Vereinbarungen des Masseverwalters mit dem Gemeinschuldner oder den Gläubigern über die Höhe des Barauslagenersatzes sowie über die Belohnung für seine Mühewaltung sind ungültig.
+(5) Vereinbarungen des Masseverwalters mit dem Gemeinschuldner oder den Gläubigern über die Höhe der Entlohnung und des Barauslagenersatzes sind ungültig.
+
+## § 125a
+<!-- {"label":"§ 125a","id":"NOR12040955","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+
+**Voraussichtliche Entlohnung bei Unternehmensfortführung**
+§125a. (1) Will der Masseverwalter für die Fortführung des Unternehmens eine zusätzliche Entlohnung beanspruchen, so hat er spätestens in der Berichtstagsatzung einen Kostenvoranschlag vorzulegen, in dem er die erforderlichen Tätigkeiten und die voraussichtliche Entlohnung je Monat darzulegen hat. Werden zusätzliche Tätigkeiten erforderlich und will der Masseverwalter eine gegenüber dem früheren Kostenvoranschlag um mehr als 15% höhere Entlohnung beanspruchen, so hat er einen weiteren Kostenvoranschlag vorzulegen. §125 Abs.1 Satz 2, Abs.2 und Abs.5 ist sinngemäß anzuwenden.
+(2) Der Gläubigerausschuß ist zum Kostenvoranschlag einzuvernehmen, wenn dieser nicht in der Berichtstagsatzung erörtert wird.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12023368","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1297,11 +1383,11 @@ a) Ansprüche des Masseverwalters.
 §126. Über die Höhe des von den Mitgliedern des Gläubigerausschusses beanspruchten Barauslagenersatzes oder einer besonderen Vergütung (§89 Abs.5) hat das Konkursgericht nach Vernehmung des Masseverwalters zu entscheiden. §125 Abs.2 und 5 ist sinngemäß anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR12039679","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 127","id":"NOR12040956","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 c) Ansprüche der bevorrechteten
 Gläubigerschutzverbände
-§127. (1) Über die Ansprüche der bevorrechteten Gläubigerschutzverbände hat das Konkursgericht nach Vernehmung des Masseverwalters und des Gläubigerausschusses zu entscheiden. §125 Abs.5 ist sinngemäß anzuwenden.
+§127. (1) Über die Ansprüche der bevorrechteten Gläubigerschutzverbände hat das Konkursgericht nach Vernehmung des Masseverwalters und des Gläubigerausschusses zu entscheiden. §125 Abs.1, Abs.2 und Abs.5 ist sinngemäß anzuwenden.
 (2) Die Entscheidung ist dem Gläubigerschutzverband, dem Gemeinschuldner, dem Masseverwalter und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung durch Rekurs anfechten; das Gericht zweiter Instanz entscheidet endgültig.
 
 ## § 128
@@ -1509,11 +1595,11 @@ Die nahen Angehörigen des Gemeinschuldners (§32) sowie Rechtsnachfolger, die d
 (2) Die neuerliche Tagsatzung ist vom Konkursgericht sofort festzusetzen, mündlich bekanntzugeben und öffentlich bekanntzumachen. Wird in der neuerlichen Tagsatzung über einen geänderten oder neuen Vorschlag abgestimmt, so ist bei der öffentlichen Bekanntmachung darauf hinzuweisen und dessen wesentlicher Inhalt anzugeben.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12023392","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 149","id":"NOR12040958","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
-Rechte der Aussonderungsberechtigten und Absonderungsgläubiger.
-§149.
-(1) Die Ansprüche der Aussonderungsberechtigten und der Absonderungsgläubiger werden durch den Ausgleich nicht berührt.
+**Rechte der Aussonderungsberechtigten und Absonderungsgläubiger.**
+**§149.**
+(1) Die Ansprüche der Aussonderungsberechtigten und der Absonderungsgläubiger werden durch den Ausgleich nicht berührt. Gläubiger, deren Forderungen durch Absonderungsrechte zum Teil gedeckt sind, nehmen mit dem Ausfall am Zwangsausgleichsverfahren teil; solange dieser jedoch nicht endgültig feststeht, sind sie bei der Zwangsausgleichserfüllung mit dem mutmaßlichen Ausfall zu berücksichtigen. §66 AO gilt sinngemäß.
 (2) Für die Ansprüche des Masseverwalters gilt §125.
 
 ## § 150
@@ -1611,11 +1697,11 @@ Gegen die Bestätigung des Ausgleiches kann von jedem Beteiligten, der dem Ausgl
 (5) Der Sachwalter darf die Geschäftsräume des Schuldners betreten und dort Nachforschungen anstellen. Der Schuldner hat dem Sachwalter Einsicht in seine Bücher und Schriften zu gestatten; er und seine Bediensteten und Beauftragten haben dem Sachwalter alle erforderlichen Auskünfte zu geben.
 
 ## § 157b
-<!-- {"label":"§ 157b","id":"NOR12023403","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 157b","id":"NOR12040960","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 §157b. (1) Im Verhältnis zu Dritten ist der Sachwalter zu allen Rechtsgeschäften und Rechtshandlungen befugt, welche die Erfüllung der mit seinen Aufgaben verbundenen Obliegenheiten mit sich bringt, soweit nicht das Konkursgericht im einzelnen Fall eine Beschränkung der Befugnisse verfügt und dem Dritten bekanntgegeben hat.
 (2) Der Sachwalter hat die durch den Gegenstand seiner Geschäftsführung gebotene Sorgfalt (§1299 ABGB) anzuwenden; §81 Abs.2 und 3 gilt entsprechend.
-(3) Der Sachwalter hat Anspruch auf Ersatz seiner Barauslagen sowie auf Entlohnung für seine Mühewaltung; dabei ist nebst der angewendeten Mühe insbesondere zu berücksichtigen, ob der Ausgleich erfüllt worden ist; §125 Abs.1, 2 und 5 ist entsprechend anzuwenden.
+(3) Der Sachwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Obliegt es dem Sachwalter nicht, Vermögen des Schuldners zu verwerten, so beträgt die Entlohnung in der Regel 10% der dem Masseverwalter zugesprochenen Entlohnung; sonst ist die Entlohnung in sinngemäßer Anwendung des §82 Abs.1 zu bemessen. §§82b, 82c sowie 125 Abs.1, 2, 3 und 5 sind entsprechend anzuwenden, wobei insbesondere auch zu berücksichtigen ist, ob der Ausgleich erfüllt worden ist.
 
 ## § 157c
 <!-- {"label":"§ 157c","id":"NOR12023404","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1742,12 +1828,12 @@ Ausgleich im Konkurs eines persönlich haftenden Gesellschafters.
 (2) Ist gleichzeitig mit dem Konkurs über das Gesellschaftsvermögen ein Konkurs oder ein Ausgleichsverfahren über das Privatvermögen eines persönlich haftenden Gesellschafters anhängig, so werden durch den Ausgleich des Gesellschafters die Forderungen der Gesellschaftsgläubiger so weit getroffen, als sie in diesem Konkurs nach §57 oder in diesem Ausgleichsverfahren nach §27 AO überhaupt zu berücksichtigen sind.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12039523","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 166","id":"NOR12040961","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 **Neunter Abschnitt.**
-Anderweitige Aufhebung des Konkurses.
+**Anderweitige Aufhebung des Konkurses.**
 **Aufhebung des Konkurses mangels Vermögens**
-§166. Kommt im Laufe des Konkursverfahrens, jedoch vor vollständiger Verwertung der Konkursmasse hervor, daß das Vermögen zur Deckung der Kosten des Konkursverfahrens nicht hinreicht, so ist der Konkurs aufzuheben. Die Aufhebung unterbleibt, wenn ein angemessener Kostenvorschuß geleistet wird.
+§166. Kommt im Laufe des Konkursverfahrens hervor, daß das Vermögen zur Deckung der Kosten des Konkursverfahrens nicht hinreicht, so ist der Konkurs aufzuheben. Die Aufhebung unterbleibt, wenn ein angemessener Kostenvorschuß geleistet wird.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12023419","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1777,14 +1863,12 @@ Geringfügigkeit der Konkurse.
 (4) Rechtsmittel gegen die Entscheidung des Konkursgerichtes über die Art des Verfahrens sind unzulässig.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR12039525","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 170","id":"NOR12040963","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
-**Abweichungen vom ordentlichen**
-**Verfahren**
+**Abweichungen vom ordentlichen Verfahren**
 §170. Vom ordentlichen Verfahren kann in folgenden Punkten abgewichen werden:
 - 1. §92 Abs.1 ist nicht anzuwenden;
-- 2. das Inventar ist durch einen nichtrichterlichen Beamten des Gerichtes aufzunehmen;
-- 3. bei der allgemeinen Prüfungstagsatzung kann gleichzeitig über alle der Beschlußfassung der Gläubigerversammlung unterliegenden Fragen und, soweit dies zweckmäßig ist, auch über die Verteilung der Konkursmasse verhandelt werden.
+- 2. bei der allgemeinen Prüfungstagsatzung kann gleichzeitig über alle der Beschlußfassung der Gläubigerversammlung unterliegenden Fragen und, soweit dies zweckmäßig ist, auch über die Verteilung der Konkursmasse verhandelt werden.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR12023423","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1972,10 +2056,18 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Die nach diesem Gesetz dem Masseverwalter zugewiesenen Obliegenheiten sind, soweit ein Masseverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Konkursgericht eine unbewegliche Sache der Konkursmasse selbst veräußern oder das hiefür zuständige Exekutionsgericht um die gerichtliche Veräußerung ersuchen.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR12037272","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 191","id":"NOR12040965","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+
+**Entlohnung des Masseverwalters und der bevorrechteten**
+**Gläubigerschutzverbände**
+§191. (1) Die Entlohnung des Masseverwalters beträgt mindestens 10 500S.
+(2) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt §87a Abs.1 Satz 1.
+
+## § 191a
+<!-- {"label":"§ 191a","id":"NOR12040964","since":"1999-05-01"} -->
 
 **Öffentliche Bekanntmachungen durch Zeitungen**
-§191. Die öffentlichen Bekanntmachungen durch Zeitungen sind im Schuldenregulierungsverfahren ausschließlich im „Amtsblatt zur Wiener Zeitung” vorzunehmen.
+§191a. Die öffentlichen Bekanntmachungen durch Zeitungen sind im Schuldenregulierungsverfahren ausschließlich im „Amtsblatt zur Wiener Zeitung” vorzunehmen.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12037273","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
@@ -2235,17 +2327,13 @@ nicht berührt.
 (2) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.753/1996 tritt mit 1.Jänner 1997 in Kraft.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12160292","since":"1993-12-31"} -->
+<!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
 
 **Artikel IV**
-**Inkrafttreten Schluß- und Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 974/1993, zu den §§ 5, 12a, 43, 141, 154, 156, 181 bis 218, RGBl. Nr. 337/1914)**
-(1) Art. I und III dieses Bundesgesetzes treten mit 1. Jänner 1995, Art. II tritt mit 1. Jänner 1994 in Kraft.
-(2) Art. I und III sind auf Verfahren anzuwenden, die nach dem 31. Dezember 1994 eingeleitet werden.
-(3) Ist am 1. Jänner 1995 ein Konkursverfahren bereits anhängig, so gilt folgendes:
-- 1. Ab diesem Zeitpunkt können Anträge auf Annahme eines Zahlungsplans und auf Einleitung eines Abschöpfungsverfahrens gestellt werden. §§ 199 bis 216 KO sind anzuwenden.
-- 2. Stellt der Gemeinschuldner ab 1. Jänner 1995 den Antrag auf Abschließung eines Zwangsausgleichs, so sind §§ 141, 154 und 156 KO in der Fassung des Art. I anzuwenden.
-(4) Ein Konkursantrag einer natürlichen Person ist nicht deshalb unzulässig, weil vor dem Inkrafttreten dieses Bundesgesetzes ein Konkurs aufgehoben oder ein Konkursantrag mangels eines zur Deckung der Kosten des Konkursverfahrens hinreichenden Vermögens abgewiesen wurde. § 142 Z 1 KO ist nicht anzuwenden.
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 73/1999, zu den §§ 46, 75, 76, 77a, 82 bis 82d, 87a, 114a, 114b, 119, 125, 125a, 127, 139, 149, 152, 157b, 166, 168, 170, 191 und 191a, RGBl. Nr. 337/1914)**
+(1) Art. I und II dieses Bundesgesetzes treten, soweit der folgende Absatz nichts anderes bestimmt, mit 1. Mai 1999 in Kraft. Sie sind auf Verfahren (Konkurs, Anschlußkonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. April 1999 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+(2) Art. I Z 2 (§ 75 Abs. 1 KO), Z 3 (§ 76 KO), Z 7 (§ 114a Abs. 3 KO), Z 8 lit. b (§ 114b Abs. 2 KO), Z 13 (§ 139 Abs. 2 KO), Z 15 (§ 152 Abs. 2 KO), Z 18 (§ 168 KO), Art. II Z 1 (§ 2 Abs. 2 AO), Z 2 (§ 5 Abs. 1 AO), Z 3 (§ 20c Abs. 3 AO), Z 7 (§ 49 Abs. 2 AO) treten mit 1. Jänner 2000 in Kraft. Soweit die geänderten Bestimmungen Zustellungen an die Finanzprokuratur vorsehen und diese in Schuldenregulierungsverfahren vorzunehmen sind, tritt der Entfall dieser Zustellungen bereits mit 1. Mai 1999 in Kraft.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160295","since":"1994-03-05"} -->
