@@ -13,7 +13,7 @@ language_status: "official"
 # Auslandszulagen- und -hilfeleistungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40031469","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40048744","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **1. TEIL**
 AUSLANDSZULAGEN
@@ -23,7 +23,8 @@ AUSLANDSZULAGEN
 § 1. (1) Bediensteten des Bundes gebührt eine Auslandszulage für die Dauer
 - 1. ihrer Entsendung zu einem Einsatz gemäß § 1 Z 1 lit. a bis c des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997,
 - 2. der inländischen Vor- und Nachbereitung ihrer Entsendung zu einem Einsatz nach Z 1,
-- 3. ihrer Entsendung zu Übungen und Ausbildungsmaßnahmen gemäß § 1 Z 1 lit. d KSE-BVG,
+  - 3. a) der sonstigen Vor- und Nachbereitung ihrer Entsendung in unmittelbarem zeitlichen und sachlichen Zusammenhang zu einem Einsatz nach Z 1 oder
+  - b) ihrer Entsendung zu Übungen und Ausbildungsmaßnahmen gemäß § 1 Z 1 lit. d KSE-BVG,
 - 4. ihrer Entsendung zu Übungen und Ausbildungsmaßnahmen gemäß § 1 Z 2 KSE-BVG.
 (2) Auf Bedienstete, denen eine Auslandszulage auf Grund des Abs. 1 Z 1 bis 3 gebührt, sind während der Dauer dieses Anspruches
 - 1. die §§ 16 bis 18, 19a bis 20b, 20d, 21, 82 bis 83, 144 und 145 des Gehaltsgesetzes 1956, BGBl. Nr. 54 (bei Vertragsbediensteten in Verbindung mit den §§ 22 Abs. 1 und 22a des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86),
@@ -35,7 +36,7 @@ nicht anzuwenden.
 (5) Erhält der Bedienstete für die Tätigkeit selbst, zu der er entsandt worden ist, oder im Zusammenhang mit ihr Zuwendungen von dritter Seite, so hat er diese Zuwendungen dem Bund abzuführen.
 (6) Abs. 5 ist nicht anzuwenden, wenn
 - 1. die Zuwendung lediglich zur Bestreitung der notwendigen Unterkunft und Verpflegung dient oder
-- 2. der Bedienstete auf alle nach dem 1. Abschnitt dieses Bundesgesetzes gebührenden Leistungen schriftlich verzichtet, wobei ein teilweiser Verzicht unzulässig ist. Ein Verzicht ist rechtsunwirksam, wenn ihm eine Bedingung beigefügt ist.
+- 2. der Bedienstete auf alle nach dem 1. Abschnitt des 1. Teiles dieses Bundesgesetzes gebührenden Leistungen schriftlich verzichtet, wobei ein teilweiser Verzicht unzulässig ist. Ein Verzicht ist rechtsunwirksam, wenn ihm eine Bedingung beigefügt ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12017510","since":"1999-04-01"} -->
