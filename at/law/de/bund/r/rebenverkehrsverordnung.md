@@ -46,16 +46,17 @@ Etikett
 (2) Zehn Packungen oder Bündel von Veredlungen und fünf Packungen oder Bündel von Wurzelreben gleicher Eigenschaften können mit jeweils nur einem Etikett gekennzeichnet werden. In diesem Fall sind diese Packungen oder Bündel so miteinander verbunden, daß bei einer Trennung die Bindung verletzt wird und nicht wiederverwendet werden kann. Die Befestigung des Etiketts wird durch diese Verbindung gesichert. Eine Wiederverschließung ist nicht zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12139829","since":"1996-09-06"} -->
+<!-- {"label":"§ 6","id":"NOR12141574","since":"1997-01-01","amended_by":"BGBl. II Nr. 29/1997"} -->
 
 Gebühren
 § 6. (1) Für Untersuchungen ist eine Grundgebühr von 64 Punkten und eine Gebühr für den Zeitaufwand von 16 Punkten für jede angefangene halbe Stunde zu entrichten.
 (2) Für Untersuchungen anläßlich der Ausfuhr in Drittländer, bei denen die Sendung dem Kontrollorgan vorgeführt wird, ist eine Grundgebühr von 8 Punkten und eine Gebühr für den Zeitaufwand von 16 Punkten je angefangene halbe Stunde zu entrichten.
 (3) Wird eine Untersuchung gemäß Abs. 2 auf Verlangen des Antragstellers außerhalb der Dienstzeit durchgeführt, so erhöht sich die Gebühr um ein Pauschale von 16 Punkten.
-(4) Ein Punkt der in den Absätzen 1 bis 3 festgesetzten Gebühren entspricht einem Betrag von 13,34 S.
+(4) Ein Punkt der in den Absätzen 1 bis 3 festgesetzten Gebühren entspricht einem Betrag von 13,60 S.
 (5) Reisekosten, die im Zusammenhang mit Untersuchungen anfallen, sind - sofern es sich um Bundesbedienstete handelt - nach der Reisegebührenvorschrift des Bundes, in den übrigen Fällen unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes zu ersetzen.
 (6) Gebühren für sonstige Untersuchungen sind im Einzelfall nach den erbrachten Aufwendungen (Personal- und Sachaufwand) zu verrechnen.
 (7) Bei der Verrechnung der Gebühren ist die Endsumme auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 49 Groschen abgerundet, Beträge ab 50 Groschen aufgerundet.
+(8) Soweit Tätigkeiten im Rahmen der mittelbaren Bundesverwaltung durchgeführt werden, verbleibt ein Gebührenanteil von achtzig Prozent bei der Behörde, welche diese Tätigkeiten durchgeführt hat; der verbleibende Anteil von zwanzig Prozent ist eine Einnahme des Bundes.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12140353","since":"1996-12-13","amended_by":"BGBl. Nr. 706/1996"} -->
