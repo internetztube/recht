@@ -99,7 +99,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (7) Eigentumsübertragungen und sonstige Änderungen, die auf Grund des vorliegenden Bundesgesetzes erfolgen, lösen die Rechtsfolgen des § 12a Abs. 3 MRG keinesfalls aus.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12157648","since":"1997-08-15","amended_by":"BGBl. I Nr. 97/1997"} -->
+<!-- {"label":"§ 11","id":"NOR12157577","since":"1997-12-30","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 **Post und Telekombeteiligungsverwaltungsgesellschaft**
 § 11. (1) Mit Inkrafttreten dieses Bundesgesetzes wird die „Post und Telekombeteiligungsverwaltungsgesellschaft“ als Gesellschaft mit beschränkter Haftung errichtet. Die Anteilsrechte der Post und Telekombeteiligungsverwaltungsgesellschaft werden vom Bundesminister für Finanzen verwaltet. Die Gesellschaft führt die Firma „Post und Telekombeteiligungsverwaltungsgesellschaft“. Die Bezeichnung kann als „PTBG“ abgekürzt werden.
@@ -107,7 +107,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (3) Unternehmensgegenstand der Post und Telekombeteiligungsverwaltungsgesellschaft ist das Ausüben der Aktionärsrechte bei der Post und Telekom Austria Aktiengesellschaft und die Verwaltung der Schulden, die auf sie übergehen. Unternehmensgegenstand ist ferner der Erwerb und die Veräußerung der Anteilsrechte des Bundes an der Bank Austria Aktiengesellschaft im Sinne des Bundesgesetzes, BGBl. Nr. 163/1991, nach Maßgabe des von der Generalversammlung beschlossenen Privatisierungskonzeptes. Die Post und Telekombeteiligungsverwaltungsgesellschaft kann alle Maßnahmen setzen, die im Hinblick auf den ihr übertragenen Unternehmensgegenstand notwendig oder zweckmäßig sind.
 (4) Die Organe der Post und Telekombeteiligungsverwaltungsgesellschaft sind der Vorstand, der Aufsichtsrat und die Generalversammlung.
 (5) Der Vorstand der Gesellschaft besteht aus zwei Mitgliedern, die vom Bundesminister für Finanzen auf höchstens sechs Jahre bestellt werden. Ihre Funktionen sind öffentlich auszuschreiben; hierbei finden die Bestimmungen des Bundesgesetzes vom 8. Oktober 1982 über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521, Anwendung.
-(6) Der Aufsichtsrat besteht aus sechs Mitgliedern, sofern die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, sonst aus vier Mitgliedern. Der Bundesminister für Finanzen bestellt vier Mitglieder. Sofern die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, entsendet zwei Mitglieder die betriebliche Arbeitnehmervertretung aus ihrem Kreis. Die Bestellung der Aufsichtsratsmitglieder erfolgt auf sechs Jahre.
+(6) Der Aufsichtsrat besteht aus neun Mitgliedern, wenn die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, sonst aus sechs Mitgliedern. Der Bundesminister für Finanzen bestellt sechs Mitglieder. Beschäftigt die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer, entsendet die betriebliche Arbeitnehmervertretung aus ihrem Kreis drei Mitglieder. Die Aufsichtsratsmitglieder sind auf sechs Jahre zu bestellen.
 (7) Wird ein Vorstandsmitglied der Gesellschaft in Aufsichtsräte von mehreren Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung, an denen die Gesellschaft direkt oder indirekt eine Beteiligung hält, gewählt, so werden diese Sitze nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze inne hat.
 
 ## § 11a
