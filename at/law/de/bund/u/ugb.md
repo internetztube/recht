@@ -1020,6 +1020,11 @@ Handelsgeschäfte.
 § 480. (1) Als Heimatshafen des Schiffes gilt der Hafen, von welchem aus die Seefahrt mit dem Schiffe betrieben wird.
 (2) Die Vorschriften dieses Gesetzbuchs, welche sich auf den Aufenthalt des Schiffes im Heimatshafen beziehen, können durch die Landesgesetze auf alle oder einige Häfen des Reviers des Heimatshafens ausgedehnt werden.
 
+## § 481
+<!-- {"label":"§ 481","id":"NOR12022012","since":"1939-03-01","amended_by":"dRGBl. I S 218/1902"} -->
+
+§ 481. Zur Schiffsbesatzung werden gerechnet der Schiffer, die Schiffsoffiziere, die Schiffsmannschaft sowie alle übrigen auf dem Schiffe angestellten Personen.
+
 ## § 482
 <!-- {"label":"§ 482","id":"NOR12022013","since":"1939-03-01"} -->
 
@@ -1271,6 +1276,23 @@ am ersten geeigneten Orte, wenn die Reise endet, ohne daß der Bestimmungshafen 
 
 § 546. Erfolgt die Entlassung, weil der Schiffer untüchtig befunden ist oder weil er seiner Pflicht nicht genügt, so erhält er nur dasjenige, was er von der Heuer einschließlich aller sonst bedungenen Vorteile bis dahin verdient hat.
 
+## § 547
+<!-- {"label":"§ 547","id":"NOR12022078","since":"1939-03-01","amended_by":"dRGBl. I S 218/1902"} -->
+
+§ 547. (1) Wird ein Schiffer, der für eine bestimmte Reise angestellt ist, entlassen, weil die Reise wegen Krieg, Embargo oder Blockade, wegen eines Einfuhr- oder Ausfuhrverbots oder wegen eines anderen Schiff oder Ladung betreffenden Zufalls nicht angetreten oder fortgesetzt werden kann, so erhält er gleichfalls nur dasjenige, was er von der Heuer, einschließlich aller sonst bedungenen Vorteile, bis dahin verdient hat. Dasselbe gilt, wenn ein auf unbestimmte Zeit angestellter Schiffer aus einem der angeführten Gründe entlassen wird, nachdem er die Ausführung einer bestimmten Reise übernommen hat.
+(2) Erfolgt in diesen Fällen die Entlassung während der Reise, so kann der Schiffer außerdem nach seiner Wahl entweder freie Rückbeförderung nach dem Hafen, wo er geheuert worden ist, oder eine entsprechende Vergütung beanspruchen. Darüber hinaus hat er im Falle des Verlustes des Schiffes durch Schiffbruch Anspruch auf Entschädigung für jeden Tag der infolge des Schiffbruchs eingetretenen Arbeitslosigkeit in Höhe des Tagesbetrags seiner Heuer, jedoch höchstens bis zum Gesamtbetrage von zwei Monatsheuern.
+(3) Ein nach den Vorschriften dieses Gesetzbuchs begründeter Anspruch auf freie Rückbeförderung umfaßt auch den Unterhalt während der Reise sowie die Beförderung der Sachen des Schiffers.
+
+## § 548
+<!-- {"label":"§ 548","id":"NOR12022079","since":"1939-03-01","amended_by":"dRGBl. I S 218/1902"} -->
+
+§ 548. Wird ein Schiffer, der auf unbestimmte Zeit angestellt ist, aus anderen als den in den §§ 546, 547 angeführten Gründen entlassen, nachdem er die Ausführung einer bestimmten Reise übernommen hat, so erhält er außer demjenigen, was ihm nach den Vorschriften des § 547 gebührt, als Entschädigung noch die Heuer für einen Monat und für die nach § 73 der Seemannsordnung zu berechnende voraussichtliche Dauer seiner Reise nach dem Rückbeförderungshafen.
+
+## § 549
+<!-- {"label":"§ 549","id":"NOR12022080","since":"1939-03-01","amended_by":"dRGBl. I S 218/1902"} -->
+
+§ 549. War die Heuer nicht zeitweise, sondern in Bausch und Bogen für die ganze Reise bedungen, so wird in den Fällen der §§ 546 bis 548 die verdiente Heuer mit Rücksicht auf den vollen Heuerbetrag nach dem Verhältnisse der geleisteten Dienste sowie des etwa zurückgelegten Teiles der Reise bestimmt. Zur Ermittelung der Heuer für einzelne Monate wird die durchschnittliche Dauer der Reise, einschließlich der Ladungs- und Löschungszeit, unter Berücksichtigung der Beschaffenheit des Schiffes in Ansatz gebracht und danach die Heuer für die einzelnen Monate berechnet. Bei Berechnung der Heuer für einzelne Tage wird der Monat zu dreißig Tagen gerechnet.
+
 ## § 550
 <!-- {"label":"§ 550","id":"NOR12022081","since":"1939-03-01"} -->
 
@@ -1287,6 +1309,24 @@ am ersten geeigneten Orte, wenn die Reise endet, ohne daß der Bestimmungshafen 
 <!-- {"label":"§ 552","id":"NOR12022083","since":"1939-03-01"} -->
 
 § 552. Die Schiffspart, mit welcher der Schiffer auf Grund einer mit den übrigen Reedern getroffenen Vereinbarung als Mitreeder an dem Schiffe beteiligt ist, ist im Falle seiner unfreiwilligen Entlassung auf sein Verlangen von den Mitreedern gegen Auszahlung des durch Sachverständige zu bestimmenden Schätzungswerts zu übernehmen. Dieses Recht des Schiffers erlischt, wenn er die Erklärung, davon Gebrauch zu machen, ohne Grund verzögert.
+
+## § 553a
+<!-- {"label":"§ 553a","id":"NOR12021418","since":"1939-03-01","amended_by":"dRGBl. I S 218/1902"} -->
+
+§ 553a. Wenn der Schiffer nicht mit dem Schiffe nach dem Heimatshafen oder dem Hafen, wo er geheuert worden ist, zurückkehrt, gebührt ihm ferner freie Zurückbeförderung (§ 547) oder nach seiner Wahl eine entsprechende Vergütung.
+
+## § 553b
+<!-- {"label":"§ 553b","id":"NOR12021419","since":"1939-03-01","amended_by":"dRGBl. I S 218/1902"} -->
+
+§ 553b. (1) Die Heuer, einschließlich aller sonst bedungenen Vorteile, bezieht der erkrankte oder verletzte Schiffer:
+wenn er die Reise nicht antritt, bis zur Einstellung des Dienstes; wenn er die Reise angetreten hat, bis zu dem Tage, an welchem er das Schiff verläßt.
+Der Bezug der Heuer wird während des Aufenthalts in einer Krankenanstalt nicht gekürzt.
+(2) Ist der Schiffer bei Verteidigung des Schiffes zu Schaden gekommen, so hat er überdies auf eine angemessene, erforderlichenfalls von dem Richter zu bestimmende Belohnung Anspruch.
+
+## § 553c
+<!-- {"label":"§ 553c","id":"NOR12021420","since":"1939-03-01","amended_by":"dRGBl. I S 218/1902"} -->
+
+§ 553c. Auf den Schiffer, welcher die Krankheit oder Verletzung durch eine strafbare Handlung sich zugezogen oder den Dienst widerrechtlich verlassen hat, finden die §§ 553 bis 553b keine Anwendung.
 
 ## § 554
 <!-- {"label":"§ 554","id":"NOR12022085","since":"1939-03-01"} -->
