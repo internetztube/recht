@@ -158,14 +158,14 @@ language_status: "official"
 (2) Die §§ 18 bis 24 des Verteilungsgesetzes Bulgarien sind sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12012164","since":"1988-06-01"} -->
+<!-- {"label":"§ 20","id":"NOR12016398","since":"1997-11-07","amended_by":"BGBl. I Nr. 125/1997"} -->
 
-§ 20. (1) Zur Erfassung der Entschädigungswerber hat das Bundesministerium für Finanzen unverzüglich nach Inkrafttreten dieses Bundesgesetzes einen Aufruf im „Amtsblatt zur Wiener Zeitung'' zu veröffentlichen.
+§ 20. (1) Zur Erfassung der Entschädigungswerber hat das Bundesministerium für Finanzen unverzüglich nach Inkrafttreten dieses Bundesgesetzes einen Aufruf im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 (2) Die Frist, innerhalb der der Anspruch bei sonstigem Ausschluß von der Geltendmachung anzumelden ist, beträgt sechs Monate ab dem Tage der Veröffentlichung des Aufrufes.
 (3) Die Anmeldungen sind schriftlich bei der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland einzureichen. Der Postlauf wird in die Frist nicht eingerechnet.
 (4) Die Anmeldung hat den vollen Namen, das Geburtsdatum und den Geburtsort, die Anschrift und den Zeitpunkt des Erwerbes der Staatsbürgerschaft des Anmelders - bei Anmeldung durch Rechtsnachfolger von Todes wegen auch die Angaben über die Person des Geschädigten - und schließlich die entsprechend belegte Darstellung des Verlustes zu enthalten. Juristische Personen haben den Namen und den Sitz anzugeben.
 (5) Sind der Verlust oder persönliche Daten dem Bundesministerium für Finanzen bereits früher bekanntgegeben worden, so genügt es, in der Anmeldung darauf Bezug zu nehmen.
-(6) Solange der Verteilungsplan noch nicht in Kraft getreten ist, hat die Bundesverteilungskommission Nachsicht von der Wirkung der Versäumung der Anmeldefrist zu bewilligen, wenn der Verlust dem Bundesministerium für Finanzen bereits früher angezeigt worden war oder ausdrücklich Gegenstand der zwischenstaatlichen Verhandlungen mit der Deutschen Demokratischen Republik gewesen ist. In diesem Falle kann die Bundesverteilungskommission auch ohne Antrag sogleich über den Anspruch entscheiden und die Höhe des diesen Anspruch begründenden Verlustes feststellen.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 125/1997)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12012166","since":"1988-06-01"} -->
@@ -216,11 +216,6 @@ language_status: "official"
 
 § 28. (1) Auf Grund des Verteilungsplanes hat der jeweils zuständige Feststellungssenat der Bundesverteilungskommission entsprechend der Verteilungsquote die Höhe der Entschädigung festzusetzen und die abschließende Leistung zuzuerkennen.
 (2) Die Leistungsfrist beträgt vier Wochen. Sie beginnt mit dem Tage der Zustellung der Entscheidung gemäß Abs. 1 an die Finanzlandesdirektion.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12012178","since":"1988-06-01"} -->
-
-§ 29. Mittel laut § 1, die einem Entschädigungswerber infolge seines Verzichtes nicht ausgezahlt werden, sind nicht zu verteilen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12012180","since":"1988-06-01"} -->
