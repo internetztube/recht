@@ -4131,43 +4131,6 @@ kenntlich zu machen.
 (3) Betrifft ein Anmeldungsbogen bloß eine Besitzveränderung an nicht verbücherten Liegenschaften oder Bauwerken, so hat sich das Gericht, wenn hinsichtlich der angezeigten Besitzveränderung noch keine Urkunde gerichtlich hinterlegt wurde, darauf zu beschränken, den Erwerber über die Bestimmungen der §§ 434 bis 437 ABGB. zu belehren und zur Hinterlegung der Erwerbsurkunde aufzufordern.
 (4) Bei Änderungen des Namens des Eigentümers infolge Verehelichung, Annahme an Kindes Statt, Ehelicherklärung usw. ist die Partei zur Stellung eines geeigneten Antrages anzuleiten und in der Beschaffung der dazu notwendigen Standesurkunden tunlichst zu unterstützen.
 
-## § 462
-<!-- {"label":"§ 462","id":"NOR12004307","since":"1991-09-01"} -->
-
-§ 462. Behandlung der Anmeldungsbogen, die ganz oder zum Teil den Wirkungskreis anderer Gerichte betreffen.
-**(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)**
-
-## § 463
-<!-- {"label":"§ 463","id":"NOR12004308","since":"1991-09-01"} -->
-
-§ 463. Die Grundbuchsmappe.
-(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)
-
-## § 464
-<!-- {"label":"§ 464","id":"NOR12004309","since":"1991-09-01"} -->
-
-§ 464. Grundstücksnummern.
-(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)
-
-## § 465
-<!-- {"label":"§ 465","id":"NOR12004310","since":"1991-09-01"} -->
-
-§ 465. Tagebuch für die Hinterlegung von Urkunden.
-**(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)**
-
-## § 466
-<!-- {"label":"§ 466","id":"NOR12004311","since":"1991-09-01"} -->
-
-§ 466. Namenverzeichnis zur Urkundenhinterlegung.
-**(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)**
-
-## § 467
-<!-- {"label":"§ 467","id":"NOR12004312","since":"1991-09-01"} -->
-
-§ 467. Ausstellung von Bestätigungen und Verzeichnissen über
-hinterlegte und eingereihte Urkunden, Erteilung von Abschriften.
-**(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)**
-
 ## § 468
 <!-- {"label":"§ 468","id":"NOR12004313","since":"1953-01-01"} -->
 
@@ -5218,12 +5181,6 @@ I. Instanz an das Amt der Landesregierung (den Wiener Magistrat, das Revierberga
 **Verzeichnis der gelöschten Eintragungen**
 § 574. Wird ein Miteigentumsanteil wegen Teilung in zwei oder mehrere neue Anteile oder wegen Zusammenziehung mit anderen Anteilen in das Verzeichnis der gelöschten Eintragungen übertragen, so ist in der Übertragungseintragung durch den Vermerk „siehe LNR ...“ auf die neuen Anteile hinzuweisen; ebenso ist im Hinweis auf die Eintragung der neuen Anteile (§ 3 Abs. 5 GUG) durch den Vermerk „aus LNR ...“ auf die Anteile hinzuweisen, aus denen sie hervorgegangen sind.
 
-## § 575
-<!-- {"label":"§ 575","id":"NOR12004420","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
-
-§ 575. Berichtigung fehlerhafter Eintragungen.
-(1) (Anm.: aufgehoben durch Art. I Z 8, BGBl. Nr. 423/1991).
-
 ## § 576
 <!-- {"label":"§ 576","id":"NOR12004421","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
 
@@ -5240,22 +5197,6 @@ I. Instanz an das Amt der Landesregierung (den Wiener Magistrat, das Revierberga
 (3) Bei fremdsprachigen Urkunden, denen eine beglaubigte Übersetzung angeschlossen ist, genügt die Abschrift der Übersetzung. Wenn sich die Urschrift oder Abschrift einer Urkunde, auf Grund deren eine bücherliche Eintragung vorgenommen wurde, bereits in der Urkundensammlung befindet, ist die Einlegung einer weiteren Abschrift entbehrlich. An der Stelle der Urkundensammlung, wo die Urkunde einzureihen wär (Anm.: richtig: wäre), ist ein Verweisungsblatt einzulegen.
 (4) Die für die Urkundensammlung bestimmten Urschriften oder Abschriften der Urkunden sind mit der Tagebuchzahl des Grundbuchsstückes und den zwei letzten Ziffern der Jahreszahl zu bezeichnen. Sie sind, nach der Reihenfolge der Tagebuchzahlen geordnet, abgesondert von den anderen Grundbuchsakten unter steifen Deckeln zu verwahren, wobei die Urkunden, die die Landtafel, das Eisenbahnbuch und das Bergbuch betreffen, abgesondert werden können. Nach dem 31. Mai jedes Jahres sind die Urkunden des Vorjahres in Bänden von mäßiger Stärke zu binden.
 (5) Ist das Grundbuchsgericht Vollzugsgericht nach § 94 Abs. 2 GBG. 1955 und liegt die für die Urkundensammlung erforderliche Urkunde oder Urkundenabschrift nicht vor, so hat das Grundbuchsgericht die verlangte Eintragung anzuordnen und das ersuchende Gericht um Beschaffung der erforderlichen Urkunde oder Urkundenabschrift zu ersuchen.
-
-## § 578
-<!-- {"label":"§ 578","id":"NOR12004423","since":"1991-09-01"} -->
-
-**Teilungspläne.**
-§ 578. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 423/1991).
-
-## § 579
-<!-- {"label":"§ 579","id":"NOR12004424","since":"1991-09-01"} -->
-
-§ 579. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 423/1991).
-
-## § 580
-<!-- {"label":"§ 580","id":"NOR12004425","since":"1991-09-01"} -->
-
-§ 580. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 423/1991).
 
 ## § 581
 <!-- {"label":"§ 581","id":"NOR12004426","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
@@ -5294,23 +5235,11 @@ I. Instanz an das Amt der Landesregierung (den Wiener Magistrat, das Revierberga
 (3) Werden die Gerichtskostenmarken nicht oder in einem zu geringen Betrage beigebracht, so ist die Partei vom Fachdienst im Grundbuch zu verständigen, daß die Ausfertigung erst nach Beibringung der Marken stattfinden werde.
 (4) Die Bestellungen sind nach der Reihenfolge, in der sie gemacht wurden, zu vollziehen. Eine Ausnahme kann nur aus Gründen des öffentlichen Interesses oder bei besonderer Dringlichkeit stattfinden.
 
-## § 585
-<!-- {"label":"§ 585","id":"NOR12004430","since":"1991-09-01"} -->
-
-§ 585. Allgemeine und besondere Auszüge.
-(Anm.: Aufgehoben durch Art. I Z 21, BGBl. Nr. 423/1991).
-
 ## § 586
 <!-- {"label":"§ 586","id":"NOR12004431","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
 
 **§ 586. Fassung der Amtsbestätigungen.**
 Amtsbestätigungen sind vom Fachdienst im Grundbuch über Tatsachen, die sich aus den im § 584 bezeichneten Büchern und Akten mit voller Sicherheit ergeben, auszustellen. Soll eine Amtsbestätigung über eine Eintragung ausgestellt werden, die nicht mehr zu Recht besteht, zum Beispiel über den früheren Eigentümer, so muß dieser Umstand in der Amtsbestätigung vermerkt werden.
-
-## § 587
-<!-- {"label":"§ 587","id":"NOR12004432","since":"1991-09-01"} -->
-
-§ 587. Abschluß und Unterfertigung der Auszüge, Abschriften und Amtsbestätigungen; gemeinschaftliche und fortgesetzte Auszüge.
-**(Anm.: Aufgehoben durch Art. I Z 24, BGBl. Nr. 423/1991).**
 
 ## § 588
 <!-- {"label":"§ 588","id":"NOR12004433","since":"1953-01-01"} -->
