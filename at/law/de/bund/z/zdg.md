@@ -967,25 +967,22 @@ betraut.
 (2) Mit der Wahrnehmung der dem Bund nach diesem Bundesgesetz als Träger von Privatrechten obliegenden Aufgaben ist der Bundesminister für Inneres betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12160777","since":"1994-03-11"} -->
+<!-- {"label":"Art. 1","id":"NOR12160782","since":"1996-01-01"} -->
 
 **Artikel I**
-**(Anm.: aus BGBl. Nr. 187/1994, zum BGBl. Nr. 679/1986)**
-- 1. Das Zivildienstgesetz, BGBl. Nr. 679/1986, in der seit 1. Jänner 1994 geltenden Fassung tritt außer Kraft.
-- 2. Das Zivildienstgesetz in der bis 31. Dezember 1993 in Kraft stehenden Fassung tritt mit Ausnahme der §§ 4a und 39a sowie des Abschnittes VIIa wieder in Kraft.
-- 3. (Verfassungsbestimmung) Die §§ 1, 2 Abs. 1, 5 Abs. 6, 12a, 12b, 43 Abs. 4, 75b Abs. 1, 76 Abs. 5 und 76a Abs. 2 ZDG in der seit 1. Jänner 1994 geltenden Fassung treten außer Kraft.
-- 4. (Verfassungsbestimmung) Die §§ 1, 2 Abs. 1, 12a, 12b, 75b Abs. 1 und 76a Abs. 2 ZDG in der bis 31. Dezember 1993 in Kraft stehenden Fassung treten wieder in Kraft.
+**(Anm.: aus BGBl. Nr. 828/1995, zum BGBl. Nr. 679/1986)**
+(Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes besagt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160778","since":"1994-03-11"} -->
+<!-- {"label":"Art. 3","id":"NOR12160781","since":"1996-01-01"} -->
 
 **Artikel III**
 **(Anm.: aus BGBl. Nr. 187/1994, zu BGBl. Nr. 679/1986, insbesondere zu den §§ 2 und 5)**
-- 1. (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 75b des Zivildienstgesetzes in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten mit Ablauf des 31. Dezember 1995 außer Kraft.
-- 2. Art. II dieses Bundesgesetzes tritt im übrigen mit Ablauf des 31. Dezember 1995 außer Kraft.
-- 3. (Verfassungsbestimmung) Die in Art. I Z 3 genannten Bestimmungen treten am 1. Jänner 1996 in Kraft.
-- 4. Das Zivildienstgesetz, BGBl. Nr. 679/1986, in der Fassung der in Art. I Z 1 genannten Bestimmungen tritt am 1. Jänner 1996 in Kraft.
-- 5. Männer, deren Zivildienstpflicht gemäß § 2 Abs. 1 in Verbindung mit § 5 Abs. 4 nach der durch Art. I des Bundesgesetzes BGBl. Nr. 675/1991 oder nach der durch Art. II geschaffenen Rechtslage eingetreten ist, gelten auch nach den gemäß Z 3 und 4 mit 1. Jänner 1996 wieder in Kraft tretenden Bestimmungen als zivildienstpflichtig. Sofern diese Zivildienstpflichtigen ihren ordentlichen Zivildienst noch nicht oder nicht vollständig geleistet haben, richtet sich die Dauer des Zivildienstes nach der am 31. Dezember 1995 geltenden Dauer.
+- 1. (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 75b des Zivildienstgesetzes in der Fassung des Bundesgesetzes, BGBl. Nr. 506/1995, treten mit Ablauf des 31. Dezember 1996 außer Kraft.
+- 2. Art. II dieses Bundesgesetzes tritt im übrigen mit Ablauf des 31. Dezember 1996 außer Kraft.
+- 3. (Verfassungsbestimmung) Die in Art. I Z 3 genannten Bestimmungen treten mit 1. Jänner 1997 in Kraft.
+- 4. Das Zivildienstgesetz, BGBl. Nr. 679/1986 in der Fassung der in Art. I Z 1 genannten Bestimmungen, der § 34 Abs. 2 und 3 jedoch in der Fassung der ZDG-Novelle 1995, BGBl. Nr. 506, tritt mit 1. Jänner 1997 in Kraft.
+- 5. Männer, deren Zivildienstpflicht gemäß § 2 Abs. 1 in Verbindung mit § 5 Abs. 4 nach der durch Art. I des Bundesgesetzes, BGBl. Nr. 675/1991, oder nach der durch Art. II geschaffenen Rechtslage eingetreten ist, gelten auch nach den gemäß Z 3 und 4 mit 1. Jänner 1997 wieder in Kraft tretenden Bestimmungen als zivildienstpflichtig. Sofern diese Zivildienstpflichtigen ihren ordentlichen Zivildienst noch nicht oder nicht vollständig geleistet haben, richtet sich die Dauer des Zivildienstes nach der am 31. Dezember 1996 geltenden Dauer.
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160775","since":"1992-03-01"} -->
