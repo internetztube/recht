@@ -12,18 +12,6 @@ language_status: "official"
 
 # GmbH-Gesetz
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12022999","since":"1981-01-01"} -->
-
-§ 13.
-(Anm.: Aufgehoben durch Art. I Z 11, BGBl. Nr. 320/1980.)
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12023000","since":"1981-01-01"} -->
-
-§ 14.
-(Anm.: Aufgehoben durch Art. I Z 11, BGBl. Nr. 320/1980.)
-
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12023006","since":"1906-06-15"} -->
 
@@ -51,12 +39,6 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 
 § 58.
 Bei Gesellschaften, bei denen die Vermögenssubstanz durch den Geschäftsbetrieb naturgemäß ganz oder größtenteils aufgezehrt werden muß, oder bei denen das Vermögen aus zeitlich beschränkten Rechten besteht, kann die Zurückzahlung von Stammeinlagen im ganzen oder in Teilbeträgen ohne Durchführung des Aufgebotsverfahrens und ohne Rücksicht auf die Höhe des übrig bleibenden Stammkapitals im Gesellschaftsvertrage vorbehalten werden, wenn diese Zurückzahlung nach vollständiger Einzahlung der Stammeinlage und nur aus dem im jeweiligen Bilanzjahre erzielten oder den in den Vorjahren reservierten Reinerträgnissen erfolgt. Ein den zurückgezahlten Stammeinlagen gleichkommender Betrag muß in der Bilanz als Passivpost aufgeführt werden. Art und Voraussetzungen der Zurückzahlung müssen im Gesellschaftsvertrage genau bestimmt werden. Im Fall einer teilweisen Zurückzahlung darf eine Stammeinlage nicht unter 1 000 S herabgesetzt werden.
-
-## § 62
-<!-- {"label":"§ 62","id":"NOR12023061","since":"1981-01-01"} -->
-
-§ 62.
-(Anm.: Aufgehoben durch Art. I Z 32, BGBl. Nr. 320/1980.)
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12023070","since":"1906-06-15"} -->
@@ -89,28 +71,10 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 **Behörden und Verfahren.**
 § 102. Über Angelegenheiten, die in diesem Gesetz dem Gericht zugewiesen sind, verhandelt und entscheidet, sofern es sich nicht um bürgerliche Rechtsstreitigkeiten handelt, die dem Prozeßgericht zugewiesen sind, der für den Sitz der Gesellschaft zuständige, zur Ausübung der Gerichtbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
-## § 103
-<!-- {"label":"§ 103","id":"NOR12023101","since":"1981-01-01"} -->
-
-§ 103.
-(Anm.: Aufgehoben durch Art. I. Z 42 BGBl. Nr. 320/1980.)
-
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12023102","since":"1981-01-01","amended_by":"BGBl. Nr. 320/1980"} -->
 
 § 104. Der Bundesminister für Finanzen kann auch bei Gesellschaften mit beschränkter Haftung in den Fällen, in denen sonst kein Staatskommissär und Stellvertreter gemäß § 26 Abs. 1 Kreditwesengesetz zu bestellen ist, diese Aufsichtsorgane bestellen, wenn dies zur Ausübung des Aufsichtsrechtes des Bundesministers für Finanzen nach dem Kreditwesengesetz erforderlich ist.
-
-## § 105
-<!-- {"label":"§ 105","id":"NOR12023103","since":"1981-01-01"} -->
-
-§ 105.
-(Anm.: Aufgehoben durch Art. I Z 44, BGBl. Nr. 320/1980.)
-
-## § 106
-<!-- {"label":"§ 106","id":"NOR12023104","since":"1981-01-01"} -->
-
-§ 106.
-(Anm.: Aufgehoben durch Art. I Z 44, BGBl. Nr. 320/1980.)
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12023106","since":"1981-01-01"} -->
@@ -119,36 +83,6 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 - 1. daß sie in dem Staat, in dem sich ihr Sitz befindet, nach dessen Gesetzen rechtlich besteht und sich dort in wirklicher und regelmäßiger Geschäftstätigkeit befindet;
 - 2. daß sie für ihren gesamten Geschäftsbetrieb im Inland eine zur gültigen Zeichnung der Firma ihrer inländischen Niederlassung berechtigte Vertretung bestellt hat, deren Mitglieder im Inland ihren gewöhnlichen Aufenthalt haben;
 - 3. daß in dem Staat, dem die Gesellschaft angehört, die inländischen Gesellschaften gleicher Art zur Errichtung von Niederlassungen auf Grundlage der Gegenseitigkeit gleich den dort einheimischen Gesellschaften zugelassen sind.
-
-## § 116
-<!-- {"label":"§ 116","id":"NOR12023114","since":"1981-01-01"} -->
-
-§ 116.
-(Anm.: Aufgehoben durch Art. I Z 51, BGBl. Nr. 320/1980.)
-
-## § 117
-<!-- {"label":"§ 117","id":"NOR12023115","since":"1981-01-01"} -->
-
-§ 117.
-(Anm.: Aufgehoben durch Art. I Z 51, BGBl. Nr. 320/1980.)
-
-## § 118
-<!-- {"label":"§ 118","id":"NOR12023116","since":"1981-01-01"} -->
-
-§ 118.
-(Anm.: Aufgehoben durch Art. I Z 51, BGBl. Nr. 320/1980.)
-
-## § 119
-<!-- {"label":"§ 119","id":"NOR12023117","since":"1981-01-01"} -->
-
-§ 119.
-(Anm.: Aufgehoben durch Art. I Z 51, BGBl. Nr. 320/1980.)
-
-## § 120
-<!-- {"label":"§ 120","id":"NOR12023118","since":"1981-01-01"} -->
-
-§ 120.
-(Anm.: Aufgehoben durch Art. I Z 51, BGBl. Nr. 320/1980.)
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12023125","since":"1906-06-15"} -->
