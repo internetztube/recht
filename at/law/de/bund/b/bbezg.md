@@ -148,16 +148,49 @@ sind nach den für Bundesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 (3) Die Abs. 1 und 2 sind auf Dienstreisen soweit nicht anzuwenden, als ihre Kosten vom Bund unmittelbar getragen werden (Staatsreisen).
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40010916","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40060209","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **4. Abschnitt**
 **Pensionsversicherung**
 **Pensionsversicherungsbeitrag**
 § 12. (1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 12,55% des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an den Bund zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, anzuwenden.
-(2) Abs. 1 und die §§ 13 und 14 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
+(1a) Abweichend von Abs. 1 gelten für den Pensionsversicherungsbeitrag der Organe der in der folgenden Tabelle angeführten Geburtsjahrgänge die sich aus folgender Tabelle ergebenden Prozentsätze:
+| Der Beitragssatz beträgt für Organe der Geburtsjahrgänge |
+| ab 1985 | 10,35% |
+| 1984 | 10,40% |
+| 1983 | 10,45% |
+| 1982 | 10,49% |
+| 1981 | 10,54% |
+| 1980 | 10,59% |
+| 1979 | 10,64% |
+| 1978 | 10,69% |
+| 1977 | 10,74% |
+| 1976 | 10,79% |
+| 1975 | 10,84% |
+| 1974 | 10,89% |
+| 1973 | 10,94% |
+| 1972 | 10,98% |
+| 1971 | 11,03% |
+| 1970 | 11,08% |
+| 1969 | 11,13% |
+| 1968 | 11,18% |
+| 1967 | 11,23% |
+| 1966 | 11,28% |
+| 1965 | 11,33% |
+| 1964 | 11,38% |
+| 1963 | 11,42% |
+| 1962 | 11,47% |
+| 1961 | 11,52% |
+| 1960 | 11,57% |
+| 1959 | 11,62% |
+| 1958 | 11,67% |
+| 1957 | 11,72% |
+| 1956 | 11,77% |
+| 1955 | 11,82%“ |
+(2) Abs. 1 und 1a und die §§ 13 und 14 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40060210","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40060211","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Anrechnungsbetrag**
 § 13. (1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Bundesgesetz, so hat der Bund an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten. Als Pensionsversicherungsträger gelten auch die Versorgungseinrichtungen der gesetzlichen beruflichen Vertretungen der nach § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, von der Pensionsversicherung ausgenommenen Personen.
@@ -170,6 +203,12 @@ sind nach den für Bundesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 
 **Anrechnung**
 § 14. Die gemäß § 13 Abs. 3 berücksichtigten vollen Monate gelten als Beitragsmonate der Pflichtversicherung im Sinne der vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40060212","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Pensionskonto**
+§ 14a. Für Organe gemäß § 12 Abs. 1a sind Pensionskonten unter sinngemäßer Anwendung der §§ 49m bis 49o des Bezügegesetzes, BGBl. Nr. 273/1972, zu führen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12016222","since":"1997-08-01"} -->
