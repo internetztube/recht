@@ -5881,6 +5881,11 @@ Absonderung des Vermögens in dem Falle:
 
 § 1315. Überhaupt haftet derjenige, welcher sich einer untüchtigen oder wissentlich einer gefährlichen Person zur Besorgung seiner Angelegenheiten bedient, für den Schaden, den sie in dieser Eigenschaft einem Dritten zufügt.
 
+## § 1316
+<!-- {"label":"§ 1316","id":"NOR12019059","since":"1940-01-01","amended_by":"dRGBl. I S 2394/1939"} -->
+
+§ 1316. Gastwirte, die Fremde beherbergen, sowie die anderen in § 970 bezeichneten Personen, ferner Fuhrleute haften für den Schaden, welchen ihre eigenen oder die von ihnen zugewiesenen Dienstpersonen an den eingebrachten oder übernommenen Sachen einem Gast oder Reisenden in ihrem Hause, ihrer Anstalt oder ihrem Fahrzeuge verursachen.
+
 ## § 1317
 <!-- {"label":"§ 1317","id":"NOR12019060","since":"1812-01-01"} -->
 
