@@ -29,10 +29,11 @@ language_status: "official"
 (3) Dienstgeberabgabepflichtigen, die den Meldepflichten nach § 33 Abs. 2 ASVG nicht rechtzeitig nachkommen, kann der Krankenversicherungsträger einen Zuschlag bis zu 10% der festgesetzten Dienstgeberabgabe auferlegen (Verspätungszuschlag), wenn die Verspätung nicht entschuldbar ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40041179","since":"2003-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40066313","since":"2005-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Zweckwidmung**
-§ 3. 23,5% der Erträge aus der Dienstgeberabgabe dienen der Finanzierung der Krankenversicherung der geringfügig beschäftigten Personen und sind vom einhebenden Krankenversicherungsträger an den Ausgleichsfonds der Krankenversicherungsträger (§ 447a ASVG) zu überweisen; 76,5% der Erträge aus der Dienstgeberabgabe dienen der Finanzierung der Pensionsversicherung und sind vom einhebenden Krankenversicherungsträger an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g ASVG) zu überweisen.
+§ 3. (1) 23,5% der Erträge aus der Dienstgeberabgabe dienen der Finanzierung der Krankenversicherung der geringfügig beschäftigten Personen und sind vom einhebenden Krankenversicherungsträger an den Ausgleichsfonds der Krankenversicherungsträger (§ 447a ASVG) zu überweisen; ergibt sich gemäß § 26 Abs. 1 Z 4 ASVG die Zuständigkeit der Versicherungsanstalt für Eisenbahnen und Bergbau in der Krankenversicherung, so sind diese Erträge von der Versicherungsanstalt für Eisenbahnen und Bergbau direkt einzubehalten. 76,5% der Erträge aus der Dienstgeberabgabe dienen der Finanzierung der Pensionsversicherung und sind vom einhebenden Krankenversicherungsträger an die Pensionsversicherungsanstalt zu überweisen; ergibt sich gemäß § 29 Z 2 lit. a ASVG die Zuständigkeit der Versicherungsanstalt für Eisenbahnen und Bergbau in der Pensionsversicherung, so sind diese Erträge von der Versicherungsanstalt für Eisenbahnen und Bergbau direkt einzubehalten.
+(2) (Anm.: Tritt mit 1.1.2006 in Kraft)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40041180","since":"2003-06-01"} -->
