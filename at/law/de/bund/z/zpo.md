@@ -1,0 +1,2289 @@
+---
+title: "Zivilprozessordnung"
+short: "ZPO"
+type: "bundesgesetze"
+first_published: "RGBl. Nr. 113/1895"
+source_id: "10001699"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Zivilprozessordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12020130","since":"1898-01-01"} -->
+
+**Erster Theil.**
+**Allgemeine Bestimmungen.**
+**Erster Abschnitt.**
+**Parteien.**
+**Erster Titel.**
+**Processfähigkeit.**
+**§. 1.**
+Eine Person ist insoweit fähig, selbständig vor Gericht als Partei zu handeln (Processfähigkeit), als sie selbständig giltige Verpflichtungen eingehen kann. Das Vorhandensein dieser Verpflichtungsfähigkeit, die Nothwendigkeit der Vertretung von Parteien, welchen die Processfähigkeit mangelt, sowie das Erfordernis einer besonderen Ermächtigung zur Processführung oder zu einzelnen Processhandlungen ist, soweit nicht dieses Gesetz abweichende Anordnungen enthält, nach den bestehenden gesetzlichen Bestimmungen zu beurtheilen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12020133","since":"1898-01-01"} -->
+
+**§. 3.**
+Ein Ausländer, welchem nach dem Rechte seines Landes die Processfähigkeit mangelt, ist vor den inländischen Gerichten als processfähig zu behandeln, wenn ihm nach den im Inlande geltenden gesetzlichen Bestimmungen die Processfähigkeit zukommt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12020134","since":"1898-01-01"} -->
+
+**§. 4.**
+(1) Die gesetzlichen Vertreter solcher Parteien, welchen die Processfähigkeit mangelt, haben ihre Vertretungsbefugnis und die im einzelnen Falle etwa noch nöthige besondere Ermächtigung zur Processführung, soweit nicht beides bereits bei Gericht offenkundig ist, bei der ersten Processhandlung urkundlich nachzuweisen, welche sie vor Gericht vornehmen.
+(2) Die zu einer einzelnen Processhandlung erforderliche besondere Ermächtigung muss in gleicher Weise bei Vornahme dieser Processhandlung nachgewiesen werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12020135","since":"1898-01-01"} -->
+
+**§. 5.**
+Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über Parteien auch auf deren gesetzliche Vertreter zu beziehen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12020136","since":"1898-01-01"} -->
+
+**§. 6.**
+(1) Der Mangel der Processfähigkeit, der gesetzlichen Vertretung, sowie der etwa erforderlichen besonderen Ermächtigung zur Processführung ist in jeder Lage des Rechtsstreites von amtswegen zu berücksichtigen.
+(2) Kann dieser Mangel beseitigt werden, so hat das Gericht die hiezu erforderlichen Aufträge zu ertheilen und zu ihrer Erfüllung von amtswegen eine angemessene Frist zu bestimmen, bis zu deren fruchtlosem Ablaufe der Ausspruch über die Rechtsfolgen des Mangels aufgeschoben bleibt. Ist jedoch mit dem Verzuge für die processunfähige Partei Gefahr verbunden, so kann diese oder die für dieselbe als Vertreter einschreitende Person noch vor Ablauf dieser Frist, vorbehaltlich der Beseitigung des Mangels, zur Vornahme der nothwendigen Proceßhandlungen zugelassen werden.
+(3) Die im Absatz 2 bezeichneten gerichtlichen Verfügungen können durch ein abgesondertes Rechtsmittel nicht angefochten werden. Eine Verlängerung der zur Behebung des Mangels gewährten Frist ist nur dann zulässig, wenn die Behebung des Mangels durch Umstände behindert wird, auf deren Beseitigung die Partei oder deren Vertreter einen Einfluß zu nehmen nicht vermag.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12020138","since":"1898-01-01"} -->
+
+**§. 7.**
+(1) Wenn der Mangel der Processfähigkeit, der gesetzlichen Vertretung oder der Ermächtigung zur Processführung nicht beseitigt werden kann, oder doch die hiezu gewährte Frist fruchtlos abgelaufen ist, hat das Gericht erster oder höherer Instanz, bei welchem die Rechtssache eben anhängig ist, die Nichtigkeit des von dem Mangel betroffenen Verfahrens durch Beschluss auszusprechen.
+(2) Dieser Ausspruch kann nicht erfolgen, wenn demselben in Ansehung des Grundes der Nichtigkeit eine von demselben oder von einem anderen inländischen Gerichte gefällte, noch bindende Entscheidung entgegensteht.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12020139","since":"1898-01-01"} -->
+
+**§. 8.**
+(1) Soll wider eine processunfähige Partei, die eines gesetzlichen Vertreters entbehrt, eine Processhandlung vorgenommen werden, und wäre mit dem Verzuge für den Gegner der processunfähigen Partei Gefahr verbunden, so hat das Processgericht auf dessen Antrag für die processunfähige Partei einen Curator zu bestellen.
+(2) Der Curator hat für diese Partei bis zum Eintreten des gesetzlichen Vertreters am gerichtlichen Verfahren theilzunehmen und, wenn nöthig, die Bestellung des gesetzlichen Vertreters durch geeignete Anträge zu veranlassen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12020140","since":"1898-01-01"} -->
+
+**§. 9.**
+(1) Die Entscheidung über einen im Sinne des §. 8 Absatz 1, gestellten Antrag erfolgt durch Beschluss und, wenn der Antrag nicht bei einer mündlichen Verhandlung gestellt wurde, ohne vorhergehende mündliche Verhandlung. Es können jedoch vor der Entscheidung alle zur Aufklärung erforderlichen Erhebungen eingeleitet werden.
+(2) Im Verfahren vor Gerichtshöfen hat über den Antrag, wenn derselbe nicht während einer mündlichen Verhandlung gestellt wird, der Vorsitzende des Senates zu entscheiden, dem die Rechtssache zugewiesen ist.
+(3) Das Gleiche gilt in allen anderen Fällen, in welchen nach den Bestimmungen des bürgerlichen Rechtes oder nach diesem Gesetze durch das Processgericht für eine Partei in bürgerlichen Streitsachen ein Curator zu bestellen ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12020143","since":"1898-01-01"} -->
+
+**§. 12.**
+Soweit nicht die Beschaffenheit der eingegangenen Bürgschaft im Wege steht, können der Hauptschuldner und der Bürge gemeinschaftlich geklagt werden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12020144","since":"1898-01-01"} -->
+
+**§. 13.**
+Jeder der Streitgenossen ist dem Gegner gegenüber im Processe derart selbständig, dass die Handlungen oder Unterlassungen des einen Streitgenossen dem anderen weder zum Vortheile noch zum Nachtheile gereichen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12020145","since":"1898-01-01"} -->
+
+**§. 14.**
+Wenn die Wirkung des zu fällenden Urtheiles sich kraft der Beschaffenheit des streitigen Rechtsverhältnisses oder kraft gesetzlicher Vorschrift auf sämmtliche Streitgenossen erstreckt, so bilden dieselben eine einheitliche Streitpartei. Sind einzelne Streitgenossen säumig, so erstreckt sich die Wirkung der Processhandlungen der thätigen Streitgenossen auch auf sie.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12020146","since":"1898-01-01"} -->
+
+**§. 15.**
+(1) Das Recht zur Betreibung des Processes kann von jedem einzelnen der Streitgenossen ausgeübt werden.
+(2) Unter den in §. 14 angegebenen Voraussetzungen sind zu jeder auf Antrag eines der Streitgenossen oder des Gegners anberaumten Tagsatzung außer den sonst betheiligten Personen stets auch sämmtliche Streitgenossen, und zwar selbst dann zu laden, wenn eine frühere, in derselben Rechtssache abgehaltene Tagsatzung von ihnen versäumt wurde.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12020147","since":"1898-01-01"} -->
+
+**§. 16.**
+Wer die Sache oder das Recht, worüber zwischen anderen Personen ein Rechtsstreit anhängig ist, ganz oder theilweise für sich in Anspruch nimmt, kann bis zur rechtskräftigen Entscheidung dieses Rechtsstreites beide Parteien gemeinschaftlich klagen (Hauptintervention).
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12020148","since":"1898-01-01"} -->
+
+**Dritter Titel.**
+**Betheiligung Dritter am Rechtsstreite.**
+**Nebenintervention.**
+**§. 17.**
+(1) Wer ein rechtliches Interesse daran hat, dass in einem zwischen anderen Personen anhängigen Rechtsstreite die eine Person obsiege, kann dieser Partei im Rechtsstreite beitreten (Nebenintervention).
+(2) Zu solchem Beitritte sind ferner alle Personen befugt, welchen durch gesetzliche Vorschriften die Berechtigung zur Nebenintervention eingeräumt ist.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12020149","since":"1898-01-01"} -->
+
+§. 18.
+(1) Die Nebenintervention kann in jeder Lage des Rechtsstreites bis zu dessen rechtskräftiger Entscheidung durch Zustellung eines Schriftsatzes an beide Parteien erfolgen. Der Intervenient hat das Interesse, welches er am Siege einer der Processparteien hat, bestimmt anzugeben.
+(2) Über den von einer der Processparteien gestellten Antrag auf Zurückweisung des Nebenintervenienten ist nach vorhergehender mündlicher Verhandlung zwischen dem Bestreitenden und dem Intervenienten durch Beschluss zu entscheiden. Hiedurch wird der Fortgang des Hauptverfahrens nicht gehemmt.
+(3) Solange dem Zurückweisungsantrage nicht rechtskräftig stattgegeben ist, muss der Intervenient dem Hauptverfahren zugezogen werden und können Processhandlungen desselben nicht ausgeschlossen werden.
+(4) Die Entscheidung, durch welche die Nebenintervention für zulässig erklärt wird, kann nicht durch ein abgesondertes Rechtsmittel angefochten werden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12020150","since":"1898-01-01"} -->
+
+**§. 19.**
+(1) Der Intervenient muss den Rechtsstreit in der Lage annehmen, in welcher sich derselbe zur Zeit seines Beitrittes befindet. Er ist berechtigt, zur Unterstützung derjenigen Partei, an deren Sieg er ein rechtliches Interesse hat (Hauptpartei), Angriffs- und Vertheidigungsmittel geltend zu machen, Beweise anzubieten und alle sonstigen Processhandlungen vorzunehmen. Seine Processhandlungen sind insoweit für die Hauptpartei rechtlich wirksam, als sie nicht mit deren eigenen Processhandlungen im Widerspruche stehen.
+(2) Mit Einwilligung beider Processparteien kann der Intervenient auch an Stelle desjenigen, dem er beigetreten ist, in den Rechtsstreit als Partei eintreten.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12020151","since":"1898-01-01"} -->
+
+**§. 20.**
+Wenn das in einem Processe ergehende Urteil kraft der Beschaffenheit des streitigen Rechtsverhältnisses oder kraft gesetzlicher Vorschrift auch in Bezug auf das Rechtsverhältnis des Intervenienten zum Gegner der Hauptpartei rechtlich wirksam ist, kommt dem Intervenienten die Stellung eines Streitgenossen zu (§. 14).
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12020152","since":"1898-01-01"} -->
+
+**Streitverkündigung.**
+**§. 21.**
+(1) Wer behufs Begründung civilrechtlicher Wirkungen einen Dritten von einem Rechtsstreite zu benachrichtigen hat (Streitverkündigung), kann dies durch Zustellung eines Schriftsatzes bewirken, in welchem auch der Grund der Benachrichtigung anzugeben und die Lage des Rechtsstreites, falls derselbe bereits begonnen hat, kurz zu bezeichnen ist.
+(2) Mit einer solchen Benachrichtigung kann eine in den Vorschriften des bürgerlichen Rechtes begründete Aufforderung zur Leistung der Vertretung im bereits anhängigen oder erst einzuleitenden Rechtsstreite (Nebenintervention) verbunden werden.
+(3) Die Streitverkündigung gibt der benachrichtigenden Partei nicht das Recht, die Unterbrechung des anhängigen Rechtsstreites, die Erstreckung von Fristen oder die Verlegung einer zur Verhandlung bestimmten Tagsatzung zu begehren.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12020153","since":"1898-01-01"} -->
+
+Benennung des Auctors.
+§. 22.
+(1) Wer als Besitzer einer Sache oder eines dinglichen Rechtes geklagt wird, sich aber in den Rechtsstreit nicht einlassen will, weil er im Namen eines Dritten zu besitzen behauptet, hat diesen (Auctor) sogleich nach Zustellung der Klage aufzufordern, sich über sein Verhältnis zum Streitgegenstande oder zu dem in der Klage geltend gemachten Anspruch bei der vor dem Processgerichte anberaumten ersten Tagsatzung zu erklären.
+(2) Die Aufforderung an den Auctor und dessen Ladung erfolgt durch Zustellung eines Schriftsatzes, welcher die zur Begründung dieser Aufforderung erforderliche Mittheilung über den eingeleiteten Rechtsstreit zu enthalten hat. Eine Ausfertigung dieses Schriftsatzes ist dem Kläger noch vor der ersten Tagsatzung mitzutheilen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12020154","since":"1898-01-01"} -->
+
+§. 23.
+(1) Erkennt der Auctor bei der Tagsatzung das vom Beklagten behauptete Verhältnis an, so kann er mit Zustimmung des Beklagten an dessen Stelle als Partei in den Rechtsstreit eintreten. Die Zustimmung des Klägers ist hiezu nur insoweit erforderlich, als derselbe Ansprüche geltend macht, welche durch das zwischen dem Auctor und dem Beklagten bestehende Vertretungsverhältnis nicht berührt werden.
+(2) Infolge der Übernahme des Processes durch den Auctor ist der Beklagte auf seinen Antrag durch Beschluss des Processgerichtes von der Klage zu entbinden (§. 241). Kommt hingegen bei der ersten Tagsatzung ein Einigung wegen der Übernahme des Processes durch den Auctor nicht zustande, so kann der Beklagte die Einlassung in den Rechtsstreit nicht weiter verweigern.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12020155","since":"1898-01-01"} -->
+
+§. 24.
+(1) Erscheint der Auctor trotz gehöriger Ladung bei der anberaumten ersten Tagsatzung nicht, bestreitet er die Behauptung des Beklagten oder erklärt er sich bei der Tagsatzung überhaupt nicht, so ist der Beklagte berechtigt, sich durch Befriedigung des Anspruches des Klägers von der Klage zu befreien.
+(2) Inwiefern dem Auctor hieraus ein Anspruch auf Schadenersatz erwächst, ist nach dem bürgerlichen Rechte zu beurtheilen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12020156","since":"1898-01-01"} -->
+
+**§. 25.**
+Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vom Vorsitzenden ohne vorgängige Beschlussfassung des Senates verfügt.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12020163","since":"1898-01-01"} -->
+
+**§. 32.**
+Eine Beschränkung des gesetzlichen Umfanges der Processvollmacht hat, auch wenn sie in der Urkunde ausgedrückt ist, dem Gegner gegenüber nur insoweit rechtliche Wirkung, als die Beschränkung die im §. 31, Z 2 und 3, bezeichneten Befugnisse betrifft und dem Gegner besonders bekannt gegeben wurde.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12020165","since":"1898-01-01"} -->
+
+**§. 34.**
+Die auf Grund einer Processvollmacht von dem Bevollmächtigten vorgenommenen Processhandlungen haben im Verhältnis zur Gegenpartei dieselbe Wirkung, als wenn sie von der Partei selbst vorgenommen worden wären. Dies gilt jedoch von Geständnissen und anderen thatsächlichen Erklärungen nur insoweit, als sie nicht von der miterschienenen Partei sofort widerrufen oder berichtigt werden.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12020166","since":"1898-01-01"} -->
+
+**§. 35.**
+(1) Die Processvollmacht wird weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in Betreff seiner Processfähigkeit oder seiner gesetzlichen Vertretung aufgehoben.
+(2) Die Rechtsnachfolge des Vollmachtgebers, der für die processunfähig gewordene Partei bestellte gesetzliche Vertreter und der an Stelle des bisherigen gesetzlichen Vertreters neu eintretende gesetzliche Vertreter einer Partei können jedoch die Processvollmacht jederzeit widerrufen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12020169","since":"1898-01-01"} -->
+
+**§. 38.**
+(1) Wer für eine Partei, ohne die erfolgte Bevollmächtigung nachweisen zu können, behufs Vornahme einzelner dringlicher Processhandlungen einschreiten will, kann nach Ermessen des Gerichtes entweder gegen vorgängige Sicherheitsleistung für Kosten und Schäden, oder auch ohne solche Sicherheitsleistung als Bevollmächtigter einstweilen zugelassen werden.
+(2) Das Gericht hat zugleich die nachträgliche Vorlage einer zu jenen Processhandlungen berechtigenden Vollmacht oder die Beibringung der Genehmigung der Partei anzuordnen und bis zum Ablaufe der hiefür bestimmten Frist mit der zu erlassenden Entscheidung oder Verfügung inne zu halten. Nach fruchtlosem Ablauf der Frist ist ohne Rücksicht auf jenes Einschreiten vorzugehen; der Gegner hat Anspruch auf Ersatz der durch die einstweilige Zulassung verursachten Kosten und Schäden.
+(3) Mit Ausnahme des Beschlusses über den Ersatz der Kosten und Schäden können die im Sinne der vorstehenden Absätze ergehenden gerichtlichen Beschlüsse durch ein abgesondertes Rechtsmittel nicht angefochten werden.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12020170","since":"1898-01-01"} -->
+
+**§. 39.**
+Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Parteien auch auf deren Bevollmächtigte zu beziehen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12020171","since":"1898-01-01"} -->
+
+**Fünfter Titel.**
+**Processkosten.**
+**§. 40.**
+(1) Jede Partei hat die durch ihre Processhandlungen verursachten Kosten zunächst selbst zu bestreiten. Die Kosten solcher gerichtlicher Handlungen, welche von beiden Parteien gemeinschaftlich veranlasst oder vom Gerichte im Interesse beider Parteien auf Antrag oder von amtswegen vorgenommen werden, sind von beiden Parteien gemeinschaftlich zu bestreiten.
+(2) Inwieferne den Parteien ein Anspruch auf Ersatz der von ihnen bestrittenen Kosten zusteht, ist, soweit dieses Gesetz nicht besondere Anordnungen enthält, nach den Bestimmungen dieses Titels zu beurtheilen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12020175","since":"1898-01-01"} -->
+
+**§. 44.**
+(1) Werden thatsächliche Behauptungen oder Beweismittel unter Umständen angebracht, aus welchen das Gericht die Überzeugung gewinnt, dass die Partei imstande war, dieselben früher geltend zu machen, und wird durch die Zulassung eines solchen Vorbringens die Erledigung des Rechtsstreites verzögert, so kann das Gericht auf Antrag oder von amtswegen der Partei, welche ein solches Vorbringen gemacht hat, auch wenn sie obsiegt, den Ersatz der Processkosten ganz oder theilweise auferlegen.
+(2) Dies gilt insbesondere auch von Anführungen und Beweisanbietungen, die bereits in einem von der obsiegenden Partei überreichten vorbereitenden Schriftsatze hätten angebracht werden sollen und deren späteres Vorbringen eine Verzögerung der Verhandlung oder der Erledigung des Rechtsstreites bewirkt hat.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12020176","since":"1898-01-01"} -->
+
+§. 45.
+Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung gegeben und den in der Klage erhobenen Anspruch sofort bei der ersten Tagsatzung anerkannt, so fallen die Processkosten dem Kläger zur Last. Er hat auch die dem Beklagten durch das eingeleitete gerichtliche Verfahren verursachten Kosten zu ersetzen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12020178","since":"1898-01-01"} -->
+
+**§. 46.**
+(1) Besteht der zum Kostenersatz verpflichtete Theil aus mehreren, in der Hauptsache nicht solidarisch haftenden Personen, so ist denselben der Kostenersatz nach Kopftheilen aufzuerlegen. Bei einer erheblichen Verschiedenheit der Betheiligung am Rechtsstreite hat jedoch das Gericht die Ersatzantheile nach dem Verhältnisse dieser Betheiligung zu bestimmen.
+(2) Sofern die zum Kostenersatze verpflichteten Personen nach den Vorschriften des bürgerlichen Rechtes in der Hauptsache solidarisch zu haften haben, erstreckt sich diese Haftung auch auf die dem Gegner zugesprochenen Processkosten. Für die Kosten, welche durch die von einzelnen Betheiligten vorgenommenen besonderen Processhandlungen erwachsen sind, haben die übrigen Betheiligten nicht zu haften.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12020179","since":"1898-01-01"} -->
+
+**§. 47.**
+(1) Die Kosten eines abgeschlossenen Vergleiches sind, wenn nicht etwas anderes vereinbart wird, als gegenseitig aufgehoben anzusehen. Dasselbe gilt von den Kosten des durch Vergleich erledigten Rechtsstreites, soweit deren Ersatz nicht bereits einer der Parteien rechtskräftig auferlegt ist.
+(2) Bleiben Vergleichsverhandlungen erfolglos, so ist die Verpflichtung zum Ersatze der mit denselben verbundenen Kosten von der Entscheidung der Hauptsache abhängig.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12020184","since":"1898-01-01"} -->
+
+§. 52.
+(1) In jedem Urtheile und in den Beschlüssen, welche eine Streitsache für die Instanz vollständig erledigen, ist auch über die Verpflichtung zum Kostenersatze zu entscheiden. In anderen Beschlüssen kann über den Ersatz der Kosten nur insoweit erkannt werden, als die Ersatzpflicht von dem Ausgange der Hauptsache unabhängig ist.
+(2) Ist das Gericht bei Erlassung eines Theilurtheiles nicht in der Lage, hinsichtlich des abgeurtheilten Anspruches oder Theilanspruches zugleich über die Kosten zu entscheiden, so ist im Urtheile auszusprechen, inwieferne eine solche Entscheidung noch einem weiteren Urtheile vorbehalten bleibt.
+(3) Über die Verpflichtung zum Kostenersatze ist auch ohne einen bezüglichen Parteiantrag zu entscheiden, sofern nur das Kostenverzeichnis rechtzeitig vorgelegt wurde (§. 54).
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12020185","since":"1898-01-01"} -->
+
+**§. 53.**
+(1) Gleichzeitig mit der Entscheidung über die Verpflichtung zum Kostenersatze hat das Gericht, sofern nicht die Kosten gegeneinander aufgehoben werden, den Betrag der zu ersetzenden Kosten festzustellen.
+(2) Bei der mündlichen Verkündung des Urtheiles oder eines die Verpflichtung zum Kostenersatze aussprechenden Beschlusses kann jedoch in allen Fällen, in welchen das Urtheil oder der Beschluss noch schriftlich auszufertigen sind, die Festsetzung des Kostenbetrages dieser schriftlichen Ausfertigung vorbehalten werden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12020188","since":"1898-01-01"} -->
+
+**§. 55.**
+Die in einem Urtheile des Processgerichtes erster Instanz oder des Berufungsgerichtes enthaltene Entscheidung über den Kostenpunkt kann ohne gleichzeitige Anfechtung der in der Hauptsache ergangenen Entscheidung nur mittels Recurs angefochten werden.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12020189","since":"1898-01-01"} -->
+
+**Sechster Titel.**
+**Sicherheitsleistung.**
+**Art der Sicherheitsleistung.**
+**§. 56.**
+(1) Die Bestellung einer auf Grund der Bestimmungen dieses Gesetzes zu leistenden Sicherheit erfolgt, wenn die Parteien nichts anderes vereinbaren, durch gerichtlichen Erlag von barem Gelde oder von inländischen Wertpapieren, welche sich nach den hierüber bestehenden Vorschriften zur Anlegung der Gelder von Minderjährigen eignen, und nur in Ermanglung solcher durch den gerichtlichen Erlag von anderen inländischen, an einer Börse notirten Wertpapieren, welche nach richterlichem Ermessen genügende Deckung bieten. Die Wertpapiere dürfen nicht außer Curs gesetzt und müssen mit den laufenden Zins- oder Gewinnantheilscheinen und Talons versehen sein. Sie sind nach dem Curse des Erlagstages zu berechnen.
+(2) Nach Ermessen des Gerichtes können insbesondere auch Einlagebücher einer inländischen Sparkasse oder einer inländischen landwirtschaftlichen oder sonstigen Vorschusskasse behufs Bewirkung einer Sicherheitsleistung zugelassen werden. Eine Sicherheitsleistung mittels einer gesetzlichen Sicherheit bietenden Hypothek an einem inländischen Grundstücke oder durch zahlungsfähige Bürgen, die ihren allgemeinen Gerichtsstand im Inlande haben, kann der Richter zulassen, wenn eine andere Art der Sicherheit von dem zur Sicherheitsleistung Verpflichteten nicht oder nur schwer beschafft werden kann.
+(3) Mit dem gerichtlichen Erlage wird an dem Gegenstande desselben ein Pfandrecht für den Anspruch begründet, in Ansehung dessen die Sicherheitsleistung erfolgt.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12020191","since":"1898-01-01"} -->
+
+**§. 58.**
+Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger während des Rechtsstreites die Eigenschaft eines Inländers verliert oder die Voraussetzung, unter welcher der Ausländer von der Sicherheitsleistung befreit war, wegfällt und nicht ein zur Deckung ausreichender Theil des erhobenen Anspruches unbestritten ist.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12020192","since":"1898-01-01"} -->
+
+§. 59.
+(1) Außer den beiden Fällen des §. 58 muss der Antrag auf Sicherheitsleistung für Processkosten bei sonstigem Ausschlusse in der ersten Tagsatzung und vor Einlassung in die Hauptsache gestellt werden.
+(2) In dem Antrage ist stets die Höhe der Sicherheitssumme anzugeben. Über den Antrag ist durch Beschluss zu entscheiden.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12020193","since":"1898-01-01"} -->
+
+**§. 60.**
+(1) Wird dem Antrage stattgegeben, so ist zugleich der Betrag der zu leistenden Sicherheit und die Frist zu bestimmen, binnen welcher dieser Betrag gerichtlich zu erlegen oder die Unfähigkeit zum Erlage vom Kläger eidlich zu bekräftigen ist.
+(2) Bei Bestimmung der Höhe der Sicherheitssumme sind die Kosten, welche der Beklagte zu seiner Vertheidigung wahrscheinlich aufzuwenden haben wird, nicht aber auch die durch eine etwaige Widerklage erwachsenden Kosten in Anschlag zu bringen. Zum Zwecke der eidlichen Bekräftigung seiner Unfähigkeit zum Erlage der Sicherheitssumme hat der Kläger bei dem Processgerichte innerhalb der ihm hiezu offen gestellten Frist um Anberaumung einer Tagsatzung anzusuchen. Die Ablegung des Eides kann bei dem Gerichte des Wohnsitzes oder Aufenthaltes des Klägers erfolgen.
+(3) In der dem Kläger zuzustellenden schriftlichen Ausfertigung des Beschlusses ist ihm zu eröffnen, dass im Falle fruchtlosen Ablaufes der im Absatze 1 erwähnten Frist die Klage auf Antrag des Beklagten vom Gerichte für zurückgenommen erklärt, oder, wenn der Antrag während des Rechtsmittelverfahrens gestellt wird (§. 58), das vom Kläger eingelegte Rechtsmittel als zurückgezogen angesehen würde. Beides geschieht mittels Beschluss; der Beschlussfassung hat die mündliche oder schriftliche Einvernehmung des Klägers vorauszugehen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12020194","since":"1898-01-01"} -->
+
+**§. 61.**
+(1) Wird ein Antrag auf Sicherheitsleistung für Processkosten rechtzeitig gestellt, so ist der Beklagte bis zur Entscheidung über denselben zur Fortsetzung des Verfahrens in der Hauptsache nicht verpflichtet.
+(2) Wird der Antrag abgewiesen, so kann die Fortsetzung dieses Verfahrens vom Gerichte angeordnet werden, ohne dass die Rechtskraft des abweisenden Beschlusses abgewartet werden muss. Gegen diese Anordnung findet ein Recurs nicht statt.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12020195","since":"1898-01-01"} -->
+
+**§. 62.**
+(1) Nach rechtzeitigem Erlage der Sicherheitssumme oder Ableistung des Eides ist das Verfahren in der Hauptsache auf Antrag einer Partei fortzusetzen.
+(2) Ergibt sich im Laufe des Rechtsstreites, dass die geleistete Sicherheit nicht hinreicht, so kann der Beklagte die Ergänzung derselben beantragen, sofern nicht ein zur Deckung ausreichender Theil des erhobenen Anspruches unbestritten ist. Einem solchen Antrage kommt aufschiebende Wirkung nicht zu; der Beschluss, wodurch die Ergänzung der Sicherheit angeordnet wird, ist nach eingetretener Rechtskraft vollstreckbar.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12020207","since":"1898-01-01"} -->
+
+**Zweiter Abschnitt.**
+**Verfahren.**
+**Erster Titel.**
+**Schriftsätze.**
+**§. 74.**
+Die eine Streitsache betreffenden, außerhalb der mündlichen Verhandlung vorzubringenden Anträge, Gesuche oder Mittheilungen erfolgen, soweit das Gesetz nicht ein Anbringen zu Protokoll gestattet, mittels Schriftsätzen.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12020209","since":"1898-01-01"} -->
+
+§. 76.
+In jedem Schriftsatze sind ferner die thatsächlichen Verhältnisse, durch welche die im Schriftsatze gestellten Anträge begründet werden, in knapper, übersichtlicher Fassung gedrängt darzustellen und, wenn es eines Beweises oder einer Glaubhaftmachung dieser Anführungen bedarf, auch die Beweismittel im Einzelnen zu bezeichnen, deren man sich behufs Erbringung dieses Nachweises oder behufs Glaubhaftmachung bedienen will.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12020210","since":"1898-01-01"} -->
+
+**§. 77.**
+(1) Wenn über den im Schriftsatze gestellten Antrag mündlich verhandelt werden soll, sind dem Schriftsatze nur Abschriften der Urkunden beizulegen, auf welche im Schriftsatze Bezug genommen wird; falls nur einzelne Theile einer Urkunde in Betracht kommen, genügt die Beifügung eines Auszuges, welcher den Eingang, die zur Sache gehörende Stelle, den Schluss, das Datum und die Unterschriften enthält.
+(2) Sind die Urkunden dem Gegner bereits bekannt oder von bedeutendem Umfange, so ist es ausreichend, wenn im Schriftsatze die Urkunden genau bezeichnet und das Anerbieten gemacht wird, deren Einsicht dem Gegner zu gewähren, oder dieselben dem Gerichte auf Verlangen vorzulegen.
+(3) Befinden sich die Urkunden nicht in den Händen der Partei, so hat sie anzugeben, auf welche Weise die Herbeischaffung dieser Urkunden zu veranlassen sei.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12020214","since":"1898-01-01"} -->
+
+**§. 81.**
+(1) Sofern nach den Bestimmungen dieses Gesetzes ein Exemplar des überreichten Schriftsatzes dem Gegner zuzustellen ist, sind demselben auch Abschriften der Beilagen des Schriftsatzes anzuschließen.
+(2) Die bei dem Gerichte zurückbehaltenen Urschriften von Beilagen sind dem Gegner auf sein Verlangen jederzeit zur Einsichtnahme vorzulegen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12020215","since":"1898-01-01"} -->
+
+**§. 82.**
+(1) Wenn eine Partei in einem Schriftsatze auf in ihren Händen befindliche Urkunden Bezug genommen hat, ist sie auf Verlangen des Gegners verpflichtet, diese Urkunden in Urschrift innerhalb drei Tagen bei Gericht niederzulegen und den Gegner hievon zu benachrichtigen. Der Gegner kann sodann die Urkunden innerhalb drei Tagen nach empfangener Benachrichtigung einsehen und davon Abschrift nehmen.
+(2) Die Frist zur Einsichtnahme kann, wenn die Partei die Urkunde erweislich dringend benöthigt, vom Gerichte und im Verfahren vor Gerichtshöfen vom Vorsitzenden des Senates, dem die Rechtssache zugewiesen ist, auf Antrag entsprechend abgekürzt werden. Gegen den über einen solchen Antrag ergehenden Beschluss findet ein Rechtsmittel nicht statt.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12020224","since":"1898-01-01"} -->
+
+**§. 91.**
+Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Personen (Zustellungsorgane) zur Beschwerde Anlass gibt, so hat der Vorsitzende des Senates, der mit der Aufsicht über die Gerichtskanzlei betraute Richter oder der Gerichtsvorsteher, sobald er hievon Kenntnis erlangt, das Geeignete zu veranlassen, um Abhilfe zu gewähren. Der Beschwerdegrund kann mündlich angezeigt werden.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12020226","since":"1898-01-01"} -->
+
+§. 93.
+(1) Hat eine Partei für einen Rechtsstreit Processvollmacht ertheilt, so haben bis zur Aufhebung der Processvollmacht (§. 36) alle diesen Rechtsstreit betreffenden Zustellungen an den namhaft gemachten Bevollmächtigten zu geschehen.
+(2) In Rechtssachen, die sich auf den Betrieb des Handelsgewerbes einer Person beziehen, kann die Zustellung für den Principal an den Procuristen geschehen.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR12020249","since":"1898-01-01"} -->
+
+**Zustellung an den Curator.**
+**§. 116.**
+Für Personen, an welche die Zustellung wegen Unbekanntheit des Aufenthaltes nur durch öffentliche Bekanntmachung geschehen könnte, hat das Gericht auf Antrag oder von amtswegen einen Curator zu bestellen (§. 9), wenn diese Personen infolge der an sie zu bewirkenden Zustellung zur Wahrung ihrer Rechte eine Processhandlung vorzunehmen hätten und insbesondere, wenn das zuzustellende Schriftstück eine Ladung derselben enthält.
+
+## § 118
+<!-- {"label":"§ 118","id":"NOR12020251","since":"1898-01-01"} -->
+
+§. 118.
+(1) Die Zustellung gilt mit Vornahme des Anschlages und der ihr nachfolgenden Einhändigung des zuzustellenden Schriftstückes an den Curator als vollzogen.
+(2) Die Kosten der Bekanntmachung und der Curatorsbestellung sind unbeschadet eines Anspruches auf Ersatz von der Partei zu bestreiten, durch deren Processhandlung beides veranlasst wurde.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12020256","since":"1898-01-01"} -->
+
+**Dritter Titel.**
+**Fristen und Tagsatzungen.**
+**Fristen.**
+**§. 123.**
+Soweit die Dauer der Fristen zur Vornahme von Processhandlungen nicht unmittelbar durch das Gesetz bestimmt wird (gesetzliche Fristen), hat sie der Richter mit Rücksicht auf die Erfordernisse und die Beschaffenheit des einzelnen Falles festzusetzen (richterliche Fristen).
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12020257","since":"1898-01-01"} -->
+
+**§. 124.**
+Der Lauf einer richterlichen Frist beginnt, sofern nicht bei Festsetzung derselben etwas anderes bestimmt wurde, mit Zustellung des die Frist anordnenden Beschlusses an die Partei, welcher die Frist zugute kommt; wenn es aber einer Zustellung des Beschlusses nicht bedarf, mit der Verkündung des Beschlusses.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12020258","since":"1898-01-01"} -->
+
+**§. 125.**
+(1) Bei Berechnung einer Frist, welche nach Tagen bestimmt ist, wird der Tag nicht mitgerechnet, in welchen der Zeitpunkt oder die Ereignung fällt, nach der sich der Anfang der Frist richten soll.
+(2) Nach Wochen, Monaten oder Jahren bestimmte Fristen enden mit dem Ablaufe desjenigen Tages der letzten Woche oder des letzten Monates, welcher durch seine Benennung oder Zahl dem Tage entspricht, an welchem die Frist begonnen hat. Fehlt dieser Tag in dem letzten Monate, so endet die Frist mit Ablauf des letzten Tages dieses Monates.
+(3) Das Ende einer Frist kann auch durch Angabe eines bestimmten Kalendertages bezeichnet werden.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR12020259","since":"1898-01-01"} -->
+
+§. 126.
+(1) Der Beginn und Lauf von gesetzlichen und richterlichen Fristen wird durch Sonn- und Feiertage nicht behindert.
+(2) Fällt das Ende einer Frist auf einen Sonntag oder Feiertag, so ist der nächste Werktag als letzter Tag der Frist anzusehen.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12020261","since":"1898-01-01"} -->
+
+**§. 128.**
+(1) Gesetzliche Fristen, mit Ausnahme derjenigen, deren Verlängerung das Gesetz ausdrücklich untersagt (Nothfristen), sowie die richterlichen Fristen, hinsichtlich welcher in diesem Gesetze nichts anderes bestimmt ist, können vom Gerichte verlängert werden. Eine Verlängerung von Fristen durch Übereinkommen der Parteien ist unzulässig.
+(2) Das Gericht kann eine solche Verlängerung auf Antrag bewilligen, wenn die Partei, welcher die Frist zugute kommt, aus unabwendbaren oder doch sehr erheblichen Gründen an der rechtzeitigen Vornahme der befristeten Processhandlung gehindert ist und insbesondere ohne die Fristverlängerung einen nicht wieder gutzumachenden Schaden erleiden würde.
+(3) Der Antrag muss vor Ablauf der zu verlängernden Frist bei Gericht angebracht werden. Über den Antrag kann ohne vorhergehende mündliche Verhandlung entschieden werden; vor Bewilligung der wiederholten Verlängerung einer Frist ist jedoch, wenn der Antrag nicht von beiden Parteien einverständlich gestellt wird, der Gegner einzuvernehmen.
+(4) Die zur Rechtfertigung des Antrages angeführten Umstände sind dem Gerichte auf Verlangen glaubhaft zu machen. Mangels hinreichender Begründung ist der Antrag zu verwerfen.
+(5) Bei Verlängerung der Frist ist stets zugleich der Tag zu bestimmen, an welchem die verlängerte Frist endet.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12020263","since":"1898-01-01"} -->
+
+**Tagsatzungen.**
+**§. 130.**
+(1) Die Anberaumung von Tagsatzungen erfolgt, sofern das Gesetz nichts anderes anordnet, auf Antrag einer Partei. Vorbehaltlich besonderer in diesem Gesetze enthaltener Bestimmungen obliegt die Anberaumung der Tagsatzung einschließlich der Festsetzung von Ort, Tag und Stunde der Tagsatzung dem Gerichte.
+(2) Die Anberaumung einer Tagsatzung, sowie jede Ladung zu einer Tagsatzung kann durch ein abgesondertes Rechtsmittel nicht angefochten werden.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR12020265","since":"1898-01-01"} -->
+
+§. 132.
+(1) Die Tagsatzungen werden, sofern das Gesetz nichts anderes bestimmt, im Gerichtshause abgehalten.
+(2) Tagsatzungen zur mündlichen Verhandlung können an einem Orte außerhalb des Gerichtshauses anberaumt werden, wenn die Verhandlung an diesem Orte leichter durchgeführt oder hiedurch ein größerer Kostenaufwand vermieden werden kann.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12020267","since":"1898-01-01"} -->
+
+**§. 134.**
+Tagsatzungen können nur durch richterliche Entscheidung verlegt werden (Erstreckung). Solche Erstreckung kann auf Antrag oder von amtswegen stattfinden:
+- 1. wenn sich dem rechtzeitigen Erscheinen einer oder beider Parteien oder der Aufnahme oder Fortsetzung der Verhandlung zwischen ihnen ein für sie unübersteigliches oder doch ein sehr erhebliches Hindernis entgegenstellt und insbesondere ohne die Erstreckung eine Partei einen nicht wieder gut zu machenden Schaden erleiden würde;
+- 2. wenn das Gericht durch anderweitige unaufschiebbare amtliche Obliegenheiten oder aus sonstigen wichtigen Gründen an der Aufnahme oder Fortsetzung der Verhandlung behindert ist;
+- 3. wenn eine nicht sofort vor dem Processgerichte vollziehbare, für die Weiterführung der Verhandlung jedoch wesentliche Beweisaufnahme angeordnet wird oder sich behufs Fortsetzung und Durchführung der Verhandlung die Herbeischaffung von Urkunden, Auskunftssachen oder Augenscheinsgegenständen nothwendig erweist;
+- 4. wenn die Verhandlung bei der vom Gerichte hiezu anberaumten Tagsatzung auch ohne Dazwischenkunft der vorerwähnten Hindernisse nicht zum Abschlusse gebracht werden kann.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12020268","since":"1898-01-01"} -->
+
+**§. 135.**
+(1) Der Antrag auf Erstreckung einer Tagsatzung ist im Falle des §. 134, Z 1, auch dann, wenn er von beiden Parteien einverständlich gestellt wird, durch Angabe der das Erscheinen oder die Aufnahme oder Fortsetzung der Verhandlung hindernden Umstände zu rechtfertigen. Die zur Begründung des Antrages angeführten Umstände sind dem Gerichte auf Verlangen glaubhaft zu machen.
+(2) Mangels hinreichender Begründung ist der Antrag zu verwerfen.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12020269","since":"1898-01-01"} -->
+
+**§. 136.**
+(1) Der Antrag auf Erstreckung einer Tagsatzung kann bei dieser Tagsatzung selbst oder vor Beginn derselben gestellt werden.
+(2) Im ersteren Falle ist über den Antrag, nach Anhörung des anwesenden Gegners, ohne Aufschub durch Beschluss zu entscheiden und, wenn die Erstreckung verweigert wird, ohne weitere Unterbrechung die Verhandlung aufzunehmen oder fortzusetzen. Gegen die Partei, welche sich vor der Entscheidung entfernt hat oder nach Zurückweisung des Antrages sich weigert, zur Sache zu verhandeln, treten die Rechtsfolgen der Versäumung der Tagsatzung ein.
+(3) Auf Erstreckungsanträge, welche vor der Tagsatzung einlangen, finden die Bestimmungen des §. 128 Absatz 3, entsprechende Anwendung.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR12020270","since":"1898-01-01"} -->
+
+**§. 137.**
+(1) Wird eine Tagsatzung erstreckt, so ist vom Gerichte Tag und Stunde der neuerlichen Tagsatzung den Parteien, wenn thunlich, sofort mündlich bekanntzugeben. Andernfalls hat die Verständigung mittels Rubrik zu geschehen.
+(2) Diese Bestimmung hat insbesondere auch Anwendung zu finden, wenn die Erstreckung einer Tagsatzung zum Zwecke einer Beweisaufnahme erfolgt.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12020271","since":"1898-01-01"} -->
+
+**§. 138.**
+Wenn nicht wegen einer Veränderung in der Besetzung des Gerichtes eine neuerliche Verhandlung stattfinden muss, hat im Falle der Erstreckung einer Tagsatzung der Richter oder der Vorsitzende des Senates, vor welchem die Verhandlung stattfindet, bei der späteren Tagsatzung die wesentlichen Ergebnisse der früheren mündlichen Verhandlung auf Grund des Verhandlungsprotokolles und der sonst zu berücksichtigenden Processacten mündlich vorzuführen und die Fortsetzung der abgebrochenen Verhandlung hieran anzuknüpfen.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12020273","since":"1898-01-01"} -->
+
+**Gemeinsame Bestimmungen.**
+**§. 140.**
+(1) Wenn die Bestimmung von Fristen oder die Anberaumung von Tagsatzungen nicht in einer Entscheidung des Gerichtes oder bei einer mündlichen Verhandlung erfolgt, obliegt sie im Verfahren vor Gerichtshöfen dem Vorsitzenden des Senates, dem die Rechtssache zugewiesen ist.
+(2) Gleiches gilt von der Entscheidung über einen Antrag auf Verlängerung oder Abkürzung einer Frist oder auf Erstreckung einer Tagsatzung, falls nicht der Antrag während einer mündlichen Verhandlung gestellt wird.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12020274","since":"1898-01-01"} -->
+
+**§. 141.**
+Die erste Verlängerung einer Frist und die erste Erstreckung einer Tagsatzung kann durch ein Rechtsmittel nicht angefochten werden, soferne die bewilligte Fristverlängerung die Dauer der ursprünglichen Frist und die bewilligte Erstreckung der Tagsatzung die Dauer von vier Wochen nicht überschreitet. Gegen die Verweigerung der Abkürzung einer Frist ist ein Rechtsmittel ausgeschlossen.
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR12020276","since":"1898-01-01"} -->
+
+**§. 143.**
+Die in diesem Titel dem Gerichte oder dem Vorsitzenden des Senates beigelegten Befugnisse stehen auch dem beauftragten oder ersuchten Richter in Ansehung der von demselben zu bestimmenden Fristen und Tagsatzungen zu.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12020277","since":"1898-01-01"} -->
+
+**Vierter Titel.**
+**Folgen der Versäumung, Wiedereinsetzung in den vorigen Stand.**
+**Folgen der Versäumung.**
+**§. 144.**
+Die Versäumung einer Processhandlung hat, unbeschadet der in diesem Gesetze für einzelne Fälle bestimmten weiteren Wirkungen, zur Folge, dass die Partei von der vorzunehmenden Processhandlung ausgeschlossen wird.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12020278","since":"1898-01-01"} -->
+
+**§. 145.**
+(1) Einer Androhung der gesetzlichen Folgen der Versäumung bedarf es nur in den im Gesetze besonders bezeichneten Fällen. Diese Folgen treten von selbst ein, sofern nicht durch die Bestimmungen dieses Gesetzes ihr Eintritt von einem auf Verwirklichung der Rechtsnachtheile der Versäumung gerichteten Antrage abhängig gemacht ist.
+(2) Im letzteren Falle kann die versäumte Processhandlung, wenn für dieselbe eine Frist bestimmt war, bis zu dem Tage, an welchem der Antrag bei Gericht gestellt wurde, wenn aber die versäumte Processhandlung bei einer Tagsatzung vorzunehmen war, bis zum Schlusse der über den Antrag auf Verwirklichung der Versäumungsfolgen stattfindenden Verhandlung nachgeholt werden.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12020280","since":"1898-01-01"} -->
+
+**§. 147.**
+(1) Der Antrag auf Bewilligung der Wiedereinsetzung ist ohne weiteres Verfahren zurückzuweisen, solange die Partei die versäumte Processhandlung im Sinne des §. 145, Absatz 2, unmittelbar nachholen kann.
+(2) Wird von derselben Partei die Wiedereinsetzung gegen eine infolge Versäumung ergangenes Urtheil und die Wiedereinsetzung gegen den Ablauf der Frist zur Berufung wider dieses Urtheil beantragt, so ist das Verfahren über letzteren Wiedereinsetzungsantrag bis nach rechtskräftiger Entscheidung über das erstere Wiedereinsetzungsbegehren aufzuschieben.
+(3) Dem Antrage auf Bewilligung der Wiedereinsetzung ist nicht stattzugeben, wenn die Partei wegen der zur Rechtfertigung des Wiedereinsetzungsantrages angeführten Behinderungen um Verlängerung der Frist oder Verlegung der Tagsatzung hätte einschreiten können, oder wenn diese Behinderungen bereits wieder zu einer Zeit weggefallen sind, da die Partei gemäß §. 145, Absatz 2, die Processhandlung selbst noch hätte nachholen können.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR12020281","since":"1898-01-01"} -->
+
+**§. 148.**
+(1) Der Antrag auf Bewilligung der Wiedereinsetzung ist bei dem Gerichte anzubringen, bei welchem die versäumte Processhandlung vorzunehmen war.
+(2) Der Antrag muss, sofern das Gesetz nichts anderes bestimmt, innerhalb vierzehn Tagen gestellt werden. Diese Frist beginnt mit dem Tage, an welchem das Hindernis, welches die Versäumung verursachte, weggefallen ist; sie kann nicht verlängert werden.
+(3) Offenbar verspätet eingebrachte Anträge sind ohne weiteres Verfahren zurückzuweisen.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12020283","since":"1898-01-01"} -->
+
+**§. 150.**
+(1) Durch die Bewilligung der Wiedereinsetzung tritt der Rechtsstreit in die Lage zurück, in welcher er sich vor dem Eintritte der Versäumung befunden hat. Ein infolge der Versäumung bereits erlassenes Urtheil ist bei Bewilligung der Wiedereinsetzung aufzuheben.
+(2) Wurde eine Tagsatzung versäumt, so kann schon bei der zur Verhandlung über den Wiedereinsetzungsantrag anberaumten Tagsatzung das Verfahren über den Antrag auf Bewilligung der Wiedereinsetzung mit der Verhandlung, zu deren Vornahme die versäumte Tagsatzung bestimmt war, verbunden oder doch im Falle der Bewilligung des Wiedereinsetzungsantrages sogleich diese Verhandlung vorgenommen werden.
+
+## § 152
+<!-- {"label":"§ 152","id":"NOR12020285","since":"1898-01-01"} -->
+
+**§. 152.**
+(1) Durch den Antrag auf Bewilligung der Wiedereinsetzung in den vorigen Stand wird der Fortgang des Rechtsstreites nicht gehemmt. Das Gericht kann jedoch auf Antrag dessen einstweilige Unterbrechung anordnen, um der voraussichtlich zu bewilligenden Wiedereinsetzung vollen Erfolg zu sichern, und wenn zugleich die Unterbrechung des Processes dem Gegner des Wiedereinsetzungswerbers einen erheblichen Nachtheil nicht zufügt.
+(2) Wird der Rechtsstreit zu dieser Zeit in einer höheren Instanz verhandelt, so ist dieselbe von der angeordneten einstweiligen Unterbrechung des Rechtsmittelverfahrens sofort zu verständigen.
+(3) Nach Erledigung des Wiedereinsetzungsantrages ist das unterbrochene Verfahren auf Antrag oder von amtswegen aufzunehmen.
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR12020286","since":"1898-01-01"} -->
+
+**§. 153.**
+Gegen die Entscheidung, wodurch die Wiedereinsetzung in den vorigen Stand bewilligt wird, ist ein Rechtsmittel nicht zulässig.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12020287","since":"1898-01-01"} -->
+
+**§. 154.**
+Der Partei, welche die Wiedereinsetzung beantragt hat, ist ohne Rücksicht darauf, ob dem Antrage stattgegeben wurde oder nicht, der Ersatz aller Kosten, welche dem Gegner durch die Versäumung und durch die Verhandlung über den Wiedereinsetzungsantrag verursacht sind, sowie der Ersatz der Kosten des infolge der Wiedereinsetzung unwirksam gewordenen Verfahrens aufzuerlegen.
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR12020289","since":"1898-01-01"} -->
+
+**§. 156.**
+(1) Erscheint keiner der geladenen Rechtsnachfolger, so ist das Verfahren bei genügender Bescheinigung der behaupteten Rechtsnachfolge auf Antrag des Gegners vom Gerichte durch Beschluss als von den Rechtsnachfolgern der verstorbenen Partei aufgenommen zu erklären.
+(2) Bei der Tagsatzung, in welcher der die Aufnahme des Verfahrens betreffende Beschluss verkündet wurde, kann gleich das Verfahren in der Hauptsache aufgenommen werden.
+
+## § 157
+<!-- {"label":"§ 157","id":"NOR12020290","since":"1898-01-01"} -->
+
+**§. 157.**
+Wenn die geladenen Rechtsnachfolger oder einzelne derselben bei der Tagsatzung erscheinen und die Verpflichtung, in den Process einzutreten, bestreiten, hat das Gericht hierüber nach mündlicher Verhandlung zu entscheiden. Falls das Gericht im Sinne einer Verpflichtung zur Aufnahme des Verfahrens entscheidet, kann nach Verkündung dieser Entscheidung in der nämlichen Tagsatzung nach Lage der Sache das Verfahren in der Hauptsache aufgenommen oder fortgesetzt werden. Dies hat insbesondere zu gelten, wenn ein Recurs gegen den verkündeten Beschluss voraussichtlich ohne Erfolg bleiben dürfte.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR12020292","since":"1898-01-01"} -->
+
+Concurseröffnung.
+§. 159.
+Inwiefern bei Eröffnung des Concurses über das Vermögen einer Partei eine Unterbrechung des Verfahrens eintritt, wird durch die Concursordnung bestimmt.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12020294","since":"1898-01-01"} -->
+
+**Einstellung der Amtsthätigkeit des Gerichtes.**
+**§. 161.**
+(1) Hört infolge eines Krieges oder eines anderen Ereignisses die Thätigkeit eines Gerichtes auf, so wird das Verfahren in allen bei diesem Gerichte anhängigen Rechtssachen für die Dauer jenes Zustandes unterbrochen.
+(2) Nach Wegfall des Hindernisses kann jede der beiden Parteien die Aufnahme des Verfahrens erwirken.
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12020295","since":"1898-01-01"} -->
+
+**Zufällige Verhinderung einer Partei.**
+**§. 162.**
+(1) Wenn sich eine Partei zu Kriegszeiten im Militärdienste befindet, oder wenn sie sich an einem Orte aufhält, der durch obrigkeitliche Anordnung, durch Krieg oder durch andere Ereignisse von dem Verkehre mit dem Gerichte abgeschnitten ist, bei welchem die Rechtssache anhängig ist, und wenn zugleich die Besorgnis besteht, dass diese Umstände die Processführung zu Ungunsten der abwesenden Partei beeinflussen könnten, so kann selbst in dem Falle, dass die abwesende Partei durch eine mit Processvollmacht ausgestattete Person vertreten ist, auf Antrag oder von amtswegen die Unterbrechung des Verfahrens bis zur Beseitigung des Hindernisses angeordnet werden.
+(2) Ein darauf gerichteter Antrag ist bei dem Gerichte anzubringen, bei welchem die Rechtssache anhängig ist; er kann auch zu Protokoll erklärt werden. Die Entscheidung erfolgt ohne vorhergehende mündliche Verhandlung; das Gericht kann jedoch vor der Entscheidung die zur Aufklärung nothwendigen Erhebungen einleiten.
+(3) Die Aufnahme des unterbrochenen Verfahrens kann von jeder der Parteien erwirkt werden.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12020296","since":"1898-01-01"} -->
+
+**Wirkung der Unterbrechung.**
+**§. 163.**
+(1) Die Unterbrechung des Verfahrens hat die Wirkung, dass während der Dauer der Unterbrechung Ladungen zur Verhandlung der Streitsache nicht erfolgen können, die etwa schon früher für die Zeit nach Eintritt der Unterbrechung ergangenen Ladungen ihre Wirksamkeit verlieren und endlich der Lauf einer jeden Frist zur Vornahme einer Processhandlung aufhört. Mit Aufnahme des Verfahrens beginnt die volle Frist von neuem zu laufen.
+(2) Die während der Unterbrechung von einer Partei in Ansehung der anhängigen Streitsache vorgenommenen Processhandlungen sind der anderen Partei gegenüber ohne rechtliche Wirkung.
+(3) Durch die nach dem Schlusse einer mündlichen Verhandlung eintretende Unterbrechung wird die Verkündung der auf Grund dieser Verhandlung zu erlassenden Entscheidung nicht gehindert.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12020297","since":"1898-01-01"} -->
+
+**Aufnahme des unterbrochenen Verfahrens.**
+**§. 164.**
+Die Aufnahme eines unterbrochenen Verfahrens wird, soferne in den vorstehenden Bestimmungen nichts anderes angeordnet ist, durch den Antrag auf Anberaumung einer Tagsatzung zur mündlichen Verhandlung oder zur Fortsetzung der mündlichen Verhandlung, wenn aber die Unterbrechung während des Laufes einer Frist zur Vornahme einer Processhandlung eintrat, durch den Antrag auf neuerliche Bestimmung einer Frist für diese Processhandlung eingeleitet. Das Erlöschen des Unterbrechungsgrundes ist glaubhaft zu machen. Diese Bestimmungen gelten insbesondere auch, wenn wegen des Todes einer Partei im Sinne des §. 811 a. b. G. B. oder aus anderen Gründen für deren Verlassenschaft ein Curator bestellt worden ist; die Aufnahme kann nicht bloß vom Curator, sondern auch vom Gegner der verstorbenen Partei beantragt werden.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR12020298","since":"1898-01-01"} -->
+
+**§. 165.**
+(1) Der gemäß §. 164 behufs Erwirkung der Aufnahme des Verfahrens erforderliche Antrag ist bei dem Gerichte zu stellen, bei welchem die Rechtssache zur Zeit des Eintrittes des Unterbrechungsgrundes anhängig war.
+(2) Die Entscheidung über die in §. 164 bezeichneten Anträge erfolgt ohne vorhergehende mündliche Verhandlung; es kann jedoch das Gericht vor dieser Entscheidung den Gegner einvernehmen, wenn das Erlöschen des Unterbrechungsgrundes zweifelhaft erscheint.
+(3) Bei Anberaumung einer Tagsatzung zur Verhandlung über den Aufnahmeantrag (§. 155), sowie in den Beschlüssen, durch welche einem gemäß §§. 158, 159, 160, 161, 162 und 164 gestellten Aufnahmeantrage stattgegeben oder das Verfahren von amtswegen aufgenommen wird, sind den Parteien die im Falle der Versäumung eintretenden Folgen anzukündigen.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12020299","since":"1898-01-01"} -->
+
+**§. 166.**
+(1) In den Fällen der §§. 156, 157 und 158 Absatz 3, ist der Zeitpunkt, mit welchem das Verfahren als aufgenommen zu gelten hat, in der über die Verpflichtung zur Aufnahme des Verfahrens ergehenden Entscheidung anzugeben, wenn nicht das Verfahren in der Hauptsache gleich bei der zur Verhandlung über den Aufnahmeantrag anberaumten Tagsatzung aufgenommen wurde.
+(2) In allen anderen Fällen ist dieser Zeitpunkt, sofern nicht die Vorschriften des §. 160 zur Anwendung kommen, in der Entscheidung über den Aufnahmeantrag oder in dem Beschlusse, durch welchen das Verfahren von amtswegen aufgenommen wird, vom Gerichte zu bestimmen.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12020300","since":"1898-01-01"} -->
+
+**§. 167.**
+Die vorstehenden Bestimmungen haben sinngemäß zur Anwendung zu kommen, wenn nach dem gegenwärtigen Gesetze aus anderen als den in diesem Titel bezeichneten Gründen eine Unterbrechung des Verfahrens stattzufinden hat und hierüber nichts Abweichendes angeordnet ist.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12020301","since":"1898-01-01"} -->
+
+**Ruhen des Verfahrens.**
+**§. 168.**
+Die Parteien können vereinbaren, dass das Verfahren ruhen solle; eine solche Vereinbarung ist erst von dem Zeitpunkte an wirksam, in welchem sie dem Gerichte von beiden Parteien angezeigt wurde. Mit dem Ruhen des Verfahrens sind die Rechtswirkungen einer Unterbrechung des Verfahrens mit der Ausnahme verbunden, dass der Lauf von Nothfristen nicht aufhört. Das Ruhen des Verfahrens hat außerdem zur Folge, dass das Verfahren vor Ablauf von drei Monaten seit der Anzeige der getroffenen Vereinbarung nicht aufgenommen werden kann.
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR12020302","since":"1898-01-01"} -->
+
+**§.169.**
+Das Ruhen des Verfahrens dauert so lange, bis von einer der Parteien die Anberaumung einer Tagsatzung zur mündlichen Verhandlung oder, wenn das Verfahren während des Laufes einer Frist zur Vornahme einer Processhandlung eingestellt wurde, die neuerliche Bestimmung einer Frist für diese Processhandlung beantragt wird. Geschieht dies vor Ablauf der dreimonatigen Frist (§. 168) oder der zwischen den Parteien für das Ruhen des Verfahrens vereinbarten Zeit, so hat das Gericht den bezüglichen Antrag von amtswegen oder auf Begehren des Gegners ohne Verhandlung zurückzuweisen oder die Unwirksamkeit der etwa verfolgten Anberaumung einer Tagsatzung oder Fristbestimmung auszusprechen.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12020304","since":"1898-01-01"} -->
+
+Dritter Abschnitt.
+Mündliche Verhandlung.
+Erster Titel.
+Öffentlichkeit.
+§. 171.
+(1) Die Verhandlung vor dem erkennenden Gerichte, einschließlich der Verkündung der richterlichen Entscheidung, erfolgt öffentlich.
+(2) Als Zuhörer haben nur erwachsene unbewaffnete Personen Zutritt. Personen, welche vermöge ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind, darf der Zutritt nicht verweigert werden.
+
+## § 172
+<!-- {"label":"§ 172","id":"NOR12020305","since":"1898-01-01"} -->
+
+**§. 172.**
+(1) Die Öffentlichkeit ist auszuschließen, wenn durch sie die Sittlichkeit oder die öffentliche Ordnung gefährdet erscheint, oder wenn die begründete Besorgnis besteht, dass die Öffentlichkeit der Verhandlung zum Zwecke der Störung der Verhandlung oder der Erschwerung der Sachverhaltsfeststellung missbraucht werden würde.
+(2) Überdies kann das Gericht auf Antrag auch nur einer der Parteien die Öffentlichkeit ausschließen, wenn zum Zwecke der Entscheidung des Rechtsstreites Thatsachen des Familienlebens erörtert und bewiesen werden müssen.
+(3) Der Ausschluss der Öffentlichkeit kann für die ganze Verhandlung oder für einzelne Theile derselben stattfinden; auf die Verkündung des Urtheiles darf er sich in keinem Falle erstrecken. Insoweit die Öffentlichkeit einer Verhandlung ausgeschlossen wird, ist die öffentliche Verlautbarung des Inhaltes der Verhandlung untersagt.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR12020306","since":"1898-01-01"} -->
+
+**§. 173.**
+(1) Die Verhandlung über einen Antrag auf Ausschließung der Öffentlichkeit erfolgt in nicht öffentlicher Sitzung.
+(2) Der Beschluss über die Ausschließung der Öffentlichkeit muss öffentlich verkündet werden. Gegen denselben ist ein abgesondertes Rechtsmittel nicht zulässig.
+
+## § 175
+<!-- {"label":"§ 175","id":"NOR12020308","since":"1898-01-01"} -->
+
+**§. 175.**
+(1) Das Erfordernis der Öffentlichkeit der Verhandlung gilt nicht für die nach den Vorschriften dieses Gesetzes der Beschlussfassung über einen Antrag vorausgehende Einvernehmung oder Anhörung einer oder beider Parteien.
+(2) Die außerhalb einer Verhandlung vor dem erkennenden Gerichte stattfindende Einvernehmung von Parteien, Zeugen, Sachverständigen und anderen Personen erfolgt gleichfalls mit Ausschließung der Öffentlichkeit.
+
+## § 177
+<!-- {"label":"§ 177","id":"NOR12020310","since":"1898-01-01"} -->
+
+§. 177.
+(1) Nach dem Aufrufe der Sache sind die Parteien mit ihren Anträgen, mit dem zur Begründung derselben oder zur Bekämpfung der gegnerischen Anträge bestimmten thatsächlichen Vorbringen, sowie mit ihren Beweisen und Beweisanbietungen und mit den das Streitverhältnis betreffenden rechtlichen Ausführungen zu hören (Vorträge der Parteien). Das Ablesen schriftlicher Aufsätze statt mündlichen Vorbringens ist unzulässig.
+(2) Schriftstücke, auf welche in den Vorträgen Bezug genommen wird, sind nur insoweit vorzulesen, als diese Schriftstücke dem Gerichte oder dem Gegner noch nicht bekannt sind oder als es auf den wörtlichen Inhalt ankommt.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR12020311","since":"1898-01-01"} -->
+
+§. 178.
+Jede Partei hat in ihren Vorträgen alle im einzelnen Falle zur Begründung ihrer Anträge erforderlichen thatsächlichen Umstände der Wahrheit gemäß vollständig und bestimmt anzugeben, die zur Feststellung ihrer Angaben nöthigen Beweise anzubieten, sich über die von ihrem Gegner vorgebrachten thatsächlichen Angaben und angebotenen Beweise mit Bestimmtheit zu erklären, die Ergebnisse der geführten Beweise darzulegen und sich auch über die bezüglichen Ausführungen ihres Gegners mit Bestimmtheit auszusprechen.
+
+## § 180
+<!-- {"label":"§ 180","id":"NOR12020313","since":"1898-01-01"} -->
+
+Processleitung.
+1. Durch den Vorsitzenden.
+§. 180.
+(1) Die mündliche Verhandlung wird bei Gerichtshöfen von dem Vorsitzenden des Senates, dem die Rechtssache zugewiesen ist, geleitet.
+(2) Der Vorsitzende eröffnet, leitet und schließt die Verhandlung, er ertheilt das Wort und kann es demjenigen entziehen, der seinen Anordnungen nicht Folge leistet, er vernimmt die Personen, welche zum Zwecke der Beweisführung auszusagen haben, und verkündet die Entscheidungen des Senates.
+(3) Der Vorsitzende hat dafür Sorge zu tragen, dass die Sache erschöpfende Erörterung finde, die Verhandlung aber auch nicht durch Weitläufigkeit und unerhebliche Nebenverhandlungen ausgedehnt und, soweit thunlich, ohne Unterbrechung zu Ende geführt werde.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12020314","since":"1898-01-01"} -->
+
+§. 181.
+(1) Wenn die Fortsetzung einer bereits begonnenen Verhandlung auf eine spätere Tagsatzung verlegt werden muss, hat der Vorsitzende nicht nur, sofern dies möglich ist, die neue Tagsatzung sofort zu bestimmen, sondern zugleich von amtswegen alle Verfügungen zu treffen, welche erforderlich sind, um die Streitsache bei der nächsten Tagsatzung erledigen zu können. Vor Erlassung solcher Verfügungen kann der Vorsitzende, wenn es ihm nöthig scheint, eine Beschlussfassung des Senates einholen.
+(2) Es kann insbesondere den Parteien aufgetragen werden, binnen einer ihnen gleichzeitig zu bestimmenden Frist die als Beweismittel zu benützenden Urkunden zur Einsicht für den Gegner bei Gericht zu erlegen, und Namen und Wohnort einzuvernehmender Zeugen bekanntzugeben. Wenn die Partei einem solchen Auftrage in der Absicht, den Process zu verschleppen, nicht nachkommt und die geforderten Beweismittel erst bei der fortgesetzten mündlichen Verhandlung vorbringt, so kann dieses Vorbringen vom Senate auf Antrag oder von amtswegen als unstatthaft erklärt werden, falls durch dasselbe die Fortführung der Verhandlung verzögert würde.
+
+## § 184
+<!-- {"label":"§ 184","id":"NOR12020317","since":"1898-01-01"} -->
+
+**§. 184.**
+(1) Jede Partei kann zur Aufklärung des Sachverhaltes über alle den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung betreffenden, für die Processführung erheblichen Umstände und insbesondere auch über das Vorhandensein und die Beschaffenheit der zur Processführung dienlichen Urkunden, Auskunftssachen und Augenscheinsgegenstände an die anwesende Gegenpartei oder deren Vertreter Fragen durch den Vorsitzenden stellen lassen oder mit dessen Zustimmung unmittelbar selbst stellen.
+(2) Wird eine Frage vom Vorsitzenden als unangemessen zurückgewiesen oder die Zulässigkeit einer Frage vom Gegner bestritten, so kann die Partei darüber die Entscheidung des Senates begehren.
+
+## § 186
+<!-- {"label":"§ 186","id":"NOR12020319","since":"1898-01-01"} -->
+
+§. 186.
+(1) Wird eine auf die Processleitung bezügliche Anordnung des Vorsitzenden oder eine vom Vorsitzenden oder einem Mitgliede des Senates gestellte Frage von einer der an der Verhandlung betheiligten Personen als unzulässig bestritten, so entscheidet über solchen Widerspruch der Senat.
+(2) Gegen die Entscheidung des Senates ist ein abgesondertes Rechtsmittel nicht zulässig. Gleiches gilt von den gemäß §§. 179, Absatz 1, 181, Absatz 2, und 184, Absatz 2, ergehenden Entscheidungen des Senates.
+
+## § 188
+<!-- {"label":"§ 188","id":"NOR12020321","since":"1898-01-01"} -->
+
+**§. 188.**
+Der Senat kann anordnen, dass über mehrere in derselben Klage erhobene Ansprüche getrennt verhandelt werde. Ebenso kann eine getrennte Verhandlung über die vom Beklagten geltend gemachten Gegenforderungen angeordnet werden.
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR12020322","since":"1898-01-01"} -->
+
+**§. 189.**
+(1) Ergeben sich bei der Begründung oder bei der Bekämpfung eines und desselben Anspruches mehrere selbständige Streitpunkte, oder werden in Ansehung desselben Anspruches mehrere selbständige Angriffs- oder Vertheidigungsmittel geltend gemacht, so kann der Senat anordnen, dass die Verhandlung zunächst auf einen oder einige dieser Streitpunkte beschränkt werde.
+(2) Insbesondere kann, wenn die Einrede der Unzuständigkeit des Gerichtes, der Streitanhängigkeit oder der rechtskräftigen entschiedenen Streitsache erhoben wird, vom Senate verfügt werden, dass zunächst über diese Einreden abgesondert verhandelt werde.
+
+## § 190
+<!-- {"label":"§ 190","id":"NOR12020323","since":"1898-01-01"} -->
+
+§. 190.
+(1) Wenn die Entscheidung eines Rechtsstreites ganz oder zum Theile von dem Bestehen oder Nichtbestehen eines Rechtsverhältnisses abhängt, welches Gegenstand eines anderen anhängigen Rechtsstreites ist, oder welches in einem anhängigen Verwaltungsverfahren festzustellen ist, so kann der Senat anordnen, dass das Verfahren auf so lange Zeit unterbrochen werde, bis in Ansehung dieses Rechtsverhältnisses eine rechtskräftige Entscheidung vorliegt.
+(2) Eine solche Unterbrechung kann der Senat auf Antrag auch im Falle des Streites über die Zulässigkeit einer Nebenintervention, sowie dann anordnen, wenn beide Parteien wegen des von einem Dritten auf den Gegenstand des Rechtsstreites erhobenen Anspruches gemeinschaftlich beklagt werden (§. 16).
+(3) Nach rechtskräftiger Erledigung des bezüglichen Processes oder Verwaltungsverfahrens ist das Verfahren in der Hauptsache auf Antrag oder von amtswegen aufzunehmen.
+
+## § 191
+<!-- {"label":"§ 191","id":"NOR12020324","since":"1898-01-01"} -->
+
+**§. 191.**
+(1) Ergibt sich im Laufe eines Rechtsstreites der Verdacht einer strafbaren Handlung, deren Ermittlung und Aburtheilung für die Entscheidung des Rechtsstreites voraussichtlich von maßgebendem Einfluss ist, so kann der Senat anordnen, dass der Rechtsstreit bis zur Erledigung des Strafverfahrens unterbrochen werde.
+(2) Eine solche Unterbrechung kann insbesondere stattfinden, wenn sich Verdachtsgründe dafür ergeben, dass eine für die Processentscheidung wichtige Urkunde fälschlich angefertigt oder verfälscht ist, oder dass sich eine über wesentliche Umstände einvernommene Partei oder ein Zeuge oder Sachverständiger, dessen Aussage der Senat sonst bei der Entscheidung voraussichtlich berücksichtigen würde, einer falschen Aussage schuldig gemacht hat.
+(3) Nach rechtskräftiger Erledigung des Strafverfahrens ist das unterbrochene Verfahren in der Hauptsache auf Antrag oder von amtswegen aufzunehmen.
+
+## § 192
+<!-- {"label":"§ 192","id":"NOR12020325","since":"1898-01-01"} -->
+
+**§. 192.**
+(1) Der Senat kann die von ihm erlassenen, eine Trennung, Verbindung oder Unterbrechung der Verhandlung oder des Verfahrens betreffenden Anordnungen auf Antrag oder von amtswegen wieder aufheben. Die Aufhebung kann nicht mehr verfügt werden, wenn der Senat durch ein von ihm gefälltes Urtheil gebunden ist, oder wenn die Anordnung zum Gegenstande der Entscheidung einer höheren Instanz geworden ist.
+(2) Die nach §§. 187 bis 191 erlassenen Anordnungen können, soweit sie nicht eine Unterbrechung des Verfahrens verfügen, durch ein Rechtsmittel nicht angefochten werden.
+
+## § 193
+<!-- {"label":"§ 193","id":"NOR12020326","since":"1898-01-01"} -->
+
+Schluss der Verhandlung.
+§. 193.
+(1) Der Vorsitzende hat die Verhandlung für geschlossen zu erklären, wenn der Senat die Streitsache oder den abgesondert zu erledigenden Antrag, über welchen die Verhandlung stattfindet, als vollständig erörtert und auf Grund der aufgenommenen Beweise zur Entscheidung reif erachtet.
+(2) Die Verhandlung ist bis zur Verkündung ihres Schlusses als ein Ganzes anzusehen.
+(3) Die Verhandlung kann auch vor Aufnahme aller zugelassenen Beweise für geschlossen erklärt werden, wenn nur mehr die durch einen ersuchten Richter zu bewirkende Aufnahme einzelner Beweise aussteht und entweder beide Parteien auf die Verhandlung über das Ergebnis dieser Beweisaufnahme verzichten, oder der Senat eine solche Verhandlung für entbehrlich hält. In diesem Falle ist nach Einlangen der Beweisaufnahme-Acten ohne neuerliche Anordnung einer mündlichen Verhandlung die Entscheidung vom Gerichte zu fällen.
+
+## § 194
+<!-- {"label":"§ 194","id":"NOR12020327","since":"1898-01-01"} -->
+
+**§. 194.**
+Der Senat kann die Wiedereröffnung einer bereits geschlossenen Verhandlung anordnen, wenn sich zum Zwecke der Entscheidung eine Aufklärung oder Ergänzung des Vorgebrachten oder die Erörterung über den Beweis einer Thatsache als nothwendig zeigt, welche der Senat erst nach Schluss der Verhandlung als beweisbedürftig erkannt hat, ferner wenn der Senat im Falle des §. 193 Absatz 3, nach Einlangen der Beweisaufnahmeacten mit Rücksicht auf die Ergebnisse der Beweisaufnahme oder auf die von den Parteien bei der Beweisaufnahme abgegebenen Erklärungen eine weitere Verhandlung für nothwendig hält.
+
+## § 195
+<!-- {"label":"§ 195","id":"NOR12020328","since":"1898-01-01"} -->
+
+§. 195.
+Die in den §§. 180 bis 194 dem Vorsitzenden des Senates und dem Senate beigelegten Befugnisse kommen im Verfahren vor Bezirksgerichten dem Einzelrichter zu, vor welchem die mündliche Verhandlung stattfindet.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR12020329","since":"1898-01-01"} -->
+
+**Rüge von Mängeln.**
+**§. 196.**
+(1) Die Verletzung einer das Verfahren und insbesondere die Form einer Processhandlung regelnden Vorschrift kann von der deshalb zur Beschwerdeführung berechtigten Partei nicht mehr geltend gemacht werden, wenn sich letztere in die weitere Verhandlung der Sache eingelassen hat, ohne diese Verletzung zu rügen, obwohl dieselbe ihr bekannt war oder bekannt sein musste.
+(2) Diese Bestimmung findet keine Anwendung, wenn eine Vorschrift verletzt wurde, auf deren Befolgung eine Partei nicht wirksam verzichten kann.
+(3) Erfolgt die Rüge während einer mündlichen Verhandlung und wird derselben nicht gleich bei der Verhandlung durch Behebung der behaupteten Verletzung entsprochen, so ist sie im Protokolle zu bemerken.
+
+## § 197
+<!-- {"label":"§ 197","id":"NOR12020330","since":"1898-01-01"} -->
+
+**Dritter Titel.**
+**Sitzungspolizei.**
+**§. 197.**
+Bei Verhandlungen vor Gerichtshöfen hat der Vorsitzende des Senates für die Aufrechthaltung der Ordnung bei der mündlichen Verhandlung zu sorgen. Er ist berechtigt, Personen, welche durch unangemessenes Betragen die Verhandlung stören, zur Ordnung zu ermahnen und die zur Aufrechthaltung der Ordnung nöthigen Verfügungen zu treffen.
+
+## § 198
+<!-- {"label":"§ 198","id":"NOR12020331","since":"1898-01-01"} -->
+
+§. 198.
+(1) Äußerungen des Beifalles und der Missbilligung sind untersagt.
+(2) Wer sich trotz Ermahnung einer Störung der Verhandlung schuldig macht, kann von der Verhandlung entfernt werden. Die Entfernung einer an der Verhandlung betheiligten Person kann erst nach vorausgegangener Androhung und Erinnerung an die Rechtsfolgen einer solchen Maßregel angeordnet werden.
+(3) Die Partei muss insbesondere auf die Möglichkeit aufmerksam gemacht werden, dass infolge ihrer Entfernung gegen sie ein Versäumungsurtheil erlassen oder das Urtheil in Gemäßheit des §. 399 gefällt werden kann.
+(4) Wenn eine an der Verhandlung betheiligte Person entfernt wurde, kann auf Antrag gegen sie in gleicher Weise verfahren werden, als wenn sie sich freiwillig entfernt hätte.
+
+## § 201
+<!-- {"label":"§ 201","id":"NOR12020334","since":"1898-01-01"} -->
+
+**§. 201.**
+(1) Die nach den vorstehenden Bestimmungen gefassten Beschlüsse sind sofort vollstreckbar.
+(2) Im Verfahren vor Gerichtshöfen kann die Entfernung einer an der Verhandlung betheiligten Person nur durch Beschluss des Senates verhängt werden.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR12020336","since":"1898-01-01"} -->
+
+**§. 203.**
+Die in diesem Titel dem Vorsitzenden des Senates und dem Senate beigelegten Befugnisse stehen auch dem Einzelrichter, vor welchem die mündliche Verhandlung stattfindet, und dem ersuchten oder beauftragten Richter bei den vor ihnen stattfindenden Verhandlungen und Beweisaufnahmen, sowie bei Vornahme von Amtshandlungen außerhalb einer mündlichen Verhandlung zu.
+
+## § 204
+<!-- {"label":"§ 204","id":"NOR12020337","since":"1898-01-01"} -->
+
+Vierter Titel.
+Vergleich.
+§. 204.
+(1) Das Gericht kann bei der mündlichen Verhandlung in jeder Lage der Sache auf Antrag oder von amtswegen eine gütliche Beilegung des Rechtsstreites oder die Herbeiführung eines Vergleiches über einzelne Streitpunkte versuchen. Kommt ein Vergleich zustande, so ist dessen Inhalt auf Antrag ins Verhandlungsprotokoll einzutragen.
+(2) Zum Zwecke des Vergleichsversuches oder der Aufnahme des Vergleiches können die Parteien, sofern sie zustimmen, vor einen beauftragten oder ersuchten Richter verwiesen werden. Inwiefern wegen Vergleichsvorschlägen oder anhängiger Vergleichsverhandlungen die Aufnahme oder Fortführung der Verhandlung aufgeschoben werden könne, ist nach den Bestimmungen der §§. 128 und 134 zu beurtheilen.
+
+## § 206
+<!-- {"label":"§ 206","id":"NOR12020339","since":"1898-01-01"} -->
+
+§. 206.
+Den Parteien sind auf ihr Verlangen und auf ihre Kosten Ausfertigungen des Vergleichsprotokolles oder des den Vergleich enthaltenden Verhandlungsprotokolles zu ertheilen. Ebenso ist, wenn ein durch Vergleich vereinbarter Eid abgelegt wurde, der darum ansuchenden Partei eine Abschrift des über die Eidesablegung aufgenommenen Protokolles zu ertheilen.
+
+## § 208
+<!-- {"label":"§ 208","id":"NOR12020341","since":"1898-01-01"} -->
+
+§. 208.
+(1) Durch die Aufnahme in das Verhandlungsprotokoll sind festzustellen:
+- 1. die Parteierklärungen, welche eine Einschränkung oder Abänderung des Klagebegehrens, eine ausdrückliche Anerkennung einer Schuld oder eines Theiles derselben oder Verzichtleistungen auf den geltend gemachten Anspruch oder einen Theil desselben oder auf Rechtsmittel enthalten, sowie Erklärungen über die beantragte eidliche Vernehmung einer Partei;
+- 2. die während der Verhandlung von den Parteien gestellten Anträge, welchen vom Gerichte nicht stattgegeben wurde oder die bis zum Schlusse der Tagsatzung von den Parteien nicht zurückgezogenen (Anm.: Richtig: zurückgezogen) worden sind, insoweit dieselben die Hauptsache betreffen, oder für den Gang oder die Entscheidung des Processes von Erheblichkeit sind;
+- 3. die bei der Verhandlung gefällten und verkündeten gerichtlichen Entscheidungen, sowie jene Anordnungen und Verfügungen des Vorsitzenden, wider welche ein Rechtsmittel zulässig ist.
+(2) Die unter Z. 1 und 2 erwähnten Erklärungen und Anträge können auch in besonderen Schriftstücken dem Protokolle als Anlagen beigefügt werden. In diesem Falle hat deren Feststellung durch das Verhandlungsprotokoll zu unterbleiben.
+(3) Gleiches gilt hinsichtlich der verkündeten gerichtlichen Entscheidungen, wenn dieselben gleichzeitig mit der Verkündung in schriftlicher Fassung dem Protokolle beigelegt werden.
+
+## § 211
+<!-- {"label":"§ 211","id":"NOR12020344","since":"1898-01-01"} -->
+
+**§. 211.**
+(1) Die im §. 209 vorgeschriebene Protokollirung kann auch in der Art geschehen, dass der Vorsitzende oder der die Verhandlung leitende Einzelrichter unverzüglich nach Beendigung der Parteiverhandlung in Gegenwart der Parteien (§. 210 Absatz 3) den aus ihrem Vorbringen sich ergebenden Sachverhalt in übersichtlicher Zusammenfassung darlegt und diese Darstellung, soweit thunlich, unter Bezugnahme auf den Inhalt der Processacten zu Protokoll gebracht wird.
+(2) Wenn der Umfang des Verhandlungsstoffes oder andere Umstände eine frühere Beurkundung nothwendig oder zweckmäßig erscheinen lassen, so kann eine derartige Protokollirung auch schon während der mündlichen Verhandlung in der Weise stattfinden, dass der Inhalt einzelner Abschnitte der Verhandlung (§§. 188, 189) zusammengefaßt und zu Protokoll gebracht wird.
+
+## § 213
+<!-- {"label":"§ 213","id":"NOR12020347","since":"1898-01-01"} -->
+
+**§. 213.**
+(1) Kann eine Partei gar nicht oder nur mittels eines Handzeichens unterfertigen, so ist deren Name dem Protokolle durch den Schriftführer beizusetzen.
+(2) Entfernt sich eine Partei vor Vornahme der Protokollirung oder wird die Unterfertigung des Protokolles von ihr abgelehnt, so sind diese Vorgänge sowie die von der Partei dafür geltend gemachten Gründe in einem Anhange zum Protokolle anzugeben.
+(3) Dem Protokolle hat der Vorsitzende oder der die Verhandlung leitende Einzelrichter, der Schriftführer und ein der Verhandlung etwa beigezogener Dolmetsch seine Unterschrift beizusetzen. Bei Verhinderung des Vorsitzenden unterschreibt an dessen Statt das älteste Mitglied des Senates.
+
+## § 218
+<!-- {"label":"§ 218","id":"NOR12020352","since":"1898-01-01"} -->
+
+**Sechster Titel.**
+**Acten.**
+**§. 218.**
+Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassung des Gegners zugestellten Schriftstücke Bezug nehmen. Sie kann, wenn diese Schriftstücke in Verlust gerathen sind, und sich auch kein Exemplar derselben bei Gericht befindet, verlangen, dass ihr der Gegner gestatte, auf ihre Kosten von den in seinen Händen befindlichen bezüglichen Schriftstücken Abschriften zu nehmen.
+
+## § 219
+<!-- {"label":"§ 219","id":"NOR12020353","since":"1898-01-01"} -->
+
+§. 219.
+(1) Die Parteien können von sämmtlichen ihre Rechtssache betreffenden, bei Gericht befindlichen Acten (Processacten), mit Ausnahme der Entwürfe zu Urtheilen und Beschlüssen, der Protokolle über Berathungen und Abstimmungen des Gerichtes und solcher Schriftstücke, welche Disciplinarverfügungen enthalten, Einsicht nehmen und sich davon auf ihre Kosten Abschriften und Auszüge ertheilen lassen. Zum Zwecke der Vorbereitung ihrer Vorträge ist ihnen insbesondere auch in die Protokolle und Acten eines vorbereitenden Verfahrens Einsicht zu gewähren.
+(2) Mit Zustimmung beider Parteien können auch dritte Personen von den Processacten Einsicht nehmen und Abschriften erheben. Fehlt eine solche Zustimmung, so kann einem Dritten, insoweit er ein rechtliches Interesse glaubhaft macht, eine solche Einsicht- und Abschriftnahme vom Vorsteher des Gerichtes gestattet werden.
+(3) Die von einer Partei dem Gerichte übergebenen Schriftstücke sind dieser Partei auf ihr Begehren wieder auszufolgen, wenn der Zweck der Aufbewahrung entfallen ist.
+
+## § 228
+<!-- {"label":"§ 228","id":"NOR12020362","since":"1898-01-01"} -->
+
+**§. 228.**
+Es kann auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses oder Rechtes, auf Anerkennung der Echtheit einer Urkunde oder Feststellung der Unechtheit derselben Klage erhoben werden, wenn der Kläger ein rechtliches Interesse daran hat, dass jenes Rechtsverhältnis oder Recht oder die Urkundenechtheit durch eine gerichtliche Entscheidung alsbald festgestellt werde.
+
+## § 229
+<!-- {"label":"§ 229","id":"NOR12020363","since":"1898-01-01"} -->
+
+§. 229.
+(1) Schon in der Klage kann der Antrag gestellt werden:
+- 1. dass dem Beklagten bei der Ladung zur ersten Tagsatzung oder bei der Ladung zur mündlichen Streitverhandlung aufgetragen werde, gewisse genau zu bezeichnende, dem Kläger zu einer Beweisführung nöthig scheinende und im Besitze des Beklagten befindliche Urkunden, Auskunftssachen oder in Augenschein zu nehmende Gegenstände zur Verhandlung mitzubringen;
+- 2. dass das Erforderliche verfügt werde, damit die für eine Beweisführung voraussichtlich nöthigen, bei einer öffentlichen Behörde oder bei einem Notar verwahrten Urkunden, Auskunftssachen oder Augenscheinsgegenstände, die gleichfalls genau zu bezeichnen sind, zur ersten Tagsatzung oder zur mündlichen Streitverhandlung rechtzeitig herbeigeschafft werden;
+- 3. dass die zur Bewahrheitung thatsächlicher Behauptungen in der Klage namhaft gemachten Zeugen zur ersten Tagsatzung oder zur mündlichen Streitverhandlung geladen werden.
+(2) Dem unter Z. 2 erwähnten Antrage ist nur dann stattzugeben, wenn sich die Partei die betreffenden Urkunden, Auskunftssachen oder Augenscheinsgegenstände nach den bestehenden gesetzlichen Vorschriften ohne Mitwirkung des Gerichtes nicht zu verschaffen vermag, oder wenn ihr deren Ausfolgung von der Behörde oder dem Notar in ungerechtfertigter Weise verweigert wurde.
+(3) In Bezug auf Beweismittel, welche sich auf andere als die der ersten Tagsatzung vorbehaltenen Fragen beziehen, kann bei Anberaumung der ersten Tagsatzung eine Verfügung nicht getroffen werden.
+
+## § 230
+<!-- {"label":"§ 230","id":"NOR12020364","since":"1898-01-01"} -->
+
+§. 230.
+(1) Auf Grund der Klage hat der Vorsitzende des Senates, welchem die Rechtssache zugewiesen ist, eine Tagsatzung zur mündlichen Verhandlung zu bestimmen.
+(2) Wenn er jedoch der Ansicht ist, dass die Klage wegen Unzuständigkeit des Gerichtes oder wegen des Mangels der Processfähigkeit oder der erforderlichen gesetzlichen Vertretung auf Seiten des Klägers oder Beklagten unzulässig ist, so hat er die Entscheidung des Senates darüber einzuholen, ob die Tagsatzung anzuberaumen oder eine Verfügung im Sinne des §. 6 zu erlassen oder die Klage als zur Bestimmung der Tagsatzung ungeeignet zurückzustellen sei.
+
+## § 232
+<!-- {"label":"§ 232","id":"NOR12020367","since":"1898-01-01"} -->
+
+**Streitanhängigkeit.**
+**§. 232.**
+(1) Die Rechtshängigkeit der Streitsache (Streitanhängigkeit) wird durch die Zustellung der Klageschrift an den Beklagten begründet. Zur Wahrung einer Frist sowie zur Unterbrechung des Ablaufes einer Frist genügt, wenn nichts anderes vorgeschrieben ist, die Überreichung der Klage bei Gericht.
+(2) Wird von einer Partei erst im Laufe des Processes ein Anspruch erhoben, so tritt die Streitanhängigkeit in Ansehung dieses Anspruches mit dem Zeitpunkte ein, in welchem derselbe bei der mündlichen Verhandlung geltend gemacht wurde.
+
+## § 233
+<!-- {"label":"§ 233","id":"NOR12020368","since":"1898-01-01"} -->
+
+**§. 233.**
+(1) Die Streitanhängigkeit hat die Wirkung, dass während ihrer Dauer über den geltend gemachten Anspruch weder bei demselben noch bei einem anderen Gerichte ein Rechtsstreit durchgeführt werden darf. Eine während der Streitanhängigkeit wegen des nämlichen Anspruches angebrachte Klage ist auf Antrag oder von amtswegen zurückzuweisen.
+(2) Nach dem Eintritte der Streitanhängigkeit kann der Beklagte, wenn die sonstigen gesetzlichen Bedingungen des Gerichtsstandes der Widerklage vorhanden sind, bei dem Gerichte der Klage insolange eine Widerklage anbringen, als nicht die mündliche Verhandlung in erster Instanz geschlossen ist.
+
+## § 234
+<!-- {"label":"§ 234","id":"NOR12020369","since":"1898-01-01"} -->
+
+**§. 234.**
+Die Veräußerung einer in Streit verfangenen Sache oder Forderung hat auf den Process keinen Einfluss. Der Erwerber ist nicht berechtigt, ohne Zustimmung des Gegners als Hauptpartei in den Process einzutreten.
+
+## § 236
+<!-- {"label":"§ 236","id":"NOR12020371","since":"1898-01-01"} -->
+
+Zwischenantrag auf Feststellung.
+§. 236.
+(1) Der Kläger kann ohne Zustimmung des Beklagten bis zum Schlusse der mündlichen Verhandlung, über welche das Urtheil ergeht, den Antrag stellen, dass ein im Laufe des Processes streitig gewordenes Rechtsverhältnis oder Recht, von dessen Bestehen oder Nichtbestehen die Entscheidung über das Klagebegehren ganz oder zum Theile abhängt, in dem über die Klage ergehenden oder in einem demselben vorausgehenden Urtheile festgestellt werde.
+(2) Diese Bestimmung kommt nicht zur Anwendung, wenn über den Gegenstand des neuen Antrages nur in einem besonderen, für Angelegenheiten dieser Art ausschließlich vorgeschriebenen Verfahren verhandelt werden kann, oder wenn die Vorschriften über die sachliche Zuständigkeit der Gerichte der beantragten Entscheidung entgegenstehen.
+
+## § 238
+<!-- {"label":"§ 238","id":"NOR12020373","since":"1898-01-01"} -->
+
+**§. 238.**
+Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage in Gemäßheit der Bestimmungen dieses Gesetzes als zurückgenommen zu gelten hat.
+
+## § 265
+<!-- {"label":"§ 265","id":"NOR12020400","since":"1898-01-01"} -->
+
+**Feststellungen zu Protokoll.**
+**§. 265.**
+(1) Der Vorsitzende kann anordnen, dass Anträge und Erklärungen, die zufolge §§. 208 und 209 in das Verhandlungsprotokoll aufzunehmen sind, von der Partei, welche den Antrag gestellt oder die Erklärung abgegeben hat, niedergeschrieben und dem Vorsitzenden übergeben werden. Den Parteien kann auch dann, wenn die Vorlage einer Niederschrift vom Vorsitzenden nicht angeordnet wurde, auf Antrag gestattet werden, die oben bezeichneten Anträge und Erklärungen durch die Überreichung kurzer Niederschriften festzustellen.
+(2) Die Niederschrift hat sogleich bei der mündlichen Verhandlung zu geschehen. Die dem Vorsitzenden überreichten Schriftstücke sind dem Verhandlungsprotokolle als Anlagen beizufügen.
+(3) Die angeordneten oder zugelassenen schriftlichen Feststellungen sind vorzulesen; über deren Richtigkeit entscheidet der Senat.
+(4) Der Beschluss, durch welchen solche schriftliche Feststellung angeordnet oder zugelassen wird, sowie die über die Richtigkeit einer schriftlichen Feststellung ergehende Entscheidung kann durch ein Rechtsmittel nicht angefochten werden.
+
+## § 266
+<!-- {"label":"§ 266","id":"NOR12020401","since":"1898-01-01"} -->
+
+**Zweiter Titel.**
+**Allgemeine Bestimmungen über den Beweis und die Beweisaufnahme.**
+**Beweis.**
+**§. 266.**
+(1) Die von einer Partei behaupteten Thatsachen bedürfen insoweit keines Beweises, als sie vom Gegner in einem vorbereitenden Schriftsatze, im Laufe des Rechtsstreites bei einer mündlichen Verhandlung oder im Protokolle eines beauftragten oder ersuchten Richters ausdrücklich zugestanden werden. Zur Wirksamkeit eines gerichtlichen Thatsachengeständnisses ist dessen Annahme seitens des Gegners nicht erforderlich.
+(2) Inwieferne ein solches Geständnis durch demselben von der Partei beigefügte Zusätze und Einschränkungen aufgehoben oder in seiner Wirksamkeit beeinträchtigt wird, und welchen Einfluss ein Widerruf auf die Wirksamkeit des Geständnisses hat, ist vom Gerichte nach seinem durch sorgfältige Erwägung aller Umstände geleiteten Ermessen zu beurtheilen.
+(3) In gleicher Weise hat das Gericht zu beurtheilen, inwieferne zufolge eines außergerichtlichen Geständnisses die Nothwendigkeit des Beweises entfalle.
+
+## § 267
+<!-- {"label":"§ 267","id":"NOR12020402","since":"1898-01-01"} -->
+
+**§. 267.**
+(1) Ob thatsächliche Behauptungen einer Partei mangels eines ausdrücklichen Geständnisses des Gegners als zugestanden anzusehen seien, hat das Gericht unter sorgfältiger Berücksichtigung des gesammten Inhaltes des gegnerischen Vorbringens zu beurtheilen.
+(2) In gleicher Weise hat das Gericht insbesondere auch zu beurtheilen, ob die Erklärung mit Nichtwissen oder Nichterinnern als eine die Annahme eines Zugeständnisses ausschließende oder aber ein Zugeständnis in sich schließende Erklärung anzusehen sei.
+
+## § 269
+<!-- {"label":"§ 269","id":"NOR12020404","since":"1898-01-01"} -->
+
+**§. 269.**
+Thatsachen, welche bei dem Gerichte offenkundig sind, bedürfen keines Beweises.
+
+## § 270
+<!-- {"label":"§ 270","id":"NOR12020405","since":"1898-01-01"} -->
+
+**§. 270.**
+Thatsachen, für deren Vorhandensein das Gesetz eine Vermuthung aufstellt, bedürfen keines Beweises. Der Beweis des Gegentheiles ist zulässig, sofern das Gesetz denselben nicht ausschließt. Dieser Gegenbeweis kann auch durch Vernehmung der Parteien gemäß §§. 371 ff. geführt werden.
+
+## § 271
+<!-- {"label":"§ 271","id":"NOR12020406","since":"1898-01-01"} -->
+
+**§. 271.**
+(1) Das in einem anderen Staatsgebiete geltende Recht, Gewohnheitsrechte, Privilegien und Statuten bedürfen des Beweises nur insofern, als sie dem Gerichte unbekannt sind.
+(2) Bei Ermittlung dieser Rechtsnormen ist das Gericht auf die von den Parteien angebotenen Beweise nicht beschränkt; es kann alle zu diesem Zwecke ihm nöthig scheinenden Erhebungen von amtswegen einleiten und insbesondere, soweit erforderlich, das Einschreiten des Justizministers in Anspruch nehmen.
+
+## § 272
+<!-- {"label":"§ 272","id":"NOR12020407","since":"1898-01-01"} -->
+
+**§. 272.**
+(1) Das Gericht hat, soferne in diesem Gesetze nicht etwas anderes bestimmt ist, unter sorgfältiger Berücksichtigung der Ergebnisse der gesammten Verhandlung und Beweisführung nach freier Überzeugung zu beurtheilen, ob eine thatsächliche Angabe für wahr zu halten sei oder nicht.
+(2) Es hat insbesondere in gleicher Weise zu entscheiden, welchen Einfluss es auf die Beurtheilung des Falles hat, wenn eine Partei die Beantwortung von Fragen verweigert, welche durch den Vorsitzenden oder mit dessen oder des Senates Zustimmung an sie gestellt werden.
+(3) Die Umstände und Erwägungen, welche für die Überzeugung des Gerichtes maßgebend waren, sind in der Begründung der Entscheidung anzugeben.
+
+## § 274
+<!-- {"label":"§ 274","id":"NOR12020409","since":"1898-01-01"} -->
+
+**Glaubhaftmachung (Bescheinigung).**
+**§. 274.**
+(1) Wer eine thatsächliche Behauptung glaubhaft zu machen hat (Bescheinigung), kann sich hiezu aller Beweismittel mit Ausnahme der eidlichen Vernehmung der Parteien bedienen. Eine Beweisaufnahme, die sich nicht sofort ausführen lässt, eignet sich nicht zum Zwecke der Glaubhaftmachung.
+(2) Eine behufs Glaubhaftmachung eines Umstandes erfolgende Beweisaufnahme ist an die besonderen, für das Beweisverfahren bestehenden Vorschriften nicht gebunden.
+
+## § 275
+<!-- {"label":"§ 275","id":"NOR12020410","since":"1898-01-01"} -->
+
+Beweisaufnahme.
+§. 275.
+(1) Von den Parteien angebotene, jedoch dem Gerichte unerheblich scheinende Beweise sind ausdrücklich zurückzuweisen.
+(2) Die Aufnahme angebotener Beweise kann vom Gerichte auf Antrag oder von amtswegen verweigert werden, wenn es die Überzeugung gewinnt, dass die Beweise nur in der Absicht, den Process zu verschleppen, angeboten werden.
+
+## § 278
+<!-- {"label":"§ 278","id":"NOR12020413","since":"1898-01-01"} -->
+
+§. 278.
+(1) Alle nicht sogleich bei der Verhandlung selbst ausführbaren und insbesondere die außerhalb der Verhandlungstagsatzung durch einen beauftragten oder ersuchten Richter vorzunehmenden Beweisaufnahmen sind, sofern nicht die Umstände einen anderen Vorgang nothwendig machen oder dem Gerichte zweckmäßig erscheinen lassen, erst nach vollständiger Erörterung des Sachverhaltes und mittels eines und desselben Beweisbeschlusses anzuordnen.
+(2) Behufs Erörterung der Ergebnisse solcher Beweisaufnahmen ist nach deren Vollendung, wenn nicht die Voraussetzungen des §. 193 Absatz 3, vorliegen, die Verhandlung vor dem erkennenden Gerichte von amtswegen wieder aufzunehmen. Die bei dieser Verhandlung vorgebrachten neuen thatsächlichen Anführungen und Beweisanbietungen können auf Antrag oder von amtswegen durch Beschluss als unstatthaft erklärt werden, wenn das neue Vorbringen durch die Ergebnisse der inzwischen stattgefundenen Beweisaufnahme nicht veranlasst ist und offenbar in der Absicht, den Process zu verschleppen, nicht früher vorgebracht wurde.
+
+## § 279
+<!-- {"label":"§ 279","id":"NOR12020414","since":"1898-01-01"} -->
+
+§. 279.
+(1) Steht der Aufnahme des Beweises ein Hindernis von ungewisser Dauer entgegen, ist die Ausführbarkeit einer Beweisaufnahme zweifelhaft, oder soll die Beweisaufnahme außerhalb des Geltungsgebietes dieses Gesetzes erfolgen, so hat das Gericht im Beweisbeschlusse auf Antrag eine Frist zu bestimmen, nach deren fruchtlosem Ablauf die Verhandlung auf Begehren einer der Parteien ohne Rücksicht auf die ausstehende Beweisaufnahme fortgesetzt wird.
+(2) Bei der fortgesetzten mündlichen Verhandlung kann dann dieser Beweis nur benützt werden, wenn dadurch das Verfahren nicht verzögert wird.
+
+## § 280
+<!-- {"label":"§ 280","id":"NOR12020415","since":"1898-01-01"} -->
+
+**§. 280.**
+(1) Das Processgericht kann auf Antrag gestatten, dass die Beweisaufnahme von einem oder mehreren beeideten Stenographen aufgezeichnet werde. Ein Stenograph, welcher nicht im allgemeinen für diese Aufgabe beeidet ist, hat einen Eid dahin zu leisten, dass er das mündlich Vorgebrachte treu aufzeichnen und das Aufgezeichnete richtig übertragen werde. Die Beeidigung entfällt, wenn ein gerichtlicher Beamter als Stenograph bestellt wird.
+(2) Die Bestellung der Stenographen erfolgt auf Vorschlag des Antragstellers durch den Vorsitzenden.
+(3) Die Übertragung der stenographischen Aufzeichnung in gewöhnliche Schrift ist binnen achtundvierzig Stunden nach der Aufzeichnung dem Vorsitzenden oder dem mit der Beweisaufnahme betrauten Richter zu übergeben und den Acten beizulegen.
+(4) Sofern die stenographische Aufzeichnung nicht von beiden Parteien übereinstimmend beantragt wird, hat die antragstellende Partei sämmtliche dadurch verursachten Kosten zu bestreiten, ohne selbst für den Fall ihres Sieges Anspruch auf Erstattung dieser Kosten erheben zu können.
+
+## § 281
+<!-- {"label":"§ 281","id":"NOR12020416","since":"1898-01-01"} -->
+
+**§. 281.**
+(1) Wenn zum Zwecke einer vor dem erkennenden Gerichte erfolgenden Beweisaufnahme eine Tagsatzung erstreckt werden muss, ist die Tagsatzung, in welcher die Beweisaufnahme stattfinden soll, zugleich zur Fortsetzung der mündlichen Verhandlung zu bestimmen.
+(2) Muss jedoch die Beweisaufnahme durch einen beauftragten oder ersuchten Richter geschehen und lässt sich der Zeitpunkt der Beendigung derselben nicht mit Sicherheit bestimmen, so ist die Tagsatzung zur Fortsetzung der mündlichen Verhandlung vor dem erkennenden Gerichte nach dem Einlangen der Beweisaufnahme-Acten und Protokolle durch den Vorsitzenden von amtswegen anzuberaumen und den Parteien bekannt zu geben.
+
+## § 282
+<!-- {"label":"§ 282","id":"NOR12020418","since":"1898-01-01"} -->
+
+**Beweisaufnahme durch einen ersuchten oder beauftragten Richter.**
+**§. 282.**
+Mit Beweisaufnahmen, welche außerhalb der Verhandlungstagsatzung am Orte des Processgerichtes oder in dessen Nähe stattzufinden haben, ist ein Mitglied des Processgerichtes, und zwar in der Regel ein Mitglied des zur Entscheidung der Rechtssache berufenen Senates zu beauftragen.
+
+## § 283
+<!-- {"label":"§ 283","id":"NOR12020419","since":"1898-01-01"} -->
+
+§. 283.
+(1) Ersuchschreiben, welche wegen einer Beweisaufnahme erlassen werden, die außerhalb des Geltungsgebietes dieses Gesetzes stattfinden soll, können dem Beweisführer auf seinen Antrag behufs Übermittlung an die ersuchte Behörde übergeben werden.
+(2) Auf Antrag des Beweisführers kann ferner das Gericht gestatten, dass von der Erlassung eines Ersuchschreibens abgesehen und der Beweisführer ermächtigt werde, eine den Gesetzen des Staatsgebietes, in welchem die Beweisaufnahme erfolgen soll, entsprechende öffentliche Urkunde über die Beweisaufnahme beizubringen. Der Beweisführer hat den Gegner, wenn möglich, von Ort und Zeit der Beweisaufnahme so zeitig zu benachrichtigen, dass letzter seine Rechte bei der Beweisaufnahme in geeigneter Art wahrzunehmen vermag. Ist die Benachrichtigung unterblieben, so hat das erkennende Gericht nach sorgfältiger Erwägung aller Umstände zu entscheiden, ob und inwieweit der Beweisführer zur Benützung der aufgenommenen Beweise in der mündlichen Verhandlung berechtigt sei.
+(3) Für die Vorlegung der Acten über die Beweisaufnahme ist in beiden Fällen im Beweisbeschlusse eine Frist zu bestimmen, deren fruchtloser Ablauf die im §. 279 bezeichneten Rechtsfolgen nach sich zieht.
+
+## § 284
+<!-- {"label":"§ 284","id":"NOR12020420","since":"1898-01-01"} -->
+
+**§. 284.**
+(1) Dem Richter, welcher eine Beweisaufnahme infolge eines Auftrages oder Ersuchens vollzieht, kommen die Befugnisse zu, welche von dem Vorsitzenden bei einer Beweisaufnahme ausgeübt werden, die vor dem erkennenden Gerichte vor sich geht.
+(2) Andere auf die Beweisaufnahme sich beziehende richterliche Verfügungen kann ein solcher Richter insoweit treffen, als sie nicht ausdrücklich dem Processgerichte zugewiesen sind.
+
+## § 285
+<!-- {"label":"§ 285","id":"NOR12020421","since":"1898-01-01"} -->
+
+**§. 285.**
+(1) Ergibt sich bei der Beweisaufnahme vor einem beauftragten oder ersuchten Richter ein Streit, von dessen Erledigung die Fortsetzung der Beweisaufnahme abhängig, zu dessen Entscheidung der mit der Beweisaufnahme betraute Richter jedoch nicht berechtigt ist, so hat über seinen Bericht die Erledigung des Streites durch das Processgericht zu erfolgen. Die Tagsatzung zur Verhandlung über diesen Zwischenstreit ist vom Processgerichte von amtswegen anzuberaumen.
+(2) Wenn im Verlaufe der durch einen beauftragten oder ersuchten Richter stattfindenden Beweisaufnahme behufs Durchführung oder Vollendung der Beweisaufnahme an ein anderes Gericht ein Ersuchen gestellt werden muss, so ist dasselbe unmittelbar von dem mit der Beweisaufnahme betrauten Richter zu stellen. Derselbe ist auch befugt, ein anderes Gericht um die Aufnahme des Beweises zu ersuchen, falls sich Gründe ergeben, welche die Beweisaufnahme vor diesem Gerichte als sachgemäß erscheinen lassen.
+
+## § 286
+<!-- {"label":"§ 286","id":"NOR12020422","since":"1898-01-01"} -->
+
+**§. 286.**
+(1) Der Vorsitzende hat die von dem beauftragten oder ersuchten Richter vorgelegten Protokolle und sonstigen Acten über die Beweisaufnahme zu prüfen und, falls er Mängel wahrnimmt, die erforderlichen Verbesserungen oder Vervollständigungen zu veranlassen. Die Beweisaufnahme-Acten sind sodann unter gleichzeitiger Verständigung der Parteien bis zur nächsten, zur mündlichen Verhandlung bestimmten Tagsatzung der Einsichtnahme der Parteien offen zu halten.
+(2) Über den in der Zwischenzeit von einer Partei gestellten Antrag, einzelne Mängel der Beweisaufnahme zu beheben oder diese Beweisaufnahme zu ergänzen, hat der Vorsitzende zu entscheiden. Die hiedurch etwa nothwendig werdenden Verfügungen sind gleichfalls vom Vorsitzenden ohne Aufschub zu erlassen. Der Antrag kann auch mündlich angebracht werden.
+(3) Ergibt sich erst bei der mündlichen Verhandlung die Nothwendigkeit einer Ergänzung oder Wiederholung der Beweisaufnahme, so hat das Gericht die der Sachlage entsprechenden Anordnungen zu treffen. Dasselbe kann auch anordnen, dass die Ergänzung oder Wiederholung der Beweisaufnahme in der mündlichen Verhandlung selbst stattfinde.
+
+## § 287
+<!-- {"label":"§ 287","id":"NOR12020423","since":"1898-01-01"} -->
+
+**§. 287.**
+(1) Das Ergebnis einer nicht vor dem erkennenden Gerichte erfolgten Beweisaufnahme hat der Vorsitzende auf Grund der diese Beweisaufnahme betreffenden Protokolle und sonstigen Acten bei der mündlichen Verhandlung zu geeigneter Zeit darzulegen.
+(2) Wenn diese Darlegung nach Ansicht einer der Parteien in erheblichen Punkten vom Inhalte der Acten abweicht, sind auf ihren Antrag die Beweisaufnahme-Protokolle und die sonstigen die Beweisaufnahme betreffenden Acten dem vollen Inhalte nach vorzulesen.
+(3) Den Parteien bleibt es unbenommen, schon vor dieser Darlegung des Vorsitzenden in ihren Vorträgen auf den Inhalt der Beweisaufnahme-Acten Bezug zu nehmen.
+
+## § 288
+<!-- {"label":"§ 288","id":"NOR12020424","since":"1898-01-01"} -->
+
+**Verfahren bei der Beweisaufnahme.**
+**§. 288.**
+(1) Für die zum Zwecke einer Beweisaufnahme erforderlichen Ladungen und für alle anderen zur Beweisaufnahme erforderlichen Vorkehrungen hat, falls die Beweisaufnahme vor dem erkennenden Gerichte stattfindet, der Vorsitzende des Senates, außerdem aber der Richter, welchem die Beweisaufnahme obliegt, von amtswegen Sorge zu tragen. Letzterer hat auch die Tagsatzung für die Beweisaufnahme von amtswegen anzuberaumen.
+(2) Die Parteien können die von ihnen benannten Zeugen oder die Personen, welche sie dem Gerichte bei der Verhandlung als Zeugen namhaft machen oder als Sachverständige in Vorschlag bringen wollen, auch ohne vorherige gerichtliche Vorladung zur Verhandlung vor dem erkennenden Gerichte mitbringen.
+
+## § 289
+<!-- {"label":"§ 289","id":"NOR12020425","since":"1898-01-01"} -->
+
+**§. 289.**
+(1) Die Parteien können bei der Beweisaufnahme zugegen sein; sie können an die Zeugen und Sachverständigen diejenigen Fragen durch den Vorsitzenden oder den die Beweisaufnahme leitenden Richter stellen lassen oder mit deren Zustimmung selbst stellen, welche sie zur Aufklärung oder Vervollständigung der Aussage, sowie zur Aufklärung des Streitverhältnisses oder der für die Beweiskraft der Aussagen wesentlichen Verhältnisse für dienlich erachten. Fragen, welche dem Richter unangemessen erscheinen, hat er zurückzuweisen.
+(2) Mit der Beweisaufnahme ist, soweit dies nach Lage der Sache geschehen kann, vorzugehen, wenn auch keine der verständigten Parteien erschienen ist. Es kann jedoch vom erkennenden Gerichte, oder, so lange die Beweisaufnahme noch nicht beendet ist, auch von dem beauftragten oder ersuchten Richter eine Ergänzung der Beweisaufnahme zugelassen werden, wenn die Partei glaubhaft macht, dass ihr durch ein unvorhergesehenes Ereignis verursachtes Nichterscheinen eine wesentliche Unvollständigkeit der Beweisaufnahme zur Folge hatte und wenn zugleich die Ergänzung der Beweisaufnahme ohne erhebliche Verzögerung des Rechtsstreites stattfinden kann.
+
+## § 290
+<!-- {"label":"§ 290","id":"NOR12020426","since":"1898-01-01"} -->
+
+**§. 290.**
+Aus dem Umstande, dass die von einer ausländischen Behörde vorgenommene Beweisaufnahme nach den ausländischen Gesetzen mangelhaft ist, kann gegen dieselbe dann kein Einwand erhoben werden, wenn die Beweisaufnahme den für das Processgericht geltenden Gesetzen entspricht.
+
+## § 291
+<!-- {"label":"§ 291","id":"NOR12020427","since":"1898-01-01"} -->
+
+§. 291.
+(1) Gegen Beschlüsse, durch welche angebotene Beweise oder gemäß §. 278, Absatz 2, neue thatsächliche Anführungen und Beweisanbietungen zurückgewiesen, Beweisaufnahmen angeordnet oder einem beauftragten Richter übertragen oder zum Zwecke der Beweisaufnahme Ersuchschreiben erlassen werden, ferner gegen Beschlüsse, durch welche Fragen der Parteien bei der Beweisaufnahme zurückgewiesen werden, endlich gegen Beschlüsse, durch welche die Benützung eines Beweises nach §. 279, Absatz 2, bewilligt oder ausgeschlossen oder eine nach §. 286, Absatz 2, in Antrag gebrachte Ergänzung der Beweisaufnahme verweigert wird, ist ein abgesondertes Rechtsmittel nicht zulässig.
+(2) Beschlüsse, durch welche die stenographische Aufzeichnung einer Beweisaufnahme gestattet, dem Beweisführer die Bestellung eines Ersuchschreibens gemäß §. 283, Absatz 1, übertragen, oder für die Beweisaufnahme oder für die Vorlage der Acten über eine außerhalb des Geltungsgebietes dieses Gesetzes stattfindende Beweisaufnahme eine Frist bestimmt wird, ferner Beschlüsse, durch welche die Ergänzung oder Wiederholung einer Beweisaufnahme angeordnet wird, können durch ein Rechtsmittel überhaupt nicht angefochten werden.
+
+## § 292
+<!-- {"label":"§ 292","id":"NOR12020428","since":"1898-01-01"} -->
+
+Dritter Titel.
+Beweis durch Urkunden.
+Beweiskraft der Urkunden.
+§. 292.
+(1) Urkunden, welche im Geltungsgebiete dieses Gesetzes von einer öffentlichen Behörde innerhalb der Grenzen ihrer Amtsbefugnisse oder von einer mit öffentlichem Glauben versehenen Person innerhalb des ihr zugewiesenen Geschäftskreises in der vorgeschriebenen Form errichtet sind (öffentliche Urkunden), begründen vollen Beweis dessen, was darin von der Behörde amtlich verfügt oder erklärt, oder von der Behörde oder der Urkundsperson bezeugt wird. Das Gleiche gilt von den Urkunden, welche zwar außerhalb des Geltungsgebietes dieses Gesetzes, jedoch innerhalb der Grenzen ihrer Amtsbefugnisse von solchen öffentlichen Organen errichtet wurden, die einer Behörde unterstehen, welche im Geltungsgebiete dieses Gesetzes ihren Sitz hat.
+(2) Der Beweis der Unrichtigkeit des bezeugten Vorganges oder der bezeugten Thatsache oder der unrichtigen Beurkundung ist zulässig.
+
+## § 293
+<!-- {"label":"§ 293","id":"NOR12020429","since":"1898-01-01"} -->
+
+**§. 293.**
+(1) Gleiche Beweiskraft haben auch andere Urkunden, welche durch besondere gesetzliche Vorschriften als öffentliche Urkunden erklärt sind.
+(2) Die außerhalb des Geltungsgebietes dieses Gesetzes errichteten Urkunden, welche am Orte ihrer Errichtung als öffentliche Urkunden gelten, genießen unter der Voraussetzung der Gegenseitigkeit auch im Geltungsgebiete dieses Gesetzes die Beweiskraft öffentlicher Urkunden, wenn sie mit den vorgeschriebenen Beglaubigungen versehen sind.
+
+## § 294
+<!-- {"label":"§ 294","id":"NOR12020430","since":"1898-01-01"} -->
+
+§. 294.
+Privaturkunden begründen, sofern sie von den Ausstellern unterschrieben oder mit ihrem gerichtlich oder notariell beglaubigten Handzeichen versehen sind, vollen Beweis dafür, dass die in denselben enthaltenen Erklärungen von den Ausstellern herrühren.
+
+## § 296
+<!-- {"label":"§ 296","id":"NOR12020432","since":"1898-01-01"} -->
+
+**§. 296.**
+Ob und in melchem Maße Durchstreichungen, Radirungen und andere Auslöschungen, Einschaltungen oder sonstige äußere Mängel einer Urkunde deren Beweiskraft mindern oder dieselbe ganz aufheben, hat das Gericht nach §. 272 zu beurtheilen.
+
+## § 297
+<!-- {"label":"§ 297","id":"NOR12020433","since":"1898-01-01"} -->
+
+Beweisantretung.
+§. 297.
+Urkunden, auf welche sich eine Partei zum Beweise ihrer Angaben beruft, hat sie dem Gerichte vorzulegen, falls nicht nach den Bestimmungen dieses Gesetzes das Gericht selbst die Herbeischaffung und Vorlegung der Urkunden zu veranlassen hat.
+
+## § 298
+<!-- {"label":"§ 298","id":"NOR12020434","since":"1898-01-01"} -->
+
+**Vorlegung der Urkunde durch den Beweisführer.**
+**§. 298.**
+(1) Urkunden sind in der Weise vorzulegen, dass das Gericht und die Gegenpartei von dem ganzen Inhalte der Urkunden Einsicht nehmen können.
+(2) Kommen nur einzelne Theile einer sich auf verschiedene Rechtsverhältnisse beziehenden Urkunde in Betracht, so kann das Gericht, nachdem es vom ganzen Inhalte der Urkunde Einsicht genommen hat, auf Antrag anordnen, dass dem Gegner außer dem Eingange, dem Schlusse, dem Datum und der Unterschrift, nur diejenigen Stellen vorgewiesen werden, welche für das, den Gegenstand des Streites bildende Rechtsverhältnis von Belang sind.
+(3) Der Gegner des Beweisführers ist zur Erklärung über die vorgelegte Urkunde aufzufordern.
+
+## § 299
+<!-- {"label":"§ 299","id":"NOR12020435","since":"1898-01-01"} -->
+
+**§. 299.**
+Hat die Partei nur eine Abschrift der Urkunde vorgelegt, so kann ihr auf Antrag der Gegenpartei oder von amtswegen die Vorlage der Urschrift aufgetragen werden. Ob und inwieweit ungeachtet der Nichtbefolgung dieses Auftrages der vorgelegten Abschrift infolge ihrer Beglaubigung, ihres Alters, ihres Ursprunges oder aus anderen Gründen Glauben beizumessen ist, hat das Gericht nach seinem Ermessen zu entscheiden. Hiebei sind die für die Unterlassung der Vorlage der Urschrift geltend gemachten Gründe und die sonstigen Umstände des einzelnen Falles sorgfältig zu würdigen.
+
+## § 300
+<!-- {"label":"§ 300","id":"NOR12020436","since":"1898-01-01"} -->
+
+**§. 300.**
+(1) Wenn die Vorlegung der Urschrift einer Urkunde in der mündlichen Verhandlung wegen erheblicher Hindernisse nicht erfolgen kann, oder wegen der Wichtigkeit der Urkunde und der Besorgnis ihres Verlustes oder ihrer Beschädigung bedenklich erscheint, so kann das Gericht auf Antrag oder von amtswegen anordnen, dass die Urkunde einem beauftragten oder ersuchten Richter vorgelegt werde.
+(2) Das Gericht hat in diesem Falle zu bestimmen, welche Umstände durch das über die Amtshandlung des beauftragten oder ersuchten Richters aufzunehmende Protokoll zu bestätigen sind; es kann auch anordnen, dass mit dem Protokolle eine Abschrift oder ein Auszug der Urkunde vorgelegt werde.
+(3) Von der seitens des beauftragten oder ersuchten Richters zur Vorlage der Urkunde anberaumten Tagsatzung ist der Gegner des Beweisführers rechtzeitig zu verständigen. Wird die Urkunde bei dieser Tagsatzung nicht vorgelegt, so kann der Fortgang des Processes durch die Rücksicht auf dieses Beweismittel nicht weiter aufgehalten werden.
+
+## § 301
+<!-- {"label":"§ 301","id":"NOR12020437","since":"1898-01-01"} -->
+
+§. 301.
+(1) Der Antrag, die Vorlage einer als Beweismittel zu benützenden Urkunde zu veranlassen, welche sich bei einer öffentlichen Behörde oder in Verwahrung eines Notars befindet und deren Ausfolgung oder Vorlage die Partei im Wege unmittelbaren Einschreitens nicht zu erlangen vermag, kann auch während der mündlichen Verhandlung gestellt werden.
+(2) Wird diesem Antrage stattgegeben, so hat der Vorsitzende die zur Herbeischaffung der Urkunde geeigneten Verfügungen zu treffen.
+
+## § 302
+<!-- {"label":"§ 302","id":"NOR12020438","since":"1898-01-01"} -->
+
+**§. 302.**
+Nach erfolgter Vorlegung einer Urkunde kann der Beweisführer auf dieses Beweismittel nur mit Zustimmung des Gegners verzichten.
+
+## § 303
+<!-- {"label":"§ 303","id":"NOR12020439","since":"1898-01-01"} -->
+
+**Vorlegung der Urkunde durch den Gegner.**
+**§. 303.**
+(1) Wenn eine Partei behauptet, dass sich eine für ihre Beweisführung erhebliche Urkunde in den Händen des Gegners befindet, so kann auf ihren Antrag das Gericht dem Gegner die Vorlage der Urkunde durch Beschluss auftragen.
+(2) Die antragstellende Partei hat eine Abschrift der vom Gegner vorzulegenden Urkunde beizubringen oder, wenn sie dies nicht vermag, den Inhalt der Urkunde möglichst genau und vollständig anzugeben, sowie die Thatsachen anzuführen, welche durch die vorzulegende Urkunde bewiesen werden sollen. Desgleichen sind die Umstände darzulegen, welche den Besitz der Urkunde seitens des Gegners wahrscheinlich machen.
+(3) Der Entscheidung über den Antrag hat, wenn derselbe außerhalb der mündlichen Verhandlung gestellt wird, eine mündliche oder schriftliche Einvernehmung des Gegners vorauszugehen.
+
+## § 304
+<!-- {"label":"§ 304","id":"NOR12020440","since":"1898-01-01"} -->
+
+**§. 304.**
+(1) Die Vorlage der Urkunde kann nicht verweigert werden:
+- 1. wenn der Gegner selbst auf die Urkunde zum Zwecke der Beweisführung im Processe Bezug genommen hat;
+- 2. wenn der Gegner nach bürgerlichem Rechte zur Ausfolgung oder Vorlage der Urkunde verpflichtet ist;
+- 3. wenn die Urkunde ihrem Inhalte nach eine beiden Parteien gemeinschaftliche ist.
+(2) Als gemeinschaftlich gilt eine Urkunde insbesondere für die Personen, in deren Interesse sie errichtet ist oder deren gegenseitige Rechtsverhältnisse darin bekundet sind. Als gemeinschaftlich gelten auch die über ein Rechtsgeschäft zwischen den Betheiligten oder zwischen einem derselben und dem gemeinsamen Vermittler des Geschäftes gepflogenen schriftlichen Verhandlungen.
+
+## § 305
+<!-- {"label":"§ 305","id":"NOR12020441","since":"1898-01-01"} -->
+
+**§. 305.**
+Die Vorlage anderer Urkunden kann verweigert werden:
+- 1. wenn der Inhalt Angelegenheiten des Familienlebens betrifft;
+- 2. wenn der Gegner durch die Vorlage der Urkunde eine Ehrenpflicht verletzen würde;
+- 3. wenn das Bekanntwerden der Urkunde der Partei oder dritten Personen zur Schande gereichen oder die Gefahr strafgerichtlicher Verfolgung zuziehen würde;
+- 4. wenn die Partei durch die Vorlage der Urkunde eine staatlich anerkannte Pflicht zur Verschwiegenheit, von der sie nicht giltig entbunden wurde, oder ein Kunst- oder Geschäftsgeheimnis verletzen würde;
+- 5. wenn andere gleich wichtige Gründe vorhanden sind, welche die Verweigerung der Vorlage rechtfertigen.
+
+## § 306
+<!-- {"label":"§ 306","id":"NOR12020442","since":"1898-01-01"} -->
+
+**§. 306.**
+Wenn einer der im §. 305 angeführten Gründe nur einzelne Theile des Inhaltes einer Urkunde betrifft, so ist ein beglaubigter Auszug der Urkunde vorzulegen.
+
+## § 307
+<!-- {"label":"§ 307","id":"NOR12020443","since":"1898-01-01"} -->
+
+**§. 307.**
+(1) Leugnet der Gegner den Besitz der Urkunde und erachtet das Gericht die durch die Urkunde zu beweisenden Thatsachen erheblich und zugleich die Verpflichtung zur Vorlage der Urkunde als bestehend, so kann die Vernehmung und eidliche Anhörung des Gegners durch gerichtlichen Beschluss zu dem Zwecke angeordnet werden, um zu ermitteln, ob der Gegner die Urkunde besitze oder doch wisse, wo dieselbe zu finden sei, oder ob die Urkunde nicht etwa von ihm oder auf seine Veranlassung, um sie dem Beweisführer zu entziehen, beseitigt oder zur Benützung untauglich gemacht worden sei.
+(2) Welchen Einfluss es auf die Beurtheilung des Falles hat, wenn der Gegner dem Auftrage zur Vorlage der Urkunde, deren Besitz er zugegeben hat, nicht nachkommt oder wenn er bezüglich einer Urkunde, deren Besitz er leugnet, die Vernehmung oder die eidliche Aussage ablehnt oder wenn aus seiner Aussage hervorgeht, dass die Urkunde absichtlich beseitigt oder untauglich gemacht worden sei, ob insbesonders in diesen Fällen die Angaben des Beweisführers über den Inhalt der Urkunde als erwiesen anzusehen seien, bleibt dem durch sorgfältige Würdigung aller Umstände geleiteten richterlichen Ermessen überlassen.
+
+## § 308
+<!-- {"label":"§ 308","id":"NOR12020444","since":"1898-01-01"} -->
+
+**Vorlegung der Urkunde durch einen Dritten.**
+**§. 308.**
+(1) Wenn sich eine zur Beweisführung benöthigte Urkunde in der Hand eines Dritten befindet, welcher nach den Vorschriften des bürgerlichen Rechtes oder deshalb zur Herausgabe und Vorlage der Urkunde verpflichtet ist, weil dieselbe ihrem Inhalte nach eine für den Beweisführer und den Dritten gemeinschaftliche ist (§. 304), so kann letzterem auf Antrag des Beweisführers vom Processgerichte durch Beschluss aufgetragen werden, die Urkunde innerhalb einer ihm zugleich zu bestimmenden Frist auf Kosten des Beweisführers bei dem Processgerichte behufs Benützung bei der mündlichen Verhandlung zu hinterlegen.
+(2) Über einen solchen Antrag hat das Processgericht nach Anhörung des Gegners und des angeblichen dritten Besitzers der Urkunde zu entscheiden; falls letzterer den Besitz der Urkunde leugnet, kann dem Antrage nur dann stattgegeben werden, wenn die antragstellende Partei glaubhaft macht, dass sich die Urkunde in der Hand des Dritten befindet. Zum Zwecke der Einvernehmung der Betheiligten kann vom Processgerichte eine besondere Tagsatzung angeordnet werden. Der Beschluss ist nach Eintritt der Rechtskraft und nach Ablauf der angeordneten Vorlagefrist vollstreckbar.
+(3) Bei Zurückweisung des Antrages sind dem angeblichen Besitzer der Urkunde auf sein Verlangen die ihm durch das Verfahren verursachten nothwendigen Kosten zu ersetzen.
+
+## § 309
+<!-- {"label":"§ 309","id":"NOR12020445","since":"1898-01-01"} -->
+
+**§. 309.**
+(1) Muss der angebliche Besitzer der Urkunde im Wege der Klage zur Herausgabe und Vorlage der Urkunde verhalten werden, weil nicht glaubhaft gemacht werden kann, dass sich die Urkunde in seiner Hand befindet oder weil die Entscheidung über das Vorhandensein der Pflicht zur Herausgabe und Vorlage der Urkunde die vorgängige Ermittlung und Feststellung streitiger Thatumstände verlangt, so kann das Processgericht, wenn es die durch die Urkunde zu beweisenden Thatsachen für erheblich hält, auf Antrag anordnen, dass mit der Fortsetzung der mündlichen Verhandlung bis nach Ablauf der gleichzeitig dem Beweisführer zur Vorlegung der Urkunde zu bestimmenden Frist gewartet werde (§. 279).
+(2) Der Gegner des Beweisführers kann jedoch noch vor Ablauf dieser Frist die Fortsetzung der Verhandlung beantragen, wenn die Klage des Beweisführers gegen den Dritten früher erledigt ist, oder der Beweisführer die Erhebung der Klage oder die Betreibung des Processes oder der Execution verzögert.
+(3) Die Vorlegung der Urkunde geschieht auf Kosten des Beweisführers.
+
+## § 310
+<!-- {"label":"§ 310","id":"NOR12020446","since":"1898-01-01"} -->
+
+**Echtheitsbeweis.**
+**§. 310.**
+(1) Urkunden, welche sich nach Form und Inhalt als öffentliche Urkunden darstellen, haben die Vermuthung der Echtheit für sich.
+(2) Hält das Gericht die Echtheit für zweifelhaft, so kann es auf Antrag oder von amtswegen die Behörde oder die Person, von welcher die Urkunde errichtet sein soll, zu einer Erklärung über die Echtheit veranlassen. Lässt sich der Zweifel an der Echtheit der Urkunde nicht auf diese Art beseitigen, so obliegt der Beweis ihrer Echtheit demjenigen, der diese Urkunde als Beweismittel gebrauchen will.
+
+## § 311
+<!-- {"label":"§ 311","id":"NOR12020447","since":"1898-01-01"} -->
+
+§. 311.
+(1) Ob eine Urkunde, welche sich als von einer ausländischen Behörde oder von einer mit öffentlichem Glauben versehenen Person des Auslandes errichtet darstellt, ohne näheren Nachweis als echt anzusehen sei, hat das Gericht nach den Umständen des Falles zu ermessen.
+(2) Zum Beweise der Echtheit einer solchen Urkunde genügt, sofern nicht durch besondere Bestimmungen etwas anderes festgesetzt ist, die Beglaubigung durch das Ministerium des Äußern oder durch einen österreichisch-ungarischen Gesandten oder Consul.
+
+## § 312
+<!-- {"label":"§ 312","id":"NOR12020448","since":"1898-01-01"} -->
+
+**§. 312.**
+(1) Die Echtheit einer Privaturkunde gilt als unbestritten, wenn der Gegner des Beweisführers es unterlassen hat, sich über die Echtheit der Urkunde zu erklären, soferne nicht die Absicht, die Echtheit zu bestreiten, aus den übrigen Erklärungen des Gegners hervorgeht. Befindet sich auf der Urkunde eine Namensunterschrift, so hat sich der Gegner des Beweisführers unter der gleichen Rechtsfolge auch über die Echtheit der Unterschrift zu erklären.
+(2) Die bestrittene Echtheit einer Privaturkunde oder einer auf derselben befindlichen Namensunterschrift ist von demjenigen zu beweisen, der die Urkunde als Beweismittel gebrauchen will.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR12020449","since":"1898-01-01"} -->
+
+**§. 313.**
+Eine Partei, welche die Echtheit einer Urkunde in muthwilliger Weise bestritten hat, ist in eine Muthwillensstrafe zu verfällen.
+
+## § 314
+<!-- {"label":"§ 314","id":"NOR12020450","since":"1898-01-01"} -->
+
+**Schriftvergleichung.**
+**§. 314.**
+(1) Der Beweis der Echtheit oder Unechtheit einer Urkunde kann auch durch Schriftvergleichung geführt werden.
+(2) Als Vergleichungsschriften können nur solche Schriftstücke benützt werden, deren Echtheit unbestritten ist oder doch ohne erhebliche Verzögerung dargethan werden kann.
+(3) Die Bestimmungen dieses Gesetzes über die Vorlegung von Beweisurkunden sind auch in Ansehung der Vorlegung von Vergleichungsschriften anzuwenden.
+(4) Mangelt es an zureichenden Vergleichungsschriften, so kann derjenigen Partei, über deren Handschrift der Beweis der Echtheit hergestellt werden soll, aufgetragen werden, vor Gericht oder vor einem beauftragten oder ersuchten Richter eine Anzahl von ihr zu bezeichnenden Worten niederzuschreiben.
+(5) Das Niedergeschriebene ist dem Verhandlungsprotokoll beizulegen. Welchen Einfluss es auf die Herstellung des Beweises hat, wenn die Partei einem solchen richterlichen Auftrage keine Folge leistet oder mit offenbar entstellter Schrift schreibt, bleibt der richterlichen Beurtheilung überlassen.
+
+## § 315
+<!-- {"label":"§ 315","id":"NOR12020451","since":"1898-01-01"} -->
+
+**§. 315.**
+(1) Die Vergleichung der Handschriften kann das Gericht selbst vornehmen oder, wenn sich ihm Zweifel ergeben, das Gutachten von Sachverständigen einholen.
+(2) Über das Ergebnis der Schriftvergleichung ist vom Gerichte nach freier Überzeugung zu entscheiden.
+
+## § 316
+<!-- {"label":"§ 316","id":"NOR12020452","since":"1898-01-01"} -->
+
+**Gerichtliche Aufbewahrung von Urkunden.**
+**§. 316.**
+Urkunden, deren Echtheit bestritten ist oder deren Inhalt verändert sein soll, können bis zur rechtskräftigen Erledigung des Processes bei Gericht zurückbehalten werden, sofern nicht ihre Ausfolgung an eine andere Behörde im Interesse der öffentlichen Ordnung erforderlich ist.
+
+## § 317
+<!-- {"label":"§ 317","id":"NOR12020453","since":"1898-01-01"} -->
+
+Erneuerung von Urkunden.
+§. 317.
+(1) Wird eine Privaturkunde unleserlich oder schadhaft, so kann deren Inhaber oder jeder andere Betheiligte vom Aussteller der Urkunde begehren, dass dieselbe auf Kosten des Antragstellers gerichtlich erneuert werde. Hiezu sind alle Personen zu laden, wider welche die Urkunde nach Lage der Sache zum Beweise dienen soll.
+(2) Im Falle der Weigerung kann der Aussteller zu solcher Erneuerung nur im Wege der Klage verhalten werden.
+
+## § 318
+<!-- {"label":"§ 318","id":"NOR12020454","since":"1898-01-01"} -->
+
+**Auskunftssachen.**
+**§. 318.**
+(1) Inwieweit durch Denkmäler, Grenzzeichen, Marksteine, Aich- und Heimpfähle und ähnliche Zeichen oder durch Kerb- oder Spannhölzer, welche die Parteien für ihren Verkehr erwiesenermaßen gebraucht haben, ein Beweis geliefert werde, hat das Gericht nach sorgfältiger Würdigung aller Umstände zu beurtheilen.
+(2) Die Bestimmungen der §§. 303 bis 309 sind auch auf die Vorlegung von Auskunftssachen sinngemäß anzuwenden.
+
+## § 319
+<!-- {"label":"§ 319","id":"NOR12020455","since":"1898-01-01"} -->
+
+**§. 319.**
+(1) Gegen die zufolge §§. 298, 299, 300, 301, 309 Absatz 1 und 2, 310, 314 und 315 ergehenden gerichtlichen Beschlüsse, Anordnungen und Aufträge ist ein Rechtsmittel nicht zulässig.
+(2) Die gemäß §§. 303, 307 und 316 gefassten Beschlüsse können durch ein abgesondertes Rechtsmittel nicht angefochten werden.
+
+## § 320
+<!-- {"label":"§ 320","id":"NOR12020456","since":"1898-01-01"} -->
+
+Vierter Titel.
+Beweis durch Zeugen.
+Unzulässigkeit und Verweigerung des Zeugnisses.
+§. 320.
+Als Zeugen dürfen nicht vernommen werden:
+- 1. Personen, welche zur Mittheilung ihrer Wahrnehmungen unfähig sind, oder welche zur Zeit, auf welche sich ihre Aussage beziehen soll, zur Wahrnehmung der zu beweisenden Thatsache unfähig waren;
+- 2. Geistliche in Ansehung dessen, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit anvertraut wurde;
+- 3. Staatsbeamte, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht durch ihre Vorgesetzten entbunden sind.
+
+## § 322
+<!-- {"label":"§ 322","id":"NOR12020458","since":"1898-01-01"} -->
+
+**§. 322.**
+Über Errichtung und Inhalt von Rechtsgeschäften, bei welchen der Zeuge als Urkundsperson beigezogen worden ist, über Thatsachen, welche die durch das Ehe- oder Familienverhältnis bedingten Vermögensangelegenheiten betreffen, über Geburten, Verheiratungen oder Sterbefälle der im §. 321, Z 1, bezeichneten Angehörigen, endlich über Handlungen, welche der Zeuge in Betreff des streitigen Rechtsverhältnisses als Rechtsvorgänger oder Vertreter einer der Parteien vorgenommen hat, darf das Zeugnis wegen eines zu besorgenden vermögensrechtlichen Nachtheiles nicht verweigert werden.
+
+## § 323
+<!-- {"label":"§ 323","id":"NOR12020459","since":"1898-01-01"} -->
+
+**§. 323.**
+(1) Ein Zeuge, welcher die Aussage ganz oder über einzelne Fragen verweigern will, hat die Gründe der Weigerung mündlich oder schriftlich vor der zu seiner Vernehmung bestimmten Tagsatzung oder bei dieser Tagsatzung selbst anzugeben, und wenn ein Widerspruch erfolgt, glaubhaft zu machen.
+(2) Im ersteren Falle ist ein solches Vorbringen des Zeugen den Parteien, soweit thunlich, noch vor der zur Vernehmung bestimmten Tagsatzung bekannt zu geben.
+
+## § 325
+<!-- {"label":"§ 325","id":"NOR12020461","since":"1898-01-01"} -->
+
+**§. 325.**
+(1) Wird das Zeugnis ohne Angabe von Gründen verweigert oder beharrt der Zeuge auf seiner Weigerung auch, nachdem dieselbe als nicht gerechtfertigt erkannt worden ist, oder wird die Ableistung des geforderten Zeugeneides verweigert, so kann der Zeuge auf dem Wege der zur Erzwingung einer Handlung zulässigen Execution von amtswegen durch Geldstrafen oder durch Haft zur Aussage verhalten werden. Die Haft darf nicht über den Zeitpunkt der Beendigung des Processes in der Instanz verlängert werden und in keinem Falle die Dauer von sechs Wochen überschreiten.
+(2) Die Entscheidung, dass gegen den Zeugen mit der Execution vorzugehen sei, sowie die Anordnung der einzelnen Zwangsmittel steht dem erkennenden Gerichte, wenn aber die Vernehmung durch einen ersuchten Richter geschehen soll, diesem zu. Vor der Beschlussfassung ist der Zeuge zu hören.
+
+## § 326
+<!-- {"label":"§ 326","id":"NOR12020462","since":"1898-01-01"} -->
+
+**§. 326.**
+(1) Die Beschlussfassung darüber, ob und in welcher Weise der Fortgang des Verfahrens in der Hauptsache durch die ungerechtfertigte Weigerung der Aussage, der Ableistung des Zeugeneides oder durch die deshalb wider den Zeugen eingeleiteten Zwangsmaßregeln beeinflusst werde, steht dem erkennenden Gerichte zu. Der beauftragte oder ersuchte Richter hat deshalb das Processgericht von diesen Vorfällen jederzeit ohne Aufschub in Kenntnis zu setzen. Die Entscheidung des erkennenden Gerichtes kann ohne vorgängige mündliche Verhandlung erfolgen.
+(2) In allen Fällen ungerechtfertigter Weigerung haftet der Zeuge beiden Parteien für den ihnen durch die Vereitlung oder Verzögerung der Beweisführung verursachten Schaden; er ist insbesondere auch zum Ersatze aller durch seine Weigerung verursachten Kosten verpflichtet.
+(3) Wenn die Weigerung des Zeugen eine muthwillige war, ist gegen den Zeugen überdies eine Muthwillensstrafe zu verhängen. Die Beschlussfassung über die Pflicht zum Kostenersatz steht dem erkennenden Gerichte zu; zur Verhängung von Muthwillensstrafen ist auch der beauftragte oder ersuchte Richter berechtigt.
+
+## § 327
+<!-- {"label":"§ 327","id":"NOR12020463","since":"1898-01-01"} -->
+
+**Würdigung der Zeugenaussage.**
+**§. 327.**
+Alle Umstände, welche auf die Unbefangenheit des Zeugen und die Glaubwürdigkeit seiner Aussage von Einfluss sind, hat das Gericht nach freier Überzeugung sorgfältig zu würdigen.
+
+## § 328
+<!-- {"label":"§ 328","id":"NOR12020464","since":"1898-01-01"} -->
+
+**Beweisaufnahme durch den beauftragten oder ersuchten Richter.**
+**§. 328.**
+(1) Die Aufnahme des Zeugenbeweises kann durch einen beauftragten oder ersuchten Richter erfolgen:
+- 1. wenn die Vernehmung des Zeugen an Ort und Stelle der Ermittlung der Wahrheit förderlich erscheint;
+- 2. wenn die Beweisaufnahme vor dem erkennenden Gerichte erheblichen Schwierigkeiten unterliegen würde;
+- 3. wenn die Vernehmung des Zeugen vor dem erkennenden Gerichte mit Rücksicht auf die dem Zeugen zu gewährende Entschädigung für Zeitversäumnis und die ihm zu erstattenden Kosten der Reise und des Aufenthaltes am Orte der Vernehmung einen unverhältnismäßig großen Aufwand verursachen würde;
+- 4. wenn der Zeuge an dem Erscheinen vor dem erkennenden Gerichte gehindert ist.
+(2) Ein Zeuge, welcher infolge Krankheit, Gebrechlichkeit oder aus anderen Gründen außerstande ist, seine Wohnung zum Zwecke der Vernehmung zu verlassen, oder welcher infolge bestehender Anordnungen nicht verpflichtet ist, zur Abgabe einer Zeugenaussage in bürgerlichen Rechtsangelegenheiten im Gerichtshause zu erscheinen, wird in seiner Wohnung vernommen.
+(3) Mitglieder des kaiserlichen Hauses werden als Zeugen durch den Obersthofmarschall oder außer Wien durch den Präsidenten des Kreis- oder Landesgerichtes ihres Aufenthaltsortes in ihrer Wohnung vernommen.
+(4) Ungeachtet der im Absatze 1, Z 3, bezeichneten Umstände sind Zeugen auf Antrag zur Vernehmung vor das erkennende Gericht zu laden, wenn sich eine Partei bereit erklärt, den damit verbundenen Aufwand, soweit derselbe die Kosten der Beweisaufnahme durch den ersuchten Richter übersteigt, ohne Anspruch auf Ersatz zu bestreiten. Der Vorsitzende kann anordnen, dass die antragstellende Partei innerhalb einer bestimmten Frist einen von ihm zu bestimmenden Betrag zur Deckung dieses Aufwandes vorschussweise erlege (§. 332, Absatz 2).
+
+## § 329
+<!-- {"label":"§ 329","id":"NOR12020465","since":"1898-01-01"} -->
+
+Ladung.
+§. 329.
+(1) Die Ladung eines Zeugen ist vom Gerichte auszufertigen.
+(2) Die Ladung hat nebst der Benennung der Parteien und einer kurzen Bezeichnung des Gegenstandes der Vernehmung die Aufforderung zu enthalten, zur Ablegung eines Zeugnisses bei der gleichzeitig nach Ort und Zeit bestimmten Tagsatzung zu erscheinen. In der Ladungsurkunde sind die gesetzlichen Bestimmungen über die Zeugengebüren sowie die gesetzlichen Folgen des Ausbleibens bekannt zu geben.
+
+## § 330
+<!-- {"label":"§ 330","id":"NOR12020466","since":"1898-01-01"} -->
+
+§. 330.
+(1) Die Ladung einer in activer Dienstleistung stehenden Person der bewaffneten Macht erfolgt mittels eines an das vorgesetzte Commando des Zeugen oder an das nächste Militärstationscommando gerichteten Ersuchens.
+(2) Ladungen an selbständige Commandanten der Gendarmerie, der Militärpolizeiwache und der Sicherheitswache sind den Commandanten unmittelbar zuzustellen. Wegen der Zustellung der Ladung an andere Mitglieder dieser Körper ist sich an deren Vorgesetzte zu wenden.
+
+## § 331
+<!-- {"label":"§ 331","id":"NOR12020467","since":"1898-01-01"} -->
+
+§. 331.
+(1) Steht die als Zeuge zu ladende Person in einem öffentlichen Amte oder Dienste und muss voraussichtlich zur Wahrung der Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Verhinderung dieser Person eintreten, so ist gleichzeitig deren unmittelbarer Vorgesetzter von der ergangenen Ladung zu benachrichtigen.
+(2) Diese Bestimmung ist auch dann anzuwenden, wenn ein Angestellter oder Bediensteter einer mit mechanischen Motoren betriebenen Transportanstalt, ein Berg-, Hütten- oder Walzwerksarbeiter oder eine im Privatforstdienste stehende Person zu laden sind.
+
+## § 335
+<!-- {"label":"§ 335","id":"NOR12020471","since":"1898-01-01"} -->
+
+**§. 335.**
+(1) Wenn die Vernehmung eines Zeugen vergeblich versucht wurde und zu besorgen ist, dass Wiederholungen des Versuches zu neuer Verzögerung des Processes führen würden, so hat das erkennende Gericht auf Antrag für diese Beweisaufnahme eine Frist zu bestimmen, nach deren fruchtlosem Ablaufe die Verhandlung auf Antrag einer der Parteien ohne Rücksicht auf den mittels dieses Zeugen angebotenen Beweis fortzusetzen ist. Die Bestimmung der Frist steht auch dann dem erkennenden Gerichte zu, wenn die Vernehmung des Zeugen durch einen beauftragten oder ersuchten Richter stattfinden soll. Vor der Entscheidung über den Antrag ist der Gegner des Antragstellers zu hören.
+(2) In Betreff der nachträglichen Vernehmung des Zeugen hat die Vorschrift des §. 279 Absatz 2, zu gelten.
+
+## § 337
+<!-- {"label":"§ 337","id":"NOR12020473","since":"1898-01-01"} -->
+
+**§. 337.**
+(1) Der Zeuge ist vor seiner Abhörung zu beeiden. Zur Aufklärung über die persönlichen Verhältnisse des Zeugen, über die Zulässigkeit seiner Abhörung oder Beeidigung und über den Umstand, ob er eine für die Ermittlung des Sachverhaltes dienliche Aussage abzulegen vermöge, kann jedoch vor der Beeidigung des Zeugen eine Befragung desselben vorgenommen werden.
+(2) Auf Grund dieser Befragung kann das Gericht nach Anhörung der Parteien beschließen, dass die Abhörung des Zeugen zu unterbleiben habe, oder es kann sich vorbehalten, über die Beeidigung des Zeugen erst nach erfolgter Abhörung desselben Beschluss zu fassen. Der beauftragte oder ersuchte Richter muß in jedem Falle die Abhörung des Zeugen vornehmen; er kann jedoch die Entscheidung über die Beeidigung des Zeugen bis nach erfolgter Abhörung aufschieben oder dieselbe dem erkennenden Gerichte vorbehalten.
+(3) Wenn sich ein Zeuge der Beantwortung von Fragen nicht entschlägt, hinsichtlich deren er die Aussage gemäß §. 321, Z 1 und 2, zu verweigern berechtigt wäre, kann sich das erkennende Gericht oder der die Vernehmung leitende beauftragte oder ersuchte Richter gleichfalls vorbehalten, über die Ablegung des Eides erst nach erfolgter Abhörung des Zeugen zu entscheiden.
+
+## § 339
+<!-- {"label":"§ 339","id":"NOR12020475","since":"1898-01-01"} -->
+
+**§. 339.**
+(1) Den Zeugen ist vor ihrer Vernehmung bekannt zu geben, über welche Fragen die Aussage von einem Zeugen verweigert werden darf (§. 321).
+(2) Die Zeugen sind einzeln in Abwesenheit der später abzuhörenden Zeugen zu vernehmen. Die Reihenfolge, in welcher die Abhörung stattzufinden hat, bestimmt bei Vernehmungen vor dem erkennenden Gerichte der Vorsitzende, sonst der beauftragte oder ersuchte Richter.
+(3) Vor Beendigung der Vernehmung aller vorgeladenen Zeugen darf sich keiner derselben ohne richterliche Erlaubnis entfernen.
+(4) Zeugen, deren Aussagen von einander abweichen, können einander gegenübergestellt werden.
+
+## § 341
+<!-- {"label":"§ 341","id":"NOR12020477","since":"1898-01-01"} -->
+
+**§. 341.**
+(1) Über die Betheiligung der Parteien an der Zeugenvernehmung gelten die Bestimmungen des §. 289.
+(2) In Ansehung derjenigen Personen, welche infolge bestehender Anordnungen nicht verpflichtet sind, zur Abgabe einer Zeugenaussage in bürgerlichen Rechtsangelegenheiten im Gerichtshause zu erscheinen, ist das Fragerecht der Parteien durch rechtzeitige Mittheilung schriftlicher Fragen an den mit der Vernehmung beauftragten Richter auszuüben.
+
+## § 342
+<!-- {"label":"§ 342","id":"NOR12020478","since":"1898-01-01"} -->
+
+**§. 342.**
+(1) Wird die Zulässigkeit einer Frage bestritten oder erachtet der Vorsitzende eine Frage als unangemessen zurückzuweisen, so entscheidet hierüber auf Antrag der Senat. Diese Entscheidung steht auch einem beauftragten oder ersuchten Richter zu; sie gilt jedoch in diesem Falle als eine bloß vorläufige und kann durch das erkennende Gericht abgeändert werden.
+(2) Findet das erkennende Gericht, dass eine bei der Vernehmung vor einem beauftragten oder ersuchten Richter gestellte Frage unzulässig war, so kann dasselbe aussprechen, dass die auf diese Frage ertheilte Antwort im weiteren Laufe des Verfahrens unberücksichtigt bleibe.
+
+## § 343
+<!-- {"label":"§ 343","id":"NOR12020479","since":"1898-01-01"} -->
+
+**§. 343.**
+(1) Die Aussage des Zeugen ist nach ihrem wesentlichen Inhalte, sofern es aber nothwendig erscheint, ihrem Wortlaute nach in dem über die Tagsatzung geführten Protokolle aufzuzeichnen. Wurde der Zeuge in einer Verhandlungstagsatzung abgehört, so hat diese Aufzeichnung im Verhandlungsprotokolle zu geschehen.
+(2) Das Aufgezeichnete ist dem Zeugen und den bei der Vernehmung anwesenden Parteien zur Einsicht vorzulegen oder auf Verlangen vorzulesen.
+(3) In dem Protokolle ist zu bemerken, ob der Zeuge vor oder nach seiner Abhörung beeidet wurde, ob dessen Beeidigung unterblieben ist oder der Entscheidung des erkennenden Gerichtes vorbehalten wurde, ob die Parteien und welche derselben bei der Abhörung zugegen waren, endlich ob und welche Einwendungen von den Parteien oder vom Zeugen gegen das Protokoll erhoben wurden.
+
+## § 344
+<!-- {"label":"§ 344","id":"NOR12020480","since":"1898-01-01"} -->
+
+**§. 344.**
+(1) Das erkennende Gericht kann auf Antrag oder von amtswegen die wiederholte Vernehmung von Zeugen insbesondere anordnen, wenn es die vom beauftragten oder ersuchten Richter für gerechtfertigt erkannte Weigerung der Aussage oder der Beantwortung einzelner Fragen für unzulässig erachtet, wenn Zeugen nicht ordnungsgemäß oder nicht vollständig vernommen wurden, wenn die Aussage in Bezug auf wesentliche Punkte an Unklarheit, Unbestimmtheit oder Zweideutigkeit leidet, oder wenn die Zeugen selbst eine Ergänzung oder Berichtigung ihrer Aussagen für nothwendig erachten.
+(2) Bei wiederholter oder nachträglicher Vernehmung kann angeordnet werden, dass statt der nochmaligen Beeidigung der Zeuge die Richtigkeit seiner Aussage unter Berufung auf den früher abgelegten Eid zu versichern habe.
+
+## § 345
+<!-- {"label":"§ 345","id":"NOR12020481","since":"1898-01-01"} -->
+
+**§. 345.**
+Die Partei kann auf einen Zeugen, welchen sie vorgeschlagen hat, verzichten. Der Gegner kann jedoch verlangen, dass der Zeuge, falls er bereits zur Vernehmung erschienen ist, ungeachtet dieses Verzichtes vernommen oder dessen Vernehmung, wenn sie bereits begonnen hat, fortgesetzt werde.
+
+## § 348
+<!-- {"label":"§ 348","id":"NOR12020484","since":"1898-01-01"} -->
+
+**Form des Anbringens.**
+**§. 348.**
+Anzeigen, Gesuche und Recurse eines Zeugen können außerhalb der Tagsatzung mittels Schriftsatzes angebracht oder mündlich zu gerichtlichem Protokoll erklärt werden.
+
+## § 350
+<!-- {"label":"§ 350","id":"NOR12020486","since":"1898-01-01"} -->
+
+**Sachverständige Zeugen.**
+**§. 350.**
+Die Vorschriften über den Zeugenbeweis finden auch Anwendung, insoweit zum Beweise vergangener Thatsachen oder Zustände, zu deren Wahrnehmung eine besondere Sachkunde erforderlich war, solche sachkundige Personen zu vernehmen sind.
+
+## § 351
+<!-- {"label":"§ 351","id":"NOR12020487","since":"1898-01-01"} -->
+
+**Fünfter Titel.**
+**Beweis durch Sachverständige.**
+**Bestellung der Sachverständigen.**
+**§. 351.**
+(1) Wird die Aufnahme eines Beweises durch Sachverständige nothwendig, so hat das erkennende Gericht einen oder mehrere Sachverständige, sofort nach Einvernehmung der Parteien über deren Person, zu bestellen. Hiebei ist, sofern nicht besondere Umstände etwas anderes nothwendig machen, vor allem auf die für Gutachten der erforderten Art öffentlich bestellten Sachverständigen Bedacht zu nehmen.
+(2) Das Gericht kann an Stelle des oder der zuerst bestellten Sachverständigen andere ernennen.
+
+## § 352
+<!-- {"label":"§ 352","id":"NOR12020488","since":"1898-01-01"} -->
+
+**§. 352.**
+(1) Wenn ein durch Sachverständige zu besichtigender Gegenstand nicht vor das erkennende Gericht gebracht werden kann, oder die Aufnahme des Sachverständigenbeweises vor demselben aus anderen Gründen erheblichen Schwierigkeiten unterliegen würde, so kann dieselbe durch einen beauftragten oder ersuchten Richter erfolgen.
+(2) Die Bestimmung der Anzahl der Sachverständigen sowie die Auswahl der Sachverständigen kann in diesem Falle dem mit der Beweisaufnahme betrauten Richter überlassen werden; ferner kann die Auswahl, wenn dies zur Vermeidung von Verzögerungen oder eines unverhältnismäßigen Aufwandes dienlich erscheint, ohne vorgängige Vernehmung der Parteien geschehen. Die Namen der bestellten Sachverständigen sind den Parteien vom beauftragten oder ersuchten Richter gleichzeitig mit der Verständigung vor der zur Beweisaufnahme bestimmten Tagsatzung bekannt zu geben.
+
+## § 353
+<!-- {"label":"§ 353","id":"NOR12020489","since":"1898-01-01"} -->
+
+**§. 353.**
+(1) Der Bestellung zum Sachverständigen hat derjenige Folge zu leisten, welcher zur Erstattung von Gutachten der erforderten Art öffentlich bestellt ist oder welcher die Wissenschaft, die Kunst oder das Gewerbe, deren Kenntnis Voraussetzung der geforderten Begutachtung ist, öffentlich als Erwerb ausübt oder zu deren Ausübung öffentlich angestellt oder ermächtigt ist.
+(2) Aus denselben Gründen, welche einen Zeugen zur Verweigerung der Aussage berechtigen, kann die Enthebung von der Bestellung als Sachverständiger begehrt werden.
+(3) Öffentliche Beamten sind überdies auch dann zu entheben, wenn ihnen die Verwendung als Sachverständige von ihren Vorgesetzten aus dienstlichen Rücksichten untersagt wird oder wenn sie durch besondere Anordnungen der Pflicht, sich als Sachverständige verwenden zu lassen, enthoben sind.
+
+## § 355
+<!-- {"label":"§ 355","id":"NOR12020491","since":"1898-01-01"} -->
+
+**Ablehnung.**
+**§. 355.**
+(1) Sachverständige können aus denselben Gründen abgelehnt werden, welche zur Ablehnung eines Richters berechtigen; jedoch kann die Ablehnung nicht darauf gegründet werden, dass der Sachverständige früher in derselben Rechtssache als Zeuge vernommen wurde.
+(2) Die Ablehnungserklärung ist bei dem Processgerichte, wenn aber die Auswahl der Sachverständigen dem beauftragten oder ersuchten Richter überlassen wurde, bei diesem vor dem Beginne der Beweisaufnahme, und bei schriftlicher Begutachtung vor erfolgter Einreichung des Gutachtens mittels Schriftsatz oder mündlich anzubringen. Später kann eine Ablehnung nur dann erfolgen, wenn die Partei glaubhaft macht, dass sie den Ablehnungsgrund vorher nicht erfahren oder wegen eines für sie unübersteiglichen Hindernisses nicht rechtzeitig geltend machen konnte.
+(3) Ist im Falle einer solchen nachträglichen Ablehnung die durch einen beauftragten oder ersuchten Richter vorzunehmende Beweisaufnahme schon beendet, so kann die Ablehnung nur bei dem Processgerichte vorgebracht werden.
+
+## § 356
+<!-- {"label":"§ 356","id":"NOR12020492","since":"1898-01-01"} -->
+
+**§. 356.**
+(1) Gleichzeitig mit der Ablehnung sind die Gründe der Ablehnung anzugeben. Die Entscheidung über die Ablehnung steht dem erkennenden Gerichte oder dem beauftragten oder ersuchten Richter zu, je nachdem die Ablehnung zufolge §. 355 bei ersterem oder letzterem angebracht wurde.
+(2) Die Entscheidung erfolgt, wenn die Ablehnung nicht bei einer Tagsatzung vorgebracht wird, ohne vorhergehende mündliche Verhandlung. Die ablehnende Partei hat die von ihr angegebenen Gründe der Ablehnung auf Verlangen des Gerichtes vor der Entscheidung glaubhaft zu machen. Wird der Ablehnung stattgegeben, so ist ohne Aufschub die Bestellung eines anderen Sachverständigen zu veranlassen.
+
+## § 357
+<!-- {"label":"§ 357","id":"NOR12020493","since":"1898-01-01"} -->
+
+Beweisaufnahme.
+§. 357.
+Das erkennende Gericht oder der mit der Leitung der Beweisaufnahme betraute Richter kann auch die schriftliche Begutachtung anordnen. In diesem Falle sind die Sachverständigen verpflichtet, auf Verlangen über das schriftliche Gutachten mündliche Aufklärungen zu geben oder dasselbe bei der mündlichen Verhandlung zu erläutern.
+
+## § 358
+<!-- {"label":"§ 358","id":"NOR12020494","since":"1898-01-01"} -->
+
+**§. 358.**
+(1) Jeder Sachverständige hat vor dem Beginne der Beweisaufnahme den Sachverständigeneid zu leisten. Von der Beeidigung des Sachverständigen kann abgesehen werden, wenn beide Parteien auf die Beeidigung verzichten.
+(2) Ist der Sachverständige für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet, so genügt die Erinnerung und Berufung auf den geleisteten Eid.
+
+## § 359
+<!-- {"label":"§ 359","id":"NOR12020495","since":"1898-01-01"} -->
+
+§. 359.
+Den Sachverständigen sind diejenigen bei Gericht befindlichen Gegenstände, Actenstücke und Hilfsmittel mitzutheilen, welche für die Beantwortung der denselben vorgelegten Fragen erforderlich sind.
+
+## § 360
+<!-- {"label":"§ 360","id":"NOR12020496","since":"1898-01-01"} -->
+
+**§. 360.**
+(1) Kann eine gründliche und erschöpfende Begutachtung nicht sogleich erfolgen, so hat der die Beweisaufnahme leitende Richter für die Abgabe des Gutachtens eine Frist oder eine besondere Tagsatzung zu bestimmen.
+(2) Von dem Einlangen des schriftlichen Gutachtens sind die Parteien in Kenntnis zu setzen (§. 286).
+
+## § 361
+<!-- {"label":"§ 361","id":"NOR12020497","since":"1898-01-01"} -->
+
+**§. 361.**
+Sind zur Abgabe eines Gutachtens mehrere Sachverständige bestellt, so können sie dasselbe gemeinsam erstatten, wenn ihre Ansichten übereinstimmen. Sind sie verschiedener Ansicht, so hat jeder Sachverständige seine Ansicht und die für dieselbe sprechenden Gründe besonders darzulegen.
+
+## § 362
+<!-- {"label":"§ 362","id":"NOR12020498","since":"1898-01-01"} -->
+
+**§. 362.**
+(1) Das Gutachten ist stets zu begründen. Vor Darlegung seiner Ansicht hat der Sachverständige in denjenigen Fällen, in welchen der Abgabe seines Gutachtens die Besichtigung von Personen, Sachen, Örtlichkeiten u. dgl. vorausging und die Kenntnis ihrer Beschaffenheit für das Verständnis und die Würdigung des Gutachtens von Belang ist, eine Beschreibung der besichtigten Gegenstände zu geben (Befund).
+(2) Erscheint das abgegebene Gutachten ungenügend oder wurden von den Sachverständigen verschiedene Ansichten ausgesprochen, so kann das Gericht auf Antrag oder von amtswegen anordnen, dass eine neuerliche Begutachtung durch dieselben oder durch andere Sachverständige oder doch mit Zuziehung anderer Sachverständiger stattfinde. Eine solche Anordnung ist insbesondere auch dann zulässig, wenn ein Sachverständiger nach Abgabe des Gutachtens mit Erfolg abgelehnt wurde. Zu diesen Anordnungen ist auch der beauftragte oder ersuchte Richter berechtigt.
+
+## § 363
+<!-- {"label":"§ 363","id":"NOR12020499","since":"1898-01-01"} -->
+
+**§. 363.**
+(1) Die Partei, welche den Beweis durch Sachverständige angeboten hat, kann auf denselben verzichten. Der Gegner kann jedoch verlangen, dass die angeordnete Beweisaufnahme demungeachtet vorgenommen werde, wenn entweder die Beweisaufnahme bereits begonnen hat oder wenigstens die Sachverständigen zum Zwecke der Beweisaufnahme schon bei Gericht erschienen sind.
+(2) Die dem Vorsitzenden nach §. 183 zustehende Befugnis, von amtswegen eine Begutachtung durch Sachverständige anzuordnen, wird durch einen Verzicht der Parteien nicht berührt.
+
+## § 366
+<!-- {"label":"§ 366","id":"NOR12020502","since":"1898-01-01"} -->
+
+**Rechtsmittel.**
+**§. 366.**
+(1) Gegen den Beschluss, durch welchen die Ablehnung eines Sachverständigen verworfen oder eine schriftliche Begutachtung angeordnet wird, findet ein abgesondertes Rechtsmittel nicht statt.
+(2) Die Entscheidung über die Anzahl der zu bestellenden Sachverständigen, der Beschluss, durch welchen die Bestellung der Sachverständigen dem beauftragten oder ersuchten Richter überlassen (§. 352) oder ein Sachverständiger wegen Ablehnung enthoben wird, die über die Beeidigung eines Sachverständigen gefassten Beschlüsse, endlich die Beschlüsse, durch welche für die Abgabe des Gutachtens gemäß §. 360 eine Tagsatzung anberaumt oder eine Frist bestimmt wird, können durch ein Rechtsmittel nicht angefochten werden.
+
+## § 367
+<!-- {"label":"§ 367","id":"NOR12020503","since":"1898-01-01"} -->
+
+**§. 367.**
+Soweit im Vorstehenden nichts anderes bestimmt ist, finden auf den Beweis durch Sachverständige und insbesondere auch auf deren Vernehmung und die Protokollirung des bei einer Tagsatzung abgegebenen Befundes und Gutachtens die Vorschriften über den Beweis durch Zeugen entsprechend Anwendung.
+
+## § 368
+<!-- {"label":"§ 368","id":"NOR12020504","since":"1898-01-01"} -->
+
+**Sechster Titel.**
+**Beweis durch Augenschein.**
+**§. 368.**
+(1) Zur Aufklärung der Sache kann das Gericht auf Antrag oder von amtswegen die Vornahme eines Augenscheines, nöthigenfalls mit Zuziehung eines oder mehrerer Sachverständigen, anordnen.
+(2) Wenn der zu besichtigende Gegenstand nicht vor das erkennende Gericht gebracht werden kann, oder die Vornahme des Augenscheines vor demselben aus anderen Gründen erheblichen Schwierigkeiten unterliegen würde, so kann dieselbe durch einen beauftragten oder durch einen ersuchten Richter erfolgen. In diesem Falle kann dem mit der Vornahme des Augenscheines betrauten Richter die Entscheidung über die Zuziehung der Sachverständigen und die Ernennung derselben überlassen werden. Gegen diese Beschlüsse ist ein Rechtsmittel nicht zulässig.
+(3) Wenn die Vornahme des Augenscheines voraussichtlich einen Kostenaufwand verursachen wird, kann der Vorsitzende oder der beauftragte oder ersuchte Richter anordnen, dass der Beweisführer einen entsprechenden Betrag zur Deckung dieses Aufwandes vorschussweise erlege (§. 332 Absatz 2).
+
+## § 369
+<!-- {"label":"§ 369","id":"NOR12020505","since":"1898-01-01"} -->
+
+**§. 369.**
+Ist eine Sache zu besichtigen, welche sich nach den Angaben des Beweisführers in dem Besitze der Gegenpartei oder in der Verwahrung einer öffentlichen Behörde oder eines Notars befindet, so sind die Bestimmungen der §§. 301 und 303 bis 307 mit der Maßgabe anzuwenden, dass die Beurtheilung, welchen Einfluss die Verweigerung der Vorzeigung und Herausgabe der Sache seitens des Gegners, die absichtliche oder doch durch den Gegner veranlasste Beseitigung oder Beschädigung der Sache oder die Verweigerung einer Aussage darüber habe, dem durch sorgfältige Würdigung aller Umstände geleiteten richterlichen Ermessen überlassen bleibt.
+
+## § 370
+<!-- {"label":"§ 370","id":"NOR12020506","since":"1898-01-01"} -->
+
+**§. 370.**
+(1) Gegen Beschlüsse und Verfügungen bei der Vornahme des Augenscheines findet ein abgesondertes Rechtsmittel nicht statt. Dies gilt auch von dem Beschlusse, durch welchen ein Antrag auf Zuziehung von Sachverständigen verworfen wurde.
+(2) Das Ergebnis des Augenscheines ist in dem Verhandlungsprotokolle, wenn aber der Augenschein außerhalb der Verhandlungstagsatzung vorgenommen wird, in einem besonderen Protokolle, und zwar in der Regel unmittelbar nach der Vornahme des Augenscheines, aufzuzeichnen.
+(3) In dem Protokolle ist zu bemerken, ob die Parteien und welche derselben bei Vornahme des Augenscheines anwesend waren, sowie ob und welche Einwendungen von ihnen bei der Vornahme des Augenscheines oder gegen das Protokoll erhoben wurden.
+
+## § 373
+<!-- {"label":"§ 373","id":"NOR12020509","since":"1898-01-01"} -->
+
+§. 373.
+(1) Wird der Rechtsstreit von dem gesetzlichen Vertreter eines Pflegebefohlenen geführt, so bleibt es dem Ermessen des Gerichtes überlassen, die Vernehmung des gesetzlichen Vertreters oder, sofern dies nach §. 372 statthaft erscheint, des Pflegebefohlenen oder beider zu verfügen.
+(2) Ist eine Concursmasse Processpartei, so kann das Gericht die Vernehmung des Verwalters der Concursmasse oder des Gemeinschuldners oder beider anordnen.
+(3) In Rechtsstreitigkeiten einer offenen Handelsgesellschaft sind alle Gesellschafter, in Rechtsstreitigkeiten einer Commanditgesellschaft alle persönlich haftenden Gesellschafter und, wenn der Rechtsstreit von einer anderen Gesellschaft, einer Genossenschaft, einer Gemeinde, einem Vereine oder sonst von einem nicht zu den physischen Personen gehörigen Rechtssubjecte geführt wird, dessen gesetzliche Vertreter in Bezug auf die Vernehmung als Partei zu behandeln.
+(4) Können hienach oder, weil auf Seiten einer Partei Streitgenossen auftreten, mehrere Personen vernommen werden, so hat das Gericht zu bestimmen, ob alle oder welche unter diesen Personen abzuhören sind.
+
+## § 374
+<!-- {"label":"§ 374","id":"NOR12020510","since":"1898-01-01"} -->
+
+**§. 374.**
+Das Gericht hat unter sorgfältiger Würdigung aller Umstände zu beurtheilen, ob die Beweisführung durch Vernehmung der Parteien ganz zu entfallen habe, wenn es die Überzeugung gewonnen hat, dass die Partei, welcher der Beweis der streitigen Thatsache obliegt, von derselben keine Kenntnis hat, oder wenn die Abhörung dieser Partei nach den Bestimmungen des §. 372 unstatthaft ist.
+
+## § 376
+<!-- {"label":"§ 376","id":"NOR12020512","since":"1898-01-01"} -->
+
+**§. 376.**
+(1) Die Parteien sind zuerst ohne Beeidigung zu befragen; der unbeeideten Vernehmung kann die Abhörung unter Eid folgen.
+(2) Bei der unbeeideten Vernehmung sind, wenn beide Parteien erschienen sind, in der Regel beide über die zu beweisenden Thatsachen zu befragen. Vor der unbeeideten Vernehmung hat das Gericht die Parteien aufmerksam zu machen, dass sie unter Umständen verhalten werden können, über ihre Aussagen einen Eid abzulegen.
+
+## § 379
+<!-- {"label":"§ 379","id":"NOR12020515","since":"1898-01-01"} -->
+
+**§. 379.**
+Das Gericht kann die Verhandlung zum Zwecke der eidlichen Befragung einer Partei vertagen, wenn es angemessen erscheint, der zu vernehmenden Partei eine Überlegungsfrist zu gewähren.
+
+## § 380
+<!-- {"label":"§ 380","id":"NOR12020516","since":"1898-01-01"} -->
+
+**§. 380.**
+(1) Die Bestimmungen über den Beweis durch Zeugen finden auch auf die Vernehmung der Parteien zum Zwecke der Beweisführung Anwendung, soweit in diesem Abschnitte nicht abweichende Anordnungen enthalten sind. Durch den im §. 321, Z 2, bezeichneten Grund wird jedoch die Verweigerung der Aussage von Seite einer abzuhörenden Partei nicht gerechtfertigt.
+(2) Durch das Nichterscheinen einer der Parteien bei der zur Vernehmung nach §. 375 angeordneten Tagsatzung oder durch die Verweigerung der Aussage seitens einer der erschienenen Parteien wird die Vernehmung des anwesenden Gegners nicht gehindert.
+(3) Die Anwendung von Zwangsmaßregeln, um eine Partei, die zum Zwecke der Beweisführung ohne Beeidigung oder beeidet befragt werden soll, zum Erscheinen vor Gericht oder zur Aussage zu verhalten, ist unstatthaft.
+
+## § 381
+<!-- {"label":"§ 381","id":"NOR12020517","since":"1898-01-01"} -->
+
+**§. 381.**
+Welchen Einfluss es auf die Herstellung des Beweises habe, wenn die Partei ohne genügende Gründe die Aussage oder die Beantwortung einzelner Fragen ablehnt, wenn die zum Zwecke der unbeeideten oder beeideten Vernehmung geladene Partei nicht erscheint, oder wenn die eidliche Aussage einer Partei von den bei ihrer vorausgegangenen unbeeideten Vernehmung abgegebenen Erklärungen in erheblichen Punkten abweicht, hat das Gericht unter sorgfältiger Würdigung aller Umstände zu beurtheilen.
+
+## § 383
+<!-- {"label":"§ 383","id":"NOR12020519","since":"1898-01-01"} -->
+
+**§. 383.**
+Wenn eine Partei eine Erklärung abgegeben hat, in welcher sie sich erbietet, die zu beweisenden Umstände im Processe eidlich zu bestätigen, die eidliche Abhörung dieser Partei jedoch wegen ihres früheren Todes nicht stattfinden kann, so hat das Gericht die Erklärung nach §. 272 zu würdigen.
+
+## § 387
+<!-- {"label":"§ 387","id":"NOR12020523","since":"1898-01-01"} -->
+
+**§. 387.**
+(1) Der Gegner ist unter Zustellung des Beschlusses und, falls er über den Antrag nicht früher gehört wurde, auch eines Exemplars des von der antragstellenden Partei überreichten Schriftsatzes oder einer Abschrift des über ihren Antrag aufgenommenen Protokolles zu der für die Beweisaufnahme bestimmten Tagsatzung zu laden.
+(2) In dringenden Fällen kann jedoch noch vor Zustellung des Beschlusses an den bekannten Gegner mit der Beweisaufnahme begonnen werden. Die Bewilligung hiezu kann auf Antrag gleichzeitig mit der Entscheidung über den Antrag auf Zulassung der Beweisaufnahme ertheilt werden. Gegen die Gewährung oder Verweigerung dieser Bewilligung ist ein Rechtsmittel unzulässig.
+
+## § 388
+<!-- {"label":"§ 388","id":"NOR12020524","since":"1898-01-01"} -->
+
+**§. 388.**
+(1) Die Beweisaufnahme erfolgt nach den Vorschriften des zweiten, vierten, fünften und sechsten Titels dieses Abschnittes.
+(2) Das die Beweisaufnahme betreffende Protokoll wird bei dem Gerichte verwahrt, welches die Beweisaufnahme angeordnet hat. Wenn der Rechtsstreit bei einem anderen Gerichte anhängig ist oder anhängig wird, ist das Protokoll dem Processgerichte auf dessen Ersuchen oder auf Antrag einer der Parteien zu übersenden.
+(3) Die Kosten der Beweisaufnahme werden von der antragstellenden Partei bestritten, unbeschadet eines ihr zustehenden Ersatzanspruches. Dem Gegner sind die nothwendigen Kosten für seine Betheiligung bei der Beweisaufnahme unbeschadet der Entscheidung in der Hauptsache zu ersetzen.
+
+## § 389
+<!-- {"label":"§ 389","id":"NOR12020525","since":"1898-01-01"} -->
+
+**§. 389.**
+(1) Jede Partei kann im Verlaufe des Rechtsstreites die zur Sicherung eines Beweises erfolgte Beweisaufnahme benützen.
+(2) Welcher Einfluss der Einwendung einzuräumen sei, dass die Beweisaufnahme nicht nach den Bestimmungen stattgefunden hat, welche für eine im Laufe des Processes erfolgende Beweisaufnahme gelten, oder dass der Gegner von der Beweisaufnahme nicht oder nicht rechtzeitig verständigt wurde, hat das erkennende Gericht nach §. 272 zu würdigen.
+(3) Im Verlaufe des Rechtsstreites kann eine Ergänzung oder Wiederholung der Beweisaufnahme angeordnet werden.
+
+## § 390
+<!-- {"label":"§ 390","id":"NOR12020526","since":"1898-01-01"} -->
+
+**Zweiter Abschnitt.**
+**Urtheile und Beschlüsse.**
+**Erster Titel.**
+**Urtheile.**
+**Endurtheil.**
+**§. 390.**
+(1) Wenn der Rechtsstreit nach den Ergebnissen der durchgeführten Verhandlung und der stattgefundenen Beweisaufnahme zur Endentscheidung reif ist, hat das Gericht diese Entscheidung durch Urtheil zu fällen (Endurtheil).
+(2) Dasselbe gilt, wenn von mehreren zum Zwecke gleichzeitiger Verhandlung verbundenen Processen nur einer zur Endentscheidung reif ist.
+
+## § 392
+<!-- {"label":"§ 392","id":"NOR12020528","since":"1898-01-01"} -->
+
+**§. 392.**
+(1) Jedes Theilurtheil ist in Betreff der Rechtsmittel und der Execution als ein selbständiges Urtheil zu betrachten.
+(2) Die Bestimmungen des §. 52, Absatz 2 gelten auch in Ansehung der Nebengebüren des Anspruches oder Theilanspruches, über welche mittels Theilurtheils erkannt wurde.
+
+## § 394
+<!-- {"label":"§ 394","id":"NOR12020530","since":"1898-01-01"} -->
+
+Urtheil auf Grund von Verzicht.
+§. 394.
+(1) Verzichtet der Kläger bei der ersten Tagsatzung oder bei der mündlichen Streitverhandlung auf den geltend gemachten Anspruch, so ist die Klage auf Antrag des Beklagten auf Grund des Verzichtes durch Urtheil abzuweisen.
+(2) Bezieht sich der Verzicht nur auf einen von mehreren in der Klage geltend gemachten Ansprüchen oder auf einen Theil eines Anspruches, so kann auf Grund des Verzichtes auf Antrag ein Theilurtheil erlassen werden.
+
+## § 395
+<!-- {"label":"§ 395","id":"NOR12020531","since":"1898-01-01"} -->
+
+Urtheil auf Grund von Anerkenntnis.
+§. 395.
+Wenn der Beklagte den gegen ihn erhobenen Anspruch bei der ersten Tagsatzung oder bei der mündlichen Streitverhandlung ganz oder zum Theile anerkennt, so ist auf Antrag des Klägers dem Anerkenntnis gemäß durch Urtheil zu entscheiden.
+
+## § 396
+<!-- {"label":"§ 396","id":"NOR12020532","since":"1898-01-01"} -->
+
+Urtheil in Versäumnisfällen.
+§. 396.
+Wenn die erste Tagsatzung vom Kläger oder vom Beklagten versäumt wird, so ist das auf den Gegenstand des Rechtsstreites bezügliche thatsächliche Vorbringen der erschienenen Partei, soweit dasselbe nicht durch die vorliegenden Beweise widerlegt wird, für wahr zu halten und auf dieser Grundlage auf Antrag der erschienenen Partei über das Klagebegehren durch Versäumungsurtheil zu erkennen.
+
+## § 397
+<!-- {"label":"§ 397","id":"NOR12020533","since":"1898-01-01"} -->
+
+§. 397.
+(1) Auf schriftliche Aufsätze, welche die ausgebliebene Partei etwa eingesendet hat, ist kein Bedacht zu nehmen.
+(2) Das Versäumungsurtheil, wie das Urtheil über Verzicht oder Anerkenntnis sind in der ersten Tagsatzung vom Vorsitzenden oder von dem mit der Abhaltung dieser Tagsatzung betrauten Richter zu erlassen.
+
+## § 399
+<!-- {"label":"§ 399","id":"NOR12020536","since":"1898-01-01"} -->
+
+§. 399.
+(1) Wenn nach rechtzeitig überreichter Klagebeantwortung die Tagsatzung zur mündlichen Streitverhandlung anberaumt wurde und eine der Parteien diese oder eine spätere zur mündlichen Streitverhandlung bestimmte Tagsatzung versäumt, so kann die erschienene Partei bei dieser Tagsatzung die Fällung des Urtheiles beantragen. Bei der Urtheilsfällung ist auf neues thatsächliches Vorbringen der erschienenen Partei, das mit dem Inhalte der von ihr überreichten Schriftsätze oder mit ihren früheren Erklärungen und thatsächlichen Angaben in Widerspruch steht, nur insoweit Bedacht zu nehmen, als dasselbe dem Gegner vor der Tagsatzung durch vorbereitenden Schriftsatz mitgetheilt wurde. Dagegen sind bei der Urtheilsfällung nicht bloß die Ergebnisse vorausgegangener Beweisaufnahmen, sondern auch die früheren Erklärungen und thatsächlichen Angaben der nunmehr säumigen Partei zu berücksichtigen, insofern die letzteren in überreichten vorbereitenden Schriftsätzen, im Verhandlungsprotokolle und dessen Anlagen oder im Protokolle beauftragter oder ersuchter Richter beurkundet sind oder den Gegenstand einer vom Gerichte bei einer früheren Tagsatzung verfügten Beweisaufnahme bilden.
+(2) Wird der Antrag, wegen Säumnis einer Partei in der Hauptsache das Urtheil zu fällen, zu einer Zeit gestellt, da über die bei der ersten Tagsatzung angemeldeten Einreden der Unzulässigkeit des Rechtsweges, der Unzuständigkeit des Gerichtes, der Streitanhängigkeit oder Rechtskraft eine abgesonderte Verhandlung anhängig ist, so kann die Urtheilsfällung erst nach Verwerfung dieser Einreden erfolgen.
+
+## § 400
+<!-- {"label":"§ 400","id":"NOR12020537","since":"1898-01-01"} -->
+
+**§. 400.**
+Die Bestimmungen der §§. 396 bis 399 sind auch dann anzuwenden, wenn eine der Parteien wegen unangemessenen Betragens aus dem Gerichtssaale entfernt wird.
+
+## § 401
+<!-- {"label":"§ 401","id":"NOR12020538","since":"1898-01-01"} -->
+
+**§. 401.**
+(1) Der Umstand, dass die Tagsatzung von einer Partei versäumt wird, ändert nichts an der Anwendung der Bestimmungen, welche festsetzen, was das Gericht von amtswegen zu berücksichtigen hat, und enthebt auch den Gegner nicht der Verpflichtung, diejenigen Nachweisungen zu liefern, welche in Betreff der von amtswegen zu berücksichtigenden Umstände erforderlich sind.
+(2) Desgleichen steht die Säumnis einer Partei der Aufnahme von Beweisen vor dem erkennenden Gerichte, sowie dem Vortrage der Ergebnisse einer nicht vor dem erkennenden Gerichte erfolgten Beweisaufnahme nicht entgegen.
+
+## § 403
+<!-- {"label":"§ 403","id":"NOR12020540","since":"1898-01-01"} -->
+
+**§. 403.**
+Wird der Antrag, wegen Säumnis einer Partei das Urtheil zu fällen, durch Beschluss zurückgewiesen, dieser Beschluss aber infolge Recurses aufgehoben, so kann das Urtheil ohne Anberaumung einer neuen Tagsatzung gefällt werden.
+
+## § 405
+<!-- {"label":"§ 405","id":"NOR12020542","since":"1898-01-01"} -->
+
+**§. 405.**
+Das Gericht ist nicht befugt, einer Partei etwas zuzusprechen, was nicht beantragt ist. Dies gilt insbesondere von Früchten, Zinsen und anderen Nebenforderungen.
+
+## § 406
+<!-- {"label":"§ 406","id":"NOR12020543","since":"1898-01-01"} -->
+
+**§. 406.**
+Die Verurtheilung zu einer Leistung ist nur zulässig, wenn die Fälligkeit zur Zeit der Urtheilsschöpfung bereits eingetreten ist. Bei Ansprüchen auf Alimente kann auch zu Leistungen verurtheilt werden, welche erst nach Erlassung des Urtheiles fällig werden.
+
+## § 407
+<!-- {"label":"§ 407","id":"NOR12020544","since":"1898-01-01"} -->
+
+**§. 407.**
+(1) Bei Verurtheilung zur Entrichtung einer Geldrente wegen Tödtung, Körperverletzung oder Freiheitsentziehung kann das Gericht, wenn eine Sicherstellung der künftigen Zahlungen offenbar nothwendig erscheint, auf Antrag im Urtheile auch auf Sicherheitsleistung erkennen. Wenngleich im Processe ein solcher Antrag nicht gestellt wurde, kann der Berechtigte nachträglich im Wege der Klage Sicherheitsleistung verlangen, falls die Vermögensverhältnisse des Verpflichteten sich inzwischen erheblich verschlechtert haben.
+(2) Unter derselben Voraussetzung kann der Berechtigte eine Erhöhung der im Urtheile bestimmten Sicherheit mittels Klage begehren.
+
+## § 410
+<!-- {"label":"§ 410","id":"NOR12020547","since":"1898-01-01"} -->
+
+**§. 410.**
+Wird in einem Urtheile ein Gegenstand zuerkannt, der nicht in einem Geldbetrage besteht, so ist zugleich auszusprechen, dass sich der Beklagte durch Zahlung des Geldbetrages, welchen der Kläger in der Klage oder während der Verhandlung anstatt dieses Gegenstandes anzunehmen sich bereit erklärt hat, von der Leistung dieses Gegenstandes befreien könne.
+
+## § 411
+<!-- {"label":"§ 411","id":"NOR12020548","since":"1898-01-01"} -->
+
+**Rechtskraft des Urtheiles.**
+**§. 411.**
+(1) Durch ein Rechtsmittel nicht mehr anfechtbare Urtheile sind der Rechtskraft insoweit theilhaft, als in dem Urtheile über einen durch Klage oder Widerklage geltend gemachten Anspruch oder über ein im Laufe des Processes streitig gewordenes Rechtsverhältnis oder Recht entschieden ist, hinsichtlich dessen gemäß §§. 236 oder 259 die Feststellung des Bestehens oder Nichtbestehens begehrt wurde. Die Entscheidung über den Bestand oder Nichtbestand einer vom Beklagten zur Compensation geltend gemachten Gegenforderung ist der Rechtskraft nur bis zur Höhe des Betrages theilhaft, mit welchem aufgerechnet werden soll.
+(2) Die Rechtskraft des Urtheiles ist von amtswegen zu berücksichtigen.
+
+## § 412
+<!-- {"label":"§ 412","id":"NOR12020549","since":"1898-01-01"} -->
+
+**Urtheilsfällung, Urtheilsverkündung und Zustellung des Urtheiles.**
+**§. 412.**
+(1) Das Urtheil kann nur von denjenigen Richtern gefällt werden, welche an der dem Urtheile zugrunde liegenden mündlichen Verhandlung theilgenommen haben.
+(2) Muß vor der Urtheilsschöpfung eine Änderung in der Person des Vorsitzenden oder eines der übrigen Senatsmitglieder eintreten, so ist die mündliche Verhandlung vor dem geänderten Senate mit Benützung der Klage, der zu den Acten gebrachten Beweise und des Verhandlungsprotokolles von neuem durchzuführen.
+
+## § 413
+<!-- {"label":"§ 413","id":"NOR12020550","since":"1898-01-01"} -->
+
+**§. 413.**
+Die Berathung und Abstimmung der Richter ist nicht öffentlich. In schwierigeren Fällen kann der Vorsitzende für diese Berathung einen Berichterstatter bestellen.
+
+## § 425
+<!-- {"label":"§ 425","id":"NOR12020563","since":"1898-01-01"} -->
+
+**Zweiter Titel.**
+**Beschlüsse.**
+**§. 425.**
+(1) Sofern nach den Bestimmungen dieses Gesetzes nicht ein Urtheil zu fällen ist, erfolgen die Entscheidungen, Anordnungen und Verfügungen durch Beschluss.
+(2) An seine Beschlüsse ist das Gericht insoweit gebunden, als dieselben nicht bloß processleitender Natur sind.
+(3) Die Vorschriften des §. 412 sind auf Beschlüsse des Gerichtes sinngemäß anzuwenden.
+
+## § 426
+<!-- {"label":"§ 426","id":"NOR12020564","since":"1898-01-01"} -->
+
+**§. 426.**
+(1) Alle während der Verhandlung oder Beweisaufnahme vom Senate, von dem Vorsitzenden oder von einem beauftragten oder ersuchten Richter gefassten Beschlüsse sind zu verkünden. Diese Beschlüsse sind den bei der Verkündung anwesenden Parteien in schriftlicher Ausfertigung zuzustellen, wenn der Partei ein Rechtsmittel gegen den Beschluss oder das Recht zur sofortigen Executionsführung auf Grund des Beschlusses zusteht.
+(2) An Parteien, welche bei der Verkündung nicht anwesend waren, ist in diesen Fällen und nebstdem in allen Fällen, in welchen die Leitung des Verfahrens es erfordert, die Zustellung einer schriftlichen Ausfertigung zu bewirken.
+(3) Wenn die Zustellung einer schriftlichen Ausfertigung nicht zu erfolgen hat, so begründet die mündliche Verkündung die Wirkungen der Zustellung.
+
+## § 427
+<!-- {"label":"§ 427","id":"NOR12020565","since":"1898-01-01"} -->
+
+**§. 427.**
+(1) Außerhalb der Tagsatzungen gefasste Beschlüsse sind den Parteien durch Zustellung einer schriftlichen Ausfertigung (Bescheid) bekannt zu geben.
+(2) Ein Bescheid, durch welchen ein Antrag einer Partei ohne vorhergehende Vernehmung des Gegners abgewiesen wird, ist dem Gegner nur auf Ansuchen des Antragstellers zuzustellen.
+
+## § 428
+<!-- {"label":"§ 428","id":"NOR12020566","since":"1898-01-01"} -->
+
+**§. 428.**
+(1) Beschlüsse über widerstreitende Anträge und Beschlüsse, durch welche ein Antrag abgewiesen wird, müssen begründet werden.
+(2) Hiebei sind die Anträge, über welche im Beschlusse entschieden wird, und der Sachverhalt, falls nicht beides aus dem gleichzeitig mitgetheilten Schriftsatze oder aus der Protokollsabschrift zu entnehmen ist, in die Begründung insoweit aufzunehmen, als es zum Verständnis des Ausspruches oder der Verfügung erforderlich ist.
+
+## § 429
+<!-- {"label":"§ 429","id":"NOR12020567","since":"1898-01-01"} -->
+
+**§. 429.**
+(1) Die Urschrift des Beschlusses ist, wenn der Beschluss von einem Senate gefasst wurde, von dem Vorsitzenden, außerdem aber von dem Richter zu unterschreiben, welcher den Beschluss gefasst hat.
+(2) Die schriftliche Ausfertigung eines Beschlusses hat auch die in §. 417, Z 1 und 2, bezeichneten Angaben zu enthalten.
+
+## § 430
+<!-- {"label":"§ 430","id":"NOR12020568","since":"1898-01-01"} -->
+
+**§. 430.**
+In Ansehung der Ertheilung von Ausfertigungen und Auszügen, dann der Berichtigung von Beschlüssen und der Ergänzung derselben, wenn über einen Antrag der Partei theilweise nicht erkannt wurde oder wenn der beantragte Ausspruch über die Erstattung der Processkosten fehlt oder unvollständig ist, gelten die Vorschriften der §§. 418, 419, 423 und 424.
+
+## § 431
+<!-- {"label":"§ 431","id":"NOR12020569","since":"1898-01-01"} -->
+
+**Dritter Theil.**
+**Verfahren vor den Bezirksgerichten.**
+**§. 431.**
+(1) Auf das Verfahren vor den Bezirksgerichten finden, sofern nichts anderes bestimmt ist, die Vorschriften über das Verfahren vor den Gerichtshöfen erster Instanz Anwendung.
+(2) Die durch die Vorschriften des zweiten Theiles für den Senat oder dessen Vorsitzenden begründeten Befugnisse und Obliegenheiten sind im Verfahren vor Bezirksgerichten durch den Einzelrichter auszuüben.
+
+## § 436
+<!-- {"label":"§ 436","id":"NOR12020574","since":"1898-01-01"} -->
+
+**§. 436.**
+Die Tagsatzung zur mündlichen Verhandlung über die Klage kann in dringenden Fällen und insbesondere bei Klagen wegen Besitzstörung auf den nämlichen Tag anberaumt werden, an welchem die Klage bei Gericht angebracht wurde.
+
+## § 437
+<!-- {"label":"§ 437","id":"NOR12020575","since":"1898-01-01"} -->
+
+**§. 437.**
+Der Kläger ist durch Zustellung einer Ausfertigung des über die Klage ergehenden Beschlusses mit der Aufforderung zur mündlichen Verhandlung zu laden, die während der Verhandlung in Augenschein zu nehmenden Gegenstände und die sich auf den Rechtsstreit beziehenden, dem Gerichte noch nicht in Urschrift vorliegenden Urkunden zur Tagsatzung mitzubringen. In der Ladung ist dem Kläger bekannt zu geben, welche Nachtheile das Gesetz mit dem Versäumen der Tagsatzung verbindet.
+
+## § 438
+<!-- {"label":"§ 438","id":"NOR12020576","since":"1898-01-01"} -->
+
+**§. 438.**
+Die Ladung des Beklagten geschieht durch Zustellung einer schriftlichen Ausfertigung des über die Klage ergehenden Beschlusses unter gleichzeitiger Mittheilung eines Exemplares der schriftlichen Klage oder einer Abschrift des über die Klage aufgenommenen Protokolles. Bei protokollarischer Ergänzung oder Richtigstellung der schriftlichen Klage ist dem Beklagten auch eine Abschrift dieses Protokolles zuzustellen. Der Beklagte ist zugleich aufzufordern, die sich auf den Rechtsstreit beziehenden Augenscheinsgegenstände und Urkunden zur Tagsatzung mitzubringen und wegen der Vorlage der im Besitze des Gegners oder in Verwahrung einer öffentlichen Behörde oder eines Notars befindlichen Beweisurkunden und Augenscheinsgegenstände, sowie wegen etwaiger gerichtlicher Vorladung von Zeugen noch vor der für die mündliche Verhandlung anberaumten Tagsatzung seine Anträge zu stellen. In der Ladung ist dem Beklagten bekannt zu geben, welche Nachtheile das Gesetz mit dem Versäumen der Tagsatzung verbindet.
+
+## § 439
+<!-- {"label":"§ 439","id":"NOR12020577","since":"1898-01-01"} -->
+
+**§. 439.**
+(1) An bestimmten Gerichtstagen, welche im voraus festzusetzen und durch Anschlag am Gerichtshause bekannt zu machen sind, kann der Kläger mit der Gegenpartei auch ohne Vorladung vor Gericht erscheinen, um einen Rechtsstreit anhängig zu machen und darüber zu verhandeln.
+(2) In diesem Falle ist das Klagebegehren in dem Verhandlungsprotokolle aufzuzeichnen.
+
+## § 441
+<!-- {"label":"§ 441","id":"NOR12020579","since":"1898-01-01"} -->
+
+§. 441.
+Die Einrede der Unzuständigkeit des Gerichtes hat der Beklagte auch dann, wenn schon die erste Tagsatzung zur mündlichen Streitverhandlung bestimmt ist, bei derselben vorzubringen, bevor er sich in die Verhandlung über die Hauptsache einlässt. Nach Abhaltung der ersten Tagsatzung oder nach Einlassung des Beklagten zur Hauptsache kann die Unzuständigkeit des Gerichtes nur unter den Voraussetzungen des §. 240 Absatz 2 berücksichtigt werden.
+
+## § 443
+<!-- {"label":"§ 443","id":"NOR12020582","since":"1898-01-01"} -->
+
+**§. 443.**
+Die Protokollirung des thatsächlichen und Beweisvorbringens der Parteien hat, falls nicht vorbereitende Schriftsätze vorliegen (§. 210 Absatz 1), in der Regel auf die in §. 211 bezeichnete Art zu geschehen.
+
+## § 454
+<!-- {"label":"§ 454","id":"NOR12020595","since":"1898-01-01"} -->
+
+**Besondere Bestimmungen für das Verfahren über Besitzstörungsklagen.**
+**§. 454.**
+(1) Im Verfahren über Klagen wegen Störung des Besitzstandes bei Sachen und bei Rechten, in welchen das Klagebegehren nur auf den Schutz und die Wiederherstellung des letzten Besitzstandes gerichtet ist und welche innerhalb dreißig Tagen anhängig zu machen sind, nachdem der Kläger von der Störung Kenntnis erlangte, haben die nachfolgenden besonderen Bestimmungen (§§. 455 bis 460) zu gelten.
+(2) Schriftlich überreichte Klagen sind von außen als Besitzstörungsklagen zu bezeichnen.
+
+## § 455
+<!-- {"label":"§ 455","id":"NOR12020596","since":"1898-01-01"} -->
+
+**§. 455.**
+Bei der Anberaumung der Tagsatzungen und Fristen ist stets auf die Dringlichkeit der Erledigung besonderer Bedacht zu nehmen.
+
+## § 456
+<!-- {"label":"§ 456","id":"NOR12020597","since":"1898-01-01"} -->
+
+**§. 456.**
+Auf Grund des in der Klage gestellten Begehrens, im Sinne der §§. 340 bis 342 a. b. G. B. ein Verbot zu erlassen, hat der Richter sogleich bei Erledigung der Klage ohne Einvernehmung des Gegners das Erforderliche zu verfügen.
+
+## § 458
+<!-- {"label":"§ 458","id":"NOR12020599","since":"1898-01-01"} -->
+
+**§. 458.**
+Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der im Gesetze über das Executions- und Sicherungsverfahren zugelassenen einstweiligen Vorkehrungen anordnen, sofern dies zur Abwendung der dringenden Gefahr widerrechtlicher Beschädigung, zur Verhütung von Gewaltthätigkeiten oder zur Hintanhaltung eines unwiederbringlichen Schadens nöthig erscheint. Die Erlassung einer derartigen Verfügung kann von der Leistung einer angemessenen Sicherstellung abhängig gemacht werden.
+
+## § 462
+<!-- {"label":"§ 462","id":"NOR12020603","since":"1898-01-01"} -->
+
+**§. 462.**
+(1) Das Berufungsgericht überprüft die Entscheidung des Gerichtes erster Instanz innerhalb der Grenzen der Berufungsanträge.
+(2) Der Beurtheilung des Berufungsgerichtes unterliegen jedoch gleichzeitig auch diejenigen Beschlüsse, welche in dem dem Urtheile vorausgegangenen Verfahren erlassen wurden, sofern nicht deren Anfechtung nach dem Gesetze ausgeschlossen ist oder dieselben infolge Unterlassung der rechtzeitigen Rüge (§. 196), des Recurses oder durch die über den eingebrachten Recurs ergangene Entscheidung unabänderlich geworden sind.
+
+## § 466
+<!-- {"label":"§ 466","id":"NOR12020607","since":"1898-01-01"} -->
+
+**§. 466.**
+Durch die rechtzeitige Erhebung der Berufung wird der Eintritt der Rechtskraft und Vollstreckbarkeit des angefochtenen Urtheiles im Umfange der Berufungsanträge bis zur Erledigung des Rechtsmittels gehemmt.
+
+## § 470
+<!-- {"label":"§ 470","id":"NOR12020611","since":"1898-01-01"} -->
+
+Verfahren vor dem Berufungsgerichte.
+Vorverfahren.
+§. 470.
+Nach dem Einlangen der Berufungsacten beim Berufungsgerichte hat der Vorsteher dieses Gerichtes oder ein vom Vorsteher mit den Verrichtungen eines Vorsitzenden des Berufungssenates betrauter Richter die Berufungsacten einer Prüfung zu unterziehen.
+
+## § 471
+<!-- {"label":"§ 471","id":"NOR12020612","since":"1898-01-01"} -->
+
+§. 471.
+Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung zur mündlichen Verhandlung anberaumt würde, vor den Berufungssenat zu bringen:
+- 1. wenn das Berufungsgericht zur Entscheidung über die erhobene Berufung nicht zuständig erscheint;
+- 2. wenn die Berufung als gesetzlich unzulässig oder nicht in der gesetzlichen Frist erhoben erscheint;
+- 3. wenn in der Berufungsschrift das Urtheil nicht angegeben ist, wider welches Berufung erhoben wird, wenn die Berufungsschrift keinen oder keinen bestimmten Berufungsantrag enthält, oder wenn die Berufungsgründe weder ausdrücklich noch durch deutliche Hinweisung einzeln angeführt sind;
+- 4. wenn sich die Berufung gegen ein wegen Säumnis einer Partei gefälltes Urtheil darauf gründet, daß eine Versäumung nicht vorliege;
+- 5. wenn das Urtheil oder das der Urtheilsfällung vorangegangene Verfahren als nichtig angefochten wird;
+- 6. wenn der in das Urtheil aufgenommene Ausspruch über die Einrede der Unzuständigkeit oder über die Streitanhängigkeit oder Rechtskraft angefochten wird;
+- 7. wenn der mit der Prüfung der Berufungsacten betraute Richter der Ansicht ist, dass das Urtheil oder das demselben vorangegangene Verfahren an einer vom Berufungswerber nicht geltend gemachten Nichtigkeit leide.
+
+## § 472
+<!-- {"label":"§ 472","id":"NOR12020613","since":"1898-01-01"} -->
+
+**§. 472.**
+(1) Unzulässig ist die Berufung insbesondere auch dann, wenn sie von einer Person eingebracht wurde, welcher das Rechtsmittel der Berufung nicht zusteht oder welche auf die Berufung giltig Verzicht geleistet hat.
+(2) Die Wirksamkeit eines nach Verkündung oder Zustellung des erstrichterlichen Urtheiles erklärten Verzichtes auf das Recht der Berufung ist nicht davon abhängig, dass der Gegner die Verzichtleistung angenommen hat.
+
+## § 473
+<!-- {"label":"§ 473","id":"NOR12020614","since":"1898-01-01"} -->
+
+**§. 473.**
+(1) Der Berufungssenat entscheidet in den Fällen des §. 471 über die Berufung in nicht öffentlicher Sitzung und ohne vorhergehende mündliche Verhandlung durch Beschluss.
+(2) Hält der Berufungssenat zur Feststellung der Berufungsgründe oder der Nichtigkeit thatsächliche Aufklärungen seitens der Parteien oder des Gerichtes erster Instanz oder andere vorgängige Erhebungen erforderlich, so sind dieselben anzuordnen und mit Benützung der einschlägigen, in den Berufungsschriften enthaltenen Parteiangaben entweder vom Berufungssenate selbst durchzuführen, oder durch einen beauftragten Richter oder das Processgericht erster Instanz durchführen zu lassen.
+
+## § 476
+<!-- {"label":"§ 476","id":"NOR12020617","since":"1898-01-01"} -->
+
+**§. 476.**
+(1) Wenn das angefochtene Urtheil wegen Unzuständigkeit des Gerichtes erster Instanz aufgehoben und die Rechtssache zu neuerlicher Verhandlung an das zuständige Gericht verwiesen wird, ist diese neuerliche Verhandlung auf Grund des über die erste Verhandlung aufgenommenen Verhandlungsprotokolles und aller sonstigen an das Berufungsgericht gelangten Processacten durchzuführen. Die neuerliche Verhandlung ist im Sinne des §. 138 einzuleiten.
+(2) Alle von den Parteien bei der ersten Verhandlung abgelegten Geständnisse und alle sonstigen Erklärungen der Parteien behalten ihre Wirksamkeit auch für die neuerliche Verhandlung. Die Parteien können jedoch bei derselben auch solche thatsächliche Behauptungen und Beweise, Angriffs- und Vertheidigungsmittel vorbringen, welche von ihnen bei der ersten Verhandlung nicht geltend gemacht wurden; desgleichen können die Parteien die bei der früheren Verhandlung versäumten oder verweigerten Erklärungen über thatsächliche Behauptungen und Beweisanbietungen bei der späteren Verhandlung nachholen.
+
+## § 479
+<!-- {"label":"§ 479","id":"NOR12020620","since":"1898-01-01"} -->
+
+**§. 479.**
+(1) Wenn die Rechtssache gemäß §. 478 an ein Gericht erster Instanz verwiesen wird, so hat dieses die Tagsatzung zur mündlichen Verhandlung von amtswegen anzuberaumen. Mit der Anberaumung der Tagsatzung ist jedoch bis nach Eintritt der Rechtskraft der Entscheidung des Berufungsgerichtes zu warten, wenn letzteres ausgesprochen hat, dass das Verfahren in erster Instanz erst nach eingetretener Rechtskraft der Berufungsentscheidung aufzunehmen oder fortzusetzen sei. Ein solcher Ausspruch kann von amtswegen oder auf Antrag erfolgen; gegen denselben ist ein abgesondertes Rechtsmittel nicht zulässig.
+(2) Desgleichen ist im Falle des §. 474 Absatz 1, nach eingetretener Rechtskraft der Entscheidung des Berufungsgerichtes wegen Fortsetzung des Verfahrens vor dem zuständigen Berufungsgerichte von diesem das Erforderliche von amtswegen anzuordnen.
+
+## § 481
+<!-- {"label":"§ 481","id":"NOR12020623","since":"1898-01-01"} -->
+
+**§. 481.**
+Zeigt sich schon bei Anberaumung der Tagsatzung die Nothwendigkeit, in der Berufungsverhandlung die Wahrheit einzelner in der Berufungsschrift oder in einem vorbereitenden Schriftsatze angeführter Thatsachen, auf welche die Berufung gegründet wird, festzustellen, schon in erster Instanz vorgebrachte Beweise zu wiederholen, zu ergänzen oder bisher bloß angebotene Beweise aufzunehmen, so hat der Vorsitzende des Berufungssenates die namhaft gemachten Zeugen oder die in erster Instanz einvernommenen Sachverständigen zur Berufungsverhandlung vorzuladen, die Parteien behufs ihrer eidlichen Vernehmung zum Erscheinen aufzufordern und die Herbeischaffung aller sonstigen Beweismittel zu veranlassen.
+
+## § 486
+<!-- {"label":"§ 486","id":"NOR12020629","since":"1898-01-01"} -->
+
+**§. 486.**
+(1) Die mündliche Berufungsverhandlung beginnt nach dem Aufrufe der Sache mit dem Vortrage eines Mitgliedes des Berufungssenates als Berichterstatter.
+(2) Derselbe hat mit Hilfe der Processacten den Sachverhalt und den bisherigen Gang des Rechtsstreites, soweit dies zum Verständnisse der Berufungsanträge und zur Prüfung der Richtigkeit des angefochtenen Urtheiles und der Berufungsgründe erforderlich ist, dann das Wesentliche der von den Parteien im Berufungsverfahren erstatteten Schriften darzulegen und die sich daraus ergebenden Streitpunkte zu bezeichnen. Der Vortragende darf seine Ansicht über die zu fällende Entscheidung nicht äußern.
+(3) Sodann sind die Anträge der Parteien und der durch die Berufung getroffene Theil des erstrichterlichen Urtheiles sammt den Entscheidungsgründen, und wenn es der Vorsitzende oder der Berufungssenat für zweckdienlich erachten, auch die bezüglichen Theile des Verhandlungsprotokolles erster Instanz durch den Schriftführer vorzulesen.
+(4) Hierauf werden die Parteien mit ihren Vorträgen gehört. Stimmt der Vortrag einer Partei mit dem Inhalte der Processacten nicht überein, so hat der Vorsitzende darauf aufmerksam zu machen.
+
+## § 490
+<!-- {"label":"§ 490","id":"NOR12020633","since":"1898-01-01"} -->
+
+**§. 490.**
+Das Berufungsgericht hat auf Antrag noch vor Entscheidung über die Berufung durch Beschluss auszusprechen, inwieweit das Urtheil der unteren Instanz als nicht angefochten zur Execution geeignet ist. Gegen diesen Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig.
+
+## § 494
+<!-- {"label":"§ 494","id":"NOR12020637","since":"1898-01-01"} -->
+
+**Berufungsentscheidung.**
+**§. 494.**
+Überzeugt sich das Gericht aus Anlass einer Berufungsverhandlung, dass das angefochtene Urtheil oder das Verfahren in erster Instanz an einer bisher unbeachtet gebliebenen Nichtigkeit leide, so ist, sofern nicht ein durch ausdrückliche oder stillschweigende Genehmigung beseitigter Mangel der Vertretung (§. 477, Z 5) vorliegt, im Sinne der §§. 477 und 478 vorzugehen, wenn auch die Nichtigkeit von keiner der Parteien geltend gemacht wurde.
+
+## § 497
+<!-- {"label":"§ 497","id":"NOR12020640","since":"1898-01-01"} -->
+
+**§. 497.**
+(1) Sofern nicht die Bestimmungen der §§. 494, 495 und 496 zur Anwendung kommen, erkennt das Berufungsgericht durch Urtheil in der Sache selbst.
+(2) Seine Entscheidung hat alle einen zuerkannten oder aberkannten Anspruch betreffenden Streitpunkte zu umfassen, welche in Gemäßheit der Berufungsanträge eine Erörterung und Beurtheilung in zweiter Instanz erfordern.
+(3) Das erstrichterliche Urtheil darf nur soweit abgeändert werden, als eine Abänderung beantragt ist.
+
+## § 498
+<!-- {"label":"§ 498","id":"NOR12020749","since":"1898-01-01"} -->
+
+§. 498.
+(1) Das Berufungsgericht hat seiner Entscheidung die in den erstrichterlichen Processacten und im Urtheile der ersten Instanz festgestellten, durch die geltend gemachten Berufungsgründe nicht berührten Ergebnisse der Verhandlung und Beweisführung zugrunde zu legen, soweit dieselben nicht durch die Berufungsverhandlung selbst eine Berichtigung erfahren haben.
+(2) Welche Bedeutung dem Widerspruche beizumessen ist, der gegen einzelne Feststellungen eines Protokolles erster Instanz oder gegen die in der Ausfertigung eines Beweisbeschlusses oder im Urtheilsthatbestande enthaltenen Angaben über thatsächliches und Beweisvorbringen (§§. 444, 445) rechtzeitig erhoben wurde, hat das Berufungsgericht, nöthigenfalls nach mündlicher Verhandlung über die vom Widerspruche betroffenen Feststellungen und Angaben (§. 488), unter sorgfältiger Würdigung der Ergebnisse des Berufungsverfahrens und aller sonstigen Umstände zu beurtheilen.
+
+## § 499
+<!-- {"label":"§ 499","id":"NOR12020641","since":"1898-01-01"} -->
+
+**§. 499.**
+(1) Die Zurückverweisung der Rechtssache an das Processgericht erster Instanz geschieht in den Fällen der §§. 494 und 496 mittels Beschlusses.
+(2) Das Gericht, an welches eine Rechtssache infolge Beschlusses des Berufungsgerichtes zu gänzlicher oder theilweiser neuer Verhandlung oder Entscheidung oder zur Durchführung des Berufungsverfahrens (§. 487) gelangt, ist hiebei an die rechtliche Beurtheilung gebunden, von welcher das Berufungsgericht bei seinem Beschlusse ausgegangen ist.
+(3) In Bezug auf die Einleitung der neuen Verhandlung hat die Vorschrift des §. 479 zur Anwendung zu kommen.
+(4) Das Gleiche gilt, wenn das Berufungsgericht das Urtheil, durch welches eine Wiederaufnahmsklage als unzulässig erkannt wurde, abändert und die Verhandlung in erster Instanz auf die Frage der Zulässigkeit der Wiederaufnahme des Verfahrens beschränkt war.
+
+## § 504
+<!-- {"label":"§ 504","id":"NOR12020647","since":"1898-01-01"} -->
+
+**§. 504.**
+(1) Das Revisionsgericht überprüft das Urtheil des Berufungsgerichtes innerhalb der Grenzen der im Revisionsverfahren gestellten Anträge.
+(2) Neue thatsächliche Behauptungen oder Beweise können in der Revisionsinstanz nur zur Unterstützung oder Bekämpfung der Behauptung vorgebracht werden, dass das Urtheil des Berufungsgerichtes wegen eines der im §. 477 bezeichneten Mängel nichtig sei, oder dass das Berufungsverfahren an einem Mangel leide, welcher die erschöpfende Erörterung und gründliche Beurtheilung der Streitsache zu hindern vermochte.
+
+## § 509
+<!-- {"label":"§ 509","id":"NOR12020653","since":"1898-01-01"} -->
+
+**§. 509.**
+(1) Das Revisionsgericht entscheidet über die Revision in nicht öffentlicher Sitzung ohne vorhergehende mündliche Verhandlung.
+(2) Es kann jedoch, wenn dies im einzelnen Falle dem Revisionsgerichte behufs Entscheidung über die eingelegte Revision erforderlich erscheint, auch eine mündliche Verhandlung vor dem Revisionsgerichte auf Antrag oder von amtswegen angeordnet werden. In Bezug auf diese Verhandlung haben die für die mündliche Verhandlung vor dem Berufungsgerichte erlassenen Vorschriften zu gelten.
+(3) Erhebungen oder Beweisaufnahmen, welche zur Feststellung der im §. 503, Z 1 und 2, angeführten Revisionsgründe nothwendig sind, haben durch einen ersuchten Richter zu erfolgen, welcher die Acten über die stattgefundenen Erhebungen oder Beweisaufnahmen unmittelbar dem Revisionsgerichte vorzulegen hat. Diesen Erhebungen und Beweisaufnahmen sind stets die Parteien zuzuziehen.
+
+## § 513
+<!-- {"label":"§ 513","id":"NOR12020657","since":"1898-01-01"} -->
+
+**§. 513.**
+Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, sind die Vorschriften über die Berufung auch auf die Revision anzuwenden.
+
+## § 515
+<!-- {"label":"§ 515","id":"NOR12020659","since":"1898-01-01"} -->
+
+**§. 515.**
+In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
+
+## § 525
+<!-- {"label":"§ 525","id":"NOR12020670","since":"1898-01-01"} -->
+
+**§. 525.**
+Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die während der Verhandlung getroffenen einstweiligen Vorkehrungen durch die Vollstreckung des Endbeschlusses nicht berührt werden, hat der Richter erster Instanz nach seinem Ermessen zu bestimmen, ob dieselben während der Anhängigkeit des Recurses fortdauern sollen oder schon vor Erledigung des Recurses aufzuheben seien.
+
+## § 529
+<!-- {"label":"§ 529","id":"NOR12020675","since":"1898-01-01"} -->
+
+**Fünfter Theil.**
+**Nichtigkeits- und Wiederaufnahmsklage.**
+**§. 529.**
+(1) Eine rechtskräftige Entscheidung, durch welche eine Sache erledigt ist, kann durch die Nichtigkeitsklage angefochten werden:
+- 1. wenn ein erkennender Richter von der Ausübung des Richteramtes in dem Rechtsstreite kraft des Gesetzes ausgeschlossen war;
+- 2. wenn eine Partei in dem Verfahren gar nicht, oder falls sie eines gesetzlichen Vertreters bedarf, nicht durch einen solchen vertreten war, sofern die Processführung nicht nachträglich ordnungsmäßig genehmigt wurde.
+(2) Die Nichtigkeitsklage ist jedoch unstatthaft, wenn in dem unter Z 1 bezeichneten Falle der Ausschließungsgrund, im Falle der Z 2 aber der Mangel der Processfähigkeit oder der gesetzlichen Vertretung schon vor der rechtskräftigen Entscheidung mittels eines Ablehnungsgesuches, mittels des Antrages auf Nichtigerklärung des Verfahrens oder im Wege eines Rechtsmittels ohne Erfolg geltend gemacht wurde.
+(3) Die Nichtigerklärung ist ferner dann unstatthaft, wenn die Partei imstande war, den Ausschließungsgrund (Z 1) in dem früheren Verfahren oder durch ein Rechtsmittel geltend zu machen.
+
+## § 533
+<!-- {"label":"§ 533","id":"NOR12020679","since":"1898-01-01"} -->
+
+**Verfahren.**
+**§. 533.**
+Auf die Erhebung der Nichtigkeits- und Wiederaufnahmsklage und auf das weitere Verfahren finden, soweit sich nicht aus den nachfolgenden Bestimmungen Abweichungen ergeben, die im ersten bis vierten Theile dieses Gesetzes enthaltenen Vorschriften entsprechend Anwendung.
+
+## § 536
+<!-- {"label":"§ 536","id":"NOR12020682","since":"1898-01-01"} -->
+
+**§. 536.**
+Die Klage muss insbesondere enthalten:
+- 1. die Bezeichnung der angefochtenen Entscheidung;
+- 2. die Bezeichnung des gesetzlichen Anfechtungsgrundes (Nichtigkeits-, Wiederaufnahmsgrund);
+- 3. die Angabe der Umstände, aus welchen sich die Einhaltung der gesetzlichen Frist für die Klage ergibt, und die Bezeichnung der hiefür vorhandenen Beweismittel;
+- 4. die Angabe der für die Beurtheilung der Zuständigkeit wesentlichen Umstände;
+- 5. die Erklärung, inwieweit die Beseitigung der angefochtenen Entscheidung, und welche andere Entscheidung in der Hauptsache beantragt wird.
+
+## § 537
+<!-- {"label":"§ 537","id":"NOR12020683","since":"1898-01-01"} -->
+
+**§. 537.**
+Der Richter, wegen dessen Betheiligung an der Entscheidung die Nichtigkeitsklage (§. 529, Z 1) oder wegen dessen Verhalten die Wiederaufnahmsklage nach §. 530, Z 4, angebracht wird, ist von der Leitung der Verhandlung sowie von der Entscheidung über die Nichtigkeits- oder Wiederaufnahmsklage ausgeschlossen.
+
+## § 538
+<!-- {"label":"§ 538","id":"NOR12020684","since":"1898-01-01"} -->
+
+**§. 538.**
+(1) Das Gericht hat vor Anberaumung einer Tagsatzung zur mündlichen Verhandlung, und zwar bei Gerichtshöfen in nicht öffentlicher Sitzung, zu prüfen, ob die Klage auf einen der gesetzlichen Anfechtungsgründe (§§. 529 bis 531) gestützt und in der gesetzlichen Frist erhoben sei. Mangelt es an einem dieser Erfordernisse oder ist die Klage wegen eines der im §. 230, Absatz 2, angeführten Gründe unzulässig, so ist sie als zur Bestimmung einer Tagsatzung für die mündliche Verhandlung ungeeignet durch Beschluß zurückzuweisen.
+(2) Die Umstände, aus welchen sich die Einhaltung der gesetzlichen Frist ergibt, sind vom Kläger auf Verlangen des Gerichtes glaubhaft zu machen.
+
+## § 539
+<!-- {"label":"§ 539","id":"NOR12020685","since":"1898-01-01"} -->
+
+**§. 539.**
+(1) Wenn die Wiederaufnahme wegen einer der im §. 530 Z 1 bis 4 angeführten strafbaren Handlungen begehrt wird, ohne daß ihrer wegen bereits eine rechtskräftige Verurtheilung stattgefunden hätte, hat das Processgericht ohne vorgängige mündliche Verhandlung die Einleitung des strafgerichtlichen Verfahrens behufs Ermittlung und Feststellung der behaupteten strafbaren Handlung zu veranlassen. Gegen diesen Beschluss ist ein Rechtsmittel nicht zulässig; vor der Beschlussfassung kann das Gericht die Parteien oder eine derselben vernehmen und die ihm sonst wichtig scheinenden Erhebungen einleiten.
+(2) Die Tagsatzung zur mündlichen Verhandlung über die Wiederaufnahmsklage ist erst nach rechtskräftigem Abschlusse des strafgerichtlichen Verfahrens, und zwar nur dann anzuberaumen, wenn dieses Verfahren entweder zu einer rechtskräftigen Verurtheilung wegen der zur Begründung der Wiederaufnahmsklage geltend gemachten strafbaren Handlung geführt hat, oder wenn das strafgerichtliche Verfahren aus anderen Gründen als wegen mangelnden Thatbestandes oder wegen Mangels an Beweisen zu einer Verurtheilung nicht geführt hat. Andernfalls ist die Klage nach Bekanntgabe der Ergebnisse des strafgerichtlichen Verfahrens als unzulässig zurückzuweisen. Diese Zurückweisung geschieht gleichfalls ohne vorgängige mündliche Verhandlung und bei Gerichtshöfen durch einen in nicht öffentlicher Sitzung gefassten Beschluß. Das Strafgericht oder die staatsanwaltschaftliche Behörde hat bei Bekanntgabe der wegen Nichteinleitung oder Einstellung des Strafverfahrens gefassten Beschlüsse den Grund der unterlassenen Einleitung oder der Einstellung des Verfahrens stets ausdrücklich zu bezeichnen.
+
+## § 540
+<!-- {"label":"§ 540","id":"NOR12020686","since":"1898-01-01"} -->
+
+**§. 540.**
+(1) Ist in den Fällen des §. 530 der Wiederaufnahmsgrund durch der Klage in Urschrift oder beglaubigter Abschrift beigelegte Urkunden dargethan oder wird die Wiederaufnahme im Sinne des §. 531 beantragt, so ist die Verhandlung und Entscheidung über den Grund und die Zulässigkeit der Wiederaufnahme, vorbehaltlich der dem Gerichte im §. 189 eingeräumten Befugnis, mit der Verhandlung der Hauptsache zu verbinden.
+(2) Die Hauptsache wird dabei soweit von neuem verhandelt, als sie vom Anfechtungsgrunde betroffen ist.
+(3) Ist jedoch das zur Entscheidung über die Bewilligung der Wiederaufnahme zuständige Gericht höherer Instanz nach den für das Verfahren vor demselben geltenden Bestimmungen nicht in der Lage, die Hauptsache spruchreif zu machen, so hat es sich auf die Entscheidung über die Zulässigkeit der Wiederaufnahme zu beschränken und nach Rechtskraft des die Wiederaufnahme bewilligenden Urtheiles den Rechtsstreit zur Verhandlung der Hauptsache an das Gericht zurückzuverweisen, welches in erster Instanz dazu berufen gewesen ist. Von diesem ist sodann die Tagsatzung zur mündlichen Verhandlung der Hauptsache von amtswegen anzuberaumen und nach den für das Verfahren vor diesem Gerichte geltenden Vorschriften durchzuführen.
+
+## § 541
+<!-- {"label":"§ 541","id":"NOR12020687","since":"1898-01-01"} -->
+
+**§. 541.**
+(1) In allen übrigen Fällen ist nur über Grund und Zulässigkeit der Wiederaufnahme des Verfahrens oder über die Nichtigerklärung desselben zu verhandeln und durch Urtheil zu entscheiden.
+(2) Wird die Wiederaufnahme bewilligt, so ist das Verfahren in der Hauptsache, soweit es vom Anfechtungsgrunde betroffen wird, bei dem Gerichte, bei welchem die Wiederaufnahmsklage eingebracht wurde, oder wenn dieses nach den für das Verfahren geltenden Bestimmungen nicht in der Lage ist, die Hauptsache spruchreif zu machen, bei dem Gerichte abzuführen, welches zur Verhandlung der Hauptsache in erster Instanz berufen war.
+(3) In Bezug auf die Verweisung, die Anberaumung der Tagsatzung zur mündlichen Verhandlung und die Durchführung der Verhandlung gelten die Bestimmungen des §. 540 Absatz 3.
+
+## § 542
+<!-- {"label":"§ 542","id":"NOR12020688","since":"1898-01-01"} -->
+
+**§. 542.**
+(1) Ist die Verhandlung zur Hauptsache bei dem zur Entscheidung über die Zulässigkeit der Wiederaufnahme zuständigen Gerichte abzuführen, so kann das Gericht nach Verkündung der dem Wiederaufnahmebegehren stattgebenden Entscheidung durch Beschluss anordnen, dass vor Ausfertigung dieser Entscheidung in der Hauptsache verhandelt werde. Gegen diesen Beschluss ist ein Rechtsmittel nicht zulässig.
+(2) Die Entscheidung über die Zulässigkeit der Wiederaufnahme ist in diesem Falle in die Entscheidung über die Hauptsache aufzunehmen.
+
+## § 543
+<!-- {"label":"§ 543","id":"NOR12020689","since":"1898-01-01"} -->
+
+**§. 543.**
+Ergibt sich erst bei der mündlichen Verhandlung, daß die Wiederaufnahms- oder Nichtigkeitsklage auf einen gesetzlich unzulässigen Anfechtungsgrund gestützt wird oder verspätet überreicht ist, so ist die Klage durch Beschluss zurückzuweisen.
+
+## § 548
+<!-- {"label":"§ 548","id":"NOR12020694","since":"1898-01-01"} -->
+
+Sechster Theil.
+Besondere Arten des Verfahrens.
+Erster Abschnitt.
+Mandatsverfahren.
+§. 548.
+In einer zur Geltendmachung einer Forderung an Geld oder anderen vertretbaren Sachen eingebrachten Klage kann der Kläger beantragen, dass gegen den Beklagten ein Zahlungsauftrag (Mandat) erlassen werde, wenn alle Thatsachen, auf welche der Anspruch des Klägers in der Hauptsache sowie die Nebenforderungen sich gründen, durch in Urschrift von unbedenklicher äußerer Form beigebrachte Urkunden der nachbezeichneten Art bewiesen werden:
+- 1. durch im Geltungsgebiete dieses Gesetzes errichtete öffentliche Urkunden;
+- 2. durch Privaturkunden, auf welchen die Unterschriften der Aussteller von einem inländischen Gerichte oder Notar beglaubigt sind;
+- 3. durch andere Urkunden, auf Grund welcher für die eingeklagte Forderung ein dingliches Recht in einem inländischen öffentlichen Buche einverleibt ist, wenn zugleich gegen die gerichtliche Verordnung, infolge deren diese Einverleibung geschah, weder ein Recurs anhängig, noch auch bücherlich angemerkt ist, dass diese Einverleibung streitig ist.
+
+## § 556
+<!-- {"label":"§ 556","id":"NOR12020702","since":"1898-01-01"} -->
+
+§. 556.
+In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen Stand und die Wiederaufnahme des Verfahrens zum Nachtheile einer Partei, die in dem Hauptprocesse in gutem Glauben gehandelt hat, nicht statt, wenn diese Partei in der Zwischenzeit ihre wechselmäßigen Ansprüche an Dritte durch Ablauf der Zeit ganz oder zum Theile verloren hat oder doch wegen Kürze der noch übrigen Zeit nicht mehr geltend machen kann.
+
+## § 563
+<!-- {"label":"§ 563","id":"NOR12020709","since":"1898-01-01"} -->
+
+§. 563.
+(1) Damit eine gerichtliche Aufkündigung für den nächstfolgenden Termin wirksam sei, muss sie vor Ablauf der im §. 560, Z 1 und 2, bestimmten Fristen bei Gericht angebracht und zugestellt sein. Aufkündigungen, welche erst nach Ablauf dieser Fristen angebracht werden, sind von amtswegen durch Beschluss zurückzuweisen.
+(2) Vor Beginn der vertragsmäßigen oder gesetzlichen Aufkündigungsfrist angebrachte Aufkündigungen dürfen aus diesem Grunde allein nicht zurückgewiesen werden.
+
+## § 568
+<!-- {"label":"§ 568","id":"NOR12020714","since":"1898-01-01"} -->
+
+**Verhältnis zum Afterbestandnehmer.**
+**§. 568.**
+Alle gegen den Bestandnehmer erwirkten Aufkündigungen, Aufträge, Entscheidungen und Verfügungen, welche das Bestehen oder die Auflösung eines Bestandvertrages über einen der im §. 560 bezeichneten Gegenstände betreffen, sind auch gegen den Afterbestandnehmer wirksam und vollstreckbar, sofern nicht ein zwischen dem Afterbestandnehmer und dem Bestandgeber bestehendes Rechtsverhältnis entgegensteht.
+
+## § 569
+<!-- {"label":"§ 569","id":"NOR12020715","since":"1898-01-01"} -->
+
+**Stillschweigende Erneuerung des Bestandvertrages.**
+**§. 569.**
+Bestandverträge, welche durch den Ablauf der Zeit erlöschen, ohne dass es behufs Auflösung des Vertrages oder Verhinderung seiner stillschweigenden Erneuerung einer Aufkündigung bedarf, sind dadurch, daß der Bestandnehmer fortfährt, den Bestandgegenstand zu gebrauchen oder zu benützen, und der Bestandgeber es dabei bewenden lässt, nur dann als stillschweigend erneuert anzusehen, wenn binnen vierzehn Tagen nach Ablauf der Bestandzeit, oder bei Verträgen, welche ursprünglich auf kürzere Zeit als auf einen Monat geschlossen wurden, binnen einer der Hälfte der ursprünglich bedungenen Zeit gleichkommenden Frist nach Ablauf des Vertrages weder von dem Bestandgeber eine Klage auf Zurückstellung, noch von dem Bestandnehmer auf Zurücknahme des Bestandgegenstandes erhoben wird.
+
+## § 570
+<!-- {"label":"§ 570","id":"NOR12020716","since":"1898-01-01"} -->
+
+**Fristen in Bestandsachen.**
+**§. 570.**
+Die in den §§. 560 bis 569 festgesetzten Fristen können nicht verlängert werden.
+
+## § 572
+<!-- {"label":"§ 572","id":"NOR12020718","since":"1898-01-01"} -->
+
+§. 572.
+In dem das Verfahren über Einwendungen erledigenden Urtheile ist auszusprechen, ob und inwieweit die Aufkündigung oder der nach §. 567 erlassene Auftrag als wirksam erkannt oder aufgehoben wird, sowie ob und wann der Beklagte verpflichtet ist, den Bestandgegenstand zu übergeben oder zu übernehmen.
+
+## § 574
+<!-- {"label":"§ 574","id":"NOR12020720","since":"1898-01-01"} -->
+
+**§. 574.**
+Die Bestimmungen des §. 573 sind auch dann anzuwenden, wenn ein Bestandvertrag ohne vorausgegangene gerichtliche oder außergerichtliche Aufkündigung infolge einer Klage durch Urtheil für aufgehoben oder erloschen erklärt wird.
+
+## § 576
+<!-- {"label":"§ 576","id":"NOR12020722","since":"1898-01-01"} -->
+
+**Verträge gegen Entrichtung eines Zinses in Früchten.**
+**§. 576.**
+Die Bestimmungen dieses Abschnittes finden auch auf die im §. 1103 a. b. G. B. bezeichneten Verträge Anwendung. Solche Verträge sind im Sinne dieses Gesetzes als Pachtverträge anzusehen.
+
+## § 578
+<!-- {"label":"§ 578","id":"NOR12020724","since":"1898-01-01"} -->
+
+§. 578.
+Richterliche Beamte dürfen, solange sie im richterlichen Dienste stehen, die Bestellung als Schiedsrichter nicht annehmen.
+
+## § 579
+<!-- {"label":"§ 579","id":"NOR12020725","since":"1898-01-01"} -->
+
+§. 579.
+Niemand ist verpflichtet, die Bestellung als Schiedsrichter anzunehmen. Aus triftigen Gründen kann der Schiedsrichter auch nach Annahme der Bestellung von der übernommenen Verpflichtung zurücktreten.
+
+## § 580
+<!-- {"label":"§ 580","id":"NOR12020726","since":"1898-01-01"} -->
+
+§. 580.
+Wenn in dem Schiedsvertrage weder die Schiedsrichter benannt, noch eine Bestimmung über die Zahl und Ernennung der Schiedsrichter enthalten ist, so wird von jeder Partei ein Schiedsrichter bestellt. Diese haben einen Obmann zu wählen.
+
+## § 581
+<!-- {"label":"§ 581","id":"NOR12020727","since":"1898-01-01"} -->
+
+§. 581.
+(1) Wer zufolge eines Schiedsvertrages die Bestellung eines Schiedsrichters vorzunehmen hat, kann von dem Gegner oder, wenn die Bestellung des Schiedsrichters einem Dritten obliegt, von jeder der Parteien aufgefordert werden, binnen vierzehn Tagen diesen Schiedsrichter zu bestellen und hievon der auffordernden Partei Mittheilung zu machen. Eine gleiche Aufforderung ist dann zulässig, wenn der auf Grund des Schiedsvertrages bereits bestellt Schiedsrichter die Annahme des Schiedsrichteramtes oder die Erfüllung seiner Verpflichtungen verweigert, wenn er stirbt, mit Erfolg abgelehnt wird, oder aus einem anderen Grunde wegfällt.
+(2) Hat auch die auffordernde Partei einen Schiedsrichter zu bestellen, so hat sie mit ihrer Aufforderung die Anzeige zu verbinden, welche Person sie selbst zum Schiedsrichter bestellt hat.
+(3) Diese gegenseitigen Aufforderungen und Anzeigen können durch die Post oder einen Notar vorgenommen werden.
+(4) Die zur Bestellung eines Schiedsrichters berufene Person ist an die von ihr vorgenommene Bestellung gebunden, sobald der Gegner oder eine der Parteien die Anzeige dieser Bestellung erhalten hat.
+
+## § 584
+<!-- {"label":"§ 584","id":"NOR12020730","since":"1898-01-01"} -->
+
+§. 584.
+(1) Über einen im Sinne des §. 583 gestellten Antrag ist nach vorgängiger mündlicher Verhandlung durch Beschluss zu entscheiden. Diese Entscheidung sowie die Entscheidung über einen gemäß §. 582 gestellten Antrag kann bei Gerichtshöfen auch von dem Vorsteher des Gerichtshofes oder von einem seitens des Vorstehers beauftragten Richter gefällt werden.
+(2) Ein Schiedsrichter, welcher die durch Annahme der Bestellung übernommene Verpflichtung gar nicht oder nicht rechtzeitig erfüllt, haftet den Parteien, unbeschadet ihres Rechtes, die Außerkraftsetzung des Schiedsvertrages zu begehren, für allen durch seine schuldbare Weigerung oder Verzögerung verursachten Schaden.
+
+## § 585
+<!-- {"label":"§ 585","id":"NOR12020731","since":"1898-01-01"} -->
+
+§. 585.
+Die Bestimmungen der §§. 582 und 583 finden insoweit keine Anwendung, als im Schiedsvertrage oder in einer dem Abschluss des Schiedsvertrages nachgefolgten schriftlichen Vereinbarung von den Parteien für die bezeichneten Fälle etwas anderes festgesetzt ist.
+
+## § 586
+<!-- {"label":"§ 586","id":"NOR12020732","since":"1898-01-01"} -->
+
+§. 586.
+(1) Ein Schiedsrichter kann aus denselben Gründen abgelehnt werden, welche zur Ablehnung eines Richters berechtigen (§§. 19 und 20 Jur.- Norm).
+(2) Eine Partei, welche einen Schiedsrichter allein oder in Gemeinschaft mit ihrem Gegner bestellt hat, ist zur Ablehnung desselben nur dann berechtigt, wenn der Ablehnungsgrund erst nach der Bestellung entstanden oder der Partei bekannt geworden ist.
+
+## § 587
+<!-- {"label":"§ 587","id":"NOR12020733","since":"1898-01-01"} -->
+
+Verfahren vor den Schiedsrichtern.
+§. 587.
+(1) Die Schiedsrichter haben vor Erlassung des Schiedsspruches die Parteien zu hören und den dem Streite zugrunde liegenden Sachverhalt zu ermitteln. Das Verfahren wird, sofern durch den Schiedsvertrag oder eine nachträgliche schriftliche Vereinbarung der Parteien nichts anderes festgesetzt ist, von den Schiedsrichtern nach freiem Ermessen bestimmt.
+(2) Wenn sich eine Partei in die Verhandlung vor den Schiedsrichtern nicht einlässt, ist mit der anderen Partei allein zu verhandeln.
+
+## § 588
+<!-- {"label":"§ 588","id":"NOR12020734","since":"1898-01-01"} -->
+
+§. 588.
+Die Schiedsrichter dürfen die Parteien, sowie die Zeugen und Sachverständigen, welche freiwillig vor ihnen erscheinen, nur unbeeidet vernehmen. Sie dürfen weder gegen Parteien noch gegen andere Personen Zwangsmittel anwenden oder Strafen verhängen.
+
+## § 589
+<!-- {"label":"§ 589","id":"NOR12020735","since":"1898-01-01"} -->
+
+§. 589.
+(1) Von den Schiedsrichtern für erforderlich erachtete richterliche Handlungen, zu deren Vornahme dieselben nicht befugt sind, werden auf Ersuchen der Schiedsrichter von dem zuständigen staatlichen Gerichte vorgenommen. Im Zweifel ist das Ersuchen an das Bezirksgericht zu stellen, in dessen Sprengel die Handlung vorgenommen werden soll oder der Beweis aufzunehmen ist.
+(2) Das ersuchte Gericht hat dem Ersuchen zu entsprechen, sofern dasselbe nicht gesetzlich unzulässig ist. In Ansehung einer Beweisaufnahme stehen diesem Gerichte insbesondere auch die Entscheidungen zu, welche für den Fall der Beweisaufnahme durch einen ersuchten Richter durch die Bestimmungen des gegenwärtigen Gesetzes dem erkennenden Gerichte oder dem Processgerichte vorbehalten sind.
+
+## § 590
+<!-- {"label":"§ 590","id":"NOR12020736","since":"1898-01-01"} -->
+
+§. 590.
+Wenn mehr als zwei Schiedsrichter zur Entscheidung berufen sind, ist der Schiedsspruch nach der absoluten Mehrheit der Stimmen zu fällen, sofern nicht in dem Schiedsvertrage etwas anderes bestimmt ist.
+
+## § 591
+<!-- {"label":"§ 591","id":"NOR12020737","since":"1898-01-01"} -->
+
+§. 591.
+(1) Wenn bei einer Entscheidung die für die Beschlussfassung erforderliche Stimmenmehrheit oder, falls nur zwei Schiedsrichter bestellt sind, Stimmeneinhelligkeit nicht zu erreichen ist, so haben die Schiedsrichter dies den Parteien bekannt zu geben.
+(2) Wenn nicht im Schiedsvertrage oder in einer nachträglichen schriftlichen Vereinbarung der Parteien für einen solchen Fall eine andere Vorsorge getroffen ist, kann jede der Parteien bei dem im §. 582 bezeichneten Gerichte den Antrag auf Erlassung eines Ausspruches stellen, dass der Schiedsvertrag außer Kraft trete oder für den einzelnen Fall unwirksam sei (§. 584).
+
+## § 593
+<!-- {"label":"§ 593","id":"NOR12020739","since":"1898-01-01"} -->
+
+§. 593.
+(1) Die Urschrift des Schiedsspruches ist nebst den Beurkundungen über die an die Parteien erfolgte Zustellung der Ausfertigungen von der im Schiedsvertrage bezeichneten Person zu verwahren. Fehlt es an einer solchen Vereinbarung oder ist der benannte Verwahrer verstorben, so haben die Schiedsrichter die Art der Verwahrung zu bestimmen. Im Zweifel sind diese Schriftstücke bei einem Notar des Bezirkes zu hinterlegen, in welchem das Schiedsgericht seinen Sitz hatte.
+(2) Die Urschrift des Schiedsspruches, sowie die Zustellungsbeurkundungen haben als den Parteien gemeinschaftliche Urkunden zu gelten.
+
+## § 597
+<!-- {"label":"§ 597","id":"NOR12020743","since":"1898-01-01"} -->
+
+§. 597.
+Über die Klage auf Aufhebung eines Schiedsspruches ist nach den allgemeinen Vorschriften dieses Gesetzes zu verfahren.
+
+## § 599
+<!-- {"label":"§ 599","id":"NOR12020745","since":"1898-01-01"} -->
+
+§. 599.
+(1) Die Vorschriften dieses Abschnittes finden auf Schiedsgerichte sinngemäße Anwendung, die in gesetzlich zulässiger Weise durch letztwillige oder andere nicht auf Vereinbarung der streitenden Theile beruhende Verfügungen oder durch Statuten angeordnet werden. Die Anwendung der §§. 586, 592 und 595 kann auch nicht durch einseitige Verfügungen oder durch Statutenbestimmungen wirksam ausgeschlossen werden.
+(2) Die in Gemäßheit des Gesetzes vom 15. November 1867, R. G. Bl. Nr. 134, zur Schlichtung von Streitigkeiten aus dem Vereinsverhältnisse errichteten Schiedsgerichte sind den Bestimmungen dieses Abschnittes nicht unterworfen.
