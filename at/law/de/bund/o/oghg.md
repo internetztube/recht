@@ -45,22 +45,22 @@ language_status: "official"
 § 5. Der Oberste Gerichtshof wird, soweit sich nicht aus diesem Bundesgesetz etwas anderes ergibt, in Senaten tätig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40255645","since":"1969-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40255646","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 **Einfache Senate**
 § 6. (1) Soweit im folgenden nichts anderes bestimmt ist, bestehen die Senate aus fünf Mitgliedern des Obersten Gerichtshofes (einfache Senate).
 (2) In den einfachen Senaten hat ein Mitglied des Obersten Gerichtshofes den Vorsitz zu führen und ein anderes Mitglied den Bericht zu erstatten.
-(3) Bei der Entscheidung über Revisionen gegen Urteile der Berufungsgerichte in arbeitsgerichtlichen Rechtsstreitigkeiten sind die Bestimmungen des § 26 des Arbeitsgerichtsgesetzes, BGBl. Nr. 170/1946, anzuwenden.
+(3) Bei der Entscheidung über Rechtsmittel in arbeitsgerichtlichen Rechtsstreitigkeiten ist der § 26 des Arbeitsgerichtsgesetzes anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40255647","since":"1969-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12010616","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 **Dreiersenate**
 § 7. (1) Unbeschadet der dem Vorsitzenden nach den Verfahrensvorschriften zustehenden Befugnis zu Verfügungen, die nur den Gang des Verfahrens betreffen oder der Vorbereitung der Entscheidung dienen, haben Senate, die nur aus dem Vorsitzenden, dem Berichterstatter und einem weiteren Mitglied des einfachen Senates bestehen (Dreiersenate), zu entscheiden über:
 - a) die Bestimmung des örtlich zuständigen Gerichtes gemäß § 28 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, und § 54 Abs. 2 der Strafprozeßordnung 1960, BGBl. Nr. 98;
 - b) Delegierungen;
 - c) die Verweisung gemäß § 334 Abs. 2 der Strafprozeßordnung 1960;
-- d) Genehmigungen der Übertragung der Zuständigkeit für vormundschafts- und kuratelsbehördliche Geschäfte gemäß § 111 Abs. 2 und 3 der Jurisdiktionsnorm;
+- d) Genehmigungen der Übertragung der Zuständigkeit für vormundschafts- und kuratelsbehördliche Geschäfte gemäß § 111 Abs. 2 der Jurisdiktionsnorm;
 - e) die Bestimmung des Gerichtes nach § 9 Abs. 4 des Amtshaftungsgesetzes, BGBl. Nr. 20/1949;
 - f) die Übertragung der Zuständigkeit in Dienstgerichts- und in Disziplinarsachen gemäß den §§ 93 und 116 des Richterdienstgesetzes, BGBl. Nr. 305/1961.
 (2) Im Dreiersenat (Abs. 1) sind ferner zu erledigen:
