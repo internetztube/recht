@@ -75,7 +75,7 @@ Stand der medizinischen Wissenschaft entsprechenden spezialisierten Einrichtunge
 (4) Die Landesgesetzgebung kann für Krankenanstalten gemäß Abs. 1 lit. a und b für die medizinischen Sonderfächer Augenheilkunde und Optometrie, Hals-, Nasen- und Ohrenkrankheiten, Orthopädie und Orthopädische Chirurgie sowie Urologie weiters die Errichtung von Fachschwerpunkten als bettenführende Organisationseinheit mit acht bis vierzehn Betten und eingeschränktem Leistungsangebot vorsehen. Voraussetzung dafür ist, dass ein wirtschaftlicher Betrieb einer bettenführenden Abteilung mangels Auslastung nicht erwartet werden kann. Die Landesgesetzgebung kann weiters bestimmen, dass im Rahmen von Abteilungen für Innere Medizin Departments für Akutgeriatrie/Remobilisation, Psychosomatik und Pulmologie, im Rahmen von Abteilungen für Chirurgie Departments für Unfallchirurgie, Plastische Chirurgie und Mund-, Kiefer- und Gesichtschirurgie, im Rahmen von Abteilungen für Neurologie Departments für Akutgeriatrie/Remobilisation, und im Rahmen von Abteilungen für Kinder- und Jugendheilkunde Departments für Psychosomatik geführt werden können.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40060860","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40060861","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Hauptstück B.
 Allgemeine Bestimmungen für die Errichtung
@@ -789,10 +789,9 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 (Anm.: § 47 aufgehoben durch BGBl. Nr. 282/1988)
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40015088","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 48","id":"NOR40060888","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Übergang von Schadenersatzansprüchen an eine
-öffentliche Krankenanstalt.
+**Übergang von Schadenersatzansprüchen an eine öffentliche Krankenanstalt.**
 § 48. Ist die Erkrankung, die zur Anstaltsbehandlung des Pfleglings geführt hat, auf ein Verschulden zurückzuführen, für das zufolge gesetzlicher Vorschriften ein Dritter haftet, geht der Schadenersatzanspruch, der aus dem Grunde des Heilungskostenersatzes entstanden ist, bis zur Höhe der noch unbeglichenen LKF-Gebühren oder Pflegegebühren auf den Rechtsträger der Krankenanstalt über.
 
 ## § 49
@@ -807,12 +806,12 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 § 50. Die Strafgerichte sind berechtigt, Personen, die sich in Untersuchungshaft befinden, zum Zwecke der Untersuchung und Beobachtung ihres Geisteszustandes in öffentliche Krankenanstalten für Psychiatrie höchstens für die Dauer der Untersuchungshaft, aber in keinem Falle für mehr als drei Monate einzuweisen. Die Rechtsträger dieser Krankenanstalten sind verpflichtet, die eingewiesenen Personen in die Krankenanstalt aufzunehmen, die erforderlichen Untersuchungen und Beobachtungen durchzuführen und dem Gerichte das Ergebnis unverzüglich zur Kenntnis zu bringen. Die von Strafgerichten eingewiesenen Personen müssen in jedem Falle wieder zum Strafgericht überstellt werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40051465","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2001"} -->
+<!-- {"label":"§ 55","id":"NOR40060889","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 55. Der Bund ersetzt:
 - 1. die Mehrkosten, die sich bei der Errichtung, Ausgestaltung und Erweiterung der zugleich dem Unterricht an Medizinischen Universitäten dienenden öffentlichen Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
-- 2. die Mehrkosten, die sich beim Betriebe der unter Z. 1 genannten Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
-- 3. Pflegebühren der allgemeinen Gebührenklasse oder die auf Grund der Unterbringung tatsächlich entstandenen Kosten für zu Unterrichtszwecken im Sinne des § 43 herangezogene Personen.
+- 2. die Mehrkosten, die sich beim Betriebe der unter Z 1 genannten Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
+- 3. Pflegegebühren der allgemeinen Gebührenklasse oder die auf Grund der Unterbringung tatsächlich entstandenen Kosten für zu Unterrichtszwecken im Sinne des § 43 herangezogene Personen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40051467","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
@@ -820,38 +819,38 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 § 56. Die näheren Vorschriften über die im § 55 vorgesehenen Kostenersätze des Bundes werden bei Medizinischen Universitäten vom Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen durch Verordnung bestimmt.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40015090","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 56a","id":"NOR40060890","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Strukturfonds
-§ 56a. Zur Wahrnehmung der Aufgaben im Sinne der nachfolgenden Bestimmungen ist beim Bundesministerium für soziale Sicherheit und Generationen der Strukturfonds mit eigener Rechtspersönlichkeit einzurichten.
+**Bundesgesundheitsagentur**
+§ 56a. Zur Wahrnehmung der Aufgaben im Sinne der nachfolgenden Bestimmungen ist beim Bundesministerium für Gesundheit und Frauen die Bundesgesundheitsagentur als Fonds mit eigener Rechtspersönlichkeit einzurichten.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40023553","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 57","id":"NOR40060891","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Zweckzuschüsse des Bundes
-§ 57. (1) Der Bund hat dem Strukturfonds gemäß § 56a jährlich die folgenden Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
-- 1. 1,416 vH des Aufkommens an der Umsatzsteuer im betreffenden Jahr nach Abzug des im § 9 Abs. 2 Z 1 des Finanzausgleichsgesetzes 2001 genannten Betrages;
-- 2. 31 249 318,69 Euro;
-- 3. 127 177 459,79 Euro.
-(2) Der Hauptverband der österreichischen Sozialversicherungsträger leistet für Rechnung der in ihm zusammengefassten Sozialversicherungsträger an den Strukturfonds gemäß § 56a jährlich Mittel in der Höhe von 83 573 759,29 Euro.
-(3) Der Strukturfonds leistet an die Länder (Landesfonds) zur Finanzierung der in Abs. 1 genannten Krankenanstalten jährlich folgende Beiträge:
-- 1. 1,416 vH des Aufkommens an der Umsatzsteuer im betreffenden Jahr nach Abzug des im § 9 Abs. 2 Z 1 des Finanzausgleichsgesetzes 2001 genannten Betrages;
-- 2. 23 982 035,28 Euro;
-- 3. 90 841 042,71 Euro;
-- 4. 127 177 459,79 Euro nach Maßgabe des § 59d und nach Abzug der Mittel zur Förderung des Transplantationswesens, der Mittel für die Finanzierung von Planungen und Strukturreformen und allfälliger Mittel für die Anstaltspflege österreichischer PatientInnen im Ausland.
+§ 57. (1) Der Bund hat der Bundesgesundheitsagentur gemäß § 56a jährlich die folgenden Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
+- 1. 1,416% des Aufkommens an der Umsatzsteuer im betreffenden Jahr nach Abzug des im § 8 Abs. 2 Z 1 des Finanzausgleichsgesetzes 2005, BGBl. I Nr. 156/2004, genannten Betrages;
+2. 31.426.240,71 Euro;
+- 3. 127.000.000,00 Euro.
+(2) Der Hauptverband der österreichischen Sozialversicherungsträger leistet für Rechnung der in ihm zusammengefassten Sozialversicherungsträger an die Bundesgesundheitsagentur gemäß § 56a jährlich Mittel in der Höhe von 83.573.759,29 Euro.
+(3) Die Bundesgesundheitsagentur leistet an die Landesgesundheitsfonds zur Finanzierung der in Abs. 1 genannten Krankenanstalten jährlich folgende Beiträge:
+- 1. 1,416% des Aufkommens an der Umsatzsteuer im betreffenden Jahr nach Abzug des im § 8 Abs. 2 Z 1 des Finanzausgleichsgesetzes 2005, BGBl. I Nr. 156/2004 genannten Betrages;
+2. 24.000.000,00 Euro;
+3. 91.000.000,00 Euro;
+- 4. 127.000.000,00 Euro nach Maßgabe des § 59d und nach Abzug der Mittel zur Förderung des Transplantationswesens, der Mittel für die Finanzierung von Projekten und Planungen, Mittel für wesentliche Vorsorgeprogramme und Behandlungsmaßnahmen von überregionaler Bedeutung (zB flächendeckendes qualitätsgestütztes und systematisches Mammographie-Screening-Programm, molekulargenetische Analyse zur Identifikation von Familien mit erblichem Brust- und Eierstockkrebs, Identifikation von angeborenen Stoffwechselerkrankungen bei Säuglingen und Maßnahmen betreffend Epidermolysis bullosa) und allfällige Mittel für Anstaltspflege im Ausland.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40015092","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 58","id":"NOR40060892","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 58. (1) Die Mittel gemäß § 57 Abs. 1 Z 1 sind mit Wirksamkeit 1. Jänner 2001 für das jeweilige Budgetjahr in monatlichen Vorschüssen, deren Höhe sich nach den Bestimmungen über die Berechnung der Vorschüsse auf die Ertragsanteile der Länder an der Umsatzsteuer richtet, an den Strukturfonds eine Woche vor den gesetzlichen Terminen der Vorschussleistungen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben zu überweisen. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 13 Abs. 1 FAG 2001, BGBl. Nr. 3/2001, zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben des Strukturfonds sind auszugleichen.
-(2) Die Mittel gemäß § 57 Abs. 1 Z 2 sind in vier gleich hohen Teilbeträgen jeweils eine Woche vor dem Ende eines jeden Kalenderviertels an den Strukturfonds zu überweisen.
-(3) Die Mittel gemäß § 57 Abs. 1 Z 3 sind in vier gleich hohen Teilbeträgen jeweils am 15. April, 15. Juli, 15. Oktober und 15. Jänner des Folgejahres an den Strukturfonds zu überweisen.
-(4) Die Mittel gemäß § 57 Abs. 2 sind in vier gleich hohen Teilbeträgen jeweils am 25. März, 25. Juni, 25. September und 25. Dezember an den Strukturfonds zu überweisen.
+§ 58. (1) Die Mittel gemäß § 57 Abs. 1 Z 1 sind mit Wirksamkeit 1. Jänner 2005 für das jeweilige Budgetjahr in monatlichen Vorschüssen, deren Höhe sich nach den Bestimmungen über die Berechnung der Vorschüsse auf die Ertragsanteile der Länder an der Umsatzsteuer richtet, an die Bundesgesundheitsagentur eine Woche vor den gesetzlichen Terminen der Vorschussleistungen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben zu überweisen. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 12 Abs. 1 FAG 2005, BGBl. I Nr. 156/2004, zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Bundesgesundheitsagentur sind auszugleichen.
+(2) Die Mittel gemäß § 57 Abs. 1 Z 2 sind in vier gleich hohen Teilbeträgen jeweils eine Woche vor dem Ende eines jeden Kalenderviertels an die Bundesgesundheitsagentur zu überweisen.
+(3) Die Mittel gemäß § 57 Abs. 1 Z 3 sind in vier gleich hohen Teilbeträgen jeweils am 15. April, 15. Juli, 15. Oktober und 15. Jänner des Folgejahres an die Bundesgesundheitsagentur zu überweisen.
+(4) Die Mittel gemäß § 57 Abs. 2 sind in vier gleich hohen Teilbeträgen jeweils am 25. März, 25. Juni, 25. September und 25. Dezember an die Bundesgesundheitsagentur zu überweisen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40023555","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 59","id":"NOR40060893","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59. (1) Die Mittel gemäß § 57 Abs. 3 Z 1 und 2 sind auf die Länder (Landesfonds) nach folgendem Hundertsatzverhältnis aufzuteilen:
+§ 59. (1) Die Mittel gemäß § 57 Abs. 3 Z 1 und 2 sind auf die Landesgesundheitsfonds nach folgendem Hundertsatzverhältnis aufzuteilen:
 Burgenland 2,572
 Kärnten 6,897
 Niederösterreich 14,451
@@ -861,9 +860,9 @@ Steiermark 12,884
 Tirol 7,982
 Vorarlberg 3,717
 Wien 31,376
-(2) Die Mittel gemäß § 57 Abs. 3 Z 1 sind mit Wirksamkeit 1. Jänner 2001 für das jeweilige Budgetjahr in monatlichen Vorschüssen, deren Höhe sich nach den Bestimmungen über die Berechnung der Vorschüsse auf die Ertragsanteile der Länder an der Umsatzsteuer richtet, an die Länder (Landesfonds) zu den gesetzlichen Terminen der Vorschussleistungen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben zu überweisen. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 13 Abs. 1 FAG 2001, BGBl. Nr. 3/2001, zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Länder (Landesfonds) sind auszugleichen.
-(3) Die Mittel gemäß § 57 Abs. 3 Z 2 sind in vier gleich hohen Teilbeträgen jeweils am Ende eines jeden Kalenderviertels an die Länder (Landesfonds) zu überweisen.
-(4) die Mittel gemäß § 57 Abs. 3 Z 3 sind auf die Länder nach folgendem Hundersatzverhältnis aufzuteilen:
+(2) Die Mittel gemäß § 57 Abs. 3 Z 1 sind mit Wirksamkeit 1. Jänner 2005 für das jeweilige Budgetjahr in monatlichen Vorschüssen, deren Höhe sich nach den Bestimmungen über die Berechnung der Vorschüsse auf die Ertragsanteile der Länder an der Umsatzsteuer richtet, an die Landesgesundheitsfonds zu den gesetzlichen Terminen der Vorschussleistungen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben zu überweisen. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 12 Abs. 1 FAG 2005, BGBl. I Nr. 156/2004, zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Landesgesundheitsfonds sind auszugleichen.
+(3) Die Mittel gemäß § 57 Abs. 3 Z 2 sind in vier gleich hohen Teilbeträgen jeweils am Ende eines jeden Kalenderviertels an die Landesgesundheitsfonds zu überweisen.
+(4) Die Mittel gemäß § 57 Abs. 3 Z 3 sind auf die Landesgesundheitsfonds nach folgendem Hundertsatzverhältnis aufzuteilen:
 Burgenland 2,559
 Kärnten 6,867
 Niederösterreich 14,406
@@ -873,115 +872,117 @@ Steiermark 12,869
 Tirol 8,006
 Vorarlberg 3,708
 Wien 31,465
-(5) Diese Mittel sind in vier gleich hohen Teilbeträgen jeweils am Ende eines jeden Kalenderviertels an die Länder (Landesfonds) zu überweisen.
-(6) Die Mittel des Strukturfonds gemäß § 57 Abs. 3 Z 4 sind gemäß der nachfolgenden Bestimmungen aufzuteilen:
-- 1. Zunächst sind von den 127 177 459,79 Euro jährlich Vorweganteile abzuziehen und folgendermaßen zu verteilen:
-  - a) 3 633 641,71 Euro für das Bundesland (den Landesfonds) Oberösterreich,
-  - b) 4 360 370,05 Euro für das Bundesland (den Landesfonds) Steiermark,
-  - c) 3 633 641,71 Euro für das Bundesland (den Landesfonds) Tirol.
-- 2. Sodann sind von den verbleibenden 115 549 806,32 Euro die Mittel zur Förderung des Transplantationswesens im Ausmaß von 2 906 913,37 Euro jährlich, die Mittel für die Finanzierung von Planungen und Strukturreformen im Ausmaß von 2 180 185,03 Euro jährlich, bei einem Mehrbedarf jedoch bis zu höchstens 3 633 641,71 Euro jährlich, abzuziehen und vom Strukturfonds einzubehalten und gemäß § 59d und § 59e zu verwenden. Von dem sodann verbleibenden Betrag sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 32 Abs. 3 der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung zu verwenden.
-- 3. Die nach dem Abzug gemäß Z 2 verbleibenden Mittel sind entsprechend der Volkszahl, die sich nach dem von der Bundesanstalt Statistik Österreich auf Grund der ordentlichen Volkszählung 1991, mit Wirksamkeit ab 1. Jänner 2003 auf Grund der ordentlichen Volkszählung 2001, festgestellten Ergebnis bestimmt, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Ländern (Landesfonds) nach Maßgabe des § 59c zu überweisen.
-- 4. Im Ausmaß der Landesquoten gemäß Z 3 sind allenfalls in einem Rechnungsjahr nicht ausgeschöpfte Mittel zur Förderung des Transplantationswesens und für die Finanzierung von allgemeinen Planungskonzepten und Grundlagenarbeit den einzelnen Ländern (Landesfonds) zuzuteilen.
-(7) Die Mittel gemäß Abs. 1 Z 3 sind in vier gleich hohen Teilbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner, wobei die erste Rate am 20. April 2001 fällig ist, an die Länder (Landesfonds) zu überwiesen, sofern die Voraussetzungen des § 59c erfüllt sind.
+(5) Diese Mittel sind in vier gleich hohen Teilbeträgen jeweils am Ende eines jeden Kalenderviertels an die Landesgesundheitsfonds zu überweisen.
+(6) Die Mittel der Bundesgesundheitsagentur gemäß § 57 Abs. 3 Z 4 sind gemäß der nachfolgenden Bestimmungen aufzuteilen:
+- 1. Zunächst sind von den 127.000.000,00 Euro jährlich Vorweganteile abzuziehen und folgendermaßen zu verteilen:
+  - a) 3.630.000,00 Euro für den Landesgesundheitsfonds Oberösterreich
+  - b) 4.360.000,00 Euro für den Landesgesundheitsfonds Steiermark
+  - c) 3.630.000,00 Euro für den Landesgesundheitsfonds Tirol.
+- 2. Sodann sind von den verbleibenden 115.380.000,00 Euro die Mittel zur Förderung des Transplantationswesens im Ausmaß von 2,9 Mio. Euro jährlich, die Mittel für die Finanzierung von Projekten und Planungen und Strukturreformen im Ausmaß von 3,5 Mio. Euro jährlich, die Mittel zur Finanzierung weiterer Projekte und Planungen und für wesentliche Vorsorgeprogramme und Behandlungsmaßnahmen von überregionaler Bedeutung im Ausmaß von 3,5 Mio. Euro jährlich abzuziehen und von der Bundesgesundheitsagentur einzubehalten und gemäß § 59d und § 59e zu verwenden. Von dem sodann verbleibenden Betrag sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 39 Abs. 2 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens zu verwenden.
+- 3. Die nach dem Abzug gemäß Z 2 verbleibenden Mittel sind entsprechend der Volkszahl, die sich nach dem von der Bundesanstalt Statistik Österreich auf Grund der ordentlichen Volkszählung 2001 festgestellten Ergebnis bestimmt, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Landesgesundheitsfonds nach Maßgabe des § 59c zu überweisen.
+- 4. Im Ausmaß der Landesquoten gemäß Z 3 sind die Vermögenserträge der Bundesgesundheitsagentur und allenfalls in einem Rechnungsjahr nicht ausgeschöpfte Mittel zur Förderung des Transplantationswesens, für Projekte und Planungen sowie für wesentliche Vorsorgeprogramme und Behandlungsmaßnahmen von überregionaler Bedeutung den einzelnen Landesgesundheitsfonds zuzuteilen.
+(7) Die Mittel gemäß Abs. 6 Z 1 und 3 sind in vier gleich hohen Teilbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner, wobei die erste Rate am 20. April 2005 fällig ist, an die Landesgesundheitsfonds zu überweisen, sofern die Voraussetzungen des § 59c erfüllt sind.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40015094","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59a","id":"NOR40060894","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59a. Aufgaben des Strukturfonds sind insbesondere
-- 1. Weiterentwicklung des Gesundheitssystems;
-- 2. Weiterentwicklung der leistungsorientierten Vergütungssysteme unter Berücksichtigung aller Gesundheitsbereiche;
-- 3. Festlegung und Revision des zu einem Leistungsangebotsplan weiterentwickelten Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes einvernehmlich zwischen Bund und Ländern;
-- 4. Qualitätssicherung einschließlich der Überprüfung der der LKF Bepunktung zu Grunde liegenden Leistungen;
-- 5. Entwicklung und Implementierung eines verbindlichen flächendeckenden Qualitätssystems einvernehmlich zwischen Bund und Ländern unter Beiziehung der jeweils betroffenen Berufsgruppen;
-- 6. Planung des ambulanten Bereiches einvernehmlich zwischen Bund und Ländern unter Beiziehung der jeweils betroffenen Berufsgruppen;
-- 7. Klärung überregionaler Fragen bei der Umsetzung des Österreichischen Krankenanstaltenplanes;
-- 8. Einrichtung und Weiterentwicklung eines auch den Ländern (Landesfonds) und der Sozialversicherung zugänglichen Informations- und Analyseinstrumentariums mit den Leistungs-, Kosten-, Personal- und epidemiologischen Daten zur Beobachtung von Entwicklungen im österreichischen Gesundheitswesen;
-- 9. Unterstützung des Einsatzes von Informations- und Kommunikationstechnologien im Gesundheitswesen;
-- 10. Entscheidung über die Finanzierung von Planungen und Strukturreformen des Strukturfonds auf Vorschlag der Arbeitsgruppe gemäß § 59f Abs. 8 sowie Entscheidung über den Mehrbedarf an Mitteln im Einvernehmen zwischen Bund und Ländern;
-- 11. Erlassung von Richtlinien über die Verwendung der Mittel zur Förderung des Transplantationswesens;
-- 12. Erlassung von Richtlinien für Strukturqualitätskriterien und für fächerspezifische, abgestufte Leistungsspektren im Einvernehmen zwischen Bund und Ländern;
-- 13. Handhabung des Sanktionsmechanismus.
+§ 59a. (1) Die Bundesgesundheitsagentur hat im Rahmen der Planung, Steuerung und Finanzierung des Gesundheitswesens in Österreich folgende Aufgaben unter Berücksichtigung gesamtökonomischer Auswirkungen sowie regionaler und länderspezifischer Erfordernisse wahrzunehmen:
+- 1. Erarbeitung von Qualitätsvorgaben für die Erbringung von Gesundheitsleistungen,
+- 2. Erstellung von Vorgaben für die transparente Darstellung der vollständigen Budgetierung und der Rechnungsabschlüsse der Krankenanstalten bzw. Krankenanstaltenverbände und von Vorgaben für die transparente Darstellung der Voranschläge und Rechnungsabschlüsse der Sozialversicherung für den extramuralen Bereich,
+- 3. Leistungsangebotsplanung als Rahmen für die Erbringung von Gesundheitsleistungen in allen Sektoren des Gesundheitswesens, wobei die Qualitätsvorgaben gemäß Z 1 zu berücksichtigen sind, und Entwicklung geeigneter Formen der Zusammenarbeit von Leistungserbringern,
+- 4. Entwicklung und Weiterentwicklung von leistungsorientierten Vergütungssystemen (ergebnisorientiert, pauschaliert und gedeckelt) unter Berücksichtigung aller Gesundheitsbereiche,
+- 5. Erarbeitung von Richtlinien für eine bundesweite, alle Sektoren des Gesundheitswesens umfassende Dokumentation, sowie Weiterentwicklung eines Dokumentations- und Informationssystems für Analysen im Gesundheitswesen zur Beobachtung von Entwicklungen im österreichischen Gesundheitswesen, wobei insbesondere auch auf die geschlechtsspezifische Differenzierung zu achten ist,
+- 6. Rahmenvorgaben für das Nahtstellenmanagement zwischen den verschiedenen Sektoren des Gesundheitswesens,
+- 7. Mitwirkung im Bereich Gesundheitstelematik und der elektronischen Gesundheitsakte (ELGA),
+- 8. Entwicklung von Projekten zur Gesundheitsförderung,
+- 9. Erarbeitung von Leitlinien für den Kooperationsbereich (Reformpool) gemäß Art. 26 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens,
+- 10. Vorgaben für die Verwendung von zweckgewidmeten Mitteln der Bundesgesundheitsagentur,
+- 11. Erstellung des Voranschlages und des Rechnungsabschlusses und
+- 12. Evaluierung der von der Bundesgesundheitsagentur wahrgenommenen Aufgaben.
+(2) Bei der Erfüllung der Aufgaben hat die Bundesgesundheitsagentur insbesondere darauf zu achten, dass eine qualitativ hochwertige, effektive und effiziente, allen frei zugängliche und gleichwertige Gesundheitsversorgung in Österreich sichergestellt und die Finanzierbarkeit des österreichischen Gesundheitswesens unter Berücksichtigung der finanziellen Rahmenbedingungen und möglicher Kostendämpfungen abgesichert wird.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40015095","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59b","id":"NOR40060895","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59b. Organe des Bundes und Beauftragte der Strukturkommission können in die Krankengeschichten und in die die Betriebsführung der Krankenanstalten betreffenden Unterlagen Einsicht nehmen sowie Erhebungen über die Betriebsorganisation und den Betriebsablauf der Krankenanstalten durchführen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist und sofern es sich um
-- 1. öffentliche Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 oder
-- 2. private Krankenanstalten der in § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführt sind,
-handelt.
+§ 59b. Organe des Bundes und Beauftragte der Bundesgesundheitsagentur können in die Krankengeschichten und in die die Betriebsführung der Krankenanstalten betreffenden Unterlagen Einsicht nehmen sowie Erhebungen über die Betriebsorganisation und den Betriebsablauf der Krankenanstalten durchführen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist und sofern es sich um Fondskrankenanstalten handelt.
 
 ## § 59c
-<!-- {"label":"§ 59c","id":"NOR40015096","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59c","id":"NOR40060896","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59c. Bei maßgeblichen Verstößen gegen festgelegte Pläne (zB Krankenanstaltenplan einschließlich eines Großgeräteplanes) und Vorgaben im Zusammenhang mit der Qualität oder der Dokumentation (zB des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, zuletzt geändert durch BGBl. I Nr. 5/2001) hat der Strukturfonds den entsprechenden Länderanteil an den Mitteln gemäß § 57 Abs. 3 Z 4 zurückzuhalten, bis das Land oder der Landesfonds nachweislich die zur Herstellung des den Vorgaben gemäß dieser Vereinbarung entsprechenden Zustandes erforderlichen Maßnahmen gesetzt hat.
+§ 59c. Bei maßgeblichen Verstößen gegen festgelegte Pläne (z.B. Krankenanstaltenplan einschließlich eines Großgeräteplanes bzw. ÖSG) und Vorgaben im Zusammenhang mit der Qualität oder der Dokumentation (zB des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, zuletzt geändert durch BGBl. I Nr. 144/2003) hat die Bundesgesundheitsagentur den entsprechenden Länderanteil an den Mitteln gemäß § 57 Abs. 3 Z 4 zurückzuhalten, bis der Landesgesundheitsfonds nachweislich die zur Herstellung des den Vorgaben gemäß dieser Vereinbarung entsprechenden Zustandes erforderlichen Maßnahmen gesetzt hat.
 
 ## § 59d
-<!-- {"label":"§ 59d","id":"NOR40015097","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59d","id":"NOR40060897","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59d. (1) Der Strukturfonds hat die Mittel zur Förderung des Transplantationswesens (§ 59 Abs. 6 Z 2) zur Erreichung folgender Ziele einzusetzen:
-- 1. Im Bereich der Organtransplantation ist die Kontinuität im Spenderaufkommen auf hohem Niveau (zirka 30 Organspender pro Millionen Einwohner) sicherzustellen.
-- 2. Im Bereich der Stammzelltransplantation ist dafür zu sorgen, dass die Anzahl der registrierten potenziellen Spender zumindest aufrechterhalten und das Vorgehen sowie die Zusammenarbeit aller daran beteiligten Institutionen für Spender und Patienten so sicher und wirksam wie möglich erfolgen.
-(2) Der Strukturfonds hat die Mittel zur Förderung des Transplantationswesens (§ 59 Abs. 6 Z 2) an die
-- 1. Leistungserbringer für die Organgewinnung einschließlich der Vorbereitung und Transporte sowie
-- 2. die Leistungserbringer im Rahmen des Stammzellspendewesens, insbesondere für die Registerfunktion und für die HLA-A,B-Typisierung der zu registrierenden potenziellen Stammzellspender
+§ 59d. (1) Die Bundesgesundheitsagentur hat die Mittel zur Förderung des Transplantationswesens (§ 59 Abs. 6 Z 2) zur Erreichung folgender Ziele einzusetzen:
+- 1. Im Bereich des Organspendewesens ist die Kontinuität im Spenderinnen- und Spenderaufkommen auf hohem Niveau sicherzustellen. Darüber hinaus ist eine Steigerung der Anzahl der Organspender anzustreben (auf ca. 30 Organspenderinnen/Organspender pro Mio. EW).
+- 2. Im Bereich des Stammzelltransplantationswesens ist dafür zu sorgen, dass Spenderinnen/Spender in ausreichender Zahl registriert sind und zur Verfügung stehen. Das Vorgehen sowie die Zusammenarbeit aller daran beteiligten Institutionen für Spenderinnen/Spender und Patientinnen/Patienten hat so sicher und wirksam wie möglich zu erfolgen. Die Feststellung, ob das nationale Spendervolumen als ausreichend zu betrachten ist, obliegt dem beim ÖBIG eingerichteten Transplantationsbeirat (Bereich Stammzellspende).
+(2) Die Bundesgesundheitsagentur hat die Mittel zur Förderung des Transplantationswesen (§ 59 Abs. 6 Z 2) an die Leistungserbringerinnen/Leistungserbringer
+- 1. für den Bereich des Organspendewesens und
+- 2. den Bereich des Stammzellspendewesens
 gemäß Abs. 3 bis 5 zu verteilen.
 (3) Die Mittel zur Förderung des Transplantationswesens (§ 59 Abs. 6 Z 2) sind zur Erreichung der in Abs. 1 genannten Ziele gemäß der nachfolgenden Bestimmungen zu verwenden:
-- 1. Im Bereich des Organspendewesens sind insbesondere folgende Maßnahmen zu finanzieren:
-  - a) Einrichtung "Regionaler Transplantationsreferenten" mit der zentralen Aufgabe der direkten Kontaktaufnahme mit den Intensiveinheiten, um die Bereitschaft zur Spendermeldung zu erhöhen.
-  - b) Zweckgewidmete pauschalierte Kostenersätze an die spenderbetreuenden Krankenanstalten pro gemeldetem und explantiertem Organspender.
-  - c) Zweckgewidmete Kostenersätze für den Einsatz von Transplantationskoordinatoren in den Transplantationszentren.
-  - d) Finanzierung der Einrichtung mobiler Hirntoddiagnostik-Teams, die bundesweit bedarfsgerecht, flächendeckend - auf Basis einer Rufbereitschaft - vorgehalten werden sollen.
-  - e) Abdeckung der Transportkosten, die im Zusammenhang mit der Organgewinnung anfallen.
-  - f) Mittel für die Abdeckung der Aufwendungen von ÖBIG-Transplant.
-Die Strukturkommission kann auf Vorschlag des beim ÖBIG eingerichteten Transplantationsbeirates beschließen, die Mittel auch für andere als die in lit. a bis f genannten Maßnahmen einzusetzen.
-- 2. Im Bereich des Stammzellspendewesens sind insbesondere folgende Maßnahmen zu finanzieren:
-  - a) Die HLA-A,B-Typisierung und StammzellspenderInnen-Betreuung. Die Zahl der jährlich zu fördernden HLA-A,B-Typisierungen sowie ihre Aufteilung auf die geeigneten Laboratorien sind jeweils im Voraus von der Strukturkommission auf Vorschlag der Kommission gemäß § 8 Bundesministeriengesetz zur Weiterentwicklung des österreichischen Stammzellspende- und Transplantationswesens festzulegen;
-  - b) die Suche von Stammzellspendern (Registerfunktion).
-- 3. Die Abrechnung der Beitragsleistungen hat jeweils bis 30. April des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl gemäß ordentlicher Volkszählung 1991, mit Wirksamkeit ab 1. Jänner 2003 entsprechend der Volkszahl gemäß ordentlicher Volkszählung 2001 an die einzelnen Länder (Landesfonds) zu überweisen.
-(4) In der Strukturkommission werden einvernehmlich zwischen Bund und Ländern Richtlinien über die Verwendung der Mittel zur Förderung des Transplantationswesens erlassen.
-(5) Der jährlich erfolgte Mitteleinsatz ist in einer Jahresabrechnung zu dokumentieren und hinsichtlich der Effizienz zu evaluieren. Für den Fall, dass sich der Mitteleinsatz für Teilbereiche als nicht zielführend erweist, können die Mittel auf Expertenvorschlag (Transplantationsbeirat des ÖBIG bzw. Kommission gemäß § 8 BMG für die Weiterentwicklung des österreichischen Stammzellspende- und Transplantationswesens) für das Folgejahr in der Strukturkommission einvernehmlich zwischen den Vertragsparteien umgewidmet werden.
+- 1. Im Bereich des Organspendewesens sind insbesondere folgende Maßnahmen durchzuführen:
+  - a) Zweckgewidmete, pauschalierte Förderung an die spenderbetreuenden Krankenanstalten bzw. die betreffende Abteilung;
+  - b) Einrichtung und Administration „Regionaler Transplantationsreferenten“ bzw. regionaler Förderprogramme, mit der zentralen Aufgabe der direkten Kontaktaufnahme mit den Intensiveinheiten, um die Bereitschaft zur Spendermeldung zu erhöhen;
+  - c) Zweckgewidmete, pauschalierte Förderung für den Einsatz von Transplantationskoordinatoren in den Transplantationszentren;
+  - d) Förderung der Einrichtung mobiler Hirntoddiagnostik-Teams sowie geeigneter Maßnahmen im Bereich bundesweiter Vorhaltung der Hirntoddiagnostik, die dem jeweiligen Stand der Wissenschaft entspricht;
+  - e) Förderung der Transporte, die im Zusammenhang mit der Organgewinnung anfallen;
+  - f) Mittel für die Abdeckung der Aufwendungen von ÖBIG-Transplant (Bereich Organspende).
+- 2. Im Bereich des Stammzellspendewesens sind insbesondere folgende Maßnahmen durchzuführen:
+  - a) Förderung der HLA-Typisierung. Die Zahl der jährlich zu fördernden HLA-Typisierungen sowie deren Aufteilung auf die geeigneten Leistungserbringer sind jährlich im Voraus auf Expertenvorschlag vom Transplantationsbeirat des ÖBIG- (Bereich Stammzellspende) festzulegen;
+  - b) Förderung der Suche und Betreuung von Stammzellspendern;
+  - c) Mittel für die Abdeckung der Aufwendungen von ÖBIG Transplant (Bereich Stammzellspende).
+- 3. Der Förderungsgeber kann auf Vorschlag des im ÖBIG eingerichteten Transplantationsbeirates (für den jeweiligen Bereich) beschließen, die Mittel auch für andere als die unter
+Z 1 und 2 genannten Maßnahmen einzusetzen.
+- 4. Die Abrechnung der Beitragsleistungen hat jeweils bis zum 30. Juni des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl gemäß ordentlicher Volkszählung 2001 an die einzelnen Landesgesundheitsfonds zu überweisen.
+(4) In der Bundesgesundheitskommission werden Richtlinien über die Verwendung der Mittel zur Förderung des Transplantationswesens erlassen.
+(5) Der jährlich erfolgte Mitteleinsatz ist in einer Jahresabrechnung zu dokumentieren und hinsichtlich der Effizienz zu evaluieren.
 
 ## § 59e
-<!-- {"label":"§ 59e","id":"NOR40015098","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59e","id":"NOR40060898","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59e. Über den Einsatz der für die Finanzierung von Planungen und Strukturreformen gemäß § 59 Abs. 6 Z 2 einzubehaltenden Mittel sowie einen Mehrbedarf entscheidet die Strukturkommission.
+§ 59e. (1) Zur Finanzierung weiterer Projekte und Planungen sowie für wesentliche Vorsorgeprogramme und Behandlungsmaßnahmen mit überregionaler Bedeutung (zB flächendeckendes qualitätsgestütztes und systematisches Mammographie-Screeningprogramm, molekulargenetische Analyse zur Identifikation von Familien mit erblichem Brust- und Eierstockkrebs, Identifikation von angeborenen Stoffwechselerkrankungen bei Säuglingen und Maßnahmen betreffend Epidermolysis bullosa) können von der Bundesgesundheitsagentur höchstens 3,5 Mio. Euro jährlich verwendet werden.
+(2) Die Bundesgesundheitskommission hat im Bedarfsfall Richtlinien über die Verwendung dieser Mittel zu erlassen.
+(3) Die Verwendung der Mittel gemäß Abs. 1 wird in der Bundesgesundheitskommission im Einvernehmen mit den Ländern und dem Hauptverband der österreichischen Sozialversicherungsträger festgelegt.
+(4) Die Abrechnung der Beitragsleistungen hat jeweils bis zum 30. Juni des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl gemäß ordentlicher Volkszählung 2001 an die einzelnen Landesgesundheitsfonds zu überweisen.
 
 ## § 59f
-<!-- {"label":"§ 59f","id":"NOR40015099","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59f","id":"NOR40060899","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59f. (1) Organ des Strukturfonds ist die Strukturkommission. Die Strukturkommission ist beim Bundesministerium für soziale Sicherheit und Generationen einzurichten. Die Führung der Geschäfte der Strukturkommission obliegt dem Bundesministerium für soziale Sicherheit und Generationen.
-(2) Die Strukturkommission besteht aus 27 Mitgliedern, die nach Maßgabe der nachfolgenden Bestimmungen zu bestellen sind:
-- 1. sieben Mitglieder bestellt die Bundesregierung;
-- 2. je ein Mitglied bestellt jede Landeseregierung aus dem Kreis der Mitglieder der jeweiligen Landeskommission;
+§ 59f. Über den Einsatz der für die Finanzierung von Projekten und Planungen gemäß § 59 Abs. 6 Z 2 einzubehaltenden Mittel (max. 3,5 Mio. Euro) entscheidet die Bundesgesundheitsagentur.
+
+## § 59g
+<!-- {"label":"§ 59g","id":"NOR40060900","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+
+§ 59g. (1) Das Organ der Bundesgesundheitsagentur ist die Bundesgesundheitskommission.
+(2) Die Bundesgesundheitskommission besteht aus 27 Mitgliedern, die nach Maßgabe der nachfolgenden Bestimmungen zu bestellen sind:
+- 1. Sieben Mitglieder bestellt die Bundesregierung;
+- 2. je ein Mitglied bestellt jedes Land;
 - 3. sechs Mitglieder bestellt der Hauptverband der österreichischen Sozialversicherungsträger;
 - 4. je ein Mitglied bestellen die Interessensvertretungen der Städte und der Gemeinden;
 - 5. ein Mitglied bestellt die Österreichische Bischofskonferenz gemeinsam mit dem Evangelischen Oberkirchenrat;
-- 6. ein gemeinsames Mitglied bestellen die Patientenanwaltschaften;
+- 6. ein gemeinsames Mitglied bestellen die Patientenvertretungen;
 - 7. ein Mitglied bestellt die Österreichische Ärztekammer;
-- 8. für jedes der so bestellten Mitglieder der Strukturkommission kann ein ständiges, stimmberechtigtes Ersatzmitglied bestellt werden. Darüber hinaus ist im Einzelfall eine Vertretung durch Vollmacht möglich.
-(3) Mitglied der Strukturkommission kann nur sein, wer zum Nationalrat wählbar ist.
-(4) Ist die Bestellung von Mitgliedern der Strukturkommission erforderlich, so hat das Bundesministerium für soziale Sicherheit und Generationen die gemäß Abs. 2 in Betracht kommenden Stellen schriftlich dazu aufzufordern. Machen die zur Bestellung von Mitgliedern der Strukturkommission Berechtigten von diesem Recht keinen Gebrauch und bestellen keine Mitglieder, so bleiben die nichtbestellten Mitglieder bei der Feststellung der Beschlussfähigkeit der Strukturkommission außer Betracht.
-(5) Den Vorsitz in der Strukturkommission hat der für das Gesundheitswesen zuständige Bundesminister oder, sofern diese Agenden durch den Bundesminister einem Staatssekretär zur selbständigen Besorgung übertragen worden sind, dieser zu führen. Ist der zuständige Bundesminister, oder im Falle der Übertragung der mit der selbständigen Besorgung beauftragte Staatssekretär verhindert, den Vorsitz zu führen, kann ihn der für die Geschäftsführung der Strukturkommission zuständige leitende Beamte vertreten.
-(6) Die Strukturkommission hat sich ihre Geschäftsordnung selbst zu geben.
-(7) Die Beschlüsse der Strukturkommission werden mit einfacher Mehrheit der Stimmen gefasst, wobei die von der Bundesregierung bestellten Mitglieder je drei Stimmen haben.
-(8) Im Rahmen der Strukturkommission ist von Bund und Ländern eine Arbeitsgruppe für Strukturveränderungen einzurichten, die sich mit strukturellen Veränderungen im österreichischen Gesundheitswesen und deren Auswirkungen zu befassen hat.
-
-## § 59g
-<!-- {"label":"§ 59g","id":"NOR40015100","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
-
-§ 59g. Der Strukturfonds hat gegenüber jenen Stellen, die zur Bestellung von Mitgliedern der Strukturkommission berechtigt sind, jährlich Bericht über seine Tätigkeit zu erstatten.
+- 8. für jedes der so bestellten Mitglieder der Bundesgesundheitskommission kann ein ständiges, stimmberechtigtes Ersatzmitglied bestellt werden. Darüber hinaus ist im Einzelfall eine Vertretung durch Vollmacht möglich.
+(3) Mitglied der Bundesgesundheitskommission kann nur sein, wer zum Nationalrat wählbar ist.
+(4) Ist die Bestellung von Mitgliedern der Bundesgesundheitskommission erforderlich, so hat das Bundesministerium für Gesundheit und Frauen die gemäß Abs. 2 in Betracht kommenden Stellen schriftlich dazu aufzufordern. Machen die zur Bestellung von Mitgliedern der Bundesgesundheitskommission Berechtigten von diesem Recht keinen Gebrauch und bestellen keine Mitglieder, so bleiben die nichtbestellten Mitglieder bei der Feststellung der Beschlussfähigkeit der Bundesgesundheitskommission außer Betracht.
+(5) Den Vorsitz in der Bundesgesundheitskommission hat der für das Gesundheitswesen zuständige Bundesminister oder die für das Gesundheitswesen zuständige Bundesministerin oder, sofern diese Agenden durch den Bundesminister bzw. die Bundesministerin einem Staatssekretär bzw. einer Staatssekretärin zur selbstständigen Besorgung übertragen sind, dieser bzw. diese zu führen. Ist der zuständige Bundesminister bzw. die zuständige Bundesministerin, oder im Falle der Übertragung der bzw. die mit der selbstständigen Besorgung beauftragte Staatssekretär bzw. Staatssekretärin verhindert den Vorsitz zu führen, so hat der zuständige Bundesminister bzw. die zuständige Bundesministerin einen Vertreter bzw. eine Vertreterin aus dem Kreis der leitenden Bediensteten des Bundesministeriums für Gesundheit und Frauen mit dem Vorsitz in der Bundesgesundheitskommission zu betrauen.
+(6) Die Bundesgesundheitskommission hat sich ihre Geschäftsordnung selbst zu geben.
+(7) Die Geschäfte der Bundesgesundheitsagentur führt das Bundesministerium für Gesundheit und Frauen.
+(8) Die Beschlüsse der Bundesgesundheitskommission werden mit einfacher Mehrheit der Stimmen gefasst, wobei die von der Bundesregierung bestellten Mitglieder je drei Stimmen haben. Für Beschlussfassungen ist – ausgenommen in den Angelegenheiten gemäß § 59a Abs. 1 Z 10, sofern es sich um Mittel für die Finanzierung von Projekten und Planungen gemäß § 59f handelt, und § 59a Abs. 1 Z 11 – ein Einvernehmen mit den Ländern und dem Hauptverband der österreichischen Sozialversicherungsträger erforderlich.
 
 ## § 59h
-<!-- {"label":"§ 59h","id":"NOR40015101","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59h","id":"NOR40060901","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59h. Die Gebarung des Strukturfonds unterliegt der Kontrolle durch den Rechnungshof.
+§ 59h. Die Gebarung der Bundesgesundheitsagentur unterliegt der Kontrolle durch den Rechnungshof.
 
 ## § 59i
-<!-- {"label":"§ 59i","id":"NOR40015102","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 59i","id":"NOR40060902","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 59i. (1) Der Strukturfonds ist von allen Abgaben befreit.
-(2) Die vom Strukturfonds in unmittelbarer Erfüllung seiner Aufgaben ausgestellten Schriften und die von ihm abgeschlossenen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
-(3) Die finanziellen Leistungen des Strukturfonds an die Landesfonds und die Mittel für Transplantationen unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
+§ 59i. (1) Die Bundesgesundheitsagentur ist mit Ausnahme der Gerichts- und Justizverwaltungsgebühren von allen Abgaben befreit.
+(2) Die von der Bundesgesundheitsagentur in unmittelbarer Erfüllung ihrer Aufgaben ausgestellten Schriften und die von ihr abgeschlossenen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
+(3) Die finanziellen Leistungen der Bundesgesundheitsagentur an die Landesgesundheitsfonds und die Mittel gemäß §§ 59d und 59e unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40051468","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
@@ -1047,9 +1048,9 @@ Konsumentenschutz
 § 63a. (Grundsatzbestimmung) Bewilligungen und Genehmigungen, die den Rechtsträgern von Kuranstalten auf Grund der in Ausführung des Bundesgesetzes über natürliche Heilvorkommen und Kurorte erlassenen landesgesetzlichen Regelungen erteilt worden sind, bleiben bestehen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40015103","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 64","id":"NOR40060903","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 64. Die Rechtsträger öffentlicher Krankenanstalten sind hinsichtlich aller im Rahmen dieses Bundesgesetzes vorkommenden Eingaben, Beilagen, schriftlichen Ausfertigungen und Rechtsurkunden von den Stempel- und Rechtsgebühren befreit. Die von den Pfleglingen zu entrichtenden Kostenbeiträge (§ 27a) sind kein Entgelt im Sinne des Umsatzsteuergesetzes 1994. Die Landesfonds sind von allen bundesgesetzlich geregelten Abgaben befreit.
+§ 64. Die Rechtsträger öffentlicher Krankenanstalten sind hinsichtlich aller im Rahmen dieses Bundesgesetzes vorkommenden Eingaben, Beilagen, schriftlichen Ausfertigungen und Rechtsurkunden von den Stempel- und Rechtsgebühren befreit. Die von den Pfleglingen zu entrichtenden Kostenbeiträge (§ 27a) sind kein Entgelt im Sinne des Umsatzsteuergesetzes. Die Landesgesundheitsfonds sind von allen bundesgesetzlich geregelten Abgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 64a
 <!-- {"label":"§ 64a","id":"NOR40010414","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
@@ -1081,16 +1082,16 @@ Konsumentenschutz
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40051471","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 67","id":"NOR40060906","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil und im § 63a dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 (2) Mit der Vollziehung
 - 1. der §§ 43 und 44 ist der Bundesminister für Bildung, Wissenschaft und Kultur,
 - 2. des § 46 ist der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen,
 - 3. der §§ 48 und 50 ist der Bundesminister für Justiz,
-- 4. der § 55 bis 59h ist der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen,
+- 4. der §§ 55 bis 59h ist der Bundesminister für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Finanzen,
 - 5. der §§ 59i und 64 ist der Bundesminister für Finanzen und
-- 6. ist im Übrigen hinsichtlich des zweiten Teiles der Bundesminister für soziale Sicherheit und Generationen
+- 6. ist im übrigen hinsichtlich des zweiten Teiles der Bundesminister für Gesundheit und Frauen
 betraut.
 
 ## Art. 1
