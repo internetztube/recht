@@ -35,10 +35,10 @@ gerichtlichen Verfahrens für dritte Personen oder Stellen einzubringenden Betr�
 ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12026980","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 2","id":"NOR12039851","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 2. (1) Die im § 1 Z 5 genannten Kosten sind, sofern hiefür kein Kostenvorschuß (§ 3) erlegt wurde oder keine andere Regelung getroffen ist, aus Amtsgeldern zu berichtigen; diese und die im § 1 Z 7 genannten Kosten sind dem Bund von der Partei zu ersetzen, die nach den bestehenden Vorschriften hiezu verpflichtet ist. Hiebei ist, wenn über die Kostenersatzpflicht der Parteien schon rechtskräftig entschieden worden ist, von dieser Entscheidung auszugehen. Mangels einer Vorschrift oder Entscheidung sind diese Beträge von denjenigen Beteiligten zu ersetzen, die sie veranlaßt haben oder in deren Interesse die Amtshandlung vorgenommen wurde. Mehrere Personen, die zum Ersatz desselben Betrages verpflichtet sind, haften zur ungeteilten Hand.
-(2) Sind in bürgerlichen Rechtssachen die Kosten einer Amtshandlung, die den Betrag von 3 000 S übersteigen, aus Amtsgeldern zu berichtigen oder berichtigt worden, so hat das erkennende Gericht (der Vorsitzende) mit der Auszahlungsanweisung oder, wenn die Auszahlung nicht vom Richter angeordnet wird, unverzüglich nach dieser Anweisung mit gesondertem Beschluß dem Grunde nach zu bestimmen, welche Partei in welchem Umfang diese Kosten nach Abs. 1 zu ersetzen hat. Gegen diesen Beschluß ist der Rekurs zulässig.
+(2) Sind in bürgerlichen Rechtssachen die Kosten einer Amtshandlung, die den Betrag von 3 900 S übersteigen, aus Amtsgeldern zu berichtigen oder berichtigt worden, so hat das erkennende Gericht (der Vorsitzende) mit der Auszahlungsanweisung oder, wenn die Auszahlung nicht vom Richter angeordnet wird, unverzüglich nach dieser Anweisung mit gesondertem Beschluß dem Grunde nach zu bestimmen, welche Partei in welchem Umfang diese Kosten nach Abs. 1 zu ersetzen hat. Gegen diesen Beschluß ist der Rekurs zulässig.
 (3) In den Fällen des § 70 ZPO ist der Gegner der zur Verfahrenshilfe zugelassenen Partei zum Ersatz der im § 1 Z 5 genannten Kosten, die die Verfahrenshilfe genießende Partei zu entrichten gehabt hätte, nur verpflichtet, soweit ihm die Kosten des Rechtsstreites auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Kosten einzuheben.
 
 ## § 3
@@ -58,10 +58,10 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (2) Der Abs.1 gilt sinngemäß auch für Geldbeträge und bewegliche körperliche Sachen, die in die Verwahrung der gerichtlichen Gefangenenhäuser, Strafvollzugsanstalten oder Anstalten nach §21 Abs.1 oder 2, §22 oder §23 StGB genommen werden. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Eigengeldbeträge und bewegliche körperliche Sachen vom Zurückbehaltungsrecht zur Gänze oder zum Teil auszunehmen, wenn und insoweit dies im Interesse des Strafvollzuges gelegen oder erforderlich ist, um den Verwahrungs- und Untersuchungshäftlingen, den Strafgefangenen oder den Untergebrachten die Möglichkeit zu sichern, von den ihnen in den einschlägigen Vorschriften zugestandenen Begünstigungen Gebrauch zu machen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12038464","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12039852","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 6. (1) Wenn der Zahlungspflichtige die geschuldeten Beträge nicht sogleich erlegt oder diese nicht aus einem Kostenvorschuß berichtigt werden können, wird die Einbringung dieser Beträge von dem hiezu bestimmten Beamten des Gerichtes erster Instanz (Kostenbeamter) veranlaßt (Zahlungsauftrag). Der Zahlungsauftrag hat eine Aufstellung der geschuldeten Beträge und die Aufforderung zu enthalten, den Betrag binnen 14 Tagen bei Zwangsfolge einzuzahlen (Einhebung). Für die Einhebung ist vom Zahlungspflichtigen eine Einhebungsgebühr von 100 S zu entrichten. Der Zahlungsauftrag ist ein Exekutionstitel im Sinne der Exekutionsordnung.
-(2) Die im Gerichtsverfahren erteilte Vollmacht gilt - ausgenommen für die Eintreibung (§ 11) - auch für das Einbringungsverfahren.
+(2) Die im Gerichtsverfahren erteilte Vollmacht gilt - ausgenommen für die Eintreibung (§ 11) und die Zustellung von Zahlungsaufträgen, die der Einbringung von Geldstrafen (§ 1 Z 2) dienen - auch für das Einbringungsverfahren.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR12026985","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
@@ -97,10 +97,10 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (3) Soweit fällige Gerichtsgebühren und Kosten durch eine bücherliche Eintragung gesichert sind, kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Beträge nicht eingewendet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12026989","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+<!-- {"label":"§ 9","id":"NOR12039853","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 9. (1) Die vorgeschriebene Zahlungsfrist kann auf Antrag verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit einer besonderen Härte für den Zahlungspflichtigen verbunden wäre und entweder durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Über den Antrag entscheidet bei Beträgen bis zu 300 000 S der Präsident des Oberlandesgerichtes. Er kann bis zum Betrage von 30 000 S seine Befugnis an den Leiter der Einbringungsstelle übertragen. Bei Beträgen über 300 000 S entscheidet das Bundesministerium für Justiz. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
-(2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlaß im öffentlichen Interesse gelegen ist. Über den Antrag entscheidet bei Beträgen bis zu 300 000 S der Präsident des Oberlandesgerichtes, sonst das Bundesministerium für Justiz.
+§ 9. (1) Die vorgeschriebene Zahlungsfrist kann auf Antrag verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit einer besonderen Härte für den Zahlungspflichtigen verbunden wäre und entweder durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Über den Antrag entscheidet bei Beträgen bis zu 390 000 S der Präsident des Oberlandesgerichtes. Er kann bis zum Betrage von 52 000 S seine Befugnis an den Leiter der Einbringungsstelle übertragen. Bei Beträgen über 390 000 S entscheidet das Bundesministerium für Justiz. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
+(2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlaß im öffentlichen Interesse gelegen ist. Über den Antrag entscheidet bei Beträgen bis zu 390 000 S der Präsident des Oberlandesgerichtes, sonst das Bundesministerium für Justiz.
 (3) § 7 Abs. 2 ist sinngemäß anzuwenden. Über die Aufschiebung der Einbringung entscheidet die Einbringungsstelle.
 (4) Die Entscheidungen nach Abs. 1 und 2 erfolgen im Justizverwaltungsverfahren durch Bescheid; ein Rechtsmittel ist unzulässig. Das Verfahren ist gebührenfrei.
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für Geldstrafen jeder Art und für die für dritte Personen oder Stellen einzubringenden Beträge (§ 1 Z 6).
@@ -111,12 +111,12 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 § 10. Nach fruchtlosem Ablauf der im Zahlungsauftrag bestimmten Leistungsfrist (§ 6) verwandelt sich das Zurückbehaltungsrecht (§ 5) in ein gesetzliches Pfandrecht im Range des Zurückbehaltungsrechtes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12026991","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+<!-- {"label":"§ 11","id":"NOR12039854","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 11. (1) Ist der Zahlungspflichtige säumig, so ist der geschuldete Betrag im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle beim Oberlandesgericht namens des Bundes einzutreiben.
 (2) Soll nicht nur Zwangsvollstreckung auf bewegliche körperliche Sachen (§§ 249 bis 289 EO) geführt werden, so kann die Einbringungsstelle die Finanzprokuratur ersuchen, die Exekution zu führen.
-(3) Würde der geschuldete Betrag außer der Einhebungsgebühr die Wertgrenze von 50 S nicht übersteigen (Kleinbetrag), so hat die Erlassung eines Zahlungsauftrages zu unterbleiben und es ist von der Eintreibung abzusehen; diese Bestimmung ist jedoch auf Geldstrafen und auf solche Kleinbeträge nicht anzuwenden, die deshalb einzubringen sind, weil der Zahlungspflichtige die Schuld nicht zur Gänze berichtigt hat (Restbeträge).
-(4) Lautet ein Zahlungsauftrag, der in das Ausland zuzustellen wäre, auf einen Betrag, der 400 S nicht übersteigt, so ist von der Zustellung des Zahlungsauftrages und der Eintreibung abzusehen.
+(3) Würde der geschuldete Betrag außer der Einhebungsgebühr die Wertgrenze von 100 S nicht übersteigen (Kleinbetrag), so hat die Erlassung eines Zahlungsauftrages zu unterbleiben und es ist von der Eintreibung abzusehen; diese Bestimmung ist jedoch auf Geldstrafen und auf solche Kleinbeträge nicht anzuwenden, die deshalb einzubringen sind, weil der Zahlungspflichtige die Schuld nicht zur Gänze berichtigt hat (Restbeträge).
+(4) Lautet ein Zahlungsauftrag, der in das Ausland zuzustellen wäre, auf einen Betrag, der 650 S nicht übersteigt, so ist von der Zustellung des Zahlungsauftrages und der Eintreibung abzusehen.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR12026992","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
@@ -130,9 +130,10 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (2) Kann eine Geldstrafe nicht eingebracht werden, so ist die für diesen Fall bestimmte oder nach § 220 ZPO. oder § 7 StPO 1975 auszusprechende Freiheitsstrafe in Vollzug zu setzen. Wurde eine Geldstrafe nur zum Teil eingebracht, so ist die für den Fall ihrer Uneinbringlichkeit bestimmte Freiheitsstrafe nur im Verhältnis des noch geschuldeten Restes zu vollziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12026994","since":"1962-11-01"} -->
+<!-- {"label":"§ 13","id":"NOR12039855","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 13. (1) Von der Einbringung der im § 1 angeführten Gebühren und Kosten ist abzusehen, wenn mit Grund angenommen werden darf, daß sie mangels eines Vermögens erfolglos bleiben wird.
+(1a) Das Bundesministerium für Justiz und die Präsidenten der Oberlandesgerichte sind ermächtigt, in Ausübung des Aufsichtsrechts die ihnen unterstellten Einbringungsstellen nach Herstellung des Einvernehmens mit dem Bundesministerium für Finanzen anzuweisen, von der Einbringung bestimmter Gerichtsgebühren und Kosten (§ 1 Z 1, 3, 4, 5 und 7) ganz oder teilweise Abstand zu nehmen, wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe des einzubringenden Betrages steht.
 (2) Die Bestimmung des Abs. 1 findet auf die im § 1 Z. 3 genannten Kosten keine Anwendung. Wann von deren Einbringung abzusehen ist, bestimmt die Strafprozeßordnung.
 
 ## § 14
@@ -202,3 +203,17 @@ Insbesondere verlieren ihre Wirksamkeit:
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
 
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160354","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 2 und 9 GEG, BGBl. Nr. 288/1962)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: ÜR Z 3 bis 7 zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG – soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+(Anm.: Z 9 bis 17 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 18. Der Art. XV Z 3 (§ 9 GEG 1962) ist auf solche Anträge anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes bei der Justizverwaltungsbehörde eingelangt sind.
+(Anm.: Z 19 und 20 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
