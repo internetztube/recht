@@ -714,13 +714,13 @@ bestimmt.
 § 56. Es ist verboten, Alkohol, der unter Abfindung hergestellt wird, bis zu einem Grad einer Reinigung zu unterziehen, daß die kennzeichnenden Eigenschaften des zu seiner Gewinnung verwendeten Rohstoffs nicht mehr in ausreichendem Maße erkennbar sind. Für die Reinigung von verunreinigtem Alkohol gelten die im § 84 geregelten Anzeigepflichten sinngemäß.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12053385","since":"1995-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40032810","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
 
 **Verkehrsbeschränkungen**
 § 57. (1) Der Handel mit Alkohol, der unter Abfindung hergestellt worden ist, ist verboten, ausgenommen der Handel zwischen dem Abfindungsberechtigten und
 - 1. einem Inhaber eines Alkohollagers, zur Aufnahme in das Lager gemäß § 31 Abs. 4,
 - 2. einem Gast- und Schankgewerbetreibenden, in Kleingebinden mit einem deutlich sichtbaren Vermerk, daß der Inhalt unter Abfindung hergestellt worden ist, zur Weiterveräußerung im Gast- und Schankbetrieb,
-- 3. einem Letztverbraucher, in Kleingebinden mit einem deutlich sichtbaren Vermerk, daß der Inhalt unter Abfindung hergestellt worden ist.
+- 3. einem Letztverbraucher durch Ausschank oder in Kleingebinden mit einem deutlich sichtbaren Vermerk, daß der Inhalt unter Abfindung hergestellt worden ist.
 (2) Das Verbringen oder das Verbringen lassen von Alkohol, der unter Abfindung hergestellt worden ist, durch den Abfindungsberechtigten außerhalb des Steuergebiets ist verboten.
 
 ## § 58
