@@ -344,8 +344,9 @@ Vollziehung
 (7) Die von der Privatrundfunkbehörde am 19. Dezember 2000 beschlossene und im "Amtsblatt zur Wiener Zeitung" am 27. Dezember 2000 veröffentlichte Ausschreibung von Sendelizenzen gemäß § 18 Abs. 2 Z 4 des Regionalradiogesetzes, BGBl. Nr. 506/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2000 gilt als Ausschreibung der gemäß Abs. 6 zuständigen Regulierungsbehörde.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40017277","since":"2001-04-01"} -->
+<!-- {"label":"§ 33","id":"NOR40023965","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz, mit dem Regelungen über regionalen und lokalen Hörfunk erlassen werden, BGBl. Nr. 506/1993, in der Fassung BGBl. I Nr. 51/2000 außer Kraft.
 (2) Der Frequenznutzungsplan, BGBl. II Nr. 112/2000, tritt mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
+(3) § 27 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
