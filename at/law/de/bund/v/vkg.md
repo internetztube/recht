@@ -226,7 +226,7 @@ RDG.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12117730","since":"1999-08-18","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40002121","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -235,6 +235,7 @@ RDG.
 (4) § 10 Abs. 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
 (5) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 tritt mit 1. Juli 1998 in Kraft.
 (6) Die §§ 2 bis 8a, § 10 Abs. 2 bis 6, 10 und 11 sowie § 12 Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 treten mit 1. Jänner 2000 in Kraft.
+(7) § 10 Abs. 5 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 tritt mit 1. Jänner 2000 in Kraft.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
