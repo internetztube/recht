@@ -404,7 +404,7 @@ so hat er diese Tatsachen mit den erforderlichen Erläuterungen der FMA unverzü
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40043824","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40043825","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -416,6 +416,7 @@ so hat er diese Tatsachen mit den erforderlichen Erläuterungen der FMA unverzü
   - b) Schuldverschreibungen von Kreditinstituten der Zone A (§ 2 Z 18 und 20 BWG) und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut der Zone A haftet,
 mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind, bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies im Geschäftsplan für zulässig erklärt wurde. Für die gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber höchstens 60 vH des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens gewidmet werden. Über ein als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden.
 - 4. Anteilsscheine von Kapitalanlagefonds sind mit dem Rückgabepreis im Sinne des § 10 Abs. 2 InvFG 1993 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
+- 4a. Anteilscheine von Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie von Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sind mit dem Rückgabepreis im Sinne des § 11 Abs. 1 ImmoInvFG anzusetzen;
 - 5. andere Sachwerte, insbesondere Liegenschaften, sind mit dem Verkehrswert anzusetzen; die Feststellung der Verkehrswerte ist mindestens alle drei Jahre durch geeignete Prüfer vorzunehmen;
 insbesondere Auf- und Abwertungen sind zu begründen;
 - 6. commercial papers und in den Z 1 bis 5 nicht angeführte Vermögenswerte sind mit dem Marktwert zu bewerten; existiert für einen Vermögenswert kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt.
@@ -463,7 +464,7 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 Abweichend von Z 1 kann bei unbeschränkter Nachschusspflicht des Arbeitgebers und globaler Führung der Schwankungsrückstellung für alle Anwartschafts- und Leistungsberechtigten dieses Arbeitgebers auch für Anwartschaftsberechtigte Z 2 angewendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40020991","since":"2001-09-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40043826","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
@@ -524,8 +525,11 @@ wenn deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorges
   - b) Anteile an anderen Kapitalanlagefonds oder Investmentgesellschaften des offenen Typs entsprechend den Bestimmungen des § 20 Abs. 3 Z 9 InvFG 1993 bis zu 5 vH des Fondsvermögens enthalten;
 - 2. Abs. 2 Z 1 lit. a Wertpapiere, die an einem in Abs. 2 Z 1 lit. a angeführten Markt außerhalb der OECD-Mitgliedstaaten zum Handel zugelassen sind oder gehandelt werden, enthalten;
 der Gesamtwert solcher Wertpapiere darf durchgerechnet jedoch nur bis zu 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen und zusammen mit Veranlagungen gemäß Abs. 2 Z 12 die dort genannte Grenze nicht übersteigen.
-(5a) Veranlagungen in Anteilscheinen von Dachfonds im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als deren Subfonds der Richtlinie 85/611/EWG unterliegen. Die Vereinfachungen des Abs. 4 können entweder für den gesamten Dachfonds oder für dessen Subfonds, die der Richtlinie 85/611/EWG unterliegen, angewendet werden; eine Anwendung auf den Dachfonds und dessen Subfonds ist jedenfalls ausgeschlossen.
-(6) Veranlagungen in Aktien oder Geschäftsanteilen (§§ 75 ff. des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt, gelten als Veranlagungen nach Abs. 1 Z 3.
+(5a) Veranlagungen in Anteilscheinen von Dachfonds im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als deren Subfonds der Richtlinie 85/611/EWG unterliegen oder es sich um Anteile an Immobilienfonds gemäß § 1 Abs. 1 ImmoInvFG oder um Anteile an Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, handelt. Die Vereinfachungen des Abs. 4 können entweder für den gesamten Dachfonds oder für dessen Subfonds, die der Richtlinie 85/611/EWG unterliegen, angewendet werden; eine Anwendung auf den Dachfonds und dessen Subfonds ist jedenfalls ausgeschlossen.
+(6) Veranlagungen in
+- 1. Aktien oder Geschäftsanteilen (§§ 75ff des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt und
+- 2. Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 ImmoInvFG sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen,
+gelten als Veranlagungen nach Abs. 1 Z 3.
 (7) Wird bei Veranlagungen gemäß Abs. 1 Z 1 und 2, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
 
 ## § 26
