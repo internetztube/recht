@@ -13,16 +13,16 @@ language_status: "official"
 # Flurverfassungs-Landesgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40009627","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 1","id":"LBG40003781","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **I. Hauptstück**
 **1. Abschnitt**
 **Zusammenlegung land- und forstwirtschaftlicher Grundstücke**
 **Ziele und Aufgaben der Zusammenlegung**
 **§ 1**
-(1) Im Interesse der Schaffung und Erhaltung einer leistungsfähigen und umweltverträglichen Landwirtschaft sind die Besitz-, Benützungs- und Bewirtschaftungsverhältnisse im ländlichen Lebens- und Wirtschaftsraum durch Neueinteilung und Erschließung des land- und forstwirtschaftlichen Grundbesitzes sowie die Ordnung der rechtlichen und wirtschaftlichen Grundlagen der land- und forstwirtschaftlichen Betriebe nach zeitgemäßen volks- und betriebswirtschaftlichen Gesichtspunkten im Wege eines Zusammenlegungsverfahrens nach Maßgabe der folgenden Bestimmungen zu verbessern oder neu zu gestalten.
+(1) Im Interesse der Schaffung und Erhaltung einer leistungsfähigen und umweltverträglichen Landwirtschaft sind die Besitz-, Benützungs- und Bewirtschaftungsverhältnisse im ländlichen Lebens- und Wirtschaftsraum durch Neueinteilung und Erschließung des land- und forstwirtschaftlichen Grundbesitzes sowie die Ordnung der rechtlichen und wirtschaftlichen Grundlagen der land- und forstwirtschaftlichen Betriebe nach zeitgemäßen volks- und betriebswirtschaftlichen und ökologischen Gesichtspunkten im Wege eines Zusammenlegungsverfahrens nach Maßgabe der folgenden Bestimmungen zu verbessern oder neu zu gestalten.
 (2) Zur Erreichung dieser Ziele sind in erster Linie die Nachteile abzuwenden, zu mildern oder zu beheben, die verursacht werden durch:
-- a) Mängel der Agrarstruktur (zB zersplitterter Grundbesitz, ganz oder teilweise eingeschlossene Grundstücke, ungünstige Grundstücksformen, unwirtschaftliche Betriebsgrößen, beengte Orts- und Hoflage, unzulängliche Verkehrserschließung, ungünstige Geländeformen, ungünstige Wasserverhältnisse) oder
+- a) Mängel der Agrarstruktur (zB zersplitterter Grundbesitz, ganz oder teilweise eingeschlossene Grundstücke, ungünstige Grundstücksformen, unwirtschaftliche Betriebsgrößen, beengte Orts- und Hoflage, unzulängliche Verkehrserschließung, ungünstige Geländeformen, ungünstige Wasserverhältnisse, unzureichende naturräumliche Ausstattung) oder
 - b) Maßnahmen im allgemeinen öffentlichen Interesse (zB Errichtung, Änderung oder Auflassung von Eisenbahnen, Straßen und Wegen, Wasserläufen, Wasserversorgungs-, Energieversorgungs- oder Abwasseranlagen, Hochwasser- oder Wildbachschutzbauten sowie Gewässerschutzmaßnahmen).
 (3) Land- oder forstwirtschaftliche Grundstücke im Sinne dieses Gesetzes sind Grundstücke, die im Rahmen eines land- oder forstwirtschaftlichen Betriebes der Erzeugung von Pflanzne, ihrer Bringung oder ihrer Verwertung dienen, einschließlich naturnaher Strukturelemente der Flur (wie zum Beispiel Böschungsflächen, Heckenstreifen, Feldraine). Hiezu zählen auch Grundstücke, die ohne erheblichen Aufwand diesen Zwecken zugeführt werden können, sowie Wohn- und Wirtschaftsgebäude samt Hofräumen.
 
@@ -38,11 +38,11 @@ Diese gliedern sich in Grundstücke,
 - b) die nur für gemeinsame Anlagen oder für Grenzänderungen in Anspruch genommen werden können (§ 20 Abs. 7).
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40009626","since":"1979-09-08","amended_by":"LGBl. Nr. 55/1979"} -->
+<!-- {"label":"§ 3","id":"LBG40003782","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Einleitung des Verfahrens**
 **§ 3**
-(1) Das Verfahren ist von Amts wegen mit Verordnung einzuleiten. Vor Einleitung des Verfahrens sind die zuständige Berghauptmannschaft, das Militärkommando Burgenland und die Landwirtschaftskammer für das Burgenland zu hören.
+(1) Das Verfahren ist von Amts wegen mit Verordnung einzuleiten. Vor Einleitung des Verfahrens sind das Militärkommando Burgenland und die Landwirtschaftskammer für das Burgenland zu hören.
 (2) In der Verordnung ist das Zusammenlegungsgebiet entweder durch Angabe der Begrenzungen oder sämtlicher Grundstücke festzulegen.
 (3) Das Zusammenlegungsgebiet hat aus ganzen Grundstücken zu bestehen.
 (4) Die Eigentümer der im Zusammenlegungsgebiet gelegenen Grundstücke sind über die Rechtslage sowie über die voraussichtliche Dauer und die voraussichtlichen Kosten des Verfahrens spätestens mit Auflage des Besitzstandsausweises (§ 11) aufzuklären.
@@ -64,14 +64,14 @@ Diese gliedern sich in Grundstücke,
 (2) Sind durch das Verfahren bleibende Vorteile für die Parteien entstanden, so haben die Parteien ihrem Vorteil entsprechende Beiträge zu den Kosten der Maßnahmen, die zu diesen Vorteilen geführt haben, zu leisten. Die Kosten sind von der Agrarbehörde vorzuschreiben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40009630","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 6","id":"LBG40003783","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Eigentumsbeschränkungen**
 **§ 6**
 (1) In der Verordnung gemäß § 3 können, soweit hiedurch nicht Bergbauzwecken dienende Grundstücke oder bestehende Gewinnungsberechtigungen berührt werden, für einbezogene Grundstücke nachstehende Eigentumsbeschränkungen verfügt werden:
 - a) Die Benützungsart der Grundstücke darf nur mit Bewilligung der Agrarbehörde geändert werden;
 - b) Landschaftselemente wie Baum- und Strauchbestände, Hohlwege, Feuchtflächen sowie Brunnen, Gräben und dergleichen dürfen nur mit Bewilligung der Agrarbehörde neu errichtet, wiederhergestellt, wesentlich verändert oder entfernt werden.
-Diese Bewilligung ist zu versagen, wenn das Vorhaben den Zusammenlegungserfolg beeinträchtigen könnte; solange sie nicht vorliegt, leidet eine nach anderen landesrechtlichen Vorschriften erteilte Bewilligung (Zustimmung) an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 Z 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, in der Fassung der Bundesgesetze BGBl. Nr. 686/1992 und 471/1995 sowie der Kundmachung BGBl. Nr. 868/1994).
+Diese Bewilligung ist zu versagen, wenn das Vorhaben den Zusammenlegungserfolg beeinträchtigen könnte; solange sie nicht vorliegt, leidet eine nach anderen landesrechtlichen Vorschriften erteilte Bewilligung (Zustimmung) an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 Z 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, idF des Bundesgesetzes BGBl. I Nr. 137/2001).
 (2) Bei landesgesetzlich geregelten Angelegenheiten, die in den eigenen Wirkungsbereich der Gemeinden fallen (Bauwerke, Einfriedungen, Wege und dergleichen), ist vor Erteilung einer Bewilligung die Agrarbehörde zu hören. Für die Versagung der Bewilligung gilt Abs. 1 sinngemäß.
 (3) Sind entgegen den gemäß Abs. 1 verfügten Beschränkungen auf Grundstücken Änderungen vorgenommen oder Anlagen errichtet worden, so haben sie im Verfahren unberücksichtigt zu bleiben. Hindern sie die Zusammenlegung, so ist die Wiederherstellung des früheren Zustandes innerhalb angemessener, von der Agrarbehörde zu bestimmender Frist (§ 59 Abs. 2 des AVG) zu verfügen.
 (4) Die Organe der Agrarbehörde und die von ihr ermächtigten Personen sind berechtigt, insoweit es sich als notwendig erweist, zur Vorbereitung und Durchführung eines Zusammenlegungsverfahrens
@@ -190,7 +190,7 @@ Beschlußfassung und Funktionsdauer;
 (3) Der Besitzstandsausweis kann auch gemeinsam mit dem Bewertungsplan (§ 14) oder dem Zusammenlegungsplan (§ 25) erlassen werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40009635","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 12","id":"LBG40003784","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Bewertung der Grundstücke**
 **§ 12**
@@ -206,16 +206,14 @@ Die Aufstellung der Bonitätsklassen und die Ermittlung der Vergleichswerte hat 
 - a) verbaute Grundstücke und Grundstücke, für deren Verbauung eine baubehördliche Genehmigung vorliegt;
 - b) Grundflächen, die laut Flächenwidmungsplan der Verbauung gewidmet sind oder, falls ein solcher nicht vorliegt, auf Grund ihrer natürlichen Beschaffenheit und ihrer Lage innerhalb oder am Rande des verbauten Gebietes für die Verbauung geeignet erscheinen;
 - c) an Wohn- und Wirtschaftsgebäude anschließende Hausgärten;
-- d) mit Mauerwerk oder Zäunen mit gemauertem Fundament eingefriedete
-Gärten;
-- e) in Weinbaufluren (§ 1 des Weinbaugesetzes 1980, LGBl. Nr. 38 in der jeweils geltenden Fassung) liegende Grundstücke;
+- d) mit Mauerwerk oder Zäunen mit gemauertem Fundament eingefriedete Gärten;
+- e) in Weinbaufluren (§ 4 des Weinbaugesetzes 2001, LGBl. Nr. 61/2002, in der jeweils geltenden Fassung) liegende Grundstücke;
 - f) für die Gewinnung von Steinen, Sand, Schotter oder Torf gewidmete Grundflächen.
 (6) Gesondert zu bewerten sind
 - a) vorübergehende Mehr- oder Minderwerte der Grundstücke, insbesondere ein ungewöhnlich hoher oder durch Vernachlässigung gesunkener Kulturstand und sonstige vorübergehende Nachteile, die eine Partei im Vergleich zu den übrigen wesentlich schwerer treffen;
 - b) Obstbäume, Edelweinstöcke, Beerensträucher, Hopfenstöcke und dergleichen;
 - c) Gehölze, wie Uferbestockungen, Grenzbäume und Grenzgebüsche;
-- d) durch die Zusammenlegung nicht entbehrlich werdende, örtlich
-gebundene Belastungen durch Wege- oder Leitungsrechte sowie Einschränkungen durch Vorschriften des Natur- oder Denkmalschutzes und durch gesetzliche Anbaubeschränkungen;
+- d) durch die Zusammenlegung nicht entbehrlich werdende, örtlich gebundene Belastungen durch Wege- oder Leitungsrechte sowie Einschränkungen durch Vorschriften des Natur- oder Denkmalschutzes und durch gesetzliche Anbaubeschränkungen;
 - e) andere Bestandteile von Grundstücken, insbesondere landwirtschaftliche Vorrichtungen, wie Heustadel, Zäune und dergleichen, die sich ohne wesentliche Wertminderung von diesen nicht trennen lassen.
 (7) Die Bewertung nach Abs. 4 ist nur vorzunehmen, wenn im Zuge der Neuordnung die betreffenden Grundstücke ganz oder zum Teil einem anderen Eigentümer als Grundabfindung zugewiesen werden. Diese Regelung gilt für Grundstücke gem. Abs. 5 lit. e mit der Maßgabe, daß eine Schätzung nach dem Verkehrswert nur vorzunehmen ist, wenn diese Grundstücke im Zuge der Neuordnung ganz oder zum Teil außerhalb von Weinbaufluren zugewiesen werden.
 
@@ -228,7 +226,7 @@ gebundene Belastungen durch Wege- oder Leitungsrechte sowie Einschränkungen dur
 (2) Die Bestände sind in Geld abzulösen. § 22 Abs. 3 gilt sinngemäß. In begründeten Fällen kann die Agrarbehörde an Stelle der Geldablösung eine Schlägerung anordnen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40009660","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 14","id":"LBG40003787","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Bewertungsplan**
 **§ 14**
@@ -237,9 +235,11 @@ gebundene Belastungen durch Wege- oder Leitungsrechte sowie Einschränkungen dur
 - a) einer planlichen Darstellung (Bewertungsmappe);
 - b) einer Zusammenstellung der Bewertungsgrundlagen gemäß § 12 Abs. 3;
 - c) einer nach Eigentümern geordneten Zusammenstellung der der Zusammenlegung unterzogenen Grundstücke unter Anführung der Katastralgemeinden, der Zahlen der Grundbuchseinlagen, der Grundstücksnummern, ihrer Ausmaße sowie der Flächen der einzelnen Bonitätsklassen und der Gesamtvergleichswerte jedes Grundstückes.
-(3) Gegen den Bewertungsplan steht den Parteien sowohl hinsichtlich eigener als auch hinsichtlich fremder Grundstücke die Berufung offen.
+(3) Gegen den Bewertungsplan steht den Parteien sowohl hinsichtlich
+eigener als auch hinsichtlich fremder Grundstücke die Berufung offen.
 (4) Der Bewertungsplan kann auch gemeinsam mit dem Besitzstandsausweis oder dem Zusammenlegungsplan erlassen werden.
 (5) Der Bewertungsplan leidet bis zur Rechtskraft des Zusammenlegungsplanes an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 lit. d AVG), wenn die Bewertung eines Grundstückes oder Grundstücksteiles im Sinne des § 12 unrichtig ist.
+(6) Vor Erlassung des Bewertungsplanes hat die Agrarbehörde die Gemeinde aufzufordern, geplante Änderungen des Flächenwidmungsplanes so rechtzeitig vorzunehmen, dass durch die Umwidmung bewirkte Wertänderungen im Bewertungsplan berücksichtigt werden können.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG12001421","since":"1970-10-22"} -->
@@ -251,13 +251,55 @@ gebundene Belastungen durch Wege- oder Leitungsrechte sowie Einschränkungen dur
 (3) Das Ergebnis der Neubewertung ist in einem den Bewertungsplan abändernden Bescheid (Neubewertungsplan) zusammenzufassen; hiefür gelten die Bestimmungen des § 14 sinngemäß.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40009640","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 16","id":"LBG40003788","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Neuordnung**
 **§ 16**
-(1) Gegenstand der Neuordnung des Zusammenlegungsgebietes ist die Festlegung der gemeinsamen Maßnahmen und Anlagen, der neuen Flureinteilung sowie der dieser entsprechenden Eigentums- und sonstigen Rechtsverhältnisse. Die Agrarbehörde hat hiebei eine Gesamtlösung in rechtlicher und wirtschaftlicher Hinsicht anzustreben und dabei auf eine geordnete Entwicklung des ländlichen Lebens-, Wirtschafts- und Erholungsraumes sowie der Betriebe Bedacht zu nehmen. Sie hat die Bestimmungen des § 1 zu beachten, die Interessen der Parteien und der Allgemeinheit gegenseitig abzuwägen und zeitgemäße betriebswirtschaftliche Erkenntnisse zu berücksichtigen.
+(1) Gegenstand der Neuordnung des Zusammenlegungsgebietes ist die Festlegung der gemeinsamen Maßnahmen und Anlagen, der neuen Flureinteilung sowie der dieser entsprechenden Eigentums- und sonstigen Rechtsverhältnisse. Die Agrarbehörde hat hiebei eine Gesamtlösung in rechtlicher, wirtschaftlicher und ökologischer Hinsicht anzustreben und dabei auf eine geordnete Entwicklung des ländlichen Lebens-, Wirtschafts- und Naturraumes sowie der Betriebe Bedacht zu nehmen. Sie hat die Bestimmungen des § 1 zu beachten, die Interessen der Parteien und der Allgemeinheit gegenseitig abzuwägen und zeitgemäße betriebs- und volkswirtschaftliche sowie ökologische Erkenntnisse zu berücksichtigen.
 (2) Die Agrarbehörde hat, wenn land- oder forstwirtschaftliche Grundflächen nach planungsrechtlichen Vorschriften eine andere Widmung aufweisen, zu trachten, die gemeinsamen Anlagen und Grundabfindungen auf diesen Flächen so zu gestalten, daß sie für eine ihrer Widmung entsprechende Verwendung geeignet sind.
 (3) Wenn es für die Durchführung des Zusammenlegungsverfahrens erforderlich ist, hat die Behörde auch Angelegenheiten, die in anderen Vorschriften der Bodenreform geregelt sind, in das Zusammenlegungsverfahren von Amts wegen einzubeziehen und nach Maßgabe der hiefür bestehenden besonderen materiellrechtlichen Bestimmungen die erforderlichen Maßnahmen in einem besonderen Bescheid oder im Zusammenlegungsplan zu verfügen. Ein Bescheid, womit die Einleitung eines derartigen Verfahrens oder die Einbeziehung in das Zusammenlegungsverfahren verfügt wird, ist nicht erforderlich.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"LBG40003789","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
+
+**Umweltverträglichkeitsprüfung**
+**§ 16a**
+(1) Aufgabe der Umweltverträglichkeitsprüfung (UVP) ist es, unter Beteiligung der Öffentlichkeit auf fachlicher Grundlage die unmittelbaren und mittelbaren Auswirkungen festzustellen, zu beschreiben und zu bewerten, die die Verwirklichung eines Plans der gemeinsamen Maßnahmen und Anlagen
+- 1. auf Menschen, Tiere, Pflanzen und deren Lebensräume,
+- 2. auf Boden, Wasser, Luft und Klima,
+- 3. auf die Landschaft und
+- 4. auf Sach- und Kulturgüter
+hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander mit einzubeziehen sind.
+(2) Eine UVP ist durchzuführen vor der Erlassung des Plans der gemeinsamen Maßnahmen und Anlagen
+- 1. mit einer neuen Entwässerung von Kulturland von mehr als 30 Hektar oder
+- 2. mit einer Veränderung des bisherigen Geländeniveaus im Ausmaß von mehr als einem Meter Höhe, sofern deren Flächensumme 20 Hektar überschreitet, wobei Terrainveränderungen bei Wegbauten nicht einzurechnen sind, oder
+- 3. wenn ein als Nationalpark oder ein durch Verwaltungsakt ausgewiesenes genau abgegrenztes Gebiet im Bereich des Natur- und Landschaftsschutzes oder ein nach der Richtlinie 79/409/EWG des Rates vom 2. April 1979 über die Erhaltung der wild lebenden Vogelarten (Vogelschutzrichtlinie), ABl. Nr. L 103/1 vom 25. April 1979, zuletzt geändert durch die Richtlinie 94/24/EG des Rates vom 8. Juni 1994, ABl. Nr. L 164/9 vom 30. Juni 1994, sowie nach der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wild lebenden Tiere und Pflanzen (Flora-Fauna-Habitat-Richtlinie), ABl. Nr. L 206/7 vom 22. Juli 1992 ausgewiesenes Schutzgebiet berührt wird und eine erhebliche Gefährdung des Schutzzwecks dieses Gebiets zu erwarten ist, oder
+- 4. wenn sich durch die vorgesehenen Maßnahmen und Anlagen die qualitative oder quantitative Ausstattung an naturnahen Strukturelementen im Zusammenlegungsgebiet nachhaltig insgesamt wesentlich verringern würde.
+(3) Das UVP-Verfahren ist im Rahmen des Verfahrens zur Erlassung des Plans der gemeinsamen Maßnahmen und Anlagen durchzuführen. Es besteht in der Erstellung einer Umweltverträglichkeitserklärung, ihrer öffentlichen Auflage und mündet in die Berücksichtigung der Ergebnisse bei der Erlassung des Plans der gemeinsamen Maßnahmen und Anlagen und seiner Ausführung.
+(4) Von der geplanten Erlassung des Plans der gemeinsamen Maßnahmen und Anlagen sind die mitwirkenden Behörden gemäß Abs. 5, die Burgenländische Umweltanwaltschaft und die Standortgemeinde unter Anschluss von Unterlagen, die eine Beurteilung der Auswirkungen gemäß Abs. 1 Z 1 bis 4 ermöglichen, zu informieren. Die Burgenländische Umweltanwaltschaft kann innerhalb von sechs Wochen ab Zustellung die Feststellung beantragen, ob für das Vorhaben eine UVP durchzuführen ist. Die Agrarbehörde hat über diesen Antrag innerhalb von drei Monaten mit Bescheid zu entscheiden. Die Burgenländische Umweltanwaltschaft hat Parteistellung mit den Rechten nach § 16b Abs. 8. Der wesentliche Inhalt dieser Entscheidung sowie die wesentlichen Entscheidungsgründe sind von der Agrarbehörde in geeigneter Form kundzumachen oder zur öffentlichen Einsichtnahme aufzulegen; dies gilt nicht, wenn für das Vorhaben jedenfalls eine UVP durchzuführen ist.
+(5) Mitwirkende Behörden sind jene Behörden, bei denen nach § 88 Abs. 4 lit. d die Zuständigkeit der Agrarbehörde ausgeschlossen ist.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"LBG40003790","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
+
+**Verfahren bei der Umweltverträglichkeitsprüfung**
+**§ 16b**
+(1) Die Agrarbehörde hat die Erstellung einer Umweltverträglichkeitserklärung zu veranlassen. Diese hat folgende Angaben zu enthalten:
+- 1. die Beschreibung des Vorhabens nach Standort, Art und Umfang, insbesondere:
+  - a) die Abgrenzung und Beschreibung des Projektgebietes (Lageplan, einbezogene Fläche, Anzahl der Parteien, Charakterisierung des betroffenen Raumes);
+  - b) die Beschreibung der geplanten gemeinsamen Maßnahmen und Anlagen und allfälliger Alternativmöglichkeiten;
+- 2. die Beschreibung der vom Vorhaben voraussichtlich berührten Umwelt (§ 16a Abs. 1);
+- 3. die notwendigen Angaben zur Feststellung und Beurteilung der möglichen erheblichen Auswirkungen auf die Umwelt, einschließlich der Wechselwirkungen zwischen den einzelnen Auswirkungen sowie Angaben über die zur Abschätzung der Umweltauswirkungen angewandten Methoden;
+- 4. die Beschreibung der Maßnahmen, mit denen wesentliche nachteilige Auswirkungen des Vorhabens auf die Umwelt vermieden, verringert oder soweit wie möglich ausgeglichen werden sollen;
+- 5. eine klare und übersichtliche Zusammenfassung der Informationen gemäß Z 1 bis 4;
+- 6. die Darstellung und Begründung allfälliger Schwierigkeiten (insbesondere technische Lücken oder fehlende Daten) bei der Zusammenstellung der geforderten Angaben.
+(2) Die Agrarbehörde hat unverzüglich den allenfalls mitwirkenden Behörden den Entwurf des Plans der gemeinsamen Maßnahmen und Anlagen, alle weiteren sie betreffenden Unterlagen und die Umweltverträglichkeitserklärung zur Stellungnahme zu übermitteln. Diese Behörden haben an der Beurteilung der Umweltauswirkungen im erforderlichen Ausmaß mitzuwirken.
+(3) Der Burgenländischen Umweltanwaltschaft und der Standortgemeinde sind unverzüglich nach Fertigstellung je eine Ausfertigung der Umweltverträglichkeitserklärung zu übermitteln. Diese können innerhalb von vier Wochen Stellung nehmen.
+(4) Die Agrarbehörde hat der Standortgemeinde, in deren Wirkungsbereich das Vorhaben zur Ausführung kommen soll, je eine Ausfertigung der Umweltverträglichkeitserklärung und des Entwurfs des Plans der gemeinsamen Maßnahmen und Anlagen zu übermitteln. Diese Unterlagen sind bei der Standortgemeinde mindestens sechs Wochen zur allgemeinen Einsicht aufzulegen. Jedermann kann sich davon an Ort und Stelle Abschriften anfertigen, auf eigene Kosten Kopien anfertigen oder anfertigen lassen und innerhalb der Auflagefrist zum Vorhaben und zur Umweltverträglichkeitserklärung eine schriftliche Stellungnahme an die Agrarbehörde abgeben. Die Agrarbehörde hat das Vorhaben durch Anschlag in der Standortgemeinde, im Landesamtsblatt für das Burgenland oder auf andere geeignete Weise kundzumachen.
+(5) Vor Abschluss der UVP darf der Plan der gemeinsamen Maßnahmen und Anlagen nicht erlassen werden. Der Plan hat auf die Sicherung und Entwicklung eines unter Bedachtnahme auf die Bewirtschaftungsverhältnisse möglichst ausgeglichenen und nachhaltigen Naturhaushalts Rücksicht zu nehmen. Maßnahmen, die erhebliche Belastungen der Umwelt durch nachhaltige Einwirkungen verursachen, jedenfalls solche, die geeignet sind, den Boden, den Pflanzenbestand oder den Tierbestand bleibend zu schädigen, sind zu vermeiden.
+(6) Bei der Entscheidung sind die Ergebnisse der UVP (Umweltverträglichkeitserklärung, Stellungnahmen) zu berücksichtigen.
+(7) Der Plan der gemeinsamen Maßnahmen und Anlagen ist zu begründen und in der Standortgemeinde mindestens zwei Wochen zur allgemeinen Einsicht aufzulegen.
+(8) Parteistellung haben neben den im § 91 Abs. 1 lit. a genannten Parteien die Burgenländische Umweltanwaltschaft und die Standortgemeinde. Die Burgenländische Umweltanwaltschaft ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt und der Vermeidung schädlicher Einwirkungen auf die Umwelt dienen, als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof und den Verfassungsgerichtshof zu erheben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40009641","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
@@ -342,11 +384,12 @@ Im Zusammenlegungsgebiet sind die bodenverbessernden, gelände- oder landschafts
 (4) Die Parteianträge nach Abs. 1 sind binnen zwei Monaten nach dem angeordneten Zeitpunkt der Übernahme der Grundabfindungen bei der Agrarbehörde zu stellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40009650","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 23","id":"LBG40003785","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Errechnung der Abfindungen; Nachbewertung**
 **§ 23**
-(1) Der Errechnung der Abfindungen sind die Ergebnisse der Bewertung gemäß §§ 12 bis 14 zugrunde zu legen. Bodenwertänderungen, die durch gemeinsame Anlagen und Maßnahmen oder durch Änderungen der Weinbaufluren im Zuge eines Zusammenlegungsverfahrens (§ 1 des Weinbaugesetzes 1980, LGBl. Nr. 38 in der jeweils geltenden Fassung) bewirkt werden, sind durch eine Nachbewertung, die in sinngemäßer Anwendung des § 12 zu erfolgen hat, festzustellen. Soweit sie vor der Übernahme der Grundabfindungen eintreten, sind sie dem Wert der Abfindungen einzurechnen, ansonsten gesondert in Geld auszugleichen. Geldausgleiche bei Bodenwertsteigerungen fließen der Zusammenlegungsgemeinschaft zu, für Geldausgleiche bei Bodenwertminderungen hat die Zusammenlegungsgemeinschaft aufzukommen.
+(1) Der Errechnung der Abfindungen sind die Ergebnisse der Bewertung gemäß §§ 12 bis 14 zugrunde zu legen. Bodenwertänderungen, die durch gemeinsame Anlagen und Maßnahmen oder durch Änderungen der Weinbaufluren im Zuge eines Zusammenlegungsverfahrens (§ 4 des Weinbaugesetzes 2001, LGBl. Nr. 61/2002, in der jeweils geltenden Fassung) bewirkt werden, sind durch eine Nachbewertung, die in sinngemäßer Anwendung des § 12 zu erfolgen hat, festzustellen. Soweit sie vor der Übernahme der Grundabfindungen eintreten, sind sie dem Wert der Abfindungen einzurechnen, ansonsten gesondert in Geld auszugleichen. Geldausgleiche bei Bodenwertsteigerungen fließen der Zusammenlegungsgemeinschaft zu, für Geldausgleiche bei Bodenwertminderungen hat die Zusammenlegungsgemeinschaft aufzukommen.
+(2) Eine unvermeidbare, besonders ungünstige Form eines Abfindungsgrundstückes ist durch einen Wertabschlag zu berücksichtigen, sofern der Eigentümer im alten Besitzstande keine derart ungünstige Grundstücksform hatte.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12001424","since":"1970-10-22"} -->
@@ -370,7 +413,7 @@ Die auf dem Ertragswert beruhenden Vergleichswerte der Geldausgleichungen sind d
 (3) Ein rechtskräftiger Besitzstandsausweis (§ 11), Bewertungsplan (§ 14) oder Plan der gemeinsamen Anlagen (§ 17) sind dem Zusammenlegungsplan als Behelfe anzuschließen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40009652","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 26","id":"LBG40003791","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Vorläufige Übernahme**
 **§ 26**
@@ -383,6 +426,8 @@ Die auf dem Ertragswert beruhenden Vergleichswerte der Geldausgleichungen sind d
 (2) Mit der Anordnung der vorläufigen Übernahme der Grundabfindungen geht das Eigentum an den Grundabfindungen auf den Übernehmer unter der auflösenden Bedingung über, daß es mit der Rechtskraft des Zusammenlegungsplanes erlischt, der die Grundabfindung einer anderen Partei zuweist. Im Falle des Eintretens der auflösenden Bedingung hat der weichende Eigentümer gegenüber dem Übernehmer unbeschadet der Bestimmung des § 27a Abs. 2 die Rechtsstellung eines redlichen Besitzers.
 (3) Die Agrarbehörde kann auch die Durchführung vorläufiger Geldabfindungen und Geldausgleiche anordnen.
 (4) Den Übergang in die neue Flureinteilung hat die Agrarbehörde durch Übergangsbestimmungen im Sinne des § 102 zu regeln.
+(5) Ändert die Gemeinde den Flächenwidmungsplan innerhalb von zehn Jahren nach Anordnung der vorläufigen Übernahme (§ 26) - wenn keine vorläufige Übernahme angeordnet wird, innerhalb von zehn Jahren nach Erlassung des Zusammenlegungsplanes (§ 25) - so hat sie den vor der Übernahme der Grundabfindungen gewesenen Eigentümern (Alteigentümern) jener Grundflächen, deren Wert durch die Umwidmung geändert wurde, und deren Erben den Wertunterschied zwischen bisheriger und neuer Widmung (Wertausgleich) in dem Ausmaß zu ersetzen, als die Alteigentümer nicht auf der umgewidmeten Fläche abgefunden wurden.
+(6) Die Alteigentümer bzw. deren Erben haben den Antrag auf Wertausgleich gemäß Abs. 5 bei der Agrarbehörde innerhalb von drei Jahren nach Inkrafttreten der Umwidmung zu stellen. Die Agrarbehörde hat der Gemeinde die Höhe des Wertausgleiches vorzuschreiben.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG12001426","since":"1970-10-22"} -->
@@ -461,11 +506,11 @@ Die auf dem Ertragswert beruhenden Vergleichswerte der Geldausgleichungen sind d
 Auf die Weingartenzusammenlegung finden die Bestimmungen des 1. Abschnittes nach Maßgabe der folgenden Sondervorschriften sinngemäß Anwendung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40009656","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 33","id":"LBG40003786","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Zusammenlegungsgebiet**
 **§ 33**
-Das Zusammenlegungsgebiet hat sich unter Bedachtnahme auf die Bestimmungen des § 2 auf eine oder mehrere Weinbaufluren (§ 1 des Weinbaugesetzes 1980, LGBl. Nr. 38 in der jeweils geltenden Fassung) oder Teile hievon zu erstrecken.
+(1) Das Zusammenlegungsgebiet hat sich unter Bedachtnahme auf die Bestimmungen des § 2 auf eine oder mehrere Weinbaufluren (§ 4 des Weinbaugesetzes 2001, LGBl. Nr. 61/2001, in der jeweils geltenden Fassung) oder Teile hievon zu erstrecken.
 (2) Zur Erzielung einer zweckmäßigen Flureinteilung und zur Herstellung gemeinsamer Anlagen können auch außerhalb von Weinbaufluren liegende Grundstücke im unbedingt notwendigen Ausmaß einbezogen werden.
 
 ## § 34
@@ -590,7 +635,7 @@ Im Flurbereinigungsverfahren sind die Bestimmungen für die Zusammenlegung mit n
 (3) Dagegen gehören zu diesen Grundstücken nicht die zum Stammvermögen der Gemeinde (des Gemeindeteiles) gehörigen Grundstücke, die nicht unmittelbar von den Gemeindemitgliedern benutzt, sondern durch Verpachtung oder auf andere Art zugunsten des Gemeindevermögens verwertet werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG12001445","since":"1970-10-22"} -->
+<!-- {"label":"§ 47","id":"LBG40003792","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Agrargemeinschaften**
 **§ 47**
@@ -599,6 +644,7 @@ Im Flurbereinigungsverfahren sind die Bestimmungen für die Zusammenlegung mit n
 (3) Agrargemeinschaften sind Körperschaften öffentlichen Rechtes.
 (4) Das Eigentum an den agrargemeinschaftlichen Grundstücken steht, sofern es sich nicht um Gemeindeeigentum (§ 46 Abs. 2 lit. c) handelt, der Agrargemeinschaft zu.
 (5) Agrargemeinschaften können auch mit Verordnung der Agrarbehörde gebildet werden, wenn die gemeinschaftliche Nutzung der Grundstücke im allgemeinen volkswirtschaftlichen Interesse oder im besonderen Interesse der Landeskultur liegt.
+(6) Agrargemeinschaften können mit Verordnung der Agrarbehörde aufgelöst werden, wenn die gemeinschaftliche Nutzung der agrargemeinschaftlichen Grundstücke nicht mehr sinnvoll ist. Vor der Auflösung sind die agrargemeinschaftlichen Grundstücke zu veräußern. Als Veräußerung zählt auch die Einzelteilung gemäß § 60 lit. a.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG12001446","since":"1970-10-22"} -->
@@ -708,17 +754,16 @@ Beschlüsse über
 Agrargemeinschaftliche Liegenschaften sind auf Ersuchen der Agrarbehörde in den öffentlichen Büchern als solche zu bezeichnen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG12001451","since":"1970-10-22"} -->
+<!-- {"label":"§ 55","id":"LBG40003793","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
-**Veräußerung und Belastung von agrargemeinschaftlichen Grundstücken**
 **§ 55**
-(1) Die Genehmigung zur Veräußerung und Belastung von agrargemeinschaftlichen Grundstücken darf nur erteilt werden, wenn
+(1) Agrargemeinschaftliche Grundstücke dürfen, sofern es sich nicht um eine Veräußerung von Grundflächen bis zu einem Ausmaß von 1.000 m2 oder um einen Tausch von Grundstücken handelt, nur mit Genehmigung der Agrarbehörde veräußert oder belastet werden.
+(2) Die Genehmigung zur Veräußerung und Belastung von agrargemeinschaftlichen Grundstücken darf nur erteilt werden, wenn
 - a) eine Gefährdung des Wirtschaftsbetriebes der Agrargemeinschaft oder der Stammsitzliegenschaften nicht eintritt und
 - b) Interessen der Landeskultur nicht verletzt werden.
-(2) Rechte, die dritte Personen vor Beginn der Wirksamkeit des Gesetzes vom 27. Oktober 1932, LGBl. Nr. 1/1933, an einem Anteilsrecht einzelner Mitglieder erworben haben, bleiben unberührt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40003798","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 56","id":"LBG40009664","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Beschränkung der Verfügung über Anteilsrechte**
 **§ 56**
@@ -727,29 +772,31 @@ Agrargemeinschaftliche Liegenschaften sind auf Ersuchen der Agrarbehörde in den
 - b) durch gleichzeitige ungeteilte Übertragung einer Stammsitzliegenschaft oder
 - c) durch Übertragung von bisher nicht an eine Liegenschaft gebundenen Anteilen (walzenden Anteilen)
 ist nur mit Genehmigung der Agrarbehörde zulässig.
-(2) Die Übertragung von Anteilsrechten ist unbeschadet der Bestimmung des Abs. 3 nur zu genehmigen, wenn
-- a) das Anteilsrecht von einem Mitglied der Agrargemeinschaft erworben wird und die Agrargemeinschaft vom Vorkaufsrecht gemäß § 57 Abs. 1 nicht Gebrauch macht,
-- b) die Agrargemeinschaft als Eigentümerin des agrargemeinschaftlichen Grundbesitzes das Anteilsrecht erwirbt oder,
-- c) falls es von einem Nichtmitglied erworben werden soll, die Agrargemeinschaft zustimmt. Die Zustimmung ist nicht erforderlich, wenn die Übertragung an Personen erfolgen soll, die zur gesetzlichen Erbfolge nach dem Verfügenden berufen wären.
-(3) Die Übertragung ist zu untersagen, wenn sie mit der Gefahr einer den wirtschaftlichen Zwecken der Agrargemeinschaft abträglichen Zersplitterung oder Anhäufung der Anteilsrechte verbunden ist oder wenn begründete Umstände dafür sprechen, daß der Erwerb aus anderen Gründne angestrebt wird.
-(4) Anteilsrechte, die bisher nicht an eine Liegenschaft gebunden waren, sind anläßlich der Übertragung an das Eigentum des Übernehmers zu binden. Die Bindung ist grundbücherlich einzutragen.
+(2) Die Übertragung von Anteilsrechten ist zu genehmigen, wenn der Erwerb des Anteilsrechts erfolgt:
+- a) durch ein Mitglied der Agrargemeinschaft und die Agrargemeinschaft von ihrem Vorkaufsrecht gemäß § 57 nicht Gebrauch macht,
+- b) durch einen Eigentümer land- und forstwirtschaftlicher Grundstücke in der Sitzgemeinde der Agrargemeinschaft oder in der Gemeinde, in der im Eigentum der Agrargemeinschaft befindliche Grundstücke liegen, der auch seinen
+Hauptwohnsitz entweder in der Sitzgemeinde oder in der Gemeinde, in der im Eigentum der Agrargemeinschaft befindliche Grundstücke liegen, begründet hat und die Agrargemeinschaft von ihrem Vorkaufsrecht gemäß § 57 nicht Gebrauch macht,
+- c) durch die Agrargemeinschaft als Eigentümerin des agrargemeinschaftlichen Grundbesitzes,
+- d) durch eine andere als in lit. a und lit. b genannte Person mit Zustimmung der Agrargemeinschaft. Die Zustimmung ist nicht erforderlich, wenn die Übertragung an Personen erfolgen soll, die zur gesetzlichen Erbfolge nach dem Verfügenden berufen wären.
+(3) Anteilsrechte, die bisher nicht an eine Liegenschaft gebunden waren, sind anläßlich der Übertragung an das Eigentum des Übernehmers zu binden. Die Bindung ist grundbücherlich einzutragen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40009665","since":"1979-09-08","amended_by":"LGBl. Nr. 55/1979"} -->
+<!-- {"label":"§ 57","id":"LBG40003799","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Anzeigepflicht bei Übertragung eines Anteilsrechtes**
 **§ 57**
-(1) Die beabsichtigte Übertragung eines Anteilsrechtes an ein Mitglied der Agrargemeinschaft gemäß § 56 Abs. 2 lit. a ist der Agrargemeinschaft schriftlich anzuzeigen. Erklärt die Agrargemeinschaft nicht innerhalb von 6 Wochen vom Tage der Anzeige der beabsichtigten Übertragung an gerechnet, das Anteilsrecht selbst erwerben zu wollen, kann die Übertragung durchgeführt werden. Die Anzeigepflicht besteht jedoch nicht, wenn die Übertragung an Personen erfolgen soll, die zur gesetzlichen Erbfolge nach dem Verfügenden berufen wären.
-(2) Wird keine Einigung über den Übernahmspreis erzielt, entscheidet die Agrarbehörde unter Zugrundelegung der ortsüblichen Preise.
+(1) Eine beabsichtigte Übertragung auf Grund § 56 Abs. 2 lit. a und lit. b ist der Agrargemeinschaft schriftlich anzuzeigen. Erklärt die Agrargemeinschaft nicht innerhalb von 6 Wochen vom Tage der Anzeige der beabsichtigten Übertragung an gerechnet, das Anteilsrecht selbst erwerben zu wollen, kann die Übertragung durchgeführt werden. Die Anzeigepflicht besteht jedoch nicht, wenn die Übertragung an Personen erfolgen soll, die zur gesetzlichen Erbfolge nach dem Verfügenden berufen wären.
+(2) Die Genehmigung zur Übertragung des Anteilsrechtes kann mit der Begründung des Erwerbs durch die Agrargemeinschaft nur dann versagt werden, wenn der von der Agrargemeinschaft angebotene Übernahmepreis mindestens so hoch wie das Gebot des Dritten ist.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40009667","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 58","id":"LBG40003794","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
-**Teilung einer Stammsitzliegenschaft**
+**Teilung und Übertragung einer Stammsitzliegenschaft**
 **§ 58**
 (1) Wird eine Stammsitzliegenschaft geteilt und wird in der Teilungsurkunde eine Bestimmung über das mit ihr verbundene Anteilsrecht nicht getroffen, so verbleibt das Anteilsrecht bei der Stammsitzliegenschaft. In diesem Falle ist eine Genehmigung der Agrarbehörde nicht erforderlich.
 (2) Wird eine Stammsitzliegenschaft geteilt und wird in der Teilungsurkunde eine Absonderung des mit ihr verbundenen Anteilsrechtes vorgesehen, so bedarf diese Absonderung zu ihrer Gültigkeit einer Genehmigung der Agrarbehörde. § 56 ist sinngemäß anzuwenden.
 (3) Ohne die nach Abs. 2 erforderliche Genehmigung darf die Teilung der Stammsitzliegenschaft im Grundbuch nicht bewilligt werden.
+(4) Wird eine Stammsitzliegenschaft ohne das Anteilsrecht übertragen, so hat das Grundbuchsgericht die Agrarbehörde vom Walzendwerden des Anteilsrechtes zu verständigen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG12001453","since":"1970-10-22"} -->
@@ -1169,12 +1216,12 @@ Die Vorschriften der §§ 95, 97 und 98 gelten auch für das Gericht zweiter Ins
 (2) Im übrigen wird die Rechtsausübung während des Verfahrens nicht behindert. Exekutionsführungen sind auch während des Verfahrens zulässig.
 
 ## § 103
-<!-- {"label":"§ 103","id":"LBG40009671","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 103","id":"LBG40003795","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Kosten**
 **§ 103**
 (1) Die Parteien haben zu tragen:
-- a) die im § 8 Abs. 1 des Agrarverfahrensgesetzes, BGBl. Nr. 173/1950, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 901/1993, angeführten Kosten für die Tätigkeit der Behörde;
+- a) die im § 8 Abs. 1 des Agrarverfahrensgesetzes, BGBl. Nr. 173/1950, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 26/2000, angeführten Kosten für die Tätigkeit der Behörde;
 - b) die Kosten der Vermarkung und der gemeinsamen Anlagen und Maßnahmen sowie die Kosten, die sich aus der Mitwirkung der Schätzmänner ergeben, mit Ausnahme der Kosten für die Mitwirkung der Organe der Agrarbehörde;
 - c) die Kosten, die sich für die Zusammenlegungs-, Flurbereinigungs- und Agrargemeinschaften aus der Leistung von Geldabfindungen, Geldentschädigungen und Geldausgleichungen ergeben, einschließlich des Selbstverwaltungsaufwandes;
 - d) die Kosten, die den Parteien dadurch erwachsen, daß sie selbst Sachverständige beauftragen und Messungen, Berechnungen, Pläne und dergleichen erstellen lassen.
@@ -1193,17 +1240,17 @@ Solange die Gesamtkosten des Verfahrens nicht feststehen, sind Vorschüsse zulä
 (5) Bei Zusammenlegungen und Flurbereinigungen haftet die Beitrags- und Vorschußpflicht als Grundlast auf den dem Verfahren unterzogenen Grundstücken.
 
 ## § 105
-<!-- {"label":"§ 105","id":"LBG40009674","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 105","id":"LBG40003796","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Kosteneinbringung**
 **§ 105**
 (1) Die Zusammenlegungs-, Flurbereinigungs- und Agrargemeinschaften haben rückständige Kostenbeiträge durch Zahlungsaufforderung einzumahnen.
 (2) Über die Zahlungspflicht hat im Streitfalle die Agrarbehörde zu entscheiden. Die Entscheidung kann von der Partei bei der Agrarbehörde binnen zwei Wochen nach Zustellung der Zahlungsaufforderung beantragt werden.
 (3) Für rückständige Kostenbeiträge können gesetzliche Verzugszinsen von dem auf Grund der Zahlungsaufforderung sich ergebenden Zahlungstermin beantragt werden.
-(4) Für die Einbringung rückständiger Geldleistungen gilt das Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 472/1995. Zur Eintreibung solcher Geldleistungen wird den Zusammenlegungs-, Flurbereinigungs- und Agrargemeinschaften als den Anspruchsberechtigten die Einbringung im Verwaltungswege (politische Exekution) gewährt.
+(4) Für die Einbringung rückständiger Geldleistungen gilt das Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2001. Zur Eintreibung solcher Geldleistungen wird den Zusammenlegungs-, Flurbereinigungs- und Agrargemeinschaften als den Anspruchsberechtigten die Einbringung im Verwaltungswege (politische Exekution) gewährt.
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40002052","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 106","id":"LBG40003797","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
 
 **Übertretungen und Strafen**
 **§ 106**
@@ -1213,7 +1260,7 @@ Solange die Gesamtkosten des Verfahrens nicht feststehen, sind Vorschüsse zulä
 - c) die Organe der Agrarbehörde oder die von der Agrarbehörde ermächtigten Personen bei der Ausübung ihrer nach diesem Gesetz zuständigen Befugnisse abhält oder behindert,
 begeht eine Verwaltungsübertretung und wird unbeschadet einer allfälligen strafgerichtlichen Ahndung mit einer Geldstrafe bis zu 2.200 Euro oder Arrest bis zu sechs Wochen bestraft.
 (2) Wer die Vollversammlungen, Vorstands- oder Ausschußsitzungen von Agrargemeinschaften, Zusammenlegungs-, Erhaltungs- oder Flurbereinigungsgemeinschaften durch ungebührliches Verhalten stört, weiters, wer seinen Pflichten als Mitglied oder Organ einer Agrargemeinschaft trotz Aufforderung der Agrarbehörde nicht nachkommt, begeht eine Verwaltungsübertretung und wird mit einer Geldstrafe bis zu 73 Euro oder Arrest bis zu zwei Wochen bestraft.
-(3) Im Straferkenntnis ist auch über die aus der Verwaltungsübertretung abgeleiteten privatrechtlichen Ansprüche zu entscheiden (§ 57 des Verwaltungsstrafgesetzes 1991 - VStG, BGBl. Nr. 52, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 620/1995).
+(3) Im Straferkenntnis ist auch über die aus der Verwaltungsübertretung abgeleiteten privatrechtlichen Ansprüche zu entscheiden (§ 57 des Verwaltungsstrafgesetzes 1991 - VStG, BGBl. Nr. 52, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2001).
 
 ## § 107
 <!-- {"label":"§ 107","id":"LBG12001496","since":"1970-10-22"} -->
