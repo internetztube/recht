@@ -187,7 +187,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40010299","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40019887","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
@@ -277,20 +277,20 @@ Mitverwendung an einer Schule im Ausland
 (6) Erhält der Lehrer für oder im Zusammenhang mit seiner Verwendung nach Abs. 1 Zuwendungen von dritter Seite, hat er diese dem Bund abzuführen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12108340","since":"1994-09-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 12","id":"NOR40014029","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Einrechnung von Tätigkeiten in ganztägigen Schulformen in die Lehrverpflichtung**
-§12. (1) Die Tätigkeit der Lehrer und Erzieher im Betreuungsteil ganztägiger Schulformen ist gemäß den Abs.2 bis 4 abzugelten. §60a des Gehaltsgesetzes1956 und §10 sind nicht anzuwenden.
+§ 12. (1) Die Tätigkeit der Lehrer und Erzieher im Betreuungsteil ganztägiger Schulformen ist gemäß den Abs. 2 bis 4 abzugelten. § 60a des Gehaltsgesetzes 1956 und § 10 sind nicht anzuwenden.
 (2) Eine Wochenstunde der gegenstandsbezogenen Lernzeit gilt als eine Wochenstunde der Lehrverpflichtungsgruppe des entsprechenden Gegenstandes.
 (3) Die Betreuung der individuellen Lernzeit und der Freizeit ist je Betreuungsstunde in der Woche mit einer halben Wochenstunde der Lehrverpflichtungsgruppe III auf die Lehrverpflichtung anzurechnen.
 (4) Wird die Leitung des Betreuungsteiles an einer ganztägigen Schulform
-- 1. dem mit der verwaltungsmäßigen Unterstützung des Direktors betrauten Lehrer (§9 Abs.2 lit.d) oder
+- 1. dem gemäß § 9 mit der verwaltungsmäßigen Unterstützung des Direktors betrauten Lehrer oder
 - 2. einem anderen Lehrer oder einem Erzieher
 übertragen, sind für die mit der Leitung des Betreuungsteiles verbundenen Aufgaben 0,5 Werteinheiten je Gruppe in die Lehrverpflichtung einzurechnen. Die Bestellung mehrerer Leiter des Betreuungsteiles an einer ganztägigen Schulform ist unzulässig.
-(5) Die Beschäftigung von Lehrern in der Betreuung der individuellen Lernzeit und in der Betreuung der Freizeit im Betreuungsteil ganztägiger Schulformen ist - ausgenommen die vertretungsweise Betreuung - nur mit Zustimmung des Lehrers zulässig.
+(5) Die Beschäftigung von Lehrern in der Betreuung der individuellen Lernzeit und in der Betreuung der Freizeit im Betreuungsteil ganztägiger Schulformen ist ausgenommen die vertretungsweise Betreuung nur mit Zustimmung des Lehrers zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40010301","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40019889","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Übergangs- und Schlußbestimmungen
 § 13. (1) An mittleren und höheren Schulen können für Lehrer, die mit der Implementierung der Software-Komponenten des UPIS-RAP-Programms an den Schulen betraut sind, im Unterrichtsjahr 2000/2001 je Schule in die Lehrverpflichtung eingerechnet werden:
@@ -1151,69 +1151,3 @@ Landwirtschaft, an höheren Lehranstalten für Wein- und Obstbau und an höheren
 - 7. Modetechnik an Fachschulen für Damenkleiderkonfektion und für Herrenkleiderkonfektion.
 - 8. Nähen an Familienhelferinnenschulen.
 - 9. Nähen, Materialienkunde und Werken (ausgenommen Materialienkunde) an Hauswirtschaftsschulen.
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12106041","since":"1992-09-01"} -->
-
-Anlage 7
-------------
-Nebenleistungen gemäß § 9 Abs. 2 lit. a
-A. Die Verwaltung der
-- 1. Lehrerbücherei,
-- 2. Schülerbücherei,
-- 3. Fachbücherei (soweit sie von der Lehrerbücherei getrennt verwaltet wird und mindestens 1 000 Bände umfaßt),
-- 4. audio-visuellen Unterrichtsbehelfe (ausgenommen an Pädagogischen und Berufspädagogischen Akademien),
-- 5. Laboratorien an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen sowie an der Bundesfachschule für Technik.
-B. Die Verwaltung der Lehrmittelsammlung für
-- 1. Geographie einschließlich Wirtschaftsgeographie und Geschichte einschließlich Sozialkunde und Staatsbürgerkunde,
-- 2. Physik (Naturlehre) oder Physik und angewandte Physik oder Physik (einschließlich Wetterkunde),
-- 3. Chemie oder Chemie und angewandte Chemie oder Chemie und chemische Technologie,
-- 4. Naturgeschichte,
-- 5. Waren- und Verkaufskunde oder Warenkunde und Technologie an Handelsschulen und Handelsakademien sowie an der Bundesfachschule für Technik,
-- 6. betriebswirtschaftliche (wirtschaftliche) Unterrichtsgegenstände an Handelsakademien und Handelsschulen, an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen, an der Bundesfachschule für Technik, an höheren Lehranstalten und an Fachschulen für wirtschaftliche Frauenberufe, an berufspädagogischen Lehranstalten, sowie an höheren land- und forstwirtschaftlichen Lehranstalten,
-- 7. fachtheoretische Unterrichtsgegenstände an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen, an der Bundesfachschule für Technik, an höheren Lehranstalten und Fachschulen für wirtschaftliche Frauenberufe, an Fachschulen für Sozialarbeit, an höheren land- und forstwirtschaftlichen Lehranstalten, sowie an Bundesförsterschulen,
-- 8. berufskundliche Unterrichtsgegenstände an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen und an der Bundesfachschule für Technik,
-- 9. lebens- und berufskundliche Unterrichtsgegenstände an höheren Lehranstalten für wirtschaftliche Frauenberufe und Fachschulen für Sozialarbeit,
-- 10. fachkundliche Unterrichtsgegenstände an berufspädagogischen Lehranstalten und am Bundesseminar für das landwirtschaftliche Bildungswesen.
-
-## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12095194","since":"1964-09-01"} -->
-
-Anlage 8
-------------
-Nebenleistungen gemäß § 9 Abs. 2 lit. b
-A. Die Verwaltung der
-- 1. Turnsaaleinrichtung (Turn- und Sportgeräte),
-- 2. Schreib- und Büromaschinen,
-- 3. Büromaschinen an Abteilungen für Bürotechnik (Lehrbüro),
-- 4. Mustersammlung (Materialiensammlung) an der Höheren Bundeslehr- und Versuchsanstalt für Textilindustrie Wien V und an der Bundesfachschule für Textilindustrie Dornbirn.
-B. Die Verwaltung der Lehrmittelsammlung für
-- 1. Mathematik (Mathematik und angewandte Mathematik) und Darstellende Geometrie,
-- 2. Musikerziehung (Musik),
-- 3. Bildnerische Erziehung (Zeichnen), Kunstpflege an allgemeinbildenden höheren Schulen,
-- 4. Handarbeit (Handarbeit und Werkerziehung) an allgemeinbildenden höheren Schulen,
-- 5. Landwirtschaftslehre an Lehrerbildungsanstalten,
-- 6. fraulich-lebenskundliche Unterrichtsgegenstände an wirtschaftskundlichen Realgymnasien für Mädchen (Frauenoberschulen), an Handelsakademien und Handelsschulen, an den für Mädchen bestimmten gewerblichen, technischen und kunstgewerblichen Fachschulen, an Fachschulen für wirtschaftliche Frauenberufe und an berufspädagogischen Lehranstalten, sowie an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung landwirtschaftliche Frauenberufe.
-
-## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12095195","since":"1984-09-01"} -->
-
-Anlage 9
-------------
-Nebenleistungen gemäß § 9 Abs. 2 lit. f
-A. An Übungsvolksschulen die Verwaltung der
-- 1. Lehrmittelsammlung für den Sachunterricht und die Bildnerische Erziehung,
-- 2. Lehrmittelsammlung für die Musikerziehung und der audio-visuellen Unterrichtsbehelfe,
-- 3. Bücherei,
-- 4. Schulwerkstätte,
-- 5. Turnsaaleinrichtung.
-B. An Übungshauptschulen die Verwaltung der
-- 1. Sammlung für Geschichte und Sozialkunde sowie Geographie und Wirtschaftskunde,
-- 2. Sammlung für Biologie und Umweltkunde,
-- 3. Sammlung für Physik und Chemie,
-- 4. Bücherei,
-- 5. Schulwerkstätte,
-- 6. Lehrküche,
-- 7. Lehrgarten,
-- 8. audio-visuelle Unterrichtsbehelfe (Bild- und Tonträger),
-- 9. Turnsaaleinrichtung einschließlich der Sportgeräte.
