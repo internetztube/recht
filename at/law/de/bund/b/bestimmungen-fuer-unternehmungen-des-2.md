@@ -40,19 +40,20 @@ Artikel II
 (5) Die treuhändige Verwaltung der im Eigentum des Bundes verbleibenden Anteilsrechte an der Vorarlberger Illwerke Aktiengesellschaft sowie an anderen im Eigentum des Bundes verbleibenden Anteilen an Sondergesellschaften obliegt der Verbundgesellschaft. Der Bund muß an der Vorarlberger Illwerke Aktiengesellschaft mit mindestens 50 vH beteiligt sein, sofern nicht mit Zustimmung des Hauptausschusses des Nationalrates anderes festgelegt wird.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12074821","since":"1987-07-22"} -->
+<!-- {"label":"Art. 4","id":"NOR12081915","since":"1993-12-31","amended_by":"BGBl. Nr. 971/1993"} -->
 
-Artikel IV
-Aufhebung von Rechtsvorschriften
+**Artikel IV**
+**Aufhebung von Rechtsvorschriften**
 (1) § 110 Abs. 9 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, wird aufgehoben.
-(2) Das Bundesgesetz vom 12. Juli 1974, BGBl. Nr. 458, betreffend die Mitwirkung von Arbeitnehmervertretern im Aufsichtsrat der „Österreichische Elektrizitätswirtschafts-Aktiengesellschaft'' (Verbundgesellschaft) wird aufgehoben.
+(2) Das Bundesgesetz vom 12. Juli 1974, BGBl. Nr. 458, betreffend die Mitwirkung von Arbeitnehmervertretern im Aufsichtsrat der „Österreichische Elektrizitätswirtschafts-Aktiengesellschaft“ (Verbundgesellschaft) wird aufgehoben.
+(3) Artikel II Abs. 4 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12074822","since":"1987-07-22"} -->
+<!-- {"label":"Art. 5","id":"NOR12081916","since":"1993-12-31","amended_by":"BGBl. Nr. 971/1993"} -->
 
-Artikel V
-Vollzugsklausel
-Mit der Vollziehung des Artikels I ist die Bundesregierung, des Artikels II Abs. 1 und 2 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, des Artikels II Abs. 3 die Bundesregierung, des Artikels II Abs. 4 und 5 der Bundesminister für Finanzen, des Artikels III der Bundesminister für wirtschaftliche Angelegenheiten und des Artikels IV der Bundesminister für Arbeit und Soziales betraut.
+**Artikel V**
+**Vollzugsklausel**
+Mit der Vollziehung des Artikels I ist die Bundesregierung, des Artikels II Abs. 1 und 2 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, des Artikels II Abs. 3 die Bundesregierung, des Artikels II Abs. 4 und 5 sowie des Artikels IV Abs. 3 der Bundesminister für Finanzen, des Artikels III der Bundesminister für wirtschaftliche Angelegenheiten und des Artikels IV Abs. 1 und 2 der Bundesminister für Arbeit und Soziales betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12074823","since":"1987-07-22"} -->
