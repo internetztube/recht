@@ -320,7 +320,7 @@ Schilling
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12105566","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 15","id":"NOR12114653","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Überstellung
 § 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
@@ -1404,7 +1404,7 @@ Abfertigung der Vertragslehrer
 - 2. in ein öffentlich-rechtliches Dienstverhältnis als Lehrer zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12113058","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 50","id":"NOR12113257","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
@@ -1415,7 +1415,7 @@ Vertragslehrer
 - 1. Abschnitt I - ausgenommen § 1 Abs. 3 Z 2 und § 30 Abs. 5 und 6 -,
 - 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 49,
 - 3. § 4 Abs. 4 und 5 BDG 1979.
-(3) § 51c des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
+(3) § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
 
 ## § 51
@@ -1484,13 +1484,19 @@ im erforderlichen Ausmaß erbracht hat.
 (3) Eine Verlängerung gemäß Abs. 1 ist frühestens nach einer insgesamt sechsjährigen Dienstzeit als Vertragsassistent, hievon mindestens vier Jahre nach Erfüllung der Erfordernisse des § 52a Abs. 2 Z 2 lit. a oder b zulässig.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12110798","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 53","id":"NOR12113258","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Anwendung von Bestimmungen des BDG 1979
 § 53. Von den für Universitäts(Hochschul)assistenten geltenden Bestimmungen des 6. Abschnittes des Besonderen Teiles des BDG 1979 sind auf Vertragsassistenten sinngemäß anzuwenden:
-- 1. die §§ 155 bis 160a, 179, 182, 183, 184 Abs. 2, 186 Abs. 1 und 4, 187 Abs. 1 Z 4 und 189 Abs. 4,
-- 2. die §§ 180 und 181 mit der Einschränkung, daß § 180 Abs. 3 Z 1 und § 181 Abs. 1 Z 1 nur insoweit anzuwenden sind, als dies in der vom Vertragsassistenten geforderten Qualifikation begründet ist;
-- 3. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
+- 1. die §§ 155 bis 160a, 179, 182, 183, 186 Abs. 1 und 4, 187 Abs. 1 Z 4 und 189 Abs. 4;
+- 2. die §§ 180, 180a und 181 mit der Einschränkung, daß § 180 Abs. 3 Z 1, § 180a Abs. 3 Z 1 und § 181 Abs. 1 Z 1 nur insoweit anzuwenden sind, als dies in der vom Vertragsassistenten geforderten Qualifikation begründet ist;
+- 3. § 180b mit der Maßgabe, daß
+  - a) § 180b Abs. 7 nur auf Vertragsassistenten gemäß § 52b anzuwenden ist,
+  - b) bei Teilbeschäftigung die Lehrverpflichtung
+    - aa) im Falle des § 180b Abs. 2 vier Semesterstunden und
+    - bb) im Falle des § 180b Abs. 3 und 5 zwei Semesterstunden beträgt;
+eine darüberhinausgehende Beauftragung bedarf der Zustimmung des Vertragsassistenten;
+- 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12112001","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -1541,54 +1547,147 @@ gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzu
 - 2. teilbeschäftigte Vertragsassistenten ............... 1,75 vH.
 
 ## § 54c
-<!-- {"label":"§ 54c","id":"NOR12112005","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 54c","id":"NOR12113259","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
-Kollegiengeldabgeltung
-§ 54c. Vertragsassistenten, die zu einer verantwortlichen Mitarbeit bei Pflichtlehrveranstaltungen herangezogen werden, gebührt eine Kollegiengeldabgeltung unter den Voraussetzungen des § 51 Abs. 8 beziehungsweise des § 51a Abs. 2 Z 2 des Gehaltsgesetzes 1956.
+Abgeltung der Lehr- und Prüfungstätigkeit
+§ 54c. (1) Auf die Abgeltung der Lehrtätigkeit ist § 52 des Gehaltsgesetzes 1956 anzuwenden. § 21 ist auf diese Geldleistungen nicht anzuwenden.
+(2) Auf die Abgeltung der Prüfungstätigkeit sind die §§ 4 bis 6 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, anzuwenden.
 
 ## § 54d
-<!-- {"label":"§ 54d","id":"NOR12112007","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 54d","id":"NOR12113275","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
-§ 54d. § 51c des Gehaltsgesetzes 1956 ist auf einen Vertragsassistenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
+§ 54d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsassistenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
 
-## § 55
-<!-- {"label":"§ 55","id":"NOR12104524","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+## § 54e
+<!-- {"label":"§ 54e","id":"NOR12113260","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Abfertigung des Vertragsassistenten
-§ 55. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
+§ 54e. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
-## § 56
-<!-- {"label":"§ 56","id":"NOR12110543","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+## § 55
+<!-- {"label":"§ 55","id":"NOR12113261","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Abschnitt IV
-Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
-(Hochschulen)
-§ 56. (1) Mitarbeiter im Lehrbetrieb sind:
-- 1. Studienassistenten (wissenschaftliche oder künstlerische Hilfskräfte) und
-- 2. Demonstratoren.
-(2) Als Mitarbeiter im Lehrbetrieb dürfen nur Studierende verwendet werden, die die für die Verwendung in Betracht kommenden Prüfungen oder wesentliche Teile derselben schon abgelegt haben. Ab 1. Mai 1995 sind Neuaufnahmen und Verlängerungen der bestehenden Dienstverhältnisse nicht mehr zulässig.
-(3) Auf Mitarbeiter im Lehrbetrieb gemäß Abs. 1, die vor dem 1. Mai 1995 bestellt worden sind, ist der Abschnitt I mit Ausnahme des § 4 Abs. 4, des § 26, des § 30 Abs. 5 und 6 und des § 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
+Sonderbestimmungen für Vertragsprofessoren an Universitäten und
+Vertragsdozenten an Universitäten und Hochschulen
+Vertragsdozenten
+§ 55. (1) Ein Vertragsassistent mit der Lehrbefugnis als Universitätsdozent (§ 27 Abs. 3 UOG 1993, § 35 Abs. 1 UOG) oder als Hochschuldozent (§ 18 AOG, BGBl. Nr. 25/1988) ist auf Ansuchen und unter Bindung der bisher innegehabten Planstelle mit Beginn des auf die Verleihung der Lehrbefugnis als Universitäts(Hochschul)dozent folgenden Semesters in die Entlohnungsgruppe der Vertragsdozenten zu überstellen, wenn die Lehrbefugnis für seine Verwendung als Vertragsassistent in Betracht kommt. Eine Änderung der organisationsrechtlichen Gruppenzugehörigkeit tritt hiedurch nicht ein.
+(2) Ein vor der Überstellung allenfalls noch gemäß § 52a zeitlich befristetes Dienstverhältnis wird mit dem Zeitpunkt der Überstellung zum Vertragsdozenten auf unbestimmte Zeit verlängert.
+(3) Auf Vertragsdozenten sind die §§ 155 bis 160a, 172, 172a und 172c sowie die Anlage 1 Z 20 des BDG 1979 anzuwenden.
+(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 6, 3b, 4 Abs. 4, 4a, 9 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nichts anderes ergibt.
+(5) Personen, die am 1. Oktober 1997 in einem Dienstverhältnis als Vertragsassistent stehen und eine für ihre Verwendung in Betracht kommende Lehrbefugnis als Universitäts(Hochschul)dozent besitzen, gelten ab diesem Tag als Vertragsdozenten gemäß Abs. 1. Diese Vertragsdozenten sind vom Rektor der betreffenden Universität (Hochschule) vom Wirksamwerden der Überleitung schriftlich zu verständigen. Eine solche Überleitung unterbleibt, wenn der Vertragsassistent dem Rektor bis spätestens 30. September 1997 schriftlich mitteilt, daß er sie nicht wünscht.
 
-## § 57
-<!-- {"label":"§ 57","id":"NOR12110544","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR12113262","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
-Verwendungsdauer und Beschäftigungsausmaß
-§ 57. (1) Das Dienstverhältnis der Mitarbeiter im Lehrbetrieb ist jeweils mit einem Jahr zu befristen; eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Das Dienstverhältnis darf insgesamt höchstens bis zu einer Gesamtverwendungsdauer von vier Jahren verlängert werden. Das Dienstverhältnis endet aber jedenfalls mit Ablauf der Befristung.
-(2) In die Gesamtverwendungsdauer nach Abs. 1 zweiter Satz sind bis zu einem Höchstausmaß von zwei Jahren Zeiten
-- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 MSchG sowie eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG und
-- 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
-nicht einzurechnen.
-(3) Das Beschäftigungsausmaß der Mitarbeiter im Lehrbetrieb darf
-- 1. bei Studienassistenten (wissenschaftlichen oder künstlerischen Hilfskräften) die Hälfte des für Vollbeschäftige vorgeschriebenen Ausmaßes und
-- 2. bei Demonstratoren ein Drittel des für Vollbeschäftigte vorgeschriebenen Ausmaßes
-nicht übersteigen. Das Beschäftigungsausmaß der Studienassistenten (wissenschaftlichen oder künstlerischen Hilfskräfte) hat mindestens ein Viertel des für Vollbeschäftigte vorgeschriebenen Beschäftigungsausmaßes zu betragen.
+Dienstvertrag und Funktionsbezeichnung
+§ 55a. (1) Im Dienstvertrag sind die Fachbezeichnung und die Universität (Hochschule) anzuführen.
+(2) Der Vertragsdozent führt je nach Zuordnung zu einer Universität oder zu einer Hochschule künstlerischer Richtung die Funktionsbezeichnung „Außerordentlicher Universitätsprofessor'' oder „Außerordentlicher Hochschulprofessor''.
 
-## § 58
-<!-- {"label":"§ 58","id":"NOR12106239","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+## § 56
+<!-- {"label":"§ 56","id":"NOR12113263","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Monatsentgelt
-§ 58. (1) Das Monatsentgelt der Mitarbeiter im Lehrbetrieb ist unter Anwendung des § 21 von dem Betrag zu ermitteln, der bei Vollbeschäftigung 67,86% des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen entspricht.
-(2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
+§ 56. (1) Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
+-----------------------------------------------------
+in der Entlohnungsstufe Schilling
+-----------------------------------------------------
+1 24 117
+2 24 867
+3 25 622
+4 31 156
+5 33 037
+6 34 917
+7 36 855
+8 38 706
+9 40 525
+10 42 425
+11 44 326
+12 46 226
+13 48 097
+14 50 221
+15 53 222
+16 56 821
+17 60 420
+18 60 420
+19 64 019
+(2) Bei der Überstellung eines Vertragsassistenten zum Vertragsdozenten gemäß § 55 Abs. 1 gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Entlohnungsstufe notwendig war, als Vertragsdozent zurückgelegt hätte.
+
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR12113264","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Dienstzulage (Forschungszulage)
+§ 56a. (1) Dem vollbeschäftigten Vertragsdozenten gebührt eine Dienstzulage (Forschungszulage), durch die alle zeitlichen und mengenmäßigen Mehrleistungen abgegolten sind; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 17,45% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage.
+(3) Dem halbbeschäftigten Vertragsdozenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 2,50% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten.
+
+## § 56b
+<!-- {"label":"§ 56b","id":"NOR12113265","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+**Aufwandsentschädigung**
+§ 56b. Dem Vertragsdozenten gebührt eine Aufwandsentschädigung. Sie beträgt in Prozentsätzen des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für
+- 1. vollbeschäftigte Vertragsdozenten 4,00%,
+- 2. teilbeschäftigte Vertragsdozenten 2,00%.
+
+## § 56c
+<!-- {"label":"§ 56c","id":"NOR12113266","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Abgeltung der Lehr- und Prüfungstätigkeit
+§ 56c. (1) Dem Vertragsdozenten gebührt für jedes Semester, in dem er Lehrveranstaltungen abhält, eine Kollegiengeldabgeltung gemäß § 51 oder § 51a des Gehaltsgesetzes 1956 in dem für Universitäts(Hochschul)dozenten vorgesehenen Ausmaß.
+(2) Auf die Abgeltung der Prüfungstätigkeit sind die §§ 4 bis 6 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, anzuwenden.
+
+## § 56d
+<!-- {"label":"§ 56d","id":"NOR12113267","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+§ 56d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsdozenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12113268","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Vertragsprofessoren
+Aufnahme
+§ 57. (1) Vertragsprofessoren sind auf bestimmte Zeit aufgenommene Bedienstete des Bundes, die die Funktion eines Universitätsprofessors (§ 21 UOG 1993, § 23 Abs. 1 lit. a Z 1 UOG) ausüben.
+(2) Das Dienstverhältnis des Vertragsprofessors ist mit längstens fünf Jahren zu befristen. Eine einmalige Verlängerung um höchstens weitere fünf Jahre ist zulässig.
+(3) Die Aufnahme darf nur erfolgen
+- 1. als Ersatzkraft für einen unter Entfall der Bezüge beurlaubten oder freigestellten (§ 160 BDG 1979) Universitätsprofessor oder
+- 2. als teilbeschäftigter Vertragsprofessor oder
+- 3. wenn aus studienrechtlichen Gründen oder wegen der besonderen Bedingungen des zu vertretenden Faches nur eine vorübergehende Verwendung geboten ist oder
+- 4. wenn die Personalkosten für den Vertragsprofessor dem Bund von der Universität oder einer ihrer Einrichtungen aus Mitteln der Teilrechtsfähigkeit (§ 4 Abs. 7 UOG, § 3 Abs. 1a UOG 1993) ersetzt werden.
+(4) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können abweichend vom § 3 Abs. 2 mit Zustimmung des für die Angelegenheiten der Universitäten und Hochschulen zuständigen Bundesministers aufgenommen werden.
+(5) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
+(6) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 6, 3b, 4 Abs. 4, 4a, 6, 6a, 6b, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28a bis c, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR12113269","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Dienstvertrag und Funktionsbezeichnung
+§ 57a. (1) Im Dienstvertrag sind die Fachbezeichnung und die Universität anzuführen.
+(2) Der Vertragsprofessor führt die Funktionsbezeichnung „Universitätsprofessor''.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12113270","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Entgelt
+§ 58. (1) Das Entgelt des vollbeschäftigten Vertragsprofessors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 560 000 S bis 1 120 000 S zu vereinbaren.
+(2) Bei Teilbeschäftigung gebührt gemäß § 21 der entsprechende Anteil.
+(3) Wird der Vertragsprofessor nur während eines Teiles des Jahres verwendet, ist das Entgelt anteilig zu kürzen.
+(4) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen gemäß § 8a Abs. 2 auszuzahlen.
+(5) Der im Abs. 1 genannte Rahmen sowie der gemäß Abs. 1 vereinbarte Jahresbruttobetrag erhöhen sich jeweils um den Prozentsatz, um den sich das Gehalt der Gehaltsstufe 5 eines Universitätsprofessors (§ 21 UOG 1993) gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 einschließlich einer allfälligen Teuerungszulage erhöht.
+
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR12113271","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Abgeltung der Lehr- und Prüfungstätigkeit
+§ 58a. (1) Dem Vertragsprofessor gebührt für jedes Semester, in dem er Lehrveranstaltungen abhält, eine Kollegiengeldabgeltung gemäß § 51 des Gehaltsgesetzes 1956.
+(2) Auf die Abgeltung der Prüfungstätigkeit sind die §§ 4 und 5 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen anzuwenden.
+
+## § 58c
+<!-- {"label":"§ 58c","id":"NOR12113273","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Abfertigung
+§ 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
+(2) Keine Abfertigung gebührt, wenn der Vertragsprofessor gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht.
+(3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12114670","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
