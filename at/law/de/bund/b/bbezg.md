@@ -146,21 +146,21 @@ sind nach den für Bundesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 (3) Die Abs. 1 und 2 sind auf Dienstreisen soweit nicht anzuwenden, als ihre Kosten vom Bund unmittelbar getragen werden (Staatsreisen).
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12016219","since":"1997-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR40010916","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 **4. Abschnitt**
 **Pensionsversicherung**
 **Pensionsversicherungsbeitrag**
-§ 12. (1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 11,75% des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an den Bund zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, anzuwenden.
+§ 12. (1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 12,55% des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an den Bund zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, anzuwenden.
 (2) Abs. 1 und die §§ 13 und 14 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12016220","since":"1997-08-01"} -->
+<!-- {"label":"§ 13","id":"NOR40010917","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 **Anrechnungsbetrag**
 § 13. (1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Bundesgesetz, so hat der Bund an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.
 (2) War das Organ bis zu dem im Abs. 1 angeführten Zeitpunkt nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten.
-(3) Der Anrechnungsbetrag beträgt 22,8% der Beitragsgrundlage gemäß § 12 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
+(3) Der Anrechnungsbetrag beträgt 23,6% der Beitragsgrundlage gemäß § 12 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
 (4) Der Anrechnungsbetrag ist binnen sechs Monaten nach dem im Abs. 1 angeführten Zeitpunkt zu leisten.
 
 ## § 14
