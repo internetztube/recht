@@ -195,6 +195,12 @@ und dadurch, wenn auch nur fahrlässig, eine Gefahr für das Leben, die Gesundhe
 - 3. an einer Sache, deren Bewachung ihm obliegt.
 (2) Mit Freiheitsstrafe bis zu einem Jahr ist zu bestrafen, wer einen anderen Soldaten bestiehlt.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12059546","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Beschädigung von Heeresgut
+§ 32. Wer grob fahrlässig eine Sache, die dem Bundesheer gehört oder für dieses oder für den Einsatz bestimmt ist, zerstört, beschädigt, unbrauchbar macht oder preisgibt und dadurch fahrlässig an der Sache einen 25 000 S übersteigenden Schaden verursacht und eine Gefahr für das Leben, die Gesundheit oder die körperliche Sicherheit einer größeren Zahl von Menschen oder die Gefahr eines erheblichen Nachteils (§ 2 Z 4) herbeiführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12059547","since":"1975-01-01","amended_by":"BGBl. Nr. 511/1974"} -->
 
