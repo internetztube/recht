@@ -158,10 +158,10 @@ Logistik (S 4) ........................... 3 Werteinheiten,
 - 3. mit dem Suchen und Retten von Personen aus Vertrümmerungen, Verschüttungen und Einschließungen in gefährdeten Räumen, insbesondere im urbanen Bereich beauftragt sind 3 Werteinheiten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40010288","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40048745","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Unterkunfts- und Verpflegszuschlag**
-§ 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzusetzen.
+§ 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler festzusetzen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12017531","since":"2002-01-01"} -->
