@@ -45,13 +45,13 @@ language_status: "official"
 (3) Personen, die die Voraussetzungen für mehrere Kategorien erfüllen, erhalten den jeweils höchsten Betrag.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40010369","since":"2000-11-27"} -->
+<!-- {"label":"§ 4","id":"NOR40040438","since":"2003-04-26","amended_by":"BGBl. I Nr. 18/2003"} -->
 
 § 4. (1) Artikel 21 und 26 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, werden durch dieses Bundesgesetz nicht berührt, ein Rechtsanspruch auf Leistungen nach diesem Bundesgesetz besteht daher nicht.
 (2) Leistungen nach diesem Bundesgesetz sind höchstpersönlich und als solche zu beantragen. Sie sind weder pfändbar noch verpfändbar. Sie können nur gewährt werden, wenn der Antragsteller das Vorliegen der Voraussetzungen durch Urkunden oder auf andere Weise glaubhaft macht. Ist der Leistungsberechtigte am oder nach dem 15. Februar 2000 verstorben, treten an seine Stelle die Erben nach dem jeweiligen nationalen Recht.
-(3) Es können nur Anträge berücksichtigt werden, die innerhalb von zwei Jahren nach Inkrafttreten dieses Bundesgesetzes bei der zuständigen Partnerorganisation oder, sofern es sich um Personen handelt, die von keiner Partnerorganisation erfasst werden, unmittelbar beim Fonds einlangen. Das Kuratorium kann eine Verlängerung der Antragsfrist um höchstens ein Jahr zulassen. Anträge, die unmittelbar beim Fonds einzubringen sind, können auch gesammelt durch Organisationen erfolgen, die, ohne eine der in § 7 Abs. 4 genannten Partnerorganisationen zu sein, die Interessen von Personen gemäß § 2 vertreten. Die Leistungen werden in diesen Fällen vom Fonds direkt an die Leistungsberechtigten erbracht.
+(3) Es können nur Anträge berücksichtigt werden, die bis spätestens 31. Dezember 2003 bei der zuständigen Partnerorganisation oder, sofern es sich um Personen handelt, die von keiner Partnerorganisation erfasst werden, unmittelbar beim Fonds einlangen. Anträge, die unmittelbar beim Fonds einzubringen sind, können auch gesammelt durch Organisationen erfolgen, die, ohne eine der in § 7 Abs. 4 genannten Partnerorganisationen zu sein, die Interessen von Personen gemäß § 2 vertreten. Die Leistungen werden in diesen Fällen vom Fonds direkt an die Leistungsberechtigten erbracht.
 (4) Anbringen an den Fonds sind von allen bundesgesetzlich geregelten Abgaben befreit.
-(5) Personen, die im Sinne des § 2 Abs. 1 Z 2 eine Leistung aus der Stiftung "Erinnerung, Verantwortung und Zukunft" der Bundesrepublik Deutschland erhalten können, sind von Leistungen nach diesem Bundesgesetz ausgeschlossen. Personen, im Sinne des § 2 Abs. 1 Z 1 können Leistung nach diesem Bundesgesetz nur dann erhalten, wenn ihr Zwangsarbeitseinsatz zum überwiegenden Teil auf dem Gebiet der heutigen Republik Österreich stattfand. Der Fonds hat die erforderlichen Vorkehrungen zu treffen, damit Anträge, für deren Behandlung er nicht zuständig ist, direkt an die Abwicklungsstelle der Stiftung "Erinnerung, Verantwortung und Zukunft" der Bundesrepublik Deutschland weitergeleitet werden bzw. Anträge, die der Stiftung zukamen, entgegengenommen werden können. Andererseits ist sicherzustellen, dass es bei Leistungen an Zwangsarbeiter zu keinen Doppelzahlungen seitens der Stiftung bzw. des Fonds kommt.
+(5) Personen, die im Sinne des § 2 Abs. 1 Z 2 eine Leistung aus der Stiftung „Erinnerung, Verantwortung und Zukunft“ der Bundesrepublik Deutschland erhalten können, sind von Leistungen nach diesem Bundesgesetz ausgeschlossen. Personen, im Sinne des § 2 Abs. 1 Z 1 können Leistung nach diesem Bundesgesetz nur dann erhalten, wenn ihr Zwangsarbeitseinsatz zum überwiegenden Teil auf dem Gebiet der heutigen Republik Österreich stattfand. Der Fonds hat die erforderlichen Vorkehrungen zu treffen, damit Anträge, für deren Behandlung er nicht zuständig ist, direkt an die Abwicklungsstelle der Stiftung „Erinnerung, Verantwortung und Zukunft“ der Bundesrepublik Deutschland weitergeleitet werden bzw. Anträge, die der Stiftung zukamen, entgegengenommen werden können. Andererseits ist sicherzustellen, dass es bei Leistungen an Zwangsarbeiter zu keinen Doppelzahlungen seitens der Stiftung bzw. des Fonds kommt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40010370","since":"2000-11-27"} -->
@@ -159,10 +159,10 @@ language_status: "official"
 (2) Der Generalsekretär wird auf Vorschlag des Vorsitzenden vom Kuratorium bestellt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40017623","since":"2001-04-28","amended_by":"BGBl. I Nr. 40/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40040439","since":"2003-04-26","amended_by":"BGBl. I Nr. 18/2003"} -->
 
 § 15. (1) Erträge des Fondsvermögens und sonstige Einnahmen sind nur im Sinne des Fondszwecks zu verwenden. Dies schließt Personal- und Sachkosten ein.
-(2) Der Fonds wird auf drei Jahre befristet eingerichtet. Nach Zeitablauf wird das restliche Vermögen des Fonds durch Entscheidung des Kuratoriums für Leistungen im Zusammenhang mit Unrecht, das während des nationalsozialistischen Regimes auf dem Gebiet der heutigen Republik Österreich geschah, verwendet werden, wobei vor allem auch Erben jener Sklaven- und Zwangsarbeiter, die vor dem Stichtag (§ 4 Abs. 2) verstorben sind, Berücksichtigung finden sollen.
+(2) Der Fonds wird befristet bis 31. Dezember 2004 eingerichtet. Nach Zeitablauf wird das restliche Vermögen des Fonds durch Entscheidung des Kuratoriums für Leistungen im Zusammenhang mit Unrecht, das während des nationalsozialistischen Regimes auf dem Gebiet der heutigen Republik Österreich geschah, verwendet werden, wobei vor allem auch Erben jener Sklaven- und Zwangsarbeiter, die vor dem Stichtag (§ 4 Abs. 2) verstorben sind, Berücksichtigung finden sollen.
 (3) Der Fonds und seine Organe haften nicht für Ersatzansprüche, die auf die Wahrnehmung der Aufgaben nach diesem Bundesgesetz, insbesondere die Entscheidung über die Zuerkennung von Leistungen und die Auswahl der Stichproben, gegründet werden.
 
 ## § 16
