@@ -369,12 +369,12 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40023567","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 53","id":"NOR40029986","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
 
 **Inkrafttreten und Vollziehung**
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Bundesministerium für soziale Verwaltung betraut.
-(3) Die Vertretung des Bundes als Träger von Privatrechten gemäß §§ 19 bis 39 obliegt dem Bundesministerium für soziale Verwaltung.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das (Anm.: richtig: der) Bundesminister für Wirtschaft und Arbeit betraut.
+(3) Die Vertretung des Bundes als Träger von Privatrechten nach diesem Bundesgesetz obliegt dem Bundesminister für Wirtschaft und Arbeit.
 (4) Die §§ 27a und 35a in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
 (5) Die §§ 16 und 29 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 und 45a in der Fassung der Bundesgesetze BGBl. Nr. 18/1993 und 502/1993 treten mit 1. August 1993 in Kraft.
 (6) § 51 sowie § 51a und die Anlage zu § 51a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -385,6 +385,7 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (11) § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Oktober 2000 in Kraft und gilt für die Kündigung von Arbeitsverhältnissen durch den Arbeitgeber, die nach dem 30. September 2000, jedoch vor dem 1. Oktober 2002 ausgesprochen wird.
 (12) Die §§ 27a Abs. 8, 35a Abs. 4 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (13) Die §§ 34 Abs. 1, 39 Abs. 1 und 48 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
+(14) Die Abschnitte 1 bis 3 (§§ 1 bis 9) sowie die §§ 47, 48 und 49 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
@@ -399,6 +400,11 @@ zu einem späteren Zeitpunkt erfolgen.
 <!-- {"label":"§ 55","id":"NOR12108800","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 55. Ansprüche auf gemäß § 19 gewährte Beihilfen über den 30. Juni 1994 hinaus werden vom Arbeitsmarktservice ab 1. Juli 1994 übernommen und als Beihilfen des Arbeitsmarktservice befriedigt. Pfändungen, Verpfändungen und Übertragungen sowie Aufrechnungen auf Grund von Ersatzforderungen bei den gemäß § 19 gewährten Beihilfen wirken auf die Beihilfen des Arbeitsmarktservice in gleicher Weise weiter.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40029987","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+
+§ 56. Die §§ 10 bis 18 und 45b in der beim Ablauf des 30. Juni 2002 geltenden Fassung treten mit Ablauf des 30. Juni 2002 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161208","since":"1991-12-28"} -->
