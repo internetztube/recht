@@ -320,7 +320,7 @@ ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchn
 (2) Die §§ 22 und 22a sind auf Dienstverhältnisse, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2002 liegt, nicht mehr anzuwenden, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird. Sie sind jedoch weiterhin auf Dienstverhältnisse anzuwenden, deren vertraglich vereinbarter Beginn vor dem 1. Jänner 2003 oder dem durch Verordnung festgelegten Zeitpunkt liegt. Soweit eine Vereinbarung gemäß § 47 Abs. 1 und 3 BMVG erfolgt, sind diese Bestimmungen bis zum In-Kraft-Treten dieser Vereinbarung anzuwenden. § 16 Abs. 2 in der Fassung dieses Bundesgesetzes ist auf Dienstverhältnisse anzuwenden, die nach dem 30. Juni 2002 abgeschlossen werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40052744","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 42","id":"NOR40058980","since":"2004-12-16","amended_by":"BGBl. I Nr. 143/2004"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 42. (1) Dieses Gesetz tritt am 1. November 1923 in Kraft. An diesem Tag erlischt die Wirksamkeit des Gesetzes vom 13. Jänner 1914, R. G. Bl. Nr. 9, über den Dienstvertrag der in land- und forstwirtschaftlichen Betrieben zu Diensten höherer Art angestellten Personen (Güterbeamtengesetz).
@@ -332,6 +332,7 @@ ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchn
 (7) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
 (8) § 2 Abs. 3, § 16 Abs. 2 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (9) § 22 Abs. 1a und 8 und § 22a Abs. 3, 4 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 treten mit 1. Juli 2004 in Kraft.
+(10) § 22a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
