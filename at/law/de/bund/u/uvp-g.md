@@ -13,330 +13,455 @@ language_status: "official"
 # Umweltverträglichkeitsprüfungsgesetz 2000
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12136674","since":"1994-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40011076","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **1. ABSCHNITT**
 **Aufgabe von Umweltverträglichkeitsprüfung und Bürgerbeteiligung**
-§ 1. (1) Aufgabe der Umweltverträglichkeitsprüfung (UVP) ist es, unter Beteiligung der Bürger/innen auf fachlicher Grundlage
+§ 1. (1) Aufgabe der Umweltverträglichkeitsprüfung (UVP) ist es, unter Beteiligung der Öffentlichkeit auf fachlicher Grundlage
 - 1. die unmittelbaren und mittelbaren Auswirkungen festzustellen, zu beschreiben und zu bewerten, die ein Vorhaben
-  - a) auf Menschen, Tiere und Pflanzen,
+  - a) auf Menschen, Tiere, Pflanzen und deren Lebensräume,
   - b) auf Boden, Wasser, Luft und Klima,
-  - c) auf Biotope und Ökosysteme,
-  - d) auf die Landschaft und
-  - e) auf Sach- und Kulturgüter
+  - c) auf die Landschaft und
+  - d) auf Sach- und Kulturgüter
 hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander miteinzubeziehen sind,
-- 2. Maßnahmen zu prüfen, durch die schädliche, belästigende oder belastende Auswirkungen des Vorhabens auf die Umwelt verhindert oder verringert bzw. günstige Auswirkungen des Vorhabens vergrößert werden,
-- 3. die Vor- und Nachteile der vom Projektwerber/von der Projektwerberin geprüften Alternativen sowie die Vor- und Nachteile des Unterbleibens des Vorhabens darzulegen und
+- 2. Maßnahmen zu prüfen, durch die schädliche, belästigende oder belastende Auswirkungen des Vorhabens auf die Umwelt verhindert oder verringert oder günstige Auswirkungen des Vorhabens vergrößert werden,
+- 3. die Vor- und Nachteile der vom Projektwerber/von der Projektwerberin geprüften Alternativen sowie die umweltrelevanten Vor- und Nachteile des Unterbleibens des Vorhabens darzulegen und
 - 4. bei Vorhaben, für die gesetzlich die Möglichkeit einer Enteignung oder eines Eingriffs in private Rechte vorgesehen ist, die umweltrelevanten Vor- und Nachteile der vom Projektwerber/von der Projektwerberin geprüften Standort- oder Trassenvarianten darzulegen.
-(2) Aufgabe der Bürgerbeteiligung ist die rechtzeitige Unterrichtung der Öffentlichkeit über geplante Vorhaben, um jedermann die Möglichkeit zu geben, zur Verbesserung der Entscheidungsgrundlage zum Vorhaben Stellung zu nehmen und an einer öffentlichen Erörterung des Vorhabens teilzunehmen.
+(2) Durch dieses Bundesgesetz wird die Richtlinie 85/337/EWG des Rates vom 27. Juni 1985 über die Umweltverträglichkeitsprüfung bei bestimmten öffentlichen und privaten Projekten, ABl. Nr. L 175/40 vom 5. Juli 1985 in der Fassung der Änderungsrichtlinie Nr. 97/11/EG vom 3. März 1997, ABl. Nr. L 073/5 vom 14. März 1997, umgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12136675","since":"1994-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40011077","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Mitwirkende Behörden sind jene Behörden, die nach den Verwaltungsvorschriften
-- 1. für die Genehmigungen des Vorhabens zuständig wären, wenn für das Vorhaben nicht eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen wäre,
+- 1. für die Genehmigungen oder Überwachung des Vorhabens zuständig wären, wenn für das Vorhaben nicht eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen wäre,
 - 2. für die Überwachung der Anlage zuständig sind oder
 - 3. an den jeweiligen Verfahren zu beteiligen sind.
-(2) Unter Vorhaben ist die Errichtung einer Anlage oder ein sonstiger Eingriff in Natur und Landschaft sowie sämtliche damit in einem räumlichen Zusammenhang stehende Maßnahmen zu verstehen.
-(3) Als Genehmigungen gelten die in den einzelnen Verwaltungsvorschriften für die Zulässigkeit der Ausführung eines Vorhabens vorgeschriebenen behördlichen Akte oder Unterlassungen, wie insbesondere Genehmigungen, Bewilligungen, Feststellungen oder Konzessionen.
+(2) Vorhaben ist die Errichtung einer Anlage oder ein sonstiger Eingriff in Natur und Landschaft unter Einschluss sämtlicher damit in einem räumlichen und sachlichen Zusammenhang stehender Maßnahmen. Ein Vorhaben kann eine oder mehrere Anlagen oder Eingriffe umfassen, wenn diese in einem räumlichen und sachlichen Zusammenhang stehen.
+(3) Als Genehmigungen gelten die in den einzelnen Verwaltungsvorschriften für die Zulässigkeit der Ausführung eines Vorhabens vorgeschriebenen behördlichen Akte oder Unterlassungen, wie insbesondere Genehmigungen, Bewilligungen oder Feststellungen.
 (4) Umweltanwalt ist ein Organ, das vom Bund oder vom betroffenen Land besonders dafür eingerichtet wurde, um den Schutz der Umwelt in Verwaltungsverfahren wahrzunehmen.
-(5) Kapazität ist die Größe einer Anlage, die bei Angabe eines Schwellenwertes in Anhang 1 oder 2 in der dort angegebenen Einheit gemessen wird.
+(5) Kapazität ist die genehmigte oder beantragte Größe oder Leistung eines Vorhabens, die bei Angabe eines Schwellenwertes im Anhang 1 in der dort angegebenen Einheit gemessen wird. Anlage ist in diesem Zusammenhang eine örtlich gebundene Einrichtung oder eine in engem räumlichen und sachlichen Zusammenhang stehende Gesamtheit solcher Einrichtungen, die einem im Anhang 1 angeführten Zweck dient.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12136676","since":"1994-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40011078","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Gegenstand der Umweltverträglichkeitsprüfung**
+§ 3. (1) Vorhaben, die in Anhang 1 angeführt sind, sowie Änderungen dieser Vorhaben sind nach Maßgabe der folgenden Bestimmungen einer Umweltverträglichkeitsprüfung zu unterziehen. Für Vorhaben, die in Spalte 2 und 3 des Anhanges 1 angeführt sind, ist das vereinfachte Verfahren durchzuführen. Im vereinfachten Verfahren sind § 3a Abs. 2, § 6 Abs. 1 Z 1 lit. d bis f, § 7 Abs. 2, § 12, § 13 Abs. 2, § 16 Abs. 2, § 20 Abs. 5 und § 21 nicht anzuwenden, stattdessen sind die Bestimmungen des § 3a Abs. 3, § 7 Abs. 3, § 12a und § 19 Abs. 2 anzuwenden.
+(2) Bei Vorhaben des Anhanges 1, die die dort festgelegten Schwellenwerte nicht erreichen oder Kriterien nicht erfüllen, die aber mit anderen Vorhaben in einem räumlichen Zusammenhang stehen und mit diesen gemeinsam den jeweiligen Schwellenwert erreichen oder das Kriterium erfüllen, hat die Behörde im Einzelfall festzustellen, ob auf Grund einer Kumulierung der Auswirkungen mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt zu rechnen und daher eine Umweltverträglichkeitsprüfung für das geplante Vorhaben durchzuführen ist. Eine Einzelfallprüfung ist nicht durchzuführen, wenn das beantragte Vorhaben eine Kapazität von weniger als 25% des Schwellenwertes aufweist. Bei der Entscheidung im Einzelfall sind die Kriterien des Abs. 4 Z 1 bis 3 zu berücksichtigen, Abs. 7 ist anzuwenden. Die Umweltverträglichkeitsprüfung ist im vereinfachten Verfahren durchzuführen.
+(3) Wenn ein Vorhaben einer Umweltverträglichkeitsprüfung zu unterziehen ist, sind die nach den bundes- oder landesrechtlichen Verwaltungsvorschriften, auch soweit sie im eigenen Wirkungsbereich der Gemeinde zu vollziehen sind, für die Ausführung des Vorhabens erforderlichen materiellen Genehmigungsbestimmungen von der Behörde (§ 39) in einem konzentrierten Verfahren mit anzuwenden (konzentriertes Genehmigungsverfahren).
+(4) Bei Vorhaben, für die in Spalte 3 des Anhanges 1 ein Schwellenwert in bestimmten schutzwürdigen Gebieten festgelegt ist, hat die Behörde bei Zutreffen dieses Tatbestandes im Einzelfall zu entscheiden, ob zu erwarten ist, dass unter Berücksichtigung des Ausmaßes und der Nachhaltigkeit der Umweltauswirkungen der schützenswerte Lebensraum (Kategorie B des Anhanges 2) oder der Schutzzweck, für den das schutzwürdige Gebiet (Kategorie A, C und D des Anhanges 2) festgelegt wurde, wesentlich beeinträchtigt wird. Bei dieser Prüfung sind schutzwürdige Gebiete der Kategorie A, C oder D des Anhanges 2 nur zu berücksichtigen, wenn sie am Tag der Einleitung des Verfahrens ausgewiesen oder in die Liste der Gebiete mit gemeinschaftlicher Bedeutung (Kategorie A des Anhanges 2) aufgenommen sind. Ist mit einer solchen Beeinträchtigung zu rechnen, ist eine Umweltverträglichkeitsprüfung durchzuführen. Abs. 7 (Feststellungsverfahren) ist anzuwenden. Bei der Entscheidung im Einzelfall hat die Behörde folgende Kriterien zu berücksichtigen:
+- 1. Merkmale des Vorhabens (Größe des Vorhabens, Kumulierung mit anderen Vorhaben, Nutzung der natürlichen Ressourcen, Abfallerzeugung, Umweltverschmutzung und Belästigungen, Unfallrisiko),
+- 2. Standort des Vorhabens (ökologische Empfindlichkeit unter Berücksichtigung bestehender Landnutzung, Reichtum, Qualität und Regenerationsfähigkeit der natürlichen Ressourcen des Gebietes, Belastbarkeit der Natur),
+- 3. Merkmale der potentiellen Auswirkungen des Vorhabens auf die Umwelt (Ausmaß der Auswirkungen, grenzüberschreitender Charakter der Auswirkungen, Schwere und Komplexität der Auswirkungen, Wahrscheinlichkeit von Auswirkungen, Dauer, Häufigkeit und Reversibilität der Auswirkungen) sowie Veränderung der Auswirkungen auf die Umwelt bei Verwirklichung des Vorhabens im Vergleich zu der Situation ohne Verwirklichung des Vorhabens. Bei Vorhaben der Spalte 3 des Anhanges 1 ist die Veränderung der Auswirkungen im Hinblick auf das schutzwürdige Gebiet maßgeblich.
+(5) Der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung nähere Einzelheiten über die Durchführung der Einzelfallprüfung gemäß Abs. 4 und gemäß § 3a Abs. 1 bis 3 regeln.
+(6) Vor Abschluss der Umweltverträglichkeitsprüfung oder der Einzelfallprüfung dürfen für Vorhaben, die einer Prüfung gemäß Abs. 1, 2 oder 4 unterliegen, Genehmigungen nicht erteilt werden und kommt nach Verwaltungsvorschriften getroffenen Anzeigen vor Abschluss der Umweltverträglichkeitsprüfung keine rechtliche Wirkung zu. Entgegen dieser Bestimmung erteilte Genehmigungen können von der gemäß § 40 Abs. 3 zuständigen Behörde innerhalb einer Frist von drei Jahren als nichtig erklärt werden.
+(7) Die Behörde hat auf Antrag des Projektwerbers/der Projektwerberin, einer mitwirkenden Behörde oder des Umweltanwaltes festzustellen, ob für ein Vorhaben eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen ist und welcher Tatbestand des Anhanges 1 oder des § 3a Abs. 1 bis 3 durch das Vorhaben verwirklicht wird. Diese Feststellung kann auch von Amts wegen erfolgen. Die Entscheidung ist in erster und zweiter Instanz jeweils innerhalb von sechs Wochen mit Bescheid zu treffen. Parteistellung haben der Projektwerber/die Projektwerberin, die mitwirkenden Behörden, der Umweltanwalt und die Standortgemeinde. Vor der Entscheidung ist das wasserwirtschaftliche Planungsorgan zu hören. Der wesentliche Inhalt der Entscheidungen einschließlich der wesentlichen Entscheidungsgründe sind von der Behörde in geeigneter Form kundzumachen oder zur öffentlichen Einsichtnahme aufzulegen.
+(8) Der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung jene Gebiete (Kategorie D des Anhanges 2) des jeweiligen Bundeslandes festlegen, in denen die Immissionsgrenzwerte des Immissionsschutzgesetzes-Luft, BGBl. I Nr. 115/1997, wiederholt oder auf längere Zeit überschritten werden.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40011079","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Änderungen**
+§ 3a. (1) Änderungen von Vorhaben, für die in Anhang 1 ein Änderungstatbestand festgelegt ist, sind einer Umweltverträglichkeitsprüfung zu unterziehen, wenn dieser Tatbestand erfüllt ist und die Behörde im Einzelfall feststellt, dass durch die Änderung mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt im Sinne des § 1 Z 1 zu rechnen ist.
+(2) Für Änderungen sonstiger in Spalte 1 des Anhanges 1 angeführten Vorhaben ist eine Umweltverträglichkeitsprüfung durchzuführen, wenn
+- 1. der Schwellenwert in Spalte 1 durch die bestehende Anlage bereits erreicht ist oder bei Verwirklichung der Änderung erreicht wird und durch die Änderung eine Kapazitätsausweitung von mindestens 50% dieses Schwellenwertes erfolgt oder
+- 2. eine Kapazitätsausweitung von mindestens 50% der bisher genehmigten Kapazität des Vorhabens erfolgt, falls in Spalte 1 des Anhanges 1 kein Schwellenwert angeführt ist,
+und die Behörde im Einzelfall feststellt, dass durch die Änderung mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt im Sinne des § 1 Z 1 zu rechnen ist.
+(3) Für Änderungen sonstiger in Spalte 2 oder 3 des Anhanges 1 angeführten Vorhaben ist eine Umweltverträglichkeitsprüfung nach dem vereinfachten Verfahren durchzuführen, wenn
+- 1. der in Spalte 2 oder 3 festgelegte Schwellenwert durch die bestehende Anlage bereits erreicht ist oder durch die Änderung erreicht wird und durch die Änderung eine Kapazitätsausweitung von mindestens 50% dieses Schwellenwertes erfolgt oder
+- 2. eine Kapazitätsausweitung von mindestens 50% der bisher genehmigten Kapazität des Vorhabens erfolgt, falls in Spalte 2 oder 3 kein Schwellenwert festgelegt ist,
+und die Behörde im Einzelfall feststellt, dass durch die Änderung mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt im Sinne des § 1 Z 1 zu rechnen ist.
+(4) Bei der Feststellung im Einzelfall gemäß Abs. 1 bis 3 hat die Behörde die in § 3 Abs. 4 Z 1 bis 3 angeführten Kriterien zu berücksichtigen. § 3 Abs. 7 ist anzuwenden.
+(5) Soweit nicht eine abweichende Regelung in Anhang 1 getroffen wurde, ist für die Beurteilung der UVP-Pflicht eines Änderungsprojektes gemäß Abs. 1 bis 3 die Summe der innerhalb der letzten fünf Jahre genehmigten kapazitätserweiternden Änderungen einschließlich der beantragten Kapazitätsausweitung heranzuziehen, wobei die beantragte Änderung eine Kapazitätsausweitung von mindestens 25% des Schwellenwertes oder, wenn kein Schwellenwert festgelegt ist, der bisher genehmigten Kapazität erreichen muss.
+(6) Bei Änderungen von Vorhaben des Anhanges 1, die die in Abs. 1 bis 5 angeführten Schwellenwerte nicht erreichen oder Kriterien nicht erfüllen, die aber mit anderen Vorhaben in einem räumlichen Zusammenhang stehen und mit diesen gemeinsam den jeweiligen Schwellenwert oder das Kriterium des Anhanges 1 erreichen oder erfüllen, hat die Behörde im Einzelfall festzustellen, ob auf Grund einer Kumulierung der Auswirkungen mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt zu rechnen und daher eine Umweltverträglichkeitsprüfung für die geplante Änderung durchzuführen ist. Eine Einzelfallprüfung ist nicht durchzuführen, wenn das beantragte Vorhaben eine Kapazität von weniger als 25% des Schwellenwertes aufweist. Bei der Entscheidung im Einzelfall sind die Kriterien des § 3 Abs. 4 Z 1 bis 3 zu berücksichtigen, § 3 Abs. 7 ist anzuwenden. Die Umweltverträglichkeitsprüfung ist im vereinfachten Verfahren durchzuführen.
+(7) Die Genehmigung der Änderung hat auch das bereits genehmigte Vorhaben soweit zu umfassen, als es wegen der Änderung zur Wahrung der in § 17 Abs. 1 bis 5 angeführten Interessen erforderlich ist.
+(8) Für Maßnahmen, die Gegenstand eines verwaltungsrechtlichen Anpassungs- oder Sanierungsverfahrens sind, ist keine Umweltverträglichkeitsprüfung durchzuführen. Für darüber hinausgehende Maßnahmen gelten die Abs. 1 bis 6 sinngemäß.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40011080","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **2. ABSCHNITT**
 **UMWELTVERTRÄGLICHKEITSPRÜFUNG UND KONZENTRIERTES**
 **GENEHMIGUNGSVERFAHREN**
-**Gegenstand der Umweltverträglichkeitsprüfung**
-§ 3. (1) Vorhaben, bei denen auf Grund ihrer Art, ihrer Größe oder ihres Standortes mit erheblichen Auswirkungen auf die Umwelt zu rechnen ist und die im Anhang 1 angeführt sind, sind nach Maßgabe der folgenden Bestimmungen einer Umweltverträglichkeitsprüfung zu unterziehen.
-(2) Wenn ein Vorhaben einer Umweltverträglichkeitsprüfung zu unterziehen ist, sind alle nach den Verwaltungsvorschriften, auch soweit sie im eigenen Wirkungsbereich der Gemeinde zu vollziehen sind, für die Ausführung des Vorhabens erforderlichen Genehmigungsverfahren von der Behörde (§ 39 Abs. 1) in einem konzentrierten Verfahren durchzuführen (konzentriertes Genehmigungsverfahren).
-(3) Für die im Anhang 1 angeführten Vorhaben und die dort festgelegten Änderungen dieser Vorhaben ist eine Umweltverträglichkeitsprüfung durchzuführen.
-(4) Für Änderungen einer im Anhang 1 angeführten bestehenden Anlage ist, sofern nicht Abs. 3 anzuwenden ist, eine Umweltverträglichkeitsprüfung nur dann durchzuführen, wenn
-- 1. durch die Änderung der Schwellenwert nach Anhang 1 erstmals überschritten wird und
-  - a) durch die Änderung eine Kapazitätsausweitung der bestehenden Anlage um mindestens 50% erfolgt oder
-  - b) die Summe der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragstellung 50% des im Anhang 1 festgelegten Schwellenwertes überschreitet;
-- 2. bei bestehenden Anlagen mit bereits über dem Schwellenwert nach Anhang 1 liegender Kapazität das Änderungsprojekt unter Einrechnung der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragstellung 50% des im Anhang 1 festgelegten Schwellenwertes überschreitet und durch die Änderung eine Kapazitätserweiterung um mindestens 25% erfolgt;
-- 3. bei der Änderung einer bestehenden Anlage, für die im Anhang 1 kein Schwellenwert festgelegt wurde, das Änderungsprojekt unter Einrechnung der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragstellung mindestens 50% des ursprünglich genehmigten Umfangs überschreitet.
-(5) Für Maßnahmen, die Gegenstand eines verwaltungsrechtlichen Anpassungs- oder Sanierungsverfahrens sind, ist keine Umweltverträglichkeitsprüfung durchzuführen, insbesondere für Sanierungen nach § 12 des Luftreinhaltegesetzes für Kesselanlagen, BGBl. Nr. 380/1988, nach den §§ 21a oder 33c des Wasserrechtsgesetzes 1959, BGBl. Nr. 215/1959, nach den §§ 79 oder 82 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, nach § 17 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1988 oder nach den §§ 202 oder 203 iVm § 146 des Berggesetzes 1975. Für darüber hinausgehende Maßnahmen gilt Abs. 4 sinngemäß.
-(6) Die Behörde hat auf Antrag des Projektwerbers/der Projektwerberin, einer mitwirkenden Behörde oder des Umweltanwaltes innerhalb von drei Monaten mit Bescheid festzustellen, ob für das Vorhaben eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen ist. Diese Feststellung kann auch von Amts wegen erfolgen. Parteistellung haben der Projektwerber/die Projektwerberin, die mitwirkende Behörde, der Umweltanwalt und die Standortgemeinde.
-(7) Vor Abschluß der Umweltverträglichkeitsprüfung dürfen für Vorhaben, die einer solchen Prüfung unterliegen, bei sonstiger Nichtigkeit keine Genehmigungen erteilt werden und kommt nach Verwaltungsvorschriften getroffenen Anzeigen vor Abschluß der Umweltverträglichkeitsprüfung keine rechtliche Wirkung zu.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12136677","since":"1994-07-01"} -->
-
-**Abklärung des Untersuchungsrahmens**
-§ 4. (1) Der Projektwerber/die Projektwerberin eines UVP-pflichtigen Vorhabens hat das Vorhaben mindestens sechs Monate vor der geplanten Antragstellung (§ 5) der Behörde unter Darlegung der Grundzüge des Vorhabens und Vorlage eines Konzepts für die Umweltverträglichkeitserklärung anzuzeigen.
-(2) Die Behörde hat eine vorläufige Prüfung dahingehend vorzunehmen,
-- 1. nach welchen Verwaltungsvorschriften Genehmigungen erforderlich sein werden,
-- 2. welche fachlich in Betracht kommenden Sachverständigen heranzuziehen sein werden und
-- 3. ob das vorgelegte Konzept für die Umweltverträglichkeitserklärung offensichtliche Mängel aufweist.
-(3) Bei dieser vorläufigen Prüfung können die in § 2 Abs. 1 Z 1 und 2 genannten Behörden mitwirken. Der Umweltanwalt, die Standortgemeinde und die an diese unmittelbar angrenzenden Gemeinden sind anzuhören. Zu diesem Zweck ist die Anzeige nach Abs. 1 samt Unterlagen von der Behörde unverzüglich an die mitwirkenden Behörden, den Umweltanwalt, die Standortgemeinde und die an diese unmittelbar angrenzenden Gemeinden zu übermitteln.
-(4) Werden offensichtliche Mängel des Vorhabens oder des Konzepts für die Umweltverträglichkeitserklärung festgestellt, sind diese dem Projektwerber/der Projektwerberin von der Behörde ehestmöglich mitzuteilen.
-(5) Die Behörde kann dem Projektwerber/der Projektwerberin die erforderliche Anzahl von Ausfertigungen der Unterlagen bekanntgeben.
-(6) Die Standortgemeinde und die an diese unmittelbar angrenzenden Gemeinden haben der Öffentlichkeit unverzüglich die Möglichkeit zu geben, innerhalb einer angemessenen, vier Wochen nicht übersteigenden Frist vom Vorhaben und vom Konzept der Umweltverträglichkeitserklärung Kenntnis zu nehmen und eine Stellungnahme abzugeben. Die Stellungnahmen sind der Behörde weiterzuleiten. Die Kosten für die ortsübliche Kundmachung und für die Auflage der Projektunterlagen sowie allenfalls erforderlicher Erörterungen sind von der Behörde dem Projektwerber/der Projektwerberin zum Ersatz vorzuschreiben.
+**Vorverfahren**
+§ 4. (1) Auf Antrag des Projektwerbers/der Projektwerberin ist ein Vorverfahren durchzuführen. Dem Antrag sind eine Darlegung der Grundzüge des Vorhabens und ein Konzept für die Umweltverträglichkeitserklärung anzuschließen.
+(2) Die Behörde hat gegenüber dem Projektwerber/der Projektwerberin zu den Unterlagen gemäß Abs. 1 ehestmöglich, spätestens aber drei Monate nach deren Einlangen, nach Beiziehung der mitwirkenden Behörden und allenfalls auch Dritter Stellung zu nehmen. Dabei sind insbesondere offensichtliche Mängel des Vorhabens oder des Konzeptes für die Umweltverträglichkeitserklärung (§ 6) aufzuzeigen und voraussichtlich zusätzlich erforderliche Angaben in der Umweltverträglichkeitserklärung anzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12136678","since":"1994-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40011081","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Einleitung der Umweltverträglichkeitsprüfung**
-§ 5. (1) Der Projektwerber/die Projektwerberin eines Vorhabens, für das gemäß § 3 eine Umweltverträglichkeitsprüfung durchzuführen ist, hat bei der Behörde einen Genehmigungsantrag einzubringen, der die nach den Verwaltungsvorschriften für die Genehmigung des Vorhabens erforderlichen Anträge, Anzeigen, Angaben und Unterlagen, gegliedert nach den einzelnen Verwaltungsvorschriften, und die Umweltverträglichkeitserklärung (§ 6) in der jeweils erforderlichen Anzahl enthält. Projektunterlagen, die nach Auffassung des Projektwerbers/der Projektwerberin Geschäfts- oder Betriebsgeheimnisse enthalten, sind besonders zu kennzeichnen.
-(2) Ergibt sich im Zuge des Genehmigungsverfahrens, daß für das Vorhaben weitere Anträge erforderlich sind, so hat der Projektwerber/die Projektwerberin den Genehmigungsantrag um diese Anträge zu ergänzen.
-(3) Fehlen im Genehmigungsantrag Anträge nach solchen Verwaltungsvorschriften, die dem Schutz von öffentlichen Interessen dienen, die auch im Rahmen der Umweltverträglichkeitsprüfung zu beurteilen sind, und holt der Projektwerber/die Projektwerberin solche Anträge nicht innerhalb einer angemessenen, von der Behörde zu bestimmenden Frist nach, ist der Genehmigungsantrag ohne weiteres Verfahren zurückzuweisen.
-(4) Die Behörde hat unverzüglich den mitwirkenden Behörden den Genehmigungsantrag, die sie betreffenden Projektunterlagen und die Umweltverträglichkeitserklärung zur Stellungnahme zu übermitteln. Die Behörden gemäß § 2 Abs. 1 Z 1 und 2 können an der fachlichen und rechtlichen Beurteilung des Vorhabens im erforderlichen Ausmaß mitwirken und Vorschläge für die Auswahl der jeweiligen Fachgutachter/innen erstatten.
-(5) Dem Umweltanwalt, der Standortgemeinde und den an diese unmittelbar angrenzenden Gemeinden sowie dem Bundesministerium für Umwelt, Jugend und Familie ist jedenfalls unverzüglich je eine Ausfertigung der Umweltverträglichkeitserklärung zu übermitteln. Diese können innerhalb von vier Wochen Stellung nehmen.
-(6) Sind die Angaben in der Umweltverträglichkeitserklärung unvollständig, so hat die Behörde ohne unnötigen Aufschub nach Erhalt der Umweltverträglichkeitserklärung dem Projektwerber/der Projektwerberin die Vorlage weiterer Angaben vorzuschreiben.
-(7) Der Antrag ist in jeder Lage des Verfahrens abzuweisen, wenn sich im Zuge des Verfahrens auf unzweifelhafte Weise ergibt, daß das Vorhaben bestimmten Genehmigungsvoraussetzungen in einem Maße zuwiderläuft, daß diese Mängel durch Auflagen, Bedingungen, Befristungen oder Projektmodifikationen nicht behoben werden können.
+§ 5. (1) Der Projektwerber/die Projektwerberin eines Vorhabens, für das gemäß §§ 3 oder 3a eine Umweltverträglichkeitsprüfung durchzuführen ist, hat bei der Behörde einen Genehmigungsantrag einzubringen, der die nach den Verwaltungsvorschriften für die Genehmigung des Vorhabens erforderlichen Unterlagen und die Umweltverträglichkeitserklärung in der jeweils erforderlichen Anzahl enthält. Der Projektwerber/die Projektwerberin hat auch anzugeben, ob und in welcher Weise er/sie die Öffentlichkeit vom Vorhaben informiert hat. Projektunterlagen, die nach Auffassung des Projektwerbers/der Projektwerberin Geschäfts- oder Betriebsgeheimnisse enthalten, sind besonders zu kennzeichnen.
+(2) Fehlen im Genehmigungsantrag Unterlagen gemäß Abs. 1 oder sind die Angaben in der Umweltverträglichkeitserklärung unvollständig, so hat die Behörde, auch wenn sich dies erst im Zuge des Genehmigungsverfahrens ergibt, dem Projektwerber/der Projektwerberin gemäß § 13 Abs. 3 AVG die Ergänzung des Genehmigungsantrages oder der Umweltverträglichkeitserklärung aufzutragen.
+(3) Die Behörde hat unverzüglich den mitwirkenden Behörden den Genehmigungsantrag, die sie betreffenden Projektunterlagen und die Umweltverträglichkeitserklärung zur Stellungnahme zu übermitteln. Die Behörden gemäß § 2 Abs. 1 Z 1 und 2 haben an der fachlichen und rechtlichen Beurteilung des Vorhabens im erforderlichen Ausmaß mitzuwirken und Vorschläge für die erforderlichen Fachbereiche und jeweiligen Fachgutachter/innen zu erstatten.
+(4) Dem Umweltanwalt, der Standortgemeinde sowie dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist jedenfalls unverzüglich die Umweltverträglichkeitserklärung zu übermitteln. Diese können dazu Stellung nehmen.
+(5) Sonstige Formalparteien und Amtsstellen, die nach den anzuwendenden Verwaltungsvorschriften zu beteiligen sind, hat die Behörde über das Einlangen des Genehmigungsantrages zu informieren. Sind in den anzuwendenden Verwaltungsvorschriften Gutachten ausdrücklich vorgesehen, sind diese einzuholen.
+(6) Der Antrag ist in jeder Lage des Verfahrens abzuweisen, wenn sich im Zuge des Verfahrens auf unzweifelhafte Weise ergibt, dass das Vorhaben bestimmten Genehmigungsvoraussetzungen in einem Maße zuwiderläuft, dass diese Mängel durch Auflagen, Bedingungen, Befristungen, Projektmodifikationen oder Ausgleichsmaßnahmen nicht behoben werden können.
+(7) Ergänzend zu § 39 Abs. 2 zweiter Satz AVG kann die Behörde von Amts wegen oder auf Antrag eines Projektwerbers/einer Projektwerberin bestimmen, dass für zwei oder mehrere im Anhang 1 angeführte Vorhaben, die in einem räumlichen Zusammenhang stehen, die Umweltverträglichkeitsprüfung (Umweltverträglichkeitsgutachten oder zusammenfassende Bewertung, Stellungnahmen, Konsultationen nach § 10, allfällige öffentliche Erörterung) gemeinsam durchzuführen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12136679","since":"1994-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40011082","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Umweltverträglichkeitserklärung**
 § 6. (1) Die Umweltverträglichkeitserklärung hat folgende Angaben zu enthalten:
 - 1. Beschreibung des Vorhabens nach Standort, Art und Umfang, insbesondere:
-  - a) Beschreibung des gesamten Vorhabens einschließlich der Infrastruktur und des Raumbedarfs während der Errichtung und des Betriebes sowie des Zusammenhangs mit anderen Anlagen oder Anlagenteilen;
-  - b) Beschreibung der wichtigsten Merkmale der Produktions- oder Verarbeitungsprozesse, insbesondere hinsichtlich Art und Menge (Kapazität) der verwendeten Materialien;
-  - c) Art, Menge und Qualität der zu erwartenden Rückstände und Emissionen (Belastung des Wassers, der Luft und des Bodens, Lärm, Erschütterungen, Licht, Wärme, Strahlung usw.), die sich aus der Verwirklichung und dem Betrieb des Vorhabens ergehen;
-  - d) die durch das Vorhaben entstehende Immissionszunahme und die dadurch zu erwartende Gesamtimmissionssituation, sofern Daten über bestehende Immissionsbelastungen verfügbar sind oder eine Erhebung im Hinblick auf die Art oder Größe des Vorhabens oder die Bedeutung der zu erwartenden Auswirkungen zumutbar ist;
+  - a) Beschreibung der physischen Merkmale des gesamten Vorhabens einschließlich des Bedarfs an Grund und Boden während des Bauens und des Betriebes;
+  - b) Beschreibung der wichtigsten Merkmale der Produktions- oder Verarbeitungsprozesse, insbesondere hinsichtlich Art und Menge der verwendeten Materialien;
+  - c) Art und Menge der zu erwartenden Rückstände und Emissionen (Belastung des Wassers, der Luft und des Bodens, Lärm, Erschütterungen, Licht, Wärme, Strahlung usw.), die sich aus der Verwirklichung und dem Betrieb ergeben;
+  - d) die durch das Vorhaben entstehende Immissionszunahme;
   - e) Energiebedarf, aufgeschlüsselt nach Energieträgern;
   - f) Bestanddauer des Vorhabens und Maßnahmen zur Nachsorge sowie allfällige Maßnahmen zur Beweissicherung und zur begleitenden Kontrolle.
-- 2. Eine Übersicht über die wichtigsten anderen vom Projektwerber/von der Projektwerberin geprüften Lösungsmöglichkeiten und Angabe der wesentlichen Auswahlgründe im Hinblick auf die Umweltauswirkungen; im Fall des § 1 Abs. 1 Z 4 die vom Projektwerber/von der Projektwerberin geprüften Standort- oder Trassenvarianten;
-- 3. Beschreibung der vom Vorhaben voraussichtlich beeinträchtigten Umwelt, wozu insbesondere die Menschen, Tiere und Pflanzen, der Boden, das Wasser, die Luft, das Klima, Biotope und Ökosysteme, die Landschaft und die Sachgüter einschließlich der Kulturgüter sowie die Arbeitsumwelt gehören.
-- 4. Beschreibung der zu erwartenden wesentlichen negativen und positiven Auswirkungen des Vorhabens auf die Umwelt, einschließlich der Wechselwirkung zwischen den einzelnen Auswirkungen und der Auswirkungen auf das Raumgefüge, infolge
+- 2. Eine Übersicht über die wichtigsten anderen vom Projektwerber/von der Projektwerberin geprüften Lösungsmöglichkeiten und Angabe der wesentlichen Auswahlgründe im Hinblick auf die Umweltauswirkungen; im Fall des § 1 Abs. 1 Z 4 die vom Projektwerber/von der Projektwerberin geprüften Standort- oder Trassenvarianten.
+- 3. Beschreibung der möglicherweise vom Vorhaben erheblich beeinträchtigten Umwelt, wozu insbesondere die Menschen, Tiere, Pflanzen und deren Lebensräume, der Boden, das Wasser, die Luft, das Klima, die Landschaft und die Sachgüter einschließlich der Kulturgüter sowie die Wechselwirkungen zwischen diesen Schutzgütern gehören.
+- 4. Beschreibung der möglichen erheblichen Auswirkungen des Vorhabens auf die Umwelt, infolge
   - a) des Vorhandenseins des Vorhabens,
   - b) der Nutzung der natürlichen Ressourcen,
   - c) der Emission von Schadstoffen, der Verursachung von Belästigungen und der Art, Menge und Entsorgung von Abfällen
 sowie Angaben über die zur Abschätzung der Umweltauswirkungen angewandten Methoden.
-- 5. Beschreibung der Maßnahmen, mit denen wesentliche nachteilige Auswirkungen des Vorhabens auf die Umwelt vermieden, eingeschränkt oder, soweit möglich, ausgeglichen werden sollen, insbesondere auch Angaben über Emissionsverringerung, Rohstoff- und Energieeinsparung, Abfallvermeidung, -trennung, -verwertung, -behandlung und -entsorgung, insbesondere den Verbleib der Rückstände bzw. Reststoffe, sowie Maßnahmen zur Vermeidung oder Eindämmung von Störfällen und zum Arbeitnehmerschutz.
-- 6. Eine allgemeinverständliche Zusammenfassung der Informationen gemäß Z 1 bis 5.
-- 7. Darstellung und Begründung allfälliger Schwierigkeiten (insbesondere technische Lücken oder fehlende Daten) des Projektwerbers/der Projektwerberin bei der Zusammenstellung der geforderten Angaben.
-(2) Der/die Bundesminister/in für Umwelt, Jugend und Familie kann durch Verordnung für einzelne Arten von Vorhaben nähere Bestimmungen über die gemäß Abs. 1 vorzulegenden Angaben erlassen.
+- 5. Beschreibung der Maßnahmen, mit denen wesentliche nachteilige Auswirkungen des Vorhabens auf die Umwelt vermieden, eingeschränkt oder, soweit möglich, ausgeglichen werden sollen.
+- 6. Eine allgemein verständliche Zusammenfassung der Informationen gemäß Z 1 bis 5.
+- 7. Kurze Angabe allfälliger Schwierigkeiten (insbesondere technische Lücken oder fehlende Daten) des Projektwerbers/der Projektwerberin bei der Zusammenstellung der geforderten Angaben.
+(2) Sind einzelne Angaben nach Abs. 1 für das Vorhaben nicht relevant oder ist deren Vorlage im Hinblick auf den Kenntnisstand und die Prüfungsmethoden dem Projektwerber/der Projektwerberin billigerweise nicht zumutbar, so kann davon abgesehen werden. Dies ist in der Umweltverträglichkeitserklärung anzuführen und zu begründen. § 5 Abs. 2 bleibt unberührt.
+(3) Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung für einzelne Arten von Vorhaben nähere Bestimmungen über die gemäß Abs. 1 vorzulegenden Angaben erlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12136680","since":"1994-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40011083","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Zeitplan**
-§ 7. (1) Die Behörde hat nach Anhörung der mitwirkenden Behörden und des Projektwerbers/der Projektwerberin einen Zeitplan für den Ablauf des Verfahrens zu erstellen, in dem für die einzelnen Verfahrensschritte unter Berücksichtigung der durch Art, Größe und Standort des Vorhabens notwendigen Erhebungen und Untersuchungen Fristen festgelegt werden.
-(2) Die Behörde hat die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens aber 18 Monate nach Antragstellung, zu treffen. Die Frist verlängert sich um sechs Monate, wenn die in § 4 vorgesehene Anzeige nicht erfolgt ist.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR12136681","since":"1994-07-01"} -->
-
-**Vorläufige Gutachterliste und Untersuchungsrahmen**
-§ 8. Die Behörde hat unter Bedachtnahme auf die Vorschläge der mitwirkenden Behörden eine Liste der voraussichtlich zu betrauenden Fachgutachter/innen und einen Untersuchungsrahmen für das Umweltverträglichkeitsgutachten zu erstellen.
+§ 7. (1) Die Behörde hat einen Zeitplan für den Ablauf des Verfahrens zu erstellen, in dem für die einzelnen Verfahrensschritte unter Berücksichtigung der durch Art, Größe und Standort des Vorhabens notwendigen Erhebungen und Untersuchungen Fristen festgelegt werden.
+(2) Bei Vorhaben, die in Spalte 1 des Anhanges 1 angeführt sind, hat die Behörde erster Instanz die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens neun Monate nach Antragstellung zu treffen.
+(3) Bei Vorhaben, die in Spalte 2 oder 3 des Anhanges 1 angeführt sind, hat die Behörde die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens sechs Monate nach Antragstellung zu treffen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12136682","since":"1994-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40011084","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Öffentliche Auflage**
-§ 9. (1) Die Behörde hat der Standortgemeinde und der Bezirksverwaltungsbehörde, in deren Wirkungsbereich das Vorhaben zur Ausführung kommen soll, je eine Ausfertigung der im § 5 Abs. 1 und § 8 genannten Unterlagen zu übermitteln. Die Antragsunterlagen, die Umweltverträglichkeitserklärung, die vorläufige Gutachterliste, der Untersuchungsrahmen und allfällige bereits eingelangte Stellungnahmen sind von der Bezirksverwaltungsbehörde und der Gemeinde mindestens sechs Wochen lang zur öffentlichen Einsicht aufzulegen. Jedermann kann sich davon an Ort und Stelle Abschriften anfertigen oder auf eigene Kosten Kopien anfertigen oder anfertigen lassen.
-(2) Die Behörde hat das Vorhaben durch Anschlag in der Standortgemeinde und den an diese unmittelbar angrenzenden Gemeinden sowie in der für amtliche Kundmachungen des Landes bestimmten Zeitung, einer regionalen Tageszeitung und gegebenenfalls auf andere geeignete Weise kundzumachen.
-(3) Die Kundmachung hat zu enthalten:
-- 1. Eine Darstellung der wesentlichen Punkte des Vorhabens;
-- 2. Ort und Zeit der möglichen Einsichtnahme;
-- 3. einen Hinweis darauf, in welcher Frist und in welcher Form Stellungnahmen abgegeben werden können und an welche Behörde diese zu richten sind;
-- 4. einen Hinweis darauf, daß Bürgerinitiativen gemäß § 19 Abs. 4 Parteistellung haben.
-(4) Jedermann kann innerhalb einer Frist von sechs Wochen ab dem Beginn der öffentlichen Auflage zum Vorhaben, zur Umweltverträglichkeitserklärung, zur vorläufigen Gutachterliste und zum Entwurf des Untersuchungsrahmens eine schriftliche Stellungnahme an die Behörde abgeben.
-(5) Ist der Projektwerber/die Projektwerberin der Anzeigepflicht nach § 4 Abs. 1 nicht nachgekommen, so verlängert sich die in Abs. 1 und 4 vorgesehene Frist um vier Wochen.
+§ 9. (1) Die Behörde hat der Standortgemeinde eine Ausfertigung des Genehmigungsantrages, der im § 5 Abs. 1 genannten Unterlagen und der Umweltverträglichkeitserklärung zu übermitteln. Diese sind bei der Behörde und bei der Gemeinde mindestens sechs Wochen lang zur öffentlichen Einsicht aufzulegen. § 44b Abs. 2 zweiter und dritter Satz AVG sind anzuwenden.
+(2) Bei Vorhaben, die sich auf mindestens fünf Standortgemeinden erstrecken, ist es zulässig, die in Abs. 1 genannten Unterlagen nur bei der Behörde, in der Bezirksverwaltungsbehörde und in einer von der Behörde zu bestimmenden Standortgemeinde für jeden vom Vorhaben berührten Bezirk aufzulegen.
+(3) Die Behörde hat das Vorhaben gemäß § 44a Abs. 3 AVG kundzumachen. Diese Kundmachung hat jedenfalls zu enthalten:
+- 1. den Gegenstand des Antrages und eine Beschreibung des Vorhabens,
+- 2. Ort und Zeit der möglichen Einsichtnahme und
+- 3. einen Hinweis auf die gemäß Abs. 4 jedermann offen stehende Möglichkeit zur Stellungnahme und darauf, dass Bürgerinitiativen gemäß § 19 Partei- oder Beteiligtenstellung haben.
+Der Termin der mündlichen Verhandlung (§ 16) kann in einem mit dem Vorhaben kundgemacht werden.
+(4) Jedermann kann innerhalb der Auflagefrist gemäß Abs. 1 zum Vorhaben und zur Umweltverträglichkeitserklärung eine schriftliche Stellungnahme an die Behörde abgeben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12136683","since":"1994-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40011085","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Grenzüberschreitende Umweltauswirkungen**
-§ 10. (1) Wenn das Vorhaben erhebliche Auswirkungen auf die Umwelt eines anderen Staates haben könnte, oder wenn ein Staat, der von den Auswirkungen des Vorhabens betroffen sein könnte, ein diesbezügliches Ersuchen stellt, hat die Behörde
-- 1. diesen Staat so früh wie möglich, spätestens jedoch wenn die Öffentlichkeit informiert wird, über das Vorhaben zu benachrichtigen, wobei verfügbare Informationen über mögliche grenzüberschreitende Auswirkungen beizuschließen sind,
-- 2. ihn über den Ablauf des UVP-Verfahrens zu informieren,
-- 3. ihm die Umweltverträglichkeitserklärung zuzuleiten und unter Einräumung einer angemessenen Frist die Möglichkeit zur Stellungnahme zu geben und
-- 4. ihm das Umweltverträglichkeitsgutachten zu übermitteln.
-(2) Auf Grundlage der übermittelten Unterlagen und der Ergebnisse des Umweltverträglichkeitsgutachtens sind erforderlichenfalls Konsultationen über mögliche grenzüberschreitende Auswirkungen und allfällige Maßnahmen zur Vermeidung oder Verminderung von schädlichen grenzüberschreitenden Umweltauswirkungen zu führen.
-(3) Die Entscheidung über den Genehmigungsantrag ist dem betroffenen Staat zu übermitteln.
-(4) Für die Bestimmungen der Abs. 1 bis 3 gilt hinsichtlich Staaten, die nicht Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, der Grundsatz der Gegenseitigkeit.
-(5) Werden im Rahmen eines in einem anderen Staat durchgeführten UVP-Verfahrens Unterlagen über die Umweltauswirkungen eines Vorhabens im Ausland, das erhebliche Auswirkungen auf die Umwelt in Österreich haben könnte, übermittelt und ist auf Grund völkerrechtlicher Verpflichtungen eine Bürgerbeteiligung durchzuführen, so ist von der örtlich zuständigen Behörde gemäß § 9 vorzugehen. Eingelangte Stellungnahmen und auf Ersuchen des anderen Staates auch Informationen über die möglicherweise betroffene Umwelt sind von der Behörde dem Staat, in dem das Vorhaben verwirklicht werden soll, zu übermitteln.
-(6) Besondere staatsvertragliche Regelungen bleiben unberührt.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12136684","since":"1994-07-01"} -->
-
-**Betrauung der Sachverständigen und Erstellung des Prüfbuches**
-§ 11. (1) Die Behörde hat nach Anhörung der mitwirkenden Behörden, des Umweltanwaltes und der Parteien nach § 19 Abs. 4 und unter Würdigung der nach § 9 Abs. 4 eingelangten Stellungnahmen Sachverständige der betroffenen Fachgebiete mit der Erstellung der für das Umweltverträglichkeitsgutachten sowie für die fachliche Beurteilung des Vorhabens nach den jeweils anzuwendenden Verwaltungsvorschriften notwendigen Teilgutachten und der Mitarbeit an der Erstellung des Umweltverträglichkeitsgutachtens zu beauftragen.
-(2) Die Beiziehung von nichtamtlichen Sachverständigen ist auch ohne das Vorliegen der Voraussetzungen des § 52 AVG zulässig. Es können auch fachlich einschlägige private Anstalten, private Institute oder Unternehmen als Sachverständige bestellt werden.
-(3) Unter Berücksichtigung der Anforderungen an das Umweltverträglichkeitsgutachten in § 12 und der Genehmigungsvoraussetzungen gemäß § 17 ist von der Behörde für das Vorhaben auf der Basis des Untersuchungsrahmens und der dazu eingegangenen Stellungnahmen ein Prüfbuch zu erstellen, In dem die einzelnen Untersuchungsgebiete für die Teilgutachten mit den Fragestellungen an die jeweiligen Gutachter/innen festgehalten werden und ein Zeitplan für die Erarbeitung der Teilgutachten und des Gesamtgutachtens festgelegt wird. Im Prüfbuch ist auch festzuhalten, inwieweit mehrere Sachverständige in bestimmten Fachbereichen zusammenzuarbeiten haben. Eine Ausfertigung des Prüfbuches ist dem Bundesministerium für Umwelt, Jugend und Familie zu übermitteln.
+§ 10. (1) Wenn das Vorhaben erhebliche Auswirkungen auf die Umwelt eines anderen Staates haben könnte oder wenn ein Staat, der von den Auswirkungen des Vorhabens betroffen sein könnte, ein diesbezügliches Ersuchen stellt, hat die Behörde
+- 1. diesen Staat so früh wie möglich, spätestens jedoch wenn die Öffentlichkeit informiert wird, über das Vorhaben zu benachrichtigen, wobei eine Beschreibung des Vorhabens sowie verfügbare Informationen über mögliche grenzüberschreitende Auswirkungen beizuschließen sind,
+- 2. ihn über den Ablauf des UVP-Verfahrens zu informieren und ihm eine angemessene Frist für die Mitteilung einzuräumen, ob er am UVP-Verfahren teilzunehmen wünscht oder nicht.
+(2) Teilt der Staat mit, dass er am UVP-Verfahren teilzunehmen wünscht, ist ihm
+- 1. die Umweltverträglichkeitserklärung zuzuleiten,
+- 2. unter Einräumung einer angemessenen Frist die Möglichkeit zur Stellungnahme zu geben, wobei diese Frist so zu bemessen ist, dass es dem Staat auch ermöglicht wird, die Antragsunterlagen der Öffentlichkeit zugänglich zu machen und ihr Gelegenheit zur Stellungnahme zu geben, und
+- 3. das Umweltverträglichkeitsgutachten oder die zusammenfassende Bewertung zu übermitteln.
+(3) Auf Grundlage der übermittelten Unterlagen und der Ergebnisse des Umweltverträglichkeitsgutachtens oder der zusammenfassenden Bewertung sind erforderlichenfalls Konsultationen über mögliche grenzüberschreitende Auswirkungen und allfällige Maßnahmen zur Vermeidung oder Verminderung von schädlichen grenzüberschreitenden Umweltauswirkungen zu führen. Diese Konsultationen haben tunlichst im Wege der durch zwischenstaatliche Übereinkommen bereits eingerichteten Stellen im Rahmen ihrer Zuständigkeiten, insbesondere der Grenzgewässerkommissionen, zu erfolgen. Bezüglich der Dauer der Konsultationsphase ist ein angemessener Zeitrahmen zu vereinbaren.
+(4) Die Entscheidung über den Genehmigungsantrag ist dem betroffenen Staat zu übermitteln.
+(5) Für die Bestimmungen der Abs. 1 bis 4 gilt hinsichtlich Staaten, die nicht Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, der Grundsatz der Gegenseitigkeit.
+(6) Werden im Rahmen eines in einem anderen Staat durchgeführten UVP-Verfahrens Unterlagen über die Umweltauswirkungen eines Vorhabens im Ausland, das erhebliche Auswirkungen auf die Umwelt in Österreich haben könnte, übermittelt und ist auf Grund völkerrechtlicher Verpflichtungen eine Beteiligung der Öffentlichkeit durchzuführen, so ist von der örtlich zuständigen Behörde gemäß § 9 vorzugehen, wobei sich die Dauer der Auflagefrist nach den Bestimmungen jenes Staates richtet, in dem das Vorhaben zur Ausführung gelangen soll. Anderen in ihrem umweltbezogenen Aufgabenbereich berührten Behörden ist die Möglichkeit zur Stellungnahme zu geben. Eingelangte Stellungnahmen und auf Ersuchen des anderen Staates auch Informationen über die möglicherweise betroffene Umwelt sind von der Behörde dem Staat, in dem das Vorhaben verwirklicht werden soll, zu übermitteln.
+(7) Besondere staatsvertragliche Regelungen bleiben unberührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12136685","since":"1994-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40011086","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Umweltverträglichkeitsgutachten**
-§ 12. (1) Die Behörde hat auf der Basis der Teilgutachten und der Umweltverträglichkeitserklärung die Erstellung eines umfassenden Umweltverträglichkeitsgutachtens durch die Sachverständigen zu veranlassen. Im Umweltverträglichkeitsgutachten sind auch abweichende Auffassungen von am Gesamtgutachten mitwirkenden Sachverständigen festzuhalten.
-(2) Die vom Projektwerber/von der Projektwerberin im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren vorgelegten oder sonstige zum selben Vorhaben oder zum Standort vorliegende Gutachten sind bei der Erstellung des Umweltverträglichkeitsgutachtens mitzuberücksichtigen.
-(3) Das Umweltverträglichkeitsgutachten hat
-- 1. die Auswirkungen des Vorhabens gemäß § 1 Abs. 1 nach dem Stand von Wissenschaft und Technik in einer umfassenden und integrativen Gesamtschau darzulegen,
-- 2. sich mit den gemäß § 9 Abs. 4 und § 10 vorgelegten Stellungnahmen fachlich auseinanderzusetzen, wobei gleichgerichtete oder zum gleichen Themenbereich eingelangte Stellungnahmen zusammen behandelt werden können,
-- 3. Vorschläge für Maßnahmen gemäß § 1 Abs. 1 Z 2 auch unter Berücksichtigung des Arbeitnehmerschutzes zu machen,
+§ 12. (1) Für Vorhaben der Spalte 1 des Anhanges 1 hat die Behörde Sachverständige der betroffenen Fachgebiete mit der Erstellung eines Umweltverträglichkeitsgutachtens zu beauftragen. Im Umweltverträglichkeitsgutachten sind auch abweichende Auffassungen von mitwirkenden Sachverständigen festzuhalten.
+(2) Die Beiziehung von nicht amtlichen Sachverständigen ist auch ohne das Vorliegen der Voraussetzungen des § 52 Abs. 2 bis 4 AVG zulässig. Es können auch fachlich einschlägige Anstalten, Institute oder Unternehmen als Sachverständige bestellt werden.
+(3) Die vom Projektwerber/der Projektwerberin im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren vorgelegten oder sonstige der Behörde zum selben Vorhaben oder zum Standort vorliegende Gutachten und Unterlagen sind bei der Erstellung des Umweltverträglichkeitsgutachtens mit zu berücksichtigen.
+(4) Das Umweltverträglichkeitsgutachten hat
+- 1. die Auswirkungen des Vorhabens gemäß § 1 nach dem Stand der Technik und dem Stand der sonst in Betracht kommenden Wissenschaften in einer umfassenden und zusammenfassenden Gesamtschau und unter Berücksichtigung der Genehmigungskriterien des § 17 darzulegen,
+- 2. sich mit den gemäß § 5 Abs. 3 und 4, § 9 Abs. 4 und § 10 vorgelegten Stellungnahmen fachlich auseinander zu setzen, wobei gleichgerichtete oder zum gleichen Themenbereich eingelangte Stellungnahmen zusammen behandelt werden können,
+- 3. Vorschläge für Maßnahmen gemäß § 1 Abs. 1 Z 2 auch unter Berücksichtigung des Arbeitnehmer/innen/schutzes zu machen,
 - 4. Darlegungen gemäß § 1 Abs. 1 Z 3 und 4 zu enthalten und
-- 5. fachliche Aussagen zu den zu erwartenden Auswirkungen des Vorhabens auf die Entwicklung des Raumes unter Berücksichtigung öffentlicher Konzepte und Pläne zu enthalten.
-(4) Weiters sind Vorschläge zur Beweissicherung, zur begleitenden und zur nachsorgenden Kontrolle nach Betriebsende zu machen.
-(5) Dem Umweltverträglichkeitsgutachten ist eine allgemeinverständliche Zusammenfassung anzuschließen.
-(6) Der Projektwerber/die Projektwerberin hat der Behörde und den Sachverständigen alle für die Erstellung der Gutachten erforderlichen Auskünfte zu erteilen.
+- 5. fachliche Aussagen zu den zu erwartenden Auswirkungen des Vorhabens auf die Entwicklung des Raumes unter Berücksichtigung öffentlicher Konzepte und Pläne und im Hinblick auf eine nachhaltige Nutzung von Ressourcen zu enthalten.
+(5) Weiters sind Vorschläge zur Beweissicherung, zur begleitenden und zur nachsorgenden Kontrolle nach Stilllegung zu machen.
+(6) Das Umweltverträglichkeitsgutachten hat eine allgemein verständliche Zusammenfassung zu enthalten.
+(7) Der Projektwerber/die Projektwerberin hat der Behörde und den Sachverständigen alle für die Erstellung der Gutachten erforderlichen Auskünfte zu erteilen.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40011112","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Zusammenfassende Bewertung der Umweltauswirkungen**
+§ 12a. Für Vorhaben, die in Spalte 2 oder 3 des Anhanges 1 angeführt sind, hat die Behörde, aufbauend auf den im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren erstellten oder vorgelegten oder sonstigen der Behörde zum selben Vorhaben oder zum Standort vorliegenden Gutachten und Unterlagen sowie den eingelangten Stellungnahmen und unter Berücksichtigung der Genehmigungskriterien des § 17 eine zusammenfassende Bewertung der Umweltauswirkungen vorzunehmen. § 12 Abs. 2 und 7 ist mit der Maßgabe anzuwenden, dass an Stelle eines Umweltverträglichkeitsgutachtens eine zusammenfassende Bewertung erstellt wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12136686","since":"1994-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40011115","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
-**Information über das Umweltverträglichkeitsgutachten**
-§ 13. (1) Dem Projektwerber/der Projektwerberin, den mitwirkenden Behörden und dem Umweltanwalt ist das Umweltverträglichkeitsgutachten unverzüglich zu übermitteln. Den sonstigen Beteiligten ist die Zusammenfassung des Umweltverträglichkeitsgutachtens (§ 12 Abs. 5) zu übermitteln. Die Behörde kann den Parteien die Möglichkeit einräumen, zu den Teilgutachten Stellung zu nehmen.
-(2) Das Umweltverträglichkeitsgutachten ist unverzüglich in der Bezirksverwaltungsbehörde und in der Standortgemeinde zur öffentlichen Einsicht aufzulegen. Die Auflage hat mindestens vier Wochen und jedenfalls bis zum Ende der öffentlichen Erörterung (§ 14) zu erfolgen. Jedermann kann sich vom Umweltverträglichkeitsgutachten an Ort und Stelle Abschriften selbst anfertigen oder auf eigene Kosten Kopien anfertigen oder anfertigen lassen.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12136687","since":"1994-07-01"} -->
-
-**Öffentliche Erörterung**
-§ 14. (1) Spätestens sechs Wochen nach Einlangen des Umweltverträglichkeitsgutachtens hat die Behörde eine öffentliche Erörterung des Vorhabens und seiner Auswirkungen sowie des Umweltverträglichkeitsgutachtens durchzuführen.
-(2) Ort und Zeit dieser öffentlichen Erörterung sind mindestens drei Wochen vorher von der Behörde in einer dem § 9 Abs. 2 entsprechenden Weise öffentlich kundzumachen. Der Projektwerber/die Projektwerberin, die mitwirkenden Behörden, die Parteien nach § 19 Abs. 3 und 4 und die Eigentümer/innen der betroffenen und der unmittelbar angrenzenden Grundstücke sind zu laden.
-(3) Der öffentlichen Erörterung sind auch die Sachverständigen (§ 11) beizuziehen.
-(4) Bei der öffentlichen Erörterung hat jedermann die Möglichkeit, sich zum Vorhaben und seinen Auswirkungen sowie zum Umweltverträglichkeitsgutachten zu äußern und Fragen zu stellen. Der Verhandlungsleiter/die Verhandlungsleiterin hat die öffentliche Erörterung so zu leiten, daß ohne Abschweifungen, Weitläufigkeiten oder Wiederholungen die wesentlichen fachlichen Gesichtspunkte des Vorhabens und seiner Auswirkungen, insbesondere auf die Umwelt, besprochen werden können. Dem Projektwerber/der Projektwerberin steht das Recht der Stellungnahme zu den einzelnen Vorbringen zu.
-(5) Der Verhandlungsleiter/die Verhandlungsleiterin kann anordnen, daß für Wortmeldungen eine schriftliche Anmeldung unter Bekanntgabe des Namens und des Themas erfolgen muß. Der Verhandlungsleiter/die Verhandlungsleiterin bestimmt die Reihenfolge der zu behandelnden Fragen und der zu hörenden Personen. Gleichgerichtete Stellungnahmen sind tunlichst unter einem zu behandeln. Die Erörterung ist nach Möglichkeit an einem Termin abzuschließen. Eine Vertagung kommt nur ausnahmsweise in Betracht, wenn wesentliche Fragen des Vorhabens und seiner Auswirkungen in der zur Verfügung stehenden Zeit nicht erörtert werden können.
-(6) Über das Ergebnis der öffentlichen Erörterung, insbesondere über die wesentlichen Vorbringen und über die Stellungnahmen des Projektwerbers/der Projektwerberin, ist ein Protokoll zu verfassen, in dem die wesentlichen Aussagen zusammenfassend wiedergegeben werden. Das Protokoll ist dem Projektwerber/der Projektwerberin, den mitwirkenden Behörden und den Parteien gemäß § 19 Abs. 3 und 4 zuzustellen und überdies mindestens vier Wochen in der Standortgemeinde zur öffentlichen Einsicht aufzulegen.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR12136688","since":"1994-07-01"} -->
-
-**Änderung des Vorhabens**
-§ 15. Der Projektwerber/die Projektwerberin kann bis zur Kundmachung der mündlichen Verhandlung (§ 16) den Antrag ändern, soweit durch die Änderungen Ergebnissen der Umweltverträglichkeitsprüfung Rechnung getragen wird, ohne daß die bisher durchgeführten Schritte der Umweltverträglichkeitsprüfung zu wiederholen sind.
+**Information über das Umweltverträglichkeitsgutachten oder die zusammenfassende Bewertung**
+§ 13. (1) Dem Projektwerber/der Projektwerberin, den mitwirkenden Behörden, dem Umweltanwalt, dem wasserwirtschaftlichen Planungsorgan und dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist das Umweltverträglichkeitsgutachten oder die zusammenfassende Bewertung unverzüglich zu übermitteln.
+(2) Das Umweltverträglichkeitsgutachten für Vorhaben der Spalte 1 des Anhanges 1 ist unverzüglich bei der Behörde und in der Standortgemeinde mindestens vier Wochen lang zur öffentlichen Einsicht aufzulegen. Diese Auflage ist in geeigneter Form kundzumachen. § 9 Abs. 2 ist anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12136689","since":"1994-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40011116","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
-**Verfahren und mündliche Verhandlung**
-§ 16. (1) Im Verfahren sind alle Verwaltungsvorschriften, nach denen eine Genehmigung für das Vorhaben beantragt wurde, anzuwenden, soweit in diesem Bundesgesetz nicht abweichende Regelungen getroffen werden.
-(2) Die Behörde hat unter Beiziehung der mitwirkenden Behörden eine für alle anzuwendenden Verwaltungsvorschriften gemeinsame mündliche Verhandlung abzuhalten.
-(3) Die mündliche Verhandlung kann nach inhaltlichen Kriterien in Abschnitte gegliedert werden. In diesem Fall ist für die mündliche Verhandlung ein Zeitplan zu erstellen.
-(4) Von der mündlichen Verhandlung sind jedenfalls persönlich zu verständigen:
-- 1. der Projektwerber/die Projektwerberin,
-- 2. jene Eigentümer/innen oder sonstige dinglich Berechtigte, die nach den anzuwendenden Verwaltungsvorschriften persönlich zu verständigen sind,
-- 3. Wasserberechtigte sowie Fischereiberechtigte, wenn durch das Vorhaben in ihre Rechte eingegriffen werden soll und
-- 4. die Parteien nach § 19 Abs. 3 und 4.
-(5) Wird die mündliche Verhandlung gemäß Abs. 3 in Abschnitte gegliedert, hat die Ladung einen Hinweis auf die Gliederung und den Zeitplan zu enthalten. In der Ladung ist darauf hinzuweisen, daß Einwendungen zur Wahrung subjektiver Rechte von der Kundmachung an bis spätestens zum Ende des betreffenden Abschnittes der mündlichen Verhandlung zu erheben sind.
-(6) Die mündliche Verhandlung ist in einer § 9 Abs. 2 entsprechenden Weise kundzumachen. Wird die mündliche Verhandlung gemäß Abs. 3 in Abschnitte gegliedert, so hat die Kundmachung auch die Gliederung und den Zeitplan zu enthalten. In der Kundmachung ist darauf hinzuweisen, welche Personen auf welche Weise Parteistellung nach den anzuwendenden Verwaltungsvorschriften erlangen und daß Einwendungen zur Wahrung subjektiver Rechte von der Kundmachung an bis spätestens zum Ende des betreffenden Abschnittes der mündlichen Verhandlung zu erheben sind.
-(7) In der mündlichen Verhandlung haben die Parteien und Beteiligten auch das Recht, Fragen zu stellen.
+**Mündliche Verhandlung**
+§ 16. (1) Die Behörde hat eine für alle anzuwendenden Verwaltungsvorschriften gemeinsame mündliche Verhandlung an dem Ort abzuhalten, der der Sachlage nach am zweckmäßigsten erscheint. Die mündliche Verhandlung ist unter Zuziehung der mitwirkenden Behörden und der anderen Formalparteien und Amtsstellen, die nach den anzuwendenden Verwaltungsvorschriften zu beteiligen sind, vorzunehmen und jedenfalls durch Anschlag in der Gemeinde kundzumachen.
+(2) Zeigen sich im Zuge des Genehmigungsverfahrens große Interessenkonflikte zwischen dem Projektwerber/der Projektwerberin und den sonstigen Parteien oder Beteiligten, kann die Behörde das Verfahren auf Antrag des Projektwerbers/der Projektwerberin zur Einschaltung eines Mediationsverfahrens unterbrechen. Die Ergebnisse des Mediationsverfahrens können der Behörde übermittelt und von dieser im Rahmen der gesetzlichen Möglichkeiten im weiteren Genehmigungsverfahren und in der Entscheidung berücksichtigt werden. Darüber hinausgehende Vereinbarungen zwischen dem Projektwerber/der Projektwerberin und den Parteien oder Beteiligten können im Bescheid beurkundet werden. Der Projektwerber/die Projektwerberin kann jederzeit einen Antrag auf Fortführung des Genehmigungsverfahrens stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12139278","since":"1997-01-01","amended_by":"BGBl. Nr. 773/1996"} -->
+<!-- {"label":"§ 17","id":"NOR40011124","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Entscheidung**
-§ 17. (1) Die Behörde hat bei der Entscheidung über den Antrag die in den betreffenden Verwaltungsvorschriften und im Abs. 2 vorgesehenen Genehmigungsvoraussetzungen anzuwenden und über alle beantragten Genehmigungen gemeinsam abzusprechen. Soweit Flächenwidmungen maßgeblich sind, ist diesbezüglich auf den Zeitpunkt der Antragstellung für das Vorhaben abzustellen.
+§ 17. (1) Die Behörde hat bei der Entscheidung über den Antrag die in den betreffenden Verwaltungsvorschriften und im Abs. 2 bis 5 vorgesehenen Genehmigungsvoraussetzungen anzuwenden.
 (2) Soweit dies nicht schon in anzuwendenden Verwaltungsvorschriften vorgesehen ist, gelten im Hinblick auf eine wirksame Umweltvorsorge zusätzlich nachstehende Genehmigungsvoraussetzungen:
 - 1. Emissionen von Schadstoffen sind nach dem Stand der Technik zu begrenzen,
 - 2. die Immissionsbelastung zu schützender Güter ist möglichst gering zu halten, wobei jedenfalls Immissionen zu vermeiden sind, die
-  - a) das Leben oder die Gesundheit von Menschen oder das Eigentum oder sonstige dingliche Rechte der Nachbarn gefährden oder
-  - b) erhebliche Belastungen der Umwelt durch nachhaltige Einwirkungen verursachen, jedenfalls solche, die geeignet sind, den Boden, den Pflanzenbestand oder den Tierbestand bleibend zu schädigen oder
-  - c) zu einer unzumutbaren Belästigung der Nachbarn im Sinn des § 77 Abs. 2 der Gewerbeordnung 1973 führen und
+  - a) das Leben oder die Gesundheit von Menschen oder das Eigentum oder sonstige dingliche Rechte der Nachbarn/Nachbarinnen gefährden,
+  - b) erhebliche Belastungen der Umwelt durch nachhaltige Einwirkungen verursachen, jedenfalls solche, die geeignet sind, den Boden, die Luft, den Pflanzen- oder Tierbestand oder den Zustand der Gewässer bleibend zu schädigen, oder
+  - c) zu einer unzumutbaren Belästigung der Nachbarn/Nachbarinnen im Sinne des § 77 Abs. 2 der Gewerbeordnung 1994 führen,
 - 3. Abfälle sind nach dem Stand der Technik zu vermeiden oder zu verwerten oder, soweit dies wirtschaftlich nicht vertretbar ist, ordnungsgemäß zu entsorgen.
-(2a) Wird bei Straßenbauvorhaben (§ 24 Abs. 1 Z 1) im Einzelfall durch die Verwirklichung des Vorhabens ein wesentlich größerer Kreis von Nachbarn bestehender Verkehrsanlagen dauerhaft entlastet als Nachbarn des Vorhabens belastet werden, so gilt die Genehmigungsvoraussetzung des Abs. 2 Z 2 lit. c als erfüllt, wenn die Belästigung der Nachbarn so niedrig gehalten wird, als dies durch einen im Hinblick auf den erzielbaren Zweck wirtschaftlich vertretbaren Aufwand erreicht werden kann. Bei Eisenbahnvorhaben
-(§ 24 Abs. 1 Z 2, Abs. 3 und 4 sowie Anhang 1 Z 12) ist die Zumutbarkeit einer Belästigung im Sinn des Abs. 2 Z 2 lit. c nach bestehenden besonderen Immissionsschutzvorschriften zu beurteilen.
-(3) Für die Entscheidung sind die Ergebnisse der Umweltverträglichkeitsprüfung (Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten, Stellungnahmen, einschließlich der Stellungnahmen und dem Ergebnis der Konsultationen nach § 10, Ergebnis der öffentlichen Erörterung) zu berücksichtigen. Durch geeignete Auflagen, Bedingungen, Befristungen, Projektmodifikationen oder sonstige Vorschreibungen (insbesondere auch für Überwachungs-, Meß- und Berichtspflichten und Maßnahmen zur Sicherstellung der Nachsorge) ist sicherzustellen, daß alle Genehmigungsvoraussetzungen eingehalten werden.
-(4) Der Antrag ist auch dann abzuweisen, wenn sich auf Grund der Gesamtbewertung unter Bedachtnahme auf die öffentlichen Interessen, insbesondere des Umweltschutzes, ergibt, daß durch das Vorhaben und seine Auswirkungen, insbesondere auch durch Wechselwirkungen, Kumulierung oder Verlagerungen, schwerwiegende Umweltbelastungen zu erwarten sind, die durch Auflagen, Bedingungen, Befristungen, sonstige Vorschreibungen oder Projektmodifikationen nicht verhindert oder auf ein erträgliches Maß vermindert werden können.
-(5) Der wesentliche Inhalt der Entscheidung über den Antrag, einschließlich der wesentlichen Entscheidungsgründe, ist von der Behörde in geeigneter Form zu veröffentlichen. Der Genehmigungsbescheid ist jedenfalls in der Standortgemeinde zur öffentlichen Einsicht aufzulegen.
+(3) Für Vorhaben der Ziffern 9 bis 11 des Anhanges 1 sind an Stelle des Abs. 2 die Kriterien des § 24h Abs. 1 und 2 anzuwenden.
+(4) Die Ergebnisse der Umweltverträglichkeitsprüfung (insbesondere Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten oder zusammenfassende Bewertung, Stellungnahmen, einschließlich der Stellungnahmen und dem Ergebnis der Konsultationen nach § 10, Ergebnis einer allfälligen öffentlichen Erörterung) sind in der Entscheidung zu berücksichtigen. Durch geeignete Auflagen, Bedingungen, Befristungen, Projektmodifikationen, Ausgleichsmaßnahmen oder sonstige Vorschreibungen (insbesondere auch für Überwachungs-, Mess- und Berichtspflichten und Maßnahmen zur Sicherstellung der Nachsorge) ist zu einem hohen Schutzniveau für die Umwelt in ihrer Gesamtheit beizutragen.
+(5) Ergibt die Gesamtbewertung, dass durch das Vorhaben und seine Auswirkungen, insbesondere auch durch Wechselwirkungen, Kumulierung oder Verlagerungen, unter Bedachtnahme auf die öffentlichen Interessen, insbesondere des Umweltschutzes, schwerwiegende Umweltbelastungen zu erwarten sind, die durch Auflagen, Bedingungen, Befristungen, sonstige Vorschreibungen, Ausgleichsmaßnahmen oder Projektmodifikationen nicht verhindert oder auf ein erträgliches Maß vermindert werden können, ist der Antrag abzuweisen.
+(6) Der Genehmigungsbescheid ist jedenfalls bei der Behörde und in der Standortgemeinde mindestens acht Wochen zur öffentlichen Einsicht aufzulegen. Dies ist in geeigneter Form kundzumachen.
+(7) Erfolgt die Zustellung behördlicher Schriftstücke gemäß § 44f AVG durch Edikt, so ist die öffentliche Auflage abweichend von § 44f Abs. 2 AVG bei der Behörde und in der Standortgemeinde vorzunehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12136691","since":"1994-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40011125","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Grundsätzliche Genehmigung und Detailgenehmigungen**
-§ 18. (1) Bei Vorhaben, die zufolge ihrer Größenordnung nicht von vornherein in allen Einzelheiten überschaubar sind, kann die Behörde auf Antrag des Projektwerbers/der Projektwerberin zunächst über alle Belange absprechen, die zur Beurteilung der grundsätzlichen Zulässigkeit des Vorhabens erforderlich sind und bestimmte Genehmigungen, Festlegungen und Vorschreibungen, durch die die im Rahmen der Umweltverträglichkeitsprüfung zu beurteilenden öffentlichen Interessen nicht berührt werden, Detailgenehmigungen vorbehalten. Diesfalls sind nur jene Anträge, Anzeigen, Angaben und Unterlagen vorzulegen, die zur grundsätzlichen Zulässigkeit erforderlich sind.
-(2) Auf der Grundlage der bereits ergangenen grundsätzlichen Genehmigung hat die Behörde über die Detailgenehmigungen nach Vorlage der hiefür erforderlichen weiteren Unterlagen und Durchführung einer weiteren mündlichen Verhandlung im Detailverfahren zu erkennen. Bei den Detailgenehmigungen ist § 17 Abs. 2 bis 4 anzuwenden. Dem jeweiligen Detailverfahren sind die Parteien gemäß § 19 Abs. 1 beizuziehen, die durch den in diesem Verfahren in Rede stehenden Teil des Vorhabens berührt werden, sowie die Parteien nach § 19 Abs. 3 und 4 und jene mitwirkenden Behörden, die sonst für die Genehmigung des Detailprojektes zuständig wären.
+§ 18. (1) Die Behörde kann auf Antrag des Genehmigungswerbers zunächst über alle Belange absprechen, die zur Beurteilung der grundsätzlichen Zulässigkeit des Projekts erforderlich sind. Diesfalls sind nur die zur Beurteilung der grundsätzlichen Zulässigkeit notwendigen Unterlagen vorzulegen.
+(2) Auf der Grundlage der bereits ergangenen grundsätzlichen Genehmigung hat die Behörde über die Detailgenehmigungen nach Vorlage der hiefür erforderlichen weiteren Unterlagen im Detailverfahren unter Anwendung der Genehmigungsvoraussetzungen gemäß § 17 zu entscheiden. § 16 ist in den Detailverfahren nicht anzuwenden. Parteien bzw. Beteiligte gemäß § 19 und die vom Detailprojekt betroffenen mitwirkenden Behörden sind beizuziehen.
 (3) Änderungen des grundsätzlich genehmigten Vorhabens können in der Detailgenehmigung insoweit vorgenommen werden, als
-- 1. sie nach den Ergebnissen der Umweltverträglichkeitsprüfung dem § 17 Abs. 2 bis 4 nicht widersprechen,
-- 2. sie sonstigen öffentlichen Interessen und fremden Rechten nicht abträglich sind und
-- 3. die von der Änderung betroffenen Parteien Gelegenheit hatten, in einer mündlichen Verhandlung ihre Interessen wahrzunehmen.
+- 1. sie nach den Ergebnissen der Umweltverträglichkeitsprüfung dem § 17 Abs. 2 bis 5 nicht widersprechen und
+- 2. die von der Änderung betroffenen Beteiligten gemäß § 19 Gelegenheit hatten, ihre Interessen wahrzunehmen.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40011126","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Abschnittsgenehmigungen**
+§ 18a. Vorhaben, die sich auf mindestens fünf Standortgemeinden erstrecken, ausgenommen die vom 3. Abschnitt erfassten Vorhaben, kann die Behörde auf Antrag des Projektwerbers/der Projektwerberin nach Durchführung der Umweltverträglichkeitsprüfung für das Gesamtvorhaben in Abschnitten genehmigen, sofern dies wegen der räumlichen Ausdehnung des Vorhabens zweckmäßig ist. Für jede einzelne Abschnittsgenehmigung sind die §§ 16, 17 und 18 sowie 19 bis 23 anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12136692","since":"1994-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40011127","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
-**Parteistellung und Rechtsmittelbefugnis**
-§ 19. (1) Parteistellung haben die nach den anzuwendenden Verwaltungsvorschriften vorgesehenen Parteien, jedenfalls aber jene inländischen und ausländischen Nachbarn/Nachbarinnen, die durch die Errichtung, den Bestand oder den Betrieb des Vorhabens gefährdet oder belästigt oder deren Eigentum oder sonstige Rechte gefährdet werden können und die schriftlich oder bei der mündlichen Verhandlung Einwendungen gegen das Vorhaben erheben. Wird die mündliche Verhandlung gemäß § 16 Abs. 3 in Abschnitte gegliedert, müssen die Einwendungen bis zum Schluß des betreffenden Verhandlungsabschnittes erhoben werden. Als Nachbarn/Nachbarinnen gelten nicht Personen, die sich vorübergehend in der Nähe des Vorhabens aufhalten und nicht im Sinne des ersten Satzes dinglich berechtigt sind. Als Nachbarn/Nachbarinnen gelten jedoch die Inhaber/Inhaberinnen von Einrichtungen, in denen sich, wie etwa in Beherbergungsbetrieben, Krankenanstalten oder Heimen, regelmäßig Personen vorübergehend aufhalten, hinsichtlich des Schutzes dieser Personen und die Erhalter von Schulen hinsichtlich des Schutzes der Schüler/innen, der Lehrer/innen und der sonst in Schulen ständig beschäftigten Personen. Hinsichtlich ausländischer Nachbarn/Nachbarinnen gilt für Staaten, die nicht Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, der Grundsatz der Gegenseitigkeit.
-(2) Weist ein Nachbar/eine Nachbarin im Sinn des Abs. 1 der Behörde nach, daß er/sie ohne sein/ihr Verschulden daran gehindert war, die Parteistellung nach Abs. 1 zu erlangen, so darf er/sie seine/ihre Einwendungen gegen das Vorhaben auch nach Abschluß der mündlichen Verhandlung und bis zur rechtskräftigen Entscheidung der Angelegenheit vorbringen und ist vom Zeitpunkt seiner/ihrer Einwendungen an Partei. Die Einwendungen sind vom Nachbarn/von der Nachbarin binnen zwei Wochen vom Wegfall des Hindernisses für ihre Erhebung bei der Behörde einzubringen und von dieser oder von der Berufungsbehörde in gleicher Weise zu berücksichtigen, als wären sie in der mündlichen Verhandlung erhoben worden.
-(3) Der Umweltanwalt sowie die Standortgemeinde und die an diese unmittelbar angrenzenden österreichischen Gemeinden haben im Genehmigungsverfahren und im Verfahren nach § 20 Parteistellung. Sie sind berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt oder der von ihnen wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben.
-(4) Eine Stellungnahme gemäß § 9 Abs. 4 kann durch Eintragung in eine Unterschriftenliste unterstützt werden, wobei Name, Anschrift und Geburtsdatum anzugeben und die Unterschrift beizufügen ist. Die Unterschriftenliste ist gleichzeitig mit der Stellungnahme einzubringen. Wurde eine Stellungnahme von mindestens 200 Personen, die zum Zeitpunkt der Unterstützung in der Standortgemeinde oder in einer an diese unmittelbar angrenzenden Gemeinde für Gemeinderatswahlen wahlberechtigt waren, unterstützt, dann nimmt diese Personengruppe (Bürgerinitiative) am Verfahren zur Erteilung der Genehmigung für das Vorhaben und nach § 20 als Partei teil. Sie ist berechtigt, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben.
-(5) Vertreter/in der Bürgerinitiative ist die in der Unterschriftenliste als solche bezeichnete Person, mangels einer solchen Bezeichnung die in der Unterschriftenliste an erster Stelle genannte Person. Der Vertreter/die Vertreterin ist auch Zustellungsbevollmächtigte/r gemäß § 9 Abs. 1 des Zustellgesetzes, BGBl. Nr. 200/1982. Scheidet der Vertreter/die Vertreterin aus, so gilt als Vertreter/in der Bürgerinitiative die in der Unterschriftenliste gemäß Abs. 4 jeweils nächstgereihte Person.
-(6) Der Vertreter/die Vertreterin kann mittels schriftlicher Erklärung an die Behörde durch eine/n andere/n ersetzt werden. Eine solche Erklärung bedarf der Unterschrift der Mehrheit der Bürgerinitiative.
+**Partei- und Beteiligtenstellung sowie Rechtsmittelbefugnis**
+§ 19. (1) Parteistellung haben
+- 1. Nachbarn/Nachbarinnen: Als Nachbarn/Nachbarinnen gelten Personen, die durch die Errichtung, den Betrieb oder den Bestand des Vorhabens gefährdet oder belästigt oder deren dingliche Rechte im In- oder Ausland gefährdet werden könnten, sowie die Inhaber/Inhaberinnen von Einrichtungen, in denen sich regelmäßig Personen vorübergehend aufhalten, hinsichtlich des Schutzes dieser Personen; als Nachbarn/Nachbarinnen gelten nicht Personen, die sich vorübergehend in der Nähe des Vorhabens aufhalten und nicht dinglich berechtigt sind;
+hinsichtlich Nachbarn/Nachbarinnen im Ausland gilt für Staaten, die nicht Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, der Grundsatz der Gegenseitigkeit;
+- 2. die nach den anzuwendenden Verwaltungsvorschriften vorgesehenen Parteien, soweit ihnen nicht bereits nach Z 1 Parteistellung zukommt;
+- 3. der Umweltanwalt gemäß Abs. 3;
+- 4. das wasserwirtschaftliche Planungsorgan gemäß Abs. 3;
+- 5. Gemeinden gemäß Abs. 3 und
+- 6. Bürgerinitiativen gemäß Abs. 4, ausgenommen im vereinfachten Verfahren (Abs. 2).
+(2) Im vereinfachten Verfahren können Bürgerinitiativen gemäß Abs. 4 als Beteiligte mit dem Recht auf Akteneinsicht am Verfahren teilnehmen.
+(3) Der Umweltanwalt, das wasserwirtschaftliche Planungsorgan sowie die Standortgemeinde und die an diese unmittelbar angrenzenden österreichischen Gemeinden, die von wesentlichen negativen Auswirkungen des Vorhabens auf die Umwelt betroffen sein können, haben im Genehmigungsverfahren und im Verfahren nach § 20 Parteistellung. Sie sind berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt oder der von ihnen wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben. Die Parteistellung und Beschwerdebefugnis des wasserwirtschaftlichen Planungsorgans dient der Wahrnehmung wasserwirtschaftlicher Interessen.
+(4) Eine Stellungnahme gemäß § 9 Abs. 4 kann durch Eintragung in eine Unterschriftenliste unterstützt werden, wobei Name, Anschrift und Geburtsdatum anzugeben und die Unterschrift beizufügen ist. Die Unterschriftenliste ist gleichzeitig mit der Stellungnahme einzubringen. Wurde eine Stellungnahme von mindestens 200 Personen, die zum Zeitpunkt der Unterstützung in der Standortgemeinde oder in einer an diese unmittelbar angrenzenden Gemeinde für Gemeinderatswahlen wahlberechtigt waren, unterstützt, dann nimmt diese Personengruppe (Bürgerinitiative) am Verfahren zur Erteilung der Genehmigung für das Vorhaben und nach § 20 als Partei oder als Beteiligte (Abs. 2) teil. Als Partei ist sie berechtigt, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben.
+(5) Vertreter/in der Bürgerinitiative ist die in der Unterschriftenliste als solche bezeichnete Person, mangels einer solchen Bezeichnung die in der Unterschriftenliste an erster Stelle genannte Person. Der Vertreter/die Vertreterin ist auch Zustellungsbevollmächtigter gemäß § 9 Abs. 1 des Zustellgesetzes, BGBl. Nr. 200/1982. Scheidet der Vertreter/die Vertreterin aus, so gilt als Vertreter/in der Bürgerinitiative die in der Unterschriftenliste jeweils nächstgereihte Person. Der Vertreter/die Vertreterin kann mittels schriftlicher Erklärung an die Behörde durch eine/n andere/n ersetzt werden. Eine solche Erklärung bedarf der Unterschrift der Mehrheit der Bürgerinitiative.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12136693","since":"1994-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40011156","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Abnahmeprüfung**
-§ 20. (1) Die Fertigstellung des Vorhabens ist der Behörde vor der Inbetriebnahme vom Projektwerber/von der Projektwerberin anzuzeigen.
-(2) Die Behörde hat die Anlage darauf zu überprüfen, ob sie der (den) Genehmigung(en) entspricht und darüber einen Bescheid zu erlassen. Die Behörde hat hiebei die in den Verwaltungsvorschriften bestehenden Bestimmungen über Betriebsbewilligungen, Benutzungsbewilligungen, Kollaudierungen und dergleichen anzuwenden. Der Abnahmebescheid ersetzt die nach diesen Verwaltungsvorschriften jeweils vorgesehenen Bescheide.
-(3) Im Abnahmebescheid ist auch festzulegen, bis zu welchem Zeitpunkt die Nachkontrolle (§ 21 Abs. 1) abzuschließen ist und daß mit diesem Zeitpunkt die Zuständigkeit gemäß § 22 auf die nach den Verwaltungsvorschriften zuständigen Behörden übergeht.
-(4) Die Behörde kann in Anwendung des § 18 Abs. 2 und 3 nachträgliche geringfügige Abweichungen genehmigen.
+§ 20. (1) Die Fertigstellung des Vorhabens ist der Behörde vor der Inbetriebnahme vom Projektwerber/von der Projektwerberin anzuzeigen. Sollen Teile des Vorhabens in Betrieb genommen werden (Abs. 3), so ist deren Fertigstellung anzuzeigen.
+(2) Die Behörde hat das Vorhaben darauf zu überprüfen, ob es der Genehmigung entspricht und darüber einen Bescheid zu erlassen. Die Behörde hat die in den Verwaltungsvorschriften bestehenden Bestimmungen über Betriebsbewilligungen, Benutzungsbewilligungen, Kollaudierungen und dergleichen anzuwenden. Der Abnahmebescheid ersetzt die nach diesen Verwaltungsvorschriften jeweils vorgesehenen Bescheide. Der Abnahmeprüfung sind die mitwirkenden Behörden und die Parteien gemäß § 19 Abs. 1 Z 3 bis 6 beizuziehen.
+(3) Sofern dies nach der Art des Vorhabens zweckmäßig ist, kann die Behörde die Abnahmeprüfung in Teilen durchführen. In diesem Fall sind Abnahmebescheide über die entsprechenden Teile des Vorhabens zu erlassen.
+(4) Im Abnahmebescheid ist die Beseitigung festgestellter Abweichungen aufzutragen. Die Behörde kann jedoch in Anwendung des § 18 Abs. 3 nachträglich geringfügige Abweichungen genehmigen, sofern den betroffenen Parteien gemäß § 19 Abs. 1 Gelegenheit zur Wahrung ihrer Interessen gegeben wurde.
+(5) Für Vorhaben der Spalte 1 ist im Abnahmebescheid auch festzulegen, bis zu welchem Zeitpunkt die Nachkontrolle (§ 21) durchzuführen ist.
+(6) Sofern eine Abnahmeprüfung der Art des Vorhabens nach nicht sinnvoll ist, hat die Behörde bereits im Genehmigungsbescheid festzulegen, bis zu welchem Zeitpunkt (drei bis fünf Jahre nach Genehmigung) die Nachkontrolle durchzuführen ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12136694","since":"1994-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40011159","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Nachkontrolle**
-§ 21. (1) Frühestens drei Jahre, spätestens fünf Jahre nach der Anzeige der Fertigstellung gemäß § 20 Abs. 1 hat die Behörde die Anlage daraufhin zu überprüfen, ob der Genehmigungsbescheid eingehalten wird und ob die Annahmen und Prognosen der Umweltverträglichkeitsprüfung mit den tatsächlichen Auswirkungen der Anlage auf die Umwelt übereinstimmen. Die mitwirkenden Behörden sind beizuziehen. § 11 Abs. 2 gilt sinngemäß. Die Nachkontrolle ist spätestens bis zu dem im Abnahmebescheid gemäß § 20 Abs. 3 bezeichneten Zeitpunkt abzuschließen.
-(2) Der Betreiber/die Betreiberin hat der Behörde die für die Nachkontrolle notwendigen Auskünfte zu erteilen und vorhandene Unterlagen zur Verfügung zu stellen.
-(3) Die Ergebnisse der Nachkontrolle sind von der Behörde den zur Überwachung der Anlage zuständigen Behörden und dem Bundesministerium für Umwelt, Jugend und Familie zu übermitteln.
-(4) Die in den für die Genehmigungen nach den §§ 17 und 18 relevanten Verwaltungsvorschriften vorgesehenen Kontrollen bleiben unberührt und sind bis zum Zuständigkeitsübergang gemäß § 22 von der Landesregierung zu vollziehen.
+§ 21. (1) Für Vorhaben der Spalte 1 des Anhanges 1 haben die Behörden gemäß § 22 das Vorhaben frühestens drei Jahre, spätestens fünf Jahre nach Anzeige der Fertigstellung gemäß § 20 Abs. 1 oder zu dem gemäß § 20 Abs. 6 im Genehmigungsbescheid festgelegten Zeitpunkt gemeinsam daraufhin zu überprüfen, ob der Genehmigungsbescheid eingehalten wird und ob die Annahmen und Prognosen der Umweltverträglichkeitsprüfung mit den tatsächlichen Auswirkungen des Vorhabens auf die Umwelt übereinstimmen. Die Behörde gemäß § 39 sowie die mitwirkenden Behörden sind jedenfalls beizuziehen. Die Nachkontrolle ist spätestens bis zu dem im Abnahmebescheid gemäß § 20 Abs. 5 bezeichneten Zeitpunkt durchzuführen.
+(2) Die Ergebnisse der Nachkontrolle sind von den Behörden der Behörde gemäß § 39 und dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12136695","since":"1994-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40011169","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Zuständigkeitsübergang**
-§ 22. (1) Zu dem im Abnahmebescheid gemäß § 20 Abs. 3 festgelegten Zeitpunkt geht die Zuständigkeit der Behörde auf die nach den Verwaltungsvorschriften zur Vollziehung der für die Genehmigungen nach den §§ 17 und 18 relevanten Vorschriften zuständigen Behörden über.
-(2) Die Zuständigkeit zur Vollziehung und Überwachung der Einhaltung von Nebenbestimmungen des Genehmigungsbescheides (von Bedingungen, Auflagen und sonstigen Pflichten) richtet sich ab dem Zuständigkeitsübergang gemäß Abs. 1 nach den angewendeten Verwaltungsvorschriften. Auf Grund von § 17 Abs. 2 und 3 erlassene Nebenbestimmungen sind von der Landesregierung zu vollziehen und auf ihre Einhaltung zu überwachen. Aus Gründen der Zweckmäßigkeit oder der Kostenersparnis kann sie diese Befugnisse auf die Bezirksverwaltungsbehörden übertragen.
-(3) Die zuständigen Behörden haben die Beseitigung von im Rahmen der Nachkontrolle wahrgenommenen Mängeln und Abweichungen zu veranlassen.
+§ 22. (1) Mit Rechtskraft des Abnahmebescheides geht die Zuständigkeit der Behörde auf die nach den Verwaltungsvorschriften zur Vollziehung der für die Genehmigungen nach den §§ 17 bis 18a relevanten Vorschriften zuständigen Behörden über, sofern nicht Abs. 2 anzuwenden ist.
+(2) In Fällen des § 20 Abs. 6 geht die Zuständigkeit mit Rechtskraft des Genehmigungsbescheides auf die nach den Verwaltungsvorschriften zur Vollziehung der für die Genehmigungen nach den §§ 17 bis 18a relevanten Vorschriften zuständigen Behörden über.
+(3) Wurden eine grundsätzliche Genehmigung und Detailgenehmigungen (§ 18) erteilt, erfolgt der Zuständigkeitsübergang mit Rechtskraft der Abnahmebescheide oder, wenn eine Abnahmeprüfung nicht durchgeführt wird, mit Rechtskraft der gemäß § 18 erteilten Genehmigungsbescheide.
+(4) Die Zuständigkeit zur Vollziehung und Überwachung der Einhaltung von Nebenbestimmungen des Genehmigungsbescheides (von Bedingungen, Auflagen und sonstigen Pflichten) richtet sich ab dem Zuständigkeitsübergang gemäß Abs. 1 und 2 nach den angewendeten Verwaltungsvorschriften. Auf Grund von § 17 Abs. 2 bis 4 erlassene Nebenbestimmungen sind von der Landesregierung zu vollziehen und auf ihre Einhaltung zu überwachen. Aus Gründen der Zweckmäßigkeit oder der Kostenersparnis kann sie diese Befugnis auf die Bezirksverwaltungsbehörden übertragen.
+(5) Die zuständigen Behörden haben die Beseitigung von im Rahmen der Nachkontrolle wahrgenommenen Mängeln und Abweichungen zu veranlassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12136696","since":"1994-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40011171","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
-**Kontrollbefugnisse und Duldungspflichten**
-§ 23. (1) Soweit dies zur Vollziehung dieses Gesetzes erforderlich ist, sind die mit der Vollziehung betrauten Behörden sowie die von diesen herangezogenen Sachverständigen und Organe befugt, Grundstücke, Gebäude und Anlagen zu betreten und zu besichtigen, Proben in einer für Zwecke der Untersuchung erforderlichen Menge entschädigungslos zu entnehmen, Messungen durchzuführen und in Unterlagen einzusehen. Der Eigentümer/die Eigentümerin der Liegenschaft bzw. der Betreiber/die Betreiberin der Anlage oder der Vertreter/die Vertreterin dieser Personen sind spätestens beim Betreten der Liegenschaft oder der Anlage zu verständigen. Ist Gefahr im Verzug oder ist weder der Eigentümer/die Eigentümerin der Liegenschaft noch der Betreiber/die Betreiberin der Anlage oder der Vertreter/die Vertreterin dieser Personen erreichbar, so genügt die nachträgliche Verständigung.
-(2) Die Eigentümer/innen der Liegenschaften, die Anlagenbetreiber/innen oder ihre Vertreter/innen haben die Kontrollen nach Abs. 1 zu dulden, die zur Durchführung von Kontrollen erforderlichen Auskünfte zu erteilen und erforderliche Unterlagen zur Verfügung zu stellen.
+**Kontrollen und Duldungspflichten**
+§ 23. (1) Soweit dies zur Vollziehung der auf das jeweilige Vorhaben anzuwendenden Rechtsvorschriften erforderlich ist, sind die Behörden und die von diesen herangezogenen Sachverständigen und Organe befugt, Grundstücke, Gebäude und Anlagen zu betreten und zu besichtigen, Proben in einer für Zwecke der Untersuchung erforderlichen Menge entschädigungslos zu entnehmen, Messungen durchzuführen und in Unterlagen einzusehen. Störungen und Behinderungen des Betriebes sind dabei möglichst zu vermeiden. Der Eigentümer/die Eigentümerin der Liegenschaft bzw. der Betreiber/die Betreiberin oder der Vertreter/die Vertreterin dieser Personen sind spätestens beim Betreten der Liegenschaft oder der Anlage zu verständigen. Ist Gefahr im Verzug oder ist weder der Eigentümer/die Eigentümerin der Liegenschaft noch der Genehmigungsinhaber/die Genehmigungsinhaberin oder der Vertreter/die Vertreterin dieser Personen erreichbar, so genügt die nachträgliche Verständigung.
+(2) Die Eigentümer/innen der Liegenschaften, die Betreiber/innen oder ihre Vertreter/innen haben die Kontrollen nach Abs. 1 zu dulden, die zur Durchführung von Kontrollen erforderlichen Auskünfte zu erteilen und erforderliche Unterlagen zur Verfügung zu stellen.
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR12139279","since":"1997-01-01","amended_by":"BGBl. Nr. 773/1996"} -->
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40011174","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **3. ABSCHNITT**
-**UMWELTVERTRÄGLICHKEITSPRÜFUNG FÜR BUNDESSTRASSEN UND HOCHLEISTUNGSSTRECKEN**
-§ 24. (1) Vor Erlassung einer Verordnung
-- 1. gemäß § 4 Abs. 1 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, ist für
-  - a) die Festlegung und Umlegung der Trassen von Autobahnen und Schnellstraßen, ausgenommen zusätzliche Anschlußstellen,
-  - b) die Festlegung und Umlegung der Trassen von Bundesstraßen B mit einer durchgehenden Länge von mindestens 5 km,
-  - c) die Festlegung und Umlegung der Trassen von Bundesstraßen B mit einer durchgehenden Länge von weniger als 5 km, wenn
-    - aa) nach europarechtlichen, bundesrechtlichen oder landesrechtlichen Vorschriften bestehende Schutzgebiete beeinträchtigt werden können oder
-    - bb) eine zusätzliche Verkehrsbelastung von mehr als 20% gegenüber dem Bestand zu erwarten ist, oder
-    - cc) eine Seehöhe von 1 200 m überschritten wird,
-- 2. gemäß § 3 Abs. 1 des Hochleistungsstreckengesetzes, BGBl. Nr. 135/1989, ist für den Bau von Hochleistungsstrecken, nach Maßgabe des Abs. 4 jedoch erst mit einer Länge von mehr als 10 km, die nicht bloß durch Ausbaumaßnahmen auf bestehenden Eisenbahnen eingerichtet werden,
-eine Umweltverträglichkeitsprüfung nach den folgenden Bestimmungen durchzuführen.
-(2) Von der geplanten Festlegung und Umlegung der Trassen von Bundesstraßen B mit einer durchgehenden Länge von weniger als 5 km sind die mitwirkenden Behörden, der Umweltanwalt und die Standortgemeinde unter Anschluß ausreichender Planungsunterlagen zu informieren. Sie können innerhalb von sechs Wochen ab Zustellung die Feststellung beantragen, ob für das Vorhaben eine Umweltverträglichkeitsprüfung durchzuführen ist und haben Parteistellung mit den Rechten nach § 19 Abs. 3 zweiter Satz. Der Bundesminister/die Bundesministerin für wirtschaftliche Angelegenheiten hat über diesen Antrag innerhalb von drei Monaten mit Bescheid zu entscheiden.
-(3) Ist für den Bau einer Hochleistungsstrecke eine Umweltverträglichkeitsprüfung nach Abs. 1 Z 2 durchzuführen und bedingt dieses Vorhaben auch eine im Anhang 1 oder Anhang 2 angeführte Begleitmaßnahme, die mit diesem Vorhaben in einem räumlichen und sachlichen Zusammenhang steht, so ist die Umweltverträglichkeitsprüfung für das Gesamtvorhaben (Hochleistungsstrecke und Begleitmaßnahmen) vom Bundesminister/von der Bundesministerin für Wissenschaft, Verkehr und Kunst durchzuführen. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Umweltverträglichkeitsprüfung oder Bürgerbeteiligung durchzuführen.
-(4) Bedingt der Bau einer Hochleistungsstrecke mit einer Länge bis 10 km, für die die Erlassung einer Trassenverordnung nach Abs. 1 Z 2 vorgesehen ist, eine im Anhang 1 angeführte Begleitmaßnahme, die mit diesem Vorhaben in einem räumlichen und sachlichen Zusammenhang steht, so ist für das Gesamtvorhaben (Hochleistungsstrecke und Begleitmaßnahmen) eine Umweltverträglichkeitsprüfung vom Bundesminister/von der Bundesministerin für Wissenschaft, Verkehr und Kunst durchzuführen. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Umweltverträglichkeitsprüfung oder Bürgerbeteiligung durchzuführen.
-(5) Für die Umweltverträglichkeitsprüfung im Verordnungserlassungsverfahren gilt, daß in den Fällen des Abs. 1 Z 1 der/die Bundesminister/in für wirtschaftliche Angelegenheiten und in den Fällen des Abs. 1 Z 2 sowie der Abs. 3 und 4 der/die Bundesminister/in für Wissenschaft, Verkehr und Kunst das UVP-Verfahren durchzuführen hat. In den Fällen des Abs. 1 Z 1 kann der Landeshauptmann mit der Durchführung des Verfahrens ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
-(6) Im UVP-Verfahren zur Erlassung einer Verordnung nach Abs. 1 sind die für die Umweltverträglichkeitsprüfung notwendigen Ermittlungen durchzuführen, es findet jedoch kein konzentriertes Genehmigungsverfahren statt. Folgende Bestimmungen sind sinngemäß anzuwenden: § 1, § 2 mit der Maßgabe, daß als mitwirkende Behörden gemäß § 2 Abs. 1 Z 1 jene Behörden gelten, die nach den Verwaltungsvorschriften für die Genehmigung des Vorhabens zuständig sind, § 3 Abs. 6 mit der Maßgabe, daß auf Vorhaben gemäß Abs. 1 Z 1 lit. c die Bestimmung des Abs. 2 anzuwenden ist, § 4, § 5 Abs. 4 bis 6, § 6, § 7 Abs. 1 und §§ 8 bis 14 jeweils mit der Maßgabe, daß die an die Standortgemeinde unmittelbar angrenzenden Gemeinden nur zu berücksichtigen sind, wenn sie von wesentlichen negativen Auswirkungen des Vorhabens auf die Umwelt betroffen sein können.
-(7) Eine Verordnung nach Abs. 1 darf nur erlassen werden, wenn die Voraussetzungen des § 17 Abs. 2 und 2a erfüllt sind. § 17 Abs. 3 bis 5 ist bei Erlassung der Verordnung sinngemäß anzuwenden.
-(8) Vor Abschluß der Umweltverträglichkeitsprüfung darf eine Verordnung nach Abs. 1 nicht erlassen und dürfen Genehmigungen im Sinn des § 2 Abs. 3 bei sonstiger Nichtigkeit nicht erteilt werden; gesetzlich vorgeschriebenen Anzeigen kommt keine Wirkung zu.
-(9) Die für die Erteilung von Genehmigungen im Sinn des § 2 Abs. 3 zuständigen Behörden haben die Bestimmungen des § 17 Abs. 2 bis 5 anzuwenden, soweit sie für ihren Wirkungsbereich maßgeblich sind. In diesen Genehmigungsverfahren haben die nach den anzuwendenden Verwaltungsvorschriften und im § 19 Abs. 3 bis 6 vorgesehenen Parteien Parteistellung, die an die Standortgemeinde unmittelbar angrenzenden Gemeinden jedoch nur, wenn sie von wesentlichen negativen Auswirkungen des Vorhabens auf die Umwelt betroffen sein können.
-(10) Bei Vorhaben, die in mehreren Stufen festgelegt bzw. genehmigt werden (zB zunächst Standort oder Trasse, Detailprojekt erst in einem weiteren Genehmigungsverfahren) kann der/die Bundesminister/in bei der Abklärung des Untersuchungsrahmens (§ 4) festlegen, daß bestimmte Angaben und Unterlagen, soweit sie nicht für eine Abschätzung der Umweltauswirkungen in diesem Verfahrensstadium notwendig sind, erst in einem späteren Genehmigungsverfahren vorzulegen sind.
+**UMWELTVERTRÄGLICHKEITSPRÜFUNG FÜR BUNDESSTRASSEN UND**
+**HOCHLEISTUNGSSTRECKEN**
+**Anwendungsbereich für Bundesstraßen**
+§ 23a. (1) Vor Erlassung einer Verordnung gemäß § 4 Abs. 1 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, ist für folgende Vorhaben eine Umweltverträglichkeitsprüfung (§ 1) nach diesem Abschnitt durchzuführen:
+- 1. Neubau von Autobahnen und Schnellstraßen oder ihrer Teilabschnitte, ausgenommen zusätzliche Anschlussstellen,
+- 2. Neubau sonstiger Bundesstraßen oder ihrer Teilabschnitte mit einer durchgehenden Länge von mindestens 10 km,
+- 3. Ausbau einer bestehenden Bundesstraße von zwei auf vier oder mehr Fahrstreifen mit einer durchgehenden Länge von mindestens 10 km,
+- 4. Errichtung einer zweiten Richtungsfahrbahn auf einer durchgehenden Länge von mindestens 10 km.
+(2) Vor Erlassung einer Verordnung gemäß § 4 Abs. 1 oder 6 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, ist für folgende Vorhaben eine Umweltverträglichkeitsprüfung (§ 1) im vereinfachten Verfahren nach diesem Abschnitt durchzuführen:
+- 1. Neubau von Bundesstraßen und Ausbaumaßnahmen sonstiger Art an Bundesstraßen, wenn ein schutzwürdiges Gebiet der Kategorien A,
+B oder D gemäß Anhang 2 berührt wird und zu erwarten ist, dass unter Berücksichtigung des Ausmaßes und der Nachhaltigkeit der Umweltauswirkungen der schützenswerte Lebensraum (Kategorie B des Anhanges 2) oder der Schutzzweck, für den das schutzwürdige Gebiet (Kategorien A und D des Anhanges 2) festgelegt wurde, wesentlich beeinträchtigt wird; ausgenommen ist die Berührung von schutzwürdigen Gebieten ausschließlich durch Schutzbauten zur Beseitigung von Gefahrenbereichen oder durch auf Grund von Katastrophenfällen, durch die Niveaufreimachung von Eisenbahnkreuzungen oder durch Brückenneubauten bedingte Umlegungen von bestehenden Trassen;
+- 2. Neubau sonstiger Bundesstraßen oder ihrer Teilabschnitte mit einer durchgehenden Länge von mindestens 5 km, wenn eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 15 000 KFZ in einem Prognosezeitraum von fünf Jahren zu erwarten ist;
+- 3. Neubau zusätzlicher Anschlussstellen, wenn die bestehende Bundesstraße in diesem Bereich eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 30 000 KFZ aufweist oder wenn für eine verordnete Bundesstraße in diesem Bereich eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 35 000 KFZ in einem Prognosezeitraum von fünf Jahren zu erwarten ist.
+(3) Bei Vorhaben des Abs. 1 und 2, die die dort festgelegten Schwellenwerte nicht erreichen oder Kriterien nicht erfüllen, die aber mit anderen Vorhaben in einem räumlichen Zusammenhang stehen und mit diesen gemeinsam den jeweiligen Schwellenwert erreichen oder das Kriterium erfüllen, hat die Behörde im Einzelfall festzustellen, ob auf Grund einer Kumulierung der Auswirkungen mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt zu rechnen und daher eine Umweltverträglichkeitsprüfung für das geplante Vorhaben durchzuführen ist. Eine Einzelfallprüfung ist nicht durchzuführen, wenn das beantragte Vorhaben eine Kapazität von weniger als 25% des Schwellenwertes aufweist. Bei der Entscheidung im Einzelfall sind die Kriterien des § 3 Abs. 4 Z 1 bis 3 zu berücksichtigen, § 24 Abs. 3 ist anzuwenden. Die Umweltverträglichkeitsprüfung ist im vereinfachten Verfahren durchzuführen.
+
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40011175","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Anwendungsbereich für Hochleistungsstrecken**
+§ 23b. (1) Vor Erlassung einer Verordnung gemäß § 3 Abs. 1 des Hochleistungsstreckengesetzes, BGBl. Nr. 135/1989, ist für folgende Vorhaben, die nicht bloß in Ausbaumaßnahmen auf bestehenden Eisenbahnen bestehen, eine Umweltverträglichkeitsprüfung (§ 1) nach diesem Abschnitt durchzuführen:
+- 1. Neubau von Eisenbahn-Fernverkehrsstrecken oder ihrer Teilabschnitte,
+- 2. Neubau von sonstigen Eisenbahnstrecken oder ihrer Teilabschnitte auf einer durchgehenden Länge von mindestens 10 km,
+- 3. Änderung von Eisenbahnstrecken oder ihrer Teilabschnitte auf einer durchgehenden Länge von mindestens 10 km, sofern die Mitte des äußersten Gleises der geänderten Trassen von der Mitte des äußersten Gleises der bestehenden Trasse mehr als 100 m entfernt ist.
+(2) Für den Neubau von Eisenbahnstrecken oder ihrer Teilabschnitte auf einer durchgehenden Länge von mindestens 5 km, der nicht bloß in Ausbaumaßnahmen auf bestehenden Eisenbahnen besteht, ist vor Erlassung einer Verordnung gemäß § 3 Abs. 1 des Hochleistungsstreckengesetzes, BGBl. Nr. 135/1989, eine Umweltverträglichkeitsprüfung (§ 1) im vereinfachten Verfahren nach diesem Abschnitt durchzuführen, wenn ein schutzwürdiges Gebiet der Kategorien A oder B gemäß Anhang 2 berührt wird und zu erwarten ist, dass unter Berücksichtigung des Ausmaßes und der Nachhaltigkeit der Umweltauswirkungen der schützenswerte Lebensraum (Kategorie B des Anhanges 2) oder der Schutzzweck, für den das schutzwürdige Gebiet (Kategorie A des Anhanges 2) festgelegt wurde, wesentlich beeinträchtigt wird; ausgenommen ist die Berührung von Schutzgebieten der Kategorie B ausschließlich durch Schutzbauten zur Beseitigung von Gefahrenbereichen oder durch auf Grund von Katastrophenfällen bedingte Umlegungen von bestehenden Trassen.
+(3) Bei Vorhaben des Abs. 1 und 2, die die dort festgelegten Schwellenwerte nicht erreichen oder Kriterien nicht erfüllen, die aber mit anderen Vorhaben in einem räumlichen Zusammenhang stehen und mit diesen gemeinsam den jeweiligen Schwellenwert erreichen oder das Kriterium erfüllen, hat die Behörde im Einzelfall festzustellen, ob auf Grund einer Kumulierung der Auswirkungen mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt zu rechnen und daher eine Umweltverträglichkeitsprüfung für das geplante Vorhaben durchzuführen ist. Eine Einzelfallprüfung ist nicht durchzuführen, wenn das beantragte Vorhaben eine Kapazität von weniger als 25% des Schwellenwertes aufweist. Bei der Entscheidung im Einzelfall sind die Kriterien des § 3 Abs. 4 Z 1 bis 3 zu berücksichtigen, § 24 Abs. 3 ist anzuwenden. Die Umweltverträglichkeitsprüfung ist im vereinfachten Verfahren durchzuführen.
+(4) Ist für den Bau einer Hochleistungsstrecke eine Umweltverträglichkeitsprüfung nach diesem Abschnitt durchzuführen und bedingt dieses Vorhaben auch eine im Anhang 1 angeführte Begleitmaßnahme, die mit diesem Vorhaben in einem räumlichen und sachlichen Zusammenhang steht, so ist die Umweltverträglichkeitsprüfung für das Gesamtvorhaben (Hochleistungsstrecke und Begleitmaßnahme) nach den Bestimmungen dieses Abschnittes durchzuführen. Ist für Hochleistungsstrecke und Begleitmaßnahme jeweils das vereinfachte Verfahren vorgesehen, so ist dieses Verfahren anzuwenden. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Umweltverträglichkeitsprüfung durchzuführen.
+(5) Bedingt der Bau einer Hochleistungsstrecke, für die die Erlassung einer Trassenverordnung gemäß § 3 Abs. 1 des Hochleistungsstreckengesetzes vorgesehen, aber keine Umweltverträglichkeitsprüfung nach Abs. 1, 2 oder 3 durchzuführen ist, eine im Anhang 1 angeführte Begleitmaßnahme, die mit diesem Vorhaben in einem räumlichen und sachlichen Zusammenhang steht, so ist für das Gesamtvorhaben (Hochleistungsstrecke und Begleitmaßnahme) eine Umweltverträglichkeitsprüfung nach den Bestimmungen dieses Abschnittes durchzuführen. Ist für die Begleitmaßnahme das vereinfachte Verfahren vorgesehen, so ist dieses Verfahren anzuwenden. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Umweltverträglichkeitsprüfung durchzuführen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40011177","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Verfahren, Behörde**
+§ 24. (1) Im Verfahren zur Erlassung einer Verordnung, für die gemäß § 23a oder § 23b eine Umweltverträglichkeitsprüfung durchzuführen ist, sind die für die Umweltverträglichkeitsprüfung notwendigen Ermittlungen durchzuführen; es findet jedoch kein konzentriertes Genehmigungsverfahren statt.
+(2) Die Umweltverträglichkeitsprüfung und das Feststellungsverfahren gemäß Abs. 3 sind vom Bundesminister/von der Bundesministerin für Verkehr, Innovation und Technologie durchzuführen. Der Landeshauptmann kann mit der Durchführung des Umweltverträglichkeitsprüfungsverfahrens ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+(3) Von geplanten Vorhaben nach § 23a und § 23b hat die Behörde die mitwirkenden Behörden, den Umweltanwalt und die Standortgemeinde unter Anschluss von Unterlagen, die zur Identifikation des Vorhabens und zur Abschätzung seiner Auswirkungen gemäß § 23a Abs. 2 und 3 oder § 23b Abs. 2 und 3 ausreichen, zu informieren. Sie können innerhalb von sechs Wochen ab Zustellung die Feststellung beantragen, ob für das Vorhaben eine Umweltverträglichkeitsprüfung durchzuführen ist, und haben Parteistellung mit den Rechten nach § 19 Abs. 3 zweiter Satz. Parteistellung hat auch der Projektwerber/die Projektwerberin. Über diesen Antrag ist innerhalb von acht Wochen mit Bescheid zu entscheiden. Der wesentliche Inhalt der Entscheidung sowie die wesentlichen Entscheidungsgründe sind in geeigneter Form kundzumachen oder zur öffentlichen Einsichtnahme aufzulegen. Dieser Absatz ist nicht anzuwenden, wenn für das Vorhaben jedenfalls eine Umweltverträglichkeitsprüfung durchgeführt wird.
+(4) Bei der Prüfung gemäß § 23a Abs. 2 und § 23b Abs. 2 sind schutzwürdige Gebiete der Kategorien A und D nur zu berücksichtigen, wenn sie am Tag der Einleitung des Verfahrens gemäß § 24a Abs. 1 ausgewiesen oder in die Liste der Gebiete mit gemeinschaftlicher Bedeutung (Kategorie A des Anhanges 2) aufgenommen sind.
+(5) Soweit in den folgenden Bestimmungen dieses Abschnittes nicht anderes geregelt ist, sind im UVP-Verfahren § 4 (Vorverfahren) und § 10 Abs. 1 bis 5 und 7 (grenzüberschreitende Auswirkungen) anzuwenden. § 6 (Umweltverträglichkeitserklärung) ist mit der Maßgabe anzuwenden, dass die Behörde festlegen kann, dass bestimmte Angaben und Unterlagen, soweit sie nicht für eine Abschätzung der Umweltauswirkungen in diesem Verfahrensstadium notwendig sind, erst in einem späteren Genehmigungsverfahren vorzulegen sind.
+(6) § 9 (öffentliche Auflage) ist mit der Maßgabe anzuwenden, dass die öffentliche Auflage und die Auflage gemäß § 4 Abs. 5 des Bundesstraßengesetzes 1971 in einem durchzuführen sind. Weiters ist statt dem Hinweis auf die Parteistellung der Bürgerinitiativen auf ihr Antragsrecht nach Abs. 11 und ihre Parteistellung oder Beteiligtenstellung in den nachfolgenden Genehmigungsverfahren nach § 24h Abs. 5 hinzuweisen. Für die Entstehung der Bürgerinitiative gilt § 19 Abs. 4.
+(7) Im vereinfachten Verfahren ist § 24c (Umweltverträglichkeitsgutachten) nicht anzuwenden, stattdessen gilt § 24d (zusammenfassende Bewertung der Umweltauswirkungen) und § 24h Abs. 5 dritter Satz.
+(8) Für diesen Abschnitt gelten abweichend und ergänzend zu § 2 folgende Begriffsbestimmungen:
+- 1. Mitwirkende Behörden sind jene Behörden, die neben der die Trassenverordnung erlassenden Behörde nach den Verwaltungsvorschriften für die Genehmigungen eines gemäß § 23a oder § 23b UVP-pflichtigen Vorhabens zuständig sind oder an den jeweiligen Verfahren zu beteiligen sind.
+- 2. Projektwerber/Projektwerberin ist, wer ein in § 23a oder § 23b genanntes Vorhaben gemäß dem Bundesstraßengesetz 1971 oder dem Hochleistungsstreckengesetz dem zuständigen Bundesminister/der zuständigen Bundesministerin zur Durchführung eines Trassenverordnungsverfahrens vorlegt.
+(9) Vor Abschluss der Umweltverträglichkeitsprüfung oder der Einzelfallprüfung dürfen für Vorhaben, die einer Prüfung gemäß § 23a oder § 23b unterliegen, die Trassenverordnung nicht erlassen und sonstige Genehmigungen nicht erteilt werden und kommt nach Verwaltungsvorschriften getroffenen Anzeigen keine rechtliche Wirkung zu. Entgegen dieser Bestimmung erteilte sonstige Genehmigungen können von der sachlich in Betracht kommenden Oberbehörde oder, wenn eine solche nicht vorgesehen ist, von der Behörde, die den Bescheid erlassen hat, innerhalb einer Frist von drei Jahren als nichtig erklärt werden.
+(10) Bedingen sich Vorhaben des § 23a und § 23b gegenseitig, so kann die Umweltverträglichkeitsprüfung koordiniert durchgeführt werden. Die Behörde kann ein gemeinsames Umweltverträglichkeitsgutachten (§ 24c) oder eine gemeinsame zusammenfassende Bewertung (§ 24d) in Auftrag geben.
 (11) (Verfassungsbestimmung) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen gemäß Abs. 1 auf Antrag der im § 19 Abs. 3 und 4 genannten Parteien.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR12136698","since":"1994-07-01"} -->
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40011178","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
-**4. ABSCHNITT**
+**Einleitung der Umweltverträglichkeitsprüfung**
+§ 24a. (1) Der Projektwerber/die Projektwerberin hat der Behörde gemeinsam mit den Projektunterlagen für die Erlassung der Trassenverordnung die Umweltverträglichkeitserklärung in der jeweils erforderlichen Anzahl vorzulegen. Er/sie hat auch anzugeben, ob und in welcher Weise er/sie die Öffentlichkeit vom Vorhaben informiert hat. Wurde ein Mediationsverfahren durchgeführt, so sind die Ergebnisse an die zur Erlassung der Trassenverordnung zuständige Behörde zu übermitteln.
+(2) Sind die Angaben in der Umweltverträglichkeitserklärung unvollständig, hat die Behörde dem Projektwerber/der Projektwerberin ihre Ergänzung aufzutragen.
+(3) Die Behörde hat unverzüglich den mitwirkenden Behörden und der Standortgemeinde die sie betreffenden Projektunterlagen sowie die Umweltverträglichkeitserklärung zur Stellungnahme zu übermitteln. Die mitwirkenden Behörden haben an der fachlichen und rechtlichen Beurteilung des Vorhabens im erforderlichen Ausmaß mitzuwirken und Vorschläge für die erforderlichen Fachbereiche und jeweiligen Fachgutachter/innen zu erstatten.
+(4) Dem Umweltanwalt und dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist jedenfalls unverzüglich die Umweltverträglichkeitserklärung zu übermitteln. Diese können dazu Stellung nehmen.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR40011179","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Zeitplan**
+§ 24b. Die Behörde hat einen Zeitplan für den Ablauf des Verfahrens zu erstellen, in dem für die einzelnen Verfahrensschritte unter Berücksichtigung der durch Art, Größe und Standort des Vorhabens notwendigen Erhebungen und Untersuchungen Fristen festgelegt werden.
+
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR40011180","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Umweltverträglichkeitsgutachten**
+§ 24c. (1) Für Vorhaben, für die eine Umweltverträglichkeitsprüfung nach diesem Abschnitt durchzuführen ist, hat die Behörde Sachverständige der betroffenen Fachgebiete mit der Erstellung eines Umweltverträglichkeitsgutachtens zu beauftragen, sofern nicht ein vereinfachtes Verfahren durchzuführen ist. Im Umweltverträglichkeitsgutachten sind auch abweichende Auffassungen von mitwirkenden Sachverständigen festzuhalten.
+(2) Die Beiziehung von nicht amtlichen Sachverständigen oder Koordinatoren/Koordinatorinnen ist zulässig. Es können auch fachlich einschlägige Anstalten, Institute oder Unternehmen als Sachverständige bestellt werden.
+(3) Kosten, die der Behörde bei der Durchführung des Umweltverträglichkeitsprüfungsverfahrens erwachsen, wie Gebühren oder Honorare für Sachverständige oder Koordinatoren/Koordinatorinnen, sind vom Projektwerber/von der Projektwerberin zu tragen. Die Behörde kann dem Projektwerber/der Projektwerberin durch Bescheid auftragen, diese Kosten, nach Prüfung der sachlichen und rechnerischen Richtigkeit durch die Behörde, direkt zu bezahlen.
+(4) Die vom Projektwerber/der Projektwerberin im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren vorgelegten oder sonstige der Behörde zum selben Vorhaben oder zum Standort der Behörde vorliegende Gutachten und Unterlagen sind bei der Erstellung des Umweltverträglichkeitsgutachtens mit zu berücksichtigen.
+(5) Das Umweltverträglichkeitsgutachten hat
+- 1. die Auswirkungen des Vorhabens gemäß § 1 Abs. 1 nach dem Stand der Technik und dem Stand der sonst in Betracht kommenden Wissenschaften in einer umfassenden und integrativen Gesamtschau und unter Berücksichtigung der Genehmigungskriterien des § 24h darzulegen,
+- 2. sich mit den gemäß § 9 Abs. 4, § 10 und § 24a Abs. 3 und 4 vorgelegten Stellungnahmen fachlich auseinander zu setzen, wobei gleichgerichtete oder zum gleichen Themenbereich eingelangte Stellungnahmen zusammen behandelt werden können,
+- 3. Vorschläge für Maßnahmen gemäß § 1 Abs. 1 Z 2 zu machen,
+- 4. Darlegungen gemäß § 1 Abs. 1 Z 3 und 4 zu enthalten und
+- 5. fachliche Aussagen zu den zu erwartenden Auswirkungen des Vorhabens auf die Entwicklung des Raumes unter Berücksichtigung öffentlicher Konzepte und Pläne und im Hinblick auf eine nachhaltige Nutzung von Ressourcen zu enthalten.
+(6) Weiters sind Vorschläge zur Beweissicherung und zur begleitenden Kontrolle zu machen.
+(7) Das Umweltverträglichkeitsgutachten hat eine allgemein verständliche Zusammenfassung zu enthalten.
+(8) Der Projektwerber/die Projektwerberin hat der Behörde und den Sachverständigen alle für die Erstellung der Gutachten erforderlichen Auskünfte zu erteilen.
+
+## § 24d
+<!-- {"label":"§ 24d","id":"NOR40011181","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Zusammenfassende Bewertung der Umweltauswirkungen**
+§ 24d. Für Vorhaben, für die eine Umweltverträglichkeitsprüfung im vereinfachten Verfahren nach diesem Abschnitt durchzuführen ist, hat die Behörde, aufbauend auf den im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren erstellten oder vorgelegten oder sonstigen zum selben Vorhaben oder zum Standort der Behörde vorliegenden Gutachten und Unterlagen sowie den eingelangten Stellungnahmen und unter Berücksichtigung der Genehmigungskriterien des § 24h, eine zusammenfassende Bewertung der Umweltauswirkungen vorzunehmen. § 24c Abs. 2, 3 und 8 gilt mit der Maßgabe, dass an Stelle eines Umweltverträglichkeitsgutachtens eine zusammenfassende Bewertung erstellt wird.
+
+## § 24e
+<!-- {"label":"§ 24e","id":"NOR40011182","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Information über das Umweltverträglichkeitsgutachten oder die zusammenfassende Bewertung**
+§ 24e. (1) Dem Projektwerber/der Projektwerberin, den mitwirkenden Behörden, dem Umweltanwalt und dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind das Umweltverträglichkeitsgutachten oder die zusammenfassende Bewertung unverzüglich zu übermitteln.
+(2) Das Umweltverträglichkeitsgutachten (§ 24c) ist unverzüglich bei der Behörde und in der Standortgemeinde mindestens vier Wochen lang zur öffentlichen Einsicht aufzulegen. Diese Auflage ist in geeigneter Form kundzumachen. Die Beteiligten können sich Abschriften selbst anfertigen oder auf ihre Kosten Kopien anfertigen lassen. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien zur Verfügung zu stellen. § 9 Abs. 2 ist anzuwenden.
+
+## § 24f
+<!-- {"label":"§ 24f","id":"NOR40011183","since":"2000-08-11"} -->
+
+**Öffentliche Erörterung**
+§ 24f. (1) Die Behörde hat eine öffentliche Erörterung des Vorhabens durchzuführen. Ort, Zeit und Gegenstand sind gemäß § 44a Abs. 3 AVG zu verlautbaren. Eine Erörterung kann unterbleiben, wenn innerhalb der Stellungnahmefrist gemäß § 9 Abs. 1 keine begründeten schriftlichen Bedenken gegen das Vorhaben abgegeben wurden.
+(2) Zur öffentlichen Erörterung können Sachverständige beigezogen werden. Es ist jedermann gestattet, Fragen zu stellen und sich zum Vorhaben zu äußern.
+(3) Die Ergebnisse sind in einem Protokoll, in dem die wesentlichen Aussagen zusammenfassend wiedergegeben werden, festzuhalten. Dieses Protokoll ist in der Standortgemeinde mindestens vier Wochen zur öffentlichen Einsicht aufzulegen. Die Auflage ist in geeigneter Weise kundzumachen.
+
+## § 24g
+<!-- {"label":"§ 24g","id":"NOR40011184","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Änderung des Projektes**
+§ 24g. (1) Bis zur Erlassung einer Trassenverordnung nach dem Bundesstraßengesetz 1971 oder einer eisenbahnrechtlichen Baugenehmigung nach dem Eisenbahngesetz 1957, BGBl. Nr. 60/1957, kann das Vorhaben geändert werden, ohne dass die bisher durchgeführten Schritte der Umweltverträglichkeitsprüfung zu wiederholen sind, soweit
+- 1. durch die Änderungen Ergebnissen der Umweltverträglichkeitsprüfung Rechnung getragen wird oder
+- 2. mit den Änderungen keine nachteiligen Umweltauswirkungen verbunden sein können.
+(2) Bei anderen als von Abs. 1 erfassten Änderungen des Vorhabens
+- 1. sind die Projektunterlagen und die Umweltverträglichkeitserklärung entsprechend zu ergänzen oder zu ändern,
+- 2. hat die Behörde den gemäß § 24a Abs. 3 und 4 zur Stellungnahme Berechtigten Gelegenheit zu geben, innerhalb von drei Wochen zu den Änderungen des Vorhabens und den geänderten oder ergänzten Teilen der Umweltverträglichkeitserklärung Stellung zu nehmen; § 24 Abs. 6 sowie § 24a Abs. 3 und 4 sind mit der Maßgabe anzuwenden, dass die Auflage- und Stellungnahmefrist nur drei Wochen beträgt und
+- 3. hat die Behörde anschließend eine Ergänzung des Umweltverträglichkeitsgutachtens oder der zusammenfassenden Bewertung zu veranlassen und das Umweltverträglichkeitsgutachten zur öffentlichen Einsichtnahme aufzulegen. § 24e ist mit der Maßgabe anzuwenden, dass die Auflagefrist nur zwei Wochen beträgt.
+
+## § 24h
+<!-- {"label":"§ 24h","id":"NOR40011185","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**Entscheidung**
+§ 24h. (1) Eine Verordnung für Vorhaben, für die gemäß § 23a oder § 23b eine Umweltverträglichkeitsprüfung durchzuführen ist, darf nur erlassen werden, wenn im Hinblick auf eine wirksame Umweltvorsorge zu den anzuwendenden Verwaltungsvorschriften zusätzlich nachstehende Voraussetzungen erfüllt sind:
+- 1. Emissionen von Schadstoffen sind nach dem Stand der Technik zu begrenzen,
+- 2. die Immissionsbelastung zu schützender Güter ist möglichst gering zu halten, wobei jedenfalls Immissionen zu vermeiden sind, die
+  - a) das Leben oder die Gesundheit von Menschen oder das Eigentum oder sonstige dingliche Rechte der Nachbarn/Nachbarinnen gefährden oder
+  - b) erhebliche Belastungen der Umwelt durch nachhaltige Einwirkungen verursachen, jedenfalls solche, die geeignet sind, den Boden, die Luft, den Pflanzen- oder Tierbestand oder den Zustand der Gewässer bleibend zu schädigen, oder
+  - c) zu einer unzumutbaren Belästigung der Nachbarn/Nachbarinnen im Sinne des § 77 Abs. 2 der Gewerbeordnung 1994 führen, und
+- 3. Abfälle sind nach dem Stand der Technik zu vermeiden oder zu verwerten oder, soweit dies wirtschaftlich nicht vertretbar ist, ordnungsgemäß zu entsorgen.
+(2) Wird bei Straßenbauvorhaben (§ 23a und Anhang 1 Z 9) im Einzelfall durch die Verwirklichung des Vorhabens ein wesentlich größerer Kreis von Nachbarn bestehender Verkehrsanlagen dauerhaft entlastet als Nachbarn des Vorhabens belastet werden, so gilt die Genehmigungsvoraussetzung des Abs. 1 Z 2 lit. c als erfüllt, wenn die Belästigung der Nachbarn so niedrig gehalten wird, als dies durch einen im Hinblick auf den erzielbaren Zweck wirtschaftlich vertretbaren Aufwand erreicht werden kann. Bei Eisenbahnvorhaben (§ 23b sowie Anhang 1 Z 10 und 11) ist die Zumutbarkeit einer Belästigung im Sinne des Abs. 1 Z 2 lit. c nach bestehenden besonderen Immissionsschutzvorschriften zu beurteilen.
+(3) Die Ergebnisse der Umweltverträglichkeitsprüfung (insbesondere Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten oder zusammenfassende Bewertung, Stellungnahmen, einschließlich der Stellungnahmen und dem Ergebnis der Konsultationen nach § 10, Ergebnis der öffentlichen Erörterung) sind in der Entscheidung zu berücksichtigen. Ergibt die Gesamtbewertung, dass durch das Vorhaben und seine Auswirkungen, insbesondere auch durch Wechselwirkungen, Kumulierung oder Verlagerungen, unter Bedachtnahme auf die öffentlichen Interessen, insbesondere des Umweltschutzes, schwerwiegende Umweltbelastungen zu erwarten sind, darf eine Verordnung nicht erlassen werden.
+(4) Die für die Entscheidung zur Erlassung der Verordnung wesentlichen Gründe sind schriftlich darzulegen. Ein entsprechendes Schriftstück ist mit den entsprechenden Planunterlagen bei der Behörde und in der Standortgemeinde mindestens acht Wochen zur öffentlichen Einsicht aufzulegen. Diese Auflage ist in geeigneter Form kundzumachen.
+(5) Die für die Erteilung von Genehmigungen im Sinne des § 2 Abs. 3 zuständigen Behörden haben die Abs. 1 und 2 sowie § 17 Abs. 4 und 5 anzuwenden, soweit sie für ihren Wirkungsbereich maßgeblich sind. In diesen Genehmigungsverfahren haben die nach den anzuwendenden Verwaltungsvorschriften und im § 19 Abs. 1 Z 3 bis 6 angeführten Personen Parteistellung mit der Berechtigung, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren wahrzunehmen. Wurde eine Umweltverträglichkeitsprüfung im vereinfachten Verfahren durchgeführt, so können Bürgerinitiativen gemäß § 19 Abs. 4 an den Verfahren als Beteiligte mit dem Recht auf Akteneinsicht teilnehmen. Der wesentliche Inhalt der Entscheidungen sowie die wesentlichen Entscheidungsgründe sind von der Behörde jedenfalls in geeigneter Form kundzumachen oder zur öffentlichen Einsichtnahme aufzulegen.
+(6) Für die Durchführung von Maßnahmen, die nach den Ergebnissen der Umweltverträglichkeitsprüfung eine Voraussetzung für die Genehmigungsfähigkeit eines Vorhabens bilden, kann das Eigentum an Liegenschaften, die dauernde oder zeitweilige Einräumung, Einschränkung und Aufhebung von dinglichen und obligatorischen Rechten (insbesondere Nutzungs- und Bestandsrechten) an solchen im Wege der Enteignung in Anspruch genommen werden. Dies gilt jedoch nur insoweit, als nicht andere Bundes- oder Landesgesetze eine Enteignung für diesen Zweck vorsehen. Auf Vorhaben des § 23a sind die Bestimmungen der §§ 18 bis 20a des Bundesstraßengesetzes 1971, auf Vorhaben des § 23b die Bestimmungen der §§ 2 und 6 des Hochleistungsstreckengesetzes anzuwenden.
+
+## § 24i
+<!-- {"label":"§ 24i","id":"NOR40011187","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+4. ABSCHNITT
+BESONDERE BESTIMMUNGEN FÜR WASSERWIRTSCHAFTLICH BEDEUTSAME VORHABEN
+§ 24i. Hinsichtlich der in den Ziffern 30 bis 42 des Anhanges 1 genannten Vorhaben kann der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung Bestimmungen über die bei der Durchführung der Einzelfallprüfung zu berücksichtigenden wasserwirtschaftlich relevanten Kriterien (insbesondere §§ 12, 12a, 13 und 105 WRG 1959) erlassen.
+
+## § 24j
+<!-- {"label":"§ 24j","id":"NOR40011188","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+§ 24j. Sofern für in den Ziffern 30 bis 42 des Anhanges 1 genannte Vorhaben gemäß § 103 Abs. 2 WRG 1959 nähere Bestimmungen über die Ausgestaltung der Umweltverträglichkeitserklärung festgelegt werden, gelten diese als Verordnung gemäß § 6 Abs. 3.
+
+## § 24k
+<!-- {"label":"§ 24k","id":"NOR40011189","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+§ 24k. (1) Die Behörde hat bei der Entscheidung über einen Antrag, der sich auf ein in den Ziffern 30 bis 42 des Anhanges 1 genanntes Vorhaben bezieht, insbesondere die §§ 12, 12a, 13 und 105 WRG 1959 als Genehmigungsvoraussetzungen anzuwenden.
+(2) Im Genehmigungsbescheid sind die wasserwirtschaftliche Aspekte betreffenden Abschnitte zusammenzufassen.
+(3) Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung nähere Bestimmungen über den Inhalt und die Form von Bewilligungsbescheiden anordnen. Sofern hinsichtlich der in den Ziffern 30 bis 42 des Anhanges 1 genannten Vorhaben gemäß § 111 Abs. 5 WRG 1959 nähere Bestimmungen über den Inhalt und die Form von Bewilligungsbescheiden getroffen werden, gelten diese als Verordnung im Sinne des vorangegangenen Satzes.
+
+## § 24l
+<!-- {"label":"§ 24l","id":"NOR40011190","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+§ 24l. (1) Der Genehmigungsinhaber hat die wasserwirtschaftliche Aspekte betreffenden Daten sowie die Ergebnisse einer ihm bescheidgemäß vorgeschriebenen und von ihm durchgeführten Immissionsüberwachung zu sammeln, erforderlichenfalls zu bearbeiten und in geeigneter Form der Landesregierung, nach Übergang der Zuständigkeit gemäß § 22 dem Landeshauptmann zu übermitteln. Durch Verordnung des Bundesministers/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird näher bestimmt, für welche Daten dies gilt und in welcher Weise diese Daten zu bearbeiten und zu übermitteln sind.
+(2) Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung Einzelheiten über die Art und die Übermittlungsmodalitäten jener wasserwirtschaftliche Aspekte betreffenden Daten im Sinne des § 55a WRG 1959 bestimmen, die die Genehmigungsbehörde dem Landeshauptmann vorzulegen hat.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40011191","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+
+**5. ABSCHNITT**
 **UMWELTRAT**
 **Einrichtung und Aufgaben**
-§ 25. (1) Beim Bundesministerium für Umwelt, Jugend und Familie wird ein Umweltrat eingerichtet.
+§ 25. (1) Beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ein Umweltrat eingerichtet.
 (2) Der Umweltrat hat folgende Aufgaben:
-- 1. Auskünfte und Berichte über Fragen der Umweltverträglichkeitsprüfung und des konzentrierten Genehmigungsverfahrens von den zuständigen Organen zu verlangen;
-- 2. die Auswirkungen der Vollziehung des UVP-Gesetzes auf den Umweltschutz zu beobachten und die Ergebnisse solcher Beobachtungen dem Bericht des Bundesministers/der Bundesministerin für Umwelt, Jugend und Familie an den Nationalrat gemäß § 39 beizufügen;
-- 3. den Bericht des Bundesministers/der Bundesministerin für Umwelt, Jugend und Familie an den Nationalrat gemäß § 39 durch eine Stellungnahme zu ergänzen;
+- 1. Auskünfte und Berichte über Fragen der Umweltverträglichkeitsprüfung oder des konzentrierten Genehmigungsverfahrens, die nach diesem Bundesgesetz oder nach anderen Bundesgesetzen durchgeführt werden, von den zuständigen Organen zu verlangen;
+- 2. die Auswirkungen der Vollziehung dieses Bundesgesetzes oder der Bestimmungen über die Umweltverträglichkeitsprüfung nach anderen Bundesgesetzen auf den Umweltschutz zu beobachten und die Ergebnisse solcher Beobachtungen dem Bericht des Bundesministers/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft an den Nationalrat gemäß § 44 beizufügen;
+- 3. den Bericht des Bundesministers/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft an den Nationalrat gemäß § 44 durch eine Stellungnahme zu ergänzen;
 - 4. Anregungen zur allfälligen Verbesserung des Umweltschutzes den gesetzgebenden und vollziehenden Organen gegenüber auszusprechen;
-- 5. auf Antrag eines der dem Umweltrat angehörenden Vertreter/innen der politischen Parteien Fragen von grundsätzlicher Bedeutung für den Umweltschutz in Beratung zu ziehen;
+- 5. auf Antrag eines/einer der dem Umweltrat angehörenden Vertreters/in der politischen Parteien Fragen von grundsätzlicher Bedeutung für den Umweltschutz in Beratung zu ziehen;
 - 6. die Erlassung einer Geschäftsordnung.
 (3) Die zuständigen Bundesminister/innen und Landesregierungen haben auf Ersuchen des Umweltrates diesem über Erfahrungen auf dem Gebiet der Umweltverträglichkeitsprüfung und der Vollziehung dieses Gesetzes aus ihrem Bereich zu berichten.
 (4) Die auf Grund des 2. Abschnittes dieses Bundesgesetzes ergehenden Genehmigungsentscheidungen sowie die auf Grund des 3. Abschnittes dieses Bundesgesetzes erlassenen Verordnungen und Genehmigungsentscheidungen sind dem Umweltrat zuzustellen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12136699","since":"1994-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40011192","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Zusammensetzung des Umweltrates**
 § 26. (1) Dem Umweltrat gehören an:
@@ -344,7 +469,7 @@ eine Umweltverträglichkeitsprüfung nach den folgenden Bestimmungen durchzufüh
 - 2. Je ein/e Vertreter/in des österreichischen Arbeiterkammertages, der Bundeskammer der gewerblichen Wirtschaft, der Präsidentenkonferenz der Landwirtschaftskammern und des Österreichischen Gewerkschaftsbundes;
 - 3. zwei Vertreter/innen der Länder, nominiert durch die Landeshauptmännerkonferenz;
 - 4. je ein/e Vertreter/in des Gemeindebundes und des Städtebundes;
-- 5. zwei Vertreter/innen des Bundes, nominiert vom Bundesminister/von der Bundesministerin für Umwelt, Jugend und Familie und vom Bundeskanzler/von der Bundeskanzlerin.
+- 5. zwei Vertreter/innen des Bundes, nominiert vom Bundesminister/von der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und vom Bundeskanzler/von der Bundeskanzlerin.
 (2) Für jedes Mitglied ist ein Ersatzmitglied namhaft zu machen.
 (3) Dem Umweltrat können nicht angehören:
 - 1. Mitglieder der Bundesregierung oder einer Landesregierung sowie Staatssekretäre/Staatssekretärinnen;
@@ -354,7 +479,7 @@ eine Umweltverträglichkeitsprüfung nach den folgenden Bestimmungen durchzufüh
 (5) Die Tätigkeit der Mitglieder des Umweltrates ist ehrenamtlich. Mitglieder des Umweltrates, die außerhalb von Wien wohnen, haben im Fall der Teilnahme an Sitzungen des Umweltrates Anspruch auf Ersatz der Reisekosten (Gebührenstufe 5) nach Maßgabe der für Bundesbeamte/Bundesbeamtinnen der Allgemeinen Verwaltung geltenden Reisevorschriften.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12136700","since":"1994-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40011193","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Vorsitz und Geschäftsführung des Umweltrates**
 § 27. (1) Der Umweltrat wählt aus seiner Mitte eine/n Vorsitzende/n und zwei stellvertretende Vorsitzende. Die Funktionsperiode des/der Vorsitzenden (stellvertretenden Vorsitzenden) dauert, unbeschadet der Änderung der Vertretung gemäß § 26 Abs. 4, fünf Jahre. Wiederbestellungen sind zulässig.
@@ -363,9 +488,8 @@ eine Umweltverträglichkeitsprüfung nach den folgenden Bestimmungen durchzufüh
 (4) Die Beifügung von Minderheitenvoten ist zulässig.
 (5) Der Umweltrat kann aus seiner Mitte ständige oder nicht ständige Arbeitsausschüsse bilden, denen er die Vorbereitung, Begutachtung und Bearbeitung einzelner Angelegenheiten übertragen kann. Er ist auch berechtigt, die Geschäftsführung, Vorbegutachtung und die Bearbeitung einzelner Angelegenheiten einem einzelnen Mitglied (Berichterstatter/in) zu übertragen.
 (6) Jedes Mitglied des Umweltrates ist verpflichtet, an den Sitzungen - außer im Fall der gerechtfertigten Verhinderung - teilzunehmen. Jedes Mitglied hat seine Verhinderung an der Teilnahme rechtzeitig bekanntzugeben, worauf das Ersatzmitglied einzuladen ist.
-(7) Der/die Bundesminister/in für Umwelt, Jugend und Familie beruft die erste Sitzung des Umweltrates ein. Im Umweltrat führt das an Jahren älteste Mitglied bis zur Wahl des/der Vorsitzenden den Vorsitz.
-(8) Die Geschäftsführung des Umweltrates obliegt dem Bundesministerium für Umwelt, Jugend und Familie. Der/die Bundesminister/in für Umwelt, Jugend und Familie hat dem Umweltrat nach Anhörung das notwendige Personal zur Verfügung zu stellen.
-(9) Die mit der Geschäftsführung des Umweltrates betrauten Bediensteten sind im Rahmen ihrer Tätigkeit für den Umweltrat nur an die Anordnungen des/der Vorsitzenden oder der in der Geschäftsordnung bezeichneten Mitglieder gebunden.
+(7) Die Geschäftsführung des Umweltrates obliegt dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat dem Umweltrat nach Anhörung das notwendige Personal zur Verfügung zu stellen.
+(8) Die mit der Geschäftsführung des Umweltrates betrauten Bediensteten sind im Rahmen ihrer Tätigkeit für den Umweltrat nur an die Anordnungen des/der Vorsitzenden oder der in der Geschäftsordnung bezeichneten Mitglieder gebunden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12136701","since":"1994-07-01"} -->
@@ -380,148 +504,64 @@ eine Umweltverträglichkeitsprüfung nach den folgenden Bestimmungen durchzufüh
 **Verschwiegenheitspflichten**
 § 29. Die Mitglieder des Umweltrates und die nach § 28 Abs. 2 zu den Beratungen zugezogenen Personen sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit im Umweltrat bekannt gewordenen Tatsachen verpflichtet, sofern die Geheimhaltung im öffentlichen Interesse oder im Interesse einer Partei geboten ist.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR12139280","since":"1997-01-01"} -->
-
-**5. ABSCHNITT**
-**BÜRGERBETEILIGUNG**
-Gegenstand der Bürgerbeteiligung
-(1) Die im Anhang 2 angeführten Vorhaben sind, sofern für sie nicht eine Umweltverträglichkeitsprüfung durchzuführen ist, einer Bürgerbeteiligung nach Maßgabe der folgenden Bestimmungen zu unterziehen.
-(2) Ist für die Festlegung oder Umlegung von Bundesstraßen nach dem Bundesstraßengesetz 1971 die Erlassung einer Trassenverordnung, für die keine Umweltverträglichkeitsprüfung gemäß § 24 Abs. 1 Z 1 durchzuführen ist, vorgesehen, ist im Rahmen der Anhörung gemäß § 4 Abs. 5 des Bundesstraßengesetzes 1971 eine Bürgerbeteiligung nach diesem Abschnitt durchzuführen. Der Landeshauptmann kann mit der Durchführung des Verfahrens ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
-(3) Ist für den Bau einer Hochleistungsstrecke nach dem Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, die Erlassung einer Trassenverordnung, für die nicht gemäß § 24 Abs. 1 Z 2 eine Umweltverträglichkeitsprüfung durchzuführen ist, vorgesehen, ist mit der Anhörung gemäß § 4 des Hochleistungsstreckengesetzes eine Bürgerbeteiligung nach diesem Abschnitt durchzuführen. Für im Anhang 2 angeführte Begleitmaßnahmen, die mit dem Bau der Hochleistungsstrecke in einem räumlichen und sachlichen Zusammenhang stehen, ist die Bürgerbeteiligung für das Gesamtvorhaben vom Bundesminister/von der Bundesministerin für Wissenschaft, Verkehr und Kunst durchzuführen. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Bürgerbeteiligung durchzuführen.
-(4) Ist für ein im Anhang 2 angeführtes Vorhaben im eisenbahnrechtlichen Verfahren oder für ein Hochleistungsstreckenvorhaben eine Bürgerbeteiligung durchzuführen, kann der Landeshauptmann mit der Durchführung des Verfahrens ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
-(5) Für Änderungen einer im Anhang 2 angeführten bestehenden Anlage ist eine Bürgerbeteiligung durchzuführen, wenn
-- 1. durch die Änderung der Schwellenwert nach Anhang 2 erstmals überschritten wird und
-  - a) durch die Änderung eine Kapazitätsausweitung der bestehenden Anlage um mindestens 50% erfolgt oder
-  - b) die Summe der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragstellung 50% des im Anhang 2 festgelegten Schwellenwertes überschreitet;
-- 2. bei bestehenden Anlagen mit bereits über dem Schwellenwert nach Anhang 2 liegender Kapazität das Änderungsprojekt unter Einrechnung der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragstellung 50% des im Anhang 2 festgelegten Schwellenwertes überschreitet und durch die Änderung eine Kapazitätserweiterung um 25% erfolgt;
-- 3. bei der Änderung einer bestehenden Anlage, für die im Anhang 2 kein Schwellenwert festgelegt wurde, das Änderungsprojekt unter Einrechnung der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragsstellung 50% des genehmigten Umfangs überschreitet.
-(6) Genehmigungen für Vorhaben, für die gemäß Abs. 1 bis 4 eine Bürgerbeteiligung durchzuführen ist, dürfen bei sonstiger Nichtigkeit nicht erteilt werden, bevor eine Bürgerbeteiligung nach diesem Abschnitt durchgeführt wurde.
-(7) Die Behörde hat auf Antrag des Projektwerbers/der Projektwerberin oder des Umweltanwaltes mit Bescheid festzustellen, ob für das Vorhaben eine Bürgerbeteiligung nach diesem Bundesgesetz durchzuführen ist. Diese Feststellung kann auch von Amts wegen erfolgen. Parteistellung haben der Projektwerber/die Projektwerberin, der Umweltanwalt und die Standortgemeinde.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR12136704","since":"1994-07-01"} -->
-
-**Öffentliche Auflage**
-§ 31. (1) Der Projektwerber/die Projektwerberin eines Vorhabens, für das gemäß § 30 eine Bürgerbeteiligung durchzuführen ist, hat der für die Durchführung des nach dem Anhang 2 maßgeblichen Verfahrens zuständigen Behörde, zusammen mit dem nach den für das Leitverfahren nach Anhang 2 maßgeblichen Verwaltungsvorschriften vorgesehenen Antrag und den Unterlagen, eine allgemein verständliche zusammenfassende Darstellung des Vorhabens und seiner Auswirkungen vorzulegen, die Aussagen zu den in § 6 Abs. 1 genannten Punkten zu enthalten hat.
-(2) Die für die Durchführung des Leitverfahrens gemäß Anhang 2 zuständige Behörde hat der Bezirksverwaltungsbehörde und der Standortgemeinde je eine Ausfertigung der im Abs. 1 genannten Unterlagen zu übermitteln. Der Antrag und die Unterlagen sind von der Bezirksverwaltungsbehörde und der Standortgemeinde sechs Wochen lang zur öffentlichen Einsicht aufzulegen. Jedermann kann sich an Ort und Stelle Abschriften selbst anfertigen oder auf eigene Kosten Kopien anfertigen oder anfertigen lassen.
-(3) Die Behörde hat das Vorhaben durch Anschlag in der Standortgemeinde und den unmittelbar angrenzenden Gemeinden sowie in der für amtliche Kundmachungen bestimmten Zeitung, einer regionalen Tageszeitung und gegebenenfalls auf andere geeignete Weise kundzumachen.
-(4) Die Kundmachung hat zu enthalten:
-- 1. Eine Darstellung der wesentlichen Punkte des Vorhabens;
-- 2. Ort und Zeit der möglichen Einsichtnahme;
-- 3. einen Hinweis darauf, in welcher Frist und in welcher Form Stellungnahmen abgegeben werden können und an welche Behörde diese zu richten sind;
-- 4. einen Hinweis darauf, daß Bürgerinitiativen gemäß § 33 in dem im Anhang 2 zum Vorhaben angeführten Leitverfahren die Stellung von Beteiligten haben.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR12136705","since":"1994-07-01"} -->
-
-**Stellungnahme**
-§ 32. Jedermann kann innerhalb einer Frist von sechs Wochen ab dem Beginn der öffentlichen Auflage zum Vorhaben eine schriftliche Stellungnahme abgeben.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12136706","since":"1994-07-01"} -->
-
-**Bürgerinitiative**
-§ 33. (1) Eine Stellungnahme gemäß § 32 kann durch Eintragung in eine Unterschriftenliste unterstützt werden, wobei Name, Anschrift und Geburtsdatum anzugeben und die Unterschrift beizufügen ist. Die Unterschriftenliste ist gleichzeitig mit der Stellungnahme einzubringen. Wurde eine Stellungnahme von mindestens 200 Personen, die zum Zeitpunkt der Unterstützung in der Standortgemeinde oder in einer unmittelbar angrenzenden Gemeinde für Gemeinderatswahlen wahlberechtigt waren, unterstützt, dann nimmt diese Personengruppe (Bürgerinitiative) an dem im Anhang 2 zum Vorhaben angeführten Leitverfahren als Beteiligte mit dem Recht auf Akteneinsicht (§ 17 AVG) teil.
-(2) Vertreter/in der Bürgerinitiative ist die in der Unterschriftenliste als solche bezeichnete Person, mangels einer solchen Bezeichnung die in der Unterschriftenliste an erster Stelle genannte Person. Der Vertreter/die Vertreterin ist auch Zustellungsbevollmächtigte/r gemäß § 9 Abs. 1 des Zustellgesetzes, BGBl. Nr. 200/1982. Scheidet der Vertreter/die Vertreterin aus, so gilt als Vertreter/in der Bürgerinitiative die in der Unterschriftenliste gemäß Abs. 1 jeweils nächstgereihte Person.
-(3) Der Vertreter/die Vertreterin kann mittels schriftlicher Erklärung an die Behörde durch eine/n andere/n ersetzt werden. Eine solche Erklärung bedarf der Unterschrift der Mehrheit der Bürgerinitiative.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12136707","since":"1994-07-01"} -->
-
-**Sonstige Beteiligte**
-§ 34. Die Standortgemeinde, die unmittelbar angrenzenden Gemeinden und der Umweltanwalt haben jedenfalls das Recht, innerhalb der in § 32 genannten Frist eine Stellungnahme einzubringen und an dem im Anhang 2 zum Vorhaben angeführten Leitverfahren als Beteiligte mit dem Recht auf Akteneinsicht (§ 17 AVG) teilzunehmen.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12139281","since":"1997-01-01"} -->
-
-**Öffentliche Erörterung**
-§ 35. (1) Spätestens einen Monat nach Ablauf der Stellungnahmefrist gemäß § 32 hat die Behörde eine öffentliche Erörterung des Vorhabens und der eingelangten Stellungnahmen durchzuführen. Diese kann unterbleiben, wenn innerhalb der Stellungnahmefrist keine begründeten schriftlichen Bedenken gegen das Vorhaben eingebracht wurden.
-(2) Ort und Zeit dieser öffentlichen Erörterung sind mindestens drei Wochen vorher von der Behörde in einer dem § 31 Abs. 2 entsprechenden Weise öffentlich kundzumachen. Der Projektwerber/die Projektwerberin, die Behörden, die zur Erteilung einer Genehmigung für das Vorhaben zuständig sind, Bürgerinitiativen gemäß § 33 und Beteiligte gemäß § 34 sind zu laden.
-(3) Der öffentlichen Erörterung sind soweit möglich auch Sachverständige beizuziehen.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12136709","since":"1994-07-01"} -->
-
-§ 36. (1) Bei der öffentlichen Erörterung hat jedermann die Möglichkeit, sich zum Vorhaben und seinen Auswirkungen zu äußern und Fragen zu stellen.
-(2) Der Verhandlungsleiter/die Verhandlungsleiterin hat die öffentliche Erörterung so zu leiten, daß ohne Abschweifungen, Weitläufigkeiten oder Wiederholungen die wesentlichen fachlichen Gesichtspunkte des Vorhabens und seiner Auswirkungen, insbesondere auf die Umwelt, besprochen werden können.
-(3) Der Verhandlungsleiter/die Verhandlungsleiterin kann anordnen, daß für Wortmeldungen eine schriftliche Anmeldung unter Bekanntgabe des Namens und des Themas erfolgen muß. Der Verhandlungsleiter/die Verhandlungsleiterin bestimmt die Reihenfolge der zu behandelnden Fragen und der zu hörenden Personen. Gleichgerichtete Einwendungen sind unter einem zu behandeln. Die an der öffentlichen Erörterung teilnehmenden Sachverständigen haben in ihren Stellungnahmen auf die Vorbringen einzugehen.
-(4) Dem Projektwerber/der Projektwerberin steht das Recht der Stellungnahme zu den Vorbringen zu.
-(5) Die Erörterung ist nach Möglichkeit an einem Termin abzuschließen. Eine Vertagung kommt nur ausnahmsweise in Betracht, wenn wesentliche Fragen des Vorhabens und seiner Auswirkungen in der zur Verfügung stehenden Zeit nicht erörtert werden können.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12136710","since":"1994-07-01"} -->
-
-§ 37. Über das Ergebnis der öffentlichen Erörterung, insbesondere über die wesentlichen Vorbringen und über die Stellungnahmen des Projektwerbers/der Projektwerberin ist ein Protokoll zu verfassen, in dem die wesentlichen Aussagen zusammenfassend wiedergegeben werden. Das Protokoll ist dem Projektwerber/der Projektwerberin, den Behörden, die zur Erteilung der Genehmigungen für das Vorhaben zuständig sind, Bürgerinitiativen gemäß § 33 und Beteiligten gemäß § 34 zuzustellen. Das Protokoll ist überdies in der Standortgemeinde mindestens vier Wochen zur öffentlichen Einsicht aufzulegen.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR12136711","since":"1994-07-01"} -->
-
-**Berücksichtigung**
-§ 38. (1) Die zur Genehmigung des Vorhabens zuständigen Behörden haben die Ergebnisse der Bürgerbeteiligung (zusammenfassende Darstellung des Vorhabens gemäß § 31 Abs. 1, Stellungnahmen, Protokoll der öffentlichen Erörterung) bei der Entscheidung nach Maßgabe der von ihnen anzuwendenden Verwaltungsvorschriften zu berücksichtigen.
-(2) Die Entscheidungen über die Genehmigungsanträge zu bürgerbeteiligungspflichtigen Vorhaben sind von den Behörden der Standortgemeinde zu übermitteln und dort zur öffentlichen Einsicht aufzulegen.
-
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12136712","since":"1994-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR40011265","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **6. ABSCHNITT**
 **GEMEINSAME BESTIMMUNG**
 **Behörden**
-§ 39. (1) Das Verfahren zur Prüfung der Umweltverträglichkeit, einschließlich des Feststellungsverfahrens nach § 3 Abs. 6, das konzentrierte Genehmigungsverfahren bei UVP-pflichtigen Vorhaben und die Nachkontrolle gemäß § 21 sind von der Landesregierung durchzuführen.
-(2) Die Zuständigkeit der Landesregierung für das konzentrierte Genehmigungsverfahren erstreckt sich vom Antrag gemäß § 5 Abs. 1 bis zum Zuständigkeitsübergang gemäß § 22 und umfaßt auch die Ermittlungen, Entscheidungen und Überwachungen nach jenen Verwaltungsvorschriften, für die gemäß § 5 Abs. 1 Genehmigungsanträge zu stellen sind. Während dieses Zeitraumes ist in diesen Angelegenheiten die Zuständigkeit der nach den Verwaltungsvorschriften sonst zuständigen Behörden im Genehmigungsverfahren auf die Mitwirkung an der Vollziehung dieses Bundesgesetzes eingeschränkt.
-(3) Erstreckt sich ein Vorhaben auf mehr als ein Bundesland, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von 18 Monaten erlassen, geht die Zuständigkeit auf Antrag eines Landes oder einer an der Sache beteiligten Partei auf den Umweltsenat über.
-(4) Das Bürgerbeteiligungsverfahren nach dem fünften Abschnitt ist von der für die Durchführung des im Anhang 2 angeführten Leitverfahrens zuständigen Behörde durchzuführen.
+§ 39. (1) Für die Verfahren nach dem ersten und zweiten Abschnitt und alle Ermittlungen, Entscheidungen und Überwachungen nach jenen Verwaltungsvorschriften, für die gemäß § 5 Abs. 1 Genehmigungsanträge zu stellen sind, ist die Landesregierung zuständig. Bis zu dem in § 22 bezeichneten Zeitpunkt erstreckt sich die Zuständigkeit der Landesregierung auf alle Anträge zur Änderung der gemäß §§ 17 bis 18a erlassenen Bescheide. Die Landesregierung kann mit der Durchführung des Verfahrens, einschließlich Verfahren gemäß § 45, ganz oder teilweise die Bezirksverwaltungsbehörde betrauen und diese auch ermächtigen, in ihrem Namen zu entscheiden. Gesetzliche Mitwirkungs- und Anhörungsrechte werden dadurch nicht berührt.
+(2) Im Genehmigungsverfahren beginnt die Zuständigkeit der Landesregierung mit dem Antrag auf ein Vorverfahren gemäß § 4 oder, wurde kein solcher Antrag gestellt, mit Antragstellung gemäß § 5 und umfasst auch die Vollziehung der Strafbestimmungen. Ab diesem Zeitpunkt ist in den Angelegenheiten gemäß Abs. 1 die Zuständigkeit der nach den Verwaltungsvorschriften sonst zuständigen Behörden auf die Mitwirkung an der Vollziehung dieses Bundesgesetzes eingeschränkt. Die Zuständigkeit der Landesregierung endet zu dem in § 22 bezeichneten Zeitpunkt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12136713","since":"1994-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR40011266","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
-§ 40. (1) In den Angelegenheiten des zweiten Abschnittes ist der Umweltsenat Berufungsbehörde und sachlich in Betracht kommende Oberbehörde im Sinn der §§ 5, 68 und 73 AVG. Er entscheidet auch über Wiederaufnahmsanträge nach § 69 AVG.
+§ 40. (1) In den Angelegenheiten des ersten und zweiten Abschnittes ist der Umweltsenat, auch im Fall einer Delegation gemäß § 39 Abs. 1 dritter Satz, Berufungsbehörde und sachlich in Betracht kommende Oberbehörde im Sinne der §§ 5, 68 und 73 AVG. Er entscheidet auch über Wiederaufnahmsanträge nach § 69 AVG.
 (2) Die Berufung ist von der Partei binnen vier Wochen einzubringen.
+(3) Bescheide, die entgegen der Bestimmung des § 3 Abs. 6 erlassen wurden, sind von der sachlich in Betracht kommenden Oberbehörde oder, wenn eine solche nicht vorgesehen ist, von der Behörde, die den Bescheid erlassen hat, als nichtig zu erklären.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12136714","since":"1994-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40011267","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Eigener Wirkungsbereich der Gemeinden**
-§ 41. Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind im eigenen Wirkungsbereich zu besorgen.
+§ 41. Die in § 9 Abs. 1 und 2, § 13 Abs. 2, § 17 Abs. 6 und § 24h Abs. 4 geregelten Aufgaben der Gemeinden sind im übertragenen, die sonstigen in diesem Bundesgesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12136715","since":"1994-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR40011268","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes**
-§ 42. (1) Soweit in den anzuwendenden Verwaltungsvorschriften oder in diesem Bundesgesetz nicht besondere Bestimmungen über das Verwaltungsverfahren getroffen werden, ist bei der Durchführung dieses Bundesgesetzes das Allgemeine Verwaltungsverfahrensgesetz (AVG) anzuwenden.
+§ 42. (1) Soweit in diesem Bundesgesetz nicht besondere Bestimmungen über das Verwaltungsverfahren getroffen werden, ist bei der Durchführung dieses Bundesgesetzes das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG) anzuwenden.
 (2) Soweit in diesem Bundesgesetz und seinen Anhängen auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(3) Abweichend von § 3 Abs. 2 Gebührengesetz können die Gebühren auch mittels Zahlschein entrichtet werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12136716","since":"1994-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40011269","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **UVP-Dokumentation**
-§ 43. (1) Der/die Bundesminister/in für Umwelt, Jugend und Familie hat beim Umweltbundesamt eine UVP-Dokumentation einzurichten, in der die nach diesem Bundesgesetz durchgeführten Umweltverträglichkeitsprüfungen erfaßt werden. Die Dokumentation hat insbesondere die Umweltverträglichkeitserklärung des Projektwerbers/der Projektwerberin, die wichtigsten Ergebnisse des Umweltverträglichkeitsgutachtens, die wesentlichen Inhalte und Gründe der Entscheidung(en) und die Ergebnisse der Nachkontrolle zu enthalten. Diese Unterlagen sind dem Bundesministerium für Umwelt, Jugend und Familie von den zuständigen Behörden zu übermitteln.
-(2) Die Daten gemäß Abs. 1 dürfen vom Bundesminister/von der Bundesministerin für Umwelt, Jugend und Familie und vom Umweltbundesamt ermittelt und automationsunterstützt verarbeitet werden. Personenbezogene Daten, die der Geheimhaltung unterliegen, dürfen nur übermittelt werden an
+§ 43. (1) Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat eine UVP-Dokumentation einzurichten, in der die nach diesem Bundesgesetz und nach anderen Bundesgesetzen durchgeführten Umweltverträglichkeitsprüfungen erfasst werden. Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann sich dafür der Umweltbundesamt GmbH bedienen. Die Dokumentation hat insbesondere die Feststellungsentscheidungen (§§ 3 Abs. 7, 24 Abs. 3), die Umweltverträglichkeitserklärung des Projektwerbers/der Projektwerberin, die wichtigsten Ergebnisse des Umweltverträglichkeitsgutachtens oder der zusammenfassenden Bewertung, die wesentlichen Inhalte und Gründe der Entscheidung(en) und die Ergebnisse der Nachkontrolle zu enthalten. Diese Unterlagen sind dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft von den zuständigen Behörden zu übermitteln.
+(2) Die Daten gemäß Abs. 1 dürfen vom Bundesminister/von der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und von der Umweltbundesamt GmbH ermittelt und automationsunterstützt verarbeitet werden. Personenbezogene Daten, die der Geheimhaltung unterliegen, dürfen nur übermittelt werden an
 - 1. Dienststellen des Bundes und der Länder, soweit die Daten für den Empfänger zur Vollziehung dieses Bundesgesetzes oder anderer bundes- oder landesrechtlicher Vorschriften zum Schutz des Lebens oder der Gesundheit von Menschen oder der Umwelt eine wesentliche Voraussetzung bilden,
 - 2. die zuständigen Behörden ausländischer Staaten, sofern dies zur Abwehr einer konkreten Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt erforderlich ist oder sofern dies zwischenstaatliche Vereinbarungen vorsehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12136717","since":"1994-07-01"} -->
+<!-- {"label":"§ 44","id":"NOR40011270","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Bericht an den Nationalrat**
-§ 44. Der/die Bundesminister/in für Umwelt, Jugend und Familie hat dem Nationalrat alle drei Jahre, erstmals 1998, über die Vollziehung dieses Bundesgesetzes zu berichten.
+§ 44. Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat dem Nationalrat alle drei Jahre, erstmals 1998, über die Vollziehung dieses Bundesgesetzes und nach anderen Bundesgesetzen durchgeführten Umweltverträglichkeitsprüfungen, unbeschadet diesbezüglicher Angaben im Gewässerschutzbericht gemäß § 33e WRG 1959, zu berichten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12136718","since":"1994-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40011271","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Strafbestimmungen**
-§ 45. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 200 000 S zu bestrafen, wer
-- 1. die gemäß § 5 Abs. 6 vorgeschriebenen Angaben nicht vorlegt;
-- 2. die gemäß § 12 Abs. 6 erforderlichen Auskünfte nicht erteilt;
-- 3. Nebenbestimmungen (Auflagen und sonstige Pflichten) nach § 17 Abs. 2 oder 3 nicht einhält;
-- 4. der Anzeigepflicht gemäß § 20 nicht nachkommt;
-- 5. der Auskunftspflicht nach § 22 Abs. 2 nicht nachkommt oder vorhandene Unterlagen nicht zur Verfügung stellt;
-- 6. entgegen § 23 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
-(2) Der Versuch ist strafbar.
-(3) Strafbestimmungen nach anderen Verwaltungsvorschriften bleiben unberührt.
+§ 45. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Landesregierung zu bestrafen mit einer Geldstrafe
+- 1. bis zu 400 000 S, wer ein UVP-pflichtiges Vorhaben (§§ 3, 3a, 23a und 23b) ohne die nach diesem Bundesgesetz erforderliche Genehmigung (§§ 17, 24h) durchführt oder betreibt;
+- 2. bis zu 200 000 S, wer
+  - a) Nebenbestimmungen (Auflagen und sonstige Pflichten) nach § 17 Abs. 2 bis 4 oder § 20 Abs. 4 nicht einhält,
+  - b) der Anzeigepflicht gemäß § 20 Abs. 1 nicht nachkommt,
+  - c) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12139282","since":"1996-12-31","amended_by":"BGBl. Nr. 773/1996"} -->
+<!-- {"label":"§ 46","id":"NOR40011274","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -531,135 +571,2092 @@ Gegenstand der Bürgerbeteiligung
 (5) Die Bestimmungen des fünften Abschnittes sind auf Vorhaben nicht anzuwenden, für die das in Anhang 2 angeführte Leitverfahren oder im Fall des § 30 Abs. 2 das Anhörungsverfahren gemäß § 4 des Bundesstraßengesetzes 1971 oder im Fall des § 30 Abs. 3 das Anhörungsverfahren gemäß § 4 des Hochleistungsstreckengesetzes bis zum 30. Juni 1994 eingeleitet wurde.
 (6) Verordnungen auf Grund dieses Bundesgesetzes können ab dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 (7) Die §§ 17 Abs. 2a, 24, 30, 35 Abs. 1 und 47 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 773/1996 treten mit 1. Jänner 1997 in Kraft.
+(8) Die §§ 1, 2 Abs. 1, 2, 3 und 5, § 3, § 3a, §§ 4 bis 10, § 12, § 12a, § 13, §§ 16 bis 18a, §§ 19 bis 23b, § 24 Abs. 1 bis 10, § 24a bis § 24l, § 25 Abs. 1 und 2, § 26 Abs. 1, § 27 Abs. 7 und 8, §§ 39 bis 45, § 46 Abs. 8 bis 11 und § 47 Abs. 1, 2 und 4 sowie die Anhänge 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2000 treten an dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft; die §§ 8, 11, 14, 15 sowie die §§ 30 bis 38 und die Anhänge 1 und 2 dieses Bundesgesetzes in der Fassung BGBl. Nr. 773/1996 treten mit diesem Zeitpunkt außer Kraft.
+(9) Auf Vorhaben, die vor dem in Abs. 8 bezeichneten Zeitpunkt nicht vom zweiten oder dritten Abschnitt dieses Bundesgesetzes in der Fassung BGBl. Nr. 773/1996 erfasst waren und für die ein nach den Verwaltungsvorschriften erforderliches Genehmigungsverfahren oder das Trassenverordnungserlassungsverfahren vor dem in Abs. 8 bezeichneten Zeitpunkt eingeleitet wurde, ist dieses Bundesgesetz nicht anzuwenden, wenn in den Verfahren die Bestimmungen der Richtlinie 85/337/EWG in der Fassung 97/11/EG unmittelbar angewendet werden oder wenn keine gemeinschaftsrechtliche Verpflichtung zur Durchführung einer Umweltverträglichkeitsprüfung bestand. Auf Antrag des Projektwerbers/der Projektwerberin können diese Verfahren ab dem in Abs. 8 bezeichneten Zeitpunkt nach den Bestimmungen dieses Bundesgesetzes fortgeführt werden.
+(10) Der Übergang der Zuständigkeit für Vorhaben, für die vor dem in Abs. 8 bezeichneten Zeitpunkt ein Abnahmebescheid erlassen wurde, richtet sich nach § 20 Abs. 3 dieses Bundesgesetzes in der Fassung BGBl. Nr. 773/1996.
+(11) Auf Vorhaben, für die ein Genehmigungsverfahren nach dem 5. Abschnitt dieses Bundesgesetzes in der Fassung BGBl. Nr. 773/1996 vor dem in Abs. 8 bezeichneten Zeitpunkt eingeleitet wurde und die nicht vom Geltungsbereich dieses Bundesgesetzes in der Fassung BGBl. I Nr. 89/2000 erfasst sind, sind die Bestimmungen der §§ 30 bis 38 bis zum Abschluss der laufenden Verfahren anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12139283","since":"1997-01-01","amended_by":"BGBl. Nr. 773/1996"} -->
+<!-- {"label":"§ 47","id":"NOR40011281","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
 **Vollziehung**
-§ 47. (1) Für die Vollziehung dieses Bundesgesetzes ist, soweit sie dem Bund zukommt und die Abs. 2 bis 4 nicht anderes bestimmen, der/die Bundesminister/in für Umwelt, Jugend und Familie, ansonsten die Landesregierung zuständig.
-(2) Für die Vollziehung des § 24 Abs. 1 bis 10 ist hinsichtlich der in § 24 Abs. 1 Z 1 genannten Vorhaben der/die Bundesminister/in für wirtschaftliche Angelegenheiten und hinsichtlich der in § 24 Abs. 1 Z 2, Abs. 3 und Abs. 4 genannten Vorhaben der/die Bundesminister/in für Wissenschaft, Verkehr und Kunst zuständig.
+§ 47. (1) Für die Vollziehung dieses Bundesgesetzes ist, soweit sie dem Bund zukommt und die Abs. 2 bis 4 nicht anderes bestimmen, der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, ansonsten die Landesregierung zuständig.
+(2) Für die Vollziehung der §§ 23a bis 24h ist der/die Bundesminister/in für Verkehr, Technologie und Innovation zuständig.
 (3) (Verfassungsbestimmung) Für die Vollziehung des § 24 Abs. 11 ist die Bundesregierung zuständig.
-(4) Für die Vollziehung des fünften Abschnittes und der auf ihn bezughabenden Vorschriften ist, soweit sie dem Bund zukommt, der jeweils sachlich zuständige Bundesminister zuständig.
+(4) Für die Vollziehung der §§ 21, 22 und 23 sind, soweit sie dem Bund zukommt, die jeweils mit der Vollziehung dieser Verwaltungsvorschriften betrauten Bundesminister/innen zuständig.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12136721","since":"1994-07-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40011292","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
-**ANHANG 1**
-UVP-PFLICHTIGE ANLAGEN
-- 1. Anlagen zur thermischen Behandlung von gefährlichen Abfällen;
-- 2. Anlagen zur stofflichen Verwertung oder sonstigen Behandlung von gefährlichen Abfällen oder Altölen mit einer Kapazität von mindestens 20.000 Tonnen pro Jahr;
-- 3. Deponien und Untertagedeponien für gefährliche Abfälle;
-- 4. Anlagen zur sonstigen Behandlung, ausgenommen zur Sortierung und Aufbereitung, von nicht gefährlichen Abfällen mit einer Kapazität von mindestens 100.000 Tonnen pro Jahr, im Fall der thermischen Behandlung von nicht gefährlichen Abfällen mit einer Kapazität von mindestens 20.000 Tonnen pro Jahr;
-- 5. Abfalldeponien mit einem Gesamtvolumen von mindestens 100.000 m3;
-- 6. Inertstoffdeponien und Baurestmassendeponien bzw. bis zum Inkrafttreten einer Verordnung nach § 29 Abs. 18 AWG Deponien
-für Abfälle der Eluatklasse I nach ÖNORM S 2072 und Deponien
-für Abfälle der Eluatklasse II nach ÖNORM S 2072 mit einem Gesamtvolumen von mindestens 500.000 m3;
-- 7. Anlagen, die dem Luftreinhaltegesetz für Kesselanlagen unterliegen, mit einer Brennstoffwärmeleistung von mindestens 200 MW;
-- 8. Anlagen, in denen mit offenen radioaktiven Stoffen im Sinne des Strahlenschutzgesetzes in einem Ausmaß umgegangen wird, das die 50fache Menge des gemäß der Strahlenschutzverordnung 1972, BGBl. Nr. 47, Anlage 12 unter „Arbeitsplatztype A” angeführten Aktivitätswertes übersteigt;
-- 9. Anlagen zur Endlagerung von konditionierten radioaktiven Abfällen;
-- 10. Kernreaktoren, soweit sie nicht vom Atomsperrgesetz (BGBl. Nr. 676/1978) verboten sind, ausgenommen in Forschungseinrichtungen für die Erzeugung und Bearbeitung von spalt- und brutstoffhaltigen Stoffen, deren Höchstleistung 1 kW thermische Dauerleistung nicht übersteigt;
-- 11. Teilchenbeschleuniger ab 50 MeV, ausgenommen jene für strahlentherapeutische Zwecke;
-- 12. der Bau von Eisenbahntrassen, ausgenommen die bereits gemäß § 24 erfaßten Hochleistungsstrecken, mit einer Länge von mehr als 10 km und die Änderung von Eisenbahntrassen auf einer Länge von mehr als 10 km, wenn die Mitte des äußersten Gleises der geänderten Trasse von der Mitte des äußersten Gleises der bestehenden Trasse mehr als 100 m entfernt ist;
-- 13. der Bau von Verschubbahnhöfen mit einem durchschnittlichen Aufkommen von mehr als 1.000 Waggons in 24 Stunden;
-- 14. - die Neuerschließung oder Erweiterung von Schigebieten mit Seilförderanlagen zur Personenbeförderung (Seilbahnen) oder Schleppliften, wenn damit ein Flächenverbrauch durch Pistenneubau mit Geländeveränderungen von mehr als 20 Hektar verbunden ist,
-  - - die Neuerschließung von Gletscherschigebieten mit Seilbahnen oder Schleppliften;
-- 15. Rohrleitungsanlagen für den Ferntransport von Öl oder Gas mit einem Durchmesser von mehr als 800 Millimeter;
-- 16. Der Neubau von Flughäfen und Flugfeldern, ausgenommen Hubschrauberlandeplätzen im öffentlichen Interesse, sowie die Neuerrichtung oder Erweiterung von Pisten, ausgenommen die Neuerrichtung oder Erweiterung von Pisten für Zwecke der Militärluftfahrt aus Anlaß eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 des Wehrgesetzes 1990 (WG), BGBl. Nr. 305;
-- 17. Rohstoffgewinnung
-  - a) im Untertagebau mit
-    - - einem Flächenbedarf für zusammenhängende obertägige Bergbauanlagen von mindestens 10 Hektar oder
-    - - einer Senkung der Oberfläche von mindestens 3 m;
-  - b) im Tagbau mit
-    - - einer Gewinnung von mindestens 1 Million Tonnen pro Jahr oder
-    - - einer offenen Fläche von mindestens 10 Hektar;
-- 18. Wasserkraftanlagen (Talsperren, Flußstaue, Ausleitungen) mit einer Engpaßleistung von mehr als 15 MW sowie Kraftwerksketten (Aneinanderreihung von zwei oder mehreren Stauräumen zur Nutzung der Wasserkraft ohne dazwischenliegende freie Fließstrecke von zumindest 1 km Länge);
-- 19. Sammlung und Ableitung von Abwässern inkl. Abwasserreinigungsanlagen mit einer Auslegung von mehr als 200.000 Einwohnergleichwerten (EGW 100) CSB;
-- 20. Naßbaggerungen in Schottergruben ab einer offenen Fläche von 10 Hektar;
-- 21. die Anlegung oder Verlegung von Fließgewässern mit einem mittleren Durchfluß (MQ) von mehr als 1 m3 pro Sekunde auf einer Baulänge von mehr als 3 km;
-- 22. Schutz- und Regulierungsbauten mit einer Baulänge von mehr als 3 km an Fließgewässern mit einem mittleren Durchfluß (MQ) von mehr als 5 m3 pro Sekunde;
-- 23. Anlagen zur Erzeugung von Holzzellstoff, Holzschliff, Zellstoff und Zellulose, bei Einsatz des Sulfataufschlußverfahrens jedenfalls, sonst erst ab einer Produktionskapazität von mehr als 100.000 Tonnen pro Jahr;
-- 24. Anlagen zur Erzeugung von Papier, Pappe oder Karton mit einer Produktionskapazität von mindestens 300.000 Tonnen pro Jahr;
-- 25. Häfen sowie Kohle- und Ölländen, die Schiffen mit einer Tragfähigkeit von mehr als 1350 Tonnen zugänglich sind;
-- 26. Massentierhaltungen ab folgender Größe:
-  - - 42.000 Legehennenplätze
-  - - 84.000 Junghennenplätze
-  - - 84.000 Mastgeflügelplätze
-  - - 1.400 Mastschweineplätze
-  - - 500 Sauenplätze,
-bei gemischten Beständen werden die Prozentsätze der jeweils erreichten Platzzahlen addiert, ab einer Summe von 100% ist eine UVP durchzuführen; Bestände bis 5% der Platzzahlen bleiben unberücksichtigt;
-- 27. Anlagen zur Kompostierung biogener Abfälle, soweit nicht bereits unter Z 4 erfaßt, mit einer Kapazität von mindestens 100.000 Tonnen pro Jahr;
-- 28. Anlagen zur industriellen Produktion von Stoffen durch chemische Umwandlung, die mindestens mit einer weiteren derartigen Anlage in einem verfahrenstechnischen Verbund stehen;
-- 29. Anlagen, in denen gefährliche (§ 2 Abs. 5 ChemG) Pflanzenschutz- oder Schädlingsbekämpfungsmittel oder ihre Wirkstoffe erzeugt, gemahlen oder maschinell gemischt, abgepackt oder umgefüllt werden, mit einer Kapazität von mehr als 5.000 Tonnen pro Jahr;
-- 30. Anlagen zur Erzeugung von Eisen und Stahl samt den zugehörigen Behandlungs- und Bearbeitungsanlagen mit einer Kapazität von mehr als 500.000 Tonnen pro Jahr;
-- 31. Anlagen zur Erzeugung von Nichteisenmetallen mit einer Produktionskapazität von mehr als 25.000 Tonnen pro Jahr;
-- 32. Gießereien
-  - - für Eisen mit einer Produktionskapazität von mehr als 200.000 Tonnen pro Jahr,
-  - - für Nichteisen mit einer Produktionskapazität von mehr als 100.000 Tonnen pro Jahr;
-- 33. Anlagen zum Aufbringen von metallischen Schutzschichten auf Metalloberflächen mit einem Jahresverbrauch von mehr als 30.000 Tonnen an Beschichtungsstoffen;
-- 34. Anlagen zum Rösten und Sintern von Erzen;
-- 35. Anlagen zur Holzfaser- und Spanplattenproduktion mit einer Produktionskapazität von mehr als 250.000 Tonnen pro Jahr;
-- 36. Anlagen zur Herstellung von Ziegeln mit einer Produktionskapazität von mehr als 300.000 Tonnen pro Jahr;
-- 37. Anlagen zur Herstellung von Zement, einschließlich Faserzement, mit einer Produktionskapazität von mehr als 300.000 Tonnen pro Jahr;
-- 38. Anlagen zur Herstellung von Glas oder Glasfasern mit einer Produktionskapazität von mehr als 200.000 Tonnen pro Jahr;
-- 39. Raffinerien für Erdöl, ausgenommen Anlagen, die ausschließlich Schmierstoffe herstellen, sowie Anlagen zur Vergasung und zur Verflüssigung von täglich mindestens 500 Tonnen Kohle oder bituminösem Schiefer und Anlagen zur Trockendestillation von täglich mindestens 500 Tonnen Kohle;
-- 40. Anlagen zur oberirdischen Lagerung von Erdöl, Erdölprodukten oder Erdgas mit einem geometrischen Fassungsvermögen von mindestens 1 Million m3;
-- 41. Anlagen zur Gewinnung, Be- und Verarbeitung von Asbest und Asbesterzeugnissen: Bei der Asbestzementerzeugung ab einer Produktionskapazität von 10.000 Tonnen Fertigerzeugnissen pro Jahr - ausgenommen Vorhaben, die der Umrüstung auf asbestfreie Produktion dienen -, bei Reibungsbelägen ab einer Produktionskapazität von 10 Tonnen Fertigerzeugnissen pro Jahr, bei anderen Verwendungen ab einem Einsatz von 50 Tonnen pro Jahr;
-- 42. Tierkörperverwertungsanlagen;
-- 43. Anlagen zur Herstellung von Bleiakkumulatoren mit einer Leistung von mindestens 1 Million Starterbatterien oder Industriezellen pro Jahr;
-- 44. Anlagen zum Extrahieren pflanzlicher Fette oder Öle mit einer Verarbeitungskapazität von mehr als 100.000 Tonnen ölhaltigem Saatgut pro Jahr;
-- 45. Anlagen zur Gewinnung von Biotreibstoffen, mit einer Produktionskapazität von mindestens 20.000 Tonnen pro Jahr;
-- 46. Anlagen zur Herstellung oder Raffination von Zucker mit einer Produktionskapazität von mindestens 120.000 Tonnen pro Jahr;
-- 47. Anlagen zur industriellen Herstellung, Bearbeitung, Verarbeitung, Wiedergewinnung oder Vernichtung explosionsgefährlicher Stoffe;
-- 48. Starkstromwege gemäß Art. 10 Abs. 1 Z 10 B-VG mit einer Spannung über 110 kV;
-- 49. Rodungen ab einer Fläche von 20 Hektar;
-- 50. Errichtung von Beherbergungsbetrieben samt Nebeneinrichtungen mit einer Bettenanzahl von mehr als 1.000 Betten oder einem Flächenbedarf von mehr als 10 Hektar, außerhalb bestehender geschlossener Siedlungssysteme.
+**Anhang 1**
+Der Anhang enthält die gemäß § 3 UVP-pflichtigen Vorhaben.
+In Spalte 1 und 2 finden sich jene Vorhaben, die jedenfalls UVP-pflichtig sind und einem UVP-Verfahren (Spalte 1) oder einem vereinfachten Verfahren (Spalte 2) zu unterziehen sind. Bei in Anhang 1 angeführten Änderungstatbeständen ist ab dem angeführten Schwellenwert eine Einzelfallprüfung durchzuführen; sonst gilt § 3a Abs. 2 und 3, außer es wird ausdrücklich nur die “Neuerrichtung”, der “Neubau” oder die “Neuerschließung” erfasst.
+In Spalte 3 sind jene Vorhaben angeführt, die nur bei Zutreffen besonderer Voraussetzungen der UVP-Pflicht unterliegen. Für diese Vorhaben hat ab den angegebenen Mindestschwellen eine Einzelfallprüfung zu erfolgen. Ergibt diese Einzelfallprüfung eine UVP-Pflicht, so ist nach dem vereinfachten Verfahren vorzugehen.
+Die in der Spalte 3 genannten Kategorien schutzwürdiger Gebiete werden in Anhang 2 definiert. Gebiete der Kategorien A, C und D sind für die UVP-Pflicht eines Vorhabens jedoch nur dann zu berücksichtigen, wenn sie am Tag der Antragstellung ausgewiesen sind.
+____________________________________________________________________
+UVP UVP im vereinfachten Verfahren
+________________________________________________________________
+Spalte 1 Spalte 2 Spalte 3
+____________________________________________________________________
+Abfallwirtschaft
+____________________________________________________________________
+Z 1 a) Untertage-
+deponien für
+gefährliche
+Abfälle;
+Berechnungs-
+grundlage
+(§ 3a Abs. 2)
+für Änderungen
+ist das
+bescheidmäßig
+genehmigte
+Gesamtvolumen;
+b) Anlagen zur
+biologischen
+oder
+mechanisch-
+biologischen
+Behandlung
+von
+gefährlichen
+Abfällen oder
+von Altölen
+mit einer
+Kapazität von
+mindestens
+20 000 t/a;
+c) sonstige
+Anlagen zur
+Behandlung
+(thermisch,
+chemisch,
+physikalisch)
+von
+gefährlichen
+Abfällen oder
+von Altölen
+mit einer
+Kapazität von
+mindestens
+1 000 t/a;
+ausgenommen
+sind Anlagen
+zur
+ausschließlich
+stofflichen
+Verwertung;
+Änderungen ab
+einer
+Kapazitäts-
+ausweitung
+von mindestens
+10 000 t/a.
+____________________________________________________________________
+Z 2 a) Massenabfall- d) Baurestmassen-
+oder deponien mit
+Reststoff- einem
+deponien mit Gesamtvolumen
+einem von mindestens
+Gesamtvolumen 1 000 000 m3;
+von mindestens e) Anlagen zur
+500 000 m3; Aufbereitung
+b) Untertage- von
+deponien für Baurestmassen
+nicht mit einer
+gefährliche Kapazität von
+Abfälle mit mindestens
+einem 200 000 t/a.
+Gesamtvolumen
+von mindestens
+500 000 m3;
+c) sonstige
+Anlagen zur
+Behandlung
+(thermisch,
+chemisch,
+physikalisch,
+biologisch,
+mechanisch-
+biologisch)
+von nicht
+gefährlichen
+Abfällen mit
+einer
+Kapazität von
+mindestens
+35 000 t/a,
+ausgenommen
+sind Anlagen
+zur
+ausschließlich
+stofflichen
+Verwertung
+oder
+mechanischen
+Sortierung;
+____________________________________________________________________
+Z 3 a) Anlagen zur c) Anlagen zur
+Lagerung von Lagerung von
+Alt-Kraftfahr- Alt-Kraftfahr-
+zeugen zeugen
+einschließlich einschließlich
+Einrichtungen Einrichtungen
+zum Zerteilen zum Zerteilen in
+mit einer schutzwürdigen
+Gesamtlager- Gebieten der
+kapazität von Kategorie C mit
+mindestens einer
+10 000 t; Gesamtlager-
+b) Anlagen zur kapazität von
+Lagerung von mindestens
+Eisenschrott 5 000 t.
+und Alteisen
+mit einer
+Gesamtlager-
+kapazität von
+mindestens
+30 000 t;
+____________________________________________________________________
+Energiewirtschaft
+____________________________________________________________________
+Z 4 a) Thermische b) thermische
+Kraftwerke Kraftwerke oder
+oder andere andere
+Feuerungs- Feuerungsanlagen
+anlagen mit in schutzwürdigen
+einer Brenn- Gebieten der
+stoffwärme- Kategorie D mit
+leistung von einer Brennstoff-
+mindestens wärmeleistung von
+200 MW; mindestens 100 MW.
+____________________________________________________________________
+Z 5 Kernkraftwerke
+oder andere
+Kernreaktoren,
+sofern sie nicht
+vom
+Atomsperrgesetz
+(BGBl. Nr.
+676/1978)
+verboten sind,
+einschließlich
+der Demontage
+oder Stilllegung
+solcher
+Kraftwerke oder
+Reaktoren;
+ausgenommen sind
+Reaktoren in
+Forschungsein-
+richtungen für
+die Herstellung
+und Bearbeitung
+von spaltbaren
+und
+brutstoffhaltigen
+Stoffen, deren
+Höchstleistung
+1 kW thermische
+Dauerleistung
+nicht übersteigt.
+____________________________________________________________________
+Z 6 a) Anlagen zur b) Anlagen zur
+Nutzung von Nutzung von
+Windenergie Windenergie in
+mit einer schutzwürdigen
+elektrischen Gebieten der
+Gesamtleistung Kategorie A mit
+von mindestens einer elektrischen
+20 MW oder mit Gesamtleistung von
+mindestens mindestens 10 MW
+20 Konvertern; oder mit mindestens
+10 Konvertern.
+____________________________________________________________________
+Umgang mit
+radioaktiven
+Stoffen
+____________________________________________________________________
+Z 7 a) Anlagen zur
+Herstellung
+oder
+Anreicherung
+von
+Kernbrenn-
+stoffen oder
+zur Wieder-
+aufbereitung,
+Aufarbeitung
+oder
+Beseitigung von
+bestrahlten
+Kernbrenn-
+stoffen;
+b) Anlagen zur
+Aufarbeitung
+oder
+Endlagerung von
+hochradio-
+aktiven
+Abfällen;
+c) Anlagen zur
+Endlagerung
+schwach- und
+mittelradio-
+aktiver
+Abfälle;
+d) Anlagen mit dem
+ausschließ-
+lichen Zweck
+der für mehr
+als zehn Jahre
+geplanten
+Lagerung
+bestrahlter
+Kernbrennstoffe
+oder
+radioaktiver
+Abfälle an einem
+anderen als dem
+Produktionsort
+(ausgenommen
+Lagerung von
+Abfällen von
+radioaktiven
+Stoffen
+natürlichen
+Ursprungs wie
+zB Granit).
+Berechnungsgrund-
+lage (§ 3a Abs. 2)
+für Änderungen der
+lit. a bis d ist
+die bescheidmäßig
+genehmigte
+Produktions- bzw.
+Lagerkapazität.
+____________________________________________________________________
+Z 8 Bau von Teilchen-
+beschleunigern ab
+50 MeV.
+____________________________________________________________________
+Infrastruktur-
+projekte
+____________________________________________________________________
+Z 9 a) Neubau von d) Neubau e) Ausbaumaßnahmen
+Schnellstraßen sonstiger sonstiger Art an
+*1) oder ihrer Straßen oder Schnellstraßen oder
+Teilabschnitte; ihrer Neubau sonstiger
+als Neubau gilt Teilabschnitte Straßen oder ihrer
+auch die mit einer Teilabschnitte,
+Zulegung von durchgehenden wenn ein
+zwei oder mehr Länge von schutzwürdiges
+Fahrstreifen mindestens Gebiet der
+auf einer 5 km, wenn auf Kategorien A, B
+durchgehenden der neuen oder D berührt wird
+Länge von Straße eine und eine
+mindestens durchschnitt- durchschnittliche
+10 km; liche tägliche tägliche
+b) Neubau Verkehrsbe- Verkehrsbelastung
+sonstiger lastung (DTV) (DTV) von
+Straßen oder von mindestens mindestens
+ihrer 15 000 Kraft- 2 000 Kraftfahr-
+Teilabschnitte fahrzeugen in zeugen in einem
+mit einer einem Prognose- Prognosezeitraum
+durchgehenden zeitraum von von fünf Jahren zu
+Länge von fünf Jahren zu erwarten ist;
+mindestens erwarten ist; ausgenommen ist die
+10 km; als Berührung von
+Neubau gilt Schutzgebieten
+auch die ausschließlich
+Zulegung von durch Schutzbauten
+zwei oder mehr zur Beseitigung von
+Fahrstreifen; Gefahrenbereichen
+c) Errichtung oder durch auf
+einer zweiten Grund von
+Richtungsfahr- Katastrophenfällen,
+bahn auf einer durch die
+durchgehenden Niveaufreimachung
+Länge von von
+mindestens Eisenbahnkreuzungen
+10 km; oder durch
+Brückenneubauten
+bedingte Umlegungen
+von bestehenden
+Straßen.
+Bei lit. e ist § 3a
+Abs. 5 nicht
+anzuwenden.
+Von Z 9 sind
+Bundesstraßen,
+Forststraßen und
+Güterwege nicht
+erfasst.
+____________________________________________________________________
+Z 10 a) Neubau von d) Neubau von
+Eisenbahn-Fern- Eisenbahnstrecken
+verkehrs- oder ihrer
+strecken oder Teilabschnitte auf
+ihrer einer durchgehenden
+Teilabschnitte; Länge von
+b) Neubau von mindestens 5 km,
+sonstigen sofern ein
+Eisenbahn- schutzwürdiges
+strecken oder Gebiet der
+ihrer Kategorien A oder B
+Teilabschnitte berührt wird;
+auf einer e) Änderung von
+durchgehenden Eisenbahnstrecken
+Länge von oder ihrer
+mindestens Teilabschnitte auf
+10 km; einer durchgehenden
+c) Änderung von Länge von
+Eisenbahn- mindestens 5 km,
+strecken oder wenn die Mitte des
+ihrer äußersten Gleises
+Teilabschnitte der geänderten
+auf einer Trasse von der
+durchgehenden Mitte des äußersten
+Länge von Gleises der
+mindestens bestehenden Trasse
+10 km, sofern mehr als 100 m
+die Mitte des entfernt ist und
+äußersten ein schutzwürdiges
+Gleises der Gebiet der
+geänderten Kategorien A oder B
+Trasse von der berührt wird;
+Mitte des
+äußersten ausgenommen ist die
+Gleises der Berührung von
+bestehenden Schutzgebieten der
+Trasse mehr als Kategorie B
+100 m entfernt ausschließlich durch
+ist; Schutzbauten zur
+Beseitigung von
+Gefahrenbereichen oder
+durch auf Grund von
+Katastrophenfällen
+bedingte Umlegungen.
+Bei lit. c und e ist
+§ 3a Abs. 5 nicht
+anzuwenden. Von Z 10
+sind
+Hochleistungsstrecken
+(§ 23b) nicht erfasst.
+____________________________________________________________________
+Z 11 a) Verschubbahn-
+höfe mit einer
+Flächeninan-
+spruchnahme von
+mindestens
+75 ha;
+b) Frachtenbahn-
+höfe,
+Güterterminals
+oder Güterver-
+kehrszentren
+mit einer
+Flächeninan-
+spruchnahme von
+mindestens
+50 ha.
+____________________________________________________________________
+Z 12 a) Neuerschließung c) Neuerschließung
+von Gletscher- oder Änderung
+schigebieten; (Erweiterung) von
+b) Neuerschließung Schigebieten durch
+oder Änderung Errichtung von
+(Erweiterung) Seilförderanlagen
+von zur
+Schigebieten Personenbeförderung
+durch oder Schleppliften
+Errichtung von oder Errichtung von
+Seilförder- Pisten in
+anlagen zur schutzwürdigen
+Personenbeför- Gebieten der
+derung oder Kategorie A, wenn
+Schleppliften damit eine Flächen-
+oder Errichtung inanspruchnahme
+von Pisten, durch Pistenneubau
+wenn damit eine oder durch
+Flächeninan- Lifttrassen von
+spruchnahme mit mindestens 10 ha
+Geländeverän- verbunden ist.
+derung durch
+Pistenneubau
+oder durch
+Lifttrassen von
+mindestens
+20 ha verbunden
+ist;
+____________________________________________________________________
+Z 13 a) Rohrleitungen b) Rohrleitungen für
+für den den Transport von
+Transport von Öl, Erdölprodukten,
+Öl, Chemikalien oder
+Erdölprodukten, Gas in
+Chemikalien schutzwürdigen
+oder Gas mit Gebieten der
+einem Innen- Kategorie A mit
+durchmesser von einem
+mindestens Innendurchmesser
+800 mm und von mindestens
+einer Länge von 500 mm und einer
+mindestens Länge von
+40 km; mindestens 25 km.
+Berechnungsgrundlage
+für Änderungen (§ 3a
+Abs. 2 und 3) der
+lit. a und b ist die
+Leitungslänge.
+____________________________________________________________________
+Z 14 a) Neubau von
+Flugplätzen,
+ausgenommen
+Segelflugfelder
+und Flugplätze
+für
+Hubschrauber,
+die überwiegend
+Rettungsein-
+sätzen,
+Einsätzen der
+Sicherheitsver-
+waltung, der
+Erfüllung von
+Aufgaben der
+Landesverteidi-
+gung oder der
+Verkehrsüber-
+wachung mit
+Hubschraubern
+dienen;
+b) Neuerrichtung
+von Pisten mit
+einer
+Grundlänge von
+mindestens
+2 100 m;
+c) Änderungen von
+Flugplätzen
+durch
+Neuerrichtung
+oder
+Verlängerung
+von Pisten,
+wenn durch die
+Neuerrichtung
+oder
+Verlängerung
+die Gesamt-
+pistenlänge um
+mindestens 25%
+erweitert wird;
+d) Änderungen von
+Flugplätzen,
+wenn dadurch
+eine Erhöhung
+der Anzahl der
+Flugbewegungen
+(mit Motorflug-
+zeugen,
+Motorseglern im
+Motorflug oder
+Hubschraubern)
+um mindestens
+20 000 pro Jahr
+oder mehr zu
+erwarten ist.
+Von lit. b, c und
+d ausgenommen ist
+die Errichtung von
+Pisten für Zwecke
+der
+Militärluftfahrt
+aus Anlass eines
+Einsatzes des
+Bundesheeres gemäß
+§ 2 Abs. 1 des
+Wehrgesetzes 1990
+(WG), BGBl.
+Nr. 305.
+Von lit. c
+ausgenommen sind
+weiters Vorhaben,
+die ausschließlich
+der Erhöhung der
+Flugsicherheit
+dienen.
+____________________________________________________________________
+Z 15 a) Häfen, Kohle-
+oder Ölländen,
+die Schiffen
+mit einer
+Tragfähigkeit
+von mehr als
+1 350 t
+zugänglich
+sind;
+b) Neubau von
+Wasserstraßen,
+die Schiffen
+mit einer
+Tragfähigkeit
+von mehr als
+1 350 t
+zugänglich
+sind.
+Berechnungsgrund-
+lage für
+Änderungen (§ 3a
+Abs. 2) von lit. a
+ist die
+bescheidmäßig
+genehmigte
+Umschlagkapazität.
+____________________________________________________________________
+Z 16 a) Starkstromfrei- b) Starkstromfrei-
+leitungen mit leitungen in
+einer schutzwürdigen
+Nennspannung Gebieten der
+von mindestens Kategorien A oder B
+220 kV und mit einer
+einer Länge von Nennspannung von
+mindestens mindestens 110 kV
+15 km; und einer Länge von
+mindestens 20 km.
+Berechnungsgrundlage
+für Änderungen (§ 3a
+Abs. 2 und 3) von
+lit. a und b ist die
+Leitungslänge.
+____________________________________________________________________
+Z 17 a) Freizeit- oder b) Freizeit- oder
+Vergnügungs- Vergnügungsparks *2)
+parks *2) mit in
+einer Flächen- schutzwürdigen
+inanspruchnahme Gebieten der
+von mindestens Kategorien A oder D
+10 ha oder mit einer Flächen-
+mindestens inanspruchnahme von
+1 500 von mindestens
+Stellplätzen 5 ha oder
+für mindestens
+Kraftfahrzeuge; 750 Stellplätzen
+für Kraftfahrzeuge.
+____________________________________________________________________
+Z 18 Industrie- oder
+Gewerbeparks *3)
+mit einer
+Flächeninan-
+spruchnahme von
+mindestens 50 ha.
+____________________________________________________________________
+Z 19 Einkaufszentren *4)
+mit einer Flächen-
+inanspruchnahme
+von mehr als 10 ha
+oder mit mehr als
+1 000 Stellplätzen
+für
+Kraftfahrzeuge.
+____________________________________________________________________
+Z 20 a) Beherbergungs- b) Beherbergungs-
+betriebe, wie betriebe, wie
+Hotels oder Hotels oder
+Feriendörfer, Feriendörfer, samt
+samt Neben- Nebeneinrichtungen
+einrichtungen in schutzwürdigen
+mit einer Gebieten der
+Bettenzahl von Kategorien A oder B
+mindestens mit einer
+500 Betten oder Bettenzahl von
+einer Flächen- mindestens
+inanspruchnahme 250 Betten oder
+von mindestens einer Flächeninan-
+5 ha, außerhalb spruchnahme von
+geschlossener mindestens 2,5 ha,
+Siedlungs- außerhalb
+gebiete; geschlossener
+Siedlungsgebiete.
+____________________________________________________________________
+Z 21 a) Öffentlich b) öffentlich
+zugängliche zugängliche
+Parkplätze oder Parkplätze oder
+Parkgaragen für Parkgaragen für
+Kraftfahrzeuge Kraftfahrzeuge in
+mit mehr als schutzwürdigen
+1 500 Gebieten der
+Stellplätzen Kategorie A, B oder
+für D mit mehr als
+Kraftfahrzeuge; 750 Stellplätzen
+für Kraftfahrzeuge.
+____________________________________________________________________
+Z 22 a) Jachthäfen b) Jachthäfen
+(einschließlich (einschließlich
+Bojenfelder) Bojenfelder) in
+mit mindestens schutzwürdigen
+300 Gebieten der
+Liegeplätzen Kategorie A mit
+für Sportboote; mindestens
+150 Liegeplätzen
+für Sportboote.
+____________________________________________________________________
+Z 23 a) Campingplätze b) Campingplätze in
+außerhalb schutzwürdigen
+geschlossener Gebieten der
+Siedlungs- Kategorie A mit
+gebiete mit mindestens
+mindestens 500 250 Stellplätzen,
+Stellplätzen; außerhalb
+geschlossener
+Siedlungsgebiete.
+____________________________________________________________________
+Z 24 Ständige
+Freiluftanlagen
+für Motorsport-
+veranstaltungen ab
+2 km Länge.
+____________________________________________________________________
+Bergbau
+____________________________________________________________________
+Z 25 a) Entnahme von c) Entnahme von
+mineralischen mineralischen
+Rohstoffen im Rohstoffen im
+Tagbau Tagbau
+(Lockergestein, (Lockergestein,
+Festgestein im Festgestein im
+Trichterabbau Trichterabbau
+mit mit
+Sturzschacht, Sturzschacht,
+plattenförmige plattenförmige
+Festgesteins- Festgesteins-
+vorkommen) oder vorkommen) oder
+Torfgewinnung Torfgewinnung in
+mit einer schutzwürdigen
+Fläche *5) von Gebieten der
+mindestens Kategorie A oder in
+20 ha; oder nahe
+b) Erweiterungen Siedlungsgebieten
+einer Entnahme *6) mit einer Fläche
+von *5) von mindestens
+mineralischen 10 ha;
+Rohstoffen im d) Erweiterungen einer
+Tagbau Entnahme von
+(Lockergestein, mineralischen
+Festgestein im Rohstoffen im
+Trichterabbau Tagbau
+mit (Lockergestein,
+Sturzschacht, Festgestein im
+plattenförmige Trichterabbau mit
+Festgesteins- Sturzschacht,
+vorkommen) oder plattenförmige
+einer Festgesteins-
+Torfgewinnung, vorkommen) oder
+wenn die Fläche einer Torfgewinnung
+*5) der in den in schutzwürdigen
+letzten zehn Gebieten der
+Jahren Kategorie A oder in
+bestehenden oder nahe
+oder Siedlungsgebieten
+genehmigten *6), wenn die Fläche
+Abbaue und der *5) der in den
+beantragten letzten Jahren
+Erweiterung bestehenden oder
+mindestens genehmigten Abbau
+20 ha und die und der beantragten
+zusätzliche Erweiterung
+Flächeninan- mindestens 10 ha
+spruchnahme *5) und die zusätzliche
+mindestens 5 ha Flächeninanspruch-
+beträgt; nahme *5) mindestens
+2,5 ha beträgt;
+ausgenommen von Z 25
+sind die unter den
+Z 37 und 38 erfassten
+Tätigkeiten.
+____________________________________________________________________
+Z 26 a) Entnahme von c) Entnahme von
+mineralischen mineralischen
+Rohstoffen im Rohstoffen im
+Tagbau Tagbau
+(Festgestein) (Festgestein) in
+mit einer schutzwürdigen
+Fläche *5) von Gebieten der
+mindestens Kategorie A oder in
+10 ha; oder nahe
+b) Erweiterungen Siedlungsgebieten
+einer Entnahme *6) mit einer Fläche
+von *5) von mindestens
+mineralischen 5 ha;
+Rohstoffen im d) Erweiterungen einer
+Tagbau Entnahme von
+(Festgestein), mineralischen
+wenn die Fläche Rohstoffen im
+*5) der in den Tagbau
+letzten zehn (Festgestein) in
+Jahren schutzwürdigen
+bestehenden Gebieten der
+oder Kategorie A oder in
+genehmigten oder nahe
+Abbaue und der Siedlungsgebieten
+beantragten *6), wenn die Fläche
+Erweiterung *5) der in den
+mindestens letzten zehn Jahren
+13 ha und die bestehenden oder
+zusätzliche genehmigten Abbaue
+Flächeninan- und der beantragten
+spruchnahme *5) Erweiterung
+mindestens 3 ha mindestens 7,5 ha
+beträgt; und die zusätzliche
+Flächeninan-
+spruchnahme *5)
+mindestens 1,5 ha
+beträgt.
+____________________________________________________________________
+Z 27 a) Untertagebau b) Untertagebau in
+mit einer schutzwürdigen
+Flächeninan- Gebieten der
+spruchnahme für Kategorie A mit
+zusammenhängen- einer Flächeninan-
+de obertägige spruchnahme für
+Anlagen und zusammenhängende
+Betriebsein- obertägige Anlagen
+richtungen von und Betriebsein-
+mindestens richtungen von
+10 ha; mindestens 5 ha.
+____________________________________________________________________
+Z 28 Neuerrichtung von
+Anlagen für
+Tiefbohrungen ab
+1 000 m Teufe in
+schutzwürdigen
+Gebieten der
+Kategorie A;
+ausgenommen sind
+Probe- und
+Erkundungsbohrungen,
+Bohrlochbergbau auf
+Salz sowie die unter
+Z 29 und 33 erfassten
+Tätigkeiten.
+____________________________________________________________________
+Z 29 a) Förderung von c) Förderung von Erdöl
+Erdöl oder Erdgas in
+Erdgas mit schutzwürdigen
+einer Kapazität Gebieten der
+von mindestens Kategorie A mit
+500 t/d pro einer Kapazität von
+Sonde bei Erdöl mindestens 250 t/d
+und von pro Sonde bei Erdöl
+mindestens und von mindestens
+500 000 m3/d 250 000 m3/d pro
+pro Sonde bei Sonde bei Erdgas;
+Erdgas; d) Gewinnungsstationen
+b) Gewinnungssta- des Kohlenwasser-
+tionen des stoffbergbaus in
+Kohlenwasser- schutzwürdigen
+stoffbergbaus Gebieten der
+mit einer Kategorie A mit
+Verarbeitungs- einer Verarbei-
+kapazität von tungskapazität von
+mindestens mindestens 750 t/d
+2 000 t/d bei bei Erdöl und von
+Erdöl und von mindestens
+mindestens 1 000 000 m3/d bei
+2 000 000 m3/d Erdgas.
+bei Erdgas; oder
+(Mengen bzw.
+Volumenangaben bei
+atmosphärischem
+Druck.)
+____________________________________________________________________
+Wasserwirtschaft
+____________________________________________________________________
+Z 30 Wasserkraftanlagen
+(Talsperren,
+Flussstaue,
+Ausleitungen) mit
+einer
+Engpassleistung
+von mindestens
+15 MW sowie
+Kraftwerke in
+Kraftwerksketten
+*7) ab 2 MW.
+____________________________________________________________________
+Z 31 a) Stauwerke und b) Stauwerke und
+sonstige sonstige Anlagen
+Anlagen zur zur Zurückhaltung
+Zurückhaltung oder dauerhaften
+oder Speicherung von
+dauerhaften Wasser in
+Speicherung von schutzwürdigen
+Wasser, in Gebieten der
+denen über Kategorie A mit
+10 000 000 m3 einer
+Wasser neu oder Speicherkapazität
+zusätzlich von mindestens
+zurückgehalten 2 000 000 m3.
+oder
+gespeichert
+werden;
+____________________________________________________________________
+Z 32 a) Grundwasserent-
+nahme- oder
+künstliche
+Grundwasseran-
+reicherungs-
+projekte mit
+einem
+jährlichen
+Entnahme- oder
+Anreicherungs-
+volumen von
+mindestens
+10 000 000 m3;
+b) andere Grund-
+wasserentnahme-
+projekte *8),
+wenn im
+Jahresmittel
+mehr als 90%
+des ersten
+Grundwasser-
+horizontes des
+im langjährigen
+Mittel sich neu
+bildenden
+Grundwasser-
+dargebotes des
+von der
+Entnahme
+betroffenen
+Einzugsgebietes
+beansprucht
+werden sollen;
+c) andere
+künstliche
+Grundwasseran-
+reicherungspro-
+jekte *9), wenn
+im Jahresmittel
+mehr als 90%
+des ersten
+Grundwasser-
+horizontes des
+im langjährigen
+Mittel sich neu
+bildenden
+Grundwasserdar-
+gebotes im
+Abströmbereich
+dotiert werden
+sollen.
+____________________________________________________________________
+Z 33 Neuerrichtung von
+Anlagen für
+Tiefbohrungen im
+Zusammenhang mit der
+Wasserversorgung ab
+1 000 m Teufe in
+schutzwürdigen
+Gebieten der
+Kategorien A oder C;
+ausgenommen sind
+Probe- und
+Erkundungsbohrungen.
+____________________________________________________________________
+Z 34 Wasserfernleitungen
+mit einer Länge von
+mindestens 100 km in
+schutzwürdigen
+Gebieten der
+Kategorie C.
+____________________________________________________________________
+Z 35 Anlagen zur
+Bodenentwässerung
+mit einer Fläche
+von mindestens
+300 ha.
+____________________________________________________________________
+Z 36 Anlagen zur
+Bodenbewässerung
+mit einer
+jährlichen
+Bewässerungsfläche
+von mindestens
+2 500 ha.
+____________________________________________________________________
+Z 37 Gewinnung von
+Mineralien durch
+Baggerung in einem
+Fluss in
+schutzwürdigen
+Gebieten der
+Kategorie A mit einer
+Entnahmemenge von mehr
+als insgesamt
+400 000 m3 oder mehr
+als 100 000 m3/a,
+ausgenommen
+flussbauliche
+Erhaltungsmaßnahmen an
+diesem Fluss.
+____________________________________________________________________
+Z 38 a) Nassbaggerungen b) Nassbaggerungen in
+mit einer schutzwürdigen
+Flächeninan- Gebieten der
+spruchnahme Kategorien A oder C
+(für die oder in oder nahe
+Baggerung und Siedlungsgebieten
+die *6) mit einer
+Transportwege) Flächeninanspruch-
+von mehr als nahme (für die
+25 ha; Baggerung und die
+Transportwege) von
+mehr als 10 ha.
+____________________________________________________________________
+Z 39 a) Bauvorhaben zur c) Bauvorhaben zur
+Umleitung von Umleitung von
+Wasserressour- Wasserressourcen
+cen von einem von einem
+Flusseinzugsge- Flusseinzugsgebiet
+biet in ein in ein anderes in
+anderes, wenn schutzwürdigen
+durch die Gebieten der
+Umleitung Kategorie A, wenn
+Wassermangel durch die Umleitung
+verhindert Wassermangel
+werden soll und verhindert werden
+mehr als soll und mehr als
+100 000 000 25 000 000 m3/a an
+m3/a an Wasser Wasser umgeleitet
+umgeleitet werden;
+werden;
+b) andere von Z 39 ausgenommen
+Bauvorhaben zur sind Bauvorhaben zur
+Umleitung von Umleitung von
+Wasserressour- Wasserressourcen zur
+cen von einem Trinkwasserversorgung.
+Flusseinzugsge-
+biet in ein
+anderes, wenn
+der langjährige
+durchschnitt-
+liche Wasser-
+durchfluss des
+Flusseinzugsge-
+biets, dem
+Wasser
+entnommen wird,
+2 000 000 000
+m3/a übersteigt
+und mehr als 5%
+dieses
+Durchflusses
+umgeleitet
+werden;
+____________________________________________________________________
+Z 40 a) Abwasserreini- b) Abwasserreini-
+gungsanlagen gungsanlagen in
+mit einem schutzwürdigen
+Bemessungswert Gebieten der
+von mindestens Kategorien A oder
+150 000 Einwoh- C mit einem
+nerwerten *10); Bemessungswert von
+mehr als
+100 000 Einwohner-
+werten *10), wenn
+die Bemessungs-
+wassermenge der
+Abwasserreinigungs-
+anlage größer ist
+als Q tief 95% des
+Vorfluters an der
+Einleitungsstelle.
+____________________________________________________________________
+Z 41 Anlegung oder
+Verlegung von
+Fließgewässern mit
+einem mittleren
+Durchfluss (MQ)
+von mehr als
+1 m3/s auf einer
+Baulänge von
+mindestens 3 km;
+ausgenommen sind
+Maßnahmen zur
+Verbesserung der
+ökologischen
+Funktionsfähigkeit
+der Gewässer
+(Renaturierungen).
+____________________________________________________________________
+Z 42 Schutz- und
+Regulierungsbauten
+mit einer Baulänge
+von mehr als 3 km
+an Fließgewässern
+mit einem
+mittleren
+Durchfluss (MQ)
+von mehr als
+5 m3/s;
+ausgenommen sind
+Maßnahmen zur
+Verbesserung der
+ökologischen
+Funktionsfähigkeit
+der Gewässer
+(Renaturierungen).
+____________________________________________________________________
+Land- und
+Forstwirtschaft
+____________________________________________________________________
+Z 43 a) Anlagen zum b) Anlagen zum Halten
+Halten oder zur oder zur Aufzucht
+Aufzucht von von Tieren in
+Tieren ab schutzwürdigen
+folgender Gebieten der
+Größe: Kategorie C oder
+48 000 Lege- in bzw. nahe
+hennen-, Siedlungsgebieten
+Jung- *11) ab folgender
+hennen- Größe:
+oder 40 000 Lege-
+Trut- hennen-,
+hühner- Junghennen-
+plätze oder Trut-
+65 000 Mastge- hühnerplätze
+flügel- 42 500 Mastgeflü-
+plätze gelplätze
+2 500 Mast- 1 400 Mastschwei-
+schwei- neplätze
+neplätze 450 Sauenplätze;
+700 Sauen- betreffend lit. a
+plätze; und b gilt: bei
+gemischten Beständen
+werden die
+Prozentsätze der
+jeweils erreichten
+Platzzahlen addiert,
+ab einer Summe von
+100% ist eine UVP bzw.
+eine Einzelfallprüfung
+durchzuführen;
+Bestände bis 5% der
+Platzzahlen bleiben
+unberücksichtigt.
+____________________________________________________________________
+Z 44 a) Intensive b) intensive
+Fischzucht *12) Fischzucht *12) in
+mit einer schutzwürdigen
+Produktions- Gebieten der
+kapazität von Kategorie A mit
+mindestens einer Produktions-
+300 t/a; kapazität von
+mindestens 150 t/a.
+____________________________________________________________________
+Z 45 a) Umwandlung von b) Umwandlung von
+Ödland *13) oder Ödland *13) der
+naturnahen naturnahen Flächen
+Flächen für für Zwecke der
+Zwecke der intensiven Land-
+intensiven wirtschaftsnutzung
+Landwirt- *14) in
+schaftsnutzung schutzwürdigen
+*14) mit einer Gebieten der
+Fläche von Kategorie A mit
+mindestens einer Fläche von
+70 ha; mindestens 35 ha;
+sofern für Vorhaben
+dieser Ziffer nicht
+das Flurverfassungs-
+Grundsatzgesetz 1951
+gilt.
+____________________________________________________________________
+Z 46 a) Rodungen auf c) Erstaufforstungen
+einer Fläche mit nicht
+von mindestens standortgerechten
+20 ha; Holzarten in
+b) Erweiterungen schutzwürdigen
+von Rodungen, Gebieten der
+wenn das Kategorie A auf
+Gesamtausmaß einer Fläche von
+der in den mindestens 15 ha;
+letzten zehn d) Erweiterungen von
+Jahren Erstaufforstungen
+genehmigten mit nicht
+Flächen *15) und standortgerechten
+der beantragten Holzarten in
+Erweiterung schutzwürdigen
+mindestens Gebieten der
+20 ha und die Kategorie A, wenn
+zusätzliche das Gesamtausmaß
+Flächeninan- der in den letzten
+spruchnahme zehn Jahren
+mindestens 5 ha genehmigten Flächen
+beträgt; und der beantragten
+Erweiterung
+mindestens 15 ha
+und die zusätzliche
+Flächeninanspruch-
+nahme mindestens
+3,5 ha beträgt;
+e) Rodungen in
+schutzwürdigen
+Gebieten der
+Kategorie A auf
+einer Fläche von
+mindestens 10 ha;
+f) Erweiterungen von
+Rodungen in
+schutzwürdigen
+Gebieten der
+Kategorie A, wenn
+das Gesamtausmaß
+der in den letzten
+zehn Jahren
+genehmigten Flächen
+*15) und der
+beantragten
+Erweiterung
+mindestens 10 ha
+und die zusätzliche
+Flächeninanspruch-
+nahme mindestens
+2,5 ha beträgt;
+sofern für Vorhaben
+dieser Ziffer nicht
+das Flurverfassungs-
+Grundsatzgesetz 1951
+oder das
+Grundsatzgesetz 1951
+über die Behandlung
+der Wald- und
+Weidenutzungsrechte
+gilt.
+____________________________________________________________________
+Z 47 a) Neuerrichtung
+von
+integrierten
+chemischen
+Werken, dh.
+Anlagen zur
+industriellen
+Herstellung von
+Stoffen durch
+chemische
+Umwandlung *16),
+die mindestens
+mit einer
+weiteren
+derartigen
+Anlage in einem
+Verbund in
+funktioneller
+Hinsicht *17)
+stehen;
+b) Erweiterung
+eines
+integrierten
+chemischen
+Werkes durch
+Neuerrichtung
+von Anlagen zur
+industriellen
+Herstellung von
+Stoffen durch
+chemische
+Umwandlung *16),
+die mit einem
+bestehenden
+integrierten
+chemischen Werk
+in einem
+Verbund in
+funktioneller
+Hinsicht *17)
+stehen *18).
+____________________________________________________________________
+Z 48 Anlagen zur
+Herstellung von
+organischen
+Grundchemikalien
+durch chemische
+Umwandlung,
+insbesondere
+- zur Herstellung
+von einfachen
+Kohlenwasser-
+stoffen (lineare
+oder
+ringförmige,
+gesättigte oder
+ungesättigte,
+aliphatische
+oder
+aromatische),
+- zur Herstellung
+von sauerstoff-
+haltigen Kohlen-
+wasserstoffen,
+wie Alkohole,
+Aldehyde,
+Ketone,
+Carbonsäuren,
+Ester, Acetate,
+Ether, Peroxide,
+Epoxide,
+- zur Herstellung
+schwefelhaltiger
+Kohlenwasser-
+stoffe,
+- zur Herstellung
+stickstoffhal-
+tiger Kohlen-
+wasserstoffe,
+insbesondere
+Amine, Amide,
+Nitrose-, Nitro-
+oder Nitratver-
+bindungen,
+Nitrile,
+Cyanate,
+Isocyanate,
+- zur Herstellung
+phosphorhaltiger
+Kohlenwasser-
+stoffe,
+- zur Herstellung
+halogenhaltiger
+Kohlenwasser-
+stoffe,
+- zur Herstellung
+von Tensiden,
+- zur Herstellung
+von metall-
+organischen
+Verbindungen,
+- zur Herstellung
+von anderen
+organischen
+Grundchemikalien
+mit mehr als
+einem
+Heteroatomtyp,
+mit einer Produk-
+tionskapazität von
+mehr als
+150 000 t/a *19).
+____________________________________________________________________
+Z 49 Anlagen zur
+Herstellung von
+anorganischen
+Grundchemikalien
+durch chemische
+Umwandlung,
+insbesondere
+- zur Herstellung
+von Gasen, wie
+Ammoniak, Chlor
+und Chlorwasser-
+stoff, Fluor und
+Fluorwasser-
+stoff, Kohlen-
+stoffoxiden,
+Schwefelverbin-
+dungen, Stick-
+stoffoxiden,
+Wasserstoff,
+Schwefeldioxid,
+Phosgen,
+- zur Herstellung
+von Säuren, wie
+Chromsäure,
+Flusssäure,
+Phosphorsäure,
+Salpetersäure,
+Salzsäure,
+Schwefelsäure,
+Oleum,
+schwefelige
+Säure,
+- zur Herstellung
+von Basen wie
+Ammonium-
+hydroxid,
+- zur Herstellung
+von Wasserstoff-
+peroxid,
+- mittels Chlor-
+Alkali-
+Elektrolyse,
+- zur Herstellung
+von Salzen, wie
+Ammoniumchlorid,
+Kaliumchlorat,
+Kaliumkarbonat,
+Natriumkarbonat,
+Perborat,
+Silbernitrat,
+- zur Herstellung
+von
+Nichtmetallen
+oder
+Metalloxiden,
+mit einer
+Produktions-
+kapazität von mehr
+als 150 000 t/a
+*19).
+____________________________________________________________________
+Z 50 a) Anlagen zur
+Herstellung von
+Wirkstoffen für
+Pflanzenschutz-
+mittel oder
+Biozide mit
+einer Produk-
+tionskapazität
+von mehr als
+5 000 t/a;
+b) Anlagen, in
+denen Pflanzen-
+schutzmittel
+oder Biozide
+oder ihre
+Wirkstoffe
+gemahlen oder
+maschinell
+gemischt,
+abgepackt oder
+umgefüllt
+werden, mit
+einer Produk-
+tionskapazität
+von mehr als
+10 000 t/a.
+____________________________________________________________________
+Z 51 Anlagen zur
+Herstellung von
+Wirkstoffen für
+Arzneimittel unter
+Verwendung eines
+chemischen oder
+biologischen
+Verfahrens mit
+einer Produktions-
+kapazität von mehr
+als 5 000 t/a.
+____________________________________________________________________
+Z 52 Anlagen zur
+Herstellung von
+organischen
+Feinchemikalien
+durch chemische
+Umwandlung,
+insbesondere
+- zur Herstellung
+von aromatischen
+Verbindungen,
+- zur Herstellung
+von organischen
+Farbmitteln,
+- zur Herstellung
+von Duftstoffen,
+- zur Herstellung
+von Polymer- und
+Beschichtungs-
+stoff-Additiven,
+soweit nicht durch
+Z 57 erfasst, mit
+einer Produktions-
+kapazität von mehr
+als 50 000 t/a.
+____________________________________________________________________
+Z 53 Anlagen zur
+Herstellung von
+anorganischen
+Feinchemikalien
+durch chemische
+Umwandlung,
+insbesondere
+- zur Herstellung
+von
+Kalziumkarbid,
+Silizium,
+Siliziumkarbid
+oder Pigmenten,
+soweit nicht durch
+Z 57 erfasst, mit
+einer Produktions-
+kapazität von mehr
+als 50 000 t/a.
+____________________________________________________________________
+Z 54 Anlagen zur
+Herstellung von
+phosphor-,
+stickstoff- oder
+kaliumhaltigen
+Düngemitteln
+(Einnährstoff-
+oder
+Mehrstoffdünger)
+mit einer Produk-
+tionskapazität
+von mehr als
+150 000 t/a.
+____________________________________________________________________
+Z 55 Anlagen zur
+Herstellung von
+Polymeren
+(Kunststoffen,
+Kunstharzen,
+Chemiefasern) oder
+zur Herstellung
+von synthetischen
+Kautschuken oder
+Elastomeren mit
+einer Produktions-
+kapazität von mehr
+als 150 000 t/a.
+____________________________________________________________________
+Z 56 Anlagen zur
+Herstellung von
+Biotreibstoffen
+durch chemische
+Umwandlung mit
+einer Produktions-
+kapazität von mehr
+als 100 000 t/a.
+____________________________________________________________________
+Z 57 a) Anlagen zur
+Herstellung
+organischer
+oder
+anorganischer
+Feinchemikalien
+in Mehrzweck-
+oder Mehrpro-
+dukteanlagen
+*20) mit einer
+Produktions-
+kapazität von
+mehr als
+15 000 t /a;
+b) Anlagen zur
+Herstellung von
+Wirkstoffen für
+Arzneimittel,
+Pflanzenschutz-
+mittel oder
+Biozide in
+Mehrzweck- oder
+Mehrproduktean-
+lagen *20) mit
+einer Produk-
+tionskapazität
+von mehr als
+5 000 t/a.
+____________________________________________________________________
+Z 58 Anlagen zur
+industriellen
+Herstellung,
+Bearbeitung,
+Verarbeitung,
+Wiedergewinnung
+oder Vernichtung
+von
+Explosivstoffen.
+____________________________________________________________________
+Z 59 a) Neuerrichtung
+von Anlagen für
+Arbeiten
+(beabsichtigte
+Verwendung
+gemäß § 1
+Abs. 3 VbA,
+BGBl. II
+Nr. 237/1998)
+mit
+biologischen
+Arbeitsstoffen
+der
+Risikogruppen 3
+oder 4 (§ 40
+Abs. 4 Z 3 und
+4 ASchG, BGBl.
+Nr. 450/1994),
+die für Produk-
+tionszwecke
+bestimmt sind
+und ein
+Arbeitsvolumen
+von mehr als
+10 l aufweisen;
+b) Neuerrichtung
+von Anlagen für
+Arbeiten mit
+gentechnisch
+veränderten
+Mikroorganismen
+ab der Sicher-
+heitsstufe 3
+(§ 5 Z 2 GTG,
+BGBl. Nr.
+510/1994) in
+großem Maßstab
+(§ 4 Z 11 GTG,
+BGBl. Nr.
+510/1994).
+____________________________________________________________________
+Z 60 a) Anlagen zur
+Herstellung von
+Zellstoff,
+Zellulose oder
+Holzstoff,
+ausgenommen
+Holzschliff;
+b) Anlagen zur
+Herstellung von
+Holzschliff mit
+einer Produk-
+tionskapazität
+von mehr als
+100 000 t/a.
+____________________________________________________________________
+Z 61 a) Anlagen zur
+Herstellung von
+Papier, Pappe
+oder Karton mit
+einer Produk-
+tionskapazität
+von mehr als
+72 000 t/a;
+b) sonstige
+Anlagen zur
+Verarbeitung
+von Zellstoff
+oder Zellulose
+mit einer
+Produktions-
+kapazität von
+mehr als
+100 000 t/a.
+____________________________________________________________________
+Z 62 Anlagen zur
+Vorbehandlung, wie
+Bleichen, Waschen,
+Mercerisieren,
+oder zum Färben
+von Fasern oder
+Textilien mit
+einer Verarbei-
+tungskapazität von
+mehr als
+20 000 t/a.
+____________________________________________________________________
+Z 63 a) Anlagen zum b) Anlagen zum Gerben
+Gerben von von Tierhäuten oder
+Tierhäuten oder Tierfellen in oder
+Tierfellen mit nahe
+einer Verarbei- Siedlungsgebieten
+tungskapazität *21) mit einer
+von mehr als Verarbeitungs-
+20 000 t/a; kapazität von mehr
+als 10 000 t/a.
+____________________________________________________________________
+Z 64 a) Neuerrichtung e) Anlagen zur
+von Herstellung von
+integrierten Roheisen oder
+Hüttenwerken Rohstahl in
+zur Herstellung schutzwürdigen
+von Roheisen Gebieten der
+oder Rohstahl; Kategorie D mit
+b) Anlagen zum einer Produktions-
+Rösten und kapazität von mehr
+Sintern von als 250 000 t/a.
+Erzen;
+c) Anlagen zur
+Herstellung von
+Roheisen oder
+Rohstahl mit
+einer Produk-
+tionskapazität
+von mehr als
+500 000 t/a;
+d) Anlagen zur
+Verarbeitung
+von
+Eisenmetallen
+(Warmwalzen,
+Schmieden mit
+Hämmern) mit
+einer Produk-
+tionskapazität
+von mehr als
+500 000 t/a;
+____________________________________________________________________
+Z 65 Anlagen zur
+Gewinnung von
+Nichteisenroh-
+metallen aus
+Erzen,
+Konzentraten oder
+sekundären
+Rohstoffen durch
+metallurgische,
+chemische oder
+elektrolytische
+Verfahren.
+____________________________________________________________________
+Z 66 a) Eisenmetall- c) Eisenmetall-
+gießereien mit gießereien in
+einer Produk- schutzwürdigen
+tionskapazität Gebieten der
+von mehr als Kategorie D mit
+100 000 t/a; einer Produktions-
+b) Nichteisenme- kapazität von mehr
+tallgießereien als 50 000 t/a;
+oder Anlagen d) Nichteisenmetall-
+zum Schmelzen gießereien oder
+von Nichteisen- Anlagen zum
+metallen Schmelzen von
+einschließlich Nichteisenmetallen
+Legierungen, einschließlich
+darunter auch Legierungen,
+Wiedergewin- darunter auch
+nungsprodukte Wiedergewinnungs-
+(Raffination) produkte
+mit einer (Raffination) in
+Produktions- schutzwürdigen
+kapazität von Gebieten der
+mehr als Kategorie D mit
+50 000 t/a; einer Produktions-
+kapazität von mehr
+als 25 000 t/a.
+____________________________________________________________________
+Z 67 Anlagen zur Ober-
+flächenbehandlung
+von Metallen oder
+Kunststoffen durch
+ein
+elektrolytisches
+oder chemisches
+Verfahren mit
+einem
+Jahresverbrauch
+von mehr als
+3 000 t an
+Beschichtungs-
+stoffen, im Fall
+der Aufbringung
+von
+schmelzflüssigen
+metallischen
+Schutzschichten
+auf
+Metalloberflächen
+mit einem
+Jahresverbrauch
+von mehr als
+15 000 t an
+Beschichtungs-
+stoffen.
+____________________________________________________________________
+Z 68 a) Anlagen zu Bau
+und Montage von
+Kraftfahrzeugen
+mit einer
+Produktions-
+kapazität von
+mehr als
+200 000
+Stück/a;
+b) Anlagen zum Bau
+von Kfz-Motoren
+mit einer
+Produktions-
+kapazität von
+mehr als
+600 000
+Stück/a.
+____________________________________________________________________
+Z 69 Schiffswerften mit
+einer Slipanlage
+von mehr als 150 m
+Länge.
+____________________________________________________________________
+Z 70 Anlagen für den
+Bau und die
+Instandsetzung
+von
+Luftfahrzeugen mit
+einer Schubkraft
+von mehr als
+100 kN.
+Berechnungsgrund-
+lage (§ 3a Abs. 3)
+für Änderungen ist
+die bescheidmäßig
+genehmigte
+Anlagenfläche in
+Hektar.
+____________________________________________________________________
+Z 71 Anlagen für den
+Bau von
+schienengebundenen
+Fahrzeugen mit
+einer Produktions-
+kapazität von mehr
+als 200 Stück/a
+für den
+Eisenbahnbetrieb
+oder mehr als
+400 Stück/a für
+den Straßenbahn-
+betrieb.
+____________________________________________________________________
+Z 72 Anlagen mit mehr
+als 60 Prüfständen
+für Motoren,
+Turbinen oder
+Reaktoren,
+ausgenommen
+Kaltprüfstände.
+____________________________________________________________________
+Z 73 Anlagen zur
+Sprengverformung
+oder zum
+Plattieren mit
+Sprengstoffen bei
+einem Einsatz von
+10 kg Sprengstoff
+oder mehr je
+Schuss.
+____________________________________________________________________
+Z 74 a) Anlagen zur b) Anlagen zur
+Herstellung von Herstellung von
+Zementklinker Zementklinker oder
+oder Zementen Zementen in
+mit einer schutzwürdigen
+Produktions- Gebieten der
+kapazität von Kategorie D mit
+mehr als einer Produktions-
+300 000 t/a; kapazität von mehr
+als 150 000 t/a.
+____________________________________________________________________
+Z 75 Anlagen zur
+Gewinnung, Be- und
+Verarbeitung von
+Asbest und Asbest-
+erzeugnissen, bei
+der Asbestzement-
+herstellung mit
+einer Produktions-
+kapazität von mehr
+als 10 000 t
+Fertigprodukten/a,
+bei
+Reibungsbelägen
+mit einer Produk-
+tionskapazität von
+mehr als 10 t Fer-
+tigerzeugnissen/a,
+bei anderen
+Verwendungen mit
+einem Einsatz von
+mehr als 50 t/a.
+____________________________________________________________________
+Z 76 a) Anlagen zur b) Anlagen zur
+Herstellung von Herstellung von
+Glas oder Glas oder
+Glasfasern mit Glasfasern in
+einer Produk- schutzwürdigen
+tionskapazität Gebieten der
+von mehr als Kategorie D mit
+200 000 t/a; einer Produktions-
+kapazität von mehr
+als 100 000 t/a.
+____________________________________________________________________
+Z 77 a) Anlagen zum b) Anlagen zum
+Schmelzen Schmelzen
+mineralischer mineralischer
+Stoffe Stoffe
+einschließlich einschließlich
+Anlagen zur Anlagen zur
+Herstellung von Herstellung von
+Mineralfasern Mineralfasern in
+mit einer schutzwürdigen
+Produktions- Gebieten der
+kapazität von Kategorie D mit
+mehr als einer Produktions-
+200 000 t/a; kapazität von mehr
+als 100 000 t/a.
+____________________________________________________________________
+Z 78 a) Anlagen zur b) Anlagen zur
+Herstellung von Herstellung von
+keramischen keramischen
+Erzeugnissen Erzeugnissen durch
+durch Brennen, Brennen,
+insbesondere insbesondere von
+von Dachziegeln,
+Dachziegeln, Ziegelsteinen,
+Ziegelsteinen, feuerfesten
+feuerfesten Steinen, Fliesen,
+Steinen, Steinzeug oder
+Fliesen, Porzellan, in
+Steinzeug oder schutzwürdigen
+Porzellan, mit Gebieten der
+einer Kategorie D mit
+Produktions- einer Produktions-
+kapazität von kapazität von mehr
+mehr als als 150 000 t/a.
+300 000 t/a;
+____________________________________________________________________
+Z 79 Raffinerien für
+Erdöl (ausgenommen
+Anlagen, die
+ausschließlich
+Schmierstoffe
+herstellen).
+Berechnungsgrund-
+lage für
+Änderungen (§ 3a
+Abs. 3) ist die
+Verarbeitungs-
+kapazität an Rohöl
+in Tonnen.
+____________________________________________________________________
+Z 80 a) Anlagen zur
+Lagerung von
+Erdöl,
+petrochemischen
+oder chemischen
+Erzeugnissen
+mit einer
+Gesamtlager-
+kapazität von
+mehr als
+200 000 t;
+b) Anlagen zur
+Lagerung von
+Erdgas oder
+brennbaren
+Gasen in
+Behältern mit
+einer Gesamt-
+lagerkapazität
+von mehr als
+200 000 m3
+(bezogen auf
+0 ºC ,
+1,013 hPa);
+c) oberirdische
+Lagerung von
+festen fossilen
+Brennstoffen
+mit einer
+Gesamtlager-
+kapazität von
+mehr als
+500 000 t.
+____________________________________________________________________
+Z 81 a) Anlagen zur
+Brikettierung
+von Stein- und
+Braunkohle mit
+einer Kapazität
+von mehr als
+250 000 t/a;
+b) Anlagen zur
+Vergasung und
+Verflüssigung
+von täglich
+mehr als 500 t
+Kohle oder
+bituminösem
+Schiefer;
+c) Anlagen zur
+Trockendestil-
+lation von
+täglich mehr
+als 500 t
+Kohle.
+____________________________________________________________________
+Z 82 Anlagen zur
+Beseitigung oder
+Verwertung von
+Tierkörpern oder
+tierischen
+Abfällen.
+____________________________________________________________________
+Z 83 a) Anlagen zur
+Herstellung von
+Fetten oder
+Ölen aus
+tierischen
+Rohstoffen mit
+einer Produk-
+tionskapazität
+von mehr als
+75 000 t/a;
+b) Anlagen zur
+Herstellung von
+Fetten oder
+Ölen aus
+pflanzlichen
+Rohstoffen mit
+einer Produk-
+tionskapazität
+von mehr als
+150 000 t/a;
+c) Anlagen zur
+Herstellung von
+Fischmehl oder
+Fischöl mit
+einer Produk-
+tionskapazität
+von mehr als
+10 000 t/a.
+____________________________________________________________________
+Z 84 Anlagen zur
+Herstellung von
+Konserven
+(einschließlich
+Tierfutter) sowie
+von Tiefkühl-
+erzeugnissen aus
+pflanzlichen oder
+tierischen
+Rohstoffen mit
+einer Produktions-
+kapazität von mehr
+als 100 000 t/a.
+____________________________________________________________________
+Z 85 Anlagen zur
+Behandlung oder
+Verarbeitung von
+Milch mit einer
+Verarbeitungs-
+kapazität von mehr
+als 2,5 Mio. hl/a.
+____________________________________________________________________
+Z 86 a) Brauereien mit
+einer Produk-
+tionskapazität
+von mehr als
+100 000 t/a;
+b) Mälzereien mit
+einer Produk-
+tionskapazität
+von mehr als
+100 000 t/a.
+____________________________________________________________________
+Z 87 a) Anlagen zur
+Herstellung von
+Süßwaren oder
+Sirup mit einer
+Produktions-
+kapazität von
+mehr als
+100 000 t/a;
+b) Anlagen zur
+industriellen
+Herstellung von
+Stärke mit
+einer Produk-
+tionskapazität
+von mehr als
+150 000 t/a;
+c) Anlagen zur
+Herstellung
+oder
+Raffination von
+Zucker mit
+einer Produk-
+tionskapazität
+von mehr als
+200 000 t/a.
+____________________________________________________________________
+Z 88 Anlagen zum
+Schlachten von
+Tieren und
+Bearbeiten von
+Fleisch mit einer
+Schlachtkapazität
+(Tierkörper) von
+mehr als
+40 000 t/a.
+____________________________________________________________________
+*1) Schnellstraßen gemäß den Begriffsbestimmungen des Europäischen Übereinkommens über die Hauptstraßen des internationalen Verkehrs vom 15. November 1975.
+*2) Freizeit- oder Vergnügungsparks sind dauernde Einrichtungen zur Unterhaltung einer großen Anzahl von Besuchern, gleichgültig, ob sie in einer Zusammenfassung verschiedener Stände, Buden und Spiele bestehen (klassische Vergnügungsparks mit Ringelspielen, Hochschaubahnen, Schießbuden u. dgl.) oder unter ein bestimmtes Thema gestellt sind. Erfasst sind insbesondere auch multifunktionale, einem umfassenden Bedürfnis nach Freizeitbeschäftigung dienende Einrichtungskomplexe, die Sport-, Gastronomie- und sonstige Dienstleistungseinrichtungen umfassen und die eine funktionelle Einheit bilden. Zur Berechnung der Flächeninanspruchnahme ist die gesamte Fläche heranzuziehen, die mit dem Vorhaben in einem funktionellen Zusammenhang steht, insbesondere die überdachte Nutzfläche und die Flächen für Kfz-Parkplätze oder Parkgaragen.
+*3) Industrie- oder Gewerbeparks sind Flächen, die von einem Errichter und Betreiber zum Zweck der gemeinsamen industriellen oder gewerblichen Nutzung durch mehrere Betriebe aufgeschlossen und mit der dafür notwendigen Infrastruktur ausgestattet werden, die in einem räumlichen Naheverhältnis stehen und eine betriebsorganisatorische oder funktionelle Einheit bilden. *4) Einkaufszentren sind Gebäude und Gebäudekomplexe mit Verkaufs- und Ausstellungsräumen von Handels- und Gewerbebetrieben samt den damit in Zusammenhang stehenden Dienstleistungs- und Freizeiteinrichtungen, die in einem räumlichen Naheverhältnis stehen und eine betriebsorganisatorische oder funktionelle Einheit bilden. Zur Berechnung der Flächeninanspruchnahme ist die gesamte Fläche heranzuziehen, die mit dem Vorhaben in einem funktionellen Zusammenhang steht, insbesondere die überdachte Nutzfläche und die Flächen für Kfz-Parkplätze oder Parkgaragen.
+*5) Bei Entnahmen von mineralischen Rohstoffen im Tagbau sind zur Berechnung der Fläche die in den Lageplänen gemäß § 80 Abs. 2 Z 8 bzw. 113 Abs. 2 Z 1 MinroG (BGBl. I Nr. 38/1999) bekannt zu gebenden Aufschluss- und Abbauabschnitte heranzuziehen.
+*6) Als Nahebereich eines Siedlungsgebietes gilt ein Umkreis von 300 m um das Vorhaben, in dem Grundstücke wie folgt festgelegt oder ausgewiesen sind:
+- 1. Bauland, in dem Wohnbauten errichtet werden dürfen (ausgenommen Einzelgehöfte oder Einzelbauten),
+- 2. erweitertes Wohngebiet: das sind Bauhoffnungsgebiete und Flächen für die künftige Errichtung von Wohnhäusern, Appartementhäusern, Ferienhäusern, Wochenendhäusern und Wochenendsiedlungen, Garten- und Kleingartensiedlungen,
+- 3. Gebiete für Kinderbetreuungseinrichtungen, Kinderspielplätze, Schulen oder ähnliche Einrichtungen, Krankenhäuser, Kuranstalten, Seniorenheime, Friedhöfe, Kirchen und gleichwertige Einrichtungen anerkannter Religionsgemeinschaften, Parkanlagen, Campingplätze und Freibeckenbäder.
+*7) Unter einer Kraftwerkskette ist eine Aneinanderreihung von zwei oder mehreren Stauhaltungen zur Nutzung der Wasserkraft ohne dazwischenliegende freie Fließstrecke, berechnet auf Basis der Ausbauwassermenge, von zumindest 2 km Länge zu verstehen. *8) Die Berechnung hat unabhängig davon zu erfolgen, aus welchem Horizont das Grundwasser entnommen werden soll.
+*9) Die Berechnung hat unabhängig davon zu erfolgen, welcher Horizont mit Grundwasser dotiert werden soll.
+*10) Definition Einwohnerwert (EW) gemäß Art. 2 Pkt. 6 der Richtlinie des Rates 91/271/EWG: 1 EW entspricht der organisch-biologisch abbaubaren Belastung mit einem biochemischen Sauerstoffbedarf in fünf Tagen [BSB tief 5] von 60 g Sauerstoff pro Tag.
+*11) Siehe Fußnote 6.
+*12) Unter intensiver Fischzucht sind Fischhaltungen zu verstehen, bei denen durch Maßnahmen wie kohlenhydratreiche Beifütterung, Belüftung oder Begasung oder durch Wasseraufbereitung die Fischproduktion erhöht wird.
+*13) Unter Ödland ist ein offenes, nicht unter Kultur genommenes Land zu verstehen, das wegen seiner ungünstigen ökologischen Verhältnisse land- und forstwirtschaftlich nicht genutzt wird, das aber durch Kultivierung und Melioration einer ökonomischen Nutzung zugeführt werden könnte.
+*14) Unter intensiver Landwirtschaftsnutzung ist eine Form der Landwirtschaft mit hohem Einsatz von Produktionsmitteln je Flächeneinheit (dh. meist hohem Düngemitteleinsatz, relativ großem Aufwand an synthetisch hergestellten Pflanzenschutz-, Pflanzenbehandlungs- und Unkrautbekämpfungsmitteln und intensiven künstlichen Bewässerungsmethoden) zu verstehen.
+*15) Flächen, auf denen eine Rodungsbewilligung (§ 18 Abs. 1 lit. a ForstG) zum Antragszeitpunkt erloschen ist, sowie Flächen, für die Ersatzaufforstungen gemäß § 18 Abs. 2 ForstG vorgeschrieben wurden, sind nicht einzurechnen.
+*16) Hier sind Anlagen gemeint, die stabile chemische Zwischen- oder Endprodukte (insbesondere marktfähige Produkte) herstellen. *17) Unter Verbund in funktioneller Hinsicht ist zu verstehen, dass der Output einer Anlage als Input einer weiteren Anlage dient (unabhängig von der Art der Beförderung zwischen den Anlagen). Infrastrukturleitungen sowie ein Rohstoff- oder Reststoffverbund stellen keinen Verbund in funktioneller Hinsicht dar. Als Rohstoffe gelten typischerweise Erdöl (zB Naphtha), Erdgas, Erze, Luft, Mineralien, Kohle. Chemische Grundstoffe (zB Ammoniak, Schwefelsäure, Ethylen) gelten nicht als Rohstoffe, dh. Anlagen, die chemische Grundstoffe herstellen, sind bei der Prüfung des Verbundes in funktioneller Hinsicht zu berücksichtigen. Als Reststoffe gelten Stoffe, deren Herstellung nicht primärer Zweck der Anlage ist, die jedoch verfahrenstechnisch bedingt (zB durch unvollständige Umsetzung) anfallen.
+*18) Sonstige Änderungen innerhalb eines integrierten chemischen Werkes, dh. Kapazitätserweiterungen von Einzelanlagen innerhalb eines integrierten chemischen Werkes, sind durch die Tatbestände der Z 48 bis 57 erfasst.
+*19) Die Produktionskapazitäten dieser Ziffer sind jeweils auf die in den Unterpunkten genannten Stoffgruppen zu beziehen, dh. die Produktionskapazitäten von Chemikalien ein und derselben Stoffgruppe sind zu addieren (zB sauerstoffhaltige Kohlenwasserstoffe). *20) Hier sind jene Mehrzweck- bzw. Mehrprodukteanlagen erfasst, die Feinchemikalien bzw. Arzneimittel, Biozide oder Pflanzenschutzmittel herstellen. Die Produktionskapazitäten sind auf Einzelanlagen zu beziehen.
+*21) Siehe Fußnote 6.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12136722","since":"1994-07-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40011293","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
 
-**ANHANG 2**
-Bürgerbeteiligung
-(Soweit nicht bereits durch Anhang 1 erfaßt)
-  - 1. a) Anlagen zur Behandlung von gefährlichen Abfällen oder zur mehr als 12monatigen Lagerung von mehr als 5.000 Tonnen gefährlicher Abfälle,
-  - b) Anlagen zur sonstigen Behandlung von nicht gefährlichen Abfällen oder Altölen, ausgenommen Anlagen zur Sortierung oder Aufbereitung, oder Anlagen zur Kompostierung biogener Abfälle mit einer Kapazität von mindestens 10.000 Tonnen pro Jahr,
-im abfallrechtlichen Verfahren.
-- 2. Anlagen mit einer Brennstoffwärmeleistung von mindestens 100 MW im Verfahren nach dem Luftreinhaltegesetz für Kesselanlagen.
-  - 3. a) Der Bau von Eisenbahntrassen mit einer Länge von mehr als 2 km und die Änderung von Eisenbahntrassen auf einer Länge von mehr als 2 km, wenn die Mitte des äußersten Gleises der geänderten Trasse von der Mitte des äußersten Gleises der bestehenden Trasse mehr als 100 m entfernt ist;
-  - b) der Neubau von Verschub- oder Frachtenbahnhöfen;
-  - c) die Erweiterung bestehender Schigebiete mit Seilbahnen oder Schleppliften, wenn damit ein Flächenverbrauch durch Pistenneubau mit Geländeveränderungen von mehr als 10 Hektar verbunden ist,
-im eisenbahnrechtlichen Verfahren.
-  - 4. a) Wasserkraftanlagen (Talsperren, Flußstaue, Ausleitungen) mit einer Engpaßleistung von mehr als 10 MW;
-  - b) Abwasserreinigungsanlagen mit einer Auslegung von mehr als 100.000 Einwohnergleichwerten (EGW 100) CSB;
-  - c) Anlagen zur Erzeugung von Papier mit einer Produktionskapazität von mindestens 150.000 Tonnen pro Jahr;
-  - d) Massentierhaltung ab folgender Größe:
-    - - 21.000 Legehennenplätze
-    - - 42.000 Junghennenplätze
-    - - 42.000 Mastgeflügelplätze
-    - - 700 Mastschweineplätze
-    - - 250 Sauenplätze
-bei gemischten Beständen werden die Prozentsätze der jeweils erreichten Platzzahlen addiert, ab einer Summe von 100% ist eine Bürgerbeteiligung durchzuführen; Bestände bis 5% der Platzzahlen bleiben unberücksichtigt,
-im wasserrechtlichen Verfahren.
-  - 5. a) Anlagen zur Herstellung oder Verarbeitung von Stoffen durch chemische Umwandlung oder Chemikalienlager, mit einer Herstellungs- oder Lagerkapazität
-    - - bei krebserzeugenden Stoffen der Kategorie 1 oder 2 mit
-R 45, fruchtschädigenden Stoffen mit R 47 oder erbgutschädigenden Stoffen der Kategorie 1 oder 2 mit R 46 (§ 2 Abs. 5 Z 12, 13 oder 14 ChemG, BGBl. Nr. 326/1987) von mehr als 250 Tonnen,
-    - - bei krebserzeugenden oder erbgutverändernden Stoffen der Kategorie 3 mit R 40 oder sehr giftige Stoffe (§ 2 Abs. 5 Z 12, 14 oder Z 6 ChemG) von mehr als 500 Tonnen oder
-    - - bei giftigen Stoffen (§ 2 Abs. 5 Z 7 ChemG) von mehr als
-1.250 Tonnen.
-  - b) Gießereien
-    - - für Eisen mit einer Produktionskapazität von mehr als 100.000 Tonnen pro Jahr,
-    - - für Nichteisen mit einer Produktionskapazität von mehr als 50.000 Tonnen pro Jahr;
-  - c) Anlagen zum Aufbringen von metallischen Schutzschichten auf Metalloberflächen mit einem Jahresverbrauch von mehr als 15.000 Tonnen an Beschichtungsstoffen;
-  - d) Anlagen zur Holzfaser- und Spanplattenproduktion mit einer Produktionskapazität von mehr als 125.000 Tonnen pro Jahr;
-  - e) Anlagen zur Herstellung von Ziegeln mit einer Produktionskapazität von mehr als 150.000 Tonnen pro Jahr;
-  - f) Anlagen zur Herstellung von Zement, einschließlich Faserzement, mit einer Produktionskapazität von mehr als 150.000 Tonnen pro Jahr;
-  - g) Anlagen zur Herstellung von Glas oder Glasfasern mit einer Produktionskapazität von mehr als 100.000 Tonnen pro Jahr;
-  - h) Anlagen zur oberirdischen Lagerung von Erdöl, Erdölprodukten oder Erdgas mit einem geometrischen Fassungsvermögen von mindestens 100.000 m3;
-  - i) Anlagen zur Herstellung von Bleiakkumulatoren mit einer Leistung von mindestens 500.000 Starterbatterien oder Industriezellen pro Jahr;
-  - j) Anlagen zum Extrahieren pflanzlicher Fette oder Öle mit einer Verarbeitungskapazität von mehr als 50.000 Tonnen ölhaltigem Saatgutes pro Jahr;
-  - k) Anlagen zur Gewinnung von Biotreibstoffen mit einer Produktionskapazität von mehr als 10.000 Tonnen pro Jahr;
-  - l) Anlagen zur Herstellung oder Raffination von Zucker mit einer Produktionskapazität von mindestens 60.000 Tonnen pro Jahr,
-im gewerberechtlichen Verfahren, soweit jedoch bergrechtliche Vorschriften Anwendung finden, in dem nach diesen Vorschriften maßgeblichen Verfahren.
-- 6. Rodungen ab einer Fläche von 10 Hektar, im forstrechtlichen Verfahren.
-- 7. Errichtung von Beherbergungsbetrieben samt Nebeneinrichtungen mit einer Bettenanzahl von mehr als 500 Betten oder einem Flächenbedarf von mehr als 5 Hektar, außerhalb bestehender geschlossener Siedlungssysteme,
-im baurechtlichen Verfahren.
-- 9. Ständige Anlagen für Motorsportveranstaltungen, im veranstaltungsrechtlichen Verfahren.
+Anhang 2
+Einteilung der schutzwürdigen Gebiete in folgende Kategorien:
+____________________________________________________________________
+schutzwürdiges
+Kategorie Gebiet Anwendungsbereich
+____________________________________________________________________
+A besonderes nach der RL 79/409/EWG des Rates über
+Schutzgebiet die Erhaltung der wild lebenden
+Vogelarten (Vogelschutzrichtlinie),
+ABl. Nr. L 103/1, zuletzt geändert
+durch die Richtlinie 94/24/EG des
+Rates vom 8. Juni 1994, ABl.
+Nr. L 164/9, sowie nach der
+Richtlinie 92/43/EWG des Rates zur
+Erhaltung der natürlichen Lebensräume
+sowie der wild lebenden Tiere und
+Pflanzen
+(Flora-Fauna-Habitat-Richtlinie), ABl.
+Nr. L 206/7, in der Liste der Gebiete
+von gemeinschaftlicher Bedeutung nach
+Artikel 4 Abs. 2 dieser Richtlinie
+genannte Schutzgebiete; Bannwälder
+gemäß § 27 ForstG; bestimmte nach
+landesrechtlichen Vorschriften als
+Nationalpark *1) oder durch
+Verwaltungsakt ausgewiesene, genau
+abgegrenzte Gebiete im Bereich des
+Naturschutzes oder durch Verordnung
+ausgewiesene, gleichartige
+kleinräumige Schutzgebiete oder
+ausgewiesene einzigartige Naturgebilde
+____________________________________________________________________
+B Alpinregion Untergrenze der Alpinregion ist die
+Grenze des geschlossenen
+Baumbewuchses, dh. der Beginn der
+Kampfzone des Waldes (siehe § 2 ForstG
+1975)
+____________________________________________________________________
+C Wasserschutz- Wasserschutz- und Schongebiete gemäß
+und Schongebiet §§ 34, 35 und 37 WRG 1959
+____________________________________________________________________
+D belastetes gemäß § 3 Abs. 8 festgelegte Gebiete
+Gebiet (Luft)
+____________________________________________________________________
+*1) Gebiete, die wegen ihrer charakteristischen Geländeformen oder ihrer Tier- und Pflanzenwelt überregionale Bedeutung haben.
