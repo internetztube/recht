@@ -88,7 +88,7 @@ language_status: "official"
 § 43. Wer zur berufsmäßigen Ausübung des medizinisch-technischen Fachdienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung „Diplomierte medizinischtechnische Fachkraft“ (§ 37) zu führen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40142526","since":"1997-09-01","amended_by":"BGBl. Nr. 449/1990"} -->
+<!-- {"label":"§ 44","id":"NOR40027509","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 **IV. TEIL.**
 **Sanitätshilfsdienste.**
@@ -96,8 +96,8 @@ language_status: "official"
 **2. HAUPTSTÜCK**
 **Sonstige Sanitätshilfsdienste.**
 § 44. In das Gebiet der Sanitätshilfsdienste fallen ferner:
-- a) Tätigkeiten, die der Leistung Erster Hilfe dienen;
-- b) (Anm.: Aufgehoben durch Art I Z 11, BGBl. Nr. 449/1990.)
+- a) (Anm.: aufgehoben durch BGBl. I Nr. 30/2002)
+- b) (Anm.: aufgehoben durch Art I Z 11, BGBl. Nr. 449/1990)
 - c) einfache Hilfsdienste und Handreichungen bei der Durchführung ärztlicher Eingriffe;
 - d) einfache Hilfsdienste in medizinischen Laboratorien;
 - e) Hilfsdienste bei der Durchführung von Leichenöffnungen;
@@ -107,26 +107,11 @@ language_status: "official"
 - i) einfache Hilfsdienste bei der Behandlung von Menschen durch den Gebrauch von Handfertigkeiten und handwerklichen Tätigkeiten zu Zwecken der Heilung und Rehabilitation;
 - k) die Vornahme von Entseuchungen, sofern diese Tätigkeiten von Organen der Gebietskörperschaften als sanitätspolizeiliche Maßnahmen im Sinne der §§ 8 und 43 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder des § 33 Abs. 1 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, durchgeführt werden.
 
-## § 44a
-<!-- {"label":"§ 44a","id":"NOR12143088","since":"1999-03-11"} -->
-
-§ 44a. (1) Personen, die in Einrichtungen, welche nach landesrechtlichen Vorschriften mit Aufgaben des Rettungswesens betraut sind, tätig sind und
-- 1. über eine Ausbildung zum Sanitätsgehilfen oder zur Sanitätsgehilfin verfügen, oder
-- 2. im Rahmen einer ehrenamtlichen Tätigkeit gleichwertige Kenntnisse und Fertigkeiten erworben haben, oder
-- 3. zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege gemäß dem Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, berechtigt sind,
-können berechtigt werden, Defibrillationen mit halbautomatischen Geräten durchzuführen. Diese Berechtigung ist auf jene Fälle beschränkt, in welchen ein Notarzt nicht oder nicht rechtzeitig zur Verfügung steht; in jedem Fall ist ehestmöglich ein Notarzt beizuziehen.
-(2) Die Berechtigung gemäß Abs. 1 ist durch den für die ärztliche Versorgung zuständigen Vertreter von Einrichtungen gemäß Abs. 1 jeweils für die Dauer von zwölf Monaten schriftlich zu erteilen.
-(3) Voraussetzung für die erstmalige Erteilung einer Berechtigung ist die erfolgreiche Absolvierung einer 15 Stunden umfassenden Ausbildung. Voraussetzung für eine weitere befristete Erteilung (Rezertifizierung) ist die positive Beurteilung einer Überprüfung gemäß Abs. 4.
-(4) Frühestens ein Monat vor und spätestens einen Monat nach Ablauf der erteilten Berechtigung sind die Kenntnisse und Fertigkeiten hinsichtlich der Durchführung der Defibrillation mit halbautomatischen Geräten durch den für die ärztliche Versorgung zuständigen Vertreter von Einrichtungen gemäß Abs. 1 zu überprüfen. Bei positiver Beurteilung einer Überprüfung ist die Berechtigung für die Durchführung der Defibrillation mit halbautomatischen Geräten für jeweils weitere zwölf Monate schriftlich zu erteilen. Bei
-- 1. einer negativen Beurteilung oder
-- 2. nicht rechtzeitiger Überprüfung bis spätestens einen Monat nach Ablauf der Berechtigung
-ist eine Neuberechtigung erst nach erfolgreicher Absolvierung einer Ausbildung gemäß Abs. 3 erster Satz zu erteilen.
-
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12130874","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+<!-- {"label":"§ 45","id":"NOR40027510","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 § 45. (1) Die Ausbildung in den Sanitätshilfsdiensten gemäß § 44 hat in Kursen zu erfolgen.
-(2) Kurse für die Ausbildung in den im § 44 lit. a bis i angeführten Hilfsdiensten können nur in Verbindung mit Krankenanstalten eingerichtet werden.
+(2) Kurse für die Ausbildung in den im § 44 lit. c bis i angeführten Hilfsdiensten dürfen nur in Verbindung mit einer Krankenanstalt eingerichtet werden.
 (3) Die Ausbildung in dem im § 44 lit. k genannten Hilfsdienst ist in Kursen durchzuführen, die der Landeshauptmann für den Bereich des betreffenden Bundeslandes bei Bedarf einzurichten hat.
 (4) Für die Einrichtung und Abhaltung von Kursen für die Ausbildung in den Sanitätshilfsdiensten ist jeweils der Bedarf maßgebend.
 (5) Auf die Abhaltung der Kurse nach Abs. 2 findet § 7 Abs. 4 bis 6 Anwendung. Die Leitung der Kurse hat durch einen (eine) hiefür fachlich geeigneten (geeignete) Arzt (Ärztin) zu erfolgen. Die Bewilligung zur Abhaltung von Kursen ist nur zu erteilen, wenn die erforderlichen Lehr- und Hilfskräfte zur Verfügung stehen und die zur ordnungsgemäßen Ausbildung notwendigen Lehrmittel vorhanden sind. Gegen derartige Bescheide des Landeshauptmannes ist eine Berufung nicht zulässig.
@@ -141,10 +126,10 @@ ist eine Neuberechtigung erst nach erfolgreicher Absolvierung einer Ausbildung g
 (2) Den in Ausbildung stehenden Personen, die eine der im § 44 angeführten Tätigkeiten bereits berufsmäßig ausüben (§ 52 Abs. 2) ist von ihrem Dienstgeber die zum Besuch des einschlägigen Kurses erforderliche Zeit zu gewähren. Für die Zeit des Kursbesuches ist der Lohn weiterzuzahlen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12130876","since":"1990-07-27","amended_by":"BGBl. Nr. 449/1990"} -->
+<!-- {"label":"§ 47","id":"NOR40027511","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 § 47 (1) Die Ausbildung in den im § 44 angeführten Hilfsdiensten hat mit Ausnahme des im § 44 lit. g genannten Hilfsdienstes mindestens 130 und höchstens 210 Unterrichtsstunden zu umfassen. Die Ausbildung in dem im § 44 lit. g angeführten Hilfsdienst hat mindestens 70 Stunden zu umfassen.
-(2) Die Ausbildung in den im § 44 lit. a, b, c, e und f genannten Sanitätshilfsdiensten umfaßt einen theoretischen und praktischen Unterricht, insbesondere in den im § 10 Abs. 1 angeführten Fächern, deren Beherrschung für die jeweils auszuübende Tätigkeit von besonderer Bedeutung ist.
+(2) Die Ausbildung in den im § 44 lit. c, e und f genannten Sanitätshilfsdiensten umfasst einen theoretischen und praktischen Unterricht, insbesondere in den im § 10 Abs. 1 angeführten Fächern, deren Beherrschung für die jeweils auszuübende Tätigkeit von besonderer Bedeutung ist.
 (3) Die Ausbildung in dem im § 44 lit. d angeführten Sanitätshilfsdienst umfaßt die im § 31 Abs. 1 lit. d, f bis h sowie n und o genannten Unterrichtsgegenstände in ihren Grundzügen.
 (4) Die Ausbildung in dem im § 44 lit g. angeführten Sanitätshilfsdienst umfaßt als Unterrichtsgegenstände die im § 30 lit. g, h, l und m angeführten Fächer in ihren Grundzügen.
 (5) Die Ausbildung in dem im § 44 lit. h angeführten Sanitätshilfsdienst umfaßt als Unterrichtsgegenstände insbesondere die Thermo-, Hydro- und Balneotherapie, die Heilmassage sowie die im § 33 lit. b, c, h, l und m angeführten Fächer in ihren Grundzügen. Blinde werden bei gleicher Dauer der Ausbildung nur in der Heilmassage sowie in den im § 30 lit. b, c, h, l und m angeführten Fächern in ihren Grundzügen ausgebildet.
@@ -160,7 +145,7 @@ ist eine Neuberechtigung erst nach erfolgreicher Absolvierung einer Ausbildung g
 (4) Die Zulassung zu einer Kursabschlußprüfung in dem im § 44 lit. b angeführten Sanitätshilfsdienst darf nur erfolgen, wenn der Prüfungswerber eine mindestens sechsmonatige Tätigkeit in diesem Sanitätshilfsdienst nachweist.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12130878","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+<!-- {"label":"§ 49","id":"NOR40027512","since":"2002-07-01","amended_by":"BGBl. Nr. 872/1992"} -->
 
 § 49. (1) Kursteilnehmer(innen), die eine Kursabschlußprüfung mit Erfolg abgelegt haben, erhalten ein Kursabschlußzeugnis, in dem der Prüfungserfolg, die Tätigkeit, für die es gilt, und die Berufsbezeichnung anzuführen sind. Blinde erhalten, wenn sie einen Ausbildungskurs in dem im § 44 lit. h angeführten Sanitätshilfsdienst absolviert haben, ein Kursabschlußzeugnis, das nur zur Ausübung der Heilmassage berechtigt. Der Nachweis über eine mit Erfolg abgeschlossene Sanitätsgrundausbildung oder eine weitere Sanitätsausbildung im Bundesheer ist vom Landeshauptmann als dem Zeugnis über eine erfolgreich abgeschlossene Ausbildung in den im § 44 lit. a bis d, f und k umschriebenen Tätigkeiten gleichwertig anzuerkennen, wenn die Ausbildung im Bundesheer die für die Ausübung dieser Tätigkeiten erforderlichen Kenntnisse und Fähigkeiten vermittelt hat.
 (2) Die ausbildenden Stellen haben dem Landeshauptmann über ihre Tätigkeit und den Ausbildungserfolg zu berichten.
@@ -171,10 +156,10 @@ ist eine Neuberechtigung erst nach erfolgreicher Absolvierung einer Ausbildung g
 § 50. Nähere Vorschriften über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über die Lehrpläne der Kurse, die Durchführung der Kursabschlußprüfungen, die Wiederholung dieser Prüfungen, ferner über die Zusammensetzung der Prüfungskommission und schließlich über Form und Inhalt der Kursabschlußzeugnisse sind nach Maßgabe der Erfordernisse des jeweiligen Sanitätshilfsdienstes vom Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht durch Verordnung zu erlassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12130880","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+<!-- {"label":"§ 51","id":"NOR40027513","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 § 51. Im Sinne der Bestimmungen des § 49 sind als Berufsbezeichnungen zu führen:
-- a) "Sanitätsgehilfe" - "Sanitätsgehilfin" (§ 44 lit. a);
+- a) (Anm.: aufgehoben durch BGBl. I Nr. 30/2002)
 - b) "Stationsgehilfe" - "Stationsgehilfin" (§ 44 lit. b);
 - c) "Operationsgehilfe" - "Operationsgehilfin" (§ 44 lit. c);
 - d) "Laborgehilfe" - "Laborgehilfin" (§ 44 lit. d);
@@ -187,7 +172,7 @@ von Blinden: "Heilmasseur" - "Heilmasseurin";
 - k) "Desinfektionsgehilfe" - "Desinfektionsgehilfin" (§ 44 lit. k).
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40027514","since":"2002-01-19","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 52","id":"NOR40027515","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 **V. Teil.**
 **Gemeinsame Bestimmungen.**
