@@ -267,7 +267,7 @@ anonymisiert, übermitteln an
 § 26. Das Bundesministerium für Arbeit, Gesundheit und Soziales hat die eine bestimmte Person betreffenden Daten gemäß § 24 Abs. 1 Z 1 bis 7 längstens nach Ablauf von fünf Jahren ab Einlangen der Daten zu löschen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12141036","since":"1998-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40018161","since":"2001-06-01","amended_by":"BGBl. I Nr. 51/2001"} -->
 
 **5. Hauptstück**
 **Strafrechtliche Bestimmungen und Verfahrensvorschriften**
@@ -276,25 +276,25 @@ anonymisiert, übermitteln an
 § 27. (1) Wer den bestehenden Vorschriften zuwider ein Suchtgift erwirbt, besitzt, erzeugt, einführt, ausführt oder einem anderen überläßt oder verschafft, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Der Täter ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wenn er
 - 1. durch die im Abs. 1 bezeichnete Tat einem Minderjährigen den Gebrauch eines Suchtgiftes ermöglicht und selbst volljährig und mehr als zwei Jahre älter als der Minderjährige ist oder
-- 2. die im Abs. 1 bezeichnete Tat gewerbsmäßig oder als Mitglied einer Bande begeht; wer jedoch selbst an ein Suchtmittel gewöhnt ist und die Tat vorwiegend deshalb begeht, um sich für den eigenen Gebrauch ein Suchtmittel oder die Mittel zu dessen Erwerb zu verschaffen, ist nur nach Abs. 1 zu bestrafen.
+- 2. die im Abs. 1 bezeichnete Tat gewerbsmäßig oder als Mitglied einer Bande begeht; wer jedoch selbst an ein Suchtmittel gewöhnt ist und die Tat vorwiegend deshalb begeht, um sich für den eigenen Gebrauch ein Suchtmittel oder die Mittel zu dessen Erwerb zu verschaffen, ist, sofern nach den Umständen von einer Gewöhnung ausgegangen werden kann, nur nach Abs. 1 zu bestrafen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12141037","since":"1998-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40018165","since":"2001-06-01","amended_by":"BGBl. I Nr. 51/2001"} -->
 
 § 28. (1) Wer den bestehenden Vorschriften zuwider ein Suchtgift in einer großen Menge (Abs. 6) mit dem Vorsatz erwirbt oder besitzt, daß es in Verkehr gesetzt werde, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Mit Freiheitsstrafe bis zu fünf Jahren ist zu bestrafen, wer den bestehenden Vorschriften zuwider ein Suchtgift in einer großen Menge (Abs. 6) erzeugt, einführt, ausführt oder in Verkehr setzt.
-(3) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die im Abs. 2 bezeichnete Tat gewerbsmäßig oder als Mitglied einer Bande begeht. Wer jedoch selbst an ein Suchtmittel gewöhnt ist und die Tat vorwiegend deshalb begeht, um sich für den eigenen Gebrauch ein Suchtmittel oder die Mittel zu dessen Erwerb zu verschaffen, ist nur nach Abs. 2 zu bestrafen.
+(3) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die im Abs. 2 bezeichnete Tat gewerbsmäßig oder als Mitglied einer Bande begeht. Wer jedoch selbst an ein Suchtmittel gewöhnt ist und die Tat vorwiegend deshalb begeht, um sich für den eigenen Gebrauch ein Suchtmittel oder die Mittel zu dessen Erwerb zu verschaffen, ist, sofern nach den Umständen von einer Gewöhnung ausgegangen werden kann, nur nach Abs. 2 zu bestrafen.
 (4) Mit Freiheitsstrafe von einem bis zu fünfzehn Jahren ist zu bestrafen, wer die im Abs. 2 bezeichnete Tat
 - 1. als Mitglied einer Bande begeht und schon einmal wegen einer im Abs. 2 bezeichneten strafbaren Handlung verurteilt worden ist,
 - 2. als Mitglied einer Verbindung einer größeren Zahl von Menschen zur Begehung solcher strafbarer Handlungen begeht oder
 - 3. mit Beziehung auf ein Suchtgift begeht, dessen Menge zumindest das Fünfundzwanzigfache der Grenzmenge (Abs. 6) ausmacht.
-(5) Mit Freiheitsstrafe von zehn bis zu zwanzig Jahren ist der Täter der im Abs. 2 bezeichneten Tat zu bestrafen, der in einer Verbindung einer größeren Zahl von Menschen zur Begehung solcher strafbarer Handlungen führend tätig ist.
+(5) mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe ist der Täter der im Abs. 2 bezeichneten Tat zu bestrafen, der in einer Verbindung einer größeren Zahl von Menschen zur Begehung solcher strafbarer Handlungen führend tätig ist.
 (6) Der Bundesminister für Arbeit, Gesundheit und Soziales hat im Einvernehmen mit dem Bundesminister für Justiz und mit Zustimmung des Hauptausschusses des Nationalrates für die einzelnen Suchtgifte die Untergrenze einer großen Menge, bezogen auf die Reinsubstanz des Wirkstoffes, mit Verordnung festzusetzen (Grenzmenge). Dabei ist insbesondere auf die Eignung der Suchtgifte, Gewöhnung hervorzurufen und in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen sowie auf das Gewöhnungsverhalten von Suchtkranken Bedacht zu nehmen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12141038","since":"1998-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40018166","since":"2001-06-01"} -->
 
-§ 29. Wer in einem Druckwerk, einem Laufbild oder sonst öffentlich zum Mißbrauch von Suchtgift auffordert oder ihn in einer Art gutheißt, die geeignet ist, einen solchen Mißbrauch nahezulegen, ist vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 29. Wer in einem Druckwerk, einem Laufbild, im Internet oder sonst öffentlich zum Missbrauch von Suchtgift auffordert oder ihn in einer Art gutheißt, die geeignet ist, einen solchen Missbrauch nahezulegen, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12141039","since":"1998-01-01"} -->
@@ -336,11 +336,11 @@ anonymisiert, übermitteln an
 § 34. Ein Suchtmittel, das den Gegenstand einer mit Strafe bedrohten Handlung nach diesem Bundesgesetz bildet, ist nach Maßgabe des § 26 StGB einzuziehen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12141044","since":"1998-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40018167","since":"2001-06-01","amended_by":"BGBl. I Nr. 51/2001"} -->
 
 **Vorläufige Zurücklegung der Anzeige durch die Staatsanwaltschaft**
 § 35. (1) Wird eine Person angezeigt, weil sie den bestehenden Vorschriften zuwider eine geringe Menge Suchtmittel zum eigenen Gebrauch erworben oder besessen hat, so hat die Staatsanwaltschaft unter den nachstehenden Voraussetzungen und Bedingungen die Anzeige für eine Probezeit von zwei Jahren vorläufig zurückzulegen.
-(2) Wird eine Person angezeigt, weil sie sonst eine nach den §§ 27 oder 30 strafbare Handlung oder auf Grund ihrer Gewöhnung an Suchtmittel eine nicht in die Zuständigkeit des Schöffen- oder Geschworenengerichts fallende strafbare Handlung im Zusammenhang mit der Beschaffung eines Suchtmittels begangen hat, so kann die Staatsanwaltschaft unter den nachstehenden Voraussetzungen und Bedingungen die Anzeige für eine Probezeit von zwei Jahren vorläufig zurücklegen, wenn die Schuld nicht schwer und die Zurücklegung nicht weniger als eine Verurteilung geeignet erscheint, den Angezeigten von solchen strafbaren Handlungen abzuhalten.
+(2) Wird eine Person angezeigt, weil sie sonst eine nach den §§ 27 oder 30 strafbare Handlung oder auf Grund ihrer Gewöhnung an Suchtmittel eine nicht in die Zuständigkeit des Schöffen- oder Geschworenengerichts fallende strafbare Handlung im Zusammenhang mit der Beschaffung eines Suchtmittels begangen hat, so kann die Staatsanwaltschaft unter den nachstehenden Voraussetzungen und Bedingungen die Anzeige für eine Probezeit von zwei Jahren vorläufig zurücklegen, wenn die Schuld nicht schwer und die Zurücklegung nicht weniger als eine Verurteilung geeignet erscheint, den Angezeigten von solchen strafbaren Handlungen abzuhalten. Ebenso ist vorzugehen, wenn der Angezeigte wegen einer während der Probezeit nach Abs. 1 begangenen weiteren Tat im Sinne des Abs. 1 angezeigt wird.
 (3) Eine vorläufige Zurücklegung der Anzeige setzt voraus, daß
 - 1. eine Auskunft des Bundesministeriums für Arbeit, Gesundheit und Soziales im Sinne des § 25 und
 - 2. eine Stellungnahme der Bezirksverwaltungsbehörde als Gesundheitsbehörde darüber eingeholt worden ist, ob der Angezeigte einer gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2 bedarf oder nicht, um welche Maßnahme es sich gegebenenfalls handeln soll und ob eine solche Maßnahme zweckmäßig und ihm nach den Umständen möglich und zumutbar und nicht offenbar aussichtslos ist oder nicht.
