@@ -190,13 +190,6 @@ Insoweit die vom Angestellten auf Grund der §§ 20, 23, 29 und 31 geltend gemac
 (1) Ersatzansprüche wegen vorzeitigen Austrittes oder vorzeitiger Entlassung im Sinne der §§ 28 und 29, ferner Ersatzansprüche wegen Rücktrittes vom Vertrage im Sinne des § 31 müssen bei sonstigem Ausschlusse binnen sechs Monaten gerichtlich geltend gemacht werden.
 (2) Die Frist beginnt bei Ansprüchen der erstgenannten Art mit dem Ablaufe des Tages, an dem der Austritt oder die Entlassung stattfand, bei Ansprüchen der letztgenannten Art mit dem Ablaufe des Tages, an dem der Dienstantritt hätte erfolgen sollen.
 
-## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR12092404","since":"1921-07-01"} -->
-
-**Kaution.**
-**§ 35.**
-Ist vom Angestellten Kaution geleistet, so kann er, wenn gegen ihn bei Beendigung des Dienstverhältnisses vom Dienstgeber Schadenersatzansprüche erhoben werden, verlangen, daß die Kaution bei Gericht erlegt werde.
-
 ## Art. 1 § 36
 <!-- {"label":"Art. 1 § 36","id":"NOR12092405","since":"1921-07-01"} -->
 
