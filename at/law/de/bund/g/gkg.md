@@ -39,12 +39,10 @@ language_status: "official"
 (2) Die im § 1 Abs. 1 Z 2 Buchstabe b angeführten Amtshandlungen dürfen einem Notar nur übertragen werden, wenn dies wegen des Umfanges oder der Schwierigkeit der einzelnen Amtshandlung oder wegen der Notwendigkeit beträchtlicher Vorarbeiten dem Vorteil der Sache dient.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12028600","since":"1981-01-01","amended_by":"BGBl. Nr. 550/1980"} -->
+<!-- {"label":"§ 2a","id":"NOR12039929","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
-§ 2a. (1) Ein Notar, dem die Befugnis gemäß § 6 Grundbuchsumstellungsgesetz zusteht, ist bei der Ausübung dieser Befugnis als Gerichtskommissär tätig.
-(2) Diese Befugnis erstreckt sich unbeschadet des Abs. 3 auf das Personenverzeichnis nur, soweit er als Gerichtskommissär in Verlassenschaftssachen tätig wird.
-(3) Er hat im Rahmen dieser Befugnis jedermann Grundbuchseinsicht zu gewähren. § 5 Abs. 2, 3, 4 erster Satz und 5 Grundbuchsumstellungsgesetz ist sinngemäß anzuwenden.
-(4) Der Notar hat für Amtshandlungen nach Abs. 3 Anspruch auf Gebühren, deren Höhe sich nach den für gleichartige Amtshandlungen der Gerichte festgesetzten Gerichtsgebühren richtet.
+§ 2a. (1) Ein Notar, der nach § 7 GUG Grundbuchseinsicht gewährt, ist hiebei als Gerichtskommissär tätig.
+(2) Der Notar hat für Amtshandlungen nach Abs. 1 Anspruch auf Gebühren, deren Höhe sich nach den für gleichartige Amtshandlungen der Gerichte festgesetzten Gerichtsgebühren richtet.
 
 ## § 2b
 <!-- {"label":"§ 2b","id":"NOR12035624","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
