@@ -1,0 +1,153 @@
+---
+title: "Fahrradverordnung"
+short: "Fahrradverordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 146/2001"
+source_id: "20001272"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Fahrradverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40017676","since":"2001-05-01"} -->
+
+**Allgemeines**
+§ 1. (1) Jedes Fahrrad, das in Verkehr gebracht wird, muss - sofern sich aus den folgenden Bestimmungen nichts anderes ergibt - ausgerüstet sein:
+- 1. mit zwei voneinander unabhängig wirkenden Bremsvorrichtungen, mit denen auf trockener Fahrbahn eine mittlere Bremsverzögerung von 4 m/sec2 bei einer Ausgangsgeschwindigkeit von 20 km/h erreicht wird;
+- 2. mit einer Vorrichtung zur Abgabe von akustischen Warnzeichen;
+- 3. mit einem hellleuchtenden, mit dem Fahrrad fest verbundenen Scheinwerfer, der die Fahrbahn nach vorne mit weißem oder hellgelbem, ruhendem Licht mit einer Lichtstärke von mindestens 100 cd beleuchtet;
+- 4. mit einem roten Rücklicht mit einer Lichtstärke von mindestens 1cd;
+- 5. mit einem weißen, nach vorne wirkenden Rückstrahler mit einer Lichteintrittsfläche von mindestens 20 cm2; der Rückstrahler darf mit dem Scheinwerfer verbunden sein;
+- 6. mit einem roten, nach hinten wirkenden Rückstrahler mit einer Lichteintrittsfläche von mindestens 20 cm2; der Rückstrahler darf mit dem Rücklicht verbunden sein;
+- 7. mit gelben Rückstrahlern an den Pedalen; diese können durch gleichwertige Einrichtungen ersetzt werden;
+- 8. mit Reifen, deren Seitenwände ringförmig zusammenhängend weiß oder gelb rückstrahlend sind, oder an jedem Rad mit mindestens zwei nach beiden Seiten wirkenden gelben Rückstrahlern mit einer Lichteintrittsfläche von mindestens 20 cm2 oder mit anderen rückstrahlenden Einrichtungen, die in der Wirkung den zuvor genannten entsprechen;
+- 9. wenn das Fahrrad für den Transport mehrerer Personen bestimmt ist, für jede Person mit einem eigenen Sitz, mit einer eigenen Haltevorrichtung und eigenen Pedalen oder Abstützvorrichtungen.
+(2) Bei bestimmungsgemäßer Verwendung von Fahrrädern abseits der Fahrbahn muss die Bremsverzögerung - unbeschadet des Abs. 1 Z 1 - einen Wert erreichen, der einen sicheren Gebrauch des Fahrrades gewährleistet.
+(3) Sofern Scheinwerfer oder Rücklicht mit einem Dynamo betrieben werden, gilt Abs. 1 Z 3 und Z 4 mit der Maßgabe, dass die dort genannte Wirkung ab einer Geschwindigkeit von 15 km/h erreicht werden muss.
+(4) Bei Tageslicht und guter Sicht dürfen Fahrräder ohne die in Abs. 1 Z 3 und 4 genannte Ausrüstung verwendet werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40017677","since":"2001-05-01"} -->
+
+**Mehrspurige Fahrräder**
+§ 2. Die Bestimmungen des § 1 gelten für mehrspurige Fahrräder mit folgenden Maßgaben:
+- 1. es müssen jeweils zwei Rücklichter und Rückstrahler in gleicher Höhe so angebracht sein, dass sie die seitliche Begrenzung des Fahrrades erkennen lassen;
+- 2. die Bremsen müssen auf alle Räder und innerhalb einer Achse gleichzeitig und gleichmäßig wirken;
+- 3. wenn das Fahrrad für den Transport mehrerer Personen bestimmt ist, muss abweichend von § 1 Abs. 1 Z 9 für jede beförderte Person lediglich ein eigener Sitz vorhanden sein.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40017678","since":"2001-05-01"} -->
+
+**Bestimmungen über das Ziehen von Anhängern**
+§ 3. (1) Für Fahrräder, die einen Anhänger ziehen, gelten außer den Vorschriften der §§ 1 und 2 noch folgende Bestimmungen:
+- 1. der Tretmechanismus des Fahrrades muss zumindest eine Gangstufe mit einer Entfaltung von höchstens 4 m pro Kurbelumdrehung aufweisen;
+- 2. wenn mit dem Anhänger Kinder befördert werden, ist das Fahrrad oder der Anhänger so auszurüsten, dass ein Berühren der Speichen durch beförderte Kinder und ein Einklemmen von Gliedmaßen zwischen Hinterrad und Radabdeckung ausgeschlossen ist;
+- 3. das Fahrrad muss über einen Fahrradständer verfügen.
+(2) Rennfahrräder dürfen nicht zum Ziehen von Anhängern verwendet werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40017679","since":"2001-05-01"} -->
+
+**Rennfahrräder**
+§ 4. (1) Als Rennfahrrad gilt ein Fahrrad mit folgenden technischen Merkmalen:
+- 1. Eigengewicht des fahrbereiten Fahrrades höchstens 12 kg;
+- 2. Rennlenker;
+- 3. äußerer Felgendurchmesser mindestens 630 mm und
+- 4. äußere Felgenbreite höchstens 23 mm.
+(2) Rennfahrräder dürfen ohne die in § 1 Abs. 1 Z 2 bis 8 genannte Ausrüstung in Verkehr gebracht werden; bei Tageslicht und guter Sicht dürfen Rennfahrräder ohne diese Ausrüstung verwendet werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40017680","since":"2001-05-01"} -->
+
+**Fahrradanhänger**
+§ 5. (1) Jeder Fahrradanhänger, der in Verkehr gebracht wird, muss ausgestattet sein:
+- 1. mit einer vom Fahrrad unabhängigen Lichtanlage,
+- 2. mit einem roten Rücklicht,
+- 3. vorne mit einem weißen und hinten mit einem roten Rückstrahler; die roten Rückstrahler dürfen mit den Rücklichtern verbunden sein; sowie
+- 4. jeweils einem gelben Rückstrahler an den seitlichen Flächen.
+Bei Anhängern, die breiter als 60 cm sind, sind jeweils zwei Rücklichter sowie zwei weiße und zwei rote Rückstrahler so anzubringen, dass die Breite des Anhängers zweifelsfrei erkennbar ist. Sämtliche Rückstrahler müssen eine rückstrahlende Fläche von jeweils mindestens 20 cm2 aufweisen.
+(2) Fahrradanhänger sind einachsig und mit einer Radblockiereinrichtung, die auf beide Räder wirkt, oder einer Feststellbremse auszustatten.
+(3) Zum Personentransport bestimmte Fahrradanhänger müssen unabhängig von Abs. 1 und 2 zusätzlich ausgerüstet sein:
+- 1. mit geeigneten Rückhalteeinrichtungen,
+- 2. mit einer mindestens 1,5 m hohen, biegsamen Fahnenstange mit leuchtfarbenem Wimpel und
+- 3. mit einer Vorrichtung, die zur Abdeckung der Speichen und der Radhäuser und gegenüber Hinausbeugen und gegenüber Kontakt der Beine mit der Fahrbahn wirksam ist.
+(4) Personen dürfen nur in Fahrradanhängern befördert werden, die zum Personentransport bestimmt sind (Abs. 3). Die Angaben des Herstellers über Gewicht, Größe und Anzahl der zu transportierenden Personen sind einzuhalten. Die Befestigung am Fahrrad darf ausschließlich über eine betriebssichere Kupplung erfolgen.
+(5) Die Beschaffenheit der Kupplung muss gewährleisten, dass der Anhänger aufrecht stehen bleibt, wenn das Zugfahrrad umkippt.
+(6) Fahrradanhänger dürfen nur zusammen mit
+- 1. einer leicht verständlichen Betriebsanleitung für die sichere Befestigung am Fahrrad
+  - a) in deutscher Sprache oder
+  - b) in Form einer bildlichen Darstellung und
+- 2. sofern der Anhänger für den Personentransport bestimmt ist, einem Sicherheitshinweis
+  - a) in deutscher Sprache laut Anhang I oder
+  - b) in bildlicher Darstellung, wobei die Inhalte laut Anhang I dargestellt werden müssen,
+in Verkehr gebracht werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40017681","since":"2001-05-01"} -->
+
+**Kindersitze**
+§ 6. (1) Der für ein mitfahrendes Kind bestimmte Sitz muss mit dem Fahrradrahmen fest verbunden sein. Der Sitz ist hinter dem Sattel so anzubringen, dass der Fahrer nicht in seiner Sicht, Aufmerksamkeit oder Bewegungsfreiheit behindert oder in seiner Sicherheit gefährdet werden kann. Die Beförderung von mehr als einem Kind ist unzulässig.
+(2) Jeder Kindersitz, der in Verkehr gebracht wird, muss ausgestattet sein:
+- 1. mit einem Gurtsystem, das vom Kind nicht leicht geöffnet werden kann,
+- 2. mit einem höhenverstellbaren Beinschutz,
+- 3. mit Fixierriemen für die Füße und
+- 4. mit einer Lehne, die das Abstützen des Kopfes erlaubt.
+(3) Kindersitze dürfen nur mit einem Sicherheitshinweis
+- 1. in deutscher Sprache laut Anhang II oder
+- 2. in bildlicher Darstellung, wobei sämtliche Inhalte laut Anhang II dargestellt werden müssen,
+in Verkehr gebracht werden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40017682","since":"2001-05-01"} -->
+
+**Ladegewicht**
+§ 7. Das Ladegewicht darf bei der Beförderung von Lasten oder Personen nicht überschreiten:
+- 1. bei mehrspurigen Fahrrädern 250 kg,
+- 2. bei durchgehend- und auflaufgebremsten Anhängern 100 kg,
+- 3. bei ungebremsten Anhängern 60 kg.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40017683","since":"2001-05-01"} -->
+
+**Gleichwertigkeitsklausel**
+§ 8. Von den in den §§ 1 bis 7 beschriebenen Anforderungen für Fahrräder, Fahrradanhänger und zugehörige Ausrüstungsgegenstände darf dann abgegangen werden, wenn diese in anderen Mitgliedstaaten der Europäischen Union sowie in anderen Vertragsstaaten des Abkommens über den EWR rechtmäßig hergestellt oder in Verkehr gebracht werden dürfen und die Anforderungen dasselbe Niveau für den Schutz der Gesundheit und für die Verkehrssicherheit gewährleisten, wie in dieser Verordnung verlangt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40017684","since":"2001-05-01"} -->
+
+**Inkrafttreten**
+§ 9. (1) Diese Verordnung tritt mit 1. Mai 2001 in Kraft.
+(2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr vom 24. April 1986 über die technischen Merkmale von Rennfahrrädern, BGBl. Nr. 242/1986, außer Kraft.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40017685","since":"2001-05-01"} -->
+
+**Übergangsbestimmungen**
+§ 10. (1) Fahrräder, die beim Inkrafttreten dieser Verordnung in Verwendung stehen und den Bestimmungen der Straßenverkehrsordnung 1960 idF der 19. StVO-Novelle, BGBl. Nr. 518/1994, nicht aber dieser Verordnung entsprechen, sind innerhalb von zwei Jahren ab dem Inkrafttreten entsprechend dieser Verordnung nachzurüsten; bis zu diesem Zeitpunkt dürfen sie weiter verwendet werden.
+(2) Fahrradanhänger, die nicht den Bestimmungen dieser Verordnung entsprechen und bezüglich derer vor dem Inkrafttreten dieser Verordnung die Beförderung von Personen durch die Behörde bewilligt wurde, gelten als dieser Verordnung entsprechende Anhänger, sofern der Bewilligungsbescheid während der Beförderung mitgeführt wird.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40017686","since":"2001-05-01"} -->
+
+**Anhang I**
+**Sicherheitshinweise für Fahrradanhänger zum Personentransport**
+Da Kinder im Fahrradanhänger bei einem Unfall (Sturz) einem besonderen Risiko ausgesetzt sind, sollten Sie diese niemals ohne Fahrradhelm oder unangegurtet transportieren.
+Achten Sie darauf, dass die Kinder nicht in die Speichen greifen können, sich nicht hinausbeugen und mit den Beinen nicht mit der Fahrbahn in Kontakt kommen können.
+Hinaushängende Schals und dergleichen können in die Räder gelangen und zur tödlichen Falle werden. Verwenden Sie keinen Schal im Anhänger.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40017687","since":"2001-05-01"} -->
+
+**Anhang II**
+**Sicherheitshinweise für Fahrradkindersitze**
+Nach der Montage des Kindersitzes sollten Sie nochmals überprüfen, ob alle Bauteile gemäß der Montageanleitung montiert und solide befestigt worden sind.
+Beim Befördern eines Kindes ändern sich die Fahreigenschaften des Fahrrades. Eine Probefahrt mit dem Kind gibt Ihnen für die Verwendung auf der Straße die nötige Sicherheit. Kontrollieren Sie anschließend die Befestigung der Bauteile.
+Da nicht auszuschließen ist, dass sich das Kind mit den Beinen aus der Schutzvorrichtung befreit, sollten die Speichen des Fahrrades, auf das der Kindersitz montiert ist, möglichst weiträumig abgedeckt sein. Ein Speichenschutz ist im Fachhandel erhältlich.
+Um zu vermeiden, dass sich das Kind mit den Fingern in die Stahlfedern des Sattels einklemmt, sollte ein Sattel ohne Stahlfeder oder eine Sattelfederabdeckung montiert werden, die im Fachhandel erhältlich ist.
+Transportieren Sie das Kind niemals, ohne den Sicherheitsgurt und den Fußriemen zu befestigen.
+Da Kinder auf dem Fahrradsitz bei einem Unfall (Sturz) einem besonderen Risiko ausgesetzt sind, sollten Sie diese niemals ohne Fahrradhelm transportieren.
+Lassen Sie das Kind niemals alleine im Kindersitz. Schon durch eine kleine Bewegung des Kindes kann das Fahrrad umstürzen.
