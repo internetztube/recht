@@ -319,7 +319,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40043503","since":"2003-08-27","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 28","id":"NOR40053586","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -328,6 +328,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (4) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 in Kraft.
 (5) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
 (6) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 tritt mit 1. September 2003 in Kraft.
+(7) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 tritt mit 1. Jänner 2005 in Kraft und ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2004 beginnen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -338,8 +339,8 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40107676","since":"2001-07-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40053587","since":"2004-07-15"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 66/2009, zu den §§ 2, 19, 22b, 22c und 22d, BGBl. I Nr. 97/2001)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/64/EG des Europäischen Parlaments und des Rates vom 13. November 2007 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG (ABl. Nr. L 319 vom 5.12. 2007, S. 1) und der Richtlinie 2009/14/EG des Europäischen Parlaments und des Rates vom 11. März 2009 zur Änderung der Richtlinie 94/19/EG über Einlagensicherungssysteme im Hinblick auf die Deckungssumme und die Auszahlungsfrist (ABl. Nr. L 68 vom 13.3.2009, S. 3).
+**(Anm.: aus BGBl. I Nr. 70/2004, zu § 2, BGBl. I Nr. 97/2001)**
+Durch dieses Bundesgesetz wird die Richtlinie 2002/87/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2002 über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG des Europäischen Parlaments und des Rates (ABl. Nr. L 035 vom 11. 2. 2003, S. 1) in österreichisches Recht umgesetzt.
