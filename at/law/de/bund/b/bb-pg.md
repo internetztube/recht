@@ -82,6 +82,18 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 - b) einer ohne sein vorsätzliches Verschulden eingetretenen Erblindung oder Geistesstörung zur weiteren Eisenbahndienstleistung oder zu einem zumutbaren Erwerb unfähig,
 so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenussfähigen Gesamtdienstzeit.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40031427","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Ruhegenussfähiger Monatsbezug**
+§ 5. (1) Der ruhegenussfähige Monatsbezug besteht aus
+- a) dem Gehalt und
+- b) den ruhegenussfähigen Zulagen,
+die der besoldungsrechtlichen Stellung entsprechen, die der Beamte im Zeitpunkt seines Ausscheidens aus dem Dienststand erreicht hat, einschließlich der nach Maßgabe der Abs. 2 bis 4 gebührenden Erhöhungen.
+(2) Ist im Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand der für die nächste Vorrückung - ausgenommen für die Vorrückung in die letzten beiden Gehaltsstufen der jeweiligen Gehaltsgruppe des Beamten - erforderliche Zeitraum zur Hälfte bzw. der für die Vorrückung in die letzten beiden Gehaltsstufen erforderliche Zeitraum zur Gänze verstrichen, dann ist der Beamte so zu behandeln, als ob die Vorrückung eingetreten wäre.
+(3) Ist im Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand wegen Tod infolge Dienstunfall oder einer wegen Dienstunfähigkeit infolge Dienstunfall von Dienstes wegen verfügten Ruhestandsversetzung der erforderliche Zeitraum zur Hälfte verstrichen, dann ist der Beamte in jedem Fall so zu behandeln, als ob die Vorrückung bereits eingetreten wäre.
+(4) Würden innerhalb eines Zeitraumes von eineinhalb Jahren nach dem Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand die Voraussetzungen für eine Überstellung gemäß Anlage 1, Spalten 4 und 5 der AVB erfüllt werden, wird der Beamte so behandelt, als ob diese eingetreten wäre; von der in den Anlage 1, Spalten 4 und 5 der AVB vorgeschriebenen Dauer der innegehabten Gehaltsgruppe muss der Beamte jedoch bis zum Zeitpunkt des Ausscheidens aus dem Dienststand bei rangbildenden Überstellungen mindestens drei Jahre zurückgelegt haben.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40020565","since":"2000-10-01"} -->
 
@@ -110,6 +122,15 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 § 8. (1) Der Ruhegenuss beträgt bei einer ruhegenussfähigen Gesamtdienstzeit von zehn Jahren 40 vH des ruhegenussfähigen Monatsbezuges.
 (2) Dieser Hundertsatz erhöht sich für das elfte bis vierunddreißigste ruhegenussfähige Dienstjahr um je 1,7 vH und für das fünfunddreißigste ruhegenussfähige Dienstjahr um 2,2 vH des ruhegenussfähigen Monatsbezuges.
 (3) Das Höchstausmaß des Ruhegenusses beträgt 83 vH des ruhegenussfähigen Monatsbezuges.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40031429","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Bemessung des Ruhegenusses in Sonderfällen**
+§ 10. (1) Scheidet ein Beamter, dem aus Anlass einer früheren Versetzung in den Ruhestand Begünstigungen nach § 9 gewährt worden sind, aus dem Dienststand aus, so gebührt ihm, wenn es für ihn günstiger ist, der Ruhegenuss, auf den er Anspruch hätte, wenn er nicht wieder in den Dienststand aufgenommen worden wäre. Disziplinarrechtliche Maßnahmen werden hiedurch nicht berührt.
+(2) Wird ein Beamter, der auf Grund dieses Bundesgesetzes Anspruch auf Ruhegenuss hat, durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt, so beträgt der Ruhegenuss ab Rechtskraft des Urteiles 75 vH des Ruhegenusses, der gebühren würde, wenn keine Verurteilung erfolgt wäre. Diese Rechtsfolge der Verurteilung tritt nicht ein, wenn sie bedingt nachgesehen wird, es sei denn, dass die Nachsicht widerrufen wird.
+(3) Der gemäß Abs. 2 geminderte Ruhegenuss kann aus berücksichtigungswürdigen Gründen von dem der Tilgung der Verurteilung folgenden Monatsersten an auf das Ausmaß des Ruhegenusses erhöht werden, das gebühren würde, wenn keine Verurteilung erfolgt wäre.
+(4) Disziplinarrechtliche Maßnahmen sind bei der Bemessung des Ruhegenusses zu beachten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40020571","since":"2000-10-01"} -->
@@ -253,6 +274,14 @@ des überlebenden Ehegatten das 60fache der jeweiligen Höchstbeitragsgrundlage 
 § 14d. (1) Die pensionsauszahlende Stelle hat jeden Bezieher eines nach § 14b erhöhten oder nach § 14c verminderten Versorgungsbezuges jährlich einmal zu einer Meldung seines Einkommens zu verhalten, sofern dieses der Pensionsbehörde für das laufende Jahr noch nicht bekannt gegeben worden ist.
 (2) Kommt der Anspruchsberechtigte dieser Aufforderung innerhalb von zwei Monaten nicht nach, so hat die Pensionsbehörde den den Hundertsatz nach § 14a Abs. 2 überschreitenden Teil des Versorgungsbezuges ab dem nächstfolgenden Monatsersten zurückzubehalten.
 (3) Dieser Teil des Versorgungsbezuges ist höchstens für einen Zeitraum von drei Jahren nachzuzahlen, wenn der Anspruchsberechtigte die Meldung erstattet oder die Pensionsbehörde auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
+
+## § 14e
+<!-- {"label":"§ 14e","id":"NOR40031431","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Vorschüsse auf den Witwen- und Witwerversorgungsbezug**
+§ 14e. (1) Auf Antrag des überlebenden Ehegatten können vor Abschluss des Ermittlungsverfahrens Vorschüsse auf den Versorgungsbezug und die Sonderzahlung gezahlt werden, wenn der Anspruch dem Grunde nach feststeht. Die Vorschüsse dürfen einen mit dem Hundertsatz 40 bemessenen Versorgungsbezug und die dazu gebührende Sonderzahlung nicht überschreiten.
+(2) Die nach Abs. 1 gewährten Vorschüsse sind auf den gebührenden Versorgungsbezug anzurechnen.
+(3) Zu Unrecht empfangene Vorschüsse sind den Österreichischen Bundesbahnen höchstens für einen Zeitraum von drei Jahren zu ersetzen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40020583","since":"2000-10-01"} -->
