@@ -229,6 +229,13 @@ Personenkreis
 § 20. Für alle Lehrlinge im Sinne des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, sowie für Personen, die in einem Lehrberuf in besonderen selbständigen Ausbildungseinrichtungen gemäß § 30 des Berufsausbildungsgesetzes ausgebildet werden, besteht Berufsschulpflicht nach Maßgabe dieses Abschnittes.
 (BGBl. Nr. 322/1975, Art. I Z 12)
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12121427","since":"1987-05-01","amended_by":"BGBl. Nr. 161/1987"} -->
+
+**Dauer der Berufsschulpflicht**
+§ 21. (1) Die Berufsschulpflicht beginnt mit dem Eintritt in ein Lehrverhältnis oder in ein Ausbildungsverhältnis gemäß § 30 des Berufsausbildungsgesetzes und dauert bis zu dessen Ende, längstens aber bis zum erfolgreichen Abschluß der letzten lehrplanmäßig vorgesehenen Schulstufe der in Betracht kommenden Berufsschule.
+(2) Berufsschüler, deren Lehrverhältnis oder Ausbildungsverhältnis gemäß § 30 des Berufsausbildungsgesetzes während eines Schuljahres geendet hat, sind berechtigt, bis zum Ende dieses Schuljahres die Berufsschule zu besuchen, sofern sie nicht die letzte lehrplanmäßig vorgesehene Schulstufe erfolgreich abgeschlossen haben. Ferner sind Berufsschüler, die die Zurücklegung von mindestens der Hälfte der für den Lehrberuf festgesetzten Lehrzeit nachweisen und glaubhaft machen, daß sie einen Lehrvertrag für die auf die für den Lehrberuf festgesetzte Dauer der Lehrzeit nicht abschließen können, berechtigt, die Berufsschule während jener Zeit zu besuchen, während der sie bei einem aufrechten Lehrverhältnis zum Berufsschulbesuch verpflichtet oder im Sinne des ersten Satzes berechtigt wären. (BGBl. Nr. 322/1985, Art. I Z 12)
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12121428","since":"1985-02-22"} -->
 
