@@ -525,7 +525,7 @@ der Militärluftfahrt.
 (4) Die Rechte des Zivilflugplatzhalters, auf dessen Flugplatz die geplante Maßnahme getroffen werden soll, werden durch die Bestimmungen der Abs. 2 und 3 nicht berührt.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12157703","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 62","id":"NOR12159151","since":"1998-08-21","amended_by":"BGBl. I Nr. 147/1998"} -->
 
 § 62. Benützung von Militärflugplätzen für Zwecke
 der Zivilluftfahrt.
@@ -535,6 +535,7 @@ der Zivilluftfahrt.
 (2) Bewilligungen gemäß Abs. 1 haben die im Interesse der Landesverteidigung und der Zivilluftfahrt erforderlichen Bedingungen, Auflagen und Befristungen zu enthalten.
 (3) Vor Erteilung der Bewilligung gemäß Abs. 1 hat der Bundesminister für Landesverteidigung das Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr herzustellen, wenn es sich um eine nicht ausschließlich militärischen Interessen dienende Benützung oder um die Errichtung von ständigen Einrichtungen handelt.
 (4) Für die Benützung von Militärflugplätzen gemäß Abs. 1 lit. a kann der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr mit Verordnung Gebühren festlegen und dem Halter des Luftfahrzeuges oder demjenigen, welcher diese Einrichtungen oder Dienste in Anspruch nimmt, durch Bescheid vorschreiben. In der Verordnung sind die gebührenpflichtigen Tatbestände festzulegen und dafür feste Sätze oder Rahmensätze vorzusehen.
+(5) Wird im Rahmen einer Mitbenützungsbewilligung gemäß Abs. 1 lit. a für Zwecke der Zivilluftfahrt ein Flughafen betrieben, so sind die §§ 63, 64, 66 und 74 bis 76 sinngemäß anzuwenden, jedoch mit der Maßgabe, daß anstelle der zur Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Landesverteidigung tritt. Bewilligungen gemäß Abs. 1 lit. b bleiben davon unberührt.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12145708","since":"1958-01-01"} -->
@@ -1067,10 +1068,10 @@ Bereich der Flugsicherung
 § 121. Die Flugsicherung erstreckt sich auf das ganze Bundesgebiet und den Luftraum über diesem mit Ausnahme jener Bereiche, die vom Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr unter Bedachtnahme auf die Interessen der Landesverteidigung und der Zivilluftfahrt durch Verordnung festgelegt werden (Ausnahmebereiche). Hinsichtlich der Kundmachung dieser Verordnung gilt § 6.
 
 ## § 121a
-<!-- {"label":"§ 121a","id":"NOR12157718","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 121a","id":"NOR12159152","since":"1998-08-21","amended_by":"BGBl. I Nr. 147/1998"} -->
 
 Aufstellung und Anwendung kompatibler technischer Spezifikationen für die Beschaffung von Ausrüstungen und Systemen für das Flugverkehrsmanagement
-§ 121a. (1) Die Austro Control GmbH oder andere zur Wahrnehmung von Aufgaben auf dem Gebiete der Flugsicherung ermächtigte natürliche oder juristische Personen haben die gemäß der Richtlinie 93/65/EWG des Rates der Europäischen Union vom 19. Juli 1993 von der Europäischen Kommission als verbindlich erklärten Normen der Europäischen Organisation für Flugsicherung EUROCONTROL im Rahmen der Erfüllung ihrer Aufgaben entsprechend zu berücksichtigen.
+§ 121a. (1) Die Austro Control GmbH und andere zur Wahrnehmung von Aufgaben auf dem Gebiet der Flugsicherung ermächtigte natürliche oder juristische Personen haben die gemäß den Richtlinien des Rates oder der Kommission der Europäischen Gemeinschaften als verbindlich erklärten Normen der Europäischen Organisation für Flugsicherung EUROCONTROL im Rahmen der Erfüllung ihrer Aufgaben anzuwenden.
 (2) Alle Hinweise auf solcherart für verbindlich erklärten Normen von EUROCONTROL werden im Amtsblatt der Europäischen Gemeinschaften veröffentlicht.
 
 ## § 122
@@ -1296,10 +1297,11 @@ Die Bestimmungen der Abs. 2 bis 4 sind sinngemäß anzuwenden.
 § 140c. Der Bundesminister für Wissenschaft und Verkehr kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung für seinen Vollzugsbereich kostenpflichtige Tatbestände und die Höhe der Gebühren festlegen. Bei der Ermittlung der Höhe der Gebühren ist unter Anwendung des Äquivalenzprinzips das Kostendeckungsprinzip zu beachten.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12157728","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 141","id":"NOR12159153","since":"1998-08-21","amended_by":"BGBl. I Nr. 147/1998"} -->
 
 § 141. Aufsicht.
 (1) Zivilluftfahrerschulen, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen und Luftverkehrsunternehmen unterliegen der Aufsicht der Behörde, die zur Bewilligung des Betriebes zuständig ist (Aufsichtsbehörde).
+(1a) Ein Flughafen, der im Rahmen einer Mitbenützungsbewilligung gemäß § 62 Abs. 1 lit. a für Zwecke der Zivilluftfahrt betrieben wird, unterliegt der Aufsicht des Bundesministers für Wissenschaft und Verkehr. Die Aufsicht kann daneben auch vom Bundesminister für Landesverteidigung ausgeübt werden, soweit dies für die Wahrung militärischer Interessen erforderlich ist.
 (2) Unternehmer von Zivilluftfahrerschulen, Halter von Zivilflugplätzen, Luftfahrzeug-Vermietungsunternehmer und Luftverkehrsunternehmer haben der Aufsichtsbehörde jede im Interesse der Verkehrssicherheit oder der Luftverkehrsstatistik erforderliche Auskunft über ihren Betrieb zu erteilen. Bei juristischen Personen trifft diese Verpflichtung die verantwortlichen Organe.
 (3) Die Aufsichtsbehörde hat den in Abs. 2 erster Satz bezeichneten Personen die Durchführung jener Maßnahmen aufzuerlegen, die zur Wahrung der Sicherheit der Luftfahrt erforderlich sind.
 (4) Haupt- oder Generalversammlungen und Aufsichtsratssitzungen von Kapitalgesellschaften, die Zivilluftfahrerschulen, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen oder Luftverkehrsunternehmen betreiben, sind der Aufsichtsbehörde rechtzeitig und unter Anschluß der für die Beurteilung der vorgesehenen Beschlüsse erforderlichen Unterlagen anzuzeigen.
