@@ -1657,6 +1657,26 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (5) Richtet sich die Ablehnung gegen einen Schriftführer oder eine andere bei Gericht oder in der Geschäftsstelle verwendete Person, so entscheidet über die Ablehnung der Gerichtsvorsteher. Über die Ablehnung eines Geschwornen oder Schöffen entscheidet vor der Hauptverhandlung die Ratskammer, während der Hauptverhandlung der Vorsitzende (§ 74a StPO.). Im übrigen sind die Bestimmungen der Abs. 1 bis 3 entsprechend anzuwenden (§§ 26, 27 JN., § 45 GOG., §§ 74, 74a StPO.).
 (6) Versuchen, durch Mißbrauch des Ablehnungsrechtes eine Verzögerung des Verfahrens herbeizuführen, ist entgegenzutreten. In bürgerlichen Rechtsachen hat der Richter trotz der Ablehnung alle Handlungen vorzunehmen, die keinen Aufschub gestatten; er hat ferner, wenn die Ablehnung offenbar unbegründet ist und die Absicht vermuten läßt, den Prozeß zu verschleppen, auch eine begonnene Verhandlung fortzusetzen, darf jedoch die Endentscheidung vor rechtskräftiger Zurückweisung der Ablehnung nicht fällen (§ 25 JN.). Wird in einem solchen Falle die Verhandlung bis zum Schlusse durchgeführt, so ist das Urteil binnen acht Tagen nach der rechtskräftigen Zurückweisung der Ablehnung zu fällen (§ 415 ZPO.).
 
+## § 184
+<!-- {"label":"§ 184","id":"NOR12004029","since":"1961-01-01"} -->
+
+§ 184. (Anm.: Aufgehoben durch Z 1, BGBl. Nr. 251/1960)
+
+## § 185
+<!-- {"label":"§ 185","id":"NOR12004030","since":"1961-01-01"} -->
+
+§ 185. (Anm.: Aufgehoben durch Z 1, BGBl. Nr. 251/1960)
+
+## § 186
+<!-- {"label":"§ 186","id":"NOR12004031","since":"1961-01-01"} -->
+
+§ 186. (Anm.: Aufgehoben durch Z 1, BGBl. Nr. 251/1960)
+
+## § 187
+<!-- {"label":"§ 187","id":"NOR12004032","since":"1961-01-01"} -->
+
+§ 187. (Anm.: Aufgehoben durch Z 1, BGBl. Nr. 251/1960)
+
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12004041","since":"1953-01-01"} -->
 
@@ -1957,6 +1977,14 @@ Sonderbestimmungen für die Einbringung von Gebühren und Kosten des Strafverfah
 (2) Für die Entscheidung über die Verpflichtung der unterhaltspflichtigen Angehörigen eines Verurteilten zum Ersatz der Kosten seiner Unterbringung in einem Arbeitshaus (§ 12 Arbeitshausgesetz 1951, BGBl. Nr. 211) und über die Einbringlichkeit der Unterbringungskosten bei diesen Personen, gelten die Bestimmungen des § 34 Abs. 1 und 3 der Durchführungsverordnung zum Arbeitshausgesetz BGBl. Nr. 232/1933, in der Fassung der Verordnung BGBl. Nr. 523/1935.
 (3) Sind die Kosten des Strafverfahrens nicht als uneinbringlich erkannt worden, so hat der Richter die Höhe des Pauschalkostenbeitrages (§ 236) und die sonstigen Kosten zu bestimmen, deren Bemessung ihm obliegt.
 (4) Im übrigen gelten für die Einbringung der Gebühren und Kosten die Bestimmungen des 1. und 2. Kapitels mit folgender Ausnahme: Wurde im Verfahren vor dem Volksgericht der Vermögensverfall ausgesprochen (Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947 BGBl. Nr. 213, in der Fassung der II. Strafgesetznovelle 1947 BGBl. Nr. 243 und der Strafgesetznovelle 1950 BGBl. Nr. 89), so sind die bis zum Zeitpunkt der Urteilsfällung entstandenen Kosten des Strafverfahrens vom Volksgericht der Einbringungsstelle mit dem ausgefertigten Zahlungsauftrag bekanntzugeben und von dieser im Kostenvorschreibungsbuch einzutragen. Der Ausspruch über den Vermögensverfall ist im Zahlungsauftrag zu vermerken. Ausfertigungen des Zahlungsauftrages werden von der Einbringungsstelle an den Zahlungspflichtigen und an die Verwertungsstelle (Bundesministerium für Finanzen) zugestellt. Diese Zustellung gilt als Anmeldung der Forderung bei der Verwertungsstelle (§ 21 des oben genannten Verfassungsgesetzes). Können die Kosten auf diese Weise nicht hereingebracht werden oder handelt es sich um Kosten des Strafverfahrens im engeren Sinne oder des Strafvollzuges, die erst nach Urteilsfällung entstanden sind, so sind solche Kosten aus dem etwa später erworbenen Vermögen des Zahlungspflichtigen nach den Bestimmungen des 1. und 2. Kapitels einzubringen.
+
+## § 238
+<!-- {"label":"§ 238","id":"NOR12004083","since":"1961-01-01"} -->
+
+§ 238. Ersatz von Sachverständigengebühren.
+(1) Im Strafverfahren sind die Gebühren der Sachverständigen (§ 381 Abs. 1 Z 2 StPO.) von der zum Kostenersatz verpflichteten Partei nur dann besonders zu vergüten, wenn die Gebühr, die dem Sachverständigen aus Anlaß eines einzelnen Gutachtens als Entschädigung für Zeitversäumnis, Entlohnung für die Mühewaltung und Ersatz der Kosten und Auslagen insgesamt zuerkannt wird, den Betrag von 10 S übersteigt.
+(2) Ist ein Sachverständiger bei einem Gerichte bleibend als solcher bestellt und bezieht er dafür eine Entlohnung, so hat der die Beweisaufnahme leitende Richter sofort nach der Vernehmung des Sachverständigen die Gebühr zu bestimmen, die ein nicht bleibend angestellter Sachverständiger erhalten hätte. Diese Gebühr ist bei der Einbringung der Kosten so zu behandeln, als wäre sie tatsächlich ausbezahlt worden.
+(3) Sachverständigengebühren, die nach den bestehenden Sondervorschriften als Kosten des Strafverfahrens anzusehen, aber nicht aus den Amtsgeldern des Gerichtes vorzuschießen sind, nämlich die Gebühren der staatlichen Untersuchungsanstalten für Lebensmittel, die Gebühren für die Amtshandlungen von Bundeskellereiinspektoren (§ 40 Weingesetz BGBl. Nr. 328/1929), die Gebühren der Beschwerdeabteilung des Patentamtes, ferner die Vergütungen für Auskünfte, Befunde und Gutachten von Behörden (Ämtern, Anstalten) (§ 381 Abs. 1 Z 3 StPO.), sind ohne Rücksicht auf ihre Höhe von der zum Kostenersatz verpflichteten Partei zu vergüten.
 
 ## § 239
 <!-- {"label":"§ 239","id":"NOR12004084","since":"1953-01-01"} -->
