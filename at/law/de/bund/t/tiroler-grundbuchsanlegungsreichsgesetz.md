@@ -154,20 +154,20 @@ Der Präsident des Gerichtshofes erster Instanz bestimmt den Tag des Beginnes de
 (2) Auch ist dem Legalisator die Beglaubigung von Unterschriften untersagt, wenn in der Urkunde eine Verfügung zum Vortheile seiner Ehefrau, seiner Eltern, Kinder oder Geschwister, der Geschwister seiner Ehefrau, der Ehegatten seiner Kinder oder Geschwister aufgenommen erscheint.
 
 ## Art. 10 § 10
-<!-- {"label":"Art. 10 § 10","id":"NOR12021515","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"Art. 10 § 10","id":"NOR40022148","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§. 10.
+**§. 10.**
 (1) Dem Legalisator ist für die Beglaubigung einer Unterschrift von der Partei in der Regel eine Gebür zu entrichten. Das Nähere ist vom Justizminister im Verordnungswege derart festzusetzen, daß die Kosten der Beglaubigung einer Unterschrift durch den Legalisator jene einer gerichtlichen Legalisirung nicht übersteigen.
 (2) Sind auf einer Urkunde die Unterschriften zweier oder mehrerer gleichzeitig erscheinender Personen zu beglaubigen, so beträgt die Legalisirungsgebür für die zweite und jede weitere Unterschrift die Hälfte der gemäß Abs. 1 festzusetzenden Gebür.
 (3) Die von dem Legalisator vorgenommenen Beglaubigungen unterliegen der für gleichartige notarielle Legalisirungen zu entrichtenden Stempelgebür.
-(4) In Angelegenheiten, bei denen es sich um Werte von nicht mehr als 3 000 S handelt und die im Sinne des § 34 GBG 1955 als geringfügige Grundbuchssachen erscheinen, entfällt die Entrichtung jeder Legalisirungs- und Stempelgebür.
+(4) In Angelegenheiten, bei denen es sich um Werte von nicht mehr als 220 Euro handelt und die im Sinne des § 34 GBG 1955 als geringfügige Grundbuchssachen erscheinen, entfällt die Entrichtung jeder Legalisirungs- und Stempelgebür.
 
 ## Art. 10 § 11
-<!-- {"label":"Art. 10 § 11","id":"NOR12037613","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"Art. 10 § 11","id":"NOR40022149","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§. 11.
+**§. 11.**
 (1) Der Legalisator besorgt bei Ausübung seines Amtes Geschäfte der Justizverwaltung und untersteht der Aufsicht des Bezirksgerichtes, in dessen Sprengel er seinen Hauptwohnsitz hat (§. 3), und der Disciplinargewalt des Präsidenten des Gerichtshofes erster Instanz.
-(2) Dieser ist ermächtigt, den Legalisator wegen Ordnungwidrigkeiten in Geldstrafen bis zu 3 000 S zu Gunsten des Armenfondes des Wohnsitzes des Legalisators zu verfällen, nöthigenfalls dessen Suspension vom Dienste zu verfügen, und wenn sich ergeben sollte, dass der Legalisator die Eignung zu dem Amte nicht besitzt, sowie im Falle erwiesener Vertrauensunwürdigkeit dessen Entlassung auszusprechen.
+(2) Dieser ist ermächtigt, den Legalisator wegen Ordnungwidrigkeiten in Geldstrafen bis zu 218 Euro zu Gunsten des Armenfondes des Wohnsitzes des Legalisators zu verfällen, nöthigenfalls dessen Suspension vom Dienste zu verfügen, und wenn sich ergeben sollte, dass der Legalisator die Eignung zu dem Amte nicht besitzt, sowie im Falle erwiesener Vertrauensunwürdigkeit dessen Entlassung auszusprechen.
 (3) Gegen Verfügungen des Präsidenten des Gerichtshofes erster Instanz kann der Legalisator die Beschwerde an den Oberlandesgerichtspräsidenten ergreifen.
 (4) Die Beschwerde ist binnen 14 Tagen nach Zustellung der betreffenden Verfügung bei dem Bezirksgerichte zu überreichen.
 (5) Beschwerden gegen die Suspension vom Dienste haben keine aufschiebende Wirkung.
@@ -270,3 +270,14 @@ Dieses Gesetz mit Ausnahme des Artikels IX tritt in den einzelnen Catastralgemei
 
 **Artikel XIX.**
 Mit dem Vollzuge dieses Gesetzes sind Meine Minister der Justiz und der Finanzen beauftragt.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022150","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: Zu § 11, RGBl. Nr. 77/1897)**
+- 1. Die Bestimmungen dieses Abschnitts treten - soweit im Folgenden nichts anderes bestimmt ist - mit 1. Jänner 2002 in Kraft.
+- 2. und 3. (Anm.: betrifft andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+- 5. - 30. (Anm.: betrifft andere Rechtsvorschriften)
