@@ -1513,6 +1513,15 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 **Anwendung der Prozeßgesetze**
 §171. Soweit in der Konkursordnung nichts anderes angeordnet ist, sind auf das Verfahren die Jurisdiktionsnorm, die Zivilprozeßordnung und ihre Einführungsgesetze sinngemäß anzuwenden.
 
+## § 172
+<!-- {"label":"§ 172","id":"NOR12023424","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+**Besondere Verfahrensvorschriften**
+§172. (1) Die Gerichtsbarkeit im Verfahren vor dem Konkursgericht übt in erster Instanz ein Mitglied des Gerichtes als Einzelrichter aus.
+(2) Vereinbarungen über die Zuständigkeit der Gerichte sind unwirksam.
+(3) Gläubiger können sich auch durch einen bevorrechteten Gläubigerschutzverband vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Konkurses und im Verfahren erster Instanz kann sich der Gläubigerschutzverband, wenn er nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines seiner Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Läßt sich ein Gläubiger zur Erhebung eines Rekurses durch einen Gläubigerschutzverband vertreten, so muß das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein. Satzungsgemäß berufenen Organen der bevorrechteten Gläubigerschutzverbände sowie ihren Bevollmächtigten ist auch dann, wenn die Bevollmächtigung durch einen Gläubiger nicht ausgewiesen ist, die Einsichtnahme in die Konkursakten zu gestatten (§219 Abs.2 ZPO), ohne daß ein rechtliches Interesse glaubhaft gemacht werden muß.
+(4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband dann vertreten lassen, wenn er Beschäftigter des Gemeinschuldners (§51 Abs.1 ASGG) ist oder war und ein Rechtsstreit über die Forderung des Beschäftigten gegen den Gemeinschuldner in den Wirkungskreis der Arbeits- und Sozialgerichte fällt oder fiele. Das gilt auch für Gläubiger, die Beschäftigten gleichstehen (§51 Abs.3 ASGG), sowie für diejenigen, deren Klagen nach §52 Z1, 2 und 3 lit.a ASGG vor die Arbeits- und Sozialgerichte gehören.
+
 ## § 173
 <!-- {"label":"§ 173","id":"NOR12023425","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
@@ -1549,6 +1558,28 @@ Verständigungen.
 §176. (1) Die Rekursfrist beträgt vierzehn Tage.
 (2) In Rekursen können neue Tatsachen, soweit sie bereits zur Zeit der Beschlußfassung in erster Instanz entstanden waren, und neue Beweismittel angeführt werden.
 (3) Das Gericht kann einem Rekurs außer in den in §522 ZPO bezeichneten Fällen selbst stattgeben, wenn die Verfügung oder Entscheidung ohne Nachteil eines Beteiligten geändert werden kann.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR12023431","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+**Rechtsstreitigkeiten**
+**Zuständigkeit**
+§178. (1) Vor das Konkursgericht können gebracht werden:
+- 1. Klagen über Ansprüche auf Aussonderung und auf Absonderung;
+- 2. Klagen über Masseforderungen;
+- 3. Klagen über Ansprüche aus pflichtwidrigem Verhalten eines Masseverwalters, eines Mitgliedes des Gläubigerausschusses, eines Sachverständigen und eines Sachwalters, gleichviel, ob das Konkursverfahren noch anhängig ist oder nicht;
+- 4. Klagen über Ansprüche aus Erklärungen Dritter, mit denen diese die Haftung für Nachteile übernommen haben, die Konkursgläubigern aus dem Unterbleiben der Schließung eines Unternehmens erwachsen können.
+(2) Die Zuständigkeit nach Abs.1 besteht auch für Ansprüche, die vor die Arbeits- und Sozialgerichte gehören.
+
+## § 179
+<!-- {"label":"§ 179","id":"NOR12023432","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+**Verfahren**
+§179. Für Rechtsstreitigkeiten, die vor das Konkursgericht gehören oder gemäß §178 vor dieses gebracht werden, gelten folgende Abweichungen:
+- 1. im Verfahren erster Instanz entscheidet ohne Rücksicht auf den Wert des Streitgegenstandes ein Mitglied des Gerichtes als Einzelrichter;
+- 2. die Bestimmungen über das Verfahren vor den Bezirksgerichten sind anzuwenden, es sei denn, die Klage fiele auch ansonsten in die sachliche Zuständigkeit eines Gerichtshofs;
+- 3. fällt oder fiele die Klage in die Zuständigkeit der Arbeits- und Sozialgerichte, so sind die für die Vertretung der Parteien in Arbeitsrechtssachen geltenden Bestimmungen entsprechend anzuwenden;
+- 4. die §§171 bis 177 sind nicht anzuwenden.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12023433","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
