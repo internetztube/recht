@@ -110,7 +110,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12056056","since":"1997-12-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 14","id":"NOR12056057","since":"1998-03-01","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -296,11 +296,13 @@ erstattet, eine Erledigung urgiert oder eine Eingabe zurückgezogen wird;
 - 19. Eingaben in Angelegenheiten des Außenhandelsgesetzes und auf
 Grund einer auf Artikel 113 des Vertrages zur Gründung der Europäischen Gemeinschaft gestützten Verordnung im Bereich der handelspolitischen Maßnahmen;
 - 20. Einwendungen und Stellungnahmen zur Wahrung der rechtlichen
-Interessen zu Vorhaben der Errichtung oder Inbetriebnahme von Bauwerken und Anlagen aller Art sowie im Verfahren zur Genehmigung solcher Vorhaben.
+Interessen zu Vorhaben der Errichtung oder Inbetriebnahme von Bauwerken und Anlagen aller Art sowie im Verfahren zur Genehmigung solcher Vorhaben;
 - 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die
 Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
-Tarifpost
-7 Protokolle (Niederschriften)
+- 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils
+geltenden Fassung, eingerichtete Zulassungsstellen.
+Tarifpost 7
+Protokolle (Niederschriften)
 - 1. Protokolle, die an Stelle einer Eingabe errichtet
 werden, unterliegen der für die Eingabe, die sie
 vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protokolle, die Eingaben an die Gerichte vertreten; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist.
@@ -375,8 +377,9 @@ Privatanklägern oder mehreren Beschuldigten
 gemeinschaftlich ausgestellt werden und sich nur auf
 die Vertretung in einem bestimmten gemeinsam
 durchzuführenden Strafverfahren beziehen, sind diesen Gebühren nur im einfachen Betrag unterworfen.
-(3) Vollmachten, die im Anweisungsverkehre des Postsparkassenamtes für das Postsparkassenamt
-ausgestellt sind, sind gebührenfrei.
+(3) Gebührenfrei sind
+- 1. Vollmachten, die für die Vertretung im Verfahren bei einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle ausgestellt sind;
+- 2. Vollmachten, die im Anweisungsverkehr des Postsparkassenamtes für das Postsparkassenamt ausgestellt sind.
 Tarifpost
 14 Zeugnisse
 (1) Zeugnisse, das sind Schriften, durch die
@@ -437,10 +440,23 @@ Vidierungsvermerke, die von in- oder ausländischen Einfuhrbehörden bei der Ein
 - 19. Bestätigungen zum Nachweis, daß im Zollverfahren eine Gesamtsicherheit oder eine Befreiung von der Sicherheitsleistung bewilligt worden ist;
 - 20. An- und Abmeldevermerke, die von den Meldebehörden anläßlich
 der An- oder Abmeldung auf den Meldezetteln angebracht werden;
-- 21. Kursbesuchsbestätigungen, die von juristischen Personen im Sinne des § 4 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, ausgestellt werden.
-Tarifpost
-15 Anmeldungen nach dem Außenhandelsgesetz 1984
-(Anm.: aufgehoben durch BGBl. Nr. 172/1995)
+- 21. Kursbesuchsbestätigungen, die von juristischen Personen im Sinne des § 4 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, ausgestellt werden;
+- 22. Zeugnisse, die von gemäß § 40a KFG 1967, BGBl. Nr. 267, in der
+jeweils geltenden Fassung, eingerichteten Zulassungsstellen in Erfüllung der ihnen übertragenen Aufgaben ausgestellt werden.
+(Anm.: Tarifpost 15)
+- 15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)
+(1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl.
+Nr. 267, in der jeweils geltenden Fassung, eingerichteten
+Zulassungsstelle
+a) aus Anlaß der Zulassung zum Verkehr über die
+erfolgte Zulassung ausgestellt werden
+(Zulassungsschein), feste Gebühr ................. 1 500 S,
+b) über die erteilte Bewilligung von
+Überstellungsfahrten ausgestellt werden
+(Überstellungsfahrtschein), feste Gebühr ......... 1 050 S.
+(2) Die Gebührenschuld entsteht mit der Ausfertigung des Zulassungsscheines (Überstellungsfahrtscheines) durch die Zulassungsstelle. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Zulassungsschein (Überstellungsfahrtschein) ausgestellt wird. Die Gebühr ist bei der Zulassungsstelle einzuzahlen. § 241 Abs. 2 und Abs. 3 BAO gilt sinngemäß. Die Zulassungsstelle darf den Zulassungsschein (Überstellungsfahrtschein) nur nach erfolgter Zahlung der Gebühr aushändigen.
+(3) Der Rechtsträger der Zulassungsstelle haftet für die Gebühr. Er hat gesondert für jede von ihm eingerichtete Zulassungsstelle die Gebühr für die in einem Kalendermonat erteilten Zulassungen und bewilligten Überstellungsfahrten bis zum 15. des nächstfolgenden Monats (Fälligkeitstag) an das Finanzamt für Gebühren und Verkehrsteuern in Wien zu entrichten.
+(4) Die Gebührenpflicht gemäß TP 14 für Zulassungsscheine (Überstellungsfahrtscheine), die von Behörden des Bundes oder der Länder ausgestellt sind, bleibt unberührt.
 Tarifpost
 16 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost
