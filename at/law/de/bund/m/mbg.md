@@ -869,7 +869,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 - 2. der Art. I Z 8 des III. Hauptstückes des Militärstrafgesetzes.
 (3) Mit Ablauf des 31. Dezember 2001 tritt § 62 Abs. 4 außer Kraft.
 (3a) § 22 Abs. 9 tritt mit Ablauf des 30. September 2002 außer Kraft.
-(4) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Verordnungen und Bescheide dürfen jedoch frühestens mit dem Inkrafttreten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
+(4) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40010986","since":"2002-01-01"} -->
