@@ -123,7 +123,7 @@ language_status: "official"
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 3 Z 4, 5 Abs. 1, 6 Abs. 1 und 2 der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 3a und b, § 6 Abs. 3 sowie §§ 7, 10 und 11 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für Wissenschaft und Verkehr betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12088729","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"§ 13","id":"NOR12092180","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
 
 **Inkrafttreten**
-§ 13. Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
+§ 13. Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft. § 1, § 3 Z 4 und 5 sowie § 5 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I. Nr. 166/1999 treten mit 1. Jänner 2000 in Kraft; § 2 samt Überschrift und § 3 Z 2 und 3 treten mit Ablauf des 31. Dezember 1999 außer Kraft.
