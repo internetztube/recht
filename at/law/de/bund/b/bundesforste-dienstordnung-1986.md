@@ -427,6 +427,11 @@ III bis V,
 IX
 im § 30 Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Betrag.
 
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR12106227","since":"1992-07-01","amended_by":"BGBl. Nr. 12/1992"} -->
+
+§ 29a. Für die Zeit ab 1. Juli 1992 gebührt den Oberforstmeistern, deren Inspektionsbereiche territorial gegliederte Dienststellen umfassen, ab der Gehaltsstufe 14 eine Dienstzulage im Ausmaß von 3 314 S. Auf die Einstellung der Dienstzulage ist § 28 Abs. 13 anzuwenden.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12102100","since":"1986-06-12"} -->
 
