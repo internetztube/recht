@@ -406,6 +406,7 @@ zuzüglich
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren und Verfahren über Beweissicherungsanträge. Die Pauschalgebühr ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird.
 - 2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte.
+- 2a. Die Pauschalgebühr nach Tarifpost 1 ist auch für einen Vergleich zu entrichten, dessen Gegenstand - allein oder neben anderen Vergleichsinhalten - eine bei selbständiger Geltendmachung im streitigen Verfahren zu begehrende Leistung ist, der aber gemäß § 30 Abs. 1 AußStrG dennoch in einem Verfahren außer Streitsachen geschlossen wird; die für das Außerstreitverfahren entrichtete Pauschalgebühr ist dabei nicht einzurechnen.
 - 3. Wird die Klage oder ein in den Anmerkungen 1 oder 2 zur Tarifpost 1 angeführter Antrag vor Zustellung an den Verfahrensgegner zurückgezogen, so ermäßigen sich die Pauschalgebühren auf ein Viertel. Das gleiche gilt auch, wenn die Klage oder der Antrag - ausgenommen den Fall einer Überweisung nach § 230a ZPO - von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 - 4. Neben der Pauschalgebühr nach Tarifpost 1 sind in Verfahren erster Instanz keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch für Anträge auf Erlassung einstweiliger Verfügungen, die in einem zivilgerichtlichen Verfahren gestellt werden. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 - 5. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 1 wird dadurch nicht berührt, daß eine im Verfahren erster Instanz ergangene Entscheidung aufgehoben oder abgeändert wird.
@@ -607,6 +608,8 @@ Anmerkungen
 - 1. Der Wert des Nachlaßvermögens ergibt sich aus § 24.
 - 2. Für die Ermittlung der Pauschalgebühr ist der Wert nachträglich
 hervorgekommenen Nachlaßvermögens zum Wert des früher abgehandelten Vermögens hinzuzurechnen.
+- 2a. Ergeht in der Verlassenschaftsabhandlung auf Grund
+widersprechender Erbantrittserklärungen eine Entscheidung des Gerichtes über das Erbrecht im Sinne der §§ 161 ff AußStrG, so erhöht sich die Pauschalgebühr nach Tarifpost 8 auf 6 vT des reinen Nachlassvermögens, mindestens jedoch 84 Euro.
 - 3. Neben der Pauschalgebühr nach Tarifpost 8 sind keine weiteren
 Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
 - 4. Die Pauschalgebühr umfaßt nicht die Eintragungsgebühr nach
@@ -708,8 +711,8 @@ Handelsgesellschaften 31 Euro
 3. bei Kommanditgesellschaften 31 Euro
 4. bei offenen Erwerbsgesellschaften 31 Euro
 5. bei Kommandit-Erwerbsgesellschaften 31 Euro
-6. bei Aktiengesellschaften und
-Europäischen Gesellschaften (SE) 119 Euro
+6. bei Aktiengesellschaften und Europäischen
+Gesellschaften (SE) 119 Euro
 7. bei Gesellschaften mit beschränkter
 Haftung 31 Euro
 8. bei Erwerbs- und
@@ -761,9 +764,8 @@ Verschmelzung durch Übertragung des
 Vermögens einer Gesellschaft auf eine
 Europäische Gesellschaft (SE) mit Sitz
 im Ausland und die Erfüllung der
-Gründungsbedingungen für die
-beabsichtigte Gründung einer
-Holding-SE 119 Euro
+Gründungsbedingungen für die beabsichtigte
+Gründung einer Holding-SE 119 Euro
 16. Änderung der zu Z 14 und 15
 genannten Urkunden 39 Euro
 c) Eintragungsgebühren für Neueintragungen,
@@ -774,8 +776,9 @@ Funktionen:
 2. persönlich haftender Gesellschafter 31 Euro
 3. Geschäftsführer 23 Euro
 4. Vorstand, ständiger Vertreter,
-Hauptbevollmächtigter, Verwaltungsrat
-und geschäftsführender Direktor einer
+Hauptbevollmächtigter,
+Verwaltungsrat und
+geschäftsführender Direktor einer
 Europäischen Gesellschaft (SE) 47 Euro
 5. vertretungsbefugtes Organ 47 Euro
 6. Prokurist 19 Euro
@@ -919,97 +922,109 @@ Tarif-I Gegenstand I Maßstab für die I Höhe der
 post I I Gebührenbemes- I Gebühren
 I I sung I
 ------I----------------------------------I-----------------I---------
-12 I F. Sonstige Geschäfte des I I
-I außerstreitigen Verfahrens I I
-I I I
-I Pauschalgebühren für folgende I I
-I Verfahren: I I
-I a) 1. Verfahren über die I I 191 Euro
-I Aufteilung ehelichen I I
-I Gebrauchsvermögens und I I
-I ehelicher Ersparnisse I I
-I (§§ 81 bis 98 Ehegesetz), I I
-I 2. Verfahren über die I I 159 Euro
-I Scheidung einer Ehe nach I I
-I § 55a Ehegesetz; I I
-I 3. Verfahren zur Anerkennung I I 79 Euro
-I oder Nichtanerkennung I I
-I ausländischer I I
-I Eheentscheidungen I I
-I (§ 228b und § 228c I I
-I AußStrG) I I
-I b) 1. Feststellung von I I 159 Euro
-I Ansprüchen auf Heiratsgut I I
-I oder Ausstattung, I I
-I 2. Verfahren zur Feststellung I I 43 Euro
-I der Rechtsunwirksamkeit I I
-I eines Anerkenntnisses der I I
-I Vaterschaft nach § 164 I I
-I ABGB, I I
-I 3. Verfahren zur Erneuerung I I 159 Euro
-I oder Berichtigung der I I
-I Grenzen (§§ 850 ff. ABGB), I I
-I 4. Verfahren nach dem I I 43 Euro
-I Landpachtgesetz, I I
-I 5. Regelung der Rechte der I I 159 Euro
-I Teilhaber einer gemein- I I
-I schaftlichen Sache nach I I
-I §§ 835, 836 ABGB, I I
-I 6. Verfahren über die I I 159 Euro
-I Abgeltung der Mitwirkung I I
-I eines Ehegatten im Erwerb I I
-I des anderen (§ 98 ABGB), I I
-I 7. Anträge auf Feststellung I I 43 Euro
-I der Rechtmäßigkeit I I
-I gesonderter Wohnungsnahme I I
-I (§ 92 ABGB), I I
-I 8. Annahme an Kindes Statt I I 43 Euro
-I (§§ 179 ff. ABGB); I I
-I c) 1. (Anm: aufgehoben durch I I
-I BGBl. I Nr. 131/2001) I I
-I 2. Erklärung der I I 26 Euro
-I Ehemündigkeit (§ 1 Abs. 2 I I
-I Ehegesetz), I I
-I 3. (Anm.: aufgehoben durch I I
-I BGBl. Nr. 25/1995) I I
-I 4. Todeserklärung und I I 43 Euro
-I Beweisführung des Todes, I I
-I 5. Kraftloserklärung von I I 43 Euro
-I Urkunden, I I
-I 6. Verfahren vor dem I I 43 Euro
-I Bezirksgericht nach dem I I
-I Mietrechtsgesetz, I I
-I 7. Einspruch des Gläubigers I I 43 Euro
-I gegen die Vornahme eines I I
-I Tausches von Grundstücken I I
-I (§ 11 LiegTeilG), I I
-I 8. Einräumung eines Notweges, I I 43 Euro
-I 9. Gesuche zwecks Erlages bei I I 43 Euro
-I der Verwahrungsabteilung; I I
-I d) 1. Freiwillige gerichtliche I vom ermittelten I 1,5 vH
-I Schätzungen (§§ 267 ff. I Schätzwert I
-I AußStrG), I I
-I 2. freiwillige Feilbietungen, I vom erzielten I 1,5 vH
-I die vom Gerichte I Preis I
-I vorgenommen werden (§§ 267 I I
-I ff. AußStrG), I I
-I 3. Ermittlung der I vom ermittelten I 1,5 vH
-I Entschädigung in I Entschädigungs- I
-I Enteignungsfällen I betrag I
-I 4. Verfahren vor dem I vom Nennbetrag I 1,5 vH
-I Handelsgericht Wien gemäß I des Wertpapiers I
-I § 20 des Wertpapier- I I
-I bereinigungsgesetzes; I I
-I e) Verfahren nach dem I I
-I Privatstiftungsgesetz I I 264 Euro
-I I I
+12 F. Sonstige Geschäfte des
+außerstreitigen Verfahrens
+Pauschalgebühren für
+folgende Verfahren:
+a) 1. Verfahren über die 250 Euro
+Aufteilung ehelichen
+Gebrauchsvermögens und
+ehelicher Ersparnisse
+(§§ 81 bis 98 Ehegesetz),
+2. Verfahren über die 180 Euro
+Scheidung einer Ehe
+nach § 55a Ehegesetz,
+3. Verfahren zur 100 Euro
+Anerkennung oder
+Nichtanerkennung
+ausländischer
+Eheentscheidungen
+(§§ 97 ff AußStrG);
+b) 1. Feststellung von 200 Euro
+Ansprüchen auf
+Heiratsgut oder
+Ausstattung,
+2. Verfahren über die 60 Euro
+Abstammung oder
+Nichtabstammung
+(§§ 82 ff AußStrG),
+3. Verfahren zur 200 Euro
+Erneuerung oder
+Berichtigung der
+Grenzen (§§ 850 ff
+ABGB),
+4. Verfahren nach dem 60 Euro
+Landpachtgesetz,
+5. Regelung der Rechte 200 Euro
+der Teilhaber einer
+gemeinschaftlichen
+Sache nach §§ 835,
+836 ABGB,
+6. Verfahren über die 200 Euro
+Abgeltung der
+Mitwirkung eines
+Ehegatten im Erwerb
+des anderen (§ 98
+ABGB),
+7. Anträge auf 60 Euro
+Feststellung der
+Rechtmäßigkeit
+gesonderter
+Wohnungnahme (§ 92
+ABGB),
+8. Annahme an Kindesstatt 60 Euro
+(§§ 179 ff ABGB);
+c) 1. Erklärung der 30 Euro
+Ehemündigkeit (§ 1
+Abs. 2 EheG),
+2. Todeserklärung und 60 Euro
+Beweisführung des
+Todes,
+3. Kraftloserklärung von 60 Euro
+Urkunden,
+4. Verfahren vor dem 60 Euro
+Bezirksgericht nach
+§ 37 MRG,
+5. Einspruch des 60 Euro
+Gläubigers gegen die
+Vornahme eines
+Tausches von
+Grundstücken (§ 11
+LiegTeilG),
+6. Einräumung eines 60 Euro
+Notwegs,
+7. Gesuche zwecks Erlags 60 Euro
+bei der
+Verwahrungsabteilung;
+d) 1. freiwillige vom erzielten 1,5 vH
+gerichtliche Preis
+Feilbietungen
+(§§ 191 ff AußStrG),
+2. Ermittlung der vom ermittelten 1,5 vH
+Entschädigung in Entschädigungs-
+Enteignungs- und betrag
+enteignungsähnlichen
+Fällen,
+3. Verfahren über den vom ermittelten 1,5 vH
+Kostenersatz nach § 31 Ersatzbetrag
+Abs. 3 und 4 oder
+§ 138 Abs. 3 und 4 WRG
+1959 (§ 117 Abs. 4 bis
+6 WRG 1959),
+4. Verfahren vor dem vom Nennbetrag des 1,5 vH
+Handelsgericht Wien Wertpapiers
+gemäß § 20 des Wert-
+papierbereinigungs-
+gesetzes;
+e) Verfahren nach dem 330 Euro
+Privatstiftungsgesetz.
 Anmerkungen
   - 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht
 darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird.
   - 2. Wird eine der in lit. d angeführten Amtshandlungen nicht bis
-zum Ende durchgeführt, so ist in den Fällen der lit. d Z 1 und 2 eine Gebühr von 26 Euro und in den Fällen der lit. d Z 3 und 4 eine Gebühr von 43 Euro zu entrichten.
+zum Ende durchgeführt, so ist im Fall der lit. d Z 1 eine Gebühr von 30 Euro und in den Fällen der lit. d Z 2 bis 4 eine Gebühr von 60 Euro zu entrichten.
   - 3. In den Fällen einer Vereinbarung nach § 55a Abs. 2 EheG ist
-hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 159 Euro zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
+hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 200 Euro zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
   - 4. Mit der Pauschalgebühr nach TP 12 lit. e sind
 Eintragungsgebühren nach TP 10 nicht abgegolten.
 V. Strafverfahren auf Grund von Privatanklagen
@@ -1044,17 +1059,17 @@ post I I Gebühren
 ------I----------------------------------------------------I---------
 14 I Pauschalgebühren: I
 I 1. für das Zeugnis über das in Österreich I 43 Euro
-I geltende Recht (§ 282 AußStrG), I
+I geltende Recht (§ 186 Abs. 2 AußStrG), I
 I 2. für Zwischenbeglaubigungen von Urkunden für den I 10 Euro
 I Auslandsverkehr, I
-I 3. für Anträge um Eintragung in die I 43 Euro
+I 3. für Anträge um Eintragung in die I
 I Gerichtssachverständigen- und I
 I Gerichtsdolmetscherliste oder um I
-I Rezertifizierung (§§ 4, 6 SDG) I
-I 3a. für die Zusatzeintragung in die I 150 Euro
+I Rezertifizierung (§§ 4, 6 SDG) I 43 Euro
+I 3a. für die Zusatzeintragung in die I
 I Gerichtssachverständigen- und I
 I Gerichtsdolmetscherliste gemäß § 3a Abs. 5 I
-I SDG in jedem Kalenderjahr I
+I SDG in jedem Kalenderjahr I 150 Euro
 I 4. für Anträge um Eintragung in die Liste der I 69 Euro
 I Verteidiger in Strafsachen(§ 39 Abs. 3 StPO I
 I 1975). I
@@ -1118,7 +1133,7 @@ I (Zeugnisse), die einer Partei I angefangene I Euro
 I ausgestellt werden. I Seite I
 I I I
 Anmerkungen
-  - 1. Beglaubigungen nach § 289 AußStrG sind als Amtsbestätigungen
+  - 1. Beglaubigungen nach § 190 AußStrG sind als Amtsbestätigungen
 anzusehen.
   - 2. Grundbuchsabschriften und Auszüge aus dem Hinterlegungsmassebuch unterliegen der Gebühr nach Tarifpost 9 lit. d; Abschriften aus dem Firmenbuch sowie Abschriften aus dem Schiffsregister unterliegen der Gebühr nach Tarifpost 10 III.
   - 3. Gebührenfrei sind:
