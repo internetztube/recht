@@ -41,6 +41,12 @@ language_status: "official"
 **a) Pensionsversicherung der Arbeiter.**
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR12093475","since":"1977-01-01"} -->
+
+**Meldungen zur Durchführung eines Jahresausgleiches**
+§ 34a. Zur Durchführung des im § 58a geregelten Jahresausgleiches haben die Dienstgeber (§ 35) der dort bezeichneten Gruppen von Versicherten dem zuständigen Versicherungsträger Meldungen über die Höhe des in den Beitragszeiträumen des abgelaufenen Kalenderjahres von diesen Personen tatsächlich erzielten Arbeitsverdienstes einschließlich der fällig gewordenen Sonderzahlungen bis längstens 31. Jänner des folgenden Kalenderjahres zu erstatten. In den nach § 41 Abs. 3 vom Hauptverband zu erlassenden verbindlichen Richtlinien über Form und Inhalt der Meldungen (Anzeigen, Listen) sind auch Bestimmungen über die vorstehenden Meldungen aufzunehmen.
+
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR12093480","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
@@ -135,6 +141,13 @@ language_status: "official"
 **Aufbringung der Mittel im Falle der Einbeziehung in die Teilversicherung durch Verordnung.**
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
+## § 79
+<!-- {"label":"§ 79","id":"NOR12093537","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Sonstige Bestimmungen.**
+§ 79. (1) Auf die Beiträge zur freiwilligen Versicherung sind die Bestimmungen des § 69 über die Rückforderung von Beiträgen mit der Maßgabe entsprechend anzuwenden, daß die Rückforderung von Beiträgen ungeachtet einer allfälligen Leistungserbringung auch dann möglich ist, wenn eine Bescheinigung für die vorläufige Krankenversicherung gemäß § 10 Abs. 7 für den gleichen Zeitraum ausgestellt worden ist, für den Beiträge zur Selbstversicherung in der Krankenversicherung entrichtet wurden, desgleichen auch im Falle einer rückwirkenden Einbeziehung in die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz. Auf die Beiträge zur Selbstversicherung in der Krankenversicherung sind überdies die Bestimmungen der §§ 59, 62, 64 bis 66 und 68 entsprechend anzuwenden.
+(2) Die Träger der Krankenversicherung haben die bei ihnen von den Selbstversicherten nach § 19a eingezahlten Beiträge zur Pensionsversicherung in entsprechender Anwendung der Bestimmungen des § 63 an den zuständigen Träger der Pensionsversicherung abzuführen.
+
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12093546","since":"1956-01-01"} -->
 
@@ -171,13 +184,6 @@ language_status: "official"
 (2) Die Bestimmungen des § 111 sind auch auf andere als die im § 111 bezeichneten Personen bei Verstößen gegen die ihnen auf Grund dieses Bundesgesetzes obliegende Melde-, Anzeige- und Auskunftspflicht anzuwenden.
 (3) Für Geldstrafen, die über einen Bevollmächtigten verhängt werden, haftet der Dienstgeber zur ungeteilten Hand mit dem Bestraften.
 
-## § 118
-<!-- {"label":"§ 118","id":"NOR12093596","since":"1967-01-01"} -->
-
-§ 118. (1) An Stelle der Anstaltspflege kann neben der Krankenbehandlung und gegebenenfalls neben dem Krankengeld Hauspflege (§ 151) gewährt werden.
-(2) Zahnbehandlung und Zahnersatz sowie Hilfe bei körperlichen Gebrechen werden nach Maßgabe der Bestimmungen der §§ 153 und 154 gewährt.
-(3) Überdies können Leistungen der erweiterten Heilfürsorge (§ 155) und Leistungen zur Verhütung des Eintrittes und der Verbreitung von Krankheiten (§ 156) gewährt werden.
-
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12093598","since":"1956-01-01"} -->
 
@@ -202,6 +208,12 @@ language_status: "official"
 **Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten).**
 § 131a. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge (§ 338) nicht zur Verfügung, so hat der Versicherungsträger dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Der Versicherungsträger kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
 
+## § 132
+<!-- {"label":"§ 132","id":"NOR12093613","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Bare Leistungen an Stelle von Sachleistungen.**
+§ 132. Die Träger der Krankenversicherung können in ihren Satzungen bestimmen, daß für Versicherte, deren Arbeitsverdienst einen in der Satzung festzusetzenden Betrag überschreitet, an Stelle der Sachleistungen bare Leistungen gewährt werden. Die Höhe der baren Leistungen darf 80 v. H. der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten.
+
 ## § 142
 <!-- {"label":"§ 142","id":"NOR12093626","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
 
@@ -215,6 +227,15 @@ language_status: "official"
 **Heilmittel und Heilbehelfe.**
 § 160. (1) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 136 und 137 gewährt.
 (2) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagetücher, wasserundurchlässige Einlagen, Hautpulver und dergleichen) beigestellt werden.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12093651","since":"1977-01-01"} -->
+
+**Entbindungsbeitrag**
+§ 164. (1) Ein Entbindungsbeitrag gebührt:
+- 1. weiblichen Versicherten, die Anspruch auf Wochengeld haben, Selbstversicherten nach § 16 mit Ausnahme der im § 124 Abs. 2 bezeichneten Personen und für Angehörige im Ausmaß von 1 000 S; er kann durch die Satzung des Versicherungsträgers allgemein oder für einzelne der bezeichneten Personengruppen bis auf 2000 S erhöht werden;
+- 2. sonstigen weiblichen Versicherten einschließlich der im § 124 Abs. 2 bezeichneten Personen im Ausmaß von 2 000 S.
+(2) Bei Mehrlingsgeburten gebührt der im Abs. 1 festgesetzte Betrag für jedes geborene Kind.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12093652","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
@@ -254,6 +275,12 @@ language_status: "official"
 § 180. (1) Befand sich der Versicherte zur Zeit des Eintrittes des Versicherungsfalles noch in einer Berufs- oder Schulausbildung, so wird von dem Zeitpunkt ab, in dem die begonnene Ausbildung voraussichtlich abgeschlossen gewesen wäre, die Bemessungsgrundlage jeweils nach der Beitragsgrundlage errechnet, die für Personen gleicher Ausbildung durch Kollektivvertrag festgesetzt ist oder sonst von ihnen in der Regel erreicht wird; hiebei sind solche Erhöhungen der Beitragsgrundlage nicht zu berücksichtigen, die der Versicherte erst nach Vollendung seines 30. Lebensjahres erreicht hätte.
 (2) Die Bestimmung des Abs. 1 ist entsprechend für Versicherte anzuwenden, die zur Zeit des Eintrittes des Versicherungsfalles noch nicht 30 Jahre alt waren, sofern die Errechnung der Bemessungsgrundlage auf diese Art für den Versicherten günstiger ist.
 
+## § 182
+<!-- {"label":"§ 182","id":"NOR12093671","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Festsetzung der Bemessungsgrundlage nach billigem Ermessen.**
+§ 182. Kann die Bemessungsgrundlage nach den §§ 179 bis 181b nicht errechnet werden oder würde ihre Errechnung nach diesen Bestimmungen eine Unbilligkeit bedeuten, so ist sie nach billigem Ermessen festzustellen. Hiebei ist außer den Fähigkeiten, der Ausbildung und der Lebensstellung des Versehrten seine Erwerbstätigkeit zur Zeit des Eintrittes des Versicherungsfalles oder, soweit er nicht gegen Entgelt tätig war, eine gleichartige oder vergleichbare Erwerbstätigkeit zu berücksichtigen.
+
 ## § 185
 <!-- {"label":"§ 185","id":"NOR12093675","since":"1956-01-01"} -->
 
@@ -281,6 +308,13 @@ language_status: "official"
 **Dauer der Unfallheilbehandlung.**
 § 190. Die Unfallheilbehandlung wird so lange und so oft gewährt, als eine Besserung der Folgen des Arbeitsunfalles beziehungsweise der Berufskrankheit oder eine Steigerung der Erwerbsfähigkeit zu erwarten ist oder Heilmaßnahmen erforderlich sind, um eine Verschlimmerung zu verhüten.
 
+## § 191
+<!-- {"label":"§ 191","id":"NOR12093682","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Gewährung der Unfallheilbehandlung durch den Träger der Unfallversicherung.**
+§ 191. (1) Anspruch auf Unfallheilbehandlung besteht, wenn und soweit der Versehrte nicht auf die entsprechenden Leistungen aus einer gesetzlichen Krankenversicherung Anspruch hat bzw. für ihn kein solcher Anspruch besteht.
+(2) Der Träger der Unfallversicherung kann die Gewährung der sonst vom Träger der Krankenversicherung zu erbringenden Leistungen der im § 189 Abs. 2 bezeichneten Art jederzeit an sich ziehen. Er tritt dann hinsichtlich dieser Leistungen dem Versehrten und seinen Angehörigen gegenüber in alle Pflichten und Rechte des Trägers der Krankenversicherung ein. Der Träger der Unfallversicherung hat in diesen Fällen dem Träger der Krankenversicherung anzuzeigen, daß er von einem bestimmten Tage an die Heilbehandlung gewährt; von diesem Zeitpunkt an hat der Versehrte gegen den Träger der Krankenversicherung keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
+
 ## § 193
 <!-- {"label":"§ 193","id":"NOR12093684","since":"1956-01-01"} -->
 
@@ -293,6 +327,12 @@ language_status: "official"
 **Richtlinien für die Unfallheilbehandlung.**
 § 194. In den vom Hauptverband gemäß § 31 Abs. 3 Z. 4 zu erlassenden Richtlinien ist auch die Zusammenarbeit der Träger der Kranken- und der Unfallversicherung bei der Durchführung der Unfallheilbehandlung, insbesondere hinsichtlich eines zweckmäßigen Verfahrens zur rechtzeitigen Erfassung der Verletzten für die Heilbehandlung, deren Zuweisung zu der erforderlichen fachärztlichen Behandlung oder Krankenanstaltspflege zu regeln. Hiebei kann bestimmt werden, daß der in Betracht kommende Facharzt über die weitere Art der Behandlung zu entscheiden hat und bei welcher Art von Verletzungen die Unfallheilbehandlung in besonders bezeichneten Krankenanstalten stattfinden soll.
 
+## § 201a
+<!-- {"label":"§ 201a","id":"NOR12093694","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Zustimmung zur Einleitung von Maßnahmen der Rehabilitation des Unfallversicherungsträgers**
+§ 201a. Die Einleitung von Maßnahmen der Rehabilitation des Unfallversicherungsträgers bedarf der Zustimmung des Versehrten. Vor dessen Entscheidung ist der Versehrte vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Versehrte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
+
 ## § 202
 <!-- {"label":"§ 202","id":"NOR12093695","since":"1956-01-01"} -->
 
@@ -301,6 +341,16 @@ language_status: "official"
 (2) Wenn bei einem Arbeitsunfall ein Körperersatzstück, ein orthopädischer Behelf oder ein anderes Hilfsmittel schadhaft oder unbrauchbar wird oder verlorengeht, hat der Träger der Unfallversicherung die Kosten für die Beseitigung des eingetretenen Schadens zu übernehmen.
 (3) Schadhaft oder unbrauchbar gewordene oder verlorengegangene Hilfsmittel sind auf Kosten des Trägers der Unfallversicherung wieder herzustellen oder zu erneuern. Vor Ablauf einer festgesetzten Gebrauchsdauer besteht der Anspruch auf Ersatz oder Erneuerung nur, wenn der Versehrte glaubhaft macht, daß ihn an der Beschädigung, Unbrauchbarkeit oder dem Verlust des Hilfsmittels kein Verschulden trifft.
 (4) Hat der Versehrte die Hilfsmittel selbst beschafft oder instandsetzen lassen, so gebührt ihm, wenn die Beschaffung oder Instandsetzung erforderlich und zweckmäßig war, der Ersatz in dem Betrage, den der Träger der Unfallversicherung hätte aufwenden müssen.
+
+## § 204
+<!-- {"label":"§ 204","id":"NOR12093697","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Anfall der Versehrtenrente.**
+§ 204. (1) Besteht für eine durch einen Arbeitsunfall oder eine Berufskrankheit verursachte Arbeitsunfähigkeit ein Anspruch auf Krankengeld aus der Krankenversicherung, so fällt die Versehrtenrente mit dem Tage nach dem Wegfall des Krankengeldes, spätestens mit der 27. Woche nach dem Eintritt des Versicherungsfalles an.
+(2) Den in der Unfallversicherung gemäß § 7 Z. 2 lit. a und Z. 3 lit. b teilversicherten Personen fällt die Versehrtenrente vom Tage nach dem Wegfall der durch den Arbeitsunfall oder die Berufskrankheit verursachten Arbeitsunfähigkeit, wenn aber der Gehaltsbezug früher eingestellt wird, vom Tage nach dessen Einstellung an.
+(3) Bei den im § 192 angeführten Versicherten fällt die Versehrtenrente mit dem Beginn des dritten Monates nach dem Eintritt des Versicherungsfalles an. Die Satzung kann bestimmen, daß die Versehrtenrente bei Gefährdung des Lebensunterhaltes auch zu einem früheren Zeitpunkt nach dem Eintritt des Versicherungsfalles anfällt.
+(4) Bei den in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i Teilversicherten fällt die Versehrtenrente mit dem Zeitpunkt an, in dem der Schulbesuch voraussichtlich abgeschlossen gewesen und der Eintritt in das Erwerbsleben erfolgt wäre.
+(5) In allen übrigen Fällen fällt die Versehrtenrente mit dem Tage nach dem Eintritt des Versicherungsfalles an.
 
 ## § 205a
 <!-- {"label":"§ 205a","id":"NOR12093699","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
@@ -314,6 +364,13 @@ language_status: "official"
 
 **Ruhen der Versehrtenrente bei Anstaltspflege.**
 § 208. Wird einem Versehrten wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit Anstaltspflege aus der Krankenversicherung oder Unfallversicherung gewährt, so ruht während dieser Zeit die auf Grund dieses Versicherungsfalles gebührende Versehrtenrente einschließlich allfälliger Kinderzuschüsse. Das Ruhen tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Anstaltspflege bzw. vor Beginn einer die Anstaltspflege verursachenden Arbeitsunfähigkeit gebührte.
+
+## § 209
+<!-- {"label":"§ 209","id":"NOR12093703","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Vorläufige Versehrtenrente, Gesamtvergütung.**
+§ 209. (1) Kann die Versehrtenrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Träger der Unfallversicherung die Versehrtenrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Versehrtenrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 183 Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
+(2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann der Träger der Unfallversicherung den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 203 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12093713","since":"1956-01-01"} -->
@@ -330,6 +387,16 @@ language_status: "official"
 § 219. (1) Bedürftige Eltern (Großeltern) und unversorgte Geschwister des Versicherten, dessen Tod durch einen Arbeitsunfall oder eine Berufskrankheit verursacht wurde, haben Anspruch auf Eltern- beziehungsweise Geschwisterrente von zusammen jährlich 20 v. H. der Bemessungsgrundlage, wenn der Versicherte ihren Lebensunterhalt überwiegend bestritten hat.
 (2) Eltern (Großeltern) und Geschwistern gebührt eine Rente nur insoweit, als die Witwen(Witwer)rente und die Waisenrenten den Höchstbetrag der Hinterbliebenenrenten (§ 220) nicht erschöpfen. Der Anspruch der Eltern geht dem der Großeltern, der Anspruch der Großeltern dem der Geschwister vor.
 (3) Den Eltern (Großeltern) gebührt die Rente für die Dauer ihrer Bedürftigkeit, den unversorgten Geschwistern bis zum vollendeten 18. Lebensjahr. § 252 Abs. 2 ist entsprechend anzuwenden.
+
+## § 221
+<!-- {"label":"§ 221","id":"NOR12093718","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**VIERTER TEIL.**
+**Pensionsversicherung.**
+**ABSCHNITT I.**
+**Gemeinsame Bestimmungen.**
+**Aufgaben**
+§ 221. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der geminderten Arbeitsfähigkeit (Invalidität, Berufsunfähigkeit, Dienstunfähigkeit) und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12093721","since":"1956-01-01"} -->
@@ -401,6 +468,48 @@ language_status: "official"
 **Abfindung.**
 § 291. § 269 ist entsprechend anzuwenden.
 
+## § 300
+<!-- {"label":"§ 300","id":"NOR12093825","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**ABSCHNITT VI**
+**Rehabilitation und Maßnahmen der Gesundheitsvorsorge**
+**Aufgaben der Rehabilitation**
+§ 300. (1) Die Pensionsversicherungsträger treffen Vorsorge für die Rehabilitation von Versicherten und Beziehern einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen eine Knappschaftspension, die an einer körperlichen, geistigen oder psychischen Behinderung leiden.
+(2) Versicherte gelten als behindert im Sinne des Abs. 1, wenn sie infolge eines Leidens oder Gebrechens ohne Gewährung von Maßnahmen der Rehabilitation die besonderen Voraussetzungen für eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen eine Knappschaftspension, wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden; vorwiegend altersbedingte Leiden und Gebrechen gelten nicht als Leiden und Gebrechen im Sinne dieses Absatzes.
+(3) Die Rehabilitation umfaßt medizinische und berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, Behinderte bis zu einem solchen Grad ihrer Leistungsfähigkeit herzustellen oder wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
+(4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 155 und 307d) zählt nicht zu den Aufgaben der Rehabilitation.
+
+## § 301
+<!-- {"label":"§ 301","id":"NOR12093826","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Maßnahmen der Rehabilitation**
+§ 301. (1) Zur Erreichung des im § 300 Abs. 3 angestrebten Zieles dienen die Maßnahmen gemäß den §§ 302 bis 304. Die Pensionsversicherungsträger gewähren diese Maßnahmen nach pflichtgemäßem Ermessen unter Berücksichtigung der Neigung, Eignung und der bisherigen Tätigkeit des Behinderten, bei den im § 300 Abs. 1 bezeichneten Pensionsbeziehern auch unter Berücksichtigung des Alters, des Zustandes des Leidens oder Gebrechens sowie der Dauer des Pensionsbezuges, sofern und solange die Erreichung dieses Zieles zu erwarten ist.
+(2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen können die Pensionsversicherungsträger auch Angehörigen (§ 123) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 260), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 302 Abs. 1 Z. 1 und 4 und § 304 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
+
+## § 303
+<!-- {"label":"§ 303","id":"NOR12093828","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Berufliche Maßnahmen**
+§ 303. Für die Gewährung der beruflichen Maßnahmen der Rehabilitation gilt § 198 entsprechend mit der Maßgabe, daß Zuschüsse im Sinne des § 198 Abs. 2 Z. 2 nicht gewährt werden.
+
+## § 307
+<!-- {"label":"§ 307","id":"NOR12093832","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Anspruch auf Pension während der Rehabilitation**
+§ 307. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen der Anspruch auf Knappschaftspension. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
+
+## § 315
+<!-- {"label":"§ 315","id":"NOR12093847","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**FÜNFTER TEIL.**
+**Beziehungen der Versicherungsträger (des Hauptverbandes) zueinander und Ersatzleistungen. Haftung des Dienstgebers bei Arbeitsunfällen.**
+**ABSCHNITT I.**
+**Beziehungen der Versicherungsträger zueinander.**
+**1. UNTERABSCHNITT.**
+**Ersatzansprüche im Verhältnis zwischen Kranken- und Unfallversicherung.**
+**Ersatzanspruch des Trägers der Krankenversicherung.**
+§ 315. Der Träger der Unfallversicherung hat dem Träger der Krankenversicherung die Aufwendungen, die dieser für die Krankenbehandlung des Versehrten und die wiederkehrenden Geldleistungen aus der Krankenversicherung bei der durch einen Arbeitsunfall verursachten Krankheit oder bei einer Berufskrankheit ab dem ersten Tag der fünften Woche nach dem Arbeitsunfall beziehungsweise nach dem Beginn der Berufskrankheit gemacht hat, nach Maßgabe der Bestimmungen der §§ 317 und 318 zu ersetzen.
+
 ## § 316
 <!-- {"label":"§ 316","id":"NOR12093848","since":"1956-01-01"} -->
 
@@ -437,6 +546,13 @@ language_status: "official"
 § 319. (1) Ist die Einzelabrechnung der Ersatzansprüche zwischen Versicherungsträgern zugelassen, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger geltend zu machen.
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
 
+## § 320
+<!-- {"label":"§ 320","id":"NOR12093855","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**2. UNTERABSCHNITT.**
+**Ersatzansprüche im Verhältnis zwischen Kranken- und Pensionsversicherung.**
+(Anm.: § 320 aufgehoben durch BGBl. Nr. 704/1976)
+
 ## § 320a
 <!-- {"label":"§ 320a","id":"NOR12093856","since":"1973-01-01"} -->
 
@@ -451,6 +567,13 @@ language_status: "official"
 **3. UNTERABSCHNITT.**
 **Sonstige Ersatzansprüche der Versicherungsträger untereinander.**
 § 320b. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
+
+## § 322
+<!-- {"label":"§ 322","id":"NOR12093859","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Verpflegskosten in den Einrichtungen der Sozialversicherungsträger.**
+§ 322. (1) Die Versicherungsträger, die Krankenanstalten, Heil(Kur)anstalten, Erholungs- und Genesungsheime sowie ähnliche Einrichtungen betreiben, sollen mit anderen Versicherungsträgern, die diese Einrichtungen für ihre Versicherten in Anspruch nehmen, über die zu ersetzenden Verpflegskosten Vereinbarungen treffen.
+(2) Kommt eine Vereinbarung im Sinne des Abs. 1 nicht zustande, setzt der Hauptverband die Verpflegskosten mit verbindlicher Wirkung fest.
 
 ## § 328
 <!-- {"label":"§ 328","id":"NOR12093866","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -470,6 +593,16 @@ language_status: "official"
 **Verjährung der Ersatzansprüche.**
 § 337. (1) Der Ersatzanspruch des Versicherungsträgers gemäß § 334 verjährt in drei Jahren nach der ersten rechtskräftigen Feststellung der Entschädigungspflicht.
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
+
+## § 340
+<!-- {"label":"§ 340","id":"NOR12093878","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**ABSCHNITT II.**
+**Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Ärzten.**
+**Ärzteausschüsse.**
+§ 340. (1) Zur Beratung von grundsätzlichen Fragen, welche die Beziehungen zwischen den Trägern der Sozialversicherung und den freiberuflich tätigen Ärzten betreffen, insbesondere zur Beratung der Gesamtverträge gemäß § 341, ist ein Bundes-Ärzteausschuß einzurichten, dem in gleicher Zahl Vertreter der Österreichischen Ärztekammer und des Hauptverbandes angehören.
+(2) Zur Beratung von Fragen, die sich bei der Durchführung der abgeschlossenen Verträge im Bereich der einzelnen Länder ergeben, ist in jedem Bundesland ein Landes-Ärzteausschuß einzurichten, dem in gleicher Zahl Vertreter der Ärztekammer des betreffenden Landes und der in diesem Land tätigen Träger der Krankenversicherung angehören.
+(3) Die Aufgaben und die Tätigkeit des Bundes-Ärzteausschusses und der Landes-Ärzteausschüsse regeln Geschäftsordnungen, die zwischen der Österreichischen Ärztekammer und dem Hauptverband vereinbart werden.
 
 ## § 348
 <!-- {"label":"§ 348","id":"NOR12093889","since":"1956-01-01"} -->
@@ -756,6 +889,12 @@ language_status: "official"
 - 7. wenn der Versicherte oder der Dienstgeber die Bescheiderteilung zur Feststellung der sich für ihn aus diesem Gesetz ergebenden Rechte und Pflichten verlangt.
 (2) In den Fällen des Abs. 1 Z. 7 ist über den Antrag des Versicherten (des Dienstgebers) ohne unnötigen Aufschub, spätestens aber sechs Monate nach Einlangen des Antrages, der Bescheid zu erlassen. Wird der Partei innerhalb dieser Frist der Bescheid nicht zugestellt, so geht auf ihr schriftliches Verlangen die Zuständigkeit zur Entscheidung an den Landeshauptmann über. Ein solches Verlangen ist unmittelbar beim Landeshauptmann einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung nicht ausschließlich auf ein Verschulden des Versicherungsträgers zurückzuführen ist.
 
+## § 414
+<!-- {"label":"§ 414","id":"NOR12093964","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Örtliche Zuständigkeit des Landeshauptmannes.**
+§ 414. Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem für die Versicherung maßgebenden Beschäftigungsort, bei selbständig Erwerbstätigen nach dem Standort des Betriebes, bei dem Fehlen eines solchen nach dem im Inland gelegenen Wohnsitz (Sitz) der einschreitenden Partei, wenn auch dieser mangelt, nach dem Sitz der belangten Partei; ist belangte Partei ein Versicherungsträger, bei dem Landesstellen (Landesgeschäftsstellen) eingerichtet sind, so ist der Standort der Landesstelle (Landesgeschäftsstelle) maßgebend.
+
 ## § 415
 <!-- {"label":"§ 415","id":"NOR12093965","since":"1956-01-01"} -->
 
@@ -823,13 +962,6 @@ language_status: "official"
 (3) Arbeitstag im Sinne des Abs. 1 und 2 ist jeder Kalendertag, an dem der unständig beschäftigte Arbeiter in einem Beschäftigungsverhältnis mindestens vier Stunden tätig ist.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 13/1962)
 
-## § 463
-<!-- {"label":"§ 463","id":"NOR12094041","since":"1973-01-01"} -->
-
-**Weiterversicherung.**
-§ 463. (1) Das Recht auf Weiterversicherung in der Krankenversicherung ist innerhalb von sechs Wochen nach dem letzten Arbeitstag der unständigen Beschäftigung (§ 462) geltend zu machen.
-(2) Für die Erfüllung der Vorversicherungszeit von 26 Wochen beziehungsweise sechs Wochen sind je vier Arbeitstage (§ 462 Abs. 3) als eine Woche zu zählen.
-
 ## § 465
 <!-- {"label":"§ 465","id":"NOR12094043","since":"1974-01-01"} -->
 
@@ -871,11 +1003,42 @@ language_status: "official"
 **Begriff der fallweise beschäftigten Personen**
 § 471b. Unter fallweise beschäftigten Personen sind Personen zu verstehen, die in unregelmäßiger Folge tageweise beim selben Dienstgeber beschäftigt werden, wenn die Beschäftigung für eine kürzere Zeit als eine Woche vereinbart ist.
 
+## § 471c
+<!-- {"label":"§ 471c","id":"NOR12094052","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Pflichtversicherung**
+§ 471c. Die Pflichtversicherung tritt nur ein, wenn das dem Dienstnehmer im betreffenden Beitragszeitraum für einen Arbeitstag im Durchschnitt gebührende Entgelt den nach § 5 Abs. 2 lit. a geltenden Betrag übersteigt.
+
+## § 471d
+<!-- {"label":"§ 471d","id":"NOR12094053","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**Meldungen**
+§ 471d. Durch die Satzung des Trägers der Krankenversicherung kann aus Gründen der Verwaltungsvereinfachung bestimmt werden, daß die Frist für die An- und Abmeldung fallweise beschäftigter Personen hinsichtlich der innerhalb des Kalendermonates liegenden Beschäftigungstage spätestens mit dem Ersten des nächstfolgenden Kalendermonates beginnt.
+
 ## § 471e
 <!-- {"label":"§ 471e","id":"NOR12094054","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
 **Beitragsgrundlage**
 § 471e. Bei fallweise beschäftigten Personen darf die allgemeine Beitragsgrundlage, die innerhalb eines Kalendermonates im Durchschnitt auf jeden Beschäftigungstag dieses Beitragszeitraumes entfällt, die Höchstbeitragsgrundlage nicht überschreiten. § 46 Abs. 3 letzter Satz ist nicht anzuwenden.
+
+## § 472
+<!-- {"label":"§ 472","id":"NOR12094058","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+
+**ABSCHNITT II.**
+**Versicherung der Bediensteten der dem öffentlichen Verkehr dienenden Eisenbahnen.**
+**1. UNTERABSCHNITT.**
+**Krankenversicherung.**
+**Krankenversicherung der Beamten der Österreichischen Bundesbahnen und der ihnen gleichgestellten Personen**
+§ 472. (1) Nach den gesetzlichen Vorschriften über die Krankenversicherung öffentlich Bediensteter sind versichert:
+- 1. die Bundesbahnbeamten, auf die die Bundesbahnbesoldungsordnung 1963, BGBl. Nr. 170, Anwendung findet, sowie Personen, die von den Österreichischen Bundesbahnen eine Pensionsleistung nach der Bundesbahnpensionsordnung 1966, BGBl. Nr. 313, oder eine gleichartige Pensionsleistung erhalten;
+- 2. die Sondervertragsangestellten der Österreichischen Bundesbahnen, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben und denen aus ihrem Dienstverhältnis die Anwartschaft auf eine Pensionsleistung zusteht, sowie Personen, die aus einem solchen Dienstverhältnis eine Pensionsleistung erhalten;
+- 3. Personen, die von den Österreichischen Bundesbahnen einen außerordentlichen Versorgungsgenuß beziehen;
+- 4. die Bediensteten der Versicherungsanstalt der österreichischen Eisenbahnen, sofern sie im Erkrankungsfall Anspruch auf Fortzahlung ihrer Dienstbezüge durch mindestens zwölf Monate haben, sowie Personen, die aus einem solchen Dienstverhältnis eine Pensionsleistung erhalten.
+(2) In der Krankenversicherung nach Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die gesetzlichen Bestimmungen über die Krankenversicherung öffentlich Bediensteter mit der Maßgabe entsprechend anzuwenden, daß
+- 1. der Wohnsitz eines Ruhegenußempfängers im Ausland dem Wohnsitz im Inland gleichzusetzen ist, wenn er mit einer früheren Verwendung des Versicherten auf Anschlußstrecken oder in Grenzbahnhöfen des Auslandes in Zusammenhang steht; das gleiche gilt auch für Empfänger von Versorgungsgenüssen, Unterhaltsbeiträgen und gleichartigen Leistungen, wenn der Wohnort im Ausland mit einer früheren Verwendung jener Personen, von denen der Versorgungsgenuß, der Unterhaltsbeitrag oder die gleichartige Leistung abgeleitet wird, auf Anschlußstrecken oder Grenzbahnhöfen des Auslandes in Zusammenhang steht;
+- 2. als Angehörige auch die Großeltern und Stiefeltern des Versicherten gelten, wenn sie mit ihm in Hausgemeinschaft leben und von ihm ganz oder überwiegend erhalten werden;
+- 3. die Höhe des Behandlungsbeitrages (§ 63 Abs. 4 des Bundesgesetzes über die Kranken- und Unfallversicherung öffentlich Bediensteter) durch die Satzung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzen ist, wobei der Behandlungsbeitrag 25 v. H. des jeweiligen Vertragstarifes für die in Betracht kommende Leistung nicht übersteigen darf.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 704/1976)
 
 ## § 472b
 <!-- {"label":"§ 472b","id":"NOR12094060","since":"1971-01-01","amended_by":"BGBl. Nr. 385/1970"} -->
@@ -1438,13 +1601,24 @@ außer Betracht zu lassen.
 (8) Die nach Abs. 7 außer Betracht zu lassenden Mittel sind unmittelbar nach der Überweisung der Liquiditätsreserve nach § 444a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z. 33 zuzuführen.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161038","since":"1973-01-01"} -->
+<!-- {"label":"Art. 9","id":"NOR12161053","since":"1977-01-01"} -->
 
 **Artikel IX**
-**Ergänzende Bestimmungen über den sozialversicherungsrechtlichen Schutz der den Präsenzdienst leistenden Wehrpflichtigen**
-**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
-(1) Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht die Pflicht zur Entrichtung des Wohnbauförderungsbeitrages und des besonderen Beitrages nach § 12 des Bundesgesetzes vom 21. September 1951, BGBl. Nr. 299, über Wohnungsbeihilfen, in der jeweils geltenden Fassung.
-(2) Das Bundesgesetz vom 18. Juli 1956, BGBl. Nr. 153, über den sozialversicherungsrechtlichen Schutz der den Präsenzdienst leistenden Wehrpflichtigen, in der jeweils geltenden Fassung, wird aufgehoben.
+**Erhöhung der Höchstbeitragsgrundlage**
+**(Anm.: aus BGBl. Nr. 704/1976, zu BGBl. Nr. 189/1955)**
+Bei der Festsetzung des Meßbetrages ist
+- a) für 1977 der Betrag von S 460,95
+- b) für 1978 der Betrag, der sich aus der Vervielfachung des Meßbetrages für 1977 mit dem Faktor 1,05 ergibt,
+- c) für 1979 der Betrag, der sich aus der Vervielfachung des Meßbetrages für 1978 mit dem Faktor 1,035 ergibt,
+als letzter Meßbetrag im Sinne des § 108b Abs. 2 des Allgemeinen Sozialversicherungsgesetzes anzunehmen. Die vervielfachten Beträge sind jeweils auf Groschen zu runden.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12161054","since":"1977-01-01"} -->
+
+**Artikel X**
+**Anwendung des Abgabenänderungsgesetzes 1976**
+**(Anm.: aus BGBl. Nr. 704/1976, zu BGBl. Nr. 189/1955)**
+Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume ab 1. Jänner 1977 jeweils auch Erhöhungen dieser Einheitswerte nach dem Abgabenänderungsgesetz 1976, BGBl. Nr. 143, zu berücksichtigen.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161039","since":"1973-01-01"} -->
