@@ -584,6 +584,36 @@ für 1997: 1 478 S)
 **Grundsätze der langfristigen Finanzierung der Pensionsversicherung**
 § 79a. Die Finanzierung der Pensionsversicherung ist durch Beiträge der Versicherten und Bundesbeiträge sicherzustellen. Übersteigt die Summe der gebührenden Beiträge des Bundes gemäß § 80 Abs. 1 ein Drittel der Gesamtaufwendungen in der Pensionsversicherung nach diesem Bundesgesetz, sind Mehraufwendungen der Pensionsversicherung gleichmäßig auf Bundesbeiträge und Beiträge für Pflichtversicherte aufzuteilen.
 
+## § 80
+<!-- {"label":"§ 80","id":"NOR12093539","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Beitrag des Bundes ab 1. Jänner 1996**
+§ 80. (1) In der Pensionsversicherung leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen sowie der Verwaltungs- und Verrechnungsaufwand der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger, bei den Erträgen der Bundesbeitrag und die Ersätze für Ausgleichszulagen sowie der Beitrag gemäß § 80b außer Betracht zu lassen.
+(2) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 1 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
+
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR12093540","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 80a. (1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) 1,5 Milliarden Schilling am 20. November 1992 zu überweisen.
+(2) Abweichend von § 80 Abs. 1 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich gegenüber dem nach § 80 Abs. 1 zu ermittelnden Betrag vermindert:
+- 1. für die Pensionsversicherungsanstalt der Arbeiter um 1 050 Millionen Schilling,
+- 2. für die Versicherungsanstalt der österreichischen Eisenbahnen um 250 Millionen Schilling,
+- 3. für die Pensionsversicherungsanstalt der Angestellten um 950 Millionen Schilling,
+- 4. für die Versicherungsanstalt des österreichischen Bergbaues um 350 Millionen Schilling.
+(3) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) 500 Millionen Schilling am 20. November 1994 zu überweisen.
+(4) Abweichend von § 80 Abs. 1 leistet der Bund für die Geschäftsjahre 1994 und 1995 einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+(5) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g)
+- 1. 800 Millionen Schilling am 15. Oktober 1996,
+- 2. 400 Millionen Schilling am 15. April 1997,
+- 3. 400 Millionen Schilling am 15. Oktober 1997
+zu überweisen.
+
+## § 80b
+<!-- {"label":"§ 80b","id":"NOR12093541","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Verwaltungs- und Verrechnungsaufwand der Pensionsversicherungsträger**
+§ 80b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand eines Pensionsversicherungsträgers im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12093542","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
 

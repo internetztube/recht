@@ -140,12 +140,13 @@ ab 1. Jänner 1997 120 S.
 - 5. für Studien und Projekte, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12136515","since":"1993-04-01","amended_by":"BGBl. Nr. 185/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12139565","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Überweisung der Altlastenbeiträge**
-§ 12. (Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 185/1993)
-(2) 20 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Umwelt, Jugend und Familie zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten zu verwenden. Die zur Erfüllung dieser Aufgaben nicht eingesetzten Mittel sind für die Förderung nach § 30 ff des Umweltförderungsgesetzes, BGBl. Nr. 185/1993, zu verwenden. Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastensanierungsbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute. Eine Überweisung an den Umwelt- und Wasserwirtschaftsfonds gemäß § 12 Abs. 1 Altlastensanierungsgesetz erfolgt zum letzten Mal im Jänner 1993.
+§ 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
+(2) 15 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Umwelt, Jugend und Familie zur Erfüllung der Aufgaben gemäß §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach § 30 ff. des Umweltförderungsgesetzes, BGBl. Nr. 185/1993, in der geltenden Fassung zu verwenden.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht.
+(4) Vom Aufkommen an Altlastenbeiträgen gemäß Abs. 2, wovon in Verbindung mit § 53 Abs. 2 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995, Rücklagen gebildet wurden, können zur Abdeckung des Liquiditätsbedarfes in den Jahren 1996 und 1997 insgesamt höchstens 100 Millionen Schilling für Zwecke der Förderung nach § 30 ff. des Umweltförderungsgesetzes, BGBl. Nr. 185/1993, in der geltenden Fassung verwendet werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12136055","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
