@@ -106,6 +106,11 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 - b) die Ausübung des Notariates;
 - c) der Betrieb solcher Beschäftigungen, welche dem Ansehen des Rechtsanwaltsstandes zuwiderlaufen.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40012453","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+
+§. 21. Die Wahl und Aenderung des Kanzleisitzes ist dem Rechtsanwalt gestattet; jedoch hat er vor seiner Uebersiedlung die Anzeige hievon bei dem Ausschusse seiner Rechtsanwaltskammer, sowie bei jenem des neugewählten Kanzleisitzes zu erstatten. Diese Anzeige ist vom Ausschusse der Rechtsanwaltskammer durch die Wiener und amtliche Landeszeitung kund zu machen und hievon das Oberlandesgericht, der oberste Gerichtshof und das Staatsamt für Justiz in Kenntniß zu setzen.
+
 ## § 21b
 <!-- {"label":"§ 21b","id":"NOR40012455","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
 
@@ -130,6 +135,22 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 §. 24. (1) Der Präsident, die Präsidenten-Stellvertreter und die Mitglieder des Ausschusses werden in geheimer Wahl mittelst Stimmzettel aus der Mitte der Kammermitglieder in deren Plenarversammlung mit absoluter Stimmenmehrheit der Anwesenden gewählt.
 (2) Wird dieß weder bei dem ersten noch zweiten Wahlgange erzielt, so gelangen diejenigen, welche im zweiten Wahlgange die relativ meisten Stimmen erhielten, in die engere Wahl.
 (3) Die Zahl der in die engere Wahl zu bringenden Personen ist immer die doppelte der Anzahl der zu wählenden. Jede Stimme, die bei dieser Wahl auf eine nicht in die engere Wahl gebrachte Person fällt, ist ungültig.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40012466","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+
+§ 27.
+(1) Der Plenarversammlung sind folgende Angelegenheiten zugewiesen:
+- a) die Festsetzung ihrer Geschäftsordnung und der des Ausschusses sowie der Satzung der Versorgungseinrichtung;
+- b) die Wahl des Präsidenten, der Präsidenten-Stellvertreter und der Mitglieder des Ausschusses der Kammer sowie der dem Rechtsanwaltsstand angehörigen Prüfungskommissäre zur Rechtsanwaltsprüfung und der Rechnungsprüfer;
+- c) die Festsetzung der Ausgaben der Kammer für humanitäre Standeszwecke, soweit diese über die nach den §§ 49 und 50 vorgesehenen Leistungen aus der Versorgungseinrichtung hinausgehen, wobei auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen ist;
+- d) die Festsetzung der Jahresbeiträge der Kammermitglieder zur Bestreitung der Verwaltungsauslagen der Kammer und der Beiträge der Kammermitglieder zur Deckung der Ausgaben im Sinn des Buchstaben c;
+- e) der Voranschlag der Einnahmen und Ausgaben sowie die Prüfung und Genehmigung der Rechnungen der Kammer;
+- f) die Anträge auf Änderung der Sprengel bestehender und Bildung neuer Rechtsanwaltskammern.
+(2) Die Beiträge nach Buchstabe d sind für alle Kammermitglieder gleich hoch zu bemessen. In Rechtsanwaltskammern, in denen es wegen besonders großer Unterschiede in der wirtschaftlichen Leistungsfähigkeit der einzelnen Kammermitglieder erforderlich ist, hat die Beitragsordnung zu bestimmen, daß die Höhe der Beiträge nach Maßgabe des personellen Umfanges oder der Ertragslage der Kanzlei abgestuft wird. Die Beiträge können durch den Ausschuß in berücksichtigungswürdigen Fällen gestundet oder nachgesehen werden.
+(3) In der Plenarversammlung führen der Präsident und in seiner Verhinderung ein Präsidenten-Stellvertreter, bei deren Verhinderung das an Lebensjahren älteste anwesende Mitglied des Ausschusses den Vorsitz. Ist auch kein Mitglied des Ausschusses anwesend, führt das an Lebensjahren älteste anwesende Mitglied der Plenarversammlung den Vorsitz.
+(4) Die Plenarversammlung ist beschlußfähig, wenn mindestens ein Zehntel der Kammermitglieder anwesend ist; sie faßt ihre Beschlüsse mit einfacher Mehrheit. Zur Beschlußfassung über die Geschäftsordnungen der Rechtsanwaltskammer und des Ausschusses sowie über die Satzung der Versorgungseinrichtung ist jedoch die Anwesenheit von mindestens einem Fünftel der Kammermitglieder und eine Mehrheit von zwei Dritteln erforderlich. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht.
+(5) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie die Satzungen der Versorgungseinrichtungen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen und die Satzungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40012467","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -184,6 +205,20 @@ V. ABSCHNITT
 §39. (1) Die Vertreterversammlung setzt sich aus Delegierten der einzelnen Rechtsanwaltskammern zusammen, wobei für je angefangene 100 Kammermitglieder ein Delegierter zusteht.
 (2) Zu den Delegierten gehören jedenfalls die Präsidenten der Rechtsanwaltskammern; die übrigen Delegierten sind jeweils von deren Ausschuß aus dem Kreis der Ausschußmitglieder zu entsenden.
 (3) Die Vertretung eines Delegierten durch einen anderen derselben oder einer anderen Rechtsanwaltskammer ist zulässig.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40012479","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+
+§ 40. (1) Die Vertreterversammlung ist beschlußfähig, wenn mindestens sechs Rechtsanwaltskammern vertreten sind.
+(2) Die Vertreterversammlung faßt ihre Beschlüsse mit einfacher Mehrheit. Hierbei hat jeder Delegierte eine Stimme. Für das Zustandekommen eines Beschlusses ist überdies erforderlich, daß für ihn die Delegierten von mindestens sechs Rechtsanwaltskammern stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag; ist der Vorsitzende nicht auch Delegierter, so hat er nur bei Stimmengleichheit ein Stimmrecht.
+(3) Der Vertreterversammlung obliegen:
+- 1. die Erlassung von Richtlinien (§ 37);
+- 2. die Wahl des Präsidenten und der Präsidenten-Stellvertreter sowie der Rechnungsprüfer;
+- 3. die Erstattung von Vorschlägen zur Verbesserung von Rechtspflege und Verwaltung;
+- 4. die Beschlußfassung über Anträge des Präsidentenrats;
+- 5. die Beschlußfassung über Anträge mindestens zweier Rechtsanwaltskammern in Angelegenheiten, die nicht bereits im Präsidentenrat beraten wurden;
+- 6. die Genehmigung des jährlichen Rechnungsabschlusses und des Voranschlags sowie die jährliche Feststellung der Höhe der Kosten des Österreichischen Rechtsanwaltskammertags;
+- 7. die Erlassung der Geschäftsordnung des Österreichischen Rechtsanwaltskammertags.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40012481","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
