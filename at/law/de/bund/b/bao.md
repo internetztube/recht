@@ -128,9 +128,9 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 (3) Trifft die Verpflichtung zur Anzeige gemäß Abs.1 oder 2 mehrere Personen, so bewirkt die rechtzeitige Erstattung der Anzeige durch eine dieser Personen das Erlöschen der Haftung für alle Anzeigepflichtigen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12043787","since":"1984-10-25","amended_by":"BGBl. Nr. 409/1984"} -->
+<!-- {"label":"§ 16","id":"NOR40062311","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§16. Stehen Wirtschaftsgüter, die einem gewerblichen oder einem land- und forstwirtschaftlichen Unternehmen dienen, nicht im Eigentum des Unternehmers (Mitunternehmers), sondern im Eigentum einer an der Körperschaft wesentlich beteiligten Person, so haftet der Eigentümer der Wirtschaftsgüter mit diesen Gütern für die Abgaben, bei denen sich die Abgabepflicht auf den Betrieb des Unternehmens gründet. Eine Person gilt als wesentlich beteiligt, wenn sie zu mehr als einem Viertel am Kapital der Körperschaft beteiligt ist.
+§ 16. Stehen Wirtschaftsgüter, die einem gewerblichen oder einem land- und forstwirtschaftlichen Unternehmen dienen, nicht im Eigentum des Unternehmers, sondern im Eigentum einer an der Körperschaft wesentlich beteiligten Person, so haftet der Eigentümer der Wirtschaftsgüter mit diesen Gütern für die Abgaben, bei denen sich die Abgabepflicht auf den Betrieb des Unternehmens gründet. Eine Person gilt als wesentlich beteiligt, wenn sie zu mehr als einem Viertel am Kapital der Körperschaft beteiligt ist.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12055709","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
@@ -449,10 +449,11 @@ A. Abgabenbehörden.
 §56. Für die Erhebung der Abgaben vom Einkommen und Vermögen natürlicher Personen, die im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt (§26) haben (beschränkt Steuerpflichtige), ist das Finanzamt örtlich zuständig, in dessen Bereich sich Vermögen des Abgabepflichtigen befindet; trifft dies für mehrere Finanzämter zu, so ist das Finanzamt zuständig, in dessen Bereich sich der wertvollste Teil des Vermögens befindet. Hat der Abgabepflichtige im Inland kein Vermögen, so ist das Finanzamt örtlich zuständig, in dessen Bereich die gewerbliche oder berufliche Tätigkeit im Inland vorwiegend ausgeübt oder verwertet wird oder worden ist.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40013945","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 57","id":"NOR40062312","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§57. (1) In Angelegenheiten des Steuerabzuges vom Arbeitslohn und der Dienstgeberbeiträge gemäß den §§41 ff Familienlastenausgleichsgesetz1967 ist das Finanzamt der Betriebsstätte im Sinne des §81 EStG1988 örtlich zuständig.
+§57. (1) In Angelegenheiten des Steuerabzuges vom Arbeitslohn ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des zur Abfuhr der Lohnsteuer Verpflichteten oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, dem die einheitliche und gesonderte Feststellung der Einkünfte (§188) obliegt.
 (2) Die Zuständigkeit für die Erlassung von Freibetragsbescheiden (§63 EStG1988) und damit zusammenhängenden Mitteilungen zur Vorlage beim Arbeitgeber richtet sich nach §55 Abs.1 bis 4.
+(3) Für die Erhebung der Dienstgeberbeiträge gemäß den §§41 ff Familienlastenausgleichsgesetz1967 ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, dem die einheitliche und gesonderte Feststellung der Einkünfte (§188) obliegt.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40047395","since":"2003-12-20"} -->
@@ -511,9 +512,9 @@ A. Abgabenbehörden.
 §67. Für die Erhebung der Versicherungssteuer und der Feuerschutzsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich sich der Ort der Geschäftsleitung, des Sitzes (Wohnsitzes) oder der wirtschaftlich bedeutendsten inländischen Betriebsstätte des Versicherers oder seines zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten befindet.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12054055","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 68","id":"NOR40062313","since":"2004-12-31"} -->
 
-§68. Für die Erhebung der Verbrauchsteuern, soweit diese nicht anläßlich der Einfuhr zu erheben sind, ist, wenn nicht anderes bestimmt wird, das Hauptzollamt örtlich zuständig, in dessen Bereich der Tatbestand verwirklicht wird, an den die Abgabepflicht geknüpft ist. Kann nicht festgestellt werden, wo dieser verwirklicht wurde, so ist jenes Hauptzollamt örtlich zuständig, das zuerst vom abgabepflichtigen Tatbestand Kenntnis erlangt.
+§68. Für die Erhebung der Verbrauchsteuern, soweit diese nicht anläßlich der Einfuhr zu erheben sind, ist, wenn nicht anderes bestimmt wird, das Zollamt örtlich zuständig, in dessen Bereich der Tatbestand verwirklicht wird, an den die Abgabepflicht geknüpft ist. Kann nicht festgestellt werden, wo dieser verwirklicht wurde, so ist jenes Zollamt örtlich zuständig, das zuerst vom abgabepflichtigen Tatbestand Kenntnis erlangt.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12054056","since":"1995-01-01"} -->
@@ -556,14 +557,14 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 §75. Der Übergang der örtlichen Zuständigkeit auf eine andere Abgabenbehörde erster Instanz berührt nicht die Zuständigkeit der bisher zuständig gewesenen Abgabenbehörde erster Instanz im Berufungsverfahren betreffend von ihr erlassene Bescheide.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40031998","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 76","id":"NOR40062314","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-4. Befangenheit von Organen der Abgabenbehörden.
+**4. Befangenheit von Organen der Abgabenbehörden.**
 §76. (1) Organe der Abgabenbehörden haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
 - a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§25), ihres Mündels oder Pflegebefohlenen handelt;
 - b) wenn sie als Vertreter einer Partei (§78) noch bestellt sind oder bestellt waren;
 - c) wenn sonstige wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen;
-- d) im Rechtsmittelverfahren vor der Abgabenbehörde zweiter Instanz überdies, wenn sie an der Erlassung des angefochtenen Bescheides oder der Berufungsvorentscheidung (§276 Abs.1 und 5) mitgewirkt oder eine Weisung im betreffenden Verfahren erteilt haben oder wenn eine der im lit.a genannten Personen dem Rechtsmittelverfahren beigetreten ist.
+- d) im Rechtsmittelverfahren vor der Abgabenbehörde zweiter Instanz überdies, wenn sie an der Erlassung des angefochtenen Bescheides oder der Berufungsvorentscheidung (§276 Abs.1 und 5) mitgewirkt oder eine Weisung im betreffenden Verfahren erteilt haben oder wenn eine der in lit.a genannten Personen dem Rechtsmittelverfahren beigetreten ist.
 (2) Bei Gefahr im Verzug hat, wenn die Vertretung durch ein anderes Organ nicht sogleich bewirkt werden kann, auch das befangene Organ die unaufschiebbaren Amtshandlungen selbst vorzunehmen.
 
 ## § 77
@@ -589,11 +590,12 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 § 79. Für die Rechts- und Handlungsfähigkeit gelten die Bestimmungen des bürgerlichen Rechtes. § 2 Zivilprozeßordnung ist sinngemäß anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12043853","since":"1962-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40062320","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **2. Vertreter.**
-§80. (1) Die zur Vertretung juristischer Personen berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haben alle Pflichten zu erfüllen, die den von ihnen Vertretenen obliegen, und sind befugt, die diesen zustehenden Rechte wahrzunehmen. Sie haben insbesondere dafür zu sorgen, daß die Abgaben aus den Mitteln, die sie verwalten, entrichtet werden.
-(2) Steht eine Vermögensverwaltung anderen Personen als den Eigentümern des Vermögens oder deren gesetzlichen Vertretern zu, so haben die Vermögensverwalter, soweit ihre Verwaltung reicht, die im Abs.1 bezeichneten Pflichten und Befugnisse.
+§ 80. (1) Die zur Vertretung juristischer Personen berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haben alle Pflichten zu erfüllen, die den von ihnen Vertretenen obliegen, und sind befugt, die diesen zustehenden Rechte wahrzunehmen. Sie haben insbesondere dafür zu sorgen, daß die Abgaben aus den Mitteln, die sie verwalten, entrichtet werden.
+(2) Steht eine Vermögensverwaltung anderen Personen als den Eigentümern des Vermögens oder deren gesetzlichen Vertretern zu, so haben die Vermögensverwalter, soweit ihre Verwaltung reicht, die im Abs. 1 bezeichneten Pflichten und Befugnisse.
+(3) Vertreter (Abs. 1) der aufgelösten Gesellschaft mit beschränkter Haftung nach Beendigung der Liquidation ist, wer nach § 93 Abs. 3 GmbHG zur Aufbewahrung der Bücher und Schriften der aufgelösten Gesellschaft verpflichtet ist oder zuletzt verpflichtet war.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12043854","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -748,13 +750,13 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Leiter der auf der Ausfertigung bezeichneten Abgabenbehörde genehmigt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40034349","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 97","id":"NOR40062321","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§97. (1) Erledigungen werden dadurch wirksam, daß sie demjenigen bekanntgegeben werden, für den sie ihrem Inhalt nach bestimmt sind. Die Bekanntgabe erfolgt
+§ 97. (1) Erledigungen werden dadurch wirksam, daß sie demjenigen bekanntgegeben werden, für den sie ihrem Inhalt nach bestimmt sind. Die Bekanntgabe erfolgt
 - a) bei schriftlichen Erledigungen, wenn nicht in besonderen Vorschriften die öffentliche Bekanntmachung oder die Auflegung von Listen vorgesehen ist, durch Zustellung;
 - b) bei mündlichen Erledigungen durch deren Verkündung.
-(2) Ist in einem Fall, in dem §191 Abs.4 oder §194 Abs.5 Anwendung findet, die Rechtsnachfolge (Nachfolge im Besitz) nach Zustellung des Bescheides an den Rechtsvorgänger (Vorgänger) eingetreten, gilt mit der Zustellung an den Rechtsvorgänger (Vorgänger) auch die Bekanntgabe des Bescheides an den Rechtsnachfolger (Nachfolger) als vollzogen.
-(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Die Mitteilung des Inhalts von Erledigungen in der durch Verordnung vorgesehenen Weise ist überdies nur zulässig, wenn ihr der Empfänger ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinne des Datenschutzgesetzes. §96 letzter Satz gilt sinngemäß.
+(2) Ist in einem Fall, in dem § 191 Abs. 4 oder § 194 Abs. 5 Anwendung findet, die Rechtsnachfolge (Nachfolge im Besitz) nach Zustellung des Bescheides an den Rechtsvorgänger (Vorgänger) eingetreten, gilt mit der Zustellung an den Rechtsvorgänger (Vorgänger) auch die Bekanntgabe des Bescheides an den Rechtsnachfolger (Nachfolger) als vollzogen.
+(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Die Mitteilung des Inhalts von Erledigungen in der durch Verordnung vorgesehenen Weise ist überdies nur zulässig, wenn ihr der Empfänger ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinn des Datenschutzgesetzes 2000. § 96 letzter Satz gilt sinngemäß.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12043871","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -1266,10 +1268,10 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 (3) Der Bestellung zum Sachverständigen hat Folge zu leisten, wer zur Erstattung von Gutachten der erforderlichen Art öffentlich bestellt ist oder wer die Wissenschaft, die Kunst oder die Tätigkeit, deren Kenntnis die Voraussetzung der Begutachtung ist, öffentlich als Erwerb ausübt oder zu deren Ausübung öffentlich angestellt oder ermächtigt ist.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12043952","since":"1962-01-01"} -->
+<!-- {"label":"§ 178","id":"NOR40062322","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§178. (1) Aus den Gründen, welche einen Zeugen zur Verweigerung der Aussage berechtigen (§171), kann die Enthebung von der Bestellung als Sachverständiger begehrt werden.
-(2) Öffentliche Bedienstete sind überdies auch dann als Sachverständige zu entheben oder nicht beizuziehen, wenn ihnen die Tätigkeit als Sachverständige von ihren Vorgesetzten aus dienstlichen Gründen untersagt wird oder wenn sie durch besondere Anordnungen der Pflicht, sich als Sachverständige verwenden zu lassen, enthoben sind.
+§ 178. (1) Aus den Gründen, welche einen Zeugen zur Verweigerung der Aussage berechtigen (§ 171), kann die Enthebung von der Bestellung als Sachverständiger begehrt werden.
+(2) Öffentlich Bedienstete sind überdies auch dann als Sachverständige zu entheben oder nicht beizuziehen, wenn ihnen die Tätigkeit als Sachverständige von ihren Vorgesetzten aus dienstlichen Gründen untersagt wird oder wenn sie durch besondere Anordnungen der Pflicht, sich als Sachverständige verwenden zu lassen, enthoben sind.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12043953","since":"1962-01-01"} -->
@@ -1475,16 +1477,17 @@ C. Steuermeßbeträge.
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§ 202), gilt Abs. 1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40030675","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
+<!-- {"label":"§ 205","id":"NOR40062323","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs.3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1.Oktober des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
+§ 205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs. 3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1. Oktober des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
 - a) Aufhebungen von Abgabenbescheiden,
 - b) Bescheiden, die aussprechen, dass eine Veranlagung unterbleibt,
-- c) auf Grund völkerrechtlicher Verträge oder gemäß §240 Abs.3 erlassenen Rückzahlungsbescheiden.
-(2) Die Anspruchszinsen betragen pro Jahr 2% über dem Basiszinssatz. Anspruchszinsen, die den Betrag von 50Euro nicht erreichen, sind nicht festzusetzen. Anspruchszinsen sind für einen Zeitraum von höchstens 42 Monaten festzusetzen.
-(3) Der Abgabepflichtige kann, auch wiederholt, auf Einkommensteuer oder Körperschaftsteuer Anzahlungen dem Finanzamt bekannt geben. Anzahlungen sowie Mehrbeträge zu bisher bekannt gegebenen Anzahlungen gelten für die Verrechnung nach §214 am Tag der jeweiligen Bekanntgabe als fällig. Wird eine Anzahlung in gegenüber der bisher bekannt gegebenen Anzahlung verminderter Höhe bekannt gegeben, so wirkt die hieraus entstehende, auf die bisherige Anzahlung zu verrechnende Gutschrift auf den Tag der Bekanntgabe der verminderten Anzahlung zurück. Entrichtete Anzahlungen sind auf die Einkommensteuer- bzw. Körperschaftsteuerschuld höchstens im Ausmaß der Nachforderung zu verrechnen. Soweit keine solche Verrechnung zu erfolgen hat, sind die Anzahlungen gutzuschreiben; die Gutschrift wird mit Bekanntgabe des im Abs.1 genannten Bescheides wirksam. Mit Ablauf des Zeitraumes des Abs.2 dritter Satz sind noch nicht verrechnete und nicht bereits gutgeschriebene Anzahlungen gutzuschreiben.
-(4) Die Bemessungsgrundlage für Anspruchszinsen zu Lasten des Abgabepflichtigen (Nachforderungszinsen) wird durch Anzahlungen in ihrer jeweils maßgeblichen Höhe vermindert. Anzahlungen (Abs.3) mindern die Bemessungsgrundlage für die Anspruchszinsen nur insoweit, als sie entrichtet sind.
-(5) Differenzbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen (Gutschriftszinsen), als die nach Abs.1 gegenüberzustellenden Beträge entrichtet sind.
+- c) auf Grund völkerrechtlicher Verträge oder gemäß § 240 Abs. 3 erlassenen Rückzahlungsbescheiden.
+(2) Die Anspruchszinsen betragen pro Jahr 2% über dem Basiszinssatz. Anspruchszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Anspruchszinsen sind für einen Zeitraum von höchstens 48 Monaten festzusetzen.
+(3) Der Abgabepflichtige kann, auch wiederholt, auf Einkommensteuer oder Körperschaftsteuer Anzahlungen dem Finanzamt bekannt geben. Anzahlungen sowie Mehrbeträge zu bisher bekannt gegebenen Anzahlungen gelten für die Verrechnung nach § 214 am Tag der jeweiligen Bekanntgabe als fällig. Wird eine Anzahlung in gegenüber der bisher bekannt gegebenen Anzahlung verminderter Höhe bekannt gegeben, so wirkt die hieraus entstehende, auf die bisherige Anzahlung zu verrechnende Gutschrift auf den Tag der Bekanntgabe der verminderten Anzahlung zurück. Entrichtete Anzahlungen sind auf die Einkommensteuer- bzw. Körperschaftsteuerschuld höchstens im Ausmaß der Nachforderung zu verrechnen. Soweit keine solche Verrechnung zu erfolgen hat, sind die Anzahlungen gutzuschreiben; die Gutschrift wird mit Bekanntgabe des im Abs. 1 genannten Bescheides wirksam. Mit Ablauf des Zeitraumes des Abs. 2 dritter Satz sind noch nicht verrechnete und nicht bereits gutgeschriebene Anzahlungen gutzuschreiben.
+(4) Die Bemessungsgrundlage für Anspruchszinsen zu Lasten des Abgabepflichtigen (Nachforderungszinsen) wird durch Anzahlungen in ihrer jeweils maßgeblichen Höhe vermindert. Anzahlungen (Abs. 3) mindern die Bemessungsgrundlage für die Anspruchszinsen nur insoweit, als sie entrichtet sind.
+(5) Differenzbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen (Gutschriftszinsen), als die nach Abs. 1 gegenüberzustellenden Beträge entrichtet sind.
+(6) Auf Antrag des Abgabepflichtigen sind Anspruchszinsen insoweit herabzusetzen bzw. nicht festzusetzen, als der Differenzbetrag (Abs. 1) Folge eines rückwirkenden Ereignisses (§ 295a) ist und die Zinsen die Zeit vor Eintritt des Ereignisses betreffen.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40047419","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -1515,17 +1518,17 @@ C. Steuermeßbeträge.
 (2) Bei der Erbschafts- und Schenkungssteuer unterliegenden Erwerben von Todes wegen oder Zweckzuwendungen von Todes wegen beginnt die Verjährung frühestens mit Ablauf des Jahres, in dem die Abgabenbehörde vom Erwerb oder von der Zweckzuwendung Kenntnis erlangt.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR12043705","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 209","id":"NOR40062324","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§209. (1) Die Verjährung wird durch jede zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§77) von der Abgabenbehörde unternommene, nach außen erkennbare Amtshandlung unterbrochen. Mit Ablauf des Jahres, in welchem die Unterbrechung eingetreten ist, beginnt die Verjährungsfrist neu zu laufen.
+§209. (1) Werden innerhalb der Verjährungsfrist (§207) nach außen erkennbare Amtshandlungen zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§77) von der Abgabenbehörde unternommen, so verlängert sich die Verjährungsfrist um ein Jahr. Die Verjährungsfrist verlängert sich jeweils um ein weiteres Jahr, wenn solche Amtshandlungen in einem Jahr unternommen werden, bis zu dessen Ablauf die Verjährungsfrist verlängert ist.
 (2) Die Verjährung ist gehemmt, solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist.
 (3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens fünfzehn Jahre nach dem Zeitpunkt der Anzeige.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR12054067","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 209a","id":"NOR40062326","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 §209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
-(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des §304 eingebracht wurde.
+(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß §299 Abs.1 vor Ablauf der Jahresfrist des §302 Abs.1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des §304 eingebracht wurde.
 
 ## § 210
 <!-- {"label":"§ 210","id":"NOR40013957","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1560,44 +1563,44 @@ C. Steuermeßbeträge.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40043935","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 212","id":"NOR40062328","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§ 229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§ 213), erstrecken.
 (2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 750 Euro übersteigen, sind,
 - a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden dürfen (§ 230 Abs. 3) oder
 - b) soweit infolge einer gemäß Abs. 1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt,
-Stundungszinsen in Höhe von vier Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Stundungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§ 229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
+Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten; Stundungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§ 229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
 (3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§ 294), so steht dem Abgabepflichtigen für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von einem Monat ab Bekanntgabe des Widerrufsbescheides zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des das Ansuchen erledigenden Bescheides zu. Dies gilt - abgesehen von Fällen des Abs. 4 - nicht für innerhalb der Nachfristen des ersten oder zweiten Satzes eingebrachte Ansuchen um Zahlungserleichterungen.
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf solche Berufungen betreffende Vorlageanträge (§ 276 Abs. 2) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR40043936","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 212a","id":"NOR40062329","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
+§ 212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
 - a) insoweit die Berufung nach Lage des Falles wenig erfolgversprechend erscheint, oder
 - b) insoweit mit der Berufung ein Bescheid in Punkten angefochten wird, in denen er nicht von einem Anbringen des Abgabepflichtigen abweicht, oder
 - c) wenn das Verhalten des Abgabepflichtigen auf eine Gefährdung der Einbringlichkeit der Abgabe gerichtet ist.
-(3) Anträge auf Aussetzung der Einhebung können bis zur Entscheidung über die Berufung (Abs.1) gestellt werden. Sie sind zurückzuweisen, wenn sie nicht die Darstellung der Ermittlung des gemäß Abs.1 für die Aussetzung in Betracht kommenden Abgabenbetrages enthalten. Weicht der vom Abgabepflichtigen ermittelte Abgabenbetrag von dem sich aus Abs.1 ergebenden nicht wesentlich ab, so steht dies der Bewilligung der Aussetzung im beantragten Ausmaß nicht entgegen.
-(4) Die für Anträge auf Aussetzung der Einhebung geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Anträge und auf solche Berufungen betreffende Vorlageanträge (§276 Abs.2) sinngemäß anzuwenden.
-(5) Die Wirkung einer Aussetzung der Einhebung besteht in einem Zahlungsaufschub. Dieser endet mit Ablauf der Aussetzung oder ihrem Widerruf (§294). Der Ablauf der Aussetzung ist anläßlich einer über die Berufung (Abs.1) ergehenden
+(3) Anträge auf Aussetzung der Einhebung können bis zur Entscheidung über die Berufung (Abs. 1) gestellt werden. Sie sind zurückzuweisen, wenn sie nicht die Darstellung der Ermittlung des gemäß Abs. 1 für die Aussetzung in Betracht kommenden Abgabenbetrages enthalten. Weicht der vom Abgabepflichtigen ermittelte Abgabenbetrag von dem sich aus Abs. 1 ergebenden nicht wesentlich ab, so steht dies der Bewilligung der Aussetzung im beantragten Ausmaß nicht entgegen.
+(4) Die für Anträge auf Aussetzung der Einhebung geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Anträge und auf solche Berufungen betreffende Vorlageanträge (§ 276 Abs. 2) sinngemäß anzuwenden.
+(5) Die Wirkung einer Aussetzung der Einhebung besteht in einem Zahlungsaufschub. Dieser endet mit Ablauf der Aussetzung oder ihrem Widerruf (§ 294). Der Ablauf der Aussetzung ist anläßlich einer über die Berufung (Abs. 1) ergehenden
 - a) Berufungsvorentscheidung oder
 - b) Berufungsentscheidung oder
-- c) anderen das Berufungsverfahren abschließenden Erledigung zu verfügen. Die Verfügung des Ablaufes anläßlich des Ergehens einer Berufungsvorentscheidung schließt eine neuerliche Antragstellung im Fall der Einbringung eines Vorlageantrages (§276 Abs.2) nicht aus.
+- c) anderen das Berufungsverfahren abschließenden Erledigung zu verfügen. Die Verfügung des Ablaufes anläßlich des Ergehens einer Berufungsvorentscheidung schließt eine neuerliche Antragstellung im Fall der Einbringung eines Vorlageantrages (§ 276 Abs. 2) nicht aus.
 Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichterungen als auch eine Aussetzung der Einhebung bewilligt, so tritt bis zum Ablauf der Aussetzung oder ihrem Widerruf der Zahlungsaufschub auf Grund der Aussetzung ein.
-(6) Wurde eine Abgabenschuldigkeit durch die Verwendung von sonstigen Gutschriften (§213 Abs.1) oder Guthaben (§215 Abs.4) gänzlich oder teilweise getilgt, so sind, falls dies beantragt wurde, die getilgten Beträge in die Bewilligung der Aussetzung der Einhebung einzubeziehen, wenn die Tilgung
+(6) Wurde eine Abgabenschuldigkeit durch die Verwendung von sonstigen Gutschriften (§ 213 Abs. 1) oder Guthaben (§ 215 Abs. 4) gänzlich oder teilweise getilgt, so sind, falls dies beantragt wurde, die getilgten Beträge in die Bewilligung der Aussetzung der Einhebung einzubeziehen, wenn die Tilgung
 - a) vor Fälligkeit der Abgabenschuldigkeit oder
-- b) vor Ablauf einer sonst für ihre Entrichtung gemäß §210 Abs.2 zustehenden Frist oder
+- b) vor Ablauf einer sonst für ihre Entrichtung gemäß § 210 Abs. 2 zustehenden Frist oder
 - c) bei später als einen Monat vor ihrer Fälligkeit festgesetzten Abgaben vor Ablauf eines Monats ab Bekanntgabe des maßgeblichen Bescheides oder
 - d) nach Einbringen des Antrages auf Aussetzung oder
-- e) innerhalb eines Monats vor Ablauf der Frist des Abs.7
+- e) innerhalb eines Monats vor Ablauf der Frist des Abs. 7
 erfolgte.
-(7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs.5) oder eines die Aussetzung betreffenden Bescheides gemäß §294 zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebrachten Antrag auf Aussetzung der Einhebung nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des den Antrag erledigenden Bescheides zu.
-(8) Zur Entrichtung oder Tilgung von Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, dürfen Zahlungen, sonstige Gutschriften (§213 Abs.1) sowie Guthaben (§215 Abs.4) nur auf Verlangen des Abgabepflichtigen verwendet werden. Hiebei ist §214 Abs.4 sinngemäß anzuwenden, wenn bei Bekanntgabe des Verwendungszweckes auf den Umstand der Aussetzung der Einhebung der zu entrichtenden oder zu tilgenden Abgabenschuldigkeit ausdrücklich hingewiesen wurde.
+(7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs. 5) oder eines die Aussetzung betreffenden Bescheides gemäß § 294 zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Antrag auf Aussetzung der Einhebung nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des den Antrag erledigenden Bescheides zu.
+(8) Zur Entrichtung oder Tilgung von Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, dürfen Zahlungen, sonstige Gutschriften (§ 213 Abs. 1) sowie Guthaben (§ 215 Abs. 4) nur auf Verlangen des Abgabepflichtigen verwendet werden. Hiebei ist § 214 Abs. 4 sinngemäß anzuwenden, wenn bei Bekanntgabe des Verwendungszweckes auf den Umstand der Aussetzung der Einhebung der zu entrichtenden oder zu tilgenden Abgabenschuldigkeit ausdrücklich hingewiesen wurde.
 (9) Für Abgabenschuldigkeiten sind
-- a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§230 Abs.6) oder
+- a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§ 230 Abs. 6) oder
 - b) soweit infolge einer Aussetzung der Einhebung ein Zahlungsaufschub eintritt,
-Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Aussetzungszinsen, die den Betrag von 50Euro nicht erreichen, sind nicht festzusetzen. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
+Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Aussetzungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs. 5) oder des Widerrufes der Aussetzung nicht festzusetzen.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12056850","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
@@ -1638,9 +1641,9 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des §214 Abs.4 i
 (4) Soweit Guthaben nicht gemäß Abs.1 bis 3 zu verwenden sind, sind sie nach Maßgabe der Bestimmungen des §239 zurückzuzahlen oder unter sinngemäßer Anwendung dieser Bestimmungen über Antrag des zur Verfügung über das Guthaben Berechtigten zugunsten eines anderen Abgabepflichtigen umzubuchen oder zu überrechnen.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR12043991","since":"1962-01-01"} -->
+<!-- {"label":"§ 216","id":"NOR40062330","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§216. Bestehen zwischen einem Abgabepflichtigen und der Abgabenbehörde Meinungsverschiedenheiten, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, so hat die Abgabenbehörde darüber auf Antrag zu entscheiden (Abrechnungsbescheid).
+§ 216. Mit Bescheid (Abrechnungsbescheid) ist über die Richtigkeit der Verbuchung der Gebarung (§ 213) sowie darüber, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, auf Antrag des Abgabepflichtigen (§ 77) abzusprechen. Ein solcher Antrag ist nur innerhalb von fünf Jahren nach Ablauf des Jahres, in dem die betreffende Verbuchung erfolgt ist oder erfolgen hätte müssen, zulässig.
 
 ## § 217
 <!-- {"label":"§ 217","id":"NOR40043939","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -2065,9 +2068,9 @@ A. Ordentliche Rechtsmittel.
 (3) Der Referent (§270 Abs.3) kann die Parteien zur Erörterung der Sach- und Rechtslage sowie zur Beilegung des Rechtsstreits laden.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR12044055","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+<!-- {"label":"§ 280","id":"NOR40062331","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§280. Auf neue Tatsachen, Beweise und Anträge, die der Abgabenbehörde zweiter Instanz im Laufe des Berufungsverfahrens zur Kenntnis gelangen, ist Bedacht zu nehmen, auch wenn dadurch das Berufungsbegehren geändert oder ergänzt wird.
+§ 280. Auf neue Tatsachen, Beweise und Anträge, die der Abgabenbehörde im Laufe des Berufungsverfahrens zur Kenntnis gelangen, ist Bedacht zu nehmen, auch wenn dadurch das Berufungsbegehren geändert oder ergänzt wird.
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR40032029","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -2440,7 +2443,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40051974","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
+<!-- {"label":"§ 323","id":"NOR40062332","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2459,7 +2462,13 @@ S. 489;
 (13) Die Maßnahmen, die für eine unverzügliche Aufnahme der Tätigkeit des unabhängigen Finanzsenates erforderlich sind, dürfen bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 97/2002 folgenden Tag getroffen werden. Entsendungen nach den §§ 263 ff in der Fassung vor dem Bundesgesetz BGBl. I Nr. 97/2002, gelten als für den unabhängigen Finanzsenat bis 1. Jänner 2005 erfolgt; dies gilt nicht für von den Berufsvertretungen der Notare, Rechtsanwälte und Wirtschaftstreuhänder entsendete Mitglieder sowie für entsendete Notare, Rechtsanwälte und Wirtschaftstreuhänder.
 (14) (Verfassungsbestimmung) § 271 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 tritt mit 1. Jänner 2003 in Kraft.
 (15) Die §§ 59, 61, 148, 149, 150, 151 und 240 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. März 2004 in Kraft. Von sich aus der Neufassung der §§ 59 und 61 ergebenden Übergängen der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen. Solange eine solche Verständigung nicht erfolgt ist, können Anbringen auch noch bei der vor dem In-Kraft-Treten der Neufassungen zuständig gewesenen Abgabenbehörde eingebracht werden. Delegierungsbescheide (§ 71), die den §§ 59 oder 61 in der Fassung der Neufassung entgegenstehen, verlieren insoweit mit 1. März 2004 ihre Wirkung.
-(16) Die §§ 207, 209, 209a und 304 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 treten mit 1. Jänner 2005 in Kraft. § 209 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 tritt für Nachforderungen auf Grund einer Außenprüfung (§ 147 Abs. 1), wenn der Beginn der Amtshandlung vor dem 1. Jänner 2005 gelegen ist, erst mit 1. Jänner 2006 in Kraft.
+(16) Die §§ 207, 209, 209a und 304 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 treten mit 1. Jänner 2005 in Kraft. § 209 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 tritt für Nachforderungen bzw. Gutschriften als Folge einer Außenprüfung (§ 147 Abs. 1), wenn der Beginn der Amtshandlung vor dem 1. Jänner 2005 gelegen ist, erst mit 1. Jänner 2006 in Kraft.
+(17) § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist ab 1. Februar 2005 anzuwenden. Von sich aus der Neufassung des § 57 ergebenden Übergängen der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen. Solange eine solche Verständigung nicht erfolgt ist, können Anbringen auch noch bei der vor dem In-Kraft-Treten der Neufassungen zuständig gewesenen Abgabenbehörde eingebracht werden. Delegierungsbescheide (§ 71), die dem § 57 in der Fassung der Neufassung entgegenstehen, verlieren insoweit mit 1. Februar 2005 ihre Wirkung.
+§ 80 in der Fassung des Bundesgesetzes, BGBl. I Nr. 180/2004 ist erstmals anzuwenden, wenn die Liquidation nach dem 31. Jänner 2005 beendigt wird.
+§ 205 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist erstmals für Einkommensteuer und Körperschaftsteuer, für die der Abgabenanspruch nach dem 31. Dezember 2004 entsteht, anzuwenden.
+Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 sind erstmals für Zeiträume nach dem 31. Jänner 2005 anzuwenden.
+(18) § 209 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist ab 1. Jänner 2005 anzuwenden. Für Nachforderungen bzw. Gutschriften als Folge einer Außenprüfung (§ 147 Abs. 1) ist die Neufassung des § 209 Abs. 1 jedoch erst ab 1. Jänner 2006 anzuwenden, wenn der Beginn der Amtshandlung vor dem 1. Jänner 2005 gelegen ist. § 209 Abs. 1 zweiter Satz in der Fassung BGBl. I Nr. 180/2004 gilt sinngemäß für im Jahr 2004 unternommene Amtshandlungen im Sinn des § 209 Abs. 1 in der Fassung vor BGBl. I Nr. 57/2004.
+§ 209a Abs. 1 und 2 gilt für den Fall der Verkürzung von Verjährungsfristen durch die Neufassungen des § 207 Abs. 2 zweiter Satz durch BGBl. I Nr. 57/2004, des § 209 Abs. 1 durch BGBl. I Nr. 180/2004, des § 209 Abs. 3 durch BGBl. I Nr. 57/2004 sowie des § 304 durch BGBl I Nr. 57/2004 sinngemäß. Wegen der Verkürzung der Verjährungsfristen des § 209 Abs. 3 durch BGBl. I Nr. 57/2004 dürfen Bescheide nicht gemäß § 299 Abs. 1 aufgehoben werden.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
