@@ -211,12 +211,12 @@ Rechte und Pflichten der Rechtsanwälte.
 §. 21. Die Wahl und Aenderung des Kanzleisitzes ist dem Rechtsanwalt gestattet; jedoch hat er vor seiner Uebersiedlung die Anzeige hievon bei dem Ausschusse seiner Rechtsanwaltskammer, sowie bei jenem des neugewählten Kanzleisitzes zu erstatten. Diese Anzeige ist vom Ausschusse der Rechtsanwaltskammer durch die Wiener und amtliche Landeszeitung kund zu machen und hievon das Oberlandesgericht, der oberste Gerichtshof und das Staatsamt für Justiz in Kenntniß zu setzen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40012454","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 21a","id":"NOR40022103","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 21a. (1) Jeder Rechtsanwalt ist verpflichtet, vor Eintragung in die Liste der Rechtsanwälte dem Ausschuß der Rechtsanwaltskammer nachzuweisen, daß zur Deckung der aus seiner Berufstätigkeit gegen ihn entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer besteht. Er hat die Versicherung während der Dauer seiner Berufstätigkeit aufrechtzuerhalten und dies der Rechtsanwaltskammer auf Verlangen nachzuweisen.
 (2) Kommt der Rechtsanwalt seiner Verpflichtung zur Aufrechterhaltung der Haftpflichtversicherung trotz Aufforderung durch den Ausschuß der Rechtsanwaltskammer nicht nach, so hat ihm der Ausschuß bis zur Erbringung des Nachweises über die Erfüllung dieser Verpflichtung die Ausübung der Rechtsanwaltschaft zu untersagen.
-(3) Die Mindestversicherungssumme hat insgesamt 5 600 000 S für jeden Versicherungsfall zu betragen. Bei einer Rechtsanwalts-Partnerschaft muß die Versicherung auch Schadenersatzansprüche decken, die gegen einen Rechtsanwalt auf Grund seiner Gesellschafterstellung bestehen.
-(4) Bei einer Rechtsanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung muß die Mindestversicherungssumme insgesamt 33 600 000 S für jeden Versicherungsfall betragen. Wird die Berufshaftpflichtversicherung nicht oder nicht im vorgeschriebenen Umfang unterhalten, so haften neben der Gesellschaft auch die Rechtsanwalts-Gesellschafter unabhängig davon, ob ihnen ein Verschulden vorzuwerfen ist, persönlich in Höhe des fehlenden Versicherungsschutzes.
+(3) Die Mindestversicherungssumme hat insgesamt 400 000 Euro für jeden Versicherungsfall zu betragen. Bei einer Rechtsanwalts-Partnerschaft muß die Versicherung auch Schadenersatzansprüche decken, die gegen einen Rechtsanwalt auf Grund seiner Gesellschafterstellung bestehen.
+(4) Bei einer Rechtsanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung muß die Mindestversicherungssumme insgesamt 2 400 000 Euro für jeden Versicherungsfall betragen. Wird die Berufshaftpflichtversicherung nicht oder nicht im vorgeschriebenen Umfang unterhalten, so haften neben der Gesellschaft auch die Rechtsanwalts-Gesellschafter unabhängig davon, ob ihnen ein Verschulden vorzuwerfen ist, persönlich in Höhe des fehlenden Versicherungsschutzes.
 (5) Der Ausschluß oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
 (6) Die Versicherer sind verpflichtet, der zuständigen Rechtsanwaltskammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der zuständigen Rechtsanwaltskammer über solche Umstände Auskunft zu erteilen, und zwar bei sonstigem Fortbestand der Deckungspflicht des Versicherers bis zwei Wochen nach der Verständigung.
 
@@ -313,14 +313,14 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (5) Gegen den Beschluß einer Abteilung kann binnen 14 Tagen nach Zustellung des Beschlusses Vorstellung erhoben werden; über diese entscheidet der Ausschuß.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40012466","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 27","id":"NOR40022104","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 27.
 (1) Der Plenarversammlung sind folgende Angelegenheiten zugewiesen:
 - a) die Festsetzung ihrer Geschäftsordnung und der des Ausschusses sowie der Satzung der Versorgungseinrichtung;
 - b) die Wahl des Präsidenten, der Präsidenten-Stellvertreter und der Mitglieder des Ausschusses der Kammer sowie der dem Rechtsanwaltsstand angehörigen Prüfungskommissäre zur Rechtsanwaltsprüfung und der Rechnungsprüfer;
 - c) die Festsetzung der Ausgaben der Kammer für humanitäre Standeszwecke, soweit diese über die nach den §§ 49 und 50 vorgesehenen Leistungen aus der Versorgungseinrichtung hinausgehen, wobei auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen ist;
-- d) die Festsetzung der Jahresbeiträge der Kammermitglieder zur Bestreitung der Verwaltungsauslagen der Kammer und der Beiträge der Kammermitglieder zur Deckung der Ausgaben im Sinn des Buchstaben c;
+- d) die Festsetzung der Jahresbeiträge der Kammermitglieder zur Bestreitung der Verwaltungsauslagen der Kammer, der Aufwendungen für Maßnahmen im Interesse der Kammermitglieder, insbesondere für Versicherungen und die Standeswerbung, sowie der Beiträge der Kammermitglieder zur Deckung der Ausgaben im Sinn des Buchstaben c;
 - e) der Voranschlag der Einnahmen und Ausgaben sowie die Prüfung und Genehmigung der Rechnungen der Kammer;
 - f) die Anträge auf Änderung der Sprengel bestehender und Bildung neuer Rechtsanwaltskammern.
 (2) Die Beiträge nach Buchstabe d sind für alle Kammermitglieder gleich hoch zu bemessen. In Rechtsanwaltskammern, in denen es wegen besonders großer Unterschiede in der wirtschaftlichen Leistungsfähigkeit der einzelnen Kammermitglieder erforderlich ist, hat die Beitragsordnung zu bestimmen, daß die Höhe der Beiträge nach Maßgabe des personellen Umfanges oder der Ertragslage der Kanzlei abgestuft wird. Die Beiträge können durch den Ausschuß in berücksichtigungswürdigen Fällen gestundet oder nachgesehen werden.
@@ -450,19 +450,19 @@ V. ABSCHNITT
 - 7. die Erlassung der Geschäftsordnung des Österreichischen Rechtsanwaltskammertags.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40012480","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 41","id":"NOR40022107","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 41. (1) Die Vertreterversammlung wählt aus den Mitgliedern der einzelnen Rechtsanwaltskammern den Präsidenten und zwei Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags. Sie gehören für die Dauer ihres Amtes der Vertreterversammlung auch dann an, wenn sie nicht Delegierte sind, haben jedoch in diesem Fall - vorbehaltlich des § 40 Abs. 2 letzter Satz - kein Stimmrecht.
-(2) Die Amtsdauer des Präsidenten und der Präsidenten-Stellvertreter beträgt drei Jahre. Der § 25 Abs. 2 und 3 gilt sinngemäß. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt § 40 Abs. 1 und 2 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Vertreterversammlung erforderlich ist.
+(2) Die Amtsdauer des Präsidenten und der Präsidenten-Stellvertreter beträgt drei Jahre. Scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Der § 25 Abs. 2 und 3 gilt sinngemäß. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt § 40 Abs. 1 und 2 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Vertreterversammlung erforderlich ist.
 (3) Der Präsident oder einer der Präsidenten-Stellvertreter führt den Vorsitz in der Vertreterversammlung.
 (4) Der Präsident hat die Vertreterversammlung nach Bedarf, mindestens jedoch einmal jährlich und überdies auf Verlangen von zwei Rechtsanwaltskammern oder von mindestens fünf Delegierten jederzeit einzuberufen. Zwischen Einberufung und Tagung hat ein Zeitraum von mindestens vierzehn Tagen zu liegen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40012481","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 42","id":"NOR40022108","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 42. (1) Der Präsidentenrat des Österreichischen Rechtsanwaltskammertags besteht aus dessen Präsidenten, den beiden Präsidenten-Stellvertretern und den Präsidenten der einzelnen Rechtsanwaltskammern. Den Vorsitz im Präsidentenrat führt der Präsident des Österreichischen Rechtsanwaltskammertags. Ist der Präsident einer Rechtsanwaltskammer auch Präsident des Österreichischen Rechtsanwaltskammertags, so vertritt ihn ein Präsidenten-Stellvertreter seiner Rechtsanwaltskammer und übt auch das Stimmrecht dieser Rechtsanwaltskammer aus.
 (2) Im Verhinderungsfall wird der Präsident des Österreichischen Rechtsanwaltskammertags durch einen der Präsidenten-Stellvertreter, der Präsident einer Rechtsanwaltskammer durch einen Präsidenten-Stellvertreter, ist auch dieser verhindert, durch ein vom Präsidenten bevollmächtigtes sonstiges Mitglied des Ausschusses seiner Rechtsanwaltskammer oder durch einen von ihm bevollmächtigten Präsidenten einer anderen Rechtsanwaltskammer vertreten.
-(3) Der Präsidentenrat ist beschlußfähig, wenn mindestens sechs Rechtsanwaltskammern vertreten sind. Stimmberechtigt sind nur die Vertreter der Rechtsanwaltskammern. Für das Zustandekommen eines Beschlusses im Präsidentenrat ist es erforderlich, daß für ihn die Vertreter von mindestens sechs Rechtsanwaltskammern stimmen. Für einen Antrag des Präsidentenrats an die Vertreterversammlung genügt jedoch die Hälfte der anwesenden stimmberechtigten Mitglieder des Präsidentenrats, jedenfalls aber ist ausreichend, daß vier stimmberechtigte Mitglieder für den Antrag stimmen.
+(3) Der Präsidentenrat ist beschlußfähig, wenn mindestens sechs Rechtsanwaltskammern vertreten sind. Stimmberechtigt sind nur die Vertreter der Rechtsanwaltskammern. Für das Zustandekommen eines Beschlusses im Präsidentenrat ist es erforderlich, daß für ihn die Vertreter von mindestens sechs Rechtsanwaltskammern stimmen. Ein Beschluss kommt jedoch dann nicht zustande, wenn die Vertreter von Rechtsanwaltskammern, die in der Vertreterversammlung gemeinsam über die Mehrheit der Delegierten (§ 39 Abs. 1) verfügen, gegen den zur Beschlussfassung vorgelegten Antrag gestimmt haben. Für einen Antrag des Präsidentenrats an die Vertreterversammlung genügt jedoch die Hälfte der anwesenden stimmberechtigten Mitglieder des Präsidentenrats, jedenfalls aber ist ausreichend, daß vier stimmberechtigte Mitglieder für den Antrag stimmen.
 (4) Dem Präsidentenrat obliegen alle Aufgaben, die nicht gemäß § 40 Abs. 3 der Vertreterversammlung zugewiesen sind oder ihr zur Beschlußfassung zugewiesen werden.
 (5) Der Präsident des Österreichischen Rechtsanwaltskammertags oder einer der Präsidenten-Stellvertreter vertritt den Österreichischen Rechtsanwaltskammertag nach außen, vollzieht die Beschlüsse der Vertreterversammlung und des Präsidentenrats, führt die laufenden Geschäfte und zeichnet die vom Österreichischen Rechtsanwaltskammertag ausgehenden Schriftstücke.
 
@@ -521,9 +521,9 @@ Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung
 (2) Die Rechtsanwaltskammern haben die Pauschalvergütung nach §47 Abs.1 bis 3 für die Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung der Rechtsanwälte zu verwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40012489","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 49","id":"NOR40022109","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 49. (1) Die Rechtsanwaltskammern haben Einrichtungen zur Versorgung ihrer Mitglieder für den Fall des Alters und der Berufsunfähigkeit sowie zur Versorgung der Hinterbliebenen für den Fall des Todes des Mitgliedes mit einer zu beschließenden Satzung zu schaffen und aufrechtzuerhalten.
+§ 49. (1) Die Rechtsanwaltskammern haben Einrichtungen zur Versorgung ihrer Mitglieder für den Fall des Alters und der Berufsunfähigkeit sowie zur Versorgung der Hinterbliebenen für den Fall des Todes des Mitgliedes mit einer zu beschließenden Satzung zu schaffen und aufrechtzuerhalten. In den Satzungen kann auch vorgesehen werden, dass aus diesen Einrichtungen der Beitrag nach § 3 Abs. 5 Bundespflegegeldgesetz, BGBl. Nr. 110/1993 in der jeweils geltenden Fassung, geleistet wird.
 (2) Zwei oder mehr Rechtsanwaltskammern können auch eine gemeinsame Versorgungseinrichtung mit einer einheitlichen Satzung schaffen.
 (3) Kommt eine Rechtsanwaltskammer ihrer Pflicht zur Schaffung und Aufrechterhaltung der Versorgungseinrichtung trotz Aufforderung durch den Bundesminister für Justiz nicht oder nicht in einer dem Gesetz entsprechenden Weise nach, so hat der Bundesminister für Justiz durch Verordnung die Satzung zu erlassen. Eine solche Verordnung tritt außer Kraft, sobald die Rechtsanwaltskammer den gesetzgemäßen Zustand herstellt. Der Bundesminister für Justiz hat das Außerkrafttreten im Bundesgesetzblatt kundzumachen.
 
@@ -603,12 +603,12 @@ Die unter lit. dd genannte Voraussetzung entfällt, wenn der Ehegatte seit dem Z
 (2) Die Länder haben dem Bund zwei Drittel der Pauschalvergütung nach Abs. 1 spätestens zum 31. März des auf das abgelaufene Kalenderjahr folgenden Jahres zu ersetzen. Die Anteile der Länder bestimmen sich nach dem Verhältnis der auf den unabhängigen Verwaltungssenat des jeweiligen Landes entfallenden Bestellungen zur Gesamtzahl dieser Bestellungen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40012498","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+<!-- {"label":"§ 57","id":"NOR40022110","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 VIII. ABSCHNITT
 Strafbestimmungen
-§ 57. (1) Wer die Berufsbezeichnung Rechtsanwalt oder eine der in der Anlage zum EuRAG, BGBl. I Nr. 27/2000, angeführten Anwaltsbezeichnungen unberechtigt führt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 42 000 S zu bestrafen.
-(2) Wer unbefugt eine durch dieses Bundesgesetz den Rechtsanwälten vorbehaltene Tätigkeit gewerbsmäßig anbietet oder ausübt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 84 000 S zu bestrafen. Diese Tat darf nicht auch nach anderen Bestimmungen über die Strafbarkeit der Winkelschreiberei geahndet werden.
+§ 57. (1) Wer die Berufsbezeichnung Rechtsanwalt oder eine der in der Anlage zum EuRAG, BGBl. I Nr. 27/2000, angeführten Anwaltsbezeichnungen unberechtigt führt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 050 Euro zu bestrafen.
+(2) Wer unbefugt eine durch dieses Bundesgesetz den Rechtsanwälten vorbehaltene Tätigkeit gewerbsmäßig anbietet oder ausübt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 6 100 Euro zu bestrafen. Diese Tat darf nicht auch nach anderen Bestimmungen über die Strafbarkeit der Winkelschreiberei geahndet werden.
 (3) Die vorstehenden Bestimmungen sind nicht anzuwenden, wenn eine der nach Abs. 1 und 2 strafbaren Handlungen zugleich den Tatbestand einer gerichtlich strafbaren Handlung bildet.
 
 ## § 58
@@ -721,3 +721,16 @@ Mit der Vollziehung dieses Gesetzes ist der Justizminister beauftragt.
 Artikel XVI. (1) Jeder Rechtsanwalt, der vor dem 1. Jänner 1920 in die Rechtsanwaltsliste eingetragen wurde, hat binnen drei Monaten nach Kundmachung dieser Verordnung dem Ausschusse der Rechtsanwaltskammer nachzuweisen, daß er österreichischer Bundesbürger ist.
 (2) Rechtsanwälte, die diesen Nachweis binnen der vorgeschriebenen Frist nicht erbracht haben, sind vom Ausschuß aufzufordern, den Nachweis binnen 14 Tagen nachträglich zu erbringen. Nach fruchtlosem Ablauf dieser Frist ist der Rechtsanwalt aus der Rechtsanwaltsliste zu löschen.
 (3) Aus wichtigen Gründen kann der Ausschuß die in den vorhergehenden Absätzen vorgesehenen Fristen verlängern.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022111","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 1, 30, 34 und 57, RGBl. Nr. 96/1868)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betreffen andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 5 bis 10 betreffen andere Rechtsvorschriften)
+- 11. Die Art. 44 (Bundesgesetz über den freien Dienstleistungsverkehr und die Niederlassung von europäischen Rechtsanwälten in Österreich) und 75 Z 1, 4 und 5 (§§ 1 Abs. 3, 30 Abs. 5 und 34 Abs. 6 Rechtsanwaltsordnung) treten mit In-Kraft-Treten des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten und der Schweizerischen Eidgenossenschaft über die Freizügigkeit in Kraft.
+(Anm.: Z 12 bis 30 betreffen andere Rechtsvorschriften)
