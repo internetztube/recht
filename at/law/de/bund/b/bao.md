@@ -128,6 +128,11 @@ angegebene Zeitpunkt.
 (2) Abs.1 gilt sinngemäß für die Erwerber von Unternehmen, auf deren Betrieb sich eine Abgabepflicht gründet, sowie bei einem Wechsel in der Person des gesetzlichen Vertreters.
 (3) Trifft die Verpflichtung zur Anzeige gemäß Abs.1 oder 2 mehrere Personen, so bewirkt die rechtzeitige Erstattung der Anzeige durch eine dieser Personen das Erlöschen der Haftung für alle Anzeigepflichtigen.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12043787","since":"1984-10-25","amended_by":"BGBl. Nr. 409/1984"} -->
+
+§16. Stehen Wirtschaftsgüter, die einem gewerblichen oder einem land- und forstwirtschaftlichen Unternehmen dienen, nicht im Eigentum des Unternehmers (Mitunternehmers), sondern im Eigentum einer an der Körperschaft wesentlich beteiligten Person, so haftet der Eigentümer der Wirtschaftsgüter mit diesen Gütern für die Abgaben, bei denen sich die Abgabepflicht auf den Betrieb des Unternehmens gründet. Eine Person gilt als wesentlich beteiligt, wenn sie zu mehr als einem Viertel am Kapital der Körperschaft beteiligt ist.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12043788","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
