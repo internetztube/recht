@@ -1208,6 +1208,14 @@ Insbesondere sind zu regeln:
 - d) Sachen, die ihrer Beschaffenheit nach geeignet sind, Gefährdungen herbeizuführen,
 durch Verordnung zu regeln.
 
+## § 134a
+<!-- {"label":"§ 134a","id":"NOR40044248","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
+
+Sicherheitsmaßnahmen im Bereich der Zivilluftfahrt
+§ 134a. (1) Genehmigungen gemäß der Verordnung (EG) Nr. 2320/2002 für Flugplatzhalter, Luftverkehrsunternehmen, reglementierte Beauftragte oder reglementierte Postbehörden/-verwaltungen sind auf Antrag bei Vorliegen aller Voraussetzungen vom Bundesminister für Verkehr, Innovation und Technologie zu erteilen, soweit diese Genehmigungen nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst sind. Die vom Bundesminister für Verkehr, Innovation und Technologie zu erteilenden Genehmigungen sind insoweit befristet, bedingt oder mit Auflagen zu erlassen, als dies im Interesse der Luftsicherheit im Sinne der Verordnung (EG) Nr. 2320/2002 erforderlich ist. Diese Genehmigungen sind vom Bundesminister für Verkehr, Innovation und Technologie zu widerrufen, wenn eine der Genehmigungsvoraussetzungen nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen wurde.
+(2) Alle natürlichen und juristischen Personen, die gemäß der Verordnung (EG) Nr. 2320/2002 und/oder den Durchführungsvorschriften der Kommission Sicherheitsmaßnahmen umzusetzen bzw. einzuhalten haben, unterliegen diesbezüglich, unbeschadet anderer gesetzlicher Bestimmungen, der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie, soweit diese Aufsicht nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst ist. § 141 Abs. 2 und 3 ist sinngemäß anzuwenden.
+(3) Wird durch die Genehmigungen bzw. Aufsichtsmaßnahmen des Bundesministers für Verkehr, Innovation und Technologie gemäß Abs. 1 und 2 der Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung berührt, ist diesbezüglich das Einvernehmen mit diesen herzustellen.
+
 ## § 135
 <!-- {"label":"§ 135","id":"NOR12157695","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
 
@@ -1309,13 +1317,13 @@ Die Bestimmungen der Abs. 2 bis 4 sind sinngemäß anzuwenden.
 (6) Im übrigen gelten die Bestimmungen des § 104 des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung sinngemäß.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR12145792","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+<!-- {"label":"§ 142","id":"NOR40044254","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
 
 Flugplankoordinator
 § 142. (1) Die Flugplankoordinierung dient der vorausplanenden Verteilung nachgefragter Start- und Landezeiten auf die vorhandene Flugplatz- und Flugsicherungskapazität.
 (2) Flugplankoordinierung ist zulässig für Flughäfen im Sinne des § 64 des Luftfahrtgesetzes.
-(3) Wenn es die Verkehrssituation auf einem Flughafen im luftverkehrspolitischen Interesse geboten erscheinen läßt, kann der Bundesminister für öffentliche Wirtschaft und Verkehr für diesen Flughafen einen Flugplankoordinator einsetzen.
-(4) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat unter Berücksichtigung luftverkehrspolitischer Interessen die näheren Voraussetzungen für die Tätigkeit des Flugplankoordinators durch Verordnung festzusetzen. Dabei sind die in der EG-Verordnung Nr. 95/93 vom 18. Jänner 1993 festgelegten Grundsätze zu beachten.
+(3) Die Erklärung eines Flughafens zu einem koordinierten Flughafen hat durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie gemäß den Grundsätzen der Verordnung (EWG) Nr. 95/93 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft, ABl. Nr. L 014, S 1, in der Fassung der Verordnung (EG) Nr. 894/2002, ABl. Nr. L 142, S 3, zu erfolgen. Weiters ist durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie ein Koordinierungsausschuss gemäß Art. 5 der Verordnung (EWG) Nr. 95/93 einzusetzen. Die Schlichtung im Sinne des Art. 8 Abs. 8 der Verordnung (EWG) Nr. 95/93 hat durch den Bundesminister für Verkehr, Innovation und Technologie zu erfolgen.
+(4) Zum Flugplankoordinator gemäß Art. 4 der Verordnung (EWG) Nr. 95/93 wird die SCA Schedule Coordination Austria GmbH (SCA GmbH) ernannt. Der Flugplankoordinator kann für die Zuweisung von Zeitnischen objektive, transparente, nichtdiskriminierende und kostendeckende Gebühren einheben. Diese Gebühren müssen dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorgelegt werden. Die näheren Voraussetzungen zur Festsetzung der Gebühren sind mit Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzulegen. Die Gebühren sind mittels Rechnung vorzuschreiben und auf dem Zivilrechtsweg einzubringen.
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR12145793","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
@@ -1602,7 +1610,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40029659","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 173","id":"NOR40044262","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
 
 In- und Außerkrafttreten
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1615,18 +1623,22 @@ In- und Außerkrafttreten
 (8) § 14 tritt mit Ablauf des 30. September 1999 außer Kraft.
 (9) Die gemäß der vor Ablauf des 30. September 1999 geltenden Rechtslage ausgestellten Zulassungsscheine verlieren mit Ablauf des 30. September 1999 ihre Gültigkeit und sind der Behörde, die sie ausgestellt hat, bis 30. November 1999 zurückzustellen.
 (10) § 67 Abs. 2, § 68 Abs. 2, § 70 Abs. 3, § 78 Abs. 3, § 80, § 99 Abs. 4, § 169 Abs. 1, § 170 Abs. 2 und § 170a in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. In diesem Zeitpunkt anhängige Verwaltungsverfahren sind nach den bisherigen Bestimmungen weiterzuführen.
+(11) Die §§ 7 Abs. 3, 8 Abs. 1, 9 Abs. 2 und 5, 10 Abs. 1, 12 Abs. 1, 15 Abs. 3, 16 Abs. 2 und 3, 18 Abs. 1 und 2, 20 Abs. 2, 21 Abs. 1, 23, 26, 28, 38 Abs. 1, 40 Abs. 1, die Überschrift des Abschnittes B des Teiles III., 42, 43, 44 Abs. 1 und 5, 45, 46, 47 Abs. 1, 50, 51, 72 Abs. 1, 75 Abs. 4, 78 Abs. 2, 80a samt Überschrift, 102 Abs. 1 und 4, 103, 108, 116 Abs. 1, 117 Abs. 2, 119, 120, 122 Abs. 2, 125 Abs. 2, 126 Abs. 1, 128 Abs. 2, 129
+Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 135, 140 Abs. 1a, 140b Abs. 1 und 5, 141 Abs. 1, 2, 4 und 5, 141a samt Überschrift, 149 Abs. 1, 154 Abs. 2 und 3, 156 Abs. 1, 161, 161a, 164 Abs. 1, 2, 5 bis 7, 167 Abs. 1 und 2, 169 Abs. 1 und 3 und 175, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2003, treten mit 1. September 2003 in Kraft.
+(12) Die §§ 134a und 142 Abs. 3 und 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2003, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) Die §§ 28 Abs. 2, 117 Abs. 2 und 170a, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 73/2003, treten mit Ablauf des 31. August 2003 außer Kraft.
+(14) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2003, mit Ausnahme des § 142 Abs. 3 und 4, dürfen bereits vor dem 1. September 2003 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12157757","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
 
-Außerkrafttreten bisheriger Rechtsvorschriften
+**Außerkrafttreten bisheriger Rechtsvorschriften**
 § 174. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten alle bisherigen, den Gegenstand dieses Bundesgesetzes regelnden gesetzlichen Vorschriften, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, außer Kraft, und zwar:
 - a) das Luftverkehrsgesetz in der Fassung der Bekanntmachung vom 21. August 1936, Deutsches RGBl. I S 653, und der Gesetze vom 27. September 1938, Deutsches RGBl. I S 1246, und vom 26. Jänner 1943, Deutsches RGBl. I S 69, mit Ausnahme des ersten, zweiten, dritten und fünften Unterabschnittes des zweiten Abschnittes,
 - b) die Verordnung über Luftverkehr vom 21. August 1936, Deutsches RGBl. I S 659, in der Fassung der Verordnungen vom 31. März 1937, Deutsches RGBl. I S 432, vom 12. Juli 1937, Deutsches RGBl. I S 815, vom 15. Dezember 1937, Deutsches RGBl. I
-S 1387, und vom 30. September 1938, Deutsches RGBl. I S 1327, mit Ausnahme des Abschnittes „K'',
+S 1387, und vom 30. September 1938, Deutsches RGBl. I S 1327,
 - c) das Gesetz über die Befugnisse der Luftfahrtbehörde bei Ausübung der Luftaufsicht (Luftaufsichtsgesetz) vom 1. Februar 1939, Deutsches RGBl. I S 131,
-- d) die Durchführungsverordnung zum Gesetz über die Befugnisse der Luftfahrtbehörde bei Ausübung der Luftaufsicht (Luftaufsichtsgesetz) vom 1. Februar 1939, Deutsches RGBl. I
-S 134.
+- d) die Durchführungsverordnung zum Gesetz über die Befugnisse der Luftfahrtbehörde bei Ausübung der Luftaufsicht (Luftaufsichtsgesetz) vom 1. Februar 1939, Deutsches RGBl. I S 134.
 (2) Der erste, zweite, dritte und fünfte Unterabschnitt des zweiten Abschnittes des Luftverkehrsgesetzes sind auf Schäden, die nach dem Ablauf des 31. Dezember 1997 eingetreten sind, nicht mehr anzuwenden.
 (3) Die Verordnung über die Unfallversicherung der Luftausbildungsunternehmen vom 28. Jänner 1943, DRGBl. I 1943, in der Fassung des Luftfahrtgesetzes vom 2. Dezember 1957, BGBl. Nr. 253, und die Verordnung des Bundesministeriums für Verkehr und verstaatlichte Betriebe vom 12. März 1951, womit die Verordnung über die Unfallversicherung der Luftausbildungsunternehmen abgeändert wird, BGBl. Nr. 95/1951, treten mit Ablauf des 31. Dezember 1997 außer Kraft.
 
