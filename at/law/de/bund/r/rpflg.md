@@ -188,7 +188,7 @@ language_status: "official"
 - 2. die Anordnung von Zwangsmaßnahmen nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12033912","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
+<!-- {"label":"§ 19","id":"NOR12035035","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
 **Wirkungskreis in Pflegschaftssachen**
 § 19. (1) Der Wirkungskreis in Pflegschaftssachen umfaßt:
@@ -209,8 +209,7 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
   - c) eines Kurators für Abwesende, wenn sie nicht österreichische Staatsbürger sind oder wenn Anhaltspunkte für deren Aufenthalt im Ausland gegeben sind, sowie für unbekannte Teilnehmer an einem Geschäft nach § 276 ABGB;
 - 8. alle pflegschaftsgerichtlichen Verfügungen über Personen,
   - a) die nicht österreichische Staatsbürger sind oder die ihren gewöhnlichen Aufenthalt im Ausland haben,
-  - b) die im geschlossenen Bereich einer Krankenanstalt angehalten werden sollen oder angehalten werden,
-  - c) für die Maßnahmen der gerichtlichen Erziehungshilfe, Erziehungsaufsicht oder Fürsorgeerziehung angeordnet werden sollen oder angeordnet sind;
+  - b) die im geschlossenen Bereich einer Krankenanstalt angehalten werden sollen oder angehalten werden;
 - 9. die Belehrung von Minderjährigen über das Unrecht strafbarer Handlungen und deren mögliche Folgen auf Grund von der Staatsanwaltschaft zurückgelegter und dem Pflegschaftsgericht übermittelter Anzeigen.
 
 ## § 20
