@@ -284,13 +284,21 @@ Selbständige Anträge von Bundesräten
 (4) Sind der Vorsitzende und die Vorsitzendenstellvertreter verhindert, an einer Ausschußsitzung teilzunehmen, ist das an Lebensjahren älteste nicht verhinderte Ausschußmitglied, das einer Fraktion angehört, der auch der Vorsitzende oder ein Vorsitzenderstellvertreter angehören, zur Vorsitzführung berufen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12012930","since":"1989-05-01","amended_by":"BGBl. Nr. 191/1989"} -->
+<!-- {"label":"§ 29","id":"NOR12017535","since":"1999-06-01","amended_by":"BGBl. I Nr. 84/1999"} -->
 
-Teilnahme von Mitgliedern der Bundesregierung an
-Ausschußverhandlungen
-§ 29. (1) Die Mitglieder der Bundesregierung und die Staatssekretäre sind berechtigt, an allen Verhandlungen der Ausschüsse teilzunehmen und, sofern für einzelne Sitzungen oder Abschnitte einer Sitzung nicht anderes beschlossen wird, Bedienstete der Ressorts beizuziehen oder zu entsenden.
-(2) Die Ausschüsse können durch Beschluß die Anwesenheit der Mitglieder der Bundesregierung verlangen.
-(3) Die Mitglieder der Bundesregierung und die Staatssekretäre müssen zum Gegenstand der Verhandlung im Rahmen der Debatte auf ihr Verlangen jederzeit, jedoch ohne Unterbrechung eines Redners, gehört werden. Den Staatssekretären kommt dieses Recht in Abwesenheit jenes Mitgliedes der Bundesregierung zu, dem sie beigegeben sind, sowie bei dessen Anwesenheit im Einvernehmen mit diesem.
+**Teilnahme von Mitgliedern der Bundesregierung an**
+**Ausschußverhandlungen**
+§29. (1) Die Mitglieder der Bundesregierung und die Staatssekretäre sind berechtigt, an allen Verhandlungen der Ausschüsse teilzunehmen.
+(2) Die Mitglieder der Bundesregierung und die Staatssekretäre können Bedienstete der Ressorts beiziehen oder entsenden, sofern nicht gemäß §30 Abs.4 beschlossen wird, Personen, die weder Bundesräte noch Mitglieder der Bundesregierung oder Staatssekretäre sind, von der Sitzung oder von Abschnitten dieser Sitzung auszuschließen.
+(3) Die Ausschüsse können durch Beschluß die Anwesenheit der Mitglieder der Bundesregierung verlangen.
+(4) Die Mitglieder der Bundesregierung und die Staatssekretäre müssen zum Gegenstand der Verhandlung im Rahmen der Debatte auf ihr Verlangen jederzeit, jedoch ohne Unterbrechung eines Redners, gehört werden. Den Staatssekretären kommt dieses Recht in Abwesenheit jenes Mitgliedes der Bundesregierung zu, dem sie beigegeben sind, sowie bei dessen Anwesenheit im Einvernehmen mit diesem.
+
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR12017536","since":"1999-06-01","amended_by":"BGBl. I Nr. 84/1999"} -->
+
+**Teilnahme der Mitglieder der Volksanwaltschaft an den Verhandlungen ihres Tätigkeitsberichtes im Ausschuß**
+§ 29a. (1) Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen ihres Tätigkeitsberichtes im Ausschuß teilzunehmen und Bedienstete der Volksanwaltschaft beizuziehen oder zu entsenden, sofern nicht beschlossen wird, Personen, die weder Bundesräte noch Mitglieder der Bundesregierung, Staatssekretäre oder Mitglieder der Volksanwaltschaft sind, von der Sitzung oder von Abschnitten dieser Sitzung auszuschließen.
+(2) Die Mitglieder der Volksanwaltschaft müssen im Rahmen der Debatte auf ihr Verlangen jederzeit, jedoch ohne Unterbrechung eines Redners, gehört werden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12012531","since":"1988-07-01"} -->
@@ -377,6 +385,13 @@ Teilnahme von Mitgliedern der Bundesregierung an den Verhandlungen im Bundesrat
 (3) Den Mitgliedern der Bundesregierung und den Staatssekretären muß zum Gegenstand der Verhandlung im Rahmen der Debatte auf ihr Verlangen jederzeit, jedoch ohne Unterbrechung eines Redners, das Wort erteilt werden. Den Staatssekretären kommt dieses Recht in Abwesenheit jenes Mitgliedes der Bundesregierung zu, dem sie beigegeben sind, sowie bei dessen Anwesenheit im Einvernehmen mit diesem. Darüber hinaus können die Mitglieder der Bundesregierung sowie die Staatssekretäre nach Maßgabe der §§47 Abs.7 und 50 Abs.5 auch nach Schluß der Debatte oder nach Annahme eines Antrages auf Schluß der Debatte das Wort verlangen. In diesen Fällen gilt die Debatte aufs neue als eröffnet.
 (4) Die Mitglieder der Bundesregierung sind berechtigt, in den Sitzungen des Bundesrates auch zu nicht in Verhandlung stehenden Gegenständen mündliche Erklärungen abzugeben. In einem solchen Fall hat das Mitglied der Bundesregierung seine diesbezügliche Absicht dem Präsidenten nach Möglichkeit vor Beginn der Sitzung bekanntzugeben. Der Präsident hat dies im Bundesrat zu verlautbaren und gleichzeitig mitzuteilen, zu welchem Zeitpunkt er innerhalb der Sitzung dem Mitglied der Bundesregierung das Wort zu erteilen beabsichtigt. Werden gegen diesen Zeitpunkt Einwendungen erhoben und trägt der Präsident diesen Einwendungen nicht Rechnung, entscheidet darüber der Bundesrat ohne Debatte.
 (5) Über Erklärungen im Sinne des Abs.4 findet eine Debatte statt, wenn dies von mindestens fünf Bundesräten schriftlich verlangt wird. Werden Einwendungen gegen den gewünschten Zeitpunkt der Debatte erhoben, entscheidet darüber der Bundesrat. Eine solche Debatte darf jedoch nicht länger als bis an den Schluß der nächsten Sitzung aufgeschoben werden.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR12017537","since":"1999-06-01","amended_by":"BGBl. I Nr. 84/1999"} -->
+
+**Teilnahme der Mitglieder der Volksanwaltschaft an den Verhandlungen ihres Tätigkeitsberichtes im Bundesrat**
+§37a. (1) Die Mitglieder der Volksanwaltschaft sind berechtigt, an den Verhandlungen des Bundesrates über den Tätigkeitsbericht der Volksanwaltschaft teilzunehmen.
+(2) Den Mitgliedern der Volksanwaltschaft muß im Rahmen der Debatte auf ihr Verlangen jederzeit, jedoch ohne Unterbrechung eines Redners, das Wort erteilt werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12015631","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
