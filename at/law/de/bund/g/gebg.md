@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12055892","since":"1997-07-12","amended_by":"BGBl. I Nr. 69/1997"} -->
+<!-- {"label":"§ 14","id":"NOR12055824","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -254,23 +254,28 @@ unterliegen Anträge an die Grundverkehrskommission (Grundverkehrsbehörde, Grun
 (4) Werden Eingaben in mehrfacher Ausfertigung
 überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
-- 1. Eingaben an die Gerichte mit Ausnahme der Eingaben an den Verfassungsgerichtshof und an den Verwaltungsgerichtshof; in Justizverwaltungsangelegenheiten jedoch nur, wenn
-hiefür eine Justizverwaltungsgebühr vorgesehen ist;
+- 1. Eingaben an die Gerichte mit Ausnahme der Eingaben an den Verfassungsgerichtshof und an den Verwaltungsgerichtshof, wenn nicht eine Gebühr nach § 24 Abs. 3 des Verwaltungsgerichtshofgesetzes 1985 oder des § 17a des Verfassungsgerichtshofgesetzes 1953 zu entrichten ist; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
 - 2. Gesuche um Erteilung von Unterstützungen und
 sonstige Eingaben im öffentlichen Fürsorgewesen;
-- 3. Gesuche um die Verleihung eines Stipendiums sowie Eingaben in Unterrichtsangelegenheiten (einschließlich Begründung und Beendigung des Schulverhältnisses) und in Prüfungsangelegenheiten öffentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen, der Schulen im Sinne des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, und der Bundeshebammenlehranstalten, mit Ausnahme von Eingaben im Verfahren betreffend Eignungserklärung von Unterrichtsmitteln, Externistenprüfungen,
+- 3. Gesuche um die Verleihung eines Stipendiums sowie
+Eingaben in Unterrichtsangelegenheiten (einschließlich Begründung und Beendigung des Schulverhältnisses) und in Prüfungsangelegenheiten öffentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen, der Schulen im Sinne des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, und der Bundeshebammenlehranstalten, mit Ausnahme von Eingaben im Verfahren betreffend Eignungserklärung von Unterrichtsmitteln, Externistenprüfungen,
 Nostrifikation ausländischer Zeugnisse und Ersatzbestätigungen für verlorene Zeugnisse;
-- 4. Eingaben im Ermittlungs- und Rechtsmittelverfahren in Abgabensachen vor Finanz- oder Verwaltungsbehörden, wodurch die den Gesetzen entsprechende Festsetzung der öffentlichen Abgaben, eine Überprüfung ihrer
+- 4. Eingaben im Ermittlungs- und Rechtsmittelverfahren
+in Abgabensachen vor Finanz- oder Verwaltungsbehörden, wodurch die den Gesetzen entsprechende Festsetzung der öffentlichen Abgaben, eine Überprüfung ihrer
 Richtigkeit und Rechtmäßigkeit und die Rückerstattung von Überzahlungen herbeigeführt werden soll sowie
 Eingaben, die auf die Berichtigung einer unrichtigen Verrechnungsweisung für selbstberechnete oder zur Abfuhr einbehaltene Abgabenbeträge oder die Aufhebung (Vermeidung) der Rechtsfolgen einer solchen Verrechnungsweisung gerichtet sind; dazu gehören nicht Gesuche um Stundung und Nachlaß von Abgaben;
-- 5. Eingaben in konsularischen Angelegenheiten an österreichische Vertretungsbehörden im Ausland;
+- 5. Eingaben in konsularischen Angelegenheiten an
+österreichische Vertretungsbehörden im Ausland;
 - 6. Eingaben (Ansuchen, Anträge) in Bewirtschaftungsangelegenheiten (zum Beispiel Ansuchen um Bezugscheine, Dringlichkeitsbescheinigungen, Kontingentscheine usw.);
-- 7. Eingaben im Verwaltungsstrafverfahren, ausgenommen Gnadenansuchen, Ansuchen um Nachsicht oder Milderung der Strafe, Ansuchen um Zahlungserleichterung und Eingaben in Privatanklagesachen;
-- 8. Eingaben nach den landesgesetzlichen Vorschriften über den Grundverkehr, ausgenommen Anträge an die Grundverkehrskommission (Grundverkehrsbehörde, Grundverkehrs-Ortskommission,
+- 7. Eingaben im Verwaltungsstrafverfahren, ausgenommen
+Gnadenansuchen, Ansuchen um Nachsicht oder Milderung der Strafe, Ansuchen um Zahlungserleichterung und Eingaben in Privatanklagesachen;
+- 8. Eingaben nach den landesgesetzlichen Vorschriften
+über den Grundverkehr, ausgenommen Anträge an die Grundverkehrskommission (Grundverkehrsbehörde, Grundverkehrs-Ortskommission,
 Grundverkehrs-Landeskommission), die Übertragung des Eigentums, die Einräumung des Fruchtgenußrechtes oder die Verpachtung zuzulassen;
 - 9. Eingaben um Befreiung von der Rundfunk-,
 Fernsehrundfunk- und Fernsprechgebühr sowie Eingaben, mit denen die Übertragung der Rundfunk- oder Fernsehrundfunkbewilligung auf eine andere Person am angegebenen Standort beantragt wird, die Übernahme der Bewilligung nach dem Tod des Bewilligungsinhabers oder die Verlegung des Standortes durch den Bewilligungsinhaber angezeigt oder der Verzicht auf die Bewilligung erklärt wird;
-- 10. Ansuchen um Aufnahme in das öffentlich-rechtliche Dienstverhältnis und Eingaben öffentlich-rechtlich
+- 10. Ansuchen um Aufnahme in das öffentlich-rechtliche
+Dienstverhältnis und Eingaben öffentlich-rechtlich
 Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
 - 11. Eingaben im Studien- und Prüfungswesen der Universitäten, Kunsthochschulen, der Akademie der
 bildenden Künste in Wien und der kirchlichen
