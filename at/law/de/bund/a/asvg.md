@@ -8275,8 +8275,8 @@ Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungs
 | 6 | Erkrankungen durch Cadmium oder seine Verbindungen | Alle Unternehmen |
 | 7 | Erkrankungen durch Beryllium oder seine Verbindungen | Alle Unternehmen |
 | 8 | Erkrankungen durch Chrom oder seine Verbindungen | Alle Unternehmen |
-| 9 | Erkrankungen durch Benzol oder seine Homologen | Alle Unternehmen |
-| 10 | Erkrankungen durch Nitro- und Aminoverbindungen des Benzols oder seiner Homologen und deren Abkömmlinge | Alle Unternehmen |
+| 9 | Erkrankungen durch Benzol oder seine Homologe oder durch Styrol | Alle Unternehmen |
+| 10 | Erkrankungen durch Nitro- und Aminoverbindungen des Benzols oder seiner Homologe und deren Abkömmlinge | Alle Unternehmen |
 | 11 | Erkrankungen durch Halogen-Kohlenwasserstoffe | Alle Unternehmen |
 | 12 | Erkrankungen durch Salpetersäureester | Alle Unternehmen |
 | 13 | Erkrankungen durch Schwefelkohlenstoff | Alle Unternehmen |
@@ -8304,7 +8304,7 @@ Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungs
 | 35 | Grauer Star | Herstellung, Bearbeitung und Verarbeitung von Glas, Eisenhütten, Metallschmelzereien |
 | 36 | Wurmkrankheit der Bergleute, verursacht durch Ankylostoma duodenale oder Strongyloides stercoralis | Unternehmen des Bergbaues, Stollen- oder Tunnelbau |
 | 37 | Tropenkrankheiten, Fleckfieber | Alle Unternehmen |
-| 38 | Infektionskrankheiten | Krankenhäuser, Heil- und Pflegeanstalten, Entbindungsheime und sonstige Anstalten, die Personen zur Kur und Pflege aufnehmen, öffentliche Apotheken, ferner Einrichtungen und Beschäftigungen in der öffentlichen und privaten Fürsorge, in Schulen, Kindergärten und Säuglingskrippen und im Gesundheitsdienst sowie in Laboratorien für wissenschaftliche und medizinische Untersuchungen und Versuche sowie in Justizanstalten und Hafträumen der Verwaltungsbehörden bzw. in Unternehmen, in denen eine vergleichbare Gefährdung besteht |
+| 38 | Infektionskrankheiten | Krankenhäuser, Heil- und Pflegeanstalten, Entbindungsheime und sonstige Anstalten, die Personen zur Kur und Pflege aufnehmen, öffentliche Apotheken, ferner Einrichtungen und Beschäftigungen in der öffentlichen und privaten Fürsorge, in Schulen, Kindergärten und Säuglingskrippen und im Gesundheitsdienst sowie in Laboratorien für wissenschaftliche und medizinische Untersuchungen und Versuche sowie in Justizanstalten und Hafträumen der Verwaltungsbehörden bzw. in Unternehmen, in denen eine vergleichbare Gefährung besteht |
 | 39 | Von Tieren auf Menschen übertragbare Krankheiten | Tätigkeiten, die durch Umgang oder Berührung mit Tieren, tierischen Teilen, Erzeugnissen, Abgängen und mit kontaminiertem Material zur Erkrankung Anlaß geben, bzw. Tätigkeiten, bei denen eine vergleichbare Gefährdung besteht |
 | 40 | Erkrankungen an Lungenfibrose durch Hartmetallstaub | Herstellung und Bearbeitung von Hartmetallen |
 | 41 | Durch chemisch-irritativ oder toxisch wirkende Stoffe verursachte Erkrankungen der tieferen Atemwege und der Lunge mit objektivem Nachweis einer Leistungsminderung von Atmung und Kreislauf | Alle Unternehmen |
