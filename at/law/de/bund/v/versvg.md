@@ -274,12 +274,12 @@ language_status: "official"
 (2) Ist die erste oder einmalige Prämie zur Zeit des Eintrittes des Versicherungsfalles noch nicht gezahlt, so ist der Versicherer von der Verpflichtung zur Leistung frei.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12026457","since":"1959-04-06"} -->
+<!-- {"label":"§ 39","id":"NOR12037673","since":"1994-07-13","amended_by":"BGBl. Nr. 509/1994"} -->
 
 § 39. (1) Wird eine Folgeprämie nicht rechtzeitig gezahlt, so kann der Versicherer dem Versicherungsnehmer auf dessen Kosten schriftlich eine Zahlungsfrist von mindestens zwei Wochen bestimmen; zur Unterzeichnung genügt eine Nachbildung der eigenhändigen Unterschrift. Dabei sind die Rechtsfolgen anzugeben, die nach Abs. 2 und 3 mit dem Ablauf der Frist verbunden sind. Eine Fristbestimmung, ohne Beachtung dieser Vorschriften, ist unwirksam.
 (2) Tritt der Versicherungsfall nach dem Ablauf der Frist ein und ist der Versicherungsnehmer zur Zeit des Eintrittes mit der Zahlung der Folgeprämie oder der geschuldeten Zinsen oder Kosten im Verzug, so ist der Versicherer von der Verpflichtung zur Leistung frei.
 (3) Der Versicherer kann nach dem Ablauf der Frist das Versicherungsverhältnis ohne Einhaltung einer Kündigungsfrist kündigen, wenn der Versicherungsnehmer mit der Zahlung im Verzug ist. Die Kündigung kann bereits mit der Bestimmung der Zahlungsfrist so verbunden werden, daß sie mit Fristablauf wirksam wird, wenn der Versicherungsnehmer in diesem Zeitpunkt mit der Zahlung im Verzug ist; darauf ist der Versicherungsnehmer bei der Kündigung ausdrücklich aufmerksam zu machen. Die Wirkungen der Kündigung fallen fort, wenn der Versicherungsnehmer innerhalb eines Monates nach der Kündigung oder, falls die Kündigung mit der Fristbestimmung verbunden worden ist, innerhalb eines Monates nach dem Ablauf der Zahlungsfrist die Zahlung nachholt, sofern nicht der Versicherungsfall bereits eingetreten ist.
-(4) Soweit die in Abs. 2 und 3 bezeichneten Rechtsfolgen davon abhängen, daß Zinsen oder Kosten nicht gezahlt worden sind, treten sie nur ein, wenn die Fristbestimmung die Höhe der Zinsen oder den Betrag der Kosten angibt.
+(4) Die Nichtzahlung von Zinsen oder Kosten löst die Rechtsfolgen der Abs. 1 bis 3 nicht aus.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12026458","since":"1959-04-06"} -->
@@ -1321,6 +1321,33 @@ language_status: "official"
 (2) Diese Bestimmungen sind auf Versicherungsverträge, die vor dem Inkrafttreten geschlossen worden sind, nicht anzuwenden.
 ________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
+## § 191b
+<!-- {"label":"§ 191b","id":"NOR12037727","since":"1994-07-13","amended_by":"BGBl. Nr. 509/1994"} -->
+
+§ 191b. (1) § 1a, § 2 Abs. 2 zweiter Satz, § 5b, § 6, § 8 Abs. 3, § 11 Abs. 1 und 3, § 11a, § 12, § 15a, § 16 Abs. 3, § 18, § 21, § 25 Abs. 3, § 27, § 28 Abs. 2 zweiter Satz, § 38, § 39 Abs. 2, § 39a, § 40, § 41 Abs. 2, § 41b, § 43, § 43a, § 44, § 47, § 51 Abs. 4 und 5, § 59 Abs. 3, § 64, § 68, § 68a, § 70 Abs. 3, § 71, § 96, § 108, § 113, § 115a, § 154 Abs. 2, § 158, § 158a, § 158j, § 158l, §§ 158m bis 158p, § 163, § 164 Abs. 2, §§ 172 bis 176, § 178 Abs. 2 und §§ 178a bis 178n in der Fassung des Bundesgesetzes BGBl. Nr. 509/1994 treten mit 1. Jänner 1995 in Kraft.
+(2) Nicht in der neuen Fassung anzuwenden sind
+- 1. § 1a Abs. 2, § 2 Abs. 2, § 16 Abs. 3, § 18, § 21, § 40, § 41 Abs. 2, § 41b, § 58 Abs. 3, § 59 Abs. 3, § 64, § 68, § 70 Abs. 3, § 96 Abs. 3, § 108, § 113, § 115a, § 158 Abs. 3, § 158a, § 172, § 173, § 174, § 175, § 176, § 178 Abs. 2, § 178d, § 178e, § 178i Abs. 1 und § 178k
+auf Versicherungsverträge, die vor dem 1. Jänner 1995 geschlossen worden sind,
+- 2. § 12,
+wenn die dort genannten Fristen vor dem 1. Jänner 1995 zu laufen begonnen haben,
+- 3. § 43, § 44 und § 47
+auf Rechtshandlungen, die von dem Versicherungsagenten oder ihm gegenüber vor dem 1. Jänner 1995 vorgenommen worden sind,
+- 4. § 158o,
+wenn das Unternehmen vor dem 1. Jänner 1995 veräußert beziehungsweise übernommen worden ist,
+- 5. § 178c
+auf Kostendeckungszusagen, die vor dem 1. Jänner 1995 abgegeben worden sind,
+- 6. § 178i Abs. 2
+auf Zahnversicherungsverträge, die vor dem 1. Jänner 1995 geschlossen worden sind,
+- 7. § 1a Abs. 1 und § 5b,
+wenn der Antrag des Versicherungsnehmers vor dem 1. Jänner 1995 erklärt worden ist, und
+- 8. §§ 38, 39 und 39a,
+wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
+(3) § 8 Abs. 3 ist in der im Abs. 1 bezeichneten Fassung auf Versicherungsverträge anzuwenden, die nach dem 31. März 1994 geschlossen worden sind. Verträge, die vor dem 1. April 1994 geschlossen worden sind, kann der Versicherungsnehmer nach § 8 Abs. 3 jedenfalls ab dem 1. Jänner 2000 mit einer Frist von sechs Monaten kündigen. § 8 Abs. 3 zweiter Satz ist auf Verträge, die vor dem 1. Jänner 1995 geschlossen worden sind, mit der Maßgabe anzuwenden, daß der Versicherer auch die Differenz zwischen der vereinbarten Prämie und der Prämie für Verträge mit einer Laufzeit, die der tatsächlich verstrichenen Laufzeit entspricht, verlangen kann, falls er zur Zeit der Eingebung des Versicherungsvertrags in seinem Tarif eine Prämie für derartige Verträge mit kürzerer Laufzeit vorgesehen hatte.
+(4) Ist in einem Krankenversicherungsvertrag die Zulässigkeit einer Prämienerhöhung oder einer Änderung des Versicherungsschutzes an die Zustimmung der Versicherungsaufsichtsbehörde gebunden, so sind an Stelle dieser Anpassungsbestimmung die §§ 178f bis 178h anzuwenden, wobei eine Anpassung nach den in § 178f Abs. 2 Z 2 bis 6 genannten Anpassungsfaktoren als vereinbart gilt.
+(5) Für § 178m gilt folgendes:
+- 1. Er gilt unbeschränkt für Gruppenversicherte, die nach dem 31. Dezember 1994 in einen zu diesem Zeitpunkt bereits bestehenden Gruppenversicherungsvertrag aufgenommen werden. Für solche Gruppenversicherte kann der Versicherer einen anderen als den im Gruppenversicherungsvertrag vereinbarten Tarif vorsehen.
+- 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
