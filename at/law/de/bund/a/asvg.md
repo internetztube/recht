@@ -4550,6 +4550,14 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 
 § 557. § 308 Abs. 4 Satz 1 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 tritt mit 1. Jänner 1995 in Kraft.
 
+## § 558
+<!-- {"label":"§ 558","id":"NOR12094176","since":"1995-02-23","amended_by":"BGBl. Nr. 132/1995"} -->
+
+§ 558. (1) Die §§ 264 und 459c in der Fassung des Bundesgesetzes BGBl. Nr. 132/1995 sowie die Aufhebung der §§ 267 und 551 Abs. 1 Z 5 und Abs. 15 treten am 1. Jänner 1995 in Kraft.
+(2) § 264 in der Fassung des Bundesgesetzes BGBl. Nr. 132/1995 ist anzuwenden:
+- 1. auf alle Versicherungsfälle des Todes, in denen der Stichtag nach dem 31. Dezember 1994 liegt. In den Fällen des § 264 Abs. 1 Z 4 und 5 ist, sofern der Stichtag der Pension des (der) Verstorbenen vor dem 1. Juli 1993 liegt, § 264 Abs. 1 in der am 30. Juni 1993 geltenden Fassung mit der Maßgabe anzuwenden, daß der Hundertsatz von 60 durch den im § 264 Abs. 1 erster Satz in der ab 1. Jänner 1995 geltenden Fassung genannten Hundertsatz ersetzt wird;
+- 2. auf die gemäß § 258 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14 der 36. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 282/1981, gebührenden Witwerpensionen, in denen der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist, mit Ausnahme der im Art. II Abs. 9 der 36. Novelle zum Allgemeinen Sozialversicherungsgesetz bezeichneten Pensionen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
