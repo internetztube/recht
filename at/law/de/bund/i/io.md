@@ -1727,6 +1727,19 @@ Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage 
 **Ausländische Maßnahmen**
 §180. Für die Anerkennung von Maßnahmen, die im Ausland im Rahmen eines dem österreichischen Konkursverfahren entsprechenden Verfahren getroffen werden, insbesondere für Entscheidungen, mit denen ein Organ bestellt oder unmittelbar über im Inland gelegenes Vermögen verfügt wird, gelten §§79 bis 82, 84 EO.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12160292","since":"1993-12-31"} -->
+
+**Artikel IV**
+**Inkrafttreten Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 974/1993, zu den §§ 5, 12a, 43, 141, 154, 156, 181 bis 218, RGBl. Nr. 337/1914)**
+(1) Art. I und III dieses Bundesgesetzes treten mit 1. Jänner 1995, Art. II tritt mit 1. Jänner 1994 in Kraft.
+(2) Art. I und III sind auf Verfahren anzuwenden, die nach dem 31. Dezember 1994 eingeleitet werden.
+(3) Ist am 1. Jänner 1995 ein Konkursverfahren bereits anhängig, so gilt folgendes:
+- 1. Ab diesem Zeitpunkt können Anträge auf Annahme eines Zahlungsplans und auf Einleitung eines Abschöpfungsverfahrens gestellt werden. §§ 199 bis 216 KO sind anzuwenden.
+- 2. Stellt der Gemeinschuldner ab 1. Jänner 1995 den Antrag auf Abschließung eines Zwangsausgleichs, so sind §§ 141, 154 und 156 KO in der Fassung des Art. I anzuwenden.
+(4) Ein Konkursantrag einer natürlichen Person ist nicht deshalb unzulässig, weil vor dem Inkrafttreten dieses Bundesgesetzes ein Konkurs aufgehoben oder ein Konkursantrag mangels eines zur Deckung der Kosten des Konkursverfahrens hinreichenden Vermögens abgewiesen wurde. § 142 Z 1 KO ist nicht anzuwenden.
+
 ## Art. 11 § 8
 <!-- {"label":"Art. 11 § 8","id":"NOR12160180","since":"1983-01-01"} -->
 
