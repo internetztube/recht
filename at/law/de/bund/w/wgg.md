@@ -36,6 +36,15 @@ language_status: "official"
 - 3. vor dem 1. Oktober 1992 nicht unter Anwendung des § 24 Abs. 1 MRG,
 so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen dieses Bundesgesetzes nur dann, wenn alle Wärmeabnehmer mit dem Wärmeabgeber dies schriftlich vereinbaren.
 
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR12148567","since":"1993-04-21","amended_by":"BGBl. Nr. 253/1993"} -->
+
+**ARTIKEL I**
+**Gegenstand und Anwendungsbereich des Gesetzes**
+§ 1. (1) Bauvereinigungen in den Rechtsformen einer Genossenschaft, einer Gesellschaft mit beschränkter Haftung und einer Aktiengesellschaft, die ihren Sitz im Inland haben, sind von der Landesregierung als gemeinnützig anzuerkennen, wenn sie die in den Bestimmungen dieses Bundesgesetzes vorgesehenen Bedingungen erfüllen.
+(2) Bauvereinigungen, die auf Grund dieses Bundesgesetzes als gemeinnützig anerkannt wurden, haben ihre Tätigkeit unmittelbar auf die Erfüllung dem Gemeinwohl dienender Aufgaben des Wohnungs- und Siedlungswesens zu richten, ihr Vermögen der Erfüllung solcher Aufgaben zu widmen und ihren Geschäftsbetrieb regelmäßig prüfen und überwachen zu lassen. Auf gemeinnützige Bauvereinigungen finden die Bestimmungen der Gewerbeordnung 1973, BGBl. Nr. 50/1974, keine Anwendung.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 253/1993)
+
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12148568","since":"1985-01-01","amended_by":"BGBl. Nr. 482/1984"} -->
 
@@ -73,6 +82,31 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 (2) Das Mindeststammkapital einer Bauvereinigung in der Rechtsform einer Gesellschaft mit beschränkter Haftung sowie das Mindestgrundkapital einer Bauvereinigung in der Rechtsform einer Aktiengesellschaft muß voll eingezahlt sein. Die Aktien müssen auf Namen lauten. Die Umwandlung dieser Aktien in Inhaberaktien muß im Gesellschaftsvertrag ausgeschlossen sein.
 (3) Die Übertragung von Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung oder die Übertragung von Aktien muß an die Zustimmung des Aufsichtsrates gebunden sein.
 
+## Art. 1 § 7
+<!-- {"label":"Art. 1 § 7","id":"NOR12148573","since":"1993-04-21","amended_by":"BGBl. Nr. 253/1993"} -->
+
+**Geschäftskreis**
+§ 7. (1) Die Bauvereinigung hat sich nach ihrem Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) und tatsächlich mit der Errichtung und Verwaltung von Wohnungen mit einer Nutzfläche von höchstens 150 m2 mit normaler Ausstattung, von Eigenheimen mit höchstens zwei Wohnungen dieser Art und von Heimen im eigenen Namen im Inland zu befassen und ihr Eigenkapital vornehmlich für diesen Zweck einzusetzen. Mit der Errichtung und Verwaltung zusammhängende (Anm.: richtig: zusammenhängende) Geschäfte und Tätigkeiten können auch für andere gemeinnützige Bauvereinigungen vorgenommen werden. Die Verwaltung schließt die Instandhaltung und Instandsetzung samt der Einrichtung von Hauswerkstätten zur Durchführung laufender kleinerer Instandhaltungs- und Instandsetzungsarbeiten im Umfang des nötigen Bedarfs sowie die Verbesserung mit ein. Die Bauvereinigung kann sich ferner mit Sanierungen größeren Umfanges befassen.
+(2) Die Verwaltung erstreckt sich auch auf Wohnhäuser, Eigenheime, Wohn-, Geschäfts- und Büroräume, Gemeinschaftseinrichtungen, Einstellplätze (Garagen), Abstellplätze oder Heime, welche von einer gemeinnützigen Bauvereinigung, einer Gebietskörperschaft oder einem Unternehmen, das mindestens zu 50 v. H. im Eigentum einer Gebietskörperschaft steht, errichtet oder erworben wurden.
+(3) Die Bauvereinigung hat überwiegend die in Abs. 1 und 2 genannten Geschäfte zu betreiben. Neben diesen Geschäften darf die Bauvereinigung unbeschadet des Abs. 4 nachfolgende Geschäfte im Inland betreiben:
+- 1. die Errichtung von Wohnungen und Eigenheimen im Sinne des Abs. 1 sowie von Heimen im fremden Namen;
+- 2. die Errichtung von Geschäftsräumen im eigenen oder fremden Namen im Zuge der Errichtung von Wohnungen, Eigenheimen oder Heimen, sofern die Nutzfläche (§ 16) aller Geschäftsräume eines Bauvorhabens ein Drittel der Gesamtnutzfläche nicht übersteigt oder, falls ein dieses Maß übersteigender Anteil an Geschäftsräumen baubehördlich vorgeschrieben ist, die Nutzflächen der Wohnungen überwiegen;
+- 3. die Errichtung von Einstellplätzen (Garagen) oder Abstellplätzen im eigenen oder fremden Namen, soweit sie überwiegend zur Befriedigung des Bedarfs der Benützer der in Abs. 1 oder in diesem Absatz genannten Räumlichkeiten dienen;
+- 4. die Errichtung, Erwerbung und den Betrieb von Gemeinschaftseinrichtungen, die den Bewohnern der von der Bauvereinigung errichteten oder verwalteten Wohnungen dienen, einschließlich der von der Bauvereinigung zur Verwaltung benötigten Räumlichkeiten sowie die Errichtung und Erwerbung von Gemeinschaftseinrichtungen zur Befriedigung des Bedarfs der Wohnbevölkerung, soweit der Betrieb dieser Einrichtungen nicht den Bestimmungen der Gewerbeordnung 1973 unterliegt;
+- 5. die Übernahme von aus öffentlichen Mitteln geförderten Aufgaben der Wohnhaussanierung, von Maßnahmen der Stadt- oder Dorferneuerung insbesondere im Rahmen von Stadt- oder Dorferneuerungsplänen von Gemeinden und von Assanierungen und Aufgaben nach dem Stadterneuerungsgesetz BGBl. Nr. 287/1974;
+- 6. alle Rechtsgeschäfte, die mit der Errichtung, Erwerbung, Finanzierung und Überlassung ihrer Bauten und Anlagen in dem üblichen Rahmen ordnungsmäßiger Wohnungswirtschaft zusammenhängen, insbesondere den Erwerb, die Belastung und Übertragung von Grundstücken und Baurechten oder die Einräumung des Wohnungseigentums und die Aufnahme von Zwischenkrediten und Baudarlehen;
+- 7. die Entgegennahme von Geldern von Genossenschaftern, Gesellschaftern und Aktionären auch in Form von Darlehen, Einlagen und dergleichen;
+- 8. den Erwerb von Baustoffen und Ausstattungsgegenständen, die zur Errichtung von Baulichkeiten gemäß Abs. 1 und den Z. 1 und 2 dieses Absatzes oder zur Instandhaltung, Instandsetzung und Verbesserung von verwalteten Baulichkeiten bestimmt sind;
+- 9. die Beteiligung an gemeinnützigen Bauvereinigungen sowie die Mitgliedschaft bei Vereinigungen, deren Tätigkeit auf die Förderung des Wohnungs- und Siedlungswesens gerichtet ist;
+- 10. die Beteiligung an Banken in der Rechtsform der Genossenschaft mit beschränkter Haftung, soweit sie im gegebenen Falle zur Kreditbeschaffung für die Bauvereinigung erforderlich ist, sowie die Beteiligung an Bausparkassen und den Abschluß von Bausparverträgen als Bausparer;
+- 11. die Einrichtung von Stellen, die sich unentgeltlich mit der Auskunftserteilung über Bauvorhaben und über bestehende Bauten gemeinnütziger Bauvereinigungen und mit der Information von Wohnungsuchenden und Wohnungsinhabern (Mitgliedern) über rechtliche, technische und finanzielle Belange befassen.
+(4) Andere im Rahmen ordnungsmäßiger Wirtschaftsführung notwendig werdende Geschäfte einer Bauvereinigung als die in den Abs. 1 bis 3 angeführten bedürfen der Zustimmung der Landesregierung. Der Beteiligung einer gemeinnützigen Bauvereinigung an anderen als den in Abs. 3 Z. 9 und 10 angeführten Unternehmungen darf die Landesregierung nur zustimmen, wenn
+- 1. dies zur Durchführung der Aufgaben der Bauvereinigung erforderlich ist,
+- 2. die Unternehmung in der Rechtsform einer Kapitalgesellschaft errichtet ist und
+- 3. das Kapital der Bauvereinigung durch die Beteiligung nicht übermäßig gebunden wird.
+(5) Hat eine Bauvereinigung Wohnungen im eigenen Namen tatsächlich errichtet und muß sie diese Tätigkeit später wegen Fehlens der wirtschaftlichen Voraussetzungen (Wohnungsbedarf oder Finanzierungsmöglichkeit) zeitweise einstellen, so hat sie bei der Landesregierung einen Antrag auf Bewilligung der Unterbrechung der Bautätigkeit einzubringen. Die Landesregierung kann nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzlandesdirektion einen Zeitraum von höchstens fünf Jahren festlegen, innerhalb dessen die Bautätigkeit unterbrochen werden darf.
+(6) Verfügt eine Bauvereinigung über Eigenkapital, das nicht zur Deckung langfristiger Vermögensbestände oder der vorausschauenden Sicherung des laufenden Geschäftsbetriebes und sich daraus ergebender Finanzierungserfordernisse verwendet wurde, so hat sie dieses Eigenkapital (Reservekapital) innerhalb der folgenden fünf Geschäftsjahre für Geschäfte im Sinne der Abs. 1 bis 3 zu verwenden. In diesen Zeitraum werden Geschäftsjahre, für die im Sinne des Abs. 5 von der Landesregierung festgelegt wurde, daß die Bautätigkeit unterbrochen werden darf, nicht eingerechnet.
+
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12148574","since":"1979-03-31"} -->
 
@@ -94,6 +128,23 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 (4) Der Aufsichtsrat kann mit Beschluß, dem mindestens drei Viertel der stimmberechtigten Mitglieder zugestimmt haben, den Vorstand oder die Geschäftsführung ermächtigen, innerhalb eines bestimmten Zeitraumes summenmäßig begrenzte Geschäfte der im Abs. 3 genannten Art mit einer oder mehreren der im Abs. 1 genannten Personen abzuschließen. Der Beschluß ist nur solange wirksam, als in den Aufsichtsrat kein neues Mitglied eintritt.
 (5) Rechtsgeschäfte der im Abs. 3 bezeichneten Art dürfen mit Personen im Sinne des Abs. 1, die dem Vorstand oder dem Aufsichtsrat der Bauvereinigung angehören, nicht abgeschlossen werden. Solche Rechtsgeschäfte sind rechtsunwirksam.
 (6) Die Bestimmungen der Abs. 1 bis 5 gelten nicht für Bauvereinigungen von Unternehmen im Sinne des Abs. 1, die ihre Tätigkeit auf die Errichtung von Wohnungen für Dienstnehmer des eigenen Unternehmens beschränken. Gemeinnützige Bauvereinigungen, Gebietskörperschaften und juristische Personen, deren sich Gebietskörperschaften zur Verwaltung ihrer Beteiligungen bedienen, zählen nicht zum Personenkreis gemäß Abs. 1.
+
+## Art. 1 § 10
+<!-- {"label":"Art. 1 § 10","id":"NOR12148576","since":"1993-04-21","amended_by":"BGBl. Nr. 253/1993"} -->
+
+**Vermögensrechtliche Behandlung der Mitglieder**
+§ 10. (1) Vom jährlichen Gewinn darf insgesamt nur ein Betrag ausgeschüttet werden, der, bezogen auf die Summe der eingezahlten Genossenschaftsanteile (Stammkapital, Grundkapital), den Eckzinssatz gemäß § 20 des Kreditwesengesetzes, BGBl. Nr. 63/1979, um nicht mehr als 1 v. H. übersteigt. Überdies dürfen die Mitglieder (Genossenschafter, Gesellschafter) vermögensrechtliche Vorteile nur in dem Umfang erhalten, als diese als angemessene Gegenleistung für eine besondere von ihnen erbrachte geldwerte Leistung anzusehen sind.
+(2) Mitglieder (Genossenschafter, Gesellschafter) einer Bauvereinigung dürfen im Falle ihres Ausscheidens nicht mehr als die eingezahlten Einlagen und ihren Anteil am verteilbaren Gewinn erhalten.
+(3) Im Fall der Auflösung der Bauvereinigung dürfen deren Mitglieder (Genossenschafter, Gesellschafter) nicht mehr als die von ihnen eingezahlten Einlagen und ihren Anteil am verteilbaren Gewinn erhalten.
+(4) Als eingezahlt im Sinne der Abs. 1 bis 3 gelten nicht die aus einer Kapitalberichtigung stammenden Beträge.
+
+## Art. 1 § 11
+<!-- {"label":"Art. 1 § 11","id":"NOR12148577","since":"1993-04-21","amended_by":"BGBl. Nr. 253/1993"} -->
+
+**Behandlung des Vermögens bei Auflösung der Bauvereinigung**
+§ 11. (1) Bei Auflösung einer Bauvereinigung ist das nach Rückzahlung der Anteile an die Mitglieder (Gesellschafter, Genossenschafter) verbleibende Restvermögen für Zwecke des gemeinnützigen Wohnungswesens zu verwenden.
+(2) Die Bestimmungen über die Verwendung des Restvermögens trifft die Landesregierung nach Anhörung der Organe der zu liquidierenden Bauvereinigung, des zuständigen Revisionsverbandes und der nach dem Sitz der zu liquidierenden Bauvereinigung zuständigen Finanzlandesdirektion unter Bedachtnahme auf die Bestimmungen des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung). Der Rechtsträger, dem das Restvermögen zufällt, hat Rechte und Verpflichtungen, insbesondere jene, die sich aus den §§ 14 und 17 ergeben, zu übernehmen.
+(3) Verschmelzungsverträge einer Bauvereinigung mit anderen Unternehmungen sind rechtsunwirksam, wenn die aufnehmende oder neugebildete Unternehmung nicht gemeinnützig auf Grund dieses Bundesgesetzes ist.
 
 ## Art. 1 § 12
 <!-- {"label":"Art. 1 § 12","id":"NOR12148578","since":"1979-03-31"} -->
@@ -366,6 +417,27 @@ Der Betrag nach Z. 1 ist bei erstmaliger Festsetzung des Entgelts im Ausmaß von
 - 5. Die Bauvereinigung ist verpflichtet, die Landesregierung so zeitgerecht von der Anberaumung einer General- oder Hauptversammlung zu verständigen, daß sie zu dieser einen Vertreter ohne Stimmrecht entsenden kann. Der Vertreter ist auf sein Verlangen zu hören.
 - 6. Die Auflösung der Bauvereinigung sowie jede Veränderung im Vorstand, in der Geschäftsführung und im Aufsichtsrat sowie jede Änderung des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung) ist dem Revisionsverband und der Landesregierung unverzüglich bekanntzugeben.
 
+## Art. 1 § 28
+<!-- {"label":"Art. 1 § 28","id":"NOR12148598","since":"1993-04-21","amended_by":"BGBl. Nr. 253/1993"} -->
+
+**Überwachung und Durchführung der Prüfung**
+§ 28. (1) Für die Durchführung der Prüfung (§ 5) von Genossenschaften gelten die Vorschriften des Gesetzes vom 10. Juni 1903, betreffend die Revision der Erwerbs- und Wirtschaftsgenossenschaften und anderer Vereine, mit den in den nachstehenden Absätzen angeführten Ergänzungen und Abweichungen; auch bei Bauvereinigungen in der Rechtsform einer Gesellschaft mit beschränkter Haftung und in der Rechtsform der Aktiengesellschaft hat die Prüfung diesen Vorschriften zu entsprechen.
+(2) Der Leiter der Prüfungsstelle wird auf Vorschlag des Obmannes von der Generalversammlung bestellt. Maßgebend für die Tätigkeit der Prüfer sind neben den Bestimmungen dieses Bundesgesetzes die einschlägigen Gesetze und sonstigen Vorschriften, die Prüfungsrichtlinien und der Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) der zu prüfenden Bauvereinigung. Der Beginn und der Schluß der Prüfung ist vom Prüfer der für die zu prüfende Bauvereinigung zuständigen Landesregierung unverzüglich zu melden.
+(3) Die regelmäßige Prüfung im Sinne dieses Bundesgesetzes bei Bauvereinigungen in der Rechtsform der Genossenschaft ist in zeitlichen Abständen von höchstens zwei Jahren durchzuführen. Bei Bauvereinigungen in der Rechtsform der Gesellschaft mit beschränkter Haftung oder der Aktiengesellschaft ist die Prüfung alljährlich vor Feststellung des Jahresabschlusses durchzuführen. Er ist unter Einbeziehung der Buchführung und des Lageberichtes zu prüfen und unter Anwendung der Vorschrift des § 274 HGB mit einem Bestätigungsvermerk zu versehen. Hat keine Prüfung stattgefunden, so darf der Jahresabschluß nicht festgestellt werden; ein trotzdem festgestellter Jahresabschluß ist rechtsunwirksam.
+(4) Die Prüfung hat sich unbeschadet der Bestimmungen des § 3 Abs. 2 letzter Satz des Gesetzes vom 10. Juni 1903, betreffend die Revision der Erwerbs- und Wirtschaftsgenossenschaften und anderer Vereine, auch auf die Einhaltung der §§ 3 bis 27 zu erstrecken.
+(5) Der Revisionsverband hat, wenn er es für erforderlich hält oder wenn es die Landesregierung verlangt, auch außerordentliche Prüfungen durchzuführen.
+(6) Stellt die Bauvereinigung die in den Prüfungsberichten festgestellten Mängel innerhalb einer angemessenen Frist nicht ab, ist dies der Landesregierung mitzuteilen.
+(7) Die Prüfungsberichte sind vom Revisionsverband spätestens drei Monate nach Beendigung der Prüfung der Landesregierung und der zuständigen Finanzlandesdirektion vorzulegen. Wenn behördliche Maßnahmen dringend erforderlich erscheinen, ist das Prüfungsergebnis unverzüglich der Landesregierung und der zuständigen Finanzlandesdirektion mitzuteilen.
+(8) Den Prüfungsberichten ist ein Auszug anzuschließen, der in übersichtlicher Form folgende Angaben über die geprüfte Bauvereinigung enthält:
+- 1. den letzten geprüften Jahresabschluß mit dem Bestätigungs- oder Prüfungsvermerk und dem Gebarungsvermerk,
+- 2. gegebenenfalls die Gründe, die zu einer Einschränkung oder Versagung des Bestätigungs- bzw. Prüfungsvermerkes oder des Gebarungsvermerkes geführt haben,
+- 3. die Namen der Mitglieder des Vorstandes bzw. der Geschäftsführer und die Namen der Mitglieder des Aufsichtsrates im Zeitpunkt der Prüfung,
+- 4. die Zahl der verwalteten Wohnungen zum Bilanzstichtag,
+- 5. die Zahl der im letzten Jahr, auf das sich die Prüfung bezieht, und in den beiden diesem vorangegangenen Jahren fertiggestellten Wohnungen,
+- 6. die Feststellung, ob die Entgelts- oder Preisbildung nach § 13 Abs. 4 erfolgt und sich daraus allenfalls ergebende Überschüsse zur Erfüllung der Aufgaben des § 7 Abs. 1 verwendet wurden.
+- 7. die Höhe des Eigenkapitalanteils, der sich gemäß § 7 Abs. 6 errechnet.
+(9) Die Kosten der Prüfungen durch den Revisionsverband einschließlich der Prüfungen gemäß § 29 Abs. 2 sind von der Bauvereinigung zu tragen.
+
 ## Art. 1 § 29
 <!-- {"label":"Art. 1 § 29","id":"NOR12148599","since":"1985-01-01","amended_by":"BGBl. Nr. 482/1984"} -->
 
@@ -425,6 +497,18 @@ Der Betrag nach Z. 1 ist bei erstmaliger Festsetzung des Entgelts im Ausmaß von
 (3) Die Landesregierung kann von der Entziehung der Anerkennung der Gemeinnützigkeit absehen, wenn die Mitglieder des Vorstandes oder des Aufsichtsrates oder die Geschäftsführer, welche den Entziehungsgrund vorsätzlich oder grob fahrlässig herbeigeführt haben, nach Aufforderung durch die Landesregierung binnen angemessener Frist ihrer Funktion enthoben worden sind.
 (4) Die Landesregierung hat den Spruch des Bescheides, mit dem die Anerkennung entzogen wurde, auf Kosten der Bauvereinigung im Amtsblatt zu veröffentlichen.
 
+## Art. 1 § 36
+<!-- {"label":"Art. 1 § 36","id":"NOR12148606","since":"1993-04-21","amended_by":"BGBl. Nr. 253/1993"} -->
+
+**Rechtswirkung der Entziehung**
+§ 36. (1) Bei Entziehung der Anerkennung hat die Landesregierung nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzlandesdirektion der Bauvereinigung eine Geldleistung aufzuerlegen. Diese Geldleistung ist mit einem Betrag von 50 vH des Eigenkapitals zu bemessen, welches in der Bilanz für das der Rechtskraft der Entziehung vorangegangene Geschäftsjahr ausgewiesen ist. Wurde für dieses Geschäftsjahr noch keine Bilanz erstellt, so ist die Landesregierung berechtigt, eine solche auf Kosten der Bauvereinigung erstellen zu lassen. Die Erfüllung dieser Leistung kann im Verwaltungswege erzwungen werden. Die erbrachte Geldleistung ist von der Landesregierung für Zwecke des gemeinnützigen Wohnungswesens zu verwenden.
+(2) Ist einer Bauvereinigung die Anerkennung versagt oder entzogen worden, so kann sie einen neuerlichen Antrag auf Anerkennung erst stellen, wenn seit der Rechtskraft des Bescheides, mit dem die Anerkennung versagt oder entzogen worden ist, zwei Jahre vergangen sind.
+
+## Art. 1 § 36a
+<!-- {"label":"Art. 1 § 36a","id":"NOR12148607","since":"1993-04-21","amended_by":"BGBl. Nr. 253/1993"} -->
+
+§ 36a. Soweit eine als gemeinnützig anerkannte Bauvereinigung für Einkünfte aus der Verwaltung von Eigenkapital im Sinne des § 7 Abs. 6 dieses Bundesgesetzes nach Maßgabe des Körperschaftsteuergesetzes 1988 unbeschränkt steuerpflichtig wurde, ist das betreffende Aufkommen an Körperschaftsteuer auf das Land aufzuteilen, in dem die Bauvereinigung ihren Sitz hat. Diese Erträge sind für Zwecke des gemeinnützigen Wohnungswesens zu verwenden.
+
 ## Art. 1 § 37
 <!-- {"label":"Art. 1 § 37","id":"NOR12148608","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
@@ -454,10 +538,14 @@ Der Betrag nach Z. 1 ist bei erstmaliger Festsetzung des Entgelts im Ausmaß von
 (2) Wenn in Bundesgesetzen auf Vorschriften verwiesen wird, die gemäß Abs. 1 ihre Gültigkeit verlieren, so treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes; dies gilt nicht für den Bereich des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12148612","since":"1980-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12162009","since":"1993-04-21"} -->
 
-**ARTIKEL II**
-(Anm.: Änderung des Wohnbauförderungsgesetzes 1968, BGBl. Nr. 280/1967)
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 253/1993, zu § 7, BGBl. Nr. 139/1979)**
+Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, wird wie folgt geändert:
+(Anm.: Z 1 und 2 es folgen die Änderungen des Körperschaftsteuergesetzes)
+(Anm.: Z 3 lit. a Bezugszeitraum zum Körperschaftsteuergesetz)
+  - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12148613","since":"1979-03-31"} -->
@@ -499,3 +587,13 @@ ____________________
 - 3. Am 1. März 1991 bei Gericht (der Gemeinde, § 39 des Mietrechtsgesetzes) anhängige Verfahren sind nach den bisherigen Vorschriften durchzuführen.
 (4) Die Bestimmungen des Art. I Z 5, 6 und 7sowie des Art. III Z 1 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1991 beginnen. Eine Verordnung gemäß § 23 Abs. 4 des Wohnungsgemeinnützigkeitsgesetzes kann jedoch bereits ab 1. März 1991 erlassen werden.
 (Anm.: Abs. 5 Vollziehung)
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12162010","since":"1993-04-21"} -->
+
+**Artikel VI**
+**Wohnungsgemeinnützigkeitsgesetz 1979**
+**(Anm.: aus BGBl. Nr. 253/1993, zu den §§ 1, 7 und 28, BGBl. Nr. 139/1979)**
+Das Wohnungsgemeinnützigkeitsgesetz, zuletzt geändert durch BGBl. Nr. 68/1991, wird wie folgt geändert:
+(Anm.: Es folgen die Änderungen)
+- 13. Z 1 und 4 sind erstmalig für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1992, Z 8 und 9 erstmalig auf Geschäftsjahre, die nach dem 31. Dezember 1991 beginnen. Für die Umsatzsteuer ist Z 1 auf Leistungen anzuwenden, die nach dem 31. Dezember 1992 ausgeführt werden.
