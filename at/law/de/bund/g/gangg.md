@@ -144,13 +144,12 @@ language_status: "official"
 § 19. Kündigungen müssen bei sonstiger Unwirksamkeit schriftlich erklärt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12092523","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 20","id":"NOR40009761","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-§ 20. (1) Während der Kündigungsfrist sind dem Dienstnehmer auf sein Verlangen wöchentlich zwei, im ganzen jedoch nicht mehr als 21 Werktage ohne Schmälerung des Entgelts freizugeben. Der Dienstnehmer hat die Wahl, ob ihm die Tage einzeln oder bis zum Höchstausmaß von sechs Werktagen innerhalb sechs Wochen in unmittelbarer Aufeinanderfolge zu gewähren sind. Bei Kündigung durch den Dienstnehmer besteht der Anspruch mindestens im halben Ausmaß. Ergibt diese Berechnung Bruchteile von Tagen, sind diese auf ganze Tage aufzurunden.
-(2) Ansprüche nach Abs. 1 bestehen nicht
-- 1. bei Kündigung durch den Dienstnehmer wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung;
-- 2. bei Kündigung durch den Dienstgeber, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
-(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Pension gemäß § 253c des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung.
+**Freizeit während der Kündigungsfrist**
+§ 20. (1) Bei Kündigung durch den Dienstgeber ist dem Dienstnehmer während der Kündigungsfrist auf sein Verlangen wöchentlich mindestens ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit ohne Schmälerung des Entgelts freizugeben.
+(2) Ansprüche nach Abs. 1 bestehen nicht, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde.
+(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
 (4) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## § 21
