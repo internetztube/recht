@@ -64,6 +64,24 @@ Unberührt bleiben die Vorschriften des bürgerlichen Rechtes:
 **Artikel VIII.**
 Unberührt bleiben die Bestimmungen der Staatsverträge, nach welchen die Consularfunctionäre auswärtiger Staaten als Zeugen in ihrer Wohnung abzuhören oder zur schriftlichen Abgabe des Zeugnisses zugelassen sind.
 
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40030112","since":"2003-01-01"} -->
+
+**Artikel X**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu Art. XXXVI, RGBl. Nr. 112/1895)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR40030114","since":"2003-01-01"} -->
+
+**Artikel XI**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: Zu Art. XXXVI, RGBl. Nr. 112/1895)**
+(1) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 2003 in Kraft.
+(2) Art. I (JN), Art. II Z 1 bis 8 (§§ 22, 23, 24, 27, 31, 45, 59, 65 ZPO), Z 9 (§ 73 ZPO), Z 19 (§ 198 ZPO), Z 22 bis 24 (§§ 207, 208, 210 ZPO), Z 30 bis 46 lit. a (§§ 225 Abs. 2, 229, 230, 231, 237, 239 bis 251, 257 bis 261, 273, 277, 278 Abs. 1 ZPO), Z 47 bis 49 (§§ 279, 283, 291 ZPO), Z 54 bis 61 (§§ 394 bis 397a, 398, 399, 402 ZPO), Z 65 (§ 434 ZPO), Z 66 lit. a und c (§ 440 Abs. 1 und 4 ZPO), Z 67 bis 72 (§§ 441, 442, 442a, 444, 448, 448a bis 453a ZPO), Z 73 lit. a (§ 460 Z 2 ZPO), Z 74 (§ 498 ZPO), Z 76 bis 78 (§ 522, 552, 571 ZPO) und Art. III Z 2 (§ 11a ASGG), Z 8 und 9 (§§ 59, 62 ASGG), Z 11 (§ 85 ASGG) sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 31. Dezember 2002 bei Gericht eingelangt ist.
+(Anm.: Abs. 3 bis 10 betreffen andere Rechtsvorschriften)
+
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12020084","since":"1895-09-23"} -->
 
@@ -270,10 +288,10 @@ Die Bestimmungen der Civilprocessordnung über Rechtsanwälte und deren Stellver
 Für den Verkehr der Gerichte mit den im Auslande befindlichen Behörden und Parteien sind die in den bestehenden und in Hinkunft zu erlassenden Anordnungen (Staatsverträge, Regierungserklärungen, Ministerialverordnungen) enthaltenen näheren Bestimmungen maßgebend.
 
 ## Art. 36
-<!-- {"label":"Art. 36","id":"NOR12020110","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"Art. 36","id":"NOR40030111","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 **Artikel XXXVI.**
-Die Vorschriften der Zivilprozeßordnung über die Gerichtsferien finden keine Anwendung auf die Angelegenheiten des strafgerichtlichen und des außerstreitigen Verfahrens. Das Gericht kann jedoch während der Gerichtsferien in Angelegenheiten des außerstreitigen Verfahrens, mit Ausnahme von Grundbuchssachen, Entscheidungen oder Verfügungen unterlassen, soweit eine schleunige Erledigung nicht erforderlich ist.
+Die Vorschriften der Zivilprozeßordnung über die verhandlungsfreie Zeit finden keine Anwendung auf die Angelegenheiten des strafgerichtlichen und des außerstreitigen Verfahrens. Das Gericht kann jedoch während der verhandlungsfreien Zeit in Angelegenheiten des außerstreitigen Verfahrens, mit Ausnahme von Grundbuchssachen, Entscheidungen oder Verfügungen unterlassen, soweit eine schleunige Erledigung nicht erforderlich ist.
 
 ## Art. 37
 <!-- {"label":"Art. 37","id":"NOR12020111","since":"1895-09-23"} -->
