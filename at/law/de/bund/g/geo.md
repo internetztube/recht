@@ -749,6 +749,26 @@ Für die Richtigkeit der Ausfertigung der Leiter der Geschäftsabteilung:
 (2) Spalte 1 des Reisetagebuches enthält die fortlaufende, jährlich mit 1 beginnende Zahl. In Spalte 4 ist die Zeit des Beginnes und der Beendigung der auswärtigen Dienstverrichtungen anzuführen; in Spalte 6 ist die Berechnung der Gebühr durch Anführung ihrer einzelnen Bestandteile und der Endsumme darzustellen. Wenn der Buchhaltung des Oberlandesgerichtes eine Reiserechnung eingesendet wird, genügt es, statt der Eintragungen in Spalten 4 und 6 in der Bemerkungsspalte auf diese Rechnung durch die Buchstaben RR zu verweisen.
 (3) Der Oberlandesgerichtspräsident kann anordnen, daß die Reisetagebücher einzelner oder aller Gerichte jährlich oder in anderen Zeitabschnitten im Dienstwege zur Prüfung vorgelegt werden.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR12003920","since":"1975-08-01"} -->
+
+§ 75. (Anm.: Aufgehoben durch § 19 Z 3, BGBl. Nr. 413/1975)
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12003921","since":"1975-08-01"} -->
+
+§ 76. (Anm.: Aufgehoben durch § 19 Z 3, BGBl. Nr. 413/1975)
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12003922","since":"1975-08-01"} -->
+
+§ 77. (Anm.: Aufgehoben durch § 19 Z 3, BGBl. Nr. 413/1975)
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12003923","since":"1975-08-01"} -->
+
+§ 78. (Anm.: Aufgehoben durch § 19 Z 3, BGBl. Nr. 413/1975)
+
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12003927","since":"1975-05-01","amended_by":"BGBl. Nr. 137/1975"} -->
 
