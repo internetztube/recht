@@ -778,6 +778,13 @@ Der Präsident des Nationalrates verfügt auf Grund der genehmigten Amtlichen Pr
 **§ 85**
 Eine Teiländerung der Bundesverfassung ist nach Beendigung des Verfahrens gemäß Art. 42 B-VG, jedoch vor der Beurkundung durch den Bundespräsidenten, einer Abstimmung des gesamten Bundesvolkes zu unterziehen, wenn dies von einem Drittel der Abgeordneten verlangt wird.
 
+## § 86
+<!-- {"label":"§ 86","id":"NOR12008363","since":"1976-07-01"} -->
+
+**§ 86**
+(1) Ein Drittel der Abgeordneten kann gemäß Art. 140 Abs. 1 B-VG begehren, daß entweder ein Bundesgesetz seinem ganzen Inhalte nach oder daß bestimmte Stellen eines solchen Gesetzes vom Verfassungsgerichtshof als verfassungswidrig aufgehoben werden. Das Begehren hat die gegen die Verfassungsmäßigkeit des Bundesgesetzes sprechenden Bedenken im einzelnen darzulegen.
+(2) Die Abgeordneten, die ein Begehren im Sinne des Abs. 1 gestellt haben, haben außerdem einen oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40264993","since":"1975-10-01"} -->
 
