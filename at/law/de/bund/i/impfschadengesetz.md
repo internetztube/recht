@@ -110,6 +110,11 @@ zu leisten.
 
 § 8a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 8b
+<!-- {"label":"§ 8b","id":"NOR12141074","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+§ 8b. Versorgungsberechtigten, die im August 1998 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im August 1998 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte im Jahr 1998 Anspruch auf eine zusätzliche Ausgleichszulage nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 1 950 S und für die übrigen Versorgungsberechtigten 1 300 S. Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten nicht als Einkommen im Sinne des § 25 des Heeresversorgungsgesetzes.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12141075","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
 
