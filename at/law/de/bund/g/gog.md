@@ -98,33 +98,33 @@ In Ansehung der Ernennung des Kanzlei- und Dienerpersonales des Obersten Gericht
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12012663","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-**Zweiter Abschnitt.**
-Gerichte Bezirksgerichte.
-§. 24.
-Jedes Bezirksgericht ist mit einem Bezirksrichter (Vorsteher des Bezirksgerichtes) und der erforderlichen Anzahl von Einzelrichtern besetzt; außerdem sind nach Bedarf richterliche Hilfsbeamte zu bestellen.
-Als Vorsteher der Bezirksgerichte können aus dem Status der Bezirksrichter, und zwar auch für mehr als ein Drittheil der für jeden Oberlandesgerichtssprengel jeweilig systemisierten Bezirksrichterstellen (Gesetz vom 3. Juni 1894, R. G. Bl. Nr. 106, betreffend die Einreihung eines Theiles der Bezirksrichter in die VII. Rangsclasse), Landesgerichtsräthe bestellt werden.
+Zweiter Abschnitt.
+Gerichte
+Bezirksgerichte.
+§ 24. (1) Bei den Bezirksgerichten wird die Gerichtsbarkeit durch den Vorsteher und gegebenenfalls durch Richter des Bezirksgerichtes ausgeübt. Außerdem werden nach Bedarf Rechtspfleger bestellt.
+(2) Inwieweit die Gerichtsbarkeit bei den Bezirksgerichten auch durch Richter des Gerichtshofes erster Instanz ausgeübt werden kann, bestimmt sich nach § 77 Abs. 3, 4, 6 und 7 des Richterdienstgesetzes, BGBl. Nr. 305/1961.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12012664","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-§. 25.
-(1) Dem Vorsteher des Bezirksgerichtes steht die Ausübung der dem Bezirksgerichte zukommenden Gerichtsbarkeit zu; außerdem obliegt ihm die allgemeine Dienstaufsicht. Die Einzelrichter werden auf Vorschlag des Präsidenten des Oberlandesgerichtes vom Justizminister aus der Zahl der für das Richteramt befähigten und für das betreffende Bezirksgericht ernannten richterlichen Beamten (Rathssecretäre, Adjuncten) bestellt.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
+§ 25. (1) Die Verteilung der richterlichen Geschäfte einschließlich der Vertretungsregelungen ist durch den Personalsenat des Gerichtshofes erster Instanz jeweils für die Dauer eines Kalenderjahres festzusetzen. Aus wichtigen Gründen kann sie während des laufenden Kalenderjahres geändert werden.
+(2) In Vertretungsfällen, die sich aus der Verhinderung eines Richters ergeben und in der Geschäftsverteilung nicht geregelt sind, kann der Vorsteher des Bezirksgerichtes eine Änderung der Geschäftsverteilung des Bezirksgerichtes bei gleichzeitiger Berichterstattung an den Vorsitzenden des Personalsenates verfügen. Diese Änderung tritt mit der Beschlußfassung durch den Personalsenat, spätestens aber nach Ablauf von drei Wochen außer Kraft.
+(3) Die Gültigkeit von Amtshandlungen wird durch einen Verstoß gegen die Geschäftsverteilung nicht beeinträchtigt; § 260 Abs. 4 der Zivilprozeßordnung, RGBl. Nr. 113/1895, bleibt unberührt.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12012665","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-§. 26.
-(Anm.: Aufgehoben durch Art. II BG, BGBl. Nr. 197/1965)
-(Anm.: Aufgehoben durch Art. II BG, BGBl. Nr. 197/1965)
-(3) Die Gültigkeit der Amtshandlungen eines Einzelrichters wird dadurch nicht berührt, dass dieser Act nach der Geschäftsvertheilung von einem der anderen Einzelrichter desselben Bezirksgerichtes vorzunehmen gewesen wäre.
+§ 26. Der Vorsteher des Bezirksgerichtes leitet das Gericht und führt die Dienstaufsicht über das gesamte Personal.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12012666","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-§. 27.
-(1) Mehrere Einzelrichter desselben Bezirksgerichtes vertreten sich wechselseitig in der vom Präsidenten des übergeordneten Gerichtshofes erster Instanz bestimmten Reihenfolge. Bei Verhinderung des Bezirksrichters oder bei Erledigung seiner Stelle sind, sofern nicht der Präsident des übergeordneten Gerichtshofes erster Instanz eine andere Anordnung trifft, die übrigen Einzelrichter nach ihrem Range zur Vertretung des Bezirksrichters berufen.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
+§ 27. Die Vertretung des Vorstehers des Bezirksgerichtes in Justizverwaltungsangelegenheiten obliegt den am längsten bei diesem Bezirksgericht ernannten Richtern in der Reihenfolge ihres Ernennungszeitpunktes. Bei gleichem Ernennungszeitpunkt ist die frühere Ernennung zum Richter maßgebend.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12012667","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+
+§ 28. Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom § 27 abweichende Vertretungsregelungen treffen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12000104","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -139,10 +139,8 @@ Der Ort, an welchem der Gerichtstag abgehalten wird, gilt für die dort zu erled
 <!-- {"label":"§ 30","id":"NOR12012668","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Gerichtshöfe erster Instanz.
-§. 30.
-Jeder Gerichtshof erster Instanz (Landes-, Kreis- und Handelsgerichte) ist mit einem Präsidenten, wenn nöthig einem Vicepräsidenten, sowie der erforderlichen Anzahl von Räthen und anderen stimmführenden Mitgliedern und richterlichen Hilfsbeamten besetzt.
-Die Präsidenten größerer Kreisgerichte können in die V. Rangsclasse eingereiht werden.
-Stimmführende Mitglieder der Gerichtshöfe sind die für den Gerichtshof ernannten Rathssecretäre und Adjuncten, welchen für die Ausübung der Gerichtsbarkeit das Stimmrecht übertragen wurde; Adjuncten kann das Stimmrecht in Civilsachen nicht übertragen werden. Die Übertragung des Stimmrechtes geschieht auf Grund eines vom Gerichtshofe erster Instanz erstatteten Vorschlages nach Anhörung des Oberlandesgerichtspräsidenten durch den Justizminister.
+§ 30. (1) Gerichtshöfe erster Instanz sind die Landesgerichte, die Kreisgerichte, das Handelsgericht Wien, der Jugendgerichtshof Wien und das Arbeits- und Sozialgericht Wien.
+(2) Bei jedem Gerichtshof erster Instanz sind ein Präsident, zumindest ein Vizepräsident und die erforderliche Anzahl von Richtern zu ernennen. Außerdem werden nach Bedarf Rechtspfleger bestellt.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12000106","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
