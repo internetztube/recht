@@ -2250,6 +2250,14 @@ mit der Maßgabe sinngemäß, daß der Abgeltungsbetrag 70 S beträgt. Dieser Be
 (2) Die nach Abs. 1 erhöhten Pensionen unterliegen ab 1. Jänner 1973 der Anpassung gemäß § 108h des Allgemeinen Sozialversicherungsgesetzes.
 (3) Die Erhöhung nach Abs. 1 ist von Amts wegen vorzunehmen.
 
+## Art. 17
+<!-- {"label":"Art. 17","id":"NOR12161106","since":"1989-12-30"} -->
+
+**Artikel XVII**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. Nr. 651/1989, zu BGBl. Nr. 189/1955)**
+Die Bestimmungen des § 227 Abs. 1 Z 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Artikels VII dieses Bundesgesetzes sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1989 liegt.
+
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR12161062","since":"1979-01-01"} -->
 
