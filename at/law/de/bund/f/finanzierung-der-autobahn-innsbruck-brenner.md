@@ -34,6 +34,12 @@ language_status: "official"
 (6) Wird die Haftung des Bundes gemäß Abs. 1 und 2 für Fremdwährungsbeträge übernommen, so sind diese zu den im Zeitpunkt der Haftungsübernahme vom Bundesminister für Finanzen jeweils festgesetzten Kassenwerten auf die genannten Höchstbeträge anzurechnen.
 (7) Wird der Bund aus der Haftung in Anspruch genommen oder leistet er zur Vermeidung einer Inanspruchnahme aus der Haftung Zahlungen an die Brenner Autobahn Aktiengesellschaft, so sind die Aufwendungen hiefür aus dem Ertrag der Bundesmineralölsteuer zu bestreiten.
 
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR12146963","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
+
+§ 3b. (1) Die Kapitalgesellschaft (§ 2 Abs. 1) ist mit Wirkung ab der Veranlagung für das Kalenderjahr 1968 von den bundesgesetzlich geregelten Abgaben vom Einkommen sowie von der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital befreit.
+(Anm.: Abs. 2 und 3 aufgehoben durch Art. II Abs. 1 Z 11, BGBl. Nr. 224/1972)
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12146964","since":"1967-07-15","amended_by":"BGBl. Nr. 224/1967"} -->
 
