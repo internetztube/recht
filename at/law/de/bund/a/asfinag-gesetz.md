@@ -284,11 +284,37 @@ Der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung darf 5 000 Millione
 
 § 3. (Anm.: Art. VI) Für den Kostenersatz des Bundes an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und deren Forderung gegen den Bund auf Kostenersatz gelten die Bestimmungen des Artikels II § 10 und § 11 sinngemäß.
 
+## Art. 7 § 1
+<!-- {"label":"Art. 7 § 1","id":"NOR12149222","since":"1993-01-01","amended_by":"BGBl. Nr. 963/1993"} -->
+
+Artikel VII
+Finanzierung von Eisenbahn-Hochleistungsstrecken
+§ 1. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Finanzierung der Planung von Eisenbahnen gemäß dem Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, zu übernehmen.
+(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Finanzierung des Baues folgender Eisenbahnen, soweit diese gemäß dem Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, zu Hochleistungsstrecken erklärt werden, zu übernehmen:
+- a) Strecke Wien - Salzburg inklusive Verbindungsstrecke zwischen Westbahn und Südbahn im Raum Wien,
+- b) Strecke Wien - Spielfeld, Neubau Semmeringtunnel,
+- c) Passau bzw. Bischofshofen - Spielfeld-Straß einschließlich Traun - Marchtrenk sowie Bruck an der Mur - St. Michael,
+- d) Tauernstrecke Salzburg - Rosenbach, Schwarzach/St. Veit - Spittal an der Drau,
+- e) Brennerachse, Umfahrung Innsbruck und Kufstein - Fritzens/Wattens,
+- f) Innsbruck - Staatsgrenze bei Feldkirch, St. Jakob - St. Anton,
+- g) Wien - Pottendorf - Wiener Neustadt,
+- h) Wien - Staatsgrenze bei Nickelsdorf.
+(3) Die Finanzierung ist für einen Kostenbetrag von bis zu 23 000 Millionen Schilling zu übernehmen.
+(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat ferner die Finanzierung sonstiger Investitionsausgaben für Eisenbahnanlagen der Österreichischen Bundesbahnen für einen Kostenbetrag von bis zu 900 Millionen Schilling im Jahr 1993 zu übernehmen. Der im Abs. 3 festgelegte Gesamtfinanzierungsrahmen gilt auch für diese Ausgaben.
+
 ## Art. 7 § 2
 <!-- {"label":"Art. 7 § 2","id":"NOR12149223","since":"1991-08-03","amended_by":"BGBl. Nr. 419/1991"} -->
 
 § 2. (Anm.: Art. VII) (1) Für die zur Erfüllung der Aufgabe gemäß § 1 erforderlichen Kreditoperationen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und Haftungsübernahmen des Bundes gelten die Bestimmungen des Artikels II § 5 und § 6 sinngemäß.
 (2) Der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung darf 23 000 Millionen Schilling an Kapital und 23 000 Millionen Schilling an Zinsen und Kosten nicht übersteigen.
+
+## Art. 7 § 3
+<!-- {"label":"Art. 7 § 3","id":"NOR12149227","since":"1993-01-01","amended_by":"BGBl. Nr. 963/1993"} -->
+
+§ 3. (Anm.: Art. VII) (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat der mit Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, eingerichteten Gesellschaft, soweit diese mit Planung und Bau von Hochleistungsstrecken gemäß § 1 betraut ist, die notwendigen Gelder auf Grund des Bauzeit- und Kostenplanes bzw. Finanzierungsplanes nach Bedarf zuzuweisen.
+(2) Die im Abs. 1 bezeichnete Gesellschaft hat im Wege der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft dem Bundesminister für öffentliche Wirtschaft und Verkehr bezüglich jener Hochleistungsstrecken, mit deren Planung und Errichtung sie betraut ist, rechtzeitig Bauzeit- und Kostenpläne zur Genehmigung vorzulegen. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesminister für Finanzen jährlich bis 30. Juni detaillierte Finanzierungspläne für das Folgejahr vorzulegen.
+(3) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat weiters den Österreichischen Bundesbahnen, soweit diese den Bau von Hochleistungsstrecken gemäß § 1 Abs. 2 und sonstiger Eisenbahnanlagen gemäß § 1 Abs. 4 durchführen, die notwendigen Gelder nach Bedarf zuzuweisen. Die Bestimmungen der Abs. 1 und 2 über die Bauzeit- und Kostenpläne sowie Finanzierungspläne gelten sinngemäß.
+(4) Die Verwendung der Gelder ist gegenüber der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft nachzuweisen.
 
 ## Art. 7 § 4
 <!-- {"label":"Art. 7 § 4","id":"NOR12149228","since":"1989-03-24","amended_by":"BGBl. Nr. 136/1989"} -->
