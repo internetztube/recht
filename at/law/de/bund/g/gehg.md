@@ -157,9 +157,12 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
-- a) die im Abs. 2 angeführten Zeiten zur Gänze;
-- b) die sonstigen Zeiten zur Hälfte.
-(2) Gemäß Abs. 1 lit. a sind voranzusetzen:
+- 1. die im Abs. 2 angeführten Zeiten zur Gänze,
+- 2. die im Abs. 2 Z 1 lit. a und b und Z 4 lit. e und f angeführten Zeiten, wenn sie mit weniger als der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes zurückgelegt worden sind, zur Hälfte,
+- 3. sonstige Zeiten,
+  - a) die die Erfordernisse des Abs. 3 erfüllen, zur Gänze,
+  - b) die die Erfordernisse des Abs. 3 nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
+(2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
 - 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes
   - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder
   - b) im Lehrberuf
@@ -205,19 +208,19 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. nach dem 7. November 1968 bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist, oder
 - 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist.
-(3) Zeiten gemäß Abs. 1 lit. b, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzlers im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten sind jedoch ohne Zustimmung des Bundeskanzlers zur Gänze zu berücksichtigen,
+(3) Zeiten gemäß Abs. 1 Z 3, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzlers im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten sind jedoch ohne Zustimmung des Bundeskanzlers zur Gänze zu berücksichtigen,
 - 1. soweit sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach dem ersten Satz, nach § 26 Abs. 3 des Vertragsbedienstetengesetzes 1948 oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
 - 2. der Beamte bei Beginn des öffentlich-rechtlichen Dienstverhältnisses nach wie vor die hiefür maßgebende Verwendung ausübt.
 (4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
 - 1. die Zeit, die nach Abs. 2 Z 1 oder Z 4 lit. e oder f oder nach Abs. 2f zu berücksichtigen wäre, wenn der Beamte auf Grund einer solchen Beschäftigung einen Anspruch auf laufende Pensionsleistungen erworben und diese nicht dem Bund abgetreten hat,
-- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG, in der geltenden Fassung, nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
+- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, - mit Ausnahme des im Abs. 1 Z 2 angeführten Grundes des geringeren Beschäftigungsausmaßes -, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist,
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 (5) Aus berücksichtigungswürdigen Gründen kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 und 3 gewähren.
-(6) Die im Abs. 2 Z 1 und 4 lit. d bis f angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
+(6) Die im Abs. 1 Z 2 und Abs. 2 Z 1 und 4 lit. d bis f angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Verwendungsgruppen L 2a begonnen hat, vor der Erfüllung des Ernennungserfordernisses der erfolgreichen Absolvierung einer Akademie oder einer den Akademien verwandten Lehranstalt oder eines Ernennungserfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
-(7) Die gemäß Abs. 1 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
+(7) Die gemäß Abs. 1 Z 3 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
 (8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 114 Abs. 1 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung soll möglichst gleichzeitig mit der Ernennung des Beamten vorgenommen werden.
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 6 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
@@ -295,7 +298,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (10) Der Monatsbezug des Beamten gebührt im halben Ausmaß, wenn
 - 1. seine Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt worden ist oder
 - 2. er eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
-Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt. In den Fällen der Z 2 ruht der Anspruch auf Haushaltszulage, soweit diese gemäß § 3 Abs. 3 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, eine Erhöhung des Karenzurlaubsgeldes bewirkt.
+Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt. In den Fällen der Z 2 ruht der Anspruch auf Kinderzulage, soweit diese gemäß § 3 Abs. 3 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, eine Erhöhung des Karenzurlaubsgeldes bewirkt.
 (11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage bleiben von den Abs. 2 und 10 unberührt. Die Dienstzulage nach § 49a entfällt jedoch zur Gänze für die Dauer der Dienstfreistellung unter anteiliger Kürzung der Bezüge gemäß § 78a Abs. 1 BDG 1979 und der Herabsetzung der Wochendienstzeit.
 
 ## § 13a
@@ -511,6 +514,10 @@ Jubiläumszuwendung
 (2a) Die in einem Dienstverhältnis zu einer anderen inländischen Gebietskörperschaft als dem Bund oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
 (3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren aus dem Dienststand ausscheidet. In diesem Fall ist der Jubiläumszuwendung der Monatsbezug im Zeitraum des Ausscheidens aus dem Dienststand zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
+(5) Die Jubiläumszuwendung ist gemeinsam mit dem Monatsbezug oder Ruhebezug für den Monat Jänner oder Juli auszuzahlen, der dem Monat
+- 1. der Vollendung des betreffenden Dienstjubiläums oder
+- 2. des Ausscheidens aus dem Dienststand gemäß Abs. 3
+als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, wird ein allfälliger Anspruch auf Jubiläumszuwendung spätestens mit dem Ausscheiden des Beamten aus dem Dienstverhältnis fällig.
 
 ## § 20d
 <!-- {"label":"§ 20d","id":"NOR12107174","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
@@ -3144,10 +3151,6 @@ Berücksichtigung von Karenzurlauben für die Vorrückung
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40031185","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-ABSCHNITT XI
-ÜBERGANGSBESTIMMUNGEN
-UNTERABSCHNITT A
-Allgemeine Übergangsbestimmungen
 § 113. (1) Wurde ein früheres Bundesdienstverhältnis des Beamten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
 (2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
 - 1. dem Beamten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
@@ -3157,10 +3160,22 @@ Allgemeine Übergangsbestimmungen
 (4) Diese Maßnahme wird wirksam:
 - 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
 - 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
-(5) (Anm.: tritt mit 1. 5. 1995 in Kraft)
-(6) (Anm.: tritt mit 1. 5. 1995 in Kraft)
-(7) (Anm.: tritt mit 1. 5. 1995 in Kraft)
-(8) (Anm.: tritt mit 1. 5. 1995 in Kraft)
+(5) Auf Beamte, die
+- 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten sind und
+- 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden sind,
+sind die Regelungen des § 12 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z 2.
+(6) Für die Anwendung des Abs. 5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
+- 1. Wehrdienst als Zeitsoldat nach § 32 des Wehrgesetzes 1990,
+- 2. Teilnahme an der Eignungsausbildung nach § 2b des Vertragsbedienstetengesetzes 1948,
+- 3. Verwendung im Unterrichtspraktikum im Sinne des Unterrichtspraktikumsgesetzes,
+- 4. Tätigkeit als Lehrbeauftragter im Sinne des § 2a Abs. 1 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, wenn
+  - a) diesen Lektoren und Lehrbeauftragten bereits seit dem 1. Jänner 1991 ununterbrochen remunerierte Lehraufträge erteilt worden sind, die das im § 2a Abs. 1 und 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen genannte Stundenausmaß in den darauffolgenden Semestern im Durchschnitt jeweils insgesamt überschritten haben und
+  - b) diese Lektoren und Lehrbeauftragten während dieses Zeitraumes in keinem anderen sozialversicherungspflichtigen Dienstverhältnis gestanden sind.
+(7) Für Zeiten einer Verwendung als Vertragslehrer des Entlohnungsschemas II L gilt bei der Anwendung des Abs. 5 das Erfordernis des Abs. 5 Z 2 auch dann als erfüllt, wenn der Vertragslehrer
+- 1. sowohl am 1. Mai 1995
+- 2. als auch danach bis zum allfälligen Beginn einer anderen Verwendung nach den Abs. 5 oder 6 in jedem Schuljahr als Vertragslehrer des Entlohnungsschemas II L
+in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden ist.
+(8) Für die Anwendung des Abs. 5 ist die Tätigkeit als kirchlich bestellter Religionslehrer einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt.
 (9) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten gemäß § 12 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat und die noch nicht zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, ist auf seinen Antrag der Vorrückungsstichtag unter Zugrundelegung des § 12 in der geltenden Fassung entsprechend zu verbessern. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Beamte, zuständig ist in diesem Fall jene Dienstbehörde, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem vom ersten oder zweiten Satz erfassten Beamten oder ehemaligen Beamten zusteht.
 (9a) Eine Verbesserung des Vorrückungsstichtages nach Abs. 9 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit 1. Jänner 1994 wirksam.
 (10) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten gemäß § 12 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind und die nun auf Grund des angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Beamte; zuständig ist in diesem Fall jene Dienstbehörde, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem vom ersten oder zweiten Satz erfassten Beamten oder ehemaligen Beamten zusteht.
