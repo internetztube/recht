@@ -17,6 +17,20 @@ language_status: "official"
 
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12095362","since":"1992-01-01","amended_by":"BGBl. Nr. 367/1991"} -->
+
+§ 2a. (1) Gehört ein Kind zum gemeinsamen Haushalt der Eltern, so geht der Anspruch des Elternteiles, der den Haushalt überwiegend führt, dem Anspruch des anderen Elternteiles vor. Bis zum Nachweis des Gegenteils wird vermutet, daß die Mutter den Haushalt überwiegend führt.
+(2) In den Fällen des Abs. 1 kann der Elternteil, der einen vorrangigen Anspruch hat, zugunsten des anderen Elternteiles verzichten. Der Verzicht kann auch rückwirkend abgegeben werden, allerdings nur für Zeiträume, für die die Familienbeihilfe noch nicht bezogen wurde. Der Verzicht kann widerrufen werden.
+(3) Gehört ein Kind zum gemeinsamen Haushalt der Eltern und erfüllt der Elternteil, der die Familienbeihilfe bis 31. Dezember 1991 bezogen hat, nicht die Voraussetzungen des Abs. 1, so wird vermutet, daß der vorrangig anspruchsberechtigte Elternteil zugunsten jenes Elternteiles, der die Familienbeihilfe bezieht, verzichtet hat. Die Antragstellung des nach Abs. 1 vorrangig anspruchsberechtigten Elternteiles gilt als Widerruf des Verzichtes.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12095363","since":"1992-01-01","amended_by":"BGBl. Nr. 367/1991"} -->
+
+§ 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie im Bundesgebiet bei einem Dienstgeber beschäftigt sind und aus dieser Beschäftigung Einkünfte aus nichtselbständiger Arbeit oder zufolge einer solchen Beschäftigung Bezüge aus der gesetzlichen Krankenversicherung im Bundesgebiet beziehen; kein Anspruch besteht jedoch, wenn die Beschäftigung nicht länger als drei Monate dauert. Kein Anspruch besteht außerdem, wenn die Beschäftigung gegen bestehende Vorschriften über die Beschäftigung ausländischer Arbeitnehmer verstößt.
+(2) Abs. 1 gilt nicht für Personen, die sich seit mindestens sechzig Kalendermonaten ständig im Bundesgebiet aufhalten, sowie für Staatenlose und für Flüchtlinge im Sinne des Art. 1 des Abkommens über die Rechtsstellung der Flüchtlinge vom 28. Juli 1951, BGBl. Nr. 55/1955, und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974.
+(3) Ist der Elternteil, der den Haushalt überwiegend führt (§ 2a Abs. 1), nicht österreichischer Staatsbürger, genügt für dessen Anspruch auf Familienbeihilfe, wenn der andere Elternteil österreichischer Staatsbürger ist oder die Voraussetzungen nach Abs. 1 oder 2 erfüllt.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12095364","since":"1988-12-31","amended_by":"BGBl. Nr. 733/1988"} -->
 
@@ -98,12 +112,6 @@ language_status: "official"
 (3) Die Familienbeihilfe und die erhöhte Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) werden höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt.
 (4) Für einen Monat gebührt Familienbeihilfe nur einmal.
 (5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12095375","since":"1978-01-01"} -->
-
-§ 11. (1) Begehren für dasselbe Kind beide Elternteile, zu deren gemeinsamen Haushalt das Kind gehört, die Familienbeihilfe, so ist sie dem Elternteil zu gewähren, der das Kind überwiegend pflegt. Eine rückwirkende Gewährung der Familienbeihilfe (§ 10 Abs. 3) ist nur für Zeiträume zulässig, für die die Familienbeihilfe für das Kind noch von keinem Anspruchsberechtigten bezogen worden ist.
-(2) Ein Anspruchsberechtigter kann zugunsten eines anderen Anspruchsberechtigten auf die Familienbeihilfe verzichten, wenn dieser die Familienbeihilfe für dasselbe Kind begehrt; der Verzicht kann widerrufen werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12095376","since":"1981-01-01","amended_by":"BGBl. Nr. 269/1980"} -->
@@ -200,6 +208,12 @@ Die Aufzeichnungen können auf den Lohnkonten der betreffenden Anspruchsberechti
 <!-- {"label":"§ 23","id":"NOR12095388","since":"1968-01-01"} -->
 
 § 23. Wer eine Familienbeihilfenkarte in Gewahrsam hat, hat die Familienbeihilfenkarte über Aufforderung eines Finanzamtes diesem vorzulegen. Sofern einer solchen Aufforderung nicht nachgekommen wird, hat das Finanzamt die Übergabe der Familienbeihilfenkarte mit Bescheid anzuordnen; gegen diesen Bescheid ist ein Rechtsmittel nicht zulässig.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12095389","since":"1992-01-01"} -->
+
+§ 24. (1) Anspruchsberechtigten (Empfangsberechtigten), die nach den Bestimmungen dieses Bundesgesetzes ihre Familienbeihilfekarte dem Finanzamt zur Auszahlung der Familienbeihilfe überlassen haben, ist die Familienbeihilfe vierteljährlich nach Ablauf des Kalendervierteljahres oder über Antrag monatlich auszuzahlen.
+(2) Abweichend von Abs. 1 ist auf Verlangen eines Anspruchsberechtigten (Empfangsberechtigten) die Familienbeihilfe auf seinem Abgabenkonto gutzuschreiben; die Gutschrift hat spätestens zum 10. des letzten Monats des Kalendervierteljahres zu erfolgen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12095390","since":"1978-01-01","amended_by":"BGBl. Nr. 646/1977"} -->
