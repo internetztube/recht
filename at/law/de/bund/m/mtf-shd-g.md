@@ -194,66 +194,6 @@ Berufsbezeichnungen.
 - b) "Diplomierte Kinderkranken- und Säuglingsschwester" - "Diplomierter Kinderkranken- und Säuglingspfleger" (§ 5 Abs. 2);
 - c) "Diplomierte psychiatrische Krankenschwester" - ''Diplomierter psychiatrischer Krankenpfleger" (§ 5 Abs. 3).
 
-## § 26
-<!-- {"label":"§ 26","id":"NOR12130846","since":"1993-01-01"} -->
-
-§ 26. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12130847","since":"1993-01-01"} -->
-
-§ 27. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12130848","since":"1993-01-01"} -->
-
-§ 28. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12130849","since":"1993-01-01"} -->
-
-§ 29. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12130850","since":"1993-01-01"} -->
-
-§ 30. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR12130851","since":"1993-01-01"} -->
-
-§ 31. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR12130852","since":"1993-01-01"} -->
-
-§ 32. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12130853","since":"1993-01-01"} -->
-
-§ 33. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12130854","since":"1993-01-01"} -->
-
-§ 34. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12130855","since":"1993-01-01"} -->
-
-§ 35. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 35a
-<!-- {"label":"§ 35a","id":"NOR12130907","since":"1993-01-01"} -->
-
-§ 35a. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12130856","since":"1993-01-01"} -->
-
-§ 36. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
-
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12130857","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
 
@@ -489,11 +429,6 @@ von Blinden: "Heilmasseur" - "Heilmasseurin";
 (4) Eine zur berufsmäßigen Ausübung des medizinisch-technischen Fachdienstes berechtigte Person ist befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche, zur selbständigen Berufsausübung berechtigte Arzt (Ärztin) im Einzelfall hiezu ermächtigt hat.
 (5) Eine zur Berufsausübung als Pflegehelfer berechtigte Person ist befugt, subkutane Insulininjektionen nach ärztlicher Anordnung vorzunehmen, wenn sie hiefür theoretisch und praktisch geschult wurde und sie der verantwortliche, zur selbständigen Berufsausübung berechtigte Arzt im Einzelfall hiezu ermächtigt hat. Nähere Vorschriften über Abhaltung, Inhalt und Umfang der Schulung sind durch Verordnung des Bundeskanzlers festzulegen, für die Durchführung hat der Landeshauptmann zu sorgen; über den erfolgreichen Abschluß sind Bestätigungen auszustellen.
 
-## § 55
-<!-- {"label":"§ 55","id":"NOR12130888","since":"1993-01-01"} -->
-
-§ 55. (Anm: Aufgehoben durch Z 37, BGBl. 872/1992.)
-
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12130889","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
 
@@ -501,11 +436,6 @@ Zurücknahme der Berufsberechtigung
 § 56. (1) Der Landeshauptmann hat die Berechtigung zur Ausübung eines in diesem Bundesgesetz geregelten Berufes zurückzunehmen, wenn die körperliche und gesundheitliche Eignung oder die für die Berufsausübung erforderliche Verläßlichkeit nicht gegeben ist.
 (2) Aus Anlaß der Zurücknahme der Berufsberechtigung sind das Diplom oder Zeugnis, der Berufsausweis und der Berechtigungsbescheid zur freiberuflichen Tätigkeit einzuziehen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung nach Abs. 1 zurückgenommen wurde, keine Bedenken mehr, ist die Berechtigung durch den Landeshauptmann wieder zu erteilen. Die im Abs. 2 genannten Dokumente sind wieder auszufolgen.
-
-## § 57
-<!-- {"label":"§ 57","id":"NOR12130890","since":"1993-01-01"} -->
-
-§ 57. (Anm: Aufgehoben durch Z 38, BGBl. 872/1992.)
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR12130891","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
@@ -528,11 +458,6 @@ Zurücknahme der Berufsberechtigung
 (4) Über die erfolgreich abgelegte Prüfung ist ein Lehrgangszeugnis auszustellen. Die Sonderausbildung ist auf dem Diplom zu vermerken.
 (5) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Kurse unter Bedachtnahme auf einen geordneten und zweckmäßigen Kursbetrieb sowie über die Durchführung der Prüfungen, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann, sowie über die Form und den Inhalt der auszustellenden Prüfungszeugnisse erlassen.
 (6) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung feststellen, daß Hochschullehrgänge gemäß § 18 Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966, in der jeweils geltenden Fassung, oder Lehrgänge gemäß § 40a leg. cit. den gemäß § 57b Abs. 1 eingerichteten Sonderausbildungskursen gleichgehalten sind, sofern sie die Vermittlung einer die jeweiligen Berufserfordernisse berücksichtigende ausreichende Ausbildung gewährleisten.
-
-## § 57c
-<!-- {"label":"§ 57c","id":"NOR12130893","since":"1993-01-01"} -->
-
-§ 57c. (Anm.: Aufgehoben durch Z 44, BGBl. Nr. 872/1992.)
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12130894","since":"1993-01-01"} -->
