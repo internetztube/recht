@@ -17,6 +17,13 @@ language_status: "official"
 
 § 2. Diese Verordnung tritt am 15. Juni 1972 in Kraft.
 
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR12072374","since":"1979-07-01"} -->
+
+**Anlage 5**
+**Ausbildungsvorschriften für den Lehrberuf Elektromaschinenbauer**
+(Anm.: aufgehoben durch V BGBl. Nr. 291/1979)
+
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR12069487","since":"1972-12-08"} -->
 
@@ -76,3 +83,10 @@ Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehrer
 Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
 Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
 Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR12072375","since":"1979-07-01"} -->
+
+**Anlage 7**
+**Ausbildungsvorschriften für den Lehrberuf Karosseriebauer**
+(Anm.: aufgehoben durch V BGBl. Nr. 291/1979)
