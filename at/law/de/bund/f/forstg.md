@@ -2194,6 +2194,15 @@ zu.
 **Befreiung von Bundesverwaltungsabgaben**
 § 178. Schriften und Amtshandlungen nach diesem Bundesgesetz sind von den Bundesverwaltungsabgaben befreit.
 
+## § 179
+<!-- {"label":"§ 179","id":"NOR12132310","since":"1993-04-21","amended_by":"BGBl. Nr. 257/1993"} -->
+
+**Inkrafttreten**
+§ 179. (1) Dieses Bundesgesetz tritt am 1. Jänner 1976 in Kraft.
+(2) Verordnungen auf Grund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft.
+(3) Die Landesausführungsgesetze zu den §§ 15 Abs. 2, 26, 42, 95, 96, 97 und 101 Abs. 8 sind binnen zwei Jahren nach Inkrafttreten dieses Bundesgesetzes zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
+(4) § 170 Abs. 7, die Bezeichnung des bisherigen Textes des § 182 als Abs. 1 und § 182 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft.
+
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12132311","since":"1976-01-01"} -->
 
