@@ -50,6 +50,16 @@ Dienstreisen
 (3) Führen außer der Eisenbahn noch andere Massenbeförderungsmittel zu demselben Ziel, so dürfen sich bei ihrer Benützung die gesamten Reisegebühren nicht höher stellen als bei Benützung der Eisenbahn.
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12095289","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
+
+§7. (1) Für Strecken, die mit der Eisenbahn zurückgelegt werden, gebührt, sofern in den folgenden Absätzen nichts anderes bestimmt ist,
+- a) den in die Gebührenstufen 3 bis 5 eingereihten Beamten der Ersatz des Fahrpreises der ersten Wagenklasse;
+- b) den übrigen Beamten der Ersatz des Fahrpreises der zweiten Wagenklasse.
+(2) Wachebeamten der Verwendungsgruppe W 1 und Berufsoffizieren der Verwendungsgruppe H 2 gebührt der Ersatz des Fahrpreises der ersten Wagenklasse, wenn sie aus dienstlichen Gründen in Uniform reisen.
+(3) Führen Beamte, die Anspruch auf Ersatz des Fahrpreises der ersten Wagenklasse haben, und Beamte, die Anspruch auf Ersatz des Fahrpreises der zweiten Wagenklasse haben, gemeinsam eine Dienstreise durch und bestätigt der Leiter der die Dienstreise anordnenden Dienststelle, daß ihr Zusammenreisen in einer Wagenklasse aus zwingenden dienstlichen Gründen erforderlich ist, so gebührt allen Beamten der Ersatz des Fahrpreises der ersten Wagenklasse.
+(4) Wird im benützten Zug nur eine Wagenklasse geführt, so gebührt dem Beamten der Ersatz des Fahrpreises dieser Wagenklasse.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12093277","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
@@ -132,6 +142,17 @@ Dienstverrichtungen im Dienstort
 (3) Neben der Bauschvergütung erhalten die Beamten die nach dieser Verordnung zustehenden Gebühren, wenn sie Dienstreisen oder Dienstverrichtungen im Dienstort ausführen, für die die Bauschvergütung nicht bestimmt ist.
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12095290","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
+
+§23. (1) Die Zuteilungsgebühr entfällt für die Dauer
+- a) eines Urlaubes,
+- b) einer ungerechtfertigten Abwesenheit vom Dienst.
+(2) Bei Dienstreisen vom Zuteilungsort aus bleibt der Beamte, wenn für die Dienstreise keine Tagesgebühr anfällt, im Bezuge der Tagesgebühr nach §22 Abs.2. Fällt für die Dienstreise nach §17 Abs.1 ein Drittel der Tagesgebühr an, so verbleiben dem Beamten zwei Drittel der Tagesgebühr nach §22 Abs.2. Fallen für die Dienstreise nach §17 Abs.1 zwei Drittel der Tagesgebühr an, so verbleibt dem Beamten ein Drittel der Tagesgebühr nach §22 Abs.2. Fällt für die Dienstreise nach §17 Abs.1 eine volle Tagesgebühr an, so entfällt die Tagesgebühr nach §22 Abs.2. Diese Bestimmungen gelten sinngemäß für mehrtägige Dienstreisen.
+(3) In den Fällen des Abs.1 lit.a und des Abs.2 werden dem Beamten die für die Beibehaltung der Wohnung im Zuteilungsort entstehenden nachgewiesenen Auslagen bis zum Höchstausmaß der Nächtigungsgebühr nach §22 Abs.2 ersetzt.
+(4) Wird ein Beamter binnen 30 Tagen ab Beendigung einer Dienstzuteilung in einer Ortsgemeinde einer Dienststelle in derselben Ortsgemeinde zugeteilt, so gilt für die Feststellung, in welcher Höhe die Zuteilungsgebühr zu berechnen ist, die neuerliche Dienstzuteilung als Fortsetzung der früheren.
+(5) Der Anspruch auf Nächtigungsgebühr nach §22 Abs.2 entfällt, wenn dem Beamten aus Anlaß eines Kursbesuches von Amts wegen unentgeltlich eine Unterkunft angewiesen wird.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12093287","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
@@ -154,6 +175,24 @@ Versetzung
 - b) der Frachtkostenersatz,
 - c) die Umzugsvergütung,
 - d) die Mietzinsentschädigung.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12095291","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
+
+§34. (1) Verheiratete Beamte, die Anspruch auf Übersiedlungsgebühren haben und nach der Versetzung in einen anderen Dienstort einen doppelten Haushalt führen, erhalten nach Maßgabe der folgenden Bestimmungen vom Tage des Dienstantrittes im neuen Dienstort bis zur Erlangung einer zumutbaren Wohnung eine Trennungsgebühr. Sie ist zu versagen, wenn der Beamte das Nichterlangen der Wohnung selbst verschuldet oder wenn aus den Umständen des Falles und den persönlichen Verhältnissen des Beamten hervorgeht, daß er nicht beabsichtigt, den gemeinsamen Haushalt nach der Versetzung weiterzuführen.
+(2) Beamte, die gemäß §22 Abs.2 ab dem 31. Tage der Dienstzuteilung für eine Zuteilungsgebühr in der Höhe von mehr als 25vH der Tagesgebühr und der Nächtigungsgebühr in Betracht kommen, können den verheirateten Beamten gleichgestellt werden.
+(3) Die Trennungsgebühr beträgt für die ersten 30 Tage 100vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr, darüber hinaus bis zu sechs Monaten nach dem Dienstantritt im neuen Dienstort 50vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr. Über diese Zeit hinaus kann dem Beamten eine Trennungsgebühr in der Höhe von 30vH der Tagesgebühr nach Tarif II und der Nächtigungsgebühr für weitere zwei Jahre gewährt werden; soll die zuletzt bezogene Trennungsgebühr für einen längeren Zeitraum gewährt werden, so ist die Zustimmung des Bundeskanzleramtes und des Bundesministeriums für Finanzen erforderlich.
+(4) Beträgt die fahrplanmäßige Fahrzeit für die Strecke von dem der Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum neuen Dienstort und zurück zusammen nicht mehr als zwei Stunden, ohne daß durch die Rückfahrt eine ununterbrochene elfstündige Ruhezeit verhindert wird, so erhält der Beamte an Stelle der Trennungsgebühr einen Trennungszuschuß. Dieser besteht aus
+- a) dem Ersatz der Fahrtauslagen für die Fahrtstrecke und für die notwendige Benützung eines innerstädtischen Massenbeförderungsmittels im neuen Dienstort, höchstens aber der nach Abs.3 zustehenden Nächtigungsgebühr,
+- b) der Tagesgebühr nach Tarif II im Ausmaß der im Abs.3 angegebenen Hundertsätze, wenn die Dauer der Abwesenheit vom Wohnort zwölf Stunden übersteigt; übersteigt die Dauer der Abwesenheit acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer der Abwesenheit fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Die sich bei der Teilung ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet. Als Abwesenheit vom Wohnort gilt die Zeit zwischen der fahrplanmäßigen Abfahrt des Massenbeförderungsmittels im Wohnort und der tatsächlichen Ankunft des Massenbeförderungsmittels im Wohnort.
+(5) Erkrankt oder stirbt der Beamte, so finden sinngemäß die Bestimmungen des §14 Abs.2 und 3 Anwendung.
+(6) Für den Anspruch auf die Trennungsgebühr und den Trennungszuschuß während
+- a) einer Dienstreise,
+- b) einer Dienstzuteilung,
+- c) eines Urlaubes,
+- d) einer ungerechtfertigten Abwesenheit vom Dienst gelten die Bestimmungen des §23 Abs.1 und 2 sinngemäß.
+(7) In den Fällen des Abs.6 lit.a bis c werden dem Beamten die für die Beibehaltung der Wohnung im neuen Dienstort entstehenden nachgewiesenen Auslagen bis zum Höchstausmaß der Nächtigungsgebühr nach Abs.2 ersetzt.
+(8) Werden Beamte während des Bezuges der Trennungsgebühr oder des Trennungszuschusses in den Ruhestand versetzt, so erlischt der Anspruch auf diese Gebühren jedenfalls mit Beendigung des aktiven Dienstverhältnisses. Der Anspruch auf Reisegebühren für die Fahrt in den Wohnort bleibt hiedurch unberührt.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12093290","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -188,6 +227,11 @@ Gendarmeriedienst
 <!-- {"label":"§ 41","id":"NOR12093295","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
 §41. Einlieferungen und Vorführungen sind in der niedrigsten Wagen(Schiffs)klasse des Massenbeförderungsmittels zu bewirken. Zur Rückreise nach der Einlieferung oder Vorführung gebührt dem Gendarmeriebeamten die seiner Gebührenstufe zukommende Wagen(Schiffs)klasse.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12095292","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
+
+§42. Die Teilnahme an der gendarmeriefachlichen Grundausbildung in Gendarmerieschulen oder bei Landesgendarmeriekommanden begründet bei unverheirateten Beamten nur den Anspruch auf die Reisekostenvergütung und die Reisezulage für die Reise vom tatsächlichen Wohnort in den Schulort und von diesem nach Beendigung der Ausbildung in den zugewiesenen Dienstort.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12093296","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
