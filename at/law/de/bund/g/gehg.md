@@ -889,48 +889,6 @@ b) ab dem sechsten Jahr .......................... 8 073,0 €.
 (4) Durch das Fixgehalt gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 13,65% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Wird ein Beamter der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR12099600","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
-
-Ruhegenußfähigkeit des Fixgehaltes
-§ 32. (1) In den ersten vier Jahren ist das Fixgehalt nicht ruhegenußfähig. Scheidet der Beamte während dieser Zeit aus dem Dienststand aus, ist der Ruhegenuß nach dem ruhegenußfähigen Monatsbezug zu bemessen, der dem Beamten zum Zeitpunkt des Ausscheidens aus dem Dienststand gebührt hätte, wenn er in der Funktion geblieben wäre, die er unmittelbar vor der Betrauung einer mit einem Fixgehalt ausgestatteten Funktion bekleidet hat.
-(2) In diesem Fall sind der Bemessung des Ruhegenusses jedoch mindestens das Gehalt und die Funktionszulage für eine Planstelle der Funktionsgruppe 5 der Verwendungsgruppe A 1 zugrunde zu legen. In allen Fällen ist von jener Funktionsstufe auszugehen, die der Beamte auf Grund der für die Vorrückung anrechenbaren Dienstzeit erreicht hätte.
-(3) Hat der Beamte im letzten Monat des Aktivstandes Anspruch auf ein Fixgehalt und besteht dieser Anspruch durch wenigstens vier Jahre, ist das Fixgehalt ruhegenußfähig
-- 1. bei einer Anspruchsdauer von
-  - a) vier Jahren unter Abzug von 50%,
-  - b) fünf Jahren unter Abzug von 40%,
-  - c) sechs Jahren unter Abzug von 30%,
-  - d) sieben Jahren unter Abzug von 20%,
-  - e) acht Jahren unter Abzug von 10%
-des Unterschiedsbetrages zwischen dem ruhegenußfähigen Monatsbezug für die Vorfunktion gemäß den Abs. 1 und 2, auf den er beim Ausscheiden aus dem Dienststand Anspruch hätte, einerseits und dem Fixgehalt andererseits und
-- 2. bei einer Anspruchsdauer von neun Jahren im vollen Ausmaß.
-(4) In die für das Ausmaß der Ruhegenußfähigkeit maßgebende Zeit sind alle Zeiten einzurechnen, in denen der Beamte im Bundesdienst in einer Verwendung gestanden ist, die der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 zugeordnet ist oder zuzuordnen wäre.
-(5) Hat der Beamte im letzten Monat des Dienststandes keinen Anspruch auf ein Fixgehalt oder auf ein Gehalt nach § 66 Abs. 1 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5, so ist das Fixgehalt dennoch anstelle aller übrigen Bezüge des Beamten der Pensionsbemessung zugrunde zu legen, wenn er
-- 1. gemäß Abs. 3 Z 2 die volle Ruhegenußfähigkeit des Fixgehaltes erreicht hat und
-- 2. der letzte Bezug eines Fixgehaltes - ausgehend vom letzten Tag des Dienststandes - nicht länger als drei Jahre zurückliegt.
-In diesem Fall ist das Fixgehalt jener Funktionsgruppe der Pensionsbemessung zugrunde zu legen, in der der Beamte zuletzt ein Fixgehalt bezogen hat.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12099601","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
-
-Ruhegenußfähigkeit einer Funktionszulage oder des Fixgehaltes in
-besonderen Fällen
-§ 33. (1) Eine Funktionszulage nach § 30 Abs. 4 ist auch dann ruhegenußfähig, wenn
-- 1. der Beamte während der letzten zwölf Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand in einem bestimmten Dienstbereich gemäß § 41 BDG 1979 verwendet wurde und in diesem Zeitraum insgesamt 96 Monate hindurch Anspruch auf eine solche Funktionszulage oder auf ein Fixgehalt nach § 31 gehabt hat, und
-- 2. für den Beamten im letzten Monat des Dienststandes
-  - a) keiner dieser Ansprüche besteht und auch
-  - b) keine Ansprüche auf ein Gehalt nach § 66 Abs. 1 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5 bestehen.
-(2) Abs. 1 ist nur anzuwenden, wenn diese Funktionszulagen in dem in Abs. 1 angeführten Zeitraum durchwegs in einer Verwendungsgruppe bezogen wurden, die der Verwendungsgruppe zumindest gleichwertig ist, der der Beamte beim Ausscheiden aus dem Dienststand angehört hat. In diesem Fall ist die Funktionszulage nach den der letzten Bemessung zugrundeliegenden Kriterien (Verwendungsgruppe, Funktionsgruppe und Funktionsstufe) ruhegenußfähig, soweit sie eine allfällige andere
-- 1. nicht unter die Voraussetzungen des Abs. 1 fallende und
-- 2. zum Zeitpunkt des Ausscheidens aus dem Dienststand gebührende Funktionszulage übersteigt.
-(3) Ein Fixgehalt nach § 31 ist auch dann ruhegenußfähig, wenn
-- 1. der Beamte während der letzten acht Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand in einem bestimmten Dienstbereich gemäß § 41 BDG 1979 verwendet wurde und in diesem Zeitraum insgesamt 48 Monate hindurch Anspruch auf ein solches Fixgehalt gehabt hat, und
-- 2. für den Beamten im letzten Monat des Dienststandes
-  - a) kein solcher Anspruch besteht und auch
-  - b) keine Ansprüche auf ein Gehalt nach § 66 Abs. 1 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5 bestehen.
-(4) Bei Anwendung des Abs. 3 ist vom Fixgehalt jener Funktionsgruppe auszugehen, auf das der Beamte zuletzt Anspruch gehabt hat. Das Fixgehalt ist in dem sich aus § 32 ergebenden Ausmaß ruhegenußfähig. Bei der Anwendung des § 32 Abs. 3 ist als Unterschiedsbetrag der Betrag heranzuziehen, um den dieses Fixgehalt den für die Bemessung des Ruhegenusses maßgebenden Monatsbezug übersteigt.
-(5) Die Anwendung der Abs. 3 und 4 schließt eine Anwendung der Abs. 1 und 2 aus.
-
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40020242","since":"2000-08-13","amended_by":"BGBl. I Nr. 87/2001"} -->
 
@@ -1947,7 +1905,7 @@ bezogen hat. Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anre
 ## § 59e
 <!-- {"label":"§ 59e","id":"NOR12114580","since":"2003-01-01"} -->
 
-§ 59e. Von den Dienstzulagen nach den §§ 59 bis 59d sowie von dem diesen Dienstzulagen entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+§ 59e. Die Dienstzulagen nach den §§ 57 bis 59d, 71 und 71a und die Ergänzungszulage nach § 58 Abs. 8 sind ruhegenußfähig.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40038856","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
@@ -2319,14 +2277,6 @@ so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben w
 so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L 2a 1 maßgebend war oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L 2a 2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
 (3) Erfüllt ein Lehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen die für Lehrer für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Berufs- und Fachschulen vorgesehenen Ernennungserfordernisse nicht gemäß Anlage Artikel II Abschnitt 2 Z 2.3 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, sondern lediglich gemäß § 125b, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L2a1 maßgebend war, oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L2a2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
 
-## § 64b
-<!-- {"label":"§ 64b","id":"NOR40139636","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
-
-Ruhegenußfähigkeit von Dienstzulagen bei Herabsetzung der
-Lehrverpflichtung mit geblockter Dienstleistung
-§ 64b. (1) Erfolgt das Ausscheiden aus dem Dienststand im unmittelbaren Anschluß an die Zeit einer Freistellung gemäß § 213a oder § 213b BDG 1979, so tritt bei der Prüfung der Ruhegenußfähigkeit von nach diesem Abschnitt gebührenden Dienstzulagen der letzte Tag der vor der Freistellung liegenden Dienstleistungszeit an die Stelle des Tages der Wirksamkeit der Versetzung oder des Übertrittes in den Ruhestand.
-(2) Ist bei der Ermittlung des ruhegenußfähigen Monatsbezuges eine nach diesem Abschnitt gebührende Dienstzulage zu berücksichtigen, deren Ausmaß von der durchschnittlichen Höhe der Dienstzulage während eines bestimmten Zeitraums abhängig ist, so verlängert sich der jeweils in Betracht kommende Zeitraum um Zeiten einer Freistellung gemäß § 213a oder § 213b BDG 1979. Die Zeiten der Freistellung sind bei der Ermittlung nicht zu berücksichtigen.
-
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40038890","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
@@ -2379,22 +2329,21 @@ _______________________________________________________________
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40034624","since":"2003-01-01"} -->
 
-Betrauung mit Aufgaben der Schul- oder Fachinspektion
-§ 71. (1) Wird ein Lehrer mit der Funktion eines Schulinspektors oder eines Fachinspektors betraut, gebühren ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage und eine nicht ruhegenußfähige monatliche Vergütung.
+**Betrauung mit Aufgaben der Schul- oder Fachinspektion**
+§ 71. (1) Wird ein Lehrer mit der Funktion eines Schulinspektors oder eines Fachinspektors betraut, gebühren ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine ruhegenussfähige Dienstzulage und eine nicht ruhegenußfähige monatliche Vergütung.
 (2) Die Höhe der Dienstzulage ist gleich dem Unterschiedsbetrag zwischen dem Gehalt des Lehrers (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Fixgehalt, auf das er Anspruch hätte, wenn er zum Schul- oder Fachinspektor der der Verwendung entsprechenden Verwendungsgruppe ernannt worden wäre.
 (3) Die Höhe der Vergütung beträgt 3,5% des Fixgehalts, auf das der Lehrer Anspruch hätte, wenn er zum Schul- oder Fachinspektor der der Verwendung entsprechenden Verwendungsgruppe ernannt worden wäre. Auf diese Vergütung ist § 66 Abs. 2 und 3 anzuwenden.
 (4) Wird ein Lehrer für einen Teil seines Beschäftigungsausmaßes mit einer Inspektionsfunktion im Sinne des Abs. 1 betraut, gebühren ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine nach Abs. 2 ermittelte Dienstzulage und eine nach Abs. 3 ermittelte Vergütung jeweils in der Höhe, die dem Anteil des für die Inspektion vorgesehenen Beschäftigungsausmaßes an einer Vollbeschäftigung entspricht.
-(5) Von der Dienstzulage und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 119/2002)
 (6) Durch die Dienstzulage und die Vergütung sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht, die auf Grund der Betrauung mit der Funktion eines Schulinspektors oder eines Fachinspektors geleistet werden, abgegolten. 30,89% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(7) Die Dienstzulagen nach den Abs. 2 und 4 sind für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer zum Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand der Besoldungsgruppe der Lehrer angehört und seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht.
-(8) Die Absätze 1 bis 7 sind auch anzuwenden, wenn ein Schulinspektor oder Fachinspektor oder Beamter des Schulaufsichtsdienstes mit der Funktion eines Schulinspektors oder eines Fachinspektors oder eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 119/2002)
+(8) Die Abs. 1 bis 6 sind auch anzuwenden, wenn ein Schulinspektor oder Fachinspektor oder Beamter des Schulaufsichtsdienstes mit der Funktion eines Schulinspektors oder eines Fachinspektors oder eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
 
 ## § 71a
 <!-- {"label":"§ 71a","id":"NOR40034626","since":"2003-01-01"} -->
 
-§ 71a. (1) Wird ein Lehrer als Landesjugendreferent oder als Volksbildungsreferent bestellt, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage, die vom zuständigen Bundesminister nach Maßgabe seines Aufgabenkreises festgesetzt wird. Die Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), der dem Lehrer gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre, nicht übersteigen.
-(2) Die Dienstzulage nach Abs. 1 ist für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht. Von dieser Dienstzulage und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
-(3) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, für die Abs. 1 und 2 sinngemäß anzuwenden sind.
+§ 71a. (1) Wird ein Lehrer als Landesjugendreferent oder als Volksbildungsreferent bestellt, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine ruhegenussfähige Dienstzulage, die vom zuständigen Bundesminister nach Maßgabe seines Aufgabenkreises festgesetzt wird. Die Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), der dem Lehrer gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre, nicht übersteigen.
+(2) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, auf die Abs. 1 anzuwenden ist.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40038891","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
