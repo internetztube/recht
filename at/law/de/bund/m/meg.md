@@ -904,10 +904,11 @@ ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BG
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des §12b im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hinsichtlich der §§27 und 28 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des §57 Abs.1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40035115","since":"2002-08-21","amended_by":"BGBl. I Nr. 146/2002"} -->
+<!-- {"label":"§ 71","id":"NOR40058976","since":"2004-12-11","amended_by":"BGBl. I Nr. 137/2004"} -->
 
 § 71. (1) § 63 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Die §§ 12b und 70 Abs. 2 in der Fassung des Maß- und Eichgesetzes 2002, BGBl. I Nr. 146/2002, treten mit 1. Jänner 2003 in Kraft.
+(3) Der § 8 Abs. 1 Z 11 und 12 in der Fassung des Strahlenschutz-EU-Anpassungsgesetzes 2004, BGBl. I Nr. 137/2004, tritt mit der Kundmachung in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161730","since":"1988-12-31"} -->
