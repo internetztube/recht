@@ -135,6 +135,11 @@ sind den Trägern der Sozialversicherung aus Mitteln des Bundes gemäß Art. 12 
 
 § 9f. § 7a Abs. 4 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2001 tritt mit 1. Jänner 2002 in Kraft.
 
+## § 9g
+<!-- {"label":"§ 9g","id":"NOR40061450","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+
+§ 9g. Die Überschrift zu § 7a sowie § 7a Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12108124","since":"1994-01-01"} -->
 
