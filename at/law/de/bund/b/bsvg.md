@@ -27,6 +27,35 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 1a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40006010","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1999"} -->
+
+**ABSCHNITT II**
+**Umfang der Versicherung**
+**1. Unterabschnitt**
+**Pflichtversicherung**
+**Pflichtversicherung in der Krankenversicherung und in der Pensionsversicherung**
+§ 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Krankenversicherung und in der Pensionsversicherung nach Maßgabe der folgenden Bestimmungen pflichtversichert:
+- 1. Personen, die auf ihre Rechnung und Gefahr einen land(forst)wirtschaftlichen Betrieb im Sinne der Bestimmungen des Landarbeitsgesetzes 1984, BGBl. Nr. 287, führen oder auf deren Rechnung und Gefahr ein solcher Betrieb geführt wird. Dabei wird vermutet, daß Grundstücke, die als forstwirtschaftliches Vermögen nach dem Bewertungsgesetz 1955, BGBl. Nr. 148, bewertet sind oder Teil einer als solches bewerteten wirtschaftlichen Einheit sind, in der einem forstwirtschaftlichen Betrieb entsprechenden Weise auf Rechnung und Gefahr der dazu im eigenen Namen Berechtigten bewirtschaftet werden. Der Gegenbeweis ist für Zeiten, die länger als einen Monat von der Meldung (§ 16) des der Vermutung widersprechenden Sachverhaltes zurückliegen, unzulässig. Die Pflichtversicherung erstreckt sich nach Maßgabe der Anlage 2 auch auf
+  - a) land(forst)wirtschaftliche Nebengewerbe gemäß § 2 Abs. 1 Z 2 der Gewerbeordnung 1994, BGBl. Nr. 194,
+  - b) den Buschenschank gemäß § 2 Abs. 1 Z 5 GewO 1994 und
+  - c) Tätigkeiten gemäß § 2 Abs. 1 Z 7 bis 9 GewO 1994, die nach ihrer wirtschaftlichen Zweckbestimmung in einem sachlichen Naheverhältnis zum land(forst)wirtschaftlichen Betrieb erfolgen,
+soweit diese neben einer die Pflichtversicherung begründenden Betriebsführung ausgeübt werden.
+- 2. die Kinder, Enkel, Wahl- und Stiefkinder sowie die Schwiegerkinder einer in Z. 1 genannten Person, alle diese, wenn sie hauptberuflich in diesem Betrieb beschäftigt sind;
+- 3. der im land(forst)wirtschaftlichen Betrieb seines Ehegatten hauptberuflich beschäftigte Ehegatte, sofern keine Betriebsführung auf gemeinsame Rechnung und Gefahr der Ehegatten vorliegt und er nicht auf Grund dieser Beschäftigung nach § 4 des Allgemeinen Sozialversicherungsgesetzes pflichtversichert ist.
+(2) Die Pflichtversicherung besteht für die im Abs. 1 Z. 1 genannten Personen nur, wenn der nach dem Bewertungsgesetz 1955, BGBl. Nr. 148, in der jeweils geltenden Fassung festgestellte Einheitswert des land(forst)wirtschaftlichen Betriebes den Betrag von 20 000 S übersteigt. Handelt es sich jedoch um einen land(forst)wirtschaftlichen Betrieb, dessen Einheitswert den Betrag von 20 000 S nicht übersteigt oder für den von den Finanzbehörden ein Einheitswert des land(forst)wirtschaftlichen Vermögens gemäß den §§ 29 bis 50 des Bewertungsgesetzes nicht festgestellt wird, so besteht die Pflichtversicherung für die betreffenden Personen, vorausgesetzt, daß sie aus dem Ertrag des Betriebes überwiegend ihren Lebensunterhalt bestreiten. § 23 Abs. 3 und 5 ist entsprechend anzuwenden. Für die Pflichtversicherung der in den §§ 2a und 2b angeführten Ehegatten ist jeweils der gesamte Einheitswert des Betriebes maßgeblich.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 139/1997)
+(4) Die Pflichtversicherung besteht
+- a) in der Krankenversicherung für die im Abs. 1 Z. 2,
+- b) in der Pensionsversicherung für die im Abs. 1 Z. 1 und 2
+genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
+(5) Im Falle des Todes einer gemäß Abs. 1 Z. 1 pflichtversicherten Person gelten für die Dauer des Verlassenschaftsverfahrens
+- 1. in der Kranken- und Pensionsversicherung
+  - a) die im Zeitpunkt des Todes im Sinne des Abs. 1 Z 2 oder Z 3 vorhandenen Pflichtversicherten weiter als nach dieser Bestimmung pflichtversichert;
+  - b) Personen, bei denen die Voraussetzungen für die Pflichtversicherung gemäß Abs. 1 Z 2 oder Z 3 erst während des Verlassenschaftsverfahrens eintreten, als nach dieser Bestimmung pflichtversichert, und zwar ab Erfüllung der Voraussetzungen hiefür;
+- 2. in der Krankenversicherung überdies die im Zeitpunkt des Todes vorhandenen Angehörigen im Sinne des § 78 als gemäß Abs. 1 Z. 1 pflichtversichert.
+(6) Soweit es sich nicht um einen Pflichtversicherten im Sinne der Abs. 1 bis 5 handelt, stehen diesen in der Krankenversicherung bzw. Pensionsversicherung Pflichtversicherten Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 153 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40006013","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
 
@@ -370,6 +399,15 @@ außer Betracht zu lassen.
 (2) Für die Dauer der Weiterversicherung bzw. Selbstversicherung gilt Abs. 1 entsprechend, es sei denn, daß im Kalendermonat, in dem die Weiterversicherung bzw. Selbstversicherung beginnt bzw. endet, der Beitrag zur Pflichtversicherung fällig wird.
 (3) Für Versicherte, die nicht oder nicht rechtzeitig abgemeldet werden, sind Beiträge bis zum Ende des Kalendermonates, in dem die Abmeldung erfolgt oder in dem der Versicherungsträger sonst von dem Ende der Versicherung Kenntnis erhält, längstens aber bis zum Ende des dritten Kalendermonates nach dem Ende der Versicherung weiter zu entrichten. Der Versicherungsträger kann auf die weitere Entrichtung der Beiträge über das Ende der Versicherung hinaus zur Gänze oder zum Teil verzichten und bereits entrichtete Beiträge dieser Art rückerstatten.
 (4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40006048","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1999"} -->
+
+**Fälligkeit und Einzahlung der Beiträge**
+§ 33. (1) Die Beiträge der gemäß § 2 Abs. 1 Z. 1 und § 3 Abs. 1 Z. 1 Pflichtversicherten und die Beiträge für die gemäß § 2 Abs. 1 Z 2 und 3 Pflichtversicherten sind vierteljährlich im nachhinein vorzuschreiben (Vorschreibezeitraum). Sie sind mit dem Ablauf des Monates fällig, das dem Ende des Vorschreibezeitraumes folgt. Durch die Satzung des Versicherungsträgers kann auch eine halbjährliche oder jährliche Vorschreibung der Beiträge für die gemäß § 3 Abs. 1 Z. 1 Pflichtversicherten vorgesehen werden, wenn dies der Verwaltungsvereinfachung dient und mit den wirtschaftlichen Interessen der Versicherten vereinbar ist. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden (§ 23 Abs. 4) vorgeschrieben, sind sie mit Ablauf des Monates fällig, das der Vorschreibung folgt. Beiträge für Einnahmen auf Grund von Tätigkeiten gemäß § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach § 23 Abs. 1 Z 3 zu bilden ist, sind am 30. April des Folgejahres fällig. Diese Beiträge sind innerhalb eines Jahres nach Fälligkeit in vier gleichen Teilbeträgen zu entrichten.
+(2) Die Beiträge gemäß Abs. 1 schulden zur ungeteilten Hand die Personen, die auf ihre Rechnung und Gefahr den land(forst)wirtschaftlichen Betrieb führen oder auf deren Rechnung und Gefahr der Betrieb geführt wird, in den Fällen des § 2 Abs. 5 und § 3 Abs. 3 die Verlassenschaft. Die Beiträge sind auf Gefahr und Kosten des Beitragschuldners (der Beitragschuldner) an den Versicherungsträger unaufgefordert einzuzahlen. Die Beiträge zur Krankenversicherung und zur Pensionsversicherung bilden mit den Beiträgen zur Unfallversicherung der Bauern eine einheitliche Schuld. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
+(3) Die Beiträge zur Weiterversicherung und zur Selbstversicherung sind zu Beginn eines jeden Kalendermonates fällig. Sie sind zum Fälligkeitstermin an den Versicherungsträger einzuzahlen.
+(4) Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Beitragszuschläge und Verwaltungskostenersätze.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"NOR40006049","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2901,6 +2939,22 @@ gebühren.
 § 216. (1) Der Versicherungsträger hat für jeden Versicherten, für den er Beiträge zur Pensionsversicherung einhebt, die Versicherungsunterlagen, die zur Feststellung der Leistungen der Pensionsversicherung erforderlich sind, genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Hauptverband der österreichischen Sozialversicherungsträger bekanntzugeben.
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
+## § 217
+<!-- {"label":"§ 217","id":"NOR40006326","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1999"} -->
+
+**Mitwirkung von Behörden und gesetzlichen beruflichen Vertretungen**
+§ 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
+(2) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 4 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
+- 1. Ordnungsbegriff und Lagebeschreibung der wirtschaftlichen Einheit,
+- 2. Name (Familienname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
+- 3. Ausmaß des Einheitswertes und die im Bescheid ausgewiesenen Berechnungsgrundlagen,
+- 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
+- 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten;
+- 6. Berechnungsgrundlagen bei Gesamtflächenänderungen, die gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes zu keiner Wertfortschreibung führen.
+Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln.
+(3) Die übermittelten Daten dürfen nur für Zwecke der Feststellung der Versicherungs- und Beitragspflicht sowie zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
+(4) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 2 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
 ## § 217a
 <!-- {"label":"§ 217a","id":"NOR40006327","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
 
@@ -3753,3 +3807,43 @@ Die Bestimmungen des § 119 des Bauern-Sozialversicherungsgesetzes in der Fassun
 | XVIII | 2 362 | 2 526 | 2 709 | 2 949 | 3 257 | 3 589 | 4 000 | 4 743 |
 | XIX | 2 495 | 2 674 | 2 869 | 3 131 | 3 451 | 3 806 | 4 240 | 5 029 |
 | XX | 2 550 | 2 731 | 2 937 | 3 200 | 3 531 | 3 897 | 4 343 | 5 143 |
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40009449","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1999"} -->
+
+**Anlage 2**
+**Beitragsrechtliche Zuordnung gemäß § 23 von Einkommen aus land- und forstwirtschaftlichen Unternehmertätigkeiten gemäß § 2 Abs. 1 Z 1**
+| Versicherungstatbestand | Beitragsgrundlage |
+| 1. | Land- und forstwirtschaftliche Urproduktion (§ 5 des Landarbeitsgesetzes 1984) | § 23 Abs. 1 Z 1 |
+| 2. | Gewerbliche Nutztierhaltung und Pflanzenproduktion: |
+| 2.1 | Gewerbliche Nutztierhaltung einschließlich Lohnmast (§ 21 Abs. 1 Z 2 EStG 1988 in Verbindung mit § 30 Abs. 3 bis 7 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
+| 2.2 | Gewerbliche Pflanzenproduktion (Obst-Wein-Gemüse-Gartenbau) (§ 21 Abs. 1 Z 1 EStG 1988 in Verbindung mit § 30 Abs. 9 bis 11 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
+| 3. | Nebengewerbe der Land- und Forstwirtschaft gemäß § 2 Abs. 4 GewO 1994: |
+| 3.1 | Verarbeitung, Bearbeitung und Vermarktung überwiegend eigener Naturprodukte | in § 23 Abs. 1 Z 1 enthalten |
+| 3.2.1 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 330 000 S nicht übersteigen | in § 23 Abs. 1 Z 1 enthalten |
+| 3.2.2 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 330 000 S übersteigen | § 23 Abs. 1 Z 3 |
+| 3.3 | Kommunaldienstleistungen gemäß § 2 Abs. 4 Z 4 lit. a bis c GewO 1994 | § 23 Abs. 1 Z 3 |
+| 3.4 | Fuhrwerksdienste sowie das Vermieten und Einstellen von Reittieren (§ 2 Abs. 4 Z 5 und 6 GewO 1994) | in § 23 Abs. 1 Z 1 enthalten |
+| 3.5 | Vermietung land(forst)wirtschaftlicher Betriebsmittel (§ 2 Abs. 4 Z 7 und 8 GewO 1994) | § 23 Abs. 1 Z 3 |
+| 4. | Buschenschank gemäß § 2 Abs. 1 Z 5 GewO 1994 in Verbindung mit § 2 Abs. 9 GewO 1994, soweit derselbe weder auf Basis eines „Anmeldegewerbes“ ausgeübt wird, noch ein darüberhinausgehendes Ausmaß vorliegt | in § 23 Abs. 1 Z 1 enthalten |
+| 5. | Privatzimmervermietung gemäß Artikel III der B-VG-Novelle 1974, BGBl. Nr. 444 in Verbindung mit § 2 Abs. 1 Z 9 bzw. § 143 Z 8 GewO 1994, soweit diese in der spezifischen Form des „Urlaubes am Bauernhof“ erfolgt (§ 148c Abs. 2 Z 11), und sohin als eine „wirtschaftliche Einheit“ mit dem bäuerlichen Betrieb zu verstehen ist | in § 23 Abs. 1 Z 1 enthalten |
+| 6. | Sonstige Tätigkeiten, die im Ergebnis einer Dienstleistung eines Landwirtes für einen anderen gleichkommen: |
+| 6.1 | Schweinetätowierer | § 23 Abs. 1 Z 3 |
+| 6.2 | Waldhelfer | § 23 Abs. 1 Z 3 |
+| 6.3 | Milchprobenehmer | § 23 Abs. 1 Z 3 |
+| 6.4 | Besamungstechniker im Sinne eines Landes-Tierzuchtgesetzes | § 23 Abs. 1 Z 3 |
+| 6.5 | Klauenpfleger | § 23 Abs. 1 Z 3 |
+| 7. | Tätigkeiten im Rahmen der Qualitätssicherung der land(forst)wirtschaftlichen Produktion sowie produzierter Produkte, wie sie auch in dem der Versicherung zugrundeliegenden Betrieb produziert werden (§ 148c Abs. 2 Z 10 lit.c): |
+| 7.1 | Fleischklassifizierer | § 23 Abs. 1 Z 3 |
+| 7.2 | Saatgut- und Sortenberater | § 23 Abs. 1 Z 3 |
+| 7.3 | Biokontrollor | § 23 Abs. 1 Z 3 |
+| 7.4 | Zuchtwart | § 23 Abs. 1 Z 3 |
+| 7.5 | Hagelschätzer | § 23 Abs. 1 Z 3 |
+| 7.6 | Hagelberater | § 23 Abs. 1 Z 3 |
+| 7.7 | Land- und forstwirtschaftliche Beratungs- und Vortragstätigkeit | § 23 Abs. 1 Z 3 |
+| 8. | Tätigkeiten im eingeschränkten Umfang | § 23 Abs. 1 Z 3 |
+| a) gemäß § 2 Abs. 1 Z 7 GewO 1994, soweit sie auf Fähigkeiten oder Kenntnisse des bäuerlichen Berufes aufsetzen (§ 148c Abs. 2 Z 10 lit.a), |
+| b) gemäß § 2 Abs. 1 Z 8 GewO 1994, wie sie üblicherweise in einem land(forst)wirtschaftlichen Betrieb anfallen, auch wenn sie für dritte Personen erbracht werden (§ 148c Abs. 2 Z 10 lit.b), |
+| c) gemäß § 2 Abs. 1 Z 9 GewO 1994, wie sie üblicherweise in einem land(forst)wirtschaftlichen Betriebshaushalt anfallen, wenn dieser dem Betrieb wesentlich dient, auch wenn sie für dritte Personen erbracht werden (§ 148c Abs. 2 Z 10 lit.b), |
+| sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdrücklichen Auftrag durch im Betrieb hauptberuflich beschäftigte Personen erfolgen, die Erträge aus der Tätigkeit als Betriebseinkommen dem land(forst)wirtschaftlichen Betrieb zufließen und die Ausübung kein Dienstverhältnis begründet |
+| 9. | Tätigkeit als land- und forstwirtschaftlicher Sachverständiger beispielsweise nach dem Anerben-, Landpacht- oder Liegenschaftsbewertungsgesetz bei gleichzeitiger Betriebsführung | § 23 Abs. 1 Z 3 |
