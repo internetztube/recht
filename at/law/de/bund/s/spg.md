@@ -484,10 +484,10 @@ Vorführung
 (3) Im übrigen ist in diesen Fällen gemäß § 9 UbG vorzugehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12063349","since":"1993-05-01"} -->
+<!-- {"label":"§ 47","id":"NOR12066022","since":"1997-01-11","amended_by":"BGBl. I Nr. 12/1997"} -->
 
 Durchführung einer Anhaltung
-§ 47. (1) Jeder nach § 45 Festgenommene oder nach § 46 Vorgeführte hat das Recht, daß auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl ein Angehöriger, in den Fällen des § 45 Abs. 1 Z 2 und des § 46 auch ein Rechtsbeistand, von der Festnahme (Vorführung) verständigt wird. Bei der Festnahme (Vorführung) und Anhaltung ist auf die Achtung der Menschenwürde des Betroffenen und auf die möglichste Schonung seiner Person Bedacht zu nehmen.
+§ 47. (1) Jeder nach § 45 Festgenommene oder nach § 46 Vorgeführte hat das Recht, daß auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl ein Angehöriger, in den Fällen des § 45 Abs. 1 Z 1 und des § 46 auch ein Rechtsbeistand, von der Festnahme (Vorführung) verständigt wird. Bei der Festnahme (Vorführung) und Anhaltung ist auf die Achtung der Menschenwürde des Betroffenen und auf die möglichste Schonung seiner Person Bedacht zu nehmen.
 (2) Für die Anhaltung von Menschen nach diesem Bundesgesetz oder nach der Strafprozeßordnung gilt § 53c Abs. 1 und 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52/1991.
 (3) Die Hausordnung für solche Anhaltungen in Hafträumen der Sicherheitsbehörden hat der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz mit Verordnung zu erlassen. In den Hausordnungen sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter Berücksichtigung der räumlichen und personellen Gegebenheiten zu regeln.
 
@@ -975,7 +975,7 @@ Sicherheitsbericht
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und die Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, statistische Angaben über die in diesem Jahre gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12065722","since":"1996-12-31","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 94","id":"NOR12066025","since":"1997-01-11","amended_by":"BGBl. I Nr. 12/1997"} -->
 
 **8. Teil**
 **Schlußbestimmungen**
@@ -984,6 +984,7 @@ Sicherheitsbericht
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Die §§ 27a, 88 Abs. 4, 89 Abs. 5 und 92a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996, die §§ 5a, 5b, 48a und 91 Abs. 2 mit 1. August 1996 in Kraft.
 (4) Die §§ 38a, 56 Abs. 1 Z 8 und 84 Abs. 1 in der Fassung des BGBl. Nr. 759/1996 treten mit dem 1. Mai 1997 in Kraft.
+(3) (Anm.: (5)) Die §§ 45 Abs. 3, 46 Abs. 3, 57 Abs. 1 Z 11, 58 Abs. 1 Z 9 sowie § 58 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/1997 treten am 1. Juli 1997 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->
