@@ -264,7 +264,7 @@ einzurichten.
 § 33. Im übrigen regelt sich die Ausübung der Schulaufsicht über die im § 31 lit. a und c genannten Schulen und über den in den §§ 31 lit. b und 32 genannten Unterricht nach den für die Schulaufsicht allgemein geltenden Bestimmungen.
 
 ## Art. 7 § 34
-<!-- {"label":"Art. 7 § 34","id":"NOR12127966","since":"1998-08-19","amended_by":"BGBl. I Nr. 137/1998"} -->
+<!-- {"label":"Art. 7 § 34","id":"NOR40019365","since":"2001-07-13","amended_by":"BGBl. I Nr. 76/2001"} -->
 
 **Artikel VII.**
 **Schlußbestimmungen.**
@@ -274,6 +274,7 @@ einzurichten.
 - 1. § 19, § 23, § 29 und § 36 Abs. 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 16a Z 1 tritt mit 1. September 1999 in Kraft,
 - 3. der Entfall des § 11 Abs. 1 Z 1 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsbestimmungen sind mit 1. September 1999 in Kraft zu setzen.
+(2b) § 16 Abs. 1 und 2a, § 16a Z 1 bis 3 und § 36 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2001 treten mit 1. September 2001 in Kraft.
 (3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie können jedoch frühestens mit dem Tage des Inkrafttretens jener Bestimmungen dieses Bundesgesetzes, auf Grund deren sie erlassen werden, in Kraft gesetzt werden.
 
 ## Art. 7 § 35
