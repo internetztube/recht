@@ -216,6 +216,12 @@ Für den Verkehr der Gerichte mit den im Auslande befindlichen Behörden und Par
 **Artikel XXXVII.**
 Die dem Besitzer einer unbeweglichen Sache oder eines dinglichen Rechtes gemäß §§. 340 bis 342 a. b. G. B. zustehende Berechtigung, das Verbot einer beabsichtigten Bauführung vor Gericht zu fordern, hat nicht mehr statt, wenn der Bauführer nach Inhalt der für die Bauführungen geltenden Vorschriften das Begehren um Ertheilung der Baubewilligung gestellt hat, der angeblich gefährdete, zur Baucommission gehörig und rechtzeitig geladene Besitzer jedoch bei derselben nicht erschienen ist oder gegen die begehrte Baubewilligung keine Einwendungen erhoben hat.
 
+## Art. 39
+<!-- {"label":"Art. 39","id":"NOR12020113","since":"1955-06-11"} -->
+
+**Artikel XXXIX.**
+(Anm.: aufgehoben durch § 137 Abs. 2 Z 4 BGBl. Nr. 39/1955)
+
 ## Art. 40
 <!-- {"label":"Art. 40","id":"NOR12020114","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
