@@ -636,7 +636,7 @@ Ausmaß des Erholungsurlaubes
 - 1. 30 Werktage bei einem Dienstalter von weniger als 25 Jahren,
 - 2. 36 Werktage bei einem Dienstalter von 25 Jahren.
 (2) In dem Kalenderjahr, in dem das Dienstverhältnis als Vertragsbediensteter begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub.
-(3) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes oder einer Außerdienststellung nach § 29h in Verbindung mit § 78b BDG 1979 oder nach § 29i in Verbindung mit § 17 Abs. 3 oder 4 letzter Satz oder § 19 BDG 1979 oder einer ungerechtfertigten Abwesenheit vom Dienst, so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
+(3) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes, einer Karenz, einer Außerdienststellung, einer Dienstfreistellung gemäß § 29j Abs. 2 oder § 29k oder einer ungerechtfertigten Abwesenheit vom Dienst, so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht.
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 (5) Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli. Das für das höhere Urlaubsausmaß maßgebende Dienstalter gilt auch dann als am 1. Juli erreicht, wenn es vor Ablauf des dem Stichtag folgenden 30. September vollendet wird.
 (6) Unter Dienstalter im Sinne der Abs. 1 bis 5 ist die Zeit zu verstehen, die für die Vorrückung in höhere Bezüge maßgebend ist; zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zum Bund zurückgelegte Zeit. Zeiten, die dem Vertragsbediensteten wegen der Überstellung in eine höhere Entlohnungsgruppe nicht angerechnet wurden, sind für den Urlaub in dem Ausmaß anzurechnen, in dem sie in einer niedrigeren Entlohnungsgruppe anrechenbar wären. Dem Vertragsbediensteten, der ein abgeschlossenes Hochschulstudium aufweist und einer Entlohnungsgruppe angehört, für die die volle Hochschulbildung vorgeschrieben ist, ist die Zeit dieses Studiums für die Bemessung des Urlaubsausmaßes bis zu einem Höchstausmaß von fünf Jahren anzurechnen. Der für das Studium angerechnete Zeitraum vermindert sich insoweit, als dem Vertragsbediensteten die Zeit des Studiums bei der Feststellung des Dienstalters bereits berücksichtigt wurde.
@@ -705,8 +705,8 @@ Erkrankung während des Erholungsurlaubes
 ## § 27h
 <!-- {"label":"§ 27h","id":"NOR40031211","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Verfall des Erholungsurlaubes
-§ 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
+**Verfall des Erholungsurlaubes**
+§27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31.Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Vertragsbedienstete Karenz nach dem Mutterschutzgesetz - MSchG1979, BGBl. Nr.221, oder nach dem Väter-Karenzgesetz - VKG, BGBl. Nr.651/1989 in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den diese Karenz das Ausmaß von zehn Monaten übersteigt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12113042","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -718,7 +718,7 @@ Verfall des Erholungsurlaubes
 ## § 28b
 <!-- {"label":"§ 28b","id":"NOR40031212","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Ansprüche bei Beendigung des Dienstverhältnisses
+**Ansprüche bei Beendigung des Dienstverhältnisses**
 § 28b. (1) Dem Vertragsbediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
 (2) Bemessungsbasis der Ersatzleistung sind das Monatsentgelt und die Kinderzulage, die für den Zeitraum des gesamten Erholungsurlaubes dieses Kalenderjahres gebühren würden. Bei der Ermittlung der Bemessungsbasis ist von der am Ende des Dienstverhältnisses erreichten besoldungsrechtlichen Stellung des Vertragsbediensteten auszugehen. Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhältnis des aliquoten Urlaubsausmaßes unter Anrechnung bereits verbrauchten Erholungsurlaubs gemäß Abs. 1 zum vollen Urlaubsausmaß entspricht.
 (3) Eine Ersatzleistung gebührt nicht, wenn der Vertragsbedienstete ohne wichtigen Grund vorzeitig austritt oder in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird.
@@ -726,7 +726,7 @@ Ansprüche bei Beendigung des Dienstverhältnisses
 - 1. unberechtigten vorzeitigen Austritt oder
 - 2. verschuldete Entlassung.
 (5) Für nicht verbrauchten Erholungsurlaub aus vorangegangenen Kalenderjahren gebührt eine Ersatzleistung in der Höhe des Monatsentgeltes und der Kinderzulage, die dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wären, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist. Für bereits verfallenen Erholungsurlaub gebührt keine Ersatzleistung.
-(6) Endet das Dienstverhältnis während einer Teilzeitbeschäftigung gemäß MSchG oder EKUG durch
+(6) Endet das Dienstverhältnis während einer Teilzeitbeschäftigung gemäß MSchG oder VKG durch
 - 1. Entlassung ohne Verschulden des Vertragsbediensteten,
 - 2. begründeten vorzeitigen Austritt des Vertragsbediensteten,
 - 3. Kündigung durch den Dienstgeber oder
@@ -763,7 +763,7 @@ Karenzurlaub
 - 3. der zum Vizepräsidenten eines Landesschulrates oder des Stadtschulrates Wien bestellt wird oder
 - 4. der mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, für einen fünf Jahre nicht übersteigenden Zeitraum durch Dienstvertrag betraut wird, wobei neuerliche Betrauungen zulässig sind,
 ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat oder zu einem Organ einer zwischenstaatlichen Einrichtung oder der Bestellung zum Vizepräsidenten oder der Betrauung mit der Funktion eines Generalsekretärs gegen Entfall der Bezüge beurlaubt.
-(3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 Z 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Karenzurlaube nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG.
+(3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 Z 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Zeiten von Karenzen nach dem MSchG oder dem VKG.
 (4) Abs. 3 gilt nicht für Karenzurlaube,
 - 1. die zur Betreuung
   - a) eines eigenen Kindes,
@@ -777,9 +777,10 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 ## § 29c
 <!-- {"label":"§ 29c","id":"NOR40031215","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
+Berücksichtigung des Karenzurlaubes und der Karenz für
+zeitabhängige Rechte
 § 29c. (1) Die Zeit eines Karenzurlaubes ist, soweit im folgenden nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
-(2) Die Zeit eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG bleibt für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(2) Die Zeit einer Karenz nach dem MSchG oder dem VKG bleibt für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 (3) Die Zeit des Karenzurlaubes nach § 29b Abs. 4 Z 1 wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 (4) Die Zeit eines Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
 - 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
@@ -793,10 +794,10 @@ gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf J
 ## § 29d
 <!-- {"label":"§ 29d","id":"NOR40031216","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Auswirkungen des Karenzurlaubes auf den Arbeitsplatz
-§ 29d. (1) Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
-(2) Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG in Anspruch genommen, so hat er darauf Anspruch, nach Wiederantritt des Dienstes
-- 1. wieder mit jenem Arbeitsplatz, auf dem er vor Antritt des Karenzurlaubes verwendet wurde, oder
+**Auswirkungen des Karenzurlaubes und der Karenz auf den Arbeitsplatz**
+§29d. (1) Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
+(2) Hat der Vertragsbedienstete Karenz nach dem MSchG oder dem VKG in Anspruch genommen, so hat er darauf Anspruch, nach Wiederantritt des Dienstes
+- 1. wieder mit jenem Arbeitsplatz, auf dem er vor Antritt der Karenz verwendet wurde, oder
 - 2. wenn dieser Arbeitsplatz nicht mehr existiert, mit einem anderen gleichwertigen Arbeitsplatz seiner Dienststelle oder
 - 3. wenn ein solcher Arbeitsplatz nicht zur Verfügung steht, mit einem gleichwertigen Arbeitsplatz einer anderen Dienststelle
 betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienststelle ist nach Möglichkeit auf Wünsche des Vertragsbediensteten Bedacht zu nehmen, die sich auf die örtliche Lage des Arbeitsplatzes beziehen.
@@ -848,7 +849,7 @@ ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfr
 - 1. mit Dienstplanerleichterungen (zB Einarbeitung, Diensttausch) oder
 - 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von 90 Stunden je Kalenderjahr, bei Bürgermeistern bis zum Höchstausmaß von 180 Stunden je Kalenderjahr,
 nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zulässig, wenn Maßnahmen nach Z 1 nicht möglich sind oder nicht ausreichen.
-(3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Vertragsbedienstete eine Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG in Anspruch nimmt.
+(3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Vertragsbedienstete eine Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG in Anspruch nimmt.
 (4) Die Dienstfreistellung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit des Vertragsbediensteten gewährt werden. Dieses Ausmaß verkürzt sich um jene Stunden freier Zeit, die dem Vertragsbediensteten gemäß Abs. 2 Z 2 gewährt werden. Die Dienstfreistellung darf nur in vollen Stunden gewährt werden.
 (5) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen und sind unter Berücksichtigung der dienstlichen Interessen und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume möglichst gleichmäßig und bleibend im vorhinein datums- und uhrzeitmäßig festzulegen.
 (5a) Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Kalenderhalbjahres acht Stunden, bei Bürgermeistern 16 Stunden nicht überschreiten. Die Dienstfreistellung soll im Monatsdurchschnitt eines Kalenderhalbjahres 78 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
@@ -950,7 +951,7 @@ Kündigung
 - 8. das 65. Lebensjahr vollendet hat, und einen Anspruch auf einen Ruhegenuß aus einem öffentlichen Dienstverhältnis hat oder mit Erfolg geltend machen kann.
 (3) Die Frist zur Absolvierung der Grundausbildung nach Abs. 2 Z 4 lit. a verlängert sich um
 - 1. höchstens drei Jahre
-  - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG,
+  - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG,
   - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 bis zu zwei Jahren berücksichtigt werden dürfen;
 - 2. höchstens zwei Jahre
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
@@ -1025,9 +1026,9 @@ Abfertigung
 - 2. innerhalb von sechs Monaten nach der
   - a) Geburt eines eigenen Kindes oder
   - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das zweite Lebensjahr noch nicht vollendet hat, oder
-  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 EKUG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
-- 3. spätestens drei Monate vor Ablauf eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG oder
-- 4. während einer Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG
+  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 VKG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
+- 3. spätestens drei Monate vor Ablauf einer Karenz nach dem MSchG oder dem VKG oder
+- 4. während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG
 das Dienstverhältnis kündigt.
 (3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 (3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
@@ -1055,8 +1056,8 @@ zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage.
-(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
-(4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten eines Karenzurlaubes gemäß MSchG oder EKUG auszugehen.
+(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
+(4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
 - 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
 - 2. wenn das Dienstverhältnis
@@ -1135,9 +1136,7 @@ der Verwendungsgruppe L 2a 1 die Entlohnungsgruppe l 2a 1,
 der Verwendungsgruppe L 2b 1 die Entlohnungsgruppe l 2b 1 und
 der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (3) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2b 1 einzureihen:
-- 1. bei Verwendung als Lehrer an Berufsschulen, für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten sowie für merken und den praktischen Unterricht an Werkschulheimen: Personen, die die betreffende Lehramtsprüfung noch nicht abgelegt haben, jedoch
-  - a) die Aufnahmeerfordernisse gemäß § 113 Abs. 1 und 3 des Schulorganisationsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 323/l975 und
-  - b) die für diese Fälle in der Verordnung BGBl. Nr. 541/1976 vorgeschriebene Mindestdauer der Berufspraxis nachweisen,
+- 1. bei Verwendung als Lehrer an Berufsschulen, für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten sowie für Werken und den praktischen Unterricht an Werkschulheimen: Personen, die die betreffende Lehramtsprüfung noch nicht abgelegt haben, jedoch die Aufnahmeerfordernisse nach § 113 des Schulorganisationsgesetzes einschließlich der vorgeschriebenen Mindestdauer der Berufspraxis nachweisen,
 - 2. bei Verwendung als
   - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
   - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder
@@ -1157,31 +1156,31 @@ Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
 § 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
 ____________________________________________________________________
-in in der Verwendungsgruppe
+in in der Entlohnungsgruppe
 der ___________________________________________________________
-Gehalts- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
-stufe ___________________________________________________________
-Schilling
+Entloh- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
+nungs- ___________________________________________________________
+stufe Euro
 ____________________________________________________________________
-1 26522 23959 21788 20365 20563 19864 18586 16656
-2 26522 24738 22446 20972 20865 20164 18933 16948
-3 26522 25524 23102 21583 21171 20467 19300 17235
-4 28776 26402 23761 22196 21477 20769 19667 17526
-5 31040 28297 24416 22808 21785 21077 20050 17816
-6 33301 30286 25765 24058 23010 22305 21040 18265
-7 35556 32278 27385 25349 24237 23534 22048 18966
-8 37813 34200 28998 26640 25465 24756 23055 19710
-9 40082 36189 30859 28124 26691 25985 24053 20468
-10 42356 38232 32721 29614 27920 27212 25058 21239
-11 44634 40040 34606 31122 29142 28439 26058 22020
-12 46920 42018 36486 32618 30611 29908 27444 22787
-13 49197 43994 38361 34129 32076 31371 28831 23567
-14 51475 45973 40241 35635 33549 32840 30212 24351
-15 53760 47947 42120 37136 35013 34308 31597 25419
-16 56935 49866 43787 38448 36301 35596 32819 26492
-17 59959 52365 45544 39842 37656 36956 34098 27558
-18 62983 52365 47413 41330 39108 38410 35464 28627
-19 65998 56110 49121 42680 40423 39726 36709 29693
+1 1942,8 1755,1 1596,0 1491,8 1506,4 1455,1 1361,5 1220,1
+2 1942,8 1812,2 1644,3 1536,3 1528,5 1477,1 1386,9 1241,5
+3 1942,8 1869,7 1692,3 1581,1 1550,8 1499,3 1413,8 1262,5
+4 2107,9 1934,0 1740,6 1626,0 1573,3 1521,4 1440,7 1283,8
+5 2273,8 2072,8 1788,6 1670,7 1595,8 1544,0 1468,7 1305,1
+6 2439,4 2218,6 1887,4 1762,3 1685,6 1633,9 1541,2 1338,0
+7 2604,6 2364,5 2006,1 1856,9 1775,5 1723,9 1615,1 1389,4
+8 2770,0 2505,3 2124,2 1951,5 1865,4 1813,5 1688,8 1443,9
+9 2936,2 2651,0 2260,6 2060,2 1955,3 1903,5 1762,0 1499,4
+10 3102,8 2800,7 2397,0 2169,4 2045,2 1993,4 1835,6 1555,9
+11 3269,6 2933,1 2535,0 2279,8 2134,8 2083,3 1908,8 1613,0
+12 3437,1 3078,0 2672,8 2389,4 2242,4 2190,9 2010,4 1669,2
+13 3603,9 3222,7 2810,1 2500,1 2349,7 2298,1 2112,0 1726,4
+14 3770,8 3367,7 2947,8 2610,4 2457,6 2405,7 2213,2 1783,8
+15 3938,1 3512,4 3085,5 2720,4 2564,8 2513,2 2314,6 1862,0
+16 4170,7 3652,9 3207,6 2816,5 2659,2 2607,6 2404,2 1940,7
+17 4392,3 3836,0 3336,3 2918,6 2758,4 2707,2 2497,8 2018,7
+18 4613,8 3836,0 3473,2 3027,6 2864,8 2813,7 2597,9 2097,0
+19 4834,6 4110,3 3598,3 3126,5 2961,1 2910,1 2689,1 2175,2
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Kinderzulage.
@@ -1266,7 +1265,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 
 Vertretung
 § 42c. (1) Eine Vertretung gemäß § 42b Abs. 2 Z 1 liegt vor, wenn die vertretene Person
-- 1. zur Gänze abwesend oder deren Lehrverpflichtung herabgesetzt oder ermäßigt ist oder diese Person eine Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG ausübt oder
+- 1. zur Gänze abwesend oder deren Lehrverpflichtung herabgesetzt oder ermäßigt ist oder diese Person eine Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG ausübt oder
 - 2. einen Teil oder alle der ursprünglich für sie in Betracht gekommenen Stunden nicht unterrichtet, weil sie ihrerseits eine Vertretung nach Z 1 oder eine Vertretung übernommen hat, die durch einen solchen Vertretungsfall oder mehrere solcher Vertretungsfälle erforderlich geworden ist.
 (2) Abs. 1 Z 2 gilt auch für den Fall, daß eine Vertretung über mehrere Zwischenvertreter erfolgt, setzt aber in allen Fällen voraus, daß die Vertretung letztlich auf einen Vertretungsfall nach Abs. 1 Z 1 an derselben Schule zurückzuführen ist.
 (3) Im Fall des § 42b Abs. 2 Z 1 hat der Dienstvertrag den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
@@ -1289,10 +1288,10 @@ gesicherter Verwendung
 ## § 42f
 <!-- {"label":"§ 42f","id":"NOR40031231","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Einrechnung in die Gesamtverwendungsdauer
+**Einrechnung in die Gesamtverwendungsdauer**
 § 42f. (1) In die im § 39 Abs. 3, im § 42e Abs. 1 und im § 47e angeführte Gesamtverwendungsdauer sind bis zum Höchstausmaß von insgesamt zwei Jahren einzurechnen:
 - 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG,
-- 2. Zeiten eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG und
+- 2. Zeiten einer Karenz nach dem MSchG oder dem VKG und
 - 3. Zeiten eines Präsenz- oder Ausbildungs- oder Zivildienstes.
 (2) Voraussetzung für die Einrechnung in die Höchstdauer ist, daß der Vertragslehrer im letzten Unterrichtsjahr seiner Einreihung in das Entlohnungsschema II L mindestens während eines Semesters tatsächlich Unterricht erteilt hat.
 
@@ -1499,7 +1498,7 @@ Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung
 § 47c. (1) Der Antrag auf Gewährung einer Freistellung nach § 47a oder § 47b hat Angaben über Beginn und Dauer der Rahmenzeit sowie über Beginn und Dauer der Freistellung zu enthalten.
 (2) Die Freistellung ist ungeteilt zu verbrauchen. Der Vertragslehrer darf während ihrer Dauer nicht zur Dienstleistung herangezogen werden.
 (3) Der Ablauf der Rahmenzeit wird gehemmt durch
-- 1. den Antritt eines Karenzurlaubes oder
+- 1. den Antritt eines Karenzurlaubes oder einer Karenz oder
 - 2. den Antritt des Präsenz- oder Ausbildungs- oder Zivildienstes oder
 - 3. eine unentschuldigte Abwesenheit vom Dienst oder
 - 4. ein Beschäftigungsverbot nach dem MSchG,
@@ -1661,7 +1660,7 @@ Die Hochschulbildung im Sinne der Z 1 kann auch durch eine gleich zu wertende k�
 Verlängerung des Dienstverhältnisses
 § 49g. (1) Das zeitlich befristete Dienstverhältnis als Vertragsprofessor verlängert sich um Zeiten
 - 1. eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG,
-- 2. eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG,
+- 2. einer Karenz nach dem MSchG oder dem VKG,
 längstens jedoch um drei Jahre. Eine solche Verlängerung tritt nicht ein, wenn der Vertragsprofessor als Ersatzkraft für einen unter Entfall der Bezüge beurlaubten oder freigestellten Universitätsprofessor oder Vertragsprofessor aufgenommen worden ist.
 (2) Das zeitlich befristete Dienstverhältnis als Vertragsprofessor kann vom Rektor mit Zustimmung des Professors auf unbestimmte Zeit verlängert werden.
 (3) Eine Verlängerung gemäß Abs. 2 darf nur erfolgen, wenn
@@ -1709,7 +1708,7 @@ Entgelt
 <!-- {"label":"§ 49k","id":"NOR40031266","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abfertigung
-§ 49k. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Vertragsprofessor abweichend von § 35 Abs. 2 Z 1 eine Abfertigung, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene fünfjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Professor nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubs nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
+§ 49k. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Vertragsprofessor abweichend von § 35 Abs. 2 Z 1 eine Abfertigung, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene fünfjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Professor nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Die Abfertigung beträgt nach einer ununterbrochenen Verwendung von fünf Jahren 20%, nach sieben Jahren 25% des dem Vertragsprofessor gebührenden Jahresbruttoentgelts.
 (3) Keine Abfertigung gebührt, wenn der Vertragsprofessor gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht oder unmittelbar anschließend in ein anderes Dienstverhältnis zum Bund übernommen wird.
 (4) Soweit nicht Abs. 3 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
@@ -1737,12 +1736,12 @@ Aufnahme
 ## § 49m
 <!-- {"label":"§ 49m","id":"NOR40031268","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Verwendungsdauer
+**Verwendungsdauer**
 § 49m. (1) Die Dauer des Dienstverhältnisses des Assistenten ist vom Rektor je nach Bedarf mit vier bis sechs Jahren festzusetzen. Eine Befristung auf einen kürzeren Zeitraum ist vorzunehmen, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist.
 (2) Das Dienstverhältnis verlängert sich
 - 1. um Zeiten
   - a) eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG,
-  - b) eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG,
+  - b) einer Karenz nach dem MSchG oder dem VKG,
   - c) der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
 längstens jedoch um drei Jahre;
 - 2. um Zeiten einer Freistellung gemäß § 49d für eine facheinschlägige wissenschaftliche (künstlerische) Tätigkeit im Ausland, längstens jedoch um vier Jahre.
@@ -1812,7 +1811,7 @@ Entgelt
 <!-- {"label":"§ 49r","id":"NOR40031271","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abfertigung
-§ 49r. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Assistenten abweichend von § 35 Abs. 2 Z 1 eine Abfertigung im Ausmaß von 40% des für ein volles Jahr gebührenden Bruttoentgelts, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene vierjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Assistent nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubs nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
+§ 49r. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Assistenten abweichend von § 35 Abs. 2 Z 1 eine Abfertigung im Ausmaß von 40% des für ein volles Jahr gebührenden Bruttoentgelts, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene vierjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Assistent nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Keine Abfertigung gebührt, wenn der Assistent gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht oder unmittelbar anschließend in ein anderes Dienstverhältnis zum Bund übernommen wird.
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens vier Jahre gedauert hat.
 (4) Wird ein ehemaliger Assistent, der eine Abfertigung gemäß Abs. 1 erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, ist er verpflichtet, diese Abfertigung im Ausmaß von
@@ -1932,7 +1931,7 @@ Verwendungsdauer
 (2) Das zeitlich befristete Dienstverhältnis des Vertragsassistenten endet nach Ablauf einer Gesamtbestellungsdauer von vier Jahren, soweit nicht § 51 Abs. 3 Z 2 entgegensteht. Zeiten, die nicht in Vollbeschäftigung, aber mindestens im halben Beschäftigungsausmaß zurückgelegt worden sind, sind auf Antrag in diese Gesamtbestellungsdauer nur im halben Ausmaß einzurechnen. Hiedurch darf jedoch eine Gesamtbestellungsdauer von sechs Jahren nicht überschritten werden.
 (3) Das Dienstverhältnis des Vertragsassistenten verlängert sich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, unabhängig vom Beschäftigungsausmaß um
 - 1. höchstens drei Jahre
-  - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG,
+  - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG,
   - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 bis zu zwei Jahren berücksichtigt werden dürfen;
 - 2. höchstens zwei Jahre
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
@@ -1962,7 +1961,7 @@ Für Ärzte (einschließlich der Fachärzte für Zahn-, Mund- und Kieferheilkund
 - 4. der bisherige Verwendungserfolg des Vertragsassistenten in der Erfüllung der ihm übertragenen Aufgaben in Forschung (Entwicklung und Erschließung der Künste), Lehre und Verwaltung diese Verlängerung sachlich rechtfertigt.
 (3) § 176 Abs. 3 und 4 BDG 1979 ist bezüglich des Nachweises der in Abs. 2 Z 4 genannten Erfordernisse sinngemäß anzuwenden. Weiters ist eine allfällige Tätigkeit als Mitglied eines Arbeitskreises für Gleichbehandlungsfragen zu berücksichtigen.
 (4) Die im Abs. 1 angeführte Zeit von sechs Jahren verlängert sich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um folgende zeitlich nach dem Ablauf des Dienstverhältnisses gemäß § 52 liegende Zeiträume:
-- 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG bis zu einem Höchstausmaß von drei Jahren,
+- 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, einer Karenz nach dem MSchG oder dem VKG bis zu einem Höchstausmaß von drei Jahren,
 - 2. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
 - 3. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
 (5) Abs. 1 bis 3 ist auf einen Vertragsassistenten, dessen zeitlich befristetes Dienstverhältnis nach dem 29. September 2001 endet, nicht mehr anzuwenden.
@@ -2217,7 +2216,7 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 <!-- {"label":"§ 58c","id":"NOR40031279","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abfertigung
-§ 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
+§ 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Keine Abfertigung gebührt, wenn der Vertragsprofessor gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht.
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
@@ -2603,26 +2602,26 @@ _____________________________________________________________________
 Funktionszulage
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
 (2) Die Funktionszulage beträgt für Vertragsbedienstete
-____________________________________________________________________
-in der Bewertungsgruppe Schilling
-____________________________________________________________________
-v1/2 4 817
-v1/3 6 034
-v1/4 14 565
-____________________________________________________________________
-v2/2 521
-v2/3 2 705
-v2/4 3 953
-v2/5 5 202
-v2/6 10 092
-____________________________________________________________________
-v3/2, h1/2 385
-v3/3, h1/3 1 353
-v3/4, h1/4 2 393
-v3/5 3 537
-____________________________________________________________________
-v4/2, h2/2 416
-v4/3, h2/3 989
+_____________________________________________________________________
+in der Bewertungsgruppe Euro
+_____________________________________________________________________
+v1/2 352,9
+v1/3 442,0
+v1/4 1 067,0
+_____________________________________________________________________
+v2/2 38,2
+v2/3 198,2
+v2/4 289,6
+v2/5 381,1
+v2/6 739,3
+_____________________________________________________________________
+v3/2, h1/2 28,2
+v3/3, h1/3 99,1
+v3/4, h1/4 175,3
+v3/5 259,1
+_____________________________________________________________________
+v4/2, h2/2 30,4
+v4/3, h2/3 72,5
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Ist ein Vertragsbediensteter des Entlohnungsschemas h einer niedrigeren Entlohnungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Entlohnungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Entlohnungsgruppe vorgesehene Funktionszulage anstelle der in seiner Entlohnungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, gebührt sie anstelle der in der höheren Entlohnungsgruppe vorgesehenen Funktionszulage.
 (5) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 4 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der gemäß § 2e zuständigen Personalstelle ein Jahr übersteigen soll.
