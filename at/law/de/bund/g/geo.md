@@ -4825,11 +4825,6 @@ Abt. 10, am...............19....
 (2) Schriftliche Anträge dieser Art sind von der Geschäftsabteilung durch Ladung beider Parteien zu erledigen.
 (3) § 433 ZPO. verfolgt den Zweck, streitige Rechtsverhältnisse in einfachster Weise zu bereinigen. Hingegen sind die Gerichte weder verpflichtet noch berechtigt, zwischen den Parteien außergerichtlich zustande gekommene Vereinbarungen zu beurkunden und vollstreckbar zu machen. Diesem Zwecke hat vielmehr die Einrichtung des vollstreckbaren Notariatsaktes (§ 3 NO.) zu dienen.
 
-## § 548
-<!-- {"label":"§ 548","id":"NOR12004393","since":"1983-05-01"} -->
-
-§ 548. (Anm.: Aufgehoben durch Art. XVII, § 3, Z 7, BGBl. Nr. 135/1983.)
-
 ## § 549
 <!-- {"label":"§ 549","id":"NOR12004394","since":"1953-01-01"} -->
 
