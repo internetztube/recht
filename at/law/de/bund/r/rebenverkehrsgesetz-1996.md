@@ -237,9 +237,9 @@ Gebühren
 (3) Wenn Gebühren nicht ohne weiteres entrichtet werden, sind sie mit Bescheid vorzuschreiben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12139743","since":"1996-08-21"} -->
+<!-- {"label":"§ 19","id":"NOR40022984","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Strafbestimmungen
+**Strafbestimmungen**
 § 19. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung, wer
 - 1. Vermehrungsgut, das nicht gemäß § 4 Abs. 2 zugelassen ist, in Verkehr bringt,
 - 2. Vermehrungsgut entgegen § 6 Abs. 1 in Verkehr bringt,
@@ -251,7 +251,7 @@ Strafbestimmungen
 - 8. Vermehrungsgut entgegen § 13 ohne das erforderliche Etikett oder mit einem Etikett, das den Anforderungen des § 13 nicht entspricht, in Verkehr bringt,
 - 9. Vermehrungsgut entgegen § 14 einführt,
 - 10. als Inhaber eines Betriebes, der Vermehrungsgut in Verkehr bringt, den in § 17 festgelegten Verpflichtungen nicht nachkommt,
-und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 100 000 S zu bestrafen. Der Versuch ist strafbar.
+und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 270 € zu bestrafen. Der Versuch ist strafbar.
 (2) Im Straferkenntnis können Rebenbestände und Reben, die den Gegenstand der strafbaren Handlung bilden, oder der Erlös aus der Verwertung dieser Gegenstände für verfallen erklärt werden.
 
 ## § 20
