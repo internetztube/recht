@@ -552,6 +552,14 @@ Streitigkeiten wegen Störung des Besitzes (§. 49, Z 4 (Anm.: richtig: § 49 Ab
 § 83b. (1) Streitigkeiten aus dem Rechtsverhältnisse zwischen einer Aktiengesellschaft, Kommanditgesellschaft auf Aktien, einem Aktienvereine, einer Gesellschaft mit beschränkter Haftung oder Erwerbs- und Wirtschaftsgenossenschaft und den Mitgliedern, sofern es sich um Ansprüche handelt, die allen oder einer bestimmten Gruppe von Teilnehmern gemeinsam sind, sowie Klagen wegen Anfechtung der Generalversammlungsbeschlüsse der genannten Vereinigungen gehören vor den sachlich zuständigen Gerichtshof des Sitzes der Vereinigung.
 (2) Die Änderung dieses Gerichtsstandes durch Vereinbarung der Parteien ist unzulässig.
 
+## § 83c
+<!-- {"label":"§ 83c","id":"NOR12020868","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+
+**Streitigkeiten aus gewerblichem Rechtsschutz und Urheberrecht sowie Verbandsklagen**
+§ 83c. (1) Sind in dem im § 51 Abs. 1 Z 8b und Abs. 2 Z 9 und 10 angeführten Streitigkeiten Personen geklagt, deren Unternehmen sich im Inland befindet oder die mit Rücksicht auf ihre Tätigkeit bei einem im Inland befindlichen Unternehmen in Anspruch genommen werden, ist hiefür – soweit nicht andere gesetzliche Vorschriften bestehen – ausschließlich das Gericht zuständig, in dessen Sprengel dieses Unternehmen liegt, bei Vorhandensein mehrerer Niederlassungen wahlweise das Gericht der Hauptniederlassung oder derjenigen Niederlassung, auf die sich die Handlung bezieht. In Ermangelung eines Unternehmens im Inland richtet sich die Zuständigkeit nach dem allgemeinen Gerichtsstand des Beklagten. Für Personen, die im Inland weder ein Unternehmen noch ihren allgemeinen Gerichtsstand haben, ist zuständig das Gericht des inländischen Aufenthaltsortes oder, wenn ein solcher nicht bekannt ist, das Gericht, in dessen Sprengel die Handlung begangen worden ist.
+(2) Mehrere Personen, für die auf Grund des Abs. 1 der Gerichtsstand bei verschiedenen Gerichten begründet ist, können, wenn sonst die Voraussetzungen des § 11 ZPO gegeben sind, als Streitgenossen vor jedem dieser Gerichte geklagt werden.
+(3) Wird die gesetzwidrige Handlung durch den Inhalt von Schriften oder Druckwerken oder durch andere Gegenstände bewirkt, die vom Ausland abgesendet worden sind, so gilt für die Zuständigkeit jeder Ort des Inlandes als Begehungsort, wo der Gegenstand eingelangt oder zur Abgabe oder Verbreitung gelangt ist.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12020869","since":"1898-01-01"} -->
 

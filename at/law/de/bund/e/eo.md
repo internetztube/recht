@@ -214,6 +214,15 @@ Vollstreckungsorgane.
 (1) Als Vollstreckungsorgane schreiten die bei einzelnen Gerichten bestellten Vollstreckungsbeamten, Beamte der Gerichtskanzlei und Gerichtsdiener ein.
 (2) Wo besondere Vollstreckungsbeamte nicht bestellt sind, kann der Vollzug einzelner wichtiger oder schwieriger Vollstreckungshandlungen Notaren übertragen werden.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12020947","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+
+Thätigkeit der Vollstreckungsorgane.
+§. 25.
+(1) Die Vollstreckungsorgane haben sich bei Ausführung der ertheilten Aufträge innerhalb des ihnen durch das Gesetz zugewiesenen Wirkungskreises zu halten und die im einzelnen Falle vom Gerichte gegebenen besonderen Weisungen genau zu beobachten. In Orten, in denen mehrere Exekutionsgerichte ihren Sitz haben, dürfen die Vollstreckungsorgane bei einer Exekution auf bewegliche körperliche Sachen die Sprengelgrenzen überschreiten und die Amtshandlung im ganzen Ort vornehmen. Das Gericht, in dessen Sprengel eine Amtshandlung vollzogen wurde, ist hievon zu verständigen.
+(2) Die Vollstreckungsorgane sind berechtigt, die mittels der Execution zu erzwingenden Zahlungen oder sonstigen Leistungen in Empfang zu nehmen, über das Empfangene wirksam zu quittiren und dem Verpflichteten, wenn er durch die Leistung seine Verbindlichkeit erfüllt hat, auf Verlangen die ihnen zu diesem Zwecke vom Gerichte oder vom betreibenden Gläubiger eingehändigten Schuldurkunden auszuliefern. Das Recht des Verpflichteten, nachträglich noch eine Quittung des Gläubigers zu fordern, wird hiedurch nicht berührt. Der Gläubiger kann während des Executionsverfahrens die ihm als Gegenleistung obliegende Übergabe einer Urkunde, einer Geldsumme oder sonstiger Sachen an den Verpflichteten rechtswirksam durch die Vollstreckungsorgane bewerkstelligen lassen.
+(3) Die Befugnis der Gerichtsdiener zum Geldempfange kann im Verordnungswege in Ansehung höherer Geldbeträge eingeschränkt werden. Jede solche Einschränkung ist auf ortsübliche Weise kundzumachen.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12020948","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -590,6 +599,15 @@ Beschwerden über die Art des Executionsvollzuges.
 §. 68.
 Wer sich durch einen Vorgang des Executionsvollzuges, insbesondere durch das vom Vollstreckungsorgane bei einer Amtshandlung beobachtete Verfahren oder durch die Verweigerung oder Verzögerung einer Executionshandlung für beschwert erachtet, kann von dem mit der Aufsicht über die Gerichtskanzlei betrauten richterlichen Beamten, von dem Executionscommissär oder von dem Vorsteher des Executionsgerichtes, wenn aber das Vollstreckungsorgan, dessen Verhalten zur Beschwerdeführung Anlass gibt, von einem anderen Gerichte beauftragt wurde, auch von letzterem dawider Abhilfe verlangen.
 
+## § 69
+<!-- {"label":"§ 69","id":"NOR12020992","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+
+Ersuchen an eine Behörde.
+§. 69.
+(1) Wenn der Vollzug der bewilligten Execution nicht dem Gerichte zusteht, welches die Execution bewilligt hat, so hat letzteres das zum Einschreiten als Executionsgericht berufene Gericht von amtswegen um den Executionsvollzug zu ersuchen. Ist das Executionsgericht einstweilen noch nicht bekannt, so kann dennoch das Ersuchen auf Antrag des betreibenden Gläubigers, und zwar ohne Benennung des Executionsgerichtes, ausgefertigt und dem Gläubiger behufs Aushändigung an dasjenige Gericht übergeben werden, das nach Gestaltung der Verhältnisse zum Einschreiten als Executionsgericht berufen sein wird. Das auf diese Art ersuchte Executionsgericht hat dem Gerichte, das die Execution bewilligt hat, von dem Empfange des Ersuchens Mittheilung zu machen.
+(2) Das Executionsgericht hat mit der Erlassung der erforderlichen Ersuchschreiben von amtswegen vorzugehen, wenn sich im Laufe eines Executionsverfahrens die Nothwendigkeit ergibt, behufs Vornahme einzelner, außerhalb des Sprengels des Executionsgerichtes zu bewirkender Executionsmaßregeln oder überhaupt zur Erledigung eines anhängigen Executionsverfahrens die Mitwirkung eines anderen Gerichtes in Anspruch zu nehmen, oder wenn während eines Executionsverfahrens die Mitwirkung anderer Behörden nothwendig wird. Die Inanspruchnahme eines anderen Gerichts ist im Fall des § 25 Abs. 1 Satz 2 nicht zulässig.
+(3) Bei Ersuchen, welche an außerhalb des Geltungsgebietes dieses Gesetzes befindliche Behörden gerichtet werden, sind die besonderen Vorschriften zu beobachten, die für den geschäftlichen Verkehr mit denselben bestehen.
+
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12020993","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -623,6 +641,16 @@ Bekanntmachung durch Edict.
 Executionsacten.
 §. 73.
 Die Parteien und alle sonstigen Betheiligten können Einsicht in die das Executionsverfahren betreffenden Acten begehren und auf ihre Kosten von einzelnen Actenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen, insoweit sie ein rechtliches Interesse glaubhaft machen, vom Vorsteher des Executionsgerichtes gestattet werden. Durch die Abschriftnahme dürfen jedoch die gerade dringend benöthigten Actenstücke dem Vollstreckungsorgane nicht entzogen werden.
+
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR12021358","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+
+Elektronische Einsicht in Geschäftsbehelfe des
+Exekutionsverfahrens
+§ 73a. (1) Der Bundesminister für Justiz hat nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch die Geschäftsbehelfe des Exekutionsverfahrens, insbesondere die Namensverzeichnisse, die Register über Pfändungen und die Listen der Vermögensverzeichnisse, zu bestimmen, in die Rechtsanwälte, Notare und Körperschaften des öffentlichen Rechts mittels automationsunterstützter Datenübermittlung Einsicht nehmen dürfen.
+(2) Die Einsicht ist nach Maßgabe der technischen Möglichkeiten für den Sprengel eines Bezirksgerichts oder eines Landesgerichts oder bundesweit zu ermöglichen.
+(3) Die nähere Vorgangsweise bei dieser elektronischen Einsicht ist durch Verordnung des Bundesministers für Justiz zu regeln.
+(4) Die Gebühren für Abfragen nach Abs. 1 bestimmt der Bundesminister für Justiz unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020997","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3711,6 +3739,15 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 **§. 401.**
 (1) Sind zur Abwendung einer beträchtlichen Wertverringerung, unverhältnismäßiger Kosten oder anderer Nachtheile oder zur Erzielung eines Vortheiles bei in Verwahrung genommenen Sachen irgendwelche Verfügungen nothwendig oder nützlich, so können diese von dem im §. 399 letzter Absatz, bezeichneten Gerichte auf Antrag bewilligt werden. Falls nicht beide Parteien über die zu treffende Verfügung einig sind, hat das Gericht mit thunlichster Berücksichtigung der Rechte des Eigenthümers das nach Beschaffenheit des Falles Erforderliche anzuordnen.
 (2) In besonders dringenden Fällen kann eine solche Anordnung ohne vorgängige Vernehmung des Gegners erlassen werden. Dies gilt insbesondere für die Handlungen, die zur Erhaltung oder Ausübung der Rechte aus den im §. 296 bezeichneten Papieren erforderlich sind.
+
+## § 402
+<!-- {"label":"§ 402","id":"NOR12021357","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+
+§. 402.
+(1) Hat das Verfahren einen Rekurs gegen einen Beschluß über einen Antrag auf Erlassung einer einstweiligen Verfügung, über einen Widerspruch nach § 397 oder über einen Antrag auf Einschränkung oder Aufhebung einer einstweiligen Verfügung zum Gegenstand, so ist § 521a ZPO sinngemäß anzuwenden. Ein Revisionsrekurs ist nicht deshalb unzulässig, weil das Gericht zweiter Instanz den angefochtenen Beschluß zur Gänze bestätigt hat.
+(2) Abs. 1 gilt nicht für einen Rekurs der gefährdeten Partei gegen die Abweisung eines Antrags auf Erlassung einer einstweiligen Verfügung, wenn der Gegner der gefährdeten Partei zu dem Antrag noch nicht einvernommen worden ist.
+(3) Die Frist für den Rekurs und dessen Beantwortung beträgt vierzehn Tage.
+(4) Im übrigen sind die Bestimmungen über das Exekutionsverfahren sinngemäß anzuwenden, sofern nicht in diesem Teil etwas anderes bestimmt ist.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160153","since":"1922-09-01"} -->
