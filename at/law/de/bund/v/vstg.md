@@ -625,12 +625,13 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 54c. Gegen die Entscheidung über Anträge auf Aufschub oder Unterbrechung des Strafvollzuges (§ 54a) oder auf Zahlungserleichterungen (§ 54b Abs. 3) ist kein Rechtsmittel zulässig.
 
 ## § 54d
-<!-- {"label":"§ 54d","id":"NOR12064422","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 54d","id":"NOR40007764","since":"1997-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Kosten des Vollzuges von Freiheitsstrafen**
-§ 54d. (1) Außer dem Fall des § 53d Abs. 2 haben Häftlinge für jeden Hafttag einen Beitrag zu den Kosten des Vollzuges in der im § 32 Abs. 2 zweiter Fall des Strafvollzugsgesetzes vorgesehenen Höhe zu leisten. Eine solche Verpflichtung entfällt für jeden Tag, an dem der Häftling im Interesse einer Gebietskörperschaft nützliche Arbeit leistet, oder soweit ihn daran, daß er keine solche Arbeit leistet, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft.
-(2) Der Kostenbeitrag ist nach Beendigung des Vollzuges durch Bescheid, im Fall des Vollzuges in einem gerichtlichen Gefangenenhaus oder einer Strafvollzugsanstalt durch Bescheid des Vollzugsgerichtes vorzuschreiben, wenn er nicht ohne weiteres geleistet wird oder offenkundig uneinbringlich ist. Der Kostenbeitrag ist nach den Bestimmungen des VVG über die Einbringung von Geldleistungen, im Fall der Vorschreibung durch das Vollzugsgericht nach den für die Einbringung gerichtlich festgesetzter Kostenbeiträge geltenden Bestimmungen, einzutreiben.
-(3) Die Kostenbeiträge fließen der Gebietskörperschaft zu, die den Aufwand für den Strafvollzug zu tragen hatte.
+§ 54d. (1) Den Aufwand für den Vollzug von Freiheitsstrafen hat jene Gebietskörperschaft zu tragen, die Rechtsträger jener Einrichtung ist, in der die Freiheitsstrafen vollzogen werden.
+(2) Außer dem Fall des § 53d Abs. 2 haben Häftlinge für jeden Hafttag einen Beitrag zu den Kosten des Vollzuges in der im § 32 Abs. 2 zweiter Fall des Strafvollzugsgesetzes vorgesehenen Höhe zu leisten. Eine solche Verpflichtung entfällt für jeden Tag, an dem der Häftling im Interesse einer Gebietskörperschaft nützliche Arbeit leistet, oder soweit ihn daran, dass er keine solche Arbeit leistet, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft.
+(3) Der Kostenbeitrag ist nach Beendigung des Vollzuges durch Bescheid, im Fall des Vollzuges in einem gerichtlichen Gefangenenhaus oder einer Strafvollzugsanstalt durch Bescheid des Vollzugsgerichtes vorzuschreiben, wenn er nicht ohne weiteres geleistet wird oder offenkundig uneinbringlich ist. Der Kostenbeitrag ist nach den Bestimmungen des VVG über die Einbringung von Geldleistungen, im Fall der Vorschreibung durch das Vollzugsgericht nach den für die Einbringung gerichtlich festgesetzter Kostenbeiträge geltenden Bestimmungen einzutreiben.
+(4) Die Kostenbeiträge fließen der Gebietskörperschaft zu, die gemäß Abs. 1 den Aufwand für den Strafvollzug zu tragen hatte. Dieser sind uneinbringliche Kostenbeiträge von jener Gebietskörperschaft zu refundieren, in deren Vollzugsbereich die Freiheitsstrafe verhängt wurde.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12063161","since":"1991-02-01"} -->
