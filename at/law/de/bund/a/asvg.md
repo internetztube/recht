@@ -41,6 +41,14 @@ language_status: "official"
 **a) Pensionsversicherung der Arbeiter.**
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12093472","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**4. UNTERABSCHNITT.**
+**Rechtliche Stellung der Versicherungsträger und des Hauptverbandes.**
+§ 32. (1) Die Versicherungsträger und der Hauptverband sind Körperschaften des öffentlichen Rechtes und haben Rechtspersönlichkeit. Sie sind berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
+(2) Der allgemeine Gerichtsstand der Versicherungsträger und des Hauptverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
+
 ## § 34a
 <!-- {"label":"§ 34a","id":"NOR12093475","since":"1977-01-01"} -->
 
@@ -141,49 +149,6 @@ language_status: "official"
 (3) Auf die Beiträge nach Abs. 1 und 2 hebt die Versicherungsanstalt der österreichischen Eisenbahnen allmonatlich im vorhinein Vorschüsse ein. Diese Vorschüsse werden mit dem Ersten des Kalendermonates fällig. Mit dem Ende eines jeden Kalenderjahres sind die eingehobenen Vorschüsse abzurechnen.
 (4) Der Beitrag gemäß Abs. 1 und 2 tritt an die Stelle der in den §§ 51 bis 54 vorgesehenen Beiträge zur Unfallversicherung. Im übrigen sind die Bestimmungen der §§ 49, 50, 59, 64 bis 68 entsprechend anzuwenden.
 
-## § 72
-<!-- {"label":"§ 72","id":"NOR12093527","since":"1978-01-01"} -->
-
-**Beiträge in der Unfallversicherung bei der Sozialversicherungsanstalt der Bauern**
-§ 72. (1) Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung bei der Sozialversicherungsanstalt der Bauern werden, soweit sie nicht durch gemäß §§ 51 und 74 zu bemessende Beiträge für die im § 28 Z. 2 lit. b, c und d genannten Personen sowie durch sonstige Einnahmen gedeckt sind, aufgebracht durch
-- a) Betriebsbeiträge nach Abs. 2,
-- b) einen Zuschlag nach Abs. 4,
-- c) Beiträge nach Abs. 7,
-- d) einen Beitrag des Bundes nach Abs. 8.
-(2) Die gemäß § 8 Abs. 1 Z. 3 lit. b teilversicherten Betriebsführer sind für Zwecke der Bemessung des Betriebsbeitrages in die Versicherungsklasse einzureihen, in die sie auf Grund des § 12 des Bauern-Pensionsversicherungsgesetzes eingereiht sind, oder einzureihen wären, wenn sie der Pflichtversicherung gemäß § 2 Abs. 1 Z. 1 des Bauern-Pensionsversicherungsgesetzes unterlägen; § 12 Abs. 5 lit. b und e zweiter Halbsatz des Bauern-Pensionsversicherungsgesetzes sind hiebei jedoch nicht anzuwenden. Die Betriebsführer haben den ihrer Versicherungsklasse entsprechenden Betriebsbeitrag zu leisten. Wenn mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen, ist der Betriebsbeitrag nur von einer Person zu leisten, jedoch haften alle Beteiligten für den Betriebsbeitrag zur ungeteilten Hand. Der Betriebsbeitrag beträgt monatlich in der Versicherungsklasse
-- I 33,– S
-- II 37,– S
-- III 41,– S
-- IV 46,– S
-- V 51,– S
-- VI 56,– S
-- VII 63,– S
-- VIII 72,– S
-- IX 81,– S
-- X 92,– S
-- XI 105,– S
-- XII 124,– S
-- XIII 144,– S
-- XIV 164,– S
-- XV 182,– S
-- XVI 201,– S
-- XVII 218,– S
-- XVIII 233,– S
-- XIX 247,– S
-- XX 252,– S
-(3) Den nach Abs. 2 ermittelten Betriebsbeitrag schuldet der Betriebsführer. Hiebei ist anzunehmen, daß der Eigentümer des land(forst)wirtschaftlichen Betriebes (der land[forst]wirtschaftlichen Fläche) diesen Betrieb (diese Fläche) auf seine Rechnung und Gefahr führt (bewirtschaftet). Diese Vermutung gilt bis zu dem Ersten des Kalendermonates, in dem der Eigentümer nachweist, daß der ihm gehörige Betrieb (die ihm gehörige Fläche) durch eine andere Person (andere Personen) bewirtschaftet wird (werden). Für die Meldungen und Auskunftspflicht und die Beiträge nach Abs. 2 gelten im übrigen die Bestimmungen der §§ 10 Abs. 1 bis 3, 13 Abs. 1, 14, 19 Abs. 1, 3 und 4, 20 Abs. 1, 2 und 4 und 21 bis 27 des Bauern-Krankenversicherungsgesetzes mit der Maßgabe, daß
-- a) das Recht auf Feststellung der Verpflichtung zur Zahlung der Beiträge binnen fünf Jahren vom Tage ihrer Fälligkeit verjährt, wenn der Pflichtversicherte die Erstattung einer Anmeldung bzw. Änderungsmeldung oder Angaben über die Grundlagen für die Berechnung der Beiträge unterlassen oder unrichtige Angaben über die Grundlage für die Berechnung der Beiträge gemacht hat, die er bei gehöriger Sorgfalt als unrichtig hätte erkennen müssen;
-- b) durch die Satzung des Versicherungsträgers, wenn dies der Verwaltungsvereinfachung dient und mit den wirtschaftlichen Interessen der Versicherten vereinbar ist, auch eine halbjährliche oder jährliche Beitragsvorschreibung vorgesehen werden kann.
-(4) Der Zuschlag nach Abs. 1 lit. b ist
-- 1. für alle land(forst)wirtschaftlichen Betriebe im Sinne des § 1 Abs. 2 Z. 1 des Grundsteuergesetzes 1955,
-- 2. für alle Grundstücke im Sinne des § 1 Abs. 2 Z. 2 des Grundsteuergesetzes 1955, soweit es sich um unbebaute Grundstücke handelt, die nachhaltig land(forst)wirtschaftlich genutzt werden,
-in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hinsichtlich der in Z. 1 angeführten Betriebe ist der für Zwecke der Grundsteuer ermittelte Meßbetrag. Hinsichtlich der in Z. 2 angeführten Grundstücke bildet die Beitragsgrundlage nicht der für Zwecke der Grundsteuer ermittelte Meßbetrag, sondern ein besonderer Meßbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergäbe, wenn das Grundstück als land(forst)wirtschaftliches Vermögen im Sinne des Bewertungsgesetzes gewertet worden wäre. Der Hundertsatz beträgt 200 v. H.
-(5) Den Zuschlag nach Abs. 1 lit. b hebt das örtlich zuständige Finanzamt ein. Für die Veranlagung, Festsetzung und Einhebung gelten die abgabenrechtlichen Bestimmungen. Die Beiträge sind vom Grundstückeigentümer zu entrichten. Für Grundstücke, die der Eigentümer nicht selbst bewirtschaftet, kann er von demjenigen, der sie bewirtschaftet, die Rückerstattung der Beiträge verlangen. Die Fälligkeit des Beitrages richtet sich nach den Vorschriften des Grundsteuergesetzes. Eine allfällige Nachsicht der Grundsteuer bleibt jedoch bei der Einhebung der Beiträge unberücksichtigt.
-(6) Der Bund erhält zur Abgeltung der Kosten, die ihm durch die Einziehung und Abfuhr des Zuschlages nach Abs. 1 lit. b entstehen, eine Vergütung im Ausmaß von 2 v. H. der abgeführten Beiträge.
-(7) Für gemäß § 8 Abs. 1 Z. 3 lit. b teilversicherte Betriebsführer, für die hinsichtlich einer diese Unfallversicherung begründenden Tätigkeit weder ein Betriebsbeitrag nach Abs. 1 lit. a noch ein Beitrag nach den §§ 51 oder 74 ermittelt werden kann, und für Personen, deren land(forst)wirtschaftliche Tätigkeit in der Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung besteht, sind Beiträge zu entrichten, die zur Gänze vom Inhaber (von den Inhabern) des Betriebes zu tragen sind. Die Beiträge sind von einer kalendertäglichen Beitragsgrundlage zu bemessen, deren Höhe durch die Satzung der Sozialversicherungsanstalt der Bauern einheitlich für alle in Betracht kommenden Versicherten mit einem festen Betrag im Rahmen des Erforderlichen, mindestens mit 30 S, höchstens mit dem Betrag der Höchstbeitragsgrundlage in der Unfallversicherung (§ 45 Abs. 1 lit. b), festzusetzen ist. Der Beitragssatz und die Einziehung der Beiträge sind in der Satzung des Versicherungsträgers zu regeln.
-(8) Der Bund leistet für jedes Geschäftsjahr einen Beitrag in der Höhe eines Drittels der in diesem Geschäftsjahr eingezahlten Beiträge nach Abs. 2, 4 und 7.
-(9) Der nach Abs. 8 gebührende Beitrag des Bundes ist in den Monaten April und September mit einem Betrag in der Höhe des voraussichtlichen Aufwandes der in den folgenden Monaten zur Auszahlung gelangenden Rentensonderzahlung zu bevorschussen. Der restliche Bundesbeitrag ist monatlich im erforderlichen Ausmaß nach Tunlichkeit mit je einem Zwölftel zu bevorschussen.
-
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12093531","since":"1956-01-01"} -->
 
@@ -212,6 +177,18 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 § 87. (1) Die Verschollenheit ist bei der Anwendung der Bestimmungen dieses Bundesgesetzes dem Tode gleichzuhalten. Als verschollen gilt hiebei, wessen Aufenthalt länger als ein Jahr unbekannt ist, ohne daß Nachrichten darüber vorliegen, ob er in dieser Zeit noch gelebt hat oder gestorben ist, sofern nach den Umständen hiedurch ernstliche Zweifel an seinem Fortleben begründet werden. Als verschollen gilt nicht, wessen Tod nach den Umständen nicht zweifelhaft ist.
 (2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der nach Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12093549","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Verwirkung des Leistungsanspruches.**
+§ 88. (1) Ein Anspruch auf Geldleistungen aus dem betreffenden Versicherungsfall steht nicht zu
+- 1. Versicherten, die den Versicherungsfall durch Selbstbeschädigung vorsätzlich herbeigeführt haben,
+- 2. Personen, die den Versicherungsfall durch die Verübung einer mit Vorsatz begangenen gerichtlich strafbaren Handlung veranlaßt haben, derentwegen sie zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden sind.
+(2) In den Fällen des Abs. 1 gebühren den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten worden ist und nicht ihre Beteiligung an den im Abs. 1 bezeichneten Handlungen – im Falle der Z. 2 durch rechtskräftiges Strafurteil – festgestellt ist,
+- a) aus der Krankenversicherung die Hälfte des Krankengeldes, das dem Versicherten gebührt hätte,
+- b) aus der Unfall- und Pensionsversicherung bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten; in der Unfallversicherung ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Arbeitsunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten (Versehrten) wird hiedurch nicht vorgegriffen.
+(3) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 90a
 <!-- {"label":"§ 90a","id":"NOR12093553","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
@@ -276,6 +253,14 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 **Heilmittel und Heilbehelfe.**
 § 160. (1) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 136 und 137 gewährt.
 (2) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagetücher, wasserundurchlässige Einlagen, Hautpulver und dergleichen) beigestellt werden.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12093648","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Pflege in einer Krankenanstalt (in einem Entbindungsheim).**
+§ 161. (1) Für die Entbindung ist Pflege in einer Krankenanstalt (auch in einem Entbindungsheim) längstens für zehn Tage zu gewähren; die Bestimmungen der §§ 145 und 148 bis 150 sind hiebei entsprechend anzuwenden. Wenn es der Zustand der Wöchnerin oder die Entfernung ihres Wohnsitzes erfordert, sind auch die Beförderungskosten in die und aus der Anstalt zu übernehmen.
+(2) Zeiten einer Pflege nach Abs. 1 sind auf die Höchstdauer des Krankengeldanspruches (§ 139) nicht anzurechnen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 164
 <!-- {"label":"§ 164","id":"NOR12093651","since":"1977-01-01"} -->
@@ -429,6 +414,13 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 - 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
 - 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
 
+## § 218
+<!-- {"label":"§ 218","id":"NOR12093714","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Waisenrente.**
+§ 218. (1) Den Kindern im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2 des Versicherten, dessen Tod durch einen Arbeitsunfall oder eine Berufskrankheit verursacht wurde, gebührt eine Waisenrente. Nach Vollendung des 18. Lebensjahres wird die Waisenrente nur auf besonderen Antrag gewährt.
+(2) Die Waisenrente beträgt für jedes einfach verwaiste Kind jährlich 20 v. H., für jedes doppelt verwaiste Kind jährlich 30 v. H. der Bemessungsgrundlage.
+
 ## § 219
 <!-- {"label":"§ 219","id":"NOR12093715","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -482,6 +474,12 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
+
+## § 260
+<!-- {"label":"§ 260","id":"NOR12093773","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Waisenrente.**
+§ 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12093800","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -642,6 +640,13 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 **Verjährung der Ersatzansprüche.**
 § 337. (1) Der Ersatzanspruch des Versicherungsträgers gemäß § 334 verjährt in drei Jahren nach der ersten rechtskräftigen Feststellung der Entschädigungspflicht.
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
+
+## § 339
+<!-- {"label":"§ 339","id":"NOR12093877","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Errichtung, Erwerbung oder Erweiterung von Ambulatorien durch die Träger der Krankenversicherung**
+§ 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z. 7 des Krankenanstaltengesetzes) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Dentistenkammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Hauptverband und der Österreichischen Ärztekammer bzw. der Österreichischen Dentistenkammer herzustellen.
+(2) Ein nach Abs. 1 erzieltes Einvernehmen ist schriftlich festzuhalten.
 
 ## § 340
 <!-- {"label":"§ 340","id":"NOR12093878","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -1158,6 +1163,14 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 **Sonderbestimmungen über die Notarversicherung**
 (Anm.: 1. und 2. Unterabschnitt aufgehoben durch BGBl. Nr. 201/1967)
 
+## § 500
+<!-- {"label":"§ 500","id":"NOR12094098","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**ABSCHNITT IV.**
+**Begünstigungen für Geschädigte aus politischen oder religiösen Gründen oder aus Gründen der Abstammung.**
+**Begünstigter Personenkreis.**
+§ 500. Personen, die in der Zeit vom 4. März 1933 bis 9. Mai 1945 aus politischen Gründen – außer wegen nationalsozialistischer Betätigung – oder religiösen Gründen oder aus Gründen der Abstammung in ihren sozialversicherungsrechtlichen Verhältnissen einen Nachteil erlitten haben, werden nach Maßgabe der Bestimmungen der §§ 501, 502 Abs. 1 bis 3 und 5 und 506, Personen, die aus den angeführten Gründen ausgewandert sind, nach den §§ 502 Abs. 4 bis 6, 503 und 506 begünstigt.
+
 ## § 501
 <!-- {"label":"§ 501","id":"NOR12094099","since":"1972-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -1171,12 +1184,6 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 **Auslandsaufenthalt.**
 § 503. (1) Die jeweils in Geltung gestandenen Bestimmungen über das Ruhen der Leistungsansprüche bei Auslandsaufenthalt sind auf Renten(Pensions)ansprüche mit Ausnahme des Knappschaftssoldes beim Auslandsaufenthalt begünstigter Personen (§ 500) und deren Hinterbliebenen ab 1. Mai 1945 nicht anzuwenden.
 (2) Die nach Abs. 1 zu gewährenden Leistungen können in den Aufenthaltsstaat des Berechtigten nur nach Maßgabe der Vorschriften der österreichischen Devisengesetzgebung überwiesen werden.
-
-## § 505
-<!-- {"label":"§ 505","id":"NOR12094103","since":"1956-01-01"} -->
-
-**Weiterversicherung in der Krankenversicherung.**
-§ 505. Die Frist zur Stellung des Antrages auf Weiterversicherung in der Krankenversicherung endet, wenn der Begünstigte nach dem 31. Dezember 1955 in das Gebiet der Republik Österreich zurückkehrt, mit Ablauf von sechs Monaten nach der Rückkehr.
 
 ## § 507
 <!-- {"label":"§ 507","id":"NOR12094108","since":"1956-01-01"} -->
@@ -1229,6 +1236,17 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 **Sonderbestimmungen über die Versicherungszugehörigkeit auf Grund der bisherigen Versicherungspflicht in einer Rentenversicherung.**
 § 514. (1) Personen, die nach den bisherigen gesetzlichen Bestimmungen der Invalidenversicherung unterlagen, nach den Bestimmungen dieses Bundesgesetzes aber auf Grund desselben Beschäftigungsverhältnisses der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsversicherung zugehören, sind bis 31. März 1956 bei dem in Betracht kommenden Träger der Krankenversicherung neu anzumelden. Im übrigen sind die Bestimmungen der §§ 33 bis 36, 41 bis 43, 111 bis 113 entsprechend anzuwenden.
 (2) Personen, die nach den bisherigen gesetzlichen Bestimmungen der Angestelltenversicherung oder der knappschaftlichen Rentenversicherung unterlagen, nach den Bestimmungen dieses Bundesgesetzes aber auf Grund desselben Beschäftigungsverhältnisses der Pensionsversicherung der Arbeiter zugehören würden, bleiben in der Pensionsversicherung versichert, die der bisherigen Rentenversicherung entspricht, solange die in den bisherigen Bestimmungen für die betreffende Rentenversicherung vorgesehenen Voraussetzungen auf diese Beschäftigung zutreffen.
+
+## § 515
+<!-- {"label":"§ 515","id":"NOR12094117","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Fortdauer einer nach früherer Vorschrift bestehenden Weiterversicherung, Selbstversicherung oder Zusatzversicherung der Unternehmer.**
+§ 515. (1) Es gelten die nach den bisherigen Bestimmungen
+- 1. in der Krankenversicherung Weiterversicherten als Selbstversicherte im Sinne des § 16;
+- 2. in der Rentenversicherung Weiterversicherten sowie nach den bisherigen Bestimmungen auf Grund der Selbstversicherung in einer Rentenversicherung Versicherten als Weiterversicherte im Sinne des § 17;
+- 3. in der Krankenversicherung auf Grund der Versicherungsberechtigung Versicherten als Selbstversicherte in sinngemäßer Anwendung der für die Selbstversicherung in der Krankenversicherung nach § 16 geltenden Vorschriften;
+- 4. in der Unfallversicherung freiwillig Versicherten als in der Unfallversicherung Selbstversicherte im Sinne des § 19.
+(2) Selbständig Erwerbstätige, deren Ehegatten und Kinder, die sich nach bisher geltender satzungsmäßiger Bestimmung eines Unfallversicherungsträgers über die für sie in der Pflichtversicherung in Betracht kommende Beitragsgrundlage hinaus höherversichert haben (Zusatzversicherung der Unternehmer), bleiben auf dieser Grundlage auch weiterhin höherversichert. Diese Zusatzversicherung kann schriftlich im vorhinein zum 1. Jänner oder 1. Juli eines jeden Kalenderjahres gekündigt oder hinsichtlich der Höhe des Jahresarbeitsverdienstes geändert werden.
 
 ## § 516
 <!-- {"label":"§ 516","id":"NOR12094118","since":"1956-01-01"} -->
@@ -1535,104 +1553,36 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 
 **Artikel VI**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
-(1) Personen, deren Ausnahme von der Vollversicherung auf Grund der durch die Bestimmungen dieses Bundesgesetzes und der Kundmachungen BGBl. Nr. 313/1968, BGBl. Nr. 353/1969 sowie BGBl. Nr. 120/1971, geänderten Fassung des § 5 Abs. 1 Z. 1 des Allgemeinen Sozialversicherungsgesetzes weggefallen ist und die am 1. Jänner 1973 bei einem Versicherungsunternehmen vertragsmäßig krankenversichert sind, können den Versicherungsvertrag bis 30. Juni 1973 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für den Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten. Über Verlangen des Versicherungsunternehmens ist der Bestand der Pflichtversicherung nachzuweisen.
-(2) Versicherungsunternehmen, die das Versicherungsgeschäft betreiben, können jene Teile der versicherungstechnischen Rückstellungen, die zufolge Kündigung gemäß Abs. 1 aufzulösen sind, steuerfrei auf eine Sonderrücklage für die Umstellung des Geschäftsbetriebes übertragen. Diese Rücklage ist in den folgenden Geschäftsjahren mit einem Teilbetrag von je 20 v. H. gewinnerhöhend (verlustmindernd) aufzulösen.
-(3) Personen, die am 31. Dezember 1972 nach den in diesem Zeitpunkt geltenden Vorschriften pflichtversichert waren, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr pflichtversichert wären, bleiben pflichtversichert, solange die Beschäftigung, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, weiter ausgeübt wird. Im übrigen sind die Bestimmungen dieses Bundesgesetzes auf eine solche Pflichtversicherung anzuwenden, jedoch kann der Versicherte bis 30. Juni 1973 bei dem für die Einhebung der Beiträge in Betracht kommenden Versicherungsträger den Antrag stellen, aus der Pflichtversicherung ausgeschieden zu werden; einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Monatsersten stattzugeben.
-(4) Die erstmaligen Meldungen für Personen, die nach den Bestimmungen dieses Bundesgesetzes der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz am 1. Jänner 1973 unterliegen und nicht schon zur Pflichtversicherung angemeldet sind, sind bis 31. März 1973 beim zuständigen Versicherungsträger zu erstatten. Die Bestimmungen der §§ 33 bis 38, 41 bis 43 und 111 bis 113 des Allgemeinen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
-(5) Die Österreichische Dentistenkammer hat bis 31. März 1973 den örtlich zuständigen Gebietskrankenkassen Verzeichnisse aller ihrer Mitglieder, die im Sprengel der einzelnen Gebietskrankenkassen ihren Wohnsitz haben, nach dem Stande vom 1. Jänner 1973 zu übergeben.
-(6) Personen, die nach den am 31. Dezember 1972 in Geltung gestandenen Vorschriften zur freiwilligen Versicherung in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz nicht berechtigt waren, es aber bei früherem Wirksamkeitsbeginn der Bestimmungen des Art. I Z. 8 gewesen wären, können das Recht auf freiwillige Versicherung in der Krankenversicherung noch bis zum 31. März 1973 geltend machen. Die freiwillige Versicherung beginnt in diesen Fällen mit dem 1. Jänner 1973.
-(7) Die Bestimmungen über die Gewährung von freiwilligen sozialen Zuwendungen, die in den gemäß § 31 Abs. 3 Z. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 21 lit. c aufgestellten Richtlinien enthalten sind, gelten für das Jahr 1973 auch für die Bediensteten des Verbandes der Gewerblichen Selbständigenkrankenkassen.
-(8) Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Beginn des Beitragszeitraumes Jänner 1973 liegen, sind die Verzugszinsen, soweit sie nicht bereits vorgeschrieben sind, in entsprechender Anwendung des § 59 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 38 zu berechnen.
-(9) Die Bestimmungen des Art. I Z. 42 gelten auch für noch nicht verjährte Rückforderungen, die vor Beginn des Beitragszeitraumes Jänner 1973 entstanden sind.
-(10) Der Bund hat über den Beitrag nach § 72 Abs. 8 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 44 hinaus der Sozialversicherungsanstalt der Bauern im ersten Kalendervierteljahr 1974 einen Beitrag von 20 Millionen Schilling zu leisten.
-(11) An die Stelle des in § 73 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 45 genannten Hundertsatzes von 3 v. H. der Pension (der Pensionssonderzahlung) tritt
-| im Jahre 1973 |
-| bei Pensionen und Pensionssonderzahlungen von monatlich |
-| der Hundertsatz |
-| a) unter 900 S | 1,5 v. H. |
-| b) von 900 S bis unter 1200 S | 2 v. H. |
-| c) von 1200 S bis unter 1500 S | 2,5 v. H., |
-| im Jahre 1974 |
-| bei Pensionen und Pensionssonderzahlungen von monatlich |
-| der Hundertsatz |
-| a) unter 900 S | 2 v. H. |
-| b) von 900 S bis unter 1200 S | 2,5 v. H., |
-| im Jahre 1975 |
-| bei Pensionen und Pensionssonderzahlungen von monatlich |
-| der Hundertsatz |
-| unter 900 S | 2,5 v. H. |
-Bei Pensionen, deren Stichtag in den Jahren 1972 bis einschließlich 1975 liegt, ist jedoch bis zur erstmaligen Anpassung im Sinne des § 108h des Allgemeinen Sozialversicherungsgesetzes jener Hundertsatz anzuwenden, der für das Jahr, in das der Stichtag fällt, gegolten hat.
-(12) Der Ermittlung des Einbehaltes gemäß § 73 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 45 ist die jeweils gebührende Ausgleichszulage im Jahre 1973 nur mit einem Drittel, im Jahre 1974 nur mit zwei Dritteln ihres Betrages zugrunde zu legen.
-(13) Hat die Weiterversicherung in der Pensionsversicherung am 31. Dezember 1972 bestanden oder wird sie nachträglich für diese Zeit begründet, so gilt die um ein Sechstel ihres Betrages erhöhte letzte Beitragsgrundlage, sofern sie nicht unter Anwendung des Abs. 16 zustandegekommen ist, mit folgender Maßgabe als Beitragsgrundlage im Sinne des § 76a Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 48:
-- a) wurde die Beitragsgrundlage nach den am 31. Dezember 1972 in Geltung gestandenen Vorschriften mit dem ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108c) aufgewertet oder begann die ihr zugrunde liegende Weiterversicherung im Jahre 1970, so ist diese Beitragsgrundlage mit 1,235 zu vervielfachen;
-- b) begann die der Beitragsgrundlage zugrunde liegende Weiterversicherung im Jahre 1971, so ist diese Beitragsgrundlage mit 1,166 zu vervielfachen;
-- c) begann die der Beitragsgrundlage zugrunde liegende Weiterversicherung im Jahre 1972, so ist diese Beitragsgrundlage mit 1,086 zu vervielfachen.
-Ergibt sich hiebei eine Beitragsgrundlage unter dem nach § 76a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in Betracht kommenden Mindestbetrag, so gilt unbeschadet des Abs. 14 der Betrag von 52,50 S als Beitragsgrundlage im Sinne des § 76a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes. Wird bis zum 31. Dezember 1973 ein Antrag im Sinne des § 76a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 48 gestellt, die Weiterversicherung auf einer niedrigeren Beitragsgrundlage zuzulassen, wird die Herabsetzung der Beitragsgrundlage mit 1. Jänner 1973 wirksam. In den Fällen, in denen die Beitragsgrundlage nach den vor dem 1. Jänner 1973 in Geltung gestandenen Vorschriften herabgesetzt oder nach den vor dem 1. Jänner 1956 in Geltung gestandenen Vorschriften eine niedrigere Beitragsgrundlage gewählt worden ist als dem versicherungspflichtigen Einkommen entsprach, sind die Vorschriften des § 76a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 48 mit der Maßgabe anzuwenden, daß die Herabsetzung der Beitragsgrundlage bis Ende 1974 gilt.
-(14) Bei Weiterversicherten, die am 1. Jänner 1973 das 55. Lebensjahr vollendet haben und bei denen für die Kalenderjahre 1969 bis 1972 die Entrichtung von Beiträgen auf der nach den bisherigen Vorschriften niedrigsten zulässigen Beitragsgrundlage in der Weiterversicherung in der Pensionsversicherung zugelassen wurde, gilt als Mindestbeitragsgrundlage im Sinne des § 76a Abs. 1 in der Fassung des Art. I Z. 48 bzw. des Abs. 13 jeweils die Hälfte der in diesen Vorschriften als Mindestbeitragsgrundlage genannten Beträge.
-(15) Die sich aus der Anwendung des Abs. 16 ergebende, um ein Sechstel ihres Betrages erhöhte Beitragsgrundlage gilt als Beitragsgrundlage im Sinne des § 76a Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 48.
-(16) Für die am 31. Dezember 1968 nach § 17 des Allgemeinen Sozialversicherungsgesetzes Weiterversicherten und die gemäß § 515 Abs. 1 Z. 2 des genannten Gesetzes als Weiterversicherte geltenden Personen kann die Beitragsgrundlage für jene Monate des Jahres 1969, für die Beiträge entrichtet wurden, auf Antrag bis auf 7200 S monatlich erhöht werden. Für die am 31. Dezember 1969 nach § 17 des Allgemeinen Sozialversicherungsgesetzes Weiterversicherten und die gemäß § 515 Abs. 1 Z. 2 des genannten Gesetzes als Weiterversicherte geltenden Personen kann die Beitragsgrundlage für jene Monate des Jahres 1970, für die Beiträge entrichtet wurden, auf Antrag bis auf 7650 S monatlich erhöht werden. Für die am 31. Dezember 1970 nach § 17 des Allgemeinen Sozialversicherungsgesetzes Weiterversicherten und die gemäß § 515 Abs. 1 Z. 2 des genannten Gesetzes als Weiterversicherte geltenden Personen kann die Beitragsgrundlage für jene Monate des Jahres 1971, für die Beiträge entrichtet wurden oder noch entrichtet werden, auf Antrag bis auf 8100 S monatlich erhöht werden. Für die am 31. Dezember 1971 nach § 17 des Allgemeinen Sozialversicherungsgesetzes Weiterversicherten und die gemäß § 515 Abs. 1 Z. 2 des genannten Gesetzes als Weiterversicherte geltenden Personen kann die Beitragsgrundlage für jene Monate des Jahres 1972, für die Beiträge entrichtet wurden oder noch entrichtet werden, auf Antrag bis auf 8700 S monatlich erhöht werden. Die Erhöhung ist in den angeführten Fällen nur zulässig, wenn der Versicherte ein der beantragten höheren Beitragsgrundlage entsprechendes Einkommen nachweist; hiebei ist § 76 Abs. 3 erster und zweiter Satz des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden. Anträge können nur bis längstens 31. Dezember 1973 bei sonstigem Ausschluß gestellt werden. Die Beiträge gelten noch als wirksam entrichtet, wenn sie innerhalb eines halben Jahres nach Bewilligung des Antrages gezahlt werden.
-(17) Die Bestimmungen des Art. I Z. 56 lit. a und Z. 64 lit. b gelten ab 1. Jänner 1973 auch für Versicherungsfälle, die vor dem 1. Jänner 1973 eingetreten sind.
-(18) Die gemäß § 108d lit. d des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 70 vorzunehmende Feststellung der Höchstbeitragsgrundlage nach § 45 Abs. 1 lit. a des Allgemeinen Sozialversicherungsgesetzes kann für das Beitragsjahr 1974 bereits im Jahr 1973 vorgenommen werden. Die Feststellung tritt erst mit dem Beginn des Beitragsjahres 1974 in Kraft.
-(19) Die Bestimmungen des § 123 Abs. 2 und 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z. 7 und die Bestimmungen des Art. II Z. 19 gelten ab 1. Jänner 1973 auch für Versicherungsfälle, die vor dem 1. Jänner 1973 eingetreten sind.
-(20) Die Bestimmungen des Art. II Z. 16 lit. a, 27, 28 und 31 sind nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1972 eingetreten ist.
-(21) Die Bestimmungen des Art. II Z. 16 lit. b und c und Z. 26 sind für die gemäß § 8 Abs. 1 Z. 4 lit. c Versicherten nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1972 eingetreten ist.
-(22) Die Bestimmungen des Art. III Z. 9 bis 11, 12, 13 und 15 gelten ab 1. Jänner 1973 auch für Versicherungsfälle, die vor dem 1. Jänner 1973 eingetreten sind.
-(23) Die Bestimmungen des Art. III Z. 16 sind nur anzuwenden, wenn der Tod nach dem 31. Dezember 1972 eingetreten ist.
-(24) Die Bestimmungen des § 227 Z. 1, 4 und 9, des § 228 Abs. 1 Z. 1, 4 und 6, des § 229 Abs. 1 Z. 4 und Abs. 3, des § 229a und des § 234 Abs. 1 Z. 2 und 9 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 3 bis 6 und 10 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1972 liegt.
-(25) Bei der Anwendung der Bestimmungen des § 231 vorletzter Satz und des § 232 Abs. 3 letzter Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 8 und 9 sind Versicherungszeiten, die nach der am 31. Dezember 1973 in Geltung gestandenen Fassung des § 231 vorletzter Satz und des § 232 Abs. 3 letzter Satz des Allgemeinen Sozialversicherungsgesetzes der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt zuzuweisen gewesen wären, der Pensionsversicherungsanstalt der Arbeiter zuzuweisen.
-(26) Die Bestimmungen der §§ 241a, 261b, 270 und 284b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 14, 25, 29 und 35 sind auf Versicherungsfälle anzuwenden, in denen der Stichtag zwar nach dem 31. Dezember 1972 liegt, der Zeitpunkt der Erreichung des Anfallsalters für die Alterspension bzw. die Knappschaftsalterspension gemäß § 253 bzw. § 276 des Allgemeinen Sozialversicherungsgesetzes aber vor dem 1. Jänner 1973 liegt. Der Pensionsaufschub beginnt in diesen Fällen mit Erreichung des Anfallsalters bzw. mit der späteren Erfüllung der allgemeinen Anspruchsvoraussetzungen.
-(26a) Die Bestimmungen der §§ 253b Abs. 3 und 276b Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 22 und 32 sind ab 1. Jänner 1973 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1973 liegt, und zwar mit der Maßgabe, daß die Pension mit 1. Jänner 1973 wieder auflebt, wenn die Anzeige über den Wegfall der Voraussetzungen bis 31. März 1973 erstattet wird.
-(27) Die Bestimmungen der §§ 261a und 284a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 25 und 35 sind ab 1. Jänner 1973 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1973 liegt bzw. der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist. Beitragsmonate, für die zusätzliche Steigerungsbeträge nach § 54a des Sozialversicherungs-Überleitungsgesetzes oder nach § 523 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der bis 31. Dezember 1960 in Geltung gestandenen Fassung gewährt worden sind, haben hiebei außer Betracht zu bleiben.
-(28) § 264 Abs. 1 und 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 26 sind nur anzuwenden, wenn der Stichtag nach dem 31. Dezember 1972 liegt.
-(29) Die Bestimmungen des Abschnittes V des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 39 gelten auch für Versicherungsfälle, in denen der Stichtag vor dem 1. Jänner 1973 liegt bzw. der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist; die Bestimmungen des § 293 Abs. 3 und 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 39 gelten jedoch für Versicherungsfälle, in denen der Stichtag vor dem 1. Jänner 1973 liegt bzw. der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist, nur dann, wenn der Anspruch auf Ausgleichszulage – in den Fällen des § 293 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes bei beiden Ehegatten – erstmalig nach dem 31. Dezember 1972 festgestellt wird.
-(30) Ergibt sich aus der Anwendung der Bestimmungen des Art. IV Z. 39 – auch in Verbindung mit Abs. 29 – ein niedrigerer Betrag an Ausgleichszulage als der nach den am 31. Dezember 1972 in Geltung gestandenen Rechtsvorschriften gebührende, um 9 v. H. erhöhte Betrag an Ausgleichszulage, so ist dieser erhöhte Betrag unbeschadet der Bestimmungen der Abs. 31 und 32 und des § 73 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 45 so lange weiter zu gewähren, als er den Betrag übersteigt, der nach den ab 1. Jänner 1973 geltenden Bestimmungen gebührt. Der jeweils weiter zu gewährende Betrag an Ausgleichszulage ist am 1. Jänner eines jeden Jahres, erstmals am 1. Jänner 1974, unter Bedachtnahme auf § 108i des Allgemeinen Sozialversicherungsgesetzes mit dem Anpassungsfaktor (§ 108f) zu vervielfachen. Ergibt sich aus der Anwendung der Abs. 31 und 32 eine Minderung des weiter zu gewährenden Betrages an Ausgleichszulage, so ist bei der Vervielfachung mit dem Anpassungsfaktor von dem geminderten Betrag auszugehen.
-(31) Der nach Abs. 30 weiter zu gewährende Betrag an Ausgleichszulage mindert sich jedoch in dem Ausmaß, das sich aus einer Änderung des maßgebenden Sachverhaltes ergibt. Als Änderung des maßgebenden Sachverhaltes im Sinne dieser Bestimmung gilt nicht:
-- a) die Erhöhung einer Leistung aus der gesetzlichen Sozialversicherung auf Grund der Pensions(Renten)anpassung;
-- b) eine Minderung des Nettoeinkommens des Pensionsberechtigten, seines Ehegatten (seiner Ehegattin) oder des gegenüber dem Pensionsberechtigten Unterhaltspflichtigen (§ 294 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes).
-(32) In den Fällen des Abs. 31 ist § 292 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 39 mit der Maßgabe anzuwenden, daß der weiter zu gewährende Betrag an Ausgleichszulage um 50 v. H. jenes Betrages zu mindern ist, um den sich das Nettoeinkommen des Ehegatten (der Ehegattin) erhöht. § 294 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 39 ist in diesen Fällen mit der Maßgabe anzuwenden, daß der weiter zu gewährende Betrag an Ausgleichszulage um 30 v. H. bzw. 15 v. H. jenes Betrages zu mindern ist, um den sich das Nettoeinkommen des Unterhaltspflichtigen erhöht.
-(33) Die Bestimmungen des Art. IV Z. 41 sind auch auf Fälle anzuwenden, in denen der Versicherte nach dem 31. Dezember 1971 aus der Krankenversicherung ausgeschieden ist.
-(34) Die Bestimmungen des Art. IV Z. 43 bis 48 gelten nur in den Fällen, in denen der Stichtag nach § 308 Abs. 7 des Allgemeinen Sozialversicherungsgesetzes nach dem 31. Dezember 1971 liegt bzw. das Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis nach dem 31. Dezember 1971 erfolgt.
-(35) Anträge auf Leistung von Überweisungsbeträgen bzw. auf Erstattung von Beiträgen nach § 308 bzw. § 529 des Allgemeinen Sozialversicherungsgesetzes, die nach den vor dem 1. Jänner 1972 in Geltung gestandenen Vorschriften nicht rechtzeitig gestellt worden sind,
-- a) gelten, wenn über sie nicht entschieden worden ist, als rechtzeitig gestellt,
-- b) können, wenn über sie bereits entschieden worden ist, wiederholt werden, wobei sie als rechtzeitig gestellt gelten und die Rechtskraft früherer Entscheidungen nicht entgegensteht;
-im übrigen finden auf diese Fälle die vor dem 1. Jänner 1972 in Geltung gestandenen Vorschriften Anwendung. In den Fällen, in denen ein Antrag auf Leistung eines Überweisungsbetrages bzw. auf Erstattung von Beiträgen erst nach dem 31. Dezember 1971 gestellt wird, die Aufnahme in das pensionsversicherungsfreie Dienstverhältnis aber vor dem 1. Jänner 1972 erfolgt ist, sind die am 31. Dezember 1971 in Geltung gestandenen Vorschriften mit der Maßgabe anzuwenden, daß für die Berechnung des Überweisungsbetrages und für die Erstattung der Beiträge die Vorschriften des § 308 Abs. 3 und 6 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 43 heranzuziehen sind.
-(36) Die bisher vom Bund für die Nachversicherung pensions(renten)versicherungsfreier Zeiten bzw. für Überweisungsbeträge für solche Zeiten vorschußweise geleisteten Zahlungen gehen endgültig zu Lasten des Bundes.
-(37) Die Bestimmungen des Art. IV Z. 49 gelten nur in den Fällen, in denen das Ausscheiden nach § 314 Abs. 1 bzw. nach § 314a Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nach dem 31. Dezember 1971 erfolgt; erfolgte das Ausscheiden vor dem 1. Jänner 1972, so sind die Bestimmungen des Art. IV Z. 49 mit der Maßgabe anzuwenden, daß der der Berechnung des Überweisungsbetrages zugrunde zu legende Betrag mit dem im Zeitpunkt der Leistung des Überweisungsbetrages für das Jahr des Ausscheidens geltenden Aufwertungsfaktor (§ 108c des Allgemeinen Sozialversicherungsgesetzes) aufzuwerten ist.
-(38) Über Anträge auf Zuerkennung einer Leistung, über die vor Kundmachung dieses Bundesgesetzes durch einen Versicherungsträger oder im Leistungsstreitverfahren bereits entschieden worden ist, hat der Versicherungsträger ein neues Feststellungsverfahren durchzuführen, wenn bei Feststellung des Bestandes des Leistungsanspruches auch Zeiten, für die nach § 314 bzw. nach § 314a des Allgemeinen Sozialversicherungsgesetzes ein Überweisungsbetrag geleistet worden ist, zu berücksichtigen sind und vom Anspruchswerber ein diesbezüglicher Antrag gestellt wird. Die Leistung gebührt ab 1. Jänner 1972, wenn der Antrag bis 30. Juni 1973 gestellt wird, sonst mit dem der Antragstellung folgenden Monatsersten.
-(39) Anträge auf Leistung von Überweisungsbeträgen bzw. auf Erstattung von Beiträgen nach § 308 bzw. nach § 529 des Allgemeinen Sozialversicherungsgesetzes können, wenn über sie bereits entschieden worden ist und im Verfahren nach § 308 bzw. nach § 529 des Allgemeinen Sozialversicherungsgesetzes nunmehr Zeiten zu berücksichtigen sind, für die nach § 314 bzw. nach § 314a des Allgemeinen Sozialversicherungsgesetzes ein Überweisungsbetrag geleistet worden ist, wiederholt werden, wobei sie als rechtzeitig gestellt gelten und die Rechtskraft früherer Entscheidungen nicht entgegensteht; im übrigen finden auf diese Fälle die vor dem 1. Jänner 1972 in Geltung gestandenen Vorschriften Anwendung.
-(40) Die Bestimmungen des Art. V Z. 32 sind auch anzuwenden, wenn das Verfahren am 1. Jänner 1973 noch anhängig ist, und zwar mit der Maßgabe, daß der Übergang der Zuständigkeit zur Entscheidung an den Landeshauptmann frühestens am 1. Juli 1973 beantragt werden kann.
-(41) Die Bestimmungen des Art. V Z. 50 und 51 sind nicht anzuwenden, wenn die Genehmigung vor dem 1. Jänner 1973 erfolgt ist.
-(42) Die Bestimmungen des § 472 Abs. 2 Z. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z. 62 sind für das Geschäftsjahr 1974 mit der Maßgabe anzuwenden, daß sich die dort bezeichneten Aufwendungen der Versicherungsanstalt der österreichischen Eisenbahnen in einem Rahmen zu bewegen haben, der 0,1 v. H. der Summe der Beitragsgrundlagen (§ 472a Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) zuzüglich der beitragspflichtigen Sonderzahlungen im Geschäftsjahr 1973 entspricht.
-(43) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des Art. V Z. 86 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1973 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1973 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(44) Leidet ein Versicherter am 1. Jänner 1973 an einer Krankheit, die erst auf Grund der Bestimmung des Art. V Z. 86 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1973 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1973 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 189/1955)**
+(1) Die erstmaligen Meldungen für Personen, die nach den Bestimmungen dieses Bundesgesetzes der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz am 1. Jänner 1979 unterliegen und nicht schon zur Pflichtversicherung angemeldet sind, sind bis 31. März 1979 beim zuständigen Versicherungsträger zu erstatten. Die Bestimmungen der §§ 33 bis 38, 41 bis 43 und 111 bis 113 des Allgemeinen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
+(2) Die Antragstellung für die Selbstversicherung gemäß § 18 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 ist auch in den Fällen zulässig, in denen die Antragsfrist gemäß § 18 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 am 1. Jänner 1979 noch nicht abgelaufen ist.
+(3) Leistungen, die ihrer Art nach als freiwillige soziale Zuwendungen im Sinne der Richtlinien gemäß § 31 Abs. 3 Z. 3 des Allgemeinen Sozialversicherungsgesetzes nach dem Stand vom 31. Dezember 1978 gelten, können auch nach dem 31. Dezember 1978 in dem vor dem 1. Mai 1978 vom zuständigen Verwaltungskörper des Versicherungsträgers beschlossenen Ausmaß, einschließlich des dem Versicherungsträger im Zusammenhang mit der Erbringung dieser Leistungen erwachsenen Sach- und Personalaufwandes, soweit er nicht von den einzelnen Bediensteten getragen wurde, weiter gewährt werden, auch wenn dadurch der Gesamtaufwand für freiwillige soziale Zuwendungen den Hundertsatz von 3,5 der laufenden Bezüge aller Sozialversicherungsbediensteten im abgelaufenen Geschäftsjahr übersteigt. In diesem Falle ist die Einführung neuer und die Erhöhung bisher gewährter freiwilliger sozialer Zuwendungen erst dann zulässig, wenn der Gesamtaufwand für freiwillige soziale Zuwendungen unter diesen Hundertsatz sinkt.
+(4) Ist eine Person, die am 1. Jänner 1979 auf Grund der Folgen eines Unfalles, der erst gemäß § 176 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z. 1 einem Arbeitsunfall gleichgestellt wird, völlig erwerbsunfähig, so sind ihr die Leistungen aus der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(5) Im Falle des durch einen Unfall verursachten Todes des Versicherten, der erst gemäß § 176 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z. 1 einem Arbeitsunfall gleichgestellt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(6) Die Bestimmungen des § 225 Abs. 1 Z. 1 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 1 sind nur anzuwenden, wenn der Stichtag nach dem 31. Dezember 1978 liegt.
+(7) Die Bestimmungen des § 252 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 4 sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1979 liegt bzw. der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(8) § 258 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt nicht, wenn
+- a) der Eheschließung eine nach dem 1. Juli 1978 erfolgte Scheidung gemäß § 55 des Ehegesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 303/1978 vorangegangen ist und
+- b) diese darauffolgende Ehe in der Zeit vom 1. Juli 1978 bis 31. Dezember 1981 geschlossen worden ist und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre betragen hat.
+(9) Die Bestimmung des § 264 Abs. 1 lit. a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 10 ist auf Antrag auch für rechtskräftig zuerkannte Hinterbliebenenpensionen anzuwenden, deren Stichtag im Kalenderjahr 1978 liegt. Wird der Antrag bis 31. Dezember 1980 gestellt, gebührt die neu berechnete Pension ab 1. Jänner 1979, in allen anderen Fällen ab dem der Antragstellung folgenden Monatsersten.
+(10) Leidet ein Versicherter am 1. Jänner 1979 an einer Krankheit, die erst auf Grund der Bestimmung des Art. V Z. 27 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(11) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des Art. V Z. 27 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(12) Bis zum Wirksamwerden der Richtlinien nach § 31 Abs. 3 Z. 21 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 18 lit. c haben die Versicherungsträger bei Beurteilung der besonderen sozialen Schutzbedürftigkeit im Sinne des § 136 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes nach Maßgabe der diesbezüglichen Empfehlung des Hauptverbandes der österreichischen Sozialversicherungsträger nach dem Stand vom 31. Dezember 1978 vorzugehen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161060","since":"1979-01-01"} -->
 
 **Artikel VII**
-**Eingliederung der Landwirtschaftskrankenkassen**
-**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
-(1) Die Landwirtschaftskrankenkassen werden mit Wirksamkeit ab 1. Jänner 1974 in die in Betracht kommenden Gebietskrankenkassen eingegliedert. Die gesamten Rechte und Verbindlichkeiten jeder am 31. Dezember 1973 bestehenden Landwirtschaftskrankenkasse gehen, unbeschadet der Bestimmungen des Abs. 7, ab 1. Jänner 1974 auf die für das betreffende Bundesland errichtete Gebietskrankenkasse (§ 23 Abs. 1 Z. 1 des Allgemeinen Sozialversicherungsgesetzes) über.
-(2) Die nach Abs. 1 in Betracht kommende Gebietskrankenkasse ist ab 1. Jänner 1974 zur Durchführung der Verwaltungs- und Leistungssachen, die nach den am 31. Dezember 1973 in Geltung gestandenen Vorschriften von der für das betreffende Bundesland errichteten Landwirtschaftskrankenkasse zu besorgen sind, zuständig.
-(3) Die am 31. Dezember 1973 in Geltung gestandenen Feststellungen bzw. Festsetzungen gemäß § 49 Abs. 4 bzw. § 54 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, die vom Hauptverband der österreichischen Sozialversicherungsträger für den Bereich einzelner Landwirtschaftskrankenkassen getroffen wurden, sind von den jeweils örtlich in Betracht kommenden Gebietskrankenkassen weiter anzuwenden.
-(4) Personen, die am 31. Dezember 1973 auf Grund der Satzung einer Landwirtschaftskrankenkasse Anspruch auf Leistungen haben, die nach der Satzung der Gebietskrankenkasse, die ab 1. Jänner 1974 für sie zuständig ist, nicht gebühren würden, behalten diesen Anspruch für die sich aus den bisherigen Vorschriften ergebende Anspruchsdauer.
-(5) Jeder Gebietskrankenkasse obliegt die Erstellung des Rechnungsabschlusses, des Geschäftsberichtes und der statistischen Nachweisungen für das Jahr 1973 für die Landwirtschaftskrankenkasse, die am 31. Dezember 1973 für das Gebiet des betreffenden Bundeslandes besteht.
-(6) Der einer Landwirtschaftskrankenkasse für das Geschäftsjahr 1973 gebührende Zuschuß aus dem Ausgleichsfonds ist unter Zugrundelegung des gemäß Abs. 5 erstellten Rechnungsabschlusses der in Betracht kommenden Gebietskrankenkasse zu überweisen.
-(7) Die sich am 31. Dezember 1973 im Dienststand befindlichen Bediensteten der Landwirtschaftskrankenkassen sind von der für die Eingliederung in Betracht kommenden Gebietskrankenkasse (Abs. 1) zu übernehmen. Hiebei muß jedem in Betracht kommenden Bediensteten die Beibehaltung seiner am 31. Dezember 1973 erreichten dienst-, besoldungs- und pensionsrechtlichen Stellung gewährleistet sein. Bei der Übernahme ist auf seine persönlichen Verhältnisse, insbesondere seinen Familienstand sowie auf seine bisherige Tätigkeit Bedacht zu nehmen. In jenen Fällen, in denen die Gebietskrankenkasse ihren Sitz nicht an jenem Ort hat, an dem die in Betracht kommende Landwirtschaftskrankenkasse am 31. Dezember 1973 ihren Sitz hat, ist bei der Verwendung des Bediensteten auch dessen Wohnort zu berücksichtigen.
-(8) Für die Zeit vom 1. Jänner bis 31. Dezember 1973 wird in jedem Bundesland ein gemeinsamer Überleitungsausschuß der für das betreffende Bundesland zuständigen Gebietskrankenkasse und Landwirtschaftskrankenkasse errichtet. Er hat seinen Sitz bei der für das betreffende Bundesland zuständigen Gebietskrankenkasse. Der Ausschuß besteht aus zehn Versicherungsvertretern und je einem von der Betriebsvertretung der in Betracht kommenden Gebietskrankenkasse und Landwirtschaftskrankenkasse entsendeten Mitglied. In den Ausschuß haben bis 31. Jänner 1973 zu entsenden:
-- a) der Vorstand der für das Bundesland zuständigen Gebietskrankenkasse sechs Versicherungsvertreter aus dem Kreise der Dienstnehmer und einen Versicherungsvertreter aus dem Kreise der Dienstgeber;
-- b) der Vorstand der für das Bundesland zuständigen Landwirtschaftskrankenkasse zwei Versicherungsvertreter aus dem Kreise der Dienstnehmer und einen Versicherungsvertreter aus dem Kreise der Dienstgeber;
-- c) das für die betreffende Gebietskrankenkasse bzw. Landwirtschaftskrankenkasse nach dem Betriebsrätegesetz in Betracht kommende Organ der Betriebsvertretung (der Zentralbetriebsrat oder getrennte Betriebsräte – durch gemeinsame Beratung und Beschlußfassung im Sinne des § 11 Abs. 4 des Betriebsrätegesetzes – oder der gemeinsame Betriebsrat oder die Vertrauensmänner) je einen Vertreter.
-Für jedes Mitglied des Ausschusses ist auf dieselbe Art und aus demselben Personenkreis ein Stellvertreter zu entsenden. Werden die Versicherungsvertreter (Stellvertreter) nicht rechtzeitig entsendet, so hat sie der Bundesminister für soziale Verwaltung zu bestellen. Im übrigen finden auf den Ausschuß, seine Tätigkeit und auf seine Mitglieder (Stellvertreter) die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Versicherungsvertreter, die Tätigkeit der Verwaltungskörper und über die Aufsicht des Bundes sinngemäß mit der Maßgabe Anwendung, daß
-- a) der Obmann der betreffenden Gebietskrankenkasse nach seiner vom zuständigen Landeshauptmann vorzunehmenden Angelobung zur konstituierenden Sitzung des Ausschusses, die bis zum 28. Feber 1973 stattzufinden hat, die Mitglieder und ihre Stellvertreter einzuladen, sie anzugeloben sowie die Wahl des Vorsitzenden (Stellvertreters) durchzuführen hat; mit der Wahl des Vorsitzenden gilt der gemeinsame Überleitungsausschuß als konstituiert;
-- b) die unmittelbare Handhabung der Aufsicht dem nach dem Sprengel der jeweiligen Gebietskrankenkasse zuständigen Landeshauptmann obliegt.
-(9) Die von der Betriebsvertretung der Gebietskrankenkasse bzw. der Landwirtschaftskrankenkasse entsendeten Mitglieder nehmen an den Sitzungen mit beratender Stimme teil; sie sind abstimmungsberechtigt, wenn es sich um dienst-, besoldungs- und pensionsrechtliche Angelegenheiten der Bediensteten der Landwirtschaftskrankenkasse handelt. Der Ausschuß hat sich zur zweckmäßigen Erfüllung seiner Aufgaben eine Geschäftsordnung zu geben.
-(10) Sämtliche gebarungs- oder vermögenswirksamen Beschlüsse der Verwaltungskörper der Landwirtschaftskrankenkasse, ausgenommen Beschlüsse in einzelnen Leistungssachen, bedürfen zu ihrer Wirksamkeit, unbeschadet der aufsichtsbehördlichen Genehmigung, der Zustimmung des Ausschusses.
-(11) Die nach Abs. 10 zustimmungsbedürftigen Beschlüsse sind dem Ausschuß unverzüglich vorzulegen. Der Ausschuß hat binnen vier Wochen ab Vorlage darüber zu entscheiden. Ein zustimmungsbedürftiger Beschluß kann erst dann vollzogen werden, wenn ihm der Ausschuß die Zustimmung erteilt hat. Verweigert der Ausschuß die Zustimmung, so hat er dies zu begründen. Ist strittig, ob ein Beschluß nach Abs. 10 zustimmungsbedürftig ist, hat hierüber der Bundesminister für soziale Verwaltung auf Antrag des Ausschusses oder eines beteiligten Versicherungsträgers zu entscheiden.
-(12) Die Landwirtschaftskrankenkasse hat dem Ausschuß auf sein Verlangen alle zur Ausübung des Zustimmungsrechtes erforderlichen Mitteilungen zu machen. Der Ausschuß kann die notwendigen Erhebungen durch eines oder mehrere seiner Mitglieder (Stellvertreter) auch unmittelbar bei der Landwirtschaftskrankenkasse durchführen.
-(13) Der Ausschuß kann zu allen Sitzungen der Verwaltungskörper der Landwirtschaftskrankenkasse Vertreter entsenden, denen beratende Stimme zukommt. Er ist von jeder Sitzung der Verwaltungskörper ebenso in Kenntnis zu setzen wie die Mitglieder dieser Verwaltungskörper; es sind ihm auch die diesen zur Verfügung gestellten Behelfe (Sitzungsprotokolle, Tagesordnungen, Ausweise, Berichte und andere Behelfe) zu übermitteln.
-(14) Der zur Ausübung der Tätigkeit des Ausschusses erforderliche Aufwand ist von der Gebietskrankenkasse zu tragen.
+**Nachträglicher Einkauf von Versicherungszeiten für Zeiten der Kindererziehung (-pflege)**
+**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 189/1955)**
+(1) Die Bestimmungen des Art. VII der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, in der Fassung des Art. VIa des Sozialversicherungs-Änderungsgesetzes 1977, BGBl. Nr. 648/1977, sind auf den nachträglichen Einkauf von Zeiten, die bei früherem Wirksamkeitsbeginn des § 18 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 zur Selbstversicherung in der Pensionsversicherung berechtigt hätten, mit folgender Maßgabe anzuwenden:
+- 1. Die Erfüllung der im Art. VII Abs. 1 lit. a und b der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz angegebenen Voraussetzungen ist nicht nachzuweisen.
+- 2. Der Einkauf von Zeiten der Pflege und Erziehung eines Kindes, die zur Selbstversicherung in der Pensionsversicherung berechtigt hätten, wird dadurch nicht ausgeschlossen, daß während dieser Zeiten eine Berechtigung zur Weiterversicherung in der Pensionsversicherung nach den jeweils in Geltung gestandenen Vorschriften bestanden hat.
+- 3. Die Antragstellerin muß im Zeitpunkt der Antragstellung nach Art. VII Abs. 1 der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, ihren Wohnsitz im Inland haben.
+- 4. Der Zeitraum, in dem die einzukaufenden Versicherungszeiten liegen müssen, beginnt mit dem Kalenderjahr, das auf die Vollendung des 15. Lebensjahres der Antragstellerin folgt, frühestens jedoch mit dem 1. Jänner 1939 und endet mit dem 31. Dezember 1978.
+- 5. Die Entrichtung von Beiträgen ist nur für die Gesamtzahl der vollen Kalendermonate der insgesamt in Betracht kommenden Zeiten, höchstens aber für die letzten 36 solcher Monate zulässig.
+- 6. Art. VII Abs. 12 der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz ist nicht anzuwenden.
+(2) Bei der Anwendung des § 18 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 gilt die Voraussetzung, daß die Arbeitskraft der Antragstellerin überwiegend durch die Pflege und Erziehung des Kindes beansprucht worden ist, jedenfalls als erfüllt, wenn während der in Betracht kommenden Zeit Versicherungspflicht in der gesetzlichen Krankenversicherung nicht bestanden hat.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161061","since":"1978-12-01"} -->
@@ -1749,6 +1699,45 @@ mit der Maßgabe sinngemäß, daß der Abgeltungsbetrag 70 S beträgt. Dieser Be
 (1) Mit Wirksamkeit ab 1. Jänner 1973 sind Versicherten- und Hinterbliebenenpensionen aus der Pensionsversicherung der Angestellten, die gemäß Art. II der 24. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 446/1969, neu zu bemessen waren, um 10 v. H. des im Dezember 1972 gebührenden Betrages zu erhöhen.
 (2) Die nach Abs. 1 erhöhten Pensionen unterliegen ab 1. Jänner 1973 der Anpassung gemäß § 108h des Allgemeinen Sozialversicherungsgesetzes.
 (3) Die Erhöhung nach Abs. 1 ist von Amts wegen vorzunehmen.
+
+## Art. 21
+<!-- {"label":"Art. 21","id":"NOR12161062","since":"1979-01-01"} -->
+
+**Artikel XXI**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 189/1955)**
+(1) Im Art. VI Abs. 16 der 32. Novelle zum ASVG, BGBl. Nr. 704/1976, ist der Ausdruck „nach diesem Bundesgesetz“ durch den Ausdruck „nach dem Allgemeinen Sozialversicherungsgesetz“ zu ersetzen.
+(2) Art. VI Abs. 20 der 32. Novelle zum ASVG, BGBl. Nr. 704/1976, hat zu lauten:
+„(20) Ergibt sich aus der Anwendung der Bestimmungen des Abschnittes V des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV ein aus der Summe von Pension und Ausgleichszulage bestehender niedrigerer Auszahlungsbetrag, als er nach den am 31. Dezember 1977 in Geltung gestandenen Rechtsvorschriften gebührte, so ist bei sonst unverändertem Sachverhalt ab dem Kalenderjahr 1978 die Ausgleichszulage in der Höhe des jeweiligen Unterschiedsbetrages zwischen dem Auszahlungsbetrag des Kalendermonates Dezember 1977 und der gebührenden Pension zu gewähren. Der Betrag an Ausgleichszulage mindert sich jedoch in dem Ausmaß, das sich aus einer Änderung des maßgebenden Sachverhaltes ergibt.“
+(3) Art. VII Abs. 12 letzter Satz der 32. Novelle zum ASVG, BGBl. Nr. 704/1976, hat zu lauten:
+„Hiebei bleiben von den im Wege des Einkaufes im Sinne der Abs. 1 bis 10 erworbenen Versicherungsmonaten außer Betracht:
+- 1. die nach dem Stichtag für eine Knappschaftspension erworbenen Versicherungsmonate für diese Leistung;
+- 2. die Versicherungsmonate, die auch im Wege des Einkaufes nach Art. VII des Sozialrechts-Änderungsgesetzes 1978, BGBl. Nr. 684 erworben werden könnten.“
+(4) Im Art. XII der 32. Novelle zum ASVG, BGBl. Nr. 704/1976, hat die lit. b des Abs. 2 wie folgt zu lauten:
+- „b) rückwirkend mit dem 1. Jänner 1974 Art. II Z. 4 und Art. V Z. 32 lit. b;“
+(5) Ein Versicherter, der am 31. Oktober 1975 im Sinne des § 15 des Allgemeinen Sozialversicherungsgesetzes zur knappschaftlichen Pensionsversicherung versicherungszugehörig war und in diesem Zeitpunkt entweder 180 Versicherungsmonate der knappschaftlichen Pensionsversicherung erworben oder durch 120 Monate wesentlich bergmännische oder ihnen gleichgestellte Arbeiten (§ 236 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) verrichtet hat, bleibt abweichend von der Regelung des § 245 des Allgemeinen Sozialversicherungsgesetzes ohne Rücksicht auf die Zahl der nachher in anderen Zweigen der Pensionsversicherung erworbenen Versicherungsmonate jedenfalls der knappschaftlichen Pensionsversicherung leistungszugehörig, wenn der Übertritt zu einem anderen Zweig der Pensionsversicherung aus dem Grunde der Schließung eines knappschaftlichen Betriebes (Zeche, Grube, Revier) oder eines einem solchen gleichgestellten Betriebes (§ 15 des Allgemeinen Sozialversicherungsgesetzes) erfolgt ist.
+(6) Die in der Zeit zwischen dem 12. März 1938 und dem 10. April 1945 im Geltungsbereich der reichsrechtlichen Sozialversicherung außerhalb des Gebietes der Republik Österreich zurückgelegten Zeiten der im § 227 Z. 1 des Allgemeinen Sozialversicherungsgesetzes angegebenen Art sind nach Maßgabe der entsprechend anzuwendenden Vorschriften des § 227 Z. 1 des Allgemeinen Sozialversicherungsgesetzes dann als Ersatzzeiten im Sinne des § 228 Abs. 1 Z. 3 des Allgemeinen Sozialversicherungsgesetzes anzusehen, wenn der Versicherte unmittelbar vor dem 13. März 1938 seinen ordentlichen Wohnsitz im Gebiete der Republik Österreich gehabt hat und zu den Personen gehört, die gemäß § 1, § 2 oder § 2a des Staatsbürgerschafts-Überleitungsgesetzes 1949, BGBl. Nr. 276, die österreichische Staatsbürgerschaft besitzen.
+(7) Bei der Anwendung des § 264 Abs. 1 lit. c des Allgemeinen Sozialversicherungsgesetzes sind Zeiten der freiwilligen Versicherung, die vor dem 1. Jänner 1969 oder nach dem 31. Dezember 1968 auf Grund der Bestimmungen des Art. II Abs. 6 der 23. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 17/1969, des Art. II Abs. 5 oder 6 der 18. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 447/1969, oder des Art. II Abs. 1 der 13. Novelle zum Landwirtschaftlichen Zuschußrentenversicherungsgesetz, BGBl. Nr. 18/1969, erworben worden sind, bei der Ermittlung der auf diese Beitragszeiten entfallenden Steigerungsbeträge den Beitragszeiten der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz, in der Gewerblichen Selbständigen-Pensionsversicherung oder in der Bauern-Pensionsversicherung gleichzuhalten.
+(8) Die Bestimmung des Abs. 7 ist auf Antrag ab 1. Jänner 1979 auch auf jene Versicherungsfälle anzuwenden, bei denen der Stichtag nach dem 31. Dezember 1972 liegt. In den Fällen, in denen der Antrag bis 31. Dezember 1979 gestellt wird, gebührt die Leistung bzw. die Erhöhung der Leistung ab 1. Jänner 1979, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(9) Bei der Anwendung der Bestimmungen des Art. VI Abs. 31 der 29. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 31/1973, sind für Zeiträume ab 1. Jänner 1977 Einheitswerte, die der Ermittlung des Nettoeinkommens des Pensionsberechtigten zugrunde gelegt wurden, um 10 v. H. zu erhöhen.
+(10) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsjahr 1979 nicht zu leisten.
+(11) Abweichend von den Bestimmungen des § 447a Abs. 5 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes ist die Rücklage im Laufe des Geschäftsjahres 1979 soweit zu vermindern, daß sie am Ende dieses Geschäftsjahres lediglich 1,5 v. H. der Summe der Beitragseinnahmen der Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues und der Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung im vorangegangenen Geschäftsjahr beträgt.
+(12) Die Allgemeine Unfallversicherungsanstalt hat im Jahre 1979 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 300 Mill. S zu überweisen. Dieser Betrag ist je zur Hälfte am 20. April und am 20. September 1979 fällig.
+(13) Die Träger der Krankenversicherung, ausgenommen die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen, haben abweichend von den Bestimmungen des § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1979
+- a) 2 v. H. der Erträge an Versicherungsbeiträgen an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) zu überweisen,
+- b) die Aufwendungen der Jugendlichen- und Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der gesonderten Rücklage zu bestreiten.
+Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+(14) Abweichend von den Bestimmungen des § 472a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes beträgt in der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen für das Geschäftsjahr 1979 der vom Dienstgeber zur Bestreitung von Ausgaben der erweiterten Heilbehandlung zu entrichtende Zuschlag zu den Beiträgen 0,35 v. H. der Beitragsgrundlage.
+(15) Die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen hat abweichend von den im Zusammenhalt mit § 472b Z. 5 des Allgemeinen Sozialversicherungsgesetzes anzuwendenden Bestimmungen des § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1979
+- a) 2 v. H. der Erträge an Versicherungsbeiträgen der im § 407a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes bezeichneten gesonderten Rücklage zuzuführen,
+- b) die Aufwendungen der Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der im § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes im Zusammenhalt mit § 472b Z. 5 des Allgemeinen Sozialversicherungsgesetzes bezeichneten gesonderten Rücklage zu bestreiten.
+(16) Bei den gemäß § 189 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes sowie den gemäß Art. II Abs. 14 lit. b der 25. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 619/1977, und bei den gemäß § 141 des Bauern-Pensionsversicherungsgesetzes von der Pflichtversicherung in der jeweiligen Pensionsversicherung befreiten Personen gelten die §§ 253b bzw. 276b des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- a) an die Stelle der im Abs. 1 lit. c vorgesehenen Beitragsmonate der Pflichtversicherung in der Pensionsversicherung Beitragsmonate der freiwilligen Weiterversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz treten, sofern während dieser Zeit eine Erwerbstätigkeit ausgeübt wurde, die an sich die Pflichtversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz bzw. nach dem Bauern-Pensionsversicherungsgesetz begründen würde und daß
+- b) neben der Voraussetzung des Abs. 1 lit. d die weitere Voraussetzung des § 72 Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des § 68 Abs. 2 des Bauern-Pensionsversicherungsgesetzes erfüllt sein muß.
+(17) Art. XI Abs. 2 der 32. Novelle zum ASVG, BGBl. Nr. 704/1976, wird aufgehoben.
+(18) Bei der Anwendung des Art. VIII Abs. 2 für das Geschäftsjahr 1978 hat die Restüberweisung gemäß Art. VIII Abs. 3 außer Betracht zu bleiben.
+(19) Die Pensionsversicherungsanstalt der Angestellten hat für die Geschäftsjahre 1978 bis 1980 die Bestimmungen des § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß an die Stelle eines Drittels ein Viertel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses tritt.
+(20) Bei den für die Jahre 1981 bis 1986 gemäß § 447g Abs. 7 des Allgemeinen Sozialversicherungsgesetzes zu erlassenden Verordnungen ist der Finanzausgleich gemäß Art. VIII außer Betracht zu lassen.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12094188","since":"1972-01-01","amended_by":"BGBl. Nr. 162/1972"} -->
