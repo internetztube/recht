@@ -13,7 +13,7 @@ language_status: "official"
 # Opferfürsorgegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12110613","since":"1995-01-01","amended_by":"BGBl. Nr. 433/1995"} -->
+<!-- {"label":"§ 1","id":"NOR40016481","since":"2002-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
 
 **Personenkreis.**
 § 1. (1) Als Opfer des Kampfes um ein freies, demokratisches Österreich im Sinne dieses Bundesgesetzes sind Personen anzusehen, die um ein unabhängiges, demokratisches und seiner geschichtlichen Aufgabe bewußtes Österreich, insbesondere gegen Ideen und Ziele des Nationalsozialismus, mit der Waffe in der Hand gekämpft oder sich rückhaltlos in Wort oder Tat eingesetzt haben und hiefür in der Zeit vom 6. März 1933 bis zum 9. Mai 1945
@@ -21,14 +21,14 @@ language_status: "official"
 - b) hingerichtet worden sind,
 - c) an den Folgen einer im Kampfe erlittenen Verwundung oder erworbenen Krankheit oder an den Folgen einer Haft oder erlittenen Mißhandlung verstorben sind,
 - d) an Gesundheitsschädigungen infolge einer der in lit. c angeführten Ursachen leiden oder gelitten haben, wenn durch die Gesundheitsschädigung die Erwerbsfähigkeit nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, auf die Dauer von wenigstens sechs Monaten um mindestens 50 vH gemindert ist oder gemindert war, oder
-- e) nachweisbar aus politischen Gründen mindestens ein Jahr, sofern die Haft mit besonders schweren körperlichen oder seelischen Leiden verbunden war, mindestens sechs Monate, in Haft waren.
+- e) nachweisbar aus politischen Gründen mindestens ein Jahr, sofern die Haft mit besonders schweren körperlichen oder seelischen Leiden verbunden war, mindestens sechs Monate, in Haft waren oder eine Freiheitsbeschränkung im Sinne des § 1 Abs. 2 lit. i von mindestens einem Jahr erlitten haben.
 (2) Als Opfer der politischen Verfolgung im Sinne dieses Bundesgesetzes sind Personen anzusehen, die in der Zeit vom 6. März 1933 bis zum 9. Mai 1945 aus politischen Gründen, aus Gründen der Abstammung, Religion, Nationalität oder auf Grund einer Behinderung durch Maßnahmen eines Gerichtes, einer Verwaltungs-(im besonderen einer Staatspolizei)Behörde oder durch Eingriffe der NSDAP einschließlich ihrer Gliederungen in erheblichem Ausmaß zu Schaden gekommen sind. Als solche Schädigungen in erheblichem Ausmaße sind anzusehen:
 - a) der Verlust des Lebens,
 - b) der Verlust der Freiheit durch mindestens drei Monate,
 - c) eine Gesundheitsschädigung, durch die die Erwerbsfähigkeit nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957 um mindestens 50 v. H. gemindert ist,
 - d) der Verlust oder die Minderung des Einkommens um mindestens die Hälfte gegenüber dem Zeitpunkte vor der gesetzten Maßnahme, wenn diese in ihrer Auswirkung mindestens dreieinhalb Jahre gedauert hat; als Opfer der politischen Verfolgung gilt auch die Witwe (der Witwer) oder die Lebensgefährtin (der Lebensgefährte) eines Opfers, bei dem die angeführte Schädigung eingetreten ist, wenn das Opfer im Zeitpunkte der gesetzten Maßnahme ihren (seinen) Lebensunterhalt bestritten hat,
 - e) der Abbruch oder eine mindestens dreieinhalbjährige Unterbrechung des Studiums oder einer Berufsausbildung,
-- f) eine erzwungene Emigration nach Vollendung des 6. Lebensjahres, sofern diese mindestens dreieinhalb Jahre gedauert hat,
+- f) eine erzwungene Emigration, sofern diese mindestens dreieinhalb Jahre gedauert hat,
 - g) ein Leben im Verborgenen, sofern dieses mindestens sechs Monate gedauert hat,
 - h) das Tragen des Judensternes durch mindestens sechs Monate,
 - i) eine Freiheitsbeschränkung von mindestens sechsmonatiger Dauer in Deutschland oder den von Deutschland besetzten Gebieten.
@@ -78,7 +78,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (3) Zugleich mit dem Antrag auf Ausstellung einer Amtsbescheinigung oder eines Opferausweises können auch andere Ansprüche nach diesem Bundesgesetz geltend gemacht werden, soweit die Entscheidung über diese Ansprüche dem Landeshauptmann zusteht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12105934","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
+<!-- {"label":"§ 4","id":"NOR40016482","since":"2002-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
 
 **Amtsbescheinigung und Opferausweis.**
 § 4. (1) Wird dem Antrag (§ 3) auf Anerkennung der Anspruchsberechtigung nach § 1 Abs. 1, Abs. 2 lit. c oder Abs. 3 lit. a oder b stattgegeben, so hat der Landeshauptmann eine „Amtsbescheinigung“ auszustellen; in der Amtsbescheinigung sind die Gesetzesstellen, auf die sich die Anspruchsberechtigung (§ 1) gründet, zu vermerken.
@@ -86,7 +86,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (3) Wird dem Antrag (§ 3) auf Anerkennung der Anspruchsberechtigung nach § 1 Abs. 2 oder Abs. 3 lit. c oder d stattgegeben, so hat der Landeshauptmann einen „Opferausweis“ auszustellen; in dem Opferausweis sind die Gesetzesstellen, auf die sich die Anspruchsberechtigung gründet, zu vermerken.
 (4) Dieser Opferausweis empfiehlt den Inhaber den öffentlichen Ämtern und Stellen einer weitgehenden bevorzugten Behandlung seiner Ansuchen.
 (5) Opfern der politischen Verfolgung, die den Voraussetzungen des § 1 Abs. 2 entsprechen, ist an Stelle eines Opferausweises eine Amtsbescheinigung nach § 1 Abs. 1 lit. d beziehungsweise e auszustellen, wenn im Zuge der Verfolgung eine Schädigung im Ausmaße der Bestimmungen des § 1 Abs. 1 lit. d beziehungsweise e erfolgte.
-(6) Opfern der politischen Verfolgung im Sinne des § 1 Abs. 2 lit. i, die eine Freiheitsbeschränkung in der Dauer von mindestens einem Jahr erlitten haben, ist an Stelle eines Opferausweises eine Amtsbescheinigung auszustellen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 12/2001)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12107187","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -95,10 +95,10 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 § 5. Inhabern einer Amtsbescheinigung oder eines Opferausweises werden besondere Begünstigungen auf dem Gebiete der Unfall- und Pensionsversicherung nach Maßgabe der einschlägigen Sozialversicherungsvorschriften gewährt.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12107188","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 5a","id":"NOR40016483","since":"2002-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
 
 § 5a. (1) Die Ansprüche von Berechtigten nach diesem Bundesgesetz auf Pflegegeld werden durch das Bundespflegegeldgesetz (BPGG), BGBl. Nr. 110/1993, geregelt.
-(2) Personen im Sinne der Z 1 bis 6 des § 3 Abs. 1 BPGG, die in der im § 500 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, angeführten Zeit und aus den dort angeführten Gründen auswanderten und hilflos im Sinne des § 105a ASVG in der bis 30. Juni 1993 geltenden Fassung sind, haben auf Antrag und unter den sonstigen Voraussetzungen des BPGG Anspruch auf eine monatliche Leistung in der jeweiligen Höhe eines Pflegegeldes der Stufe 2, wenn sich ihr gewöhnlicher Aufenthalt auf Grund dieser Auswanderung im Ausland befindet. Die Zuständigkeit zur Entscheidung über diese Ansprüche und das Verfahren richten sich nach dem BPGG.
+(2) Personen im Sinne der Z 1 bis 6 des § 3 Abs. 1 BPGG, die in der im § 500 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, angeführten Zeit und aus den dort angeführten Gründen auswanderten, haben auf Antrag und unter den sonstigen Voraussetzungen des BPGG Anspruch auf eine monatliche Leistung in der jeweiligen Höhe eines Pflegegeldes der Stufen 1 bis 7, wenn sich ihr gewöhnlicher Aufenthalt auf Grund dieser Auswanderung im Ausland befindet. Die Zuständigkeit zur Entscheidung über diese Ansprüche und das Verfahren richten sich nach dem BPGG.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40019734","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
@@ -167,7 +167,7 @@ gemäß BGBl. II Nr. 247/2025 ab 1.1.2026: 1 224 879,80 €)
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40200204","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40065056","since":"2002-03-01","amended_by":"BGBl. I Nr. 48/2005"} -->
 
 **Rentenfürsorge.**
 § 11. (1) Gegenstand der Rentenfürsorge sind die Opferrente, die Hinterbliebenenrente, die Unterhaltsrente und die Beihilfe.
@@ -458,7 +458,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 § 17d. Versorgungsberechtigten, die im Dezember 2001 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Dezember 2001 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 2001 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 500 S (36,34 €) und für die übrigen Versorgungsberechtigten 350 S (25,44 €). Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten bei der Bemessung einkommensabhängiger Leistungen nach diesem Bundesgesetz und den übrigen Versorgungsgesetzen nicht als Einkommen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12110618","since":"1995-01-01","amended_by":"BGBl. Nr. 433/1995"} -->
+<!-- {"label":"§ 18","id":"NOR40016485","since":"2002-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
 
 § 18. (1) Das Opferfürsorgegesetz vom 17. Juli 1945, St. G. Bl. Nr. 90, und seine Durchführungsverordnung vom 31. Oktober 1945, B. G. Bl. Nr. 34/46, treten mit dem Tage des Wirksamkeitsbeginnes dieses Bundesgesetzes insoweit außer Kraft, als sie Angelegenheiten regeln, die in die Zuständigkeit des Bundes fallen.
 (2) Auf Verwaltungsgebieten, die in die Zuständigkeit der Länder fallen, obliegt der Landesgesetzgebung die Erlassung von Bestimmungen über die Behandlung der Opfer des Kampfes um ein freies, demokratisches Österreich und die Opfer der politischen Verfolgung.
@@ -467,7 +467,10 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (5) Die bisher auf Grund des Gesetzes vom 17. Juli 1945, St. G. Bl. Nr. 90, erlassenen Bescheide und Amtsbescheinigungen und die auf Grund derselben erworbenen Rechtsansprüche behalten insoweit Wirksamkeit, als nicht das in Abs. (4) angeordnete Überprüfungsverfahren ihre Änderung notwendig macht.
 (6) Werden Anträge auf Zuerkennung einer Opferrente oder Unterhaltsrente gemäß § 11 Abs. 2 zweiter Satz und § 11 Abs. 5 vierter und fünfter Satz oder auf Rentenleistungen auf Grund einer infolge einer Behinderung gesetzten Verfolgung im Sinne des § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 433/1995 bis zum 30. September 1995 eingebracht, sind die Rentenleistungen ab dem Monat, in dem die Voraussetzungen vorliegen, frühestens jedoch ab 1. Jänner 1995, zu gewähren. Bereits vor Inkrafttreten dieses Bundesgesetzes zuerkannte Unterhaltsrenten von Personen im Sinne des § 11 Abs. 5 vierter Satz in der Fassung dieses Bundesgesetzes sind von Amts wegen zu erhöhen.
 (7) Sofern Witwen (Witwern), Lebensgefährtinnen (Lebensgefährten) und Waisen bis zum Inkrafttreten des Bundesgesetzes BGBl. Nr. 433/1995 eine Beihilfe im Sinne des § 11 Abs. 7 im Wege des Härteausgleiches zuerkannt wurde, besteht kein Rechtsanspruch auf eine neuerliche Entscheidung gemäß § 11 Abs. 7 in der geltenden Fassung.
-(8) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Arbeit und Soziales und die beteiligten Bundesminister betraut.
+(8) Opferausweise, die im Wege der Nachsicht zuerkannt wurden, weil das Opfer im Zeitpunkt der erzwungenen Emigration das 6. Lebensjahr noch nicht vollendet hatte, gelten ab In-Kraft-Treten dieses Bundesgesetzes als im Wege des Rechtsanspruches gemäß § 1 Abs. 2 lit. f zuerkannt.
+(9) Amtsbescheinigungen gemäß § 4 Abs. 6 gelten ab In-Kraft-Treten dieses Bundesgesetzes als Amtsbescheinigungen gemäß § 1 Abs. 1 lit. e oder § 4 Abs. 5.
+(10) Werden Anträge auf Zuerkennung von Leistungen gemäß § 5a Abs. 2 und § 11 Abs. 14 innerhalb eines Jahres nach In-Kraft-Treten dieses Bundesgesetzes eingebracht, ist die Leistung vom Zeitpunkt des Zutreffens der Voraussetzungen, frühestens jedoch vom Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes zuzuerkennen. Für den Zeitraum vor In-Kraft-Treten dieses Bundesgesetzes gemäß § 5a Abs. 2 zuerkannte Leistungen bleiben gewahrt.
+(11) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Arbeit und Soziales und die beteiligten Bundesminister betraut.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40019755","since":"2001-07-11","amended_by":"BGBl. I Nr. 70/2001"} -->
@@ -493,7 +496,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (2) Die Bestimmungen des Abs. 1 treten rückwirkend mit dem 2. September 1947 in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160968","since":"1988-05-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160964","since":"1982-01-01"} -->
 
 **Abschnitt V**
 **Artikel II**
