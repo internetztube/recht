@@ -524,6 +524,14 @@ Anwendungsbereich
 § 37. (1) Die Bestimmungen dieses Abschnittes gelten für Vertragslehrer des Bundes. Vertragslehrer im Sinne dieses Abschnittes sind Vertragsbedienstete, die im Lehramt oder an Bundeserziehungsanstalten, Bundeskonvikten, Blindeninstituten, Taubstummeninstituten oder an gleichartigen Anstalten als Erzieher verwendet werden.
 (2) Auf Vertragslehrer finden, soweit in diesem Abschnitt nicht anderes bestimmt ist, die Bestimmungen des Abschnittes I - ausgenommen § 1 Abs. 3 lit. e - Anwendung.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12099893","since":"1981-09-01","amended_by":"BGBl. Nr. 350/1982"} -->
+
+Dienstvertrag
+§ 38. (1) Der Vertragslehrer gilt als vollbeschäftigt (§ 4 Abs. 2 lit. e), wenn seine Wochenstundenanzahl das Ausmaß der Lehrverpflichtung erreicht, die für seine Fachgruppe oder für die seiner Entlohnungsgruppe entsprechende Verwendungsgruppe der im öffentlich-rechtlichen Dienstverhältnis stehenden Lehrer jeweils festgesetzt ist. Bei Vertragslehrern, die als Erzieher verwendet werden, ist das Ausmaß der ihrer Tätigkeit entsprechenden Wochenstundenanzahl eines Lehrers im Dienstvertrag festzulegen. Für diese Festlegung ist § 10 Abs. 1 des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 244/ 1965, anzuwenden.
+(2) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Unterrichtsperioden (Schuljahr, Semester, Trimester und dergleichen) abgestellt ist.
+(3) Wird der Vertragslehrer nur zur Vertretung oder für eine vorübergehende Verwendung aufgenommen, so findet die Bestimmung des § 4 Abs. 4 auf das Dienstverhältnis keine Anwendung.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12096524","since":"1973-07-07","amended_by":"BGBl. Nr. 319/1973"} -->
 
@@ -693,6 +701,21 @@ Artikel IV
 **Artikel VI**
 **(Anm.: aus BGBl. Nr. 307/1981, zu den §§ 13 und 40 Abs. 2, BGBl. Nr. 86/1948)**
 Die §§ 186 bis 188, 193 Abs. 2 und 198 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sind auf die entsprechenden Vertragsbediensteten des Entlohnungsschemas II und auf die entsprechenden Vertragslehrer sinngemäß anzuwenden.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12161340","since":"1981-09-01"} -->
+
+**Artikel X**
+**(Anm.: aus BGBl. Nr. 350/1982, zu den §§ 4, 32 und 40, BGBl. Nr. 86/1948)**
+(1) Solange geeignete Lehrer, die die gemäß § 40 des Vertragsbedienstetengesetzes 1948 für ihre Verwendung vorgeschriebenen Einreihungserfordernisse aufweisen, trotz Ausschreibung der Planstelle nicht gefunden werden, können auch Vertragslehrer aufgenommen werden, die den Nachweis der vorgeschriebenen Einreihungsvoraussetzungen nicht erbringen. Den im ersten Satz angeführten Vertragslehrern sind jene Vertragslehrer gleichzuhalten, die nach dem 31. August 1981 unter Anwendung der gemäß Art. III Z 1 aufgehobenen Bestimmung des § 38 Abs. 3 des Vertragsbedienstetengesetzes 1948 aufgenommen wurden.
+(2) Die gemäß Abs. 1 aufgenommenen Vertragslehrer sind in folgende Entlohnungsgruppen einzureihen:
+- 1. wenn die Verwendung nach § 40 des Vertragsbedienstetengesetzes 1948 für die Entlohnungsgruppe l 1 und nicht auch für eine niedrigere Entlohnungsgruppe als Einreihungsvoraussetzung vorgeschrieben ist und der Vertragslehrer außerdem
+  - a) eine abgeschlossene Hochschulbildung im Sinne des § 35 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, aufweist, in die Entlohnungsgruppe l 1,
+  - b) die Lehramtsprüfung für höhere Schulen aus mindestens einem Unterrichtsgegenstand abgelegt hat, in der wirtschaftspädagogischen Studienrichtung der sozial- und wirtschaftswissenschaftlichen Studien eine approbierte Diplomarbeit aufweist oder die Einreihungsvoraussetzungen für die Entlohnungsgruppe l 2a 2 an einer anderen Schulart als jener, an der er verwendet werden soll, erfüllt, in die Entlohnungsgruppe l 2a 2,
+  - c) die Einreihungsvoraussetzungen für die Entlohnungsgruppe l 2a 1 an einer anderen Schulart als jener, an der er verwendet werden soll, erfüllt, in die Entlohnungsgruppe l 2a 1;
+- 2. wenn die Verwendung nach § 40 des Vertragsbedienstetengesetzes 1948 für die Entlohnungsgruppe l 2a 1 oder eine höhere Entlohnungsgruppe nicht jedoch für eine niedrigere Entlohnungsgruppe als Einreihungsvoraussetzung vorgeschrieben ist und der Vertragslehrer außerdem die Reifeprüfung einer höheren Schule erfolgreich abgelegt hat, in die Entlohnungsgruppe l 2b 1;
+- 3. in den übrigen Fällen in die Entlohnungsgruppe l 3.
+(3) Auf das Dienstverhältnis der gemäß Abs. 1 und 2 aufgenommenen Vertragslehrer findet § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 keine Anwendung. Die Vertragslehrer des Entlohnungsschemas I L, auf die Abs. 2 anzuwenden ist und die im Zeitpunkt des Inkrafttretens dieses Art. das 40. Lebensjahr vollendet und eine Dienstzeit von mindestens zehn Jahren zurückgelegt haben, sind in ein Dienstverhältnis auf unbestimmte Zeit überzuleiten; auf diese Dienstverhältnisse ist § 32 Abs. 2 lit. g des Vertragsbedienstetengesetzes 1948 nicht anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12098121","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
