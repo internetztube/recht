@@ -29,14 +29,14 @@ language_status: "official"
 (2) Als Versicherungsvertrag gilt nicht ein Vertrag, durch den der Versicherer sich verpflichtet, für den Versicherungsnehmer Bürgschaft oder sonstige Sicherheit zu leisten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12042370","since":"1953-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR12050945","since":"1990-07-01","amended_by":"BGBl. Nr. 281/1990"} -->
 
 § 3. Versicherungsentgelt.
-(1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Zum Versicherungsentgelt gehört nicht die Feuerschutzsteuer, die der Versicherer dem Versicherungsnehmer gesondert in Rechnung stellt, ferner nicht dasjenige, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
+(1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Als Versicherungsentgelt gelten weiters Pensionskassenbeiträge an Pensionskassen im Sinne des Pensionskassengesetzes, ausgenommen die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes. Zum Versicherungsentgelt gehört nicht die Feuerschutzsteuer, die der Versicherer dem Versicherungsnehmer gesondert in Rechnung stellt, ferner nicht dasjenige, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12049458","since":"1988-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR12050946","since":"1990-07-01","amended_by":"BGBl. Nr. 281/1990"} -->
 
 **§ 4. Ausnahmen von der Besteuerung.**
 (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -45,12 +45,11 @@ language_status: "official"
   - b) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei Versorgungseinrichtungen der Kammern selbständig Erwerbstätiger sowie bei der Pharmazeutischen Gehaltskasse für Österreich eingegangen werden,
   - c) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei von Gebietskörperschaften für ihre Bediensteten geschaffenen Versorgungseinrichtungen eingegangen werden, soweit auf Grund öffentlich-rechtlicher Vorschriften eine Verpflichtung zum Eingehen einer solchen Versicherung besteht;
 - 3. für eine Versicherung, die bei Vereinigungen öffentlich-rechtlicher Körperschaften eingegangen wird, um Aufwendungen dieser Körperschaften für Ruhe- und Versorgungsgenüsse auszugleichen;
-- 4. für eine Versicherung, die bei einer von der Versicherungsaufsichtsbehörde als Versicherungsverein auf Gegenseitigkeit zugelassenen Pensions-, Witwen- oder Waisenkasse auf Grund eines Arbeitsverhältnisses eingegangen wird;
-- 5. für eine Versicherung von Vieh aus kleinen Viehhaltungen, wenn die Versicherungssumme 50.000 S nicht übersteigt;
-- 6. für eine Versicherung von Vieh bei einem kleinen Viehversicherungsverein;
-- 7. für Feuerversicherungen durch bäuerliche Brandschadenunterstützungsvereine, die vorwiegend die Gewährung von Sachleistungen zum Gegenstand haben;
-- 8. für eine Rückversicherung;
-- 9. für Versicherungen, die die Kammern der gewerblichen Wirtschaft und sonstige Kammern der selbständig Erwerbstätigen für die gesetzlich oder kollektivvertraglich geregelten Abfertigungsansprüche der Dienstnehmer ihrer Mitglieder eingehen, soweit die Kammern hinsichtlich dieser Abfertigungsansprüche gegenüber ihren Mitgliedern selbst Versicherer sind.
+- 4. für eine Versicherung von Vieh aus kleinen Viehhaltungen, wenn die Versicherungssumme 50.000 S nicht übersteigt;
+- 5. für eine Versicherung von Vieh bei einem kleinen Viehversicherungsverein;
+- 6. für Feuerversicherungen durch bäuerliche Brandschadenunterstützungsvereine, die vorwiegend die Gewährung von Sachleistungen zum Gegenstand haben;
+- 7. für eine Rückversicherung;
+- 8. für Versicherungen, die die Kammern der gewerblichen Wirtschaft und sonstige Kammern der selbständig Erwerbstätigen für die gesetzlich oder kollektivvertraglich geregelten Abfertigungsansprüche der Dienstnehmer ihrer Mitglieder eingehen, soweit die Kammern hinsichtlich dieser Abfertigungsansprüche gegenüber ihren Mitgliedern selbst Versicherer sind.
 (2) Von der Besteuerung ausgenommen ist ferner die Zahlung des Versicherungsentgeltes unmittelbar an einen ausländischen Versicherer durch eine in Österreich beglaubigte diplomatische oder konsularische Vertretung oder durch die Mitglieder oder das sonstige Personal dieser Vertretung, sofern diese Personen Angehörige des Entsendestaates sind und entweder der inländischen Gerichtsbarkeit nicht unterliegen oder als Berufsbeamte außerhalb ihres Amtes in Österreich keine Erwerbstätigkeit ausüben. Die Steuer wird jedoch erhoben, wenn das Versicherungsentgelt an einen inländischen Bevollmächtigten des ausländischen Versicherers gezahlt wird.
 
 ## § 5
@@ -66,14 +65,16 @@ language_status: "official"
 (5) Die Art der Umrechnung ausländischer Werte bestimmt das Bundesministerium für Finanzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12049459","since":"1988-07-30","amended_by":"BGBl. Nr. 408/1988"} -->
+<!-- {"label":"§ 6","id":"NOR12050947","since":"1990-07-01","amended_by":"BGBl. Nr. 281/1990"} -->
 
 § 6. Steuersatz.
 (1) Die Steuer beträgt:
 - 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen 3 v.
 H. des Versicherungsentgeltes,
-- 2. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
-- 3. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 10 v. H. des Versicherungsentgeltes.
+- 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes 2,5 vH der Beiträge,
+- 3. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
+- 4. bei den anderen Versicherungen mit Ausnahme der im Abs. 2
+bezeichneten Versicherungen 10 v. H. des Versicherungsentgeltes.
 (2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 20 Groschen für je 1000 S der Versicherungssumme oder einen Teil davon.
 (3) Die unmittelbare oder mittelbare Zahlung des Versicherungsentgeltes an einen ausländischen Versicherer unterliegt mit Ausnahme der im § 4 Abs. 2 bezeichneten Fälle der Besteuerung nach den fünffachen Steuersätzen der Abs. 1 und 2, es sei denn, daß der ausländische Versicherer zum Geschäftsbetrieb im Inland zugelassen ist und die Zahlung an die inländische Niederlassung erfolgt. Die im § 4 Abs. 1 unter Z 1 und Z 5 angeführten Ausnahmen von der Besteuerung gelten in diesem Falle nicht.
 (4) Für Versicherungszweige, die von befugten inländischen Versicherern nicht betrieben und durch Kundmachung des Bundesministeriums für Finanzen bekanntgemacht werden, können die im Abs. 3 vorgesehenen Steuersätze bis auf das in den Abs. 1 und 2 angegebene Ausmaß herabgesetzt werden. Außer diesen Fällen kann das Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau nur aus allgemeinen handels- oder wirtschaftspolitischen Gründen Ausnahmen von den Bestimmungen des Abs. 3 zulassen.
@@ -125,8 +126,8 @@ Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb i
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160401","since":"1984-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160621","since":"1990-07-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 587/1983, zu § 6, BGBl. Nr. 133/1953)**
-Art. I tritt mit 1. Jänner 1984 in Kraft. Art. I ist auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 31. Dezember 1983 fällig werden.
+**(Anm.: aus BGBl. Nr. 281/19902, zu BGBl. Nr. 133/1953)**
+Für die Zahlung des Versicherungsentgeltes für eine im § 4 Abs. 1 Z 4 Versicherungssteuergesetz 1953 in der Fassung des BGBl. Nr. 408/1988 angeführte Versicherung ist bis zum Erlöschen der Konzession des Versicherungsvereines (§ 49 des Pensionskassengesetzes) Artikel I Z 1 und Z 3 anzuwenden.
