@@ -286,45 +286,39 @@ Pflichten des Empfängers
 (7) Bei der Berechnung der Steuer gemäß § 20 ist dem ermittelten Betrag der nach Abs. 5 geschuldete Betrag hinzuzurechnen.
 
 ## Art. 27
-<!-- {"label":"Art. 27","id":"NOR12054648","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
+<!-- {"label":"Art. 27","id":"NOR12056928","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 Besondere Aufsichtsmaßnahmen zur Sicherung des Steueranspruches
-Meldepflicht bei Land- und Luftfahrzeuge
-Art. 27. (1) Zur Sicherung des Steueranspruchs in Fällen des innergemeinschaftlichen Erwerbs neuer motorbetriebener Landfahrzeuge, neuer Luftfahrzeuge und neuer Wasserfahrzeuge (Art. 1 Abs. 7) gilt folgendes:
-- 1. Die für die Zulassung oder die Registrierung von Fahrzeugen zuständigen Behörden sind verpflichtet, den für die Besteuerung des innergemeinschaftlichen Erwerbs neuer Fahrzeuge zuständigen Abgabenbehörden ohne Ersuchen die erstmalige Zulassung oder die erstmalige Registrierung neuer Fahrzeuge mitzuteilen und hierbei die in den Z 2 bis 4 bezeichneten Daten sowie das zugeteilte amtliche Kennzeichen zu übermitteln. Diese Verpflichtung besteht nicht, wenn sich aus den zur Zulassung oder Registrierung vorgelegten Unterlagen ergibt, daß das Fahrzeug von einem inländischen Lieferer im Inland erworben wurde. Der Bundesminister für Finanzen wird ermächtigt, ein Verfahren für einen Datenträgeraustausch und einer automationsunterstützten Datenübermittlung durch Verordnung festzulegen. In der Verordnung kann eine bestimmte geeignete öffentlich-rechtliche oder privatrechtliche Übermittlungsstelle vorgesehen werden.
-- 2. In den Fällen des innergemeinschaftlichen Erwerbs neuer motorbetriebener Landfahrzeuge (Art. 1 Abs. 8 Z 1 und Abs. 9 Z 1) hat der Antragsteller bei der erstmaligen Zuteilung eines amtlichen Kennzeichens im Inland folgende Angaben zu machen:
-  - a) den Namen und die Anschrift des Antragstellers sowie das für ihn zuständige Finanzamt (§ 61 der Bundesabgabenordnung),
-  - b) den Namen und die Anschrift des Lieferers,
-  - c) den Tag der Lieferung,
-  - d) das Entgelt (Kaufpreis),
-  - e) den Tag der ersten Inbetriebnahme,
-  - f) den Kilometerstand am Tag der Lieferung,
-  - g) die Fahrzeugart, den Fahrzeughersteller und den Fahrzeugtyp,
-  - h) den Verwendungszweck.
-Der Antragsteller ist zu den Angaben gemäß lit. a und b auch dann verpflichtet, wenn er nicht zu den in Art. 1 Abs. 2 Z 2 genannten Personen gehört oder wenn Zweifel daran bestehen, ob die Eigenschaften als neues Fahrzeug im Sinne des Art. 1 Abs. 9 Z 1 vorliegen. Die Zulassungsbehörde darf den Zulassungsschein erst aushändigen, wenn der Antragsteller die vorstehenden Angaben gemacht hat.
-- 3. In den Fällen des innergemeinschaftlichen Erwerbs neuer Luftfahrzeuge (Art. 1 Abs. 8 Z 3 und Abs. 9 Z 3) hat der Antragsteller bei der erstmaligen Registrierung im Luftfahrzeugregister folgende Angaben zu machen:
-  - a) den Namen und die Anschrift des Antragstellers sowie das für ihn zuständige Finanzamt (§ 61 der Bundesabgabenordnung),
-  - b) den Namen und die Anschrift des Lieferers,
-  - c) den Tag der Lieferung,
-  - d) das Entgelt (Kaufpreis),
-  - e) den Tag der ersten Inbetriebnahme,
-  - f) die Starthöchstmasse,
-  - g) die Zahl der bisherigen Betriebsstunden
-am Tag der Lieferung,
-  - h) den Flugzeughersteller und den Flugzeugtyp,
-  - i) den Verwendungszweck.
-Der Antragsteller ist zu den Angaben gemäß lit. a und b auch dann verpflichtet, wenn er nicht zu den in Art. 1 Abs. 2 Z 2 genannten Personen gehört oder wenn Zweifel daran bestehen, ob die Eigenschaften als neues Fahrzeug im Sinne des Art. 1 Abs. 9 Z 3 vorliegen. Die Austro Control österreichische Gesellschaft für Zivilluftfahrt mbH darf die Eintragung in das Luftfahrzeugregister erst vornehmen, wenn der Antragsteller die vorstehenden Angaben gemacht hat.
-- 4. In den Fällen des innergemeinschaftlichen Erwerbs neuer Wasserfahrzeuge (Art. 1 Abs. 8 Z 2 und Abs. 9 Z 2) hat der Antragsteller bei der erstmaligen Zulassung zur Binnenschiffahrt folgende Angaben zu machen:
-  - a) den Namen und die Anschrift des Antragstellers sowie das für ihn zuständige Finanzamt (§ 61 der Bundesabgabenordnung),
-  - b) den Namen und die Anschrift des Lieferers,
-  - c) den Tag der Lieferung,
-  - d) das Entgelt (Kaufpreis),
-  - e) den Tag der ersten Inbetriebnahme,
-  - f) die Fahrzeuglänge,
-  - g) die Zahl der bisherigen Betriebsstunden am Tag der Lieferung,
-  - h) den Wasserfahrzeughersteller und den Wasserfahrzeugtyp,
-  - i) den Verwendungszweck.
-Der Antragsteller ist zu den Angaben gemäß lit. a und b auch dann verpflichtet, wenn er nicht zu den in Art. 1 Abs. 2 Z 2 genannten Personen gehört oder wenn Zweifel daran bestehen, ob die Eigenschaften als neues Fahrzeug im Sinne des Art. 1 Abs. 9 Z 2 vorliegen. Die Landeshauptleute oder das Bundesministerium für öffentliche Wirtschaft und Verkehr dürfen die Zulassung zur Binnenschiffahrt erst vornehmen, wenn der Antragsteller die vorstehenden Angaben gemacht hat.
+Bescheinigung zum Zwecke der Vorlage bei der Zulassungsbehörde
+Art. 27. (1) Zur Sicherung des Steueranspruchs in Fällen des innergemeinschaftlichen Erwerbs neuer motorbetriebener Landfahrzeuge, neuer Luftfahrzeuge und neuer Wasserfahrzeuge (Art. 1 Abs. 8) gilt folgendes:
+- 1. Im Falle der Anschaffung von Fahrzeugen im Sinne des Art. 1 Abs. 8 aus dem übrigen Gemeinschaftsgebiet hat das Finanzamt zu bescheinigen, daß gegen die Zulassung des Fahrzeuges aus steuerlichen Gründen keine Bedenken bestehen. Diese Bescheinigung ist nur zu erteilen, wenn die in Z 2, 3 beziehungsweise 4 vorgeschriebenen Angaben gemacht werden. Bei Erwerben im Sinne des Art. 1 Abs. 7 ist die Bescheinigung überdies nur dann zu erteilen, wenn der Nachweis über die Entrichtung der gemäß Art. 19 Abs. 2 Z 2 geschuldeten Steuer erbracht wird.
+- 2. Für Zwecke der Bescheinigung betreffend motorbetriebene Landfahrzeuge im Sinne des Art. 1 Abs. 8 Z 1 sind folgende Angaben zu machen:
+  - a) der Name und die Anschrift des Lieferers,
+  - b) der Tag der Lieferung,
+  - c) das Entgelt (Kaufpreis),
+  - d) der Tag der ersten Inbetriebnahme,
+  - e) der Kilometerstand am Tag der Lieferung,
+  - f) die Fahrzeugart, der Fahrzeughersteller und der Fahrzeugtyp,
+  - g) der Verwendungszweck.
+- 3. Für Zwecke der Bescheinigung betreffend Wasserfahrzeuge im Sinne des Art. 1 Abs. 8 Z 2 sind folgende Angaben zu machen:
+  - a) der Name und die Anschrift des Lieferers,
+  - b) der Tag der Lieferung,
+  - c) das Entgelt (Kaufpreis),
+  - d) der Tag der ersten Inbetriebnahme,
+  - e) die Fahrzeuglänge,
+  - f) die Zahl der bisherigen Betriebsstunden am Tag der Lieferung,
+  - g) der Wasserfahrzeughersteller und der Wasserfahrzeugtyp,
+  - h) der Verwendungszweck.
+- 4. Für Zwecke der Bescheinigung betreffend Luftfahrzeuge im Sinne des Art. 1 Abs. 8 Z 3 sind folgende Angaben zu machen:
+  - a) der Name und die Anschrift des Lieferers,
+  - b) der Tag der Lieferung,
+  - c) das Entgelt (Kaufpreis),
+  - d) der Tag der ersten Inbetriebnahme,
+  - e) die Starthöchstmasse,
+  - f) die Zahl der bisherigen Betriebsstunden am Tag der Lieferung,
+  - g) der Flugzeughersteller und der Flugzeugtyp,
+  - h) der Verwendungszweck.
+Die Angaben nach den Ziffern 2 bis 4 sind auch dann zu machen, wenn Zweifel daran bestehen, ob die Eigenschaften als neues Fahrzeug im Sinne des Art. 1 Abs. 8 vorliegen.
 Meldepflicht bei der Lieferung neuer Fahrzeuge
 (2) Zur Sicherung des Steueraufkommens durch einen regelmäßigen Austausch von Auskünften mit anderen Mitgliedstaaten auf der Grundlage der Gegenseitigkeit kann der Bundesminister für Finanzen durch Verordnung bestimmen, daß Unternehmer (§ 2) und Fahrzeuglieferer (Art. 2) der Abgabenbehörde ihre innergemeinschaftlichen Lieferungen neuer Fahrzeuge an Abnehmer ohne Umsatzsteuer-Identifikationsnummer melden müssen. Dabei können insbesondere geregelt werden:
 - 1. die Art und Weise der Meldung;
