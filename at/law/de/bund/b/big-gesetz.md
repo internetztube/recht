@@ -29,12 +29,18 @@ Diese Gesellschaft trägt die Firmenbezeichnung „Bundesimmobiliengesellschaft 
 (4) Der Bundesminister für wirtschaftliche Angelegenheiten hat einen beeideten Wirtschaftsprüfer als Gründungsprüfer zu bestellen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12087683","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR12088730","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
-§ 3. (1) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509ff. ABGB) an den in der Anlage A angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509 ff. ABGB) an den in der Anlage A, Rubrik Ausland, angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen.
+§ 3. (1) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509ff. ABGB) an den in der Anlage A angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509 ff. ABGB) an den in der Anlage A, Rubrik Ausland, angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Die Einräumung des Rechtes der Fruchtnießung an den Liegenschaften, die in der durch das Infrastrukturfinanzierungsgesetz 1997 erfolgten Erweiterung der Anlage A, Rubrik Inland, angeführt sind, hat bis spätestens 31. Dezember 1997 mit Wirksamkeit 1. Jänner 1997 zu erfolgen. Das fixe Entgelt für die Einräumung des Rechtes der Fruchtnießung beträgt 5 085 237 969 S, ist mit Wirksamkeit der Einräumung des Rechtes der Fruchtnießung fällig und mit der in der Bilanz der Gesellschaft zum 1. Jänner 1997 ausgewiesenen Forderung aus „Hochbau'' gegen den Bund in der Höhe von 5 085 237 969 S aufzurechnen.
 (2) Die Gesellschaft ist berechtigt, dem Bund für Liegenschaften, an denen sie das Recht der Fruchtnießung erworben hat, Angebote auf Erwerb des Eigentums, des Baurechtes oder ähnlicher dinglicher und sonstiger Rechte zu stellen. Das angebotene Entgelt ist auf Grund eines Gutachtens des Bundesministeriums für Finanzen zu bemessen. Der Bundesminister für Finanzen ist ermächtigt, solche Angebote anzunehmen und die entsprechenden Verfügungen zu treffen. Die Ablehnung eines Angebotes ist gegenüber der Gesellschaft zu begründen.
 (3) Die Gesellschaft kann Anbote auf Übertragung weiterer Liegenschaften des Bundes stellen. Solche Anbote sind der Bundesregierung zur Kenntnis zu bringen. Die Ablehnung ist gegenüber der Gesellschaft zu begründen.
 (4) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten die in der Anlage B angeführten Bundesmietwohngebäude und Wohnungen einer im Alleineigentum der Gesellschaft stehenden Gesellschaft zum Preis von 600 Millionen Schilling zu verkaufen. Der Kaufpreis ist nach Maßgabe der erzielten Weiterveräußerungserlöse in variablen Teilbeträgen fällig zu stellen. Mehrerlöse sind zur Verzinsung des gestundeten Kaufpreises zu verwenden. Die Weiterveräußerung hat mindestens zum Verkehrswert zu erfolgen.
+
+## Art. 1 § 3a
+<!-- {"label":"Art. 1 § 3a","id":"NOR12088732","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+
+§ 3a. (1) Die Gesellschaft tritt kraft Gesetzes in die bisher von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft gemäß Art. VI des ASFINAG-Gesetzes, BGBl. Nr. 591/1982, zuletzt geändert durch BGBl. Nr. 383/1996, eingegangenen offenen Verpflichtungen aus Kreditoperationen zur Finanzierung von Hochbauten des Bundes sowie in die in der Anlage zum Jahresabschluß der ASFINAG zum 31. Dezember 1996 im Verrechnungskreis „Hochbau“ ausgewiesenen Forderungen an den Bund ein. Zudem gehen die ab 1. Jänner 1997 neu begründeten Verbindlichkeiten unter Berücksichtigung der ab 1. Jänner 1997 geleisteten Bundeszuschüsse, jeweils soweit sie dem Verrechnungskreis „Hochbau“ zuzuzählen sind, auf die BIG von Gesetzes wegen über.
+(2) Soweit der Bund für Verpflichtungen nach Art. VI des ASFINAG-Gesetzes, BGBl. Nr. 591/1982 in der Fassung BGBl. Nr. 383/1996, bereits Haftungen übernommen hat, bleiben diese Haftungen des Bundes, soweit sie bei Inkrafttreten dieses Bundesgesetzes noch aushaften, zu den bisherigen Konditionen bestehen.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12078645","since":"1992-07-18"} -->
@@ -81,17 +87,23 @@ Artikel III
 (2) Verfügungen über Bundesvermögen nach diesem Bundesgesetz unterliegen nicht den Bestimmungen des Bundesgesetzes vom 25. Juli 1956, BGBl. Nr. 165/1956 (1. Staatsvertragsdurchführungsgesetz)
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12087589","since":"1996-03-15","amended_by":"BGBl. Nr. 120/1996"} -->
+<!-- {"label":"Art. 4","id":"NOR12088733","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 Artikel IV
 Mit der Vollziehung ist hinsichtlich
 - 1. des § 1 Abs. 2 1. Satz der Bundesminister für Justiz,
-- 2. des § 3 Abs. 1, erster Satz, und 4 sowie § 6 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten; des § 3 Abs. 1, zweiter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
-- 3. des § 3 Abs. 2 und 3, § 4, § 5 Abs. 2 und § 7 und des Artikels III der Bundesminister für Finanzen,
+- 2. des § 3 Abs. 1 erster und dritter Satz und Abs. 4, § 3a Abs. 1 sowie § 6 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten; § 3 Abs. 1, zweiter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten;
+- 3. des § 3 Abs. 2 und 3, § 3a Abs. 2, § 4 und § 5 Abs. 2 und § 7 und des Art. III der Bundesminister für Finanzen,
 - 4. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12088734","since":"1997-01-01"} -->
+
+Artikel V
+Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12087684","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Anl. 1","id":"NOR12088731","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 Anlage A
 --------
@@ -100,11 +112,12 @@ KG. NR. KATASTRAL-
 GEMEINDE EZ ANMERKUNG
 ---------------------------------------------------------------------
 01004 Innere Stadt 33
-37
+Wien 37
 82
 174
 219
 292
+457
 498
 526
 545 64640/149200 Anteile
@@ -151,6 +164,7 @@ GEMEINDE EZ ANMERKUNG
 1661
 1702
 1894
+1895
 1922
 2481
 3224
@@ -408,6 +422,7 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 656
 674
 01617 Strebersdorf 740
+1789
 01660 Kagran 109
 217
 408
@@ -431,34 +446,19 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 901
 01803 Inzersdorf 3781
 01806 Mauer 1178 69/100 Anteile
-56537 Salzburg 89
-90
-91
-123
-177
-184
-185
-187
-Nonntal 464
-Lehen 392
-547
-63103 Geidorf 349
-860 nur Gst. 2376/2
-63106 Jakomini 11
-1323
-1572
-1734 nur Gst. 2375/2
-und 2376/2
-2137 nur Gst. 2359/1
-2198
-61006 Deutschlandsberg 418
+04033 Traiskirchen 203 nur Gst. 890/5
+05220 Schwechat 64
+06006 Gänserndorf 2578
+11029 Langenzersdorf 3032
 12114 Krems 413
 695
 696
 1447
 3897
-06006 Gänserndorf 2578
-04033 Traiskirchen 203 nur Gst. 890/5
+4375
+19544 St. Pölten 5223
+23441 Wöllersdorf 1004
+30003 Eisenstadt 3651
 32017 Nickelsdorf 213 )
 48 nur Gst. 1459 )
 683 nur Gst. 1452 )
@@ -472,22 +472,83 @@ und 1444/2 )
 1828 )
 2178 )
 2219 nur Gst. 1442/2 )
+45203 Linz 3272
+3318
+45210 Waldegg 2516
+45212 Urfahr 2023
+756
+49105 Kirchdorf an der
+Krems 796
+49233 Steyr 1378
+2062
+2329
+56209 Hallein 844
+56524 Itzling 1285
+1286
+1290
+56537 Salzburg Innere Stadt 89
+90
+91
+123
+177
+184
+185
+187
+Nonntal 464
+Lehen 392
+547
+60105 Münichthal 169
+60326 Leitendorf 322
+60327 Leoben 142
+60403 Mariazell 405
+61006 Deutschlandsberg 418
+63101 Innere Stadt (Graz) 585
+63102 St. Leonhard 6
+7
+18
+19
+63103 Geidorf 349
+860 nur Gst. 2376/2
+63104 Lend 69
+63106 Jakomini 11
+702
+840
+1323
+1572
+1734 nur Gst. 2375/2
+und 2376/2
+2137 nur Gst. 2359/1
+2198
+63112 Gösting 157
+961
+63125 Webling 1914
+65215 Murau 303
+66138 Leibnitz 1664
+67406 Liezen 720
+1048
 72117 GURLITSCH I 134
 457
 72127 Klagenfurt
+1. Bezirk 99
+Klagenfurt
+4. Bezirk 76
+Klagenfurt
 6. Bezirk 75
+133
 Klagenfurt
 7. Bezirk 213
-45210 Waldegg 2516
-45212 Urfahr 2023
-49105 Kirchdorf an der
-Krems 796
+72175 St. Ruprecht bei
+Klagenfurt 1360
+1443
+75314 Schlatten 57
 81113 Innsbruck 84
+179
 273
 276
 706
-92105 Feldkirch 575
+81136 Wilten 11
 90002 Bludenz 1885
+92105 Feldkirch 575
 Ausland: New York: 11 East 52nd Street, N.Y. 10022
 Berlin: Stauffenbergstraße 1/Tiergartenstraße 12-14,
 Berlin-Tiergarten
