@@ -127,17 +127,6 @@ language_status: "official"
 (6) Das Erlöschen des Ausschußmandates wird mit dem Einlangen der diesbezüglichen schriftlichen Mitteilung beim Präsidenten wirksam.
 (7) Die Verhandlungen der Ausschüsse werden durch eine Änderung ihrer Zusammensetzung nicht unterbrochen.
 
-## § 13a
-<!-- {"label":"§ 13a","id":"NOR12014690","since":"1993-12-08"} -->
-
-§ 13a. (1) Zur
-- 1. Vorberatung von gemeinsamen Standpunkten des Rates der Europäischen Gemeinschaften in einem vom Abkommen über den Europäischen Wirtschaftsraum (EWR-Abkommen) erfaßten Sachgebiet im Sinne des Art. 1 des EWR-Bundesverfassungsgesetzes, BGBl. Nr. 115/1993,
-- 2. Mitwirkung des Bundesrates an Beschlüssen des Nationalrates oder an Beschlüssen des Hauptausschusses des Nationalrates, welche die Genehmigung von Beschlüssen des Gemeinsamen EWR-Ausschusses im Sinne des Art. 2 des EWR-Bundesverfassungsgesetzes, BGBl. Nr. 115/1993, zum Gegenstand haben, wird im Bundesrat ein Ausschuß nach den Grundsätzen des § 13 gewählt.
-Für die Aufgaben nach Z 2 - soweit durch diese nicht Verfassungsrecht geändert oder ergänzt wird -, kann der Präsident des Bundesrates diesem Ausschuß - wenn Gründe für ein vereinfachtes Verfahren vorliegen - solche Beschlüsse des Nationalrates oder des Hauptausschusses des Nationalrates nach Rücksprache mit den Mitgliedern der Präsidialkonferenz zur Beschlußfassung im selbständigen Wirkungsbereich zuweisen.
-(2) Um eine Vertretung aller Bundesländer in diesem Ausschuß zu garantieren, hat jene Fraktion, die einen Erstgereihten eines Landes stellt, jedenfalls ein Mitglied aus diesem Bundesland namhaft zu machen.
-(3) Den Vorsitz in diesem Ausschuß führt der jeweilige Präsident des Bundesrates, im Falle seiner Verhinderung ein Vizepräsident. Die Vizepräsidenten des Bundesrates haben, sofern sie nicht bereits Mitglied des Ausschusses sind oder in Vertretung des Präsidenten den Vorsitz führen, das Recht, an den Sitzungen des Ausschusses mit beratender Stimme teilzunehmen. Weiters können über Beschluß des Ausschusses die Vorsitzenden der sachlich zuständigen vorberatenden Ausschüsse an den Sitzungen des Ausschusses mit beratender Stimme teilnehmen.
-(4) Über die Verhandlungen des Ausschusses im selbständigen Wirkungsbereich (Abs. 1 letzter Satz) werden - soweit der Ausschuß nicht anderes beschließt - Stenographische Protokolle verfaßt und durch Druck veröffentlicht. Hiebei gelten die Bestimmungen des § 65 Abs. 1 bis 3 und 6 sinngemäß.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12012500","since":"1988-07-01"} -->
 
@@ -147,32 +136,31 @@ Für die Aufgaben nach Z 2 - soweit durch diese nicht Verfassungsrecht geändert
 (3) Die Bildung einer Fraktion ist vom Fraktionsvorsitzenden dem Präsidenten schriftlich mitzuteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12012502","since":"1988-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12015625","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
-Administration
-§ 15. (1) Zur Besorgung der parlamentarischen Hilfsdienste und der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht.
+**Administration**
+§15. (1) Zur Besorgung der parlamentarischen Hilfsdienste und der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht.
 (2) Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Präsidenten des Bundesrates zu regeln, dem bei Besorgung der dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommt.
-(3) Der leitende Bedienstete in Angelegenheiten des Bundesrates führt die Funktionsbezeichnung „Kanzleidirektor des Bundesrates''.
+(3) Der leitende Bedienstete in Angelegenheiten des Bundesrates führt die Funktionsbezeichnung „Bundesratsdirektor“, sein Stellvertreter die Bezeichnung „Bundesratsvizedirektor“.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12014691","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
+<!-- {"label":"§ 16","id":"NOR12015626","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
 **III. Allgemeine Bestimmungen über den Bundesrat**
 **Gegenstände der Verhandlungen**
 § 16. (1) Gegenstände der Verhandlungen des Bundesrates sind:
 - a) Gesetzesbeschlüsse (Beschlüsse) des Nationalrates;
-- b) Beschlüsse des Hauptausschusses des Nationalrates, welche die Genehmigung von Beschlüssen des Gemeinsamen EWR-Ausschusses im Sinne des EWR-Bundesverfassungsgesetzes, BGBl. Nr. 115/1993, zum Gegenstand haben;
-- c) Selbständige Anträge von Bundesräten;
-- d) Vorlagen der Bundesregierung oder ihrer Mitglieder;
-- e) Berichte von parlamentarischen Delegationen;
-- f) Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates;
-- g) Selbständige Anträge von Ausschüssen;
-- h) Erklärungen der Bundesregierung oder ihrer Mitglieder;
-- i) Wahlen (Wahlvorschläge);
-- j) Anfragen (Anfragebeantwortungen);
-- k) Eingaben (Petitionen).
-(2) Die im Abs. 1 lit. h bis j angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
-(3) Der Bundesrat kann vor Eingang in die Tagesordnung mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, daß die im Abs. 1 lit. a bis f angeführten Gegenstände ohne Vorberatung durch einen Ausschuß unmittelbar in Verhandlung zu nehmen sind.
+- b) Selbständige Anträge von Bundesräten;
+- c) Vorlagen der Bundesregierung oder ihrer Mitglieder;
+- d) Berichte von parlamentarischen Delegationen;
+- e) Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates;
+- f) Selbständige Anträge von Ausschüssen;
+- g) Erklärungen der Bundesregierung oder ihrer Mitglieder;
+- h) Wahlen (Wahlvorschläge);
+- i) Anfragen (Anfragebeantwortungen);
+- j) Eingaben (Petitionen).
+(2) Die im Abs. 1 lit. g bis i angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
+(3) Der Bundesrat kann vor Eingang in die Tagesordnung mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, daß die im Abs. 1 lit. a bis e angeführten Gegenstände ohne Vorberatung durch einen Ausschuß unmittelbar in Verhandlung zu nehmen sind.
 (4) Mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte kann der Bundesrat ferner vor Eingang in die Tagesordnung beschließen, daß auch andere als die im Abs. 1 angeführten Gegenstände mit oder ohne Vorberatung in einem Ausschuß in Verhandlung zu nehmen sind.
 
 ## § 17
@@ -182,29 +170,29 @@ Administration
 § 17. Die im § 16 angeführten Gegenstände der Verhandlungen mit Ausnahme von Eingaben (Petitionen) gelten im Sinne des Art. 33 und des Art. 37 Abs. 3 B-VG als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Bundesrates. Dasselbe gilt für die Berichte der Ausschüsse und Minderheitsberichte.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12014692","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
+<!-- {"label":"§ 18","id":"NOR12015627","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
 Vervielfältigung und Verteilung von Geschäftsstücken
-§ 18. (1) Nach dem Einlangen von Geschäftsstücken im Sinne des § 16 Abs. 1 lit. a bis g und j sowie nach der Übergabe von schriftlichen Ausschußberichten und Minderheitsberichten sind diese zu vervielfältigen und an alle Bundesräte zu verteilen.
+§ 18. (1) Nach dem Einlangen von Geschäftsstücken im Sinne des § 16 Abs. 1 lit. a bis f und i sowie nach der Übergabe von schriftlichen Ausschußberichten und Minderheitsberichten sind diese zu vervielfältigen und an alle Bundesräte zu verteilen.
 (2) Von einer Vervielfältigung und Verteilung kann abgesehen werden, wenn der Inhalt dieser Geschäftsstücke den Bundesräten in anderer geeigneter Weise schriftlich zur Kenntnis gebracht wird. Ausnahmsweise kann der Präsident nach Rücksprache mit den Vizepräsidenten anordnen, daß eine Vervielfältigung und Verteilung zu unterbleiben hat. In diesem Fall ist jedoch die gesamte Vorlage in der Parlamentsdirektion zur Einsichtnahme aufzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12014693","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
+<!-- {"label":"§ 19","id":"NOR12015628","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
 Zuweisung von Verhandlungsgegenständen an Ausschüsse
-§ 19. (1) Der Präsident hat sofort nach dem Einlangen der im § 16 Abs. 1 lit. a bis f angeführten Geschäftsstücke deren Zuweisung an einen Ausschuß zu verfügen.
+§ 19. (1) Der Präsident hat sofort nach dem Einlangen der im § 16 Abs. 1 lit. a bis e angeführten Geschäftsstücke deren Zuweisung an einen Ausschuß zu verfügen.
 (2) Der Vorsitzende des Ausschusses hat nach der Zuweisung ein Ausschußmitglied mit der Berichterstattung im Ausschuß zu betrauen.
 (3) Das Plenum des Bundesrates kann, solange der Ausschuß seine Beratung noch nicht abgeschlossen hat, auf Antrag eines Bundesrates einen anderen Ausschuß mit der weiteren Vorberatung eines Verhandlungsgegenstandes betrauen. Der Präsident hat den Antrag vor Eingang in die Tagesordnung oder nach Erledigung derselben bekanntzugeben und gleichzeitig mitzuteilen, zu welchem Zeitpunkt während der Sitzung er den Antrag zur Abstimmung bringen wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12014694","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
+<!-- {"label":"§ 20","id":"NOR12015629","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
-Gesetzesbeschlüsse (Beschlüsse) des Nationalrates
-§ 20. (1) Jeder Gesetzesbeschluß (Beschluß) des Nationalrates oder jeder Beschluß des Hauptausschusses des Nationalrates, welcher die Genehmigung von Beschlüssen des Gemeinsamen EWR-Ausschusses im Sinne des EWR-Bundesverfassungsgesetzes, BGBl. Nr. 115/1993, zum Gegenstand hat, wird vom Präsidenten des Nationalrates dem Bundesrat bekanntgegeben.
+**Gesetzesbeschlüsse (Beschlüsse) des Nationalrates**
+§20. (1) Jeder Gesetzesbeschluß (Beschluß) des Nationalrates wird vom Präsidenten des Nationalrates dem Bundesrat bekanntgegeben.
 (2) Der Bundesrat kann unbeschadet der Absätze 4 und 5 gegen einen Gesetzesbeschluß (Beschluß) des Nationalrates einen mit Gründen versehenen Einspruch erheben.
 (3) Der Einspruch muß dem Nationalrat innerhalb von acht Wochen nach dem Einlangen des Gesetzesbeschlusses (Beschlusses) beim Bundesrat von dessen Präsidenten schriftlich übermittelt werden.
-(4) Änderungen der Art. 34 und 35 B-VG bedürfen nach Maßgabe des § 58 Abs. 2 der Zustimmung des Bundesrates. Weiters bedürfen der Zustimmung des Bundesrates nach Maßgabe des § 58 Abs. 3 Beschlüsse des Nationalrates betreffend ein Bundesverfassungsgesetz oder in einfachen Bundesgesetzen oder in Staatsverträgen enthaltene Verfassungsbestimmungen durch die die Zuständigkeit der Länder in Gesetzgebung oder Vollziehung eingeschränkt wird. Der Zustimmung bedürfen ferner Gesetzesbeschlüsse, die für die Erlassung von Ausführungsgesetzen in den Angelegenheiten nach Art. 12 B-VG eine Frist von weniger als sechs Monaten oder mehr als einem Jahr vorsehen.
-(5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art. 51 Abs. 5 B-VG oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
+(4) Änderungen der Art.34 und 35 B-VG bedürfen nach Maßgabe des §58 Abs.2 der Zustimmung des Bundesrates. Weiters bedürfen der Zustimmung des Bundesrates nach Maßgabe des §58 Abs.3 Beschlüsse des Nationalrates betreffend ein Bundesverfassungsgesetz oder in einfachen Bundesgesetzen oder in Staatsverträgen enthaltene Verfassungsbestimmungen durch die die Zuständigkeit der Länder in Gesetzgebung oder Vollziehung eingeschränkt wird. Der Zustimmung bedürfen ferner Gesetzesbeschlüsse, die für die Erlassung von Ausführungsgesetzen in den Angelegenheiten nach Art.12 B-VG eine Frist von weniger als sechs Monaten oder mehr als einem Jahr vorsehen.
+(5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art.51 Abs.5 B-VG oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12012514","since":"1988-07-01"} -->
@@ -258,12 +246,12 @@ Selbständige Anträge von Bundesräten
 § 27. Die deutsche Sprache ist die ausschließliche Verhandlungssprache des Bundesrates und seiner Ausschüsse.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12012528","since":"1988-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR12015630","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
-IV. Sitzungen der Ausschüsse
-Konstituierung (Organe) der Ausschüsse
-§ 28. (1) Zur Konstituierung hat der Präsident des Bundesrates den Ausschuß einzuberufen. In gleicher Weise erfolgt die Einberufung bei Erledigung der Ämter sowohl des Vorsitzenden als auch der Vorsitzendenstellvertreter. Bis zur Wahl des Vorsitzenden obliegt dem Präsidenten des Bundesrates die Verhandlungsleitung.
-(2) Jeder Ausschuß hat einen Vorsitzenden und so viele Vorsitzendenstellvertreter und Schriftführer zu wählen, wie für notwendig erachtet werden.
+**IV. Sitzungen der Ausschüsse**
+**Konstituierung (Organe) der Ausschüsse**
+§28. (1) Zur Konstituierung hat der Präsident des Bundesrates den Ausschuß einzuberufen. In gleicher Weise erfolgt die Einberufung bei Erledigung der Ämter sowohl des Vorsitzenden als auch der Vorsitzendenstellvertreter. Bis zur Wahl des Vorsitzenden obliegt dem Präsidenten des Bundesrates die Verhandlungsleitung.
+(2) Jeder Ausschuß hat einen Vorsitzenden und so viele Vorsitzendenstellvertreter und Schriftführer zu wählen, wie für notwendig erachtet werden. Bei Verhinderung der Schriftführer ist vom Ausschuß ein Schriftführer für die betreffende Sitzung zu wählen.
 (3) Der Vorsitzende hat dafür zu sorgen, daß die dem Ausschuß obliegenden Aufgaben erfüllt und die Verhandlungen unter Vermeidung jedes unnötigen Aufschubes durchgeführt werden. Er handhabt die Geschäftsordnung und achtet auf ihre Einhaltung. Der Vorsitzende beruft den Ausschuß ein, eröffnet und schließt die Sitzungen des Ausschusses, führt den Vorsitz und leitet die Verhandlungen. Er ist jederzeit, insbesondere im Falle einer Störung, berechtigt, die Sitzung zu unterbrechen.
 (4) Sind der Vorsitzende und die Vorsitzendenstellvertreter verhindert, an einer Ausschußsitzung teilzunehmen, ist das an Lebensjahren älteste nicht verhinderte Ausschußmitglied, das einer Fraktion angehört, der auch der Vorsitzende oder ein Vorsitzenderstellvertreter angehören, zur Vorsitzführung berufen.
 
@@ -363,11 +351,13 @@ Teilnahme von Mitgliedern der Bundesregierung an den Verhandlungen im Bundesrat
 (5) Über Erklärungen im Sinne des Abs.4 findet eine Debatte statt, wenn dies von mindestens fünf Bundesräten schriftlich verlangt wird. Werden Einwendungen gegen den gewünschten Zeitpunkt der Debatte erhoben, entscheidet darüber der Bundesrat. Eine solche Debatte darf jedoch nicht länger als bis an den Schluß der nächsten Sitzung aufgeschoben werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12012547","since":"1988-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR12015631","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
-Teilnahme von Landeshauptmännern an den Verhandlungen im Bundesrat
+**Teilnahme von Landeshauptmännern an den Verhandlungen im Bundesrat**
 § 38. (1) Die Landeshauptmänner sind berechtigt, an allen Verhandlungen des Bundesrates teilzunehmen.
 (2) Den Landeshauptmännern muß zum Gegenstand der Verhandlung im Rahmen der Debatte auf ihr Verlangen jederzeit, jedoch ohne Unterbrechung eines Redners, zu Angelegenheiten, die Auswirkungen auf die Länder im allgemeinen oder auf das betreffende Land im besonderen haben, das Wort erteilt werden. Wenn jedoch eine Angelegenheit ausschließlich ein Land berührt, kommt das Rederecht nur dem Landeshauptmann des betreffenden Landes zu. Darüber hinaus können sie nach Maßgabe der §§ 47 Abs. 7 und 50 Abs. 5 auch nach Schluß der Debatte oder nach Annahme eines Antrages auf Schluß der Debatte das Wort verlangen. In diesen Fällen gilt die Debatte aufs neue als eröffnet.
+(3) Die Landeshauptmänner sind berechtigt, in den Sitzungen des Bundesrates in Angelegenheiten ihres Landes auch zu nicht in Verhandlung stehenden Gegenständen mündliche Erklärungen abzugeben. In einem solchen Fall haben die Landeshauptmänner ihre diesbezügliche Absicht dem Präsidenten nach Möglichkeit vor Beginn der Sitzung bekanntzugeben. Der Präsident hat dies im Bundesrat zu verlautbaren und gleichzeitig mitzuteilen, zu welchem Zeitpunkt er innerhalb der Sitzung den Landeshauptmännern das Wort zu erteilen beabsichtigt. Werden gegen diesen Zeitpunkt Einwendungen erhoben, und trägt der Präsident diesen Einwendungen nicht Rechnung, entscheidet darüber der Bundesrat ohne Debatte.
+(4) Über Erklärungen im Sinne des Abs. 3 findet eine Debatte statt, wenn dies von mindestens fünf Bundesräten oder den Bundesräten eines Landes schriftlich verlangt wird. Werden Einwendungen gegen den gewünschten Zeitpunkt der Debatte erhoben, entscheidet darüber der Bundesrat. Eine solche Debatte darf jedoch nicht länger als bis an den Schluß der nächsten Sitzung aufgeschoben werden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12012549","since":"1988-07-01"} -->
@@ -600,10 +590,10 @@ Teilnahme von Landeshauptmännern an den Verhandlungen im Bundesrat
 (8) In der Debatte über eine dringliche Anfrage sind als Anträge zum Verhandlungsgegenstand nur Entschließungsanträge im Sinne des §24 Abs.2 zulässig.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12012577","since":"1988-07-01"} -->
+<!-- {"label":"§ 62","id":"NOR12015632","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
-Sonstige Anfragen
-§ 62. (1) Jeder Bundesrat ist berechtigt, in den Fragestunden des Bundesrates im Sinne des § 24 Abs. 1 kurze Anfragen an die Mitglieder der Bundesregierung zu richten.
+**Mündliche Anfragen**
+§62. (1) Jeder Bundesrat ist berechtigt, in den Fragestunden des Bundesrates im Sinne des §24 Abs.1 kurze Anfragen an die Mitglieder der Bundesregierung zu richten.
 (2) Die Anfrage darf nur eine konkrete Frage enthalten und nicht in mehrere Unterfragen geteilt sein.
 (3) Zu den Fragestunden eines Kalendermonats darf ein Bundesrat höchstens vier Anfragen einbringen.
 (4) Anfragen, die den vorstehenden Bestimmungen nicht entsprechen, stellt der Präsident dem Fragesteller zurück.
@@ -611,12 +601,12 @@ Sonstige Anfragen
 (6) Anfragen können bis zum Aufruf in der Fragestunde, im Falle einer schriftlichen Beantwortung bis zum Einlangen derselben beim Präsidenten, vom Fragesteller durch schriftliche Mitteilung an den Präsidenten zurückgezogen werden. Der Befragte ist von der Zurückziehung einer Anfrage unverzüglich zu verständigen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12012937","since":"1989-05-01","amended_by":"BGBl. Nr. 191/1989"} -->
+<!-- {"label":"§ 63","id":"NOR12015633","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
 Beantwortung von Anfragen in der Fragestunde
 § 63. (1) Der Präsident reiht, nach Rücksprache mit den Mitgliedern der Präsidialkonferenz, die in der Fragestunde zum Aufruf gelangenden Anfragen. Er hat insbesondere auf den Zeitpunkt des Einbringens, die ressortmäßige Zugehörigkeit und das Stärkeverhältnis der Fraktionen der anfragenden Bundesräte Bedacht zu nehmen.
 (2) Die zum Aufruf vorgesehenen Anfragen sind zu vervielfältigen und an alle Bundesräte zu verteilen sowie im Sitzungssaal zur Information der Zuhörer aufzulegen. Beim Aufruf ist die Frage vom Anfragesteller mündlich zu wiederholen.
-(3) Entsprechend ihrer Reihung ruft der Präsident die Anfragen zur Beantwortung auf. Der Aufruf und die Beantwortung haben zu unterbleiben, wenn der anfragende Bundesrat nicht anwesend ist.
+(3) Entsprechend ihrer Reihung ruft der Präsident die Anfragen zur Beantwortung auf. Der Aufruf und die Beantwortung haben zu unterbleiben, wenn der anfragende Bundesrat nicht anwesend ist und dieser im Falle seiner Verhinderung gemäß § 4 Abs. 2 auch gegenüber dem Präsidenten keinen anderen Bundesrat benennt, der in sein Fragerecht eintritt. Der benannte Bundesrat muß sein Einverständnis mit dem Eintritt in das Fragerecht erklären.
 (4) Das befragte Mitglied der Bundesregierung oder nach Maßgabe des § 37 Abs. 3 der beigegebene Staatssekretär ist verpflichtet, die Anfrage, sobald sie zur Beantwortung aufgerufen wird, mündlich zu beantworten. Die Beantwortung hat so kurz und konkret zu erfolgen, wie es die Anfrage zuläßt. Ist dem Befragten die Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen.
 (5) Im Anschluß an die Beantwortung der Anfrage ist der Fragesteller berechtigt, bis zu zwei Zusatzfragen zu stellen. Jede Zusatzfrage muß im unmittelbaren Zusammenhang mit der Hauptfrage bzw. der gegebenen Antwort stehen, darf nur eine konkrete Frage enthalten und nicht in mehrere Unterfragen geteilt sein.
 (6) Sofern die Anfrage nicht innerhalb von vier Wochen nach ihrer Einbringung zur Beantwortung aufgerufen wird, kann der Fragesteller binnen weiteren 14 Tagen eine schriftliche Beantwortung verlangen. Eine entsprechende Erklärung ist dem Präsidenten schriftlich zu übermitteln. Der Präsident hat hievon unverzüglich den Befragten in Kenntnis zu setzen.
@@ -624,24 +614,24 @@ Beantwortung von Anfragen in der Fragestunde
 (8) Der Präsident hat die Vervielfältigung der schriftlichen Beantwortung und deren Verteilung an die Bundesräte unter Bedachtnahme darauf, daß den Bundesräten auch der Text der zugrunde liegenden Anfrage zur Kenntnis gebracht wird, zu veranlassen. Das Einlangen der schriftlichen Beantwortung ist überdies in der nächstfolgenden Sitzung des Bundesrates bekanntzugeben.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12012579","since":"1988-07-01"} -->
+<!-- {"label":"§ 64","id":"NOR12015634","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
-Amtliches Protokoll
-§ 64. (1) Über jede Sitzung des Bundesrates ist von den hiezu bestimmten Bediensteten der Parlamentsdirektion ein Amtliches Protokoll zu führen. Das Protokoll ist an dem der Sitzung folgenden Arbeitstag in der Parlamentsdirektion zur Einsicht für alle Bundesräte aufzulegen.
+**Amtliches Protokoll**
+§64. (1) Über jede Sitzung des Bundesrates ist von den hiezu bestimmten Bediensteten der Parlamentsdirektion ein Amtliches Protokoll zu führen. Das Amtliche Protokoll ist an dem der Sitzung folgenden Arbeitstag in der Parlamentsdirektion während der Dienststunden von 8 bis 16 Uhr zur Einsicht für alle Bundesräte aufzulegen.
 (2) Das Protokoll hat zu verzeichnen: die in Verhandlung genommenen Gegenstände, die im Verlauf der Sitzung gestellten Anträge (Vorschläge) zum Verhandlungsgegenstand, die Art ihrer Erledigung, das Ergebnis der Abstimmungen und die gefaßten Beschlüsse.
 (3) Auf Anordnung des Präsidenten sind auch andere Vorkommnisse in das Protokoll aufzunehmen.
 (4) Das Protokoll ist vom Präsidenten und von einem Schriftführer zu unterfertigen.
 (5) Einwendungen gegen das Protokoll sind während der Zeit, in der es zur Einsicht aufliegt, dem Präsidenten mitzuteilen, der, wenn er sie begründet findet, eine Berichtigung veranlaßt.
-(6) Das Protokoll gilt mit Ablauf der im Abs. 1 genannten Frist als genehmigt, falls sich nicht durch eine spätere Entscheidung des Präsidenten über Einwendungen ein anderer Zeitpunkt ergibt.
+(6) Das Protokoll gilt mit Ablauf der im Abs.1 genannten Frist als genehmigt, falls sich nicht durch eine spätere Entscheidung des Präsidenten über Einwendungen ein anderer Zeitpunkt ergibt.
 (7) Über nicht öffentliche Verhandlungen ist ein gesondertes Amtliches Protokoll zu verfassen, welches noch unter Ausschluß der Öffentlichkeit zu verlesen ist. Wird keine Einwendung erhoben, gilt das Protokoll als genehmigt. Über allfällige Einwendungen hat der Präsident ohne Debatte zu entscheiden. Ob und inwieweit dieses Protokoll veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit zu fassenden Beschluß des Bundesrates ab. Erfolgt keine Veröffentlichung, ist das Protokoll unter Verschluß zu halten.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12012580","since":"1988-07-01"} -->
+<!-- {"label":"§ 65","id":"NOR12015635","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
 
-Stenographisches Protokoll
+**Stenographisches Protokoll**
 § 65. (1) Über die öffentlichen Sitzungen des Bundesrates werden Stenographische Protokolle verfaßt und durch Druck veröffentlicht. Diese Protokolle haben die Verhandlungen vollständig wiederzugeben. Über nicht öffentliche Verhandlungen wird ein Stenographisches Protokoll nur dann verfaßt, wenn der Bundesrat dies beschließt. Ob und inwieweit dieses Protokoll durch Druck veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit zu fassenden Beschluß des Bundesrates ab. Erfolgt keine Veröffentlichung, ist das Stenographische Protokoll unter Verschluß dem Amtlichen Protokoll der Sitzung beizugeben.
 (2) Jeder Redner erhält vor der Drucklegung seiner Ausführungen für einen angemessenen Zeitraum, insbesondere nach Maßgabe der gegebenen Dringlichkeit, eine Niederschrift der stenographischen Aufzeichnungen zwecks Vornahme stilistischer Korrekturen. Werden keine Einwendungen erhoben oder erfolgt die Rückgabe nicht innerhalb der gesetzten Frist, wird die Niederschrift in Druck gelegt.
-(3) Eine stilistische Korrektur darf den Sitz der Rede nicht ändern. Im Zweifelsfall entscheidet der Präsident über die Zulässigkeit einer Korrektur.
+(3) Eine stilistische Korrektur darf den Sinn der Rede nicht ändern. Im Zweifelsfall entscheidet der Präsident über die Zulässigkeit einer Korrektur.
 (4) Das Stenographische Protokoll hat auch ein vollständiges Verzeichnis aller seit der letzten Sitzung bzw. während der Sitzung eingelangten Verhandlungsgegenstände mit der Angabe des Tages des Einlangens und der Zuweisung zu enthalten.
 (5) In das Stenographische Protokoll sind ferner aufzunehmen: die Besetzung von Ausschußmandaten und die Wahl der Vorsitzenden und Schriftführer der Ausschüsse sowie spätere diesbezügliche Änderungen.
 (6) Bedenken gegen das Stenographische Protokoll sind dem Präsidenten mitzuteilen, der, wenn er sie begründet findet, eine Berichtigung veranlaßt.
