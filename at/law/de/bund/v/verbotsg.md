@@ -12,6 +12,19 @@ language_status: "official"
 
 # Verbotsgesetz 1947
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12159990","since":"1947-02-18"} -->
+
+**XXI. HAUPTSTÜCK.**
+**Schlußbestimmungen.**
+**(Anm.: aus BGBl. Nr. 25/1947, zu den §§ 3, 3a bis 3g, 4 bis 7, 10 bis 14, 16 bis 20, StGBl. Nr. 13/1945)**
+1. Die Bundesministerien sind ermächtigt, die in den Hauptstücken I bis XX genannten Rechtsvorschriften unter Berücksichtigung der Änderungen und Ergänzungen, die sich aus dem vorliegenden Bundesverfassungsgesetz ergeben, sowie unter Bedachtnahme auf die gegenwärtigen staats- und verwaltungsrechtlichen Einrichtungen durch Verordnung mit rechtsverbindlicher Kraft zu verlautbaren.
+2. Alle Novellierungen dieses Bundesverfassungsgesetzes können nur durch Bundesverfassungsgesetz durchgeführt werden; jedoch bleiben einfache Bundesgesetze, die durch das vorliegende Bundesverfassungsgesetz abgeändert sind, weiterhin einfache Bundesgesetze.
+3. Im Wege der Landesgesetzgebung können über die Vorschriften dieses Bundesverfassungsgesetzes hinausgehende Bestimmungen gegen Nationalsozialisten nicht getroffen werden.
+4. Rechtsfolgen, die nach den bestehenden Rechtsvorschriften an rechtskräftige Verurteilungen geknüpft sind, bleiben unberührt.
+5. Die Bestimmungen des XVII. Hauptstückes, Z 8, dieses Bundesverfassungsgesetzes wirken, falls dieses Bundesverfassungsgesetz nach Ablauf der Frist des § 11, Abs. (1), 1. Satz, des Wirtschaftssäuberungsgesetzes in seiner letzten Fassung in Kraft tritt, auf die Zeit vom Ablauf dieser Frist an zurück.
+6. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut, soweit nicht ausdrücklich an einzelnen Stellen dieses Bundesverfassungsgesetzes einzelne Bundesministerien mit Vollziehungsakten betraut werden.
+
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR12003469","since":"1945-06-06"} -->
 
@@ -24,13 +37,212 @@ Ihr Vermögen ist der Republik verfallen.
 
 § 2. Mandate der Mitglieder von Gebietskörperschaften oder Berufsvertretungen, die unmittelbar oder mittelbar auf Grund von Vorschlägen der NSDAP, der in § 1 genannten Organisationen und Einrichtungen oder ihrer Mitglieder erlangt worden sind, sind erloschen.
 
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR12003471","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 3. Es ist jedermann untersagt, sich, sei es auch außerhalb dieser Organisationen, für die NSDAP oder ihre Ziele irgendwie zu betätigen.
+
+## Art. 1 § 3c
+<!-- {"label":"Art. 1 § 3c","id":"NOR12003474","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 3c. Die Strafbarkeit der in den §§ 3a und 3b bezeichneten Handlungen erlischt, wenn der Schuldige aus eigenem Antrieb, ehe die Behörde sein Verschulden erfährt, alles, was ihm von der Organisation oder Verbindung und ihren Plänen bekannt ist, zu einer Zeit, da es noch geheim war und ein Schaden verhütet werden konnte, der Behörde entdeckt.
+
+## Art. 2 § 4
+<!-- {"label":"Art. 2 § 4","id":"NOR12003479","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+**Artikel II: Registrierung der Nationalsozialisten.**
+§ 4. (1) Alle Personen, die ihren ordentlichen Wohnsitz oder dauernden Aufenthalt im Gebiet der Republik Österreich haben und – wenn auch nur zeitweise – zwischen dem 1. Juli 1933 und dem 27. April 1945
+- a) der NSDAP oder ihren Wehrverbänden SS oder SA oder
+- b) dem NS-Soldatenring oder dem NS-Offiziersbund angehört haben oder
+- c) Führer in den Wehrverbänden NSKK oder NSFK vom Untersturmführer oder Gleichgestellten aufwärts oder Funktionäre in einer sonstigen Gliederung, Organisation oder in einem sonstigen angeschlossenen Verband von dem einem Ortsgruppenleiter der NSDAP entsprechenden Rang aufwärts oder Angehörige der Gestapo oder des SD waren,
+werden in besonderen Listen verzeichnet.
+Desgleichen werden verzeichnet
+- d) Verfasser von Druckschriften jedweder Art oder von Filmdrehbüchern, die von der beim Bundesministerium für Unterricht gebildeten Kommission wegen ihres nationalsozialistischen Gehaltes als verbotene Werke erklärt wurden,
+- e) Leiter von industriellen, finanziellen und sonstigen wirtschaftlichen Unternehmungen, die nach amtlichen und gehörig belegten Berichten der zuständigen Standesvertretungen, der Gewerkschaften oder der Parteien von der im § 7 genannten Kommission für schuldig befunden wurden, tatkräftig an der Erreichung der Ziele der NSDAP oder ihrer angeschlossenen Organisationen mitgearbeitet, die Grundsätze des Nationalsozialismus unterstützt, für diese Propaganda gemacht oder nationalsozialistische Organisationen oder ihr Tätigkeiten finanziert und durch eine dieser Handlungen die Interessen eines unabhängigen und demokratischen Österreich geschädigt zu haben.
+(2) Als Angehöriger der NSDAP ist anzusehen, wer als Mitglied in diese Partei aufgenommen worden ist (Parteimitglied) oder wer durch Aufnahme als Parteianwärter die Anwartschaft auf die Parteimitgliedschaft und das Recht zum vorläufigen Tragen des Parteiabzeichens erworben hat (Parteianwärter).
+(3) Die Dauer des die Registrierungspflicht begründenden Zustandes, Parteiauszeichnungen, Funktionen sowie die besonderen mit Rechtsfolgen verbundenen Umstände, insbesondere auch die Zugehörigkeit zu einer bestimmten Personengruppe (§ 17), sind in den Listen besonders zu vermerken.
+(4) Durch Verordnung kann bestimmt werden, welche Personen als Funktionäre im Sinne dieses Verfassungsgesetzes anzusehen sind.
+(5) Von der Verzeichnung gemäß Abs. (1) sind ausgenommen:
+- a) Parteianwärter, deren Aufnahme in die NSDAP aus politischen Gründen abgelehnt wurde, soweit dies von der im § 7 genannten Kommission auf Grund der vorgebrachten Beweise mit Bescheid festgestellt worden ist;
+- b) Parteimitglieder, Angehörige der SA und Parteianwärter, die aus politischen Gründen vor dem 1. Jänner 1945 ausgeschlossen wurden und dagegen keine Berufung eingelegt haben oder vor dem 1. Jänner 1944 ausgetreten sind;
+- c) Parteimitglieder und Parteianwärter, die sich aus politischen Gründen während der nationalsozialistischen Gewaltherrschaft entweder in gerichtlicher oder polizeilicher Haft von mindestens einem Monat befunden haben oder die beweisen können, daß sie durch gerichtliche oder staatspolizeiliche Maßnahmen aus solchen Gründen größere Schädigungen erlitten haben, sofern sie sich nicht später im Sinne der NSDAP betätigt haben;
+- d) Personen, die lediglich einer Betriebs-SA oder SA-Wehrmannschaft angehört haben, ohne eine Funktion vom Untersturmführer oder Gleichgestellten aufwärts bekleidet zu haben;
+- e) Personen, denen die Provisorische Staatsregierung eine Ausnahme von der Behandlung nach den Bestimmungen des Artikels II zugebilligt hat;
+- f) Personen, die nachweisen können, daß sie mit der Waffe in der Hand in den Reihen der alliierten Armeen gekämpft haben.
+
+## Art. 2 § 5
+<!-- {"label":"Art. 2 § 5","id":"NOR12003480","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 5. (1) Jeder nach § 4 zu Verzeichnende hat die Anmeldung selbst zu erstatten. Jedermann, jede Behörde und jede Körperschaft des öffentlichen Rechtes ist zur Auskunftserteilung verpflichtet.
+(2) Registrierungspflichtige, die ihren Wohnsitz innerhalb der Republik Österreich seit 13. März 1938 gewechselt haben, sind verpflichtet, alle Anschriften bei der Anmeldung anzugeben.
+(3) Die Registrierungsbehörde ist verpflichtet, die Anmeldung den Registrierungsbehörden mitzuteilen, die für die früheren Wohnsitze zuständig waren. Diese Mitteilungen sind den Verzeichnissen nach Abs. (1) als Anhang anzuschließen.
+
+## Art. 2 § 6
+<!-- {"label":"Art. 2 § 6","id":"NOR12003481","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 6. Die Listen sind nach Ortsgemeinden, in Wien und anderen großen Städten nach Bezirken, Gassen, beziehungsweise nach Hausnummern anzulegen. Sie sind öffentlich aufzulegen. Jedermann kann davon Abschriften herstellen.
+
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR12003482","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 7. (1) Außer in den im § 4, Abs. (5), a, erwähnten Fällen kann wegen der Aufnahme vermeintlich nicht Registrierungspflichtiger oder der Nichtaufnahme vermeintlich Registrierungspflichtiger jedermann mündlich oder schriftlich Einspruch und Beschwerde erheben. Dies gilt auch für Vermerke im Sinne des § 4, Abs. (3). Über Einsprüche und Beschwerden entscheiden die Verwaltungsbehörden, in letzter Instanz eine Kommission beim Staatsamt für Inneres, die aus einem Richter als Vorsitzenden und sechs anderen Mitgliedern besteht, von denen mindestens zwei die Eignung zum Richteramt haben müssen.
+(2) Die in den besonderen Listen nach rechtskräftigem Abschluß des Registrierungsverfahrens verzeichneten und vermerkten Umstände sind für alle Gerichte und Verwaltungsbehörden bindend festgestellt, für die Gerichte jedoch, soweit sie im Strafverfahren nach der Strafprozeßordnung zu entscheiden haben, nur dann, wenn die Kommission beim Bundesministerium für Inneres schon entschieden hat.
+(3) Ist die Entscheidung eines Gerichtes oder einer Verwaltungsbehörde von der Feststellung von Umständen abhängig, die in den besonderen Listen zu verzeichnen oder zu vermerken sind, so haben diese Behörden ihr Verfahren von Amts wegen bis zur rechtskräftigen Beendigung des Verfahrens nach Abs. (1) zu unterbrechen, zugleich alle ihnen bekanntgewordenen Umstände der nach Abs. (1) zuständigen Behörde anzuzeigen und erforderlichenfalls um Einleitung des Verfahrens nach Abs. (1) zu ersuchen. Die Fortsetzung des unterbrochenen Verfahrens erfolgt auf Antrag oder von Amts wegen. Diese Bestimmungen gelten nicht für das gerichtliche Strafverfahren.
+(4) Die Registrierungsbehörden haben nach rechtskräftiger Beendigung des Registrierungsverfahrens auf Antrag oder auf Ersuchen von Behörden über den Inhalt der Eintragungen in die besonderen Listen Auszüge aus dem Register zu erteilen sowie Registrierungskarten auszustellen. Das Nähere über die Registrierungskarten wird durch Verordnung bestimmt.
+
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12003484","since":"1945-06-06"} -->
 
 § 9. Die näheren Vorschriften über die Anlegung und Auflegung der Listen, das hiebei einzuhaltende Verfahren sowie über das Rechtsmittelverfahren werden durch Verordnung getroffen.
+
+## Art. 3 § 12
+<!-- {"label":"Art. 3 § 12","id":"NOR12003487","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 12. In gleicher Weise ist strafbar, wer in der Zeit zwischen dem 1. Juli 1933 und dem 13. März 1938 durch beträchtliche finanzielle Zuwendungen die NSDAP, einen ihrer Wehrverbände (SS, SA, NSKK, NSFK, den NS-Soldatenring, den NS-Offiziersbund) ihre Gliederungen und angeschlossenen Verbände oder eine nationalsozialistische Organisation oder Einrichtung überhaupt gefördert hat oder wer durch Schädigung des österreichischen Wirtschaftslebens für Zwecke einer der angeführten Organisationen den Bestand des selbständigen Staates Österreich zu untergraben unternommen hat.
+
+## Art. 3 § 13
+<!-- {"label":"Art. 3 § 13","id":"NOR12003488","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 13. Nach §§ 10, 11 oder 12 dieses Verfassungsgesetzes oder nach dem Kriegsverbrechergesetz vom 26. Juni 1945, St. G. Bl. Nr. 32, in der Fassung der Kriegsverbrechergesetznovelle vom 18. Oktober 1945, St. G. Bl. Nr. 199, rechtskräftig verurteilte Personen sind in den besonderen Listen von Amts wegen zu verzeichnen. Es gelten für ihre Verzeichnung im übrigen die Bestimmungen des § 4.
+
+## Art. 3 § 14
+<!-- {"label":"Art. 3 § 14","id":"NOR12003489","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 14. Amnestiebestimmungen und Gnadenerlässe stehen der Verurteilung wegen eines nach diesem Artikel strafbaren Verhaltens nicht entgegen.
+
+## Art. 3 § 15
+<!-- {"label":"Art. 3 § 15","id":"NOR12003490","since":"1947-02-18"} -->
+
+§ 15. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 10 lit. c des BVG, BGBl. Nr. 25/1947)
+
+## Art. 3 § 16
+<!-- {"label":"Art. 3 § 16","id":"NOR12003491","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 16. Die Verjährung der in diesem Verfassungsgesetz unter Strafe gestellten Handlungen beginnt frühestens mit dem 6. Juni 1945.
+
+## Art. 4 § 17
+<!-- {"label":"Art. 4 § 17","id":"NOR12003492","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+**Artikel IV: Bestimmungen über sühnepflichtige Personen.**
+§ 17. (1) Die in die besonderen Listen einzutragenden Personen sind mit Ausnahme der im Abs. (4) genannten sühnepflichtig. Die Sühnepflichtigen werden in belastete und minderbelastete Personen unterschieden.
+(2) Belastete Personen sind:
+- a) Personen, die jemals politische Leiter vom Zellenleiter oder Gleichgestellten aufwärts waren;
+- b) Angehörige der SS;
+- c) Angehörige der SA, des NSKK und des NSFK, die jemals Führer vom Untersturmführer oder Gleichgestellten aufwärts waren, ferner Angehörige der Gestapo oder des SD;
+- d) Funktionäre sonstiger Gliederungen, Organisationen oder angeschlossener Verbände, die einen Posten bekleideten, der dem Ortsgruppenleiter der NSDAP, beziehungsweise dem Untersturmführer im Rang zumindest gleich war, und Leiter von industriellen, finanziellen und sonstigen wirtschaftlichen Unternehmungen und die im § 4, Abs. (1), d, erwähnten Personen, diese beiden Gruppen, wenn sie von den im § 4 erwähnten Kommissionen als belastet befunden wurden;
+- e) Personen, die für ihre Tätigkeit für die NSDAP mit dem Blutorden vom 9. November 1923, dem Goldenen Ehrenzeichen der NSDAP, einer Dienstauszeichnung der NSDAP (in Bronze, Silber oder Gold) oder dem Goldenen Ehrenzeichen der Hitler-Jugend ausgezeichnet wurden;
+- f) Personen, die nach §§ 10, 11 oder 12 dieses Verfassungsgesetzes oder nach dem Kriegsverbrechergesetz vom 26. Juni 1945, St. G. Bl. Nr. 32, in der Fassung der Kriegsverbrechergesetznovelle vom 18. Oktober 1945, St. G. Bl. Nr. 199, rechtskräftig verurteilt worden sind.
+(3) Minderbelastete Personen sind alle übrigen gemäß § 4 in die besonderen Listen einzutragenden Personen.
+(4) Von der Sühnepflicht sind ausgenommen:
+- a) Minderbelastete Personen von der Vollendung des 70. Lebensjahres an,
+- b) minderbelastete Personen, wenn sie der Versehrtenstufe III angehören,
+- c) belastete Personen, wenn sie der Versehrtenstufe IV angehören,
+von der Verpflichtung zur Entrichtung der Sühneabgabe (IX. Hauptstück des Nationalsozialistengesetzes) jedoch nur, wenn ihr Einkommen nicht 200 S im Monat überschreitet zuzüglich 50 S pro Monat für jedes Familienmitglied, für dessen Unterhalt der Abgabepflichtige zu sorgen hat. Überschreitet das Einkommen diese Grenze, so wird die laufende Sühneabgabe nur von dem Mehreinkommen eingehoben.
+
+## Art. 4 § 18
+<!-- {"label":"Art. 4 § 18","id":"NOR12003493","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 18. Belastete Personen im Sinne des § 17, Abs. (2), haben die nachstehenden Sühnefolgen zu tragen:
+- a) Sie unterliegen unbeschadet eines Strafverfahrens nach anderen Bestimmungen dieses Verfassungsgesetzes und unabhängig von seinem Ausgang einer laufenden und einer einmaligen Sühneabgabe nach den Bestimmungen des IX. Hauptstückes des Nationalsozialistengesetzes.
+- b) Sie sind aus einem öffentlich-rechtlichen oder sonstigen Dienstverhältnis zum Bund, zu den Ländern (zu der Stadt Wien), zu den Gemeinden, zu sonstigen öffentlich-rechtlichen Körperschaften und zu von diesen verwalteten oder beaufsichtigten Körperschaften, Fonds, Anstalten, Betrieben und Unternehmungen sowie zur Österreichischen Nationalbank entlassen. Die Entlassenen haben aus diesem Dienstverhältnis keinen Anspruch auf Ruhegenuß oder Abfertigung, ihre Angehörigen keinen solchen auf Versorgungsgenuß. Empfängern von Ruhegenüssen aus einem öffentlich-rechtlichen Dienstverhältnis oder von Versorgungsgenüssen nach einem öffentlichen Bediensteten wird der Ruhe- oder Versorgungsgenuß eingestellt. Die genannten Personen können nicht in den öffentlichen Dienst aufgenommen werden. In Fällen äußerster Not können Unterhaltsbeiträge unter sinngemäßer Anwendung der Bestimmungen des § 98 des Gesetzes vom 25. Jänner 1914, R. G. Bl. Nr. 15 (Dienstpragmatik), von der Dienstbehörde (dem Dienstgeber) zuerkannt werden. Sie können an einer Hochschule als Privatdozent nicht zugelassen werden.
+- c) Sie sind in der gesamten Wirtschaft von der Bekleidung eines leitenden Postens (einschließlich der Stellung eines Prokuristen, Handlungsbevollmächtigten oder Abteilungsleiters) ausgeschlossen.
+- d) Sie sind von der Führung eines Unternehmens oder Betriebes, aus welchem Titel immer, ausgeschlossen, in denen mindestens ein Dienstnehmer beschäftigt ist. Dies gilt auch für Unternehmen oder Betriebe, in denen kein Dienstnehmer beschäftigt ist, wenn am 1. Jänner 1945 mindestens ein Dienstnehmer beschäftigt war. Als Dienstnehmer gelten nicht der Ehegatte, die Eltern und die Kinder des Unternehmers sowie deren Ehegatten.
+- e) Sie können die Berufe eines öffentlichen Wirtschaftsprüfers, eines Steuerberaters, eines Helfers in Steuersachen, eines vereidigten Buchprüfers, eines gewerblichen Buchrevisors, eines Finanz- und Wirtschaftsberaters sowie eines Gebäudeverwalters nicht bekleiden; ferner nicht das Fremdenbeherbergungsgewerbe, die Gewerbe, die auf mechanischem oder chemischem Wege die Vervielfältigung von literarischen Erzeugnissen oder den Handel mit solchen zum Gegenstand haben, mit Ausnahme des im § 21, Abs. (5), Gew.O. umschriebenen Handels mit Presseerzeugnissen, sowie Theater-, Konzert-, Kino-, Varieté-, Zirkus- und andere Veranstaltungsunternehmungen, Filmverleihunternehmungen, Tabakverschleißgeschäfte, Geschäftsstellen der Klassenlotterie oder Lottokollekturen betreiben.
+- f) Sie können weder den Beruf eines Rechtsanwaltes (Rechtsanwaltsanwärters), eines Notars (Notariatskandidaten), eines Verteidigers in Strafsachen, eines Patentanwaltes (Patentanwaltsanwärters) ausüben noch in den Kanzleien der obengenannten Personen beschäftigt sein. Sie können ferner den Beruf eines beratenden Ingenieurs oder eines behördlich autorisierten und beeideten Ziviltechnikers und den Beruf eines Arztes nicht ausüben. Schließlich können sie bis zum 30. April 1955 den Beruf eines Zahnarztes, Pharmazeuten, Dentisten (Zahntechnikers) oder eines Tierarztes nicht ausüben.
+- g) Sie können das Gast- und Schankgewerbe und den Großhandel mit Lebensmitteln bis 30. April 1950 nicht betreiben.
+- h) Sie können sich nicht an der Gestaltung des Inhaltes einer Zeitung [§ 2, Abs. (2), des Pressegesetzes], einer Zeitungskorrespondenz oder eines Sammelwerkes, sei es durch regelmäßige Beiträge, sei es durch unregelmäßige Mitarbeit oder in irgendeiner anderen Weise, beteiligen; sie können ferner nicht ein Werk der Literatur, dessen Urheber sie sind [§§ 2 und 10, Abs. (1), des Urheberrechtsgesetzes, B. G. Bl. Nr. 111/1936], der Öffentlichkeit zugänglich machen.
+- i) Auf sie finden die besonderen Bestimmungen der Gesetze über Wohnungsanforderung, Wirtschaftssäuberung und Arbeitspflicht Anwendung. Mit ihnen als Mieter oder Pächter abgeschlossene Bestandverträge können unter Einhaltung der gesetzlichen Kündigungsfrist aufgelöst werden.
+- j) 1. Sie müssen zu Arbeiten herangezogen werden. Sie können in einem Lager angehalten werden, wenn außer den Umständen, die ihre Behandlung als belastete Personen begründen, erwiesenermaßen noch andere Tatsachen vorliegen, die sie für die demokratische Regierungsform der Republik Österreich als äußerst gefährlich erscheinen lassen. Die Dauer der Anhaltung soll erstmalig sechs Monate nicht überschreiten, kann aber jeweils für weitere Zeiträume von je sechs Monaten durch Verfügung bis auf insgesamt zwei Jahre verlängert werden.
+  - 2. Die Anhaltung in einem Lager kann nur vom Volksgericht verfügt werden, das unter seiner normalen Prozeßordnung arbeitet.
+  - 3. In der Regel kann eine Person in diesem Verfahren nur auf Grund eines richterlichen Befehles verhaftet werden. Ist sie vorher von der Sicherheitsbehörde in Verwahrung genommen worden, so muß das Gericht innerhalb von 15 Tagen, von dem Tag der Festnahme gerechnet, über die Fortdauer der Haft entscheiden, widrigenfalls der Festgenommene auf freien Fuß zu setzen ist.
+  - 4. Jeder in einem Lager Angehaltene ist berechtigt, den Antrag zu stellen, daß er vorzeitig entlassen oder die Notwendigkeit der Anhaltung neuerlich überprüft werde. Ein solcher Antrag darf jedoch erst nach Ablauf von sechs Monaten gestellt oder wiederholt werden.
+  - 5. Die Lager stehen unter der Aufsicht des Präsidenten des mit Strafsachen befaßten Gerichtshofes I. Instanz, in dessen Sprengel sie sich befinden.
+  - 6. Die näheren Bestimmungen, insbesondere über den Vorgang, wie belastete Personen vor das Volksgericht gestellt werden, und über das in der Z 4 vorgesehene Überprüfungsverfahren werden durch Bundesgesetz erlassen.
+- k) Sie sind auf Lebenszeit vom passiven Wahlrecht in eine gesetzgebende oder andere öffentlich-rechtliche Körperschaft ausgeschlossen. Sie sind bis 30. April 1950 vom aktiven Wahlrecht sowie bis zum 30. April 1955 von dem Amt eines Geschworenen oder Schöffen ausgeschlossen.
+- l) Sie können bis 30. April 1950 einer politischen Partei nicht angehören.
+- m) Sie können Ausschüssen, Vorständen, Leitungen, Verwaltungsräten, Aufsichtsräten und sonstigen Vertretungs- oder Verwaltungskörpern von Vereinen und allen sonstigen mit Rechtspersönlichkeit ausgestatteten Einrichtungen nicht angehören.
+- n) Sie können der Akademie der Wissenschaften (der Österreichischen Akademie der Wissenschaften in Wien) weder als wirkliche noch als korrespondierende Mitglieder angehören.
+- o) Sie müssen bis zum 30. April 1950 von der Zulassung zum Hochschulstudium ausgeschlossen werden.
+- p) Sie müssen bis zum 30. April 1950 vom öffentlichen Auftreten als frei schaffende oder als darstellende Künstler (Schauspieler, Sänger, Tänzer), als Dirigenten, Musiker, Regisseure, Bühnenbildner ausgeschlossen werden, außer in den Fällen, in denen eine beim Bundesministerium für Unterricht eingesetzte besondere Kommission nach gehöriger Prüfung entscheidet, daß eine dieser Personen ihren Beruf weiter ausüben darf.
+
+## Art. 4 § 19
+<!-- {"label":"Art. 4 § 19","id":"NOR12003494","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 19. (1) Minderbelastete Personen im Sinne des § 17, Abs. (3), haben die nachstehenden Sühnefolgen zu tragen:
+- a) Sie unterliegen unbeschadet eines Strafverfahrens nach anderen Bestimmungen dieses Verfassungsgesetzes und unabhängig von seinem Ausgang einer laufenden und einer einmaligen Sühneabgabe nach den Bestimmungen des IX. Hauptstückes des Nationalsozialistengesetzes.
+- b) Sie können im öffentlichen Dienst nur bei Bedarf und nur nach besonderer Prüfung ihres politischen Verhaltens vor dem 27. April 1945 verwendet werden. Jedenfalls gelten die nachfolgenden Bestimmungen:
+  - aa) Sie können eine Lehrkanzel für Philosophie, Psychologie, Pädagogik, Geschichte, mittlere oder neuere deutsche Literaturgeschichte, Volkswirtschaftslehre, Volkswirtschaftspolitik, Sozialpolitik, Gesellschaftslehre, ein Rechtsfach oder für ein Teilgebiet dieser Fächer nur innehaben, wenn auf ihren Antrag die beim Bundesministerium für Unterricht zu errichtende Komission (Anm.: richtig: Kommission) diese Tätigkeit gestattet. Die Bestätigung der Lehrbefugnis als Privatdozent kann widerrufen werden. Eine solche Bestätigung ist zu widerrufen, wenn die Lehrbefugnis die im ersten Satz besonders genannten Fächer oder eines ihrer Teilgebiete umfaßt. In diesem Fall kann die Lehrbefugnis auf Ansuchen des betroffenen Privatdozenten auf Antrag der beim Bundesministerium für Unterricht zu errichtenden Kommission wieder erteilt werden. Sie können ferner als Hochschulassistenten für ein solches Fach nur tätig sein, wenn auf ihren Antrag diese Kommission eine derartige Berufstätigkeit gestattet;
+  - bb) sie können außer in den Fällen des Abs. (2) nicht bei Polizeidienststellen, im Sicherheitswach-, im Gendarmerie-, im Kriminal-, im Zollwach- und im Justizwachdienst verwendet werden;
+  - cc) sie können außer in den Fällen des Abs. (2) nicht bei der Strafrechtspflege und beim Strafvollzug verwendet werden;
+  - dd) sie können sonst nicht auf Leiterposten im Lehr- und Erziehungsberuf bis 30. April 1948 verwendet werden, außer in Schulen, in denen nur eine Lehrperson als Klassenlehrer beschäftigt ist, höchstens jedoch für einen Zeitraum von sechs Monaten vom Tage des Inkrafttretens des Nationalsozialistengesetzes gerechnet, sofern sie nicht eine Erlaubnis von der im Abs. (2) genannten Kommission erhalten;
+  - ee) sie können im öffentlichen Dienst während des Dienststandes bis 30. April 1950 höchstens auf Dienstposten verwendet werden, die einem Dienstposten der VI. Dienstklasse der allgemeinen Verwaltung des Bundes (im Sinne des Gehaltsgesetzes 1927), wenn sie aber einem Dienstzweig der Verwendungsgruppe 8 der allgemeinen Verwaltung des Bundes angehören, einem Dienstposten der V. Dienstklasse dieser Verwaltung entsprechen. Ihr Dienstbezug kann den Höchstbezug der vorbezeichneten Dienstposten der allgemeinen Verwaltung nicht übersteigen. Haben oder hatten sie bereits einen höheren Dienstposten inne, dann sind sie für die Zeit des Dienststandes auf einen der vorstehenden Bestimmung entsprechenden Dienstposten mit der Maßgabe rückzureihen, daß hiedurch ihre Dienstbezüge nicht um mehr als ein Drittel vermindert werden; andernfalls sind die Bezüge durch Zulagen so zu erhöhen, daß sie zwei Drittel der früheren Bezüge erreichen. Rückgereihte können in der Zeit vom 1. Mai 1945 bis 30. April 1950 nicht auf einen höheren Dienstposten befördert werden. Erfolgt keine Rückreihung, so kann die Zeit vom 1. Mai 1945 bis 30. April 1950 für die Vorrückung in höhere Bezüge nicht angerechnet werden.
+- c) Ihre Ruhegenüsse aus einem öffentlichen Dienstverhältnis oder ihre Versorgungsgenüsse nach einem öffentlichen Bediensteten werden bis 30. April 1955 um ein Drittel gekürzt; diese Kürzung findet jedoch nur soweit statt, als dadurch die um die Einkommen(Lohn)steuer verminderte monatliche Auszahlung nicht unter den Betrag von 150 S sinkt. Ihre Ruhe- und Versorgungsgenüsse entfallen jedoch bis zur Vollendung des 60. Lebensjahres oder bis zur amtsärztlich festgestellten dauernden Arbeitsunfähigkeit soweit, als die eben bezeichnete Mindestgrenze von 150 S überschritten wird. Zur Vermeidung unbilliger Härten können Unterhaltsbeiträge unter sinngemäßer Anwendung der Bestimmungen des § 98 des Gesetzes vom 25. Jänner 1914, R. G. Bl. Nr. 15 (Dienstpragmatik), von der Dienstbehörde (dem Dienstgeber) zuerkannt werden.
+- d) Sie sind von der Führung eines Unternehmens oder Betriebes aus welchem Titel immer bis 30. April 1950 ausgeschlossen, sofern das Unternehmen oder der Betrieb nach der Höhe des Anlagekapitals, des Umsatzes, der Zahl der Beschäftigten oder nach sonstigen Merkmalen über den Rahmen eines Mittelbetriebes hinausgeht. Die näheren Bestimmungen über die Merkmale eines Mittelbetriebes werden durch Verordnung getroffen.
+- e) Es treffen sie ferner die Sühnefolgen nach § 18, lit. c und m, bis zum 30. April 1950; dasselbe gilt von dem Betrieb des Fremdenbeherbergungsgewerbes, sofern das Unternehmen nach dem Stand vom Jahre 1944 über Nächtigungsmöglichkeiten für mehr als 15 Gäste verfügt, und von dem Betrieb der Gewerbe, die auf mechanischem oder chemischem Wege die Vervielfältigung von literarischen Erzeugnissen oder den Handel mit solchen zum Gegenstand haben, mit Ausnahme des im § 21, Abs. (5), Gew.O. umschriebenen Handels mit Presseerzeugnissen. Sie können ferner außer in den Fällen des Abs. (2) innerhalb dieser Zeit die Berufe eines Rechtsanwaltes (oder Rechtsanwaltsanwärters) – auch nicht als Angestellter in Rechtsanwaltskanzleien –, eines Verteidigers in Strafsachen (oder Anwärters in diesem Berufe) – auch nicht als Angestellter in der Kanzlei eines Verteidigers in Strafsachen –, eines Notars (Notariatskandidaten) – auch nicht als Angestellter in einer Notariatskanzlei –, eines Patentanwalts(Patentanwaltsanwärters) – auch nicht als Angestellter in einer Patentanwaltskanzlei –, eines Arztes, eines Zahnarztes, eines Pharmazeuten, eines Tierarztes, eines behördlich autorisierten und beeideten Ziviltechnikers, eines öffentlichen Wirtschaftsprüfers, eines Steuerberaters oder eines Gebäudeverwalters nicht ausüben und ein Theater-, Konzert-, Kino-, Varieté-, Zirkusunternehmen oder ein anderes Veranstaltungsunternehmen oder ein Filmverleihunternehmen nicht betreiben.
+- f) Sie können sich bis zum 30. April 1950 nicht an der Gestaltung des Inhaltes einer Zeitung [§ 2, Abs. (2), Pressegesetz] mit Ausnahme von Fachzeitschriften, einer Zeitungskorrespondenz oder eines Sammelwerkes durch Beiträge beteiligen.
+- g) Sie sind von der Bekleidung eines leitenden Postens im Lehr- und Erziehungsberuf bis 30. April 1950 ausgeschlossen. Sie können überdies bis zum gleichen Zeitpunkt von der zuständigen Aufsichtsbehörde von der Verwendung als Lehrer an Privatschulen ausgeschlossen werden.
+- h) Sie sind bis zum 30. April 1950 vom passiven Wahlrecht in die gesetzgebenden Körperschaften und von dem Amt eines Geschworenen oder Schöffen ausgeschlossen.
+- i) Sie können bis zum 30. April 1950 durch einseitige Verfügung der Aufsichtsbehörde vom Betrieb von Tabakverschleißgeschäften, Geschäftsstellen der Klassenlotterie und Lottokollekturen ausgeschlossen werden.
+- j) Sie können bis zum 30. April 1950 der Akademie der Wissenschaften (der Österreichischen Akademie der Wissenschaften in Wien) nicht als wirkliche Mitglieder angehören; sie können bis zu diesem Zeitpunkt nicht zu korrespondierenden Mitgliedern ernannt werden.
+- k) Sie müssen bis zum 30. April 1950 von der Zulassung zum Hochschulstudium ausgeschlossen werden.
+- l) Sie können bis zum 30. April 1950 vom öffentlichen Auftreten als frei schaffende Künstler oder als darstellende Künstler (Schauspieler, Sänger, Tänzer), als Dirigenten, Musiker, Regisseure, Bühnenbildner durch eine beim Bundesministerium für Unterricht eingesetzte Kommission ausgeschlossen werden. Das Nähere über die Zusammensetzung, die Geschäftsführung und das Verfahren vor dieser Kommission wird durch Verordnung bestimmt.
+- m) Sie können, wenn sie von den im Abs. (2) genannten Kommissionen zur Berufsausübung nicht zugelassen werden, zu Arbeiten herangezogen werden.
+- n) Gesetzliche Maßnahmen, betreffend Wohnungsanforderung, die im § 18, lit. i, vorgesehen sind, sind auch gegen minderbelastete Personen anzuwenden, wenn dies zugunsten von Kriegsopfern und Opfern der nationalsozialistischen Unterdrückung notwendig erscheint, jedoch unbeschadet der Bestimmungen über die Rückstellung von arisiertem oder sonst entzogenem Vermögen.
+(2) Minderbelastete Personen können nur auf besondere Entscheidung von besonders zu diesem Zweck gebildeten Kommissionen bei Polizeidienststellen, im Sicherheitswach-, im Gendarmerie-, im Kriminal-, im Zollwach- und im Justizwachdienst, bei der Strafrechtspflege und beim Strafvollzug verwendet werden oder die Berufe eines Rechtsanwaltes (Rechtsanwaltsanwärters), eines Verteidigers in Strafsachen (Anwärters in diesem Berufe), eines Notars (Notariatskandidaten), eines Patentanwaltes (Patentanwaltsanwärters) ausüben oder in den Kanzleien der vorgenannten Berufe angestellt sein oder die Berufe eines Arztes, Zahnarztes, Pharmazeuten oder Tierarztes, eines behördlich autorisierten und beeideten Ziviltechnikers, eines öffentlichen Wirtschaftsprüfers, eines Steuerberaters oder eines Gebäudeverwalters ausüben oder ein Theater-, Konzert-, Kino-, Varieté-, Zirkusunternehmen oder ein anderes Veranstaltungsunternehmen oder ein Filmverleihunternehmen betreiben. Das gleiche gilt für die Ausübung des Lehrberufes nach den Bestimmungen des Abs. (1), lit. b, dd.
+(3) Die Kommissionen bestehen aus dem zuständigen Bundesminister oder einem von ihm bestellten Vertreter als Vorsitzendem, einem Vertreter des Bundesministeriums, einem Angehörigen der Berufsvertretung des Betroffenen und aus je einem Vertreter der drei anerkannten politischen Parteien. Die Entscheidungen der Kommissionen werden mit einer Mehrheit von vier Stimmen getroffen. Der Vorsitzende stimmt nicht mit. Nähere Bestimmungen werden durch ein Bundesverfassungsgesetz festgelegt, das spätestens drei Monate nach Kundmachung des Nationalsozialistengesetzes zu erlassen ist.
+
+## Art. 4 § 19a
+<!-- {"label":"Art. 4 § 19a","id":"NOR12003495","since":"1947-02-18"} -->
+
+§ 19a. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 16 des BVG, BGBl. Nr. 25/1947)
+
+## Art. 4 § 20
+<!-- {"label":"Art. 4 § 20","id":"NOR12003496","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 20. (1) Personen, die die laufende oder einmalige Sühneabgabe zu entrichten haben, dürfen bis zur vollständigen Erfüllung dieser Abgabepflicht durch rechtsgeschäftliche Verfügungen (Rechtshandlungen oder Unterlassungen) ihr unbewegliches Vermögen weder veräußern noch belasten. Das gleiche gilt für Veräußerungen oder Belastungen ihres beweglichen Vermögens oder für die Übernahme von Verpflichtungen, sofern diese Verfügungen über den Rahmen der laufenden Verwaltung oder der Fortführung des Haushaltes hinausgehen. Gegen diese Verbote verstoßende Rechtsgeschäfte sind nichtig. Desgleichen sind Verfügungen der genannten Art nichtig, die nach dem 31. März 1945 getroffen worden sind. Der rechtsgeschäftlichen Verfügung steht, soweit es sich um unbewegliche Sachen handelt, eine Verfügung im Wege der Zwangsvollstreckung gleich.
+(2) Eintragungen in die öffentlichen Bücher dürfen von Gerichten nur bewilligt werden,
+- 1. wenn derjenige, dessen bücherliche Rechte beschränkt, belastet, aufgehoben oder auf eine andere Person übertragen werden sollen, in einer schriftlichen Erklärung an Eides Statt versichert, daß er nicht zu den im § 17, Abs. (2) und (3), aufgezählten Personen gehört, oder
+- 2. wenn durch Vorlage einer Bestätigung der zur Einhebung der Sühneabgabe zuständigen Behörde nachgewiesen wird, daß er die Verpflichtung zur Leistung der laufenden und einmaligen Sühneabgabe vollständig erfüllt hat oder daß er von dieser Verbindlichkeit gemäß § 17, Abs. (4), befreit ist. Die Unterschrift der Erklärung nach Z 1 muß gerichtlich oder notariell beglaubigt werden. Einer solchen Erklärung bedarf es nicht, wenn die Bestätigung einer Bezirksverwaltungsbehörde, eines Amtes der Landesregierung (Wiener Magistrat) oder des Bundesministeriums für Inneres vorliegt, daß derjenige, der sonst die Erklärung nach Z 1 abzugeben hätte, nicht zu den im § 17, Abs. (2) und (3), aufgezählten Personen gehört.
+(3) Abs. (2) gilt sinngemäß für die Bewilligung oder Fortsetzung einer Zwangsvollstreckung auf unbewegliche Sachen. Schon bewilligte Zwangsvollstreckungen sind aufzuschieben, bis die Voraussetzungen für die Fortsetzung gegeben sind. Liegt ein urkundlicher Nachweis im Sinne des Abs. (2) nicht vor, so hat das Gericht auf Antrag des betreibenden Gläubigers eine Tagsatzung anzuordnen und dem Verpflichteten den Eid darüber abzunehmen, ob er zu den im § 17, Abs. (2) und (3), genannten Personen gehört (§§ 48 ff. EO.). Die vorstehenden Bestimmungen gelten auch für die Fortsetzung eines bereits anhängigen oder neu anfallenden Zwangsvollstreckungsverfahrens, das nicht auf unbewegliche Sachen gerichtet ist, wenn sich begründeter Verdacht ergibt, daß die Voraussetzungen des Abs. (1) vorliegen.
+(4) Von der Anwendung der Bestimmungen des Abs. (1) können Ausnahmen bewilligt werden. Das Nähere wird durch Verordnung geregelt.
+(5) Wer unter Eid oder in einer schriftlichen Erklärung an Eides Statt [Abs. (2)] unwahre Angaben darüber macht, daß er nicht zu den im § 17, Abs. (2) oder (3), aufgezählten Personen gehört, ist wegen Verbrechens nach § 8 zu bestrafen.
+
+## Art. 4 § 21
+<!-- {"label":"Art. 4 § 21","id":"NOR12003497","since":"1947-02-18"} -->
+
+§ 21. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 17 des BVG, BGBl. Nr. 25/1947)
+
+## Art. 4 § 22
+<!-- {"label":"Art. 4 § 22","id":"NOR12003498","since":"1947-02-18"} -->
+
+§ 22. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 17 des BVG, BGBl. Nr. 25/1947)
 
 ## Art. 4 § 23
 <!-- {"label":"Art. 4 § 23","id":"NOR12003499","since":"1946-01-24","amended_by":"BGBl. Nr. 16/1946"} -->
 
 § 23. Bezüge welcher Art immer, die aus Mitteln des Staates, der Länder (Stadt Wien), der Gemeinden oder öffentlich-rechtlicher Körperschaften wegen einer Betätigung für die NSDAP oder einen ihrer Wehrverbände (SS, SA, NSKK, NSFK) gewährt worden sind, beispielsweise die Bezüge der sogenannten Opfer der Bewegung und ihrer Hinterbliebenen, oder die sogenannten Wiedergutmachungsbeträge, werden sofort eingestellt; die erhaltenen Beträge sind von den Empfängern oder deren Rechtsnachfolgern sofort zu erstatten.
 Der Nachlaß von Verbindlichkeiten, insbesondere von Steuer- und Abgabeschulden an den Staat, die Länder (Stadt Wien), die Gemeinden, öffentlich-rechtliche Körperschaften sowie der Österreichischen (Anm.: richtig: Oesterreichischen) Nationalbank und Anstalten, der mit Rücksicht auf eine Tätigkeit für die NSDAP oder einen ihrer Wehrverbände (SS, SA, NSKK, NSFK) oder mit Rücksicht auf die Zugehörigkeit zu ihnen gewährt worden ist, ist unwirksam. Auch diese Beträge sind sofort zu erstatten.
+
+## Art. 6 § 27
+<!-- {"label":"Art. 6 § 27","id":"NOR12003503","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+**Artikel VI: Ausnahmebestimmungen.**
+§ 27. (1) Der Bundespräsident kann auf Antrag der zuständigen Bundesminister Ausnahmen von der Behandlung nach den Bestimmungen der Artikel III und IV und von den in besonderen Gesetzen enthaltenen Sühnefolgen in Einzelfällen teilweise oder ganz bewilligen, wenn der Betreffende seine Zugehörigkeit zur NSDAP, zu einem ihrer Wehrverbände (SS, SA, NSKK, NSFK), zum NS-Soldatenring oder zum NS-Offiziersbund niemals mißbraucht hat, mit Sicherheit auf seine positive Einstellung zur unabhängigen Republik Österreich geschlossen werden kann und die Ausnahme im öffentlichen Interesse oder sonst aus einem besonders berücksichtigungswürdigen Grund gerechtfertigt erscheint. Ein solcher berücksichtigungswürdiger Fall liegt insbesondere bei Personen vor, die – wenn auch nicht in den Reihen der alliierten Armeen – mit der Waffe in der Hand gegen den Nationalsozialismus gekämpft haben.
+(2) Die Überreichung eines Gesuches nach Abs. (1) ist durch Anschlag bei der zuständigen Registrierungsbehörde mit der Aufforderung zu veröffentlichen, Bedenken gegen die Genehmigung des Gesuches innerhalb einer Frist von 14 Tagen nach Anschlag bekanntzugeben.
+(3) Die Überreichung des Gesuches und die darüber ergangene Entscheidung sind in den besonderen Listen anzumerken.
+
+## Art. 7 § 27a
+<!-- {"label":"Art. 7 § 27a","id":"NOR12003504","since":"1947-02-18"} -->
+
+**Artikel VII: Schlußbestimmungen.**
+§ 27a. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 20 des BVG, BGBl. Nr. 25/1947)
+
+## Art. 7 § 28
+<!-- {"label":"Art. 7 § 28","id":"NOR12003505","since":"1947-02-18"} -->
+
+§ 28. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 20 des BVG, BGBl. Nr. 25/1947)
+
+## Art. 7 § 29
+<!-- {"label":"Art. 7 § 29","id":"NOR12003506","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+
+§ 29. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
