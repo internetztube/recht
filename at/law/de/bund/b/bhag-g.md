@@ -197,6 +197,34 @@ language_status: "official"
 (3) In dringenden Fällen kann schriftlich, telegraphisch, mittels Telefax oder auf geeignetem elektronischen Wege abgestimmt werden, ohne dass der Aufsichtsrat zu einer Sitzung zusammentritt (Rundlaufverfahren), wenn kein Mitglied des Aufsichtsrates innerhalb der vom Vorsitzenden festzulegenden Frist von mindestens drei Arbeitstagen nach Versendung der Unterlagen gegen dieses Verfahren widerspricht.
 (4) Im Rundlaufverfahren kommt ein Beschluss zustande, wenn alle Aufsichtsratsmitglieder zur Stimmabgabe eingeladen wurden und innerhalb der vom Vorsitzenden bestimmten Frist mindestens die Hälfte der Mitglieder, darunter der Vorsitzende oder sein Stellvertreter ihre Stimme abgegeben haben. Die Vertretung durch andere Aufsichtsratsmitglieder ist im Rundlaufverfahren nicht zulässig.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR40054356","since":"2004-05-01","amended_by":"BGBl. I Nr. 93/2004"} -->
+
+**Aufgaben und Befugnisse des Aufsichtsrates**
+§ 17. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Die Mitglieder des Aufsichtsrates sind der Buchhaltungsagentur gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden. Die Weisungs- und Aufsichtsbefugnisse des Bundesministers für Finanzen bleiben unberührt.
+(2) Der Aufsichtsrat kann vom Geschäftsführer jederzeit einen Bericht über die Angelegenheiten der Buchhaltungsagentur verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn insgesamt drei Aufsichtsratsmitglieder das Verlangen unterstützen. Der Vorsitzende des Aufsichtsrates kann einen Bericht auch ohne Unterstützung eines anderen Mitglieds verlangen.
+(3) Der Aufsichtsrat kann die Bücher und Schriften der Buchhaltungsagentur sowie die Vermögensgegenstände, namentlich die Anstaltskasse und die Bestände an Wertpapieren einsehen und prüfen, er kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
+(4) Der Aufsichtsrat hat den Bundesminister für Finanzen unverzüglich und schriftlich zu informieren, wenn das Wohl der Buchhaltungsagentur es erfordert.
+(5) Dem Aufsichtsrat obliegen insbesondere folgende Aufgaben:
+- 1. Prüfung des vom Geschäftsführer erstellten Geschäftsführungskonzeptes und Jahresbudgets sowie Empfehlung bezüglich deren Genehmigung an den Bundesminister für Finanzen;
+- 2. Prüfung der Kalkulation der Entgelte für Leistungen gemäß § 2 Abs. 2 und Empfehlung bezüglich deren Festsetzung durch den Bundesminister für Finanzen;
+- 3. Erstattung von Vorschlägen an den Bundesminister für Finanzen zur Bestellung des Abschlussprüfers des Jahresabschlusses;
+- 4. Prüfung des Jahresabschlusses und des Lageberichtes der Buchhaltungsagentur und Berichterstattung darüber an den Bundesminister für Finanzen;
+- 5. Beschlussfassung über den Vorschlag an den Bundesminister für Finanzen zur Feststellung des Bilanzgewinnes oder -verlustes und zur Entlastung des Geschäftsführers;
+- 6. Vorschlag an den Bundesminister für Finanzen betreffend die Verwendung des Jahresergebnisses;
+- 7. Entgegennahme von Jahres-, Quartals- und Sonderberichten der Buchhaltungsagentur;
+- 8. Genehmigung der Kollektivverträge und von Betriebsvereinbarungen der Buchhaltungsagentur;
+- 9. Genehmigung einer Geschäftsordnung für den Geschäftsführer, in der neben den Erfordernissen gemäß § 8 Abs. 3 insbesondere Betragsgrenzen für Investitionen, die Gewährung von Darlehen, die Aufnahme von Krediten und Abschluss von Dienstverträgen und sonstigen Verträgen festzulegen sind, ab denen die Zustimmung des Aufsichtsrates einzuholen ist;
+- 10. Zustimmung zur Erteilung von Prokura durch den Geschäftsführer;
+- 11. Beschlussfassung über die Antragstellung an den Bundesminister für Finanzen zur Abberufung des Geschäftsführers mit zwei Drittel Mehrheit;
+- 12. Genehmigung des Erwerbes und der Veräußerung von Beteiligungen, Unternehmen und Betrieben;
+- 13. Genehmigung der Gewährung von Erfolgsprämien für den Geschäftsführer und Genehmigung der Gewährung von Erfolgsprämien und Pensionszusagen an leitende Angestellte;
+- 14. Beschlussfassung über die Antragstellung an den Bundesminister für Finanzen auf Genehmigung der Geschäftsordnung des Aufsichtsrates;
+- 15. Vertretung der Buchhaltungsagentur beim Abschluss von Rechtsgeschäften mit dem Geschäftsführer;
+- 16. Vertretung der Buchhaltungsagentur in Rechtstreitigkeiten mit dem Geschäftsführer.
+(6) Im Bericht des Aufsichtsrates gemäß Abs. 5 Z 4 an den Bundesminister für Finanzen ist mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Buchhaltungsagentur während des Geschäftsjahres geprüft hat, und ob diese Prüfungen oder die Abschlussprüfung zu wesentlichen Beanstandungen Anlass gegeben haben.
+(7) Die Mitglieder des Aufsichtsrates gemäß § 14 Abs. 1 Z 1 und 2 sind gegenüber dem Bundesminister für Finanzen und gegenüber den sie entsendenden Organen über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40051491","since":"2004-05-01"} -->
 
@@ -274,6 +302,15 @@ language_status: "official"
 § 24. (1) Die Buchhaltungsagentur ist Hoheitsbetrieb im Sinne des § 2 Abs. 5 des Körperschaftsteuergesetzes 1988, BGBl. Nr. 401. Alle dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen finden auch auf die Buchhaltungsagentur Anwendung, soweit sie in Erfüllung ihrer Aufgaben gemäß § 2 Abs. 1 bis 3 tätig wird. Die Buchhaltungsagentur ist von den Verwaltungsabgaben befreit.
 (2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und Vollmachten sind von den Stempelgebühren befreit.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR40054357","since":"2004-05-01","amended_by":"BGBl. I Nr. 93/2004"} -->
+
+**Kollektivvertragsfähigkeit**
+§ 25. (1) Die Buchhaltungsagentur ist als Arbeitgeber für ihre Arbeitnehmer und die allfälliger Tochtergesellschaften kollektivvertragsfähig.
+(2) Der Geschäftsführer hat unverzüglich die notwendigen Verhandlungen zum Abschluss eines Kollektivvertrages für ab dem 1. Mai 2004 in ein Arbeitsverhältnis zur Buchhaltungsagentur eintretende Bedienstete, mit dem Ziel bis 30. Juni 2006 abzuschließen, zu führen. Der Abschluss des Kollektivvertrages erfolgt nach Zustimmung durch den Aufsichtsrat.
+(3) Kollektivverträge und Betriebsvereinbarungen sind auf die Bediensteten gemäß § 21 Abs. 1 nicht anzuwenden.
+(4) Auf nach ihrer Errichtung in ein Arbeitsverhältnis eintretende Arbeitnehmer der Buchhaltungsagentur finden die für private Arbeitsverhältnisse geltenden arbeitsrechtlichen Rechtsvorschriften Anwendung.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40051499","since":"2004-05-01"} -->
 
@@ -310,6 +347,12 @@ language_status: "official"
 
 **Personenbezogene Bezeichnungen**
 § 30. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40054358","since":"2004-05-01","amended_by":"BGBl. I Nr. 93/2004"} -->
+
+**In-Kraft-Treten**
+§ 31. Dieses Bundesgesetz tritt mit 1. Mai 2004 in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40051505","since":"2004-05-01"} -->
