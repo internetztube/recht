@@ -298,7 +298,7 @@ des überlebenden Ehegatten das 60fache der jeweiligen Höchstbeitragsgrundlage 
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40031433","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40031434","since":"2002-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Haushaltszulage zu berücksichtigen gewesen ist.
@@ -396,27 +396,27 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 (2) Die Bestimmungen des § 12 Abs. 2 bis 5 gelten sinngemäß.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40020593","since":"2000-10-01"} -->
+<!-- {"label":"§ 22","id":"NOR40031435","since":"2002-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Abfertigung des überlebenden Ehegatten und der Waise**
 § 22. (1) Dem überlebenden Ehegatten und der Waise eines verstorbenen Beamten gebührt eine Abfertigung, wenn sie keinen Anspruch auf Versorgungsgenuss haben.
 (2) Der überlebende Ehegatte hat keinen Anspruch auf Abfertigung, wenn für ihn ein Anspruch auf Witwen- oder Witwerversorgung aus einer früheren Ehe wieder auflebt.
-(3) Die Waise hat keinen Anspruch auf Abfertigung, wenn sie am Sterbetag des Beamten bei der Bemessung der Haushaltszulage nicht zu berücksichtigen gewesen ist. Dies gilt nicht für eine nachgeborene Waise.
+(3) Die Waise hat keinen Anspruch auf Abfertigung, wenn sie am Sterbetag des Beamten bei der Bemessung der Kinderzulage nicht zu berücksichtigen gewesen ist. Dies gilt nicht für eine nachgeborene Waise.
 (4) Die Abfertigung des überlebenden Ehegatten beträgt
 - a) nach einem im Dienststand verstorbenen Beamten für jedes Jahr der ruhegenussfähigen Gesamtdienstzeit das Zweifache, höchstens jedoch das Zwanzigfache des ruhegenussfähigen Monatsbezuges des Beamten; bei einer ruhegenussfähigen Gesamtdienstzeit von weniger als einem Jahr gebührt eine Abfertigung in der Höhe des ruhegenussfähigen Monatsbezuges des Beamten,
 - b) nach einem im Ruhestand verstorbenen Beamten das Dreieinhalbfache des ruhegenussfähigen Monatsbezuges des Beamten.
 (5) Die Abfertigung einer Halbwaise beträgt 20 vH, die Abfertigung einer Vollwaise 50 vH der für den überlebenden Ehegatten vorgesehenen Abfertigung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40020594","since":"2000-10-01"} -->
+<!-- {"label":"§ 23","id":"NOR40031438","since":"2002-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Abschnitt IV**
 **Gemeinsame Bestimmungen für Beamte des Ruhestandes und Hinterbliebene**
-**Haushaltszulage**
-§ 23. (1) Dem Beamten, der Anspruch auf Ruhegenuss hat, gebührt die Haushaltszulage nach den für die Beamten des Dienststandes geltenden Vorschriften.
-(2) Dem überlebenden Ehegatten, dessen Haushalt ein Kind des Beamten angehört, das nach den für die Beamten des Dienststandes geltenden Vorschriften bei der Bemessung der Haushaltszulage zu berücksichtigen wäre, gebührt zum Witwen- oder Witwerversorgungsgenuss die Haushaltszulage, die dem Beamten gebühren würde, wenn er nicht gestorben wäre.
-(3) Der Waise gebührt zum Waisenversorgungsgenuss eine Zulage im Ausmaß der für ein Kind vorgesehenen Haushaltszulage.
-(4) Eine Zulage nach den Abs. 2 oder 3 gebührt insoweit nicht, als der überlebende Ehegatte oder die Waise eine Haushaltszulage oder eine gleichartige Zulage von einer anderen Stelle erhält.
+**Kinderzulage**
+§ 23. (1) Dem Beamten, der Anspruch auf Ruhegenuss hat, gebührt die Kinderzulage nach den für die Beamten des Dienststandes geltenden Vorschriften.
+(2) Dem überlebenden Ehegatten, dessen Haushalt ein Kind des Beamten angehört, das nach den für die Beamten des Dienststandes geltenden Vorschriften bei der Bemessung der Kinderzulage zu berücksichtigen wäre, gebührt zum Witwen- oder Witwerversorgungsgenuss die Kinderzulage, die dem Beamten gebühren würde, wenn er nicht gestorben wäre. Dies gilt nicht, wenn das Kind Anspruch auf Waisenversorgung hat.
+(3) Der Waise gebührt zum Waisenversorgungsgenuss eine Zulage im Ausmaß der für ein Kind vorgesehenen Kinderzulage.
+(4) Eine Zulage nach den Abs. 2 oder 3 gebührt insoweit nicht, als der überlebende Ehegatte oder die Waise eine Kinderzulage oder eine gleichartige Zulage von einer anderen Stelle erhält.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40020595","since":"2000-10-01"} -->
@@ -489,7 +489,7 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 (3) Ist der Fälligkeitstag ein Samstag, ein Sonntag oder ein gesetzlicher Feiertag, so ist am vorhergehenden Werktag auszuzahlen. Darüber hinaus ist eine vorzeitige Auszahlung nur zulässig, um verspätete Auszahlungen zu vermeiden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40020603","since":"2000-10-01"} -->
+<!-- {"label":"§ 32","id":"NOR40031440","since":"2002-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Auszahlung der Geldleistungen**
 § 32. (1) Geldleistungen sind dem Anspruchsberechtigten oder seinem gesetzlichen Vertreter nach den für den Zahlungsverkehr der Österreichischen Bundesbahnen geltenden Vorschriften im Inland zuzustellen. Sie können auf Verlangen des Anspruchsberechtigten oder seines gesetzlichen Vertreters auch auf ein Scheckkonto bei der Österreichischen Postsparkasse oder auf ein Girokonto bei einer anderen inländischen Kreditunternehmung überwiesen werden.
@@ -498,7 +498,7 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 - a) Über das Konto auf das die Geldleistungen überwiesen werden sollen, muss der Anspruchsberechtigte allein verfügungsberechtigt sein. Außer dem Anspruchsberechtigten kann jedoch seiner Gattin die Verfügungsberechtigung eingeräumt werden, wenn sie sich unwiderruflich verpflichtet, den Österreichischen Bundesbahnen Geldleistungen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind, bis zur Höhe jenes Betrages zu ersetzen, den sie nach dem Tod des Anspruchsberechtigten von dessen Konto abgehoben hat. Unter den gleichen Voraussetzungen kann die Verfügungsberechtigung auch dem Gatten einer Anspruchsberechtigten eingeräumt werden, sofern er Bundesbahnbeamter ist. Der Ersatz zu Unrecht empfangener Geldleistungen hat nach Maßgabe der Bestimmungen des § 36 Abs. 2 zu erfolgen.
 - b) Außerdem muss sich die Kreditunternehmung verpflichten, die wiederkehrenden Geldleistungen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind, den Österreichischen Bundesbahnen insoweit zu erstatten, als diese nicht gemäß lit. a vom weiteren Verfügungsberechtigten zu ersetzen sind.
 (4) Der Anspruchsberechtigte hat auf Verlangen innerhalb einer festzusetzenden angemessenen Frist amtliche Lebensbestätigungen beizubringen.
-(5) Der Anspruchsberechtigte, der seinen Wohnsitz oder gewöhnlichen Aufenthalt im Ausland hat, muss alljährlich bis längstens 1. März eine amtliche Lebensbestätigung nach dem Stand vom 1. Jänner desselben Jahres und, wenn er die Haushaltszulage bezieht, eine amtliche Bestätigung über seinen Familienstand, der Ruhegenussempfänger auch den Nachweis über den ungeänderten Besitz der österreichischen Staatsbürgerschaft den Österreichischen Bundesbahnen vorlegen. Der überlebende Ehegatte und der frühere Ehegatte, die ihren Wohnsitz oder gewöhnlichen Aufenthalt im Ausland haben, müssen außerdem alljährlich bis zu demselben Zeitpunkt eine amtliche Bestätigung darüber beibringen, dass sie nicht wieder geheiratet haben.
+(5) Der Anspruchsberechtigte, der seinen Wohnsitz oder gewöhnlichen Aufenthalt im Ausland hat, muss alljährlich bis längstens 1. März eine amtliche Lebensbestätigung nach dem Stand vom 1. Jänner desselben Jahres und, wenn er die Kinderzulage bezieht, eine amtliche Bestätigung über seinen Familienstand, der Ruhegenussempfänger auch den Nachweis über den ungeänderten Besitz der österreichischen Staatsbürgerschaft den Österreichischen Bundesbahnen vorlegen. Der überlebende Ehegatte und der frühere Ehegatte, die ihren Wohnsitz oder gewöhnlichen Aufenthalt im Ausland haben, müssen außerdem alljährlich bis zu demselben Zeitpunkt eine amtliche Bestätigung darüber beibringen, dass sie nicht wieder geheiratet haben.
 (6) Wenn die amtlichen Bestätigungen nicht rechtzeitig vorgelegt werden, ist bis zu ihrem Einlangen mit der Zahlung auszusetzen.
 
 ## § 33
