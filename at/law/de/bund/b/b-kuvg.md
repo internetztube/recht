@@ -1085,7 +1085,6 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 **Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
 § 84. Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 und 18 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verwirkung des Leistungsanspruches gemäß § 88,
-Ruhen des Leistungsanspruches bei Haft gemäß § 89 Abs. 1 Z 2,
 Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld gemäß § 90,
 Berücksichtigung von Erwerbseinkommen bei Leistungen gemäß § 91,
 Entziehung von Leistungsansprüchen gemäß § 99,
@@ -1093,7 +1092,6 @@ Erlöschen von Leistungsansprüchen gemäß § 100 Abs. 1 lit. a,
 Auszahlung der Leistungen gemäß § 104 Abs. 1,
 Aufgaben der Krankenversicherung für den Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit gemäß § 116 Abs. 1 Z 2,
 Leistungen der Krankenversicherung gemäß § 117 Z 1, 3 und Z 4 lit. d,
-Eintritt des Versicherungsfalles gemäß § 120 Abs. 1 Z 2 und 3,
 Ermächtigung für satzungsmäßige Mehrleistungen gemäß § 121 Abs. 3,
 Anrechnung von Zeiten auf die Wartezeit gemäß § 121 Abs. 4,
 Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung gemäß § 122,
@@ -1185,7 +1183,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 <!-- {"label":"§ 93","id":"NOR12117811","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
 
 **Bemessungsgrundlage**
-§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3 und 3a das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, und allfällige Teuerungszulagen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
+§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3 und 3a das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und leistungsorientierte Zuschläge, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
 (2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
 (3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 2600 S.
 (3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
