@@ -1039,7 +1039,7 @@ der allgemeinen Beitragsgrundlage.
 
 **Sondervorschriften über die Aufteilung des allgemeinen Beitrages.**
 § 53. (1) Der den Versicherten belastende Teil der allgemeinen Beiträge darf zusammen mit dem den Versicherten belastenden Teil des Beitrages zur Arbeitslosenversicherung 20 v. H. seiner Geldbezüge nicht übersteigen. Den Unterschiedsbetrag hat der Dienstgeber zu tragen.
-(2) Für Pflichtversicherte, die nur Anspruch auf Sachbezüge haben oder kein Entgelt erhalten, hat der Dienstgeber auch die auf den Pflichtversicherten entfallenden Beitragsteile (§§ 51 und 52) zu tragen. Für minderjährige Lehrlinge ist der allgemeine Beitrag in der Krankenversicherung während der ersten zwei Jahre der Lehrzeit vom Dienstgeber zur Gänze zu tragen.
+(2) Für Pflichtversicherte, die nur Anspruch auf Sachbezüge haben oder kein Entgelt erhalten, hat der Dienstgeber auch die auf den Pflichtversicherten entfallenden Beitragsteile (§§ 51 und 52) zu tragen.
 (3) Der Dienstnehmer hat die Beiträge zur Gänze zu entrichten,
 - a) wenn die Beiträge vom Dienstgeber, der die Vorrechte der Exterritorialität genießt oder dem im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind, nicht entrichtet werden,
 - b) wenn der Dienstgeber (Auftraggeber) im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
@@ -1094,6 +1094,15 @@ für 1997: 49 S)
 **Beitragspflicht während einer Arbeitsunfähigkeit.**
 § 57. (1) Für die Dauer einer durch Krankheit hervorgerufenen gemeldeten Arbeitsunfähigkeit oder eines Anspruches auf Wochengeld sind allgemeine Beiträge nur zu entrichten, wenn und solange der (die) Versicherte während einer solchen Zeit Entgelt im Sinne des § 49 fortbezieht.
 (2) Für Versicherte ohne Entgelt, die nach § 138 Abs. 2 vom Anspruch auf Krankengeld ausgeschlossen sind, sind die allgemeinen Beiträge auch für die Dauer einer durch Krankheit hervorgerufenen Arbeitsunfähigkeit weiter zu entrichten.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR12113121","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+**Beiträge in der Krankenversicherung der Lehrlinge**
+§ 57a. Für Lehrlinge ist jener Teil des allgemeinen Beitrages gemäß § 51 Abs. 1 Z 1 und des Zusatzbeitrages gemäß § 51b Abs. 1, der
+- 1. für die Dauer der ersten zwei Jahre der Lehrzeit auf den Versicherten und
+- 2. für die Dauer der ersten drei Jahre der Lehrzeit auf den Dienstgeber
+entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12115854","since":"1997-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
