@@ -158,7 +158,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (2) Die Bodenklimazahl gibt das Verhältnis der natürlichen Ertragsfähigkeit der in Betracht gezogenen Flächen zu der ertragsfähigsten Bodenfläche des Bundesgebietes mit der Wertzahl 100 an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40047694","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 17","id":"NOR40053619","since":"2004-07-15","amended_by":"BGBl. I Nr. 72/2004"} -->
 
 § 17. (1) Die Vorschriften des Bodenschätzungsgesetzes vom 16. Oktober 1934, Deutsches RGBl. I S. 1050, sowie die hiezu ergangenen Durchführungsvorschriften, insbesondere die Durchführungsbestimmungen zum Bodenschätzungsgesetz vom 12. Februar 1935, Deutsches RGBl. I S. 198, samt Berichtigung hiezu vom 22. Februar 1935, Deutsches RGBl. I S. 276, und die Verordnung über die Offenlegung der Ergebnisse der Bodenschätzung vom 31. Jänner 1936, Deutsches RGBl. I S. 120, werden unbeschadet der Bestimmungen der Absätze 2 bis 4 aufgehoben.
 (2) Die Bestimmungen der §§ 13 bis 16 dieses Bundesgesetzes finden auch für die nach den im Abs. 1 angeführten Rechtsvorschriften ermittelten Bodenschätzungsergebnisse Anwendung.
@@ -166,6 +166,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (4) Bis zur Kundmachung der Musterstücke nach § 5 - längstens jedoch bis 31. Dezember 1973 - sind erforderliche Nachschätzungen nach den im Abs. 1 angeführten Rechtsvorschriften unter Beachtung der Bestimmungen des Abs. 3 dritter Satz durchzuführen.
 (5) Die Bestimmungen des § 2 Abs. 3 wirken erstmalig auf den Beginn jenes Kalenderjahres, das den Kundmachungen der Musterstücke gemäß § 5 folgt.
 (6) Die Änderungen in § 4 Abs. 2 und 3 und § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. Mai 2004 in Kraft. Personen, die im Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 124/2003 Mitglieder eines Landesschätzungsbeirates sind, bleiben bis zu ihrer Abberufung weiterhin im Amt.
+(7) § 4 Abs. 2 Z 1, § 4 Abs. 3 sowie § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2004 treten mit 1. Mai 2004 in Kraft. Personen, die im Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 72/2004 Mitglieder eines Landesschätzungsbeirates sind, bleiben bis zu ihrer Abberufung weiterhin im Amt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12045073","since":"1970-08-07"} -->
