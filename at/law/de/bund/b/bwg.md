@@ -2531,7 +2531,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40033478","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 93","id":"NOR40033127","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **XIX. Einlagensicherung und Anlegerentschädigung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 2a durchführen, haben der Sicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Sicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2 und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen gemäß Abs. 2a; § 7 Abs. 2 ist anzuwenden.
@@ -3019,7 +3019,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40028734","since":"2002-03-27","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 107","id":"NOR40033128","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3058,6 +3058,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (29) § 26b Abs. 3 und Abs. 4, § 70 Abs. 1 Z 3 und Z 4 letzter Halbsatz, § 70a Abs. 2, § 77a Abs. 1 erster Satz, § 78 Abs. 8 und 9 und § 79 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 1. April 2002 in Kraft.
 (30) (Verfassungsbestimmung) § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 1. April 2002 in Kraft.
 (31) § 1 Abs. 1 Z 20, § 2 Z 58, § 3 Abs. 6, § 5 Abs. 4, § 9 Abs. 1, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 2. April 2002 in Kraft und § 103 Z 21 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 außer Kraft.
+(32) § 1 Abs. 1 Z 21, § 2 Z 59, § 3 Abs. 6 und 7, § 5 Abs. 5, § 69, § 70 Abs. 4, § 93 Abs. 2a Z 3 und 4 und § 93 Abs. 3d Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
