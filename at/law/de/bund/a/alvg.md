@@ -909,7 +909,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40051211","since":"2004-04-28","amended_by":"BGBl. I Nr. 28/2004"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40053751","since":"2004-07-15","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -985,6 +985,9 @@ Strafbestimmungen
 (73) § 27 in der Fassung der Bundesgesetze BGBl. I Nr. 71/2003 und BGBl. I Nr. 128/2003 tritt mit 1. Jänner 2004 in Kraft und gilt für Ansprüche auf Altersteilzeitgeld auf Grund von Vereinbarungen, deren Laufzeit nach dem 31. Dezember 2003 beginnt. Für Ansprüche auf Altersteilzeitgeld, die vor dem Ablauf des 31. Dezember 2003 erfolgreich geltend gemacht wurden, gilt § 27 in der bisher anzuwendenden Fassung weiter.
 (74) § 12, § 16 Abs. 1 und § 36a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 treten mit 1. Jänner 2004 in Kraft.
 (75) § 7 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2004 tritt mit 1. Mai 2004 in Kraft und gilt für Geltendmachungen nach dem 30. April 2004.
+(76) Die §§ 15 Abs. 1 Z 2 und Abs. 3 Z 4, 22 Abs. 3, 23 Abs. 3, 25 mit Ausnahme des Abs. 2, 33 Abs. 1 und 4, 39a Abs. 1 und 66a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
+(77) Die §§ 12 Abs. 3, 21a und 25 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft und gelten für die Beurteilung von Sachverhalten, die sich nach Ablauf des 31. Juli 2004 ereignet haben. Auf Sachverhalte, die sich vor dem 1. August 2004 ereignet haben, sind diese Bestimmungen in der bis zum Ablauf des 31. Juli 2004 geltenden Fassung weiter anzuwenden.
+(78) Die §§ 9, 10, 11, 14 Abs. 4, 17, 26 Abs. 1 Z 1, 40 Abs. 3, 43a Abs. 1, 45, 46 und 71 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. Jänner 2005 in Kraft und gelten für die Beurteilung von Sachverhalten, die sich nach Ablauf des 31. Dezember 2004 ereignet haben. Auf Sachverhalte, die sich vor dem 1. Jänner 2005 ereignet haben, sind diese Bestimmungen in der bis zum Ablauf des 31. Dezember 2004 geltenden Fassung weiter anzuwenden.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40044069","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
