@@ -376,6 +376,16 @@ Urlaubs- und Abfertigungskarte
 - 1. Das Bauarbeiter-Urlaubsgesetz 1957, BGBl. Nr. 128, in der Fassung der Bundesgesetze BGBl. Nr. 108/1958, 270/1961, 311/1964, 68/1966, 408/1968 und 317/1971.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40040311","since":"1998-07-01"} -->
+
+Übergangsbestimmungen
+§ 39a. (1) Für die Winterfeiertage im Zeitraum zwischen 24. Dezember 1996 und 6. Jänner 1997 gelten die Bestimmungen des Abschnitts IIIa sinngemäß mit der Maßgabe, daß der Anspruch auf Winterfeiertagsvergütung nach §§ 13i und 13j nur in einem um 50% reduzierten Ausmaß besteht.
+(2) Im Kalenderjahr 1996 erfolgt die Vorschreibung und Einhebung von Zuschlägen für die Vergütung der Winterfeiertage 1996/1997 beginnend mit dem Zuschlagszeitraum 96/07. Die Vorschreibung kann nach Maßgabe der technischen und administrativen Möglichkeiten der Urlaubs- und Abfertigungskasse auch für mehrere Zuschlagszeiträume gemeinsam erfolgen.
+(3) Für die Festsetzung des Zuschlags für das Geschäftsjahr 1996, das bis 31. März 1997 reicht, gilt § 13k Abs. 4 mit der Maßgabe, daß der für die Winterfeiertage 1996/1997 zu erwartende Aufwand auf Grund der durchschnittlichen Zahl der Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a und unter Berücksichtigung des Abs. 1 zu schätzen ist.
+(4) Im Kalenderjahr 1996 gilt hinsichtlich der Anwendung des § 6 Abs. 4, daß die darin als nicht anwartschaftsbegründend bezeichneten Beschäftigungswochen unter den Voraussetzungen des § 6 Abs. 1 bis 3 als Anwartschaftswochen gelten und für sie die Hälfte des Zuschlags für den Sachbereich der Urlaubsregelung zu entrichten ist.
+(5) Für die Betriebe der Wildbach- und Lawinenverbauung erfolgt die Vorschreibung und Einhebung der mit Verordnung BGBl. II Nr. 120/1998 festgesetzten Zuschläge für den Sachbereich der Winterfeiertagsregelung ab einschließlich dem Zuschlagszeitraum 98/7. Hinsichtlich der Anwendung des § 6 Abs. 4 und 5 für die Winterfeiertage 1998/1999 gilt für Arbeitnehmer in diesen Betrieben, daß als Kalenderjahr im Sinne des § 6 Abs. 4 und als erstes Kalenderjahr im Sinne des § 6 Abs. 5 jeweils das Jahr 1998 heranzuziehen ist.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
