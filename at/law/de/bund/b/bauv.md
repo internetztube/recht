@@ -1122,9 +1122,9 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 (8) Bei Vortrieben durch Sprengen sind Sprengstoffe einzusetzen, die in den Schwaden einen möglichst geringen Anteil von giftigen Gasen aufweisen, wie Emulsions-Slurrys.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40054938","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
+<!-- {"label":"§ 96","id":"NOR40055052","since":"2004-10-01","amended_by":"BGBl. II Nr. 358/2004"} -->
 
-Bewetterung
+**Bewetterung**
 § 96. (1) Bei Untertagebauarbeiten ist für eine ausreichende, gleichmäßige und möglichst zugfreie Belüftung (Bewetterung) der Arbeitsplätze und Verkehrswege zu sorgen. Die Bewetterung ist als ausreichend anzusehen, wenn
 - 1. ein Volumenanteil des Sauerstoffes in der Atemluft von mehr als 19% vorhanden ist,
 - 2. eine gefährliche oder in anderer Weise für die Gesundheit nachteilige Konzentration gesundheitsgefährdender Stoffe, wie Kohlenmonoxid, Stickoxid, Schwefeldioxid oder lungengängiger Quarz- oder Silikatstaub, im Sinne des § 21 Abs. 3 vermieden wird,
@@ -1137,16 +1137,16 @@ Bewetterung
 - 1. durch eine Erstmessung, die nach erfolgter Lüftungsinstallation, längstens aber bei einer Vortriebslänge des Tunnels oder Stollens von 70 m durchzuführen ist, und
 - 2. durch weitere Messungen, die in Abhängigkeit von den geologischen Verhältnissen und der vorangegangenen Messung, im Regelfall alle 2 Monate durchzuführen sind, zu kontrollieren. Über diese Messungen sind Aufzeichnungen zu führen.
 (6) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
-(7) Bei Sprengvortrieb müssen nach jedem Abschlag die Aufsichtsperson oder der gemäß § 4 Abs. 4 bestellte Arbeitnehmer der Arbeitsgruppe, die sich der Ortsbrust nähert, mit einer geeigneten Warneinrichtung ausgerüstet sein. Diese Warneinrichtung muß entweder beim Erreichen des in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarten Kurzzeitwertes für Kohlenmonoxid oder des entsprechenden Wertes für Stickstoffdioxid ein optisches und akustisches Warnsignal abgeben. Im Falle einer Warnung ist eine Annäherung an die Ortsbrust erst nach Absaugung des Gases möglichst an der Entstehungs- oder Austrittsstelle oder nach ausreichender Frischluftzufuhr zulässig.
+(7) (Anm.: aufgehoben durch BGBl. II Nr. 358/2004)
 (8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 und 2 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
 (9) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40054939","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
+<!-- {"label":"§ 97","id":"NOR40055053","since":"2004-10-01"} -->
 
-Elektrische Anlagen und Beleuchtung
+**Elektrische Anlagen und Beleuchtung**
 § 97. (1) Innerhalb von Untertagebauten müssen die elektrischen Anlagen und Betriebsmittel zusätzlich zu den für Baustellen geltenden SNT-Vorschriften auch jenen für feuchte und nasse Räume entsprechen.
-(2) Schalt- und Verteilerschränke müssen gegen Beschädigung geschützt aufgestellt und jederzeit zugänglich sein. Leitungen sind so zu verlegen, daß sie gegen mechanische Beschädigung geschützt sind. Zwischen Leitungen und metallischen oder ähnlich guten elektrischen Leitern muß ein ausreichender Abstand oder eine ausreichende zusätzliche Isolierung vorhanden sein. Bei Vortrieben durch Sprengarbeit mit elektrischer Zündung müssen die Zündleitungen zur Vermeidung einer gefährlichen Induktion in einem Abstand von mindestens 2,00 m von anderen elektrischen Leitungen verlegt oder zusätzlich ausreichend abgeschirmt sein.
+(2) Schalt- und Verteilerschränke müssen gegen Beschädigung geschützt aufgestellt und jederzeit zugänglich sein. Leitungen sind so zu verlegen, daß sie gegen mechanische Beschädigung geschützt sind. Zwischen Leitungen und metallischen oder ähnlich guten elektrischen Leitern muß ein ausreichender Abstand oder eine ausreichende zusätzliche Isolierung vorhanden sein.
 (3) Zur Erzielung eines einheitlichen Erdpotentials muß ein zusätzlicher Leiter aus Kupfer oder Stahl mit mindestens 50 mm2 Querschnitt unabhängig von der elektrischen Versorgungsleitung mitgeführt werden. Dieser Leiter ist in Abständen von nicht mehr als 100 m mit vorhandenen metallischen Leitern, wie Rohrleitungen und Schienen, elektrisch leitend zu verbinden und über Tage fachgemäß zu erden.
 (4) Leuchten müssen strahlwassergeschützt ausgeführt und dort, wo sie der Gefahr einer mechanischen Beschädigung ausgesetzt sind, insbesondere im Vortriebsbereich, gegen diese geschützt sein. Leuchten und elektrische Betriebsmittel, wie Lampen und Werkzeuge, die bei ihrer Verwendung in der Hand gehalten werden, dürfen nur an Steckvorrichtungen angeschlossen werden, die mit Fehlerstromschutzschaltung mit einem Auslösestrom von nicht mehr als 30 mA, mit Schutzkleinspannung oder mit einem Schutztrenntrafo betrieben werden.
 (5) Es dürfen, ausgenommen in abgeschlossenen elektrischen Betriebsräumen, nur Transformatoren mit Luftkühlung oder mit Kühlmitteln, die auch bei einem Brand keine gefahrbringenden Gase oder Dämpfe entwickeln, aufgestellt werden.
