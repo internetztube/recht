@@ -623,7 +623,7 @@ Abschnitt VIII
 § 33. Mit dem Inkrafttreten dieses Bundesgesetzes treten die Verordnung über ausländische Arbeitnehmer vom 23. Jänner 1933, deutsches RGBl. I S. 26, und die hiezu ergangenen Durchführungsvorschriften sowie die Bestimmung des § 258 des Gesetzes über Arbeitsvermittlung und Arbeitslosenversicherung vom 16. Juli 1927, deutsches RGBl. I S. 187, außer Kraft.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12112338","since":"1996-12-31","amended_by":"BGBl. Nr. 776/1996"} -->
+<!-- {"label":"§ 34","id":"NOR12112605","since":"1997-07-15","amended_by":"BGBl. I Nr. 78/1997"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -644,6 +644,7 @@ Abschnitt VIII
 (16) § 1 Abs. 2 lit. f, § 2 Abs. 2 lit. c, § 3 Abs. 1, 2, 5, 6 und 8, § 9 Abs. 5, § 13b Abs. 2, § 18 Abs. 1 und Abs. 3 bis 8 sowie 11 bis 14 (Anm.: in der Aufzählung fehlt die Überschrift zu § 18), § 19 Abs. 1, 2 und 5, § 20 Abs. 1 und 6, § 25, § 28 Abs. 1 Z 1 lit. a und b sowie § 28 Abs. 1 Z 2 lit. a und b in der Fassung des Bundesgesetzes BGBl. Nr. 895/1995 treten mit 1. Juni 1996 in Kraft.
 (17) § 1 Abs. 2 lit. l, § 3 Abs. 5, § 4 Abs. 6 Z 4 und Abs. 11, § 4b Abs. 2, § 14a Abs. 1, § 18 Abs. 2 und 11, § 20 Abs. 5, § 27 Abs. 5, § 28a Abs. 1, § 31a und § 32 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 2. Juni 1996 in Kraft.
 (18) § 28b in der Fassung des Bundesgesetzes BGBl. Nr. 776/1996 tritt mit 1. Jänner 1997 in Kraft.
+(19) § 1 Abs. 2 und 4, § 2 Abs. 3 lit. b, c und d, § 3 Abs. 1, 2, 3, 5, 6, 9 und 10, § 4 Abs. 3, 4, 5, 6 und 11, § 4b Abs. 1, 3 und 4, § 4c, § 5, § 11 Abs. 3, § 12, § 12a Abs. 3, § 13b Abs. 1 und 2, § 14a Abs. 1 Z 3, 4 und 5, § 18 Abs. 3, 4 und 12 bis 16, § 19 Abs. 9, § 20 Abs. 2, § 20a, § 20b Abs. 4, § 24, § 27 Abs. 4, § 27a Abs. 2, § 28 Abs. 1 Z 1, 2, 4 und 5 sowie Abs. 6, § 32 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1997 treten mit 1. Jänner 1998 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
