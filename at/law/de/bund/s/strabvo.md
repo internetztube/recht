@@ -253,14 +253,14 @@ nicht überschreiten.
 (8) Bei Laufstegen im Bereich von Abstellanlagen gelten Abs. 6 und 7 sinngemäß.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40005338","since":"2000-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40005511","since":"2002-07-01"} -->
 
-Fahrsignalanlagen
+**Fahrsignalanlagen**
 § 20. (1) Fahrsignalanlagen dienen der Regelung des Straßenbahnverkehrs.
 (2) Fahrsignalanlagen müssen so gebaut sein, daß sie die für sie bestimmten Aufträge eindeutig erfassen, bestimmungsgemäß verarbeiten und durch Geber als Signal abgeben.
 (3) Fahrsignalanlagen gemäß Anlage 2 Punkt 3 müssen im betriebsbedingt notwendigen Umfang vorhanden sein, insbesondere an Stellen, an denen
 - 1. der Fahrzeugführer Aufträge erhalten soll, die von den Anordnungen der Verkehrslichtsignale für andere Verkehrsteilnehmer abweichen,
-- 2. (Anm.: tritt mit 1. 7. 2002 in Kraft)
+- 2. eingleisige Streckenabschnitte im Zweirichtungsbetrieb befahren werden; dabei muß die Fahrsignalanlage so geschaltet sein, daß der Abschnitt jeweils nur für eine Richtung freigegeben und die freigegebene Richtung nur bei unbesetztem Abschnitt gewechselt werden kann.
 (4) Werden Fahrsignalanlagen über den Phasenablauf von Verkehrslichtsignalanlagen gesteuert, muß in allen Teilen der Gesamtanlage die gleiche Sicherungsmaßnahme angewendet werden.
 
 ## § 21
@@ -675,11 +675,11 @@ zu beachten.
 § 51. Personenfahrzeuge sowie Dienstfahrzeuge mit eigenem Antrieb müssen mindestens einen Verbandkasten und einen tragbaren Feuerlöscher mitführen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40005370","since":"2000-07-01"} -->
+<!-- {"label":"§ 52","id":"NOR40005521","since":"2002-07-01"} -->
 
-VI. ABSCHNITT
-Betrieb
-Fahrordnung
+**VI. ABSCHNITT**
+**Betrieb**
+**Fahrordnung**
 § 52. (1) Ein Zug darf einem anderen nur in einem solchen Abstand folgen, daß er auch bei ungünstigen Betriebsverhältnissen, insbesondere bei unvermutetem Halten des vorausfahrenden Zuges rechtzeitig zum Halten gebracht werden kann. Dieser Abstand muß
 - 1. bei Fahren auf Sicht durch den Fahrzeugführer,
 - 2. bei Fahren auf Signal durch Zugsicherungsanlagen gemäß § 21 gewährleistet sein.
@@ -694,8 +694,9 @@ Fahrordnung
 - 3. bei Betriebsstörungen unter Beachtung der Betriebsvorschriften.
 (4) Auf zweigleisigen Strecken ist im Regelfall rechts zu fahren.
 (5) Eingleisige Streckenabschnitte dürfen nicht gleichzeitig in beiden Richtungen befahren werden. Dies ist sicherzustellen
-- 1. (Anm.: tritt mit 1. 7. 2002 in Kraft)
-- 2. bei Fahren auf Signal durch Zugsicherungsanlagen gemäß § 21. Bei vorübergehend eingleisigem Betrieb kann diese Forderung auch durch andere Maßnahmen erfüllt werden.
+- 1. bei Fahren auf Sicht durch abhängiggeschaltete Fahrsignalanlagen gemäß § 20 Abs. 3 Z 2,
+- 2. bei Fahren auf Signal durch Zugsicherungsanlagen gemäß § 21.
+Bei vorübergehend eingleisigem Betrieb kann diese Forderung auch durch andere Maßnahmen erfüllt werden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40005371","since":"2000-07-01"} -->
