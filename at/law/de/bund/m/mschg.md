@@ -13,9 +13,9 @@ language_status: "official"
 # Mutterschutzgesetz 1979
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12110923","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 1","id":"NOR40052547","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-**Abschnitt I**
+**Abschnitt 1**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für
 - 1. Dienstnehmerinnen,
@@ -27,19 +27,18 @@ language_status: "official"
 (4) Die in diesem Bundesgesetz für Dienstnehmerinnen getroffenen Regelungen gelten auch für weibliche Lehrlinge, die für Dienstgeber getroffenen Regelungen auch für Auftraggeber im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12099208","since":"1979-06-01"} -->
+<!-- {"label":"§ 2","id":"NOR40052548","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-§ 2. Abschnitt II dieses Bundesgesetzes gilt
-- 1. für Dienstnehmerinnen, die in einem der in § 18 genannten Dienstverhältnisse stehen, mit den in Abschnitt III vorgesehenen Abweichungen;
-- 2. für die in privaten Haushalten beschäftigten Dienstnehmerinnen mit den in Abschnitt IV vorgesehenen Abweichungen;
-- 3. für Heimarbeiterinnen mit den in Abschnitt V vorgesehenen Abweichungen.
-(BGBl. Nr. 342/1978, Art. I Z 2)
+§ 2. Abschnitte 2 bis 7 dieses Bundesgesetzes gelten
+- 1. für Dienstnehmerinnen, die in einem der in § 18 genannten Dienstverhältnisse stehen, mit den in Abschnitt 8 vorgesehenen Abweichungen;
+- 2. für die in privaten Haushalten beschäftigten Dienstnehmerinnen mit den in Abschnitt 9 vorgesehenen Abweichungen;
+- 3. für Heimarbeiterinnen mit den in Abschnitt 10 vorgesehenen Abweichungen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40022381","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 2a","id":"NOR40052549","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Abschnitt II
-Allgemeine Bestimmungen
+Abschnitt 2
+Evaluierung
 Ermittlung, Beurteilung und Verhütung von Gefahren, Pflichten des
 Dienstgebers
 § 2a. (1) Der Dienstgeber hat bei der Beschäftigung von Dienstnehmerinnen über die nach dem ArbeitnehmerInnenschutzgesetz - ASchG, BGBl. Nr. 450/1994, vorgesehenen Pflichten hinaus für Arbeitsplätze, an denen Frauen beschäftigt werden, die Gefahren für die Sicherheit und Gesundheit von werdenden und stillenden Müttern und ihre Auswirkungen auf die Schwangerschaft oder das Stillen zu ermitteln und zu beurteilen.
@@ -75,9 +74,11 @@ zu erfolgen.
 (2) Ist eine Änderung der Arbeitsbedingungen aus objektiven Gründen nicht möglich oder dem Dienstgeber oder der Dienstnehmerin nicht zumutbar, so ist die Dienstnehmerin auf einem anderen Arbeitsplatz zu beschäftigen. Besteht kein geeigneter Arbeitsplatz, so ist die Dienstnehmerin von der Arbeit freizustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12117698","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40052551","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Beschäftigungsverbote für werdende Mütter
+**Abschnitt 3**
+**Beschäftigungsverbote**
+**Beschäftigungsverbote für werdende Mütter**
 § 3. (1) Werdende Mütter dürfen in den letzten acht Wochen vor der voraussichtlichen Entbindung (Achtwochenfrist) nicht beschäftigt werden.
 (2) Die Achtwochenfrist (Abs. 1) ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung früher oder später als im Zeugnis angegeben, so verkürzt oder verlängert sich diese Frist entsprechend.
 (3) Über die Achtwochenfrist (Abs. 1) hinaus darf eine werdende Mutter auch dann nicht beschäftigt werden, wenn nach einem von ihr vorgelegten Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung gefährdet wäre.
@@ -85,7 +86,7 @@ Beschäftigungsverbote für werdende Mütter
 (5) Allfällige Kosten für einen weiteren Nachweis der Schwangerschaft und des voraussichtlichen Zeitpunktes der Entbindung, der vom Dienstgeber verlangt wird, hat der Dienstgeber zu tragen.
 (6) Der Dienstgeber ist verpflichtet, unverzüglich nach Kenntnis von der Schwangerschaft einer Dienstnehmerin (Heimarbeiterin) oder, wenn er eine ärztliche Bescheinigung darüber verlangt hat (Abs. 4), unverzüglich nach Vorlage dieser Bescheinigung dem zuständigen Arbeitsinspektorat schriftlich Mitteilung zu machen. Hiebei sind Name, Alter, Tätigkeit und der Arbeitsplatz der werdenden Mutter sowie der voraussichtliche Geburtstermin anzugeben. Ist der Betrieb vom Wirkungsbereich der Arbeitsinspektion ausgenommen, so hat der Dienstgeber die Mitteilung über die Schwangerschaft einer Dienstnehmerin an die gemäß § 35 Abs. 1 berufene Behörde zu richten. Eine Abschrift der Meldung an die Arbeitsinspektion oder die sonst zuständige Behörde ist der Dienstnehmerin (Heimarbeiterin) vom Dienstgeber zu übergeben. Ist in einem Betrieb eine eigene betriebsärztliche Betreuung eingerichtet, so hat der Dienstgeber auch den Leiter der betriebsärztlichen Betreuung über die Schwangerschaft einer Dienstnehmerin zu informieren.
 (7) Dienstgeber gemäß § 3 Abs. 2 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, sind darüber hinaus verpflichtet, dem zuständigen Arbeitsinspektorat den Wechsel des Beschäftigers einer schwangeren Dienstnehmerin oder die Tatsache des häufigen, kurzfristigen Wechsels anzuzeigen.
-(8) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Paß-Verordnung, BGBl. II Nr. 24/1997, die außerhalb der Arbeitszeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
+(8) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Paß-Verordnung, BGBl. II Nr. 470/2001, die außerhalb der Arbeitszeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40022382","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -176,13 +177,15 @@ Beschäftigungsverbote nach der Entbindung
 (4) Weiters kann die gemäß § 36 zuständige Verwaltungsbehörde die Einrichtung von Stillräumen vorschreiben, wenn es die Verhältnisse des Einzelfalls erfordern.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40022134","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40052553","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Kündigungs- und Entlassungsschutz
+**Abschnitt 4**
+**Kündigungs- und Entlassungsschutz, Entgelt**
+**Kündigungsschutz**
 § 10. (1) Dienstnehmerinnen kann während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nicht gekündigt werden, es sei denn, daß dem Dienstgeber die Schwangerschaft beziehungsweise Entbindung nicht bekannt ist.
 (2) Eine Kündigung ist auch rechtsunwirksam, wenn die Schwangerschaft beziehungsweise Entbindung dem Dienstgeber binnen fünf Arbeitstagen nach Ausspruch der Kündigung, bei schriftlicher Kündigung binnen fünf Arbeitstagen nach deren Zustellung, bekanntgegeben wird. Die schriftliche Bekanntgabe der Schwangerschaft beziehungsweise Entbindung ist rechtzeitig, wenn sie innerhalb der Fünftagefrist zur Post gegeben wird. Wendet die Dienstnehmerin die Schwangerschaft beziehungsweise Entbindung innerhalb der Fünftagefrist ein, so hat sie gleichzeitig durch eine Bestätigung des Arztes die Schwangerschaft oder die Vermutung der Schwangerschaft nachzuweisen oder die Geburtsurkunde des Kindes vorzuweisen. Kann die Dienstnehmerin aus Gründen, die nicht von ihr zu vertreten sind, dem Dienstgeber die Schwangerschaft beziehungsweise Entbindung nicht innerhalb der Fünftagefrist bekanntgeben, so ist die Bekanntgabe rechtzeitig, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird.
 (3) Abweichend von den Abs. 1 und 2 kann eine Kündigung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des Gerichts eingeholt wurde. Der Dienstgeber hat gleichzeitig mit der Einbringung der Klage dem Betriebsrat hierüber Mitteilung zu machen. Die Zustimmung zur Kündigung ist nur dann zu erteilen, wenn der Dienstgeber das Dienstverhältnis wegen einer Einschränkung oder Stillegung des Betriebes oder der Stillegung einzelner Betriebsabteilungen nicht ohne Schaden für den Betrieb weiter aufrechterhalten kann oder wenn sich die Dienstnehmerin in der Tagsatzung zur mündlichen Streitverhandlung nach Rechtsbelehrung der Parteien durch den Vorsitzenden über den Kündigungsschutz nach diesem Bundesgesetz mit der Kündigung einverstanden erklärt. Nach Stillegung des Betriebes ist eine Zustimmung des Gerichts zur Kündigung nicht erforderlich.
-(4) Bei Inanspruchnahme einer Karenz im zweiten Lebensjahr des Kindes oder bei Teilzeitbeschäftigung im zweiten, dritten und vierten Lebensjahr des Kindes kann das Gericht die Zustimmung zur Kündigung, wenn die Klage auf Zustimmung zur Kündigung nach Ablauf des ersten Lebensjahres des Kindes gestellt wurde, auch dann erteilen, wenn der Dienstgeber den Nachweis erbringt, dass die Kündigung durch Umstände, die in der Person der Dienstnehmerin gelegen sind und die betrieblichen Interessen nachteilig berühren oder durch betriebliche Erfordernisse, die einer Weiterbeschäftigung der Dienstnehmerin entgegenstehen, begründet ist und die Aufrechterhaltung des Dienstverhältnisses dem Dienstgeber unzumutbar ist. Nimmt bei Verhinderung des in Karenz oder Teilzeitbeschäftigung befindlichen Vaters die Dienstnehmerin Karenz oder vereinbarte Teilzeitbeschäftigung in Anspruch, endet der Kündigungs- und Entlassungsschutz vier Wochen nach Ende dieser Karenz oder dieser Teilzeitbeschäftigung.
+(4) Bei Inanspruchnahme einer Karenz im zweiten Lebensjahr des Kindes oder bei Teilzeitbeschäftigung im zweiten, dritten und vierten Lebensjahr des Kindes kann das Gericht die Zustimmung zur Kündigung, wenn die Klage auf Zustimmung zur Kündigung nach Ablauf des ersten Lebensjahres des Kindes gestellt wurde, auch dann erteilen, wenn der Dienstgeber den Nachweis erbringt, dass die Kündigung durch Umstände, die in der Person der Dienstnehmerin gelegen sind und die betrieblichen Interessen nachteilig berühren oder durch betriebliche Erfordernisse, die einer Weiterbeschäftigung der Dienstnehmerin entgegenstehen, begründet ist und die Aufrechterhaltung des Dienstverhältnisses dem Dienstgeber unzumutbar ist.
 (5) Wurde einer Dienstnehmerin wegen Stilllegung des Betriebes gekündigt (Abs. 3) und nimmt dieser Betrieb bis zum Ablauf von vier Monaten nach der Entbindung der Dienstnehmerin seine Tätigkeit wieder auf, so ist die seinerzeitige Kündigung als rechtsunwirksam anzusehen, wenn die Dienstnehmerin dies beim Dienstgeber beantragt. Ein solcher Antrag muss innerhalb von zwei Monaten nach Wiederaufnahme der Tätigkeit des Betriebes gestellt werden. Mit der Antragstellung hat sich die Dienstnehmerin beim Dienstgeber zur Wiederaufnahme der Arbeit zu melden. Besteht zur Zeit der Antragstellung für die Dienstnehmerin ein Beschäftigungsverbot nach diesem Bundesgesetz (§ 3 Abs. 1 bis 3 und § 5 Abs. 1 und 2) oder nimmt die Dienstnehmerin eine Karenz (§ 15) in Anspruch, so hat sie dies dem Dienstgeber bei der Antragstellung mitzuteilen und nach Wegfall des Beschäftigungsverbotes beziehungsweise nach Beendigung der Karenz die Arbeit aufzunehmen.
 (6) Eine entgegen den Abs. 1 bis 4 ausgesprochene Kündigung ist rechtsunwirksam.
 (7) Eine einvernehmliche Auflösung des Dienstverhältnisses ist nur dann rechtswirksam, wenn sie schriftlich vereinbart wurde. Bei minderjährigen Dienstnehmerinnen muß dieser Vereinbarung überdies eine Bescheinigung eines Gerichts (§ 92 ASGG) oder einer gesetzlichen Interessenvertretung der Dienstnehmer beigeschlossen sein, aus der hervorgeht, daß die Dienstnehmerin über den Kündigungsschutz nach diesem Bundesgesetz belehrt wurde.
@@ -201,17 +204,18 @@ Kündigungs- und Entlassungsschutz
 § 11. Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975) einer Ausländerin wird im Falle der Schwangerschaft und der Entbindung bis zu dem Zeitpunkt gehemmt, in dem ihr Dienstverhältnis nach den §§ 10 Abs. 1, 3 und 4, 10a Abs. 1, 15 Abs. 4, 15a Abs. 5, 15d Abs. 1 erster Satz in Verbindung mit Abs. 5 und § 15h Abs. 11 und den dafür sonst geltenden gesetzlichen oder vertraglichen Bestimmungen rechtsgültig beendet werden kann.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12099219","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 12","id":"NOR40052555","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-§12. (1) Dienstnehmerinnen können während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nur nach vorheriger Zustimmung des Gerichts entlassen werden.
+**Entlassungsschutz**
+§ 12. (1) Dienstnehmerinnen können während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nur nach vorheriger Zustimmung des Gerichts entlassen werden.
 (2) Das Gericht darf die Zustimmung zur Entlassung nur erteilen, wenn die Dienstnehmerin
 - 1. die ihr auf Grund des Arbeitsverhältnisses obliegenden Pflichten schuldhaft gröblich verletzt, insbesondere wenn sie ohne einen rechtmäßigen Hinderungsgrund während einer den Umständen nach erheblichen Zeit die Arbeitsleistung unterläßt;
 - 2. im Dienst untreu ist oder sich in ihrer Tätigkeit ohne Wissen des Dienstgebers von dritten Personen unberechtigt Vorteile zuwenden läßt;
 - 3. ein Geschäfts- oder Betriebsgeheimnis verrät oder ohne Einwilligung des Dienstgebers ein der Verwendung im Betrieb (Haushalt) abträgliches Nebengeschäft betreibt;
 - 4. sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen den Dienstgeber, dessen im Betrieb (Haushalt) tätige oder anwesende Familienangehörige oder Dienstnehmer des Betriebes (Haushalts) zuschulden kommen läßt;
 - 5. sich einer gerichtlich strafbaren Handlung, die nur vorsätzlich begangen werden kann und mit einer mehr als einjährigen Freiheitsstrafe bedroht ist, oder einer mit Bereicherungsvorsatz begangenen gerichtlich strafbaren Handlung schuldig macht.
-(3) In den Fällen des Abs.2 Z1 und 4 ist der durch die Schwangerschaft bzw. durch die Entbindung der Dienstnehmerin bedingte außerordentliche Gemütszustand zu berücksichtigen.
-(4) In den Fällen des Abs.2 Z4 und 5 kann die Entlassung der Dienstnehmerin gegen nachträgliche Einholung der Zustimmung des Gerichts ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist die Entlassung rechtsunwirksam.
+(3) In den Fällen des Abs. 2 Z 1 und 4 ist der durch die Schwangerschaft bzw. durch die Entbindung der Dienstnehmerin bedingte außerordentliche Gemütszustand zu berücksichtigen.
+(4) In den Fällen des Abs. 2 Z 4 und 5 kann die Entlassung der Dienstnehmerin gegen nachträgliche Einholung der Zustimmung des Gerichts ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist die Entlassung rechtsunwirksam.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12117700","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
@@ -228,9 +232,11 @@ Kündigungs- und Entlassungsschutz
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40022137","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40052556","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+Abschnitt 5
 Karenz
+Anspruch auf Karenz
 § 15. (1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 5 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 5 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
 (2) Die Karenz muss mindestens drei Monate betragen.
 (3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 5 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate vor dem Ende dieser Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
@@ -317,8 +323,11 @@ Karenz bei Verhinderung des Vaters
 §15g. Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Betriebsgeschehnisse, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere Konkurs, Ausgleich, betriebliche Umstrukturierungen und Weiterbildungsmaßnahmen zu informieren.
 
 ## § 15h
-<!-- {"label":"§ 15h","id":"NOR40022212","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15h","id":"NOR40052558","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+Abschnitt 6
+Teilzeitbeschäftigung und Änderung der Lage der
+Arbeitszeit
 Teilzeitbeschäftigung
 § 15h. (1) Teilzeitbeschäftigung, ihr Beginn, ihre Dauer, ihr Ausmaß und ihre Lage sind zwischen Dienstgeber und Dienstnehmerin zu vereinbaren. In Betrieben, in denen ein für die Dienstnehmerin zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen der Dienstnehmerin den Verhandlungen beizuziehen.
 (2) Die Dienstnehmerin kann die Herabsetzung ihrer Arbeitszeit um mindestens zwei Fünftel ihrer gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit oder der vereinbarten wöchentlichen Arbeitszeit bis zum Ablauf des vierten Lebensjahres des Kindes in Anspruch nehmen, wenn im ersten und zweiten Lebensjahr des Kindes keine Karenz in Anspruch genommen wird. Nimmt gleichzeitig auch der Vater eine Teilzeitbeschäftigung im Anschluss an die Frist gemäß § 5 Abs. 1 in Anspruch, besteht Anspruch auf Teilzeitbeschäftigung nur bis zum Ablauf des zweiten Lebensjahres des Kindes. Bei gleichzeitiger Inanspruchnahme der Teilzeitbeschäftigung mit dem Vater kann die Teilzeitbeschäftigung der Dienstnehmerin über den Ablauf des zweiten Lebensjahres des Kindes hinaus um die Anzahl der Monate verlängert werden, um die der Vater seine Teilzeitbeschäftigung vor Ablauf des zweiten Lebensjahres verkürzt.
@@ -375,23 +384,24 @@ Dienst(Werks)wohnung
 § 16. Vereinbarungen, durch die der Anspruch der Dienstnehmerin auf eine beigestellte Dienst(Werks)wohnung oder sonstige Unterkunft berührt wird, müssen während der Dauer des Kündigungs- und Entlassungsschutzes gemäß §§ 10, 12, 15 Abs. 4, 15a Abs. 4 und 5, 15c Abs. 4, 15d Abs. 5 und 15g Abs. 10 und 11 um rechtswirksam zu sein, vor Gericht (§ 92 ASGG) nach Rechtsbelehrung der Dienstnehmerin getroffen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12099228","since":"1979-06-01"} -->
+<!-- {"label":"§ 17","id":"NOR40052571","since":"2004-06-23"} -->
 
-Auflegen des Gesetzes
-§ 17. Jeder Dienstgeber, der Dienstnehmerinnen beschäftigt, hat einen Abdruck dieses Bundesgesetzes im Betrieb an geeigneter, für die Dienstnehmerinnen leicht zugänglicher Stelle aufzulegen.
+**Auflegen des Gesetzes**
+§ 17. Jeder Dienstgeber, der Dienstnehmerinnen beschäftigt, hat einen Abdruck dieses Bundesgesetzes im Betrieb an geeigneter, für die Dienstnehmerinnen leicht zugänglicher Stelle aufzulegen oder den Dienstnehmerinnen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12110937","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 18","id":"NOR40052572","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Abschnitt III
-Sonderbestimmungen für Bedienstete in bestimmten Zweigen des
-öffentlichen Dienstes
-§ 18. Abschnitt II gilt mit den in den §§ 18a bis 23 enthaltenen Abweichungen für Dienstnehmerinnen, die in einem Dienstverhältnis
+**Abschnitt 8**
+**Sonderbestimmungen für Bedienstete in bestimmten Zweigen des öffentlichen Dienstes**
+§ 18. Die Abschnitte 2 bis 7 gelten mit den in den §§ 18a bis 23 enthaltenen Abweichungen für Dienstnehmerinnen, die in einem Dienstverhältnis
 - 1. zum Bund,
 - 2. zu einem Land, einer Gemeinde oder einem Gemeindeverband, sofern die Dienstnehmerin in einem Betrieb tätig ist,
 - 3. gemäß Art. 14 Abs. 2 B-VG,
 - 4. gemäß Art. 14a Abs. 3 B-VG
-stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stiftung, einer Anstalt oder einem Fonds, auf das nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, dessen § 1 Abs. 2 sinngemäß anzuwenden ist. (BGBl. Nr. 342/1978, Art. I Z 9)
+stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stiftung, einer Anstalt oder einem Fonds, auf das nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, dessen § 1 Abs. 2 sinngemäß anzuwenden ist. (Anm. 1)
+(_______
+Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet: „In § 18 wird das Zitat „Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86“ durch das Zitat „Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948“ ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12110938","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
@@ -469,17 +479,17 @@ RDG.
 anderes angeordnet wird.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12110940","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 24","id":"NOR40052575","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-**Abschnitt IV**
+**Abschnitt 9**
 **Sonderbestimmungen für die in privaten Haushalten beschäftigten Dienstnehmerinnen, die in die Hausgemeinschaft aufgenommen sind**
 **Personenkreis**
-§ 24. Abschnitt II gilt mit den in den §§ 25 und 27 enthaltenen Abweichungen für Dienstnehmerinnen, die unter das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, fallen, in privaten Haushalten beschäftigt und in die Hausgemeinschaft des Dienstgebers aufgenommen sind.
+§ 24. Die Abschnitte 2 bis 7 gelten mit den in den §§ 25 und 27 enthaltenen Abweichungen für Dienstnehmerinnen, die unter das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, fallen, in privaten Haushalten beschäftigt und in die Hausgemeinschaft des Dienstgebers aufgenommen sind.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40022221","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40052576","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-§ 25. Die §§ 7 (Verbot der Sonn- und Feiertagsarbeit), 16 (Dienst/Werkswohnung) und 17 (Auflegen des Gesetzes) sind nicht anzuwenden. Die §§ 15 bis 15d und § 15j (Karenz) gelten unter der Voraussetzung, dass für die Dauer der Karenz die Hausgemeinschaft aufgelöst wird.
+§ 25. Die §§ 7 (Verbot der Sonn- und Feiertagsarbeit), 16 (Dienst/Werkswohnung) und 17 (Auflegen des Gesetzes) sind nicht anzuwenden. Die §§ 15 bis 15d, 15m und 15q (Karenz) gelten unter der Voraussetzung, dass für die Dauer der Karenz die Hausgemeinschaft aufgelöst wird.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12110941","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
@@ -488,11 +498,11 @@ anderes angeordnet wird.
 § 27. Die Zustimmung zur Kündigung ist abweichend von § 10 Abs. 3 nur dann zu erteilen, wenn der Dienstgeber wegen Änderung seiner wirtschaftlichen Verhältnisse nicht in der Lage ist, eine Arbeitskraft im Haushalt zu beschäftigen, oder der Grund, der für ihre Beschäftigung maßgebend war, weggefallen ist, oder wenn sich die Dienstnehmerin in der Tagsatzung zur mündlichen Streitverhandlung nach Rechtsbelehrung der Parteien durch den Vorsitzenden über den Kündigungsschutz nach diesem Bundesgesetz mit der Kündigung einverstanden erklärt. Eine entgegen diesen Vorschriften ausgesprochene Kündigung ist rechtsunwirksam.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12110942","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 31","id":"NOR40052577","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Abschnitt V
-Sonderbestimmungen für Heimarbeiterinnen
-§ 31. (1) Abschnitt II gilt für Heimarbeiterinnen mit den in den Abs. 2 und 3 enthaltenen Abweichungen hinsichtlich ihrer Beschäftigung mit Heimarbeit.
+**Abschnitt 10**
+**Sonderbestimmungen für Heimarbeiterinnen**
+§ 31. (1) Die Abschnitte 2 bis 7 gelten für Heimarbeiterinnen mit den in den Abs. 2 und 3 enthaltenen Abweichungen hinsichtlich ihrer Beschäftigung mit Heimarbeit.
 (2) Die §§ 6 bis 8 gelten mit der Maßgabe, daß auf einen Ausgabe- und Abrechnungsnachweis keine größere Arbeitsmenge ausgegeben werden darf, als durch eine vollwertige Arbeitskraft ohne Hilfskräfte bei Einhaltung einer achtstündigen täglichen Arbeitszeit bewältigt werden kann. Die Lieferfristen sind so zu bemessen, daß Aufträge ohne Nachtarbeit, das heißt ohne Arbeit in der Zeit zwischen zwanzig Uhr und sechs Uhr, und ohne Sonn- und Feiertagsarbeit ausgeführt werden können. Ist eine Heimarbeiterin für mehrere Auftraggeber tätig, so darf die gesamte Arbeitsmenge das angeführte Ausmaß nicht überschreiten. Die Heimarbeiterin hat, falls sie für mehrere Auftraggeber tätig ist, dies jedem ihrer Auftraggeber mitzuteilen. Auf Antrag des Auftraggebers, der Mittelsperson oder der Heimarbeiterin hat das Arbeitsinspektorat darüber zu entscheiden, welche Arbeitsmenge ausgegeben werden darf. (BGBl. Nr. 342/1978, Art. I Z 16)
 (3) Die §§ 10 und 12 gelten sinngemäß mit der Maßgabe, daß der Ausschluß von der Ausgabe von Heimarbeit einer Kündigung oder Entlassung gleichzuhalten ist.
 (4) Über den Abs. 3 hinaus dürfen Heimarbeiterinnen während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung mit Ausnahme jener Zeiträume, während deren die Ausgabe von Heimarbeit auf Grund der Beschäftigungsverbote nach diesem Bundesgesetz untersagt ist, bei der Ausgabe von Heimarbeit im Vergleich zu den anderen Heimarbeiterinnen des gleichen Auftraggebers nicht benachteiligt werden. § 10 Abs. 7 ist sinngemäß anzuwenden.
@@ -504,14 +514,14 @@ Sonderbestimmungen für Heimarbeiterinnen
 § 32. Wer Heimarbeit vergibt, hat in den Ausgabe-, Ablieferungs- oder Auszahlungsräumen einen Abdruck dieses Bundesgesetzes an geeigneter, für die Heimarbeiterin leicht zugänglicher Stelle zur Einsichtnahme aufzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12117715","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40052580","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-**Abschnitt VI**
+**Abschnitt 11**
 **Gemeinsame Vorschriften und Schlußbestimmungen**
 **Behördenzuständigkeit und Verfahrensvorschriften**
 § 35. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den Betrieben, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, unterliegen, vom Verkehrs-Arbeitsinspektorat, in den anderen vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu befristen. Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu widerrufen oder abzuändern, wenn die Voraussetzungen nicht mehr vorliegen. Über Berufungen gegen Bescheide der Arbeitsinspektion entscheidet der Bundesminister für Arbeit und Soziales, Berufungen gegen Bescheide gemäß § 4 Abs. 2 Z 9, Abs. 4 und 5, § 5 Abs. 4 und § 9 Abs. 3 kommt keine aufschiebende Wirkung zu.
-(3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß den §§ 4a Abs. 1, 15e Abs. 4, 15g Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
+(3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß den §§ 4a Abs. 1, 15f Abs. 3, 15j Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40022385","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -521,10 +531,10 @@ Sonderbestimmungen für Heimarbeiterinnen
 - 2. für Betriebe, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, die gemäß § 22 des genannten Bundesgesetzes zuständige Behörde.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40022386","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 37","id":"NOR40052581","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 **Strafbestimmungen**
-§ 37. (1) Dienstgeber oder deren Bevollmächtigte, die den § 2a, § 2b, § 3 Abs. 1, 3, 6 und 7, § 4 Abs. 1 bis 3, 5 und 6, § 4a, § 5 Abs. 1 bis 3, §§ 6 bis 8a, § 9 Abs. 1 und 2, § 17, § 31 Abs. 2, § 32 oder einem Bescheid nach § 4 Abs. 2 Z 9 und Abs. 5, § 5 Abs. 4, § 9 Abs. 3 und 4 zuwiderhandeln, sind, wenn die Tat nicht nach anderen Vorschriften mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 70 Euro bis 1 820 Euro, im Wiederholungsfalle von 220 Euro bis 3 630 Euro zu bestrafen.
+§ 37. (1) Dienstgeber oder deren Bevollmächtigte, die den § 2a, § 2b, § 3 Abs. 1, 3, 6 und 7, § 4 Abs. 1 bis 3, 5 und 6, § 4a, § 5 Abs. 1 bis 3, §§ 6 bis 8a, § 9 Abs. 1 und 2, § 31 Abs. 2, § 32 oder einem Bescheid nach § 4 Abs. 2 Z 9 und Abs. 5, § 5 Abs. 4, § 9 Abs. 3 und 4 zuwiderhandeln, sind, wenn die Tat nicht nach anderen Vorschriften mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 70 Euro bis 1 820 Euro, im Wiederholungsfalle von 220 Euro bis 3 630 Euro zu bestrafen.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
 
 ## § 38
@@ -579,7 +589,7 @@ Sonderbestimmungen für Heimarbeiterinnen
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40048858","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 40","id":"NOR40052582","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -606,3 +616,8 @@ Sonderbestimmungen für Heimarbeiterinnen
 (13) § 10, §§ 15 bis 15j, 20 Abs. 2a und 2b, 23 und § 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft und gelten, soweit § 38d nicht anderes bestimmt, für Mütter, deren Kinder nach dem 31. Dezember 2001 geboren werden.
 (14) § 15k und § 23 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (15) § 23 Abs. 7 und 8 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten mit 1. Jänner 2004 in Kraft und sind auf Mütter anzuwenden, deren Kinder nach dem 31. Dezember 2001 geboren sind.
+(16) Die §§ 11, 15d Abs. 5, 15h bis 15r, 16, 18a und 23 Abs. 8, 11, 12, 15 bis 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 treten mit 1. Juli 2004 in Kraft und gelten für Mütter (Adoptiv- oder Pflegemütter), deren Kinder nach dem 30. Juni 2004 geboren werden. Für Mütter (Adoptiv- oder Pflegemütter), deren Kinder vor dem 1. Juli 2004 geboren wurden, gelten weiterhin die Bestimmungen der §§ 11, 15d Abs. 5, 15h bis 15k, 16, 18a und 23 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 64/2004. Abweichend davon kann eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach den §§ 15h bis 15r und 23 Abs. 8, 11, 12, 15 bis 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 verlangt werden von einer
+- 1. Mutter (Adoptiv- oder Pflegemutter), wenn sie oder der Vater (Adoptiv- oder Pflegevater) des Kindes sich am 1. Juli 2004 in Karenz nach diesem Bundesgesetz, dem VKG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes befindet, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der Karenz angetreten werden kann;
+- 2. Mutter (Adoptiv- oder Pflegemutter), wenn sie oder der Vater (Adoptiv- oder Pflegevater) des Kindes sich am 1. Juli 2004 in Teilzeitbeschäftigung nach diesem Bundesgesetz, dem VKG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes befindet, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der ursprünglich vereinbarten Teilzeitbeschäftigung angetreten werden kann;
+- 3. Mutter, die sich am 1. Juli 2004 in einem Beschäftigungsverbot nach § 5 Abs. 1 und 2 befindet;
+- 4. Mutter, die am 1. Juli 2004 im Anschluss an die Frist nach § 5 Abs. 1 und 2 einen Gebührenurlaub verbraucht oder durch Krankheit oder Unglücksfall an der Dienstleistung verhindert ist und Karenz oder Teilzeitbeschäftigung nach diesem Bundesgesetz bereits geltend gemacht hat, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der Karenz bzw. der ursprünglich vereinbarten Teilzeitbeschäftigung angetreten werden kann.
