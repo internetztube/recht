@@ -647,6 +647,12 @@ Handelsgeschäfte.
 § 362. (1) Geht einem Kaufmanne, dessen Gewerbebetrieb die Besorgung von Geschäften für Andere mit sich bringt, ein Antrag über die Besorgung solcher Geschäfte von jemand zu, mit dem er in Geschäftsverbindung steht, so ist er verpflichtet, unverzüglich zu antworten; sein Schweigen gilt als Annahme des Antrags. Das Gleiche gilt, wenn einem Kaufmann ein Antrag über die Besorgung von Geschäften von jemand zugeht, dem gegenüber er sich zur Besorgung solcher Geschäfte erboten hat.
 (2) Auch wenn der Kaufmann den Antrag ablehnt, hat er die mitgesendeten Waren auf Kosten des Antragstellers, soweit er für diese Kosten gedeckt ist und soweit es ohne Nachteil für ihn geschehen kann, einstweilen vor Schaden zu bewahren.
 
+## § 363
+<!-- {"label":"§ 363","id":"NOR12021793","since":"1940-01-01","amended_by":"dRGBl. I S 205/1939"} -->
+
+§ 363. (1) Anweisungen, die auf einen Kaufmann über die Leistung von Geld, Wertpapieren oder anderen vertretbaren Sachen ausgestellt sind, ohne daß darin die Leistung von einer Gegenleistung abhängig gemacht ist, können durch Indossament übertragen werden, wenn sie an Order lauten. Dasselbe gilt von Verpflichtungsscheinen, die von einem Kaufmann über Gegenstände der bezeichneten Art an Order ausgestellt sind, ohne daß darin die Leistung von einer Gegenleistung abhängig gemacht ist.
+(2) Ferner können Konnossemente der Verfrachter, Ladescheine der Frachtführer, Lagerscheine der staatlich zur Ausstellung solcher Urkunden ermächtigten Anstalten sowie Bodmereibriefe und Transportversicherungspolizen durch Indossament übertragen werden, wenn sie an Order lauten.
+
 ## § 364
 <!-- {"label":"§ 364","id":"NOR12021794","since":"1939-03-01"} -->
 
