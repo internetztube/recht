@@ -288,12 +288,12 @@ Annahme an Kindesstatt
 (3) Versagt auch die im Abs. 2 vorgesehene Anknüpfung, so ist das Recht des Staates maßgebend, in dem der Stellvertreter tätig wird.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12040152","since":"1998-08-15","amended_by":"BGBl. I Nr. 119/1998"} -->
+<!-- {"label":"§ 50","id":"NOR12040688","since":"1999-01-13","amended_by":"BGBl. I Nr. 18/1999"} -->
 
 ABSCHNITT 8
 SCHLUSSBESTIMMUNGEN
 § 50. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1979 in Kraft.
-(2) Die Neufassung des § 35 und die Aufhebung der §§ 36 bis 45 treten mit dem Tag in Kraft, an dem das Übereinkommen vom 19. Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht für die Republik Österreich in Kraft tritt, und sind auf Verträge anzuwenden, die nach diesem Tag geschlossen worden sind.
+(2) Die Neufassung des § 35, die Aufhebung der §§ 36 bis 45 sowie der § 53 Abs. 2 treten mit 1. Dezember 1998 in Kraft und sind auf vertragliche Schuldverhältnisse anzuwenden, die nach dem 30. November 1998 geschlossen worden sind.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12031337","since":"1979-01-01"} -->
