@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40030605","since":"2002-05-18","amended_by":"BGBl. II Nr. 187/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40049806","since":"2004-02-17","amended_by":"BGBl. II Nr. 82/2004"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -226,13 +226,11 @@ Schulunterrichtsgesetzes den Unterricht im/in den folgenden
 Pflichtgegenstand/Pflichtgegenständen mit vertieftem
 Bildungsangebot zu besuchen: . . . . . . . . . . . . . . . . .
 . . . . . . . . . . . . .”;
-22. wenn in der vom Schüler besuchten Berufsschulklasse wegen zu
-geringer Schülerzahl kein leistungsdifferenzierter Unterricht
-angeboten wird:
-„Er/Sie besuchte eine Klasse, in der aus
-schulorganisatorischen Gründen kein Unterricht mit erweitertem
-oder vertieftem Bildungsangebot erfolgte.”;
-23. an der Hauptschule (ausgenommen in der 4. Klasse);
+- 22. wenn in der vom Schüler besuchten Berufsschulklasse wegen zu geringer Schülerzahl kein leistungsdifferenzierter Unterricht angeboten wird:
+„Er/Sie besuchte eine Klasse, in der aus schulorganisatorischen Gründen kein Unterricht mit erweitertem oder vertieftem Bildungsangebot erfolgte.”;
+- 22a. wenn ein Schüler an einer Berufsschule im Rahmen einer integrativen Berufsausbildung gemäß § 8b Abs. 1 bzw. Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003, unterrichtet wurde:
+“Er/Sie wurde im Rahmen der integrativen Berufsausbildung gemäß § 8b Abs. 1 bzw. Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003, unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976, in der jeweils geltenden Fassung, unterrichtet.”
+- 23. an der Hauptschule (ausgenommen in der 4. Klasse);
 „Er/Sie hat gemäß § 31c des Schulunterrichtsgesetzes im
 nächsten Unterrichtsjahr den Pflichtgegenstand Deutsch in der
 . . . Leistungsgruppe, den Pflichtgegenstand Mathematik in der
@@ -279,6 +277,7 @@ Pflichtgegenständen . . . . . . . . . . . . . . . . . . gemäß
 (6a) In das Jahreszeugnis der Polytechnischen Schule oder in einem Anhang zu diesem ist zu vermerken, ob und in welchem Ausmaß der Schüler in den Fachbereichen nach dem Lehrplan des Erweiterungsbereichs unterrichtet wurde.
 (7) Bei Gliederung einer Schule in Semesterstufen statt Jahresstufen tritt an die Stelle des Jahreszeugnisses ein Semesterzeugnis, auf das die Abs. 1 bis 4 anzuwenden sind.
 (8) Im Falle schulautonomer Lehrplanbestimmungen sowie an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel oder in anderer geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung vermerkt werden.
+(9) Im Falle schulautonomer Schwerpunktsetzung an der Oberstufe der allgemein bildenden höheren Schulen ist im Zeugnisformular in der die Schulart (Schulform) betreffenden Zeile die Bezeichnung des gewählten Schwerpunktes entsprechend der Verordnung über die Lehrpläne der allgemein bildenden höheren Schulen, BGBl. Nr. 88/1985, in der jeweils geltenden Fassung, als Klammerausdruck anzuführen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40000148","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
@@ -370,7 +369,7 @@ Sonderbestimmungen
 (2) Zeugnisformulare gemäß § 2 sind spätestens ab dem Schuljahr 2005/06 unter Zugrundelegung der Neuregelung der deutschen Rechtschreibung abzufassen. Zeugnisformulare, die in der alten Rechtschreibung abgefasst sind, können bis zum Ablauf des 31. August 2005 verwendet werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40030607","since":"2002-05-18","amended_by":"BGBl. II Nr. 187/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40049808","since":"2004-02-17","amended_by":"BGBl. II Nr. 82/2004"} -->
 
 Inkrafttreten
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -385,6 +384,7 @@ Inkrafttreten
 (8) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlage 2 zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 187/2002 treten wie folgt in Kraft bzw. außer Kraft:
 - 1. § 3 Abs. 1 Z 8c und Z 15a, § 3 Abs. 2 sowie die Anlage 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 11 Abs. 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(9) § 3 Abs. 1 Z 22a und § 3 Abs. 9 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 82/2004 treten mit Ablauf des Tages der Freigabe zur Abfrage in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
