@@ -13,17 +13,17 @@ language_status: "official"
 # Bundes-Bedienstetenschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12117035","since":"1999-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40048784","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von Bediensteten in Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes.
 (2) Dieses Bundesgesetz sowie die in Durchführung dieser Bestimmungen erlassenen Verordnungen sind auf die Beschäftigung von Bediensteten mit spezifischen staatlichen Tätigkeiten, insbesondere zur Aufrechterhaltung oder Wiederherstellung der öffentlichen Ordnung und Sicherheit, bei drohender Gefahr und in Katastrophenfällen sowie bei Alarm- und Einsatzübungen insoweit nicht anzuwenden, als die Besonderheiten dieser Tätigkeiten einer Anwendung dieser Bestimmungen zwingend entgegenstehen. Bei Anordnung solcher Tätigkeiten ist dafür zu sorgen, daß unter Berücksichtigung der Zielsetzungen dieses Bundesgesetzes eine größtmögliche Sicherheit und ein größtmöglicher Gesundheitsschutz der Bediensteten gewährleistet ist.
-(3) Die §§ 10 und 11, der 7. Abschnitt sowie die §§ 87 Abs. 3 und 89 bis 91 dieses Bundesgesetzes sind auf die Beschäftigung von Bediensteten in im Ausland gelegenen Dienststellen des Bundes nicht anzuwenden. Der Dienstgeber hat durch geeignete Maßnahmen dafür Sorge zu tragen, daß unter Berücksichtigung des mit diesen Bestimmungen verbundenen Schutzzweckes dennoch eine größtmögliche Sicherheit und ein größtmöglicher Gesundheitsschutz der an diesen Dienststellen verwendeten Bediensteten gewährleistet ist.
+(3) Die §§ 10 und 11, der 7. Abschnitt sowie die §§ 89 bis 91 dieses Bundesgesetzes sind auf die Beschäftigung von Bediensteten in im Ausland gelegenen Dienststellen des Bundes nicht anzuwenden. Der Dienstgeber hat durch geeignete Maßnahmen dafür Sorge zu tragen, daß unter Berücksichtigung des mit diesen Bestimmungen verbundenen Schutzzweckes dennoch eine größtmögliche Sicherheit und ein größtmöglicher Gesundheitsschutz der an diesen Dienststellen verwendeten Bediensteten gewährleistet ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40020057","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40048785","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Bedienstete im Sinne dieses Bundesgesetzes sind alle Personen, die in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis oder in einem in § 12 Abs. 2 Z 4 lit. a bis f des Gehaltsgesetzes 1956, BGBl. Nr. 54, angeführten Ausbildungsverhältnis zum Bund stehen, sowie Lehrlinge des Bundes.
@@ -40,7 +40,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (9) Arbeitsmittel im Sinne dieses Bundesgesetzes sind alle Maschinen, Apparate, Werkzeuge, Geräte und Anlagen, die zur Benutzung durch Bedienstete vorgesehen sind. Zu den Arbeitsmitteln gehören insbesondere auch Beförderungsmittel zur Beförderung von Personen oder Gütern, Aufzüge, Leitern, Gerüste, Dampfkessel, Druckbehälter, Feuerungsanlagen, Behälter, Silos, Förderleitungen, kraftbetriebene Türen und Tore sowie Hub-, Kipp- und Rolltore.
 (10) Arbeitsstoffe im Sinne dieses Bundesgesetzes sind alle Stoffe, Zubereitungen und biologischen Agenzien, die bei der dienstlichen Tätigkeit verwendet werden. Als „Verwenden” gilt auch das Gewinnen, Erzeugen, Anfallen, Entstehen, Gebrauchen, Verbrauchen, Bearbeiten, Verarbeiten, Abfüllen, Umfüllen, Mischen, Beseitigen, Lagern, Aufbewahren, Bereithalten zur Verwendung und das innerbetriebliche Befördern.
 (11) Unter Gefahrenverhütung im Sinne dieses Bundesgesetzes sind sämtliche Regelungen und Maßnahmen zu verstehen, die zur Vermeidung oder Verringerung arbeitsbedingter Gefahren vorgesehen sind.
-(12) Stand der Technik im Sinne dieses Bundesgesetzes ist der auf einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen und Betriebsweisen, deren Funktionstüchtigkeit erprobt oder erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen und Betriebsweisen heranzuziehen.
+(12) Stand der Technik im Sinne dieses Bundesgesetzes ist der auf einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen und Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen und Betriebsweisen heranzuziehen.
 (13) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Dienststellenleiter, Bedienstete, Arbeitsmediziner) gilt die gewählte Form für beide Geschlechter.
 
 ## § 3
@@ -58,7 +58,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (6) Der Dienstgeber hat für eine geeignete Sicherheits- und Gesundheitsschutzkennzeichnung zu sorgen, wenn Gefahren für Sicherheit oder Gesundheit der Bediensteten nicht durch sonstige technische und organisatorische Maßnahmen vermieden oder ausreichend begrenzt werden können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12117038","since":"1999-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40048786","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Ermittlung und Beurteilung der Gefahren**
 **Festlegung von Maßnahmen**
@@ -69,7 +69,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 - 4. die Gestaltung der Arbeitsplätze,
 - 5. die Gestaltung der Arbeitsverfahren und Arbeitsvorgänge und deren Zusammenwirken und
 - 6. der Stand der Ausbildung und Unterweisung der Bediensteten.
-(2) Bei der Ermittlung und Beurteilung der Gefahren sind auch besonders gefährdete oder schutzbedürftige Bedienstete zu berücksichtigen. Insbesondere ist zu ermitteln und zu beurteilen, inwieweit sich an bestimmten Arbeitsplätzen oder bei bestimmten Arbeitsvorgängen spezifische Gefahren für Bedienstete ergeben können, für die ein besonderer Personenschutz besteht.
+(2) Bei der Ermittlung und Beurteilung der Gefahren sind auch besonders gefährdete oder schutzbedürftige Bedienstete sowie die Eignung der Bediensteten im Hinblick auf Konstitution, Körperkräfte, Alter und Qualifikation (§ 6 Abs. 1) zu berücksichtigen. Insbesondere ist zu ermitteln und zu beurteilen, inwieweit sich an bestimmten Arbeitsplätzen oder bei bestimmten Arbeitsvorgängen spezifische Gefahren für Bedienstete ergeben können, für die ein besonderer Personenschutz besteht.
 (3) Auf Grundlage der Ermittlung und Beurteilung der Gefahren gemäß Abs. 1 und 2 sind die durchzuführenden Maßnahmen zur Gefahrenverhütung festzulegen. Dabei sind auch Vorkehrungen für absehbare Betriebsstörungen und für Not- und Rettungsmaßnahmen zu treffen. Diese Maßnahmen müssen in alle Tätigkeiten und auf allen Führungsebenen einbezogen werden. Schutzmaßnahmen müssen soweit wie möglich auch bei menschlichem Fehlverhalten wirksam sein.
 (4) Die Ermittlung und Beurteilung der Gefahren ist erforderlichenfalls zu überprüfen und sich ändernden Gegebenheiten anzupassen. Die festgelegten Maßnahmen sind auf ihre Wirksamkeit zu überprüfen und erforderlichenfalls anzupassen, dabei ist eine Verbesserung der Arbeitsbedingungen anzustreben.
 (5) Eine Überprüfung und erforderlichenfalls eine Anpassung im Sinne des Abs. 4 hat insbesondere zu erfolgen:
@@ -113,7 +113,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 - 9. Erteilung geeigneter Anweisungen an die Bediensteten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12117042","since":"1999-06-01"} -->
+<!-- {"label":"§ 8","id":"NOR40048787","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Koordination**
 § 8. (1) Werden in einer Arbeitsstätte oder einer auswärtigen Arbeitsstelle des Bundes Arbeitnehmer, die nicht in einem Dienstverhältnis zum Bund stehen, beschäftigt, so haben deren Arbeitgeber und der Bund bei der Durchführung der Sicherheits- und Gesundheitsschutzbestimmungen zusammenzuarbeiten. Sie haben insbesondere
@@ -122,9 +122,9 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (2) Werden in einer Arbeitsstätte des Bundes Arbeitnehmer beschäftigt, die nicht Bedienstete des Bundes sind, so ist der Bund verpflichtet,
 - 1. für die Information der externen Arbeitnehmer über die in der Arbeitsstätte bestehenden Gefahren und für eine entsprechende Unterweisung zu sorgen,
 - 2. deren Arbeitgebern im erforderlichen Ausmaß Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten zu gewähren,
-- 3. die für die externen Arbeitnehmer erforderlichen Schutzmaßnahmen im Einvernehmen mit deren Arbeitgebern festzulegen und
-- 4. für die Durchführung der zu ihrem Schutz in der Arbeitsstätte erforderlichen Maßnahmen zu sorgen.
-(3) Durch Abs. 2 wird die Verantwortlichkeit der einzelnen Arbeitgeber für die Einhaltung der Arbeitnehmerschutzvorschriften hinsichtlich ihrer Arbeitnehmer nicht eingeschränkt.
+- 3. die für die externen Arbeitnehmer wegen Gefahren in der Arbeitsstätte erforderlichen Schutzmaßnahmen im Einvernehmen mit deren Arbeitgebern festzulegen und
+- 4. für deren Durchführung zu sorgen, ausgenommen die Beaufsichtigung der externen Arbeitnehmer.
+(3) Durch Abs. 2 wird die Verantwortlichkeit der einzelnen Arbeitgeber für die Einhaltung der Arbeitnehmerschutzvorschriften für ihre Arbeitnehmer nicht eingeschränkt und die Verantwortung des Bundes für Arbeitnehmer, die nicht in einem Dienstverhältnis zum Bund stehen, nur insoweit ausgeweitet, als sich dies ausdrücklich aus Abs. 2 ergibt.
 (4) Die Abs. 1 bis 3 gelten nicht bei einer Überlassung im Sinne des § 9.
 
 ## § 9
@@ -141,12 +141,12 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Der Bund ist verpflichtet, sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Die Pflichten nach § 58 Abs. 4 bis 7 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, oder vergleichbarer Bedienstetenschutzvorschriften der Länder, wenn der überlassene Arbeitnehmer ein Landes- oder Gemeindebediensteter ist, sind von den Überlassern zu erfüllen. Der Bund hat ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12117044","since":"1999-06-01"} -->
+<!-- {"label":"§ 10","id":"NOR40048788","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Bestellung von Sicherheitsvertrauenspersonen**
 § 10. (1) Der Dienstgeber hat nach Maßgabe der Abs. 2 bis 6 Sicherheitsvertrauenspersonen in ausreichender Anzahl zu bestellen. Die Mindestanzahl der Sicherheitsvertrauenspersonen ist unter Berücksichtigung der Anzahl der Bediensteten festzulegen.
-(2) Sicherheitsvertrauenspersonen sind in Dienststellen zu bestellen, in denen regelmäßig mehr als zehn Bedienstete beschäftigt werden. In Dienststellen, in denen regelmäßig nicht mehr als 50 Bedienstete beschäftigt werden, kann ein Personalvertreter die Aufgaben einer Sicherheitsvertrauensperson übernehmen.
-(3) Die Bestellung der Sicherheitsvertrauenspersonen bedarf des Einvernehmens mit dem zuständigen Personalvertretungsorgan nach § 10 des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967. Dies gilt auch für die Übernahme der Aufgaben durch einen Personalvertreter.
+(2) Sicherheitsvertrauenspersonen sind in Dienststellen zu bestellen, in denen regelmäßig mehr als zehn Bedienstete beschäftigt werden.
+(3) Die Bestellung der Sicherheitsvertrauenspersonen bedarf des Einvernehmens mit dem zuständigen Personalvertretungsorgan nach § 10 des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967. Dies gilt auch dann, wenn ein Personalvertreter die Aufgaben einer Sicherheitsvertrauensperson übernimmt.
 (4) Für einzelne zur Dienststelle gehörende Arbeitsstätten und auswärtige Arbeitsstellen ist eine gesonderte Bestellung von Sicherheitsvertrauenspersonen zulässig, wenn dies auf Grund der örtlichen Verhältnisse oder aus organisatorischen oder fachlichen Gründen zweckmäßig ist. Für jene Arbeitsstätten der Dienststelle, in denen regelmäßig mehr als 50 Bedienstete beschäftigt werden, muß eine gesonderte Bestellung von Sicherheitsvertrauenspersonen erfolgen.
 (5) Die Bestellung von Sicherheitsvertrauenspersonen hat auf die Dauer von vier Jahren zu erfolgen. Eine vorzeitige Abberufung einer Sicherheitsvertrauensperson darf nur auf Verlangen des für die Dienststelle zuständigen Personalvertretungsorganes erfolgen. Die Funktion erlischt weiters, wenn
 - 1. der Bedienstete die Funktion als Sicherheitsvertrauensperson zurücklegt,
@@ -206,28 +206,28 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 - 3. bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen sowie bei der Planung und Organisation der Unterweisung zu beteiligen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12117048","since":"1999-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40048789","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Unterweisung**
 § 14. (1) Der Dienstgeber ist verpflichtet, für eine ausreichende Unterweisung der Bediensteten über Sicherheit und Gesundheitsschutz zu sorgen. Die Unterweisung muß während der Dienststunden erfolgen. Die Unterweisung muß nachweislich erfolgen. Für die Unterweisung sind erforderlichenfalls geeignete Fachleute heranzuziehen.
-(2) Die Unterweisung muß in regelmäßigen Abständen, mindestens aber einmal jährlich, erfolgen. Eine Unterweisung muß jedenfalls erfolgen
+(2) Eine Unterweisung muß jedenfalls erfolgen
 - 1. vor Aufnahme der Tätigkeit,
 - 2. bei einer Versetzung oder Veränderung des Aufgabenbereiches,
 - 3. bei Einführung oder Änderung von Arbeitsmitteln,
 - 4. bei Einführung neuer Arbeitsstoffe,
 - 5. bei Einführung oder Änderung von Arbeitsverfahren und
 - 6. nach Unfällen oder Ereignissen, die beinahe zu einem Unfall geführt hätten, sofern dies zur Verhütung weiterer Unfälle nützlich erscheint.
-(3) Die Unterweisung muß auf den Arbeitsplatz und den Aufgabenbereich des Bediensteten ausgerichtet sein. Sie muß an die Entwicklung der Gefahrenmomente und an die Entstehung neuer Gefahren angepaßt sein. Die Unterweisung muß auch die bei absehbaren Betriebsstörungen zu treffenden Maßnahmen umfassen.
+(3) Die Unterweisung muß auf den Arbeitsplatz und den Aufgabenbereich des Bediensteten ausgerichtet sein. Sie muß an die Entwicklung der Gefahrenmomente und an die Entstehung neuer Gefahren angepaßt sein. Die Unterweisung muß auch die bei absehbaren Betriebsstörungen zu treffenden Maßnahmen umfassen. Die Unterweisung ist erforderlichenfalls in regelmäßigen Abständen zu wiederholen, jedenfalls dann, wenn dies gemäß § 4 Abs. 3 als Maßnahme zur Gefahrenverhütung oder in einer Verordnung zu diesem Bundesgesetz festgelegt ist.
 (4) Die Unterweisung muß dem Erfahrungsstand der Bediensteten angepaßt sein und in verständlicher Form erfolgen. Bei Bediensteten, die der deutschen Sprache nicht ausreichend mächtig sind, hat die Unterweisung in ihrer Muttersprache oder in einer sonstigen für sie verständlichen Sprache zu erfolgen. Der Dienstgeber hat sich zu vergewissern, daß die Bediensteten die Unterweisung verstanden haben.
 (5) Die Unterweisung kann auch schriftlich erfolgen. Erforderlichenfalls sind den Bediensteten schriftliche Betriebsanweisungen und sonstige Anweisungen zur Verfügung zu stellen. Diese Anweisungen sind erforderlichenfalls an der Dienststelle auszuhängen. Abs. 4 zweiter und dritter Satz gilt auch für schriftliche Anweisungen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12117049","since":"1999-06-01"} -->
+<!-- {"label":"§ 15","id":"NOR40048790","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Pflichten der Bediensteten**
 § 15. (1) Bedienstete haben die zum Schutz des Lebens, der Gesundheit und der Sittlichkeit nach diesem Bundesgesetz und den dazu erlassenen Verordnungen gebotenen Schutzmaßnahmen anzuwenden, und zwar gemäß ihrer Unterweisung und den Anweisungen des Dienstgebers. Sie haben sich so zu verhalten, daß eine Gefährdung soweit wie möglich vermieden wird.
 (2) Bedienstete sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der Vorgesetzten die Arbeitsmittel ordnungsgemäß zu benutzen und die ihnen zur Verfügung gestellte, diesem Bundesgesetz entsprechende persönliche Schutzausrüstung zweckentsprechend zu benutzen.
-(3) Bedienstete dürfen Schutzvorrichtungen nicht entfernen, außer Betrieb setzen, willkürlich verändern oder umstellen, soweit dies nicht aus arbeitstechnischen Gründen, insbesondere zur Durchführung von Einstellungs-, Reparatur- oder Wartungsarbeiten, unbedingt notwendig ist. Sie sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der zuständigen Vorgesetzten die Schutzvorrichtungen ordnungsgemäß zu benutzen.
+(3) Bedienstete dürfen Schutzeinrichtungen nicht entfernen, außer Betrieb setzen, willkürlich verändern oder umstellen, soweit dies nicht aus arbeitstechnischen Gründen, insbesondere zur Durchführung von Einstellungs-, Reparatur- oder Wartungsarbeiten, unbedingt notwendig ist. Sie sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der zuständigen Vorgesetzten die Schutzeinrichtungen ordnungsgemäß zu benutzen.
 (4) Bedienstete dürfen sich nicht durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzen, in dem sie sich oder andere Personen gefährden können.
 (5) Bedienstete haben jeden Arbeitsunfall, jedes Ereignis, das beinahe zu einem Unfall geführt hätte, und jede von ihnen festgestellte ernste und unmittelbare Gefahr für Sicherheit oder Gesundheit sowie jeden an den Schutzsystemen festgestellten Defekt unverzüglich den Vorgesetzten oder den sonst dafür zuständigen Personen zu melden.
 (6) Wenn sie bei unmittelbarer erheblicher Gefahr die zuständigen Vorgesetzten oder die sonst zuständigen Personen nicht erreichen können, sind Bedienstete verpflichtet, nach Maßgabe der Festlegungen in den Sicherheits- und Gesundheitsschutzdokumenten, ihrer Information und Unterweisung sowie der zur Verfügung stehenden technischen Mittel selbst die ihnen zumutbaren unbedingt notwendigen Maßnahmen zu treffen, um die anderen Bediensteten zu warnen und Nachteile für Leben oder Gesundheit abzuwenden.
@@ -391,11 +391,11 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (2) Abs. 1 gilt nicht für Dienst- und Naturalwohnungen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12117064","since":"1999-06-01"} -->
+<!-- {"label":"§ 30","id":"NOR40048791","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Nichtraucherschutz**
 § 30. (1) Es ist dafür zu sorgen, daß Nichtraucher vor den Einwirkungen von Tabakrauch am Arbeitsplatz geschützt sind, soweit dies nach der Art des Dienstbetriebes möglich ist.
-(2) Wenn aus dienstlichen Gründen Raucher und Nichtraucher gemeinsam in einem Büroraum oder einem vergleichbaren Raum arbeiten müssen, der nur durch Bedienstete genutzt wird, ist das Rauchen am Arbeitsplatz verboten, sofern die Nichtraucher nicht durch eine verstärkte Be- und Entlüftung des Raumes vor der Einwirkung von Tabakrauch ausreichend geschützt werden können.
+(2) Wenn aus dienstlichen Gründen Raucher und Nichtraucher gemeinsam in einem Büroraum oder einem vergleichbaren Raum arbeiten müssen, der nur durch Bedienstete genutzt wird, ist das Rauchen am Arbeitsplatz verboten.
 (3) Durch geeignete technische oder organisatorische Maßnahmen ist dafür zu sorgen, daß in den Aufenthaltsräumen und Bereitschaftsräumen Nichtraucher vor den Einwirkungen von Tabakrauch geschützt sind.
 (4) In Sanitätsräumen und Umkleideräumen ist das Rauchen verboten.
 
@@ -450,25 +450,25 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (7) Die Arbeits- und Wartungsbereiche der Arbeitsmittel müssen entsprechend der Benutzung ausreichend belichtet oder beleuchtet sein.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12117069","since":"1999-06-01"} -->
+<!-- {"label":"§ 35","id":"NOR40048792","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Benutzung von Arbeitsmitteln**
 § 35. (1) Der Dienstgeber hat dafür zu sorgen, daß bei der Benutzung von Arbeitsmitteln folgende Grundsätze eingehalten werden:
 - 1. Arbeitsmittel dürfen nur für Arbeitsvorgänge und unter Bedingungen benutzt werden, für die sie geeignet sind und für die sie nach den Angaben der Hersteller oder Inverkehrbringer vorgesehen sind.
 - 2. Bei der Benutzung von Arbeitsmitteln sind die für sie geltenden Bedienungsanleitungen der Hersteller oder Inverkehrbringer sowie die für sie geltenden elektrotechnischen Vorschriften einzuhalten.
-- 3. Arbeitsmittel dürfen nur mit den für die verschiedenen Verwendungszwecke vorgesehenen Schutz- und Sicherheitsvorrichtungen benutzt werden.
-- 4. Die Schutz- und Sicherheitsvorrichtungen sind bestimmungsgemäß zu verwenden.
-- 5. Arbeitsmittel dürfen nicht benutzt werden, wenn Beschädigungen festzustellen sind, die die Sicherheit beeinträchtigen können, oder die Sicherheits- und Schutzvorrichtungen nicht funktionsfähig sind.
-(2) Die Benutzung von Arbeitsmitteln, die oder deren Einsatzbedingungen in einem größeren Umfang verändert wurden, als dies von den Herstellern oder Inverkehrbringern vorgesehen ist, ist nur zulässig, wenn eine Risikoanalyse durchgeführt wurde und die erforderlichen Maßnahmen getroffen sind.
+- 3. Arbeitsmittel dürfen nur mit den für die verschiedenen Verwendungszwecke vorgesehenen Schutz- und Sicherheitseinrichtungen benutzt werden.
+- 4. Die Schutz- und Sicherheitseinrichtungen sind bestimmungsgemäß zu verwenden.
+- 5. Arbeitsmittel dürfen nicht benutzt werden, wenn Beschädigungen festzustellen sind, die die Sicherheit beeinträchtigen können, oder die Schutz- und Sicherheitseinrichtungen nicht funktionsfähig sind.
+(2) Die Benutzung von Arbeitsmitteln, die oder deren Einsatzbedingungen in einem größeren Umfang verändert wurden, als dies von den Herstellern oder Inverkehrbringern vorgesehen ist, ist nur zulässig, wenn eine Gefahrenanalyse durchgeführt wurde und die erforderlichen Maßnahmen getroffen sind.
 (3) Der Dienstgeber hat durch entsprechende Informationen, Anweisungen und sonstige geeignete Maßnahmen dafür zu sorgen, daß
 - 1. Bedienstete vor Benutzung der Arbeitsmittel prüfen, ob diese offenkundige Mängel aufweisen,
 - 2. Bedienstete sich bei Inbetriebnahme der Arbeitsmittel vergewissern, daß sie sich selbst und andere Bedienstete (Arbeitnehmer) nicht in Gefahr bringen und
 - 3. Bedienstete, die sich bei der Benutzung eines Arbeitsmittels ablösen, festgestellte Unregelmäßigkeiten bei der Ablösung verständlich bekanntgeben.
 (4) Eine kombinierte Benutzung von Arbeitsmitteln, die nicht von den Herstellern oder Inverkehrbringern vorgesehen ist, ist nur zulässig, wenn
 - 1. die Verträglichkeit der Arbeitsmittel gewährleistet ist,
-- 2. eine Risikoanalyse durchgeführt wurde und
-- 3. sie auf den in der Risikoanalyse festgelegten Bereich beschränkt wird und erforderlichenfalls zusätzliche Einschränkungen und Maßnahmen auf Grund der Risikoanalyse getroffen sind.
-(5) Außer Betrieb genommene Arbeitsmittel müssen mit den für sie vorgesehenen Schutz- und Sicherheitsvorrichtungen versehen sein. Andernfalls sind diese Arbeitsmittel zu demontieren, unzugänglich oder durch Abnahme und Entfernung wesentlicher Bauelemente oder durch sonstige geeignete Maßnahmen funktionsunfähig zu machen. Erforderlichenfalls sind zusätzliche Schutzmaßnahmen zu treffen.
+- 2. eine Gefahrenanalyse durchgeführt wurde und
+- 3. sie auf den in der Gefahrenanalyse festgelegten Bereich beschränkt wird und erforderlichenfalls zusätzliche Einschränkungen und Maßnahmen auf Grund der Gefahrenanalyse getroffen sind.
+(5) Außer Betrieb genommene Arbeitsmittel müssen mit den für sie vorgesehenen Schutz- und Sicherheitseinrichtungen versehen sein. Andernfalls sind diese Arbeitsmittel zu demontieren, unzugänglich oder durch Abnahme und Entfernung wesentlicher Bauelemente oder durch sonstige geeignete Maßnahmen funktionsunfähig zu machen. Erforderlichenfalls sind zusätzliche Schutzmaßnahmen zu treffen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12117070","since":"2002-11-01"} -->
@@ -516,7 +516,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (2) Die Bundesregierung kann unter Berücksichtigung der Gefahren für die Sicherheit und Gesundheit der Bediensteten und unter Bedachtnahme auf Rechtsvorschriften über das Inverkehrbringen sowie auf internationale Übereinkommen durch Verordnung Arbeitsmittel bezeichnen, für die ein Wartungsbuch zu führen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12117074","since":"1999-06-01"} -->
+<!-- {"label":"§ 40","id":"NOR40048794","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **4. Abschnitt**
 **Arbeitsstoffe**
@@ -524,32 +524,32 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 § 40. (1) Gefährliche Arbeitsstoffe sind explosionsgefährliche, brandgefährliche und gesundheitsgefährdende Arbeitsstoffe sowie biologische Arbeitsstoffe, sofern nicht die Ermittlung und Beurteilung gemäß § 41 ergeben hat, daß es sich um einen biologischen Arbeitsstoff der Gruppe 1 ohne erkennbares Gesundheitsrisiko für die Bediensteten handelt.
 (2) Brandgefährliche Arbeitsstoffe sind Arbeitsstoffe, die brandfördernde, hochentzündliche, leicht entzündliche oder entzündliche Eigenschaften aufweisen.
 (3) Gesundheitsgefährdende Arbeitsstoffe sind Arbeitsstoffe, die
-- 1. sehr giftige, giftige, mindergiftige, ätzende, reizende, krebserzeugende, erbgutverändernde oder chronisch schädigende oder
-- 2. fortpflanzungsgefährdende, sensibilisierende, fibrogene, radioaktive, infektiöse oder biologisch inerte Eigenschaften aufweisen.
-(4) Biologische Arbeitsstoffe sind Mikroorganismen, einschließlich genetisch veränderter Mikroorganismen, Zellkulturen und Humanendoparasiten, die Infektionen, Allergien oder toxische Wirkungen hervorrufen könnten. Entsprechend den von ihnen ausgehenden Risiken gilt folgende Unterteilung in vier Risikogruppen:
+- 1. sehr giftige, giftige, gesundheitsschädliche (mindergiftige), ätzende, reizende, krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende oder sensibilisierende oder
+- 2. fibrogene, radioaktive oder biologisch inerte Eigenschaften aufweisen.
+(4) Biologische Arbeitsstoffe sind Mikroorganismen, einschließlich genetisch veränderter Mikroorganismen, Zellkulturen und Humanendoparasiten, die Infektionen, Allergien oder toxische Wirkungen hervorrufen könnten. Entsprechend dem von ihnen ausgehenden Infektionsrisiko gilt folgende Unterteilung in vier Risikogruppen:
 - 1. Biologische Arbeitsstoffe der Gruppe 1 sind Stoffe, bei denen es unwahrscheinlich ist, daß sie beim Menschen eine Krankheit verursachen.
 - 2. Biologische Arbeitsstoffe der Gruppe 2 sind Stoffe, die eine Krankheit beim Menschen hervorrufen können und eine Gefahr für Bedienstete darstellen könnten. Eine Verbreitung des Stoffes in der Bevölkerung ist unwahrscheinlich, eine wirksame Vorbeugung oder Behandlung ist normalerweise möglich.
 - 3. Biologische Arbeitsstoffe der Gruppe 3 sind Stoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für die Bediensteten darstellen können. Die Gefahr einer Verbreitung in der Bevölkerung kann bestehen, doch ist normalerweise eine wirksame Vorbeugung oder Behandlung möglich.
 - 4. Biologische Arbeitsstoffe der Gruppe 4 sind Stoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für Bedienstete darstellen. Die Gefahr einer Verbreitung in der Bevölkerung ist unter Umständen groß, normalerweise ist eine wirksame Vorbeugung oder Behandlung nicht möglich.
-(5) Für die in Abs. 2 und Abs. 3 Z 1 genannten Eigenschaften sowie für die Eigenschaft „explosionsgefährlich“ gelten die entsprechenden Begriffsbestimmungen des Chemikaliengesetzes in der Fassung BGBl. Nr. 326/1987.
+(5) Für die in Abs. 2 und Abs. 3 Z 1 genannten Eigenschaften sowie für die Eigenschaft “explosionsgefährlich” gelten die entsprechenden Begriffsbestimmungen des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997.
 (6) Für die in Abs. 3 Z 2 genannten Eigenschaften gelten folgende Begriffsbestimmungen: Arbeitsstoffe gelten als
-- 1. „fortpflanzungsgefährdend“, wenn sie durch Einatmung, Einnahme oder Aufnahme durch die Haut nicht vererbbare Schäden der Nachkommenschaft hervorrufen oder deren Häufigkeit erhöhen oder eine Beeinträchtigung der männlichen oder weiblichen Fortpflanzungsfunktionen oder Fortpflanzungsfähigkeit zur Folge haben können;
-- 2. „sensibilisierend“, wenn sie durch Einatmung oder durch Aufnahme durch die Haut eine Überempfindlichkeitsreaktion hervorrufen können, sodaß bei künftiger Exposition gegenüber dem Arbeitsstoff charakteristische Störungen auftreten;
-- 3. „fibrogen“, wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können;
-- 4. „radioaktiv“, wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden;
-- 5. „infektiös“, wenn sie mit Krankheitserregern behaftet sind, die beim Menschen Krankheiten hervorrufen können;
-- 6. „biologisch inert“, wenn sie als Stäube weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+- 3. “fibrogen”, wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können;
+- 4. “radioaktiv”, wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden;
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+- 6. “biologisch inert”, wenn sie als Stäube weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12117075","since":"1999-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40048795","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Ermittlung und Beurteilung von Arbeitsstoffen**
 § 41. (1) Der Dienstgeber muß sich im Rahmen der Ermittlung und Beurteilung der Gefahren hinsichtlich aller Arbeitsstoffe vergewissern, ob es sich um gefährliche Arbeitsstoffe handelt.
 (2) Der Dienstgeber muß die Eigenschaften der Arbeitsstoffe ermitteln und gefährliche Arbeitsstoffe nach ihren Eigenschaften gemäß § 40 einstufen.
 (3) Der Dienstgeber muß die Gefahren beurteilen, die mit dem Vorhandensein der Arbeitsstoffe verbunden sein könnten. Er muß dazu insbesondere die Angaben der Hersteller oder Importeure, praktische Erfahrungen, Prüfergebnisse und wissenschaftliche Erkenntnisse heranziehen. Im Zweifel muß er Auskünfte der Hersteller oder Importeure einholen.
 (4) Werden Arbeitsstoffe erworben, gilt für die Ermittlung und Einstufung gemäß Abs. 2 folgendes:
-- 1. Sofern ein erworbener Arbeitsstoff nach den Bestimmungen des Chemikaliengesetzes oder des Pflanzenschutzmittelgesetzes 1997, BGBl. I Nr. 60, gekennzeichnet ist, kann der Dienstgeber, wenn er über keine anderen Erkenntnisse verfügt, davon ausgehen, daß die Angaben dieser Kennzeichnung hinsichtlich der im Chemikaliengesetz bzw. im Pflanzenschutzmittelgesetz 1997 angeführten gefährlichen Eigenschaften zutreffend und vollständig sind.
-- 2. Sofern ein erworbener Arbeitsstoff nicht nach den Bestimmungen des Chemikaliengesetzes oder des Pflanzenschutzmittelgesetzes gekennzeichnet ist, kann der Dienstgeber, wenn er über keine anderen Erkenntnisse verfügt, davon ausgehen, daß der Arbeitsstoff der Kennzeichnungspflicht nach den Bestimmungen des Chemikaliengesetzes und des Pflanzenschutzmittelgesetzes 1997 nicht unterliegt.
+- 1. Sofern ein erworbener Arbeitsstoff nach dem Chemikaliengesetz 1996, dem Pflanzenschutzmittelgesetz 1997, BGBl. I Nr. 60/1997, dem Abfallwirtschaftsgesetz (AWG), BGBl. Nr. 325/1990, oder dem Biozid-Produkte-Gesetz (BiozidG), BGBl. I Nr. 105/2000, gekennzeichnet oder deklariert ist, kann der Dienstgeber, der über keine anderen Erkenntnisse verfügt, davon ausgehen, dass die Angaben dieser Kennzeichnung zutreffend und vollständig sind.
+- 2. Ist ein erworbener Arbeitsstoff nicht nach Z 1 gekennzeichnet oder deklariert, kann der Dienstgeber, der über keine anderen Erkenntnisse verfügt, davon ausgehen, dass der Arbeitsstoff keiner Kennzeichnungspflicht nach den in Z 1 genannten Bundesgesetzen unterliegt.
 (5) Der Dienstgeber muß in regelmäßigen Zeitabständen Art, Ausmaß und Dauer der Einwirkung von gesundheitsgefährdenden Arbeitsstoffen und von biologischen Arbeitsstoffen im Sinne des § 40 Abs. 1 auf die Bediensteten ermitteln, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen und bei Auftreten von Gesundheitsbeschwerden, die arbeitsbedingt sein können, vorzunehmen.
 (6) Der Dienstgeber muß in regelmäßigen Zeitabständen ermitteln, ob explosionsgefährliche oder brandgefährliche Arbeitsstoffe in einer für die Sicherheit der Bediensteten gefährlichen Konzentration vorliegen, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen vorzunehmen.
 
@@ -724,12 +724,12 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (8) Abs. 1 und Abs. 3 bis 7 gelten auch für wiederkehrende Untersuchungen der Hörfähigkeit.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12117092","since":"1999-06-01"} -->
+<!-- {"label":"§ 58","id":"NOR40048796","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Dienstgeberpflichten**
 § 58. (1) Der Dienstgeber hat den untersuchenden Ärzten Zugang zu den Arbeitsplätzen der zu untersuchenden Bediensteten sowie zu allen für die Durchführung oder Beurteilung notwendigen Informationen, wie zum Beispiel zu Meßergebnissen, zu gewähren.
 (2) Werden Eignungs- und Folgeuntersuchungen, wiederkehrende Untersuchungen der Hörfähigkeit sowie sonstige besondere Untersuchungen während der Dienststunden dieser Dienststelle durchgeführt, ist den Bediensteten die hiefür erforderliche Zeit zu gewähren.
-(3) In den Sicherheits- und Gesundheitsschutzdokumenten sind jene Bereiche anzuführen, in denen Bedienstete mit Tätigkeiten beschäftigt werden, die Eignungs- und Folgeuntersuchungen erforderlich machen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 131/2003)
 (4) Der Dienstgeber hat dafür zu sorgen, daß über jeden Bediensteten, für den Eignungs- oder Folgeuntersuchungen erforderlich sind, Aufzeichnungen geführt werden, die folgendes zu enthalten haben:
 - 1. Vor- und Zuname, Geburtsdatum und Anschrift,
 - 2. Art der Tätigkeit, die die Untersuchungspflicht begründet,
@@ -773,7 +773,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (7) Im Freien und in nicht allseits umschlossenen Räumen dürfen ständige Arbeitsplätze nur eingerichtet werden, wenn dies wegen der Art der Tätigkeiten oder aus sonstigen wichtigen dienststellenspezifischen Gründen erforderlich ist. Bei Arbeitsplätzen in nicht allseits umschlossenen Räumen sowie bei ortsgebundenen Arbeitsplätzen im Freien ist dafür zu sorgen, daß die Bediensteten durch geeignete Einrichtungen gegen Witterungseinflüsse soweit als möglich geschützt sind. Bei Arbeitsplätzen im Freien ist dafür zu sorgen, daß die Bediensteten nicht ausgleiten oder abstürzen können.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12117096","since":"1999-06-01"} -->
+<!-- {"label":"§ 62","id":"NOR40048797","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Fachkenntnisse und besondere Aufsicht**
 § 62. (1) Zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten oder für andere Bedienstete verbunden sind, dürfen nur Bedienstete herangezogen werden, die
@@ -783,7 +783,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (2) Abs. 1 gilt für die Durchführung von Taucherarbeiten, das Führen von bestimmten Kranen und Staplern, die Durchführung von Sprengarbeiten sowie sonstige Arbeiten mit vergleichbarem Risiko.
 (3) Mit der Durchführung von Sprengarbeiten dürfen darüber hinaus nur Bedienstete beschäftigt werden, die verläßlich sind.
 (4) Wenn es für eine sichere Durchführung der Arbeiten erforderlich ist, hat die Organisation und Vorbereitung durch Personen zu erfolgen, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen. Dies gilt für Vorbereitungs- und Organisationsarbeiten betreffend besonders gefährliche Arbeiten unter Spannung, bühnentechnische und beleuchtungstechnische Arbeiten sowie sonstige Arbeiten, für die hinsichtlich der Vorbereitung und Organisation vergleichbare Anforderungen bestehen.
-(5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, Arbeiten in Druckluft sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen.
+(5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen.
 (6) Abs. 2 bis 5 gelten auch für Vertreter des Bundes (§ 2 Abs. 2), soweit dies zur Vermeidung einer Gefahr für die Sicherheit oder die Gesundheit der Bediensteten erforderlich ist.
 (7) Der Dienstgeber hat ein Verzeichnis jener Bediensteten zu führen, die Tätigkeiten im Sinne der Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
@@ -846,7 +846,7 @@ zu erbringen.
 (6) Die Abs. 1, 2 mit Ausnahme des letzten Satzes und 4 gelten auch für die vom Dienstgeber den Bediensteten zur Erbringung von Arbeitsleistungen außerhalb der Arbeitsstätte zur Verfügung gestellten Bildschirmgeräte, Eingabe- oder Datenerfassungsvorrichtungen sowie Zusatzgeräte, Arbeitstische bzw. Arbeitsflächen und Sitzgelegenheiten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12117102","since":"1999-06-01"} -->
+<!-- {"label":"§ 68","id":"NOR40048798","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Besondere Maßnahmen bei Bildschirmarbeit**
 § 68. (1) Im Rahmen der Ermittlung und Beurteilung der Gefahren ist auch auf die mögliche Beeinträchtigung des Sehvermögens sowie auf physische und psychische Belastungen besonders Bedacht zu nehmen. Auf Grundlage dieser Ermittlung und Beurteilung sind zweckdienliche Maßnahmen zur Ausschaltung der festgestellten Gefahren zu treffen, wobei das allfällige Zusammenwirken der festgestellten Gefahren zu berücksichtigen ist.
@@ -863,7 +863,7 @@ zu erbringen.
 - 4. Den Bediensteten sind spezielle Sehhilfen zur Verfügung zu stellen, wenn die Ergebnisse der Untersuchungen nach Z 2 und 3 ergeben, daß diese notwendig sind.
 (4) Maßnahmen nach Abs. 3 Z 2 bis 4 dürfen in keinem Fall zu einer finanziellen Mehrbelastung der Bediensteten führen.
 (5) Auf tragbare Datenverarbeitungsgeräte, die nicht regelmäßig am Arbeitsplatz eingesetzt werden, ist Abs. 2 nicht anzuwenden.
-(6) Auf die in § 67 Abs. 5 angeführten Einrichtungen bzw. Geräte ist Abs. 2 nur anzuwenden, soweit die Art oder Zweckbestimmung der Einrichtung oder die Art der Arbeitsvorgänge dem nicht entgegenstehen.
+(6) Auf die in § 67 Abs. 5 angeführten Einrichtungen bzw. Geräte ist Abs. 2 nur anzuwenden, soweit die Art oder Zweckbestimmung der Einrichtung oder die Art der Arbeitsvorgänge dem nicht entgegenstehen. Auf die in § 67 Abs. 5 Z 1 und 2 angeführten Fahrer- und Bedienungsstände von Fahrzeugen und Datenverarbeitungsanlagen an Bord eines Verkehrsmittels ist Abs. 3 Z 1 nur anzuwenden, soweit die Art oder Zweckbestimmung der Einrichtung oder die Art der Arbeitsvorgänge dem nicht entgegenstehen.
 (7) Abs. 2 gilt auch für Bildschirmarbeit außerhalb der Arbeitsstätte.
 
 ## § 69
@@ -916,12 +916,12 @@ zu erbringen.
 - 6. die Tätigkeiten und Bedingungen, bei denen Arbeitskleidung zur Verfügung gestellt werden muß.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40010281","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 73","id":"NOR40048799","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
 **Bestellung von Sicherheitsfachkräften**
-§ 73. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen Sicherheitsfachkräfte zu bestellen. Diese Verpflichtung kann erfüllt werden:
+§ 73. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung kann erfüllt werden:
 - 1. durch Beschäftigung von Sicherheitsfachkräften im Rahmen eines Dienstverhältnisses (eigene Sicherheitsfachkräfte) oder
 - 2. durch Inanspruchnahme externer Sicherheitsfachkräfte oder
 - 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren des Bundesministers für Wirtschaft und Arbeit enthalten ist.
@@ -953,24 +953,24 @@ zu erbringen.
 - 3. das zuständige Personalvertretungsorgan auf Verlangen beraten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12117109","since":"1999-06-01"} -->
+<!-- {"label":"§ 75","id":"NOR40048800","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
-**Mindesteinsatzzeit der Sicherheitsfachkräfte**
-§ 75. (1) Sicherheitsfachkräfte sind in dem zur Erfüllung ihrer Aufgaben erforderlichen Ausmaß, mindestens aber im Ausmaß der Mindesteinsatzzeit, zu beschäftigen.
-(2) Die Mindesteinsatzzeit richtet sich nach der Anzahl der in einer Dienststelle (Dienststellenteil) beschäftigten Bediensteten und den darin auftretenden Gefährdungen für die Gesundheit und Sicherheit der Bediensteten (Gefährdungspotential). Teilzeitbeschäftigte Bedienstete sind bei der Berechnung der Anzahl der Bediensteten entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen.
-(3) Die Mindesteinsatzzeit beträgt pro Bediensteten und Kalenderjahr an Dienststellen (Dienststellenteilen) mit einem
+**Tätigkeiten der Sicherheitsfachkräfte**
+§ 75. (1) Sicherheitsfachkräfte sind mindestens im Ausmaß von 75 vH der für sie gemäß Abs. 2 und 3 ermittelten jährlichen Präventionszeit zu beschäftigen. Zumindest im Ausmaß der restlichen 25 vH der jährlichen Präventionszeit hat der Dienstgeber je nach der in der Dienststelle gegebenen Gefährdungs- und Belastungssituation gemäß § 74 Abs. 3 oder § 77 Abs. 3 beizuziehende sonstige geeignete Fachleute, wie Chemiker, Toxikologen, Ergonomen, insbesondere jedoch Arbeitspsychologen, oder die Präventivfachkräfte zu beschäftigen.
+(2) Die Präventionszeit richtet sich nach der Anzahl der in einer Dienststelle (Dienststellenteil) beschäftigten Bediensteten und den darin auftretenden Gefährdungen für die Gesundheit und Sicherheit der Bediensteten (Gefährdungspotential). Teilzeitbeschäftigte Bedienstete sind bei der Berechnung der Anzahl der Bediensteten entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen.
+(3) Die Präventionszeit beträgt pro Bediensteten und Kalenderjahr an Dienststellen (Dienststellenteilen) mit einem
 - 1. hohen Gefährdungspotential 1,3,
 - 2. mittleren Gefährdungspotential 0,8 und
 - 3. geringen Gefährdungspotential 0,4
 Stunden.
-(4) In die Mindesteinsatzzeit darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
+(4) In die Präventionszeit der Sicherheitsfachkräfte darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
 - 1. die Beratung und Unterstützung des Dienstgebers in Angelegenheiten gemäß § 74 Abs. 3,
-- 2. die Beratung der Bediensteten, der Sicherheitsvertrauenpersonen und des zuständigen Personalvertretungsorganes in Angelegenheiten der Arbeitssicherheit und der menschengerechten Arbeitsgestaltung,
+- 2. die Beratung der Bediensteten, der Sicherheitsvertrauenspersonen und des zuständigen Personalvertretungsorganes in Angelegenheiten der Arbeitssicherheit und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
 - 4. die Ermittlung und Untersuchung der Ursachen von Dienst- und Arbeitsunfällen und arbeitsbedingten Erkrankungen sowie die Auswertung dieser Ermittlungen und Untersuchungen,
-- 5. die Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen gemäß § 4 Abs. 4 und 5 samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
-- 6. die Weiterbildung bis zum Höchstausmaß von 15% der Mindesteinsatzzeit pro Kalenderjahr,
-- 7. die Tätigkeit im Rahmen des Arbeitsschutzausschusses,
+- 5. die Überprüfung und Anpassung der nach den Bedienstetenschutzvorschriften erforderlichen Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
+- 6. bei eigenen Sicherheitsfachkräften (§ 73 Abs. 1 Z 1) die Weiterbildung bis zum Höchstausmaß von 15 vH der für sie festgelegten jährlichen Präventionszeit,
+- 7. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und des zentralen Arbeitsschutzausschusses,
 - 8. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet der Arbeitssicherheit und der Arbeitsgestaltung und
 - 9. die Koordination der Tätigkeit mehrerer Sicherheitsfachkräfte.
 
@@ -982,14 +982,14 @@ Stunden.
 (2) Die arbeitsmedizinische Betreuung hat durch arbeitsmedizinische Zentren gemäß § 80 ASchG, die in der aktuellen Liste der arbeitsmedizinischen Zentren des Bundesministers für Wirtschaft und Arbeit enthalten sind, zu erfolgen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12117111","since":"1999-06-01"} -->
+<!-- {"label":"§ 77","id":"NOR40048801","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Aufgaben, Information und Beiziehung des arbeitsmedizinischen**
 **Zentrums**
 § 77. (1) Das arbeitsmedizinische Zentrum hat die Aufgabe, den Dienstgeber, die Bediensteten, die Sicherheitsvertrauenspersonen und das zuständige Personalvertretungsorgan auf dem Gebiet des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung zu beraten und den Dienstgeber bei der Erfüllung seiner Pflichten auf diesen Gebieten zu unterstützen.
 (2) Der Dienstgeber hat dem arbeitsmedizinischen Zentrum alle zur Erfüllung seiner Aufgaben erforderlichen Informationen und Unterlagen zur Verfügung zu stellen, insbesondere betreffend die Sicherheits- und Gesundheitsschutzdokumente, Aufzeichnungen und Berichte über Dienst- und Arbeitsunfälle, die Ergebnisse von Messungen betreffend gefährliche Arbeitsstoffe und Lärm sowie von sonstigen für die Sicherheit und den Gesundheitsschutz maßgebenden Messungen und Untersuchungen. Das arbeitsmedizinische Zentrum ist gesondert zu informieren, wenn Bedienstete aufgenommen oder der betreffenden Dienststelle länger als drei Monate dienstzugeteilt werden oder wenn Bedienstete/Arbeitnehmer auf Grund einer kürzeren Dienstzuteilung oder einer Überlassung gemäß § 9 beschäftigt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 (3) Der Dienstgeber hat das arbeitsmedizinische Zentrum und erforderlichenfalls weitere geeignete Fachleute hinzuzuziehen:
-- 1. in allen Fragen der Erhaltung und Förderung der Gesundheit am Arbeitsplatz,
+- 1. in allen Fragen der Erhaltung und Förderung der Gesundheit am Arbeitsplatz und der Verhinderung arbeitsbedingter Erkrankungen,
 - 2. bei der Planung von Arbeitsstätten,
 - 3. bei der Beschaffung oder Änderung von Arbeitsmitteln,
 - 4. bei der Einführung oder Änderung von Arbeitsverfahren und der Einführung von Arbeitsstoffen,
@@ -1007,25 +1007,25 @@ Stunden.
 (5) Der Dienstgeber hat dafür zu sorgen, daß alle Bediensteten sich auf Wunsch einer regelmäßigen geeigneten Überwachung der Gesundheit je nach den Gefahren für ihre Sicherheit und Gesundheit am Arbeitsplatz durch die Arbeitsmediziner unterziehen können. Die Regelungen über besondere Eignungs- und Folgeuntersuchungen bleiben unberührt.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12117112","since":"1999-06-01"} -->
+<!-- {"label":"§ 78","id":"NOR40048802","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
-**Mindesteinsatzzeit des arbeitsmedizinischen Zentrums**
-§ 78. (1) Das arbeitsmedizinische Zentrum ist in dem zur Erfüllung seiner Aufgaben erforderlichen Ausmaß, mindestens aber im Ausmaß der Mindesteinsatzzeit, in Anspruch zu nehmen.
-(2) Die Mindesteinsatzzeit richtet sich nach der Anzahl der in einer Dienststelle (Dienststellenteil) beschäftigten Bediensteten und den darin auftretenden Gefährdungen für die Gesundheit und Sicherheit der Bediensteten (Gefährdungspotential). Teilzeitbeschäftigte Bedienstete sind bei der Berechnung der Anzahl der Bediensteten entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen.
-(3) Die Mindesteinsatzzeit beträgt pro Bediensteten und Kalenderjahr an Dienststellen (Dienststellenteilen) mit einem
+**Tätigkeiten des arbeitsmedizinischen Zentrums**
+§ 78. (1) Die Arbeitsmediziner des arbeitsmedizinischen Zentrums sind mindestens im Ausmaß von 75 vH der für sie gemäß Abs. 2 und 3 ermittelten jährlichen Präventionszeit zu beschäftigen. Zumindest im Ausmaß der restlichen 25 vH der jährlichen Präventionszeit hat der Dienstgeber je nach der in der Dienststelle gegebenen Gefährdungs- und Belastungssituation gemäß § 74 Abs. 3 oder § 77 Abs. 3 beizuziehende sonstige geeignete Fachleute, wie Chemiker, Toxikologen, Ergonomen, insbesondere jedoch Arbeitspsychologen, oder die Präventivfachkräfte zu beschäftigen.
+(2) Die Präventionszeit richtet sich nach der Anzahl der in einer Dienststelle (Dienststellenteil) beschäftigten Bediensteten und den darin auftretenden Gefährdungen für die Gesundheit und Sicherheit der Bediensteten (Gefährdungspotential). Teilzeitbeschäftigte Bedienstete sind bei der Berechnung der Anzahl der Bediensteten entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen.
+(3) Die Präventionszeit beträgt pro Bediensteten und Kalenderjahr an Dienststellen (Dienststellenteilen) mit einem
 - 1. hohen Gefährdungspotential 1,0,
 - 2. mittleren Gefährdungspotential 0,6 und
 - 3. geringen Gefährdungspotential 0,3
 Stunden.
-(4) In die Mindesteinsatzzeit darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
+(4) In die Präventionszeit der Arbeitsmediziner des arbeitsmedizinischen Zentrums darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
 - 1. die Beratung und Unterstützung des Dienstgebers in Angelegenheiten gemäß § 77 Abs. 3,
-- 2. die Beratung der Bediensteten, der Sicherheitsvertrauenpersonen und des zuständigen Personalvertretungsorganes in Angelegenheiten des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung,
+- 2. die Beratung der Bediensteten, der Sicherheitsvertrauenspersonen und des zuständigen Personalvertretungsorganes in Angelegenheiten des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
-- 4. die Ermittlung und Untersuchung der Ursachen von arbeitsbedingten Erkrankungen und Gesundheitsgefahren sowie die Auswertung dieser Ermittlungen und Untersuchungen,
-- 5. die Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen gemäß § 4 Abs. 4 und 5 samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
-- 6. die arbeitsmedizinische Untersuchung von Bediensteten bis zum Höchstausmaß von 20% der Mindesteinsatzzeit,
+- 4. die Ermittlung und Untersuchung der Ursachen von Dienst- und Arbeitsunfällen und arbeitsbedingten Erkrankungen und Gesundheitsgefahren sowie die Auswertung dieser Ermittlungen und Untersuchungen,
+- 5. die Überprüfung und Anpassung der nach den Bedienstetenschutzvorschriften erforderlichen Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
+- 6. die arbeitsmedizinische Untersuchung von Bediensteten bis zum Höchstausmaß von 20 vH der für sie festgelegten jährlichen Präventionszeit,
 - 7. die Durchführung von Schutzimpfungen, die mit der Tätigkeit der Bediensteten im Zusammenhang stehen,
-- 8. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und
+- 8. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und des zentralen Arbeitsschutzausschusses,
 - 9. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet des Gesundheitsschutzes und der Gesundheitsförderung.
 
 ## § 78a
@@ -1038,28 +1038,28 @@ Stunden.
 (4) Besteht in der Arbeitsstätte ein Arbeitsschutzausschuss (§ 84) und findet eine Sitzung des Ausschusses während der Beschäftigung sonstiger Fachleute innerhalb der Präventionszeit statt, sind sie der Sitzung beizuziehen und hat die Tagesordnung dieser Sitzung die Behandlung ihrer Berichte vorzusehen. Für diese gilt § 80 Abs. 2 zweiter Satz.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12117113","since":"1999-06-01"} -->
+<!-- {"label":"§ 79","id":"NOR40048804","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Gemeinsame Bestimmungen**
 § 79. (1) Die nachstehenden Bestimmungen gelten für Sicherheitsfachkräfte und Arbeitsmediziner der arbeitsmedizinischen Zentren gleichermaßen. Sicherheitsfachkräfte und Arbeitsmediziner werden im folgenden als Präventivfachkräfte bezeichnet.
 (2) Wenn ein Arbeitsschutzausschuß besteht, ist er vor der Bestellung von Präventivfachkräften anzuhören.
-(3) Der Dienstgeber hat dem zuständigen Arbeitsinspektorat Namen und Einsatzzeit der Präventivfachkräfte mitzuteilen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
 (4) Die Bestellung von Präventivfachkräften hat jeweils für eine Dienststelle zu erfolgen. Bei zentralen Beschaffungsvorgängen, die durch die Zentralstellen für den Bereich der nachgeordneten Dienststellen durchgeführt werden, sind bei Maßnahmen, die eine Hinzuziehung der Präventivfachkräfte erforderlich machen, Präventivfachkräfte aus dem Kreis der für diese Dienststellen bestellten Präventivfachkräfte heranzuziehen.
 (5) Werden für eine Dienststelle mehrere Sicherheitsfachkräfte gemäß § 73 Abs. 1 Z 1 bestellt, ist einer von ihnen die Leitung zu übertragen. Sicherheitsfachkräfte gemäß § 73 Abs. 1 Z 1 und deren Leitung sind unmittelbar einem Dienststellenleiter zu unterstellen. Bei Bestellung mehrerer Präventivfachkräfte und bei Inanspruchnahme eines Zentrums neben eigenen oder externen Präventivfachkräften für eine Dienststelle ist für deren Zusammenarbeit und Koordination zu sorgen.
 (6) Der Dienstgeber hat den eigenen Sicherheitsfachkräften Gelegenheit zu geben, die für ihre Tätigkeit erforderlichen Fachkenntnisse zu erweitern.
 (7) Die Bestellung von Präventivfachkräften enthebt den Dienstgeber nicht von seiner Verantwortlichkeit für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen. Den Präventivfachkräften oder deren Leitung kann die Verantwortlichkeit für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen nicht rechtswirksam übertragen werden. § 15 gilt auch für eigene Präventivfachkräfte.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12117114","since":"1999-06-01"} -->
+<!-- {"label":"§ 80","id":"NOR40048805","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Aufzeichnungen und Berichte**
-§ 80. (1) Präventivfachkräfte haben Aufzeichnungen über die geleistete Einsatzzeit und die nach diesem Bundesgesetz durchgeführten Tätigkeiten zu führen, insbesondere auch über die von ihnen durchgeführten Besichtigungen und Untersuchungen sowie deren Ergebnisse. Den Organen der Arbeitsinspektion ist auf Verlangen Einsicht in diese Unterlagen zu gewähren.
-(2) Besteht ein Arbeitsschutzausschuß, so haben die Präventivfachkräfte an den Sitzungen des Arbeitsschutzausschusses teilzunehmen, sofern der Teilnahme nicht wichtige Hinderungsgründe entgegenstehen. Sind sie an der Teilnahme verhindert, so haben sie dem Arbeitsschutzausschuß einen schriftlichen Bericht über ihre Tätigkeit und gegebenenfalls Vorschläge zur Verbesserung der Arbeitsbedingungen zu übermitteln.
-(3) Besteht kein Arbeitsschutzausschuß, so haben die Präventivfachkräfte dem Dienstgeber jährlich einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen. Der Dienststellenleiter hat diesen Bericht den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, ist dieser Bericht an geeigneter Stelle zur Einsichtnahme durch die Bediensteten aufzulegen. Dem zuständigen Arbeitsinspektorat hat der Dienstgeber auf Verlangen eine Ausfertigung dieses Berichtes zu übermitteln.
+§ 80. (1) Präventivfachkräfte haben Aufzeichnungen über die geleistete Präventionszeit und die nach diesem Bundesgesetz durchgeführten Tätigkeiten zu führen, insbesondere auch über die von ihnen durchgeführten Besichtigungen und Untersuchungen sowie deren Ergebnisse. Den Organen der Arbeitsinspektion ist auf Verlangen Einsicht in diese Unterlagen zu gewähren. Nach Beendigung ihrer Tätigkeit haben Präventivfachkräfte diese Unterlagen sowie Berichte gemäß Abs. 2 und 3 an ihre Nachfolger in der Dienststelle zu übergeben.
+(2) Besteht ein Arbeitsschutzausschuß, so haben die Präventivfachkräfte an den Sitzungen des Arbeitsschutzausschusses teilzunehmen, sofern der Teilnahme nicht wichtige Hinderungsgründe entgegenstehen. Sind sie an der Teilnahme verhindert, so haben sie dem Arbeitsschutzausschuss einen schriftlichen Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen zu übermitteln, der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat.
+(3) Besteht kein Arbeitsschutzausschuß, so haben die Präventivfachkräfte dem Dienstgeber jährlich einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen; der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat. Der Dienststellenleiter hat diesen Bericht den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, ist dieser Bericht an geeigneter Stelle zur Einsichtnahme durch die Bediensteten aufzulegen. Dem zuständigen Arbeitsinspektorat hat der Dienstgeber auf Verlangen eine Ausfertigung dieses Berichtes zu übermitteln.
 (4) Sicherheitstechnische Zentren und arbeitsmedizinische Zentren sind verpflichtet, dem Arbeitsinspektorat auf Verlangen Auskunft darüber zu erteilen,
 - 1. wer als Sicherheitsfachkraft bzw. als Arbeitsmediziner vom Zentrum beschäftigt wird,
 - 2. welche Dienststellen (Dienststellenteile) vom Zentrum betreut werden, und
-- 3. welche Einsatzzeit in diesen Dienststellen (Dienststellenteilen) geleistet wird.
+- 3. welche Präventionszeit in diesen Dienststellen (Dienststellenteilen) geleistet wird.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12117115","since":"1999-06-01"} -->
@@ -1086,15 +1086,64 @@ Stunden.
 (3) Wenn ein Arbeitsschutzausschuß besteht, ist der Dienstgeber im Falle einer Mitteilung gemäß Abs. 2 verpflichtet, unverzüglich den Arbeitsschutzausschuß einzuberufen. Im Arbeitsschutzausschuß sind unter Beteiligung des Arbeitsinspektorates die geltend gemachten Mängel bei der Aufgabenerfüllung zu behandeln.
 (4) Wenn kein Arbeitsschutzausschuß besteht, hat der Dienstgeber im Falle einer Mitteilung nach Abs. 2 gegenüber dem Arbeitsinspektorat binnen vier Wochen zu den Beanstandungen schriftlich Stellung zu nehmen.
 
+## § 84
+<!-- {"label":"§ 84","id":"NOR40048806","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+
+**Arbeitsschutzausschuss**
+§ 84. (1) Der Dienstgeber ist verpflichtet, in Dienststellen, in denen er regelmäßig mindestens 100 Bedienstete beschäftigt, einen Arbeitsschutzausschuss einzurichten. Diese Verpflichtung gilt für Dienststellen mit einem geringen Gefährdungspotential erst ab der regelmäßigen Beschäftigung von mindestens 250 Bediensteten. Die auf auswärtigen Arbeitsstellen beschäftigten Bediensteten sind einzurechnen.
+(2) Der Arbeitsschutzausschuss hat die Aufgabe, die gegenseitige Information, den Erfahrungsaustausch und die Koordination der Arbeitsschutzeinrichtungen im Wirkungsbereich der Dienststelle zu gewährleisten und auf eine Verbesserung der Sicherheit, des Gesundheitsschutzes und der Arbeitsbedingungen hinzuwirken. Der Arbeitsschutzausschuss hat sämtliche Anliegen der Sicherheit, des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung zu beraten. Im Arbeitsschutzausschuss sind insbesondere die Berichte und Vorschläge der Sicherheitsvertrauenspersonen, der Sicherheitsfachkräfte und der Arbeitsmediziner zu erörtern. Der Arbeitsschutzausschuss hat die Zusammenarbeit innerhalb der Dienststelle in allen Fragen von Sicherheit und Gesundheitsschutz zu fördern und Grundsätze für die Weiterentwicklung des Bedienstetenschutzes innerhalb der Dienststelle zu erarbeiten.
+(3) Dem Ausschuss gehören als Mitglieder an:
+- 1. Der Dienststellenleiter oder die von ihm beauftragte Person;
+- 2. die für die Einhaltung der Bedienstetenschutzvorschriften in der Dienststelle sonst verantwortlichen Personen;
+- 3. die Sicherheitsfachkraft oder, wenn mehrere Sicherheitsfachkräfte für die Dienststelle bestellt sind, deren Leiter;
+- 4. die Arbeitsmediziner des arbeitsmedizinischen Zentrums;
+- 5. die Sicherheitsvertrauenspersonen;
+- 6. ein vom zuständigen Dienststellenausschuss zu bestellender Vertreter.
+Sind an der Dienststelle mehrere Personalvertretungsorgane eingerichtet, ist der Vertreter nach Z 6 durch jenen Dienststellenausschuss zu bestellen, der bei der letzten Personalvertretungswahl die größte Zahl an Wahlberechtigten aufgewiesen hat.
+(4) Den Vorsitz im Arbeitsschutzausschuss führt der Dienststellenleiter oder eine von ihm beauftragte Person.
+(5) Der Dienststellenleiter oder die von ihm beauftragte Person hat den Arbeitsschutzausschuss nach Erfordernis, mindestens aber zweimal pro Kalenderjahr, einzuberufen. Eine Einberufung hat jedenfalls zu erfolgen, wenn es die besonderen Verhältnisse auf dem Gebiet des Bedienstetenschutzes in der Dienststelle erfordern oder wenn ein Drittel der Mitglieder des Arbeitsschutzausschusses eine Einberufung verlangt. Die Einladung zu den Sitzungen des Arbeitsschutzausschusses ist mindestens drei Wochen vor dem Sitzungstermin abzusenden und hat zu enthalten:
+- 1. Ort und Zeit der Sitzung;
+- 2. die Tagesordnung, die jedenfalls Berichte der Sicherheitsvertrauenspersonen und der Präventivfachkräfte vorzusehen hat;
+- 3. die Unterlagen zu den Beratungsgegenständen.
+(6) Der Vorsitzende kann den Sitzungen des Arbeitsschutzausschusses von sich aus oder auf Empfehlung von Mitgliedern des Ausschusses Sachverständige, sonstige Personen mit Aufgaben auf dem Gebiet des Bediensteten- oder Umweltschutzes sowie das zuständige Arbeitsinspektorat beiziehen.
+(7) Über jede Sitzung des Arbeitsschutzausschusses ist ein Ergebnisprotokoll anzufertigen. Das Ergebnisprotokoll hat zu enthalten:
+- 1. Ort, Datum und Dauer der Sitzung;
+- 2. die Beratungsgegenstände;
+- 3. die Namen der Anwesenden;
+- 4. eine Zusammenfassung der von einzelnen Teilnehmern zu den Beratungsgegenständen vertretenen Standpunkte und Vorschläge, die auch allenfalls abweichende Standpunkte und Vorschläge zu enthalten hat.
+(8) Das Ergebnisprotokoll ist vom Vorsitzenden zu unterschreiben. Waren die Präventivfachkräfte oder die vom Dienststellenleiter gemäß § 78a Abs. 4 der Sitzung beizuziehenden sonstigen Fachleute verhindert, an der Sitzung des Ausschusses teilzunehmen, sind dem Protokoll deren schriftliche Berichte anzuschließen. Eine Ausfertigung des Ergebnisprotokolls ist an alle Mitglieder des Arbeitsschutzausschusses zu versenden. Das Ergebnisprotokoll ist dem zuständigen Arbeitsinspektorat auf Verlangen vorzulegen.
+(9) In den im § 88 Abs. 3 genannten Dienststellen werden die Aufgaben des Arbeitsinspektors vom Bundesminister für Landesverteidigung wahrgenommen.
+
+## § 84a
+<!-- {"label":"§ 84a","id":"NOR40048807","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+
+**Zentraler Arbeitsschutzausschuss**
+§ 84a. (1) In Ressorts mit mehreren Dienststellen, in denen ein Arbeitsschutzausschuss einzurichten ist, ist bei der Zentralstelle ein zentraler Arbeitsschutzausschuss einzurichten. § 84 Abs. 2 ist anzuwenden. Darüber hinaus hat der zentrale Arbeitsschutzausschuss auch Fragen der Sicherheit und des Gesundheitsschutzes in Bezug auf jene Dienststellen des Ressorts zu beraten, für die kein eigener Arbeitsschutzausschuss einzurichten ist.
+(2) Dem zentralen Arbeitsschutzausschuss gehören als Mitglieder an:
+- 1. drei Vertreter des Dienstgebers;
+- 2. drei vom zuständigen Zentralausschuss zu bestellende Vertreter;
+- 3. je drei von jedem lokalen Arbeitsschutzausschuss entsandte Mitglieder, und zwar je eine Sicherheitsvertrauensperson, eine Sicherheitsfachkraft und ein Arbeitsmediziner.
+(3) Ergibt die nach Abs. 2 ermittelte Zahl der Mitglieder des zentralen Arbeitsschutzausschusses eine höhere Zahl als zwanzig, so gehören dem zentralen Arbeitsschutzausschuss als Mitglieder an:
+- 1. Ein Vertreter des Dienstgebers oder die von ihm beauftragte Person sowie ein weiterer Vertreter des Dienstgebers;
+- 2. drei vom zuständigen Zentralauschuss zu bestellende Vertreter;
+- 3. insgesamt 15 von den lokalen Arbeitsschutzausschüssen der nach der Zahl der regelmäßig beschäftigten Bediensteten größten Dienststellen entsandte Mitglieder, und zwar je fünf Mitglieder aus dem Kreis der Sicherheitsvertrauenspersonen, der Sicherheitsfachkräfte und der Arbeitsmediziner.
+(4) Wenn es der Beratungsgegenstand erfordert, können den Sitzungen vom Vorsitzenden auch Personen aus jenen Dienststellen des Ressorts, für die kein eigener Arbeitsschutzausschuss einzurichten ist, beigezogen werden.
+(5) Die Sitzungen des zentralen Arbeitsschutzausschusses sind vom Dienstgeber oder einer von ihm beauftragten Person nach Erfordernis, mindestens jedoch einmal jährlich einzuberufen. § 84 Abs. 5 zweiter Satz ist anzuwenden.
+(6) Die Einladung zu den Sitzungen ist mindestens vier Wochen vor dem Sitzungstermin abzusenden und hat zu enthalten:
+- 1. Ort und Zeit der Sitzung;
+- 2. die Tagesordnung, die jedenfalls Berichte der Vertreter der lokalen Arbeitsschutzausschüsse vorzusehen hat;
+- 3. die Unterlagen zu den Beratungsgegenständen.
+(7) § 84 Abs. 3 letzter Satz ist auf die Nominierung der Vertreter nach Abs. 2 Z 2 und Abs. 3 Z 2 mit der Maßgabe anzuwenden, dass an die Stelle des Begriffes „Dienststellenausschuss“ der Begriff „Zentralausschuss“ tritt. § 84 Abs. 6 und Abs. 7 sowie Abs. 8 erster, dritter und vierter Satz sind anzuwenden.
+
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12117119","since":"1999-06-01"} -->
+<!-- {"label":"§ 85","id":"NOR40048808","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Verordnungen über Präventivdienste**
 § 85. Die Bundesregierung hat in Durchführung des 7. Abschnittes durch Verordnung näher zu regeln:
 - 1. das notwendige Fach- und Hilfspersonal für Sicherheitsfachkräfte,
 - 2. Feststellung, welche der unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen (Dienststellenteile) ein hohes, mittleres oder geringes Gefährdungspotential aufweisen,
-- 3. die Zusammensetzung des Arbeitsschutzausschusses, wobei sicherzustellen ist, daß die Anzahl der Mitglieder nach § 84 Abs. 3 Z 1 und 2 der Anzahl der Mitglieder nach § 84 Abs. 3 Z 5 und 6 entspricht,
-- 4. die Entsendung von Vertretern in den zentralen Arbeitsschutzausschuß.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12117120","since":"1999-06-01"} -->
@@ -1107,7 +1156,7 @@ Stunden.
 (3) Festgestellte Mißstände auf dem Gebiet der Sicherheit und des Gesundheitsschutzes sind von einem mit Aufgaben des Bedienstetenschutzes beauftragten Bediensteten nicht zu vertreten, wenn die Zuständigkeit zu deren Beseitigung nach dienst-, organisations- oder haushaltsrechtlichen Vorschriften außerhalb seines Wirkungsbereiches liegt und dieser den Mißstand der für die Beseitigung zuständigen Dienststelle gemeldet oder dessen Beseitigung nachweislich verlangt hat.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12117121","since":"1999-06-01"} -->
+<!-- {"label":"§ 87","id":"NOR40048809","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Ausnahmen**
 § 87. (1) Soweit die Anwendung einzelner Bestimmungen der in Durchführung dieses Bundesgesetzes erlassenen Verordnungen unabhängig von den Umständen des Einzelfalls zur Gewährleistung der Sicherheit und Gesundheit der Bediensteten erforderlich ist, ist in den Verordnungen festzulegen, daß der zuständige Leiter der Zentralstelle von diesen Bestimmungen der Verordnung keine Ausnahme zulassen darf.
@@ -1116,6 +1165,7 @@ Stunden.
 - 1. diese Ausnahmen aus wichtigen Gründen erforderlich sind,
 - 2. nach den Umständen des Einzelfalls zu erwarten ist, daß Sicherheit und Gesundheit der Bediensteten auch bei Genehmigung der Ausnahme gewährleistet sind oder daß durch eine andere vom Dienstgeber vorgesehene Maßnahme zumindest der gleiche Schutz erreicht wird wie bei Einhaltung der betreffenden Bestimmungen der Verordnung, und
 - 3. die Genehmigung dieser Ausnahme nicht gemäß Abs. 1 ausgeschlossen ist.
+Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates entfällt bei der Beschäftigung von Bediensteten in im Ausland gelegenen Dienststellen.
 (4) Ausnahmen nach Abs. 3 können befristet oder unter Vorschreibung bestimmter geeigneter Auflagen zugelassen werden, wenn dies zur Erreichung der in Abs. 3 Z 2 genannten Zielsetzungen erforderlich ist. Ausnahmen nach Abs. 3 sind vom zuständigen Leiter der Zentralstelle aufzuheben, wenn die Voraussetzungen für die Zulassung der Ausnahme nicht mehr vorliegen.
 (5) In Fällen unmittelbar drohender oder eingetretener Gefährdung des Lebens und der Gesundheit der Bediensteten sind von diesem Bundesgesetz und den dazu erlassenen Verordnungen abweichende Anordnungen soweit zulässig, als dies im Interesse des Schutzes des Lebens und der Gesundheit der Bediensteten geboten erscheint, um die Gefährdung abzuwenden oder zu beseitigen.
 
@@ -1129,7 +1179,7 @@ Stunden.
 (4) Die Überprüfung im Sinne des Abs. 1 obliegt in im Ausland gelegenen Dienststellen des Bundes jeweils dem gemäß § 4 Bundesministeriengesetz 1986, BGBl. Nr. 76, zur Wahrnehmung der Dienstaufsicht über die betreffende Dienststelle berufenen Bundesminister.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12117123","since":"1999-06-01"} -->
+<!-- {"label":"§ 89","id":"NOR40048810","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Betreten und Besichtigen von Dienststellen**
 § 89. (1) Der Arbeitsinspektor ist berechtigt, die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen mit allen Nebenräumen jederzeit zu betreten und zu besichtigen. Der Dienststellenleiter oder sein Bevollmächtigter hat dafür zu sorgen, daß die Räumlichkeiten dem Arbeitsinspektor jederzeit zugänglich sind und Arbeitsmittel auf Verlangen des Arbeitsinspektors in Betrieb gesetzt werden.
@@ -1141,7 +1191,7 @@ Stunden.
 - 1. von Erzeugern und Vertreibern von Arbeitsstoffen Auskunft über die Zusammensetzung dieser Stoffe zu verlangen,
 - 2. von Erzeugern und Vertreibern von Maschinen, Geräten oder deren Teilen oder Zubehör, für die nach den Rechtsvorschriften Übereinstimmungserklärungen erforderlich sind, Ablichtungen von Prüfbescheinigungen und von den Übereinstimmungserklärungen zugrundeliegenden technischen Dokumentationen zu verlangen und
 - 3. von akkreditierten Stellen (Zertifizierungsstellen, Prüfstellen und Überwachungsstellen) Ablichtungen von Prüfberichten, Überwachungsberichten und Aufzeichnungen über Zertifizierungsverfahren zu verlangen.
-(7) Die Erzeuger, Vertreiber und akkreditierten Stellen sind verpflichtet, den Verlangen im Sinne des Abs. 7 zu entsprechen. Für die Ablichtung und Übermittlung der Unterlagen gebührt kein Ersatz der Aufwendungen.
+(7) Die Erzeuger, Vertreiber und akkreditierten Stellen sind verpflichtet, den Verlangen im Sinne des Abs. 6 zu entsprechen. Für die Ablichtung und Übermittlung der Unterlagen gebührt kein Ersatz der Aufwendungen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40010819","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -1244,7 +1294,7 @@ Stunden.
 (4) Die Verordnung der Bundesregierung über den Schutz von Bundesbediensteten in Dienststellen des Bundes in Tropenländern (Tropentauglichkeitsverordnung), BGBl. Nr. 630/1983, gilt als Verordnung zu § 59 dieses Bundesgesetzes.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40048817","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 101","id":"NOR40048818","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Arbeitsvorgänge und Arbeitsplätze**
 § 101. (1) Auf den Nachweis der erforderlichen Fachkenntnisse gemäß § 62 Abs. 1 Z 2 ist § 113 ASchG anzuwenden.
@@ -1288,17 +1338,17 @@ Stunden.
 - 2. die Verordnung der Bundesregierung über die gesundheitliche Eignung von Bediensteten für bestimmte Tätigkeiten, BGBl. Nr. 2/1985.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12117138","since":"1999-06-01"} -->
+<!-- {"label":"§ 104","id":"NOR40048820","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Gemeinsame Bestimmungen zu den §§ 93 bis 103**
 § 104. (1) Soweit Bestimmungen der Allgemeinen Dienstnehmerschutzverordnung (ADSV) oder der Allgemeinen Arbeitnehmerschutzverordnung (AAV) auf Grund dieses Bundesgesetzes anzuwenden sind, gilt die Maßgabe, daß
-- 1. die in diesen Bestimmungen der jeweils „zuständigen Behörde“ übertragenen Aufgaben der „Leiter der Zentralstelle“ auszuüben hat,
-- 2. an die Stelle der Begriffe „Betrieb“ oder „Unternehmen“, soweit diese im Sinne von Organisationseinheit verwendet werden, der Begriff „Dienststelle“ tritt und
-- 3. an die Stelle der Begriffe „Dienstnehmer“, „Arbeitszeit“ und „Arbeit“ die Begriffe „Bedienstete(r)“, „Dienstzeit“ und „Dienst“ treten.
+- 1. die in diesen Bestimmungen der jeweils “zuständigen Behörde” übertragenen Aufgaben der “Leiter der Zentralstelle” auszuüben hat,
+- 2. an die Stelle der Begriffe “Betrieb” oder “Unternehmen”, soweit diese im Sinne von Organisationseinheit verwendet werden, der Begriff “Dienststelle” tritt und
+- 3. an die Stelle der Begriffe “Dienstnehmer”, “Arbeitszeit” und “Arbeit” die Begriffe “Bedienstete(r)”, “Dienstzeit” und “Dienst” treten.
 (2) Der zuständige Leiter der Zentralstelle kann im Einzelfall nach Einholung einer Stellungnahme des örtlich zuständigen Arbeitsinspektorates Ausnahmen von den gemäß den §§ 95 bis 99 und 101 geltenden Bestimmungen zulassen, wenn
 - 1. diese Ausnahmen aus wichtigen Gründen erforderlich sind und
 - 2. nach den Umständen des Einzelfalls zu erwarten ist, daß die Sicherheit und Gesundheit der Bediensteten durch die Ausnahme nicht beeinträchtigt werden, oder daß durch eine andere vorgesehene Maßnahme zumindest der gleiche Schutz erreicht wird wie bei Einhaltung der betreffenden Bestimmung.
-(3) In jeder Arbeitsstätte ist ein Abdruck der gemäß den §§ 93 bis 102 geltenden Bestimmungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Bediensteten leicht zugänglicher Stelle aufzulegen.
+(3) In jeder Arbeitsstätte ist ein Abdruck der gemäß den §§ 93 bis 102 geltenden Bestimmungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Bediensteten leicht zugänglicher Stelle aufzulegen oder den Bediensteten mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 (4) Tritt eine gemäß den §§ 93 bis 102 geltende Bestimmung durch Inkrafttreten einer Verordnung nach diesem Bundesgesetz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 105
@@ -1310,10 +1360,10 @@ Stunden.
 § 105. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisung auf die jeweils geltende Fassung, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12117140","since":"1999-06-01"} -->
+<!-- {"label":"§ 106","id":"NOR40048821","since":"2004-01-01"} -->
 
 **Auflegen der Vorschriften**
-§ 106. In jeder unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststelle sind an geeigneter, für die Bediensteten leicht zugänglicher Stelle folgende Vorschriften aufzulegen:
+§ 106. In jeder unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststelle sind an geeigneter, für die Bediensteten leicht zugänglicher Stelle folgende Vorschriften aufzulegen oder den Bediensteten mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen:
 - 1. das Bundes-Bedienstetenschutzgesetz,
 - 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
