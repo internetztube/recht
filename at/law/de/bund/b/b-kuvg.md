@@ -70,7 +70,7 @@ solange sie ihren Wohnsitz im Inland haben;
 <!-- {"label":"§ 2","id":"NOR40062243","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Ausnahmen von der Krankenversicherung**
-§ 2. (1) Von der Krankenversicherung sind – unbeschadet der Bestimmung des Abs. 2 – ausgenommen:
+§ 2. (1) Von der Krankenversicherung sind – unbeschadet Abs. 2 – jeweils nur hinsichtlich der, von den folgenden Ausnahmetatbeständen umfassten Tätigkeiten ausgenommen:
 - 1. Personen, die auf Grund der Vorschriften
   - a) der §§ 472 und 473 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, bei der Versicherungsanstalt der österreichischen Eisenbahnen oder
   - b) der §§ 479a bis 479e des Allgemeinen Sozialversicherungsgesetzes bei der Betriebskrankenkasse der Wiener Verkehrsbetriebe in der Krankenversicherung pflichtversichert sind;
@@ -97,7 +97,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
-(2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt.
+(2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt. Dies gilt ebenso für die Lehrer/innen des Bundeslandes Wien nach dem Landesvertragslehrergesetz 1966 einschließlich der Bezieher/innen einer aus dieser Tätigkeit herrührenden Pension oder eines aus dieser Tätigkeit herrührenden Übergangsgeldes.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40027189","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
@@ -271,7 +271,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - f) Vergütungen auf Grund einer Nebentätigkeit nach § 25 des Gehaltsgesetzes 1956 oder einer vergleichbaren landesgesetzlichen Regelung und Vergütungen für andere Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde,
   - g) finanzielle Zuwendungen, die eine (ausgegliederte) Einrichtung ihr zur Dienstleistung zugewiesenen Bundes-(Landes-, Gemeinde)Bediensteten gewährt;
 - 2. für die in § 1 Abs. 1 Z 7 und 14 lit. b genannten Versicherten die dort bezeichneten Pensionsleistungen, ausgenommen die Nebengebührenzulage im Sinne des Pensionsgesetzes 1965;
-- 3. für die in § 1 Abs. 1 Z 8 bis 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
+- 3. für die in § 1 Abs. 1 Z 8 bis 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt; außer Betracht bleiben Beiträge, die der Dienstgeber für die Versicherten im Sinne des § 15 Bundesbezügegesetz, BGBl. I Nr. 64/1997, oder gleichartiger landesgesetzlicher Regelungen an eine Pensionskasse leistet, soweit sie nach § 26 Z 7 Einkommensteuergesetz 1988 nicht der Einkommen(Lohn)steuerpflicht unterliegen;
 - 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
 - 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG sowie Vergütungen für sonstige Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde;
 - 6. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit;
@@ -286,8 +286,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen. Abweichend hievon ist die Mindestbeitragsgrundlage nur dann anzuwenden, wenn die Summe der Beitragsgrundlagen nach den Abs. 1 bis 5 die Mindestbeitragsgrundlage nicht übersteigt; in diesen Fällen ist die Mindestbeitragsgrundlage für die Summe der Beitragsgrundlagen nur einmal heranzuziehen; diese sind anteilsmäßig zu berücksichtigen.
 (8) Bei mehrfacher Krankenversicherung nach diesem Bundesgesetz und einem oder mehreren anderen Bundesgesetzen sind bei der Ermittlung der Beitragsgrundlage die Bestimmungen über die Mindestbeitragsgrundlage nicht anzuwenden.
 (___________________
-Anm. 1: Ab 1.1.2004 beträgt die monatliche Höchstbeitragsgrundlage 3 450,00 € und die monatliche Mindestbeitragsgrundlage 517,50 € (Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen, BGBl. II Nr. 612/2003).
-Ab 1.1.2005 beträgt die monatliche Höchstbeitragsgrundlage 3 630,00 € und die monatliche Mindestbeitragsgrundlage 544,50 € (Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen, BGBl. II Nr. 530/2004).)
+Anm. 1: Ab 1.1.2005 beträgt die monatliche Höchstbeitragsgrundlage 3 630,00 € und die monatliche Mindestbeitragsgrundlage 544,50 € (Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen, BGBl. II Nr. 530/2004).)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40062234","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -392,7 +391,7 @@ der Beitragsgrundlage.
   - d) allfällige Teuerungszulagen,
   - e) finanzielle Zuwendungen, die eine (ausgegliederte) Einrichtung ihr zur Dienstleistung zugewiesenen Bundes-(Landes-, Gemeinde)Bediensteten gewährt;
 - 2. für die in § 1 Abs. 1 Z. 3 genannten Versicherten die Dienstbezüge, soweit diese nach den Bestimmungen des Bundestheaterpensionsgesetzes als Ruhegenußermittlungsgrundlage gelten;
-- 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
+- 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt; § 19 Abs. 1 Z 3 zweiter Halbsatz ist anzuwenden;
 - 4. für die im § 1 Abs. 1 Z 17, 21 und 22 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
 - 5. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Unversität der Künste) im Rahmen der Teilrechtsfähigkeit.
 (2) Sonderzahlungen sind bei der Bemessung der Beiträge außer Betracht zu lassen.
