@@ -84,6 +84,26 @@ Organe des Fonds sind die ERP-Kreditkommission und die Geschäftsführung.
 (3) Die ERP-Kreditkommission ist beschlußfähig, wenn alle Mitglieder zeitgerecht geladen wurden und mindestens sieben Mitglieder anwesend sind. Jedes Mitglied der Kommission kann sich durch ein anderes Mitglied vertreten lassen.
 (4) Die ERP-Kreditkommission faßt ihre Beschlüsse mit einfacher Stimmenmehrheit der Mitglieder, die sich an der Abstimmung beteiligen.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12068909","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+
+**§ 8.**
+(1) Die ERP-Kreditkommission hat sich und den Fachkommissionen eine Geschäftsordnung zu geben.
+(2) Die Geschäftsordnung hat insbesondere zu bestimmen die Art der Einberufung der Sitzungen und die Wahl des Vorsitzenden der ERP-Kredit-Kommission,
+daß die ERP-Kreditkommission ihr Recht der Entscheidung über die Zustimmung des Fonds zu Anträgen auf Gewährung von Krediten auf dem Gebiet des Agrar- und Tourismussektors sowie auf Gewährung von Krediten auf dem Gebiet des Verkehrssektors, der in den Wirkungsbereich des Bundesministeriums für öffentliche Wirtschaft und Verkehr fällt, an je eine Fachkommission und zu Anträgen auf Gewährung sonstiger Mittelkredite an Unterausschüsse der ERP-Kreditkommission, sofern deren Entscheidung einstimmig getroffen wird, delegiert,
+daß der Vorsitz in der Fachkommission für Kredite auf dem Gebiet des Agrar- und Tourismussektors dem Bundesministerium für wirtschaftliche Angelegenheiten und in der Fachkommission für Kredite auf dem Gebiet des Verkehrssektors dem Bundesministerium für öffentliche Wirtschaft und Verkehr obliegt,
+daß die Fachkommissionen aus einem Vertreter des den Vorsitz in der Fachkommission führenden Bundesministeriums, des Bundeskanzleramtes und aus sechs von der Bundesregierung zu bestellenden Personen, die die Voraussetzungen des § 7 Abs. 2 letzter Satz erfüllen, und in beratender Eigenschaft aus einem Vertreter der Oesterreichischen Nationalbank zu bestehen haben,
+daß die Fachkommissionen ihre Beschlüsse mit einfacher Stimmenmehrheit der Mitglieder, die sich an der Abstimmung beteiligen, fassen, daß jedoch im Falle der Stimmengleichheit die Stimme des Vorsitzenden entscheidet,
+daß die Mitglieder der ERP-Kreditkommission berechtigt sind, Auskünfte über die von der Geschäftsführung gemäß den Bestimmungen des Treuhandvertrages (§ 13 Abs. 2) bei den Kreditinstituten eingeholten Unterlagen über gewährte Kleinkredite zu verlangen, sowie inwieweit Unterausschüsse für andere Angelegenheiten eingesetzt oder Experten zu den Sitzungen der Kommissionen beigezogen werden können.
+(3) Die Geschäftsordnung bedarf der Genehmigung der Bundesregierung.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12068910","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+
+§ 9.
+(1) Die Geschäftsführung vertritt den Fonds nach außen und führt alle Geschäfte des Fonds. Sie hat an jeder Sitzung der ERP-Kreditkommission, ihrer Unterausschüsse und der Fachkommissionen teilzunehmen.
+(2) Die Funktionen der Geschäftsführung sind, soweit nicht gemäß § 15 einzelne Funktionen anderen Bundesministerien übertragen sind, vom Bundesministerium für öffentliche Wirtschaft und Verkehr auszuüben.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12068911","since":"1989-10-21","amended_by":"BGBl. Nr. 499/1989"} -->
 
@@ -112,6 +132,27 @@ Jahresprogramm und Richtlinien.
 (2) Für bestimmte Arten von Investitionen, die in einzelnen Teilbereichen der Wirtschaft im Interesse einer gesunden wirtschaftlichen Entwicklung eindeutig wünschenswert sind, kann ein abweichender Zinssatz festgesetzt werden, wenn der Ertrag dieser Arten von Investitionen den gemäß Abs. 1 festgesetzten Zinssatz nicht zuläßt.
 (3) Die Entscheidung der Geschäftsführung gemäß Abs. 1 und 2 über den Zinssatz, der eine Stellungnahme des Bundesministeriums für Finanzen beizufügen ist, bedarf der Genehmigung der Bundesregierung.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12068914","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+
+**IV.**
+**Treuhandverträge.**
+**§ 13.**
+(1) Zwischen dem Fonds und den Kreditinstituten und sonstigen Einrichtungen, deren sich der Fonds zur Durchführung seiner Aufgaben bedient, sind Verträge über deren Rechte und Pflichten abzuschließen. Für den Agrar- und Tourismussektor ist dieser Vertrag mit einer vom Bundesministerium für wirtschaftliche Angelegenheiten genannten Einrichtung abzuschließen. Diese Einrichtung und Kreditunternehmungen (Anm.: jetzt: Kreditinstitute), die der Fonds zur Gewährung von Investitionskrediten heranzieht und mit denen er Treuhandverträge abgeschlossen hat, werden im folgenden „ermächtigte Kreditunternehmungen (Anm.: jetzt: Kreditinstitute)“ genannt.
+(2) Treuhandverträge über die Gewährung von Kleinkrediten kann der Fonds jedoch nur mit solchen Kreditinstituten schließen, die auf Grund ihrer Spezialisierung und ihres Zweigstellennetzes hiefür besonders geeignet sind. Die nähere Auswahl der Kreditinstitute bedarf der Zustimmung der ERP-Kreditkommission. In den Treuhandverträgen über die Gewährung von Kleinkrediten ist insbesondere vorzusehen,
+daß Kleinkredite ohne Zustimmung des Fonds, jedoch nur im Rahmen der vom Fonds zur Verfügung gestellten Mittel und nach Maßgabe der für Kleinkredite erlassenen Richtlinien gewährt werden können, daß ein Kreditwerber für dasselbe Investitionsvorhaben nur einmal einen Kleinkredit erhalten kann,
+daß die Kreditinstitute halbjährlich im nachhinein dem Fonds eine Liste der gewährten Kleinkredite zu übermitteln hat und daß der Fonds sich neben seinen Kontrollrechten (§ 21) das Recht vorbehält, die Unterlagen über einen gewährten Kleinkredit von dem ermächtigten Kreditinstitut nachträglich zur Einsichtnahme zu verlangen.
+(3) Die Vergütung, die die ermächtigten Kreditinstitute und sonstigen Einrichtungen gemäß Abs. 1 erhalten, ist mit Zustimmung der ERP-Kreditkommission in den Verträgen festzusetzen und aus den Zinseneingängen zu decken.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12068915","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+
+**V.**
+**Verfahren.**
+**§ 14.**
+(1) Investitionskredite aus Fondsmitteln werden von den ermächtigten Kreditinstituten gewährt. Anträge auf Gewährung von Investitionskrediten sind bei einer ermächtigten Kreditunternehmung (Anm.: jetzt: Kreditinstitut) einzureichen.
+(2) Das Kreditinstitut hat diesen Antrag bankmäßig zu prüfen und – sofern es sich nicht um einen Kleinkredit handelt – gemeinsam mit seiner Beurteilung unter Anschluß der notwendigen Unterlagen dem Fonds mit dem Ansuchen um Entscheidung vorzulegen, ob der Gewährung des Investitionskredites zugestimmt wird. Anträge auf den Gebieten des Agrar- und Tourismussektors und des Verkehrssektors sind gemeinsam mit der Beurteilung unter Anschluß der Unterlagen den zuständigen Fachkommissionen vorzulegen.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12068916","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
@@ -121,6 +162,22 @@ Jahresprogramm und Richtlinien.
 (3) Sofern die Entscheidung über Ansuchen um Zustimmung zur Gewährung von Investitionskrediten einer Fachkommission obliegt, hat, soweit nicht eine Betrauung gemäß Abs. 4 stattgefunden hat, die Prüfung der Ansuchen nach Anhören des einreichenden ermächtigten Kreditinstitutes und die Antragstellung an diese Kommission durch das Bundesministerium zu erfolgen, das den Vorsitz in der Fachkommission führt.
 (4) Die Geschäftsführung ist mit Zustimmung der Fachkommission berechtigt, Einrichtungen, die eigens zur Ausübung von Treuhandfunktionen für den Wiederaufbau bestimmter Wirtschaftszweige gegründet und bisher auf diesem Gebiete tätig waren, mit Aufgaben der in Abs. 3 genannten Prüfung zu betrauen.
 (5) Die ERP-Kreditkommission hat auf Grund des Antrages der Geschäftsführung, die Fachkommissionen haben auf Grund des Antrages des Bundesministeriums, das den Vorsitz in diesen Kommissionen führt, zu entscheiden, ob eine Zustimmung des Fonds zu der beantragten Kreditgewährung zu erteilen ist.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12068917","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+
+**§ 16.**
+(1) Anträge auf Abänderung von Bedingungen oder Auflagen gewährter Investitionskredite sind an das Kreditunternehmen zu richten, mit dem ein Kreditvertrag abgeschlossen wurde (§ 18 Abs. 1).
+(2) Die ermächtigte Kreditunternehmung (Anm.: jetzt: Kreditinstitut) hat solche Anträge unter sinngemäßer Anwendung des § 14 Abs. 2 dem Fonds und, soweit sie Kredite auf dem Gebiet des Verkehrssektors betreffen, der in den Wirkungsbereich des Bundesministeriums für öffentliche Wirtschaft und Verkehr fällt, auch diesem Bundesministerium, soweit sie Kredite auf dem Gebiet des Agrar- und Tourismussektors betreffen, auch dem Bundesministerium für wirtschaftliche Angelegenheiten vorzulegen. Das ermächtigte Kreditinstitut darf solchen Anträgen nur mit Zustimmung des Fonds entsprechen.
+(3) In der Geschäftsordnung ist festzulegen, in welchen Fällen die Geschäftsführung eine Zustimmung des Fonds gemäß Abs. 2 nur nach vorheriger Prüfung im Prüfausschuß und Genehmigung durch die ERP-Kreditkommission oder Fachkommissionen aussprechen darf.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12068918","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+
+**§ 17.**
+(1) Der Fonds hat der Kreditunternehmung (Anm.: jetzt: Kreditinstitut), die ein Ansuchen gemäß § 14 Abs. 2 oder § 16 gestellt hat, mitzuteilen, ob und unter welchen Bedingungen und Auflagen der Gewährung oder Abänderung eines Investitionskredites zugestimmt wird.
+(2) Aus einer Mitteilung gemäß Abs. 1 erwirbt mit Ausnahme des Kreditinstitutes, an die sie gerichtet ist, niemand ein Recht.
+(3) Anläßlich einer Mitteilung gemäß Abs. 1 hat der Fonds der Oesterreichischen Nationalbank unter Bedachtnahme auf die Bestimmungen des § 3 Abs. 2 mitzuteilen, ob der Kredit aus den Mitteln des Eigenblocks oder des Nationalbankblocks zu finanzieren ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12068919","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1994"} -->
@@ -213,3 +270,9 @@ VIII.
 (3) Mit Inkrafttreten dieses Bundesgesetzes treten das Kreditlenkungsgesetz, StGBl. Nr. 43/1945, und das Bundesgesetz vom 30. März 1949, BGBl. Nr. 101, betreffend die Übernahme einer Haftung durch die Republik Österreich außer Kraft.
 (4) Im Falle des Außerkrafttretens dieses Bundesgesetzes geht das Vermögen des ERP-Fonds, soweit es den Eigenblock sowie das in § 3 Abs. 1 lit. e genannte Recht betrifft, in das Eigentum des Bundes über.
 (5) § 8 Abs. 2 zweiter und dritter Fall, § 9 Abs. 2, § 13 Abs. 1 zweiter und dritter Satz, § 14 Abs. 1 zweiter Satz, § 14 Abs. 2 zweiter Satz, § 16 Abs. 2 erster Satz, § 17 Abs. 1 sowie § 29 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. März 1995 in Kraft.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12068930","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+
+§ 29.
+§ 29. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, hinsichtlich des § 18 Abs. 2, des § 23 Abs. 3, soweit es sich um Gerichts- und Justizverwaltungsgebühren handelt, und hinsichtlich des § 25 der Bundesminister für Justiz, hinsichtlich des § 23 Abs. 3, soweit es sich um andere bundesgesetzlich geregelte Abgaben als Bundesverwaltungsabgaben oder Gerichts- und Justizverwaltungsgebühren handelt, und hinsichtlich der Ermächtigung des § 24 der Bundesminister für Finanzen, hinsichtlich des Nominierungsrechtes gemäß § 13 Abs. 1 zweiter Satz der Bundesminister für wirtschaftliche Angelegenheiten und im übrigen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut, und zwar letzterer auch hinsichtlich der Befassung der Bundesregierung und der Durchführung der in diesem Bundesgesetz vorgesehenen Beschlüsse der Bundesregierung.
