@@ -41,6 +41,15 @@ language_status: "official"
 § 9. (1) Das Strafverfahren wegen aller im Sprengel eines Oberlandesgerichtes begangenen, in den §§ 1 und 2 mit Strafe bedrohten Handlungen steht dem Landesgericht am Sitze des Oberlandesgerichtes, im Sprengel des Oberlandesgerichtes Wien aber dem Jugendgerichtshof zu. Über die Anklage entscheidet das Schöffengericht in der im § 22 des Jugendgerichtsgesetzes 1949 angeordneten Besetzung. Liegt dem Beschuldigten auch ein Verbrechen zur Last, dessen Aburteilung dem Schwurgericht zukommt, so ist das Strafverfahren wegen dieses Verbrechens abgesondert zu führen.
 (2) Die Vorschriften des XXVII. Hauptstückes der Strafprozeßordnung über das vereinfachte Verfahren in Verbrechens- und Vergehensfällen sind in solchen Verfahren nicht anzuwenden.
 
+## Art. 2 § 10
+<!-- {"label":"Art. 2 § 10","id":"NOR12058555","since":"1972-02-17","amended_by":"BGBl. Nr. 46/1972"} -->
+
+**Artikel II.**
+**Verbreitungsbeschränkungen.**
+§ 10. (1) Die Bezirksverwaltungsbehörde kann von Amts wegen oder auf Antrag einer Behörde sowie einer Person, die ein berechtigtes Interesse nachweist, für ihren Amtsbereich bestimmte Druckwerke - ausgenommen Laufbilder -, die geeignet sind, die sittliche, geistige oder gesundheitliche Entwicklung jugendlicher Personen, insbesondere durch Verleitung zu Gewalttaten oder zu strafbaren Handlungen aller Art, durch Reizung der Lüsternheit oder durch Irreleitung des Geschlechtstriebes, schädlich zu beeinflussen, von jeder Verbreitung an Personen unter 16 Jahren ausschließen und ihren Vertrieb durch Straßenverkauf oder Zeitungsverschleißer sowie ihr Ausstellen, Aushängen oder Anschlagen an Orten, wo sie auch Personen unter 16 Jahren zugänglich sind, überhaupt untersagen.
+(2) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 46/1972)
+(3) Aus Gründen, die in dem politischen, sozialen oder religiösen Inhalt liegen, darf eine Verbreitungsbeschränkung nicht angeordnet werden.
+
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR12058556","since":"1952-08-31","amended_by":"BGBl. Nr. 158/1952"} -->
 
