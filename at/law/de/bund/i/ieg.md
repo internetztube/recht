@@ -132,12 +132,6 @@ Artikel XIII
 (1) In eine Firma dürfen keine Bezeichnungen aufgenommen und ihr keine Zusätze beigefügt werden, die wie insbesondere die Bezeichnungen "Konkurs", "Ausgleich", "Insolvenz" geeignet sind, auf die Herkunft der Waren aus einer Konkursmasse, einem im Ausgleich befindlichen oder sonst zahlungsunfähigen Unternehmen hinzuweisen.
 (2) Solche Bezeichnungen oder Zusätze dürfen auch nicht im geschäftlichen Verkehr zur Bezeichnung des Geschäftszwecks oder zu Werbemaßnahmen verwendet werden, wenn die Waren nicht oder nicht mehr zur Gänze zum Bestand einer Konkursmasse, eines im Ausgleich befindlichen oder sonst zahlungsunfähigen Unternehmens gehören.
 
-## Art. 14
-<!-- {"label":"Art. 14","id":"NOR12023240","since":"1983-01-01"} -->
-
-Artikel XIV.
-(Anm: Aufgehoben durch § 49, RGBl. Nr. 279/1915 und Art. III Z 1 lit. a, BGBl. Nr. 370/1982)
-
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12023241","since":"1915-01-01"} -->
 
