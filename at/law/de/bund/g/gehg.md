@@ -824,28 +824,21 @@ Leiter der Generalprokuratur Leiter der Generalprokuratur
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161338","since":"1981-07-01"} -->
 
-Artikel VII
-(1) (Anm.: Zu § 73 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Bei Beamten, die gemäß § 141 des Beamten-Dienstrechtsgesetzes (Anm.: BGBl. Nr. 329/1977) in die Grundstufe der Verwendungsgruppe W 2 überstellt werden, gilt bei der Anwendung des § 73 Abs. 3 des Gehaltsgesetzes 1956 die in der Verwendungsgruppe W 3 tatsächlich zurückgelegte Dienstzeit, soweit sie nach der Erfüllung der Ernennungserfordernisse für die Grundstufe der Verwendungsgruppe W 2 liegt, als in der Grundstufe der Verwendungsgruppe W 2 zurückgelegt. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und Art. II Abs. 4 sind auf diese Zeit sinngemäß anzuwenden.
-(2) (Anm.: Zu § 73 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Beamten, die gemäß § 141 des Beamten-Dienstrechtsgesetzes (Anm.: BGBl. Nr. 329/1977) in die Grundstufe der Verwendungsgruppe W 2 überstellt werden und die in diesem Zeitpunkt nach § 73 Abs. 1 des Gehaltsgesetzes 1956 in der Verwendungsgruppe W 3 Anspruch auf eine höhere als die für sie in der Grundstufe der Verwendungsgruppe W 2 in Betracht kommende Dienstzulage haben, gebührt an Stelle der in der Grundstufe vorgesehenen Dienstzulage die Dienstzulage nach der Verwendungsgruppe W 3 so lange weiter, bis in der Verwendungsgruppe W 2 eine gleichhohe oder höhere Dienstzulage gebührt.
-(3) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
-§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
-(4) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
-§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
-(5) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
-§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
-(6) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
-§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
-(7) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
-§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
-(8) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch § 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
+**Artikel VII**
+**(Anm.: aus BGBl. Nr. 565/1981, zu den §§ 28, 30a, 39, 40, 72 und 75, BGBl. Nr. 54/1956)**
+Ist das Gehalt einschließlich einer allfälligen Verwendungszulage, die der Beamte auf Grund der Überleitung nach der 37. Gehaltsgesetz-Novelle erhält, niedriger als das Gehalt einschließlich der entsprechenden Verwendungszulage, das ihm bis zum 30. Juni 1981 gebührt hat, so gebührt dem Beamten eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage von dem ihm gebührenden Gehalt (einschließlich einer allfälligen Verwendungszulage) auf das bis zum 30. Juni 1981 gebührende Gehalt einschließlich der entsprechenden Verwendungszulage. Haben sich die Bemessungskriterien des § 30a des Gehaltsgesetzes 1956 für die Verwendungszulage nach dem 30. Juni 1981 geändert, so ist diese Änderung der Verwendungszulage in beiden Vergleichspositionen zugrunde zu legen.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161339","since":"1981-07-01"} -->
 
 **Artikel VIII**
-**(Anm.: aus BGBl. Nr. 561/1979, zu § 12a Abs. 9, BGBl. Nr. 54/1956)**
-(1) Auf Beamte, die vor dem 1. Juli 1979 aus der Besoldungsgruppe der Richteramtsanwärter, Richter und Staatsanwälte in eine andere Besoldungsgruppe überstellt worden sind und die im Juni 1979 auf Grund dieser Überstellung Anspruch auf eine Ergänzungszulage gemäß § 12a Abs. 9 zweiter Satz des Gehaltsgesetzes 1956 gehabt haben, ist ab 1. Juli 1979 bei der Anwendung des § 12a Abs. 9 zweiter und dritter Satz des Gehaltsgesetzes 1956 weiterhin von den im Juni 1979 zugrunde gelegten bisherigen Gehalt (zuzüglich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen ausgenommen die Verwendungszulage) auszugehen.
-(2) Der bisherige Gehalt und die gemäß Abs. 1 zu berücksichtigenden Zulagen sind um jenen Hundertsatz zu erhöhen, um den sich der ab 1. Jänner 1979 geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht. Ist die sich auf diese Weise ergebende Summe von Gehalt und Zulagen nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf den vollen Schillingbetrag aufzurunden.
+**(Anm.: aus BGBl. Nr. 565/1981, zu § 12a, BGBl. Nr. 54/1956)**
+(1) Bei Beamten, die
+- 1. vor dem 1. Juli 1981 in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe überstellt worden sind,
+- 2. unmittelbar vor dieser Überstellung Anspruch auf ein Gehalt der Dienstklassen I, II oder III oder der Gehaltsstufe 1 oder 2 (bei Beamten der Verwendungsgruppe W 3 auch einer höheren Gehaltsstufe) der Dienstklasse IV hatten und
+- 3. im Juni 1981 auf Grund dieser Überstellung Anspruch auf eine Ergänzungszulage nach § 12a Abs. 9 zweiter und dritter Satz des Gehaltsgesetzes 1956 hatten,
+ist ab 1. Juli 1981 bei der Anwendung des § 12a Abs. 9 zweiter und dritter Satz des Gehaltsgesetzes 1956 weiterhin von dem im Juni 1981 zugrunde gelegten bisherigen Gehalt (zuzüglich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen ausgenommen die Verwendungszulage) auszugehen.
+(2) Das bisherige Gehalt und die gemäß Abs. 1 zu berücksichtigenden Zulagen sind um jenen Hundertsatz zu erhöhen, um den sich das ab 1. Jänner 1981 geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht. Ist die sich auf diese Weise ergebende Summe von Gehalt und Zulagen nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12161220","since":"1970-08-08"} -->
