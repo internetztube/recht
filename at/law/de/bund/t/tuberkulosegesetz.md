@@ -347,21 +347,21 @@ Bestreitung der Kosten
 (3) Die Gemeinden haben für die Kosten der ihnen gemäß § 23 Abs. 3 obliegenden Aufgaben einschließlich der Betriebskosten der für die Reihenuntersuchung benützten Räume aufzukommen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12131317","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+<!-- {"label":"§ 48","id":"NOR40021271","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-V. HAUPTSTÜCK
-Strafbestimmungen
+**V. HAUPTSTÜCK**
+**Strafbestimmungen**
 § 48. Wer durch Handlungen oder Unterlassungen
 - a) den in den Bestimmungen der §§ 4, 5, 6, 7, 11, 12, 24, 26, 27, 28, 29, 32 und 33 enthaltenen Geboten und Verboten oder
 - b) den auf Grund der in lit. a angeführten Bestimmungen erlassenen behördlichen Geboten oder Verboten oder
 - c) den Geboten oder Verboten, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, zuwiderhandelt oder
 - d) in Verletzung seiner Fürsorgepflichten nicht dafür Sorge trägt, daß die seiner Fürsorge und Obhut unterstellte Person sich einer auf Grund dieses Bundesgesetzes oder auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung angeordneten Untersuchung unterzieht,
-macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 20.000 S oder mit Arrest bis zu vier Wochen zu bestrafen.
+macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 1 450 Euro oder mit Arrest bis zu vier Wochen zu bestrafen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12131318","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
+<!-- {"label":"§ 49","id":"NOR40021272","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 49. Wer vorsätzlich durch unwahre Angaben oder durch Verschweigen wesentlicher Umstände Leistungen nach diesem Bundesgesetz in Anspruch nimmt oder genießt oder zu solchen Mißbräuchen anstiftet oder Hilfe leistet, macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 20.000 S oder mit Arrest bis zu vier Wochen zu bestrafen.
+§ 49. Wer vorsätzlich durch unwahre Angaben oder durch Verschweigen wesentlicher Umstände Leistungen nach diesem Bundesgesetz in Anspruch nimmt oder genießt oder zu solchen Mißbräuchen anstiftet oder Hilfe leistet, macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 1 450 Euro oder mit Arrest bis zu vier Wochen zu bestrafen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12131319","since":"1968-07-01"} -->
