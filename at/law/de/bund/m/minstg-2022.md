@@ -59,23 +59,22 @@ language_status: "official"
 - 3. der im Abs. 8 Z 4 bezeichneten Art ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12057888","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40014001","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
-- 1. für 1 000 l Benzin der Unterpositionen 2710 00 27, 2710 00 29 und 2710 00 32 der Kombinierten Nomenklatur 5 610 S;
-- 2. für 1 000 l Benzin der Unterpositionen 2710 00 26, 2710 00 34 und 2710 00 36 der Kombinierten Nomenklatur 6 600 S;
-- 3. für 1 000 l mittelschwere Öle der Unterpositionen 2710 00 51 und 2710 00 55 der Kombinierten Nomenklatur 3 890 S;
-- 4. für 1 000 l Gasöle der Unterposition 2710 00 69 der Kombinierten Nomenklatur, ausgenommen gekennzeichnetes Gasöl, 3 890 S;
-- 5. für 1 000 l gekennzeichnetes Gasöl (§ 9) 950 S;
-- 6. für 1 000 kg gasförmige Kohlenwasserstoffe nach § 2 Abs. 1 Z 5, die als Treibstoff verwendet werden, 3 600 S;
-- 7. für 1 000 kg Heizöle der Unterpositionen 2710 00 74, 2710 00 76, 2710 00 77 und 2710 00 78 der Kombinierten Nomenklatur, wenn sie zum Verheizen verwendet werden, 500 S, ansonsten für 1 000 l 3 890 S;
-- 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 3 600 S, ansonsten 600 S;
+- 1. für 1 000 l Benzin der Unterpositionen 2710 00 27, 2710 00 29 und 2710 00 32 der Kombinierten Nomenklatur 407 Euro;
+- 2. für 1 000 l Benzin der Unterpositionen 2710 00 26, 2710 00 34 und 2710 00 36 der Kombinierten Nomenklatur 479 Euro;
+- 3. für 1 000 l mittelschwere Öle der Unterpositionen 2710 00 51 und 2710 00 55 der Kombinierten Nomenklatur 282 Euro;
+- 4. für 1 000 l Gasöle der Unterposition 2710 00 69 der Kombinierten Nomenklatur, ausgenommen gekennzeichnetes Gasöl, 282 Euro;
+- 5. für 1 000 l gekennzeichnetes Gasöl (§ 9) 69 Euro;
+- 6. für 1 000 kg gasförmige Kohlenwasserstoffe nach § 2 Abs. 1 Z 5, die als Treibstoff verwendet werden, 261 Euro;
+- 7. für 1 000 kg Heizöle der Unterpositionen 2710 00 74, 2710 00 76, 2710 00 77 und 2710 00 78 der Kombinierten Nomenklatur 36 Euro, wenn sie zum Verheizen oder zu einem nach § 4 Abs. 1 Z 9 lit. a begünstigten Zweck verwendet werden, ansonsten für 1 000 l 282 Euro;
+- 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 261 Euro, ansonsten 43 Euro;
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
-(2) Die Mineralölsteuer für Kraftstoffe beträgt 5 610 S für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 3 890 S.
-(3) Die Mineralölsteuer für Heizstoffe beträgt 950 S für 1 000 l.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 106/1999)
-(5) Liter (1) im Sinne dieses Bundesgesetzes ist das Liter bei +15 ºC. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
+(2) Die Mineralölsteuer für Kraftstoffe beträgt 407 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 282 Euro.
+(3) Die Mineralölsteuer für Heizstoffe beträgt 69 Euro für 1 000 l.
+(4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 ºC. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40014002","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -130,7 +129,7 @@ Verordnung
 (7) Soweit einem Vergütungsantrag nach Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 entsprochen wird, unterbleibt eine schriftliche Erledigung. Der Vergütungsbetrag ist an die betreffende Vertretung oder internationale Einrichtung zu leisten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40014004","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40014005","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **2. Steuererstattung und Steuervergütung in besonderen Fällen**
 **Beimischung von biogenen Stoffen**
@@ -148,15 +147,15 @@ zu erstatten oder zu vergüten.
 (6) Werden biogenen Stoffen außerhalb eines Steuerlagers Mineralöle oder andere Stoffe beigemischt, findet § 21 Abs. 1 Z 5 und 6 auf das Gemisch keine Anwendung, wenn dieses vom Verbraucher oder bei der Abgabe an den Verbraucher hergestellt wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12055267","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40014006","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Begünstigung für Schienenfahrzeuge**
-§ 7. (1) Für Gasöl der Unterposition 2710 00 69 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Hauptzollamt Wien ein Betrag von 2,94 S je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Hauptzollamt Wien zu stellen.
+§ 7. (1) Für Gasöl der Unterposition 2710 00 69 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Hauptzollamt Wien ein Betrag von 0,213 Euro je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Hauptzollamt Wien zu stellen.
 (2) Eisenbahnunternehmen im Sinne des Abs. 1 sind Betreiber von Haupt- und Nebenbahnen.
 (3) Eine Vergütung ist ausgeschlossen für Gasöl, das von Schienenfahrzeugen verwendet wurde, die auch zum Einsatz im nicht schienengebundenen Verkehr geeignet sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40014007","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40014008","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Begünstigte Anlagen zur Erzeugung von Wärme und elektrischer Energie**
 § 8. (1) Für Gasöl der Unterposition 2710 00 69 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das zum Antrieb von Motoren begünstigter Anlagen verwendet wurde, ist von der darauf entfallenden Mineralölsteuer auf Antrag ein Betrag von 2,94 S je Liter zu vergüten.
@@ -201,12 +200,12 @@ ist verboten.
 (3) Ist Gasöl mit nach § 9 Abs. 1 oder Abs. 10 gekennzeichnetem Gasöl versehentlich vermischt worden, kann das Zollamt, in dessen Bereich die Vermischung stattgefunden hat, über Antrag mit Bescheid zulassen, daß das Gemisch als gekennzeichnetes Gasöl verwendet wird, wenn die Verbringung des Gemisches in ein Steuerlager wirtschaftlich nicht zumutbar ist und Steuervorteile dadurch ausgeschlossen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12055270","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40014011","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Strafbestimmungen**
 § 11. (1) Wer gekennzeichnetes Gasöl verbotswidrig verwendet (§ 9 Abs. 6) oder behandelt (§ 9 Abs. 9) oder wer Mineralöl der im § 3 Abs. 1 Z 3 und Z 4 bezeichneten Art verbotswidrig verwendet (§ 9 Abs. 10), macht sich, wenn er vorsätzlich handelt, einer Abgabenhinterziehung und, wenn er fahrlässig handelt, einer fahrlässigen Abgabenverkürzung schuldig. Der Verkürzungsbetrag ist der Unterschiedsbetrag zwischen der nicht ermäßigten und der nach § 3 Abs. 1 Z 5 ermäßigten Mineralölsteuer für die verbotswidrig verwendeten oder behandelten Mineralölmengen, im Falle einer verbotswidrigen Verwendung nach § 9 Abs. 10 jedoch der gesamte Nachversteuerungsbetrag.
 (2) Wer vorsätzlich den Bestimmungen des § 9 Abs. 5 oder Abs. 11 zuwiderhandelt, macht sich einer Finanzordnungswidrigkeit schuldig.
-(3) Abgabenhinterziehungen, fahrlässige Abgabenverkürzungen und Finanzordnungswidrigkeiten der in den Abs. 1 und 2 bezeichneten Art sind Finanzvergehen im Sinne des Finanzstrafgesetzes, BGBl. Nr. 129/1958, und nach diesem zu ahnden. Eine Geldstrafe hat jedoch im Falle einer Abgabenhinterziehung mindestens 20 000 S und im Falle einer fahrlässigen Abgabenverkürzung mindestens 5 000 S zu betragen; § 25 des Finanzstrafgesetzes ist auf Abgabenhinterziehungen der im Abs. 1 bezeichneten Art nicht anzuwenden. Wurde gekennzeichnetes Gasöl in einen Behälter eingefüllt, der mit der Antriebsmaschine eines Fahrzeuges, mit einer Maschine oder mit einem Motor in Verbindung steht, so unterliegt auch dieses Fahrzeug, diese Maschine oder dieser Motor dem Verfall, wenn der Täter schon einmal wegen einer Abgabenhinterziehung oder fahrlässigen Abgabenverkürzung der im Abs. 1 bezeichneten Art bestraft wurde und die Bestrafung nicht getilgt ist; für solche Fahrzeuge, Maschinen und Motoren gilt § 17 des Finanzstrafgesetzes sinngemäß. § 41 des Finanzstrafgesetzes gilt auch für Abgabenhinterziehungen der im Abs. 1 bezeichneten Art. Finanzordnungswidrigkeiten der im Abs. 2 bezeichneten Art sind nach § 51 Abs. 2 Finanzstrafgesetz zu bestrafen.
+(3) Abgabenhinterziehungen, fahrlässige Abgabenverkürzungen und Finanzordnungswidrigkeiten der in den Abs. 1 und 2 bezeichneten Art sind Finanzvergehen im Sinne des Finanzstrafgesetzes, BGBl. Nr. 129/1958, und nach diesem zu ahnden. Eine Geldstrafe hat jedoch im Falle einer Abgabenhinterziehung mindestens 2 000 Euro und im Falle einer fahrlässigen Abgabenverkürzung mindestens 500 Euro zu betragen; § 25 des Finanzstrafgesetzes ist auf Abgabenhinterziehungen der im Abs. 1 bezeichneten Art nicht anzuwenden. Wurde gekennzeichnetes Gasöl in einen Behälter eingefüllt, der mit der Antriebsmaschine eines Fahrzeuges, mit einer Maschine oder mit einem Motor in Verbindung steht, so unterliegt auch dieses Fahrzeug, diese Maschine oder dieser Motor dem Verfall, wenn der Täter schon einmal wegen einer Abgabenhinterziehung oder fahrlässigen Abgabenverkürzung der im Abs. 1 bezeichneten Art bestraft wurde und die Bestrafung nicht getilgt ist; für solche Fahrzeuge, Maschinen und Motoren gilt § 17 des Finanzstrafgesetzes sinngemäß. § 41 des Finanzstrafgesetzes gilt auch für Abgabenhinterziehungen der im Abs. 1 bezeichneten Art. Finanzordnungswidrigkeiten der im Abs. 2 bezeichneten Art sind nach § 51 Abs. 2 Finanzstrafgesetz zu bestrafen.
 (4) Wird bei einer Nachschau gekennzeichnetes Gasöl oder Mineralöl der im § 9 Abs. 5 angeführten Art in einem Behälter vorgefunden, der mit der Antriebsmaschine eines Fahrzeuges in Verbindung steht, und ist das Entfernen des Mineralöls aus dem Behälter an Ort und Stelle nicht möglich oder nicht zumutbar, so darf davon jener Teil, der notwendig ist, um die nächste Gelegenheit für das Entfernen zu erreichen, innerhalb der nächsten 24 Stunden zu diesem Zweck verwendet werden. Dies gilt auch für im § 9 Abs. 10 bezeichnetes Mineralöl.
 
 ## § 12
@@ -341,7 +340,7 @@ durch eine Verwendung nach dieser Abgabe und in jenen Fällen, in denen der Kraf
 (8) Ein Bescheid nach § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Steuerschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 oder Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40014014","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 24","id":"NOR40014015","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Nachversteuerung**
 § 24. (1) Mineralöl, Kraftstoffe und Heizstoffe, für die die Mineralölsteuer zu einem niedrigeren Steuersatz entrichtet wurde, weil sie für einen bestimmten Zweck vorgesehen waren, dürfen ohne vorherige Anzeige bei dem im Abs. 3 angeführten Zollamt zu keinem Zweck verwendet werden, für welchen die Anwendung eines höheren Steuersatzes vorgesehen ist. Die wissentliche Weitergabe zu einem solchen Zweck gilt als Verwendung.
@@ -485,10 +484,10 @@ verwendet werden.
 (3) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Vorlage der dritten Ausfertigung des Begleitdokuments in Fällen zulassen, in denen der mit einer derartigen Vorlage verbundene Verwaltungsaufwand außer Verhältnis zu den Vorteilen der Vorlage steht und der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12055289","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 36","id":"NOR40014049","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verzicht auf die Sicherheitsleistung**
-§ 36. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 1 000 S nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Mineralölsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 31 Abs. 1 Z 2.
+§ 36. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 100 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Mineralölsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 31 Abs. 1 Z 2.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12055290","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
