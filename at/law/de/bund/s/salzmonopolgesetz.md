@@ -27,12 +27,6 @@ language_status: "official"
 Artikel II
 (Anm.: Änderung des Berggesetzes, BGBl. Nr. 259/1975)
 
-## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12046798","since":"1978-05-01"} -->
-
-Artikel III
-(Anm.: betrifft Änderung des Beamten- Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967, jedoch aufgehoben durch BGBl. Nr. 685/1978.)
-
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12046799","since":"1978-05-01"} -->
 
