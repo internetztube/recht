@@ -1,0 +1,71 @@
+---
+title: "Saatgut-Gentechnik-Verordnung"
+short: "Saatgut-Gentechnik-Verordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 478/2001"
+source_id: "20001731"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Saatgut-Gentechnik-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40027254","since":"2001-12-22"} -->
+
+**Begriffsbestimmungen**
+§1. Im Sinne dieser Verordnung sind:
+- 1. “GVO”: gentechnisch veränderte Organismen im Sinne des Gentechnikgesetzes, BGBl. Nr.510/1994, geändert durch BGBl.I Nr.73/1998;
+- 2. “zugelassene GVO”: GVO, deren In-Verkehr-Bringen für Zwecke des Anbaues gemäß der Richtlinie 90/220/EWG des Rates vom 23.April 1990 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt (ABl. Nr.L117 vom 8.Mai 1990,S 15) oder der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12.März 2001 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates (ABl. Nr.L106 vom 17.April 2001,S 1) zulässig ist;
+- 3. “nicht zugelassene GVO”: GVO, die nicht den Voraussetzungen der Z2 entsprechen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40027255","since":"2001-12-22"} -->
+
+**Verkehrsfähigkeit**
+§2. (1) Die Verordnung ist auf folgende Arten anzuwenden:
+- 1. Kohlrübe (Brassica napus L. var. napobrassica),
+2.Mais (Zea mays),
+- 3. Raps (Brassica napus),
+- 4. Rübsen (Brassica rapa),
+- 5. Sojabohne (Glycine max),
+- 6. Stoppelrübe, Herbstrübe, Mairübe (Brassica rapa L. var. rapa),
+- 7. Tomate (Lycopersicon lycopersicum) als Verarbeitungssorten,
+- 8. Zichorie (Cichorium intybus L.).
+(2) Saatgut, das GVO enthält, darf nur in Verkehr gebracht werden, wenn es den Anforderungen des Saatgutgesetzes1997 und dieser Verordnung in Verbindung mit den Methoden für Saatgut und Sorten gemäß §5 Saatgutgesetz1997 entspricht.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40027256","since":"2001-12-22"} -->
+
+**Grenzwerte für Verunreinigungen von Saatgut nicht gentechnisch**
+**veränderter Sorten mit GVO**
+§3. (1) Zufällig oder auf technisch nicht vermeidbare Weise entstandene Verunreinigungen von Saatgut nicht gentechnisch veränderter Sorten mit GVO dürfen in der Erstuntersuchung in Verfahren nach dem Saatgutgesetz1997 nicht vorhanden sein und bei der Nachkontrolle im Rahmen der Saatgutverkehrskontrolle den Wert von 0,1% nicht überschreiten.
+(2) Die Anforderungen an die Methodik zur Untersuchung und die statistischen Anforderungen an die Untersuchungsergebnisse auf Verunreinigung von Saatgut mit gentechnischen Veränderungen zugelassener und nicht zugelassener GVO sind in den Methoden für Saatgut und Sorten gemäß §5 Saatgutgesetz festgelegt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40027257","since":"2001-12-22"} -->
+
+**Anträge nach dem Saatgutgesetz 1997**
+§ 4. (1) Der Antragsteller hat der Saatgutanerkennungs- oder Sortenzulassungsbehörde in jedem Verfahren nach dem Saatgutgesetz 1997 die Einhaltung der Anforderungen dieser Verordnung schriftlich zu bestätigen. Unbeschadet davon kann die Saatgutanerkennungs- oder Sortenzulassungsbehörde Überwachungsmaßnahmen durchführen. Diese können sich insbesondere auf die „gute Herstellungspraxis“ und Berichte über Untersuchungen auf Verunreinigungen mit GVO beziehen.
+(2) Unter „guter Herstellungspraxis“ sind alle vom Antragsteller ergriffenen Maßnahmen zu verstehen, um Verunreinigungen von Saatgut mit GVO zu vermeiden, wobei die gute Praxis für die Saatgutproduktion und Saatgutaufbereitung zur Vermeidung solcher Verunreinigungen mit GVO in allen Produktionsschritten in der Verantwortung des Saatguterzeugers und des Saatgutaufbereiters umzusetzen ist, insbesondere bei der Anbauvorbereitung, dem Anbau selbst, allen kulturtechnischen Maßnahmen auf der Vermehrungsfläche, der Ernte, sämtlichen Transporten, der Lagerung und der Saatgutaufbereitung bis hin zur Plombierung des saatfertigen Saatgutes und der Lagerung.
+(3) Der Berechtigte für das erstmalige Inverkehrbringen von Standardsaatgut von Gemüse muss über Nachweise, die die Einhaltung der Anforderungen dieser Verordnung bestätigen, verfügen. Diese sind zumindest sieben Jahre aufzubewahren und der Saatgutanerkennungsbehörde im Zuge der Überwachung gemäß Saatgutgesetz 1997 unentgeltlich zur Verfügung zu stellen.
+(4) Für Verfahren nach dem Saatgutgesetz 1997, deren Anträge seit dem 1. Juli 2001 bis zum In-Kraft-Treten dieser Verordnung gestellt wurden, ist der Saatgutanerkennungs- oder Sortenzulassungsbehörde binnen eines Monates nach In-Kraft-Treten dieser Verordnung eine Erklärung gemäß Abs. 1 nachzureichen. Wird eine solche Erklärung nicht vorgelegt, so können noch nicht abgeschlossene Verfahren nicht fortgesetzt werden.
+(5) In jedem Anbringen im Rahmen von Verfahren nach dem SaatG 1997 ist eine gentechnisch veränderte Sorte oder Saatgut einer gentechnisch veränderten Sorte klar als „gentechnisch veränderte Sorte“ oder „gentechnisch verändertes Saatgut“ gemeinsam mit dem Namen des GVO zu kennzeichnen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40027258","since":"2001-12-22"} -->
+
+**Kennzeichnung**
+§ 5. (1) Jede Kategorie von Saatgut einer zugelassenen gentechnisch veränderten Sorte ist auf jedem Etikett oder jedem amtlichen oder sonstigen Begleitpapier, das an der Saatgutpartie befestigt oder dieser beigelegt ist, klar als „gentechnisch veränderte Sorte“ gemeinsam mit dem Namen des GVO zu kennzeichnen.
+(2) Eine zugelassene gentechnisch veränderte Sorte muss im öffentlichen Teil der Sortenliste klar als „gentechnisch veränderte Sorte“ gemeinsam mit dem Namen des GVO gekennzeichnet werden.
+(3) Wer eine zugelassene gentechnisch veränderte Sorte oder Saatgut einer gentechnisch veränderten Sorte in Verkehr bringt, hat diese oder dieses in den Verkaufskatalogen oder sonstigen Informations- oder Werbematerialien klar als „gentechnisch veränderte Sorte“ gemeinsam mit dem Namen des GVO zu kennzeichnen.
+(4) Die Kennzeichnung gemäß Abs. 1 bis 3 hat Angaben über die durch die gentechnische Veränderung erwirkten besonderen Eigenschaften des Erzeugnisses (zB Herbizidtoleranz) zu enthalten.
+(5) Die Abs. 1 bis 4 gelten nicht für Saatgut, das den Voraussetzungen des § 3 entspricht.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40027259","since":"2001-12-22"} -->
+
+**In-Kraft-Treten**
+§ 6. Mit dem In-Kraft-Treten dieser Verordnung tritt die Saatgut-Gentechnik-Kennzeichnungsverordnung, BGBl. II Nr. 74/1999, außer Kraft.
