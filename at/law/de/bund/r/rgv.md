@@ -200,6 +200,7 @@ ausgenommen die Leiter der Verwendungsgruppe L 2a 2,
   - f) Beamte des Exekutivdienstes der Verwendungsgruppe E 1
     - aa) der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und
     - bb) der Funktionsgruppen 9 bis 11 in der Gehaltsstufe 19,
+    - cc) der Funktionsgruppe 12,
   - g) Militärpersonen
     - aa) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und der Funktionsgruppe 9 in der Gehaltsstufe 19,
     - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
