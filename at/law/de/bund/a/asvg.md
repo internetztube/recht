@@ -380,6 +380,12 @@ language_status: "official"
 **Leistungen bei Berufskrankheiten.**
 § 527. Leidet ein Versicherter beim Inkrafttreten dieses Bundesgesetzes an einer Krankheit, die erst auf Grund dieses Bundesgesetzes (Anlage 1) als Berufskrankheit anerkannt worden ist, so werden ihm die Leistungen der Unfallversicherung gewährt, wenn der Versicherungsfall nach dem 31. Dezember 1952 eingetreten ist und der Antrag innerhalb von sechs Monaten nach Kundmachung dieses Bundesgesetzes gestellt wird. Rechtskräftige Entscheidungen stehen nicht entgegen. Die Leistungen werden frühestens vom Inkrafttreten dieses Bundesgesetzes an gewährt.
 
+## § 528a
+<!-- {"label":"§ 528a","id":"NOR12094144","since":"1956-01-01","amended_by":"BGBl. Nr. 294/1957"} -->
+
+**Ruhen von Leistungsansprüchen bei Auslandsaufenthalt.**
+§ 528a. Werden Renten aus der Pensionsversicherung auf Grund zwischenstaatlicher Übereinkommen nach dem Stande vom 1. Jänner 1956 für Zeiten des Auslandsaufenthaltes des Berechtigten gezahlt, so wird dazu die Ausgleichszulage nicht gewährt, solange nicht durch spätere zwischenstaatliche Übereinkommen anderes bestimmt wird.
+
 ## § 533
 <!-- {"label":"§ 533","id":"NOR12094150","since":"1956-01-01"} -->
 
