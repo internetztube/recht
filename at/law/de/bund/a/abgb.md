@@ -268,6 +268,21 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 
 § 97. Ist ein Ehegatte über die Wohnung, die der Befriedigung des dringenden Wohnbedürfnisses des anderen Ehegatten dient, verfügungsberechtigt, so hat dieser einen Anspruch darauf, daß der verfügungsberechtigte Ehegatte alles unterlasse und vorkehre, damit der auf die Wohnung angewiesene Ehegatte diese nicht verliere. Dies gilt nicht, wenn das Handeln oder Unterlassen des verfügungsberechtigten Ehegatten durch die Umstände erzwungen wird.
 
+## § 98
+<!-- {"label":"§ 98","id":"NOR12017787","since":"1978-01-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 98. Wirkt ein Ehegatte im Erwerb des anderen mit, so hat er Anspruch auf angemessene Abgeltung seiner Mitwirkung. Die Höhe des Anspruchs richtet sich nach der Art und Dauer der Leistungen; die gesamten Lebensverhältnisse der Ehegatten, besonders auch die gewährten Unterhaltsleistungen, sind angemessen zu berücksichtigen.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12017788","since":"1978-01-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 99. Ansprüche auf Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98) sind vererblich, unter Lebenden oder von Todes wegen übertragbar und verpfändbar, soweit sie durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht worden sind.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12017789","since":"1978-01-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 100. Der § 98 berührt nicht vertragliche Ansprüche eines Ehegatten an den anderen aus einem Mit- oder Zusammenwirken im Erwerb. Solche Ansprüche schließen einen Anspruch nach § 98 aus; bei einem Dienstverhältnis bleibt dem Ehegatten jedoch der Anspruch nach § 98 gewahrt, soweit er seine Ansprüche aus dem Dienstverhältnis übersteigt.
+
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12017826","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
 
