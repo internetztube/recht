@@ -337,6 +337,13 @@ Die Absetzbeträge gemäß Z2 und 3 dürfen jedoch die Summe der Einkünfte der 
 
 §25. Mit der Vollziehung des §1 Abs.3, des §20a Abs.2 und des §21 Abs.6 erster Satz ist der Bundesminister für Justiz, des §21 Abs.6 zweiter Satz und des §22 der Bundesminister für Finanzen, im übrigen der Bundesminister für Unterricht, Kunst und Sport und hinsichtlich der Schulen für den medizinisch-technischen Fachdienst und der Bundeshebammenlehranstalten der Bundeskanzler betraut.
 
+## Art. 2 § 26
+<!-- {"label":"Art. 2 § 26","id":"NOR12124675","since":"1993-03-17","amended_by":"BGBl. Nr. 186/1993"} -->
+
+§26. §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161656","since":"1989-01-01"} -->
 
