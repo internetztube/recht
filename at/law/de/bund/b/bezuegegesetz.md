@@ -690,7 +690,7 @@ Artikel VIb
 - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 1,2 Prozentpunkte.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40011032","since":"2000-08-12","amended_by":"BGBl. I Nr. 97/2000"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40014183","since":"2000-12-30","amended_by":"BGBl. I Nr. 128/2000"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -734,6 +734,7 @@ ABSCHNITT III
 (15) § 12 Abs. 4, § 19a, § 23g Abs. 4 und § 44m Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/1997 treten mit 1. Jänner 1997 in Kraft.
 (16) § 12 Abs. 2 Z 1 lit. b und Z 2 lit. b, § 12 Abs. 3 Z 6 und 7, § 23g Abs. 2 Z 2, Art. VIII und die Überschrift zu Art. IX in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 und die Aufhebung des § 12 Abs. 4 und des § 13 durch das Bundesgesetz BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
 (17) § 12 Abs. 2 und 3, § 23g Abs. 2 und 3, § 25 Abs. 5, § 26 Abs. 1 Z 2, § 27 Abs. 1 und 3, § 29a Abs. 3 und 4, § 29b, § 29c, § 31, § 34 Abs. 3, § 36 Abs. 2, § 37 Abs. 2, § 39 Abs. 1 und 3, § 43 Abs. 1, § 44, § 44b Abs. 4, § 44c Abs. 1 Z 2, § 44d Abs. 1 und 3, § 44g Abs. 3 und 4, §§ 44h bis 44n und Art. VIIIa in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2000 treten mit 1. Oktober 2000 in Kraft.
+(18) § 12 Abs. 2 und 3, § 23g Abs. 2 und 3 und § 44n Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
