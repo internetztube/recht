@@ -1362,7 +1362,7 @@ I Schilling
 (2) Hat ein Bediensteter eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
 ## § 95d
-<!-- {"label":"§ 95d","id":"NOR12107450","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 95d","id":"NOR12108360","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 95d. (1) § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 51 Abs. 2, die §§ 57 und 57a samt Überschriften und § 93a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1372,6 +1372,7 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 2. § 81 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1994,
 - 3. § 77 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
 (4) § 67 Abs. 3b bis 3e und § 76 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 treten mit 1. Juli 1993 in Kraft.
+(5) § 3 Abs. 3, § 18a, § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 42, § 47, § 49 Abs. 2, § 51 Abs. 1, § 52 Abs. 5, § 65, § 65a samt Überschrift und § 93a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12102166","since":"1986-06-12"} -->
