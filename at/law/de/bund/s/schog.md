@@ -158,6 +158,13 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (2) Jeder Schulstufe hat eine Klasse zu entsprechen.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die in den folgenden Bestimmungen vorgesehenen Sonderformen, Lehrgänge und Kurse sowie für die Fachschulen für Sozialberufe.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR12118464","since":"1986-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
+
+**Aufnahmsvoraussetzungen**
+§ 55. (1) Voraussetzung für die Aufnahme in eine berufsbildende mittlere Schule ist – soweit im folgenden nicht anderes bestimmt ist – die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sowie die erfolgreiche Ablegung einer Aufnahmsprüfung, durch welche die geistige und körperliche Eignung des Schülers für die betreffende Fachrichtung festzustellen ist.
+(2) Soweit im folgenden die erfolgreiche Ablegung der Lehrabschlußprüfung vorgeschrieben ist, ist dieser der Abschluß einer Schule gleichzusetzen, der gemäß § 28 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, die Lehrabschlußprüfung ersetzt.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12118465","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
 
@@ -173,6 +180,12 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (1) Die berufsbildenden höheren Schulen schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe).
 (2) Jeder Schulstufe hat ein Jahrgang, sofern die Schulstufe ein Semester umfaßt, eine Klasse zu entsprechen.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die berufsbildenden höheren Schulen für Berufstätige, Kollegs und Speziallehrgänge.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12118479","since":"1986-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
+
+**Aufnahmsvoraussetzungen**
+§ 68. Voraussetzung für die Aufnahme in eine berufsbildende höhere Schule ist die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sowie die erfolgreiche Ablegung einer Aufnahmsprüfung, durch welche die geistige und körperliche Eignung des Schülers für die betreffende Fachrichtung festzustellen ist. Die Aufnahmsprüfung entfällt bei den Sonderformen für Berufstätige, Kollegs, Aufbaulehrgängen und Speziallehrgängen, soweit für diese nicht anderes bestimmt ist. § 55 Abs. 2 ist anzuwenden.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12118481","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
