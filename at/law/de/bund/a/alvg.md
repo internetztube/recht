@@ -722,13 +722,13 @@ Gemeinsame Bestimmungen
 (3) Weiterbildungsgeld und Solidaritätsprämie gelten als Ersatzleistungen gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 33
-<!-- {"label":"Art. 2 § 33","id":"NOR12114848","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 2 § 33","id":"NOR12117823","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 Abschnitt 3
 Notstandshilfe
 Voraussetzungen des Anspruches
 § 33. (1) Arbeitslosen, die den Anspruch auf Arbeitslosengeld oder Karenzgeld erschöpft haben, kann auf Antrag Notstandshilfe gewährt werden.
-(2) Notstandshilfe ist nur zu gewähren, wenn der (die) Arbeitslose der Vermittlung zur Verfügung steht (§ 7 Abs. 2), die Voraussetzungen gemäß § 34 erfüllt und sich in Notlage befindet.
+(2) Notstandshilfe ist nur zu gewähren, wenn der (die) Arbeitslose der Vermittlung zur Verfügung steht (§ 7 Abs. 2 und 3) und sich in Notlage befindet.
 (3) Notlage liegt vor, wenn dem Arbeitslosen die Befriedigung der notwendigen Lebensbedürfnisse unmöglich ist.
 (4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb dreier Jahre nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Karenzgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5.
 (5) Der Anspruch auf Karenz(urlaubs)geld ist erschöpft, wenn das Höchstausmaß erreicht ist. Der Anspruch auf Karenz(urlaubs)geld gilt auch als erschöpft, wenn nach Beendigung des Bezuges von Karenz(urlaubs)geld wegen Aufnahme eines Dienstverhältnisses das Dienstverhältnis vor Erfüllung der Anwartschaft endet. Der Anspruch auf Karenz(urlaubs)geld gilt weiters als erschöpft, wenn die Voraussetzungen für den Bezug von Karenz(urlaubs)geld deshalb weggefallen sind, weil die Pflege bzw. Betreuung des Kindes rechtlich oder faktisch unmöglich ist.
@@ -1122,7 +1122,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12117764","since":"1999-08-18","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12117830","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1173,9 +1173,12 @@ Strafbestimmungen
 (Anm.: Abs. 48 wurde nicht vergeben)
 (49) § 39 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 tritt mit 1. Jänner 1999 in Kraft.
 (50) Die §§ 18 Abs. 8 Z 2, 33 Abs. 5 und 39 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 treten mit 1. Jänner 2000 in Kraft und gelten für Ansprüche auf Grund von Geburten nach dem 31. Dezember 1999.
+(51) § 1 Abs. 1 lit. j, § 25 und § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Juli 1999 in Kraft.
+(52) § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit 1. August 1999 in Kraft und gilt für Geltendmachungen nach dem 31. Juli 1999.
+(53) § 6, § 21 Abs. 1 und 8, § 26 Abs. 5 bis 8, § 27, § 28, § 40 Abs. 1, § 44 Abs. 1 und § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR12117765","since":"1999-08-18","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR12117831","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1184,7 +1187,9 @@ Strafbestimmungen
 (4) Artikel IV tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 (5) § 32a ist auf Neuansprüche, die ab 1. Jänner 1996 geltend gemacht werden, nicht mehr anzuwenden und tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
 (6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung mit Ausnahme des § 32 weiterhin anzuwenden. Soweit § 79 Abs. 39 Abweichendes bestimmt, gilt dieses.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 153/1999)
+(7) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Juli 1999 außer Kraft.
+(8) Die §§ 6, 27, 28, 40 Abs. 1, 44 Abs. 1 Z 3 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit Ablauf des 31. Dezember 1999 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
+(9) Die §§ 27 und 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit Ablauf des 31. Dezember 2001 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR12117220","since":"1999-06-25","amended_by":"BGBl. I Nr. 87/1999"} -->
