@@ -266,17 +266,17 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (6) Die Erfüllung der Voraussetzungen des § 2 Abs. 1 Z 3 und Abs. 2 sowie der §§ 8 und 12 Abs. 4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR12128499","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40043484","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Nachweis der Bedürftigkeit**
-§15. (1) Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, haben dem Antragsteller die erforderlichen Nachweise an die Hand zu geben oder auf Verlangen der Behörde die für den Anspruch auf Beihilfen bedeutsamen Umstände offenzulagen. Die Träger der Sozialversicherung haben über Ersuchen der im §13 angeführten Behörden die Arbeitgeber von Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, bekanntzugeben.
-(2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne der §§4 und 5 anweisen, haben alle Angaben, die zur Feststellung der Bedürftigkeit notwendig sind, binnen vier Wochen mitzuteilen.
-(3) Die Verpflichtungen gemäß Abs.1 und 2 können durch Verhängung von Zwangsstrafen erzwungen werden.
+§ 15. (1) Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, haben dem Antragsteller die erforderlichen Nachweise an die Hand zu geben oder auf Verlangen der Behörde die für den Anspruch auf Beihilfen bedeutsamen Umstände offenzulagen. Die Träger der Sozialversicherung haben über Ersuchen der im § 13 angeführten Behörden die Versicherungsverhältnisse und deren Dauer sowie die Arbeitgeber von Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, bekannt zu geben, sofern der Betroffene gegenüber der im § 13 angeführten Behörden seine Zustimmung zu dieser Vorgangsweise schriftlich erklärt hat.
+(2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne der §§ 4 und 5 anweisen, haben alle Angaben, die zur Feststellung der Bedürftigkeit notwendig sind, binnen vier Wochen mitzuteilen.
+(3) Die Verpflichtungen gemäß Abs. 1 und 2 können durch Verhängung von Zwangsstrafen erzwungen werden.
 (4) Offenlegungen, Meldungen und Nachweise nach diesem Bundesgesetz müssen vollständig und wahrheitsgetreu erfolgen.
-(5) Die Abgabenbehörden haben für Personen, deren Einkommen zur Beurteilung der Bedürftigkeit im Sinne des §3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten den in §13 angeführten Behörden bekannt zu geben, sofern
+(5) Die Abgabenbehörden haben für Personen, deren Einkommen zur Beurteilung der Bedürftigkeit im Sinne des § 3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten den in § 13 angeführten Behörden bekannt zu geben, sofern
 - 1. dies vom Beihilfenwerber beantragt wird und die betroffenen Personen der Datenübermittlung ausdrücklich schriftlich zustimmen oder
-- 2. der Beihilfenwerber oder die in Abs.1 genannten Personen ihrer Mitwirkungsverpflichtung im Verfahren vor der Beihilfenbehörde erster Instanz nicht oder nicht ausreichend nachgekommen sind und die gemäß §13 zuständige Behörde dies beantragt.
-Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung gilt für die in §13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
+- 2. der Beihilfenwerber oder die in Abs. 1 genannten Personen ihrer Mitwirkungsverpflichtung im Verfahren vor der Beihilfenbehörde erster Instanz nicht oder nicht ausreichend nachgekommen sind und die gemäß § 13 zuständige Behörde dies beantragt.
+Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung gilt für die in § 13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
 
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40019357","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
@@ -376,7 +376,7 @@ Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung g
 - 4. im übrigen der Bundesminister für Bildung, Wissenschaft und Kultur.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40019362","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40043485","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 §26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 (2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
@@ -393,6 +393,7 @@ Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung g
 - 1. §13 Z1, 2, 3 und 4 sowie §25 Z3 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. §3 Abs.6, §4 Abs.4, §9 Abs.1a und 3, §10 Abs.1a, §11 Abs.2 und 4, §11a Abs.1, §12 Abs.2, 3, 4, 5 Z2 sowie Abs.6, 8, 9 und 10, §20a, §23 sowie §23a treten mit 1.September 2001 in Kraft,
 - 3. §16 Abs.3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(8) §15 Abs.1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
