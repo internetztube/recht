@@ -412,6 +412,30 @@ Filmhersteller.
 - 3. für die Entwicklung, Vervielfältigung oder Verbreitung eines Programms mit im wesentlichen ähnlicher Ausdrucksform oder für andere, das Urheberrecht verletzende Handlungen verwendet werden.
 (3) Auf das Recht der Dekompilierung (Abs. 1) kann wirksam nicht verzichtet werden.
 
+## § 40f
+<!-- {"label":"§ 40f","id":"NOR12040040","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+
+**VIb. Abschnitt**
+**Sondervorschriften für Datenbankwerke**
+**Datenbanken und Datenbankwerke**
+§ 40f. (1) Datenbanken im Sinn dieses Gesetzes sind Sammlungen von Werken, Daten oder anderen unabhängigen Elementen, die systematisch oder methodisch angeordnet und einzeln mit elektronischen Mitteln oder auf andere Weise zugänglich sind. Ein Computerprogramm, das für die Herstellung oder den Betrieb einer elektronisch zugänglichen Datenbank verwendet wird, ist nicht Bestandteil der Datenbank.
+(2) Datenbanken werden als Sammelwerke (§ 6) urheberrechtlich geschützt, wenn sie infolge der Auswahl oder Anordnung des Stoffes eine eigentümliche geistige Schöpfung sind (Datenbankwerke).
+(3) Die §§ 40b und 40c gelten für Datenbankwerke entsprechend.
+
+## § 40g
+<!-- {"label":"§ 40g","id":"NOR12040044","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+
+**Wiedergaberecht**
+§ 40g. Der Urheber hat das ausschließliche Recht, ein Datenbankwerk öffentlich wiederzugeben.
+
+## § 40h
+<!-- {"label":"§ 40h","id":"NOR12040045","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+
+Freie Werknutzungen
+§ 40h. (1) § 42 Abs. 1 gilt für Datenbankwerke, deren Elemente einzeln mit Hilfe elektronischer Mittel zugänglich sind, mit der Maßgabe, daß der eigene Gebrauch durch Zwecke der wissenschaftlichen Forschung gerechtfertigt ist und ohne Erwerbszweck geschieht und daß die Quelle angegeben wird.
+(2) § 42 Abs. 3 gilt für Datenbankwerke mit der Maßgabe, daß die Vervielfältigung ohne Erwerbszweck geschieht und daß die Quelle angegeben wird.
+(3) Die zur Benutzung eines Datenbankwerks oder eines Teiles desselben berechtigte Person darf die dem Urheber sonst vorbehaltenen Verwertungshandlungen vornehmen, wenn sie für den Zugang zum Inhalt des Datenbankwerks oder des Teiles derselben oder für deren bestimmungsgemäße Benutzung notwendig sind. Auf dieses Recht kann wirksam nicht verzichtet werden; dies schließt Vereinbarungen über den Umfang der bestimmungsgemäßen Benutzung nicht aus.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12024442","since":"1936-07-01"} -->
 
@@ -823,6 +847,34 @@ Schutzrecht.
 **4. Nachgelassene Werke**
 § 76b. Wer ein nichtveröffentlichtes Werk, für das die Schutzfrist abgelaufen ist, erlaubterweise veröffentlicht, dem stehen die Verwertungsrechte am Werk wie einem Urheber zu. Dieses Schutzrecht erlischt fünfundzwanzig Jahre nach der Veröffentlichung; die Frist ist nach § 64 zu berechnen.
 
+## § 76c
+<!-- {"label":"§ 76c","id":"NOR12040041","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+
+**IIa. Abschnitt**
+**Geschützte Datenbanken**
+§ 76c. (1) Eine Datenbank (§ 40f Abs. 1) genießt den Schutz nach diesem Abschnitt, wenn für die Beschaffung, Überprüfung oder Darstellung ihres Inhalts eine nach Art oder Umfang wesentliche Investition erforderlich war.
+(2) Eine in ihrem Inhalt nach Art oder Umfang wesentlich geänderte Datenbank gilt als neue Datenbank, wenn die Änderung eine nach Art oder Umfang wesentliche Investition erfordert hat; dies gilt auch dann, wenn diese Voraussetzung nur durch mehrere aufeinander folgende Änderungen gemeinsam erfüllt wird.
+(3) Der Schutz nach diesem Abschnitt ist unabhängig davon, ob die Datenbank als solche oder ihr Inhalt für den urheberrechtlichen oder einen anderen sonderrechtlichen Schutz in Betracht kommt.
+(4) Der Schutz nach diesem Abschnitt berührt nicht die am Inhalt der Datenbank etwa bestehenden Rechte.
+
+## § 76d
+<!-- {"label":"§ 76d","id":"NOR12040046","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+
+Schutzrecht
+§ 76d. (1) Wer die Investition im Sinn des § 76c vorgenommen hat (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die ganze Datenbank oder einen nach Art oder Umfang wesentlichen Teil derselben zu vervielfältigen, zu verbreiten, durch Rundfunk zu senden und öffentlich wiederzugeben. Diesen Verwertungshandlungen stehen die wiederholte und systematische Vervielfältigung, Verbreitung, Rundfunksendung und öffentliche Wiedergabe von unwesentlichen Teilen der Datenbank gleich, wenn diese Handlungen der normalen Verwertung der Datenbank entgegenstehen oder die berechtigten Interessen des Herstellers der Datenbank unzumutbar beeinträchtigen.
+(2) Das Verbreitungsrecht des Herstellers umfaßt nicht das Verleihen (§ 16a Abs. 3).
+(3) Die Vervielfältigung eines wesentlichen Teils einer veröffentlichten Datenbank ist zulässig
+- 1. für private Zwecke; dies gilt nicht für eine Datenbank, deren Elemente einzeln mit Hilfe elektronischer Mittel zugänglich sind;
+- 2. zu Zwecken der Wissenschaft oder des Unterrichts in einem durch den Zweck gerechtfertigten Umfang, wenn dies ohne Erwerbszweck geschieht und die Quelle angegeben wird.
+(4) Das Schutzrecht an Datenbanken erlischt 15 Jahre nach Abschluß der Herstellung der Datenbank, wenn aber die Datenbank vor dem Ablauf dieser Frist veröffentlicht wird, 15 Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
+(5) Die §§ 8, 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a Abs. 1 und 3, §§ 17, 17a, 17b, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1 und 3 bis 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2 und § 41 gelten entsprechend.
+
+## § 76e
+<!-- {"label":"§ 76e","id":"NOR12040047","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+
+**Verträge über die Benutzung einer Datenbank**
+§ 76e. Eine vertragliche Vereinbarung, durch die sich der rechtmäßige Benutzer einer veröffentlichten Datenbank gegenüber dem Hersteller verpflichtet, die Vervielfältigung, Verbreitung, Rundfunksendung oder öffentliche Wiedergabe von nach Art und Umfang unwesentlichen Teilen der Datenbank zu unterlassen, ist insoweit unwirksam, als diese Handlungen weder der normalen Verwertung der Datenbank entgegenstehen noch die berechtigten Interessen des Datenbankherstellers unzumutbar beeinträchtigen.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12024484","since":"1936-07-01"} -->
 
@@ -914,8 +966,9 @@ Anspruch auf angemessenes Entgelt.
 - 1. ein Werk der Literatur oder Kunst auf eine nach den §§ 14 bis 18 dem Urheber vorbehaltene Verwertungsart benutzt,
 - 2. den Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst dem § 66 Abs. 1 und 5 zuwider auf einem Bild- oder Schallträger festhält oder diesen vervielfältigt oder dem § 66 Abs. 1 und 5 oder dem § 69 Abs. 2 zuwider verbreitet,
 - 3. den Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst dem § 66 Abs. 7, § 69 Abs. 2, §§ 70 oder 71 zuwider durch Rundfunk sendet oder öffentlich wiedergibt,
-- 4. ein Lichtbild oder einen Schallträger auf eine nach den §§ 74 oder 76 dem Hersteller vorbehaltene Verwertungsart benutzt oder
-- 5. eine Rundfunksendung auf eine nach § 76a dem Rundfunkunternehmer vorbehaltene Verwertungsart benutzt, hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung einzuholen gewesen wäre, ein angemessenes Entgelt zu zahlen.
+- 4. ein Lichtbild oder einen Schallträger auf eine nach den §§ 74 oder 76 dem Hersteller vorbehaltene Verwertungsart benutzt,
+- 5. eine Rundfunksendung auf eine nach § 76a dem Rundfunkunternehmer vorbehaltene Verwertungsart benutzt oder
+- 6. eine Datenbank auf eine nach § 76d dem Hersteller vorbehaltene Verwertungsart benutzt, hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung einzuholen gewesen wäre, ein angemessenes Entgelt zu zahlen.
 (2) Auf ein solches Entgelt besteht aber kein Anspruch, wenn eine Rundfunksendung oder öffentliche Wiedergabe nur deshalb unzulässig gewesen ist, weil sie mit Hilfe von Bild- oder Schallträgern oder Rundfunksendungen vorgenommen worden ist, die nach dem § 50 Abs. 2, § 53 Abs. 2, § 56 Abs. 3, § 56b Abs. 2, § 56c Abs. 3 Z 2, § 56d Abs. 1 Z 2, § 66 Abs. 7, § 69 Abs. 2, §§ 70, 71, 74, 76 oder 76a Abs. 2 und 3 dazu nicht verwendet werden durften, und wenn diese Eigenschaft der Bild- oder Schallträger oder Rundfunksendungen ihrem Benutzer ohne sein Verschulden unbekannt gewesen ist.
 (3) Wer einen Pressebericht dem § 79 zuwider benutzt, hat, auch wenn ihn kein Verschulden trifft, dem Nachrichtensammler ein angemessenes Entgelt zu bezahlen.
 
@@ -1066,6 +1119,16 @@ Beschlagnahme.
 **Nachgelassene Werke**
 § 99b. Für den Schutz nachgelassener Werke (§ 76b) gelten die Vorschriften der §§ 94 bis 96 entsprechend.
 
+## § 99c
+<!-- {"label":"§ 99c","id":"NOR12040043","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+
+**4a. Datenbanken**
+§ 99c. (1) Datenbanken werden nach § 76d geschützt, wenn der Hersteller österreichischer Staatsbürger ist oder seinen gewöhnlichen Aufenthalt im Inland hat. § 98 Abs. 2 gilt entsprechend.
+(2) Andere Datenbanken werden nach § 76d geschützt, wenn der Hersteller eine juristische Person ist, die nach den Rechtsvorschriften eines Mitgliedstaates der Europäischen Gemeinschaft oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum gegründet worden ist und
+- 1. ihre Hauptverwaltung oder Hauptniederlassung in einem dieser Staaten hat oder
+- 2. ihren satzungsmäßigen Sitz in einem dieser Staaten hat und deren Tätigkeit eine tatsächliche ständige Verbindung zu der Wirtschaft eines dieser Staaten hat.
+(3) Im übrigen werden Datenbanken nach Maßgabe von Staatsverträgen sowie von Vereinbarungen geschützt, die der Rat der Europäischen Gemeinschaft nach Art. 11 Abs. 3 der Richtlinie 96/9/EG des Europäischen Parlaments und des Rates über den rechtlichen Schutz von Datenbanken (ABl. Nr. L 77 vom 27. März 1996, S 20) schließt.
+
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12024509","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
 
@@ -1160,14 +1223,9 @@ Beschlagnahme.
 <!-- {"label":"Art. 2","id":"NOR12160366","since":"1998-01-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 93/1993, zu den §§ 16a, 40b, 40c, 45, 51, 54, 67, 74, 76 und 76a, BGBl. Nr. 111/1936)**
-(1) Dieses Bundesgesetz tritt vorbehaltlich des Abs. 2 mit 1. März 1993 in Kraft.
-(2) § 16a UrhG in der Fassung dieses Bundesgesetzes tritt mit 1. Jänner 1994 in Kraft.
-(3) § 16a UrhG in der Fassung dieses Bundesgesetzes gilt auch für Werkstücke, an denen das Verbreitungsrecht nach § 16 Abs. 3 UrhG vor dem 1. Jänner 1994 erloschen ist. Solche Werkstücke dürfen jedoch bis 31. Dezember 1994 vermietet werden; der Urheber hat hiefür einen Anspruch auf angemessene Vergütung. § 16a Abs. 2, 4 und 5 UrhG in der Fassung dieses Bundesgesetzes gilt für diesen Vergütungsanspruch sinngemäß.
-(4) Abs. 3 gilt auch für die entsprechende Geltung des § 16a nach Art. 1 Z 8 bis 11.
-(5) Die §§ 40b und 40c UrhG in der Fassung dieses Bundesgesetzes gelten nicht für Computerprogramme, die vor dem 1. März 1993 geschaffen worden sind.
-(6) Art. 1 Z 5 bis 7 gilt nicht für Werkstücke, die vor dem 1. März 1993 erstmals verbreitet (§ 16 UrhG) worden sind. Dies gilt auch für Art. 1 Z 9, soweit er sich auf die entsprechende Geltung des § 54 Abs. 2 bezieht.
-(7) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+**Beziehung zum Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 25/1998, zu BGBl. Nr. 111/1936)**
+Mit diesem Bundesgesetz wird das Urheberrechtsgesetz an die Richtlinie 96/9/EG des Europäischen Parlaments und des Rates über den rechtlichen Schutz von Datenbanken, ABl. Nr. L 77 vom 27. März 1996, S 20, angepaßt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160192","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
@@ -1176,3 +1234,13 @@ Beschlagnahme.
 **(Anm.: aus BGBl. Nr. 106/1953, zu den §§ 24 und 26, BGBl. Nr. 111/1936)**
 (Anm.: Abs. 1 und 2 aufgehoben durch Art. II Abs. 7, BGBl. Nr. 492/1972.)
 (3) Hat der Urheber (§ 10 Abs. 2 Urheberrechtsgesetz) vor dem Inkrafttreten dieses Bundesgesetzes ein Werknutzungsrecht begründet oder eine Werknutzungsbewilligung erteilt, so erstreckt sich diese Verfügung im Zweifel nicht auf den Zeitraum der durch Abs. 1 bewirkten Verlängerung der Schutzfristen; wer jedoch ein Werknutzungsrecht oder eine Werknutzungsbewilligung gegen Entgelt erworben hat, bleibt gegen Bezahlung einer angemessenen Vergütung zur Werknutzung auch während dieser Verlängerung berechtigt. Dies gilt entsprechend für Verfügungen über die geschützten Rechte an den im Abs. 1 lit. b bis d genannten Vorträgen und Aufführungen, Lichtbildern und Schallträgern.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12160367","since":"1998-01-01"} -->
+
+**Artikel IV**
+**Anwendung auf bestehende Datenbankwerke und Datenbanken**
+**(Anm.: aus BGBl. I Nr. 25/1998, zu den §§ 40f bis 40h und §§ 76c bis 76e, BGBl. Nr. 111/1936)**
+(1) Die §§ 40f bis 40h UrhG in der Fassung dieses Bundesgesetzes gelten auch für Datenbankwerke, die vor dem 1. Jänner 1998 geschaffen worden sind.
+(2) Die §§ 76c bis 76e UrhG in der Fassung dieses Bundesgesetzes gelten auch für Datenbanken, deren Herstellung zwischen dem 1. Jänner 1983 und dem 31. Dezember 1997 abgeschlossen worden ist. Die Schutzfrist beginnt in diesen Fällen am 1. Jänner 1998.
+(3) § 40h Abs. 2 und § 76e UrhG in der Fassung dieses Bundesgesetzes sind nicht auf Verträge anzuwenden, die vor dem 1. Jänner 1998 geschlossen worden sind.
