@@ -32,11 +32,41 @@ Die im § 38 All.G.A.G angegebene Rechtsfolge des Versäumens der ersten Edictal
 Rechtsverhältnisse, die vor dem Beginne der Wirksamkeit dieses Gesetzes in Ansehung von Bäumen derart begründet wurden, daß letztere abgesondert vom Grund und Boden als selbständige Vermögensobjecte sich darstellen, werden durch dieses Gesetz nicht berührt. Demnach können die Eigenthümer solcher Bäume auch in Zukunft über dieselben frei verfügen und, wofern das Rechtsverhältnis auch die Berechtigung umfaßt, an Stelle zugrunde gegangener oder beseitigter Bäume neue Baumpflanzungen vorzunehmen, dieses Recht frei ausüben.
 Hingegen können nach dem Inkrafttreten des gegenwärtigen Gesetzes Rechtsverhältnisse dieser Art in Ansehung von Bäumen, welche unter die vorstehenden Bestimmungen nicht fallen, nicht neu begründet werden.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12021495","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Artikel IV.**
+Ist im Grundbuche bei einer Liegenschaft bemerkt, daß sich Bäume auf derselben befinden, welche selbständige Vermögensobjecte bilden, so äußern die eine solche Liegenschaft betreffenden grundbücherlichen Eintragungen keine Rechtswirkung auf diejenigen Bäume, welche vor der Eröffnung des Grundbuches in rechtlicher Beziehung nachweisbar nicht als Zugehör des Grundes behandelt wurden, ebensowenig auf jene, welche etwa im Sinne des Artikels III, Abs. 1, nachgepflanzt werden.
+Solche Bäume sind als unbewegliche Sachen zu behandeln, bei denen als Erwerbungsart des Eigenthumes die Übergabe, als Erwerbungsart des Pfandrechtes die pfandweise Beschreibung in Anwendung kommt.
+Die Verpflichtung des Grundeigenthümers, die Benützung einer Grundfläche im Umkreise solcher Bäume zu deren Pflege und Genuß zu gestatten, bildet keinen Gegenstand der Eintragung in das Grundbuch.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12021496","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Artikel V**
+Die Löschung der im Artikel IV, Abs. 1, erwähnten grundbücherlichen Bemerkung hat zu erfolgen, wenn nach dem Ergebnisse des in den folgenden Paragraphen geregelten Verfahrens anzunehmen ist, dass auf der betreffenden Liegenschaft Bäume als selbständige Vermögensobjecte nicht mehr bestehen und auch nicht gemäß Artikel III, Abs. 1, durch Nachpflanzungen entstehen können.
+
+## Art. 5 § 1
+<!-- {"label":"Art. 5 § 1","id":"NOR12021497","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 1.**
+(1) Das Löschungsgesuch, das eine genaue Bezeichnung der Liegenschaft zu enthalten hat, ist im Grundbuche durch eine Anmerkung ersichtlich zu machen.
+(2) Zugleich hat das Gericht durch eine Kundmachung alle jene Personen, welchen Eigenthums- oder sonstige dingliche Rechte an Bäumen als selbständigen Vermögensobjecten auf der betreffenden Liegenschaft zustehen oder die hierauf an Stelle zugrunde gegangener oder beseitigter Bäume neue Baumpflanzungen vorzunehmen berechtigt sind, von der Einbringung des Löschungsgesuches zu verständigen und aufzufordern, ihre Rechte binnen einer Frist, welche nicht weniger als drei Monate betragen darf, bei dem Gerichte anzumelden, widrigens bei Abgang von Anmeldungen die angesuchte Löschung verfügt werden würde.
+(3) Die Kundmachung ist auf der Gerichtstafel, dann in der Gemeinde, in deren Gemarkung sich die betreffende Liegenschaft befindet, sowie in den benachbarten Gemeinden auf den Amtstafeln anzuschlagen und in allen diesen Gemeinden überdies auf die ortsübliche Art zu verlautbaren. Von dem gehörigen Vollzuge dieser Anordnung und insbesondere davon, dass die Kundmachung während der ganzen Frist auf den Amtstafeln angeschlagen blieb, hat sich das Gericht Überzeugung zu verschaffen.
+
 ## Art. 5 § 2
 <!-- {"label":"Art. 5 § 2","id":"NOR12021498","since":"1897-03-24"} -->
 
 **§. 2.**
 Wurde binnen der festgesetzten Frist keine Anmeldung überreicht, so ist von dem Gerichte die Löschung der gedachten grundbücherlichen Eintragung, sowie der Anmerkung des Löschungsgesuches zu verfügen.
+
+## Art. 5 § 3
+<!-- {"label":"Art. 5 § 3","id":"NOR12021499","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 3**
+(1) Wurden hingegen Anmeldungen überreicht, so hat das Gericht von denselben den Grundeigenthümer mit dem Bedeuten zu verständigen, dass die eingebrachten Anmeldungen der angesuchten Löschung entgegenstehen, und dass es dem Grundeigenthümer anheimgestellt sei, die geeigneten Schritte wegen Aberkennung oder Aufhebung der angemeldeten Rechte zu unternehmen und sich hierüber binnen drei Monaten nach Zustellung dieser Verständigung bei dem Grundbuchsgerichte auszuweisen.
+(2) Wird dieser Ausweis geliefert und sind die vom Grundeigenthümer unternommenen Schritte von Erfolg begleitet, so ist über dessen neuerliches Gesuch, welches dem Eingabestempel nach Tarifpost 43a, 1, des Gebührengesetzes unterliegt, die Löschung der im Artikel IV, Abs. 1, erwähnten grundbücherlichen Bemerkung, sowie der Anmerkung des Löschungsgesuches (§. 1, Abs. 1) zu bewirken.
+(3) Unterläßt hingegen der Grundeigenthümer den Ausweis zu erbringen oder den etwa betretenden Rechtsweg gehörig fortzusetzen oder sind seine Schritte nicht von Erfolg begleitet, so ist auf Ansuchen einer oder mehrerer Parteien, welche zufolge der Bestimmungen des §. 1 Anmeldungen überreicht haben, oder selbst von amtswegen die Löschung der Anmerkung des Löschungsgesuches zu verfügen, und muss über ein etwa in der Folge eingebrachtes Löschungsgesuch das in diesem Gesetze vorgesehene Verfahren neuerlich durchgeführt werde.
 
 ## Art. 5 § 4
 <!-- {"label":"Art. 5 § 4","id":"NOR12021500","since":"1897-03-24"} -->
@@ -82,17 +112,66 @@ Auf Grund einer vor dem Legalisator beglaubigten Urkunde kann eine grundbürgerl
 §. 3.
 Zum Amte eines Legalisators ist nur derjenige geeignet, welcher nach dem Gesetze nicht von der Wählbarkeit zum Mitgliede eines Gemeindeausschusses ausgeschlossen ist, welcher ferner in dem Gebiete, auf welches sich seine Amtswirksamkeit erstrecken soll, seinen ordentlichen Wohnsitz hat und von welchem nach seinen Eigenschaften und Verhältnissen eine verlässliche und dem Zwecke entsprechende Erfüllung seiner Aufgabe zu erwarten ist.
 
+## Art. 10 § 4
+<!-- {"label":"Art. 10 § 4","id":"NOR12021509","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 4.**
+(1) Die Bestellung der Legalisatoren steht dem Präsidenten des Oberlandesgerichtes zu.
+(2) Gegen die Entschließung des Oberlandesgerichtspräsidenten, womit die Bestellung eines Legalisators verweigert wird, steht dem Gemeindeausschusse die Beschwerde an den Justizminister offen. Die Beschwerde ist binnen 14 Tagen nach erfolgter Zustellung der bezüglichen Entschließung bei dem Bezirksgerichte zu überreichen.
+
 ## Art. 10 § 5
 <!-- {"label":"Art. 10 § 5","id":"NOR12021510","since":"1897-03-24"} -->
 
 **§. 5.**
 Dem Legisator liegt ob, sich eines Amtssiegels zu bedienen, welches den österreichischen Adler, den Vor- und Zunamen des Legalisators, seine Amtseigenschaft und den Namen seines Wohnsitzes zu enthalten hat.
 
+## Art. 10 § 6
+<!-- {"label":"Art. 10 § 6","id":"NOR12021511","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 6.**
+(1) Vor dem Antritt des Amtes hat der Legalisator einen Eid nach folgender Eidesformel abzulegen:
+„Ich schwöre, dem Kaiser treu und gehorsam zu sein, die Staatsgrundgesetze unverbrücklich beobachten und mein Amt als Legalisator in Grundbuchssachen nach Vorschrift der Gesetze genau und gewissenhaft versehen zu wollen, so wahr mir Gott helfe!“
+(2) Die Abnahme des Eides erfolgt durch den Präsidenten des Gerichtshofes erster Instanz. Dieser kann mit der Vornahme der Beeidigung den betreffenden Bezirksrichter betrauen.
+
 ## Art. 10 § 7
 <!-- {"label":"Art. 10 § 7","id":"NOR12021512","since":"1897-03-24"} -->
 
 **§. 7.**
 Der Präsident des Gerichtshofes erster Instanz bestimmt den Tag des Beginnes der Wirksamkeit des Legalisators.
+
+## Art. 10 § 8
+<!-- {"label":"Art. 10 § 8","id":"NOR12021513","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 8.**
+(1) Der Legalisator darf die Echtheit einer Unterschrift nur innerhalb seines Amtsgebietes und nur dann beglaubigen, wenn ihm die Partei, um deren Unterschrift es sich handelt, persönlich bekannt ist, oder deren Identität durch zwei verlässliche Zeugen bestätigt wird, und wenn die Partei die Urkunde in seiner Gegenwart eigenhändig unterfertigt oder die auf der Urkunde befindliche Unterfertigung vor ihm als die ihrige anerkannt.
+(2) Ob die Feststellung der Echtheit der Unterschrift in dieser oder jener Art erfolgte, hat der Legalisator in der Echtheitsclausel auf der Urkunde ausdrücklich anzugeben, ferner hat derselbe Ort und Tag der Amtshandlung, nebst seiner ämtlichen Unterschrift und dem Amtssiegel beizufügen. Auch ist die Clausel mit der Geschäftszahl, unter welcher die Amtshandlung in dem von ihm zu führenden Legalisirungsregister erscheint, zu versehen und der Betrag der eingehobenen Legalisirungsgebür (§. 10, Absatz 1 und 2) ersichtlich zu machen.
+
+## Art. 10 § 9
+<!-- {"label":"Art. 10 § 9","id":"NOR12021514","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 9.**
+(1) In Sachen, in welchen der Legalisator selbst betheiligt ist, darf derselbe bei sonstiger Nichtigkeit der Beurkundung keine Beglaubigung von Unterschriften vornehmen.
+(2) Auch ist dem Legalisator die Beglaubigung von Unterschriften untersagt, wenn in der Urkunde eine Verfügung zum Vortheile seiner Ehefrau, seiner Eltern, Kinder oder Geschwister, der Geschwister seiner Ehefrau, der Ehegatten seiner Kinder oder Geschwister aufgenommen erscheint.
+
+## Art. 10 § 10
+<!-- {"label":"Art. 10 § 10","id":"NOR12021515","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 10.
+(1) Dem Legalisator ist für die Beglaubigung einer Unterschrift von der Partei in der Regel eine Gebür zu entrichten. Das Nähere ist vom Justizminister im Verordnungswege derart festzusetzen, daß die Kosten der Beglaubigung einer Unterschrift durch den Legalisator jene einer gerichtlichen Legalisirung nicht übersteigen.
+(2) Sind auf einer Urkunde die Unterschriften zweier oder mehrerer gleichzeitig erscheinender Personen zu beglaubigen, so beträgt die Legalisirungsgebür für die zweite und jede weitere Unterschrift die Hälfte der gemäß Abs. 1 festzusetzenden Gebür.
+(3) Die von dem Legalisator vorgenommenen Beglaubigungen unterliegen der für gleichartige notarielle Legalisirungen zu entrichtenden Stempelgebür.
+(4) In Angelegenheiten, bei denen es sich um Werte von nicht mehr als 3 000 S handelt und die im Sinne des § 34 GBG 1955 als geringfügige Grundbuchssachen erscheinen, entfällt die Entrichtung jeder Legalisirungs- und Stempelgebür.
+
+## Art. 10 § 11
+<!-- {"label":"Art. 10 § 11","id":"NOR12021516","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 11.
+(1) Der Legalisator besorgt bei Ausübung seines Amtes Geschäfte der Justizverwaltung und untersteht der Aufsicht des Bezirksgerichtes, in dessen Sprengel er seinen ordentlichen Wohnsitz hat (§. 3), und der Disciplinargewalt des Präsidenten des Gerichtshofes erster Instanz.
+(2) Dieser ist ermächtigt, den Legalisator wegen Ordnungwidrigkeiten in Geldstrafen bis zu 3 000 S zu Gunsten des Armenfondes des Wohnsitzes des Legalisators zu verfällen, nöthigenfalls dessen Suspension vom Dienste zu verfügen, und wenn sich ergeben sollte, dass der Legalisator die Eignung zu dem Amte nicht besitzt, sowie im Falle erwiesener Vertrauensunwürdigkeit dessen Entlassung auszusprechen.
+(3) Gegen Verfügungen des Präsidenten des Gerichtshofes erster Instanz kann der Legalisator die Beschwerde an den Oberlandesgerichtspräsidenten ergreifen.
+(4) Die Beschwerde ist binnen 14 Tagen nach Zustellung der betreffenden Verfügung bei dem Bezirksgerichte zu überreichen.
+(5) Beschwerden gegen die Suspension vom Dienste haben keine aufschiebende Wirkung.
+(6) Auf die Fortführung einer gegen den Legalisator eingeleiteten Disciplinaruntersuchung hat ein freiwilliger Amtsverzicht desselben keinen Einfluss.
 
 ## Art. 10 § 12
 <!-- {"label":"Art. 10 § 12","id":"NOR12021517","since":"1897-03-24"} -->
@@ -144,6 +223,29 @@ Die Bestimmungen des Gesetzes vom 30. März 1879, R. G. Bl. Nr. 50, betreffend d
 
 **Artikel XVII.**
 Zur Herbeiführung der Beseitigung gesetzwidriger Eintragungen wird verfügt:
+
+## Art. 17 § 1
+<!-- {"label":"Art. 17 § 1","id":"NOR12021526","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 1.**
+(1) Das Oberlandesgericht hat, wenn es in Kenntnis kommt, daß eine Eintragung im Grundbuche vorgekommen ist, welche nach dem bestehenden Gesetze dem Gegenstande und Inhalte nach eine grundbücherliche Eintragung überhaupt nicht bilden kann, von amtwegen auf die Löschung der Eintragung zu erkennen. Zu diesen gesetzwidrigen Eintragungen gehört insbesondere die dem Gesetze widerstreitende Theilung von Gebäuden nach materiellen Antheilen.
+(2) Wenn auf Grund der gesetzwidrigen Eintragung grundbücherliche Rechte für dritte Personen eingetragen wurden, so ist auch auf deren Löschung zu erkennen.
+
+## Art. 17 § 2
+<!-- {"label":"Art. 17 § 2","id":"NOR12021527","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 2.**
+(1) Vor Fällung des Erkenntnisses ist durch das Grundbuchsgericht der Sachverhalt genau zu erheben und sind die interessirten Parteien, allenfalls auch die betheiligten Verwaltungsbehörden zu hören. Hiebei ist nach den Grundsätzen des Verfahrens in Rechtsangelegenheiten außer Streitsachen vorzugehen und ist auf eine gütliche Beilegung widerstreitender Privatinteressen hinzuwirken.
+(2) Das Erkenntnis ist im verstärkten Senate des Oberlandesgerichtes zu beschließen.
+(3) Gegen das Erkenntnis auf Löschung steht den Interessenten (und dem Oberstaatsanwalte) der Recurs an den Obersten Gerichtshof zu.
+(4) Das Erkenntnis ist nach Eintritt der Rechtskraft desselben in Vollzug zu setzen.
+
+## Art. 17 § 3
+<!-- {"label":"Art. 17 § 3","id":"NOR12021528","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 3.**
+(1) Die Einleitung des Verfahrens ist im Grundbuche anzumerken. Die Anmerkung hat die Wirkung, dass durch nach derselben erfolgte grundbücherliche Eintragungen ein Anspruch auf vorläufige Einvernehmung oder ein Recursrecht nicht begründet wird.
+(2) Die Anmerkung ist nach rechtkräftiger Durchführung des eingeleiteten Verfahrens zu löschen.
 
 ## Art. 17 § 4
 <!-- {"label":"Art. 17 § 4","id":"NOR12021529","since":"1897-03-24"} -->
