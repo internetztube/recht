@@ -68,6 +68,22 @@ Nebenbeschäftigung
 Haushaltszulage
 § 16. Die Vertragsbediensteten beziehen Haushaltszulagen, soweit ihnen nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses gleichartige Zulagen gebühren. Der Anspruch auf die Zulagen sowie Ausmaß, Anfall und Einstellung der Zulagen richten sich, sofern sich aus § 17 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden Vorschriften.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR12095092","since":"1965-06-01","amended_by":"BGBl. Nr. 126/1965"} -->
+
+Anfall und Einstellung des Entgeltes
+§ 17. (1) Der Anspruch auf das Monatsentgelt beginnt mit dem Tag des Dienstantrittes.
+(2) Bei Änderungen des Monatsentgeltes ist, wenn nicht etwas anderes festgelegt wird oder sich aus den Bestimmungen dieses Bundesgesetzes ergibt, der Tag des Wirksamwerdens der bezüglichen Maßnahme bestimmend.
+(3) Der Anspruch auf das Monatsentgelt endet mit der Beendigung des Dienstverhältnisses. Wenn jedoch den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Vertragsbediensteten trifft, so behält dieser seine vertragsmäßigen Ansprüche auf das Monatsentgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der bestimmten Vertragszeit oder durch ordnungsmäßige Kündigung durch den Dienstgeber hätte verstreichen müssen, unter Einrechnung dessen, was er infolge Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat. Für die ersten drei Monate dieses Zeitraumes hat die Einrechnung zu unterbleiben.
+(4) Gebührt das Monatsentgelt nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe des Monatsentgeltes, so entfällt auf jeden Kalendertag ein Dreißigstel des entsprechenden Monatsentgeltes.
+(5) Die Bestimmungen der Abs. 1 bis 4 sind auf die Haushaltszulage sinngemäß anzuwenden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12095093","since":"1965-06-01","amended_by":"BGBl. Nr. 126/1965"} -->
+
+Entlohnung der nicht vollbeschäftigten Vertragsbediensteten
+§ 21. Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgeltes und der Haushaltszulage.
+
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR12094512","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
 
