@@ -70,7 +70,7 @@ Den obersten Organen im Sinne des § 1 gebührt neben ihren Bezügen ein monatli
 Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die landesbeamten jeweils geltenden Fassung sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40012440","since":"1983-02-01","amended_by":"LGBl. Nr. 4/1983"} -->
+<!-- {"label":"§ 9","id":"LBG40012458","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
 
 **§ 9**
 (1) Die Mitglieder des Landtages, der Landeshauptmannstellvertreter und die Landesräte haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
@@ -80,19 +80,17 @@ Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgese
 - b) für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v.H.
 - c) für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6 v.H.
 - d) für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5 v.H.
-- e) für Zeiten vom 1. Jänner 1981 an 7 v.H.
+- e) für Zeiten vom 1. Jänner 1981 bis 31. Jänner 1983 7 v.H.
+- f) für Zeiten vom 1. Feber 1983 an 13 v.H.
 der während dieser Zeiten als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40012457","since":"1984-03-23","amended_by":"LGBl. Nr. 19/1984 DFB"} -->
+<!-- {"label":"§ 10","id":"LBG40012459","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
 
 **§ 10**
-(1) Der Landeshauptmann-Stellvertreter und die Landesräte erhalten, wenn sie ununterbrochen mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie ununterbrochen mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber ununterbrochen mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit den ihnen im Monat des Ausscheidens gebührenden Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Sie erhalten diesen Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen für die Dauer von sechs statt drei Monaten bzw. von einem Jahr statt sechs Monaten, wenn nicht mindestens ein Jahr nach Beendigung der Amtstätigkeit ein Ruhebezug (§ 32 oder § 21) oder nicht mindestens einen Monat nach Beendigung der Amtstätigkeit ein Bezug nach § 3 oder ein Bezug als Mitglied des Nationalreates oder des Bundesrates anfällt; ein Anspruch auf Fortzahlung des Bezuges besteht nicht, wenn der Landeshauptmann-Stellvertreter oder die Landesräte mindestans einen Monat nach Beendigung ihrer Amtstätigkeit einen Anspruch auf Bezüge als ein Sonstiges im § 1 des Bundesgesetzes BGBl. Nr. 273/1972 angeführtes Organ erwerben. Ein Ausscheiden aus dem Amt unter Betrauung mit der Fortführung der Verwaltung (Art. 58 L-VG) gilt nicht als Unterbrechung der Amtstätigkeit. § 7 Abs. 1 und 3 ist sinngemäß anzuwenden.
-(2) Die Mitglieder des Landtages erhalten, wenn sie diese Funktion ununterbrochen mindestens drei Jahre ausgeübt haben, nach Beendigung der Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt, wenn sie während einer Gesetzgebungsperiode die Funktion ausübten, das Dreifache, wenn sie während zweier aufeinanderfolgender Gesetzgebungsperioden die Funktion ausübten, das Sechsfache, wenn sie aber während dreier aufeinanderfolgender Gesetzgebungsperioden die Funktion ausübten, das Zwölffache des Ihnen im Monat des Ausscheidens gebührenden Bezuges. Die Entschädigung beträgt statt des Dreifachen bzw. Sechsfachen das Sechsfache bzw. Zwölffache, wenn das Mitglied ausscheidet, ohne daß mindestens ein Jahr nach dem Ausscheiden ein Ruhebezug anfällt (§ 21 Abs. 1). Die Entschädigungen dürfen bei mehrmaliger Beendigung der Funktionsausübung für das einzelne Mitglied des Landtages insgesamt zwölf Monatsbezüge nicht übersteigen.
-(3) Der Bemessung der Entschädigung nach Abs. 2 ist eine Gesetzgebungsperiode nur dann zugrundezulegen, wenn das Mitglied des Landtages während dieser Gesetzgebungsperiode mindestens sechs Monate dem Landtag angehört hat.
-(4) Scheidet ein Mitglied des Landtages durch Tod aus seiner Funktion aus, so sind die nach Abs. 2 zustehenden Bezüge im Ausmaß von 50 v.H. an die Verlassenschaft anzuweisen. In diesem Fall ist eine Mindestfunktionsdauer im Sinne des Abs. 2 erster Satz nicht erforderlich.
-(5) Ein Anspruch auf eine einmalige Entschädigung nach Abs. 2 besteht nicht, wenn das Mitglied des Landtages mindestens einen Monat nach Beendigung seiner Funktionsausübung einen Anspruch auf Bezüge nach § 4 oder als ein im § 1 des Bundesgesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ erwirbt.
-(6) Ein Ruhebezug nach § 21 gebührt frühestens nach so viel Monaten, als die einmalige Entschädigung durch den im Monat des Ausscheidens gebührenden Bezug teilbar ist.
+(1) Der Landeshauptmann-Stellvertreter und die Landesräte erhalten, wenn sie ununterbrochen mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie ununterbrochen mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber ununterbrochen mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit den ihnen im Monat des Ausscheidens gebührenden Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Sie erhalten diesen Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen für die Dauer von sechs statt drei Monaten bzw. von einem Jahr nach Beendigung der Amtstätigkeit ein Ruhebezug (§ 32 oder § 21) oder nicht mindestens einen Monat nach Beendigung der Amtstätigkeit ein Bezug nach § 3 oder ein Bezug als Mitglied des Nationalrates oder des Bundesrates anfällt; der Anspruch auf Fortzahlung besteht nur so lange, als nicht auf Grund eines Antrages ein Anspruch auf Ruhebezug bestehen wurde (§ 32). Ein Anspruch auf Fortzahlung des Bezuges besteht nicht, wenn der Landeshauptmann-Stellvertreter oder die Landesräte mindestens einen Monat nach Beendigung ihrer Amtstätigkeit einen Anspruch auf Bezüge als Bundespräsident, als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft, als Landeshauptmann oder als Präsident oder Vizepräsident des Rechnungshofes erwerben. Ein Ausscheiden aus dem Amt unter Betrauung mit der Fortführung der Verwaltung (Art. 58 L-VG) gilt nicht als Unterbrechung der Amtstätigkeit. § 7 Abs. 1 und 3 ist sinngemäß anzuwenden.
+(2) Die Mitglieder des Landtages erhalten, wenn sie diese Funktion ununterbrochen mindestens drei Jahre ausgeübt haben, nach Beendigung dieser Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt das Dreifache und erhöht sich nach fünfzehn aufeinanderfolgenden Jahren auf das Zwölffache des ihnen im Monat des Ausscheidens gebührenden Bezuges unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Für Zeiträume zwischen drei und fünfzehn Jahren gebührt die dem Zeitausmaß entsprechende Entschädigung; hiebei sind Zeiträume von weniger als einem halben Jahr zu vernachlässigen und Zeiträume von mindestens einem halben Jahr zu vernachlässigen und Zeiträume von mindestens einem halben Jahr als ganzes Jahr zu zählen. Die nach diesen Bestimmungen zustehende Entschädigung verdoppelt sich, höchstens jedoch auf das Zwölffache, wenn das Mitglied ausscheidet, ohne daß mindestens ein Jahr nach dem Ausscheiden ein Ruhebezug anfällt (§ 21 Abs. 1 oder § 32 Abs. 1). Die Entschädigungen dürfen bei mehrmaliger Beendigung der Funktionsausübung für das einzelne Mitglied des Landtages insgesamt zwölf Monatsbezüge unter anteilsmäßiger Berücksichtigung von Sonderzahlungen nicht übersteigen. Ein Anspruch auf eine einmalige Entschädigung besteht nicht, wenn das Mitglied des Landtages mindestens einen Monat nach Beendigung seiner Funktionsausübung einen Anspruch auf Bezüge nach § 4 oder als ein in § 1 des Bundesgesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ erwirbt.
+(3) Scheidet ein Mitglied des Landtages durch Tod aus seiner Funktion aus, so sind die nach Abs. 2 zustehenden Bezüge im Ausmaß von 50 v.H. an die Verlassenschaft anzuweisen. In diesem Fall ist eine Mindestfunktionsdauer im Sinne des Abs. 2 erster Satz nicht erforderlich.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40012390","since":"1972-07-01"} -->
@@ -102,11 +100,11 @@ der während dieser Zeiten als Mitglied des Nationalrates oder Bundesrates oder 
 Für die in diesem Gesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 2 - auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40012442","since":"1983-01-01","amended_by":"LGBl. Nr. 4/1983"} -->
+<!-- {"label":"§ 12","id":"LBG40012460","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
 
 **§ 12**
-(1) Gebühren nach diesem Gesetz für denselben kalendermäßigen Zeitraum mehrere Bezüge oder ein Bezug und eine Ruhebzug (Versorgungsbezug), so wird nur einer, und zwar der jeweils höhere Bezug (Ruhe-, Versorgungsbezug), ausgezahlt.
-(2) Bestünden nach diesem Gesetz nebeneinander Ansprüche auf Fortzahlung des Bezuges nach § 10 Abs. 1 und auf eine einmalige Entschädigung nach § 10 Abs. 2, so gebührt lediglich der sich aus dem höheren Anspruch ergebende Betrag.
+(1) Gebühren nach diesem Gesetz für denselben kalendermäßigen Zeitraum mehrere Bezüge oder ein Bezug und ein Ruhebzug (Versorgungsbezug), so wird nur einer, und zwar der jeweils höhere Bezug (Ruhe-, Versorgungsbezug), ausgezahlt.
+(2) Entstehen innerhalb eines Jahres Ansprüche auf Fortzahlung des Bezuges nach § 10 Abs. 1 und auf eine einmalige Entschädigung nach § 10 Abs. 2, so gebührt lediglich der sich aus dem höheren Anspruch ergebende Betrag. Bereits ausbezahlte Beträge sind aufzurechnen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40012392","since":"1972-07-01"} -->
@@ -115,10 +113,11 @@ Für die in diesem Gesetz geregelten Bezüge gilt - unbeschadet der Bestimmung d
 Dem Landeshauptmannstellvertreter und den Landesräten gebührt ein Dienstwagen. Wird ihnen ein Dienstwagen nicht zur Verfügung gestellt, so ist ihnen eine Entschädigung zu gewähren. Diese Entschädigung richtet sich nach den mit der Beistellung verbundenen Betriebskosten. Die Entschädigung gebührt zwölfmal jährlich.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40012443","since":"1983-01-01","amended_by":"LGBl. Nr. 4/1983"} -->
+<!-- {"label":"§ 14","id":"LBG40012461","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
 
 **§ 14**
-Den Mitgliedern des Landtages gebührt als Ersatz der Reiseauslagen, die ihnen bei Ausübung ihres Mandates erwachsen, eine für die Bemessung des Ruhebezuges nicht anrechenbare Reisezulage. Diese beträgt bei einem Wohnsitz in den Freistädten Eisenstadt und Rust und in den politischen Bezirken Eisenstadt-Umgebung und Mattersburg 15 v.H., in den politischen Bezirken Neusiedl am See und Oberpullendorf 17,5 v.H., und in den politischen Bezirken Oberwart, Güssing und Jennersdorf 20 v.H. des Gehaltes eines Landesbeamten der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen. Die Reisezulage gebührt zwölfmal jährlich.
+(1) Den Mitgliedern des Landtages gebührt als Ersatz der Reiseauslagen, die ihnen bei Ausübung ihres Mandates innerhalb des Landes Burgenland erwachsen, eine für die Bemessung des Ruhebezuges nicht anrechenbare Reisezulage. Diese beträgt bei einem Wohnsitz in den Freistädten Eisenstadt und Rust und in den politischen Bezirken Eisenstadt-Umgebung und Mattersburg 15 v.H., in den politischen Bezirken Neusiedl am See und Oberpullendorf 17,5 v.H., und in den politischen Bezirken Oberwart, Güssing und Jennersdorf 20 v.H. des Gehaltes eines Landesbeamten der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen. Die Reisezulage gebührt zwölfmal jährlich.
+(2) Für Dienstreisen außerhalb des Landes Burgenland gebühren den Mitgliedern des Landtages als Reisekostenentschädigung die gleichen Vergütungen, wie sie einem Landesbeamten der Dienstklasse IX zustehen. Diese Dienstreisen bedürfen der Anordnung des Präsidenten des Landtages; diese ist im Einvernehmen mit dem Zeiten und dritten Präsidenten zu treffen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40012444","since":"1983-01-01","amended_by":"LGBl. Nr. 4/1983"} -->
@@ -174,11 +173,13 @@ Eine mehrfache Berücksichtigung ein und denselben Zeitraumes ist unzulässig.
 (2) Der Ruhebezug darf 80 v.H. des Bezuges nicht übersteigen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40012419","since":"1972-07-01"} -->
+<!-- {"label":"§ 21","id":"LBG40012462","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
 
 **§ 21**
 (1) Der Ruhebezug gebührt dem Mitglied des Landtages von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebühr der Ruhebzug von dem der Einbringung des Antrages folgenden Monatsersten an.
+(3) Ein Ruhebezug gebührt frühestens nach so vielen Monaten, als die einmalige Entschädigung nach § 10 Abs. 2 ohne anteilsmäßige Berücksichtigung von Sonderzahlungen durch den im Monat des Ausscheidens gebührenden Bezug teilbar ist.
+(4) Der Ruhebezug wird für die Zeit, während der das ehemalige Mitglied des Landtages Bundespräsident, Mitglied der Bundesregierung, Staatssekretär, Mitglied der Volksanwaltschaft, Landeshauptmann, Präsident oder Vizepräsident des Rechnungshofes, Mitglied einer Landesregierung, Mitglied des Nationalrates, des Bundesrates oder eines anderen Landtages ist, stillgelegt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40012420","since":"1972-07-01"} -->
@@ -202,6 +203,12 @@ Eine mehrfache Berücksichtigung ein und denselben Zeitraumes ist unzulässig.
 
 **§ 24**
 Hat ein Mitglied des Landtages, das im Jahre 1934 dieser Körperschaft angehört hat, infolge politischer oder rassischer Verfolgung (§ 1 des Opferfürsorgegesetzes) den Tod gefunden, so gebühren seinen Hinterbliebenen Versorgungsbezüge unter voller Anrechnung der Zeit vom Ausscheiden aus der Körperschaft im Jahre 1934 bis zum 26. April 1945.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"LBG40012466","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
+
+**§ 24a**
+Auf die nach diesem Artikel zustehenden Ansprüche sind § 31 und § 36 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 31 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Landesrates zugrunde zu legen ist.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40012427","since":"1977-04-01","amended_by":"LGBl. Nr. 21/1979"} -->
@@ -265,12 +272,12 @@ Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
 so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis i genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40012402","since":"1972-07-01"} -->
+<!-- {"label":"§ 32","id":"LBG40012464","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
 
 **§ 32**
-(1) Der Ruhebezug gebührt dem Mitglied der Landesregierung von dem dem Ausscheiden aus der Funktion oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
-(2) Für die Monate, für die die Weiterzahlung des Bezuges nach § 10 Abs. 1 vorgesehen ist, gebühren keine Ruhebezüge, es sei denn, daß das Mitglied der Landesregierung die Erklärung abgibt, den Ruhebezug an Stelle des Bezuges beziehen zu wollen.
-(3) Wird der Antrag später als drei Monate nach dem sich aus den Absätzen 1 und 2 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+(1) Der Ruhebezug gebührt dem Mitglied der Landesregierung von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+(2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+(3) Der Ruhebezug wird für die Zeit, während der das ehemalige Mitglied der Landesregierung Bundespräsident, Mitglied der Bundesregierung, Staatssekretär, Mitglied der Volksanwaltschaft, Landeshauptmann, Präsident oder Vizepräsident des Rechnungshofes oder Mitglied einer anderen Landesregierung ist, stillgelegt.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40012447","since":"1983-01-01","amended_by":"LGBl. Nr. 4/1983"} -->
