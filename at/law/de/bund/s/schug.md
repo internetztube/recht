@@ -1,0 +1,394 @@
+---
+title: "Schulunterrichtsgesetz"
+short: "SchUG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 472/1986"
+source_id: "10009600"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Schulunterrichtsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12121759","since":"1986-09-06"} -->
+
+1. ABSCHNITT
+ALLGEMEINE BESTIMMUNGEN
+Geltungsbereich
+§ 1. (1) Dieses Bundesgesetz gilt für die öffentlichen und die mit dem Öffentlichkeitsrecht ausgestatteten Schulen der im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten Schularten; ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind jedoch die Schulen für Berufstätige und die Akademien, nicht aber die Übungsschulen.
+(2) Dieses Bundesgesetz gilt ferner für die öffentlichen und die mit dem Öffentlichkeitsrecht ausgestatteten höheren land- und forstwirtschaftlichen Lehranstalten im Sinne des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, die land- und forstwirtschaftlichen Fachschulen des Bundes im Sinne des Art. 14a Abs. 2 lit. c des Bundes-Verfassungsgesetzes in der Fassung von 1929 sowie die Forstfachschule im Sinne des Forstgesetzes 1975, BGBl. Nr. 440. Diese Schulen gelten im Sinne dieses Bundesgesetzes als höhere bzw. mittlere berufsbildende Schulen.
+(BGBl. Nr. 231/1977, Art. I Z 1)
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12121760","since":"1986-09-06"} -->
+
+**Erfüllung der Aufgabe der österreichischen Schule**
+§ 2. Zur Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes regelt dieses Bundesgesetz die innere Ordnung des Schulwesens als Grundlage des Zusammenwirkens von Lehrern, Schülern und Erziehungsberechtigten als Schulgemeinschaft.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12121761","since":"1986-09-06"} -->
+
+Aufnahme als außerordentlicher Schüler
+§ 4. (1) Voraussetzung für die Aufnahme als außerordentlicher Schüler ist, daß der Aufnahmsbewerber nach Alter und geistiger Reife zur Teilnahme am Unterricht der betreffenden Schulstufe geeignet ist und wichtige in seiner Person liegende Gründe die Aufnahme rechtfertigen. In Berufsschulen können bei Erfüllung dieser Voraussetzungen auch Personen, die nicht schulpflichtig sind, als außerordentliche Schüler aufgenommen werden.
+(2) Der allgemeinen Schulpflicht unterliegende Kinder sind nur dann als außerordentliche Schüler aufzunehmen, wenn
+- a) ihre Aufnahme als ordentliche Schüler wegen mangelnder Kenntnis der Unterrichtssprache nicht zulässig ist (§ 3 Abs. 1 lit. b) oder
+- b) der Schüler zur Ablegung einer Einstufungsprüfung zugelassen wird (§ 3 Abs. 6).
+(3) Die Aufnahme als außerordentlicher Schüler im Sinne des Abs. 2 ist höchstens für die Dauer von zwölf Monaten zulässig, wobei im Falle einer Aufnahme während des zweiten Semesters diese Frist erst mit dem folgenden 1. September zu laufen beginnt. Im Falle des Abs. 2 lit. a kann die Schulbehörde erster Instanz die Aufnahme als außerordentlicher Schüler für höchstens weitere zwölf Monate bewilligen, wenn die Voraussetzungen für die Aufnahme weiter vorliegen und die ausreichende Erlernung der Unterrichtssprache ohne Verschulden des Schülers nicht möglich war; nach Beendigung des außerordentlichen Schulbesuches ist der Schüler ohne Rücksicht auf § 3 Abs. 1 lit. b als ordentlicher Schüler aufzunehmen. (BGBl. Nr. 211/1986, Art. I Z 2)
+(4) Gemäß Abs. 2 lit. a aufgenommene schulpflichtige außerordentliche Schüler haben alle Pflichtgegenstände der betreffenden Schulstufe zu besuchen. Das gleiche gilt für schulpflichtige außerordentliche Schüler, die nach Abs. 2 lit. b aufgenommen worden sind; auf ihr Ansuchen können sie jedoch vom Besuch einzelner Pflichtgegenstände befreit werden, wenn sie dem Unterricht in diesen Pflichtgegenständen mangels entsprechender Vorkenntnisse nicht zu folgen vermögen. Alle anderen außerordentlichen Schüler können zum Besuch aller oder einzelner Unterrichtsgegenstände einer oder mehrerer Schulstufen aufgenommen werden.
+(5) Die Aufnahme eines nicht schulpflichtigen Aufnahmsbewerbers als außerordentlicher Schüler ist nur dann zulässig, wenn alle als ordentliche Schüler in Betracht kommenden Aufnahmsbewerber aufgenommen worden sind. Zum Besuch einzelner Unterrichtsgegenstände dürfen außerordentliche Schüler nur dann aufgenommen werden, wenn dadurch keine Klassenteilung erforderlich ist. Dieser Absatz gilt nicht für die Privatschulen.
+(6) Aufnahmsbewerber, die eine Schulstufe als ordentliche Schüler ohne Erfolg besucht haben, dürfen in eine höhere Schulstufe der gleichen Schulart nicht als außerordentliche Schüler aufgenommen werden.
+(7) Dieses Bundesgesetz ist auf schulpflichtige außerordentliche Schüler sinngemäß, auf die übrigen außerordentlichen Schüler nur insoweit anzuwenden, als dies darin ausdrücklich bestimmt ist. (BGBl. Nr. 367/1982, Art. I Z 2)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12121762","since":"1986-09-06"} -->
+
+Aufnahmsverfahren
+§ 5. (1) Für die Aufnahme in die 1. Stufe der einzelnen Schularten - ausgenommen der Berufsschulen - hat die Schulbehörde erster Instanz, bei allgemeinbildenden Pflichtschulen die Schulbehörde zweiter Instanz, durch Verordnung eine Frist zur Anmeldung festzulegen und jährlich in geeigneter Weise bekanntzumachen. Die Schulbehörde zweiter Instanz kann von einer Anmeldung in die 1. Stufe der Hauptschule oder in den Polytechnischen Lehrgang durch Verordung absehen, wenn gewährleistet ist, daß die Schüler, die gemäß dem Schulpflichtgesetz 1985, BGBl. Nr. 76, eine öffentliche Hauptschule oder einen öffentlichen Polytechnischen Lehrgang zu besuchen haben oder zu deren Besuch berechtigt sind, zu Beginn des Schuljahres in diese Schulen aufgenommen werden. Die näheren Bestimmungen über die Anmeldung und die zur Prüfung der Erfüllung der Voraussetzungen für die Aufnahme erforderlichen Unterlagen sind durch Verordnung der genannten Schulbehörde zu erlassen. (BGBl. Nr. 231/1977, Art. I Z 3)
+(2) Über die Aufnahme der angemeldeten Aufnahmsbewerber einschließlich jener, die die Voraussetzungen für die Aufnahme als außerordentlicher Schüler erfüllen (§ 4 Abs. 1), hat der Schulleiter zu entscheiden. Die Aufnahme ist durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Die Ablehnung der Aufnahme ist dem Aufnahmsbewerber schriftlich unter Angabe der Gründe mitzuteilen.
+(3) Wenn aus Platzgründen nicht alle Aufnahmsbewerber, die die Voraussetzungen für die Aufnahme als ordentliche Schüler erfüllen (§ 3), in eine Schule, für die kein Schulsprengel besteht, aufgenommen werden können, hat der Schulleiter jene Aufnahmsbewerber abzuweisen, deren Schulweg zu einer anderen Schule gleicher Schulart kürzer oder weniger gefährlich und deren Aufnahme in diese Schule möglich ist, wobei für Schulen, die in Schulformen oder Fachrichtungen gegliedert sind, an die Stelle der Schulart die Schulform bzw. die Fachrichtung tritt. Diese Gründe für eine Abweisung sind jedoch nicht anzuwenden, wenn mindestens ein Bruder oder eine Schwester des Aufnahmsbewerbers bereits Schüler der betreffenden Schule ist. Die Schulbehörde erster Instanz kann bei Bedarf den örtlichen Einzugsbereich von Schulen gleicher Schulart jeweils für die Dauer eines Schuljahres durch Verordnung abgrenzen.
+(4) Wenn unter Bedachtnahme auf Abs. 3 nicht alle Aufnahmsbewerber in eine Schule, für die kein Schulsprengel besteht, aufgenommen werden können, sind alle Aufnahmsbewerber nach ihrer Eignung (Lernerfolg in den bisher zurückgelegten Schulstufen) und dem Ergebnis einer allfälligen Aufnahms- oder Eignungsprüfung zu reihen. Die nach dem Ergebnis der Reihung Geeigneteren sind aufzunehmen.
+(5) Der Schulleiter hat Aufnahmsbewerber, die bei der Anwendung des Abs. 4 nicht aufgenommen werden können, unverzüglich der Schulbehörde erster Instanz zu melden. Die Schulbehörde erster Instanz hat durch Zuweisung dieser Aufnahmsbewerber an andere Schulen gleicher Schulart bzw. Schulform bzw. Fachrichtung und durch Beratung der Erziehungsberechtigten für die Aufnahme möglichst aller Aufnahmsbewerber in Schulen, die für sie in Betracht kommen, zu sorgen. Wenn sich keine Schulen gleicher Schulart bzw. Schulform bzw. Fachrichtung im Zuständigkeitsbereich der betreffenden Schulbehörde befinden, hat sie diese Aufnahmsbewerber unverzüglich der Schulbehörde zweiter Instanz zu melden.
+(6) Die vorstehenden Absätze gelten nicht für Privatschulen. Die Aufnahme in eine Privatschule erfolgt durch einen Vertrag des bürgerlichen Rechts zwischen dem Schüler und dem Privatschulerhalter. Wenn jedoch ein Aufnahmsbewerber trotz Nichterfüllung der schulrechtlichen Aufnahmsvoraussetzungen aufgenommen wird, ist der Aufnahmevertrag rechtsunwirksam.
+(7) Für die Aufnahme in die Vorschulstufe und die 1. Stufe der Volksschule sowie die Aufnahme in eine Sonderschule gilt das Schulpflichtgesetz 1985 und das Pflichtschulerhaltungsgesetz des betreffenden Bundeslandes. (BGBl. Nr. 367/1982, Art. I Z 3)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12121763","since":"1986-09-06"} -->
+
+3. ABSCHNITT
+AUFNAHMS- UND EIGNUNGSPRÜFUNGEN
+Prüfungstermine; Berechtigung zur Ablegung der Aufnahms- und
+Eignungsprüfungen
+§ 6. (1) Die Schulbehörde erster Instanz hat für jene Schularten, für die die erfolgreiche Ablegung einer Aufnahms- oder Eignungsprüfung Aufnahmsvoraussetzung ist, je einen Sommer- und einen Herbsttermin für diese Prüfungen festzusetzen.
+(2) Voraussetzung für die Zulassung zu den Aufnahms- und Eignungsprüfungen ist die Erfüllung aller anderen Aufnahmsvoraussetzungen für die betreffende Schulart; hievon ausgenommen ist der Abschluß jener Schulstufe, deren erfolgreicher Abschluß Voraussetzung für die Aufnahme in die angestrebte Schulart ist. (BGBl. Nr. 231/1977, Art. I Z 4)
+(3) Zur Ablegung der Aufnahms- oder Eignungsprüfung im Sommertermin sind alle Aufnahmsbewerber berechtigt, die dem Abs. 2 entsprechen. Die Ablegung der Prüfung im Herbsttermin oder zu einem anderen Zeitpunkt ist vom Schulleiter auf Ansuchen des Aufnahmsbewerbers zu bewilligen, wenn er die Prüfung aus wichtigen Gründen nicht im Sommertermin ablegen kann oder konnte.
+(4) Eine für eine bestimmte Schulart abgelegte Aufnahms- oder Eignungsprüfung darf für dasselbe Schuljahr nicht wiederholt werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12121764","since":"1986-09-06"} -->
+
+**Prüfungsergebnis**
+§ 8. (1) Die Leistungen des Prüfungskandidaten in jedem Prüfungsgebiet sind vom Prüfer unter sinngemäßer Anwendung des § 18 Abs. 2 bis 4 zu beurteilen. Bei standardisierten Untersuchungsverfahren tritt an die Stelle der Beurteilung durch den Prüfer das Bewertungsergebnis der Eignungsuntersuchung.
+(2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
+(3) Dem Prüfungskandidaten ist die Gesamtbeurteilung seiner Leistungen bei der Aufnahms- oder Eignungsprüfung (Abs. 2) bekanntzugeben. Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer bzw. das Bewertungsergebnis des standardisierten Untersuchungsverfahrens und die Gesamtbeurteilung (Abs. 1 und 2) ein Zeugnis auszustellen.
+(4) Die erfolgreiche Ablegung einer Aufnahms- oder Eignungsprüfung berechtigt bei Erfüllung der sonstigen Aufnahmsvoraussetzungen zur Aufnahme in alle Schulen derselben Schulart in jenem Schuljahr, für das sie abgelegt wurde, sowie in den beiden diesem folgenden Schuljahren; in gleicher Weise berechtigt die erfolgreiche Ablegung der Aufnahmsprüfung in eine berufsbildende höhere Schule auch zur Aufnahme in eine berufsbildende mittlere Schule. Die Berechtigungen im Sinne des ersten Satzes gelten in berufsbildenden Schulen nur insoweit, als es sich nicht um eine Fachrichtung handelt, für die neben der Aufnahmsprüfung für die betreffende Schulart eine zusätzliche Überprüfung der Eignung für die betreffende Fachrichtung stattfindet.
+(5) Unbeschadet des Abs. 4 ist der Aufnahmsbewerber zur nochmaligen Ablegung der Aufnahms- oder Eignungsprüfung in den beiden Schuljahren berechtigt, die jenem, für das die Prüfung abgelegt wurde, folgen; macht der Aufnahmsbewerber von diesem Recht Gebrauch, so ist dem Aufnahmsverfahren jeweils das bessere Prüfungsergebnis zugrunde zu legen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12121765","since":"1986-09-06"} -->
+
+4. ABSCHNITT
+UNTERRICHTSORDNUNG
+Klassenbildung, Klassenzuweisung, Lehrfächerverteilung
+§ 9. (1) Die Schüler sind vom Schulleiter unter Beachtung der Vorschriften über die Schulorganisation in Klassen (Jahrgänge) einzuteilen (Klassenbildung). In den lehrgangsmäßigen Berufsschulen hat der Schulleiter im Zusammenhang mit der Klassenbildung die Einteilung in die einzelnen Lehrgänge vorzunehmen, wobei nach Möglichkeit auf eine gleichmäßige Verteilung der Schüler auf die einzelnen Lehrgänge und auf rücksichtswürdige Umstände in sozialer und betrieblicher Hinsicht Bedacht zu nehmen ist.
+(2) In Schulen mit Klassenlehrersystem hat der Schulleiter für jedes Unterrichtsjahr jede Klasse einem Lehrer als Klassenlehrer zuzuweisen, wobei ein Lehrerwechsel von einer Schulstufe zur nächsten nur dann vorgenommen werden darf, wenn zwingende pädagogische oder sonstige Gründe dies notwendig machen (Klassenzuweisung). Für die Zuweisung einzelner Unterrichtsgegenstände an andere Lehrer als den Klassenlehrer gilt Abs. 3 sinngemäß.
+(3) In Schulen mit Fachlehrersystem hat der Schulleiter für jedes Unterrichtsjahr (an lehrgangsmäßigen Berufsschulen für jeden Lehrgang) nach Beratung der allgemeinen Gesichtspunkte in der Schulkonferenz die lehrplanmäßig vorgesehenen Wochenstunden der Unterrichtsgegenstände in den einzelnen Klassen den einzelnen Lehrern der Schule unter Beachtung pädagogischer und didaktischer Grundsätze, unter Bedachtnahme auf die Vorschriften über die Lehrverpflichtung und über die Lehrbefähigung sowie unter Berücksichtigung hiemit vereinbarer Wünsche der Lehrer zuzuweisen (Lehrfächerverteilung).
+(4) Die Klassenzuweisung und die Lehrfächerverteilung sind der Schulbehörde erster Instanz schriftlich zur Kenntnis zu bringen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12121766","since":"1986-09-06"} -->
+
+Stundenplan
+§ 10. (1) Der Schulleiter hat für jede Klasse innerhalb der ersten drei Wochen des Schuljahres, an Berufsschulen innerhalb der ersten beiden Schultage einer Klasse, einen Plan über die für die Unterrichtsarbeit zweckmäßige Aufteilung der lehrplanmäßig vorgesehenen Unterrichtsgegenstände auf die einzelnen Unterrichtsstunden (Stundenplan) in geeigneter Weise kundzumachen. Der Stundenplan und jede nicht nur vorübergehende Änderung desselben sind der Schulbehörde erster Instanz schriftlich zur Kenntnis zu bringen.
+(2) Wenn ein Lehrer an der Erfüllung des Stundenplanes gehindert ist, hat der Schulleiter dafür zu sorgen, daß die betreffenden Unterrichtsstunden von einem anderen Lehrer gehalten werden (Supplierung); die betreffenden Unterrichtsstunden sind nach Möglichkeit für die im Stundenplan vorgesehenen Unterrichtsgegenstände zu verwenden (Fachsupplierung). Wenn der Entfall von Unterrichtsstunden vom Schulleiter angeordnet werden muß, hat er für die Beaufsichtigung der Schüler bis zum stundenplanmäßig vorgesehenen Unterrichtsende zu sorgen, soweit eine Gefährdung der Schüler durch ein vorzeitiges Unterrichtsende zu befürchten ist.
+(3) Der Schulleiter kann aus didaktischen oder anderen wichtigen Gründen den fallweisen Austausch von Unterrichtsstunden bewilligen (Stundentausch). Die Schüler sind von einem Stundentausch rechtzeitig in Kenntnis zu setzen.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12121767","since":"1986-09-06"} -->
+
+Schulbezogene Veranstaltungen
+§ 13a. (1) Veranstaltungen, die nicht Schulveranstaltungen im Sinne des § 13 sind, können zu schulbezogenen Veranstaltungen erklärt werden, wenn sie auf einem lehrplanmäßigen Unterricht aufbauen und der Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes dienen und eine Gefährdung der Schüler weder in sittlicher noch in körperlicher Hinsicht zu befürchten ist. Die Erklärung einer Veranstaltung zu einer schulbezogenen Veranstaltung obliegt der Schulbehörde. Sofern die Veranstaltung nur einzelne Schulen betrifft und wegen der Veranstaltung eine Teilnahme am Unterricht nicht entfällt, kann die Erklärung jeweils auch durch das Klassen- bzw. Schulforum (§ 63a) bzw. den Schulgemeinschaftsausschuß (§ 64) erfolgen, sofern die hiefür erforderlichen Lehrer sich zur Durchführung bereit erklären, die Finanzierung sichergestellt ist und allenfalls erforderliche Zustimmungen anderer Stellen eingeholt worden sind; das Vorliegen der Voraussetzungen ist vom Schulleiter festzustellen. Schulbezogene Veranstaltungen können zB Wettbewerbe in Aufgabenbereichen einzelner Unterrichtsgegenstände oder Fahrten zu Veranstaltungen, die nicht unter § 13 fallen, sein.
+(2) Die Teilnahme an schulbezogenen Veranstaltungen bedarf der vorhergehenden Anmeldung durch den Schüler. Die Teilnahme ist zu untersagen, sofern der Schüler die für die Teilnahme an der schulbezogenen Veranstaltung erforderlichen Voraussetzungen nicht erbringt oder durch die Teilnahme daran der erfolgreiche Abschluß der Schulstufe in Frage gestellt erscheint. Zuständig für die Annahme der Anmeldung und für die Untersagung ist der Schulleiter oder ein von ihm hiezu beauftragter Lehrer; die Untersagung hat unter Angabe des Grundes zu erfolgen.
+(3) Schüler, die zur Teilnahme an der schulbezogenen Veranstaltung angemeldet sind und deren Teilnahme nicht untersagt worden ist, sind zur Teilnahme verpflichtet, sofern kein Grund für das Fernbleiben im Sinne der Vorschriften über das Fernbleiben von der Schule (§ 45) gegeben ist. Sofern die Anmeldung für eine Reihe von Veranstaltungen erfolgt ist, darf sich der Schüler frühestens nach der ersten Veranstaltung, spätestens jedoch vier Wochen vor einer weiteren abmelden.
+(BGBl. Nr. 211/1986, Art. I Z 7)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12121769","since":"1986-09-06"} -->
+
+**Anwendung auf nicht schulpflichtige außerordentliche Schüler**
+§ 24. (1) Nicht schulpflichtigen außerordentlichen Schülern ist auf ihr Verlangen im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr und die besuchten Unterrichtsgegenstände auszustellen.
+(2) Wenn nicht schulpflichtige außerordentliche Schüler innerhalb der ersten beiden Monate beantragen, daß ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden, sind die §§ 17 bis 21 und § 23 sinngemäß anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen zu enthalten.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12121770","since":"1986-09-06"} -->
+
+6. ABSCHNITT
+AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN
+Aufsteigen
+§ 25. (1) Ein Schüler ist zum Aufsteigen in die nächsthöhere Schulstufe berechtigt, wenn er die Schulstufe erfolgreich abgeschlossen hat. Eine Schulstufe ist erfolgreich abgeschlossen, wenn das Jahreszeugnis in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält. (BGBl. Nr. 231/1977, Art. I Z 13 lit. a)
+(2) Ein Schüler ist ferner zum Aufsteigen in die nächsthöhere Schulstufe berechtigt, wenn das Jahreszeugnis zwar in einem Pflichtgegenstand die Note „Nicht genügend'' enthält, aber
+- a) der Schüler nicht auch schon im Jahreszeugnis des vorhergegangenen Schuljahres in demselben Pflichtgegenstand die Note „Nicht genügend'' erhalten hat,
+- b) der betreffende Pflichtgegenstand - ausgenommen an Berufsschulen - in einer höheren Schulstufe lehrplanmäßig vorgesehen ist und
+- c) die Klassenkonferenz feststellt, daß der Schüler auf Grund seiner Leistungen in den übrigen Pflichtgegenständen die Voraussetzungen zur erfolgreichen Teilnahme am Unterricht der nächsthöheren Schulstufe im Hinblick auf die Aufgabe der betreffenden Schulart aufweist.
+(3) Schüler von Volksschulen und Sonderschulen sind ohne Rücksicht auf die Beurteilung in den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung, Schreiben, Werkerziehung, Hauswirtschaft und Leibesübungen zum Aufsteigen berechtigt. Abs. 2 lit. a ist auch hinsichtlich der übrigen Pflichtgegenstände an den Volksschulen und Sonderschulen nicht anzuwenden. (BGBl. Nr. 367/1982, Art. I Z 23)
+(4) Schüler der 1. Schulstufe sind ohne Rücksicht auf die Beurteilungen im Jahreszeugnis berechtigt, in die 2. Schulstufe aufzusteigen.
+(5) Schüler, die in leistungsdifferenzierten Pflichtgegenständen ein „Nicht genügend'' in einer anderen als der niedrigsten Leistungsgruppe erhalten haben, sind berechtigt, in die nächsthöhere Schulstufe aufzusteigen, in der sie jedoch den betreffenden Pflichtgegenstand in der nächstniedrigeren Leistungsgruppe zu besuchen haben. (BGBl. Nr. 367/1982, Art. I Z 24)
+(6) Schüler von Sonderschulen für schwerstbehinderte Kinder und von Sonderschulen für mehrfach behinderte Kinder sind berechtigt, in die nächsthöhere Lehrplanstufe aufzusteigen, wenn sie nach der Entscheidung der Schulkonferenz gemäß § 20 Abs. 8 hiefür geeignet sind. (BGBl. Nr. 231/1977, Art. I Z 13 lit. c; BGBl. Nr. 367/1982, Art. I Z 24)
+(7) Einem Zeugnis im Sinne der vorstehenden Absätze ist die erfolgreiche Ablegung einer Prüfung über den zureichenden Erfolg der Teilnahme an einem gleichwertigen Unterricht im Sinne des Schulpflichtgesetzes 1985 gleichzuhalten. (BGBl. Nr. 367/1982, Art. I Z 24)
+(8) In berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung, in denen der Lehrplan Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes vorsieht, ist der Schüler zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt bzw. kann die lehrplanmäßig letzte Schulstufe nicht erfolgreich abschließen, wenn er das vor dem abgelaufenen Schuljahr vorgeschriebene Pflichtpraktikum oder Praktikum nicht zurückgelegt hat. Diese Rechtsfolgen treten im Falle des § 11 Abs. 10 nicht ein. (BGBl. Nr. 231/1977, Art. I Z 13 lit. d; BGBl. Nr. 367/1982, Art. I Z 24)
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12121771","since":"1986-09-06"} -->
+
+Wiederholen von Schulstufen
+§ 27. (1) Wenn ein Schüler zum Aufsteigen in die nächsthöhere Schulstufe (§ 25) nicht berechtigt ist, darf er die betreffende Schulstufe wiederholen, soweit im Abs. 3 nicht anderes bestimmt ist. Das gleiche gilt, wenn der Schüler die lehrplanmäßige letzte Schulstufe einer Schulart nicht erfolgreich abgeschlossen hat.
+(2) Auf Ansuchen des Schülers hat die Klassenkonferenz die Wiederholung einer Schulstufe durch einen Schüler, der zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist (§ 25), zu bewilligen, wenn die Aufholung eines Leistungsrückstandes, der aus entwicklungs- oder milieubedingten oder aus gesundheitlichen Gründen eingetreten ist, ermöglicht werden soll und die Einordnung des Schülers in die neue Klassengemeinschaft zu erwarten ist und Abs. 3 nicht entgegensteht. Eine Wiederholung der letzten Stufe einer Schulart im Sinne dieses Absatzes - ausgenommen der 4. Stufe der Volksschule sowie der letzten Stufe einer Sonderschule - ist unzulässig. Eine freiwillige Wiederholung ist während des gesamten Bildungsganges nur ein Mal zulässig; hievon ist der Schüler nachweislich in Kenntnis zu setzen. Er ist berechtigt, trotz einer Bewilligung zur freiwilligen Wiederholung in die nächsthöhere Schulstufe aufzusteigen. Dem Schüler ist über die wiederholte Schulstufe ein Jahreszeugnis (§ 22 Abs. 1) auszustellen. Die Berechtigung des Schülers zum Aufsteigen richtet sich nach diesem Jahreszeugnis, es sei denn, daß das vor der Wiederholung der Schulstufe für ihn günstiger ist. (BGBl. Nr. 211/1986, Art. I Z 14)
+(3) Wenn ein Schüler im Falle der Wiederholung der Schulstufe die nach § 32 zulässige Höchstdauer des Schulbesuches überschreiten würde, darf er die betreffende Schulstufe nicht wiederholen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12121772","since":"1986-09-06"} -->
+
+Aufnahme in die 1. Stufe einer Hauptschule, einer mittleren oder
+einer höheren Schule
+§ 28. (1) Der erfolgreiche Abschluß der 4. Stufe der Volksschule als Voraussetzung für die Aufnahme in die 1. Stufe einer Hauptschule oder einer allgemeinbildenden höheren Schule ist gegeben, wenn das Zeugnis über die 4. Stufe der Volksschule in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält. Darüber hinaus gilt für die Aufnahme in die erste Klasse einer allgemeinbildenden höheren Schule § 40 Abs. 1 des Schulorganisationsgesetzes. Für eine Aufnahme in die 1. Stufe einer Hauptschule aus einer Sonderschule mit eigenem Lehrplan ist Voraussetzung, daß die Schulbehörde im Rahmen des Verfahrens nach § 8a des Schulpflichtgesetzes 1985 feststellt, daß der Schüler auf Grund seiner Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Hauptschule genügen wird. (BGBl. Nr. 211/1986, Art. I Z 15)
+(2) Schüler der 4. Stufe der Volksschule, die sich zum Besuch einer allgemeinbildenden höheren Schule angemeldet und dies dem Klassenlehrer mitgeteilt haben, sind - wenn sie die Aufnahmsvoraussetzungen gemäß § 40 Abs. 1 erster Satz des Schulorganisationsgesetzes nicht erfüllen - hievon nachweislich sechs Wochen vor dem Ende des Unterrichtsjahres schriftlich in Kenntnis zu setzen. Der Schüler ist berechtigt, sich in diesem Fall binnen zwei Wochen beim Schulleiter der allgemeinbildenden höheren Schule zur Ablegung der Aufnahmsprüfung gemäß § 40 Abs. 1 zweiter Satz des Schulorganisationsgesetzes anzumelden.
+(3) Der erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht als Voraussetzung für die Aufnahme in die 1. Stufe einer mittleren oder höheren Schule ist gegeben, wenn das Zeugnis über die
+8. Stufe der Volksschule, die 4. Stufe der Hauptschule oder der allgemeinbildenden höheren Schule in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält; dabei haben in der Hauptschule und der allgemeinbildenden höheren Schule die Pflichtgegenstände Latein und Geometrisches Zeichnen außer Betracht zu bleiben. Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht im Sinne des ersten Satzes gegeben, wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe in der Volksschule, der Hauptschule oder der allgemeinbildenden höheren Schule den Polytechnischen Lehrgang erfolgreich abgeschlossen hat. Bei der Anwendung des ersten Satzes bleibt bei Zeugnissen über den Besuch der 8. Schulstufe vor dem 1. September 1989 auch ein „Nicht genügend'' in den Pflichtgegenständen Lebende Fremdsprache und Kurzschrift außer Betracht. (BGBl. Nr. 271/1985, Art. IV)
+(4) Zeugnisse von Sonderschulen, in denen der Lehrplan der Volksschule, der Hauptschule oder des Polytechnischen Lehrganges angewendet wird, sind im Sinne der vorstehenden Absätze wie Zeugnisse der Volks- bzw. Hauptschule bzw. des Polytechnischen Lehrganges zu werten.
+(5) Einem Zeugnis im Sinne der vorstehenden Absätze ist die erfolgreiche Ablegung einer Prüfung über den zureichenden Erfolg der Teilnahme an einem gleichwertigen Unterricht im Sinne des Schulpflichtgesetzes 1985 gleichzuhalten.
+(BGBl. Nr. 367/1982, Art. I Z 26)
+
+## § 31d
+<!-- {"label":"§ 31d","id":"NOR12121775","since":"1986-09-06"} -->
+
+**Teilnahme am Unterricht in einer anderen Schulstufe an Sonderschulen**
+§ 31d. Sofern ein Schüler einer Allgemeinen Sonderschule auf der betreffenden Schulstufe in den Unterrichtsgegenständen Deutsch und (oder) Mathematik nicht entsprechend gefördert werden kann, ist ihm die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen. Die Erziehungsberechtigten können den Schüler zur Teilnahme am Unterricht in Deutsch und (oder) Mathematik der nächstniedrigeren oder nächsthöheren Schulstufe anmelden, wenn die Schulkonferenz auf Antrag der Erziehungsberechtigten oder von Amts wegen feststellt, daß hiedurch eine bessere Förderungsmöglichkeit gegeben ist. Die Teilnahme am Unterricht in der nächstniedrigeren Schulstufe ist nur zu ermöglichen, wenn im betreffenden Unterrichtsgegenstand eine Beurteilung für die Schulstufe mit „Nicht genügend“ zu erwarten ist.
+(BGBl. Nr. 367/1982, Art. I Z 31)
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12121777","since":"1986-09-06"} -->
+
+Beendigung des Schulbesuches
+§ 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
+(2) Ein Schüler hört schon vor dem im Abs. 1 genannten Zeitpunkt auf, Schüler einer Schule zu sein
+- a) mit dem Zeitpunkt des Einlangens seiner schriftlichen Abmeldung vom Schulbesuch beim Schulleiter, sofern darin nicht ein späterer Endtermin des Schulbesuches genannt wird;
+- b) in der Berufsschule mit der Beendigung des Lehrverhältnisses, sofern die Berufsschule nicht gemäß § 32 Abs. 3 weiterbesucht wird;
+- c) mit dem ungenützten Ablauf der einwöchigen Frist seit der Zustellung einer schriftlichen Aufforderung zur Rechtfertigung gemäß § 45 Abs. 5;
+- d) mit dem Zeitpunkt, in dem feststeht, daß ein Schüler im Falle des Weiterbesuches die gemäß § 32 zulässige Höchstdauer des Schulbesuches überschreitet;
+- e) mit dem Eintritt der Rechtskraft eines Ausschlusses (§ 49), eines Widerrufes der vorzeitigen Aufnahme in die Volksschule (§ 7 Abs. 8 des Schulpflichtgesetzes 1985) oder einer Zurückstellung vom Schulbesuch (§ 14 des Schulpflichtgesetzes 1985).
+(3) Der Zeitpunkt und der Grund der Beendigung des Schulbesuches sind auf dem Jahreszeugnis (§ 22 Abs. 1), wenn jedoch das Ende des Schulbesuches nicht mit dem Abschluß einer Schulstufe zusammenfällt, auf der Schulbesuchsbestätigung (§ 22 Abs. 10) ersichtlich zu machen.
+(4) Wenn ein Schüler den Besuch einer allgemeinbildenden höheren Schule gemäß Abs. 2 lit. d beendet, darf er in eine allgemeinbildende höhere Schule nicht aufgenommen werden, ausgenommen in ein Aufbaugymnasium oder -realgymnasium oder in ein Gymnasium oder Realgymnasium für Berufstätige. Die erwähnte Ausnahme findet jedoch auf Schüler, die die zulässige Höchstdauer des Schulbesuches in einem Aufbaugymnasium oder -realgymnasium oder in einem Gymnasium oder Realgymnasium für Berufstätige überschreiten, keine Anwendung. (BGBl. Nr. 367/1982, Art. I Z 34)
+(5) Wenn ein Schüler den Besuch einer berufsbildenden mittleren oder höheren Schule oder einer mittleren oder höheren Schule der Lehrer- oder Erzieherbildung gemäß Abs. 2 lit. d beendet, darf er in eine Schule gleicher Fachrichtung nicht aufgenommen werden, ausgenommen in Schulen für Berufstätige und in Lehrgänge und Kurse.
+(6) Die Möglichkeit der Ablegung von Externistenprüfungen (§ 42) bleibt von den Abs. 4 und 5 unberührt.
+(7) Wenn ein Schüler, der der allgemeinen Schulpflicht unterliegt, gemäß Abs. 2 aufhört, Schüler einer Schule zu sein, hat der Schulleiter unverzüglich den nach dem Wohnsitz des Schülers zuständigen Bezirksschulrat davon in Kenntnis zu setzen, der für die Erfüllung der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes 1985 zu sorgen hat.
+(8) Für Privatschulen gelten die vorstehenden Bestimmungen mit der Maßgabe, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12121780","since":"1986-09-06"} -->
+
+9. ABSCHNITT
+SCHULORDNUNG
+Pflichten der Schüler
+§ 43. (1) Die Schüler sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die Gemeinschaft der Klasse und der Schule mitzuhelfen, die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen und die Unterrichtsarbeit (§ 17) zu fördern. Sie haben den Unterricht während der vorgeschriebenen Schulzeit regelmäßig und pünktlich zu besuchen, auch am Unterricht in den Freigegenständen und unverbindlichen Übungen, für die sie angemeldet sind, regelmäßig teilzunehmen, sich an den verpflichtend vorgeschriebenen Schulveranstaltungen zu beteiligen und die notwendigen Unterrichtsmittel mitzubringen. (BGBl. Nr. 211/1986, Art. I Z 22)
+(2) Der Schüler ist über Auftrag des Schulleiters, eines Abteilungsvorstandes, eines Fachvorstandes oder eines Lehrers, an Höheren Internatsschulen auch eines Erziehers verpflichtet, vorsätzlich durch ihn herbeigeführte Beschädigungen oder Beschmutzungen der Schulliegenschaft und schulischer Einrichtungen zu beseitigen, sofern dies zumutbar ist. (BGBl. Nr. 211/1986, Art. I Z 22)
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12121781","since":"1986-09-06"} -->
+
+Fernbleiben von der Schule
+§ 45. (1) Das Fernbleiben vom Unterricht ist nur zulässig:
+- a) bei gerechtfertigter Verhinderung (Abs. 2 und 3),
+- b) bei Erlaubnis zum Fernbleiben (Abs. 4),
+- c) bei Befreiung von der Teilnahme an einzelnen Unterrichtsgegenständen (§ 11 Abs. 6).
+(2) Eine gerechtfertigte Verhinderung ist insbesondere: Krankheit des Schülers; mit der Gefahr der Übertragung verbundene Krankheit von Hausangehörigen des Schülers; Krankheit der Eltern oder anderer Angehöriger, wenn sie vorübergehend der Hilfe des Schülers unbedingt bedürfen; außergewöhnliche Ereignisse im Leben des Schülers oder in der Familie des Schülers; Ungangbarkeit des Schulweges oder schlechte Witterung, wenn die Gesundheit des Schülers dadurch gefährdet ist; Dauer der Beschäftigungsverbote im Sinne der Bestimmungen über den Mutterschutz.
+(3) Der Schüler hat den Klassenvorstand oder den Schulleiter von jeder Verhinderung ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes zu benachrichtigen. Auf Verlangen des Klassenvorstandes oder des Schulleiters hat die Benachrichtigung jedenfalls schriftlich zu erfolgen. Bei einer länger als eine Woche dauernden Erkrankung oder Erholungsbedürftigkeit oder bei häufigerem krankheitsbedingtem kürzerem Fernbleiben kann der Klassenvorstand oder der Schulleiter die Vorlage eines ärztlichen Zeugnisses verlangen, sofern Zweifel darüber bestehen, ob eine Krankheit oder Erholungsbedürftigkeit gegeben war. (BGBl. Nr. 211/1986, Art. I Z 24)
+(4) Auf Ansuchen des Schülers kann für einzelne Stunden bis zu einem Tag der Klassenvorstand, darüber hinaus der Schulleiter (der Abteilungsvorstand) die Erlaubnis zum Fernbleiben aus wichtigen Gründen erteilen.
+(5) Wenn ein Schüler einer mittleren oder höheren Schule länger als eine Woche dem Unterricht fernbleibt, ohne das Fernbleiben zu rechtfertigen (Abs. 3) und auch auf schriftliche Aufforderung hin eine Mitteilung binnen einer weiteren Woche nicht eintrifft, so gilt der Schüler als vom Schulbesuch abgemeldet (§ 33 Abs. 2 lit. c). Die Wiederaufnahme des Schülers ist nur mit Bewilligung der Schulbehörde erster Instanz zulässig, die nur dann zu erteilen ist, wenn das Fernbleiben nachträglich gerechtfertigt wird und die Unterlassung der Mitteilung an die Schule aus rücksichtswürdigen Gründen unterblieben ist.
+(6) Für die der Schulpflicht unterliegenden Schüler sind anstelle der vorhergehenden Absätze § 9, § 22 Abs. 3 und § 23 des Schulpflichtgesetzes 1985 anzuwenden.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12121782","since":"1986-09-06"} -->
+
+Sammlungen in der Schule, Teilnahme an schulfremden Veranstaltungen,
+schulfremde Werbung
+§ 46. (1) Sammlungen unter den Schülern in der Schule (einschließlich der Einhebung von Mitgliedsbeiträgen) sind nur mit Bewilligung zulässig. Zur Erteilung der Bewilligung für Sammlungen, die nur unter Schülern der betreffenden Schule durchgeführt werden sollen, ist das Klassen- bzw. Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuß (§ 64), im übrigen die Schulbehörde erster Instanz - für allgemeinbildende Pflichtschulen die Schulbehörde zweiter Instanz - zuständig. Die Bewilligung darf vom Klassen- und Schulforum bzw. vom Schulgemeinschaftsausschuß insgesamt für höchstens zwei und von der Schulbehörde ebenfalls für höchstens zwei Sammlungen je Schuljahr und Klasse und nur dann erteilt werden, wenn sichergestellt ist, daß kein wie immer gearteter Druck zur Beitragsleistung ausgeübt wird, der Zweck der Sammlung erzieherisch wertvoll ist und mit der Schule im Zusammenhang steht. Dies gilt nicht für Sammlungen, die von den Schülervertretern (§ 59) aus besonderen Anlässen, wie Todesfälle und soziale Hilfsaktionen, beschlossen werden. (BGBl. Nr. 211/1986, Art. I Z 25)
+(2) Die Teilnahme von Schülern an Veranstaltungen, die nicht Schulveranstaltungen (§ 13) oder schulbezogene Veranstaltungen (§ 13a) sind, darf in der Schule nur mit Bewilligung organisiert werden. Zur Erteilung der Bewilligung ist das Klassen- bzw. Schulforum bzw. der Schulgemeinschaftsausschuß zuständig. Ferner kann die Bewilligung durch die Schulbehörde erster Instanz erteilt werden; sofern die Teilnahme von Schülern mehrerer Schulen, für die verschiedene Schulbehörden in erster Instanz zuständig sind, organisiert werden soll, kann die Bewilligung von der für alle diese Schulen in Betracht kommenden gemeinsamen Schulbehörde erteilt werden. Die Bewilligung darf nur erteilt werden, wenn sichergestellt ist, daß die Teilnahme der Schüler freiwillig und auf Grund schriftlicher Zustimmungserklärung der Erziehungsberechtigten erfolgt sowie eine Gefährdung der Schüler weder in sittlicher noch in körperlicher Hinsicht zu befürchten ist und der Zweck der Veranstaltung auf andere Weise nicht erreicht werden kann. Die vorstehenden Bestimmungen gelten nicht für die im Religionsunterricht erfolgende Organisation von Schülergottesdiensten sowie religiösen Übungen und Veranstaltungen (§ 2a Abs. 1 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949).
+(BGBl. Nr. 211/1986, Art. I Z 25)
+(3) Jede Werbung für schulfremde Zwecke im Schulbereich ist verboten.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12121783","since":"1986-09-06"} -->
+
+Mitwirkung der Schule an der Erziehung
+§ 47. (1) Im Rahmen der Mitwirkung der Schule an der Erziehung der Schüler (§ 2 des Schulorganisationsgesetzes) hat der Lehrer in seiner Unterrichts- und Erziehungsarbeit die der Erziehungssituation angemessenen persönlichkeits- und gemeinschaftsbildenden Erziehungsmittel anzuwenden, die insbesondere Anerkennung, Aufforderung oder Zurechtweisung sein können. Diese Maßnahmen können auch vom Klassenvorstand und vom Schulleiter (Abteilungsvorstand), in besonderen Fällen auch von der Schulbehörde erster Instanz ausgesprochen werden.
+(2) Wenn es aus erzieherischen Gründen oder zur Aufrechterhaltung der Ordnung notwendig erscheint, kann der Schulleiter einen Schüler in eine Parallelklasse, bei lehrgangsmäßigen Berufsschulen auch in einen anderen Lehrgang versetzen. Wenn mit einer solchen Maßnahme nicht das Auslangen gefunden werden kann, kann die Schulkonferenz (bei Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) die Stellung eines Antrages auf Ausschluß des Schülers (§ 49 Abs. 2) androhen.
+(3) Körperliche Züchtigung, beleidigende Äußerungen und Kollektivstrafen sind verboten.
+(4) Im Rahmen der Mitwirkung an der Erziehung kann das Verhalten des Schülers außerhalb der Schule berücksichtigt werden; hiebei dürfen nur Maßnahmen gemäß Abs. 1 und § 48 gesetzt werden. Eine Bestrafung für ein Verhalten, das Anlaß zu Maßnahmen der Erziehungsberechtigten, der Jugendwohlfahrtsbehörden, sonstiger Verwaltungsbehörden oder der Gerichte ist, ist unzulässig.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12121784","since":"1986-09-06"} -->
+
+Ausschluß eines Schülers
+§ 49. (1) Wenn ein Schüler seine Pflichten (§ 43) in schwerwiegender Weise verletzt und die Anwendung von Erziehungsmitteln (§ 47) erfolglos bleibt oder wenn das Verhalten eines Schülers eine dauernde Gefährdung anderer Schüler hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt, ist der Schüler von der Schule auszuschließen, soweit Abs. 9 nicht entgegensteht.
+(2) Bei Vorliegen der Voraussetzungen nach Abs. 1 hat die Schulkonferenz (bei Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) einen Antrag auf Ausschluß des Schülers an die Schulbehörde erster Instanz zu stellen. Dem Schüler ist vor der Beschlußfassung über die Antragstellung Gelegenheit zur Rechtfertigung zu geben. Überdies ist den Erziehungsberechtigten Gelegenheit zur Stellungnahme zu geben. Die Schulkonferenz hat bei ihrer Beratung die für und gegen den Ausschluß sprechenden Gründe zu berücksichtigen und ihren Antrag zu begründen. Eine Zweitschrift des Antrages ist dem Schüler zuzustellen.
+(3) Die Schulbehörde erster Instanz hat bei Gefahr im Verzug auszusprechen, daß der Schüler vom weiteren Schulbesuch suspendiert wird. Die Suspendierung darf mit höchstens vier Wochen bemessen werden; sie ist unverzüglich aufzuheben, sobald sich im Zuge des Verfahrens ergibt, daß die Voraussetzungen nach Abs. 1 nicht oder nicht mehr gegeben sind. Der Schüler ist berechtigt, sich während der Suspendierung über den durchgenommenen Lehrstoff regelmäßig zu informieren. Am Ende eines Unterrichtsjahres ist dem Schüler Gelegenheit zur Ablegung einer Feststellungsprüfung gemäß § 20 Abs. 2 zu geben, soweit eine Beurteilung wegen der Dauer der Suspendierung sonst nicht möglich wäre.
+(4) Die Schulbehörde erster Instanz hat nach Durchführung des Ermittlungsverfahrens die Beendigung des Ausschlußverfahrens festzustellen, wenn die Voraussetzungen im Sinne des Abs. 1 für einen Ausschluß nicht vorliegen. Sie kann zugleich dem Schüler eine Rüge erteilen oder eine Maßnahme nach § 47 Abs. 2 anordnen, wenn sein Verhalten zwar einen Ausschluß nicht begründet, er aber sonst gegen seine Pflichten verstoßen hat. Andernfalls hat die Schulbehörde erster Instanz den Ausschluß des Schülers mit Bescheid auszusprechen.
+(5) Der Ausschluß kann sich auf die betreffende Schule oder auf alle Schulen in einem näher zu bestimmenden Umkreis erstrecken. Von den verschiedenen Formen des Ausschlusses ist jeweils nur jene Form auszusprechen, mit der der angestrebte Sicherungszweck im Sinne des Abs. 1 bereits erreicht werden kann.
+(6) Gegen den Ausschluß ist eine Berufung an die Schulbehörde zweiter Instanz zulässig; gegen die Entscheidung der Schulbehörde zweiter Instanz ist kein ordentliches Rechtsmittel zulässig.
+(7) Im Falle eines Ausschlusses ist die Aufnahme in eine Schule, auf die sich der Ausschluß erstreckt, weder als ordentlicher noch als außerordentlicher Schüler zulässig. Die Zulassung zu einer Externistenprüfung (§ 42) wird davon nicht berührt.
+(8) Der Ausschluß kann von jener Schulbehörde, die ihn rechtskräftig ausgesprochen hat, auf Antrag des Schülers eingeschränkt oder aufgehoben werden, wenn und soweit die Gründe für seine Verhängung wegfallen oder der Sicherungszweck auf andere Weise erreicht werden kann.
+(9) An allgemeinbildenden Pflichtschulen ist ein Ausschluß nicht zulässig. An seine Stelle tritt die Einleitung eines Verfahrens über Aufnahme in eine Sondererziehungsschule gemäß § 8 des Schulpflichtgesetzes 1985 oder der Antrag auf Einleitung eines Verfahrens nach den Vorschriften des Jugendwohlfahrtsrechtes. Bei Gefahr im Verzug gilt jedoch auch an allgemeinbildenden Pflichtschulen Abs. 3 über die Suspendierung vom Schulbesuch sinngemäß.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12121785","since":"1986-09-06"} -->
+
+**Anwendung auf nicht schulpflichtige außerordentliche Schüler**
+§ 50. Die §§ 43 bis 49 sind auf nicht schulpflichtige außerordentliche Schüler sinngemäß anzuwenden.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12121786","since":"1986-09-06"} -->
+
+10. ABSCHNITT
+FUNKTIONEN DES LEHRERS; LEHRERKONFERENZEN
+Lehrer
+§ 51. (1) Der Lehrer hat das Recht und die Pflicht, an der Gestaltung des Schullebens mitzuwirken. Seine Hauptaufgabe ist die dem § 17 entsprechende Unterrichts- und Erziehungsarbeit. Er hat den Unterricht sorgfältig vorzubereiten.
+(2) Außer den ihm obliegenden unterrichtlichen, erzieherischen und administrativen Aufgaben hat der Lehrer erforderlichenfalls die Funktionen eines Klassenvorstandes, Werkstätten- oder Bauhofleiters, Kustos, Fachkoordinators sowie eines Mitgliedes einer Prüfungskommission zu übernehmen und an den Lehrerkonferenzen teilzunehmen. (BGBl. Nr. 211/1986, Art. I Z 26)
+(3) Der Lehrer hat nach der jeweiligen Diensteinteilung die Schüler in der Schule auch 15 Minuten vor Beginn des Unterrichtes, in den Unterrichtspausen - ausgenommen die zwischen dem Vormittags- und dem Nachmittagsunterricht liegende Zeit - und unmittelbar nach Beendigung des Unterrichtes beim Verlassen der Schule sowie bei allen Schulveranstaltungen und schulbezogenen Veranstaltungen innerhalb und außerhalb des Schulhauses zu beaufsichtigen, soweit dies nach dem Alter und der geistigen Reife der Schüler erforderlich ist. Hiebei hat er insbesondere auf die körperliche Sicherheit und auf die Gesundheit der Schüler zu achten und Gefahren nach Kräften abzuwehren. (BGBl. Nr. 211/1986, Art. I Z 27)
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12121787","since":"1986-09-06"} -->
+
+**Klassenvorstand**
+§ 54. (1) An Schulen, an denen der Unterricht durch Fachlehrer erteilt wird, hat der Schulleiter für jede Klasse einen Lehrer dieser Klasse als Klassenvorstand zu bestellen.
+(2) Dem Klassenvorstand obliegt für seine Klasse in Zusammenarbeit mit den anderen Lehrern die Koordination der Erziehungsarbeit, die Abstimmung der Unterrichtsarbeit auf die Leistungssituation der Klasse und die Belastbarkeit der Schüler, die Beratung der Schüler in unterrichtlicher und erzieherischer Hinsicht, die Pflege der Verbindung zwischen Schule und Erziehungsberechtigten, die Wahrnehmung der erforderlichen organisatorischen Aufgaben sowie die Führung der Amtsschriften.
+(3) An Schulen mit Klassenlehrersystem kommen die Aufgaben des Klassenvorstandes dem Klassenlehrer zu.
+(4) An den berufsbildenden höheren Schulen tritt an die Stelle der Bezeichnung Klassenvorstand die Bezeichnung Jahrgangsvorstand.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR12121788","since":"1986-09-06"} -->
+
+**11. ABSCHNITT**
+**SCHULE UND SCHÜLER**
+**Rechte der Schüler**
+§ 57a. Der Schüler hat außer den sonst gesetzlich festgelegten Rechten das Recht, sich nach Maßgabe seiner Fähigkeiten im Rahmen der Förderung der Unterrichtsarbeit (§ 43) an der Gestaltung des Unterrichtes und der Wahl der Unterrichtsmittel zu beteiligen, ferner hat er das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen.
+(BGBl. Nr. 211/1986, Art. I Z 32)
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12121789","since":"1986-09-06"} -->
+
+**Schülermitverwaltung**
+§ 58. (1) Die Schüler einer Schule haben das Recht der Schülermitverwaltung in Form der Vertretung ihrer Interessen und der Mitgestaltung des Schullebens. Die Schüler haben sich bei dieser Tätigkeit von der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) leiten zu lassen.
+(2) Im Rahmen der Interessenvertretung gegenüber den Lehrern, dem Schulleiter und den Schulbehörden stehen den Schülervertretern folgende Rechte zu:
+- 1. Mitwirkungsrechte:
+  - a) das Recht auf Anhörung,
+  - b) das Recht auf Information über alle Angelegenheiten, die die Schüler allgemein betreffen,
+  - c) das Recht auf Abgabe von Vorschlägen und Stellungnahmen,
+  - d) das Recht auf Teilnahme an Lehrerkonferenzen, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung einzelner Schüler und des § 20 Abs. 6, § 25, § 31b und des § 31c sowie über dienstrechtliche Angelegenheiten der Lehrer und ausgenommen die Teilnahme an Lehrerkonferenzen zur Wahl von Lehrervertretern,
+  - e) das Recht auf Mitsprache bei der Gestaltung des Unterrichtes im Rahmen des Lehrplanes,
+  - f) das Recht auf Beteiligung an der Wahl der Unterrichtsmittel;
+- 2. Mitbestimmungsrechte:
+  - a) das Recht auf Mitentscheidung bei der Anwendung von Erziehungsmitteln gemäß § 47 Abs. 2,
+  - b) das Recht auf Mitentscheidung bei der Antragstellung auf Ausschluß eines Schülers.
+Die in Z 1 lit. d und Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu. (BGBl. Nr. 211/1986, Art. I Z 33)
+(3) Im Rahmen der Mitgestaltung haben die Schüler gemeinsam jene Aufgaben wahrzunehmen, die über die Mitarbeit des einzelnen Schülers hinausreichen. Als solche kommen Vorhaben in Betracht, die der politischen, staatsbürgerlichen und kulturellen Bildung der Schüler im Sinne demokratischer Grundsätze dienen, ihr soziales Verhalten entwickeln und festigen und ihren Neigungen entsprechende Betätigungsmöglichkeiten in der Freizeit bieten.
+(4) Veranstaltungen der Schülermitverwaltung (Abs. 3) unterliegen nicht der Aufsichtspflicht des Lehrers (des Schulleiters). Die Befugnis der Lehrer (des Schulleiters), an diesen Veranstaltungen teilzunehmen, wird davon nicht berührt.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12121790","since":"1986-09-06"} -->
+
+**12. ABSCHNITT**
+**SCHULE UND ERZIEHUNGSBERECHTIGTE**
+**Erziehungsberechtigte**
+§ 60. (1) Unter den Erziehungsberechtigten im Sinne dieses Bundesgesetzes sind die Personen zu verstehen, denen im Einzelfall nach bürgerlichem Recht das Erziehungsrecht zusteht.
+(2) Steht das Erziehungsrecht hinsichtlich eines Schülers mehr als einer Person zu, so ist jeder von ihnen mit Wirkung auch für den anderen handlungsbefugt.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12121791","since":"1986-09-06"} -->
+
+Rechte und Pflichten der Erziehungsberechtigten
+§ 61. (1) Die Erziehungsberechtigten haben das Recht und die Pflicht, die Unterrichts- und Erziehungsarbeit der Schule zu unterstützen. Sie haben das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen. Sie sind verpflichtet, die Schüler mit den erforderlichen Unterrichtsmitteln auszustatten und auf die gewissenhafte Erfüllung der sich aus dem Schulbesuch ergebenden Pflichten des Schülers hinzuwirken sowie zur Förderung der Schulgemeinschaft (§ 2) beizutragen.
+(2) Unbeschadet des Vertretungsrechtes der Erziehungsberechtigten gemäß § 67 sowie der Tätigkeit eines Elternvereines im Sinne des § 63 haben die Erziehungsberechtigten das Recht auf Interessenvertretung gegenüber den Lehrern, dem Schulleiter (Abteilungsvorstand) und den Schulbehörden durch die Klassenelternvertreter (§ 63a Abs. 5) bzw. durch ihre Vertreter im Schulgemeinschaftsausschuß (§ 64 Abs. 6).
+Diese haben folgende Rechte:
+- 1. Mitwirkungsrechte:
+  - a) das Recht auf Anhörung,
+  - b) das Recht auf Information über alle Angelegenheiten, die die Eltern und Schüler allgemein betreffen,
+  - c) das Recht auf Abgabe von Vorschlägen und Stellungnahmen,
+  - d) das Recht auf Teilnahme an Lehrerkonferenzen, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung einzelner Schüler und des § 20 Abs. 6, § 25, § 31b und des § 31c sowie über dienstrechtliche Angelegenheiten der Lehrer und ausgenommen die Teilnahme an Lehrerkonferenzen zur Wahl von Lehrervertretern; dieses Recht besteht nicht an Schulen, an denen Klassenforen einzurichten sind (§ 63a Abs. 1),
+  - e) das Recht auf Stellungnahme bei der Wahl von Unterrichtsmitteln;
+- 2. Mitbestimmungsrechte:
+  - a) das Recht auf Mitentscheidung bei der Androhung des Antrages auf Ausschluß,
+  - b) das Recht auf Mitentscheidung bei der Antragstellung auf Ausschluß eines Schülers.
+(3) Die Erziehungsberechtigten haben die für die Führung der Amtsschriften der Schule erforderlichen Dokumente vorzulegen und Auskünfte zu geben sowie erhebliche Änderungen dieser Angaben unverzüglich der Schule mitzuteilen.
+(BGBl. Nr. 211/1986, Art. I Z 36)
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12121792","since":"1986-09-06"} -->
+
+Beratung zwischen Lehrern und Erziehungsberechtigten
+§ 62. (1) Lehrer und Erziehungsberechtigte haben eine möglichst enge Zusammenarbeit in allen Fragen der Erziehung und des Unterrichtes der Schüler zu pflegen. Zu diesem Zweck sind Einzelaussprachen (§ 19 Abs. 1) und gemeinsame Beratungen zwischen Lehrern und Erziehungsberechtigten über Fragen der Erziehung, den Leistungsstand, den geeignetsten Bildungsweg (§ 3 Abs. 1 des Schulorganisationsgesetzes) und die Schulgesundheitspflege durchzuführen.
+(2) Gemeinsame Beratungen zwischen Lehrern und Erziehungsberechtigten können im Rahmen von Klassenelternberatungen erfolgen. Klassenelternberatungen sind jedenfalls in der 1. Stufe jeder Schulart (ausgenommen die Berufsschulen) sowie dann durchzuführen, wenn dies die Erziehungsberechtigten eines Drittels der Schüler der betreffenden Klasse verlangen, an Schulen, an denen Klassenforen eingerichtet sind (§ 63a Abs. 1), sind Klassenelternberatungen nach Möglichkeit gemeinsam mit Sitzungen des Klassenforums durchzuführen.
+(BGBl. Nr. 211/1986, Art. I Z 36)
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12121793","since":"1986-09-06"} -->
+
+Elternvereine
+§ 63. (1) Die Schulleiter haben die Errichtung und die Tätigkeit von Elternvereinen zu fördern, die satzungsgemäß allen Erziehungsberechtigten von Schülern der betreffenden Schule zugänglich sind.
+(2) Die Organe des Elternvereines können dem Schulleiter und dem Klassenvorstand Vorschläge, Wünsche und Beschwerden mitteilen; der Schulleiter hat das Vorbringen des Elternvereines zu prüfen und mit den Organen des Elternvereines zu besprechen.
+(3) Dem Elternverein ist Gelegenheit zur Stellungnahme zu einem Antrag der Schulkonferenz (Abteilungskonferenz) auf Festlegung eines Unterrichtsmittels (§ 14 Abs. 6) zu geben; die Stellungnahme ist mit dem Antrag der Schulbehörde erster Instanz vorzulegen.
+(4) Die Rechte gemäß den Abs. 1 bis 3 stehen nur zu, wenn an einer Schule nur ein Elternverein errichtet werden soll oder besteht und sich dessen Wirkungsbereich nur auf diese Schule bezieht; sie stehen ferner zu, wenn sich der Wirkungsbereich des Elternvereines auf mehrere in einem engen örtlichen Zusammenhang stehende Schulen oder der Wirkungsbereich des Elternvereines einer Volks-, Haupt- oder Sonderschule auch auf einen Polytechnischen Lehrgang bezieht. (BGBl. Nr. 211/1986, Art. I Z 37)
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12121794","since":"1986-09-06"} -->
+
+**16. ABSCHNITT**
+**VERFAHRENSBESTIMMUNGEN**
+**Vertretung durch die Erziehungsberechtigten**
+§ 67. In den Angelegenheiten dieses Bundesgesetzes werden Schüler (Prüfungskandidaten), die nicht eigenberechtigt sind, soweit im folgenden nicht anderes bestimmt ist, von den Erziehungsberechtigten vertreten.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12121796","since":"1986-09-06"} -->
+
+**Untätigbleiben des nichteigenberechtigten Schülers**
+§ 69. Macht der nichteigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen des nichteigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12121797","since":"1986-09-06"} -->
+
+**Zustellung**
+§ 72. (1) Schriftliche Ausfertigungen von in den Fällen des § 70 Abs. 1 und des § 71 Abs. 2 erlassenen Entscheidungen sind den Schülern, sofern sie jedoch nicht eigenberechtigt sind und Abs. 3 nicht anzuwenden ist, den Erziehungsberechtigten nachweislich zuzustellen.
+(2) Die Zustellung an die Erziehungsberechtigten kann auch in der Weise erfolgen, daß die Ausfertigungen dem Schüler (Aufnahmsbewerber, Prüfungskandidaten) zur Übergabe an die Erziehungsberechtigten ausgehändigt werden und diese die Empfangnahme schriftlich bestätigen.
+(3) Ist der Schüler (Prüfungskandidat) zum selbständigen Handeln befugt (§ 68), so hat die Zustellung durch Übergabe der Ausfertigungen an ihn zu erfolgen. Die Erziehungsberechtigten können jedoch jeweils innerhalb von zwei Wochen nach Beginn des Schuljahres verlangen, daß in diesen Fällen die Zustellung neben der Zustellung an den Schüler (Prüfungskandidaten) auch an sie zu erfolgen hat.
+(BGBl. Nr. 231/1977, Art. I Z 28)
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12121798","since":"1986-09-06"} -->
+
+Entscheidungspflicht
+§ 73. (1) In den Fällen des § 70 Abs. 1 haben die zuständigen Organe über Ansuchen des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) spätestens vier Wochen nach deren Einlangen, in den Fällen des § 70 Abs. 1 lit. a spätestens zwei Wochen nach Erfüllung sämtlicher Aufnahmsvoraussetzungen, die Entscheidung zu erlassen. Bei Nichteinhalten dieser Fristen geht die Zuständigkeit zur Entscheidung auf schriftliches Verlangen des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) auf die Schulbehörde erster Instanz über. Ein solches Verlangen ist unmittelbar bei der Schulbehörde erster Instanz einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung der Entscheidung nicht ausschließlich auf ein Verschulden des zuständigen Organes zurückzuführen ist.
+(2) Die Fristen des Abs. 1 werden für die Dauer der Hauptferien, der Weihnachtsferien, der Semesterferien, der Osterferien und der Pfingstferien gehemmt.
+(3) Die Schulbehörden haben über Ansuchen und Berufungen des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) spätestens, soweit im Abs. 4 nicht anderes bestimmt ist, drei Monate nach deren Einbringung die Entscheidung zu erlassen.
+(4) In den Fällen des § 71 Abs. 2 hat die Schulbehörde erster Instanz über die Berufung innerhalb von drei Wochen nach deren Einlangen bei der Schule die Entscheidung zu erlassen.
+(BGBl. Nr. 231/1977, Art. I Z 28)
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12121799","since":"1986-09-06"} -->
+
+**Kundmachung von Verordnungen**
+§ 79. (1) Wenn auf Grund dieses Bundesgesetzes zu erlassende Verordnungen sich nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen ein Monat lang bzw. bei kürzerer Geltungsdauer der Verordnung für diesen Zeitraum, durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Schüler und die Erziehungsberechtigten sind in geeigneter Weise auf diese Kundmachungen hinzuweisen.
+(2) Spätestens nach Ablauf eines Monats sind die nach Abs. 1 kundgemachten Verordnungen bei der Schulleitung zu hinterlegen und zumindest für die Dauer ihrer Geltung aufzubewahren; abweichende Aufbewahrungsvorschriften werden von dieser Regelung nicht berührt. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren.
+(3) Erklärungen von Veranstaltungen zu schulbezogenen Veranstaltungen gemäß § 13a Abs. 1 sind abweichend von sonstigen Kundmachungsvorschriften durch Anschlag in der (den) betreffenden Schule(n) kundzumachen. Eine Kundmachung kann unterbleiben, wenn alle in Betracht kommenden Schüler und deren Erziehungsberechtigte von der Erklärung in Kenntnis gesetzt werden.
+(BGBl. Nr. 211/1986, Art. I Z 49)
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12121800","since":"1986-09-06"} -->
+
+**Freiheit von Stempelgebühren und Verwaltungsabgaben**
+§ 80. Ansuchen, Bestätigungen, Bescheide und Zeugnisse auf Grund dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen sind ausgenommen im Verfahren nach § 14 Abs. 5, § 15, sowie den §§ 42, 75 und 76 von allen Stempelgebühren und Verwaltungsabgaben des Bundes befreit. (BGBl. Nr. 231/1977, Art. I Z 31)
+(BGBl. Nr. 231/1977, Art. I Z 33)
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12121801","since":"1986-09-06"} -->
+
+**Außerkrafttreten bisheriger Vorschriften**
+§ 81. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten alle bisherigen Vorschriften über die Aufnahme in die Schule, die Aufnahms- und Eignungsprüfungen, die Unterrichtsordnung, die Unterrichtsarbeit und die Schülerbeurteilung, das Zeugniswesen, das Aufsteigen und das Wiederholen von Schulstufen, die Höchstdauer und Beendigung des Schulbesuches, die Reife-, Befähigungs- und Abschlußprüfungen, die Externistenprüfungen, die Prüfungstaxen, die Schulordnung, die Funktionen des Lehrers, die Lehrerkonferenzen, die Beziehungen zwischen Schule und Schülern sowie Schule und Erziehungsberechtigten, das Verfahren schulischer Organe, die Nostrifikation ausländischer Zeugnisse, die Ersatzbestätigung für verlorene Zeugnisse und die in den Schulen zu führenden Aufzeichnungen außer Kraft.
+(2) Im Sinne des Abs. 1 treten insbesondere die noch geltenden Bestimmungen folgender Vorschriften außer Kraft:
+- a) die Verordnung des Ministers für Cultus und Unterricht vom 16. Dezember 1854, RGBl. Nr. 315, mit der Bestimmungen über die Organisation der Gymnasien in Kraft gesetzt werden;
+- b) das Reichsvolksschulgesetz, RGBl. Nr. 62/1869, in der geltenden Fassung, ausgenommen die §§ 38 Abs. 2 bis 5, 39 und 40;
+- c) die Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürger(Haupt)schulen, RGBl. Nr. 159/1905;
+- d) das Burgenländische Landesschulgesetz 1937, LGBl. Nr. 40, mit Ausnahme des § 7;
+- e) die Allgemeine Schulordnung für Mittelschulen, BGBl. Nr. 294/1937, in der geltenden Fassung.
+(3) Das Religionsunterrichtsgesetz und das Minderheiten-Schulgesetz für Kärnten bleiben unberührt.
+(BGBl. Nr. 231/1977, Art. I Z 33)
