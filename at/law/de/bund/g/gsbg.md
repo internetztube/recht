@@ -35,9 +35,9 @@ language_status: "official"
 (3) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für Arbeit und Soziales mit Verordnung die Ausgleichssätze auf Grund von Erfahrungen über die wirtschaftlichen Verhältnisse bei der jeweiligen Gruppe von Unternehmern festzusetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12055544","since":"1996-12-31"} -->
+<!-- {"label":"§ 4","id":"NOR12057418","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-§ 4. Für die Beihilfen und Ausgleichszahlungen gemäß §§ 1, 2 und 3 Abs. 2 und die Beträge gemäß § 9 finden die für selbst zu berechnende Abgaben geltenden Bestimmungen der BAO sinngemäß Anwendung. Die Durchführung obliegt dem Bundesministerium für Finanzen. Für die Ausgleichszahlungen gemäß § 3 Abs. 1 gelten sinngemäß die Verfahrensbestimmungen der §§ 352 ff. ASVG.
+§ 4. Für die Beihilfen und Ausgleichszahlungen gemäß §§ 1, 2 und 3 Abs. 2 und die Beträge gemäß § 9 finden die für selbst zu berechnende Abgaben geltenden Bestimmungen der BAO sinngemäß Anwendung. Die Erhebung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 obliegt, mit Ausnahme der Einhebung und zwangsweisen Einbringung, dem Finanzamt, das für die Erhebung der Umsatzsteuer zuständig ist. Die Einhebung und die zwangsweise Einbringung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 obliegt dem Bundesministerium für Finanzen. Für die Ausgleichszahlungen des § 3 Abs. 1 gelten sinngemäß die Verfahrensbestimmungen der §§ 352 ff ASVG.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12055545","since":"1996-12-31"} -->
