@@ -25,6 +25,11 @@ language_status: "official"
 Eröffnung und Einstellung von Bergbaubetrieben.
 § 2. Jede Neu- oder Wiedereröffnung und jede dauernde oder zeitweise Einstellung eines Bergbaubetriebes ist der Berghauptmannschaft mindestens vier Wochen vorher anzuzeigen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40008601","since":"1991-01-01"} -->
+
+§ 3. (Anm.: aufgehoben durch BGBl. Nr. 355/1990)
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40008604","since":"1975-10-01"} -->
 
