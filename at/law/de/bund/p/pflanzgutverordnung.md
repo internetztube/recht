@@ -13,34 +13,33 @@ language_status: "official"
 # Pflanzgutverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12140554","since":"1997-12-31"} -->
+<!-- {"label":"§ 1","id":"NOR40005441","since":"2000-03-18","amended_by":"BGBl. II Nr. 89/2000"} -->
 
-Begleitdokument
-§ 1. (1) Das vom Versorger zu erstellende Begleitdokument hat folgende Angaben zu enthalten:
-- 1. „EG - Qualität'';
+**Begleitdokument**
+§ 1. (1) Das vom Versorger zu erstellende Begleitdokument, das sowohl in der Form einer die Partie begleitenden Bescheinigung als auch in Form eines der Partie angefügten Etiketts vorliegen kann, hat folgende Angaben zu enthalten:
+- 1. „EG-Qualität“;
 - 2. Code des Mitgliedstaates;
 - 3. Name oder Code der zuständigen amtlichen Stelle;
 - 4. Registrier- oder Zulassungsnummer des Versorgers;
-- 5. Name des Versorgers;
-- 6. Seriennummer oder Woche oder Nummer der Partie;
-- 7. Ausstellungsdatum des Dokumentes;
-- 8. botanischer Name;
-- 9. Sortenname, im Falle von Unterlagen Angabe des Sortennamens oder ihrer Bezeichnung;
-- 10. Menge.
-(2) Bei Pflanzgut von Obstarten zur Fruchterzeugung der Kategorien Vorstufenmaterial, Basismaterial und Zertifiziertes Material sind zusätzlich Rubriken für die Angabe der Kategorie sowie für die Angaben „vf'' oder „vt'' aufzunehmen. Anstelle der Rubrik „Ausstellungsdatum des Dokumentes'' ist eine Rubrik „Datum der Verschließung'' vorzusehen (Abs. 1 Z 7).
-(3) Bei Pflanzgut von Gemüsearten kann, sofern keine Pflanzenpaßpflicht (§ 17 des Pflanzenschutzgesetzes 1995) vorliegt, bei der Kennzeichnungsvorschrift des Abs. 1 Z 8 anstelle des botanischen Namens auch der Trivialname verwendet werden.
-(4) Ist das Pflanzgut mit einem Pflanzenpaß gemäß § 17 des Pflanzenschutzgesetzes 1995 zu versehen, so kann der Versorger diesen als das Begleitdokument verwenden. Der Pflanzenpaß ist jedoch um die Angaben gemäß Abs. 1 Z 1 und 9 sowie gegebenenfalls um die Angaben gemäß Abs. 1 Z 3 und 4 und Abs. 2 zu ergänzen.
-(5) Bei Lieferungen von Pflanzgut an nicht erwerbsmäßig in der Pflanzenproduktion tätige Verbraucher darf der Versorger die Kennzeichnung auf die angemessene Produktinformation beschränken.
-(6) Das Begleitdokument muß aus geeignetem, erstmals verwendetem Material hergestellt und in mindestens einer Amtssprache der Europäischen Gemeinschaft in lateinischen Buchstaben gedruckt sein.
+- 5. Seriennummer oder Woche oder Nummer der Partie;
+- 6. botanischer Name;
+- 7. gegebenenfalls Sortenname, im Falle von Unterlagen Angabe des Sortennamens oder ihrer Bezeichnung;
+- 8. Menge.
+(2) Bei Pflanzgut mit Ursprung in Drittländern ist zusätzlich eine Rubrik für die Angabe des Ursprungslandes aufzunehmen.
+(3) Bei Pflanzgut von Obstarten zur Fruchterzeugung der Kategorien Vorstufenmaterial, Basismaterial und Zertifiziertes Material sind zusätzlich Rubriken für die Angabe der Kategorie, für die Angaben „vf“ oder „vt“ sowie für das Datum der Verschließung der Partie aufzunehmen.
+(4) Bei Pflanzgut von Gemüsearten kann, sofern keine Pflanzenpaßpflicht (§ 17 des Pflanzenschutzgesetzes 1995) vorliegt, bei der Kennzeichnungsvorschrift des Abs. 1 Z 6 anstelle des botanischen Namens auch der Trivialname verwendet werden.
+(5) Ist das Pflanzgut mit einem Pflanzenpaß gemäß § 17 des Pflanzenschutzgesetzes 1995 zu versehen, so kann der Versorger diesen als das Begleitdokument verwenden. Der Pflanzenpaß ist jedoch um die Angaben gemäß Abs. 1 Z 1 sowie gegebenenfalls um die Angaben gemäß Abs. 1 Z 3, 4 und 7 sowie Abs. 3 zu ergänzen.
+(6) Bei Lieferung von Pflanzgut an nicht erwerbsmäßig in der Pflanzenproduktion tätige Verbraucher darf der Versorger die Kennzeichnung auf die angemessene Produktinformation beschränken.
+(7) Das Begleitdokument muß aus geeignetem, erstmals verwendetem Material hergestellt und in mindestens einer Amtssprache der Europäischen Gemeinschaft in lateinischen Buchstaben gedruckt sein.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12140555","since":"1997-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR40005442","since":"2000-03-18","amended_by":"BGBl. II Nr. 89/2000"} -->
 
-Sortenverzeichnisse
+**Sortenverzeichnisse**
 § 2. Die von den Versorgern geführten Sortenverzeichnisse haben folgende Angaben zu enthalten:
 - 1. Sortenname sowie gegebenenfalls Angabe seiner allgemein bekannten Synonyme;
 - 2. Hinweise zur Art der Erhaltung und Vermehrung der Sorte;
-- 3. Beschreibung der Sorte mindestens anhand der Merkmale und ihrer Ausprägungen gemäß den Anhängen der Richtlinien 93/78/EWG und 93/79/EWG und
+- 3. Beschreibung der Sorte mindestens anhand der Merkmale und ihrer Ausprägung, und zwar bei Pflanzgut von Obstarten zur Fruchterzeugung gemäß dem Anhang der Richtlinie 93/79/EWG und bei Pflanzgut von Zierpflanzen gemäß den gemeinschaftlichen Sortenschutzvorschriften, soweit solche für die betreffende Gattung oder Art vorhanden sind, sowie
 - 4. gegebenenfalls einen Hinweis darauf, inwiefern sich die Sorte von der nächstähnlichen Sorte unterscheidet.
 
 ## § 3
@@ -78,10 +77,10 @@ in Verkehr bringt, unterliegt den Pflichten gemäß § 10 Abs. 1 Z 4 bis 6 des P
 (2) Ein Versorger, der ausschließlich Pflanzgut, das nachweislich für das Inverkehrbringen innerhalb des Bundesgebietes an den nicht erwerbsmäßig in der Pflanzenproduktion tätigen Verbraucher bestimmt ist, in Verkehr bringt, benötigt keine Zulassung, unterliegt jedoch den Pflichten gemäß § 10 Abs. 1 Z 4 bis 6 des Pflanzgutgesetzes 1997.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140558","since":"1997-12-31"} -->
+<!-- {"label":"§ 5","id":"NOR40005443","since":"2000-03-18","amended_by":"BGBl. II Nr. 89/2000"} -->
 
-Anforderungen an das Pflanzgut
-§ 5. (1) Das Pflanzgut hat grundsätzlich frei zu sein von einem Befall mit qualitätsmindernden Schadorganismen, durch den der Gebrauchswert des Pflanzgutes herabgesetzt wird, oder von Anzeichen oder Symptomen jenes Befalls. Dies gilt für die in den Anhängen der Richtlinien 93/48/EWG, 93/49/EWG und 93/61/EWG für die jeweilige Gattung oder Art angeführten Schadorganismen. Eine derartige Befallsfreiheit muß zumindest auf Grund visueller Prüfung angenommen werden können.
+**Anforderungen an das Pflanzgut**
+§ 5. (1) Das Pflanzgut hat grundsätzlich frei zu sein von einem Befall mit qualitätsmindernden Schadorganismen, durch den der Gebrauchswert des Pflanzgutes herabgesetzt wird, oder von Anzeichen oder Symptomen jenes Befalls. Dies gilt insbesonders für die in den Anhängen der Richtlinie 93/48/EWG, 93/49/EWG und 93/61/EWG für die jeweilige Gattung oder Art angeführten Schadorganismen. Eine derartige Befallsfreiheit muß zumindest auf Grund visueller Prüfung angenommen werden können.
 (2) Pflanzgut, das beim Aufwuchs sichtbare Anzeichen eines im Abs. 1 genannten Befalls aufweist, ist sofort und in geeigneter Weise zu behandeln oder gegebenenfalls zu entfernen.
 (3) Das Pflanzgut hat grundsätzlich frei zu sein von Mängeln, die seiner Eignung als Pflanzgut abträglich sein könnten.
 
@@ -170,17 +169,56 @@ Die in § 1 Abs. 2 und 3 angeführten Sonderbestimmungen für das Begleitdokumen
 | – Blumenzwiebeln und Blumenknollen | 1 kg |
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12140565","since":"1997-12-31"} -->
+<!-- {"label":"§ 12","id":"NOR40005444","since":"2000-03-18","amended_by":"BGBl. II Nr. 89/2000"} -->
 
 Gebühren
-§ 12. (1) Für Tätigkeiten der Behörden ist eine Grundgebühr von 64 Punkten und eine Gebühr für den Zeitaufwand von 16 Punkten je angefangene halbe Stunde zu entrichten.
-(2) Für Tätigkeiten, die auf Verlangen des Antragstellers außerhalb der Dienstzeit durchgeführt werden, erhöhen sich die Gebühren um eine Pauschale von 16 Punkten.
-(3) Bei einer Überprüfung gemäß § 11 des Pflanzgutgesetzes 1997 ist jedoch eine Grundgebühr von 32 Punkten und eine Gebühr für den Zeitaufwand von 16 Punkten je angefangener halber Stunde zu entrichten.
-(4) Bei einer Überwachung, die im Zusammenhang mit den Überprüfungen nach dem Pflanzenschutzgesetz 1995 erfolgt, ist bloß eine Gebühr von 16 Punkten je angefangener halber Stunde zu entrichten.
-(5) Für Untersuchungen anläßlich der Einfuhr aus Drittländern ist keine Gebühr zu entrichten.
-(6) Ein Punkt der in den Abs. 1 und 2 festgesetzten Gebühren entspricht einem Betrag von 14,40 S.
-(7) Reisekosten, die im Zusammenhang mit Untersuchungen anfallen, sind - sofern es sich um Bundesbedienstete handelt - nach der Maßgabe der Reisegebührenvorschrift des Bundes, in den übrigen Fällen unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes zu ersetzen.
-(8) Bei der Verrechnung der Gebühren ist die Endsumme auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 49 Groschen abgerundet, Beträge ab 50 Groschen aufgerundet.
-(9) Die Gebühren für Tätigkeiten des Bundesamtes und Forschungszentrums für Landwirtschaft richten sich nach dem gemäß § 11 des Bundesgesetzes über die Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten erlassenen Tarif. Gebühren für sonstige Untersuchungen sind im Einzelfall nach den erbrachten Aufwendungen (Personal- und Sachaufwand) zu verrechnen; diese sind Barauslagen im Sinne des § 76 AVG.
-(10) Soweit Tätigkeiten im Rahmen der mittelbaren Bundesverwaltung durchgeführt werden, verbleibt ein Gebührenanteil von 80% bei der Behörde, welche diese Tätigkeiten durchgeführt hat; der verbleibende Anteil von 20% ist eine Einnahme des Bundes.
-(11) Wenn Gebühren nicht ohne weiters entrichtet werden, sind sie mit Bescheid vorzuschreiben.
+§ 12. (1) Für Tätigkeiten der jeweils zuständigen Behörde ist eine Gebühr gemäß dem Anhang zu dieser Verordnung zu entrichten.
+(2) Reisekosten, die im Zusammenhang mit Tätigkeiten der jeweils zuständigen Behörde anfallen, sind - sofern es sich um Bundesbedienstete handelt - nach der Maßgabe der Reisegebührenvorschrift des Bundes, in den übrigen Fällen unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes zu ersetzen. Diese Bestimmung gilt jedoch nicht für Bedienstete anderer Gebietskörperschaften.
+(3) Die Gebühren für Tätigkeiten des Bundesamtes und Forschungszentrums für Landwirtschaft richten sich nach dem gemäß § 11 des Bundesgesetzes über die Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten erlassenen Tarif. Gebühren für sonstige Untersuchungen sind im Einzelfall nach den erbrachten Aufwendungen (Personal- und Sachaufwand) zu verrechnen; diese sind Barauslagen im Sinne des § 76 AVG.
+(4) Für Tätigkeiten, die auf Verlangen des Antragstellers außerhalb der Dienstzeit durchgeführt werden, erhöhen sich die jeweils anfallenden Gebühren um 50%.
+(5) Bei der Verrechnung der Gebühren ist die Endsumme auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 49 Groschen abgerundet, Beträge ab 50 Groschen aufgerundet.
+(6) Werden Gebühren nicht ohne weiteres entrichtet, sind sie mit Bescheid vorzuschreiben.
+(7) Soweit Tätigkeiten im Rahmen der mittelbaren Bundesverwaltung durchgeführt werden, verbleibt ein Gebührenanteil von 80% bei der amtlichen Stelle, welche diese Untersuchungen durchgeführt hat; der verbleibende Anteil von 20% ist eine Einnahme des Bundes.
+(8) Die Bestimmungen des Gebührengesetzes 1957 und der Bundesverwaltungsabgabenverordnung 1983 bleiben unberührt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40005445","since":"2000-03-18","amended_by":"BGBl. II Nr. 89/2000"} -->
+
+**Bezugnahme auf Richtlinien**
+§ 13. Durch diese Verordnung werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+- 1. die Richtlinie 1999/66/EG der Kommission vom 28. Juni 1999 zur Festlegung von Anforderungen an das vom Versorger erstellte Etikett oder sonstige Dokument gemäß der Richtlinie 98/56/EG des Rates (ABl. Nr. L 164 vom 30. Juni 1999, S 76);
+- 2. die Richtlinie 1999/67/EG der Kommission vom 28. Juni 1999 zur Änderung der Richtlinie 93/49/EWG zur Festlegung der Tabelle mit den Anforderungen an Vermehrungsmaterial und Pflanzen von Zierpflanzenarten gemäß der Richtlinie 91/682/EWG des Rates (ABl. Nr. L 164 vom 30. Juni 1999, S 78) und
+- 3. die Richtlinie 1999/68/EG der Kommission vom 28. Juni 1999 mit zusätzlichen Durchführungsbestimmungen für die von den Versorgern gemäß der Richtlinie 98/56/EG des Rates geführten Sortenlisten für Zierpflanzen (ABl. Nr. L 172 vom 8. Juli 1999, S 42).
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40005446","since":"2000-03-18","amended_by":"BGBl. II Nr. 89/2000"} -->
+
+Gebührentarif
+____________________________________________________________________
+zuzüglich Zeitgebühr
+Tarif- Art der Tätigkeit Pauschalgebühr je angefangener
+post halber Stunde
+Untersuchungsdauer
+____________________________________________________________________
+1 Prüfungen anläßlich 1 250 S 238 S
+der Zulassung von
+Versorgern
+____________________________________________________________________
+2 Prüfungen anläßlich 774 S 238 S
+der Zulassung von
+Versorgern im
+Zusammenhang mit
+Überprüfungen nach dem
+Pflanzenschutzgesetz
+1995
+____________________________________________________________________
+3 Überprüfung von 476 S 238 S
+Versorgern
+____________________________________________________________________
+4 Überprüfung von 0 S 238 S
+Versorgern im
+Zusammenhang mit
+Überprüfungen nach dem
+Pflanzenschutzgesetz
+1995
+____________________________________________________________________
