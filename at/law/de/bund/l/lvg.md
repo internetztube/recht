@@ -48,10 +48,10 @@ language_status: "official"
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12095281","since":"1966-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR12109464","since":"1994-08-20","amended_by":"BGBl. Nr. 644/1994"} -->
 
 §6. (1) Dieses Bundesgesetz tritt am 1.September 1966 in Kraft.
-(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tage an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
+(2) Der Titel sowie §1, §2 Abs.2 lit.d bis i und §4 in der Fassung des Bundesgesetzes BGBl. Nr.644/1994 treten mit 1.September 1994 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12095282","since":"1970-09-01","amended_by":"BGBl. Nr. 249/1970"} -->
