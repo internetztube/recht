@@ -39,11 +39,11 @@ language_status: "official"
 (2) Geschäftsordnung und Geschäftsverteilung der Volksanwaltschaft sind im Bundesgesetzblatt kundzumachen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12010194","since":"1982-09-04"} -->
+<!-- {"label":"§ 5","id":"NOR12016855","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **II. ABSCHNITT**
 **Verfahren vor der Volksanwaltschaft**
-§ 5. Für das Verfahren vor der Volksanwaltschaft sind die §§ 6, 7, 10, 13, 14, 16, 18 Abs. 1 und 4, 21 bis 31, 45 Abs. 1 und 2 sowie die §§ 46 bis 55 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, sinngemäß anzuwenden.
+§ 5. Im Verfahren vor der Volksanwaltschaft sind die §§ 6, 7, 10, 13, 14, 16, 18 Abs. 1, Abs. 3 zweiter und dritter Satz und Abs. 4 bis 6, 21, 22, 32, 33, 45 Abs. 1 und 2, 46 bis 51, 52, 53, 54, 55 AVG und das Zustellgesetz, BGBl. Nr. 200/1982, sinngemäß anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12010195","since":"1982-09-04"} -->
