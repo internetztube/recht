@@ -520,7 +520,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12115540","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 57","id":"NOR12115824","since":"1998-08-21","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Inkrafttreten**
 § 57. (1) Dieses Bundesgesetz tritt mit Ausnahme des Abschnittes 6 und des § 50 mit 1. Juli 1997 in Kraft und gilt für Ansprüche auf Karenzgeld, Teilzeitbeihilfe und Zuschüsse zu diesen Leistungen auf Grund von Geburten nach dem 30. Juni 1997.
@@ -530,6 +530,8 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (5) § 12 Abs. 1 und § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten rückwirkend mit 1. Juli 1997 in Kraft.
 (6) § 2 Abs. 1, § 40 Abs. 5, § 43 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit 1. Jänner 1998 in Kraft.
 (7) § 2 Abs. 2 bis 5 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit 1. Jänner 1998 in Kraft und sind auf Zeiträume nach dem 31. Dezember 1997 anzuwenden.
+(8) § 3 Abs. 2 und 4, § 26 und § 43 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 treten mit 1. Jänner 1998 in Kraft.
+(9) § 2 Abs. 2 Z 2 lit. a, § 4, § 25, § 39 Abs. 2, § 40 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 treten mit 1. Oktober 1998 in Kraft.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12112660","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
