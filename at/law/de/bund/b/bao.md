@@ -31,13 +31,13 @@ soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes (§49 Abs.1
 - b) des Tabak-, Salz- und Alkoholmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12056840","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40013934","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 §3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im §1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im §2 lit.a angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art. (2) Zu den Nebenansprüchen gehören insbesondere
 - a) die Abgabenerhöhungen,
-- b) der Verspätungszuschlag,
+- b) der Verspätungszuschlag und die Anspruchszinsen,
 - c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs- und Ordnungs- und Mutwillensstrafen sowie die Kosten der Ersatzvornahme,
-- d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, der Säumniszuschlag und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
+- d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, die Säumniszuschläge und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
 (3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Bundesabgabenordnung sowie alle Abgaben im Sinn des Abs.1 und Monopole (§2 lit.b) regelnden oder sichernden unmittelbar wirksamen Rechtsvorschriften der Europäischen Union und Bundesgesetze.
 (4) Die von den Abgabenbehörden des Bundes zu Beiträgen zu erhebenden Nebenansprüche sind Einnahmen des Bundes.
 (5) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
@@ -352,7 +352,7 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 §48. Das Bundesministerium für Finanzen kann bei Abgabepflichtigen, die der Abgabenhoheit mehrerer Staaten unterliegen, soweit dies zur Ausgleichung der in- und ausländischen Besteuerung oder zur Erzielung einer den Grundsätzen der Gegenseitigkeit entsprechenden Behandlung erforderlich ist, anordnen, bestimmte Gegenstände der Abgabenerhebung ganz oder teilweise aus der Abgabepflicht auszuscheiden oder ausländische, auf solche Gegenstände entfallende Abgaben ganz oder teilweise auf die inländischen Abgaben anzurechnen.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR12043821","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 48a","id":"NOR40013937","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **E. Abgabenrechtliche Geheimhaltungspflicht.**
 §48a. (1) Im Zusammenhang mit der Durchführung von Abgabenverfahren, Monopolverfahren (§2 lit.b) oder Finanzstrafverfahren besteht die Verpflichtung zur abgabenrechtlichen Geheimhaltung.
@@ -364,7 +364,7 @@ unbefugt offenbart oder verwertet.
 (3) Jemand anderer als die im Abs.2 genannten Personen verletzt die abgabenrechtliche Geheimhaltungspflicht, wenn er der Öffentlichkeit unbekannte Verhältnisse oder Umstände eines anderen, die ihm ausschließlich
 - a) durch seine Tätigkeit als Sachverständiger oder als dessen Hilfskraft in einem Abgaben- oder Monopolverfahren oder in einem Finanzstrafverfahren,
 - b) aus Akten eines Abgaben- oder Monopolverfahrens oder eines Finanzstrafverfahrens oder
-- c) durch seine Mitwirkung bei der Personenstands- und Betriebsaufnahme (§§117 und 118)
+- c) durch seine Mitwirkung bei der Personenstands- und Betriebsaufnahme
 anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 (4) Die Offenbarung oder Verwertung von Verhältnissen oder Umständen ist befugt,
 - a) wenn sie der Durchführung eines Abgaben- oder Monopolverfahrens oder eines Finanzstrafverfahrens dient,
@@ -446,12 +446,10 @@ A. Abgabenbehörden.
 §56. Für die Erhebung der Abgaben vom Einkommen und Vermögen natürlicher Personen, die im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt (§26) haben (beschränkt Steuerpflichtige), ist das Finanzamt örtlich zuständig, in dessen Bereich sich Vermögen des Abgabepflichtigen befindet; trifft dies für mehrere Finanzämter zu, so ist das Finanzamt zuständig, in dessen Bereich sich der wertvollste Teil des Vermögens befindet. Hat der Abgabepflichtige im Inland kein Vermögen, so ist das Finanzamt örtlich zuständig, in dessen Bereich die gewerbliche oder berufliche Tätigkeit im Inland vorwiegend ausgeübt oder verwertet wird oder worden ist. Für den Steuerabzug gelten die Zuständigkeitsbestimmungen der §§57 und 59.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12043725","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 57","id":"NOR40013945","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§57. (1) In Angelegenheiten des Steuerabzuges vom Arbeitslohn ist das Wohnsitzfinanzamt des Arbeitnehmers für die nicht den Gemeinden obliegenden Eintragungen in die Lohnsteuerkarten und für die Durchführung des Jahresausgleiches örtlich zuständig, soweit diese nicht dem Arbeitgeber übertragen ist. Die Zuständigkeit für die Erlassung von Freibetragsbescheiden und damit zusammenhängender Mitteilungen zur Vorlage beim Arbeitgeber richtet sich nach §55 Abs.1 bis 4. Für alle übrigen den Steuerabzug vom Arbeitslohn betreffenden abgabenbehördlichen Amtshandlungen ist das Finanzamt der Betriebsstätte im Sinne der Vorschriften über den Steuerabzug vom Arbeitslohn örtlich zuständig.
-(2) In Angelegenheiten der Beiträge der Dienstgeber zu dem nach den Vorschriften über den Familienlastenausgleich bestehenden Ausgleichsfonds ist das Finanzamt der Betriebsstätte (Abs.1) örtlich zuständig.
-(3) Hinsichtlich der im §26 Abs.3 genannten Personen, die im Inland keinen Wohnsitz haben, ist das für den Auslandsbeamten zuständige Finanzamt der Betriebsstätte (Abs.1) für die Amtshandlungen örtlich zuständig, die ansonsten nach Abs.1 dem Wohnsitzfinanzamt obliegen würden.
-(4) In Angelegenheiten des Abs.1 erster und zweiter Satz können Anbringen auf Einleitung eines Verfahrens auch bei jenem Finanzamt, das selbst oder als dessen Hilfsstelle eine Gemeinde die Lohnsteuerkarte für den Zeitraum, auf den sich das Anbringen bezieht, ausgeschrieben hat, sowie bei jedem Finanzamt, in dessen Bereich sich ein Wohnsitz des Abgabepflichtigen befindet, eingebracht werden.
+§57. (1) In Angelegenheiten des Steuerabzuges vom Arbeitslohn und der Dienstgeberbeiträge gemäß den §§41 ff Familienlastenausgleichsgesetz1967 ist das Finanzamt der Betriebsstätte im Sinne des §81 EStG1988 örtlich zuständig.
+(2) Die Zuständigkeit für die Erlassung von Freibetragsbescheiden (§63 EStG1988) und damit zusammenhängenden Mitteilungen zur Vorlage beim Arbeitgeber richtet sich nach §55 Abs.1 bis 4.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12043831","since":"1962-01-01"} -->
@@ -530,10 +528,11 @@ A. Abgabenbehörden.
 Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sinngemäß anzuwenden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12043844","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 71","id":"NOR40013946","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§71. (1) An Stelle des örtlich zuständigen Finanz(Zoll)amtes kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung oder Beschleunigung des Verfahrens, für die Erhebung einer Abgabe ein anderes sachlich zuständiges Finanz(Zoll)amt bestimmt werden, sofern nicht überwiegende Interessen des Abgabepflichtigen entgegenstehen.
+§71. (1) An Stelle des örtlich zuständigen Finanz(Zoll)amtes kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung oder Beschleunigung des Verfahrens, für die Erhebung einer Abgabe ein anderes sachlich zuständiges Finanz(Zoll)amt bestimmt werden, sofern nicht überwiegende Interessen der Partei entgegenstehen.
 (2) Die Verfügung gemäß Abs.1 trifft die den beteiligten Ämtern gemeinsame Oberbehörde.
+(3) Die Verfügung gemäß Abs.1 kann auch vom örtlich zuständigen Finanz(Zoll)amt erlassen werden, wenn die Partei und das Finanz(Zoll) amt, das zuständig werden soll, der Zuständigkeitsübertragung schriftlich zugestimmt haben.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12043845","since":"1980-04-19"} -->
@@ -864,22 +863,6 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 § 116. (1) Sofern die Abgabenvorschriften nicht anderes bestimmen, sind die Abgabenbehörden berechtigt, im Ermittlungsverfahren auftauchende Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen (§§ 21 und 22) und diese Beurteilung ihrem Bescheid zugrunde zu legen.
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
-## § 117
-<!-- {"label":"§ 117","id":"NOR12043890","since":"1984-12-22"} -->
-
-**B. Personenstands- und Betriebsaufnahme.**
-§117. (1) Zur Erfassung von Personen und Unternehmen, die bundesrechtlich geregelten Abgaben unterliegen, hat alle fünf Jahre eine Personenstands- und Betriebsaufnahme stattzufinden.
-(2) Die Durchführung der Personenstands- und Betriebsaufnahme obliegt den Gemeindebehörden. Sie werden dabei als Hilfsstellen der Finanzämter tätig und haben in dieser Hinsicht die gleichen Befugnisse wie die Finanzämter.
-(3) Die Gemeindebehörden sind berechtigt, mit der Personenstands- und Betriebsaufnahme besondere Erhebungen zu verbinden, die gemeindlichen Zwecken dienen. Für solche Erhebungen gilt Abs.2 zweiter Satz nicht.
-
-## § 118
-<!-- {"label":"§ 118","id":"NOR12043891","since":"1980-04-19"} -->
-
-§118. (1) Die Liegenschaftseigentümer, die Nutzungsberechtigten und deren Vertreter haben bei der Durchführung der Personenstands- und Betriebsaufnahme Hilfe zu leisten. Sie haben insbesondere die Personen anzugeben, die auf dem Grundstück eine Wohnung, eine Betriebsstätte oder sonstige Betriebsräume haben.
-(2) Die Haushaltsvorstände haben über sich und über die zu ihrem Haushalt gehörigen Personen die in den amtlichen Vordrucken (Haushaltslisten) verlangten Angaben über abgabenrechtlich maßgebende Umstände (insbesondere über Namen, Geburtsdatum, Familienstand, Wohnsitz, Erwerbstätigkeit, Betriebsstätten) zu machen. Ferner ist in die Haushaltslisten eine Frage nach dem Religionsbekenntnis aufzunehmen. Über die in den Haushaltslisten gemachten Angaben betreffend Namen, Geburtsdatum, Familienstand, Religionsbekenntnis, Wohnsitz (einschließlich allfälliger Änderungen) und Erwerbstätigkeit hat die Gemeindebehörde den gesetzlich anerkannten Religionsgesellschaften auf Verlangen Auskunft zu erteilen; diese Auskunftspflicht kann auch einvernehmlich durch Übermittlung von maschinell lesbaren Datenträgern erfüllt werden, wenn sichergestellt ist, daß nur die dieser Pflicht unterliegenden Daten übermittelt werden.
-(3) Wohnungsinhaber sind zur Bekanntgabe der Vor- und Zunamen der in der Wohnung wohnhaften Personen verpflichtet, die nicht zu ihrem Haushalt gehören.
-(4) Die Inhaber von Betriebsräumen haben über den Betrieb, der in diesen Räumen ausgeübt wird, insbesondere über Art und Umfang des Betriebes, die in den amtlichen Vordrucken verlangten Angaben zu machen.
-
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12043892","since":"1962-01-01"} -->
 
@@ -966,9 +949,10 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 § 130. Sonstige Buchführungs- und Aufzeichnungspflichten werden durch die Bestimmungen der §§ 127 bis 129 nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12057373","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 131","id":"NOR40013951","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§131. (1) Unbeschadet anderer gesetzlicher Anordnungen sind Bücher, die gemäß den §§124 oder 125 zu führen sind oder ohne gesetzliche Verpflichtung geführt werden, und Aufzeichnungen der in den §§126 bis 130 bezeichneten Art im Inland zu führen. Eine danach gegebene Verpflichtung zur Führung von Büchern oder Aufzeichnungen im Inland entfällt hinsichtlich jener Vorgänge, die einem im Ausland gelegenen Betrieb oder einer im Ausland gelegenen Betriebsstätte zuzuordnen sind, wenn hierüber im Ausland entsprechende Bücher oder Aufzeichnungen geführt werden und durch allenfalls notwendige Anpassungsmaßnahmen die Einhaltung der für die Erhebung von Abgaben bedeutsamen Vorschriften gewährleistet ist; soweit eine Verpflichtung zur Einsichtgewährung besteht, sind derartige Bücher oder Aufzeichnungen über Verlangen der Abgabenbehörde innerhalb angemessen festzusetzender Frist in das Inland zu bringen. Falls dies nach dem Recht des Staates, in dem diese Bücher oder Aufzeichnungen geführt werden, nicht zulässig ist, genügt die Beibringung urschriftgetreuer Wiedergaben. Bücher oder Aufzeichnungen brauchen ferner insoweit nicht im Inland geführt zu werden, als das für die Erhebung der Umsatzsteuer zuständige Finanzamt für den Einzelfall über Antrag die Führung im Ausland bewilligt hat. Die Bewilligung darf sich nur auf solche Bücher oder Aufzeichnungen erstrecken, die im Anschluß an im Inland geführte Grundaufzeichnungen geführt werden. Dabei muß gewährleistet sein, daß die Erforschung der für die Erhebung der Abgaben wesentlichen tatsächlichen und rechtlichen Verhältnisse ohne Erschwernisse möglich ist. Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnungen sowie für die ohne gesetzliche Verpflichtung geführten Bücher gelten insbesondere die folgenden Vorschriften:
+§131. (1) Bücher, die gemäß den §§124 oder 125 zu führen sind oder die ohne gesetzliche Verpflichtung geführt werden, und Aufzeichnungen der in den §§126 bis 128 bezeichneten Art dürfen, wenn nicht anderes gesetzlich angeordnet ist, auch im Ausland geführt werden. Derartige Bücher und Aufzeichnungen sind auf Verlangen der Abgabenbehörde innerhalb angemessen festzusetzender Frist in das Inland zu bringen. Den Büchern und Aufzeichnungen zu Grunde zu legende Grundaufzeichnungen sind, wenn sie im Ausland geführt werden, innerhalb angemessener Frist in das Inland zu bringen und im Inland aufzubewahren; diese Verpflichtung entfällt hinsichtlich jener Vorgänge, die einem im Ausland gelegenen Betrieb, einer im Ausland gelegenen Betriebsstätte oder einem im Ausland gelegenen Grundbesitz zuzuordnen sind. Es muss gewährleistet sein, dass auch bei Führung der Bücher und Aufzeichnungen im Ausland die Erforschung der für die Erhebung der Abgaben wesentlichen tatsächlichen und rechtlichen Verhältnisse ohne Erschwernisse möglich ist.
+Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnungen sowie für die ohne gesetzliche Verpflichtung geführten Bücher gelten insbesondere die folgenden Vorschriften:
 - 1. Sie sollen in einer lebenden Sprache und mit den Schriftzeichen einer solchen geführt werden. Soweit Bücher und Aufzeichnungen nicht in einer für den Abgabepflichtigen im Abgabenverfahren zugelassenen Amtssprache geführt werden, hat der Abgabepflichtige auf Verlangen der Abgabenbehörde eine beglaubigte Übersetzung der vorgelegten Kontoauszüge, Bilanzabschriften oder Belege beizubringen. Soweit es für die Durchführung einer abgabenbehördlichen Prüfung (§§147 bis 153) erforderlich ist, hat der Abgabepflichtige auf seine Kosten für die Übersetzung der eingesehenen Bücher und Aufzeichnungen in eine für ihn zugelassene Amtssprache Sorge zu tragen; hiebei genügt die Beistellung eines geeigneten Dolmetschers.
 - 2. Die Eintragungen sollen der Zeitfolge nach geordnet, vollständig, richtig und zeitgerecht vorgenommen werden. Die Vornahme von Eintragungen für einen Kalendermonat in die für Zwecke der Erhebung der Abgaben vom Umsatz, Einkommen und Ertrag, ausgenommen Abzugssteuern, zu führenden Bücher und Aufzeichnungen ist zeitgerecht, wenn sie spätestens einen Monat und 15 Tage nach Ablauf des Kalendermonats erfolgt. An die Stelle des Kalendermonats tritt das Kalendervierteljahr, wenn dieses auf Grund umsatzsteuerrechtlicher Vorschriften für den Abgabenpflichtigen Voranmeldungszeitraum ist. Soweit nach §§124 oder 125 eine Verpflichtung zur Führung von Büchern besteht oder soweit ohne gesetzliche Verpflichtung Bücher geführt werden, sollen Bareingänge und Barausgänge, in allen übrigen Fällen die Bareinnahmen und Barausgaben täglich in geeigneter Weise festgehalten werden.
 - 3. Die Bezeichnung der Konten und Bücher soll erkennen lassen, welche Geschäftsvorgänge auf diesen Konten (in diesen Büchern) verzeichnet werden. Konten, die den Verkehr mit Geschäftsfreunden verzeichnen, sollen die Namen und Anschriften der Geschäftsfreunde ausweisen.
@@ -986,11 +970,11 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 (3) Wer Aufbewahrungen in Form des Abs. 2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12043907","since":"1962-01-01"} -->
+<!-- {"label":"§ 133","id":"NOR40013952","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **4. Abgabenerklärungen.**
 §133. (1) Die Abgabenvorschriften bestimmen, wer zur Einreichung einer Abgabenerklärung verpflichtet ist. Zur Einreichung ist ferner verpflichtet, wer hiezu von der Abgabenbehörde aufgefordert wird. Die Aufforderung kann auch durch Zusendung von Vordrucken der Abgabenerklärungen erfolgen.
-(2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben.
+(2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. In Abgabenerklärungen ist, wenn dies im Vordruck vorgesehen ist, die Versicherungsnummer (§31 Abs.4 Z1 ASVG) anzugeben.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12043908","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
@@ -1477,6 +1461,18 @@ C. Steuermeßbeträge.
 (2) Für die Selbstberechnung von Abgaben (§201) gilt Abs.1 sinngemäß.
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§202), gilt Abs.1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
+## § 205
+<!-- {"label":"§ 205","id":"NOR40013953","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs.3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1.Juli des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
+- a) Aufhebungen von Abgabenbescheiden,
+- b) Bescheiden, die aussprechen, dass eine Veranlagung unterbleibt,
+- c) auf Grund völkerrechtlicher Verträge oder gemäß §240 Abs.3 erlassenen Rückzahlungsbescheiden.
+(2) Die Anspruchszinsen betragen pro Jahr 2% über dem Basiszinssatz. Anspruchszinsen, die den Betrag von 20Euro nicht erreichen, sind nicht festzusetzen. Anspruchszinsen sind für einen Zeitraum von höchstens 42 Monaten festzusetzen.
+(3) Der Abgabepflichtige kann, auch wiederholt, auf Einkommensteuer oder Körperschaftsteuer Anzahlungen dem Finanzamt bekannt geben. Anzahlungen sowie Mehrbeträge zu bisher bekannt gegebenen Anzahlungen gelten für die Verrechnung nach §214 am Tag der jeweiligen Bekanntgabe als fällig. Wird eine Anzahlung in gegenüber der bisher bekannt gegebenen Anzahlung verminderter Höhe bekannt gegeben, so wirkt die hieraus entstehende, auf die bisherige Anzahlung zu verrechnende Gutschrift auf den Tag der Bekanntgabe der verminderten Anzahlung zurück. Entrichtete Anzahlungen sind auf die Einkommensteuer- bzw. Körperschaftsteuerschuld höchstens im Ausmaß der Nachforderung zu verrechnen. Soweit keine solche Verrechnung zu erfolgen hat, sind die Anzahlungen gutzuschreiben; die Gutschrift wird mit Bekanntgabe des im Abs.1 genannten Bescheides wirksam. Mit Ablauf des Zeitraumes des Abs.2 dritter Satz sind noch nicht verrechnete und nicht bereits gutgeschriebene Anzahlungen gutzuschreiben.
+(4) Die Bemessungsgrundlage für Anspruchszinsen zu Lasten des Abgabepflichtigen (Nachforderungszinsen) wird durch Anzahlungen in ihrer jeweils maßgeblichen Höhe vermindert. Anzahlungen (Abs.3) mindern die Bemessungsgrundlage für die Anspruchszinsen nur insoweit, als sie entrichtet sind.
+(5) Differenzbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen (Gutschriftszinsen), als die nach Abs.1 gegenüberzustellenden Beträge entrichtet sind.
+
 ## § 206
 <!-- {"label":"§ 206","id":"NOR12050431","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
@@ -1486,11 +1482,11 @@ C. Steuermeßbeträge.
 - c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12056848","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 207","id":"NOR40013955","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **E. Verjährung.**
 §207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
-(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes1957, weiters bei den Gebühren gemäß §17a des Verfassungsgerichtshofgesetzes1953 und §24 des Verwaltungsgerichtshofgesetzes1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Bei hinterzogenen Abgaben beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag oder Abgabenerhöhungen anzufordern, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
+(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes1957, weiters bei den Gebühren gemäß §17a des Verfassungsgerichtshofgesetzes1953 und §24 des Verwaltungsgerichtshofgesetzes1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Bei hinterzogenen Abgaben beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag, Anspruchszinsen oder Abgabenerhöhungen festzusetzen, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
 (3) Das Recht zur Verhängung von Zwangs-, Ordnungs- und Mutwillensstrafen sowie zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
 (4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben verjährt in fünf Jahren.
 
@@ -1518,18 +1514,18 @@ C. Steuermeßbeträge.
 (2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des §304 eingebracht wurde.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12054069","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 210","id":"NOR40013957","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-6. ABSCHNITT.
-Einhebung der Abgaben.
-A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
-1. Fälligkeit und Entrichtung.
-§210. (1) Abgaben werden unbeschadet der in Abgabenvorschriften getroffenen besonderen Regelungen mit Ablauf eines Monates nach Bekanntgabe (§97) des Abgabenbescheides fällig. Wenn bei mündlicher Verkündung eines Bescheides auch eine schriftliche Ausfertigung zuzustellen ist, wird die Monatsfrist erst mit der Zustellung der schriftlichen Ausfertigung in Lauf gesetzt.
-(2) Wird ein Bescheid, der eine sonstige Gutschrift (§213 Abs.1) zur Folge hatte, ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben, so ist die sich hiedurch ergebende, dem Gegenstand des aufgehobenen Bescheides zuzuordnende Abgabenschuldigkeit am Tag der Aufhebung fällig. Für die Entrichtung einer solchen Abgabenschuldigkeit steht jedoch eine Nachfrist von einem Monat zu.
-(3) Werden Abgaben, ausgenommen Eingangs- oder Ausgangsabgaben, an einem Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24.Dezember fällig, so gilt als Fälligkeitstag der nächste Tag, der nicht einer der vorgenannten Tage ist.
+**6. ABSCHNITT.**
+**Einhebung der Abgaben.**
+**A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.**
+**1. Fälligkeit und Entrichtung.**
+§ 210. (1) Abgaben werden unbeschadet der in Abgabenvorschriften getroffenen besonderen Regelungen mit Ablauf eines Monates nach Bekanntgabe (§ 97) des Abgabenbescheides fällig. Wenn bei mündlicher Verkündung eines Bescheides auch eine schriftliche Ausfertigung zuzustellen ist, wird die Monatsfrist erst mit der Zustellung der schriftlichen Ausfertigung in Lauf gesetzt.
+(2) Wird ein Bescheid, der eine sonstige Gutschrift (§ 213 Abs. 1) zur Folge hatte, ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben, so ist die sich hiedurch ergebende, dem Gegenstand des aufgehobenen Bescheides zuzuordnende Abgabenschuldigkeit am Tag der Aufhebung fällig. Für die Entrichtung einer solchen Abgabenschuldigkeit steht jedoch eine Nachfrist von einem Monat zu.
+(3) Werden Abgaben, ausgenommen Eingangs- oder Ausgangsabgaben, an einem Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24. Dezember fällig, so gilt als Fälligkeitstag der nächste Tag, der nicht einer der vorgenannten Tage ist.
 (4) Werden Abgaben, ausgenommen Nebenansprüche, später als einen Monat vor ihrer Fälligkeit festgesetzt, so steht dem Abgabepflichtigen für die Entrichtung der Abgabennachforderung eine Nachfrist von einem Monat ab der Bekanntgabe des maßgeblichen Bescheides zu.
-(5) In den im §228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit steht dem Abgabepflichtigen für deren Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe der Umbuchung, Rückzahlung oder Richtigstellung der Gebarung zu.
-(6) (Anm.: aufgehoben durch BGBl. Nr.681/1994)
+(5) In den im § 228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit steht dem Abgabepflichtigen für deren Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe der Umbuchung, Rückzahlung oder Richtigstellung der Gebarung zu.
+(6) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß § 214 auf diese andere Abgabenschuldigkeit erfolgte, steht dem Abgabepflichtigen für die Entrichtung der erstgenannten Abgabe eine Nachfrist bis zum Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben zu.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12055713","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
@@ -1550,20 +1546,19 @@ A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12052925","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 212","id":"NOR40013960","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 §212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§213), erstrecken.
 (2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 10000
 S übersteigen, sind,
-- a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§230 Abs.3 oder 4) oder
+- a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden dürfen (§230 Abs.3) oder
 - b) soweit infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt,
-Stundungszinsen in Höhe von vier Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
-(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§294), so ist für die Entrichtung des noch aushaftenden
-Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
+Stundungszinsen in Höhe von vier Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
+(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§294), so steht dem Abgabepflichtigen für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von einem Monat ab Bekanntgabe des Widerrufsbescheides zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des das Ansuchen erledigenden Bescheides zu. Dies gilt - abgesehen von Fällen des Abs.4 - nicht für innerhalb der Nachfristen des ersten oder zweiten Satzes eingebrachte Ansuchen um Zahlungserleichterungen.
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf Anträge auf Entscheidung über solche Berufungen durch die Abgabenbehörde zweiter Instanz (§276) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR12054070","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 212a","id":"NOR40013972","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 §212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
@@ -1584,7 +1579,7 @@ Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichteru
 - d) nach Einbringen des Antrages auf Aussetzung oder
 - e) innerhalb eines Monats vor Ablauf der Frist des Abs.7
 erfolgte.
-(7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs.5) oder eines die Aussetzung betreffenden Bescheides gemäß §294 zu.
+(7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs.5) oder eines die Aussetzung betreffenden Bescheides gemäß §294 zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebrachten Antrag auf Aussetzung der Einhebung nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des den Antrag erledigenden Bescheides zu.
 (8) Zur Entrichtung oder Tilgung von Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, dürfen Zahlungen, sonstige Gutschriften (§213 Abs.1) sowie Guthaben (§215 Abs.4) nur auf Verlangen des Abgabepflichtigen verwendet werden. Hiebei ist §214 Abs.4 sinngemäß anzuwenden, wenn bei Bekanntgabe des Verwendungszweckes auf den Umstand der Aussetzung der Einhebung der zu entrichtenden oder zu tilgenden Abgabenschuldigkeit ausdrücklich hingewiesen wurde.
 (9) Für Abgabenschuldigkeiten sind
 - a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§230 Abs.6) oder
@@ -1601,7 +1596,7 @@ Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Zinsfu�
 (5) In den Fällen des § 19 Abs. 2 ist die Gebarung der Abgaben der Personenvereinigung (Personengemeinschaft) auch nach erfolgter Beendigung zusammengefaßt zu verbuchen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR12043729","since":"1989-01-01","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 214","id":"NOR40013974","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 §214. (1) In den Fällen einer zusammengefaßten Verbuchung der Gebarung sind Zahlungen und sonstige Gutschriften, soweit im folgenden nicht anderes bestimmt ist, auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten zu verrechnen; an die Stelle des Fälligkeitstages hat der davon abweichende zuletzt maßgebliche gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungstermin zu treten. Haben mehrere Abgabenschuldigkeiten denselben Fälligkeitstag oder denselben davon abweichenden Zahlungstermin und reicht ein zu verrechnender Betrag zur Tilgung aller gleichzeitig zu entrichtenden Abgabenschuldigkeiten nicht aus, so hat die Verrechnung bei demselben Zahlungstermin auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten und bei demselben Fälligkeitstag auf die früher verbuchten Abgabenschuldigkeiten zu erfolgen. Die Verbuchung von Abgabenschuldigkeiten ist ohne unnötigen Aufschub und in einer von sachlichen Gesichtspunkten bestimmten Reihenfolge vorzunehmen.
 (2) In den Fällen einer gemäß §201 letzter Satz zusammengefaßten Festsetzung von Abgaben gilt Abs.1 mit der Maßgabe, daß als Fälligkeitstag der gesamten Abgabennachforderung der Fälligkeitstag der jüngsten zusammengefaßt festgesetzten Abgabenschuldigkeit anzusehen ist.
@@ -1611,9 +1606,11 @@ Eine Verrechnung auf Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, darf
 - a) Abgabenschuldigkeiten betreffen, deren Höhe nach den Abgabenvorschriften vom Abgabepflichtigen selbst berechnet wurde, oder
 - b) die in Abgabenvorschriften vorgesehene Abfuhr einbehaltener Abgabenbeträge betreffen, oder
 - c) Abgabenschuldigkeiten betreffen, die auf Grund einer Selbstanzeige festgesetzt wurden, oder
-- d) im Finanzstrafverfahren verhängte Geldstrafen und Wertersätze oder sonstige hiebei angefallene Geldansprüche betreffen.
+- d) im Finanzstrafverfahren verhängte Geldstrafen und Wertersätze oder sonstige hiebei angefallene Geldansprüche betreffen, oder
+- e) Einkommensteuer, Körperschaftsteuer und Anzahlungen (§205 Abs.3) betreffen.
 Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im Zusammenhang mit einer in den Abgabenvorschriften vorgesehenen Selbstbemessung oder Einbehaltung und Abfuhr von Abgaben entstehen.
-(5) Wurde eine Verrechnungsweisung im Sinn des Abs.4 lit.a oder b erteilt und wurde hiebei irrtümlich eine unrichtige Abgabenart oder ein unrichtiger Zeitraum angegeben, so sind über Antrag die Rechtsfolgen der irrtümlich erteilten Verrechnungsweisung aufzuheben oder nicht herbeizuführen; dies gilt nicht für die vor der Antragstellung durchgeführten Einbringungsmaßnahmen und die im Zusammenhang mit diesen angefallenen Nebengebühren. Der Antrag kann nur binnen zwei Monaten ab Erteilung der unrichtigen Verrechnungsweisung gestellt werden.
+(5) Wurde eine Verrechnungsweisung im Sinn des Abs.4 erteilt und wurde hiebei irrtümlich eine unrichtige Abgabenart oder ein unrichtiger Zeitraum angegeben, so sind über Antrag die Rechtsfolgen der irrtümlich erteilten Verrechnungsweisung aufzuheben oder nicht herbeizuführen; dies gilt nicht für die vor der Antragstellung durchgeführten Einbringungsmaßnahmen und die im Zusammenhang mit diesen angefallenen Nebengebühren. Der Antrag kann nur binnen drei Monaten ab Erteilung der unrichtigen Verrechnungsweisung gestellt werden.
+Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des §214 Abs.4 irrtümlich nicht erteilt wurde.
 (6) Zahlungen und sonstige Gutschriften, die unter Bezugnahme auf eine Mahnung oder im Zuge eines Vollstreckungsverfahrens erfolgen, sind in erster Linie auf die Abgabenschuldigkeiten zu verrechnen, die Gegenstand der Mahnung oder des Vollstreckungsverfahrens sind.
 (7) In den Fällen einer zusammengefaßten Verbuchung der Gebarung gemäß §213 Abs.4 sind Zahlungen für Rechnung eines Gesamtschuldners, der nicht alle zusammengefaßt verbuchten Abgaben schuldet, ausschließlich auf die ihn betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen, wenn auf dem Zahlungsbeleg ausdrücklich eine diesbezügliche Widmung verfügt wurde. Soweit sich durch nachträgliche Abänderung oder Aufhebung eines maßgeblichen Abgaben- oder Haftungsbescheides erweist, daß die für Rechnung eines Gesamtschuldners zu verrechnen gewesenen Beträge die Abgaben übersteigen, für die er in Anspruch zu nehmen war, ist der übersteigende Betrag durch Umbuchung aus der zusammengefaßten Verbuchung der Gebarung herauszulösen.
 (8) Eine sich aus einem Abgabenbescheid ergebende sonstige Gutschrift ist auf die den Gegenstand des Bescheides betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen; ein sodann noch verbleibender Teil der sonstigen Gutschrift ist für den Fall, daß der Abgabenbescheid die Festsetzung von Vorauszahlungen für einen kürzeren Zeitraum als ein Kalenderjahr zum Gegenstand hat, auf gleichartige, dasselbe Kalenderjahr betreffende ältere verbuchte Vorauszahlungsschuldigkeiten zu verrechnen. Wird ein Abgabenbescheid ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben oder wird durch Bescheid ausgesprochen, daß die Voraussetzungen für eine Abgabenfestsetzung nicht vorliegen, so ist eine sich daraus ergebende sonstige Gutschrift in gleicher Weise zu verrechnen.
@@ -1632,56 +1629,24 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 §216. Bestehen zwischen einem Abgabepflichtigen und der Abgabenbehörde Meinungsverschiedenheiten, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, so hat die Abgabenbehörde darüber auf Antrag zu entscheiden (Abrechnungsbescheid).
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR12054071","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 217","id":"NOR40013978","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-**2. Säumniszuschlag.**
-§217. (1) Wird eine Abgabe nicht spätestens am Fälligkeitstag entrichtet, so tritt mit Ablauf dieses Tages die Verpflichtung zur Entrichtung eines Säumniszuschlages ein, soweit der Eintritt dieser Verpflichtung nicht gemäß Abs.2 bis 6 oder §218 hinausgeschoben wird. Auf Nebengebühren der Abgaben (§3 Abs.2 lit.d) finden die Bestimmungen über den Säumniszuschlag keine Anwendung.
-(2) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß §214 auf diese andere Abgabenschuldigkeit erfolgte, tritt die Verpflichtung zur Entrichtung des Säumniszuschlages hinsichtlich der erstgenannten Abgabe erst mit Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben ein.
-(3) Beginnt eine gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungsfrist spätestens mit Ablauf des Fälligkeitstages oder einer sonst für die Entrichtung einer Abgabe zustehenden Frist, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der zuletzt endenden Zahlungsfrist ein.
-(4) Wird ein Bescheid, der eine sonstige Gutschrift zur Folge hatte, abgeändert oder in Verbindung mit einer gleichzeitigen Neufestsetzung der Abgabe aufgehoben und ist für die Entrichtung einer allfällig sich daraus ergebenden Abgabennachforderung eine Nachfrist gemäß §210 Abs.4 zuzuerkennen, so tritt hinsichtlich dieser Abgabennachforderung die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf dieser Nachfrist ein.
-(5) Bei Abgaben, deren Entrichtung nach den Abgabenvorschriften in Wertzeichen (Stempelmarken) vorgesehen ist, tritt die Verpflichtung zur Entrichtung des Säumniszuschlages nur insoweit ein, als die Abgabe nach ihrer Festsetzung (§203) nicht innerhalb der gemäß §210 Abs.4 zustehenden Nachfrist entrichtet wird.
-(6) In den im §228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der Nachfrist gemäß §210 Abs.5 ein.
-
-## § 218
-<!-- {"label":"§ 218","id":"NOR12050432","since":"1989-12-30"} -->
-
-§218. (1) Wird ein Ansuchen um Zahlungserleichterungen (§212 Abs.1) vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebracht und wird diesem Ansuchen stattgegeben, so tritt vor Ablauf des Zeitraumes, für den Zahlungserleichterungen bewilligt wurden, die Verpflichtung zur Entrichtung des Säumniszuschlages erst dann ein, wenn infolge eines Terminverlustes (§230 Abs.5) ein Rückstandsausweis (§229) ausgestellt wird. Ein Rückstandsausweis darf frühestens zwei Wochen nach Verständigung des Abgabepflichtigen vom Eintritt des Terminverlustes ausgestellt werden, wenn dieser auf andere Gründe als die Nichteinhaltung eines in der Bewilligung von Zahlungserleichterungen vorgesehenen Zahlungstermines zurückzuführen ist. Der Säumniszuschlag ist von der im Zeitpunkt der Ausstellung des Rückstandsausweises bestehenden, vom Terminverlust (§230 Abs.5) betroffenen Abgabenschuld zu entrichten. In den Rückstandsausweis ist neben der vom Terminverlust betroffenen Abgabenschuld auch der Säumniszuschlag aufzunehmen. Die Bestimmungen dieses Absatzes sind nicht anzuwenden, wenn es sich bei der Zahlungsfrist um eine Nachfrist gemäß Abs.2 oder §212 Abs.3 handelt.
-(2) Wird einem gemäß Abs.1 zeitgerecht eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben, so ist für die Zahlung der Abgabe eine Nachfrist von zwei Wochen zu setzen, mit deren ungenütztem Ablauf die Verpflichtung zur Entrichtung des Säumniszuschlages eintritt.
-(3) Wird eine Zahlungserleichterung, die auf Grund eines zeitgerecht eingebrachten Ansuchens bewilligt worden ist, nachträglich widerrufen (§294), so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der im §212 Abs.3 vorgesehenen Nachfrist ein.
-(4) Wird auf Grund eines vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebrachten Antrages die Aussetzung der Einhebung einer Abgabe (§212a Abs.1) bewilligt, so tritt die Verpflichtung zur Entrichtung eines Säumniszuschlages für den von der Bewilligung betroffenen Teil der Abgabe erst mit ungenütztem Ablauf der Frist des §212a Abs.7 ein.
-(5) Insoweit einem gemäß Abs.4 zeitgerecht eingebrachten Antrag auf Aussetzung der Einhebung nicht stattgegeben wird, tritt die Verpflichtung zur Entrichtung eines Säumniszuschlages erst ein, wenn die Abgabe nicht spätestens einen Monat nach Bekanntgabe des den Antrag erledigenden Bescheides entrichtet wird.
-(6) Wird vor dem Ende einer für die Entrichtung einer Abgabe zustehenden Frist ein Vollstreckungsbescheid (§230 Abs.7) erlassen, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf dieser Frist, spätestens jedoch zwei Wochen nach Erlassung des Vollstreckungsbescheides ein.
-
-## § 219
-<!-- {"label":"§ 219","id":"NOR12043994","since":"1962-01-01"} -->
-
-§219. Der Säumniszuschlag beträgt 2% des nicht zeitgerecht entrichteten Abgabenbetrages.
-
-## § 220
-<!-- {"label":"§ 220","id":"NOR12043995","since":"1986-01-01"} -->
-
-§220. (1) Der Säumniszuschlag wird im Zeitpunkt des Eintrittes der Verpflichtung zu seiner Entrichtung fällig.
-(2) Eine für eine Abgabe zustehende gesetzliche Zahlungsfrist gilt auch für den diese Abgabe betreffenden Säumniszuschlag.
-
-## § 221
-<!-- {"label":"§ 221","id":"NOR12056851","since":"1998-01-10"} -->
-
-§221. (1) Die Verpflichtung zur Entrichtung eines Säumniszuschlages entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung gemäß §213 mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefaßt verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24.Dezember nicht einzurechnen; sie beginnt in den Fällen des §211 Abs.2 und 3 erst mit Ablauf der dort genannten Frist.
-(2) Von der Festsetzung eines Säumniszuschlages ist abzusehen, wenn die hiefür maßgebliche Bemessungsgrundlage im Einzelfall 10000S nicht erreicht. Bei vom abgabenrechtlich Haftungspflichtigen selbst zu berechnenden und zum selben Fälligkeitstag zu entrichtenden Abgaben derselben Art ist für die Anwendung des ersten Satzes die Summe der Bemessungsgrundlagen dieser Abgaben maßgebend, soweit die Gebarung dieser Abgaben nicht getrennt voneinander zu verbuchen ist.
-
-## § 221a
-<!-- {"label":"§ 221a","id":"NOR12043711","since":"1987-07-18"} -->
-
-§221a. (1) Die bereits eingetretene Verpflichtung zur Entrichtung eines Säumniszuschlages entfällt, wenn sie
-- a) durch Nichteinhaltung einer im §218 Abs.1 letzter Satz genannten Nachfrist eingetreten ist und der Bescheid, mit dem diese Nachfrist gesetzt wurde, abgeändert oder aufgehoben wird, oder
-- b) durch einen Terminverlust infolge Nichteinhaltung eines durch Bewilligung von Zahlungserleichterungen eingeräumten Zahlungstermines eingetreten ist und dieser Bewilligungsbescheid nachträglich aufgehoben oder durch eine ganz oder teilweise stattgebende Berufungsentscheidung oder auf andere Weise mit vergleichbarem Ergebnis abgeändert wird.
-(2) Im Falle einer Abänderung oder Aufhebung eines Abgaben- oder Haftungsbescheides ist über Antrag des Abgabepflichtigen der Säumniszuschlag insoweit herabzusetzen, als er bei Erlassung des den Abgaben- oder Haftungsbescheid abändernden oder aufhebenden Bescheides vor Eintritt der Säumnis nicht angefallen wäre; hätte demgemäß der Säumniszuschlag zur Gänze wegzufallen, so ist der Bescheid, mit dem er festgesetzt wurde, aufzuheben. Dem Antrag ist nur stattzugeben, wenn er folgende Angaben enthält:
-- a) Bezeichnung des abgeänderten oder aufgehobenen Abgaben- oder Haftungsbescheides,
-- b) Bezeichnung des Bescheides, mit dem der Säumniszuschlag festgesetzt wurde, und
-- c) Bezeichnung des abändernden oder aufhebenden Bescheides.
-(3) Wurde eine Verrechnungsweisung im Sinn des §214 Abs.4 lit.a oder b irrtümlich nicht erteilt, so sind auf Antrag des Abgabepflichtigen jene die Säumniszuschläge betreffenden Rechtsfolgen herbeizuführen, die bei Erteilung der Verrechnungsweisung eingetreten wären. Der Antrag kann binnen zwei Monaten ab dem Zeitpunkt, in dem die Verrechnungsweisung zu erteilen gewesen wäre, gestellt werden.
-(4) Die Abs.1 bis 3 sind auf abgeschriebene Säumniszuschläge (§§235 und 236) nicht anzuwenden.
-(5) Abs.2 ist auf Bescheide über die Festsetzung von Vorauszahlungen nicht anzuwenden, wenn die Abänderung oder Aufhebung eines solchen Bescheides nicht auf Grund von Bestimmungen dieses Bundesgesetzes erfolgt.
+2. Säumniszuschläge
+§217. (1) Wird eine Abgabe, ausgenommen Nebengebühren (§3 Abs.2 lit.d), nicht spätestens am Fälligkeitstag entrichtet, so sind nach Maßgabe der folgenden Bestimmungen Säumniszuschläge zu entrichten.
+(2) Der erste Säumniszuschlag beträgt 2% des nicht zeitgerecht entrichteten Abgabenbetrages.
+(3) Ein zweiter Säumniszuschlag ist für eine Abgabe zu entrichten, soweit sie nicht spätestens drei Monate nach dem Eintritt ihrer Vollstreckbarkeit (§226) entrichtet ist. Ein dritter Säumniszuschlag ist für eine Abgabe zu entrichten, soweit sie nicht spätestens drei Monate nach dem Eintritt der Verpflichtung zur Entrichtung des zweiten Säumniszuschlages entrichtet ist. Der Säumniszuschlag beträgt jeweils 1% des zum maßgebenden Stichtag nicht entrichteten Abgabenbetrages. Die Dreimonatsfristen werden insoweit unterbrochen, als nach Abs.4 Anbringen oder Amtshandlungen der Verpflichtung zur Entrichtung von Säumniszuschlägen entgegenstehen. Diese Fristen beginnen mit Ablauf der sich aus Abs.4 ergebenden Zeiträume neu zu laufen.
+(4) Säumniszuschläge sind für Abgabenschuldigkeiten insoweit nicht zu entrichten, als
+- a) ihre Einhebung gemäß §212a ausgesetzt ist,
+- b) ihre Einbringung gemäß §230 Abs.2, 3, 5 oder 6 gehemmt ist,
+- c) ein Zahlungsaufschub im Sinn des §212 Abs.2 zweiter Satz nicht durch Ausstellung eines Rückstandsausweises (§229) als beendet gilt,
+- d) ihre Einbringung gemäß §231 ausgesetzt ist.
+(5) Die Verpflichtung zur Entrichtung eines Säumniszuschlages gemäß Abs.2 entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung gemäß §213 mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefasst verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24.Dezember nicht einzurechnen; sie beginnt in den Fällen des §211 Abs.2 und 3 erst mit dem Ablauf der dort genannten Frist.
+(6) Wird vor dem Ende einer für die Entrichtung einer Abgabe zustehenden Frist ein Vollstreckungsbescheid (§230 Abs.7) erlassen, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages gemäß Abs.2 erst mit dem ungenützten Ablauf dieser Frist, spätestens jedoch einen Monat nach Erlassung des Vollstreckungsbescheides ein und beginnt erst ab diesem Zeitpunkt die Dreimonatsfrist des Abs.3 erster Satz zu laufen.
+(7) Auf Antrag des Abgabepflichtigen sind Säumniszuschläge insoweit herabzusetzen bzw. nicht festzusetzen, als ihn an der Säumnis kein grobes Verschulden trifft, insbesondere insoweit bei nach Abgabenvorschriften selbst zu berechnenden Abgaben kein grobes Verschulden an der Unrichtigkeit der Selbstberechnung vorliegt.
+(8) Im Fall der nachträglichen Herabsetzung der Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen; dies gilt sinngemäß
+- a) für bei Veranlagung durch Anrechnung von Vorauszahlungen entstehende Gutschriften und
+- b) für Nachforderungszinsen (§205), soweit nachträglich dieselbe Abgabe betreffende Gutschriftszinsen festgesetzt werden.
+(9) Im Fall der nachträglichen rückwirkenden Zuerkennung oder Verlängerung von Zahlungsfristen hat auf Antrag des Abgabepflichtigen die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung der zuerkannten oder verlängerten Zahlungsfrist zu erfolgen.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40247346","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -1747,16 +1712,16 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 § 229. Als Grundlage für die Einbringung ist über die vollstreckbar gewordenen Abgabenschuldigkeiten ein Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Abgabepflichtigen, den Betrag der Abgabenschuld, zergliedert nach Abgabenschuldigkeiten, und den Vermerk zu enthalten, daß die Abgabenschuld vollstreckbar geworden ist (Vollstreckbarkeitsklausel). Der Rückstandsausweis ist Exekutionstitel für das finanzbehördliche und gerichtliche Vollstreckungsverfahren.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR12054073","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 230","id":"NOR40013979","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 2. Hemmung der Einbringung.
-§230. (1) Wenn eine vollstreckbar gewordene Abgabenschuldigkeit gemäß §227 eingemahnt werden muß, dürfen Einbringungsmaßnahmen erst nach ungenütztem Ablauf der Mahnfrist, bei Einziehung durch Postauftrag erst zwei Wochen nach Absendung des Postauftrages oder bei früherem Rücklangen des nicht eingelösten Postauftrages eingeleitet werden. Ferner dürfen, wenn die Abgabenbehörde eine Abgabenschuldigkeit einmahnt, ohne daß dies erforderlich gewesen wäre, innerhalb der Mahnfrist Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden.
-(2) Während einer gesetzlich zustehenden oder durch Bescheid zuerkannten Zahlungsfrist dürfen Einbringungsmaßnahmen nicht eingeleitet oder fortgesetzt werden. Dies gilt auch für Zeiträume, in denen gemäß §217 Abs.2 oder gemäß §218 Abs.5 der Eintritt der Verpflichtung zur Entrichtung eines Säumniszuschlages hinausgeschoben ist.
-(3) Wurde ein Ansuchen um Zahlungserleichterungen (§212 Abs.1) vor dem Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebracht, so dürfen Einbringungsmaßnahmen bis zur Erledigung des Ansuchens nicht eingeleitet werden; dies gilt nicht, wenn es sich bei der Zahlungsfrist um eine Nachfrist gemäß §§212 Abs.3 oder 218 Abs.2 handelt.
-(4) Wurde ein Ansuchen um Zahlungserleichterungen nach dem im Abs.3 bezeichneten Zeitpunkt eingebracht, so kann die Abgabenbehörde dem Ansuchen aufschiebende Wirkung hinsichtlich der Maßnahmen zur Einbringung zuerkennen; das gleiche gilt für einen Antrag gemäß §214 Abs.5.
-(5) Wurden Zahlungserleichterungen bewilligt, so dürfen Einbringungsmaßnahmen während der Dauer des Zahlungsaufschubes weder eingeleitet noch fortgesetzt werden. Erlischt eine gewährte Zahlungserleichterung infolge Nichteinhaltung eines Zahlungstermines oder infolge Nichterfüllung einer in den Bewilligungsbescheid aufgenommenen Bedingung (Terminverlust), so sind Einbringungsmaßnahmen hinsichtlich der gesamten vom Terminverlust betroffenen Abgabenschuld zulässig.
-(6) Wurde ein Antrag auf Aussetzung der Einhebung gestellt, so dürfen Einbringungsmaßnahmen hinsichtlich der davon nach Maßgabe des §212 a Abs.1, 2 lit.b und 3 letzter Satz betroffenen Abgaben bis zu seiner Erledigung weder eingeleitet noch fortgesetzt werden.
-(7) Kommen während der Zeit, in der gemäß Abs.1 bis 6 Einbringungsmaßnahmen nicht eingeleitet oder fortgesetzt werden dürfen Umstände hervor die die Einbringung einer Abgabe gefährden oder zu erschweren drohen, so dürfen Einbringungsmaßnahmen durchgeführt werden, wenn spätestens bei Vornahme der Vollstreckungshandlung ein Bescheid zugestellt wird, der die Gründe der Gefährdung oder Erschwerung der Einbringung anzugeben hat (Vollstreckungsbescheid). Mit der Zustellung dieses Bescheides treten bewilligte Zahlungserleichterungen außer Kraft.
+§ 230. (1) Wenn eine vollstreckbar gewordene Abgabenschuldigkeit gemäß § 227 eingemahnt werden muß, dürfen Einbringungsmaßnahmen erst nach ungenütztem Ablauf der Mahnfrist, bei Einziehung durch Postauftrag erst zwei Wochen nach Absendung des Postauftrages oder bei früherem Rücklangen des nicht eingelösten Postauftrages eingeleitet werden. Ferner dürfen, wenn die Abgabenbehörde eine Abgabenschuldigkeit einmahnt, ohne daß dies erforderlich gewesen wäre, innerhalb der Mahnfrist Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden.
+(2) Während einer gesetzlich zustehenden oder durch Bescheid zuerkannten Zahlungsfrist dürfen Einbringungsmaßnahmen nicht eingeleitet oder fortgesetzt werden.
+(3) Wurde ein Ansuchen um Zahlungserleichterungen (§ 212 Abs. 1) vor dem Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebracht, so dürfen Einbringungsmaßnahmen bis zur Erledigung des Ansuchens nicht eingeleitet werden; dies gilt nicht, wenn es sich bei der Zahlungsfrist um eine Nachfrist gemäß § 212 Abs. 3 erster oder zweiter Satz handelt.
+(4) Wurde ein Ansuchen um Zahlungserleichterungen nach dem im Abs. 3 bezeichneten Zeitpunkt eingebracht, so kann die Abgabenbehörde dem Ansuchen aufschiebende Wirkung hinsichtlich der Maßnahmen zur Einbringung zuerkennen; das gleiche gilt für einen Antrag gemäß § 214 Abs. 5.
+(5) Wurden Zahlungserleichterungen bewilligt, so dürfen Einbringungsmaßnahmen während der Dauer des Zahlungsaufschubes weder eingeleitet noch fortgesetzt werden. Erlischt eine gewährte Zahlungserleichterung infolge Nichteinhaltung eines Zahlungstermines oder infolge Nichterfüllung einer in den Bewilligungsbescheid aufgenommenen Bedingung (Terminverlust), so sind Einbringungsmaßnahmen hinsichtlich der gesamten vom Terminverlust betroffenen Abgabenschuld zulässig. Ist ein Terminverlust auf andere Gründe als die Nichteinhaltung eines in der Bewilligung von Zahlungserleichterungen vorgesehenen Zahlungstermines zurückzuführen, so darf ein Rückstandsausweis frühestens zwei Wochen nach Verständigung des Abgabepflichtigen vom Eintritt des Terminverlustes ausgestellt werden.
+(6) Wurde ein Antrag auf Aussetzung der Einhebung gestellt, so dürfen Einbringungsmaßnahmen hinsichtlich der davon nach Maßgabe des § 212 a Abs. 1, 2 lit. b und 3 letzter Satz betroffenen Abgaben bis zu seiner Erledigung weder eingeleitet noch fortgesetzt werden.
+(7) Kommen während der Zeit, in der gemäß Abs. 1 bis 6 Einbringungsmaßnahmen nicht eingeleitet oder fortgesetzt werden dürfen Umstände hervor die die Einbringung einer Abgabe gefährden oder zu erschweren drohen, so dürfen Einbringungsmaßnahmen durchgeführt werden, wenn spätestens bei Vornahme der Vollstreckungshandlung ein Bescheid zugestellt wird, der die Gründe der Gefährdung oder Erschwerung der Einbringung anzugeben hat (Vollstreckungsbescheid). Mit der Zustellung dieses Bescheides treten bewilligte Zahlungserleichterungen außer Kraft.
 
 ## § 231
 <!-- {"label":"§ 231","id":"NOR12044007","since":"1962-01-01"} -->
@@ -1783,12 +1748,12 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (2) Auf Grund eines Sicherstellungsauftrages hat das Gericht auf Antrag der Abgabenbehörde ohne Bescheinigung der Gefahr und ohne Sicherheitsleistung die Exekution zur Sicherstellung des Abgabenbetrages bis zu dessen Vollstreckbarkeit zu bewilligen. Der Sicherstellungsauftrag kann zusammen mit der Verständigung von der gerichtlichen Exekutionsbewilligung zugestellt werden.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR12044011","since":"1962-01-01"} -->
+<!-- {"label":"§ 235","id":"NOR40013980","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **E. Abschreibung (Löschung und Nachsicht) und Entlassung aus der Gesamtschuld.**
-§235. (1) Fällige Abgabenschuldigkeiten können von Amts wegen durch Abschreibung gelöscht werden, wenn alle Möglichkeiten der Einbringung erfolglos versucht worden oder Einbringungsmaßnahmen offenkundig aussichtslos sind und auf Grund der Sachlage nicht angenommen werden kann, daß sie zu einem späteren Zeitpunkt zu einem Erfolg führen werden.
+§ 235. (1) Fällige Abgabenschuldigkeiten können von Amts wegen durch Abschreibung gelöscht werden, wenn alle Möglichkeiten der Einbringung erfolglos versucht worden oder Einbringungsmaßnahmen offenkundig aussichtslos sind und auf Grund der Sachlage nicht angenommen werden kann, daß sie zu einem späteren Zeitpunkt zu einem Erfolg führen werden.
 (2) Durch die verfügte Abschreibung erlischt der Abgabenanspruch.
-(3) Wird die Abschreibung einer Abgabe widerrufen (§294), so lebt der Abgabenanspruch wieder auf. Für die Zahlung, die auf Grund des Widerrufes zu leisten ist, ist eine Frist von zwei Wochen zu setzen.
+(3) Wird die Abschreibung einer Abgabe widerrufen (§ 294), so lebt der Abgabenanspruch wieder auf. Für die Zahlung, die auf Grund des Widerrufes zu leisten ist, ist eine Frist von einem Monat zu setzen.
 
 ## § 236
 <!-- {"label":"§ 236","id":"NOR12044012","since":"1962-01-01"} -->
@@ -1798,10 +1763,10 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (3) Die Bestimmungen des §235 Abs.2 und 3 gelten auch für die Nachsicht von Abgabenschuldigkeiten.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR12044013","since":"1962-01-01"} -->
+<!-- {"label":"§ 237","id":"NOR40013981","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§237. (1) Auf Antrag eines Gesamtschuldners kann dieser aus der Gesamtschuld ganz oder zum Teil entlassen werden, wenn die Einhebung der Abgabenschuld bei diesem nach der Lage des Falles unbillig wäre. Durch diese Verfügung wird der Abgabenanspruch gegen die übrigen Gesamtschuldner nicht berührt.
-(2) Wird die Entlassung aus der Gesamtschuld widerrufen (§294), so lebt der Abgabenanspruch gegen den bisher aus der Gesamtschuld entlassenen Schuldner (Abs.1) wieder auf. Für die Zahlung, die auf Grund des Widerrufes zu leisten ist, ist eine Frist von zwei Wochen zu setzen.
+§ 237. (1) Auf Antrag eines Gesamtschuldners kann dieser aus der Gesamtschuld ganz oder zum Teil entlassen werden, wenn die Einhebung der Abgabenschuld bei diesem nach der Lage des Falles unbillig wäre. Durch diese Verfügung wird der Abgabenanspruch gegen die übrigen Gesamtschuldner nicht berührt.
+(2) Wird die Entlassung aus der Gesamtschuld widerrufen (§ 294), so lebt der Abgabenanspruch gegen den bisher aus der Gesamtschuld entlassenen Schuldner (Abs. 1) wieder auf. Für die Zahlung, die auf Grund des Widerrufes zu leisten ist, ist eine Frist von einem Monat zu setzen.
 
 ## § 238
 <!-- {"label":"§ 238","id":"NOR12043714","since":"1987-12-01","amended_by":"BGBl. Nr. 312/1987"} -->
@@ -1823,14 +1788,18 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (2) Die Abgabenbehörde kann den Rückzahlungsbetrag auf jenen Teil des Guthabens beschränken, der die der Höhe nach festgesetzten Abgabenschuldigkeiten übersteigt, die der Abgabepflichtige nicht später als drei Monate nach der Stellung des Rückzahlungsantrages zu entrichten haben wird.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12043732","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 240","id":"NOR40013982","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 §240. (1) Bei Abgaben, die für Rechnung eines Abgabepflichtigen ohne dessen Mitwirkung einzubehalten und abzuführen sind, ist der Abfuhrpflichtige berechtigt, während eines Kalenderjahres zu Unrecht einbehaltene Beträge bis zum Ablauf dieses Kalenderjahres auszugleichen oder auf Verlangen des Abgabepflichtigen zurückzuzahlen.
-(2) Die Fristbestimmung des Abs.1 gilt nicht für den Ausgleich oder die Rückzahlung von Lohnsteuerbeträgen auf Grund eines vom Arbeitgeber durchgeführten Jahresausgleiches.
-(3) Der Abgabepflichtige (Abs.1) kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, die Rückzahlung des zu Unrecht einbehaltenen Betrages beantragen, soweit nicht eine Rückzahlung oder ein Ausgleich gemäß Abs.1, im Wege des Jahresausgleiches oder im Wege der Veranlagung zu erfolgen hat oder bereits erfolgt ist. Der Antrag ist bei der Abgabenbehörde zu stellen, die für die Heranziehung des Abgabepflichtigen zu jener Abgabe zuständig ist, um deren Rückzahlung es sich handelt.
-(4) Wurde eine Eintragung auf der Lohnsteuerkarte erst nach Einbehaltung der Lohnsteuer für den letzten Lohnzahlungszeitraum eines Kalenderjahres bewirkt, so gilt die Lohnsteuer auch insoweit als im Sinn des Abs.3 zu Unrecht einbehalten, als sie jenen Betrag übersteigt, der nach dem letztgültigen Stand der Eintragungen auf der Lohnsteuerkarte einzubehalten gewesen wäre.
-(5) Abs.4 ist sinngemäß anzuwenden, wenn ein Jahresausgleich vom Arbeitgeber bereits durchgeführt worden ist.
-(6) Nimmt auf Grund einkommensteuerrechtlicher Vorschriften ein Sozialversicherungsträger oder ein früherer Arbeitgeber des Abgabepflichtigen auf dessen Veranlassung den gemeinsamen Lohnsteuerabzug von der Summe zweier oder mehrerer Bezüge, Vorteile und Pensionen vor, so gilt die Lohnsteuer auch insoweit als im Sinn des Abs.3 zu Unrecht einbehalten, als sie die Summe jener Beträge, die bei getrennter Lohnsteuerberechnung von den einzelnen Bezügen, Vorteilen und Pensionen einzubehalten gewesen wären, zuzüglich des Betrages, der sich auf Grund eines allfälligen Jahresausgleiches von Amts wegen ergeben hätte, übersteigt.
+(2) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
+(3) Auf Antrag des Abgabepflichtigen (Abs.1) hat die Rückzahlung des zu Unrecht einbehaltenen Betrages insoweit zu erfolgen, als nicht
+- a) eine Rückzahlung oder ein Ausgleich gemäß Abs.1 erfolgt ist,
+- b) ein Ausgleich im Wege der Veranlagung erfolgt ist,
+- c) ein Ausgleich im Wege der Veranlagung zu erfolgen hat oder im Fall eines Antrages auf Veranlagung zu erfolgen hätte.
+Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden.
+(4) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
+(5) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
+(6) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12044017","since":"1962-01-01"} -->
@@ -2332,13 +2301,13 @@ eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 (3) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintritt der Versäumung befunden hat. Soweit die versäumte Handlung erst die Einleitung eines Verfahrens zur Folge gehabt hätte, ist durch die Bewilligung der Wiedereinsetzung die ursprünglich versäumte Handlung als rechtzeitig vorgenommen anzusehen.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR12057841","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 311","id":"NOR40013983","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **C. Entscheidungspflicht.**
 §311. (1) Die Abgabenbehörden sind verpflichtet, über die in Abgabenvorschriften vorgesehenen Anbringen (§85) der Parteien ohne unnötigen Aufschub zu entscheiden.
 (2) Werden Bescheide der Abgabenbehörden erster Instanz der Partei nicht innerhalb einer Frist von sechs Monaten nach Einlangen der Anbringen bekanntgegeben (§97), so geht auf schriftliches Verlangen der Partei die Zuständigkeit zur Entscheidung auf die Abgabenbehörde zweiter Instanz über. Für auf Grund von Abgabenerklärungen zu erlassende Bescheide (§§185 ff.) beträgt die Frist ein Jahr, für Bescheide über die Feststellung der Einheitswerte des Grundbesitzes anläßlich einer Hauptfeststellung drei Jahre. Sind einem Bescheid Entscheidungen zugrunde zu legen, die in einem Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheid zu treffen sind, so beginnt die Frist erst, wenn alle zugrunde zu legenden Bescheide erlassen worden sind.
 (3) Werden Bescheide, die von der Abgabenbehörde erster Instanz gemäß den §§295, 296 oder 298 zu erlassen sind, der Partei nicht innerhalb einer Frist von sechs Monaten nach dem Eintritt der Verpflichtung zu ihrer Erlassung bekanntgegeben (§97), so geht auf schriftliches Verlangen der Partei die Zuständigkeit zur Entscheidung auf die Abgabenbehörde zweiter Instanz über.
-(4) Anträge gemäß Abs.2 oder 3 sind bei der Abgabenbehörde zweiter Instanz einzubringen; sie sind abzuweisen, wenn die Verspätung nicht ausschließlich auf ein Verschulden der Abgabenbehörde erster Instanz zurückzuführen ist.
+(4) Anträge gemäß Abs.2 oder 3 sind bei der Abgabenbehörde zweiter Instanz einzubringen; sie sind abzuweisen, wenn die Verspätung nicht auf ein überwiegendes Verschulden der Abgabenbehörde erster Instanz zurückzuführen ist.
 (5) Wurde ein Antrag gemäß Abs.3 gestellt und ist eine Berufung gegen den zu ändernden oder aufzuhebenden Bescheid unerledigt, so darf die Abgabenbehörde zweiter Instanz keine Bescheide gemäß den §§295, 296 oder 298 erlassen.
 
 ## § 312
@@ -2438,7 +2407,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR12056856","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 323","id":"NOR40013984","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2446,6 +2415,9 @@ S. 489;
 (4) §189 ist auf Zeitpunkte nach dem 31.Dezember 1993 nicht mehr anzuwenden.
 (5) §55 Abs.3 und 4 in der Fassung des Bundesgesetzes BGBl.I Nr.9/1998 tritt mit 1.Oktober 1998 in Kraft. Verfügungen gemäß §71 Abs.1, die §55 Abs.3 und 4 in der Fassung dieses Bundesgesetzes entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung. Solange die Verständigung des Abgabepflichtigen vom Übergang der örtlichen Zuständigkeit als Folge der Änderung des §55 durch dieses Bundesgesetz nicht ergangen ist, können Anbringen auch noch bei der vor Inkrafttreten der Änderung des §55 durch dieses Bundesgesetz zuständig gewesenen Abgabenbehörde eingebracht werden.
 (6) §187 ist auf Einkünfte, die in einem nach dem 31.Dezember 1996 endenden Wirtschaftsjahr (§2 Abs.5 und 6 EStG1988) erzielt werden, nicht mehr anzuwenden. Bei Prüfung der Voraussetzungen für die Anwendung des §187 ist die Neufassung des §55 durch Bundesgesetz BGBl.I Nr.9/1998 unbeachtlich.
+(7) Bewilligungen gemäß §131 Abs.1 vierter Satz verlieren mit Inkrafttreten der Neufassung des §131 Abs.1 durch das Bundesgesetz BGBl.I Nr.142/2000 ihre Wirksamkeit. §205 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 1999 entstanden ist; abweichend von §205 Abs.1 ist für Abgaben, für die der Abgabenanspruch vor dem 1.Jänner 2001 entsteht, anstelle des 1.Juli der 1.Oktober 2001 für den Beginn der Verzinsung maßgebend.
+§214 Abs.4 lit.e in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch am 31.Dezember 2000 entstanden ist. §240 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2000 entsteht.
+(8) Die §§210 Abs.6, 212 Abs.2 lit.a, 212 Abs.3, 212a Abs.7, 214 Abs.5, 217 sowie 230 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2001 entsteht. Auf Abgaben, für die der Abgabenanspruch vor dem 1.Jänner 2002 entsteht, sind die §§212 Abs.3 sowie 218 Abs.2 und 6 (jeweils in der Fassung vor dem Bundesgesetz BGBl.I Nr.142/2000) weiterhin mit der Maßgabe anzuwenden, dass die dort genannten Zweiwochenfristen jeweils einen Monat betragen.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR12056857","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->

@@ -1078,10 +1078,11 @@ Haftung mit Sitz im Ausland
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR12023125","since":"1906-06-15"} -->
+<!-- {"label":"§ 127","id":"NOR40013465","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 127.
-Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
+(1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
+(2) § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 und der durch dieses Bundesgesetz angeordnete Entfall des § 93 Abs. 2 treten mit 1. Jänner 2002 in Kraft.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->

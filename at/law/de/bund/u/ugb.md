@@ -5553,11 +5553,12 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40009647","since":"2000-07-12","amended_by":"BGBl. I Nr. 61/2000"} -->
+<!-- {"label":"§ 906","id":"NOR40013460","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
 (2) Die durch das Bundesgesetz BGBl. I Nr. 61/2000 geänderten Schwellenwerte des § 221 Abs. 1 und 2 und des § 246 Abs. 1 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1999 beginnen.
+(3) Die §§ 10, 15 Abs. 2, 32 Abs. 1, 162 und 283 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2002 in Kraft.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160376","since":"1999-03-27"} -->

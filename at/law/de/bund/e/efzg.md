@@ -240,7 +240,7 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (5) Die Fonds gemäß §§ 14 und 15 sind aufzulösen. Der Bundesminister für Wirtschaft und Arbeit hat im Einvernehmen mit der Bundesministerin für soziale Sicherheit und Generationen durch Verordnung nähere Bestimmungen über die Auflösung der Fonds zu treffen.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR40009476","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40013490","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Inkrafttreten**
 § 20. (1) § 8 Abs. 7 und § 19 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -250,6 +250,7 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (5) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/1998 tritt mit 1. Juli 1998 in Kraft und mit Ablauf des 31. Dezember 1999 außer Kraft.
 (6) § 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft.
 (7) § 2 Abs. 1 und 3a und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft und sind auf Arbeitsverhinderungen anzuwenden, die in nach dem 31. Dezember 2000 begonnenen Arbeitsjahren eingetreten sind. Die verlängerte Anspruchsdauer nach § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 bewirkt keine Verlängerung einer in Kollektivverträgen, Betriebsvereinbarungen oder Arbeitsverträgen vorgesehenen längeren Anspruchsdauer. Sehen Kollektivverträge, Betriebsvereinbarungen oder Arbeitsverträge einen zusätzlichen Anspruch im Anschluss an den Anspruch nach § 2 Abs. 1 vor, wird die Gesamtdauer der Ansprüche nicht verlängert.
+(8) § 19a Abs. 5 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161247","since":"1990-06-01","amended_by":"BGBl. Nr. 408/1990"} -->
