@@ -729,28 +729,26 @@ Funktionszulage
 § 30. (1) Dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 137 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt für Beamte
 ---------------------------------------------------------------------
 in der Funktionsstufe
-------------------------------------------------
-der in der
-Ver- Funktions- 1 2 3 4
-wendungs- gruppe
-gruppe ------------------------------------------------
-Schilling
+der in der -----------------------------------------
+Verwen- Funktions- 1 2 3 4
+dungs- gruppe -----------------------------------------
+gruppe Schilling
 ---------------------------------------------------------------------
-1 400 1 484 3 071 3 300
-2 768 1 650 4 630 5 600
-A 1 3 877 3 200 8 000 12 500
-4 1 206 3 600 10 200 17 214
-5 5 643 8 653 17 870 24 923
-6 7 524 10 628 21 820 27 792
+A 1 1 548 1 645 3 071 3 509
+2 2 741 4 386 9 870 16 450
+3 2 962 5 427 11 889 19 675
+4 3 157 6 909 12 937 20 751
+5 7 259 12 752 22 768 31 019
+6 8 747 14 737 24 951 33 003
 ---------------------------------------------------------------------
-1 329 548 768 988
-2 548 780 950 1 450
-3 877 1 645 2 300 4 000
-A 2 4 1 206 1 800 2 750 4 500
-5 1 645 2 300 4 200 6 000
-6 2 193 2 741 4 800 7 000
-7 2 741 3 500 5 800 9 000
-8 5 079 6 678 9 875 16 177
+A 2 1 329 548 768 988
+2 548 877 1 098 1 645
+3 1 864 2 632 3 838 7 677
+4 2 412 3 291 5 484 9 870
+5 2 962 3 838 6 580 11 514
+6 3 291 4 386 7 677 12 940
+7 3 838 5 484 8 773 14 257
+8 7 735 10 314 15 471 21 660
 ---------------------------------------------------------------------
 A 3 1 329 439 548 658
 2 548 713 877 1 098
@@ -774,6 +772,7 @@ A 5 1 275 329 384 439
 (3) In den Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und in der Funktionsgruppe 8 der Verwendungsgruppe A 2 ist für das Erreichen der Funktionsstufe 4 überdies eine vierjährige Dienstzeit auf einem Arbeitsplatz oder auf Arbeitsplätzen der betreffenden Funktionsgruppe erforderlich. In den vierjährigen Zeitraum sind auch Zeiten einzurechnen, in denen der Beamte
 - 1. einer höheren Funktionsgruppe angehört hat oder
 - 2. außerhalb des Allgemeinen Verwaltungsdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
+(3a) Erfüllt ein Beamter mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 6 der Verwendungsgruppe A 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der Funktionsgruppe 5 der Verwendungsgruppe A 1, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 der Funktionsgruppe 5.
 (4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und die Funktionsgruppe 8 der Verwendungsgruppe A 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Ist ein Beamter einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 (6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
@@ -785,20 +784,20 @@ Fixgehalt
 § 31. (1) Dem Beamten der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 gebührt anstelle des Gehaltes nach § 28, einer allfälligen Dienstalterszulage nach § 29 und einer Funktionszulage ein Gehalt (Fixgehalt) nach Abs. 2.
 (2) Das Fixgehalt beträgt für Beamte
 1. in der Funktionsgruppe 7
-a) für die ersten fünf Jahre ...................... 86 821 S,
-b) ab dem sechsten Jahr ........................... 92 095 S,
+a) für die ersten fünf Jahre ..................... 84 925 S,
+b) ab dem sechsten Jahr .......................... 90 056 S,
 2. in der Funktionsgruppe 8
-a) für die ersten fünf Jahre ...................... 93 074 S,
-b) ab dem sechsten Jahr ........................... 98 348 S,
+a) für die ersten fünf Jahre ..................... 91 008 S,
+b) ab dem sechsten Jahr .......................... 96 139 S,
 3. in der Funktionsgruppe 9
-a) für die ersten fünf Jahre ...................... 98 348 S,
-b) ab dem sechsten Jahr ........................... 105 677 S.
+a) für die ersten fünf Jahre ..................... 96 139 S,
+b) ab dem sechsten Jahr .......................... 103 269 S.
 (3) Für die Vorrückung in das höhere Fixgehalt der betreffenden Funktionsgruppe sind
-- 1. die §§ 8 und 10 anzuwenden und
+- 1. § 10 anzuwenden und
 - 2. Zeiten einzurechnen, die
   - a) in einer Verwendung derselben oder einer höheren Funktionsgruppe zurückgelegt worden sind oder,
   - b) im Bundesdienst außerhalb dieser Besoldungsgruppe in einer Verwendung zurückgelegt worden sind, die der Funktionsgruppe des Beamten oder einer höheren Funktionsgruppe zuzuordnen wäre.
-(4) Durch das Fixgehalt gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 16% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
+(4) Durch das Fixgehalt gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 13,65% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Wird ein Beamter der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
 ## § 32
@@ -2027,6 +2026,14 @@ so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben w
 so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L 2a 1 maßgebend war oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L 2a 2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
 (3) Erfüllt ein Lehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen die für Lehrer für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Berufs- und Fachschulen vorgesehenen Ernennungserfordernisse nicht gemäß Anlage Artikel II Abschnitt 2 Z 2.3 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, sondern lediglich gemäß § 125b, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L2a1 maßgebend war, oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L2a2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
 
+## § 64b
+<!-- {"label":"§ 64b","id":"NOR12114583","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+Ruhegenußfähigkeit von Dienstzulagen bei Herabsetzung der
+Lehrverpflichtung mit geblockter Dienstleistung
+§ 64b. (1) Erfolgt das Ausscheiden aus dem Dienststand im unmittelbaren Anschluß an die Zeit einer Freistellung gemäß § 213a oder § 213b BDG 1979, so tritt bei der Prüfung der Ruhegenußfähigkeit von nach diesem Abschnitt gebührenden Dienstzulagen der letzte Tag der vor der Freistellung liegenden Dienstleistungszeit an die Stelle des Tages der Wirksamkeit der Versetzung oder des Übertrittes in den Ruhestand.
+(2) Ist bei der Ermittlung des ruhegenußfähigen Monatsbezuges eine nach diesem Abschnitt gebührende Dienstzulage zu berücksichtigen, deren Ausmaß von der durchschnittlichen Höhe der Dienstzulage während eines bestimmten Zeitraums abhängig ist, so verlängert sich der jeweils in Betracht kommende Zeitraum um Zeiten einer Freistellung gemäß § 213a oder § 213b BDG 1979. Die Zeiten der Freistellung sind bei der Ermittlung nicht zu berücksichtigen.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12112954","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
@@ -2177,17 +2184,17 @@ dungs- Funktions- 1 2 3 4
 gruppe gruppe ---------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 658 768 877 988
-2 768 988 1 206 1 450
-3 1 098 1 645 2 300 4 000
-4 1 645 2 193 2 741 4 800
-5 2 193 2 741 4 386 6 690
-E 1 6 2 741 3 291 5 484 7 128
-7 3 291 4 386 6 580 10 940
-8 5 079 6 678 9 875 16 177
-9 5 455 7 242 11 286 20 221
-10 6 113 8 465 14 108 25 864
-11 7 524 10 816 16 929 30 096
+E 1 1 658 768 877 988
+2 768 988 1 206 1 645
+3 1 864 2 632 3 838 7 677
+4 2 412 3 291 5 264 10 418
+5 2 632 3 509 5 702 11 185
+6 3 291 4 386 7 677 12 940
+7 3 838 4 935 8 224 14 257
+8 7 735 10 314 15 471 21 660
+9 8 251 11 346 17 017 25 785
+10 9 798 12 376 18 565 31 972
+11 12 376 14 439 20 627 35 066
 ---------------------------------------------------------------------
 E 2a 1 658 768 877 988
 2 768 988 1 206 1 425
@@ -2206,6 +2213,7 @@ E 1 ist für das Erreichen der Funktionsstufe 4 überdies eine vierjährige Dien
 - 1. einer höheren Funktionsgruppe angehört hat oder
 - 2. außerhalb des Exekutivdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten
 Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
+(3a) Erfüllt ein Beamter des Exekutivdienstes mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 9, 10 oder 11 der Verwendungsgruppe E 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 einer niedrigeren im Abs. 3 angeführten Funktionsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe. Erfüllt der Beamte die zeitlichen Voraussetzungen für die Funktionsstufe 4 von mehreren dieser niedrigeren Funktionsgruppen, so gebührt ihm anstelle seiner Funktionszulage die Funktionszulage der Funktionsstufe 4 der höchsten dieser Funktionsgruppen.
 (4) Durch die für die Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Ist ein Beamter des Exekutivdienstes einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
@@ -2457,20 +2465,20 @@ Fixgehalt
 § 87. (1) Der Berufsmilitärperson der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 gebührt anstelle des Gehaltes nach § 85, einer allfälligen Dienstalterszulage nach § 86 und einer Funktionszulage ein Gehalt (Fixgehalt) nach Abs. 2.
 (2) Das Fixgehalt beträgt für Berufsmilitärpersonen
 1. in der Funktionsgruppe 7
-a) für die ersten fünf Jahre ...................... 86 821 S,
-b) ab dem sechsten Jahr ........................... 92 095 S,
+a) für die ersten fünf Jahre ..................... 84 925 S,
+b) ab dem sechsten Jahr .......................... 90 056 S,
 2. in der Funktionsgruppe 8
-a) für die ersten fünf Jahre ...................... 93 074 S,
-b) ab dem sechsten Jahr ........................... 98 348 S,
+a) für die ersten fünf Jahre ..................... 91 008 S,
+b) ab dem sechsten Jahr .......................... 96 139 S,
 3. in der Funktionsgruppe 9
-a) für die ersten fünf Jahre ...................... 98 348 S,
-b) ab dem sechsten Jahr ........................... 105 677 S.
+a) für die ersten fünf Jahre ..................... 96 139 S,
+b) ab dem sechsten Jahr .......................... 103 269 S.
 (3) Für die Vorrückung in das höhere Fixgehalt der betreffenden Funktionsgruppe sind
-- 1. die §§ 8 und 10 anzuwenden und
+- 1. § 10 anzuwenden und
 - 2. Zeiten einzurechnen, die
   - a) in einer Verwendung derselben oder einer höheren Funktionsgruppe zurückgelegt worden sind oder
   - b) im Bundesdienst außerhalb dieser Besoldungsgruppe in einer Verwendung zurückgelegt worden sind, die der Funktionsgruppe der Berufsmilitärperson oder einer höheren Funktionsgruppe zuzuordnen wäre.
-(4) Durch das Fixgehalt gelten alle Mehrleistungen der Berufsmilitärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 16% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
+(4) Durch das Fixgehalt gelten alle Mehrleistungen der Berufsmilitärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 13,65% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Wird eine Berufsmilitärperson der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 auf eine andere Planstelle ernannt oder übergeleitet, so kommt für sie eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
 ## § 88
@@ -2547,30 +2555,28 @@ Funktionszulage
 § 91. (1) Militärpersonen gebührt eine ruhegenußfähige Funktionszulage, wenn sie dauernd mit einem Arbeitsplatz betraut sind, der nach § 147 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt
 ---------------------------------------------------------------------
 in der Funktionsstufe
-------------------------------------------------
-der in der
-Ver- Funktions- 1 2 3 4
-wendungs- gruppe
-gruppe ------------------------------------------------
+in der in der ----------------------------------------
+Verwen- Funktions- 1 2 3 4
+dungsgruppe gruppe ----------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 400 1 484 3 071 3 300
-M BO 1 2 768 1 650 4 630 5 600
-und 3 877 3 200 8 000 12 500
-M ZO 1 4 1 206 3 600 10 200 17 214
-5 5 643 8 653 17 870 24 923
-6 7 524 10 628 21 820 27 792
+1 548 1 645 3 071 3 509
+M BO 1 2 2 741 4 386 9 870 16 450
+und 3 2 962 5 427 11 889 19 675
+M ZO 1 4 3 157 6 909 12 937 20 751
+5 7 259 12 752 22 768 31 019
+6 8 747 14 737 24 951 33 003
 ---------------------------------------------------------------------
-1a 400 548 650 800
+1a 548 658 768 877
 1b 658 768 877 988
-2 768 988 1 206 1 450
-M BO 2 3 877 1 645 2 300 4 000
-und 4 1 206 1 800 2 741 4 800
-M ZO 2 5 1 645 2 300 4 200 6 000
-6 2 193 2 741 4 800 7 000
-7 2 741 3 500 5 800 9 000
-8 5 079 6 678 9 875 16 177
-9 5 455 7 242 11 286 20 221
+2 768 988 1 206 1 645
+M BO 2 3 1 864 2 632 3 838 7 677
+und 4 2 412 3 291 5 264 10 418
+M ZO 2 5 2 632 3 509 5 702 11 185
+6 3 291 4 386 7 677 12 940
+7 3 838 4 935 8 224 14 257
+8 7 735 10 314 15 471 21 660
+9 8 251 11 346 17 017 25 785
 ---------------------------------------------------------------------
 1 329 439 548 658
 2 548 713 877 1 098
@@ -2591,6 +2597,8 @@ M ZUO 2
 (3) In den Funktionsgruppen 5 und 6 der Verwendungsgruppe M BO 1 und in den Funktionsgruppen 8 und 9 der Verwendungsgruppe M BO 2 ist für das Erreichen der Funktionsstufe 4 überdies eine vierjährige Dienstzeit auf einem Arbeitsplatz oder auf Arbeitsplätzen der betreffenden Funktionsgruppe erforderlich. In den vierjährigen Zeitraum sind auch Zeiten einzurechnen, in denen die Militärperson
 - 1. einer höheren Funktionsgruppe angehört hat oder
 - 2. außerhalb des Militärischen Dienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die in einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
+(3a) Erfüllt eine Militärperson mit Anspruch auf eine Funktionszulage der Funktionsstufe 3
+1. der Funktionsgruppe 6 der Verwendungsgruppe M BO 1 oder M ZO 1 oder 2. der Funktionsgruppe 9 der Verwendungsgruppe M BO 2 oder M ZO 2 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der nächstniedrigeren Funktionsgruppe der betreffenden Verwendungsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe.
 (4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und die Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 vorgesehene Funktionszulage gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Ist eine Militärperson einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihr die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in ihrer Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
@@ -2853,38 +2861,38 @@ Vergütung im militärluftfahrttechnischen Dienst
 ABSCHNITT IX
 Beamte des Post- und Fernmeldewesens
 Anwendungsbereich und Gehalt
-§ 103. (1) Dieser Abschnitt ist auf die Beamten der Post und Telekom Austria Aktiengesellschaft (PTA) oder eines Unternehmens, an dem die PTA zumindest mehrheitlich beteiligt ist, und auf die Beamten in der Fernmeldehoheitsverwaltung anzuwenden. Der Begriff „Fernmeldehoheitsverwaltung'' umfaßt alle Verwendungen im Fernmeldezentralbüro, in den nachgeordneten Fernmeldebüros sowie im Frequenz- und Zulassungsbüro.
+§ 103. (1) Dieser Abschnitt ist auf die Beamten der Post und Telekom Austria Aktiengesellschaft (PTA) oder eines Unternehmens, an dem die PTA zumindest mehrheitlich beteiligt ist, und, soweit im § 228 Abs. 1 BDG 1979 nicht anderes bestimmt ist, auf die Beamten in der Post- und Fernmeldehoheitsverwaltung anzuwenden. Der Begriff „Post- und Fernmeldehoheitsverwaltung” umfaßt alle Verwendungen bei der Obersten Post- und Fernmeldebehörde, in den nachgeordneten Fernmeldebüros, im Frequenz- und Zulassungsbüro sowie im Postbüro.
 (2) Das Gehalt des Beamten des Post- und Fernmeldewesens wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Verwendungsgruppe
-in der -------------------------------------------------------------
+in der -----------------------------------------------------------
 Gehalts- PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-stufe -------------------------------------------------------------
+stufe -----------------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 13917 14510 14648 15131 15131 17081 17081 17081 20737
-2 14036 14655 14841 15298 15298 17453 17453 17453 20737
-3 14160 14827 15057 15519 16295 17898 17898 17898 20737
-4 14293 15024 15300 15799 16347 18416 18428 18428 21830
-5 14435 15249 15568 16128 16500 19002 19043 19508 22988
-6 14581 15500 15863 16517 16755 19655 19741 20220 24210
-7 14736 15775 16184 16966 17126 20373 20528 21041 25503
-8 14898 16080 16530 17487 17599 21157 21395 21966 26858
-9 15066 16410 16910 18063 18181 22008 22349 23002 28278
-10 15243 16764 17322 18696 18865 22927 23384 24146 29763
-11 15428 17160 17763 19387 19654 23908 24509 25396 31318
-12 15619 17586 18231 20137 20550 24956 25720 26754 32933
-13 15818 18039 18726 20941 21551 26069 27013 28223 34618
-14 16023 18518 19247 21804 22657 27247 28386 29796 36369
-15 16237 19026 19793 22726 23867 28492 29847 31481 38181
-16 16459 19560 20368 23704 25184 29806 31394 33275 40061
-17 16687 20120 20969 24740 26602 31183 33025 35173 42008
+--------------------------------------------------------------------
+1 14383 14976 15114 15597 15597 17547 17547 17547 21203
+2 14502 15121 15307 15764 15764 17919 17919 17919 21203
+3 14626 15293 15523 15985 16761 18364 18364 18364 21203
+4 14759 15490 15766 16265 16813 18882 18894 18894 22296
+5 14901 15715 16034 16594 16966 19468 19509 19974 23454
+6 15047 15966 16329 16983 17221 20121 20207 20686 24676
+7 15202 16241 16650 17432 17592 20839 20994 21507 25969
+8 15364 16546 16996 17953 18065 21623 21861 22432 27324
+9 15532 16876 17376 18529 18647 22474 22815 23468 28744
+10 15709 17230 17788 19162 19331 23393 23850 24612 30229
+11 15894 17626 18229 19853 20120 24374 24975 25862 31784
+12 16085 18052 18697 20603 21016 25422 26186 27220 33399
+13 16284 18505 19192 21407 22017 26535 27479 28689 35084
+14 16489 18984 19713 22270 23123 27713 28852 30262 36835
+15 16703 19492 20259 23192 24333 28958 30313 31947 38647
+16 16925 20026 20834 24170 25650 30272 31860 33741 40527
+17 17153 20586 21435 25206 27068 31649 33491 35639 42474
 (3) Den im § 229 Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 908 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 3 170 S.
 (4) Das Gehalt des Beamten des Post- und Fernmeldewesens beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe
 1. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten des Post- und Fernmeldewesens bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
 (5) An Stelle des im Abs. 2 für die Verwendungsgruppe PT 1 vorgesehenen Gehaltes gebührt
-- 1. den Leitern einer Gruppe der Generaldirektion der Post und Telekom Austria Aktiengesellschaft (PTA) und dem Leiter der Direktion der PTA für Wien, Niederösterreich und Burgenland ein Gehalt im Ausmaß von 96 111 S und
-- 2. den Leitern der übrigen Direktionen der PTA ein Gehalt im Ausmaß von 91 266 S.
+- 1. den Leitern einer Gruppe der Generaldirektion der Post und Telekom Austria Aktiengesellschaft (PTA) und dem Leiter der PTA Direktion Wien ein Gehalt im Ausmaß von 96 577 S und
+- 2. den Leitern der übrigen Direktionen der PTA ein Gehalt im Ausmaß von 91 732 S.
 (6) Für die im Abs. 5 Z 1 oder 2 angeführten Beamten gelten durch das Gehalt alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Für diese Beamten gelten 20% des Gehaltes als Abgeltung für zeitliche Mehrleistungen. Die §§ 104 bis 106 sind auf diese Beamten nicht anzuwenden.
 (7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
@@ -2931,7 +2939,7 @@ PT 3 2 1 048 2 095 3 142
 PT 4 1 669 973 1 420
 ---------------------------------------------------------------------
 PT 5 1 299 449 601
-(2) Dem Beamten des Post- und Fernmeldewesens in der Fernmeldehoheitsverwaltung gebührt eine ruhegenußfähige Dienstzulage, wenn er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3a BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Sie beträgt:
+(2) Dem Beamten des Post- und Fernmeldewesens in der Post- und Fernmeldehoheitsverwaltung gebührt eine ruhegenußfähige Dienstzulage, wenn er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3a BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Sie beträgt:
 ---------------------------------------------------------------------
 auf Arbeits- in den Gehalts- ab der
 plätzen der in der Dienst- stufen Gehalts-
@@ -2947,7 +2955,7 @@ PT 1 1b 8 446 14 076 25 337
 Für die Beamten der Dienstzulagengruppen 1 bis 3b der Verwendungsgruppe PT 2 und der Dienstzulagengruppen 1 und 2 der Verwendungsgruppe PT 3 der Fernmeldehoheitsverwaltung richten sich die Ansprüche auf Dienstzulage nach Abs. 1.
 (3) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Es gelten
 - 1. für die Beamten des PTA-Bereiches 35% und
-- 2. für die Beamten der Fernmeldehoheitsverwaltung 30,89% dieser Dienstzulage als Abgeltung für zeitliche Mehrleistungen.
+- 2. für die Beamten der Post- und Fernmeldehoheitsverwaltung 30,89% dieser Dienstzulage als Abgeltung für zeitliche Mehrleistungen.
 (4) Dem Beamten des Post- und Fernmeldewesens, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
 auf Arbeitsplätzen in der der Verwendungs- Dienstzulagen-
@@ -2977,7 +2985,7 @@ automatischen
 Verteilanlagen, Bediener 449
 elektronischer
 Abfertigungsstraßen im
-Rechenzentrum
+PTA-Informationsservice
 Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt auch dann, wenn der Beamte infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
 (5) Die Abs. 1 bis 4 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, in die der Beamte ernannt ist.
 
@@ -3224,7 +3232,7 @@ Fixgehälter
 - 1. Funktionszulage nach § 30 Abs. 4, § 74 Abs. 4 oder § 91 Abs. 4,
 - 2. Fixgehalt nach den §§ 31 oder 87,
 - 3. Verwendungszulage nach § 34 Abs. 4 und 5, § 92 Abs. 4 und 5, § 121 Abs. 1 Z 3 oder nach § 30a Abs. 1 Z 3 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
-- 4. Dienstzulage nach den §§ 44 oder 49a und für Beamte der Fernmeldehoheitsverwaltung die Dienstzulage nach § 105 Abs. 4 (für die Zeit ab dem 1. Juli 1997: nach § 105 Abs. 3) oder nach § 82c Abs. 4 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
+- 4. Dienstzulage nach den §§ 44 oder 49a und für Beamte der Post- und Fernmeldehoheitsverwaltung die Dienstzulage nach § 105 Abs. 4 (für die Zeit ab dem 1. Juli 1997: nach § 105 Abs. 3) oder nach § 82c Abs. 4 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
 - 5. Dienstzulage nach den §§ 68 und 68a des Richterdienstgesetzes.
 (2) Für die Zeit vom 1. Juni 1996 bis zum Ablauf des 31. Dezember 1996 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 die im Verhältnis 85,5 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften zugrunde zu legen.
 (3) Für die Zeit ab dem 1. Jänner 1997 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 zugrunde zu legen:
@@ -3387,74 +3395,75 @@ Gehalt
   - a) der Verwendungsgruppen P 1 und P 2 die Dienstklassen III und IV,
   - b) der Verwendungsgruppen P 3 bis P 5 die Dienstklasse III.
 (3) Das Gehalt beträgt für Beamte der Allgemeinen Verwaltung in der Dienstklasse III
----------------------------------------------------------------------
-in der Verwendungsgruppe
-in der -------------------------------------------------------
-Gehaltsstufe E D C B A
--------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-1 11 978 12 584 13 193 15 017 19 160
-2 12 147 12 858 13 557 15 471 -
-3 12 314 13 132 13 920 15 927 -
-4 12 480 13 406 14 287 16 381 -
-5 12 645 13 680 14 651 16 840 -
-6 12 813 13 951 15 017 17 327 -
-7 12 981 14 226 15 379 17 830 -
-8 13 148 14 498 15 744 - -
-9 13 314 14 773 16 107 - -
-10 13 483 15 045 16 473 - -
-11 13 650 15 319 16 840 - -
-12 13 817 15 592 17 230 - -
-13 13 982 15 864 - - -
-14 14 151 16 138 - - -
-15 14 317 16 414 - - -
-16 14 486 16 687 - - -
-17 14 651 17 451 - - -
-18 14 819 - - - -
-(4) Das Gehalt beträgt für Beamte in handwerklicher Verwendung in der Dienstklasse III
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Verwendungsgruppe
 in der ----------------------------------------------------
-Gehaltsstufe P 1 P 2 P 3 P 4 P 5
----------------------------------------------------------------------
+Gehaltsstufe E D C B A
+----------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 13 193 12 890 12 584 12 281 11 978
-2 13 557 13 193 12 858 12 496 12 147
-3 13 920 13 497 13 132 12 707 12 314
-4 14 287 13 801 13 406 12 919 12 480
-5 14 651 14 106 13 680 13 132 12 645
-6 15 017 14 409 13 951 13 344 12 813
-7 15 379 14 710 14 226 13 557 12 981
-8 15 744 15 017 14 498 13 771 13 148
-9 16 107 15 319 14 773 13 982 13 314
-10 16 473 15 623 15 045 14 195 13 483
-11 16 840 15 927 15 319 14 409 13 650
-12 17 230 16 232 15 592 14 621 13 817
-13 17 627 16 536 15 864 14 834 13 982
-14 18 038 16 840 16 138 15 045 14 151
-15 - 17 163 16 414 15 260 14 317
-16 - 17 494 16 687 15 471 14 486
-17 - 18 139 17 451 15 684 14 651
-18 - - - 15 898 14 819
+--------------------------------------------------------------------
+1 12 444 13 050 13 659 15 483 19 626
+2 12 613 13 324 14 023 15 937 -
+3 12 780 13 598 14 386 16 393 -
+4 12 946 13 872 14 753 16 847 -
+5 13 111 14 146 15 117 17 306 -
+6 13 279 14 417 15 483 17 793 -
+7 13 447 14 692 15 845 18 296 -
+8 13 614 14 964 16 210 - -
+9 13 780 15 239 16 573 - -
+10 13 949 15 511 16 939 - -
+11 14 116 15 785 17 306 - -
+12 14 283 16 058 17 696 - -
+13 14 448 16 330 - - -
+14 14 617 16 604 - - -
+15 14 783 16 880 - - -
+16 14 952 17 153 - - -
+17 15 117 17 917 - - -
+18 15 285 - - - -
+(4) Das Gehalt beträgt für Beamte in handwerklicher Verwendung in
+der Dienstklasse III
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+--------------------------------------------------
+in der P 1 P 2 P 3 P 4 P 5
+Gehaltsstufe --------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 13 659 13 356 13 050 12 747 12 444
+2 14 023 13 659 13 324 12 962 12 613
+3 14 386 13 963 13 598 13 173 12 780
+4 14 753 14 267 13 872 13 385 12 946
+5 15 117 14 572 14 146 13 598 13 111
+6 15 483 14 875 14 417 13 810 13 279
+7 15 845 15 176 14 692 14 023 13 447
+8 16 210 15 483 14 964 14 237 13 614
+9 16 573 15 785 15 239 14 448 13 780
+10 16 939 16 089 15 511 14 661 13 949
+11 17 306 16 393 15 785 14 875 14 116
+12 17 696 16 698 16 058 15 087 14 283
+13 18 093 17 002 16 330 15 300 14 448
+14 18 504 17 306 16 604 15 511 14 617
+15 - 17 629 16 880 15 726 14 783
+16 - 17 960 17 153 15 937 14 952
+17 - 18 605 17 917 16 150 15 117
+18 - - - 16 364 15 285
 (5) Das Gehalt beträgt für Beamte der Allgemeinen Verwaltung in den Dienstklassen IV bis IX und für Beamte in handwerklicher Verwendung in der Dienstklasse IV
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Dienstklasse
 in der -------------------------------------------------------
 Gehaltsstufe IV V VI VII VIII IX
 -------------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 - - 27 572 33 673 45 594 65 119
-2 - 23 338 28 418 34 781 48 024 68 787
-3 18 259 24 187 29 259 35 883 50 453 72 451
-4 19 107 25 028 30 367 38 311 54 120 76 122
-5 19 952 25 876 31 472 40 739 57 783 79 789
-6 20 797 26 723 32 572 43 170 61 449 83 453
-7 21 644 27 572 33 673 45 594 65 119 -
-8 22 495 28 418 34 781 48 024 68 787 -
-9 23 338 29 259 35 883 50 453 - -
+--------------------------------------------------------------------
+1 - - 28 038 34 139 46 060 65 585
+2 - 23 804 28 884 35 247 48 490 69 253
+3 18 725 24 653 29 725 36 349 50 919 72 917
+4 19 573 25 494 30 833 38 777 54 586 76 588
+5 20 418 26 342 31 938 41 205 58 249 80 255
+6 21 263 27 189 33 038 43 636 61 915 83 919
+7 22 110 28 038 34 139 46 060 65 585 -
+8 22 961 28 884 35 247 48 490 69 253 -
+9 23 804 29 725 36 349 50 919 - -
 (6) Das Gehalt beginnt mit der Gehaltsstufe 1. Abweichend hievon beginnt das Gehalt
 - 1. in der Dienstklasse IV
   - a) in den Verwendungsgruppen D, C, P 2 und P 1 mit der Gehaltsstufe 3,
@@ -3468,9 +3477,9 @@ Schilling
 (8) Dem Beamten der Verwendungsgruppe P 2 gebührt
 - 1. in der Gehaltsstufe 3 der Dienstklasse IV anstelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von einem Vorrückungsbetrag) vorgesehenen Gehaltes,
 - 2. in der Gehaltsstufe 4 der Dienstklasse IV anstelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von zweieinhalb Vorrückungsbeträgen) vorgesehenen Gehaltes.
-(9) Der Beamte ist bei seiner Anstellung in die Dienstklasse III einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Beamte bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar in eine höhere, für seine Verwendungsgruppe vorgesehene Dienstklasse eingereiht werden.
-(10) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden.
-(11) Bei Anwendung der Abs. 9 und 10 ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Beamten Bedacht zu nehmen.
+(9) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
+(10) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
+(11) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12110207","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -4000,25 +4009,25 @@ UNTERABSCHNITT E
 Wachebeamte
 Gehalt
 § 138. (1) Für die Wachebeamten der Verwendungsgruppe W 3 ist die Dienstklasse III vorgesehen. Das Gehalt dieser Wachebeamten beträgt
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Gehaltsstufe Schilling
----------------------------------------------------------------------
-1 12 737
-2 12 912
-3 13 086
-4 13 261
-5 13 434
-6 13 860
-7 14 142
-8 14 426
-9 14 705
-10 14 987
+--------------------------------------------------------------------
+1 13 203
+2 13 378
+3 13 552
+4 13 727
+5 13 900
+6 14 326
+7 14 608
+8 14 892
+9 15 171
+10 15 453
 (2) Im übrigen gilt für das Gehalt der Wachebeamten der Unterabschnitt D mit der Abweichung, daß
 - 1. die Verwendungsgruppe W 2 der Verwendungsgruppe C und die Verwendungsgruppe W 1 der Verwendungsgruppe B entspricht und
 - 2. für Wachebeamte der Verwendungsgruppe W 1 die Dienstklassen III bis VIII in Betracht kommen.
-(3) Der Wachebeamte ist bei seiner Anstellung in die Dienstklasse III einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Wachebeamte bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar in eine höhere, für seine Verwendungsgruppe vorgesehene Dienstklasse eingereiht werden.
-(4) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Wachebeamten bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden.
-(5) Bei Anwendung der Abs. 3 und 4 ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Beamten Bedacht zunehmen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR12110486","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
