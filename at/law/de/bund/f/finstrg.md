@@ -323,6 +323,11 @@ ARTIKEL III.
 § 254. (1) Für den Bereich des landesgesetzlichen Abgabenstrafrechtes gilt das VStG. 1950. Die Verjährungsfrist des ersten Satzes des § 31 Abs. 2 des VStG. 1950 gilt jedoch nur insoweit, als durch Landesgesetz nicht anderes bestimmt ist. Die §§ 37, 39 und 50 des VStG. 1950 sind von den Organen der Gemeinden ohne eigenes Statut nicht anzuwenden.
 (2) Die Regelung des Abs. 1 gilt nicht für jene Fälle, in denen zur Durchführung des Strafverfahrens in erster Instanz gemäß Artikel 97 Abs. 2 des B.-VG. eine Finanzstrafbehörde des Bundes zuständig ist. In diesen Fällen gelten für das Verfahren in allen Instanzen die verfahrensrechtlichen Bestimmungen des Artikels I dieses Bundesgesetzes.
 
+## Art. 3 § 255
+<!-- {"label":"Art. 3 § 255","id":"NOR12043288","since":"1959-06-01"} -->
+
+§ 255. (Anm.: Aufgehoben durch Abschn. I Art. 9 BG, BGBl. Nr. 92/1959.)
+
 ## Art. 4 § 262
 <!-- {"label":"Art. 4 § 262","id":"NOR12043295","since":"1959-01-01"} -->
 
