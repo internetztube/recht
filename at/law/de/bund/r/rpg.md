@@ -41,10 +41,10 @@ language_status: "official"
 (2) Die Gerichtspraxis gilt auch dann als an einem Monatsersten angetreten, wenn sie am ersten Arbeitstag des Monats angetreten wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12034229","since":"1988-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40019915","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Angelobung
-§ 4. (1) Der Rechtspraktikant hat bei Antritt der Gerichtspraxis gegenüber dem Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen wurde, folgende Angelobung zu leisten: „Ich gelobe, daß ich die Gesetze der Republik Österreich befolgen und alle mit der Gerichtspraxis verbundenen Pflichten treu und gewissenhaft erfüllen sowie insbesondere die Pflicht zur Verschwiegenheit wahren werde.''
+§ 4. (1) Der Rechtspraktikant hat bei Antritt der Gerichtspraxis gegenüber dem Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen wurde, folgende Angelobung zu leisten: "Ich gelobe, dass ich die in der Republik Österreich geltende Rechtsordnung befolgen und alle mit der Gerichtspraxis verbundenen Pflichten treu und gewissenhaft erfüllen sowie insbesondere die Pflicht zur Verschwiegenheit wahren werde."
 (2) Die Angelobung ersetzt den Schriftführereid nach § 15 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, und nach § 23 der Strafprozeßordnung 1975, BGBl. Nr. 631.
 
 ## § 5
@@ -140,18 +140,18 @@ Ausbildungsausweis und Beurteilung
 § 16. Den Rechtspraktikanten gebührt für die Dauer der Gerichtspraxis ein Ausbildungsbeitrag.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40012954","since":"2000-11-29","amended_by":"BGBl. I Nr. 120/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40019916","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Höhe des Ausbildungsbeitrages
 § 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 70 vH des monatlichen Gehalts eines Richteramtsanwärters einschließlich allfälliger Teuerungszulagen.
-(2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50 vH des Ausbildungsbeitrages gemäß Abs. 1 und der Haushaltszulage gemäß § 19.
+(2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50 vH des Ausbildungsbeitrages gemäß Abs. 1 und der Kinderzulage gemäß § 19.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12039979","since":"1997-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 18","id":"NOR40019918","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Kürzung und Entfall des Ausbildungsbeitrages
-§ 18. (1) Einem Rechtspraktikanten, der die Gerichtspraxis vor dem letzten Arbeitstag im Monat beendet oder unterbricht oder der von der Gerichtspraxis ausgeschlossen wird, gebührt nur ein entsprechender Teilbetrag, wobei für jeden in der Gerichtspraxis zurückgelegten Tag ein Dreißigstel des monatlichen Ausbildungsbeitrages zu rechnen ist.
-(2) Solange ein Rechtspraktikant nicht die im § 9 Abs. 5 vorgesehenen Fähigkeiten aufweist, steht der Ausbildungsbeitrag für die Dauer der Ausbildung in Strafsachen nur zur Hälfte zu.
+§ 18. (1) Einem Rechtspraktikanten, der die Gerichtspraxis vor dem letzten Arbeitstag im Monat beendet oder unterbricht oder der von der Gerichtspraxis ausgeschlossen wird, gebührt nur ein entsprechender Teilbetrag, wobei für jeden in der Gerichtspraxis zurückgelegten Tag ein Dreißigstel des monatlichen Ausbildungsbeitrages zu rechnen ist. Sinngemäß gebührt auch bei der Sonderzahlung nur ein entsprechender Teilbetrag, wobei für jeden in der Gerichtspraxis zurückgelegten Tag ein Neunzigstel der Sonderzahlung zu rechnen ist.
+(2) Solange ein Rechtspraktikant nicht die im § 9 Abs. 5 vorgesehenen Fähigkeiten aufweist, steht der Ausbildungsbeitrag für die Dauer der Ausbildung in Strafsachen nur zur Hälfte zu; sinngemäß gilt dies auch für Sonderzahlungen.
 (3) Für die Zeit, in der der Rechtspraktikant eigenmächtig der Ausbildung fernbleibt, ohne einen Rechtfertigungsgrund zu bescheinigen, entfällt der Ausbildungsbeitrag, wobei Abs. 1 sinngemäß Anwendung findet.
 
 ## § 19
