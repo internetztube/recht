@@ -43,7 +43,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann das Bundeskanzleramt festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12101758","since":"1985-04-01","amended_by":"BGBl. Nr. 180/1985"} -->
+<!-- {"label":"§ 3","id":"NOR12103189","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -74,7 +74,7 @@ L 2a 1 bis Gehaltsstufe 13 einschließlich und Leiter der Verwendungsgruppe L 2a
   - i) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppen PT 6 und PT 5 ab Gehaltsstufe 13, der Verwendungsgruppe PT 4 ab Gehaltsstufe 8, der Verwendungsgruppe PT 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr) einschließlich, in der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 8 bis 15 einschließlich und der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 bis Gehaltsstufe 10 einschließlich,
 - 4. in die Gebührenstufe 4:
   - a) Beamte der Allgemeinen Verwaltung der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich,
-  - b) Richter und Staatsanwälte der Gehaltsstufen 10 bis 13 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt; Vizepräsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes bis zur Gehaltsstufe 11 der Gehaltsgruppe I; Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II; Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
+  - b) Richter und Staatsanwälte der Gehaltsstufen 10 bis 13 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt; Vizepräsidenten eines Gerichtshofes erster Instanz bis zur Gehaltsstufe 11 der Gehaltsgruppe I; Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II; Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
   - c) Universitäts(Hochschul)assistenten ab der Gehaltsstufe 11 und Außerordentliche Universitätsprofessoren bis Gehaltsstufe 9 einschließlich,
   - d) Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 ab der Gehaltsstufe 14 und Leiter der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 11, Lehrer der Verwendungsgruppe L 1 ab der Gehaltsstufe 13 und Lehrer der Verwendungsgruppe L PA ab der Gehaltsstufe 12, Leiter der Verwendungsgruppe L 1 bis Gehaltsstufe 17 einschließlich und Leiter der Verwendungsgruppe L PA bis Gehaltsstufe 14 einschließlich,
   - e) Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 in den Gehaltsstufen 3 bis 8 (erstes Jahr) einschließlich und der VerwendungsgruppeS 1 bis Gehaltsstufe 3 einschließlich,
@@ -83,7 +83,8 @@ L 2a 1 bis Gehaltsstufe 13 einschließlich und Leiter der Verwendungsgruppe L 2a
   - h) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppe PT 3 ab Gehaltsstufe 17 (drittes Jahr), der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr) und der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 in den Gehaltsstufen 11 und 12,
 - 5. in die Gebührenstufe 5:
   - a) Beamte der Allgemeinen Verwaltung der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX,
-  - b) Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I; Präsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes; Vizepräsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes ab der Gehaltsstufe 12 der Gehaltsgruppe I; Leiter der Staatsanwaltschaft; Richter und Staatsanwälte der Gehaltsgruppen II und III und mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 4 fallen,
+  - b) Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I; Präsidenten eines Gerichtshofes erster Instanz; Vizepräsidenten eines Gerichtshofes erster Instanz ab der Gehaltsstufe 12 der Gehaltsgruppe I; Leiter der Staatsanwaltschaft; Richter und Staatsanwälte der Gehaltsgruppen
+II und III und mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 4 fallen,
   - c) Außerordentliche Universitätsprofessoren ab der Gehaltsstufe 10 und Ordentliche Universitäts(Hochschul)professoren,
   - d) Leiter der Verwendungsgruppe L 1 ab der Gehaltsstufe 18 und Leiter der Verwendungsgruppe L PA ab der Gehaltsstufe 15,
   - e) Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 ab der Gehaltsstufe 8 (zweites Jahr) und der VerwendungsgruppeS 1 ab der Gehaltsstufe 4,
