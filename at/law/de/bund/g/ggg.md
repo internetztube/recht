@@ -184,7 +184,7 @@ Persönliche Gebührenfreiheit aus anderen Gründen
 <!-- {"label":"Art. 1 § 15","id":"NOR40013896","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Besondere Bestimmungen
-§ 15. (1) Als Wert einer unbeweglichen Sache ist der Einheitswert anzusehen; besteht ein solcher nicht, so ist der gemeine Wert der Sache maßgebend.
+§ 15. (1) Als Wert einer unbeweglichen Sache ist das Dreifache des Einheitswerts anzusehen. Wird vom Zahlungspflichtigen nachgewiesen, dass der Verkehrswert der Sache geringer ist als das Dreifache des Einheitswerts, so ist der Verkehrswert maßgebend; Gleiches gilt, wenn für die Sache kein Einheitswert festgestellt ist.
 (2) Mehrere in einem zivilgerichtlichen Verfahren von einer einzelnen Partei oder von Streitgenossen geltend gemachte Ansprüche sind zusammenzurechnen; die Summe der geltend gemachten Ansprüche bildet, soweit nicht im folgenden etwas anderes bestimmt wird, eine einheitliche Bemessungsgrundlage für das ganze Verfahren.
 (3) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist nur der eingeklagte Teil der Gebührenermittlung zugrunde zu legen.
 (4) Bei einstweiligen Verfügungen außerhalb eines Zivilprozesses dient der Wert des zu sichernden Anspruches als Bemessungsgrundlage; für Anträge auf Bestimmung eines einstweilen von einem Ehegatten dem anderen Eheteil oder von einem Elternteil seinen Kindern zu leistenden Unterhaltes ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen.
@@ -498,38 +498,39 @@ I a) in Exekutionsverfahren mit I
 I Ausnahme der in lit. b I
 I angeführten Verfahren bei einem I
 I Wert des Streitgegenstandes I
-I bis 2 000 S I 160 S
-I über 2 000 S bis 5 000 S I 330 S
-I über 5 000 S bis 10 000 S I 390 S
-I über 10 000 S bis 30 000 S I 530 S
-I über 30 000 S bis 50 000 S I 720 S
-I über 50 000 S bis 100 000 S I 920 S
-I über 100 000 S bis 500 000 S I 1 320 S
-I über 500 000 S bis 1 000 000 S I 1 590 S
+I bis 2 000 S I 190 S
+I über 2 000 S bis 5 000 S I 400 S
+I über 5 000 S bis 10 000 S I 470 S
+I über 10 000 S bis 30 000 S I 640 S
+I über 30 000 S bis 50 000 S I 860 S
+I über 50 000 S bis 100 000 S I 1 100 S
+I über 100 000 S bis 500 000 S I 1 580 S
+I über 500 000 S bis 1 000 000 S I 1 910 S
 I über 1 000 000 S für jede weitere I
-I angefangene 1 000 000 S I je 1 590 S mehr
+I angefangene 1 000 000 S I je 1 910 S mehr
 I I
 I b) in Exekutionsverfahren auf das I
 I unbewegliche Vermögen bei einem I
 I Wert des Streitgegenstandes I
-I bis 2 000 S I 300 S
-I über 2 000 S bis 5 000 S I 400 S
-I über 5 000 S bis 10 000 S I 510 S
-I über 10 000 S bis 30 000 S I 720 S
-I über 30 000 S bis 50 000 S I 990 S
-I über 50 000 S bis 100 000 S I 1 520 S
-I über 100 000 S bis 500 000 S I 2 180 S
-I über 500 000 S bis 1 000 000 S I 3 510 S
+I bis 2 000 S I 360 S
+I über 2 000 S bis 5 000 S I 480 S
+I über 5 000 S bis 10 000 S I 610 S
+I über 10 000 S bis 30 000 S I 860 S
+I über 30 000 S bis 50 000 S I 1 190 S
+I über 50 000 S bis 100 000 S I 1 820 S
+I über 100 000 S bis 500 000 S I 2 620 S
+I über 500 000 S bis 1 000 000 S I 4 210 S
 I über 1 000 000 S für jede weitere I
-I angefangene 1 000 000 S I je 1 790 S mehr
+I angefangene 1 000 000 S I je 2 150 S mehr
 I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 4 lit. a unterliegen alle Anträge auf Exekutionsbewilligung mit Ausnahme der in Tarifpost 4 lit. b angeführten Anträge. Unter die Gebührenpflicht nach Tarifpost 4 lit. b fallen alle Anträge auf Bewilligung der zwangsweisen Pfandrechtsbegründung, der Zwangsverwaltung und Zwangsversteigerung, der Exekution auf bücherlich sichergestellte Forderungen und zur Sicherstellung durch Pfandrechtsvormerkung. Für Exekutionsanträge, die den Beitritt zu einem bereits anhängigen Exekutionsverfahren zum Gegenstand haben, ist gleichfalls die Pauschalgebühr nach Tarifpost 4 zu entrichten.
+- 1a. Die in der Tarifpost 4 angeführten Gebühren erhöhen sich um jeweils 90 S, wenn - allein oder gemeinsam mit anderen Exekutionsmitteln - Exekution auf bewegliche körperliche Sachen beantragt wird.
 - 2. Wird vor Bewilligung des Exekutionsantrages der Antrag zurückgezogen, so ermäßigt sich die Pauschalgebühr nach Tarifpost 4 auf die Hälfte. Das gleiche gilt auch, wenn der Antrag von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 - 3. In einem Exekutionsverfahren, in dem ein Antrag auf bücherliche Eintragung (gerichtliche Hinterlegung einer Urkunde, pfandweise Beschreibung, Einreihung) gestellt wird, ist außer der Pauschalgebühr nach Tarifpost 4 auch die Eintragungsgebühr nach Tarifpost 9 lit. b zu entrichten.
 - 4. Neben den Pauschalgebühren nach Tarifpost 4 sind in Exekutionsverfahren keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 - 5. Die Pauschalgebühren nach Tarifpost 4 lit. b umfassen auch die Anträge auf Einverleibung des Pfandrechtes im Range der Anmerkung der Einleitung des Versteigerungsverfahrens (§ 208 EO); die Eintragungsgebühren nach Tarifpost 9 lit. b sind jedoch zu entrichten.
-- 6. Wird in einem Exekutionsantrag neben einer Exekution auf das unbewegliche Vermögen auch die Anwendung anderer Exekutionsmittel beantragt (§ 14 EO), so unterliegt dieser Exekutionsantrag der Pauschalgebühr nach Tarifpost 4 lit. b; daneben ist keine weitere Gerichtsgebühr zu entrichten.
+- 6. Wird in einem Exekutionsantrag neben einer Exekution auf das unbewegliche Vermögen auch die Anwendung anderer Exekutionsmittel beantragt (§ 14 EO), so unterliegt dieser Exekutionsantrag der - allenfalls nach Anmerkung 1a erhöhten - Pauschalgebühr nach Tarifpost 4 lit. b; daneben ist keine weitere Gerichtsgebühr zu entrichten.
 - 7. Gebührenfrei sind Exekutionsanträge, wenn der Exekutionstitel aus einer Arbeitsrechtssache stammt, bei einem Wert des Streitgegenstandes bis 20 000 S.
 III. Konkurs-, Ausgleichs- und Reorganisationsverfahren
 ---------------------------------------------------------------------
