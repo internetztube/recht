@@ -13,7 +13,7 @@ language_status: "official"
 # ÖAeC-Zuständigkeitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12156899","since":"1996-06-01","amended_by":"BGBl. Nr. 241/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12156900","since":"1996-07-01","amended_by":"BGBl. Nr. 241/1996"} -->
 
 § 1. (1) Die Zuständigkeit für die Durchführung von Verwaltungsverfahren einschließlich der Entscheidungsbefugnis für die
 - 1. Ausstellung von Flugschülerausweisen
@@ -36,7 +36,7 @@ language_status: "official"
 wird dem Österreichischen Aero Club übertragen. Für diese Aufgaben besteht Betriebspflicht.
 (2) Durch die Übertragung gemäß Abs. 1 Z 15, 16 und 17 werden die gemäß der Zivilluftfahrzeug- und Luftfahrtgerätverordnung (ZLLV 1995) übertragenen Zuständigkeiten nicht berührt.
 (3) Eine Durchschrift der Nachprüfungsbescheinigung nach Durchführung der Nachprüfung gemäß § 1 Z 16 und, im Falle einer Verlängerung des Nachprüfungstermines, eine Durchschrift des Terminverlängerungsbescheides sind umgehend der Austro Control GmbH zu übermitteln.
-(4) Nachprüfungen von Segelflugzeugen, die gemäß § 40 Abs. 1 Z 4 ZLLV 1995 zwischen 1. Jänner 1996 und 15. März 1996 durchzuführen gewesen wären, können bis längstens 30. Juni 1996 durchgeführt werden.
+(4) (Anm.: tritt mit Ablauf des 30. Juni 1996 außer Kraft)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12155135","since":"1994-05-26"} -->
