@@ -293,21 +293,19 @@ Studienerfolg an Universitäten
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40010138","since":"2001-09-01"} -->
 
-Studienerfolg an Universitäten der Künste
+**Studienerfolg an Universitäten der Künste**
 § 21. (1) An Universitäten der Künste ist für Studienrichtungen, die nach dem KHStG eingerichtet wurden, der Nachweis des günstigen Studienerfolges zu erbringen:
 - 1. in den ersten beiden Semestern durch den Nachweis der Aufnahme als ordentlicher Studierender;
-- 2. nach dem zweiten und nach jedem weiteren Semester durch den Nachweis der positiven Beurteilung aus allen zentralen künstlerischen Fächern der jeweiligen Studienrichtung unbeschadet der Bestimmung des § 7 Abs. 9 UniStG,
-- 3. nach dem zweiten Semester und nach dem sechsten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus sonstigen Pflichtfächern der jeweiligen Studienrichtung in einem der zurückgelegten Studienzeit entsprechenden Ausmaß;
-- 4. nach jedem Studienabschnitt durch die Ablegung der jeweiligen Diplomprüfung;
-- 5. nach dem vierten Semester des zweiten Studienabschnittes durch Zeugnisse gemäß Z 3.
+- 2. nach dem zweiten Semester und nach dem sechsten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus sonstigen Pflichtfächern der jeweiligen Studienrichtung in einem der zurückgelegten Studienzeit entsprechenden Ausmaß;
+- 3. nach jedem Studienabschnitt durch die Ablegung der jeweiligen Diplomprüfung;
+- 4. nach dem vierten Semester des zweiten Studienabschnittes durch Zeugnisse gemäß Z 3.
 (2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein Studierender die erste Diplomprüfung des Studiums, für das Studienbeihilfe beantragt wird, oder eines Vorstudiums nicht innerhalb der zweifachen vorgesehenen Studienzeit zuzüglich eines weiteren Semesters absolviert hat.
 (3) An Universitäten der Künste ist für Studienrichtungen, die nach dem UniStG eingerichtet sind, der Nachweis des günstigen Studienerfolges zu erbringen:
 - 1. in den ersten beiden Semestern durch den Nachweis der Aufnahme als ordentlicher Studierender;
-- 2. nach dem zweiten und nach jedem weiteren Semester durch den Nachweis der positiven Beurteilung aus allen zentralen künstlerischen Fächern der jeweiligen Studienrichtung, soweit eine derartige Beurteilung auch unter Berücksichtigung des § 7 Abs. 9 UniStG zu erfolgen hat;
-- 3. nach dem zweiten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen, die für die jeweilige Studienrichtung verpflichtend vorgeschrieben sind, in einem der zurückgelegten Studienzeit entsprechenden Ausmaß;
-- 4. nach jedem Studienabschnitt durch die Ablegung der jeweiligen Diplomprüfung;
-- 5. wenn das Studium nicht in Studienabschnitte gegliedert ist, nach dem sechsten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen, die für die jeweilige Studienrichtung verpflichtend vorgeschrieben sind, in einem der zurückgelegten Studienzeit entsprechenden Ausmaß.
-(4) Der gemäß Abs. 3 Z 3 und 5 vorgesehene Nachweis hat folgenden Umfang:
+- 2. nach dem zweiten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen, die für die jeweilige Studienrichtung verpflichtend vorgeschrieben sind, in einem der zurückgelegten Studienzeit entsprechenden Ausmaß;
+- 3. nach jedem Studienabschnitt durch die Ablegung der jeweiligen Diplomprüfung;
+- 4. wenn das Studium nicht in Studienabschnitte gegliedert ist, nach dem sechsten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen, die für die jeweilige Studienrichtung verpflichtend vorgeschrieben sind, in einem der zurückgelegten Studienzeit entsprechenden Ausmaß.
+(4) Der gemäß Abs. 3 Z 2 und 4 vorgesehene Nachweis hat folgenden Umfang:
 - 1. nach dem zweiten Semester 10 vH der in der Anlage 1 unter Z 2, Z 2a und Z 3 zum UniStG für die jeweilige Studienrichtung festgelegten unteren Grenze des Gesamtstundenrahmens;
 - 2. nach dem sechsten Semester 50 vH der in der Anlage 1 unter Z 2, Z 2a und Z 3 zum UniStG für die jeweilige Studienrichtung festgelegten unteren Grenze des Gesamtstundenrahmens.
 (5) Auf Antrag eines Studierenden, dem gemäß § 16 Abs. 3 KHStG ein studium irregulare oder gemäß § 17 UniStG ein individuelles Diplomstudium bewilligt wurde oder dem Studien gemäß § 18 KHStG verkürzt oder gemäß § 30 KHStG angerechnet wurden, hat der Leiter der Studienbeihilfenbehörde den Nachweis eines günstigen Studienerfolges gemäß Abs. 1 oder Abs. 3 vorzuschreiben und die Anspruchsdauer festzustellen. Gleichzeitig hat er jenen Senat der Studienbeihilfenbehörde zu bestimmen, der über eine Vorstellung des Studierenden zu entscheiden hat. Gegen den Bescheid ist eine Berufung unter Anwendung des § 46 zulässig. Die §§ 42 bis 45 sind nicht anzuwenden.
@@ -322,10 +320,11 @@ Studienerfolg an Theologischen Lehranstalten
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40010139","since":"2001-09-01"} -->
 
-Studienerfolg in Fachhochschul-Studiengängen
-§ 22a. (1) Für Fachhochschul-Studiengänge ist der Nachweis des günstigen Studienerfolges wie folgt zu erbringen:
-- 1. im ersten Ausbildungsjahr durch die Aufnahme als Studierender des Fachhochschul-Studienganges;
-- 2. nach jedem Ausbildungsjahr durch die Vorlage von Zeugnissen über Prüfungen und Lehrveranstaltungen im Umfang von mindestens 500 Stunden aus den Pflicht- und Wahlfächern des jeweils vorangegangenen Ausbildungsjahres.
+**Studienerfolg in Fachhochschul-Studiengängen**
+§ 22a. (1) Für Fachhochschul-Studiengänge ist der Nachweis des günstigen Studienerfolges zu erbringen:
+- 1. im insgesamt ersten Semester durch die Aufnahme als Studierender des Fachhochschul-Studienganges;
+- 2. nach dem ersten, dem dritten, dem fünften und dem siebenten Semester durch die Vorlage von Zeugnissen über Prüfungen und Lehrveranstaltungen im Umfang von mindestens 250 Stunden aus den Pflicht- und Wahlfächern des jeweils vorangegangenen Semesters;
+- 3. nach jedem Ausbildungsjahr durch die Vorlage von Zeugnissen über Prüfungen und Lehrveranstaltungen im Umfang von mindestens 500 Stunden aus den Pflicht- und Wahlfächern des jeweils vorangegangenen Ausbildungsjahres.
 (2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein vorgeschriebenes Berufspraktikum ohne Erfolg absolviert oder wenn ein Studierender wegen Nichterreichens des Ausbildungszieles vom weiteren Besuch des Fachhochschul-Studienganges ausgeschlossen wurde.
 
 ## § 23
