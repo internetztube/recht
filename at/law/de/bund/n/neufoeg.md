@@ -43,7 +43,7 @@ language_status: "official"
 § 3. Als Kalendermonat der Neugründung gilt jener, in dem der Betriebsinhaber erstmals werbend nach außen in Erscheinung tritt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40032724","since":"2002-07-24","amended_by":"BGBl. I Nr. 111/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40062132","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Erklärung der Neugründung**
 § 4. Die Wirkungen nach § 1 treten unter den Voraussetzungen der Abs. 1 bis 4 ein.
@@ -54,6 +54,7 @@ language_status: "official"
 (2) Die Wirkungen nach § 1 Z 7 treten nur dann ein, wenn der Betriebsinhaber ein amtliches Formular im Sinne des Abs. 1 erstellt.
 (3) Auf dem amtlichen Vordruck muß in den Fällen des Abs. 1 und 2 bestätigt sein, daß die Erklärung der Neugründung unter Inanspruchnahme der Beratung jener gesetzlichen Berufsvertretung, der der Betriebsinhaber zuzurechnen ist, erstellt worden ist. Betrifft die Neugründung ein freies Gewerbe, so hat die entsprechend dem vorhergehenden Satz zuständige gesetzliche Berufsvertretung auch zu bestätigen, dass der Betriebsinhaber über grundlegende unternehmerische Kenntnisse verfügt. Kann der Betriebsinhaber keiner gesetzlichen Berufsvertretung zugerechnet werden, ist eine Beratung durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft in Anspruch zu nehmen. Der Bundesminister für Finanzen ist ermächtigt, das Verfahren der Bestätigung sowie die Voraussetzungen, unter denen in Bagatellfällen ein solches Verfahren unterbleiben kann, mit Verordnung festzulegen.
 (4) Konnten die Wirkungen des § 1 zunächst nur deshalb nicht eintreten, weil der amtliche Vordruck zur Erklärung der Neugründung noch nicht aufgelegt war, so treten bei nachträglicher Vorlage (Abs. 1) oder bei Ausstellung (Abs. 2) des amtlichen Vordrucks die Wirkungen des § 1 nachträglich (rückwirkend) ein. Abgaben und Gebühren im Sinne des § 1 Z 1 bis 6 sind in einem solchen Fall zu erstatten.
+(5) Ist zwischen der gesetzlichen Berufsvertretung, der der Betriebsinhaber zuzurechnen ist, und den in Betracht kommenden Behörden ein ständiger Datenverkehr eingerichtet, können die Erklärungen gemäß § 4 Abs. 1 von der gesetzlichen Berufsvertretung an die in Betracht kommenden Behörden elektronisch übermittelt werden. In diesen Fällen entfällt die Verpflichtung zur Vorlage eines amtlichen Vordruckes. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Erklärungsübermittlung im Einvernehmen mit dem Bundesminister für Justiz, dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz, dem Bundesminister für Wirtschaft und Arbeit und dem für die gesetzliche Berufsvertretung jeweils zuständigen Bundesminister festzulegen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40062133","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
@@ -85,10 +86,10 @@ language_status: "official"
 (4) § 5a Abs. 2 in der Fassung vor seiner Änderung durch das Bundesgesetz BGBl. I Nr. 180/2004 ist hinsichtlich der Gerichtsgebühren für die Eintragungen in das Grundbuch noch auf Betriebsübertragungen anzuwenden, bei denen die Grundbuchseintragung vor dem 1. November 2004 vorgenommen wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12057932","since":"1999-07-15"} -->
+<!-- {"label":"§ 7","id":"NOR40062136","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Amtshilfe**
-§ 7. (1) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, Abschriften der amtlichen Vordrucke, auf denen Bestätigungen im Sinne des § 4 angebracht worden sind, herzustellen und sieben Jahre ab Ende des Jahres, in dem die Bestätigung angebracht worden ist, aufzubewahren.
+§ 7. (1) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, Abschriften der amtlichen Vordrucke, auf denen Bestätigungen im Sinne des § 4 angebracht worden sind, herzustellen und sieben Jahre ab Ende des Jahres, in dem die Bestätigung angebracht worden ist, aufzubewahren. Im Falle einer elektronischen Erklärungsübermittlung gemäß § 4 Abs. 5 sind die Daten bis zum Ablauf von sieben Jahren ab Ende des Jahres, in dem die Daten elektronisch übermittelt wurden, aufzubewahren. Die Aufbewahrung kann entweder in Form dauerhafter Wiedergaben der übermittelten Daten oder durch Speicherung der übermittelten Daten auf einem Datenträger erfolgen; eine Aufbewahrung auf Datenträgern ist nur zulässig, wenn die vollständige, geordnete und inhaltsgleiche Wiedergabe bis zum Ablauf der im zweiten Satz genannten Aufbewahrungsfrist jederzeit gewährleistet ist.
 (2) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, den für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen auf Verlangen Auskünfte zu erteilen, die zur Vollziehung dieses Gesetzes erforderlich sind.
 (3) Die für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen sind berechtigt, den jeweils zuständigen Institutionen Umstände mitzuteilen, die dafür sprechen, daß die Voraussetzungen für eine geltend gemachte Befreiung nicht oder nicht mehr vorliegen.
 
