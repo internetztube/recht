@@ -16,9 +16,9 @@ language_status: "official"
 <!-- {"label":"§ 1","id":"NOR40028735","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **Finanzmarktaufsichtsbehörde**
-§ 1. (1) Zur Durchführung der Bankenaufsicht, der Versicherungsaufsicht, der Wertpapieraufsicht und der Pensionskassenaufsicht wird unter der Bezeichnung “Finanzmarktaufsichtsbehörde” (FMA) eine Anstalt des öffentlichen Rechts mit eigener Rechtspersönlichkeit eingerichtet.
+§ 1. (1) (Verfassungsbestimmung) Zur Durchführung der Bankenaufsicht, der Versicherungsaufsicht, der Wertpapieraufsicht und der Pensionskassenaufsicht wird unter der Bezeichnung „Finanzmarktaufsichtsbehörde“ (FMA) eine Anstalt des öffentlichen Rechts mit eigener Rechtspersönlichkeit eingerichtet. Diese ist in Ausübung ihres Amtes an keine Weisungen gebunden.
 (2) Der Sitz der FMA ist Wien. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet. Sie ist berechtigt, das Bundeswappen zu führen.
-(3) Die Bestimmungen der Gewerbeordnung 1994 - GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
+(3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40020487","since":"2002-04-01"} -->
@@ -27,12 +27,6 @@ language_status: "official"
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz - VAG, BGBl. Nr. 569/1978, und im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz - WAG, BGBl. Nr. 753/1996, und im Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Pensionskassengesetz - PKG, BGBl. Nr. 281/1990, und im Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, geregelt und der FMA zugewiesen sind.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR40064533","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
-
-§ 3. (1) Weisungen des Bundesministers für Finanzen an die FMA haben, sofern nicht Gefahr in Verzug ist, schriftlich zu erfolgen.
-(2) Der Bundesminister für Finanzen hat nach Ablauf eines jeden FMA-Geschäftsjahres die der FMA im betreffenden Geschäftsjahr gemäß Abs. 1 erteilten Weisungen in anonymisierter Form in einem Anhang zum Jahresabschluss der FMA gemäß § 18 Abs. 6 zu veröffentlichen. Diese Veröffentlichung hat jedoch zu unterbleiben, wenn dadurch das Bankgeheimnis (§ 38 BWG) verletzt würde oder wenn die Geheimhaltung aus einem der in Art. 20 Abs. 3 Bundes-Verfassungsgesetz - B-VG, BGBl. Nr. 1/1930, genannten Gründe geboten ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40020489","since":"2001-08-08"} -->
@@ -51,7 +45,7 @@ language_status: "official"
 (3) Vor der Bestellung von Mitgliedern des Vorstandes hat der Bundesminister für Finanzen eine Ausschreibung zu veranlassen, das Ausschreibungsgesetz 1989, BGBl. Nr. 85/1989, ist anzuwenden. Auf Grund der Ergebnisse des Ausschreibungsverfahrens haben für den Vorschlag der Bundesregierung gemäß Abs. 2 aus dem Kreis der Bewerber namhaft zu machen:
 - 1. bei der Bestellung des ersten Vorstandes der FMA der Bundesminister für Finanzen und die Oesterreichische Nationalbank je eine Person,
 - 2. bei jeder weiteren Bestellung von Mitgliedern des Vorstandes jene Institution, die das Mitglied des Vorstandes namhaft gemacht hat, dessen Funktionsbeendigung (§ 7 Abs. 1) die Bestellung eines neuen Vorstandsmitglieds erfordert, eine Person.
-Die Einbringung des Antrags zur Beschlussfassung der Bundesregierung über die von ihr zur Bestellung vorzuschlagenden Personen obliegt dem Bundesminister für Finanzen.
+Die Einbringung des Antrags zur Beschlussfassung der Bundesregierung über die von ihr zur Bestellung vorzuschlagenden Personen obliegt dem Bundesminister für Finanzen; dieser ist hinsichtlich des von der Oesterreichischen Nationalbank namhaft gemachten Vorstandsmitglieds an den Vorschlag der Oesterreichischen Nationalbank gebunden.
 (4) Zu Mitgliedern des Vorstandes dürfen nur Personen bestellt werden, die zumindest in einem der in § 2 genannten Aufsichtsbereiche fachkundig sind und die nicht vom Wahlrecht in den Nationalrat ausgeschlossen sind. Sie dürfen ihre Funktion nur hauptberuflich ausüben.
 
 ## § 6
@@ -171,10 +165,11 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40028738","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
 
-**Aufsicht des Bundesministers für Finanzen über die FMA**
-§ 16. (1) Der Bundesminister für Finanzen hat die Aufsicht über die FMA insbesondere dahin auszuüben, dass die FMA die ihr gesetzlich obliegenden Aufgaben erfüllt, bei Besorgung ihrer Aufgaben die hiefür maßgeblichen Rechtsvorschriften nicht verletzt und ihren Aufgabenbereich nicht überschreitet.
-(2) Der Bundesminister für Finanzen ist berechtigt, zu dem in Abs. 1 genannten Zweck, Auskünfte der FMA über alle Angelegenheiten der Finanzmarktaufsicht einzuholen. Die FMA hat dem Bundesminister für Finanzen die geforderten Auskünfte ohne unnötigen Verzug, längstens aber binnen zwei Wochen zu erteilen.
-(3) Die FMA hat dem Bundesminister für Finanzen binnen vier Monaten nach Ende jedes Kalenderjahres einen Bericht über das abgelaufene Kalenderjahr zu erstatten. In diesen Bericht sind insbesondere ein Überblick über ihre aufsichtliche Tätigkeit und über die Lage der Finanzwirtschaft aufzunehmen.
+**Aufsicht über die FMA**
+§ 16. (1) Der Bundesminister für Finanzen hat die Aufsicht über die FMA dahin auszuüben, dass die FMA die ihr gesetzlich obliegenden Aufgaben erfüllt, bei Besorgung ihrer Aufgaben die Gesetze und Verordnungen nicht verletzt und ihren Aufgabenbereich nicht überschreitet.
+(2) Der Bundesminister für Finanzen ist berechtigt, zu dem in Abs. 1 genannten Zweck, Auskünfte der FMA über alle Angelegenheiten der Finanzmarktaufsicht einzuholen. Die FMA hat dem Bundesminister für Finanzen die geforderten Auskünfte ohne unnötigen Verzug, längstens aber binnen zwei Wochen zu erteilen. Im Fall der Erlassung von Verordnungen der FMA hat sie das Vorhaben dem Bundesminister für Finanzen zur Kenntnis zu bringen und Verordnungen vor deren Erlassung samt dem Ergebnis der Anhörung der Oesterreichischen Nationalbank dem Bundesminister für Finanzen zu übermitteln.
+(3) Die FMA hat dem Finanzausschuss des Nationalrates und dem Bundesminister für Finanzen binnen vier Monaten nach Ende jedes Kalenderjahres einen Bericht über das abgelaufene Kalenderjahr zu erstatten. In diesen Bericht sind insbesondere ein Überblick über die aufsichtliche Tätigkeit und über die Lage der Finanzwirtschaft aufzunehmen. Der Finanzausschuss ist berechtigt, den Vorstand der FMA zu Sitzungen des Ausschusses zu laden und Auskünfte einzuholen, soweit nicht gesetzliche Verschwiegenheitspflichten entgegenstehen.
+(4) Der Bundesminister für Finanzen ist berechtigt, der FMA die Durchführung von Prüfungen gemäß den in § 2 genannten Bundesgesetzen aufzutragen, worüber vom Vorstand dem Aufsichtsrat unverzüglich Bericht zu erstatten ist. Der Vorstand hat über die durchgeführten Prüfungshandlungen und über die Prüfungsergebnisse dem Bundesminister für Finanzen und dem Aufsichtsrat unverzüglich zu berichten.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40020503","since":"2001-08-08"} -->
