@@ -102,11 +102,11 @@ die Ankündigung von Mitteln, Gegenständen oder Verfahren zur Heilung oder Lind
 (4) Durch Verordnung des Staatsamtes für soziale Verwaltung können ferner Vorschriften über die Zulassung und Inverkehrbringung von Mitteln, Gegenständen oder von Einrichtungen erlassen werden, die der Verhütung der Übertragung von Geschlechtskrankheiten dienen sollen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40256901","since":"1945-09-16"} -->
+<!-- {"label":"§ 12","id":"NOR12129679","since":"1945-12-02","amended_by":"StGBl. Nr. 231/1945"} -->
 
 **Strafbestimmungen.**
-§ 12. (1) Übertretungen der in § 9, Abs. (1), dieses Gesetzes ausgesprochenen Verbote werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 5000 RM oder mit Arrest bis zu sechs Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
-(2) Übertretungen der sonstigen Vorschriften dieses Gesetzes, der auf Grund desselben ergehenden Verordnungen und Bescheide werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 1000 RM oder mit Arrest bis zu zwei Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
+§ 12. (1) Übertretungen der in § 9, Abs. (1), dieses Gesetzes ausgesprochenen Verbote werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 5000 S oder mit Arrest bis zu sechs Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
+(2) Übertretungen der sonstigen Vorschriften dieses Gesetzes, der auf Grund desselben ergehenden Verordnungen und Bescheide werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 1000 S oder mit Arrest bis zu zwei Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12129681","since":"1945-09-16"} -->
