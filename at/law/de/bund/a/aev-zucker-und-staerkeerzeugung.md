@@ -1,0 +1,214 @@
+---
+title: "Begrenzung von Abwasseremissionen aus der Zucker- und Stärkeerzeugung"
+short: "AEV Zucker- und Stärkeerzeugung"
+type: "verordnungen"
+first_published: "BGBl. Nr. 1073/1994"
+source_id: "10010853"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Begrenzung von Abwasseremissionen aus der Zucker- und Stärkeerzeugung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12138094","since":"1995-12-31"} -->
+
+§ 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 4 in ein Fließgewässer sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.
+(2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 5 in ein Fließgewässer sind die in Anlage B festgelegten Emissionswerte vorzuschreiben.
+(3) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 4 oder 5 in eine öffentliche Kanalisation sind unter Beachtung von § 4 Abs. 1 und 4 AAEV die in Spalte II der Anlage A der AAEV festgelegten Emissionswerte vorzuschreiben.
+(4) Abs. 1 gilt für Abwasser aus Betrieben bzw. Anlagen mit folgenden Tätigkeiten unter Einsatz von Zuckerrüben:
+- 1. Gewinnen von festem oder flüssigem Zuckern;
+- 2. Herstellen von zuckerhaltigen Sirupen.
+(5) Abs. 2 gilt für Abwasser aus Betrieben bzw. Anlagen mit folgenden Tätigkeiten:
+- 1. Gewinnen von nativer Stärke aus Getreide, Mais oder Kartoffeln sowie der anfallenden Nebenprodukte;
+- 2. Herstellen von Trockenstärke, Stärkesirup oder Stärkezucker;
+- 3. Herstellen von Stärkehydrolyseprodukten oder sonstigen Derivaten aus dem physikalischen, chemischen, enzymatischen oder biotechnologischen Stärkeaufschluß.
+(6) Die Abs. 1 bis 3 gelten nicht für die Einleitung von
+- 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV)
+- 2. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV);
+- 3. Abwasser aus der Erzeugung von Ölen oder Fetten aus Nebenprodukten gemäß Abs. 5 Z 1 (§ 4 Abs. 2 Z 5.9 AAEV);
+- 4. häuslichem Abwasser aus Betrieben gemäß Abs. 4 oder 5.
+(7) Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV.
+(8) Sofern es bei einer rechtmäßig bestehenden Abwassereinleitung gemäß Abs. 1 oder 2 für die Einhaltung der Emissionswerte der Anlage A oder B erforderlich ist bzw. sofern bei einer beantragten Abwassereinleitung gemäß Abs. 1 oder 2 die Einhaltung der Emissionswerte der Anlagen A oder B nicht durch andere Maßnahmen gewährleistet ist, können ua. folgende die wasserwirtschaftlichen Verhältnisse von Betrieben bzw. Anlagen gemäß Abs. 4 oder 5 betreffende Maßnahmen entweder bei alleinigem oder bei kombiniertem Einsatz in Betracht gezogen werden (Stand der Vermeidungs-, Rückhalte- und Reinigungstechnik):
+- 1. Bei Betrieben bzw. Anlagen gemäß Abs. 4
+  - a) Verminderung des Frischwasserverbrauches durch
+    - – Kreislaufführung von Rübenschwemmwasser, erforderlichenfalls mit zwischengeschalteter physikalisch-chemischer Wasserbehandlung
+    - – Kreislaufführung von Rübenwaschwasser, erforderlichenfalls mit zwischengeschalteter physikalisch-chemischer Wasserbehandlung
+    - – Kreislaufführung von Sperr- oder Kühlwasser
+    - – Kreislaufführung von Fallwasser aus der Brüdenkondensation
+    - – Rücknahme von Sperr-, Kühl- oder Fallwasser in den Schwemmwasser- oder Waschwasserkreislauf oder innerbetriebliche Weiterverwendung zB als Reinigungswasser
+    - – innerbetriebliche Weiterverwendung von Kondensaten aus der Safteindickung bei der Schnitzelextraktion, als Kesselspeisewasser usw.
+    - – Rücknahme des Schnitzelpreßwassers in die Extraktion
+    - – innerbetriebliche Weiterverwendung von Preßwasser aus der Carbonatationskalkentwässerung
+    - – Einbindung von Niederschlagswasser von befestigten Betriebsflächen in den Schwemmwasserkreislauf,
+sodaß ein spez.Gesamtabwasseranfall von nicht größer als 1,5 m3/t verarbeiteter Rübe erzielt wird;
+  - b) Anordnung von Saftabscheidern vor den Kondensatoren der Kochstation;
+  - c) Einsatz gezielter innerbetrieblicher Maßnahmen zur Verringerung von Produktverlusten;
+  - d) Einsatz biologischer Abwasserbehandlungsverfahren mit Kohlenstoffentfernung und Nitrifikation sowie mit Stickstoff- und Phosphorentfernung;
+  - e) vom Abwasser getrennte Verwertung von Erdschlamm, Krautresten, Rübenresten, Carbonatationskalk und von Rückständen aus der Abwasserbehandlung durch Wertstoffrückgewinnungsverfahren oder gegebenfalls (Anm.: richtig: gegebenenfalls) gesonderte Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
+- 2. Bei Betrieben bzw. Anlagen gemäß Abs. 5
+  - a) Einsatz von Wertstoffrückgewinnungsverfahren bei hochkonzentrierten Prozeßwässern wie zB Eiweißkoagulation bei Kartoffelfruchtwasser, Glutengewinnung bei Maisstärke, Klebergewinnung bei Weizenstärke; Nutzung der Abwasserinhaltsstoffe als Dünge- oder Bodenverbesserungsmittel in der Abwasserverregnung;
+  - b) gesonderte Erfassung und Eindampfung von hochkonzentrierten Abwässern und Verwertung der Eindampfrückstände als Futter- oder Bodenverbesserungsmittel;
+  - c) Verminderung des Frischwasserverbrauches durch
+    - – Einsatz von Gegenstromwaschverfahren bei der Kartoffel-, Mais- oder Weizenstärkegewinnung
+    - – Einrichtung von Wasch- und Schwemmwasserkreisläufen bei der Kartoffelstärkeerzeugung
+    - – Rücknahme von Quellwasser aus Einweichprozessen, von Wasser aus der Kleber- oder Stärkeeindickung oder -entwässerung, von Fallwässern aus Brüdenkondensationen bei der Stärkegewinnung oder der Derivateherstellung usw. in die Produktionsprozesse
+    - – Einsatz von Hydrozyklonen oder gleichwertigen anderen Abscheiden bei der Stärkeauswaschung
+    - – Einrichtung von Kühlwasserkreisläufen
+    - – Bevorzugte Anwendung von Trockenverfahren bei der Reinigung vor Behältern, Abfüllbereichen usw.,
+sodaß ein Gesamtabwasseranfall von nicht größer als
+    - – 1,1 m3 pro Tonne verarbeiteter Kartoffel
+    - – 1,8 m3 pro Tonne verarbeitetem Mais
+    - – 2,0 m3 pro Tonne verarbeiteten Getreidemehl
+erzielt wird;
+  - d) Einsatz physikalisch-chemischer Abwasserbehandlungsverfahren im Wasch- und Schwemmwasserkreislauf der Kartoffelstärkegewinnung (Sedimentation, Fällung/Flockung), bei der Stärkeauswaschung (Siebung, Separation, Filtration) bei der Eiweißkoagulation (Druck/Hitze);
+  - e) Einsatz von Ausgleichsvorrichtungen zum Abmindern hydraulischer oder stoffliche Belastungsspitzen;
+  - f) Einsatz anaerober biologischer Abwasserbehandlungsverfahren für organisch hoch belastete Teilströme;
+  - g) Einsatz aerober biologischer Abwasserbehandlungsverfahren für das Gesamtabwasser mit Kohlenstoffentfernung, Nitrifikation sowie Stickstoff- und Phosphorentfernung;
+  - h) vom Abwasser gesonderte Verwertung von Resten der Ausgangsstoffe wie Schalen, Faserstoffe, Keimlinge usw. als Futter- oder Bodenverbesserungsmittel sowie gegebenenfalls gesonderte Entsorgung von Rückständen aus der Abwasserbehandlung als Abfall (AWG, BGBl. Nr. 325/1990).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12138095","since":"1995-12-31"} -->
+
+§ 2. (1) Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 oder 2 ist die Bewilligungsfrist für die Parameter Ammonium (Nr. 5) und AOX (Nr. 12) der Anlagen A und B sowie für einen sonstigen gemäß § 4 Abs. 3 AAEV vorgeschriebenen gefährlichen Abwasserinhaltsstoff der Anlage B der AAEV gesondert zu begrenzen; die Frist hat 10 Jahre zu betragen.
+(2) Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 3 ist § 5 AAEV anzuwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12138096","since":"1995-12-31"} -->
+
+§ 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 oder 2 in ein Fließgewässer ist unter Bedachtnahme auf § 3 Abs. 10 AAEV grundsätzlich an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV). Bei einem Abwasserparameter gemäß den Anlagen A oder B, dessen Emissionswert mit einer spezifischen Fracht bestimmt ist, ergibt sich die höchstzulässige Tagesfracht des Inhaltsstoffes aus der Multiplikation der im wasserrechtlichen Bewilligungsbescheid festzulegenden maximalen Rüben-Tagesverarbeitungskapazität einer Anlage gemäß § 1 Abs. 4 bzw. der maximalen Derivate-Tagesproduktionsmenge einer Anlage gemäß § 1 Abs. 5 Z 3 mit dem Emissionswert. Die auf Grund einer aktuellen Verarbeitungssituation zulässige Tagesfracht eines Inhaltsstoffes ergibt sich aus der Multiplikation der aktuellen Rüben-Tagesverarbeitungsmenge bzw. der aktuellen Derivate-Tagesproduktionsmenge eines Kalendermonates mit dem jeweiligen Emissionswert. Als aktuelle Rüben-Tagesverarbeitungsmenge bzw. aktuelle Derivate-Tagesproduktionsmenge eines Kalendermonates gilt jene, die an 80% der Verarbeitungs- bzw. Produktionstage des Monates unterschritten oder erreicht wird.
+(2) Eine Abwassereinleitung gemäß § 1 Abs. 3 ist gemäß § 6 AAEV zu beurteilen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12138097","since":"1995-12-31"} -->
+
+§ 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlagen A oder B ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
+(2) Für die Eigenüberwachung gilt:
+- 1. Ein Emissionswert für einen Abwasserparameter Nr. 2 oder 3, Nr. 5 oder 6 oder Nr. 8 bis 12 der Anlagen A oder B gilt im Rahmen der Eigenüberwachung als eingehalten, wenn bei fünf aufeinanderfolgenden Messungen vier Meßwerte nicht größer sind als der Emissionswert und lediglich ein Meßwert den Emissionswert um nicht mehr als 50% (bei Ammonium um nicht mehr als 200%) überschreitet („4 von 5“-Regel).
+- 2. Beim Parameter Temperatur ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der höchste Meßwert darf das 1,2fache des Emissionswertes nicht überschreiten.
+- 3. Beim Parameter pH-Wert ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der Emissionsbereich darf um max. 0,3 pH-Einheiten über- bzw. unterschritten werden.
+- 4. Bei kontinuierlicher Messung der Parameter Temperatur oder pH-Wert ist die „4 von 5“-Regel durch die 80%-Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen.
+- 5. Beim Parameter Ges. geb. Stickstoff gilt die Emissionsbegrenzung als eingehalten, wenn der arithmetische Mittelwert aller im Laufe eines Untersuchungsjahres gemessenen Wirkungsgrade der Elimination größer ist als der Mindestwirkungsgrad gemäß Anlage A oder B.
+(3) Für die Fremdüberwachung gilt:
+- 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 3, Nr. 5 oder 6 oder Nr. 8 bis 12 der Anlagen A oder B ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 4fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
+- 2. Für die Parameter Temperatur, pH-Wert und Ges. geb. Stickstoff gilt Abs. 2.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage C enthaltenen Methodenvorschriften durchzuführen.
+(5) Für eine Abwassereinleitung gemäß § 1 Abs. 3 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12138098","since":"1995-12-31"} -->
+
+§ 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 oder 2 hat innerhalb von 5 Jahren den Emissionsbegrenzungen der Anlagen A oder B (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12138099","since":"1995-12-31"} -->
+
+**Anlage A**
+**Emissionsbegrenzungen gemäß § 1 Abs. 1 *)**
+| Anforderungen an die Einleitung in ein Fließgewässer |
+| A.1 Allgemeine Parameter |
+| 1. | Temperatur | 30 ºC |
+| 2. | Toxizität GF | 2 |
+| a) |
+| 3. | Absetzbare Stoffe | 0,3 ml/l |
+| b) |
+| 4. | pH-Wert | 6,5 – 8,5 |
+| A.2 Anorganische Parameter |
+| 5. | Ammonium | 5 mg/l |
+| ber. als N | c) |
+| 6. | Chlorid | durch GF |
+| ber. als Cl | begrenzt |
+| 7. | Ges. geb. Stickstoff | e) |
+| ber. als N |
+| d) |
+| 8. | Gesamt-Phosphor | 1 mg/l |
+| ber. als P |
+| A.3 Organische Parameter |
+| 10. | Chem. Sauerstoffbedarf, | 0,35 kg/t g) |
+| CSB | 0,5 kg/t h) |
+| ber. als O2 | 75 mg/l |
+| f), i) |
+| 11. | Biochem. Sauerstoffbedarf, | 0,04 kg/t |
+| BSB5 | 20 mg/l |
+| ber. als O2 |
+| f), j) |
+a) Ökotoxikologischer Kennwert; im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+b) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
+c) Gilt nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserbehandlungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
+d) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
+e) Liegt der wasserrechtlichen Bewilligung der Abwasserbehandlungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der Abwasserbehandlungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der Abwasserbehandlungsanlage zufließende bzw. die aus der Abwasserbehandlungsanlage abfließende Fracht an Ges. geb. Stickstoff.
+f) Die Festlegungen für die Parameter Chemischer Sauerstoffbedarf und Biochemischer Sauerstoffbedarf erübrigen eine Festlegung für den Parameter Ges. org. geb. Kohlenstoff.
+g) Bei Zuckergewinnung ohne Einsatz des Quentinverfahrens.
+h) Bei Zuckergewinnung nach dem Quentinverfahren.
+i) Die spez. CSB-Fracht bezieht sich auf die Tonne verarbeiteter Rüben. In der Kampagnezeit ist die Festlegung für die spez. Fracht einzuhalten; außerhalb der Kampagnezeit ist die Festlegung für die Konzentration einzuhalten.
+j) Die spez. BSB5-Fracht bezieht sich auf die Tonne verarbeiteter Rüben. In der Kampagnezeit ist die Festlegung für die spez. Fracht einzuhalten; außerhalb der Kampagnezeit ist die Festlegung für die Konzentration einzuhalten.
+_______________________
+*) Bei einem Kampagnebetrieb gemäß § 1 Abs. 4 können für die Dauer der Einfahrphase der biologischen Stufe der Abwasserbehandlungsanlage zu Kampagnebeginn abweichende Regelungen gemäß § 33b Abs. 10 WRG getroffen werden.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12138100","since":"1995-12-31"} -->
+
+**Anlage B**
+**Emissionsbegrenzungen gemäß § 1 Abs. 2 *)**
+| Anforderungen an die Einleitung in ein Fließgewässer |
+| B.1 Allgemeine Parameter |
+| 1. | Temperatur | 30 ºC |
+| 2. | Toxizität GF | 2 |
+| a) |
+| 3. | Absetzbare Stoffe | 0,3 ml/l |
+| b) |
+| 4. | pH-Wert | 6,5 – 8,5 |
+| B.2 Anorganische Parameter |
+| 5. | Ammonium | 5 mg/l |
+| ber. als N | c) |
+| 6. | Chlorid | durch GF |
+| ber. als Cl | begrenzt |
+| 7. | Ges. geb. Stickstoff | e) |
+| ber. als N |
+| d) |
+| 8. | Gesamt-Phosphor | 2 mg/l |
+| ber. als P | f) |
+| B.3 Organische Parameter |
+| 9. | Ges. org. geb. | 35 mg/l |
+| Kohlenstoff, TOC | g) |
+| ber. als C |
+| 10. | Chem. Sauerstoffbedarf, | 100 mg/l |
+| CSB | h) |
+| ber. als O2 |
+| 11. | Biochem. Sauerstoffbedarf, | 20 mg/l |
+| BSB5 | 25 mg/l i) |
+| ber. als O2 |
+| 12. | Adsorb. org. geb. | 0,03 kg/t k) |
+| Halogene, (AOX) | 0,1 kg/t l) |
+| ber. als Cl |
+| j) |
+a) Ökotoxikologischer Kennwert; im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+b) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
+c) Gilt nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserbehandlungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
+d) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
+e) Liegt der wasserrechtlichen Bewilligung der Abwasserbehandlungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der Abwasserbehandlungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der Abwasserbehandlungsanlage zufließende bzw. die aus der Abwasserbehandlungsanlage abfließende Fracht an Ges. geb. Stickstoff.
+f) Bei Abwasser gemäß § 1 Abs. 5 Z 1 aus der Verarbeitung von Mais ist eine Ablaufkonzentration entsprechend einem Mindestwirkungsgrad der Gesamt-Phosphor-Entfernung von nicht weniger als 85% zulässig. Der Mindestwirkungsgrad für den Parameter Gesamt-Phosphor bezieht sich auf die der Abwasserbehandlungsanlage zufließende bzw. die aus der Abwasserbehandlungsanlage abfließende Gesamt-Phosphor-Fracht.
+g) Bei TOC-Zulaufkonzentrationen der Tagesmischproben über 350 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserbehandlungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der Abwasserbehandlungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der Abwasserbehandlungsanlage maßgebend.
+h) Bei CSB-Zulaufkonzentrationen der Tagesmischproben über 1000 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserbehandlungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der Abwasserbehandlungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der Abwasserbehandlungsanlage maßgebend.
+i) Bei Abwasser gemäß § 1 Abs. 5 Z 1 aus der Verarbeitung von Mais; bei BSB5-Zulaufkonzentrationen der Tagesmischproben über 850 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserbehandlungsanlage) ist eine Ablaufkonzentration entsprechend einer BSB5-Mindestabbauleistung von nicht weniger als 97%, maximal aber 40 mg/l, zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der BSB5-Tagesfrachten im Zulauf bzw. Ablauf der Abwasserbehandlungsanlage. Als BSB5-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der Abwasserbehandlungsanlage maßgebend.
+j) Vorschreibung nur erforderlich bei Abwasser aus der Stärkederivatisierung unter Einsatz chlorhaltiger oder chlorabspaltender Chemikalien. Bei Betrieben bzw. Anlagen mit Tätigkeiten gemäß § 1 Abs. 5 Z 1 oder 2 und Z 3 ist die Anforderung im Abwasserteilstrom aus der Stärkederivatisierung einzuhalten.
+k) Bezogen auf die Tonne Kartoffelstärkederivat.
+l) Bezogen auf die Tonne Maisstärkederivat.
+___________________
+*) Bei einem Kampagnebetrieb gemäß § 1 Abs. 5 zu Kampagnebeginn oder nach Betriebsstillständen, die länger als zwei Wochen angedauert haben, können für die Dauer der Einfahrphase der biologischen Stufe der Abwasserbehandlungsanlage abweichende Regelungen gemäß § 33b Abs. 10 WRG getroffen werden.
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12138101","since":"1995-12-31"} -->
+
+**Anlage C**
+**Methodenvorschriften gemäß § 4**
+- 1. Konzentrationen und Frachten von Abwasserinhaltsstoffen (Eigenschaften) der Anlagen A und B sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
+- 2. Ausgenommen von Z 1 sind die Parameter Nr. 1, 3 und 4 der Anlagen A und B; bei diesen Abwasserinhaltsstoffen (Eigenschaften) sind Stichproben zu ziehen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
+- 3. Die Parameter Nr. 3 sowie Nr. 7 bis 12 der Anlagen A und B beziehen sich auf Gesamtgehalte.
+- 4. Der Emissionsbegrenzung des Parameters Nr. 7 der Anlagen A und B liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 7 der Anlagen A und B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,5 mg/l (ber. als N).
+| Nr. | Parameter | Analysenmethode |
+| 7 | Gesamter gebundener | DIN 38409-H27, |
+| Stickstoff | Juli 1992 |
