@@ -524,7 +524,7 @@ Erhöhung des Urlaubsausmaßes für Invalide
 § 27b. (1) Der Vertragsbedienstete hat Anspruch auf Erhöhung des ihm gemäß § 27a gebührenden Urlaubsausmaßes um zwei Werktage, wenn am Stichtag (§ 27a Abs. 5) eine der folgenden Voraussetzungen gegeben ist:
 - 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr. 27/ 1964, wegen Minderung der Erwerbsfähigkeit;
 - 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
-- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. Nr. 329/1973;
+- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970;
 - 4. Besitz einer Gleichstellungsbescheinigung gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1953, BGBl. Nr. 21, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1958 oder gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1969 in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 329/1973.
 (2) Das im Abs. 1 genannte Ausmaß von zwei Werktagen erhöht
 sich bei einer Minderung der Erwerbsfähigkeit von mindestens
@@ -1132,6 +1132,12 @@ ABSCHNITT V
 § 63. (1) bis (3) (Anm.: Gegenstandslos)
 (4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12103472","since":"1988-10-01","amended_by":"BGBl. Nr. 289/1988"} -->
+
+§ 64. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+(2) Abs. 1 gilt nicht für die im § 1 Abs. 1 lit. e, im § 27b Abs. 1 Z 4 und im Abschnitt V (ausgenommen § 62) enthaltenen Zitierungen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12103215","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
