@@ -209,11 +209,11 @@ Freies Mandat
 Die Mitglieder des Landtages sind bei Ausübung dieses Berufes an keinen Auftrag gebunden.
 
 ## Art. 23
-<!-- {"label":"Art. 23","id":"LBG12002365","since":"1982-10-04"} -->
+<!-- {"label":"Art. 23","id":"LBG12002746","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
 
 Artikel 23
 Angelobung
-(1) Die Mitglieder des Landtages haben bei hrem Eintritt in den Landtag über Aufforderung des Präsidenten des alten Landtages durch die Worte "Ich gelobe" unverbrüchliche Treue der Republik Österreich und dem Burgenland, stete und volle Beachtung der Gesetze und gewissenhafte Erfüllung ihrer Pflichten zu geloben.
+(1) Die Mitglieder des Landtages haben bei ihrem Eintritt in den Landtag über Aufforderung des Präsidenten des alten Landtages durch die Worte "Ich gelobe" unverbrüchliche Treue der Republik Österreich und dem Burgenland, stete und volle Beachtung der Gesetze und gewissenhafte Erfüllung ihrer Pflichten zu geloben.
 (2) Später eintretende Landtagsabgeordnete leisten über Aufforderung des Präsidenten des Landtages die Angelobung bei ihrem Eintritt.
 
 ## Art. 24
@@ -323,11 +323,11 @@ Beurkundung, Gegenzeichnung
 (2) Auf gemeinsamen Beschluß der Präsidenten des Landtages können Änderungen im Text des Gesetzesbeschlusses zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vorgenommen werden.
 
 ## Art. 35
-<!-- {"label":"Art. 35","id":"LBG12002423","since":"1982-10-04"} -->
+<!-- {"label":"Art. 35","id":"LBG12002747","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
 
 **Artikel 35**
 **Kundmachung und Inkrafttreten**
-(1) Landesgesetze, Vereinbarungen gemäß Artikel 82, Verordnungen der und Kundmachungen der Ladesregierung und des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Verordnungen und Kundmachungen anderer Behörden können im Landesgesetzblatt verlautbart werden.
+(1) Landesgesetze, Vereinbarungen gemäß Artikel 82, Verordnungen der und Kundmachungen der Landesregierung und des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Verordnungen und Kundmachungen anderer Behörden können im Landesgesetzblatt verlautbart werden.
 (2) Die verbindende Kraft von Landesgesetzen, Vereinbarungen gemäß Artikel 82, Verordnungen und Kundmachungen beginnt, wenn in ihnen nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Landesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet.
 (3) Die Landesregierung wird ermächtigt, Rechtsvorschriften, die als Landesverfassungsgesetze oder Landesgesetze in Geltung stehen, in ihrer durch spätere Vorschriften ergänzten oder abgeänderten Fassung durch Kundmachung im Landesgesetzblatt mit rechtsverbindlicher Wirkung neu zu verlautbaren.
 (4) Die Berichtigung von Druckfehlern in den Verlautbarungen des Landesgesetzblattes obliegt dem Landeshauptmann.
@@ -361,11 +361,11 @@ Anfechtung von Landesgesetzen
 Wird der Landesvoranschlag nicht vor Beginn des folgenden Finanzjahres beschlossen, so ist die Landesregierung ermächtigt, den Landeshaushalt für die ersten drei Monate des folgenden Finanzjahres unter sinngemäßer Anwendung des Landesvoranschlages für das vorhergegangene Finanzjahr zu führen. Dabei dürfen Ausgaben, sofern ihre Höhe nicht durch Gesetz oder sonstige generelle Norm zwingend vorgeschrieben ist, für einen Monat ein Zwölftel der veranschlagten entsprechenden Ausgabenbeträge des vorhergegangenen Jahres nicht übersteigen. Die zur Erfüllung bereits vor Eintreten des Provisoriums bestehender rechtsverbindlicher Verpflichtungen erforderlichen Ausgaben sind nach Maßgabe ihrer Fälligkeit zu bestreiten. Nach Ablauf der drei Monate hat der Landtag durch Beschluß Vorkehrungen für die Haushaltsführung zu treffen.
 
 ## Art. 39
-<!-- {"label":"Art. 39","id":"LBG12002378","since":"1982-10-04"} -->
+<!-- {"label":"Art. 39","id":"LBG12002748","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
 
-Artikel 39
-Finanzplan
-(1) Die Landesregierung hat anläßlich der Vorlage des ersten Budgets ihrer Fuktionsperiode dem Landtag einen Finanzplan über die Grundlagen der Veranschlagungen für den Zeitraum der nächsten fünf Jahre vorzulegen.
+**Artikel 39**
+**Finanzplan**
+(1) Die Landesregierung hat anläßlich der Vorlage des ersten Budgets ihrer Funktionsperiode dem Landtag einen Finanzplan über die Grundlagen der Veranschlagungen für den Zeitraum der nächsten fünf Jahre vorzulegen.
 (2) Der Finanzplan hat insbesonders zu enthalten:
 - 1. Umfang und Zusammensetzung der voraussichtlichen Ausgaben in dem Zeitraum der nächsten fünf Jahre, gegliedert nach Jahresbeträgen und Aufgabenbereichen;
 - 2. die Bedeckungsmaßnahmen, die hiefür in Aussicht genommen werden;
@@ -400,13 +400,13 @@ Landesausschüsse
 (6) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 43
-<!-- {"label":"Art. 43","id":"LBG12002382","since":"1982-10-04"} -->
+<!-- {"label":"Art. 43","id":"LBG12002749","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
 
-Artikel 43
-Überprüfung der Geschäftsführung der Landesregierung
-Fragerecht des Landtages
+**Artikel 43**
+**Überprüfung der Geschäftsführung der Landesregierung**
+**Fragerecht des Landtages**
 (1) Der Landtag ist befugt, die Geschäftsführung der Landesregierung zu überprüfen und deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen.
-(2) Dem Fragerecht unterliegen insbesodere Regierungsakte sowie Angelegenheiten der behördlichen Verwaltung oder der Verwaltung des Landes als Träger von Privatrechten.
+(2) Dem Fragerecht unterliegen insbesondere Regierungsakte sowie Angelegenheiten der behördlichen Verwaltung oder der Verwaltung des Landes als Träger von Privatrechten.
 (3) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 44
