@@ -1707,6 +1707,48 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (5) Richtet sich die Ablehnung gegen einen Schriftführer oder eine andere bei Gericht oder in der Geschäftsstelle verwendete Person, so entscheidet über die Ablehnung der Gerichtsvorsteher. Über die Ablehnung eines Geschwornen oder Schöffen entscheidet vor der Hauptverhandlung die Ratskammer, während der Hauptverhandlung der Vorsitzende (§ 74a StPO.). Im übrigen sind die Bestimmungen der Abs. 1 bis 3 entsprechend anzuwenden (§§ 26, 27 JN., § 45 GOG., §§ 74, 74a StPO.).
 (6) Versuchen, durch Mißbrauch des Ablehnungsrechtes eine Verzögerung des Verfahrens herbeizuführen, ist entgegenzutreten. In bürgerlichen Rechtsachen hat der Richter trotz der Ablehnung alle Handlungen vorzunehmen, die keinen Aufschub gestatten; er hat ferner, wenn die Ablehnung offenbar unbegründet ist und die Absicht vermuten läßt, den Prozeß zu verschleppen, auch eine begonnene Verhandlung fortzusetzen, darf jedoch die Endentscheidung vor rechtskräftiger Zurückweisung der Ablehnung nicht fällen (§ 25 JN.). Wird in einem solchen Falle die Verhandlung bis zum Schlusse durchgeführt, so ist das Urteil binnen acht Tagen nach der rechtskräftigen Zurückweisung der Ablehnung zu fällen (§ 415 ZPO.).
 
+## § 188
+<!-- {"label":"§ 188","id":"NOR12004033","since":"1973-12-01"} -->
+
+§ 188. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR12004034","since":"1973-12-01"} -->
+
+§ 189. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
+
+## § 190
+<!-- {"label":"§ 190","id":"NOR12004035","since":"1973-12-01"} -->
+
+§ 190. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
+
+## § 191
+<!-- {"label":"§ 191","id":"NOR12004036","since":"1973-12-01"} -->
+
+§ 191. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
+
+## § 192
+<!-- {"label":"§ 192","id":"NOR12004037","since":"1973-12-01"} -->
+
+§ 192. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
+
+## § 193
+<!-- {"label":"§ 193","id":"NOR12004038","since":"1973-12-01"} -->
+
+§ 193. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
+
+## § 194
+<!-- {"label":"§ 194","id":"NOR12004039","since":"1973-12-01"} -->
+
+§ 194. Befugnisse des amtlichen Armenvertreters und des Armenanwaltes.
+(Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
+
+## § 195
+<!-- {"label":"§ 195","id":"NOR12004040","since":"1973-12-01"} -->
+
+§ 195. Dem Gerichte obliegende Rücksichten.
+(Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
+
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12004041","since":"1953-01-01"} -->
 
@@ -1841,6 +1883,29 @@ Die Berechnung nimmt der Kostenbeamte jenes Gerichtes I. Instanz vor, bei dem da
 - 2. Eine gesonderte Berechnung ist dann vorzunehmen, wenn für dritte Personen Beträge einzubringen sind (§ 1 Z 7 GEG. 1948).
 - 3. In Strafsachen geschieht die Berechnung in der Regel sofort nach rechtskräftiger Beendigung des Verfahrens.
 (2) Die Berechnung ist außen auf den Akt in auffallender Schrift oder durch Stampiglienaufdruck ersichtlich zu machen (zum Beispiel “Kosten bis S. 21 berechnet. 6. Oktober 1950, Unterschrift”).
+
+## § 212
+<!-- {"label":"§ 212","id":"NOR12004057","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+§ 212. Berechnung im Falle der Verfahrenshilfe.
+(1) Wenn in einem Streitverfahren für eine Verfahrenshilfe genießende Partei Kosten aus Amtsgeldern vorgeschossen wurden, so sind solche Kosten und die Gerichtsgebühren, von deren Entrichtung die Verfahrenshilfe genießende Partei vorläufig befreit war, einzubringen:
+- 1. von der Verfahrenshilfe genießenden Partei selbst, wenn ihr die Verfahrenshilfe entzogen oder sie sonst zur Nachzahlung der Beträge verpflichtet wird (§§ 68, 71 ZPO.);
+- 2. bei ihrem Gegner, wenn diesem der Ersatz der Prozeßkosten rechtskräftig auferlegt wurde oder er die Bezahlung durch Vergleich übernommen bat (§ 70 ZPO.).
+(2) Im Falle des Abs. 1 Z 2 hat der Kostenbeamte die Berechnung erst nach rechtskräftiger Beendigung des Verfahrens vorzunehmen.
+(3) Diese Bestimmungen gelten im Verfahren außer Streitsachen und im Strafverfahren auf Grund einer Privatanklage sinngemäß.
+(4) Im Exekutionsverfahren berechnet der Kostenbeamte des Exekutionsgerichtes die Gebühren und Kosten nach Abschluß des Exekutionsverfahrens, spätestens aber ein Jahr nach Beginn der Exekution.
+
+## § 213
+<!-- {"label":"§ 213","id":"NOR12004058","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+**§ 213. Persönliche Gebührenfreiheit.**
+Wenn an einem Verfahren eine Person teilnimmt, die aus einem anderen Grunde als dem der Verfahrenshilfe die persönliche Gebührenfreiheit nach den Bestimmungen über die Gerichtsgebühren genießt, so ist in Ansehung der Gebühren wie bei der Teilnahme einer Verfahrenshilfe genießenden Partei vorzugehen.
+
+## § 214
+<!-- {"label":"§ 214","id":"NOR12004059","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+**§ 214. Verzeichnung der Gebühren und Kosten.**
+Die im Laufe eines Verfahrens entstehenden Gebühren und Kosten sind, soweit sie nicht sofort eingebracht werden, in einer in die Augen fallenden Weise, allenfalls auf der Innenseite des Aktendeckels oder auf einem besonderen, dem Akte anzuschließenden Blatt, zu verzeichnen. Dies gilt auch im Falle der Verfahrenshilfe oder der persönlichen Gebührenfreiheit.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR12004060","since":"1953-01-01"} -->
