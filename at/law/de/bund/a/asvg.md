@@ -464,6 +464,13 @@ für 1997: 1 478 S)
 § 79. (1) Auf die Beiträge zur freiwilligen Versicherung sind die Bestimmungen des § 69 über die Rückforderung von Beiträgen mit der Maßgabe entsprechend anzuwenden, daß die Rückforderung von Beiträgen ungeachtet einer allfälligen Leistungserbringung auch dann möglich ist, wenn eine Bescheinigung für die vorläufige Krankenversicherung gemäß § 10 Abs. 7 für den gleichen Zeitraum ausgestellt worden ist, für den Beiträge zur Selbstversicherung in der Krankenversicherung entrichtet wurden, desgleichen auch im Falle einer rückwirkenden Einbeziehung in die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz. Auf die Beiträge zur Selbstversicherung in der Krankenversicherung sind überdies die Bestimmungen der §§ 59, 62, 64 bis 66 und 68 entsprechend anzuwenden.
 (2) Die Träger der Krankenversicherung haben die bei ihnen von den Selbstversicherten nach § 19a eingezahlten Beiträge zur Pensionsversicherung in entsprechender Anwendung der Bestimmungen des § 63 an den zuständigen Träger der Pensionsversicherung abzuführen.
 
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR12093538","since":"1994-01-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**4. UNTERABSCHNITT**
+**Grundsätze der langfristigen Finanzierung der Pensionsversicherung**
+§ 79a. Die Finanzierung der Pensionsversicherung ist durch Beiträge der Versicherten und Bundesbeiträge sicherzustellen. Übersteigt die Summe der gebührenden Beiträge des Bundes gemäß § 80 Abs. 1 ein Drittel der Gesamtaufwendungen in der Pensionsversicherung nach diesem Bundesgesetz, sind Mehraufwendungen der Pensionsversicherung gleichmäßig auf Bundesbeiträge und Beiträge für Pflichtversicherte aufzuteilen.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12093542","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
 
