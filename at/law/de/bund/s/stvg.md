@@ -1613,7 +1613,7 @@ Verfahren
 (4) Davon, daß eine bedingte Entlassung endgültig geworden ist, ist die Sicherheitsbehörde des Aufenthaltsortes des Entlassenen zu benachrichtigen.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40014488","since":"2000-12-30","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 181","id":"NOR40023086","since":"2001-11-28","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **SECHSTER TEIL**
 **Schlußbestimmungen**
@@ -1626,6 +1626,7 @@ Verfahren
 (7) § 132 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. September 1999 in Kraft.
 (8) Die §§ 15a bis 15c und 48 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Juni 2000 in Kraft.
 (9) Die §§ 9 Abs. 1 und 2, 17 Abs. 5, 52 Abs. 1 und 2, 131 Abs. 1 und 153 sowie die Überschrift des Dritten und Vierten Abschnittes im Dritten Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2000 treten mit 1. Jänner 2001 in Kraft, die §§ 11 bis 14, 107 Abs. 4, 116 Abs. 1, 120 und 121 Abs. 1 bis 3a und 5 mit 1. Jänner 2002.
+(10) Die §§ 32a Abs. 2 erster Satz, 52 Abs. 1 und 2, 54a Abs. 2, 113 sowie § 180 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
