@@ -2004,8 +2004,8 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 <!-- {"label":"§ 283","id":"NOR40021745","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Zwangsstrafen**
-§ 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 244, 245, 247, 248, 270, 272 und 277 bis 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 und im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.
-(2) Kommen die Vorstandsmitglieder (Geschäftsführer), die Abwickler, die Aufsichtsratsmitglieder und die für die inländische Zweigniederlassung einer ausländischen Kapitalgesellschaft im Inland vertretungsbefugten Personen ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe bis zu 50 000 S zu verhängen und der Beschluß über die verhängte Zwangsstrafe auf Kosten der Gesellschaft im Bekanntmachungsblatt zu veröffentlichen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
+§ 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 244, 245, 247, 248, 270, 272 und 277 bis 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 und im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten.
+(2) Kommen die Vorstandsmitglieder (Geschäftsführer), die Abwickler, die Aufsichtsratsmitglieder und die für die inländische Zweigniederlassung einer ausländischen Kapitalgesellschaft im Inland vertretungsbefugten Personen ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe bis zu 3 600 Euro zu verhängen und der Beschluß über die verhängte Zwangsstrafe zu veröffentlichen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
 
 ## § 343
 <!-- {"label":"§ 343","id":"NOR12021772","since":"1939-03-01"} -->
@@ -5717,3 +5717,14 @@ Die zur Zeit des Inkrafttretens dieser Verordnung im Firmenbuch eingetragenen Fi
 **(Anm.: aus dRGBl. I S 1999/1938, zu § 121, dRGBl. Nr. 219/1897)**
 (1) Auf offene Handelsgesellschaften und Kommanditgesellschaften, die vor dem Tage des Inkrafttretens dieser Verordnung in das Firmenbuch eingetragen worden sind, sind die Vorschriften des Handelsgesetzbuchs nur mit folgender Einschränkung anzuwenden: Soweit der Gesellschaftsvertrag nichts anderes bestimmt, sind jedem persönlich haftenden Gesellschafter und jedem Kommanditisten am Schluß eines jeden Geschäftsjahres von seinem Kapitalanteil Zinsen zu vier vom Hundert gutzuschreiben und von den während des Geschäftsjahres auf den Kapitalanteil entnommenen Geldern Zinsen in demselben Maßstab zur Last zu schreiben. Die dem Gesellschafter hiernach zukommenden Zinsen vermehren seinen Kapitalanteil und sind ihm auf sein Verlangen auszuzahlen. Auf den nach Deckung dieser Zinsen verbleibenden Gewinn und auf den durch sie gebildeten oder vermehrten Verlust sind die §§ 120 bis 122 des Handelsgesetzbuchs anzuwenden.
 (2) Findet ein beim Inkrafttreten dieser Verordnung anhängiger Rechtsstreit dadurch seine Erledigung, daß die Haftung der Kommanditisten nach § 171 Abs. 2 des Handelsgesetzbuchs nur noch von dem Konkursverwalter geltend gemacht werden kann, so hat das Gericht die Kosten des Rechtsstreits angemessen zu verteilen.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021748","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 283, dRGBl. S 219/1897)**
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+- 2. und 3. (Anm.: betrifft andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+- 5. – 30. (Anm.: betrifft andere Rechtsvorschriften)

@@ -1081,7 +1081,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 <!-- {"label":"§ 125","id":"NOR40021730","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 125.
-§ 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
+§ 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40021079","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -1311,3 +1311,14 @@ der Fassung des Art. X dieses Bundesgesetzes, § 55 des Gerichtsorganisationsges
 (14) (Anm.: ÜR zur Umstellung des Handelsregisters auf das Firmenbuch durch BGBl. Nr. 10/1991.)
 (15) (Anm.: ÜR zur Umstellung des Handelsregisters auf das Firmenbuch durch BGBl. Nr. 10/1991.)
 (16) (Anm.: ÜR zur Umstellung des Handelsregisters auf das Firmenbuch durch BGBl. Nr. 10/1991.)
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021732","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 125, RGBl. Nr. 58/1906)**
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+- 2. und 3.(Anm.: betrifft andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+- 5. - 30. (Anm.: betrifft andere Rechtsvorschriften)

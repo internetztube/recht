@@ -59,10 +59,10 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 (2) Soweit die Senate der selbständigen Handelsgerichte und die Senate der Landesgerichte in Handelssachen (Handelssenate) über bürgerliche Rechtsstreitigkeiten in erster Instanz und über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelssachen gefällten Urteile der Bezirksgerichte nach den Vorschriften der §§ 480 bis 500 ZPO in zweiter Instanz entscheiden, wird die Stelle eines Mitglieds durch einen fachmännischen Laienrichter aus dem Handelsstand versehen. In allen anderen Fällen sind die Senate der Landes- und Handelsgerichte mit Richtern besetzt.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12039772","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 7a","id":"NOR40021749","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 7a. (1) In Rechtsstreitigkeiten über vermögensrechtliche Ansprüche, die vor die Gerichtshöfe erster Instanz gehören, entscheidet ein Mitglied des Gerichtes als Einzelrichter nach den Vorschriften für das Verfahren vor den Gerichtshöfen erster Instanz.
-(2) Übersteigt jedoch der Wert des Streitgegenstandes an Geld oder Geldeswert (§§ 54 bis 60) den Betrag von 650 000 S, so entscheidet der Senat, wenn dies eine der Parteien beantragt; diesen Antrag hat der Kläger in der Klage, der Beklagte in der Klagebeantwortung zu stellen; wird der Streitwert erst nachträglich über diesen Betrag erweitert, so kann der Antrag nicht mehr gestellt werden. Wird nachträglich der Streitwert vor dem Schluß der mündlichen Streitverhandlung auf oder unter diesen Betrag eingeschränkt oder der Antrag auf Senatsbesetzung mit Zustimmung des Gegners bis zu diesem Zeitpunkt zurückgezogen, so tritt an die Stelle des Senats der Vorsitzende oder das sonst in der Geschäftsverteilung bestimmte Mitglied dieses Senats.
+(2) Übersteigt jedoch der Wert des Streitgegenstandes an Geld oder Geldeswert (§§ 54 bis 60) den Betrag von 50 000 Euro, so entscheidet der Senat, wenn dies eine der Parteien beantragt; diesen Antrag hat der Kläger in der Klage, der Beklagte in der Klagebeantwortung zu stellen; wird der Streitwert erst nachträglich über diesen Betrag erweitert, so kann der Antrag nicht mehr gestellt werden. Wird nachträglich der Streitwert vor dem Schluß der mündlichen Streitverhandlung auf oder unter diesen Betrag eingeschränkt oder der Antrag auf Senatsbesetzung mit Zustimmung des Gegners bis zu diesem Zeitpunkt zurückgezogen, so tritt an die Stelle des Senats der Vorsitzende oder das sonst in der Geschäftsverteilung bestimmte Mitglied dieses Senats.
 (3) Über die Führung des Firmenbuchs und gesellschaftsrechtliche Angelegenheiten, in Kraftloserklärungssachen, über Anträge auf Erlassung von Zahlungsaufträgen im Mandatsverfahren und im Verfahren in Wechselstreitigkeiten, ferner über die Bestätigung der Vollstreckbarkeit und ihre Aufhebung sowie über Anträge auf Exekutionsbewilligung entscheidet beim Gerichtshof in erster Instanz jedenfalls der Einzelrichter.
 (4) Besondere Vorschriften, die die Entscheidung des Gerichtshofs erster Instanz durch den Senat vorsehen, bleiben durch die in den Abs. 1 und 2 getroffene Regelung unberührt.
 
@@ -409,14 +409,14 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12039780","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 49","id":"NOR40021750","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Zweiter Theil.
 Von der Gerichtsbarkeit in Streitsachen.
 **Erster Abschnitt.**
 Bezirksgerichte.
 §. 49.
-(1) Vor die Bezirksgerichte gehören Streitigkeiten über vermögensrechtliche Ansprüche einschließlich der zum Mandatsverfahren gehörigen Streitigkeiten, wenn der Streitgegenstand an Geld oder Geldeswert den Betrag von 130 000 S nicht übersteigt, und diese Streitigkeiten nicht ihrer Beschaffenheit nach ohne Rücksicht auf den Wert des Streitgegenstandes Gerichtshöfen erster Instanz zugewiesen sind.
+(1) Vor die Bezirksgerichte gehören Streitigkeiten über vermögensrechtliche Ansprüche einschließlich der zum Mandatsverfahren gehörigen Streitigkeiten, wenn der Streitgegenstand an Geld oder Geldeswert den Betrag von 10 000 Euro nicht übersteigt, und diese Streitigkeiten nicht ihrer Beschaffenheit nach ohne Rücksicht auf den Wert des Streitgegenstandes Gerichtshöfen erster Instanz zugewiesen sind.
 (2) Ohne Rücksicht auf den Wert des Streitgegenstandes gehören vor die Bezirksgerichte:
 - 1. Streitigkeiten über die Vaterschaft zu einem unehelichen Kind;
 - 1a. Streitigkeiten über die dem Vater eines unehelichen Kindes gegenüber diesem und der Mutter des Kindes gesetzlich obliegenden Pflichten;
@@ -442,10 +442,10 @@ Bezirksgerichte.
 Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12039781","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 51","id":"NOR40021751","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Handelsgerichte.**
-§ 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 130 000 S übersteigt:
+§ 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 10 000 Euro übersteigt:
 - 1. Streitigkeiten aus Handelsgeschäften, wenn die Klage gegen einen Kaufmann, eine Handelsgesellschaft oder eine registrierte Genossenschaft gerichtet ist und das Geschäft auf seiten des Beklagten ein Handelsgeschäft ist;
 - 2. Streitigkeiten, die aus den Berufsgeschäften von Handelsmaklern (Sensalen), Wägern, Messern und anderen Personen, die zur Vornahme und Bestätigung solcher Geschäfte im Handelsverkehr bestellt sind, entstehen, wenn diese Streitigkeiten zwischen ihnen und ihren Auftraggebern geführt werden;
 - 3. Streitigkeiten aus den Rechtsverhältnissen der Kaufleute mit ihren Prokuristen, Handlungsbevollmächtigten und Handlungsgehilfen, ferner aus den Rechtsverhältnissen aller dieser Personen zu Dritten, denen sie sich im Gewerbe des Arbeitgebers verantwortlich gemacht haben, und aus den Rechtsverhältnissen zwischen Dritten und solchen Personen, die wegen mangelnder Prokura oder Handlungsvollmacht haften, soweit nicht das Gewerbegericht zuständig ist;
@@ -463,10 +463,10 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 (3) Wo ein selbständiges Handelsgericht nicht besteht, wird die Gerichtsbarkeit in allen vorgenannten Rechtsstreitigkeiten durch die Handelssenate der Landesgerichte ausgeübt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12039782","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 52","id":"NOR40021752","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 52.
-(1) An Orten, an denen ein selbständiges Handelsgericht und Bezirksgerichte für Handelssachen bestehen, gehören die im § 51 Abs. 1 angeführten Streitigkeiten, bei denen der Streitgegenstand an Geld oder Geldeswert die Summe von 130 000 S nicht übersteigt, vor die Bezirksgerichte für Handelssachen.
+**§ 52.**
+(1) An Orten, an denen ein selbständiges Handelsgericht und Bezirksgerichte für Handelssachen bestehen, gehören die im § 51 Abs. 1 angeführten Streitigkeiten, bei denen der Streitgegenstand an Geld oder Geldeswert die Summe von 10 000 Euro nicht übersteigt, vor die Bezirksgerichte für Handelssachen.
 (2) Im gleichen Umfange sind die etwa an anderen Orten bestehenden besonderen Bezirksgerichte für Handelssachen zur Ausübung der Gerichtsbarkeit in Streitsachen zuständig.
 
 ## § 54
@@ -478,22 +478,22 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 (2) Zuwachs, Früchte, Zinsen, Schäden und Kosten, die als Nebenforderungen geltend gemacht werden, bleiben bei der Wertberechnung unberücksichtigt.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12020834","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 55","id":"NOR40021753","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 55. (1) Mehrere in einer Klage geltend gemachte Ansprüche sind zusammenzurechnen, wenn
 - 1. sie von einer einzelnen Partei gegen eine einzelne Partei erhoben werden und in einem tatsächlichen oder rechtlichen Zusammenhang stehen oder
 - 2. sie von mehreren Parteien oder gegen mehrere Parteien erhoben werden, die Streitgenossen nach § 11 Z 1 ZPO sind.
 (2) Wird der gleiche Anspruch durch oder gegen mehrere Personen geltend gemacht, denen der Anspruch solidarisch zusteht oder für den sie solidarisch haften, so richtet sich der Wert nach der Höhe des einfachen Anspruchs.
 (3) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist der Gesamtbetrag der noch unberichtigten Kapitalsforderung maßgebend.
-(4) In Rechtsstreitigkeiten, in denen ein im § 29 KSchG genannter Verband einen ihm zur Geltendmachung abgetretenen, in Geld bestehenden Anspruch gegen eine Partei klagsweise geltend macht, gilt, wenn der begehrte Geldbetrag niedriger ist, der Betrag von 60 000 S als Streitwert.
+(4) In Rechtsstreitigkeiten, in denen ein im § 29 KSchG genannter Verband einen ihm zur Geltendmachung abgetretenen, in Geld bestehenden Anspruch gegen eine Partei klagsweise geltend macht, gilt, wenn der begehrte Geldbetrag niedriger ist, der Betrag von 4 500 Euro als Streitwert.
 (5) Die Abs. 1 bis 4 sind auch für die Besetzung des Gerichts (§ 7a), die Zulässigkeit von Rechtsmitteln und die Berufungsgründe (§ 501 ZPO) maßgebend.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12039783","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 56","id":"NOR40021754","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 56.
 (1) Erbietet sich der Kläger an Stelle der angesprochenen Sache eine bestimmte Geldsumme anzunehmen oder stellt er ein alternatives Begehren auf Zuerkennung einer Geldsumme, so ist die in der Klage angegebene Geldsumme für die Beurtheilung der Zuständigkeit und für die Besetzung des Gerichtes (§ 7a) maßgebend.
-(2) In allen anderen Fällen hat der Kläger den Wert eines nicht in einem Geldbetrag bestehenden vermögensrechtlichen Streitgegenstandes in der Klage anzugeben. Dies gilt insbesondere auch in Ansehung von Feststellungsklagen. Unterläßt der Kläger eine Bewertung in einer Klage, so gilt der Betrag von 52 000 S als Streitwert.
+(2) In allen anderen Fällen hat der Kläger den Wert eines nicht in einem Geldbetrag bestehenden vermögensrechtlichen Streitgegenstandes in der Klage anzugeben. Dies gilt insbesondere auch in Ansehung von Feststellungsklagen. Unterläßt der Kläger eine Bewertung in einer Klage, so gilt der Betrag von 4 000 Euro als Streitwert.
 (3) Bei der Bewertung des Streitgegenstandes sind die dem Kläger etwa obliegenden Gegenleistungen nicht in Abzug zu bringen.
 
 ## § 57
@@ -516,12 +516,12 @@ Bei Streitigkeiten, welche nur die Sicherstellung einer Forderung oder ein Pfand
 Bei Klagen auf Vornahme von Arbeiten oder anderen persönlichen Leistungen, auf Duldung oder Unterlassung, auf Abgabe von Willenserklärungen ist die vom Kläger angegebene Höhe seines Interesses als Wert des Streitgegenstandes anzusehen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12020839","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 60","id":"NOR40021755","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 60.
 (1) Erscheint bei einer Klage, welche bei einem Gerichtshofe erster Instanz angebracht wurde, die vom Kläger angegebene Summe, zu deren Annahme an Stelle der angesprochenen Sache er sich erboten hat (§ 56 Absatz 1), oder die im Sinne des §. 56 Absatz 2 erfolgte Bewertung des Streitgegenstandes übermäßig hoch gegriffen, so kann das Gericht, wenn es zugleich wahrscheinlich ist, dass bei richtigerer Bewertung des Streitgegenstandes dieser die für die Zuständigkeit des Gerichtshofes oder für die Besetzung des Gerichtes (§ 7a) maßgebende Wertgrenze nicht erreichen dürfte, von amtswegen die ihm zur Prüfung der Richtigkeit der Wertangabe nöthig erscheinenden Erhebungen und insbesondere die Einvernehmung der Parteien, die Vornahme eines Augenscheines und, wenn es ohne erheblichen Kostenaufwand und ohne besondere Verzögerung geschehen kann, auch die Begutachtung durch Sachverständige anordnen. Dies kann erforderlichenfalls auch schon vor Anberaumung der mündlichen Verhandlung geschehen.
 (2) Als Wert einer grund- oder hauszinssteuerpflichtigen unbeweglichen Sache ist jener Betrag anzusehen, welcher als Steuerschätzwert für die Gebürenbemessung in Betracht kommt.
-(3) Muss infolge der Ergebnisse solcher Erhebungen und Beweisführungen die Streitsache von dem Gerichtshofe an das Bezirksgericht abgetreten werden, so hat der Kläger die durch diese Erhebungen und Beweisführungen entstandenen Kosten zu tragen oder zu ersetzen. Dasselbe gilt, wenn nach dem Ergebnisse solcher Erhebungen und Beweisführungen der mit mehr als 500 000 S angegebene Wert des Streitgegenstandes den Betrag von 500 000 S nicht übersteigt (§ 7a).
+(3) Muss infolge der Ergebnisse solcher Erhebungen und Beweisführungen die Streitsache von dem Gerichtshofe an das Bezirksgericht abgetreten werden, so hat der Kläger die durch diese Erhebungen und Beweisführungen entstandenen Kosten zu tragen oder zu ersetzen. Dasselbe gilt, wenn nach dem Ergebnisse solcher Erhebungen und Beweisführungen der mit mehr als 50 000 Euro angegebene Wert des Streitgegenstandes den Betrag von 50 000 Euro nicht übersteigt (§ 7a).
 (4) Außer dem in Absatz 1 bezeichneten Falle ist die in der Klage enthaltene Bewertung des Streitgegenstandes in Ansehung der Zuständigkeit und der Besetzung des Gerichtes (§ 7a) sowohl für das Gericht als für den Gegner bindend.
 
 ## § 61
@@ -1116,3 +1116,14 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 - 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI
 Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG – soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
 (Anm.: Z 15 bis Z 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021756","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 7a, 49, 51, 52, 55, 56 und 60, RGBl. Nr. 111/1895)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis Z 12 betreffen andere Rechtsvorschriften)
+- 13. Die Art. 49 Z 1 und 2 (§§ 54b Abs. 1 Z 2, 54g EO), 59 (Jurisdiktionsnorm), 77 Z 2, 3 und 5 (§§ 17a Abs. 2 Z 1, 18 Abs. 2 Z 1 lit. a, 22 Abs. 2 Z 1 lit. b und Z 2 lit. a RPflG) sowie 94 Z 1, 2, 9 und 11 (§§ 27 Abs. 1 und Abs. 3, 29 Abs. 1, 448 Abs. 1, 451 Abs. 1 ZPO) sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag bei Gericht nach dem 31. Dezember 2001 angebracht wird.
+(Anm.: Z 14 bis Z 30 betreffen andere Rechtsvorschriften)

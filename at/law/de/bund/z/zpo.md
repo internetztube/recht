@@ -214,11 +214,11 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Die Vertretung durch einen Bevollmächtigten schließt auch in jenen Fällen, in welchen die Vertretung durch Rechtsanwalt geboten ist, nicht aus, dass die Partei in Begleitung ihres Bevollmächtigten vor Gericht erscheint und daselbst neben diesem mündliche Erklärungen abgibt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12039785","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 27","id":"NOR40022185","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 52 000 S übersteigt, und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
+§ 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
 (2) Der Abs. 1 findet - vorbehaltlich des § 29 Abs. 1 - keine Anwendung auf die Angelegenheiten, die von Gesetzes wegen ohne Rücksicht auf den Wert des Streitgegenstandes vor die Bezirksgerichte gehören, auf die erste Tagsatzung und, soweit dieses Gesetz nicht etwas anderes bestimmt, auch nicht auf diejenigen Prozeßhandlungen, welche vor einem ersuchten oder beauftragten Richter, vor dem Gerichtsvorsteher oder Vorsitzenden eines Senates vorgenommen werden; der Abs. 1 gilt auch nicht für die in der Gerichtskanzlei vorzunehmenden Erklärungen und Handlungen.
-(3) Der Abs. 1 findet ferner keine Anwendung auf eine Tagsatzung, in der ein Klagebegehren mit einem Streitwert bis 52 000 S auf einen solchen über 52 000 S erweitert wird, und schließlich auch nicht auf Vergleiche vor einem Bezirksgericht, selbst wenn deren Betrag oder Geldeswert 52 000 S übersteigt.
+(3) Der Abs. 1 findet ferner keine Anwendung auf eine Tagsatzung, in der ein Klagebegehren mit einem Streitwert bis 4 000 Euro auf einen solchen über 4 000 Euro erweitert wird, und schließlich auch nicht auf Vergleiche vor einem Bezirksgericht, selbst wenn deren Betrag oder Geldeswert 4 000 Euro übersteigt.
 (4) Die Vertretungsbefugnis der Finanzprocuratur bleibt auch in den Fällen, in welchen die Vertretung der Parteien durch Rechtsanwalt geboten ist, unberührt.
 
 ## § 28
@@ -229,9 +229,9 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Wird gegen eine solche Partei während der Dauer des Processes die Disciplinarstrafe der Streichung von der Liste der Rechtsanwälte, der Entsetzung vom Amte, der Versetzung in den Ruhestand oder der Dienstentlassung verhängt, so ist von ihr für das weitere Verfahren, sofern in demselben die Vertretung durch Rechtsanwalt geboten ist, ein Rechtsanwalt zu bestellen. Eine Unterbrechung des Verfahrens findet deshalb nicht statt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12039786","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 29","id":"NOR40022186","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2 b JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 52 000 S übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
+§ 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2b JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
 (2) Der § 27 Abs. 3 gilt sinngemäß.
 (3) Personen, welche dem Richter als Winkelschreiber bekannt sind, dürfen weder zur Verhandlung, noch zu anderen Processhandlungen als Bevollmächtigte zugelassen werden. Gegen diese Verweigerung der Zulassung ist ein abgesondertes Rechtsmittel nicht statthaft.
 
@@ -1361,17 +1361,17 @@ Bei Verhandlungen vor Gerichtshöfen hat der Vorsitzende des Senates für die Au
 (4) Wenn eine an der Verhandlung betheiligte Person entfernt wurde, kann auf Antrag gegen sie in gleicher Weise verfahren werden, als wenn sie sich freiwillig entfernt hätte.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR12020332","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 199","id":"NOR40022188","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 199.
-(1) Demjenigen, der sich bei der Verhandlung einer gröberen Ungebür, insbesondere einer Beleidigung der Mitglieder des Gerichtes, einer Partei, eines Vertreters, Zeugen oder Sachverständigen schuldig macht, kann, vorbehaltlich der strafgerichtlichen oder disciplinaren Verfolgung, eine Ordnungsstrafe bis zu 20 000 S durch Beschluss des Senates auferlegt werden.
+(1) Demjenigen, der sich bei der Verhandlung einer gröberen Ungebür, insbesondere einer Beleidigung der Mitglieder des Gerichtes, einer Partei, eines Vertreters, Zeugen oder Sachverständigen schuldig macht, kann, vorbehaltlich der strafgerichtlichen oder disciplinaren Verfolgung, eine Ordnungsstrafe bis zu 1 450 Euro durch Beschluss des Senates auferlegt werden.
 (2) Gegen denjenigen, welcher sich den zur Erhaltung der Ordnung und Ruhe getroffenen Anordnungen des Vorsitzenden oder des Senates widersetzt, kann Haft bis zu drei Tagen verhängt werden.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR12020333","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 200","id":"NOR40022189","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 200.
-(1) Macht sich ein Processbevollmächtigter einer Störung der Verhandlung (§. 198) oder einer Ungebür oder Beleidigung (§. 199) schuldig, so kann er vom Senate mit einem Verweise oder einer Geldstrafe bis zum Betrage von 20 000 S belegt werden.
+(1) Macht sich ein Processbevollmächtigter einer Störung der Verhandlung (§. 198) oder einer Ungebür oder Beleidigung (§. 199) schuldig, so kann er vom Senate mit einem Verweise oder einer Geldstrafe bis zum Betrage von 1 450 Euro belegt werden.
 (2) Setzt der Bevollmächtigte sein ungehöriges Benehmen fort, oder widersetzt er sich den zur Erhaltung der Ordnung und Ruhe getroffenen Anordnungen des Vorsitzenden oder des Senates, so kann ihm durch Beschluss des Senates das Wort entzogen und, wenn nöthig, die Partei aufgefordert werden, einen anderen Bevollmächtigten zu bestellen; kann dies nicht sogleich geschehen, so ist die Tagsatzung von amtswegen zu erstrecken. Die Kosten der vereitelten Tagsatzung und der Erstreckung treffen den schuldtragenden Bevollmächtigten.
 (3) Über einen Rechtsanwalt oder einen Notar darf keine Geldstrafe (Abs. 1) verhängt werden. Sein Verhalten ist der zuständigen Disziplinarbehörde bekanntzugeben.
 
@@ -1534,7 +1534,7 @@ Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassun
 (3) Die von einer Partei dem Gerichte übergebenen Schriftstücke sind dieser Partei auf ihr Begehren wieder auszufolgen, wenn der Zweck der Aufbewahrung entfallen ist.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR40022190","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 220","id":"NOR40023248","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Siebenter Titel.
 Strafen.
@@ -2307,11 +2307,11 @@ Alle Umstände, welche auf die Unbefangenheit des Zeugen und die Glaubwürdigkei
 Steht die als Zeuge zu ladende Person in einem öffentlichen Amte oder Dienste und muss voraussichtlich zur Wahrung der Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Verhinderung dieser Person eintreten, so ist gleichzeitig deren unmittelbarer Vorgesetzter von der ergangenen Ladung zu benachrichtigen.
 
 ## § 332
-<!-- {"label":"§ 332","id":"NOR12039806","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 332","id":"NOR40022191","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 332.
-(1) Ist einem Zeugen voraussichtlich eine Vergütung zu leisten und ist dem Beweisführer nicht die Verfahrenshilfe bewilligt, so hat der Vorsitzende oder der beauftragte oder ersuchte Richter anzuordnen, daß ein von ihm zu bestimmender Betrag zur Deckung des durch die Vernehmung des Zeugen entstehenden Aufwandes vom Beweisführer innerhalb einer bestimmten Frist vorschußweise zu erlegen ist. Hievon ist abzusehen, wenn die vom Staatsschatze in dem Verfahren vorläufig zu leistenden Zeugengebühren insgesamt den Betrag von 1 300 S voraussichtlich nicht übersteigen und mit ihrer Einbringung bestimmt zu rechnen ist.
-(2) Bei nicht rechtzeitigem Erlag dieses Vorschusses hat die Ausfertigung der Ladung zu unterbleiben und ist die Verhandlung auf Antrag des Gegners ohne Rücksicht auf die ausständige Beweisaufnahme fortzusetzen (§ 279). Der Beschluß, mit dem der Erlag eines Kostenvorschusses aufgetragen wird, ist nur hinsichtlich seiner Höhe und nur dann anfechtbar, wenn der Gesamtbetrag der einer Partei aufgetragenen Vorschüsse 30 000 S übersteigt.
+(1) Ist einem Zeugen voraussichtlich eine Vergütung zu leisten und ist dem Beweisführer nicht die Verfahrenshilfe bewilligt, so hat der Vorsitzende oder der beauftragte oder ersuchte Richter anzuordnen, daß ein von ihm zu bestimmender Betrag zur Deckung des durch die Vernehmung des Zeugen entstehenden Aufwandes vom Beweisführer innerhalb einer bestimmten Frist vorschußweise zu erlegen ist. Hievon ist abzusehen, wenn die vom Staatsschatze in dem Verfahren vorläufig zu leistenden Zeugengebühren insgesamt den Betrag von 100 Euro voraussichtlich nicht übersteigen und mit ihrer Einbringung bestimmt zu rechnen ist.
+(2) Bei nicht rechtzeitigem Erlag dieses Vorschusses hat die Ausfertigung der Ladung zu unterbleiben und ist die Verhandlung auf Antrag des Gegners ohne Rücksicht auf die ausständige Beweisaufnahme fortzusetzen (§ 279). Der Beschluß, mit dem der Erlag eines Kostenvorschusses aufgetragen wird, ist nur hinsichtlich seiner Höhe und nur dann anfechtbar, wenn der Gesamtbetrag der einer Partei aufgetragenen Vorschüsse 2 500 Euro übersteigt.
 
 ## § 333
 <!-- {"label":"§ 333","id":"NOR12020469","since":"1920-10-01","amended_by":"StGBl. Nr. 321/1920"} -->
@@ -3087,7 +3087,7 @@ Die Ladung des Beklagten geschieht durch Zustellung einer schriftlichen Ausferti
 (2) In diesem Falle ist das Klagebegehren in dem Verhandlungsprotokolle aufzuzeichnen.
 
 ## § 440
-<!-- {"label":"§ 440","id":"NOR12020578","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 440","id":"NOR40022192","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 440.
 (1) Im bezirksgerichtlichen Verfahren ist in der Regel schon die erste Tagsatzung zur Vornahme der Streitverhandlung zu bestimmen. Es kann jedoch die abgesonderte Abhaltung einer ersten Tagsatzung zur Vornahme der im §. 239 bezeichneten Processhandlungen angeordnet werden. In diesem Falle kann bei der ersten Tagsatzung auch der Sachverhalt soweit erörtert werden, als es nothwendig ist, um die für die Vorbereitung der mündlichen Streitverhandlung erforderlichen prozeßleitenden Verfügungen zu treffen.
@@ -3095,7 +3095,7 @@ Die Ladung des Beklagten geschieht durch Zustellung einer schriftlichen Ausferti
 (3) In Rechtsstreitigkeiten, welche die Richtigkeit einer Rechnung, eine Vermögensauseinandersetzung oder ähnliche Verhältnisse betreffen, bei denen eine erhebliche Anzahl von streitigen Ansprüchen oder Gegenansprüchen und Erinnerungen zu verhandeln ist, kann jedoch das Gericht den Parteien, wenn sie durch Rechtsanwälte vertreten sind, den Wechsel vorbereitender Schriftsätze auftragen oder zur Vorbereitung der mündlichen Streitverhandlung die Parteien zu gerichtlichem Protokoll einvernehmen.
 (4) Die mündliche Verhandlung ist womöglich bei der ersten über die Klage bestimmten Tagsatzung zu Ende zu führen.
 (5) Der Auftrag zur schriftlichen Feststellung von Anträgen und Erklärungen (§. 265) kann vom Richter nur denjenigen Parteien ertheilt werden, welche bei der mündlichen Verhandlung durch Rechtsanwälte vertreten sind.
-(6) Die Höhe eines aufgetragenen Kostenvorschusses kann schon dann angefochten werden (§ 332 Abs. 2), wenn der Gesamtbetrag der einer Partei aufgetragenen Vorschüsse 15 000 S übersteigt.
+(6) Die Höhe eines aufgetragenen Kostenvorschusses kann schon dann angefochten werden (§ 332 Abs. 2), wenn der Gesamtbetrag der einer Partei aufgetragenen Vorschüsse 1 250 Euro übersteigt.
 
 ## § 441
 <!-- {"label":"§ 441","id":"NOR12020579","since":"1898-01-01"} -->
@@ -3143,19 +3143,19 @@ Wenn ein nicht ausschließlich zur Ausübung der Gerichtsbarkeit in Handelssache
 In den Ausfertigungen der Urtheile ist insbesondere hervorzuheben, dass für die Ergreifung eines Rechtsmittels gegen das Urtheil, sowie für das Rechtsmittelverfahren überhaupt die Vertretung durch einen Rechtsanwalt erforderlich ist.
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR12039808","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 448","id":"NOR40022193","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Mahnverfahren
-§ 448. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 130 000 S nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
+§ 448. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 10 000 Euro nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
 (2) Ein Zahlungsbefehl darf nicht erlassen werden, wenn
 - 1. die Klage zurückzuweisen ist;
 - 2. nach den Angaben in der Klage oder offenkundig (§ 269) die Forderung nicht klagbar, noch nicht fällig, von einer Gegenleistung abhängig oder der Beklagte unbekannten Aufenthalts ist;
 - 3. der Beklagte seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz im Ausland hat.
 
 ## § 448a
-<!-- {"label":"§ 448a","id":"NOR12160314","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 448a","id":"NOR40022194","since":"2002-01-01"} -->
 
-§ 448a. (1) Hat eine Partei durch unrichtige oder unvollständige Angaben in der Klage die Erlassung eines bedingten Zahlungsbefehls über eine oder mehrere Forderungen samt Zinsen oder bestimmter Kosten erschlichen oder zu erschleichen versucht, insbesondere durch die Geltendmachung einer Nebenforderung im Sinn des § 54 Abs. 2 JN als Teil der Hauptforderung, ohne dies gesondert anzuführen, so hat das Prozeßgericht über sie eine Mutwillensstrafe von mindestens 1 000 Schilling zu verhängen.
+§ 448a. (1) Hat eine Partei durch unrichtige oder unvollständige Angaben in der Klage die Erlassung eines bedingten Zahlungsbefehls über eine oder mehrere Forderungen samt Zinsen oder bestimmter Kosten erschlichen oder zu erschleichen versucht, insbesondere durch die Geltendmachung einer Nebenforderung im Sinn des § 54 Abs. 2 JN als Teil der Hauptforderung, ohne dies gesondert anzuführen, so hat das Prozeßgericht über sie eine Mutwillensstrafe von mindestens 70 Euro zu verhängen.
 (2) Vermutet das Gericht insbesondere schon auf Grund der Klagsangaben, daß ein solcher bedingter Zahlungsbefehl erschlichen werden soll, so kann die Partei vorgeladen oder ihr die Klage mit der Anweisung zurückgestellt werden, die gleichzeitig zu bezeichnenden, für die Entkräftung der Vermutung erheblichen tatsächlichen Angaben zu machen.
 (3) Wird der Vorladung oder der Anweisung trotz vorheriger Bekanntgabe des drohenden Nachteils nicht oder nicht ausreichend entsprochen, so ist die anhängige beziehungsweise wieder eingebrachte Klage zurückzuweisen.
 (4) Gegen die nach Abs. 2 ergangenen Beschlüsse ist ein abgesondertes Rechtsmittel nicht statthaft.
@@ -3177,9 +3177,9 @@ Mahnverfahren
 (3) Gegen die Erlassung des Zahlungsbefehls ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsbefehl enthaltene Kostenentscheidung mit Rekurs angefochten werden.
 
 ## § 451
-<!-- {"label":"§ 451","id":"NOR12039809","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 451","id":"NOR40022195","since":"2002-01-01"} -->
 
-§ 451. (1) Gegen den Zahlungsbefehl steht dem Beklagten der Einspruch zu. Selbst wenn der Streitwert 52 000 S übersteigt, bedarf es dabei nicht der Vertretung durch einen Rechtsanwalt; gleiches gilt für die Zurücknahme des Einspruchs. Schriftliche Einsprüche können auch in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; es genügt, daß aus dem Schriftstück die Absicht, Einspruch zu erheben, deutlich hervorgeht. Der Beklagte, der nicht durch einen Rechtsanwalt vertreten ist, kann Einsprüche und Anträge auf Bewilligung der Wiedereinsetzung in den vorigen Stand auch beim Bezirksgericht seines Aufenthalts mündlich zu Protokoll geben; dieses hat das Protokoll dem Prozeßgericht unverzüglich zu übersenden.
+§ 451. (1) Gegen den Zahlungsbefehl steht dem Beklagten der Einspruch zu. Selbst wenn der Streitwert 4 000 Euro übersteigt, bedarf es dabei nicht der Vertretung durch einen Rechtsanwalt; gleiches gilt für die Zurücknahme des Einspruchs. Schriftliche Einsprüche können auch in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; es genügt, daß aus dem Schriftstück die Absicht, Einspruch zu erheben, deutlich hervorgeht. Der Beklagte, der nicht durch einen Rechtsanwalt vertreten ist, kann Einsprüche und Anträge auf Bewilligung der Wiedereinsetzung in den vorigen Stand auch beim Bezirksgericht seines Aufenthalts mündlich zu Protokoll geben; dieses hat das Protokoll dem Prozeßgericht unverzüglich zu übersenden.
 (2) Die Einspruchsfrist beträgt vierzehn Tage; sie kann nicht verlängert werden. Sie beginnt mit der Zustellung der schriftlichen Ausfertigung des Zahlungsbefehls an den Beklagten.
 
 ## § 452
@@ -3604,13 +3604,13 @@ Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandel
 (4) Das Gleiche gilt, wenn das Berufungsgericht das Urtheil, durch welches eine Wiederaufnahmsklage als unzulässig erkannt wurde, abändert und die Verhandlung in erster Instanz auf die Frage der Zulässigkeit der Wiederaufnahme des Verfahrens beschränkt war.
 
 ## § 500
-<!-- {"label":"§ 500","id":"NOR12039818","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 500","id":"NOR40022196","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 500. (1) Das Urteil oder der Beschluß des Berufungsgerichts, wodurch die Berufung erledigt wird, ist den Parteien stets in schriftlicher Ausfertigung zuzustellen.
 (2) Das Berufungsgericht hat in seinem Urteil auszusprechen,
 - 1. wenn der Entscheidungsgegenstand nicht ausschließlich in einem Geldbetrag besteht, ob der Wert des Entscheidungsgegenstandes insgesamt
-  - a) 52 000 S übersteigt oder nicht;
-  - b) bei Übersteigen von 52 000 S auch 260 000 S übersteigt oder nicht;
+  - a) 4 000 Euro übersteigt oder nicht;
+  - b) bei Übersteigen von 4 000 Euro auch 20 000 Euro übersteigt oder nicht;
 - 2. daß die Revision nach § 502 Abs. 2 jedenfalls unzulässig ist, falls dies - auch unter Bedachtnahme auf § 502 Abs. 4 und 5 -
 zutrifft;
 - 3. falls Z 2 nicht zutrifft, ob die ordentliche Revision nach § 502 Abs. 1 zulässig ist oder nicht.
@@ -3623,21 +3623,21 @@ zutrifft;
 § 500a. In der Ausfertigung seiner Entscheidung kann das Berufungsgericht die Wiedergabe des Parteivorbringens und der tatsächlichen Entscheidungsgrundlagen auf das beschränken, was zum Verständnis seiner Rechtsausführungen erforderlich ist. Soweit das Berufungsgericht die Rechtsmittelausführungen für nicht stichhältig, hingegen die damit bekämpften Entscheidungsgründe des angefochtenen Urteils für zutreffend erachtet, kann es sich unter Hinweis auf deren Richtigkeit mit einer kurzen Begründung seiner Beurteilung begnügen. Der § 417a ist nicht anzuwenden.
 
 ## § 501
-<!-- {"label":"§ 501","id":"NOR12039819","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 501","id":"NOR40022197","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 501. (1) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 26 000 S nicht übersteigt, so kann das Urteil nur wegen Nichtigkeit und wegen einer ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung der Sache angefochten werden; der § 473a ist nicht anzuwenden. Eine mündliche Verhandlung über die Berufung ist nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
+§ 501. (1) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 2 000 Euro nicht übersteigt, so kann das Urteil nur wegen Nichtigkeit und wegen einer ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung der Sache angefochten werden; der § 473a ist nicht anzuwenden. Eine mündliche Verhandlung über die Berufung ist nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
 (2) Der Abs. 1 gilt nicht für die im § 502 Abs. 4 und 5 bezeichneten Streitigkeiten.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR12039820","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 502","id":"NOR40022198","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Zweiter Abschnitt.**
 **Revision.**
 **Zulässigkeit.**
 § 502. (1) Gegen das Urteil des Berufungsgerichts ist die Revision nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
-(2) Die Revision ist jedoch jedenfalls unzulässig, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, (Entscheidungsgegenstand) an Geld oder Geldeswert insgesamt 52 000 S nicht übersteigt.
-(3) Weiters ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand an Geld oder Geldeswert zwar 52 000 S, nicht aber insgesamt 260 000 S übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat.
-(4) In den im § 49 Abs. 2 Z 1a und 2 JN bezeichneten familienrechtlichen Streitigkeiten ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand insgesamt 260 000 S nicht übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat; die Abs. 2 und 3 sind nicht anzuwenden.
+(2) Die Revision ist jedoch jedenfalls unzulässig, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, (Entscheidungsgegenstand) an Geld oder Geldeswert insgesamt 4 000 Euro nicht übersteigt.
+(3) Weiters ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand an Geld oder Geldeswert zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat.
+(4) In den im § 49 Abs. 2 Z 1a und 2 JN bezeichneten familienrechtlichen Streitigkeiten ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat; die Abs. 2 und 3 sind nicht anzuwenden.
 (5) Die Abs. 2 und 3 gelten nicht
 - 1. für die im § 49 Abs. 2 Z 1, 2a, 2b und 2c JN bezeichneten familienrechtlichen Streitigkeiten;
 - 2. für die unter § 49 Abs. 2 Z 5 JN fallenden Streitigkeiten, wenn dabei über eine Kündigung, über eine Räumung oder über das Bestehen oder Nichtbestehen des Vertrags entschieden wird;
@@ -3661,14 +3661,14 @@ Die Revision kann nur aus einem der folgenden Gründe begehrt werden:
 (2) Neue thatsächliche Behauptungen oder Beweise können in der Revisionsinstanz nur zur Unterstützung oder Bekämpfung der Behauptung vorgebracht werden, dass das Urtheil des Berufungsgerichtes wegen eines der im §. 477 bezeichneten Mängel nichtig sei, oder dass das Berufungsverfahren an einem Mangel leide, welcher die erschöpfende Erörterung und gründliche Beurtheilung der Streitsache zu hindern vermochte.
 
 ## § 505
-<!-- {"label":"§ 505","id":"NOR12039821","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 505","id":"NOR40022199","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Erhebung der Revision.
 §. 505.
 (1) Die Revision wird durch Überreichung eines Schriftsatzes (Revisionsschrift) bei dem Processgerichte erster Instanz erhoben. Einer Anmeldung der Revision bedarf es nicht.
 (2) Die Revisionsfrist beträgt vier Wochen von der Zustellung des Berufungserkenntnisses an; sie kann nicht verlängert werden. § 464 Abs. 3 ist sinngemäß anzuwenden.
 (3) Durch die rechtzeitige Erhebung einer ordentlichen Revision oder eines Antrags nach § 508 Abs. 1 verbunden mit einer ordentlichen Revision wird der Eintritt der Rechtskraft und Vollstreckbarkeit des angefochtenen Urteils im Umfang der Revisionsanträge bis zur Erledigung des Rechtsmittels gehemmt.
-(4) Hat das Berufungsgericht im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nicht nach § 502 Abs. 1 zulässig ist, so kann nur in Streitigkeiten nach § 502 Abs. 5 und in solchen, in denen der Entscheidungsgegenstand insgesamt 260 000 S übersteigt, dennoch eine Revision erhoben werden (außerordentliche Revision). Die Erhebung einer außerordentlichen Revision hemmt nicht den Eintritt der Vollstreckbarkeit, sondern nur den der Rechtskraft.
+(4) Hat das Berufungsgericht im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nicht nach § 502 Abs. 1 zulässig ist, so kann nur in Streitigkeiten nach § 502 Abs. 5 und in solchen, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro übersteigt, dennoch eine Revision erhoben werden (außerordentliche Revision). Die Erhebung einer außerordentlichen Revision hemmt nicht den Eintritt der Vollstreckbarkeit, sondern nur den der Rechtskraft.
 
 ## § 506
 <!-- {"label":"§ 506","id":"NOR12039822","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
@@ -3717,9 +3717,9 @@ Erhebung der Revision.
 (4) Ordentliche Revisionen, die verspätet oder aus einem anderen Grund als dem nach § 502 Abs. 1 unzulässig sind, hat das Berufungsgericht zurückzuweisen, wenn das Prozeßgericht erster Instanz dies noch nicht getan hat; dies vorbehaltlich des § 508.
 
 ## § 508
-<!-- {"label":"§ 508","id":"NOR12039826","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 508","id":"NOR40022200","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 508. (1) Wird in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 52 000 S, nicht aber insgesamt 260 000 S übersteigt (§ 502 Abs. 3), oder in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 260 000 S nicht übersteigt (§ 502 Abs. 4), im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nach § 502 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Berufungsgericht stellen, seinen Ausspruch dahingehend abzuändern, daß die ordentliche Revision doch für zulässig erklärt werde; in diesem Antrag sind die Gründe dafür anzuführen, warum - entgegen dem Ausspruch des Berufungsgerichts - nach § 502 Abs. 1 die ordentliche Revision für zulässig erachtet wird. Mit demselben Schriftsatz ist die ordentliche Revision auszuführen.
+§ 508. (1) Wird in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt (§ 502 Abs. 3), oder in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt (§ 502 Abs. 4), im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nach § 502 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Berufungsgericht stellen, seinen Ausspruch dahingehend abzuändern, daß die ordentliche Revision doch für zulässig erklärt werde; in diesem Antrag sind die Gründe dafür anzuführen, warum - entgegen dem Ausspruch des Berufungsgerichts - nach § 502 Abs. 1 die ordentliche Revision für zulässig erachtet wird. Mit demselben Schriftsatz ist die ordentliche Revision auszuführen.
 (2) Der Antrag nach Abs. 1 verbunden mit der ordentlichen Revision ist beim Prozeßgericht erster Instanz binnen vier Wochen einzubringen; die Frist beginnt mit der Zustellung des Berufungserkenntnisses zu laufen; sie kann nicht verlängert werden. Die §§ 464 Abs. 3 und 507 Abs. 6 sind sinngemäß anzuwenden.
 (3) Erachtet das Berufungsgericht den Antrag nach Abs. 1 für stichhältig, so hat es seinen Ausspruch mit Beschluß abzuändern und auszusprechen, daß die ordentliche Revision doch nach § 502 Abs. 1 zulässig ist; dieser Beschluß ist kurz zu begründen (§ 500 Abs. 3 letzter Satz).
 (4) Erachtet das Berufungsgericht den Antrag nach Abs. 1 für nicht stichhältig, so hat es diesen samt der ordentlichen Revision mit Beschluß zurückzuweisen; hiebei kann sich das Berufungsgericht mit einem Hinweis auf die Begründung seines aufrechterhaltenen Ausspruchs begnügen, wonach die ordentliche Revision nicht zulässig ist. Gegen diesen Beschluß ist ein Rechtsmittel nicht zulässig.
@@ -3786,10 +3786,10 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
 
 ## § 517
-<!-- {"label":"§ 517","id":"NOR12039829","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 517","id":"NOR40022201","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 517.
-(1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 26 000 S, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
+(1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 2 000 Euro, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
 - 1. wenn die Einleitung oder Fortsetzung des gesetzmäßigen Verfahrens über die Klage verweigert wurde;
 - 2. wenn über den Antrag auf Bestellung einer Sicherheit für die Processkosten oder auf Ergänzung dieser Sicherheit entschieden wurde;
 - 3. wenn dem Begehren um Erstreckung einer Tagsatzung unter Verletzung der Bestimmungen des §. 134 stattgegeben wurde und der Beschluss zugleich gemäß §. 141 anfechtbar ist;
@@ -3799,12 +3799,12 @@ In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Bes
 (2) (Anm.: Aufgehoben durch Art. IV Z 107 lit. b BGBl. Nr. 135/1983)
 
 ## § 518
-<!-- {"label":"§ 518","id":"NOR12039830","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 518","id":"NOR40022202","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 518.
 (1) Im Verfahren über Klagen wegen Störung des Besitzstandes (§. 454) kann nur gegen Beschlüsse, durch welche die Einleitung oder Fortsetzung des Verfahrens über die Klage verweigert wird, und gegen den Endbeschluss Recurs ergriffen werden. Der § 461 Abs. 2 gilt sinngemäß.
 (2) Beschwerden gegen alle anderen im Laufe des Verfahrens gefassten Beschlüsse, und insbesondere gegen die während des Verfahrens erlassenen einstweiligen Verfügungen sind mit dem gegen den Endbeschluss gerichteten Recurs zu verbinden.
-(3) Übersteigt der Wert des Streitgegenstandes nicht den Betrag von 26 000 S, so kann der Endbeschluß nur aus den im § 501 angeführten Gründen angefochten werden.
+(3) Übersteigt der Wert des Streitgegenstandes nicht den Betrag von 2 000 Euro, so kann der Endbeschluß nur aus den im § 501 angeführten Gründen angefochten werden.
 
 ## § 519
 <!-- {"label":"§ 519","id":"NOR12020663","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3883,12 +3883,12 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 (2) Wird der angefochtene Beschluß in zweiter Instanz aufgehoben und dem Gericht erster Instanz eine neuerliche, nach Ergänzung des Verfahrens zu fällende Entscheidung aufgetragen, so ist ein Rekurs dagegen nur zulässig, wenn das Rekursgericht dies ausgesprochen hat. Das Rekursgericht darf dies nur aussprechen, wenn es die Voraussetzungen für die Zulässigkeit des Revisionsrekurses nach § 528 für gegeben erachtet; § 528 Abs. 2 Z 1a, Abs. 2a und 3 gilt nicht.
 
 ## § 528
-<!-- {"label":"§ 528","id":"NOR12039833","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 528","id":"NOR40022205","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 528. (1) Gegen den Beschluß des Rekursgerichts ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Revisionsrekurs ist jedoch jedenfalls unzulässig,
-- 1. wenn der Entscheidungsgegenstand an Geld oder Geldeswert insgesamt 52 000 S nicht übersteigt, es sei denn, es handelt sich um Streitigkeiten nach § 502 Abs. 4 oder 5,
-- 1a. - vorbehaltlich des Abs. 2a - in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 52 000 S, nicht aber insgesamt 260 000 S übersteigt (§ 502 Abs. 3), und in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 260 000 S nicht übersteigt (§ 502 Abs. 4), wenn das Gericht zweiter Instanz ausgesprochen hat, daß der Revisionsrekurs nicht zulässig ist,
+- 1. wenn der Entscheidungsgegenstand an Geld oder Geldeswert insgesamt 4 000 Euro nicht übersteigt, es sei denn, es handelt sich um Streitigkeiten nach § 502 Abs. 4 oder 5,
+- 1a. - vorbehaltlich des Abs. 2a - in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt (§ 502 Abs. 3), und in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt (§ 502 Abs. 4), wenn das Gericht zweiter Instanz ausgesprochen hat, daß der Revisionsrekurs nicht zulässig ist,
 - 2. wenn der angefochtene erstrichterliche Beschluß zur Gänze bestätigt worden ist, es sei denn, daß die Klage ohne Sachentscheidung aus formellen Gründen zurückgewiesen worden ist,
 - 3. über den Kostenpunkt,
 - 4. über die Verfahrenshilfe,
@@ -4585,3 +4585,20 @@ XXXVI Z 5 (§ 31 GGG) und 7 (Anmerkungen zu den TP 1, 2, 3 und 4 GGG);
 - 17. Der Art. XXXII (Vollzugs- und WegegebührenG) ist auf Amtshandlungen anzuwenden, die nach dem 31. Juli 1989 vorgenommen worden sind.
 - 18. Der Art. XXXVII Z 7 (§ 77 ASGG) ist auf Vertretungshandlungen anzuwenden, die nach dem 31. Juli 1989 vorgenommen worden sind.
 - 19. Auf Grund des bisherigen § 93 ASGG hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz für das Jahr 1987 keinen Restbetrag, hingegen für das Jahr 1988 einen pauschalierten Restbetrag von 20 Millionen Schilling und die für das Jahr 1989 offene erste Jahresrate von 70 Millionen Schilling zu leisten; diese Beträge sind am 1. August 1989 zur Zahlung fällig; hievon betroffene Verwaltungsverfahren sind wiederaufzunehmen.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022206","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 27, 29, 199, 200, 220, 332, 440, 448, 448a, 451, 500, 501, 502, 505, 508, 517, 518, 521, 521a und 528, RGBl. Nr. 113/1895)**
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betrifft andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+- 5. Die Art. 37 Z 1 und 2 (§§ 42 Abs. 1 Z 1, 44 Abs. 2 ASGG), 49 Z 3 (§ 66 Abs. 2 EO), 63 Z 6 (§ 138 Abs. 4 KO) sowie Art. 94 Z 7, 8, 13, 17 und 18 (§§ 332 Abs. 1 und Abs. 2, 440 Abs. 6, 501 Abs. 1, 517 Abs. 1, 518 Abs. 3 ZPO) sind anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 2001 liegt.
+- 6. Die Art. 37 Z 3 (§ 46 Abs. 3 Z 1 ASGG), Art. 41 Z 1 bis 3 (§§ 13 Abs. 2, 14 Abs. 3 und Abs. 5, 14a Abs. 1 AußStrG) sowie Art. 94 Z 12, 14 bis 16 und 21 (§§ 500 Abs. 2 Z 1, 502 Abs. 2, Abs. 3 und Abs. 4, 505 Abs. 4, 508 Abs. 1, 528 Abs. 2 Z 1 und Z 1a ZPO) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 2001 liegt.
+(Anm.: Z 7 bis 12 betrifft andere Rechtsvorschriften)
+- 13. Die Art. 49 Z 1 und 2 (§§ 54b Abs. 1 Z 2, 54g EO), 59 (Jurisdiktionsnorm), 77 Z 2, 3 und 5 (§§ 17a Abs. 2 Z 1, 18 Abs. 2 Z 1 lit. a, 22 Abs. 2 Z 1 lit. b und Z 2 lit. a RPflG) sowie 94 Z 1, 2, 9 und 11 (§§ 27 Abs. 1 und Abs. 3, 29 Abs. 1, 448 Abs. 1, 451 Abs. 1 ZPO) sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag bei Gericht nach dem 31. Dezember 2001 angebracht wird.
+(Anm.: Z 14 bis 25 betrifft andere Rechtsvorschriften)
+- 26. Die Art. 76 (RATG) sowie 94 Z 3, 6, 19 und 20 (§§ 69, 220 Abs. 3, 521 Abs. 1, 521a Abs. 1 ZPO) treten nach Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Art. 76 (RATG) sowie die §§ 521 und 521a ZPO in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn die angefochtene Entscheidung nach diesem Zeitpunkt ergangen ist.
+(Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)

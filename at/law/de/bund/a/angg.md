@@ -328,14 +328,13 @@ Trifft beide Teile ein Verschulden an dem Rücktritt oder der vorzeitigen Lösun
 (2) Die Frist beginnt bei Ansprüchen der erstgenannten Art mit dem Ablaufe des Tages, an dem der Austritt oder die Entlassung stattfand, bei Ansprüchen der letztgenannten Art mit dem Ablaufe des Tages, an dem der Dienstantritt hätte erfolgen sollen.
 
 ## Art. 1 § 36
-<!-- {"label":"Art. 1 § 36","id":"NOR12092405","since":"1921-07-01"} -->
+<!-- {"label":"Art. 1 § 36","id":"NOR40022544","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Konkurrenzklausel.**
-**§ 36.**
-(1) Eine Vereinbarung, durch die der Angestellte für die Zeit nach Beendigung des Dienstverhältnisses in seiner Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist unwirksam, wenn der Angestellte zur Zeit der Vereinbarung minderjährig ist oder das Entgelt zur Zeit der Beendigung des Dienstverhältnisses den Betrag von 120.000 K nicht übersteigt.
-(2) Bei höherem Entgelt ist eine solche Vereinbarung nur insoweit wirksam als:
-- 1. sich die Beschränkung auf die Tätigkeit in dem Geschäftszweige des Dienstgebers bezieht und den Zeitraum eines Jahres nicht übersteigt, und
-- 2. die Beschränkung nicht nach Gegenstand, Zeit oder Ort und im Verhältnisse zu dem geschäftlichen Interesse, das der Dienstgeber an ihrer Einhaltung hat, eine unbillige Erschwerung des Fortkommens des Angestellten enthält.
+§ 36. Eine Vereinbarung, durch die der Angestellte für die Zeit nach der Beendigung des Dienstverhältnisses in seiner Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist nur insoweit wirksam, als:
+- 1. der Angestellte zur Zeit der Vereinbarung nicht minderjährig ist,
+- 2. sich die Beschränkung auf die Tätigkeit in dem Geschäftszweige des Dienstgebers bezieht und den Zeitraum eines Jahres nicht übersteigt, und
+- 3. die Beschränkung nicht nach Gegenstand, Zeit oder Ort und im Verhältnis zu dem geschäftlichen Interesse, das der Dienstgeber an ihrer Einhaltung hat, eine unbillige Erschwerung des Fortkommens des Angestellten enthält.
 
 ## Art. 1 § 37
 <!-- {"label":"Art. 1 § 37","id":"NOR12092406","since":"1921-07-01"} -->

@@ -145,10 +145,10 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 § 12. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 10 zustehen, können durch Arbeitsvertrag, Arbeits-(Dienst)ordnung oder, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, durch Kollektivvertrag oder Betriebsvereinbarung weder aufgehoben noch beschränkt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12097983","since":"1976-08-04"} -->
+<!-- {"label":"§ 13","id":"NOR40022536","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
-§ 13. Arbeitgeber oder deren gesetzliche Vertreter, die den Bestimmungen des § 8 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft, mit einer Geldstrafe bis 3 000 S zu bestrafen.
+§ 13. Arbeitgeber oder deren gesetzliche Vertreter, die den Bestimmungen des § 8 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 218 Euro zu bestrafen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12097984","since":"1976-08-04"} -->

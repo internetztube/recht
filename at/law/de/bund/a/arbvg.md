@@ -1788,10 +1788,10 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 ## § 160
 <!-- {"label":"§ 160","id":"NOR40022245","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-IV. TEIL
-Schluß- und Übergangsbestimmungen
-Strafbestimmungen
-§ 160. (1) Zuwiderhandlungen gegen die Bestimmungen der §§ 15, 55 Abs. 3, 89 Z 3, 99 Abs. 3, 4 und 5, 103, 104 Abs. 1, 108 Abs. 3, 109 Abs. 1 Z 1a und Abs. 1a, 115 Abs. 4 und 117 Abs. 1 bis 4 und der hiezu erlassenen Durchführungsbestimmungen sind, sofern die Tat nach anderen Gesetzen nicht einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30 000 S zu ahnden.
+**IV. TEIL**
+**Schluß- und Übergangsbestimmungen**
+**Strafbestimmungen**
+§ 160. (1) Zuwiderhandlungen gegen die Bestimmungen der §§ 15, 55 Abs. 3, 89 Z 3, 99 Abs. 3, 4 und 5, 103, 104 Abs. 1, 108 Abs. 3, 109 Abs. 1 Z 1a und Abs. 1a, 115 Abs. 4 und 117 Abs. 1 bis 4 und der hiezu erlassenen Durchführungsbestimmungen sind, sofern die Tat nach anderen Gesetzen nicht einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 180 Euro zu ahnden.
 (2) Verwaltungsübertretungen nach Abs. 1 sind nur zu verfolgen und zu bestrafen, wenn im Falle
 - 1. des § 55 Abs. 3 der Wahlvorstand,
 - 2. der §§ 15, 89 Z 3, 99 Abs. 3, 4 und 5, 103, 104 Abs. 1 und 117 Abs. 1 bis 4 der Betriebsrat,
@@ -2210,16 +2210,16 @@ ist ein Europäischer Betriebsrat nach den Bestimmungen dieses Hauptstückes zu 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40022246","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Strafbestimmungen
-§ 207. (1) Wer den Bestimmungen der §§ 174 Z 1 und 2, 177 Abs. 2 und 3, 181 Abs. 1 und 4, 190 Abs. 2, 204 Abs. 1 und 206 Abs. 2 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30 000 S zu bestrafen.
-(2) Verwaltungsübertretungen nach Abs. 1 sind nur zu verfolgen und zu bestrafen, wenn im Falle
-- 1. der §§ 174 Z 1, 181 Abs. 1 und 206 Abs. 2 die im Unternehmen bzw. in der Unternehmensgruppe bestehenden Arbeitnehmervertretungen,
-- 2. des § 177 Abs. 2 und 3 die gemäß § 177 Abs. 1 zur Antragstellung berechtigten Arbeitnehmer bzw. Arbeitnehmervertreter,
-- 3. der §§ 174 Z 2 und 181 Abs. 4 das besondere Verhandlungsgremium,
-- 4. des § 190 Abs. 2 die nach der Vereinbarung gemäß § 190 Abs. 1 zuständige Arbeitnehmervertretung,
-- 5. des § 204 Abs. 1 die zentrale Leitung
+**Strafbestimmungen**
+§207. (1) Wer den Bestimmungen der §§174 Z1 und 2, 177 Abs.2 und 3, 181 Abs.1 und 4, 190 Abs.2, 204 Abs.1 und 206 Abs.2 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 180Euro zu bestrafen.
+(2) Verwaltungsübertretungen nach Abs.1 sind nur zu verfolgen und zu bestrafen, wenn im Falle
+- 1. der §§174 Z1, 181 Abs.1 und 206 Abs.2 die im Unternehmen bzw. in der Unternehmensgruppe bestehenden Arbeitnehmervertretungen,
+- 2. des §177 Abs.2 und 3 die gemäß §177 Abs.1 zur Antragstellung berechtigten Arbeitnehmer bzw. Arbeitnehmervertreter,
+- 3. der §§174 Z2 und 181 Abs.4 das besondere Verhandlungsgremium,
+- 4. des §190 Abs.2 die nach der Vereinbarung gemäß §190 Abs.1 zuständige Arbeitnehmervertretung,
+- 5. des §204 Abs.1 die zentrale Leitung
 binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters bei der zuständigen Bezirksverwaltungsbehörde einen Strafantrag stellt (Privatankläger).
-(3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
+(3) Auf das Strafverfahren ist §56 Abs.2 bis 4 des Verwaltungsstrafgesetzes1991, BGBl. Nr.52, anzuwenden.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40022252","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->

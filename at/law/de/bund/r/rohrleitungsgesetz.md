@@ -133,12 +133,12 @@ befinden.
 (2) Der § 5 Abs. 2 und die §§ 6 bis 8, 10 bis 14, 15 Abs. 2 und die §§ 17 bis 20 und 23 Eisenbahn- und Kraftfahrzeughaftpflichtgesetz, BGBl. Nr. 48/1959, gelten sinngemäß.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12089322","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 11","id":"NOR40022136","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Haftungsgrenzen**
 § 11. (1) Die in diesem Bundesgesetz festgesetzte Haftung ist hinsichtlich jedes schädigenden Vorgangs in folgender Weise begrenzt:
-- 1. hinsichtlich der Tötung oder der Verletzung von Menschen mit einem Kapitalsbetrag von 4 000 000 S oder mit einem Rentenbetrag von jährlich 240 000 S für den einzelnen Verletzten; im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis ist die Haftung mit dem Dreifachen dieser Beträge begrenzt;
-- 2. hinsichtlich der Schäden an Sachen mit einem Betrag von 120 000 000 S, auch wenn mehrere Sachen beschädigt worden sind; sind Schäden an Liegenschaften darunter, so erhöht sich dieser Betrag auf 250 000 000 S, wobei der Mehrbetrag von 130 000 000 S nur für den Ersatz dieser Schäden verwendet werden darf.
+- 1. hinsichtlich der Tötung oder der Verletzung von Menschen mit einem Kapitalsbetrag von 292 000 Euro oder mit einem Rentenbetrag von jährlich 17 520 Euro für den einzelnen Verletzten; im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis ist die Haftung mit dem Dreifachen dieser Beträge begrenzt;
+- 2. hinsichtlich der Schäden an Sachen mit einem Betrag von 8 760 000 Euro, auch wenn mehrere Sachen beschädigt worden sind; sind Schäden an Liegenschaften darunter, so erhöht sich dieser Betrag auf 18 250 000 Euro, wobei der Mehrbetrag von 9 490 000 Euro nur für den Ersatz dieser Schäden verwendet werden darf.
 (2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 (3) Unberührt bleiben Vorschriften, nach welchen der in § 10 genannte Haftpflichtige für den verursachten Schaden in weiterem Umfang als nach den Bestimmungen dieses Bundesgesetzes haftet oder nach denen ein anderer zum Schadenersatz verpflichtet ist.
 
@@ -405,13 +405,13 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 § 40. Verordnungen gemäß § 16 gelten auch für schon genehmigte Rohrleitungsanlagen, Regelungen gemäß § 16 Z. 1 bis 3 jedoch nur dann, wenn die hiedurch erforderlichen Änderungen der Rohrleitungsanlage ohne wesentliche Beeinträchtigung der erworbenen Rechte durchführbar sind, es sei denn, daß diese Regelungen zur Abwehr von Gefahren für das Leben oder die Gesundheit von Menschen erforderlich sind, oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Die Behörde hat im Einzelfall auf Antrag des Konzessionsinhabers durch Bescheid festzustellen, ob und inwieweit Regelungen gemäß § 16 Z. 1 bis 3 auf schon bestehende Betriebe anzuwenden sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40013101","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40022139","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
-§ 41. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 10.000 S bis 100.000 S, im Nichteinbringungsfall mit einer Ersatzfreiheitsstrafe von einer Woche bis zu drei Monaten zu bestrafen:
+§ 41. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von bis 7 000 Euro, im Nichteinbringungsfall mit einer Ersatzfreiheitsstrafe von einer Woche bis zu drei Monaten zu bestrafen:
 - 1. wer Güter, ausgenommen brennbare Gase mit einem Betriebsdruck von unter 0,5 bar Überdruck und Wasser, in Rohrleitungen gewerbsmäßig befördert, ohne die hiefür erforderliche Konzession oder die Genehmigung zur Errichtung der Rohrleitungsanlage oder die Betriebsaufnahmebewilligung erwirkt zu haben,
 - 2. wer trotz behördlich verfügter Einstellung des Betriebes gemäß § 33 diesen fortführt.
-(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 60.000 S, im Nichteinbringungsfall mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen:
+(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu bis 4 500 Euro, im Nichteinbringungsfall mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen:
 - 1. wer Vorarbeiten im Sinne des § 7 Abs. 1 durchführt, ohne die hiefür erforderliche Bewilligung erhalten zu haben,
 - 2. wer ohne die erforderliche Genehmigung (§ 17) eine Rohrleitungsanlage errichtet,
 - 3. wer bei Ausübung seiner Tätigkeit gemäß § 1 Abs. 1 sich nicht an die Betriebsaufnahmebewilligung hält (§ 17),
@@ -471,3 +471,15 @@ _______________________
 (Anm.: Z 1 bis 4 betreffen andere Rechtsvorschriften)
 - 5. Die Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz), X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaftpflichtgesetz) und XX (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 1998 ereignet haben.
 (Anm.: Z 6 bis 20 betreffen andere Rechtsvorschriften)
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022141","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 11 und 41, BGBl. Nr. 411/1975)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 betrifft andere Rechtsvorschrift)
+- 3. Die Art. 35 Z 7 (§ 970a ABGB), 45 (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), 78 (Reichshaftpflichtgesetz) und 80 (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Dezember 2001 ereignet haben.
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 5 bis 30 betreffen andere Rechtsvorschriften)

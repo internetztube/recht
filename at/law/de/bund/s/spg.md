@@ -76,7 +76,7 @@ Besorgung des Exekutivdienstes
 (3) Die Verpflichtung zur Entrichtung von Überwachungsgebühren trifft denjenigen, der das Vorhaben, dessen Überwachung bewilligt oder angeordnet wurde, durchführt. Wurde die Überwachung von einer anderen Person beantragt oder durch das Verschulden einer anderen Person verursacht, so sind die Überwachungsgebühren von dieser zu tragen. Treffen die Voraussetzungen auf mehrere Beteiligte zu, so trifft alle die Verpflichtung zur Entrichtung zu ungeteilter Hand.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40011470","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40027523","since":"2002-01-01","amended_by":"BGBl. I Nr. 22/2002"} -->
 
 Bundesminister für Inneres
 § 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, bilden die Generaldirektion für die öffentliche Sicherheit.
@@ -156,7 +156,7 @@ mit Verordnung zur selbständigen Besorgung übertragen.
 § 13. Die formale Behandlung der von den Sicherheitsdirektionen, den Bundespolizeidirektionen und der Bundesgendarmerie zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen; hiebei ist auch zu bestimmen, in welchem Umfang diese formale Behandlung automationsunterstützt erfolgen darf. Für die Bundespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Bundespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12067194","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40027524","since":"2002-01-01","amended_by":"BGBl. I Nr. 22/2002"} -->
 
 **Örtlicher Wirkungsbereich der Sicherheitsbehörden in Angelegenheiten der Sicherheitspolizei**
 § 14. (1) Den Sicherheitsbehörden obliegt die Ausübung der Sicherheitspolizei (§ 3) innerhalb ihres örtlichen Wirkungsbereiches. Behält sich der Bundesminister für Inneres oder der Sicherheitsdirektor eine von einer nachgeordneten Sicherheitsbehörde geführte Amtshandlung durch Weisung vor, so hat der Angewiesene dies aktenkundig zu machen und dem übergeordneten Organ unverzüglich eine Gleichschrift zu übermitteln. Die nachgeordnete Behörde darf in dieser Angelegenheit nur mehr auf Grund neuerlicher Weisung des Bundesministers für Inneres oder des Sicherheitsdirektors tätig werden.
@@ -1001,12 +1001,12 @@ Ausnahmen vom Datenschutzgesetz
 § 80. Die Bestimmungen der §§ 11 und 12 des Datenschutzgesetzes sind auf erkennungsdienstliche Daten, die gemäß den §§ 70 oder 75 verarbeitet werden, nicht anzuwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12063383","since":"1993-05-01"} -->
+<!-- {"label":"§ 81","id":"NOR40021182","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 5. Teil
 Strafbestimmungen
 Störung der öffentlichen Ordnung
-§ 81. (1) Wer durch besonders rücksichtsloses Verhalten die öffentliche Ordnung ungerechtfertigt stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 000 S zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
+§ 81. (1) Wer durch besonders rücksichtsloses Verhalten die öffentliche Ordnung ungerechtfertigt stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
 (2) Von der Festnahme eines Menschen, der bei einer Störung der öffentlichen Ordnung auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn die Fortsetzung oder Wiederholung der Störung durch Anwendung eines oder beider gelinderer Mittel (Abs. 3) verhindert werden kann.
 (3) Als gelindere Mittel kommen folgende Maßnahmen der unmittelbaren Befehls- und Zwangsgewalt in Betracht:
 - 1. die Wegweisung des Störers vom öffentlichen Ort;
@@ -1018,28 +1018,28 @@ Störung der öffentlichen Ordnung
 (6) Wird ein Verlangen (Abs. 4) nicht binnen sechs Monaten gestellt oder unterläßt es der innerhalb dieser Zeit nachweislich hiezu aufgeforderte Berechtigte (Abs. 4 Z 1 oder 2), die Sachen von der Behörde abzuholen, so gelten sie als verfallen. Im übrigen ist § 43 Abs. 2 sinngemäß anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12063384","since":"1993-05-01"} -->
+<!-- {"label":"§ 82","id":"NOR40021183","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Aggressives Verhalten gegenüber Organen der öffentlichen Aufsicht oder gegenüber Militärwachen**
-§ 82. (1) Wer sich trotz vorausgegangener Abmahnung gegenüber einem Organ der öffentlichen Aufsicht oder gegenüber einer Militärwache, während diese ihre gesetzlichen Aufgaben wahrnehmen, aggressiv verhält und dadurch eine Amtshandlung behindert, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 000 S zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
+§ 82. (1) Wer sich trotz vorausgegangener Abmahnung gegenüber einem Organ der öffentlichen Aufsicht oder gegenüber einer Militärwache, während diese ihre gesetzlichen Aufgaben wahrnehmen, aggressiv verhält und dadurch eine Amtshandlung behindert, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
 (2) Eine Bestrafung nach Abs. 1 schließt eine Bestrafung wegen derselben Tat nach § 81 aus.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12063385","since":"1993-05-01"} -->
+<!-- {"label":"§ 83","id":"NOR40021185","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Begehung einer Verwaltungsübertretung in einem die Zurechnungsfähigkeit ausschließenden Rauschzustand**
-§ 83. (1) Wer sich in einen die Zurechnungsfähigkeit ausschließenden Rauschzustand versetzt und in diesem Zustand eine Tat begeht, die ihm außer diesem Zustand als Verwaltungsübertretung zugerechnet würde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 000 S zu bestrafen.
+§ 83. (1) Wer sich in einen die Zurechnungsfähigkeit ausschließenden Rauschzustand versetzt und in diesem Zustand eine Tat begeht, die ihm außer diesem Zustand als Verwaltungsübertretung zugerechnet würde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro zu bestrafen.
 (2) Bei Vorliegen erschwerender Umstände kann anstelle einer Geldstrafe eine Freiheitsstrafe bis zu zwei Wochen verhängt werden. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die im Rauschzustand begangene Tat (begangenen Taten) androht.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12067216","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 84","id":"NOR40021187","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
 - 1. einem mit Verordnung gemäß § 36 Abs. 1 erlassenen Verbot zuwider einen Gefahrenbereich betritt oder sich in ihm aufhält oder
 - 2. ein Betretungsverbot gemäß § 38a Abs. 2 mißachtet oder
 - 3. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt,
-begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 S, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
 
 ## § 85

@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40008472","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40026155","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 Abschnitt 1
 Geltungsbereich
@@ -552,7 +552,7 @@ Aufzeichnungs- und Auskunftspflicht
 (4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12117225","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 28","id":"NOR40022275","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
 - 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
@@ -563,7 +563,7 @@ Aufzeichnungs- und Auskunftspflicht
 - 6. Bescheide gemäß § 4 Abs. 1, § 5 Abs. 3, § 11 Abs. 1, 5 und 6 oder § 12 Abs. 4 nicht einhalten;
 - 7. Arbeitnehmer entgegen § 19a Abs. 7 zur Ruferreichbarkeit oder § 20a Abs. 1 zur Rufbereitschaft heranziehen oder
 - 8. Arbeitnehmer entgegen § 19a Abs. 9 beschäftigen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 300 S bis 6 000 S zu bestrafen.
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 20 Euro bis 436 Euro zu bestrafen.
 (1a) Arbeitgeber und deren Bevollmächtigte, die
 - 1. die tägliche Ruhezeit gemäß § 15a oder § 15b Abs. 2 und 3 nicht gewähren;
 - 2. die tägliche Ruhezeit gemäß Art. 8 Abs. 1, 2, 6 oder 7 oder Art. 9 der Verordnung (EWG) Nr. 3820/85 nicht gewähren;
@@ -575,12 +575,12 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 - 8. die Pflichten betreffend das Fahrtenbuch gemäß § 17 Abs. 1 und 2 verletzen,
 - 9. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art. 14 Abs. 1 bis 6 der Verordnung (EWG) Nr. 3820/85 verletzen;
 - 10. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten. (Anm.: richtig: Beistrich)
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 1 000 S bis 25 000 S zu bestrafen.
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro zu bestrafen.
 (1b) Arbeitgeber und deren Bevollmächtigte, die
 - 1. die Pflichten gemäß § 15d Satz 2 oder gemäß Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 verletzen oder
 - 2. die Pflichten betreffend das Kontrollgerät und das Schaublatt gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 Abs. 1 bis 3, 5 oder 7 oder Art. 16 der Verordnung (EWG)
 Nr. 3821/85 verletzen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 3 000 S bis 30 000 S, im Wiederholungsfall von 5 000 S bis 50 000 S zu bestrafen.
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
 (2) Abs. 1 bis 1b ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
 (4) Für Verstöße gegen die im Abs. 1a und 1b angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.

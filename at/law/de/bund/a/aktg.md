@@ -1969,7 +1969,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 <!-- {"label":"§ 225j","id":"NOR40021330","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Verzinsung barer Zuzahlungen, Ausgabe zusätzlicher Aktien**
-§ 225j. (1) Zugesprochene oder auf Grund eines Vergleichs zustehende bare Zuzahlungen sind ab dem der Eintragung der Verschmelzung folgenden Tag mit jährlich zwei von Hundert über dem zu diesem Zeitpunkt geltenden Diskontsatz der Oesterreichischen Nationalbank zu verzinsen.
+§ 225j. (1) Zugesprochene oder auf Grund eines Vergleichs zustehende bare Zuzahlungen sind ab dem der Eintragung der Verschmelzung folgenden Tag mit jährlich zwei von Hundert über dem zu diesem Zeitpunkt geltenden Basiszinssatz zu verzinsen.
 (2) Ist die übernehmende Gesellschaft gemäß § 225e Abs. 3 ermächtigt worden, an Stelle von baren Zuzahlungen zusätzliche Aktien zu leisten, so sind hiefür vorhandene eigene Aktien zu verwenden. Reichen diese nicht aus, so kann die Gesellschaft neue Aktien ausgeben; diese Aktien stehen ausschließlich den nach der gerichtlichen Entscheidung anspruchsberechtigten Aktionären zu; die Leistung von Einlagen entfällt. Die Ausgabe der neuen Aktien ist nur zulässig, soweit deren geringster Ausgabebetrag in freien Rücklagen oder einem Gewinnvortrag Deckung findet oder das erhöhte Grundkapital und die gebundenen Rücklagen durch den Wert des Nettoaktivvermögens gedeckt sind. Im letzteren Fall hat eine Prüfung in sinngemäßer Anwendung von § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 stattzufinden. Im übrigen ist § 223 Abs. 1 sinngemäß anzuwenden.
 
 ## § 225k
@@ -2270,25 +2270,19 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 <!-- {"label":"§ 258","id":"NOR40021331","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 258. Zwangsstrafen
-(1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
+(1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 38, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR40021332","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **VIERZEHNTER TEIL**
-**Sonderbestimmungen für öffentliche Verkehrsunternehmungen,**
-**Unternehmungen des Post- und Fernmeldewesens und gemeinnützige**
+**Sonderbestimmungen für öffentliche Verkehrsunternehmungen, Unternehmungen des Post- und Fernmeldewesens und gemeinnützige**
 **Bauvereinigungen**
 § 259. (1) Für Jahresabschlüsse von Aktiengesellschaften, bei denen die Erwerbung oder Ausübung einer eisenbahnrechtlichen Konzession zum Gegenstand des Unternehmens gehört oder die Unternehmungen auf dem Gebiet der Schiffahrt betreiben, gelten, wenn diese Geschäftszweige den Hauptbetrieb darstellen, unbeschadet einer weiteren Gliederung die §§ 222 bis 243 HGB insoweit, als nicht der Bundesminister für Justiz im Einvernehmen mit dem in seinem Wirkungsbereich berührten Bundesminister verbindliche Formblätter festlegt; die §§ 201 bis 211 HGB gelten sinngemäß.
 (2) Bei Aktiengesellschaften, bei denen die Erwerbung oder Ausübung einer eisenbahnrechtlichen Konzession zum Gegenstand des Unternehmens gehört, kann, wenn dieser Geschäftszweig den Hauptbetrieb darstellt, die Hauptversammlung beschließen, daß die aktienrechtliche Abschlußprüfung durch die aufsichtsbehördliche Prüfung des Jahresabschlusses ersetzt wird. Ein solcher Beschluß setzt voraus, daß die eisenbahnrechtliche Aufsichtsbehörde einer solchen Übernahme der aktienrechtlichen Abschlußprüfung jeweils zugestimmt hat. Die Prüfung durch die Aufsichtsbehörde hat sinngemäß nach Maßgabe der §§ 269, 272, 273 und 274 HGB zu erfolgen. Diese Bestimmungen sind auch auf Aktiengesellschaften, für die das Bundesministerium für öffentliche Wirtschaft und Verkehr hinsichtlich des Post- und Fernmeldewesens Aufsichtsbehörde ist, anzuwenden.
 (3) An den Versammlungen und Sitzungen der Organe von im Abs. 1 genannten Aktiengesellschaften können Vertreter der Aufsichtsbehörde teilnehmen. Sie überwachen die Einhaltung der Rechtsvorschriften und der sich aus den Genehmigungen und der Satzung ergebenden Verpflichtungen. Für die im Abs. 2 genannten Aktiengesellschaften gilt § 13 des Eisenbahngesetzes 1957.
-(4) Die im Abs. 2 genannten Aktiengesellschaften, die dem Heimfallsrecht unterliegen und deren Aktienkapital satzungsgemäß innerhalb der Konzessionsdauer zu tilgen ist, haben in die Satzung alle für die Einziehung der Aktien maßgebenden Bestimmungen aufzunehmen. Hiebei sind folgende Vorschriften zu beachten:
-- 1. die Einziehung der Aktien hat nach den Vorschriften über die Kapitalherabsetzung zu erfolgen, wobei das Grundkapital nicht unter 7 000 Euro herabgesetzt werden darf;
-- 2. die Einzahlung der Aktien darf nur gegen Gewährung des Nennbetrags der Aktien oder des auf die Aktien entfallenden anteiligen Betrags des Grundkapitals geschehen;
-- 3. in die Satzung sind der Zeitpunkt des Beginns der Einziehung und die Art und Weise, wie die einzuziehenden Aktien bestimmt werden, aufzunehmen;
-- 4. die Satzung kann bestimmen, daß zur Durchführung der Einziehung alljährlich ein bestimmter Betrag einem besonderen Vermögensstock zuzuweisen ist. Diese Zuweisungen dürfen nur aus dem Gewinn oder aus freien Rücklagen der Gesellschaft oder aus solchen Mitteln geschehen, die der Gesellschaft zu diesem Zweck von anderer Seite zur Verfügung gestellt werden. Die dem Vermögensstock zugewiesenen Beträge sind von dem sonstigen Betriebsvermögen abzusondern und in einer ihrem Zweck entsprechenden Weise anzulegen. Die Einziehung von Aktien aus den Mitteln des Vermögensstockes steht einer Einziehung nach § 192 Abs. 3 Z 2 gleich;
-- 5. die Satzung kann ferner bestimmen, daß den Inhabern der einzuziehenden Aktien ein Anspruch auf weitere Teilnahme am Gewinn der Gesellschaft und im Falle ihrer Auflösung ein Anteil an dem nach der Rückgewähr des Aktienkapitals verbleibenden Vermögen der Gesellschaft zu gewähren ist.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2001)
 
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12035606","since":"1991-03-01","amended_by":"BGBl. Nr. 68/1991"} -->
@@ -2301,28 +2295,14 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
 ERSTER ABSCHNITT
-§ 262. Inkrafttreten des Aktiengesetzes 1965. Auflösung von Aktiengesellschaften von Amts wegen
+**§ 262. Inkrafttreten des Aktiengesetzes 1965. Auflösung von Aktiengesellschaften von Amts wegen**
 (1) Dieses Bundesgesetz tritt am 1. Jänner 1966 nach Maßgabe der folgenden Bestimmungen in Kraft.
-(2) Soweit die Satzung einer Aktiengesellschaft den Bestimmungen dieses Bundesgesetzes nicht entspricht, ist die Anpassung der Satzung zu beschließen und bis zum 31. Dezember 1966 zum Firmenbuch einzureichen. Für den Beschluß genügt die einfache Mehrheit des bei der Beschlußfassung vertretenen Grundkapitals; § 145 Abs. 1 Satz 2 bleibt unberührt. Sofern gemäß § 1 Abs. 3 und § 19 des Schillingeröffnungsbilanzengesetzes, BGBl. Nr. 190/1954, für die Umstellung ein späterer Termin als der vorbezeichnete bestimmt ist, ist die Anpassung der Satzung binnen einem Monat nach diesem Termin zum Firmenbuch einzureichen.
-(3) Gesellschaften, die eine den Bestimmungen dieses Bundesgesetzes entsprechende Satzung nicht rechtzeitig eingereicht haben, ist eine Nachfrist von sechs Monaten mit der Androhung zu setzen, daß sie nach fruchtlosem Ablauf der Nachfrist aufgelöst werden. Die Auflösung darf nur wegen solcher Mängel erfolgen, die im Beschluß, mit dem die Nachfrist gesetzt wurde, bezeichnet worden sind. Aktiengesellschaften, deren zum Firmenbuch innerhalb der Nachfrist eingereichte Satzung nicht den Bestimmungen dieses Bundesgesetzes entspricht oder deren, wenn auch an dieses Bundesgesetz angepaßte Satzung nicht innerhalb der Nachfrist zum Firmenbuch eingereicht wird, sind vom Gericht von Amts wegen aufzulösen. Die Auflösung tritt mit dem Tag ihrer Eintragung in das Firmenbuch in Wirksamkeit.
-(4) § 174 Abs. 2 tritt am 31. Dezember 1991 außer Kraft.
+(2) Soweit die Satzung einer Aktiengesellschaft den Bestimmungen dieses Bundesgesetzes nicht entspricht, ist die Anpassung der Satzung zu beschließen und bis zum 31. Dezember 1966 zum Firmenbuch einzureichen. Für den Beschluß genügt die einfache Mehrheit des bei der Beschlußfassung vertretenen Grundkapitals; § 145 Abs. 1 Satz 2 bleibt unberührt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 98/2001)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2001)
 (5) § 65 Abs. 1 Z 4 bis 8, Abs. 1a, 1b, Abs. 2 bis 4, § 65a Abs. 1, § 66 Abs. 2, § 92 Abs. 4 und 5, § 95 Abs. 5 Z 10 und Z 11, Abs. 6 und 7, § 98 Abs. 3, § 153 Abs. 4 und 5, § 159 Abs. 2 bis 7, § 171 Abs. 1 und § 199 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2001 treten mit 1. Mai 2001 in Kraft.
 (6) Sollen auf Grund bereits erteilter Ermächtigungen zum Rückkauf eigener Aktien nach dem 31. Dezember 2001 Optionen an Arbeitnehmer, leitende Angestellte und Organmitglieder eingeräumt werden, so sind die §§ 95 und 98 in der Fassung dieses Bundesgesetzes zu beachten.
 (7) § 42 und § 255 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft; § 42 ist auf Gründungsprüfungen anzuwenden, über die der Bericht nach dem 31. Dezember 2002 erstattet wird.
-
-## § 263
-<!-- {"label":"§ 263","id":"NOR12027508","since":"1966-01-01"} -->
-
-**Nach dem Schillingeröffnungsbilanzengesetz umgestellte**
-**und nicht umgestellte Gesellschaften**
-§ 263. (1) Nach Abschnitt III des Schillingeröffnungsbilanzengesetzes umgestellte Aktiengesellschaften, deren Grundkapital weniger als eine Million Schilling beträgt, haben die Erhöhung des Grundkapitals auf mindestens eine Million Schilling zu beschließen und die Kapitalerhöhung bis zum 31. Dezember 1997 zur Eintragung in das Firmenbuch anzumelden.
-(2) Sieht die Satzung einen gemäß § 16 Abs. 4 des Schillingeröffnungsbilanzengesetzes mit 200 S festgesetzten oder einen gemäß § 30 Abs. 2 des Schillingeröffnungsbilanzengesetzes genehmigten Aktiennennbetrag vor, so ist die Anpassung der Satzung an § 8 zu beschließen und bis zum 31. Dezember 1997 zur Eintragung in das Firmenbuch anzumelden. Aktien, deren Nennbeträge § 8 nicht entsprechen, sind gemäß § 67 für kraftlos zu erklären.
-(3) Für den Beschluß über die gemäß den Abs. 1 und 2 erforderlichen Satzungsänderungen und die Rechtsfolgen der nicht rechtzeitigen Anmeldung einer solchen Satzungsänderung zum Firmenbuch gelten § 262 Abs. 2 zweiter Satz und Abs. 3.
-
-## § 264
-<!-- {"label":"§ 264","id":"NOR12027509","since":"1966-01-01"} -->
-
-§ 264. Auf Aktiengesellschaften, die nicht nach Abschnitt III des Schillingeröffnungsbilanzengesetzes umgestellt sind, finden bis zu ihrer Umstellung oder Auflösung nach § 51 des Schillingeröffnungsbilanzengesetzes die bisher für sie geltenden Vorschriften Anwendung. Das gleiche gilt für Aktiengesellschaften, für die die Bestimmungen des nach § 272 Z 1 zur Aufhebung gelangenden Aktiengesetzes gemäß § 7 Abs. 4, § 8 Abs. 3 oder § 12 der Zweiten Verordnung zur Einführung handelsrechtlicher Vorschriften vom 2. August 1938, DRGBl. I S. 988, noch nicht im vollen Umfang in Geltung getreten sind.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12027510","since":"1966-01-01"} -->
@@ -2528,6 +2508,17 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 (Anm.: Abs. 14 ÜR zum Gerichtsgebührengesetz, BGBl. Nr. 501/1984)
 (Anm.: Abs. 15 ÜR zum HGB, RGBl. S 219/1897)
 (Anm.: Abs. 16 ÜR zum FBG, BGBl. Nr. 10/1991)
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021383","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 258, BGBl. Nr. 98/1965)**
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betreffen andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 5 bis 30 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40269137","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->

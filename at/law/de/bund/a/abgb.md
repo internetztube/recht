@@ -947,7 +947,7 @@ b) in Angelegenheiten der Vermögensverwaltung
 ## § 231
 <!-- {"label":"§ 231","id":"NOR40021276","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 231. Das übrige bewegliche Vermögen, das nicht zur Befriedigung der gegenwärtigen oder zukünftigen Bedürfnisse des minderjährigen Kindes benötigt wird oder zumindest nicht dazu geeignet scheint, ist bestmöglich zu verwerten. Einer gerichtlichen Genehmigung bedarf es nur, wenn der Verkehrswert der einzelnen Sache voraussichtlich 13 000 S oder die Summe der Werte der zur Verwertung bestimmten Sachen voraussichtlich 130 000 S übersteigt.
+§ 231. Das übrige bewegliche Vermögen, das nicht zur Befriedigung der gegenwärtigen oder zukünftigen Bedürfnisse des minderjährigen Kindes benötigt wird oder zumindest nicht dazu geeignet scheint, ist bestmöglich zu verwerten. Einer gerichtlichen Genehmigung bedarf es nur, wenn der Verkehrswert der einzelnen Sache voraussichtlich 1 000 Euro oder die Summe der Werte der zur Verwertung bestimmten Sachen voraussichtlich 10 000 Euro übersteigt.
 
 ## § 232
 <!-- {"label":"§ 232","id":"NOR40013369","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -957,7 +957,7 @@ b) in Angelegenheiten der Vermögensverwaltung
 ## § 234
 <!-- {"label":"§ 234","id":"NOR40021279","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 234. Der gesetzliche Vertreter kann 130 000 S übersteigende Zahlungen an das minderjährige Kind nur entgegennehmen und darüber quittieren, wenn er dazu vom Gericht im Einzelfall oder allgemein ermächtigt wurde. Fehlt eine solche Ermächtigung, so wird der Schuldner durch Zahlung an den Vertreter von seiner Schuld nur befreit, wenn das Gezahlte noch im Vermögen des minderjährigen Kindes vorhanden ist oder für seine Zwecke verwendet wurde.
+§ 234. Der gesetzliche Vertreter kann 10 000 Euro übersteigende Zahlungen an das minderjährige Kind nur entgegennehmen und darüber quittieren, wenn er dazu vom Gericht im Einzelfall oder allgemein ermächtigt wurde. Fehlt eine solche Ermächtigung, so wird der Schuldner durch Zahlung an den Vertreter von seiner Schuld nur befreit, wenn das Gezahlte noch im Vermögen des minderjährigen Kindes vorhanden ist oder für seine Zwecke verwendet wurde.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR40013371","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -985,9 +985,9 @@ b) in Angelegenheiten der Vermögensverwaltung
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40021281","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Entschädigung
+**Entschädigung**
 § 266. (1) Der nach § 187 mit der Obsorge betrauten Person gebührt unter Bedachtnahme auf Art und Umfang ihrer Tätigkeit und des damit gewöhnlich verbundenen Aufwands an Zeit und Mühe eine jährliche Entschädigung, soweit dadurch die Befriedigung der Lebensbedürfnisse des Kindes nicht gefährdet wird.
-(2) Sofern das Gericht nicht aus besonderen Gründen eine geringere Entschädigung für angemessen findet, beträgt sie fünf vom Hundert sämtlicher Einkünfte nach Abzug der hievon zu entrichtenden gesetzlichen Steuern und Abgaben. Bezüge, die kraft besonderer gesetzlicher Anordnung zur Deckung bestimmter Aufwendungen dienen, sind nicht als Einkünfte zu berücksichtigen. Übersteigt der Wert des Vermögens des minderjährigen Kindes 130 000 S, so kann das Gericht überdies pro Jahr bis zu zwei vom Hundert des Mehrbetrags als Entschädigung gewähren, soweit sich die mit der Obsorge betraute Person um die Erhaltung des Vermögens oder dessen Verwendung zur Deckung von Bedürfnissen des Kindes besonders verdient gemacht hat. Betrifft die Obsorge nur einen Teilbereich der Obsorge oder dauert die Tätigkeit der mit der Obsorge betrauten Person nicht ein volles Jahr, so vermindert sich der Anspruch auf Entschädigung entsprechend.
+(2) Sofern das Gericht nicht aus besonderen Gründen eine geringere Entschädigung für angemessen findet, beträgt sie fünf vom Hundert sämtlicher Einkünfte nach Abzug der hievon zu entrichtenden gesetzlichen Steuern und Abgaben. Bezüge, die kraft besonderer gesetzlicher Anordnung zur Deckung bestimmter Aufwendungen dienen, sind nicht als Einkünfte zu berücksichtigen. Übersteigt der Wert des Vermögens des minderjährigen Kindes 10 000 Euro, so kann das Gericht überdies pro Jahr bis zu zwei vom Hundert des Mehrbetrags als Entschädigung gewähren, soweit sich die mit der Obsorge betraute Person um die Erhaltung des Vermögens oder dessen Verwendung zur Deckung von Bedürfnissen des Kindes besonders verdient gemacht hat. Betrifft die Obsorge nur einen Teilbereich der Obsorge oder dauert die Tätigkeit der mit der Obsorge betrauten Person nicht ein volles Jahr, so vermindert sich der Anspruch auf Entschädigung entsprechend.
 (3) Bei besonders umfangreichen und erfolgreichen Bemühungen der mit der Obsorge betrauten Person kann das Gericht die Entschädigung auch höher als nach Abs. 2 erster Satz bemessen, jedoch nicht höher als zehn vom Hundert der Einkünfte.
 
 ## § 267
@@ -1734,17 +1734,17 @@ Vorschriften über das Finden:
 ## § 389
 <!-- {"label":"§ 389","id":"NOR40021282","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§389. Der Finder ist also verbunden, dem vorigen Besitzer, wenn er aus den Merkmahlen der Sache, oder aus andern Umständen deutlich erkannt wird, die Sache zurück zu geben. Ist ihm der vorige Besitzer nicht bekannt, so muß er, wenn das Gefundene 130S am Werthe übersteigt, den Fund innerhalb acht Tagen auf die an jedem Orte gewöhnliche Art bekannt machen lassen, und wenn die gefundene Sache mehr als 500S werth ist, den Vorfall der Ortsobrigkeit anzeigen.
+§389. Der Finder ist also verbunden, dem vorigen Besitzer, wenn er aus den Merkmahlen der Sache, oder aus andern Umständen deutlich erkannt wird, die Sache zurück zu geben. Ist ihm der vorige Besitzer nicht bekannt, so muß er, wenn das Gefundene 10Euro am Werthe übersteigt, den Fund innerhalb acht Tagen auf die an jedem Orte gewöhnliche Art bekannt machen lassen, und wenn die gefundene Sache mehr als 40Euro werth ist, den Vorfall der Ortsobrigkeit anzeigen.
 
 ## § 390
 <!-- {"label":"§ 390","id":"NOR40021283","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§390. Die Obrigkeit hat die gemachte Anzeige, ohne die besondern Merkmahle der gefundenen Sachen zu berühren, ungesäumt auf die an jedem Orte gewöhnliche Art; wenn aber der Eigenthümer in einer den Umständen angemessenen Zeitfrist sich nicht entdecket, und der Werth der gefundenen Sache 5000S übersteigt, drey Mahl durch die öffentlichen Zeitungsblätter bekannt zu machen. Kann die gefundene Sache nicht ohne Gefahr in den Händen des Finders gelassen werden; so muß die Sache, oder, wenn diese nicht ohne merklichen Schaden aufbewahrt werden könnte, der durch die öffentliche Feilbiethung daraus gelöste Werth gerichtlich hinterlegt, oder einem Dritten zur Verwahrung übergeben werden.
+§390. Die Obrigkeit hat die gemachte Anzeige, ohne die besondern Merkmahle der gefundenen Sachen zu berühren, ungesäumt auf die an jedem Orte gewöhnliche Art; wenn aber der Eigenthümer in einer den Umständen angemessenen Zeitfrist sich nicht entdecket, und der Werth der gefundenen Sache 400Euro übersteigt, drey Mahl durch die öffentlichen Zeitungsblätter bekannt zu machen. Kann die gefundene Sache nicht ohne Gefahr in den Händen des Finders gelassen werden; so muß die Sache, oder, wenn diese nicht ohne merklichen Schaden aufbewahrt werden könnte, der durch die öffentliche Feilbiethung daraus gelöste Werth gerichtlich hinterlegt, oder einem Dritten zur Verwahrung übergeben werden.
 
 ## § 391
 <!-- {"label":"§ 391","id":"NOR40021284","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§391. Wenn sich der vorige Inhaber oder Eigenthümer der gefundenen Sache in einer Jahresfrist, von der Zeit der vollendeten Kundmachung, meldet, und sein Recht gehörig darthut, wird ihm die Sache oder das daraus gelöste Geld verabfolget. Er ist jedoch verbunden, die Auslagen zu vergüten, und dem Finder auf Verlangen Zehn von Hundert des gemeinen Werthes als Finderlohn zu entrichten. Wenn aber nach dieser Berechnung die Belohnung eine Summe von 2500S erreicht hat; so soll sie in Rücksicht des Uebermaßes nur zu Fünf von Hundert ausgemessen werden.
+§391. Wenn sich der vorige Inhaber oder Eigenthümer der gefundenen Sache in einer Jahresfrist, von der Zeit der vollendeten Kundmachung, meldet, und sein Recht gehörig darthut, wird ihm die Sache oder das daraus gelöste Geld verabfolget. Er ist jedoch verbunden, die Auslagen zu vergüten, und dem Finder auf Verlangen Zehn von Hundert des gemeinen Werthes als Finderlohn zu entrichten. Wenn aber nach dieser Berechnung die Belohnung eine Summe von 200Euro erreicht hat; so soll sie in Rücksicht des Uebermaßes nur zu Fünf von Hundert ausgemessen werden.
 
 ## § 392
 <!-- {"label":"§ 392","id":"NOR12018120","since":"1812-01-01"} -->
@@ -4901,7 +4901,7 @@ Erfordernisse eines gültigen Vertrages:
 ## § 970a
 <!-- {"label":"§ 970a","id":"NOR40021285","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 970a. Ablehnung der Haftung durch Anschlag ist ohne rechtliche Wirkung. Für Kostbarkeiten, Geld oder Wertpapiere haftet der Gastwirt nur bis zum Betrage von 7500 S, es sei denn, daß er diese Sachen in Kenntnis ihrer Beschaffenheit zur Aufbewahrung übernommen hat oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
+§ 970a. Ablehnung der Haftung durch Anschlag ist ohne rechtliche Wirkung. Für Kostbarkeiten, Geld und Wertpapiere haftet der Gastwirt nur bis zum Betrage von 550 Euro, es sei denn, daß er diese Sachen in Kenntnis ihrer Beschaffenheit zur Aufbewahrung übernommen hat oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
 
 ## § 970b
 <!-- {"label":"§ 970b","id":"NOR12018698","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -8073,3 +8073,14 @@ X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (E
 - 2. Der Art. I Z 1 bis 3 (§§ 389, 390 und 391 ABGB) gilt für Sachen, die nach dem 31. Juli 1989 gefunden worden sind.
 - 3. Die Art. I Z 4 (§ 970a ABGB), IV (ReichshaftpflichtG), XVII (Gastwirtehaftung), XIX (LuftverkehrsG), XXVI (EKHG) und XXXIII (RohrleitungsG) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Juli 1989 ereignet haben.
 aufgehoben.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021286","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 389, 390, 391 und 970a, JGS Nr. 946/1811)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+- 2. Der Art. 35 Z 4 bis 6 (§§ 389, 390 und 391 ABGB) ist auf Sachen anzuwenden, die nach dem 31. Dezember 2001 gefunden worden sind.
+- 3. Die Art. 35 Z 7 (§ 970a ABGB), 45 (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), 78 (Reichshaftpflichtgesetz) und 80 (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Dezember 2001 ereignet haben.
+- 4. – 30. (Anm.: betrifft andere Rechtsvorschriften)

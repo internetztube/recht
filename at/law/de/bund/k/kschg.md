@@ -44,7 +44,7 @@ Rücktrittsrecht
 (3) Das Rücktrittsrecht steht dem Verbraucher nicht zu,
 - 1. wenn er selbst die geschäftliche Verbindung mit dem Unternehmer oder dessen Beauftragten zwecks Schließung dieses Vertrages angebahnt hat,
 - 2. wenn dem Zustandekommen des Vertrages keine Besprechungen zwischen den Beteiligten oder ihren Beauftragten vorangegangen sind oder
-- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 200 S, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 600 S nicht übersteigt.
+- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 15 Euro, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 45 Euro nicht übersteigt.
 (4) Der Rücktritt bedarf zu seiner Rechtswirksamkeit der Schriftform. Es genügt, wenn der Verbraucher ein Schriftstück, das seine Vertragserklärung oder die des Unternehmers enthält, dem Unternehmer oder dessen Beauftragten, der an den Vertragshandlungen (Anm.: richtig: Vertragsverhandlungen) mitgewirkt hat, mit einem Vermerk zurückstellt, der erkennen läßt, daß der Verbraucher das Zustandekommen oder die Aufrechterhaltung des Vertrages ablehnt. Es genügt, wenn die Erklärung innerhalb des im Abs. 1 genannten Zeitraumes abgesendet wird.
 
 ## § 3a
@@ -596,7 +596,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 <!-- {"label":"§ 32","id":"NOR40021822","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
-§ 32. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht ein Unternehmer, in den Fällen des § 18 auch der Geldgeber, oder ein für diese Personen handelnder Vertreter eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 20 000 S zu bestrafen, der
+§ 32. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht ein Unternehmer, in den Fällen des § 18 auch der Geldgeber, oder ein für diese Personen handelnder Vertreter eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 1 450 Euro zu bestrafen, der
 - 1. es unterläßt,
   - a) einen Ratenbrief (§ 24 Abs. 1) oder eine in den §§ 25 Abs. 1 bis 3, 26 Abs. 1 und 26d Abs. 1 vorgesehene Urkunde zu errichten,
   - b) in diese die in den §§ 24 Abs. 1, 25 Abs. 2 und 3, 26 Abs. 2 beziehungsweise 26d Abs. 2 vorgeschriebenen Angaben aufzunehmen oder
@@ -657,6 +657,8 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (9) Die in Abs. 8 genannten Bestimmungen sind auf Verträge, die vor dem 1. Juni 2000 geschlossen worden sind, nicht anzuwenden.
 (10) Die §§ 28a und 29 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Jänner 2001 in Kraft.
 (11) Die §§ 8, 9, 9a, 9b, 13a und 28a in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2001 treten mit 1. Jänner 2002 in Kraft. Sie sind in dieser Fassung auf Verträge anzuwenden, die nach dem 31. Dezember 2001 geschlossen werden.
+(12) Die §§ 3, 12a, 16, 20, 26b, 32 und 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
+(13) Die §§ 3, 12a, 16, 20 und 26b in der in Abs. 12 genannten Fassung sind auf Verträge anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen worden sind. § 32 in der in Abs. 12 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12041218","since":"1999-10-01","amended_by":"BGBl. I Nr. 185/1999"} -->

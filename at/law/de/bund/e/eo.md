@@ -490,12 +490,12 @@ Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Ex
 - 4. § 453a Z 6 ZPO und § 89e Abs. 1 GOG sind sinngemäß anzuwenden.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR12039836","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 54b","id":"NOR40021407","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Vereinfachtes Bewilligungsverfahren
 § 54b. (1) Das Gericht hat über einen Exekutionsantrag im vereinfachten Bewilligungsverfahren zu entscheiden, wenn
 - 1. der betreibende Gläubiger Exekution wegen Geldforderungen, nicht jedoch auf das unbewegliche Vermögen beantragt,
-- 2. die hereinzubringende Forderung an Kapital 130 000 S nicht übersteigt; Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind,
+- 2. die hereinzubringende Forderung an Kapital 10 000 Euro nicht übersteigt; Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind,
 - 3. die Vorlage anderer Urkunden als des Exekutionstitels nicht vorgeschrieben ist,
 - 4. sich der betreibende Gläubiger auf einen inländischen oder rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel stützt und
 - 5. der betreibende Gläubiger nicht bescheinigt hat, daß ein vorhandenes Exekutionsobjekt durch Zustellung der Exekutionsbewilligung vor Vornahme der Pfändung der Exekution entzogen würde.
@@ -536,10 +536,10 @@ Schadenersatz
 (2) Das Exekutionsgericht hat auf Antrag des Verpflichteten die Höhe des Ersatzes nach freier Überzeugung (§ 273 ZPO) festzusetzen. Nach Eintritt der Rechtskraft findet auf Grund dieses Beschlusses Exekution auf das Vermögen des betreibenden Gläubigers statt.
 
 ## § 54g
-<!-- {"label":"§ 54g","id":"NOR12038091","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 54g","id":"NOR40021408","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Mutwillensstrafe
-§ 54g. Wurde die Exekutionsbewilligung mutwillig erwirkt, so ist dem betreibenden Gläubiger überdies eine vom Gericht mit Rücksicht auf die besonderen Umstände des Einzelfalls, insbesondere auf die Höhe des zu Unrecht in Exekution gezogenen Betrags, zu bemessende Mutwillensstrafe von mindestens 1 000 S aufzuerlegen.
+§ 54g. Wurde die Exekutionsbewilligung mutwillig erwirkt, so ist dem betreibenden Gläubiger überdies eine vom Gericht mit Rücksicht auf die besonderen Umstände des Einzelfalls, insbesondere auf die Höhe des zu Unrecht in Exekution gezogenen Betrags, zu bemessende Mutwillensstrafe von mindestens 72 Euro aufzuerlegen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12038992","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
@@ -634,7 +634,7 @@ Recurs.
 (2) § 517 ZPO gilt nicht für die Exekution auf das unbewegliche Vermögen, für Beschlüsse, mit denen über die Bewilligung, Einstellung, Aufschiebung oder Fortsetzung der Exekution, eine Geldstrafe oder eine Haft entschieden wird, sowie für die im § 402 aufgezählten Beschlüsse.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12039837","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 66","id":"NOR40021409","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 66. (1) Gegen Beschlüsse, durch die
 - 1. Tagsatzungen anberaumt oder erstreckt werden oder
@@ -642,7 +642,7 @@ Recurs.
 - 3. der Auftrag zur Vorlage des Exekutionstitels nach § 54b Abs. 2 oder § 54d Abs. 1 erteilt wird, sowie
 - 4. gegen die zur Durchführung einzelner Exekutionsakte an die Vollstreckungsorgane erlassenen Aufträge
 ist ein abgesondertes Rechtsmittel nicht gestattet.
-(2) Die Höhe einer aufgetragenen Sicherheitsleistung kann nur dann angefochten werden, wenn sie 26 000 S übersteigt.
+(2) Die Höhe einer aufgetragenen Sicherheitsleistung kann nur dann angefochten werden, wenn sie 2 000 Euro übersteigt.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12020990","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -715,11 +715,11 @@ Exekutionsverfahrens
 (4) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12039838","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 74","id":"NOR40021410","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Kosten der Execution.
 §. 74.
-(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Ob und in welcher Höhe die vom betreibenden Gläubiger gezahlten Vollzugs- und Wegegebühren zu erstatten sind, ist auch ohne Verlangen zu bestimmen. Übersteigt bei einer Exekution auf bewegliche körperliche Sachen die hereinzubringende Forderung an Kapital 52 000 S - Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind -, so sind die Kosten der Beteiligung am Exekutionsvollzug bis zur Pfändung zur Rechtsverwirklichung notwendig, bei geringeren Forderungen jedoch nicht.
+(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Ob und in welcher Höhe die vom betreibenden Gläubiger gezahlten Vollzugs- und Wegegebühren zu erstatten sind, ist auch ohne Verlangen zu bestimmen. Übersteigt bei einer Exekution auf bewegliche körperliche Sachen die hereinzubringende Forderung an Kapital 4 000 Euro - Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind -, so sind die Kosten der Beteiligung am Exekutionsvollzug bis zur Pfändung zur Rechtsverwirklichung notwendig, bei geringeren Forderungen jedoch nicht.
 (2) Der Anspruch auf Ersatz der nicht schon rechtskräftig zuerkannten Exekutionskosten erlischt, wenn deren Bestimmung nicht binnen vier Wochen begehrt wird. Die Frist beginnt mit der Beendigung oder Einstellung der Exekution zu laufen. Entstehen jedoch Kosten erst danach, so gilt § 54 Abs. 2 ZPO.
 (3) Bei der Exekution auf bewegliche körperliche Sachen sind die nach Bewilligung der Exekution entstandenen Kosten erst nach Bericht des Vollstreckungsorgans zu bestimmen.
 (4) Beschlüsse, mit denen die Exekutionskosten bestimmt werden, sind ab deren Erlassung vollstreckbar.
@@ -1347,10 +1347,10 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (2) Der Antrag nach Abs. 1 Z 1 und 3 ist spätestens innerhalb der zum Erlag des Kostenvorschusses für die Schätzung der Liegenschaft offen stehenden Frist, der Antrag nach Abs. 1 Z 2, 4 und 5 längstens bis 14 Tage nach Bekanntgabe des Schätzwerts zu stellen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40009517","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 147","id":"NOR40021411","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Vadium
-§ 147. (1) Die zu leistende Sicherheit beträgt 10% des Schätzwerts. Als Sicherheitsleistung kommen nur Sparurkunden in Betracht. Auch eine Sparurkunde im Sinn des § 31 Abs. 3 erster Satz Bankwesengesetz ist als Sicherheitsleistung geeignet. Das Gericht kann hierüber auch ohne Unterschrift des ursprünglich Berechtigten und ohne Angabe des Losungsworts verfügen.
+§ 147. (1) Die zu leistende Sicherheit beträgt 10% des Schätzwerts. Als Sicherheitsleistung kommen nur Sparurkunden in Betracht. Auch eine Sparurkunde, die durch Losungswort gesichert ist oder die auf den Namen des gemäß § 40 Abs. 1 BWG identifizierten Kunden lautet, ist als Sicherheitsleistung geeignet. Das Gericht kann hierüber auch ohne Angabe des Losungsworts verfügen. Bei einer Sparurkunde, die auf den gemäß § 40 Abs. 1 BWG identifizierten Kunden lautet, ist das Versteigerungsprotokoll oder ein Beschluss, der die für den Ersteher maßgeblichen Angaben nach § 194 Abs. 1 Z 3 enthält, vorzulegen.
 (2) Personen, die sich namens einer unter staatlicher oder Landesverwaltung stehenden Anstalt an der Versteigerung beteiligen und eine Bestätigung der für die Verwaltung zuständigen Bundes- oder Landesbehörde vorlegen, dass es sich um eine Anstalt der genannten Art handelt, sowie Personen, die sich namens des Staates oder eines Landes an der Versteigerung beteiligen, haben keine Sicherheitsleistung zu erlegen.
 (3) Der Richter, der den Versteigerungstermin leitet, kann dem betreibenden Gläubiger oder Personen, für die auf der Liegenschaft bücherlich sichergestellte Forderungen haften, die Sicherheitsleistung ganz oder teilweise erlassen, wenn die Forderung die Höhe des geringsten Gebots nicht übersteigt.
 
@@ -1524,7 +1524,7 @@ Inhalt des Versteigerungsedikts
 - 4. bei Superädifikaten, die Aufforderung an alle Personen, die dingliche Rechte an dem zu versteigernden Superädifikat in Anspruch nehmen, ihre Rechte und Ansprüche innerhalb einer bestimmten Frist bei Gericht anzumelden, widrigens auf dieselben im Versteigerungsverfahren nur insoweit Rücksicht genommen würde, als sie sich aus den Exekutionsakten ergeben.
 
 ## § 170b
-<!-- {"label":"§ 170b","id":"NOR40009538","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 170b","id":"NOR40009541","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Bekanntmachung des Versteigerungstermins
 § 170b. (1) Das Versteigerungsedikt ist öffentlich bekannt zu machen.
@@ -1550,7 +1550,7 @@ Bekanntmachung des Versteigerungstermins
 § 173. Bei einem Superädifikat ist eine Ausfertigung des Versteigerungsedikts auch dem Eigentümer der Liegenschaft, auf dem sich das Superädifikat befindet, zu übersenden.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR40009543","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 174","id":"NOR40009544","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Kuratorbestellung
 § 174. (1) Für Personen, an die die Zustellung der Ediktsausfertigung voraussichtlich nicht rechtzeitig bewirkt werden kann oder an die die Zustellung fruchtlos versucht wurde, hat das Gericht einen Kurator zu bestellen, dem die Ausfertigung zuzustellen ist. Die Bestellung ist öffentlich bekannt zu machen.
@@ -1565,7 +1565,7 @@ Kuratorbestellung
 Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine durch Prüfung der Urkunden, welche zum Beweise der Kundmachung und der Zustellung zu dienen haben, die Gewissheit zu verschaffen, dass die in Beziehung auf die Bekanntmachung und Zustellung des Versteigerungsedictes ertheilten Anordnungen befolgt wurden. Bei wahrgenommenen Mängeln sind die erforderlichen Berichtigungen, Ergänzungen und Curatorsbestellungen in der Art zu verfügen, dass die Versteigerung in dem für sie bestimmten Termine ungehindert vorgenommen werden kann.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40009546","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 176","id":"NOR40009547","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Besichtigung der Liegenschaft
 §. 176.
@@ -1631,7 +1631,7 @@ Widerspruchserhebung
 (2) Auf Erklärungen, welche nach Schluss des Versteigerungsprotokolles erfolgen, auf Vorbehalte und unbestimmte Erklärungen, sowie auf einen Widerspruch, der sich auf Umstände stützt, durch welche das Recht des Widersprechenden nicht berührt wird, ist bei der Entscheidung über die Ertheilung des Zuschlages kein Bedacht zu nehmen.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40009554","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 183","id":"NOR40009555","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Ertheilung des Zuschlages.
 §. 183.
@@ -1642,7 +1642,7 @@ Ertheilung des Zuschlages.
 (5) Die Bestimmungen der Absätze 3 und 4 kommen auch dann zur Anwendung, wenn der Zuschlag unter Abweisung eines erhobenen Widerspruches ertheilt wird.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR40009556","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 184","id":"NOR40009557","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Widerspruchsgründe
 §. 184.
@@ -2013,7 +2013,7 @@ Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens be
 (3) Der Vertheilungsbeschluss ist allen zur Tagsatzung geladenen Personen zuzustellen.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40009598","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 230","id":"NOR40009599","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Gläubiger unbekannten Aufenthalts
 § 230. (1) Ist der Gläubiger einer auf der Liegenschaft pfandrechtlich sichergestellten Forderung unbekannten Aufenthalts, so ist für ihn ein Abwesenheitskurator nach § 276 ABGB zu bestellen. Der auf diese Forderung entfallende Betrag kann nicht durch Übernahme der Schuld durch den Ersteher beglichen werden, sondern nur durch Barzahlung. Gibt der Kurator nicht binnen fünf Jahren ab Rechtskraft des Meistbotverteilungsbeschlusses den Gläubiger oder dessen Rechtsnachfolger dem Gericht bekannt, so ist der Betrag in einer Nachtragsverteilung an die Gläubiger zu verteilen.
@@ -2198,14 +2198,14 @@ Aufforderung zur Zahlung
 § 249a. Das Vollstreckungsorgan hat am Vollzugsort unmittelbar vor dem Vollzug den Verpflichteten zur Zahlung aufzufordern.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR12038115","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 250","id":"NOR40021412","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Unpfändbare Sachen
+**Unpfändbare Sachen**
 § 250. (1) Unpfändbar sind
 - 1. die dem persönlichen Gebrauch oder dem Haushalt dienenden Gegenstände, soweit sie einer bescheidenen Lebensführung des Verpflichteten und der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder entsprechen oder wenn ohne weiteres ersichtlich ist, daß durch deren Verwertung nur ein Erlös erzielt werden würde, der zum Wert außer allem Verhältnis steht;
-- 2. bei Personen, die aus persönlichen Leistungen ihren Erwerb ziehen, sowie bei Kleingewerbe treibenden und Kleinlandwirten die zur Berufsausübung bzw. persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände sowie nach Wahl des Verpflichteten bis zum Wert von 10 000 S die zur Aufarbeitung bestimmten Rohmaterialien;
+- 2. bei Personen, die aus persönlichen Leistungen ihren Erwerb ziehen, sowie bei Kleingewerbe treibenden und Kleinlandwirten die zur Berufsausübung bzw. persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände sowie nach Wahl des Verpflichteten bis zum Wert von 750 Euro die zur Aufarbeitung bestimmten Rohmaterialien;
 - 3. die für den Verpflichteten und die mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder auf vier Wochen erforderlichen Nahrungsmittel und Heizstoffe;
-- 4. nicht zur Veräußerung bestimmte Haustiere, zu denen eine gefühlsmäßige Bindung besteht, bis zum Wert von 10 000 S sowie eine Milchkuh oder nach Wahl des Verpflichteten zwei Schweine, Ziegen oder Schafe, wenn diese Tiere für die Ernährung des Verpflichteten oder der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder erforderlich sind, ferner die Futter- und Streuvorräte auf vier Wochen;
+- 4. nicht zur Veräußerung bestimmte Haustiere, zu denen eine gefühlsmäßige Bindung besteht, bis zum Wert von 750 Euro sowie eine Milchkuh oder nach Wahl des Verpflichteten zwei Schweine, Ziegen oder Schafe, wenn diese Tiere für die Ernährung des Verpflichteten oder der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder erforderlich sind, ferner die Futter- und Streuvorräte auf vier Wochen;
 - 5. bei Personen, deren Geldbezug durch Gesetz unpfändbar oder beschränkt pfändbar ist, der Teil des vorgefundenen Bargelds, der dem unpfändbaren, auf die Zeit von der Vornahme der Pfändung bis zum nächsten Zahlungstermin des Bezugs entfallenden Einkommen entspricht;
 - 6. die zur Vorbereitung eines Berufs erforderlichen Gegenstände sowie die Lernbehelfe, die zum Gebrauch des Verpflichteten und seiner im gemeinsamen Haushalt mit ihm lebenden Familienmitglieder in der Schule bestimmt sind;
 - 7. die zum Betrieb einer Apotheke unentbehrlichen Geräte, Gefäße und Warenvorräte, unbeschadet der Zulässigkeit der Zwangsverwaltung dieses Betriebs;
@@ -2805,7 +2805,7 @@ Sonderzahlungen
 (3) Nachzahlungen sind für den Zeitraum zu berücksichtigen, auf den sie sich beziehen.
 
 ## § 291
-<!-- {"label":"§ 291","id":"NOR12021220","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 291","id":"NOR40021413","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Ermittlung der Berechnungsgrundlage
 § 291. (1) Bei der Ermittlung der Berechnungsgrundlage für den unpfändbaren Freibetrag (§ 291a) sind vom Gesamtbezug abzuziehen:
@@ -2813,46 +2813,26 @@ Ermittlung der Berechnungsgrundlage
 - 2. die der Pfändung entzogenen Forderungen und Forderungsteile;
 - 3. Beiträge, die der Verpflichtete an seine betrieblichen und überbetrieblichen Interessenvertretungen zu entrichten hat und auch entrichtet;
 - 4. Beiträge, die der Verpflichtete zu einer Versicherung, deren Leistungen nach Art und Umfang jenen der gesetzlichen Sozialversicherung entsprechen, für sich oder seine unterhaltsberechtigten Angehörigen leistet, sofern kein Schutz aus der gesetzlichen Pflichtversicherung besteht.
-(2) Der sich nach Abs. 1 ergebende Betrag ist abzurunden, und zwar bei Auszahlung für Monate auf einen durch 200, bei Auszahlung für Wochen auf einen durch 50 und bei Auszahlung für Tage auf einen durch 10 teilbaren Betrag.
+(2) Der sich nach Abs. 1 ergebende Betrag ist abzurunden, und zwar bei Auszahlung für Monate auf einen durch 20, bei Auszahlung für Wochen auf einen durch fünf teilbaren Betrag und bei Auszahlung für Tage auf einen ganzen Betrag.
 
 ## § 291a
-<!-- {"label":"§ 291a","id":"NOR12021221","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 291a","id":"NOR40021414","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Unpfändbarer Freibetrag
-(„Existenzminimum'')
-§ 291a. (1) Von dem sich nach § 291 ergebenden Betrag (Berechnungsgrundlage) hat dem Verpflichteten je nach dem Zeitraum, für den die Leistungen gezahlt werden,
-- 1. 6 500 S monatlich,
-- 2. 1 500 S wöchentlich,
-- 3. 220 S täglich
-zu verbleiben (allgemeiner Grundbetrag).
-(2) Der allgemeine Grundbetrag erhöht sich auf
-- 1. 7 000 S monatlich,
-- 2. 1 620 S wöchentlich,
-- 3. 230 S täglich,
-wenn der Verpflichtete im Rahmen des der gepfändeten Forderung zugrunde liegenden Rechtsverhältnisses Leistungen nach § 290b erhält, die jedoch nicht die Höhe der monatlichen Leistung übersteigen (erhöhter allgemeiner Grundbetrag).
-(3) Der allgemeine Grundbetrag erhöht sich auf
-- 1. 7 500 S monatlich,
-- 2. 1 740 S wöchentlich,
-- 3. 250 S täglich,
-wenn der Verpflichtete im Rahmen des der gepfändeten Forderung zugrunde liegenden Rechtsverhältnisses keine Leistungen nach § 290b erhält (erhöhter allgemeiner Grundbetrag).
-(4) Gewährt der Verpflichtete gesetzlichen Unterhalt, so erhöht sich der dem Verpflichteten verbleibende Betrag für jede Person, der Unterhalt gewährt wird, um
-- 1. 1 200 S monatlich,
-- 2. 275 S wöchentlich,
-- 3. 40 S täglich (Unterhaltsgrundbetrag);
-höchstens jedoch um
-- 1. 6 000 S monatlich
-- 2. 1 375 S wöchentlich,
-- 3. 200 S täglich.
-(5) Übersteigt die Berechnungsgrundlage den sich aus Abs. 1 bis 4 ergebenden Betrag, so verbleiben dem Verpflichteten überdies 30% dieses Mehrbetrags (allgemeiner Steigerungsbetrag).
-(6) Gewährt der Verpflichtete gesetzlichen Unterhalt, so kommen für jede Person 10% des Mehrbetrags, höchstens jedoch 50%, hinzu (Unterhaltssteigerungsbetrag).
-(7) Der Teil der Berechnungsgrundlage, der
-- 1. 27 000 S monatlich
-- 2. 6 250 S wöchentlich,
-- 3. 900 S täglich
-übersteigt, ist jedenfalls zur Gänze pfändbar.
+(„Existenzminimum”)
+§ 291a. (1) Beschränkt pfändbare Forderungen, bei denen der sich nach § 291 ergebende Betrag (Berechnungsgrundlage) bei monatlicher Leistung den Ausgleichszulagenrichtsatz für alleinstehende Personen (§ 293 Abs. 1 lit. a ASVG) nicht übersteigt, haben dem Verpflichteten zur Gänze zu verbleiben (allgemeiner Grundbetrag).
+(2) Der Betrag nach Abs. 1 erhöht sich
+- 1. um ein Sechstel, wenn der Verpflichtete keine Leistungen nach § 290b erhält (erhöhter allgemeiner Grundbetrag),
+- 2. um 20% für jede Person, der der Verpflichtete gesetzlichen Unterhalt gewährt (Unterhaltsgrundbetrag); höchstens jedoch auf das Doppelte.
+(3) Übersteigt die Berechnungsgrundlage den sich aus Abs. 1 und 2 ergebenden Betrag, so verbleiben dem Verpflichteten neben diesem Betrag
+- 1. 30% des Mehrbetrags (allgemeiner Steigerungsbetrag) und
+- 2. 10% des Mehrbetrags für jede Person, der der Verpflichtete gesetzlichen Unterhalt gewährt; höchstens jedoch 50% (Unterhaltssteigerungsbetrag).
+Der Teil der Berechnungsgrundlage, der das Vierfache des Ausgleichszulagenrichtsatzes übersteigt, ist jedenfalls zur Gänze pfändbar.
+(4) Bei täglicher Leistung ist für die Ermittlung des unpfändbaren Freibetrags nach den vorhergehenden Absätzen der 30. Teil des Ausgleichszulagenrichtsatzes, bei wöchentlicher Leistung das Siebenfache des täglichen Betrags heranzuziehen.
+(5) Die Grundbeträge sind auf volle Euro abzurunden; der Betrag nach Abs. 3 letzter Satz ist nach § 291 Abs. 2 zu runden.
 
 ## § 291b
-<!-- {"label":"§ 291b","id":"NOR12021222","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 291b","id":"NOR40021415","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Besonderheiten bei Exekutionen wegen
 Unterhaltsansprüchen
@@ -2863,8 +2843,7 @@ auf Dritte übergegangen ist,
 - 3. eines Anspruchs auf Ersatz von Aufwendungen, die der Verpflichtete auf Grund einer gesetzlichen Unterhaltspflicht selbst hätte machen müssen (§ 1042 ABGB), sowie wegen
 - 4. der Prozeß- und Exekutionskosten samt allen Zinsen, die durch die Durchsetzung eines Anspruchs nach Z 1 bis 3 entstanden sind,
 gilt Abs. 2.
-(2) Dem Verpflichteten hat 75% des unpfändbaren Freibetrags nach § 291a zu verbleiben, wobei dem Verpflichteten für jene Personen, die Exekution wegen einer Forderung nach Abs. 1 führen, ein Unterhaltsgrund- und ein Unterhaltssteigerungsbetrag nicht gebührt.
-§ 291a Abs. 7 ist anzuwenden.
+(2) Dem Verpflichteten haben 75% der unpfändbaren Beträge nach § 291a Abs. 1 bis 4 zu verbleiben, wobei dem Verpflichteten für jene Personen, die Exekution wegen einer Forderung nach Abs. 1 führen, ein Unterhaltsgrund- und ein Unterhaltssteigerungsbetrag nicht gebührt. § 291a Abs. 5 ist anzuwenden.
 (3) Aus dem Betrag, der sich aus dem Unterschied zwischen den unpfändbaren Freibeträgen bei einer Exekution wegen einer Forderung nach Abs. 1 einerseits und wegen einer sonstigen Forderung andererseits ergibt, sind vorweg die laufenden gesetzlichen Unterhaltsansprüche unabhängig von dem für sie begründeten Pfandrang verhältnismäßig nach der Höhe der laufenden monatlichen Unterhaltsleistung zu befriedigen. Aus dem Rest des Unterschiedsbetrags sind die übrigen in Abs. 1 genannten Forderungen zu befriedigen.
 (4) Gläubigern, die Exekution wegen einer Forderung nach Abs. 1 führen, stehen Zahlungen aus dem nach § 291a pfändbaren Betrag, aus dem Forderungen nach Abs. 1 und sonstige Forderungen rangmäßig zu befriedigen sind, nur zu, soweit ihre Forderungen aus dem in Abs. 3 genannten Unterschiedsbetrag nicht gedeckt werden.
 
@@ -2884,10 +2863,10 @@ zulässig, wenn überdies die Exekution zugleich für bereits fällige Ansprüch
 (3) Auf Antrag des betreibenden Gläubigers hat das Gericht bei einer neuerlichen Bewilligung der Exekution auszusprechen, daß das Pfandrecht den ursprünglich begründeten Pfandrang, dessen Datum das Gericht anzugeben hat, erhält.
 
 ## § 291d
-<!-- {"label":"§ 291d","id":"NOR12037079","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 291d","id":"NOR40021416","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Beschränkt pfändbare einmalige Leistungen
-§ 291d. (1) Von einmaligen Leistungen, die dem Verpflichteten bei Beendigung seines Arbeitsverhältnisses gebühren, insbesondere von einer Abfertigung, hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate, Wochen oder Tage entspricht, für die diese einmalige Leistung nach dem Gesetz zusteht. Wird die einmalige Leistung in Teilzahlungen geleistet, so ist der unpfändbare Freibetrag auf die Teilzahlungen entsprechend deren Höhe aufzuteilen.
+§ 291d. (1) Von allen einmaligen Leistungen zusammen, die dem Verpflichteten bei Beendigung seines Arbeitsverhältnisses gebühren, insbesondere von der Abfertigung, hat dem Verpflichteten der unpfändbare Freibetrag nach § 291a Abs. 2 Z 1 für einen Monat zu verbleiben, wobei die Begrenzung mit dem vierfachen Ausgleichszulagenrichtsatz nur dann anzuwenden ist, wenn die Leistungen auch bei Aufteilung auf die Anzahl der Monate, für die sie zustehen, überschritten wären. Auf Antrag des Verpflichteten hat ihm jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate entspricht, für die diese Leistungen nach dem Gesetz zustehen, wenn die Voraussetzungen für eine Zusammenrechnung nicht vorliegen. Der pfändbare Betrag ist dem betreibenden Gläubiger erst nach vier Wochen auszuzahlen.
 (2) Von einmaligen Leistungen, die gewährt werden, wenn kein Anspruch auf eine wiederkehrende Leistung besteht, oder die kraft Gesetzes an die Stelle von wiederkehrenden Leistungen treten, wie insbesondere von
 - 1. der Abfindung für eine Hinterbliebenenpension,
 - 2. der Abfertigung für eine Witwer- oder Witwenpension,
@@ -2907,18 +2886,13 @@ hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleib
 (2) Abs. 1 gilt entsprechend für gepfändete Vergütungen, die dem Verpflichteten für die Gewährung einer Wohngelegenheit oder für die sonstige Benützung einer Sache geschuldet werden, aber zu einem nicht unwesentlichen Teil auch als Entgelt für Arbeitsleistungen, die vom Verpflichteten erbracht wurden, anzusehen sind.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR12021226","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 292","id":"NOR40021417","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Zusammenrechnung - Sachleistungen
 § 292. (1) Hat der Verpflichtete gegen einen Drittschuldner mehrere beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat sie der Drittschuldner zusammenzurechnen.
 (2) Hat der Verpflichtete gegen verschiedene Drittschuldner beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat das Gericht auf Antrag die Zusammenrechnung anzuordnen.
 (3) Bei der Zusammenrechnung mehrerer beschränkt pfändbarer Geldforderungen gegen verschiedene Drittschuldner sind die unpfändbaren Grundbeträge in erster Linie für die Forderung zu gewähren, die die wesentliche Grundlage der Lebenshaltung des Verpflichteten bildet. Das Gericht hat den Drittschuldner zu bezeichnen, der die unpfändbaren Grundbeträge zu gewähren hat.
-(4) Bei der Zusammenrechnung von beschränkt pfändbaren Geldforderungen mit Ansprüchen auf Sachleistungen vermindert sich der unpfändbare Freibetrag der Gesamtforderung um den Wert der dem Verpflichteten verbleibenden Sachleistungen. Dem Verpflichteten haben jedoch von den Geldforderungen mindestens
-- 1. 3 250 S monatlich,
-- 2. 750 S wöchentlich,
-- 3. 110 S täglich oder
-- 4. bei einer Exekution wegen der in § 291b Abs. 1 genannten Forderungen 75% davon
-zu verbleiben.
+(4) Bei der Zusammenrechnung von beschränkt pfändbaren Geldforderungen mit Ansprüchen auf Sachleistungen vermindert sich der unpfändbare Freibetrag der Gesamtforderung um den Wert der dem Verpflichteten verbleibenden Sachleistungen. Dem Verpflichteten hat jedoch von den Geldforderungen mindestens der halbe Grundbetrag nach § 291a oder § 291b Abs. 2 zu verbleiben.
 (5) Das Exekutionsgericht hat den Wert der Sachleistungen bei einer Zusammenrechnung
 - 1. nach Abs. 1 auf Antrag,
 - 2. nach Abs. 2 von Amts wegen zugleich mit der Anordnung der Zusammenrechnung
@@ -2981,18 +2955,18 @@ Tabelle der unpfändbaren Freibeträge
 § 292f. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Tabellen für die Berechnung der unpfändbaren Freibeträge (§§ 291a, 291b Abs. 2) kundzumachen. Im Exekutionsbewilligungsbeschluß genügt die Bezugnahme auf die Tabelle.
 
 ## § 292g
-<!-- {"label":"§ 292g","id":"NOR12021233","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 292g","id":"NOR40021418","since":"2002-01-01"} -->
 
 Festsetzung von Zuschlägen
 § 292g. Der Bundesminister für Justiz hat durch Verordnung die in §§ 291a und 292 Abs. 4 angeführten Beträge mit Wirksamkeit für das Kalenderjahr im voraus unter Bedachtnahme auf die Entwicklung der Richtsätze für die Ausgleichszulage nach dem ASVG neu festzusetzen.
 
 ## § 292h
-<!-- {"label":"§ 292h","id":"NOR12021234","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 292h","id":"NOR40021419","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Kosten des Drittschuldners für die Berechnung
+**Kosten des Drittschuldners für die Berechnung**
 § 292h. (1) Dem Drittschuldner steht für die Berechnung des unpfändbaren Teils einer beschränkt pfändbaren Geldforderung
-- 1. bei der ersten Zahlung an den betreibenden Gläubiger 2% von dem dem betreibenden Gläubiger zu zahlenden Betrag, höchstens jedoch 100 S,
-- 2. bei den weiteren Zahlungen 1%, höchstens jedoch 50 S,
+- 1. bei der ersten Zahlung an den betreibenden Gläubiger 2% von dem dem betreibenden Gläubiger zu zahlenden Betrag, höchstens jedoch 8 Euro,
+- 2. bei den weiteren Zahlungen 1%, höchstens jedoch 4 Euro,
 zu. Dieser Betrag ist von dem dem Verpflichteten zustehenden Betrag einzubehalten, sofern dadurch der unpfändbare Betrag nicht geschmälert wird; sonst von dem dem betreibenden Gläubiger zustehenden Betrag.
 (2) Ist die Berechnung des dem Drittschuldner nach Abs. 1 zustehenden Betrags strittig, so hat hierüber das Exekutionsgericht auf Antrag eines Beteiligten zu entscheiden.
 (3) In den Fällen des § 75 hat der betreibende Gläubiger dem Verpflichteten auf dessen Verlangen die Beträge zu ersetzen, die dem Drittschuldner nach Abs. 1 zugekommen sind.
@@ -3006,21 +2980,24 @@ zu. Dieser Betrag ist von dem dem Verpflichteten zustehenden Betrag einzubehalte
 (3) Das Exekutionsgericht hat die Pfändung des Guthabens für den Teil vorweg aufzuheben, dessen der Verpflichtete bis zum nächsten Zahlungstermin dringend bedarf, um seinen notwendigen Unterhalt zu bestreiten und seine laufenden gesetzlichen Unterhaltspflichten zu erfüllen. Der vorweg freigegebene Teil des Guthabens darf den Betrag nicht übersteigen, der dem Verpflichteten voraussichtlich nach Abs. 1 zu belassen ist. Der Verpflichtete hat glaubhaft zu machen, daß beschränkt pfändbare Geldforderungen auf das Konto überwiesen worden sind und daß die Voraussetzungen des Satzes 1 vorliegen. Der betreibende Gläubiger ist nicht einzuvernehmen, wenn der damit verbundene Aufschub dem Verpflichteten nicht zuzumuten ist.
 
 ## § 292j
-<!-- {"label":"§ 292j","id":"NOR12021236","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 292j","id":"NOR40021420","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Bestimmungen für die Berechnung durch den
-Drittschuldner
+**Bestimmungen für die Berechnung durch den Drittschuldner**
 § 292j. (1) Die Zahlung des Drittschuldners wirkt schuldbefreiend, wenn ihn weder Vorsatz noch grobe Fahrlässigkeit trifft. Dies ist jedenfalls gegeben, wenn der Drittschuldner nach dem Inhalt des Beschlusses, der den unpfändbaren Freibetrag festlegt, leistet.
+(1a) Zahlt der Drittschuldner
+- 1. in den ersten beiden Monaten des Kalenderjahres entsprechend den im Vorjahr gültigen Beträgen oder
+- 2. während des ganzen Jahres entsprechend den im Jänner geltenden Beträgen,
+so wirkt dies schuldbefreiend.
 (2) Der Drittschuldner hat bei der Berücksichtigung der Unterhaltspflichten von den Angaben des Verpflichteten auszugehen, solange ihm deren Unrichtigkeit nicht bekannt ist.
 (3) Der Drittschuldner darf Entschädigungen nach § 290 Abs. 1 Z 1 höchstens mit einem der Werte berücksichtigen, die
 - 1. im Steuer- oder
 - 2. im Sozialversicherungsrecht oder
 - 3. in Rechtsvorschriften und Kollektivverträgen, die für einen Personenkreis gelten, dem der Verpflichtete angehört, vorgesehen sind.
 (4) Der Drittschuldner hat bei der Berücksichtigung von Sachleistungen einen der in Abs. 3 genannten Werte zugrunde zu legen.
-(5) Der Drittschuldner hat den Gesamtbetrag einer Forderung als pfändungsfrei zu behandeln, wenn die nicht gerundete Berechnungsgrundlage den unpfändbaren Betrag um nicht mehr als
-- 1. 100 S monatlich,
-- 2. 25 S wöchentlich,
-- 3. 5 S täglich
+(5) Der Drittschuldner kann den Gesamtbetrag einer Forderung als pfändungsfrei behandeln, wenn die nicht gerundete Berechnungsgrundlage den unpfändbaren Betrag um nicht mehr als
+- 1. 10 Euro monatlich,
+- 2. 2,5 Euro wöchentlich,
+- 3. 0,5 Euro täglich
 übersteigt.
 
 ## § 292k
@@ -3634,7 +3611,7 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 (4) Einer Schätzung bedarf es nicht, wenn sich die Miteigentümer vor dem Schätzungstermin auf einen Ausrufpreis einigen. Im Versteigerungsedikt ist darauf hinzuweisen, dass keine Schätzung erfolgt ist. Im Übrigen tritt der Ausrufpreis, soweit in gesetzlichen Bestimmungen auf den Schätzwert abgestellt wird, an dessen Stelle.
 
 ## § 352b
-<!-- {"label":"§ 352b","id":"NOR40010351","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 352b","id":"NOR40009621","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Versteigerung
 § 352b. Bei der Versteigerung gilt Folgendes:
@@ -4275,3 +4252,21 @@ Schluß- und Übergangsbestimmungen
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
 (16) § 290 Abs. 1 Z 16 EO in der Fassung des Art. I Z 12 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021421","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: Zu den §§ 54b, 54g, 66, 71, 74, 250, 272, 291, 291a, 291b, 291d, 292, 292h und 292j, RGBl. Nr. 79/1896)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 4 betrifft andere Rechtsvorschriften)
+- 5. Die Art. 37 Z 1 und 2 (§§ 42 Abs. 1 Z 1, 44 Abs. 2 ASGG), 49 Z 3 (§ 66 Abs. 2 EO), 63 Z 6 (§ 138 Abs. 4 KO) sowie Art. 94 Z 7, 8, 13, 17 und 18 (§§ 332 Abs. 1 und Abs. 2, 440 Abs. 6, 501 Abs. 1, 517 Abs. 1, 518 Abs. 3 ZPO) sind anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 2001 liegt.
+(Anm.: Z 6 bis 12 betrifft andere Rechtsvorschriften)
+- 13. Die Art. 49 Z 1 und 2 (§§ 54b Abs. 1 Z 2, 54g EO), 59 (Jurisdiktionsnorm), 77 Z 2, 3 und 5 (§§ 17a Abs. 2 Z 1, 18 Abs. 2 Z 1 lit. a, 22 Abs. 2 Z 1 lit. b und Z 2 lit. a RPflG) sowie 94 Z 1, 2, 9 und 11 (§§ 27 Abs. 1 und Abs. 3, 29 Abs. 1, 448 Abs. 1, 451 Abs. 1 ZPO) sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag bei Gericht nach dem 31. Dezember 2001 angebracht wird.
+- 14. Der Art. 49 Z 4 (§ 74 Abs. 1 EO) ist anzuwenden, wenn die Beteiligung nach dem 31. Dezember 2001 erfolgt.
+- 15. Der Art. 49 Z 6 (§ 250 Abs. 1 Z 2 und Z 4 EO) ist anzuwenden, wenn der Vollzug nach dem 31. Dezember 2001 stattfindet.
+- 16. Der Art. 49 Z 7 bis 11 und 14 (§§ 291 Abs. 2, 291a, 291b Abs. 2, 291d Abs. 1, 292 Abs. 4, 292j Abs. 1a und Abs. 5 EO) ist auf Leistungen, die nach dem 31. Dezember 2001 fällig werden, anzuwenden.
+- 17. Der Art. 49 Z 13 (§ 292h Abs. 1 EO) ist auf Zahlungen überwiesener Forderungen anzuwenden, die nach dem 31. Dezember 2001 fällig werden.
+- 18. § 71 EO, soweit er nicht die Zwangsversteigerung einer Liegenschaft betrifft, sowie § 272 Abs. 5 EO in der Fassung der EO-Novelle 2000, BGBl. I Nr. 59/2000, treten erst mit 1. Jänner 2003 in Kraft. Dies gilt generell auch für die Bekanntmachung der Bestellung von Kuratoren.
+(Anm.: Z 19 bis 30 betrifft andere Rechtsvorschriften)

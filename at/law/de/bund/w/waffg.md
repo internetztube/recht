@@ -530,10 +530,10 @@ ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu
 (4) Gemäß Abs. 3 abgelieferte Waffen oder Gegenstände gelten als verfallen. Sie sind dem Betroffenen jedoch wieder auszufolgen, sofern dieser innerhalb von sechs Monaten die Erlangung der für den Besitz dieser Waffen oder Gegenstände erforderlichen behördlichen Bewilligung nachweist. § 43 Abs. 3 gilt mit der Maßgabe, daß keine Entschädigung gebührt, wenn sie dem zustehen würde, der das tatbestandmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12066088","since":"1997-07-01"} -->
+<!-- {"label":"§ 51","id":"NOR40021213","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Verwaltungsübertretungen**
-§ 51. (1) Sofern das Verhalten nicht nach § 50 Abs. 1 zu bestrafen ist, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 S oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
+§ 51. (1) Sofern das Verhalten nicht nach § 50 Abs. 1 zu bestrafen ist, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
 - 1. Schußwaffen führt;
 - 2. verbotene Waffen (§ 17), die er besitzen darf, führt;
 - 3. Waffen oder Munition besitzt, obwohl ihm dies gemäß § 13 Abs. 4 verboten ist;
@@ -543,7 +543,7 @@ ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu
 - 7. eine gemäß § 30 erforderliche Meldung unterläßt;
 - 8. eine gemäß § 41 Abs. 1 erforderliche Meldung unterläßt oder einem mit Bescheid erlassenen Verwahrungsverbot (§ 41 Abs. 3) zuwiderhandelt.
 Der Versuch ist strafbar.
-(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 5 000 S zu bestrafen, wer gegen dieses Bundesgesetz verstößt, sofern das Verhalten nicht nach den §§ 50 oder 51 Abs. 1 zu ahnden oder § 31 Abs. 4 anzuwenden ist.
+(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 360 Euro zu bestrafen, wer gegen dieses Bundesgesetz verstößt, sofern das Verhalten nicht nach den §§ 50 oder 51 Abs. 1 zu ahnden oder § 31 Abs. 4 anzuwenden ist.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12066089","since":"1997-07-01"} -->
