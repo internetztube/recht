@@ -814,7 +814,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40026154","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 4","id":"NOR40030017","since":"2002-04-27","amended_by":"BGBl. I Nr. 71/2002"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -836,9 +836,11 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 (1e) § 30 samt Überschrift tritt mit Ablauf des 31. Mai 2000 außer Kraft. Diese Bestimmung ist noch auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr vor dem 1. Juni 2000 begründet wird.
 (1f) § 7 Abs. 3 Z 6a, § 7 Abs. 4b, § 9b, § 20 Abs. 1 Z 3, § 39 Abs. 6a bis 6d und § 39 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (1g) § 39 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2001 tritt mit 1. Jänner 2001 in Kraft.
-(1g) § 6 Abs. 1 und 2, § 14d Abs. 2 Z 1 und § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
-(1h) § 7 Abs. 3 Z 6a, § 7 Abs. 3 Z 12, § 7 Abs. 4b, § 7 Abs. 6 und 6a, § 13 Abs. 1, § 15 Abs. 1, § 15a, § 15b, § 15c lit. b, §§ 15d bis f, § 17a, § 17b, § 18 Abs. 3 und Abs. 3a, § 23 Abs. 4b und Abs. 4c, § 39 Abs. 6e, 6f, 21 bis 21c in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 treten mit 1. Jänner 2002 in Kraft.
-(1i) § 15c lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 tritt mit 1. Juli 2000 in Kraft.
+(1h) § 6 Abs. 1 und 2, § 14d Abs. 2 Z 1 und § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
+(1i) § 7 Abs. 3 Z 6a, § 7 Abs. 3 Z 12, § 7 Abs. 4b, § 7 Abs. 6 und 6a, § 13 Abs. 1, § 15 Abs. 1, § 15a, § 15b, § 15c lit. b, §§ 15d bis f, § 17a, § 17b, § 18 Abs. 3 und Abs. 3a, § 23 Abs. 4b und Abs. 4c, § 39 Abs. 6e, 6f, 21 bis 21c in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 treten mit 1. Jänner 2002 in Kraft.
+(1j) § 15c lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 tritt mit 1. Juli 2000 in Kraft.
+(1k) § 14d Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2002 tritt mit 1. Jänner 2002 in Kraft.
+(1l) § 15e Abs. 3 und 4, § 16 Abs. 2 bis 4 und 5a, § 21 Abs. 3, § 22 Abs. 3 und § 23 Abs. 4c in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2002 treten mit 1. Juli 2002 in Kraft.
 (2) Mit der Vollziehung sind betraut:
 - 1. der Bundesminister für Justiz hinsichtlich des § 9a Abs. 1, des § 10a, soweit er die Rechtsunwirksamkeit von Vereinbarungen betrifft, des § 13 Abs. 4, 5 und 6, des § 14 Abs. 1 bis 6, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 15a und 15b, des § 15c Abs. 2 und 3, der §§ 16 bis 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 13, 16, 18 Z 1 bis 4 und 10 sowie Abs. 19;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 36a;
