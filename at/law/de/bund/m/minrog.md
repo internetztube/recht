@@ -1478,6 +1478,13 @@ betreffen.
 (2) Dem Bergbauberechtigten, dem Fremdunternehmer, dem Bergbaubevollmächtigten, allfälligen sonstigen Bevollmächtigten, Verantwortlichen nach § 17 Abs. 1 Z 4, § 71 Abs. 1 und § 87 Abs. 1, bei Tätigkeiten von Fremdunternehmern den für die Leitung verantwortlichen Personen, dem Betriebsleiter oder dem verantwortlichen Markscheider und deren Vertretern (§ 125 Abs. 3 und § 135 Abs. 3) steht es frei, die im Abs. 1 bezeichneten Organe und Sachverständigen zu begleiten; auf deren Verlangen sind sie hiezu verpflichtet.
 (3) Soweit es sich nicht um die obertägige Gewinnung und Aufbereitung grundeigener mineralischer Rohstoffe handelt, sind die Abs. 1 und 2 von den mit Bergbauangelegenheiten befaßten Organe des Bundesministeriums für wirtschaftliche Angelegenheiten anzuwenden.
 
+## § 177a
+<!-- {"label":"§ 177a","id":"NOR12092181","since":"1999-08-20","amended_by":"BGBl. I Nr. 184/1999"} -->
+
+**Bergung von Personen (Tote, Vermißte)**
+§ 177a. (1) Nach im § 97 angeführten Unfällen kann auch die Bergung von Personen (Tote, Vermißte) angeordnet werden, soweit dadurch keine Gefährdung des Lebens oder der Gesundheit anderer Personen droht oder drohen kann und die Bergung wirtschaftlich zumutbar ist. § 149 gilt sinngemäß.
+(2) Der Bundesminister für wirtschaftliche Angelegenheiten kann unter Beachtung anerkannter betriebswirtschaftlicher Grundsätze nähere Bestimmungen über die wirtschaftliche Zumutbarkeit, über die Voraussetzungen für einen allfälligen Ersatz der erwachsenen Bergungskosten und über die Beiziehung von Sachverständigen durch Verordnung erlassen.
+
 ## § 178
 <!-- {"label":"§ 178","id":"NOR12091492","since":"1999-01-01"} -->
 
@@ -1930,3 +1937,10 @@ zu enthalten.
 (7) Mit der Vollziehung des § 216 ist hinsichtlich der Bundesverwaltungsabgaben die Bundesregierung, hinsichtlich der Stempelgebühren der Bundesminister für Finanzen und hinsichtlich der Gerichtsgebühren der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (8) Mit der Wahrnehmung der dem Bund als Träger von Privatrechten nach den §§ 69 und 70 Abs. 1 zustehenden Rechte ist der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (9) Mit der Vollziehung der Belange des Arbeitnehmerschutzes ist der Bundesminister für Arbeit, Gesundheit und Soziales betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161946","since":"1999-08-20"} -->
+
+**Artikel II**
+**(Anm.:aus BGBl. I Nr. 184/1999, zu § 177a, BGBl. I Nr. 38/1999)**
+(Verfassungsbestimmung) § 177a ist auch auf Ereignisse und Gegebenheiten, die vor Inkrafttreten dieses Bundesgesetzes aufgetreten sind, anzuwenden.
