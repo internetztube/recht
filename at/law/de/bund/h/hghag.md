@@ -53,10 +53,29 @@ language_status: "official"
 (3) Dienstnehmer, deren Entgelt auch aus Verpflegung besteht, müssen eine gesunde und hinreichende Kost erhalten, die in der Regel der der erwachsenen gesunden Familienmitglieder entspricht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40260918","since":"1962-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR12094858","since":"1970-01-05","amended_by":"BGBl. Nr. 462/1969"} -->
 
 **Arbeitszeit und Entlohnung von Mehrarbeit.**
-§ 5. (1) Die Arbeitszeit einschließlich der Zeit, während der sich der Dienstnehmer zur Erbringung seiner Dienstleistung bereithalten muß, darf für die in die Hausgemeinschaft aufgenommenen Dienstnehmer, die das 18. Lebensjahr vollendet haben, 120 Stunden, und die das 18. Lebensjahr noch nicht vollendet haben (Jugendliche), 110 Stunden in 2 Kalenderwochen nicht überschreiten. Die Arbeitszeit einschließlich der Zeit, während der sich der Dienstnehmer zur Erbringung seiner Dienstleistung bereithalten muß, darf für die nicht in die Hausgemeinschaft aufgenommenen Dienstnehmer, die das 18. Lebensjahr vollendet haben, 96 Stunden, und die das 18. Lebensjahr noch nicht vollendet haben, 88 Stunden in 2 Kalenderwochen nicht überschreiten.
+§ 5. (1) Die Arbeitszeit einschließlich der Zeit, während der sich der Dienstnehmer zur Erbringung seiner Dienstleistung bereithalten muß, darf in zwei Kalenderwochen folgendes Ausmaß nicht überschreiten:
+- 1. Für die in die Hausgemeinschaft des Dienstgebers aufgenommenen Dienstnehmer
+  - a) die das 18. Lebensjahr noch nicht vollendet haben
+    - ab 5.1.1970 106 Stunden,
+    - ab 3.1.1972 104 Stunden,
+    - ab 6.1.1975 100 Stunden;
+  - b) die das 18. Lebensjahr vollendet haben
+    - ab 5.1.1970 116 Stunden,
+    - ab 3.1.1972 114 Stunden,
+    - ab 6.1.1975 110 Stunden.
+- 2. Für die nicht in die Hausgemeinschaft des Dienstgebers aufgenommenen Dienstnehmer
+  - a) die das 18. Lebensjahr noch nicht vollendet haben
+    - ab 5.1.1970 84 Stunden,
+    - ab 3.1.1972 82 Stunden,
+    - ab 6.1.1975 80 Stunden;
+  - b) die das 18. Lebensjahr vollendet haben
+    - ab 5.1.1970 92 Stunden,
+    - ab 3.1.1972 90 Stunden,
+    - ab 6.1.1975 86 Stunden.
+Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 oder 2 eintretenden Arbeitszeitverkürzung nicht verkürzt werden (Lohnausgleich).
 (2) Die tägliche Arbeitszeit ist einvernehmlich zwischen dem Dienstgeber und dem Dienstnehmer unter Berücksichtigung der im § 6 getroffenen Regelungen so einzuteilen, daß dem Dienstnehmer die in den Abs. 3 und 4 vorgesehenen Ruhezeiten und Ruhepausen gewährleistet sind.
 (3) Dienstnehmern, die in die Hausgemeinschaft des Dienstgebers aufgenommen sind und das 18. Lebensjahr vollendet haben, ist eine Ruhezeit von mindestens 10 Stunden, die die Zeit von 21 Uhr bis 6 Uhr einschließt, und denjenigen, die das 18. Lebensjahr noch nicht vollendet haben, eine Ruhezeit von mindestens 12 Stunden, die die Zeit von 20 Uhr bis 7 Uhr einschließt, zu gewähren. Die tägliche Arbeitszeit ist außerdem durch Ruhepausen von insgesamt mindestens 3 Stunden zu unterbrechen, wovon jedoch mindestens zweimal 30 Minuten ohne Unterbrechung zur Einnahme der Hauptmahlzeiten zu gewähren sind.
 (4) Dienstnehmern, die in die Hausgemeinschaft des Dienstgebers nicht aufgenommen sind und das 18. Lebensjahr vollendet haben, ist eine Ruhezeit von mindestens 13 Stunden, die die Zeit von 21 Uhr bis 6 Uhr einschließt, und denjenigen, die das 18. Lebensjahr noch nicht vollendet haben, eine Ruhezeit von mindestens 15 Stunden, die die Zeit von 20 Uhr bis 7 Uhr einschließt, zu gewähren. Die tägliche Arbeitszeit ist außerdem, insofern sie mehr als 4 1/2 Stunden beträgt, durch eine oder mehrere im voraus festgelegte Ruhepausen im nachstehend angeführten Mindestausmaß zu unterbrechen. Diese Ruhepausen müssen mindestens betragen
