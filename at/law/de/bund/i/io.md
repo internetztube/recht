@@ -195,12 +195,18 @@ Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbeweglich
 (2) Die Aufrechnung wird dadurch nicht ausgeschlossen, daß die Forderung des Gläubigers oder des Gemeinschuldners zur Zeit der Konkurseröffnung noch bedingt oder betagt, oder daß die Forderung des Gläubigers nicht auf eine Geldleistung gerichtet war. Die Forderung des Gläubigers ist zum Zwecke der Aufrechnung nach §§14 und 15 zu berechnen. Ist die Forderung des Gläubigers bedingt, so kann das Gericht die Zulässigkeit der Aufrechnung von einer Sicherheitsleistung abhängig machen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12023261","since":"1915-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12038956","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 §20.
 (1) Die Aufrechnung ist unzulässig, wenn ein Konkursgläubiger erst nach der Konkurseröffnung Schuldner der Konkursmasse geworden oder wenn die Forderung gegen den Gemeinschuldner erst nach der Konkurseröffnung erworben worden ist. Das Gleiche gilt, wenn der Schuldner die Gegenforderung zwar vor der Konkurseröffnung erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Gemeinschuldners Kenntnis hatte oder Kenntnis haben mußte.
 (2) Die Aufrechnung ist jedoch zulässig, wenn der Schuldner die Gegenforderung früher als sechs Monate vor der Konkurseröffnung erworben hat oder wenn er zur Forderungsübernahme verpflichtet war und bei Eingehung dieser Verpflichtung von der Zahlungsunfähigkeit des Gemeinschuldners weder Kenntnis hatte noch Kenntnis haben mußte.
 (3) Ferner können auch die Ansprüche aufgerechnet werden, die nach der Konkurseröffnung auf Grund der §§21 bis 25 entstehen oder nach §41, Absatz 2, wieder aufleben.
+(4) Aufrechenbar sind auch Forderungen aus Verträgen, die auf Grund der Eröffnung des Konkurses aufgelöst worden sind, über
+- 1. in der Anlage 2 zu §22 BWG genannte besondere außerbilanzmäßige Finanzgeschäfte,
+- 2. verkaufte Zinssatz-, Währungs-, Edelmetall-, Rohstoff-, Aktien- und sonstige Wertpapieroptionen sowie Optionen auf Indices,
+- 3. Pensionsgeschäfte (§50 Abs.1 BWG) und umgekehrte Pensionsgeschäfte des Wertpapier-Handelsbuches (§2 Z46 BWG) und
+- 4. Wertpapierverleih- und Wertpapierleihgeschäfte des Wertpapier-Handelsbuches (§2 Z45 und 47 BWG),
+wenn vereinbart wurde, daß diese Verträge bei Eröffnung des Konkurses über das Vermögen eines Vertragspartners aufgelöst werden oder vom anderen Teil aufgelöst werden können und daß alle wechselseitigen Forderungen daraus aufzurechnen sind.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12023262","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
