@@ -33,11 +33,6 @@ language_status: "official"
 
 § 12a. Die Familienbeihilfe gilt nicht als eigenes Einkommen des Kindes und mindert nicht dessen Unterhaltsanspruch.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR12095379","since":"1978-01-01"} -->
-
-§ 14. Entfallen!
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12095380","since":"1978-01-01"} -->
 
