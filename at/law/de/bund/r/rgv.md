@@ -221,6 +221,7 @@ Tarif I Tarif II in Schilling
 (5) Führt eine Dienstreise innerhalb eines Zeitraumes von vierzehn Tagen seit Beendigung eines Aufenthaltes in einer Ortsgemeinde in dieselbe Ortsgemeinde, so gilt für die Feststellung, nach welchem Tarif die Tagesgebühr zu berechnen ist, der neuerliche Aufenthalt als Fortsetzung des früheren Aufenthaltes.
 (6) Bei Schiffs- und Flugreisen gebührt, wenn die Verpflegung im Fahrpreis enthalten ist, ein Drittel der Tagesgebühr.
 (7) Wenn der Beamte nachweist, daß die tatsächlichen unvermeidbaren Auslagen für die in Anspruch genommene Nachtunterkunft die ihm zustehende Nächtigungsgebühr übersteigen, kann ihm ein Zuschuß zur Nächtigungsgebühr bis zur Höhe der tatsächlich nachgewiesenen Auslagen, höchstens aber bis zu 200vH der Nächtigungsgebühr gewährt werden. Jahreszeitlich bedingte Beheizungszuschläge dürfen hiebei, soweit sie in dem Zuschuß nicht Deckung finden, gesondert in Rechnung gestellt werden.
+(8) Grundlage für die Bemessung des Zuschusses nach Abs.7 ist der im Kostennachweis genannte Rechnungsbetrag abzüglich der Frühstückskosten. Ist die Höhe der Frühstückskosten aus dem Kostennachweis nicht ersichtlich, so ist der Rechnungsbetrag um 15% der dem Beamten gebührenden Tagesgebühr zu kürzen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12093279","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
