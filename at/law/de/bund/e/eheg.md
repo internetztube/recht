@@ -269,30 +269,13 @@ Ist eine Ehe gemäß § 43 Abs. 2 aufgelöst, so regelt sich das Recht, für die
 **§ 46**
 Die Ehe wird durch gerichtliche Entscheidung geschieden. Sie ist mit der Rechtskraft der Entscheidung aufgelöst. Die Voraussetzungen, unter denen die Scheidung begehrt werden kann, ergeben sich aus den nachstehenden Vorschriften.
 
-## § 47
-<!-- {"label":"§ 47","id":"NOR12024786","since":"1938-08-01"} -->
-
-B. Ehescheidungsgründe
-I. Scheidung wegen Verschuldens (Eheverfehlungen)
-§ 47
-Ehebruch
-(1) Ein Ehegatte kann Scheidung begehren, wenn der andere die Ehe gebrochen hat.
-(2) Er hat kein Recht auf Scheidung, wenn er dem Ehebruch zugestimmt oder ihn durch sein Verhalten absichtlich ermöglicht oder erleichtert hat.
-
-## § 48
-<!-- {"label":"§ 48","id":"NOR12035890","since":"1992-07-01"} -->
-
-§ 48
-Verweigerung der Fortpflanzung
-(1) Ein Ehegatte kann Scheidung begehren, wenn der andere sich ohne triftigen Grund beharrlich weigert, Nachkommenschaft zu erzeugen oder zu empfangen, oder wenn er rechtswidrig Mittel zur Verhinderung der Geburt anwendet oder anwenden läßt.
-(2) Ein Ehegatte hat kein Recht auf Scheidung, wenn der andere die Durchführung einer medizinisch unterstützten Fortpflanzung verweigert.
-
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12024788","since":"1938-08-01"} -->
+<!-- {"label":"§ 49","id":"NOR12041166","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
-§ 49
-Andere Eheverfehlungen
-Ein Ehegatte kann Scheidung begehren, wenn der andere durch eine sonstige schwere Eheverfehlung oder durch ehrloses oder unsittliches Verhalten die Ehe schuldhaft so tief zerrüttet hat, daß die Wiederherstellung einer ihrem Wesen entsprechenden Lebensgemeinschaft nicht erwartet werden kann. Wer selbst eine Verfehlung begangen hat, kann die Scheidung nicht begehren, wenn nach der Art seiner Verfehlung, insbesondere wegen des Zusammenhangs der Verfehlung des anderen Ehegatten mit seinem eigenen Verschulden sein Scheidungsbegehren bei richtiger Würdigung des Wesens der Ehe sittlich nicht gerechtfertigt ist.
+**B. Ehescheidungsgründe**
+**I. Scheidung wegen Verschuldens (Eheverfehlungen)**
+**§ 49**
+Ein Ehegatte kann Scheidung begehren, wenn der andere durch eine schwere Eheverfehlung oder durch ehrloses oder unsittliches Verhalten die Ehe schuldhaft so tief zerrüttet hat, daß die Wiederherstellung einer ihrem Wesen entsprechenden Lebensgemeinschaft nicht erwartet werden kann. Eine schwere Eheverfehlung liegt insbesondere vor, wenn ein Ehegatte die Ehe gebrochen oder dem anderen körperliche Gewalt oder schweres seelisches Leid zugefügt hat. Wer selbst eine Verfehlung begangen hat, kann die Scheidung nicht begehren, wenn nach der Art seiner Verfehlung, insbesondere wegen des Zusammenhangs der Verfehlung des anderen Ehegatten mit seinem eigenen Verschulden sein Scheidungsbegehren bei richtiger Würdigung des Wesens der Ehe sittlich nicht gerechtfertigt ist.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12024789","since":"1938-08-01"} -->
@@ -408,10 +391,18 @@ Die geschiedene Frau behält den Familiennamen des Mannes.
 (2) Ein Ehegatte ist unter den Voraussetzungen des Abs.1 von der Unterhaltspflicht ganz befreit, wenn der andere den Unterhalt aus dem Stamm seines Vermögens bestreiten kann.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12024808","since":"1938-08-01"} -->
+<!-- {"label":"§ 68","id":"NOR12041167","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
-§ 68
-Sind beide Ehegatten schuld an der Scheidung, trägt aber keiner die überwiegende Schuld, so kann dem Ehegatten, der sich nicht selbst unterhalten kann, ein Beitrag zu seinem Unterhalt zugebilligt werden, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse des anderen Ehegatten und der nach § 71 unterhaltspflichtigen Verwandten des Bedürftigen der Billigkeit entspricht. Die Beitragspflicht kann zeitlich beschränkt werden. § 67 Abs. 1 Satz 2 findet entsprechende Anwendung.
+**§ 68**
+Sind beide Ehegatten schuld an der Scheidung, trägt aber keiner die überwiegende Schuld, so kann dem Ehegatten, der sich nicht selbst unterhalten kann, ein Beitrag zu seinem Unterhalt zugebilligt werden, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse des anderen Ehegatten der Billigkeit entspricht. Die Beitragspflicht kann zeitlich beschränkt werden. § 67 Abs. 1 Satz 2 findet entsprechende Anwendung.
+
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR12041168","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+
+§ 68a. (1) Soweit und solange einem geschiedenen Ehegatten auf Grund der Pflege und Erziehung eines gemeinsamen Kindes unter Berücksichtigung dessen Wohles nicht zugemutet werden kann, sich selbst zu erhalten, hat ihm der andere unabhängig vom Verschulden an der Scheidung Unterhalt nach dessen Lebensbedarf zu gewähren. Die Unzumutbarkeit der Selbsterhaltung wird vermutet, solange das Kind das fünfte Lebensjahr noch nicht vollendet hat. Wird der Unterhaltsanspruch gerichtlich festgesetzt, so ist er jeweils entsprechend zu befristen, über das fünfte Lebensjahr des jüngsten Kindes hinaus jeweils auf längstens drei Jahre. Ist auf Grund der besonderen Umstände des Falles, insbesondere einer besonderen Betreuungsbedürftigkeit des Kindes, nicht abzusehen, wann der geschiedene Ehegatte in der Lage sein wird, sich selbst zu erhalten, so kann das Gericht von einer Befristung absehen.
+(2) Hat sich ein Ehegatte während der Ehe auf Grund der einvernehmlichen Gestaltung der ehelichen Lebensgemeinschaft der Haushaltsführung sowie gegebenenfalls der Pflege und Erziehung eines gemeinsamen Kindes oder der Betreuung eines Angehörigen eines der Ehegatten gewidmet und kann ihm auf Grund des dadurch bedingten Mangels an Erwerbsmöglichkeiten, etwa wegen mangelnder beruflicher Aus- oder Fortbildung, der Dauer der ehelichen Lebensgemeinschaft, seines Alters oder seiner Gesundheit, nicht zugemutet werden, sich ganz oder zum Teil selbst zu erhalten, so hat ihm insoweit der andere Ehegatte unabhängig vom Verschulden an der Scheidung den Unterhalt nach dessen Lebensbedarf zu gewähren. Wird der Unterhaltsanspruch gerichtlich festgesetzt, so hat ihn das Gericht jeweils auf längstens drei Jahre zu befristen, wenn erwartet werden kann, daß der geschiedene Ehegatte danach in der Lage sein wird, seinen Unterhalt, insbesondere durch eine zumutbare Erwerbstätigkeit, zu sichern.
+(3) Der Unterhaltsanspruch nach Abs. 1 oder 2 vermindert sich oder besteht nicht, soweit die Gewährung des Unterhalts unbillig wäre, weil der Bedürftige einseitig besonders schwerwiegende Eheverfehlungen begangen oder seine Bedürftigkeit grob schuldhaft herbeigeführt hat oder ein gleich schwerwiegender Grund vorliegt, im Fall des Abs. 2 auch, weil die Ehe nur kurz gedauert hat. Je gewichtiger diese Gründe sind, desto eher ist vom Bedürftigen zu verlangen, seinen Unterhalt durch die Erträgnisse einer anderen als einer zumutbaren Erwerbstätigkeit oder aus dem Stamm seines Vermögens zu decken.
+(4) § 67 Abs. 1 findet entsprechende Anwendung.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12024809","since":"1978-01-01","amended_by":"BGBl. Nr. 280/1978"} -->
@@ -423,9 +414,15 @@ b) Unterhaltspflicht bei Scheidung aus anderen Gründen
 (3) Enthält das Urteil keinen Schuldausspruch, so hat der Ehegatte, der die Scheidung verlangt hat, dem anderen Unterhalt zu gewähren, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten und der nach §71 unterhaltspflichtigen Verwandten des Berechtigten der Billigkeit entspricht. §67 Abs.1 Satz 2 und Abs.2 findet entsprechende Anwendung.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR12024810","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 69a","id":"NOR12041169","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
-§ 69a. Der auf Grund einer Vereinbarung nach § 55a Abs. 2 geschuldete Unterhalt ist einem gesetzlichen Unterhalt gleichzuhalten, soweit er den Lebensverhältnissen der Ehegatten angemessen ist.
+§ 69a. (1) Der auf Grund einer Vereinbarung nach § 55a Abs. 2 geschuldete Unterhalt ist einem gesetzlichen Unterhalt gleichzuhalten, soweit er den Lebensverhältnissen der Ehegatten angemessen ist.
+(2) Mangels einer rechtswirksamen Vereinbarung über die unterhaltsrechtlichen Beziehungen der Ehegatten im Fall einer Scheidung im Einvernehmen hat ein Ehegatte dem anderen Unterhalt zu gewähren, soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten und der nach § 71 unterhaltspflichtigen Verwandten des Berechtigten der Billigkeit entspricht; § 67 Abs. 1 Satz 2 und Abs. 2 findet entsprechende Anwendung.
+
+## § 69b
+<!-- {"label":"§ 69b","id":"NOR12041170","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+
+§ 69b. § 68a ist entsprechend anzuwenden, wenn die Ehe aus einem der in den §§ 50 bis 52 und 55 bezeichneten Gründe geschieden worden ist oder es im Fall einer Scheidung im Einvernehmen an einer wirksamen Vereinbarung über die unterhaltsrechtlichen Beziehungen der Ehegatten fehlt.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12024811","since":"1938-08-01"} -->
@@ -521,14 +518,14 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 (3) Eheliche Ersparnisse sind Wertanlagen, gleich welcher Art, die die Ehegatten während aufrechter ehelicher Lebensgemeinschaft angesammelt haben und die ihrer Art nach üblicherweise für eine Verwertung bestimmt sind.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12024823","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 82","id":"NOR12041171","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
 § 82. (1) Der Aufteilung unterliegen nicht Sachen (§ 81), die
 - 1. ein Ehegatte in die Ehe eingebracht, von Todes wegen erworben oder ihm ein Dritter geschenkt hat,
 - 2. dem persönlichen Gebrauch eines Ehegatten allein oder der Ausübung seines Berufes dienen,
 - 3. zu einem Unternehmen gehören oder
 - 4. Anteile an einem Unternehmen sind, außer es handelt sich um bloße Wertanlagen.
-(2) Die Ehewohnung sowie Hausrat, auf dessen Weiterbenützung ein Ehegatte zur Sicherung seiner Lebensbedürfnisse angewiesen ist, sind in die Aufteilung auch dann einzubeziehen, wenn sie ein Ehegatte in die Ehe eingebracht, von Todes wegen erworben oder ihm ein Dritter geschenkt hat.
+(2) Die Ehewohnung, die ein Ehegatte in die Ehe eingebracht oder von Todes wegen erworben oder die ihm ein Dritter geschenkt hat, ist in die Aufteilung dann einzubeziehen, wenn der andere Ehegatte auf ihre Weiterbenützung zur Sicherung seiner Lebensbedürfnisse angewiesen ist oder wenn ein gemeinsames Kind an ihrer Weiterbenützung einen berücksichtigungswürdigen Bedarf hat. Gleiches gilt für den Hausrat, wenn der andere Ehegatte auf seine Weiterbenützung zur Sicherung seiner Lebensbedürfnisse angewiesen ist.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12024824","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
@@ -582,11 +579,12 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 (2) Für gemeinsames Wohnungseigentum der Ehegatten kann das Gericht nur die Übertragung des Anteils eines Ehegatten am Mindestanteil und gemeinsamen Wohnungseigentum auf den anderen anordnen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12024832","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 91","id":"NOR12041172","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
-Ausgleich von Benachteiligungen
+**Ausgleich von Benachteiligungen**
 § 91. (1) Hat ein Ehegatte ohne ausdrückliche oder stillschweigende Zustimmung des anderen frühestens zwei Jahre vor Einbringung der Klage auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe oder, wenn die eheliche Lebensgemeinschaft vor Einbringung der Klage aufgehoben worden ist, frühestens zwei Jahre vor dieser Aufhebung eheliches Gebrauchsvermögen oder eheliche Ersparnisse in einer Weise verringert, die der Gestaltung der Lebensverhältnisse der Ehegatten während der ehelichen Lebensgemeinschaft widerspricht, so ist der Wert des Fehlenden in die Aufteilung einzubeziehen.
-(2) Gehört eine körperliche Sache, die während aufrechter ehelicher Lebensgemeinschaft dem Gebrauch beider Ehegatten gedient hat, zu einem Unternehmen, an dem einem oder beiden Ehegatten ein Anteil zusteht, und bleibt nach Scheidung, Aufhebung oder Nichtigerklärung der Ehe nur einem Ehegatten der Gebrauch dieser Sache erhalten, so hat das Gericht dies bei der Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse zugunsten des anderen Ehegatten angemessen zu berücksichtigen.
+(2) Wurde eheliches Gebrauchsvermögen oder wurden eheliche Ersparnisse in ein Unternehmen, an dem einem oder beiden Ehegatten ein Anteil zusteht, eingebracht oder für ein solches Unternehmen sonst verwendet, so ist der Wert des Eingebrachten oder Verwendeten in die Aufteilung einzubeziehen. Bei der Aufteilung ist jedoch zu berücksichtigen, inwieweit jedem Ehegatten durch die Einbringung oder Verwendung Vorteile entstanden sind und inwieweit die eingebrachten oder verwendeten ehelichen Ersparnisse aus den Gewinnen des Unternehmens stammten. Der Bestand des Unternehmens darf durch die Aufteilung nicht gefährdet werden.
+(3) Gehört eine körperliche Sache, die während aufrechter ehelicher Lebensgemeinschaft dem Gebrauch beider Ehegatten gedient hat, zu einem Unternehmen, an dem einem oder beiden Ehegatten ein Anteil zusteht, und bleibt nach Scheidung, Aufhebung oder Nichtigerklärung der Ehe nur einem Ehegatten der Gebrauch dieser Sache erhalten, so hat das Gericht dies bei der Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse zugunsten des anderen Ehegatten angemessen zu berücksichtigen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12024833","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
@@ -639,11 +637,11 @@ Müßte der Exekutionstitel im Ausland erwirkt oder müßten die angeführten Ex
 (3) Überdies kann der Bürge, dem der Rechtsstreit gegen den Hauptschuldner rechtzeitig verkündet worden ist (§ 21 ZPO), dem Gläubiger Einwendungen, die nicht in seiner Person begründet sind, nur entgegenhalten, soweit sie auch der Hauptschuldner erheben kann.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12024840","since":"1984-01-01"} -->
+<!-- {"label":"§ 99","id":"NOR12041173","since":"2000-01-01"} -->
 
-Dritter Abschnitt
-Sondervorschriften für Österreich
-§ 99. (Anm.: Aufgehoben durch Art. II Z 5 BGBl. Nr. 566/1983.)
+IV. Mediation
+§ 99. (1) Ein zwischen Ehegatten zur Erzielung einer gütlichen Einigung über die Scheidung und deren Folgen berufsmäßig und auf der Grundlage einer fachlichen Ausbildung in Mediation vermittelnder Dritter (Mediator) ist zur Verschwiegenheit über die Tatsachen verpflichtet, die ihm bei den auf die gütliche Einigung abzielenden Gesprächen anvertraut oder sonst bekannt wurden. Durch solche Gespräche sind der Anfang und die Fortsetzung der Verjährung oder sonstige Fristen zur Geltendmachung von Ansprüchen im Zusammenhang mit der Scheidung der Ehe gehemmt.
+(2) Eine Verletzung der Verschwiegenheitspflicht nach Abs. 1 ist ebenso zu bestrafen wie eine verbotene Veröffentlichung nach § 301 Abs. 1 StGB, sofern dadurch ein berechtigtes Interesse verletzt wird und der in seinem Interesse Verletzte dies verlangt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12024843","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
@@ -854,14 +852,18 @@ Die folgenden Bestimmungen gelten sinngemäß auch für den geschiedenen Ehemann
 (3) Bei den Ehen, die zwischen dem 1. Jänner und dem 31. Dezember 1976 geschlossen werden, erwirbt die Frau wie bisher den Familiennamen des Mannes.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12160312","since":"1995-05-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12160385","since":"2000-01-01"} -->
 
 **Artikel VII**
-**Übergangs- und Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 25/1995, zu § 65, BGBl. Nr. 807/1938)**
-- 1. Dieses Bundesgesetz tritt, sofern nichts anderes angeordnet ist, mit 1. Mai 1995 in Kraft.
-- 2. Verordnungen zur Durchführung dieses Bundesgesetzes können vom Tag seiner Kundmachung an erlassen werden. Sie dürfen frühestens mit Inkrafttreten dieses Bundesgesetzes wirksam werden.
-- 3. Der § 65 Ehegesetz und Tarifpost 12 lit. c Z 3 Gerichtsgebührengesetz sind in Verfahren weiter anzuwenden, die vor dem 7. November 1994 anhängig gemacht worden sind.
+**Inkrafttreten, Aufhebung einer Gesetzesbestimmung,**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 125/1999, zu §§ 47, 48, 68a, 69b, 82 und 91, dRGBl. I S 807/1938)**
+- 1. Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
+- 2. Der ungarische Gesetz-Artikel XXXI vom Jahre 1894 über das Eherecht wird aufgehoben.
+- 3. Auf die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht rechtskräftig abgeschlossenen Verfahren über Scheidungsklagen, die auf §§ 47 oder 48 Ehegesetz gestützt wurden, sind die bisher in Geltung gestandenen Bestimmungen anzuwenden.
+- 4. §§ 68a und 69b Ehegesetz sind auf Unterhaltsansprüche auf Grund von Scheidungen anzuwenden, bei denen die mündliche Streitverhandlung erster Instanz im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht geschlossen war.
+- 5. § 82 Abs. 2 und § 91 Ehegesetz sind in der Fassung dieses Bundesgesetzes auf Ansprüche auf Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse auf Grund von Scheidungen, bei denen die mündliche Streitverhandlung erster Instanz im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht geschlossen war, ansonsten aber in der bisher in Geltung gestandenen Fassung anzuwenden.
+- 6. § 382e Abs. 1, 2 und 4 EO ist in einem zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren über einen Antrag auf Erlassung einer einstweiligen Verfügung zur Sicherung des dringenden Wohnbedürfnisses eines Ehegatten anzuwenden, wenn die Entscheidung erster Instanz zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht ergangen ist. § 382e Abs. 3 EO ist auf vor dem Inkrafttreten dieses Bundesgesetzes eingeleitete Verfahren dieser Art nicht anzuwenden.
 
 ## Art. 18 § 2
 <!-- {"label":"Art. 18 § 2","id":"NOR12160195","since":"1978-01-01"} -->
