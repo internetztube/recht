@@ -1802,6 +1802,15 @@ Ergänzende Bestimmungen
 
 § 187. Im Verwaltungsstrafverfahren nach § 186 sowie in einem Verfahren wegen Winkelschreiberei hat die Notariatskammer, in deren Sprengel die zur Verfolgung zuständige Behörde ihren Sitz hat, Parteistellung einschließlich der Rechtsmittelbefugnis und des Rechtes auf Erhebung der Verwaltungsgerichtshofbeschwerde gemäß Art. 131 B-VG.
 
+## § 188
+<!-- {"label":"§ 188","id":"NOR40030072","since":"2002-05-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+**XII. Hauptstück**
+**Schiedsgerichtsbarkeit**
+§ 188. (1) Bei den Notariatskammern können durch Beschluss der Kollegiumsversammlung, bei der Österreichischen Notariatskammer durch Beschluss des Delegiertentags jeweils Schiedsgerichte für Streitigkeiten im Sinne der §§ 577 ff ZPO errichtet werden.
+(2) Der Delegiertentag der Österreichischen Notariatskammer hat für die Schiedsgerichte nach Abs. 1 eine einheitliche Schiedsgerichtsordnung zu erlassen.
+(3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40015640","since":"1871-09-14"} -->
 
