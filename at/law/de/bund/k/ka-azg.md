@@ -155,8 +155,9 @@ während der Nacht mindestens drei Stunden arbeiten.
 (3) Bei verlängerten Diensten gemäß § 4 ist innerhalb der nächsten 17 Kalenderwochen eine Ruhezeit um jenes Ausmaß, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch jeweils um elf Stunden zu verlängern.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40034264","since":"2002-08-10","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40050149","since":"2003-12-31","amended_by":"BGBl. I Nr. 146/2003"} -->
 
+**Abschnitt 4**
 **Ausnahmen**
 **Außergewöhnliche Fälle**
 § 8. (1) In außergewöhnlichen und unvorhersehbaren Fällen finden die Bestimmungen der §§ 3, 4, 6 und 7 keine Anwendung, wenn
@@ -225,7 +226,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40037546","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40048294","since":"2003-12-31","amended_by":"BGBl. I Nr. 146/2003"} -->
 
 **Inkrafttreten und Vollziehung**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
@@ -236,6 +237,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 (2d) § 1 Abs. 2 Z 9 bis 11 und § 3 Abs. 3 in der Fassung des BGBl. I Nr. 30/2002 treten mit 1. Juli 2002 in Kraft.
 (2e) Die §§ 5a, 5b, 5c, 5d, 9, 10 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2002 treten mit 1. August 2002 in Kraft.
 (2f) § 1 Abs. 2 Z 11 und 12 sowie § 3 Abs. 3 in der Fassung des BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
+(2f) Die §§ 4 Abs. 5 und 6 sowie 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2003 treten mit 1. Jänner 2004 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. für Dienstverhältnisse zum Bund der/die Bundeskanzler/in, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers/einer Bundesministerin betreffen, diese/r Bundesminister/in; soweit der Wirkungsbereich der Arbeitsinspektion betroffen ist, jeweils im Einvernehmen mit dem/der Bundesminister/in für Arbeit und Soziales,
 - 2. für andere Dienstverhältnisse der/die Bundesminister/in für Arbeit und Soziales.
