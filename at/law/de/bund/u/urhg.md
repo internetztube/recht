@@ -380,11 +380,6 @@ Freie Werknutzungen an Werken der Literatur.
 - 2. in Programmen, worin die Rundfunksendung der verbundenen Werke angekündigt wird;
 - 3. in Aufschriften auf Schallträgern oder in Beilagen dazu; die Schallträger dürfen nicht mit Verletzung eines ausschließlichen Rechtes, die darauf festgehaltenen Werke zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet, die Beilagen müssen als solche bezeichnet sein.
 
-## § 49
-<!-- {"label":"§ 49","id":"NOR12024451","since":"1982-07-01"} -->
-
-§ 49. (Anm.: Aufgehoben durch Art. I Z 5, BGBl. 295/1982.)
-
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12024452","since":"1936-07-01"} -->
 
