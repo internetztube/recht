@@ -67,6 +67,14 @@ language_status: "official"
 
 § 66. Ein Notariatsact, welcher mit Außerachtlassung der in den §§. 54 bis 65 gebotenen Förmlichkeiten und Vorsichten aufgenommen worden ist, hat nicht die Kraft einer öffentlichen Urkunde.
 
+## § 89
+<!-- {"label":"§ 89","id":"NOR40015740","since":"1932-09-28","amended_by":"BGBl. Nr. 291/1932"} -->
+
+i) Proteste von Wechseln und kaufmännischen
+Papieren.
+§. 89. (1) Das Verfahren für die Aufnahme von Wechselprotesten richtet sich nach den Vorschriften des Wechselgesetzes.
+(2) Diese Vorschriften sind sinngemäß anzuwenden, wenn Protest für kaufmännische Papiere aufzunehmen ist, die an Order lauten (Artikel 301 und 302 H.G.B.).
+
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40015746","since":"1871-09-14"} -->
 
