@@ -324,17 +324,6 @@ Strafbestimmungen
 **Weitergelten von Berechtigungen zur Arbeitsvermittlung**
 § 49. Alle seit April 1945 vom Bundesministerium für soziale Verwaltung erteilten Genehmigungen zur Ausübung der gemeinnützigen oder erwerbsmäßigen Arbeitsvermittlung bleiben unter den erteilten Auflagen aufrecht. Alle sonstigen Berechtigungen zur Ausübung der Arbeitsvermittlung erlöschen drei Monate nach Inkrafttreten dieses Bundesgesetzes.
 
-## § 51
-<!-- {"label":"§ 51","id":"NOR12108794","since":"1994-04-29"} -->
-
-Abschnitt VIII
-Finanzielle Bestimmungen
-§ 51. (1) Der aus diesem Bundesgesetz erwachsende Aufwand einschließlich des Verwaltungsaufwandes ist mit Ausnahme des Aufwandes aus der Inanspruchnahme von Haftungen des Fonds der Arbeitsmarktverwaltung (§ 64 AlVG) vorschußweise vom Bund zu bestreiten.
-(2) Der Verwaltungsaufwand umfaßt die Verwaltungskosten, die den Landesgeschäftsstellen des Arbeitsmarktservice und Arbeitsämtern aus der Erfüllung aller ihrer Aufgaben erwachsen, sowie die Vergütung an die Gemeinden und an die Träger der Krankenversicherung für die Mitwirkung bei der Durchführung des Arbeitslosenversicherungsgesetzes 1977.
-(3) Der Aufwand für die arbeitsmarktpolitischen Förderungsmaßnahmen (Abschnitt IV), für die Rentenbeihilfen (§ 50) sowie für die Vergütungen gemäß Abs. 2 ist aus Mitteln der Arbeitslosenversicherung zu bestreiten.
-(4) Der Bundesminister für soziale Verwaltung wird ermächtigt, Mittel des Fonds der Arbeitsmarktverwaltung zum Zwecke von Baumaßnahmen und der Ausstattung für Dienststellen der Arbeitsmarktverwaltung jährlich im Höchstausmaß von 1,5 vH der im Bundesvoranschlag für das jeweilige Jahr veranschlagten Einnahmen an Arbeitslosenversicherungsbeiträgen (Sonderbeiträgen) heranzuziehen und dem Bund zu überweisen, wenn es für die Durchführung des Kundendienstes der Arbeitsmarktverwaltung erforderlich ist.
-(5) Der Bundesminister für soziale Verwaltung wird ermächtigt, Mittel des Fonds der Arbeitsmarktverwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik heranzuziehen, wenn er es für die Behebung außergewöhnlicher lokaler oder regionaler Schwierigkeiten auf dem Arbeitsmarkt für erforderlich hält. Im jährlichen Entwurf des Bundesfinanzgesetzes ist eine Ermächtigung des Bundesministers für Finanzen vorzusehen, daß er für diesen Fall die Zustimmung zur Überschreitung der Ausgabenansätze für arbeitsmarktpolitische Maßnahmen nach diesem Bundesgesetz nach Maßgabe der dem Bund vom Fonds der Arbeitsmarktverwaltung überwiesenen Mittel bis 10 vH der im jeweiligen Bundesfinanzgesetz vorgesehenen Ansatzbeträge zu geben hat und darüber hinaus bis weitere 15 vH dieser Ansatzbeträge geben kann.
-
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR12109051","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
