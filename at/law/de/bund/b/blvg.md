@@ -609,7 +609,7 @@ Lehrverpflichtungsgruppe III
 - 87. Geographie (einschließlich Wirtschaftsgeographie) an Handelsschulen und an der Bundesfachschule für Technik.
 - 88. Geographie und Wirtschaftskunde.
 - 89. Geographie und Wirtschaftskunde (einschließlich Wirtschaftsgeographie) an höheren Lehranstalten textilkaufmännischer Richtung und an Handelsakademien.
-- 90. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+- 90. Geometrisches Zeichnen an allgemeinbildenden höheren Schulen, soweit es sich lehrplanmäßig um ein Trägerfach der Informatik handelt.
 - 91. Gerbstofflehre an Fachschulen für Gerbereichemie und Ledertechnik.
 - 92. Geschichte.
 - 93. Geschichte der Mode an Klassen für Modellarbeit für Damenkleidermacher und Wäschewarenerzeuger.
@@ -802,7 +802,7 @@ Lehrverpflichtungsgruppe IV
 - 9. Entwurf- und Schnittzeichnen an Meisterschulen für Mode.
 - 10. Freihandzeichnen an höheren Lehranstalten für Hochbau, für Holzbau und für Tiefbau, an höheren technischen Lehranstalten für Berufstätige, Fachrichtung Hochbau, an Fachschulen für Steinmetzerei und für Zimmerer und an Bauhandwerkerschulen für Maurer, für Zimmerer und für Steinmetzen.
 - 11. Freihandzeichnen und Schriftpflege an Lehrerbildungsanstalten.
-- 11a. Geometrisches Zeichnen an allgemeinbildenden höheren Schulen und an der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V.
+- 11a. Geometrisches Zeichnen an allgemeinbildenden höheren Schulen, soweit dieser Unterrichtsgegenstand nicht in die Lehrverpflichtungsgruppe III fällt.
 - 12. Komposition an Meisterschulen für Malerei.
 - 13. Kopf an Meisterschulen für Malerei.
 - 14. (Anm.: Aufgehoben durch Art. I Z 14 BGBl. Nr. 228/1972)
