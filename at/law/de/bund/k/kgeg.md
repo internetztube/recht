@@ -197,9 +197,10 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 § 22. Die Vollziehung dieses Bundesgesetzes obliegt der Bundesregierung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40028683","since":"2002-03-09","amended_by":"BGBl. I Nr. 40/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40047858","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Inkrafttreten**
 § 23. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
 (2) Titel, § 1 Z 2 und 3, die Überschrift zu § 10, § 11 Abs. 1 Z 1, § 12, § 13 Abs. 1 und § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2001 treten mit 1. Jänner 2001, § 4 Abs. 1 tritt mit 1. Jänner 2002 in Kraft.
 (3) Die §§ 1, 17, 18 Abs. 1 und 21a in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2002 sowie die Aufhebung des § 3 treten mit 1. Jänner 2002 in Kraft.
+(4) § 11 Abs. 1 Z 5, § 12 Abs. 2 Z 3 und § 13 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 treten mit dem Zeitpunkt, mit dem die ÖBB-Dienstleistungs Gesellschaft mbH ihre Tätigkeit aufnimmt, in Kraft.

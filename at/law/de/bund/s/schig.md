@@ -105,9 +105,13 @@ language_status: "official"
 § 10. Die Gesellschaft ist von bundesgesetzlichen Abgaben mit Ausnahme der Umsatzsteuer, von den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsabgaben befreit, soweit sich diese Abgaben und Gebühren aus der Erfüllung der in diesem Bundesgesetz vorgesehenen Aufgaben der Gesellschaft ergeben. Diese Befreiung bezieht sich auch auf sämtliche Gebühren, die aus dem Abschluß von Verträgen gemäß § 3 Z 4 und § 5 Abs. 1 Z 2 resultieren.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12087702","since":"1996-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40047934","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-§ 11. Das Stammkapital für die Gründung der Gesellschaft ist beim bundesfinanzgesetzlichen Ansatz 1/65133 im Jahr 1996 zu budgetieren.
+**Übergangsbestimmungen**
+§ 11. (1) Der Bundesminister für Finanzen wird ermächtigt, auf Forderungen inklusive der dazugehörigen Währungstauschverträge gegen die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH in Höhe von bis zu 3,2 Milliarden Euro zu verzichten.
+(1a) Der bis zum 31. Dezember 2004 im Jahresabschluss der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH ausgewiesene Anspruch auf Infrastrukturentgelt wird zu einer Forderung an den Bund.
+(2) Mit 1. Jänner 2005 tritt die ÖBB Infrastruktur-Bau Aktiengesellschaft in die Rechtstellung des Bundes für seine zu diesem Zeitpunkt bestehenden Verbindlichkeiten gegenüber der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH ein.
+(3) Mit der Übernahme dieser Verpflichtung (Abs. 2) hat die ÖBB Infrastruktur-Bau Aktiengesellschaft die in ihrer Bilanz ausgewiesenen Kostenbeiträge von Dritten entsprechend zu reduzieren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12088728","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -116,8 +120,9 @@ language_status: "official"
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 3 Z 4, 5 Abs. 1, 6 Abs. 1 und 2 der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 3a und b, § 6 Abs. 3 sowie §§ 7, 10 und 11 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für Wissenschaft und Verkehr betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40026671","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40047938","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft. § 1, § 3 Z 4 und 5 sowie § 5 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I. Nr. 166/1999 treten mit 1. Jänner 2000 in Kraft; § 2 samt Überschrift und § 3 Z 2 und 3 treten mit Ablauf des 31. Dezember 1999 außer Kraft. § 5 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Jänner 2000 in Kraft.
 (2) §1, § 3a Abs. 1 und 4 und § 6 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
+(3) § 2 samt Überschrift, § 3 samt Überschrift, § 4 samt Überschrift, § 5 samt Überschrift, § 6 samt Überschrift, § 10 samt Überschrift und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 treten mit 1. Jänner 2005 in Kraft. Mit Ablauf des 31. Dezember 2004 treten die §§ 1, 3a, 3b, 7, 8 samt Überschrift und 9 samt Überschrift außer Kraft.
