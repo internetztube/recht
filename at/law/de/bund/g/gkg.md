@@ -52,6 +52,11 @@ language_status: "official"
 § 2b. (1) Ein Notar, der nach § 35 FBG Einsicht in das Firmenbuch gewährt, ist hiebei als Gerichtskommissär tätig.
 (2) Der Notar hat für Amtshandlungen nach Abs. 1 Anspruch auf Gebühren, deren Höhe sich nach den für gleichartige Amtshandlungen der Gerichte festgesetzten Gerichtsgebühren richtet.
 
+## § 2c
+<!-- {"label":"§ 2c","id":"NOR12038597","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+
+§ 2c. Ein Notar, der gemäß § 35a FBG Anmeldungen zur Eintragung in das Firmenbuch an Stelle des Gerichts entgegennimmt und sie weiterleitet, ist hiebei als Gerichtskommissär tätig.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12028601","since":"1970-12-01"} -->
 
