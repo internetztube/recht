@@ -335,6 +335,12 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (5) In Verträgen nach den Abs. 1 und 3 hat sich der Bundesminister für Familie, Jugend und Konsumentenschutz auszubedingen, daß sich die Verkehrsunternehmen zur Rechnungslegung und Auskunfterteilung verpflichten und den Organen des Bundes die Überprüfung der Unterlagen gestatten, auf die sich der Fahrpreis oder Fahrpreisersatz gründet. Der Abschluß eines Vertrages nach Abs. 3 lit. a kann überdies davon abhängig gemacht werden, daß der Schulerhalter die Notwendigkeit der Schülerbeförderung bestätigt und die Namen, die Staatsbürgerschaft und die Anschriften der zu befördernden Schüler sowie das in Frage kommende Verkehrsunternehmen bekannt gibt.
 (6) Der Bundesminister für Familie, Jugend und Konsumentenschutz kann mit der Besorgung der ihm nach den vorstehenden Absätzen obliegenden Geschäfte die Finanzlandesdirektionen beauftragen.
 
+## § 30g
+<!-- {"label":"§ 30g","id":"NOR12095402","since":"1992-06-27","amended_by":"BGBl. Nr. 311/1992"} -->
+
+§ 30g. (1) Die im § 30a Abs. 1 lit. a und c genannten Schulen haben die Bestätigungen gemäß § 30e Abs. 3 auszustellen. Sofern diese Bestätigungen zur Erlangung einer Schülerfreifahrt (§ 30f) erforderlich sind, sind hiefür amtlich aufgelegte Vordrucke zu verwenden. Diese Bestätigungen dürfen nur für ordentliche Schüler, die zu Beginn des Schuljahres (Studienjahres) das 27. Lebensjahr noch nicht vollendet haben, und für einen Schüler nur in der für die Erlangung der notwendigen Freifahrausweise erforderlichen Anzahl ausgestellt werden. Im Falle eines Langzeitpraktikums (§ 30a Abs. 6) hat die Bestätigung gemäß § 30e Abs. 3 die Akademie für Sozialarbeit auszustellen.
+(2) Die Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B, (§ 39) vom Bundesministerium für Familie, Jugend und Konsumentenschutz aufzulegen und den Schulen zur Verfügung zu stellen.
+
 ## § 30h
 <!-- {"label":"§ 30h","id":"NOR12095403","since":"1984-12-29","amended_by":"BGBl. Nr. 553/1984"} -->
 
@@ -424,6 +430,24 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 (3) Die Geburtenbeihilfe erhöht sich um 5 000 S, wenn das Kind das erste Lebensjahr, und weiters um 3 000 S, wenn das Kind das zweite Lebensjahr vollendet hat und jeweils bestimmten ärztlichen Untersuchungen unterzogen wurde.
 (4) Aus Anlaß der Vollendung des vierten Lebensjahres des Kindes wird eine Sonderzahlung von 2 000 S gewährt, wenn das Kind bestimmten ärztlichen Untersuchungen unterzogen wurde.
 (5) Der Bundesminister für Gesundheit und Umweltschutz hat im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz durch Verordnung die Art, den Zeitpunkt und den Umfang der ärztlichen Untersuchungen, die nach den Abs. 2 bis 4 vorgesehen sind, zu bestimmen und einen Mutter-Kind-Paß aufzulegen, in dem diese Untersuchungen festgehalten sind. Bei der Bestimmung der Untersuchungen ist auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit von Mutter und Kind Bedacht zu nehmen, wobei fünf Untersuchungen während der Schwangerschaft und eine Untersuchung des Kindes für den ersten Teil der Geburtenbeihilfe (Abs. 2), vier weitere Untersuchungen des Kindes für den zweiten Teil und eine Untersuchung des Kindes für den dritten Teil der Geburtenbeihilfe (Abs. 3) vorzusehen sind. Für die Erlangung der Sonderzahlung (Abs. 4) sind zwei ärztliche Untersuchungen des Kindes vorzusehen. In der Verordnung sind weitere Untersuchungen der Schwangeren (zB Ultraschalluntersuchungen) und des Kindes vorzusehen, deren Durchführung jedoch keine Voraussetzung für die Erlangung der erhöhten Geburtenbeihilfe ist. Für den Nachweis der ärztlichen Untersuchungen hat der Mutter-Kind-Paß entsprechende Vordrucke zu enthalten.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12095418","since":"1992-06-27","amended_by":"BGBl. Nr. 311/1992"} -->
+
+§ 33. (1) Anspruch auf den ersten Teil der Geburtenbeihilfe (§ 32 Abs. 2) hat die Mutter, wenn sie oder das Kind die österreichische Staatsbürgerschaft besitzt und wenn sie im Bundesgebiet einen Wohnsitz hat oder zu den im § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, genannten Personen gehört. Die österreichische Staatsbürgerschaft der Mutter wird durch einen dreijährigen ständigen Aufenthalt der Mutter im Bundesgebiet unmittelbar vor der Geburt des Kindes ersetzt.
+(2) Anspruch auf den zweiten und dritten Teil der Geburtenbeihilfe (§ 32 Abs. 3) sowie auf die Sonderzahlung (§ 32 Abs. 4) haben
+- a) die Mutter,
+- b) die Wahlmutter,
+- c) die Pflegemutter,
+- d) eine sonstige Person, bei der sich das Kind ständig in unentgeltlicher Pflege befindet.
+Der Anspruch einer in der obigen Aufzählung genannten Person schließt den Anspruch der nachfolgenden Personen aus.
+(3) Eine im Abs. 2 genannte Person hat nur dann Anspruch, wenn sie oder das Kind die österreichische Staatsbürgerschaft besitzt und wenn sie zu dem maßgebenden Stichtag (Abs. 4) im Bundesgebiet einen Wohnsitz hat oder zu den im § 26 Abs. 3 der Bundesabgabenordnung genannten Personen gehört und wenn das Kind zum maßgebenden Stichtag bei ihr haushaltszugehörig ist. Die österreichische Staatsbürgerschaft der Mutter wird durch einen dreijährigen ständigen Aufenthalt der Mutter im Bundesgebiet unmittelbar vor dem maßgebenden Stichtag ersetzt.
+(4) Maßgebender Stichtag (Abs. 3) für den zweiten Teil der Geburtenbeihilfe ist der Tag, an dem das Kind das erste Lebensjahr vollendet, für den dritten Teil der Geburtenbeihilfe der Tag, an dem das Kind das zweite Lebensjahr vollendet, und für die Sonderzahlung der Tag, an dem das Kind das vierte Lebensjahr vollendet.
+(5) Das Kind hat Anspruch auf die Geburtenbeihilfe (§ 32 Abs. 2 und 3) und auf die Sonderzahlung (§ 32 Abs. 4), wenn
+- a) es die österreichische Staatsbürgerschaft besitzt,
+- b) sich ständig im Bundesgebiet aufhält oder zu den im § 26 Abs. 3 der Bundesabgabenordnung genannten Personen gehört und
+- c) für das Kind keine andere Person Anspruch auf die Geburtenbeihilfe (die Sonderzahlung) hat.
+Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichische Staatsbürgerschaft der Mutter oder durch einen dreijährigen ständigen Aufenthalt der Mutter im Bundesgebiet unmittelbar vor dem maßgebenden Stichtag (Abs. 4) ersetzt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12095419","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
@@ -551,6 +575,25 @@ bezieht.
 <!-- {"label":"§ 38c","id":"NOR12095432","since":"1988-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
 
 § 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12095433","since":"1992-06-27","amended_by":"BGBl. Nr. 311/1992"} -->
+
+**ABSCHNITT III**
+**Aufbringung der Mittel**
+§ 39. (1) Der Aufwand für die nach diesem Bundesgesetz vorgesehenen Beihilfen und sonstigen Maßnahmen ist, soweit nicht § 46 etwas anderes bestimmt, von dem Ausgleichsfonds für Familienbeihilfen zu tragen, der vom Bundesminister für Familie, Jugend und Konsumentenschutz verwaltet wird. Dieser Fonds besitzt keine Rechtspersönlichkeit; er besteht aus der Sektion A und aus der Sektion B.
+(2) Der Ausgleichsfonds für Familienbeihilfen, Sektion A, hat den Aufwand an Familienbeihilfen zu tragen, der gemäß § 22 den Dienstgebern und auszahlenden Stellen zu ersetzen ist. Der Ausgleichsfonds für Familienbeihilfen, Sektion B, hat den übrigen Aufwand für Beihilfen und Maßnahmen nach diesem Bundesgesetz zu tragen.
+(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird ein Beitrag zum Karenzurlaubsgeld nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in Höhe von 50 vH, im Jahr 1993 in Höhe von 58 vH, im Jahr 1994 und den Folgejahren in Höhe von 70 vH des Gesamtaufwandes (Barleistung einschließlich der hierauf entfallenden Krankenversicherungsbeiträge) für Karenzurlaubsgeld an die Arbeitslosenversicherung geleistet. Weiters ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen der Aufwand für die Teilzeitbeihilfe (Barleistung einschließlich Krankenversicherungsbeiträge) nach dem Arbeitslosenversicherungsgesetz 1977 zur Gänze zu tragen. Der Beitrag zum Karenzurlaubsgeld und der Aufwand für die Teilzeitbeihilfe sind für jedes Jahr auf Grund des im jeweiligen Rechnungsabschluß des Bundes ausgewiesenen Gebarungsergebnisses der Arbeitslosenversicherung im nachhinein zu leisten; es können hierauf Vorschüsse geleistet werden.
+(4) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion A, werden durch Beiträge der Dienstgeber (Dienstgeberbeitrag) aufgebracht.
+(5) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion B, werden wie folgt aufgebracht:
+- a) Vom Aufkommen an Einkommensteuer sind jährlich 9 500 Millionen Schilling vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 593 750 000 Schilling in den Monaten März, Juni, September und Dezember zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 593 750 000 Schilling zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
+- b) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer in Höhe von 2,29 vH;
+- c) durch Beiträge von land- und forstwirtschaftlichen Betrieben;
+- d) durch Beiträge der Länder (Länderbeitrag);
+- e) durch den Überschuß der Gebarung des Ausgleichsfonds für Familienbeihilfen, Sektion A.
+(6) Die im Abs. 4 und im Abs. 5 lit. c angeführten Beiträge sind ausschließliche Bundesabgaben im Sinne des § 6 Z. 1 des Finanz-Verfassungsgesetzes 1948.
+(7) Die Mittel des Ausgleichsfonds für Familienbeihilfen sind zweckgebunden für den Aufwand an den nach diesem Bundesgesetz vorgesehenen Leistungen.
+(8) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die nach dem Unterhaltsvorschußgesetz 1985, BGBl. Nr. 451/1985, zu leistenden Vorschüsse auf den gesetzlichen Unterhalt zu zahlen. Die Rückzahlungen für die Vorschüsse fließen dem Ausgleichsfonds für Familienbeihilfen, Sektion B, zu.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR12095434","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
@@ -683,6 +726,15 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (5) § 11 tritt mit 31. Dezember 1991 außer Kraft.
 (6) § 35 Abs. 6 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 367/1991 folgenden Tag außer Kraft.
 (7) § 2a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 tritt mit 31. Dezember 1994 außer Kraft.
+
+## § 50c
+<!-- {"label":"§ 50c","id":"NOR12095455","since":"1992-06-27","amended_by":"BGBl. Nr. 311/1992"} -->
+
+§ 50c. (1) Die §§ 2 Abs. 1 und 6 Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 treten mit 1. September 1992 in Kraft.
+(2) § 8 Abs. 2 bis 4 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 tritt mit 1. Juli 1992 in Kraft.
+(3) Abschnitt Ib in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 tritt mit 1. September 1992 in Kraft.
+(4) Der § 33 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 tritt an dem der Kundmachung des Bundesgesetzes BGBl. Nr. 311/1992 folgenden Tag in Kraft.
+(5) Die §§ 9 bis 9d treten mit Ablauf des 31. Dezember 1992 außer Kraft; sie sind auf Zeiträume vor diesem Stichtag noch anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161555","since":"1991-12-31"} -->
