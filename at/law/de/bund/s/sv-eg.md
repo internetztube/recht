@@ -121,9 +121,9 @@ sind den Trägern der Sozialversicherung aus Mitteln des Bundes gemäß Art. 8 A
 - 2. mit 1. September 1996 § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 602/1996.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR12111330","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 9b","id":"NOR40015141","since":"2000-12-31","amended_by":"BGBl. I Nr. 5/2001"} -->
 
-§ 9b. § 1 Abs. 1 Z 7 und § 7a in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 treten gleichzeitig mit der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 in Kraft. § 7a tritt gleichzeitig mit der genannten Vereinbarung außer Kraft.
+§ 9b. § 1 Abs. 1 Z 7 und § 7a in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 treten gleichzeitig mit der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 in Kraft.
 
 ## § 9c
 <!-- {"label":"§ 9c","id":"NOR40011096","since":"2000-08-12","amended_by":"BGBl. I Nr. 93/2000"} -->
