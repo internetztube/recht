@@ -106,13 +106,21 @@ der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung 
 § 13. Der Beitrag, den der Bund nach den bestehenden Bestimmungen den einzelnen Ländern als Entschädigung für die Stellvertreter des Landeshauptmannes zu leisten hat, beträgt 80 v. H. des einem Landeshauptmann nach § 6 zukommenden Anfangsbezuges.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12012405","since":"1988-07-01","amended_by":"BGBl. Nr. 262/1988"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12013286","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
 
 § 14. (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Volksanwaltschaft, die Landeshauptmänner und der Präsident sowie der Vizepräsident des Rechnungshofes erhalten, wenn sie ununterbrochen mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie ununterbrochen mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber ununterbrochen mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit den ihnen im Monat des Ausscheidens gebührenden Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Der Anspruch auf Fortzahlung besteht nur solange, als nicht auf Grund eines Antrages ein Anspruch auf Ruhebezug bestehen würde (§ 35 Abs. 1 und § 39). Ein Ausscheiden aus dem Amt unter Betrauung mit der Fortführung der Verwaltung (Art. 71 B-VG) gilt nicht als Unterbrechung der Amtstätigkeit. § 10 Abs. 1 bis 3 und § 16 Abs. 1 sind sinngemäß anzuwenden.
-(2) Die Mitglieder des Nationalrates erhalten, wenn sie diese Funktion ununterbrochen mindestens drei Jahre ausgeübt haben, nach Beendigung dieser Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt das Dreifache und erhöht sich nach 15 Jahren auf das Zwölffache des ihnen im Monat des Ausscheidens gebührenden Bezuges unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Für Zeiträume zwischen drei und 15 Jahren gebührt die dem Zeitausmaß entsprechende Entschädigung; hiebei sind Zeiträume von mindestens einem halben Jahr als ganzes Jahr zu zählen. Die Entschädigung gebührt nicht, wenn ein Mitglied des Nationalrates deshalb von dieser Funktion ausscheidet, weil es zum Bundespräsidenten gewählt, zum Mitglied der Bundesregierung, zum Staatssekretär ernannt oder zum Mitglied der Volksanwaltschaft, zum Landeshauptmann, zum Mitglied einer Landesregierung, zum Präsidenten oder Vizepräsidenten des Rechnungshofes gewählt wird. Der Anspruch auf Entschädigung lebt wieder auf, wenn die Amtstätigkeit in den genannten Funktionen beendet wird, ohne daß ein Anspruch nach Abs. 1 entstanden ist. Bei Mitgliedern einer Landesregierung treten an die Stelle des Anspruches nach Abs. 1 gleichartige Ansprüche nach den jeweiligen Landesgesetzen.
+(2) Die Mitglieder des Nationalrates erhalten, wenn sie diese Funktion ununterbrochen mindestens drei Jahre ausgeübt haben, nach Beendigung dieser Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt das Dreifache und erhöht sich nach 15 Jahren auf das Zwölffache des ihnen im Monat des Ausscheidens gebührenden Bezuges unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Für Zeiträume zwischen drei und 15 Jahren gebührt die dem Zeitausmaß entsprechende Entschädigung; hiebei sind Zeiträume von mindestens einem halben Jahr als ganzes Jahr zu zählen. Die Entschädigung gebührt nicht, wenn ein Mitglied des Nationalrates deshalb von dieser Funktion ausscheidet, weil es zum Bundespräsidenten gewählt, zum Mitglied der Bundesregierung, zum Staatssekretär ernannt oder zum Mitglied der Volksanwaltschaft, zum Landeshauptmann, zum Mitglied einer Landesregierung, zum Präsidenten oder Vizepräsidenten des Rechnungshofes gewählt wird. Der Anspruch auf Entschädigung lebt wieder auf, wenn die Amtstätigkeit in den genannten Funktionen beendet wird, ohne daß ein Anspruch nach Abs. 1 entstanden ist. Die Entschädigung gebührt ferner nicht, wenn zwischen der Funktionsbeendigung im Nationalrat und der neuerlichen Ausübung eines Mandates im Nationalrat ein Zeitraum von nicht mehr als drei Monaten liegt. In diesem Fall sind für eine spätere Berechnung der einmaligen Entschädigung alle jene Funktionsperioden im Nationalrat heranzuziehen, für die keine einmalige Entschädigung ausbezahlt wurde. Bei Mitgliedern einer Landesregierung treten an die Stelle des Anspruches nach Abs. 1 gleichartige Ansprüche nach den jeweiligen Landesgesetzen.
 (3) Unter den Voraussetzungen des Abs. 2 erhalten die Mitglieder des Bundesrates nach Beendigung der Funktionsausübung den ihnen im Monat des Ausscheidens gebührenden Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Wird ein Mitglied des Bundesrates in den Nationalrat gewählt oder berufen, so gebührt ihm anläßlich der Beendigung der Funktionsausübung als Mitglied des Bundesrates keine Entschädigung im Sinne des ersten Satzes; dies gilt auch, wenn zwischen der Funktionsbeendigung im Bundesrat und der Berufung in den Nationalrat ein Zeitraum von nicht mehr als drei Monaten liegt.
 (4) Scheidet ein Mitglied des Nationalrates oder ein Mitglied des Bundesrates durch Tod aus seiner Funktion aus, so sind die nach den Abs. 2 und 3 zustehenden Bezüge unter anteilsmäßiger Berücksichtigung von Sonderzahlungen im Ausmaß von 50 v. H. an die Verlassenschaft anzuweisen. In diesem Fall ist eine Mindestfunktionsdauer im Sinne des Abs. 2 erster Satz nicht erforderlich.
 (5) Endet die Funktion eines Mitgliedes des Nationalrates oder des Bundesrates, so werden ihm für die Berechnung der Ansprüche nach den Abs. 2 und 3 die Zeiträume, während der er der anderen gesetzgebenden Körperschaft des Bundes angehört hat, zugezählt, wenn eine einmalige Entschädigung nach dem Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, oder eine einmalige Entschädigung nach diesem Bundesgesetz für diese frühere Mitgliedschaft nicht geleistet worden ist.
+(6) Für die Fortzahlung der Bezüge nach Abs. 1 und die einmalige Entschädigung nach den Abs. 2 bis 4 gilt folgendes:
+- 1. Hat das Organ bereits auf Grund einer früheren Tätigkeit eine Leistung oder mehrere Leistungen nach den Abs. 1, 2 oder 3 oder nach einer vergleichbaren landesrechtlichen Vorschrift erhalten, so gebührt der nunmehrige Anspruch nach den Abs. 1, 2, 3 oder 4 nur in dem Ausmaß, um das er
+  - a) die auf Grund der früheren Tätigkeit erhaltene Leistung oder
+  - b) - wenn das Organ mehrere solche Leistungen erhalten hat - die höchste dieser Leistungen betraglich übersteigt.
+- 2. Hat eine früher erhaltene Leistung im Sinne der Z 1 den Entfall eines Bezuges im Sinne des § 16 Abs. 1 oder einer vergleichbaren landesgesetzlichen Regelung bewirkt, so ist die frühere Leistung bei Anwendung der Z 1 nur in dem Ausmaß zu berücksichtigen, um das sie den entfallenen Bezug überstiegen hat.
+- 3. Hat das Organ bereits früher eine Tätigkeit ausgeübt, die nach den Abs. 1, 2 oder 3 oder nach vergleichbaren landesrechtlichen Vorschriften Anspruch auf Leistungen begründet, ist aber dieser Anspruch wegen Übernahme einer anderen einen solchen Anspruch begründenden Tätigkeit tatsächlich nicht entstanden, so tritt bei der Anwendung der Z 1, wenn es für das Organ günstiger ist, an die Stelle des nunmehrigen Anspruches nach den Abs. 1, 2 oder 3 die Leistung, die auf Grund der früheren Tätigkeit nach den Abs. 1, 2 oder 3 oder nach vergleichbaren landesrechtlichen Vorschriften gebührt.
+- 4. Hat das Organ früher mehrere Tätigkeiten ausgeübt, die nach den Abs. 1, 2 oder 3 oder nach vergleichbaren landesrechtlichen Vorschriften Anspruch auf Leistungen begründen, sind aber diese Ansprüche wegen Übernahme anderer einen solchen Anspruch begründenden Tätigkeiten tatsächlich nicht entstanden, so tritt bei der Anwendung der Z 1, wenn es für das Organ günstiger ist, an die Stelle des nunmehrigen Anspruches nach den Abs. 1, 2 oder 3 die höchste der Leistungen, die auf Grund der früheren Tätigkeiten nach den Abs. 1, 2 oder 3 oder nach vergleichbaren landesrechtlichen Vorschriften gebühren.
+- 5. Die Summe der Fortzahlungen der Bezüge und die der einmaligen Entschädigungen darf insgesamt jedoch nicht den im Abs. 1 erster Satz angeführten höchsten Betrag der Fortzahlung übersteigen.
 
 ## Art. 3 § 15
 <!-- {"label":"Art. 3 § 15","id":"NOR12007562","since":"1972-07-01"} -->
@@ -121,10 +129,44 @@ Artikel III
 § 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 2 Abs. 1 und 2 - auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt.
 
 ## Art. 3 § 16
-<!-- {"label":"Art. 3 § 16","id":"NOR12007563","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"Art. 3 § 16","id":"NOR12013287","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
 
 § 16. (1) Gebühren nach diesem Bundesgesetz für denselben kalendermäßigen Zeitraum mehrere Bezüge, so wird nur einer, und zwar der jeweils höhere Bezug, ausgezahlt.
-(2) Entstehen innerhalb eines Jahres Ansprüche auf Fortzahlung des Bezuges nach § 14 Abs. 1 und auf eine einmalige Entschädigung nach § 14 Abs. 2 oder Abs. 3, so gebührt lediglich der sich aus dem höheren Anspruch ergebende Betrag. Bereits ausbezahlte Beträge sind aufzurechnen.
+(2) Entstehen innerhalb eines Jahres Ansprüche auf Fortzahlung des Bezuges nach § 14 Abs. 1 und auf eine einmalige Entschädigung nach § 14 Abs. 2 oder Abs. 3, so gebührt lediglich der sich aus dem höheren Anspruch ergebende Betrag. Bereits ausbezahlte Beträge sind aufzurechnen. § 14 Abs. 6 bleibt unberührt.
+
+## Art. 3 § 16a
+<!-- {"label":"Art. 3 § 16a","id":"NOR12013288","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
+
+§ 16a. (Verfassungsbestimmung) (1) Die Summe von
+- 1. Bezügen,
+- 2. Auslagenersätzen,
+- 3. Aufwandsentschädigungen – mit Ausnahme der konkret verrechneten Dienstreisen und Dienstautobenützung sowie der Entfernungszulage, Fahrkartenvergütung, Ersatz der nachgewiesenen Miet- und Betriebskosten für die Nichtinanspruchnahme einer Amtswohnung –,
+- 4. Zuwendungen und
+- 5. sonstigen Ansprüchen,
+auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Funktionen oder früheren Funktionen darf insgesamt den Höchstbezug eines Bundesministers zuzüglich des Auslagenersatzes gemäß § 9 nicht übersteigen, wenn zwei oder mehrere Tätigkeiten, frühere Tätigkeiten, Funktionen oder frühere Funktionen gemäß Abs. 2 Z 1 bis 7 zusammenfallen beziehungsweise wenn eine oder mehrere Tätigkeiten, frühere Tätigkeiten, Funktionen oder frühere Funktionen gemäß Abs. 2 Z 1 bis 7 mit einer oder mehreren Tätigkeiten, früheren Tätigkeiten, Funktionen oder früheren Funktionen gemäß Abs. 2 Z 8 bis 11 zusammenfallen, für die ein Entgelt bezahlt wird.
+(2) Tätigkeiten, frühere Tätigkeiten, Funktionen oder frühere Funktionen im Sinne des Abs. 1 sind jene
+- 1. als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft und als Präsident und Vizepräsident des Rechnungshofes,
+- 2. als Mitglied des Nationalrates oder des Bundesrates,
+- 3. als Mitglied einer Landesregierung,
+- 4. als Mitglied eines Landtages,
+- 5. als Mitglied einer Einrichtung gemäß Art. 148i Abs. 2 B-VG oder als Funktionär einer Einrichtung zur Kontrolle der Landesgebarung,
+- 6. als Bürgermeister, als Mitglied eines Stadtsenates, eines Gemeindevorstandes (Stadtrates) oder eines Gemeinderates bzw. in vergleichbaren Organstellungen eines Gemeindeverbandes und
+- 7. als Bezirksvorsteher oder Bezirksvorsteher Stellvertreter,
+- 8. in einem Vertretungsorgan einer gesetzlichen beruflichen Vertretung,
+- 9. in einem Vertretungsorgan eines Sozialversicherungsträgers,
+- 10. als (Amtsführender) Präsident oder Vizepräsident eines Landesschulrates (des Stadtschulrates für Wien) und
+- 11. im Aufsichtsrat oder in Vertretungsorganen einer sonstigen Einrichtung, die der Kontrolle des Rechnungshofes unterliegt.
+(3) Für die Bundeshauptstadt Wien gelten die Funktionen als Mitglied des Gemeinderates und als Mitglied des Landtages, als Mitglied des Stadtsenates und als Mitglied der Landesregierung sowie als Bürgermeister und als Landeshauptmann jeweils als eine Funktion im Sinne dieses Bundesgesetzes (Art. 108 B-VG).
+(4) Jede für die Auszahlung von Entgelten gemäß Abs. 1 und 2 zuständige Stelle hat dem Bezieher eine Aufstellung über die von ihr auszuzahlenden Entgelte zu übermitteln und den Bezieher auf die Meldepflicht gemäß Abs. 5 hinzuweisen.
+(5) Sämtliche Entgelte gemäß Abs. 1 und 2 sowie Änderungen derselben hat der Bezieher allen auszahlenden Stellen gemäß Abs. 1 und 2 zu melden.
+(6) Soweit nach Abs. 1 Kürzungen erforderlich sind, sind diese jeweils in der Reihenfolge der Entgelte aus den Tätigkeiten, früheren Tätigkeiten, Funktionen oder früheren Funktionen nach Abs. 2 vorzunehmen. Bei der Kürzung dieser Entgelte ist in der Reihenfolge der im Abs. 1 angeführten Teile vorzugehen. Der zu kürzende Betrag ist im Verhältnis der Höhe der jeweils für die Kürzung maßgebenden Entgelte gemäß Abs. 1 und 2 aufzuteilen. Die zur Durchführung der Kürzung zuständige Stelle hat sodann den in Betracht kommenden anderen Stellen den auf sie entfallenden Anteil zu erstatten. Solange dieser Absatz für den Geltungsbereich landesbezügerechtlicher Vorschriften nicht gilt, werden Entgelte, deren Festsetzung in die Landeszuständigkeit fällt, nicht gekürzt.
+(7) Bezieht ein Organ während der aktiven Ausübung einer im Abs. 2 angeführten Tätigkeit oder Funktion eine Versehrtenrente auf Grund der Ausübung oder früheren Ausübung solcher Tätigkeiten oder Funktionen, so vermindert sich die Summe der Entgelte aus Abs. 1 und 2 um diese Versehrtenrente.
+(8) Die Abs. 1 bis 3 sowie 6, 7 und 9 sind auch auf die bezügerechtlichen Vorschriften der einzelnen Bundesländer jeweils ab Neukonstituierung des Landtages, die Abs. 4 und 5 ab Inkrafttreten dieses Bundesgesetzes anzuwenden. Dies gilt nicht für Zeiträume, in denen die einzelnen Bundesländer – in finanzieller Hinsicht – gleiche oder strengere landesgesetzliche Bestimmungen oder auf Grund einer Vereinbarung mit dem Bund gemäß Art. 15a B-VG gleichlautende Bestimmungen anwenden.
+(9) Die Abs. 1 bis 8 sind dann anzuwenden, wenn von den Entgelten gemäß Abs. 2 mindestens eines auf Grund einer aktiven Tätigkeit bezogen wird.
+(10) Auf Personen, auf die sowohl die Abs. 1 bis 9 als auch § 38 anzuwenden wären, sind
+- 1. ausschließlich die Bestimmungen des § 38 anzuwenden, wenn deren Anwendung – verglichen mit der Anwendung der Abs. 1 bis 9 – in finanzieller Hinsicht zum gleichen oder zu einem strengeren Ergebnis führt,
+- 2. ansonsten ausschließlich die Abs. 1 bis 9 anzuwenden.
+(11) Ist gemäß § 49a die bis zum Ablauf des 31. August 1990 geltende Fassung des § 38 anzuwenden, so gilt Abs. 10 mit der Maßgabe, daß an die Stelle des geltenden § 38 die bis zum Ablauf des 31. August 1990 geltende Fassung des § 38 tritt.
 
 ## Art. 3 § 17
 <!-- {"label":"Art. 3 § 17","id":"NOR12007564","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
@@ -302,7 +344,7 @@ Artikel VI
 § 37. Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50 v. H. des Bezuges nach § 35 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 6 v. H. dieses Bezuges. Der Ruhebezug darf 80 v. H. des Bezuges nach § 35 Abs. 2 nicht übersteigen.
 
 ## Art. 6 § 38
-<!-- {"label":"Art. 6 § 38","id":"NOR12007586","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"Art. 6 § 38","id":"NOR12013289","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
 
 § 38. Besteht neben dem Anspruch auf Ruhebezug nach § 35 ein Anspruch auf
 - a) einen Bezug nach den §§ 3 und 4 in Verbindung mit den §§ 7 und 8 Abs. 1,
@@ -315,7 +357,8 @@ Artikel VI
 - h) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. g genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
 - i) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
 - j) einen außerordentlichen Versorgungsgenuß, der im Hinblick auf die Ausübung einer der im § 35 Abs. 1, 3 und 4 genannten Funktionen gewährt wurde,
-so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis j genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
+- k) ein Einkommen oder ein Ruhebezug aus einer Tätigkeit, einer früheren Tätigkeit, einer Funktion oder einer früheren Funktion in einem Vertretungsorgan einer gesetzlichen beruflichen Vertretung oder eines Sozialversicherungsträgers,
+so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis k genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## Art. 6 § 39
 <!-- {"label":"Art. 6 § 39","id":"NOR12007587","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
@@ -398,6 +441,11 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 <!-- {"label":"Art. 7 § 49","id":"NOR12013164","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 § 49. Bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß den Abschnitten II oder III gebühren, ist von der nach § 19a ermittelten Bezugshöhe auszugehen.
+
+## Art. 7 § 49a
+<!-- {"label":"Art. 7 § 49a","id":"NOR12013290","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
+
+§ 49a. Auf Ruhe- und Versorgungsbezüge nach diesem Bundesgesetz, die vor dem 1. Jänner 1990 entstanden sind, ist § 38 in der bis zum Ablauf des 31. August 1990 geltenden Fassung weiterhin anzuwenden.
 
 ## Art. 7 § 50
 <!-- {"label":"Art. 7 § 50","id":"NOR12007599","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
