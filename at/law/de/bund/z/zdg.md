@@ -127,9 +127,9 @@ zu leisten.
 (6) Zivildienstpflichtige, deren Zivildienstpflicht durch die Zivildienstkommission oder Zivildienstoberkommission verfügt wurde, haben unbeschadet der Anrechnungsbestimmungen des Abs. 2 eine Dienstzeit von acht Monaten zu leisten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12065687","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40007658","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
-§ 8. (1) Der Zivildienstpflichtige ist vom Bundesminister für Inneres einer gemäß § 4 anerkannten Einrichtung zur Leistung des ordentlichen Zivildienstes durch Bescheid zuzuweisen.
+§ 8. (1) Der Zivildienstpflichtige ist vom Bundesminister für Inneres einer gemäß § 4 anerkannten Einrichtung zur Leistung des ordentlichen Zivildienstes durch Bescheid zuzuweisen. Hiebei ist der Bundesminister für Inneres ermächtigt, soweit Erfordernisse im Bereich des Rettungswesens, der Sozial- und Behindertenhilfe und der Katastrophenhilfe dies notwendig machen, zu Einrichtungen aus diesen Bereichen bevorzugt zuzuweisen.
 (2) Zivildienstpflichtige, die zum ordentlichen Zivildienst zugewiesen werden sollen, haben einen Anspruch darauf, daß der Zuweisungsbescheid vom Bundesminister für Inneres spätestens sechs Wochen vor dem Tag des vorgesehenen Dienstantrittes genehmigt wird, es sei denn, die Einhaltung dieser Frist wäre nicht mit dem Zweck des Einsatzes vereinbar. Der Bescheid ist unverzüglich mit Zustellnachweis zuzustellen. Die Unterschreitung dieser Frist um vier Wochen ist zulässig, sofern ihr der Zivildienstpflichtige zugestimmt hat und mit der Auszahlung der ihm für den ersten Monat der Dienstleistung gebührenden Pauschalvergütung an dem dem Dienstantritt folgenden Monatsersten einverstanden ist.
 (3) Zivildienstpflichtige dürfen der Einrichtung in keiner größeren Anzahl zugewiesen werden, als der Rechtsträger durch Bedarfsanmeldung beantragt. Handelt es sich bei dem Rechtsträger um eine Gemeinde, so fällt die Antragstellung in deren eigenen Wirkungsbereich. Das Bundesministerium für Inneres hat den Rechtsträger aufzufordern, innerhalb eines Monats eine Bedarfsanmeldung für den nächsten Zuweisungstermin zu erstatten.
 (4) Einrichtungen, die von einem Streik oder einer Aussperrung betroffen sind, dürfen keine Zivildienstpflichtigen zugewiesen werden.
@@ -161,10 +161,10 @@ zu leisten.
 (4) Der Landeshauptmann und die Bezirksverwaltungsbehörden haben bei der Vollziehung der Abs. 1 bis 3 mitzuwirken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12065688","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40007719","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
-§ 10. (1) Beantragt ein Zivildienstpflichtiger vor Erhalt des Zuweisungsbescheides selbst seine Zuweisung zu einer Einrichtung (§ 4) zwecks sofortiger Leistung des ordentlichen Zivildienstes, so hat der Bundesminister für Inneres die Zuweisung des Antragstellers zu einer Einrichtung unter Bedachtnahme auf § 9 Abs. 3 binnen Jahresfrist zu verfügen.
-(2) Beantragt ein Rechtsträger, der entsprechenden Bedarf angemeldet hat, die Zuweisung eines noch nicht zugewiesenen Zivildienstpflichtigen, dessen Zustimmung er nachweist, für eine Tätigkeit, die dessen Fähigkeiten entspricht, so hat der Bundesminister für Inneres diese Zuweisung mit einem Dienstantritt binnen Jahresfrist zu verfügen. Der Antrag ist abzuweisen, wenn ein entsprechender Zuweisungsbescheid für einen anderen Zivildienstpflichtigen bereits genehmigt worden ist oder wenn andere Erfordernisse des Zivildienstes entgegenstehen.
+§ 10. (1) (Anm.: aufgehoben durch BGBl. I Nr. 28/2000)
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 28/2000)
 (3) Der Bundesminister für Inneres hat Zivildienstpflichtige, die für eine weiterführende Ausbildung, etwa ein Hochschulstudium, in Betracht kommen, möglichst innerhalb von sechs Monaten nach Wirksamwerden der Zivildiensterklärung zum ordentlichen Zivildienst zuzuweisen.
 (4) Im übrigen hat die Bundesregierung dafür zu sorgen, daß genügend Zivildienstplätze zur Verfügung stehen, um zu gewährleisten, daß jeder Zivildienstpflichtige den ordentlichen Zivildienst längstens innerhalb von fünf Jahren ab Einbringung einer mängelfreien Zivildiensterklärung (§ 5 Abs. 4) antreten kann.
 
@@ -267,15 +267,6 @@ zu leisten.
 - 4. die bisherige Einrichtung von einem Streik oder einer Aussperrung betroffen wird oder
 - 5. den Interessen des Zivildienstes durch die Dienstleistung bei einer anderen Einrichtung besser entsprochen wird.
 
-## § 18a
-<!-- {"label":"§ 18a","id":"NOR12063479","since":"1992-06-01"} -->
-
-§ 18a. (1) Der Zivildienstleistende ist während des ordentlichen Zivildienstes vom Bundesminister für Inneres einem Grundlehrgang in der Dauer von drei Wochen zu unterziehen, soweit dies für die Leistung eines Zivildienstes gemäß den §§ 8a und 21 Abs. 1 erforderlich ist.
-(2) Der Bundesminister für Inneres hat die Durchführung des Grundlehrganges (Abs. 1) den Ländern zu übertragen. Stimmen diese einer Übertragung nicht zu, sind andere hiezu bereite und geeignete Rechtsträger von im § 21 Abs. 1 zweiter Satz genannten Einrichtungen mit der Durchführung des Grundlehrganges ganz oder zum Teil zu betrauen.
-(3) Die den Rechtsträgern durch die Ausbildung nach Abs. 2 erwachsenden Kosten sind diesen in sinngemäßer Anwendung des § 41 Abs. 2 zu ersetzen.
-(4) Der Bundesminister hat im Einvernehmen mit dem Hauptausschuß des Nationalrates die Art, den Umfang und die Dauer des Grundlehrganges unter Bedachtnahme auf Abs. 1 durch Verordnung festzusetzen.
-(5) Der Zivildienstleistende ist verpflichtet, am Grundlehrgang nach Abs. 1 und 4 teilzunehmen.
-
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12065692","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
 
@@ -373,7 +364,7 @@ Außerordentlicher Zivildienst
 (3) Fügt der Zivildienstleistende bei Erbringung der Dienstleistung einem Dritten einen Schaden zu, so ist, wenn er in Vollziehung der Gesetze handelt, das Amtshaftungsgesetz, BGBl. Nr. 20/1949, sonst im Verhältnis zwischen dem Zivildienstleistenden und dem Rechtsträger der Einrichtung das Dienstnehmerhaftpflichtgesetz anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12065697","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 25","id":"NOR40007659","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
 § 25. (1) Der Zivildienstleistende hat Anspruch auf:
 - 1. Pauschalvergütung (Grundvergütung und Zuschläge) - (§§ 25a bis 30),
@@ -384,7 +375,7 @@ Außerordentlicher Zivildienst
 - 6. Sicherung des Arbeitsplatzes (§ 35).
 (2) Der Zivildienstleistende hat in folgenden besonderen Fällen Anspruch auf Naturalleistungen:
 - 1. Unterbringung (§ 27 Abs. 1),
-- 2. Verpflegung (§ 28 Abs. 1),
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 28/2000),
 - 3. Bekleidung (§ 29 Abs. 1) und
 - 4. Reinigung der Bekleidung (§ 30 Abs. 1).
 Soweit nicht ausdrücklich anderes bestimmt ist, sind Geldleistungen an den Zivildienstleistenden nur insoweit zulässig, als es sich um den nachträglichen Ersatz nachweislich aufgewendeter Kosten handelt.
@@ -393,11 +384,11 @@ Soweit nicht ausdrücklich anderes bestimmt ist, sind Geldleistungen an den Zivi
 (5) Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Ansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12064615","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 25a","id":"NOR40007660","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
 § 25a. (1) Dem Zivildienstleistenden gebührt eine Pauschalvergütung (Grundvergütung und Zuschlag).
 (2) Die Höhe der monatlichen Pauschalvergütung (Grundvergütung und Zuschlag) bestimmt sich nach dem Gehalt einschließlich allfälliger Teuerungszulagen eines Beamten der Dienstklasse V, Gehaltsstufe 2, des Gehaltsgesetzes 1956, BGBl. Nr. 54, und beträgt
-- 1. für die Grundvergütung bei ordentlichem oder außerordentlichem Zivildienst 9,52 vH und
+- 1. für die Grundvergütung bei ordentlichem oder außerordentlichem Zivildienst 14,73 vH und
 - 2. für den Zuschlag zur Grundvergütung bei Einsätzen nach § 8a Abs. 6 und § 21 7,05 vH dieses Gehaltsansatzes.
 (3) Erstreckt sich der Anspruch nach Abs. 2 nur auf Bruchteile eines Monats, so steht er dem Zivildienstleistenden für jeden Kalendertag mit je einem Dreißigstel dieser Bruchteile zu. Das gilt jedoch nicht, wenn der Zivildienst bis längstens zum 5. des Monats angetreten wird, für die zwischen dem ersten und dem fünften liegenden Tage. In diesem Fall gebührt der Anspruch auch für diese Tage.
 
@@ -408,21 +399,12 @@ Soweit nicht ausdrücklich anderes bestimmt ist, sind Geldleistungen an den Zivi
 (2) Sofern bei der Berechnung nach Abs. 1 ein Betrag nicht auf einen vollen Schillingbetrag lautet, sind Bruchteile dieses Betrages auf den nächsten vollen Schillingbetrag aufzurunden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12063484","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 27","id":"NOR40007661","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
 § 27. (1) Der Bund oder der Rechtsträger der Einrichtung hat für die Unterbringung des Zivildienstleistenden zu sorgen,
 - 1. wenn für die täglichen Fahrten des Zivildienst leistenden die fahrplanmäßige Fahrzeit eines Massenbeförderungsmittels für die Strecke von dem seiner Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum Dienstort und zurück zusammen mehr als zwei Stunden beträgt - bei mehreren Wohnsitzen des Zivildienstleistenden (§ 66 der Jurisdiktionsnorm, RGBl. Nr. 111/1895) ist zur Bestimmung der Wegstrecke die jeweils nächstgelegene Wohnung heranzuziehen - oder
-- 2. wenn es die Art der Dienstleistung oder die des Einsatzes erfordert, zB bei internatsmäßig geführten Grundlehrgängen oder Einsätzen nach § 8a und § 21 Abs. 1.
+- 2. wenn es die Art der Dienstleistung oder die des Einsatzes erfordert, zB bei Einsätzen nach § 8a und § 21 Abs. 1.
 (2) Dauern die täglichen Fahrten des Zivildienstleistenden nach Abs. 1 Z 1 nicht mehr als zwei Stunden, so hat der Zivildienstleistende die eigene Wohnung zu benützen. In diesem Falle gebührt ihm eine Fahrtkostenvergütung nach § 31 Abs. 1 Z 7.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12065698","since":"1997-01-01"} -->
-
-§ 28. (1) Der Zivildienstleistende hat Anspruch
-auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilzunehmen, sofern nicht unter Berücksichtigung von Interessen des Zivildienstes oder von in der Person des Zivildienstpflichtigen gelegenen Gründen davon Ausnahmen zugelassen werden.
-(2) Der Rechtsträger der Einrichtung hat für die Verpflegung des Zivildienstleistenden durch einen Küchenbetrieb, durch Abschluß eines Vertrages mit einem Dritten oder durch Bereitstellung von Lebensmittel zu sorgen.
-(3) Ist es dem Rechtsträger nicht möglich, wegen Dienstverhinderung durch Krankheit des Zivildienstleistenden zur Gänze oder zum Teil für dessen Verpflegung zu sorgen, so hat er dem Zivildienstleistenden eine angemessene Abfindung zu gewähren. Für Dienstleistungsverhinderungen ab fünf Tagen gilt dies nur, wenn die Bezirksverwaltungsbehörde nach Prüfung gemäß § 39 Abs. 4 zustimmt.
-(4) Für die Zeit des Grundlehrganges (§ 18a Abs. 4) hat der Rechtsträger, dem die Durchführung von Grundlehrgängen übertragen worden ist (§ 18a Abs. 2), gegen Vergütung der ihm erwachsenden Kosten (§ 18a Abs. 3), für die Verpflegung der Grundlehrgangsteilnehmer zu sorgen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12064618","since":"1994-06-01"} -->
@@ -438,12 +420,12 @@ auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilz
 § 30. Der Bund oder der Rechtsträger hat für die Reinigung der Bekleidung der Zivildienstleistenden zu sorgen, wenn die Verschmutzung außergewöhnlich ist und auf die Art der Dienstleistung oder des Einsatzes zurückzuführen ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12065700","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40007662","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
 § 31. (1) Dem Zivildienstpflichtigen sind die notwendigen Fahrtkosten für folgende Reisen zu ersetzen:
 - 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle),
-- 1a. bei Antritt des Grundlehrganges die Anreise von der Einrichtung (Dienstverrichtungsstelle) zum Ort des Grundlehrganges,
-- 1b. bei Beendigung des Grundlehrganges die Rückreise auf der in Z 1a genannten Strecke,
+- 1a. (Anm.: aufgehoben durch BGBl. I Nr. 28/2000),
+- 1b. (Anm.: aufgehoben durch BGBl. I Nr. 28/2000),
 - 2. bei Beendigung des Zivildienstes die Rückreise auf der in Z 1 genannten Strecke,
 - 3. die bei Antritt und Beendigung einer Dienstfreistellung nach § 23a notwendige Hin- und Rückreise auf der in Z 1 genannten Strecke,
 - 4. vier Fahrten im Monat während des ordentlichen Zivildienstes in beliebiger Richtung auf der in Z 1 genannten Strecke, soweit im selben Monat nicht Z 2 oder Z 3 anzuwenden ist und sofern es die jeweiligen Erfordernisse des Zivildienstes sonst zulassen, daß der Zivildienstleistende seine Einrichtung verläßt,
@@ -455,7 +437,7 @@ auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilz
 (2) Notwendige Fahrtkosten im Sinne des Abs. 1 sind jene Kosten, die bei Benützung eines Massenbeförderungsmittels unter Bedachtnahme auf die den Zivildienstpflichtigen zumutbare sowie den dienstlichen Erfordernissen entsprechende Fahrtdauer den geringsten Aufwand verursachen. § 6 der Reisegebührenvorschrift 1955 ist sinngemäß anzuwenden.
 (3) Der Bundesminister für Inneres kann für die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen nach Anhörung des Zivildienstrates durch Verordnung Pauschalsätze und den Auszahlungstermin festlegen. Bei Festsetzung dieser Vergütungen ist auf Abs. 2 Bedacht zu nehmen.
 (4) Der Anspruch auf die pauschalierte Fahrtkostenvergütung nach Abs. 3 wird durch eine Dienstverhinderung infolge Krankheit oder eine Dienstfreistellung nach § 23a nicht berührt. Ist der Zivildienstleistende länger als einen Monat vom Dienst abwesend, hat der Bundesminister für Inneres die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum letzten des Monats, an dem der Zivildienstleistende den Dienst wieder antritt, einzustellen.
-(5) Sofern es im Interesse der Einfachheit und Zweckmäßigkeit gelegen ist, sind dem Zivildienstpflichtigen für die Fahrten nach Abs. 1 Z 1 bis 5 Fahrscheine (Gutscheine) für die Benützung der jeweils in Betracht kommenden Massenbeförderungsmittel (Abs. 2) zur Verfügung zu stellen. Werden Fahrscheine nicht zur Verfügung gestellt, sind die notwendigen Fahrtkosten in den Fällen des Abs. 1 Z 1, 1a, 1b, 3, 4 und 5 innerhalb von drei Tagen nach Beendigung der Reise bei der Einrichtung (Dienstverrichtungsstelle) nachzuweisen. Wird der Nachweis innerhalb der genannten Frist unterlassen, so erlischt der Anspruch auf Reisekostenvergütung.
+(5) Sofern es im Interesse der Einfachheit und Zweckmäßigkeit gelegen ist, sind dem Zivildienstpflichtigen für die Fahrten nach Abs. 1 Z 1 bis 5 Fahrscheine (Gutscheine) für die Benützung der jeweils in Betracht kommenden Massenbeförderungsmittel (Abs. 2) zur Verfügung zu stellen. Werden Fahrscheine nicht zur Verfügung gestellt, sind die notwendigen Fahrtkosten in den Fällen des Abs. 1 Z 1, 3, 4 und 5 innerhalb von drei Tagen nach Beendigung der Reise bei der Einrichtung (Dienstverrichtungsstelle) nachzuweisen. Wird der Nachweis innerhalb der genannten Frist unterlassen, so erlischt der Anspruch auf Reisekostenvergütung.
 (6) Die Reisekostenvergütung nach Abs. 1 Z 1 bis 5 ist, sofern nicht Fahrscheine (Gutscheine) zur Verfügung gestellt werden, innerhalb von zwei Monaten nach Beendigung der Reise auszuzahlen.
 (7) Dem Zivildienstleistenden, der in Gebieten eingesetzt ist, die nicht oder nur ungenügend mit öffentlichen Verkehrsmitteln versorgt werden, ist ein Fahrtkostenersatz für die nach Abs. 1 Z 1, 2, 3 und 4 durchgeführten Reisen in jener Höhe zu gewähren, wie sie bei Benützung eines Massenbeförderungsmittels (Abs. 2) gebühren würden. Die Frist für die Geltendmachung eines derartigen Anspruches richtet sich nach den Bestimmungen des Abs. 5.
 (8) Dem Zivildienstleistenden, der die Funktion eines Vertrauensmannes ausübt (§ 37c Abs. 1 und 2), gebührt für die von ihm nach § 37c Abs. 4 durchgeführten Reisen
@@ -588,17 +570,17 @@ zu wählen.
 (2) Nähere Bestimmungen über den Lichtbildausweis, insbesondere über äußere Form, aufzunehmende Daten und Gültigkeitsdauer, sind durch Verordnung des Bundesministers für Inneres zu erlassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12062066","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 38","id":"NOR40007663","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
 Abschnitt VI
 Pflichten des Rechtsträgers der Einrichtung und seine finanziellen
 Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 § 38. (1) Der Rechtsträger der Einrichtung hat zu sorgen, daß die seinen Einrichtungen zugewiesenen Zivildienstleistenden
 - 1. ausreichend über ihre Rechte und Pflichten belehrt werden,
-- 2. eingeschult und fortgebildet werden, soweit dies für die ordnungsgemäße Leistung des ordentlichen Zivildienstes erforderlich ist,
-- 3. einem Grundlehrgang unterzogen werden, soweit sich der Rechtsträger hiezu im Sinne von § 18a Abs. 2 bereit erklärt hat, oder
-- 4. bei Nichtzutreffen der Z 3 angewiesen werden, an einem vom Bundesministerium für Inneres für solche Fälle veranstalteten Lehrgang teilzunehmen.
-(2) Falls der Rechtsträger der Einrichtung seiner Verpflichtung nach Abs. 1 Z 3 und 4 nicht nachkommt, geht diese - unbeschadet der Verantwortlichkeit des Rechtsträgers nach § 67 - auf den Bundesminister für Inneres über.
+- 2. eingeschult und fortgebildet werden, soweit dies für die ordnungsgemäße Leistung des ordentlichen Zivildienstes erforderlich ist.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 28/2000)
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 28/2000)
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 28/2000)
 (3) Der Rechtsträger hat vorzusorgen, daß die Zivildienstleistenden im Rahmen des Zuweisungsbescheides und des § 22 Abs. 5 im Sinne des § 3 angemessen beschäftigt werden.
 (4) Die Verpflichtung des Rechtsträgers der Einrichtung, für den Schutz des Lebens, der Gesundheit und der Sittlichkeit der Zivildienstleistenden bei Ausübung ihres Dienstes vorzusorgen, richtet sich nach den Rechtsvorschriften für diejenigen Personen, die bei der Einrichtung mit im wesentlichen gleichartigen Dienstleistungen beschäftigt sind.
 (5) Der Rechtsträger der Einrichtung hat dem Bundesministerium für Inneres und dem Zivildienstleistenden bekanntzugeben, welche Personen als Vorgesetzte des Zivildienstleistenden fungieren. Der Vorgesetzte ist vom Rechtsträger ausreichend über seine Rechte und Pflichten zu informieren.
@@ -622,13 +604,13 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 § 40. Der Rechtsträger der Einrichtung hat den Organen der zuständigen Überwachungsbehörden (§ 55) Einblick in die Durchführung des Zivildienstes zu gewähren und ihnen alle erforderlichen Auskünfte kostenlos zu erteilen, die es der Behörde ermöglichen, die Einhaltung der dem Zivildienstleistenden und dem Rechtsträger der Einrichtung obliegenden Pflichten (§§ 22, 23, 23a, 23b, 38 und 39) zu überwachen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12067043","since":"1999-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
+<!-- {"label":"§ 41","id":"NOR40007664","since":"2000-06-01"} -->
 
-§ 41. (1) Der Rechtsträger der Einrichtung hat dem Bund eine angemessene, den Wert der Dienstleistung für den Rechtsträger berücksichtigende Vergütung zu leisten; diese hat mindestens 1 228 S für jeden Monat der Dienstleistung eines der Einrichtung zum ordentlichen Zivildienst zugewiesenen Zivildienstpflichtigen zu betragen. Dies gilt nicht für den Monat, in dem der Zivildienstpflichtige am Grundlehrgang teilnimmt.
+§ 41. (1) Der Rechtsträger der Einrichtung hat dem Bund eine angemessene, den Wert der Dienstleistung für den Rechtsträger berücksichtigende Vergütung zu leisten; diese hat mindestens 1 228 S für jeden Monat der Dienstleistung eines der Einrichtung zum ordentlichen Zivildienst zugewiesenen Zivildienstpflichtigen zu betragen.
 (2) Der Bund hat folgenden Rechtsträgern die Kosten zu ersetzen, die diesen durch nachstehend angeführte Leistungen erwachsen:
-- 1. Den Rechtsträgern nach § 4 Abs. 1 für Leistungen nach § 27 Abs. 1, § 28 Abs. 2 und 3, § 29 Abs. 1, § 30, § 37c Abs. 3 lit. d und § 38 Abs. 1 Z 1 und 2 sowie
-- 2. den Rechtsträgern nach § 18a Abs. 2 für Leistungen nach § 18a Abs. 3 und § 28 Abs. 2 und 4.
-(3) Der Bund hat mit den anderen Rechtsträgern über die sich aus den Abs. 1 und 2 ergebenden gegenseitigen finanziellen Beziehungen Verträge nach bürgerlichem Recht abzuschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig. Für Leistungen nach § 38 Abs. 1 Z 1 und 2 ist ein Pauschalbetrag von 300 S je Zivildienstleistendem vorzusehen.
+1. Den Rechtsträgern nach § 4 Abs. 1 für Leistungen nach § 27 Abs. 1, § 29 Abs. 1, § 30, § 37c Abs. 3
+lit. d und § 38 Abs. 1 Z 1 und 2. 2. (Anm.: aufgehoben durch BGBl. I Nr. 28/2000)
+(3) Der Bund hat mit den anderen Rechtsträgern über die sich aus den Abs. 1 und 2 ergebenden gegenseitigen finanziellen Beziehungen Verträge nach bürgerlichem Recht abzuschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig. Der Bundesminister für Inneres ist ermächtigt, für Leistungen nach § 38 Abs. 1 Z 1 und 2, die von den Rechtsträgern der in § 8 Abs. 1 genannten Einrichtungen erbracht wurden, mit Verordnung einen Pauschalbetrag je Zivildienstleistenden vorzusehen. Die Höhe dieses Pauschalbetrages ist nach Maßgabe des zur Gewährleistung einer ordnungsgemäßen Leistung des ordentlichen Zivildienstes durchschnittlich erforderlichen Belehrung, Schulung und Fortbildung notwendigen Aufwandes festzusetzen. Die Auszahlung hat jährlich zu erfolgen.
 (4) Die Höhe der Vergütung nach Abs. 1 ist auf jeden Fall vor der Zuweisung des Zivildienstpflichtigen zu vereinbaren.
 (5) Der Bundesminister für Inneres kann durch Verordnung Grundsätze festlegen, nach denen bei der Bestimmung der Höhe der Vergütungen nach den Abs. 1 und 2 sowie bei der Pauschalierung nach Abs. 3 vorzugehen ist. Diese Verordnung hat insbesondere zu enthalten:
 - 1. Die Kriterien, die für die Bestimmung des Wertes nach Abs. 1 zweiter Satz maßgeblich sind,
@@ -758,13 +740,13 @@ Finanzielle Gebarung des Bundes
 (2) Der Bundesminister für Inneres hat dem Nationalrat erstmals im Jahre 1993 und in der Folge jeweils nach zwei Jahren über den Zivildienst und die mit ihm zusammenhängende finanzielle Gebarung in den abgelaufenen zwei Kalenderjahren Bericht zu erstatten. Dieser Bericht ist bis spätestens 15. April des dem Berichtszeitraum folgenden Jahres vorzulegen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR12064629","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 57a","id":"NOR40007665","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
 Abschnitt IXa
 Verwendung personenbezogener Daten
 § 57a. (1) Der Bundesminister für Inneres darf personenbezogene Daten nur verwenden, wenn das zur Vollziehung des Zivildienstgesetzes erforderlich ist. Er darf insbesondere die hiefür nötigen Daten von Zivildienstwerbern und Zivildienstpflichtigen sowie von Rechtsträgern und Einrichtungen ermitteln, verarbeiten und benützen, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
 (2) Der Bundesminister für Inneres ist ermächtigt, an die in Abs. 3 genannten Empfänger folgende Daten zu übermitteln, soweit dies für die Erfüllung der diesen Empfängern jeweils übertragenen Aufgaben erforderlich ist:
-Name, Geburtsdatum, Geburtsort und Adresse des Zivildienstwerbers und des Zivildienstpflichtigen (Stammdatensatz), Daten des Bescheides gemäß § 5 Abs. 4 und 5 sowie des Zuweisungsbescheides, Dauer des Zivildienstes und Art der vom Zivildienstleistenden zu erbringenden Tätigkeiten, Datum des Dienstantritts beim Grundlehrgang sowie Bezeichnung und Adresse von Rechtsträgern und Einrichtungen.
+Name, Geburtsdatum, Geburtsort und Adresse des Zivildienstwerbers und des Zivildienstpflichtigen (Stammdatensatz), Daten des Bescheides gemäß § 5 Abs. 4 und 5 sowie des Zuweisungsbescheides, Dauer des Zivildienstes und Art der vom Zivildienstleistenden zu erbringenden Tätigkeiten, Bezeichnung und Adresse von Rechtsträgern und Einrichtungen.
 (3) Die Empfänger der Daten sind:
 - 1. die Rechtsträger und ihre Einrichtungen;
 - 2. die Landeshauptmänner, Bezirksverwaltungsbehörden und Bundespolizeidirektionen;
@@ -826,9 +808,9 @@ Nichtbefolgen einer Weisung
 - 6. die Begehung einer gerichtlich strafbaren Handlung anordnet.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12065705","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 65","id":"NOR40007666","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
-§ 65. Ein Zivildienstleistender, der sonst eine der in den §§ 8a Abs. 4, 18a Abs. 5, 22, 23 und 23c sowie 29 Abs. 4 festgelegten Dienstpflichten verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+§ 65. Ein Zivildienstleistender, der sonst eine der in den §§ 8a Abs. 4, 22, 23 und 23c sowie 29 Abs. 4 festgelegten Dienstpflichten verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12065706","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
@@ -917,12 +899,13 @@ Nichtbefolgen einer Weisung
 (2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR12067044","since":"1998-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
+<!-- {"label":"§ 76b","id":"NOR40007667","since":"2000-06-01","amended_by":"BGBl. I Nr. 28/2000"} -->
 
 § 76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. § 23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
 (2) (Verfassungsbestimmung) § 2 Abs. 2 und 4 zweiter Satz sowie § 76a sind auch auf vor dem 1. Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
 (3) Die Anerkennung von Trägern gemäß § 12b Abs. 3 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 29/1998, verliert mit Ablauf des 31. Dezember 1997 ihre Gültigkeit. Zivildienstpflichtige, die ihren Dienst vor diesem Zeitpunkt begonnen haben, können ihn nach den bisher geltenden Bedingungen mit der Wirkung des § 12b Abs. 3 beenden; ein Kostenersatz nach § 12b Abs. 5 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 29/1998, kann für die gesamte Dauer der Dienstleistung gewährt werden.
 (4) Die mit Rechtsträgern von Einrichtungen abgeschlossenen Verträge verlieren mit Ablauf des 31. Dezember 1998 insoweit ihre Gültigkeit, als sie den Erfordernissen des § 41 Abs. 1 und 3 nicht entsprechen. Neu abzuschließende Verträge haben diesen Erfordernissen bereits ab 1. Jänner 1998 zu entsprechen.
+(5) Die mit Rechtsträgern gemäß § 41 Abs. 3 abgeschlossenen Verträge verlieren mit dem Ablauf des 31. Mai 2000 insoweit ihre Gültigkeit, als sie § 41 Abs. 2 nicht entsprechen.
 
 ## § 76c
 <!-- {"label":"§ 76c","id":"NOR40007668","since":"2000-05-24","amended_by":"BGBl. I Nr. 28/2000"} -->
