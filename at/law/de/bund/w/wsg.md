@@ -38,6 +38,14 @@ language_status: "official"
 **Zumutbarkeit geförderter Arbeiten**
 § 40. Im Falle einer Förderung nach diesem Bundesgesetz finden die Bestimmungen des § 4 Abs. 4 und des § 8 Abs. 2 und 3 Mietrechtsgesetz auch auf Objekte Anwendung, für die sie nach § 1 Abs. 4 Mietrechtsgesetz nicht gelten würden.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR12149477","since":"1990-08-01","amended_by":"BGBl. Nr. 460/1990"} -->
+
+**Gebührenbefreiung**
+§ 42. (1) Die durch dieses Bundesgesetz unmittelbar veranlaßten Schriften und die nach dem Finanzierungsplan zur Finanzierung einer nach diesem Bundesgesetz geförderten Bauführung erforderlichen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
+(2) Wird die Zahlung von Annuitäten- oder Zinsenzuschüssen gemäß § 23 eingestellt, so werden in diesem Zeitpunkt die nach Abs. 1 zunächst gebührenbefreiten Rechtsgeschäfte gebührenpflichtig.
+(3) Eingaben, Amtshandlungen und Rechtsgeschäfte, die durch die Finanzierung von Objekten veranlaßt sind, die im Rahmen einer auf Grund landesgesetzlicher Vorschriften vorgenommenen Wohnhaussanierung gefördert werden, sind von den Gerichtsgebühren befreit; bei Wohnungen ist zur Inanspruchnahme der Gebührenbefreiung überdies Voraussetzung, daß die Nutzfläche 150 m2 nicht übersteigt.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161770","since":"1988-07-30"} -->
 
