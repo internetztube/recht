@@ -117,13 +117,6 @@ Ehe zur Eröffnung der Leiche geschritten wird, ist, um deren Identität außer 
 Die zur Aufnahme des Augenscheines beigezogenen Sanitätspersonen sind verpflichtet, die Untersuchung mit aller Vorsicht und Behutsamkeit, Aufmerksamkeit, Ordnung und mit der strengsten Gewissenhaftigkeit genau nach den Grundsätzen und Regeln der Wissenschaft vorzunehmen, dabei keinen Umstand, der nur irgend zur Aufklärung des Thatbestandes beitragen kann, unberücksichtiget zu lassen.
 Daher können zu diesem Zwecke die Sachverständigen verlangen, daß ihnen aus den Acten oder durch Vernehmung von Zeugen die nöthigen Aufklärungen über, von ihnen bestimmt zu bezeichnende Puncte gegeben werden. Insbesondere sind Wunden und andere äußere Spuren erlittener Gewaltthätigkeit nach ihrer Zahl und Beschaffenheit genau zu verzeichnen, die Mittel und Werkzeuge, durch welche sie veranlaßt wurden oder werden konnten, anzugeben, und die etwa vorgefundenen, möglicher Weise gebrauchten Werkzeuge mit den vorhandenen Verletzungen zu vergleichen.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12019668","since":"1855-02-13"} -->
-
-**§. 13.**
-Von den, die gerichtliche Todtenbeschau vornehmenden Aerzten hat der Gerichts- oder Amtsarzt, und wenn nur zwei andere Aerzte beigezogen werden, der ältere von beiden, und wenn die Beschau von einem Arzte und einem Wundarzte vorgenommen wird, jener die Untersuchung in medicinischer Hinsicht zu ordnen und zu leiten, und zunächst den aufgenommenen Thatbefund und zwar während der Untersuchung und in keinem Falle erst nach bereits vorgenommenen Augenscheine in derselben Ornung, in welcher jener sich ergibt, zu Protokoll zu dictiren; der zweite Sachverständige dagegen hat für die Herbeischaffung der nöthigen Instrumente zu sorgen, die Eröffnung der Leiche selbst vorzunehmen, und nach deren Beendigung den Leichnam wieder in Ordnung zu bringen, dann aber auch den Thatbefund mit zu bestätigen, und in dem Falle, als er die wahrgenommenen Thatsachen anders angeben zu müssen vermeint als der erste Sachverständige, seinen abweichenden Befund zu Protokoll zu geben.
-In dem Falle, als die beiden Sachverständigen die von ihnen wahrgenommenen Thatsachen abweichend darstellen zu müssen glauben, ist nach Thunlichkeit schon bei der Aufnahme des Thatbefundes ein dritter Arzt oder Wundarzt beizuziehen, oder nach §. 21 vorzugehen.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12019669","since":"1855-02-13"} -->
 
