@@ -100,19 +100,20 @@ Leistungen
 (3) Der Bezug von Leistungen nach dem Karenzgeldgesetz schließt den Anspruch auf Leistungen nach diesem Bundesgesetz aus.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR12112581","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR12117817","since":"1999-08-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
-Abschnitt 1
-Arbeitslosengeld
-Voraussetzungen des Anspruches
+**Abschnitt 1**
+**Arbeitslosengeld**
+**Voraussetzungen des Anspruches**
 § 7. (1) Anspruch auf Arbeitslosengeld hat, wer
 - 1. der Arbeitsvermittlung zur Verfügung steht,
 - 2. die Anwartschaft erfüllt und
 - 3. die Bezugsdauer noch nicht erschöpft hat.
 (2) Der Arbeitsvermittlung steht zur Verfügung, wer eine Beschäftigung aufnehmen kann und darf (Abs. 3) und arbeitsfähig (§ 8), arbeitswillig (§ 9) und arbeitslos (§ 12) ist.
-(3) Eine Beschäftigung aufnehmen kann und darf, wer
-- 1. sich zur Aufnahme und Ausübung einer auf dem Arbeitsmarkt üblicherweise angebotenen, den gesetzlichen und kollektivvertraglichen Vorschriften entsprechenden zumutbaren versicherungspflichtigen Beschäftigung bereithält und
-- 2. wem die Ausübung einer unselbständigen Beschäftigung auf Grund der gesetzlichen Vorschriften nicht verwehrt ist.
+(3) Eine Beschäftigung aufnehmen kann und darf eine Person,
+- 1. die sich zur Aufnahme und Ausübung einer auf dem Arbeitsmarkt üblicherweise angebotenen, den gesetzlichen und kollektivvertraglichen Vorschriften entsprechenden zumutbaren versicherungspflichtigen Beschäftigung bereithält,
+- 2. der die Ausübung einer unselbständigen Beschäftigung auf Grund der gesetzlichen Vorschriften nicht verwehrt ist und
+- 3. die nicht den Tatbestand des § 34 Abs. 3 Z 2 des Fremdengesetzes 1997 (FrG), BGBl. I Nr. 75, unter Berücksichtigung des § 34 Abs. 4 FrG erfüllt.
 (4) Von der Voraussetzung der Arbeitsfähigkeit ist bei Arbeitslosen abzusehen, denen Maßnahmen der beruflichen Rehabilitation gewährt wurden, die das Ziel dieser Maßnahmen (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes) erreicht und die erforderliche Anwartschaft nach dieser Maßnahme zurückgelegt haben.
 
 ## Art. 2 § 8
@@ -731,17 +732,6 @@ Voraussetzungen des Anspruches
 (3) Notlage liegt vor, wenn dem Arbeitslosen die Befriedigung der notwendigen Lebensbedürfnisse unmöglich ist.
 (4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb dreier Jahre nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Karenzgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5.
 (5) Der Anspruch auf Karenz(urlaubs)geld ist erschöpft, wenn das Höchstausmaß erreicht ist. Der Anspruch auf Karenz(urlaubs)geld gilt auch als erschöpft, wenn nach Beendigung des Bezuges von Karenz(urlaubs)geld wegen Aufnahme eines Dienstverhältnisses das Dienstverhältnis vor Erfüllung der Anwartschaft endet. Der Anspruch auf Karenz(urlaubs)geld gilt weiters als erschöpft, wenn die Voraussetzungen für den Bezug von Karenz(urlaubs)geld deshalb weggefallen sind, weil die Pflege bzw. Betreuung des Kindes rechtlich oder faktisch unmöglich ist.
-
-## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR12115106","since":"1998-04-01"} -->
-
-§ 34. (1) Voraussetzung für den Anspruch auf Notstandshilfe ist, daß der (die) Arbeitslose
-- 1. in den letzten zehn Jahren vor Geltendmachung des Anspruches auf Arbeitslosengeld oder Karenzurlaubsgeld bzw. Karenzgeld arbeitslosenversicherungspflichtige Beschäftigungen von 416 Wochen nachweist oder
-- 2. bei Geltendmachung des Anspruches auf Arbeitslosengeld oder Karenzurlaubsgeld bzw. Karenzgeld vor Vollendung des 25. Lebensjahres die Schulpflicht zumindest zur Hälfte im Bundesgebiet erfüllt und auch beendet hat oder
-- 3. in Österreich geboren wurde oder
-- 4. vor Geltendmachung des Anspruches auf Arbeitslosengeld oder Karenzurlaubsgeld bzw. Karenzgeld zumindest die halbe Lebenszeit den Hauptwohnsitz bzw. ordentlichen Wohnsitz im Sinne der jeweils geltenden Vorschriften in Österreich gehabt hat.
-(2) Bei der Anwendung des Abs. 1 Z 1 sind anwartschaftsbegründende Zeiten gemäß § 14 Abs. 4 und 5 wie arbeitslosenversicherungspflichtige Beschäftigungszeiten zu behandeln.
-(3) Die Frist von zehn Jahren gemäß Abs. 1 Z 1 verlängert sich um Zeiten des Bezuges von Karenz(urlaubs)geld und Teilzeitbeihilfe.
 
 ## Art. 2 § 35
 <!-- {"label":"Art. 2 § 35","id":"NOR12098201","since":"1993-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
