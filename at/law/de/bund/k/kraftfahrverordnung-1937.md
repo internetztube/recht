@@ -13,7 +13,7 @@ language_status: "official"
 # Kraftfahrverordnung 1937
 
 ## Anl. 18
-<!-- {"label":"Anl. 18","id":"NOR40084139","since":"1937-04-15"} -->
+<!-- {"label":"Anl. 18","id":"NOR40252264","since":"1938-03-03","amended_by":"BGBl. Nr. 61/1938"} -->
 
 **Anlage 18.**
 Verzeichnis der dem zwischenstaatlichen Übereinkommen über den Verkehr von Kraftfahrzeugen beigetretenen Staaten und der zwischenstaatlich festgesetzten Unterscheidungszeichen (§ 81, Absatz 3, und § 84, Absatz 1).
@@ -52,12 +52,20 @@ Die Unterscheidungsbuchstaben für die verschiedenen Staaten und Gebiete sind fo
 | Goldküste, Nördliches Aschantigebiet und Togogebiet unter britischem Mandat | W A C |
 | Griechenland | G R |
 | Großbritannien und Nordirland | G B |
+| Aden | ADN |
 | – Insel Aurigny | G B A |
+| Britisch Honduras | BH |
+| Britisch-Nordborneo | SNB |
+| Britisch-Somaliland (Protektorat) | SP |
 | – Gibraltar | G B Z |
 | – Guernesen | G B G |
 | – Jersey | G B J |
 | – Malta | G B Y |
 | – Man | G B M |
+| Die Insel Mauritius | MS |
+| Neufundland | NF |
+| Die Seychellen Inseln | SY |
+| Die Inseln Trinidad und Tobago | TD |
 | Guatemala | G |
 | Haiti | R H |
 | Hong-Kong | H K |
