@@ -216,6 +216,13 @@ Erste und spätere Planstelle.
 (3) Der Richter wird auf Grund eines Bewerbungsgesuches nach Einholung von Besetzungsvorschlägen der Personalsenate ernannt.
 (4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder eines Beschlusses nach § 90 dieses Bundesgesetzes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR12094578","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
+
+Ernennungserfordernisse.
+§ 26. (1) Zum Richter kann nur ernannt werden, wer die für den richterlichen Vorbereitungsdienst vorgesehenen Aufnahmeerfordernisse erfüllt, die Richteramtsprüfung bestanden und eine vierjährige Rechtspraxis im richterlichen Vorbereitungsdienst oder in einer der im § 15 genannten Verwendungen zurückgelegt hat. Bei der Berechnung der Dauer der Rechtspraxis im richterlichen Vorbereitungsdienst nach bestandener Richteramtsprüfung oder in einer der im § 15 genannten Verwendungen ist die Vorschrift des § 13 sinngemäß anzuwenden.
+(2) Die ordentlichen Professoren der rechtswissenschaftlichen Fakultät einer inländischen Universität, die für die im § 16 Abs. 4 Z. 1 bis 4 angeführten Fächer ernannt sind, können auch ohne die Erfordernisse nach Abs. 1 zu Richtern ernannt werden.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12094579","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
 
