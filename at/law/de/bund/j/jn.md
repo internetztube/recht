@@ -120,6 +120,19 @@ Ein Richter kann in bürgerlichen Rechtssachen abgelehnt werden:
 (3) Die wegen Besorgnis der Befangenheit ablehnende Partei hat die vom Richter bestrittenen Ablehnungsgründe glaubhaft zu machen. Wird ein Richter wegen Besorgnis der Befangenheit abgelehnt, bei welchem die Partei vor der Ablehnung sich bereits in eine Verhandlung eingelassen oder Anträge gestellt hat, so ist von der Partei auch glaubhaft zu machen, dass der Ablehnungsgrund erst später entstanden oder ihr erst später bekannt geworden ist.
 (4) Von der Partei behauptete Ausschließungsgründe sind stets von amtswegen festzustellen.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR12020800","since":"1933-08-10","amended_by":"BGBl. Nr. 346/1933"} -->
+
+**§ 24.**
+(1) Über die Ablehnung wird ohne mündliche Verhandlung durch Beschluß entschieden, doch können vor der Beschlußfassung alle zur Aufklärung nötig erscheinenden Erhebungen und Einvernehmungen angeordnet werden.
+(2) Gegen die Stattgebung der Ablehnung findet kein Rechtsmittel, gegen die Zurückweisung der Rekurs an das zunächst übergeordnete Gericht statt.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12020801","since":"1933-08-10","amended_by":"BGBl. Nr. 346/1933"} -->
+
+**§ 25.**
+Ein abgelehnter Richter hat bis zur rechtskräftigen Erledigung des Ablehnungsantrages alle Handlungen vorzunehmen, die keinen Aufschub gestatten; er hat ferner, wenn die Ablehnung offenbar unbegründet ist und die Absicht vermuten läßt, den Prozeß zu verschleppen, auch eine begonnene Verhandlung fortzusetzen, darf jedoch die Endentscheidung vor rechtskräftiger Zurückweisung der Ablehnung nicht fällen (§ 415 Z P. O.). Wird der Ablehnung stattgegeben, so sind die vom abgelehnten Richter vorgenommenen Prozeßhandlungen nichtig und, soweit erforderlich, aufzuheben.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12020802","since":"1898-01-01"} -->
 
