@@ -246,7 +246,7 @@ gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit;
 - 3. Ansuchen um die Verleihung der österreichischen Staatsbürgerschaft;
 - 4. Ansuchen um Bewilligung, ausländische Orden
 anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschließlich jener für gewerbliche Unternehmungen;
-- 5. Patentanmeldungen;
+- 5. Patent- und Gebrauchsmusteranmeldungen;
 - 6. Ansuchen um Erlaß (wie Nachsicht, Entlassung aus der Gesamtschuld) von Geldleistungen, die auf einem öffentlich-rechtlichen Verpflichtungsgrund beruhen, wenn die Höhe des begehrten Erlasses insgesamt 20 000 S übersteigt;
 - 7. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
 (3) Der erhöhten Eingabengebühr von 240 S
