@@ -207,9 +207,9 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 (2) Ist nach dem Gesellschaftsvertrage jeder Geschäftsführer für sich allein zur Geschäftsführung berufen, so muß, wenn einer unter ihnen gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, dieselbe unterbleiben, es sei denn, daß der Gesellschaftsvertrag etwas anderes bestimmt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12038608","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 22","id":"NOR12039464","since":"1998-07-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 22. (1) Die Geschäftsführer haben Sorge zu tragen, daß die erforderlichen Bücher der Gesellschaft geführt werden.
+§ 22. (1) Die Geschäftsführer haben dafür zu sorgen, daß ein Rechnungswesen und ein internes Kontrollsystem geführt werden, die den Anforderungen des Unternehmens entsprechen.
 (2) Jedem Gesellschafter sind ohne Verzug nach Aufstellung des Jahresabschlusses samt Lagebericht und des Konzernabschlusses samt Konzernlagebericht Abschriften zuzusenden. Er kann innerhalb von vierzehn Tagen vor der zur Prüfung des Jahresabschlusses berufenen Versammlung der Gesellschafter oder vor Ablauf der für die schriftliche Abstimmung festgesetzten Frist in die Bücher und Schriften der Gesellschaft Einsicht nehmen. Eine Bestimmung, daß den Gesellschaftern das Einsichtsrecht nicht zustehe, oder daß es innerhalb einer kürzeren Frist auszuüben oder sonstigen Beschränkungen unterworfen sei, darf in den Gesellschaftsvertrag nur aufgenommen werden, wenn ein Aufsichtsrat zu bestellen ist.
 (3) Ist das Einsichtsrecht der Gesellschafter gemäß Abs. 2 ausgeschlossen, die hiefür bestehende gesetzliche Frist verkürzt oder sonstigen Beschränkungen unterworfen worden, so sind der Lagebericht, der Vorschlag der Geschäftsführer für die Gewinnverteilung, der Prüfungsbericht und der Konzernprüfungsbericht jedem Gesellschafter unverzüglich zuzusenden.
 
@@ -297,10 +297,11 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 § 30. Der Aufsichtsrat besteht aus drei Mitgliedern. Es können auch mehr Mitglieder bestellt werden, soweit dies nicht einer Regelung der Mitgliederzahl im Gesellschaftsvertrag widerspricht.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40256043","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 30a","id":"NOR12039465","since":"1998-07-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 30a. (1) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Gesellschaften mit beschränkter Haftung und Aktiengesellschaften Aufsichtsratsmitglied ist.
-(2) Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens (§ 115) oder eines Kreditinstituts, die mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat.
+§ 30a. (1) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Gesellschaften mit beschränkter Haftung und Aktiengesellschaften Aufsichtsratsmitglied ist. Weiters kann nicht Vorsitzender oder Stellvertreter des Vorsitzenden sein, wer eine solche Position bereits in fünf Gesellschaften mit beschränkter Haftung oder Aktiengesellschaften innehat.
+(2) Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder eines Kreditinstituts, das mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet; dies gilt sinngemäß für die Position des Vorsitzenden oder Stellvertreters. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als
+20 Aufsichtsratssitze innehat.
 (3) Sitze, die dieselbe Person in den Aufsichtsräten von Gesellschaften mit beschränkter Haftung und von Aktiengesellschaften innehat, sind zusammenzurechnen.
 (4) Ein Geschäftsführer einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten in Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind (§ 115).
 (5) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.

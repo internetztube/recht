@@ -681,10 +681,10 @@ Beteiligung am Gewinn gewährt werden, die in einem Anteil am Jahresüberschuß 
 (2) Der Jahresbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrats mündlich zu erläutern; sie sind jedem Aufsichtsratsmitglied auszuhändigen. Die Sonderberichte sind schriftlich oder mündlich zu erstatten. '
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12027327","since":"1966-01-01"} -->
+<!-- {"label":"§ 82","id":"NOR12039576","since":"1998-07-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 82. Buchführung
-Der Vorstand hat dafür zu sorgen, daß die erforderlichen Handelsbücher geführt werden.
+**Rechnungswesen**
+§ 82. Der Vorstand hat dafür zu sorgen, daß ein Rechnungswesen und ein internes Kontrollsystem geführt werden, die den Anforderungen des Unternehmens entsprechen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12027328","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
@@ -718,16 +718,19 @@ Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist 
 Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertreter.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40269130","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 86","id":"NOR12039577","since":"1998-07-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 **ZWEITER ABSCHNITT**
 **Aufsichtsrat**
-**§ 86. Zusammensetzung des Aufsichtsrats**
-(1) Der Aufsichtsrat besteht aus drei Mitgliedern. Die Satzung kann eine höhere Zahl festsetzen. Die Höchstzahl der Aufsichtsratsmitglieder beträgt bei Gesellschaften mit einem Grundkapital
-bis zu 5,000.000 S sieben,
-von mehr als 5,000.000 S zwölf,
-von mehr als 50,000.000 S zwanzig.
-(2) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Aktiengesellschaften und Gesellschaften mit beschränkter Haftung Aufsichtsratsmitglied ist. Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder eines Kreditinstitutes, die mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat. Sitze, die dieselbe Person in den Aufsichtsräten von Aktiengesellschaften und von Gesellschaften mit beschränkter Haftung innehat, sind zusammenzurechnen.
+§ 86. Zusammensetzung des Aufsichtsrats
+(1) Der Aufsichtsrat besteht aus drei Mitgliedern. Die Satzung
+kann eine höhere Zahl festsetzen. Die Höchstzahl der
+Aufsichtsratsmitglieder beträgt bei Gesellschaften mit einem
+Grundkapital
+bis zu ........... 5,000.000 S .... sieben,
+von mehr als ..... 5,000.000 S .... zwölf,
+von mehr als .... 50,000.000 S .... zwanzig.
+(2) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Aktiengesellschaften und Gesellschaften mit beschränkter Haftung Aufsichtsratsmitglied ist. Weiters kann nicht Vorsitzender oder Stellvertreter des Vorsitzenden sein, wer eine solche Position bereits in fünf Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung innehat. Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder eines Kreditinstituts, das mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet; dies gilt sinngemäß für die Position des Vorsitzenden oder Stellvertreters. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat. Sitze, die dieselbe Person in den Aufsichtsräten von Aktiengesellschaften und von Gesellschaften mit beschränkter Haftung innehat, sind zusammenzurechnen.
 (3) Ein Vorstandsmitglied einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten von Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind.
 (4) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
 
