@@ -234,6 +234,14 @@ Der Antrag muß bis längstens 1. August 1997 bei der Sozialversicherungsanstalt
 § 21f. (1) Die §§ 12 Abs. 1 und 20 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2001 treten mit 1. Jänner 2002 in Kraft.
 (2) Schillingbeträge, die am 31. Dezember 2001 zur Bemessung einer (künftigen) Geldleistung beim Versicherungsträger (beim Hauptverband) gespeichert sind, sind mit Wirksamkeit vom 1. Jänner 2002 in Euro umzurechnen.
 
+## § 21g
+<!-- {"label":"§ 21g","id":"NOR40026546","since":"2002-01-05","amended_by":"BGBl. I Nr. 5/2002"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 5/2002 (12. Novelle)**
+§ 21g. Es treten in Kraft:
+- 1. mit 1. Jänner 2002 § 2 Abs. 2 in der Fassung der Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2002;
+- 2. rückwirkend mit 11. November 1998 (Anm.: richtig: mit 1. Jänner 2000) § 2 Abs. 2 in der Fassung der Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2002.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
