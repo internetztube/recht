@@ -132,6 +132,16 @@ B. Dauer und Art der Ausbildung.
 
 § 22. Nähere Vorschriften über die Durchführung der Prüfungen, ferner über die Zusammensetzung der Prüfungskommission, die Abstimmung, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann, schließlich über die Form und den Inhalt eines Diplomes, eines Abgangszeugnisses und eines Zeugnisses über eine mit Erfolg abgelegte Ergänzungsprüfung sind nach Maßgabe der Erfordernisse des Berufes eines psychiatrischen Krankenpflegers (einer psychiatrischen Krankenschwester) vom Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht durch Verordnung zu erlassen.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12130843","since":"1975-09-01"} -->
+
+4. Hauptstück
+Berufsbezeichnungen.
+§ 23. Im Sinne der Bestimmungen des § 15 Abs. 2 sind als Berufsbezeichnungen zu führen:
+- a) "Diplomierte Krankenschwester" - "Diplomierter Krankenpfleger" (§ 5 Abs. 1);
+- b) "Diplomierte Kinderkranken- und Säuglingsschwester" - "Diplomierter Kinderkranken- und Säuglingspfleger" (§ 5 Abs. 2);
+- c) "Diplomierte psychiatrische Krankenschwester" - ''Diplomierter psychiatrischer Krankenpfleger" (§ 5 Abs. 3).
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12130860","since":"1973-09-01","amended_by":"BGBl. Nr. 197/1973"} -->
 
