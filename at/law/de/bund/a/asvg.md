@@ -677,6 +677,14 @@ language_status: "official"
 - 3. bei der Bestellung der Dienstgebervertreter in den Verwaltungskörpern der Anstalt hat das Bundesministerium für soziale Verwaltung das Einvernehmen mit dem Bundesministerium für Finanzen, der Landeshauptmann das Einvernehmen mit der Finanzlandesbehörde herzustellen. Kommt ein Einvernehmen zwischen dem Landeshauptmann und der Finanzlandesbehörde nicht zustande, so beruft auf Antrag einer dieser beiden Stellen das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen die Dienstgebervertreter;
 - 4. der Hauptvorstand und die Landesvorstände bestehen zu vier Fünfteln aus Vertretern der Dienstnehmer und zu einem Fünftel aus Vertretern der Dienstgeber, der Überwachungsausschuß zu einem Fünftel aus Vertretern der Dienstnehmer und zu vier Fünfteln aus Vertretern der Dienstgeber.
 
+## § 483
+<!-- {"label":"§ 483","id":"NOR12094077","since":"1963-08-01"} -->
+
+**Erweiterung des Kreises der nach dem Bundesangestellten-Krankenversicherungsgesetz 1937 Pflichtversicherten.**
+§ 483. (1) Im Dienste der Oesterreichischen Nationalbank Beschäftigte, die auf Grund der Pensionsordnung der Oesterreichischen Nationalbank Anwartschaft auf Ruhe- und Hinterbliebenenversorgung (Pension) haben, sind auf Grund dieser Beschäftigung für den Fall der Krankheit ausschließlich nach den Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, bei der Krankenversicherungsanstalt der Bundesangestellten versichert. Dies gilt auch für Bedienstete der Oesterreichischen Nationalbank, auf deren Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
+(2) Hochschulassistenten im Sinne des Hochschulassistentengesetzes 1962, BGBl. Nr. 216, die in keinem dauernden Dienstverhältnis stehen, sind für die Dauer des aktiven Dienstverhältnisses und des Ruhestandsverhältnisses nach den Bestimmungen des in Abs. 1 bezogenen Gesetzes bei der Krankenversicherungsanstalt der Bundesangestellten versichert.
+(3) Die Mitglieder der Landtage, die nicht nach anderer gesetzlicher Bestimmung in der Krankenversicherung pflichtversichert sind oder denen durch eine Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers nicht mindestens die Leistungen der Krankenversicherung der Bundesangestellten gesichert sind, unterliegen der Krankenversicherungspflicht nach Maßgabe der Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, in seiner jeweils geltenden Fassung. Als Dienstgeber im Sinne des bezogenen Gesetzes gilt das Land, dessen Landtag der Versicherte angehört, als Bezug die Entschädigung, die dem Versicherten nach den in Betracht kommenden landesrechtlichen Vorschriften gebührt. War das Mitglied des Landtages unmittelbar vor Beginn der Pflichtversicherung in einer gesetzlichen Krankenversicherung freiwillig versichert, so kann die freiwillige Versicherung nach Beendigung der Pflichtversicherung auf Antrag fortgesetzt werden. Der Antrag ist innerhalb von drei Wochen nach dem Ende der Pflichtversicherung bei dem Versicherungsträger einzubringen, bei dem die freiwillige Versicherung bestanden hat. Als Beitragsgrundlage gilt die zuletzt in der freiwilligen Versicherung bestandene Beitragsgrundlage.
+
 ## § 484
 <!-- {"label":"§ 484","id":"NOR12094078","since":"1956-01-01"} -->
 
@@ -1015,23 +1023,28 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160997","since":"1963-05-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160999","since":"1963-08-01"} -->
 
 **Artikel II.**
-**Schlußbestimmung.**
-**(Anm.: aus BGBl. Nr. 85/1963, zu BGBl. Nr. 189/1955)**
-Die auf Grund des Art. I Z. 13 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+**Übergangsbestimmungen.**
+**(Anm.: aus BGBl. Nr. 184/1963, zu BGBl. Nr. 189/1955)**
+(1) Die Bestimmung des Art. I Z. 4 dieses Bundesgesetzes ist auf Antrag ab 1. August 1963 auch anzuwenden, wenn Anspruch auf die Leistungen der Krankenversicherung für Angehörige am 31. Juli 1963 nur deswegen nicht bestanden hat, weil der Angehörige an diesem Tage das 24. Lebensjahr bereits überschritten hatte.
+(2) Die Bestimmung des Art. I Z. 7 dieses Bundesgesetzes ist auf Antrag auch auf Versicherungsfälle anzuwenden, die vor dem 1. August 1963 eingetreten sind.
+(3) Die Bestimmung des Art I Z. 8 dieses Bundesgesetzes ist auf Antrag auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. August 1963 liegt beziehungsweise der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist.
+(4) In den Fällen der Abs. 2 und 3 gebührt die Leistung ab 1. August 1963, wenn der Antrag bis 31. Dezember 1963 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(5) Der gemäß § 472 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes durch die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen festgesetzte Beitragssatz erhöht sich ab 1. August 1963 auf 5,5 v. H. der Bemessungsgrundlage. Diese Erhöhung steht einer Änderung des Beitragssatzes durch den Versicherungsträger im Rahmen der Bestimmung des § 472 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes nicht entgegen.
+(6) Personen, die aus einem der im § 500 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, angeführten Gründe in der Zeit zwischen dem 13. März 1938 und dem 9. Mai 1945 daran gehindert waren, die ihnen nach den jeweils in Geltung gestandenen Bestimmungen zustehenden Leistungsansprüche aus dem Versicherungsfall des Alters (einschließlich der Altersfürsorge) geltend zu machen, ist diese Leistung für die Zeit, ab der sie bei rechtzeitiger Antragsstellung gebührt hätte, bis zum 9. Mai 1945 auf Antrag nachzuzahlen. Das gleiche gilt für Leistungen aus dem Versicherungsfall des Todes, wenn auf den Verstorbenen die Voraussetzungen des § 500 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes zutreffen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160991","since":"1961-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161000","since":"1963-08-01"} -->
 
 **Artikel III.**
-**Übergangsbestimmungen.**
-**(Anm.: aus BGBl. Nr. 294/1960, zu BGBl. Nr. 189/1955)**
-(1) Ergibt die Neubemessung beziehungsweise Neuberechnung der Renten gemäß den durch Art. I Z. 56 neu eingefügten §§ 522f bis 522i Allgemeines Sozialversicherungsgesetz und gemäß Art. II einen niedrigeren monatlichen Rentenbetrag, als er nach den bisherigen Bestimmungen gebührte, so ist bei sonst unverändertem Sachverhalt die monatliche Rente in dem Ausmaß weiter zu gewähren, das sich nach den bisherigen Bestimmungen ergibt. Bei der Gegenüberstellung der Rentenbeträge vor und nach der Neubemessung ist von der Rente einschließlich Hilflosenzuschuß vor Anwendung von Kürzungs- und Ruhensbestimmungen und ohne Zuschüsse und Zuschläge auszugehen. Ergibt die Anwendung von Kürzungs- und Ruhensbestimmungen einen niedrigeren Auszahlungsbetrag als vor der Neubemessung beziehungsweise Neuberechnung, so ruht die neu bemessene beziehungsweise neu berechnete Rente nur so weit, daß der bisherige Auszahlungsbetrag gewahrt bleibt.
-(2) Die Bestimmungen des § 243 Abs. 2 Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 28 sind auf die gemäß § 522g Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 56 und auf die gemäß Art. II neu zu berechnenden Renten mit der Maßgabe anzuwenden, daß der Beitragsgrundlage Sonderzahlungen so weit zuzuschlagen sind, als sie im Kalenderjahr weder zwei Monatsbezüge (acht Wochenbezüge) noch das Dreißigfache der jeweils in Geltung gestandenen täglichen Höchstbeitragsgrundlage überschreiten.
-(3) Die Neubemessung der Leistungen nach den §§ 522f bis 522i Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 56 und die Neuberechnung der Leistungen nach Art. II ist von Amts wegen vorzunehmen. Ein schriftlicher Bescheid über die Neubemessung (Neuberechnung) ist nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1962 verlangt.
-(4) Die Witwenrente nach § 522k Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 56 gebührt ab 1. Jänner 1961, wenn der Antrag bis zum 30. Juni 1961 gestellt wird.
+**Wirksamkeitsbeginn.**
+**(Anm.: aus BGBl. Nr. 184/1963, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit nichts anderes bestimmt wird, am 1. August 1963 in Kraft.
+(2) Die Bestimmungen des Art. I Z. 15 treten mit der Maßgabe in Kraft, daß in den Fällen, in denen die Pflichtversicherung als Mitglied eines Landtages nach dem Bundesangestellten-Krankenversicherungsgesetz 1937 vor dem 1. August 1963 geendet hat, die dreiwöchige Frist zur Geltendmachung des Rechtes auf freiwillige Versicherung in der Krankenversicherung mit dem 1. August 1963 zu laufen beginnt.
+(3) Die Bestimmungen des Art. I Z. 12 treten rückwirkend mit 1. Jänner 1963 in Kraft.
+(4) Die Bestimmungen des Art. I Z. 1 treten mit 1. Oktober 1963 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160992","since":"1961-01-01"} -->
