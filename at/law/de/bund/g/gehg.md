@@ -207,7 +207,7 @@ Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit
 (9) Ist der jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als der Gehalt, der dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf diesen Gehalt. Ist jedoch der Gehalt, den der Beamte bei einer Überstellung in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe erhält, niedriger als der bisherige Gehalt, so gebührt dem Beamten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf den bisherigen Gehalt. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulage nach § 82c - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12101876","since":"1986-01-01","amended_by":"BGBl. Nr. 572/1985"} -->
+<!-- {"label":"§ 13","id":"NOR12102963","since":"1987-12-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -215,8 +215,7 @@ Kürzung und Entfall der Bezüge
 - 2. über ihn im Disziplinarverfahren eine Geldstrafe oder die Entlassung verhängt wird oder
 - 3. er während des strafgerichtlichen oder des Disziplinarverfahrens aus dem Dienstverhältnis austritt.
 Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbehaltenen Beträge dem Beamten nachzuzahlen.
-(2) Wenn die Endgültigkeit der Kürzung der Bezüge mit Rücksicht auf die Beschaffenheit der Tat und das Ausmaß der Schuld sowie auf die persönlichen und familiären Verhältnisse des Beamten eine außerordentliche Härte bedeuten würde, so hat der zuständige Bundesminister auf Antrag des Beamten zu verfügen, daß die einbehaltenen Beträge dem Beamten insoweit auszuzahlen sind, als dies zur Beseitigung der
-außerordentlichen Härte notwendig ist. Die Verfügung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(2) (Anm.: Aufgehoben durch BGBl. Nr. 237/1987).
 (3) Die Bezüge entfallen
 - 1. für die Dauer eines Karenzurlaubes;
 - 2. wenn der Beamte eigenmächtig länger als drei Tage dem Dienst fernbleibt, ohne einen ausreichenden Entschuldigungsgrund nachzuweisen, für die Gesamtdauer der ungerechtfertigten Abwesenheit vom Dienst.
@@ -2545,14 +2544,11 @@ Artikel X
 (8) Wird ein Beamter gemäß Abs. 1 bis 7 in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e des Gehaltsgesetzes 1956 ergibt. § 12a Abs. 9 letzter Satz des Gehaltsgesetzes 1956 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c des Gehaltsgesetzes 1956 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12161386","since":"1985-01-01"} -->
+<!-- {"label":"Art. 11","id":"NOR12161440","since":"1987-12-01"} -->
 
 Artikel XI
-(1) (Anm.: Zu § 28 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Dem Beamten der Verwendungsgruppe D gebührt in der Gehaltsstufe 4 der Dienstklasse IV an Stelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe D (zuzüglich einer Dienstalterszulage von zweieinhalb Vorrückungsbeträgen) vorgesehenen Gehaltes.
-(2) (Anm.: Zu § 39 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Dem Beamten der Verwendungsgruppe P 2 gebührt
-- 1. in der Gehaltsstufe 3 der Dienstklasse IV an Stelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von einem Vorrückungsbetrag) vorgesehenen Gehaltes,
-- 2. in der Gehaltsstufe 4 der Dienstklasse IV an Stelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von zweieinhalb Vorrückungsbeträgen) vorgesehenen Gehaltes.
-(3) (Anm.: Änderung der 37. GG-Novelle, BGBl. Nr. 306/1981)
+(Anm.: Zu § 13 Gehaltsgesetz 1956 BGBl. Nr. 54/1956)
+Kürzungen des Monatsbezuges, die gemäß § 112 Abs. 4 BDG 1979 vor dem 1. Dezember 1987 verfügt worden sind, werden durch die Neufassung dieser Gesetzesbestimmung im Art. V dieses Bundesgesetzes nicht berührt. Auf solche Kürzungen ist § 13 Abs. 2 des Gehaltsgesetzes 1956 in der bis zum 30. November 1987 geltenden Fassung weiterhin anwendbar.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12161443","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
