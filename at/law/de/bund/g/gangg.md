@@ -173,12 +173,6 @@ language_status: "official"
 
 § 32. Trifft beide Teile ein Verschulden an dem Rücktritt oder der vorzeitigen Lösung des Dienstverhältnisses, so hat der Richter nach freiem Ermessen zu entscheiden, ob und in welcher Höhe ein Ersatz gebührt.
 
-## § 33
-<!-- {"label":"§ 33","id":"NOR12092537","since":"1923-11-01"} -->
-
-**Rangordnung der Ansprüche im Konkurs und Ausgleichsverfahren.**
-§ 33. Insoweit die vom Dienstnehmer auf Grund der §§ 17, 18, 22, 23, Absatz 5, 29 unb 31 geltend gemachten Forderungen den Betrag des für ein Jahr entfallenden Entgeltes nicht übersteigen, gehören sie in die erste Klasse der Konkursforderungen (§ 51, Z. 2, KO.) und im Ausgleichsverfahren zu den ein Vorrecht genießenden Fordernungen (§ 23, Z. 3, Ausgleichsordnung).
-
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12092538","since":"1923-11-01"} -->
 
