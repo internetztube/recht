@@ -656,7 +656,7 @@ Abschnitt VIII
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40048087","since":"2003-12-31","amended_by":"BGBl. I Nr. 133/2003"} -->
+<!-- {"label":"§ 34","id":"NOR40051209","since":"2004-04-28","amended_by":"BGBl. I Nr. 28/2004"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -683,6 +683,8 @@ Abschnitt VIII
 (22) Die §§ 3 Abs. 5, 14c, 26 Abs. 1 bis 4a, 27 Abs. 1, 2, 4 und 5 samt Überschrift, 27a, 28 Abs. 1, 28a Abs. 1 bis 4, 28b Abs. 1, 3 und 4, 30 Abs. 1, 30a, 32 Abs. 4 und 5 sowie § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2002 treten mit 1. Juli 2002 in Kraft.
 (23) Die §§ 1 Abs. 2 lit. a, l und m und Abs. 5, 2 Abs. 5 bis 9, 3 Abs. 1, 2, 4 und 8, 4 Abs. 3 und 5 bis 8, 4b, 5, 7 Abs. 3 und 5, 11 Abs. 1 und 6, 12, 12a Abs. 3, 13, 13a, 13b, 14, 14a Abs. 1 Z 3 und 4, 15, 15a, 17, 18, 19 Abs. 10, 24, 26 Abs. 5, 27a Abs. 3, 28 Abs. 1, 32 Abs. 6 bis 8, 33b, und 35 Z 5 sowie die Abschnittsbezeichnungen IIa, IIb, IIc und IIIa in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2002 treten mit 1. Jänner 2003 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2002 ereignen.
 (24) Die §§ 1 Abs. 2 lit. f, 2 Abs. 5a und 4 Abs. 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2003 treten mit 1. Jänner 2004 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2003 ereignen.
+(25) Die §§ 4 Abs. 3 Z 7, 4b, 5 Abs. 3, 18 Abs. 12, 28 Abs. 1 und 32a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2004 treten mit 1. Mai 2004 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 30. April 2004 ereignen.
+(26) § 32 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2004 tritt mit 1. Juni 2004 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
