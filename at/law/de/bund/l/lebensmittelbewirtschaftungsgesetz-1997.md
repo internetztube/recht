@@ -13,12 +13,12 @@ language_status: "official"
 # Lebensmittelbewirtschaftungsgesetz 1997
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12087318","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1","id":"NOR12090262","since":"1999-01-01","amended_by":"BGBl. I Nr. 177/1998"} -->
 
 Artikel I
 (Verfassungsbestimmung)
-(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II dieses Gesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 1998 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
-(2) Dieser Artikel tritt mit 1. Jänner 1997 in Kraft und mit Ablauf des 31. Dezember 1998 außer Kraft.
+(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Artikel II dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2001 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
+(2) Dieser Artikel tritt mit 1. Jänner 1999 in Kraft und mit Ablauf des 31. Dezember 2001 außer Kraft.
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
@@ -171,11 +171,11 @@ Lenkungsausschüsse
 zu bedienen.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR12087336","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR12090263","since":"1999-01-01","amended_by":"BGBl. I Nr. 177/1998"} -->
 
 Mitglieder
 § 19. (1) Dem Bundeslenkungsausschuß haben als Mitglieder anzugehören:
-- 1. ein Vertreter des Bundeskanzlers, zwei Vertreter des Bundesministers für Land- und Forstwirtschaft sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für wirtschaftliche Angelegenheiten, für Arbeit und Soziales, für Finanzen, für Gesundheit und Konsumentenschutz, für Inneres, für Landesverteidigung, für Umwelt, Jugend und Familie und für Wissenschaft, Verkehr und Kunst,
+- 1. je zwei Vertreter des Bundeskanzlers und des Bundesministers für Land- und Forstwirtschaft sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für wirtschaftliche Angelegenheiten, für Arbeit, Gesundheit und Soziales, für Finanzen, für Inneres, für Landesverteidigung, für Umwelt, Jugend und Familie und für Wissenschaft und Verkehr,
 - 2. je zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Bundesarbeitskammer, der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes,
 - 3. je ein Vertreter jedes Landes,
 - 4. ein Vertreter der Agrarmarkt Austria,
@@ -183,7 +183,7 @@ Mitglieder
 (2) Dem Landeslenkungsausschuß haben als Mitglieder jedenfalls anzugehören:
 - 1. je ein Vertreter der Bundesminister für Land- und Forstwirtschaft, für wirtschaftliche Angelegenheiten, für Inneres und für Landesverteidigung,
 - 2. je ein Vertreter der Landwirtschaftskammer, der Kammer für Arbeiter und Angestellte, der Wirtschaftskammer sowie des Österreichischen Gewerkschaftsbundes in dem jeweiligen Land.
-(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Der Vertreter des Bundeskanzlers und dessen Ersatzmitglied sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 1 Z 2 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) sind von der jeweils entsendenden Interessenvertretung, die im Abs. 1 Z 3 genannten Mitglieder (Ersatzmitglieder) sind durch den zuständigen Landeshauptmann, die im Abs. 1 Z 4 genannten Mitglieder (Ersatzmitglieder) sind vom Vorstand der Agrarmarkt Austria, die im Abs. 1 Z 5 genannten Mitglieder (Ersatzmitglieder) sind von der entsendenden Stelle namhaft zu machen. Die Mitglieder (Ersatzmitglieder) nach Abs. 1 Z 2 bis Z 5 sind vom Bundesminister für Land- und Forstwirtschaft und jene nach Abs. 2 Z 2 vom jeweiligen Landeshauptmann zu bestellen und zu entlassen.
+(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Vertreter des Bundeskanzlers und deren Ersatzmitglieder sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 1 Z 2 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) sind von der jeweils entsendenden Interessenvertretung, die im Abs. 1 Z 3 genannten Mitglieder (Ersatzmitglieder) sind durch den zuständigen Landeshauptmann, die im Abs. 1 Z 4 genannten Mitglieder (Ersatzmitglieder) sind vom Vorstand der Agrarmarkt Austria, die im Abs. 1 Z 5 genannten Mitglieder (Ersatzmitglieder) sind von der entsendenden Stelle namhaft zu machen. Die Mitglieder (Ersatzmitglieder) nach Abs. 1 Z 2 bis Z 5 sind vom Bundesminister für Land- und Forstwirtschaft und jene nach Abs. 2 Z 2 vom jeweiligen Landeshauptmann zu bestellen und zu entlassen.
 (4) Die Mitglieder (Ersatzmitglieder) gemäß Abs. 1 und 2 üben ihre Funktion ehrenamtlich aus.
 (5) Die im Abs. 1 Z 2 und 5 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) haben Anspruch auf Ersatz der ihnen aus ihrer Tätigkeit im jeweiligen Ausschuß erwachsenden Barauslagen.
 (6) Außer den in den Abs. 1 und 2 genannten Mitgliedern (Ersatzmitgliedern) können mit Zustimmung des Vorsitzenden weitere Personen als Sachverständige an den Sitzungen des jeweiligen Ausschusses teilnehmen.
@@ -238,12 +238,12 @@ Inkrafttreten
 (3) Dieser Artikel tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR12087342","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR12090265","since":"1999-01-01","amended_by":"BGBl. I Nr. 177/1998"} -->
 
 Vollziehung
 § 25. Mit der Vollziehung dieses Artikels sind betraut:
 - 1. hinsichtlich Lenkungsmaßnahmen für Düngemittel und Pflanzenschutzmittel und hinsichtlich der Vollziehung des § 3 Abs. 1 Z 3 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
-- 2. hinsichtlich Lenkungsmaßnahmen für die in § 2 Abs. 1 Z 1 genannten Waren der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Gesundheit und Konsumentenschutz,
+- 2. hinsichtlich Lenkungsmaßnahmen für die in § 2 Abs. 1 Z 1 genannten Waren der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler,
 - 3. hinsichtlich des § 5 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen,
 - 4. hinsichtlich der §§ 14 und 15 Abs. 2 erster bis vierter Satz der Bundesminister für Justiz,
 - 5. hinsichtlich des § 16 nach Maßgabe ihrer Zuständigkeit die Bundesregierung bzw. der Bundesminister für Finanzen,
