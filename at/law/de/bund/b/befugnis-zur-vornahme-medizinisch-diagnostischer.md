@@ -18,16 +18,6 @@ language_status: "official"
 **I. Allgemeine Bestimmungen.**
 § 1. Jeder Arzt ist befugt, zur Feststellung einer Krankheit und zur Überwachung eines Krankheitsgeschehens bei Kranken, die seiner Behandlung anvertraut sind, chemische, physikalische oder mikroskopische Untersuchungen (Ausstriche) von Erregern der Diphtherie, Tuberkulose, des Ulcus molle, der Gonorrhoe und Syphilis, von letzterer auch Nativpräparate zur Dunkelfeldbeobachtung, außerdem sonstige mikroskopische Untersuchungen, sofern nicht der Verdacht einer der im § 13 genannten Erkrankungen vorliegt, selbst vorzunehmen oder unter seiner Verantwortung durch fachlich geschulte Hilfskräfte durchführen zu lassen.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12129796","since":"1948-04-15"} -->
-
-§ 2. Die geschäftsmäßige Vornahme der im § 1 aufgezählten sowie von serologischen Untersuchungen, ferner von sonstigen medizinisch-diagnostischen Untersuchungen ist nur mit Bewilligung des Bundesministeriums für soziale Verwaltung gestattet. Die Bewilligung kann nur solchen Ärzten erteilt werden, die nach dem Gutachten des Obersten Sanitätsrates hiezu die vollständige wissenschaftliche Eignung besitzen und über die geeigneten Untersuchungsräume und die erforderlichen Einrichtungen verfügen.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12129797","since":"1948-04-15"} -->
-
-§ 3. Ansuchen um die Bewilligung zur geschäftsmäßigen Vornahme solcher Untersuchungen sind im Wege der zuständigen Bezirksverwaltungsbehörde einzubringen.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12129798","since":"1948-04-15"} -->
 
