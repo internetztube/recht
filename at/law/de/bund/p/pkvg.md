@@ -178,11 +178,12 @@ language_status: "official"
 § 18. Der Bund kann einen Pensionskassenvertrag mit einer Pensionskasse bei Erfüllung der Voraussetzungen des § 17 PKG kündigen, sofern sämtliche davon erfaßten Anwartschafts- und Leistungsberechtigte mit der Kündigung des Pensionskassenvertrages einverstanden sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12089062","since":"1997-08-01"} -->
+<!-- {"label":"§ 19","id":"NOR40001611","since":"2000-01-12","amended_by":"BGBl. I Nr. 3/2000"} -->
 
 **Abschnitt 6**
 **Inkrafttreten und Vollziehung**
-§ 19. Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
+§ 19. (1) Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
+(2) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2000 tritt mit 1. August 1997 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40280858","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/2026"} -->
