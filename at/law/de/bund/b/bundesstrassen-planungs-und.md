@@ -56,9 +56,9 @@ dieser Gesellschaft zu übertragen.
 § 6. Der Bund hat der Gesellschaft jährlich die Kosten der Planung und Errichtung für die ihr übertragenen Strecken sowie den Personal- und Sachaufwand nach einem von der Gesellschaft im Einvernehmen mit dem Bundesminister für Bauten und Technik und dem Bundesminister für Finanzen zu erstellenden jährlichen Finanzplan zu ersetzen. Die Finanzierung der Maßnahmen erfolgt aus den für den Bau und die Erhaltung von Bundesstraßen zweckgebundenen Mitteln. Die Stadt Wien überläßt der Gesellschaft unentgeltlich alle ihr gehörigen Projektunterlagen bezüglich der der Gesellschaft übertragenen Strecken.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40255300","since":"1985-09-11"} -->
+<!-- {"label":"§ 7","id":"NOR12149816","since":"1986-01-01","amended_by":"BGBl. Nr. 175/1989"} -->
 
-§ 7. Die Gesellschaft ist von der Entrichtung der Körperschaftsteuer, der Gewerbesteuer vom Ertrag und Kapital sowie den Abgaben vom Vermögen befreit.
+§ 7. Die Gesellschaft ist von den bundesgesetzlich geregelten Abgaben vom Einkommen und Vermögen, von der Gewerbesteuer nach dem Gewerbeertrag und Gewerbekapital sowie von der Umsatzsteuer, soweit sich ihre Tätigkeit auf die Durchführung der ihr gesetzlich zugewiesenen Aufgaben beschränkt, befreit.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12149818","since":"1985-11-16","amended_by":"BGBl. Nr. 464/1985"} -->
