@@ -38,7 +38,8 @@ Ausgewähltes Unternehmen
 (2) Soweit es sich um strafrechtlich relevante Daten im Sinne des § 8 Abs. 4 DSG 2000, BGBl. I Nr. 165/1999, in der Fassung BGBl. I Nr. 136/2001 oder sensible Daten im Sinne des § 4 Z 2 DSG handelt, sind angemessene Sicherheitsmaßnahmen zum Schutz des besonderen Geheimhaltungsinteresses der Betroffenen zu ergreifen; soweit automationsunterstützte Verarbeitung eingesetzt wird, dürfen Übermittlungen nur in verschlüsselter Form erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40029116","since":"2002-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40055062","since":"2004-08-31","amended_by":"BGBl. II Nr. 343/2004"} -->
 
-In-Kraft-Treten
-§ 4. Diese Verordnung tritt am 1. April 2002 in Kraft.
+**In-Kraft-Treten**
+§ 4. (1) Diese Verordnung tritt am 1. April 2002 in Kraft.
+(2) § 1 in der Fassung der Verordnung BGBl. II Nr. 343/2004 tritt mit 1. September 2004 in Kraft.
