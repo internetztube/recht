@@ -32,7 +32,7 @@ language_status: "official"
 - 3. der Lenker eines Invalidenkraftfahrzeuges mit einer Bauartgeschwindigkeit von mehr als 10 km/h das 16. Lebensjahr vollendet hat und bis zum vollendeten 24. Lebensjahr einen Mopedausweis (§ 31) besitzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12159042","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 2","id":"NOR12159915","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
 
 **Umfang der Lenkberechtigung**
 § 2. (1) Die Lenkberechtigung darf nur für folgende Klassen und Unterklassen von Kraftfahrzeugen gemäß § 2 KFG 1967 erteilt werden:
@@ -80,7 +80,11 @@ jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 40 km/h sowie
 - 6. Unterklasse C1+E: unbeschadet des Artikels 5 der Verordnung (EWG) Nr. 3820/85 des Rates vom 20. Dezember 1985 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S 1 ff, andere als leichte Anhänger, sofern die höchste zulässige Gesamtmasse des Anhängers die Eigenmasse des Zugfahrzeuges nicht übersteigt, wobei die Summe der höchsten zulässigen Gesamtmassen 12 000 kg nicht übersteigen darf;
 - 7. Klasse F: in Verbindung mit einem in Abs. 1 Z 6 lit. a, b oder d genannten Zugfahrzeug: alle Anhänger;
 - 8. Klasse G: Anhänger bis 3 500 kg höchste zulässige Gesamtmasse.
-(3) Die Lenkberechtigung für eine Klasse umfaßt auch die Lenkberechtigung für die entsprechende Unterklasse. Die Lenkberechtigung für die Klasse C oder die Unterklasse C1 umfaßt auch die Lenkberechtigung für die Klassen F und G. Die Lenkberechtigung für die Klassen C+E, D+E oder für die Unterklasse C1+E umfaßt auch die Lenkberechtigung für die Klasse B+E. Die Lenkberechtigung für die Klasse C+E umfaßt auch die Lenkberechtigung für die Klasse D+E, wenn der Lenker die Lenkberechtigung für die Klasse D besitzt. Für die Anwendung des Abs. 1 gilt ein Gelenkkraftfahrzeug als Kraftwagen.
+(3) Die Lenkberechtigung für eine Klasse umfaßt auch die Lenkberechtigung für die entsprechende Unterklasse. Die Lenkberechtigung für die Klasse C oder die Unterklasse C1 umfaßt auch die Lenkberechtigung für die Klassen F und G. Die Lenkberechtigung für die Klassen C+E, D+E oder für die Unterklasse C1+E umfaßt auch die Lenkberechtigung für die Klasse B+E. Die Lenkberechtigung für die Klasse C+E umfaßt auch die Lenkberechtigung für die Klasse D+E, wenn der Lenker die Lenkberechtigung für die Klasse D besitzt. Für die Anwendung des Abs. 1 gilt ein Gelenkkraftfahrzeug als Kraftwagen. Personen, die seit mindestens drei Jahren im Besitz einer gültigen Lenkberechtigung für die Klassen B und F sind, darf eine Lenkberechtigung für die Klasse B und E erteilt werden, wenn
+- 1. der Antragsteller glaubhaft macht, daß er in dieser Zeit auch andere als leichte Anhänger gezogen hat,
+- 2. keine Bedenken hinsichtlich der gesundheitlichen Eignung bestehen und
+- 3. der Antragsteller die praktische Fahrprüfung erfolgreich abgelegt hat;
+§ 10 Abs. 2 ist nicht anzuwenden.
 (4) Lenkberechtigungen für die vorgezogene Klasse B (§ 19) sowie für die Klassen F und G berechtigen nur zum Verkehr in Österreich und in jenen Staaten, die diese Lenkberechtigung anerkannt haben.
 (5) Der Bundesminister für Wissenschaft und Verkehr hat durch Verordnung Umfang und Inhalt des praktischen Unterrichts gemäß Abs. 1 Z 2 lit. c festzusetzen.
 
@@ -313,7 +317,7 @@ Die Prüfung für die Unterklasse C1 kann auch auf einem Kraftfahrzeug der Klass
 - 5. die Fälschungssicherheitsmerkmale.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12159045","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 14","id":"NOR12159916","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
 
 **Pflichten des Kraftfahrzeuglenkers**
 § 14. (1) Jeder Lenker eines Kraftfahrzeuges hat unbeschadet der Bestimmungen des § 102 Abs. 5 KFG 1967 auf Fahrten mitzuführen
@@ -327,7 +331,7 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (5) Jeder Führerscheinbesitzer hat
 - 1. eine Änderung seines Familiennamens oder
 - 2. eine Änderung des Ortes seines Hauptwohnsitzes binnen sechs Wochen der nunmehr örtlich zuständigen Führerscheinbehörde anzuzeigen.
-(6) Besitzer eines in einem EWR-Staat ausgestellten Führerscheines, die ihren Hauptwohnsitz nach Österreich verlegen, haben anläßlich ihrer ersten Anmeldung in Österreich (§ 3 Abs. 1 Meldegesetz 1991) der Meldebehörde eine Fotokopie ihres Führerscheines zu übermitteln. Die Meldebehörde hat diese zusammen mit der Meldeanschrift an die für das örtliche Führerscheinregister zuständige Behörde (§ 16) weiterzuleiten.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 134/1999)
 (7) Eine Person, die im Besitz mehrerer in einem EWR-Staat ausgestellter Führerscheine ist, hat alle bis auf den zuletzt ausgestellten Führerschein bei ihrer Wohnsitzbehörde abzuliefern. Die abgelieferten Führerscheine sind der jeweiligen Ausstellungsbehörde zurückzustellen.
 (8) Ein Kraftfahrzeug darf nur in Betrieb genommen oder gelenkt werden, wenn beim Lenker der Alkoholgehalt des Blutes weniger als 0,5 g/l (0,5 Promille) oder der Alkoholgehalt der Atemluft weniger als 0,25 mg/l beträgt. Bestimmungen, die für den betreffenden Lenker geringere Alkoholgrenzwerte festsetzen, bleiben unberührt.
 
@@ -433,7 +437,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6 erster Satz, so ist er
 - 5. die begleitende Schulung und die Perfektionsschulung gemäß Abs. 8 sowie die besonderen Ausbildungserfordernisse für Fahrlehrer, die eine begleitende Schulung gemäß Abs. 8 durchführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12159047","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 20","id":"NOR12159917","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
 
 **Lenkberechtigung für die Klasse C**
 § 20. (1) Eine Lenkberechtigung für die Klasse C oder die Unterklasse C1 darf nur erteilt werden, wenn der Antragsteller im Besitz einer Lenkberechtigung für die Klasse B ist. Wird gleichzeitig eine Lenkberechtigung für die Klasse B und die Klasse C oder die Unterklasse C1 beantragt, muß der Antragsteller die theoretische und praktische Fahrprüfung für die Klasse B bestanden haben, um zur praktischen Fahrprüfung für die Klasse C oder die Unterklasse C1 zugelassen zu werden.
@@ -450,10 +454,10 @@ Diese Einschränkung gilt nicht für das Lenken von:
 - 6. Fahrzeugen, die zum Abholen von Milch bei landwirtschaftlichen Betrieben und zur Rückgabe von Milchbehältern oder von Milcherzeugnissen für Futterzwecke an diese Betriebe verwendet werden.
 (4) Die Lenkberechtigung für die Klasse C darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit.
 (5) Fahrzeuge der Klasse C, deren höchste zulässige Gesamtmasse mehr als 7,5 t beträgt, dürfen nur von einem Lenker in Betrieb genommen und gelenkt werden, bei dem der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
-(6) Besitzer eines in einem anderen EWR-Staat ausgestellten Führerscheines der Klasse C, die ihren Hauptwohnsitz nach Österreich verlegt haben, dürfen Fahrzeuge der Klasse C nur lenken, nachdem sie ihren Führerschein bei der zuständigen Behörde (§ 14 Abs. 6) registrieren haben lassen. Die Gültigkeit der Lenkberechtigung für die Klasse C endet zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, spätestens jedoch fünf Jahre nach Verlegung des Hauptwohnsitzes nach Österreich.
+(6) Die Gültigkeit der Lenkberechtigung für die Klasse C endet zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, spätestens jedoch fünf Jahre nach Verlegung des Hauptwohnsitzes nach Österreich.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12159048","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 21","id":"NOR12159918","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
 
 **Lenkberechtigung für die Klasse D**
 § 21. (1) Eine Lenkberechtigung für die Klasse D darf nur erteilt werden, wenn der Antragsteller
@@ -462,7 +466,7 @@ Diese Einschränkung gilt nicht für das Lenken von:
 - 3. das 21. Lebensjahr vollendet hat.
 (2) Die Lenkberechtigung für die Klasse D darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit.
 (3) Fahrzeuge der Klasse D dürfen nur von einem Lenker in Betrieb genommen und gelenkt werden, bei dem der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
-(4) Besitzer eines in einem anderen EWR-Staat ausgestellten Führerscheines der Klasse D, die ihren Hauptwohnsitz nach Österreich verlegt haben, dürfen Fahrzeuge der Klasse D nur lenken, nachdem sie ihren Führerschein bei der zuständigen Behörde (§ 14 Abs. 6) registrieren haben lassen. Die Gültigkeit der Lenkberechtigung für die Klasse D endet zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, spätestens jedoch fünf Jahre nach Verlegung des Hauptwohnsitzes nach Österreich.
+(4) Die Gültigkeit der Lenkberechtigung für die Klasse D endet zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, spätestens jedoch fünf Jahre nach Verlegung des Hauptwohnsitzes nach Österreich.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12157943","since":"1997-11-01"} -->
@@ -691,7 +695,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (4) Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder die Aufgaben nicht vorschriftsmäßig durchgeführt werden oder es zur Wahrung öffentlicher Interessen notwendig ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12158940","since":"1998-01-06","amended_by":"BGBl. I Nr. 2/1998"} -->
+<!-- {"label":"§ 37","id":"NOR12159919","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
 
 **8. Abschnitt**
 **Strafbestimmungen**
@@ -706,7 +710,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 - 1. die Lenkberechtigung entzogen wurde oder
 - 2. gemäß § 30 Abs. 1 ein Lenkverbot ausgesprochen wurde.
 (5) Bei einer Verwaltungsübertretung nach Abs. 3 Z 2 und 3, nach Abs. 4, sowie nach § 37a finden die Bestimmungen der §§ 21 und 50 VStG, BGBl. Nr. 52/1991, keine Anwendung.
-(6) Bei Übertretung der in §§ 14 Abs. 1, 3, 4 und 6, 19 Abs. 5 zweiter Satz, 20 Abs. 6, 21 Abs. 4 und 22 Abs. 2 enthaltenen Bestimmungen sowie bei Nichterfüllung von im Führerschein eingetragenen Auflagen kann § 50 VStG mit der Maßgabe angewendet werden, daß Geldstrafen bis 1 000 S sofort eingehoben werden können.
+(6) Bei Übertretung der in §§ 14 Abs. 1, 3 und 4, 19 Abs. 5 zweiter Satz und 22 Abs. 2 enthaltenen Bestimmungen sowie bei Nichterfüllung von im Führerschein eingetragenen Auflagen kann § 50 VStG mit der Maßgabe angewendet werden, daß Geldstrafen bis 1 000 S sofort eingehoben werden können.
 (7) Beim Verdacht einer Übertretung der Vorschriften dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen kann von den Organen des öffentlichen Sicherheitsdienstes und der Straßenaufsicht als vorläufige Sicherheit gemäß § 37a VStG ein Betrag bis 10 000 S festgesetzt werden.
 (8) Die eingehobenen Strafgelder fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Sie sind für die Vollziehung dieses Bundesgesetzes zu verwenden.
 
@@ -790,10 +794,10 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 (8) § 41 Abs. 7 tritt mit 1. November 1997 in Kraft.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12157965","since":"1997-11-01"} -->
+<!-- {"label":"§ 44","id":"NOR12159920","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
 
 **Vollzugsbestimmungen**
 § 44. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft und Verkehr betraut, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
-(2) Mit der Vollziehung des § 14 Abs. 6 und des § 27 Abs. 2 ist der Bundesminister für Inneres betraut; er hat hierfür das Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr herzustellen.
+(2) Mit der Vollziehung des § 27 Abs. 2 ist der Bundesminister für Inneres betraut; er hat hierfür das Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr herzustellen.
 (3) Mit der Vollziehung des § 22 Abs. 1 bis 4 ist der Bundesminister für Landesverteidigung betraut. Er hat hierfür das Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr herzustellen.
 (4) Mit der Vollziehung der §§ 20 Abs. 4, 21 Abs. 2 und 22 Abs. 1 jeweils letzter Satz ist der Bundesminister für Finanzen betraut.
