@@ -2164,6 +2164,33 @@ das Ergebnis der Überprüfung der Krankenräume und der Ausrüstung mit Arznei-
 (2) Österreichische Staatsbürger müssen unter der Voraussetzung des Abs. 1 mit einem Seedienstbuch versehen sein.
 (3) Österreichische Staatsbürger, die sich auf ausländischen Seeschiffen, ausgenommen Jachten, verheuern, können auf Antrag ein Seedienstbuch erhalten.
 
+## § 195
+<!-- {"label":"§ 195","id":"NOR12149106","since":"1996-01-01"} -->
+
+**Ausstellung**
+§ 195. (1) Das Seedienstbuch wird vom Bundesminister für Verkehr nach dem Muster der Anlage 28 ausgestellt.
+(2) Der Antrag auf Ausstellung ist unter Vorlage eines Heuervertrages, eines amtlichen Identitätsausweises, der Geburtsurkunde, des Staatsbürgerschaftsnachweises, einer Meldebestätigung sowie allfälliger Befähigungsausweise schriftlich beim Bundesminister für Verkehr zu stellen.
+(3) Das Seedienstbuch hat folgende Angaben zu enthalten: Geschäftszahl der Ausstellung, Nummer des Seedienstbuches, Familienname, Vornamen, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Hauptwohnsitz, Personsbeschreibung, Lichtbild, Unterschrift des Inhabers, allfällige Befähigungsausweise sowie Ort und Datum der Ausstellung.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR12149107","since":"1996-01-01"} -->
+
+**Eintragungen**
+§ 196. (1) Der Kapitän eines Schiffes hat im Seedienstbuch folgende Eintragungen vorzunehmen und durch Unterschrift und Bordstempel zu bestätigen:
+- 1. Bei Beendigung des Dienstverhältnisses die Art der Verwendung an Bord, Name, Größe und Registerhafen des Schiffes, Name des Kapitäns und der Reederei, Ort und Datum des Dienstan- bzw. des Dienstaustrittes sowie Fahrtgebiet des Schiffes oder die wichtigsten Häfen;
+- 2. neu erworbene Befähigungsausweise;
+- 3. Änderungen des Hauptwohnsitzes.
+(2) Hat sich ein österreichischer Seemann auf einem ausländischen Seeschiff verheuert, so hat er dessen Kapitän um die Vornahme der Eintragungen gemäß Abs. 1 zu ersuchen.
+(3) Wenn der Kapitän eines ausländischen Seeschiffes dem Inhaber eines Seedienstbuches die Eintragungen gemäß Abs. 1 Z 2 und 3 verweigert, so können diese auf Ansuchen auch vom Bundesminister für Verkehr eingetragen werden.
+(4) Handelt es sich beim Inhaber eines Seedienstbuches um den Kapitän eines Schiffes, so hat er die Eintragungen gemäß Abs. 1 Z 1 und 2 durch den Reeder bestätigen zu lassen.
+
+## § 197
+<!-- {"label":"§ 197","id":"NOR12149108","since":"1996-01-01"} -->
+
+**Verzeichnis der Seedienstbücher**
+§ 197. (1) Das Bundesministerium für Verkehr hat ein Verzeichnis über die ausgestellten Seedienstbücher zu führen.
+(2) Das Verzeichnis gemäß Abs. 1 ist nach Seedienstbuchnummern geordnet und enthält die Geschäftszahl der Ausstellung, den Hauptwohnsitz des Seemannes, dessen Diensteigenschaft zur See und Angaben über Befähigungsausweise sowie allfällige sonstige Angaben und Bemerkungen. Das Verzeichnis enthält außerdem eine alphabetisch geordnete Aufstellung der Namen der Inhaber mit zugehöriger Seedienstbuchnummer.
+
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12149109","since":"1981-04-15"} -->
 
