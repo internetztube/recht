@@ -1,0 +1,97 @@
+---
+title: "Umwandlungsgesetz"
+short: "UmwG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 304/1996"
+source_id: "10003417"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Umwandlungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12038590","since":"1996-07-01"} -->
+
+**Artikel XIV**
+Bundesgesetz über die Umwandlung von Handelsgesellschaften (UmwG)
+**Begriff der Umwandlung**
+§ 1. Kapitalgesellschaften können nach Maßgabe der folgenden Bestimmungen unter Ausschluß der Abwicklung durch Übertragung des Unternehmens im Weg der Gesamtrechtsnachfolge auf einen Gesellschafter oder in eine offene Handelsgesellschaft, Kommanditgesellschaft oder eingetragene Erwerbsgesellschaft (Nachfolgerechtsträger) umgewandelt werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12038591","since":"1996-07-01"} -->
+
+**Umwandlung durch Übertragung des Unternehmens auf den Hauptgesellschafter**
+§ 2. (1) Die Hauptversammlung (Generalversammlung) der Kapitalgesellschaft kann die Umwandlung durch Übertragung des Unternehmens auf den Hauptgesellschafter beschließen, wenn ihm Anteilsrechte an mindestens neun Zehnteln des Grundkapitals (Stammkapitals) gehören und er für die Umwandlung stimmt. Hiebei werden eigene Aktien der Kapitalgesellschaft den Gesellschaftern nach dem Verhältnis ihrer Anteilsrechte zugerechnet.
+(2) Mit der Eintragung der Umwandlung bei der übertragenden Gesellschaft treten folgende Rechtswirkungen ein:
+- 1. Das Vermögen der Kapitalgesellschaft geht einschließlich der Schulden auf den Hauptgesellschafter über. Treffen aus gegenseitigen Verträgen, die zur Zeit der Umwandlung von keiner Seite vollständig erfüllt sind, Abnahme-, Lieferungs- oder ähnliche Verpflichtungen zusammen, die miteinander unvereinbar sind oder die beide zu erfüllen eine schwere Unbilligkeit für den Hauptgesellschafter bedeuten würde, so bestimmt sich der Umfang der Verpflichtungen nach Billigkeit unter Würdigung der vertraglichen Rechte aller Beteiligten.
+- 2. Die Kapitalgesellschaft erlischt, einer besonderen Löschung bedarf es nicht.
+- 3. Der Hauptgesellschafter hat den anderen Gesellschaftern eine angemessene Barabfindung zu gewähren. Die Barabfindung ist zwei Monate nach dem Tag, an dem die Eintragung der Umwandlung gemäß § 10 HGB als bekanntgemacht gilt, fällig und verjährt innerhalb von drei Jahren.
+- 4. Der Mangel der notariellen Beurkundung des Umwandlungsbeschlusses wird durch die Eintragung in das Firmenbuch geheilt.
+(3) Im übrigen sind auf die Umwandlung, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, die Vorschriften über die Verschmelzung durch Aufnahme (§§ 220 bis 221a, § 225a Abs. 2, §§ 225b bis 225m - ausgenommen § 225c Abs. 3 und 4, § 225e Abs. 3 zweiter Satz und § 225j Abs. 2 -, §§ 226 bis 232 AktG, §§ 97, 98 und § 100 GmbHG) sinngemäß anzuwenden; ist der Hauptgesellschafter keine Kapitalgesellschaft, so gilt dies nur für die übertragende Kapitalgesellschaft. An die Stelle des Verschmelzungsvertrags tritt der Umwandlungsplan, den der Vorstand (die Geschäftsführung) der umzuwandelnden Kapitalgesellschaft gemeinsam mit dem Hauptgesellschafter aufzustellen hat; an die Stelle des Umtauschverhältnisses tritt die Höhe der baren Abfindung für die Anteilsrechte. Im Umwandlungsplan ist darauf hinzuweisen, daß jedem Minderheitsgesellschafter ein Anspruch auf eine angemessene Abfindung gemäß Abs. 2 zusteht, weiters darauf, daß die Gesellschafter, auch wenn sie der Umwandlung zustimmen, in sinngemäßer Anwendung des § 225c Abs. 1 und 2 AktG bei dem Gericht, in dessen Sprengel die Kapitalgesellschaft ihren Sitz hat, innerhalb einer Frist von einem Monat nach dem Tag, an dem die Eintragung der Umwandlung gemäß § 10 HGB als bekanntgemacht gilt, einen Antrag auf Überprüfung des Barabfindungsangebots stellen können.
+(4) Der Umwandlungsbeschluß ist notariell zu beurkunden. Der beschlossene Umwandlungsplan ist in die Niederschrift über den Beschluß aufzunehmen oder dieser als Anlage beizufügen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12038592","since":"1996-07-01"} -->
+
+**Anmeldung und Eintragung der Umwandlung**
+§ 3. (1) Der Vorstand (die Geschäftsführung) der Kapitalgesellschaft und der Hauptgesellschafter haben die Umwandlung zur Eintragung in das Firmenbuch beim Gericht, in dessen Sprengel die Kapitalgesellschaft ihren Sitz hat, anzumelden. Der Anmeldung sind in Urschrift, Ausfertigung oder beglaubigter Abschrift beizufügen:
+- 1. der Umwandlungsplan;
+- 2. die Niederschrift des Umwandlungsbeschlusses;
+- 3. wenn die Umwandlung einer behördlichen Genehmigung bedarf, die Genehmigungsurkunde;
+- 4. die Umwandlungsberichte;
+- 5. die Prüfungsberichte;
+- 6. die Schlußbilanz der umzuwandelnden Kapitalgesellschaft;
+- 7. Erklärungen des Vorstands der umzuwandelnden Kapitalgesellschaft und des Vertretungsorgans des Hauptgesellschafters, daß eine Klage auf Anfechtung oder Feststellung der Nichtigkeit des Umwandlungsbeschlusses (der Umwandlungsbeschlüsse) innerhalb eines Monats nach der Beschlußfassung nicht erhoben oder zurückgenommen worden ist oder daß alle Anteilsinhaber durch notariell beurkundete Erklärung auf eine solche Klage verzichtet haben. Können diese Erklärungen nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG vorzugehen. Verzichtet der Hauptgesellschafter gemäß § 231 Abs. 1 AktG auf die Einholung der Zustimmung seiner Anteilsinhaber, so hat er überdies eine Erklärung abzugeben, daß seine Anteilsinhaber von ihrem Recht gemäß § 231 Abs. 3 AktG nicht Gebrauch machen.
+(2) Ist der Hauptgesellschafter nicht im Firmenbuch eingetragen, aber als Nachfolgerechtsträger hiezu verpflichtet, so sind der Anmeldung der Umwandlung alle hiefür erforderlichen Unterlagen anzuschließen. Wenn die umzuwandelnde Kapitalgesellschaft und der Nachfolgerechtsträger ihren Sitz nicht im selben Gerichtssprengel haben, hat das Gericht, in dessen Sprengel die umzuwandelnde Kapitalgesellschaft ihren Sitz hat, gleichzeitig mit der Umwandlung und der Eintragung des Nachfolgerechtsträgers die Beendigung seiner Zuständigkeit auszusprechen und dies dem Gericht, in dessen Sprengel der Nachfolgerechtsträger seinen Sitz hat, mitzuteilen. Weiters hat es diesem Gericht die bei ihm aufbewahrten Urkunden und sonstigen Schriftstücke zu übersenden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12038593","since":"1996-07-01"} -->
+
+**Firmenfortführung**
+§ 4. (1) Führt die umzuwandelnde Kapitalgesellschaft den Namen einer natürlichen Person in ihrer Firma, so kann der Hauptgesellschafter, sofern er das von der Kapitalgesellschaft betriebene Unternehmen weiterführt, die bisherige Firma mit oder ohne Beifügung eines das Nachfolgeverhältnis andeutenden Zusatzes fortführen.
+(2) Führt die umzuwandelnde Kapitalgesellschaft nicht den Namen einer natürlichen Person in ihrer Firma, so kann der Hauptgesellschafter, sofern er das von der Kapitalgesellschaft betriebene Unternehmen weiterführt, die bisherige Firma nur mit der Beifügung eines das Nachfolgeverhältnis andeutenden Zusatzes fortführen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12038594","since":"1996-07-01"} -->
+
+**Umwandlung unter gleichzeitiger Errichtung einer offenen**
+**Handelsgesellschaft, Kommanditgesellschaft oder eingetragenen**
+**Erwerbsgesellschaft**
+§ 5. (1) Die Hauptversammlung (Generalversammlung) einer Kapitalgesellschaft kann die Errichtung einer offenen Handelsgesellschaft, einer Kommanditgesellschaft oder einer eingetragenen Erwerbsgesellschaft und zugleich die Übertragung des Vermögens der Kapitalgesellschaft auf die offene Handelsgesellschaft, Kommanditgesellschaft oder eingetragene Erwerbsgesellschaft beschließen. An diesen Personengesellschaften müssen Personen, deren Anteilsrechte zumindest neun Zehntel des Grundkapitals (Stammkapitals) der Kapitalgesellschaft umfassen, wieder im gleichen Ausmaß als Gesellschafter beteiligt sein.
+(2) Der Umwandlungsbeschluß bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals (Stammkapitals) umfaßt. Umfaßt die Mehrheit nicht außerdem neun Zehntel des gesamten Grundkapitals (Stammkapitals), so ist dieser Beschluß nur rechtswirksam, wenn der Kapitalgesellschaft innerhalb dreier Monate Erklärungen, der Umwandlung zuzustimmen, so vieler Kapitalgesellschafter, die gegen den Umwandlungsbeschluß gestimmt haben oder an der Abstimmung nicht beteiligt waren, zugehen, daß diese Mehrheit erreicht ist; solche Erklärungen müssen gerichtlich oder notariell beglaubigt unterfertigt sein.
+(3) Im Umwandlungsbeschluß gemäß Abs. 1 sind auch die Namen der Gesellschafter, das Ausmaß ihrer Beteiligung, die Firma, die Rechtsform und der Sitz der Personengesellschaft festzusetzen.
+(4) Der Vorstand (die Geschäftsführung) der umzuwandelnden Kapitalgesellschaft und die Gesellschafter der zu errichtenden Personengesellschaft haben die Umwandlung sowie die Errichtung der Personengesellschaft zur Eintragung bei dem Gericht, in dessen Sprengel die umzuwandelnde Kapitalgesellschaft ihren Sitz hat, anzumelden; hiebei sind die Vorschriften über die Anmeldung und Eintragung von Personengesellschaften zu beachten.
+(5) Die §§ 2 bis 4 sind sinngemäß anzuwenden. Die Personengesellschaft entsteht mit der Eintragung des Umwandlungsbeschlusses im Firmenbuch.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR12038595","since":"1996-07-01"} -->
+
+**Artikel XVI**
+**Verweisungen**
+(1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## Art. 17
+<!-- {"label":"Art. 17","id":"NOR12038596","since":"1996-07-01"} -->
+
+**Artikel XVII**
+**Inkrafttreten, Schluß-, Aufhebungs- und Übergangsbestimmungen, Vollziehungsklausel**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft.
+(2) Die Vorschriften des Art. I dieses Bundesgesetzes sind erstmalig auf das nach dem 30. Juni 1996 beginnende Geschäftsjahr anzuwenden, soweit im folgenden nichts anderes angeordnet ist. Die neuen Vorschriften können auch schon auf ein früheres Geschäftsjahr angewendet werden, jedoch nur insgesamt.
+(3) 1. § 198 Abs. 9 und 10 HGB in der Fassung dieses Bundesgesetzes braucht nicht auf Unterschiedsbeträge angewendet zu werden, die in Geschäftsjahren entstanden sind, welche vor dem 1. Juli 1996 geendet haben.
+2. § 235 Z 3 HGB in der Fassung dieses Bundesgesetzes ist auf die Auflösung von Rücklagen anzuwenden, die für ein Geschäftsjahr vorgenommen wird, welches nach dem 30. Juni 1996 beginnt. Von der Anwendbarkeit des § 235 Z 3 HGB in der Fassung dieses Bundesgesetzes ausgenommen sind Kapitalrücklagen aus Umgründungen, die in Geschäftsjahren gebildet worden sind, die vor dem 1. Jänner 1992 geendet haben.
+(4) Die Rechtsfolgen der Größenmerkmale gemäß § 221 und § 246 HGB in der Fassung dieses Bundesgesetzes treten ein, wenn diese Merkmale an den beiden dem 31. Dezember 1996 vorangehenden Abschlußstichtagen zutreffen.
+(5) Für bereits bestehende Bilanzansätze „Aufwendungen für das Umstellen eines Betriebes“ gemäß § 198 Abs. 3 HGB bleiben die Vorschriften des § 210, § 226 Abs. 1 und Abs. 2 sowie § 231 Z 7 HGB in der bisherigen Fassung bis zum Ende des jeweiligen Abschreibungszeitraumes in Geltung.
+(6) § 198 Abs. 7 HGB in der Fassung dieses Bundesgesetzes ist erstmalig mit 1. Jänner 1998 anzuwenden. Zum 1. Jänner 1998 bestehende Bilanzansätze für aktivierte Geldbeschaffungskosten gemäß § 198 Abs. 7 zweiter Satz HGB in der bisherigen Fassung können bis zum Ende des jeweiligen Abschreibungszeitraums beibehalten werden.
+(7) Die Anpassung der Satzung an § 17 AktG in der Fassung dieses Bundesgesetzes und die Aufnahme der Bezeichnung „Aktiengesellschaft“ in die Firma sind bis zum 31. Dezember 1997 zur Eintragung in das Firmenbuch anzumelden. Die erforderlichen Anpassungen der Satzung gelten als Änderungen, die nur ihre Fassung betreffen (§ 145 Abs. 1 zweiter Satz AktG).
+(8) Auf Gründungen und Kapitalerhöhungen mit Sacheinlagen oder Sachübernahmen, die vor dem 1. Oktober 1996 zur Eintragung in das Firmenbuch angemeldet werden, können die vor Inkrafttreten des Art. II dieses Bundesgesetzes geltenden Vorschriften, aber nur insgesamt, angewendet werden. Dies ist in den Anmeldungen zum Firmenbuch zu erklären.
+(9) Die Frist des § 65a Abs. 2 AktG in der Fassung dieses Bundesgesetzes beginnt für vor Inkrafttreten dieses Bundesgesetzes erworbene eigene Aktien mit dessen Inkrafttreten.
+(10) Die gemäß § 225 Abs. 5 HGB in der Fassung dieses Bundesgesetzes vorgeschriebenen Rücklagen sind für Anteile, die vor Inkrafttreten dieses Bundesgesetzes erworben wurden, gleichmäßig verteilt innerhalb der drei auf das Inkrafttreten dieses Bundesgesetzes folgenden Geschäftsjahre zu bilden; eine vorzeitige Anpassung an das vorgeschriebene Ausmaß ist zulässig.
+(11) Auf Verschmelzungen, Spaltungen und Umwandlungen, die vor dem 1. Oktober 1996 zur Eintragung in das Firmenbuch angemeldet werden, können die vor Inkrafttreten der Art. II, III, VIII, XI, XII, XIII, XIV dieses Bundesgesetzes geltenden Vorschriften, aber nur insgesamt, angewendet werden. Dies ist in den Anmeldungen zum Firmenbuch zu erklären.
+(12) Die gesetzlichen Vertreter bereits bestehender inländischer Zweigniederlassungen ausländischer Rechtsträger haben die in § 13 HGB, § 254 AktG und § 107 GmbHG in der Fassung dieses Bundesgesetzes geforderten Angaben mit der nächsten Anmeldung bei Gericht nachzuholen; die Anmeldung dieser Angaben zur Eintragung in das Firmenbuch hat jedoch längstens drei Jahre nach dem Inkrafttreten dieses Bundesgesetzes zu erfolgen.
+(13) Mit Ablauf des 30. Juni 1996 treten das Bundesgesetz über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 458/1993, und das Bundesgesetz über die Umwandlung von Handelsgesellschaften, BGBl. Nr. 187/1954, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 458/1993, außer Kraft.
+(14) Die Bestellung der Mitglieder des Gremiums zur Überprüfung des Umtauschverhältnisses gemäß § 225m AktG sowie organisatorische und personelle Maßnahmen im Zusammenhang mit der Einrichtung dieses Gremiums können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Die erste einheitliche Funktionsperiode endet am 31. Dezember 2001.
+(15) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der Artikel I bis VIII sowie XIII bis XVII der Bundesminister für Justiz, hinsichtlich des Artikels IX der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, und hinsichtlich der Artikel X bis XII der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz betraut.

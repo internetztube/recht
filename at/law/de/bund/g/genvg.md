@@ -49,9 +49,9 @@ language_status: "official"
 (2) Das Gericht des Sitzes der übertragenden Genossenschaft hat von Amts wegen die bei ihm aufbewahrten Urkunden und sonstige Schriftstücke nach der Eintragung der Verschmelzung dem Gericht des Sitzes der übernehmenden Genossenschaft zur Aufbewahrung zu übersenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12036753","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12038598","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-§ 6. Für den Gläubigerschutz gilt § 227 des Aktiengesetzes 1965 in der jeweils geltenden Fassung sinngemäß.
+§ 6. Für den Gläubigerschutz gilt § 226 des Aktiengesetzes 1965 in der jeweils geltenden Fassung sinngemäß.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12035613","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
