@@ -79,15 +79,16 @@ Ausmaß der Sonderunterstützung für den Personenkreis gemäß § 1 Abs. 1 Z 2
 § 6. Arbeitslosen, die Sonderunterstützung bereits bezogen haben, ist auf Antrag der Fortbezug der Sonderunterstützung zu gewähren, sofern nicht die Anspruchsvoraussetzungen für die Gewährung einer im § 4 genannten Pension erfüllt sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12096615","since":"1986-01-01","amended_by":"BGBl. Nr. 568/1985"} -->
+<!-- {"label":"§ 7","id":"NOR12111153","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 **Krankenversicherung**
 § 7. (1) Die Bezieher von Sonderunterstützung sind gemäß Artikel II Abschnitt 5 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe krankenversichert, daß
 - 1. Dienstnehmer, die während ihres letzten Dienstverhältnisses bei der Versicherungsanstalt des österreichischen Bergbaues krankenversichert waren, bei dieser Versicherungsanstalt, Dienstnehmer, die während des letzten Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse, alle übrigen Dienstnehmer bei der Gebietskrankenkasse ihres Wohnortes versicherungszuständig sind,
-- 2. der Beitrag zur Krankenversicherung mit dem für Angestellte in Betracht kommenden Hundertsatz der Beitragsgrundlage zu bemessen ist,
+- 2. der Beitrag zur Krankenversicherung 7 vH beträgt,
 - 3. als Beitragsgrundlage die Sonderunterstützung einschließlich der Sonderzahlungen (§ 5 Abs. 4) bzw. die Leistung nach § 2 Abs. 3 gilt und
 - 4. für die Leistungen aus der Krankenversicherung der Anspruch auf Sonderunterstützung dem Bezug einer Pension gleichsteht.
 (2) Für die Zeit von der Antragstellung auf Zuerkennung der Sonderunterstützung bis zum Erhalt der darüber ergangenen Erledigung sind die §§ 10 Abs. 7, 12 Abs. 5 zweiter Satz und 79 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, der § 6 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes bzw. der § 6 Abs. 2 des Bauern-Sozialversicherungsgesetzes über die vorläufige Krankenversicherung mit der Maßgabe anzuwenden, daß die Bescheinigung vom zuständigen Arbeitsamt auszustellen ist.
+(3) Abweichend von § 42 des Arbeitslosenversicherungsgesetzes 1977 ist der Krankenversicherungsbeitrag gemäß Abs. 1 Z 2 für den Personenkreis gemäß § 1 Abs. 1 Z 1 im Ausmaß von 3,5 vH von der Sonderunterstützung einzubehalten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12096616","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
