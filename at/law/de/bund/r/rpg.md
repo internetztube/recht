@@ -13,11 +13,12 @@ language_status: "official"
 # Rechtspraktikantengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12034226","since":"1988-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40012272","since":"2000-08-01","amended_by":"BGBl. I Nr. 109/2000"} -->
 
-Gerichtspraxis
-§ 1. (1) Die Gerichtspraxis soll Personen, die die wissenschaftliche Berufsvorbildung abgeschlossen haben und zur Führung des akademischen Grades eines Magisters der Rechtswissenschaften berechtigt sind, die Möglichkeit geben, ihre Berufsvorbildung durch eine Tätigkeit bei Gericht fortzusetzen und dabei ihre Rechtskenntnisse zu erproben und zu vertiefen.
+**Gerichtspraxis**
+§1. (1) Die Gerichtspraxis soll Personen, die die wissenschaftliche Berufsvorbildung abgeschlossen haben und zur Führung des akademischen Grades eines Magisters der Rechtswissenschaften berechtigt sind, die Möglichkeit geben, ihre Berufsvorbildung durch eine Tätigkeit bei Gericht fortzusetzen und dabei ihre Rechtskenntnisse zu erproben und zu vertiefen.
 (2) Rechtspraktikanten sind Personen, die in Gerichtspraxis stehen.
+(3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12034227","since":"1988-01-01"} -->
@@ -172,6 +173,26 @@ Auszahlung
 **Ersatz von Übergenüssen und Verjährung**
 § 21. Der Ersatz zu Unrecht empfangener Leistungen (Übergenüsse), die Verjährung des Anspruches auf Leistung und des Rechtes auf Rückforderung zu Unrecht entrichteter Leistungen bestimmen sich nach den §§ 13a und 13b des Gehaltsgesetzes 1956.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR40012273","since":"2000-08-01"} -->
+
+**Diskriminierungsverbot**
+§ 22. (1) Ein Rechtspraktikant darf im Zusammenhang mit der Gerichtspraxis weder unmittelbar noch mittelbar auf Grund des Geschlechtes diskriminiert werden. § 2 Abs. 6 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, ist anzuwenden.
+(2) Eine Diskriminierung auf Grund des Geschlechtes liegt auch vor, wenn ein Rechtspraktikant im Zusammenhang mit der Gerichtspraxis
+- 1. durch einen Justizbediensteten sexuell belästigt wird oder
+- 2. durch Dritte sexuell belästigt wird oder
+- 3. durch Dritte sexuell belästigt wird und der Vorsteher des Gerichtes es schuldhaft unterlässt, eine angemessene Abhilfe zu schaffen.
+(3) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird,
+- 1. das die Würde einer Person beeinträchtigt,
+- 2. das für den Rechtspraktikanten unerwünscht, unangebracht oder anstößig ist, und
+  - 3. a) das ein einschüchterndes, feindseliges oder demütigendes Umfeld für den Rechtspraktikanten schafft oder
+  - b) bei dem der Umstand, dass der Rechtspraktikant ein der sexuellen Sphäre zugehöriges Verhalten eines Justizbediensteten zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung im Zusammenhang mit der Gerichtspraxis gemacht wird.
+(4) Eine durch einen Justizbediensteten erfolgte Diskriminierung ist als Dienstpflichtverletzung zu verfolgen.
+(5) Ein auf Grund des Geschlechts gemäß Abs. 2 diskriminierter Rechtspraktikant hat gegenüber dem Belästiger und im Fall des Abs. 2 Z 3 auch gegenüber dem Bund Anspruch auf Ersatz des erlittenen Schadens. § 18 Abs. 3 des Bundes-Gleichbehandlungsgesetzes ist anzuwenden.
+(6) Ansprüche nach Abs. 5 sind binnen sechs Monaten gerichtlich geltend zu machen.
+(7) Ein Rechtspraktikant, der eine ihm zugefügte Diskriminierung gemäß Abs. 1 oder 2 behauptet, ist zur Antragstellung an die Gleichbehandlungskommission des Bundes berechtigt. Die §§ 23 und 25 des Bundes-Gleichbehandlungsgesetzes sind sinngemäß anzuwenden.
+(8) Die Abs. 1 bis 7 sind sinngemäß auf Personen anzuwenden, die die Zulassung zur Gerichtspraxis beantragt, die Gerichtspraxis aber noch nicht angetreten haben.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12034248","since":"1988-01-01"} -->
 
@@ -197,10 +218,10 @@ Auszahlung
 § 26. Der Rechtspraktikant hat Anspruch auf eine Amtsbestätigung über die in der Gerichtspraxis zurückgelegten Zeiten. Diese Amtsbestätigung ist nur auf Antrag auszustellen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12034252","since":"1988-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40012274","since":"2000-08-01","amended_by":"BGBl. I Nr. 109/2000"} -->
 
-Zuständigkeit und Verfahren
-§ 27. Auf die nach diesem Bundesgesetz durchzuführenden Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1950, BGBl. Nr. 172, anzuwenden. Zuständige Behörde ist der Präsident des Oberlandesgerichtes. Über Berufungen hat der Bundesminister für Justiz zu entscheiden. Berufungen gegen Bescheide, mit denen die Ausschließung von der Gerichtspraxis verfügt wird oder mit denen der Ausbildungsbeitrag gekürzt wird, haben keine aufschiebende Wirkung.
+**Zuständigkeit und Verfahren**
+§ 27. Auf die nach diesem Bundesgesetz durchzuführenden Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden. Zuständige Behörde ist der Präsident des Oberlandesgerichtes. Über Berufungen hat der Bundesminister für Justiz zu entscheiden. Berufungen gegen Bescheide, mit denen die Ausschließung von der Gerichtspraxis verfügt wird oder mit denen der Ausbildungsbeitrag gekürzt wird, haben keine aufschiebende Wirkung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12034253","since":"1988-01-01"} -->
@@ -209,7 +230,7 @@ Zuständigkeit und Verfahren
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12039982","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 29","id":"NOR40012275","since":"2000-08-01","amended_by":"BGBl. I Nr. 109/2000"} -->
 
 Aufhebung von Rechtsvorschriften,
 Inkrafttreten und Vollziehung
@@ -221,7 +242,7 @@ Inkrafttreten und Vollziehung
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
 - 3. die Verordnung RGBl. Nr. 5/1911 zum Vollzuge des Gesetzes über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten.
-(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des § 24 im Einvernehmen mit dem Bundesminister für Arbeit und Soziales betraut.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des § 24 im Einvernehmen mit der Bundesministerin für soziale Sicherheit und Generationen betraut.
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160270","since":"1992-03-01"} -->
