@@ -1173,9 +1173,9 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (2) Gemäß Abs. 1 verhängte Geldstrafen können auch durch Abzüge vom Arbeitslosengeld und von der Notstandshilfe eingebracht werden. (BGBl. Nr. 92/1959, Art. 6 lit. f)
 
 ## Art. 6 § 73
-<!-- {"label":"Art. 6 § 73","id":"NOR12098241","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
+<!-- {"label":"Art. 6 § 73","id":"NOR12109102","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 73. Die Eingänge aus den gemäß den §§ 71 und 72 verhängten Geldstrafen fließen dem Fonds der Arbeitsmarktverwaltung (§ 64) zu.
+§ 73. Die Eingänge aus den gemäß den §§ 71 und 72 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161261","since":"1990-01-01"} -->
@@ -1232,7 +1232,7 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12109062","since":"1994-01-12","amended_by":"BGBl. Nr. 25/1994"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12109104","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1243,17 +1243,22 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (6) Verordnungen auf Grund des Bundesgesetzes BGBl. Nr. 502/1993 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit dem im Abs. 5 bezeichneten Zeitpunkt in Kraft treten.
 (7) § 12 Abs. 3 lit. g und h, Abs. 4, Abs. 6 lit. c, § 12 Abs. 9 bis 11, § 16 Abs. 1 lit. a, § 20 Abs. 4 erster Satz, § 21 Abs. 3, Abs. 4 Z 1 lit. a und b, § 25 Abs. 1 letzter Satz, § 26 Abs. 3 lit. e, Abs. 4 lit. d, § 27 Abs. 1 bis 4, § 32, § 32a und § 36 Abs. 3 lit. A sublit. f und lit. B sublit. d erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 817/1993 treten mit 1. Jänner 1994 in Kraft. Die Änderung der Höhe des Familienzuschlages im § 20 Abs. 4 erster Satz und der Lohnklasse im § 21 Abs. 3 gilt für alle Neuansprüche, die ab 1. Jänner 1994 geltend gemacht werden. Für die übrigen Fälle ist der Familienzuschlag von 22,60 S täglich und die Lohnklassentabelle gemäß § 21 Abs. 3 in der Fassung der Bundesgesetze BGBl. Nr. 364/1989 und 412/1990 sowie der Verordnungen BGBl. Nr. 717/1990, 594/1991 und 753/1992 weiter anzuwenden.
 (8) § 1 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 817/1993 tritt mit 1. Jänner 1995 in Kraft.
-(9) §§ 60, 64, 64a sowie 65 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit 1. Jänner 1994 in Kraft und mit Ablauf des 28. Februar 1995 außer Kraft; §§ 60, 64 und 65 in der Fassung des Bundesgesetzes BGBl. Nr. 817/1993 treten mit 1. März 1995 wieder in Kraft.
-(10) § 65a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 tritt mit 1. März 1995 in Kraft.
+(9) §§ 60, 64, 64a sowie 65 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit 1. Jänner 1994 in Kraft.
+(10) Die §§ 8 Abs. 2 und 3, 9 Abs. 1 und 5, 10 Abs. 1 und 2, 12 Abs. 4 und 10, 14 Abs. 1 Z 2 (Anm.: richtig: § 14 Abs. 1 Z 1 und 2), 15 Abs. 1 Z 1 lit. b, 16 Abs. 3, 18 Abs. 6 und 8 lit. d, 21 Abs. 6, 25 Abs. 4, 6 und 7, 32a Abs. 1 und 2, 36 Abs. 2 und 3, 40a, 41 Abs. 5, 42 Abs. 4, 44 Abs. 1 Z 1 und Abs. 2, 45, 46, 47 Abs. 2, 48 Abs. 1 und 2, 49 Abs. 1 und 2, 50, 51 Abs. 2 und 3 (Anm.: idF von Art. 6 Z 1, BGBl. Nr. 314/1994), 53 Abs. 1, 55 Abs. 1, 56, 57, 67, 69, 72 Abs. 1 und 76 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+(11) Die §§ 23, 29 Abs. 2 zweiter Satz, 44 Abs. 1 Z 2, 51 Abs. 1 und 2 (Anm.: idF von Art. 6 Z 16, BGBl. Nr. 314/1994), 54, 58, 59 und 66a Abs. 5 (Anm.: durch ein redaktionelles Versehen eingefügt) treten zu dem Zeitpunkt in Kraft, zu dem der Bundesminister für Arbeit und Soziales durch Verordnung gemäß § 74 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, feststellt, daß die erforderlichen Voraussetzungen erfüllt sind. Vom 1. Juli 1994 bis zu diesem Zeitpunkt sind die §§ 23, 29 Abs. 2 zweiter Satz, 44 Abs. 1 (Anm.: durch ein redaktionelles Versehen eingefügt), 51 Abs. 1 und 2, 54, 58, 59 und 66a Abs. 5 (Anm.: durch ein redaktionelles Versehen eingefügt) in der Fassung des Bundesgesetzes BGBl. Nr. 817/1993 mit der Maßgabe weiterhin anzuwenden, daß die Aufgaben und Befugnisse des Arbeitsamtes der jeweiligen regionalen Geschäftsstelle, des Landesarbeitsamtes der Landesgeschäftsstelle, des Vermittlungsausschusses dem regionalen Beirat sowie des Verwaltungsausschusses dem Landesdirektorium des Arbeitsmarktservice obliegen.
+(12) Mit dem Inkrafttreten des § 44 Abs. 1 Z 2 gehen auf die Krankenversicherungsträger alle hoheitlichen Rechte und Pflichten über, die vor diesem Zeitpunkt im Bereich des Karenzurlaubsgeldes, der Teilzeitbeihilfe oder der Sondernotstandshilfe von den Arbeitsämtern bzw. regionalen Geschäftsstellen des Arbeitsmarktservice ausgeübt wurden. Insbesondere sind Leistungen weiter zu gewähren, noch nicht rechtskräftig abgeschlossene Verfahren fortzuführen und wirken Verpfändungen und Übertragungen der Leistungen sowie Aufrechnungen in bisheriger Weise weiter.
+(13) Ansprüche auf Pensionsvorschuß gemäß § 23 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 412/1990, die über den Tag vor dem in der Verordnung gemäß § 74 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, festgelegten Zeitpunkt hinaus bestehen, werden von den regionalen Geschäftsstellen des Arbeitsmarktservice weiter gewährt. § 23 in der am Tag vor diesem Zeitpunkt geltenden Fassung gilt für diese Fälle sinngemäß weiter.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR12109063","since":"1994-01-12","amended_by":"BGBl. Nr. 25/1994"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR12109105","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Außerkrafttreten
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
 (2) § 36 Abs. 3 lit. B sublit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit Ablauf des 31. Dezember 1995 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
 (3) § 1 Abs. 2 lit. c tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 (4) § 65 Abs. 4 bis 11 treten mit Ablauf des 31. Dezember 1993 außer Kraft.
+(5) Artikel IV tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
+(6) § 29 Abs. 3 zweiter Satz tritt zu dem vom Bundesminister für Arbeit und Soziales durch Verordnung festgelegten Zeitpunkt, spätestens jedoch mit Ablauf des 30. Juni 1997, außer Kraft. Vom 1. Juli 1994 bis zu diesem Zeitpunkt obliegen die Aufgaben des Arbeitsamtes der jeweiligen regionalen Geschäftsstelle des Arbeitsmarktservice und die Aufgaben des Vermittlungsausschusses dem Regionalbeirat.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR12107761","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
@@ -1280,10 +1285,11 @@ des der wiedereingestellten Arbeitnehmerin (des wiedereingestellten Arbeitnehmer
 (5) Die vorstehenden Bestimmungen gelten nicht für den Bund, die Länder, die Gemeindeverbände und die Gemeinden sowie einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder eines solchen Fonds, sowie für Körperschaften des öffentlichen Rechts.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR12161537","since":"1990-07-14"} -->
+<!-- {"label":"Art. 24","id":"NOR12161581","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Artikel XXIV
-Inkrafttreten und Vollziehung (Anm.: zu BGBl. Nr. 609/1977)
+Inkrafttreten und Vollziehung
+(Anm.: zu BGBl. Nr. 609/1977)
 (1) Die Art. I bis VIII und die Art. XI bis XXII treten mit 1. Juli 1990 in Kraft, soweit Abs. 3 nichts anderes bestimmt.
 (2) (Anm.: betrifft das Landarbeitsgesetz 1984, BGBl. Nr. 287/1984)
 (3) Ansprüche nach diesem Bundesgesetz haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Juli 1990 und der Kundmachung dieses Bundesgesetzes erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Juli 1990 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
@@ -1299,3 +1305,5 @@ Inkrafttreten und Vollziehung (Anm.: zu BGBl. Nr. 609/1977)
 (9) (Anm.: Inkrafttretensbestimmung)
 (10) (Anm.: Vollziehungsklausel)
 (11) Mit der Vollziehung des Art. XXI ist der Bundesminister für Arbeit und Soziales betraut.
+(12) Art. XXI Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 514/1994 tritt zu dem Zeitpunkt in Kraft, zu dem der Bundesminister für Arbeit und Soziales durch Verordnung gemäß § 74 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, feststellt, daß die erforderlichen Voraussetzungen erfüllt sind. Bis zu diesem Zeitpunkt ist Art. XXI Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 408/1990 mit der Maßgabe weiterhin anzuwenden, daß ab 1. Juli 1994 Anträge auf Beihilfen spätestens innerhalb von fünf Monaten nach der erfolgten Wiedereinstellung bei der nach dem Standort des Betriebes zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen sind.
+(13) Mit dem Inkrafttreten gemäß Abs. 12 erster Satz gehen auf die Krankenversicherungsträger alle hoheitlichen Rechte und Pflichten über, die vor diesem Zeitpunkt im Bereich der Wiedereinstellungsbeihilfe von den Arbeitsämtern bzw. regionalen Geschäftsstellen des Arbeitsmarktservice ausgeübt wurden; insbesondere sind noch nicht rechtskräftig abgeschlossene Verfahren fortzuführen.
