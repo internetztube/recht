@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Zur rationellen und sparsamen Energieverwendung in Gebäuden mit mindestens vier Nutzungsobjekten, die durch gemeinsame Wärmeversorgungsanlagen mit Wärme versorgt werden, sind die Heiz- und Warmwasserkosten unabhängig von der Rechtsform zum überwiegenden Teil auf der Grundlage des tatsächlichen Verbrauchs abzurechnen, sofern die Wärmeabnehmer Einfluß auf den Verbrauch haben und die erwartete Energieeinsparung die Kosten übersteigt, die sich aus dem Einbau und Betrieb der Vorrichtungen zur Ermittlung der Verbrauchsanteile ergeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12078874","since":"1992-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR12081732","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten:
@@ -39,9 +39,11 @@ denjenigen, der ein mit Wärme versorgtes Nutzungsobjekt im Sinn der Z 5 entwede
   - b) als einer, der sein Benützungsrecht am Nutzungsobjekt unmittelbar vom Eigentümer oder Fruchtnießer des Gebäudes ableitet, oder
   - c) als Wohnungseigentümer nutzt;
 - 5. Nutzungsobjekte:
-die mit Wärme versorgten Wohnungen oder sonstigen selbständigen Räumlichkeiten (wie Geschäftsräumlichkeiten) einschließlich solcher, die der allgemeinen Benützung dienen, oder jener, deren Zweckbestimmung einer ausschließlichen Benützung entgegensteht (wie Hausbesorgerwohnung, Hobbyraum und Sauna);
+die mit Wärme versorgten Wohnungen oder sonstigen selbständigen Räumlichkeiten (wie Geschäftsräumlichkeiten) im Sinn des § 12 Abs. 2 Z 2 des Wohnungseigentumsgesetzes 1975, BGBl. Nr. 417, einschließlich solcher, die der allgemeinen Benützung dienen, und jener, deren Zweckbestimmung einer aus schließlichen Benützung entgegensteht (wie Hausbesorgerwohnung, Hobbyraum und Sauna);
 - 6. beheizbare Nutzfläche:
-die Nutzfläche im Sinn des § 6 des Wohnungseigentumsgesetzes 1975, die Flächen von sonstigen Räumen im Sinn der Z 5 sowie von Keller-, Dachboden- und Hobbyräumen, Garagen, Saunen und Loggien, sofern sie von der gemeinsamen Wärmeversorgungsanlage mit Wärme versorgt werden;
+  - a) jedenfalls die Nutzfläche im Sinn des § 6 des Wohnungseigentumsgesetzes 1975, ausgenommen jener offener Loggien und
+  - b) die Flächen von sonstigen Räumen im Sinn der Z 5 sowie von Keller-, Dachboden- und Hobbyräumen, Garagen und Saunen;
+diese jedoch nur dann, wenn sie von einer gemeinsamen Wärmeversorgungsanlage mit Wärme versorgt werden;
 - 7. wirtschaftliche Einheit:
 eine Mehrzahl von Nutzungsobjekten in einem oder mehreren Gebäuden oder Gebäudeteilen mit gemeinsamer Wärmeversorgung und -abrechnung, unabhängig davon, ob die Gebäude oder Gebäudeteile auf einer Liegenschaft oder auf mehreren Liegenschaften errichtet sind;
 - 8. Heiz- und Warmwasserkosten:
@@ -68,11 +70,14 @@ den auf den einschlägigen wissenschaftlichen Erkenntnissen beruhenden Entwicklu
 (3) Für Gebäude und wirtschaftliche Einheiten, für die bereits vor dem 1. Oktober 1992 Heiz- und Warmwasserkosten verbrauchsabhängig abgerechnet wurden, gelten der I. bis IV. Abschnitt nach Maßgabe des § 29.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12078876","since":"1992-10-01"} -->
+<!-- {"label":"§ 4","id":"NOR12081733","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
 
 **Verhältnis zu anderen Regelungen**
 § 4. (1) Sonstige bundesgesetzliche oder vertragliche Regelungen über die Heiz- und Warmwasserkosten sind nur anzuwenden, soweit sie nicht mit diesem Bundesgesetz in Widerspruch stehen.
-(2) Wird ein Gebäude (eine wirtschaftliche Einheit) mit Wärme versorgt, die nicht im Gebäude (in der wirtschaftlichen Einheit) erzeugt wird, richten sich die Erhaltungspflichten betreffend die gemeinsame Wärmeversorgungsanlage nach den vertraglichen Vereinbarungen in den Wärmelieferungsverträgen. Liegen solche Vereinbarungen nicht vor, ist § 7 anzuwenden.
+(2) Wird ein Gebäude (eine wirtschaftliche Einheit) mit Wärme versorgt, die
+- 1. nicht im Gebäude (in der wirtschaftlichen Einheit) erzeugt wird oder
+- 2. von einem gewerbsmäßigen Wärmeerzeuger mit Zustimmung der Wärmeabnehmer im Gebäude (in der wirtschaftlichen Einheit) erzeugt wird,
+richten sich die Erhaltungspflichten betreffend die gemeinsame Wärmeversorgungsanlage nach den vertraglichen Vereinbarungen in den Wärmelieferungsverträgen. Liegen solche Vereinbarungen nicht vor, ist § 7 anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12078877","since":"1992-10-01"} -->
@@ -85,7 +90,7 @@ den auf den einschlägigen wissenschaftlichen Erkenntnissen beruhenden Entwicklu
 (3) Eine Untauglichkeit im Sinn des Abs. 2 liegt jedenfalls dann vor, wenn der Wärmeverbrauch im Gebäude (wirtschaftliche Einheit) nicht überwiegend von den Wärmeabnehmern beeinflußt werden kann.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12078878","since":"1992-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR12081734","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
 
 **Ausstattung mit Vorrichtungen zur Erfassung (Messung) der Verbrauchsanteile**
 § 6. (1) Soweit sonst keine Verpflichtung zur Ausstattung des Gebäudes mit Vorrichtungen zur Erfassung (Messung) der Verbrauchsanteile besteht, kann jeder Wärmeabnehmer auch nachträglich eine solche Ausstattung verlangen, wenn
@@ -93,7 +98,7 @@ den auf den einschlägigen wissenschaftlichen Erkenntnissen beruhenden Entwicklu
 - 2. sich die Wirtschaftlichkeit einer solchen Ausstattung aus einem Vergleich der dafür entstehenden Kosten mit dem daraus zu erzielenden Nutzen ergibt. Die Wirtschaftlichkeit ist gegeben, wenn die aus der Ermittlung der Verbrauchsanteile innerhalb der üblichen Nutzungsdauer zu erwartende Einsparung an Energiekosten
   - a) mindestens 10 vH beträgt und
   - b) höher ist als die Summe aus den nach dem Stand der Technik erforderlichen Kosten der Ausstattung einerseits und aus den innerhalb der üblichen Nutzungsdauer laufend anfallenden Aufwendungen für die Ermittlung der Verbrauchsanteile andererseits.
-(2) Ein Antrag nach Abs. 1 ist nur zulässig, wenn zugleich ein von einem Ziviltechniker des hiefür in Betracht kommenden Fachgebiets (insbesondere Maschinenbau, Wirtschaftsingenieurwesen im Maschinenbau, Technische Chemie) oder von einem allgemein beeideten gerichtlichen Sachverständigen für Gas-, Heiz- und Feuerungstechnik erstellter Kosten-Nutzen-Vergleich im Sinn des Abs. 1 Z 2 vorgelegt wird.
+(2) Ein Antrag nach Abs. 1 ist nur zulässig, wenn zugleich ein von einem Ziviltechniker des hiefür in Betracht kommenden Fachgebiets (insbesondere Maschinenbau, Wirtschaftsingenieurwesen im Maschinenbau, Technische Chemie) oder von einem allgemein beeideten gerichtlichen Sachverständigen für Gas-, Heiz- und Feuerungstechnik oder von einem einschlägigen Technischen Büro im Sinne der Gewerbeordnung 1973 erstellter Kosten-Nutzen-Vergleich im Sinn des Abs. 1 Z 2 vorgelegt wird.
 (3) Bei Vorliegen der Voraussetzungen des Abs. 1 Z 1 und 2 hat jeder Wärmeabnehmer die nachträgliche Ausstattung seines Nutzungsobjekts mit Vorrichtungen im Sinn des Abs. 1 zu dulden.
 
 ## § 7
@@ -251,7 +256,7 @@ und
 § 24. Soweit ein Wärmeabnehmer gegen die gehörig gelegte Abrechnung nicht spätestens sechs Monate nach Rechnungslegung schriftlich begründete Einwendungen erhebt, gilt die Abrechnung im Verhältnis zwischen Wärmeabnehmer und Wärmeabgeber als genehmigt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12078897","since":"1992-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR12081737","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
 
 **IV. Abschnitt**
 **Besondere Verfahrensvorschriften**
@@ -268,7 +273,7 @@ und
 - 9. Durchsetzung des Anspruchs auf Zwischenermittlung der Verbrauchsanteile (§ 23 Abs. 1);
 - 10. Änderung der vor dem 1. Jänner 1993 angewendeten Aufteilungsschlüssel (§ 29 Abs. 5).
 (2) In den im Abs. 1 genannten Angelegenheiten entscheidet das Gericht im Verfahren außer Streitsachen. § 37 Abs. 3 und 4 und die §§ 39, 40 und 41 MRG sind sinngemäß anzuwenden.
-(3) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, können in den im Abs. 1 genannten Angelegenheiten Anträge sowohl von jedem Wärmeabnehmer als auch vom Wärmeabgeber gestellt werden. In den Verfahren nach Abs. 1 sind auch der Verwalter des Gebäudes und das gemäß § 8 Abs. 2 beauftragte Unternehmen von Amts wegen beizuziehen. Wenn an einem Nutzungsobjekt Wohnungseigentum begründet ist, kommt dem Verwalter in den Verfahren nach Abs. 1 Z 8 auch Parteistellung zu.
+(3) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, können in den im Abs. 1 genannten Angelegenheiten Anträge sowohl von jedem Wärmeabnehmer als auch vom Wärmeabgeber gestellt werden. In den Verfahren nach Abs. 1 sind auch der Verwalter des Gebäudes und das mit der Wärmeabrechnung beauftragte Unternehmen, in den Verfahren nach Abs. 1 Z 1, 4 und 5 auch ein gewerbsmäßiger Wärmeerzeuger im Sinn des § 4 Abs. 2 Z 2 von Amts wegen beizuziehen. Wenn an einem Nutzungsobjekt Wohnungseigentum begründet ist, kommt dem Verwalter in den Verfahren nach Abs. 1 Z 8 auch Parteistellung zu.
 (4) Wird ein Verfahren nach Abs. 1 Z 2, 3, 6, 8 oder 10 anhängig gemacht, so wird der Fortlauf der in § 21 Abs. 6 angeführten Frist für die Dauer dieses Verfahrens gehemmt.
 (5) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung für verbindlich erklärte ÖNORMEN bezeichnen, die in besonderem Maß geeignet sind, das Vorliegen der Voraussetzungen
 - 1. für die Verbrauchsermittlung im Sinn des § 5 und
@@ -298,7 +303,7 @@ festzustellen.
 § 28. (Anm.: Änderung des Mietrechtsgesetzes, BGBl. Nr. 520/1981)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12081735","since":"1993-11-27","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 29","id":"NOR12081736","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
 
 **VIII. Abschnitt**
 **Schluß- und Übergangsbestimmungen**
