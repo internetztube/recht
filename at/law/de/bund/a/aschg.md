@@ -1400,13 +1400,13 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12108994","since":"1995-01-01"} -->
+<!-- {"label":"§ 97","id":"NOR40170570","since":"1999-07-01"} -->
 
 **Meldung von Bauarbeiten**
 § 97. (1) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat Bauarbeiten, die voraussichtlich länger als fünf Arbeitstage dauern, nachweislich zu melden.
 (2) Die Meldung muß spätestens eine Woche vor Arbeitsbeginn erfolgen. Die Arbeiten dürfen erst nach erfolgter Meldung begonnen werden. In Katastrophenfällen, bei unaufschiebbaren Arbeiten und bei kurzfristig zu erledigenden Aufträgen ist die Meldung spätestens am Tag des Arbeitsbeginns zu erstatten.
 (3) Die Meldung muß alle zur Wahrnehmung des Arbeitnehmerschutzes erforderlichen Angaben enthalten.
-(4) (Anm.: Tritt erst mit Inkrafttreten von Regelungen über die Meldepflicht der Auftraggeber in Kraft, vgl. § 118 Abs. 2.)
+(4) Erfolgt vor Beginn der Bauarbeiten eine Meldung an das Arbeitsinspektorat durch den Auftraggeber oder eine von ihm beauftragte Person, und enthält diese Meldung alle für die Wahrnehmung des Arbeitnehmerschutzes erforderlichen Angaben, so entfällt die Meldepflicht der Arbeitgeber.
 (5) Werden auf einer Baustelle Bauarbeiten von mehreren Arbeitgebern unmittelbar aufeinanderfolgend ausgeführt, obliegt die Meldepflicht jenem Arbeitgeber, der zuerst mit den Arbeiten auf der Baustelle beginnt.
 (6) Mit besonderen Gefahren verbundene Bauarbeiten sind abweichend von Abs. 4 und 5 jedenfalls gesondert durch die betreffenden Arbeitgeber zu melden.
 (7) (Anm.: Tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von solchen Bauarbeiten regelt, in Kraft, vgl. § 118 Abs. 2.)
