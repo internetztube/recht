@@ -436,13 +436,6 @@ Versetzung in den dauernden Ruhestand von Amts wegen.
 - a) er wegen Krankheit oder körperlicher oder geistiger Eigenschaften oder Gebrechen dauernd dienstunfähig ist und das 60. Lebensjahr vollendet hat;
 - b) seine Gesamtbeurteilung durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat.
 
-## § 89
-<!-- {"label":"§ 89","id":"NOR12094650","since":"1971-08-01"} -->
-
-Verfahren bei der freiwilligen Versetzung in den zeitlichen oder
-dauernden Ruhestand.
-§ 89. (Anm.: Aufgehoben durch Art. I Z 12 BG, BGBl. Nr. 283/1971)
-
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12094652","since":"1962-05-01"} -->
 
