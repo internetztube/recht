@@ -34,9 +34,9 @@ Brems- und Haspelberge über Tage den Schrägaufzügen, Förder- und Abteufhäsp
 Förderkübel beim Schachtabteufen, sofern für sie nicht besondere Vorschriften bestehen, den Fördergefäßen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12069194","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 3","id":"NOR40026327","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Bewilligung der Seilfahrt
+**Bewilligung der Seilfahrt**
 § 3. (1) Seilfahrt ist nur mit Bewilligung der Berghauptmannschaft zulässig.
 (2) Die Höchstgeschwindigkeit bei Seilfahrt darf 10 m/s nicht überschreiten. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
@@ -48,30 +48,30 @@ Bewilligung der Seilfahrt
 (3) Entsprechen die geplante Seilfahrtanlage oder einzelnen Teile derselben nicht den jeweils in Geltung stehenden Vorschriften, Normen oder Regeln der Technik, so ist dies mit ausreichender Begründung im Antrag anzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12069196","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 5","id":"NOR40026328","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 5. (1) Änderungen der Seilfahrtanlage bedürfen der Bewilligung der Berghauptmannschaft.
 (2) Die fachgerechte, ordnungsgemäße Instandsetzung schadhafter Teile oder der Ersatz von Teilen der Seilfahrtanlage durch neue von gleichem Werkstoff, gleicher Ausführung und gleicher Stärke gelten nicht als Änderung im Sinne des Abs. 1.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12069197","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 6","id":"NOR40026329","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Ergänzende Vorschriften, Regeln der Technik
+**Ergänzende Vorschriften, Regeln der Technik**
 § 6. (1) Soweit diese Verordnung keine Regelung trifft, hat die Berechnung, Ausführung und der Betrieb der Seilfahrtanlage nach den Vorschriften für Förderanlagen der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der jeweils geltenden Fassung und nach den anerkannten Regeln der Technik zu erfolgen.
 (2) Bei Betriebsverhältnissen und Ereignissen, welche die Sicherheit des Betriebes der Seilfahrtanlage beeinträchtigen, hat die Berghauptmannschaft, wenn nötig, über die Bestimmungen dieser Verordnung hinausgehende Sicherheitsmaßnahmen anzuordnen und erforderlichenfalls die Seilfahrtbewilligung zu befristen.
 (3) Sicherheitsvorkehrungen, die nach den Bestimmungen dieser Verordnung für Seilfahrtanlagen mit einer zulässigen Seilfahrtgeschwindigkeit von 4 m/s gefordert sind, müssen auch dann vorgesehen werden, wenn bei geringerer Seilfahrtgeschwindigkeit die zulässige Zahl der auf einem Fördergestell oder Fördergefäß fahrenden Personen 11 bis 20 beträgt. Bei Fahrung von mehr als 20 Personen auf einem Fördergestell ohne Fördergefäß müssen stets die Sicherheitsvorkehrungen getroffen werden, die für Seilfahrtgeschwindigkeiten über 4 m/s gefordert sind.
 (4) Die Seilfahrtbewilligung ist zu versagen, wenn die Seilfahrtanlage den Bestimmungen dieser Verordnung nicht entspricht und für Abweichungen Ausnahmebewilligungen (§ 158) nicht erwirkt wurden, oder wenn eine Gefährdung für Leben oder Gesundheit von Personen zu befürchten ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12069198","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 7","id":"NOR40026330","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-II. Herstellung und Einrichtung der Seilfahrtanlagen
-Allgemeines
+**II. Herstellung und Einrichtung der Seilfahrtanlagen**
+**Allgemeines**
 § 7. (1) Die ordnungs- und plangemäße Ausführung der Anlagenteile ist der Berghauptmannschaft durch Vorlage von Bescheinigungen der Herstellerfirmen nachzuweisen.
 (2) Schweißungen müssen von geprüften Schweißern vorgenommen werden. Über die Schweißbarkeit der verwendeten Werkstoffe und die Durchführung von Schweißungen nach den anerkannten Regeln der Schweißtechnik durch geprüfte Schweißer müssen Nachweise vorliegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12069199","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 8","id":"NOR40026331","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 8. (1) Alle Teile der Seilfahrtanlage müssen dauerhaft hergestellt, so angeordnet und so gewartet werden, daß sie gegen Beschädigung, Abnutzung und Korrosion möglichst geschützt sind. Sie müssen bei ordnungsgemäßer Durchführung der Seilfahrt die ihrem Verwendungszweck entsprechende Aufgabe sicher erfüllen und dürfen hiebei keine Gefährdung für Leben oder Gesundheit von Personen herbeiführen. Besteht hierüber ein begründeter Zweifel, so darf die Anlage oder der betreffende Teil zur Seilfahrt erst verwendet werden, wenn eine eingehende Prüfung ergeben hat, daß die Anlage oder der Teil entspricht.
 (2) Auf Verlangen der Berghauptmannschaft sind Gutachten einer autorisierten oder vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Prüfstelle über die Untersuchung des Werkstoffes und der Ausführung von Anlageteilen vorzulegen.
@@ -106,7 +106,7 @@ Allgemeines
 (2) Spurlatten dürfen in Füllörtern nur unterbrochen werden, wenn auch an den Unterbrechungsstellen eine den Bestimmungen des § 11 Abs. 1 entsprechende Führung gewährleistet ist. Aufklappbare Spurlatten müssen in den beiden Endstellungen verläßlich gesperrt oder verriegelt werden können.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12069204","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 13","id":"NOR40026332","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 13. Seilführungen sind nur beim Schachtabteufen und bei Mehrseilförderung zulässig. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
@@ -117,9 +117,9 @@ Allgemeines
 (2) Führungsrollen für Oberseile in Schrägschächten und auf Schrägaufzügen müssen wenigstens 0,25 m Durchmesser haben und dürfen nicht mit einem leicht entzündlichen Futter ausgekleidet sein.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12069206","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 15","id":"NOR40026333","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Freie Teufe
+**Freie Teufe**
 § 15. (1) Unterhalb des tiefsten Standes bei Seilfahrt darf das Fördergestell, Fördergefäß oder Gegengewicht im Falle des Übertreibens auf eine bestimmte Erstreckung (freie Teufe) keinen stoßartigen Widerstand finden.
 (2) Die freie Teufe ist von der Berghauptmannschaft unter Berücksichtigung der Antriebsart, Seilfahrtgeschwindigkeit und Belastung festzusetzen.
 (3) Die freie Teufe muß wenigstens der freien Höhe (§ 22) entsprechen. Ausnahmen kann die Berghauptmannschaft bewilligen.
@@ -133,18 +133,18 @@ Freie Teufe
 (4) Bei Treibscheibenförderung muß das Abbremsen im Bereich der freien Teufe früher beginnen als im Bereich der freien Höhe.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12069208","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 17","id":"NOR40026334","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Aufsetzvorrichtungen
+**Aufsetzvorrichtungen**
 § 17. (1) Aufsetzvorrichtungen dürfen in Seilfahrtanlagen nicht eingebaut werden. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (2) Sind Aufsetzvorrichtungen vorhanden, ist ihre Benützung bei der Seilfahrt verboten.
 (3) Aufsetzvorrichtungen dürfen in ihrer Ruhelage das Vorübergehen des Fördergestelles, Fördergefäßes oder Gegengewichtes nicht behindern. Sie müssen in dieser Lage zuverlässig absperrbar sein.
 (4) Bei Seilfahrtanlagen mit Aufsetzvorrichtungen muß am Standort des Fördermaschinisten auf einer Anzeigevorrichtung ersichtlich sein, ob sich die Aufsetzvorrichtungen in Ruhelage befinden. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12069209","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 18","id":"NOR40026335","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Seilscheibenkammern und Fördermaschinenräume
+**Seilscheibenkammern und Fördermaschinenräume**
 § 18. (1) Seilscheibenkammern, Fördermaschinenräume und ihre Nebenräume müssen unter Tage aus nicht brennbaren Baustoffen und Bauteilen hergestellt sein, wobei die Brandwiderstandsfähigkeit der zu erwartenden Brandbelastung entsprechen muß. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (2) Die in Abs. 1 genannten Räume müssen leicht zugänglich sein, trocken gehalten und ausreichend bewettert werden.
 
@@ -162,16 +162,16 @@ Seilscheibenkammern und Fördermaschinenräume
 (2) Sind Prellträger eingebaut, müssen außerdem Vorrichtungen vorhanden sein, die bei Seilrissen oder Zwischengeschirrbrüchen infolge Übertreibens ein Zurückfallen oder Abrollen des Fördergestelles, Fördergefäßes oder Gegengewichtes verhindern (Fangstützen). Die Fangstützen müssen so angebracht sein, daß die Fallhöhe nicht mehr als 0,5 m beträgt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12069212","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 21","id":"NOR40026336","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 21. (1) Der Durchmesser der Seilscheiben muß bei Verwendung von Rundseilen wenigstens das 50fache des Seildurchmessers, mindestens aber 1,2 m betragen. Bei Verwendung von Flachseilen muß der Durchmesser wenigstens dem 60fachen Wert der Seildicke entsprechen.
 (2) Für Seilscheiben, Ablenkscheiben und Seilscheibenachsen sind Werkbescheinigungen der Herstellerfirmen über den Werkstoff und die zulässige Art der Beanspruchung beizubringen. Seilscheiben und Ablenkscheiben müssen aus Stahl oder hochwertigem Gußeisen hergestellt sein.
 (3) Seilscheiben und Ablenkscheiben müssen mit einem nicht leicht entzündlichen Futter ausgestattet sein. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12069213","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 22","id":"NOR40026337","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Freie Höhe
+**Freie Höhe**
 § 22. (1) Über dem höchsten Stande bei Seilfahrt darf auf eine bestimmte Erstreckung (freie Höhe) das Fördergestell, Fördergefäß oder Gegengewicht im Falle des Übertreibens keinen stoßartigen Widerstand finden. Der Seileinband darf bei Durchfahrten der freien Höhe nicht auf die Seilscheibe oder den Seilträger auflaufen.
 (2) Die freie Höhe ist von der Berghauptmannschaft nach den in § 15 Abs. 2 genannten Gesichtspunkten festzusetzen und muß wenigstens 2 m betragen.
 
@@ -200,13 +200,13 @@ Freie Höhe
 § 26. Alle lösbaren Verbindungen, von denen die Funktionssicherheit der Fördermaschine abhängig ist, müssen gegen ungewollte Lockerung gesichert sein.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12069218","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 27","id":"NOR40026338","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 27. (1) Der Durchmesser des Seilträgers der Fördermaschine muß mindestens dem für Seilscheiben geforderten Wert (§ 21 Abs. 1) entsprechen.
 (2) Auf der Seiltrommel müssen beim tiefsten Stand des Fördergestelles, Fördergefäßes oder Gegengewichtes mindestens zwei Windungen des Seiles vorhanden sein.
 (3) Seiltrommeln müssen das Förderteil in einer Lage aufnehmen. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (4) Treibscheiben sowie die Nabe und die Arme von Fördertrommeln müssen aus Stahl oder hochwertigem Gußeisen hergestellt sein.
-(5) Das Futter von Treibscheiben muß gegenüber dem Förderseil eine Reibungszahl my von wenigstens 0,25 aufweisen, die erfahrungsgemäß ausreichend konstant bleibt und auch bei Einwirkung von Wasser und Seilpflegemitteln auf das Futter nicht unter 0,18 absinkt. Hierüber ist ein Gutachten einer vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Prüfstelle beizubringen, die sich bei Serienerzeugnissen aus nicht tierischen Produkten auf den Werkstoff und die Ausführung der Serie, in allen anderen Fällen aber auf jedes einzelne Futter beziehen muß.
+(5) Das Futter von Treibscheiben muß gegenüber dem Förderseil eine Reibungszahl µ von wenigstens 0.25 aufweisen, die erfahrungsgemäß ausreichend konstant bleibt und auch bei Einwirkung von Wasser und Seilpflegemitteln auf das Futter nicht unter 0.18 absinkt. Hierüber ist ein Gutachten einer vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Prüfstelle beizubringen, die sich bei Serienerzeugnissen aus nicht tierischen Produkten auf den Werkstoff und die Ausführung der Serie, in allen anderen Fällen aber auf jedes einzelne Futter beziehen muß.
 (6) Das Treibscheibenfutter darf nicht leicht entzündlich und seine Befestigung nicht brennbar sein.
 
 ## § 28
@@ -238,7 +238,7 @@ Freie Höhe
 (2) Beträgt die zulässige Seilfahrtgeschwindigkeit mehr als 4 m/s, muß der Geschwindigkeitsmesser selbstschreibend sein und den Verlauf der Geschwindigkeit während des Treibens deutlich wiedergeben. Die Schaubildstreifen müssen mit Datumsangabe und Zeiteinteilung versehen sein.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12069223","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 32","id":"NOR40026339","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 32. (1) Seilfahrtanlagen müssen mit Endschaltern, die vom Teufenzeiger betätigt werden, versehen sein. Ausnahmen kann die Berghauptmannschaft bewilligen, sofern die Forderung des Abs. 2 erfüllt ist.
 (2) In elektrisch angetriebenen Seilfahrtanlagen müssen außerdem Endschalter innerhalb der freien Höhe und nötigenfalls der freien Teufe so angebracht sein, daß sie im Falle des Übertreibens durch das Fördergestell, Fördergefäß oder Gegengewicht betätigt werden.
@@ -355,9 +355,9 @@ Freie Höhe
 § 44. Die Bestimmungen für Fördermaschinen gelten auch für Bremswerke, soweit sie unter Bedachtnahme auf deren abweichende Konstruktion und Wirkungsweise eingehalten werden können.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12069236","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 45","id":"NOR40026340","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Beschaffenheit von Oberseilen
+**Beschaffenheit von Oberseilen**
 § 45. (1) Zur Fahrung am Seil dürfen nur Stahldrahtseile verwendet werden.
 (2) Förder- und Gegengewichtsseile (Oberseile) müssen den Bestimmungen der Anlage zu dieser Verordnung entsprechen. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (3) Beim Schachtabteufen dürfen sich die Seile unter Last (einschließlich des Eigengewichtes) nicht aufdrehen.
@@ -368,7 +368,7 @@ Beschaffenheit von Oberseilen
 (8) Sofern in einem Oberseil einzelne Drähte den Bestimmungen der Abs. 5 bis 7 nicht entsprechen, ist seine Verwendung dennoch zulässig, wenn es der Vorschrift des § 48 genügt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12069237","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 46","id":"NOR40026341","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 46. (1) In Schächten mit mehr als 80 v. H. relativer Luftfeuchtigkeit oder, falls das Seil so naß wird, daß es nicht wirksam geschmiert werden kann, sind verzinkte Oberseile zu verwenden. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (2) In verzinkten Seilen müssen sämtliche Drähte verzinkt sein.
@@ -379,28 +379,28 @@ Beschaffenheit von Oberseilen
 § 47. Für jedes angelieferte Oberseil muß eine Werksbescheinigung vorliegen, die Angaben über Material, Machart (Flechtformel, Aufbau der Litzen, Litzenwindungslänge, Drahtstärken, Seilschlag), Durchmesser und Länge, metallischen Querschnitt, Metergewicht, Material und Tränkung der Einlage (Seele), Innenschmierung der Litzen und gegebenenfalls über die Stärke der Verzinkung der Drähte in g/m2 enthält. Außerdem muß sie die rechnerische Bruchlast des Seiles, die ermittelte Bruchlast jedes Drahtes im Seil und des gesamten Seiles sowie die ermittelte Biegezahl für jeden Runddraht anführen und Aufschluß darüber geben, ob das Seil den Bestimmungen des § 45 entspricht.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12069239","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 48","id":"NOR40026342","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Sicherheit von Oberseilen
+**Sicherheit von Oberseilen**
 § 48. (1) Die Tragfähigkeit des Oberseiles muß beim Auflegen, sofern in den folgenden Absätzen nichts anderes bestimmt wird, im Verhältnis zur statischen Höchstbelastung wenigstens folgende Sicherheiten aufweisen:
-a) bei Seilfahrt .... S = 9,5 - 0,001 T und
-b) bei Güterförderung S = 7,2 - 0,0005 T,
+- a) bei Seilfahrt ............. S = 9,5 0,001 T und
+- b) bei Güterförderung S = 7,2 0,0005 T,
 wobei T den Abstand zwischen Seilscheibe (Seilträger) und tiefster Stellung des Fördergestelles, Fördergefäßes oder Gegengewichtes in Metern bedeutet. Die Sicherheiten dürfen während der Benützung des Seiles zur Seilfahrt unter Berücksichtigung aller schwächenden Faktoren nicht mehr als 15 v. H. unter die bei der Auflage vorhandenen Werte absinken.
 (2) Bei Schrägschächten und Schrägaufzügen geringer Neigung sind für die Lastannahme zur Berechnung der Seilsicherheit neben der statischen Höchstbelastung auch die Massenbeschleunigungskräfte zu berücksichtigen.
 (3) Bei Seilfahrtanlagen mit Mehrseilförderung ist die Tragfähigkeit der Oberseile im Verhältnis zur statischen Höchstbelastung unter Berücksichtigung der Art der Anlage und des Seilausgleiches sowie der Beanspruchung der Seile von der Berghauptmannschaft festzusetzen.
-(4) Beim Schachtabteufen muß die Tragfähigkeit des Oberseiles beim Auflegen im Verhältnis zur statischen Höchstbelastung wenigstens eine Sicherheit S = 9,5 - 0,001 T aufweisen. Die Sicherheit darf während der Benützung des Seiles nicht mehr als 15 v. H. unter den bei der Auflage vorhandenen Wert absinken.
+(4) Beim Schachtabteufen muß die Tragfähigkeit des Oberseiles beim Auflegen im Verhältnis zur statischen Höchstbelastung wenigstens eine Sicherheit S = 9,5 0,001 T aufweisen. Die Sicherheit darf während der Benützung des Seiles nicht mehr als 15 v. H. unter den bei der Auflage vorhandenen Wert absinken.
 (5) Die Tragfähigkeit des Oberseiles ergibt sich aus der ermittelten Bruchlast aller Einzeldrähte unter Abzug der Bruchlast der Drähte unter 1 mm Nenndurchmesser und jener Drähte, die den Anforderungen des § 45 Abs. 5 bis 7 nicht genügen, sowie unter Berücksichtigung allfälliger sonstiger Schwächungen des Seiles.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12069240","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 49","id":"NOR40026343","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Auflegen der Oberseile
+**Auflegen der Oberseile**
 § 49. (1) Oberseile dürfen erst aufgelegt werden, nachdem sie durch eine vom Bundesministerium für Handel, Gewerbe und Industrie anerkannte Seilprüfstelle untersucht worden sind (§ 128).
 (2) Die Prüfung durch die Seilprüfstelle darf nicht mehr als zwei Jahre zurückliegen. Bei gebrauchten Seilen muß sie nach der letzten Verwendung des Seiles erfolgt sein. Bei ungünstiger Aufbewahrung des Seiles kann die Berghauptmannschaft kürzere Termine fordern.
 (3) Weicht die Konstruktion eines Seiles von der in der Seilfahrtbewilligung festgelegten Art ab, so muß sich das Gutachten der Seilprüfstelle auch auf die Eignung der geänderten Konstruktion beziehen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12069241","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 50","id":"NOR40026344","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 50. (1) Das beabsichtigte Auflegen eines Oberseiles ist der Berghauptmannschaft längstens 14 Tage vorher anzuzeigen. Lassen unvorhergesehene Gründe einen rascheren Seilwechsel geboten erscheinen, so ist dies der Berghauptmannschaft unverzüglich zu melden. Der Meldung sind je eine Ausfertigung der Werksbescheinigung (§ 47), des Prüfberichtes der Seilprüfstelle (§ 128), des Gutachtens im Falle einer abweichenden Seilkonstruktion (§ 49 Abs. 3) sowie zwei Ausfertigungen des für die Seilbeschreibung jeweils vorgesehenen Formulars (Zählbogen für die Seile) anzuschließen.
 (2) Das Oberseil darf unbeschadet der Bestimmungen des § 54 ohne besondere Bewilligung der Berghauptmannschaft aufgelegt werden, wenn es den Vorschriften dieser Verordnung nach den Unterlagen, deren Vorlage in Abs. 1 gefordert wird, entspricht und bis zum angegebenen Auflegetermin durch die Berghauptmannschaft anderes bestimmt wurde.
@@ -414,9 +414,9 @@ Auflegen der Oberseile
 (3) Der Seileinband ist bei Trommel- oder Bobinenförderung sofort zu erneuern, wenn in demselben ein Drahtbruch auftritt oder sonst eine Beschädigung festgestellt wird. Bei Treibscheibenförderung ist in diesen Fällen das Gutachten eines vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Sachverständigen über die weitere Verwendbarkeit des Seiles einzuholen. Bei Beschädigung des Seileinbandes ist die Seilfahrt bis zum Vorliegen des Gutachtens einzustellen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12069243","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 52","id":"NOR40026345","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Aufliegezeit der Oberseile
+**Aufliegezeit der Oberseile**
 § 52. (1) Die Zeitdauer, innerhalb der das Oberseil für Seilfahrt benützt werden darf, sofern es nicht aus den in dieser Verordnung angeführten Gründen früher abgelegt werden muß, ist von der Berghauptmannschaft festzusetzen. Sie darf bei Rundseilen höchstens zwei Jahre, bei Flachseilen nicht mehr als ein Jahr betragen. Die Berghauptmannschaft kann für ein aufliegendes Oberseil eine Verlängerung der Aufliegezeit auf Antrag des Bergbauberechtigten bewilligen. Dem Antrag muß das Gutachten einer vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Seilprüfstelle über die Eignung des Seiles für die Weiterverwendung angeschlossen sein. Das Gutachten darf nicht älter als einen Monat sein.
 (2) Oberseile sind unverzüglich abzulegen, wenn die zulässige Zahl der Brüche äußerer Drähte (§ 128 Abs. 3) überschritten wird, die Tragfähigkeit nicht mehr den Bestimmungen des § 48 entspricht oder aus einem anderen Grunde Zweifel an der Sicherheit bestehen.
 (3) In Seilfahrtanlagen mit Mehrseilförderung müssen alle Oberseile gleichzeitig abgelegt werden.
@@ -430,9 +430,9 @@ Aufliegezeit der Oberseile
 (3) Für Seilfahrtanlagen mit Mehrseilförderung gelten die Bestimmungen der Abs. 1 und 2 mit der Maßgabe, daß eine ausreichende Zahl von Ersatzoberseilen vorrätig gehalten werden muß, um auch der Bestimmung des § 52 Abs. 3 genügen zu können.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12069245","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 54","id":"NOR40026346","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Gespleißte, gestückte, umgelegte und gebrauchte Oberseile
+**Gespleißte, gestückte, umgelegte und gebrauchte Oberseile**
 § 54. (1) Die Verwendung gespleißter und gestückter Oberseile ist verboten.
 (2) Die Verwendung eines umgelegten und die Wiederverwendung eines gebrauchten Oberseiles ist nur mit Bewilligung der Berghauptmannschaft zulässig. Dem Ansuchen um Bewilligung muß das Gutachten einer vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Seilprüfstelle über die Eignung des Seiles für Seilfahrt (§ 128) angeschlossen sein.
 (3) Als umgelegt gelten auf Trommeln oder Bobinen verwendete Seile, bei denen das zuerst am Fördergestell, Fördergefäß oder Gegengewicht befindliche Seilende auf dem Seilträger befestigt worden ist.
@@ -460,13 +460,13 @@ Gespleißte, gestückte, umgelegte und gebrauchte Oberseile
 § 57. Unterseile dürfen zur Seilfahrt erst benützt werden, wenn sie sich bei Güterförderung bewährt haben (§ 130 Abs. 5).
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12069249","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 58","id":"NOR40026347","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 58. (1) Die Aufliegezeit der Unterseile ist mit drei Jahren begrenzt. In diese Zeit ist eine allfällige vorherige Benützung als Oberseil einzurechnen. Die Berghauptmannschaft kann eine Verlängerung der Aufliegezeit auf Antrag des Bergbauberechtigten bewilligen. Dem Antrag muß das Gutachten einer vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Seilprüfstelle über die Eignung des Seiles für die Weiterverwendung als Unterseil angeschlossen sein.
 (2) Unterseile sind unverzüglich abzulegen, wenn die nach § 55 Abs. 3 geforderte Tragfähigkeit nicht mehr gegeben ist oder aus einem anderen Grunde Zweifel an der Sicherheit bestehen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12069250","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 59","id":"NOR40026348","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 59. Gespleißte Rundseile dürfen als Unterseile nicht verwendet werden. Eine Verwendung gespleißter Flachseile als Unterseile ist nur mit Bewilligung der Berghauptmannschaft zulässig. Dem Ansuchen um Bewilligung ist das Gutachten einer vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Seilprüfstelle über die Eignung des Seiles zur Verwendung als Unterseil bei Seilfahrt anzuschließen.
 
@@ -600,7 +600,7 @@ Gespleißte, gestückte, umgelegte und gebrauchte Oberseile
 (4) Im Notfall muß während des Treibens auch vom Fördergestell oder Fördergefäß aus ein Haltsignal zum Stand des Fördermaschinisten gegeben werden können.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12069268","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 77","id":"NOR40026349","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 77. (1) Seilfahrtanlagen in seigeren und mehr als 45 Grad geneigten Schächten müssen außerdem besondere Signalvorrichtungen haben, die von allen Tragböden des Fördergestelles oder Fördergefäßes in jeder Schachtteufe bis zum Ende der freien Teufe betätigt werden können (Schachthammer). Die Signale dieser Vorrichtung müssen unmittelbar zum Standort des Fördermaschinisten gelangen.
 (2) Der Schachthammer darf von den Anschlägen aus ohne Hilfsmittel nicht betätigt werden können.
@@ -648,11 +648,11 @@ Gespleißte, gestückte, umgelegte und gebrauchte Oberseile
 § 83. Beim Schachtabteufen finden die §§ 15 und 16 und, sofern Abteufkübel Verwendung finden, außerdem die §§ 9, 12, 17, 20 Abs. 2, 23, 44, 48 Abs. 1 und 2, 55 bis 61, 63 Abs. 1, 2 und 4 bis 7, 64, 65, 66, 73, 75 Abs. 1, 3, 5 und 7 bis 10, 76, 77, 78 und 80 keine Anwendung.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12069275","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 84","id":"NOR40026350","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-III. Betrieb der Seilfahrtanlagen
-A. FÖRDERUNG UND FAHRUNG
-Allgemeines
+**III. Betrieb der Seilfahrtanlagen**
+**A. FÖRDERUNG UND FAHRUNG**
+**Allgemeines**
 § 84. Seilfahrt darf erst aufgenommen werden, nachdem die Bestimmungen des Bewilligungsbescheides zur Benützung der Seilfahrtanlage erfüllt worden sind, soweit von der Berghauptmannschaft keine Fristerstreckung gewährt wurde. Außerdem müssen die Betriebsvorschriften von der Berghauptmannschaft genehmigt worden sein.
 
 ## § 85
@@ -795,7 +795,7 @@ Allgemeines
 (2) Bei den Betätigungseinrichtungen der Signalvorrichtungen müssen während der Arbeiten im Schacht an allen Anschlägen Warntafeln mit der Aufschrift „Arbeiten im Schacht! Signalgeben verboten!“ angebracht sein. Elektrische Signalvorrichtungen, mit Ausnahme des Schachthammers, sind während der Zeit der Schachtarbeiten außer Betrieb zu setzen, sofern der Betriebsleiter keine andere Regelung getroffen hat.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12069295","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 104","id":"NOR40026351","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 104. Bei Signalgebung nach den Bestimmungen des § 80 müssen die Signale durch einen ständigen Begleiter des Fördergestelles oder Fördergefäßes gegeben werden. Ausnahmen kann die Berghauptmannschaft bewilligen. Im übrigen finden die vorstehenden Bestimmungen über die Signalgebung soweit Anwendung, als sie unter Berücksichtigung der Besonderheiten in der Ausführung der Signalvorrichtungen durchführbar sind.
 
@@ -824,9 +824,9 @@ Allgemeines
 (2) Am Standort des Fördermaschinisten sind an gut wahrnehmbarer Stelle Signaltafeln anzubringen. Außerdem sind im Fördermaschinenraum die Ergebnisse der täglichen Prüfungen der Seilfahrteinrichtungen ersichtlich zu machen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12069299","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 108","id":"NOR40026352","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Seilfahrtbuch
+**Seilfahrtbuch**
 § 108. (1) Für jede Seilfahrtanlage ist ein Seilfahrtbuch anzulegen, in das alle wesentlichen die Anlage betreffenden Vorkommnisse und Feststellungen einzutragen sind, sofern sie nicht in die Aufzeichnungen über Prüfungen oder Instandsetzungen (§ 126) aufgenommen werden. Insbesondere sind Dauer und Ursachen für Unterbrechungen der Seilfahrt zu vermerken.
 (2) In das Seilfahrtbuch sind ferner einzutragen:
 - a) die Namen der Betriebsaufseher (§ 105) und der für die Prüfung und Bedienung der Seilfahrtanlage bestimmten Personen;
@@ -840,17 +840,17 @@ Seilfahrtbuch
 - f) Aufzeichnungen von Signalregistriergeräten und Geschwindigkeitsdiagramme der drei letzten Monate.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12069300","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 109","id":"NOR40026353","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Bedienungsmannschaften
-a) Fördermaschinisten
+**Bedienungsmannschaften**
+**a) Fördermaschinisten**
 § 109. (1) Als Fördermaschinisten dürfen bei Seilfahrt nur Personen verwendet werden, die mindestens 25 Jahre alt sind, die geistige und körperliche Eignung hiezu besitzen (Abs. 2 und 3), die erforderliche Ausbildung erhalten haben (Abs. 4) und ihre Befähigung der Berghauptmannschaft für die zu bedienende Fördermaschine nachgewiesen haben. Hinsichtlich des geforderten Mindestalters kann die Berghauptmannschaft Ausnahmen bewilligen.
 (2) Über die körperliche Eignung muß die Bescheinigung eines mit den Betriebsverhältnissen vertrauten Arztes vorliegen. Die Untersuchung hat sich auf den gesamten Gesundheitszustand, insbesondere auf das Seh- und Hörvermögen und den Zustand des Nervensystems, zu erstrecken. Sie ist alle fünf Jahre, bei Fördermaschinisten, die das 55. Lebensjahr überschritten haben, alle zwei Jahre zu wiederholen. Die Bescheinigung über die erste Untersuchung ist der Berghauptmannschaft vorzulegen. Die Bescheinigungen der Nachuntersuchungen sind aufzubewahren.
 (3) Auf Verlangen der Berghauptmannschaft ist außerdem das Zeugnis über eine psychotechnische Eignungsprüfung beizubringen.
 (4) Fördermaschinisten müssen mindestens drei Monate als Anschläger, Einsteller oder Auszieher angelernt worden sein. Ferner müssen sie wenigstens zwei weitere Monate eine Fördermaschine bei Güterförderung selbständig oder unter Aufsicht eines verantwortlichen Fördermaschinisten geführt haben. Für die Bedienung der Fördermaschine der Seilfahrtanlage müssen sie so unterwiesen sein, daß sie mit der Handhabung und der Wirkungsweise der Maschine und mit ihren Sicherheitseinrichtungen vollkommen vertraut sind.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12069301","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 110","id":"NOR40026354","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 110. (1) Der Fördermaschinist darf während des Dienstes mit anderen Arbeiten als dem Bedienen und Warten der Fördermaschine oder der Hilfstätigkeit als zweiter Fördermaschinist nicht beschäftigt werden. Ausgenommen hievon sind Fördermaschinisten, welche die Fördermaschine nur fallweise in Betrieb zu setzen haben, sofern durch ihre zusätzliche Beschäftigung die Sicherheit der Seilfahrt nicht beeinträchtigt wird und ihre rasche Verständigung gewährleistet ist.
 (2) Der die Fördermaschine bei regelmäßiger Seilfahrt bedienende Fördermaschinist darf nicht länger als acht Stunden zuzüglich der Zeit für die regelmäßige Seilfahrt am Beginn oder Ende seiner Schicht im Dienst gewesen sein. Ausnahmen kann die Berghauptmannschaft bewilligen.
@@ -884,9 +884,9 @@ a) Fördermaschinisten
 (9) Beim Schachtabteufen muß der Fördermaschinist unmittelbar nach dem Anheben des Förderkübels von der Abteufsohle oder Arbeitsbühne und mindestens 3 m vor dem Aufsetzen des Förderkübels auf der Abteufsohle oder Arbeitsbühne anhalten. Er darf das Treiben erst auf ein weiteres Signal von der Abteufsohle oder Arbeitsbühne fortsetzen.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12069305","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 114","id":"NOR40026355","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-b) Anschläger
+**b) Anschläger**
 § 114. Als Anschläger dürfen bei Seilfahrt nur zuverlässige Personen bestellt werden, die wenigstens 20 Jahre alt sind, zumindest zwei Monate bei Güterförderung als Anschläger, Einsteller der Auszieher beschäftigt waren und ihre Befähigung für diese Tätigkeit nachgewiesen haben. Die Berghauptmannschaft kann ein höheres Mindestalter oder eine längere Ausbildung verlangen, falls nach den betrieblichen Gegebenheiten an die Tätigkeit des Anschlägers erhöhte Anforderungen zu stellen sind.
 
 ## § 115
@@ -925,9 +925,9 @@ b) Anschläger
 (2) Nehmen Dienstnehmer an Seilfahrtanlagen einen Mangel wahr, der eine Gefährdung für Leben oder Gesundheit von Personen herbeiführen könnte, so haben sie unverzüglich dem Betriebsleiter oder einem zuständigen Betriebsaufseher Meldung zu erstatten. Diese haben die Seilfahrt bis zur Behebung des Mangels einzustellen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12069310","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 119","id":"NOR40026356","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Meldungen an die Berghauptmannschaft
+**Meldungen an die Berghauptmannschaft**
 § 119. Der Betriebsleiter hat der Berghauptmannschaft unverzüglich zu melden:
 - a) wesentliche Schäden oder Mängel an der Seilfahrtanlage und besondere Ereignisse, auch wenn Personen nicht zu Schaden gekommen sind;
 - b) Unterbrechungen der Seilfahrt von mehr als zwei Wochen Dauer, die Wiederaufnahme der Seilfahrt nach solchen Unterbrechungen und ihre dauernde Einstellung.
@@ -940,7 +940,7 @@ Meldungen an die Berghauptmannschaft
 § 120. Prüfungen an Seilfahrtanlagen zur Überwachung der Betriebsfähigkeit und Betriebssicherheit müssen so sorgfältig durchgeführt werden, daß auftretende Mängel rechtzeitig erkannt und behoben werden können.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12069312","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 121","id":"NOR40026357","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 121. (1) Die Prüfungen müssen von Personen durchgeführt werden, die hiefür entsprechend ausgebildet sind. Soweit im einzelnen nichts anderes bestimmt ist, dürfen auch geschulte Facharbeiter herangezogen werden.
 (2) Für Prüfungen, die vom Betrieb vorzunehmen sind, hat der Betriebsleiter die Betriebsangehörigen zu bestimmen, die für die Durchführung zuständig und verantwortlich sind. Mit Genehmigung der Berghauptmannschaft dürfen solche Prüfungen auch andere geeignete Personen, die nicht Angehörige des Betriebes sind, vornehmen.
@@ -969,7 +969,7 @@ Meldungen an die Berghauptmannschaft
 § 125. Die Seilgeschwindigkeit bei der Besichtigung von Seilen darf zum Zwecke der täglichen Prüfung der Oberseile höchstens 1 m/s, bei allen anderen Prüfungen nicht wesentlich mehr als 0,5 m/s betragen. Seilstellen, die erfahrungsgemäß starkem Verschleiß unterliegen, und Seileinbände sind auch bei Stillstand zu besichtigen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12069317","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 126","id":"NOR40026358","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 126. (1) Über die Ergebnisse aller Prüfungen sind von den Prüfenden Aufzeichnungen zu führen und von ihnen zu unterfertigen. Sofern die Einzelheiten der Prüfung über den Rahmen der Dienstanweisungen hinausgehen, ist in den Aufzeichnungen auch die Art der Durchführung der Prüfung ersichtlich zu machen.
 (2) Werden bei den Prüfungen Mängel oder Schäden festgestellt, so ist in den Aufzeichnungen auch deren Behebung zu vermerken. Der Vermerk ist von der für die Behebung zuständigen Person einzutragen und zu unterfertigen.
@@ -985,7 +985,7 @@ Meldungen an die Berghauptmannschaft
 § 127. Von jeder angelieferten Seillänge ist ein etwa 3 m langes Belegstück abzutrennen und bezeichnet in einem trockenen Raum einen Monat länger aufzubewahren, als von dieser Seillänge ein Seil zur Seilfahrt benützt wird.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12069319","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 128","id":"NOR40026359","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 128. (1) Vor dem Auflegen eines Oberseiles ist an einem wenigstens 1 m langen Probestück durch eine vom Bundesministerium für Handel, Gewerbe und Industrie anerkannte Seilprüfstelle die Bruchbelastung jedes Drahtes durch einen Zugversuch und die Biegezahl jedes Runddrahtes durch einen Biegeversuch nach den vom Bundesministerium für Handel, Gewerbe und Industrie als Oberster Bergbehörde für verbindlich erklärten diesbezüglichen Normen festzustellen. Die Erklärung der Verbindlichkeit der Normen wird in den Amtlichen Nachrichten des Bundesministeriums für Handel, Gewerbe und Industrie und des Bundesministeriums für Bauten und Technik verlautbart.
 (2) Bei gebrauchten Seilen hat die Seilprüfstelle oder ein Sachverständiger (§ 122 Abs. 4) auch eine Besichtigung des gesamten Seiles zur Feststellung des Erhaltungszustandes und allfälliger Schwächungen vorzunehmen.
@@ -1006,7 +1006,7 @@ Meldungen an die Berghauptmannschaft
 (5) Für Unterseile gelten sinngemäß die Vorschriften der Abs. 1 und 2, doch darf die Belastung hiebei entfallen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12069322","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 131","id":"NOR40026360","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 131. Oberseile von Seilfahrtanlagen mit Treibscheibenförderung, deren festgesetzte Aufliegezeit (§ 52 Abs. 1) mehr als ein Jahr beträgt, sind nach einjähriger Aufliegezeit von einem vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Sachverständigen auf ihre weitere Verwendbarkeit untersuchen zu lassen. Das Gutachten des Sachverständigen ist der Berghauptmannschaft vorzulegen.
 
@@ -1116,7 +1116,7 @@ Meldungen an die Berghauptmannschaft
 - f) Fangvorrichtungen von Trommel- oder Bobinenförderanlagen durch Freifallproben bei einer Belastung des Fördergestelles oder Fördergefäßes mit der für Seilfahrt zulässigen Höchstlast.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR12069335","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 144","id":"NOR40026361","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 144. (1) Bei Trommel- und Bobinenseilen muß das am Fördergestell, Fördergefäß oder Gegengewicht befindliche Seilende erstmalig nach einjähriger Aufliegezeit des Seiles, daraufhin halbjährlich, wenigstens 2 m über dem Ende des eingebundenen Seiles abgehauen werden. Über Ansuchen des Bergbauberechtigten kann die Berghauptmannschaft eine Fristerstreckung gewähren.
 (2) Hinsichtlich der Untersuchung des abgehauenen Seilendes und der Weiterverwendung des Seiles ist nach den Bestimmungen des § 130 Abs. 3 und 4 vorzugehen.
@@ -1147,7 +1147,7 @@ Meldungen an die Berghauptmannschaft
 § 149. Elektrische Anlagen sind jährlich durch einen vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Sachverständigen zu untersuchen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12069341","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 150","id":"NOR40026362","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 150. Alle drei Jahre ist die gesamte Seilfahrtanlage von Sachverständigen, die vom Bundesministerium für Handel, Gewerbe und Industrie anerkannt sind, untersuchen zu lassen. Die Untersuchung hat sich auch darauf zu erstrecken, ob der Ersatz von Teilen der Anlage wegen Abnützung oder Ermüdung erforderlich ist. Die Untersuchung ist der Berghauptmannschaft längstens zwei Wochen vorher anzuzeigen.
 
@@ -1181,11 +1181,10 @@ Meldungen an die Berghauptmannschaft
 § 155. Nebenanlagen von Seilfahrtanlagen (§ 2 Abs. 1) sind so einzurichten, zu betreiben und zu überwachen, daß durch sie keine Gefährdung des Betriebes der Seilfahrtanlage auftritt.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12069347","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 156","id":"NOR40026363","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-V. Verschiedenes und Schlußbestimmungen
-Erlöschen der Seilfahrtbewilligung, Einstellung
-der Seilfahrt
+**V. Verschiedenes und Schlußbestimmungen**
+**Erlöschen der Seilfahrtbewilligung, Einstellung der Seilfahrt**
 § 156. (1) Die Seilfahrtbewilligung erlischt:
 - a) wenn sie der Bergbauberechtigte (Nutzungsberechtigte) oder der Betriebsleiter durch Erklärung an die Berghauptmannschaft aufläßt;
 - b) bei befristeter Erteilung durch Fristablauf;
@@ -1196,7 +1195,7 @@ der Seilfahrt
 (2) Die in Abs. 1 lit. c genannte Frist kann die Berghauptmannschaft auf Antrag des Bergbauberechtigten (Nutzungsberechtigten) oder des Betriebsleiters bis zu einem Jahr erstrecken. In diesem Fall muß die Seilfahrtanlage vor der Wiederaufnahme der Seilfahrt durch Sachverständige, die vom Bundesministerium für Handel, Gewerbe und Industrie anerkannt sind, untersucht und das Ergebnis der Untersuchung der Berghauptmannschaft vorgelegt werden.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR12069348","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 157","id":"NOR40026364","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 157. (1) Die Berghauptmannschaft kann ordnen, daß die Seilfahrt vorübergehend einzustellen ist, wenn
 - a) die Seilfahrtanlage den Vorschriften dieser Verordnung, des Bewilligungsbescheides oder einer bergbehördlichen Verfügung nicht entspricht;
@@ -1204,9 +1203,9 @@ der Seilfahrt
 (2) Wurden die in Abs. 1 genannten vorschriftswidrigen Zustände oder Mängel nicht innerhalb einer von der Berghauptmannschaft festgesetzten Frist behoben oder wurde beim Betrieb wiederholt einer der unter Abs. 1 lit. a genannten Vorschriften nicht entsprochen, kann die Berghauptmannschaft die Seilfahrtbewilligung widerrufen. Ausnahmen
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12069349","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 158","id":"NOR40026365","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Ausnahmen
+**Ausnahmen**
 § 158. (1) Die Bewilligung von Ausnahmen von den Vorschriften dieser Verordnung ist dem Bundesministerium für Handel, Gewerbe und Industrie vorbehalten, soweit nicht hiezu nach den Vorschriften dieser Verordnung die Berghauptmannschaft zuständig ist.
 (2) Ausnahmen gemäß Abs. 1 bedürfen eines begründeten Antrages des Bergbauberechtigten (Nutzungsberechtigten) und dürfen nur bewilligt werden, wenn die Gefahr, die durch die betreffende Vorschrift verhütet werden soll, im gegebenen Falle nicht besteht oder durch andere Maßnahmen verhütet wird.
 (3) In Fällen dringender Gefahr für Leben und Gesundheit von Personen oder für den Bestand des Bergbaues kann, soweit es zur Abwehr dieser Gefahr notwendig ist, ohne besondere Bewilligung von den Vorschriften dieser Verordnung abgegangen werden. Hierüber ist der Berghauptmannschaft Meldung zu erstatten.
