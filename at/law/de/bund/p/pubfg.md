@@ -13,7 +13,7 @@ language_status: "official"
 # Publizistikförderungsgesetz 1984
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12010870","since":"1985-01-01","amended_by":"BGBl. Nr. 538/1984"} -->
+<!-- {"label":"§ 1","id":"NOR12013590","since":"1991-05-11","amended_by":"BGBl. Nr. 239/1991"} -->
 
 **ABSCHNITT I**
 **Förderung der staatsbürgerlichen Bildungsarbeit der politischen**
@@ -23,25 +23,26 @@ language_status: "official"
 - 2. der Rechtsträger muß in Übereinstimmung mit seiner Satzung das Ziel verfolgen, die staatsbürgerliche Bildung im Sinne der Grundsätze der Bundesverfassung, die politische und kulturelle Bildung sowie die Einsichten in politische, wirtschaftliche, rechtliche und gesellschaftliche Zusammenhänge auf innerstaatlicher und internationaler Ebene unmittelbar und in gemeinnütziger Weise zu fördern, insbesondere durch Schulungen, Seminare, Enqueten, Vorträge, Arbeitsgruppen, Fernkurse, Stipendien und Publikationen;
 - 3. der Rechtsträger muß von einer mit mindestens fünf Abgeordneten (Klubstärke) im Nationalrat vertretenen politischen Partei als der von ihr bestimmte Förderungswerber bezeichnet sein;
 - 4. der Rechtsträger muß nach seinen satzungsgemäßen Zwecken den §§ 34 bis 47 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, in der geltenden Fassung entsprechen;
-- 5. die Satzung des Rechtsträgers muß Bestimmungen darüber enthalten, daß der Jahresabschluß und die Gebarung alljährlich durch zwei Wirtschaftsprüfer und Steuerberater (Wirtschaftsprüfungs- und Steuerberatungsgesellschaften) oder durch zwei Buchprüfer und Steuerberater (Buchprüfungs- und Steuerberatungsgesellschaften) im Sinne der Wirtschaftstreuhänder-Berufsordnung, BGBl. Nr. 125/1955, in der geltenden Fassung auf Sparsamkeit, Zweckmäßigkeit und Gesetzmäßigkeit bei der Verwendung der Förderungsmittel zu prüfen und der Jahresabschluß im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen ist.
+- 5. die Satzung des Rechtsträgers muß Bestimmungen darüber enthalten, daß der Jahresabschluß und die Gebarung alljährlich durch einen Wirtschaftsprüfer und Steuerberater (Wirtschaftsprüfungs- und Steuerberatungsgesellschaft) oder durch einen Buchprüfer und Steuerberater (Buchprüfungs- und Steuerberatungsgesellschaft) im Sinne der Wirtschaftstreuhänder-Berufsordnung, BGBl. Nr. 125/1955, in der geltenden Fassung auf Sparsamkeit, Zweckmäßigkeit und Gesetzmäßigkeit bei der Verwendung der Förderungsmittel zu prüfen und der Jahresabschluß im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen ist.
 (2) Hat eine politische Partei mehrere Rechtsträger errichtet, so darf als Förderungswerber nur ein einziger bezeichnet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12012767","since":"1990-01-01","amended_by":"BGBl. Nr. 613/1989"} -->
+<!-- {"label":"§ 2","id":"NOR12013591","since":"1991-05-11","amended_by":"BGBl. Nr. 239/1991"} -->
 
 § 2. (1) Jedem förderungswürdigen Rechtsträger sind auf sein Verlangen Förderungsmittel zuzuweisen, die aus einem Grundbetrag und aus einem Zusatzbetrag bestehen.
-(2) Der Grundbetrag entspricht dem Jahresbruttobezug von fünf ordentlichen Universitäts(Hochschul)professoren der 10. Gehaltsstufe sowie sieben Vertragsbediensteten der Entlohnungsgruppe b, Entlohnungsstufe 20, jeweils einschließlich der Sonderzahlungen. Als Zusatzbetrag erhält der Rechtsträger für jeden Abgeordneten der politischen Partei gemäß § 1 Abs. 1 Z 3 ein Drittel des oben genannten Jahresbruttobezuges eines ordentlichen Universitäts(Hochschul)professors.
-(3) Die einem Rechtsträger gewährten Förderungsmittel dürfen nicht in unbeweglichem Vermögen oder in anderer Art dauernd angelegt werden. Die Rechtsträger dürfen jedoch jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die der Erhaltung und Erneuerung des von den Rechtsträgern gemäß § 12 Abs. 1 erworbenen unbeweglichen Vermögens dient. Die Rechtsträger dürfen ferner jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die für Abfertigungen, freiwillige Pensionsleistungen und Einrichtungen zur Fortbildung der Dienstnehmer dient.
-(4) Jedem förderungswürdigen Rechtsträger sind auf sein Verlangen zusätzliche Förderungsmittel für internationale politische Bildungsarbeit in der Höhe von 30 vH der ihm gemäß Abs. 2 gebührenden Förderungsmittel zuzuweisen. Diese Förderungsmittel sind für international politische Bildungsarbeit, zu höchstens 15 vH für den daraus erwachsenden Verwaltungsaufwand, zu verwenden. Nicht für internationale politische Bildungsarbeit verbrauchte Förderungsmittel können auch für staatsbürgerliche Bildungsarbeit gemäß § 1 Abs. 1 Z 2 verwendet werden. Projekte der internationalen politischen Bildungsarbeit mit Kosten von mehr als 10 vH der gesamten zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit sind zuvor vom Beirat (§ 3 Abs. 2) auf Grund der von diesem in Ausführung zu § 1 selbst zu erstellenden Richtlinien zu begutachten.
+(2) Der Grundbetrag entspricht dem Jahresbruttobezug von fünf ordentlichen Universitäts(Hochschul)professoren der 10. Gehaltsstufe sowie sieben Vertragsbediensteten der Entlohnungsgruppe b, Entlohnungsstufe 20, jeweils einschließlich der Sonderzahlungen. Als Zusatzbetrag erhält der Rechtsträger für jeden Abgeordneten der politischen Partei gemäß § 1 Abs. 1 Z 3 ein Drittel des oben genannten Jahresbruttobezuges eines ordentlichen Universitäts(Hochschul)professors. Veränderungen der oben genannten Jahresbruttobezüge während eines Kalenderjahres sind aliquot nach Monaten zu berücksichtigen.
+(3) Die einem Rechtsträger gewährten Förderungsmittel dürfen nicht in unbeweglichem Vermögen oder in anderer Art dauernd angelegt werden. Die Rechtsträger dürfen jedoch jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die der Erhaltung und Erneuerung des von den Rechtsträgern gemäß § 12 Abs. 1 erworbenen unbeweglichen Vermögens dient. Die Rechtsträger dürfen ferner jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die für Abfertigungen, freiwillige Pensionsleistungen und Einrichtungen zur Fortbildung der Dienstnehmer dient. Diese Rücklage darf ein Drittel der im betreffenden Jahr zugewendeten Förderungsmittel nicht übersteigen.
+(4) Jedem förderungswürdigen Rechtsträger sind auf sein Verlangen zusätzliche Förderungsmittel für internationale politische Bildungsarbeit in der Höhe von 40 vH der ihm gemäß Abs. 2 gebührenden Förderungsmittel zuzuweisen. Diese Förderungsmittel sind für international politische Bildungsarbeit, zu höchstens 15 vH für den daraus erwachsenden Verwaltungsaufwand, zu verwenden. Nicht für internationale politische Bildungsarbeit verbrauchte Förderungsmittel können auch für staatsbürgerliche Bildungsarbeit gemäß § 1 Abs. 1 Z 2 verwendet werden. Projekte der internationalen politischen Bildungsarbeit mit Kosten von mehr als 10 vH der gesamten zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit sind zuvor vom Beirat (§ 3 Abs. 2) auf Grund der von diesem in Ausführung zu § 1 selbst zu erstellenden Richtlinien zu begutachten.
+(5) Der Grundbetrag ist bis zum 15. Februar, der Zusatzbetrag sowie die zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit sind bis zum 15. April auszuzahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12011429","since":"1986-01-01","amended_by":"BGBl. Nr. 562/1985"} -->
+<!-- {"label":"§ 3","id":"NOR12013592","since":"1991-05-11","amended_by":"BGBl. Nr. 239/1991"} -->
 
 § 3. (1) Die Feststellung, ob ein Rechtsträger die im § 1 Abs. 1 aufgezählten Voraussetzungen der Förderungswürdigkeit erfüllt und somit einen Förderungsanspruch hat, sowie die Festsetzung der Höhe der Zusatzbeträge gemäß § 2 Abs. 2 obliegt der Bundesregierung. Die Feststellung der Förderungswürdigkeit setzt einen Antrag der in Betracht kommenden politischen Partei (des Rechtsträgers) voraus. Die Feststellung ist zu widerrufen, wenn die Voraussetzungen nicht mehr gegeben sind. Die Förderung darf jeweils nur für ein Finanzjahr bewilligt werden.
 (2) Beim Bundeskanzleramt ist ein Beirat mit beratender Funktion einzurichten. Den Vorsitz führt der Bundeskanzler oder ein von ihm bestellter Vertreter. Dem Beirat gehören ferner je ein Vertreter des Bundesministeriums für Auswärtige Angelegenheiten, des Bundesministeriums für Finanzen, des Bundesministeriums für Unterricht, Kunst und Sport und des Bundesministeriums für Wissenschaft und Forschung sowie je zwei Vertreter der politischen Parteien gemäß § 1 Abs. 1 Z 3 an.
-(3) Vor der Beschlußfassung der Bundesregierung über die Festsetzung des Zusatzbetrages und vor einem Widerruf der Feststellung der Förderungswürdigkeit gemäß Abs. 1 ist dem Beirat Gelegenheit zur Stellungnahme zu geben.
+(3) Vor der Beschlußfassung der Bundesregierung über die Festsetzung des Zusatzbetrages sowie der zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit und vor einem Widerruf der Feststellung der Förderungswürdigkeit gemäß § 1 ist dem Beirat Gelegenheit zur Stellungnahme zu geben.
 (4) Dem Beirat obliegt auch die Erstellung von Richtlinien für die Beurteilung der widmungsgemäßen Verwendung der Förderungsmittel durch die Rechtsträger im Sinne der im § 1 Abs. 1 Z 2 niedergelegten Ziele. Der Beirat gibt weiters auf Antrag eines Rechtsträgers oder des Vorsitzenden Gutachten darüber ab, ob eine bestimmte Tätigkeit des Rechtsträgers den genannten Zielen entspricht. Der Beirat hat solche Gutachten mit Zweidrittelmehrheit zu beschließen.
-(5) Der Beirat wird zu seinen Sitzungen vom Bundeskanzler einberufen. Das nähere Verfahren ist in einer Geschäftsordnung zu regeln, die mit einer Mehrheit von zwei Dritteln seiner Mitglieder beschlossen wird.
+(5) Der Beirat wird zu seinen Sitzungen vom Bundeskanzler einberufen. Das nähere Verfahren ist in einer Geschäftsordnung zu regeln, die mit einer Mehrheit von zwei Dritteln seiner Mitglieder beschlossen wird. Der Beirat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12010873","since":"1984-09-21"} -->
@@ -125,9 +126,9 @@ Ihm gehören an:
 (2) Mit der Vollziehung dieses Bundesgesetzes und mit der Vertretung des Bundes als Träger von Privatrechten ist die Bundesregierung, hinsichtlich des § 5 der Bundesminister für Justiz betraut. Die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung obliegt dem Bundeskanzler.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160048","since":"1989-06-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160070","since":"1991-05-11"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 245/1989, zu § 11, BGBl. Nr. 369/1984)**
-(1) Der Bericht gemäß Artikel I ist erstmals für das Jahr 1989 zu erstatten.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut; die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung obliegt dem Bundeskanzler.
+**(Anm.: aus BGBl. Nr. 239/1991, zu §§ 1, 2 und 3, BGBl. Nr. 369/1984)**
+(1) Dieses Bundesgesetz ist auf Förderungen ab dem Jahr 1991 anzuwenden.
+(2) Begehren auf Zuerkennung von Förderungsmitteln, die sich aus der Erhöhung der Mittel auf Grund Art. 1 Z 4 ergeben, sind bis 31. Mai 1991 an das Bundeskanzleramt zu stellen.
