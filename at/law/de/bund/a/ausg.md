@@ -41,7 +41,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40031489","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40061687","since":"2003-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -59,7 +59,7 @@ Leitung von nachgeordneten Dienststellen
 - 5. im Bereich des Bundesministeriums für Finanzen:
   - a) Bundespensionsamt,
   - b) Finanzlandesdirektionen,
-  - c) Finanzprokuratur,
+  - c) Unabhängiger Finanzsenat,
   - d) (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
 - 6. im Bereich des Bundesministeriums für Inneres:
   - a) Sicherheitsdirektionen,
