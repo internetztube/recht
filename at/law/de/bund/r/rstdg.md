@@ -1810,7 +1810,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12107835","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 173","id":"NOR12110073","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1840,6 +1840,7 @@ Fristen.
 - 1. § 68a Abs. 4 Z 2 lit. a mit 1. Jänner 1994,
 - 2. Art. III Abs. 2, Art. IV und V, § 2 Abs. 1 Z 3, § 26 Abs. 1, § 30 Abs. 3, § 31 Abs. 1, § 32 Abs. 1, 2 und 6, §§ 32a bis 35, § 47, § 48, § 49 Abs. 4 bis 8, § 51, § 55 Abs. 2 bis 4, § 56, § 64b, § 68a Abs. 4 Z 2 lit. b und c, § 69, § 72 Abs. 1 und 4, § 77, § 78, § 82 Abs. 1 Z 2, § 84 Abs. 1, § 92, § 93 Abs. 2, § 121 und § 167 mit 1. Juli 1994;
 - 3. § 7 Abs. 2 Z 3 und 4, § 32 Abs. 3, §§ 36 bis 38, § 39 Abs. 1 und 3, § 40, § 41, § 43, § 44, § 45 Abs. 2, §§ 46 bis 46b, § 52 Abs. 1 Z 2 und § 65 mit 1. Oktober 1995.
+(8) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2 und § 83 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (9) § 52 Abs. 3 und § 79 Abs. 2 treten mit Ablauf des 30. Juni 1994 außer Kraft.
 
 ## § 174
