@@ -447,12 +447,6 @@ Die Landesregierung kann die festgesetzte Schonzeit oder das festgesetzte Mindes
 **§ 56.**
 Die vorstehenden Bestimmungen über Schonzeiten und Mindestmaße finden auf Teiche und sonstige Wasserbehälter, die zum Zwecke der Fischzucht angelegt sind, keine Anwendung.
 
-## § 57
-<!-- {"label":"§ 57","id":"LBG12000306","since":"1935-07-01"} -->
-
-**§ 57.**
-Dynamit und andere Sprengstoffe und betäubende Mittel dürfen zum Fischfange nicht verwendet werden. Das Fischen mit Legangeln ist nur mit Bewilligung der Bezirksverwaltungsbehörde gestattet, die diese Bewilligung nach Anhörung des Revierausschusses (§ 27) erteilen darf, wenn diese Fangart fischereiwirtschaftlich erforderlich ist. Auch ist das Fischstechen bei Tages- und Nachtzeit verboten. Beim Fischfange und beim Transporte der gefangenen lebenden Fische ist jede Tierquälerei nach Möglichkeit zu vermeiden. Die Landesregierung kann durch Verordnung bestimmte Vorschriften für den Fischtransport erlassen.
-
 ## § 58
 <!-- {"label":"§ 58","id":"LBG12000307","since":"1935-07-01"} -->
 
