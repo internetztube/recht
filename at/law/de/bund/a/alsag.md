@@ -337,7 +337,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 | statt | 22 000 000,00 Euro | 300 000 000 S. |
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40016899","since":"2001-03-31","amended_by":"BGBl. I Nr. 27/2001"} -->
+<!-- {"label":"Art. 7","id":"NOR40019238","since":"2001-07-07","amended_by":"BGBl. I Nr. 63/2001"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -354,6 +354,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 - 1. § 2 Abs. 5 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2001 tritt mit 1. Jänner 2001 in Kraft.
 - 2. §§ 3 Abs. 2 und 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2001 treten mit 1. April 2001 in Kraft.
 - 3. § 2 Abs. 5 Z 4 tritt mit dem Ablauf des 31. Dezember 2006 außer Kraft.
+(9) Die §§ 12 Abs. 4 und 24 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2001 treten mit 1. Jänner 2001 in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->
