@@ -38,6 +38,12 @@ des Salzmonopols oder des Tabakmonopols.
 
 § 63. Wo in diesem Bundesgesetz von Finanzstrafbehörden die Rede ist, sind darunter sowohl die Finanzstrafbehörden erster Instanz als auch die Finanzstrafbehörden zweiter Instanz zu verstehen.
 
+## Art. 1 § 66
+<!-- {"label":"Art. 1 § 66","id":"NOR12043097","since":"1975-07-12","amended_by":"BGBl. Nr. 381/1975"} -->
+
+§ 66. (Verfassungsbestimmung.) (1) Die Mitglieder der Spruchsenate und der Berufungssenate sind in Ausübung ihres Amtes an keine Weisungen gebunden.
+(2) Die Spruchsenate bestehen aus drei, die Berufungssenate aus vier Mitgliedern. Den Vorsitz führt ein Richter des Dienststandes, die weiteren Mitglieder sind ein Beamter des höheren Finanzdienstes und bei den Spruchsenaten ein Laienbeisitzer, bei den Berufungssenaten zwei Laienbeisitzer.
+
 ## Art. 1 § 71
 <!-- {"label":"Art. 1 § 71","id":"NOR12043102","since":"1959-01-01"} -->
 
