@@ -438,14 +438,15 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12099094","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+<!-- {"label":"§ 26","id":"NOR12100166","since":"1984-02-01","amended_by":"BGBl. Nr. 657/1983"} -->
 
+**Vorrückungsstichtag**
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
 - b) die sonstigen Zeiten zur Hälfte.
 (2) Gemäß Abs. 1 lit. a sind voranzusetzen:
 - 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes entweder in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule zurückgelegt worden ist;
-- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1978, BGBl. Nr. 15O, und des Zivildienstes nach dem Zivildienstgesetz, BGBl. Nr. 187/1974;
+- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1978, BGBl. Nr. 150, und des Zivildienstes nach dem Zivildienstgesetz, BGBl. Nr. 187/1974, sowie die Zeit als Fachkraft für Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
 - 3. die Zeit, in der der Vertragsbedienstete auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit der Einführung in das praktische Lehramt, der Gerichtspraxis (Rechtspraktikantenzeit) und der nach dem Ärztegesetz, BGBl. Nr. 92/1949, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte;
 - 5. die Zeit einer Verwendung oder Ausbildung, wenn sie für entsprechend eingestufte Beamte in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 186 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
@@ -1041,14 +1042,17 @@ Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
 (3) (Anm.: Zu § 17 Abs. 4 der Bundesforste-Dienstordnung, BGBl. Nr. 201/1969)
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161336","since":"1981-06-30"} -->
+<!-- {"label":"Art. 4","id":"NOR12161371","since":"1984-02-01"} -->
 
 Artikel IV
-(1) (Anm.: Zu § 26 Abs. 2 Z 7 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) § 26 Abs. 2 Z 7 des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I ist mit der Maßgabe anzuwenden, daß sich das für die Anrechnung von Praxiszeiten dort vorgesehene Höchstausmaß entsprechend vermindert, wenn dem Vertragsbediensteten bereits zuvor solche Praxiszeiten nach § 26 Abs. 3 des Vertragsbedienstetengesetzes 1948 für die Ermittlung des Vorrückungsstichtages angerechnet wurden.
-(2) (Anm.: Aufgehoben durch Art. VII Z 4 des Bundesgesetzes BGBl. Nr. 307/1981)
-(3) (Anm.: Aufgehoben durch Art. VII Z 4 des Bundesgesetzes BGBl. Nr. 307/1981)
-(4) (Anm.: Aufgehoben durch Art. VII Z 4 des Bundesgesetzes BGBl. Nr. 307/1981)
-(5) (Anm.: Aufgehoben durch Art. VII Z 4 des Bundesgesetzes BGBl. Nr. 307/1981)
+(Anm.: Zu § 26 des Vertragsbedienstetengesetzes 1948,
+BGBl. Nr. 86)
+(1) Für Vertragsbedienstete, die sich am 1. Feber 1984 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I und gemäß Art. II der 15. Vertragsbedienstetengesetz-Novelle, BGBl. Nr. 199/1969, neu festzusetzen, wenn dieser Vorrückungsstichtag infolge der Neuregelung des Art. I Z 5 günstiger ist als der auf Grund der bisherigen Bestimmungen für die Entlohnungsgruppe geltende Vorrückungsstichtag, in der der Vertragsbedienstete angestellt wurde.
+(2) Die bezugsrechtliche Stellung der Vertragsbediensteten, deren Vorrückungsstichtag nach Abs. 1 neu festgesetzt wird, ist mit dem Tag des Wirksamwerdens dieser Maßnahme um den Zeitraum zu verbessern, um den der gemäß § 19 Abs. 6 des Vertragsbedienstetengesetzes 1948 auf den nächstliegenden Vorrückungstermin gerundete verbesserte Vorrückungsstichtag vor dem gemäß § 19 Abs. 6 des Vertragsbedienstetengesetzes 1948 gerundeten bisherigen Vorrückungsstichtag liegt.
+(3) Die Verbesserung des Vorrückungsstichtages gemäß Abs. 1 und die Verbesserung der bezugsrechtlichen Stellung gemäß Abs. 2 sind,
+- 1. wenn der Antrag gemäß Abs. 1 bis zum 30. Juni 1984 gestellt wurde, mit Wirksamkeit vom 1. Feber 1984,
+- 2. wenn der Antrag gemäß Abs. 1 nach dem 30. Juni 1984 gestellt wurde, mit Wirksamkeit von dem auf den Tag der Antragstellung folgenden Monatsersten
+durchzuführen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161372","since":"1983-09-01"} -->
