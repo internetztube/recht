@@ -150,9 +150,10 @@ Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessa
 (4) Grundsatzgesetze und Grundsatzbestimmungen in Bundesgesetzen sind als solche ausdrücklich zu bezeichnen.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12002687","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 13","id":"NOR12011518","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
-Artikel 13. Die Zuständigkeiten des Bundes und der Länder auf dem Gebiete des Abgabenwesens werden durch ein eigenes Bundesverfassungsgesetz (“Finanz-Verfassungsgesetz”) geregelt.
+Artikel 13. (1) Die Zuständigkeiten des Bundes und der Länder auf dem Gebiete des Abgabenwesens werden durch ein eigenes Bundesverfassungsgesetz ("Finanz-Verfassungsgesetz") geregelt.
+(2) Bund, Länder und Gemeinden haben bei ihrer Haushaltsführung die Sicherstellung des gesamtwirtschaftlichen Gleichgewichtes anzustreben.
 
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR12008093","since":"1975-04-28","amended_by":"BGBl. Nr. 316/1975"} -->
@@ -414,13 +415,13 @@ Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat entweder als Ant
 (2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Hauptwahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
 
 ## Art. 42
-<!-- {"label":"Art. 42","id":"NOR12010015","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 42","id":"NOR12011519","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
 Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich von dessen Präsidenten dem Bundesrat zu übermitteln.
 (2) Ein Gesetzesbeschluß kann, soweit nicht verfassungsgesetzlich anderes bestimmt ist, nur dann beurkundet und kundgemacht werden, wenn der Bundesrat gegen diesen Beschluß keinen mit Gründen versehenen Einspruch erhoben hat.
 (3) Dieser Einspruch muß dem Nationalrat binnen acht Wochen nach Einlangen des Gesetzesbeschlusses beim Bundesrat von dessen Vorsitzenden schriftlich übermittelt werden; er ist dem Bundeskanzler zur Kenntnis zu bringen.
 (4) Wiederholt der Nationalrat seinen ursprünglichen Beschluß bei Anwesenheit von mindestens der Hälfte der Mitglieder, so ist dieser zu beurkunden und kundzumachen. Beschließt der Bundesrat, keinen Einspruch zu erheben oder wird innerhalb der im Absatz 3 festgesetzten Frist kein mit Begründung versehener Einspruch erhoben, so ist der Gesetzesbeschluß zu beurkunden und kundzumachen.
-(5) Gegen Beschlüsse des Nationalrates, die ein Gesetz über die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, die Bewilligung des Bundesvoranschlages, die Genehmigung des Rechnungsabschlusses, die Aufnahme oder Konvertierung von Bundesanleihen oder die Verfügung über Bundesvermögen betreffen, kann der Bundesrat keinen Einspruch erheben. Diese Gesetzesbeschlüsse des Nationalrates sind ohne weiteres zu beurkunden und kundzumachen.
+(5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art. 51 Abs. 5 oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
 
 ## Art. 43
 <!-- {"label":"Art. 43","id":"NOR12002717","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -488,11 +489,52 @@ Artikel 50. (1) Politische Staatsverträge, andere nur, sofern sie gesetzändern
 (3) Auf Beschlüsse des Nationalrates nach Abs. 1 und Abs. 2 sind Art. 42 Abs. 1 bis 4 und, wenn durch den Staatsvertrag Verfassungsrecht geändert oder ergänzt wird, Art. 44 Abs. 1 und 2 sinngemäß anzuwenden; in einem gemäß Abs. 1 gefaßten Genehmigungsbeschluß sind solche Staatsverträge oder solche in Staatsverträgen enthaltene Bestimmungen ausdrücklich als “verfassungsändernd” zu bezeichnen.
 
 ## Art. 51
-<!-- {"label":"Art. 51","id":"NOR12006073","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
+<!-- {"label":"Art. 51","id":"NOR12011520","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
-Artikel 51. (1) Dem Nationalrat ist spätestens zehn Wochen vor Ablauf des Finanzjahres von der Bundesregierung ein Voranschlag der Einnahmen und Ausgaben des Bundes für das folgende Finanzjahr vorzulegen. Sein Inhalt darf nicht vor Beginn der Beratung im Nationalrat veröffentlicht werden.
-(2) Bundesausgaben, die im Bundesfinanzgesetz oder in einem Sondergesetz nicht vorgesehen sind, bedürfen vor ihrer Vollziehung der verfassungsmäßigen Genehmigung des Nationalrates, die vom Bundesminister für Finanzen einzuholen ist. Bei Gefahr im Verzug darf eine solche Bundesausgabe, sofern sie 1,000.000 S nicht übersteigt, mit Zustimmung des Hauptausschusses des Nationalrates vollzogen werden; die Genehmigung des Nationalrates ist nachträglich anzusprechen.
-(3) Wird der von der Bundesregierung zeitgerecht (Absatz 1) dem Nationalrat vorgelegte Bundesvorschlagsentwurf vom Nationalrat nicht vor Ablauf des Finanzjahres verfassungsmäßig genehmigt und bis dahin auch keine vorläufige Vorsorge durch Bundesgesetz getroffen, so sind in den ersten zwei Monaten des folgenden Finanzjahres die Steuern, Abgaben und Gefälle nach den bestehenden Vorschriften einzuheben und die Bundesausgaben auf Rechnung der gesetzlich festzustellenden Kredite mit Ausnahme von Ausgaben, die im letzten Bundesfinanzgesetz ihrer Art nach nicht besonders vorgesehen waren, zu bestreiten. Die Höchstgrenze der zulässigen Bundesausgaben bilden die in dem dem Nationalrat vorgelegten Bundesvoranschlagsentwurf enthaltenen Ausgabenkredite, wobei für jeden Monat ein Zwölftel dieser Kredite als Grundlage zu dienen hat. Die zur Erfüllung rechtsverbindlicher Verpflichtungen erforderlichen Ausgaben sind nach Maßgabe ihrer Fälligkeit zu bestreiten. Die Besetzung von Dienstposten erfolgt gleichfalls auf Grund des dem Nationalrat vorgelegten Entwurfes des Bundesfinanzgesetzes. Im übrigen bleiben die Bestimmungen des letzten Bundesfinanzgesetzes, sie nicht Gebarungsziffern betreffen, sinngemäß auch für die erwähnten zwei Monate in Kraft.
+Art. 51. (1) Der Nationalrat beschließt das Bundesfinanzgesetz; den Beratungen ist der Entwurf der Bundesregierung zugrunde zu legen.
+(2) Die Bundesregierung hat dem Nationalrat spätestens zehn Wochen vor Ablauf des Finanzjahres den Entwurf eines Bundesfinanzgesetzes für das folgende Finanzjahr vorzulegen.
+(3) Das Bundesfinanzgesetz hat als Anlagen den Voranschlag der Einnahmen und Ausgaben des Bundes (Bundesvoranschlag), den Stellenplan für das folgende Finanzjahr sowie weitere für die Haushaltsführung im jeweiligen Finanzjahr wesentliche Grundlagen zu enthalten. Bei Bundesbetrieben und Sondervermögen des Bundes können auch nur die Zuschüsse zur Abgangsdeckung und die dem Bund zufließenden Überschüsse in den Bundesvoranschlag aufgenommen werden. In diesem Fall sind jedoch die Einnahmen und Ausgaben des betreffenden Bundesbetriebes oder des Sondervermögens des Bundes für das folgende Finanzjahr in einer Anlage des Bundesfinanzgesetzes gesondert auszuweisen.
+(4) Hat die Bundesregierung dem Nationalrat nicht zeitgerecht den Entwurf eines Bundesfinanzgesetzes vorgelegt, so kann ein Entwurf eines Bundesfinanzgesetzes im Nationalrat auch durch Antrag seiner Mitglieder eingebracht werden. Legt die Bundesregierung den Entwurf eines Bundesfinanzgesetzes später vor, so kann der Nationalrat beschließen, diesen Entwurf seinen Beratungen zugrunde zu legen.
+(5) Beschließt der Nationalrat vor Ablauf des Finanzjahres kein Bundesfinanzgesetz für das folgende Finanzjahr und trifft er auch keine vorläufige Vorsorge durch Bundesgesetz, so sind die Einnahmen nach der jeweiligen Rechtslage aufzubringen. Die Ausgaben sind,
+- 1. sofern die Bundesregierung den Entwurf eines Bundesfinanzgesetzes vorgelegt hat, bis zum Inkrafttreten einer gesetzlichen Regelung, längstens jedoch während der ersten vier Monate des folgenden Finanzjahres, gemäß diesem Entwurf zu leisten;
+- 2. sofern die Bundesregierung keinen Entwurf eines Bundesfinanzgesetzes vorgelegt hat oder wenn im Falle der Z 1 die ersten vier Monate des folgenden Finanzjahres abgelaufen sind, gemäß den im letzten Bundesfinanzgesetz enthaltenen Ausgabenansätzen zu leisten.
+Unter Berücksichtigung der auf Grund von Gesetzen eingetretenen Änderungen der Einnahmen und Ausgaben bilden die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze des Entwurfes eines Bundesfinanzgesetzes oder des letzten Bundesfinanzgesetzes die Höchstgrenzen der zulässigen Ausgaben, wobei für jeden Monat ein Zwölftel dieser Ausgabenansätze als Grundlage dient. Die zur Erfüllung von Verpflichtungen erforderlichen Ausgaben sind jedoch nach Maßgabe ihrer Fälligkeit zu leisten. Gemäß den Bestimmungen von Z 1 und 2 können Planstellen auf Grund des Entwurfes eines Bundesfinanzgesetzes oder des letzten Bundesfinanzgesetzes besetzt, Finanzschulden bis zur Hälfte der jeweils vorgesehenen Höchstbeträge und kurzfristige Verpflichtungen zur vorübergehenden Kassenstärkung bis zur Höhe der jeweils vorgesehenen Höchstbeträge eingegangen werden. Im übrigen sind die Bestimmungen des letzten Bundesfinanzgesetzes, ausgenommen die darin enthaltenen Einnahmen und Ausgaben, sinngemäß anzuwenden.
+(6) Die näheren Bestimmungen über die Erstellung des Bundesfinanzgesetzes und über die Haushaltsführung des Bundes sind nach einheitlichen Grundsätzen durch Bundesgesetz zu treffen. In diesem sind insbesondere die Vorgangsweise bei Eingehen und Umwandlung von Verbindlichkeiten aus Geldmittelbeschaffungen, die nicht innerhalb desselben Finanzjahres getilgt werden, oder aus langfristigen Finanzierungen (Finanzschulden), bei Begründung von Vorbelastungen, bei Bildung von Haushaltsrücklagen, bei Verfügungen über Bundesvermögen und bei Haftungsübernahmen des Bundes sowie die Mitwirkung des Rechnungshofes an der Ordnung des Rechnungswesens zu regeln.
+
+## Art. 51a
+<!-- {"label":"Art. 51a","id":"NOR12011521","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+
+Art. 51a. (1) Der Bundesminister für Finanzen hat dafür zu sorgen, daß bei der Haushaltsführung zuerst die zur Erfüllung fälliger Verpflichtungen erforderlichen Ausgaben und sodann die übrigen vorgesehenen Ausgaben, diese jedoch nur nach Maßgabe der jeweils zur Verfügung stehenden Einnahmen, unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit geleistet werden.
+(2) Wenn es die Entwicklung der Einnahmen und Ausgaben erfordert oder sich im Verlauf des Finanzjahres eine wesentliche Änderung der gesamtwirtschaftlichen Entwicklung abzeichnet, kann
+- 1. der Bundesminister für Finanzen die gänzliche oder teilweise Anwendung eines im Bundesfinanzgesetz vorgesehenen Konjunkturausgleichvoranschlages verfügen;
+- 2. der Bundesminister für Finanzen mit Zustimmung der Bundesregierung vorläufige Ausgabenbindungen für die Dauer von jeweils längstens sechs Monaten oder endgültige Ausgabenbindungen verfügen, sofern dadurch die Erfüllung fälliger Verpflichtungen des Bundes nicht berührt wird.
+
+## Art. 51b
+<!-- {"label":"Art. 51b","id":"NOR12011522","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+
+Art. 51b. (1) Ausgaben, die im Bundesfinanzgesetz ihrer Art nach nicht vorgesehen sind (außerplanmäßige Ausgaben) oder die eine Überschreitung von Ausgabenansätzen des Bundesfinanzgesetzes erfordern (überplanmäßige Ausgaben), dürfen im Rahmen der Haushaltsführung nur auf Grund bundesfinanzgesetzlicher Ermächtigungen geleistet werden.
+(2) Bei Gefahr im Verzug dürfen jedoch auf Grund einer Verordnung der Bundesregierung im Einvernehmen mit dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates unvorhersehbare und unabweisbare
+- 1. außerplanmäßige Ausgaben im Ausmaß von höchstens 1 vT der durch Bundesfinanzgesetz vorgesehenen Gesamtausgabensumme;
+- 2. überplanmäßige Ausgaben im Ausmaß von höchstens 2 vT der durch Bundesfinanzgesetz vorgesehenen Gesamtausgabensumme
+geleistet werden. Trifft der mit der Vorberatung von Bundesfinanzgesetzen betraute Ausschuß des Nationalrates innerhalb von zwei Wochen keine Entscheidung, so gilt das Einvernehmen als hergestellt.
+(3) Mit Zustimmung des Bundesministers für Finanzen dürfen überplanmäßige Ausgaben dann geleistet werden, wenn diese Mehrausgaben
+- 1. auf Grund einer gesetzlichen Verpflichtung,
+- 2. aus einer bestehenden Finanzschuld,
+- 3. auf Grund einer bereits im Zeitpunkt des Inkrafttretens des Bundesfinanzgesetzes bestehenden sonstigen Verpflichtung oder
+- 4. infolge unmittelbar damit zusammenhängender Mehrleistungen oder Mehreinnahmen
+erforderlich werden.
+(4) Der Nationalrat kann im Bundesfinanzgesetz den Bundesminister für Finanzen ermächtigen, anderen als den im Abs. 3 bezeichneten überplanmäßigen Ausgaben zuzustimmen. Diese Ermächtigung darf nur erteilt werden, sofern die Überschreitung sachlich an Bedingungen geknüpft und ziffernmäßig bestimmt oder errechenbar ist sowie Ausgaben betroffen sind,
+- 1. deren Umschichtung wegen unvorhersehbarer Dringlichkeit notwendig ist, ohne daß dadurch die Ausgabengliederung des Bundesvoranschlages erheblich verändert wird, oder
+- 2. die notwendig werden, wenn sich im Laufe des Finanzjahres eine wesentliche Änderung der gesamtwirtschaftlichen Entwicklung abzeichnet (Art. 51a Abs. 2) oder
+- 3. die im Hinblick auf die im Bundesfinanzgesetz vorgesehene Gesamtausgabensumme von geringfügiger Bedeutung sind.
+(5) Eine Ausgabenüberschreitung auf Grund der Bestimmungen dieses Artikels darf nur bewilligt werden, wenn die Bedeckung durch Einsparungen oder durch Mehreinnahmen sichergestellt ist.
+(6) Im Verteidigungsfall dürfen für Zwecke der umfassenden Landesverteidigung (Art. 9a B-VG) unabweisliche außerplanmäßige und überplanmäßige Ausgaben innerhalb eines Finanzjahres bis zur Höhe von insgesamt 10 vH der durch Bundesfinanzgesetz vorgesehenen Gesamtausgabensumme auf Grund einer Verordnung der Bundesregierung im Einvernehmen mit dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates geleistet werden. Soweit die Bedeckung solcher Mehrausgaben nicht durch Einsparungen oder durch Mehreinnahmen sichergestellt werden kann, hat die Verordnung der Bundesregierung den Bundesminister für Finanzen zu ermächtigen, durch Eingehen oder Umwandlung von Finanzschulden für die erforderliche Bedeckung zu sorgen.
+
+## Art. 51c
+<!-- {"label":"Art. 51c","id":"NOR12011523","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+
+Art. 51c. (1) Die Mitwirkung des Nationalrates an der Haushaltsführung gemäß Art. 51b und Abs. 2 obliegt dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates. Dieser kann bestimmte Aufgaben einem ständigen Unterausschuß übertragen, dem auch die Mitwirkung an der Haushaltsführung obliegt, wenn der Nationalrat vom Bundespräsidenten nach Art. 29 Abs. 1 aufgelöst wird. Der mit der Vorberatung von Bundesfinanzgesetzen betraute Ausschuß bzw. sein Ständiger Unterausschuß sind auch außerhalb der Tagungen des Nationalrates (Art. 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt. Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+(2) Der Bundesminister für Finanzen hat dem im Abs. 1 genannten Ausschuß des Nationalrates über die gemäß Art. 51a Abs. 2 sowie Art. 51b Abs. 2 bis 4 getroffenen Maßnahmen vierteljährlich zu berichten. Weitere Berichte sind diesem Ausschuß nach Maßgabe besonderer bundesgesetzlicher Vorschriften zu übermitteln.
 
 ## Art. 52
 <!-- {"label":"Art. 52","id":"NOR12006074","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
@@ -1042,12 +1084,12 @@ Artikel 119a.
 Artikel 120. Die Zusammenfassung von Ortsgemeinden zu Gebietsgemeinden, deren Einrichtung nach dem Muster der Selbstverwaltung sowie die Festsetzung weiterer Grundsätze für die Organisation der allgemeinen staatlichen Verwaltung in den Ländern ist Sache der Bundesverfassungsgesetzgebung; die Ausführung obliegt der Landesgesetzgebung. Die Regelung der Zuständigkeit in Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Bediensteten der Gebietsgemeinden ist Sache der Bundesverfassungsgesetzgebung.
 
 ## Art. 121
-<!-- {"label":"Art. 121","id":"NOR12006075","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
+<!-- {"label":"Art. 121","id":"NOR12011527","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
 Fünftes Hauptstück.
 Rechnungs- und Gebarungskontrolle.
 Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gemeindeverbände, der Gemeinden und anderer durch Gesetz bestimmter Rechtsträger ist der Rechnungshof berufen.
-(2) Der Rechnungshof verfaßt den Bundesrechnungsabschluß und legt ihn dem Nationalrat vor. Der Inhalt des Bundesrechnungsabschlusses darf nicht vor Beginn der Beratung im Nationalrat veröffentlicht werden.
+(2) Der Rechnungshof verfaßt den Bundesrechnungsabschluß und legt ihn dem Nationalrat vor.
 (3) Alle Urkunden über Finanzschulden des Bundes sind, soweit sich aus ihnen eine Verpflichtung des Bundes ergibt, vom Präsidenten des Rechnungshofes, in dessen Verhinderung von seinem Stellvertreter, gegenzuzeichnen. Die Gegenzeichnung gewährleistet lediglich die Gesetzmäßigkeit der Schuldaufnahme und die ordnungsmäßige Eintragung in das Hauptbuch der Staatsschuld.
 
 ## Art. 122
