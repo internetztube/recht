@@ -223,16 +223,6 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 (2) Soweit Termine, die in der Nationalrats-Wahlordnung 1971 festgesetzt sind, auch im Verfahren für die Wahl des Bundespräsidenten zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 5 der Nationalrats-Wahlordnung 1971.
 (BGBl. Nr. 45/1971 Art. I Z 8)
 
-## § 24a
-<!-- {"label":"§ 24a","id":"NOR12010329","since":"1982-10-01"} -->
-
-§ 24a. (Anm.: Aufgehoben durch BG BGBl. Nr. 355/1982)
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12010233","since":"1982-10-01"} -->
-
-§ 25. (Anm.: Aufgehoben durch BG BGBl. Nr. 355/1982)
-
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12007277","since":"1971-02-25"} -->
 
