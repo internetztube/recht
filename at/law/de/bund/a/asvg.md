@@ -65,6 +65,15 @@ language_status: "official"
 **Besondere Auskunftspflicht der Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben**
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR12093495","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Allgemeine Beitragsgrundlage in besonderen Fällen.**
+§ 47. Als allgemeine Beitragsgrundlage gilt für Zeiten
+- a) einer Arbeitsunterbrechung ohne Entgeltzahlung im Sinne des § 11 Abs. 3 lit. a, b und d der Betrag, der auf den der Dauer einer solchen Arbeitsunterbrechung entsprechenden Zeitabschnitt unmittelbar vor der Unterbrechung entfiel;
+- b) einer Arbeitsunterbrechung im Sinne des § 11 Abs. 3 lit. c die nach den dort genannten Vorschriften gebührende Vergütung für den Verdienstentgang, mindestens jedoch die Beitragsgrundlage des letzten Beitragszeitraumes vor der Arbeitsunterbrechung;
+- c) einer Minderung der Beitragsgrundlage infolge Ausübung eines öffentlichen Mandates der Betrag, der auf den letzten Beitragszeitraum unmittelbar vor der Minderung der Beitragsgrundlage entfiel.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093498","since":"1956-01-01"} -->
 
@@ -86,6 +95,14 @@ language_status: "official"
 **Beitragspflicht während einer Arbeitsunfähigkeit.**
 § 57. (1) Für die Dauer einer durch Krankheit hervorgerufenen gemeldeten Arbeitsunfähigkeit oder eines Anspruches auf Wochengeld sind allgemeine Beiträge nur zu entrichten, wenn und solange der (die) Versicherte während einer solchen Zeit Entgelt im Sinne des § 49 fortbezieht.
 (2) Für Versicherte ohne Entgelt, die nach § 138 Abs. 2 vom Anspruch auf Krankengeld ausgeschlossen sind, sind die allgemeinen Beiträge auch für die Dauer einer durch Krankheit hervorgerufenen Arbeitsunfähigkeit weiter zu entrichten.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12093512","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Abzug des Versichertenbeitrages vom Entgelt (auch von Sonderzahlungen).**
+§ 60. (1) Der Dienstgeber ist berechtigt, den auf den Versicherten entfallenden Beitragsteil vom Entgelt in barem abzuziehen. Dieses Recht muß bei sonstigem Verlust spätestens bei der auf die Fälligkeit des Beitrages nächstfolgenden Entgeltzahlung ausgeübt werden, es sei denn, daß die nachträgliche Entrichtung der vollen Beiträge oder eines Teiles dieser vom Dienstgeber nicht verschuldet ist. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Entgeltzahlung nicht mehr Beiträge abgezogen werden, als auf zwei Lohnzahlungszeiträume entfallen.
+(2) Besteht das Entgelt in barem ganz oder teilweise aus Leistungen Dritter, so bleibt es der Vereinbarung zwischen dem Versicherten und dem Dienstgeber überlassen, auf welche Weise der Dienstgeber den auf den Versicherten entfallenden Beitragsteil einziehen kann. Die nach den im § 11 Abs. 3 lit. c genannten Vorschriften gebührende Vergütung für Verdienstentgang steht dem aus Leistungen Dritter bestehenden Entgelt gleich.
+(3) Abs. 1 erster Satz gilt entsprechend auch für Sonderbeiträge nach § 54 mit der Maßgabe, daß der auf den Versicherten entfallende Teil des Sonderbeitrages, sofern nicht eine andere Regelung nach § 54 Abs. 2 getroffen worden ist, nur von der Sonderzahlung abgezogen werden darf.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12093514","since":"1956-01-01"} -->
@@ -212,6 +229,14 @@ language_status: "official"
 **Zusammentreffen von Ansprüchen auf Wochengeld und Krankengeld**
 § 165. Treffen Ansprüche auf Wochengeld und Krankengeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldanspruches wird auf die Höchstdauer des Krankengeldanspruches nicht angerechnet.
 
+## § 174
+<!-- {"label":"§ 174","id":"NOR12093661","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Eintritt des Versicherungsfalles.**
+§ 174. Der Versicherungsfall gilt als eingetreten:
+- 1. bei Arbeitsunfällen mit dem Unfallereignis;
+- 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 120 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 203).
+
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12093666","since":"1965-01-01","amended_by":"BGBl. Nr. 301/1964"} -->
 
@@ -241,6 +266,12 @@ language_status: "official"
 **Zusammenarbeit mit Behörden und Körperschaften.**
 § 188. (1) Die Träger der Unfallversicherung haben in Fragen, die mit der Unfallverhütung zusammenhängen, mit den zuständigen Behörden und den öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber zusammenzuarbeiten. Sie sind vor der Erlassung oder Abänderung von Vorschriften, die der Unfallverhütung dienen, zu hören.
 (2) Hinsichtlich der Zusammenarbeit mit den Arbeitsinspektoraten und den Bergbehörden in Fragen der Unfallverhütung gelten die in Betracht kommenden gesetzlichen Bestimmungen über die Arbeitsinspektion.
+
+## § 188a
+<!-- {"label":"§ 188a","id":"NOR12093679","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Vorbeugende Maßnahmen gegen Berufskrankheiten**
+§ 188a. Zur Abwendung der Gefahr des Entstehens oder Wiederentstehens einer Berufskrankheit bei einem Versicherten kann der Versicherungsträger Leistungen der im § 189 Abs. 2 angeführten Art gewähren.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR12093681","since":"1956-01-01"} -->
@@ -276,6 +307,12 @@ language_status: "official"
 § 205a. (1) Schwerversehrten (§ 205 Abs. 4) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten entsprechend anzuwenden.
 
+## § 208
+<!-- {"label":"§ 208","id":"NOR12093702","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Ruhen der Versehrtenrente bei Anstaltspflege.**
+§ 208. Wird einem Versehrten wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit Anstaltspflege aus der Krankenversicherung oder Unfallversicherung gewährt, so ruht während dieser Zeit die auf Grund dieses Versicherungsfalles gebührende Versehrtenrente einschließlich allfälliger Kinderzuschüsse. Das Ruhen tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Anstaltspflege bzw. vor Beginn einer die Anstaltspflege verursachenden Arbeitsunfähigkeit gebührte.
+
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12093713","since":"1956-01-01"} -->
 
@@ -284,11 +321,27 @@ language_status: "official"
 - 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
 - 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
 
+## § 219
+<!-- {"label":"§ 219","id":"NOR12093715","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Eltern- und Geschwisterrente.**
+§ 219. (1) Bedürftige Eltern (Großeltern) und unversorgte Geschwister des Versicherten, dessen Tod durch einen Arbeitsunfall oder eine Berufskrankheit verursacht wurde, haben Anspruch auf Eltern- beziehungsweise Geschwisterrente von zusammen jährlich 20 v. H. der Bemessungsgrundlage, wenn der Versicherte ihren Lebensunterhalt überwiegend bestritten hat.
+(2) Eltern (Großeltern) und Geschwistern gebührt eine Rente nur insoweit, als die Witwen(Witwer)rente und die Waisenrenten den Höchstbetrag der Hinterbliebenenrenten (§ 220) nicht erschöpfen. Der Anspruch der Eltern geht dem der Großeltern, der Anspruch der Großeltern dem der Geschwister vor.
+(3) Den Eltern (Großeltern) gebührt die Rente für die Dauer ihrer Bedürftigkeit, den unversorgten Geschwistern bis zum vollendeten 18. Lebensjahr. § 252 Abs. 2 ist entsprechend anzuwenden.
+
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12093721","since":"1956-01-01"} -->
 
 **Versicherungszeiten.**
 § 224. Unter Versicherungszeiten sind die in den §§ 225 und 226 angeführten Beitragszeiten und die in den §§ 227, 228 und 229 angeführten Ersatzzeiten zu verstehen.
+
+## § 229a
+<!-- {"label":"§ 229a","id":"NOR12093729","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Behandlung in einem Ruhe(Versorgungs)genuß berücksichtigter Versicherungszeiten**
+§ 229a. (1) Beitragszeiten gemäß § 226 und Ersatzzeiten gemäß §§ 228 und 229, die vor dem 1. Jänner 1939 erworben wurden und die in einem Ruhe(Versorgungs)genuß auf Grund eines öffentlich-rechtlichen oder diesem gleichgestellten Dienstverhältnisses (Anlage 11) zu berücksichtigen sind oder berücksichtigt wurden, gelten nicht als Versicherungszeiten.
+(2) Sind unter den im Abs. 1 genannten Versicherungszeiten, auf Grund deren § 229 Abs. 3, 4 oder 5 anzuwenden ist, auch Versicherungszeiten, die nicht in einem Ruhe(Versorgungs)genuß auf Grund eines öffentlich-rechtlichen oder diesem gleichgestellten Dienstverhältnisses (Anlage 11) zu berücksichtigen sind oder berücksichtigt wurden, so vermindert sich die sich nach § 229 Abs. 3 ergebende Versicherungszeit um acht bzw. sieben bzw. sechs Zwölftel der im Ruhe(Versorgungs)genuß für den Zeitraum bis zum 31. Dezember 1938 zu berücksichtigenden oder berücksichtigten Zeiten.
+(3) Abs. 1 gilt nicht bei Anwendung der §§ 308 und 529.
 
 ## § 232a
 <!-- {"label":"§ 232a","id":"NOR12093733","since":"1971-01-01"} -->
@@ -344,6 +397,19 @@ language_status: "official"
 **Ersatzanspruch des Trägers der Unfallversicherung.**
 § 316. (1) Der Träger der Krankenversicherung hat dem Träger der Unfallversicherung die Aufwendungen, die dieser für die Krankenbehandlung des Versehrten und die wiederkehrenden Geldleistungen aus der Unfallversicherung bei der durch einen Arbeitsunfall verursachten Krankheit oder bei einer Berufskrankheit in den ersten vier Wochen nach dem Arbeitsunfall beziehungsweise nach dem Beginn der Berufskrankheit gemacht hat, nach Maßgabe der Bestimmungen der §§ 317 und 318 zu ersetzen.
 (2) Hat der Träger der Unfallversicherung Aufwendungen für die Heilbehandlung oder für wiederkehrende Geldleistungen aus der Unfallversicherung gemacht und stellt sich nachträglich heraus, daß die Krankheit nicht Folge eines Arbeitsunfalles ist, so hat der Träger der Krankenversicherung die Aufwendungen zu ersetzen, soweit sie nicht über die Aufwendungen für die entsprechenden Leistungen der Krankenversicherung hinausgehen.
+
+## § 317
+<!-- {"label":"§ 317","id":"NOR12093849","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Ausmaß des Ersatzanspruches.**
+§ 317. (1) Als Ersatz nach § 315 und § 316 Abs. 1 ist für jeden Kalendertag der Behandlungszeit zu leisten:
+- a) wenn weder Krankengeld noch Anstaltspflege gewährt wurde, ein Betrag in der Höhe des halben dem Versicherten aus der Krankenversicherung sonst gebührenden Krankengeldes (§ 141 Abs. 1);
+- b) wenn Krankengeld geleistet wurde, ein Betrag in der Höhe des 1½fachen Krankengeldes (§ 141 Abs. 1);
+- c) wenn Anstaltspflege geleistet wurde, ein Betrag in der Höhe des 1¾fachen des dem Versicherten sonst gebührenden Krankengeldes (§ 141 Abs. 1), sofern ein Anspruch auf Krankengeld nicht besteht, ein Betrag in der Höhe der Aufwendungen für diese Anstaltspflege.
+(2) Tritt infolge des Arbeitsunfalles Arbeitsunfähigkeit während der Kranken(Heil)behandlung überhaupt nicht ein, so entfällt jede Ersatzpflicht zwischen dem Träger der Krankenversicherung und dem Träger der Unfallversicherung für die Aufwendungen der Kranken(Heil)behandlung.
+(3) Die Einzelabrechnung der gegenseitigen Ersatzansprüche nach § 315 und § 316 hat zu unterbleiben, soweit nicht das Bundesministerium für soziale Verwaltung die Einzelabrechnung zwischen Versicherungsträgern wegen der geringen Zahl der Verrechnungsfälle zuläßt. Die Versicherungsträger, zwischen denen eine Abrechnung nicht stattfindet, haben zu vereinbaren, daß die gegenseitigen Ersatzansprüche durch vierteljährlich von den Trägern der Unfallversicherung an die Träger der Krankenversicherung zu leistende Pauschbeträge abgegolten werden. Die Vereinbarungen haben auch sonstige, die Abrechnung der gegenseitigen Ersatzansprüche betreffende Fragen, wie die Fälligkeit der Pauschbeträge, Geltungsdauer der Vereinbarung, Auflösungsgründe, zu regeln.
+(4) Die Kostenersatzpflicht des Unfallversicherungsträgers nach § 193 wird durch die Bestimmungen der Abs. 1 bis 3 nicht berührt.
+(5) In der Krankenversicherung nach § 472 Abs. 1 und 2 sind von den Bestimmungen des Fünften Teiles die §§ 315 bis 319 mit der Maßgabe entsprechend anzuwenden, daß bei der Berechnung des Ersatzanspruches nach § 317 Abs. 1 an die Stelle des Krankengeldes ein Sechzigstel des Monatsentgeltes tritt.
 
 ## § 318
 <!-- {"label":"§ 318","id":"NOR12093850","since":"1956-01-01"} -->
@@ -628,6 +694,20 @@ language_status: "official"
 § 407. (1) Hat eine Partei oder deren Vertreter durch Mutwillen, Verschleppung oder Irreführung Verfahrenskosten veranlaßt, so kann sie das Schiedsgericht der Sozialversicherung (das Oberlandesgericht Wien) dieser Partei oder diesem Vertreter ohne Rücksicht darauf, daß sie nach sonstigen Vorschriften dieses Bundesgesetzes von einer anderen Partei zu tragen wären, ganz oder teilweise auferlegen.
 (2) Einem Zeugen oder Sachverständigen, der ohne genügenden Grund einer Ladung keine Folge leistet oder die Aussage oder die Abgabe des Gutachtens verweigert, hat das Schiedsgericht der Sozialversicherung (das Oberlandesgericht Wien) den Ersatz der durch diese Säumnis oder Weigerung verursachten Verfahrenskosten aufzuerlegen.
 
+## § 410
+<!-- {"label":"§ 410","id":"NOR12093960","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Bescheide der Versicherungsträger in Verwaltungssachen.**
+§ 410. (1) Der Versicherungsträger hat in Verwaltungssachen, zu deren Behandlung er nach § 409 berufen ist, einen Bescheid zu erlassen, wenn er die sich aus diesem Bundesgesetz in solchen Angelegenheiten ergebenden Rechte und Pflichten von Versicherten und von deren Dienstgebern oder die gesetzliche Haftung Dritter für Sozialversicherungsbeiträge feststellt und nicht das Bescheidrecht der Versicherungsträger in diesem Bundesgesetz ausgeschlossen ist. Hienach hat der Versicherungsträger in Verwaltungssachen insbesondere Bescheide zu erlassen:
+- 1. wenn er die Anmeldung zur Versicherung wegen Nichtbestandes der Versicherungspflicht oder der Versicherungsberechtigung oder die Abmeldung wegen Weiterbestandes der Versicherungspflicht ablehnt oder den Versicherungspflichtigen (Versicherungsberechtigten) mit einem anderen Tag in die Versicherung aufnimmt oder aus ihr ausscheidet, als in der Meldung angegeben ist,
+- 2. wenn er einen nicht oder nicht ordnungsgemäß Angemeldeten in die Versicherung aufnimmt oder einen nicht oder nicht ordnungsgemäß Abgemeldeten aus der Versicherung ausscheidet,
+- 3. wenn er die Entgegennahme von Beiträgen ablehnt,
+- 4. wenn er die Haftung für Beitragsschulden gemäß § 67 ausspricht,
+- 5. wenn er einen Beitragszuschlag gemäß § 113 vorschreibt,
+- 6. wenn er einen gemäß § 98 Abs. 2 gestellten Antrag auf Zustimmung zur Übertragung eines Leistungsanspruches ganz oder teilweise ablehnt,
+- 7. wenn der Versicherte oder der Dienstgeber die Bescheiderteilung zur Feststellung der sich für ihn aus diesem Gesetz ergebenden Rechte und Pflichten verlangt.
+(2) In den Fällen des Abs. 1 Z. 7 ist über den Antrag des Versicherten (des Dienstgebers) ohne unnötigen Aufschub, spätestens aber sechs Monate nach Einlangen des Antrages, der Bescheid zu erlassen. Wird der Partei innerhalb dieser Frist der Bescheid nicht zugestellt, so geht auf ihr schriftliches Verlangen die Zuständigkeit zur Entscheidung an den Landeshauptmann über. Ein solches Verlangen ist unmittelbar beim Landeshauptmann einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung nicht ausschließlich auf ein Verschulden des Versicherungsträgers zurückzuführen ist.
+
 ## § 415
 <!-- {"label":"§ 415","id":"NOR12093965","since":"1956-01-01"} -->
 
@@ -651,6 +731,22 @@ language_status: "official"
 **Jahresvoranschlag.**
 § 443. (1) Die Versicherungsträger und der Hauptverband haben für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
+
+## § 445
+<!-- {"label":"§ 445","id":"NOR12094007","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Sondervorschriften für Betriebskrankenkassen.**
+§ 445. Für Betriebskrankenkassen gelten folgende Sondervorschriften:
+- 1. Der Betriebsunternehmer ist verpflichtet, die zur ordnungsmäßigen Verwaltung der Kasse erforderlichen Kosten zu bestreiten und die hiezu erforderlichen Arbeitskräfte unter eigener Verantwortlichkeit beizustellen.
+- 2. Reichen die Bestände der Betriebskrankenkasse nicht aus, um die laufenden Ausgaben der Krankenkasse zu decken, so hat der Betriebsunternehmer die erforderlichen Vorschüsse zu leisten.
+- 3. Reichen die Beitragseinnahmen selbst unter Heranziehung der Rücklagen zur Deckung der gesetzlichen Mindestleistungen nicht aus, so hat der Betriebsunternehmer die zur Deckung erforderlichen Zuschüsse zu leisten.
+- 4. Ergibt bei Auflösung der Betriebskrankenkasse die Schlußbilanz einen Fehlbetrag, so hat diesen der Betriebsunternehmer zu decken.
+
+## § 458
+<!-- {"label":"§ 458","id":"NOR12094029","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Mitwirkung der Behörden der Arbeitslosenversicherung und der Kriegsopferversorgung.**
+§ 458. Die Behörden der Arbeitslosenversicherung sowie der Kriegsopferversorgung sind verpflichtet, den Trägern der Sozialversicherung und dem Hauptverband alle Tatsachen aus ihrem Geschäftsbereich bekanntzugeben, die für die Pensionsansprüche aus der Pensionsversicherung von Bedeutung sind. Die Träger der Krankenversicherung sind verpflichtet, diese mitgeteilten Tatsachen in ihre Aufzeichungen gemäß § 457 Abs. 1 einzubeziehen.
 
 ## § 459
 <!-- {"label":"§ 459","id":"NOR12094030","since":"1956-01-01"} -->
@@ -679,6 +775,12 @@ language_status: "official"
 
 **Leistungen aus der Unfallversicherung.**
 § 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
+
+## § 471e
+<!-- {"label":"§ 471e","id":"NOR12094054","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Beitragsgrundlage**
+§ 471e. Bei fallweise beschäftigten Personen darf die allgemeine Beitragsgrundlage, die innerhalb eines Kalendermonates im Durchschnitt auf jeden Beschäftigungstag dieses Beitragszeitraumes entfällt, die Höchstbeitragsgrundlage nicht überschreiten. § 46 Abs. 3 letzter Satz ist nicht anzuwenden.
 
 ## § 472b
 <!-- {"label":"§ 472b","id":"NOR12094060","since":"1971-01-01","amended_by":"BGBl. Nr. 385/1970"} -->
@@ -709,15 +811,6 @@ language_status: "official"
 
 **Erhöhung der Renten bei Entfall des Schadenersatzanspruches gegen das Eisenbahnunternehmen.**
 § 477. Die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen kann die dem Verletzten gebührende Versehrtenrente um die Hälfte, die Hinterbliebenenrenten um zwei Drittel erhöhen, wenn dem Anspruchsberechtigten neben der Rente aus der Unfallversicherung ein gesetzlich begründeter Schadenersatzanspruch nach den gesetzlichen Bestimmungen über die erhöhte Haftpflicht der Eisenbahnen bei Dienst- und Arbeitsunfällen gegen ein dem öffentlichen Verkehr dienendes Eisenbahnunternehmen zustünde; im Falle einer solchen Erhöhung entfällt der Schadenersatzanspruch gegen das Unternehmen.
-
-## § 478
-<!-- {"label":"§ 478","id":"NOR12094066","since":"1956-01-01"} -->
-
-**3. UNTERABSCHNITT.**
-**Pensionsversicherung.**
-**Zusätzliche Pensionsversicherung bei der Versicherungsanstalt der österreichischen Eisenbahnen.**
-§ 478. (1) Die Versicherungsanstalt der österreichischen Eisenbahnen ist berechtigt, für in der Pensionsversicherung pflichtversicherte Bedienstete der Österreichischen Bundesbahnen und der Versicherungsanstalt selbst eine zusätzliche Pensionsversicherung durchzuführen.
-(2) Die Durchführung der zusätzlichen Pensionsversicherung wird durch ein besonderes Bundesgesetz geregelt. Bis zum Inkrafttreten des besonderen Bundesgesetzes ist die zusätzliche Pensionsversicherung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und auf die wirtschaftlichen Bedürfnisse der Versicherten durch die Satzung des Versicherungsträgers zu regeln.
 
 ## § 479a
 <!-- {"label":"§ 479a","id":"NOR12094068","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
@@ -808,6 +901,12 @@ language_status: "official"
 
 **Ausnahme der Bediensteten der Donau-Save-Adria-Eisenbahn-Gesellschaft von der Versicherungspflicht.**
 § 512. Die ständigen Bediensteten des Zentraldienstes (Generaldirektion) der Donau-Save-Adria-Eisenbahn-Gesellschaft (vormals Südbahn-Gesellschaft) sind hinsichtlich ihrer Beschäftigung in diesem Dienste von der Pflichtversicherung nach diesem Bundesgesetz ausgenommen.
+
+## § 513
+<!-- {"label":"§ 513","id":"NOR12094115","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Erlöschen bisheriger Zusatzversicherungen in der Krankenversicherung**
+§ 513. Die nach den bisherigen Bestimmungen bestehenden Zusatzversicherungen von Pensionisten, soweit sie am 31. Dezember 1972 noch aufrecht sind, erlöschen mit Ablauf dieses Tages. Die aus dieser Versicherung zustehenden Leistungen sind ohne Rücksicht auf den Eintritt des Leistungsfalles in der Höhe, die sich bei Eintritt des Leistungsfalles am 1. Jänner 1973 ergeben hätte, an die bisher zusatzversicherten Personen auszuzahlen.
 
 ## § 514
 <!-- {"label":"§ 514","id":"NOR12094116","since":"1956-01-01"} -->
@@ -1119,7 +1218,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Die Bestimmungen des § 447b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 70 dieses Bundesgesetzes treten am 1. Jänner 1968 mit der Maßgabe in Kraft, daß im Geschäftsjahr 1968 Anspruch auf Zuschüsse besteht, wenn die Voraussetzungen hiefür im Geschäftsjahr 1967 erfüllt waren; sie treten mit 31. Dezember 1970 außer Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161013","since":"1965-05-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161035","since":"1973-01-01","amended_by":"BGBl. Nr. 23/1974"} -->
 
 **Artikel VI**
 **Wirksamkeitsbeginn**
@@ -1141,40 +1240,116 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Die Bestimmungen des Art. II Z. 5 treten am 1. Mai 1965 mit der Maßgabe in Kraft, daß bei der erstmaligen Anpassung der im Art. II Z. 1 und 13 lit. a genannten festen Beträge ab 1. Jänner 1966 von den dort genannten Beträgen auszugehen ist.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12160995","since":"1962-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161036","since":"1973-01-01"} -->
 
-**Artikel VII.**
-**Schlußbestimmungen.**
-**(Anm.: aus BGBl. Nr. 13/1962, zu BGBl. Nr. 189/1955)**
-(1) Die im Allgemeinen Sozialversicherungsgesetz als Renten bezeichneten Leistungen aus der Pensionsversicherung erhalten die Bezeichnung Pensionen, die auf solche Leistungen Anspruchsberechtigten die Bezeichnung Pensionisten.
-(2) Die Bestimmung des Art. V Abs. 3 des Bundesgesetzes vom 5. Dezember 1960, BGBl. Nr. 294, wird aufgehoben.
-(3) Ist infolge einer nach dem 31. Dezember 1960 eingetretenen Verringerung des Gesamteinkommens die Ausgleichszulage gemäß § 296 des Allgemeinen Sozialversicherungsgesetzes neu festzustellen und ergäbe sich durch die Neufeststellung eine Verminderung der Ausgleichszulage, so verbleibt dem Berechtigten die Ausgleichszulage in der bisherigen Höhe.
-(4) Die auf Grund der Bestimmungen des Art. IV Z. 41 und 42 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
-(5) In den Fällen, in denen ein Dienstnehmer nach dem 31. Dezember 1955 aus dem pensionsversicherungsfreien Dienstverhältnis ausgeschieden ist, sind vom Dienstgeber geleistete Beiträge zur Weiterversicherung in der Pensionsversicherung auf den Überweisungsbetrag anzurechnen, wenn die Beiträge für eine Zeit entrichtet wurden, die der Berechnung des Überweisungsbetrages zugrunde gelegt wurde.
-(6) Ist die Frist zur Stellung eines Antrages nach § 308 des Allgemeinen Sozialversicherungsgesetzes vor dem 1. Jänner 1962 abgelaufen, ohne daß innerhalb dieser Frist ein Antrag auf Leistung des Überweisungsbetrages gestellt worden ist, so ist der Antrag noch bis zum 31. Dezember 1962 zulässig.
-(7) Der gemäß § 472 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes durch die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen festgesetzte Beitragssatz erhöht sich ab 1. Jänner 1962 auf 5,1 v. H. der Bemessungsgrundlage. Diese Erhöhung steht einer Änderung des Beitragssatzes durch den Versicherungsträger im Rahmen der Bestimmung des § 472 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes nicht entgegen.
-(8) Knappschaftsrenten mit einem vor dem 1. Jänner 1961 liegenden Stichtag, die nicht schon nach den Vorschriften des § 522f des Allgemeinen Sozialversicherungsgesetzes neu zu bemessen sind, sind in entsprechender Anwendung des § 285 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes neu zu berechnen (neu zu bemessen).
-(9) Im Bereich der knappschaftlichen Pensionsversicherung sind nur die Renten, für die die Bestimmungen des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes gemäß § 522 Abs. 1 und 2 des Allgemeinen Sozialversicherungsgesetzes nicht gelten, soweit sie nach den vor dem 1. Sozialversicherungs-Neuregelungsgesetz, BGBl. Nr. 86/1952, in Geltung gestandenen Bestimmungen bemessen worden sind und soweit es sich nicht um Hinterbliebenenrenten nach Rentenberechtigten handelt, die nach dem 31. März 1952 gestorben sind und die im Zeitpunkt des Todes noch keinen Anspruch auf eine Invalidenrente oder Knappschaftsvollrente hatten, nach den Bestimmungen des § 522f Abs. 2 bis 7 des Allgemeinen Sozialversicherungsgesetzes neu zu bemessen.
-(10) Die Amtsdauer der am 31. Dezember 1962 im Amt befindlichen Verwaltungskörper der Landwirtschaftskrankenkasse für das Burgenland endet am 31. Dezember 1963.
+**Artikel VII**
+**Eingliederung der Landwirtschaftskrankenkassen**
+**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
+(1) Die Landwirtschaftskrankenkassen werden mit Wirksamkeit ab 1. Jänner 1974 in die in Betracht kommenden Gebietskrankenkassen eingegliedert. Die gesamten Rechte und Verbindlichkeiten jeder am 31. Dezember 1973 bestehenden Landwirtschaftskrankenkasse gehen, unbeschadet der Bestimmungen des Abs. 7, ab 1. Jänner 1974 auf die für das betreffende Bundesland errichtete Gebietskrankenkasse (§ 23 Abs. 1 Z. 1 des Allgemeinen Sozialversicherungsgesetzes) über.
+(2) Die nach Abs. 1 in Betracht kommende Gebietskrankenkasse ist ab 1. Jänner 1974 zur Durchführung der Verwaltungs- und Leistungssachen, die nach den am 31. Dezember 1973 in Geltung gestandenen Vorschriften von der für das betreffende Bundesland errichteten Landwirtschaftskrankenkasse zu besorgen sind, zuständig.
+(3) Die am 31. Dezember 1973 in Geltung gestandenen Feststellungen bzw. Festsetzungen gemäß § 49 Abs. 4 bzw. § 54 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, die vom Hauptverband der österreichischen Sozialversicherungsträger für den Bereich einzelner Landwirtschaftskrankenkassen getroffen wurden, sind von den jeweils örtlich in Betracht kommenden Gebietskrankenkassen weiter anzuwenden.
+(4) Personen, die am 31. Dezember 1973 auf Grund der Satzung einer Landwirtschaftskrankenkasse Anspruch auf Leistungen haben, die nach der Satzung der Gebietskrankenkasse, die ab 1. Jänner 1974 für sie zuständig ist, nicht gebühren würden, behalten diesen Anspruch für die sich aus den bisherigen Vorschriften ergebende Anspruchsdauer.
+(5) Jeder Gebietskrankenkasse obliegt die Erstellung des Rechnungsabschlusses, des Geschäftsberichtes und der statistischen Nachweisungen für das Jahr 1973 für die Landwirtschaftskrankenkasse, die am 31. Dezember 1973 für das Gebiet des betreffenden Bundeslandes besteht.
+(6) Der einer Landwirtschaftskrankenkasse für das Geschäftsjahr 1973 gebührende Zuschuß aus dem Ausgleichsfonds ist unter Zugrundelegung des gemäß Abs. 5 erstellten Rechnungsabschlusses der in Betracht kommenden Gebietskrankenkasse zu überweisen.
+(7) Die sich am 31. Dezember 1973 im Dienststand befindlichen Bediensteten der Landwirtschaftskrankenkassen sind von der für die Eingliederung in Betracht kommenden Gebietskrankenkasse (Abs. 1) zu übernehmen. Hiebei muß jedem in Betracht kommenden Bediensteten die Beibehaltung seiner am 31. Dezember 1973 erreichten dienst-, besoldungs- und pensionsrechtlichen Stellung gewährleistet sein. Bei der Übernahme ist auf seine persönlichen Verhältnisse, insbesondere seinen Familienstand sowie auf seine bisherige Tätigkeit Bedacht zu nehmen. In jenen Fällen, in denen die Gebietskrankenkasse ihren Sitz nicht an jenem Ort hat, an dem die in Betracht kommende Landwirtschaftskrankenkasse am 31. Dezember 1973 ihren Sitz hat, ist bei der Verwendung des Bediensteten auch dessen Wohnort zu berücksichtigen.
+(8) Für die Zeit vom 1. Jänner bis 31. Dezember 1973 wird in jedem Bundesland ein gemeinsamer Überleitungsausschuß der für das betreffende Bundesland zuständigen Gebietskrankenkasse und Landwirtschaftskrankenkasse errichtet. Er hat seinen Sitz bei der für das betreffende Bundesland zuständigen Gebietskrankenkasse. Der Ausschuß besteht aus zehn Versicherungsvertretern und je einem von der Betriebsvertretung der in Betracht kommenden Gebietskrankenkasse und Landwirtschaftskrankenkasse entsendeten Mitglied. In den Ausschuß haben bis 31. Jänner 1973 zu entsenden:
+- a) der Vorstand der für das Bundesland zuständigen Gebietskrankenkasse sechs Versicherungsvertreter aus dem Kreise der Dienstnehmer und einen Versicherungsvertreter aus dem Kreise der Dienstgeber;
+- b) der Vorstand der für das Bundesland zuständigen Landwirtschaftskrankenkasse zwei Versicherungsvertreter aus dem Kreise der Dienstnehmer und einen Versicherungsvertreter aus dem Kreise der Dienstgeber;
+- c) das für die betreffende Gebietskrankenkasse bzw. Landwirtschaftskrankenkasse nach dem Betriebsrätegesetz in Betracht kommende Organ der Betriebsvertretung (der Zentralbetriebsrat oder getrennte Betriebsräte – durch gemeinsame Beratung und Beschlußfassung im Sinne des § 11 Abs. 4 des Betriebsrätegesetzes – oder der gemeinsame Betriebsrat oder die Vertrauensmänner) je einen Vertreter.
+Für jedes Mitglied des Ausschusses ist auf dieselbe Art und aus demselben Personenkreis ein Stellvertreter zu entsenden. Werden die Versicherungsvertreter (Stellvertreter) nicht rechtzeitig entsendet, so hat sie der Bundesminister für soziale Verwaltung zu bestellen. Im übrigen finden auf den Ausschuß, seine Tätigkeit und auf seine Mitglieder (Stellvertreter) die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Versicherungsvertreter, die Tätigkeit der Verwaltungskörper und über die Aufsicht des Bundes sinngemäß mit der Maßgabe Anwendung, daß
+- a) der Obmann der betreffenden Gebietskrankenkasse nach seiner vom zuständigen Landeshauptmann vorzunehmenden Angelobung zur konstituierenden Sitzung des Ausschusses, die bis zum 28. Feber 1973 stattzufinden hat, die Mitglieder und ihre Stellvertreter einzuladen, sie anzugeloben sowie die Wahl des Vorsitzenden (Stellvertreters) durchzuführen hat; mit der Wahl des Vorsitzenden gilt der gemeinsame Überleitungsausschuß als konstituiert;
+- b) die unmittelbare Handhabung der Aufsicht dem nach dem Sprengel der jeweiligen Gebietskrankenkasse zuständigen Landeshauptmann obliegt.
+(9) Die von der Betriebsvertretung der Gebietskrankenkasse bzw. der Landwirtschaftskrankenkasse entsendeten Mitglieder nehmen an den Sitzungen mit beratender Stimme teil; sie sind abstimmungsberechtigt, wenn es sich um dienst-, besoldungs- und pensionsrechtliche Angelegenheiten der Bediensteten der Landwirtschaftskrankenkasse handelt. Der Ausschuß hat sich zur zweckmäßigen Erfüllung seiner Aufgaben eine Geschäftsordnung zu geben.
+(10) Sämtliche gebarungs- oder vermögenswirksamen Beschlüsse der Verwaltungskörper der Landwirtschaftskrankenkasse, ausgenommen Beschlüsse in einzelnen Leistungssachen, bedürfen zu ihrer Wirksamkeit, unbeschadet der aufsichtsbehördlichen Genehmigung, der Zustimmung des Ausschusses.
+(11) Die nach Abs. 10 zustimmungsbedürftigen Beschlüsse sind dem Ausschuß unverzüglich vorzulegen. Der Ausschuß hat binnen vier Wochen ab Vorlage darüber zu entscheiden. Ein zustimmungsbedürftiger Beschluß kann erst dann vollzogen werden, wenn ihm der Ausschuß die Zustimmung erteilt hat. Verweigert der Ausschuß die Zustimmung, so hat er dies zu begründen. Ist strittig, ob ein Beschluß nach Abs. 10 zustimmungsbedürftig ist, hat hierüber der Bundesminister für soziale Verwaltung auf Antrag des Ausschusses oder eines beteiligten Versicherungsträgers zu entscheiden.
+(12) Die Landwirtschaftskrankenkasse hat dem Ausschuß auf sein Verlangen alle zur Ausübung des Zustimmungsrechtes erforderlichen Mitteilungen zu machen. Der Ausschuß kann die notwendigen Erhebungen durch eines oder mehrere seiner Mitglieder (Stellvertreter) auch unmittelbar bei der Landwirtschaftskrankenkasse durchführen.
+(13) Der Ausschuß kann zu allen Sitzungen der Verwaltungskörper der Landwirtschaftskrankenkasse Vertreter entsenden, denen beratende Stimme zukommt. Er ist von jeder Sitzung der Verwaltungskörper ebenso in Kenntnis zu setzen wie die Mitglieder dieser Verwaltungskörper; es sind ihm auch die diesen zur Verfügung gestellten Behelfe (Sitzungsprotokolle, Tagesordnungen, Ausweise, Berichte und andere Behelfe) zu übermitteln.
+(14) Der zur Ausübung der Tätigkeit des Ausschusses erforderliche Aufwand ist von der Gebietskrankenkasse zu tragen.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12160996","since":"1962-01-01"} -->
+<!-- {"label":"Art. 8","id":"NOR12161037","since":"1973-01-01"} -->
 
-**Artikel VIII.**
-**Wirksamkeitsbeginn.**
-**(Anm.: aus BGBl. Nr. 13/1962, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt, soweit nichts anderes bestimmt wird, am 1. Jänner 1962 in Kraft.
-(2) Es treten in Kraft
-- a) rückwirkend mit dem 1. Jänner 1956 die Bestimmungen des Art. V Z. 67;
-- b) rückwirkend mit dem 1. Juli 1958 die Bestimmung des Art. IV Z. 24;
-- c) rückwirkend mit dem 1. Jänner 1961 die Bestimmungen des Art. IV Z. 13 lit. a, 17, 21, 37 lit. a, 50 bis 53, des Art. V Z. 69 lit. a, 71 und 78 (letztere nur hinsichtlich der Anlage 11 zum Allgemeinen Sozialversicherungsgesetz) und des Art. VII Abs. 3, 8 und 9;
-- d) mit dem Beginn der Beitragsperiode Jänner 1962 die Bestimmungen des Art. I Z. 21 bis 28;
-- e) mit dem 1. Jänner 1963 die Bestimmungen des Art. V Z. 37;
-- f) mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes die Bestimmungen des Art. II Z. 23 und des Art. V Z. 50 lit. c gegenüber den Ländern für die Ausführungsgesetzgebung.
-(3) Die Ausführungsgesetze der Länder zu den grundsatzgesetzlichen Bestimmungen dieses Bundesgesetzes (Art. II Z. 23 und Art. V Z. 50 lit. c) sind binnen sechs Monaten ab Kundmachung dieses Bundesgesetzes zu erlassen.
-(4) Die Bestimmungen des Art. I Z. 41 treten mit der Maßgabe in Kraft, daß den Überweisungen von Mitteln an den Unterstützungsfonds im Jahre 1962 die Gebarungsüberschüsse beziehungsweise die Einnahmen an Versicherungsbeiträgen des Jahres 1960 zugrunde zu legen sind.
-(5) Die Bestimmung des Art. IV Z. 24 tritt mit der Maßgabe in Kraft, daß es in den Fällen, in denen Versicherungszeiten der im § 251a Abs. 3 Z. 9 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Art bei der Feststellung des Ausmaßes der Leistung bereits berücksichtigt sind, hiebei zu verbleiben hat; überwiesene Bauschbeträge sind nicht zu erstatten.
-(6) Die Bestimmung des Art. IV Z. 50 tritt, soweit es sich um die Anrechnung von nach dem 18. Lebensjahr gelegenen Ersatzzeiten nach § 5 Abs. 2 des Bundesgesetzes vom 18. Juli 1956, BGBl. Nr. 153, durch den Dienstgeber handelt, rückwirkend mit dem 19. Juli 1956 in Kraft.
+**Artikel VIII**
+**Auflösung der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt**
+**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
+(1) Die Land- und Forstwirtschaftliche Sozialversicherungsanstalt mit ihren Landesstellen in Wien, Linz, Salzburg, Graz und Klagenfurt wird mit Wirksamkeit ab 1. Jänner 1974 aufgelöst.
+(2) Zur Durchführung der Verwaltungs- und Leistungssachen, die nach den am 31. Dezember 1973 in Geltung stehenden Vorschriften von der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt zu besorgen sind, sind ab 1. Jänner 1974 zuständig:
+- a) die Pensionsversicherungsanstalt der Arbeiter, soweit es sich um Angelegenheiten der Pensionsversicherung der Arbeiter handelt,
+- b) die Sozialversicherungsanstalt der Bauern, soweit es sich um Angelegenheiten der Unfallversicherung der im § 28 Z. 2 des Allgemeinen Sozialversicherungsgesetzes genannten Personen handelt,
+- c) die Allgemeine Unfallversicherungsanstalt, soweit es sich um sonstige Angelegenheiten der Unfallversicherung handelt.
+(3) Die gesamten Rechte und Verbindlichkeiten der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt gehen auf die Pensionsversicherungsanstalt der Arbeiter, die Allgemeine Unfallversicherungsanstalt und die Sozialversicherungsanstalt der Bauern nach Maßgabe eines von der Pensionsversicherungsanstalt der Arbeiter, der Allgemeinen Unfallversicherungsanstalt und dem Vorsitzenden des gemeinsamen Überleitungsausschusses nach Art. III Abs. 1 der 6. Novelle zum Bauern-Krankenversicherungsgesetz bis 31. Oktober 1973 zu treffenden Übereinkommens über die Aufteilung des Vermögens über. Das Übereinkommen bedarf der Genehmigung des Bundesministers für soziale Verwaltung. Dieser hat, wenn ein Übereinkommen nicht zustande kommt, über die Aufteilung des Vermögens auf Antrag eines der beteiligten Versicherungsträger zu entscheiden. Er kann auch nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger Richtlinien über die Aufteilung erlassen.
+(4) Die Pensionsversicherungsanstalt der Arbeiter, die Allgemeine Unfallversicherungsanstalt und die Sozialversicherungsanstalt der Bauern haben einvernehmlich zu bestimmen, welcher Versicherungsträger die Geschäfte der aufgelösten Land- und Forstwirtschaftlichen Sozialversicherungsanstalt abwickelt. Kommt ein Einvernehmen nicht zustande, so hat der Bundesminister für soziale Verwaltung den abwickelnden Versicherungsträger zu bestimmen.
+(5) Der Rechnungsabschluß, der Geschäftsbericht und die statistischen Nachweisungen hinsichtlich der von der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt im Jahre 1973 durchgeführten Unfall- und Pensionsversicherung sind von den im Abs. 2 lit. a bis c genannten Versicherungsträgern jeweils für den Bereich zu erstellen, für den sie ab 1. Jänner 1974 zuständig werden. Gemeinsame Einnahmen und Ausgaben sind auf Grund eines einvernehmlichen Vorschlages der beteiligten Versicherungsträger, der der Zustimmung des Bundesministers für soziale Verwaltung bedarf, aufzuteilen. Kommt ein einvernehmlicher Vorschlag nicht zustande, hat der Bundesminister für soziale Verwaltung zu entscheiden.
+(6) Der im Abs. 7 bezeichnete gemeinsame Überleitungsausschuß hat über die Übernahme der am 31. Dezember 1973 im Dienststand befindlichen Bediensteten der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt durch die Pensionsversicherungsanstalt der Arbeiter bzw. die Allgemeine Unfallversicherungsanstalt bzw. die Sozialversicherungsanstalt der Bauern Beschluß zu fassen, wobei jedem in Betracht kommenden Bediensteten die Beibehaltung seiner am 31. Dezember 1973 erreichten dienst-, besoldungs- und pensionsrechtlichen Stellung gewährleistet sein muß und auf seine persönlichen Verhältnisse, insbesondere seinen Familienstand und Wohnort sowie auf seine bisherige Tätigkeit Bedacht zu nehmen ist. Die Pensionsversicherungsanstalt der Arbeiter, die Allgemeine Unfallversicherungsanstalt und die Sozialversicherungsanstalt der Bauern sind an die vom gemeinsamen Überleitungsausschuß hinsichtlich der Übernahme von Bediensteten der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt gefaßten Beschlüsse gebunden.
+(7) Für die Zeit vom 1. Jänner bis 31. Dezember 1973 wird ein gemeinsamer Überleitungsausschuß der Pensionsversicherungsanstalt der Arbeiter, der Allgemeinen Unfallversicherungsanstalt und der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt errichtet. Er hat seinen Sitz beim Hauptverband der österreichischen Sozialversicherungsträger. Der Ausschuß besteht aus zehn Versicherungsvertretern, dem Vorsitzenden des gemeinsamen Überleitungsausschusses nach Art. III Abs. 1 der 6. Novelle zum Bauern-Krankenversicherungsgesetz und je einem von der Betriebsvertretung der Pensionsversicherungsanstalt der Arbeiter, der Allgemeinen Unfallversicherungsanstalt und der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt entsendeten Mitglied. In den Ausschuß haben bis 31. Jänner 1973 zu entsenden:
+- a) der Vorstand der Pensionsversicherungsanstalt der Arbeiter drei Versicherungsvertreter aus dem Kreise der Dienstnehmer und einen Versicherungsvertreter aus dem Kreise der Dienstgeber;
+- b) der Vorstand der Allgemeinen Unfallversicherungsanstalt drei Versicherungsvertreter aus dem Kreise der Dienstnehmer und einen Versicherungsvertreter aus dem Kreise der Dienstgeber;
+- c) der Vorstand der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt einen Versicherungsvertreter aus dem Kreise der Dienstnehmer und einen Versicherungsvertreter aus dem Kreise der Dienstgeber;
+- d) der Zentralbetriebsrat der in lit. a bis c genannten Versicherungsträger je einen Vertreter.
+Für jedes Mitglied des Ausschusses ist auf dieselbe Art und aus demselben Personenkreis ein Stellvertreter zu entsenden. Der Vorsitzende des gemeinsamen Überleitungsausschusses nach Art. III Abs. 1 der 6. Novelle zum Bauern-Krankenversicherungsgesetz wird durch seinen Stellvertreter im Überleitungsausschuß vertreten. Werden die Versicherungsvertreter (Stellvertreter) nicht rechtzeitig entsendet, so hat sie der Bundesminister für soziale Verwaltung zu bestellen. Im übrigen finden auf den Ausschuß, seine Tätigkeit und auf seine Mitglieder (Stellvertreter) die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Versicherungsvertreter, die Tätigkeit der Verwaltungskörper und über die Aufsicht des Bundes sinngemäß mit der Maßgabe Anwendung, daß
+- a) Vorsitzender des Ausschusses der Präsident des Hauptverbandes der österreichischen Sozialversicherungsträger ist, der in dieser Eigenschaft vom Bundesminister für soziale Verwaltung anzugeloben ist; er hat die Mitglieder des Ausschusses und ihre Stellvertreter zur konstituierenden Sitzung des Ausschusses, die bis zum 28. Februar 1973 stattzufinden hat, einzuladen und sie anzugeloben;
+- b) die unmittelbare Handhabung der Aufsicht dem Bundesminister für soziale Verwaltung obliegt.
+(8) Der Vorsitzende des gemeinsamen Überleitungsausschusses nach Art. III Abs. 1 der 6. Novelle zum Bauern-Krankenversicherungsgesetz nimmt an den Sitzungen des Ausschusses mit beratender Stimme teil; er ist abstimmungsberechtigt, wenn es sich um die Übernahme der im Abs. 6 bezeichneten Bediensteten der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt durch die Pensionsversicherungsanstalt der Arbeiter, die Allgemeine Unfallversicherungsanstalt bzw. die Sozialversicherungsanstalt der Bauern handelt. Im übrigen sind auf den im Abs. 7 genannten gemeinsamen Überleitungsausschuß die Bestimmungen des Art. VII Abs. 9 bis 13 mit der Maßgabe entsprechend anzuwenden, daß sich die Tätigkeit dieses Ausschusses im Rahmen seiner Befugnisse unbeschadet der weiteren im Abs. 6 bezeichneten Aufgabe auf die Verwaltungskörper der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt und die von diesen Verwaltungskörpern gefaßten Beschlüsse zu erstrecken hat.
+(9) Der zur Ausübung der Tätigkeit des Ausschusses erforderliche Aufwand ist je zu einem Drittel von der Pensionsversicherungsanstalt der Arbeiter, der Allgemeinen Unfallversicherungsanstalt und der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt zu tragen. Der Aufwand aus der Abwicklung der Geschäfte der aufgelösten Land- und Forstwirtschaftlichen Sozialversicherungsanstalt ist je zu einem Drittel von der Pensionsversicherungsanstalt der Arbeiter, der Allgemeinen Unfallversicherungsanstalt und der Sozialversicherungsanstalt der Bauern zu tragen.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12161038","since":"1973-01-01"} -->
+
+**Artikel IX**
+**Ergänzende Bestimmungen über den sozialversicherungsrechtlichen Schutz der den Präsenzdienst leistenden Wehrpflichtigen**
+**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
+(1) Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht die Pflicht zur Entrichtung des Wohnbauförderungsbeitrages und des besonderen Beitrages nach § 12 des Bundesgesetzes vom 21. September 1951, BGBl. Nr. 299, über Wohnungsbeihilfen, in der jeweils geltenden Fassung.
+(2) Das Bundesgesetz vom 18. Juli 1956, BGBl. Nr. 153, über den sozialversicherungsrechtlichen Schutz der den Präsenzdienst leistenden Wehrpflichtigen, in der jeweils geltenden Fassung, wird aufgehoben.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12161039","since":"1973-01-01"} -->
+
+**Artikel XI**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
+(1) Im Art. II Abs. 6 der 25. Novelle zum ASVG, BGBl. Nr. 385/1970, hat der letzte Satz wie folgt zu lauten: „Wenn die Witwe ein waisenpensionsberechtigtes Kind hat oder wenn sie am Stichtag (§ 223 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) das 40. Lebensjahr vollendet hat, beträgt die Witwen(Witwer)pension mindestens 30 v. H. der Bemessungsgrundlage, in der knappschaftlichen Pensionsversicherung mindestens 33,6 v. H. der Bemessungsgrundlage, wenn mehrere Bemessungsgrundlagen angewendet sind, der höchsten Bemessungsgrundlage; 24 v. H. der Bemessungsgrundlage gelten hiebei als Grundbetrag.“
+(2) Bezieher einer Knappschaftspension, denen diese Leistung auf Grund der vor dem 1. Jänner 1956 in Geltung gestandenen Vorschriften zuerkannt wurde, sind vom Anspruch auf Hilflosenzuschuß im Sinne des § 105a des Allgemeinen Sozialversicherungsgesetzes nicht ausgeschlossen. Ist die Hilflosigkeit bereits vor dem 1. Jänner 1973 eingetreten, so gebührt der Hilflosenzuschuß ab 1. Jänner 1973, wenn der Antrag bis 31. Dezember 1973 gestellt wird. Wird der Antrag später gestellt, gebührt der Hilflosenzuschuß ab dem auf die Antragstellung folgenden Monatsersten.
+(3) Die Allgemeine Unfallversicherungsanstalt hat im Jahre 1973 der Pensionsversicherungsanstalt der Arbeiter einen Betrag von 50 Millionen Schilling zu überweisen. Dieser Betrag ist am 25. September 1973 fällig.
+(4) In den Fällen, in denen die Ehe vor dem 1. Jänner 1971 geschlossen wurde, der Ehegatte im Zeitpunkt der Eheschließung bereits Anspruch auf eine Pension aus dem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit mit Ausnahme des Knappschaftssoldes und der Knappschaftsrente hatte, in diesem Zeitpunkt aber das 65. Lebensjahr noch nicht überschritten hatte und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre beträgt, gelten die Vorschriften des § 258 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Bundesgesetzes vom 1. Dezember 1970, BGBl. Nr. 385, mit der Maßgabe, daß an die Stelle der im Abs. 2 Z. 1 lit. b dieser Vorschriften geforderten Ehedauer von fünf Jahren eine solche von drei Jahren tritt.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12161040","since":"1973-01-01"} -->
+
+**Artikel XII**
+**Einstellung der zusätzlichen Pensionsversicherung gemäß § 478 des Allgemeinen Sozialversicherungsgesetzes**
+**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
+(1) Die Versicherungsanstalt der österreichischen Eisenbahnen hat mit Ablauf des 31. Dezember 1972 nach Maßgabe der Abs. 2 bis 10 die Durchführung einer zusätzlichen Pensionsversicherung einzustellen.
+(2) Personen, die am 31. Dezember 1972 Mitglieder der zusätzlichen Pensionsversicherung sind, sind die von ihnen geleisteten Beiträge zurückzuzahlen; dem Dienstgeber sind die von ihm für diese Personen geleisteten Beiträge zurückzuzahlen.
+(3) Das Vermögen der zusätzlichen Pensionsversicherung hat im Eigentum der Versicherungsanstalt der österreichischen Eisenbahnen zu verbleiben; die zur Anlage verfügbaren Mittel sind zinsbringend anzulegen. Im Rechnungsabschluß ist das jeweilige Vermögen der zusätzlichen Pensionsversicherung gesondert auszuweisen.
+(4) Die Versicherungsanstalt der österreichischen Eisenbahnen hat ab 1. Jänner 1973 folgende Leistungen zu erbringen:
+- a) die auf Grund der früheren Satzungsbestimmungen bescheidmäßig zuerkannten Pensionen aus der zusätzlichen Pensionsversicherung;
+- b) die zu Pensionen aus der gesetzlichen Pensionsversicherung, deren Stichtag nach dem 31. Dezember 1955 gelegen ist, bisher gewährten laufenden Vorschüsse aus der zusätzlichen Pensionsversicherung;
+- c) Witwen- und Waisen-Zusatzpensionen, wenn der Bezieher einer gemäß lit. a oder lit. b gebührenden laufenden Invaliditäts- oder Alters-Zusatzpension nach dem 31. Dezember 1972 stirbt.
+(5) Die gemäß Abs. 4 lit. b gewährten Vorschüsse haben ab 1. Jänner 1973 als endgültige Leistungen aus der zusätzlichen Pensionsversicherung zu gelten. Ihre monatliche Höhe beträgt:
+  - a) bei den zu Alterspensionen (§§ 253, 253a, 253b des Allgemeinen Sozialversicherungsgesetzes) gewährten Zusatzpensionen 170 S,
+  - b) bei den zu Pensionen wegen geminderter Arbeitsfähigkeit gewährten Zusatzpensionen, wenn die Zahl der für die Leistungsbemessung anrechenbaren Versicherungsmonate nach dem Allgemeinen Sozialversicherungsgesetz nicht mehr als 239 Versicherungsmonate beträgt 70 S,
+mindestens 240, aber nicht mehr als 359 Versicherungsmonate beträgt 110 S,
+mindestens 360 Versicherungsmonate beträgt 150 S,
+  - c) bei den Witwen-Zusatzpensionen 50 S,
+  - d) bei jeder Waisen-Zusatzpension 30 S.
+Die Pensionsbezieher sind von der Umwandlung der Vorschüsse in endgültig gebührende Leistungen zu benachrichtigen.
+(6) Stirbt der Bezieher einer nach Abs. 4 lit. a oder b gezahlten Zusatzpension, so beträgt
+- a) die Witwen-Zusatzpension 50 S,
+- b) jede Waisen-Zusatzpension 30 S.
+(7) Beziehern einer Witwen-Zusatzpension, die sich verehelichen, gebührt eine Abfindung in der Höhe des 28fachen der Witwen-Zusatzpension.
+(8) Die Bestimmungen der §§ 8 Abs. 1 Z. 1 lit. b, 26 Abs. 1 Z. 4 lit. c, 73 Abs. 6 des Abschnittes VI des Ersten Teiles sowie die Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes sind bei Leistungen nach Abs. 4 sinngemäß anzuwenden.
+(9) Die Versicherungsanstalt der österreichischen Eisenbahnen kann, wenn es die wirtschaftlichen Verhältnisse der Leistungsbezieher erfordern, einen Unterstützungsfonds der zusätzlichen Pensionsversicherung anlegen und diesem jährlich bis zu 1 v. H. der Erträgnisse des Vermögens der zusätzlichen Pensionsversicherung zuweisen. Bei der Verwendung der Mittel dieses Unterstützungsfonds ist im Sinne des § 84 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes vorzugehen.
+(10) Verbleibt nach dem Wegfall aller Leistungen der zusätzlichen Pensionsversicherung ein Vermögen, fließt es der gesetzlichen Pensionsversicherung zu. Reicht das Vermögen der zusätzlichen Pensionsversicherung zur Erbringung der Leistungen nicht aus, sind Mittel der gesetzlichen Pensionsversicherung heranzuziehen.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12161042","since":"1973-01-01"} -->
+
+**Artikel XV**
+**Erhöhung von Pensionen aus der Pensionsversicherung der Angestellten**
+**(Anm.: aus BGBl. Nr. 31/1973, zu BGBl. Nr. 189/1955)**
+(1) Mit Wirksamkeit ab 1. Jänner 1973 sind Versicherten- und Hinterbliebenenpensionen aus der Pensionsversicherung der Angestellten, die gemäß Art. II der 24. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 446/1969, neu zu bemessen waren, um 10 v. H. des im Dezember 1972 gebührenden Betrages zu erhöhen.
+(2) Die nach Abs. 1 erhöhten Pensionen unterliegen ab 1. Jänner 1973 der Anpassung gemäß § 108h des Allgemeinen Sozialversicherungsgesetzes.
+(3) Die Erhöhung nach Abs. 1 ist von Amts wegen vorzunehmen.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12094188","since":"1972-01-01","amended_by":"BGBl. Nr. 162/1972"} -->
@@ -1298,6 +1473,30 @@ Der Aufwertungsfaktor beträgt, wenn der Versicherungsfall eingetreten ist
 | 1957 | 1,075 |
 | 1958 | 1,038 |
 | 1959 | 1,013 |
+
+## Anl. 10
+<!-- {"label":"Anl. 10","id":"NOR12094196","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Anlage 10**
+**Liste der Arbeiten, die als Gewinnungshauertätigkeit oder ihr gleichgestellte Tätigkeit anzusehen sind (§ 281 Abs. 3)**
+Für den Anspruch auf Bergmannstreuegeld kommen unter den angegebenen Voraussetzungen ausschließlich folgende Tätigkeiten in Betracht, sofern sie während einer in der knappschaftlichen Pensionsversicherung zu berücksichtigenden Beitragszeit von Personen verrichtet werden, die im Besitze eines Hauerscheines sind. Soweit der Hauerschein noch nicht eingeführt ist, tritt an seine Stelle die Anerkennung als Hauer durch den Betrieb.
+A. In Grubenbetrieben unter Tage die ständige Tätigkeit:
+- 1. im Abbau als Hauer
+  - a) bei der Gewinnung,
+  - b) bei Ausbau- oder Raubarbeiten,
+  - c) beim Umbau der Fördermittel,
+  - d) beim Gewinnen und Einbringen des Versatzes;
+- 2. im sonstigen Grubenbetrieb als Hauer
+  - a) beim Schachtabteufen und bei der Schachtreparatur einschließlich Schrägschächte,
+  - b) in der Aus- und Vorrichtung;
+- 3. in einem der unter Z. 1 oder 2 angeführten Arbeitsbereiche
+  - a) als Schießhauer mit überwiegender selbst getätigter Schießarbeit in der Grube,
+  - b) als Meisterhauer im Lehrbetrieb,
+  - c) als in der Kür mittätiger, nicht überwiegend mit Aufsicht befaßter Oberhauer (Paßführer),
+  - d) als Erhalthauer, der mit Instandsetzungsarbeiten (z. B. nach Wasser- und Schwimmsandeinbrüchen, Bränden u. ä.), mit Aufbrucharbeiten sowie mit dem Erweitern und Nachreisen von Strecken und Stollen beschäftigt ist.
+B. In Tagbaubetrieben in Gebirgslagen:
+Die ständige Tätigkeit der Tagbauhauer im engeren Sinne, soweit sie ausschließlich oder überwiegend mit Bohren, Schießen, Abräumen, Ablauten und Sichern befaßt sind, sowie Meisterhauer in Lehrbetrieben.
+Die Tätigkeiten unter A Z. 1 lit. b, c und d, Z. 2 und Z. 3 sowie unter B setzen ferner eine vorangegangene Tätigkeit als Gewinnungshauer und den Besitz der Arbeitskraft eines vollwertigen Hauers vor Ort voraus, sofern sie für die Durchführung der Arbeiten nach den örtlichen Verhältnissen notwendig ist.
 
 ## Anl. 11
 <!-- {"label":"Anl. 11","id":"NOR12094197","since":"1962-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
