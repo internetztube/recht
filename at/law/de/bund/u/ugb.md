@@ -1218,6 +1218,41 @@ Handelsgeschäfte.
 
 § 452. Auf die Beförderung von Gütern durch die Postverwaltungen des Reichs und der Bundesstaaten finden die Vorschriften dieses Abschnitts keine Anwendung. Die bezeichneten Postverwaltungen gelten nicht als Kaufleute im Sinne dieses Gesetzbuchs.
 
+## § 454
+<!-- {"label":"§ 454","id":"NOR12021883","since":"1955-01-01"} -->
+
+§ 454. (Anm.: Aufgehoben durch § 101 Abs. 2 BGBl. Nr. 213/1954.)
+
+## § 455
+<!-- {"label":"§ 455","id":"NOR12021884","since":"1955-01-01"} -->
+
+§ 455. (Anm.: Aufgehoben durch § 101 Abs. 2 BGBl. Nr. 213/1954.)
+
+## § 456
+<!-- {"label":"§ 456","id":"NOR12021885","since":"1955-01-01"} -->
+
+§ 456. (Anm.: Aufgehoben durch § 101 Abs. 2 BGBl. Nr. 213/1954.)
+
+## § 457
+<!-- {"label":"§ 457","id":"NOR12021886","since":"1955-01-01"} -->
+
+§ 457. (Anm.: Aufgehoben durch § 101 Abs. 2 BGBl. Nr. 213/1954.)
+
+## § 458
+<!-- {"label":"§ 458","id":"NOR12021887","since":"1955-01-01"} -->
+
+§ 458. (Anm.: Aufgehoben durch § 101 Abs. 2 BGBl. Nr. 213/1954.)
+
+## § 459
+<!-- {"label":"§ 459","id":"NOR12021888","since":"1955-01-01"} -->
+
+§ 459. (Anm.: Aufgehoben durch § 101 Abs. 2 BGBl. Nr. 213/1954.)
+
+## § 460
+<!-- {"label":"§ 460","id":"NOR12021889","since":"1955-01-01"} -->
+
+§ 460. (Anm.: Aufgehoben durch § 101 Abs. 2 BGBl. Nr. 213/1954.)
+
 ## § 476
 <!-- {"label":"§ 476","id":"NOR12022007","since":"1939-03-01"} -->
 
