@@ -1,0 +1,89 @@
+---
+title: "Neugründungs-Förderungsgesetz"
+short: "NeuFöG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 106/1999"
+source_id: "10005172"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Neugründungs-Förderungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12057926","since":"1999-07-15"} -->
+
+**Förderung der Neugründung**
+§ 1. Zur Förderung der Neugründung von Betrieben werden nach Maßgabe der §§ 2 bis 6 nicht erhoben:
+- 1. Stempelgebühren und Bundesverwaltungsabgaben für die durch eine Neugründung unmittelbar veranlaßten Schriften und Amtshandlungen;
+- 2. Grunderwerbsteuer für die Einbringung von Grundstücken auf gesellschaftsvertraglicher Grundlage unmittelbar im Zusammenhang mit der Neugründung der Gesellschaft, soweit Gesellschaftsrechte oder Anteile am Vermögen der Gesellschaft als Gegenleistung gewährt werden;
+- 3. Gerichtsgebühren für die Eintragungen in das Fimenbuch (Tarifpost 10 Z I des Gerichtsgebührengesetzes) unmittelbar im Zusammenhang mit der Neugründung des Betriebes;
+- 4. Gerichtsgebühren für die Eintragungen in das Grundbuch zum Erwerb des Eigentums (Tarifpost 9 lit. a und lit. b des Gerichtsgebührengesetzes) für die Einbringung von Grundstücken auf gesellschaftsvertraglicher Grundlage unmittelbar im Zusammenhang mit der Neugründung der Gesellschaft, soweit Gesellschaftsrechte oder Anteile am Vermögen der Gesellschaft als Gegenleistung gewährt werden;
+- 5. Gesellschaftsteuer für den Erwerb von Gesellschaftsrechten unmittelbar im Zusammenhang mit der Neugründung der Gesellschaft durch den ersten Erwerber;
+- 6. Börsenumsatzsteuer für die Einbringung von Wertpapieren auf gesellschaftsvertraglicher Grundlage unmittelbar im Zusammenhang mit der Neugründung der Gesellschaft, soweit Gesellschaftsrechte oder Anteile am Vermögen der Gesellschaft als Gegenleistung gewährt werden;
+- 7. die im Kalendermonat der Neugründung sowie in den darauffolgenden elf Kalendermonaten für beschäftigte Arbeitnehmer (Dienstnehmer) anfallenden Dienstgeberbeiträge zum Familienlastenausgleichsfonds (§§ 41 ff des Familienlastenausgleichsgesetzes 1967), Wohnbauförderungsbeiträge des Dienstgebers oder Auftraggebers (§ 3 Abs. 2 des Bundesgesetzes über die Einhebung eines Wohnbauförderungsbeitrages), Beiträge zur gesetzlichen Unfallversicherung (§ 51 Abs. 1 Z 2, § 52 und § 53a des Allgemeinen Sozialversicherungsgesetzes) unbeschadet des Bestandes der Pflichtversicherung in der gesetzlichen Unfallversicherung sowie die in diesem Zeitraum für beschäftigte Arbeitnehmer anfallende Kammerumlage nach § 122 Abs. 7 und 8 des Wirtschaftskammergesetzes 1998.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12057927","since":"1999-07-15"} -->
+
+**Begriff der Neugründung**
+§ 2. Die Neugründung eines Betriebes liegt unter folgenden Voraussetzungen vor:
+- 1. Es wird durch Schaffung einer bisher nicht vorhandenen betrieblichen Struktur ein Betrieb neu eröffnet, der der Erzielung von Einkünften im Sinne des § 2 Abs. 3 Z 1 bis 3 des Einkommensteuergesetzes 1988 dient.
+- 2. Die die Betriebsführung beherrschende Person (Betriebsinhaber) hat sich bisher nicht in vergleichbarer Art beherrschend betrieblich betätigt.
+- 3. Es liegt keine bloße Änderung der Rechtsform in Bezug auf einen bereits vorhandenen Betrieb vor.
+- 4. Es liegt kein bloßer Wechsel in der Person des Betriebsinhabers in Bezug auf einen bereits vorhandenen Betrieb durch eine entgeltliche oder unentgeltliche Übertragung des Betriebes vor.
+- 5. Es wird im Kalendermonat der Neugründung und in den folgenden elf Kalendermonaten die geschaffene betriebliche Struktur nicht durch Erweiterung um bereits bestehende andere Betriebe oder Teilbetriebe verändert.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12057928","since":"1999-07-15"} -->
+
+**Zeitpunkt der Neugründung**
+§ 3. Als Kalendermonat der Neugründung gilt jener, in dem der Betriebsinhaber erstmals werbend nach außen in Erscheinung tritt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12057929","since":"1999-07-15"} -->
+
+**Erklärung der Neugründung**
+§ 4. Die Wirkungen nach § 1 treten unter den Voraussetzungen der Abs. 1 bis 4 ein.
+(1) Die Wirkungen nach § 1 Z 1 bis 6 treten nur dann ein, wenn der Betriebsinhaber bei den in Betracht kommenden Behörden einen amtlichen Vordruck vorlegt, in dem die Neugründung erklärt wird. Auf dem amtlichen Vordruck sind zu erklären:
+- 1. das Vorliegen der Voraussetzungen nach § 2,
+- 2. der Kalendermonat nach § 3,
+- 3. jene Abgaben, Gebühren und Beiträge, bei denen die Wirkungen nach § 1 Z 1 bis 6 eintreten sollen.
+(2) Die Wirkungen nach § 1 Z 7 treten nur dann ein, wenn der Betriebsinhaber ein amtliches Formular im Sinne des Abs. 1 erstellt.
+(3) Auf dem amtlichen Vordruck muß in den Fällen des Abs. 1 und 2 bestätigt sein, daß die Erklärung der Neugründung unter Inanspruchnahme der Beratung jener gesetzlichen Berufsvertretung, der der Betriebsinhaber zuzurechnen ist, erstellt worden ist. Kann der Betriebsinhaber keiner gesetzlichen Berufsvertretung zugerechnet werden, ist eine Beratung durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft in Anspruch zu nehmen. Der Bundesminister für Finanzen ist ermächtigt, das Verfahren der Bestätigung sowie die Voraussetzungen, unter denen in Bagatellfällen ein solches Verfahren unterbleiben kann, mit Verordnung festzulegen.
+(4) Konnten die Wirkungen des § 1 zunächst nur deshalb nicht eintreten, weil der amtliche Vordruck zur Erklärung der Neugründung noch nicht aufgelegt war, so treten bei nachträglicher Vorlage (Abs. 1) oder bei Ausstellung (Abs. 2) des amtlichen Vordrucks die Wirkungen des § 1 nachträglich (rückwirkend) ein. Abgaben und Gebühren im Sinne des § 1 Z 1 bis 6 sind in einem solchen Fall zu erstatten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12057930","since":"1999-07-15"} -->
+
+**Meldeverpflichtung**
+§ 5. Wird der neugegründete Betrieb im Sinne des § 2 Z 5 erweitert, so entfällt nachträglich (rückwirkend) der Eintritt der Wirkungen des § 1. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12057931","since":"1999-07-15"} -->
+
+**Zeitlicher Anwendungsbereich**
+§ 6. Dieses Bundesgesetz ist auf Neugründungen von Betrieben anzuwenden, die nach dem 1. Mai 1999 und vor dem 1. Jänner 2003 erfolgen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12057932","since":"1999-07-15"} -->
+
+**Amtshilfe**
+§ 7. (1) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, Abschriften der amtlichen Vordrucke, auf denen Bestätigungen im Sinne des § 4 angebracht worden sind, herzustellen und sieben Jahre ab Ende des Jahres, in dem die Bestätigung angebracht worden ist, aufzubewahren.
+(2) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, den für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen auf Verlangen Auskünfte zu erteilen, die zur Vollziehung dieses Gesetzes erforderlich sind.
+(3) Die für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen sind berechtigt, den jeweils zuständigen Institutionen Umstände mitzuteilen, die dafür sprechen, daß die Voraussetzungen für eine geltend gemachte Befreiung nicht oder nicht mehr vorliegen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12057933","since":"1999-07-15"} -->
+
+**Vollziehung**
+§ 8. Mit der Vollziehung dieses Bundesgesetzes sind betraut
+- a) der Bundesminister für Finanzen, soweit die Gebühren nach dem Gebührengesetz, die Bundesverwaltungsabgaben, die Grunderwerbsteuer, die Gesellschaftsteuer und die Börsenumsatzsteuer betroffen sind,
+- b) der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, soweit die Gerichtsgebühren betroffen sind,
+- c) der Bundesminister für Umwelt, Jugend und Familie, soweit die Dienstgeberbeiträge zum Familienlastenausgleichsfonds betroffen sind,
+- d) der Bundesminister für Arbeit und Soziales, soweit die Wohnbauförderungsbeiträge des Dienstgebers oder Auftraggebers, die Beiträge zur gesetzlichen Unfallversicherung sowie die Mitwirkung im Sinne des § 4 betroffen sind,
+- e) der Bundesminister für wirtschaftliche Angelegenheiten, soweit die Kammerumlage sowie die Mitwirkung im Sinne des § 4 betroffen ist,
+- f) der für die gesetzliche Berufsvertretung jeweils zuständige Bundesminister, soweit die Mitwirkung im Sinne des § 4 betroffen ist, wenn sich keine Zuständigkeit aus lit. d oder e ergibt,
+- g) der Bundesminister für Finanzen in den übrigen Bereichen.
