@@ -13,12 +13,12 @@ language_status: "official"
 # Agrarverfahrensgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12066880","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 1","id":"NOR40029192","since":"2002-04-10","amended_by":"BGBl. I Nr. 57/2002"} -->
 
 **Abschnitt I.**
-Allgemeine Bestimmungen für das Verfahren der Agrarbehörden.
+**Allgemeine Bestimmungen für das Verfahren der Agrarbehörden.**
 **Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes.**
-§ 1. (1) Im Verfahren in den Angelegenheiten der Bodenreform vor den Agrarbehörden (Agrarbezirksbehörden, Ämter der Landesregierungen, Agrarsenate) gilt, soweit im folgenden nichts anderes bestimmt ist, das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, mit Ausnahme der §§ 64a und 78.
+§ 1. (1) Im Verfahren in den Angelegenheiten der Bodenreform vor den Agrarbehörden (Agrarbezirksbehörden, Ämter der Landesregierungen, Agrarsenate) gilt, soweit im folgenden nichts anderes bestimmt ist, das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, mit Ausnahme des § 78.
 (2) Im Berufungsverfahren in Verwaltungsstrafsachen vor den Agrarbehörden gilt der 5. Abschnitt des II. Teils des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, mit Ausnahme des §§ 51 Abs. 1 und 51c.
 
 ## § 2
