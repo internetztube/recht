@@ -1672,7 +1672,7 @@ in der Entlohnungsstufe Schilling
 <!-- {"label":"§ 54a","id":"NOR40019867","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Dienstzulage (Forschungszulage)
-§ 54a. (1) Dem vollbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+§ 54a. (1) Dem vollbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 10,91% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
 (3) Dem halbbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 1,56% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten. Die Ansprüche nach Abs. 4 werden hiedurch nicht berührt.
 (4) Dem Vertragsassistenten, der
@@ -1703,8 +1703,13 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 ## § 54e
 <!-- {"label":"§ 54e","id":"NOR40019871","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Abfertigung des Vertragsassistenten
-§ 54e. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
+Vergütung für die Erfüllung von ärztlichen oder
+zahnärztlichen Aufgaben im Rahmen einer öffentlichen
+Krankenanstalt
+§ 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 4 000 S bis einschließlich Dezember 1999, 4 060 S ab Jänner 2000.
+(2) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub oder eine Freistellung gemäß § 160 BDG 1979, während dessen (derer) der Vertragsassistent den Anspruch auf Monatsentgelt behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Unterbleibt die Mitwirkung an den im Abs. 1 genannten Aufgaben aus einem anderen Grund für länger als einen Monat, ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Vertragsassistent die Mitwirkung wieder aufnimmt. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
+(3) Nicht vollbeschäftigte Vertragsassistenten erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs. 1.
+(4) Personen, deren Dienstverhältnis am 1. Jänner 2000 nicht mehr bestanden hat, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
 
 ## § 54f
 <!-- {"label":"§ 54f","id":"NOR40010557","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -1764,8 +1769,8 @@ in der Entlohnungsstufe Schilling
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40019875","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Dienstzulage (Forschungszulage)
-§ 56a. (1) Dem vollbeschäftigten Vertragsdozenten gebührt eine Dienstzulage (Forschungszulage), durch die alle zeitlichen und mengenmäßigen Mehrleistungen abgegolten sind; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+**Dienstzulage (Forschungszulage)**
+§ 56a. (1) Dem vollbeschäftigten Vertragsdozenten gebührt eine Dienstzulage (Forschungszulage), durch die alle zeitlichen und mengenmäßigen Mehrleistungen abgegolten sind; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 17,45% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage.
 (3) Dem halbbeschäftigten Vertragsdozenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 2,50% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten.
 
@@ -1788,6 +1793,15 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 <!-- {"label":"§ 56d","id":"NOR12117489","since":"1998-10-01"} -->
 
 § 56d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsdozenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
+
+## § 56e
+<!-- {"label":"§ 56e","id":"NOR40019877","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+
+Vergütung für die Erfüllung von ärztlichen oder
+zahnärztlichen Aufgaben im Rahmen einer öffentlichen
+Krankenanstalt
+§ 56e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 4 000 S bis einschließlich Dezember 1999, 4 060 S ab Jänner 2000.
+(2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12116828","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
