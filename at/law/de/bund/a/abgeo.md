@@ -31,11 +31,11 @@ language_status: "official"
 - e) Die zugunsten mehrerer Abgabengläubiger (Abs. 1) bei derselben Vollstreckungshandlung begründeten Pfandrechte stehen im Rang gleich. Soweit die durch Vollstreckungsmaßnahmen verursachten Barauslagen beim Abgabenschuldner nicht eingebracht werden können, sind sie von allen Abgabengläubigern nach dem Verhältnis ihrer vollstreckbaren Abgabenforderungen zu tragen; nach dem gleichen Verhältnis ist auch ein nicht zureichender Verkaufserlös zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12042239","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+<!-- {"label":"§ 3","id":"NOR12051700","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 § 3. (1) Die von den Abgabenbehörden des Bundes, der Länder, der Gemeindeverbände und der Gemeinden zu erhebenden öffentlichen Abgaben, Beiträge und Nebenansprüche werden nach Maßgabe der Abs. 2 und 3 im finanzbehördlichen oder gerichtlichen Vollstreckungsverfahren eingebracht.
 (2) Eine Vollstreckung auf bewegliche körperliche Sachen, auf grundbücherlich nicht sichergestellte Geldforderungen und auf Ansprüche auf Herausgabe und Leistung beweglicher körperlicher Sachen kann im finanzbehördlichen oder gerichtlichen Vollstreckungsverfahren durchgeführt werden.
-(3) Bei allen übrigen Vollstreckungsarten ist nur ein gerichtliches Vollstreckungsverfahren zulässig. Die Durchführung eines solchen Verfahrens schließt die gleichzeitige Durchführung eines finanzbehördlichen oder gerichtlichen Vollstreckungsverfahrens gemäß Abs. 2 nicht aus. Das Offenbarungseidverfahren obliegt nur den Gerichten.
+(3) Bei allen übrigen Vollstreckungsarten ist nur ein gerichtliches Vollstreckungsverfahren zulässig. Die Durchführung eines solchen Verfahrens schließt die gleichzeitige Durchführung eines finanzbehördlichen oder gerichtlichen Vollstreckungsverfahrens gemäß Abs. 2 nicht aus. Das Verfahren zur Erlangung eines Vermögensverzeichnisses ist, wenn der Abgabenschuldner der Aufforderung nach § 31a nicht entspricht, nach den Bestimmungen der §§ 47 bis 49 EO abzuführen.
 (4) Finanzbehördliche Vollstreckungsverfahren im Sinne dieses Bundesgesetzes sind jene Verfahren, die die Abgabenbehörden (Abs. 1) zur Einbringung und Sicherung öffentlicher Abgaben selbst durchzuführen haben.
 
 ## § 4
@@ -134,10 +134,10 @@ language_status: "official"
 (2) Eine gesetzwidrig oder irrtümlich erteilte Bestätigung der Vollstreckbarkeit ist vom Finanzamt, das den Exekutionstitel ausgestellt hat, von Amts wegen oder auf Antrag des Abgabenschuldners aufzuheben. Mit diesem Antrag kann der Antrag auf Einstellung oder Aufschiebung der Vollstreckung verbunden werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12042252","since":"1950-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR12051701","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **Einstellung, Einschränkung und Aufschiebung der Vollstreckung.**
-§ 16. Außer in den in den §§ 12 bis 14 angeführten Fällen ist die Vollstreckung unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Vollstreckungsakte auf Antrag oder von Amts wegen einzustellen
+§ 16. (1) Außer in den in den §§ 12 bis 14 angeführten Fällen ist die Vollstreckung unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Vollstreckungsakte auf Antrag oder von Amts wegen einzustellen
 - 1. wenn der ihr zugrunde liegende Exekutionstitel durch rechtskräftige Entscheidung aufgehoben wurde;
 - 2. wenn die Vollstreckung auf Sachen oder Forderungen geführt wird, die nach den geltenden Vorschriften der Vollstreckung überhaupt oder einer abgesonderten Vollstreckung entzogen sind;
 - 3. wenn die Vollstreckung gegen eine Gemeinde oder eine als öffentlich und gemeinnützig erklärte Anstalt gemäß § 8, Abs. (3), für unzulässig erklärt wurde;
@@ -145,6 +145,7 @@ language_status: "official"
 - 5. wenn das Finanzamt auf den Vollzug der bewilligten Vollstreckung überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat oder wenn es von der Fortsetzung des Vollstreckungsverfahrens abgestanden ist;
 - 6. wenn sich nicht erwarten läßt, daß die Fortsetzung oder Durchführung der Vollstreckung einen die Kosten dieser Vollstreckung übersteigenden Ertrag ergeben wird;
 - 7. wenn die erteilte Bestätigung der Vollstreckbarkeit rechtskräftig aufgehoben wurde.
+(2) Macht der Drittschuldner beim Finanzamt die Unzulässigkeit der Vollstreckung (§ 65 Abs. 4) geltend, gilt dies als Antrag auf Einstellung derselben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12042253","since":"1950-01-01"} -->
@@ -212,16 +213,22 @@ language_status: "official"
 § 25. Der Abgabenschuldner kann Einsicht in die das Vollstreckungsverfahren betreffenden Akten begehren und auf seine Kosten von einzelnen Aktenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen vom Vorstand des Finanzamtes gestattet werden, insoweit sie ein rechtliches Interesse glaubhaft machen und keine zu beachtende Geheimhaltungspflicht entgegensteht. Durch die Abschriftnahme dürfen jedoch die gerade dringend benötigten Aktenstücke dem Vollstrecker nicht entzogen werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12042262","since":"1981-12-02","amended_by":"BGBl. Nr. 521/1981"} -->
+<!-- {"label":"§ 26","id":"NOR12051702","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **Gebühren und Auslagenersätze.**
 § 26. (1) Der Abgabenschuldner hat für Amtshandlungen des Vollstreckungsverfahrens nachstehende Gebühren zu entrichten:
 - a) Die Pfändungsgebühr anläßlich einer Pfändung im Ausmaß von 1% vom einzubringenden Abgabenbetrag; wird jedoch an Stelle einer Pfändung lediglich Bargeld abgenommen, dann nur 1% vom abgenommenen Geldbetrag.
 - b) Die Versteigerungsgebühr anläßlich einer Versteigerung (eines Verkaufes) im Ausmaß von 1½% vom einzubringenden Abgabenbetrag.
-Das Mindestmaß dieser Gebühren beträgt 25 S.
+Das Mindestmaß dieser Gebühren beträgt 100 S.
 (2) Die im Abs. 1 genannten Gebühren sind auch dann zu entrichten, wenn die Amtshandlung erfolglos verlief oder nur deshalb unterblieb, weil der Abgabenschuldner die Schuld erst unmittelbar vor Beginn der Amtshandlung an den Vollstrecker bezahlt hat.
 (3) Außer den gemäß Abs. 1 zu entrichtenden Gebühren hat der Abgabenschuldner auch die durch die Vollstreckungsmaßnahmen verursachten Barauslagen zu ersetzen. Zu diesen zählen auch die Entlohnung der bei der Durchführung des Vollstreckungsverfahrens verwendeten Hilfspersonen, wie Schätzleute und Verwahrer, ferner bei Durchführung der Versteigerung in einer öffentlichen Versteigerungsanstalt (§ 43 Abs. 2) die dieser Anstalt zukommenden Gebühren und Kostenersätze.
-(4) Gebühren und Auslagenersätze werden mit Beginn der jeweiligen Amtshandlung fällig und können gleichzeitig mit dem einzubringenden Abgabenbetrag vollstreckt werden; sie sind mit Bescheid festzusetzen, wenn sie nicht unmittelbar aus einem Verkaufserlös beglichen werden (§ 51).
+(4) Bei der Festsetzung der gemäß Abs. 3 zu entrichtenden Gebühren und Barauslagenersätze findet § 204 Abs. 1 BAO nicht Anwendung.
+(5) Gebühren und Auslagenersätze werden mit Beginn der jeweiligen Amtshandlung fällig und können gleichzeitig mit dem einzubringenden Abgabenbetrag vollstreckt werden; sie sind mit Bescheid festzusetzen, wenn sie nicht unmittelbar aus einem Verkaufserlös beglichen werden (§ 51).
+(6) Im Falle einer Abänderung oder Aufhebung eines Abgaben- oder Haftungsbescheides sind die nach Abs. 1 festgesetzten Gebühren über Antrag des Abgabepflichtigen insoweit herabzusetzen, als sie bei Erlassung des den Abgaben- oder Haftungsbescheid abändernden oder aufhebenden Bescheides vor Beginn der jeweiligen Amtshandlung (Abs. 5) nicht angefallen wären; hätten die Gebühren zur Gänze wegzufallen, so ist der Bescheid, mit dem sie festgesetzt wurden, aufzuheben. Dem Antrag ist nur stattzugeben, wenn er folgende Angaben enthält:
+- a) Bezeichnung des abgeänderten oder aufgehobenen Abgaben- oder Haftungsbescheides,
+- b) Bezeichnung des Bescheides, mit dem die Gebühren festgesetzt wurden, und
+- c) Bezeichnung des abändernden oder aufhebenden Bescheides.
+(7) Der Abs. 6 findet auf nach Abs. 1 festgesetzte Gebühren, die abgeschrieben wurden (§§ 235 und 236 BAO), keine Anwendung.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12042263","since":"1950-01-01"} -->
@@ -237,7 +244,7 @@ Das Mindestmaß dieser Gebühren beträgt 25 S.
 § 28. Auf Gegenstände, welche zur Ausübung des Gottesdienstes einer gesetzlich anerkannten Kirche oder Religionsgenossenschaft verwendet werden, sowie auf Kreuzpartikeln und Reliquien, mit Ausnahme ihrer Fassung, kann Vollstreckung nicht geführt werden. Bei einer Vollstreckung auf die Fassung von Kreuzpartikeln und Reliquien darf die Authentika nicht verletzt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12042265","since":"1981-12-02","amended_by":"BGBl. Nr. 521/1981"} -->
+<!-- {"label":"§ 29","id":"NOR12051703","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 § 29. Der Vollstreckung sind ferner entzogen:
 - 1. die Kleidungsstücke, die Betten, die Wäsche, die Haus- und Küchengeräte, insbesondere die Heiz- und Kochöfen, soweit diese Gegenstände für den Abgabenschuldner und für dessen im gemeinsamen Haushalte mit ihm lebenden Familienglieder und Dienstleute unentbehrlich sind, sowie Gegenstände, die zum gewöhnlichen Hausrat gehören und im Haushalte des Abgabenschuldners gebraucht werden, wenn ohneweiters ersichtlich ist, daß durch deren Verwertung nur ein Erlös erzielt werden würde, der zum Werte außer allem Verhältnis steht;
@@ -245,7 +252,7 @@ Das Mindestmaß dieser Gebühren beträgt 25 S.
 - 3. eine Milchkuh oder nach der Wahl des Abgabenschuldners zwei Ziegen oder drei Schafe nebst den zum Unterhalte und zur Streu bis zur Zeit der nächsten Ernte erforderlichen Futter- und Streuvorräten, sofern die bezeichneten Tiere für die Ernährung des Abgabenschuldners und seiner im gemeinsamen Haushalte mit ihm lebenden Familienglieder und Dienstleute unentbehrlich sind;
 - 4. die Unterstützungen an Naturalien, welche dem Abgabenschuldner im Falle eines Notstandes aus öffentlichen oder privaten Mitteln gewährt wurden;
 - 5. bei Beamten, Geistlichen, Lehrern, Rechtsanwälten, Notaren, Ärzten und Künstlern sowie bei anderen Personen, welche einen geistigen Beruf persönlich ausüben oder sich auf einen solchen vorbereiten, die zur Verwaltung des Dienstes oder Vorbereitung und Ausübung des Berufes erforderlichen Gegenstände sowie die anständige Kleidung, desgleichen bei öffentlichen Sicherheitsorganen alle zur Versehung des Dienstes erforderlichen Gegenstände;
-- 6. bei Handwerkern und Kleingewerbetreibenden, weiters bei Hand- und Fabriksarbeitern und anderen Personen, die aus Handleistungen ihren Erwerb ziehen, sowie bei Hebammen die zur persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände, desgleichen die zur Aufarbeitung bestimmten Rohmaterialien nach Wahl des Abgabenschuldners bis zum Höchstwerte von 5 000 S;
+- 6. bei Handwerkern und Kleingewerbetreibenden, weiters bei Hand- und Fabriksarbeitern und anderen Personen, die aus Handleistungen ihren Erwerb ziehen, sowie bei Hebammen die zur persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände, desgleichen die zur Aufarbeitung bestimmten Rohmaterialien nach Wahl des Abgabenschuldners bis zum Höchstwerte von 8 000 S;
 - 7. bei Personen, deren Geldbezüge durch Gesetz oder Privileg der Vollstreckung ganz oder teilweise entzogen sind, derjenige Teilbetrag des vorgefundenen Bargeldes, welcher dem der Vollstreckung nicht unterworfenen, auf die Zeit von der Vornahme der Pfändung bis zum nächsten Zahlungstermine des Bezuges entfallenden Einkommen entspricht;
 - 8. bares Geld, welches offenbar aus einer dem Abgabenschuldner anläßlich eines Notstandes (Z. 4) aus öffentlichen Mitteln verabfolgten Unterstützung oder aus einem unter gleicher Voraussetzung aus öffentlichen Fonds gewährten rückzahlbaren Vorschusse herrührt;
 - 9. die zum Betriebe einer Apotheke unentbehrlichen Geräte, Gefäße und Warenvorräte;
@@ -262,14 +269,19 @@ Das Mindestmaß dieser Gebühren beträgt 25 S.
 (2) Auf das Bergwerkszubehör und das Zubehör von Schiffen und Flößen findet eine abgesonderte Vollstreckung nicht statt.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12042267","since":"1950-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR12051704","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **Pfändung.**
-§ 31. (1) Die Pfändung der in der Gewahrsame des Abgabenschuldners befindlichen körperlichen Sachen wird dadurch bewirkt, daß der Vollstrecker dieselben in einem Protokolle verzeichnet und beschreibt (Pfändungsprotokoll).
+§ 31. (1) Die Pfändung der in der Gewahrsame des Abgabenschuldners befindlichen körperlichen Sachen wird dadurch bewirkt, daß der Vollstrecker dieselben in einem Protokolle verzeichnet und beschreibt (Pfändungsprotokoll). Die Unterlassung der Besichtigung vor Beschreibung steht einer wirksamen Pfandrechtsbegründung nicht entgegen, sofern sich die beschriebenen körperlichen Sachen in der Gewahrsame des Abgabenschuldners befinden und nach dessen Angaben beschrieben werden.
 (2) In das Protokoll ist die Erklärung aufzunehmen, daß die verzeichneten Gegenstände zugunsten der vollstreckbaren Abgabenforderung in Pfändung genommen wurden. Die Abgabenforderung ist im Protokolle nach Kapital und Nebengebühren unter Bezugnahme auf den Exekutionstitel anzugeben. Die Pfändung kann nur für eine ziffermäßig bestimmte Geldsumme stattfinden; ziffermäßige Angabe der vom Abgabenschuldner zu leistenden Nebengebühren ist nicht notwendig.
 (3) Behaupten dritte Personen bei der Pfändung an den im Protokolle verzeichneten Sachen solche Rechte, welche die Vornahme der Vollstreckung unzulässig machen würden, so sind diese Ansprüche im Pfändungsprotokoll anzumerken.
 (4) Von dem Vollzuge der Pfändung ist der Abgabenschuldner in Kenntnis zu setzen, es sei denn, daß er bei der Pfändung anwesend oder vertreten war oder daß ihm eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird [§ 42, Abs. (2)].
 (5) Das Pfändungsprotokoll ist dem Finanzamt vorzulegen.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12051705","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
+
+§ 31a. Der Abgabenschuldner hat dem Vollstrecker über dessen Aufforderung am Vollzugsort ein Vermögensverzeichnis vorzulegen und zu unterfertigen, wenn der Vollzug erfolglos geblieben ist, weil beim Abgabenschuldner keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zugunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder welche von dritten Personen in Anspruch genommen werden; § 47 Abs. 2 EO ist anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042268","since":"1950-01-01"} -->
@@ -464,24 +476,26 @@ geboten ist.
 (4) Ein Übereinkommen, wodurch einer Forderung bei ihrer Begründung oder später die Eigenschaft einer Forderung anderer Art beigelegt wird, um sie ganz oder teilweise der Vollstreckung oder der Veranschlagung bei Berechnung des der Vollstreckung unterliegenden Teiles von Gesamtbezügen zu entziehen, ist ohne rechtliche Wirkung.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12042301","since":"1950-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR12051711","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **Pfändung.**
-§ 65. (1) Die Vollstreckung auf Geldforderungen des Abgabenschuldners erfolgt mittels Pfändung derselben. Sofern nicht die Bestimmung des § 67 zur Anwendung kommt, geschieht die Pfändung dadurch, daß das Finanzamt dem Drittschuldner verbietet, an den Abgabenschuldner zu bezahlen. Zugleich ist dem Abgabenschuldner selbst jede Verfügung über seine Forderung sowie über das für dieselbe etwa bestellte Pfand und insbesondere die Einziehung der Forderung zu untersagen.
+§65. (1) Die Vollstreckung auf Geldforderungen des Abgabenschuldners erfolgt mittels Pfändung derselben. Im Pfändungsbescheid sind die Höhe der Abgabenschuld und der Gebühren und Auslagenersätze (§26) anzugeben. Sofern nicht die Bestimmung des §67 zur Anwendung kommt, geschieht die Pfändung dadurch, daß das Finanzamt dem Drittschuldner verbietet, an den Abgabenschuldner zu bezahlen. Zugleich ist dem Abgabenschuldner selbst jede Verfügung über seine Forderung sowie über das für dieselbe etwa bestellte Pfand und insbesondere die Einziehung der Forderung zu untersagen. Ihm ist aufzutragen, bei beschränkt pfändbaren Geldforderungen unverzüglich dem Drittschuldner allfällige Unterhaltspflichten und das Einkommen der Unterhaltsberechtigten bekanntzugeben.
 (2) Sowohl dem Drittschuldner wie dem Abgabenschuldner ist hiebei mitzuteilen, daß die Republik Österreich an der betreffenden Forderung ein Pfandrecht erworben hat. Die Zustellung des Zahlungsverbotes ist zu eigenen Handen vorzunehmen.
 (3) Die Pfändung ist mit Zustellung des Zahlungsverbotes an den Drittschuldner als bewirkt anzusehen.
-(4) Der Drittschuldner kann das Zahlungsverbot anfechten.
+(4) Der Drittschuldner kann das Zahlungsverbot anfechten oder beim Finanzamt die Unzulässigkeit der Vollstreckung nach den darüber bestehenden Vorschriften geltend machen.
 (5) Ein für die gepfändete Forderung bestelltes Handpfand kann in Verwahrung genommen werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12042302","since":"1950-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR12051712","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
-§ 66. Wird auf eine Geldforderung Vollstreckung geführt, die dem Abgabenschuldner wider die Republik Österreich oder einen unter öffentlicher Verwaltung stehenden Fonds gebührt, so ist das Zahlungsverbot der Behörde, die zur Anweisung der betreffenden Zahlung berufen ist, und auch dem Organe (Kasse oder Rechnungsdepartement, Rechnungsabteilung), das zur Liquidierung der dem Abgabenschuldner gebührenden Zahlung berufen ist, zuzustellen. Mit der Zustellung des Zahlungsverbotes an die anweisende Behörde ist die Pfändung als bewirkt anzusehen. Inwiefern das liquidierende Organ infolge eines empfangenen Zahlungsverbotes die Auszahlung fälliger Beträge an den Abgabenschuldner vorläufig zurückzuhalten befugt ist, bestimmt sich nach den dafür bestehenden Vorschriften.
+§ 66. Wird auf eine Geldforderung Vollstreckung geführt, die dem Abgabenschuldner wider die Republik Österreich oder einen unter öffentlicher Verwaltung stehenden Fonds (Anm. 1) gebührt, so ist das Zahlungsverbot der Stelle, die zur Anweisung der betreffenden Zahlung berufen ist, und auch dem Organe (Kasse oder Rechnungsdepartement, Rechnungsabteilung), das zur Liquidierung der dem Abgabenschuldner gebührenden Zahlung berufen ist, zuzustellen. Mit der Zustellung des Zahlungsverbotes an die anweisende Stelle ist die Pfändung als bewirkt anzusehen. Inwiefern das liquidierende Organ infolge eines empfangenen Zahlungsverbotes die Auszahlung fälliger Beträge an den Abgabenschuldner vorläufig zurückzuhalten befugt ist, bestimmt sich nach den dafür bestehenden Vorschriften.
+(________
+Anm. 1: Die Novellierungsanweisung des Z 14 erster Halbsatz, BGBl. Nr. 457/1992 konnte nicht eingearbeitet werden und lautet: „14. In § 66 werden die Worte „einen unter Verwaltung stehenden Fonds“ gegen die Worte „gegen eine juristische Person des öffentlichen Rechts“ ausgetauscht;“)
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12042303","since":"1950-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR12051713","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
-§ 67. (1) Die Pfändung von Forderungen aus Wechseln und anderen Papieren, welche durch Indossament übertragen werden können, sowie von Forderungen aus nicht indossablen Schecks, kaufmännischen Anweisungen und Verpflichtungsscheinen und aus Einlagebüchern von Banken, Spar- und Vorschußkassen sowie aus Lebensversicherungspolizzen, die auf den Inhaber oder Überbringer lauten, wird dadurch bewirkt, daß der Vollstrecker diese Papiere zufolge Auftrages des Finanzamtes unter Aufnahme eines Pfändungsprotokolls an sich nimmt und beim Finanzamt erlegt.
+§ 67. (1) Die Pfändung von Forderungen aus indossablen Papieren, aus Sparurkunden sowie solchen, deren Geltendmachung sonst an den Besitz des über die Forderung errichteten Papieres gebunden ist, wird dadurch bewirkt, daß der Vollstrecker diese Papiere zufolge Auftrages des Finanzamts unter Aufnahme eines Pfändungsprotokolls (§ 31) an sich nimmt und beim Finanzamt erlegt.
 (2) Für eine spätere Pfändung derselben Forderung gilt die Bestimmung des § 32.
 (3) Präsentationen, Protesterhebungen, Notifikationen und sonstige Handlungen zur Erhaltung oder Ausübung der Rechte aus den in Abs. (1) bezeichneten Papieren sind, insolange das Papier beim Finanzamt erliegt, zufolge Ermächtigung des Finanzamtes durch den Vollstrecker an Stelle des Abgabenschuldners vorzunehmen. Die Ermächtigung, solche Handlungen mit Rechtswirksamkeit vorzunehmen, kann dem Vollstrecker von Amts wegen oder auf Antrag des Abgabenschuldners erteilt werden.
 (4) Insbesondere kann der Vollstrecker vom Finanzamt, falls Gefahr im Verzuge ist, ermächtigt werden, die fällige Forderung aus einem derartigen beim Finanzamt erliegenden Papier einzuziehen. Die eingehenden Beträge sind beim Finanzamt zu hinterlegen; das für die Republik Österreich an der Forderung begründete Pfandrecht erstreckt sich auf diese Forderungseingänge.
@@ -495,11 +509,11 @@ geboten ist.
 (3) Ein Pfandrecht wird auch dann begründet, wenn eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung zwar nicht im Zeitpunkt der Zustellung des Zahlungsverbotes, aber innerhalb von drei Jahren danach den unpfändbaren Betrag überschreitet.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12042305","since":"1950-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR12051715","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 § 69. (1) Wird zu verschiedenen Zeiten die Pfändung derselben Forderung erwirkt, so ist für die Beurteilung der Priorität der hiedurch erworbenen Rechte bei Forderungen aus den im § 67 bezeichneten Papieren der Zeitpunkt maßgebend, in dem das Papier vom Vollstrecker in Verwahrung genommen oder die spätere Pfändung auf dem bereits vorhandenen Pfändungsprotokolle angemerkt wurde.
-(2) In allen übrigen Fällen richtet sich die Rangordnung der Pfandrechte nach dem Zeitpunkte, in welchem die zugunsten der einzelnen Forderungen erlassenen Zahlungsverbote an den Drittschuldner oder bei Forderungen an die Republik Österreich oder einen unter öffentlicher Verwaltung stehenden Fonds an die Behörde gelangt sind, welche zur Anweisung der betreffenden Zahlung berufen ist.
-(3) Erfolgt die Besitznahme der im Abs. (1) bezeichneten Papiere gleichzeitig zugunsten mehrerer Forderungen oder kommen mehrere Zahlungsverbote dem Drittschuldner am nämlichen Tage zu, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Bei Unzulänglichkeit des gepfändeten Anspruches sind sodann die zu vollstreckenden Forderungen samt Nebengebühren nach Verhältnis ihrer Gesamtbeträge zu berichtigen.
+(2) In allen übrigen Fällen richtet sich die Rangordnung der Pfandrechte nach dem Zeitpunkte, in welchem die zugunsten der einzelnen Forderungen erlassenen Zahlungsverbote an den Drittschuldner oder bei Forderungen an die Republik Österreich oder gegen eine andere juristische Person des öffentlichen Rechts an die Stelle gelangt sind, welche zur Anweisung der betreffenden Zahlung berufen ist.
+(3) Erfolgt die Besitznahme der im Abs. 1 bezeichneten Papiere gleichzeitig zugunsten mehrerer Forderungen oder kommen mehrere Zahlungsverbote dem Drittschuldner oder bei Forderungen gegen eine juristische Person des öffentlichen Rechts der anweisenden Stelle am nämlichen Tage zu, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Bei Unzulänglichkeit des gepfändeten Anspruchs sind sodann die zu vollstreckenden Forderungen samt Nebengebühren nach Verhältnis ihrer Gesamtbeträge zu berichtigen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12051716","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
@@ -519,12 +533,12 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 457/1992)
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12042307","since":"1950-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR12051717","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **Überweisung.**
 § 71. (1) Die gepfändete Geldforderung ist der Republik Österreich nach Maßgabe des für sie begründeten Pfandrechtes unter Bedachtnahme auf § 73 zur Einziehung zu überweisen. Wenn an den Drittschuldner ein Auftrag im Sinne des § 70 erging, ist mit der Überweisung bis zum Ablaufe der Äußerungsfrist zu warten.
-(2) Gründet sich die Forderung auf ein durch Indossament übertragbares Papier oder ist sonst deren Geltendmachung an den Besitz des über die Forderung errichteten Papiers gebunden, so ist die Überweisung nur im Gesamtbetrage der gepfändeten Forderung zulässig. Dasselbe gilt, wenn die gepfändete Forderung aus anderen Gründen in Ansehung der Übertragung oder Geltendmachung nicht teilbar ist.
-(3) Die Überweisung geschieht durch Zustellung des Überweisungsbescheides an den Drittschuldner, bei Forderungen aus indossablen Papieren aber, sowie bei Forderungen, deren Geltendmachung sonst an den Besitz des über die Forderung errichteten Papieres gebunden ist, durch Übergabe des mit der erforderlichen schriftlichen Übertragungserklärung versehenen Papieres. Diese Übertragungserklärung ist vom Finanzamt oder in dessen Auftrag vom Vollstrecker abzugeben.
+(2) Gründet sich die Forderung auf ein durch Indossament übertragbares Papier, auf eine Sparurkunde oder ist sonst deren Geltendmachung an den Besitz des über die Forderung errichteten Papiers gebunden, so ist die Überweisung nur im Gesamtbetrag der gepfändeten Forderung zulässig. Dasselbe gilt, wenn die gepfändete Forderung aus anderen Gründen in Ansehung der Übertragung oder Geltendmachung nicht teilbar ist.
+(3) Die Überweisung geschieht durch Zustellung des Überweisungsbescheides an den Drittschuldner, bei Forderungen aus indossablen Papieren aber, bei Forderungen aus einer Sparurkunde sowie bei Forderungen, deren Geltendmachung sonst an den Besitz des über die Forderung errichteten Papieres gebunden ist, durch Übergabe des mit der erforderlichen schriftlichen Übertragungserklärung versehenen Papiers. Diese Übertragungserklärung ist vom Finanzamt oder in dessen Auftrag vom Vollstrecker abzugeben.
 (4) Der Abgabenschuldner hat die zur Geltendmachung der überwiesenen Forderung nötigen Auskünfte zu erteilen und die über die Forderung vorhandenen Urkunden herauszugeben.
 
 ## § 72
@@ -689,6 +703,13 @@ II. TEIL.
 
 § 90. (1) Der Zeitpunkt des Inkrafttretens der §§ 1 bis 89 dieses Bundesgesetzes wird durch Verordnung des Bundesministeriums für Finanzen bestimmt.
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
+
+## § 90a
+<!-- {"label":"§ 90a","id":"NOR12051719","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
+
+§ 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
+(3) Vollstreckungsverfahren, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 457/1992 anhängig sind, sind nach den Vorschriften dieses Bundesgesetzes weiterzuführen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
