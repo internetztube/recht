@@ -159,7 +159,7 @@ Die §§ 45, 46, 48, 49, 66, 67, 72 und 73 LBDG 1997 sind sinngemäß anzuwenden
 (3) Die Gemeinde, in welcher regelmäßig Ordinationen gemäß Abs. 1 abgehalten werden, hat die hiezu erforderlichen Ordinationsräume beizustellen, diese in einem solchen Zustand zu halten, daß sie den hygienischen Anforderungen entsprechen, sowie den Aufwand für sämtliche damit verbundenen Kosten zu tragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40002044","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 14","id":"LBG40005218","since":"2005-01-01","amended_by":"LGBl. Nr. 36/2005"} -->
 
 **§ 14**
 **Bezüge**
@@ -167,7 +167,7 @@ Die §§ 45, 46, 48, 49, 66, 67, 72 und 73 LBDG 1997 sind sinngemäß anzuwenden
 (2) Das monatliche Entgelt erhöht sich bis zur Vollendung des 35. Dienstjahres für je fünf für die Vorrückung anrechenbare Dienstjahre um 14 v.H. des monatlichen Entgeltes gemäß Abs. 1.
 (3) Die Vorrückung gemäß Abs. 2 findet an dem auf die Vollendung des fünfjährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die fünfjährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
 (4) Außer dem monatlichen Entgelt gebührt dem Gemeindearzt für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 v.H. des monatlichen Entgeltes, das ihm für den Monat der Entrichtung zusteht. Steht ein Gemeindearzt während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen monatlichen Entgeltes, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Die Sonderzahlung ist für das erste Kalendervierteljahr am 1. März und für die folgenden Kalendervierteljahre am 1. Juni, 1. September und 1. Dezember zu entrichten.
-(5) Ergeben sich bei der Ermittlung des Auszahlungsbetrags Beträge, die nicht durch 10 Cent teilbar sind, so sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
+(5) Auszahlungsbeträge oder einzelne Bestandteile der Bezüge sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (6) Der Anspruch auf das monatliche Entgelt und auf die Sonderzahlung endet mit Ablauf des Monates, in dem der Gemeindearzt aus dem Dienststand ausscheidet.
 
 ## § 15
