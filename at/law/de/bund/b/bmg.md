@@ -654,7 +654,7 @@ Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Verm
 Angelegenheiten der militärischen Stiftungen und Fonds. Verwaltung der Heeres-Land- und Forstwirtschaft Allentsteig.
 
 ## Anl. 2i
-<!-- {"label":"Anl. 2i","id":"NOR12011938","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"Anl. 2i","id":"NOR12012329","since":"1988-03-04","amended_by":"BGBl. Nr. 125/1988"} -->
 
 Anlage zu § 2
 -------------
@@ -672,7 +672,7 @@ Dazu gehören insbesondere auch:
 Qualitätsklassenregelungen, Pflanzenzucht- und Saatgutwesen. Importausgleich; Absatz- und Verwertungsmaßnahmen. Zollbestätigungsverkehr.
 Vorratshaltung.
 - 4. Regelung der Ein- und Ausfuhr.
-  - a) von Waren, die Gegenstand der Urproduktion der heimischen Landwirtschaft sind, sowie von Fleisch- und Fleischwaren, Mehl und Grieß, Milchpulver, Butter, Käse und sonstigen Erzeugnissen der Milchwirtschaft, Weinen, Futtermittelzubereitungen sowie
+  - a) von Waren, die Gegenstand der Urproduktion der heimischen Landwirtschaft sind, sowie von Fleisch und Fleischwaren, Mehl und Grieß, Milchpulver, Butter, Käse und sonstigen Erzeugnissen der Milchwirtschaft, Weinen, Futtermittelzubereitungen sowie
   - b) hinsichtlich phytosanitärer Belange.
 - 5. Weinrecht und Weinaufsicht.
 - 6. Angelegenheiten der Bodenreform und der Agrarbehörden; Verkehr mit land- und forstwirtschaftlichen Grundstücken; Entschuldung der Land- und Forstwirtschaft.
