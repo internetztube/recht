@@ -55,7 +55,7 @@ wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem L
 (8) Die Lehrer sind nach Möglichkeit im vollen Ausmaß ihrer Lehrverpflichtung zur Unterrichtserteilung heranzuziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12103802","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
+<!-- {"label":"§ 3","id":"NOR12104818","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -63,10 +63,10 @@ wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem L
 - c) Dienstzulagengruppe III 14 Wochenstunden,
 - d) Dienstzulagengruppe II 16 Wochenstunden,
 - e) Dienstzulagengruppe I 18 Wochenstunden der Lehrverpflichtungsgruppe III.
-(2) Leiter von berufsbildenden höheren Schulen und der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V, deren Dienstzulage gemäß § 57 Abs. 6 des Gehaltsgesetzes 1956 erhöht ist, ferner Leiter von Pädagogischen und Berufspädagogischen Akademien sind von der Unterrichtserteilung befreit.
+(2) Leiter von berufsbildenden höheren Schulen und der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, deren Dienstzulage gemäß § 57 Abs. 6 des Gehaltsgesetzes 1956 erhöht ist, ferner Leiter von Pädagogischen und Berufspädagogischen Akademien sind von der Unterrichtserteilung befreit.
 (3) Soweit es erhöhte Verwaltungsaufgaben der Schule erfordern, kann das zuständige Bundesministerium für Leiter, deren Lehrverpflichtungsausmaß sich nach Abs. 1 richtet, eine Herabsetzung des Ausmaßes der Lehrverpflichtung oder Befreiung von der Lehrverpflichtung verfügen.
 (4) Das Ausmaß der Lehrverpflichtung der Direktor-Stellvertreter und der Erziehungsleiter an Höheren Internatsschulen des Bundes vermindert sich um 14 Wochenstunden der Lehrverpflichtungsgruppe III.
-(5) Das Ausmaß der Lehrverpflichtung der Fachvorstände an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen mit Ausnahme der Fachschulen für Bekleidungsgewerbe sowie an der Höheren technischen Bundeslehranstalt und Bundeshandelsschule Wien V vermindert sich um je eine Wochenstunde der Lehrverpflichtungsgruppe I für jede ihnen unterstehende Klasse, höchstens jedoch um 14 Wochenstunden der Lehrverpflichtungsgruppe I.
+(5) Das Ausmaß der Lehrverpflichtung der Fachvorstände an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen mit Ausnahme der Fachschulen für Bekleidungsgewerbe sowie an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III vermindert sich um je eine Wochenstunde der Lehrverpflichtungsgruppe I für jede ihnen unterstehende Klasse, höchstens jedoch um 14 Wochenstunden der Lehrverpflichtungsgruppe I.
 (6) Das Ausmaß der Lehrverpflichtung der Fachvorstände, die nicht unter Abs. 5 fallen, vermindert sich um zwei Wochenstunden der Lehrverpflichtungsgruppe V und zusätzlich um je eine Wochenstunde der Lehrverpflichtungsgruppe V für jede ihnen unterstehende Klasse, höchstens jedoch um 18 Wochenstunden der Lehrverpflichtungsgruppe V.
 (7) Abteilungsvorstände von Pädagogischen Akademien eingegliederten Übungsschulen sind von der Unterrichtserteilung befreit. Sie sind jedoch verpflichtet,
 -------------------------------------------------------------------
@@ -94,10 +94,10 @@ Bei Abteilungsvorständen, die zwei oder mehrere Abteilungen an Berufspädagogis
 - 2. der Dienstzulagengruppe II zugewiesen ist, bis zum Ausmaß von drei Wochenstunden,
 - 3. einer der Dienstzulagengruppen III bis V zugewiesen ist, bis zum Ausmaß von fünf Wochenstunden
 keine Vergütung. Für Abteilungsleiter, die gleichzeitig mit der Leitung des Pädagogischen Institutes betraut sind, vermindert sich die in Z 2 und 3 angeführte Stundenzahl auf eine Wochenstunde.
-(12) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an den Bildungsanstalten für Kindergärtnerinnen beträgt die nachstehend angeführte Anzahl von Wochenstunden der Lehrverpflichtungsgruppe III:
+(12) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an den Bildungsanstalten für Kindergartenpädagogik beträgt die nachstehend angeführte Anzahl von Wochenstunden der Lehrverpflichtungsgruppe III:
 -------------------------------------------------------------------
 Gruppenanzahl! Klassenanzahl an Bildungsanstalten für
-des Übungs- ! Kindergärtnerinnen
+des Übungs- ! Kindergartenpädagogik
 kindergartens!-----------------------------------------------------
 (-horts) ! bis 6 Klassen ! 7 bis 10 Klassen ! ab 11 Klassen
 -------------!-----------------------------------------------------
@@ -106,7 +106,8 @@ Gruppen ! Wochenstunden
 bis 3 ! 8 ! 7 ! 6
 -------------!-----------------!--------------------!---------------
 4 und mehr ! 7 ! 6 ! 5
-(13) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern vermindert sich um
+(13) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an den Bildungsanstalten für Erzieher beträgt elf, an Instituten für Heimerziehung zehn Wochenstunden der Lehrverpflichtungsgruppe III.
+(14) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern vermindert sich um
 - 1. 8 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsvorstand Kurse in der Dauer von nicht mehr als 150 Kurstagen zu betreuen hat,
 - 2. 9 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsvorstand Kurse in der Dauer von nicht mehr als 200 Kurstagen zu betreuen hat,
 - 3. 11 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsvorstand Kurse in der Dauer von nicht mehr als 250 Kurstagen zu betreuen hat,
@@ -146,7 +147,7 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 (3) Eine im öffentlichen Interesse gewährte Lehrpflichtermäßigung ist mit einer anteiligen Minderung der Bezüge höchstens bis zum Ausmaß der Vertretungskosten zu verbinden, wenn und soweit der Lehrer aus der Tätigkeit, die zur Lehrpflichtermäßigung Anlaß gab, Einkünfte bezieht; hievon kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nur aus wichtigen öffentlichen Interessen abgegangen werden. Das Ausmaß der Vertretungskosten ist nach dem Entgelt eines Vertragslehrers der der Verwendungsgruppe des vertretenen Lehrers entsprechenden Entlohnungsgruppe des Entlohnungsschemas II L zu berechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12095178","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+<!-- {"label":"§ 9","id":"NOR12104819","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
@@ -157,6 +158,14 @@ Einrechnung von Nebenleistungen
 - d) als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist;
 - e) als eine Wochenstunde der Lehrverpflichtungsgruppe V die Tätigkeit als Sicherheitstechniker an technischen und gewerblichen mitleren und höheren Schulen;
 - f) für Lehrer an allgemeinbildenden Übungsschulen abweichend von lit. a und b als eine Wochenstunde der Lehrverpflichtungsgruppe VI die in der Anlage 9 angeführten Nebenleistungen.
+(2a) Die Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern'' eingerichteten Schulbibliothek an allgemeinbildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemeinbildende höhere Schule angehört, wird in nachstehendem
+Ausmaß in die Lehrverpflichtung eingerechnet:
+- 1. als sechs Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse I (bis 600
+Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
+- 2. als siebeneinhalb Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse II (über 600 Schüler, rund 7500 Bände, wöchentliche Öffnungszeit: elf Stunden),
+- 3. als neun Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
+An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1,2 oder 3 unzulässig.
+(2b) Eine Bestellung zur Unterstützung des Schulleiters (Abs. 2 lit. d) ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstände vorgesehen sind. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig.
 (3) Inwieweit Nebenleistungen, die vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und durch Abs. 1 und 2 nicht erfaßt sind, in die Lehrerverpflichtung eingerechnet werden, hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen unter Bedachtnahme auf die daraus erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in Abs. 1 und 2 angeführten Leistungen allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 (4) Für Lehrer der Verwendungsgruppe L PA finden die Abs. 1 bis 3 keine Anwendung.
 (5) Auf Klassenlehrer an allgemeinbildenden Übungsschulen findet Abs. 1 keine Anwendung.
@@ -507,7 +516,7 @@ Lehrverpflichtungsgruppe II
 - 32. Wirtschaftsmathematik an Abiturientenlehrgängen an Handelsakademien und Abiturientenlehrgängen für Berufstätige an Handelsakademien.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12095186","since":"1971-09-01","amended_by":"BGBl. Nr. 228/1972"} -->
+<!-- {"label":"Anl. 3","id":"NOR12105358","since":"1990-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 **Anlage 3**
 Lehrverpflichtungsgruppe III
@@ -777,7 +786,7 @@ Lehrverpflichtungsgruppe III
 - 264. Zoologie an höheren land- und forstwirtschaftlichen Lehranstalten und an Bundesförsterschulen.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12095187","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+<!-- {"label":"Anl. 4","id":"NOR12105359","since":"1990-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 Anlage 4
 ------------
