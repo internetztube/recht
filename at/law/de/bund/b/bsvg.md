@@ -242,6 +242,16 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 (2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der gemäß Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR40006082","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Übertragung und Verpfändung von Leistungsansprüchen**
+§ 61. (1) Die Ansprüche auf Geldleistungen nach diesem Bundesgesetz können unbeschadet der Bestimmungen des Abs. 3 rechtswirksam nur in folgenden Fällen übertragen oder verpfändet werden:
+- 1. zur Deckung von Vorschüssen, die dem Anspruchsberechtigten von Sozialversicherungsträgern oder von einem Träger der Sozialhilfe auf Rechnung der Versicherungsleistung nach deren Anfall, jedoch vor deren Flüssigmachung gewährt wurden;
+- 2. zur Deckung von gesetzlichen Unterhaltsansprüchen gegen den Anspruchsberechtigten mit der Maßgabe, daß § 291b EO sinngemäß anzuwenden ist.
+(2) Der Anspruchsberechtigte kann mit Zustimmung des Versicherungsträgers seine Ansprüche auf Geldleistungen auch in anderen als den im Abs. 1 angeführten Fällen ganz oder teilweise rechtswirksam übertragen; der Versicherungsträger darf die Zustimmung nur erteilen, wenn die Übertragung im Interesse des Anspruchsberechtigten oder seiner nahen Angehörigen gelegen ist.
+(3) Die nicht auf Geldleistungen gerichteten Ansprüche sowie die Anwartschaften nach diesem Bundesgesetz können weder übertragen noch verpfändet werden.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40006083","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
@@ -253,16 +263,6 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
 § 65. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tag der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
-
-## § 70
-<!-- {"label":"§ 70","id":"NOR40006091","since":"1979-01-01"} -->
-
-**Hilflosenzuschuß**
-§ 70. (1) Beziehern einer Pension, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt zu der Pension ein Hilflosenzuschuß. Zu einer Waisenpension wird der Hilflosenzuschuß frühestens ab dem Zeitpunkt gewährt, in dem die Waise das 14. Lebensjahr vollendet hat.
-(2) Der Hilflosenzuschuß gebührt im halben Ausmaß der Pension, jedoch mindestens 1608 S und höchstens 2207 S monatlich; an die Stelle des Betrages von 1608 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag. An die Stelle des Betrages von 2207 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem um 0,5 erhöhten halben Anpassungsfaktor (§ 45) vervielfachte Betrag. Bei der Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse außer Betracht.
-(3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
-(4) Treffen mehrere Pensionsansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Pensionsansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Pensions(Renten)ansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe Vollrente aus der gesetzlichen Unfallversicherung höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
-(5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Pensions(Renten)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40006093","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
