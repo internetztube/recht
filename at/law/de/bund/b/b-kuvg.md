@@ -2441,6 +2441,18 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 in Verbindung mit § 460 Abs. 3a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen.
 (3) § 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 in Verbindung mit § 460 Abs. 4a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen; eine solche Neubestellung darf erst dann vorgenommen werden, wenn die bereits vor dem 1. Jänner 2004 bestellten ständigen StellvertreterInnen des (der) leitenden Angestellten und des leitenden Arztes (der leitenden Ärztin) aus ihrer Funktion ausgeschieden sind.
 
+## § 211
+<!-- {"label":"§ 211","id":"NOR40062240","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
+
+**Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 156/2004**
+§ 211. (1) § 65 Abs. 2a, 4 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
+(2) Die §§ 20 Abs. 1 sowie 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. Dezember 2008 außer Kraft. Mit Ablauf des 31. Dezember 2008 treten die genannten Bestimmungen in der am 31. Dezember 2004 in Geltung gestandenen Fassung wieder in Kraft.
+(3) § 64 Abs. 3 vierter und fünfter Satz tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
+(4) Im Jahr 2005 beträgt für Versicherte nach § 1 Abs. 1 Z 7, 12 und 14 lit. b
+- 1. abweichend von § 20 Abs. 1 der Prozentsatz 6,65, wobei abweichend von § 22 auf den Versicherten/die Versicherte 3,7% und auf den Dienstgeber/die Dienstgeberin 2,95% entfallen, und
+- 2. abweichend von § 20 Abs. 2 der Prozentsatz 0,3,
+wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 2004 eingetreten ist und nach §§ 41 Abs. 2 oder 41a Pensionsgesetz 1965 oder inhaltlich entsprechenden Rechtsvorschriften keine Anpassung und dadurch auch keine Erhöhung der Beitragsgrundlage erfolgt ist.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
