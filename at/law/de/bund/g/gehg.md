@@ -4536,7 +4536,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12110724","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 161","id":"NOR12110991","since":"1995-12-16","amended_by":"BGBl. Nr. 820/1995"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4586,6 +4586,16 @@ Inkrafttreten
 - 2. § 20b Abs. 3 und § 113 Abs. 8 mit 1. Mai 1995,
 - 3. § 13 Abs. 10 mit 1. Jänner 1996,
 - 4. § 157a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
+(16) Es treten in Kraft:
+- 1. § 28 Abs. 1, § 36 Abs. 11 Z 2, § 39 Abs. 6 und 7, § 72 Abs. 1, § 80 Abs. 5 und 6, § 85 Abs. 1, § 89 Abs. 1 und § 97 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1996,
+  - 2. a) § 30 Abs. 1 in der Fassung des Art. II Z 2,
+  - b) § 74 Abs. 1 in der Fassung des Art. II Z 7,
+  - c) § 91 Abs. 1 in der Fassung des Art. II Z 12
+des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1996,
+  - 3. a) § 30 Abs. 1 in der Fassung des Art. II Z 3,
+  - b) § 74 Abs. 1 in der Fassung des Art. II Z 8,
+  - c) § 91 Abs. 1 in der Fassung des Art. II Z 13
+des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1997.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
