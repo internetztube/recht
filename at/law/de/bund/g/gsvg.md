@@ -1132,7 +1132,7 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 - 3. deren Beitragsschuld gemäß § 35 Abs. 7 gestundet ist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40011997","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 86","id":"NOR40022541","since":"2001-03-01","amended_by":"BGBl. I Nr. 35/2001"} -->
 
 **Kostenbeteiligung**
 § 86. (1) Für die vom Versicherungsträger gewährten Sachleistungen mit Ausnahme der Anstaltspflege hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, 20 vH der dem Versicherungsträger erwachsenden Kosten als Kostenanteil zu ersetzen. Die Satzung kann bei der Erbringung der Leistungen für Kieferregulierungen, skelettierte Metallprothesen und Vollmetallkronen an Klammerzähnen bei Teilprothesen anstelle der 20%igen Kostenbeteiligung höhere Zuzahlungen durch den Versicherten vorsehen.
@@ -1211,26 +1211,6 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
 (2) Besondere Untersuchungen, ambulant durchzuführende Operationen und Behandlungen sowie physikalische Heilbehandlung werden auch durch Krankenanstalten, die durch Landesfonds finanziert werden (landesfondsfinanzierte Krankenanstalten) und Kuranstalten gewährt.
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
-
-## § 91a
-<!-- {"label":"§ 91a","id":"NOR40015880","since":"2001-01-10"} -->
-
-**Behandlungsbeitrag-Ambulanz**
-§ 91a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
-- 1. in Krankenanstalten, die über Landesfonds finanziert werden,
-- 2. in bettenführenden Vertragskrankenanstalten,
-- 3. in eigenen Einrichtungen der Versicherungsträger (mit Ausnahme der Sonderkrankenanstalten für Rehabilitation und der Ambulatorien für physikalische Medizin), soweit es sich nicht um eine Rehabilitationsmaßnahme oder Jugendlichen- oder Vorsorge-(Gesunden-)Untersuchung handelt,
-ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechender Überweisungsschein vor, so beträgt der Behandlungsbeitrag 150 S, sonst 250 S. Der Behandlungsbeitrag darf pro Versicherten (Angehörigen) 1 000 S im Kalenderjahr nicht übersteigen. Er ist einmal im Kalenderjahr einzuheben.
-(2) Der Behandlungsbeitrag darf nicht eingehoben werden
-- 1. in medizinischen Notfällen (Abs. 3),
-- 2. in Fällen der Befundung und Begutachtung nach § 22 Abs. 3 zweiter Halbsatz KAG,
-- 3. für Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 ASVG von der Rezeptgebühr befreit sind,
-- 4. für Personen, die Leistungen aus dem Versicherungsfall der Mutterschaft in Anspruch nehmen,
-- 5. für Personen, die Teile des Körpers nach § 80 Abs. 2 oder Blut(plasma) spenden,
-- 6. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb der Krankenanstalt (eigenen Einrichtung) in angemessener Entfernung vom Wohnort des (der) Versicherten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
-Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
-(3) Ein medizinischer Notfall liegt vor, wenn Lebensgefahr besteht oder wenn die ambulante Behandlung unmittelbar eine stationäre Behandlung nach sich zieht.
-(4) Das Nähere über die Fälle, in denen nach den Abs. 2 und 3 kein Behandlungsbeitrag eingehoben werden darf, wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen geregelt.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40011999","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
