@@ -321,12 +321,12 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (6) Das Recht auf Festsetzung der Grundsteuer verjährt spätestens dann, wenn seit der Entstehung des Abgabenanspruches (§ 28 a) fünfzehn Jahre verstrichen sind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12048897","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
+<!-- {"label":"§ 29","id":"NOR12054926","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 ABSCHNITT III.
 Entrichtung der Grundsteuer.
 **Fälligkeit**
-§29. (1) Die Grundsteuer wird am 15. Feber, 15.Mai, 15.August und 15.November zu je einem Viertel ihres Jahresbetrages fällig. Abweichend hievon wird die Grundsteuer am 15.Mai mit ihrem Jahresbetrag fällig, wenn dieser 400 Schilling nicht übersteigt.
+§29. (1) Die Grundsteuer wird am 15. Feber, 15.Mai, 15.August und 15.November zu je einem Viertel ihres Jahresbetrages fällig. Abweichend hievon wird die Grundsteuer am 15.Mai mit ihrem Jahresbetrag fällig, wenn dieser 1000 Schilling nicht übersteigt.
 (2) Wird der Jahresbetrag im Laufe eines Kalenderjahres durch einen neuen Steuerbescheid geändert, so bleiben bereits fällig gewordene Beträge (Abs.1) unverändert. Ferner dürfen der innerhalb eines Monates ab Bekanntgabe des neuen Steuerbescheides fällig werdende Betrag sowie der am 15.August fällig werdende Vierteljahresbetrag, sofern die Bekanntgabe des neuen Steuerbescheides nicht spätestens am 8.Juli erfolgt, nicht erhöht werden. Der Unterschiedsbetrag ist anläßlich der der Änderung nächstfolgenden Vierteljahresfälligkeit (Abs.1), in den Fällen des zweiten Satzes anläßlich der der Änderung zweitfolgenden Vierteljahresfälligkeit auszugleichen. Die Termine der Vierteljahresfälligkeiten gelten auch für den Ausgleich bei Jahresbeträgen, die 400 Schilling nicht übersteigen. Unterschiedsbetrag ist die Differenz zwischen der Summe der von der Änderung nicht berührten Beträge und der Summe jener Beträge, die sich gemäß Abs.1 unter Zugrundelegung des neu festgesetzten Jahresbetrages zu den gleichen Terminen ergeben. Bei einer Erhöhung des Jahresbetrages nach dem 15.Oktober des laufenden Jahres ist der Unterschiedsbetrag innerhalb eines Monates ab Bekanntgabe des diesbezüglichen Bescheides zu entrichten. Bei einer Herabsetzung des Jahresbetrages nach dem 15.November des laufenden Jahres ist der Unterschiedsbetrag gutzuschreiben.
 (3) Wird durch einen Bescheid auch der Jahresbetrag für abgelaufene Kalenderjahre geändert oder erstmalig festgesetzt, so ist eine sich daraus ergebende Nachzahlung innerhalb eines Monates ab Bekanntgabe des Steuerbescheides zu entrichten.
 
@@ -339,7 +339,7 @@ Entrichtung der Grundsteuer.
 (3) Wird der Hebesatz (§ 27) in jenem Kalenderjahr, in dem die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge gemäß § 20 Abs. 3 wirksam werden, um mehr als 10 vH des zuletzt festgesetzten Hebesatzes geändert, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Bekanntgabe des neuen Steuerbescheides.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12042566","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+<!-- {"label":"§ 31","id":"NOR12054927","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 ABSCHNITT IV.
 **Übergangs- und Schlußbestimmungen.**
@@ -349,6 +349,7 @@ Rechtsvorschriften.
 (2) Soweit die Grundsteuer im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zur Gänze von den Finanzämtern verwaltet wird, obliegt für die Kalenderjahre 1956 und 1957 die Verwaltung der Grundsteuer im bisherigen Umfang weiterhin den Finanzämtern.
 (3) Die in diesem Bundesgesetz nicht enthaltenen Vorschriften auf dem Gebiete der Grundsteuer sind unbeschadet der Bestimmungen des Abs.4 letztmalig für das Kalenderjahr 1955 anzuwenden.
 (4) Die im Wohnhaus-Wiederaufbaugesetz vom 16.Juni 1948, BGBl. Nr.130, und im Bundesgesetz vom 11.Juli 1951, BGBl. Nr.157, enthaltenen Vorschriften betreffend Grundsteuer sowie die auf dem Gebiete der Grundsteuer bestehenden Vorschriften über die Förderung von Arbeiterwohnstätten sind weiterhin anzuwenden.
+(5) §29 Abs.1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 ist auf Zeiträume nach dem 31.Dezember 1996 anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042567","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
