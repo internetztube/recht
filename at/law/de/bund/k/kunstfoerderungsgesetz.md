@@ -33,9 +33,9 @@ language_status: "official"
 (4) Ein der Bedeutung der zeitgenössischen Kunst angemessener Anteil der Förderungsmittel ist für diesen Bereich des künstlerischen Schaffens und seine Veröffentlichung oder Präsentation zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12126790","since":"1997-08-15","amended_by":"BGBl. I Nr. 95/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40014264","since":"2000-12-30","amended_by":"BGBl. I Nr. 132/2000"} -->
 
-Arten der Förderung
+**Arten der Förderung**
 § 3. (1) Arten der Förderung im Sinne dieses Bundesgesetzes sind:
 - 1. Geld- und Sachzuwendungen für einzelne Vorhaben (Projekte),
 - 2. der Ankauf von Werken (insbesondere der zeitgenössischen Kunst),
@@ -43,10 +43,11 @@ Arten der Förderung
 - 4. Annuitäten-, Zinsen- und Kreditkostenzuschüsse,
 - 5. die Vergabe von Stipendien (insbesondere von Studienaufenthalten im Ausland),
 - 6. die Erteilung von Aufträgen zur Herstellung von Werken der zeitgenössischen Kunst,
-- 7. die Vergabe von Staats-, Würdigungs- und Förderungspreisen sowie Prämien und Preise für hervorragende künstlerische Leistungen
-und 8. sonstige Geld- und Sachzuwendungen.
+- 7. die Vergabe von Staats-, Würdigungs- und Förderungspreisen sowie Prämien und Preise für hervorragende künstlerische Leistungen und
+- 8. sonstige Geld- und Sachzuwendungen.
 (2) Sofern Einrichtungen der Bundesschulen gegen jederzeitigen Widerruf für künstlerische Zwecke überlassen werden, darf diese Überlassung unentgeltlich erfolgen.
 (3) Stipendien im Sinne des Abs. 1 Z 5 und Preise im Sinne des Abs. 1 Z 7 sind von der Einkommensteuer befreit. Dies gilt auch für im Grunde und der Höhe nach vergleichbare Leistungen auf Grund von landesgesetzlichen Vorschriften sowie für Stipendien und Preise, die unter vergleichbaren Voraussetzungen von nationalen und internationalen Förderungsinstitutionen vergeben werden.
+(4) Der Bund kann den Ankauf von Kunstwerken durch Landes- und Gemeindegalerien durch Zuschüsse fördern, wenn dies im gesamtösterreichischen Kunstinteresse gelegen ist. § 5 Abs. 1 und 2 ist anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12122373","since":"1988-03-19"} -->
