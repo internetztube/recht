@@ -189,10 +189,10 @@ Besondere Vorschriften für die Inanspruchnahme von Sachen für Zwecke einer Bes
 (2) Die Finanzlandesdirektion kann die Betriebskosten und das gesetzliche Reinigungsgeld unmittelbar an denjenigen bezahlen, der die Leistung erbracht hat.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40220801","since":"1986-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 25","id":"NOR40220802","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
-**Verständigung von Banken.**
-§ 25. Die Finanzlandesdirektion hat auf Verlangen einer inländischen Bank, deren Forderung auf der Liegenschaft, auf die sich ein Vergütungsanspruch bezieht, hypothekarisch sichergestellt ist, Auskunft zu erteilen, ob und in welcher Höhe eine Vergütung gewährt wird. Das gleiche gilt, wenn zur Sicherung einer Forderung die Abtretung der Hauptmietzinse im Grundbuch angemerkt ist.
+**Verständigung von Kreditinstituten.**
+§ 25. Die Finanzlandesdirektion hat auf Verlangen eines inländischen Kreditinstituts, deren Forderung auf der Liegenschaft, auf die sich ein Vergütungsanspruch bezieht, hypothekarisch sichergestellt ist, Auskunft zu erteilen, ob und in welcher Höhe eine Vergütung gewährt wird. Das gleiche gilt, wenn zur Sicherung einer Forderung die Abtretung der Hauptmietzinse im Grundbuch angemerkt ist.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40026636","since":"1955-04-01"} -->
