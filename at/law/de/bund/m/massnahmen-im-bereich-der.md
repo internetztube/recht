@@ -122,11 +122,6 @@ zukommen.
 abgeändert.
 (2) Die Bestimmungen des ASFINAG-Gesetzes, BGBl. Nr. 591/1982, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 419/1991, gelten sinngemäß für die Österreichische Autobahnen- und Schnellstraßen-Aktiengesellschaft und die Alpen Straßen Aktiengesellschaft und bleiben im übrigen unberührt.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR12153356","since":"1992-12-30"} -->
-
-§ 15. Die Bestimmungen des § 1319a des Allgemeinen Bürgerlichen Gesetzbuches finden uneingeschränkt auch auf Bundesstraßen Anwendung, bei welchen die Erhaltung den Gesellschaften (§§ 1 und 3) übertragen wurde.
-
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12153357","since":"1992-12-30"} -->
 
