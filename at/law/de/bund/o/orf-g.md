@@ -526,11 +526,11 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 <!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 505/1993, zu § 5, BGBl. Nr. 379/1984)**
-(Anm.: Z 1 Änderung des § 5 des Rundfunkgesetzes)
-- 2. Mit Wirkung vom 1. Jänner 1997 ist in § 5 Abs. 6 die Wortfolge „25 Minuten pro Programm“ durch die Wortfolge „30 Minuten pro Programm“ zu ersetzen.
-- 3. Mit Wirkung vom 1. Jänner 1999 ist in § 5 Abs. 6 die Wortfolge „30 Minuten pro Programm“ durch die Wortfolge „35 Minuten pro Programm“ zu ersetzen.
-(Anm.: Z 4 und Z 5 aufgehoben durch BGBl. I Nr. 1/1999)
+**Änderung der Rundfunkgesetz-Novelle**
+**(Anm.: aus BGBl. I Nr. 1/1999, zum BGBl. Nr. 379/1984)**
+- 1. Mit Wirkung vom 1. Jänner 2001 gilt § 5 Abs. 9 des Rundfunkgesetzes in der Fassung des Art. I mit der Maßgabe, daß Fernsehwerbung im Jahresdurchschnitt die Dauer von 5 vH der täglichen Sendezeit pro Programm nicht überschreiten darf, wobei für die Ermittlung der Dauer der zulässigen Fernsehwerbung die tägliche Sendezeit unabhängig vom tatsächlichen Ausmaß mit höchstens 14 Stunden pro Tag und Programm angenommen wird.
+- 2. Mit Wirkung vom 1. Jänner 2000 entfällt in § 5 Abs. 8 des Rundfunkgesetzes in der Fassung des Art. I der Satz „Werden dieselben Hörfunkwerbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen.“ und ist in § 5 Abs. 8 die Wortfolge „die tägliche Dauer von insgesamt 120 Minuten“ durch die Wortfolge „die tägliche Dauer von insgesamt 172 Minuten“ zu ersetzen und folgender Satz anzufügen: „In einem Programm dürfen Werbesendungen im Jahresdurchschnitt 8 vH der täglichen Sendezeit nicht überschreiten.“
+- 3. Art. II Z 4 und 5 des Bundesgesetzes, mit dem das Rundfunkgesetz geändert wird (Rundfunkgesetz-Novelle 1993), BGBl. Nr. 505/1993, wird aufgehoben.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12160096","since":"1997-08-01"} -->
