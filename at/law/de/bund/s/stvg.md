@@ -178,6 +178,35 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 **Gebühren der Sachverständigen im Verfahren der Vollzugsbehörden**
 § 15. Sachverständige haben für ihre Tätigkeit im Verfahren der Vollzugsbehörden Anspruch auf Gebühren nach dem Gebührenanspruchsgesetz 1975 und nach der gemäß § 126a der Strafprozeßordnung erlassenen Verordnung.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40007680","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+
+**Einsatz der Informationstechnik**
+§ 15a. (1) Die Vollzugsverwaltung kann sich für Zwecke des Strafvollzuges der automationsunterstützten Datenverarbeitung bedienen. Für diese Zwecke dürfen die zuständigen Stellen auch Daten über Insassen der Justizanstalten automationsunterstützt verwenden, soweit sich diese Daten auf strafbare Handlungen der Insassen oder auf ihre vollzugsrelevanten Lebensumstände in und außerhalb der Justizanstalt einschließlich ihres Gesundheitszustandes und ihrer ethnischen oder religiösen Zugehörigkeit beziehen.
+(2) Die Verwendung dieser Daten darf in Form eines Informationsverbundsystems erfolgen (§ 50 DSG 2000). Betreiber ist das Bundesministerium für Justiz.
+(3) Hiebei kann ein Dienstleister (§ 10 DSG 2000) herangezogen werden, soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
+(4) Die Übermittlung von Daten im Sinne des Abs. 1 durch den Dienstleister an andere Rechtsträger ist nur auf Grund eines Auftrags eines Auftraggebers (§ 11 DSG 2000) zulässig.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR40007681","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+
+**Datenverkehr**
+§ 15b. (1) Die Übermittlung von Daten zwischen Justizanstalten untereinander und mit dem Bundesministerium für Justiz, den Gerichten, den Staatsanwaltschaften, den Sicherheitsbehörden und den Einrichtungen der Bewährungshilfe sowie mit anderen Stellen, mit denen die Justizanstalten kraft Gesetzes Daten auszutauschen haben, hat nach Maßgabe der technischen Möglichkeiten und unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit automationsunterstützt zu erfolgen.
+(2) Wird eine Person, die sich in polizeilichem Gewahrsam befindet, einer Justizanstalt überstellt (eingeliefert), dann sind von der Sicherheitsbehörde gemäß Abs. 1 alle Daten an die Justizanstalt zu übermitteln, die dort zum Vollzug benötigt werden.
+
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR40007682","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+
+**Löschung von Daten**
+§ 15c. (1) Die Daten sind mit Ausnahme der in Abs. 2 angeführten nach Ablauf von zwei Jahren ab jenem Zeitpunkt zu löschen, ab dem
+- 1. bei Strafgefangenen die Tilgung nach dem Tilgungsgesetz, BGBl. Nr. 68/1972, eingetreten ist;
+- 2. bei Untersuchungshäftlingen eine Mitteilung über eine verfahrensbeendende Entscheidung in der Justizanstalt eingelangt ist, die eine Evidenthaltung der Daten entbehrlich macht;
+- 3. bei sonstigen Haften die Haft beendet wurde.
+(2) Erst 80 Jahre nach dem im Abs. 1 angeführten Zeitpunkt sind zu löschen:
+- 1. Name, Vorname,
+- 2. Geburtsdatum und Geburtsort sowie
+- 3. Anhaltungsart und Anhaltungszeitraum.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12037083","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
@@ -451,12 +480,12 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (4) Zur Arbeit außerhalb einer Anstalt dürfen nur Strafgefangene herangezogen werden, von denen ein Mißbrauch der mit der Außenarbeit verbundenen Lockerung des Vollzuges nicht zu befürchten ist.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12037098","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 48","id":"NOR40007683","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Berufsausbildung**
 § 48. (1) Strafgefangene, die keinen Beruf erlernt haben oder im erlernten Beruf nicht beschäftigt werden können, sind in einem ihren Kenntnissen, Fähigkeiten und womöglich auch ihren Neigungen entsprechenden Beruf auszubilden, wenn und soweit dies unter Berücksichtigung der Möglichkeit einer Strafvollzugsortsänderung (§ 10) mit den Einrichtungen der in Betracht kommenden Anstalten innerhalb der Strafzeit möglich ist. Zeugnisse über eine Berufsausbildung sind so auszufertigen, daß nicht erkennbar ist, daß die Prüfung oder Ausbildung im Strafvollzug stattgefunden hat.
-(2) Lehrgänge zur Berufsausbildung und -fortbildung dürfen auch in der zur Verrichtung von Arbeiten bestimmten Zeit abgehalten werden. An solchen Lehrgängen außerhalb einer Anstalt teilzunehmen, darf nur Strafgefangenen gestattet werden, von denen ein Mißbrauch nicht zu befürchten ist. Strafgefangene, die an Lehrgängen zur Berufsausbildung und -fortbildung teilnehmen, haben für die damit zugebrachte Zeit eine Arbeitsvergütung in der Höhe der mittleren (dritten) Vergütungsstufe zu erhalten.
-(3) Strafgefangene, die arbeitstherapeutisch beschäftigt werden, haben für die damit zugebrachte Zeit eine Arbeitsvergütung in einer Höhe zu erhalten, die der Art der Beschäftigung unter Berücksichtigung des Ausmaßes der Arbeitsleistung entspricht.
+(2) Lehrgänge zur Berufsausbildung und fortbildung dürfen auch in der zur Verrichtung von Arbeiten bestimmten Zeit abgehalten werden. An solchen Lehrgängen außerhalb einer Anstalt teilzunehmen, darf nur Strafgefangenen gestattet werden, von denen ein Mißbrauch nicht zu befürchten ist. Strafgefangene, die an Lehrgängen zur Berufsausbildung und fortbildung teilnehmen, haben für die damit zugebrachte Zeit eine Arbeitsvergütung in der Höhe der mittleren (dritten) Vergütungsstufe zu erhalten.
+(3) Strafgefangenen, die arbeitstherapeutisch beschäftigt werden, ist monatlich im Nachhinein ein Betrag von acht vH der niedrigsten Arbeitsvergütung als Hausgeld gutzuschreiben.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12037099","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -499,12 +528,12 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (2) Strafgefangene dürfen Geldzuwendungen von privaten Auftraggebern im Ausmaß des Abs. 1 als weitere außerordentliche Arbeitsvergütung annehmen (§ 54 Abs. 1). Eine Anrechnung solcher Zuwendungen auf die an die Anstalt zu zahlende Vergütung ist unzulässig.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12037102","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 54","id":"NOR40007684","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Hausgeld und Rücklage**
 § 54. (1) Die Arbeitsvergütung ist dem Strafgefangenen monatlich im nachhinein nach Abzug des Vollzugskostenbeitrages (§ 32 Abs. 2 erster Fall und Abs. 3) sowie des auf ihn entfallenden Anteils am Arbeitslosenversicherungsbeitrag je zur Hälfte als Hausgeld und als Rücklage gutzuschreiben. Die im § 53 angeführten außerordentlichen Arbeitsvergütungen sind zur Gänze dem Hausgeld zuzuschreiben. Für die Bemessung des Hausgeldes ist die Höhe der Arbeitsvergütung im Zeitpunkt der Gutschrift maßgebend. Die Bemessung der Rücklage richtet sich nach der Höhe der Arbeitsvergütung im Zeitpunkt der Auszahlung oder Verwendung.
 (2) Das Hausgeld steht dem Strafgefangenen unbeschadet der §§ 54a, 112 Abs. 2 und 114 Abs. 2 für die Verschaffung von Sachgütern und Leistungen nach Maßgabe der Bestimmungen dieses Bundesgesetzes zur Verfügung. Die Rücklage dient unbeschadet des § 54a der Vorsorge für den Unterhalt in der ersten Zeit nach der Entlassung.
-(3) Kann der Strafgefangene ohne sein vorsätzliches oder grob fahrlässiges Verschulden keine Arbeitsvergütung bekommen, so sind ihm monatlich im nachhinein ein Betrag von fünf vH der niedrigsten Arbeitsvergütung als Hausgeld gutzuschreiben.
+(3) Kann der Strafgefangene außer dem Fall des § 48 Abs. 3 ohne sein vorsätzliches oder grob fahrlässiges Verschulden keine Arbeitsvergütung bekommen, so sind ihm monatlich im nachhinein ein Betrag von fünf vH der niedrigsten Arbeitsvergütung als Hausgeld gutzuschreiben.
 (4) Dem Strafgefangenen ist mindestens einmal im Vierteljahr und bei der Entlassung in die Verrechnung seines Guthabens Einsicht zu gewähren.
 (5) Bei der Entlassung sind dem Strafgefangenen als Hausgeld und als Rücklage gutgeschriebene Geldbeträge auszuzahlen. Stirbt der Strafgefangene, so fallen die Ansprüche auf diese Geldbeträge in seinen Nachlaß.
 (6) Die Exekutionsordnung regelt, inwieweit der Anspruch auf Arbeitsvergütung sowie daraus herrührende Beträge übertragen, gepfändet oder verpfändet werden dürfen. Der Abs. 2 sowie die §§ 54a und 113 bleiben unberührt.
@@ -1579,7 +1608,7 @@ Verfahren
 (4) Davon, daß eine bedingte Entlassung endgültig geworden ist, ist die Sicherheitsbehörde des Aufenthaltsortes des Entlassenen zu benachrichtigen.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR12040742","since":"1999-08-14","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 181","id":"NOR40007685","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **SECHSTER TEIL**
 **Schlußbestimmungen**
@@ -1590,6 +1619,7 @@ Verfahren
 (5) Die §§ 28, 29, 88, 120 Abs. 4, 136 bis 143, 155 und 172 bis 176 treten mit Ablauf des 31. Dezember 1993 außer Kraft.
 (6) Die §§ 13 Abs. 2, 14a, 96 Abs. 2, 101 Abs. 4 und 5, 102 Abs. 2, 104 Abs. 1 Z 5, 105 Abs. 2 und 3, 105a und 106 in der Fassung des Bundesgesetzes BGBl. Nr. 763/1996 treten mit 1. Jänner 1997 in Kraft.
 (7) § 132 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. September 1999 in Kraft.
+(8) Die §§ 15a bis 15c und 48 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Juni 2000 in Kraft.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
