@@ -35,7 +35,7 @@ Geltungsbereich
 § 2a. Personenbezogene Bezeichnungen in diesem Bundesgesetz gelten jeweils auch in ihrer weiblichen Form.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12125932","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 3","id":"NOR12126548","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 2. ABSCHNITT
 AUFNAHME IN DIE SCHULE
@@ -59,7 +59,7 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 - a) in einer anderen Fachrichtung bei Erlernung von zwei Lehrberufen oder
 - b) bei kürzerer Dauer des Lehrverhältnisses gemäß § 13 Abs. 1 oder 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, handelt.
 (7a) Hat der Aufnahmsbewerber die Einstufungsprüfung nicht bestanden, ist er zu einer Wiederholung der Einstufungsprüfung berechtigt. Er ist vom Schulleiter innerhalb einer Frist von zwei Monaten zu einer Wiederholung der Prüfung zuzulassen; hiebei sind jene Prüfungsgebiete zu wiederholen, die mit „Nicht genügend'' beurteilt worden sind.
-(7a) Für die Aufnahme von behinderten Kindern ist Abs. 1 lit. c insoweit nicht anzuwenden, als die gesundheitliche und körperliche Eignung Bestandteil des Verfahrens zur Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der jeweils geltenden Fassung) waren.
+(7b) Für die Aufnahme von behinderten Kindern ist Abs. 1 lit. c insoweit nicht anzuwenden, als die gesundheitliche und körperliche Eignung Bestandteil des Verfahrens zur Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der jeweils geltenden Fassung) waren.
 (8) Die Aufnahme gilt ohne weitere Anmeldung für alle an der betreffenden Schule geführten Schulstufen derselben Schulart bis zur Beendigung des Schulbesuches im Sinne des § 33.
 
 ## § 4
@@ -173,9 +173,9 @@ Förderunterricht
 (9) Der Bundesminister für Unterricht und kulturelle Angelegenheiten kann durch Verordnung das Ausmaß für die Teilnahme eines Schülers am Förderunterricht in einem Unterrichtsjahr beschränken; hiebei ist auf die Anforderungen des Lehrplanes der einzelnen Schulstufen im Verhältnis zur durchschnittlichen Belastbarkeit der Schüler und auf die Förderungsbedürftigkeit der Schüler Bedacht zu nehmen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12124414","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 12a","id":"NOR12126559","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
-Betreuungsteil
+**Betreuungsteil**
 § 12a. (1) Der Besuch des Betreuungsteiles ganztägiger Schulformen bedarf einer Anmeldung. Bezüglich der Anmeldung gilt
 - 1. für ganztägige Schulformen mit getrennter Abfolge des Unterrichts- und des Betreuungsteiles:
   - a) Die Anmeldung kann anläßlich der Anmeldung zur Aufnahme in die Schule sowie innerhalb einer vom Schulleiter einzuräumenden Frist von mindestens drei Tagen und längstens einer Woche (wobei diese Frist einen Sonntag einzuschließen hat) erfolgen; nach dieser Frist ist ein Anmeldung zulässig, wenn dadurch keine zusätzliche Gruppe erforderlich ist.
@@ -185,7 +185,7 @@ Betreuungsteil
   - a) Die Regelung der Z 1 lit. a gilt auch hier.
   - b) Die Anmeldung kann sich nur auf alle Schultage erstrecken.
   - c) Die Anmeldung gilt für die Dauer des Besuches der betreffenden Schule.
-(2) Während des Unterrichtsjahres kann eine Abmeldung vom Betreuungsteil nur zum Ende des ersten Semesters erfolgen. Diese Abmeldung hat spätestens einen Monat vor Ende des ersten Semesters zu erfolgen. Sofern an der Schule keine entsprechenden Klassen mit bloßem Unterrichtsteil oder ohne verschränkter Form von Unterrichts- und Betreuungsteil bestehen, ist nur eine Abmeldung von der Schule möglich.
+(2) Während des Unterrichtsjahres kann eine Abmeldung vom Betreuungsteil nur zum Ende des ersten Semesters erfolgen; diese Abmeldung hat spätestens drei Wochen vor Ende des ersten Semesters zu erfolgen. Zu einem anderen als im ersten Satz genannten Zeitpunkt kann eine Abmeldung nur bei Vorliegen besonders berücksichtigungswürdiger Gründe erfolgen. Sofern an der Schule keine entsprechenden Klassen mit bloßem Unterrichtsteil oder ohne verschränkter Form von Unterrichts- und Betreuungsteil bestehen, ist nur eine Abmeldung von der Schule möglich.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12125936","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
@@ -253,7 +253,7 @@ Unterrichtsarbeit
 Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die für ihn bestmögliche Förderung erhält.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12125941","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 18","id":"NOR12126565","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Leistungsbeurteilung
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -263,7 +263,7 @@ Leistungsbeurteilung
 (5) Das Verhalten des Schülers in der Schule (§ 21) darf in die Leistungsbeurteilung nicht einbezogen werden.
 (6) Schüler, die wegen einer körperlichen Behinderung eine entsprechende Leistung nicht erbringen können oder durch die Leistungsfeststellung gesundheitlich gefährdet wären, sind entsprechend den Forderungen des Lehrplanes unter Bedachtnahme auf den wegen der körperlichen Behinderung bzw. gesundheitlichen Gefährdung erreichbaren Stand des Unterrichtserfolges zu beurteilen, soweit die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird.
 (7) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung zu bestimmen, bei welchen Pflichtgegenständen die äußere Form der Arbeit einen wesentlichen Bestandteil der Leistung darstellt und bei der Leistungsbeurteilung mit zu berücksichtigen ist.
-(8) Bei der Beurteilung der Leistungen eines Schülers in Musikerziehung, Bildnerischer Erziehung und Werkerziehung sowie Leibesübungen sind mangelnde Anlagen und mangelnde körperliche Fähigkeiten bei erwiesenem Leistungswillen zugunsten des Schülers zu berücksichtigen. Dieser Absatz gilt insoweit nicht, als einer der genannten Gegenstände für die Aufgabe einer Schulart von besonderer Bedeutung ist.
+(8) Bei der Beurteilung der Leistungen eines Schülers in Musikerziehung, Bildnerischer Erziehung und Werkerziehung (Technisches Werken, Textiles Werken) sowie Leibesübungen sind mangelnde Anlagen und mangelnde körperliche Fähigkeiten bei erwiesenem Leistungswillen zugunsten des Schülers zu berücksichtigen. Dieser Absatz gilt insoweit nicht, als einer der genannten Gegenstände für die Aufgabe einer Schulart von besonderer Bedeutung ist.
 (9) Die Leistungen von Schulpflichtigen, die gemäß § 4 Abs. 2 wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen worden sind, sind unter Berücksichtigung ihrer Sprachschwierigkeiten zu beurteilen.
 (10) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben der einzelnen Schularten und nach der Art der einzelnen Unterrichtsgegenstände nähere Bestimmungen für den Aufbau und die Durchführung von Leistungsfeststellungen und die Beurteilung der Leistungen der Schüler zu erlassen.
 (11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer schriftlichen oder graphischen Leistungsfeststellung mit „Nicht genügend'' zu beurteilen sind, so ist sie mit neuer Aufgabenstellung ein Mal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Falle jene Leistungsfeststellung heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat.
@@ -309,7 +309,7 @@ Beurteilung des Verhaltens in der Schule
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12125944","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 22","id":"NOR12126568","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung
 § 22. (1) Am Ende eines jeden Unterrichtsjahres, bei lehrgangsmäßigen Berufsschulen am Ende des Lehrganges, ist dem Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen, soweit in den Abs. 7 und 8 nicht anderes bestimmt ist.
@@ -332,7 +332,7 @@ an Berufsschulen ist ein „Befriedigend'' in einem Pflichtgegenstand mit erweit
 - i) sofern für Schüler mit sonderpädagogischem Förderbedarf Lehrpläne verschiedener Schularten oder Schulstufen Anwendung finden, sind Abweichungen vom Lehrplan der Schulart und der Schulstufe, die der Schüler besucht, zu vermerken;
 - j) im Falle einer Verbesserung der Beurteilung in Pflichtgegenständen der 8. Schulstufe (§ 31a) einen diesbezüglichen Vermerk;
 - k) im Falle der Beendigung der allgemeinen Schulpflicht eine diesbezügliche Feststellung;
-- k) Ort und Datum der Ausstellung, Unterschrift des Schulleiters und des Klassenvorstandes, Rundsiegel der Schule.
+- l) Ort und Datum der Ausstellung, Unterschrift des Schulleiters und des Klassenvorstandes, Rundsiegel der Schule.
 (3) Für verbindliche und unverbindliche Übungen sowie für therapeutische und funktionelle Übungen sind anstelle der Beurteilung Teilnahmevermerke in das Jahreszeugnis aufzunehmen. Desgleichen ist im Jahreszeugnis zu vermerken, wenn ein Schüler von der Teilnahme an einem Pflichtgegenstand befreit ist (§ 11 Abs. 6, 7 oder 8).
 (4) In Sonderschulen für schwerstbehinderte Kinder und in Sonderschulen für mehrfach behinderte Kinder treten in den Fällen des § 20 Abs. 8 an die Stelle der im Abs. 2 lit. d bis g genannten Feststellungen eine Darstellung des erreichten Entwicklungsstandes des Schülers und die Entscheidung, ob er zum Aufsteigen in die nächsthöhere Lehrplanstufe geeignet ist.
 (5) Wenn einem Schüler gemäß § 20 Abs. 3 eine Prüfung gestundet worden ist, ist ihm auf sein Verlangen ein vorläufiges Jahreszeugnis auszustellen, auf das der Abs. 2 lit. a bis e und j mit der Maßgabe anzuwenden ist, daß an die Stelle der Beurteilung in dem betreffenden Unterrichtsgegenstand (den betreffenden Unterrichtsgegenständen) der Vermerk über die Stundung der Prüfung zu treten hat. Nach Ablegung der Prüfung ist ein vorläufiges Jahreszeugnis einzuziehen und ein Jahreszeugnis im Sinne des Abs. 2 auszustellen.
@@ -340,11 +340,11 @@ an Berufsschulen ist ein „Befriedigend'' in einem Pflichtgegenstand mit erweit
 (7) In Lehrgängen und Kursen (§ 59, § 61 Abs. 1 lit. b und c, § 62a Abs. 1 und § 63a Abs. 1 des Schulorganisationsgesetzes) mit geringerer Unterrichtsdauer als einem Unterrichtsjahr sind nach Abschluß des Lehrganges bzw. Kurses Lehrgangs- bzw. Kurszeugnisse auszustellen, auf die die Abs. 2 und 3 sowie 5 und 6 sinngemäß anzuwenden sind.
 (8) Im Zeitpunkt des erfolgreichen Abschlusses der letzten Schulstufe einer Schulart ist neben dem Jahreszeugnis oder im Zusammenhang mit diesem ein Abschlußzeugnis auszustellen, wenn nicht gemäß § 39 Abs. 1 ein Reifeprüfungszeugnis, ein Reife- und Befähigungsprüfungszeugnis, ein Befähigungsprüfungszeugnis oder ein Abschlußprüfungszeugnis auszustellen ist. Bei berufsbildenden Schulen können auch die damit verbundenen gewerblichen Berechtigungen angeführt werden.
 (9) Die Gestaltung des Zeugnisformulares ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten nach den Erfordernissen der einzelnen Schularten zu bestimmen.
-(10) Wenn ein Schüler aus einer Schule zu einem Zeitpunkt ausscheidet, in dem über das Ergebnis des Schulbesuches ein Jahreszeugnis noch nicht ausgestellt werden kann, ist auf sein Verlangen eine Schulbesuchsbestätigung auszustellen, die die Angaben nach Abs. 2 lit. a bis c und k sowie die Beurteilung der bis zu diesem Zeitpunkt vom Schüler erbrachten Leistungen zu enthalten hat.
+(10) Wenn ein Schüler aus einer Schule zu einem Zeitpunkt ausscheidet, in dem über das Ergebnis des Schulbesuches ein Jahreszeugnis noch nicht ausgestellt werden kann, ist auf sein Verlangen eine Schulbesuchsbestätigung auszustellen, die die Angaben nach Abs. 2 lit. a bis c und l sowie die Beurteilung der bis zu diesem Zeitpunkt vom Schüler erbrachten Leistungen zu enthalten hat.
 (11) Schulpflichtigen außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält. Hiebei ist eine Leistungsbeurteilung in den Fällen des § 4 Abs. 2 lit. a insoweit nicht aufzunehmen, als der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12124131","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 23","id":"NOR12126572","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Wiederholungsprüfung
 § 23. (1) Ein Schüler darf - ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem - zu Beginn des folgenden Schuljahres in einem oder zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
@@ -355,7 +355,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend'' gemäß 
 (2) Wenn die Leistungen eines Schülers im Jahreszeugnis in mehr als zwei Pflichtgegenständen mit „Nicht genügend'' beurteilt worden sind, aber nur höchstens zwei dieser Beurteilungen einem Übertritt in eine andere Schulart gemäß § 29 entgegenstehen, darf der Schüler aus den betreffenden Pflichtgegenständen eine Wiederholungsprüfung ablegen. Die erfolgreiche Ablegung der Wiederholungsprüfung ist mit dem Hinweis auf den beabsichtigten Übertritt in eine andere Schulart auf dem Jahreszeugnis zu vermerken. Dies gilt sinngemäß, wenn die Beurteilung mit „Nicht genügend'' in höchstens zwei Pflichtgegenständen einem erfolgreichen Abschluß der 8. Schulstufe im Sinne des § 28 Abs. 3 entgegensteht.
 (3) Die Wiederholungsprüfung darf im Falle eines Schulwechsels an der neuen Schule abgelegt werden, wenn mit dem Schulwechsel ein Wechsel der Schulart oder des Schulortes verbunden ist und es sich um eine Schule gleicher oder größerer Bildungshöhe handelt oder der Wechsel von der allgemeinbildenden höheren Schule in die Hauptschule erfolgt. Die erfolgreiche Ablegung der Wiederholungsprüfung ist auf dem Jahreszeugnis zu vermerken.
 (4) Eine Wiederholungsprüfung darf außer in den Fällen der Abs. 1 bis 3 auch in einem oder zwei Freigegenständen, in denen der Schüler mit „Nicht genügend'' beurteilt worden ist, abgelegt werden.
-(5) Die Prüfungen nach Abs. 1 bis 4 haben sich auf den Lehrstoff des betreffenden Unterrichtsgegenstandes auf der ganzen Schulstufe zu beziehen. Der Bundesminister für Unterricht und Kunst hat durch Verordnung nach der Art des Unterrichtsgegenstandes festzusetzen, ob die Wiederholungsprüfung schriftlich und mündlich, nur schriftlich, nur mündlich oder auch praktisch abzulegen ist.
+(5) Die Prüfungen nach Abs. 1 bis 4 haben sich auf den Lehrstoff des betreffenden Unterrichtsgegenstandes auf der ganzen Schulstufe zu beziehen. Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach der Art des Unterrichtsgegenstandes festzusetzen, ob die Wiederholungsprüfung schriftlich und mündlich, nur schriftlich, nur mündlich oder auch praktisch abzulegen ist.
 (6) Die Beurteilung der Leistungen des Schülers bei der Wiederholungsprüfung hat durch den Lehrer des betreffenden Unterrichtsgegenstandes in der betreffenden Klasse (Prüfer) gemeinsam mit einem zweiten vom Schulleiter zu bestimmenden Lehrer (Beisitzer) zu erfolgen. Im Fall der Verhinderung des als Prüfer in Betracht kommenden Lehrers sowie im Falle des Abs. 3 sind sowohl der Prüfer als auch der Beisitzer vom Schulleiter zu bestellen. Prüfer und Beisitzer sollen den betreffenden Unterrichtsgegenstand unterrichten oder für ihn lehrbefähigt sein. Über den Verlauf der Prüfung ist eine schriftliche Aufzeichnung zu führen. Wenn eine Einigung über die Beurteilung nicht zustande kommt, hat der Schulleiter zu entscheiden.
 
 ## § 24
@@ -366,7 +366,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend'' gemäß 
 (2) Wenn nicht schulpflichtige außerordentliche Schüler innerhalb der ersten beiden Monate beantragen, daß ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden, sind die §§ 17 bis 21 und § 23 sinngemäß anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12124419","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 25","id":"NOR12126577","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 6. ABSCHNITT
 AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN
@@ -376,7 +376,7 @@ Aufsteigen
 - a) der Schüler nicht auch schon im Jahreszeugnis des vorhergegangenen Schuljahres in demselben Pflichtgegenstand die Note „Nicht genügend'' erhalten hat,
 - b) der betreffende Pflichtgegenstand - ausgenommen an Berufsschulen - in einer höheren Schulstufe lehrplanmäßig vorgesehen ist und
 - c) die Klassenkonferenz feststellt, daß der Schüler auf Grund seiner Leistungen in den übrigen Pflichtgegenständen die Voraussetzungen zur erfolgreichen Teilnahme am Unterricht der nächsthöheren Schulstufe im Hinblick auf die Aufgabe der betreffenden Schulart aufweist.
-(3) Schüler von Volksschulen und Sonderschulen sind ohne Rücksicht auf die Beurteilung in den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung, Schreiben, Werkerziehung, Hauswirtschaft und Leibesübungen zum Aufsteigen berechtigt. Abs. 2 lit. a ist auch hinsichtlich der übrigen Pflichtgegenstände an den Volksschulen und Sonderschulen nicht anzuwenden.
+(3) Schüler von Volksschulen und Sonderschulen sind ohne Rücksicht auf die Beurteilung in den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung, Schreiben, Werkerziehung (Technisches Werken, Textiles Werken), Hauswirtschaft und Leibesübungen zum Aufsteigen berechtigt. Abs. 2 lit. a ist auch hinsichtlich der übrigen Pflichtgegenstände an den Volksschulen und Sonderschulen nicht anzuwenden.
 (4) Schüler der 1. Schulstufe sind ohne Rücksicht auf die Beurteilungen im Jahreszeugnis berechtigt, in die 2. Schulstufe aufzusteigen.
 (5) Schüler, die in leistungsdifferenzierten Pflichtgegenständen ein „Nicht genügend'' in einer anderen als der niedrigsten Leistungsgruppe erhalten haben, sind berechtigt, in die nächsthöhere Schulstufe aufzusteigen, in der sie jedoch den betreffenden Pflichtgegenstand in der nächstniedrigeren Leistungsgruppe zu besuchen haben.
 (5a) Schüler mit sonderpädagogischem Förderbedarf an Volksschulen sind berechtigt, in die nächsthöhere Schulstufe aufzusteigen, wenn dies für den Schüler insgesamt eine bessere Entwicklungsmöglichkeit bietet; hierüber hat die Schulkonferenz gemäß § 20 Abs. 6 zu entscheiden.
@@ -552,22 +552,22 @@ Wenn ein Mitglied der Prüfungskommission verhindert ist, hat der Schulleiter ei
 (4) Stimmenthaltungen sind unzulässig. Der Vorsitzende entscheidet im Falle der Stimmengleichheit, stimmt jedoch selbst nicht mit.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12124421","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 36","id":"NOR12126590","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Prüfungstermine und Zulassung zur Prüfung
 § 36. (1) Die Schulbehörde erster Instanz hat unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse für Reifeprüfungen, Reife- und Befähigungsprüfungen, für Befähigungs- oder Abschlußprüfungen den Haupt- und die Nebentermine für die Hauptprüfung und die allfällige Vorprüfung zu bestimmen.
-(2) Hauptprüfungen haben im Haupttermin innerhalb der letzten zehn Wochen des Unterrichtsjahres stattzufinden. Im ersten Nebentermin haben die Hauptprüfungen innerhalb von sechs Wochen ab dem Beginn des nächsten Schuljahres, im zweiten Nebentermin innerhalb von sechs Wochen ab dem ersten Montag im Februar stattzufinden. Für viersemestrige Kollegs, an denen wegen der Dauer der Ferialpraxis die Hauptferien verlängert werden, für dreisemestrige Kollegs sowie für Kollegs an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik kann der Bundesminister für Unterricht und Kunst durch Verordnung festlegen, daß die Hauptprüfungen im Haupttermin innerhalb der ersten zehn Wochen des nächsten Semesters und in den beiden Nebenterminen jeweils innerhalb der ersten sechs Wochen des zweit- und drittfolgenden Semesters stattzufinden haben, sofern dies aus lehrplanmäßigen Gründen erforderlich ist. Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung haben mindestens zwei Wochen zu liegen.
-(3) Vorprüfungen haben im Haupttermin in der vorletzten oder letzten Schulstufe stattzufinden, im ersten Nebentermin im selben oder im darauffolgenden Semester, im zweiten Nebentermin im nächstfolgenden oder übernächsten Semester. Der Bundesminister für Unterricht und Kunst hat durch Verordnung unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse in den Prüfungsvorschriften (§ 37) der betreffenden Schularten die Haupt- und Nebentermine festzulegen.
+(2) Hauptprüfungen haben im Haupttermin innerhalb der letzten zehn Wochen des Unterrichtsjahres stattzufinden. Im ersten Nebentermin haben die Hauptprüfungen innerhalb von sechs Wochen ab dem Beginn des nächsten Schuljahres, im zweiten Nebentermin innerhalb von sechs Wochen ab dem ersten Montag im Februar stattzufinden. Für viersemestrige Kollegs, an denen wegen der Dauer der Ferialpraxis die Hauptferien verlängert werden, für dreisemestrige Kollegs sowie für Kollegs an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik kann der Bundesminister für Unterricht und kulturelle Angelegenheiten durch Verordnung festlegen, daß die Hauptprüfungen im Haupttermin innerhalb der ersten zehn Wochen des nächsten Semesters und in den beiden Nebenterminen jeweils innerhalb der ersten sechs Wochen des zweit- und drittfolgenden Semesters stattzufinden haben, sofern dies aus lehrplanmäßigen Gründen erforderlich ist. Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung haben mindestens zwei Wochen zu liegen.
+(3) Vorprüfungen haben im Haupttermin in der vorletzten oder letzten Schulstufe stattzufinden, im ersten Nebentermin im selben oder im darauffolgenden Semester, im zweiten Nebentermin im nächstfolgenden oder übernächsten Semester. Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse in den Prüfungsvorschriften (§ 37) der betreffenden Schularten die Haupt- und Nebentermine festzulegen.
 (4) Zur Ablegung der Hauptprüfung sind im Haupttermin alle Prüfungskandidaten berechtigt, die die letzte lehrplanmäßig vorgesehene Schulstufe der betreffenden Schulart erfolgreich abgeschlossen haben oder die in höchstens einem Pflichtgegenstand mit „Nicht genügend'' beurteilt worden sind. Im letztgenannten Fall hat der Prüfungskandidat im Rahmen der Hauptprüfung eine Jahresprüfung abzulegen.
-(5) Zur Ablegung der Vorprüfung sind nach Maßgabe der Prüfungsvorschriften Schüler des zweiten Semesters der vorletzten oder Schüler der letzten Schulstufe berechtigt. Der Bundesminister für Unterricht und Kunst kann die Zulassung zur Vorprüfung von der Zurücklegung von im Lehrplan außerhalb des schulischen Unterrichts vorgesehenen Pflichtpraktika oder Praktika abhängig machen, sofern dies aus lehrplanmäßigen Gründen zweckmäßig ist. Im Falle des § 11 Abs. 10 hat diese Voraussetzung außer Betracht zu bleiben.
+(5) Zur Ablegung der Vorprüfung sind nach Maßgabe der Prüfungsvorschriften Schüler des zweiten Semesters der vorletzten oder Schüler der letzten Schulstufe berechtigt. Der Bundesminister für Unterricht und kulturelle Angelegenheiten kann die Zulassung zur Vorprüfung von der Zurücklegung von im Lehrplan außerhalb des schulischen Unterrichts vorgesehenen Pflichtpraktika oder Praktika abhängig machen, sofern dies aus lehrplanmäßigen Gründen zweckmäßig ist. Im Falle des § 11 Abs. 10 hat diese Voraussetzung außer Betracht zu bleiben.
 (6) Besteht eine Reifeprüfung, eine Reife- und Befähigungsprüfung, eine Befähigungs- oder Abschlußprüfung aus einer Vorprüfung und einer Hauptprüfung, so ist die erfolgreiche Ablegung der Vorprüfung eine zusätzliche Voraussetzung für die Berechtigung zur Ablegung der Hauptprüfung. Wurde eine Vorprüfung in Form einer Fachbereichsarbeit mit „Nicht genügend'' beurteilt, ist zur Gewährleistung der Gleichwertigkeit der Prüfungsformen (§ 34 Abs. 1) eine entsprechende Änderung der gewählten Prüfungsform vorzusehen; in diesem Fall ist der Prüfungskandidat bei der Hauptprüfung zum Haupttermin zur Ablegung der Klausurprüfung und jener mündlichen Teilprüfungen, die durch die Änderung der Prüfungsform nicht betroffen sind, und zum ersten Nebentermin zur Ablegung hinsichtlich der übrigen mündlichen Teilprüfungen berechtigt.
 (7) Die Ablegung der Prüfung im ersten Nebentermin statt im Haupttermin ist vom Schulleiter auf Ansuchen des Prüfungskandidaten aus wichtigen Gründen zu bewilligen. Zur Ablegung der Hauptprüfung im ersten Nebentermin sind ferner jene Prüfungskandidaten berechtigt, welche die Wiederholungsprüfung erfolgreich abgelegt haben.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12124141","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 37","id":"NOR12126592","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang
-§ 37. (1) Der Bundesminister für Unterricht und Kunst hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart die Prüfungsgebiete zu bestimmen und die näheren Vorschriften über die Durchführung der Prüfungen auf Grund der §§ 35 bis 41 zu erlassen (Prüfungsvorschriften). Ein Prüfungsgebiet hat einen oder mehrere Unterrichtsgegenstände zu umfassen.
+§ 37. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart die Prüfungsgebiete zu bestimmen und die näheren Vorschriften über die Durchführung der Prüfungen auf Grund der §§ 35 bis 41 zu erlassen (Prüfungsvorschriften). Ein Prüfungsgebiet hat einen oder mehrere Unterrichtsgegenstände zu umfassen.
 (2) Die Aufgabenstellungen der Hauptprüfung sind wie folgt zu bestimmen:
 - 1. für die einzelnen Prüfungsteile der Klausurprüfung nach Einholung von Vorschlägen der Prüfer durch die Schulbehörde erster Instanz;
 - 2. jeweils für das betreffende Prüfungsgebiet der mündlichen Prüfung vom Prüfer mit Zustimmung des Vorsitzenden der Prüfungskommission.
@@ -628,12 +628,12 @@ Befähigungsprüfung
 (3) Die §§ 35 bis 40 sind auf die Zusatzprüfungen zur Reifeprüfung sowie zur Reife- und Befähigungsprüfung sinngemäß anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12125953","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 42","id":"NOR12126597","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Externistenprüfungen
 § 42. (1) Die mit dem Zeugnis über den erfolgreichen Besuch einer Schulstufe oder einer Schulart (Form bzw. Fachrichtung einer Schulart) sowie die mit der erfolgreichen Ablegung einer Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder Abschlußprüfung verbundenen Berechtigungen können auch ohne vorhergegangenen Schulbesuch durch die erfolgreiche Ablegung einer entsprechenden Externistenprüfung erworben werden.
 (2) Ferner kann durch die Ablegung einer Externistenprüfung der Nachweis der Beherrschung des Lehrstoffes eines bestimmten Unterrichtsgegenstandes in einer bestimmten Schulstufe oder Schulart erbracht werden. Darüber hinaus kann der Bundesminister für Unterricht und kulturelle Angelegenheiten durch Verordnung Prüfungsgebiete aus dem Lehrstoff eines oder mehrerer Unterrichtsgegenstände festlegen, über die gleichfalls eine Externistenprüfung abgelegt werden kann, wenn im Berufsleben Bedarf an einem solchen Nachweis besteht.
-(3) Der Bundesminister für Unterricht und Kunst (Anm.: jetzt: Unterricht und kulturelle Angelegenheiten) hat durch Verordnung nach den Aufgaben und dem Lehrplan der einzelnen Schularten zu bestimmen, aus welchen Prüfungsgegenständen die Externistenprüfungen im Sinne des Abs. 1 abzulegen sind. Für Externistenprüfungen, die einer Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder Abschlußprüfung entsprechen, ist die Aufteilung der Prüfungsgegenstände auf Zulassungsprüfungen und eine Hauptprüfung vorzusehen; wenn gemäß § 34 Abs. 1 Vorprüfungen vorgesehen sind, sind auch für diese Externistenprüfungen Vorprüfungen vorzusehen, sofern es sich nicht um Vorprüfungen in der Form einer Fachbereichsarbeit handelt. Ferner ist vorzusehen, daß Prüfungskandidaten auf Ansuchen von der Ablegung einer Prüfung aus jenen Unterrichtsgegenständen ganz oder zum Teil zu befreien sind, über die sie ein Zeugnis einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder über eine Externistenprüfung vorweisen können, soweit damit der Nachweis der Beherrschung des entsprechenden Prüfungsstoffes gegeben ist.
+(3) Der Bundesminister für Unterricht und und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und dem Lehrplan der einzelnen Schularten zu bestimmen, aus welchen Prüfungsgegenständen die Externistenprüfungen im Sinne des Abs. 1 abzulegen sind. Für Externistenprüfungen, die einer Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder Abschlußprüfung entsprechen, ist die Aufteilung der Prüfungsgegenstände auf Zulassungsprüfungen und eine Hauptprüfung vorzusehen; wenn gemäß § 34 Abs. 1 Vorprüfungen vorgesehen sind, sind auch für diese Externistenprüfungen Vorprüfungen vorzusehen, sofern es sich nicht um Vorprüfungen in der Form einer Fachbereichsarbeit handelt. Ferner ist vorzusehen, daß Prüfungskandidaten auf Ansuchen von der Ablegung einer Prüfung aus jenen Unterrichtsgegenständen ganz oder zum Teil zu befreien sind, über die sie ein Zeugnis einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder über eine Externistenprüfung vorweisen können, soweit damit der Nachweis der Beherrschung des entsprechenden Prüfungsstoffes gegeben ist.
 (4) Die Externistenprüfungen sind vor Prüfungskommissionen abzulegen. Auf die Kommissionen für Externistenprüfungen, die einer Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder Abschlußprüfung entsprechen, ist § 35 sinngemäß anzuwenden. In den übrigen Fällen besteht die Prüfungskommission aus dem Leiter der Schule oder einem von ihm zu bestimmenden Lehrer als Vorsitzenden und der erforderlichen Anzahl von Lehrern der in Betracht kommenden Prüfungsgegenstände, die der Schulleiter zu bestimmen hat. Die Schulbehörde erster Instanz kann jedoch auch Externistenprüfungskommissionen an bestimmten Schulen für einen größeren örtlichen Bereich einrichten und auch Lehrer anderer Schulen als Mitglieder dieser Prüfungskommission bestellen. Der Bundesminister für Unterricht und kulturelle Angelegenheiten kann für das ganze Bundesgebiet zuständige Prüfungskommissionen einrichten, wenn dies wegen der einheitlichen Vorbereitung der Prüfungskandidaten oder der geringen Zahl von Prüfern, die für die betreffenden Prüfungsgegenstände zur Verfügung stehen, zweckmäßig erscheint. Ferner kann der Bundesminister für Unterricht und kulturelle Angelegenheiten durch Verordnung bestimmen, daß Externistenprüfungen im Sinne des Abs. 2 vor Einzelprüfern abzulegen sind, wenn dadurch eine Vereinfachung und Beschleunigung des Prüfungsganges erreicht wird; hiebei ist vorzusehen, daß die Einzelprüfer Mitglieder der nach diesem Absatz zu bildenden Prüfungskommissionen sind und die Externistenprüfung an der Schule abzulegen ist, an der die Prüfungskommission, der der Einzelprüfer angehört, eingerichtet ist.
 (5) Für die Zulassung zur Ablegung einer Externistenprüfung ist der Vorsitzende der betreffenden Prüfungskommission zuständig.
 (6) Grundvoraussetzung für die Zulassung zur Ablegung einer Externistenprüfung ist, daß der Prüfungskandidat zum (ersten) Prüfungstermin nicht jünger ist als ein Schüler bei Absolvierung des betreffenden Bildungsganges ohne Wiederholen oder Überspringen von Schulstufen wäre. Soweit es sich um eine Externistenprüfung handelt, die einer Reifeprüfung, einer Reife- und Befähigungsprüfung, einer Befähigungsprüfung oder einer Abschlußprüfung entspricht, bezieht sich dieses Alterserfordernis auf den Zeitpunkt der Zulassung zur Hauptprüfung. Hat der Prüfungskandidat vor dem Antritt zur Externistenprüfung eine Schule besucht und eine oder mehrere Stufen dieser Schule nicht erfolgreich abgeschlossen, so darf er zur Externistenprüfung über eine Schulstufe der betreffenden Schulart (Form, Fachrichtung) oder über die Schulart (Form, Fachrichtung) frühestens zwölf Monate nach der zuletzt nicht erfolgreich abgeschlossenen Schulstufe antreten; bei Externistenreifeprüfungen, Externistenreife- und befähigungsprüfungen, Externistenbefähigungsprüfungen sowie Externistenabschlußprüfungen mit Zulassungs- und Hauptprüfung darf der Prüfungskandidat frühestens sechs Monate nach dem Zeitpunkt der erfolgreichen Ablegung der letzten Zulassungsprüfung antreten.
@@ -646,7 +646,7 @@ Externistenprüfungen
 (12) Wenn ein Prüfungskandidat eine Zulassungs- oder Vorprüfung nicht besteht, ist er von der Prüfungskommission zu einer Wiederholung dieser Prüfung zu einem Termin zuzulassen, der nicht weniger als zwei Monate und nicht mehr als vier Monate später liegt. Wenn der Prüfungskandidat auch die Wiederholung dieser Prüfung nicht besteht, ist er zu einer weiteren Wiederholung dieser Prüfung zuzulassen. Wenn ein Prüfungskandidat die Hauptprüfung oder, wenn eine Unterscheidung in Zulassungs- und Vorprüfungen sowie Hauptprüfungen nicht vorgesehen ist, die Externistenprüfung nicht besteht, ist er von der Prüfungskommission zu einer Wiederholung zuzulassen, auf die § 40 sinngemäß anzuwenden ist.
 (13) § 41 über die Zusatzprüfungen zur Reifeprüfung und zur Reife- und Befähigungsprüfung ist auch auf Externistenreifeprüfungen und Externistenreife- und Befähigungsprüfungen sinngemäß anzuwenden.
 (14) Die Bestimmungen über die Ablegung von Externistenprüfungen gelten auch für die auf Grund der §§ 11 Abs. 4, 13 Abs. 3 und § 22 Abs. 4 des Schulpflichtgesetzes 1985 abzulegenden Prüfungen zum Nachweis des zureichenden Erfolges des Besuches von Privatschulen ohne Öffentlichkeitsrecht oder häuslichen Unterrichtes sowie des Besuches von im Ausland gelegenen Schulen.
-(15) Die näheren Vorschriften über die Externistenprüfungen hat der Bundesminister für Unterricht und Kunst (Anm.: jetzt: Unterricht und kulturelle Angelegenheiten) auf Grund der vorstehenden Absätze durch Verordnung zu erlassen.
+(15) Die näheren Vorschriften über die Externistenprüfungen hat der Bundesminister für Unterricht und kulturelle Angelegenheiten auf Grund der vorstehenden Absätze durch Verordnung zu erlassen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12124423","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
@@ -758,7 +758,7 @@ Werkstättenleiter und Bauhofleiter
 (4) An den berufsbildenden höheren Schulen tritt an die Stelle der Bezeichnung Klassenvorstand die Bezeichnung Jahrgangsvorstand.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12125957","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 54a","id":"NOR12126574","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Fachkoordinator
 § 54a. (1) Der Schulleiter hat Fachkoordinatoren zu bestellen:
@@ -768,7 +768,7 @@ Fachkoordinator
 - a) an Schulen mit Leistungsgruppen die Koordination der Unterrichtstätigkeit der den betreffenden Pflichtgegenstand unterrichtenden Lehrer im Hinblick auf die Erleichterung der Umstufung in andere Leistungsgruppen und die Durchführung des Förderunterrichtes in Unterordnung unter den Schulleiter;
 - b) an Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung die Koordinierung der Unterrichtstätigkeit jener Lehrer, die im musischen bzw. sportlichen Bereich unterrichten.
 Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstanweisung des Bundesministers für Unterricht und kulturelle Angelegenheiten festzulegen.
-(3) Der Bundesminister für Unterricht und Kunst (Anm.: jetzt: Unterricht und kulturelle Angelegenheiten) hat durch Verordnung festzulegen, ab welcher Zahl von Klassen bzw. Schülergruppen die Bestellung eines Fachkoordinators im Hinblick auf den Lernstoff des betreffenden Pflichtgegenstandes erforderlich ist.
+(3) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung festzulegen, ab welcher Zahl von Klassen bzw. Schülergruppen die Bestellung eines Fachkoordinators im Hinblick auf den Lernstoff des betreffenden Pflichtgegenstandes erforderlich ist.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12125958","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
@@ -789,7 +789,7 @@ Abteilungsvorstand und Fachvorstand
 (2) Außer den erzieherischen Aufgaben hat er auch die mit seiner Erziehertätigkeit verbundenen administrativen Aufgaben zu übernehmen und an Lehrerkonferenzen, die Angelegenheiten des Betreuungsteiles betreffen, teilzunehmen. § 51 Abs. 3 ist insoweit anzuwenden, als er den Betreuungsteil betrifft.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12125959","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 56","id":"NOR12126575","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Schulleiter
 § 56. (1) Der Schulleiter ist zur Besorgung aller Angelegenheiten nach diesem Bundesgesetz zuständig, sofern dieses nicht die Zuständigkeit anderer schulischer Organe oder der Schulbehörden festlegt.
@@ -797,8 +797,8 @@ Schulleiter
 (3) Der Schulleiter hat die Lehrer in ihrer Unterrichts- und Erziehungsarbeit (§ 17) zu beraten und sich vom Stand des Unterrichtes und von den Leistungen der Schüler regelmäßig zu überzeugen.
 (4) Außer den ihm obliegenden unterrichtlichen, erzieherischen und administrativen Aufgaben hat er für die Einhaltung aller Rechtsvorschriften und schulbehördlichen Weisungen sowie für die Führung der Amtsschriften der Schule und die Ordnung in der Schule zu sorgen. Für die Beaufsichtigung der Schüler im Sinne des § 51 Abs. 3 hat er eine Diensteinteilung zu treffen. Er hat dem Schulerhalter wahrgenommene Mängel der Schulliegenschaften und ihrer Einrichtungen zu melden.
 (5) Pflichten, die dem Schulleiter auf Grund von anderen, insbesondere von dienstrechtlichen Vorschriften obliegen, bleiben unberührt.
-(6) In Schulen, an denen ein ständiger Stellvertreter des Schulleiters bestellt ist, hat dieser den Schulleiter bei der Erfüllung seiner Aufgaben zu unterstützen. Die ihm im einzelnen obliegenden Pflichten sind durch Dienstanweisung des Bundesministers für Unterricht und Kunst (Anm.: jetzt: Unterricht und kulturelle Angelegenheiten) festzulegen.
-(7) In Schulen, in denen ein Lehrer zur Unterstützung des Schulleiters bestellt wird, obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit der pädagogischen Arbeit in der Schule stehen. Die diesem Lehrer im einzelnen obliegenden Pflichten sind durch Dienstanweisung des Bundesministers für Unterricht und Kunst (Anm.: jetzt: Unterricht und kulturelle Angelegenheiten) festzulegen.
+(6) In Schulen, an denen ein ständiger Stellvertreter des Schulleiters bestellt ist, hat dieser den Schulleiter bei der Erfüllung seiner Aufgaben zu unterstützen. Die ihm im einzelnen obliegenden Pflichten sind durch Dienstanweisung des Bundesministers für Unterricht und kulturelle Angelegenheiten festzulegen.
+(7) In Schulen, in denen ein Lehrer zur Unterstützung des Schulleiters bestellt wird, obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit der pädagogischen Arbeit in der Schule stehen. Die diesem Lehrer im einzelnen obliegenden Pflichten sind durch Dienstanweisung des Bundesministers Unterricht und kulturelle Angelegenheiten festzulegen.
 (8) An ganztägigen Schulformen, in denen ein Lehrer oder Erzieher zur Unterstützung des Schulleiters bezüglich des Betreuungsteiles bestellt wird (Leiter des Betreuungsteiles), obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit diesem Bereich der Schule stehen; die diesem Lehrer einzeln obliegenden Pflichten können generell durch Dienstanweisung des Bundesministers für Unterricht und kulturelle Angelegenheiten oder im Einzelfall durch den Schulleiter festgelegt werden.
 
 ## § 57
@@ -1236,7 +1236,7 @@ Schulverzeichnisse, Protokolle, Formblätter
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12125971","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 82","id":"NOR12126623","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1251,6 +1251,13 @@ Schulverzeichnisse, Protokolle, Formblätter
 (5b) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 468/1995 treten wie folgt in Kraft:
 - 1. § 3 Abs. 2 und 6, § 7 Abs. 1, 3 und 4, § 11 Abs. 6, § 12 Abs. 2 und 9, § 13 Abs. 2, § 14 Abs. 3 bis 5 und 7, § 15 Abs. 1 bis 4, § 16 Abs. 3, § 17 Abs. 3, § 18 Abs. 7 und 10, § 19 Abs. 2, § 21 Abs. 1, § 22 Abs. 9, § 29 Abs. 6, § 31a, § 31b Abs. 2, § 31c Abs. 1 und 4, § 34 Abs. 1, § 35 Abs. 1, § 39 Abs. 4, § 40 Abs. 2, § 42 Abs. 2, 4 und 10, § 44 Abs. 1 und 2, § 52, § 53, § 54a Abs. 2, § 55 Abs. 4, § 56 Abs. 8, § 59a Abs. 12, § 63a Abs. 5, § 64 Abs. 19, § 65 Abs. 1, § 66 Abs. 4, § 75 Abs. 1 und 3, § 76 Abs. 1, § 77 Abs. 1 und § 83 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
 - 2. § 63a Abs. 2, 12 und 14 sowie § 64 Abs. 2, 11 und 13 mit 1. September 1995.
+(5c) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 767/1996 treten wie folgt in Kraft:
+- 1. § 3 Abs. 7b, § 12a Abs. 2, § 18 Abs. 8, § 22 Abs. 2 lit. l und Abs. 10, § 23 Abs. 5, § 25 Abs. 3, § 36 Abs. 2, 3 und 5, § 37 Abs. 1, § 42 Abs. 3 (hinsichtlich der Wendung „Unterricht und kulturelle Angelegenheiten“) und 15, § 54a Abs. 3 sowie § 56 Abs. 6 und 7 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
+- 2. der Entfall des § 3 Abs. 3 und 4, § 4 Abs. 3, § 9 Abs. 1, § 10 Abs. 2, der Entfall des § 10 Abs. 3, § 11 Abs. 3, § 13 Abs. 1a und 2, § 13a Abs. 1, § 14 Abs. 6, der Entfall des § 14 Abs. 7, § 16 Abs. 3, § 17 Abs. 4, § 19 Abs. 4, § 22 Abs. 2 lit. h und Abs. 4, § 23 Abs. 1, § 25 Abs. 1 und 9, § 27 Abs. 1 und 3, der Entfall des § 31a samt Überschrift, § 33 Abs. 2 lit. e und f, § 44a samt Überschrift, § 45 Abs. 5, § 46 Abs. 3, § 52, § 53, der Entfall des § 55 Abs. 4, § 56 Abs. 6 und 7, § 58 Abs. 2 Z 2 lit. b und c, § 61 Abs. 2 Z 2 lit. b und c, der Entfall des § 63 Abs. 3, § 63a Abs. 2, § 64 Abs. 2 Z 1 lit. a und Z 2 lit. c sowie Abs. 7, § 65 Abs. 1, § 70 Abs. 1 lit. d, i und j sowie sowie § 71 Abs. 8 mit 1. Februar 1997,
+- 3. § 5 Abs. 4, § 22 Abs. 8, § 28 Abs. 3, § 32 Abs. 8, die Überschrift des 8. Abschnittes, die Überschrift des § 34, § 34 Abs. 1, § 35 Abs. 2, § 36 Abs. 1 und 6, § 37 Abs. 5, § 38 Abs. 4, § 39 Abs. 1 und 3, § 41 samt Überschrift, § 42 Abs. 1, 3, 4, 6, 6a, 9, 10 und 13, § 64 Abs. 2 Z 1 lit. l und m sowie Abs. 11, § 68 lit. q, r und s, § 70 Abs. 1 lit. g und h, § 71 Abs. 2 lit. e sowie § 77 lit. c mit 1. April 1997,
+- 4. § 5 Abs. 1, § 11 Abs. 1, 7 und 8, § 12 Abs. 6, § 20 Abs. 3, § 22 Abs. 2 lit. g, § 28 Abs. 4, § 29 Abs. 1 bis 4, 7 und 8, § 31b Abs. 2, § 59, § 59a Abs. 2, 3, 5, 6, 9 und 11, § 63 Abs. 4, § 63a Abs. 1 und 14 sowie § 64 Abs. 1, 3, 7 (Anm.: bei der Aufzählung § 64 Abs. 7 handelt es sich um ein redaktionelles Versehen) und 13 mit 1. September 1997,
+- 5. § 9 Abs. 1a, § 25 Abs. 5a sowie § 28 Abs. 1 mit 1. September 1997 schulstufenweise aufsteigend,
+- 6. § 32 Abs. 2 mit 1. September 1998.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 83
