@@ -12,6 +12,14 @@ language_status: "official"
 
 # Journalistengesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12092353","since":"1955-08-05","amended_by":"BGBl. Nr. 158/1955"} -->
+
+Geltungsgebiet des Gesetzes
+§ 1.
+(1) Die Vorschriften dieses Gesetzes gelten für alle mit der Verfassung des Textes oder mit der Zeichnung von Bildern betrauten Mitarbeiter einer Zeitungsunternehmung, die mit festen Bezügen angestellt sind und diese Tätigkeit nicht bloß als Nebenbeschäftigung ausüben (Redakteure, Schriftleiter).
+(2) Die Vorschriften dieses Gesetzes gelten sinngemäß für die Mitarbeiter einer Nachrichtenagentur, einer Rundfunkunternehmung (Ton- oder Bildfunk) oder einer Filmunternehmung, die mit der Gestaltung des Textes oder mit der Herstellung von Bildern (Laufbildern) über aktuelles Tagesgeschehen betraut und mit festen Bezügen angestellt sind und diese Tätigkeit nicht bloß als Nebenbeschäftigung ausüben.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12092354","since":"1920-02-29"} -->
 
