@@ -388,29 +388,29 @@ erhoben wurden.
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40042665","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Entgeltlichkeit der Leistungen
-§ 32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
-(2) Die Höhe der Entgelte und Kostenersätze sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen.
+**Entgeltlichkeit der Leistungen**
+§32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
+(2) Die Höhe der Entgelte und Kostenersätze sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen. Bei der Berechnung des Kostenersatzes gemäß Abs.4 Z1 sind allfällige Kostenreduzierungen zu berücksichtigen, die sich bei der betreffenden Statistik gemäß Abs.3 Z1, für die dieser Kostenersatz zu leisten ist, durch Reduzierung der Erhebungsintervalle, der Erhebungsmerkmale oder durch Änderung der Erhebungsart (Stichprobenerhebung anstatt Vollerhebung; Erhebung durch Heranziehung von Verwaltungs- und Registerdaten anstatt Erhebung durch Befragung) ergeben.
 (3) Der Bundesanstalt werden die Kosten
-- 1. für die Aufgaben gemäß § 23 Abs. 1 Z 2 bis 8 sowie für die in Anlage II angeführten statistischen Erhebungen und Statistiken in den zum 31. Dezember 2002 für die Volkswirtschaftliche Gesamtrechnung notwendigen oder in Rechtsakten gemäß § 4 Abs. 1 Z 1 und 2 oder in Verordnungen gemäß § 4 Abs. 4 vorgesehenen Ausmaßen und Periodizitäten pauschal durch den Betrag gemäß Abs. 5 und
-- 2. für die übrigen Aufgaben gemäß § 23 Abs. 1 entsprechend Abs. 2
+- 1. für die Aufgaben gemäß §23 Abs.1 Z2 bis 8 sowie für die in Anlage II angeführten statistischen Erhebungen und Statistiken in den zum 31.Dezember 2002 für die Volkswirtschaftliche Gesamtrechnung notwendigen oder in Rechtsakten gemäß §4 Abs.1 Z1 und 2 oder in Verordnungen gemäß §4 Abs.4 vorgesehenen Ausmaßen und Periodizitäten pauschal durch den Betrag gemäß Abs.5 und
+- 2. für die übrigen Aufgaben gemäß §23 Abs.1 entsprechend Abs.2
 ersetzt.
-(4) Die Kostenersätze gemäß Abs. 3 haben zu leisten:
-- 1. für Statistiken und statistische Erhebungen der nach dem Gegenstand der Statistik oder Erhebung gemäß § 2 Abs. 1 Z 2 des Bundesministeriengesetzes 1986 zuständige Bundesminister, soweit diese über Abs. 3 Z 1 hinausgehen;
-- 2. für Aufgaben gemäß § 23 Abs. 1 Z 9 der für diese Aufgabe zuständige Bundesminister;
-- 3. für die Aufgaben gemäß Abs. 3 Z 1 der Bundeskanzler.
-(5) Der Pauschalbetrag beträgt ab dem 1. Jänner 2000 jährlich 50,391 Millionen Euro.
-(6) Zusätzlich zum jeweiligen Jahrespauschalbetrag gemäß Abs. 5 leistet der Bund der Bundesanstalt zur Abdeckung der Aufwendungen in der Startphase für EDV-Investitionen, für die Einrichtung von Datenbanken, für Zusatzaufwendungen, die durch die neue Rechtsform und Anfangsinvestitionen, die durch zusätzliche Aufgaben bedingt sind, folgende Beträge:
+(4) Die Kostenersätze gemäß Abs.3 haben zu leisten:
+- 1. für Statistiken und statistische Erhebungen der nach dem Gegenstand der Statistik oder Erhebung gemäß §2 Abs.1 Z2 des Bundesministeriengesetzes1986 zuständige Bundesminister, soweit diese über Abs.3 Z1 hinausgehen;
+- 2. für Aufgaben gemäß §23 Abs.1 Z9 der für diese Aufgabe zuständige Bundesminister;
+- 3. für die Aufgaben gemäß Abs.3 Z1 der Bundeskanzler.
+(5) Der Pauschalbetrag beträgt ab dem 1.Jänner 2000 jährlich 50,391 Millionen Euro.
+(6) Zusätzlich zum jeweiligen Jahrespauschalbetrag gemäß Abs.5 leistet der Bund der Bundesanstalt zur Abdeckung der Aufwendungen in der Startphase für EDV-Investitionen, für die Einrichtung von Datenbanken, für Zusatzaufwendungen, die durch die neue Rechtsform und Anfangsinvestitionen, die durch zusätzliche Aufgaben bedingt sind, folgende Beträge:
 - 1. im Jahr 2000: 42,4 Millionen Schilling;
 - 2. im Jahr 2001: 35 Millionen Schilling;
 - 3. im Jahr 2002: 1,453 Millionen Euro.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
-(9) Den Bundesministern, die Kostenersätze gemäß Abs. 4 Z 1 und 2 zu leisten haben, ist auf Verlangen Einsicht in die Unterlagen über die Berechnung der Kostenersätze zu gewähren. Die Kostenersätze sind nach Maßgabe des Bedarfs quartalsweise im voraus anzuweisen.
-(10) Für Leistungen gemäß § 23 Abs. 2 und § 29 Abs. 1 ist von der Bundesanstalt ein Entgelt zu vereinbaren, das die mit der Vertragserfüllung verbundenen zusätzlichen Kosten deckt.
-(11) Eine Finanzierung der Aufgaben gemäß § 23 Abs. 2 durch Mittel aus den Aufgaben gemäß § 23 Abs. 1 ist unzulässig.
-(12) Die gemäß § 11 Abs. 4 den Gemeinden zu leistende Kostenabfindung wird der Bundesanstalt vom Bund unter Berücksichtigung der für diese Zwecke erhaltenen Einnahmen gesondert ersetzt.
-(13) Die gemäß Abs. 6 in einem Kalenderjahr nicht benötigten Mittel können im darauffolgenden Kalenderjahr in Anspruch genommen werden.
+(7) (Anm.: aufgehoben durch BGBl.I Nr.71/2003)
+(8) (Anm.: aufgehoben durch BGBl.I Nr.71/2003)
+(9) Den Bundesministern, die Kostenersätze gemäß Abs.4 Z1 und 2 zu leisten haben, ist auf Verlangen Einsicht in die Unterlagen über die Berechnung der Kostenersätze zu gewähren. Die Kostenersätze sind nach Maßgabe des Bedarfs quartalsweise im voraus anzuweisen.
+(10) Für Leistungen gemäß §23 Abs.2 und §29 Abs.1 ist von der Bundesanstalt ein Entgelt zu vereinbaren, das die mit der Vertragserfüllung verbundenen zusätzlichen Kosten deckt.
+(11) Eine Finanzierung der Aufgaben gemäß §23 Abs.2 durch Mittel aus den Aufgaben gemäß §23 Abs.1 ist unzulässig.
+(12) Die gemäß §11 Abs.4 den Gemeinden zu leistende Kostenabfindung wird der Bundesanstalt vom Bund unter Berücksichtigung der für diese Zwecke erhaltenen Einnahmen gesondert ersetzt.
+(13) Die gemäß Abs.6 in einem Kalenderjahr nicht benötigten Mittel können im darauffolgenden Kalenderjahr in Anspruch genommen werden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12067265","since":"2000-01-01"} -->
@@ -846,7 +846,7 @@ Errichtung des Statistikrates
 
 Inkrafttreten, Übergangsbestimmungen
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
-(2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesstatistikgesetz 1965, BGBl. Nr. 91, außer Kraft. Bis zum Ablauf des 31. Dezember 2002 sind jedoch § 2 Abs. 2 bis 5, § 3 Abs. 2, § 4 Abs. 2, § 7 Abs. 1 und Abs. 4 bis 6, § 8 sowie § 9 des Bundesstatistikgesetzes 1965 auf die Verordnungen gemäß Abs. 3 anzuwenden.
+(2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesstatistikgesetz 1965, BGBl. Nr. 91, außer Kraft.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
 (4) Die Verordnung über die Statistische Zentralkommission und Fachbeiräte, BGBl. Nr. 31/1966, gilt als Verordnung gemäß § 65 Abs. 2 weiter. Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes berufenen Mitglieder und Ersatzmitglieder der Statistischen Zentralkommission und die Mitglieder der Fachbeiräte gelten nach diesem Bundesgesetz bestellt.
 (5) § 23 Abs. 2 lit. c des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, findet auf den zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes tätigen Zentralausschuß beim Bundeskanzleramt keine Anwendung.
