@@ -13,21 +13,21 @@ language_status: "official"
 # Postsparkassengesetz 1969
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12069407","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12088304","since":"1997-05-14","amended_by":"BGBl. Nr. 742/1996"} -->
 
-ABSCHNITT I
-Allgemeine Bestimmungen
+**ABSCHNITT I**
+**Allgemeine Bestimmungen**
 § 1. (1) Mit dem Inkrafttreten dieses Bundesgesetzes wird die Österreichische Postsparkasse mit eigener Rechtspersönlichkeit errichtet, sie ist die Hauptstelle für den Postscheckverkehr und den Postsparverkehr.
 (2) Der Bund haftet für alle Verbindlichkeiten der Österreichischen Postsparkasse als Bürge (§§ 1346, 1355 allgemeines bürgerliches Gesetzbuch).
 (3) Die Österreichische Postsparkasse hat ihren Sitz in Wien; sie ist berechtigt, auch außerhalb ihres Sitzes Zweigstellen zu unterhalten.
-(4) Soweit im folgenden nicht etwas anderes bestimmt wird, findet das Bankwesengesetz BGBl. Nr. 532/1993 in der jeweils geltenden Fassung mit Ausnahme der §§ 4 bis 7, 21 und 73 Abs. 1 Z 1 und 7 Anwendung.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 742/1996)
 (5) Die Österreichische Postsparkasse ist berechtigt, Partizipationskapital im Sinne des § 23 Abs. 4 und 5 BWG und Ergänzungskapital im Sinne des § 23 Abs. 7 BWG aufzunehmen und zu erwerben sowie Vereinbarungen über nachrangiges Kapital im Sinne des § 23 Abs. 8 BWG abzuschließen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12069408","since":"1983-02-17","amended_by":"BGBl. Nr. 80/1983"} -->
+<!-- {"label":"§ 2","id":"NOR12088305","since":"1997-05-14","amended_by":"BGBl. Nr. 742/1996"} -->
 
-§ 2. (1) Der Bund hat im Namen und auf Rechnung der Österreichischen Postsparkasse durch die Post im Postscheck- und Postsparverkehr Einzahlungen entgegenzunehmen und Auszahlungen zu leisten. Die Bestimmungen über die von der Post für die Österreichische Postsparkasse zu besorgenden Geschäfte sind von der Österreichischen Postsparkasse mit Zustimmung des Bundesministers für Verkehr zu erlassen.
-(2) Für die Leistungen der Post im Sinne des Abs. 1 hat die Österreichische Postsparkasse dem Bund eine angemessene jährliche Vergütung zu entrichten. Die Höhe der Vergütung ist nach den für die Leistungen der Post auflaufenden Kosten zu berechnen und einvernehmlich zwischen dem Bundesminister für Verkehr und der Österreichischen Postsparkasse festzulegen.
+§ 2. (1) Die Post und Telekom Austria Aktiengesellschaft hat im Namen und auf Rechnung der Österreichische Postsparkasse Aktiengesellschaft im Postscheck- und Postsparverkehr Einzahlungen entgegenzunehmen und Auszahlungen zu leisten; sie ist mit der Vermittlung und dem Abschluß aller anderen Bankgeschäfte der Österreichische Postsparkasse Aktiengesellschaft betraut. Die Bestimmungen über die von der Post und Telekom Austria Aktiengesellschaft für die Österreichische Postsparkasse Aktiengesellschaft zu besorgenden Geschäfte sind von der Österreichische Postsparkasse Aktiengesellschaft mit Zustimmung der Post und Telekom Austria Aktiengesellschaft zu erlassen.
+(2) Die Grundsätze der Zusammenarbeit zwischen der Post und Telekom Austria Aktiengesellschaft und der Österreichische Postsparkasse Aktiengesellschaft, insbesondere die für die Leistungen der Post und Telekom Austria Aktiengesellschaft im Sinne des Abs. 1 angemessene Vergütung, sind in einem langfristigen Kooperationsvertrag zwischen den beiden Aktiengesellschaften festzulegen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12069409","since":"1970-01-01"} -->
@@ -218,9 +218,9 @@ Geschäftsbetrieb
 § 19. Die Österreichische Postsparkasse hat die Aushänge gemäß § 35 Abs. 1 lit. a, b und d BWG auch in den Schalterräumen der Postämter zu gewährleisten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12069426","since":"1970-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12088307","since":"1997-05-14","amended_by":"BGBl. Nr. 742/1996"} -->
 
-§ 20. Die Bedingungen für den Geschäftsverkehr zwischen der Österreichischen Postsparkasse und deren Kunden sind in Geschäftsbestimmungen enthalten, die im „Amtsblatt zur Wiener Zeitung'' kundzumachen sind.
+§ 20. Die Bedingungen für den Postscheck- und den Postsparverkehr zwischen der Österreichische Postsparkasse Aktiengesellschaft und deren Kunden sind in Geschäftsbestimmungen enthalten, die im „Amtsblatt zur Wiener Zeitung“ kundzumachen sind.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12069427","since":"1970-01-01"} -->
@@ -228,10 +228,10 @@ Geschäftsbetrieb
 § 21. Zur Deckung ihres Aufwandes ist die Österreichische Postsparkasse berechtigt, ihren Kunden geleistete Dienste und gelieferte Drucksorten in Rechnung zu stellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12069428","since":"1983-02-17","amended_by":"BGBl. Nr. 80/1983"} -->
+<!-- {"label":"§ 22","id":"NOR12088308","since":"1997-05-14","amended_by":"BGBl. Nr. 742/1996"} -->
 
 § 22. (1) Die Österreichische Postsparkasse kann die Aufnahme von Geschäftsverbindungen ohne Angabe von Gründen ablehnen.
-(2) Die Österreichische Postsparkasse haftet, ausgenommen im Falle eines vorsätzlichen Verschuldens, weder für die rechtzeitige Buchung von Einzahlungen noch für die rechtzeitige Ausführung von Aufträgen jeder Art, sondern lediglich für die eingezahlten Beträge.
+(2) Die Österreichische Postsparkasse Aktiengesellschaft haftet im Postscheckverkehr, ausgenommen im Falle eines vorsätzlichen Verschuldens, weder für die rechtzeitige Buchung von Einzahlungen noch für die rechtzeitige Ausführung von Aufträgen jeder Art, sondern lediglich für die eingezahlten Beträge.
 (3) (Anm.: Aufgehoben durch § 36 Abs. 6, BGBl. Nr. 63/1979.)
 (4) (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 80/1983.)
 
@@ -259,11 +259,11 @@ ABSCHNITT V
 § 26. Alle dem Österreichischen Postsparkassenamt in Bundesgesetzen bisher eingeräumten Abgabenbefreiungen gelten in gleicher Weise für das Österreichische Postsparkassenamt und die Österreichische Postsparkasse.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12069433","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 27","id":"NOR12088309","since":"1997-05-14"} -->
 
 § 27. (1) Die Österreichische Postsparkasse ist nicht verpflichtet, ihre Firma oder ihre geschäftsführenden Organe im Firmenbuch eintragen zu lassen.
 (2) Die Österreichische Postsparkasse ist berechtigt, ihrer Firma auf den Firmenschildern, Schriftstücken und Ausfertigungen das Bundeswappen beizusetzen. Dieses kann mit einem die Österreichische Postsparkasse charakterisierenden Emblem ergänzt oder abgeändert werden.
-(3) Die Österreichische Postsparkasse ist ein Rechtsträger im Sinne des § 2 Abs. 1 Z 2 des Prokuraturgesetzes, StGBl. Nr. 172/1945, der von der Finanzprokuratur zu vertreten und zu beraten ist.
+(3) Die Österreichische Postsparkasse und die Österreichische Postsparkasse Aktiengesellschaft können sich von der Finanzprokuratur unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12069434","since":"1970-01-01"} -->
