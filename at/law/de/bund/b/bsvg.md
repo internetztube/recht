@@ -93,7 +93,8 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 **Teilversicherung in der Krankenversicherung**
 § 4. In der Krankenversicherung sind überdies auf Grund dieses Bundesgesetzes pflichtversichert:
 - 1. die Bezieher einer Pension (Übergangspension) und die Bezieher von Übergangsgeld gemäß § 156, wenn sie nicht gemäß § 2 Abs. 6 dieses Bundesgesetzes oder gemäß § 4 Abs. 1 Z 8 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 3 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes versichert sind, solange sich diese Personen ständig im Inland aufhalten;
-- 2. die im § 2 Abs. 1 Z 2 genannten Personen für die Dauer eines Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990, BGBl. Nr. 305, sofern nicht im Zeitpunkt des Antrittes des Präsenz- oder Ausbildungsdienstes ein Ausnahmegrund gemäß § 5 gegeben war.
+- 2. die im § 2 Abs. 1 Z 2 genannten Personen für die Dauer eines Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990, BGBl. Nr. 305, sofern nicht im Zeitpunkt des Antrittes des Präsenz- oder Ausbildungsdienstes ein Ausnahmegrund gemäß § 5 gegeben war;
+- 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Sozialversicherungsanstalt der Bauern zuständig ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40006015","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -116,7 +117,8 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 - 2. bei den gemäß § 4 Z 1 pflichtversicherten Personen mit dem Tage des Anfalls der Pension oder mit dem Tage, ab dem das Übergangsgeld gebührt;
 - 3. bei den gemäß § 2 Abs. 5 als Pflichtversicherte geltenden Personen mit dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten;
 - 4. bei den gemäß § 2 Abs. 6 pflichtversicherten Personen mit dem Tag des Beginnes der Ausbildung;
-- 5. nach Wegfall eines Ausnahmegrundes gemäß § 5 mit dem dem Wegfall des Ausnahmegrundes folgenden Tag.
+- 5. nach Wegfall eines Ausnahmegrundes gemäß § 5 mit dem dem Wegfall des Ausnahmegrundes folgenden Tag;
+- 6. bei den im § 4 Z 3 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (2) Wurde ein Antrag auf Zuerkennung einer Pension (Übergangspension) gestellt, deren Bezug die Krankenversicherung nach § 4 Z. 1 begründet, und liegt kein Ausnahmegrund vor, so hat der Versicherungsträger zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist dem Pensionswerber zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 (3) Die Pflichtversicherung in der Pensionsversicherung beginnt mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich zum 15. dieses Monates eintreten, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Wegfall eines Ausnahmegrundes gemäß § 5.
 (4) Die Pflichtversicherung in der Unfallversicherung beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
@@ -129,7 +131,8 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 - 1. bei den gemäß § 2 Abs. 1 und § 4 Z. 2 Pflichtversicherten mit dem Tag des Wegfalles der Voraussetzungen;
 - 2. bei den gemäß § 2 Abs. 6 Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
 - 3. bei den gemäß § 4 Z. 1 Pflichtversicherten mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld ausgezahlt wird bzw. in dem die Voraussetzung gemäß § 4 Z. 1 letzter Halbsatz weggefallen ist;
-- 4. bei Eintritt eines Ausnahmegrundes gemäß § 5 mit dem Tag des Eintrittes des Ausnahmegrundes.
+- 4. bei Eintritt eines Ausnahmegrundes gemäß § 5 mit dem Tag des Eintrittes des Ausnahmegrundes;
+- 5. bei den im § 4 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird.
 (2) Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
 (3) Die Pflichtversicherung in der Pensionsversicherung endet mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich 15. dieses Monates wegfallen, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Eintritt eines Ausnahmegrundes gemäß § 5.
 (4) Die Pflichtversicherung in der Unfallversicherung endet mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
@@ -1347,29 +1350,6 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (____________________
 Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 309 S)
 
-## § 99
-<!-- {"label":"§ 99","id":"NOR40006128","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
-
-**Teilzeitbeihilfe**
-§ 99. (1) Anspruch auf Teilzeitbeihilfe hat die Mutter oder der Vater, die (der) auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert ist, wenn sie (er) mit dem Kind in Hausgemeinschaft lebt und das Kind überwiegend selbst pflegt oder es sich in einer Krankenanstalt in Pflege befindet. Der Vater hat nur dann Anspruch auf Teilzeitbeihilfe, wenn die Mutter, die Anspruch auf Karenzgeld oder Teilzeitbeihilfe nach dem KGG, auf Karenzurlaubsgeld nach dem KUG, auf gleichartige Leistungen auf Grund landesgesetzlicher Vorschriften oder auf Teilzeitbeihilfe nach diesem Bundesgesetz oder nach § 102b Abs. 1 GSVG hat, keine dieser Leistungen zur Gänze oder für einen bestimmten Zeitraum bezieht oder wenn die Mutter einen Anspruch auf solche Leistungen nicht hat. Nimmt der Vater die Teilzeitbeihilfe in Anspruch, so ist dem Versicherungsträger nachzuweisen, dass die Mutter eine in diesem Absatz genannte Leistung nicht bezieht.
-(2) Für den Anspruch nach Abs. 1 steht der Geburt eines Kindes die Annahme eines Wahlkindes oder die Übernahme in unentgeltliche Pflege gleich, sofern die Übernahme in Pflege in der Absicht erfolgt, das Kind als Wahlkind anzunehmen.
-(3) Teilzeitbeihilfe gebührt auf Antrag im Anschluss an die Leistung nach § 98, bei Fehlen einer solchen ab dem Tag der Geburt, in den Fällen des Abs. 2 jedoch frühestens ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, bis zur Vollendung des 18. Lebensmonates des Kindes.
-(4) Die Teilzeitbeihilfe beträgt 94 S täglich. Mit 1. Jänner eines jeden Jahres ist dieser Betrag mit dem jeweiligen Anpassungsfaktor (§ 47) zu vervielfachen.
-
-## § 99a
-<!-- {"label":"§ 99a","id":"NOR40006129","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
-
-**Ruhen des Leistungsanspruches auf Teilzeitbeihilfe**
-§ 99a. Der Anspruch auf Teilzeitbeihilfe ruht neben den im § 54 genannten Fällen auch während
-- 1. eines Dienstverhältnisses, aus dem ein Erwerbseinkommen bezogen wird, das das nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, jeweils in Betracht kommende Entgelt übersteigt,
-- 2. des Bezuges von Teilzeitbeihilfe nach dem GSVG, von Karenzgeld oder Teilzeitbeihilfe nach dem KGG, von Karenzurlaubsgeld nach dem KUG und von gleichartigen Leistungen auf Grund landesgesetzlicher Vorschriften,
-- 3. des Bezuges von Kranken- oder Wochengeld,
-- 4. des Bezuges von Sonderunterstützung nach den Bestimmungen des Mutterschutzgesetzes,
-- 5. der Unterbringung in einer Heil- oder Pflegeanstalt,
-- 6. des Bezuges einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit bzw. der dauernden Erwerbsunfähigkeit,
-- 7. des Bezuges von Entgelt gemäß § 5 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974,
-- 8. des Bezuges von Übergangsgeld aus der gesetzlichen Unfall- oder Pensionsversicherung.
-
 ## § 99b
 <!-- {"label":"§ 99b","id":"NOR40006130","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -1533,13 +1513,13 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen. Der Erziehung des Kindes im Inland steht eine solche in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR) gleich, wenn für dieses Kind Anspruch auf eine Geldleistung aus dem Versicherungsfall der Mutterschaft nach diesem oder einem anderen Bundesgesetz bzw. auf Betriebshilfe nach dem Betriebshilfegesetz besteht bzw. bestanden hat und die Zeit der Kindererziehung nach dem Inkrafttreten dieses Abkommens liegt.
 (4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5, 6 und 7.
 (5) Für den Elternteil,
-- 1. der im maßgeblichen Zeitraum Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
+- 1. der im maßgeblichen Zeitraum Kinderbetreuungsgeld, Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
 - 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
 besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen hat.
 Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
-(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung) besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
+(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung) besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
 (7) Im Falle der Abs. 5 und 6 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
-(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8 vH zu entrichten. Als Beitragsgrundlage gilt die im § 227a Abs. 8 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes genannte.
+(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8% der Beitragsgrundlage zu entrichten. Als Beitragsgrundlage gilt die im § 227a Abs. 8 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes genannte.
 
 ## § 107b
 <!-- {"label":"§ 107b","id":"NOR40006140","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
@@ -1610,13 +1590,20 @@ Beitragszeit der freiwilligen Versicherung.
 <!-- {"label":"§ 110a","id":"NOR40023085","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Berücksichtigung von Versicherungsmonaten**
-§ 110a. (1) Für die Feststellung der Erfüllung der Wartezeit (§ 111), die Bildung der Bemessungsgrundlagen (§§ 113 und 114), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 116), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 118), für die Erfüllung der Anspruchsvoraussetzungen gemäß § 122 Abs. 1 Z 2 und für die Bemessung des Steigerungsbetrages (§ 130) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+§ 110a. (1) Für die Bildung der Bemessungsgrundlagen (§§ 113 und 114), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 116), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 118) und für die Bemessung des Steigerungsbetrages (§ 130) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
 Beitragsmonat der Pflichtversicherung,
-leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten gemäß den § 107a oder § 107b,
+leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 107a und 107b,
 Beitragsmonat der freiwilligen Versicherung,
-Ersatzmonat gemäß § 107a oder § 107b,
-leistungsunwirksamer Ersatzmonat
-(2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 130) als leistungswirksamer Ersatzmonat zu zählen.
+Ersatzmonat nach den §§ 107a und 107b,
+leistungsunwirksamer Ersatzmonat.
+(2) Für die Feststellung und Erfüllung der Wartezeit (§ 111) und für die Erfüllung der Anspruchsvoraussetzungen nach den §§ 122 Abs. 1 Z 2, 122a Abs. 1 Z 2 und 122b Abs. 1 Z 1 sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+Beitragsmonat der Pflichtversicherung,
+Beitragsmonat der freiwilligen Versicherung,
+Ersatzmonat nach den §§ 107a und 107b, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist,
+leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 107a und 107b,
+sonstiger Ersatzmonat nach den §§ 107a und 107b,
+leistungsunwirksamer Ersatzmonat.
+(3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 130) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40023088","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -1646,6 +1633,9 @@ leistungsunwirksamer Ersatzmonat
   - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
 - 2. für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind;
 - 3. für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a ASVG beruhen, erworben sind.
+(7) Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 6 sind auch Ersatzmonate nach § 107a dieses Bundesgesetzes oder nach § 227a ASVG oder nach § 116a GSVG im Ausmaß von höchstens 18 Kalendermonaten je Kind zu berücksichtigen, gezählt ab der Geburt des Kindes, wenn
+- 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
+- 2. sich diese Ersatzmonate nicht mit Beitragsmonaten decken.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40006149","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
