@@ -447,6 +447,11 @@ Weitergeltendes Übergangsrecht
 betraut.
 (2) Die Wahrnehmung der Aufgaben des Bundes als Träger von Privatrechten nach diesem Bundesgesetz obliegt bezüglich der Errichtung und Indstandhaltung von Wasserbauten an der Donau, der March und der Thaya von der Staatsgrenze bei Bernhardsthal bis zur Einmündung in die March sowie an der Enns von Flußkilometer 2,7 bis zur Mündung in die Donau und an der Traun von Flußkilometer 1,8 bis zur Mündung in die Donau, ferner bezüglich der Verwaltung des Wasserwirtschaftsfonds dem Bundesminister für Bauten und Technik, bezüglich der übrigen Maßnahmen dem Bundesminister für Land- und Forstwirtschaft.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR12137838","since":"1994-07-15","amended_by":"BGBl. Nr. 516/1994"} -->
+
+§ 35. Die §§ 1 Abs. 1 Z 1 lit. i, 2 Z 17 und 26 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 516/1994 treten mit 1. Juli 1994 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161709","since":"1986-01-01"} -->
 
