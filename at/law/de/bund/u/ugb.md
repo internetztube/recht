@@ -80,12 +80,10 @@ Firmenbuch.
 (4) Das Gericht hat auf Verlangen eine Bescheinigung darüber zu erteilen, daß bezüglich des Gegenstandes einer Eintragung weitere Eintragungen nicht vorhanden sind oder daß eine bestimmte Eintragung nicht erfolgt ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12021542","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 10","id":"NOR40013455","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 10. (1) Die nach dem Dritten Buch dieses Gesetzes vorzunehmenden Veröffentlichungen sind im „Amtsblatt zur Wiener Zeitung“ bekanntzumachen.
-(2) Die sonstigen Veröffentlichungen, insbesondere die Eintragungen in das Firmenbuch, sind auch im „Zentralblatt für die Eintragungen in das Firmenbuch in der Republik Österreich“ bekanntzumachen. Soweit nicht das Gesetz etwas anderes vorschreibt, werden die Eintragungen ihrem ganzen Inhalt nach veröffentlicht.
-(3) Mit dem Ablauf des Tages, an welchem das letzte der die Bekanntmachung enthaltenden Blätter erschienen ist, gilt die Bekanntmachung als vorgenommen.
-(4) Die Veröffentlichungen sind tunlichst innerhalb eines Zeitraumes von zwei Monaten nach Erteilung der Druckgenehmigung in leicht lesbarer Schrift vorzunehmen; sie können in einer Beilage zum Blatt zusammengefaßt werden.
+§ 10. (1) Eintragungen im Firmenbuch und sonstige vom Firmenbuchgericht vorzunehmende Veröffentlichungen sind in der Ediktsdatei (§ 89j GOG) und im “Amtsblatt zur Wiener Zeitung” bekannt zu machen. Soweit nicht das Gesetz etwas anderes vorschreibt, werden die Eintragungen ihrem ganzen Inhalt nach veröffentlicht. Mit dem im § 89j Abs. 1 letzter Satz GOG genannten Zeitpunkt gilt die Bekanntmachung als vorgenommen; die Bekanntmachung muss zumindest einen Monat lang abfragbar bleiben.
+(2) Die Veröffentlichungen im “Amtsblatt zur Wiener Zeitung” sind tunlichst innerhalb eines Zeitraumes von zwei Monaten nach Erteilung der Druckgenehmigung in leicht lesbarer Schrift vorzunehmen; sie können in einer Beilage zum Blatt zusammengefasst werden. Der betroffene Rechtsträger hat das Entgelt für die Veröffentlichung an die Wiener Zeitung GmbH zu bezahlen. Der Bundeskanzler hat durch Verordnung Höchstsätze für diese Entgelte festzusetzen. Diese Höchstsätze müssen sich an marktüblichen Einschaltungskosten orientieren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12021544","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -117,10 +115,10 @@ Firmenbuch.
 (4) Für Bestellscheine ist Abs. 3 nicht anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12021548","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 15","id":"NOR40013456","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 15. (1) Solange eine in das Firmenbuch einzutragende Tatsache nicht eingetragen und bekannt gemacht ist, kann sie von demjenigen, in dessen Angelegenheiten sie einzutragen war, einem Dritten nicht entgegengesetzt werden, es sei denn, daß sie diesem bekannt war.
-(2) Ist die Tatsache eingetragen und bekanntgemacht worden, so muß ein Dritter sie gegen sich gelten lassen. Dies gilt nicht bei Rechtshandlungen, die innerhalb von 15 Tagen nach der letzten Bekanntmachung vorgenommen werden, sofern der Dritte beweist, daß er die Tatsache weder kannte noch kennen mußte.
+(2) Ist die Tatsache eingetragen und bekanntgemacht worden, so muß ein Dritter sie gegen sich gelten lassen. Dies gilt nicht bei Rechtshandlungen, die innerhalb von 15 Tagen nach der Bekanntmachung vorgenommen werden, sofern der Dritte beweist, daß er die Tatsache weder kannte noch kennen mußte.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12021549","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -219,9 +217,9 @@ Firmenbuch.
 (2) Das gleiche gilt, wenn die Firma erlischt. Kann die Anmeldung des Erlöschens einer eingetragenen Firma durch die hierzu Verpflichteten nicht auf dem in § 24 FBG bezeichneten Wege innerhalb von zwei Monaten ab Rechtskraft der Verhängung der Zwangsstrafe herbeigeführt werden, so hat das Gericht das Erlöschen von Amts wegen einzutragen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12021565","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 32","id":"NOR40013457","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 32. (1) Die Insolvenzgesetze bestimmen, inwieweit im Insolvenzverfahren ergangene Entscheidungen einzutragen sind. § 10 Abs. 2 und § 15 sind nicht anzuwenden.
+§ 32. (1) Die Insolvenzgesetze bestimmen, inwieweit im Insolvenzverfahren ergangene Entscheidungen einzutragen sind. § 10 und § 15 sind nicht anzuwenden.
 (2) Für die Zwangsverwaltung gilt § 342 EO.
 (3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
 
@@ -699,10 +697,10 @@ Sechster Titel.
 (2) Soweit nicht in diesem Abschnitt ein anderes vorgeschrieben ist, finden auf die Kommanditgesellschaft die für die offene Handelsgesellschaft geltenden Vorschriften Anwendung.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12021696","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 162","id":"NOR40013458","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 162. (1) Die Anmeldung der Gesellschaft hat außer den im § 106 Abs. 2 vorgesehenen Angaben die Bezeichnung der Kommanditisten und den Betrag der Einlage eines jeden von ihnen zu enthalten.
-(2) Bei der Bekanntmachung der Eintragung ist nur die Zahl der Kommanditisten anzugeben; der Name und das Geburtsdatum der Kommanditisten sowie der Betrag ihrer Einlage werden nicht bekanntgemacht.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000)
 (3) Diese Vorschriften finden im Falle des Eintritts eines Kommanditisten in eine bestehende Handelsgesellschaft und im Falle des Ausscheidens eines Kommanditisten aus einer Kommanditgesellschaft entsprechende Anwendung.
 
 ## § 163
@@ -1872,7 +1870,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (7) Kündigt der Abschlußprüfer den Prüfungsauftrag gemäß Abs. 6, so ist ein Abschlußprüfer von den Gesellschaftern unverzüglich zu wählen. Der bisherige Abschlußprüfer hat seinen Bericht unverzüglich dem Vorstand und den Mitgliedern des Aufsichtsrats vorzulegen.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12040495","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 271","id":"NOR40021025","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Auswahl der Abschlußprüfer**
 § 271. (1) Als Abschlußprüfer des Jahresabschlusses von Aktiengesellschaften und des Konzernabschlusses dürfen nur Beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften, für Gesellschaften mit beschränkter Haftung sowie für Konzernabschlüsse, in welche keine Aktiengesellschaften einbezogen sind, auch Beeidete Buchprüfer und Steuerberater oder Buchprüfungs- und Steuerberatungsgesellschaften gewählt oder bestellt werden.
@@ -1921,7 +1919,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (5) Bei einem nach § 245a aufgestellten Konzernabschluß kann der Bestätigungsvermerk nach international anerkannten Prüfungsgrundsätzen gestaltet werden; seine Aussagekraft muß mindestens den Abs. 1 bis 4 entsprechen.
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR12021995","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 275","id":"NOR40021026","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Verantwortlichkeit des Abschlußprüfers**
 § 275. (1) Der Abschlußprüfer, seine Gehilfen und die bei der Prüfung mitwirkenden gesetzlichen Vertreter einer Prüfungsgesellschaft sind zur gewissenhaften und unparteiischen Prüfung und zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die sie bei ihrer Tätigkeit erfahren haben. Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Gesellschaft und, wenn ein verbundenes Unternehmen geschädigt worden ist, auch diesem zum Ersatz des daraus entstehenden Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner.
@@ -2002,7 +2000,7 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 (3) Ist eine gebotene Veröffentlichung unterblieben, so hat das Gericht diese Tatsache ohne Durchführung eines Verbesserungsverfahrens auf Kosten der Gesellschaft bekanntzumachen, wenn dies ein Gesellschafter, Gläubiger, Betriebsrat (Zentralbetriebsrat) oder eine gesetzliche Interessenvertretung beantragt. Die Antragsberechtigung ist glaubhaft zu machen. Ein späterer Wegfall der Antragsberechtigung ist unschädlich. Der Antrag kann nicht zurückgenommen werden.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12038665","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 283","id":"NOR40021745","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Zwangsstrafen**
 § 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 244, 245, 247, 248, 270, 272 und 277 bis 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 und im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.

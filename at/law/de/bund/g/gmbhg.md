@@ -507,10 +507,10 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (7) Für einen durch ungegründete Anfechtung des Beschlusses der Gesellschaft entstehenden Schaden haften ihr die Kläger, denen böse Absicht oder grobe Fahrlässigkeit zur Last fallen, persönlich zur ungeteilten Hand.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12023043","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 44","id":"NOR40013463","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 44.
-(1) Ist die Nichtigkeit eines in das Firmenbuch eingetragenen Beschlusses der Gesellschaft durch Urteil oder Beschluß rechtskräftig ausgesprochen, so hat das Gericht die für nichtig erklärte Eintragung von Amts wegen zu löschen und seinen Ausspruch in gleicher Weise, wie die für nichtig erklärte Eintragung bekannt gemacht worden war, zu veröffentlichen.
+**§ 44.**
+(1) Ist die Nichtigkeit eines in das Firmenbuch eingetragenen Beschlusses der Gesellschaft durch Urteil oder Beschluß rechtskräftig ausgesprochen, so hat das Gericht die für nichtig erklärte Eintragung von Amts wegen zu löschen und seinen Ausspruch zu veröffentlichen.
 (2) Hatte der Beschluß eine Abänderung des Gesellschaftsvertrages zum Inhalt, so ist mit dem Urteil der vollständige Wortlaut des Gesellschaftsvertrags, wie er sich unter Berücksichtigung des Urteils und aller bisherigen Gesellschaftsvertragsänderungen ergibt, mit der Beurkundung eines Notars über diese Tatsache zum Firmenbuch einzureichen.
 
 ## § 45
@@ -927,11 +927,11 @@ Liquidation.
 (2) Auch hinsichtlich der Rechtsverhältnisse der Gesellschafter untereinander und gegenüber der Gesellschaft, sowie der Gesellschaft zu dritten Personen, dann der Rechte und Pflichten und der Verantwortlichkeit des Aufsichtsrates kommen die hierüber in diesem Gesetze getroffenen Anordnungen ungeachtet der Auflösung der Gesellschaft bis zur Beendigung der Liquidation zur Anwendung, soweit sich aus den Bestimmungen dieses Abschnittes und dem Zwecke der Liquidation nicht etwas anderes ergibt.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12023091","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 93","id":"NOR40013464","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 93.
+**§ 93.**
 (1) Nach Beendigung der Liquidation haben die Liquidatoren unter Nachweisung der durch Beschluß der Gesellschafter erwirkten Entlastung bei dem Handelsgerichte um die Löschung der Liquidationsfirma anzusuchen.
-(2) Das Handelsgericht hat die Löschung in den Bekanntmachungsblättern zu veröffentlichen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000)
 (3) Die Bücher und Schriften der aufgelösten Gesellschaft sind einem der Gesellschafter oder einem Dritten auf die Dauer von sieben Jahren nach dem Schluß des Kalenderjahres, in dem die Liquidation beendet wurde, zur Aufbewahrung zu übergeben. Die Person des Verwahrers wird in Ermangelung einer Bestimmung des Gesellschaftsvertrages oder eines Beschlusses der Gesellschafter durch das Handelsgericht bestimmt.
 (4) Die Gesellschafter und deren Rechtsnachfolger behalten das Recht auf Einsicht und Benützung der Bücher und Schriften. Gläubiger der Gesellschaft können von dem Gerichte zur Einsicht ermächtigt werden.
 (5) Stellt sich nachträglich noch weiteres, der Verteilung unterliegendes Vermögen heraus, so hat das Handelsgericht der Hauptniederlassung auf Antrag eines Beteiligten die bisherigen Liquidatoren wieder zu berufen oder andere Liquidatoren zu ernennen.
@@ -1061,7 +1061,7 @@ Haftung mit Sitz im Ausland
 (Anm.: aufgehoben durch Art. III Z 17 BGBl. Nr. 475/1990)
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12023120","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 122","id":"NOR40021078","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 122. (1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Geschäftsführer, Mitglied des Aufsichtsrates, Beauftragter oder Liquidator
 - 1. in Darstellungen, in Übersichten über den Vermögensstand der Gesellschaft, insbesondere in Jahresabschlüssen, in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft oder in Vorträgen oder Auskünften in der Generalversammlung die Verhältnisse der Gesellschaft unrichtig wiedergibt oder erhebliche Umstände verschweigt,
@@ -1072,7 +1072,7 @@ Haftung mit Sitz im Ausland
 - 2. als Geschäftsführer oder Liquidator bei Angaben nach § 26 die Vermögenslage unrichtig wiedergibt oder erhebliche Umstände verschweigt.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12023123","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 125","id":"NOR40021730","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 125.
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
