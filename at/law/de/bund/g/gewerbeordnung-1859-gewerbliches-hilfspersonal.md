@@ -81,6 +81,13 @@ Die rücksichtlich der Gewerbsinhaber in den §§. 78 und 78a getroffenen Bestim
 **Richtigkeit von Verträgen.**
 Vertragsbestimmungen und Verabredungen, welche den Anordnungen der §§. 78 78a und 78b zuwiderlaufen, sind nichtig.
 
+## § 78d
+<!-- {"label":"§ 78d","id":"NOR40042591","since":"1936-01-01","amended_by":"BGBl. Nr. 548/1935"} -->
+
+**§. 78d.**
+**Folgen der Nicht-Barzahlungen an Hilfsarbeiter.**
+Hilfsarbeiter, deren Forderungen entgegen den Vorschriften der §§. 78, 78a und 78b anders als durch Barzahlung berichtigt wurden, können zu jeder Zeit die Bezahlung ihrer Forderungen in barem Gelde verlangen, ohne daß ihnen eine Einrede aus dem an Zahlungsstatt Gegebenen entgegengesetzt werden kann. Soweit das an Zahlungsstatt Gegebene bei dem Empfänger vorhanden ist, oder dieser daraus noch bereichert erscheint, fällt dasselbe oder dessen Werth der Krankenkasse zu die zur Durchführung der Krankenversicherung der Hilfsarbeiter gesetzlich berufen ist.
+
 ## § 78e
 <!-- {"label":"§ 78e","id":"NOR40042592","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
 
