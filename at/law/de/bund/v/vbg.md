@@ -73,8 +73,8 @@ besitzen und
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
-- 1. für den Mittleren Dienst 588,7 €,
-- 2. für den Gehobenen Dienst 696,2 €.
+- 1. für den Mittleren Dienst 594,6 €,
+- 2. für den Gehobenen Dienst 703,2 €.
 (3) Außer dem monatlichen Ausbildungsbeitrag gebührt für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des für den Monat der Auszahlung zustehenden Ausbildungsbeitrages. Steht der Teilnehmer während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Ausbildungsbeitrages, so gebührt ihm als Sonderzahlung nur der entsprechende Teil.
 (4) Auf die Auszahlung
 - 1. des Ausbildungsbeitrages ist § 18 Abs. 1,
@@ -3037,6 +3037,17 @@ Sonderverträge und Teuerungszulage
 - 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlassfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
 (4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
+
+## § 95a
+<!-- {"label":"§ 95a","id":"NOR40042915","since":"2003-07-01"} -->
+
+Einmalige Abfindung
+§ 95a. (1) Im Monat Juli 2003 gebührt eine einmalige Abfindung von 100 €
+- 1. dem Vertragsbediensteten, für den sich ein Anspruch auf diese Abfindung nicht bereits aus einem Sondervertrag ergibt, und
+- 2. dem Teilnehmer an der Eignungsausbildung,
+wenn er am 1. Juli 2003 Anspruch auf Monatsentgelt oder Ausbildungsbeitrag hat.
+(2) Der im Abs. 1 genannte Betrag entspricht einem vollen Beschäftigungsausmaß und ist entsprechend dem Beschäftigungsausmaß, das der Vertragsbedienstete am 1. Juli 2003 hat, zu aliquotieren. Wenn die Vertragsbedienstete am 1. Juli 2003 nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG 1979 nicht beschäftigt werden darf, ist von jenem Beschäftigungsausmaß auszugehen, das für die Vertragsbedienstete unmittelbar vor Beginn des Beschäftigungsverbotes gegolten hat.
+(3) Kranken- oder Wochengeld ist dem Monatsentgelt oder Ausbildungsbeitrag gleichzuhalten.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40047778","since":"2003-05-01"} -->
