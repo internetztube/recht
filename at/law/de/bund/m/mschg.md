@@ -67,6 +67,12 @@ Stillzeit
 § 5 Abs. 5 ist sinngemäß anzuwenden.
 (4) Auf Antrag des Arbeitsinspektorates kann die zuständige Verwaltungsbehörde (§ 36) die Einrichtung von Stillräumen vorschreiben.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12099227","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+Dienst(Werks)wohnung
+§ 16. Vereinbarungen, durch die der Anspruch der Dienstnehmerin auf eine beigestellte Dienst(Werks)wohnung oder sonstige Unterkunft berührt wird, müssen während der Dauer des Kündigungs- und Entlassungsschutzes gemäß §§ 10, 12 und 15 Abs. 4, um rechtswirksam zu sein, vor Gericht (§ 92 ASGG) nach Rechtsbelehrung der Dienstnehmerin getroffen werden.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12099228","since":"1979-06-01"} -->
 
