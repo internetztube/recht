@@ -2392,6 +2392,14 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 **Schlussbestimmung zu Art. X des Bundesgesetzes BGBl. I Nr. 169/2002**
 § 206. Die §§ 63 Abs. 1 und 128 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
 
+## § 206a
+<!-- {"label":"§ 206a","id":"NOR40050225","since":"2003-08-21","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Schlussbestimmungen zu Art. 76 Teil 1 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
+§ 206a. (1) Die §§ 20 Abs. 1 und 2, 20c samt Überschrift, 22 Abs. 1, 27a letzter Satz, 44 Abs. 2 sowie 153 Abs. 1a, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
+(2) § 24c tritt rückwirkend mit Ablauf des 31. März 2003 außer Kraft.
+(3) Abweichend von § 20 Abs. 2 beträgt der Prozentsatz im Jahre 2004 0,3%.
+
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40043435","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
