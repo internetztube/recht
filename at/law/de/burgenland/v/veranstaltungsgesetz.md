@@ -13,7 +13,7 @@ language_status: "official"
 # Bgld. Veranstaltungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40014487","since":"1994-02-01"} -->
+<!-- {"label":"§ 1","id":"LBG12007307","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -28,7 +28,7 @@ language_status: "official"
 - 3. Veranstaltungen der Bundestheater,
 - 4. Veranstaltungen von Volksbildungseinrichtungen,
 - 5. Veranstaltungen ortsüblichen Brauchtums,
-- 6. Veranstaltungen von Rundfunk- und Fernsehübertragungen sowie die Haltung von erlaubten Spielen nach den Bestimmungen der Gewerbeordnung 1973, BGBl. Nr. 50/1974, in der Fassung der Gewerberechtsnovelle 1992, BGBl. Nr. 29/1993, in einer genehmigten gastgewerblichen Betriebsanlage,
+- 6. Veranstaltungen von Rundfunk- und Fernsehübertragungen sowie die Haltung von erlaubten Spielen nach den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Bundesgesetzes BGBl. I Nr. 116/1998, in einer genehmigten gastgewerblichen Betriebsanlage,
 - 7. der Betrieb von Musikautomaten,
 - 8. Veranstaltungen mit Unterhaltungsmusik im Rahmen eines Gastgewerbebetriebes und auf Rechnung und Gefahr des Betriebsinhabers in der betriebseigenen gewerbebehördlich genehmigten gastgewerblichen Betriebsanlage,
 - 9. Veranstaltungen von dem Glücksspielmonopol des Bundes unterliegenden Glücksspielen,
@@ -75,13 +75,13 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 (2) Bewilligungen werden für standortgebundene Veranstaltungen oder für Veranstaltungen im Umherziehen erteilt. Sie sind hinsichtlich ihrer Dauer, der Art der Veranstaltung, der Veranstaltungszeiten oder hinsichtlich des Personenkreises, vor dem die Veranstaltung stattfinden soll, zu beschränken, wenn dies zur Abwehr von Gefahren für die Sicherheit von Personen oder der Beeinträchtigung von Sachen, aus Gründen des Jugendschutzes, zur Vermeidung störender Auswirkungen auf die Umgebung oder aus veterinärpolizeilichen Rücksichten erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40014488","since":"1994-02-01"} -->
+<!-- {"label":"§ 5","id":"LBG12007308","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
 
 **§ 5**
 **Persönliche Voraussetzungen**
 (1) Die Bewilligung kann natürlichen oder juristischen Personen, Personengesellschaften des Handeslrechtes sowie eingetragenen Erwerbsgesellschaften erteilt werden.
 (2) Natürliche Personen müssen das 19. Lebensjahr vollendet haben, berechtigt sein, ihr Vermögen selbst zu verwalten, und verläßlich sein. Eine Person ist als verläßlich anzusehen, wenn Tatsachen die Annahme rechtfertigen, daß sie von der Bewilligung in einer den Bestimmungen dieses Gesetzes entsprechenden Weise Gebrauch machen wird. Als nicht verläßlich ist ein Bewilligungswerber insbesondere anzusehen,
-- 1. der von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt worden ist, wenn die Verurteilung weder getilgt ist, noch der Beschränkung der Auskunft aus dem Strafregister (§ 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68, in der Fassung des Gesetzes BGBl. Nr. 29/1993) unterliegt. Dies gilt auch, wenn vergleichbare Tatbestände im Ausland verwirklicht wurden, oder
+- 1. der von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt worden ist, wenn die Verurteilung weder getilgt ist, noch der Beschränkung der Auskunft aus dem Strafregister (§ 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68, in der Fassung des Gesetzes BGBl. Nr. 762/1996) unterliegt. Dies gilt auch, wenn vergleichbare Tatbestände im Ausland verwirklicht wurden, oder
 - 2. der wenigstens dreimal wegen Übertretung von gewerbe-, veranstaltungs-, prostitutions-, jugendschutzrechtlicher oder sicherheitspolizeilicher Vorschriften, eines Landespolizeigesetzes oder wegen Übertretungen des Verbotsgesetzes, des Art. IX Abs. 1 Z 7 EGVG oder des Glückspielgesetzes bestraft worden ist.
 (3) Juristische Personen, Personengesellschaften des Handelsrechtes sowie eingetragenen Erwerbsgesellschaften darf die Bewilligung nur erteilt werden, wenn sie hiefür einen verantwortlichen Beauftragten bestellt haben, der den Erfordernissen des Abs. 2 entspricht.
 
@@ -181,7 +181,7 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - 6. der Veranstalter die gemäß § 10 Abs. 2 erforderlichen Daten und Unterlagen der Behörde nicht oder nicht rechtzeitig bekanntgibt bzw. vorlegt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40014489","since":"1994-02-01"} -->
+<!-- {"label":"§ 12","id":"LBG12007309","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
 
 **IV. Abschnitt**
 **Veranstaltungsstätten**
@@ -191,7 +191,7 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 (2) Keiner Genehmigung im Sinne des Abs. 1 bedürfen
 - 1. genehmigte Räume und Flächen von Gastgewerbebetrieben, wenn die Veranstaltung ihrer Art nach und im Hinblick auf die voraussichtliche Besucherzahl keine über den Rahmen des regelmäßigen Gastgewerbebetriebes hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
 - 2. nach dem Burgenländischen Lichtspielgesetz 1960, LGBl. Nr. 1/1962, in der jeweils geltenden Fassung, genehmigte Lichtspielanlagen, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
-- 3. nach der Bgld. Bauordnung, LGBl. Nr. 13/1970, in der jeweils geltenden Fassung, genehmigte Räume, die für eine größere Ansammlung von Menschen bestimmt sind, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
+- 3. nach dem Burgenländischen Baugesetz 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, genehmigte Räume, die für eine größere Ansammlung von Menschen bestimmt sind, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
 - 4. nicht standortgebundene betriebstechnische Einrichtungen für Veranstaltungen, die von der zuständigen Behörde eines anderen Bundeslandes unter gleichen oder ähnlichen Vorausetzungen, wie sie dieses Gesetz bestimmt, genehmigt wurden,
 - 5. Veranstaltungsstätten im Freien, wenn keine besonderen der Abhaltung von Veranstaltungen dienenden Anlagen oder betriebstechnische Anlagen vorhanden sind, die geeignet sind, Gefahren für das Leben und die Gesundheit von Menschen oder eine Gefährdung oder Beeinträchtigung der Umgebung, insbesondere durch Lärm, Staub, Abgase, Geruch oder Abwässer, zu verursachen, soferne für entsprechende WC-Anlagen Sorge getragen wird.
 (3) Veranstaltungsstätten, die nach diesem Gesetz (§ 13) genehmigt wurden oder nach Abs. 2 von der Genehmigungspflicht ausgenommen sind, bedürfen keiner baubehördlichen Bewilligung. Bei Weinkosten und Volksfesten entfällt eine gesonderte baubehördliche Bewilligung nur dann, wenn
@@ -222,7 +222,7 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 (3) Der Bewilligungsbescheid für Veranstaltungen im Umherziehen ist vom Veranstalter bzw. von der für die Veranstaltung verantwortlichen Person vor Beginn der Veranstaltung unter Angabe des Ortes und der Zeit der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde dieser, zur Einsichtnahme vorzulegen. Diese Einsichtnahme ist auf dem Bewilligungsbescheid zu vermerken.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40014490","since":"1994-02-01"} -->
+<!-- {"label":"§ 15","id":"LBG12007310","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
 
 **VI. Abschnitt**
 **Beschränkungen**
@@ -233,7 +233,7 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - 2. Peepshows oder solche Veranstaltungen, die eine verrohende Wirkung ausüben oder das sittliche Empfinden verletzen,
 - 3. das Aufstellen oder der Betrieb von Spielapparaten, wenn die Veranstaltungsstätte nicht mindestens 150 m von Hauptschulen und Polytechnischen Lehrgängen, mittleren und höheren Schulen, vergleichbaren Privatschulen oder Jugendzentren entfernt ist, wobei die Entfernung aus der kürzesten Gehverbindung zwischen dem Eingang der Veranstaltungsstätte und dem Eingang der in Betracht kommenden Einrichtung auf Verkehrsflächen, die zumindest für den Fußgängerverkehr von jedermann unter den gleichen Bedingungen genützt werden können, zu ermitteln ist,
 - 4. das Aufstellen und der Betrieb von mehr als drei Spielapparaten je Veranstaltungsstätte, ausgenommen bei örtlich vorübergehender Verwendung in Ausübung von Schaustellergeschäften in mobilen Veranstaltungsstätten,
-- 5. das Aufstellen oder der Betrieb von Spielapparaten, die eine verrohende Wirkung ausüben oder das sittliche Empfinden erheblich verletzen oder von Geldspielapparaten. Dies ist jedenfalls anzunehmen, wenn Gegenstand des Spieles die in naturalistischer Weise dargestellte Tötung, Verletzung oder Herabsetzung von Menschen wegen ihres Geschlechtes, ihrer Rasse, ihrer nationalen oder ethnischen Herkunft oder ihres religiösen Bekenntnisses ist. Vom Verbot der Aufstellung und des Betriebes von Geldspielapparaten ausgenommen sind Warenausspielungen im Sinne des § 4 Abs. 3 des Glücksspielgesetzes, BGBl. Nr. 620/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 23/1992.
+- 5. das Aufstellen oder der Betrieb von Spielapparaten, die eine verrohende Wirkung ausüben oder das sittliche Empfinden erheblich verletzen oder von Geldspielapparaten. Dies ist jedenfalls anzunehmen, wenn Gegenstand des Spieles die in naturalistischer Weise dargestellte Tötung, Verletzung oder Herabsetzung von Menschen wegen ihres Geschlechtes, ihrer Rasse, ihrer nationalen oder ethnischen Herkunft oder ihres religiösen Bekenntnisses ist. Vom Verbot der Aufstellung und des Betriebes von Geldspielapparaten ausgenommen sind Warenausspielungen im Sinne des § 4 Abs. 3 des Glücksspielgesetzes, BGBl. Nr. 620/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 90/1998.
 (2) Spielapparate im Sinne dieses Gesetzes sind zur Durchführung von Spielen bestimmte Geräte mit mechanischen oder elektronischen Vorrichtungen. Geräte mit Vorrichtungen, die über einen Münzeinwurf oder über eine elektronische Registrierung des Spielergebnisses verfügen, gelten nicht als Spielapparate, wenn der Spielerfolg ausschließlich von der Geschicklichkeit des Spielenden abhängt, mit ihnen nicht um vermögenswerte Gewinne oder Verluste gespielt werden kann und sie nicht bei Erreichung eines bestimmten Spielerfolges eine weitere Spielzeit ohne neuerlichen Münzeinwurf (Freispiele) ermöglichen.
 (3) Geldspielapparate im Sinne dieses Gesetzes sind Spielapparate, mit denen um vermögenswerte Gewinne oder Verluste gespielt werden kann. Ob die Entscheidung über Gewinn oder Verlust ausschließlich oder überwiegend vom Zufall oder von der Geschicklichkeit des Spielers abhängt oder ob der Gewinn vom Geldspielapparat selbst oder auf andere Weise ausgefolgt wird, ist unerheblich. Spielapparate, die nach ihrer Art und Beschaffenheit (insbesondere Aufzählvorrichtungen) zur Verwendung als Geldspielapparate geeigent sind, gelten selbst dann als solche, wenn in Hinweisen und Ankündigungen die Erzielung eines Gewinnes ausgeschlossen wird. Freispiele gelten nicht als Gewinn.
 
@@ -260,12 +260,12 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 (6) Der Veranstalter hat bei Veranstaltungen, bei denen den Besuchern Sitzplätze zur Verfügung stehen, den mit der Überwachung der Veranstaltung betrauten Organen die erforderlichen Anzahl geeigneter Sitzplätze unentgeltlich zur Verfügung zu halten, von denen aus der Gang der Veranstaltung und der Zuschauerraum genau beobachtet werden können.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40014491","since":"1994-02-01"} -->
+<!-- {"label":"§ 18","id":"LBG12007311","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
 
 **§ 18**
 **Kosten der Überwachung**
 (1) Die Kosten der Überwachung, deren Höhe sich nach der Landes-Kommissionsgebührenverordnung 1990, LGBl. Nr. 71, in der jeweils geltenden Fassung, richtet, hat nach Maßgabe des § 76 AVG der Veranstalter zu tragen.
-(2) Für besondere Überwachungsdienste durch Organe des öffentlichen Sicherheitsdienstes, die von der Behörde (§ 23) dem Veranstalter gegenüber mit Bescheid angeordnet werden, ist das Überwachungsgebührengesetz, BGBl. Nr. 214/1964, in Verbindung mit der Landes-Überwachungsgebührenverordnung 1984, LGBl. Nr. 29, in der jeweils geltenden Fassung, anzuwenden.
+(2) Für besondere Überwachungsdienste durch Organe des öffentlichen Sicherheitsdienstes, die von der Behörde (§ 23) dem Veranstalter gegenüber mit Bescheid angeordnet werden, ist das Sicherheitspolizeigesetz, BGBl. Nr. 566/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998, in Verbindung mit der Landes-Überwachungsgebührenverordnung 1984, LGBl. Nr. 29, in der jeweils geltenden Fassung und der Sicherheitsgebühren-Verordnung, BGBl. Nr. 389/1996, in der Fassung der Verordnung BGBl. II Nr. 230/1998, anzuwenden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG12005147","since":"1994-02-01"} -->
@@ -298,11 +298,11 @@ Soweit es im Hinblick auf die Art der Veranstaltung erforderlich erscheint, kann
 (3) Ist der Eigentümer des Spielapparate der Behörde bekannt oder meldet er sich innerhalb der Frist des Abs. 2 zweiter Satz, hat die Behörde die Beschlagnahme der Spielapparate samt ihrem Inhalt anzuordnen, wenn dies erforderlich ist, um den Verfall zu sichern (§ 39 Abs. 1 VStG) oder um sicherzustellen, daß die Verwaltungsübertretungen nicht fortgesetzt begangen oder wiederholt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40014492","since":"1994-02-01"} -->
+<!-- {"label":"§ 22","id":"LBG12007312","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
 
 **§ 22**
 **Mitwirkung der Bundesgendarmerie**
-Die Organe der Bundesgendarmerie haben zur Unterstützung der Bezirksverwaltungsbehörde einzuschreiten durch:
+Die Organe der Bundesgendarmerie haben - ausgenommen Fälle des § 25 Abs. 1 Z 17 und des § 25 a - zur Unterstützung der Bezirksverwaltungsbehörde einzuschreiten durch:
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 - 3. Überwachungsdienste gemäß § 17,
@@ -328,7 +328,7 @@ Die Organe der Bundesgendarmerie haben zur Unterstützung der Bezirksverwaltungs
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 10 Abs. 3 bis 6, 11; 14 Abs. 3.; 17 Abs. 1; 19; 20) fallen in deren eigenen Wirkungsbereich.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40014493","since":"1994-02-01"} -->
+<!-- {"label":"§ 25","id":"LBG12007313","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
 
 **IX. Abschnitt**
 **§ 25**
@@ -350,13 +350,28 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 
 - 14. entgegen der behördlichen Anordnung gemäß § 19 keinen ärztlichen Präsenzdienst bzw. Feuerwehr-Bereitschaftsdienst für die Dauer der Veranstaltung einrichtet,
 - 15. die Anordnungen der mit der Überwachung betrauten Behörde oder der Organe des öffentlichen Sicherheitsdienstes nicht befolgt,
 - 16. Gegenstände der in § 10 Abs. 7 Z 3 erwähnten Art in Veranstaltungsstätten einbringt (§ 10 Abs. 9).
+- 17. als Veranstalter von pferdesportlichen Veranstaltungen nach den näheren Bestimmungen des § 25a Pferde, die in einem österreichischen Zuchtbuch eingetragen sind oder sonst ihren Ursprung in Österreich haben, gegenüber Pferden, die in einem anderen Mitgliedsstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in einem Zuchtbuch eingetragen sind oder sonst dort ihren Ursprung haben, bevorzugt behandelt oder eine solche Behandlung zulässt.
 (2) Übertretungen nach Abs. 1 sind, sofern keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde
-- 1. in den Fällen der Z 2 bis 8 und Z 12 bis 16 mit Geldstrafe bis zu S 20.000,--,
+- 1. in den Fällen der Z 2 bis 8 und Z 12 bis 17 mit Geldstrafe bis zu S 20.000,--,
 - 2. in den Fällen der Z 1 und 9 mit Geldstrafe bis zu S 50.000,--,
 - 3. in den Fällen der Z 10 und 11 mit Geldstrafe bis zu S 200.000,--
 zu bestrafen.
 (3) Der Versuch ist strafbar.
 (4) Im Wiederholungsfall oder bei Vorliegen sonstiger erschwerender Umstände können Gegenstände, die zur Begehung einer Verwaltungsübertretung verwendet wurden, nach Maßgabe des § 17 VStG für verfallen erklärt werden. Beim gesetzwidrigen Betrieb von Spielapparaten unterliegt auch der darin befindliche Inhalt dem Verfall.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"LBG12007314","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
+
+**§ 25a**
+**Strafrechtliche Verantwortlichkeit bei pferdesportlichen Veranstaltungen**
+(1) Die Bestimmungen des § 25 Abs. 1 Z 17 gelten insbesondere für
+- 1. die Mindest- und Höchstanforderungen für die Meldung zu einer pferdesportlichen Veranstaltung,
+- 2. die schiedsrichterliche Beurteilung auf der Veranstaltung,
+- 3. die Einkünfte oder Gewinne aus derartigen Veranstaltungen.
+(2) Die Durchführung folgender Veranstaltungen bleibt von den Bestimmungen des § 25 Abs. 1 Z 17 unberührt:
+- 1. Veranstaltungen mit in einem bestimmten Zuchtbuch eingetragenen Pferden zwecks Verbesserung der Rasse,
+- 2. regionale Veranstaltungen zur Auswahl von Pferden,
+- 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG12005152","since":"1994-02-01"} -->
