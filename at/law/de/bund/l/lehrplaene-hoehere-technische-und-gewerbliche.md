@@ -157,7 +157,7 @@ Artikel III
 Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 324/1975, bekanntgemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12104298","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
+<!-- {"label":"Anl. 1","id":"NOR12106539","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
 
 Anlage 1
 ------------
@@ -329,10 +329,22 @@ Nachstehende Themen sind dabei vorgesehen:
 - 2. die Heilsmittel der Kirche,
 - 3. die Erlösung,
 - 4. die Liebe als Grundlage der christlichen Sittlichkeit, mit Berücksichtigung der Situation im Alten und Neuen Testament,
-  - d) Israelitischer Religionsunterricht
-Die Bekanntmachung im BGBl. Nr. 295/1967 in der Fassung BGBl. Nr. 53/1970 gilt sinngemäß.
-- e) Islamischer Religionsunterricht
+(Anm.: Redaktionsversehen der Novellierungsanordnung Art. II Z 2, BGBl. Nr. 682/1992. Die Novellierung wurde sinngemäß richtig durchgeführt.)
+- d) Islamischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+- e) Israelitischer Religionsunterricht:
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+- f) Neuapostolischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 269/1986.
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
+letzten Tage:
+Siehe Bekanntmachung BGBl. Nr. 239/1988.
+- h) Syrisch-orthodoxer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 467/1988.
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
+- j) Buddhistischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 255/1992.
 IV. BILDUNGS- UND LEHRAUFGABE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE;
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 GRUNDSÄTZE
@@ -4322,7 +4334,7 @@ Verlags- und Zeitungswesen.
 *8) als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12103783","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 2","id":"NOR12106540","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
 
 Anlage 2
 ____________
@@ -4459,8 +4471,20 @@ Christliche Hoffnung oder Fortschrittsglaube.
 Vielfältiger Dienst in der Gemeinde.
 - c) Altkatholischer Religionsunterricht
 Der Lehrplan in Anlage 1 gilt sinngemäß.
-- d) Israelitischer Religionsunterricht
-Siehe Anlage 1.
+- d) Islamischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 421/1983.
+- e) Israelitischer Religionsunterricht:
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+- f) Neuapostolischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 269/1986.
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage:
+Siehe Bekanntmachung BGBl. Nr. 239/1988.
+- h) Syrisch-orthodoxer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 467/1988.
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
+- j) Buddhistischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 255/1992.
 IV. BILDUNGS- UND LEHRAUFGABE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE;
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 GRUNDSÄTZE
@@ -5196,7 +5220,7 @@ Radio- und Fernsehmechaniker.
 *4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12103786","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 3","id":"NOR12106541","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
 
 Anlage 3
 ----------------
@@ -5250,8 +5274,20 @@ Gemeinde und Kirche (Teilnahme an der Kirche; „Amtskirche'' und „Basis''; Di
 Die eine Menschheit und die Ökumene der Kirchen in der einen Welt.
 - c) Altkatholischer Religionsunterricht
 Der Lehrplan in Anlage 1 gilt sinngemäß.
-- d) Israelitischer Religionsunterricht
-Siehe Anlage 1.
+- d) Islamischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 421/1983.
+- e) Israelitischer Religionsunterricht:
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+- f) Neuapostolischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 269/1986.
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage:
+Siehe Bekanntmachung BGBl. Nr. 239/1988.
+- h) Syrisch-orthodoxer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 467/1988.
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
+- j) Buddhistischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 255/1992.
 IV. BILDUNGS- UND LEHRAUFGABEN DER GEMEINSAMEN
 UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN
 SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
@@ -7278,7 +7314,7 @@ Siehe Anlage 4.
 *3) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12103793","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 7","id":"NOR12106542","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
 
 Anlage 7
 -------------
@@ -7333,8 +7369,20 @@ Religion und Offenbarung
 Ehe, Familie, Arbeit, Freizeit
 - c) Altkatholischer Religionsunterricht
 Der Lehrplan in Anlage 1 gilt sinngemäß.
-- c) (Anm.: richtig: d)) Israelitischer Religionsunterricht
-Siehe Anlage 1.
+- d) Islamischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 421/1983.
+- e) Israelitischer Religionsunterricht:
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+- f) Neuapostolischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 269/1986.
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage:
+Siehe Bekanntmachung BGBl. Nr. 239/1988.
+- h) Syrisch-orthodoxer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 467/1988.
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
+- j) Buddhistischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 255/1992.
 IV. BILDUNGS- UND LEHRAUFGABE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE;
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 GRUNDSÄTZE
@@ -7391,7 +7439,8 @@ Planung der Weiterbildung. Medienauswahl durch den Konsumenten.
 Didaktische Grundsätze:
 Die Bereitschaft zur Vervollkommnung in der Verkehrssprache wird durch die Erkenntnis erhöht, daß Umgangssprache, Mundart und Jargon in bestimmten Sprechsituationen durchaus ihren Platz haben, darüber hinaus jedoch für die Bewältigung beruflicher Aufgaben zusätzlich die Beherrschung der Verkehrssprache notwendig ist.
 Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
-- - ständiger Verwendung der Verkehrssprache im Deutschunterricht (ausgenommen bei der Behandlung der anderen Sprachebenen);
+- - ständiger Verwendung der Verkehrssprache im Deutschunterricht
+(ausgenommen bei der Behandlung der anderen Sprachebenen);
 - - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
 - - „Übersetzungsübungen'' aus anderen Sprachebenen in die Verkehrssprache.
 Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
@@ -9479,7 +9528,7 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 *1) Als Kurs für einen oder mehrere Jahrgänge - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang insgesamt zweimal für eine Kursdauer von jeweils höchstens acht Wochen eingerichtet werden.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12103795","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 8","id":"NOR12106543","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
 
 Anlage 8
 ____________
@@ -9527,8 +9576,20 @@ Das Gebet
 Ehe, Familie, Arbeit, Freizeit
 - c) Altkatholischer Religionsunterricht
 Der Lehrplan in Anlage 1 gilt sinngemäß.
-- c) (Anm.: richtig: d)) Israelitischer Religionsunterricht
-Siehe Anlage 1.
+- d) Islamischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 421/1983.
+- e) Israelitischer Religionsunterricht:
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+- f) Neuapostolischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 269/1986.
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage:
+Siehe Bekanntmachung BGBl. Nr. 239/1988.
+- h) Syrisch-orthodoxer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 467/1988.
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
+- j) Buddhistischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 255/1992.
 IV. BILDUNGS- UND LEHRAUFGABE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE;
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 GRUNDSÄTZE
@@ -9585,7 +9646,8 @@ Planung der Weiterbildung. Medienauswahl durch den Konsumenten.
 Didaktische Grundsätze:
 Die Bereitschaft zur Vervollkommnung in der Verkehrssprache wird durch die Erkenntnis erhöht, daß Umgangssprache, Mundart und Jargon in bestimmten Sprechsituationen durchaus ihren Platz haben, darüber hinaus jedoch für die Bewältigung beruflicher Aufgaben zusätzlich die Beherrschung der Verkehrssprache notwendig ist.
 Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
-- - ständiger Verwendung der Verkehrssprache im Deutschunterricht (ausgenommen bei der Behandlung der anderen Sprachebenen);
+- - ständiger Verwendung der Verkehrssprache im Deutschunterricht
+(ausgenommen bei der Behandlung der anderen Sprachebenen);
 - - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
 - - „Übersetzungsübungen'' aus anderen Sprachebenen in die Verkehrssprache.
 Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
