@@ -355,7 +355,7 @@ Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den Wahlen im Jahre 1945 neuerlich als Mitglied des Nationalrates oder Landtages gewählt beziehungsweise von einem neugewählten Landtag in den Bundesrat entsendet wurde.
 (4) Zeiten, die ein Mitglied des Nationalrates oder des Bundesrates vor der Funktionsausübung als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft, als Präsident des Rechnungshofes zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach den Bestimmungen des Artikels VI begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
 (5) Die Bestimmungen des § 9 Abs. 1 und 3 bis 5 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde der Präsident des Nationalrates, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
-(6) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist unter Anwendung der Bestimmungen des § 6 Abs. 3 des Pensionsgesetzes 1965 in vollen Jahren auszudrücken.
+(6) Die ruhebezugsfähige Gesamtdienstzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates bleiben unberücksichtigt.
 
 ## Art. 4 § 26
 <!-- {"label":"Art. 4 § 26","id":"NOR12015415","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -549,7 +549,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 (3) Zeiten, die ein Mitglied des Europäischen Parlaments vor der Funktionsausübung als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft oder als Präsident des Rechnungshofes zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach Art. VI begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
 (4) § 9 Abs. 1 und 3 bis 5 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß an die Stelle der obersten Dienstbehörde der Präsident des Nationalrates, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion treten.
-(5) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist unter Anwendung des § 6 Abs. 3 des Pensionsgesetzes 1965 in vollen Jahren auszudrücken.
+(5) Die ruhebezugsfähige Gesamtdienstzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates bleiben unberücksichtigt.
 
 ## Art. 6 § 44c
 <!-- {"label":"Art. 6 § 44c","id":"NOR12015421","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
