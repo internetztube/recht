@@ -93,12 +93,14 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (4) Die Grunderwerbsteuer, die für den zu besteuernden Erwerbsvorgang zu entrichten ist, wird der Gegenleistung weder hinzugerechnet noch von ihr abgezogen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12049302","since":"1987-07-17"} -->
+<!-- {"label":"§ 6","id":"NOR40013794","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Wert des Grundstückes
-§ 6. (1) Als Wert des Grundstückes ist der Einheitswert anzusetzen, wenn das Grundstück, das Gegenstand des Erwerbsvorganges ist, eine wirtschaftliche Einheit (Untereinheit) bildet. Maßgebend ist der Einheitswert, der auf den dem Erwerbsvorgang unmittelbar vorausgegangenen Feststellungszeitpunkt festgestellt ist.
-(2) Bildet das Grundstück, das Gegenstand des Erwerbsvorganges ist, einen Teil einer wirtschaftlichen Einheit (Untereinheit), für die ein Einheitswert festgestellt ist, so ist als Wert der auf das Grundstück entfallende Teilbetrag des Einheitswertes anzusetzen. Der Teilbetrag ist unter sinngemäßer Anwendung der Grundsätze, die für die Zerlegung der Einheitswerte gelten, zu ermitteln.
-(3) Haben sich in den Fällen der Abs. 1 und 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, daß nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen zu ermitteln, in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt.
+**Wert des Grundstückes**
+§ 6. (1) Als Wert des Grundstückes ist
+- a) im Falle des § 4 Abs. 2 Z 2 der Einheitswert anzusetzen, wenn das Grundstück, das Gegenstand des Erwerbsvorganges ist, eine wirtschaftliche Einheit (Untereinheit) bildet. Maßgebend ist der Einheitswert, der auf den dem Erwerbsvorgang unmittelbar vorausgegangenen Feststellungszeitpunkt festgestellt ist, im Übrigen
+- b) das Dreifache des Einheitswertes (lit. a) anzusetzen. Wird von einem Steuerschuldner nachgewiesen, dass der gemeine Wert des Grundstückes im Zeitpunkt des Entstehens der Steuerschuld geringer ist als das Dreifache des Einheitswertes, ist der nachgewiesene gemeine Wert maßgebend.
+(2) Bildet das Grundstück, das Gegenstand des Erwerbsvorganges ist, einen Teil einer wirtschaftlichen Einheit (Untereinheit), für die ein Einheitswert festgestellt ist, so ist als Wert das Dreifache des auf das Grundstück entfallenden Teilbetrages des Einheitswertes anzusetzen; im Falle des § 4 Abs. 2 Z 2 ist der entsprechende Teilbetrag des Einheitswertes anzusetzen. Der Teilbetrag ist unter sinngemäßer Anwendung der Grundsätze, die für die Zerlegung der Einheitswerte gelten, zu ermitteln.
+(3) Haben sich in den Fällen der Abs. 1 und 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, daß nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen zu ermitteln, in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt. Wird ein besonderer Einheitswert festgestellt, ist - abgesehen vom Fall des § 4 Abs. 2 Z 2 - das Dreifache des besonderen Einheitswertes (Teilbetrages des besonderen Einheitswertes) anzusetzen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12049303","since":"1987-07-17"} -->
@@ -210,7 +212,7 @@ Nichtfestsetzung oder Abänderung der Steuer
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12057843","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 18","id":"NOR40013795","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Übergangsbestimmungen und Aufhebung
 bisheriger Rechtsvorschriften
@@ -218,6 +220,7 @@ bisheriger Rechtsvorschriften
 (2) Auf vor dem 1. Juli 1987 verwirklichte Erwerbsvorgänge sind die bis zum Inkrafttreten dieses Gesetzes in Geltung stehenden gesetzlichen Vorschriften anzuwenden. Dies gilt insbesondere, wenn für einen vor dem 1. Juli 1987 verwirklichten, steuerbefreiten Erwerbsvorgang die Steuerschuld oder ein Erhebungsgrund für die Steuer nach dem 30. Juni 1987 entsteht oder wenn der Erwerb von Ersatzgrundstücken für vor dem 1. Juli 1987 bewirkte Enteignungen oder eingetretene Schadensfälle im Sinne des § 3 Z 6 und Z 7 Grunderwerbsteuergesetz 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, nach dem 30. Juni 1987 erfolgt.
 (2a) Die §§ 11 Abs. 1, 13 Abs. 1 und 14 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999, sind auf Erwerbsvorgänge anzuwenden, für die die Selbstberechnung nach dem 30. Juni 1999 erfolgt.
 (2b) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 1999 verwirklicht werden.
+(2c) § 6 Abs. 1, Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 2000 verwirklicht werden.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 

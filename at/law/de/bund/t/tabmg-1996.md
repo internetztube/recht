@@ -61,7 +61,7 @@ language_status: "official"
 (5) Kann die Abgabe von Tabakerzeugnissen unter Freilassung von der Tabaksteuer erfolgen, dürfen solche Tabakerzeugnisse im Rahmen der diplomatischen und berufskonsularischen Beziehungen und zur Durchführung zwischenstaatlicher Verträge sowie auf Flughäfen, in Flugzeugen und auf Donauschiffen an Reisende und als Bordvorrat abgegeben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12057137","since":"1998-12-05","amended_by":"BGBl. I Nr. 186/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40013808","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **2. Großhandel mit Tabakerzeugnissen**
 **Bewilligung zum Großhandel**
@@ -69,7 +69,7 @@ language_status: "official"
 (2) Die Bewilligung zum Großhandel mit Tabakerzeugnissen ist nur Personen oder Personenvereinigungen zu erteilen, die
 - 1. ihren Sitz oder Hauptwohnsitz im Gebiet der Europäischen Gemeinschaft haben,
 - 2. gemäß § 13 Abs. 2 oder § 19 des Tabaksteuergesetzes 1995 berechtigt sind, Tabakerzeugnisse unter Steueraussetzung zu lagern oder zu beziehen, es sei denn, es werden ausschließlich Kau- oder Schnupftabake gehandelt,
-- 3. eine Gewerbeberechtigung zur Ausübung des Handelsgewerbes gemäß § 124 Z 11 der Gewerbeordnung 1994, BGBl. Nr. 194, besitzen,
+- 3. eine Gewerbeberechtigung zur Ausübung des Handelsgewerbes gemäß § 124 Z 10 der Gewerbeordnung 1994, BGBl. Nr. 194, besitzen,
 - 4. nicht Tabaktrafikanten sind und weder rechtlich noch faktisch kontrollierend an einem Unternehmen beteiligt sind, das eine Tabaktrafik führt,
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 186/1998)
 - 6. Geschäfts- und Lieferbedingungen gemäß § 10 Abs. 1 und 2 festgelegt haben.
@@ -563,3 +563,9 @@ des Nettopreises.
 - 3. hinsichtlich des § 13 Abs. 1 letzter Satz der Bundesminister für Justiz;
 - 4. hinsichtlich des § 20 Abs. 2 bis 4, § 21 Abs. 2, § 22 Abs. 1 und § 29 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, soweit dessen Wirkungsbereich betroffen ist;
 - 5. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40013812","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 47a. (1) § 40 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am 1. Jänner 2001 in Kraft. § 8 Abs. 4 und § 27 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten am 1. Jänner 2002 in Kraft.
+(2) § 8 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Fälle anzuwenden, in denen die Zustellung nach dem 31. Dezember 2001 erfolgt. § 27 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Fälle anzuwenden, in denen die Verhängung der Geldstrafe nach dem 31. Dezember 2001 erfolgt.
