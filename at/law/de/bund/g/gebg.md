@@ -29,17 +29,17 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40025075","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40030638","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
-(2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomatkarte oder Kreditkarte zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
+(2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
 2. Der Rechtsträger der Behörde hat die in einem Kalendervierteljahr gemäß Z 1 entrichteten Gebühren bis zum 15. Tag des auf ein Kalendervierteljahr folgenden Monats an jene Finanzlandesdirektion, in deren Amtsbereich sich die jeweilige Behörde befindet, abzüglich der im § 14 Tarifpost 8 Abs. 4, Tarifpost 9 Abs. 5 und Tarifpost 16 Abs. 5 angeführten Pauschalbeträge abzuführen. Auf dem Zahlungs- oder Überweisungsbeleg sind der Gesamtbetrag der entrichteten Gebühren, der Gesamtbetrag der Pauschalbeträge sowie der abzuführende Nettobetrag anzuführen.
 (3) Die Hundertsatzgebühren sind, sofern in diesem Bundesgesetz nichts anderes bestimmt ist, mit Bescheid festzusetzen.
 (4) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, hat das Finanzamt, in dessen Amtsbereich sich die Geschäftsleitung des Betriebes des Gebührenschuldners befindet, einem Gebührenschuldner, der in seinem Betrieb laufend eine Vielzahl gleichartiger Rechtsgeschäfte abschließt und die Gewähr für die ordnungsgemäße Einhaltung der Gebührenvorschriften bietet, auf Antrag zu bewilligen, dass er die auf diese Rechtsgeschäfte entfallenden Hundertsatzgebühren anstelle der sonst in diesem Bundesgesetz angeordneten Entrichtungsformen selbst berechnet und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt entrichtet. Personen, die auf Grund der erteilten Bewilligung verpflichtet sind, die Hundertsatzgebühren auf diese Art zu entrichten, haben über diese gebührenpflichtigen Rechtsgeschäfte fortlaufende Aufschreibungen zu führen, welche die für die Gebührenbemessung erforderlichen Angaben enthalten. Innerhalb der Zahlungsfrist ist dem Finanzamt für den jeweiligen Berechnungs- und Zahlungszeitraum eine Abschrift dieser Aufschreibungen zu übersenden. Die Übersendung der Abschrift gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk anzubringen, der die Bezeichnung des Bewilligungsbescheides und die fortlaufende Nummer der Aufschreibungen enthält. Mit Erteilung einer Bewilligung, die Gebühren für bestimmte Rechtsgeschäfte selbst zu berechnen, wird das Finanzamt für die Erhebung dieser Gebühren örtlich zuständig. Es hat jeweils für den Zeitraum eines Kalenderjahres die Hundertsatzgebühren für jedes gebührenpflichtige Rechtsgeschäft, das in den Aufschreibungen abgerechnet wurde, mit Bescheid festzusetzen.
 (4a) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, sind Rechtsanwälte, Notare und Wirtschaftstreuhänder (Parteienvertreter) befugt, innerhalb der Anzeigefrist des § 31 Abs. 1 die Hundertsatzgebühr für Rechtsgeschäfte als Bevollmächtigte eines Gebührenschuldners oder eines für die Gebühr Haftenden selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt zu entrichten, in dessen Amtsbereich sich die Geschäftsleitung oder der Sitz des Parteienvertreters befindet. Parteienvertreter, die von der Befugnis zur Selbstberechnung Gebrauch machen wollen, haben beim Finanzamt die Zuteilung einer Steuernummer zu beantragen. Sie haben über die gebührenpflichtigen Rechtsgeschäfte Aufschreibungen zu führen. Diese haben die für die Gebührenberechnung erforderlichen Angaben zu enthalten. Insbesondere sind Angaben zur Art des Rechtsgeschäftes, zu den Gebührenschuldnern oder zu den für die Gebühr Haftenden, zum Zeitpunkt des Entstehens der Gebührenschuld, zur Bemessungsgrundlage und zur Höhe der selbst berechneten Gebühr aufzunehmen. Eine Abschrift dieser Aufschreibungen für die in einem Kalendermonat selbst berechneten Rechtsgeschäfte ist dem Finanzamt bis zum Fälligkeitstag zu übermitteln; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der die Steuernummer des Parteienvertreters, die Nummer der Aufschreibungen und die Höhe des berechneten Gebührenbetrages enthält. Der Parteienvertreter hat die Aufschreibungen und je eine Abschrift (Durchschrift, Gleichschrift) der über die Rechtsgeschäfte ausgefertigten Urkunden sieben Jahre aufzubewahren. Im übrigen ist § 132 BAO anzuwenden. Die selbst berechnete Gebühr ist spätestens am Fälligkeitstag zu entrichten. Im Zweifel ist bei den betreffenden Gebührenschuldnern oder Haftenden eine verhältnismäßige Entrichtung anzunehmen. Ein gemäß § 201 BAO festgesetzter Gebührenbetrag hat den im ersten Satz genannten Fälligkeitstag. Die Parteienvertreter haften für die Entrichtung der selbst berechneten Gebühr. Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher in die Aufschreibungen aufzunehmenden Angaben durchzuführen.
 (4b) Der Bundesminister für Finanzen wird ermächtigt, ein Verfahren der automationsunterstützten Übermittlung der Daten der Aufschreibungen gemäß Abs. 4 und 4a durch Verordnung festzulegen. In der Verordnung ist der Inhalt der Aufschreibungen sowie der Beginn der Datenübermittlung nach Maßgabe der technisch-organisatorischen Gegebenheiten festzulegen. Weiters kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf.
 (4c) Das Finanzamt (Abs. 4a) kann die Befugnis zur Selbstberechnung der Gebühren gemäß Abs. 4a und § 33 Tarifpost 5 Abs. 5 Z 4 mit Bescheid aberkennen, wenn der zur Selbstberechnung Befugte vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen des Abs. 4a oder des § 33 Tarifpost 5 Abs. 5 Z 4 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des zur Selbstberechnung Befugten der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß er in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
-(5) Notare oder andere zur Beurkundung befugte Personen (Urkundspersonen) haben die in einem Kalendermonat entrichteten Gebühren des § 14 Tarifpost 1 Abs. 1 Z 2 lit. b, Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Gebührenschuld entsteht, zweitfolgenden Monats an das im Abs. 4a angeführte Finanzamt abzuführen. Die Urkundspersonen haben Aufschreibungen zu führen, die Angaben über die Art der Schrift, die Gebührenschuldner und den Zeitpunkt des Entstehens der Gebührenschuld enthalten müssen. Im Übrigen gilt Abs. 4a sinngemäß.
+(5) Notare oder andere zur Beurkundung befugte Personen (Urkundspersonen) haben die in einem Kalendermonat entrichteten Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Gebührenschuld entsteht, zweitfolgenden Monats an das im Abs. 4a angeführte Finanzamt abzuführen. Die Urkundspersonen haben Aufschreibungen zu führen, die Angaben über die Art der Schrift, die Gebührenschuldner und den Zeitpunkt des Entstehens der Gebührenschuld enthalten müssen. Dieser Verpflichtung wird durch die Führung der in den berufsrechtlichen Vorschriften vorgesehenen Register und Aufzeichnungen entsprochen. Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich der in die Aufschreibungen aufzunehmenden Angaben durchzuführen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12056055","since":"1997-12-01","amended_by":"BGBl. I Nr. 130/1997"} -->
@@ -96,20 +96,20 @@ language_status: "official"
 (2) Werden in einer amtlichen Ausfertigung mehrere Bewilligungen (Berechtigungen, Bescheinigungen) erteilt, so ist für jede die Stempelgebühr zu entrichten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40025079","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40030640","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 § 13. (1) Zur Entrichtung der Stempelgebühren sind verpflichtet:
 - 1. Bei Eingaben, deren Beilagen und den die Eingaben vertretenden Protokollen sowie sonstigen gebührenpflichtigen Protokollen derjenige, in dessen Interesse die Eingabe eingebracht oder das Protokoll verfaßt wird;
 - 2. bei amtlichen Ausfertigungen und Zeugnissen derjenige, für den oder in dessen Interesse diese ausgestellt werden;
 - 3. bei Amtshandlungen derjenige, in dessen Interesse die Amtshandlung erfolgt;
-- 4. (Anm.: Aufgehoben durch Art. I Z 6 BG, BGBl. Nr. 668/1976);
-- 5. (Anm.: Aufgehoben durch § 58 Z 2 BG, BGBl. Nr. 306/1968).
+(Anm.: Z 4 aufgehoben durch Art. I Z 6 BG, BGBl. Nr. 668/1976);
+(Anm.: Z 5 aufgehoben durch § 58 Z 2 BG, BGBl. Nr. 306/1968).
 (2) Trifft die Verpflichtung zur Entrichtung der Stempelgebühr zwei oder mehrere Personen, so sind sie zur ungeteilten Hand verpflichtet.
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
-(4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 1 Abs. 1 Z 2 lit. b, Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der zu entrichtenden Gebühr anzubringen. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 1 Abs. 1 Z 2 lit. b, Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
+(4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40025080","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40030641","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -117,13 +117,9 @@ Tarifpost
 (1) 1. Amtliche Abschriften, wenn sie von anderen Behörden als
 Gerichten ausgestellt und beglaubigt werden, von jedem Bogen feste
 Gebühr ................................................. 13 Euro,
-2. nichtamtliche Abschriften, von den Parteien selbst
-verfaßte,
-a) wenn sie von anderen Behörden als Gerichten
-beglaubigt werden, von jedem Bogen feste Gebühr ... 6,50 Euro,
-b) wenn sie von Notaren beglaubigt werden, von jedem
-Bogen feste Gebühr ................................ 3,60 Euro,
-- c) (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
+2. nichtamtliche Abschriften, von den Parteien selbst verfasste,
+wenn sie von anderen Behörden als Gerichten beglaubigt werden,
+von jedem Bogen feste Gebühr ........................... 6,50 Euro.
 (2) Werden auf einem Bogen die Abschriften mehrerer Urkunden (Schriften) und deren Beilagen vereint und beglaubigt, so ist die Gebühr für jede Abschrift gesondert zu entrichten.
 (3) Wird vom Patentamt zur Geltendmachung von Prioritätsrechten in anderen Ländern gleichzeitig die Herstellung mehrerer Abschriften von Patentanmeldungen oder Gebrauchsmusteranmeldungen begehrt, so ist die Gebühr nur für eine Abschrift zu entrichten; auf der zweiten und jeder weiteren Abschrift ist vom Patentamt ein Vermerk über die Gebührenfreiheit nach dieser Bestimmung anzubringen.
 (4) (anm.: aufgehoben durch BGBl. I Nr. 130/1997)
@@ -177,21 +173,13 @@ Tarifpost
 4 Auszüge
 (1) 1. Auszüge aus Amtsschriften und amtlich
 verwahrten Privatschriften im allgemeinen wie amtliche Abschriften;
-2. Auszüge, Abschriften aus Personenstandsbüchern,
-Registern und Matriken sowie Bescheinigungen über
-Geburten, Aufgebote, Trauungen und Sterbefälle
-von jedem Bogen feste Gebühr ................... 6,50 Euro.
-3. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
-(2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle
-in einer Ausfertigung bestätigt, so ist die Gebühr von 6,50 Euro so
-oft zu entrichten, als Fälle bestätigt werden.
+- 2. Auszüge, Abschriften aus Personenstandsbüchern, Registern und Matriken sowie Bescheinigungen über Geburten, Aufgebote, Trauungen und Sterbefälle von jedem Bogen feste Gebühr ................... 6,50 Euro.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
+(2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle in einer Ausfertigung bestätigt, so ist die Gebühr von 6,50 Euro so oft zu entrichten, als Fälle bestätigt werden.
+(3) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die von gesetzlich anerkannten Kirchen oder Religionsgesellschaften ausgestellt werden, sind gebührenfrei.
 Tarifpost
 5 Beilagen
-(1) Beilagen, das sind Schriften und Druckwerke aller
-Art, wenn sie einer gebührenpflichtigen Eingabe (einem
-Protokolle) beigelegt werden, von jedem Bogen feste
-Gebühr ................................................ 3,60 Euro,
-jedoch nicht mehr als 21,80 Euro je Beilage.
+(1) Beilagen, das sind Schriften und Druckwerke aller Art, wenn sie einer gebührenpflichtigen Eingabe (einem Protokolle) beigelegt werden, von jedem Bogen feste Gebühr ................................................ 3,60 Euro, jedoch nicht mehr als 21,80 Euro je Beilage.
 (2) Die Beilagengebühr entfällt, wenn eine Schrift bei einer früheren Verwendung als Beilage bereits vorschriftsmäßig gestempelt wurde oder für sie eine Gebühr nach einer anderen Bestimmung dieses Bundesgesetzes entrichtet wurde oder festzusetzen ist oder mit einem Vermerk gemäß § 13 Abs. 4 versehen ist.
 (3) Von der Beilagengebühr sind befreit
 - 1. Armutszeugnisse;
@@ -384,17 +372,21 @@ Tarifpost
 12 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost
 13 Unterschriftsbeglaubigungen
-Beurkundung der Echtheit von Unterschriften oder
-von Handzeichen durch Notare oder andere zur Beurkundung befugte Personen (Urkundspersonen)
-sowie durch vergleichbare ausländische
-Urkundspersonen von jedem Bogen feste Gebühr ...... 13 Euro.
+Beurkundung der Echtheit von Unterschriften oder von
+Handzeichen durch Notare oder andere zur Beurkundung befugte
+Personen (Urkundspersonen) sowie durch vergleichbare
+ausländische Urkundspersonen, sofern die die Beglaubigung
+enthaltende Schrift geeignet ist, die Echtheit der
+Unterschriften oder Handzeichen nicht nur gegenüber einer
+bestimmten Behörde oder einem bestimmten Gericht zu bekunden,
+von jedem Bogen feste Gebühr ........................... 13 Euro.
 Tarifpost
 14 Zeugnisse
-(1) Amtliche Zeugnisse, das sind Schriften, die von Organen der Gebietskörperschaften, ausgenommen von
-Gerichten, oder von ausländischen Behörden oder
-Gerichten ausgestellt werden und durch die persönliche
-Eigenschaften oder Fähigkeiten oder tatsächliche
-Umstände bekundet werden, von jedem Bogen feste Gebühr 13 Euro.
+(1) Amtliche Zeugnisse, das sind Schriften, die von Organen der
+Gebietskörperschaften oder von ausländischen Behörden oder Gerichten
+ausgestellt werden und durch die persönliche Eigenschaften oder
+Fähigkeiten oder tatsächliche Umstände bekundet werden, von jedem
+Bogen feste Gebühr ..................................... 13 Euro.
 (2) Der Gebühr unterliegen nicht
 - 1. Armutszeugnisse, auch als Beilagen stempelpflichtiger Eingaben und Protokolle;
 - 2. Zeugnisse, die im öffentlichen Fürsorgewesen
@@ -424,7 +416,8 @@ Trauungs-, Todesfälle, um die im diplomatischen Wege von auswärtigen Behörden
 - 22. Zeugnisse, die von gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstellen in Erfüllung der ihnen übertragenen Aufgaben ausgestellt werden;
 - 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher Vorschriften von den Zollbehörden ausgestellt oder anerkannt werden;
 - 24. Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
-- 25. Zeugnisse über Dienstleistungen.
+- 25. Zeugnisse über Dienstleistungen;
+- 26. von inländischen Gerichten ausgestellte Zeugnisse; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist.
 (Anm.: Tarifpost 15)
 - 15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl.
@@ -569,11 +562,11 @@ Tarifpost
 § 24. Im Fall eines Neuerungsvertrages (Novation) kommt die Gebühr für das Rechtsgeschäft in Anwendung, in welches das frühere Rechtsgeschäft umgeändert wurde.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40025102","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40030642","since":"2002-05-25"} -->
 
 § 25. (1) Werden über ein Rechtsgeschäft mehrere Urkunden errichtet, so unterliegt jede dieser Urkunden den Hundertsatzgebühren.
 (2) Werden von einer Urkunde Gleichschriften (Duplikat, Triplikate usw.) ausgefertigt, so ist die Hundertsatzgebühr auf Grund jener Gleichschriften nur einmal zu entrichten, die dem Finanzamt bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats vorgelegt werden. Das Finanzamt hat auf allen Gleichschriften zu bestätigen, dass die betreffende Schrift eine Gleichschrift ist und die Gebührenanzeige erstattet wurde.
-(3) Wurde über ein Rechtsgeschäft eine die Gebührenpflicht begründende Urkunde errichtet, so ist die Hundertsatzgebühr für dieses Rechtsgeschäft auf Grund jeder weiteren Urkunde nur dann nicht neuerlich zu entrichten, wenn diese Urkunde bis zum 15. Tag des zweitfolgenden Kalendermonats nach dem für sie maßgeblichen Zeitpunkt des Entstehens der Gebührenschuld einem für die Erhebung der Gebühren zuständigen Finanzamt mit dem Nachweis vorgelegt wird, dass auf Grund der ersten gebührenpflichtigen Beurkundung bei diesem Finanzamt die Hundertsatzgebühr zu erheben war oder an dieses Finanzamt die Hundertsatzgebühr auf Grund einer Selbstberechnung entrichtet wurde. In den Fällen einer Selbstberechnung der Gebühr gemäß § 3 Abs. 4 ist die Hundertsatzgebühr auf Grund jeder weiteren Urkunde nur dann nicht neuerlich zu entrichten, wenn auf dieser von dem zur Selbstberechnung Befugten ein Vermerk angebracht wird, der die Bezeichnung des Bewilligungsbescheides und die fortlaufende Nummer der Aufschreibungen enthält, unter der die Hundertsatzgebühr für das Rechtsgeschäft selbst berechnet wurde.
+(3) Wurde über ein Rechtsgeschäft eine die Gebührenpflicht begründende Urkunde errichtet, so ist die Hundertsatzgebühr für dieses Rechtsgeschäft auf Grund jeder weiteren Urkunde nur dann nicht neuerlich zu entrichten, wenn diese Urkunde bis zum 15. Tag des zweitfolgenden Kalendermonats nach dem für sie maßgeblichen Zeitpunkt des Entstehens der Gebührenschuld einem für die Erhebung der Gebühren zuständigen Finanzamt mit dem Nachweis vorgelegt wird, dass auf Grund der ersten gebührenpflichtigen Beurkundung bei diesem Finanzamt die Hundertsatzgebühr zu erheben war oder an dieses Finanzamt die Hundertsatzgebühr auf Grund einer Selbstberechnung entrichtet wurde. In den Fällen einer Selbstberechnung der Gebühr gemäß § 3 Abs. 4 oder § 33 Tarifpost 5 Abs. 5 Z 5 ist die Hundertsatzgebühr auf Grund jeder weiteren Urkunde nur dann nicht neuerlich zu entrichten, wenn auf dieser von dem zur Selbstberechnung Befugten oder Verpflichteten ein Vermerk angebracht wird, der die fortlaufende Nummer der Aufschreibungen unter der die Hundertsatzgebühr für das Rechtsgeschäft selbst berechnet wurde und bei Bewilligung zur Selbstberechnung auch die Bezeichnung des Bewilligungsbescheides enthält.
 (4) Bei Notariatsakten ist die Hundertsatzgebühr nur von der Urschrift zu entrichten. Der Notar hat auf allen Ausfertigungen einen Vermerk darüber anzubringen, dass die Anzeige zur Gebührenbemessung erstattet wurde oder die Gebühr an das Finanzamt auf Grund einer Selbstberechnung entrichtet wird oder wurde.
 (5) In den Fällen einer Gebührenentrichtung gemäß § 3 Abs. 4 ist bei Errichtung mehrerer Gleichschriften die Hundertsatzgebühr für das Rechtsgeschäft nur einmal zu entrichten, wenn auf allen Gleichschriften der in der genannten Bestimmung vorgesehene Vermerk angebracht wird.
 (6) In den Fällen einer Gebührenentrichtung gemäß § 3 Abs. 4a und § 33 Tarifpost 5 Abs. 5 ist bei Errichtung mehrerer Gleichschriften die Hundertsatzgebühr für das Rechtsgeschäft nur einmal zu entrichten, wenn auf allen Gleichschriften von dem zur Selbstberechnung Verpflichteten oder Befugten der Vermerk angebracht wird, dass die Hundertsatzgebühr für das Rechtsgeschäft selbst berechnet wurde und an das Finanzamt entrichtet wird. Im Falle der Selbstberechnung und Entrichtung an das Finanzamt ist der im § 3 Abs. 4a oder im § 33 Tarifpost 5 Abs. 5 Z 3 oder 5 vorgesehene Vermerk anzubringen.
