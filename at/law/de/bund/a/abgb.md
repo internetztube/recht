@@ -384,16 +384,6 @@ Bestreitung der Ehelichkeit
 § 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Die Klage ist gegen das Kind zu richten. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
 (2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Vormundschaftsgericht.
 
-## § 159a
-<!-- {"label":"§ 159a","id":"NOR12017856","since":"1978-01-01"} -->
-
-§ 159a. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 403/1977.)
-
-## § 159b
-<!-- {"label":"§ 159b","id":"NOR12017857","since":"1978-01-01"} -->
-
-§ 159b. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 403/1977.)
-
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
 
@@ -418,31 +408,6 @@ unehelichen Kindern
 
 § 165c. (1) Die Namensgebung und die Zustimmungen hierzu sind dem Standesbeamten in öffentlicher oder öffentlich beglaubigter Urkunde zu erklären.
 (2) Die Namensgebung kommt zustande, sobald die erforderlichen Erklärungen und, gegebenenfalls, die gerichtlichen Entscheidungen dem Standesbeamten zugekommen sind.
-
-## § 166a
-<!-- {"label":"§ 166a","id":"NOR12017879","since":"1978-01-01"} -->
-
-§ 166a. (Anm.: Aufgehoben durch Art. I Z 9, BGBl. Nr. 403/1977.)
-
-## § 169
-<!-- {"label":"§ 169","id":"NOR12017882","since":"1978-01-01"} -->
-
-§ 169. (Anm.: Aufgehoben durch Art. I Z 10, BGBl. Nr. 403/1977.)
-
-## § 169a
-<!-- {"label":"§ 169a","id":"NOR12017883","since":"1978-01-01"} -->
-
-§ 169a. (Anm.: Aufgehoben durch Art. I Z 10, BGBl. Nr. 403/1977.)
-
-## § 170a
-<!-- {"label":"§ 170a","id":"NOR12017885","since":"1978-01-01"} -->
-
-§ 170a. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 403/1977.)
-
-## § 171
-<!-- {"label":"§ 171","id":"NOR12017886","since":"1978-01-01"} -->
-
-§ 171. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 403/1977.)
 
 ## § 178a
 <!-- {"label":"§ 178a","id":"NOR12017894","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
@@ -600,11 +565,6 @@ Arten der Berufung zur Vormundschaft.
 § 196. (1) Zum Vormund ist, wenn er geeignet ist, in erster Linie derjenige zu bestellen, den ein Elternteil als gesetzlicher Vertreter letztwillig berufen hat. Hat ein Elternteil aber bloß einen Verwalter für das Vermögen des Minderjährigen letztwillig berufen, so wird vermutet, daß er ihn zum Vormund überhaupt habe berufen wollen; sonst ist, sofern nicht der Fall des § 145c Abs. 3 vorliegt, der berufene Verwalter, wenn er geeignet ist, nur zum Sachwalter für das Vermögen zu bestellen.
 (2) Haben die Eltern letztwillig Unterschiedliches verfügt, so ist derjenige zum Vormund beziehungsweise Sachwalter zu bestellen, der besser geeignet ist.
 
-## § 197
-<!-- {"label":"§ 197","id":"NOR12017920","since":"1978-01-01"} -->
-
-§ 197. (Anm.: Aufgehoben durch Art. I Z 25, BGBl. Nr. 403/1977.)
-
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12017922","since":"1812-01-01"} -->
 
@@ -665,26 +625,6 @@ Stellung mehrerer Vormünder
 Entsprechende Verbindlichkeit der Pflegebefohlenen.
 § 217. Der Minderjährige ist seinem Vormunde Ehrerbiethung und Folgsamkeit schuldig; er ist aber auch berechtigt, sich bey seinen nächsten Verwandten, oder bey der gerichtlichen Behörde zu beschweren, wenn der Vormund seine Macht auf was immer für eine Art mißbrauchen, oder die Pflichten der nöthigen Obsorge und Pflege hintansetzen würde. Auch den Verwandten des Minderjährigen und jedem, der hiervon Kenntniß erhält, steht die Anzeige bevor. An diese Behörde hat sich auch der Vormund zu wenden, wenn er den Vergehungen des Minderjährigen durch die zur Erziehung ihm eingeräumte Gewalt Einhalt zu thun nicht vermag.
 
-## § 218
-<!-- {"label":"§ 218","id":"NOR12017941","since":"1978-01-01"} -->
-
-§ 218. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 403/1977.)
-
-## § 219
-<!-- {"label":"§ 219","id":"NOR12017942","since":"1978-01-01"} -->
-
-§ 219. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 403/1977.)
-
-## § 220
-<!-- {"label":"§ 220","id":"NOR12017943","since":"1978-01-01"} -->
-
-§ 220. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 403/1977.)
-
-## § 221
-<!-- {"label":"§ 221","id":"NOR12017944","since":"1978-01-01"} -->
-
-§ 221. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 403/1977.)
-
 ## § 222
 <!-- {"label":"§ 222","id":"NOR12017945","since":"1812-01-01"} -->
 
@@ -705,21 +645,6 @@ durch die Sperre und Inventur;
 dann durch die Schätzung des Vermögens entweder
 unmittelbar von dem vormundschaftlichen Gerichte,
 § 224. Das Verzeichniß des Vermögens und die Schätzung der beweglichen Sachen müssen ohne Zeitverlust, allenfalls auch vor Bestellung eines Vormundes, vorgenommen werden. Das Inventarium wird bey den Verlassenschafts-Acten aufbewahrt und dem Vormunde eine beglaubigte Abschrift davon mitgetheilet. Die Schätzung des unbeweglichen Vermögens muß, sobald es thunlich ist, vorgenommen werden; sie kann aber auch, wenn der Werth sich aus andern zuverlässigen Quellen darstellet, ganz unterbleiben.
-
-## § 225
-<!-- {"label":"§ 225","id":"NOR12017948","since":"1978-01-01"} -->
-
-§ 225. (Anm.: Aufgehoben durch Art. I Z 35, BGBl. Nr. 403/1977.)
-
-## § 226
-<!-- {"label":"§ 226","id":"NOR12017949","since":"1978-01-01"} -->
-
-§ 226. (Anm.: Aufgehoben durch Art. I Z 35, BGBl. Nr. 403/1977.)
-
-## § 227
-<!-- {"label":"§ 227","id":"NOR12017950","since":"1978-01-01"} -->
-
-§ 227. (Anm.: Aufgehoben durch Art. I Z 35, BGBl. Nr. 403/1977.)
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12017951","since":"1978-01-01"} -->
@@ -774,21 +699,11 @@ des übrigen beweglichen Vermögens;
 in Rücksicht des unbeweglichen;
 § 232. Ein unbewegliches Gut kann nur im Nothfalle oder zum offenbaren Vortheile des Minderjährigen mit Genehmhaltung des vormundschaftlichen Gerichtes, und in der Regel nur vermittelst öffentlicher Versteigerung veräußert, aus wichtigen Gründen aber kann auch eine Veräußerung aus freyer Hand von dem Gerichte bewilliget werden.
 
-## § 233
-<!-- {"label":"§ 233","id":"NOR12017960","since":"1978-01-01"} -->
-
-§ 233. (Anm.: Aufgehoben durch Art. I Z 40, BGBl. Nr. 403/1977.)
-
 ## § 234
 <!-- {"label":"§ 234","id":"NOR12017961","since":"1812-01-01"} -->
 
 bey Einhebung der Capitalien;
 § 234. Ein Vormund kann für sich allein kein Capital des Minderjährigen, wenn es zurückbezahlt wird, in Empfang nehmen. Der Schuldner, dem ein solches Capital aufgekündiget wird, muß sich zu seiner Sicherheit von dem Vormunde die gerichtliche Bewilligung zur Erhebung des Capitals vorzeigen lassen, und sich nicht mit der Quittung des Vormundes allein begnügen, auch steht es ihm frey, die Zahlung unmittelbar an das Gericht selbst zu leisten.
-
-## § 235
-<!-- {"label":"§ 235","id":"NOR12017962","since":"1978-01-01"} -->
-
-§ 235. (Anm.: Aufgehoben durch Art. I Z 41, BGBl. Nr. 403/1977.)
 
 ## § 236
 <!-- {"label":"§ 236","id":"NOR12017963","since":"1812-01-01"} -->
@@ -808,41 +723,11 @@ Caution.
 Verbindlichkeit zur Rechnungslegung.
 § 238. Auf die Rechnungslegung des Vormundes sind die Bestimmungen über die Rechnungslegung der Eltern eines minderjährigen Kindes anzuwenden.
 
-## § 239
-<!-- {"label":"§ 239","id":"NOR12017966","since":"1978-01-01"} -->
-
-§ 239. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
-
-## § 240
-<!-- {"label":"§ 240","id":"NOR12017967","since":"1978-01-01"} -->
-
-§ 240. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
-
-## § 241
-<!-- {"label":"§ 241","id":"NOR12017968","since":"1978-01-01"} -->
-
-§ 241. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
-
-## § 242
-<!-- {"label":"§ 242","id":"NOR12017969","since":"1978-01-01"} -->
-
-§ 242. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
-
-## § 243
-<!-- {"label":"§ 243","id":"NOR12017970","since":"1978-01-01"} -->
-
-§ 243. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
-
 ## § 245
 <!-- {"label":"§ 245","id":"NOR12017972","since":"1978-01-01"} -->
 
 Vertretung
 § 245. Vertreter eines unter Vormundschaft stehenden Minderjährigen ist, soweit dieser nicht durch einen besonderen Sachwalter vertreten wird, der Vormund. Soweit nicht anderes bestimmt ist, bedarf er zur Vertretung in den Angelegenheiten des § 154 Abs. 2 und 3 der Genehmigung des Gerichtes. Der § 154a Abs. 2 gilt sinngemäß.
-
-## § 247
-<!-- {"label":"§ 247","id":"NOR12017974","since":"1978-01-01"} -->
-
-§ 247. (Anm.: Aufgehoben durch Art. I Z 45, BGBl. Nr. 403/1977.)
 
 ## § 249
 <!-- {"label":"§ 249","id":"NOR12017976","since":"1812-01-01"} -->
@@ -865,11 +750,6 @@ a) durch den Tod;
 <!-- {"label":"§ 258","id":"NOR12017984","since":"1812-01-01"} -->
 
 § 258. Einem Vormunde, dem man als vermeintlichen nächsten Verwandten des Minderjährigen die Vormundschaft aufgetragen hat, steht es frey, einen später entdeckten, nähern und tauglichen Verwandten an seine Stelle vorzuschlagen: allein der nähere Verwandte hat kein Recht, zu fordern, daß ihm ein minder naher Verwandter eine bereits angetretene Vormundschaft abtrete; er wäre denn früher sich zu melden gehindert worden.
-
-## § 259
-<!-- {"label":"§ 259","id":"NOR12017985","since":"1978-01-01"} -->
-
-§ 259. (Anm.: Aufgehoben durch Art. I Z 47, BGBl. Nr. 403/1977.)
 
 ## § 261
 <!-- {"label":"§ 261","id":"NOR12017987","since":"1812-01-01"} -->

@@ -283,16 +283,6 @@ Alle Klagen, für welche nicht ein besonderer Gerichtsstand bei einem anderen Ge
 
 § 71. Ein minderjähriges Kind teilt den allgemeinen Gerichtsstand seines gesetzlichen Vertreters. Sind beide Eltern (Wahleltern) gesetzliche Vertreter, so teilt es deren gemeinsamen allgemeinen Gerichtsstand, haben sie keinen solchen, den allgemeinen Gerichtsstand des Elternteils (Wahlelternteils), dessen Haushalt es zugehört.
 
-## § 72
-<!-- {"label":"§ 72","id":"NOR12020851","since":"1978-01-01"} -->
-
-§ 72. (Anm.: Aufgehoben durch Art. VIII Z 2, BGBl. Nr. 403/1977)
-
-## § 73
-<!-- {"label":"§ 73","id":"NOR12020852","since":"1978-01-01"} -->
-
-§ 73. (Anm.: Aufgehoben durch Art. VIII Z 2, BGBl. Nr. 403/1977)
-
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020853","since":"1898-01-01"} -->
 
