@@ -25,6 +25,11 @@ language_status: "official"
 (2) Außerdem gebührt jedem Klub im Sinne des § 7 des Geschäftsordnungsgesetzes 1975 für je angefangene zehn Abgeordnete ein Beitrag in der Höhe des Jahresbruttobezuges von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20. (BGBl. Nr. 551/1980, Art. I Z 2)
 (BGBl. Nr. 6/1971, Art. I)
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12011670","since":"1986-07-01","amended_by":"BGBl. Nr. 214/1986"} -->
+
+§ 2a. Darüber hinaus gebührt jedem Klub, der in dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates vertreten ist, für je angefangene 50 Abgeordnete ein Beitrag in der Höhe des Jahresbruttobezuges von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12011368","since":"1985-05-01"} -->
 
@@ -41,6 +46,11 @@ von 90 vH des Beitrages nach § 2. (BGBl. Nr. 551/1980, Art. I Z 3)
 - 2. Druckwerke und Broschüren, mit denen die Abgeordneten oder die parlamentarischen Fraktionen über ihre parlamentarische Tätigkeit berichten;
 - 3. Enqueten und Veranstaltungen, in denen die Öffentlichkeit über die parlamentarische Arbeit unterrichtet wird.
 (BGBl. Nr. 50/1967, Art. I Z 1)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12011669","since":"1986-07-01","amended_by":"BGBl. Nr. 214/1986"} -->
+
+§ 5. Die Beiträge und Zuwendungen nach den §§ 2 bis 4 sind den Klubs vierteljährlich jeweils im vorhinein anzuweisen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011370","since":"1985-05-01"} -->
