@@ -12,6 +12,111 @@ language_status: "official"
 
 # Externistenprüfungsverordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12120552","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+Anwendungsbereich
+§ 1. (1) Diese Verordnung gilt für
+- 1. Externistenprüfungen über den Lehrstoff einzelner Unterrichtsgegenstände einer oder mehrerer Stufen einer Schulart (Form, Fachrichtung),
+- 2. Externistenprüfungen über einzelne Schulstufen einer Schulart (Form, Fachrichtung),
+- 3. Externistenprüfungen über eine Schulart (Form, Fachrichtung), sofern nicht Z 4 in Betracht kommt,
+- 4. Externistenprüfungen, die einer Reifeprüfung, einer Reife- und Befähigungsprüfung, einer Befähigungsprüfung oder einer Abschlußprüfung entsprechen (im folgenden Externistenreifeprüfung, Externistenreife- und Befähigungsprüfung, Externistenbefähigungsprüfung oder Externistenabschlußprüfung genannt)
+im Bereich der im § 1 des Schulunterrichtsgesetzes genannten Schulen.
+(2) Externistenprüfungen sind unzulässig:
+- 1. über Praktische Arbeit und Laboratoriumsübungen an Berufsschulen bei Prüfungskandidaten, die weder in einem entsprechenden Lehr- bzw. Ausbildungsverhältnis stehen, noch ein solches abgeschlossen haben;
+- 2. über Bildnerische Erziehung, Leibeserziehung und Rhythmisch-musikalische Erziehung sowie verbindliche Übungen an den Bildungsanstalten für Kinderpädagogik;
+- 3. über Bildnerische Erziehung, Leibeserziehung, Rhythmisch-musikalische Erziehung sowie verbindliche Übungen an den Bildungsanstalten für Sozialpädagogik;
+- 4. über Leibesübungen; sofern der Nachweis über den erfolgreichen Abschluß der achten Schulstufe erbracht werden soll, ist die Ablegung einer Externistenprüfung über Leibesübungen jedoch zulässig;
+- 5. über Pflichtpraktika, die während des Unterrichtsjahres durchgeführt werden;
+- 6. über praktischen Unterricht (Werkstätte, Bauhof, Laboratorien u. ä.);
+- 7. über Kindergarten-, Hort- und Heimpraxis;
+- 8. über Werkerziehung (Technisches Werken, Textiles Werken); sofern der Nachweis über den erfolgreichen Abschluß der achten Schulstufe erbracht werden soll, ist die Ablegung einer Externistenprüfung über Werkerziehung (Technisches Werken, Textiles Werken) jedoch zulässig.
+(3) Die Bestimmungen über die Ablegung von Externistenprüfungen gelten auch für die auf Grund des § 11 Abs. 4, des § 13 Abs. 3 und des § 23 Abs. 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, abzulegenden Prüfungen zum Nachweis des zureichenden Erfolges des Besuches von Privatschulen ohne Öffentlichkeitsrecht oder häuslichen Unterrichtes sowie des Besuches von im Ausland gelegenen Schulen.
+(4) Die Staatliche Stenotypieprüfung ist durch Externistenprüfungen gemäß Abs. 1 Z 1 über den Lehrstoff der Unterrichtsgegenstände Deutsch sowie Stenotypie und Textverarbeitung des Lehrganges für Stenotypie und Textverarbeitung (Verordnung des Bundesministers für Unterricht und Kunst vom 10. April 1978, BGBl. Nr. 334, Anlage D) abzulegen.
+(5) Die Beamten-Aufstiegsprüfung ist durch Externistenprüfungen gemäß Abs. 1 Z 1 über die in Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333/1979, Z 2.2 lit. a und b der Allgemeinen Bestimmungen der Ernennungserfordernisse für die Verwendungsgruppe B genannten Prüfungsgebiete abzulegen.
+(5a) Die Studienberechtigungsprüfung ist durch Externistenprüfungen gemäß Abs. 1 Z 1 über folgende Prüfungsgebiete abzulegen:
+- 1. einen Aufsatz über ein allgemeines Thema,
+- 2. weitere Prüfungsgebiete, die im Hinblick auf Vorkenntnisse oder Fertigkeiten für die angestrebte Schulart (Form, Fachrichtung, Lehramtsausbildung, Studiengang) erforderlich sind (Pflichtfächer) gemäß Anlage 12 und
+- 3. weitere Prüfungsgebiete nach Wahl des Aufnahmsbewerbers aus dem Bereich der angestrebten Schulart (Form, Fachrichtung, Lehramtsausbildung, Studiengang), seiner fachlichen Voraussetzungen oder der der angestrebten Schulart (Fachrichtung) entsprechenden beruflichen Tätigkeitsfelder (Wahlfächer).
+Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu betragen. Die Pflichtfächer gemäß Z 2 sind für die vom Prüfungskandidaten gewählte schulische Ausbildung der Anlage 12 zu entnehmen; soweit bei lebenden Fremdsprachen keine Angaben über die Fremdsprache bestehen, hat der Prüfungskandidat die Auswahl zu treffen.
+(6) Zusatzprüfungen zur Reifeprüfung und zur Reife- und Befähigungsprüfung, die in der Form einer Externistenprüfung abgelegt werden, sind als Externistenprüfungen über den Lehrstoff eines Unterrichtsgegenstandes (Abs. 1 Z 1) abzulegen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12120553","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Ansuchen um Zulassung zur Externistenprüfung**
+§ 2. (1) Der Prüfungskandidat hat das Ansuchen um Zulassung zu einer Externistenprüfung schriftlich bei der Schule, an der die Prüfungskommission ihren Sitz hat, einzubringen. Das Ansuchen hat zu enthalten:
+- 1. die Art der Externistenprüfung (§ 1);
+- 2. die Angabe der Schulart (Form, Fachrichtung);
+- 3. den in Betracht kommenden Lehrplan;
+- 4. die gewählten Prüfungsgebiete
+  - a) bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 4, sofern der Lehrplan alternative Pflichtgegenstände (einschließlich Wahlpflichtgegenstände) oder die Wahl zwischen mehreren Fremdsprachen vorsieht,
+  - b) bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 bei Pflichtgegenständen mit Leistungsdifferenzierung (die gewählte Leistungsgruppe, sofern diese aus der Bezeichnung des Prüfungsgebietes nicht hervorgeht),
+  - c) bei Vorprüfungen gemäß § 9 Abs. 4 im Rahmen von Externistenreifeprüfungen und Externistenreife- und Befähigungsprüfungen, sofern die entsprechende Vorprüfungsverordnung eine Wahlmöglichkeit vorsieht,
+  - d) bei Hauptprüfungen im Rahmen von Externistenreifeprüfungen, Externistenreife- und Befähigungsprüfungen, Externistenbefähigungsprüfungen und Externistenabschlußprüfungen, sofern die entsprechenden Reifeprüfungs-, Reife- und Befähigungsprüfungs-, Befähigungsprüfungs- und Abschlußprüfungsverordnungen eine Wahlmöglichkeit vorsehen.
+- 5. den Bereich oder die Bereiche für eine allfällige mündliche Schwerpunktprüfung im Rahmen der Hauptprüfung von Externistenreifeprüfungen an allgemeinbildenden höheren Schulen.
+(1a) Abs. 1 ist auf Ansuchen um Zulassung zu einer Studienberechtigungsprüfung gemäß § 1 Abs. 5a nicht anzuwenden; dieses hat zu enthalten:
+- 1. die Art der Externistenprüfung (§ 1 Abs. 5a),
+- 2. die Angabe der Schulart (Form, Fachrichtung, Lehramtsausbildung, Studiengang) und
+- 3. das Wahlfach oder, bei weniger als drei Pflichtfächern, die Wahlfächer.
+Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die der Aufnahmsbewerber besuchen will.
+(2) Gleichzeitig mit dem Ansuchen gemäß Abs. 1 hat der Prüfungskandidat vorzulegen:
+- 1. Personaldokumente zum Nachweis des Namens und des Geburtsdatums,
+- 2. ein allfälliges Ansuchen um gänzliche bzw. teilweise Befreiung von einem Prüfungsgebiet der Externistenprüfung gemäß § 4 und § 19 Abs. 4,
+- 3. einen Vorschlag für einen Termin der Externistenprüfung, bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 zumindest der ersten Zulassungsprüfung,
+- 4. gegebenenfalls das der Externistenprüfung vorausgehende letzte Jahreszeugnis (ausgenommen Berufsschulzeugnis) bzw. das Zeugnis über die Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder Abschlußprüfung, sofern jedoch eine Externistenprüfung über eine höhere als die erste Stufe der Berufsschule angestrebt wird, das Zeugnis über die vorangehende Stufe der Berufsschule,
+- 5. im Falle des § 3 Abs. 5 den Nachweis über den erfolgreichen Abschluß der achten Schulstufe (§ 28 Abs. 3 bis 5 des Schulunterrichtsgesetzes) oder einer höheren Schulstufe, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird,
+- 6. im Falle des § 3 Abs. 3 den Nachweis der Erfüllung der besonderen Zulassungsvoraussetzungen, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird und
+- 7. im Falle des § 1 Abs. 5a (Studienberechtigungsprüfung) den Nachweis der besonderen Zulassungsvoraussetzungen gemäß § 8c des Schulorganisationsgesetzes, welche spätestens zum Zeitpunkt des erstmaligen Antrittes zur Prüfung vorliegen müssen, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird.
+(3) Prüfungskandidaten, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, können auch um Zulassung zur Externistenprüfung aus dem Prüfungsgebiet „Religion“ ansuchen, sofern zur Zeit des Ansuchens an der Schule, an der die Prüfungskommission ihren Sitz hat, Religionsunterricht dieser gesetzlich anerkannten Kirche oder Religionsgesellschaft abgehalten wird.
+(4) Im Rahmen der Staatlichen Stenotypieprüfung gilt die Anmeldung im Prüfungsgebiet „Stenotypie und Textverarbeitung“ für die im Lehrplan angegebenen Mindestanforderungen hinsichtlich der Geschwindigkeit; der Prüfungskandidat ist jedoch berechtigt, sich zu einer höheren Leistungsstufe in den betreffenden Teilbereichen anzumelden.
+(5) Über das Ansuchen hat der Vorsitzende der Prüfungskommission zu entscheiden.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12120614","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Kurse zur Vorbereitung auf die Studienberechtigungsprüfung**
+§ 2a. (1) Zur Vorbereitung auf die Studienberechtigungsprüfung (§ 1 Abs. 5a) können für die Prüfungsgebiete gemäß § 1 Abs. 5a Z 1 und 2 Kurse zur Ergänzung des Selbststudiums eingerichtet werden, sofern
+- 1. sich mindestens zehn Kandidaten für einen Kurs im betreffenden Prüfungsgebiet angemeldet haben und
+- 2. in zumutbarer Entfernung vom Wohnort des Kandidaten keine anderen vergleichbaren Ausbildungsmöglichkeiten im schulischen, im universitären, im Erwachsenenbildungsbereich oder in anderen Bereichen bestehen.
+(2) Die Kurse gemäß Abs. 1 dürfen für ein Prüfungsgebiet das Ausmaß von insgesamt 20 Unterrichtsstunden nicht überschreiten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12120554","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Voraussetzung für die Zulassung zur Externistenprüfung**
+§ 3. (1) Grundvoraussetzung für die Zulassung zur Ablegung einer Externistenprüfung ist, daß der Prüfungskandidat zum (ersten) Prüfungstermin nicht jünger ist als ein Schüler bei Absolvierung des betreffenden Bildungsganges ohne Wiederholen oder Überspringen von Schulstufen wäre.
+(2) Hat der Prüfungskandidat vor dem Antritt zur Externistenprüfung eine Schule besucht und eine oder mehrere Stufen dieser Schule nicht erfolgreich abgeschlossen, so darf er zur Externistenprüfung über eine Schulstufe der betreffenden Schulart (Form, Fachrichtung) oder über die Schulart (Form, Fachrichtung) gemäß § 1 Abs. 1 Z 2 und 3 frühestens zwölf Monate nach der zuletzt nicht erfolgreich abgeschlossenen Schulstufe antreten. Dies gilt auch für den Antritt zu einer oder mehreren Externistenprüfungen gemäß § 1 Abs. 1 Z 1, sofern durch die Ablegung der erfolgreiche Abschluß einer Schulstufe oder Schulart (Form, Fachrichtung) erreicht werden könnte.
+(3) Bei Externistenreifeprüfungen, Externistenreife- und Befähigungsprüfungen, Externistenbefähigungsprüfungen und Externistenabschlußprüfungen gemäß § 1 Abs. 1 Z 4 bezieht sich das im Abs. 1 genannte Alterserfordernis auf den Zeitpunkt der Zulassung zur Hauptprüfung. Zur Hauptprüfung darf der Prüfungskandidat frühestens sechs Monate nach dem Zeitpunkt der zuletzt erfolgreich abgelegten Zulassungsprüfung (§ 9 Abs. 1 und 3) antreten. Hat ein Prüfungskandidat im Rahmen seiner bisherigen Schullaufbahn eine Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder eine Abschlußprüfung nicht erfolgreich abgeschlossen, darf er zur Hauptprüfung einer entsprechenden Externistenprüfung nicht früher antreten, als dies bei sinngemäßer Anwendung der Bestimmungen über die Wiederholung der nicht erfolgreich abgelegten Prüfung nach den diesbezüglichen Prüfungsvorschriften möglich ist.
+(4) Sofern für die Aufnahme in eine Schulart, Form oder Fachrichtung neben einer Aufnahms- oder Eignungsprüfung besondere Aufnahmsvoraussetzungen festgelegt sind, ist überdies der Nachweis der Erfüllung dieser besonderen Aufnahmsvoraussetzungen Voraussetzung für die Zulassung zu einer Externistenprüfung gemäß § 1 Abs. 1 Z 2 bis 4.
+(5) Für die Zulassung zu einer Externistenprüfung gemäß § 1 Abs. 1 Z 2 bis 4 an einer mittleren oder höheren Schule, ausgenommen die Unterstufe der allgemeinbildenden höheren Schule, ist ferner der Nachweis des erfolgreichen Abschlusses der achten Schulstufe (§ 28 Abs. 3 bis 5 des Schulunterrichtsgesetzes) oder einer höheren Schulstufe bzw. eine diesbezügliche Externistenprüfung Voraussetzung, wobei im Falle der Ablegung einer Externistenprüfung über die achte Schulstufe der Zeitpunkt der erfolgreichen Ablegung dieser Prüfung für die Feststellung der Zulassungsvoraussetzung nach Abs. 1 nicht zu berücksichtigen ist. Dem erfolgreichen Besuch der achten Schulstufe ist eine entsprechende Berechtigung zum Aufsteigen in die nächsthöhere Schulstufe gemäß § 25 Abs. 2 des Schulunterrichtsgesetzes gleichzuhalten, wenn der Prüfungskandidat eine höhere als die achte Schulstufe erfolgreich abgeschlossen hat.
+(6) Die Zulassung zur Externistenprüfung hat im Falle des § 1 Abs. 1 Z 1 den Unterrichtsgegenstand oder die Unterrichtsgegenstände, die Schulstufe oder die Schulstufen und die Schulart (Form, Fachrichtung), im Falle des § 1 Abs. 1 Z 2 die Schulstufe oder die Schulstufen und die Schulart (Form, Fachrichtung), im Falle des § 1 Abs. 1 Z 3 und Z 4 die Schulart (Form, Fachrichtung) und in allen Fällen den Prüfungstermin oder die Prüfungstermine zu bezeichnen. Standen den Prüfungskandidaten mehrere Prüfungsgebiete (§ 2 Abs. 1 Z 4) zur Wahl, so ist das gewählte Prüfungsgebiet sowie bei Externistenreifeprüfungen an allgemeinbildenden höheren Schulen der gewählte Prüfungsbereich oder die gewählten Prüfungsbereiche einer allfälligen mündlichen Schwerpunktprüfung (§ 2 Abs. 1 Z 5) in der Zulassung zu nennen. Wurde bei einem Ansuchen gemäß § 2 Abs. 2 Z 3 zweiter Halbsatz nicht ein Vorschlag für alle Prüfungstermine eingebracht, so sind nur die Prüfungstermine für jene Zulassungsprüfungen festzusetzen, für die der Prüfungskandidat einen Vorschlag eingebracht hat; ferner ist der frühestmögliche Termin der Hauptprüfung bekanntzugeben.
+(7) Die Zulassung zur Externistenprüfung über den Lehrstoff der im folgenden genannten Schulen ist von der Teilnahme in einem praktischen Unterricht bzw. an praktischen Übungen oder einem anderen Nachweis der Erlernung entsprechender Fertigkeiten in jenem Ausmaß abhängig zu machen, das für die Erfassung des Prüfungsstoffes wesentlich ist: Berufsschule, Wirtschaftskundliches Realgymnasium, Realgymnasium mit Ausbildung in Metallurgie (Reutte), Werkschulheim, technische, gewerbliche oder kunstgewerbliche Fachschule, Fachschule für wirtschaftliche Berufe, Fachschule für Sozialberufe, Höhere technische oder gewerbliche Lehranstalt, Höhere Lehranstalt für wirtschaftliche Berufe, Bildungsanstalt für Kindergartenpädagogik, Bildungsanstalt für Sozialpädagogik und höhere land- und forstwirtschaftliche Lehranstalten.
+(8) Die Zulassung zur Hauptprüfung einer Externistenprüfung gemäß § 1 Abs. 1 Z 4 ist von der erfolgreichen Ablegung aller in Betracht kommenden Zulassungsprüfungen (§ 9 Abs. 3) und Vorprüfungen (§ 9 Abs. 4) abhängig zu machen.
+(9) Die Zulassung zu einer Hauptprüfung, einer Externistenreife- und Befähigungsprüfung an einer Bildungsanstalt für Kindergartenpädagogik und einer Bildungsanstalt für Sozialpädagogik ist von einer entsprechenden Einführung in die Praxis der Erziehertätigkeit (in Kindergärten, Horten oder Heimen) abhängig zu machen. Die Zulassung zu einer Externistenprüfung über den Bildungsgang einer Fachschule für Sozialberufe ist von einer entsprechenden Einführung in die Praxis der Sozialarbeit abhängig zu machen.
+(9a) Voraussetzung für die Zulassung zu einer Studienberechtigungsprüfung (§ 1 Abs. 5a) ist, daß der Prüfungskandidat entweder
+- 1. das 22. Lebensjahr vollendet hat und
+eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende erfolgreiche berufliche oder außerberufliche Vorbildung für die angestrebte Schulart (Form, Fachrichtung, Lehramtsausbildung, Studiengang) nachweist, oder
+- 2. das 20. Lebensjahr vollendet hat,
+eine Lehrabschlußprüfung gemäß dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969, eine mittlere oder eine nach Umfang und Anforderungen gleichwertige inländische Berufsausbildung erfolgreich abgeschlossen hat und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung eines weiteren Bildungsganges) erreicht hat.
+(10) Sofern ein Prüfungskandidat die letztmögliche Wiederholung einer Externistenprüfung nicht bestanden hat, darf er zu einer gleichen Externistenprüfung nicht mehr zugelassen werden; Externistenprüfungen über eine andere Schulart, Form oder Fachrichtung sind jedoch zulässig.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12120555","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Anrechnung eines Schulbesuches sowie von Prüfungen**
+§ 4. (1) Prüfungskandidaten für eine Externistenprüfung gemäß § 1 Abs. 1 Z 1 bis 3, die über einen das Prüfungsgebiet bildenden Pflichtgegenstand ein Zeugnis oder eine Schulbesuchsbestätigung mit einer Beurteilung gemäß § 24 Abs. 2 des Schulunterrichtsgesetzes einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder ein Externistenprüfungszeugnis vorweisen können, sind von der Ablegung der Externistenprüfung in diesem Bereich auf Ansuchen ganz oder zum Teil zu befreien, soweit damit der Nachweis der Beherrschung des entsprechenden Prüfungsstoffes gegeben ist.
+(1a) Prüfungskandidaten für eine Studienberechtigungsprüfung (§ 1 Abs. 5a) sind auch insofern von der Ablegung der Studienberechtigungsprüfung auf Ansuchen ganz oder zum Teil zu befreien, als sie eine Studienberechtigungsprüfung gemäß dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, oder Teile einer solchen Prüfung erfolgreich absolviert haben und diese Prüfungen oder Teile von Prüfungen nach Inhalt und Umfang den Prüfungsgebieten gemäß Anlage 12 entsprechen.
+(2) Prüfungskandidaten für eine Externistenprüfung gemäß § 1 Abs. 1 Z. 4,
+- 1. die über einen das Prüfungsgebiet der Zulassungsprüfung gemäß § 9 Abs. 3 bildenden Pflichtgegenstand ein Zeugnis oder eine Schulbesuchsbestätigung mit einer Beurteilung gemäß § 24 Abs. 2 des Schulunterrichtsgesetzes einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder ein Externistenprüfungszeugnis vorweisen können, sind von der Ablegung der Zulassungsprüfung in diesem Bereich auf Ansuchen ganz oder zum Teil zu befreien, soweit damit der Nachweis der Beherrschung des entsprechenden Prüfungsstoffes gegeben ist,
+- 2. die eine Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder Abschlußprüfung oder eine entsprechende Externistenprüfung erfolgreich abgelegt haben, sind auf Ansuchen von Prüfungsgebieten, die auch Prüfungsgebiete dieser Prüfungen waren, zu befreien, wenn
+  - a) das betreffende Prüfungsgebiet den gleichen Umfang hatte wie jenes, um dessen Entfall angesucht wird,
+  - b) die Durchführung der Prüfung im betreffenden Prüfungsgebiet bei beiden Prüfungen gleichartig ist,
+  - c) der Lehrstoff der Unterrichtsgegenstände, die das Prüfungsgebiet der bereits abgelegten Prüfung bilden, den Lehrstoff jener Unterrichtsgegenstände umfaßt, die das Prüfungsgebiet bilden, um dessen Entfall angesucht wird,
+  - d) das Stundenausmaß der Unterrichtsgegenstände, die das Prüfungsgebiet der bereits abgelegten Prüfung bilden, mindestens drei Viertel des Stundenausmaßes jener Unterrichtsgegenstände beträgt, die das Prüfungsgebiet bilden, um dessen Entfall angesucht wird und
+  - e) der Prüfungskandidat gemäß § 11 Abs. 7 des Schulunterrichtsgesetzes von der Teilnahme an allen jenen Pflichtgegenständen befreit war, die das Prüfungsgebiet bilden, um dessen Entfall angesucht wird oder der Prüfungskandidat im Bereich des Prüfungsgebietes keine Zulassungsprüfung abzulegen hat.
+Bei lit. c und d ist jeweils der Lehrplan der betreffenden Schulart (Form, Fachrichtung) ab der neunten Schulstufe zu berücksichtigen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12120556","since":"1991-03-27","amended_by":"BGBl. Nr. 136/1991"} -->
 
@@ -37,6 +142,59 @@ language_status: "official"
 (8) Die Wiederholung einer Externistenprüfung gemäß § 16 ist bei der Prüfungskommission abzulegen, bei der die Externistenprüfung nicht bestanden wurde.
 (9) Ein Wechsel der Prüfungskommission während der Hauptprüfung (§ 9 Abs. 2) ist nicht zulässig.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12120557","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+Prüfungsgebiete, Form und Dauer der Externistenprüfung
+über einzelne Unterrichtsgegenstände
+§ 6. (1) Die Externistenprüfung über den Lehrstoff einzelner Unterrichtsgegenstände (§ 1 Abs. 1 Z 1) hat den im Lehrplan vorgeschriebenen Lehrstoff des betreffenden Unterrichtsgegenstandes (der betreffenden Unterrichtsgegenstände) entsprechend der Zulassung (§ 3 Abs. 6) zu umfassen.
+(2) Externistenprüfungen können nur über den Lehrstoff eines geltenden Lehrplanes oder eines Lehrplanes abgelegt werden, der nicht länger als drei Jahre vor der Ablegung der Externistenprüfung außer Kraft getreten ist.
+(3) Die Externistenprüfung besteht
+- a) aus einer schriftlichen Klausurarbeit und einer mündlichen Teilprüfung in jenen Unterrichtsgegenständen, in denen nach dem Lehrplan der betreffenden Schulstufe(n) Schularbeiten durchzuführen sind,
+- b) aus einer mündlichen Teilprüfung und praktischen Klausurarbeit in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, sofern die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 der Leistungsbeurteilungsverordnung nicht unzulässig ist, sowie in Musikerziehung und Instrumentalmusik in Bildungsanstalten für Kindergartenpädagogik und Bildungsanstalten für Erzieher,
+- c) aus einer praktischen Klausurarbeit in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2 der Leistungsbeurteilungsverordnung, wenn die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 der Leistungsbeurteilungsverordnung unzulässig ist,
+- d) aus einer mündlichen Prüfung in allen übrigen Unterrichtsgegenständen.
+(4) Die Dauer einer schriftlichen Klausurarbeit hat der Dauer der im betreffenden Lehrplanbereich oder, wenn ein solcher nicht vorhanden ist, der in einem vergleichbaren Lehrplanbereich vorgeschriebenen längsten Schularbeit zu entsprechen.
+(5) Die Dauer einer mündlichen oder praktischen Prüfung hat die für die Gewinnung eines sicheren Urteiles über die Kenntnisse des Prüfungskandidaten notwendige Zeit zu umfassen.
+(6) Prüfungsanforderungen und -methoden von Studienberechtigungsprüfungen (§ 1 Abs. 5a) sind unter Abweichung von Abs. 1, 3 und 4 der Anlage 12 zu entnehmen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12120558","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Prüfungsgebiete, Form und Dauer der Externistenprüfung über einzelne Schulstufen**
+§ 7. (1) Die Externistenprüfung über einzelne Schulstufen (§ 1 Abs. 1 Z 2) hat den im Lehrplan vorgeschriebenen Lehrstoff aller Pflichtgegenstände der betreffenden Schulstufe(n) entsprechend der Zulassung (§ 3 Abs. 6) zu umfassen.
+(2) Die Externistenprüfung gemäß Abs. 1 umfaßt nicht die im § 1 Abs. 2 genannten Unterrichtsgegenstände, sowie den Unterrichtsgegenstand Religion, sofern dieser nicht gewählt wurde.
+(3) Externistenprüfungen können nur über den Lehrstoff eines geltenden Lehrplanes oder eines Lehrplanes abgelegt werden, der nicht länger als drei Jahre vor der Ablegung der Externistenprüfung außer Kraft getreten ist. Hat ein Prüfungskandidat einen Teil der Externistenprüfung nach einem länger als drei Jahre nicht mehr geltenden Lehrplan abgelegt, so hat er eine Prüfung über den durch den neuen Lehrplan gegenüber dem außer Kraft getretenen Lehrplan vorgesehenen zusätzlichen Lehrstoff abzulegen; dies gilt auch bei Anrechnungen gemäß § 4. Legt der Prüfungskandidat eine Externistenprüfung über mehrere Schulstufen ab, so gilt die Frist von drei Jahren nur für die letzte Schulstufe und verlängert sich diese Frist für die vorhergehenden Schulstufen um den entsprechenden Zeitraum.
+(4) § 6 Abs. 3 bis 5 sind anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12120559","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Prüfungsgebiete, Form und Dauer der Externistenprüfung über eine Schulart (Form, Fachrichtung)**
+§ 8. (1) Die Externistenprüfung über eine Schulart (Form, Fachrichtung) (§ 1 Abs. 1 Z 3) hat den im Lehrplan vorgeschriebenen Lehrstoff aller Pflichtgegenstände aller Stufen der betreffenden Schulart (Form, Fachrichtung) entsprechend der Zulassung (§ 3 Abs. 6) zu umfassen.
+(2) § 6 Abs. 3 bis 5 sowie § 7 Abs. 2 und 3 sind anzuwenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12120560","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+Prüfungsgebiete, Form und Dauer der
+Externistenreifeprüfung, der Externistenreife-
+und Befähigungsprüfung, der
+Externistenbefähigungsprüfung und der
+Externistenabschlußprüfung
+§ 9. (1) Die Externistenreifeprüfungen, die Externistenreife- und Befähigungsprüfungen, die Externistenbefähigungsprüfungen und die Externistenabschlußprüfungen (§ 1 Abs. 1 Z 4) bestehen aus Zulassungsprüfungen, allfälligen Vorprüfungen und der Hauptprüfung.
+(1a) Externistenreifeprüfungen, Externistenreife- und Befähigungsprüfungen, Externistenbefähigungsprüfungen und Externistenabschlußprüfungen können nur über den Lehrstoff eines Lehrplanes abgelegt werden, der nicht länger als drei Jahre vor der Ablegung der Hauptprüfung außer Kraft getreten ist. Hat ein Prüfungskandidat einen Teil der betreffenden Externistenprüfung nach einem länger als drei Jahre nicht mehr geltenden Lehrplan abgelegt, so hat er eine Prüfung über den durch den neuen Lehrplan gegenüber dem außer Kraft getretenen Lehrplan vorgesehenen zusätzlichen Lehrstoff abzulegen; dies gilt auch bei Anrechnungen gemäß § 4.
+(2) Auf die Hauptprüfung sind die Bestimmungen über die Prüfungsgebiete der Verordnung über jene Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung bzw. Abschlußprüfung anzuwenden, der die Externistenprüfung entspricht; hiebei ist jene Fassung der betreffenden Verordnung anzuwenden, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die betreffende Externistenprüfung ablegt. Die Bestimmungen über die Jahresprüfungen und bei Externistenreifeprüfungen der allgemeinbildenden höheren Schule auch jene über die Vorprüfungen in der Form der Fachbereichsarbeit sind nicht anzuwenden. Die Festsetzung der nicht vom Prüfungskandidaten zu wählenden Prüfungsgebiete im Rahmen einer Hauptprüfung gemäß § 1 Abs. 1 Z 4 ist vom Vorsitzenden der Prüfungskommission vorzunehmen und dem Prüfungskandidaten zusammen mit der Zulassung zur ersten Zulassungsprüfung bekanntzugeben.
+(3) Zulassungsprüfungen sind abzulegen
+- 1. über den im Lehrplan vorgeschriebenen Lehrstoff aller Pflichtgegenstände, die nicht ein Prüfungsgebiet der mündlichen Vorprüfung im Sinne des Abs. 4 oder des mündlichen Teiles der Hauptprüfung bilden, im Umfang aller Stufen ab der neunten Schulstufe, wobei auf § 1 Abs. 2 und § 2 Abs. 3 Bedacht zu nehmen ist,
+- 2. bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 überdies bei Prüfungsgebieten, die mehrere Pflichtgegenstände umfassen, über den Lehrstoff jener Pflichtgegenstände, die nicht Gegenstand der Hauptprüfung sein werden, im Umfang aller Stufen ab der neunten Schulstufe,
+- 3. in nicht durch Z 1 und 2 erfaßten Pflichtgegenständen, sofern sie lehrplanmäßig ab der neunten Schulstufe in mehr als zwei Schuljahren unterrichtet werden, über den im Lehrplan für die den letzten zwei Stufen des betreffenden Pflichtgegenstandes vorangehenden Stufen ab der neunten Schulstufe und
+- 4. in den nicht durch Z 1 und 2 erfaßten Pflichtgegenständen, in denen lehrplanmäßig Schularbeiten vorgeschrieben sind, über den im Lehrplan vorgesehenen Lehrstoff der letzten beiden Stufen, sofern bei der Vorprüfung im Sinne des Abs. 4 oder bei der Hauptprüfung keine schriftliche Klausurarbeit abzulegen ist.
+Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfungen gemäß § 4 Abs. 2 Z 1 angerechnet werden, gelten sie als im Zeitpunkt des Abschlusses des betreffenden Schulbesuches oder der betreffenden Prüfung als abgelegt.
+(4) Sofern für Schularten Vorprüfungen gemäß § 36 Abs. 6 des Schulunterrichtsgesetzes vorgeschrieben sind, müssen diese neben den Zulassungsprüfungen gemäß Abs. 3 abgelegt werden. Für die Prüfungsgebiete dieser Vorprüfungen gelten die Regelungen der Verordnung über die entsprechende Vorprüfung; hiebei ist jene Fassung der betreffenden Verordnung anzuwenden, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die Vorprüfung ablegt.
+(5) Auf die Hauptprüfung sowie eine allfällige Vorprüfung gemäß Abs. 4 finden hinsichtlich der Dauer die Bestimmungen der entsprechenden Verordnungen über die Reifeprüfung, die Reife- und Befähigungsprüfung, die Befähigungsprüfung, die Abschlußprüfung bzw. die Vorprüfung mit der Maßgabe Anwendung, daß für die mündlichen Prüfungen statt der in diesen Verordnungen vorgeschriebenen Höchstdauer § 6 Abs. 5 gilt und jene Fassung der betreffenden Verordnung anzuwenden ist, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die betreffende Externistenprüfung ablegt.
+(6) Auf die Form und Dauer der Zulassungsprüfung gemäß Abs. 3 Z 1 bis 3 sind § 6 Abs. 3 bis 5 anzuwenden.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12120561","since":"1991-03-27","amended_by":"BGBl. Nr. 136/1991"} -->
 
@@ -51,6 +209,20 @@ Allgemeine Bestimmungen betreffend die
 Durchführung der Prüfungen
 § 11. (1) Die Prüfungskandidaten haben sich zu Beginn jeder schriftlichen Klausurarbeit sowie der mündlichen und praktischen Teilprüfung mit einem amtlichen Lichtbildausweis auszuweisen, soweit sie nicht einem Mitglied der Prüfungskommission oder dem aufsichtsführenden Lehrer persönlich bekannt sind.
 (2) Vorgetäuschte Leistungen (z. B. wegen Gebrauches unerlaubter Hilfsmittel oder Hilfen) sind nicht zu beurteilen. Sofern dies im betreffenden Prüfungstermin möglich ist, ist eine neue Aufgabe zu stellen; ist dies nicht möglich, so ist auf Antrag des Prüfungskandidaten ein neuer Prüfungstermin vom Vorsitzenden der Prüfungskommission festzusetzen; bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind, sofern im Rahmen der Hauptprüfung gemäß § 9 Abs. 2 oder der Vorprüfung gemäß § 9 Abs. 4 Leistungen vorgetäuscht werden, die diesbezüglichen Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung, Abschlußprüfung und Vorprüfung anzuwenden, der die Externistenprüfung entspricht.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12120563","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+Durchführung der schriftlichen Klausurarbeiten
+§ 12. (1) Die Festlegung der Aufgabenstellungen für die schriftliche Klausurarbeit im Rahmen einer Externistenprüfung gemäß § 1 Abs. 1 Z 1 bis 3 obliegt dem für das Prüfungsgebiet bestellten Prüfer nach Maßgabe der für vergleichbare Schularbeiten geltenden Bestimmungen, bei Studienberechtigungsprüfungen nach Maßgabe der Anlage 12. Auf die Auswahl der Aufgabenstellungen für die schriftlichen Klausurarbeiten im Rahmen einer Externistenprüfung gemäß § 1 Abs. 1 Z 4 sind die diesbezüglichen Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung bzw. Abschlußprüfung anzuwenden, der die Externistenprüfung entspricht.
+(2) Der Vorsitzende der Prüfungskommission, bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 der Schulleiter, hat die für die ordnungsgemäße Durchführung der schriftlichen Klausurarbeiten notwendigen Vorkehrungen, wie die Aufsichtsführung durch die Mitglieder der Prüfungskommission in jedem Prüfungsraum, zu treffen; dabei ist die Zahl der Prüfungskandidaten zu berücksichtigen.
+(3) Bei den schriftlichen Klausurarbeiten dürfen jene Hilfsmittel verwendet werden, die auch bei vergleichbaren Arbeiten bei ordentlichem Schulbesuch verwendet werden. Unerlaubte Hilfsmittel, deren sich ein Prüfungskandidat bedienen könnte, sind diesem abzunehmen und nach dem betreffenden Prüfungstermin zurückzugeben.
+(4) Für die schriftliche Klausurarbeit dürfen nur besonders gekennzeichnetes Papier, das der Prüfungskandidat unmittelbar nach der Ausgabe mit seinem Namen zu versehen hat, und allfällige erlaubte Arbeitsbehelfe verwendet werden.
+(5) Die Aufgabenstellungen und Hinweise sind den Prüfungskandidaten mündlich mitzuteilen und schriftlich vorzulegen. Die für die Mitteilung der Aufgabenstellung verwendete Zeit ist in die Arbeitszeit nicht einzurechnen.
+(6) Das Verlassen des Prüfungsraumes während der schriftlichen Prüfung ist nur in dringenden Fällen und nur einzeln zu gestatten. Das Verlassen jenes Teiles des Schulgebäudes, in dem die Prüfung stattfindet, ist während der vorgesehenen Arbeitszeit unzulässig, sofern die Klausurarbeit noch nicht abgeliefert ist. Bis zum Abschluß der Prüfung dürfen weder Arbeiten noch Teile davon oder Abschriften aus dem Prüfungsraum fortgenommen werden.
+(7) Jeder Prüfungskandidat hat nach Beendigung der schriftlichen Klausurarbeit diese sowie alle Entwürfe und Aufzeichnungen einschließlich des zur Verfügung gestellten besonders gekennzeichneten Papiers gemäß Abs. 4 abzugeben und den Prüfungsraum unverzüglich zu verlassen.
+(8) Tritt während der schriftlichen Klausurarbeit ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet, oder den ordnungsgemäßen Ablauf der schriftlichen Klausurarbeit schwerwiegend beeinträchtigt, so ist diese Klausurarbeit unverzüglich abzubrechen. In diesem Falle ist diese Klausurarbeit nach Möglichkeit im selben Prüfungstermin, andernfalls in einem neuen Prüfungstermin, jedenfalls mit neuer Aufgabenstellung zu wiederholen.
+(9) Die vorstehenden Absätze sind auch auf die Projektarbeit im Rahmen einer Externistenprüfung, die einer Reifeprüfung an Höheren technischen und gewerblichen Lehranstalten oder an höheren land- und forstwirtschaftlichen Lehranstalten oder einer Abschlußprüfung an technischen, gewerblichen und kunstgewerblichen Fachschulen entspricht, anzuwenden, Abs. 8 jedoch mit der Maßgabe, daß die Projektarbeit nach Möglichkeit im selben Prüfungstermin mit derselben Aufgabenstellung fortzusetzen ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12120564","since":"1989-03-17","amended_by":"BGBl. Nr. 130/1989"} -->
@@ -82,6 +254,17 @@ Beurteilung der Leistungen bei den Externistenprüfungen
 (6) Auf die Hauptprüfung (§ 9 Abs. 2) und die Vorprüfung (§ 9 Abs. 4) sind die Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung, Abschlußprüfung bzw. Vorprüfung anzuwenden, der die Externistenprüfung entspricht, sofern in den vorhergehenden Bestimmungen nicht anderes bestimmt wird.
 (7) Im Rahmen der Staatlichen Stenotypieprüfung ist das Prüfungsgebiet „Stenotypie und Textverarbeitung'' nicht zu beurteilen, sofern sich der Prüfungskandidat zu einer höheren Leistungsstufe angemeldet hat und diesen Anforderungen nicht entspricht. Der Prüfungskandidat ist in diesem Fall berechtigt, sich zu einer neuerlichen Prüfung im betreffenden Teilbereich zu einer niedrigeren Leistungsstufe, mindestens jedoch zu den im Lehrplan genannten Mindestforderungen anzumelden; diese Externistenprüfung darf - sofern dies möglich ist - im selben Prüfungstermin abgelegt werden und gilt nicht als Wiederholung im Sinne des § 16. Sofern der Prüfungskandidat die Wiederholung der Externistenprüfung in der gleichen Leistungsstufe verlangt, ist § 16 anzuwenden.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12120567","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+Wiederholung einer Externistenprüfung
+§ 16. (1) Wenn ein Prüfungskandidat eine Externistenprüfung nicht besteht, so ist er von der Prüfungskommission zu einer Wiederholung dieser Prüfung zu einem frühesten Termin zuzulassen, der nicht weniger als zwei Monate und nicht mehr als vier Monate später liegt. Bei der Festlegung des Termines sind auf die bei der Prüfung festgestellten Mängel und die für die Beseitigung dieser Mängel erforderliche Zeit Bedacht zu nehmen. Sofern der neue Termin in die Hauptferien fiele, ist er so festzusetzen, daß er am Beginn des folgenden Schuljahres liegt.
+(2) Wenn der Prüfungskandidat auch die Wiederholung nicht besteht, ist er zu einer weiteren Wiederholung zuzulassen. Hinsichtlich des Termines sind die Bestimmungen des Abs. 1 anzuwenden.
+(3) Bei der Wiederholung einer Externistenprüfung ist eine positiv beurteilte schriftliche Klausurarbeit nicht zu wiederholen.
+(4) Bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind auf die Hauptprüfung gemäß § 9 Abs. 2 und auf die Vorprüfung gemäß § 9 Abs. 4 anstelle der vorstehenden Absätze die diesbezüglichen Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung, Abschlußprüfung und Vorprüfung anzuwenden, der die Externistenprüfung entspricht.
+(5) Eine letzte Wiederholung kann - ausgenommen bei Zulassungsprüfungen - auf Ansuchen des Prüfungskandidaten von der Schulbehörde bewilligt werden. Die Bewilligung darf nur auf Grund eines Gutachtens der Prüfungskommission bei Vorliegen wichtiger Gründe oder im Hinblick auf die bisher günstigen Leistungen des Prüfungskandidaten erteilt werden. Als wichtige Gründe gelten nur unvorhergesehene oder unabwendbare Ereignisse. Das begründete Ansuchen hat der Prüfungskandidat innerhalb einer Frist von zwei Jahren nach dem Abschluß der letzten Wiederholung der Externistenprüfung bei der Prüfungskommission einzubringen.
+(6) Wiederholungen von Externistenprüfungen können nur über den Lehrstoff eines geltenden Lehrplanes oder eines Lehrplanes abgelegt werden, der nicht länger als vier Jahre vor der Ablegung der Wiederholung außer Kraft getreten ist. Bei der Wiederholung von Externistenprüfungen über mehrere Schulstufen gilt die Frist von vier Jahren nur für die letzte Schulstufe und verlängert sich diese Frist für die vorhergehenden Schulstufen um den entsprechenden Zeitraum.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12120568","since":"1979-09-01"} -->
 
@@ -105,6 +288,56 @@ Beurteilung der Leistungen bei den Externistenprüfungen
 (3) Kann ein Prüfungskandidat zufolge einer schweren körperlichen Behinderung die mündliche Prüfung nicht in entsprechendem Ausmaß durchzuführen, so ist ihm nach Möglichkeit im Rahmen einer schriftlichen Klausurarbeit Gelegenheit zu geben, die bei der mündlichen Prüfung für ihn nicht erbringbaren Leistungen schriftlich nachzuweisen.
 (4) Prüfungskandidaten, die bei einem Schulbesuch wegen eines körperlichen Gebrechens oder einer gesundheitlichen Gefährdung gemäß der Verordnung über die Befreiung von der Teilnahme an einzelnen Pflichtgegenständen, BGBl. Nr. 368/1974, von der Teilnahme am Unterricht in einem oder mehreren Pflichtgegenständen ohne Verlust der Eigenschaft eines ordentlichen Schülers auf Dauer ohne Ablegung einer Prüfung zu befreien wären, sind auf Ansuchen vom Vorsitzenden der Prüfungskommission unter sinngemäßer Anwendung dieser Bestimmungen von den entsprechenden Prüfungsgebieten der Externistenprüfung zu befreien.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12120571","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Externistenprüfungszeugnis**
+§ 20. (1) Das Externistenprüfungszeugnis hat zu enthalten:
+- 1. Standort der Externistenprüfungskommission;
+- 2. Familien- und Vornamen sowie Geburtsdatum des Prüfungskandidaten;
+- 3. Prüfungsgebiet(e), erforderlichenfalls Stufe sowie Schulart (Form, Fachrichtung), bei Pflichtgegenständen mit Leistungsdifferenzierung die gewählte Leistungsgruppe, sofern diese aus der Bezeichnung des Prüfungsgebietes nicht hervorgeht;
+- 4. Beurteilung der einzelnen Prüfungsgebiete und Gesamtbeurteilung;
+- 5. allfällige Befreiungen von Prüfungsgebieten unter Angabe des Grundes;
+- 6. allenfalls die Zulässigkeit einer Wiederholung;
+- 7. allfällige mit dem Externistenprüfungszeugnis verbundene Berechtigungen sowie allfällige Einschränkungen gegenüber mit dem Schulbesuch verbundenen Berechtigungen;
+- 8. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden, Rundsiegel der Schule.
+(2) Als Standort der Externistenprüfungskommission ist die Bezeichnung der Schule anzugeben, bei Privatschulen mit Öffentlichkeitsrecht ist überdies ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
+(3) Bei den Prüfungsgebieten sind die betreffenden Unterrichtsgegenstände entsprechend der Bezeichnung im Lehrplan, bei der Hauptprüfung und der Vorprüfung gemäß § 9 Abs. 4 die Prüfungsgebiete entsprechend den anzuwendenden Prüfungsvorschriften anzuführen. Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „Erste lebende Fremdsprache“ bzw. „Zweite lebende Fremdsprache“ bzw. „Dritte lebende Fremdsprache“ anzuführen. Bei Externistenprüfungen über den Unterrichtsgegenstand Religion ist die betreffende Religion anzugeben.
+(4) Die Beurteilung der Leistungen ist in Worten zu schreiben.
+(5) Folgende Gesamtbeurteilungen sind aufzunehmen:
+- 1. Bei Externistenprüfungszeugnissen über einzelne Schulstufen einer Schulart (Form, Fachrichtung) (§ 1 Abs. 1 Z 2) und über eine Schulart (Form, Fachrichtung) (§ 1 Abs. 1 Z 3):
+  - a) „mit ausgezeichnetem Erfolg bestanden“ (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes ist anzuwenden);
+  - b) „mit gutem Erfolg bestanden“ (§ 22 Abs. 2 lit. h des Schulunterrichtsgesetzes ist anzuwenden);
+  - c) „bestanden“, wenn keine Beurteilung über den Lehrstoff von Pflichtgegenständen mit „Nicht genügend“ erfolgt und die Voraussetzungen nach lit. a nicht gegeben sind;
+  - d) „nicht bestanden“, wenn Beurteilungen über den Lehrstoff von einem oder mehreren Pflichtgegenständen mit „Nicht genügend“ erfolgen;
+- 2. bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 die Gesamtbeurteilung
+  - a) „mit ausgezeichnetem Erfolg bestanden“, wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut“ und die übrigen Prüfungsgebiete mit „Gut“ beurteilt werden; Beurteilungen mit „Befriedigend“ hindern diese Feststellung nicht, wenn dafür gleich viele Beurteilungen mit „Sehr gut“ über die Hälfte der Prüfungsgebiete hinaus vorliegen;
+  - b) „mit gutem Erfolg bestanden“, wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend“ beurteilt wird und im übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut“ wie mit „Befriedigend“ beurteilt werden;
+  - c) „bestanden“, wenn kein Prüfungsgebiet mit „Nicht genügend“ beurteilt wird und die Voraussetzungen nach lit. a und b nicht gegeben sind;
+  - d) „nicht bestanden“, wenn die Leistung in einem oder mehreren Prüfungsgebieten mit „Nicht genügend“ beurteilt wird.
+- 3. bei der Beamten-Aufstiegsprüfung (§ 1 Abs. 5) und der Studienberechtigungsprüfung (§ 1 Abs. 5a):
+  - a) „mit ausgezeichnetem Erfolg bestanden“, wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut“ und die übrigen Prüfungsgebiete mit „Gut“ beurteilt werden; Beurteilungen mit „Befriedigend“ hindern diese Feststellung nicht, wenn dafür gleich viele Beurteilungen mit „Sehr gut“ über die Hälfte der Prüfungsgebiete hinaus vorliegen;
+  - b) „bestanden“, wenn kein Prüfungsgebiet mit „Nicht genügend“ beurteilt wird und die Voraussetzungen nach lit. a nicht gegeben sind;
+  - c) „nicht bestanden“, wenn die Leistung in einem oder mehreren Prüfungsgebieten mit „Nicht genügend“ beurteilt wird.
+(6) Im Externistenprüfungszeugnis über Externistenprüfungen gemäß § 1 Abs. 1 Z 2, 3 und 4 sind die Pflichtgegenstände anzugeben, die im Lehrplan der betreffenden Schulart vorgesehen sind, über die jedoch eine Externistenprüfung gemäß § 1 Abs. 2 unzulässig ist.
+(7) Bei Entfall von Prüfungsgebieten gemäß § 4 oder gemäß § 19 Abs. 4 ist in das Externistenprüfungszeugnis ein entsprechender Hinweis aufzunehmen.
+(8) Im Externistenprüfungszeugnis über die Staatliche Stenotypieprüfung ist auch die Anzahl der Anschläge in Maschinschreiben sowie der Silben in Kurzschrift bzw. in Stenotypie und Phonotypie anzugeben.
+(9) Im Falle der Zulässigkeit einer Wiederholung ist folgender Vermerk in das Externistenprüfungszeugnis aufzunehmen:
+„Er/Sie ist zur Ablegung einer Wiederholung aus dem/den Prüfungsgebiet(en) .......... frühestens .......... zuzulassen.“
+(10) In die Externistenprüfungszeugnisse ist ein Vermerk über die mit diesem Zeugnis verbundenen Berechtigungen aufzunehmen. Wenn der Prüfungskandidat jedoch eine praktische Unterweisung in Fertigkeiten nicht im gleichen Ausmaß zurückgelegt hat, wie sie dem Ausbildungsgang der betreffenden Schulart entspricht, so ist dies und die entsprechende Einschränkung der mit dem Externistenprüfungszeugnis verbundenen Berechtigungen auf diesem Zeugnis zu vermerken.
+(11) In die Externistenreifeprüfungszeugnisse und in die Externistenreife- und Befähigungszeugnisse ist folgender Vermerk hinsichtlich der Berechtigung zum Besuch einer Universität bzw. Hochschule künstlerischer Richtung mit der erforderlichen Ergänzung aufzunehmen: „Er/Sie hat damit die mit der Reifeprüfung eines/einer
+.. verbundenen Berechtigung zum Besuch einer Universität bzw. Hochschule künstlerischer Richtung gemäß der Universitätsberechtigungsverordnung erworben.
+(12) In die Externistenreifeprüfungszeugnisse und in die Externistenreife- und Befähigungsprüfungszeugnisse ist bei Ablegung einer Zusatzprüfung gemäß § 41 des Schulunterrichtsgesetzes folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen:
+„Die Leistungen in den Prüfungsgebieten der Zusatzprüfung gemäß § 41 Abs. 1 des Schulunterrichtsgesetzes wurden wie folgt beurteilt:
+Zusatzprüfung(en): ................. Beurteilung: ...........“
+(13) Durch diese Verordnung werden auf Grund besonderer Vorschriften in das Externistenprüfungszeugnis aufzunehmende Vermerke (z. B. Überbeglaubigungen) nicht berührt.
+(14) Wird mit der Ablegung einer Externistenprüfung der erfolgreiche Abschluß der letzten Stufe einer Schulart (Form, Fachrichtung) verbunden, so kann der Prüfungskandidat ein Abschlußzeugnis gemäß der Anlage 5 (Anm.: Anlage nicht darstellbar) über die betreffende Schulart verlangen, sofern die mit diesem Externistenabschlußzeugnis verbundenen Berechtigungen keine Einschränkung gegenüber den mit dem Schulbesuch verbundenen Berechtigungen erfahren würden. In diesem Fall sind die Berechtigungen nur in das Externistenabschlußzeugnis aufzunehmen. Ein Externistenabschlußzeugnis ist nicht auszustellen, wenn ein Externistenreifeprüfungszeugnis, ein Externistenreife- und Befähigungsprüfungszeugnis, ein Externistenbefähigungsprüfungszeugnis oder ein Externistenabschlußprüfungszeugnis ausgestellt wird.
+(15) Bei Externistenprüfungen, die auf Grund eines bereits außer Kraft getretenen Lehrplanes abgehalten wurden, ist dieser Lehrplan im Externistenprüfungszeugnis zu bezeichnen.
+(16) Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach der Unterschrift gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschrift und Rundsiegel zu fertigen.
+(17) Auf den Externistenprüfungszeugnissen nicht zutreffende Textstellen sowie freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
+(18) Für die Zeugnisformulare der Externistenprüfungen über einzelne Schulstufen einer Schulart (Form, Fachrichtung), über eine Schulart (Form, Fachrichtung), über eine Externistenreifeprüfung, Externistenreife- und Befähigungsprüfung, Externistenbefähigungsprüfung oder Externistenabschlußprüfung sowie über die Staatliche Stenotypieprüfung die Beamten-Aufstiegsprüfung und die Studienberechtigungsprüfung ist ein hellgrüner Unterdruck gemäß Anlage 1 (Anm.: Anlage nicht darstellbar) zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist mit diesem ein aus dem gleichen Unterdruckpapier hergestellter Anhang so zu verbinden, daß nachträgliches unbefugtes Austauschen des Anhanges nicht möglich ist.
+(19) Die Zeugnisformulare für die Externistenprüfungen über den Lehrstoff einzelner Unterrichtsgegenstände einer oder mehrerer Stufen einer Schulart (Form, Fachrichtung), über einzelne Schulstufen einer Schulart (Form, Fachrichtung), über eine Schulart (Form, Fachrichtung), für das Externistenabschlußzeugnis, für Zulassungsprüfungen und die Vorprüfungen zur Externistenreifeprüfung, Externistenreife- und Befähigungsprüfung, Externistenbefähigungsprüfung und Externistenabschlußprüfung, für Externistenreifeprüfungen, Externistenreife- und Befähigungsprüfungen, Externistenbefähigungsprüfungen und Externistenabschlußprüfungen, die Staatliche Stenotypieprüfung die Beamten-Aufstiegsprüfung und die Studienberechtigungsprüfung sind entsprechend den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 11 (Anm.: Anlagen nicht darstellbar) zu gestalten.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12120572","since":"1991-03-27","amended_by":"BGBl. Nr. 136/1991"} -->
 
@@ -125,6 +358,11 @@ Beurteilung der Leistungen bei den Externistenprüfungen
 
 § 23. Bis zum Inkrafttreten der 11. Schulorganisationsgesetz-Novelle, BGBl. Nr. 327/1988, ist unter dem Begriff Wirtschaftskundliches Realgymnasium auch das Wirtschaftskundliche Gymnasium für Mädchen zu verstehen.
 
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR12120615","since":"1993-09-01"} -->
+
+§ 23a. Bis 31. August 1994 können auch solche Zeugnisse verwendet werden, die der Verordnung BGBl. Nr. 362/1979 in der Fassung der Verordnungen BGBl. Nr. 220/1980, 130/1989, 136/1991 und 643/1992 entsprechen, sofern dennoch den entsprechenden Bestimmungen des Schulunterrichtsgesetzes Rechnung getragen wird.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12120575","since":"1992-10-10"} -->
 
@@ -135,12 +373,35 @@ Beurteilung der Leistungen bei den Externistenprüfungen
 
 § 25. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die §§ 22 und 23.
 
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12120578","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Anlage 1**
+**Staatsgültiges Zeugnis**
+(Anm.: Anlage 1 ist als PDF dokumentiert)
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12120579","since":"1979-09-01"} -->
 
 **Anlage 2**
 **Externistenprüfungszeugnis über den Lehrstoff einzelner Unterrichtsgegenstände**
 (Anm.: Anlage 2 ist als PDF dokumentiert)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12120580","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Anlage 3**
+**Externistenprüfungszeugnis**
+(Anm.: Anlage 3 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. Nr. 671/1993 konnte nicht eingearbeitet werden und lautet: „In der Anlage 3 (Externistenprüfungszeugnis über einzelne Schulstufen einer Schulart) lautet jeweils die die Gesamtbeurteilung betreffende Zeile: „Gesamtbeurteilung: mit ausgezeichnetem Erfolg bestanden, mit gutem Erfolg bestanden, bestanden, nicht bestanden“.“)
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR12120581","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Anlage 4**
+**Externistenprüfungszeugnis**
+(Anm.: Anlage 4 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. Nr. 671/1993 konnte nicht durchgeführt werden und lautet: „In der Anlage 4 (Externistenprüfungszeugnis über eine Schulart) lautet jeweils die die Gesamtbeurteilung betreffende Zeile: „Gesamtbeurteilung: mit ausgezeichnetem Erfolg bestanden, mit gutem Erfolg bestanden, bestanden, nicht bestanden“.“)
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR12120582","since":"1979-09-01"} -->
@@ -166,9 +427,289 @@ Die Novellierungsanweisung der Novelle BGBl. Nr. 136/1991 konnte nicht eingearbe
 (Anm.: Anlage 7 ist als PDF dokumentiert.
 Die Novellierungsanweisung der Novelle BGBl. Nr. 130/1989 konnte nicht eingearbeitet werden und lautet: „In der Anlage 7 wird nach dem Wort „Externistenreifeprüfung“ die Wendung „/Externistenreife- und Befähigungsprüfung“ eingefügt.“)
 
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR12120585","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Anlage 8**
+**Externistenreifeprüfungszeugnis Externistenbefähigungsprüfungszeugnis Externistenabschlußprüfungszeugnis**
+(Anm.: Anlage 8 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. Nr. 130/1989 konnte nicht eingearbeitet werden und lautet: „In der Anlage 8
+- a) wird nach dem Wort „Externistenreifeprüfungszeugnis“ die Wendung „/Externistenreife- und Befähigungsprüfungszeugnis“ eingefügt;
+- b) tritt jeweils an die Stelle der Wendung „Externistenreifeprüfung/Externistenabschlußprüfung“ die Wendung „Externistenreifeprüfung/Externistenreife- und Befähigungsprüfung/Externistenbefähigungsprüfung/Externistenabschlußprüfung“.
+Die Novellierungsanweisung der Novelle BGBl. Nr. 671/1993 konnte nicht eingearbeitet werden und lautet: „In der Anlage 8 zweite Seite wird nach dem die Leistungen in den Prüfungsgebieten betreffenden Abschnitt eingefügt: „Die Leistungen in den Prüfungsgebieten der Vorprüfung wurden wie folgt beurteilt:
+| Prüfungsgebiete/Beurteilung |
+“
+
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR12120586","since":"1979-09-01"} -->
 
 **Anlage 9**
 **Externistenprüfungszeugnis über die Staatliche Stenotypieprüfung**
 (Anm.: Anlage 9 ist als PDF dokumentiert)
+
+## Anl. 10
+<!-- {"label":"Anl. 10","id":"NOR12120587","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Anlage 10**
+**Externistenprüfungszeugnis über die Beamten-Aufstiegsprüfung**
+(Anm.: Anlage 10 ist als PDF dokumentiert)
+
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR12120588","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+**Anlage 11**
+**Studienberechtigungsprüfungszeugnis**
+(Anm.: Anlage 11 ist als PDF dokumentiert)
+
+## Anl. 12
+<!-- {"label":"Anl. 12","id":"NOR12120589","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+Anlage 12
+------------
+I. Pflichtfächer der Studienberechtigungsprüfung nach schulischen
+Ausbildungen:
+Schulische Ausbildung *1) Pflichtfach
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Chemie Lebende Fremdsprache 1
+(Englisch)
+Mathematik 2
+Chemie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Technische Lebende Fremdsprache 1
+Chemie (Englisch)
+Mathematik 2
+Chemie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Elektrotechnik (Englisch)
+Mathematik 2
+Physik
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Elektronik Lebende Fremdsprache 1
+(Englisch)
+Mathematik 2
+Physik
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Elektronische (Englisch)
+Datenverarbeitung und Organisation Mathematik 2
+Physik
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Mode und Lebende Fremdsprache 1
+Bekleidungstechnik (Englisch)
+Biologie
+---------------------------------------------------------------------
+Höhere Lehranstalt für Berufstätige - Lebende Fremdsprache 1
+Kolleg Wirtschaftsingenieurwesen (Englisch)
+Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 1
+Bautechnik - (Englisch)
+Hochbau Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 1
+Bautechnik - Tiefbau (Englisch)
+Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 1
+Möbelbau und (Englisch)
+Innenausbau Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 1
+Maschinenbau (Englisch)
+Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 1
+Textiltechnik - (Englisch)
+Textilmechanik Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 1
+Textiltechnik - (Englisch)
+Textilchemie Mathematik 2
+Chemie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 1
+Feinwerktechnik (Englisch)
+Mathematik 2
+Physik
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 1
+Kunststofftechnik (Englisch)
+Mathematik 2
+Physik
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg für Lebende Fremdsprache 2
+Fremdenverkehrsberufe (Englisch)
+(Fremdenverkehrskolleg) Geschichte
+Geographie und
+Wirtschaftskunde
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Bautechnik - (Englisch)
+Restaurierung und Ortsbildpflege Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Bautechnik - (Englisch)
+Umwelttechnik Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Fotographie (Englisch)
+Mathematik 2
+Physik
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Kunsthandwerk - (Englisch)
+Design Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Maschinenbau - Installation, (Englisch)
+Gebäudetechnik und Energieplanung Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Maschinenbau - (Englisch)
+Fertigungsautomatisierung Mathematik 2
+Darstellende Geometrie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Technische Chemie (Englisch)
+und Umwelttechnik Mathematik 2
+Chemie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Biochemie, Lebende Fremdsprache 1
+Biotechnologie und Gentechnologie (Englisch)
+Mathematik 2
+Chemie
+---------------------------------------------------------------------
+Höhere Lehranstalt - Kolleg Lebende Fremdsprache 1
+Textilchemie (Englisch)
+Mathematik 2
+Chemie
+---------------------------------------------------------------------
+Handelsakademie - Kolleg Mathematik 1
+Lebende Fremdsprache 2
+(Englisch)
+---------------------------------------------------------------------
+Höhere Lehranstalt für wirtschaftliche Lebende Fremdsprache 2
+Berufe - Kolleg für wirtschaftliche (Englisch)
+Berufe Biologie und Umweltkunde
+---------------------------------------------------------------------
+Akademie für Sozialarbeit Mathematik 1
+Lebende Fremdsprache 2
+(Englisch)
+---------------------------------------------------------------------
+Bildungsanstalt für Lebende Fremdsprache 1
+Kindergartenpädagogik - Kolleg (Englisch)
+Biologie und Umweltkunde
+Geschichte
+---------------------------------------------------------------------
+Bildungsanstalt für Sozialpädagogik - Lebende Fremdsprache 2
+Kolleg (Englisch)
+Mathematik 1
+Biologie und Umweltkunde
+---------------------------------------------------------------------
+Berufspädagogische Akademie - Lebende Fremdsprache 1
+Studiengänge für die Mathematik 1
+Lehramtsausbildung für Berufsschulen
+(allgemeinbildende und
+betriebswirtschaftliche
+Unterrichtsgegenstände)
+---------------------------------------------------------------------
+Berufspädagogische Akademie - Lebende Fremdsprache 1
+Studiengänge für die Mathematik 1
+Lehramtsausbildung für Berufsschulen
+(fachlich-theoretische
+Unterrichtsgegenstände)
+---------------------------------------------------------------------
+Berufspädagogische Akademie - Lebende Fremdsprache 1
+Studiengänge für die Biologie
+Lehramtsausbildung für den
+ernährungswirtschaftlichen
+und haushaltsökonomischen
+Fachunterricht
+---------------------------------------------------------------------
+Berufspädagogische Akademie - Lebende Fremdsprache 1
+Studiengänge für die Mathematik 1
+Lehramtsausbildung für den technischen
+und gewerblichen Fachunterricht
+---------------------------------------------------------------------
+Berufspädagogische Akademie - Lebende Fremdsprache 1
+Studiengänge für die Mathematik 1
+Lehramtsausbildung für
+Textverarbeitung
+---------------------------------------------------------------------
+Pädagogische Akademie - Mathematik 1
+Studiengang für das Lehramt Geschichte
+an Volksschulen Lebende Fremdsprache 1
+---------------------------------------------------------------------
+Pädagogische Akademie - Philologische Grundlagen
+Studiengang für das Lehramt Lebende Fremdsprache 1
+an Hauptschulen und Polytechnischen
+Lehrgängen (Deutsch)
+---------------------------------------------------------------------
+Pädagogische Akademie - Mathematik 3
+Studiengang für das Lehramt an Darstellende Geometrie
+Hauptschulen und Polytechnischen
+Lehrgängen (Mathematik)
+---------------------------------------------------------------------
+Pädagogische Akademie - Philologische Grundlagen
+Studiengang für das Lehramt an Lebende Fremdsprache 2
+Hauptschulen und Polytechnischen
+Lehrgängen (Lebende Fremdsprache)
+---------------------------------------------------------------------
+Pädagogische Akademie - Mathematik 1
+Studiengang für das Lehramt Geschichte
+an Sonderschulen Biologie
+---------------------------------------------------------------------
+II. Prüfungsanforderungen und -methoden der Externistenprüfung über die Studienberechtigungsprüfung:
+- 1. Mit dem Aufsatz über ein allgemeines Thema gemäß § 1 Abs. 5a Z 1
+hat der Kandidat nachzuweisen, daß er sich zu einem vorgegebenen Thema in einwandfreier und gewandter Sprache und mit klarem Gedankengang schriftlich zu äußern vermag. Es sind drei Themen zur Wahl zu stellen; dem Kandidaten ist jedenfalls Gelegenheit zu geben, seine Vertrautheit mit den Grundzügen der Geschichte der Republik Österreich, mit den gegenwärtigen Strukturen Österreichs und seiner Stellung in der Welt nachzuweisen. Die Arbeitszeit für jedes Thema beträgt vier Stunden.
+- 2. Für die einzelnen Pflichtfächer gemäß § 1 Abs. 5a Z 2 bestehen
+folgende Prüfungsanforderungen und -methoden:
+  - a) Geschichte - mündliche Prüfung: Grundzüge der allgemeinen Geschichte; wesentliche historische Fakten und Entwicklungen der europäischen Geschichte mit Schwerpunkt auf Österreich unter Berücksichtigung kultur-, wirtschafts- und sozialgeschichtlicher Aspekte.
+  - b) Lebende Fremdsprache 1 - schriftliche Prüfung: Für die Arbeit mit einfachen fachlichen Texten unter Heranziehung des Wörterbuches erforderliche Kenntnis der Formenlehre und Syntax sowie grundlegender Wortschatz.
+  - c) Lebende Fremdsprache 2 - schriftliche und mündliche Prüfung:
+Sicherheit im mündlichen und schriftlichen Ausdruck unter richtiger Anwendung der Grundgrammatik; Fähigkeit, die Sprache bei normaler Sprechgeschwindigkeit zu verstehen und sich an Konversation über allgemein bekannte Inhalte für die Gesprächspartner verständlich zu beteiligen; Fähigkeit, einfache Texte ins Deutsche zu übersetzen; Fähigkeit, kurze Texte fließend zu lesen und zusammenzufassen; Fähigkeit, zu allgemeinen Themen vorwiegend in erzählender und beschreibender Weise in Aufsatzform Stellung zu nehmen.
+  - d) Philologische Grundlagen - schriftliche und mündliche Prüfung:
+Einblick in Gegenstandsbereich und Methoden der Sprachbetrachtung (Phonologie, Morphologie, Syntax, Semantik) unter Berücksichtigung des Deutschen; Einsicht in die gesellschaftliche und historische Bedingtheit von Sprache; Grundbegriffe des Verstehens und Interpretierens von Texten, Grundbegriffe der Poetik; literarische Gattungen, Formen, Traditionen und Epochen.
+  - e) Mathematik 1 - schriftliche und mündliche Prüfung:
+Zahlenmengen; Gleichungen und Ungleichungen; lineare Gleichungs- und Ungleichungssysteme; Vektoren; Matrizen; Determinanten; elementare Funktionen; Grundbegriffe der Differenzialrechnung und Integralrechnung; Einführung in die Wahrscheinlichkeitsrechnung und Statistik.
+  - f) Mathematik 2 - schriftliche und mündliche Prüfung:
+Zahlenmengen; Gleichungen und Ungleichungen; elementare Funktionen; lineare Algebra (insbesondere Vektoren) und Geometrie; Trigonometrie und Winkelfunktionen; Folgen und Reihen; Grundbegriffe der Differenzialrechnung und Integralrechnung.
+  - g) Mathematik 3 - schriftliche und mündliche Prüfung:
+Mathematik 2 und zusätzlich: Komplexe Zahlen; algebraische Strukturen; Ausbau und Exaktifizierung der Infinitesimalrechnung; Einführung in die Wahrscheinlichkeitsrechnung und Statistik.
+  - h) Darstellende Geometrie - schriftliche Prüfung: Lösen der Grundaufgaben in zugeordneten Normalrissen; perspektivische Darstellung; Seitenrißprinzip; Darstellung ebenflächig begrenzter Körper und einfacher technischer Objekte; ebene Schnitte und Netze von Prismen und Pyramiden; perspektive Affinität und Kollineation; Normalriß eines Kreises; Ellipse als affines Bild des Kreises; Drehzylinder und Drehkegel; Darstellung der Kugel und ihrer ebenen Schnitte; ebene Schnitte von Drehzylindern und Drehkegeln; Abwicklung von Drehzylindern und Drehkegeln.
+  - i) Physik - schriftliche und mündliche Prüfung: Arbeitsweisen, Fragestellungen und Probleme der Physik; Grundgrößen - abgeleitete Größen; Längen- und Zeitmessung.
+Mechanik: Inertialsystem; Modell des materiellen Punktes; Grundgrößen und Grundgesetze der Mechanik; einfache Maschinen.
+Schwingungen und Wellen: harmonische Schwingung; harmonische Welle; Überlagerung von Wellen; Akustik.
+Wärmelehre: Temperatur; innere Energie; Arbeit und Wärme;
+Hauptsätze der Wärmelehre; Gasgesetze; Zustandsgleichung;
+Wärmekraftmaschinen; Hydro- und Aeromechanik; Meteorologie.
+Elektrizitätslehre: Elektrostatik; Ladung - Potential; Strom - Spannung - Widerstand; Ohmsches Gesetz; Kirchhoffsche Gesetze;
+Leistung und Arbeit; elektrisches Feld; magnetisches Feld;
+Wechselstrom; elektrische Maschinen; Meßgeräte; elektrische Leiter; Halbleiter.
+Optik: geometrische Optik; Wellenoptik; Dualismus Teilchen - Welle; optische Geräte; physiologische Optik.
+Aufbau und Struktur der Festkörper; Atom- und Kernphysik; Radioaktivität; Quantenmechanik; Astrophysik; Grundzüge der allgemeinen und speziellen Relativitätstheorie; Weltbild der Physik - Physik des 20. Jahrhunderts und aktuelle Probleme der Gegenwart.
+  - j) Chemie - schriftliche und mündliche Prüfung: Allgemeine Chemie:
+Bausteine der Materie (Aufbau der Atome und Moleküle, Arten der chemischen Bindung, Radioaktivität); Bedeutung des Periodensystems; die drei klassischen Aggregatzustände; Satz von Avogadro; Molvolumen; Avogadro-(Loschmidt)Konstante; allgemeine Gasgleichung; chemische Reaktionen (Gleichungen, Stöchiometrie, Massenwirkungsgesetz, Prinzip von Le Chatelier-Braun);
+Reaktionsgeschwindigkeit und Katalyse; Lösungen; Dissoziation und Assoziation; Säuren, Basen und Salze; pH-Wert; Hydrolyse;
+Elektrolyse; Energieumsatz bei chemischen Reaktionen, Maßanalyse, Ionenreaktionen, Korrosion.
+Anorganische Chemie: Wasserstoff; Sauerstoff; Halogene; weitere wichtige nichtmetallische Elemente und Metalle; Verbindungen dieser Elemente; Edelgase, Schwefel, Phosphor, Silizium, Metalle und deren Verbindungen.
+Organische Chemie: Sonderstellung des Kohlenstoffes; ketten- und ringförmige Verbindungen; Isomerie; Kohlenwasserstoffe und ihre Derivate (funktionelle Gruppen); aromatische Verbindungen; Erdöl; Kunststoffe (Polymerisation, Polykondensation, Polyaddition); Nomenklatur, Heterozyklen, optische Aktivität, Waschmittel, Reaktionstypen.
+Einführung in die Biochemie: Kohlenhydrate; Fette; Aminosäuren; Eiweißstoffe (Kolloide).
+  - k) Biologie - mündliche Prüfung: Entwicklung der Lebewesen im Lauf der Erdgeschichte und Stammesgeschichte des Menschen; Biologie der Zelle und physiologische Grundvorgänge; Bau und Funktion des menschlichen Körpers; Grundzüge der Ernährungs- und Gesundheitslehre; Fortpflanzung des Menschen und Vererbung; menschliches und tierisches Verhalten.
+  - l) Biologie und Umweltkunde - mündliche Prüfung: Überblickartige Kenntnis des Pflanzen- und Tierreiches mit Schwerpunkt auf den wichtigen systematischen Großeinheiten; Entwicklung der Lebewesen im Lauf der Erdgeschichte und Stammesgeschichte des Menschen; Bau und Funktion des menschlichen Körpers; Ernährung, Fortpflanzung und Vererbung bei Mensch und Tier; menschliches und tierisches Verhalten; Grundlagen des Lebens; Boden, Wasser, Pflanzen und Tiere als Ökosystem und Lebenswelt des Menschen.
+  - m) Geographie und Wirtschaftskunde - mündliche Prüfung:
+Überblickartige Kenntnis der Landschaften und Staaten der Erde; Länderkunde Europas und der wichtigeren außereuropäischen Länder einschließlich der wirtschaftlichen und gesellschaftlichen Strukturen, im besonderen Österreich; Wirtschaftsräume und Wirtschaftsformen; betriebswirtschaftliche und volkswirtschaftliche Grundbegriffe; Wirtschaftsorganisation und wirtschaftliche Zusammenschlüsse.
+- 3. Prüfungsanforderungen und -methoden in einem Wahlfach gemäß § 1 Abs. 5a Z 3 sind vom Prüfer nach Anhörung des Kandidaten zu bestimmen. Der Prüfer hat hiebei auf den studienvorbereitenden Charakter der Studienberechtigungsprüfung Bedacht zu nehmen. Als Prüfungsmethoden sind die schriftliche, die mündliche, die praktische Methode oder eine Kombination von zwei der genannten Methoden zulässig.
+---------------------------------------------------------------------
+*1) Die nachstehenden schulischen Ausbildungen umfassen jeweils auch als Schulen für Berufstätige geführte Formen.
