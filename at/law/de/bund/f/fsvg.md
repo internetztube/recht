@@ -228,6 +228,12 @@ Der Antrag muß bis längstens 1. August 1997 bei der Sozialversicherungsanstalt
 (2) § 16 tritt rückwirkend mit Ablauf des 31. Dezember 1997 außer Kraft.
 (3) § 16 in der Fassung des Bundesgesetzes BGBl. Nr. 114/1986 ist auf Personen, die am 31.Dezember 1997 auf Grund dieser Bestimmung von der Pflichtversicherung in der Pensionsversicherung ausgenommen waren, weiterhin anzuwenden.
 
+## § 21f
+<!-- {"label":"§ 21f","id":"NOR40021901","since":"2001-07-11","amended_by":"BGBl. I Nr. 67/2001"} -->
+
+§ 21f. (1) Die §§ 12 Abs. 1 und 20 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) Schillingbeträge, die am 31. Dezember 2001 zur Bemessung einer (künftigen) Geldleistung beim Versicherungsträger (beim Hauptverband) gespeichert sind, sind mit Wirksamkeit vom 1. Jänner 2002 in Euro umzurechnen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
