@@ -747,7 +747,7 @@ Aufgaben im nichtbehördlichen Bereich
 (3) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und Vollmachten sind von den Stempelgebühren des Bundes befreit.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12108662","since":"1994-07-01"} -->
+<!-- {"label":"§ 62","id":"NOR12108663","since":"1995-01-01"} -->
 
 8. TEIL
 Übergangsbestimmungen
@@ -812,6 +812,14 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 
 **Personalvertretung**
 § 68. Bis zur Wahl der Personalvertretung für die Arbeitnehmer des Arbeitsmarktservice und die den Ämtern des Arbeitsmarktservice angehörenden Beamten werden deren Aufgaben, unter Bedachtnahme auf die Bestimmungen des § 56, von den Organen der Personalvertretung für die Bediensteten der Arbeitsämter wahrgenommen.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12108670","since":"1995-01-01"} -->
+
+**Ämter des Arbeitsmarktservice**
+§ 69. (1) Für den Bereich jedes Bundeslandes und für die Bundesorganisation wird je ein Amt (insgesamt zehn) des Arbeitsmarktservice eingerichtet. Das Bundesministerium für Arbeit und Soziales ist oberste Dienstbehörde erster Instanz für jene Beamten, die in den Geschäftsstellen des Arbeitsmarktservice Dienst verrichten. Diese Zuständigkeit wird in den Angelegenheiten des § 1 der Dienstrechtsverfahrensverordnung 1981, BGBl. Nr. 162, in der jeweils geltenden Fassung, mit der Maßgabe übertragen, daß für jene Beamten, die bei der jeweiligen Landesgeschäftsstelle oder den dazugehörigen regionalen Geschäftsstellen Dienst verrichten, das jeweilige Amt bei der Landesgeschäftsstelle und für jene Beamten, die bei der Bundesgeschäftsstelle Dienst verrichten, das Amt bei der Bundesgeschäftsstelle in erster Instanz zuständig ist. Über Berufungen gegen Bescheide der Ämter bei den Landesgeschäftsstellen entscheidet das Amt bei der Bundesgeschäftsstelle endgültig; über Berufungen gegen Bescheide des Amtes bei der Bundesgeschäftsstelle entscheidet der Bundesminister für Arbeit und Soziales.
+(2) Die Ämter sind dem Bundesministerium für Arbeit und Soziales nachgeordnet und werden vom Landesgeschäftsführer (bezüglich der Ämter in den Bundesländern) und vom Vorsitzenden des Vorstandes (bezüglich des Amtes bei der Bundesorganisation) geleitet. Diese sind in dieser Funktion an die Weisungen des Bundesministers für Arbeit und Soziales gebunden.
+(3) Als Dienststelle im Sinne des Beamten-Dienstrechtsgesetzes 1979 für die den Ämtern des Arbeitsmarktservice angehörenden Beamten gilt jene Landesgeschäftsstelle oder regionale Geschäftsstelle oder Bundesgeschäftsstelle des Arbeitsmarktservice, bei der der Beamte regelmäßig Dienst verrichtet.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12108671","since":"1994-07-01"} -->
