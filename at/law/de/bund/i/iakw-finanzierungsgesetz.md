@@ -64,10 +64,10 @@ beginnend mit dem Jahr 1989 je 400 Millionen Schilling
 (10) Für die Übernahme der Bürgschaft durch den Bund ist kein Entgelt zu entrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40257038","since":"1972-06-07"} -->
+<!-- {"label":"§ 5","id":"NOR40257039","since":"1972-07-01","amended_by":"BGBl. Nr. 224/1972"} -->
 
 § 5. (1) Die Aktiengesellschaft (§ 1) ist vom Zeitpunkt ihrer Gründung an von den bundesgesetzlich geregelten Abgaben vom Einkommen und vom Vermögen sowie von der Gewerbesteuer (Bundesgewerbesteuer) und den Kapitalverkehrssteuern befreit, wenn sich ihre Tätigkeit auf die Durchführung der im § 1 bezeichneten Aufgaben beschränkt.
-(2) Von der Umsatzsteuer sind, unbeschadet der Bestimmungen des § 4 des Umsatzsteuergesetzes 1959, BGBl. Nr. 300/1958, die Umsätze der Aktiengesellschaft an den Bund befreit, soweit der Bund der Aktiengesellschaft hiefür nach § 2 Abs. 1 die Kosten ersetzt.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 224/1972)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40257040","since":"1972-06-07"} -->
