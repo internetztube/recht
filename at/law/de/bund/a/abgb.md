@@ -268,11 +268,106 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 
 § 97. Ist ein Ehegatte über die Wohnung, die der Befriedigung des dringenden Wohnbedürfnisses des anderen Ehegatten dient, verfügungsberechtigt, so hat dieser einen Anspruch darauf, daß der verfügungsberechtigte Ehegatte alles unterlasse und vorkehre, damit der auf die Wohnung angewiesene Ehegatte diese nicht verliere. Dies gilt nicht, wenn das Handeln oder Unterlassen des verfügungsberechtigten Ehegatten durch die Umstände erzwungen wird.
 
+## § 137
+<!-- {"label":"§ 137","id":"NOR12017826","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+**Drittes Hauptstück**
+**Von den Rechten zwischen Eltern und Kindern**
+**Allgemeine Rechte und Pflichten**
+§ 137. (1) Die Eltern haben für die Erziehung ihrer minderjährigen Kinder zu sorgen und überhaupt ihr Wohl zu fördern.
+(2) Eltern und Kinder haben einander beizustehen, die Kinder ihren Eltern Achtung entgegenzubringen.
+(3) Die Rechte und Pflichten des Vaters und der Mutter sind, soweit in diesem Hauptstück nicht anderes bestimmt ist, gleich.
+
+## § 137a
+<!-- {"label":"§ 137a","id":"NOR12017827","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 137a. Dritte dürfen in die elterlichen Rechte nur insoweit eingreifen, als ihnen dies durch die Eltern selbst, unmittelbar auf Grund des Gesetzes oder durch eine behördliche Verfügung gestattet ist.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12017828","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+Vermutung der Ehelichkeit
+§ 138. (1) Wird ein Kind nach der Eheschließung und vor Ablauf des
+302. Tages nach Auflösung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, daß es ehelich ist. Diese Vermutung kann nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, daß das Kind nicht vom Ehemann der Mutter abstammt.
+(2) Träfe die Vermutung des Abs. 1 auch auf einen Mann zu, mit dem die Mutter nach Eingehung, Auflösung oder Nichtigerklärung ihrer Ehe eine weitere Ehe geschlossen hat, so gilt sie nur für diesen Mann. Wird die diesbezügliche Abstammung des Kindes mit Erfolg bestritten, so gilt die Vermutung mit dem Eintritt der Rechtskraft der Entscheidung für den ersten Ehemann; frühestens mit diesem Zeitpunkt beginnt für ihn die Frist zur Bestreitung der Ehelichkeit.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12017831","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 141. Soweit die Eltern nach ihren Kräften zur Leistung des Unterhalts nicht imstande sind, schulden ihn die Großeltern nach den den Lebensverhältnissen der Eltern angemessenen Bedürfnissen des Kindes. Im übrigen gilt der § 140 sinngemäß; der Unterhaltsanspruch eines Enkels mindert sich jedoch auch insoweit, als ihm die Heranziehung des Stammes eigenen Vermögens zumutbar ist. Überdies hat ein Großelternteil nur insoweit Unterhalt zu leisten, als er dadurch bei Berücksichtigung seiner sonstigen Sorgepflichten den eigenen angemessenen Unterhalt nicht gefährdet.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12017832","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 142. Die Schuld eines Elternteils, dem Kind den Unterhalt zu leisten, geht bis zum Wert der Verlassenschaft auf seine Erben über. In den Anspruch des Kindes ist alles einzurechnen, was das Kind nach dem Erblasser durch eine vertragliche oder letztwillige Zuwendung, als gesetzlichen Erbteil, als Pflichtteil oder durch eine öffentlich-rechtliche oder privatrechtliche Leistung erhält. Reicht der Wert der Verlassenschaft nicht aus, um dem Kind den geschuldeten Unterhalt bis zum voraussichtlichen Eintritt der Selbsterhaltungsfähigkeit zu sichern, so mindert sich der Anspruch des Kindes entsprechend.
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR12017833","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 143. (1) Das Kind schuldet seinen Eltern und Großeltern unter Berücksichtigung seiner Lebensverhältnisse den Unterhalt, soweit der Unterhaltsberechtigte nicht imstande ist, sich selbst zu erhalten, und sofern er seine Unterhaltspflicht gegenüber dem Kind nicht gröblich vernachlässigt hat.
+(2) Die Unterhaltspflicht der Kinder steht der eines Ehegatten, eines früheren Ehegatten, von Vorfahren und von Nachkommen näheren Grades des Unterhaltsberechtigten im Rang nach. Mehrere Kinder haben den Unterhalt anteilig nach ihren Kräften zu leisten.
+(3) Der Unterhaltsanspruch eines Eltern- oder Großelternteils mindert sich insoweit, als ihm die Heranziehung des Stammes eigenen Vermögens zumutbar ist. Überdies hat ein Kind nur insoweit Unterhalt zu leisten, als es dadurch bei Berücksichtigung seiner sonstigen Sorgepflichten den eigenen angemessenen Unterhalt nicht gefährdet.
+
+## § 145c
+<!-- {"label":"§ 145c","id":"NOR12017838","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 145c. (1) Hat ein Dritter einem minderjährigen Kind ein Vermögen zugewendet und einen Elternteil von der Verwaltung dieses Vermögens ausgeschlossen, so stehen die Verwaltung dieses Vermögens und die Vertretung in diesem Bereich dem anderen Elternteil allein zu. Hat der Dritte beide Eltern von der Verwaltung ausgeschlossen oder ist der andere Elternteil in der Weise des § 145 Abs. 1 erster Satz betroffen, so gehen diese Befugnisse auf den Vormund, wenn ein solcher zu bestellen ist (§ 187), sonst auf einen vom Gericht zu bestellenden Sachwalter über.
+(2) Hat der Dritte einen Verwalter für das zugewendete Vermögen bestimmt, so ist dieser, wenn er geeignet ist, vom Gericht für dieses Vermögen unter Ausschließung anderer von der Verwaltung zum Sachwalter zu bestellen.
+(3) Hat ein Elternteil dem Kind ein Vermögen zugewendet und den anderen Elternteil von der Verwaltung ausgeschlossen oder einen Verwalter für das zugewendete Vermögen bestimmt, so gelten die Abs. 1 beziehungsweise 2 sinngemäß.
+
+## § 146b
+<!-- {"label":"§ 146b","id":"NOR12017841","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 146b. Soweit die Pflege und Erziehung es erfordern, hat der hierzu berechtigte Elternteil auch das Recht, den Aufenthalt des Kindes zu bestimmen. Hält sich das Kind woanders auf, so haben die Behörden und Organe der öffentlichen Aufsicht auf Ersuchen eines berechtigten Elternteils bei der Ermittlung des Aufenthalts, notfalls auch bei der Zurückholung des Kindes mitzuwirken.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12017842","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 147. Hat das mündige Kind seine Meinung über seine Ausbildung den Eltern erfolglos vorgetragen, so kann es das Gericht anrufen. Dieses hat nach sorgfältiger Abwägung der von den Eltern und dem Kind angeführten Gründe die zum Wohl des Kindes angemessenen Verfügungen zu treffen.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12017844","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 149. (1) Die Eltern haben das Vermögen eines minderjährigen Kindes mit der Sorgfalt ordentlicher Eltern zu verwalten. Sie haben es in seinem Bestand zu erhalten und nach Möglichkeit zu vermehren; Geld ist nach den Vorschriften über die Anlegung von Mündelgeld anzulegen.
+(2) Aus dem Vermögen sind jedenfalls die Kosten der Verwaltung einschließlich der für die Erhaltung des Vermögens und den ordentlichen Wirtschaftsbetrieb nötigen Aufwendungen und die fälligen Zahlungen zu berichtigen; weiter auch die Kosten des Unterhalts, soweit das Kind nach den §§ 140 und 141 zur Heranziehung seines Vermögens verpflichtet ist oder die Bedürfnisse des Kindes nicht in anderer Weise gedeckt sind.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12017845","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 150. (1) Die Eltern haben über das Vermögen des minderjährigen Kindes dem Gericht jährlich Rechnung zu legen; über die Erträgnisse jedoch nur, soweit sie nicht für den Unterhalt des Kindes verwendet worden sind.
+(2) Das Gericht kann die Eltern von der Rechnungslegung ganz oder zum Teil befreien, soweit keine Bedenken bestehen, daß sie das Vermögen des Kindes ordentlich verwalten werden; dies ist in der Regel zu vermuten, wenn sie selbst das Vermögen oder dessen überwiegenden Teil dem Kind zugewendet haben.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12017849","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 154. (1) Jeder Elternteil ist für sich allein berechtigt und verpflichtet, das Kind zu vertreten; seine Vertretungshandlung ist selbst dann rechtswirksam, wenn der andere Elternteil mit ihr nicht einverstanden ist.
+(2) Vertretungshandlungen und Einwilligungen eines Elternteils, die die Änderung des Vornamens oder des Familiennamens, den Eintritt in eine Kirche oder Religionsgesellschaft und den Austritt aus einer solchen, die Übergabe in fremde Pflege, den Erwerb einer Staatsangehörigkeit oder den Verzicht auf eine solche, die vorzeitige Lösung eines Lehr-, Ausbildungs- oder Dienstvertrags und die Anerkennung der Vaterschaft zu einem unehelichen Kind betreffen, bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des anderen Elternteils. Dies gilt nicht für die Entgegennahme von Willenserklärungen und Zustellstücken.
+(3) Vertretungshandlungen und Einwilligungen eines Elternteils in Vermögensangelegenheiten bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des anderen Elternteils und der Genehmigung des Gerichtes, sofern die Vermögensangelegenheit nicht zum ordentlichen Wirtschaftsbetrieb gehört. Unter dieser Voraussetzung gehören dazu besonders die Veräußerung oder Belastung von Liegenschaften, die Gründung, der Erwerb, die Umwandlung, Veräußerung oder Auflösung sowie die Änderung des Gegenstandes eines Unternehmens, der Eintritt in eine oder die Umwandlung einer Gesellschaft oder Genossenschaft, der Verzicht auf ein Erbrecht, die unbedingte Annahme oder die Ausschlagung einer Erbschaft, die Annnahme einer mit Belastungen verbundenen Schenkung oder die Ablehnung eines Schenkungsanbots, die Anlegung von Geld mit Ausnahme der in den §§ 230a und 230b geregelten Arten sowie die Erhebung einer Klage und alle verfahrensrechtlichen Verfügungen, die den Verfahrensgegenstand an sich betreffen. Dies gilt nicht für die Entgegennahme von Willenserklärungen und Zustellstücken.
+
+## § 154a
+<!-- {"label":"§ 154a","id":"NOR12017850","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 154a. (1) In zivilgerichtlichen Verfahren ist nur ein Elternteil allein zur Vertretung des Kindes berechtigt; solange sich die Eltern nicht auf den anderen Elternteil einigen oder das Gericht nach § 176 diesen oder einen Dritten als Vertreter bestimmt, ist Vertreter derjenige Elternteil, der die erste Verfahrenshandlung setzt.
+(2) Die nach § 154 erforderliche Zustimmung des anderen Elternteils und Genehmigung des Gerichtes gelten für das ganze Verfahren.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR12017855","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Die Klage ist gegen das Kind zu richten. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
+(2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Vormundschaftsgericht.
+
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
 
 **c) durch Begünstigung des Landesfürsten.**
 § 162. Die uneheliche Geburt kann einem Kinde an seiner bürgerlichen Achtung und an seinem Fortkommen keinen Abbruch thun. Zu diesem Ende bedarf es keiner besondern Begünstigung des Landesfürsten, wodurch das Kind als ein eheliches erklärt wird. Nur die Aeltern können um solche ansuchen, wenn sie das Kind gleich einem ehelichen der Standesvorzüge oder des Rechtes an dem frey vererblichen Vermögen theilhaft machen wollen. In Rücksicht auf die übrigen Familien-Glieder hat diese Begünstigung keine Wirkung.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR12017874","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+Rechtsverhältnisse zwischen Eltern und
+unehelichen Kindern
+§ 165. Das uneheliche Kind erhält den Geschlechtsnamen der Mutter.
 
 ## § 165b
 <!-- {"label":"§ 165b","id":"NOR12017876","since":"1971-07-01"} -->
@@ -285,6 +380,12 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 
 § 165c. (1) Die Namensgebung und die Zustimmungen hierzu sind dem Standesbeamten in öffentlicher oder öffentlich beglaubigter Urkunde zu erklären.
 (2) Die Namensgebung kommt zustande, sobald die erforderlichen Erklärungen und, gegebenenfalls, die gerichtlichen Entscheidungen dem Standesbeamten zugekommen sind.
+
+## § 178a
+<!-- {"label":"§ 178a","id":"NOR12017894","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+**Berücksichtigung des Kindeswohls**
+§ 178a. Bei Beurteilung des Kindeswohls sind die Persönlichkeit des Kindes und seine Bedürfnisse, besonders seine Anlagen, Fähigkeiten, Neigungen und Entwicklungsmöglichkeiten, sowie die Lebensverhältnisse der Eltern entsprechend zu berücksichtigen.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12017895","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
@@ -302,6 +403,13 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 § 179a. (1) Die Annahme an Kindesstatt kommt durch schriftlichen Vertrag zwischen dem Annehmenden und dem Wahlkind und durch gerichtliche Bewilligung auf Antrag eines Vertragsteiles zustande. Sie wird im Fall ihrer Bewilligung mit dem Zeitpunkt der vertraglichen Willenseinigung wirksam. Stirbt der Annehmende nach diesem Zeitpunkt, so hindert dies die Bewilligung nicht.
 (2) Das nicht eigenberechtigte Wahlkind schließt den Vertrag durch seinen gesetzlichen Vertreter, dieser bedarf hiezu keiner gerichtlichen Genehmigung. Verweigert der gesetzliche Vertreter seine Einwilligung, so hat das Gericht sie auf Antrag des Annehmenden oder des Wahlkindes zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
 
+## § 180
+<!-- {"label":"§ 180","id":"NOR12017897","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+**Alter.**
+§ 180. (1) Der Wahlvater muß das dreißigste, die Wahlmutter das achtundzwanzigste Lebensjahr vollendet haben. Nehmen Ehegatten gemeinsam an oder ist das Wahlkind ein leibliches Kind des Ehegatten des Annehmenden, so ist eine Unterschreitung dieser Altersgrenze zulässig, wenn zwischen dem Annehmenden und dem Wahlkind bereits eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht.
+(2) Wahlvater und Wahlmutter müssen mindestens achtzehn Jahre älter als das Wahlkind sein; eine geringfügige Unterschreitung dieses Zeitraums ist unbeachtlich, wenn zwischen dem Annehmenden und dem Wahlkind bereits eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht. Ist das Wahlkind ein leibliches Kind des Ehegatten des Annehmenden oder mit dem Annehmenden verwandt, so genügt ein Altersunterschied von sechzehn Jahren.
+
 ## § 180a
 <!-- {"label":"§ 180a","id":"NOR12017898","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
 
@@ -316,11 +424,25 @@ Bewilligung.
 § 182. (1) Zwischen dem Annehmenden und dessen Nachkommen einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits entstehen mit diesem Zeitpunkt die gleichen Rechte, wie sie durch die eheliche Abstammung begründet werden.
 (2) Wird das Wahlkind durch Ehegatten als Wahleltern angenommen, so erlöschen mit den im § 182a bestimmten Ausnahmen die nicht bloß in der Verwandtschaft an sich (§ 40) bestehenden familienrechtlichen Beziehungen zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits mit diesem Zeitpunkt. Wird das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen, so erlöschen diese Beziehungen lediglich hinsichtlich des leiblichen Vaters (der leiblichen Mutter) und dessen (deren) Verwandten; insoweit danach diese Beziehungen aufrecht bleiben würden, hat das Gericht, wenn der in Frage kommende Elternteil darin eingewilligt hat, das Erlöschen diesem Elternteil gegenüber auszusprechen; das Erlöschen wirkt vom Zeitpunkt der Abgabe der Einwilligungserklärung, frühestens jedoch vom Zeitpunkt des Wirksamwerdens der Annahme.
 
+## § 182a
+<!-- {"label":"§ 182a","id":"NOR12017901","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 182a. (1) Die im Familienrecht begründeten Pflichten der leiblichen Eltern und deren Verwandten zur Leistung des Unterhaltes, des Heiratsgutes und der Ausstattung gegenüber dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen bleiben aufrecht.
+(2) Das gleiche gilt für die Unterhaltspflicht des Wahlkindes gegenüber den leiblichen Eltern, sofern diese ihre Unterhaltspflicht gegenüber dem noch nicht vierzehn Jahre alten Kinde vor dessen Annahme an Kindesstatt nicht gröblich vernachlässigt haben.
+(3) Die nach den Abs. 1 und 2 aufrecht bleibenden Pflichten stehen jedoch den durch die Annahme begründeten gleichen Pflichten im Range nach.
+
 ## § 182b
 <!-- {"label":"§ 182b","id":"NOR12017902","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
 
 § 182b. (1) Die im Erbrecht begründeten Rechte zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits bleiben aufrecht.
 (2) Bei der gesetzlichen Erbfolge in das Vermögen des Wahlkindes in der zweiten Linie gehen die Wahleltern und deren Nachkommen einerseits den leiblichen Eltern und deren Nachkommen andererseits vor; ist das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen worden und sind sowohl der Wahlvater (die Wahlmutter) oder dessen (deren) Nachkommen als auch die leibliche Mutter (der eheliche Vater) oder deren (dessen) Nachkommen vorhanden, so fällt der Nachlaß je zur Hälfte auf den Stamm des Wahlvaters (der Wahlmutter) und den der leiblichen Mutter (des ehelichen Vaters).
+
+## § 183
+<!-- {"label":"§ 183","id":"NOR12017903","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 183. (1) Das Wahlkind erhält den Familiennamen des Annehmenden. Wird ein Ehegatte an Kindesstatt angenommen, so ändert sich der Familienname, den die Ehegatten gemeinsam führen, wenn der andere Ehegatte dem vor der gerichtlichen Bewilligung zugestimmt hat; sonst führen sie den bisherigen Familiennamen weiter, es ändert sich nur der Geschlechtsname des Angenommenen.
+(2) Nehmen Ehegatten gemeinsam oder nimmt ein Ehegatte das leibliche Kind des anderen an und stimmen die Familiennamen der Ehegatten nicht überein, so erhält (behält) das Wahlkind den Familiennamen des Wahlvaters (Vaters).
+(3) Bleiben bei einer Annahme nur durch einen Wahlvater (eine Wahlmutter) allein die familienrechtlichen Beziehungen des minderjährigen Wahlkindes zu seinem leiblichen Elternteil im Sinn des § 182 Abs. 2 dritter Satz (Anm.: richtig: zweiter Satz) aufrecht und führt das Wahlkind einen von diesem Elternteil abgeleiteten Familiennamen, so behält es diesen.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR12017905","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
@@ -454,6 +576,39 @@ Vermögensverwaltung, insonderheit in Rücksicht
 der Kostbarkeiten;
 § 229. Juwelen, andere Kostbarkeiten und die Schuldbriefe kommen, so wie alle wichtige Urkunden in gerichtliche Verwahrung; von den erstern erhält der Vormund ein Verzeichniß, von den letztern die zu seinem Gebrauche nöthigen Abschriften.
 
+## § 230
+<!-- {"label":"§ 230","id":"NOR12017953","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+des Geldes (Anlegung von Mündelgeld)
+§ 230. (1) Soweit Geld eines Minderjährigen nicht, dem Gesetz entsprechend, für besondere Zwecke zu verwenden ist, ist es unverzüglich sicher und möglichst fruchtbringend durch Spareinlagen, den Erwerb von Wertpapieren (Forderungen), die Gewährung von Darlehen, den Erwerb von Liegenschaften oder in anderer Weise nach den folgenen Bestimmungen anzulegen.
+(2) Ist es wirtschaftlich zweckmäßig, so ist Mündelgeld auf mehrere dieser Arten anzulegen.
+
+## § 230c
+<!-- {"label":"§ 230c","id":"NOR12017956","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 230c. (1) Darlehen sind zur Anlegung von Mündelgeld geeignet, wenn zu ihrer Sicherstellung an einer inländischen Liegenschaft eine Hypothek bestellt wird und die Liegenschaft samt ihrem Zubehör während der Laufzeit des Darlehens ausreichend feuerversichert ist. Liegenschaften, deren Wert sich wegen eines darauf befindlichen Abbaubetriebs ständig und beträchtlich vermindert, sind nicht geeignet.
+(2) Es darf jedoch eine der Land- oder Forstwirtschaft gewidmete Liegenschaft nicht über zwei Drittel, eine andere Liegenschaft nicht über die Hälfte des gemeinen Wertes belastet werden. Bei Weingärten, Wäldern und anderen Liegenschaften, deren Ertrag auf ähnliche dauernden Anpflanzungen beruht, ist die Belastungsgrenze ohne Berücksichtigung des Wertes der Kulturgattung vom Grundwert zu errechnen. Ebenso ist bei industriell oder gewerblich genutzten Liegenschaften vom bloßen Grundwert auszugehen, doch sind von diesem die Kosten der Freimachung der Liegenschaft von industriell oder gewerblich genutzten Baulichkeiten abzuziehen. Die Art (Widmung, Nutzung) der Liegenschaft und die maßgebende Belastungsgrenze sind durch einen allgemein beeideten gerichtlichen Sachverständigen festzustellen.
+
+## § 230d
+<!-- {"label":"§ 230d","id":"NOR12017957","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 230d. (1) Der Erwerb inländischer Liegenschaften ist zur Anlegung von Mündelgeld geeignet, wenn sich ihr Wert nicht wegen eines darauf befindlichen Abbaubetriebs ständig und beträchtlich vermindert und sie nicht ausschließlich oder überwiegend industriellen oder gewerblichen Zwecken dienen.
+(2) Der Kaufpreis darf den gemeinen Wert nicht übersteigen. Die Art (Widmung, Nutzung) und der gemeine Wert der Liegenschaft sind durch einen allgemein beeideten gerichtlichen Sachverständigen festzustellen.
+
+## § 230e
+<!-- {"label":"§ 230e","id":"NOR12019246","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 230e. (1) Die Anlegung von Mündelgeld in anderer Weise als nach den vorstehenden Bestimmungen hat das Gericht, im Fall des Erwerbes von Wertpapieren jedenfalls nach Anhörung eines Sachverständigen für das Börsen- oder Bankwesen, zu genehmigen, wenn sie nach den Verhältnissen des Einzelfalls den Grundsätzen einer wirtschaftlichen Vermögensverwaltung entspricht.
+(2) Unter diesen Voraussetzungen kommen für die Anlegung besonders in Betracht
+1. Wertpapiere, die im § 230b nicht genannt sind, sofern dafür vorgesorgt ist, daß die Verwaltung der Wertpapiere einschließlich eines Verkaufes, falls er durch die Marktlage geboten sein sollte, sachkundig vorgenommen wird;
+2. Liegenschaften, die nicht geeignet im Sinn des § 230d sind, sofern ihr Erwerb dem Mündel mit Beziehung auf die gegenwärtige oder künftige Berufsausübung oder sonst zum klaren Vorteil gereichen würde; der Kaufpreis darf auch hier den gemeinen Wert nicht übersteigen.
+
+## § 231
+<!-- {"label":"§ 231","id":"NOR12017958","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+des übrigen beweglichen Vermögens;
+§ 231. Das übrige bewegliche Vermögen, das weder zum Gebrauch des Minderjährigen noch zum Andenken der Familie oder nach Anordnung der Eltern aufzubewahren ist noch auf eine andere Art vorteilhaft verwendet werden kann, muß im allgemeinen öffentlich feilgeboten werden. Das Hausgerähte kann man den Aeltern und den Miterben in dem gerichtlichen Schätzungspreise aus freyer Hand überlassen. Stücke, die bey der öffentlichen Versteigerung nicht veräußert worden sind, kann der Vormund mit Bewilligung des vormundschaftlichen Gerichtes auch unter dem Schätzungspreise verkaufen.
+
 ## § 232
 <!-- {"label":"§ 232","id":"NOR12017959","since":"1812-01-01"} -->
 
@@ -537,6 +692,12 @@ a) jährliche
 
 b) oder bey dem Austritte.
 § 267. Wenn das Vermögen des Minderjährigen so geringe ist, daß sich wenig oder nichts in jährliche Ersparung bringen läßt, so kann einem Vormunde, welcher das Vermögen unvermindert erhalten, oder dem Minderjährigen eine anständige Versorgung verschafft hat, wenigstens am Ende der Vormundschaft eine den Umständen angemessene Belohnung ertheilet werden.
+
+## § 269
+<!-- {"label":"§ 269","id":"NOR12017995","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+II. Von der Kuratel
+§ 269. Demjenigen, der seine oder einzelne seiner Angelegenheiten gehörig zu besorgen nicht vermag, ist, soweit er nicht durch einen Elternteil oder Vormund gesetzlich vertreten ist oder vertreten werden kann, ein Kurator oder Sachwalter zu bestellen.
 
 ## § 271
 <!-- {"label":"§ 271","id":"NOR12017997","since":"1812-01-01"} -->
@@ -3154,6 +3315,11 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 
 § 791. Was Aeltern außer den erwähnten Fällen einem Kinde zugewendet haben, wird, wenn die Aeltern nicht ausdrücklich die Erstattung sich ausbedungen haben, für eine Schenkung gehalten, und nicht angerechnet.
 
+## § 792
+<!-- {"label":"§ 792","id":"NOR12018517","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 792. Die Aeltern können einem Kinde die Anrechnung auch bey der gesetzlichen Erbfolge ausdrücklich erlassen. Wenn aber die nöthige Erziehung der übrigen Kinder weder aus ihrem eigenen, noch aus dem Vermögen der Aeltern bestritten werden könnte; so muß das Kind dasjenige, was es zu den im §. 788 erwähnten Zwecken in voraus empfangen hat, sich in dem Maße anrechnen lassen, als es zur Erziehung für die Geschwister nothwendig ist.
+
 ## § 793
 <!-- {"label":"§ 793","id":"NOR12018518","since":"1812-01-01"} -->
 
@@ -4464,6 +4630,12 @@ Von dem Darleihensvertrage.
 
 § 1033. Besteht aber zwischen dem Borgnehmer und dem Borggeber ein ordentliches Einschreibebuch, worin die ausgeborgten Sachen aufgezeichnet werden; so gilt die Vermuthung, daß der Ueberbringer dieses Buches bevollmächtiget sey, die Waare auf Borg zu nehmen.
 
+## § 1034
+<!-- {"label":"§ 1034","id":"NOR12018763","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+**Gerichtliche und gesetzliche Bevollmächtigung.**
+§1034. Das Recht der Vormünder und Curatoren, die Geschäfte ihrer Pflegebefohlenen zu verwalten, gründet sich auf die Anordnung des Gerichtes, von welchem sie bestellet sind. Das Recht der Eltern, ihre minderjährigen ehelichen Kinder zu vertreten, wird unmittelbar durch das Gesetz eingeräumt.
+
 ## § 1035
 <!-- {"label":"§ 1035","id":"NOR12018764","since":"1812-01-01"} -->
 
@@ -5576,6 +5748,11 @@ Von den Ehe-Pacten.
 
 **1) Heirathsgut.**
 §1218. Unter Heirathsgut versteht man dasjenige Vermögen, welches von der Ehegattin, oder für sie von einem Dritten dem Manne zur Erleichterung des mit der ehelichen Gesellschaft verbundenen Aufwandes übergeben oder zugesichert wird.
+
+## § 1220
+<!-- {"label":"§ 1220","id":"NOR12018962","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§1220. Besitzt die Braut kein eigenes, zu einem angemessenen Heiratsgut hinlängliches Vermögen, so sind Eltern oder Großeltern nach der Reihenfolge und nach den Grundsätzen, nach denen sie für den Unterhalt der Kinder zu sorgen haben, verpflichtet, den Töchtern oder Enkelinnen bei ihrer Verehelichung ein Heiratsgut zu geben oder dazu verhältnismäßig beizutragen.
 
 ## § 1221
 <!-- {"label":"§ 1221","id":"NOR12018963","since":"1812-01-01"} -->
@@ -6871,6 +7048,11 @@ Insonderheit durch Verzögerung der Zahlung.
 <!-- {"label":"§ 1457","id":"NOR12019203","since":"1812-01-01"} -->
 
 § 1457. Andere dem Staatsoberhaupte zukommende, doch nicht ausschließend vorbehaltene Rechte, z. B. auf Waldungen, Jagden, Fischereyen u. d.gl., können zwar überhaupt von andern Staatsbürgern, doch nur binnen einem längern als dem gewöhnlichen Zeitraume (§. 1472) ersessen werden.
+
+## § 1458
+<!-- {"label":"§ 1458","id":"NOR12019204","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§1458. Die Rechte eines Ehegatten, der Eltern, eines Kindes und andere Personen-Rechte sind kein Gegenstand der Ersitzung. Doch kommt denjenigen, welche dergleichen Rechte redlicher Weise ausüben, die schuldlose Unwissenheit zur einstweiligen Behauptung und Ausübung ihrer vermeinten Rechte zu Statten.
 
 ## § 1459
 <!-- {"label":"§ 1459","id":"NOR12019205","since":"1812-01-01"} -->

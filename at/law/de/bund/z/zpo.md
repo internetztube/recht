@@ -24,6 +24,11 @@ language_status: "official"
 **§. 1.**
 Eine Person ist insoweit fähig, selbständig vor Gericht als Partei zu handeln (Processfähigkeit), als sie selbständig giltige Verpflichtungen eingehen kann. Das Vorhandensein dieser Verpflichtungsfähigkeit, die Nothwendigkeit der Vertretung von Parteien, welchen die Processfähigkeit mangelt, sowie das Erfordernis einer besonderen Ermächtigung zur Processführung oder zu einzelnen Processhandlungen ist, soweit nicht dieses Gesetz abweichende Anordnungen enthält, nach den bestehenden gesetzlichen Bestimmungen zu beurtheilen.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12020131","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+§ 2. Ein mündiger Minderjähriger bedarf in Rechtsstreitigkeiten über Gegenstände, in denen er nach dem bürgerlichen Recht geschäftsfähig ist, nicht der Mitwirkung seines gesetzlichen Vertreters.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12020133","since":"1898-01-01"} -->
 
