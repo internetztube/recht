@@ -706,11 +706,13 @@ so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zug
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12105398","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
-Karenzurlaub
 § 56. (1) Dem Bediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
 (3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Bediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die Generaldirektion mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Die Gewährung eines Karenzurlaubes, der länger als fünf Jahre dauern soll oder der gemeinsam mit früheren in einem Bundesdienstverhältnis zurückgelegten Karenzurlauben eine Gesamtdauer von fünf Jahren übersteigt, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Karenzurlaube gemäß Abs. 5 sind auf die Gesamtdauer nicht anzurechnen.
+(4) Die Gewährung eines Karenzurlaubes, der länger als fünf Jahre dauern soll oder der gemeinsam mit früheren in einem Bundesdienstverhältnis zurückgelegten Karenzurlauben eine Gesamtdauer von fünf Jahren übersteigt, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Auf die Gesamtdauer sind nicht anzurechnen:
+- 1. Karenzurlaube gemäß Abs. 5,
+- 2. Karenzurlaube, auf die ein Rechtsanspruch besteht,
+- 3. Karenzurlaube, die kraft Gesetzes eintreten.
 (5) Abweichend vom Abs. 4 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub zur Betreuung
 - 1. eines eigenen Kindes oder
 - 2. eines Wahl- oder Pflegekindes oder
@@ -718,6 +720,7 @@ Karenzurlaub
 bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werden soll.
 (6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 (7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG, für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(8) Ein Bediensteter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR12104696","since":"1990-07-01"} -->
@@ -860,7 +863,7 @@ Abfertigung
 - 5. wenn das Dienstverhältnis aus einem im § 66 Abs. 4 angeführten Grund endet;
 - 6. wenn der Bedienstete ohne wichtigen Grund vorzeitig austritt (§ 66 Abs. 5);
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
-- 8. wenn das Dienstverhältnis gemäß § 62 Abs. 1 Z 3 oder 4 endet;
+- 8. wenn das Dienstverhältnis gemäß § 62 Abs. 1 Z 3, 4 oder 7 endet;
 - 9. wenn innerhalb der im § 83 Abs. 3 und 4 festgesetzten Fristen der Anspruch auf Leistungen nach Abschnitt VII geltend gemacht wird.
 (3) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Bediensteten, wenn er
 - 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt oder
