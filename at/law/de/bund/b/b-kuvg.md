@@ -286,8 +286,8 @@ Ab 1.1.2003 beträgt die monatliche Höchstbeitragsgrundlage 3 360,00 € und di
 <!-- {"label":"§ 20","id":"NOR40043417","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Allgemeine Beiträge**
-§ 20. (1) Allgemeiner Beitrag ist ein einheitlicher Hundertsatz der Beitragsgrundlage (§ 19). Der Hundertsatz beträgt ab dem Jahre 1992 6,6.
-(2) Abweichend von Abs. 1 vermindert sich der Beitrag im Jahr 1992 in den Fällen, in denen der Beitrag vom Versicherten und vom Dienstgeber zu gleichen Teilen zu tragen ist, um je 0,7 Prozentpunkte; die Verminderung des Beitrages für den Versicherten im Jahr 1992 um 0,7 Prozentpunkte gilt nicht in den Fällen, in denen der Versicherte Anspruch auf eine Pensionsleistung gemäß § 1 Abs. 1 Z 12 oder 14 lit. b hat. In den Fällen, in denen der Beitrag vom Versicherten bzw. Dienstgeber allein zu tragen ist, vermindert sich der Beitrag im Jahr 1992 um 1,4 Prozentpunkte.
+§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,6% der Beitragsgrundlage (§ 19) zu leisten.
+(2) Versicherte gemäß § 1 Abs. 1 Z 7, 12 und 14 lit. b haben zusätzlich 0,8 % der Beitragsgrundlage (Abs. 1) als Beitrag zu leisten.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12095483","since":"1992-01-01"} -->
@@ -323,7 +323,7 @@ der Beitragsgrundlage.
 <!-- {"label":"§ 22","id":"NOR40043419","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Aufteilung der Beitragslast**
-§ 22. (1) Von den nach den §§ 20 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,7 vH der Beitragsgrundlage und auf den Dienstgeber 2,9 vH der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
+§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,7 vH der Beitragsgrundlage und auf den Dienstgeber 2,9 vH der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
 (2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
 (3) Der Dienstgeber hat überdies zur Bestreitung von Ausgaben der erweiterten Heilbehandlung (§ 70) sowie der medizinischen Maßnahmen der Rehabilitation (§ 65a) einen Zuschlag zu diesen Beiträgen in der Höhe von 0,4 vH der Beitragsgrundlage (§ 19) beziehungsweise der beitragspflichtigen Sonderzahlungen zu entrichten.
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
