@@ -1690,6 +1690,12 @@ Weitergeltung von Rechtsvorschriften
 Vollziehung
 § 151. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 146 ist der Bundesminister für wirtschaftliche Angelegenheiten, mit der Vollziehung des § 146 ist der Bundesminister für Finanzen betraut.
 
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR40026380","since":"2001-11-25"} -->
+
+**(Anm.: aus BGBl. I Nr. 153/2001, zu BGBl. I Nr. 103/1998)**
+§ 11. Für das Haushaltsjahr 2002 kann der Kammertag gemäß § 37 WKG 1998, BGBl. I Nr. 103/1998, in der Fassung BGBl. I Nr. 29/2001 die Umlage gemäß § 122 Abs. 1 WKG 1998 mit der Maßgabe beschließen, dass der Tausendsatz für die Bundeskammer höchstens 2,2 vT und für alle Landeskammern einheitlich höchstens 2,1 vT der Bemessungsgrundlagen gemäß § 122 Abs. 1 Z 1 und Z 2 WKG 1998 beträgt.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12090175","since":"1999-01-01"} -->
 
