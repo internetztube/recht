@@ -430,7 +430,7 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 (4) Vereinbarungen einer Bauvereinigung, die im Zusammenhang mit der Finanzierung ihrer Baulichkeiten eingegangen werden, sind insoweit rechtsunwirksam, als sie die gemeinnützige Bauvereinigung verpflichten, von den Vorschriften zur Erfüllung ihres gesetzlichen Auftrages – insbesondere von den §§ 13 bis 20 und 23 – abzuweichen.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR12158108","since":"1997-03-01","amended_by":"BGBl. I Nr. 22/1997"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR12158080","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Verfahren**
 § 22. (1) Über die Anträge in den im folgenden genannten Angelegenheiten entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel die Baulichkeit gelegen ist:
@@ -464,6 +464,7 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 - 5. Kommt in einem Verfahren nach Z 3 mehr als sechs Mietern oder sonstigen Nutzungsberechtigten Parteistellung zu, so kann die Zustellung an diese Mieter oder sonstigen Nutzungsberechtigten durch einen Anschlag nach Z 4 verbunden mit einer individuellen Zustellung an einen dieser Mieter oder sonstigen Nutzungsberechtigten, der vom Gericht zu bestimmen ist, vorgenommen werden.
 - 6. Zustellungen an die Bauvereinigung können auch zu Handen der von der Bauvereinigung zur Verwaltung der Liegenschaft bestellten gemeinnützigen Bau- oder Verwaltungsvereinigung vorgenommen werden.
 - 7. In den in der Z 2 angeführten Verfahren erstreckt sich die Rechtskraft von antragsstattgebenden Entscheidungen über Feststellungsbegehren auf alle Mieter und sonstige Nutzungsberechtigte, die von den Verfahren nach Z 2 und 4 verständigt worden sind.
+- 8. Der § 37 Abs. 3 Z 18a MRG gilt nur in den im Abs. 1 Z 3, 4, 6, 6a, 9, 10, 11, 12 und 13 angeführten Angelegenheiten.
 (5) Das Verfahren über einen Rechtsstreit ist zu unterbrechen, wenn die Entscheidung von einer Vorfrage abhängt, über die ein Verfahren nach Abs. 1 Z 6 bis 8, 10 und 11 bereits anhängig ist. Ist in einem Rechtsstreit wegen Kündigung oder Räumung die Höhe des geschuldeten Entgelts strittig, so hat das Gericht den Rechtsstreit zu unterbrechen und dem Beklagten eine Frist von sechs Wochen zur Einleitung eines Verfahrens nach Abs. 1 Z 6 zu setzen.
 
 ## Art. 1 § 23
@@ -543,12 +544,12 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 (6) In die Auszüge gemäß § 28 Abs. 8 ist während der gewöhnlichen Dienststunden des Amtes der Landesregierung jedermann auf Verlangen die Einsichtnahme und auf seine Kosten die Herstellung von Abschriften zu gestatten; das gleiche gilt für eine allfällige Stellungnahme der Bauvereinigung zu einer Einschränkung oder Versagung des Bestätigungs- bzw. Prüfungsvermerkes oder des Gebarungsvermerkes.
 
 ## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR12148615","since":"1994-01-01","amended_by":"BGBl. Nr. 827/1992"} -->
+<!-- {"label":"Art. 1 § 30","id":"NOR12158029","since":"1998-01-01"} -->
 
 **Gebührenbefreiung**
 § 30. (1) Die als gemeinnützig anerkannten Bauvereinigungen sind bei der Beglaubigung von Unterschriften, bei Eingaben und Eintragungen in Grundbuchs- und Registersachen sowie in Angelegenheiten der Zwangsvollstreckung in ihr unbewegliches Vermögen von den Gerichtsgebühren befreit.
 (2) Die gerichtlichen Eingaben und die Eintragungen zum Erwerb des Eigentumsrechtes an einer Liegenschaft (Liegenschaftsanteil) durch eine als gemeinnützig anerkannte Bauvereinigung sind von den Gerichtsgebühren befreit.
-(3) Die gerichtlichen Eingaben und die Eintragungen zum Erwerb des Eigentumsrechts an einer Liegenschaft (Liegenschaftsanteil), die natürliche Personen von einer als gemeinnützig anerkannten Bauvereinigung als Ersterwerber zur Befriedigung ihres dringenden Wohnbedürfnisses oder des dringenden Wohnbedürfnisses ihres Ehegatten, Lebensgefährten sowie ihrer Verwandten in gerader Linie einschließlich der Wahlkinder erworben haben, sind von den Gerichtsgebühren befreit.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 130/1997)
 
 ## Art. 1 § 31
 <!-- {"label":"Art. 1 § 31","id":"NOR12148601","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -741,3 +742,15 @@ ____________________
 Das Wohnungsgemeinnützigkeitsgesetz, zuletzt geändert durch BGBl. Nr. 68/1991, wird wie folgt geändert:
 (Anm.: Es folgen die Änderungen)
 - 13. Z 1 und 4 sind erstmalig für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1992, Z 8 und 9 erstmalig auf Geschäftsjahre, die nach dem 31. Dezember 1991 beginnen. Für die Umsatzsteuer ist Z 1 auf Leistungen anzuwenden, die nach dem 31. Dezember 1992 ausgeführt werden.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12162012","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu § 22, BGBl. Nr. 139/1979)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis 13 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
+(Anm.: Z 15 bis 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
