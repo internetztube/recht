@@ -198,3 +198,10 @@ language_status: "official"
 - 1. das Bundesgesetz vom 15. Mai 1946, BGBl. Nr. 97, über vorläufige Maßnahmen auf dem Gebiete der Arbeitslosenfürsorge (Arbeitslosenfürsorgegesetz) sowie alle reichsrechtlichen Vorschriften, soweit sie sich auf Materien erstrecken, die in diesem Bundesgesetz geregelt sind;
 - 2. das Bundesgesetz vom 15. Oktober 1948, BGBl. Nr. 221, betreffend die Herabsetzung der Arbeitslosenversicherungsbeiträge und Verwendung eines Teiles des Arbeitslosenversicherungsbeitrages der Arbeiter zugunsten der Invalidenversicherung.
 (2) Die gemäß Abs. 1 Z. 1 außer Kraft getretenen reichsrechtlichen Vorschriften werden durch Kundmachung des Bundesministers für soziale Verwaltung verlautbart.
+
+## Art. 7 § 78
+<!-- {"label":"Art. 7 § 78","id":"NOR12098247","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+
+**Vollziehung**
+§ 78. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung betraut.
+(2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
