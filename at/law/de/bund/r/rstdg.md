@@ -1763,7 +1763,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12107447","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 173","id":"NOR12108296","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1788,6 +1788,7 @@ Fristen.
 - 2. § 66 Abs. 2 in der Fassung des Art. VII Z 2 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 Z 4 in der Fassung des Art. VII Z 4 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 7 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 in der Fassung des Art. VII Z 11 des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Jänner 1993,
 - 3. § 65a samt Überschrift, § 68a Abs. 3 und § 68e samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Juli 1993,
 - 4. § 66 Abs. 2 in der Fassung des Art. VII Z 3 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 in der Fassung des Art. VII Z 5 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 8 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 und 5 in der Fassung des Art. VII Z 12 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
+(7) § 65a, § 66 Abs. 2, § 67 Abs. 1 und § 68d Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
