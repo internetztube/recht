@@ -121,16 +121,38 @@ Die in lit. b, c und d angeführten Mitglieder des Kuratoriums sind von der Dele
 § 10. Das Präsidium hat sich bei Besorgung aller Geschäfte eines Sekretariates zu bedienen, das nach den Weisungen des Präsidenten tätig wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12125731","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+<!-- {"label":"§ 11","id":"NOR12128515","since":"1999-05-21","amended_by":"BGBl. I Nr. 79/1999"} -->
 
 ABSCHNITT III
 Forschungsförderungsfonds für die gewerbliche Wirtschaft
-§ 11. (1) Dem Forschungsförderungsfonds für die gewerbliche Wirtschaft (in diesem Abschnitt im folgenden "Fonds" genannt) obliegen nachstehende Aufgaben:
-- a) Förderung von Forschungs- und Entwicklungsvorhaben natürlicher und juristischer Personen (Förderungswerber) einschließlich der Gewährung von Forschungsbeihilfen für Forschungsvorhaben des wissenschaftlichen Nachwuchses; die Förderung hat durch den Fonds als Träger von Privatrechten auf jede geeignete Weise, insbesondere durch Gewährung von Förderungsbeiträgen oder Darlehen für bestimmte, genau umschriebene Forschungsvorhaben, einschließlich der Ausstattung mit Forschungseinrichtungen, wenn diese unmittelbare Bedingung für ein bestimmtes Forschungsvorhaben sind, zu erfolgen;
+§ 11. (1) Dem Forschungsförderungsfonds für die gewerbliche Wirtschaft (in diesem Abschnitt im folgenden „Fonds'' genannt) obliegen nachstehende Aufgaben:
+- a) Förderung von Forschungs- und Entwicklungsvorhaben natürlicher und juristischer Personen (Förderungswerber) einschließlich der Gewährung von Forschungsbeihilfen für Forschungsvorhaben des wissenschaftlichen Nachwuchses; die Förderung hat durch den Fonds als Träger von Privatrechten auf jede geeignete Weise, insbesondere durch die Gewährung von Förderungszuschüssen für eigen- und fremdfinanzierte Vorhaben, Kreditkostenzuschüssen, Haftungen und Darlehen für bestimmte, genau umschriebene Forschungs- und Entwicklungsvorhaben, einschließlich der Ausstattung mit Forschungseinrichtungen, wenn diese unmittelbare Bedingungen für ein bestimmtes Vorhaben sind, zu erfolgen;
 - b) widmungsgemäße Verwaltung der dem Fonds zufließenden Mittel (§ 3);
-- c) jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der Forschung im Bereich der gewerblichen Wirtschaft sowie die auf diesem Gebiet für das jeweils nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der Forschung im Bereich der gewerblichen Wirtschaft, insbesondere unter Bedachtnahme auf die wirtschaftliche, soziale, kulturelle und ökologische Bedeutung dieser Angelegenheiten; der Bericht ist dem Bundesminister für Wissenschaft, Forschung und Kunst und dem Bundesminister für wirtschaftliche Angelegenheiten bis 31. März eines jeden Jahres vorzulegen;
-- d) Unterrichtung der Öffentlichkeit über die Bedeutung der Forschung im Bereiche der gewerblichen Wirtschaft und ihrer Förderung.
-(2) Der Fonds kann die Gewährung von Förderungsbeiträgen oder Darlehen von Bedingungen abhängig machen. Bei Forschungsvorhaben von unmittelbarem wirtschaftlichem Nutzen für den Förderungswerber hat dieser einen angemessenen Beitrag zur Deckung der Kosten zu leisten.
+- c) jährliche Erstattung eines Berichts über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der Forschung im Bereich der gewerblichen Wirtschaft sowie die auf diesem Gebiet für das nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der Forschung im Bereich der gewerblichen Wirtschaft, insbesondere unter Bedachtnahme auf die wirtschaftliche, soziale, kulturelle und ökologische Bedeutung dieser Angelegenheiten; der Bericht ist dem Bundesminister für wirtschaftliche Angelegenheiten bis 31. März eines jeden Jahres vorzulegen;
+- d) Unterrichtung der Öffentlichkeit über die Bedeutung der Forschung im Bereich der gewerblichen Wirtschaft und ihrer Förderung;
+- e) Abwicklung von Forschungsförderungen und Durchführung von Programmen auf vertraglicher Basis im Namen und auf Rechnung des Bundes nach Maßgabe von gesondert bereitzustellenden finanziellen Mitteln.
+(2) Der Fonds kann die Gewährung von Förderungen gemäß Abs. 1 lit. a von Bedingungen abhängig machen. Bei Forschungs- und Entwicklungsvorhaben von unmittelbarem wirtschaftlichen Nutzen für den Förderungswerber hat dieser einen angemessenen Beitrag zur Deckung der Kosten zu leisten.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12128516","since":"1999-05-21","amended_by":"BGBl. I Nr. 79/1999"} -->
+
+§ 11a. (1) Der Bundesminister für Finanzen ist ermächtigt, den Bund vertraglich zu verpflichten, den Fonds schadlos zu halten, wenn dieser aus der Erfüllung seiner Verbindlichkeiten im Zusammenhang mit der Förderung von Forschungsprojekten durch die Übernahme von Haftungen Zahlungen zu leisten hat, die nicht aus Mitteln der Haftungsrücklagen gemäß Abs. 4 gedeckt werden können. Dieser Vertrag hat die Voraussetzungen zur Übernahme der Schadloshaltung des Bundes unter Bedachtnahme auf die Abs. 2 bis 5 und auf § 11b sowie den Aufbau und die Verwendung der Haftungsrücklagen gemäß Abs. 4 zu regeln. Der Abschluß dieses Vertrages bedarf der Zustimmung des Bundesministers für wirtschaftliche Angelegenheiten.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem aushaftenden Gesamtobligo in Höhe von zwei Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten übernehmen. Im Einzelfall darf der Bundesminister für Finanzen eine Verpflichtung nur bis zu 50 Millionen Schilling an Kapital zuzüglich Zinsen und Kosten und für eine Laufzeit von maximal zehn Jahren übernehmen. Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur dann begründen, wenn das gesamte vom Fonds besicherte Obligo des geförderten Unternehmens einen Betrag von 100 Millionen Schilling an Kapital zuzüglich Zinsen und Kosten nicht übersteigt.
+(3) Der Fonds kann ohne Schadloshaltung des Bundes gemäß Abs. 1 über das Gesamtobligo gemäß Abs. 2 hinaus Haftungen eingehen. Das Gesamtobligo dieser Haftungen darf 1,5 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten nicht übersteigen.
+(4) Der Fonds hat für Haftungen gemäß Abs. 1 und 3 Konten für Haftungsrücklagen einzurichten und mit mindestens vier Prozent des jeweiligen Haftungsobligos zu dotieren.
+(5) Der Bund kann vom Fonds aus seinen Verpflichtungen gemäß Abs. 1 nur insoweit in Anspruch genommen werden, als die Summe der Belastungen auf dem diesbezüglichen Konto gemäß Abs. 4 die Summe der Gutschriften übersteigt.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR12128517","since":"1999-05-21"} -->
+
+§ 11b. (1) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen. Der Beauftragte hat zu überprüfen, ob die Voraussetzungen zur Übernahme der Verpflichtung des Bundes gemäß § 11a erfüllt sind.
+(2) Die Zustimmung des Beauftragten ist Voraussetzung für die Schadloshaltung durch den Bund. Verweigert der Beauftragte die Zustimmung, kann der Fonds binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Gleiches gilt, wenn der Beauftragte nicht binnen zwei Wochen ab Kenntnis des Förderungsfalles entscheidet. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages des Fonds die Zustimmung verweigert.
+(3) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger des Fonds Einsicht zu nehmen, insoweit es zur Erfüllung ihrer Aufgaben gemäß Abs. 2 erforderlich ist. § 76 Abs. 9 BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
+
+## § 11c
+<!-- {"label":"§ 11c","id":"NOR12128518","since":"1999-05-21"} -->
+
+§ 11c. Auf Verpflichtungen zur Schadloshaltung, die der Bundesminister für Finanzen gemäß diesem Bundesgesetz übernimmt, ist § 66 Abs. 2 BHG nicht anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12120765","since":"1982-09-04"} -->
@@ -277,10 +299,11 @@ Straf- und Schlußbestimmungen
 § 27b. § 11 Abs. 1 lit. c letzter Halbsatz, § 17 Abs. 4 lit. b, § 25 Abs. 1 erster Satz, § 25 Abs. 4 sowie § 28 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12125735","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+<!-- {"label":"§ 28","id":"NOR12128519","since":"1999-05-21","amended_by":"BGBl. I Nr. 79/1999"} -->
 
 § 28. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 1 und 24 die Bundesregierung;
+- 1a. hinsichtlich der §§ 11a bis 11c der Bundesminister für Finanzen, hinsichtlich des § 11a Abs. 1 jedoch im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten.
 - 2. hinsichtlich des § 25 Abs. 4 für den Fonds zur Förderung der wissenschaftlichen Forschung der Bundesminister für Wissenschaft, Forschung und Kunst, für den Forschungsförderungsfonds für die gewerbliche Wirtschaft der Bundesminister für wirtschaftliche Angelegenheiten;
 - 3. hinsichtlich des § 26 der Bundesminister für Finanzen und, soweit es sich dabei um Bundesverwaltungsabgaben handelt, der Bundeskanzler;
 - 4. hinsichtlich des § 27 der Bundesminister für Justiz;
