@@ -1287,6 +1287,12 @@ I Schilling
 § 95c. (1) Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
 (2) Hat ein Bediensteter eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
+## § 95d
+<!-- {"label":"§ 95d","id":"NOR12106604","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
+
+Inkrafttreten von Änderungen dieses Bundesgesetzes
+§ 95d. § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 51 Abs. 2, die §§ 57 und 57a samt Überschriften und § 93a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
+
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12102166","since":"1986-06-12"} -->
 
