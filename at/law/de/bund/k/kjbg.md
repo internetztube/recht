@@ -12,6 +12,23 @@ language_status: "official"
 
 # Kinder- und Jugendlichen-Beschäftigungsgesetz 1987
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40044557","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+
+**Abschnitt 1**
+**Geltungsbereich**
+§1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von
+- 1. Kindern mit Arbeiten jeder Art und
+- 2. Jugendlichen bis zur Vollendung des 18. Lebensjahres, die in einem Dienstverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis stehen.
+(1a) Abweichend von Abs.1 Z2 gelten für Lehrlinge, die das 18. Lebensjahr vollendet haben,
+- 1. §14 Abs.2 mit der Maßgabe, daß für die Berechnung des Grundlohnes und des Überstundenzuschlages der niedrigste im Betrieb vereinbarte Facharbeiterlohn bzw. Angestelltengehalt heranzuziehen ist;
+- 2. §11 Abs.4, 5, 6 Z1 und 3, Abs.7 und 8, §21 und §25 Abs.1 und 2 sinngemäß.
+(2) Dieses Bundesgesetz ist, unbeschadet des Abs.3 Z1, nicht anzuwenden auf vereinzelte, geringfügige, aus Gefälligkeit erwiesene leichte Hilfeleistungen von Kindern, sofern eine solche Hilfeleistung nur von kurzer Dauer ist, ihrer Art nach nicht einer Dienstleistung von Dienstnehmern, Lehrlingen oder Heimarbeitern entspricht, die Kinder hiebei keinen Unfallgefahren ausgesetzt und weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet sind.
+(3) Dieses Bundesgesetz ist nicht anzuwenden auf die Beschäftigung von
+- 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz1984, BGBl. Nr.287, gilt;
+- 2. Jugendlichen in privaten Haushalten.
+(4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz1996 (BäckAG1996), BGBl. Nr.410/1996, gilt, sind die §§11 Abs.1 bis 3, 15, 17 Abs.2 und 27 Abs.2 nicht anzuwenden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40044558","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
 
@@ -383,6 +400,13 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 **Behördenzuständigkeit**
 § 29. Die Aufgaben und Befugnisse, die nach diesem Bundesgesetz den Arbeitsinspektoraten zukommen, haben in Betrieben, die vom Wirkungsbereich der Arbeitsinspektion nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27, ausgenommen sind, die zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden auszuüben.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40044566","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+
+**Strafbestimmungen**
+§30. (1) Wer den Bestimmungen des Abschnittes 2 dieses Bundesgesetzes zuwiderhandelt, ist, sofern die Tat nicht nach anderen Gesetzen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 090 Euro, im Wiederholungsfall von 218Euro bis 2 180Euro zu bestrafen.
+(2) Ebenso sind Dienstgeber und deren Bevollmächtigte zu bestrafen, die den Bestimmungen der Abschnitte 3 und 4 dieses Bundesgesetzes mit Ausnahme des §27 Abs.1 oder einer auf Grund einer Bestimmung dieser Abschnitte erlassenen Verordnung zuwiderhandeln.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40022530","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
@@ -398,50 +422,26 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (2) Auf Verlangen des Jugendlichen ist der Verbrauch des Urlaubes im Ausmaß von mindestens zwölf Werktagen für die Zeit zwischen 15. Juni und 15. September zu vereinbaren.
 (BGBl. Nr. 81/1983, Art. IV)
 
-## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12113232","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+## § 33
+<!-- {"label":"§ 33","id":"NOR40044567","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
 
-**ARTIKEL I**
-**Abschnitt 1**
-**Geltungsbereich**
-§1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von
-- 1. Kindern mit Arbeiten jeder Art und
-- 2. Jugendlichen bis zur Vollendung des 18. Lebensjahres, die in einem Dienstverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis stehen.
-(1a) Abweichend von Abs.1 Z2 gelten für Lehrlinge, die das 18. Lebensjahr vollendet haben,
-- 1. §14 Abs.2 mit der Maßgabe, daß für die Berechnung des Grundlohnes und des Überstundenzuschlages der niedrigste im Betrieb vereinbarte Facharbeiterlohn bzw. Angestelltengehalt heranzuziehen ist;
-- 2. §11 Abs.4, 5, 6 Z1 und 3, Abs.7 und 8, §21 und §25 Abs.1 und 2 sinngemäß.
-(2) Dieses Bundesgesetz ist, unbeschadet des Abs.3 Z1, nicht anzuwenden auf vereinzelte, geringfügige, aus Gefälligkeit erwiesene leichte Hilfeleistungen von Kindern, sofern eine solche Hilfeleistung nur von kurzer Dauer ist, ihrer Art nach nicht einer Dienstleistung von Dienstnehmern, Lehrlingen oder Heimarbeitern entspricht, die Kinder hiebei keinen Unfallgefahren ausgesetzt und weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet sind.
-(3) Dieses Bundesgesetz ist nicht anzuwenden auf die Beschäftigung von
-- 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz1984, BGBl. Nr.287, gilt;
-- 2. Jugendlichen in privaten Haushalten.
-(4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz1996 (BäckAG1996), BGBl. Nr.410/1996, gilt, sind die §§11 Abs.1 bis 3, 15, 17 Abs.2 und 27 Abs.2 nicht anzuwenden.
-
-## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR40022529","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
-
-**Strafbestimmungen**
-§30. (1) Wer den Bestimmungen des Abschnittes 2 dieses Bundesgesetzes zuwiderhandelt, ist, sofern die Tat nicht nach anderen Gesetzen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 090 Euro, im Wiederholungsfall von 218Euro bis 2 180Euro zu bestrafen.
-(2) Ebenso sind Dienstgeber und deren Bevollmächtigte zu bestrafen, die den Bestimmungen der Abschnitte 3 und 4 dieses Bundesgesetzes oder einer auf Grund einer Bestimmung dieser Abschnitte erlassenen Verordnung zuwiderhandeln.
-
-## Art. 2 § 33
-<!-- {"label":"Art. 2 § 33","id":"NOR12113253","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
-
-**ARTIKEL II**
+**Abschnitt 6**
 **Verweisungen**
-§33. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 33. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR40022531","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+## § 34
+<!-- {"label":"§ 34","id":"NOR40044568","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
 
 **Vollziehung**
-§34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§11 Abs.6 und 11a der Bundesminister für Unterricht, Kunst und Sport im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
-- 2. hinsichtlich des §17 Abs.6 und 7 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler;
-- 3. hinsichtlich des §27b der Bundesminister für Finanzen.
+§ 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§ 11 Abs. 6 und 11a der Bundesminister für Unterricht, Kunst und Sport im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
+- 2. hinsichtlich des § 17 Abs. 6 und 7 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler;
+- 3. hinsichtlich des § 27b der Bundesminister für Finanzen.
 - 4. hinsichtlich der Betriebe, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
 - 5. hinsichtlich aller anderen Bestimmungen der Bundesminister für Arbeit und Soziales.
-(2) Die §§18 Abs.3a, 19 Abs.2 und 3 sowie §27a, in der Fassung des Bundesgesetzes BGBl. Nr.175/1992, treten mit 1.Mai 1992 in Kraft.
-(3) §6 Abs.8 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 tritt mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
-(4) §1 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.410/1996 tritt mit 1.Juli 1996 in Kraft. Mit diesem Zeitpunkt tritt §17 Abs.5 außer Kraft.
-(5) §1 Abs.1 und 1a, §2 Abs.1 und 1a, §3, §5a Abs.1, §6 Abs.1, §7 Abs.2 Z3, §11 Abs.2, 2a, 2b, 3 und 8, §11a, §12 Abs.3, §13, §15 Abs.1 und 2, §16, §17 Abs.3a bis 7, §19, §19a, §20, §23 Abs.1, 1a, 1b und 2, §24, §25 Abs.1 und 1a, §27b, §29 und §33 und §34 Abs.1 Z2a in der Fassung des Bundesgesetzes BGBl.I Nr.79/1997 treten mit 1.Juli 1997 in Kraft.
-(6) §30 in der Fassung des Bundesgesetzes BGBl.I Nr.98/2001 tritt mit 1.Jänner 2002 in Kraft.
+(2) Die §§ 18 Abs. 3a, 19 Abs. 2 und 3 sowie § 27a, in der Fassung des Bundesgesetzes BGBl. Nr. 175/1992, treten mit 1. Mai 1992 in Kraft.
+(3) § 6 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 tritt mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
+(4) § 1 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 410/1996 tritt mit 1. Juli 1996 in Kraft. Mit diesem Zeitpunkt tritt § 17 Abs. 5 außer Kraft.
+(5) § 1 Abs. 1 und 1a, § 2 Abs. 1 und 1a, § 3, § 5a Abs. 1, § 6 Abs. 1, § 7 Abs. 2 Z 3, § 11 Abs. 2, 2a, 2b, 3 und 8, § 11a, § 12 Abs. 3, § 13, § 15 Abs. 1 und 2, § 16, § 17 Abs. 3a bis 7, § 19, § 19a, § 20, § 23 Abs. 1, 1a, 1b und 2, § 24, § 25 Abs. 1 und 1a, § 27b, § 29 und § 33 und § 34 Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 79/1997 treten mit 1. Juli 1997 in Kraft.
+(6) § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+(7) Die §§ 2 Abs. 1a Z 4, 17 Abs. 3a und 7, 19 Abs. 6, 25 Abs. 3 und 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit 1. Juli 2003 in Kraft. Gleichzeitig tritt § 23 Abs. 4 außer Kraft. § 2 Abs. 1a Z 4 tritt mit Ablauf des 31. Dezember 2008 außer Kraft.
