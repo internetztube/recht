@@ -114,14 +114,14 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40031030","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40034584","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
 - 2. sonstige Zeiten,
-  - a) die die Erfordernisse des Abs. 3 erfüllen, zur Gänze,
-  - b) die die Erfordernisse des Abs. 3 nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
+  - a) die die Erfordernisse der Abs. 3 oder 3a erfüllen, zur Gänze,
+  - b) die die Erfordernisse der Abs. 3 oder 3a nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
 (2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
 - 1. die Zeit, die
   - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder
@@ -146,7 +146,7 @@ zurückgelegt worden ist;
 M BO 2, M ZO 2, H 2, K 1 oder K 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
 - 6. bei Beamten, die in die Verwendungsgruppen A 1, A 2, B, L 2b,
-M BO 1, M ZO 1, M BO 2, M ZO 2, H 2, PT 1 bis PT 4, K 1 oder K 2 ersetzt oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
+M BO 1, M ZO 1, M BO 2, M ZO 2, H 2, PT 1 bis PT 4, K 1 oder K 2 oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
   - a) an einer höheren Schule oder
   - b) - solange der Beamte damals noch keine Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
 bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
@@ -171,23 +171,27 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. nach dem 7. November 1968 bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist, oder
 - 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist.
-(3) Zeiten gemäß Abs. 1 Z 2, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundesministers für öffentliche Leistung und Sport im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten sind jedoch ohne Zustimmung des Bundesministers für öffentliche Leistung und Sport zur Gänze zu berücksichtigen,
-- 1. soweit sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach dem ersten Satz, nach § 26 Abs. 3 des Vertragsbedienstetengesetzes 1948 oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
+(3) Zeiten gemäß Abs. 1 Z 2, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten können jedoch höchstens in folgendem Ausmaß zur Gänze berücksichtigt werden:
+- 1. in den Verwendungsgruppen A 1, A 2 oder in gleichwertigen Verwendungsgruppen fünf Jahre,
+- 2. in den Verwendungsgruppen A 3 oder in gleichwertigen Verwendungsgruppen drei Jahre und
+- 3. in den Verwendungsgruppen A 4, A 5 oder in gleichwertigen Verwendungsgruppen zwei Jahre.
+(3a) Zeiten gemäß Abs. 3 sind jedenfalls zur Gänze zu berücksichtigen,
+- 1. soweit sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach Abs. 3, nach § 26 Abs. 3 oder 3a VBG oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
 - 2. der Beamte bei Beginn des öffentlich-rechtlichen Dienstverhältnisses nach wie vor die hiefür maßgebende Verwendung ausübt.
 (4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
 - 1. die Zeit, die nach Abs. 2 Z 1 oder Z 4 lit. e oder f oder nach Abs. 2f zu berücksichtigen wäre, wenn der Beamte auf Grund einer solchen Beschäftigung einen Anspruch auf laufende Pensionsleistungen erworben und diese nicht dem Bund abgetreten hat,
 - 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist,
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll für die Vorrückung in höhere Bezüge wirksam waren, weil sie in einem Beschäftigungsausmaß zurückgelegt wurden, das unter der Hälfte des für eine Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes lag. Waren solche Zeiten aus anderen Gründen für die Vorrückung nicht oder nicht voll wirksam (zB wegen eines Karenzurlaubes), ist die Z 2 hingegen anzuwenden.
-(5) Aus berücksichtigungswürdigen Gründen kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 gewähren.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (6) Die im Abs. 2 Z 1 und 4 lit. d bis g angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Verwendungsgruppen L 2a begonnen hat, vor der Erfüllung des Ernennungserfordernisses der erfolgreichen Absolvierung einer Akademie oder einer den Akademien verwandten Lehranstalt oder eines Ernennungserfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
-(7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
+(7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 und 3a berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
 (8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 114 Abs. 1 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung soll möglichst gleichzeitig mit der Ernennung des Beamten vorgenommen werden.
-(10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
+(10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 7 und 8 anzuwenden.
 (11) Vollendet ein Beamter der Verwendungsgruppe A 1 oder einer anderen Verwendungsgruppe, für das eine der Verwendung entsprechende abgeschlossene Hochschulbildung Ernennungserfordernis ist,
 - 1. das Studium, mit dem er dieses Erfordernis erfüllt, oder
 - 2. das Doktoratsstudium zu einem solchen Studium
@@ -243,7 +247,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 12c
-<!-- {"label":"§ 12c","id":"NOR40031031","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 12c","id":"NOR40031032","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Entfall der Bezüge
 § 12c. (1) Die Bezüge entfallen
@@ -265,7 +269,7 @@ Entfall der Bezüge
 (5) Bei der Bemessung der Bezüge gemäß Abs. 1 erster Satz ist für jene Beamte, für die gesetzlich keine Wochenarbeitszeit festgelegt ist, von der Erfüllung der Dienstpflichten im Ausmaß der durchschnittlichen Auslastung durch die hauptberufliche Funktion auszugehen. Ist durch die Ausübung des Mandates die vollständige Erfüllung der Dienstpflichten nicht möglich, so verringern sich die Bezüge im selben Ausmaß, um das die durchschnittliche Auslastung unterschritten wird.
 
 ## § 12e
-<!-- {"label":"§ 12e","id":"NOR40031036","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 12e","id":"NOR40031037","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Bezüge bei Dienstfreistellung nach § 78a Abs. 1 BDG 1979
 § 12e. (1) Eine dem Beamten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 78a Abs. 1 BDG 1979 bewirkt eine Kürzung der Dienstbezüge, die dem Ausmaß der Dienststunden entspricht, die durch die Dienstfreistellung entfallen, ausgenommen die Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen eines Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalendervierteljahres heranzuziehen. Abweichend vom § 6 wird diese Kürzung für den Zeitraum wirksam, für den dem Beamten die Dienstfreistellung gewährt wurde.
@@ -602,7 +606,7 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) (Anm.: aufgehoben durch BGBl. I Nr. 87/2001)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40031117","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40031118","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -704,10 +708,11 @@ zu erfolgen hat.
 (2) Die im Laufe des Kalenderjahres fällig gewordenen Betriebskosten und öffentlichen Abgaben sowie Heiz- und Warmwasserkosten sind bis spätestens 30. Juni des folgenden Kalenderjahres abzurechnen. Ergibt sich aus der Abrechnung ein Überschuß zugunsten des Beamten, so ist der Überschußbetrag in dem der Abrechnung folgenden Kalendermonat zu erstatten. Ergibt sich aus der Abrechnung ein Fehlbetrag zu Lasten des Beamten, so hat dieser den Fehlbetrag in dem der Abrechnung folgenden Kalendermonat zu entrichten; aus Billigkeitsgründen kann diese Frist erstreckt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40020241","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40034590","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Vergütung für Nebentätigkeit
-§ 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
+§ 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach anderen bundesgesetzlichen Vorschriften oder den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
+(1a) Dem Beamten gebührt keine Vergütung für eine Nebentätigkeit nach Abs. 1, nach anderen bundesgesetzlichen Vorschriften oder nach den Bestimmungen eines privatrechtlichen Vertrages, wenn die Nebentätigkeit anstelle der ihm obliegenden dienstlichen Aufgaben ausgeübt wird. Die Gewährung anderer Gegenleistungen für eine Nebentätigkeit in Geld oder geldwerten Vorteilen ist unzulässig. Nicht als Vergütung im Sinne des Abs. 1 gilt der Ersatz der Reise (Fahrt)Auslagen nach Maßgabe der Reisegebührenvorschrift des Bundes.
 (2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für Finanzen) abzuführen. Die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, bedarf abweichend vom Abs. 1 der Zustimmung des Bundesministers für Finanzen.
 
 ## § 26
@@ -1529,7 +1534,7 @@ gemäß § 49 Abs. 2,
 (3) Wird ein ehemaliger Universitätsassistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Kinderzulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40031150","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 55","id":"NOR40034596","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 ABSCHNITT V
 Lehrer
@@ -1539,43 +1544,42 @@ Gehalt
 ____________________________________________________________________
 in in der Verwendungsgruppe
 der ___________________________________________________________
-Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
+Ge- L 3 L 2b 1 L 2a 1 L 2a 2 L 1 L PA
 halts- ___________________________________________________________
 stufe Euro
 ____________________________________________________________________
-1 1186,8 1314,4 1398,3 1444,7 1431,6 1531,0 - 1861,9
-2 1206,2 1338,3 1418,5 1465,8 1474,9 1577,4 1714,4 1861,9
-3 1225,3 1362,1 1438,3 1486,9 1517,6 1624,2 1774,2 1861,9
-4 1244,7 1386,7 1459,5 1508,1 1561,6 1670,5 1833,4 2021,0
-5 1263,9 1412,8 1480,3 1529,2 1604,8 1717,0 1919,5 2180,0
-6 1294,2 1481,1 1565,1 1614,7 1692,6 1810,6 2064,1 2339,3
-7 1341,1 1550,4 1650,8 1700,3 1783,6 1924,0 2209,1 2498,5
-8 1390,0 1621,0 1736,4 1785,9 1874,2 2037,5 2354,1 2657,3
-9 1441,9 1691,4 1822,1 1871,5 1979,0 2168,8 2498,7 2816,7
-10 1495,0 1761,5 1907,9 1957,2 2083,8 2300,0 2643,4 2976,1
-11 1549,0 1831,8 1993,4 2042,5 2188,7 2431,3 2788,3 3134,8
-12 1603,2 1929,1 2095,7 2145,2 2293,2 2562,6 2933,1 3294,1
-13 1657,1 2025,8 2198,1 2247,4 2398,7 2693,7 3078,0 3453,3
-14 1711,3 2123,1 2300,5 2349,7 2503,2 2825,2 3222,7 3612,4
-15 1786,5 2219,9 2403,1 2452,4 2608,2 2956,3 3367,7 3771,4
-16 1861,4 2306,4 2493,8 2543,0 2700,3 3073,1 3512,4 3983,1
-17 1936,6 2396,1 2588,2 2637,1 2796,9 3194,9 3657,9 4195,0
-18 - - - - - - 3858,9 4406,7
+1 1186,8 1314,4 1431,6 1531,0 - 1861,9
+2 1206,2 1338,3 1474,9 1577,4 1714,4 1861,9
+3 1225,3 1362,1 1517,6 1624,2 1774,2 1861,9
+4 1244,7 1386,7 1561,6 1670,5 1833,4 2021,0
+5 1263,9 1412,8 1604,8 1717,0 1919,5 2180,0
+6 1294,2 1481,1 1692,6 1810,6 2064,1 2339,3
+7 1341,1 1550,4 1783,6 1924,0 2209,1 2498,5
+8 1390,0 1621,0 1874,2 2037,5 2354,1 2657,3
+9 1441,9 1691,4 1979,0 2168,8 2498,7 2816,7
+10 1495,0 1761,5 2083,8 2300,0 2643,4 2976,1
+11 1549,0 1831,8 2188,7 2431,3 2788,3 3134,8
+12 1603,2 1929,1 2293,2 2562,6 2933,1 3294,1
+13 1657,1 2025,8 2398,7 2693,7 3078,0 3453,3
+14 1711,3 2123,1 2503,2 2825,2 3222,7 3612,4
+15 1786,5 2219,9 2608,2 2956,3 3367,7 3771,4
+16 1861,4 2306,4 2700,3 3073,1 3512,4 3983,1
+17 1936,6 2396,1 2796,9 3194,9 3657,9 4195,0
+18 - - - - 3858,9 4406,7
 (2) Das Gehalt des Lehrers beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1, in der Verwendungsgruppe L 1 jedoch mit der Gehaltsstufe 2.
 (3) § 10 Abs. 1 Z 1 und § 10 Abs. 3 sind auf Lehrer mit der Abweichung anzuwenden, daß an die Stelle des Kalenderjahres das Schuljahr tritt. Als Schuljahr gilt der Zeitraum vom 1. September bis zum 31. August.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40013868","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40034597","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Dienstalterszulage
-§ 56. (1) Dem Lehrer, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 238,4 Euro.
+**Dienstalterszulage**
+§ 56. Dem Lehrer, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40013869","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 57","id":"NOR40034599","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Dienstzulagen
-§ 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung festzusetzen.
+§ 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
 (2) Die Dienstzulage beträgt
 a) für Leiter der Verwendungsgruppe L PA
 _____________________________________________________________
@@ -1603,7 +1607,7 @@ II 541,3 579,1 614,3
 III 480,9 514,8 545,9
 IV 420,6 450,0 478,2
 V 360,9 385,4 409,3
-c) für Leiter der Verwendungsgruppen L 2a 2, L 2b 3 und L 2b 2
+c) für Leiter der Verwendungsgruppe L 2a 2
 _____________________________________________________________
 in den Gehaltsstufen ab der
 in der Dienst- ____________________________ der
@@ -1645,8 +1649,8 @@ V 59,2 60,4 63,5
 VI 41,0 43,3 46,9
 (3) Die Dienstzulage der Leiter der Verwendungsgruppe L 1 erhöht sich nach sechsjähriger Ausübung der Funktion um 15 vH, nach zehnjähriger Ausübung der Funktion um 25 vH und nach vierzehnjähriger Ausübung der Funktion um 40 vH. In die Zeit der Ausübung der Funktion sind Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder der pädagogischen Leitung einer Expositur zur Gänze und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, zu zwei Dritteln einzurechnen.
 (4) Die Dienstzulage der Leiter der Verwendungsgruppe L 2 erhöht sich nach achtjähriger Ausübung der Funktion um 15 vH, nach zwölfjähriger Ausübung der Funktion um 25 vH und nach sechzehnjähriger Ausübung der Funktion um 40 vH. Zeiträume der Ausübung der Leiterfunktion, für die eine Dienstzulage gemäß Abs. 2 lit. d gebührt, und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, sind in die Zeiträume der Ausübung einer Leiterfunktion, für die die Dienstzulage gemäß Abs. 2 lit. c gebührt, zu zwei Dritteln einzurechnen. Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder mit der pädagogischen Leitung einer Expositur (§ 59 Abs. 1) sind der Zeit der Innehabung der Funktion gleichzuhalten.
-(5) Leitern der Verwendungsgruppen L 2a 2 oder L 2b 3 an höheren Lehranstalten gebührt die Dienstzulage, die ihnen gemäß Abs. 2 lit. b gebühren würde, wenn sie in die Verwendungsgruppe L 1 überstellt worden wären.
-(6) Wenn in den Dienstzulagengruppen I erhebliche Unterschiede an Bedeutung und Umfang der darin eingereihten größten Anstalten auftreten, kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung bestimmen, daß die Dienstzulage der Leiter der größten Anstalten, die nach ihrer Bedeutung und nach ihrem Umfang gegenüber den anderen dieser Dienstzulagengruppe zugehörigen Anstalten erheblich hervorragen, um höchstens 15 vH der Dienstzulage erhöht wird. Bei Leitern von Anstalten mit mehr als 40 Klassen tritt an die Stelle der Erhöhung um 15 vH
+(5) Leitern der Verwendungsgruppe L 2a 2 an höheren Lehranstalten gebührt die Dienstzulage, die ihnen gemäß Abs. 2 lit. b gebühren würde, wenn sie in die Verwendungsgruppe L 1 überstellt worden wären.
+(6) Wenn in den Dienstzulagengruppen I erhebliche Unterschiede an Bedeutung und Umfang der darin eingereihten größten Anstalten auftreten, kann der zuständige Bundesminister durch Verordnung bestimmen, daß die Dienstzulage der Leiter der größten Anstalten, die nach ihrer Bedeutung und nach ihrem Umfang gegenüber den anderen dieser Dienstzulagengruppe zugehörigen Anstalten erheblich hervorragen, um höchstens 15 vH der Dienstzulage erhöht wird. Bei Leitern von Anstalten mit mehr als 40 Klassen tritt an die Stelle der Erhöhung um 15 vH
 - 1. bei 41 bis 50 Klassen eine Erhöhung um 20vH,
 - 2. bei 51 bis 60 Klassen eine Erhöhung um 22,5 vH und
 - 3. bei mehr als 60 Klassen eine Erhöhung um 25 vH.
@@ -1654,7 +1658,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (6a) In ganztägigen Schulformen ist der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) angeführten Funktionen jene Dienstzulagengruppe zugrunde zu legen, die sich ohne Einrechnung der Gruppen des Betreuungsteiles ergeben hätte.
 (7) Die Dienstzulage der Leiter von Unterrichtsanstalten ist für die Bemessung des Ruhegenusses anrechenbar.
 (8) Die Abs. 1 bis 7 sind auf die zu Direktoren ernannten fachlichen Leiter von Universitätsinstituten und auf die zu Direktoren ernannten Leiter von Bundeskonvikten sinngemäß anzuwenden.
-(9) Den Abteilungsleitern an Pädagogischen Instituten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach der Zahl der Lehrer des Betreuungsbereiches der betreffenden Abteilung. Die Einreihung der Abteilungen in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung festzusetzen. Die Abs. 2, 6 und 7 sind auf Abteilungsleiter an Pädagogischen Instituten sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage im Ausmaß von zwei Dritteln des gemäß Abs. 2 in Betracht kommenden Betragsansatzes gebührt.
+(9) Den Abteilungsleitern an Pädagogischen Instituten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach der Zahl der Lehrer des Betreuungsbereiches der betreffenden Abteilung. Die Einreihung der Abteilungen in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen. Die Abs. 2, 6 und 7 sind auf Abteilungsleiter an Pädagogischen Instituten sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage im Ausmaß von zwei Dritteln des gemäß Abs. 2 in Betracht kommenden Betragsansatzes gebührt.
 (10) Die Dienstzulage des Leiters einer aufgelassenen Unterrichtsanstalt gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt
 - 1. mit Ablauf des zwölften auf die Auflassung der Unterrichtsanstalt folgenden Kalendermonates, wenn sich der Leiter während dieser zwölf Monate nicht um eine Leiter- oder Lehrerplanstelle beworben hat,
 - 2. ansonsten mit Ablauf des zwölften auf die letzte Bewerbung des Leiters um eine Leiter- oder Lehrerplanstelle folgenden Kalendermonates.
@@ -1662,7 +1666,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (12) Die Dienstzulage eines Leiters, dessen Funktion gemäß § 207k BDG 1979 oder § 26a LDG 1984 oder § 26a LLDG 1985 endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40013871","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 58","id":"NOR40034603","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1673,19 +1677,24 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 - 6. den Abteilungsvorständen an technischen, gewerblichen und kunstgewerblichen Lehranstalten,
 - 7. den Abteilungsvorständen an höheren land- und forstwirtschaftlichen Lehranstalten,
 - 8. den Abteilungsvorständen an den Schulen zur Ausbildung von Leibeserziehern und Sportlehrern,
-- 9. den Abteilungsvorständen an Pädagogischen Akademien und Religionspädagogischen Akademien für den Studiengang für das Lehramt an Hauptschulen,
-- 10. den Abteilungsvorständen an den Berufspädagogischen Akademien sowie Abteilungsvorständen (Abteilungsleitern,an Privatschulen mit eigenem Organisationsstatut gemäß § 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, die mit Pädagogischen Instituten nach Bildungshöhe, Bildungsaufgabe und Organisationsstruktur vergleichbar sind,
-- 11. den Abteilungsvorständen für Übungsschulen, die Pädagogischen Akademien oder Religionspädagogischen Akademien eingegliedert sind,
-- 12. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Kindergartenpädagogik eingegliedert sind,
-- 13. den Abteilungsvorständen für Übungsschülerheime und Übungshorte, die Bildungsanstalten für Sozialpädagogik eingegliedert sind,
-- 14. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe, an höheren Lehranstalten für Mode und Bekleidungstechnik und an höheren Lehranstalten für Tourismus (höheren Lehranstalten für Fremdenverkehrsberufe),
-- 15. den Fachvorständen an selbständig geführten Fachschulen für Mode und Bekleidungstechnik und an Fachschulen für Mode und Bekleidungstechnik, die einer anderen Lehranstalt als einer höheren Lehranstalt für Mode und Bekleidungstechnik eingegliedert sind,
-- 16. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind.
-(2) Die Dienstzulage beträgt zwei Drittel der Dienstzulage, die dem Inhaber der im Abs. 1 angeführten Funktion in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre.
+- 9. den Abteilungsleitern an Pädagogischen Akademien und Religionspädagogischen Akademien für ein Lehramt,
+- 10. den Abteilungsleitern an Pädagogischen Akademien und Religionspädagogischen Akademien für die schulpraktische Ausbildung,
+- 11. den Abteilungsleitern für die Übungsschulen, die Pädagogischen Akademien eingegliedert sind,
+- 12. den Abteilungsleitern an Berufspädagogischen Akademien,
+- 13. den Abteilungsvorständen (Abteilungsleitern) an Privatschulen mit eigenem Organisationsstatut gemäß § 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, die mit Pädagogischen Instituten nach Bildungshöhe, Bildungsaufgabe und Organisationsstruktur vergleichbar sind,
+- 14. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Kindergartenpädagogik eingegliedert sind,
+- 15. den Abteilungsvorständen für Übungsschülerheime und Übungshorte, die Bildungsanstalten für Sozialpädagogik eingegliedert sind,
+- 16. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe, an höheren Lehranstalten für Mode und Bekleidungstechnik und an höheren Lehranstalten für Tourismus (höheren Lehranstalten für Fremdenverkehrsberufe),
+- 17. den Fachvorständen an selbständig geführten Fachschulen für Mode und Bekleidungstechnik und an Fachschulen für Mode und Bekleidungstechnik, die einer anderen Lehranstalt als einer höheren Lehranstalt für Mode und Bekleidungstechnik eingegliedert sind,
+- 18. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind.
+(2) Die Dienstzulage beträgt:
+- 1. für den Inhaber der im Abs. 1 Z 1 bis 10 und 12 bis 18 angeführten Funktion zwei Drittel der Dienstzulage, die in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre;
+- 2. für den Inhaber der im Abs. 1 Z 11 angeführten Funktion 500,4 €.
 (3) Die Dienstzulage gemäß Abs. 2 erhöht sich um 12,5 vH
-- 1. für Abteilungsvorstände an Pädagogischen Akademien und Religionspädagogischen Akademien für den Studiengang für das Lehramt an Hauptschulen, die auch mit der Betreuung eines oder mehrerer anderer Studiengänge oder einer Übungsschule betraut sind,
-- 2. für Abteilungsvorstände an Berufspädagogischen Akademien, die mit der Betreuung einer oder mehrerer anderer Abteilungen betraut sind, und
-- 3. für Abteilungsvorstände für Übungsschulen an Pädagogischen Akademien und Religionspädagogischen Akademien, die mit der Betreuung eines oder mehrerer Studiengänge betraut sind.
+- 1. für Abteilungsleiter an Pädagogischen Akademien und Religionspädagogischen Akademien für ein Lehramt, die auch mit der Betreuung eines anderen Lehramtes oder mehrerer anderer Lehrämter oder der Abteilung für die Übungsschule oder der Abteilung für die schulpraktische Ausbildung betraut sind,
+- 2. für Abteilungsleiter an Berufspädagogischen Akademien, die auch mit der Betreuung einer anderen Abteilung oder mehrerer anderer Abteilungen betraut sind,
+- 3. für Abteilungsleiter für die Übungsschule an Pädagogischen Akademien, die auch mit der Betreuung eines Lehramtes oder mehrerer Lehrämter oder mit der Betreuung der schulpraktischen Studien einer Schulart oder der Abteilung für die schulpraktische Ausbildung oder einer weiteren Abteilung für die Übungsschule betraut sind und
+- 4. für Abteilungsleiter für die schulpraktische Ausbildung an Pädagogischen Akademien und Religionspädagogischen Akademien, die auch mit der Betreuung eines Lehramtes oder mehrerer Lehrämter oder der Abteilung für die Übungsschule betraut sind.
 (4) Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 60,5 Euro. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 110,8 Euro.
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
 - 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Schulen,
@@ -1709,14 +1718,14 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) Die Dienstzulagen nach den Abs. 2 bis 7 und die Ergänzungszulage nach Abs. 8 sind für die Bemessung des Ruhegenusses anrechenbar. Im Falle des Abs. 7 ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40013873","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 59","id":"NOR40034605","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 199,9 Euro.
 (3) Lehrern der Verwendungsgruppe L 1, die an Akademien in Unterrichtsgegenständen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PA (Anlage 1 Z 22 zum Beamten-Dienstrechtsgesetz) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PA erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PA in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
 (4) Lehrern der Verwendungsgruppe L 2a 2, die
-- 1. an Pädagogischen Akademien, Religionspädagogischen Akademien oder Berufspädagogischen Akademien in Didaktik und Schulpraktischer Ausbildung sowie in ergänzenden Studienveranstaltungen,
-- 2. an Berufspädagogischen Akademien in den fachwissenschaftlichen und fachdidaktischen Unterrichtsgegenständen,
+- 1. an Pädagogischen Akademien, Religionspädagogischen Akademien oder Berufspädagogischen Akademien in den Fachdidaktischen Studienveranstaltungen und Schulpraktische Studien sowie in ergänzenden Studienveranstaltungen,
+- 2. an Berufspädagogischen Akademien in den fachwissenschaftlichen und fachdidaktischen Studienveranstaltungen sowie in den Studienveranstaltungen der Schulpraktischen Studien,
 - 3. an Akademien für Sozialarbeit in den Unterrichtsgegenständen der Methodik der Sozialarbeit, der ergänzenden Unterrichtsveranstaltungen und der Praktika
 unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L 1 erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage.
 (4a) Die Dienstzulage gemäß Abs. 4 gebührt
@@ -1726,7 +1735,8 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
 (5) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz oder an einer Übungsschule verwendet werden,
 - 2. der Verwendungsgruppe L 2b 1, die als Lehrer für Werkerziehung die weiterführende Ausbildung zum Hauptschullehrer erfolgreich abgeschlossen haben, die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und als Hauptschullehrer in beiden ihrer Ausbildung entsprechenden Gegenständen verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 jener Gehaltsstufe, der sie im Falle einer Überstellung in diese Verwendungsgruppe angehören würden; § 58 Abs. 7 gilt sinngemäß.
-(6) Lehrern der Verwendungsgruppe L 2b 1, die die bis zum 31. Dezember 1977 geltenden Erfordernisse für die Anstellung in der Verwendungsgruppe L 2b 2 erfüllen und auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2b 2 in der gleichen Gehaltsstufe; § 58 Abs. 7 gilt sinngemäß. Dies gilt sinngemäß auch dann, wenn ein Lehrer der Verwendungsgruppe L 2b 1 oder ein Lehrer der Verwendungsgruppe L 2b 2 die bis zum 31. Dezember 1977 geltenden Erfordernisse für eine Anstellung in der Verwendungsgruppe L 2b 3 erfüllt und auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz verwendet wird.
+(6) Lehrern der Verwendungsgruppe L 2b 1, die die bis zum 31. Dezember 1977 geltenden Erfordernisse für die Anstellung in der Verwendungsgruppe L 2b 2 oder L 2b 3 erfüllen und auf einem für Lehrer einer der beiden Verwendungsgruppen vorgesehenen Arbeitsplatz verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem
+Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das sie im Fall einer Überstellung in die Verwendungsgruppe L 2a 1 erhalten würden.
 (7) Lehrern der Verwendungsgruppen L 3 und L 2b 1, die
 - 1. die im § 58 Abs. 5 Z 3 und 4 angeführte Befähigung aufweisen und
 - 2. auf einem der in diesen Bestimmungen angeführten Arbeitsplätze verwendet werden, ohne auf eine entsprechende Planstelle ernannt zu sein,
@@ -1777,7 +1787,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (13) Die Dienstzulagen nach den Abs. 1 bis 12 sind ruhegenußfähig, wenn die Verwendung, die den Anspruch auf die Dienstzulage begründet, mindestens ein Jahr gedauert hat und der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand noch in dieser Verwendung gestanden ist. Bei Lehrern, deren Dienstzulage nach § 58 Abs. 7 zu bemessen ist, ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40013875","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 59a","id":"NOR40034608","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 67,2 Euro,
@@ -1813,7 +1823,7 @@ im Falle des Abs. 4 Verwendungsgruppe
 Z 1 L 2a 1 L 2a 2
 L 2a 2 L 1
 ---------------------------------------------------------------------
-Z 2 L 2b 1 L 2b 2
+Z 2 L 2b 1 L 2a 1
 ---------------------------------------------------------------------
 Z 3 bis 6 L 3 L 2b 1
 L 2b 1 L 2a 1
@@ -1946,7 +1956,7 @@ bezogen hat. Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anre
 § 59e. Von den Dienstzulagen nach den §§ 59 bis 59d sowie von dem diesen Dienstzulagen entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40031154","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 60","id":"NOR40034610","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -1977,8 +1987,11 @@ der Z Euro
 _____________________________________________________________
 1 und 2 60,5 69,8
 3 110,8 110,8
-Die Dienstzulage beträgt jedoch höchstens den Unterschied zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 (Z 1), der Verwendungsgruppe L 2b 2 (Z 2) oder der Verwendungsgruppe L 2b 3 (Z 3) in der gleichen Gehaltsstufe. § 58 Abs. 7 gilt sinngemäß.
-(2) Lehrern der Verwendungsgruppe L 2b 2, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz an einer Polytechnischen Schule oder an einer Berufsschule verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe des Unterschiedes zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2b 3 in der gleichen Gehaltsstufe; dies gilt sinngemäß auch dann, wenn ein Lehrer der Verwendungsgruppe L 2b 1, der die bis zum 31. Dezember 1977 geltenden Erfordernisse für eine Anstellung in der Verwendungsgruppe L 2b 2, nicht aber für eine Anstellung in der Verwendungsgruppe L 2b 3 erfüllt, auf einem für Lehrer der Verwendungsgruppe L 2b 3 vorgesehenen Arbeitsplatz an einer Polytechnischen Schule oder an einer Berufsschule verwendet wird; § 58 Abs. 7 gilt sinngemäß.
+§ 58 Abs. 7 gilt sinngemäß.
+(2) Die Dienstzulage nach Abs. 1 beträgt jedoch höchstens den Unterschied zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und
+- 1. im Fall des Abs. 1 Z 1 dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 in der gleichen Gehaltsstufe,
+- 2. im Fall des Abs. 1 Z 2 oder 3 jenem Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2a 1, das der Lehrer im Fall einer Überstellung in diese Verwendungsgruppe erhalten würde.
+Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (3) Für die Dauer der betreffenden Verwendung gebührt
 - 1. Lehrern der Verwendungsgruppe L 3, die - ohne die im § 58 Abs. 5 Z 3 oder 4 angeführten Befähigungen aufzuweisen - in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden und
 - 2. Religionslehrern der Verwendungsgruppe L 3, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden,
@@ -2097,7 +2110,7 @@ Vergütung für die Führung der Klassenvorstandsgeschäfte
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40019800","since":"2002-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 61b","id":"NOR40034612","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Vergütung für Kustodiate und Nebenleistungen
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
@@ -2130,7 +2143,7 @@ b) für Lehrer der übrigen Verwendungsgruppen ...... 33,0 Euro.
 - 3. mit mindestens 30 Klassen Tätigkeiten im Ausmaß von drei Wochenstunden
 - 4. mit mindestens 40 Klassen Tätigkeiten im Ausmaß von vier Wochenstunden
 der Lehrverpflichtungsgruppe II einem Lehrer oder mehreren Lehrern zuweisen. Für diese Tätigkeiten gebührt ausschließlich eine Vergütung in der in Abs. 1 Z 1 vorgesehenen Höhe. Ferner kann der Schulleiter unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine andere Verteilung der für die betreffende Schule nach den vorstehenden Bestimmungen vorgesehenen Tätigkeiten vornehmen. Der Schulleiter hat hiebei im Einvernehmen mit dem Dienststellenausschuss vorzugehen.
-(3) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 und 2 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
+(3) Der zuständige Bundesminister hat entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 und 2 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
 - 1. Nebenleistungen, die in keinem inhaltlichen Zusammenhang mit den nach dem Bundeslehrer-Lehrverpflichtungsgesetz durch Einrechnungen in die Lehrverpflichtung abzugeltenden Nebenleistungen stehen,
 - 2. Nebenleistungen, die in der Verwaltung einer Schüler-, Lehrer- oder Fachbücherei bestehen,
 - 3. sonstige Nebenleistungen, die in einem Ausmaß bemessen sind, das höchstens einer Einrechnung von zwei Wochenstunden der Lehrverpflichtungsgruppe II in die Lehrverpflichtung entspricht, und die Nebenleistungen, die im § 3 Abs. 1 Z 2 und 3 und im § 4 der Verordnung über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973, in der am 1. Oktober 2000 geltenden Fassung geregelt sind.
@@ -2379,9 +2392,9 @@ Betrauung mit Aufgaben der Schul- oder Fachinspektion
 (8) Die Absätze 1 bis 7 sind auch anzuwenden, wenn ein Schulinspektor oder Fachinspektor oder Beamter des Schulaufsichtsdienstes mit der Funktion eines Schulinspektors oder eines Fachinspektors oder eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40010716","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 71a","id":"NOR40034625","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-§ 71a. (1) Wird ein Lehrer als Landesjugendreferent oder als Volksbildungsreferent bestellt, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage, die vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport nach Maßgabe seines Aufgabenkreises festgesetzt wird. Die Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), der dem Lehrer gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre, nicht übersteigen.
+§ 71a. (1) Wird ein Lehrer als Landesjugendreferent oder als Volksbildungsreferent bestellt, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage, die vom zuständigen Bundesminister nach Maßgabe seines Aufgabenkreises festgesetzt wird. Die Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), der dem Lehrer gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre, nicht übersteigen.
 (2) Die Dienstzulage nach Abs. 1 ist für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht. Von dieser Dienstzulage und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (3) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, für die Abs. 1 und 2 sinngemäß anzuwenden sind.
 
@@ -3480,7 +3493,7 @@ vorgesehene Wertsicherung.
 die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung des Bundesministers für öffentliche Leistung und Sport die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40034643","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 113","id":"NOR40034644","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Vorrückungsstichtag
 § 113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
@@ -3601,7 +3614,7 @@ gebührt dem Beamten, der ausschließlich aus diesem Grund mit einem niedriger b
 § 113f. Bei Austritt aus Anlass einer zwischen dem 30. Jänner 2000 und dem 1. Jänner 2002 erfolgten Eheschließung oder einer zwischen dem 30. Jänner 1996 und dem 1. Jänner 2002 erfolgten Geburt im Sinne des § 26 Abs. 3 Z 2 ist § 26 Abs. 3 in der am 31. Dezember 2001 geltenden Fassung weiter anzuwenden.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40013928","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 114","id":"NOR40034650","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Maßnahmen für ehemals politisch Verfolgte
 § 114. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -3666,13 +3679,13 @@ _____________________________________________________________
 ____________________________________________________________________
 in in der Verwendungsgruppe
 der ___________________________________________________________
-Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
+Ge- L 3 L 2b 1 L 2a 1 L 2a 2 L 1 L PA
 halts- ___________________________________________________________
 stufe Euro
 ____________________________________________________________________
-18 2011,7 2483,3 2680,0 2728,9 2890,3 3313,0 - -
-19 2086,7 2579,0 2781,3 2830,2 2993,9 3442,7 4060,1 4618,3
-20 - - - - - - 4260,9 4829,8
+18 2011,7 2483,3 2890,3 3313,0 - -
+19 2086,7 2579,0 2993,9 3442,7 4060,1 4618,3
+20 - - - - 4260,9 4829,8
 5. Beamte des Schulaufsichtsdienstes
 _____________________________________________________________
 in der Verwendungssgruppe
@@ -3697,13 +3710,17 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40013929","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 115","id":"NOR40035133","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-UNTERABSCHNITT B
-Lehrer
 Dienstzulage gemäß § 58 Abs. 6
 § 115. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volks- und Hauptschulen um 37,5 Euro.
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
+
+## § 115a
+<!-- {"label":"§ 115a","id":"NOR40034651","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+Dienstzulage gemäß § 59 Abs. 3
+§ 115a. Bei Lehrern, die im Schuljahr 2001/2002 in einer Anspruch auf eine Dienstzulage gemäß § 59 Abs. 3 begründenden Verwendung gestanden sind, ist im Falle der ununterbrochenen Fortsetzung dieser Verwendung im folgenden Schuljahr oder in den folgenden Schuljahren Anlage 1 Z 22 BDG 1979 in der bis zum 31. August 2002 geltenden Fassung anzuwenden, wenn es für sie günstiger ist.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12109247","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -5212,10 +5229,10 @@ Werden unterschiedliche Zeiten zusammengezählt, sind zunächst die Zeiten mit d
 § 166. Dem Beamten des Schulaufsichtsdienstes, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage in der Höhe von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind auf das Erreichen der Dienstalterszulage anzuwenden.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40010756","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 167","id":"NOR40034657","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Dienstzulagen
-§ 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
+§ 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Bildung, Wissenschaft und Kultur nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12117458","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5225,11 +5242,11 @@ Dienstzulagen
 (2) § 12a Abs. 5 bis 8 und § 12b sind anzuwenden.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40010759","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 169","id":"NOR40034658","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Betrauung mit Aufgaben der Schulaufsicht
+**Betrauung mit Aufgaben der Schulaufsicht**
 § 169. (1) Ist ein Lehrer vor dem 1. September 1999 mit der Funktion eines Beamten des Schulaufsichtsdienstes betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage ist gleich dem Unterschiedsbetrag zwischen seinem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), auf den er Anspruch hätte, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre. Das gleiche gilt sinngemäß, wenn ein Beamter des Schulaufsichtsdienstes mit der Funktion eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
-(2) Ist ein Lehrer vor dem 1. September 1999 mit der Fachinspektion für einzelne Gegenstände betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage hat sich nach dem Aufgabenkreis des Fachinspektors zu richten und ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung festzusetzen. Die Dienstzulage darf dabei den Unterschiedsbetrag zwischen
+(2) Ist ein Lehrer vor dem 1. September 1999 mit der Fachinspektion für einzelne Gegenstände betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage hat sich nach dem Aufgabenkreis des Fachinspektors zu richten und ist vom zuständigen Bundesminister durch Verordnung festzusetzen. Die Dienstzulage darf dabei den Unterschiedsbetrag zwischen
 - 1. dem Gehalt des Fachinspektors (einschließlich der ruhegenußfähigen Zulagen) und
 - 2. dem Gehalt (einschließlich der ruhegenußfähigen Zulagen), das dem Fachinspektor gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes ernannt worden wäre,
 nicht übersteigen.
@@ -5613,19 +5630,6 @@ ____________________________________________________________________
 (10) Abs. 3 in der Fassung des Art. 47 Abschnitt 47.1 des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft.
 (11) Abs. 3 in der Fassung des Art. 47 Abschnitt 47.2 des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
 
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161468","since":"1988-05-01"} -->
-
-Artikel VI
-(Anm.: Bis 31. 12. 1998: Zu § 42, BGBl. Nr. 54/1956,
-Ab 1. 1. 1999: Zu § 156b, BGBl. Nr. 54/1956)
-(1) Bei Personen, die vor dem 1. Mai 1988 zum Richter ernannt worden sind, gelten, sofern die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 1 bis 3 des Richterdienstgesetzes weiterhin gegeben sind, die übrigen Ernennungserfordernisse des § 26 des Richterdienstgesetzes als erfüllt.
-(2) Richteramtsanwärter, die am 1. Mai 1988 bereits eine zweijährige Rechtspraxis im Sinn des § 26 Abs. 1 des Richterdienstgesetzes zurückgelegt haben, können auch ohne Ausbildung an den im § 9 Abs. 2 des Richterdienstgesetzes aufgezählten Ausbildungsstationen zur Richteramtsprüfung zugelassen werden.
-(3) Der Ausschuß der Rechtsanwaltskammer und die Notariatskammer haben erstmals innerhalb von zwei Monaten nach Inkrafttreten der §§ 9a und 9b des Richterdienstgesetzes Ausfertigungen der in diesen Bestimmungen vorgesehenen Listen an den Präsidenten des Oberlandesgerichtes zu übermitteln.
-(4) Die Funktionsperiode der auf Grund des § 17 des Richterdienstgesetzes in der Fassung vor diesem Bundesgesetz bestellten Richteramtsprüfungskommissionen endet mit 31. Dezember 1990.
-(5) Für die Vergütungen der Prüfungskommissäre einer Ergänzungsprüfung nach § 4 Z 3 des Berufsprüfungs-Anrechnungsgesetzes, BGBl. Nr. 523/1987, gelten § 28 des Rechtsanwaltsprüfungsgesetzes, BGBl. Nr. 556/1985, und die jeweilige Verordnung zu dieser Bestimmung sinngemäß.
-(6) Die Gehaltsstufe und der Vorrückungstermin von Richtern und Staatsanwälten der Gehaltsgruppe III, die bei der Ernennung auf eine der Gehaltsgruppe III zugeordnete Planstelle auf Grund ihrer gemäß § 66 Abs. 3 des Richterdienstgesetzes bzw. § 42 Abs. 6 des Gehaltsgesetzes 1956 für die Vorrückung ermittelten Dienstzeit noch nicht die Gehaltsstufe 9 erreicht hatten und sich am 1. Mai 1988 noch in der Gehaltsgruppe III im Dienststand befinden, bestimmen sich mit Wirksamkeit vom 1. Mai 1988 so, als hätten § 66 Abs. 12 des Richterdienstgesetzes bzw. § 42 Abs. 3 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, bereits zum Zeitpunkt der betreffenden Ernennung gegolten.
-
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161511","since":"1988-09-01"} -->
 
@@ -5652,15 +5656,6 @@ Ab 1. 1. 1999: Zu § 156b, BGBl. Nr. 54/1956)
 (2) § 54 Abs. 3 des Gehaltsgesetzes 1956 ist auch auf Abfertigungen anzuwenden, die der Universitäts(Hochschul)assistent nach § 54 Abs. 2 bis 4 des Gehaltsgesetzes 1956 in der vor dem 1. Oktober 1988 geltenden Fassung erhalten hat.
 (3) Einem Universitäts(Hochschul)assistenten, dessen Vorrückung nach § 49 des Gehaltsgesetzes 1956 in der bis zum Ablauf des 30. September 1988 geltenden Fassung gehemmt war und der nach Art. VI Abs. 3 Z 1 oder nach Art. VI Abs. 3 Z 2 in Verbindung mit Art. VI Abs. 4 in das definitive Dienstverhältnis übergeleitet wird, ist die Zeit der Hemmung mit Wirkung von dem dem Tage der Definitivstellung folgenden Monatsersten anzurechnen.
 
-## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12161627","since":"2002-01-01"} -->
-
-Artikel X
-(1) (Anm.: aufgehoben durch BGBl. I Nr. 6/1999)
-(2) (Anm.: Zu den §§ 55, 59 und 60 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf Überstellungen gemäß Art. V Abs. 2 der 39. Gehaltsgesetz-Novelle und auf Überstellungen gemäß Art. IX Abs. 2 dieses Bundesgesetzes ist § 12a Abs. 9 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß auch die im § 59 Abs. 7 und § 60 Abs. 3 des Gehaltsgesetzes 1956 angeführten Dienstzulagen bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
-(3) (Anm.: Zu § 59 Abs. 13 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf die Berechnung einer allfälligen Dienstzulage nach § 59 Abs. 13 des Gehaltsgesetzes 1956 ist die im Art. V der 39. Gehaltsgesetz-Novelle oder im Art. IX dieses Bundesgesetzes vorgesehene Verminderung des Gehaltes und einer allfälligen Dienstalterszulage nicht anzuwenden.
-(4) (Anm.: Zur Anlage 1 Z 26.2 lit. b BDG 1979, BGBl. Nr. 333)
-
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40013977","since":"2000-12-30"} -->
 
@@ -5672,20 +5667,20 @@ BGBl. Nr. 54/1956)
 (3) Die Ansprüche nach Abs. 1 sind ab 1. Juli 1988 mit jenem Schillingbetrag oder mit jenem Hundertsatz des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu bemessen, mit denen sie für den Juni 1988 zu bemessen waren. Ansprüche nach Abs. 1, die bis zum 1. Juli 1988 nach den individuellen Bezügen bemessen worden sind, sind weiterhin auf diese Weise zu bemessen. An die Stelle des Schillingbetrages tritt für die Zeit ab 1. Jänner 2002 der entsprechende Eurobetrag.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12161388","since":"1985-01-01"} -->
+<!-- {"label":"Art. 13","id":"NOR40034660","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Artikel XIII
-(1) (Anm.: Zu § 48 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Die besoldungsrechtliche Stellung der Hochschullehrer des Dienststandes, die auf Grund des Art. VIII der 2. BDG-Novelle 1984, BGBl. Nr. 550, am 1. Jänner 1985 ordentliche Hochschulprofessoren werden, ist nach Maßgabe des § 48 Abs. 8 des Gehaltsgesetzes 1956 in der bis zum 31. Dezember 1984 geltenden Fassung festzusetzen.
-(2) (Anm.: Zu § 50a des Gehaltsgesetzes 1956, BGBl. Nr. 54) Zeiten, die der ordentliche Hochschulprofessor des Dienststandes als außerordentlicher Hochschulprofessor zurückgelegt hat, sind für das Erreichen der besonderen Dienstalterszulage gemäß § 50a des Gehaltsgesetzes 1956 einer Dienstzeit als ordentlicher Hochschulprofessor gleichzuhalten.
+**Artikel XIII**
+**(Anm.: aus BGBl. Nr. 548/1984, zu § 50a, BGBl. Nr. 54/1956)**
+(Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 119/2002)
+(2) Zeiten, die der ordentliche Hochschulprofessor des Dienststandes als außerordentlicher Hochschulprofessor zurückgelegt hat, sind für das Erreichen der besonderen Dienstalterszulage gemäß § 50a des Gehaltsgesetzes 1956 einer Dienstzeit als ordentlicher Hochschulprofessor gleichzuhalten.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR12161389","since":"1985-01-01"} -->
+<!-- {"label":"Art. 14","id":"NOR40034661","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Artikel XIV
-(1) (Anm.: Zu § 48 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf einen Universitätsassistenten, der in der Zeit vom 1. Jänner 1985 bis zum 31. Dezember 1985 zum außerordentlichen Universitätsprofessor ernannt wird, ist § 48 Abs. 5 des Gehaltsgesetzes 1956 mit der Abweichung anzuwenden, daß an die Stelle von vier Jahren sechs Jahre treten.
-(2) (Anm.: Zu § 48 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Die besoldungsrechtliche Stellung des Beamten, der sowohl am 31. Dezember 1984 als auch am 1. Jänner 1985 außerordentlicher Universitätsprofessor des Dienststandes ist, ist mit Wirkung vom 1. Jänner 1985 um zwei Jahre zu verbessern.
-(3) (Anm.: Zu § 48 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Die besoldungsrechtliche Stellung des Beamten, der sowohl am 31. Dezember 1985 als auch am 1. Jänner 1986 außerordentlicher Universitätsprofessor des Dienststandes ist, ist mit Wirkung vom 1. Jänner 1986 um zwei Jahre zu verbessern.
-(4) (Anm.: Zu den §§ 48 und 50 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Zeiten, die der außerordentliche Universitätsprofessor des Dienststandes vor dem Inkrafttreten dieses Bundesgesetzes in der Gehaltsstufe 14 zugebracht hat, sind
+**Artikel XIV**
+**(Anm.: aus BGBl. Nr. 548/1988, zu den §§ 48 und 50, BGBl. Nr. 54/1956)**
+(Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. I Nr. 119/2002)
+(4) Zeiten, die der außerordentliche Universitätsprofessor des Dienststandes vor dem Inkrafttreten dieses Bundesgesetzes in der Gehaltsstufe 14 zugebracht hat, sind
 - 1. bis zum Ausmaß von zwei Jahren für das Erreichen der Gehaltsstufe 15 und
 - 2. in dem zwei Jahre übersteigenden Ausmaß für das Erreichen der Dienstalterszulage nach § 50 Abs. 2 des Gehaltsgesetzes 1956
 anzurechnen.
