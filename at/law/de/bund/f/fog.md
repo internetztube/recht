@@ -117,11 +117,70 @@ Bedacht zu nehmen.
 **UND BUNDESMUSEEN**
 § 17. Für die dem Bundesminister für Wissenschaft und Forschung unterstehenden wissenschaftlichen Einrichtungen und die Bundesmuseen gelangen neben § 1 die nachstehenden Bestimmungen zur Anwendung.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12120717","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+
+**Geologische Bundesanstalt**
+§ 18. (1) Die Geologische Bundesanstalt ist eine Einrichtung des Bundes. Sie untersteht dem Bundesminister für Wissenschaft und Forschung.
+(2) Ihre Aufgaben umfassen insbesondere:
+- 1. Untersuchungen und Forschung in den Bereichen der Geowissenschaften und der Geotechnik sowie auf dem Gebiet der mineralischen Roh- und Grundstoffe, im besonderen die Durchforschung des Bundesgebietes nach nutzbaren Lagerstätten und die geologische Landesaufnahme,
+- 2. Gutachten und Planungsunterlagen in diesen Bereichen,
+- 3. Sammlung, Bearbeitung und Evidenthaltung der Ergebnisse ihrer Untersuchungen und Forschung sowie Information und Dokumentation über diese Bereiche.
+(3) Die Anstalt hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften sowie auf die Wirtschaftlichkeit der Durchführung ihrer Aufgaben Bedacht zu nehmen.
+(4) Sofern es die Erfüllung der fachlichen Aufgaben für die Bundesverwaltung zuläßt, hat die Anstalt auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereiches Leistungen zu erbringen. Arbeiten für Gebietskörperschaften und Arbeiten, die im öffentlichen Interesse gelegen sind, sind bevorzugt zu behandeln.
+(5) Der geologischen Bundesanstalt kommt insofern Rechtspersönlichkeit zu, als sie berechtigt ist,
+- 1. durch unentgeltliche Rechtsgeschäfte Vermögen und Rechte zu erwerben und hievon zur Erfüllung ihrer Zwecke Gebrauch zu machen;
+- 2. Verträge über die Durchführung von Arbeiten im Auftrag Dritter in sinngemäßer Anwendung des § 15 Abs. 2 bis 4 abzuschließen;
+- 3. Druckwerke, Ton-, Bild- und sonstige Datenträger, Repliken sowie sonstige Artikel, die mit der Tätigkeit der Anstalt in unmittelbarem Zusammenhang stehen, beispielsweise durch Beteiligung an Gesellschaften und Genossenschaften, herzustellen bzw. zu verlegen und zu vertreiben sowie von ihr entwickelte Methoden zu vertreiben;
+- 4. Fachveranstaltungen durchzuführen;
+- 5. mit Genehmigung des Bundesministers für Wissenschaft und Forschung die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen, deren Zweck ihren Aufgaben (Abs. 2) entspricht, zu erwerben.
+(6) § 31 Abs. 3 und 4 sowie § 31a Abs. 2 bis 8 gelten sinngemäß.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12120718","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+
+§ 19. (1) Der Bundesminister für Wissenschaft und Forschung hat unbeschadet des § 5 des Bundesministeriengesetzes im Sinne des § 18 dieses Bundesgesetzes für die Geologische Bundesanstalt eine Anstaltsordnung zu erlassen.
+(2) Die Anstaltsordnung hat insbesondere nähere Bestimmungen zu enthalten über:
+- 1. die organisatorische Gliederung der Anstalt,
+- 2. die nähere Regelung für den Dienstbetrieb sowie für die Inanspruchnahme der Leistungen der Anstalt,
+- 3. die Erstellung von Arbeitsprogrammen und Tätigkeitsberichten,
+- 4. die Zusammenarbeit der Anstalt mit anderen Bundesdienststellen.
+(3) Für die Bestellung des Leiters der Geologischen Bundesanstalt gilt das Ausschreibungsgesetz, BGBl. Nr. 85/1989.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12120719","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+
+§ 20. (1) Die Höhe der für die Inanspruchnahme der Tätigkeit der Anstalt zu entrichtenden Entgelte ist nach dem Grundsatz der Kostendeckung in einem Anstaltstarif im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen, wobei in Fällen, in denen die Anstaltstätigkeit überwiegend im öffentlichen Interesse liegt, die Ermäßigung oder Erlassung des Entgelts vorgesehen werden kann.
+(2) (Anm.: aufgehoben durch BGBl. Nr. 663/1989.)
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12120720","since":"1981-07-25"} -->
 
 § 21. (1) Die Bestimmungen des Lagerstättengesetzes, BGBl. Nr. 246/1947, bleiben unberührt.
 (2) Die Bestimmungen der Allerhöchsten Entschließung vom 15. November 1849 betreffend die Einrichtung einer Geologischen Reichsanstalt treten mit Inkrafttreten dieses Bundesgesetzes außer Kraft. Das der Geologischen Bundesanstalt angeschlossene Museum ist vom Naturhistorischen Museum zu übernehmen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12120721","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+
+**Zentralanstalt für Meteorologie und Geodynamik**
+§ 22. (1) Die Zentralanstalt für Meteorologie und Geodynamik ist eine Einrichtung des Bundes. Sie untersteht dem Bundesminister für Wissenschaft und Forschung.
+(2) Ihre Aufgaben umfassen insbesondere:
+- 1. Führung eines meteorologischen Dienstes insbesondere für synoptische, klimatologische und aerologische Zwecke, einschließlich des Betriebes von entsprechenden Observatorien, Laboratorien, Meßnetzen, von geeigneten Einrichtungen zur Beobachtung der freien Atmosphäre und des Empfangs sowie der Verarbeitung von Satellitendaten;
+- 2. Führung eines geophysikalischen Dienstes insbesondere für seismische, erdmagnetische, gravimetrische und geoelektrische Zwecke, einschließlich des Betriebes von entsprechenden Observatorien, Laboratorien und Meßnetzen;
+- 3. Behandlung einschlägiger meteorologischer und geophysikalischer Fragen des Umweltschutzes;
+- 4. Arbeiten zur klimatologischen und geophysikalischen Landesaufnahme Österreichs;
+- 5. Forschung im gesamten Bereich der Meteorologie und Geophysik einschließlich ihrer Randgebiete,
+- 6. Auskunfts-, Gutachter- und Beratungstätigkeit für die Bundesverwaltung, Gebietskörperschaften und sonstige natürliche und juristische Personen;
+- 7. Förderung der interdisziplinären Zusammenarbeit von Meteorologie und Geophysik mit anderen wissenschaftlichen Fachgebieten;
+- 8. Sammlung, Bearbeitung und Evidenzhaltung der Ergebnisse meteorologischer und geophysikalischer Untersuchungen und Beobachtungen für das gesamte Bundesgebiet sowie Information und Dokumentation in allen Bereichen. Diesbezügliches Datenmaterial ist der Zentralanstalt auf Verlangen von Bundesdienststellen kostenlos zur Verfügung zu stellen.
+(3) Die Anstalt hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften sowie auf die Wirtschaftlichkeit der Durchführung ihrer Aufgaben Bedacht zu nehmen.
+(4) Sofern es die Erfüllung der fachlichen Aufgaben für die Bundesverwaltung zuläßt, hat die Anstalt auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereiches Leistungen zu erbringen. Arbeiten für Gebietskörperschaften und Arbeiten, die im öffentlichen Interesse gelegen sind, sind bevorzugt zu behandeln.
+(5) § 2 des Bundesgesetzes vom 22. Oktober 1947 über die Durchforschung des Bundesgebietes nach nutzbaren Mineralien (Lagerstättengesetz), BGBl. Nr. 246, gilt sinngemäß.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12120722","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+
+§ 23. § 18 Abs. 5 und 6 sowie §§ 19 und 20 gelten sinngemäß.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12120723","since":"1981-07-25"} -->
@@ -208,6 +267,13 @@ Ein sechstes Mitglied ist vom Bundesminister für Wissenschaft und Forschung aus
 **und Forschung und der Bundesmuseen**
 § 33. (1) Die Bibliotheken der Einrichtungen gemäß §§ 17 bis 32 haben bei Wahrnehmung ihrer Aufgaben auf die Koordination und Zusammenarbeit mit anderen Bibliotheken unter Berücksichtigung der Bedürfnisse der Wissenschaft und Forschung sowie der Öffentlichkeit zu achten.
 (2) Für die in Abs. 1 genannten Bibliotheken ist unter sinngemäßer Anwendung des § 88 Abs. 1 und 2 sowie des § 115 Abs. 3 des Universitäts-Organisationsgesetzes vom Bundesminister für Wissenschaft und Forschung eine Bibliotheksordnung und vom Leiter der Bibliothek eine Benützungsordnung zu erlassen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12120735","since":"1990-01-01"} -->
+
+**Datenschutz im wissenschaftlichen Bibliotheks-,**
+**Dokumentations- und Informationswesens des Bundes**
+§ 34. Daten, die in Wahrnehmung ihrer Aufgaben gemäß § 28 Abs. 3 Z 2 und 6 notwendig sind, dürfen für nicht gewinngerichtete Zwecke von der Österreichischen Nationalbibliothek im automationsunterstützten Datenverkehr ermittelt, verarbeitet, übermittelt und veröffentlicht werden. Das gleiche gilt für die Ermittlung und Verarbeitung von Daten, die zur Wahrnehmung dieser Aufgaben erforderlich sind, durch Einrichtungen des Bibliotheks-, Dokumentations- und Informationswesens sowie für ihre Übermittlung an die Österreichische Nationalbibliothek. Personenbezogene Daten über die Benützer dürfen nicht übermittelt werden, außer an die Österreichische Nationalbibliothek zur sinngemäßen Anwendung des § 7 Abs. 1 Z 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978 in der jeweils geltenden Fassung. Das Auskunftsrecht gemäß §§ 11 und 25 des Datenschutzgesetzes, BGBl. Nr. 565/1978 in der jeweils geltenden Fassung, erstreckt sich nicht auf die Übermittlung von Daten durch die Österreichische Nationalbibliothek, die Benützer betreffen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12120736","since":"1981-07-25"} -->
