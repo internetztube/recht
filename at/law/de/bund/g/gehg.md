@@ -34,7 +34,8 @@ Besoldungsrechtliche Einteilung der Beamten
 - 5. Beamte des Schulaufsichtsdienstes,
 - 6. Wachebeamte,
 - 7. Berufsoffiziere und zeitverpflichtete Soldaten,
-- 8. Beamte der Post- und Telegraphenverwaltung.
+- 8. Beamte der Post- und Telegraphenverwaltung,
+- 9. Beamte des Krankenpflegedienstes.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12096520","since":"1972-12-01","amended_by":"BGBl. Nr. 318/1973"} -->
@@ -186,7 +187,7 @@ Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, a
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
 (2) Für die Ermittlung des in der neuen Besoldungs- oder Verwendungsgruppe gebührenden Gehaltes werden die nachstehenden Besoldungs- und Verwendungsgruppen wie folgt zusammengefaßt:
 - 1. Verwendungsgruppen B, C, D, E, P 1 bis P 5, L 2b, L 3, W 1 bis
-W 3, H 2 bis H 4 und PT 1 bis PT 9;
+W 3, H 2 bis H 4, PT 1 bis PT 9 und K 1 bis K 6;
 - 2. Verwendungsgruppen L 2a;
 - 3. Verwendungsgruppen A, L PA, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte und Universitäts(Hochschul)assistenten.
 (3) Wird ein Beamter aus einer Besoldungs- oder Verwendungsgruppe in eine gleichwertige oder höhere Besoldungs- oder Verwendungsgruppe derselben Ziffer des Abs. 2 überstellt,so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte.
@@ -204,7 +205,8 @@ gemäß Abs. 2 Z I I
 1 3 I in den übrigen Fällen 6
 2 3 I mit abgeschlossenem Hochschulstudium 2
 2 3 I in den übrigen Fällen 4
-(5) Erfüllt ein Beamter das im Abs. 4 angeführte Erfordernis des abgeschlossenen Hochschulstudiums erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten
+(5) Erfüllt ein Beamter das im Abs. 4 angeführte
+Erfordernis des abgeschlossenen Hochschulstudiums erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten
 Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
 (6) Wird ein Beamter in eine niedrigere Verwendungsgruppe überstellt, so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben hätte, wenn er die in der bisherigen Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der niedrigeren Verwendungsgruppe zurückgelegt hätte.
 (7) Ist ein Beamter in eine höhere Besoldungs- oder Verwendungsgruppe überstellt worden und wird er nachher in eine niedrigere Verwendungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Verwendungsgruppe in der Verwendungsgruppe geblieben wäre, aus der er in die höhere Besoldungs- oder Verwendungsgruppe überstellt worden ist.
@@ -2284,18 +2286,64 @@ gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem Arb
 <!-- {"label":"§ 83","id":"NOR12105539","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
 ABSCHNITT X
-Übergangs- und Schlußbestimmungen
----------------------------------
-§ 83. (Anm.: Gegenstandslos)
+Beamte des Krankenpflegedienstes
+Anwendungsbereich
+§ 83. Dieser Abschnitt ist auf die Besoldungsgruppe der Beamten des Krankenpflegedienstes anzuwenden.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12105540","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-§ 84. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 124/1965)
+Gehalt
+§ 84. (1) Das Gehalt des Beamten des Krankenpflegedienstes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
+---------------------------------------------------------------------
+in der Verwendungsgruppe
+in der
+Gehalts- K 6 K 5 K 4 K 3 K 2 K 1
+stufe Schilling
+---------------------------------------------------------------------
+1 13 457 14 747 15 190 17 784 16 154 18 047
+2 13 724 15 148 15 605 18 271 16 628 18 580
+3 13 989 15 551 16 021 18 759 17 102 19 111
+4 14 257 15 954 16 436 19 246 17 577 19 641
+5 14 524 16 356 16 851 19 734 18 052 20 173
+6 14 791 16 759 17 266 20 222 19 029 21 268
+7 15 058 17 161 17 681 20 710 20 008 22 363
+8 15 398 17 679 18 214 21 337 20 986 23 459
+9 15 739 18 196 18 747 21 964 21 964 24 555
+10 16 080 18 714 19 281 22 590 22 942 25 650
+11 16 421 19 231 19 814 23 218 23 920 26 746
+12 16 762 19 749 20 349 23 844 24 898 27 841
+13 17 102 20 266 20 881 24 470 25 877 28 936
+14 17 443 20 913 21 549 25 254 26 854 30 032
+15 17 784 21 560 22 215 26 039 27 833 31 128
+16 18 125 22 207 22 882 26 822 28 810 32 223
+17 18 467 22 853 23 549 27 606 29 789 33 319
+18 18 807 23 501 24 216 28 390 30 767 34 414
+19 19 148 24 148 24 882 29 172 31 745 35 509
+20 19 489 24 794 25 549 29 956 32 723 36 604
+(2) Das Gehalt beginnt mit der Gehaltsstufe 1.
+
+## § 84a
+<!-- {"label":"§ 84a","id":"NOR12105541","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+Dienstalterszulage
+§ 84a. Dem Beamten des Krankenpflegedienstes gebührt nach zwei Jahren, die er in der höchsten Gehaltsstufe seiner Verwendungsgruppe verbracht hat, eine ruhegenußfähige Dienstalterszulage im Ausmaß eines Vorrückungsbetrages seiner Verwendungsgruppe. Die Dienstalterszulage erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das Ausmaß von zweieinhalb Vorrückungsbeträgen seiner Verwendungsgruppe. Die §§ 8 und 10 sind auf die Zeiträume von zwei und vier Jahren anzuwenden.
+
+## § 84b
+<!-- {"label":"§ 84b","id":"NOR12105542","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+Pflegedienst-Chargenzulage
+§ 84b. (1) Beamten des Krankenpflegedienstes gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen eine ruhegenußfähige Pflegedienst-Chargenzulage.
+(2) Die Pflegedienst-Chargenzulage beträgt monatlich
+- 1. für Stationsschwestern (Stationspfleger) und Stationsassistenten 1 920 S,
+- 2. für Oberschwestern (Oberpfleger), Lehrhebammen und Medizinischtechnische Oberassistentinnen (Medizinisch-technische Oberassistenten) 2 471 S,
+- 3. für Oberinnen (Pflegevorsteher) und Leitende medizinischtechnische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 3 020 S.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12105544","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
+ABSCHNITT XI
+Übergangs- und Schlußbestimmungen
 § 85. Zulagen, auf die ein Beamter am 13. März 1938 auf Grund des § 14 des Gehaltsgesetzes 1927, BGBl. Nr. 105/1928, Anspruch hatte, gebühren ihm neben dem Monatsbezug in gleicher Höhe mit der Maßgabe weiter, daß die Schillingbeträge als Schillingbeträge im Sinne des Schillinggesetzes, StGBl. Nr. 231/1945, zu gelten haben. Die Bestimmungen der §§ 6, 7, 13, 14, 21, 22, 23 und 27 sind sinngemäß anzuwenden.
 
 ## § 85a
