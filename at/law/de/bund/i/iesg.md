@@ -62,6 +62,17 @@ Der jeweilige Grenzbetrag ist um die, vom Arbeitgeber bzw. der Masse auf den Ein
 - 3. Gesellschafter, denen ein beherrschender Einfluß auf die Gesellschaft zusteht, auch wenn dieser Einfluß ausschließlich oder teilweise auf der treuhändigen Verfügung von Gesellschaftsanteilen Dritter beruht oder durch treuhändige Weitergabe von Gesellschaftsanteilen ausgeübt wird;
 - 4. Personen, die nach § 66a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, in der jeweils geltenden Fassung der Arbeitslosenversicherungspflicht unterliegen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR12098251","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+§ 1a. (1) Insolvenz-Ausfallgeld gebührt auch für eine Abfertigung, wenn der Arbeitgeber auf Grund eines Urteiles, in dem die Prüfung ergab, daß sich seine persönliche Wirtschaftslage derart verschlechtert hat, daß ihm die Erfüllung der Zahlung der Abfertigung zum Teil oder zur Gänze billigerweise nicht zugemutet werden kann, gemäß § 23 Abs. 2 des Angestelltengesetzes (AngG), BGBl. Nr. 292/1921, oder des § 22 Abs. 2 des Gutsangestelltengesetzes, BGBl. Nr. 538/1923, in der jeweils geltenden Fassung, oder einer anderen gleichartigen österreichischen Rechtsvorschrift von der Zahlung einer Abfertigung zum Teil oder zur Gänze befreit wurde.
+(2) Der Anspruch auf Insolvenz-Ausfallgeld umfaßt den Teil der Abfertigung, den der Arbeitgeber im Sinne des Abs. 1 dem Anspruchsberechtigten nicht ausbezahlen muß, und die dem Arbeitnehmer diesbezüglich erwachsenen tarifmäßigen Verfahrenskosten und Barauslagen sowie die von ihm zu ersetzenden Prozeßkosten.
+(3) Im übrigen gelten die Bestimmungen dieses Bundesgesetzes mit der Maßgabe, daß
+- 1. das Vorliegen eines Insolvenztatbestandes im Sinne des § 1 Abs. 1 nicht erforderlich ist,
+- 2. für das Verfahren das Bundesamt für Soziales und Behindertenwesen zuständig ist, in dessen Sprengel sich das Gericht befindet, das das Urteil in erster Instanz erlassen hat,
+- 3. die Antragsfrist gemäß § 6 Abs. 1 mit der Zustellung des dem Anspruchsberechtigten gegenüber rechtskräftig gewordenen Urteiles zu laufen beginnt und
+- 4. ein Übergang des Anspruches (§ 11) nicht stattfindet.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12098252","since":"1987-01-01","amended_by":"BGBl. Nr. 395/1986"} -->
 
@@ -95,12 +106,73 @@ gebührt Insolvenz-Ausfallgeld auch für gesicherte Ansprüche (§ 1 Abs. 2) fü
 (5) Besteht bereits Anspruch auf Zahlung eines Ruhegenusses nach § 2 Z 2 BPG, so gebührt abweichend von der Regelung im Abs. 1 für Ansprüche ab dem im Abs. 4 zweiter Satz genannten Zeitpunkt (Stichtag) unbeschadet weiterer Ansprüche als Insolvenz-Ausfallgeld eine einmalige Zahlung in der Höhe von 24 Monatsbeträgen. Besteht am Stichtag noch kein Anspruch auf Zahlung eines Ruhegenusses nach § 2 Z 2 BPG, so gebührt bei Erfüllung der Voraussetzungen des § 7 Abs. 1 und Abs. 2 BPG gleichfalls als Insolvenz-Ausfallgeld eine einmalige Zahlung von 24 Monatsbeträgen; diese Zahlung ist aus dem Unverfallbarkeitsbetrag (§ 7 Abs. 3 Z 1 BPG) zum Stichtag zu ermitteln. Diese Regelung gilt auch dann, wenn ein Arbeitnehmer bei Beendigung des Arbeitsverhältnisses im Zuge der Insolvenz die Übertragung unverfallbarer Anwartschaften gemäß § 7 Abs. 3 Z 1 bis 3 BPG oder die Abfindung unverfallbarer Anwartschaften gemäß § 7 Abs. 6 BPG geltend macht. Ansprüche nach Abs. 1 bis 3 bleiben davon unberührt.
 (6) Besteht am Stichtag (Abs. 5) Anspruch auf Zahlung eines Ruhegenusses, der nicht dem Betriebspensionsgesetz unterliegt, gebührt unbeschadet weiterer Ansprüche eine einmalige Zahlung von zwölf Monatsbeträgen. Abs. 1 bis 3 bleiben davon unberührt.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12098254","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Vorschußzahlung
+§ 4. In berücksichtigungswürdigen Fällen hat das Bundesamt für Soziales und Behindertenwesen dem Anspruchsberechtigten einen Vorschuß auf das Insolvenz-Ausfallgeld zu gewähren, wenn der Anspruch auf Insolvenz-Ausfallgeld glaubhaft gemacht worden ist. Bei der Festsetzung der Höhe des Vorschusses ist auf die Höhe des zu erwartenden Insolvenz-Ausfallgeldes Bedacht zu nehmen. Bei der Gewährung des Vorschusses ist der Anspruch auf Zinsen außer Betracht zu lassen. Der Vorschuß ist auf das Insolvenz-Ausfallgeld anzurechnen. Wird ein Vorschuß gewährt, so ist dem Anspruchsberechtigten darüber eine Mitteilung auszustellen. § 7 Abs. 4 findet sinngemäß Anwendung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12098255","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Zuständigkeit
+§ 5. (1) Für das Verfahren nach diesem Bundesgesetz ist das Bundesamt für Soziales und Behindertenwesen zuständig, in dessen Sprengel sich das Gericht befindet, das den Konkurs eröffnet oder den Beschluß nach § 1 Abs. 1 Z 1 bis 7 gefaßt hat.
+(2) Hat ein ausländisches Gericht eine Entscheidung im Sinne des § 1 Abs. 1 getroffen, die im Inland anerkannt wird, so ist das Bundesamt für Soziales und Behindertenwesen in Wien zuständig.
+(3) Der Antrag auf Insolvenz-Ausfallgeld kann bei jedem Bundesamt für Soziales und Behindertenwesen eingebracht werden. Sofern es sich nicht um ein Bundesamt für Soziales und Behindertenwesen nach Abs. 1 oder 2 handelt, ist der Antrag dem zur Entscheidung zuständigen Bundesamt für Soziales und Behindertenwesen unverzüglich zu übersenden. Wird der Antrag beim Konkursgericht bzw. Ausgleichsgericht (§ 104 Abs. 1 KO bzw. § 76 Abs. 1 AO) eingebracht, so ist der Antrag als an das zuständige Bundesamt für Soziales und Behindertenwesen gerichtet anzusehen.
+(4) Das gemäß Abs. 1 oder 2 zuständige Bundesamt für Soziales und Behindertenwesen und der Insolvenz-Ausfallgeld-Fonds sind ermächtigt, im Zuge des Verfahrens nach diesem Bundesgesetz anfallende Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, zum Zweck des automationsunterstützten Datenverkehrs zu ermitteln und zu verarbeiten. Daten im vorstehenden Sinn sind Name und Anschrift des Anspruchsberechtigten, im Falle einer Rechtsvertretung die des Rechtsvertreters, Name bzw. Firmenbezeichnung des Arbeitgebers samt Anschrift einschließlich der Angabe der Wirtschaftsklasse, die Bezeichnung des Gerichtes und der Insolvenz nach § 1 Abs. 1 samt Aktenzeichen, die Ansprüche einschließlich ihrer zeitlichen Lagerung und arbeitsrechtlichen Qualifikation, für die Insolvenz-Ausfallgeld beantragt wird, der als Insolvenz-Ausfallgeld zugesprochene Betrag einschließlich dessen insolvenzrechtlichen Ranges und allfällige bereits zuerkannte Vorschüsse hierauf sowie bei Berücksichtigung von Pfändungen nach § 7 Abs. 6 bzw. § 8 Abs. 1 und von Vorschußrückzahlungen nach § 16 Abs. 2 und 4 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, in der jeweils geltenden Fassung, die Anschrift bzw. Bezeichnung des betreibenden Gläubigers bzw. die Bezeichnung der regionalen Geschäftsstelle des Arbeitsmarktservice und die errechneten Beträge sowie bei Pfändungen auch Bezeichnung und Aktenzeichen des Gerichtes.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12098256","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Antrag
+§ 6. (1) Der Antrag auf Insolvenz-Ausfallgeld ist bei sonstigem Ausschluß binnen sechs Monaten ab Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. binnen sechs Monaten ab Kenntnis von dem Beschluß nach § 1 Abs. 1 Z 3 bis 7 zu stellen. Diese Frist beginnt neuerlich zu laufen, wenn
+- 1. der Anschlußkonkurs eröffnet wird;
+- 2. das Ausgleichsverfahren nach § 69 Abs. 1 AO eingestellt wird;
+- 3. das Arbeitsverhältnis nach Ablauf der Frist nach dem ersten Satz endet, mit dessen Ende, im Fall des § 3 Abs. 3a mit dem rechtzeitigen Wiederantritt des Arbeitsverhältnisses bzw., wenn dieses nicht mehr angetreten werden kann, mit dem Ende des Arbeitsverhältnisses;
+- 3a. das Arbeitsverhältnis, für welches Anspruch auf laufendes Entgelt nach Maßgabe des § 1 Abs. 3 Z 3a gebührt, gelöst wurde, ab dem Austritt aus diesem Arbeitsverhältnis;
+- 4. hinsichtlich von Ansprüchen nach § 1 Abs. 2 ein Gerichtsverfahren bis längstens zum Ablauf der Frist nach dem ersten Satz anhängig gemacht wird, mit der rechtskräftigen Beendigung dieses Verfahrens bzw. hinsichtlich von Ansprüchen im Sinne des § 7 Abs. 7 mit der Zustellung der Klage an den Arbeitnehmer;
+- 5. der Anspruchsberechtigte vor Ablauf der Frist nach dem ersten Satz stirbt;
+- 6. Kosten nach Ablauf der Frist nach dem ersten Satz entstehen bzw. festgestellt werden, hinsichtlich des Antrages auf diese Kosten.
+Ist der Antrag auf Insolvenz-Ausfallgeld nach Ablauf der in Frage kommenden vorstehenden Frist gestellt worden, so sind von Amts wegen die Rechtsfolgen der Fristversäumung bei Vorliegen von berücksichtigungswürdigen Gründen nachzusehen.
+Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehmer billigerweise die Kenntnis von der Eröffnung des Insolvenzverfahrens nach § 1 Abs. 1 nicht zugemutet werden konnte oder ihm die betragsmäßige Angabe seiner Ansprüche nicht rechtzeitig möglich war. Eine solche Nachsicht ist nicht mehr möglich, wenn seit der Eröffnung des Insolvenzverfahrens bzw. seit dem Beschluß nach § 1 Abs. 1 Z 3 bis 7 mehr als drei Jahre verstrichen sind.
+(2) Der Antrag ist vom Anspruchsberechtigten oder seinem gesetzlichen Vertreter schriftlich zu stellen. In ihm sind der Betrag der Forderung und die Tatsachen, auf die sie sich gründet, anzugeben, die Beweismittel, die zum Nachweis der behaupteten Forderung beigebracht werden, zu bezeichnen und bei Forderungen, über die ein Rechtsstreit anhängig war oder ist, auch das Prozeßgericht und das Aktenzeichen anzugeben und ein allenfalls vorhandener Exekutionstitel anzuschließen. Wenn der Konkurs eröffnet wurde und der gesicherte Anspruch Gegenstand der Anmeldung ist, sind ein Stück der mit dem gerichtlichen Eingangsvermerk versehenen Forderungsanmeldung (§ 103 KO) und Abschriften der ihr angeschlossenen Urkunden beizufügen.
+(3) Das Bundesamt für Soziales und Behindertenwesen hat die Forderungen in ein Verzeichnis einzutragen (Forderungsverzeichnis). Die Forderungen sind nur dann gruppenweise entsprechend den Vorschriften der Konkursordnung zu verzeichnen, wenn ein Konkursverfahren anhängig ist. Das Forderungsverzeichnis ist dem Arbeitgeber, bei Anhängigkeit eines Konkursverfahrens dem Masseverwalter, in zweifacher Ausfertigung zuzustellen. Dem Masseverwalter sind überdies die Anträge und ihre Beilagen zu übersenden, soweit sie sich auf Forderungen beziehen, die nicht Gegenstand der Anmeldung (§ 103 KO) sind.
+(4) Ist ein Konkursverfahren nicht anhängig, so hat der Arbeitgeber binnen 14 Tagen ab eigenhändiger Zustellung einer Aufforderung des Bundesamtes für Soziales und Behindertenwesen oder des Gerichts zu jeder Forderung eine bestimmte Erklärung über ihre Richtigkeit und Höhe nach Maßgabe des § 3 Abs. 4 erster Satz abzugeben; Vorbehalte sind unzulässig. Dem Arbeitgeber ist hiezu auf sein Verlangen Einsicht in die Anträge und ihre Beilagen zu gewähren.
+(5) Ist ein Konkursverfahren anhängig, so hat der Masseverwalter die Erklärung nach Abs. 4 abzugeben. Die Erklärungsfrist kann auf Antrag des Masseverwalters verlängert werden, wenn die zur Überprüfung notwendigen Aufzeichnungen des Gemeinschuldners nicht vorhanden oder mangelhaft sind oder sonst die Abgabe der Erklärung binnen 14 Tagen unzumutbar ist. Soweit die Forderung Gegenstand der Anmeldung ist, tritt an die Stelle der befristeten Erklärung nach Abs. 4 die unverzügliche Übersendung eines Auszugs (einer Abschrift) aus dem Anmeldeverzeichnis (§ 108 KO) durch den Masseverwalter.
+(6) Die Abs. 2 bis 5 sind bei Anhängigkeit eines Ausgleichsverfahrens sinngemäß anzuwenden; an die Stelle des Masseverwalters tritt der Ausgleichsverwalter.
+(7) Wird Insolvenz-Ausfallgeld auf Grund eines Beschlusses gemäß § 1 Abs. 1 Z 4, 6 oder 7 begehrt, so sind die Abs. 3 und 4 nicht anzuwenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12098257","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Entscheidung und Auszahlung
+§ 7. (1) Das Bundesamt für Soziales und Behindertenwesen ist bei der Beurteilung des Vorliegens eines gesicherten Anspruches an die hierüber ergangenen gerichtlichen Entscheidungen gebunden, die gegenüber dem Antragsteller rechtskräftig geworden sind. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt wurde, sofern diese Gerichtsentscheidung vor weniger als sechs Monaten vor Eröffnung des Konkurses oder vor Erlassung eines nach § 1 Abs. 1 gleichzuhaltenden Gerichtsbeschlusses rechtskräftig geworden ist. Soweit der dritte Satz des § 6 Abs. 5 anzuwenden ist, hat das Bundesamt für Soziales und Behindertenwesen dem Antrag ohne weitere Prüfung insoweit stattzugeben, als nach dem übersendeten Auszug (Abschrift) des Anmeldungsverzeichnisses der gesicherte Anspruch im Konkurs oder im Ausgleichsverfahren festgestellt ist, es sei denn, daß die gerichtliche Feststellung auf einer nicht bindenden gerichtlichen Entscheidung im Sinne des zweiten Satzes beruht. Im übrigen sind die §§ 45 bis 55 AVG anzuwenden. Zur Ermittlung des Nettoanspruches nach § 3 Abs. 4 erster Satz ist das Bundesamt für Soziales und Behindertenwesen berechtigt, einen Steuerberater heranzuziehen, wenn hiezu der Arbeitgeber nach § 6 Abs. 4 nicht in der Lage ist. Durch den fristgerechten Antrag (§ 6 Abs. 1) werden Verjährungs- und Verfallfristen unterbrochen.
+(2) Das Bundesamt für Soziales und Behindertenwesen hat über Anträge auf Insolvenz-Ausfallgeld mit schriftlichem Bescheid abzusprechen. Es hat über die abzuweisenden und über die zuzuerkennenden Ansprüche gesonderte Bescheide zu erlassen. Hiebei sind die zuzuerkennenden Einzelbeträge auf volle Schillingbeträge zu runden, derart, daß Beträge unter 50 Groschen vernachlässigt und Beträge von 50 Groschen und mehr auf einen vollen Schilling ergänzt werden.
+(3) Ausfertigungen, die im Wege elektronischer Datenverarbeitungsanlagen oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+(4) Das Bundesamt für Soziales und Behindertenwesen hat Ausfertigungen der Bescheide, tunlichst gesammelt, dem Arbeitgeber (ehemaligen Arbeitgeber), im Falle der Anhängigkeit eines Konkursverfahrens jedoch dem Masseverwalter zuzustellen. Im Falle der Zuerkennung von Insolvenz-Ausfallgeld sind Bescheidausfertigungen auch dem Insolvenz-Ausfallgeld-Fonds und der Finanzprokuratur zu übermitteln.
+(5) Zahlungen sind dem Anspruchsberechtigten, sofern er handlungsunfähig ist, seinem gesetzlichen Vertreter, auf postalischem Weg zu leisten. Auf Antrag des Anspruchsberechtigten sind Zahlungen auf ein von ihm oder seinem ausgewiesenen bevollmächtigten Vertreter im Antrag angegebenes Scheckkonto der Österreichischen Postsparkasse oder auf ein Girokonto bei einem anderen inländischen Kreditinstitut zu überweisen.
+(6) Im Falle der Pfändung, Verpfändung oder Übertragung der gesicherten Ansprüche sind die entsprechenden Teilbeträge des Insolvenz-Ausfallgeldes bzw. des Vorschusses hierauf dem Berechtigten zu zahlen, sofern die diesbezüglichen Urkunden oder gerichtlichen Entscheidungen dem Bundesamt für Soziales und Behindertenwesen vor der Erlassung des Bescheides nach Abs. 2 bzw. vor der Ausstellung der Mitteilung nach § 4 vorgelegt werden. § 8 Abs. 1 ist sinngemäß anzuwenden.
+(6a) Wurde der Anspruch auf laufendes Entgelt oder Insolvenz-Ausfallgeld für den Gläubiger oder Zessionar erkennbar zur Vorfinanzierung des Entgelts gepfändet, verpfändet oder übertragen, so ist die Pfändung, Verpfändung oder Übertragung gegenüber dem Insolvenz-Ausfallgeld-Fonds rechtsunwirksam, soweit sie einen Zeitraum von mehr als drei Monaten betrifft.
+(7) Ist der Arbeitnehmer auf Grund eines Urteiles nach § 30 Abs. 1 Z 1 KO verpflichtet, erhaltene Zahlungen für Ansprüche aus dem Arbeitsverhältnis zurückzuerstatten, so geht diese Verpflichtung mit der rechtzeitigen Beantragung von Insolvenz-Ausfallgeld (§ 6 Abs. 1) auf den Insolvenz-Ausfallgeld-Fonds im Ausmaß des zuzuerkennenden Insolvenz-Ausfallgeldes über.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12098258","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Pfändung, Verpfändung und Übertragung
+§ 8. (1) Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Ansprüche auf Insolvenz-Ausfallgeld übertragen, verpfändet und gepfändet werden können.
+(2) Im Fall der Pfändung, Verpfändung bzw. Übertragung gemäß Abs. 1, bei denen der Insolvenz-Ausfall-Fonds Drittschuldner ist, sind die diesbezüglichen Urkunden oder gerichtlichen Entscheidungen dem nach § 5 Abs. 1 oder 2 zuständigen Bundesamt für Soziales und Behindertenwesen als anweisende Behörde im Sinne des § 295 der Exekutionsordnung zuzustellen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12098259","since":"1984-01-01","amended_by":"BGBl. Nr. 613/1983"} -->
 
 Widerruf und Rückforderung
 § 9. (1) Sofern der Bezug von Insolvenz-Ausfallgeld oder einem Vorschuß darauf durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt wurde oder der Empfänger erkennen mußte, daß die Zahlung nicht oder nicht in dieser Höhe gebührte, ist die zu Unrecht bezogene Leistung mit Bescheid zu widerrufen und rückzufordern.
 (2) Ausfertigungen der Bescheide nach Abs. 1 sind auch dem Arbeitgeber (ehemaligen Arbeitgeber), im Falle eines Konkursverfahrens dem Masseverwalter, und dem Insolvenz-Ausfallgeld-Fonds sowie der Finanzprokuratur zuzustellen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12098260","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+§ 10. Bei Streit über den Anspruch auf Insolvenz-Ausfallgeld oder einen Vorschuß auf dieses sind die Bestimmungen des Arbeits- und Sozialgerichtsgesetzes sinngemäß anzuwenden. Dabei tritt an die Stelle des Versicherungsträgers das Bundesamt für Soziales und Behindertenwesen, das den Bescheid erlassen hat oder zu erlassen hätte. Die Gerichte erster Instanz haben den § 7 Abs. 4 sinngemäß anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12098261","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
@@ -127,6 +199,22 @@ Aufbringung der Mittel und Deckung des Aufwandes
 (4) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs. 1 Z 5 gelten die §§ 62 und 63 AlVG sinngemäß. Der Zuschlag ist auf ein Konto des Insolvenz-Ausfallgeld-Fonds (§ 13 Abs. 6) abzuführen.
 (5) Die Mittel des Insolvenz-Ausfallgeld-Fonds gemäß Abs. 1 Z 1 bis 5 sind für den Aufwand gemäß § 12 Abs. 1 zweckgebunden.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12098263","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Insolvenz-Ausfallgeld-Fonds
+§ 13. (1) Die Mittel gemäß § 12 Abs. 1 sind einem Insolvenz-Ausfallgeld-Fonds (im folgenden „Fonds'' bezeichnet) zuzuführen. Dieser Fonds wird beim Bundesministerium für soziale Verwaltung eingerichtet und besitzt Rechtspersönlichkeit. Der Fonds wird vom Bundesminister für soziale Verwaltung vertreten. Überträgt der Bundesminister für soziale Verwaltung die Verwaltung des Fonds durch Geschäftsordnung an Bundesdienststellen, so hat der Fonds dem Bund den dadurch entstehenden Verwaltungsaufwand jährlich im nachhinein zu vergüten. Die Vergütung wird mit dem 14fachen Jahresbezug eines Beamten der Allgemeinen Verwaltung der Dienstklasse V, Gehaltsstufe 2, einschließlich der Verwaltungsdienstzulage, festgesetzt.
+(2) Der Fonds hat für jedes Geschäftsjahr (Kalenderjahr) einen Voranschlag und ein Bilanz zu erstellen sowie einen Geschäftsbericht zu verfassen. Der Voranschlag muß jeweils bis zum 30. Juni des dem Geschäftsjahr vorangehenden Kalenderjahres, die Bilanz und der Geschäftsbericht bis 30. Juni des dem Geschäftsjahr folgenden Kalenderjahres vorliegen. Die Bilanz ist in den Amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung zu veröffentlichen.
+(3) Der Fonds ist ermächtigt, zur Überbrückung finanzieller Bedeckungsschwierigkeiten Kredite aufzunehmen.
+(4) Unbeschadet der Vertretung durch die Finanzprokuratur ist der Insolvenz-Ausfallgeld-Fonds ermächtigt, insbesondere für die Geltendmachung und weitere Verfolgung seiner Ansprüche im Sinne des § 11 Abs. 1 hiefür geeignete physische und juristische Personen heranzuziehen bzw. zu beauftragen. Die diesbezüglichen Kosten trägt der Insolvenz-Ausfallgeld-Fonds, wobei der Fonds der Finanzprokuratur für ihre Vertretungsbemühungen jährlich im nachhinein eine Vergütung zu entrichten hat. Die Vergütung wird mit dem 14fachen Jahresbezug eines Beamten der Allgemeinen Verwaltung der Dienstklasse V, Gehaltsstufe 2, einschließlich der Verwaltungsdienstzulage, festgesetzt.
+(5) Der Fonds kann seine Forderungen (§§ 9 und 11) stunden, deren Abstattung in Raten bewilligen und auf seine Forderungen ganz oder teilweise verzichten, wobei die einschlägigen haushaltsrechtlichen Vorschriften des Bundes unter Bedachtnahme auf die §§ 222 Abs. 3, 235 und 236 der Bundesabgabenordnung, BGBl. Nr. 194/1961 in jeweils geltender Fassung, sinngemäß anzuwenden sind; Stundungszinsen sind nicht auszubedingen.
+(6) Die Mittel des Fonds sind derart anzulegen, daß sie zur Deckung des Aufwandes jederzeit herangezogen werden können.
+(7) Der Fonds ist von den Stempel- und Rechtsgebühren sowie den Gerichts- und Justizverwaltungsgebühren befreit.
+(8) Hinsichtlich der nachstehenden Angelegenheiten von grundsätzlicher Bedeutung sind die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zu hören:
+- 1. vor Erlassung einer Verordnung über Höhe und Änderung des Zuschlages gemäß § 12 Abs. 1 Z 5;
+- 2. vor Erstellung des Voranschlages, des Rechnungsabschlusses und des Geschäftsberichtes gemäß § 13 Abs. 2;
+- 3. vor Erlassung von Durchführungsrichtlinien grundsätzlicher Art, insbesondere hinsichtlich der gesicherten Ansprüche im Sinne des § 1 Abs. 2 Z 4.
+
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12098264","since":"1986-08-01","amended_by":"BGBl. Nr. 395/1986"} -->
 
@@ -145,6 +233,15 @@ Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung
 (4) Wird ein Zwangsausgleich oder Ausgleich nicht erfüllt und werden von den Sozialversicherungsträgern noch aushaftende Dienstnehmerbeitragsanteile in einem nachfolgenden Konkursverfahren geltend gemacht, so hat die Verrechnung nach den Abs. 2 und 3 erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 und bei der Abweisung des Antrages auf Eröffnung des Konkurses mangels hinreichenden Vermögens nach Abs. 3 Z 4 zu erfolgen. Erlischt die Geschäftsaufsicht durch Eröffnung des Ausgleichs- oder Konkursverfahrens, so hat die Verrechnung erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 bzw. mit der Erfüllung des Ausgleiches gemäß Abs. 3 Z 2 zu erfolgen; der erste Satz ist sinngemäß anzuwenden.
 (5) Auf die Jahresabrechnung nach Abs. 3 hat der Fonds dem Sozialversicherungsträger monatlich Abschlagszahlungen im Ausmaß von je einem Zwölftel der Summe der Vorjahresabrechnungen zu gewähren.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12098265","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Rechtshilfe und Auskunftspflicht
+§ 14. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung, die Bauarbeiter-Urlaubs- und Abfertigungskasse sowie die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer sind verpflichtet, die Bundesämter für Soziales und Behindertenwesen und die Gerichte in der Erfüllung ihrer Aufgaben gemäß diesem Bundesgesetz zu unterstützen.
+(2) Der Arbeitgeber, der Arbeitnehmer und die Personen, die Einblick in die Arbeitsentgeltunterlagen haben oder hatten, sowie alle Behörden, Ämter, Träger der Sozialversicherung und die Bauarbeiter-Urlaubs- und Abfertigungskasse sind verpflichtet, dem Masseverwalter (Ausgleichsverwalter) unverzüglich alle Auskünfte zu erteilen, die er für Erklärungen nach § 6 Abs. 5 benötigt.
+(3) Der Arbeitgeber, der Masseverwalter (Ausgleichsverwalter), die Arbeitnehmer sowie die Personen, die Einblick in die Arbeitsentgeltunterlagen haben oder hatten, sind verpflichtet, dem Bundesamt für Soziales und Behindertenwesen bzw. dessen Beauftragten (§ 13 Abs. 4) sowie den Gerichten alle Auskünfte zu erteilen, die zur Durchführung dieses Bundesgesetzes erforderlich sind.
+(4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, auf automationsunterstütztem Wege gespeicherte Daten (§ 31 Abs. 3 Z 15 ASVG) über die Versicherungszeiten des Arbeitnehmers beim insolventen Arbeitgeber im Sinne des § 1 Abs. 1 und die Beträge, mit denen der Arbeitnehmer von diesem Arbeitgeber versichert worden ist, an die Bundesämter für Soziales und Behindertenwesen und Gerichte sowie an das Bundesministerium für soziale Verwaltung zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben bilden.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098266","since":"1978-01-01"} -->
 
@@ -159,6 +256,27 @@ Strafbestimmungen
 § 16. (1) Arbeitgeber, die wissentlich unwahre Angaben machen oder vorsätzlich die Erklärung nach § 6 Abs. 4 grundlos verweigern oder ihrer Auskunftspflicht nach § 14 Abs. 3 vorsätzlich nicht nachkommen, begehen, sofern die Tat nicht mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und sind von der Bezirksverwaltungsbehörde mit einer Geldstrafe von S 5 000,- bis 20 000,- zu bestrafen.
 (2) Für mehrere danach strafbare Handlungen ist nur auf eine einzige Strafe zu erkennen.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Insolvenz-Ausfallgeld-Fonds zu.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12098268","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Übergangsbestimmungen
+§ 17. (1) Dieses Bundesgesetz ist erstmals anzuwenden, wenn der Konkurs über das Vermögen des Arbeitgebers (ehemaligen Arbeitgebers) nach dem 31. Dezember 1975 eröffnet und am 31. Dezember 1977 noch nicht abgeschlossen worden ist. § 1 Abs. 1 Z 1 bis 3 gelten entsprechend.
+(2) Ansprüche im Sinne des § 1 Abs. 2 aus der Zeit vor dem Inkrafttreten dieses Bundesgesetzes sind so weit gesichert, als die Fälligkeit nach dem 31. Dezember 1974 eingetreten ist.
+(3) Die Frist nach § 6 Abs. 1 endet frühestens 90 Tage nach dem Inkrafttreten dieses Bundesgesetzes. Anträge nach diesem Bundesgesetz können jedoch bereits ab dem 1. Oktober 1977 gestellt werden.
+(4) Ist ein Insolvenzverfahren vor dem Inkrafttreten dieses Bundesgesetzes eröffnet worden, so hat das Bundesamt für Soziales und Behindertenwesen die zur Beurteilung des Anspruches notwendigen Unterlagen von Amts wegen zu beschaffen, sofern deren Beibringung dem Antragsteller unzumutbar ist.
+(5) Der vom Arbeitgeber zu tragende Zuschlag gemäß § 12 Abs. 1 Z 5 wird bis zum Inkrafttreten der gemäß § 12 Abs. 1 Z 5 erstmals zu erlassenden Verordnung mit 0,1 v. H. festgesetzt.
+(6) Der Reservefonds der Arbeitslosenversicherung (§ 64 AlVG 1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31. Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12098269","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Novellen; Inkrafttreten und Übergangsbestimmungen
+§ 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
+(2) Der mit Bundesgesetz BGBl. Nr. 799/1993 eingefügte § 1 Abs. 6 Z 4 tritt mit 1. Jänner 1994 in Kraft.
+(3) § 1 Abs. 3 Z 4 und § 1 Abs. 4a in der Fassung des Bundesgesetzes BGBl. Nr. 817/1993 treten mit 1. Jänner 1994 in Kraft. Sie sind auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 7, die vor dem 1. Jänner 1994 gefaßt wurden, nicht anzuwenden.
+(4) § 1 Abs. 2 Z 4 lit. g, § 1 Abs. 3 Z 2, § 1 Abs. 3 Z 3a, § 1 Abs. 4, § 5 Abs. 4, § 6 Abs. 1, § 7 Abs. 1, § 7 Abs. 6a, § 11 Abs. 3 und § 13 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1994 treten mit 1. März 1994 in Kraft. Sie sind, mit Ausnahme des § 5 Abs. 4, nicht anzuwenden, wenn der Beschluß über die Eröffnung oder der sonst nach § 1 Abs. 1 Z 1 bis 7 maßgebliche Beschluß vor dem genannten Zeitpunkt gefaßt worden ist. § 7 Abs. 6a in der Fassung des Bundesgesetzes BGBl. Nr. 153/1994 ist überdies nur für Vorfinanzierungen, die für Zeiträume nach dem 28. Februar 1994 gewährt wurden, anzuwenden.
+(5) Die §§ 1a Abs. 3, 4, 5, 6 Abs. 1, 3 und 4, 7 Abs. 1, 2, 4 und 6, 8 Abs. 2, 10, 13 Abs. 5, 14 Abs. 1, 3, und 4 und 17 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 2 lit. a des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den jeweiligen regionalen Geschäftsstellen und Landesgeschäftsstellen des Arbeitsmarktservice.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
