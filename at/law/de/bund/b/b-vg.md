@@ -1671,6 +1671,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (14) Art.49 und Art.49a Abs.1 und 3 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.659/1996 treten mit 1.Jänner 1997 in Kraft.
 (15) Art.55 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.2/1997 tritt mit 1.Jänner 1997 in Kraft. Zugleich tritt Art.54 außer Kraft.
 (16) Art.147 Abs.2 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.64/1997 tritt mit 1.August 1997 in Kraft.
+(17) Art.69 Abs.2 und 3, Art.73 Abs.1, Art.73 Abs.3 sowie Art.148d in der Fassung des Bundesverfassungsgesetzes BGBl.I 87/1997 treten mit 1.September 1997, Art.129, Abschnitt B des sechsten Hauptstückes, Art.131 Abs.3 und die neuen Abschnittsbezeichnungen im sechsten Hauptstück treten mit 1.Jänner 1998 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
