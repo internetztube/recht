@@ -13,48 +13,46 @@ language_status: "official"
 # Baurechtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12023172","since":"1912-06-15"} -->
+<!-- {"label":"§ 1","id":"NOR12035382","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
 
-I. Privatrechtliche Bestimmungen.
-§ 1.
-Ein Grundstück kann mit dem dinglichen, veräußerlichen und vererblichen Rechte, auf oder unter der Bodenfläche ein Bauwerk zu haben, belastet werden (Baurecht).
-Das Baurecht kann sich auch auf Teile des Grundstückes erstrecken, die für das Bauwerk selbst nicht erforderlich, aber für dessen Benützung vorteilhaft sind.
-Die Beschränkung des Baurechtes auf einen Teil eines Gebäudes, insbesondere ein Stockwerk, ist unzulässig.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12023173","since":"1912-06-15"} -->
-
-§ 2.
-Ein Baurecht kann nur an Grundstücken des Staates, eines Landes, Bezirkes, einer Gemeinde oder eines öffentlichen Fonds begründet werden. Kirchen, Pfründen, kirchliche Anstalten oder Gemeinschaften und gemeinnützige Anstalten oder Vereinigungen können an ihren Grundstücken ein Baurecht begründen, wenn im einzelnen Falle durch Anspruch der politischen Landesbehörde festgestellt ist, daß die Begründung dem öffentlichen Interesse entspricht.
+**I. Privatrechtliche Bestimmungen.**
+**§ 1.**
+(1) Ein Grundstück kann mit dem dinglichen, veräußerlichen und vererblichen Rechte, auf oder unter der Bodenfläche ein Bauwerk zu haben, belastet werden (Baurecht).
+(2) Das Baurecht kann sich auch auf Teile des Grundstückes erstrecken, die für das Bauwerk selbst nicht erforderlich, aber für dessen Benützung vorteilhaft sind.
+(3) Die Beschränkung des Baurechtes auf einen Teil eines Gebäudes, insbesondere ein Stockwerk, ist unzulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12023174","since":"1912-06-15"} -->
+<!-- {"label":"§ 3","id":"NOR12035380","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
 
-§ 3.
-Das Baurecht kann nicht auf weniger als dreißig und nicht auf mehr als achtzig Jahre bestellt werden.
-Besteht das Entgelt für die Bestellung des Baurechtes in wiederkehrenden Leistungen (Bauzins), so muß deren Ausmaß und Fälligkeit unabhängig von ungewissen künftigen Ereignissen bestimmt sein.
+§ 3. (1) Das Baurecht kann nicht auf weniger als zehn und nicht mehr als hundert Jahre bestellt werden.
+(2) Besteht das Entgelt für die Bestellung des Baurechtes in wiederkehrenden Leistungen (Bauzins), so muß deren Ausmaß und Fälligkeit bestimmt sein; Wertsicherungsvereinbarungen sind zulässig, sofern das Ausmaß des Bauzinses nicht durch die Bezugnahme auf den Wert von Grund und Boden bestimmt wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12023175","since":"1912-06-15"} -->
+<!-- {"label":"§ 4","id":"NOR12035383","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
 
-§ 4.
-Das Baurecht kann nicht durch eine auflösende Bedingung beschränkt werden.
-Das Erlöschen des Baurechtes wegen Verzuges in der Berichtigung des Bauzinses kann nur für den Fall vereinbart werden, daß der Bauzins für wenigstens zwei aufeindanderfolgende Jahre rückständig bleibt.
+**§ 4.**
+(1) Das Baurecht kann nicht durch eine auflösende Bedingung beschränkt werden.
+(2) Das Erlöschen des Baurechtes wegen Verzuges in der Berichtigung des Bauzinses kann nur für den Fall vereinbart werden, daß der Bauzins für wenigstens zwei aufeindanderfolgende Jahre rückständig bleibt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12023176","since":"1912-06-15"} -->
+<!-- {"label":"§ 5","id":"NOR12035384","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
 
-§ 5.
-Das Baurecht entsteht durch die bücherliche Eintragung als Last des Grundstückes.
-Ein Baurecht kann nicht an einem Teile eines Grundbuchskörpers begründet werden. Pfand- und andere Belastungsrechte, die auf Geldzahlung gerichtet sind oder dem Zwecke des Baurechtes entgegenstehen, dürfen dem Baurecht im Range nicht vorgehen. Für das eingetragene Baurecht ist gleichzeitig eine besondere Grundbuchseinlage zu eröffen. Alle Eintragungen gegen den Bauberechtigten sind in dieser Einlage zu vollziehen.
+**§ 5.**
+(1) Das Baurecht entsteht durch die bücherliche Eintragung als Last des Grundstückes.
+(2) Ein Baurecht kann nicht an einem Teile eines Grundbuchskörpers begründet werden. Pfand- und andere Belastungsrechte, die auf Geldzahlung gerichtet sind oder dem Zwecke des Baurechtes entgegenstehen, dürfen dem Baurecht im Range nicht vorgehen. Für das eingetragene Baurecht ist gleichzeitig eine besondere Grundbuchseinlage zu eröffen. Alle Eintragungen gegen den Bauberechtigten sind in dieser Einlage zu vollziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12023177","since":"1912-06-15"} -->
+<!-- {"label":"§ 6","id":"NOR12035385","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
 
-§ 6.
-Das Baurecht gilt als unbewegliche Sache, das auf Grund des Baurechtes erworbene oder hergestellte Bauwerk als Zugehör des Baurechtes.
-Dem Bauberechtigten stehen am Bauwerk die Rechte des Eigentümers und an dem Grundstücke, soweit im Baurechtsvertrag nichts anderes bestimmt ist, die Rechte des Nutznießers zu.
-Die für Gebäude geltenden Vorschriften finden auf das Baurecht entsprechende Anwendung.
+**§ 6.**
+(1) Das Baurecht gilt als unbewegliche Sache, das auf Grund des Baurechtes erworbene oder hergestellte Bauwerk als Zugehör des Baurechtes.
+(2) Dem Bauberechtigten stehen am Bauwerk die Rechte des Eigentümers und an dem Grundstücke, soweit im Baurechtsvertrag nichts anderes bestimmt ist, die Rechte des Nutznießers zu.
+(3) Die für Gebäude geltenden Vorschriften finden auf das Baurecht entsprechende Anwendung.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12035381","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
+
+§ 6a. Einem Bauberechtigten kann von den anderen Bauberechtigten Wohnungseigentum eingeräumt werden (Baurechtswohnungseigentum). Das Wohnungseigentumsgesetz 1975, BGBl. Nr. 417, in der jeweils geltenden Fassung gilt für das Baurechtswohnungseigentum sinngemäß.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12023178","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
@@ -69,11 +67,11 @@ Ein Pfandrecht an einem Baurecht ist als gesetzmäßig sicher (§ 1374 a. b. G. 
 Die Löschung des Baurechtes kann vor Ablauf der Zeit, für die es bestellt ist, ohne Zustimmung der darauf eingetragenen Pfandgläubiger und anderer dinglich Berechtigten nur mit der Beschränkung bewilligt werden, daß die Rechtswirkung in Ansehung der Pfand- und anderen dinglichen Rechte erst mit deren Löschung einzutreten hat.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12023180","since":"1912-06-15"} -->
+<!-- {"label":"§ 9","id":"NOR12035386","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
 
-§ 9.
-Bei Erlöschen des Baurechtes fällt das Bauwerk an den Grundeigentümer. Gesetzliche Pfand- und Vorzugsrechte, die auf dem Baurecht haften, gehen auf das Grundstück über, sobald das Baurecht erlischt.
-Mangels anderer Vereinbarung ist dem Bauberechtigten eine Entschädigung in der Höhe eines Viertelteiles des vorhandenen Bauwertes zu leisten.
+**§ 9.**
+(1) Bei Erlöschen des Baurechtes fällt das Bauwerk an den Grundeigentümer. Gesetzliche Pfand- und Vorzugsrechte, die auf dem Baurecht haften, gehen auf das Grundstück über, sobald das Baurecht erlischt.
+(2) Mangels anderer Vereinbarung ist dem Bauberechtigten eine Entschädigung in der Höhe eines Viertelteiles des vorhandenen Bauwertes zu leisten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12023181","since":"1912-06-15"} -->
@@ -94,12 +92,12 @@ Bei der Exekution auf ein mit Baurecht belastetes Grundstück sind die Vorschrif
 Die bestehenden Vorschriften über die Benützung der Unter- und Oberfläche eines Grundstückes bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12023184","since":"1912-06-15"} -->
+<!-- {"label":"§ 13","id":"NOR12035387","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
 
 II. Verfahren.
-§ 13.
-Wenn dem Ansuchen um Eintragung des Baurechtes nach dem Grundbuchsstand und den vorliegenden Urkunden stattgegeben werden kann, ist es zunächst im Grundbuch anzumerken. Diese Anmerkung hat die Wirkungen einer Anmerkung der Rangordnung nach §§ 53 bis 56 des allgemeinen Grundbuchsgesetzes.
-Zugleich sind die zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge, Vermögensübertragungsgebühren und sonstigen öffentlichen Abgaben berufenen Organe, soweit diese Abgaben ein Vorzugsrecht vor den im Grundbuch eingetragenen Pfandrechten genießen, aufzufordern, ihre Ansprüche binnen 14 Tagen bei Gericht anzumelden, widrigens sie dem einzutragenden Baurecht im Range nachstehen würden. Die Aufzufordernden sind in dem Gesuch um Eintragung des Baurechtes anzugeben. Der Beschluß ist den Aufgeforderten zu eigenen Handen zuzustellen.
+§13.
+(1) Wenn dem Ansuchen um Eintragung des Baurechtes nach dem Grundbuchsstand und den vorliegenden Urkunden stattgegeben werden kann, ist es zunächst im Grundbuch anzumerken. Diese Anmerkung hat die Wirkungen einer Anmerkung der Rangordnung nach §§53 bis 56 des allgemeinen Grundbuchsgesetzes.
+(2) Zugleich sind die zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge, Vermögensübertragungsgebühren und sonstigen öffentlichen Abgaben berufenen Organe, soweit diese Abgaben ein Vorzugsrecht vor den im Grundbuch eingetragenen Pfandrechten genießen, aufzufordern, ihre Ansprüche binnen 14 Tagen bei Gericht anzumelden, widrigens sie dem einzutragenden Baurecht im Range nachstehen würden. Die Aufzufordernden sind in dem Gesuch um Eintragung des Baurechtes anzugeben. Der Beschluß ist den Aufgeforderten zu eigenen Handen zuzustellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12023185","since":"1912-06-15"} -->
@@ -151,3 +149,21 @@ Insoweit den im Sinne des § 12 des Gesetzes vom 22. Dezember 1910, R. G. Bl. Nr
 IV. Schlußbestimmung.
 § 20.
 Mit dem Vollzuge dieses Gesetzes sind Mein Minister für öffentliche Arbeiten und Meine Minister der Justiz und der Finanzen betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160263","since":"1990-07-01"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 258/1990, zu § 3, BGBl. Nr. 86/1912)**
+(1) Dieses Bundesgesetz tritt mit dem 1. Juli 1990 in Kraft.
+(2) Vereinbarungen über die Wertsicherung des Bauzinses, die vor dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geschlossen worden sind und dem § 3 Abs. 2 BauRG in der Fassung dieses Bundesgesetzes entsprechen, sind von diesem Zeitpunkt an rechtswirksam.
+(3) Zahlungen des Bauzinses, die vor dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund einer Wertsicherungsvereinbarung geleistet worden sind, können wegen des Verstoßes gegen § 3 Abs. 2 BauRG in der bisher geltenden Fassung nicht zurückgefordert werden.
+(4) Abs. 3 ist auf anhängige Rechtsstreitigkeiten nur dann anzuwenden, wenn die Klage nach dem 31. März 1990 bei Gericht eingebracht worden ist.
+(5) Der Grundeigentümer kann vom Bauberechtigten für die Zukunft die Erhöhung des Bauzinses auf ein angemessenes Ausmaß sowie eine Wertsicherung verlangen, soweit
+- 1. der Baurechtsvertrag vor dem Inkrafttreten dieses Bundesgesetzes geschlossen worden ist,
+- 2. der Bauzins offenbar unangemessen ist,
+- 3. der Baurechtsvertrag keine oder eine solche Vereinbarung über die Wertsicherung des Bauzinses enthält, die dem § 3 Abs. 2 BauRG in der Fassung dieses Bundesgesetzes nicht entspricht, und
+- 4. nach den Umständen, unter denen der Baurechtsvertrag geschlossen worden ist, angenommen werden kann, daß eine Wertsicherung vereinbart worden wäre, wenn sie zulässig gewesen wäre.
+(6) Soweit sich der Grundeigentümer und der Bauberechtigte über die Erhöhung des Bauzinses nicht einigen, hat hierüber auf Antrag das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel das Grundstück gelegen ist, zu entscheiden. Hiefür gelten die allgemeinen Bestimmungen über das Verfahren außer Streitsachen mit den in § 37 Abs. 3 Z 6, 8 bis 10, 12, 13 und 15 bis 21 MRG genannten Besonderheiten.
+(7) Der Anspruch auf Erhöhung des Bauzinses erlischt, wenn er nicht binnen einem Jahr nach dem Inkrafttreten dieses Bundesgesetzes durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht wird.
+(8) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
