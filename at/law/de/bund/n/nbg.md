@@ -205,18 +205,18 @@ A. Generalrat
 - 16. Der Generalrat gibt sich selbst eine Geschäftsordnung und setzt jene für das Direktorium fest; er kann in seiner Geschäftsordnung bestimmen, daß die ihm vorbehaltenen Agenden, insbesondere jene der Z 3, in einem von ihm gewählten Unterausschuß behandelt werden. Diese Unterausschüsse haben in der Sitzung des Generalrates zu berichten. (BGBl. Nr. 47/1981, Art. I Z 4)
 
 ## Art. 4 § 22
-<!-- {"label":"Art. 4 § 22","id":"NOR12048289","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"Art. 4 § 22","id":"NOR12053071","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 22. (1) Der Generalrat besteht aus dem Präsidenten, zwei Vizepräsidenten und elf weiteren Mitgliedern.
 (2) Der Präsident, die beiden Vizepräsidenten und weitere fünf Mitglieder des Generalrates werden ernannt, die anderen sechs Mitglieder des Generalrates werden gewählt.
 (3) Mitglieder des Generalrates können nur Personen sein, welche die österreichische Staatsbürgerschaft besitzen und vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind. Mitglieder des Generalrates sollen leitende Persönlichkeiten des praktischen Wirtschaftslebens, ferner Rechts- und Wirtschaftswissenschafter sein. Unter ihnen sollen sich Vertreter
-- 1. der Banken,
+- 1. der Kreditinstitute,
 - 2. der Industrie,
 - 3. des Handels und Gewerbes,
 - 4. der Landwirtschaft und
 - 5. der Angestellten- und Arbeiterschaft
 befinden.
-(4) Im aktiven Dienst des Bundes oder eines Landes stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates oder eines Landtages, der Bundesregierung oder einer Landesregierung können dem Generalrat nicht angehören. Die Einschränkung hinsichtlich im aktiven Dienst des Bundes stehender Personen gilt nicht für Universitätsprofessoren der Rechts- und der Wirtschaftswissenschaften. Von den Mitgliedern des Generalrates dürfen nicht mehr als vier hauptberuflich der Verwaltung von Banken angehören; sie können nicht dem Präsidium angehören.
+(4) Im aktiven Dienst des Bundes oder eines Landes stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates oder eines Landtages, der Bundesregierung oder einer Landesregierung können dem Generalrat nicht angehören. Die Einschränkung hinsichtlich im aktiven Dienst des Bundes stehender Personen gilt nicht für Universitätsprofessoren der Rechts- und der Wirtschaftswissenschaften. Von den Mitgliedern des Generalrates dürfen nicht mehr als vier hauptberuflich der Verwaltung von Kreditinstituten angehören; sie können nicht dem Präsidium angehören.
 (5) Das nach § 40 ArbVG, BGBl. Nr. 22/1974, zuständige Belegschaftsorgan ist berechtigt, zu Verhandlungen über Personal-, Sozial- und Wohlfahrtsangelegenheiten zwei Vertreter zu entsenden. Diese Vertreter haben bei Ausübung ihrer Befugnisse dieselben Rechte und Pflichten wie die Mitglieder des Generalrates.
 
 ## Art. 4 § 23
@@ -366,10 +366,10 @@ Verhältnis zum Bund, zu den Ländern und zu den Gemeinden
 (3) Die Bundesverwaltung wird ihren Geldverkehr nach Tunlichkeit bei der Bank konzentrieren und die Durchführung ihrer Gold- und Devisenoperationen der Bank übertragen.
 
 ## Art. 8 § 43
-<!-- {"label":"Art. 8 § 43","id":"NOR12048310","since":"1992-01-01","amended_by":"BGBl. Nr. 625/1991"} -->
+<!-- {"label":"Art. 8 § 43","id":"NOR12053072","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 ARTIKEL VIII
-Verhältnis zu den Banken
+Verhältnis zu den Kreditinstituten
 § 43. (1) Die Oesterreichische Nationalbank kann Unternehmungen, die Bankgeschäfte betreiben (in der Folge „mindestreservepflichtige Unternehmungen'' genannt), zur Erfüllung der Zielsetzungen des § 2 Abs. 2 bis 4 verpflichten, gemäß den folgenden Absätzen bestimmte Aktiva als Mindestreserve zu halten.
 (2) Die Höhe der Mindestreserve wird durch Hundertsätze (Mindestreservesätze) der Verpflichtungen der mindestreservepflichtigen Unternehmungen aus der Entgegennahme fremder Gelder bestimmt; hiebei haben Verpflichtungen gegenüber anderen nach diesen Vorschriften mindestreservepflichtigen Unternehmungen außer Betracht zu bleiben. Als Verpflichtungen aus der Entgegennahme fremder Gelder gelten auch Verpflichtungen aus der Emission von Wertpapieren, soweit diese keine Anteilsrechte verkörpern. Sofern auf effektive Fremdwährung lautende Verpflichtungen in die Mindestreservebemessung einbezogen werden, hat dies nur insoweit zu geschehen, als diese Verpflichtungen die Summe der auf effektive Fremdwährung lautenden Forderungen der einzelnen mindestreservepflichtigen Unternehmung im Berichtszeitraum übersteigen.
 (3) Die Mindestreservesätze sind vom Bestand der der Mindestreservebemessung zugrunde liegenden Verpflichtungen zu berechnen; bei Fremdwährungsverpflichtungen können sie - falls eine besondere Liquiditätsbindung geboten ist - außer vom Bestand zusätzlich noch von deren Zuwachs berechnet werden.
@@ -381,9 +381,9 @@ Verhältnis zu den Banken
 (9) Die Oesterreichische Nationalbank ist berechtigt, Durchführungsbestimmungen über den näheren Inhalt der im Mindestreserveverfahren gemäß obiger Bestimmungen verwendeten Begriffe, für die Ermittlung des Mindestreserve-Soll und des Mindestreserve-Ist sowie für das Halten von Mindestreserven zu erlassen. In diesen Durchführungsbestimmungen ist auch festzustellen, welche Verbindlichkeiten bei Errechnung des Mindestreserve-Soll im Hinblick auf ihre Art zur Erfüllung der im Abs. 1 genannten Zielsetzungen nicht berücksichtigt werden müssen.
 
 ## Art. 8 § 44
-<!-- {"label":"Art. 8 § 44","id":"NOR12048311","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"Art. 8 § 44","id":"NOR12053073","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
-§ 44. (1) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, von österreichischen Banken, Versicherungsunternehmen privaten oder Versicherungsanstalten öffentlichen Rechtes, öffentlichen Fonds und Kapitalanlagegesellschaften Auskünfte und Unterlagen einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen.
+§ 44. (1) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, von österreichischen Kreditinstituten, Versicherungsunternehmen privaten oder Versicherungsanstalten öffentlichen Rechtes, öffentlichen Fonds und Kapitalanlagegesellschaften Auskünfte und Unterlagen einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen.
 (2) Das der Oesterreichischen Nationalbank gemäß Abs. 1 zustehende Recht erstreckt sich auch auf jene statistischen Angaben, über die die Bank im Auftrage des Bundes oder im Zusammenhang mit statistischen Erhebungen internationaler Organisationen Auskünfte einzuholen hat.
 
 ## Art. 9 § 45
@@ -417,10 +417,10 @@ Geschäfte der Bank
 - 7. kommissionsweise Geschäfte zu besorgen (§ 60).
 
 ## Art. 10 § 48
-<!-- {"label":"Art. 10 § 48","id":"NOR12048315","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"Art. 10 § 48","id":"NOR12053074","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 A. Eskontgeschäft
-§ 48. (1) Die Bank ist berechtigt, von Banken eingereichte gezogene und eigene Wechsel zu eskontieren. Sie soll hiebei nach Möglichkeit nur solche Wechsel eskontieren, die auf einem Warengeschäft beruhen. Die von der Bank eskontierten Wechsel müssen auf die in Österreich bestehende gesetzliche Währung lauten, binnen drei Monaten im Inland zahlbar sein und die Unterschrift von mindestens zwei als zahlungsfähig bekannten Verpflichteten tragen. Unter den angeführten Voraussetzungen können auch Wechsel von Unternehmungen des Bundes, der Länder und der Gemeinden in Eskont genommen werden, sofern diese Unternehmungen als Kaufleute in das Firmenbuch eingetragen sind oder sonst abgesondert von der öffentlichen Verwaltung als selbständige Unternehmungen geführt werden.
+§ 48. (1) Die Bank ist berechtigt, von Kreditinstituten eingereichte gezogene und eigene Wechsel zu eskontieren. Sie soll hiebei nach Möglichkeit nur solche Wechsel eskontieren, die auf einem Warengeschäft beruhen. Die von der Bank eskontierten Wechsel müssen auf die in Österreich bestehende gesetzliche Währung lauten, binnen drei Monaten im Inland zahlbar sein und die Unterschrift von mindestens zwei als zahlungsfähig bekannten Verpflichteten tragen. Unter den angeführten Voraussetzungen können auch Wechsel von Unternehmungen des Bundes, der Länder und der Gemeinden in Eskont genommen werden, sofern diese Unternehmungen als Kaufleute in das Firmenbuch eingetragen sind oder sonst abgesondert von der öffentlichen Verwaltung als selbständige Unternehmungen geführt werden.
 (2) Die Eskontierungen der Bank haben zu dem vom Generalrat festgesetzten Zinsfuß, der öffentlich bekanntzumachen ist, zu geschehen.
 (3) Eskontierungen können ohne Angabe von Gründen abgelehnt werden.
 
@@ -436,10 +436,10 @@ A. Eskontgeschäft
 § 50. (Entfällt; BGBl. Nr. 47/1981, Art. I Z 12)
 
 ## Art. 10 § 51
-<!-- {"label":"Art. 10 § 51","id":"NOR12048318","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"Art. 10 § 51","id":"NOR12053075","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 B. Darlehensgeschäft
-§ 51. (1) Die Bank ist berechtigt, Banken Darlehen gegen Pfand auf nicht länger als drei Monate zu erteilen.
+§ 51. (1) Die Bank ist berechtigt, Kreditinstituten Darlehen gegen Pfand auf nicht länger als drei Monate zu erteilen.
 (2) Zur Verpfändung sind geeignet:
 - 1. Gold;
 - 2. Wertpapiere, die an der Wiener Börse amtlich notiert sind, ausgenommen Aktien jeder Art;
@@ -676,13 +676,13 @@ Jahresabschluß und Wochenausweis
 (3) Für den Tag der Übernahme ist eine Abschlußbilanz aufzustellen.
 
 ## Art. 15 § 79
-<!-- {"label":"Art. 15 § 79","id":"NOR12048346","since":"1989-01-01","amended_by":"BGBl. Nr. 597/1988"} -->
+<!-- {"label":"Art. 15 § 79","id":"NOR12053076","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 ARTIKEL XV
 Strafbestimmungen
 § 79. (1) Die Fälschung oder Verfälschung der von der Oesterreichischen Nationalbank ausgegebenen Noten wird als Geldfälschung, die Fälschung oder Verfälschung aller sonstigen von der Bank ausgestellten Urkunden gleich der Fälschung oder Verfälschung öffentlicher Urkunden nach den Bestimmungen des Strafgesetzbuches bestraft.
-(2) Die Oesterreichische Nationalbank, die Banken und die öffentlichen Kassen sind verpflichtet, auf welche Weise immer in ihre Innehabung gelangte, der Fälschung oder Verfälschung verdächtige umlauffähige inländische oder ausländische Noten und Münzen zum Zwecke der Überprüfung gegen Bestätigung einzubehalten und, wenn diese sich als gefälscht oder verfälscht erweisen, ohne Ersatzleistung einzuziehen. Zur Durchführung oder Veranlassung dieser Überprüfung ist hinsichtlich Noten und ausländischer Münzen die Oesterreichische Nationalbank, hinsichtlich inländischer Münzen die Münze Österreich Aktiengesellschaft zuständig.
-(3) Als gefälscht oder verfälscht erkannte außer Kurs gesetzte Gold- und Silbermünzen können von der Oesterreichischen Nationalbank, den Banken und den öffentlichen Kassen nur eingezogen werden, wenn Ersatz des Gold- oder Silberwertes geleistet wird; sollen sie wieder ausgefolgt werden, sind sie vorher unbrauchbar zu machen.
+(2) Die Oesterreichische Nationalbank, die Kreditinstitute und die öffentlichen Kassen sind verpflichtet, auf welche Weise immer in ihre Innehabung gelangte, der Fälschung oder Verfälschung verdächtige umlauffähige inländische oder ausländische Noten und Münzen zum Zwecke der Überprüfung gegen Bestätigung einzubehalten und, wenn diese sich als gefälscht oder verfälscht erweisen, ohne Ersatzleistung einzuziehen. Zur Durchführung oder Veranlassung dieser Überprüfung ist hinsichtlich Noten und ausländischer Münzen die Oesterreichische Nationalbank, hinsichtlich inländischer Münzen die Münze Österreich Aktiengesellschaft zuständig.
+(3) Als gefälscht oder verfälscht erkannte außer Kurs gesetzte Gold- und Silbermünzen können von der Oesterreichischen Nationalbank, den Kreditinstituten und den öffentlichen Kassen nur eingezogen werden, wenn Ersatz des Gold- oder Silberwertes geleistet wird; sollen sie wieder ausgefolgt werden, sind sie vorher unbrauchbar zu machen.
 (4) Als gefälscht oder verfälscht erkannte umlauffähige Noten und Münzen sind stets den Sicherheitsbehörden zu übermitteln. Hievon ist die Oesterreichische Nationalbank, wenn es sich aber um inländische Münzen handelt, die Münze Österreich Aktiengesellschaft zu verständigen.
 
 ## Art. 15 § 80
@@ -709,12 +709,12 @@ Strafbestimmungen
 (BGBl. Nr. 276/1969, Art. I Z 38)
 
 ## Art. 16 § 83
-<!-- {"label":"Art. 16 § 83","id":"NOR12048350","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"Art. 16 § 83","id":"NOR12053086","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 ARTIKEL XVI
 Übergangs- und Schlußbestimmungen
 § 83. (1) Zur Erleichterung der Finanzierung von ERP-Investitionskrediten kann die Oesterreichische Nationalbank Finanzwechsel mit dreimonatiger Laufzeit bis zu der im § 3 Abs. 2 des ERP-Fonds-Gesetzes, BGBl. Nr. 207/1962, festgelegten Höchstsumme in Eskont nehmen und als Deckung im Sinne des § 62 Abs. 1 verwenden.
-(2) Die Wechsel müssen die Unterschriften des Kreditnehmers und einer gemäß § 13 des ERP-Fonds-Gesetzes ermächtigten Bank aufweisen. Der Eskont dieser Wechsel kann solange prolongiert werden, bis der Kredit abgedeckt oder in eine andere Form der Finanzierung übergeleitet wird.
+(2) Die Wechsel müssen die Unterschriften des Kreditnehmers und eines gemäß § 13 des ERP-Fonds-Gesetzes ermächtigten Kreditinstitutes aufweisen. Der Eskont dieser Wechsel kann solange prolongiert werden, bis der Kredit abgedeckt oder in eine andere Form der Finanzierung übergeleitet wird.
 
 ## Art. 16 § 84
 <!-- {"label":"Art. 16 § 84","id":"NOR12048351","since":"1984-02-01"} -->
