@@ -112,9 +112,9 @@ language_status: "official"
 (4) Zur Antragstellung ist nicht berechtigt, wer seinen Anspruch auf eine infolge einer konfiskatorischen Maßnahme in Österreich nicht anerkannte Rechtsnachfolge gründet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12005511","since":"1956-07-31"} -->
+<!-- {"label":"§ 14","id":"NOR12014406","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-§ 14. (1) Zur Entscheidung über einen Antrag gemäß § 13 ist das Landes- oder Kreisgericht zuständig, in dessen Sprengel der Antragsteller im Zeitpunkt der Einbringung des Antrages seinen Wohnsitz oder Sitz im Inland hat, in Ermangelung eines solchen das Landesgericht für Zivilrechtssachen Wien.
+§ 14. (1) Zur Entscheidung über einen Antrag gemäß § 13 ist das Landesgericht zuständig, in dessen Sprengel der Antragsteller im Zeitpunkt der Einbringung des Antrages seinen Wohnsitz oder Sitz im Inland hat, in Ermangelung eines solchen das Landesgericht für Zivilrechtssachen Wien.
 (2) Der Antrag ist in zweifacher Ausfertigung einzubringen. Der Antragsteller hat in dem Antrag anzugeben, auf welchen der im § 13 Abs. 3 angeführten Gründe er sein Begehren stützt; er hat die Beweismittel hiefür zu bezeichnen und, soweit es sich um Urkunden handelt, in zweifacher Abschrift vorzulegen.
 (3) Der Gerichtshof hat die zweite Ausfertigung des Antrages und je eine Abschrift der vorgelegten Urkunden der Finanzprokuratur mit dem Auftrag zuzustellen, binnen einer vom Gericht mit vier Wochen zu bestimmenden Frist zu dem tatsächlichen und rechtlichen Vorbringen des Antragstellers Stellung zu nehmen. Die Republik Österreich hat im Verfahren die Stellung einer Partei.
 (4) Für das Verfahren gelten die Vorschriften des Verfahrens außer Streitsachen mit folgenden Besonderheiten:
