@@ -114,7 +114,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40120950","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40120949","since":"2004-05-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
@@ -2613,7 +2613,7 @@ E 1 82,7
 (4) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40047590","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 82","id":"NOR40047591","since":"2004-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Vergütung für besondere Gefährdung
 § 82. (1) Dem exekutivdienstfähigen Beamten des Exekutivdienstes gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 7,30% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
@@ -3448,7 +3448,7 @@ vorgesehene Wertsicherung.
 (3) An Stelle oder neben der im Abs. 2 angeführten Leistungsprämie können auch Belohnungen in Form von nichtmonetären, aber geldwerten Leistungen gewährt werden. Solche Leistungen können insbesondere darin bestehen, dem Beamten eine von ihm angestrebte, nicht im Rahmen des allgemeinen Fortbildungsplanes vorgesehene berufliche Fortbildung zu ermöglichen, oder Freizeit einzuräumen. Der Gegenwert solcher Belohnungen ist auf die im Abs. 2 angeführte Untergrenze anzurechnen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40121817","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 113","id":"NOR40120967","since":"2004-05-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückungsstichtag**
 §113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
@@ -3500,39 +3500,68 @@ nicht auf die dreijährige Verjährungsfrist des §13b dieses Bundesgesetzes und
 - 2. ist §12 Abs.1a anzuwenden.
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"NOR40034646","since":"2004-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 113a","id":"NOR40060395","since":"2004-05-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Nebengebühren
-§ 113a. (1) Die Verordnung des Bundesministers für Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe” und „Gehobener sozialer Betreuungsdienst”, BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+Vorrückungsstichtag und europäische Integration
+§ 113a. (1) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten
+- 1. gemäß § 12 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat, oder
+- 2. gemäß § 12 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001, oder
+- 3. gemäß § 12 Abs. 2f Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003, oder
+- 4. gemäß § 12 Abs. 2f Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004
+auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, und die nun auf Grund des jeweils angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern.
+(2) Antragsberechtigt sind weiters
+- 1. bei Zutreffen der Voraussetzungen auch ehemalige Beamte und
+- 2. Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem von Abs. 1 erfassten Beamten oder ehemaligen Beamten zusteht.
+Zuständig ist in beiden Fällen jene Dienstbehörde, die zuletzt für die Beamten zuständig war.
+(3) Rechtswirksam sind Anträge
+- 1. gemäß Abs. 1 Z 1, wenn sie vor Ablauf des 31. Juli 2003,
+- 2. gemäß Abs. 1 Z 2, wenn sie vor Ablauf des 31. Juli 2002,
+- 3. gemäß Abs. 1 Z 3 oder Z 4, wenn sie vor Ablauf des 31. Dezember 2005
+gestellt werden.
+(4) Eine Verbesserung des Vorrückungsstichtages wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit nachstehendem Datum wirksam:
+- 1. in den Fällen des Abs. 1 Z 1 mit 1. Jänner 1994,
+- 2. in den Fällen des Abs. 1 Z 2
+  - a) soweit die Verbesserung auf einer Anrechnung von Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach § 12 Abs. 2f vergleichbaren Einrichtung beruht, mit 1. Jänner 1999,
+  - b) soweit die Verbesserung auf einer Anrechnung anderer von § 12 Abs. 2f erfasster Zeiten beruht, mit 1. Jänner 1994,
+- 3. in den Fällen des Abs. 1 Z 3 mit 1. Juni 2002,
+- 4. in den Fällen des Abs. 1 Z 4 mit Wirksamkeitsbeginn des Beitrittes zum Europäischen Wirtschaftsraum oder zur Europäischen Union.
+(5) Führt eine rückwirkende Verbesserung des Vorrückungsstichtages nach den Abs. 1 bis 4 zu einer Verbesserung der besoldungsrechtlichen Stellung, ist diese an Stelle der nach dem bisherigen Recht maßgebenden besoldungsrechtlichen Stellung für allfällige Überleitungsmaßnahmen und Bemessungen von Abfertigungen oder von Pensionsleistungen maßgebend. Bereits durchgeführte derartige Maßnahmen sind von Amts wegen unter Berücksichtigung der geänderten besoldungsrechtlichen Stellung mit Rückwirkung auf den Tag ihrer seinerzeitigen Wirksamkeit entsprechend zu verbessern.
+(6) Führen die Maßnahmen nach den Abs. 1 bis 5 zu einer Änderung des Anfallsdatums und/oder der Höhe einer Jubiläumszuwendung, ist sie, wenn die Auszahlung bereits fällig ist, von Amts wegen auszuzahlen. Hat der Beamte aus Anlass des betreffenden 25- oder 40-jährigen Dienstjubiläums bereits eine Jubiläumszuwendung erhalten, ist sie in diesem Fall auf den Auszahlungsbetrag anzurechnen.
+(7) Für besoldungs- und pensionsrechtliche Ansprüche, die aus der Anwendung
+- 1. des Abs. 1 Z 1 für Zeiten entstehen, die vor dem 1. August 2003 liegen, ist der Zeitraum vom 17. Juni 1998 bis zum 31. Juli 2003,
+- 2. des Abs. 1 Z 2 für Zeiten entstehen, die vor dem 1. August 2002 liegen, ist der Zeitraum vom 14. Juli 1997 bis zum 31. Juli 2002,
+- 3. des Abs. 1 Z 3 für Zeiten entstehen, die vor dem 1. Jänner 2004 liegen, ist der Zeitraum vom 1. Juni 2002 bis 31. März 2004
+nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzurechnen.
+
+## § 113b
+<!-- {"label":"§ 113b","id":"NOR40060396","since":"2004-05-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+
+**Nebengebühren**
+§ 113b. (1) Die Verordnung des Bundesministers für Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe“ und „Gehobener sozialer Betreuungsdienst“, BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2002)
 (3) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung lautet für die Zeit ab dem 1. Jänner 1997:
 „§ 2. Die pauschalierten Überstunden- und Sonn- und Feiertagsvergütungen werden in Hundertsätzen des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für die nachgenannten Gruppen wie folgt festgesetzt:
-A. für die Verwendungsgruppe B (Entlohnungsgruppe b):
-1. nach Absolvierung der Lehranstalt für gehobene Sozialberufe oder
-mit Dienstprüfung
-a) Überstundenentschädigung ......................... 8,60%
-b) Sonn- und Feiertagsentschädigung ................. 1,53%
-2. nach einer vierjährigen praktischen Tätigkeit als
-Sozialarbeiter
-a) Überstundenentschädigung ......................... 10,57%
-b) Sonn- und Feiertagsentschädigung ................. 1,88%
-3. nach einer achtjährigen praktischen Tätigkeit als
-Sozialarbeiter
-a) Überstundenentschädigung ......................... 12,54%
-b) Sonn- und Feiertagsentschädigung ................. 2,22%
-B. für die Verwendungsgruppe A (Entlohnungsgruppe a):
-1. a) Überstundenentschädigung ......................... 13,41%
-b) Sonn- und Feiertagsentschädigung ................. 1,99%
-2. nach einer vierjährigen praktischen Tätigkeit als
-Sozialarbeiter
-a) Überstundenentschädigung ......................... 16,52%
-b) Sonn- und Feiertagsentschädigung ................. 2,45%
-3. nach einer achtjährigen praktischen Tätigkeit als
-Sozialarbeiter
-a) Überstundenentschädigung ......................... 19,62%
-b) Sonn- und Feiertagsentschädigung ................. 2,91%.”
+- A. für die Verwendungsgruppe B (Entlohnungsgruppe b):
+- 1. nach Absolvierung der Lehranstalt für gehobene Sozialberufe oder mit Dienstprüfung
+  - a) Überstundenentschädigung 8,60%
+  - b) Sonn- und Feiertagsentschädigung 1,53%
+- 2. nach einer vierjährigen praktischen Tätigkeit als Sozialarbeiter
+  - a) Überstundenentschädigung 10,57%
+  - b) Sonn- und Feiertagsentschädigung 1,88%
+- 3. nach einer achtjährigen praktischen Tätigkeit als Sozialarbeiter
+  - a) Überstundenentschädigung 12,54%
+  - b) Sonn- und Feiertagsentschädigung 2,22%
+- B. für die Verwendungsgruppe A (Entlohnungsgruppe a):
+  - 1. a) Überstundenentschädigung 13,41%
+  - b) Sonn- und Feiertagsentschädigung 1,99%
+- 2. nach einer vierjährigen praktischen Tätigkeit als Sozialarbeiter
+  - a) Überstundenentschädigung 16,52%
+  - b) Sonn- und Feiertagsentschädigung 2,45%
+- 3. nach einer achtjährigen praktischen Tätigkeit als Sozialarbeiter
+  - a) Überstundenentschädigung 19,62%
+  - b) Sonn- und Feiertagsentschädigung 2,91%.“
 (4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 119/2002)
 
 ## § 113c
 <!-- {"label":"§ 113c","id":"NOR40042872","since":"2003-08-21"} -->
