@@ -56,10 +56,10 @@ Allgemeine Bestimmungen.
 (2) Die Strafe richtet sich nach dem zur Zeit der Tat geltenden Recht, es sei denn, daß das zur Zeit der Entscheidung erster Instanz geltende Recht in seiner Gesamtauswirkung für den Täter günstiger wäre.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12054008","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR12057360","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 5. (1) Ein Finanzvergehen ist nur strafbar, wenn es im Inland begangen worden ist.
-(2) Ein Finanzvergehen ist im Inland begangen, wenn der Täter im Inland gehandelt hat oder hätte handeln sollen oder wenn der dem Tatbild entsprechende Erfolg im Inland eingetreten ist oder nach der Vorstellung des Täters hätte eintreten sollen. Wird das Finanzvergehen nicht im Inland, aber im Zollgebiet der Europäischen Union begangen und im Inland entdeckt oder wird es gegenüber einem auf Grund eines zwischenstaatlichen Vertrages im Ausland einschreitenden Organ einer Abgabenbehörde oder der Zollwache begangen, so gilt es als im Inland begangen.
+(2) Ein Finanzvergehen ist im Inland begangen, wenn der Täter im Inland gehandelt hat oder hätte handeln sollen oder wenn der dem Tatbild entsprechende Erfolg im Inland eingetreten ist oder nach der Vorstellung des Täters hätte eintreten sollen. Wird das Finanzvergehen nicht im Inland, aber im Zollgebiet der Europäischen Union begangen und im Inland entdeckt oder wird es von einem österreichischen Staatsangehörigen im Ausland begangen oder wird es gegenüber einem auf Grund eines zwischenstaatlichen Vertrages im Ausland einschreitenden Organ einer Abgabenbehörde oder der Zollwache begangen, so gilt es als im Inland begangen.
 (3) Niemand darf wegen eines Finanzvergehens an einen fremden Staat ausgeliefert werden, und eine von einer ausländischen Behörde wegen eines solchen Vergehens verhängte Strafe darf im Inland nicht vollstreckt werden, es sei denn, daß in zwischenstaatlichen Verträgen ausdrücklich anderes vorgesehen ist.
 
 ## Art. 1 § 6
@@ -183,11 +183,11 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 (7) Der Wertersatz fließt dem Bund zu.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12050700","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR12057361","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 Ersatzfreiheitsstrafen.
 § 20. (1) Wird auf eine Geldstrafe oder auf Wertersatz erkannt, so ist zugleich die für den Fall der Uneinbringlichkeit an deren Stelle tretende Ersatzfreiheitsstrafe festzusetzen.
-(2) Die gemäß Abs. 1 anstelle einer Geldstrafe und eines Wertersatzes festzusetzenden Ersatzfreiheitsstrafen dürfen bei Finanzvergehen, deren Ahndung dem Gericht vorbehalten ist, das Höchstmaß von je einem Jahr, bei Finanzvergehen, deren Ahndung in den Fällen des § 58 Abs. 2 lit. a dem Spruchsenat vorbehalten ist, das Höchstmaß von je drei Monaten und bei den übrigen Finanzvergehen das Höchstmaß von je sechs Wochen nicht übersteigen.
+(2) Die gemäß Abs. 1 anstelle einer Geldstrafe und eines Wertersatzes festzusetzenden Ersatzfreiheitsstrafen dürfen bei Finanzvergehen, deren Ahndung dem Gericht vorbehalten ist, das Höchstmaß von je einem Jahr, wenn jedoch die Geldstrafdrohung das Zweifache des Betrages, nach dem sich sonst die Strafdrohung richtet, übersteigt, das Höchstmaß von je eineinhalb Jahren, bei Finanzvergehen, deren Ahndung in den Fällen des § 58 Abs. 2 lit. a dem Spruchsenat vorbehalten ist, das Höchstmaß von je drei Monaten und bei den übrigen Finanzvergehen das Höchstmaß von sechs Wochen nicht übersteigen.
 
 ## Art. 1 § 21
 <!-- {"label":"Art. 1 § 21","id":"NOR12043052","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -235,10 +235,10 @@ Strafwürdigkeit der Tat.
 (3) Für Finanzvergehen, die vom Gericht zu ahnden sind, gilt § 42 StGB.
 
 ## Art. 1 § 26
-<!-- {"label":"Art. 1 § 26","id":"NOR12049663","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 26","id":"NOR12057362","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-Bedingte Strafnachsicht; bedingte Entlassung.
-§ 26 (1) Für die bedingte Nachsicht der durch die Gerichte für Finanzvergehen verhängten Geldstrafen und Freiheitsstrafen sowie für die bedingte Entlassung aus einer solchen Freiheitsstrafe gelten die §§ 43, 43a, 44 Abs. 1, 46, 48 bis 53, 55 und 56 StGB sinngemäß. Die Strafe des Verfalls darf nicht bedingt nachgesehen werden; die des Wertersatzes nur bei Jugendstraftaten.
+**Bedingte Strafnachsicht; bedingte Entlassung.**
+§26. (1) Für die bedingte Nachsicht der durch die Gerichte für Finanzvergehen verhängten Geldstrafen, Wertersätze und Freiheitsstrafen sowie für die bedingte Entlassung aus einer solchen Freiheitsstrafe gelten die §§43, 43a, 44 Abs.1, 46, 48 bis 53, 55 und 56 StGB sinngemäß. Die Strafe des Verfalls darf nicht bedingt nachgesehen werden.
 (2) War mit dem Finanzvergehen eine Abgabenverkürzung oder ein sonstiger Einnahmenausfall verbunden, so hat das Gericht dem Verurteilten die Weisung zu erteilen, den Betrag, den er schuldet oder für den er zur Haftung herangezogen werden kann, zu entrichten. Wäre die unverzügliche Entrichtung für den Verurteilten unmöglich oder mit besonderen Härten verbunden, so ist ihm hiefür eine angemessene Frist zu setzen, die ein Jahr nicht übersteigen darf.
 
 ## Art. 1 § 27
@@ -284,7 +284,7 @@ Haftung.
 (3) Wird die im § 15 BAO vorgeschriebene Anzeige innerhalb der dort vorgeschriebenen Frist ordnungsgemäß erstattet, so ist sie einer Selbstanzeige derjenigen, welche die im § 15 BAO bezeichnete Erklärung abzugeben unterlassen oder unrichtig oder unvollständig abgegeben haben, gleichzuhalten; die Bestimmungen des § 29 gelten sinngemäß.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12043062","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR12057363","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 Verjährung der Strafbarkeit.
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
@@ -294,7 +294,7 @@ Verjährung der Strafbarkeit.
 - a) die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann;
 - b) die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei Gericht oder bei einer Finanzstrafbehörde anhängig ist;
 - c) die Zeit, während der bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren ein Verfahren beim Verfassungsgerichtshof oder beim Verwaltungsgerichtshof anhängig ist.
-(5) Die Strafbarkeit erlischt jedenfalls, wenn seit dem Beginn der Verjährungsfrist bei Finanzvergehen, für deren Verfolgung das Gericht zuständig ist, fünfzehn Jahre, bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, zehn Jahre verstrichen sind.
+(5) Bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, erlischt die Strafbarkeit jedenfalls, wenn seit dem Beginn der Verjährungsfrist zehn Jahre verstrichen sind.
 (6) Die Bestimmungen der Abs. 1 bis 5 gelten dem Sinne nach auch für die Nebenbeteiligten (§ 76) und für das selbständige Verfahren (§§ 148 und 243).
 
 ## Art. 1 § 32
@@ -312,26 +312,26 @@ Verjährung der Vollstreckbarkeit.
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR12055226","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR12057364","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-II. Hauptstück.
-Besonderer Teil.
-Abgabenhinterziehung.
-§ 33. (1) Der Abgabenhinterziehung macht sich schuldig, wer vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Abgabenverkürzung bewirkt.
+**II. Hauptstück.**
+**Besonderer Teil.**
+**Abgabenhinterziehung.**
+§33. (1) Der Abgabenhinterziehung macht sich schuldig, wer vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Abgabenverkürzung bewirkt.
 (2) Der Abgabenhinterziehung macht sich weiters schuldig, wer vorsätzlich
-- a) unter Verletzung der Verpflichtung zur Abgabe von dem § 21 des Umsatzsteuergesetzes 1972 entsprechenden Voranmeldungen eine Verkürzung von Umsatzsteuer (Vorauszahlungen oder Gutschriften) oder
-- b) unter Verletzung der Verpflichtung zur Führung von dem § 76 des Einkommensteuergesetzes 1972 entsprechenden Lohnkonten eine Verkürzung von Lohnsteuer oder Dienstgeberbeiträgen zum Ausgleichsfonds für Familienbeihilfen
+- a) unter Verletzung der Verpflichtung zur Abgabe von dem §21 des Umsatzsteuergesetzes1972 entsprechenden Voranmeldungen eine Verkürzung von Umsatzsteuer (Vorauszahlungen oder Gutschriften) oder
+- b) unter Verletzung der Verpflichtung zur Führung von dem §76 des Einkommensteuergesetzes1972 entsprechenden Lohnkonten eine Verkürzung von Lohnsteuer oder Dienstgeberbeiträgen zum Ausgleichsfonds für Familienbeihilfen
 bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
-(3) Eine Abgabenverkürzung nach Abs. 1 oder 2 ist bewirkt,
-- a) wenn Abgaben, die bescheidmäßig festzusetzen sind, zu niedrig oder infolge Unkenntnis der Abgabenbehörde von der Entstehung des Abgabenanspruches nicht innerhalb eines Jahres ab dem Ende der gesetzlichen Erklärungsfrist (Anmeldefrist, Anzeigefrist) festgesetzt wurden,
+(3) Eine Abgabenverkürzung nach Abs.1 oder 2 ist bewirkt,
+- a) wenn Abgaben, die bescheidmäßig festzusetzen sind, zu niedrig festgesetzt wurden oder infolge Unkenntnis der Abgabenbehörde von der Entstehung des Abgabenanspruches mit dem Ablauf der gesetzlichen Erklärungsfrist (Anmeldefrist, Anzeigefrist) nicht festgesetzt werden konnten,
 - b) wenn Abgaben, die selbst zu berechnen sind, ganz oder teilweise nicht entrichtet (abgeführt) wurden,
 - c) wenn Abgabengutschriften, die bescheidmäßig festzusetzen sind, zu Unrecht oder zu hoch festgesetzt wurden,
 - d) wenn Abgabengutschriften, die nicht bescheidmäßig festzusetzen sind, zu Unrecht oder zu hoch geltend gemacht wurden,
 - e) wenn eine Abgabe zu Unrecht erstattet oder vergütet oder eine außergewöhnliche Belastung zu Unrecht abgegolten wurde, oder
 - f) wenn auf einen Abgabenanspruch zu Unrecht ganz oder teilweise verzichtet oder eine Abgabenschuldigkeit zu Unrecht ganz oder teilweise nachgesehen wurde.
 (4) Der Abgabenhinterziehung macht sich ferner schuldig, wer vorsätzlich eine Abgabenverkürzung dadurch bewirkt, daß er Sachen, für die eine Abgabenbegünstigung gewährt wurde, zu einem anderen als jenem Zweck verwendet, der für die Abgabenbegünstigung zur Bedingung gemacht war, und es unterläßt, dies der Abgabenbehörde vor der anderweitigen Verwendung anzuzeigen.
-(5) Die Abgabenhinterziehung wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen.
-(6) Betrifft die Abgabenhinterziehung eine Verbrauchsteuer, so ist auf Verfall nach Maßgabe des § 17 zu erkennen. Der Verfall umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
+(5) Die Abgabenhinterziehung wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. Neben der Geldstrafe ist nach Maßgabe des §15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen.
+(6) Betrifft die Abgabenhinterziehung eine Verbrauchsteuer, so ist auf Verfall nach Maßgabe des §17 zu erkennen. Der Verfall umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## Art. 1 § 34
 <!-- {"label":"Art. 1 § 34","id":"NOR12043065","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -343,15 +343,15 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (4) Die fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet.
 
 ## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR12055227","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+<!-- {"label":"Art. 1 § 35","id":"NOR12057365","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-Schmuggel und Hinterziehung von Eingangs- oder Ausgangsabgaben.
-§ 35. (1) Des Schmuggels macht sich schuldig, wer
+**Schmuggel und Hinterziehung von Eingangs- oder Ausgangsabgaben.**
+§35. (1) Des Schmuggels macht sich schuldig, wer
 - a) eingangsabgabepflichtige Waren vorsätzlich vorschriftswidrig in das Zollgebiet oder aus einer Freizone oder einem Freilager in einen anderen Teil des Zollgebietes verbringt oder der zollamtlichen Überwachung entzieht oder
 - b) ausgangsabgabepflichtige Waren vorsätzlich ohne Abgabe einer Zollanmeldung aus dem Zollgebiet verbringt.
-(2) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer, ohne den Tatbestand des Abs. 1 zu erfüllen, vorsätzlich unter Verletzung einer zollrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Verkürzung von Eingangs- oder Ausgangsabgaben bewirkt. Die Abgabenverkürzung ist bewirkt, wenn eine entstandene Eingangs- oder Ausgangsabgabenschuld bei ihrer Entstehung nicht oder zu niedrig festgesetzt wird und in den Fällen des § 33 Abs. 3 lit. b bis f.
+(2) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer, ohne den Tatbestand des Abs.1 zu erfüllen, vorsätzlich unter Verletzung einer zollrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Verkürzung von Eingangs- oder Ausgangsabgaben bewirkt. Die Abgabenverkürzung ist bewirkt, wenn eine entstandene Eingangs- oder Ausgangsabgabenschuld bei ihrer Entstehung nicht oder zu niedrig festgesetzt wird und in den Fällen des §33 Abs.3 lit.b bis f.
 (3) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich ferner schuldig, wer vorsätzlich eine Verkürzung einer solchen Abgabe dadurch bewirkt, daß er eingangs- oder ausgangsabgabepflichtige Waren entgegen einem Verbot oder einer Verpflichtung behandelt, verwendet oder verbraucht, und es unterläßt, dies dem Zollamt vorher anzuzeigen.
-(4) Der Schmuggel wird mit einer Geldstrafe bis zum Zweifachen des auf die Waren entfallenden Abgabenbetrages, die Hinterziehung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages geahndet. Der Geldstrafe ist an Stelle des Regelzollsatzes der Präferenzzollsatz zugrunde zu legen, wenn der Beschuldigte nachweist, daß die Voraussetzungen für dessen Inanspruchnahme gegeben waren. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
+(4) Der Schmuggel wird mit einer Geldstrafe bis zum Zweifachen des auf die Waren entfallenden Abgabenbetrages, die Hinterziehung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages geahndet. Der Geldstrafe ist an Stelle des Regelzollsatzes der Präferenzzollsatz zugrunde zu legen, wenn der Beschuldigte nachweist, daß die Voraussetzungen für dessen Inanspruchnahme gegeben waren. Neben der Geldstrafe ist nach Maßgabe des §15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen. Auf Verfall ist nach Maßgabe des §17 zu erkennen.
 
 ## Art. 1 § 36
 <!-- {"label":"Art. 1 § 36","id":"NOR12054014","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
@@ -363,27 +363,26 @@ Schmuggel und Hinterziehung von Eingangs- oder Ausgangsabgaben.
 (4) (Anm.: aufgehoben durch BGBl. Nr.681/1994)
 
 ## Art. 1 § 37
-<!-- {"label":"Art. 1 § 37","id":"NOR12054015","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 37","id":"NOR12057366","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 **Abgabenhehlerei.**
-§ 37. (1) Der Abgabenhehlerei macht sich schuldig, wer vorsätzlich
+§37. (1) Der Abgabenhehlerei macht sich schuldig, wer vorsätzlich
 - a) eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher ein Schmuggel, eine Verzollungsumgehung, eine Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen wurde, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt;
-- b) den Täter eines in lit. a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, um eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, zu verheimlichen oder zu verhandeln.
-(2) Die Abgabenhehlerei wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages an Verbrauchsteuern oder an Eingangs- oder Ausgangsabgaben geahndet, die auf die verhehlten Sachen oder die Sachen, die in den verhehlten Erzeugnissen enthalten sind, entfallen. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
-(3) Wer eine der im Abs. 1 bezeichneten Taten fahrlässig begeht, ist nur mit Geldstrafe bis zum Einfachen des Verkürzungsbetrages (Abs. 2) zu bestrafen.
-(4) Auf die Geldstrafen nach den Abs. 2 und 3 ist § 35 Abs. 4 zweiter Satz anzuwenden.
+- b) den Täter eines in lit.a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, um eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, zu verheimlichen oder zu verhandeln.
+(2) Die Abgabenhehlerei wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages an Verbrauchsteuern oder an Eingangs- oder Ausgangsabgaben geahndet, die auf die verhehlten Sachen oder die Sachen, die in den verhehlten Erzeugnissen enthalten sind, entfallen. Neben der Geldstrafe ist nach Maßgabe des §15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen. Auf Verfall ist nach Maßgabe des §17 zu erkennen.
+(3) Wer eine der im Abs.1 bezeichneten Taten fahrlässig begeht, ist nur mit Geldstrafe bis zum Einfachen des Verkürzungsbetrages (Abs.2) zu bestrafen.
+(4) Auf die Geldstrafen nach den Abs.2 und 3 ist §35 Abs.4 zweiter Satz anzuwenden.
 (5) Die Abgabenhehlerei ist auch dann strafbar, wenn die Person, die den Schmuggel, die Verzollungsumgehung oder die Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen hat, nicht bestraft werden kann.
 
 ## Art. 1 § 38
-<!-- {"label":"Art. 1 § 38","id":"NOR12054016","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 38","id":"NOR12057367","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-**Strafe bei Vorliegen erschwerender Umstände.**
-§ 38. (1) Mit Geldstrafe bis zum Vierfachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen,
-- a) wer einen Schmuggel, eine Hinterziehung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben
-oder eine Abgabenhehlerei nach § 37 Abs. 1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung);
+Strafe bei Vorliegen erschwerender Umstände.
+§ 38. (1) Mit Geldstrafe bis zum Dreifachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen,
+- a) wer einen Schmuggel, eine Abgabenhinterziehung oder eine Hinterziehung von Eingangs- oder Ausgangsabgaben oder eine Abgabenhehlerei nach § 37 Abs. 1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung);
 - b) wer den Schmuggel als Mitglied einer Bande von mindestens drei Personen, die sich zum Schmuggeln verbunden haben, unter Mitwirkung (§ 11) eines anderen Bandenmitglieds begeht;
 - c) wer einen Schmuggel begeht, bei dem er oder mit seinem Wissen ein anderer an der Tat Beteiligter eine Waffe oder ein anderes Mittel bei sich führt, wobei es ihm darauf ankommt, damit den Widerstand einer Person zu überwinden oder zu verhindern.
-Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfaßt auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
+Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfaßt auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
 (2) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs. 1 bezeichneten erschwerenden Umstände umfaßt.
 
 ## Art. 1 § 39
@@ -399,10 +398,10 @@ Wertzeichenvergehen.
 § 40. Wer verwendete inländische Stempelwertzeichen fahrlässig wiederverwendet, macht sich eines Finanzvergehens schuldig und wird mit einer Geldstrafe bis zu 100.000 S bestraft.
 
 ## Art. 1 § 41
-<!-- {"label":"Art. 1 § 41","id":"NOR12049665","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 41","id":"NOR12057368","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-Strafschärfung bei Rückfall.
-§ 41. (1) Ist der Täter schon zweimal wegen eines der in den §§ 33, 35 oder 37 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
+**Strafschärfung bei Rückfall.**
+§ 41. (1) Ist der Täter schon zweimal wegen eines der in den §§ 33, 35 oder 37 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe, bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, das der angedrohten Geldstrafe um die Hälfte überschritten werden.
 (2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrem Vollzug bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Bestrafte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft vollzogen worden, so beginnt die Frist erst mit Rechtskraft der Entscheidung.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
@@ -502,15 +501,16 @@ Selbstverschuldete Berauschung.
 (2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 20.000 S geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
-<!-- {"label":"Art. 1 § 53","id":"NOR12054023","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 53","id":"NOR12057369","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 ZWEITER ABSCHNITT.
 Finanzstrafverfahren.
 ERSTER UNTERABSCHNITT.
 Gemeinsame Bestimmungen.
-**Abgrenzung der gerichtlichen von der finanzstrafbehördlichen Zuständigkeit.**
+Abgrenzung der gerichtlichen von der
+finanzstrafbehördlichen Zuständigkeit.
 § 53. (1) Das Gericht ist zur Ahndung von Finanzvergehen zuständig,
-- a) wenn sich die Strafe wegen erschwerender Umstände nach § 38 richtet,
+- a) (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
 - b) wenn das Finanzvergehen vorsätzlich begangen wurde und der Wertbetrag, nach dem sich die Strafdrohung richtet (strafbestimmender Wertbetrag), 1 Million Schilling übersteigt oder wenn die Summe der strafbestimmenden Wertbeträge aus mehreren zusammentreffenden vorsätzlich begangenen Finanzvergehen 1 Million Schilling übersteigt und alle diese Vergehen in die örtliche und sachliche Zuständigkeit derselben Finanzstrafbehörde fielen.
 (2) Im Abs. 1 lit. b tritt an die Stelle des Wertbetrages von 1 Million Schilling der Wertbetrag von 500 000 S in den Fällen
 - a) des Schmuggels und der Hinterziehung von Eingangs- oder Ausgangsabgaben (§ 35),
@@ -553,11 +553,11 @@ Allgemeine Bestimmungen.
 (4) (Anm.: Aufgehoben durch Art. I Z 24 lit. b BG, BGBl. Nr. 335/1975)
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR12054024","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR12057370","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-**II. Hauptstück.**
+II. Hauptstück.
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
-**A. Zuständigkeit.**
+A. Zuständigkeit.
 § 58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden erster Instanz zuständig:
 - a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, die Hauptzollämter Wien, Linz, Salzburg, Graz, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
 - b) für Abgabenhehlerei und Monopolhehlerei die unter lit. a bezeichneten Zollämter, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
@@ -567,7 +567,7 @@ Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
 - f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgabenvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
 - g) für die unter lit. a und b angeführten Finanzvergehen im vereinfachten Verfahren gemäß § 146 außer den unter lit. a bezeichneten Zollämtern auch alle anderen Zollämter, wenn sie solche Finanzvergehen entdecken oder auf andere Weise von ihnen zuerst Kenntnis erlangen.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde erster Instanz,
-- a) wenn sich die Strafe wegen Rückfalls nach den §§ 41 oder 47 richtet oder wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 150 000 S, bei allen übrigen Finanzvergehen 300 000 S übersteigt,
+- a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 150 000 S, bei allen übrigen Finanzvergehen 300 000 S übersteigt,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§ 143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß § 125 Abs. 3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
 (3) Die Finanzstrafbehörden erster Instanz sind im Rahmen ihrer sachlichen Zuständigkeit auch zur Leistung von Amtshilfe zuständig, wenn die Amtshilfehandlung in ihrem Amtsbereich oder in Ermangelung eines solchen im Bereich der ihnen übergeordneten Finanzlandesdirektionen vorzunehmen ist.
 
@@ -1281,12 +1281,13 @@ Die Öffentlichkeit ist auszuschließen:
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
-<!-- {"label":"Art. 1 § 146","id":"NOR12054030","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 146","id":"NOR12057371","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 10 000 S verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
+§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 20 000 S verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
 - a) Finanzordnungswidrigkeiten,
-- b) die Finanzvergehen nach den §§ 33 bis 37, § 44 Abs. 1 lit. b, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1 lit. b) 5 000 S nicht übersteigt.
+- b) die Finanzvergehen nach den §§ 33 bis 37, § 44 Abs. 1 lit. b, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1 lit. b) 10 000 S nicht übersteigt;
+als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag oder der verkürzte Abgabenbetrag zu gelten.
 
 ## Art. 1 § 147
 <!-- {"label":"Art. 1 § 147","id":"NOR12043177","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
