@@ -377,7 +377,7 @@ Außerordentlicher Zivildienst
 (3) Fügt der Zivildienstleistende bei Erbringung der Dienstleistung einem Dritten einen Schaden zu, so ist, wenn er in Vollziehung der Gesetze handelt, das Amtshaftungsgesetz, BGBl. Nr. 20/1949, sonst im Verhältnis zwischen dem Zivildienstleistenden und dem Rechtsträger der Einrichtung das Dienstnehmerhaftpflichtgesetz anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12062052","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 25","id":"NOR12063403","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
 § 25. (1) Der Zivildienstleistende hat Anspruch auf:
 - 1. Taggeld und Monatsprämie (§§ 26 und 26a),
@@ -393,7 +393,7 @@ Außerordentlicher Zivildienst
 - 9. Sicherung des Arbeitsplatzes (§ 35).
 (2) Die im Abs. 1 Z 2 bis 6 erwähnten Bezüge werden nur gewährt, soweit nicht der Bund oder der Rechtsträger der Einrichtung für die Unterbringung, Verpflegung, Bekleidung oder Reinigung der Kleider oder die Beförderung der Zivildienstleistenden sorgt.
 (3) Keine Ansprüche bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden (§ 15).
-(4) Die im Abs. 1 Z 1 bis 6 erwähnten Ansprüche sind der Zwangsvollstreckung entzogen und können auf Dritte durch Rechtsgeschäfte nicht übertragen werden.
+(4) Die Exekutionsordnung regelt, inwieweit Ansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12062053","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
@@ -1075,3 +1075,19 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie im Artikel II des vorliege
 (9) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich Art. I und III Abs. 1 die Bundesregierung und
 - 2. hinsichtlich Art. III Abs. 2 bis 7 der Bundesminister für Inneres.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12160775","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu § 25, BGBl. Nr. 679/1986)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden (Anm.: tritt mit Ablauf des 31. 12. 2003 außer Kraft, vgl. Art. III Z 4, BGBl. I Nr. 31/2003).
+(Anm.: Abs. 4 bis 10 betreffen die Exekutionsordnung)
+(Anm.: Abs. 11 und 12 betreffen die Konkursordnung, die Ausgleichsordnung und die Zivilprozeßordnung)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(Anm.: Abs. 16 Außerkrafttretensbestimmung zur Exekutionsordnung)
