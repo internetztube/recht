@@ -33,15 +33,18 @@ language_status: "official"
 (2) Die Frist für den Einspruch kann nicht erstreckt werden. Bei ihrer Berechnung dürfen Ferial-, Sonn- oder Feiertage sowie die Tage des Postenlaufes nicht abgerechnet werden. Wiedereinsetzung gegen die Versäumung der Frist findet nicht statt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12023813","since":"1930-04-07"} -->
+<!-- {"label":"§ 7","id":"NOR12160185","since":"1944-10-01"} -->
 
-§ 7. (1) Der Einspruch ist bei dem Grundbuchsgerichte mündlich oder schriftlich anzubringen. Von einem Einspruch ist der Antragsteller zu verständigen.
-(2) Verspätete Einsprüche sind von Amts wegen zurückzuweisen.
+**§ 7**
+**(Anm.: aus dRGBl. I S 216/1944, zu den §§ 15 bis 22a, BGBl. Nr. 3/1930)**
+Die §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind im Geltungsbereich des österreichischen allgemeinen Grundbuchsgesetzes mit (Anm.: ... gegenstandslos) auch dort anzuwenden, wo sie bisher nicht gegolten haben. Soweit in diesen Bestimmungen auf Vorschriften verwiesen ist, die in einem Teil dieses Gebietes nicht gelten, sind die in diesem Teil geltenden entsprechenden Vorschriften anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12023814","since":"1930-04-07"} -->
+<!-- {"label":"§ 8","id":"NOR12160186","since":"1944-10-01"} -->
 
-§ 8. Wurde ein Einspruch rechtzeitig nicht erhoben, so ist hierüber auf Antrag eine Bestätigung unter Anführung der Aufgefordeten, die Einspruch nicht erhoben haben, auszustellen.
+**§ 8**
+**(Anm.: aus dRGBl. I S 216/1944, zu den §§ 15 bis 22a, BGBl. Nr. 3/1930)**
+Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf bereits anhängige Fälle der Verbücherung von Straßen-, Weg-, Eisenbahn- und Wasserbauanlagen anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12023815","since":"1930-04-07"} -->
@@ -83,6 +86,17 @@ language_status: "official"
 <!-- {"label":"§ 21","id":"NOR12023826","since":"1930-04-07"} -->
 
 § 21. Soweit die durch die Anlage verursachten Veränderungen nicht nach den vorstehenden Bestimmungen bücherlich durchgeführt werden können, ist gemäß § 28 vorzugehen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12023827","since":"1944-10-01","amended_by":"dRGBl. I S 216/1944"} -->
+
+§ 22. (1) Berührt die Anlage die Sprengel mehrerer Bezirksgerichte, so ist jedes für den in seinem Sprengel gelegenen Teil der Anlage zuständig. Diese Gerichte haben das Verfahren auch für die von der Anlage berührten landtäflichen oder im Eisenbahnbuch oder Bergbuch eingetragenen Liegenschaften durchzuführen.
+(Anm.: Abs. 2 aufgehoben durch den Ersten Abschnitt § 5, dRGBl. I S 216/1944)
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12023828","since":"1944-10-01"} -->
+
+§ 22a. Der Reichsminister der Justiz kann im Verwaltungswege bestimmen, das die Vorschriften der §§ 15 bis 22 des Liegenschaftsteilungsgesetzes auch bei anderen im öffentlichen Interesse errichteten Anlagen anwendbar sind.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12023829","since":"1930-04-07"} -->
