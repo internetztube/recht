@@ -1,0 +1,100 @@
+---
+title: "Unvereinbarkeits- und Transparenz-Gesetz"
+short: "Unv-Transparenz-G"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 330/1983"
+source_id: "10000756"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Unvereinbarkeits- und Transparenz-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12010550","since":"1983-06-24"} -->
+
+§ 1. Die Beschränkungen dieses Bundesgesetzes gelten für
+- 1. die im Art. 19 Abs. 1 B-VG bezeichneten Organe der Vollziehung,
+- 2. die Bürgermeister, ihre Stellvertreter und die Mitglieder des Stadtsenates in den Städten mit eigenem Statut,
+- 3. die Mitglieder des Nationalrates, des Bundesrates und der Landtage.
+(BGBl. Nr. 545/1980, Art. I Z 2)
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12010551","since":"1983-06-24"} -->
+
+§ 2. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre und die Mitglieder der Landesregierungen (in Wien der Bürgermeister und die amtsführenden Stadträte) dürfen während ihrer Amtstätigkeit keinen Beruf mit Erwerbsabsicht ausüben.
+(2) Unverzüglich nach Amtsantritt haben die Mitglieder der Bundesregierung und die Staatssekretäre dem Unvereinbarkeitsausschuß des Nationalrates (§ 6), die Mitglieder der Landesregierungen dem nach der Landesgesetzgebung zuständigen Ausschuß des Landtages die Ausübung eines Berufes (Abs. 1) anzuzeigen. Genehmigt der Ausschuß die Ausübung des Berufes unter Bedachtnahme auf die Gewährleistung einer objektiven und unbeeinflußten Amtsführung nicht, so ist die Ausübung des Berufes spätestens drei Monate nach einem solchen Beschluß des Ausschusses einzustellen.
+(3) Eine im Abs. 1 bezeichnete Person darf während ihrer Amtstätigkeit eine Berufstätigkeit (Abs. 1) nur mit Genehmigung des Ausschusses beginnen.
+(4) Die Verwaltung des eigenen Vermögens sowie die Ausübung von Funktionen in einer politischen Partei, in einer gesetzlichen Interessenvertretung oder freiwilligen Berufsvereinigung, in die die Person gewählt wurde, gelten nicht als Ausübung eines Berufes (Abs. 1).
+(BGBl. Nr. 545/1980, Art. I Z 3)
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12010552","since":"1983-06-24"} -->
+
+§ 3. (Verfassungsbestimmung) (1) Steht ein Unternehmen im Eigentum eines Mitgliedes der Bundesregierung, eines Staatssekretärs oder eines Mitgliedes der Landesregierung oder sind sie Eigentümer von Anteilsrechten an einer Gesellschaft oder sonstiger Anteilsrechte an einem Unternehmen, so sind sie verpflichtet, bei Antritt ihres Amtes oder unverzüglich nach Erwerb solchen Eigentums dies dem Unvereinbarkeitsausschuß des Nationalrates (§ 6) oder dem nach der Landesgesetzgebung zuständigen Ausschuß des Landtages anzuzeigen; dabei ist das Ausmaß bestehender Anteilsrechte einschließlich der des Ehegatten anzugeben. Liegt eine Beteiligung, einschließlich der des Ehegatten, über 25 vH, so dürfen solchen Gesellschaften oder Unternehmen,
+- 1. sofern es sich um Mitglieder der Bundesregierung oder um Staatssekretäre handelt, weder unmittelbar noch mittelbar Aufträge vom Bund und von der Kontrolle des Rechnungshofes gemäß Art. 126b B-VG unterliegenden Unternehmen,
+- 2. sofern es sich um Mitglieder der Landesregierung handelt, weder unmittelbar noch mittelbar Aufträge vom betreffenden Land und von wegen einer finanziellen Beteiligung dieses Landes der Kontrolle des Rechnungshofes gemäß Art. 127 Abs. 3 B-VG unterliegenden Unternehmen
+erteilt werden.
+(2) Der Abs. 1 gilt sinngemäß für die Vergabe von Aufträgen an freiberuflich tätige Mitglieder der Bundesregierung, Staatssekretäre und Mitglieder der Landesregierungen und solche freiberuflich tätige Personen, die mit einem Mitglied der Bundesregierung, einem Staatssekretär oder mit einem Mitglied der Landesregierung in einer Büro- oder Kanzleigemeinschaft tätig sind.
+(3) In den Fällen der Abs. 1 und 2 kann für Mitglieder der Bundesregierung und für Staatssekretäre der Unvereinbarkeitsausschuß des Nationalrates (§ 6), für Mitglieder der Landesregierung der nach der Landesgesetzgebung zuständige Ausschuß des Landtages Ausnahmen zulassen, sofern durch geeignete Vorkehrungen die unbedenkliche Amtsführung sichergestellt ist.
+(4) Der Unvereinbarkeitsausschuß des Nationalrates (§ 6) hat dem Bundeskanzler jene Unternehmen und freiberuflich tätigen Personen im Sinne des Abs. 2 mitzuteilen, an die keine Aufträge erteilt werden dürfen. Der Bundeskanzler hat diese Mitteilung im Amtsblatt zur Wiener Zeitung kundzumachen. Diese Bestimmung ist im Bereich der Länder sinngemäß anzuwenden.
+(BGBl. Nr. 545/1980, Art. I Z 3)
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12010554","since":"1983-06-24"} -->
+
+§ 4. (1) Die im § 1 Z 1 und 2 bezeichneten Personen dürfen, sofern sich dies nicht bereits aus § 2 Abs. 1 ergibt, während ihrer Amtstätigkeit keine leitende Stellung in einer Aktiengesellschaft, einer auf den Gebieten des Bankwesens, des Handels, der Industrie oder des Verkehrs tätigen Gesellschaft mit beschränkter Haftung oder einer Sparkasse einnehmen; insbesondere dürfen sie weder Mitglied des Vorstandes oder Aufsichtsrates einer Aktiengesellschaft, Geschäftsführer oder Mitglied des Aufsichtsrates einer Gesellschaft mit beschränkter Haftung der bezeichneten Art noch Mitglied des Vorstandes oder Sparkassenrates einer Sparkasse sein, ausgenommen bei Gemeindesparkassen auf Grund von § 17 Abs. 6 Sparkassengesetz, BGBl. Nr. 64/1979. (BGBl. Nr. 545/1980, Art. I Z 4) (Anm.: richtig: § 17 Abs. 7)
+(2) Abs. 1 ist sinngemäß auf Versicherungsanstalten auf Gegenseitigkeit mit Ausnahme der Landesversicherungsanstalten anzuwenden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12010555","since":"1983-06-24"} -->
+
+§ 5. (1) Die im § 1 Z 1 und 2 bezeichneten Personen können jedoch eine der im § 4 angeführten Stellen unter folgenden Voraussetzungen bekleiden:
+- 1. Wenn der Bund an dem betreffenden Unternehmen beteiligt ist und die Bundesregierung erklärt, es sei im Interesse des Bundes gelegen, daß sich die in Betracht kommende Person in der Leitung des Unternehmens betätige, oder
+- 2. wenn das Land oder die Gemeinde, deren Funktionär die in Betracht kommende Person ist, an dem betreffenden Unternehmen beteiligt ist und die Landesregierung oder der Stadtsenat erklärt, es sei im Interesse des Landes oder der Gemeinde gelegen, daß sich die in Betracht kommende Person in der Leitung des Unternehmens betätigt. (BGBl. Nr. 545/1980, Art. I Z 5)
+(2) Jede Betätigung gemäß Abs. 1 bedarf überdies für die Bundesminister und Staatssekretäre der nachträglichen Genehmigung des Nationalrates und für die Mitglieder der Landesregierungen der nachträglichen Genehmigung des Landtages, von dem sie gewählt wurden. Dem zur Erteilung dieser Genehmigung berufenen Vertretungskörper ist die Höhe der aus dieser Betätigung sich ergebenden Bezüge bekanntzugeben; er kann über die Verwendung Verfügungen treffen. (BGBl. Nr. 100/1931, Art. I Abs. 2)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12010556","since":"1983-06-24"} -->
+
+§ 6. (1) Der Nationalrat und der Bundesrat wählen aus ihrer Mitte nach dem Grundsatze der Verhältniswahl je einen eigenen Ausschuß (Unvereinbarkeitsausschuß), der über die Zulässigkeit der Beteiligung der Mitglieder des Nationalrates und des Bundesrates an den im § 4 aufgezählten Unternehmen zu entscheiden hat.
+(2) Die Mitglieder des Nationalrates oder Bundesrates, die eine der im § 4 bezeichneten Stellen bekleiden, haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper, und wenn die Bestellung zu einer solchen Stelle erst nach erfolgter Wahl geschah, innerhalb eines Monats nach der Bestellung dem Präsidenten oder Vorsitzenden des Vertretungskörpers hievon die Anzeige unter Angabe der Bezüge zu erstatten.
+(3) über die Zulässigkeit der Beteiligungen entscheidet der Unvereinbarkeitsausschuß mit einfacher Stimmenmehrheit; bei Stimmengleichheit, oder wenn sich die Vertreter der Partei, der das betreffende Mitglied des Nationalrates oder Bundesrates angehört, in ihrer Mehrheit gegen die Zulässigkeit der Beteiligung aussprechen, ist die Beteiligung unzulässig.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12010557","since":"1983-06-24"} -->
+
+§ 7. (1) Der Unvereinbarkeitsausschuß hat innerhalb dreier Monate Beschluß zu fassen; er teilt seine Beschlüsse dem Präsidenten oder Vorsitzenden mit, der sie dem Vertretungskörper zur Kenntnis bringt.
+(2) Lautet der Beschluß dahin, daß eine im § 4 erwähnte Beteiligung mit der Ausübung des Mandates unvereinbar ist, so hat der Präsident oder Vorsitzende den Betroffenen hievon zu verständigen und ihn aufzufordern, ihm innerhalb von drei Monaten nachzuweisen, daß er dem Beschluß entsprochen habe. Der Präsident oder Vorsitzende hat nach Ablauf dieser Frist dem Vertretungskörper Bericht zu erstatten.
+(BGBl. Nr. 545/1980, Art. I Z 6)
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12010558","since":"1983-06-24"} -->
+
+§ 8. Mitglieder eines Landtages oder die im § 1 Z 2 bezeichneten Personen können eine der im § 4 erwähnten Stellen nur mit Zustimmung des betreffenden Landtages oder der betreffenden Gemeindevertretung bekleiden; das für diese Zustimmung einzuschlagende Verfahren richtet sich nach den landesgesetzlichen Bestimmungen. Wenn diese Zustimmung nicht erteilt wird, ist § 7 sinngemäß anzuwenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12010559","since":"1983-06-24"} -->
+
+§ 9. Gegen die im § 1 aufgezählten Funktionäre kann auf Mandatsverlust erkannt werden, wenn sie ihre Stellung in gewinnsüchtiger Absicht mißbrauchen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12010560","since":"1983-06-24"} -->
+
+§ 10. (1) (Verfassungsbestimmung) Wenn eine der im § 1 genannten Personen entgegen dem Beschluß des Unvereinbarkeitsausschusses oder des nach der Landesgesetzgebung zuständigen Ausschusses des Landtages eine Berufstätigkeit im Sinne des § 2 ausübt oder eine der im § 4 bezeichneten Stellen trotz Versagens der Genehmigung inne hat, kann der nach diesem Bundesgesetz in Betracht kommende Vertretungskörper beim Verfassungsgerichtshof den Antrag stellen, auf Verlust des Amtes oder Mandates zu erkennen. Für den Nationalrat und den Bundesrat wird ein solcher Antrag durch den Unvereinbarkeitsausschuß (§ 6) gestellt. (BGBl. Nr. 545/1980, Art. I Z 7)
+(2) (Verfassungsbestimmung) Ob bestimmte Tatsachen unter § 9 fallen, hat der betreffende Vertretungskörper untersuchen zu lassen. Für den Nationalrat und den Bundesrat führt die Untersuchung der Unvereinbarkeitsausschuß (§ 6 Abs. 1), der bei der Entscheidung den § 6 Abs. 3 sinngemäß anzuwenden hat.
+(3) (Verfassungsbestimmung) Wenn nach Abs. 2 festgestellt wurde, daß eine Handlungsweise unter § 9 fällt, ist Abs. 1 sinngemäß anzuwenden.
+(4) Dem Betroffenen sind in den Fällen der Abs. 1 und 2 vor der Antragstellung von der antragstellenden Körperschaft die gegen ihn vorgebrachten Tatsachen mitzuteilen; es ist ihm Gelegenheit zur Äußerung zu geben.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12010561","since":"1983-06-24"} -->
+
+§ 11. Scheidet eine der im § 1 Z 1 und 2 bezeichneten Personen aus einer dort genannten Funktion aus, derentwegen sie auf Grund dieses Bundesgesetzes einen Beruf (eine leitende Stellung) gemäß § 2 Abs. 1 bzw. § 4 Abs. 1 nicht ausüben durfte, ohne daß ihr bzw. ihren Hinterbliebenen auf Grund des Bezügegesetzes oder eines gleichartigen Landesgesetzes ein Ruhe-(Versorgungs)Bezug gebührt, so hat der Bund bzw. das Land, dessen Landesregierung bzw. die Gemeinde, deren Stadtsenat der Betreffende angehörte, dem nach den sozialversicherungsrechtlichen Bestimmungen jeweils in Betracht kommenden Pensionsversicherungsträger einen Überweisungsbetrag zu leisten. Für die Leistung des Überweisungsbetrages und die Rechtswirkung dieser Überweisung gelten die §§ 311 ff. des Allgemeinen Sozialversicherungsgesetzes, die §§ 175 ff. des Gewerblichen Sozialversicherungsgesetzes und die §§ 167 ff. des Bauern-Sozialversicherungsgesetzes entsprechend.
+(BGBl. Nr. 545/1980, Art. I Z 8)
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12010562","since":"1983-06-24"} -->
+
+§ 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
