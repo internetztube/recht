@@ -544,12 +544,6 @@ des Gehaltes und der ruhegenussfähigen Zulagen
 Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhebezug zweitfolgenden Kalenderjahres vorzunehmen.
 (3) Der Anpassungsfaktor entspricht dem für das jeweilige Kalenderjahr gemäß § 108 Abs. 5 und § 108f ASVG festgesetzten Anpassungsfaktor.
 
-## § 37a
-<!-- {"label":"§ 37a","id":"NOR40085566","since":"2006-12-23","amended_by":"BGBl. I Nr. 165/2006"} -->
-
-**Wertausgleich**
-§ 37a. Wird Beziehern einer Pension nach dem ASVG ein Wertausgleich nach § 299a ASVG gewährt, so gebührt Beziehern einer wiederkehrenden Leistung nach diesem Bundesgesetz unter denselben Voraussetzungen zu denselben Terminen ein Wertausgleich in derselben Höhe.
-
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40048631","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
@@ -661,7 +655,7 @@ Der Tod im Monat des Wirksamwerdens der Ruhestandsversetzung ist dem Tod im Dien
 **Ausschluss der Anrechnung und Verzicht**
 § 47. (1) Die Anrechnung von Ruhegenussvordienstzeiten ist ausgeschlossen, wenn der Beamte auf die Anwartschaft auf Pensionsversorgung verzichtet hat.
 (2) Von der Anrechnung sind folgende Ruhegenussvordienstzeiten ausgeschlossen:
-- a) die Zeit, die der Beamte vor der Vollendung des 18. Lebensjahres zurückgelegt hat,
+- a) die Zeit, die der Beamte vor der Vollendung des 18. Lebensjahres zurückgelegt hat;
 - b) die Zeit, für die der Beamte auf Grund eines Dienstverhältnisses eine Anwartschaft oder einen Anspruch auf wiederkehrende Leistungen aus Mitteln eines öffentlich-rechtlichen Dienstgebers erworben hat, sofern die sich daraus ergebenden Bezüge nicht den Österreichischen Bundesbahnen abgetreten worden sind. Die Abtretung wird rechtsunwirksam, wenn der Beamte aus dem Dienststand ausscheidet, ohne dass ein Anspruch auf Pensionsversorgung entstanden ist.
 (3) Der Beamte kann die Anrechnung von Ruhegenussvordienstzeiten in jenen Fällen, in denen er einen besonderen Pensionsbeitrag zu entrichten hätte, durch schriftliche Erklärung ganz oder teilweise ausschließen. Dasselbe können seine Hinterbliebenen, wenn er vor der Anrechnung der Ruhegenussvordienstzeiten gestorben ist.
 (4) Auf das Recht, das infolge der Anrechnung erwachsen ist, kann nicht verzichtet werden.
