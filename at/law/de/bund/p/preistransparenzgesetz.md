@@ -104,11 +104,12 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 § 11. Soweit in diesem Bundesgesetz auf das Abkommen über den Europäischen Wirtschaftsraum (EWR-Abkommen) und auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Rechtsvorschriften in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12078283","since":"1994-01-01"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40023850","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 § 12. (1) Dieses Bundesgesetz tritt hinsichtlich
 - 1. des § 2, des § 7 Abs. 2 und des § 10 Z 3 mit 15. Dezember 1992 und
 - 2. der übrigen Bestimmungen gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) *1) in Kraft.
+(1a) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 Z 2 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 3, 4 und 5 Abs. 2 der Bundesminister für Gesundheit, Sport und Konsumentenschutz und
