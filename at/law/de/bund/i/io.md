@@ -758,13 +758,8 @@ Bekanntmachung der Eröffnung des Konkurses.
 
 §75. (1) Ausfertigungen des Ediktes sind zuzustellen:
 - 1. jedem Konkursgläubiger, dessen Anschrift bekannt ist;
-- 2. jedem im Unternehmen errichteten Organ der Belegschaft;
-- 3. der Finanzprokuratur;
-- 4. jedem bevorrechteten Gläubigerschutzverband;
-- 5. dem nach der Anschrift des Gemeinschuldners und dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Finanzamt mit allgemeinem Aufgabenkreis, wenn jedoch der Gemeinschuldner eine juristische Person ist, die ihren Sitz in Wien hat, dem Finanzamt für Körperschaften in Wien;
-- 6. der nach dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Landesgeschäftsstelle des Arbeitsmarktservice;
-- 7. dem nach §5 Abs.1 Insolvenz-Entgeltsicherungsgesetz zuständigen Bundesamt für Soziales und Behindertenwesen;
-- 8. der Börse, die sich am Ort des Sitzes des Unternehmens (der Niederlassung) des Gemeinschuldners, dessen Firma im Firmenbuch eingetragen ist, befindet oder bei der der Gemeinschuldner Mitglied oder Besucher ist;
+- 2. jedem im Unternehmen errichteten Organ der Belegschaft.
+- 3. - 8. (Anm.: aufgehoben durch BGBl.I Nr.73/1999)
 - 9. Der Oesterreichischen Nationalbank unter Angabe der Uhrzeit der Eröffnung, wenn der Konkurs vom Gerichtshof erster Instanz eröffnet wurde, und zwar bei nach dem 9.Dezember 1999 eröffneten Konkursen.
 (2) Ausfertigungen des Ediktes sind, wenn der Gemeinschuldner Unternehmer ist, der für ihn und der für seine Arbeitnehmer zuständigen gesetzlichen Interessenvertretung zuzustellen. Hat der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) bereits vorgelegt, so sind sie anzuschließen.
 
@@ -1247,7 +1242,7 @@ Die Bestimmungen der §§110 und 112 gelten auch für die Fortsetzung und Entsch
 
 **Inhalt der Berichtstagsatzung**
 §114b. (1) Der Masseverwalter hat in der Berichtstagsatzung zu berichten, ob die Voraussetzungen für eine sofortige Schließung des gesamten Unternehmens oder einzelner Unternehmensbereiche, eine auf bestimmte Zeit befristete Fortführung oder eine Fortführung auf einstweilen unbestimmte Zeit gegeben sind sowie ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird. In der Begründung seines Berichts hat der Masseverwalter in einer der Größe und Bedeutung des Falles angemessenen Weise auf die Markt-, Unternehmens- und Finanzlage einzugehen.
-(2) Sind die Voraussetzungen für eine Fortführung auf einstweilen unbestimmte Zeit gegeben und entspricht ein Zwangsausgleich, dessen Erfüllung voraussichtlich möglich ist, dem gemeinsamen Interesse der Konkursgläubiger, so hat das Konkursgericht nach Anhörung der Konkursgläubiger mit Beschluß die Fortführung auszusprechen und dem Gemeinschuldner auf dessen Antrag eine Frist zum Zwangsausgleichsantrag einzuräumen. Der Beschluß ist auch dem Bundesamt für Soziales und Behindertenwesen zuzustellen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig. Die Frist darf 14 Tage nicht übersteigen. Währenddessen darf das Unternehmen nicht verwertet werden.
+(2) Sind die Voraussetzungen für eine Fortführung auf einstweilen unbestimmte Zeit gegeben und entspricht ein Zwangsausgleich, dessen Erfüllung voraussichtlich möglich ist, dem gemeinsamen Interesse der Konkursgläubiger, so hat das Konkursgericht nach Anhörung der Konkursgläubiger mit Beschluß die Fortführung auszusprechen und dem Gemeinschuldner auf dessen Antrag eine Frist zum Zwangsausgleichsantrag einzuräumen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig. Die Frist darf 14 Tage nicht übersteigen. Währenddessen darf das Unternehmen nicht verwertet werden.
 
 ## § 114c
 <!-- {"label":"§ 114c","id":"NOR12039507","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
