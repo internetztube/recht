@@ -26,7 +26,7 @@ An dem Tage, an dem dieses Gesetz in Wirksamkeit tritt, erlischt die Wirksamkeit
 (2) Bei einem Kaufmann angestellte Personen, die nur ausnahmsweise zu kaufmännischen Diensten verwendet werden, sowie Personen, die vorwiegend untergeordnete Verrichtungen leisten, sind nicht als Handlungsgehilfen anzusehen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12092371","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12111760","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 **§ 2.**
 (1) Dieses Bundesgesetz findet ferner Anwendung auf das Dienstverhältnis von Personen, die vorwiegend zur Leistung kaufmännischer oder höherer, nicht kaufmännischer Dienste oder zu Kanzleiarbeiten im Geschäftsbetrieb von Unternehmungen, Anstalten oder sonstigen Dienstgebern der nachstehenden Art angestellt sind:
@@ -36,7 +36,7 @@ An dem Tage, an dem dieses Gesetz in Wirksamkeit tritt, erlischt die Wirksamkeit
 - 4. in Kanzleien der Rechtsanwälte, Notare und Patentanwälte;
 - 5. bei Zivilingenieuren, nicht autorisierten Architekten und Zivilgeometern;
 - 6. in Tabaktrafiken und Lottokollekturen;
-- 7. bei Handelsmäklern, Privatgeschäftsvermittlungen und Auskunftsbureaus;
+- 7. bei Handelsmaklern, Privatgeschäftsvermittlungen und Auskunftsbureaus;
 - 8. bei Ärzten, Zahntechnikern, in Privatheil- und -pflegeanstalten und in privaten Unterrichtsanstalten;
 - 9. im Bergbau auf vorbehaltene Mineralien einschließlich der auf Grund der Bergwerksverleihung (§ 131 des allgemeinen Berggesetzes vom 23. Mai 1854, R. G. Bl. Nr. 146) errichteten Werksanlagen.
 (2) Nach Anhörung der Körperschaften, denen die Vertretung der in Betracht kommenden Interessen obliegt, kann mit Genehmigung des Hauptausschusses durch Verordnung die Anwendung dieses Gesetzes auch auf Angestellte bei andern Dienstgebern ausgedehnt werden.

@@ -13,7 +13,7 @@ language_status: "official"
 # GmbH-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12022986","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 1","id":"NOR12038605","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 I. Hauptstück.
 Organisatorische Bestimmungen.
@@ -31,7 +31,7 @@ Errichtung der Gesellschaft.
 (3) Verpflichtungen aus Vereinbarungen über Sacheinlagen können nicht übernommen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12022988","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 3","id":"NOR12038606","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 3.
 Die Eintragung einer Gesellschaft mit beschränkter Haftung in das Firmenbuch hat zur Voraussetzung:
@@ -167,7 +167,7 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (2) Ist eine Person als Geschäftsführer eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12023005","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 18","id":"NOR12038607","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 18.
 (1) Die Gesellschaft wird durch die Geschäftsführer gerichtlich und außergerichtlich vertreten.
@@ -196,7 +196,7 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 (2) Ist nach dem Gesellschaftsvertrage jeder Geschäftsführer für sich allein zur Geschäftsführung berufen, so muß, wenn einer unter ihnen gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, dieselbe unterbleiben, es sei denn, daß der Gesellschaftsvertrag etwas anderes bestimmt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12037442","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12038608","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 22. (1) Die Geschäftsführer haben Sorge zu tragen, daß die erforderlichen Bücher der Gesellschaft geführt werden.
 (2) Jedem Gesellschafter sind ohne Verzug nach Aufstellung des Jahresabschlusses samt Lagebericht und des Konzernabschlusses samt Konzernlagebericht Abschriften zuzusenden. Er kann innerhalb von vierzehn Tagen vor der zur Prüfung des Jahresabschlusses berufenen Versammlung der Gesellschafter oder vor Ablauf der für die schriftliche Abstimmung festgesetzten Frist in die Bücher und Schriften der Gesellschaft Einsicht nehmen. Eine Bestimmung, daß den Gesellschaftern das Einsichtsrecht nicht zustehe, oder daß es innerhalb einer kürzeren Frist auszuüben oder sonstigen Beschränkungen unterworfen sei, darf in den Gesellschaftsvertrag nur aufgenommen werden, wenn ein Aufsichtsrat zu bestellen ist.
@@ -403,7 +403,7 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (2) Bei der Abstimmung im schriftlichen Wege wird die nach dem Gesetze oder dem Gesellschaftsvertrage zu einer Beschlußfassung der Generalversammlung erforderliche Mehrheit nicht nach der Zahl der abgegebenen, sondern nach der Gesamtzahl der allen Gesellschaftern zustehenden Stimmen berechnet.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12037443","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 35","id":"NOR12038609","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 35.
 (1) Der Beschlußfassung der Gesellschafter unterliegen nebst den in diesem Gesetze an anderen Stellen bezeichneten Gegenständen:
@@ -453,14 +453,14 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (5) Wenn ein Gesellschafter selbst zum Geschäftsführer oder Aufsichtsrat oder Liquidator bestellt oder als solcher abberufen werden soll, so ist er bei der Beschlußfassung in der Ausübung seines Stimmrechtes nicht beschränkt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12023039","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 40","id":"NOR12038610","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 40.
 (1) Die Beschlüsse der Generalversammlung und die auf schriftlichem Wege gefaßten Beschlüsse der Gesellschafter sind ohne Verzug in ein besonderes Protokollbuch einzutragen, in das jeder Gesellschafter während der Geschäftsstunden Einsicht nehmen kann.
 (2) Jedem Gesellschafter ist ohne Verzug nach Abhaltung der Generalversammlung oder nach einer auf schriftlichem Wege erfolgten Abstimmung der Inhalt der gefaßten Beschlüsse unter Angabe des Tages der Eintragung derselben in das Protokollbuch in einer von den Geschäftsführern unterzeichneten Abschrift (Abdruck) mittels rekommandierten Schreibens zuzusenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12023040","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 41","id":"NOR12038611","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 41.
 (1) Die Nichtigerklärung eines Beschlusses der Gesellschafter kann mittels Klage verlangt werden:
@@ -679,12 +679,12 @@ Rechtsverhältnisse der Gesellschaft.
 (3) Der Rechtsvorgänger erwirbt gegen Zahlung des geschuldeten Betrages den Geschäftsanteil des ausgeschlossenen Gesellschafters.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12023067","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 68","id":"NOR12038558","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
-§ 68.
+**§ 68.**
 (1) Ist die Zahlung des rückständigen Betrages von Rechtsvorgängern nicht zu erlangen oder sind keine Rechtsvorgänger vorhanden, so kann die Gesellschaft den Geschäftsanteil verkaufen.
 (2) Innerhalb eines Monats kann der Verkauf aus freier Hand zu einem Preise vorgenommen werden, der den Bilanzwert des Geschäftsanteiles mindestens erreicht. Nach Ablauf der einmonatlichen Frist kann die Gesellschaft den Geschäftsanteil nur im Wege öffentlicher Versteigerung verkaufen lassen.
-(3) Die Versteigerung ist durch ein hiezu befugtes Organ, durch einen Handelsmäkler oder durch das Gericht zu bewirken.
+(3) Die Versteigerung ist durch ein hiezu befugtes Organ, durch einen Handelsmakler oder durch das Gericht zu bewirken.
 (4) Der Zuschlag erlangt erst Wirksamkeit, wenn die Gesellschaft der Übertragung des Geschäftsanteils an den Ersteher zustimmt. Diese Zustimmung gilt als erteilt, wenn der Ersteher nicht binnen acht Tagen nach der Versteigerung von der Verweigerung der Zustimmung benachrichtigt worden ist.
 (5) Übersteigt der Erlös den geschuldeten Betrag, so ist der Überschuß zunächst auf den noch unberichtigten Teil der Stammeinlage in Anrechnung zu bringen. Um diesen Betrag vermindert sich die Haftung des ausgeschlossenen Gesellschafters. Ein weiter gehender Überschuß fließt dem ausgeschlossenen Gesellschafter zu.
 
@@ -916,7 +916,7 @@ Liquidation.
 (3) Zugleich mit der Eintragung ist die Firma zu löschen. Der Übergang des Vermögens der Gesellschaft und er Schulden ist als im Zeitpunkt der Eintragung bewirkt anzusehen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12023094","since":"1906-06-15"} -->
+<!-- {"label":"§ 96","id":"NOR12038612","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 96.
 Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschränkter Haftung als Ganzes einschließlich der Schulden an eine Aktiengesellschaft gegen Gewährung von Aktien der letzteren oder an eine andere Gesellschaft mit beschränkter Haftung gegen Gewährung von Geschäftsanteilen dieser übertragen wird (Fusion) und beide Teile auf die Durchführung der Liquidation verzichten. Ein solcher Beschluß bedarf der Einstimmigkeit, wenn im Gesellschaftsvertrage nichts anderes bestimmt ist. Im übrigen haben die Vorschriften des Artikels 247 des Handelsgesetzbuches sinngemäß Anwendung zu finden.
@@ -934,7 +934,7 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 § 104. Der Bundesminister für Finanzen kann auch bei Gesellschaften mit beschränkter Haftung in den Fällen, in denen sonst kein Staatskommissär und Stellvertreter gemäß § 26 Abs. 1 Kreditwesengesetz zu bestellen ist, diese Aufsichtsorgane bestellen, wenn dies zur Ausübung des Aufsichtsrechtes des Bundesministers für Finanzen nach dem Kreditwesengesetz erforderlich ist.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12023105","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 107","id":"NOR12038618","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 VI. Hauptstück.
 Ausländische Gesellschaften.
@@ -978,7 +978,7 @@ Ausländische Gesellschaften.
 § 112. Die für das Inland bestellte Vertretung hat über die inländischen Geschäfte gesondert Bücher zu führen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12023111","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 113","id":"NOR12038619","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 113.
 (1) Die Auflösung der inländischen Niederlassungen einer ausländischen Gesellschaft kann in sinngemäßer Anwendung des § 86 erfolgen. Außerdem kann sie von der politischen Landesbehörde, in deren Sprengel die inländische Hauptniederlassung ihren Sitz hat, verfügt werden:
@@ -989,7 +989,7 @@ Ausländische Gesellschaften.
 (3) Die Abwicklung der Geschäfte der inländischen Niederlassungen hat unter sinngemäßer Anwendung der Bestimmungen über die Liquidation von Gesellschaften mit beschränkter Haftung zu erfolgen.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12023112","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 114","id":"NOR12038620","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 114. Der § 102 ist auf ausländische Gesellschaften sinngemäß anzuwenden. Weitere Einzahlungen auf die nicht voll eingezahlten Stammeinlagen und sonstige Veränderungen des Stammkapitals sind von der für das Inland bestellten Vertretung zum Firmenbuch anzumelden.
 

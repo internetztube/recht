@@ -429,12 +429,12 @@ Bezirksgerichte.
 Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12020830","since":"1993-07-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 51","id":"NOR12038555","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 **Handelsgerichte.**
 § 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 100 000 S übersteigt:
 - 1. Streitigkeiten aus Handelsgeschäften, wenn die Klage gegen einen Kaufmann, eine Handelsgesellschaft oder eine registrierte Genossenschaft gerichtet ist und das Geschäft auf seiten des Beklagten ein Handelsgeschäft ist;
-- 2. Streitigkeiten, die aus den Berufsgeschäften von Handelsmäklern (Sensalen), Wägern, Messern und anderen Personen, die zur Vornahme und Bestätigung solcher Geschäfte im Handelsverkehr bestellt sind, entstehen, wenn diese Streitigkeiten zwischen ihnen und ihren Auftraggebern geführt werden;
+- 2. Streitigkeiten, die aus den Berufsgeschäften von Handelsmaklern (Sensalen), Wägern, Messern und anderen Personen, die zur Vornahme und Bestätigung solcher Geschäfte im Handelsverkehr bestellt sind, entstehen, wenn diese Streitigkeiten zwischen ihnen und ihren Auftraggebern geführt werden;
 - 3. Streitigkeiten aus den Rechtsverhältnissen der Kaufleute mit ihren Prokuristen, Handlungsbevollmächtigten und Handlungsgehilfen, ferner aus den Rechtsverhältnissen aller dieser Personen zu Dritten, denen sie sich im Gewerbe des Arbeitgebers verantwortlich gemacht haben, und aus den Rechtsverhältnissen zwischen Dritten und solchen Personen, die wegen mangelnder Prokura oder Handlungsvollmacht haften, soweit nicht das Gewerbegericht zuständig ist;
 - 4. Streitigkeiten aus der Veräußerung eines Handelsgewerbes zwischen den Vertragsteilen;
 - 5. Streitigkeiten über das Recht der Verwendung einer Handelsfirma und die sich aus diesem Recht ergebenden Streitigkeiten;
@@ -1023,7 +1023,7 @@ das Bezirksgericht, in dessen Sprengel die unbeweglichen Sachen ganz oder mit ih
 Die gerichtliche Aufkündigung einer Hypothekarforderung (§. 59 allgemeines Grundbuchsgesetz) hat stets bei dem Grundbuchsgerichte zu erfolgen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12020917","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 120","id":"NOR12038599","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 Führung des Firmenbuchs; gesellschaftsrechtliche
 Angelegenheiten

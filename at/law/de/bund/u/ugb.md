@@ -13,7 +13,7 @@ language_status: "official"
 # Unternehmensgesetzbuch
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12021533","since":"1960-07-28","amended_by":"BGBl. Nr. 153/1960"} -->
+<!-- {"label":"§ 1","id":"NOR12038567","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 Erstes Buch.
 Handelsstand.
@@ -22,12 +22,12 @@ Handelsstand.
 § 1. (1) Kaufmann im Sinne dieses Gesetzbuchs ist, wer ein Handelsgewerbe betreibt.
 (2) Als Handelsgewerbe gilt jeder Gewerbebetrieb, der eine der nachstehend bezeichneten Arten von Geschäften zum Gegenstande hat:
 - 1. die Anschaffung und Weiterveräußerung von beweglichen Sachen (Waren) oder Wertpapieren, ohne Unterschied, ob die Waren unverändert oder nach einer Bearbeitung weiter veräußert werden;
-- 2. die Übernahme der Verarbeitung oder Verarbeitung von Waren für Andere, sofern der Betrieb über den Umfang des Handwerks hinausgeht;
+- 2. die Übernahme der Bearbeitung oder Verarbeitung von Waren für Andere, sofern der Betrieb über den Umfang des Handwerks hinausgeht;
 - 3. die Übernahme von Versicherungen gegen Prämie;
 - 4. die Bankier- und Geldwechslergeschäfte;
 - 5. die Übernahme der Beförderung von Gütern oder Reisenden zur See, die Geschäfte der Frachtführer oder der zur Beförderung von Personen zu Lande oder auf Binnengewässern bestimmten Anstalten sowie die Geschäfte der Schleppschiffahrtsunternehmer;
 - 6. die Geschäfte der Kommissionäre, der Spediteure oder der Lagerhalter;
-- 7. die Geschäfte der Handelsvertreter oder der Handelsmäkler;
+- 7. die Geschäfte der Handelsvertreter oder der Handelsmakler;
 - 8. die Verlagsgeschäfte sowie die sonstigen Geschäfte des Buch- oder Kunsthandels;
 - 9. die Geschäfte der Druckereien, sofern ihr Vertrieb über den Umfang des Handwerks hinausgeht.
 
@@ -94,7 +94,7 @@ Firmenbuch.
 (2) Die gleiche Form ist für eine Vollmacht zur Anmeldung erforderlich. Rechtsnachfolger eines Betheiligten haben die Rechtsnachfolge soweit thunlich durch öffentliche Urkunden nachzuweisen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12021545","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 13","id":"NOR12038621","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 13. Für die Anmeldungen, Zeichnungen, Einreichungen, Eintragungen und Bekanntmachungen von im Inland errichteten Zweigniederlassungen eines Einzelkaufmannes oder einer juristischen Person mit ausländischer Hauptniederlassung oder einer Handelsgesellschaft mit ausländischem Sitz gelten, soweit nicht das ausländische Recht Abweichungen nötig macht, sinngemäß die Vorschriften für Hauptniederlassungen oder Niederlassungen am Sitz der Gesellschaft.
 
@@ -322,74 +322,6 @@ Firmenbuch.
 <!-- {"label":"§ 58","id":"NOR12021592","since":"1939-03-01"} -->
 
 § 58. Der Handlungsbevollmächtigte kann ohne Zustimmung des Inhabers des Handelsgeschäfts seine Handlungsvollmacht auf einen anderen nicht übertragen.
-
-## § 93
-<!-- {"label":"§ 93","id":"NOR12021627","since":"1939-03-01"} -->
-
-**Achter Abschnitt.**
-**Handelsmäkler.**
-§ 93. (1) Wer gewerbsmäßig für andere Personen, ohne von ihnen auf Grund eines Vertragsverhältnisses ständig damit betraut zu sein, die Vermittlung von Verträgen über Anschaffung oder Veräußerung von Waren oder Wertpapieren, über Versicherungen, Güterbeförderungen, Bodmerei, Schiffsmiete oder sonstige Gegenstände des Handelsverkehrs übernimmt, hat die Rechte und Pflichten eines Handelsmäklers.
-(2) Auf die Vermittlung anderer als der bezeichneten Geschäfte, insbesondere auf die Vermittlung von Geschäften über unbewegliche Sachen, finden, auch wenn die Vermittlung durch einen Handelsmäkler erfolgt, die Vorschriften dieses Abschnitts keine Anwendung.
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR12021628","since":"1939-03-01"} -->
-
-§ 94. (1) Der Handelsmäkler hat, sofern nicht die Parteien ihm dies erlassen oder der Ortsgebrauch mit Rücksicht auf die Gattung der Ware davon entbindet, unverzüglich nach dem Abschlusse des Geschäfts jeder Partei eine von ihm unterzeichnete Schlußnote zuzustellen, welche die Parteien, den Gegenstand und die Bedingungen des Geschäfts, insbesondere bei Verkäufen von Waren oder Wertpapieren deren Gattung und Menge sowie den Preis und die Zeit der Lieferung, enthält.
-(2) Bei Geschäften, die nicht sofort erfüllt werden sollen, ist die Schlußnote den Parteien zu ihrer Unterschrift zuzustellen und jeder Partei die von der anderen unterschriebene Schlußnote zu übersenden.
-(3) Verweigert eine Partei die Annahme oder Unterschrift der Schlußnote, so hat der Handelsmäkler davon der anderen Partei unverzüglich Anzeige zu machen.
-
-## § 95
-<!-- {"label":"§ 95","id":"NOR12021629","since":"1939-03-01"} -->
-
-§ 95. (1) Nimmt eine Partei eine Schlußnote an, in der sich der Handelsmäkler die Bezeichnung der anderen Partei vorbehalten hat, so ist sie an das Geschäft mit der Partei, welche ihr nachträglich bezeichnet wird, gebunden, es sei denn, daß gegen diese begründete Einwendungen zu erheben sind.
-(2) Die Bezeichnung der anderen Partei hat innerhalb der ortsüblichen Frist, in Ermangelung einer solchen innerhalb einer den Umständen nach angemessenen Frist zu erfolgen.
-(3) Unterbleibt die Bezeichnung oder sind gegen die bezeichnete Person oder Firma begründete Einwendungen zu erheben, so ist die Partei befugt, den Handelsmäkler auf die Erfüllung des Geschäfts in Anspruch zu nehmen. Der Anspruch ist ausgeschlossen, wenn sich die Partei auf die Aufforderung des Handelsmäklers nicht unverzüglich darüber erklärt, ob sie Erfüllung verlange.
-
-## § 96
-<!-- {"label":"§ 96","id":"NOR12021630","since":"1939-03-01"} -->
-
-§ 96. Der Handelsmäkler hat, sofern nicht die Parteien ihm dies erlassen oder der Ortsgebrauch mit Rücksicht auf die Gattung der Ware davon entbindet, von jeder durch seine Vermittlung nach Probe verkauften Ware die Probe, falls sie ihm übergeben ist, so lange aufzubewahren, bis die Ware ohne Einwendung gegen ihre Beschaffenheit angenommen oder das Geschäft in anderer Weise erledigt wird. Er hat die Probe durch ein Zeichen kenntlich zu machen.
-
-## § 97
-<!-- {"label":"§ 97","id":"NOR12021631","since":"1939-03-01"} -->
-
-§ 97. Der Handelsmäkler gilt nicht als ermächtigt, eine Zahlung oder eine andere im Vertrage bedungene Leistung in Empfang zu nehmen.
-
-## § 98
-<!-- {"label":"§ 98","id":"NOR12021632","since":"1939-03-01"} -->
-
-§ 98. Der Handelsmäkler haftet jeder der beiden Parteien für den durch sein Verschulden entstehenden Schaden.
-
-## § 99
-<!-- {"label":"§ 99","id":"NOR12021633","since":"1939-03-01"} -->
-
-§ 99. Ist unter den Parteien nichts darüber vereinbart, wer den Mäklerlohn bezahlen soll, so ist er in Ermangelung eines abweichenden Ortsgebrauchs von jeder Partei zur Hälfte zu entrichten.
-
-## § 100
-<!-- {"label":"§ 100","id":"NOR12021634","since":"1990-08-01"} -->
-
-§ 100. (1) Der Handelsmäkler ist verpflichtet, ein Tagebuch zu führen und in dieses alle abgeschlossenen Geschäfte täglich einzutragen. Die Eintragungen sind nach der Zeitfolge zu bewirken; sie haben die im § 94 Abs. 1 bezeichneten Angaben zu enthalten.
-(2) Die Vorschriften der §§ 190, 212 über die Einrichtung und Aufbewahrung der Handelsbücher sind auf das Tagebuch des Handelsmäklers anzuwenden.
-
-## § 101
-<!-- {"label":"§ 101","id":"NOR12021635","since":"1939-03-01"} -->
-
-§ 101. Der Handelsmäkler ist verpflichtet, den Parteien jederzeit auf Verlangen Auszüge aus dem Tagebuche zu geben, die von ihm unterzeichnet sind und alles enthalten, was von ihm in Ansehung des vermittelten Geschäfts eingetragen ist.
-
-## § 102
-<!-- {"label":"§ 102","id":"NOR12021636","since":"1939-03-01"} -->
-
-§ 102. Im Laufe eines Rechtsstreits kann das Gericht auch ohne Antrag einer Partei die Vorlegung des Tagebuchs anordnen, um es mit der Schlußnote, den Auszügen oder anderen Beweismitteln zu vergleichen.
-
-## § 103
-<!-- {"label":"§ 103","id":"NOR12021637","since":"1975-01-01"} -->
-
-§ 103. Handelsmäkler, die den Vorschriften über die Führung und Aufbewahrung des Tagebuchs zuwiderhandeln, werden mit Geldstrafe von zwei Tagsätzen bis zu 90 Tagessätzen, wenn die Tat auf Gewinnsucht beruht, bis zu 360 Tagessätzen, bestraft.
-
-## § 104
-<!-- {"label":"§ 104","id":"NOR12021638","since":"1939-03-01"} -->
-
-§ 104. Auf Personen, welche die Vermittlung von Warengeschäften im Kleinverkehre besorgen, finden die Vorschriften über Schlußnoten und Tagebücher keine Anwendung.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12021639","since":"1939-03-01"} -->
@@ -1019,7 +951,7 @@ Sechster Titel.
 (2) Für immaterielle Gegenstände des Anlagevermögens, die nicht entgeltlich erworben wurden, darf ein Aktivposten nicht angesetzt werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12021914","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 198","id":"NOR12038622","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Inhalt der Bilanz**
 § 198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die unversteuerten Rücklagen, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern.
@@ -1037,7 +969,7 @@ Sechster Titel.
 Eine Verpflichtung zur Rückstellung besteht nicht, soweit es sich um Rückstellungen von untergeordneter Bedeutung handelt.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR12021923","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 199","id":"NOR12038623","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Haftungsverhältnisse**
 § 199. Unter der Bilanz sind Verbindlichkeiten aus der Begebung und Übertragung von Wechseln, Bürgschaften, Garantien sowie sonstigen vertraglichen Haftungsverhältnissen, soweit sie nicht auf der Passivseite auszuweisen sind, zu vermerken.
@@ -1049,7 +981,7 @@ Eine Verpflichtung zur Rückstellung besteht nicht, soweit es sich um Rückstell
 § 200. In der Gewinn- und Verlustrechnung sind die Erträge und Aufwendungen unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern. Der Jahresüberschuß (Jahresfehlbetrag) und der Bilanzgewinn (Bilanzverlust) sind gesondert auszuweisen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR12021925","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 201","id":"NOR12038624","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **DRITTER TITEL**
 **Bewertungsvorschriften**
@@ -1074,7 +1006,7 @@ Eine Verpflichtung zur Rückstellung besteht nicht, soweit es sich um Rückstell
 - 3. Jener Teil des Unterschiedsbetrags, der den Aktiven und Passiven des übertragenen Vermögens zugeordnet werden kann, ist als Umgründungsmehrwert gesondert auszuweisen; auf diesen Wert sind die für Vermögensgegenstände und Schulden geltenden Bestimmungen anzuwenden. Ein danach verbleibender Restbetrag darf als Firmenwert angesetzt werden.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR12036730","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 203","id":"NOR12038625","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 Wertansätze für Gegenstände des Anlagevermögens;
 **Anschaffungs- und Herstellungskosten**
@@ -1085,7 +1017,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (5) Als Geschäfts(Firmen)wert darf der Unterschiedsbetrag angesetzt werden, um den die Gegenleistung für die Übernahme eines Betriebes die Werte der einzelnen Vermögensgegenstände abzüglich der Schulden im Zeitpunkt der Übernahme übersteigt. Die Abschreibung des Geschäfts(Firmen)werts ist planmäßig längstens auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, zu verteilen.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR12021928","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 204","id":"NOR12038626","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Abschreibungen und Zuschreibungen im Anlagevermögen**
 § 204. (1) Die Anschaffungs- oder Herstellungskosten sind bei den Gegenständen des Anlagevermögens, deren Nutzung zeitlich begrenzt ist, um planmäßige Abschreibungen zu vermindern. Der Plan muß die Anschaffungs- oder Herstellungskosten auf die Geschäftsjahre verteilen, in denen der Vermögensgegenstand voraussichtlich wirtschaftlich genutzt werden kann.
@@ -1108,7 +1040,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (3) Bei Aufträgen, deren Ausführung sich über mehr als zwölf Monate erstreckt, dürfen angemessene Teile der Verwaltungs- und Vertriebskosten angesetzt werden, falls eine verläßliche Kostenrechnung vorliegt und soweit aus der weiteren Auftragsabwicklung keine Verluste drohen.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12021931","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 207","id":"NOR12038627","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Abschreibungen auf Gegenstände des Umlaufvermögens**
 § 207. (1) Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um diese mit dem Wert anzusetzen, der sich aus einem niedrigeren Börsenkurs oder Marktpreis am Abschlußstichtag ergibt. Ist ein Börsenkurs oder Marktpreis nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den Wert, der dem Vermögensgegenstand am Abschlußstichtag beizulegen ist, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
@@ -1116,7 +1048,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (3) Ein niedrigerer Wertansatz darf beibehalten werden, auch wenn die Gründe dafür nicht mehr bestehen.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR12021932","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 208","id":"NOR12038628","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Berücksichtigung steuerlicher Vorschriften**
 § 208. Ist nach Steuerrecht bei der Gewinnermittlung die Gewährung einer steuerlichen Begünstigung, insbesondere die Anerkennung eines steuerlich zulässigen Wertansatzes, davon abhängig, daß ein entsprechender Ansatz im Jahresabschluß erfolgt, so darf insoweit von den handelsrechtlichen Vorschriften bei der Aufstellung des Jahresabschlusses abgewichen werden.
@@ -1129,14 +1061,14 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (2) Gleichartige Gegenstände des Finanzanlage- und des Vorratsvermögens, Wertpapiere (Wertrechte) sowie andere gleichartige oder annähernd gleichwertige bewegliche Vermögensgegenstände können jeweils zu einer Gruppe zusammengefaßt und mit dem gewogenen Durchschnittswert angesetzt werden. Soweit es den Grundsätzen ordnungsmäßiger Buchführung entspricht, kann für den Wertansatz gleichartiger Vermögensgegenstände des Vorratsvermögens unterstellt werden, daß die zuerst oder zuletzt angeschafften oder hergestellten Vermögensgegenstände zuerst oder in einer sonstigen bestimmten Folge verbraucht oder veräußert worden sind.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12021934","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 210","id":"NOR12038629","since":"1996-07-01"} -->
 
 **Abschreibung der Aufwendungen für das Ingangsetzen,**
 **Erweitern und Umstellen eines Betriebes**
 § 210. Der für das Ingangsetzen, Erweitern und Umstellen eines Betriebes eingesetzte Betrag ist in jedem Geschäftsjahr zu mindestens einem Fünftel durch Abschreibungen zu tilgen. Bei der Bemessung des Abschreibungszeitraums ist auf den Grundsatz der Vorsicht (§ 201 Abs. 1 Z 4) Bedacht zu nehmen.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12021935","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 211","id":"NOR12038630","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Wertansätze von Passivposten**
 § 211. (1) Verbindlichkeiten sind zu ihrem Rückzahlungsbetrag, Rentenverpflichtungen zum Barwert der zukünftigen Auszahlungen anzusetzen. Rückstellungen sind in der Höhe anzusetzen, die nach vernünftiger kaufmännischer Beurteilung notwendig ist. Im Rahmen der Bewertung ist auf den Grundsatz der Vorsicht (§ 201 Abs. 1 Z 4) Bedacht zu nehmen.
@@ -1177,7 +1109,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 § 216. Wer Eintragungen oder Aufbewahrungen in der Form des § 189 Abs. 3 vorgenommen hat muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, die benötigte Anzahl ohne Hilfsmittel lesbarer, dauerhafter Wiedergaben beibringen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR12021941","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 221","id":"NOR12038631","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **ZWEITER ABSCHNITT**
 **Ergänzende Vorschriften für Kapitalgesellschaften**
@@ -1205,7 +1137,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (2) Der Jahresabschluß hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Anhang die erforderlichen zusätzlichen Angaben zu machen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR12021943","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 223","id":"NOR12038632","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Allgemeine Grundsätze für die Gliederung**
 § 223. (1) Die einmal gewählte Form der Darstellung, insbesondere die Gliederung der aufeinanderfolgenden Bilanzen und Gewinn- und Verlustrechnungen, ist beizubehalten. Ein Abweichen von diesem Grundsatz ist nur unter Beachtung der im § 222 Abs. 2 umschriebenen Zielsetzung zulässig. Die Abweichungen sind im Anhang anzugeben und zu begründen.
@@ -1220,7 +1152,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (8) Gliederung und Bezeichnung der mit arabischen Zahlen versehenen Posten der Bilanz und der Gewinn- und Verlustrechnung sind zu ändern, wenn dies wegen Besonderheiten der Kapitalgesellschaft zur Aufstellung eines klaren und übersichtlichen Jahresabschlusses erforderlich ist. Der Bundesminister für Justiz kann im Einvernehmen mit dem in seinem Wirkungsbereich berührten Bundesminister verbindliche Formblätter durch Verordnung festlegen.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR12036412","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 224","id":"NOR12038633","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **DRITTER TITEL**
 **Bilanz**
@@ -1292,7 +1224,7 @@ D. Verbindlichkeiten:
 E. Rechnungsabgrenzungsposten.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR12021945","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 225","id":"NOR12038634","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Vorschriften zu einzelnen Posten der Bilanz**
 § 225. (1) Ist das Eigenkapital durch Verluste aufgebraucht und ergibt sich ein Überschuß der Schulden über die Vermögensgegenstände unter Berücksichtigung der Rechnungsabgrenzungsposten, so lautet dieser Posten „Nicht durch Eigenkapital gedeckter Fehlbetrag“. Im Anhang ist zu erläutern, ob eine Überschuldung im Sinne des Insolvenzrechts vorliegt.
@@ -1304,7 +1236,7 @@ E. Rechnungsabgrenzungsposten.
 (7) Bei bebauten Grundstücken ist der Grundwert in der Bilanz anzumerken oder im Anhang anzugeben.
 
 ## § 226
-<!-- {"label":"§ 226","id":"NOR12021946","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 226","id":"NOR12038635","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Entwicklung des Anlagevermögens, Pauschalwertberichtigung**
 § 226. (1) In der Bilanz oder im Anhang ist die Entwicklung der einzelnen Posten des Anlagevermögens und des Postens „Aufwendungen für das Ingangsetzen, Erweitern und Umstellen eines Betriebes“ (§ 210) darzustellen. Dabei sind, ausgehend von den gesamten Anschaffungs- und Herstellungskosten, die Zugänge, Abgänge, Umbuchungen und Zuschreibungen des Geschäftsjahrs sowie die Abschreibungen in ihrer gesamten Höhe gesondert aufzuführen. Die Abschreibungen des Geschäftsjahrs sind entweder in der Bilanz bei dem betreffenden Posten zu vermerken oder im Anhang in einer der Gliederung des Anlagevermögens entsprechenden Aufgliederung anzugeben.
@@ -1320,7 +1252,7 @@ E. Rechnungsabgrenzungsposten.
 § 227. Forderungen mit einer Laufzeit von mindestens fünf Jahren sind jedenfalls als Ausleihungen auszuweisen. Ausleihungen mit einer Restlaufzeit bis zu einem Jahr sind im Anhang anzugeben.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR12021948","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 228","id":"NOR12038636","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Beteiligungen, verbundene Unternehmen**
 § 228. (1) Beteiligungen sind Anteile an anderen Unternehmen, die bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesen Unternehmen zu dienen. Dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht. Als Beteiligung gelten im Zweifel Anteile an einer Kapitalgesellschaft oder an einer Genossenschaft, deren Nennbeträge insgesamt den vierten Teil des Nennkapitals dieser Gesellschaft erreichen.
@@ -1328,7 +1260,7 @@ E. Rechnungsabgrenzungsposten.
 (3) Verbundene Unternehmen im Sinne dieser Vorschriften sind solche Unternehmen, die nach den Vorschriften über die vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung) in den Konzernabschluß eines Mutterunternehmens gemäß § 244 einzubeziehen sind, das als oberstes Mutterunternehmen den am weitestgehenden Konzernabschluß gemäß §§ 244 bis 267 aufzustellen hat, auch wenn die Aufstellung unterbleibt. Dies gilt sinngemäß, wenn das oberste Mutterunternehmen seinen Sitz im Ausland hat. Tochterunternehmen, die gemäß §§ 248 oder 249 nicht einbezogen werden, sind ebenfalls verbundene Unternehmen.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR12021949","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 229","id":"NOR12038637","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Eigenkapital**
 § 229. (1) Das Nennkapital ist auf der Passivseite mit dem Nennbetrag der übernommenen Einlagen anzusetzen. Die nicht eingeforderten ausstehenden Einlagen sind von diesem Posten offen abzusetzen. Der eingeforderte, aber noch nicht eingezahlte Betrag ist unter den Forderungen gesondert auszuweisen und entsprechend zu bezeichnen.
@@ -1348,7 +1280,7 @@ E. Rechnungsabgrenzungsposten.
 (2) In der Bilanz oder im Anhang sind die Zuweisung und die Auflösung entsprechend den Posten des Anlagevermögens gesondert anzuführen.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR12021951","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 231","id":"NOR12038638","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **VIERTER TITEL**
 **Gewinn- und Verlustrechnung**
@@ -1428,7 +1360,7 @@ E. Rechnungsabgrenzungsposten.
 - 28. Bilanzgewinn/Bilanzverlust.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR12021952","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 232","id":"NOR12038639","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Vorschriften zu einzelnen Posten der Gewinn- und Verlustrechnung**
 § 232. (1) Als Umsatzerlöse sind die für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Erlöse aus dem Verkauf und der Nutzungsüberlassung von Erzeugnissen und Waren sowie aus Dienstleistungen nach Abzug von Erlösschmälerungen und Umsatzsteuer auszuweisen.
@@ -1438,7 +1370,7 @@ E. Rechnungsabgrenzungsposten.
 (5) Außerplanmäßige Abschreibungen gemäß § 204 Abs. 2 sind gesondert auszuweisen.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR12021953","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 233","id":"NOR12038640","since":"1996-07-01"} -->
 
 Außerordentliche Erträge und Aufwendungen
 § 233. (1) Unter den Posten „außerordentliche Erträge“ (§ 231 Abs. 2 Z 18 und Abs. 3 Z 17) und „außerordentliche Aufwendungen“ (§ 231 Abs. 2 Z 19 und Abs. 3 Z 18) sind nur solche Erträge und Aufwendungen auszuweisen, die außerhalb der gewöhnlichen Geschäftstätigkeit des Unternehmens anfallen. Sind solche Beträge wesentlich, so sind sie im Anhang einzeln zu erläutern.
@@ -1451,13 +1383,13 @@ Außerordentliche Erträge und Aufwendungen
 § 234. Im Posten „Steuern vom Einkommen und vom Ertrag“ sind die Beträge auszuweisen, die das Unternehmen als Steuerschuldner vom Einkommen und Ertrag zu entrichten hat. Dabei sind Erträge aus Steuergutschriften sowie aus der Auflösung von nicht bestimmungsgemäß verwendeten Rückstellungen gesondert auszuweisen, soweit sie für die Beurteilung der Ertragslage nicht von untergeordneter Bedeutung sind.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR12021955","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 235","id":"NOR12038641","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Beschränkung der Ausschüttung von Zuschreibungsbeträgen**
 § 235. Der Zuschreibungsbetrag gemäß § 204 Abs. 3 darf den ausschüttbaren Gewinn des Jahres der Zuschreibung nicht vermehren. Dies gilt auch für eine Auflösung der Bewertungsreserve aus anderen als den im § 205 Abs. 2 genannten Gründen.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR12021956","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 236","id":"NOR12038642","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **FÜNFTER TITEL**
 **Anhang und Lagebericht**
@@ -1470,7 +1402,7 @@ Insbesondere sind anzugeben:
 - 4. bei Aufträgen gemäß § 206 Abs. 3, deren Ausführung sich über mehr als zwölf Monate erstreckt, der Betrag, der im Abschlußjahr und der insgesamt für die Herstellungskosten angesetzt worden ist.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR12021957","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 237","id":"NOR12038643","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Ergänzende Angaben zur Erläuterung der Bilanz**
 **und der Gewinn- und Verlustrechnung**
@@ -1491,7 +1423,7 @@ Insbesondere sind anzugeben:
 - 10. der in der Bilanz nicht gesondert ausgewiesene Betrag der Einlagen von stillen Gesellschaftern.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR12021958","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 238","id":"NOR12038644","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Weitere Angaben im Anhang**
 § 238. Im Anhang sind auch anzugeben:
@@ -1514,7 +1446,7 @@ Insbesondere sind anzugeben:
 (2) Im Anhang sind alle im Geschäftsjahr tätigen Mitglieder des Vorstands und des Aufsichtsrats, auch wenn sie im Geschäftsjahr oder später ausgeschieden sind, mit dem Familiennamen und mindestens einem ausgeschriebenen Vornamen anzugeben. Der Vorsitzende des Aufsichtsrats, seine Stellvertreter und ein etwaiger Vorsitzender des Vorstands sind als solche zu bezeichnen.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12021960","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 240","id":"NOR12038645","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Pflichtangaben bei Aktiengesellschaften**
 § 240. Im Anhang sind von Aktiengesellschaften auch Angaben zu machen über
@@ -1541,14 +1473,14 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (4) Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so kann sie unterbleiben.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12021962","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 242","id":"NOR12038646","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Größenabhängige Erleichterung**
 § 242. (1) § 237 Z 9 braucht von einer kleinen Aktiengesellschaft (§ 221 Abs. 1) nicht angewendet zu werden.
 (2) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen in ihrem Anhang nur die im § 277 Abs. 1 vorletzter Satz angeführten Angaben aufzunehmen. Auf ein schriftliches Verlangen einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den Nennbetrag von 20 Millionen Schilling erreichen, ist ein vollständiger Anhang zu erstellen; dieses Verlangen muß vor Ablauf des Geschäftsjahrs bei der Gesellschaft einlangen.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR12021963","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 243","id":"NOR12038647","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Lagebericht**
 § 243. (1) Im Lagebericht sind der Geschäftsverlauf und die Lage des Unternehmens so darzustellen, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird.
@@ -1558,7 +1490,7 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 3. den Bereich Forschung und Entwicklung.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR12021964","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 244","id":"NOR12038648","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **DRITTER ABSCHNITT**
 **Konzernabschluß und Konzernlagebericht**
@@ -1591,7 +1523,7 @@ jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minder
 (4) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung festzustellen, ob die in einem anderen Staat geltenden Vorschriften für die Konzernabschlüsse und Konzernlageberichte gleichwertig sind, welche Voraussetzungen im Ausland aufgestellte Konzernabschlüsse und Konzernlageberichte erfüllen müssen und wie die Befähigung von Abschlußprüfern beschaffen sein muß, damit der Konzernabschluß nach Abs. 1 gleichwertig ist. Erforderlichenfalls sind zusätzliche Angaben und Erläuterungen zum Konzernabschluß vorzuschreiben, um die Gleichwertigkeit dieser Konzernabschlüsse und Konzernlageberichte mit solchen nach diesem Gesetz herzustellen.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR12021966","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 246","id":"NOR12038649","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Größenabhängige Befreiungen**
 § 246. (1) Ein Mutterunternehmen ist von der Pflicht, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, befreit, wenn
@@ -1620,7 +1552,7 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (3) Die Tochterunternehmen haben dem Mutterunternehmen ihre Jahresabschlüsse, Lageberichte, Konzernabschlüsse, Konzernlageberichte und, wenn eine Prüfung des Jahresabschlusses oder des Konzernabschlusses stattgefunden hat, die Prüfungsberichte sowie, wenn ein Zwischenabschluß aufzustellen ist, einen auf den Stichtag des Konzernabschlusses aufgestellten Abschluß unverzüglich einzureichen. Das Mutterunternehmen kann von jedem Tochterunternehmen alle Aufklärungen und Nachweise verlangen, welche die Aufstellung des Konzernabschlusses und des Konzernlageberichts erfordert.
 
 ## § 248
-<!-- {"label":"§ 248","id":"NOR12021968","since":"1994-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 248","id":"NOR12038650","since":"1996-07-01"} -->
 
 **Verbot der Einbeziehung**
 § 248. (1) Ein Tochterunternehmen darf in den Konzernabschluß nicht einbezogen werden, wenn sich seine Tätigkeit von der Tätigkeit der anderen einbezogenen Unternehmen derart unterscheidet, daß die Einbeziehung in den Konzernabschluß mit der Verpflichtung, ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln, unvereinbar ist; § 263 über die Einbeziehung von assoziierten Unternehmen bleibt unberührt.
@@ -1657,7 +1589,7 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (3) Der Konzernanhang und der Anhang des Jahresabschlusses des Mutterunternehmens dürfen zusammengefaßt werden. In diesem Falle müssen der Konzernabschluß und der Jahresabschluß des Mutterunternehmens gemeinsam offengelegt und dürfen auch die Prüfungsberichte und die Bestätigungsvermerke zusammengefaßt werden.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR12021972","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 252","id":"NOR12038651","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Stichtag für die Aufstellung**
 § 252. (1) Der Konzernabschluß ist auf den Stichtag des Jahresabschlusses des Mutterunternehmens oder auf den hievon abweichenden Stichtag der Jahresabschlüsse der bedeutendsten oder der Mehrzahl der in den Konzernabschluß einbezogenen Unternehmen aufzustellen; die Abweichung vom Abschlußstichtag des Mutterunternehmens ist im Konzernanhang anzugeben und zu begründen.
@@ -1705,7 +1637,7 @@ Bei Ansatz mit dem Buchwert gemäß Z 1 ist ein sich ergebender Unterschiedsbetr
 Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf die Vermögens-, Finanz- und Ertragslage des Konzerns wesentlich ist, zu erläutern.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR12021977","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 257","id":"NOR12038652","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Zusammenfassung von Aufwendungen und Erträgen verbundener**
 **Unternehmen (Aufwands- und Ertragskonsolidierung)**
@@ -1715,7 +1647,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (2) Aufwendungen und Erträge brauchen gemäß Abs. 1 nicht weggelassen zu werden, wenn die wegzulassenden Beträge für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung sind.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12021978","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 258","id":"NOR12038653","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Steuerabgrenzung**
 § 258. Ist das im Konzernabschluß ausgewiesene Jahresergebnis auf Grund von Maßnahmen, die nach den Vorschriften dieses Titels durchgeführt worden sind, niedriger oder höher als die Summe der Einzelergebnisse der in den Konzernabschluß einbezogenen Unternehmen, so ist der sich für das Geschäftsjahr und frühere Geschäftsjahre ergebende Steueraufwand, wenn er im Verhältnis zum Jahresergebnis zu hoch ist, durch Bildung eines Abgrenzungspostens auf der Aktivseite oder, wenn er im Verhältnis zum Jahresergebnis zu niedrig ist, durch Bildung einer Rückstellung anzupassen, soweit sich der zu hohe oder der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich ausgleicht. Der Posten ist in der Konzernbilanz oder im Konzernanhang gesondert anzugeben. Die Steuerabgrenzung braucht nicht vorgenommen zu werden, wenn sie für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
@@ -1779,7 +1711,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (6) Es ist jeweils der letzte Jahresabschluß des angeschlossenen (assoziierten) Unternehmens zu Grunde zu legen. Stellt das angeschlossene (assoziierte) Unternehmen einen Konzernabschluß auf, so ist von diesem und nicht vom Jahresabschluß des angeschlossenen (assoziierten) Unternehmens auszugehen.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR12021985","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 265","id":"NOR12038654","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **ACHTER TITEL**
 **Konzernanhang**
@@ -1798,7 +1730,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (4) Die Angaben gemäß Abs. 2 dürfen statt im Anhang auch in einer Aufstellung des Anteilsbesitzes gesondert gemacht werden. Die Aufstellung ist Bestandteil des Anhangs. Auf die besondere Aufstellung des Anteilsbesitzes und den Ort ihrer Hinterlegung ist im Anhang hinzuweisen.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR12021986","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 266","id":"NOR12038655","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Weitere Angaben**
 § 266. Im Konzernanhang sind ferner anzugeben:
@@ -1828,7 +1760,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (3) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 268
-<!-- {"label":"§ 268","id":"NOR12021988","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 268","id":"NOR12038656","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **VIERTER ABSCHNITT**
 **Vorschriften über die Prüfung, Offenlegung,**
@@ -1860,7 +1792,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (7) Kündigt der Abschlußprüfer den Prüfungsauftrag gemäß Abs. 6, so ist ein Abschlußprüfer von den Gesellschaftern unverzüglich zu wählen. Der bisherige Abschlußprüfer hat seinen Bericht unverzüglich dem Vorstand und den Mitgliedern des Aufsichtsrats vorzulegen.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12021991","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 271","id":"NOR12038657","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Auswahl der Abschlußprüfer**
 § 271. (1) Als Abschlußprüfer des Jahresabschlusses von Aktiengesellschaften und des Konzernabschlusses dürfen nur Beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften, für Gesellschaften mit beschränkter Haftung sowie für Konzernabschlüsse, in welche keine Aktiengesellschaften einbezogen sind, auch Beeidete Buchprüfer und Steuerberater oder Buchprüfungs- und Steuerberatungsgesellschaften gewählt oder bestellt werden.
@@ -1891,7 +1823,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (3) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluß aufzustellen hat, haben dem Abschlußprüfer des Konzernabschlusses den Konzernabschluß, den Konzernlagebericht, die Jahresabschlüsse, Lageberichte und, wenn eine Prüfung stattgefunden hat, die Prüfungsberichte des Mutterunternehmens und der Tochterunternehmen vorzulegen. Der Abschlußprüfer hat die Rechte gemäß Abs. 1 und Abs. 2 bei dem Mutterunternehmen und den Tochterunternehmen, die Rechte gemäß Abs. 2 auch gegenüber den Abschlußprüfern des Mutterunternehmens und der Tochterunternehmen.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12037428","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 273","id":"NOR12038658","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Prüfungsbericht**
 § 273. (1) Der Abschlußprüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß, der Lagebericht, der Konzernabschluß und der Konzernlagebericht den gesetzlichen Vorschriften entsprechen und die gesetzlichen Vertreter die verlangten Aufklärungen und Nachweise erbracht haben. Die Posten des Jahresabschlusses sind aufzugliedern und zu erläutern. Nachteilige Veränderungen der Vermögens-, Finanz- und Ertragslage gegenüber dem Vorjahr und Verluste, die das Jahresergebnis nicht unwesentlich beeinflußt haben, sind anzuführen und zu erläutern. Werden Tatsachen nach Abs. 2 nicht festgestellt, so ist dies im Bericht ausdrücklich festzuhalten.
@@ -1924,7 +1856,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 § 276. Bei Meinungsverschiedenheiten zwischen dem Abschlußprüfer und der Gesellschaft über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Gesellschaftsvertrags oder der Satzung über den Jahresabschluß, Lagebericht, Konzernabschluß oder Konzernlagebericht entscheidet auf Antrag des Abschlußprüfers oder der gesetzlichen Vertreter der Gesellschaft ausschließlich der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR12037429","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 277","id":"NOR12038659","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **ZWEITER TITEL**
 **Offenlegung, Veröffentlichung und Vervielfältigung,**
@@ -1938,7 +1870,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (6) Sonstige Veröffentlichungs- und Informationspflichten bleiben unberührt.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12021998","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 278","id":"NOR12038660","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Offenlegung bei kleinen Aktiengesellschaften**
 § 278. Für die Offenlegung gilt bei kleinen Aktiengesellschaften (§ 221 Abs. 1) folgendes:
@@ -1948,14 +1880,14 @@ C Z 2 sowie die Posten „Steuerrückstellungen“ gemäß § 224 Abs. 3 C Z 3 u
 - 3. Die Veröffentlichung des Jahresabschlusses kann durch die Veröffentlichung eines Hinweises auf die Einreichung des Jahresabschlusses zum Firmenbuch ersetzt werden. In diesem Fall hat die Gesellschaft unverzüglich die zur Versendung bestimmten Stücke des Jahresabschlusses zum Firmenbuch des Sitzes der Gesellschaft einzureichen. Das Gericht hat unverzüglich jeweils ein Stück des Jahresabschlusses der nach dem Sitz der Gesellschaft zuständigen Kammer der gewerblichen Wirtschaft, Kammer für Arbeiter und Angestellte, Landwirtschaftskammer und Landarbeiterkammer sowie der Bundeskammer der gewerblichen Wirtschaft und dem Österreichischen Arbeiterkammertag zu senden.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR12021999","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 279","id":"NOR12038661","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Offenlegung bei großen Gesellschaften mit**
 **beschränkter Haftung**
 § 279. § 277 ist auf große Gesellschaften mit beschränkter Haftung (§ 221 Abs. 2) sinngemäß anzuwenden; die Erleichterung gemäß § 278 Z 3 kann in Anspruch genommen werden.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR12022000","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 280","id":"NOR12038662","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Offenlegung des Konzernabschlusses**
 § 280. (1) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluß aufzustellen hat, haben den Konzernabschluß mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung gleichzeitig mit dem Jahresabschluß bekanntzumachen und die Bekanntmachung unter Beifügung der bezeichneten Unterlagen und des Konzernlageberichts zum Firmenbuch des Sitzes der Gesellschaft einzureichen. §§ 277 und 279 sind auf die Veröffentlichung des Konzernabschlusses sinngemäß anzuwenden. Die Erleichterung gemäß § 278 Z 3 ist nur zulässig, falls kein Tochterunternehmen eine große Aktiengesellschaft mit dem Sitz im Inland ist.
@@ -1973,7 +1905,7 @@ C Z 2 sowie die Posten „Steuerrückstellungen“ gemäß § 224 Abs. 3 C Z 3 u
 (2) Werden der Jahresabschluß oder der Konzernabschluß in Veröffentlichungen und Vervielfältigungen, die nicht durch Gesetz, Gesellschaftsvertrag oder Satzung vorgeschrieben sind, nicht in der gemäß Abs. 1 vorgeschriebenen Form wiedergegeben, so ist jeweils in einer Überschrift darauf hinzuweisen, daß es sich nicht um eine der gesetzlichen Form entsprechende Veröffentlichung handelt. Ein Bestätigungsvermerk darf nicht beigefügt werden. Ist jedoch auf Grund gesetzlicher Vorschriften eine Prüfung durch einen Abschlußprüfer erfolgt, so ist anzugeben, ob der Abschlußprüfer den in gesetzlicher Form erstellten Jahresabschluß oder den Konzernabschluß bestätigt hat oder ob er die Bestätigung eingeschränkt oder versagt hat. Ferner ist anzugeben, bei welchem Firmenbuch und in welcher Nummer des Bekanntmachungsblattes die Offenlegung erfolgt oder daß die Offenlegung noch nicht erfolgt ist.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR12037430","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 282","id":"NOR12038664","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **DRITTER TITEL**
 **Prüfungspflicht und Zwangsstrafen**
@@ -1983,7 +1915,7 @@ C Z 2 sowie die Posten „Steuerrückstellungen“ gemäß § 224 Abs. 3 C Z 3 u
 (3) Das Gericht hat in den Fällen des Abs. 1 zweiter Satz und des Abs. 2 jedoch nur einzuschreiten, wenn ein Gesellschafter, Gläubiger oder Betriebsrat (Zentralbetriebsrat) dies beantragt. Die Antragsberechtigung in glaubhaft zu machen. Ein späterer Wegfall der Antragsberechtigung ist unschädlich. Der Antrag kann nicht zurückgenommen werden.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12037431","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 283","id":"NOR12038665","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Zwangsstrafen**
 § 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, nach Maßgabe des § 282 Abs. 3 zur Befolgung der §§ 244, 245, 247, 248, 270, 272, 277, 278 und 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.
@@ -2180,12 +2112,12 @@ Handelsgeschäfte.
 (2) (Anm.: Aufgehoben durch Art. 8, § 16, Abs. 4 des dRGBl. I S 1999/1938.)
 
 ## § 373
-<!-- {"label":"§ 373","id":"NOR12021803","since":"1939-03-01"} -->
+<!-- {"label":"§ 373","id":"NOR12038568","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 **Zweiter Abschnitt.**
 **Handelskauf.**
 § 373. (1) Ist der Käufer mit der Annahme der Ware im Verzuge, so kann der Verkäufer die Ware auf Gefahr und Kosten des Käufers in einem öffentlichen Lagerhaus oder sonst in sicherer Weise hinterlegen.
-(2) Er ist ferner befugt, nach vorgängiger Androhung die Ware öffentlich versteigern zu lassen; er kann, wenn die Ware einen Börsen- oder Marktpreis hat, nach vorgängiger Androhung den Verkauf auch aus freier Hand durch einen zu solchen Verkäufen öffentlich ermächtigten Handelsmäkler oder durch eine zur öffentlichen Versteigerung befugte Person zum laufenden Preise bewirken. Ist die Ware dem Verderb ausgesetzt und Gefahr im Verzuge, so bedarf es der vorgängigen Androhung nicht; dasselbe gilt, wenn die Androhung aus anderen Gründen untunlich ist.
+(2) Er ist ferner befugt, nach vorgängiger Androhung die Ware öffentlich versteigern zu lassen; er kann, wenn die Ware einen Börsen- oder Marktpreis hat, nach vorgängiger Androhung den Verkauf auch aus freier Hand durch einen zu solchen Verkäufen öffentlich ermächtigten Handelsmakler oder durch eine zur öffentlichen Versteigerung befugte Person zum laufenden Preise bewirken. Ist die Ware dem Verderb ausgesetzt und Gefahr im Verzuge, so bedarf es der vorgängigen Androhung nicht; dasselbe gilt, wenn die Androhung aus anderen Gründen untunlich ist.
 (3) Der Selbsthilfeverkauf erfolgt für Rechnung des säumigen Käufers.
 (4) Der Verkäufer und der Käufer können bei der öffentlichen Versteigerung mitbieten.
 (5) Im Falle der öffentlichen Versteigerung hat der Verkäufer den Käufer von der Zeit und dem Orte der Versteigerung vorher zu benachrichtigen; von dem vollzogenen Verkaufe hat er bei jeder Art des Verkaufs dem Käufer unverzüglich Nachricht zu geben. Im Falle der Unterlassung ist er zum Schadenersatze verpflichtet. Die Benachrichtigungen dürfen unterbleiben, wenn sie untunlich sind.
@@ -2202,11 +2134,11 @@ Handelsgeschäfte.
 (2) Ist der Käufer mit der Erfüllung dieser Verpflichtung im Verzuge, so kann der Verkäufer die Bestimmung statt des Käufers vornehmen oder gemäß §§ 918, 920 und 921 des österreichischen Bürgerlichen Gesetzbuchs Schadensersatz wegen Nichterfüllung fordern oder vom Vertrage zurücktreten. Im ersteren Falle hat der Verkäufer die von ihm getroffene Bestimmung dem Käufer mitzuteilen und ihm zugleich eine angemessene Frist zur Vornahme einer anderweitigen Bestimmung zu setzen. Wird eine solche innerhalb der Frist von dem Käufer nicht vorgenommen, so ist die von dem Verkäufer getroffene Bestimmung maßgebend.
 
 ## § 376
-<!-- {"label":"§ 376","id":"NOR12021806","since":"1939-03-01"} -->
+<!-- {"label":"§ 376","id":"NOR12038569","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 § 376. (1) Ist bedungen, daß die Leistung des einen Teiles genau zu einer festbestimmten Zeit oder innerhalb einer festbestimmten Frist bewirkt werden soll, so kann der andere Teil, wenn die Leistung nicht zu der bestimmten Zeit oder nicht innerhalb der bestimmten Frist erfolgt, von dem Vertrage zurücktreten oder, falls der Schuldner im Verzug ist, statt der Erfüllung Schadensersatz wegen Nichterfüllung verlangen. Erfüllung kann er nur beanspruchen, wenn er sofort nach dem Ablaufe der Zeit oder der Frist dem Gegner anzeigt, daß er auf Erfüllung bestehe.
 (2) Wird Schadensersatz wegen Nichterfüllung verlangt und hat die Ware einen Börsen- oder Marktpreis, so kann der Unterschied des Kaufpreises und des Börsen- oder Marktpreises zur Zeit und am Orte der geschuldeten Leistung gefordert werden.
-(3) Das Ergebnis eines anderweit vorgenommenen Verkaufs oder Kaufes kann, falls die Ware einen Börsen- oder Marktpreis hat, dem Ersatzanspruche nur zu Grunde gelegt werden, wenn der Verkauf oder Kauf sofort nach dem Ablaufe der bedungenen Leistungszeit oder Leistungsfrist bewirkt ist. Der Verkauf oder Kauf muß, wenn er nicht in öffentlicher Versteigerung geschieht, durch einen zu solchen Verkäufen oder Käufen öffentlich ermächtigten Handelsmäkler oder eine zur öffentlichen Versteigerung befugte Person zum laufenden Preise erfolgen.
+(3) Das Ergebnis eines anderweit vorgenommenen Verkaufs oder Kaufes kann, falls die Ware einen Börsen- oder Marktpreis hat, dem Ersatzanspruche nur zu Grunde gelegt werden, wenn der Verkauf oder Kauf sofort nach dem Ablaufe der bedungenen Leistungszeit oder Leistungsfrist bewirkt ist. Der Verkauf oder Kauf muß, wenn er nicht in öffentlicher Versteigerung geschieht, durch einen zu solchen Verkäufen oder Käufen öffentlich ermächtigten Handelsmakler oder eine zur öffentlichen Versteigerung befugte Person zum laufenden Preise erfolgen.
 (4) Auf den Verkauf mittelst öffentlicher Versteigerung findet die Vorschrift des § 373 Abs. 4 Anwendung. Von dem Verkauf oder Kaufe hat der Gläubiger den Schuldner unverzüglich zu benachrichtigen; im Falle der Unterlassung ist er zum Schadensersatze verpflichtet.
 
 ## § 377
@@ -5577,7 +5509,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (14) Widersprechen Bestimmungen von Satzungen und Gesellschaftsverträgen zwingenden Bestimmungen dieses Bundesgesetzes, so gelten ab Inkrafttreten dieses Bundesgesetzes die gesetzlichen Bestimmungen.
 
 ## Art. 17
-<!-- {"label":"Art. 17","id":"NOR12160289","since":"1993-07-31"} -->
+<!-- {"label":"Art. 17","id":"NOR12160318","since":"1996-07-01"} -->
 
 **Artikel XVII**
 **Änderung des Rechnungslegungsgesetzes**

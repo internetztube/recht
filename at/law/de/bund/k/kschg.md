@@ -313,18 +313,42 @@ Anwendung des UWG
 § 30. (1) Die §§ 24, 25 Abs. 3 bis 7 und 26 des Bundesgesetzes vom 26. September 1923, BGBl. Nr. 531, gegen den unlauteren Wettbewerb gelten sinngemäß.
 (2) Der § 7 Abs. 2 erster Satz und der § 8 Abs. 2 JN sind nicht anzuwenden.
 
-## § 31
-<!-- {"label":"§ 31","id":"NOR12031513","since":"1979-10-01"} -->
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR12038559","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 **III. HAUPTSTÜCK**
 **Ergänzende Bestimmungen**
-**Kreditvermittlung**
-§ 31. (1) Personalkreditvermittler (§ 267 GewO 1973) sind verpflichtet, spätestens bei der Zuzählung des vermittelten Kredites dem Kreditwerber Namen und Anschrift des Kreditgebers mitzuteilen.
-(2) Verletzt ein Kreditvermittler diese Pflicht, so hat der Kreditnehmer
-- 1. dem Kreditvermittler keine Provision oder sonstigen Vergütungen und
-- 2. dem Kreditgeber die vereinbarten Zinsen und sonstigen Vergütungen nur soweit zu zahlen, als sie das Zweifache des im Zeitpunkt der Schließung des Kreditvertrags von der Oesterreichischen Nationalbank festgesetzten Eskontzinsfußes (§ 48 Abs. 4 des Nationalbankgesetzes 1955) nicht übersteigen.
-(3) Ist der Kreditvermittler nur auf Veranlassung des Kreditwerbers tätig geworden, so gilt der Abs. 2 Z 2 nicht. Hat infolgedessen der Kreditnehmer mehr zu zahlen, als er bei dessen Geltung zu zahlen hätte, so hat der Kreditvermittler den Kreditwerber von der Pflicht zur Zahlung dieser Mehrbeträge an den Kreditgeber zu befreien beziehungsweise dem Kreditnehmer bereits gezahlte Beträge zu vergüten.
-(4) Die Rechtsbeziehungen zwischen dem Kreditgeber und dem Kreditvermittler bleiben davon unberührt.
+**Rücktritt von Immobiliengeschäften**
+§ 30a. (1) Gibt ein Verbraucher eine Vertragserklärung, die auf den Erwerb eines Bestandrechts, eines sonstigen Gebrauchs- oder Nutzungsrechts oder des Eigentums an einer Wohnung, an einem Einfamilienwohnhaus oder an einer Liegenschaft, die zum Bau eines Einfamilienwohnhauses geeignet ist, am selben Tag ab, an dem er das Vertragsobjekt das erste Mal besichtigt hat, so kann er von seiner Vertragserklärung zurücktreten, sofern der Erwerb der Deckung des dringenden Wohnbedürfnisses des Verbrauchers oder eines nahen Angehörigen dienen soll.
+(2) Der Rücktritt kann binnen einer Woche nach der Vertragserklärung des Verbrauchers erklärt werden. Ist ein Makler eingeschritten und wird die Rücktrittserklärung an diesen gerichtet, so gilt der Rücktritt auch für einen im Zug der Vertragserklärung geschlossenen Maklervertrag. Im übrigen gilt für die Rücktrittserklärung § 3 Abs. 4.
+(3) Die Frist des Abs. 2 beginnt erst zu laufen, sobald der Verbraucher eine Zweitschrift seiner Vertragserklärung und eine schriftliche Belehrung über das Rücktrittsrecht erhalten hat. Das Rücktrittsrecht erlischt jedoch spätestens einen Monat nach dem Tag der erstmaligen Besichtigung.
+(4) Die Zahlung eines Angelds, Reugelds oder einer Anzahlung vor Ablauf der Rücktrittsfrist kann nicht wirksam vereinbart werden.
+
+## § 30b
+<!-- {"label":"§ 30b","id":"NOR12038560","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+
+Besondere Aufklärungspflichten des Immobilienmaklers
+§ 30b. (1) Der Immobilienmakler hat vor Abschluß des Maklervertrags dem Auftraggeber, der Verbraucher ist, mit der Sorgfalt eines ordentlichen Immobilienmaklers eine schriftliche Übersicht zu geben, aus der hervorgeht, daß er als Makler einschreitet, und die sämtliche dem Verbraucher durch den Abschluß des zu vermittelnden Geschäfts voraussichtlich erwachsenden Kosten, einschließlich der Vermittlungsprovision, ausweist. Die Höhe der Vermittlungsprovision ist gesondert anzuführen; auf ein allfälliges wirtschaftliches oder familiäres Naheverhältnis im Sinn des § 6 Abs. 4 dritter Satz MaklerG ist hinzuweisen. Wenn der Immobilienmakler kraft Geschäftsgebrauchs als Doppelmakler tätig sein kann, hat diese Übersicht auch einen Hinweis darauf zu enthalten. Bei erheblicher Änderung der Verhältnisse hat der Immobilienmakler die Übersicht entsprechend richtigzustellen. Erfüllt der Makler diese Pflichten nicht spätestens vor einer Vertragserklärung des Auftraggebers zum vermittelten Geschäft, so gilt § 3 Abs. 4 MaklerG.
+(2) Zu den erforderlichen Nachrichten, die der Immobilienmakler dem Auftraggeber nach § 3 Abs. 3 MaklerG zu geben hat, zählen jedenfalls auch sämtliche Umstände, die für die Beurteilung des zu vermittelnden Geschäfts wesentlich sind.
+
+## § 30c
+<!-- {"label":"§ 30c","id":"NOR12038561","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+
+**Höchstdauer von Alleinvermittlungsaufträgen**
+§ 30c. (1) Die Dauer von Alleinvermittlungsaufträgen (§ 14 Abs. 2 MaklerG) von Verbrauchern darf höchstens vereinbart werden mit
+- 1. drei Monaten für die Vermittlung von Bestandverträgen über Wohnungen oder sonstigen den Gebrauch oder die Nutzung von Wohnungen betreffenden Verträgen;
+- 2. sechs Monaten für die Vermittlung von Verträgen zur Veräußerung oder zum Erwerb des Eigentums an Wohnungen, Einfamilienwohnhäusern und einzelnen Grundstücken, die zum Bau eines Einfamilienwohnhauses geeignet sind.
+(2) Wenn besondere Umstände vorliegen, die die Vermittlung wesentlich erschweren oder verzögern, darf auch eine entsprechend längere als die in Abs. 1 bestimmte Frist vereinbart werden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12038562","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+
+**Schriftlichkeit und zwingende Bestimmungen beim Maklervertrag**
+§ 31. (1) Die folgenden Vereinbarungen sind nur rechtswirksam, wenn sie ausdrücklich und schriftlich erfolgen:
+- 1. Vereinbarung des Ersatzes von Aufwendungen auf Grund von zusätzlichen Aufträgen (§ 9 MaklerG);
+- 2. Abschluß und Verlängerung von Alleinvermittlungsaufträgen (§ 14 MaklerG);
+- 3. besondere Vereinbarungen für Fälle fehlenden Vermittlungserfolgs (§ 15 MaklerG).
+(2) Von § 2 Abs. 2, § 3, § 9, § 10, § 28 Z 4 und Z 5 und § 39 MaklerG darf nicht zum Nachteil des Verbrauchers abgegangen werden.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR12031402","since":"1986-01-01"} -->
