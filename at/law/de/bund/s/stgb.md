@@ -1316,6 +1316,15 @@ Entgeltliche Förderung fremder Unzucht
 Förderung gewerbsmäßiger Unzucht
 § 215. Wer eine Person der gewerbsmäßigen Unzucht zuführt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
+## § 216
+<!-- {"label":"§ 216","id":"NOR12029765","since":"1984-08-01","amended_by":"BGBl. Nr. 295/1984"} -->
+
+Zuhälterei
+§ 216. (1) Wer mit dem Vorsatz, sich aus der gewerbsmäßigen Unzucht einer anderen Person eine fortlaufende Einnahme zu verschaffen, diese Person ausnützt, ist mit Freiheitsstrafe bis zu sechs Monaten zu bestrafen.
+(2) Wer mit dem Vorsatz, sich aus der gewerbsmäßigen Unzucht einer anderen Person eine fortlaufende Einnahme zu verschaffen, diese Person ausbeutet, sie einschüchtert, ihr die Bedingungen der Ausübung der Unzucht vorschreibt oder mehrere solche Personen zugleich ausnützt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(3) Wer eine nach den vorstehenden Bestimmungen mit Strafe bedrohte Handlung als Mitglied einer Bande begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(4) Mit Freiheitsstrafe bis zu zwei Jahren ist auch zu bestrafen, wer durch Einschüchterung eine Person abhält, die gewerbsmäßige Unzucht aufzugeben.
+
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12029766","since":"1975-01-01"} -->
 
