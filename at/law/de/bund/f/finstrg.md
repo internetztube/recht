@@ -592,13 +592,16 @@ A. Zuständigkeit.
 (2) Von einer Verbindung nach Abs. 1 kann abgesehen werden, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten dienlich scheint.
 
 ## Art. 1 § 62
-<!-- {"label":"Art. 1 § 62","id":"NOR12050701","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
+<!-- {"label":"Art. 1 § 62","id":"NOR40032067","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 62. (1) Über Rechtsmittel entscheidet die Finanzlandesdirektion als Finanzstrafbehörde zweiter Instanz.
+§ 62. (1) Über Rechtsmittel entscheidet der unabhängige Finanzsenat als Finanzstrafbehörde zweiter Instanz.
 (2) Die Durchführung der mündlichen Verhandlung und die Entscheidung über das Rechtsmittel obliegt einem Berufungssenat als Organ der Finanzstrafbehörde zweiter Instanz,
 - a) wenn das Rechtsmittel sich gegen ein Erkenntnis oder einen sonstigen Bescheid eines Spruchsenates richtet,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter dies in der Berufung oder in der Beschwerde gegen einen Bescheid gemäß § 149 Abs. 4 begehrt.
-(3) Die Entscheidung über die Beschwerde gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt obliegt dem Vorsitzenden des Berufungssenates, der über Rechtsmittel gegen Erkenntnisse oder sonstige Bescheide des Spruchsenates zu entscheiden hätte, dem gemäß § 58 Abs. 2 unter den dort genannten Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde.
+Die Durchführung des Rechtsmittelverfahrens vor der mündlichen Verhandlung obliegt dem Vorsitzenden des Berufungssenates.
+(3) Die Entscheidung über die Beschwerde gegen den Bescheid des Vorsitzenden des Spruchsenates obliegt dem Vorsitzenden des Berufungssenates.
+(4) Die Entscheidung über die Beschwerde gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt obliegt dem Vorsitzenden des Berufungssenates, der über Rechtsmittel gegen Erkenntnisse oder sonstige Bescheide des Spruchsenates zu entscheiden hätte, dem gemäß § 58 Abs. 2 unter den dort genannten Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde.
+(5) Die Entscheidung über alle anderen Rechtsmittel obliegt dem Vorsitzenden oder dem hauptberuflichen Mitglied des im Abs. 4 bezeichneten Berufungssenates.
 
 ## Art. 1 § 63
 <!-- {"label":"Art. 1 § 63","id":"NOR12043094","since":"1959-01-01"} -->
@@ -613,7 +616,7 @@ A. Zuständigkeit.
 (3) Wenn zwei Spruch- oder Berufungssenate die Zuständigkeit zur Durchführung der mündlichen Verhandlung und zur Entscheidung in demselben Strafverfahren in Anspruch nehmen oder ablehnen, so hat jener Senat das Verfahren weiterzuführen, der zuerst mit der Sache befaßt wurde.
 
 ## Art. 1 § 65
-<!-- {"label":"Art. 1 § 65","id":"NOR12043096","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 65","id":"NOR40032068","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 B. Spruchsenate und Berufungssenate.
 § 65. (1) Spruchsenate haben bei folgenden Finanzämtern und Zollämtern zu bestehen:
@@ -625,30 +628,31 @@ beim Finanzamt Klagenfurt als Organ sämtlicher Finanzämter des Landes Kärnten
 beim Finanzamt Innsbruck als Organ sämtlicher Finanzämter des Landes Tirol und
 beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlberg;
 - b) bei den im § 58 Abs. 1 lit. a genannten Zollämtern als deren Organe.
-(2) Berufungssenate haben bei den einzelnen Finanzlandesdirektionen als deren Organe für ihren Amtsbereich zu bestehen.
+(2) Berufungssenate haben beim unabhängigen Finanzsenat als dessen Organe zu bestehen.
 
 ## Art. 1 § 66
-<!-- {"label":"Art. 1 § 66","id":"NOR12043097","since":"1975-07-12","amended_by":"BGBl. Nr. 381/1975"} -->
+<!-- {"label":"Art. 1 § 66","id":"NOR40032069","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 66. (Verfassungsbestimmung.) (1) Die Mitglieder der Spruchsenate und der Berufungssenate sind in Ausübung ihres Amtes an keine Weisungen gebunden.
-(2) Die Spruchsenate bestehen aus drei, die Berufungssenate aus vier Mitgliedern. Den Vorsitz führt ein Richter des Dienststandes, die weiteren Mitglieder sind ein Beamter des höheren Finanzdienstes und bei den Spruchsenaten ein Laienbeisitzer, bei den Berufungssenaten zwei Laienbeisitzer.
+§ 66. (Verfassungsbestimmung) (1) Die Mitglieder der Spruchsenate und des unabhängigen Finanzsenates sind in Ausübung ihres Amtes an keine Weisungen gebunden.
+(2) Die Spruchsenate bestehen aus drei, die Berufungssenate aus vier Mitgliedern. Den Vorsitz im Spruchsenat führt ein Richter des Dienststandes, die weiteren Mitglieder sind ein Beamter des höheren Finanzdienstes und ein Laienbeisitzer. Den Vorsitz im Berufungssenat führt ein Vorsitzender des unabhängigen Finanzsenates mit der Befähigung zum höheren Finanzdienst, die weiteren Mitglieder sind ein hauptberufliches Mitglied des unabhängigen Finanzsenates mit der Befähigung zum höheren Finanzdienst und zwei Laienbeisitzer.
 
 ## Art. 1 § 67
-<!-- {"label":"Art. 1 § 67","id":"NOR12043098","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 67","id":"NOR40032070","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 67. (1) Die Personen, die als Senatsmitglieder herangezogen werden können, sind vom Bundespräsidenten auf Vorschlag der Bundesregierung zu bestellen; hiebei sind jene Finanzstrafbehörden zu bezeichnen, für deren Senate sie in Betracht kommen.
-(2) Die Personen, die gemäß Abs. 1 zur Bestellung als Laienbeisitzer vorgeschlagen werden, sind den für das Rechtsmittelverfahren in Abgabensachen gebildeten Berufungskommissionen zu entnehmen. Sie dürfen nur den Listen der von den Berufsvertretungen in die Berufungskommissionen entsendeten Mitglieder und Stellvertreter entnommen werden.
-(3) Die Bestellung gemäß Abs. 1 gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
+§ 67. (1) Die Personen, die als Mitglieder der Spruchsenate herangezogen werden können, sind vom Bundespräsidenten zu bestellen; hiebei sind jene Finanzstrafbehörden zu bezeichnen, für deren Senate sie in Betracht kommen. In gleicher Weise sind die Personen, die als Laienbeisitzer der Berufungssenate herangezogen werden können, zu bestellen. Die Bestellung der übrigen Mitglieder der Berufungssenate richtet sich nach dem Bundesgesetz über den unabhängigen Finanzsenat.
+(2) Die Personen, die gemäß Abs. 1 zur Bestellung als Laienbeisitzer vorgeschlagen werden, sind aus dem Kreis der von den gesetzlichen Berufsvertretungen in die Berufungssenate in Abgabensachen entsendeten Mitglieder zu entnehmen.
+(3) Die Bestellung gemäß Abs. 1 erster und zweiter Satz gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
 
 ## Art. 1 § 68
-<!-- {"label":"Art. 1 § 68","id":"NOR12043099","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 68","id":"NOR40032071","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 68. (1) Vor Ablauf jedes Jahres haben die Finanzlandesdirektionen für die Dauer des nächsten Jahres unter Berücksichtigung des voraussichtlichen Bedarfs die Anzahl der Spruchsenate und der Berufungssenate, deren Vorsitzende und die übrigen Mitglieder sowie die Reihenfolge, in der diese im Falle der Verhinderung des zunächst berufenen Senatsmitglieds einzutreten haben, zu bestimmen. Jedes Mitglied kann auch mehreren Senaten angehören.
+§ 68. (1) Vor Ablauf jedes Jahres sind für die Dauer des nächsten Jahres unter Berücksichtigung des voraussichtlichen Bedarfes die Anzahl der Spruchsenate und der Berufungssenate, deren Vorsitzende und die übrigen Mitglieder sowie die Reihenfolge, in der diese im Falle der Verhinderung des zunächst berufenen Senatsmitgliedes einzutreten haben, zu bestimmen. Jedes Mitglied kann auch mehreren Senaten angehören.
 (2) Bei der Einrichtung der Spruchsenate und der Berufungssenate ist jeweils vorzusehen
 - a) mindestens ein Senat, dessen Laienbeisitzer von gesetzlichen Berufsvertretungen selbständiger Berufe entsendet sind, und
 - b) mindestens ein Senat, dessen Laienbeisitzer von gesetzlichen Berufsvertretungen unselbständiger Berufe entsendet sind.
-(3) Die Finanzlandesdirektionen haben für jedes Jahr im voraus die Geschäfte unter die Senate so zu verteilen, daß die Durchführung der mündlichen Verhandlung und die Fällung der Entscheidung bei selbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. a zusammengesetzten Senat und bei unselbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. b zusammengesetzten Senat obliegt. Wird gegen einen Beschuldigten, der beiden oder keiner der vorgenannten Berufsgruppen angehört, oder wird im selben Verfahren gegen mehrere Beschuldigte verhandelt, die verschiedenen der vorgenannten Berufsgruppen angehören, so obliegt die Führung des Verfahrens einem nach Abs. 2 lit. a zusammengesetzten Senat; gleiches gilt, wenn gegen ein Mitglied eines zur gesetzlichen Vertretung berufenen Organs einer juristischen Person (§ 36 Abs. 3 Z 1 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974) oder gegen einen leitenden Angestellten (§ 36 Abs. 2 Z 2 des Arbeitsverfassungsgesetzes) wegen eines im Rahmen dieser Funktion begangenen Finanzvergehens verhandelt wird.
-(4) Die Finanzlandesdirektionen können für den Rest des Jahres, soweit dies für den ordentlichen Geschäftsgang erforderlich ist, die Zusammensetzung der Senate und deren Geschäftsverteilung ändern, wenn Veränderungen im Stand der Senatsmitglieder eingetreten sind oder wenn dies wegen Überlastung eines Senates oder einzelner Mitglieder notwendig ist.
+(3) Die Geschäfte sind für jedes Jahr im Voraus unter die Senate so zu verteilen, dass die Durchführung des Verfahrens und die Fällung der Entscheidung bei selbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. a zusammengesetzten Senat oder dessen Mitglied und bei unselbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. b zusammengesetzten Senat oder dessen Mitglied obliegt. Wird gegen einen Beschuldigten, der beiden oder keiner der vorgenannten Berufsgruppen angehört, oder wird im selben Verfahren gegen mehrere Beschuldigte verhandelt, die verschiedenen der vorgenannten Berufsgruppen angehören, so obliegt die Führung des Verfahrens einem nach Abs. 2 lit. a zusammengesetzten Senat; gleiches gilt, wenn gegen ein Mitglied eines zur gesetzlichen Vertretung berufenen Organs einer juristischen Person (§ 36 Abs. 3 Z 1 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974) oder gegen einen leitenden Angestellten (§ 36 Abs. 2 Z 2 des Arbeitsverfassungsgesetzes) wegen eines im Rahmen dieser Funktion begangenen Finanzvergehens verhandelt wird.
+(4) Soweit dies für den ordentlichen Geschäftsgang erforderlich ist, kann die Zusammensetzung der Senate und deren Geschäftsverteilung für den Rest des Jahres geändert werden, wenn Veränderungen im Stand der Senatsmitglieder eingetreten sind oder wenn dies wegen Überlastung eines Senates oder einzelner Mitglieder notwendig ist.
+(5) Die Zusammensetzung der Spruchsenate und deren Geschäftsverteilung hat die Finanzlandesdirektion für die in ihrem Bereich bestehenden Senate zu bestimmen, die Zusammensetzung der Berufungssenate und deren Geschäftsverteilung der unabhängige Finanzsenat.
 
 ## Art. 1 § 69
 <!-- {"label":"Art. 1 § 69","id":"NOR12043100","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -656,20 +660,15 @@ beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlber
 § 69. Die Zusammensetzung der Senate und deren Geschäftsverteilung sind durch Anschlag an der Amtstafel der Behörde, bei der der Senat eingerichtet ist (§ 65), zu veröffentlichen.
 
 ## Art. 1 § 70
-<!-- {"label":"Art. 1 § 70","id":"NOR12043101","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 70","id":"NOR40032072","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 70. (1) Die Tätigkeit der Richter in den Spruchsenaten und in den Berufungssenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt den Finanzlandesdirektionen. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Berufung an das Bundesministerium für Finanzen zulässig.
-(2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten und in den Berufungssenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden.
+§ 70. (1) Die Tätigkeit der Richter in den Spruchsenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt den Finanzlandesdirektionen für die in ihrem Bereich bestehenden Senate. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Berufung an das Bundesministerium für Finanzen zulässig.
+(2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten und in den Berufungssenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt den Finanzlandesdirektionen für die in ihrem Bereich bestehenden Spruchsenate und dem unabhängigen Finanzsenat für die Berufungssenate.
 
 ## Art. 1 § 71
-<!-- {"label":"Art. 1 § 71","id":"NOR12043102","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 71","id":"NOR40032073","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 71. (1) Die Laienbeisitzer der Spruchsenate und der Berufungssenate haben beim Eintritt in ihre Tätigkeit vor dem Präsidenten der Finanzlandesdirektion nachstehendes Gelöbnis zu leisten:
-"Ich gelobe, daß ich bei den Verhandlungen ohne Ansehung der Person unparteiisch nach bestem Wissen und Gewissen vorgehen, die Gesetze, insbesondere die Verfassung, befolgen und, was mir durch die Verhandlungen überhaupt, insbesondere von den Verhältnissen der Beschuldigten bekannt wird, geheimhalten werde."
-(2) Die Beifügung einer religiösen Beteuerung ist zulässig.
-(3) Nach der Angelobung hat der Präsident der Finanzlandesdirektion die Gründe mitzuteilen, aus denen sich die Laienbeisitzer der Ausübung ihres Amtes zu enthalten haben.
-(4) Die Vornahme der Angelobung und die Bekanntgabe der Befangenheitsgründe sind in einer Niederschrift festzuhalten.
-(5) Bei Beginn der mündlichen Verhandlung sind die Laienbeisitzer an das Gelöbnis zu erinnern.
+§ 71. Die Angelobung der Mitglieder der Spruchsenate und der Berufungssenate ist nach den Angelobungsbestimmungen des Bundesgesetzes über den unabhängigen Finanzsenat vorzunehmen. Die Angelobung der Mitglieder der Spruchsenate obliegt jedoch dem Präsidenten der Finanzlandesdirektion für die in deren Bereich bestehenden Senate.
 
 ## Art. 1 § 72
 <!-- {"label":"Art. 1 § 72","id":"NOR12043103","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -689,11 +688,11 @@ beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlber
 § 73. Dem Beschuldigten, den Nebenbeteiligten und dem Amtsbeauftragten steht in jeder Lage des Verfahrens das Recht zu, am Verfahren beteiligte Organe der Finanzstrafbehörde mit der Begründung abzulehnen, daß Umstände der im § 72 bezeichneten Art vorliegen.
 
 ## Art. 1 § 74
-<!-- {"label":"Art. 1 § 74","id":"NOR12043105","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 74","id":"NOR40032074","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 74. (1) Die Ablehnung ist, wenn sie sich auf ein Mitglied oder den Schriftführer eines Senates bezieht, beim Vorsitzenden des Senates binnen drei Tagen nach Zustellung der Vorladung zur mündlichen Verhandlung geltend zu machen. Über die Ablehnung entscheidet in Abwesenheit des Abgelehnten der Senat. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Werden der Vorsitzende oder wenigstens zwei Mitglieder eines Senates abgelehnt, so entscheidet über die Ablehnung der Präsident der Finanzlandesdirektion. Der über die Ablehnung ergehende Bescheid ist dem Antragsteller spätestens vor Beginn der mündlichen Verhandlung zu eröffnen.
-(2) In allen übrigen Fällen ist die Ablehnung spätestens vor Beginn der Amtshandlung, durch die sich der Beschuldigte oder Nebenbeteiligte wegen Befangenheit des Organes beschwert erachtet, und zwar im Verfahren erster Instanz beim Vorstand der Finanzstrafbehörde erster Instanz, im Verfahren zweiter Instanz beim Präsidenten der Finanzlandesdirektion geltend zu machen. Die Entscheidung obliegt im Verfahren erster Instanz dem Vorstand der Finanzstrafbehörde erster Instanz, im Verfahren zweiter Instanz dem Präsidenten der Finanzlandesdirektion; dieser entscheidet auch, wenn der Vorstand der Finanzstrafbehörde erster Instanz abgelehnt wird.
-(3) Gegen die gemäß Abs. 1 oder 2 über die Ablehnung ergehenden Entscheidungen ist ein abgesondertes Rechtsmittel nicht zulässig. Wird die Ablehnung als begründet anerkannt, so hat sich der Abgelehnte von diesem Zeitpunkt an der Ausübung seines Amtes zu enthalten.
+§74. (1) Die Ablehnung ist, wenn sie sich auf ein Mitglied oder den Schriftführer eines Senates bezieht, beim Vorsitzenden des Senates binnen drei Tagen nach Zustellung der Vorladung zur mündlichen Verhandlung geltend zu machen. Über die Ablehnung entscheidet in Abwesenheit des Abgelehnten der Senat. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Werden der Vorsitzende oder wenigstens zwei Mitglieder eines Spruchsenates abgelehnt, so entscheidet über die Ablehnung der Vorstand der Finanzstrafbehörde erster Instanz, bei der der Spruchsenat eingerichtet ist; werden der Vorsitzende oder wenigstens zwei Mitglieder eines Berufungssenates abgelehnt, so entscheidet über die Ablehnung der Präsident des unabhängigen Finanzsenates. Der über die Ablehnung ergehende Bescheid ist dem Antragsteller spätestens vor Beginn der mündlichen Verhandlung zu eröffnen.
+(2) In allen übrigen Fällen ist die Ablehnung spätestens vor Beginn der Amtshandlung, durch die sich der Beschuldigte oder Nebenbeteiligte wegen Befangenheit des Organes beschwert erachtet, und zwar im Verfahren erster Instanz beim Vorstand der Finanzstrafbehörde erster Instanz, im Verfahren zweiter Instanz beim Präsidenten des unabhängigen Finanzsenates geltend zu machen. Die Entscheidung obliegt im Verfahren erster Instanz dem Vorstand der Finanzstrafbehörde erster Instanz, im Verfahren zweiter Instanz dem Präsidenten des unabhängigen Finanzsenates; dieser entscheidet auch, wenn der Vorstand der Finanzstrafbehörde erster Instanz abgelehnt wird.
+(3) Gegen die gemäß Abs.1 oder 2 über die Ablehnung ergehenden Entscheidungen ist ein abgesondertes Rechtsmittel nicht zulässig. Wird die Ablehnung als begründet anerkannt, so hat sich der Abgelehnte von diesem Zeitpunkt an der Ausübung seines Amtes zu enthalten.
 
 ## Art. 1 § 75
 <!-- {"label":"Art. 1 § 75","id":"NOR12043106","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1339,9 +1338,9 @@ A. Ordentliche Rechtsmittel.
 (2) Die rechtzeitig eingebrachte Berufung hat aufschiebende Wirkung, ausgenommen in den Fällen der gemäß § 142 Abs. 1 wegen Fluchtgefahr verhängten Haft.
 
 ## Art. 1 § 152
-<!-- {"label":"Art. 1 § 152","id":"NOR12050703","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
+<!-- {"label":"Art. 1 § 152","id":"NOR40032078","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 152. (1) Gegen alle sonstigen im Finanzstrafverfahren ergehenden Bescheide sowie gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt ist, soweit nicht ein Rechtsmittel für unzulässig erklärt ist, als Rechtsmittel die Beschwerde zulässig. Gegen das Verfahren betreffende Anordnungen ist, soweit nicht ein Rechtsmittel für zulässig erklärt ist, ein abgesondertes Rechtsmittel nicht zulässig; sie können erst mit einem Rechtsmittel gegen das das Verfahren abschließende Erkenntnis (Bescheid) angefochten werden. Zur Erhebung der Beschwerde ist derjenige berechtigt, an den der angefochtene Bescheid ergangen ist oder der behauptet, durch die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt in seinen Rechten verletzt worden zu sein.
+§ 152. (1) Gegen alle sonstigen im Finanzstrafverfahren ergehenden Bescheide sowie gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt ist, soweit nicht ein Rechtsmittel für unzulässig erklärt ist, als Rechtsmittel die Beschwerde zulässig. Gegen das Verfahren betreffende Anordnungen ist, soweit nicht ein Rechtsmittel für zulässig erklärt ist, ein abgesondertes Rechtsmittel nicht zulässig; sie können erst mit einem Rechtsmittel gegen das das Verfahren abschließende Erkenntnis (Bescheid) angefochten werden. Zur Erhebung der Beschwerde ist derjenige berechtigt, an den der angefochtene Bescheid ergangen ist oder der behauptet, durch die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt in seinen Rechten verletzt worden zu sein sowie bei einem Bescheid eines Spruchsenates oder eines Spruchsenatsvorsitzenden auch der Amtsbeauftragte.
 (2) Der Beschwerde kommt eine aufschiebende Wirkung kraft Gesetzes nicht zu. Die Behörde, deren Bescheid angefochten wird, hat jedoch auf Antrag des Beschwerdeführers die aufschiebende Wirkung zuzuerkennen, wenn durch die Vollziehung des Bescheides ein nicht wieder gutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollziehung gebieten. Gegen die Verweigerung der aufschiebenden Wirkung ist ein abgesondertes Rechtsmittel nicht zulässig; bei Bescheiden eines Spruchsenatsvorsitzenden entscheidet dieser über den Antrag.
 
 ## Art. 1 § 153
@@ -1382,9 +1381,9 @@ A. Ordentliche Rechtsmittel.
 (4) Die Finanzstrafbehörde zweiter Instanz hat zunächst zu prüfen, ob ein von der Finanzstrafbehörde erster Instanz nicht aufgegriffener Grund zur Zurückweisung oder für einen Auftrag zur Mängelbehebung vorliegt, und hat erforderlichenfalls selbst nach den Abs.1 und 2 vorzugehen.
 
 ## Art. 1 § 157
-<!-- {"label":"Art. 1 § 157","id":"NOR12043187","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 157","id":"NOR40032079","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 157. Auf das Rechtsmittelverfahren sind die Bestimmungen der §§ 60, 115, 117 Abs. 2, 119 bis 123, 125 Abs. 1 und 2 und 126 bis 130 und 132 bis 136 sinngemäß anzuwenden. Die Bestimmung des § 131 ist mit der Maßgabe sinngemäß anzuwenden, daß die Laienbeisitzer ihre Stimmen in alphabetischer Reihenfolge abgeben und daß bei Stimmengleichheit die dem Beschuldigten günstigere Meinung den Ausschlag gibt.
+§157. Auf das Rechtsmittelverfahren sind die Bestimmungen der §§115, 117 Abs.2, 119 bis 123, 125 bis 130 und 132 bis 136 sinngemäß anzuwenden. Die Bestimmung des §131 ist mit der Maßgabe sinngemäß anzuwenden, daß die Laienbeisitzer ihre Stimmen in alphabetischer Reihenfolge abgeben und dass bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag gibt.
 
 ## Art. 1 § 158
 <!-- {"label":"Art. 1 § 158","id":"NOR12043188","since":"1959-01-01"} -->
@@ -1392,9 +1391,9 @@ A. Ordentliche Rechtsmittel.
 § 158. Beweisaufnahmen, die schon im erstinstanzlichen Verfahren durchgeführt worden sind, müssen im Rechtsmittelverfahren nur wiederholt werden, sofern dies zur Ermittlung des wahren Sachverhaltes notwendig ist.
 
 ## Art. 1 § 159
-<!-- {"label":"Art. 1 § 159","id":"NOR12043189","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 159","id":"NOR40032080","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 159. Die Bestellung des Amtsbeauftragten nach § 124 Abs. 2 gilt auch für das Verfahren vor dem Berufungssenat. Der Amtsbeauftragte kann aber auch, insbesondere in den Fällen des § 62 Abs. 2 lit. b, von der Finanzlandesdirektion, bei der der Berufungssenat gebildet ist, bestellt werden.
+§ 159. Die Bestellung des Amtsbeauftragten gemäß § 124 Abs. 2 gilt auch für das Rechtsmittelverfahren. Ist die Bestellung eines anderen Amtsbeauftragten erforderlich oder zweckmäßig oder ist noch kein Amtsbeauftragter bestellt worden, so hat der Vorstand der Finanzstrafbehörde erster Instanz anlässlich der Vorlage des Rechtsmittels an die Finanzstrafbehörde zweiter Instanz einen Amtsbeauftragten für das Rechtsmittelverfahren zu bestellen.
 
 ## Art. 1 § 160
 <!-- {"label":"Art. 1 § 160","id":"NOR12043190","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1415,7 +1414,7 @@ A. Ordentliche Rechtsmittel.
 (4) Die Finanzstrafbehörde zweiter Instanz kann auch die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde erster Instanz verfügen, wenn sie umfangreiche Ergänzungen des Untersuchungsverfahrens für erforderlich hält; die Finanzstrafbehörde erster Instanz ist im weiteren Verfahren an die im Aufhebungsbescheid niedergelegte Rechtsanschauung gebunden. Für das neue erstinstanzliche Erkenntnis gelten die Abs. 2 und 3 sinngemäß.
 
 ## Art. 1 § 162
-<!-- {"label":"Art. 1 § 162","id":"NOR12050706","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
+<!-- {"label":"Art. 1 § 162","id":"NOR40032081","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 162. (1) Die Rechtsmittelentscheidung hat zu enthalten:
 - a) die Bezeichnung der Finanzstrafbehörde zweiter Instanz; wenn eine mündliche Verhandlung stattgefunden hat, die Namen des Verhandlungsleiters und des Schriftführers; bei Entscheidungen eines Berufungssenates auch die Namen der Senatsmitglieder und des Amtsbeauftragten;
@@ -1424,7 +1423,7 @@ A. Ordentliche Rechtsmittel.
 - d) den Spruch;
 - e) die Begründung;
 - f) die Rechtsmittelbelehrung und die Zahlungsaufforderung;
-- g) im Verfahren vor einem Berufungssenat die Unterschrift des Vorsitzenden; in den übrigen Fällen, wenn eine mündliche Verhandlung stattgefunden hat, die Unterschrift des Verhandlungsleiters, sonst die Unterschrift des Präsidenten der Finanzstrafbehörde zweiter Instanz oder des Amtsorgans, das durch diesen mit der Befugnis, Rechtsmittelentscheidungen zu erlassen, betraut wurde; an die Stelle der Unterschrift kann die Beglaubigung der Kanzlei treten, daß die Ausfertigung mit der Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Unterschrift aufweist;
+- g) im Verfahren vor einem Berufungssenat die Unterschrift des Vorsitzenden; in den übrigen Fällen die Unterschrift des Mitgliedes des Berufungssenates, das die Rechtsmittelentscheidung erlassen hat; an die Stelle der Unterschrift kann die Beglaubigung der Kanzlei treten, daß die Ausfertigung mit der Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Unterschrift aufweist;
 - h) das Datum der mündlichen Verkündung, sonst das Datum der Unterfertigung.
 (2) Der Spruch der Rechtsmittelentscheidung hat die Entscheidung in der Sache und die Entscheidung über die Kosten oder die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die erste Instanz oder die Aufhebung der Entscheidung wegen Unzuständigkeit der Finanzstrafbehörde erster Instanz zu enthalten. Im übrigen gelten für den Spruch, die Begründung und die Zahlungsaufforderung die §§ 138 und 139 sowie § 140 Abs. 5 sinngemäß. Die Rechtsmittelbelehrung hat dahin zu lauten, daß ein weiteres ordentliches Rechtsmittel nicht gegeben ist; auf die Möglichkeit der Erhebung einer Beschwerde an den Verwaltungsgerichtshof und an den Verfassungsgerichtshof ist hinzuweisen.
 
@@ -1485,17 +1484,18 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (4) Nach Ablauf eines Jahres, vom Ende der versäumten Frist oder vom Zeitpunkt der versäumten Verhandlung an gerechnet, ist ein Antrag auf Wiedereinsetzung nicht mehr zulässig.
 
 ## Art. 1 § 169
-<!-- {"label":"Art. 1 § 169","id":"NOR12043199","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 169","id":"NOR40032082","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-C. Besondere Bestimmungen.
-§ 169. (1) Gegen die Entscheidung eines Berufungssenates wird gemäß Artikel 133 Z. 4 des Bundes-Verfassungsgesetzes die Anrufung des Verwaltungsgerichtshofes für zulässig erklärt.
-(2) Auch dem Präsidenten der Finanzlandesdirektion wird das Recht eingeräumt, gegen eine Entscheidung eines Berufungssenates wegen Rechtswidrigkeit die Beschwerde gemäß Artikel 131 Abs. 2 des Bundes-Verfassungsgesetzes an den Verwaltungsgerichtshof zu erheben. Dies kann sowohl zugunsten als auch zum Nachteil der durch die Entscheidung Betroffenen geschehen. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an den Rechtsmittelwerber zu laufen.
+**C. Besondere Bestimmungen.**
+§ 169. Dem Amtsbeauftragten wird das Recht eingeräumt, gegen eine Entscheidung eines Berufungssenates oder eines Mitgliedes eines Berufungssenates wegen Rechtswidrigkeit die Beschwerde gemäß Art. 131 Abs. 2 des Bundes-Verfassungsgesetzes an den Verwaltungsgerichtshof zu erheben. Dies kann sowohl zugunsten als auch zum Nachteil der durch die Entscheidung Betroffenen geschehen. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an den Rechtsmittelwerber zu laufen.
 
 ## Art. 1 § 170
-<!-- {"label":"Art. 1 § 170","id":"NOR12050400","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
+<!-- {"label":"Art. 1 § 170","id":"NOR40032083","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 170. (1) Die Behörde, welche die Entscheidung erlassen hat, kann bis zum Eintritt der Verjährung der Strafbarkeit in der Entscheidung unterlaufene Schreib- und Rechenfehler oder andere offenbar auf einem ähnlichen Versehen beruhende tatsächliche Unrichtigkeiten berichtigen.
-(2) Für die Aufhebung von Entscheidungen in Ausübung des Aufsichtsrechtes durch die Oberbehörde gelten die Bestimmungen der Bundesabgabenordnung sinngemäß. Die Finanzstrafbehörde, deren Entscheidung aufgehoben wurde, ist an die Rechtsansicht der aufhebenden Behörde gebunden; eine Strafentscheidung darf jedoch für den Beschuldigten nicht nachteiliger sein als die aufgehobene Entscheidung. Entscheidungen der Spruchsenate und der Berufungssenate dürfen in Ausübung des Aufsichtsrechtes nicht aufgehoben werden.
+(2) Die Oberbehörde kann Entscheidungen in Ausübung des Aufsichtsrechtes aus den Gründen des § 300 Abs. 1 lit. a bis d BAO aufheben. Entscheidungen der Spruchsenate und der Berufungssenate und Entscheidungen der Senatsmitglieder dürfen in Ausübung des Aufsichtsrechtes nicht aufgehoben werden.
+(3) Die Oberbehörde, der Berufungssenat und ein Mitglied des Berufungssenates können eine von ihnen erlassene Entscheidung unbeschadet der sich aus Abs. 1 ergebenden Befugnisse aus den Gründen des § 300 BAO ändern oder aufheben, wenn sie mit Beschwerde beim Verwaltungsgerichtshof oder Verfassungsgerichtshof angefochten ist.
+(4) Durch die Aufhebung einer Entscheidung tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung der aufgehobenen Entscheidung befunden hat. Die Behörde, deren Entscheidung aufgehoben wurde, ist an die Rechtsansicht der aufhebenden Behörde gebunden. Eine Strafentscheidung darf jedoch für den Beschuldigten nicht nachteiliger sein als die aufgehobene Entscheidung. Maßnahmen gemäß Abs. 2 und 3 sind nur innerhalb eines Jahres nach Eintritt der Rechtskraft der Entscheidung zulässig. Auf die Ausübung der der Behörde gemäß Abs. 1 bis 3 zustehenden Rechte steht niemandem ein Anspruch zu.
 
 ## Art. 1 § 171
 <!-- {"label":"Art. 1 § 171","id":"NOR12043201","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
