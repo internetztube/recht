@@ -110,9 +110,9 @@ language_status: "official"
 § 18. Über Berufungen gegen Verfügungen der Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet die Sicherheitsdirektion in letzter Instanz. Über Berufungen gegen Verfügungen der Sicherheitsdirektionen gemäß § 16 lit. b entscheidet der Bundesminister für Inneres.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12004667","since":"1953-08-08"} -->
+<!-- {"label":"§ 19","id":"NOR40021200","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Amtsgebiet einer Bundespolizeibehörde aber von dieser Behörde, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 5000 S zu ahnden. (BGBl. Nr. 241/1932, Art. V; BGBl. Nr. 50/1948, § 1 Abs. 1 lit. b.)
+§ 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Amtsgebiet einer Bundespolizeibehörde aber von dieser Behörde, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 360 Euro zu ahnden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12004668","since":"1953-08-08"} -->
