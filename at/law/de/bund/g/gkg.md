@@ -13,30 +13,29 @@ language_status: "official"
 # Gerichtskommissärsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12028598","since":"1970-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40047054","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Umfang der Tätigkeit**
-§ 1. (1) Die Notare haben im Verfahren außer Streitsachen, soweit ihnen dies vom Gericht aufgetragen wird, folgende Amtshandlungen zu besorgen:
+§ 1. (1) Die Notare haben im Verfahren außer Streitsachen folgende Amtshandlungen zu besorgen:
 - 1. in Verlassenschaftssachen
-  - a) die Todfallsaufnahme und die mit dieser im Zusammenhang stehenden unaufschiebbaren Maßnahmen;
+  - a) die Todesfallaufnahme und die mit dieser im Zusammenhang stehenden unaufschiebbaren Maßnahmen;
   - b) die anderen im Zug einer Verlassenschaftsabhandlung erforderlichen Amtshandlungen;
 - 2. außerhalb einer Verlassenschaftsabhandlung
-  - a) die Schätzung und die Feilbietung unbeweglicher Sachen;
-  - b) die Schätzung und die Feilbietung beweglicher Sachen, die Errichtung eines Inventars und die Verfassung und die Prüfung einer Rechnung oder eines Ausweises einschließlich eines Ausweises über eine Vermögensteilung.
+  - a) die Feilbietung von Liegenschaften, Superädifikaten und Baurechten;
+  - b) die Errichtung eines Inventars und die Verfassung und Prüfung einer Rechnung oder eines Ausweises, einschließlich eines Ausweises über eine Vermögensteilung.
 (2) Von den im Abs. 1 genannten Amtshandlungen bleiben jedoch ausgenommen
-- 1. richterliche Entscheidungen,
-- 2. förmliche Vernehmungen und
-- 3. Ersuchen um Gewährung von Rechtshilfe außerhalb des Geltungsgebietes dieses Bundesgesetzes.
-(3) Bei Besorgung der ihm aufgetragenen Amtshandlungen kommt dem Notar die Bezeichnung Gerichtskommissär zu. Als Gerichtskommissär ist er Beamter im Sinn des Strafgesetzes.
+- 1. richterliche Entscheidungen;
+- 2. soweit nichts anderes angeordnet ist, die Protokollierung gerichtlicher Vergleiche (§ 30 AußStrG);
+- 3. Zwangsmaßnahmen nach § 79 AußStrG;
+- 4. Ersuchen um Gewährung von Rechtshilfe außerhalb des Geltungsgebietes dieses Bundesgesetzes.
+(3) Bei Besorgung der ihm durch Gesetz oder Auftrag übertragenen Amtshandlungen handelt der Notar als Gerichtskommissär; er ist Beamter im Sinne des Strafgesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12036324","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40047055","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-**Notwendige Bestellung. Bestellung in anderen Fällen**
-§ 2. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die folgenden Amtshandlungen einem Notar aufzutragen:
-- 1. die im § 1 Abs. 1 Z 1 Buchstabe a bezeichneten Amtshandlungen, sofern die Todfallsaufnahme vom Abhandlungsgericht zu veranlassen ist;
-- 2. die im § 1 Abs. 1 Z 1 Buchstabe b und Z 2 Buchstabe a bezeichneten Amtshandlungen.
-(2) Die im § 1 Abs. 1 Z 2 Buchstabe b angeführten Amtshandlungen dürfen einem Notar nur übertragen werden, wenn dies wegen des Umfanges oder der Schwierigkeit der einzelnen Amtshandlung oder wegen der Notwendigkeit beträchtlicher Vorarbeiten dem Vorteil der Sache dient.
+**Notwendiges Gerichtskommissariat. Bestellung in anderen Fällen**
+§ 2. (1) Die im § 1 Abs. 1 Z 1 und Z 2 lit. a bezeichneten Amtshandlungen hat jener Notar als Gerichtskommissär durchzuführen, dessen Zuständigkeit sich aus der Verteilungsordnung ergibt. Sind vom Gerichtskommissär vor Einleitung des gerichtlichen Verfahrens bereits Verfahrenshandlungen zu setzen, so hat er das Gericht davon unverzüglich zu verständigen.
+(2) Die im § 1 Abs. 1 Z 2 lit. b angeführten Amtshandlungen dürfen dem Notar, dessen Zuständigkeit sich aus der Verteilungsordnung ergibt, nur übertragen werden, wenn dies wegen des Umfangs oder der Schwierigkeit der einzelnen Amtshandlung oder wegen der Notwendigkeit beträchtlicher Vorarbeiten dem Vorteil der Sache dient.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12039929","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
@@ -56,18 +55,19 @@ language_status: "official"
 § 2c. Ein Notar, der gemäß § 35a FBG Anmeldungen zur Eintragung in das Firmenbuch an Stelle des Gerichts entgegennimmt und sie weiterleitet, ist hiebei als Gerichtskommissär tätig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40021697","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40047056","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 Schriftsätze der Parteien an das Abhandlungsgericht.
 **Bevollmächtigung**
-§ 3. (1) In Verlassenschaftsabhandlungen können die Parteien jederzeit die für den Fortgang des Verfahrens erforderlichen Erklärungen, Anträge oder Ausweise schriftlich verfassen und unmittelbar dem Gericht vorlegen. Auch können sie sich dazu eines eigenberechtigten Bevollmächtigten bedienen. Übersteigt der Wert der Aktiven des Nachlasses voraussichtlich 7 260 Euro, so können sie nur einen Rechtsanwalt oder einen Notar bevollmächtigen; stellt sich im Zug der Verlassenschaftsabhandlung heraus, daß der Wert der Aktiven des Nachlasses 7 260 Euro übersteigt, so hat das Gericht die Vertretungsbefugnis des Bevollmächtigten, der nicht Rechtsanwalt oder Notar ist, für erloschen zu erklären.
-(2) Eignen sich die Schriftsätze der Parteien oder der Bevollmächtigten, die nicht Rechtsanwälte oder Notare sind, nicht zu einer zweckentsprechenden Erledigung und können sie nicht auf einfache Weise verbessert werden oder werden die Parteien trotz Setzung einer angemessenen Nachfrist mit ihren Schriftsätzen säumig, so hat das Gericht die von diesen Schriftsätzen betroffenen und, soweit erforderlich, auch die weiteren Amtshandlungen in der Sache dem Notar als Gerichtskommissär aufzutragen.
+§ 3. (1) In Verlassenschaftsverfahren können die Parteien jederzeit die erforderlichen Erklärungen, Anträge oder Nachweise schriftlich verfassen und unmittelbar dem Gericht vorlegen. Sie können sich dazu eines Bevollmächtigten bedienen. Übersteigt der Wert der Aktiven der Verlassenschaft voraussichtlich 4 000 Euro, so können sie nur einen Rechtsanwalt oder Notar bevollmächtigen. Schreitet ein Vertreter ein, der weder Rechtsanwalt noch Notar ist, und stellt sich im Verfahren heraus, dass der Wert der Aktiven diesen Betrag übersteigt, so hat das Gericht dies den Parteien und deren Vertretern bekannt zu geben. Mit Zustellung dieser Bekanntgabe an den Vertreter erlischt seine Vertretungsmacht für das weitere Verfahren. Auf diese Rechtsfolge ist in der Bekanntgabe hinzuweisen.
+(2) Wird eine Partei trotz Setzung einer angemessenen Nachfrist mit ihren Schriftsätzen säumig oder eignen sich die Schriftsätze einer Partei oder eines Vertreters, der nicht Rechtsanwalt oder Notar ist, nicht zu einer zweckentsprechenden Erledigung und können sie nicht auf einfache Weise verbessert werden, so hat das Gericht auszusprechen, dass die von diesen Schriftsätzen betroffenen und, soweit erforderlich, auch alle weiteren Amtshandlungen in der Sache vor dem Gerichtskommissär abzuhandeln sind.
+(3) Der Gerichtskommissär hat die Parteien bei seiner ersten Amtshandlung auf die Möglichkeit der schriftlichen Abhandlungspflege aufmerksam zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12028602","since":"1970-12-01"} -->
+<!-- {"label":"§ 4","id":"NOR40047057","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Auswahl der Notare. Verteilungsordnungen**
-§ 4. (1) Bei der Bestellung zu Gerichtskommissaren sind die Notare nach bestimmten Verteilungsordnungen heranzuziehen. Die Verteilungsordnungen sind nach folgenden Grundsätzen zu erstellen:
+§ 4. (1) Als Gerichtskommissäre sind die Notare nach bestimmten Verteilungsordnungen zuständig beziehungsweise heranzuziehen. Die Verteilungsordnungen sind nach folgenden Grundsätzen zu erstellen:
 - 1. Hat im Sprengel des Bezirksgerichts nur ein Notar seinen Amtssitz, so ist dieser Notar als Gerichtskommissär heranzuziehen.
 - 2. Haben im Sprengel des Bezirksgerichts mehrere Notare ihren Amtssitz, so sind sie möglichst gleichmäßig heranzuziehen.
 - 3. Hat im Sprengel des Bezirksgerichts kein Notar seinen Amtssitz, so sind Notare aus den Nachbarsprengeln heranzuziehen. Haben in den Nachbarsprengeln zwei oder mehrere Notare ihren Amtssitz, so kommen nur diejenigen in Betracht, die für die Mehrheit der Einwohner des Sprengels ohne Notar annähernd gleich günstig erreichbar sind; sie sind möglichst gleichmäßig heranzuziehen.
@@ -81,12 +81,24 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 § 5. Die Verteilungsordnung ist vom Präsidenten des sachlich in Betracht kommenden Gerichtshofes erster Instanz für die unterstellen Bezirksgerichte am Ende eines jeden Kalenderjahres für das folgende Kalenderjahr aufzustellen. Ändern sich während des Kalenderjahres die Voraussetzungen, auf die sich die Verteilungsordnung stützt, so ist diese unverzüglich für den Rest des Kalenderjahres neu zu erstellen. Vor der Erlassung jeder Verteilungsordnung ist die Notariatskammer zu hören. Die Verteilungsordnung ist durch Anschlag an die Gerichtstafeln des Gerichtshofes erster Instanz und der betroffenen Bezirksgerichte kundzumachen und der Notariatskammer mitzuteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12028604","since":"1970-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40047058","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Ausschließung eines Notars**
-§ 6. (1) Liegt bei dem zum Gerichtskommissär zu bestellenden oder bereits bestellten Notar ein Grund vor, der einen Richter von der Ausübung des Richteramts in bürgerlichen Rechtssachen ausschließen würde oder seine Unbefangenheit in Zweifel stellt, so sind die §§ 19 bis 25 der Jurisdiktionsnorm sinngemäß anzuwenden. Der Notar, dem das Vorliegen eines solchen Grundes bekannt ist, hat dies dem Gericht anzuzeigen. Die Entscheidung obliegt dem Richter, der den betreffenden Notar zu bestellen hätte oder bestellt hat. Erachtet er einen der genannten Gründe für gegeben, so hat er von der Bestellung dieses Notars abzusehen oder den bereits erteilten Auftrag zu widerrufen.
+§ 6. (1) Liegt bei dem als Gerichtskommissär zuständigen beziehungsweise heranzuziehenden Notar ein Grund vor, der einen Richter von der Ausübung des Richteramts in bürgerlichen Rechtssachen ausschließen würde oder seine Unbefangenheit in Zweifel stellt, so sind die §§ 19 bis 25 JN sinngemäß anzuwenden. Der Notar, dem das Vorliegen eines solchen Grundes bekannt wird, hat dies dem Gericht anzuzeigen. Die Entscheidung obliegt dem Richter, der das Verfahren in der Hauptsache zu führen hat. Erachtet er einen der genannten Gründe für gegeben, so hat er
+- 1. im Falle des § 2 Abs. 1 auszusprechen, welcher andere Notar als Gerichtskommissär tätig zu werden hat;
+- 2. im Falle des § 2 Abs. 2 von der Bestellung dieses Notars abzusehen oder den bereits gestellten Auftrag zu widerrufen.
 (2) Ein bereits erteilter Auftrag ist auch dann zu widerrufen, wenn der bestellte Notar bei der Besorgung der ihm übertragenen Amtshandlungen die hierbei zu beachtenden gesetzlichen Vorschriften verletzt.
 (3) In den Fällen der Abs. 1 und 2 ist ein anderer Notar zum Gerichtskommissär zu bestellen; hierbei ist auf die für die Vornahme der Amtshandlung gegebenen örtlichen Verhältnisse Bedacht zu nehmen. Kann nach den örtlichen Verhältnissen die Heranziehung eines anderen Notars den Parteien nicht zugemutet werden, so hat das Gericht die Amtshandlung selbst durchzuführen.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40047059","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+
+**Unvereinbarkeit**
+§ 6a. (1) Geschäfte zwischen dem Gerichtskommissär, seinem Dauersubstituten, seinem Notarpartner, einem mit ihm in Regiegemeinschaft stehenden Notar oder einer Person, die zu ihm oder einem Notarpartner oder zu einem mit ihm in Regiegemeinschaft stehenden Notar in einem Dienstverhältnis steht, sowie deren im § 33 NO genannten Angehörigen einerseits und der vom Gerichtskommissär abzuhandelnden Verlassenschaft andererseits sind nicht zulässig.
+(2) Weder der Gerichtskommissär noch sein Dauersubstitut, sein Notarpartner, ein mit ihm in Regiegemeinschaft stehender Notar noch eine Person, die zu ihm oder einem Notarpartner oder zu einem mit ihm in Regiegemeinschaft stehenden Notar in einem Dienstverhältnis steht, darf als Kurator oder bevollmächtigter Parteienvertreter Vertretungshandlungen setzen
+- 1. für die Verlassenschaft oder
+- 2. für eine andere Person in Bezug auf das Verlassenschaftsverfahren bis zur Einantwortung oder
+- 3. in Bezug auf die Durchführung einer freiwilligen Feilbietung.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12028605","since":"1970-12-01"} -->
@@ -95,17 +107,30 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 § 7. (1) Für die Besorgung der aufgetragenen Amtshandlungen hat das Gericht dem Notar der Art und dem Umfang der Amtshandlungen entsprechende Fristen zu setzen. Diese können auf einen ohne Verzögerung gestellten Antrag wegen erheblicher Gründe, erforderlichenfalls auch wiederholt, verlängert werden.
 (2) Wird der Notar ohne Rechtfertigung säumig und bleibt er dies auch, nachdem ihm unter gleichzeitiger Androhung des Widerrufes des Auftrages eine angemessene Nachfrist gesetzt worden ist, so ist der Auftrag zu widerrufen und ein anderer Notar zum Gerichtskommissär zu bestellen (§ 6 Abs. 3); ist es zur beschleunigten Durchführung der Sache erforderlich, so hat das Gericht die Amtshandlung selbst durchzuführen. Vom Widerruf des Auftrags ist die Notariatskammer zu verständigen.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40047060","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+
+**Überwachung durch das Gericht**
+§ 7a. (1) Zur Überwachung der Tätigkeit des zuständigen Gerichtskommissärs (§ 2 Abs. 1) kann ihm das Gericht Aufträge erteilen, Berichte einholen und die erforderlichen Erhebungen vornehmen.
+(2) Wendet sich eine Partei gegen einzelne Maßnahmen oder das Verhalten des Gerichtskommissärs, so hat das Gericht nach Anhörung des Gerichtskommissärs bei Bedarf Abhilfe zu schaffen.
+(3) Bis zur Entscheidung des Gerichtes hat der Gerichtskommissär nur noch solche Maßnahmen zu treffen oder auszuführen, die dem Ergebnis der Entscheidung des Gerichtes nicht vorgreifen, es sei denn, eine solche Maßnahme ist zur Sicherung der Verlassenschaft erforderlich.
+(4) § 6 Abs. 2 und 3 sowie § 7 Abs. 2 sind sinngemäß anzuwenden.
+
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12028606","since":"1970-12-01"} -->
+<!-- {"label":"§ 8","id":"NOR40047061","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Eintritt des Substituten oder des Amtsnachfolgers**
-§ 8. Wird nach der Notariatsordnung für einen Notar ein Substitut bestellt oder die erledigte Notarstelle neu besetzt, so tritt der Substitut oder der Amtsnachfolger bezüglich der bereits erteilten oder der künftig zu erteilenden gerichtlichen Aufträge als Gerichtskommissär ein. Der § 1 Abs. 3 zweiter Satz gilt dabei auch für denjenigen Substituten, der nicht Notar ist.
+§ 8. Wird nach der Notariatsordnung für einen Notar ein Substitut bestellt oder die erledigte Notarstelle neu besetzt, so tritt der Substitut oder der Amtsnachfolger bezüglich der dem Notar durch Gesetz oder Auftrag übertragenen und künftig zu übertragenden Amtshandlungen als Gerichtskommissär ein. § 1 Abs. 3 zweiter Halbsatz gilt dabei auch für denjenigen Substituten, der nicht Notar ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12028607","since":"1970-12-01"} -->
+<!-- {"label":"§ 9","id":"NOR40047062","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Sinngemäße Anwendung gesetzlicher Vorschriften**
-§ 9. Der Notar hat bei seiner Tätigkeit als Gerichtskommissär die für die Gerichte geltenden gesetzlichen Vorschriften sinngemäß anzuwenden. Zustellungen kann er durch die Post oder das Gericht besorgen lassen.
+§ 9. (1) Der Notar kann als Gerichtskommissär im gesamten Bundesgebiet Erhebungen pflegen und alle Beweise selbst aufnehmen, Zustellungen selbst durch die Post oder die Gerichte vornehmen lassen und öffentliche Verlautbarungen veranlassen.
+(2) Alle Personen, deren Aussagen oder Auskünfte Beweismittel sind, treffen dem Gerichtskommissär gegenüber die gleichen Rechte und Pflichten wie dem Gericht gegenüber.
+(3) Gerichte, Verwaltungsbehörden und nach ihrer Verteilungsordnung zuständige Notare sind dem Gerichtskommissär gegenüber zur Amtshilfe verpflichtet. Der ersuchte Notar ist insoweit Gerichtskommissär.
+(4) Stellt der Gerichtskommissär eine Amtsbestätigung aus, so ist diese mit dem Amtssiegel zu versehen.
+(5) Im Übrigen hat der Notar die für die Gerichte geltenden Vorschriften bei seiner Tätigkeit als Gerichtskommissär sinngemäß anzuwenden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12028608","since":"1970-12-01"} -->
@@ -164,3 +189,19 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 
 **Vollziehung**
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40047063","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 1, 2, 3, 4, 6, 6a, 7a, 8 und 9, BGBl. Nr. 343/1970)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 11
+<!-- {"label":"Art. 32 § 11","id":"NOR40047064","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 1, 2, 3, 4, 6, 6a, 7a, 8 und 9, BGBl. Nr. 343/1970)**
+§ 11. (1) §§ 1, 3, 4, 6, 6a, 7a, 8 und 9 Gerichtskommissärsgesetz in der Fassung dieses Bundesgesetzes sind auf Gerichtskommissariate in Verlassenschaftssachen anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden, sofern sie nicht früher hätten eingeleitet werden können.
+(2) § 2 Gerichtskommissärsgesetz in der Fassung dieses Bundesgesetzes ist auf Gerichtskommissariate in Verlassenschaftssachen anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden.
+(3) Auf sonstige Gerichtskommissariate ist die Neufassung dieses Bundesgesetzes dann anzuwenden, wenn das Datum des Beschlusses, mit dem der Gerichtskommissär bestellt wird, nach dem 31. Dezember 2004 liegt.

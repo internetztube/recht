@@ -19,10 +19,10 @@ language_status: "official"
 § 1. Der Bund hat auf den gesetzlichen Unterhalt minderjähriger Kinder nach diesem Bundesgesetz Vorschüsse zu gewähren.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12033646","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 2","id":"NOR40047133","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Voraussetzungen**
-§ 2. (1) Anspruch auf Vorschüsse haben minderjährige Kinder, die ihren gewöhnlichen Aufenthalt im Inland haben und entweder österreichische Staatsbürger oder staatenlos sind. Hat derjenige, mit dem das Kind im gemeinsamen Haushalt lebt, in Erfüllung seiner Dienstpflicht gegenüber einer inländischen öffentlich-rechtlichen Körperschaft seinen Aufenthalt im Ausland, so ist für die Vollziehung dieses Bundesgesetzes anzunehmen, daß das Kind seinen gewöhnlichen Aufenthalt im Sprengel seines Vormundschafts- oder Pflegschaftsgerichts hat. (BGBl. Nr. 278/1980, Art. I Z 1)
+§ 2. (1) Anspruch auf Vorschüsse haben minderjährige Kinder, die ihren gewöhnlichen Aufenthalt im Inland haben und entweder österreichische Staatsbürger oder staatenlos sind. Hat derjenige, mit dem das Kind im gemeinsamen Haushalt lebt, in Erfüllung seiner Dienstpflicht gegenüber einer inländischen öffentlich-rechtlichen Körperschaft seinen Aufenthalt im Ausland, so ist für die Vollziehung dieses Bundesgesetzes anzunehmen, daß das Kind seinen gewöhnlichen Aufenthalt im Sprengel seines Pflegschaftsgerichts hat.
 (2) Ein Anspruch auf Vorschüsse besteht nicht, wenn das Kind
 - 1. mit dem Unterhaltsschuldner im gemeinsamen Haushalt lebt oder
 - 2. auf Grund einer Maßnahme der Sozialhilfe oder der vollen Erziehung nach dem öffentlichen Jugendwohlfahrtsrecht in einer Pflegefamilie, in einem Heim oder in einer sonstigen Einrichtung untergebracht ist.
@@ -35,57 +35,56 @@ language_status: "official"
 - 2. eine wegen der laufenden Unterhaltsbeiträge geführte Exekution nach § 291c Abs. 1 EO oder, sofern der Unterhaltsschuldner offenbar keine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung hat, eine Exekution nach § 372 EO auch nur einen in den letzten sechs Monaten vor Stellung des Antrags auf Vorschußgewährung fällig gewordenen Unterhaltsbeitrag nicht voll gedeckt hat; dabei sind hereingebrachte Unterhaltsrückstände auf den laufenden Unterhalt anzurechnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12033648","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
+<!-- {"label":"§ 4","id":"NOR40047134","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 4. Vorschüsse sind auch zu gewähren, wenn
 - 1. zwar die Voraussetzungen des § 3 Z 1 gegeben sind, aber die Führung einer Exekution nach § 3 Z 2 aussichtslos scheint, besonders weil im Inland ein Drittschuldner oder ein Vermögen, dessen Verwertung einen die laufenden Unterhaltsbeiträge deckenden Ertrag erwarten läßt, nicht bekannt ist;
 - 2. die Festsetzung des Unterhaltsbeitrags überhaupt oder, falls der Exekutionstitel im Sinn des § 3 Z 1, gerechnet vom Zeitpunkt der Erlassung, älter als drei Jahre ist, die Erhöhung des Unterhaltsbeitrags aus Gründen auf Seite des Unterhaltsschuldners nicht gelingt, außer dieser ist nach seinen Kräften offenbar zu einer Unterhaltsleistung beziehungsweise einer höheren Unterhaltsleistung nicht imstande;
 - 3. dem Unterhaltsschuldner auf Grund einer Anordnung in einem strafgerichtlichen Verfahren länger als einen Monat im Inland die Freiheit entzogen wird und er deshalb seine Unterhaltspflicht nicht erfüllen kann;
-- 4. die Vaterschaft zu einem unehelichen Kind in erster Instanz festgestellt und einem mit der Klage auf Feststellung der Vaterschaft verbundenen Unterhaltsbegehren entweder, zumindest mit einem Teilbetrag, in erster Instanz stattgegeben oder hierüber für den Fall der rechtskräftigen Feststellung der Vaterschaft ein gerichtlicher Vergleich geschlossen worden ist;
+- 4. die Abstammung eines Kindes in erster Instanz festgestellt und ein Antrag auf Unterhaltsfestsetzung bereits eingebracht worden ist oder für den Fall der Feststellung der Abstammung des Kindes ein gerichtlicher Unterhaltsvergleich geschlossen worden ist;
 - 5. der Unterhaltsschuldner den vorläufigen Unterhalt nach § 382a EO nicht innerhalb eines Monats ab Zustellung der einstweiligen Verfügung an ihn voll erbringt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40022156","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40047135","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Höhe**
-§ 5. (1) Die Vorschüsse sind, sofern im folgenden nicht anderes bestimmt ist, jeweils in der beantragten Höhe bis zu dem im Exekutionstitel festgesetzten Unterhaltsbeitrag zu gewähren. Im Fall der Vorschußgewährung nach § 4 Z 4 gilt als Exekutionstitel das Urteil des Erstgerichts auf Leistung des Unterhaltsbeitrags oder der darüber geschlossene gerichtliche Vergleich.
+§ 5. (1) Die Vorschüsse sind, sofern im folgenden nicht anderes bestimmt ist, jeweils in der beantragten Höhe bis zu dem im Exekutionstitel festgesetzten Unterhaltsbeitrag zu gewähren.
 (2) Ein Fremdwährungsbetrag ist auf Inlandswährung umzurechnen; maßgebend ist der Geldkurs an dem der Bewilligung vorangegangenen Werktag.
 (3) Lautet der Exekutionstitel auf den Bruchteil der Bezüge des Unterhaltsschuldners aus einem Dienst- oder Arbeitsverhältnis, so hat das Gericht, gegebenenfalls auf Grund der Akten über die vorangegangene Exekution auf das Arbeitseinkommen, festzustellen, welcher Geldbetrag der Gewährung von Vorschüssen zugrunde zu legen ist.
+(4) Im Fall des § 4 Z 4 sind die Vorschüsse höchstens in der im Antrag auf Unterhaltsfestsetzung begehrten oder in der im Unterhaltsvergleich vereinbarten Höhe zu gewähren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40022157","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40047136","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 6. (1) Die Vorschüsse dürfen monatlich den Richtsatz für pensionsberechtigte Halbwaisen nach § 293 Abs. 1 Buchstabe c bb erster Fall ASVG, vervielfacht mit dem jeweiligen Anpassungsfaktor (§ 108f ASVG), nicht übersteigen.
-(2) In den Fällen des § 4 Z 2 und 3 sind, vorbehaltlich des § 7, einem Kind monatlich
+(2) In den Fällen des § 4 Z 2, 3 und 4 sind, vorbehaltlich der §§ 5 Z 4 und 7, einem Kind monatlich
 - 1. bis zum Ende des vor Vollendung des 6. Lebensjahrs liegenden Monats ein Viertel,
 - 2. ab diesem Zeitpunkt bis zum Ende des vor Vollendung des 14. Lebensjahrs liegenden Monats die Hälfte und
 - 3. ab diesem Zeitpunkt drei Viertel des im Abs. 1 festgesetzten Höchstbetrags, jeweils aufgerundet auf volle Eurobeträge, zu gewähren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12033651","since":"1985-11-07"} -->
+<!-- {"label":"§ 7","id":"NOR40047137","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Versagen der Vorschüsse**
 § 7. (1) Das Gericht hat die Vorschüsse ganz oder teilweise zu versagen, soweit
-- 1. in den Fällen der §§ 3, 4 Z 1 und 4 begründete Bedenken bestehen, daß die im Exekutionstitel festgesetzte Unterhaltspflicht (noch) besteht oder, der gesetzlichen Unterhaltspflicht nicht entsprechend, zu hoch festgesetzt ist;
-- 2. in den Fällen des § 4 Z 2 und 3 das Kind eigene Einkünfte hat oder unter Berücksichtigung seiner Lebensverhältnisse selbsterhaltungsfähig ist.
+- 1. in den Fällen der §§ 3 und 4 Z 1 begründete Bedenken bestehen, daß die im Exekutionstitel festgesetzte Unterhaltspflicht (noch) besteht oder, der gesetzlichen Unterhaltspflicht nicht entsprechend, zu hoch festgesetzt ist;
+- 2. in den Fällen des § 4 Z 2 bis 4 das Kind eigene Einkünfte hat oder unter Berücksichtigung seiner Lebensverhältnisse selbsterhaltungsfähig ist.
 (2) Werden einem Kind Vorschüsse nach den §§ 3 oder 4 Z 1, 2 oder 4 gewährt und wird dem Unterhaltsschuldner die Freiheit im Sinn des § 4 Z 3 entzogen, so ist dies kein Grund, die bisher gewährten Vorschüsse zu versagen; wird dem Unterhaltsschuldner aber für länger als sechs Monate die Freiheit entzogen, so sind nach Ablauf dieser Zeit von Amts wegen anstelle der bisher gewährten Vorschüsse solche nach § 4 Z 3 zu gewähren, soweit ein entsprechender Antrag nicht bereits früher gestellt worden ist.
 (3) Vorschüsse dürfen nicht deshalb versagt werden, weil die Unterhaltspflicht eines sonst Unterhaltspflichtigen besteht.
-(BGBl. Nr. 278/1980, Art. I Z 6)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12033652","since":"1985-11-07"} -->
+<!-- {"label":"§ 8","id":"NOR40047138","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Beginn und Dauer**
-§ 8. Die Vorschüsse sind vom Beginn des Monats, in dem das Kind dies beantragt, für die Dauer des voraussichtlichen Vorliegens der Voraussetzungen, jedoch jeweils längstens für drei Jahre zu gewähren. Vorschüsse nach § 4 Z 4 dürfen einem Kind nur bis zur rechtskräftigen Beendigung des Vaterschaftsfeststellungsverfahrens gewährt werden.
-(BGBl. Nr. 278/1980, Art. I Z 7)
+§ 8. Die Vorschüsse sind vom Beginn des Monats, in dem das Kind dies beantragt, für die Dauer des voraussichtlichen Vorliegens der Voraussetzungen, jedoch jeweils längstens für drei Jahre zu gewähren. Vorschüsse nach § 4 Z 4 dürfen einem Kind nur bis zur rechtskräftigen Beendigung des Verfahrens zur Feststellung der Abstammung des Kindes gewährt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40013420","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40047139","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Vertretung**
 § 9. (1) Wer zur Durchsetzung der Unterhaltsansprüche des Kindes berufen ist, hat dieses auch bei Stellung des Antrags auf Gewährung von Vorschüssen auf den gesetzlichen Unterhalt und in dem gerichtlichen Verfahren darüber zu vertreten.
 (2) Der Jugendwohlfahrtsträger wird mit der Zustellung des Beschlusses, mit dem Vorschüsse gewährt werden, alleiniger gesetzlicher Vertreter des minderjährigen Kindes zur Durchsetzung der Unterhaltsansprüche.
-(3) Die Einstellung der Vorschüsse ist kein Grund zur Beendigung der Vertretung nach Abs. 2. Im Fall der Vorschußgewährung bloß nach § 4 Z 2 oder 3 ist der Jugendwohlfahrtsträger zu entheben, wenn er zur Durchsetzung des Unterhaltsanspruchs des Kindes nach der Lage des Falles nichts beizutragen vermag.
+(3) Die Einstellung der Vorschüsse ist kein Grund zur Beendigung der Vertretung nach Abs. 2. Im Fall der Vorschußgewährung bloß nach § 4 Z 2, 3 oder 4 ist der Jugendwohlfahrtsträger zu entheben, wenn er zur Durchsetzung des Unterhaltsanspruchs des Kindes nach der Lage des Falles nichts beizutragen vermag.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40013421","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -106,7 +105,7 @@ language_status: "official"
 § 12. Der Unterhaltsschuldner ist nur zu hören, wenn dadurch Zweifel über das Vorliegen der Voraussetzungen geklärt werden können und das Verfahren nicht verzögert wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12033657","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 13","id":"NOR40047140","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Bewilligung**
 § 13. (1) In dem Beschluß, mit dem die Vorschüsse bewilligt werden, ist
@@ -114,7 +113,7 @@ language_status: "official"
 - 2. der Zahlungsempfänger zu bezeichnen,
 - 3. die Auszahlung der Vorschüsse durch den Präsidenten des Oberlandesgerichts zu verfügen,
 - 4. dem Unterhaltsschuldner aufzutragen, die der gesetzlichen Regelung der Rückzahlung der Vorschüsse entsprechenden Zahlungen zu leisten, (BGBl. Nr. 278/1980, Art. I Z 9)
-- 5. dem Jugendwohlfahrtssträger als gesetzlichem Vertreter des Kindes, ausgenommen in den Fällen der Vorschußgewährung nach § 4 Z 2 oder 3, aufzutragen, die bevorschußten Unterhaltsbeiträge einzutreiben und, soweit eingebracht, monatlich dem Präsidenten des Oberlandesgerichts zu überweisen,
+- 5. dem Jugendwohlfahrtssträger als gesetzlichem Vertreter des Kindes, ausgenommen in den Fällen der Vorschußgewährung nach § 4 Z 2, 3 oder 4, aufzutragen, die bevorschußten Unterhaltsbeiträge einzutreiben und, soweit eingebracht, monatlich dem Präsidenten des Oberlandesgerichts zu überweisen,
 - 6. dem Unterhaltsschuldner die Zahlung der Pauschalgebühr nach § 24 binnen 14 Tagen aufzutragen.
 (2) Außerdem ist in dem Beschluß auf die Mitteilungspflicht nach § 21 und die Ersatzpflicht nach § 22 hinzuweisen.
 
@@ -124,11 +123,11 @@ language_status: "official"
 § 14. Der Beschluß, mit dem die Vorschüsse bewilligt werden, ist dem Kind, dem Jugendwohlfahrtsträger, soweit er das Kind nicht ohnedies vertritt, dem Unterhaltsschuldner, dem Präsidenten des Oberlandesgerichts und dem Zahlungsempfänger zuzustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12039872","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40047141","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Rechtsmittel**
 § 15. (1) Beschlüsse im Verfahren über die Gewährung von Vorschüssen können von den Beteiligten nur mit Rekurs angefochten werden. Der Bund übt sein Rekursrecht durch den Präsidenten des Oberlandesgerichts aus.
-(2) Der Rekurs kann nicht auf Umstände gestützt werden, die den Grund oder die Höhe des Unterhaltsanspruchs des Kindes betreffen, es sei denn, daß solche Umstände Tatbestandsmerkmale des § 4 Z 2 oder 3 oder des § 7 Abs. 1 sind.
+(2) Der Rekurs kann nicht auf Umstände gestützt werden, die den Grund oder die Höhe des Unterhaltsanspruchs des Kindes betreffen, es sei denn, daß solche Umstände Tatbestandsmerkmale des § 4 Z 2, 3 oder 4 oder des § 7 Abs. 1 sind.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 140/1997)
 
 ## § 16
@@ -165,7 +164,7 @@ language_status: "official"
 (BGBl. Nr. 278/1980, Art. I Z 14)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12033664","since":"1985-11-07"} -->
+<!-- {"label":"§ 20","id":"NOR40047142","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Einstellung der Vorschüsse**
 § 20. (1) Die Vorschüsse sind einzustellen
@@ -173,9 +172,10 @@ language_status: "official"
 - 2. auf Antrag des Unterhaltsschuldners, wenn er nachweist, daß er alle fälligen Unterhaltsbeiträge gezahlt und den Unterhaltsbeitrag für die kommenden zwei Monate entweder gleichfalls gezahlt oder zugunsten des Kindes gerichtlich erlegt hat (§ 1425 ABGB),
 - 3. auf Antrag eines sonst Unterhaltspflichtigen, wenn er nachweist, daß er die Unterhaltsbeiträge des Unterhaltsschuldners regelmäßig voll leistet, oder
 - 4. auf Antrag oder von Amts wegen, wenn
-  - a) eine der Voraussetzungen der Gewährung der Vorschüsse, ausgenommen die des § 3 Z 2, wegfällt oder
-  - b) nach § 7 Abs. 1 die Vorschüsse zur Gänze zu versagen sind.
-(2) Die Einstellung ist, gegebenenfalls rückwirkend, mit Ablauf des Monats anzuordnen, in dem der Einstellungsgrund eingetreten ist. Für die Innehaltung gilt § 16 sinngemäß. (BGBl. Nr. 278/1980, Art. I Z 15)
+  - a) eine der Voraussetzungen der Gewährung der Vorschüsse, ausgenommen die des § 3 Z 2, wegfällt,
+  - b) nach § 7 Abs. 1 die Vorschüsse zur Gänze zu versagen sind oder
+  - c) im Fall des § 4 Z 4 der Antrag auf Unterhaltsfestsetzung zurückgenommen wird oder der Unterhaltsvergleich seine Wirkung verliert.
+(2) Die Einstellung ist, gegebenenfalls rückwirkend, mit Ablauf des Monats anzuordnen, in dem der Einstellungsgrund eingetreten ist. Für die Innehaltung gilt § 16 sinngemäß.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12033665","since":"1985-11-07"} -->
@@ -212,11 +212,11 @@ language_status: "official"
 (3) Die Pflicht des Unterhaltsschuldners zur Leistung der Unterhaltsbeiträge verjährt insoweit nicht, als auf sie Vorschüsse gewährt worden sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12033671","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 27","id":"NOR40047143","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 27. (1) Aus den hereingebrachten Unterhaltsbeiträgen hat der Jugendwohlfahrtsträger zunächst die Forderung des Kindes auf laufende Unterhaltsbeiträge, soweit auf sie keine Vorschüsse gewährt werden, dann die Forderung des Kindes auf die innerhalb von sechs Monaten vor der Stellung des Antrags auf Vorschußgewährung fällig gewordenen Unterhaltsbeiträge, weiter die Forderung des Bundes auf Rückzahlung der Vorschüsse und schließlich die Forderung des Kindes auf sonstige rückständige Unterhaltsbeiträge zu befriedigen.
 (2) Der Jugendwohlfahrtsträger hat die von ihm hereingebrachten Unterhaltsbeiträge, soweit aus ihnen die Forderung des Bundes auf Rückzahlung der Vorschüsse zu befriedigen ist, monatlich dem Präsidenten des Oberlandesgerichts samt einer den Unterhaltsschuldner betreffenden Aufstellung zu übermitteln. Sind die gewährten Vorschüsse zur Gänze zurückgezahlt oder ist die gesetzliche Vertretung des Jugendwohlfahrtsträgers beendet, so hat dieser dem Präsidenten des Oberlandesgerichts eine Schlußabrechnung zu übersenden.
-(3) Nimmt der Präsident des Oberlandesgerichts wahr, daß der Jugendwohlfahrtsträger ihre Pflicht zur Einbringung der bevorschußten Unterhaltsbeiträge ungenügend erfüllt, so hat er das Vormundschafts- oder Pflegschaftsgericht zu benachrichtigen.
+(3) Nimmt der Präsident des Oberlandesgerichts wahr, daß der Jugendwohlfahrtsträger ihre Pflicht zur Einbringung der bevorschußten Unterhaltsbeiträge ungenügend erfüllt, so hat er das Pflegschaftsgericht zu benachrichtigen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40013433","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -254,9 +254,9 @@ language_status: "official"
 (BGBl. Nr. 278/1980, Art. I Z 19)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40022158","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40047144","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 32. (1) Der Präsident des Oberlandesgerichts hat die im § 183 AußStrG dem Gericht eingeräumten Auskunftsrechte, ausgenommen das in dessen Abs. 2 letzter Satz genannte Recht.
+§ 32. (1) Der Präsident des Oberlandesgerichts hat die im § 102 Abs. 1 und Abs. 2 erster und zweiter Satz AußStrG dem Gericht eingeräumten Auskunftsrechte, ausgenommen das in dessen Abs. 2 letzter Satz genannte Recht.
 (2) Für den Präsidenten des Oberlandesgerichts gelten – soweit ihm ein Kostenersatzanspruch zusteht – die Regelungen nach dem Bundesgesetz vom 22. Mai 1969, BGBl. Nr. 190, über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind, einschließlich dessen § 1 Abs. 3 sinngemäß.
 
 ## § 33
@@ -266,10 +266,10 @@ language_status: "official"
 (2) Der Unterhaltsschuldner hat keinen Rechtsanspruch auf Zahlungserleichterungen nach Abs. 1.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12033679","since":"1985-11-07"} -->
+<!-- {"label":"§ 34","id":"NOR40047145","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Örtliche Zuständigkeit des Oberlandesgerichts**
-§ 34. Als das in diesem Bundesgesetz genannte Oberlandesgericht ist dasjenige zuständig, in dessen Sprengel das Vormundschafts- oder Pflegschaftsgericht liegt.
+§ 34. Als das in diesem Bundesgesetz genannte Oberlandesgericht ist dasjenige zuständig, in dessen Sprengel das Pflegschaftsgericht liegt.
 
 ## § 34a
 <!-- {"label":"§ 34a","id":"NOR12038988","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
@@ -306,6 +306,14 @@ language_status: "official"
 (2) Das anspruchsberechtigte Kind hat aber, abgesehen vom Verlangen auf Einstellung der Unterhaltsvorschüsse, das Recht, die Auszahlung an sich selbst zu verlangen. In diesen Fällen treffen das Kind insbesondere die Pflichten nach § 21 und § 22 Unterhaltsvorschussgesetz. Soll dieses Verlangen Wirkungen für den Folgemonat entfalten, muss es bis spätestens Fünfzehnten des laufenden Monats bei Gericht eingelangt sein.
 (3) Beantragt ein Volljähriger, der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes das vierzehnte Lebensjahr vollendet hat, die Gewährung von Unterhaltsvorschüssen bis längstens zum Ende des Monats, in dem er das neunzehnte Lebensjahr vollendet, so wird mit der Rechtskraft der Bewilligung der Jugendwohlfahrtsträger für die Dauer der Vorschussgewährung kraft Gesetzes Vertreter zur Durchsetzung der Unterhaltsansprüche. Die Auszahlung hat an das anspruchsberechtigte Kind selbst zu erfolgen; dieses treffen insbesondere die Pflichten nach § 21 und § 22 Unterhaltsvorschussgesetz. Der Übergang der Unterhaltsforderungen auf den Bund tritt nicht ein, solange Unterhaltsvorschüsse gewährt werden.
 
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40047146","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 2, 4 bis 9, 13, 15, 20, 27, 32 und 34, BGBl. Nr. 451/1985)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160361","since":"1998-01-01"} -->
 
@@ -319,6 +327,15 @@ language_status: "official"
 (Anm.: Z 9 bis 13 betreffen andere Rechtsvorschriften)
 - 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG – soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
 (Anm.: Z 15 bis 20 betreffen andere Rechtsvorschriften)
+
+## Art. 32 § 12
+<!-- {"label":"Art. 32 § 12","id":"NOR40047147","since":"2005-01-01"} -->
+
+**Artikel XXXII**
+**In-Kraft-Treten, Aufhebung von Gesetzen**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 4, BGBl. Nr. 451/1985)**
+§ 12. § 4 Z 4 UVG in seiner bisher geltenden Fassung samt den hierauf verweisenden Bestimmungen ist auch nach dem In-Kraft-Treten dieses Bundesgesetzes anzuwenden, wenn vor dem In-Kraft-Treten dieses Bundesgesetzes eine Klage auf Feststellung der Vaterschaft und Festsetzung des Unterhalts eingebracht war.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022159","since":"2002-01-01"} -->
