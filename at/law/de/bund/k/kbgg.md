@@ -223,7 +223,9 @@ des Einkommens.
 **Abschnitt 5**
 **Zuständigkeit und Verfahren**
 **Zuständigkeit**
-§ 24. (Anm.: Abs. 1 bis 3 treten mit 1.1.2002 in Kraft)
+§ 24. (1) In Angelegenheiten des Kinderbetreuungsgeldes sowie des Zuschusses zu dieser Leistung ist jener Krankenversicherungsträger zuständig, bei dem der Antragsteller versichert ist oder zuletzt versichert war, sonst jene Gebietskrankenkasse, bei der der Antrag auf Kinderbetreuungsgeld gestellt wurde. Als versichert im Sinne des ersten Satzes gelten auch Angehörige, für die Anspruch auf Leistungen der Krankenversicherung besteht oder bestanden hat oder die selbst anspruchsberechtigt sind oder selbst anspruchsberechtigt waren.
+(2) Die Krankenversicherungsträger haben die im Abs. 1 genannten Angelegenheiten im übertragenen Wirkungsbereich zu vollziehen.
+(3) Für die finanzielle Abwicklung und die Koordinierung der Krankenversicherungsträger in Angelegenheiten der Leistungen nach diesem Bundesgesetz wird die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum unter Bedachtnahme auf Abs. 4 eingerichtet. Der Niederösterreichischen Gebietskrankenkasse obliegt auch die Auszahlung dieser Leistungen. Die Durchführung des Verfahrens obliegt dem nach Abs. 1 zuständigen Krankenversicherungsträger.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger hat den Betrieb eines entsprechenden Datennetzes bis längstens 1. Oktober 2001 sicherzustellen.
 
 ## § 25
@@ -374,10 +376,10 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 **Abschnitt 11**
 **Finanzierung**
 **Deckung des Aufwandes**
-§ 38. (1) (Anm.: tritt mit 1. 1. 2002 in Kraft)
-(2) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+§ 38. (1) Für die finanzielle Abwicklung dieses Bundesgesetzes sind eigene Rechnungskreise einzurichten, die eine Zuordnung des erforderlichen Aufwandes der Krankenversicherungsträger unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit eindeutig ermöglichen. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse die nachgewiesenen, erforderlichen und zuordenbaren Aufwendungen für die Leistungen, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen.
+(2) Die anteiligen Verwaltungsaufwendungen einschließlich der Kosten für den Betrieb des Kompetenzzentrums gemäß § 24 Abs. 3 können pauschal ermittelt und in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für soziale Sicherheit und Generationen hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner eines jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen und auf einen Cent zu runden.
 (3) Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand einschließlich der Implementierungskosten aller Krankenversicherungsträger zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen nach diesem Absatz und die Fälligkeit ist jeweils vom Bundesminister für soziale Sicherheit und Generationen auf der Grundlage der von der Niederösterreichischen Gebietskrankenkasse vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen. Die anteiligen erforderlichen und zuordenbaren Errichtungs- und Entwicklungskosten des Datennetzes sind dem Hauptverband der Sozialversicherungsträger zu ersetzen.
-(4) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(4) Für nachträgliche Anpassungen oder Investitionen insbesondere technischer Natur, die anlässlich der Vollziehung oder von Änderungen dieses Bundesgesetzes erforderlich werden, ist Abs. 3 sinngemäß anzuwenden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40021490","since":"2002-01-01"} -->
