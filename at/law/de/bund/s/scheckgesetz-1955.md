@@ -318,22 +318,23 @@ Lautet der Scheck auf eine Geldsorte, die im Staat der Ausstellung dieselbe Beze
 (2) Die Streichung der Kreuzung gilt als nicht erfolgt.
 
 ## Art. 40
-<!-- {"label":"Art. 40","id":"NOR12025955","since":"1955-05-01"} -->
+<!-- {"label":"Art. 40","id":"NOR12160255","since":"1989-08-01"} -->
 
-**SECHSTER ABSCHNITT.**
-**Rückgriff mangels Zahlung.**
-**Artikel 40.**
-Der Inhaber kann gegen die Indossanten, den Aussteller und die anderen Scheckverpflichteten Rückgriff nehmen, wenn der rechtzeitig vorgelegte Scheck nicht eingelöst und die Verweigerung der Zahlung festgestellt worden ist:
-- 1. durch eine öffentliche Urkunde (Protest) oder
-- 2. durch eine schriftliche, datierte Erklärung des Bezogenen auf dem Scheck, die den Tag der Vorlegung angibt, oder
-- 3. durch eine datierte Erklärung einer Abrechnungsstelle, daß der Scheck rechtzeitig eingeliefert und nicht bezahlt worden ist.
+**Artikel XL**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu Art. 67, BGBl. Nr. 50/1955)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. August 1989 in Wirksamkeit gesetzt werden.
 
 ## Art. 41
-<!-- {"label":"Art. 41","id":"NOR12025956","since":"1955-05-01"} -->
+<!-- {"label":"Art. 41","id":"NOR12160256","since":"1989-08-01"} -->
 
-**Artikel 41.**
-(1) Der Protest oder die gleichbedeutende Feststellung muß vor Ablauf der Vorlegungsfrist vorgenommen werden.
-(2) Ist die Vorlegung am letzten Tag der Frist erfolgt, so kann der Protest oder die gleichbedeutende Feststellung auch noch an dem folgenden Werktag vorgenommen werden.
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu Art. 67, BGBl. Nr. 50/1955)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.: Z 2 bis Z 5 betreffen andere Rechtsvorschriften)
+- 6. Die Art. III (WinkelschreibereiV), VI Z 1 (§ 29 GenG) und 2 (§ 87 GenG), VII (GenossenschaftsregisterV), VIII Z 1 (§ 53 EisenbahnbuchanlegungsG), X Z 4 bis 6 (§§ 199, 200 und 220 ZPO), XI Z 5 (§ 359 EO), XIII Z 1 (Art. X Tiroler GrundbuchsanlegungsG), soweit er sich auf den § 11 bezieht, XIV Z 1 (Art. IV Vorarlberger GrundbuchsanlegungsG), soweit er sich auf den § 11 bezieht, XV (§ 11 RevisionsG), XVIII Z 3 (§ 28 LiegenschaftsteilungsG), XX (Art. 6 Nr. 4 der 4. EV zHGB), XXIII (§ 5 UmwandlungsG), XXV (Art. 67 ScheckG) und XXXV (§ 20 MRG) sind auf Verhalten anzuwenden, die nach dem 31. Juli 1989 gesetzt worden sind.
+(Anm.: Z 7 bis Z 19 betreffen andere Rechtsvorschriften)
 
 ## Art. 42
 <!-- {"label":"Art. 42","id":"NOR12025957","since":"1955-05-01"} -->
@@ -553,12 +554,12 @@ Das Recht des Staates, in dessen Gebiet der Scheck zahlbar ist, bestimmt:
 Die Form des Protestes und die Fristen für die Protesterhebung sowie die Form der übrigen Handlungen, die zur Ausübung oder Erhaltung der Scheckrechte erforderlich sind, bestimmen sich nach dem Recht des Staates, in dessen Gebiet der Protest zu erheben oder die Handlung vorzunehmen ist.
 
 ## Art. 67
-<!-- {"label":"Art. 67","id":"NOR12025983","since":"1976-04-01","amended_by":"BGBl. Nr. 91/1976"} -->
+<!-- {"label":"Art. 67","id":"NOR12035042","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 **DREIZEHNTER ABSCHNITT.**
 **Strafbestimmung.**
 **Artikel 67.**
-(1) Unterbleibt die Einlösung eines Schecks, weil dem Aussteller zur Zeit der rechtzeitigen Vorlegung des Schecks zur Zahlung bei dem Bezogenen kein zur Scheckeinlösung verwendbares Guthaben zusteht, oder wird der Scheck wegen unzureichender Deckung nicht voll eingelöst, so ist über den Aussteller, sofern er nicht bei der Ausstellung des Schecks mit Grund annehmen konnte, daß zur Zeit der rechtzeitigen Vorlegung genügende Deckung vorhanden sein werde, eine Ordnungsstrafe in der Höhe bis zu zwanzig vom Hundert des nichtgedeckten Scheckbetrages, mindestens aber in der Höhe von 500 Schilling zu verhängen. Die Strafe fließt der Gemeinde zu, in der der Aussteller seinen Wohnsitz hat; wenn ein solcher im Inland nicht besteht oder nicht bekannt ist, der Gemeinde, in der das Gericht, das die Strafe verhängte, seinen Sitz hat.
+(1) Unterbleibt die Einlösung eines Schecks, weil dem Aussteller zur Zeit der rechtzeitigen Vorlegung des Schecks zur Zahlung bei dem Bezogenen kein zur Scheckeinlösung verwendbares Guthaben zusteht, oder wird der Scheck wegen unzureichender Deckung nicht voll eingelöst, so ist über den Aussteller, sofern er nicht bei der Ausstellung des Schecks mit Grund annehmen konnte, daß zur Zeit der rechtzeitigen Vorlegung genügende Deckung vorhanden sein werde, eine Ordnungsstrafe in der Höhe bis zu zwanzig vom Hundert des nichtgedeckten Scheckbetrages, mindestens aber in der Höhe von 1000 Schilling zu verhängen. Die Strafe fließt der Gemeinde zu, in der der Aussteller seinen Wohnsitz hat; wenn ein solcher im Inland nicht besteht oder nicht bekannt ist, der Gemeinde, in der das Gericht, das die Strafe verhängte, seinen Sitz hat.
 (2) Bei Zahlungsunfähigkeit ist die Ordnungsstrafe in Haft umzuwandeln. Die Dauer der Haft hat das Gericht zu bestimmen; sie darf zehn Tage nicht überschreiten.
 (3) Die Ordnungsstrafe wird von dem Bezirksgericht verhängt, in dessen Sprengel der Aussteller seinen allgemeinen Gerichtsstand hat; falls ein solcher im Inland nicht besteht, vom Bezirksgericht Innere Stadt Wien. Das der Strafverhängung vorausgehende Verfahren richtet sich nach den Vorschriften des Kaiserlichen Patentes vom 9. August 1854, RGBl. Nr. 208.
 (4) Das Verfahren wird von Amts wegen eingeleitet, wenn ein Gericht durch einen vor ihm durchgeführten Prozeß von der mangelnden Deckung des Schecks Kenntnis erlangt, sonst auf Antrag des Inhabers des Schecks. Das Verfahren kann von Amts wegen nur binnen sechs Monaten seit der Vorlegung des Schecks zur Zahlung eingeleitet werden; die gleiche Frist gilt für den Antrag des Scheckinhabers auf Einleitung des Verfahrens.
