@@ -13,9 +13,9 @@ language_status: "official"
 # Fahrtkosten-Verordnung für Zivildienstleistende
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12065339","since":"1995-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40025012","since":"2002-01-01","amended_by":"BGBl. II Nr. 403/2001"} -->
 
-§ 1. Für Fahrten nach § 31 Abs. 1 Z 6 ZDG gebührt ein monatlicher Pauschalbetrag von 300 S, sofern sich nicht bei einem im Bereich eines Verkehrsverbundes gelegenen Dienstort durch die Möglichkeit der Inanspruchnahme einer Zeitkarte ein anderer Vergütungsbetrag ergibt.
+§ 1. Für Fahrten nach § 31 Abs. 1 Z 6 ZDG gebührt ein monatlicher Pauschalbetrag von 21,80 €, sofern sich nicht bei einem im Bereich eines Verkehrsverbundes gelegenen Dienstort durch die Möglichkeit der Inanspruchnahme einer Zeitkarte ein anderer Vergütungsbetrag ergibt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12065340","since":"1995-11-01"} -->
