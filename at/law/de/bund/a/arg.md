@@ -422,12 +422,13 @@ Verweisungen
 (2) Soweit in diesem Bundesgesetz auf Rechtsvorschriften der EG verwiesen wird, sind diese in der gemäß Anhang XIII des Abkommens über den Europäischen Wirtschaftsraum nach Maßgabe von Protokoll 1 über horizontale Anpassungen für Österreich jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12108829","since":"1994-06-15","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 33","id":"NOR12110975","since":"1995-12-07","amended_by":"BGBl. Nr. 804/1995"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
 (1a) § 17 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 158/1991 tritt mit 31. März 1991 in Kraft.
 (1b) Abschnitt 5a (§§ 22a bis 22c) sowie die §§ 27 Abs. 1, 1a, 3 und 4 und 32a, in der Fassung des Bundesgesetzes, BGBl. Nr. 446/1994, treten mit 1. Juli 1994 in Kraft.
+(1c) § 13a in der Fassung des Bundesgesetzes BGBl. Nr. 804/1995 tritt mit 1. Dezember 1995 in Kraft. Mit diesem Tag tritt auch § 7a außer Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
