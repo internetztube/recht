@@ -163,7 +163,7 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung im Einvernehmen mit den Bundesministerien für Finanzen und für Handel, Gewerbe und Industrie betraut.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40028082","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40053763","since":"2004-07-15","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 § 18. (1) Es treten in Kraft:
 - 1. § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1996;
@@ -178,6 +178,7 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 - 2. ein Verwaltungskostenbeitrag von 9,6 Millionen Schilling, fällig in acht monatlichen Teilbeträgen beginnend am 25. April 1996.
 (6) Abweichend von § 12 Abs. 3 und 7 gilt für das Jahr 1996, daß das Arbeitsmarktservice aus den Beiträgen der Monate Jänner bis April 1996 eine Rücklage zu bilden hat. Die Rücklage dient der Bedeckung von Rückerstattungen für den Zeitraum bis 1. Mai 1996. Nach dem endgültigen Abschluß dieser Verfahren ist die Rücklage aufzulösen und eine allenfalls verbleibende Summe an die Bauarbeiter-Urlaubs- und Abfertigungskasse zu überweisen.
 (7) Insoweit im Jahre 1996 die Schlechtwetterentschädigungsbeiträge (§ 12 Abs. 1) zur Deckung des Aufwandes nicht ausreichen, ist abweichend von § 12 Abs. 3 und 7 ein Beitrag aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) zu leisten.
+(8) Die §§ 1 Abs. 4, 4 Abs. 5 und 7, 8 Abs. 2, 12 Abs. 5, 6 und 8 sowie 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40028083","since":"1998-08-15","amended_by":"BGBl. I Nr. 113/1998"} -->
