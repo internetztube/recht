@@ -170,6 +170,13 @@ Vorzeitige Rückzahlung
 **Terminsverlust**
 §13. Hat der Verbraucher seine Schuld in Raten zu zahlen und hat sich der Unternehmer für den Fall der Nichtzahlung von Teilbeträgen oder Nebenforderungen das Recht vorbehalten, die sofortige Entrichtung der gesamten noch offenen Schuld zu fordern (Terminsverlust), so darf er dieses Recht nur ausüben, wenn er selbst seine Leistungen bereits erbracht hat, zumindest eine rückständige Leistung des Verbrauchers seit mindestens sechs Wochen fällig ist sowie der Unternehmer den Verbraucher unter Androhung des Terminsverlustes und unter Setzung einer Nachfrist von mindestens zwei Wochen erfolglos gemahnt hat.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12040149","since":"1998-12-01","amended_by":"BGBl. I Nr. 119/1998"} -->
+
+Verbraucherverträge mit Auslandsbezug
+§ 13a. (1) Haben die Parteien eines Verbrauchervertrags mit Auslandsbezug das Recht eines Staates gewählt, der nicht Vertragsstaat des EWR-Abkommens ist, so ist für die Beurteilung der Gültigkeit und der Folgen der Ungültigkeit einer Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt, sowie für die Beurteilung der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung diese Rechtswahl insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger ist als das Recht, das ohne die Rechtswahl maßgebend wäre. Dies gilt nur, wenn ohne die Rechtswahl das Recht eines Staates anzuwenden wäre, der Vertragsstaat des EWR-Abkommens ist.
+(2) § 6 KSchG und die §§ 864a und 879 Abs. 3 ABGB sind zum Schutz des Verbrauchers ohne Rücksicht darauf anzuwenden, welchem Recht der Vertrag unterliegt, wenn dieser im Zusammenhang mit einer in Österreich entfalteten, auf die Schließung solcher Verträge gerichteten Tätigkeit des Unternehmers oder der von ihm hiefür verwendeten Personen zustande gekommen ist.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12039869","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
