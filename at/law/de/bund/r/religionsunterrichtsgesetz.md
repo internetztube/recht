@@ -12,6 +12,20 @@ language_status: "official"
 
 # Religionsunterrichtsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12118061","since":"1988-09-01","amended_by":"BGBl. Nr. 329/1988"} -->
+
+§ 1. (1) Für alle Schüler, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, ist der Religionsunterricht ihres Bekenntnisses Pflichtgegenstand an den öffentlichen und den mit dem Öffentlichkeitsrecht ausgestatteten
+- a) Volks-, Haupt- und Sonderschulen,
+- b) Polytechnischen Lehrgängen,
+- c) allgemeinbildenden höheren Schulen,
+- d) berufsbildenden mittleren und höheren Schulen (einschließlich der land- und forstwirtschaftlichen Schulen),
+- e) Berufsschulen in den Bundesländern Tirol und Vorarlberg sowie land- und forstwirtschaftlichen Berufsschulen im gesamten Bundesgebiet,
+- f) Akademien für Sozialarbeit,
+- g) Anstalten der Lehrer- und Erzieherbildung (einschließlich der land- und forstwirtschaftlichen Lehranstalten), wobei an den Pädagogischen, Berufspädagogischen und Land- und forstwirtschaftlichen berufspädagogischen Akademien an die Stelle des Religionsunterrichtes der Unterricht in Religionspädagogik tritt und in den folgenden Bestimmungen unter Religionsunterricht auch Religionspädagogik zu verstehen ist.
+(2) Schüler, die das 14. Lebensjahr noch nicht vollendet haben, können jedoch von ihren Eltern zu Beginn eines jeden Schuljahres von der Teilnahme am Religionsunterricht schriftlich abgemeldet werden; Schüler über 14 Jahren können eine solche schriftliche Abmeldung selbst vornehmen.
+(3) An den öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten Berufsschulen, soweit sie nicht unter Abs. 1 lit. e fallen, ist für alle Schüler, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, der Religionsunterricht ihres Bekenntnisses als Freigegenstand zu führen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12118062","since":"1975-09-01","amended_by":"BGBl. Nr. 324/1975"} -->
 
@@ -42,6 +56,15 @@ language_status: "official"
 (3) Alle Religionslehrer unterstehen hinsichtlich der Vermittlung des Lehrgutes des Religionsunterrichtes den Vorschriften des Lehrplanes und den kirchlichen (religionsgesellschaftlichen) Vorschriften und Anordnungen; im übrigen unterstehen sie in der Ausübung ihrer Lehrtätigkeit den allgemeinen staatlichen schulrechtlichen Vorschriften.
 (4) (Anm.: aufgehoben durch BGBl. Nr. 243/1962)
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12118066","since":"1988-09-01","amended_by":"BGBl. Nr. 329/1988"} -->
+
+§ 4. (1) Die gemäß § 3 Abs. 1 lit. a von den Gebietskörperschaften (Bund, Länder) angestellten Religionslehrer sind Bedienstete der betreffenden Gebietskörperschaft. Auf sie finden die für die Lehrer an den betreffenden öffentlichen Schulen geltenden Vorschriften des Dienstrechtes einschließlich des Besoldungsrechtes und, sofern es sich um Religionslehrer handelt, die zu der Gebietskörperschaft in einem öffentlich-rechtlichen Dienstverhältnis stehen, auch einschließlich des Pensions- und des Disziplinarrechtes unter Bedachtnahme auf die Bestimmungen der folgenden Abs. 2 bis 5 Anwendung.
+(2) Die Gebietskörperschaften (Bund, Länder) dürfen nur solche Personen als Religionslehrer anstellen, die von der zuständigen kirchlichen (religionsgesellschaftlichen) Behörde als hiezu befähigt und ermächtigt erklärt sind. Vor Aufnahme in das öffentlich-rechtliche Dienstverhältnis als Religionslehrer und vor Verleihung einer schulfesten Stelle an einen Religionslehrer ist die zuständige kirchliche (religionsgesellschaftliche) Behörde zu hören.
+(3) Wird einem unter Abs. 1 fallenden Religionslehrer die ihm erteilte Ermächtigung (Abs. 2) nach erfolgter Anstellung von der zuständigen kirchlichen (religionsgesellschaftlichen) Behörde entzogen, so darf er für die Erteilung des Religionsunterrichtes nicht mehr verwendet werden.
+(4) Bei einem als Vertragsbediensteten angestellten Religionslehrer gilt der Entzug der kirchlichen (religionsgesellschaftlichen) Ermächtigung für den Dienstgeber als Kündigungsgrund, sofern nicht nach den Vorschriften des Vertragsbedienstetenrechtes zugleich ein Grund zur Entlassung oder für eine sonstige vorzeitige Auflösung des Dienstverhältnisses vorliegt.
+(5) Wird einem im öffentlich-rechtlichen Dienstverhältnis angestellten Religionslehrer die kirchliche (religionsgesellschaftliche) Ermächtigung entzogen, so ist er, wenn nicht zugleich ein Austritt aus dem Dienstverhältnis oder ein auf Entlassung lautendes Disziplinarerkenntnis oder ein den Verlust des Amtes zur Folge habendes rechtskräftiges strafgerichtliches Urteil vorliegt, oder sofern er nicht nach den allgemeinen Bestimmungen des Dienstrechtes wegen Dienstunfähigkeit – wobei der Entzug der kirchlichen (religionsgesellschaftlichen) Ermächtigung als solcher nicht als Dienstunfähigkeit gilt – oder wegen seines Alters in den dauernden Ruhestand versetzt wird oder wegen Erreichung der Altersgrenze von Gesetzes wegen in den dauernden Ruhestand tritt, aus dem öffentlich-rechtlichen Dienstverhältnis unter Bedachtnahme auf die sozialversicherungsrechtlichen Vorschriften auszuscheiden und so zu behandeln, als ob er Vertragsbediensteter wäre (Abs. 4); hiebei sind die für die Erlangung höherer Bezüge angerechneten Vordienstzeiten hinsichtlich der Höhe des Monatsentgeltes zu berücksichtigen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12118067","since":"1975-09-01","amended_by":"BGBl. Nr. 324/1975"} -->
 
@@ -58,6 +81,15 @@ language_status: "official"
 <!-- {"label":"§ 7","id":"NOR12118069","since":"1948-08-30"} -->
 
 § 7. Den Aufwand für die im § 6 angeführten Vergütungen trägt die Gebietskörperschaft (Bund, Länder), die nach Maßgabe der bundesgesetzlichen Vorschriften die Kosten der Besoldung der übrigen Lehrer an der betreffenden Schule trägt.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12118070","since":"1988-09-01","amended_by":"BGBl. Nr. 329/1988"} -->
+
+§ 7a. (1) Nehmen am Religionsunterricht eines Bekenntnisses weniger als die Hälfte der Schüler einer Klasse teil, so können die Schüler dieses Bekenntnisses mit Schülern desselben Bekenntnisses von anderen Klassen oder Schulen (derselben Schulart oder verschiedener Schularten) zu Religionsunterrichtsgruppen zusammengezogen werden, soweit dies vom Standpunkt der Schulorganisation und des Religionsunterrichtes vertretbar ist.
+(2) Nehmen am Religionsunterricht eines Bekenntnisses in einer Klasse weniger als 10 Schüler teil, die zugleich weniger als die Hälfte der Schüler dieser Klasse sind, oder nehmen am Religionsunterricht in einer Religionsunterrichtsgruppe weniger als 10 Schüler teil, die in ihren Klassen jeweils weniger als die Hälfte der Schüler jeder einzelnen Klasse sind, so vermindert sich die festgesetzte Wochenstundenanzahl für den Religionsunterricht (§ 2 Abs. 2), sofern sie mehr als eine Stunde beträgt, auf die Hälfte, mindestens jedoch auf eine Wochenstunde; diese Verminderung tritt nicht ein, wenn der Lehrerpersonalaufwand für die Erteilung des Religionsunterrichtes hinsichtlich der Differenz auf das volle Wochenstundenausmaß von der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft getragen wird.
+(3) Nehmen am Religionsunterricht eines Bekenntnisses in einer Klasse vier oder drei Schüler teil, die zugleich weniger als die Hälfte der Schüler dieser Klasse sind, oder nehmen am Religionsunterricht in einer Religionsunterrichtsgruppe vier oder drei Schüler teil, die in ihren Klassen jeweils weniger als die Hälfte der Schüler jeder einzelnen Klasse sind, und konnte durch Zusammenziehung der Schüler gemäß Abs. 1 keine höhere Zahl erreicht werden, so beträgt die Wochenstundenanzahl für den Religionsunterricht (§ 2 Abs. 2) eine Wochenstunde; diese Verminderung tritt nicht ein, wenn der Lehrerpersonalaufwand für die Erteilung des Religionsunterrichtes hinsichtlich der Differenz auf das volle Wochenstundenausmaß von der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft getragen wird. In diesen Fällen gebühren den Religionslehrern nur die Bezahlung für eine Wochenstunde, nicht jedoch sonstige Vergütungen für finanzielle und zeitliche Aufwendungen für die im Zusammenhang mit der Erteilung dieses Religionsunterrichtes allenfalls erforderlichen Reisebewegungen.
+(4) Ein Religionsunterricht für weniger als drei Schüler einer Klasse, die zugleich weniger als die Hälfte der Schüler dieser Klasse sind, sowie ein Religionsunterricht für weniger als drei Schüler einer Religionsunterrichtsgruppe, die in ihren Klassen jeweils weniger als die Hälfte der Schüler jeder einzelnen Klasse sind, ist im vollen oder in dem in den Abs. 2 oder 3 angeführten verminderten Wochenstundenausmaß nur dann zu erteilen, wenn die betreffende gesetzlich anerkannte Kirche oder Religionsgesellschaft den Lehrerpersonalaufwand hiefür trägt.
+(5) Die Absätze 1 bis 4 finden keine Anwendung auf Religion als Wahlpflichtgegenstand an allgemeinbildenden höheren Schulen im Sinne des § 39 Abs. 1 Z 3 lit. b des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. Nr. 327/1988.
 
 ## § 7b
 <!-- {"label":"§ 7b","id":"NOR12118071","since":"1962-09-01","amended_by":"BGBl. Nr. 243/1962"} -->
@@ -79,6 +111,13 @@ language_status: "official"
 - 2. die §§ 1 bis 5 des Gesetzes über Maßnahmen auf dem Gebiete des Schulwesens in Österreich, G. Bl. f. d. L. Ö. Nr. 121/1939;
 - 3. der Erlaß des Ministeriums für innere und kulturelle Angelegenheiten, Abt. IV: Erziehung, Kultus und Volksbildung, Z 335.908/1939-3 a vom 29. August 1939, Verordnungsblatt des Ministeriums für innere und kulturelle Angelegenheiten, Abt IV: Erziehung, Kultus und Volksbildung, Nr. 106;
 - 4. der Erlaß des Staatsamtes für Volksaufklärung, für Unterricht und Erziehung und für Kultusangelegenheiten vom 7. Juni 1945, Z 505, betreffend die vorläufige Regelung des Religionsunterrichtes an öffentlichen Schulen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12118076","since":"1988-09-01","amended_by":"BGBl. Nr. 329/1988"} -->
+
+§ 10. (1) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in den Wirkungsbereich des Bundes fällt, sowie mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14 Abs. 8 und 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ist der Bundesminister für Unterricht, Kunst und Sport betraut, soweit Abs. 2 nicht anderes bestimmt.
+(2) Mit der die land- und forstwirtschaftlichen Schulen des Bundes betreffenden Vollziehung des § 2b Abs. 1 und der dienst- und besoldungsrechtlichen Bestimmungen dieses Bundesgesetzes für die Religionslehrer sowie mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich der dienst- und besoldungsrechtlichen Bestimmungen dieses Bundesgesetzes für Religionslehrer an sonstigen land- und forstwirtschaftlichen Schulen ist der Bundesminister für Land- und Forstwirtschaft betraut.
+(3) Mit der Vollziehung des § 7c Abs. 4 ist der gemäß Abs. 1 und 2 zuständige Bundesminister, jeweils im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen, betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161632","since":"1962-09-01"} -->
