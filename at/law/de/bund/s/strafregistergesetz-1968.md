@@ -27,6 +27,14 @@ language_status: "official"
 (2) Die Leiter von Justizanstalten haben solche Umstände, sobald sie ihnen zur Kenntnis kommen, dem zur Mitteilung der betreffenden Verurteilung zuständigen Gericht zu berichten.
 (3) Erlangen inländische Behörden oder Ämter hinsichtlich einer der Bundespolizeidirektion Wien mitgeteilten ausländischen Verurteilung Kenntnis von Umständen der in Abs. 1 bezeichneten Art, so haben sie davon der Bundespolizeidirektion Wien Mitteilung zu machen, falls ihnen nicht bekannt ist, daß dieser Behörde eine entsprechende Mitteilung bereits zugegangen ist.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12027820","since":"1972-07-01","amended_by":"BGBl. Nr. 101/1972"} -->
+
+**Rechtsschutz gegen Aufnahmen in das Strafregister**
+§ 8. (1) Jede Person, hinsichtlich der eine Verurteilung, eine sich darauf beziehende Entschließung des Bundespräsidenten oder eine sonstige sich darauf beziehende Entscheidung, Verfügung oder Mitteilung in das Strafregister aufgenommen oder nicht aufgenommen worden ist, kann die Feststellung beantragen, daß die Aufnahme in das Strafregister unrichtig erfolgte oder unzulässig war und daher mit einem anderen Inhalt zu erfolgen hat oder rückgängig zu machen ist, daß sie hätte erfolgen müssen oder daß die Verurteilung getilgt ist.
+(2) Der Antrag gemäß Abs. 1 ist beim Bundesministerium für Inneres einzubringen, das hierüber zu entscheiden hat.
+(3) Wird einem Antrag gemäß Abs. 1 ganz oder teilweise Folge gegeben, so ist das Strafregister zu berichtigen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12027821","since":"1968-10-01"} -->
 
@@ -44,3 +52,13 @@ Strafregisterbescheinigungen
 (2) Die örtliche Zuständigkeit zur Ausstellung dieser Bescheinigungen richtet sich nach dem Aufenthaltsort des Antragstellers.
 (3) Der Antrag ist abzulehnen, wenn sich der Antragsteller über seine Person nicht auszuweisen vermag. Der Antrag ist weiters abzulehnen, wenn nach dem Antragsteller zum Zwecke der Aufenthaltsermittlung, Verhaftung oder Festnahme gefahndet wird.
 (4) Wo in bestehenden bundesgesetzlichen Vorschriften von Sitten-, Leumunds- oder Führungszeugnissen die Rede ist, treten an deren Stelle die in Abs. 1 genannten Bescheinigungen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12027823","since":"1972-07-01","amended_by":"BGBl. Nr. 101/1972"} -->
+
+Gemeinsame Bestimmungen für Auskünfte und Bescheinigungen
+§ 11. (1) Die Verurteilungen einer Person und die sich darauf beziehenden Entschließungen, Entscheidungen und Verfügungen (§ 2) dürfen in Auskünfte oder Bescheinigungen im Sinne der §§ 9 und 10 nicht mehr aufgenommen werden, wenn seit dem Tode dieser Person fünf Jahre verstrichen sind oder diese Person das 90. Lebensjahr vollendet hat.
+(2) Die in anderen Gesetzen bestehenden Verbote, bestimmte Verurteilungen in Auskünfte oder Bescheinigungen im Sinne der §§ 9 und 10 aufzunehmen, bleiben unberührt.
+(3) Tilgungen ausländischer Verurteilungen nach dem Recht des Staates, in dem die Verurteilung erfolgt ist, sind in Auskünften und Bescheinigungen zu berücksichtigen, sobald die Tilgung der Bundespolizeidirektion Wien mit einer öffentlichen Urkunde mitgeteilt worden ist.
+(4) Sind im Strafregister keine oder nur solche Verurteilungen enthalten, die in die Auskunft bzw. Bescheinigung nicht aufgenommen werden dürfen, so hat die Auskunft bzw. Bescheinigung zu lauten:
+"Im Strafregister scheint keine Verurteilung auf."
