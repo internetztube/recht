@@ -45,7 +45,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für öffentliche Leistung und Sport festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40035434","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40035435","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -985,7 +985,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40020055","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 74","id":"NOR40035438","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
@@ -1008,7 +1008,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
   - e) Vertragslehrer des Entlohnungsschemas I L
     - aa) der Entlohnungsgruppe l 3 bis Entlohnungsstufe 11,
     - bb) der Entlohnungsgruppe l 2b 1 bis Entlohnungsstufe 7,
-    - cc) der Entlohnungsgruppen l 2b 2, l 2b 3 und l 2a 1 bis Entlohnungsstufe 5,
+    - cc) der Entlohnungsgruppe l 2a 1 bis Entlohnungsstufe 5,
     - dd) der Entlohnungsgruppe l 2a 2 bis Entlohnungsstufe 4,
   - f) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 3 und l 2,
   - g) Vertragsbedienstete des Entlohnungsschemas K
@@ -1031,7 +1031,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
   - d) Vertragslehrer des Entlohnungsschemas I L
     - aa) der Entlohnungsgruppe l 3 ab der Entlohnungsstufe 12,
     - bb) der Entlohnungsgruppe l 2b 1 ab der Entlohnungsstufe 8,
-    - cc) der Entlohnungsgruppen l 2b 2, l 2b 3 und l 2a 1 ab der Entlohnungsstufe 6,
+    - cc) der Entlohnungsgruppe l 2a 1 ab der Entlohnungsstufe 6,
     - dd) der Entlohnungsgruppe l 2a 2 ab der Entlohnungsstufe 5,
     - ee) der Entlohnungsgruppen l 1 und l pa,
   - e) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 1 und l pa,
