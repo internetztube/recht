@@ -68,6 +68,11 @@ language_status: "official"
 (3) Grundbücherliche Eingaben und grundbücherliche Eintragungen zur pfandrechtlichen Sicherstellung der von der Gesellschaft garantierten Finanzierungen sind von Gerichtsgebühren befreit.
 (4) Die Gesellschaft ist soweit sie im Rahmen dieses Bundesgesetzes tätig ist von den bundesgesetzlich geregelten Abgaben vom Einkommen und vom Vermögen sowie von der Gewerbesteuer (Bundesgewerbesteuer) und den Kapitalverkehrsteuern befreit.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12046663","since":"1984-01-01"} -->
+
+§ 7a. Der Finanzprokuratur wird übertragen, die Gesellschaft gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, vor allen Gerichten zu vertreten und auf deren Verlangen zu beraten. Unbeschadet dessen ist die Gesellschaft ermächtigt, sich von einer hiefür geeigneten physischen und juristischen Person vertreten und beraten zu lassen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12046664","since":"1981-08-01","amended_by":"BGBl. Nr. 338/1981"} -->
 
