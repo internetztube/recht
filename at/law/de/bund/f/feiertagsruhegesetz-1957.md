@@ -12,6 +12,13 @@ language_status: "official"
 
 # Feiertagsruhegesetz 1957
 
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR12094414","since":"1967-07-26","amended_by":"BGBl. Nr. 264/1967"} -->
+
+**Artikel I.**
+§ 1. (1) Als Feiertage im Sinne dieses Bundesgesetzes gelten folgende Tage: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Maria Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Maria Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag).
+(2) Der Karfreitag gilt im Sinne dieses Bundesgesetzes als Feiertag für die Angehörigen der evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Methodistenkirche.
+
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR12094416","since":"1957-07-12"} -->
 
