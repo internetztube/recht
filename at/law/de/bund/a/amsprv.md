@@ -156,3 +156,8 @@ Arbeitsmarktservice Versicherungsdienste (VD) Wien örtlich für ganz Wien zust�
 <!-- {"label":"§ 5","id":"NOR12109659","since":"1995-01-01"} -->
 
 § 5. Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12114178","since":"1997-07-09","amended_by":"BGBl. II Nr. 183/1997"} -->
+
+§ 6. § 4 in der Fassung der Verordnung BGBl. II Nr. 183/1997 tritt mit 1. November 1998 in Kraft.
