@@ -28,7 +28,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40017688","since":"2001-04-07","amended_by":"BGBl. II Nr. 145/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40050876","since":"2004-03-27","amended_by":"BGBl. II Nr. 137/2004"} -->
 
 Anhang
 - 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997:
@@ -160,6 +160,7 @@ Propiram 20,0
 Substanz: Mengen in Gramm:
 Amphetamin 10,0
 Buprenorphin 1,0
+2C-B 1,0
 Dexamphetamin 10,0
 Delta-9-Tetrahydrocannabinol und dessen
 stereochemischen Varianten 20,0
@@ -201,6 +202,7 @@ MMDA 30,0
 4-MTA 10,0
 Parahexyl 20,0
 PMA 30,0
+PMMA 30,0
 Psilocin, Psilotin 3,0
 Psilocybin 3,0
 Rolicyclidin, PHP, PCPY 2,0
