@@ -220,7 +220,7 @@ sowie Angaben über die zur Abschätzung der Umweltauswirkungen angewandten Meth
 (7) In der mündlichen Verhandlung haben die Parteien und Beteiligten auch das Recht, Fragen zu stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12136690","since":"1994-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR12139278","since":"1997-01-01","amended_by":"BGBl. Nr. 773/1996"} -->
 
 **Entscheidung**
 § 17. (1) Die Behörde hat bei der Entscheidung über den Antrag die in den betreffenden Verwaltungsvorschriften und im Abs. 2 vorgesehenen Genehmigungsvoraussetzungen anzuwenden und über alle beantragten Genehmigungen gemeinsam abzusprechen. Soweit Flächenwidmungen maßgeblich sind, ist diesbezüglich auf den Zeitpunkt der Antragstellung für das Vorhaben abzustellen.
@@ -231,6 +231,8 @@ sowie Angaben über die zur Abschätzung der Umweltauswirkungen angewandten Meth
   - b) erhebliche Belastungen der Umwelt durch nachhaltige Einwirkungen verursachen, jedenfalls solche, die geeignet sind, den Boden, den Pflanzenbestand oder den Tierbestand bleibend zu schädigen oder
   - c) zu einer unzumutbaren Belästigung der Nachbarn im Sinn des § 77 Abs. 2 der Gewerbeordnung 1973 führen und
 - 3. Abfälle sind nach dem Stand der Technik zu vermeiden oder zu verwerten oder, soweit dies wirtschaftlich nicht vertretbar ist, ordnungsgemäß zu entsorgen.
+(2a) Wird bei Straßenbauvorhaben (§ 24 Abs. 1 Z 1) im Einzelfall durch die Verwirklichung des Vorhabens ein wesentlich größerer Kreis von Nachbarn bestehender Verkehrsanlagen dauerhaft entlastet als Nachbarn des Vorhabens belastet werden, so gilt die Genehmigungsvoraussetzung des Abs. 2 Z 2 lit. c als erfüllt, wenn die Belästigung der Nachbarn so niedrig gehalten wird, als dies durch einen im Hinblick auf den erzielbaren Zweck wirtschaftlich vertretbaren Aufwand erreicht werden kann. Bei Eisenbahnvorhaben
+(§ 24 Abs. 1 Z 2, Abs. 3 und 4 sowie Anhang 1 Z 12) ist die Zumutbarkeit einer Belästigung im Sinn des Abs. 2 Z 2 lit. c nach bestehenden besonderen Immissionsschutzvorschriften zu beurteilen.
 (3) Für die Entscheidung sind die Ergebnisse der Umweltverträglichkeitsprüfung (Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten, Stellungnahmen, einschließlich der Stellungnahmen und dem Ergebnis der Konsultationen nach § 10, Ergebnis der öffentlichen Erörterung) zu berücksichtigen. Durch geeignete Auflagen, Bedingungen, Befristungen, Projektmodifikationen oder sonstige Vorschreibungen (insbesondere auch für Überwachungs-, Meß- und Berichtspflichten und Maßnahmen zur Sicherstellung der Nachsorge) ist sicherzustellen, daß alle Genehmigungsvoraussetzungen eingehalten werden.
 (4) Der Antrag ist auch dann abzuweisen, wenn sich auf Grund der Gesamtbewertung unter Bedachtnahme auf die öffentlichen Interessen, insbesondere des Umweltschutzes, ergibt, daß durch das Vorhaben und seine Auswirkungen, insbesondere auch durch Wechselwirkungen, Kumulierung oder Verlagerungen, schwerwiegende Umweltbelastungen zu erwarten sind, die durch Auflagen, Bedingungen, Befristungen, sonstige Vorschreibungen oder Projektmodifikationen nicht verhindert oder auf ein erträgliches Maß vermindert werden können.
 (5) Der wesentliche Inhalt der Entscheidung über den Antrag, einschließlich der wesentlichen Entscheidungsgründe, ist von der Behörde in geeigneter Form zu veröffentlichen. Der Genehmigungsbescheid ist jedenfalls in der Standortgemeinde zur öffentlichen Einsicht aufzulegen.
@@ -291,25 +293,30 @@ sowie Angaben über die zur Abschätzung der Umweltauswirkungen angewandten Meth
 (2) Die Eigentümer/innen der Liegenschaften, die Anlagenbetreiber/innen oder ihre Vertreter/innen haben die Kontrollen nach Abs. 1 zu dulden, die zur Durchführung von Kontrollen erforderlichen Auskünfte zu erteilen und erforderliche Unterlagen zur Verfügung zu stellen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12136697","since":"1994-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR12139279","since":"1997-01-01","amended_by":"BGBl. Nr. 773/1996"} -->
 
 **3. ABSCHNITT**
 **UMWELTVERTRÄGLICHKEITSPRÜFUNG FÜR BUNDESSTRASSEN UND HOCHLEISTUNGSSTRECKEN**
 § 24. (1) Vor Erlassung einer Verordnung
-- 1. gemäß § 4 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, ist für
+- 1. gemäß § 4 Abs. 1 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, ist für
   - a) die Festlegung und Umlegung der Trassen von Autobahnen und Schnellstraßen, ausgenommen zusätzliche Anschlußstellen,
-  - b) die Festlegung und Umlegung der Trassen von Bundesstraßen B, ausgenommen Umlegungen, bei denen die Verschiebung der Straßenachse weniger als 50 m beträgt,
-- 2. gemäß § 3 Abs. 1 des Hochleistungsstreckengesetzes, BGBl. Nr. 135/1989, ist für den Bau von Hochleistungsstrecken mit einer Länge von mehr als 10 km, die nicht bloß durch Ausbaumaßnahmen auf bestehenden Eisenbahnen eingerichtet werden,
-eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen.
-(2) Für die Umweltverträglichkeitsprüfung im Verordnungserlassungsverfahren gilt, daß
-- 1. in den Fällen des Abs. 1 Z 1 der/die Bundesminister/in für wirtschaftliche Angelegenheiten und im Falle des Abs. 1 Z 2 der/die Bundesminister/in für öffentliche Wirtschaft und Verkehr das UVP-Verfahren durchzuführen hat,
-- 2. nur die für die Umweltverträglichkeitsprüfung notwendigen Ermittlungen im UVP-Verfahren durchgeführt werden, jedoch kein konzentriertes Genehmigungsverfahren stattfindet und folgende Bestimmungen sinngemäß anzuwenden sind: § 1, § 2, mit der Maßgabe daß als mitwirkende Behörden gemäß § 2 Abs. 1 Z 1 jene Behörden gelten, die nach den Verwaltungsvorschriften für die Genehmigung des Vorhabens zuständig sind, § 4, § 5 Abs. 4 bis 6 und §§ 6 bis 14,
-- 3. vor Abschluß der Umweltverträglichkeitsprüfung die Verordnung gemäß § 4 des Bundesstraßengesetzes 1971 oder gemäß § 3 Abs. 1 des Hochleistungsstreckengesetzes und Genehmigungen im Sinn des § 2 Abs. 3 bei sonstiger Nichtigkeit nicht erlassen werden dürfen und gesetzlich vorgeschriebenen Anzeigen keine Wirkung zukommt,
-- 4. für die Erlassung der Verordnung die Bestimmungen des § 17, ausgenommen jene über die Entscheidungskonzentration gelten und
-- 5. für die Erteilung von Genehmigungen im Sinn des § 2 Abs. 3 die Bestimmungen des § 17, ausgenommen jene über die Entscheidungskonzentration, und des § 19 gelten.
-(3) Ist für den Bau von Hochleistungsstrecken nach dem Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, die Erlassung einer Trassenverordnung gemäß § 3 des Hochleistungsstreckengesetzes nicht vorgesehen, aber bedingt dieses Vorhaben, wenn auch nur für eine im Anhang 1 angeführte Begleitmaßnahme, eine Umweltverträglichkeitsprufüng nach diesem Bundesgesetz, so ist die Umweltverträglichkeitsprüfung vom Bundesminister/von der Bundesministerin für öffentliche Wirtschaft und Verkehr durchzuführen. Für diese Vorhaben gelten die Bestimungen des Abs. 2 Z 2 bis 4. Als Begleitmaßnahmen gelten alle Vorhaben, die mit dem Bau der Hochleistungsstrecke in einem räumlichen oder sachlichen Zusammenhang stehen. Für alle nachfolgenden Genehmigungsverfahren für den Bau der Hochleistungsstrecke ist keine neuerliche Umweltverträglichkeitsprüfung oder Bürgerbeteiligung durchzuführen.
-(4) Bei Vorhaben, die in mehreren Stufen festgelegt bzw. genehmigt werden (zB zunächst Standort oder Trasse, Detailprojekt erst in einem weiteren Genehmigungsverfahren) kann der/die Bundesminister/in bei der Abklärung des Untersuchungsrahmens (§ 4) festlegen, daß bestimmte Angaben und Unterlagen, soweit sie nicht für eine Abschätzung der Umweltauswirkungen in diesem Verfahrensstadium notwendig sind, erst in einem späteren Genehmigungsverfahren vorzulegen sind.
-(5) (Verfassungsbestimmung) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen gemäß Abs. 1 auf Antrag der im § 19 Abs. 3 und 4 genannten Parteien.
+  - b) die Festlegung und Umlegung der Trassen von Bundesstraßen B mit einer durchgehenden Länge von mindestens 5 km,
+  - c) die Festlegung und Umlegung der Trassen von Bundesstraßen B mit einer durchgehenden Länge von weniger als 5 km, wenn
+    - aa) nach europarechtlichen, bundesrechtlichen oder landesrechtlichen Vorschriften bestehende Schutzgebiete beeinträchtigt werden können oder
+    - bb) eine zusätzliche Verkehrsbelastung von mehr als 20% gegenüber dem Bestand zu erwarten ist, oder
+    - cc) eine Seehöhe von 1 200 m überschritten wird,
+- 2. gemäß § 3 Abs. 1 des Hochleistungsstreckengesetzes, BGBl. Nr. 135/1989, ist für den Bau von Hochleistungsstrecken, nach Maßgabe des Abs. 4 jedoch erst mit einer Länge von mehr als 10 km, die nicht bloß durch Ausbaumaßnahmen auf bestehenden Eisenbahnen eingerichtet werden,
+eine Umweltverträglichkeitsprüfung nach den folgenden Bestimmungen durchzuführen.
+(2) Von der geplanten Festlegung und Umlegung der Trassen von Bundesstraßen B mit einer durchgehenden Länge von weniger als 5 km sind die mitwirkenden Behörden, der Umweltanwalt und die Standortgemeinde unter Anschluß ausreichender Planungsunterlagen zu informieren. Sie können innerhalb von sechs Wochen ab Zustellung die Feststellung beantragen, ob für das Vorhaben eine Umweltverträglichkeitsprüfung durchzuführen ist und haben Parteistellung mit den Rechten nach § 19 Abs. 3 zweiter Satz. Der Bundesminister/die Bundesministerin für wirtschaftliche Angelegenheiten hat über diesen Antrag innerhalb von drei Monaten mit Bescheid zu entscheiden.
+(3) Ist für den Bau einer Hochleistungsstrecke eine Umweltverträglichkeitsprüfung nach Abs. 1 Z 2 durchzuführen und bedingt dieses Vorhaben auch eine im Anhang 1 oder Anhang 2 angeführte Begleitmaßnahme, die mit diesem Vorhaben in einem räumlichen und sachlichen Zusammenhang steht, so ist die Umweltverträglichkeitsprüfung für das Gesamtvorhaben (Hochleistungsstrecke und Begleitmaßnahmen) vom Bundesminister/von der Bundesministerin für Wissenschaft, Verkehr und Kunst durchzuführen. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Umweltverträglichkeitsprüfung oder Bürgerbeteiligung durchzuführen.
+(4) Bedingt der Bau einer Hochleistungsstrecke mit einer Länge bis 10 km, für die die Erlassung einer Trassenverordnung nach Abs. 1 Z 2 vorgesehen ist, eine im Anhang 1 angeführte Begleitmaßnahme, die mit diesem Vorhaben in einem räumlichen und sachlichen Zusammenhang steht, so ist für das Gesamtvorhaben (Hochleistungsstrecke und Begleitmaßnahmen) eine Umweltverträglichkeitsprüfung vom Bundesminister/von der Bundesministerin für Wissenschaft, Verkehr und Kunst durchzuführen. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Umweltverträglichkeitsprüfung oder Bürgerbeteiligung durchzuführen.
+(5) Für die Umweltverträglichkeitsprüfung im Verordnungserlassungsverfahren gilt, daß in den Fällen des Abs. 1 Z 1 der/die Bundesminister/in für wirtschaftliche Angelegenheiten und in den Fällen des Abs. 1 Z 2 sowie der Abs. 3 und 4 der/die Bundesminister/in für Wissenschaft, Verkehr und Kunst das UVP-Verfahren durchzuführen hat. In den Fällen des Abs. 1 Z 1 kann der Landeshauptmann mit der Durchführung des Verfahrens ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+(6) Im UVP-Verfahren zur Erlassung einer Verordnung nach Abs. 1 sind die für die Umweltverträglichkeitsprüfung notwendigen Ermittlungen durchzuführen, es findet jedoch kein konzentriertes Genehmigungsverfahren statt. Folgende Bestimmungen sind sinngemäß anzuwenden: § 1, § 2 mit der Maßgabe, daß als mitwirkende Behörden gemäß § 2 Abs. 1 Z 1 jene Behörden gelten, die nach den Verwaltungsvorschriften für die Genehmigung des Vorhabens zuständig sind, § 3 Abs. 6 mit der Maßgabe, daß auf Vorhaben gemäß Abs. 1 Z 1 lit. c die Bestimmung des Abs. 2 anzuwenden ist, § 4, § 5 Abs. 4 bis 6, § 6, § 7 Abs. 1 und §§ 8 bis 14 jeweils mit der Maßgabe, daß die an die Standortgemeinde unmittelbar angrenzenden Gemeinden nur zu berücksichtigen sind, wenn sie von wesentlichen negativen Auswirkungen des Vorhabens auf die Umwelt betroffen sein können.
+(7) Eine Verordnung nach Abs. 1 darf nur erlassen werden, wenn die Voraussetzungen des § 17 Abs. 2 und 2a erfüllt sind. § 17 Abs. 3 bis 5 ist bei Erlassung der Verordnung sinngemäß anzuwenden.
+(8) Vor Abschluß der Umweltverträglichkeitsprüfung darf eine Verordnung nach Abs. 1 nicht erlassen und dürfen Genehmigungen im Sinn des § 2 Abs. 3 bei sonstiger Nichtigkeit nicht erteilt werden; gesetzlich vorgeschriebenen Anzeigen kommt keine Wirkung zu.
+(9) Die für die Erteilung von Genehmigungen im Sinn des § 2 Abs. 3 zuständigen Behörden haben die Bestimmungen des § 17 Abs. 2 bis 5 anzuwenden, soweit sie für ihren Wirkungsbereich maßgeblich sind. In diesen Genehmigungsverfahren haben die nach den anzuwendenden Verwaltungsvorschriften und im § 19 Abs. 3 bis 6 vorgesehenen Parteien Parteistellung, die an die Standortgemeinde unmittelbar angrenzenden Gemeinden jedoch nur, wenn sie von wesentlichen negativen Auswirkungen des Vorhabens auf die Umwelt betroffen sein können.
+(10) Bei Vorhaben, die in mehreren Stufen festgelegt bzw. genehmigt werden (zB zunächst Standort oder Trasse, Detailprojekt erst in einem weiteren Genehmigungsverfahren) kann der/die Bundesminister/in bei der Abklärung des Untersuchungsrahmens (§ 4) festlegen, daß bestimmte Angaben und Unterlagen, soweit sie nicht für eine Abschätzung der Umweltauswirkungen in diesem Verfahrensstadium notwendig sind, erst in einem späteren Genehmigungsverfahren vorzulegen sind.
+(11) (Verfassungsbestimmung) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen gemäß Abs. 1 auf Antrag der im § 19 Abs. 3 und 4 genannten Parteien.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12136698","since":"1994-07-01"} -->
@@ -374,22 +381,23 @@ eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen.
 § 29. Die Mitglieder des Umweltrates und die nach § 28 Abs. 2 zu den Beratungen zugezogenen Personen sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit im Umweltrat bekannt gewordenen Tatsachen verpflichtet, sofern die Geheimhaltung im öffentlichen Interesse oder im Interesse einer Partei geboten ist.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12136703","since":"1994-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR12139280","since":"1997-01-01"} -->
 
 **5. ABSCHNITT**
 **BÜRGERBETEILIGUNG**
-**Gegenstand der Bürgerbeteiligung**
-§ 30. (1) Die im Anhang 2 angeführten Vorhaben sind, sofern für sie nicht eine Umweltverträglichkeitsprüfung durchzuführen ist, einer Bürgerbeteiligung nach Maßgabe der folgenden Bestimmungen zu unterziehen.
-(2) Ist für die Festlegung oder Umlegung von Bundesstraßen nach dem Bundesstraßengesetz 1971 die Erlassung einer Trassenverordnung, für die keine Umweltverträglichkeitsprüfung gemäß § 24 Abs. 1 Z 1 durchzuführen ist, vorgesehen, ist im Rahmen der Anhörung gemäß § 4 des Bundesstraßengesetzes 1973 eine Bürgerbeteiligung nach diesem Abschnitt durchzuführen.
-(3) Ist für den Bau einer Hochleistungsstrecke nach dem Hochleistungsstreckengesetz, BGBl Nr. 135/1989, die Erlassung einer Trassenverordnung, für die nicht gemäß § 24 Abs. 1 Z 2 eine Umweltverträglichkeitsprüfung durchzuführen ist vorgesehen, ist mit der Anhörung gemäß § 4 des, Hochleistungsstreckengesetzes eine Bürgerbeteiligung nach diesem Abschnitt durchzuführen. Für im Anhang 2 angeführte Begleitmaßnahmen, die mit dem Bau der Hochleistungsstrecke In einem räumlichen oder sachlichen Zusammenhang stehen, ist keine neuerliche Bürgerbeteiligung durchzuführen.
-(4) Für Änderungen einer im Anhang 2 angeführten bestehenden Anlage ist eine Bürgerbeteiligung durchzuführen, wenn
+Gegenstand der Bürgerbeteiligung
+(1) Die im Anhang 2 angeführten Vorhaben sind, sofern für sie nicht eine Umweltverträglichkeitsprüfung durchzuführen ist, einer Bürgerbeteiligung nach Maßgabe der folgenden Bestimmungen zu unterziehen.
+(2) Ist für die Festlegung oder Umlegung von Bundesstraßen nach dem Bundesstraßengesetz 1971 die Erlassung einer Trassenverordnung, für die keine Umweltverträglichkeitsprüfung gemäß § 24 Abs. 1 Z 1 durchzuführen ist, vorgesehen, ist im Rahmen der Anhörung gemäß § 4 Abs. 5 des Bundesstraßengesetzes 1971 eine Bürgerbeteiligung nach diesem Abschnitt durchzuführen. Der Landeshauptmann kann mit der Durchführung des Verfahrens ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+(3) Ist für den Bau einer Hochleistungsstrecke nach dem Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, die Erlassung einer Trassenverordnung, für die nicht gemäß § 24 Abs. 1 Z 2 eine Umweltverträglichkeitsprüfung durchzuführen ist, vorgesehen, ist mit der Anhörung gemäß § 4 des Hochleistungsstreckengesetzes eine Bürgerbeteiligung nach diesem Abschnitt durchzuführen. Für im Anhang 2 angeführte Begleitmaßnahmen, die mit dem Bau der Hochleistungsstrecke in einem räumlichen und sachlichen Zusammenhang stehen, ist die Bürgerbeteiligung für das Gesamtvorhaben vom Bundesminister/von der Bundesministerin für Wissenschaft, Verkehr und Kunst durchzuführen. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Bürgerbeteiligung durchzuführen.
+(4) Ist für ein im Anhang 2 angeführtes Vorhaben im eisenbahnrechtlichen Verfahren oder für ein Hochleistungsstreckenvorhaben eine Bürgerbeteiligung durchzuführen, kann der Landeshauptmann mit der Durchführung des Verfahrens ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+(5) Für Änderungen einer im Anhang 2 angeführten bestehenden Anlage ist eine Bürgerbeteiligung durchzuführen, wenn
 - 1. durch die Änderung der Schwellenwert nach Anhang 2 erstmals überschritten wird und
   - a) durch die Änderung eine Kapazitätsausweitung der bestehenden Anlage um mindestens 50% erfolgt oder
   - b) die Summe der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragstellung 50% des im Anhang 2 festgelegten Schwellenwertes überschreitet;
 - 2. bei bestehenden Anlagen mit bereits über dem Schwellenwert nach Anhang 2 liegender Kapazität das Änderungsprojekt unter Einrechnung der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragstellung 50% des im Anhang 2 festgelegten Schwellenwertes überschreitet und durch die Änderung eine Kapazitätserweiterung um 25% erfolgt;
 - 3. bei der Änderung einer bestehenden Anlage, für die im Anhang 2 kein Schwellenwert festgelegt wurde, das Änderungsprojekt unter Einrechnung der kapazitätserweiternden Änderungen innerhalb der letzten fünf Jahre vor der Antragsstellung 50% des genehmigten Umfangs überschreitet.
-(5) Genehmigungen für Vorhaben, für die gemäß Abs. 1 bis 4 eine Bürgerbeteiligung durchzuführen ist, dürfen bei sonstiger Nichtigkeit nicht erteilt werden, bevor eine Bürgerbeteiligung nach diesem Abschnitt durchgeführt wurde.
-(6) Die Behörde hat auf Antrag des Projektwerbers/der Projektwerberin oder des Umweltanwaltes mit Bescheid festzustellen, ob für das Vorhaben eine Bürgerbeteiligung nach diesem Bundesgesetz durchzuführen ist. Diese Feststellung kann auch von Amts wegen erfolgen. Parteistellung haben der Projektwerber/die Projektwerberin, der Umweltanwalt und die Standortgemeinde.
+(6) Genehmigungen für Vorhaben, für die gemäß Abs. 1 bis 4 eine Bürgerbeteiligung durchzuführen ist, dürfen bei sonstiger Nichtigkeit nicht erteilt werden, bevor eine Bürgerbeteiligung nach diesem Abschnitt durchgeführt wurde.
+(7) Die Behörde hat auf Antrag des Projektwerbers/der Projektwerberin oder des Umweltanwaltes mit Bescheid festzustellen, ob für das Vorhaben eine Bürgerbeteiligung nach diesem Bundesgesetz durchzuführen ist. Diese Feststellung kann auch von Amts wegen erfolgen. Parteistellung haben der Projektwerber/die Projektwerberin, der Umweltanwalt und die Standortgemeinde.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12136704","since":"1994-07-01"} -->
@@ -425,10 +433,10 @@ eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen.
 § 34. Die Standortgemeinde, die unmittelbar angrenzenden Gemeinden und der Umweltanwalt haben jedenfalls das Recht, innerhalb der in § 32 genannten Frist eine Stellungnahme einzubringen und an dem im Anhang 2 zum Vorhaben angeführten Leitverfahren als Beteiligte mit dem Recht auf Akteneinsicht (§ 17 AVG) teilzunehmen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12136708","since":"1994-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR12139281","since":"1997-01-01"} -->
 
 **Öffentliche Erörterung**
-§ 35. (1) Spätestens einen Monat nach Ablauf der Stellungnahmefrist gemäß § 32 hat die Behörde eine öffentliche Erörterung des Vorhabens und der eingelangten Stellungnahmen durchzuführen.
+§ 35. (1) Spätestens einen Monat nach Ablauf der Stellungnahmefrist gemäß § 32 hat die Behörde eine öffentliche Erörterung des Vorhabens und der eingelangten Stellungnahmen durchzuführen. Diese kann unterbleiben, wenn innerhalb der Stellungnahmefrist keine begründeten schriftlichen Bedenken gegen das Vorhaben eingebracht wurden.
 (2) Ort und Zeit dieser öffentlichen Erörterung sind mindestens drei Wochen vorher von der Behörde in einer dem § 31 Abs. 2 entsprechenden Weise öffentlich kundzumachen. Der Projektwerber/die Projektwerberin, die Behörden, die zur Erteilung einer Genehmigung für das Vorhaben zuständig sind, Bürgerinitiativen gemäß § 33 und Beteiligte gemäß § 34 sind zu laden.
 (3) Der öffentlichen Erörterung sind soweit möglich auch Sachverständige beizuziehen.
 
@@ -525,12 +533,12 @@ eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen.
 (7) Die §§ 17 Abs. 2a, 24, 30, 35 Abs. 1 und 47 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 773/1996 treten mit 1. Jänner 1997 in Kraft.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12136720","since":"1994-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR12139283","since":"1997-01-01","amended_by":"BGBl. Nr. 773/1996"} -->
 
 **Vollziehung**
 § 47. (1) Für die Vollziehung dieses Bundesgesetzes ist, soweit sie dem Bund zukommt und die Abs. 2 bis 4 nicht anderes bestimmen, der/die Bundesminister/in für Umwelt, Jugend und Familie, ansonsten die Landesregierung zuständig.
-(2) Für die Vollziehung des § 24 Abs. 1 bis 4 ist hinsichtlich der in § 24 Abs. 1 Z 1 genannten Vorhaben der/die Bundesminister/in für wirtschaftliche Angelegenheiten und hinsichtlich der in § 24 Abs. 1 Z 2 und Abs. 2 genannten Vorhaben der/die Bundesminister/in für öffentliche Wirtschaft und Verkehr zuständig.
-(3) (Verfassungsbestimmung) Für die Vollziehung des § 24 Abs. 5 ist die Bundesregierung zuständig.
+(2) Für die Vollziehung des § 24 Abs. 1 bis 10 ist hinsichtlich der in § 24 Abs. 1 Z 1 genannten Vorhaben der/die Bundesminister/in für wirtschaftliche Angelegenheiten und hinsichtlich der in § 24 Abs. 1 Z 2, Abs. 3 und Abs. 4 genannten Vorhaben der/die Bundesminister/in für Wissenschaft, Verkehr und Kunst zuständig.
+(3) (Verfassungsbestimmung) Für die Vollziehung des § 24 Abs. 11 ist die Bundesregierung zuständig.
 (4) Für die Vollziehung des fünften Abschnittes und der auf ihn bezughabenden Vorschriften ist, soweit sie dem Bund zukommt, der jeweils sachlich zuständige Bundesminister zuständig.
 
 ## Anl. 1
