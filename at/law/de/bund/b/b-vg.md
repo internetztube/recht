@@ -125,7 +125,7 @@ Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft und Heimatrecht;
 - 2. berufliche Vertretungen, soweit sie nicht unter Artikel 10 fallen, jedoch mit Ausnahme jener auf land- und forstwirtschaftlichem Gebiet;
-- 3. Volkswohnungswesen;
+- 3. Volkswohnungswesen mit Ausnahme der Förderung des Wohnbaus und der Wohnhaussanierung;
 - 4. Straßenpolizei;
 - 5. Assanierung;
 - 6. Binnenschiffahrt hinsichtlich der Schiffahrtskonzessionen,
