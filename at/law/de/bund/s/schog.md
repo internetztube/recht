@@ -423,7 +423,7 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12126504","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
-**b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Polytechnischen Lehrgänge.**
+**b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Polytechnischen Schulen.**
 **§ 30. Aufbau der Polytechnischen Schule.**
 (1) Die Polytechnische Schule umfaßt ein Schuljahr (9. Schulstufe).
 (2) Die Schüler der Polytechnischen Schule sind unter Bedachtnahme auf eine für die Unterrichtsführung erforderliche Mindestschülerzahl in Klassen zusammenzufassen.
@@ -707,9 +707,7 @@ Lehrpläne
 (2) Gewerbliche, technische und kunstgewerbliche Fachschulen für mehrere Fachrichtungen sind in Fachabteilungen zu gliedern. Die Leitungen der Fachabteilungen einer Schule unterstehen der gemeinsamen Schulleitung.
 (3) Gewerblichen und technischen Fachschulen können Versuchsanstalten angegliedert werden. Solche Schulen führen die Bezeichnung „Lehr- und Versuchsanstalt“ mit Anführung der Fachrichtung.
 (3a) An den kunstgewerblichen Fachschulen ist durch eine Eignungsprüfung festzustellen, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
-(4) In den Lehrplänen (§ 6) für die einzelnen Fachrichtungen der gewerblichen, technischen und kunstgewerblichen Fachschulen sind als Pflichtgegenstände vorzusehen:
-- a) Religion, Deutsch, eine lebende Fremdsprache, Geschichte, Geographie, Politische Bildung, Leibesübungen;
-- b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fremdsprachlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen und rechtlichen Unterrichtsgegenstände, ferner Pflichtpraktika.
+(4) In den Lehrplänen (§ 6) für die einzelnen Fachrichtungen der gewerblichen, technischen und kunstgewerblichen Fachschulen sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fremdsprachlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen und rechtlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
 (5) Die Ausbildung an den gewerblichen, technischen und kunstgewerblichen Fachschulen wird durch die Abschlußprüfung beendet.
 
 ## § 59
@@ -731,7 +729,7 @@ Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abge
 (2a) Die Ausbildung an den Werkmeisterschulen und Bauhandwerkerschulen (Abs. 1 Z 1 lit. b) wird durch die Abschlußprüfung beendet.
 (3) Darüber hinaus können gewerbliche und technische Fachschulen, Lehrgänge und Kurse als Sonderformen unter besonderer Berücksichtigung der Erfordernisse bestimmter Wirtschaftszweige geführt werden, für deren Lehrpläne die Bestimmungen des § 58 Abs. 4 und des § 60 Abs. 2 sinngemäß anzuwenden sind.
 (4) Ferner können gewerbliche, technische und kunstgewerbliche Fachschulen oder einzelne ihrer Klassen als Sonderformen unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrpläne die Bestimmungen des § 58 Abs. 4 sinngemäß anzuwenden sind.
-(5) In den Fällen der Abs. 3 und 4 finden im übrigen die Bestimmungen des § 58 sinngemäß Anwendung.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 766/1996)
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12126521","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -756,15 +754,13 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12126523","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
-§ 62. Fachschulen für wirtschaftliche Berufe.
+**§ 62. Fachschulen für wirtschaftliche Berufe.**
 (1) Die Fachschulen für wirtschaftliche Berufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen der Erwerbung der Befähigung zur Ausübung eines Berufes in den Bereichen der Wirtschaft, Verwaltung, Ernährung, Tourismus und Kultur.
 (2) Fachschulen für wirtschaftliche Berufe sind
 - a) die einjährige Haushaltungsschule,
 - b) die zweijährige Hauswirtschaftsschule,
 - c) die dreijährige Fachschule für wirtschaftliche Berufe.
-(3) In den Lehrplänen (§ 6) der einzelnen Arten der Fachschulen für wirtschaftliche Berufe sind als Pflichtgegenstände vorzusehen:
-- a) Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Leibesübungen; in den Lehrplänen der mehrjährigen Fachschulen für wirtschaftliche Berufe überdies Geschichte und Geographie;
-- b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
+(3) In den Lehrplänen (§ 6) der einzelnen Arten der Fachschulen für wirtschaftliche Berufe sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen, lebenskundlichen und musischen Pflichtgegenstände vorzusehen.
 (4) Die Ausbildung an den dreijährigen Fachschulen für wirtschaftliche Berufe wird durch die Abschlußprüfung beendet.
 
 ## § 62a
@@ -784,9 +780,7 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 (1) Die Fachschulen für Sozialberufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen unter praktischer Einführung in die Berufstätigkeit der Erwerbung der Fachkenntnisse für die Ausübung eines Berufes auf sozialen Gebieten.
 (2) Die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe setzt die Erfüllung der allgemeinen Schulpflicht, die Aufnahme in eine dreijährige Fachschule für Sozialberufe setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Für die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
 (3) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung die Vollendung eines höheren Aufnahmealters zu bestimmen, sofern dies wegen der für die betreffende Fachschule für Sozialberufe notwendige körperliche oder geistige Reife erforderlich ist. Ferner kann der Bundesminister für Unterricht und kulturelle Angelegenheiten als Aufnahmevoraussetzung den erfolgreichen Besuch einer oder mehrerer Klassen einer anderen Schulart oder eine Praxis vorsehen, sofern der Lehrplan auf ein derartiges Wissen oder Können aufbaut.
-(4) Im Lehrplan (§ 6) der Fachschulen für Sozialberufe sind als Pflichtgegenstände vorzusehen:
-- a) Religion, Deutsch, eine lebende Fremdsprache, Geschichte, Geographie, Politische Bildung, Leibesübungen;
-- b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen fachtheoretischen, rechtlichen, praktischen, berufskundlichen und musischen Unterrichtsgegenstände sowie Praktika.
+(4) In den Lehrplänen (§ 6) der Fachschulen für Sozialberufe sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen fachtheoretischen, rechtlichen, praktischen, berufskundlichen und musischen Pflichtgegenstände sowie Praktika vorzusehen.
 
 ## § 63a
 <!-- {"label":"§ 63a","id":"NOR12118474","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
