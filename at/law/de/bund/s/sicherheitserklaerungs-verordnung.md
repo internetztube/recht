@@ -161,7 +161,7 @@ Ich stimme der Überprüfung vorstehender Angaben sowie der Übermittlung des Er
 Datum: _____________________ Unterschrift: _____________________
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40006899","since":"2000-05-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40024992","since":"2002-01-01","amended_by":"BGBl. II Nr. 401/2001"} -->
 
 **Anlage B**
 An die
@@ -367,7 +367,7 @@ ____________________________________________________________________
 - 17. Sind Sie derzeit und in absehbarer Zeit in der Lage, Ihren laufenden finanziellen Verpflichtungen nachzukommen?
 O nein O ja
 Art der laufenden finanziellen Verpflichtung bei Höhe
-Beträgen über 5 000 Schilling pro Monat
+Beträgen über 360 € pro Monat
 ____________________________________________________________________
 ____________________________________________________________________
 ____________________________________________________________________
