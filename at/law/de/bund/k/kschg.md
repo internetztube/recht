@@ -360,6 +360,14 @@ und ist mit einer Geldstrafe bis 20 000 S zu bestrafen.
 
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR12036659","since":"1993-04-17","amended_by":"BGBl. Nr. 247/1993"} -->
+
+§ 41a. (1) Die Neufassung der §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum *1), die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
+(2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12031523","since":"1979-10-01"} -->
 
