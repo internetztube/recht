@@ -196,7 +196,7 @@ Anm. 2: für 2001: 4 076 S)
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 139/1997)
   - e) Zeitsoldaten – ausgenommen die in Z 5 genannten Zeitsoldaten – , die sich zu einem Wehrdienst als Zeitsoldat in der Dauer von mindestens einem Jahr verpflichtet haben, für die Dauer dieses Wehrdienstes,
 die unter lit. a, b und d genannten Personen jedoch nur, wenn und solange sie sich ständig im Inland aufhalten;
-(Anm.: Z 2 aufgehoben durch BGBl. Nr. 201/1967)
+- 2. in der Pensionsversicherung die Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 436/1974;
 - 3. in der Unfallversicherung hinsichtlich der nachstehend bezeichneten Tätigkeiten (Beschäftigungsverhältnisse):
   - a) alle selbständig Erwerbstätigen, die
     - – Mitglieder einer Wirtschaftskammer oder
@@ -302,7 +302,8 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 - 8. wenn sie gemäß § 8 Abs. 1 Z 5 als Zeitsoldaten versichert sind;
 - 9. wenn sie gemäß § 4 Abs. 1 Z 10 versichert sind;
 - 10. wenn sie gemäß § 4 Abs. 1 Z 12 als ehemalige Militärpersonen auf Zeit versichert sind;
-- 11. wenn ihr Beschäftigungsverhältnis zu den Österreichischen Bundesbahnen keine Anwartschaft auf Ruhe- und Versorgungsgenüsse begründet.
+- 11. wenn ihr Beschäftigungsverhältnis zu den Österreichischen Bundesbahnen keine Anwartschaft auf Ruhe- und Versorgungsgenüsse begründet;
+- 12. wenn sie nach § 8 Abs. 1 Z 2 als Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) versichert sind.
 (2) Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen und des Hauptverbandes (§ 31) durch Verordnung die Berufsgruppen bezeichnen, welche nach Abs. 1 zur Pensionsversicherung der Angestellten zugehörig sind. Diese Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 (3) Über den im Abs. 1 bezeichneten Personenkreis hinaus gehören auch Arbeiter, die eine besondere Fachausbildung aufweisen und entsprechend dieser Ausbildung in gehobener Verwendung stehen, zur Pensionsversicherung der Angestellten. Das Bundesministerium für soziale Verwaltung stellt durch Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, die Personengruppen fest, bei denen diese Voraussetzungen zutreffen.
 (4) Zur Pensionsversicherung der Angestellten gehören ferner die Vertragsbediensteten öffentlich-rechtlicher Körperschaften, die nach den für sie geltenden Entlohnungsvorschriften in ein Entlohnungsschema eingereiht sind, das einen gleichartigen Kreis von Bediensteten wie ein im Abs. 1 Z. 2 bezeichnetes Entlohnungsschema erfaßt.
