@@ -145,6 +145,19 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Aus der Pensionsversicherung gebühren in den Fällen des Abs. 1 den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an den im Abs. 1 bezeichneten Handlungen, im Falle der Z. 2 durch rechtskräftiges Strafurteil, festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenpensionen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
 (4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
+## § 63
+<!-- {"label":"§ 63","id":"NOR12098540","since":"1984-01-01","amended_by":"BGBl. Nr. 591/1983"} -->
+
+**Beginn und Ende des Ruhens von Pensionsansprüchen**
+§ 63. Das Ruhen von Pensionsansprüchen wird mit dem Tag des Eintritts des Ruhensgrundes wirksam. Die Pensionen sind von dem Tag an wieder zu gewähren, mit dem der Ruhensgrund weggefallen ist.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12098541","since":"1984-01-01","amended_by":"BGBl. Nr. 591/1983"} -->
+
+**Wirksamkeitsbeginn von Änderungen in den Pensionsansprüchen**
+§ 64. (1) Die Erhöhung von Pensionen gebührt nur für die Zeit ab Anmeldung des Anspruches. Die Waisenpensionen und Kinderzuschüsse werden über das 18. Lebensjahr hinaus (§ 128) jedoch auch für die Zeit der Erfüllung der Voraussetzungen für diese Leistungen vor der Anmeldung des Anspruches weitergewährt, längstens jedoch bis zu drei Monaten vor der Anmeldung; das gleiche gilt für die Erhöhung von Waisenpensionen sowie für die Erhöhung von Pensionen infolge Zuerkennung von Kinderzuschüssen.
+(2) Die Herabsetzung einer Pension wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Pensionisten oder seines Kindes (§ 128 Abs. 2 Z. 2) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
+
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12098546","since":"1979-01-01"} -->
 
@@ -414,6 +427,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Höherversicherung**
 § 235. Versicherte, die nach den Bestimmungen des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes Beiträge zur Höherversicherung wirksam entrichtet haben, sind ohne Rücksicht auf ihr Lebensalter berechtigt, Beiträge zur Höherversicherung nach diesem Bundesgesetz zu entrichten. Bei der Anwendung des § 141 sind auch Beiträge zu berücksichtigen, die nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz entrichtet worden sind.
 
+## § 237
+<!-- {"label":"§ 237","id":"NOR12098746","since":"1984-01-01","amended_by":"BGBl. Nr. 591/1983"} -->
+
+**Bundesbeitrag**
+§ 237. Abweichend von den Bestimmungen des § 34 Abs. 2 leistet der Bund für das Geschäftsjahr 1984 einen Beitrag in der Höhe des Betrages, um den 100,5 vH der Aufwendungen die Erträge übersteigen.
+
 ## § 238
 <!-- {"label":"§ 238","id":"NOR12098747","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -520,27 +539,32 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 § 253. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Gewerbliche Selbständigen-Pensionsversicherung und die Gewerbliche Selbständigen-Krankenversicherung außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161284","since":"1983-01-01","amended_by":"BGBl. Nr. 384/1983"} -->
+<!-- {"label":"Art. 2","id":"NOR12161287","since":"1984-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 648/1982, zu BGBl. Nr. 560/1978)**
-(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Dezember 1982 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Dezember 1982 bestandenen Leistungsanspruch gegeben sind.
-(2) Die Bestimmungen des § 116 Abs. 1 Z 2 lit. b, 6 und 7 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 13 sind nur anzuwenden, wenn der Stichtag nach dem 31. Dezember 1982 liegt.
-(3) Die Bestimmungen des § 149 Abs. 7 bis 12 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14 lit. b und c sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, nach dem 31. Dezember 1982 liegt. Sie gelten nicht für Hinterbliebenenpensionen, deren Stichtag zwar nach dem 31. Dezember 1982 liegt, die aber nach einer Pension anfallen, deren Stichtag vor dem 1. Jänner 1983 gelegen ist. In diesen Fällen ist § 149 Abs. 7 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe weiterhin anzuwenden, daß bei Hinterbliebenen, die Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes sind bzw. gewesen sind, jene Einkommensbeträge unter Bedachtnahme auf § 149 Abs. 6 des Gewerblichen Sozialversicherungsgesetzes heranzuziehen sind, die für die Feststellung der Ausgleichszulage zur Pension des verstorbenen Pensionsempfängers zuletzt maßgebend waren. Soweit der Pensionsberechtigte nach dem 31. Dezember 1982 noch Eigentümer land(forst)wirtschaftlicher Flächen ist, ist in jenen Fällen, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt wird, vor dem 1. Jänner 1983 gelegen ist, § 149 Abs. 7 und 8 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe anzuwenden, daß der Ermittlung des Einkommens gemäß § 149 Abs. 7 des Gewerblichen Sozialversicherungsgesetzes 21,6 vH des zuletzt festgestellten Einheitswertes zugrunde zu legen sind.
-(4) Soweit Bescheide, mit denen Einheitswerte land(forst)wirtschaftlicher Betriebe gemäß § 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148, anläßlich der Hauptfeststellung zum 1. Jänner 1979 festgestellt wurden, vor dem 1. Jänner 1983 zugestellt worden sind, gelten sie in Anwendung der Bestimmungen des § 149 Abs. 7 des Gewerblichen Sozialversicherungsgesetzes als am 31. Dezember 1982 zugestellt. Werden solche Bescheide nach dem 31. Dezember 1982 zugestellt, ist § 23 Abs. 5 zweiter Satz des Bauern-Sozialversicherungsgesetzes entsprechend anzuwenden.
-(5) Soweit nach Abs. 3 die Bestimmungen des § 149 Abs. 7 bis 12 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14 lit. b und c nicht anzuwenden sind, hat eine Vervielfachung der Einkommensbeträge unter Bedachtnahme auf § 51 des Gewerblichen Sozialversicherungsgesetzes mit dem für das Kalenderjahr 1983 festgesetzten Anpassungsfaktor zu entfallen.
-(6) Die Bestimmungen des § 153 Abs. 5, 6 und 7 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 15 sind mit der Maßgabe anzuwenden, daß der Jahresausgleich erstmalig für das Kalenderjahr 1983 durchzuführen ist.
-(7) Der Versicherungsträger hat eine am 31. Dezember 1982 vorhandene gesonderte Rücklage (§ 216 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes) mit Ablauf des 31. Dezember 1982 im Wege über die Vermögensrechnung aufzulösen.
+**(Anm.: aus BGBl. Nr. 591/1983, zu BGBl. Nr. 560/1978)**
+(1) Die Bestimmungen der §§ 55 Abs. 2, 130 Abs. 1, 131 Abs. 1, 139 Abs. 1 und 145 Abs. 1 lit. c des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6, 13, 14, 15 lit. a und 17 lit. a sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1983 liegt. Die Bestimmung des § 145 Abs. 1 lit. c des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1983 in Geltung gestandenen Fassung ist auch auf Hinterbliebenenpensionen anzuwenden, für die der Stichtag nach dem 31. Dezember 1983 liegt, wenn diese von einer Alterspension bemessen werden, deren Stichtag vor dem 1. Jänner 1984 liegt.
+(2) Die Bestimmungen der §§ 60 Abs. 5 und 131 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1983 in Geltung gestandenen Fassung sind für vor dem 1. Jänner 1984 gelegene Zeiten des Zusammentreffens eines Pensionsanspruches aus der Pensionsversicherung mit Erwerbseinkommen mit der Maßgabe weiterhin entsprechend anzuwenden, daß die Durchführung eines Jahresausgleiches von Amts wegen bis 31. Dezember 1985 möglich ist.
+(3) Die Bestimmungen der §§ 64 Abs. 1 und 153 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 9 und 21 sind nur anzuwenden, wenn die Antragstellung nach dem 31. Dezember 1983 erfolgt ist.
+(4) Ist durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus einer Pensionsversicherung ein Überbezug an Zuschlägen gemäß § 139 Abs. 5 bzw. § 145 Abs. 4 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1983 in Geltung gestandenen Fassung entstanden, so ist dieser Überbezug gegen die Pensionsnachzahlung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Pensionsnachzahlung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) ist.
+(5) Für Beitragsmonate der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz,
+- a) die während des Bestandes eines Anspruches auf Alterspension nach § 130 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes und
+- b) die bis zum 31. Dezember 1983 erworben worden sind,
+ist die Bestimmung des § 140 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1983 in Geltung gestandenen Fassung entsprechend anzuwenden. Ein durch das Außerkrafttreten dieser Zuschlagsregelung entstehender Rest von weniger als 12 Beitragsmonaten ist hiebei anteilsmäßig zu berücksichtigen.
+(6) Die Bestimmungen des § 149 Abs. 12 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 20 lit. c sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag der Pension, zu der die Ausgleichzulage gewährt werden soll, nach dem 31. Dezember 1983 liegt. Sie gelten nicht für Hinterbliebenenpensionen, deren Stichtag zwar nach dem 31. Dezember 1983 liegt, die aber nach einer Pension anfallen, deren Stichtag vor dem 1. Jänner 1984 gelegen ist.
+(7) Soweit nach Abs. 6 die Bestimmungen des § 149 Abs. 12 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 20 lit. c nicht anzuwenden sind, ist eine Vervielfachung der Einkommensbeträge unter Bedachtnahme auf § 51 des Gewerblichen Sozialversicherungsgesetzes für das Kalenderjahr 1984 nur mit dem um 0,5 erhöhten halben für dieses Kalenderjahr festgesetzten Anpassungsfaktor vorzunehmen.
+(8) Soweit es sich um Anspruchsberechtigungen und Leistungsverpflichtungen handelt, die nach dem 31. Dezember 1983 für Zeiträume festgestellt werden, die vor dem 1. Jänner 1984 liegen, sind für diese Zeiträume die im Art. I Z 1, 3 bis 5, 10, 11, 15 lit. b, 17 lit. b und c, 18, 19, 20 lit. a und b und 24 genannten Bestimmungen der §§ 25 Abs. 8 lit. a, 29 Abs. 1 und 2, 32 Abs. 2, 50 Abs. 2 und 3, 66 Abs. 3, 71 Abs. 4, 139 Abs. 5, 145 Abs. 1 zweiter Satz und Abs. 4, 147, 148, 149 Abs. 4 lit. a und lit. m und 185 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes in der vor dem 1. Jänner 1984 in Geltung gestandenen Fassung anzuwenden.
+(9) Der Aufnahme einer selbständigen oder unselbständigen Erwerbstätigkeit im Sinne des § 131 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14 lit. d ist ab 1. Jänner 1984 eine vor diesem Zeitpunkt aufgenommene Erwerbstätigkeit, sofern sie über den 31. Dezember 1983 andauert, gleichzusetzen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161285","since":"1983-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161288","since":"1984-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 648/1982, zu BGBl. Nr. 560/1978)**
-(1) Für das Jahr 1983 betragen die Richtzahl und der Anpassungsfaktor (§ 47 des Gewerblichen Sozialversicherungsgesetzes) je 1,055.
-(2) Soweit nach den Bestimmungen des Gewerblichen Sozialversicherungsgesetzes die anläßlich der Hauptfeststellung zum 1. Jänner 1979 festgestellten Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume nach dem 31. Dezember 1982 jeweils auch Erhöhungen dieser Einheitswerte gemäß Art. II Abs. 1 des Bewertungsänderungsgesetzes 1979, BGBl. Nr. 318, zu berücksichtigen.
+**(Anm.: aus BGBl. Nr. 591/1983, zu BGBl. Nr. 560/1978)**
+(1) Die am 1. Jänner 1984 in Geltung stehenden Richtsätze nach § 150 Abs. 1 lit. a und b des Gewerblichen Sozialversicherungsgesetzes sind um 30 S zu erhöhen. Die sich daraus ergebende Erhöhung der Ausgleichszulage ist von Amts wegen festzustellen. Eine Neufeststellung der Ausgleichszulage wird hiedurch nicht bewirkt.
+(2) Die am 31. Dezember 1983 in Geltung gestandenen Beträge des § 60 Abs. 1 und 3 des Gewerblichen Sozialversicherungsgesetzes sind mit der für das Kalenderjahr 1984 kundgemachten Richtzahl nicht zu vervielfachen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161286","since":"1983-01-01"} -->
