@@ -383,6 +383,21 @@ Freie Werknutzungen an Werken der bildenden Künste.
 **3. Benutzung von Rundfunksendungen.**
 § 59. Rundfunksendungen von Sprachwerken sowie der Tonkunst dürfen zu öffentlichen Vorträgen und Aufführungen der gesendeten Werke mit Hilfe von Lautsprechern benutzt werden, wenn der Veranstalter einer solchen öffentlichen Wiedergabe die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 3 des Verwertungsgesellschaftsgesetzes, B. G. Bl. Nr. 112/1936) erhalten hat. Die Verwertungsgesellschaft hat das Entgelt für solche Bewilligungen auf gleiche Weise zu verteilen wie das Entgelt, das sie von der den allgemeinen Inlandsrundspruchdienst besorgenden öffentlichen Telegraphenanstalt für die Bewilligung erhält, Sprachwerke oder Werke der Tonkunst durch Rundfunk zu senden.
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR12024463","since":"1972-12-31","amended_by":"BGBl. Nr. 492/1972"} -->
+
+VIII. Abschnitt.
+Dauer des Urheberrechtes.
+Werke der Literatur, der Tonkunst
+und der bildenden Künste.
+§ 60. Das Urheberrecht an Werken der Literatur, der Tonkunst und der bildenden Künste, deren Urheber (§ 10 Abs. 1) auf eine Art bezeichnet worden ist, die nach § 12 die Vermutung der Urheberschaft begründet, endet siebzig Jahre nach dem Tode des Urhebers (§ 10 Abs. 1), bei einem von mehreren Urhebern gemeinsam geschaffenen Werke (§ 11) endet das Urheberrecht siebzig Jahre nach dem Tode des letztlebenden Miturhebers (§ 10 Abs. 1).
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12024468","since":"1972-12-31","amended_by":"BGBl. Nr. 492/1972"} -->
+
+Filmwerke.
+§ 62. Das Urheberrecht an Filmwerken endet fünfzig Jahre nach der Aufnahme, wenn aber das Werk vor dem Ablauf dieser Frist veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12024469","since":"1936-07-01"} -->
 
@@ -582,12 +597,14 @@ Beschlagnahme.
 (4) § 57, Absatz 4, des Patentgesetzes, B. G. Bl. Nr. 366/1925, bleibt unberührt.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160191","since":"1953-10-14"} -->
+<!-- {"label":"Art. 2","id":"NOR12160193","since":"1972-12-31"} -->
 
 **Artikel II.**
-**(Anm.: aus BGBl. Nr. 106/1953, zu den §§ 3, 7 Abs. 2, 9 Abs. 2, 33, 60, 61, 74 Abs. 6, 95, BGBl. Nr. 111/1936)**
-(1) Werke, die zur Zeit des Inkrafttretens dieses Bundesgesetzes keinen urheberrechtlichen Schutz genießen, weil sie nach den bisher geltenden Vorschriften nicht als im Inland erschienen anzusehen sind, erlangen durch die Änderung des § 9 Abs. 2 Urheberrechtsgesetz keinen urheberrechtlichen Schutz.
-(2) Ist die Ausübung des Urheberrechtes vor dem Inkrafttreten dieses Bundesgesetzes einem anderen beschränkt oder unbeschränkt überlassen worden, so erstreckt sich diese Verfügung im Zweifel nicht auf Befugnisse, die dem Urheber durch dieses Bundesgesetz neu eingeräumt werden.
-(3) Lichtbilder, deren Schutzfrist nach den bisher geltenden Vorschriften am Tage des Inkrafttretens dieses Bundesgesetzes abgelaufen ist, erlangen dadurch, daß sie als Lichtbildwerke im Sinne des Art. I Z 1 anzusehen sind, nicht von neuem Schutz; im übrigen gelten die Vorschriften dieses Bundesgesetzes für Lichtbildwerke, die vor dem Inkrafttreten dieses Bundesgesetzes aufgenommen worden sind, entsprechend.
-(4) Die Bestimmungen des Art. 1 Z 11 und 12 gelten auch für Werke, bei denen am Tage des Inkrafttretens dieses Bundesgesetzes die Schutzfrist nach den bisher geltenden Vorschriften schon abgelaufen war, doch dürfen am Tage der Kundmachung dieses Bundesgesetzes bereits begonnene Vervielfältigungen solcher Werke vollendet und diese Vervielfältigungen sowie am Tage der Kundmachung dieses Bundesgesetzes bereits vorhandene Vervielfältigungen verbreitet werden.
-(5) Werke der im § 2 Z 3 Urheberrechtsgesetz genannte Art, die zur Zeit des Inkrafttretens dieses Bundesgesetzes bereits erschienen sind und nach der bisherigen Fassung des § 7 Urheberrechtsgesetz keinen urheberrechtlichen Schutz genießen, erlangen durch die Änderung des § 7 Urheberrechtsgesetz keinen urheberrechtlichen Schutz.
+**(Anm.: aus BGBl. Nr. 492/1972, zu den §§ 24, 26, 60, 61, 62, 66 Abs. 2, 67 Abs. 1, 74 Abs. 6, 76 Abs. 3 und 5, 76a, BGBl. Nr. 111/1936)**
+(1) Dieses Bundesgesetz tritt, soweit es sich auf die Verlängerungen der Schutzfristen bezieht, mit dem 31. Dezember 1972, im übrigen mit dem 1. Juni 1973 in Kraft.
+(2) Der Art. I Z 2 bis 3a, 7, 17a und 20a gilt auch für die vor dem Inkrafttreten dieses Bundesgesetzes entstandenen Werke, vorgenommenen Vorführungen und Aufführungen, aufgenommenen Lichtbilder und hergestellten Schallträger, bei denen an diesem Tag die Schutzfrist nach den bisherigen Bestimmungen noch nicht abgelaufen ist.
+(3) Hat der Urheber (§ 10 Abs. 2 Urheberrechtsgesetz) vor dem Inkrafttreten dieses Bundesgesetzes ein Werknutzungsrecht begründet oder eine Werknutzungsbewilligung erteilt, so erstreckt sich diese Verfügung im Zweifel nicht auf den Zeitraum der durch dieses Bundesgesetz bewirkten Verlängerung der Schutzfristen; wer jedoch ein Werknutzungsrecht oder eine Werknutzungsbewilligung gegen Entgelt erworben hat, bleibt gegen Zahlung einer angemessenen Vergütung zur Werknutzung auch während dieser Verlängerung berechtigt. Dies gilt entsprechend für Verfügungen über die geschützten Rechte an Vorträgen und Aufführungen von Werken der Literatur und der Tonkunst, an Lichtbildern und Schallträgern.
+(4) Hat der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst vor dem Inkrafttreten dieses Bundesgesetzes stattgefunden, so stehen die Verwertungsrechte den im § 66 Abs. 1 und 2 Urheberrechtsgesetz in der bisherigen Fassung genannten Personen zu.
+(5) Der Art. I Z 18 gilt nicht für eine Rundfunksendung oder öffentliche Wiedergabe, die vor dem Inkrafttreten dieses Bundesgesetzes stattgefunden hat.
+(6) Der Art. I Z 22 gilt nicht für Rundfunksendungen, die vor dem Inkrafttreten dieses Bundesgesetzes ausgestrahlt worden sind.
+(7) Die Abs. 1 und 2 des Art. III der Urheberrechtsgesetznovelle 1953, BGBl. Nr. 106, werden aufgehoben.
