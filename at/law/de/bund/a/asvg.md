@@ -599,6 +599,13 @@ In den Fällen der Z 1 hat der Hauptverband vor Erteilung der Zustimmung eine Be
 § 32. (1) Die Versicherungsträger und der Hauptverband sind Körperschaften des öffentlichen Rechtes und haben Rechtspersönlichkeit. Sie sind berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
 (2) Der allgemeine Gerichtsstand der Versicherungsträger und des Hauptverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12093474","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Meldung von Änderungen.**
+§ 34. (1) Die Dienstgeber haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung, insbesondere jede Änderung im Beschäftigungsverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Entgeltanspruches, innerhalb von sieben Tagen dem zuständigen Krankenversicherungsträger zu melden.
+(2) Der Träger der Krankenversicherung kann mit dem Dienstgeber ein schriftliches Übereinkommen treffen, wonach an Stelle der im Abs. 1 vorgeschriebenen Meldungen Listen oder an deren Stelle Meldungen über die Gesamtsumme des Entgeltes für einen Beitragszeitraum an den Zahltagen oder nach Ablauf eines jeden Beitragszeitraumes vorgelegt werden. Der Träger der Krankenversicherung kann für diese Listen Vordrucke auflegen.
+
 ## § 34a
 <!-- {"label":"§ 34a","id":"NOR12093475","since":"1977-01-01"} -->
 
@@ -692,6 +699,25 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 (2) Abs. 1 gilt auch für Personen,
 - 1. die eine Leistung aus einem Versicherungsfall des Alters, der geminderten Arbeitsfähigkeit oder des Todes beantragt haben, wenn sie vom Versicherungsträger nachweislich über den Umfang ihrer Meldeverpflichtung belehrt wurden;
 - 2. die eine Gleitpension (§ 253c) beziehen, mit der Maßgabe, daß auch das jeweilige Ausmaß der wöchentlichen Arbeitszeit zu melden ist.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12093487","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Form der Meldungen**
+§ 41. (1) Die Meldungen nach § 33 Abs. 1 und 2 sowie nach § 34 Abs. 1 sind mittels elektronischer Datenfernübertragung in den vom Hauptverband festgelegten einheitlichen Datensätzen (§ 31 Abs. 4 Z 6) zu erstatten.
+(2) Die Anmeldung hat jedenfalls zu umfassen:
+- 1. die Dienstgeberkontonummer;
+- 2. Familienname, Vorname(n) und Versicherungsnummer bzw. Geburtsdatum des Beschäftigten;
+- 3. Ort und Tag der Beschäftigungsaufnahme;
+- 4. die Art der Versicherung.
+Wenn die Anmeldung nur diese Mindestangaben enthält, sind die noch fehlenden Angaben innerhalb von sieben Tagen ab Beginn der Pflichtversicherung nachzusenden.
+(3) Das Einlangen der Meldungen ist mittels elektronischer Datenfernübertragung zu bestätigen.
+(4) Meldungen dürfen nur dann außerhalb elektronischer Datenfernübertragung ordnungsgemäß erstattet werden, soweit dies in Richtlinien des Hauptverbandes (§ 31 Abs. 5 Z 29) vorgesehen ist. Diese Richtlinien haben
+- 1. andere Meldungsarten insbesondere dann zuzulassen,
+  - a) wenn eine Meldung mittels Datenfernübertragung für Betriebe unzumutbar ist;
+  - b) wenn die Meldung nachweisbar durch unverschuldeten Ausfall eines wesentlichen Teiles der Datenfernübertragungseinrichtung technisch ausgeschlossen war;
+- 2. eine Reihenfolge anderer Meldungsarten festzulegen, wobei nachrangige Meldungsarten nur dann zuzulassen sind, wenn vorrangige für den Dienstgeber wirtschaftlich unzumutbar sind.
+(5) Zwei Abschriften der bestätigten An(Ab)meldung sind dem Dienstgeber zurückzusenden. Eine Abschrift ist vom Dienstgeber unverzüglich an den Dienstnehmer weiterzugeben.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12093488","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -1477,6 +1503,16 @@ Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 
 - 1. wenn der Entziehungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Anspruchsberechtigten gelegen ist, mit dem Ablauf des Kalendermonates, der auf die Zustellung des Bescheides folgt;
 - 2. in allen anderen Fällen mit dem Ende des Kalendermonates, in dem der Entziehungsgrund eingetreten ist.
 (4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12093564","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Erlöschen von Leistungsansprüchen.**
+§ 100. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
+- a) in der Krankenversicherung, wenn die Voraussetzungen für den Anspruch weggefallen sind;
+- b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung der renten(pensions)berechtigten Witwe [des renten(pensions)berechtigten Witwers], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten (-pensionen), Geschwisterrenten und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
+- c) in der Pensionsversicherung überdies in den Fällen des § 310; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages nach § 308 Abs. 1 dieses Bundesgesetzes, nach § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
+(2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz; § 275 Abs. 2 erster Satz und § 277 Abs. 3 erster Satz bleiben hievon unberührt. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12093565","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -3758,7 +3794,7 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR12093780","since":"1996-09-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 264","id":"NOR12113101","since":"1997-01-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -7001,7 +7037,7 @@ nicht anzuwenden.
 (2) Auf Grund des § 502 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung der 44. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 609/1987, nachentrichtete Beiträge sind vom zuständigen Sozialversicherungsträger von Amts wegen rückzuerstatten, sofern der Versicherte als Pflichtbeitragszeiten geltende Zeiten gemäß § 502 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nachweist.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161115","since":"1991-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12160980","since":"1958-01-01"} -->
 
 **Artikel III**
 **Stützbeträge aus dem Ausgleichsfonds der Krankenversicherungsträger**
@@ -7011,7 +7047,7 @@ nicht anzuwenden.
 (3) Von der Zuführung der Mittel an die Rücklage gemäß § 447a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes sind in den Geschäftsjahren 1992 bis 1994 jeweils drei Viertel einer gesonderten Rücklage zuzuführen. Diese Rücklage ist ausschließlich für die Stützbeträge gemäß Abs. 1 zu verwenden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161116","since":"1996-01-01","amended_by":"BGBl. Nr. 853/1995"} -->
+<!-- {"label":"Art. 4","id":"NOR12160979","since":"1958-01-01"} -->
 
 **Artikel IV**
 **Jahresausgleichszahlung an Rechtsträger von Krankenanstalten**
