@@ -12,6 +12,64 @@ language_status: "official"
 
 # Teilpensionsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12112855","since":"2001-01-01"} -->
+
+**Artikel 13**
+**Bundesgesetz über das Zusammentreffen von öffentlich-rechtlichen**
+Pensionsansprüchen mit Erwerbseinkommen (Teilpensionsgesetz)
+**1. Abschnitt**
+**Begriffsbestimmungen**
+§ 1. In diesem Bundesgesetz bedeuten die Begriffe
+- 1. Pension: jede wiederkehrende Leistung, die
+  - a) Beamtinnen oder Beamten des Ruhestandes auf Grund eines öffentlich-rechtlichen Dienstverhältnisses zum Bund oder zu Fonds, Stiftungen oder Anstalten, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind oder
+  - b) Bundestheaterbediensteten auf Grund des Bundestheater-Pensionsgesetzes, BGBl. Nr. 159/1958,
+gebührt;
+- 2. Vollpension: Pension in ungekürzter Höhe vor Anwendung des § 2;
+- 3. Pensionistin oder Pensionist: Person, die Anspruch auf eine oder mehrere Pensionen hat;
+- 4. Erwerbseinkommen:
+  - a) das Entgelt aus einer unselbständigen Erwerbstätigkeit,
+  - b) das Einkommen aus einer selbständigen Erwerbstätigkeit, ausgenommen Ansprüche aus der Verwertung von Urheberrechten, sowie
+  - c) die Bezüge der
+    - aa) im § 1 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997,
+    - bb) im § 1 Abs. 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
+    - cc) in auf Grund des § 1 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre ergehenden landesgesetzlichen Vorschriften oder
+    - dd) in § 10 Abs. 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre
+genannten Organe oder Funktionäre,
+wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, übersteigt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12112857","since":"2001-01-01"} -->
+
+**Berechnung der Pension und des Erwerbseinkommens**
+§ 3. (1) Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Sonderzahlungen), zählen nicht zur Vollpension.
+(2) Als Erwerbseinkommen aus selbständiger Erwerbstätigkeit gilt für jeden Kalendermonat ein Zwölftel des im selben Kalenderjahr aus dieser Tätigkeit erzielten Einkommens. Solange das Jahreseinkommen nicht feststeht, ist vorläufig das letzte feststehende Erwerbseinkommen heranzuziehen. Wird eine selbständige Erwerbstätigkeit neu aufgenommen, so ist der Berechnung der Teilpension vorläufig ein monatliches Erwerbseinkommen von 10 000 S zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit ausübt, nicht glaubhaft macht, daß im betreffenden Kalenderjahr voraussichtlich kein Einkommen aus der selbständigen Erwerbstätigkeit erzielt werden wird.
+(3) Als Einkommen aus unselbständiger Erwerbstätigkeit gilt das aus dieser Tätigkeit gebührende Entgelt. Bezüge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), zählen nicht zum Einkommen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12112858","since":"2001-01-01"} -->
+
+**Meldepflicht**
+§ 4. Jede Erwerbstätigkeit ist der Pensionsbehörde (pensionsauszahlenden Stelle) binnen 14 Tagen nach ihrer Aufnahme zu melden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12112859","since":"2001-01-01"} -->
+
+**Anpassung der Betragsgrenzen**
+§ 5. Die im § 2 genannten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12112861","since":"2001-01-01"} -->
+
+**Verweisung auf andere Bundesgesetze**
+§ 7. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12112862","since":"2001-01-01"} -->
+
+**Vollziehung**
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich einer Bundesministerin oder eines Bundesministers betreffen, diese Bundesministerin oder dieser Bundesminister betraut.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40014026","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
