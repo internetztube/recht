@@ -275,11 +275,11 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 (3) Nach einer gemäß Absatz 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR12006072","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
+<!-- {"label":"Art. 30","id":"NOR12006974","since":"1969-07-30","amended_by":"BGBl. Nr. 269/1969"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
-(3) Die Ernennung der Angestellten der Kanzlei des Präsidenten des Nationalrates steht dem Präsidenten des Nationalrates zu.
+(3) Die Ernennung der Angestellten der Kanzlei des Präsidenten des Nationalrates steht dem Präsidenten des Nationalrates zu. Ihm kommen auch alle übrigen Befugnisse in Personalangelegenheiten der Angestellten seiner Kanzlei zu; er ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR12002705","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
