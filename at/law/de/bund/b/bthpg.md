@@ -617,6 +617,18 @@ __________________________________________
 (5) Die Gesamtpension des unter diesen Abschnitt fallenden Bundestheaterbediensteten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
 (6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen anrechenbaren Dienstzeit an der gesamten anrechenbaren Dienstzeit nach § 7 weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR40115938","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+
+**Anwendung des APG**
+§20. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für jeden Bundestheaterbediensteten ein Pensionskonto unter Anwendung des Abschnitts 3 APG eingerichtet und geführt.
+(2) Die Einrichtung und Führung des Pensionskontos für die Zeit ab 1.Jänner 2005 obliegt der Bundestheater-Holding GmbH.
+(3) Die Abschnitte3 und 4 des APG sind mit folgenden Maßgaben anzuwenden:
+- 1. §11 Z1 APG ist mit der Maßgabe anzuwenden, dass anstelle der dort genannten Beitragsgrundlagensumme die Bemessungsgrundlage für den Pensionsbeitrag bis zur monatlichen Höchstbeitragsgrundlage nach §45ASVG zu erfassen ist. Die Zuordnung einer Bemessungsgrundlage zu einem Kalendermonat richtet sich danach, für welchen Zeitraum die ihr zugrunde liegende Geldleistung gebührt.
+- 2. §11 Z2 APG ist mit der Maßgabe anzuwenden, dass die Beitragsgrundlagensumme lediglich für Zeiten nach §8 Abs.1 Z2 lit.d, e und g ASVG zu erfassen ist. §8 Abs.1a Z1 ASVG ist nicht anzuwenden. Die in §52 ASVG (§27e GSVG, §24e BSVG) für diese Zeiten vorgesehenen Beiträge sind - rückwirkend ab 1.Jänner 2005 - an die Bundesministerin oder den Bundesminister für Finanzen zu überweisen.
+- 3. §11 Z3 APG ist nicht anzuwenden.
+- 4. Die den Beitragsleistungen der Bundestheaterbediensteten entsprechenden Teilbeiträge sind ab 1.Jänner 2005 im Pensionskonto erhöht um einen Dienstgeberbeitrag im Ausmaß des für den jeweiligen Zeitraum in der gesetzlichen Pensionsversicherung geltenden Prozentsatzes der Beitragsgrundlage auszuweisen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40058776","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
