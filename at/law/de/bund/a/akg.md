@@ -338,11 +338,11 @@ language_status: "official"
 (6) Die Arbeitgeber sind verpflichtet, der Arbeiterkammer, dem Sozialversicherungsträger und der Wahlbehörde die in Abs. 3 Z 1 und 2 bezeichneten personenbezogenen Daten zu übermitteln.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12105806","since":"1992-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR12108737","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Erfassung der wahlberechtigten Arbeitslosen**
-§ 34. (1) Wahlberechtigte Kammerzugehörige, die am Stichtag arbeitslos sind und bei den Stellen der Arbeitsmarktverwaltung als arbeitssuchend geführt werden, sind vom Wahlbüro in die Wählerliste des Wahlsprengels aufzunehmen, in dem ihr Wohnsitz liegt.
-(2) Die Erfassung der wahlberechtigten Arbeitslosen hat auf Antrag der Arbeiterkammer durch die Dienststellen der Arbeitsmarktverwaltung zu erfolgen.
+§ 34. (1) Wahlberechtigte Kammerzugehörige, die am Stichtag arbeitslos sind und beim Arbeitsmarktservice als arbeitssuchend geführt werden, sind vom Wahlbüro in die Wählerliste des Wahlsprengels aufzunehmen, in dem ihr Wohnsitz liegt.
+(2) Die Erfassung der wahlberechtigten Arbeitslosen hat auf Antrag der Arbeiterkammer durch das Arbeitsmarktservice zu erfolgen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12105807","since":"1992-01-01"} -->
