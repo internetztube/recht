@@ -66,12 +66,12 @@ Artikel I
 § 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 3 § 10
-<!-- {"label":"Art. 3 § 10","id":"NOR40010277","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"Art. 3 § 10","id":"NOR40035095","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-§ 10. (1) Mit der Vollziehung der §§ 1 bis 3 und 6 Z 1 ist der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport betraut.
-(2) Mit der Vollziehung der §§ 4 und 5 ist der Bundesminister für Wirtschaft und Arbeit betraut.
-(3) Mit der Vollziehung des § 6 Z 2 ist, soweit die Vollziehung nicht den Ländern obliegt, der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur, soweit es sich jedoch um Dienstverhältnisse handelt, die eine Tätigkeit an land- und forstwirtschaftlichen Berufs- oder anderen Fachschulen betreffen, im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-(4) Mit der Vollziehung der §§ 7 und 8 ist der Bundesminister für Finanzen betraut.
+§10. (1) Mit der Vollziehung der §§1 bis 3 und 6 Z1 ist der Bundesminister für Wirtschaft und Arbeit betraut.
+(2) Mit der Vollziehung der §§4 und 5 ist der Bundesminister für Wirtschaft und Arbeit betraut.
+(3) Mit der Vollziehung des §6 Z2 ist, soweit die Vollziehung nicht den Ländern obliegt, der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur, soweit es sich jedoch um Dienstverhältnisse handelt, die eine Tätigkeit an land- und forstwirtschaftlichen Berufs- oder anderen Fachschulen betreffen, im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+(4) Mit der Vollziehung der §§7 und 8 ist der Bundesminister für Finanzen betraut.
 
 ## Art. 3 § 11
 <!-- {"label":"Art. 3 § 11","id":"NOR40010278","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
