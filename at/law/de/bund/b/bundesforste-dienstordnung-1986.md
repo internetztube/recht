@@ -702,10 +702,16 @@ Karenzurlaub
 § 56. (1) Dem Bediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
 (3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Bediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die Generaldirektion verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Für die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als sechs Monate dauern soll, ausgenommen er soll im Anschluß an einen Karenzurlaub gemäß § 15 Abs. 1 des Mutterschutzgesetzes 1979 gewährt werden, sowie für eine Verfügung gemäß Abs. 3 ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich. (BGBl. Nr. 563/1979, Art. I Z 9; BGBl. Nr. 549/1984, Art. II Z 9)
-(5) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam. (BGBl. Nr. 679/1978, Art. I Z 8)
-(6) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam. (BGBl. Nr. 307/1981, Art. III Z 2)
-(BGBl. Nr. 384/1977, Art. I Z 3)
+(4) Für
+- 1. die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als sechs Monate dauern soll, und
+- 2. eine Verfügung gemäß Abs. 3
+ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich.
+(5) Im Fall des Abs. 4 Z 1 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub für die Betreuung eines noch nicht schulpflichtigen
+- 1. eigenen Kindes oder
+- 2. Wahl- oder Pflegekindes
+des Bediensteten gewährt wird und nicht vor Ablauf eines Jahres nach der Geburt des Kindes beginnt.
+(6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12102127","since":"1986-06-12"} -->
@@ -834,15 +840,18 @@ Abfertigung
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
 - 8. wenn das Dienstverhältnis gemäß § 62 Abs. 1 Z 3 oder 4 endet;
 - 9. wenn innerhalb der im § 83 Abs. 3 und 4 festgesetzten Fristen der Anspruch auf Leistungen nach Abschnitt VII geltend gemacht wird.
-(3) Abweichend vom Abs. 2 Z 3 gebührt eine Abfertigung auch dann,
-- 1. wenn eine weibliche Bedienstete innerhalb von sechs Monaten,
-  - a) nachdem sie sich verehelicht oder ein lebendes Kind geboren hat, oder
-  - b) nach der Annahme eines Kindes, das das erste Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15 Abs. 5 Z 1 des Mutterschutzgesetzes 1979) oder nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 5 Z 2 des Mutterschutzgesetzes 1979),
-das Dienstverhältnis kündigt,
-- 2. wenn das Dienstverhältnis
+(3) Abweichend vom Abs. 2 gebührt eine Abfertigung
+- 1. einem Bediensteten, wenn
+  - a) er verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt,
+  - b) er innerhalb von sechs Monaten nach der Geburt
+    - aa) eines eigenen Kindes,
+    - bb) eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes oder
+    - cc) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das im Zeitpunkt des Ausscheidens noch lebt, seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt,
+- 2. einem Bediensteten, wenn das Dienstverhältnis
   - a) bei Männern nach Vollendung des 65. Lebensjahres, bei Frauen nach Vollendung des 60. Lebensjahres oder
   - b) wegen Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung
 durch den Dienstnehmer gekündigt wird und das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat.
+Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 1 lit. b kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 lit. a der Anspruch des älteren Ehegatten, in den Fällen der Z 1 lit. b der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
@@ -860,7 +869,7 @@ gebührenden Monatsbezuges.
 - 3. wenn der Bedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
 Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
 (6) Wird das Dienstverhältnis durch den Tod des Bediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt, wenn das Dienstverhältnis noch nicht drei Jahre gedauert hat, das Einfache des dem Bediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges, in allen anderen Fällen die Hälfte der Abfertigung. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
-(7) Wird eine weibliche Bedienstete, die gemäß Abs. 3 Z 1 das Dienstverhältnis gekündigt hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat sie dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß Abs. 3 Z 1 erhaltene Abfertigung zurückzuerstatten.
+(7) Wird ein Bediensteter, der gemäß Abs. 3 Z 1 lit. a gekündigt oder der gemäß Abs. 3 Z 1 lit. b seinen vorzeitigen Austritt erklärt hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß Abs. 3 Z 1 lit. a oder b erhaltene Abfertigung zurückzuerstatten.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12102138","since":"1986-06-12"} -->
@@ -989,11 +998,11 @@ Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
 Beitrag
 § 81. (1) Der Bedienstete hat vom Tage des Dienstantrittes, frühestens jedoch vom Tage der Vollendung des 18. Lebensjahres an, neben seinem Beitrag zur gesetzlichen Pensionsversicherung einen zusätzlichen Beitrag sowie einen Beitrag von jeder Sonderzahlung zu entrichten. Hat der Bedienstete auf Grund eines Verzichtes keine Anwartschaft auf Leistungen nach diesem Abschnitt, so hat er keine Beiträge zu leisten.
 (2) Die Beitragsgrundlage bildet das Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage, Ergänzungszulage, Teuerungszulage und allfällige im Sinne des Nebengebührenzulagengesetzes anspruchsbegründende Nebengebühren.
-(3) Der monatliche Beitrag beträgt 0,39 vH der Beitragsgrundlage nach Abs. 2 bis zur Höhe der jeweiligen Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung und 9,75 vH des diese Höchstbeitragsgrundlage übersteigenden Teiles. Der Beitrag von der Sonderzahlung beträgt die Hälfte des sich unter Außerachtlassung der Nebengebühren ergebenden monatlichen Beitrages.
+(3) Der monatliche Beitrag beträgt 0,40 vH der Beitragsgrundlage nach Abs. 2 bis zur Höhe der jeweiligen Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung und 10,0 vH des diese Höchstbeitragsgrundlage übersteigenden Teiles. Der Beitrag von der Sonderzahlung beträgt die Hälfte des sich unter Außerachtlassung der Nebengebühren ergebenden monatlichen Beitrages.
 (4) Eine Minderung auf Grund des § 40 wirkt sich auf die Höhe der Beitragsleistung nicht aus.
 (5) Die Beiträge sind im Abzugswege einzubehalten. Die Art der Beitragsentrichtung in den Fällen des § 76 Abs. 4 und 6 kann mit den Bediensteten vereinbart werden.
 (6) Für Zeiten, in denen der Bedienstete wegen
-- 1. Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 oder
+- 1. Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG oder
 - 2. Präsenz- oder Zivildienst
 keinen Anspruch auf Bezüge hat, ist kein Beitrag zu entrichten.
 (7) Rechtmäßig entrichtete Beiträge sind nicht zurückzuzahlen.
@@ -1222,6 +1231,12 @@ I Schilling
 
 § 95a. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 (2) Abs. 1 gilt nicht für die im § 44 Abs. 1 Z 4 und im Abschnitt VIII enthaltenen Zitierungen, ebenso nicht für das im § 71 Abs. 2 Z 4 zitierte Bundesgesetz BGBl. Nr. 202/1949.
+
+## § 95c
+<!-- {"label":"§ 95c","id":"NOR12104275","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+
+Übergangsbestimmung zu § 67
+§ 95c. Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12102166","since":"1986-06-12"} -->
