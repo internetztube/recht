@@ -372,6 +372,18 @@ begeht eine Standespflichtverletzung.
 
 § 185. Die Vorschriften dieses Hauptstückes sind sinngemäß auch auf die in dem Verzeichnis der Notariatskandidaten eingetragenen Notariatskandidaten anzuwenden.
 
+## § 186
+<!-- {"label":"§ 186","id":"NOR40015865","since":"1988-01-01","amended_by":"BGBl. Nr. 522/1987"} -->
+
+**XI. Hauptstück**
+**Strafbestimmungen**
+§ 186. Wer die Berufsbezeichnung Notar unberechtigt führt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 30 000 S zu bestrafen, es sei denn, daß die Tat zugleich den Tatbestand einer gerichtlich strafbaren Handlung bildet.
+
+## § 187
+<!-- {"label":"§ 187","id":"NOR40015866","since":"1988-01-01","amended_by":"BGBl. Nr. 522/1987"} -->
+
+§ 187. Im Verwaltungsstrafverfahren nach § 186 sowie in einem Verfahren wegen Winkelschreiberei hat die Notariatskammer, in deren Sprengel die zur Verfolgung zuständige Behörde ihren Sitz hat, Parteistellung einschließlich der Rechtsmittelbefugnis und des Rechtes auf Erhebung der Verwaltungsgerichtshofbeschwerde gemäß Art. 131 B-VG.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40015640","since":"1871-09-14"} -->
 
