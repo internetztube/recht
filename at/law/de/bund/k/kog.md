@@ -59,7 +59,7 @@ language_status: "official"
 (7) Die Einberufung des Rundfunkbeirats erfolgt durch den Leiter der KommAustria.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40017142","since":"2001-04-01"} -->
+<!-- {"label":"§ 5","id":"NOR40042837","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Geschäftsapparat**
 § 5. (1) Zur administrativen Unterstützung der KommAustria und der Telekom-Control-Kommission wird eine Gesellschaft mit beschränkter Haftung gegründet. Der Sitz der Gesellschaft ist Wien. Die Gesellschaft ist nicht gewinnorientiert. Die Gesellschaft führt die Firma “Rundfunk und Telekom Regulierungs-GmbH” (RTR-GmbH). Die Gesellschaft hat zwei Geschäftsführer, einen Geschäftsführer für den Fachbereich Rundfunk und einen Geschäftsführer für den Fachbereich Telekommunikation. Der Geschäftsführer für den Rundfunkbereich wird vom Bundeskanzler und der Geschäftsführer für den Telekommunikationsbereich vom Bundesminister für Verkehr, Innovation und Technologie bestellt. Die Gesellschaft wird in den fachlichen Angegelegenheiten dieser Bereiche vom zuständigen Geschäftsführer allein geleitet, in den übrigen Angelegenheiten von beiden Geschäftsführern gemeinsam. Allfällige Kapitalerhöhungen sind im Einvernehmen zwischen dem Bundeskanzler, dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen vorzunehmen. Die Anteile der Gesellschaft sind zu hundert Prozent dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundeskanzler im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie.
@@ -69,7 +69,8 @@ language_status: "official"
 - 2. Wahrnehmung der Aufgaben nach dem Signaturgesetz, BGBl. I Nr. 190/1999,
 - 3. Wahrnehmung der Aufgaben des Geschäftsapparates der KommAustria,
 - 4. Durchführung von Verfahren der Streitschlichtung (§ 8),
-- 5. Aufbau und Führung eines Kompetenzzentrums insbesondere für Fragen der Konvergenz von Medien und Telekommunikation.
+- 5. Aufbau und Führung eines Kompetenzzentrums insbesondere für Fragen der Konvergenz von Medien und Telekommunikation,
+- 6. Verwaltung und Vergabe der Mittel aus dem Digitalisierungsfonds (§§ 9a bis 9e) und aus dem Fernsehfilmförderungsfonds (§§ 9f bis 9h).
 (4) Die RTR-GmbH hat alle Vorkehrungen zu treffen, um ihre Aufgaben erfüllen zu können und der KommAustria sowie der Telekom-Control-Kommission die Erfüllung von deren Aufgaben zu ermöglichen.
 (5) Die RTR-GmbH ist als Arbeitgeber kollektivvertragsfähig.
 (6) Die RTR-GmbH ist von der Körperschaftsteuer befreit.
@@ -110,6 +111,101 @@ language_status: "official"
 **Kompetenzzentrum**
 § 9. (1) Die RTR-GmbH erfüllt im Rahmen der ihr zur Verfügung stehenden finanziellen Mittel unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit die Aufgabe eines Kompetenzzentrums für Angelegenheiten der Branchen audiovisuelle Medien und Telekommunikation.
 (2) Die RTR-GmbH hat dabei die Durchführung wissenschaftlicher Analysen zu Angelegenheiten, die mit den Aufgaben der von ihr unterstützten Regulierungsbehörden in Zusammenhang stehen, insbesondere über Fragen der Frequenzplanung und Frequenzoptimierung, über die Qualität, den Preis, das Kundenservice und den Zugang zu Diensten, über den Einsatz neuer Technologien und Dienste sowie über die Marktverhältnisse, zu veranlassen und durch geeignete Maßnahmen für die Zurverfügungstellung von Informationen für die Öffentlichkeit zu sorgen.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40042838","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Digitalisierungsfonds, Ziele, Aufbringung der Mittel**
+§ 9a. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards im Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 7,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Digitalisierungsfonds” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
+(2) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen des Abs. 1 und der §§ 9b bis 9e in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40042839","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Verwendung der Mittel**
+§ 9b. Die Mittel gemäß § 9a können insbesondere für folgende Zwecke verwendet werden:
+- 1. Durchführung wissenschaftlicher Studien und Analysen zu technischen, wirtschaftlichen programmbezogenen und konsumentenorientierten Fragen im Zusammenhang mit der Einführung der digitalen Übertragung von Rundfunkprogrammen;
+- 2. Förderung von Pilotversuchen und Forschungsvorhaben zur digitalen Übertragung von Rundfunkprogrammen;
+- 3. Entwicklung von Programmen und Zusatzdiensten wie insbesondere Elektronische Programmführer, Navigatoren, interaktive und mobile Anwendungen, die den programmlichen und interaktiven Zusatznutzen der digitalen Übertragung deutlich machen und über herkömmliche Rundfunkanwendungen hinausgehen;
+- 4. Maßnahmen, die der öffentlichen Information über die digitale Übertragung von Rundfunkprogrammen dienen;
+- 5. Planung und Errichtung der terrestrischen Senderinfrastruktur zur Übertragung digitaler Rundfunkprogramme unter Berücksichtigung einer entsprechenden Optimierung des Sendernetzes und der Erreichung eines angemessenen Versorgungsgrades der ländlichen Regionen;
+- 6. Förderung der Anschaffung der für den Empfang digital übertragener Rundfunkprogramme erforderlichen Endgeräte;
+- 7. Förderungen für Rundfunkveranstalter zur Erleichterung des Umstiegs von analoger auf digitale Übertragung;
+- 8. Maßnahmen zur Schaffung finanzieller Anreize für Konsumenten, die frühzeitig auf den digitalen terrestrischen Empfang von Rundfunkprogrammen umsteigen;
+- 9. Finanzierung des Aufwandes der KommAustria und der RTR-GmbH zur Erstellung und Umsetzung des Digitalisierungskonzepts (§ 21 PrTV-G).
+
+## § 9c
+<!-- {"label":"§ 9c","id":"NOR40042840","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Richtlinien über die Gewährung von Mitteln**
+§ 9c. (1) Die RTR-GmbH hat als Grundlage für die Vergabe von Förderungen Richtlinien zu erstellen, die in geeigneter Weise bekannt zu machen sind. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über:
+- 1. Gegenstand der Förderung bzw. Mittelvergabe;
+- 2. förderbare Kosten;
+- 3. persönliche und sachliche Voraussetzungen (Qualifikationen) für die Gewährung von Mitteln;
+- 4. Ausmaß und Art der Förderung;
+- 5. Verfahren
+  - a) Ansuchen (Art, Inhalt, Ausstattung der Unterlagen, Sicherstellungen),
+  - b) Auszahlungsmodus,
+  - c) Berichtslegung (Kontrollrechte), Abrechnung, Endüberprüfung,
+  - d) Einstellung und Rückforderung der Förderung;
+- 6. Vertragsmodalitäten (Förderungsverträge, Werkverträge, Dienstverträge).
+(2) Die Vergabe der Mittel erfolgt durch die RTR-GmbH nach Maßgabe der Richtlinien und im Einklang mit dem gemäß § 21 PrTV-G zu erstellenden Digitalisierungskonzept. Vor der Vergabe ist auch der KommAustria Gelegenheit zur Stellungnahme zu geben. Bei der Verwendung der Mittel ist auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Bedacht zu nehmen. Die Geschäfte sind mit der Sorgfalt eines ordentlichen Kaufmanns zu führen.
+(3) Auf die Gewährung von Förderungen aus dem Digitalisierungsfonds besteht kein Rechtsanspruch. Die Höhe der Förderungsmittel für einzelne eingereichte Projekte ist in den Richtlinien unter Bedachtnahme auf die Zielsetzungen dieses Bundesgesetzes pauschaliert oder in Beitragssätzen von höchstens 50% der Kosten festzulegen. Eine Kumulierung mit anderen Förderungen aus Bundesmitteln ist ausgeschlossen.
+(4) Über die Verwendung der Mittel ist von der RTR-GmbH jährlich bis 30. März des folgenden Jahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Der Bundeskanzler kann jederzeit die widmungsgemäße Verwendung der Mittel überprüfen und Auskünfte über die Mittelvergabe sowie Berichte dazu verlangen. Der Bericht der RTR-GmbH ist jährlich vom Bundeskanzler dem Nationalrat vorzulegen.
+(5) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
+
+## § 9d
+<!-- {"label":"§ 9d","id":"NOR40042841","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Allgemeine Voraussetzungen für die Gewährung von Förderungen**
+§ 9d. (1) Die Gewährung von Mitteln aus dem Fonds setzt voraus, dass
+- 1. die Maßnahme den Anforderungen der Richtlinien entspricht,
+- 2. die Finanzierung des zu fördernden Projekts unter Berücksichtigung anderer Zuschüsse und Finanzierungen sichergestellt ist,
+- 3. im Fall der Finanzierung von Studien nach § 9b Z 1 und im Fall von Förderungen nach Z 2 und 3 die Ergebnisse der Studien, Pilotversuche, Forschungsvorhaben und Programmentwicklungen der Öffentlichkeit zugänglich gemacht werden, soweit dem nicht berechtigte Interessen des Förderungswerbers entgegenstehen.
+(2) Über zugesagte Mittel kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise verfügt werden.
+(3) Der Förderungswerber hat regelmäßig über den Verlauf des Projekts zu berichten. Die Richtlinien können Einschränkungen oder Erweiterungen dieser Berichtspflicht auf bestimmte Fälle, in denen die Förderung eine bestimmte Höhe oder das Projekt eine bestimmte Zeitdauer über- oder unterschreiten, vorsehen.
+(4) Die RTR-GmbH kann die Gewährung von Mitteln von weiteren Nachweisen und fachlichen Voraussetzungen abhängig machen. Derartige Nachweise und Voraussetzungen sind in den Richtlinien näher auszuführen. Die Richtlinien haben ferner nähere Bestimmungen über allfällige Anforderungen an den Sitz oder Wohnsitz von Förderungswerbern im Inland oder in einer Vertragspartei des Abkommens über den EWR zu enthalten.
+(5) Förderungen sind an den Nachweis der widmungsgemäßen und der die Grundsätze sparsamer und zweckmäßiger Wirtschaftsführung beachtenden Verwendung zu binden. Die Verwendung kann von der RTR-GmbH laufend überprüft werden. Der RTR-GmbH sind hiezu die erforderlichen Unterlagen vorzulegen und die entsprechenden Auskünfte zu erteilen.
+
+## § 9e
+<!-- {"label":"§ 9e","id":"NOR40042842","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Besondere Voraussetzungen**
+§ 9e. In den Richtlinien können für die einzelnen Verwendungszwecke besondere Voraussetzungen wie insbesondere bestimmte Nachweise über das Vorliegen besonderer Erfahrungen, Befugnisse oder Fähigkeiten für die Gewährung von Mitteln oder ein Mindestmaß für den Eigenanteil festgelegt werden.
+
+## § 9f
+<!-- {"label":"§ 9f","id":"NOR40042843","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Fernsehfilmförderungsfonds, Ziele, Aufbringung der Mittel**
+§ 9f. (1) Zur Unterstützung der Produktion von Fernsehfilmen, -serien und -dokumentationen sind der RTR-GmbH jährlich 7,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen.
+(2) Die Mittel gemäß Abs. 1 sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fernsehfilmförderungsfonds” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk für die Förderung der Herstellung von Fernsehproduktionen nach Maßgabe der folgenden Bestimmungen zu verwenden.
+(3) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen der Abs. 1 und 2 und der §§ 9g sowie 9h in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den für die Zwecke der Fernsehproduktion zur Verfügung stehenden Mitteln sind auch der Personal- und Sachaufwand der RTR-GmbH für die Besorgung der Geschäfte nach den §§ 9f bis 9h zu bestreiten.
+
+## § 9g
+<!-- {"label":"§ 9g","id":"NOR40042844","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Besondere Bestimmungen für die Richtlinien zur Fernsehfilmförderung**
+§ 9g. (1) Für die Gewährung von Förderungen und die Erstellung von Richtlinien gelten die § 9c mit der Maßgabe, dass das Stellungnahmerecht der KommAustria entfällt, § 9d sowie § 9e sinngemäß, soweit nicht im Folgenden Abweichendes bestimmt wird.
+(2) Die Förderungen sind in Form nicht rückzahlbarer Zuschüsse für Projekte unabhängiger Produzenten zur Verfügung zu stellen. Die Richtlinien haben auf Grund von Kriterien wie insbesondere der Eigentumsverhältnisse an der Produktionsgesellschaft, der Kontrolle der Produktion, dem Umfang der ein und demselben Fernsehveranstalter gelieferten Programme und dem Eigentum an Verwertungsrechten festzulegen, unter welchen Voraussetzungen ein Produzent als von Rundfunkveranstaltern unabhängig anzusehen ist. Ein Produzent gilt insbesondere dann nicht als unabhängig, wenn eine Mehrheitsbeteiligung eines Fernsehveranstalters am Produktionsunternehmen vorliegt. Eine Mehrheitsbeteiligung liegt jedenfalls dann vor, wenn ein einzelner Fernsehveranstalter (über direkte oder indirekte Beteiligungen) mehr als 25% der Anteile oder Stimmrechte hält oder wenn zwei oder mehrere Fernsehveranstalter zusammen mehr als 50% der Anteile oder Stimmrechte halten.
+(3) Die Richtlinien haben besondere Bedingungen für die Gewährung von Förderungen festzulegen, indem sie insbesondere Anforderungen an Förderungswerber, Pflichten des Förderungsempfängers, die konkrete Verwendung der Förderung, die maximale Förderungshöhe getrennt nach den Kategorien Fernsehfilm, -serie und -dokumentation, einen erforderlichen Eigenanteil, Zeitpunkt und Form der Auszahlung näher regeln. Von der Förderung sind jedenfalls Industrie-, Image- oder Werbefilme ausgenommen. In den Richtlinien können für die Gewährung von Förderungen auch Bedingungen hinsichtlich einer Mindestlänge des zu fördernden Films festgelegt werden.
+(4) Förderungen nach diesen Bestimmungen können mit Förderungen anderer Institutionen oder Gebietskörperschaften (ausgenommen Förderungen von anderer Seite aus Bundesmitteln) kumuliert werden.
+(5) Die Richtlinien haben nähere Regelungen über die Voraussetzungen und das Ausmaß der Förderung für Gemeinschaftsproduktionen (Koproduktionen), wie insbesondere über die Mindestanzahl der an einer Produktion finanziell beteiligten (natürlichen oder juristischen) Personen zu enthalten. In die Richtlinien können auch Bestimmungen aufgenommen werden, die die Gewährung einer Förderung davon abhängig machen, dass ein bestimmter Anteil der Arbeiten im Inland durchgeführt werden muss. Derartige Bedingungen dürfen nur für maximal 80% des Produktionsbudgets eines geförderten Werks vorgesehen werden. Die Höhe der Förderung kann maximal 20% des Produktionsbudgets betragen.
+(6) Der nach Abs. 1 in Verbindung mit § 9c Abs. 4 zu erstellende Bericht der RTR-GmbH hat auch Daten über die Entwicklung im Bereich der Fernsehfilmproduktion zu enthalten.
+
+## § 9h
+<!-- {"label":"§ 9h","id":"NOR40042845","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Fachbeirat**
+§ 9h. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus dem Fonds an Förderungswerber und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
+(2) Dem Fachbeirat obliegt es, eine Stellungnahme zu den eingereichten Vorhaben im Hinblick auf die Förderungswürdigkeit abzugeben. Zu diesem Zweck kann der Fachbeirat jederzeit den Förderungswerber anhören. Der Fachbeirat hat eine begründete schriftliche Stellungnahme abzugeben.
+(3) Der Fachbeirat besteht aus fünf fachkundigen Mitgliedern, die vom Bundeskanzler für die Dauer von drei Jahren ernannt werden. Die Mitglieder haben fachkundige Personen aus dem Filmwesen zu sein und über mehrjährige einschlägige Praxis zu verfügen. Sie sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
+(4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind aus den unter dem Titel Fernsehfilmförderungsfonds zur Verfügung stehenden Mitteln zu bestreiten.
+(5) Der Fachbeirat hat aus seiner Mitte einen Vorsitzenden zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens drei Mitgliedern mit einfacher Mehrheit gefasst. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
+(6) Die Funktionsperiode der Mitglieder endet
+- 1. durch Zeitablauf,
+- 2. durch Tod,
+- 3. durch Abberufung,
+- 4. durch Verzicht auf die Funktion.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40063562","since":"2003-08-20","amended_by":"BGBl. I Nr. 21/2005"} -->
@@ -198,7 +294,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 136/2003)
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40017155","since":"2001-04-01"} -->
+<!-- {"label":"§ 18","id":"NOR40042850","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Vollziehung**
-§ 18. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung des § 5 Abs. 2 obliegt dem Bundesminister für Finanzen.
+§ 18. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung des § 5 Abs. 2, des § 9a Abs. 1 erster Satz und des § 9f Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
