@@ -33,34 +33,34 @@ language_status: "official"
 - 4. die Förderung des wissenschaftlichen Nachwuchses, insbesondere die Erhöhung des Frauenanteils im Bereich des universitären und außeruniversitären wissenschaftlichen Nachwuchses.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40009340","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40053695","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
 **B. Berichtswesen**
-§ 6. Jeder Bundesminister, der Mittel für die Errichtung und den Ausbau einer wissenschaftlichen Einrichtung, die ein vom Bund verschiedener Rechtsträger ist, oder zur Durchführung von Einzelforschungsvorhaben zur Verfügung stellt oder nachgeordnete Dienststellen seines Ressorts mit der dauernden oder zeitweiligen Durchführung wissenschaftlicher Arbeiten betraut oder für diese Zwecke nachgeordnete Dienststellen einrichtet, hat dem Bundesminister für Wissenschaft und Forschung darüber unverzüglich zu berichten, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
+§ 6. Jede Bundesministerin oder jeder Bundesminister, die oder der Mittel für die Errichtung und den Ausbau einer wissenschaftlichen Einrichtung, die ein vom Bund verschiedener Rechtsträger ist, oder zur Durchführung von Einzelforschungsvorhaben zur Verfügung stellt oder nachgeordnete Dienststellen ihres oder seines Ressorts mit der dauernden oder zeitweiligen Durchführung wissenschaftlicher Arbeiten betraut oder für diese Zwecke nachgeordnete Dienststellen einrichtet, hat der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur darüber unverzüglich zu berichten, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12120707","since":"1981-07-25"} -->
+<!-- {"label":"§ 7","id":"NOR40053696","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-§ 7. Jeder Bundesminister hat vorzusorgen, daß von nachgeordneten Dienststellen seines Bereiches, die mit der Durchführung wissenschaftlicher Arbeiten betraut sind, sowie von Rechtsträgern, die im Rahmen seines Zuständigkeitsbereiches Mittel zu der Durchführung wissenschaftlicher Arbeiten erhalten, ein jährlicher Bericht vorgelegt wird. Diese Berichte haben die wissenschaftlichen Tätigkeiten und Ergebnisse, die Finanzierung, die Personalsituation, die apparative und räumliche Ausstattung sowie allfällige Bedarfsanalysen, hinsichtlich von vom Bund verschiedenen Rechtsträgern nur, soweit diese Angaben im Zusammenhang mit der vom Bund zur Verfügung gestellten Finanzierung stehen, zu enthalten und sind vom zuständigen Bundesminister dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
+§ 7. Jede Bundesministerin oder jeder Bundesminister hat vorzusorgen, dass von nachgeordneten Dienststellen ihres oder seines Bereiches, die mit der Durchführung wissenschaftlicher Arbeiten betraut sind, sowie von Rechtsträgern, die im Rahmen ihres oder seines Zuständigkeitsbereiches Mittel zu der Durchführung wissenschaftlicher Arbeiten erhalten, ein jährlicher Bericht vorgelegt wird. Diese Berichte haben die wissenschaftlichen Tätigkeiten und Ergebnisse, die Finanzierung, die Personalsituation, die apparative und räumliche Ausstattung sowie allfällige Bedarfsanalysen, hinsichtlich von vom Bund verschiedenen Rechtsträgern nur, soweit diese Angaben im Zusammenhang mit der vom Bund zur Verfügung gestellten Finanzierung stehen, zu enthalten und sind von der zuständigen Bundesministerin oder vom zuständigen Bundesminister der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur zur Kenntnis zu bringen, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40009341","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40053697","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-§ 8. (1) Der Bundesminister für Bildung, Wissenschaft und Kultur hat im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie dem Nationalrat bis zum 1. Juni eines jeden Jahres einen Lagebericht über die aus Bundesmitteln geförderte Forschung, Technologie und Innovation in Österreich vorzulegen.
+§ 8. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie dem Nationalrat bis zum 1. Juni eines jeden Jahres einen Lagebericht über die aus Bundesmitteln geförderte Forschung, Technologie und Innovation in Österreich vorzulegen.
 (2) Die Bundesregierung hat dem Nationalrat in Abständen von drei Jahren bis zum 1. Juni des betroffenen Jahres einen umfassenden Bericht über die Lage und Bedürfnisse von Forschung, Technologie und Innovation in Österreich vorzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12120708","since":"1981-10-03","amended_by":"BGBl. Nr. 448/1981"} -->
+<!-- {"label":"§ 9","id":"NOR40053698","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
 § 9. Nachstehende Daten dürfen automationsunterstützt ermittelt, verarbeitet und übermittelt sowie veröffentlicht werden:
-- 1. Empfänger von Forschungsförderungen des Bundes bzw. Auftragnehmer bei Forschungsaufträgen des Bundes,
+- 1. Empfängerinnen oder Empfänger von Forschungsförderungen des Bundes bzw. Auftragnehmerinnen oder Auftragnehmer bei Forschungsaufträgen des Bundes,
 - 2. Bezeichnung und Kurzbeschreibung des Forschungsprojektes bzw. der Förderung,
-- 3. Verantwortlicher Projektleiter,
+- 3. Verantwortliche Projektleiterin oder verantwortlicher Projektleiter,
 - 4. Fristigkeit,
 - 5. Finanzierung durch den Bund,
 - 6. Bezeichnung der Geräte, die innerhalb der Förderung oder des Auftrages angeschafft werden sollen bzw. wurden,
-- 7. Angabe der Stelle, bei der der Abschlußbericht aufliegt,
-- 8. Verwertungen.
+- 7. Angabe der Stelle, bei der der Abschlussbericht aufliegt,
+- 8. Verwertungen,
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40009342","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
@@ -74,9 +74,9 @@ language_status: "official"
 (2) Auf förderungswürdige, bereits erbrachte und beabsichtigte Leistungen von jungen universitären und außeruniversitären Forscherinnen ist besonders Bedacht zu nehmen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12120710","since":"1981-07-25"} -->
+<!-- {"label":"§ 11","id":"NOR40053699","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-§ 11. (1) Soweit nichts anderes gesetzlich bestimmt ist, gelten für die Durchführung der Förderung von Vorhaben gemäß § 10 der § 11 Abs. 2, der § 18 Abs. 2, der § 20 und der § 21 des Forschungsförderungsgesetzes, BGBl. Nr. 377/1967, sinngemäß.
+§ 11. (1) Bei der Vergabe von Förderungen ist auf die Ziele und Prinzipien der gesamtösterreichischen Forschungs- und Technologiepolitik, insbesondere die Forschungsstrategien des Bundes, Bedacht zu nehmen. Die Gewährung von Förderbeiträgen oder Darlehen kann von Bedingungen abhängig gemacht werden. Bei Forschungsvorhaben von unmittelbarem Nutzen für die Förderungswerberin oder den Förderungswerber hat diese oder dieser einen angemessenen Beitrag zur Deckung der Kosten zu leisten. Die §§ 20 und 21 des Forschungs- und Technologieförderungsgesetzes, BGBl. Nr. 434/1982, zuletzt geändert durch BGBl. I Nr. 73/2004, gelten sinngemäß.
 (2) Die Bundesregierung hat zu Einzelheiten der Förderung und der Durchführung der Förderungsmaßnahmen Richtlinien zu erlassen. Diese Richtlinien sind dem Rechnungshof zur Kenntnis zu bringen und sodann im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 
 ## § 12
@@ -86,44 +86,24 @@ language_status: "official"
 § 12. Forschungsaufträge und Aufträge für sonstige wissenschaftliche Untersuchungen (Expertengutachten) im Sinne dieses Bundesgesetzes sind nach den Bestimmungen des Privatrechtes zu beurteilende Vereinbarungen des Bundes mit vom Bund verschiedenen Rechtsträgern im Bereich von Wissenschaft und Forschung gegen eine bestimmte oder bestimmbare Gegenleistung gemäß § 13 Abs. 3.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40009343","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40053700","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-§ 13. (1) Die Vergabe von Forschungsaufträgen und Aufträgen für sonstige wissenschaftliche Untersuchungen (Expertengutachten) hat, soweit besondere bundesgesetzliche Regelungen nicht bestehen, nach der ÖNORM A 2050 aus 1993 zu erfolgen.
-(2) Zu den Einzelheiten der Vergabe und deren Durchführung hat die Bundesregierung Richtlinien zu erlassen, die dem Rechnungshof zur Kenntnis zu bringen und im “Amtsblatt zur Wiener Zeitung” zu veröffentlichen sind.
+§ 13. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 74/2004)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 74/2004)
 (3) Die Gegenleistung des Bundes für Forschungsaufträge und für Aufträge über sonstige wissenschaftliche Untersuchungen ist auf Grundlage der erforderlichen Kosten zu vereinbaren. Ein darüber hinausgehendes Entgelt kann gewährt werden. Eine Pauschalierung kann vorgenommen werden.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 47/2000)
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR40023659","since":"2002-01-01"} -->
-
-**D. FORSCHUNG AN UNIVERSITÄTEN UND KUNSTHOCHSCHULEN**
-**Durchführung wissenschaftlicher Arbeiten im Auftrag Dritter**
-§ 15. (1) Die Universitäten, Fakultäten, Institute und besonderen Universitätseinrichtungen, die Kunsthochschulen und ihre Abteilungen und Institute sowie die Akademie der Bildenden Künste und ihre Institute können nach Maßgabe der folgenden Bestimmungen die Durchführung wissenschaftlicher Arbeiten im Auftrage Dritter oder für andere Bundesdienststellen übernehmen.
-(2) Die Übernahme solcher Arbeiten im Auftrag Dritter ist zulässig, wenn hiedurch der ordnungsgemäße Lehr- und Forschungsbetrieb nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten zu enthalten hat. Die Vereinbarung eines darüber hinausgehenden Entgeltes ist zulässig. Die Verträge sind dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als sechs Monate dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 363 364 Euro übersteigt, bedarf der Vertragsabschluss der vorherigen Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur. Über die Erteilung dieser Genehmigung ist binnen einem Monat zu entscheiden. Erfolgt binnen einem Monat keine diesbezügliche Entscheidung des Bundesministers für Wissenschaft und Forschung, gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende gleichartige Arbeiten handelt und der Bundesminister für Wissenschaft und Forschung die zuständigen Organe der Universitäten der Kunsthochschulen bzw. der Akademie der bildenden Künste zum Abschluß solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfes im Einzelfall. Über die Erteilung der Ermächtigung ist binnen einem Monat zu entscheiden. Erfolgt binnen einem Monat keine diesbezügliche Entscheidung des Bundesministers für Wissenschaft und Forschung, gilt die Ermächtigung als erteilt.
-(3) Handelt es sich um die Übernahme der Durchführung wissenschaftlicher Arbeiten im Auftrage anderer Bundesdienststellen, ist Abs. 2 sinngemäß nach Maßgabe haushaltsrechtlicher Bestimmungen anzuwenden.
-(4) Den Universitäten, Fakultäten, Instituten, den besonderen Universitätseinrichtungen, den Kunsthochschulen und ihren Abteilungen und Instituten sowie der Akademie der Bildenden Künste und ihren Instituten kann vom obersten Kollegialorgan und vom Bundesminister für Wissenschaft und Forschung die Durchführung von im öffentlichen Interesse liegenden wissenschaftlichen Arbeiten übertragen werden. Der ordnungsgemäße Lehr- und Forschungsbetrieb darf durch solche Arbeiten nicht beeinträchtigt werden. Ein Anspruch auf ein Entgelt für solche Arbeiten besteht nicht. Der Bundesminister für Wissenschaft und Forschung kann diesen Einrichtungen auch Forschungsaufträge und Aufträge zur Durchführung sonstiger wissenschaftlicher Untersuchungen unter sinngemäßer Anwendung des § 12 und des § 13 erteilen.
-(5) Einnahmen aus solchen Arbeiten, soweit sie nicht unter § 2 Abs. 2 lit. b UOG fallen, gemäß Abs. 2 bis 4 sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, für die Zwecke der jeweiligen Einrichtungen (Abs. 1) unter Bedachtnahme auf deren Zielsetzungen und Aufgaben für Personalausgaben sowie Aufwendungen für Geräte und Einrichtung sowie Betriebsmittel und sonstige Ausgaben zu verwenden.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR12120715","since":"1992-01-01"} -->
-
-**Vereinbarungen mit ausländischen Universitäten,**
-**Hochschulen und Akademien**
-§ 16. Die Universitäten, Fakultäten, Institute und Kliniken sowie die Hochschulen künstlerischer Richtung, Abteilungen, Klassen, Institute und Meisterschulen sind berechtigt, nach Maßgabe der vom Bundesminister für Wissenschaft und Forschung aufzustellenden budgetären Rahmenbedingungen privatrechtliche Vereinbarungen mit anerkannten ausländischen Universitäten und Hochschulen oder Akademien über die Durchführung wissenschaftlicher sowie wissenschaftlich-künstlerischer Arbeiten (Forschungs-, Lehr- und Studienzwecke bzw. für Zwecke der Erschließung der Künste) abzuschließen. Der Rektor hat diese von ihm namens der Universität (Hochschule künstlerischer Richtung) getroffenen Vereinbarungen, ebenso wie ihre Beendigung, dem Bundesminister für Wissenschaft und Forschung jährlich schriftlich mitzuteilen. § 2 Abs. 2 des Universitäts-Organisationsgesetzes, § 1 Abs. 3 des Akademie-Organisationsgesetzes 1988 und § 1 Abs. 2 und 3 des Kunsthochschul-Organisationsgesetzes bleiben hievon unberührt.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 47/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12120716","since":"1981-07-25"} -->
+<!-- {"label":"§ 17","id":"NOR40053701","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-**E. WISSENSCHAFTLICHE EINRICHTUNGEN IM BEREICH DES**
-**BUNDESMINISTERIUMS FÜR WISSENSCHAFT UND FORSCHUNG**
-**UND BUNDESMUSEEN**
-§ 17. Für die dem Bundesminister für Wissenschaft und Forschung unterstehenden wissenschaftlichen Einrichtungen und die Bundesmuseen gelangen neben § 1 die nachstehenden Bestimmungen zur Anwendung.
+**E. WISSENSCHAFTLICHE EINRICHTUNGEN IM BEREICH DES BUNDESMINISTERIUMS FÜR BILDUNG, WISSENSCHAFT UND KULTUR UND BUNDESMUSEEN**
+§ 17. Für die der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur unterstehenden wissenschaftlichen Einrichtungen und die Bundesmuseen gelangen neben § 1 die nachstehenden Bestimmungen zur Anwendung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40009344","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
+<!-- {"label":"§ 18","id":"NOR40053702","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
 **Geologische Bundesanstalt**
-§ 18. (1) Die Geologische Bundesanstalt ist eine Einrichtung des Bundes und untersteht dem Bundesminister für Bildung, Wissenschaft und Kultur. Sie dient dem Bund als zentrale Informations- und Beratungsstelle im Bereich der Geowissenschaften und hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften, auf die Wirtschaftlichkeit und auf die gesellschaftlichen Bedürfnisse Bedacht zu nehmen.
+§ 18. (1) Die Geologische Bundesanstalt ist eine Einrichtung des Bundes und untersteht der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur. Sie dient dem Bund als zentrale Informations- und Beratungsstelle im Bereich der Geowissenschaften und hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften, auf die Wirtschaftlichkeit und auf die gesellschaftlichen Bedürfnisse Bedacht zu nehmen.
 (2) Ihre Aufgaben umfassen insbesondere:
 - 1. Untersuchungen und Forschung in den Bereichen der Geowissenschaften und Geotechnik mittels dem jeweiligen Stand der Technik und Forschung entsprechenden Methoden. Im Besonderen sind dies die geowissenschaftliche Landesaufnahme, die Erfassung und Bewertung von geogen bedingten Naturgefahren, von Vorkommen mineralischer Roh- und Grundstoffe mit dem besonderen Zweck der Durchforschung des Bundesgebietes nach nutzbaren Lagerstätten, sowie die hydrogeologische Erfassung und Bewertung von Trink- und Nutzwasservorkommen;
 - 2. Erstellung von Gutachten und Planungsunterlagen in diesen Bereichen;
@@ -131,44 +111,55 @@ language_status: "official"
 - 4. Zusammenarbeit mit den Einrichtungen des staatlichen Krisenmanagements.
 (3) Die gesammelten und/oder gespeicherten geowissenschaftlichen Daten sind weder amtliche Werke im Sinne des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, noch Daten im Sinne des § 2 des Umweltinformationsgesetzes, BGBl. Nr. 495/1993, mit Ausnahme solcher über die Böden- und Gewässergüte gemäß Abs. 2 Z 3. Entsprechende Daten dienen ausschließlich der Information über Fragen des Umweltschutzes und dürfen keinesfalls kommerziell genutzt werden.
 (4) Sofern es die Erfüllung der fachlichen Aufgaben für die Bundesverwaltung zulässt, hat die Anstalt auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereiches Leistungen zu erbringen. Arbeiten für Gebietskörperschaften und Arbeiten, die im öffentlichen Interesse liegen, sind bevorzugt zu behandeln.
-(5) Der Geologischen Bundesanstalt können vom Bundesminister für Bildung, Wissenschaft und Kultur im öffentlichen Interesse liegende wissenschaftliche Arbeiten übertragen werden. Die ordnungsgemäße Erfüllung der Aufgaben dieser Anstalt darf durch solche Arbeiten nicht beeinträchtigt werden. Ein Anspruch auf ein Entgelt für solche Arbeiten besteht nicht. Der Bundesminister für Bildung, Wissenschaft und Kultur kann der Anstalt auch Forschungsaufträge und Aufträge zur Durchführung sonstiger wissenschaftlicher Untersuchungen unter Anwendung der §§ 12, 13 in Verbindung mit § 18a Abs. 1 Z 2 erteilen.
+(5) Der Geologischen Bundesanstalt können von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur im öffentlichen Interesse liegende wissenschaftliche Arbeiten übertragen werden, sofern die ordnungsgemäße Erfüllung der Aufgaben dieser Anstalt durch solche Arbeiten nicht beeinträchtigt wird. Ein Anspruch auf ein Entgelt für solche Arbeiten besteht nicht. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur kann der Anstalt auch Forschungsaufträge und Aufträge zur Durchführung sonstiger wissenschaftlicher Untersuchungen unter Anwendung der §§ 12, 13 in Verbindung mit § 18a Abs. 1 Z 2 erteilen.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40009345","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
+<!-- {"label":"§ 18a","id":"NOR40053703","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
 § 18a. (1) Der Geologischen Bundesanstalt kommt insofern Rechtspersönlichkeit zu, als sie berechtigt ist, im eigenen Namen
 - 1. durch unentgeltliche Rechtsgeschäfte Vermögen und Rechte zu erwerben;
 - 2. Verträge über die Durchführung wissenschaftlicher Arbeiten in ihrem Aufgabenbereich im Auftrag Dritter (einschließlich Bundesdienststellen) abzuschließen;
-- 3. Druckwerke, Ton-, Bild- und sonstige Datenträger, Repliken sowie sonstige Artikel, die mit der Tätigkeit der Anstalt in unmittelbarem Zusammenhang stehen, beispielsweise durch Beteiligung an Gesellschaften und Genossenschaften herzustellen, zu verlegen und zu vertreiben sowie von ih entwickelte Methoden und deren Ergebnisse zu vertreiben;
+- 3. Druckwerke, Ton-, Bild- und sonstige Datenträger, Repliken sowie sonstige Artikel, die mit der Tätigkeit der Anstalt in unmittelbarem Zusammenhang stehen, beispielsweise durch Beteiligung an Gesellschaften und Genossenschaften herzustellen bzw. zu verlegen und zu vertreiben sowie von ihr entwickelte Methoden und deren Ergebnisse zu vertreiben;
 - 4. Fachveranstaltungen durchzuführen;
-- 5. mit Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen, deren Zweck ihren Aufgaben entspricht, zu erwerben;
+- 5. mit Genehmigung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen, deren Zweck ihren Aufgaben entspricht, zu erwerben;
 - 6. Förderungen des Bundes, soweit sie im Zusammenhang mit der Beteiligung an internationalen Forschungsprogrammen stehen, sowie Förderungen anderer Rechtsträger entgegenzunehmen;
 - 7. von Vermögen und Rechten, die sie aus Rechtsgeschäften gemäß Z 1 bis 6 erworben hat, zur Erfüllung ihrer Zwecke Gebrauch zu machen.
-(2) Im Rahmen der Teilrechtsfähigkeit wird die Geologische Bundesanstalt durch ihren Leiter vertreten. Bei der Durchführung von Verträgen im Rahmen der Teilrechtsfähigkeit kann der Leiter den im jeweiligen Vertrag mit der Vertragserfüllung verantwortlich betrauten Dienststellenangehörigen (Projektleiter/Projektleiterin) zum Abschluss der für die Vertragserfüllung erforderlichen Rechtsgeschäfte namens der Anstalt und zur Verfügung über Geldmittel im Rahmen der Einnahmen aus diesen Verträgen ermächtigen. Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
+(2) Im Rahmen der Teilrechtsfähigkeit wird die Geologische Bundesanstalt durch ihre Leiterin oder ihren Leiter vertreten. Bei der Durchführung von Verträgen im Rahmen der Teilrechtsfähigkeit kann die Leiterin oder der Leiter die oder den im jeweiligen Vertrag mit der Vertragserfüllung verantwortlich betraute Dienststellenangehörige oder betrauten Dienststellenangehörigen (Projektleiterin/Projektleiter) zum Abschluss der für die Vertragserfüllung erforderlichen Rechtsgeschäfte namens der Anstalt und zur Verfügung über Geldmittel im Rahmen der Einnahmen aus diesen Verträgen ermächtigen. Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
 (3) Auf Arbeitsverhältnisse im Rahmen der Teilrechtsfähigkeit ist das privatrechtlich jeweils erforderliche Gesetz, wie zum Beispiel das Angestelltengesetz, anzuwenden.
-(4) Soweit die Anstalt im Rahmen ihrer Teilrechtsfähigkeit tätig wird, hat sie die Grundsätze eines ordentlichen Kaufmannes zu beachten. Sie hat dem Bundesminister für Bildung, Wissenschaft und Kultur in der von diesem festzusetzenden Form jährlich einen Gebarungsvorschlag sowie einen Rechnungsabschluss vorzulegen. Die Geschäftsabwicklung, die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des Abs. 1 kann die Anstalt selbst besorgen oder durch Dritte besorgen lassen; gegen Entgelt können auch Einrichtungen des Bundes damit beauftragt werden.
-(5) Der Bundesminister für Bildung, Wissenschaft und Kultur kann Wirtschaftstreuhänder mit der Prüfung der teilrechtsfähigen Gebarung der Anstalt hinsichtlich der Erfüllung der Verpflichtungen eines ordentlichen Kaufmanns beauftragen. Die Kosten dafür sind von der Anstalt zu ersetzen.
-(6) Die teilrechtsfähige Einrichtung unterliegt der Aufsicht des Bundesministers für Bildung, Wissenschaft und Kultur sowie der Kontrolle des Rechnungshofes. Hierbei ist § 8 UOG 1993, BGBl. Nr. 805/1993, sinngemäß anzuwenden.
-(7) Die Übernahme von wissenschaftlichen Arbeiten gemäß Abs. 1 Z 2 ist nur zulässig, wenn dadurch die ordnungsgemäße Erfüllung der Aufgaben der Anstalt nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten zu enthalten hat. Die Vereinbarung eines darüber hinausgehenden Entgelts ist zulässig. Die Verträge sind vom Leiter der Geologischen Bundesanstalt zu unterfertigen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages fünf Millionen Schilling übersteigt, bedarf der Vertragsabschluss der vorherigen Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur. Über die Erteilung dieser Genehmigung ist innerhalb eines Monats zu entscheiden. Erfolgt binnen eines Monats keine diesbezügliche Entscheidung des Bundesministers, gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende gleiche Arbeiten handelt und der Bundesminister für Bildung, Wissenschaft und Kultur den Leiter zum Abschluss solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfs im Einzelfall.
-(8) Die für die Durchführung von Arbeiten gemäß Abs. 1 sowie die für die Inanspruchnahme der Ressourcen der Anstalt gemäß Abs. 4 letzter Satz zu entrichtenden Kostenersätze sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes zweckgebunden für die Nutzung von Personal, Räumen, Geräten und Dienstleistungen der Anstalt zu verwenden.
-(9) Die Geologische Bundesanstalt kann die von ihr genutzten Räumlichkeiten und Liegenschaften nach Maßgabe der einschlägigen haushaltsrechtlichen Bestimmungen des Bundes auch natürlichen und juristischen Personen außerhalb des Bundes zur Verfügung stellen, soweit sie hiedurch bei der Erfüllung ihrer Aufgaben nicht beeinträchtigt wird. Diesbezügliche Vereinbarungen bedürfen jedoch der Genehmigung durch den Bundesminister für Bildung, Wissenschaft und Kultur. Dieser kann jedoch im Rahmen der haushaltsrechtlichen Bestimmungen dem Leiter das Recht zur Entscheidung ohne Genehmigungsvorbehalt übertragen. Abs. 8 ist sinngemäß anzuwenden.
+(4) Soweit die Anstalt im Rahmen ihrer Teilrechtsfähigkeit tätig wird, hat sie die Grundsätze eines ordentlichen Kaufmannes zu beachten. Sie hat der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur in der von dieser oder diesem festzusetzenden Form jährlich einen Gebarungsvorschlag sowie einen Rechnungsabschluss vorzulegen. Die Geschäftsabwicklung, die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des Abs. 1 kann die Anstalt selbst besorgen oder durch Dritte besorgen lassen; gegen Entgelt können auch Einrichtungen des Bundes damit beauftragt werden.
+(5) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur kann Wirtschaftstreuhänderinnen oder Wirtschaftstreuhänder mit der Prüfung der teilrechtsfähigen Gebarung der Anstalt hinsichtlich der Erfüllung der Verpflichtungen eines ordentlichen Kaufmanns beauftragen. Die Kosten dafür sind von der Anstalt zu ersetzen.
+(6) Die Geologische Bundesanstalt als teilrechtsfähige Einrichtung unterliegt nach Maßgabe der folgenden Bestimmungen bei Besorgung ihrer Angelegenheiten der Aufsicht der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur sowie der Kontrolle des Rechnungshofes. Die Aufsicht erstreckt sich auf:
+- 1. die Einhaltung der Gesetze und Verordnungen,
+- 2. die Erfüllung der der Geologischen Bundesanstalt obliegenden Aufgaben.
+(6a) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur ist berechtigt, sich über alle Angelegenheiten der Geologischen Bundesanstalt zu informieren. Die Geologische Bundesanstalt ist verpflichtet, der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur Auskünfte über alle Angelegenheiten der Geologischen Bundesanstalt zu erteilen, Geschäftsstücke und Unterlagen über die von ihr oder ihm bezeichneten Gegenstände vorzulegen, von ihr oder ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
+(6b) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur hat im Rahmen ihres oder seines Aufsichtsrechts den ihrem oder seinem Genehmigungsvorbehalt oder Untersagungsrecht unterliegenden Entscheidungen die Genehmigung zu verweigern oder die Durchführung von in Aussicht genommenen Maßnahmen zu untersagen, wenn die betreffende Entscheidung:
+- 1. von einem unzuständigen Organ herrührt;
+- 2. unter Außerachtlassung von Verfahrensvorschriften zustande gekommen ist, bei deren Einhaltung das Organ zu einer anderen Entscheidung hätte kommen können;
+- 3. im Widerspruch zu geltenden Gesetzen und Verordnungen steht, insbesondere auch wegen einer damit erfolgten Diskriminierung auf Grund des Geschlechts;
+- 4. wegen der finanziellen Auswirkungen nicht durchführbar ist;
+- 5. wegen der organisatorischen Auswirkungen die Geologische Bundesanstalt oder einzelne Bereiche an der Erfüllung ihrer Aufgaben hindert.
+(6c) Die Geologische Bundesanstalt ist im Fall des Abs. 6b verpflichtet, den der Rechtsanschauung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur entsprechenden Rechtszustand mit den ihr rechtlich zu Gebote stehenden Mitteln bei sonstiger Ersatzvornahme durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Kultur unverzüglich herzustellen.
+(7) Die Übernahme von wissenschaftlichen Arbeiten gemäß Abs. 1 Z 2 ist nur zulässig, wenn dadurch die ordnungsgemäße Erfüllung der Aufgaben der Anstalt nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten zu enthalten hat. Die Vereinbarung eines darüber hinausgehenden Entgeltes ist zulässig. Die Verträge sind vom Leiter oder der Leiterin der Geologischen Bundesanstalt zu unterfertigen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages EUR 400.000,- übersteigt, bedarf der Vertragsabschluss der vorherigen Genehmigung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur. Über die Erteilung dieser Genehmigung ist innerhalb eines Monats zu entscheiden. Erfolgt binnen eines Monats keine diesbezügliche Entscheidung der Bundesministerin oder des Bundesministers gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende gleiche Arbeiten handelt und die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur die Leiterin oder den Leiter zum Abschluss solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfs im Einzelfall.
+(8) Die für die Durchführung von Arbeiten gemäß Abs. 1 sowie die für die Inanspruchnahme der Ressourcen dieser Anstalt zu entrichtenden Kostenersätze sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, zweckgebunden für die Nutzung von Personal, Räumen, Geräten und Dienstleistungen der Anstalt zu verwenden.
+(9) Die Geologische Bundesanstalt kann die von ihr genutzten Räumlichkeiten und Liegenschaften nach Maßgabe der einschlägigen haushaltsrechtlichen Bestimmungen des Bundes auch natürlichen und juristischen Personen außerhalb des Bundes zur Verfügung stellen, soweit sie hiedurch bei der Erfüllung ihrer Aufgaben nicht beeinträchtigt wird. Diesbezügliche Vereinbarungen bedürfen jedoch der Genehmigung durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Kultur. Diese oder dieser kann jedoch im Rahmen der haushaltsrechtlichen Bestimmungen der Leiterin oder dem Leiter das Recht zur Entscheidung ohne Genehmigungsvorbehalt übertragen. Abs. 8 ist sinngemäß anzuwenden.
+(10) Auf Diensterfindungen gemäß § 7 Abs. 3 Patentgesetz, BGBl. Nr. 259/1970, die an der Geologischen Bundesanstalt im Rahmen eines öffentlich-rechtlichen oder privatrechtlichen Dienst- oder Ausbildungsverhältnisses zum Bund oder im Rahmen eines Arbeits- oder Ausbildungsverhältnisses zur Geologischen Bundesanstalt gemacht werden, ist das Patentgesetz mit der Maßgabe anzuwenden, dass die Geologische Bundesanstalt als Dienstgeber gemäß § 7 Abs. 2 Patentgesetz gilt. Jede Diensterfindung ist der Leiterin oder dem Leiter der Geologischen Bundesanstalt unverzüglich zur Kenntnis zu bringen. Will die Geologische Bundesanstalt die Diensterfindung zur Gänze oder ein Benützungsrecht daran für sich in Anspruch nehmen, hat sie dies der Erfinderin oder dem Erfinder innerhalb von drei Monaten mitzuteilen. Andernfalls steht dieses Recht der Erfinderin oder dem Erfinder zu. Einnahmen der Geologischen Bundesanstalt aus der Patentverwertung sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, zweckgebunden für die Nutzung von Personal, Räumen, Geräten und Dienstleistungen der Geologischen Bundesanstalt zu verwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12120718","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+<!-- {"label":"§ 19","id":"NOR40053704","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-§ 19. (1) Der Bundesminister für Wissenschaft und Forschung hat unbeschadet des § 5 des Bundesministeriengesetzes im Sinne des § 18 dieses Bundesgesetzes für die Geologische Bundesanstalt eine Anstaltsordnung zu erlassen.
+§ 19. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur hat unbeschadet des § 5 des Bundesministeriengesetzes, BGBl. Nr. 76/1986, im Sinne des § 18 dieses Bundesgesetzes für die Geologische Bundesanstalt eine Anstaltsordnung zu erlassen.
 (2) Die Anstaltsordnung hat insbesondere nähere Bestimmungen zu enthalten über:
 - 1. die organisatorische Gliederung der Anstalt,
 - 2. die nähere Regelung für den Dienstbetrieb sowie für die Inanspruchnahme der Leistungen der Anstalt,
 - 3. die Erstellung von Arbeitsprogrammen und Tätigkeitsberichten,
 - 4. die Zusammenarbeit der Anstalt mit anderen Bundesdienststellen.
-(3) Für die Bestellung des Leiters der Geologischen Bundesanstalt gilt das Ausschreibungsgesetz, BGBl. Nr. 85/1989.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 74/2004)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12120719","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+<!-- {"label":"§ 20","id":"NOR40053705","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-§ 20. (1) Die Höhe der für die Inanspruchnahme der Tätigkeit der Anstalt zu entrichtenden Entgelte ist nach dem Grundsatz der Kostendeckung in einem Anstaltstarif im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen, wobei in Fällen, in denen die Anstaltstätigkeit überwiegend im öffentlichen Interesse liegt, die Ermäßigung oder Erlassung des Entgelts vorgesehen werden kann.
-(2) (Anm.: aufgehoben durch BGBl. Nr. 663/1989.)
+§ 20. (1) Die Höhe der für die Inanspruchnahme der Tätigkeit der Anstalt zu entrichtenden Entgelte ist nach dem Grundsatz der Kostendeckung in einem Anstaltstarif im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen festzusetzen, wobei in Fällen, in denen die Anstaltstätigkeit überwiegend im öffentlichen Interesse liegt, die Ermäßigung oder Erlassung des Entgelts vorgesehen werden kann.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 663/1989.)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40009346","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
@@ -177,10 +168,10 @@ language_status: "official"
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 47/2000)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40009348","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40053706","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
 **Zentralanstalt für Meteorologie und Geodynamik**
-§ 22. (1) Die Zentralanstalt für Meteorologie und Geodynamik ist eine Einrichtung des Bundes. Sie führt die Kurzbezeichnung “MET AUSTRIA” und untersteht dem Bundesminister für Bildung, Wissenschaft und Kultur.
+§ 22. (1) Die Zentralanstalt für Meteorologie und Geodynamik ist eine Einrichtung des Bundes. Sie führt die Kurzbezeichnung „MET AUSTRIA“ und untersteht der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur.
 (2) Ihre Aufgaben umfassen insbesondere:
 - 1. Führung eines meteorologischen Dienstes insbesondere für synoptische, klimatologische und aerologische Zwecke, einschließlich des Betriebes von entsprechenden Observatorien, Laboratorien, Meßnetzen, von geeigneten Einrichtungen zur Beobachtung der freien Atmosphäre und des Empfangs sowie der Verarbeitung von Satellitendaten;
 - 2. Führung eines geophysikalischen Dienstes insbesondere für seismische, erdmagnetische, gravimetrische und geoelektrische Zwecke, einschließlich des Betriebes von entsprechenden Observatorien, Laboratorien und Meßnetzen;
@@ -203,24 +194,26 @@ language_status: "official"
 (2) § 18 Abs. 5, § 18a sowie die §§ 19 und 20 gelten sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12120723","since":"1981-07-25"} -->
+<!-- {"label":"§ 24","id":"NOR40053707","since":"2004-07-15"} -->
 
 **Österreichisches Archäologisches Institut**
-§ 24. (1) Das Österreichische Archäologische Institut ist eine Einrichtung des Bundes. Es ist im Sinne des § 2 Abs. 2 des Universitäts-Organisationsgesetzes rechtsfähig. Es untersteht dem Bundesminister für Wissenschaft und Forschung.
-(2) Seine Aufgaben umfassen Forschungen und Dokumentation und Information über deren Ergebnisse auf dem Gebiet der Archäologie.
+§ 24. (1) Das Österreichische Archäologische Institut ist eine Einrichtung des Bundes. Es untersteht der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur.
+(2) Seine Aufgaben umfassen Forschung und Dokumentation sowie Information über deren Ergebnisse auf dem Gebiet der Archäologie. Weitere Festlegungen können im Rahmen der Anstaltsordnung durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur getroffen werden, wobei insbesondere auf die Aufgaben und die Organisationsstruktur der Universität Wien in Hinblick auf einen effizienten Ressourceneinsatz Bedacht zu nehmen ist.
+(3) § 18 Abs. 5, § 18a sowie die §§ 19 und 20 gelten sinngemäß.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12120724","since":"1988-01-01","amended_by":"BGBl. Nr. 655/1987"} -->
+<!-- {"label":"§ 25","id":"NOR40053708","since":"2004-07-15"} -->
 
-§ 25. (1) Für die Bestellung des Leiters des Österreichischen Archäologischen Instituts gilt das Ausschreibungsgesetz, BGBl. Nr. 700/1974.
-(2) Unbeschadet des Abs. 1 ist für das Österreichische Archäologische Institut eine Institutsordnung unter sinngemäßer Anwendung des § 52 und des § 53 des Universitäts-Organisationsgesetzes zu erstellen. Einnahmen des Österreichischen Archäologischen Instituts, die über den Ersatz von Kosten hinausgehen und nicht unter § 24 Abs. 1 zweiter Satz fallen, sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes unter Bedachtnahme auf seine Aufgaben (§ 24 Abs. 2) für Personalausgaben sowie Aufwendungen für Geräte und Einrichtungen sowie Betriebsmittel und sonstige Ausgaben zu verwenden.
+§ 25. Die innere Organisation des Österreichischen Archäologischen Instituts ist durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur festzulegen.
+§ 24 Abs. 2 letzter Satz gilt sinngemäß. Einnahmen des Österreichischen Archäologischen Instituts, die über den Ersatz von Kosten hinausgehen und nicht unter § 24 Abs. 3 fallen, sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, unter Bedachtnahme auf seine Aufgaben (§ 24 Abs. 2) zweckgebunden für Personalausgaben sowie Aufwendungen für Geräte und Einrichtungen sowie Betriebsmittel und sonstige Aufgaben zu verwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40009353","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
+<!-- {"label":"§ 26","id":"NOR40053709","since":"2004-07-15"} -->
 
 **Institut für Österreichische Geschichtsforschung**
-§ 26. (1) Das Institut für Österreichische Geschichtsforschung ist eine Einrichtung des Bundes. Es ist im Sinne des § 2 Abs. 2 des Universitäts-Organisationsgesetzes rechtsfähig. Es untersteht dem Bundesminister für Wissenschaft und Forschung.
-(2) Seine Aufgaben umfassen insbesondere die Förderung der Erforschung der österreichischen Geschichte und die vertiefte Ausbildung für die Forschungsaufgaben der österreichischen Geschichtswissenschaften unter Einschluss der historischen Hilfswissenschaften, insbesondere auch durch Abhaltung von Lehrgängen, Abnahme von Staatsprüfungen und Vergabe von Stipendien.
+§ 26. (1) Das Institut für Österreichische Geschichtsforschung ist eine Einrichtung des Bundes. Es untersteht der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur.
+(2) Seine Aufgaben umfassen Forschung und Dokumentation sowie Information über deren Ergebnisse auf dem Gebiet der österreichischen Geschichte in ihrem internationalen Kontext und die vertiefte Forschung und Ausbildung im Bereich der österreichischen Geschichtswissenschaften unter Einschluss der Historischen Hilfswissenschaften, insbesondere auch die Abhaltung von Lehrgängen, die Abnahme von Staatsprüfungen und die Vergabe von Stipendien. Weitere Festlegungen können im Rahmen der Anstaltsordnung durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur getroffen werden, wobei insbesondere auf die Aufgaben und die Organisationsstruktur der Universität Wien in Hinblick auf einen effizienten Ressourceneinsatz Bedacht zu nehmen ist.
+(3) § 18 Abs. 5, § 18a sowie die §§ 19 und 20 gelten sinngemäß.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12120726","since":"1981-07-25"} -->
@@ -228,10 +221,10 @@ language_status: "official"
 § 27. Der § 25 gilt sinngemäß.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12120731","since":"1989-07-01","amended_by":"BGBl. Nr. 246/1989"} -->
+<!-- {"label":"§ 31","id":"NOR40053710","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
 **Bundesmuseen**
-§ 31. (1) Die Bundesmuseen sind Einrichtungen des Bundes. Sie unterstehen dem zuständigen Bundesminister.
+§ 31. (1) Die Bundesmuseen, die nicht unter das Bundesmuseen-Gesetz 2002, BGBl. I Nr. 14/2002 fallen, sind Einrichtungen des Bundes. Sie unterstehen der zuständigen Bundesministerin oder dem zuständigen Bundesminister.
 (2) Ihre Aufgaben umfassen insbesondere:
 - 1. Sammeln: Planmäßiger Aufbau der bereits bestehenden Sammlungen durch jedes Bundesmuseum auf seinem Fachgebiet, im Bedarfsfall Anlage neuer Sammlungen.
 - 2. Bewahren: Prüfung der Sammlungen nach dem jeweiligen Stand der Wissenschaft auf ihren Erhaltungszustand und Setzung geeigneter Maßnahmen zur Restaurierung und Sicherung.
@@ -241,29 +234,29 @@ language_status: "official"
   - c) Forschung im Fachgebiet des betreffenden Museums,
   - d) die Bundesmuseen haben auf Ersuchen museale Einrichtungen anderer Rechtsträger in ihrem Fachgebiet zu beraten.
 (3) Die Einnahmen aus Entgelten für Leistungen der Bundesmuseen sind, soweit sie nicht im Zusammenhang mit der Aufgabenstellung gemäß Abs. 2 Z 3 lit. a stehen oder nicht unter § 31a fallen, im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes als zweckgebundene Einnahmen zur Abdeckung der dadurch entstehenden Mehrausgaben sowie unter Bedachtnahme auf die Aufgaben des jeweiligen Bundesmuseums für Personalausgaben, für Aufwendungen für Geräte und Einrichtung sowie Betriebsmittel und für sonstige Aufwendungen zu verwenden.
-(4) Die Bundesmuseen können die von ihnen genutzten Räumlichkeiten und Liegenschaften nach Maßgabe der einschlägigen haushaltsrechtlichen Bestimmungen des Bundes auch natürlichen und juristischen Personen außerhalb des Bundes zur Verfügung stellen, soweit sie hiedurch bei der Erfüllung ihrer Aufgaben nicht beeinträchtigt werden. Diesbezügliche Vereinbarungen bedürfen der Genehmigung durch den zuständigen Bundesminister. Dieser kann jedoch im Rahmen der haushaltsrechtlichen Bestimmungen dem Direktor (Erstem Direktor) eines Bundesmuseums das Recht zur Entscheidung ohne Genehmigungsvorbehalt übertragen. Im übrigen ist Abs. 3 anzuwenden.
+(4) Die Bundesmuseen gemäß Abs. 1 können die von ihnen genutzten Räumlichkeiten und Liegenschaften nach Maßgabe der einschlägigen haushaltsrechtlichen Bestimmungen des Bundes auch natürlichen und juristischen Personen außerhalb des Bundes zur Verfügung stellen, soweit sie hiedurch bei der Erfüllung ihrer Aufgaben nicht beeinträchtigt werden. Diesbezügliche Vereinbarungen bedürfen der Genehmigung durch die zuständige Bundesministerin oder den zuständigen Bundesminister. Diese oder dieser kann jedoch im Rahmen der haushaltsrechtlichen Bestimmungen der Leiterin oder dem Leiter eines Bundesmuseums gemäß Abs. 1 das Recht zur Entscheidung ohne Genehmigungsvorbehalt übertragen. Im übrigen ist Abs. 3 anzuwenden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12120732","since":"1992-01-01","amended_by":"BGBl. Nr. 689/1991"} -->
+<!-- {"label":"§ 31a","id":"NOR40053711","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
 § 31a. (1) Den Bundesmuseen kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind,
 - 1. durch unentgeltliche Rechtsgeschäfte, gemischte Schenkungen (mit Ausnahme von Förderungen aus Bundesmitteln) oder Sponsorverträge Vermögen und Rechte zu erwerben oder Überschüsse zu erzielen, die in den jährlichen Rechnungsabschlüssen auszuweisen sind, und hievon mit Ausnahme der Veräußerung von Sammlungsobjekten im eigenen Namen zur Erfüllung ihrer Zwecke Gebrauch zu machen;
-- 2. Verträge über die Durchführung von Arbeiten im Auftrag Dritter in sinngemäßer Anwendung des § 15 Abs. 2 bis 4 abzuschließen;
-- 3. außerbudgetäre Sonderausstellungen und sonstige Fachveranstaltungen auf der Grundlage vorausschauender Planung und im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung durchzuführen;
+- 2. Verträge über die Durchführung von Arbeiten im Auftrag Dritter in sinngemäßer Anwendung des § 18 Abs. 7 und 8 abzuschließen;
+- 3. außerbudgetäre Sonderausstellungen und sonstige Fachveranstaltungen auf der Grundlage vorausschauender Planung und im Einvernehmen mit der zuständigen Bundesministerin oder dem zuständigen Bundesminister durchzuführen;
 - 4. Druckwerke, Ton- und Bildträger, Repliken, Andenkenartikel und ähnliche Gegenstände, die mit der Tätigkeit der Bundesmuseen in unmittelbarem Zusammenhang stehen, herzustellen bzw. zu verlegen und in Bundesmuseen sowie im Rahmen ihrer Ausstellungstätigkeit zu vertreiben. Soweit Rechte des Bundes dadurch berührt sind, ist deren Verwertung für die vorangeführten Zwecke unentgeltlich zu gestatten;
-- 5. mit Genehmigung des zuständigen Bundesministers die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen zum Zweck der Förderung von Museumsaufgaben zu erwerben.
+- 5. mit Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen zum Zweck der Förderung von Museumsaufgaben zu erwerben.
 (2) Auf Dienstverträge, die im Rahmen des Abs. 1 abgeschlossen werden, ist das privatrechtlich jeweils erforderliche Gesetz, beispielsweise das Angestelltengesetz, anzuwenden.
-(3) Ein Bundesmuseum wird im Rahmen seiner Tätigkeit nach Abs. 1 durch den Direktor (Ersten Direktor) oder nach Maßgabe der Museumsordnung durch dessen Stellvertreter nach außen vertreten. Über grundsätzliche und längerfristige Entscheidungen des jeweiligen Bundesmuseums, insofern ihm Rechtspersönlichkeit zukommt, sind die zuständigen Organe des Dienststellenausschusses durch den Direktor (Erster Direktor), durch dessen Stellvertreter, zu informieren.
+(3) Ein Bundesmuseum wird im Rahmen seiner Tätigkeit nach Abs. 1 durch die Leiterin oder den Leiter oder nach Maßgabe der Museumsordnung durch deren oder dessen Stellvertreterin oder Stellvertreter nach außen vertreten. Über grundsätzliche und längerfristige Entscheidungen des jeweiligen Bundesmuseums, insofern ihm Rechtspersönlichkeit zukommt, sind die zuständigen Organe des Dienststellenausschusses durch die Leiterin oder den Leiter, durch deren oder dessen Stellvertreterin oder Stellvertreter, zu informieren.
 (4) Für Verbindlichkeiten, die aus Rechtsgeschäften gemäß Abs. 1 entstehen, trifft den Bund keine Haftung.
-(5) Soweit die Bundesmuseen im Rahmen des Abs. 1 tätig werden, haben sie nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren. Sie haben dem zuständigen Bundesminister jährlich einen Gebarungsvorschlag sowie einen Rechnungsabschluß vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren. Die Geschäftsabwicklung, die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des Abs. 1 können die betreffenden Bundesmuseen selbst besorgen oder durch Dritte besorgen lassen; gegen Entgelt können auch Einrichtungen des Bundes damit beauftragt werden.
+(5) Soweit die Bundesmuseen im Rahmen des Abs. 1 tätig werden, haben sie nach den Grundsätzen eines ordentlichen Kaufmanns zu gebaren. Sie haben der zuständigen Bundesministerin oder dem zuständigen Bundesminister jährlich einen Gebarungsvorschlag sowie einen Rechnungsabschluss vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren. Die Geschäftsabwicklung, die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des Abs. 1 können die betreffenden Bundesmuseen selbst besorgen oder durch Dritte besorgen lassen; gegen Entgelt können auch Einrichtungen des Bundes damit beauftragt werden.
 (6) Soweit Bundesmuseen im Rahmen des Abs. 1 dem Bund Geldmittel zur Einstellung von Bundesbediensteten gemäß Vertragsbedienstetengesetz 1948, BGBl. Nr 86, zur Verfügung stellen, sind diese Geldmittel im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes zweckgebunden für die Personalkosten dieser Bundesbediensteten zu verwenden.
 (7) Die Tätigkeit der Bundesmuseen gemäß Abs. 1 wird frei von Weisungen des zuständigen Bundesministers ausgeübt.
-(8) Die Tätigkeit der Bundesmuseen gemäß Abs. 1 unterliegt der Aufsicht des Bundes und der Kontrolle durch den Rechnungshof. Hiebei sind die §§ 5 und 6 des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975, sinngemäß anzuwenden.
+(8) Die Tätigkeit der Bundesmuseen gemäß Abs. 1 unterliegt der Aufsicht des Bundes und der Kontrolle durch den Rechnungshof. § 18a Abs. 6 bis 6c gilt sinngemäß.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12120733","since":"1981-07-25"} -->
+<!-- {"label":"§ 32","id":"NOR40053712","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-§ 32. (1) Für jedes Bundesmuseum ist vom zuständigen Bundesminister eine Museumsordnung zu erlassen.
+§ 32. (1) Für jedes Bundesmuseum ist von der zuständigen Bundesministerin oder vom zuständigen Bundesminister eine Museumsordnung zu erlassen.
 (2) Die Museumsordnung hat insbesondere nähere Bestimmungen zu enthalten über:
 - 1. die organisatorische Gliederung des Museums,
 - 2. die nähere Regelung für den Dienstbetrieb sowie für die Inanspruchnahme der Leistungen der Anstalt,
@@ -271,39 +264,28 @@ language_status: "official"
 - 4. die Zusammenarbeit des Museums mit anderen Bundesdienststellen und mit fachverwandten Einrichtungen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12120734","since":"1981-07-25"} -->
+<!-- {"label":"§ 33","id":"NOR40053713","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-**Bibliotheken der wissenschaftlichen Einrichtungen**
-**im Bereich des Bundesministeriums für Wissenschaft**
-**und Forschung und der Bundesmuseen**
+**Bibliotheken der wissenschaftlichen Einrichtungen im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur und der Bundesmuseen**
 § 33. (1) Die Bibliotheken der Einrichtungen gemäß §§ 17 bis 32 haben bei Wahrnehmung ihrer Aufgaben auf die Koordination und Zusammenarbeit mit anderen Bibliotheken unter Berücksichtigung der Bedürfnisse der Wissenschaft und Forschung sowie der Öffentlichkeit zu achten.
-(2) Für die in Abs. 1 genannten Bibliotheken ist unter sinngemäßer Anwendung des § 88 Abs. 1 und 2 sowie des § 115 Abs. 3 des Universitäts-Organisationsgesetzes vom Bundesminister für Wissenschaft und Forschung eine Bibliotheksordnung und vom Leiter der Bibliothek eine Benützungsordnung zu erlassen.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12120735","since":"1990-01-01"} -->
-
-**Datenschutz im wissenschaftlichen Bibliotheks-,**
-**Dokumentations- und Informationswesens des Bundes**
-§ 34. Daten, die in Wahrnehmung ihrer Aufgaben gemäß § 28 Abs. 3 Z 2 und 6 notwendig sind, dürfen für nicht gewinngerichtete Zwecke von der Österreichischen Nationalbibliothek im automationsunterstützten Datenverkehr ermittelt, verarbeitet, übermittelt und veröffentlicht werden. Das gleiche gilt für die Ermittlung und Verarbeitung von Daten, die zur Wahrnehmung dieser Aufgaben erforderlich sind, durch Einrichtungen des Bibliotheks-, Dokumentations- und Informationswesens sowie für ihre Übermittlung an die Österreichische Nationalbibliothek. Personenbezogene Daten über die Benützer dürfen nicht übermittelt werden, außer an die Österreichische Nationalbibliothek zur sinngemäßen Anwendung des § 7 Abs. 1 Z 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978 in der jeweils geltenden Fassung. Das Auskunftsrecht gemäß §§ 11 und 25 des Datenschutzgesetzes, BGBl. Nr. 565/1978 in der jeweils geltenden Fassung, erstreckt sich nicht auf die Übermittlung von Daten durch die Österreichische Nationalbibliothek, die Benützer betreffen.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12120736","since":"1981-07-25"} -->
-
-§ 35. § 34 gilt sinngemäß für die Bibliotheks-, Dokumentations- und Informationsdienste der in den §§ 17 bis 33 genannten Einrichtungen sowie für sonstige Einrichtungen des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens des Bundes sowie für solche Einrichtungen der Universitäten und Hochschulen.
+(2) Für die in Abs. 1 genannten Bibliotheken ist von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur nach Anhörung der eine Bibliotheksordnung und von der Leiterin oder dem Leiter der Bibliothek eine Benützungsordnung zu erlassen.
+(3) Die Bibliotheksordnung hat insbesondere nähere Bestimmungen über folgende Angelegenheiten zu enthalten:
+- a) Richtlinien für die Benützung einschließlich der Einrichtung wissenschaftlicher Handapparate,
+- b) Die Ordnung und Sicherheit in der Bibliothek und ihre Sicherstellung durch Androhung beziehungsweise Verhängung von angemessenen Benützungsbeschränkungen beziehungsweise Benützungsverboten unter Begutachtung des Grundsatzes der Verhältnismäßigkeit der Mittel,
+- c) Die Sicherstellung des Inventars und der Bestände der Bibliothek und die Leistung von Entschädigungen im Falle der Beschädigung, des Verlustes oder der Zerstörung durch den Benützer sowie der verspäteten Rückstellung entlehnter Werke,
+- d) Richtlinien über Öffnungszeiten der Universitätsbibliothek.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12120737","since":"1993-02-13","amended_by":"BGBl. Nr. 101/1993"} -->
+<!-- {"label":"§ 36","id":"NOR40053714","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-**F. SONSTIGE WISSENSCHAFTLICHE EINRICHTUNGEN**
-**MIT EIGENER RECHTSPERSÖNLICHKEIT**
+**F. SONSTIGE WISSENSCHAFTLICHE EINRICHTUNGEN MIT EIGENER RECHTSPERSÖNLICHKEIT**
 § 36. (1) Insbesondere können nach den Bestimmungen dieses Bundesgesetzes
 - 1. Dachorganisationen, innerhalb derer rechtlich selbständige wissenschaftliche Institutionen zusammengeschlossen sind,
 - 2. Institutionen, die durch den Betrieb rechtlich unselbständiger Forschungseinrichtungen für die österreichische Wissenschaft und Wirtschaft, vor allem für kleine und mittlere Unternehmen, wesentliche Forschungsgebiete behandeln,
-- 3. Einrichtungen privatrechtlicher Natur, an denen der Bund oder andere Gebietskörperschaften beteiligt sind,
-Förderungsbeiträge gemäß Abs. 2 gewährt werden.
+- 3. Einrichtungen privatrechtlicher Natur, an denen der Bund oder andere Gebietskörperschaften beteiligt sind, Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 (2) Förderungsbeiträge gemäß Abs. 1 können insbesondere gewährt werden:
 - 1. zur Verbreitung wissenschaftlicher Erkenntnisse,
-- 2. für die Förderung der Zusammenarbeit und des Erfahrungsaustausches zwischen Forschern,
+- 2. für die Förderung der Zusammenarbeit und des Erfahrungsaustausches zwischen Forscherinnen und Forschern,
 - 3. für die Abhaltung und Unterstützung wissenschaftlicher Tagungen,
 - 4. für internationale wissenschaftliche Zusammenarbeit,
 - 5. für die Durchführung von Forschungen und Studien,
@@ -326,9 +308,9 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 (4) Die Überschrift “Österreichische Nationalbibliothek”, die §§ 28, 29 und 30 in der Fassung des BGBl. I Nr. 14/2002 treten mit Ablauf des 31. Dezember 2001 außer Kraft.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40009355","since":"2000-07-12","amended_by":"BGBl. I Nr. 47/2000"} -->
+<!-- {"label":"§ 39","id":"NOR40053715","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
-§ 39. Mit der Vollziehung der §§ 8 Abs. 2, 11 Abs. 2 und 13 Abs. 2 ist die Bundesregierung, hinsichtlich des § 8 Abs. 1 der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie und hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
+§ 39. Mit der Vollziehung der §§ 8 Abs. 2, 11 Abs. 2 und 13 Abs. 2 ist die Bundesregierung, hinsichtlich des § 8 Abs. 1 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich der §§ 31 bis 33 die zuständige Bundesministerin oder der zuständige Bundesminister und hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12120738","since":"1991-08-03"} -->
