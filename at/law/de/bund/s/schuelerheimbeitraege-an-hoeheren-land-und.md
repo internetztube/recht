@@ -43,6 +43,6 @@ language_status: "official"
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Groschenbeträge, so sind Beträge ab 50 Groschen auf einen ganzen Schillingbetrag aufzurunden, darunterliegende Groschenbeträge sind auf einen ganzen Schillingbetrag abzurunden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40021813","since":"2001-09-01","amended_by":"BGBl. II Nr. 326/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40035581","since":"2002-09-04","amended_by":"BGBl. II Nr. 325/2002"} -->
 
-§ 6. § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 326/2001 tritt am 1. September 2001 in Kraft.
+§ 6. § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 325/2002 tritt am 1. September 2002 in Kraft.
