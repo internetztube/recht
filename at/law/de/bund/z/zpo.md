@@ -942,6 +942,12 @@ Bei Verhandlungen vor Gerichtshöfen hat der Vorsitzende des Senates für die Au
 (1) Die nach den vorstehenden Bestimmungen gefassten Beschlüsse sind sofort vollstreckbar.
 (2) Im Verfahren vor Gerichtshöfen kann die Entfernung einer an der Verhandlung betheiligten Person nur durch Beschluss des Senates verhängt werden.
 
+## § 202
+<!-- {"label":"§ 202","id":"NOR12020335","since":"1920-10-01"} -->
+
+§. 202.
+(Anm.: Aufgehoben durch § 18 Z 4, StGBl. Nr. 321/1920)
+
 ## § 203
 <!-- {"label":"§ 203","id":"NOR12020336","since":"1898-01-01"} -->
 
@@ -1623,6 +1629,15 @@ Ladung.
 §. 331.
 (1) Steht die als Zeuge zu ladende Person in einem öffentlichen Amte oder Dienste und muss voraussichtlich zur Wahrung der Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Verhinderung dieser Person eintreten, so ist gleichzeitig deren unmittelbarer Vorgesetzter von der ergangenen Ladung zu benachrichtigen.
 (2) Diese Bestimmung ist auch dann anzuwenden, wenn ein Angestellter oder Bediensteter einer mit mechanischen Motoren betriebenen Transportanstalt, ein Berg-, Hütten- oder Walzwerksarbeiter oder eine im Privatforstdienste stehende Person zu laden sind.
+
+## § 333
+<!-- {"label":"§ 333","id":"NOR12020469","since":"1920-10-01","amended_by":"StGBl. Nr. 321/1920"} -->
+
+**Folgen des Ausbleibens.**
+**§. 333.**
+(1) Gegen einen ordnungsmäßig geladenen Zeugen, welcher bei der zur Vernehmung bestimmten Tagsatzung ohne genügende Entschuldigung nicht erscheint, ist durch das erkennende Gericht oder durch den beauftragen oder ersuchten Richter die Verpflichtung zum Ersatze aller durch sein Ausbleiben verursachten Kosten durch Beschluss auszusprechen; außerdem ist der Zeuge unter gleichzeitiger Verhängung einer Ordnungsstrafe neuerlich zu laden. Im Falle wiederholten Ausbleibens ist die Ordnungsstrafe innerhalb des gesetzlichen Ausmaßes zu verdoppeln und die zwangsweise Vorführung des Zeugen anzuordnen.
+(2) Erfolgt nachträglich eine genügende Entschuldigung des Nichterscheinens, so sind die wider den Zeugen verhängten Ordnungsstrafen wieder aufzuheben; außerdem können dem Zeugen die zum Ersatze auferlegten Kosten ganz oder theilweise erlassen werden.
+(3) Der ungehorsame Zeuge haftet überdies für allen den Parteien durch die ihm zur Last fallende Vereitlung oder Verzögerung der Beweisführung verursachten Schaden.
 
 ## § 335
 <!-- {"label":"§ 335","id":"NOR12020471","since":"1898-01-01"} -->
