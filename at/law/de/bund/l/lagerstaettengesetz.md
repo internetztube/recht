@@ -50,9 +50,10 @@ language_status: "official"
 § 7. Zuwiderhandlungen gegen die Vorschriften dieses Bundesgesetzes sind als Verwaltungsübertretungen von der Bergbehörde mit Geldstrafen bis zu 20.000 S zu belegen, sofern die Handlung nicht nach anderen gesetzlichen Vorschriften einer strengeren Bestrafung unterliegt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12068405","since":"1947-12-02"} -->
+<!-- {"label":"§ 8","id":"NOR40023538","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 8. Mit dem Wirksamwerden dieses Bundesgesetzes treten das Gesetz vom 4. Dezember 1934, Deutsches R.G.Bl. I, S. 1223, und die Verordnung vom 14. Dezember 1934, Deutsches R.G.Bl. I, S. 1261 (eingeführt durch die Bergrechtsverordnung für das Land Österreich vom 20. Mai 1938, Deutsches R.G.Bl. I, S. 590, G.Bl. f. d. L. Ö. Nr. 165/1938) außer Kraft.
+§ 8. (1) Mit dem Wirksamwerden dieses Bundesgesetzes treten das Gesetz vom 4. Dezember 1934, Deutsches R.G.Bl. I, S. 1223, und die Verordnung vom 14. Dezember 1934, Deutsches R.G.Bl. I, S. 1261 (eingeführt durch die Bergrechtsverordnung für das Land Österreich vom 20. Mai 1938, Deutsches R.G.Bl. I, S. 590, G.Bl. f. d. L. Ö. Nr. 165/1938) außer Kraft.
+(2) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12068406","since":"1947-12-02"} -->
