@@ -23,6 +23,21 @@ language_status: "official"
 (5) Zum Amtskleid sind zu tragen: ein Straßenanzug oder ein Anzug aus dunklem Stoff, schwarze Straßenschuhe, dunkle Socken oder Strümpfe, eine Krawatte aus schwarzem Stoff und ein weißes Hemd.
 (6) Das Barett besteht aus einem rund geschnittenen und leicht gefalteten Kopfteil von schwarzem Talarstoff mit einem nur am unteren Teil befestigten, oben aber frei abstehenden 8 bis 9 cm hohen steifen Rand, der an beiden Kopfseiten mit einem dreieckigen Einschnitt versehen ist.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12094851","since":"1979-07-01","amended_by":"BGBl. Nr. 239/1979"} -->
+
+**Ausstattungen des Amtskleides**
+§ 2. Das Amtskleid des Richters ist nach folgenden Ausstattungen zu tragen, die sich in dem kragenartigen Besatz des Talars und dem Barett unterscheiden:
+- 1. Für die Richter der Gehaltsgruppe I (soweit nicht Z 2 anzuwenden ist) und für die Richter des Oberlandesgerichtes:
+kragenartiger Besatz aus Talarstoff, am unteren Rand mit einem an beiden Rändern mit violettem Samt passepoilierten 6 cm breiten schwarzen Samtstreifen; Barettrand aus Talarstoff, am unteren Rand mit einem oben mit violettem Samt passepoilierten 3 cm breiten schwarzen Samtstreifen;
+- 2. für die Präsidenten der Gerichtshöfe erster Instanz, die Senatspräsidenten der Oberlandesgerichte und die Vizepräsidenten der Oberlandesgerichte: kragenartiger Besatz aus schwarzem Samt;
+der am oberen Rand mit violettem Samt passepoilierten Barettrand aus schwarzem Samt;
+- 3. für die Präsidenten der Oberlandesgerichte: kragenartiger Besatz aus schwarzem Samt mit einer 6 cm breiten Hermelinverbrämung;
+der am oberen Rand mit violettem Samt passepoilierte Barettrand aus schwarzem Samt;
+- 4. für die Hofräte des Obersten Gerichtshofes: kragenartiger Besatz aus violettem Samt; Barettrand aus violettem Samt;
+- 5. für die Senatspräsidenten und die Vizepräsidenten des Obersten Gerichtshofes: kragenartiger Besatz aus violettem Samt mit einer 6 cm breiten Hermelinverbrämung; Barettrand aus violettem Samt;
+- 6. für den Präsidenten des Obersten Gerichtshofes: kragenartiger Besatz aus violettem Samt mit einer 12 cm breiten Hermelinverbrämung; der Barettrand aus violettem Samt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12094852","since":"1962-05-19"} -->
 
