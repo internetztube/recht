@@ -321,32 +321,3 @@ Wiederholungsprüfung
 
 Anwenden der Allgemeinen Lehrabschlußprüfungsordnung
 § 14. Im übrigen ist auf die Durchführung der Lehrabschlußprüfung und der Zusatzprüfung im Lehrberuf Hörgeräteakustiker die Verordnung BGBl. Nr. 170/1974 anzuwenden.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR12085045","since":"1995-09-08"} -->
-
-Verhältniszahlen
-§ 15. (1) Für die Ausbildung im Lehrberuf Hörgeräteakustiker werden folgende Verhältniszahlen gemäß § 8 Abs. 3 lit. a des Berufsausbildungsgesetzes (fachlich einschlägig ausgebildete Personen - Lehrlinge) festgelegt:
-1 fachlich einschlägig ausgebildete Person ...... 2 Lehrlinge
-ab der 2. fachlich einschlägig ausgebildeten
-Person auf jede Person .......................... 1 weiterer Lehrling
-(2) Fachlich einschlägig ausgebildete Personen sind:
-- 1. der Gewerberechtsinhaber,
-- 2. der gewerberechtliche Geschäftsführer,
-- 3. einschlägige Ausbilder,
-- 4. Personen, die die Lehrabschlußprüfung im Lehrberuf Hörgeräteakustiker abgelegt haben,
-- 5. Personen, die die Lehrabschlußprüfung in einem zum Lehrberuf „Hörgeräteakustiker'' verwandten Lehrberuf abgelegt haben und zumindest zwei Jahre fachlich einschlägig tätig waren,
-- 6. Personen, die zumindest fünf Jahre fachlich einschlägig tätig waren und dabei qualifizierte Tätigkeiten in der Hörgeräteakustik verrichtet haben.
-(3) Auf die Verhältniszahlen sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit und Lehrlinge, denen unter Anwendung des § 28 oder/und 29 des Berufsausbildungsgesetzes mindestens zwei Lehrjahre ersetzt wurden, nicht anzurechnen.
-(4) Auf die Verhältniszahlen sind fachlich einschlägig ausgebildete Personen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind, nicht anzurechnen.
-(5) Werden in einem Betrieb in mehr als einem Lehrberuf Lehrlinge ausgebildet, dann sind Personen, die für mehr als einen dieser Lehrberufe fachlich einschlägig ausgebildet sind, nur auf die Verhältniszahl eines dieser Lehrberufe anzurechnen. Wenn aber in einem Betrieb nur eine einzige, jedoch für alle in Betracht kommenden Lehrberufe fachlich einschlägig ausgebildete Person beschäftigt ist, dürfen - unter Beachtung der für die einzelnen in Betracht kommenden Lehrberufe jeweils festgelegten Verhältniszahlen insgesamt höchstens drei Lehrlinge ausgebildet werden.
-(6) Ein Ausbilder ist bei der Ermittlung der Verhältniszahlen gemäß Abs. 1 als eine fachlich einschlägig ausgebildete Person zu zählen. Wenn er jedoch mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, ist er als eine fachlich einschlägig ausgebildete Person bei den Verhältniszahlen aller Lehrberufe zu zählen, in denen er Lehrlinge ausbildet.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR12085046","since":"1995-09-08"} -->
-
-§ 16. (1) Für die Ausbildung im Lehrberuf Hörgeräteakustiker werden folgende Verhältniszahlen gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes (Ausbilder - Lehrlinge) festgelegt:
-- 1. Auf je fünf Lehrlinge zumindest ein Ausbilder, der nicht ausschließlich mit Ausbildungsaufgaben betraut ist,
-- 2. auf je 15 Lehrlinge zumindest ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist.
-(2) Die Verhältniszahl gemäß § 15 Abs. 1 darf jedoch nicht überschritten werden.
-(3) Ein Ausbilder, der mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, darf unter Beachtung der für die einzelnen in Betracht kommenden Lehrberufe jeweils festgelegten Verhältniszahlen gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes insgesamt höchstens so viele Lehrlinge ausbilden, wie es der höchsten Lehrlingszahl gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes der in Betracht kommenden Lehrberufe entspricht.
