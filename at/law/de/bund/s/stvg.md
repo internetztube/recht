@@ -200,11 +200,11 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos. Die Entscheidung über die Beschwerde steht dem Gerichtshofe zweiter Instanz zu.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12028178","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 18","id":"NOR12036596","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 **Vierter Unterabschnitt**
 **Vollzugskommission**
-§ 18. (1) Am Sitze jedes in Strafsachen tätigen Landesgerichtes ist eine Kommission zu bestellen, die sich von der genauen Beobachtung der Vorschriften über den Strafvollzug, insbesondere über die Behandlung der Strafgefangenen, zu überzeugen hat.
+§ 18. (1) Am Sitz jedes in Strafsachen tätigen Landesgerichtes einer Landeshauptstadt, im Land Vorarlberg am Sitz des Landesgerichtes Feldkirch, ist eine Kommission zu bestellen, die sich von der genauen Beobachtung der Vorschriften über den Strafvollzug, insbesondere über die Behandlung der Strafgefangenen, zu überzeugen hat. Im Land Niederösterreich wird diese Aufgabe von zwei Kommissionen wahrgenommen, die ihren Sitz in Sankt Pölten haben und von denen eine für die in den Sprengeln der Landesgerichte Sankt Pölten und Wiener Neustadt und die andere für die in den Sprengeln der Landesgerichte Krems und Korneuburg gelegenen Anstalten zum Vollzug von Freiheitsstrafen zu bestellen ist.
 (2) Die Kommission besteht aus sieben Vertrauenspersonen, die aus ihrer Mitte für jedes Jahr ihrer Tätigkeit einen Vorsitzenden und einen Stellvertreter des Vorsitzenden zu wählen haben.
 (3) Zur Vertrauensperson darf nur bestellt werden, wer fähig ist, das Amt eines Geschwornen oder Schöffen auszuüben. Vier Vertrauenspersonen, von denen mindestens zwei nicht im öffentlichen Dienst stehen dürfen und mindestens eine eine Frau sein muß, hat das Bundesministerium für Justiz auf Vorschlag des Landeshauptmannes des Bundeslandes, in dem die Kommission ihren Sitz hat, und je eine auf Vorschlag der Bundesministerien für Handel, Gewerbe und Industrie und für soziale Verwaltung zu bestellen; eine Vertrauensperson ist aus dem Verwaltungsbereich des Bundesministeriums für Justiz zu bestellen. Bei der Bestellung der Vertrauenspersonen ist besonders auf Personen Bedacht zu nehmen, die Verständnis für den Vollzug der Freiheitsstrafen erwarten lassen. Die Bestellung erstreckt sich jeweils auf fünf Jahre.
 (4) Die Kommission kann nur in Anwesenheit des Vorsitzenden und von mindestens drei weiteren Mitgliedern tätig werden.
