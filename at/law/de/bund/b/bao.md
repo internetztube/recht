@@ -1191,6 +1191,12 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 § 180. (1) Ist der Sachverständige für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet, so genügt die Erinnerung an den geleisteten Eid. Ist er noch nicht vereidigt, so hat er, falls es die Abgabenbehörde wegen der besonderen Tragweite des Falles für erforderlich hält, vor Beginn der Beweisaufnahme den Sachverständigeneid zu leisten.
 (2) Die Vorschriften des § 175 finden auf die Sachverständigen sinngemäß Anwendung.
 
+## § 181
+<!-- {"label":"§ 181","id":"NOR12043955","since":"1981-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+
+§ 181. (1) Sachverständige haben Anspruch auf Sachverständigengebühren; letztere umfassen den Ersatz von Reise- und Aufenthaltskosten, die notwendigen Barauslagen, die Entschädigung für Zeitversäumnis und die Entlohnung ihrer Mühewaltung unter den gleichen Voraussetzungen und im gleichen Ausmaß, wie sie Sachverständigen im gerichtlichen Verfahren zustehen.
+(2) Der Anspruch (Abs. 1) ist bei sonstigem Verlust binnen zwei Wochen ab Erstattung des Gutachtens oder, wenn dieses entfällt, nach Entlassung des Sachverständigen mündlich oder schriftlich bei der Behörde geltend zu machen, bei der der Sachverständige vernommen worden ist. Hierüber ist der Sachverständige zu belehren. § 176 Abs. 2 letzter Satz gilt sinngemäß.
+
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12043956","since":"1962-01-01"} -->
 
