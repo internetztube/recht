@@ -768,20 +768,20 @@ in der Gehaltsgruppe
 in der _____________________________________________
 Gehalts- R 1a R 1b R 2 R 3
 stufe _____________________________________________
-Schilling
+Euro
 ____________________________________________________________________
-1 38 474 38 474 - -
-2 44 196 44 196 - -
-3 49 398 49 398 - -
-4 54 600 54 600 60 842 -
-5 59 801 61 362 67 084 81 649
-6 64 484 66 044 73 326 88 932
-7 68 124 69 685 79 569 96 215
-8 71 246 72 807 85 291 107 939
+1 2 818,4 2 818,4 - -
+2 3 237,6 3 237,6 - -
+3 3 618,6 3 618,6 - -
+4 3 999,7 3 999,7 4 457,0 -
+5 4 380,6 4 495,0 4 914,2 5 981,1
+6 4 723,7 4 838,0 5 371,5 6 514,6
+7 4 990,4 5 104,7 5 828,8 7 048,2
+8 5 219,1 5 333,4 6 247,9 7 907,0
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 119 326 S,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 118 897 S,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 131 252 S.
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 8 741,2 Euro,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 8 709,7 Euro,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 9 614,8 Euro.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von acht Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -808,9 +808,8 @@ Ein festes Gehalt gebührt:
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 25 047 S und
-- 2. für Richteramtsanwärter mit Prüfung 25 732 S.
-§ 66 Abs. 3 erster Satz ist anzuwenden.
+- 1. für Richteramtsanwärter ohne Prüfung 1 834,8 Euro und
+- 2. für Richteramtsanwärter mit Prüfung 1 885,0 Euro. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40014198","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1844,10 +1843,13 @@ Versetzung in den Ruhestand
 - 4. Zeiten der Kindererziehung im Sinne der §§ 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
 - 5. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
 (3) Der Richter des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
-(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach Abs. 3 beträgt
-- 1. für Zeiten nach § 53 Abs. 2 lit. h des Pensionsgesetzes 1965 25 000 S und
-- 2. für Zeiten nach § 53 Abs. 2 lit. i des Pensionsgesetzes 1965 50 000 S.
-Ändert sich der Gehaltsansatz V/2 eines Beamten der Allgemeinen Verwaltung, so sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
+(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach
+Abs. 3 beträgt
+1. für Zeiten nach § 53 Abs. 2 lit. h des
+Pensionsgesetzes 1965 ....................... 1 868,3 Euro und
+2. für Zeiten nach § 53 Abs. 2 lit. i des
+Pensionsgesetzes 1965 ....................... 3 736,6 Euro.
+Ändert sich nach dem 1. Jänner 2002 das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage, sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
 (5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 22 Abs. 2 des Gehaltsgesetzes 1956 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
 (6) Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Richters des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 56 des Pensionsgesetzes 1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Richters begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
@@ -1912,24 +1914,24 @@ in der Gehaltsgruppe
 in der ___________________________________________
 Gehaltsstufe I II III
 ___________________________________________
-Schilling
+Euro
 ____________________________________________________________________
-1 26 368 - -
-2 29 158 - -
-3 31 951 - -
-4 34 744 - -
-5 37 536 - -
-6 40 329 - -
-7 43 125 - -
-8 44 956 47 298 -
-9 47 610 50 089 50 743
-10 50 266 52 883 53 535
-11 52 925 55 677 59 123
-12 55 579 58 470 67 502
-13 58 232 61 259 70 294
-14 61 026 66 844 73 088
-15 63 818 72 429 75 878
-16 66 613 75 224 78 672
+1 1 931,6 - -
+2 2 135,9 - -
+3 2 340,6 - -
+4 2 545,1 - -
+5 2 749,6 - -
+6 2 954,3 - -
+7 3 159,1 - -
+8 3 293,2 3 464,8 -
+9 3 487,6 3 669,3 3 717,1
+10 3 682,2 3 873,9 3 921,6
+11 3 877,0 4 078,5 4 331,0
+12 4 071,4 4 283,2 4 944,8
+13 4 265,8 4 487,5 5 149,3
+14 4 470,4 4 896,6 5 354,0
+15 4 675,0 5 305,7 5 558,4
+16 4 879,7 5 510,5 5 763,0
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
 (4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
