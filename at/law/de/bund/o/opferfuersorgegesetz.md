@@ -44,6 +44,19 @@ language_status: "official"
 
 § 13e. Entschädigungen wegen politischer Maßregelung im öffentlichen Dienst werden nach Maßgabe der Bestimmungen des Bundesgesetzes vom 18. Juli 1952, BGBl. Nr. 181, gewährt.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12092788","since":"1964-01-01","amended_by":"BGBl. Nr. 323/1963"} -->
+
+§ 14a. (1) Österreichischen Staatsbürgern sowie Personen, die am 13. März 1938 österreichische Bundesbürger waren oder in einem vor dem 13. März 1938 gelegenen Zeitraum durch mehr als zehn Jahre ununterbrochen ihren Wohnsitz im Gebiete der Republik Österreich hatten und auf Grund einer Anordnung einer deutschen Verwaltungsbehörde oder einer Dienststelle der NSDAP. den Judenstern durch mindestens sechs Monate getragen haben, ist eine einmalige Entschädigung von 6000 S zu gewähren.
+(2) Auf diese Entschädigung sind Leistungen nach §§ 13a, 13c oder 14 anzurechnen, es sei denn, daß der Zeitraum nach Abs. 1 nicht mit dem Zeitraum einer anderen Freiheitsbeschränkung zusammenfällt.
+
+## § 14d
+<!-- {"label":"§ 14d","id":"NOR12092791","since":"1964-01-01","amended_by":"BGBl. Nr. 323/1963"} -->
+
+§ 14d. (1) Von den Entschädigungen gemäß §§ 14a bis c sind Personen ausgeschlossen, die auf Grund vorangeführter Tatbestände Anspruch auf Entschädigung gegenüber einem anderen Staat haben.
+(2) Auf Anspruchswerber nach den §§ 14, 14a bis c sind die Bestimmungen des § 15 Abs. 2 sinngemäß anzuwenden.
+(3) Auf Verfahren, betreffend Ansprüche nach den §§ 14, 14a bis c sind die Bestimmungen des § 13d sinngemäß anzuwenden.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092794","since":"1957-04-01","amended_by":"BGBl. Nr. 77/1957"} -->
 
@@ -59,3 +72,10 @@ language_status: "official"
 **(Anm.: aus BGBl. Nr. 77/1957, zu BGBl. Nr. 183/1947)**
 (1) Angelegenheiten der Fürsorge für die Opfer des Kampfes für ein freies, demokratisches Österreich und die Opfer der politischen Verfolgung sind in Gesetzgebung und Vollziehung auch in den Belangen Bundessache, in denen nicht schon auf Grund bestehender bundesverfassungsgesetzlicher Vorschriften die Zuständigkeit des Bundes zur Gesetzgebung und Vollziehung gegeben ist.
 (2) Die Bestimmungen des Abs. 1 treten rückwirkend mit dem 2. September 1947 in Kraft.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160963","since":"1964-01-01"} -->
+
+**Artikel II.**
+**(Anm.: aus BGBl. Nr. 323/1963, zu § 13a, BGBl. Nr. 183/1947)**
+Auf die gemäß Art. I Z. 12 zu leistende Entschädigung ist die Haftentschädigung, die der Witwe als Hinterbliebene bereits geleistet wurde, anzurechnen.
