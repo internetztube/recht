@@ -883,9 +883,10 @@ Außerkrafttreten
 § 77. Das Studienförderungsgesetz 1983 tritt mit Ablauf des 31. August 1992 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12124902","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
+<!-- {"label":"§ 78","id":"NOR12125339","since":"1994-01-12","amended_by":"BGBl. Nr. 29/1994"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie können frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Der § 3 Abs. 1 Z 9 und Abs. 5, der § 5 Abs. 2 und 3, der § 18 Abs. 1, der § 22a, der § 37 Abs. 3 bis 7, der § 38 Abs. 2 bis 7, der § 38 Abs. 5, der § 39 Abs. 2, der § 45 Abs. 2, der § 46 Abs. 1 Z 1, der § 47 Abs. 1 Z 4, der § 50 Abs. 2 und 3, der § 52, der § 76 Abs. 1 Z 1 und der § 78 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 343/1993 tritt mit 1. Oktober 1993 in Kraft.
+(4) Der § 3 Abs. 1 Z 8, der § 25, der § 37 Abs. 3 und Abs. 5, der § 38 Abs. 2, 4 und 7, der § 39 Abs. 2 und 3, der § 46 Abs. 1 Z 4, der § 47 Abs. 1 Z 3, der § 48 Abs. 1, der § 50 Abs. 4, der § 74 Abs. 7 und der § 76 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 29/1994 treten mit 1. Oktober 1993 in Kraft.
