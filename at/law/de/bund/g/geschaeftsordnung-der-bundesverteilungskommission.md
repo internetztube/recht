@@ -98,7 +98,7 @@ Ist ein Berichterstatter bestellt, so stimmt dieser in jedem Fall zuerst ab.
 (3) Dem Leiter der Geschäftsstelle obliegt für die von der Geschäftsstelle zu besorgenden Kanzleigeschäfte die Arbeitseinteilung und die Überwachung der laufenden Arbeiten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12006353","since":"1964-09-30"} -->
+<!-- {"label":"§ 12","id":"NOR40220824","since":"1965-08-04","amended_by":"BGBl. Nr. 241/1965"} -->
 
 § 12. (1) Die im Zusammenhang mit dem Einlauf und der Abfertigung von Geschäftsstücken der Bundesverteilungskommission sich ergebenden Arbeiten (mit Ausnahme der Reinschriften) sind von der Einlauf- und Abgangsstelle des Bundesministeriums für Finanzen zu besorgen.
 (2) Auf jedem einlaufenden Geschäftsstück ist sogleich ein Eingangsvermerk anzubringen.
@@ -106,8 +106,8 @@ Ist ein Berichterstatter bestellt, so stimmt dieser in jedem Fall zuerst ab.
 - a) je ein Register für die im § 13 genannten Geschäftsfälle;
 - b) ein für alle Register gemeinsames Namensverzeichnis, in Wien als Namenskartei;
 die Geschäftsstelle in Wien überdies
-- c) je ein Sammelverzeichnis der festgesetzten, von den Verteilungsquoten unabhängigen, sowie der vorläufigen und der endgültigen Entschädigungen;
-- d) ein Verzeichnis derjenigen Beträge, die vorläufig nicht verteilt werden (§ 34 des Verteilungsgesetzes Bulgarien).
+- c) für jedes Verteilungsgesetz gesondert je ein Sammelverzeichnis der festgesetzten, von Verteilungsquoten unabhängigen, sowie der vorläufigen und der endgültigen Entschädigungen,
+- d) für jedes Verteilungsgesetz gesondert je ein Verzeichnis derjenigen Beträge, die nach den Vorschriften dieses Verteilungsgesetzes vorläufig nicht verteilt werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12006354","since":"1964-09-30"} -->
@@ -141,10 +141,10 @@ die Geschäftsstelle in Wien überdies
 (2) Außensenate haben überdies eine Ausfertigung jeder Entscheidung dem Vorsitzenden der Bundesverteilungskommission vorzulegen, der die Eintragungen in die hiefür bestimmten Sammelverzeichnisse durch die Geschäftsstelle veranlaßt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12006358","since":"1964-09-30"} -->
+<!-- {"label":"§ 17","id":"NOR40220825","since":"1965-08-04","amended_by":"BGBl. Nr. 241/1965"} -->
 
-§ 17. (1) In den Entscheidungen der Feststellungssenate, die die Festsetzung einer Entschädigung enthalten, ist auf die gesetzlichen Bestimmungen über die Flüssigmachung nach Maßgabe der zufließenden Mittel hinzuweisen.
-(2) In den Entscheidungen der Feststellungssenate über die endgültige Entschädigung ist auf die Leistungsfrist gemäß § 32 Abs. 3 des Verteilungsgesetzes Bulgarien hinzuweisen.
+§ 17. (1) In den Entscheidungen der Feststellungssenate, die die Festsetzung einer Entschädigung enthalten, ist auf die gesetzlichen Bestimmungen des in Betracht kommenden Verteilungsgesetzes über die Flüssigmachung hinzuweisen.
+(2) In den Entscheidungen der Feststellungssenate, die sich auf die endgültige Entschädigung beziehen, ist die nach dem in Betracht kommenden Verteilungsgesetz maßgebende Leistungsfrist unter Hinweis auf die anzuwendende Vorschrift anzugeben.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12006359","since":"1964-09-30"} -->
