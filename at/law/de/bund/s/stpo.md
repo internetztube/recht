@@ -492,10 +492,10 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 61. Die beim Bundespräsidenten beglaubigten auswärtigen Gesandten und ihr eigentliches Gesandtschaftspersonal stehen nicht unter der österreichischen Gerichtsbarkeit. Auch die Haus- und Dienstleute dieser Gesandten und der sich in Österreich aufhaltenden fremden Souveräne, die zugleich Angehörige des Staates sind, dem der Souverän oder Gesandte angehört, unterstehen den österreichischen Gerichten nicht. Wäre daher mit solchen Personen eine Amtshandlung wegen einer strafbaren Handlung vorzunehmen, so hat die Behörde sich zwar nach Umständen der Person des Beschuldigten zu versichern, jedoch sogleich die Anzeige davon an das Bundesministerium für Auswärtige Angelegenheiten zur weiteren Eröffnung an den Souverän oder Gesandten wegen Übernahme des Beschuldigten zu machen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12030360","since":"1975-12-31"} -->
+<!-- {"label":"§ 62","id":"NOR12040842","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 **II. Befugnis zur Delegierung**
-§ 62. Die Gerichtshöfe zweiter Instanz sind berechtigt, nach Anhörung des Oberstaatsanwaltes aus Rücksichten der öffentlichen Sicherheit oder aus anderen wichtigen Gründen ausnahmsweise dem zuständigen Gerichte Strafsachen abzunehmen und sie einem anderen Gerichte derselben Art in ihrem Sprengel zuzuweisen.
+§ 62. Die Gerichtshöfe zweiter Instanz sind berechtigt, nach Anhörung des Oberstaatsanwaltes aus Rücksichten der öffentlichen Sicherheit oder aus anderen wichtigen Gründen ausnahmsweise dem zuständigen Gerichte Strafsachen abzunehmen und sie einem anderen Gerichte derselben Art in ihrem Sprengel zuzuweisen. Ein solcher wichtiger Grund liegt auch dann vor, wenn ein Verfahren gegen einen Richter oder Staatsanwalt des zuständigen oder eines diesem unterstellten Gerichtes zu führen ist.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12030361","since":"1975-12-31"} -->
@@ -907,6 +907,11 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 126. (1) Ergeben sich solche Widersprüche oder Mängel in bezug auf das Gutachten oder zeigt sich, daß es Schlüsse enthält, die aus den angegebenen Vordersätzen nicht folgerichtig gezogen sind, und lassen sich die Bedenken nicht durch eine nochmalige Vernehmung der Sachverständigen beseitigen, so ist das Gutachten eines anderen oder zweier anderer Sachverständiger einzuholen.
 (2) Handelt es sich um eine Begutachtung psychischer Zustände und Entwicklungen, so ist in einem solchen Fall das Gutachten eines Sachverständigen mit Lehrbefugnis (venia docendi) an einer in- oder ausländischen Universität einzuholen.
 
+## § 126a
+<!-- {"label":"§ 126a","id":"NOR12040858","since":"1999-04-10"} -->
+
+§ 126a. Der Bundesminister für Justiz ist ermächtigt, durch Verordnung für forensisch-psychiatrische Gutachten, die Gefährlichkeitsprognosen im Zusammenhang mit Sexual- und Gewaltstraftaten beinhalten, allgemeine Anforderungskriterien sowie eine Gebühr für Mühewaltung unter weitgehender Annäherung an außergerichtliche Einkünfte des Sachverständigen (§ 34 Abs. 1 des Gebührenanspruchsgesetzes 1975) festzusetzen.
+
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12030426","since":"1975-12-31"} -->
 
@@ -1106,9 +1111,9 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (6) Gegen einen Beschluß, mit dem ein Antrag auf Überwachung eines Fernmeldeverkehrs abgewiesen wird, steht dem Staatsanwalt die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu (§ 114).
 
 ## § 149c
-<!-- {"label":"§ 149c","id":"NOR12039407","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149c","id":"NOR12040859","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-§ 149c. (1) Die Durchführung der Überwachung des Fernmeldeverkehrs samt Aufnahme seines Inhalts hat im Einvernehmen mit den Fernmeldebehörden durch den Untersuchungsrichter oder die von ihm beauftragte Sicherheitsbehörde zu erfolgen. Der Untersuchungsrichter oder die Sicherheitsbehörde hat die Aufnahmen zu prüfen und diejenigen Teile in Schriftform zu übertragen, die für die Untersuchung von Bedeutung sind und als Beweismittel verwendet werden dürfen (Abs. 3).
+§ 149c. (1) Die Durchführung der Überwachung des Fernmeldeverkehrs samt Aufnahme seines Inhalts hat durch den Untersuchungsrichter oder die von ihm beauftragte Sicherheitsbehörde zu erfolgen. Der Untersuchungsrichter oder die Sicherheitsbehörde hat die Aufnahmen zu prüfen und diejenigen Teile in Schriftform zu übertragen, die für die Untersuchung von Bedeutung sind und als Beweismittel verwendet werden dürfen (Abs. 3).
 (2) Ergeben sich bei Prüfung der Aufnahme Hinweise auf eine strafbare Handlung einer anderen Person als derjenigen, die Anlaß zur Überwachung gegeben hat, so ist dieser Teil der Aufnahme gesondert schriftlich aufzuzeichnen, soweit die Verwendung als Beweismittel zulässig ist (Abs. 3).
 (3) Als Beweismittel dürfen die Überwachungsergebnisse, insbesondere die Aufnahmen und deren schriftliche Aufzeichnungen, bei sonstiger Nichtigkeit nur verwendet werden, sofern die Überwachung nach § 149a zulässig war:
 - 1. in einem Strafverfahren gegen den Beschuldigten, der Anlaß zur Überwachung gegeben hat, oder
@@ -1209,10 +1214,10 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (3) Wird einer Beschwerde gegen die Anordnung Folge gegeben oder die Anordnung des automationsunterstützten Datenabgleichs aus anderen Gründen widerrufen, so ist zugleich anzuordnen, daß alle in den Datenabgleich einbezogenen und alle durch ihn gewonnenen Daten zu vernichten und personenbezogene Daten, die auf andere Datenträger übertragen wurden, unverzüglich zu löschen sind (§ 3 Z 11 lit. a des Datenschutzgesetzes). Gleiches gilt, wenn der automationsunterstützte Datenabgleich ergibt, daß die Merkmale auf keine Person zutreffen.
 
 ## § 149k
-<!-- {"label":"§ 149k","id":"NOR12039415","since":"1997-10-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149k","id":"NOR12040861","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 § 149k. (1) Jeder Auftraggeber einer Datenverarbeitung, deren Daten in einen Abgleich nach § 149i einbezogen werden sollen, ist verpflichtet, die Datenverarbeitung auf die gesuchten Merkmale hin zu durchsuchen und alle Daten, die diese Merkmale enthalten, in lesbarer Form zu übermitteln. Hiebei hat er sich neben den gesuchten Merkmalen auf die Übermittlung der Namen, der Geburtsdaten und der Anschriften zu beschränken. Danach hat er allfällige Ergebnisse des Suchvorganges zu vernichten und – abweichend von den §§ 7 Abs. 4 und 18 Abs. 5 des Datenschutzgesetzes – lediglich die Daten der Übermittlung und den Beschluß nach Abs. 2 zu protokollieren.
-(2) Die Verpflichtung nach Abs. 1 hat der Untersuchungsrichter dem Auftraggeber mit Beschluß aufzutragen; dieser Beschluß hat die entsprechenden Anordnungen der Ratskammer (§ 149i Abs. 1 Z 2 bis 4) anzuführen. Die §§ 143 Abs. 2 und 145 sowie die Bestimmungen über die Hausdurchsuchung gelten sinngemäß.
+(2) Die Verpflichtung nach Abs. 1 hat der Untersuchungsrichter dem Auftraggeber mit Beschluß aufzutragen; dieser Beschluß hat die entsprechenden Anordnungen der Ratskammer (§ 149j Abs. 1 Z 2 bis 4) anzuführen. Die §§ 143 Abs. 2 und 145 sowie die Bestimmungen über die Hausdurchsuchung gelten sinngemäß.
 (3) Das Vernehmungsverbot des § 151 Abs. 1 Z 1 und die Rechte von Personen, die nach § 152 Abs. 1 Z 4 oder 5 oder nach § 31 Abs. 1 des Mediengesetzes von der Verbindlichkeit zur Ablegung eines Zeugnisses gesetzlich befreit sind, dürfen nicht umgangen werden (§§ 151 Abs. 2, 152 Abs. 3 und § 31 Abs. 2 des Mediengesetzes).
 
 ## § 149l
@@ -1240,12 +1245,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (6) Dem Rechtsschutzbeauftragten gebührt als Entschädigung für die Erfüllung seiner Aufgaben nach diesem Abschnitt für jede, wenn auch nur begonnene Stunde ein Zehntel der Entschädigung eines Ersatzmitgliedes des Verfassungsgerichtshofes für einen Sitzungstag (§ 4 Abs. 3 des Verfassungsgerichtshofgesetzes). Für die Vergütung seiner Reisekosten gelten die Bestimmungen der Reisegebührenvorschrift für Bundesbedienstete sinngemäß mit der Maßgabe, daß sein Wohnsitz als Dienstort gilt und daß ihm die Reisezulage in der Gebührenstufe 3 gebührt. Für die Bemessung der dem Rechtsschutzbeauftragten zustehenden Gebühren ist der Bundesminister für Justiz zuständig.
 
 ## § 149o
-<!-- {"label":"§ 149o","id":"NOR12039419","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149o","id":"NOR12040862","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 § 149o. (1) Dem Rechtsschutzbeauftragten obliegt die Prüfung und Kontrolle der Anordnung und Durchführung einer optischen oder akustischen Überwachung nach § 149d Abs. 1 Z 3 und eines automationsunterstützten Datenabgleichs nach § 149i. Zu diesem Zweck haben ihm Gerichte, Staatsanwaltschaften und Sicherheitsbehörden jederzeit Akteneinsicht zu gewähren und sind ihm auf sein Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle Auskünfte zu erteilen. Es ist ihm Gelegenheit zu geben, die Durchführung der erwähnten besonderen Ermittlungsmaßnahmen zu überwachen, und es ist ihm jederzeit Zutritt zu allen Räumen zu gewähren, in denen Aufnahmen oder sonstige Überwachungsergebnisse aufbewahrt werden oder der Datenabgleich durchgeführt wird.
 (2) Beantragt der Staatsanwalt die Anordnung einer Überwachung nach § 149d Abs. 1 Z 3 oder die Anordnung eines Datenabgleichs nach § 149i, so hat er dem Rechtsschutzbeauftragten zugleich eine Ausfertigung dieses Antrags samt einer Abschrift der Anzeige und der maßgebenden Erhebungsergebnisse zu übermitteln sowie im Fall des § 149e Abs. 2 zweiter Satz um Ermächtigung zur Antragstellung zu ersuchen. Eine Ermächtigung zu einem Antrag auf Überwachung nach § 149d Abs. 1 Z 3 in den ausschließlich der Berufsausübung gewidmeten Räumlichkeiten einer der in § 152 Abs. 1 Z 4 und 5 oder in § 31 Abs. 1 des Mediengesetzes erwähnten Personen darf der Rechtsschutzbeauftragte nur erteilen, wenn besonders schwerwiegende Gründe vorliegen, die diesen Eingriff verhältnismäßig erscheinen lassen.
 (3) Einen Beschluß, mit dem die Ratskammer eine Überwachung nach § 149d Abs. 1 Z 3 anordnet oder genehmigt oder einen Datenabgleich nach § 149i anordnet, hat der Untersuchungsrichter samt Abschriften (Ablichtungen) aller Aktenstücke, die für die Beurteilung der Anordnungsgründe von Bedeutung sein können, unverzüglich dem Rechtsschutzbeauftragten zu übermitteln. Dieser hat zu beurteilen, ob wegen Fehlens einer Voraussetzung der Anordnung, wie, Tatverdacht, Anordnungsgrund oder Verhältnismäßigkeit, Beschwerde an den Gerichtshof zweiter Instanz zu erheben ist (§ 114). Dieses Beschwerderecht erlischt mit dem Ablauf der Rechtsmittelfrist des Beschuldigten.
-(4) Nach Beendigung der Überwachung ist dem Rechtsschutzbeauftragten der Bericht nach § 149f Abs. 2 zu übermitteln und ihm Gelegenheit zu geben, die gesamte Aufnahme anzusehen und anzuhören sowie die hergestellten Bilder und schriftlichen Aufzeichnungen einzusehen, bevor diese zum Akt genommen werden (§ 149m Abs. 2). Er ist ferner berechtigt, die Vernichtung von Bildern und Teilen der schriftlichen Aufzeichnungen (§ 149g Abs. 6) zu beantragen und sich von der ordnungsgemäßen Vernichtung von Aufnahmen und Aufzeichnungen zu überzeugen. Das gleiche gilt für die ordnungsgemäße Löschung von Daten, die in einen Datenabgleich einbezogen oder durch ihn gewonnen wurden. Beabsichtigt der Untersuchungsrichter, einem solchen Antrag des Rechtsschutzbeauftragten nicht nachzukommen, so hat er unverzüglich die Entscheidung der Ratskammer einzuholen.
+(4) Nach Beendigung der Überwachung ist dem Rechtsschutzbeauftragten der Bericht nach § 149g Abs. 2 zu übermitteln und ihm Gelegenheit zu geben, die gesamte Aufnahme anzusehen und anzuhören sowie die hergestellten Bilder und schriftlichen Aufzeichnungen einzusehen, bevor diese zum Akt genommen werden (§ 149m Abs. 2). Er ist ferner berechtigt, die Vernichtung von Bildern und Teilen der schriftlichen Aufzeichnungen (§ 149g Abs. 6) zu beantragen und sich von der ordnungsgemäßen Vernichtung von Aufnahmen und Aufzeichnungen zu überzeugen. Das gleiche gilt für die ordnungsgemäße Löschung von Daten, die in einen Datenabgleich einbezogen oder durch ihn gewonnen wurden. Beabsichtigt der Untersuchungsrichter, einem solchen Antrag des Rechtsschutzbeauftragten nicht nachzukommen, so hat er unverzüglich die Entscheidung der Ratskammer einzuholen.
 (5) Bis zum 31. März eines jeden Jahres hat der Rechtsschutzbeauftragte dem Bundesminister für Justiz einen Bericht über seine Tätigkeit und seine Wahrnehmungen zur Anwendung der Bestimmungen über die optische und akustische Überwachung nach § 149d Abs. 1 Z 3 sowie über den automationsunterstützten Datenabgleich im vorangegangenen Jahr zu übermitteln.
 
 ## § 149p
@@ -3161,7 +3166,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (5) Soweit jedoch der Privatbeteiligte mit seinen privatrechtlichen Ansprüchen auf den Zivilrechtsweg verwiesen worden ist, bilden die zur zweckentsprechenden Geltendmachung seiner Ansprüche im Strafverfahren aufgewendeten Kosten seines Vertreters einen Teil der Kosten des zivilgerichtlichen Verfahrens, in dem über den Anspruch erkannt wird.
 
 ## § 393a
-<!-- {"label":"§ 393a","id":"NOR12039122","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 393a","id":"NOR12040874","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 § 393a. (1) Wird ein nicht lediglich auf Grund einer Privatanklage oder der Anklage eines Privatbeteiligten (§ 48) Angeklagter freigesprochen oder das Strafverfahren nach Durchführung einer Hauptverhandlung gemäß § 227 oder nach einer gemäß den §§ 353, 362 oder 363a erfolgten Wiederaufnahme oder Erneuerung des Strafverfahrens eingestellt, so hat ihm der Bund auf Antrag einen Beitrag zu den Kosten der Verteidigung zu leisten. Der Beitrag umfaßt die nötig gewesenen und vom Angeklagten wirklich bestrittenen baren Auslagen und außer im Fall des § 41 Abs. 2 auch einen Pauschalbeitrag zu den Kosten des Verteidigers, dessen sich der Angeklagte bedient. Der Pauschalbeitrag ist unter Bedachtnahme auf den Umfang und die Schwierigkeit der Verteidigung und das Ausmaß des notwendigen oder zweckmäßigen Einsatzes des Verteidigers festzusetzen. Er darf folgende Beträge nicht übersteigen:
 - 1. im Verfahren vor den Geschworenengerichten 60 000 S,
@@ -3171,7 +3176,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Wird ein Angeklagter in einem Strafverfahren, in dem die Vertretung durch einen Verteidiger in der Hauptverhandlung zwingend vorgeschrieben war (§ 41 Abs. 1 Z 1 und 2), lediglich einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung für schuldig erkannt, so gebührt ihm ein angemessener Teil des im Fall eines Freispruches oder einer Einstellung nach Abs. 1 Z 1, 2 oder 3 zustehenden Betrages.
 (3) Der Ersatzanspruch ist ausgeschlossen, soweit der Angeklagte den das Verfahren begründenden Verdacht vorsätzlich herbeigeführt hat oder das Verfahren lediglich deshalb beendet worden ist, weil der Angeklagte die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder weil die Ermächtigung zur Strafverfolgung in der Hauptverhandlung zurückgenommen worden ist. Der Ersatzanspruch steht auch dann nicht zu, wenn die Strafbarkeit der Tat aus Gründen entfällt, die erst nach Einbringung der Anklageschrift oder des Antrages auf Bestrafung eingetreten sind.
 (4) Der Antrag ist bei sonstigem Ausschluß innerhalb von drei Jahren nach der Entscheidung oder Verfügung zu stellen.
-(5) Gegen den Beschluß, mit dem über den Antrag entschieden worden ist, steht dem Staatsanwalt und dem Angeklagten die Beschwerde an den Gerichtshof zweiter Instanz offen. Sie ist binnen vierzehn Tagen einzubringen und hat aufschiebende Wirkung.
+(5) Gegen den Beschluß, mit dem über den Antrag entschieden worden ist, steht dem Staatsanwalt und dem Angeklagten die Beschwerde an den übergeordneten Gerichtshof offen. Sie ist binnen vierzehn Tagen einzubringen und hat aufschiebende Wirkung.
 (6) Weitergehende Rechte des Angeklagten nach diesem Bundesgesetz und dem Strafrechtlichen Entschädigungsgesetz bleiben unberührt.
 
 ## § 394
@@ -3370,11 +3375,11 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 422. (Anm.: aufgehoben durch BGBl. Nr. 526/1993)
 
 ## § 427
-<!-- {"label":"§ 427","id":"NOR12036911","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 427","id":"NOR12040875","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 § 427. (1) Ist der Angeklagte bei der Hauptverhandlung nicht erschienen, so kann in seiner Abwesenheit die Hauptverhandlung vorgenommen und das Urteil gefällt werden, jedoch bei sonstiger Nichtigkeit nur dann, wenn es sich um ein Vergehen handelt, der Angeklagte bereits vom Gericht vernommen und ihm die Vorladung zur Hauptverhandlung noch persönlich zugestellt wurde. In diesem Falle wird dem Angeklagten das Urteil durch einen hiezu bestimmten Richter eröffnet oder in Abschrift zugestellt.
 (2) Kann jedoch die Hauptverhandlung in Abwesenheit des Angeklagten nicht vorgenommen oder fortgesetzt werden, weil den vorstehend bezeichneten Bedingungen nicht entsprochen ist oder weil der Gerichtshof erachtet, daß in Abwesenheit des Angeklagten eine vollkommen beruhigende Aufklärung des Sachverhaltes nicht zu erwarten sei, so ist nach § 221 vorzugehen.
-(3) Gegen das in Abwesenheit des Angeklagten gefällte Urteil kann dieser beim Gerichtshof erster Instanz innerhalb von vierzehn Tagen Einspruch erheben. Die Nichtigkeitsbeschwerde und die Berufung gegen ein Abwesenheitsurteil können auch nach Ablauf der Anmeldungsfrist zusammen mit dem Einspruch angemeldet werden. Dem Einspruch ist stattzugeben, wenn nachgewiesen wird, daß der Angeklagte durch ein unabweisbares Hindernis abgehalten wurde, in der Hauptverhandlung zu erscheinen. In diesem Fall ist eine neue Hauptverhandlung anzuordnen. Bleibt der Angeklagte auch bei dieser aus, so ist das durch Einspruch angefochtene Urteil ihm gegenüber als rechtskräftig anzusehen. Über den Einspruch entscheidet der Gerichtshof zweiter Instanz nach Anhörung des Oberstaatsanwaltes in nichtöffentlicher Sitzung. Weist er den Einspruch zurück, so steht dem Angeklagten gegen das Urteil ein Rechtsmittel nicht mehr offen. Hat der Verurteilte zugleich mit dem Einspruche die Nichtigkeitsbeschwerde oder die Berufung ergriffen oder liegt eine von anderer Seite ergriffene Berufung oder Nichtigkeitsbeschwerde vor, so ist von dem Gerichte, dem die Akten nach Vorschrift der §§ 285 und 294 vorgelegt werden, vorerst über den Einspruch in nichtöffentlicher Sitzung nach Anhörung der Staatsanwaltschaft zu entscheiden; nur wenn der Einspruch zurückgewiesen wird, ist in die Prüfung der Berufung oder Nichtigkeitsbeschwerde einzugehen.
+(3) Gegen das in Abwesenheit des Angeklagten gefällte Urteil kann dieser beim Gerichtshof erster Instanz innerhalb von vierzehn Tagen Einspruch erheben. Die Nichtigkeitsbeschwerde und die Berufung gegen ein Abwesenheitsurteil können auch nach Ablauf der Anmeldungsfrist zusammen mit dem Einspruch angemeldet werden. Dem Einspruch ist stattzugeben, wenn nachgewiesen wird, daß der Angeklagte durch ein unabweisbares Hindernis abgehalten wurde, in der Hauptverhandlung zu erscheinen. In diesem Fall ist eine neue Hauptverhandlung anzuordnen. Über den Einspruch entscheidet der Gerichtshof zweiter Instanz nach Anhörung des Oberstaatsanwaltes in nichtöffentlicher Sitzung. Weist er den Einspruch zurück, so steht dem Angeklagten gegen das Urteil ein Rechtsmittel nicht mehr offen. Hat der Verurteilte zugleich mit dem Einspruche die Nichtigkeitsbeschwerde oder die Berufung ergriffen oder liegt eine von anderer Seite ergriffene Berufung oder Nichtigkeitsbeschwerde vor, so ist von dem Gerichte, dem die Akten nach Vorschrift der §§ 285 und 294 vorgelegt werden, vorerst über den Einspruch in nichtöffentlicher Sitzung nach Anhörung der Staatsanwaltschaft zu entscheiden; nur wenn der Einspruch zurückgewiesen wird, ist in die Prüfung der Berufung oder Nichtigkeitsbeschwerde einzugehen.
 
 ## § 428
 <!-- {"label":"§ 428","id":"NOR12030760","since":"1975-12-31"} -->
@@ -3738,11 +3743,11 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (3) § 296a gilt dem Sinne nach.
 
 ## § 478
-<!-- {"label":"§ 478","id":"NOR12030811","since":"1975-12-31"} -->
+<!-- {"label":"§ 478","id":"NOR12040879","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 § 478. (1) Gegen ein Urteil des Bezirksgerichtes, das gemäß § 459 über Ausbleiben des Angeklagten erlassen wurde, kann dieser binnen vierzehn Tagen von der Zustellung des Urteiles beim erkennenden Bezirksgericht Einspruch erheben, wenn ihm die Vorladung nicht gehörig zugestellt worden ist oder er nachweisen kann, daß er durch ein unabwendbares Hindernis abgehalten worden sei.
 (2) Über diesen Einspruch hat das Bezirksgericht nach vorläufiger Vernehmung des Anklägers zu erkennen. Verwirft es den Einspruch, so steht dem Angeklagten das Rechtsmittel der Beschwerde an den Gerichtshof erster Instanz binnen vierzehn Tagen zu. Der Angeklagte ist in diesem Falle berechtigt, mit diesem Rechtsmittel für den Fall der Verwerfung die Berufung zu verbinden, mit der nach den Bestimmungen der §§ 469 bis 472 zu verfahren ist.
-(3) Findet das Bezirksgericht oder infolge der Beschwerde der Gerichtshof den Einspruch begründet, so ist eine neue Verhandlung vor dem Bezirksgericht anzuordnen, bei der, wenn der Angeklagte erscheint, die Sache so verhandelt wird, wie im § 457 vorgeschrieben ist. Erscheint der Angeklagte bei dieser zweiten Verhandlung abermals nicht, so ist der Einspruch als nicht erhoben und das angefochtene Urteil als rechtskräftig anzusehen.
+(3) Findet das Bezirksgericht oder infolge der Beschwerde der Gerichtshof den Einspruch begründet, so ist eine neue Verhandlung vor dem Bezirksgericht anzuordnen, bei der, wenn der Angeklagte erscheint, die Sache so verhandelt wird, wie im § 457 vorgeschrieben ist.
 
 ## § 479
 <!-- {"label":"§ 479","id":"NOR12039134","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -3963,9 +3968,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 505. Ladungen und gerichtliche Entscheidungen und Verfügungen sind Soldaten in der Regel durch das unmittelbar vorgesetzte Kommando zuzustellen. Dieses hat das rechtzeitige Erscheinen des Geladenen zu veranlassen und ihn nötigenfalls auch ohne ein besonderes darauf gerichtetes Ersuchen dem Gerichte vorzuführen.
 
 ## § 506
-<!-- {"label":"§ 506","id":"NOR12030843","since":"1975-12-31"} -->
+<!-- {"label":"§ 506","id":"NOR12040882","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-§ 506. (1) Soldaten sind bei ihrer Vernehmung als Beschuldigte, Zeugen oder Sachverständige um ihren Standeskörper und Dienstgrad und, wenn sie als Beschuldigte vernommen werden, auch um den Tag zu befragen, an dem ihr Präsenzdienst begonnen hat (§§ 166, 199 und 240).
+§ 506. (1) Soldaten sind bei ihrer Vernehmung als Beschuldigte, Zeugen oder Sachverständige um ihren Standeskörper und Dienstgrad und, wenn sie als Beschuldigte vernommen werden, auch um den Tag zu befragen, an dem ihr Präsenz- oder Ausbildungsdienst begonnen hat (§§ 166, 199 und 240).
 (2) Der Dienstgrad und der Standeskörper des Beschuldigten sind in der Anklageschrift (§ 207 Abs. 2 Z. 1), im Strafantrag (§ 484), in der Urteilsausfertigung (§ 270 Abs. 2 Z. 2), in der öffentlichen Vorladung (§ 423 Z. 1), in Steckbriefen und Personsbeschreibungen (§ 416) und in allen Benachrichtigungen militärischer Stellen (§ 503) anzugeben.
 
 ## § 507
