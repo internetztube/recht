@@ -54,10 +54,11 @@ Artikel 6. (1) Für jedes Land besteht eine Landesbürgerschaft. Voraussetzung d
 (4) Ein Ausländer erwirbt durch Antritt eines öffentlichen Lehramtes an einer inländischen Hochschule die Landesbürgerschaft jenes Landes, in welchem die Lehranstalt gelegen ist, und gleichzeitig das Heimatrecht an seinem Amtsorte.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12007933","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 7","id":"NOR12012613","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
 
 Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Geburt, des Geschlechtes, des Standes, der Klasse und des Bekenntnisses sind ausgeschlossen.
 (2) Den öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
+(3) Amtsbezeichnungen können in der Form verwendet werden, die das Geschlecht des Amtsinhabers oder der Amtsinhaberin zum Ausdruck bringen. Gleiches gilt für Titel.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12002682","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -375,10 +376,10 @@ Artikel 35. (1) Die Mitglieder des Bundesrates und ihre Ersatzmänner werden von
 (4) Die Bestimmungen der Artikel 34 und 35 können nur abgeändert werden, wenn im Bundesrat - abgesehen von der für seine Beschlußfassung überhaupt erforderlichen Stimmenmehrheit - die Mehrheit der Vertreter von wenigstens vier Ländern die Änderung angenommen hat.
 
 ## Art. 36
-<!-- {"label":"Art. 36","id":"NOR12010775","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 36","id":"NOR12012614","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
 
 Artikel 36. (1) Im Vorsitz des Bundesrates wechseln die Länder halbjährlich in alphabetischer Reihenfolge.
-(2) Als Vorsitzender fungiert der an erster Stelle entsendete Vertreter des zum Vorsitz berufenen Landes; die Bestellung der Stellvertreter regelt die Geschäftsordnung des Bundesrates.
+(2) Als Vorsitzender fungiert der an erster Stelle entsendete Vertreter des zum Vorsitz berufenen Landes; die Bestellung der Stellvertreter regelt die Geschäftsordnung des Bundesrates. Der Vorsitzende führt den Titel "Präsident des Bundesrates", seine Stellvertreter den Titel "Vizepräsident des Bundesrates".
 (3) Der Bundesrat wird von seinem Vorsitzenden an den Sitz des Nationalrates einberufen. Der Vorsitzende ist verpflichtet, den Bundesrat sofort einzuberufen, wenn wenigstens ein Viertel seiner Mitglieder oder die Bundesregierung es verlangt.
 (4) Die Landeshauptmänner sind berechtigt, an allen Verhandlungen des Bundesrates teilzunehmen. Sie haben nach den näheren Bestimmungen der Geschäftsordnung des Bundesrates das Recht, auf ihr Verlangen jedesmal zu Angelegenheiten ihres Landes gehört zu werden.
 
@@ -409,10 +410,10 @@ Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzen
 (2) Die Beschlüsse der Bundesversammlung über eine Kriegserklärung sind vom Bundeskanzler amtlich kundzumachen.
 
 ## Art. 41
-<!-- {"label":"Art. 41","id":"NOR12010014","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 41","id":"NOR12012615","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
 
 D. Der Weg der Bundesgesetzgebung.
-Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat entweder als Anträge seiner Mitglieder oder als Vorlagen der Bundesregierung. Der Bundesrat kann (Anm.: vgl. Art. III Abs. 3 BVG, StGBl. Nr. 232/1945) durch Vermittlung der Bundesregierung Gesetzesanträge im Nationalrat stellen.
+Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge seiner Mitglieder oder des Bundesrates sowie als Vorlagen der Bundesregierung.
 (2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Hauptwahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
 
 ## Art. 42
@@ -733,10 +734,10 @@ Artikel 78. (1) In besonderen Fällen können Bundesminister auch ohne gleichzei
 (3) Der Staatssekretär ist dem Bundesminister unterstellt und an seine Weisungen gebunden.
 
 ## Art. 79
-<!-- {"label":"Art. 79","id":"NOR12008103","since":"1975-07-09","amended_by":"BGBl. Nr. 368/1975"} -->
+<!-- {"label":"Art. 79","id":"NOR12012616","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
 
 **3. Bundesheer.**
-Artikel79. (1) Dem Bundesheer obliegt die militärische Landesverteidigung.
+Artikel79. (1) Dem Bundesheer obliegt die militärische Landesverteidigung. Es ist nach den Grundsätzen eines Milizsystems einzurichten.
 (2) Das Bundesheer ist, soweit die gesetzmäßige zivile Gewalt seine Mitwirkung in Anspruch nimmt, ferner bestimmt
 - 1. auch über den Bereich der militärischen Landesverteidigung hinaus
   - a) zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit sowie der demokratischen Freiheiten der Einwohner
@@ -1296,9 +1297,9 @@ wurde, so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nic
 Art. 139a. Der Verfassungsgerichtshof erkennt über die Frage, ob bei der Wiederverlautbarung einer Rechtsvorschrift die Grenzen der erteilten Ermächtigung überschritten wurden, auf Antrag eines Gerichtes; sofern aber die Wiederverlautbarung der Rechtsvorschrift die Voraussetzung eines Erkenntnisses des Verfassungsgerichtshofes selbst bildet, von Amts wegen; bei Rechtsvorschriften, die vom Bund wiederverlautbart wurden, auch auf Antrag einer Landesregierung, bei Rechtsvorschriften, die von einem Land wiederverlautbart wurden, auch auf Antrag der Bundesregierung. Er erkennt ferner über die Frage, ob bei der Wiederverlautbarung einer Rechtsvorschrift die Grenzen der erteilten Ermächtigung überschritten wurden, auf Antrag einer Person, die dadurch unmittelbar in ihren Rechten verletzt zu sein behauptet, sofern die wiederverlautbarte Rechtsvorschrift ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist. Art. 89 Abs. 2, 3 und 5 sowie Art. 139 Abs. 2 bis 6 sind sinngemäß anzuwenden.
 
 ## Art. 140
-<!-- {"label":"Art. 140","id":"NOR12008238","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
+<!-- {"label":"Art. 140","id":"NOR12012617","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
 
-Art. 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Verwaltungsgerichtshofes, des Obersten Gerichtshofes oder eines zur Entscheidung in zweiter Instanz berufenen Gerichtes, sofern aber der Verfassungsgerichtshof ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung oder eines Drittels der Mitglieder des Nationalrates. Durch Landesverfassungsgesetz kann bestimmt werden, daß ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+Art. 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Verwaltungsgerichtshofes, des Obersten Gerichtshofes oder eines zur Entscheidung in zweiter Instanz berufenen Gerichtes, sofern aber der Verfassungsgerichtshof ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates. Durch Landesverfassungsgesetz kann bestimmt werden, daß ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof ein Gesetz anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Verfassungsmäßigkeit des Gesetzes dennoch fortzusetzen.
 (3) Der Verfassungsgerichtshof darf ein Gesetz nur insoweit als verfassungswidrig aufheben, als seine Aufhebung ausdrücklich beantragt wurde oder als der Verfassungsgerichtshof das Gesetz in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zu der Auffassung, daß das ganze Gesetz von einem nach der Kompetenzverteilung nicht berufenen Gesetzgebungsorgan erlassen oder in verfassungswidriger Weise kundgemacht wurde, so hat er das ganze Gesetz als verfassungswidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung des ganzen Gesetzes offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß dem letzten Satz des Abs. 1 gestellt hat oder deren Rechtssache Anlaß für die Einleitung eines amtswegigen Gesetzesprüfungsverfahrens gegeben hat.
 (4) Ist das Gesetz im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob das Gesetz verfassungswidrig war. Abs. 3 gilt sinngemäß.
