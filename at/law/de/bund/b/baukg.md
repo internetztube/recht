@@ -13,43 +13,17 @@ language_status: "official"
 # Bauarbeitenkoordinationsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12117216","since":"1999-06-25","amended_by":"BGBl. I Nr. 85/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40026533","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 Geltungsbereich
 § 1. (1) Dieses Bundesgesetz soll Sicherheit und Gesundheitsschutz der Arbeitnehmer auf Baustellen durch die Koordinierung bei der Vorbereitung und Durchführung von Bauarbeiten gewährleisten.
 (2) Dieses Bundesgesetz gilt für alle Baustellen, auf denen Arbeitnehmer beschäftigt werden.
 (3) Dieses Bundesgesetz gilt nicht für die Beschäftigung von
 - 1. Arbeitnehmern der Länder, Gemeinden und Gemeindeverbände, die nicht in Betrieben beschäftigt sind;
-- 2. Arbeitnehmern des Bundes in Dienststellen, auf die das Bundesbediensteten-Schutzgesetz, BGBl. Nr. 164/1977, anzuwenden ist;
+- 2. Arbeitnehmern des Bundes in Dienststellen, auf die das Bundes-Bedienstetenschutzgesetz (B-BSG), BGBl. I Nr. 70/1999, anzuwenden ist;
 - 3. Arbeitnehmern in land- und forstwirtschaftlichen Betrieben im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287.
 (4) Dieses Bundesgesetz gilt nicht für Bohr- und Förderarbeiten in mineralgewinnenden Betrieben, die dem Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, unterliegen.
 (5) Dieses Bundesgesetz gilt unbeschadet der im Bundesgesetz über Sicherheit und Gesundheitsschutz bei der Arbeit (ArbeitnehmerInnenschutzgesetz - ASchG), BGBl. Nr. 450/1994, geregelten Verpflichtungen der Arbeitgeber, für Sicherheit und Gesundheitsschutz der Arbeitnehmer bei der Arbeit zu sorgen.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12116324","since":"1999-07-01"} -->
-
-Begriffsbestimmungen
-§ 2. (1) Bauherr im Sinne dieses Bundesgesetzes ist eine natürliche oder juristische Person, in deren Auftrag ein Bauwerk ausgeführt wird.
-(2) Projektleiter im Sinne dieses Bundesgesetzes ist eine natürliche oder juristische Person, die vom Bauherrn mit der Planung, der Ausführung oder der Überwachung der Ausführung des Bauwerks beauftragt ist.
-(3) Baustellen im Sinne dieses Bundesgesetzes sind zeitlich begrenzte oder ortsveränderliche Baustellen, an denen Hoch- und Tiefbauarbeiten durchgeführt werden. Dazu zählen insbesondere folgende Arbeiten: Aushub, Erdarbeiten, Bauarbeiten im engeren Sinn, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltungs-, Maler- und Reinigungsarbeiten, Sanierung.
-(4) Vorbereitungsphase ist der Zeitraum vom Beginn der Planungsarbeiten bis zur Auftragsvergabe.
-(5) Ausführungsphase ist der Zeitraum von der Auftragsvergabe bis zum Abschluß der Bauarbeiten.
-(6) Koordinator für Sicherheit und Gesundheitsschutz für die Vorbereitungsphase im Sinne dieses Bundesgesetzes (Planungskoordinator) ist eine natürliche oder juristische Person, die vom Bauherrn oder Projektleiter mit der Durchführung der in § 4 genannten Aufgaben für die Vorbereitungsphase des Bauwerks betraut wird.
-(7) Koordinator für Sicherheit und Gesundheitsschutz für die Ausführungsphase im Sinne dieses Bundesgesetzes (Baustellenkoordinator) ist eine natürliche oder juristische Person, die vom Bauherrn oder Projektleiter mit der Durchführung der in § 5 genannten Aufgaben für die Ausführungsphase des Bauwerks betraut wird.
-(8) Selbständiger ist eine Person, die nicht Arbeitgeber oder Arbeitnehmer ist und die ihre berufliche Tätigkeit zur Ausführung des Bauwerks ausübt.
-(9) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Arbeitnehmer, Arbeitgeber, Bauherr, Projektleiter, Koordinator) gilt die gewählte Form für beide Geschlechter.
-(10) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweise auf die jeweils geltende Fassung.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12116325","since":"1999-07-01"} -->
-
-Bestellung von Koordinatoren für Sicherheit und Gesundheitsschutz
-§ 3. (1) Werden auf einer Baustelle gleichzeitig oder aufeinanderfolgend Arbeitnehmer mehrerer Arbeitgeber tätig, so hat der Bauherr einen Planungskoordinator für die Vorbereitungsphase und einen Baustellenkoordinator für die Ausführungsphase zu bestellen. Dieselbe Person kann Planungs- und Baustellenkoordinator sein.
-(2) Als Koordinator darf eine natürliche oder eine juristische Person bestellt werden. Bei Bestellung einer juristischen Person zum Koordinator ist eine natürliche Person zu benennen, die die Koordinationsaufgaben für die juristische Person wahrnimmt.
-(3) Als Koordinator darf nur eine Person bestellt werden, die über eine einschlägige Ausbildung und eine einschlägige Berufserfahrung verfügt. Dazu zählen insbesondere Baumeister und Personen, die ein Universitätsstudium, ein Fachhochschulstudium, eine höhere technische Lehranstalt oder eine vergleichbare Ausbildung jeweils auf dem Gebiet des Hoch- oder Tiefbaus erfolgreich abgeschlossen haben und die eine mindestens dreijährige einschlägige betriebliche Tätigkeit nachweisen können.
-(4) Die Bestellung des Planungskoordinators hat zu Beginn der Planungsarbeiten zu erfolgen. Die Bestellung des Baustellenkoordinators hat spätestens bei Auftragsvergabe zu erfolgen.
-(5) Ist in Katastrophenfällen, bei unaufschiebbaren oder bei kurzfristig zu erledigenden Arbeiten eine rechtzeitige Bestellung gemäß Abs. 4 nicht möglich, ist die Bestellung so rasch wie möglich, spätestens jedoch am Tag des Arbeitsbeginns nachzuholen.
-(6) Die Bestellung hat schriftlich zu erfolgen. Sie ist nur wirksam, wenn ihr der Bestellte nachweislich zugestimmt hat.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12116326","since":"1999-07-01"} -->
@@ -63,10 +37,36 @@ Vorbereitung des Bauprojekts
 - 4. eine Unterlage für spätere Arbeiten gemäß § 8 zusammenzustellen,
 - 5. darauf zu achten, daß der Bauherr oder der Projektleiter, wenn ein solcher eingesetzt ist, die Unterlage gemäß § 8 berücksichtigt.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12116327","since":"1999-07-01"} -->
+## Art. 2 § 2
+<!-- {"label":"Art. 2 § 2","id":"NOR40026534","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
-Ausführung des Bauwerks
+**Begriffsbestimmungen**
+§ 2. (1) Bauherr im Sinne dieses Bundesgesetzes ist eine natürliche oder juristische Person oder sonstige Gesellschaft mit Rechtspersönlichkeit, in deren Auftrag ein Bauwerk ausgeführt wird.
+(2) Projektleiter im Sinne dieses Bundesgesetzes ist eine natürliche oder juristische Person oder sonstige Gesellschaft mit Rechtspersönlichkeit, die vom Bauherrn mit der Planung, der Ausführung oder der Überwachung der Ausführung des Bauwerks beauftragt ist. Als Projektleiter kann auch ein fachkundiger Dritter bestellt werden, der Arbeiten im Zusammenhang mit dem Bauvorhaben im Auftrag des Bauherrn durchführt.
+(3) Baustellen im Sinne dieses Bundesgesetzes sind zeitlich begrenzte oder ortsveränderliche Baustellen, an denen Hoch- und Tiefbauarbeiten durchgeführt werden. Dazu zählen insbesondere folgende Arbeiten: Aushub, Erdarbeiten, Bauarbeiten im engeren Sinn, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltungs-, Maler- und Reinigungsarbeiten, Sanierung.
+(4) Vorbereitungsphase ist der Zeitraum vom Beginn der Planungsarbeiten bis zur Auftragsvergabe.
+(5) Ausführungsphase ist der Zeitraum von der Auftragsvergabe bis zum Abschluß der Bauarbeiten.
+(6) Koordinator für Sicherheit und Gesundheitsschutz für die Vorbereitungsphase im Sinne dieses Bundesgesetzes (Planungskoordinator) ist eine natürliche oder juristische Person oder sonstige Gesellschaft mit Rechtspersönlichkeit, die vom Bauherrn oder Projektleiter mit der Durchführung der in § 4 genannten Aufgaben für die Vorbereitungsphase des Bauwerks betraut wird.
+(7) Koordinator für Sicherheit und Gesundheitsschutz für die Ausführungsphase im Sinne dieses Bundesgesetzes (Baustellenkoordinator) ist eine natürliche oder juristische Person oder sonstige Gesellschaft mit Rechtspersönlichkeit, die vom Bauherrn oder Projektleiter mit der Durchführung der in § 5 genannten Aufgaben für die Ausführungsphase des Bauwerks betraut wird.
+(8) Selbständiger ist eine Person, die nicht Arbeitgeber oder Arbeitnehmer ist und die ihre berufliche Tätigkeit zur Ausführung des Bauwerks ausübt.
+(9) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Arbeitnehmer, Arbeitgeber, Bauherr, Projektleiter, Koordinator) gilt die gewählte Form für beide Geschlechter.
+(10) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweise auf die jeweils geltende Fassung.
+
+## Art. 2 § 3
+<!-- {"label":"Art. 2 § 3","id":"NOR40026535","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Bestellung von Koordinatoren für Sicherheit und Gesundheitsschutz**
+§ 3. (1) Werden auf einer Baustelle gleichzeitig oder aufeinanderfolgend Arbeitnehmer mehrerer Arbeitgeber tätig, so hat der Bauherr einen Planungskoordinator für die Vorbereitungsphase und einen Baustellenkoordinator für die Ausführungsphase zu bestellen. Dieselbe Person kann Planungs- und Baustellenkoordinator sein. Der Bauherr kann die Aufgaben des Planungs- und Baustellenkoordinators selbst wahrnehmen, wenn er die Voraussetzungen nach Abs. 3 erfüllt.
+(2) Als Koordinator kann eine natürliche oder juristische Person oder sonstige Gesellschaft mit Rechtspersönlichkeit bestellt werden. Bei Bestellung einer juristischen Person oder sonstigen Gesellschaft mit Rechtspersönlichkeit hat diese eine oder mehrere natürliche Personen zur Wahrnehmung der Koordinationsaufgaben für sie zu benennen. § 3 Abs. 4 dritter und vierter Satz gilt.
+(3) Als Koordinator darf nur eine Person bestellt werden, die über eine für die jeweilige Bauwerksplanung oder Bauwerksausführung einschlägige Ausbildung und eine mindestens dreijährige einschlägige Berufserfahrung verfügt. Dazu zählen insbesondere Baumeister und Personen, die eine sonstige baugewerbliche Ausbildung erfolgreich abgeschlossen haben, sowie Personen, die ein Universitätsstudium, ein Fachhochschulstudium, eine höhere technische Lehranstalt oder eine vergleichbare Ausbildung jeweils auf dem Gebiet des Hoch- oder Tiefbaus erfolgreich abgeschlossen haben. Wird eine juristische Person oder sonstige Gesellschaft mit Rechtspersönlichkeit zum Koordinator bestellt, müssen diese Voraussetzungen von jeder gemäß Abs. 2 benannten natürlichen Person erbracht werden.
+(4) Die Bestellung des Planungskoordinators hat zu Beginn der Planungsarbeiten zu erfolgen. Die Bestellung des Baustellenkoordinators hat spätestens bei Auftragsvergabe zu erfolgen. Die Bestellung mehrerer Personen zu nacheinander tätigen Planungs- oder Baustellenkoordinatoren ist zulässig. Die Bestellung mehrerer Personen zu nebeneinander tätigen Planungs- oder Baustellenkoordinatoren ist nur zulässig, wenn deren Verantwortungsbereiche räumlich klar voneinander abgegrenzt sind.
+(5) Ist in Katastrophenfällen, bei unaufschiebbaren oder bei kurzfristig zu erledigenden Arbeiten eine rechtzeitige Bestellung gemäß Abs. 4 nicht möglich und müssen die Arbeiten aber fortgesetzt werden, so ist die Bestellung so rasch wie möglich, spätestens jedoch am Tag des Beginns der fortgesetzten Arbeiten, nachzuholen.
+(6) Die Bestellung hat schriftlich zu erfolgen. Sie ist nur wirksam, wenn ihr der Bestellte nachweislich zugestimmt hat.
+
+## Art. 2 § 5
+<!-- {"label":"Art. 2 § 5","id":"NOR40026536","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Ausführung des Bauwerks**
 § 5. (1) Der Baustellenkoordinator hat zu koordinieren:
 - 1. die Umsetzung der allgemeinen Grundsätze der Gefahrenverhütung gemäß § 7 ASchG bei der technischen und organisatorischen Planung, bei der Einteilung der Arbeiten, die gleichzeitig oder nacheinander durchgeführt werden, bei der Abschätzung der voraussichtlichen Dauer für die Durchführung dieser Arbeiten sowie bei der Durchführung der Arbeiten,
 - 2. die Umsetzung der für die betreffende Baustelle geltenden Bestimmungen über Sicherheit und Gesundheitsschutz bei der Arbeit,
@@ -79,55 +79,8 @@ Ausführung des Bauwerks
 - 1. die Zusammenarbeit und die Koordination der Tätigkeiten zum Schutz der Arbeitnehmer und zur Verhütung von Unfällen und berufsbedingten Gesundheitsgefährdungen zwischen den Arbeitgebern zu organisieren und dabei auch auf der Baustelle tätige Selbständige einzubeziehen,
 - 2. für die gegenseitige Information der Arbeitgeber und der auf der Baustelle tätigen Selbständigen zu sorgen,
 - 3. den Sicherheits- und Gesundheitsschutzplan und die Unterlage unter Berücksichtigung des Fortschritts der Arbeiten und eingetretener Änderungen anzupassen oder anpassen zu lassen,
-- 4. die erforderlichen Maßnahmen zu treffen, damit nur befugte Personen die Baustelle betreten.
-(4) Stellt der Baustellenkoordinator bei Besichtigungen der Baustelle Gefahren für Sicherheit und Gesundheit der Arbeitnehmer fest, hat er unverzüglich den Bauherrn oder den Projektleiter zu informieren. Der Baustellenkoordinator hat das Recht, sich an das Arbeitsinspektorat zu wenden, wenn er der Auffassung ist, daß die getroffenen Maßnahmen und bereitgestellten Mittel nicht ausreichen, um die Sicherheit und den Gesundheitsschutz am Arbeitsplatz sicherzustellen, nachdem er erfolglos eine Beseitigung dieser Mißstände verlangt hat.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR12116329","since":"1999-07-01"} -->
-
-Sicherheits- und Gesundheitsschutzplan
-§ 7. (1) Der Bauherr hat dafür zu sorgen, daß vor Eröffnung der Baustelle ein Sicherheits- und Gesundheitsschutzplan erstellt wird für Baustellen, für die eine Vorankündigung gemäß § 6 erforderlich ist und für Baustellen, auf denen Arbeiten zu verrichten sind, die mit besonderen Gefahren für Sicherheit und Gesundheit der Arbeitnehmer verbunden sind.
-(2) Arbeiten, die mit besonderen Gefahren für Sicherheit und Gesundheit der Arbeitnehmer verbunden sind, sind insbesondere:
-- 1. Arbeiten, bei denen die Gefahr des Absturzes, des Verschüttetwerdens oder des Versinkens besteht, wenn diese Gefahr durch die Art der Tätigkeit, die angewandten Arbeitsverfahren oder die Umgebungsbedingungen auf der Baustelle erhöht wird, wie Arbeiten im Verkehrsbereich oder in der Nähe von Gasleitungen,
-- 2. Arbeiten, bei denen die Arbeitnehmer gefährlichen Arbeitsstoffen ausgesetzt sind, die entweder eine besondere Gefahr für die Sicherheit und die Gesundheit der Arbeitnehmer darstellen oder für die Eignungs- und Folgeuntersuchungen gemäß der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ), BGBl. II Nr. 27/1997, vorgeschrieben sind,
-- 3. Arbeiten mit ionisierenden Strahlen, die die Festlegung von Kontroll- oder Überwachungsbereichen gemäß dem Strahlenschutzgesetz, BGBl. Nr. 227/1969, erfordern,
-- 4. Arbeiten in der Nähe von Hochspannungsleitungen,
-- 5. Arbeiten, bei denen die Gefahr des Ertrinkens besteht,
-- 6. Brunnenbau, unterirdische Erdarbeiten und Tunnelbau,
-- 7. Arbeiten mit Tauchgeräten,
-- 8. Arbeiten in Druckkammern,
-- 9. Arbeiten, bei denen Sprengstoff eingesetzt wird,
-- 10. die Errichtung oder der Abbau von schweren Fertigbauelementen.
-(3) Der Sicherheits- und Gesundheitsschutzplan muß beinhalten:
-- 1. die für die betreffende Baustelle geltenden Bestimmungen über Sicherheit und Gesundheitsschutz bei der Arbeit, wobei betriebliche Tätigkeiten auf dem Gelände der Baustelle zu berücksichtigen sind;
-- 2. Maßnahmen bezüglich der Arbeiten, die mit besonderen Gefahren für die Sicherheit und Gesundheit der Arbeitnehmer verbunden sind.
-(4) Der Sicherheits- und Gesundheitsschutzplan ist in der Vorbereitungsphase zu erstellen.
-(5) Der Sicherheits- und Gesundheitsschutzplan ist bei Fortschritt der Arbeiten oder bei eingetretenen Änderungen unverzüglich anzupassen, falls dies zum Schutz der Sicherheit und Gesundheit der Arbeitnehmer erforderlich ist. Vor der Anpassung des Sicherheits- und Gesundheitsschutzplanes sind nach Möglichkeit die Sicherheitsvertrauenspersonen der betroffenen Arbeitgeber anzuhören. Wenn Änderungen des Sicherheits- und Gesundheitsschutzplanes auf Grund von Entscheidungen oder Anordnungen des Bauherrn oder Projektleiters erfolgen, so ist dies im Plan festzuhalten.
-(6) Der Sicherheits- und Gesundheitsschutzplan ist in der Vorbereitungs- und in der Ausführungsphase zu berücksichtigen.
-(7) Der Bauherr hat dafür zu sorgen, daß die betroffenen Arbeitgeber, deren Präventivfachkräfte und Arbeitnehmer sowie die auf der Baustelle tätigen Selbständigen Zugang zum Sicherheits- und Gesundheitsschutzplan haben.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR12116330","since":"1999-07-01"} -->
-
-Unterlage für spätere Arbeiten
-§ 8. (1) Der Bauherr hat dafür zu sorgen, daß eine Unterlage für spätere Arbeiten am Bauwerk erstellt wird.
-(2) Die Unterlage hat für Sicherheit und Gesundheitsschutz der Arbeitnehmer bedeutende Angaben zu enthalten, die bei späteren Arbeiten wie Nutzung, Wartung, Instandhaltung, Umbauarbeiten oder Abbruch zu berücksichtigen sind. Die Unterlage muß den Merkmalen des Bauwerks Rechnung tragen.
-(3) Die Unterlage ist in der Vorbereitungsphase zu erstellen.
-(4) Die Unterlage ist bei Fortschritt der Arbeiten oder bei eingetretenen Änderungen anzupassen.
-(5) Die Unterlage ist in der Vorbereitungs- und in der Ausführungsphase zu berücksichtigen.
-(6) Der Bauherr hat dafür zu sorgen, daß die Unterlage für die Dauer des Bestandes des Bauwerks in geeigneter Weise aufbewahrt wird.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12116332","since":"1999-07-01"} -->
-
-Strafbestimmungen
-§ 10. Eine Verwaltungsübertretung, die mit Geldstrafe von 2 000 S bis 100 000 S, im Wiederholungsfall mit Geldstrafe von 4 000 S bis 200 000 S zu bestrafen ist, begeht, wer
-- 1. als Bauherr die Verpflichtungen nach § 3, § 4 Abs. 1, § 6, § 7 oder § 8 dieses Bundesgesetzes verletzt,
-- 2. als Projektleiter im Fall einer Übertragung nach § 9 Abs. 1 die Verpflichtungen gemäß § 3, § 4 Abs. 1, § 6, § 7 oder § 8 dieses Bundesgesetzes verletzt,
-- 3. als Planungskoordinator seine Verpflichtungen nach § 4 Abs. 2 verletzt,
-- 4. als Baustellenkoordinator die Verpflichtungen nach § 5 verletzt,
-- 5. als Bauherr im Fall des § 9 Abs. 3 nicht dafür sorgt, daß der Koordinator die Verpflichtungen nach § 4 Abs. 2 und § 5 erfüllt,
-- 6. als Projektleiter im Fall des § 9 Abs. 4 nicht dafür sorgt, daß der Koordinator die Verpflichtungen nach § 4 Abs. 2 und § 5 erfüllt.
+- 4. die erforderlichen Maßnahmen zu veranlassen, damit nur befugte Personen die Baustelle betreten.
+(4) Stellt der Baustellenkoordinator bei Besichtigungen der Baustelle Gefahren für Sicherheit und Gesundheit der Arbeitnehmer fest, hat er unverzüglich den Bauherrn oder den Projektleiter sowie die Arbeitgeber und die allenfalls auf der Baustelle tätigen Selbständigen zu informieren. Der Baustellenkoordinator hat das Recht, sich an das Arbeitsinspektorat zu wenden, wenn er der Auffassung ist, daß die getroffenen Maßnahmen und bereitgestellten Mittel nicht ausreichen, um die Sicherheit und den Gesundheitsschutz am Arbeitsplatz sicherzustellen, nachdem er erfolglos eine Beseitigung dieser Mißstände verlangt hat.
 
 ## Art. 2 § 6
 <!-- {"label":"Art. 2 § 6","id":"NOR12116328","since":"1999-07-01"} -->
@@ -149,6 +102,47 @@ Strafbestimmungen
 - 8. die Angabe der bereits beauftragten Unternehmen.
 (5) Die Vorankündigung ist bei Änderungen anzupassen.
 
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR40026537","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Sicherheits- und Gesundheitsschutzplan**
+§ 7. (1) Der Bauherr hat dafür zu sorgen, daß vor Eröffnung der Baustelle ein Sicherheits- und Gesundheitsschutzplan erstellt wird für Baustellen, für die eine Vorankündigung gemäß § 6 erforderlich ist und für Baustellen, auf denen Arbeiten zu verrichten sind, die mit besonderen Gefahren für Sicherheit und Gesundheit der Arbeitnehmer verbunden sind.
+(2) Arbeiten, die mit besonderen Gefahren für Sicherheit und Gesundheit der Arbeitnehmer verbunden sind, sind insbesondere:
+- 1. Arbeiten, bei denen die Gefahr des Absturzes, des Verschüttetwerdens oder des Versinkens besteht, wenn diese Gefahr durch die Art der Tätigkeit, die angewandten Arbeitsverfahren oder die Umgebungsbedingungen auf der Baustelle erhöht wird, wie Arbeiten im Verkehrsbereich oder in der Nähe von Gasleitungen,
+- 2. Arbeiten, bei denen die Arbeitnehmer gefährlichen Arbeitsstoffen ausgesetzt sind, die entweder eine besondere Gefahr für die Sicherheit und die Gesundheit der Arbeitnehmer darstellen oder für die Eignungs- und Folgeuntersuchungen gemäß der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ), BGBl. II Nr. 27/1997, vorgeschrieben sind,
+- 3. Arbeiten mit ionisierenden Strahlen, die die Festlegung von Kontroll- oder Überwachungsbereichen gemäß dem Strahlenschutzgesetz, BGBl. Nr. 227/1969, erfordern,
+- 4. Arbeiten in der Nähe von Hochspannungsleitungen,
+- 5. Arbeiten, bei denen die Gefahr des Ertrinkens besteht,
+- 6. Brunnenbau, unterirdische Erdarbeiten und Tunnelbau,
+- 7. Arbeiten mit Tauchgeräten,
+- 8. Arbeiten in Druckkammern,
+- 9. Arbeiten, bei denen Sprengstoff eingesetzt wird,
+- 10. die Errichtung oder der Abbau von schweren Fertigbauelementen.
+(3) Der Sicherheits- und Gesundheitsschutzplan muss beinhalten:
+- 1. die zur Festsetzung von Schutzmaßnahmen für die jeweilige Baustelle erforderlichen Angaben über das Baugelände und das Umfeld der Bauarbeiten, insbesondere auch über mögliche Gefahren im Bereich des Baugrundes;
+- 2. eine Auflistung aller für die Baustelle in Aussicht genommenen Arbeiten gemäß § 2 Abs. 3 zweiter Satz (wie zB Erdarbeiten, Abbrucharbeiten, Bauarbeiten im engeren Sinn, Malerarbeiten) unter Berücksichtigung ihres zeitlichen Ablaufs;
+- 3. die entsprechend dem zeitlichen Ablauf dieser Arbeiten und dem Baufortschritt jeweils festgelegten Schutzmaßnahmen sowie baustellenspezifische Regelungen unter Hinweis auf die jeweils anzuwendenden Arbeitnehmerschutzbestimmungen;
+- 4. die erforderlichen Koordinierungsmaßnahmen, Schutzmaßnahmen und Einrichtungen zur Beseitigung bzw. Minimierung der gegenseitigen Gefährdungen, die durch das Miteinander- oder Nacheinanderarbeiten entstehen oder entstehen können;
+- 5. die Schutzeinrichtungen und sonstigen Einrichtungen, die für gemeinsame Nutzung auf der Baustelle geplant sind bzw. zur Verfügung gestellt werden;
+- 6. Maßnahmen bezüglich der Arbeiten, die mit besonderen Gefahren für Sicherheit und Gesundheit der Arbeitnehmer verbunden sind;
+- 7. die Festlegung, wer für die Durchführung der in Z 3 bis 6 genannten Maßnahmen auf der Baustelle jeweils zuständig ist.
+(4) Der Sicherheits- und Gesundheitsschutzplan ist in der Vorbereitungsphase zu erstellen.
+(5) Der Sicherheits- und Gesundheitsschutzplan ist bei Fortschritt der Arbeiten oder bei eingetretenen Änderungen unverzüglich anzupassen, falls dies zum Schutz der Sicherheit und Gesundheit der Arbeitnehmer erforderlich ist. Vor der Anpassung des Sicherheits- und Gesundheitsschutzplanes sind nach Möglichkeit die Sicherheitsvertrauenspersonen der betroffenen Arbeitgeber anzuhören. Wenn Änderungen des Sicherheits- und Gesundheitsschutzplanes auf Grund von Entscheidungen oder Anordnungen des Bauherrn oder Projektleiters erfolgen, so ist dies im Plan festzuhalten.
+(6) Der Sicherheits- und Gesundheitsschutzplan ist in der Vorbereitungs- und in der Ausführungsphase zu berücksichtigen.
+(6a) Werden auf einer Baustelle, für die eine Vorankündigung gemäß § 6 nicht erforderlich ist, nur Arbeitnehmer eines Arbeitgebers beschäftigt, so gelten die in den für diese Baustelle gemäß §§ 4 und 5 ASchG festgelegten und schriftlich festgehaltenen Maßnahmen zur Gefahrenverhütung als Sicherheits- und Gesundheitsschutzplan im Sinne dieses Bundesgesetzes, wenn darin die gemäß Abs. 3 erforderlichen Maßnahmen zum Schutz der Arbeitnehmer gegen die besonderen Gefahren, mit denen die Arbeiten auf dieser Baustelle verbunden sind, enthalten sind und der Mindestinhalt des Abs. 3 ausreichend berücksichtigt wird. Der Bauherr hat den Arbeitgeber über das Vorliegen von besonderen Gefahren, insbesondere im Sinne von § 7 Abs. 3 Z 1, umfassend zu informieren.
+(7) Der Bauherr hat dafür zu sorgen, daß die betroffenen Arbeitgeber, deren Präventivfachkräfte und Arbeitnehmer sowie die auf der Baustelle tätigen Selbständigen Zugang zum Sicherheits- und Gesundheitsschutzplan haben.
+
+## Art. 2 § 8
+<!-- {"label":"Art. 2 § 8","id":"NOR40026538","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Unterlage für spätere Arbeiten**
+§ 8. (1) Der Bauherr hat dafür zu sorgen, daß eine Unterlage für spätere Arbeiten am Bauwerk erstellt wird.
+(2) Die Unterlage muss die zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer bei späteren Arbeiten wie Nutzung, Wartung, Instandhaltung, Umbauarbeiten oder Abbruch erforderlichen Angaben über die Merkmale des Bauwerks (wie Zugänge, Anschlagpunkte, Gerüstverankerungspunkte, Gas-, Wasser- und Stromleitungen) enthalten, die bei späteren Arbeiten zu berücksichtigen sind.
+(3) Die Unterlage ist in der Vorbereitungsphase zu erstellen.
+(4) Die Unterlage ist bei Fortschritt der Arbeiten oder bei eingetretenen Änderungen anzupassen.
+(5) Die Unterlage ist in der Vorbereitungs- und in der Ausführungsphase zu berücksichtigen.
+(6) Der Bauherr hat dafür zu sorgen, daß die Unterlage für die Dauer des Bestandes des Bauwerks in geeigneter Weise aufbewahrt wird. Wird das Bauwerk während der Ausführung oder nach Fertigstellung vom Bauherrn an eine andere natürliche oder juristische Person oder sonstige Gesellschaft mit Rechtspersönlichkeit übergeben, hat diese für die Aufbewahrung der Unterlage zu sorgen.
+
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12117217","since":"1999-06-25","amended_by":"BGBl. I Nr. 85/1999"} -->
 
@@ -157,6 +151,19 @@ Strafbestimmungen
 (2) Abs. 1 gilt nicht, wenn ein Betriebsangehöriger des Bauherrn als Projektleiter eingesetzt ist.
 (3) Wenn ein Betriebsangehöriger des Bauherrn als Planungs- oder Baustellenkoordinator eingesetzt ist, ist anstelle des Koordinators der Bauherr für die Einhaltung der Pflichten nach § 4 Abs. 2 und § 5 dieses Bundesgesetzes verantwortlich.
 (4) Wenn ein Betriebsangehöriger des Projektleiters als Planungs- oder Baustellenkoordinator eingesetzt ist, ist anstelle des Koordinators der Projektleiter für die Einhaltung der Pflichten nach § 4 Abs. 2 und § 5 dieses Bundesgesetzes verantwortlich.
+
+## Art. 2 § 10
+<!-- {"label":"Art. 2 § 10","id":"NOR40026539","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Strafbestimmungen**
+§ 10. (1) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 € zu bestrafen ist, begeht, wer
+- 1. als Bauherr die Verpflichtungen nach § 3, § 4 Abs. 1, § 6, § 7 oder § 8 dieses Bundesgesetzes verletzt,
+- 2. als Projektleiter im Fall einer Übertragung nach § 9 Abs. 1 die Verpflichtungen gemäß § 3, § 4 Abs. 1, § 6, § 7 oder § 8 dieses Bundesgesetzes verletzt,
+- 3. als Planungskoordinator seine Verpflichtungen nach § 4 Abs. 2 verletzt,
+- 4. als Baustellenkoordinator die Verpflichtungen nach § 5 verletzt,
+- 5. als Bauherr im Fall des § 9 Abs. 3 nicht dafür sorgt, daß der Koordinator die Verpflichtungen nach § 4 Abs. 2 und § 5 erfüllt,
+- 6. als Projektleiter im Fall des § 9 Abs. 4 nicht dafür sorgt, daß der Koordinator die Verpflichtungen nach § 4 Abs. 2 und § 5 erfüllt.
+(2) Wurden Verwaltungsübertretungen nach Abs. 1 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR40026540","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->

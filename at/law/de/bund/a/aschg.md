@@ -28,7 +28,7 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12116690","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40026117","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Arbeitnehmer im Sinne dieses Bundesgesetzes sind alle Personen, die im Rahmen eines Beschäftigungs- oder Ausbildungsverhältnisses tätig sind. Geistliche Amtsträger gesetzlich anerkannter Kirchen und Religionsgesellschaften sind keine Arbeitnehmer im Sinne dieses Bundesgesetzes. Arbeitgeber im Sinne dieses Bundesgesetzes ist jede natürliche oder juristische Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft, die als Vertragspartei des Beschäftigungs- oder Ausbildungsverhältnisses mit dem Arbeitnehmer die Verantwortung für das Unternehmen oder den Betrieb trägt.
@@ -36,9 +36,9 @@ language_status: "official"
 (3) Arbeitsstätten im Sinne dieses Bundesgesetzes sind Arbeitsstätten in Gebäuden und Arbeitsstätten im Freien. Mehrere auf einem Betriebsgelände gelegene oder sonst im räumlichen Zusammenhang stehende Gebäude eines Arbeitgebers zählen zusammen als eine Arbeitsstätte. Baustellen im Sinne dieses Bundesgesetzes sind zeitlich begrenzte oder ortsveränderliche Baustellen, an denen Hoch- und Tiefbauarbeiten durchgeführt werden. Dazu zählen insbesondere folgende Arbeiten: Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltungs-, Maler- und Reinigungsarbeiten, Sanierung. Auswärtige Arbeitsstellen im Sinne dieses Bundesgesetzes sind alle Orte außerhalb von Arbeitsstätten, an denen andere Arbeiten als Bauarbeiten durchgeführt werden.
 (4) Arbeitsplatz im Sinne dieses Bundesgesetzes ist der räumliche Bereich, in dem sich Arbeitnehmer bei der von ihnen auszuübenden Tätigkeit aufhalten.
 (5) Arbeitsmittel im Sinne dieses Bundesgesetzes sind alle Maschinen, Apparate, Werkzeuge, Geräte und Anlagen, die zur Benutzung durch Arbeitnehmer vorgesehen sind. Zu den Arbeitsmitteln gehören insbesondere auch Beförderungsmittel zur Beförderung von Personen oder Gütern, Aufzüge, Leitern, Gerüste, Dampfkessel, Druckbehälter, Feuerungsanlagen, Behälter, Silos, Förderleitungen, kraftbetriebene Türen und Tore sowie Hub-, Kipp- und Rolltore.
-(6) Arbeitsstoffe im Sinne dieses Bundesgesetzes sind alle Stoffe, Zubereitungen und biologischen Agenzien, die bei der Arbeit verwendet werden. Als „Verwenden“ gilt auch das Gewinnen, Erzeugen, Anfallen, Entstehen, Gebrauchen, Verbrauchen, Bearbeiten, Verarbeiten, Abfüllen, Umfüllen, Mischen, Beseitigen, Lagern, Aufbewahren, Bereithalten zur Verwendung und das innerbetriebliche Befördern.
+(6) Arbeitsstoffe im Sinne dieses Bundesgesetzes sind alle Stoffe, Zubereitungen und biologischen Agenzien, die bei der Arbeit verwendet werden. Als „Verwenden” gilt auch das Gewinnen, Erzeugen, Anfallen, Entstehen, Gebrauchen, Verbrauchen, Bearbeiten, Verarbeiten, Abfüllen, Umfüllen, Mischen, Beseitigen, Lagern, Aufbewahren, Bereithalten zur Verwendung und das innerbetriebliche Befördern.
 (7) Unter Gefahrenverhütung im Sinne dieses Bundesgesetzes sind sämtliche Regelungen und Maßnahmen zu verstehen, die zur Vermeidung oder Verringerung arbeitsbedingter Gefahren vorgesehen sind.
-(8) Stand der Technik im Sinne dieses Bundesgesetzes ist der auf einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen und Betriebsweisen, deren Funktionstüchtigkeit erprobt oder erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen und Betriebsweisen heranzuziehen.
+(8) Stand der Technik im Sinne dieses Bundesgesetzes ist der auf einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen und Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen und Betriebsweisen heranzuziehen.
 (9) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Arbeitgeber, Arbeitnehmer, Arbeitsmediziner, Arzt, Beschäftiger) gilt die gewählte Form für beide Geschlechter.
 
 ## § 3
@@ -57,7 +57,7 @@ language_status: "official"
 (7) Arbeitgeber haben für eine geeignete Sicherheits- und Gesundheitsschutzkennzeichnung zu sorgen, wenn Gefahren für Sicherheit oder Gesundheit der Arbeitnehmer nicht durch sonstige technische und organisatorische Maßnahmen vermieden oder ausreichend begrenzt werden können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12108901","since":"1995-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40026118","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Ermittlung und Beurteilung der Gefahren**
 **Festlegung von Maßnahmen**
@@ -68,7 +68,7 @@ language_status: "official"
 - 4. die Gestaltung der Arbeitsplätze,
 - 5. die Gestaltung der Arbeitsverfahren und Arbeitsvorgänge und deren Zusammenwirken und
 - 6. der Stand der Ausbildung und Unterweisung der Arbeitnehmer.
-(2) Bei der Ermittlung und Beurteilung der Gefahren sind auch besonders gefährdete oder schutzbedürftige Arbeitnehmer zu berücksichtigen. Insbesondere ist zu ermitteln und zu beurteilen, Inwieweit sich an bestimmten Arbeitsplätzen oder bei bestimmten Arbeitsvorgängen spezifische Gefahren für Arbeitnehmer ergeben können, für die ein besonderer Personenschutz besteht.
+(2) Bei der Ermittlung und Beurteilung der Gefahren sind auch besonders gefährdete oder schutzbedürftige Arbeitnehmer sowie die Eignung der Arbeitnehmer im Hinblick auf Konstitution, Körperkräfte, Alter und Qualifikation (§ 6 Abs. 1) zu berücksichtigen. Insbesondere ist zu ermitteln und zu beurteilen, Inwieweit sich an bestimmten Arbeitsplätzen oder bei bestimmten Arbeitsvorgängen spezifische Gefahren für Arbeitnehmer ergeben können, für die ein besonderer Personenschutz besteht.
 (3) Auf Grundlage der Ermittlung und Beurteilung der Gefahren gemäß Abs. 1 und 2 sind die durchzuführenden Maßnahmen zur Gefahrenverhütung festzulegen. Dabei sind auch Vorkehrungen für absehbare Betriebsstörungen und für Not- und Rettungsmaßnahmen zu treffen. Diese Maßnahmen müssen in alle Tätigkeiten und auf allen Führungsebenen einbezogen werden. Schutzmaßnahmen müssen soweit wie möglich auch bei menschlichem Fehlverhalten wirksam sein.
 (4) Die Ermittlung und Beurteilung der Gefahren ist erforderlichenfalls zu überprüfen und sich ändernden Gegebenheiten anzupassen. Die festgelegten Maßnahmen sind auf ihre Wirksamkeit zu überprüfen und erforderlichenfalls anzupassen, dabei ist eine Verbesserung der Arbeitsbedingungen anzustreben.
 (5) Eine Überprüfung und erforderlichenfalls eine Anpassung im Sinne des Abs. 4 hat insbesondere zu erfolgen:
@@ -112,7 +112,7 @@ language_status: "official"
 - 9. Erteilung geeigneter Anweisungen an die Arbeitnehmer.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12113619","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 8","id":"NOR40026119","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Koordination**
 § 8. (1) Werden in einer Arbeitsstätte, auf einer Baustelle oder einer auswärtigen Arbeitsstelle Arbeitnehmer mehrerer Arbeitgeber beschäftigt, so haben die betroffenen Arbeitgeber bei der Durchführung der Sicherheits- und Gesundheitsschutzbestimmungen zusammenzuarbeiten. Sie haben insbesondere
@@ -121,11 +121,11 @@ language_status: "official"
 (2) Werden in einer Arbeitsstätte Arbeitnehmer beschäftigt, die nicht in einem Arbeitsverhältnis zu den für diese Arbeitsstätte verantwortlichen Arbeitgebern stehen, (betriebsfremde Arbeitnehmer), so sind die für diese Arbeitsstätte verantwortlichen Arbeitgeber verpflichtet,
 - 1. erforderlichenfalls für die Information der betriebsfremden Arbeitnehmer über die in der Arbeitsstätte bestehenden Gefahren und für eine entsprechende Unterweisung zu sorgen,
 - 2. deren Arbeitgebern im erforderlichen Ausmaß Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten zu gewähren,
-- 3. die für die betriebsfremden Arbeitnehmer erforderlichen Schutzmaßnahmen im Einvernehmen mit deren Arbeitgebern festzulegen und
-- 4. für die Durchführung der zu ihrem Schutz in der Arbeitsstätte erforderlichen Maßnahmen zu sorgen.
+- 3. die für die betriebsfremden Arbeitnehmer wegen Gefahren in der Arbeitsstätte erforderlichen Schutzmaßnahmen im Einvernehmen mit deren Arbeitgebern festzulegen und
+- 4. für deren Durchführung zu sorgen, ausgenommen die Beaufsichtigung der betriebsfremden Personen.
 (3) Werden auf einer Baustelle gleichzeitig oder aufeinanderfolgend Arbeitnehmer mehrerer Arbeitgeber beschäftigt, so haben diese durch eine entsprechende Koordination der Arbeiten dafür zu sorgen, daß Gefahren für Sicherheit oder Gesundheit der auf der Baustelle beschäftigten Arbeitnehmer vermieden werden.
 (4) Sind für eine solche Baustelle Personen mit Koordinationsaufgaben auf dem Gebiet des Arbeitnehmerschutzes beauftragt, so haben die Arbeitgeber bei der Umsetzung der Grundsätze der Gefahrenverhütung die Anordnungen und Hinweise dieser Personen zu berücksichtigen. Soweit dies zur Vermeidung von Gefahren für Sicherheit oder Gesundheit der Arbeitnehmer erforderlich ist, ist bei der Koordination, der Information und der Durchführung der Sicherheits- und Gesundheitsschutzbestimmungen auch auf jene auf einer Baustelle tätigen Personen Bedacht zu nehmen, die keine Arbeitnehmer sind.
-(5) Durch Abs. 2 bis 4 wird die Verantwortlichkeit der einzelnen Arbeitgeber für die Einhaltung der Arbeitnehmerschutzvorschriften hinsichtlich ihrer Arbeitnehmer nicht eingeschränkt.
+(5) Durch Abs. 2 bis 4 wird die Verantwortlichkeit der einzelnen Arbeitgeber für die Einhaltung der Arbeitnehmerschutzvorschriften für ihre Arbeitnehmer nicht eingeschränkt und deren Verantwortung für betriebsfremde Arbeitnehmer nur insoweit ausgeweitet, als sich dies ausdrücklich aus Abs. 2 bis 4 ergibt.
 (6) Abs. 1 bis 5 gelten nicht bei einer Überlassung im Sinne des § 9.
 
 ## § 9
@@ -142,14 +142,14 @@ language_status: "official"
 (5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine bescheidmäßige Feststellung der gesundheitlichen Nichteignung erfolgt ist. Die Beschäftiger sind verpflichtet sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine bescheidmäßige Feststellung der Nichteignung erfolgt ist. Die Pflichten nach § 58 Abs. 4 bis 7 sind von den Überlassern zu erfüllen, die Beschäftiger haben ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12113620","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 10","id":"NOR40026120","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Bestellung von Sicherheitsvertrauenspersonen**
 § 10. (1) Arbeitgeber haben nach Maßgabe der Abs. 2 bis 6 Sicherheitsvertrauenspersonen in ausreichender Anzahl zu bestellen. Die Mindestanzahl der Sicherheitsvertrauenspersonen ist unter Berücksichtigung der Anzahl der Arbeitnehmer festzulegen.
 (2) Für Betriebe im Sinne des § 34 des Arbeitsverfassungsgesetzes sowie gleichgestellte Arbeitsstätten im Sinne des § 35 des Arbeitsverfassungsgesetzes, für die Belegschaftsorgane bestehen, gilt folgendes:
 - 1. Sicherheitsvertrauenspersonen sind zu bestellen, wenn in einem Betrieb regelmäßig mehr als 10 Arbeitnehmer beschäftigt werden.
-- 2. In Betrieben, in denen regelmäßig nicht mehr als 50 Arbeitnehmer beschäftigt werden, kann ein Betriebsratsmitglied die Aufgaben einer Sicherheitsvertrauensperson übernehmen.
-- 3. Die Bestellung der Sicherheitsvertrauenspersonen bedarf der Zustimmung der zuständigen Belegschaftsorgane. Dies gilt auch für die Übernahme der Aufgaben durch ein Betriebsratsmitglied gemäß Z 2.
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+- 3. Die Bestellung bedarf der Zustimmung der zuständigen Belegschaftsorgane. Dies gilt auch dann, wenn ein Betriebsratsmitglied die Aufgaben einer Sicherheitsvertrauensperson übernimmt.
 - 4. Für einzelne zum Betrieb gehörende Arbeitsstätten, Baustellen und auswärtige Arbeitsstellen ist eine gesonderte Bestellung von Sicherheitsvertrauenspersonen zulässig, wenn dies auf Grund der betrieblichen Verhältnisse zweckmäßig ist. Für jene Arbeitsstätten des Betriebes, in denen regelmäßig mehr als 50 Arbeitnehmer beschäftigt werden, muß eine gesonderte Bestellung von Sicherheitsvertrauenspersonen erfolgen.
 (3) Abs. 2 gilt sinngemäß für jene nicht unter den II. Teil des Arbeitsverfassungsgesetzes fallenden Betriebe, in denen Organe der Personalvertretung nach bundes- oder landesgesetzlichen Vorschriften bestehen.
 (4) Für Arbeitsstätten, Baustellen und auswärtige Arbeitsstellen, für die keine Belegschaftsorgane im Sinne des Abs. 2 und 3 bestehen, gilt folgendes:
@@ -213,28 +213,28 @@ language_status: "official"
 (3) Werden auf einer Baustelle gleichzeitig oder aufeinanderfolgend Arbeitnehmer mehrerer Arbeitgeber beschäftigt, so hat bei der Anhörung und Beteiligung eine angemessene Abstimmung zwischen diesen Arbeitgebern zu erfolgen, wenn dies angesichts des Ausmaßes des Risikos und des Umfanges der Baustelle erforderlich erscheint.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12108911","since":"1995-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40026121","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Unterweisung**
 § 14. (1) Arbeitgeber sind verpflichtet, für eine ausreichende Unterweisung der Arbeitnehmer über Sicherheit und Gesundheitsschutz zu sorgen. Die Unterweisung muß während der Arbeitszeit erfolgen. Die Unterweisung muß nachweislich erfolgen. Für die Unterweisung sind erforderlichenfalls geeignete Fachleute heranzuziehen.
-(2) Die Unterweisung muß in regelmäßigen Abständen, mindestens aber einmal jährlich, erfolgen. Eine Unterweisung muß jedenfalls erfolgen
+(2) Eine Unterweisung muß jedenfalls erfolgen
 - 1. vor Aufnahme der Tätigkeit,
 - 2. bei einer Versetzung oder Veränderung des Aufgabenbereiches,
 - 3. bei Einführung oder Änderung von Arbeitsmitteln,
 - 4. bei Einführung neuer Arbeitsstoffe,
 - 5. bei Einführung oder Änderung von Arbeitsverfahren und
 - 6. nach Unfällen oder Ereignissen, die beinahe zu einem Unfall geführt hätten, sofern dies zur Verhütung weiterer Unfälle nützlich erscheint.
-(3) Die Unterweisung muß auf den Arbeitsplatz und den Aufgabenbereich des Arbeitnehmers ausgerichtet sein. Sie muß an die Entwicklung der Gefahrenmomente und an die Entstehung neuer Gefahren angepaßt sein. Die Unterweisung muß auch die bei absehbaren Betriebsstörungen zu treffenden Maßnahmen umfassen.
+(3) Die Unterweisung muß auf den Arbeitsplatz und den Aufgabenbereich des Arbeitnehmers ausgerichtet sein. Sie muß an die Entwicklung der Gefahrenmomente und an die Entstehung neuer Gefahren angepaßt sein. Die Unterweisung muß auch die bei absehbaren Betriebsstörungen zu treffenden Maßnahmen umfassen. Die Unterweisung ist erforderlichenfalls in regelmäßigen Abständen zu wiederholen, jedenfalls dann, wenn dies gemäß § 4 Abs. 3 als Maßnahme zur Gefahrenverhütung oder in einer Verordnung zu diesem Bundesgesetz festgelegt ist.
 (4) Die Unterweisung muß dem Erfahrungsstand der Arbeitnehmer angepaßt sein und in verständlicher Form erfolgen. Bei Arbeitnehmern, die der deutschen Sprache nicht ausreichend mächtig sind, hat die Unterweisung in ihrer Muttersprache oder in einer sonstigen für sie verständlichen Sprache zu erfolgen. Arbeitgeber haben sich zu vergewissern, daß die Arbeitnehmer die Unterweisung verstanden haben.
 (5) Die Unterweisung kann auch schriftlich erfolgen. Erforderlichenfalls sind den Arbeitnehmern schriftliche Betriebsanweisungen und sonstige Anweisungen zur Verfügung zu stellen. Diese Anweisungen sind erforderlichenfalls am Arbeitsplatz auszuhängen. Abs. 4 zweiter und dritter Satz gilt auch für schriftliche Anweisungen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12108912","since":"1995-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40026122","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Pflichten der Arbeitnehmer**
 § 15. (1) Arbeitnehmer haben die zum Schutz des Lebens, der Gesundheit und der Sittlichkeit nach diesem Bundesgesetz, den dazu erlassenen Verordnungen sowie behördlichen Vorschreibungen gebotenen Schutzmaßnahmen anzuwenden, und zwar gemäß ihrer Unterweisung und den Anweisungen des Arbeitgebers. Sie haben sich so zu verhalten, daß eine Gefährdung soweit als möglich vermieden wird.
 (2) Arbeitnehmer sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen des Arbeitgebers die Arbeitsmittel ordnungsgemäß zu benutzen und die ihnen zur Verfügung gestellte, diesem Bundesgesetz entsprechende persönliche Schutzausrüstung zweckentsprechend zu benutzen.
-(3) Arbeitnehmer dürfen Schutzvorrichtungen nicht entfernen, außer Betrieb setzen, willkürlich verändern oder umstellen, soweit dies nicht aus arbeitstechnischen Gründen, insbesondere zur Durchführung von Einstellungs-, Reparatur- oder Wartungsarbeiten, unbedingt notwendig ist. Sie sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen des Arbeitgebers die Schutzvorrichtungen ordnungsgemäß zu benutzen.
+(3) Arbeitnehmer dürfen Schutzeinrichtungen nicht entfernen, außer Betrieb setzen, willkürlich verändern oder umstellen, soweit dies nicht aus arbeitstechnischen Gründen, insbesondere zur Durchführung von Einstellungs-, Reparatur- oder Wartungsarbeiten, unbedingt notwendig ist. Sie sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen des Arbeitgebers die Schutzeinrichtungen ordnungsgemäß zu benutzen.
 (4) Arbeitnehmer dürfen sich nicht durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzen, in dem sie sich oder andere Personen gefährden können.
 (5) Arbeitnehmer haben jeden Arbeitsunfall, jedes Ereignis, das beinahe zu einem Unfall geführt hätte, und jede von ihnen festgestellte ernste und unmittelbare Gefahr für Sicherheit oder Gesundheit sowie jeden an den Schutzsystemen festgestellten Defekt unverzüglich den zuständigen Vorgesetzten oder den sonst dafür zuständigen Personen zu melden.
 (6) Wenn sie bei unmittelbarer erheblicher Gefahr die zuständigen Vorgesetzten oder die sonst zuständigen Personen nicht erreichen können, sind Arbeitnehmer verpflichtet, nach Maßgabe der Festlegungen in den Sicherheits- und Gesundheitsschutzdokumenten, ihrer Information und Unterweisung sowie der zur Verfügung stehenden technischen Mittel selbst die ihnen zumutbaren unbedingt notwendigen Maßnahmen zu treffen, um die anderen Arbeitnehmer zu warnen und Nachteile für Leben oder Gesundheit abzuwenden.
@@ -415,10 +415,10 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (4) In Sanitätsräumen und Umkleideräumen ist das Rauchen verboten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12108928","since":"1995-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40026124","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Schwimmkörper, schwimmende Anlagen und Geräte, Verkehrsmittel**
-§ 31. (1) Einrichtungen auf Schwimmkörpern, schwimmenden Anlagen und Geräten im Sinne des § 2 des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, die zur Nutzung für Arbeitsplätze vorgesehen sind, und den Arbeitsstätten im Sinne des § 19 Abs. 1 vergleichbar sind, sind den §§ 20 bis 24 entsprechend einzurichten und zu betreiben, soweit dies nach der Art und Zweckbestimmung dieser Einrichtungen möglich und zum Schutz der Arbeitnehmer erforderlich ist. In diesen Einrichtungen sind die erforderlichen Vorkehrungen zum Brandschutz und Explosionsschutz, für die Erste Hilfe sowie für das rasche und sichere Verlassen dieser Einrichtungen im Notfall zu treffen und die erforderlichen Mittel bereitzustellen. Dabei sind die Art, Größe und Zweckbestimmung der Einrichtung, die Ausstattung, die Art und Menge der vorhandenen Arbeitsstoffe oder der transportierten Güter und Stoffe, die Arbeitsmittel sowie die größtmögliche Anzahl der anwesenden Personen zu berücksichtigen.
+§ 31. (1) Einrichtungen auf Schwimmkörpern, schwimmenden Anlagen und Geräten im Sinne des § 2 Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 die zur Nutzung für Arbeitsplätze vorgesehen sind, und den Arbeitsstätten im Sinne des § 19 Abs. 1 vergleichbar sind, sind den §§ 20 bis 24 entsprechend einzurichten und zu betreiben, soweit dies nach der Art und Zweckbestimmung dieser Einrichtungen möglich und zum Schutz der Arbeitnehmer erforderlich ist. In diesen Einrichtungen sind die erforderlichen Vorkehrungen zum Brandschutz und Explosionsschutz, für die Erste Hilfe sowie für das rasche und sichere Verlassen dieser Einrichtungen im Notfall zu treffen und die erforderlichen Mittel bereitzustellen. Dabei sind die Art, Größe und Zweckbestimmung der Einrichtung, die Ausstattung, die Art und Menge der vorhandenen Arbeitsstoffe oder der transportierten Güter und Stoffe, die Arbeitsmittel sowie die größtmögliche Anzahl der anwesenden Personen zu berücksichtigen.
 (2) Abs. 1 gilt auch für Einrichtungen in Verkehrsmitteln zum Transport auf dem Luftweg, dem Wasserweg, im Straßenbahn- oder Eisenbahnverkehr.
 (3) In Einrichtungen gemäß Abs. 1 und 2, falls dies nicht möglich ist, in deren Nähe oder an sonstigen geeigneten Plätzen, sind den Arbeitnehmern geeignete Waschgelegenheiten oder Waschräume, Toiletten, Kleiderkästen und Umkleideräume sowie für den Aufenthalt während der Arbeitspausen, der Bereitschaftszeiten und gegebenenfalls auch der Ruhezeiten Sozialeinrichtungen zur Verfügung zu stellen. Auf diese Einrichtungen sind §§ 27 und 28 sinngemäß mit der Maßgabe anzuwenden, daß die Anzahl der Arbeitnehmer, die Art und Dauer der Arbeitsvorgänge, die Arbeitsbedingungen sowie Art und Zweckbestimmung der Einrichtung zu berücksichtigen sind. Den Arbeitnehmern ist Trinkwasser oder ein anderes gesundheitlich einwandfreies, alkoholfreies Getränk zur Verfügung zu stellen.
 (4) In Einrichtungen gemäß Abs. 1 und 2 ist für den Schutz der Nichtraucher vor den Einwirkungen von Tabakrauch zu sorgen.
@@ -466,25 +466,25 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (7) Die Arbeits- und Wartungsbereiche der Arbeitsmittel müssen entsprechend der Benutzung ausreichend belichtet oder beleuchtet sein.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12108932","since":"1995-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40026127","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Benutzung von Arbeitsmitteln**
 § 35. (1) Arbeitgeber haben dafür zu sorgen, daß bei der Benutzung von Arbeitsmitteln folgende Grundsätze eingehalten werden:
 - 1. Arbeitsmittel dürfen nur für Arbeitsvorgänge und unter Bedingungen benutzt werden, für die sie geeignet sind und für die sie nach den Angaben der Hersteller oder Inverkehrbringer vorgesehen sind.
 - 2. Bei der Benutzung von Arbeitsmitteln sind die für sie geltenden Bedienungsanleitungen der Hersteller oder Inverkehrbringer sowie die für sie geltenden elektrotechnischen Vorschriften einzuhalten.
-- 3. Arbeitsmittel dürfen nur mit den für die verschiedenen Verwendungszwecke vorgesehenen Schutz- und Sicherheitsvorrichtungen benutzt werden.
-- 4. Die Schutz- und Sicherheitsvorrichtungen sind bestimmungsgemäß zu verwenden.
-- 5. Arbeitsmittel dürfen nicht benutzt werden, wenn Beschädigungen festzustellen sind, die die Sicherheit beeinträchtigen können, oder die Sicherheits- und Schutzvorrichtungen nicht funktionsfähig sind.
-(2) Die Benutzung von Arbeitsmitteln, die oder deren Einsatzbedingungen in einem größeren Umfang verändert wurden, als dies von den Herstellern oder Inverkehrbringern vorgesehen ist, ist nur zulässig, wenn eine Risikoanalyse durchgeführt wurde und die erforderlichen Maßnahmen getroffen sind.
+- 3. Arbeitsmittel dürfen nur mit den für die verschiedenen Verwendungszwecke vorgesehenen Schutz- und Sicherheitseinrichtungen benutzt werden.
+- 4. Die Schutz- und Sicherheitseinrichtungen sind bestimmungsgemäß zu verwenden.
+- 5. Arbeitsmittel dürfen nicht benutzt werden, wenn Beschädigungen festzustellen sind, die die Sicherheit beeinträchtigen können, oder die Schutz- und Sicherheitseinrichtungen nicht funktionsfähig sind.
+(2) Die Benutzung von Arbeitsmitteln, die oder deren Einsatzbedingungen in einem größeren Umfang verändert wurden, als dies von den Herstellern oder Inverkehrbringern vorgesehen ist, ist nur zulässig, wenn eine Gefahrenanalyse durchgeführt wurde und die erforderlichen Maßnahmen getroffen sind.
 (3) Arbeitgeber haben durch entsprechende Informationen, Anweisungen und sonstige geeignete Maßnahmen dafür zu sorgen, daß
 - 1. Arbeitnehmer vor Benutzung der Arbeitsmittel prüfen, ob diese offenkundige Mängel aufweisen,
 - 2. Arbeitnehmer sich bei Inbetriebnahme der Arbeitsmittel vergewissern, daß sie sich selbst und andere Arbeitnehmer nicht in Gefahr bringen und
 - 3. Arbeitnehmer, die sich bei der Benutzung eines Arbeitsmittels ablösen, festgestellte Unregelmäßigkeiten bei der Ablösung verständlich bekanntgeben.
 (4) Eine kombinierte Benutzung von Arbeitsmitteln, die nicht von den Herstellern oder Inverkehrbringern vorgesehen ist, ist nur zulässig, wenn
 - 1. die Verträglichkeit der Arbeitsmittel gewährleistet ist,
-- 2. eine Risikoanalyse durchgeführt wurde und
-- 3. sie auf den in der Risikoanalyse festgelegten Bereich beschränkt wird und erforderlichenfalls zusätzliche Einschränkungen und Maßnahmen auf Grund der Risikoanalyse getroffen sind.
-(5) Außer Betrieb genommene Arbeitsmittel müssen mit den für sie vorgesehenen Schutz- und Sicherheitsvorrichtungen versehen sein. Andernfalls sind diese Arbeitsmittel zu demontieren, unzugänglich oder durch Abnahme und Entfernung wesentlicher Bauelemente oder durch sonstige geeignete Maßnahmen funktionsunfähig zu machen. Erforderlichenfalls sind zusätzliche Schutzmaßnahmen zu treffen.
+- 2. eine Gefahrenanalyse durchgeführt wurde und
+- 3. sie auf den in der Gefahrenanalyse festgelegten Bereich beschränkt wird und erforderlichenfalls zusätzliche Einschränkungen und Maßnahmen auf Grund der Gefahrenanalyse getroffen sind.
+(5) Außer Betrieb genommene Arbeitsmittel müssen mit den für sie vorgesehenen Schutz- und Sicherheitseinrichtungen versehen sein. Andernfalls sind diese Arbeitsmittel zu demontieren, unzugänglich oder durch Abnahme und Entfernung wesentlicher Bauelemente oder durch sonstige geeignete Maßnahmen funktionsunfähig zu machen. Erforderlichenfalls sind zusätzliche Schutzmaßnahmen zu treffen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12108933","since":"2000-07-01"} -->
@@ -496,14 +496,14 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 2. Instandsetzungs-, Umbau-, Instandhaltungs-, Reinigungs- und Wartungsarbeiten nur von eigens hiezu befugten, speziell unterwiesenen Personen durchgeführt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12108934","since":"2000-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR40026128","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Prüfung von Arbeitsmitteln**
 § 37. (1) Wenn es auf Grund der Art oder der Einsatzbedingungen für die Gewährleistung der Sicherheit und Gesundheit der Arbeitnehmer erforderlich ist, müssen Arbeitsmittel vor der erstmaligen Inbetriebnahme, nach dem Aufbau an jedem neuen Einsatzort sowie nach größeren Instandsetzungen und wesentlichen Änderungen auf ihren ordnungsgemäßen Zustand, ihre korrekte Montage und ihre Stabilität überprüft werden (Abnahmeprüfungen). Dies gilt insbesondere für Krane, Aufzüge, Hebebühnen sowie bestimmte Zentrifugen und Hub- und Kipptore.
 (2) Arbeitsmittel, bei denen Abnahmeprüfungen durchzuführen sind, sind darüber hinaus in regelmäßigen Abständen auf ihren ordnungsgemäßen Zustand besonders zu überprüfen (wiederkehrende Prüfungen). Wiederkehrende Prüfungen sind weiters durchzuführen bei Arbeitsmitteln, die Belastungen und Einwirkungen ausgesetzt sind, durch die sie derart geschädigt werden können, daß dadurch entstehende Mängel des Arbeitsmittels zu gefährlichen Situationen für die Arbeitnehmer führen können.
 (3) Arbeitsmittel, bei denen wiederkehrende Prüfungen durchzuführen sind, sind außerdem nach außergewöhnlichen Ereignissen, die schädigende Auswirkungen auf die Sicherheit des Arbeitsmittels haben können, auf ihren ordnungsgemäßen Zustand zu prüfen.
 (4) Abnahmeprüfungen, wiederkehrende Prüfungen und Prüfungen nach außergewöhnlichen Ereignissen dürfen nur durch geeignete fachkundige Personen durchgeführt werden.
-(5) Für Arbeitsmittel, bei denen Abnahmeprüfungen oder wiederkehrende Prüfungen durchzuführen sind, ist durch eine geeignete fachkundige Person auf der Grundlage einer Risikoanalyse und nach Maßgabe der vorgesehenen Einsatzbedingungen ein Plan für die Prüfung des Arbeitsmittels zu erstellen. Der Prüfplan hat zu enthalten:
+(5) Für Arbeitsmittel, bei denen Abnahmeprüfungen oder wiederkehrende Prüfungen durchzuführen sind, ist durch eine geeignete fachkundige Person auf der Grundlage einer Gefahrenanalyse und nach Maßgabe der vorgesehenen Einsatzbedingungen ein Plan für die Prüfung des Arbeitsmittels zu erstellen. Der Prüfplan hat zu enthalten:
 - 1. die Art, die Methode und die Häufigkeit der Prüfung,
 - 2. Kriterien zur Bewertung der Prüfung und die daraus zu ziehenden Schlußfolgerungen,
 - 3. Ereignisse, die eine außerordentliche Prüfung erforderlich machen und
@@ -533,7 +533,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (3) Für Arbeitsmittel, die in Betrieben verwendet werden, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen und auf die die Gewerbeordnung 1994, BGBl. Nr. 194, nicht anzuwenden ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für öffentliche Wirtschaft und Verkehr getroffen werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12108937","since":"1995-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40026459","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **4. Abschnitt**
 **Arbeitsstoffe**
@@ -541,32 +541,32 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 § 40. (1) Gefährliche Arbeitsstoffe sind explosionsgefährliche, brandgefährliche und gesundheitsgefährdende Arbeitsstoffe sowie biologische Arbeitsstoffe, sofern nicht die Ermittlung und Beurteilung gemäß § 41 ergeben hat, daß es sich um einen biologischen Arbeitsstoff der Gruppe 1 ohne erkennbares Gesundheitsrisiko für die Arbeitnehmer handelt.
 (2) Brandgefährliche Arbeitsstoffe sind Arbeitsstoffe, die brandfördernde, hochentzündliche, leicht entzündliche oder entzündliche Eigenschaften aufweisen.
 (3) Gesundheitsgefährdende Arbeitsstoffe sind Arbeitsstoffe, die
-- 1. sehr giftige, giftige, mindergiftige, ätzende, reizende, krebserzeugende, erbgutverändernde oder chronisch schädigende oder
-- 2. fortpflanzungsgefährdende, sensibilisierende, fibrogene, radioaktive, infektiöse oder biologisch inerte Eigenschaften aufweisen.
-(4) Biologische Arbeitsstoffe sind Mikroorganismen, einschließlich genetisch veränderter Mikroorganismen, Zellkulturen und Humanendoparasiten, die Infektionen, Allergien oder toxische Wirkungen hervorrufen könnten. Entsprechend den von ihnen ausgehenden Risiken gilt folgende Unterteilung in vier Risikogruppen:
+- 1. sehr giftige, giftige, gesundheitsschädliche (mindergiftige), ätzende, reizende, krebserzeugende, erbgutverändernde fortpflanzungsgefährdende oder sensibilisierende oder
+- 2. fibrogene, radioaktive oder biologisch inerte Eigenschaften aufweisen.
+(4) Biologische Arbeitsstoffe sind Mikroorganismen, einschließlich genetisch veränderter Mikroorganismen, Zellkulturen und Humanendoparasiten, die Infektionen, Allergien oder toxische Wirkungen hervorrufen könnten. Entsprechend dem von ihnen ausgehenden Infektionsrisiko gilt folgende Unterteilung in vier Risikogruppen:
 - 1. Biologische Arbeitsstoffe der Gruppe 1 sind Stoffe, bei denen es unwahrscheinlich ist, daß sie beim Menschen eine Krankheit verursachen.
 - 2. Biologische Arbeitsstoffe der Gruppe 2 sind Stoffe, die eine Krankheit beim Menschen hervorrufen können und eine Gefahr für Arbeitnehmer darstellen könnten. Eine Verbreitung des Stoffes in der Bevölkerung ist unwahrscheinlich, eine wirksame Vorbeugung oder Behandlung ist normalerweise möglich.
 - 3. Biologische Arbeitsstoffe der Gruppe 3 sind Stoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für die Arbeitnehmer darstellen können. Die Gefahr einer Verbreitung in der Bevölkerung kann bestehen, doch ist normalerweise eine wirksame Vorbeugung oder Behandlung möglich.
 - 4. Biologische Arbeitsstoffe der Gruppe 4 sind Stoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für Arbeitnehmer darstellen. Die Gefahr einer Verbreitung in der Bevölkerung ist unter Umständen groß, normalerweise ist eine wirksame Vorbeugung oder Behandlung nicht möglich.
-(5) Für die in Abs. 2 und Abs. 3 Z 1 genannten Eigenschaften sowie für die Eigenschaft „explosionsgefährlich“ gelten die entsprechenden Begriffsbestimmungen des Chemikaliengesetzes in der Fassung BGBl. Nr. 326/1987.
+(5) Für die in Abs. 2 und Abs. 3 Z 1 genannten Eigenschaften sowie für die Eigenschaft „explosionsgefährlich” gelten die entsprechenden Begriffsbestimmungen des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997.
 (6) Für die in Abs. 3 Z 2 genannten Eigenschaften gelten folgende Begriffsbestimmungen: Arbeitsstoffe gelten als
-- 1. „fortpflanzungsgefährdend“, wenn sie durch Einatmung, Einnahme oder Aufnahme durch die Haut nicht vererbbare Schäden der Nachkommenschaft hervorrufen oder deren Häufigkeit erhöhen oder eine Beeinträchtigung der männlichen oder weiblichen Fortpflanzungsfunktionen oder Fortpflanzungsfähigkeit zur Folge haben können;
-- 2. „sensibilisierend“, wenn sie durch Einatmung oder durch Aufnahme durch die Haut eine Überempflindlichkeitsreaktion hervorrufen können, sodaß bei künftiger Exposition gegenüber dem Arbeitsstoff charakteristische Störungen auftreten;
-- 3. „fibrogen“, wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können;
-- 4. „radioaktiv“, wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden;
-- 5. „infektiös“, wenn sie mit Krankheitserregern behaftet sind, die beim Menschen Krankheiten hervorrufen können;
-- 6. „biologisch inert“, wenn sie als Stäube weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+- 3. „fibrogen”, wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können;
+- 4. „radioaktiv”, wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden;
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+- 6. „biologisch inert”, wenn sie als Stäube weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12108938","since":"1995-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40026460","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Ermittlung und Beurteilung von Arbeitsstoffen**
 § 41. (1) Arbeitgeber müssen sich im Rahmen der Ermittlung und Beurteilung der Gefahren hinsichtlich aller Arbeitsstoffe vergewissern, ob es sich um gefährliche Arbeitsstoffe handelt.
 (2) Arbeitgeber müssen die Eigenschaften der Arbeitsstoffe ermitteln und gefährliche Arbeitsstoffe nach ihren Eigenschaften gemäß § 40 einstufen.
 (3) Arbeitgeber müssen die Gefahren beurteilen, die mit dem Vorhandensein der Arbeitsstoffe verbunden sein könnten. Sie müssen dazu insbesondere die Angaben der Hersteller oder Importeure, praktische Erfahrungen, Prüfergebnisse und wissenschaftliche Erkenntnisse heranziehen. Im Zweifel müssen sie Auskünfte der Hersteller oder Importeure einholen.
 (4) Werden Arbeitsstoffe von Arbeitgebern erworben, gilt für die Ermittlung und Einstufung gemäß Abs. 2 folgendes:
-- 1. Sofern ein erworbener Arbeitsstoff nach den Bestimmungen des Chemikaliengesetzes oder des Pflanzenschutzmittelgesetzes, BGBl. Nr. 476/1990, gekennzeichnet ist, können Arbeitgeber, die über keine anderen Erkenntnisse verfügen, davon ausgehen, daß die Angaben dieser Kennzeichnung hinsichtlich der im Chemikaliengesetz bzw. im Pflanzenschutzmittelgesetz angeführten gefährlichen Eigenschaften zutreffend und vollständig sind.
-- 2. Sofern ein erworbener Arbeitsstoff nicht nach den Bestimmungen des Chemikaliengesetzes oder des Pflanzenschutzmittelgesetzes gekennzeichnet ist, können Arbeitgeber, die über keine anderen Erkenntnisse verfügen, davon ausgehen, daß der Arbeitsstoff der Kennzeichnungspflicht nach den Bestimmungen des Chemikaliengesetzes und des Pflanzenschutzmittelgesetzes nicht unterliegt.
+- 1. Sofern ein erworbener Arbeitsstoff nach dem Chemikaliengesetz 1996, dem Pflanzenschutzmittelgesetz 1997, BGBl. I Nr. 60/1997, dem Abfallwirtschaftsgesetz (AWG), BGBl. Nr. 325/1990, oder dem Biozid-Produkte-Gesetz (BiozidG), BGBl. I Nr. 105/2000, gekennzeichnet oder deklariert ist, können Arbeitgeber, die über keine anderen Erkenntnisse verfügen, davon ausgehen, dass die Angaben dieser Kennzeichnung zutreffend und vollständig sind.
+- 2. Ist ein erworbener Arbeitsstoff nicht nach Z 1 gekennzeichnet oder deklariert, können Arbeitgeber, die über keine anderen Erkenntnisse verfügen, davon ausgehen, dass der Arbeitsstoff keiner Kennzeichnungspflicht nach den in Z 1 genannten Bundesgesetzen unterliegt.
 (5) Arbeitgeber müssen in regelmäßigen Zeitabständen Art, Ausmaß und Dauer der Einwirkung von gesundheitsgefährdenden Arbeitsstoffen und von biologischen Arbeitsstoffen im Sinne des § 40 Abs. 1 auf die Arbeitnehmer ermitteln, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen und bei Auftreten von Gesundheitsbeschwerden, die arbeitsbedingt sein können, vorzunehmen.
 (6) Arbeitgeber müssen in regelmäßigen Zeitabständen ermitteln, ob explosionsgefährliche oder brandgefährliche Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration vorliegen, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen vorzunehmen.
 
@@ -709,21 +709,21 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 7. Wenn die Beurteilung auf „geeignet“ lautet, ist diese Beurteilung dem Arbeitgeber sowie dem Arbeitnehmer schriftlich mitzuteilen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12108950","since":"1995-07-01"} -->
+<!-- {"label":"§ 53","id":"NOR40026461","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Überprüfung der Beurteilung**
 § 53. (1) Die Ärzte der Arbeitsinspektion haben bei Eignungs- und Folgeuntersuchungen von amtswegen die übermittelten Befunde und Beurteilungen unter Berücksichtigung der Arbeitsbedingungen zu überprüfen.
 (2) Die Ärzte der Arbeitsinspektion sind verpflichtet, dem Arbeitnehmer auf Verlangen den Befund zu erläutern.
 (3) Über die gesundheitliche Eignung entscheidet das Arbeitsinspektorat mit Bescheid. Im Verfahren haben der Arbeitnehmer und der Arbeitgeber Parteistellung. Tatsachen, die der ärztlichen Verschwiegenheitspflicht unterliegen, sind vom Arbeitsinspektorat dem Arbeitgeber jedoch nur mit Zustimmung des Arbeitnehmers zur Kenntnis zu bringen.
-(4) Führt die Überprüfung durch das Arbeitsinspektorat zu einem von der Beurteilung des untersuchenden Arztes abweichenden Ergebnis, so ist diesem Arzt eine Abschrift des Bescheides zu übermitteln. Führt die Überprüfung einer auf „nicht geeignet“ lautenden ärztlichen Beurteilung durch das Arbeitsinspektorat zu einem abweichenden Ergebnis, ist dieser Arzt außerdem vor Bescheiderlassung anzuhören.
+(4) Führt die Überprüfung durch das Arbeitsinspektorat zu einem von der Beurteilung des untersuchenden Arztes abweichenden Ergebnis, so ist diesem Arzt eine Abschrift des Bescheides zu übermitteln. Führt die Überprüfung einer auf „nicht geeignet” lautenden ärztlichen Beurteilung durch das Arbeitsinspektorat zu einem abweichenden Ergebnis, ist dieser Arzt außerdem vor Bescheiderlassung anzuhören.
 (5) Ein Bescheid über die gesundheitliche Eignung kann entfallen, wenn
-- 1. die Beurteilung auf „geeignet“ lautet,
+- 1. die Beurteilung auf „geeignet” lautet,
 - 2. die Überprüfung ergibt, daß der Arbeitnehmer für die betreffende Tätigkeit geeignet ist und keine zusätzlichen Maßnahmen zur Verminderung der Gesundheitsgefährdung notwendig sind, und
 - 3. weder der Arbeitgeber noch der Arbeitnehmer einen Antrag auf Erlassung eines Bescheides stellen.
 (6) Wenn in der Beurteilung keine Verkürzung des Zeitabstandes bis zur Folgeuntersuchung vorgesehen ist, eine Verkürzung aber auf Grund der Überprüfung geboten erscheint, ist von amtswegen oder auf Antrag mit Bescheid der Zeitabstand zu verkürzen.
 (7) Ist in der Beurteilung eine Verkürzung des Zeitabstandes bis zur Folgeuntersuchung vorgesehen und ergibt die Überprüfung, daß eine solche Verkürzung nicht erforderlich ist, so hat das Arbeitsinspektorat dies dem Arbeitgeber, dem Arbeitnehmer sowie dem Arzt, der die Untersuchung durchgeführt hat, mitzuteilen.
 (8) Einer Berufung gegen Bescheide über die gesundheitliche Eignung und über die Verkürzung des Zeitabstandes bis zur Folgeuntersuchung kommt keine aufschiebende Wirkung zu.
-(9) Das Arbeitsinspektorat hat dem zuständigen Träger der Unfallversicherung auf Anfrage eine Ausfertigung des Befundes samt Beurteilung zu übermitteln, sofern die Übermittlung dieser personenbezogenen Daten wesentliche Voraussetzung für Zwecke der Forschung nach § 186 Z 4 ASVG darstellt.
+(9) Das Arbeitsinspektorat hat dem zuständigen Träger der Unfallversicherung auf Anfrage eine Ausfertigung des Befundes samt Beurteilung zu übermitteln, sofern die Übermittlung dieser personenbezogenen Daten wesentliche Voraussetzung für Zwecke der Forschung nach § 186 Abs. 1 Z 4 ASVG darstellt.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12108951","since":"1995-07-01"} -->
@@ -778,12 +778,12 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (8) Abs. 1 und Abs. 3 bis 7 gelten auch für wiederkehrende Untersuchungen der Hörfähigkeit.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12113626","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 58","id":"NOR40026462","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Pflichten der Arbeitgeber**
 § 58. (1) Arbeitgeber müssen den untersuchenden Ärzten Zugang zu den Arbeitsplätzen der zu untersuchenden Arbeitnehmer sowie zu allen für die Durchführung oder Beurteilung notwendigen Informationen, wie zum Beispiel zu Meßergebnissen, gewähren.
 (2) Werden Eignungs- und Folgeuntersuchungen, wiederkehrende Untersuchungen der Hörfähigkeit sowie sonstige besondere Untersuchungen während der betrieblichen Arbeitszeit durchgeführt, müssen Arbeitgeber den Arbeitnehmern die erforderliche Freizeit unter Fortzahlung des Entgelts gewähren.
-(3) In den Sicherheits- und Gesundheitsschutzdokumenten sind jene Bereiche anzuführen, in denen Arbeitnehmer mit Tätigkeiten beschäftigt werden, die Eignungs- und Folgeuntersuchungen erforderlich machen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
 (4) Arbeitgeber müssen über jeden Arbeitnehmer, für den Eignungs- oder Folgeuntersuchungen erforderlich sind, Aufzeichnungen führen, die folgendes zu enthalten haben:
 - 1. Vor- und Zuname, Geburtsdatum und Anschrift,
 - 2. Art der Tätigkeit, die die Untersuchungspflicht begründet,
@@ -829,22 +829,6 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 1. An Verkaufsständen im Freien dürfen Arbeitnehmer nur beschäftigt werden, wenn sie gegen Witterungseinflüsse, schädliche Zugluft, Einwirkungen durch Lärm, Erschütterungen und Abgase von Kraftfahrzeugen ausreichend geschützt sind.
 - 2. An Verkaufsständen im Freien, die organisatorisch und räumlich im Zusammenhang mit Verkaufsläden oder sonstigen Betriebsgebäuden stehen, dürfen Arbeitnehmer außerdem nur beschäftigt werden, wenn die Außentemperatur am Verkaufsstand mehr als + 16 ºC beträgt.
 
-## § 62
-<!-- {"label":"§ 62","id":"NOR12116984","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
-
-**Fachkenntnisse und besondere Aufsicht**
-§ 62. (1) Zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten oder für andere Arbeitnehmer verbunden sind, dürfen nur Arbeitnehmer herangezogen werden, die
-- 1. hiefür geistig und körperlich geeignet sind,
-- 2. über einen Nachweis der erforderlichen Fachkenntnisse verfügen und
-- 3. über die erforderliche Berufserfahrung verfügen.
-(2) Abs. 1 gilt für die Durchführung von Taucherarbeiten, das Führen von bestimmten Kranen und Staplern, die Beschäftigung im Rahmen eines Gasrettungsdienstes, die Durchführung von Sprengarbeiten sowie sonstige Arbeiten mit vergleichbarem Risiko.
-(3) Mit der Durchführung von Sprengarbeiten dürfen darüber hinaus nur Arbeitnehmer beschäftigt werden, die verläßlich sind.
-(4) Wenn es für eine sichere Durchführung der Arbeiten erforderlich ist, hat die Organisation und Vorbereitung durch Personen zu erfolgen, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen. Dies gilt für Vorbereitungs- und Organisationsarbeiten betreffend besonders gefährliche Arbeiten unter Spannung, bühnentechnische und beleuchtungstechnische Arbeiten sowie sonstige Arbeiten, für die hinsichtlich der Vorbereitung und Organisation vergleichbare Anforderungen bestehen.
-(5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, Arbeiten in Druckluft, bestimmte Bauarbeiten sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen.
-(6) Abs. 5 gilt nicht für Tätigkeiten, für die die Regelungen des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 36/1999 über verantwortliche Personen anzuwenden sind.
-(7) Abs. 2 bis 5 gelten auch für den Arbeitgeber soweit dies zur Vermeidung einer Gefahr für die, Sicherheit oder die Gesundheit der Arbeitnehmer erforderlich ist.
-(8) Arbeitgeber haben ein Verzeichnis jener Arbeitnehmer zu führen, die Tätigkeiten im Sinne des Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
-
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12108961","since":"1995-01-01"} -->
 
@@ -889,7 +873,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (6) Abs. 1, 2 mit Ausnahme des letzten Satzes und 4 gelten auch für die vom Arbeitgeber den Arbeitnehmern zur Erbringung von Arbeitsleistungen außerhalb der Arbeitsstätte zur Verfügung gestellten Bildschirmgeräte, Eingabe- oder Datenerfassungsvorrichtungen sowie Zusatzgeräte, Arbeitstische bzw. Arbeitsflächen und Sitzgelegenheiten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12113630","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 68","id":"NOR40026465","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Besondere Maßnahmen bei Bildschirmarbeit**
 § 68. (1) Im Rahmen der Ermittlung und Beurteilung der Gefahren ist auch auf die mögliche Beeinträchtigung des Sehvermögens sowie auf physische und psychische Belastungen besonders Bedacht zu nehmen. Auf Grundlage dieser Ermittlung und Beurteilung sind zweckdienliche Maßnahmen zur Ausschaltung der festgestellten Gefahren zu treffen, wobei das allfällige Zusammenwirken der festgestellten Gefahren zu berücksichtigen ist.
@@ -906,7 +890,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 4. Den Arbeitnehmern sind spezielle Sehhilfen zur Verfügung zu stellen, wenn die Ergebnisse der Untersuchungen nach Z 2 und 3 ergeben, daß diese notwendig sind.
 (4) Maßnahmen nach Abs. 3 Z 2 bis 4 dürfen in keinem Fall zu einer finanziellen Mehrbelastung der Arbeitnehmer führen.
 (5) Auf tragbare Datenverarbeitungsgeräte, die nicht regelmäßig am Arbeitsplatz eingesetzt werden, ist Abs. 2 nicht anzuwenden.
-(6) Auf die in § 67 Abs. 5 angeführten Einrichtungen bzw. Geräte ist Abs. 2 nur anzuwenden, soweit die Art oder Zweckbestimmung der Einrichtung oder die Art der Arbeitsvorgänge dem nicht entgegenstehen.
+(6) Auf die in § 67 Abs. 5 angeführten Einrichtungen bzw. Geräte ist Abs. 2 nur anzuwenden, soweit die Art oder Zweckbestimmung der Einrichtung oder die Art der Arbeitsvorgänge dem nicht entgegenstehen. Auf die in § 67 Abs. 5 Z 1 und 2 angeführten Fahrer- und Bedienungsstände von Fahrzeugen und Datenverarbeitungsanlagen an Bord eines Verkehrsmittels ist Abs. 3 Z 1 nur anzuwenden, soweit die Art oder Zweckbestimmung der Einrichtung oder die Art der Arbeitsvorgänge dem nicht entgegenstehen.
 (7) Abs. 2 gilt auch für Bildschirmarbeit außerhalb der Arbeitsstätte.
 
 ## § 69
@@ -960,13 +944,12 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (2) Für persönliche Schutzausrüstungen, die in Betrieben verwendet werden, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen und auf die die Gewerbeordnung 1994, BGBl. Nr. 194, nicht anzuwenden ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für öffentliche Wirtschaft und Verkehr getroffen werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12116692","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 73","id":"NOR40026466","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
 **Bestellung von Sicherheitsfachkräften**
-§ 73. (1) Arbeitgeber haben Sicherheitsfachkräfte zu bestellen.
-Diese Verpflichtung kann erfüllt werden:
+§ 73. (1) Arbeitgeber haben Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung kann erfüllt werden:
 - 1. durch Beschäftigung von Sicherheitsfachkräften im Rahmen eines Arbeitsverhältnisses (betriebseigene Sicherheitsfachkräfte) oder
 - 2. durch Inanspruchnahme externer Sicherheitsfachkräfte oder
 - 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums.
@@ -1029,40 +1012,22 @@ Diese Verpflichtung kann erfüllt werden:
 - 3. die Belegschaftsorgane auf Verlangen beraten.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12116694","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 77","id":"NOR40026467","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
-**Mindesteinsatzzeit der Sicherheitsfachkräfte**
-§ 77. (1) Sicherheitsfachkräfte sind in dem zur Erfüllung ihrer Aufgaben erforderlichen Ausmaß, mindestens aber im Ausmaß der Mindesteinsatzzeit, zu beschäftigen, sofern § 77a nicht anderes bestimmt.
-(2) Die Mindesteinsatzzeit richtet sich nach der Anzahl der Arbeitnehmer, die in einer Arbeitsstätte von einem Arbeitgeber beschäftigt werden. Die auf Baustellen und auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte, diesem Bundesgesetz entsprechende sicherheitstechnische Betreuung eingerichtet ist. Teilzeitbeschäftigte Arbeitnehmer sind bei der Berechnung der Anzahl der Arbeitnehmer entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl richtet sich die Mindesteinsatzzeit nach der vorhersehbaren durchschnittlichen Arbeitnehmerzahl pro Jahr.
-(3) Die Mindesteinsatzzeit beträgt je nach der Anzahl der Arbeitnehmer pro Kalenderjahr:
-Anzahl der Arbeitnehmer: Stunden:
-11 bis 15 ............................................... 13
-16 bis 20 ............................................... 18
-21 bis 25 ............................................... 23
-26 bis 30 ............................................... 28
-31 bis 40 ............................................... 36
-41 bis 50 ............................................... 46
-51 bis 60 ............................................... 56
-61 bis 70 ............................................... 66
-71 bis 80 ............................................... 76
-81 bis 90 ............................................... 86
-91 bis 100 ............................................... 96
-101 bis 150 ............................................... 126
-(4) Diese Mindesteinsatzzeit erhöht sich bei 151 bis 1 000 Arbeitnehmern für je weitere 50 Arbeitnehmer jeweils um 50 Stunden pro Kalenderjahr. Bei einer Arbeitnehmeranzahl von 1 001 bis 1 100 beträgt die Mindesteinsatzzeit 1 048 Stunden pro Kalenderjahr. Diese Mindesteinsatzzeit erhöht sich für je weitere 100 Arbeitnehmer jeweils um 72 Stunden pro Kalenderjahr.
-(5) Die jährliche Mindesteinsatzzeit ist unter Berücksichtigung der betrieblichen Verhältnisse aufzuteilen. Jeder Teil muß mindestens vier Stunden betragen. Auf jedes Kalendervierteljahr muß mindestens ein Achtel der jährlichen Mindesteinsatzzeit entfallen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl kann vom letzten Satz abgewichen werden.
-(6) In die Mindesteinsatzzeit darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
+**Tätigkeiten der Sicherheitsfachkräfte**
+§ 77. In die Präventionszeit der Sicherheitsfachkräfte darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
 - 1. die Beratung und Unterstützung des Arbeitgebers in Angelegenheiten gemäß § 76 Abs. 3,
 - 2. die Beratung der Arbeitnehmer, der Sicherheitsvertrauenspersonen und der Belegschaftsorgane in Angelegenheiten der Arbeitssicherheit und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
 - 4. die Ermittlung und Untersuchung der Ursachen von Arbeitsunfällen und arbeitsbedingten Erkrankungen sowie die Auswertung dieser Ermittlungen und Untersuchungen,
-- 4a. die Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen gemäß § 4 Abs. 4 und 5 samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
-- 5. die Weiterbildung bis zum Höchstausmaß von 15% der Mindesteinsatzzeit pro Kalenderjahr,
-- 6. die Tätigkeit im Rahmen des Arbeitsschutzausschusses,
+- 4a. die Überprüfung und Anpassung der nach den Arbeitnehmerschutzvorschriften erforderlichen Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
+- 5. die Weiterbildung bis zum Höchstausmaß von 15% der für sie festgelegten jährlichen Präventionszeit,
+- 6. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und des zentralen Arbeitsschutzausschusses,
 - 7. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet der Arbeitssicherheit und der Arbeitsgestaltung und
 - 8. die Koordination der Tätigkeit mehrerer Sicherheitsfachkräfte.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40026869","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 77a","id":"NOR40026468","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Begehungen in Arbeitsstätten mit bis zu 50 Arbeitnehmern**
 § 77a. (1) In Arbeitsstätten mit bis zu 50 Arbeitnehmern hat die sicherheitstechnische und arbeitsmedizinische Betreuung in Form von Begehungen durch eine Sicherheitsfachkraft und durch einen Arbeitsmediziner zu erfolgen.
@@ -1077,7 +1042,7 @@ Anzahl der Arbeitnehmer: Stunden:
 (8) Im Fall des Abs. 5 letzter Satz sind Begehungen im Sinne des Abs. 3 zusätzlich aus dem Erfordernis der spezifischen Aspekte von Sicherheit und Gesundheitsschutz der Lehrlinge oder der begünstigten Behinderten zu veranlassen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12116696","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 78","id":"NOR40026469","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Sicherheitstechnische und arbeitsmedizinische Betreuung**
 **in Arbeitsstätten mit bis zu 50 Arbeitnehmern**
@@ -1088,15 +1053,15 @@ Anzahl der Arbeitnehmer: Stunden:
 (2) Die arbeitsmedizinische Betreuung in Arbeitsstätten mit bis zu 50 Arbeitnehmern kann erfolgen:
 - 1. durch Bestellung von Arbeitsmedizinern gemäß § 79 oder
 - 2. durch Inanspruchnahme eines Präventionszentrums des zuständigen Trägers der Unfallversicherung gemäß § 78a, sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt.
-(3) Abs. 1 Z 2 und Abs. 2 Z 2 gelten nicht, wenn ein Präventionszentrum die Betreuung gemäß § 78a Abs. 2 letzter Satz ablehnt. Abs. 1 Z 3 gilt nicht, wenn der Arbeitgeber zweimal rechtskräftig gemäß § 130 Abs. 1 lit. 27b bestraft wurde.
+(3) Abs. 1 Z 2 und Abs. 2 Z 2 gelten nicht, wenn ein Präventionszentrum die Betreuung gemäß § 78a Abs. 2 letzter Satz ablehnt. Abs. 1 Z 3 gilt nicht, wenn der Arbeitgeber zweimal rechtskräftig gemäß § 130 Abs. 1 Z 27b bestraft wurde.
 (4) Die Arbeitgeber haben die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, von ihrer Absicht, für eine Arbeitsstätte ein Präventionszentrum in Anspruch zu nehmen oder die sicherheitstechnische Betreuung selbst durchzuführen, zu informieren und mit ihnen darüber zu beraten.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR12116697","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 78a","id":"NOR40026470","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Präventionszentren der Unfallversicherungsträger**
 § 78a. (1) Für die sicherheitstechnische und arbeitsmedizinische Betreuung der Arbeitnehmer in Arbeitsstätten mit bis zu 50 Arbeitnehmern hat der zuständige Träger der Unfallversicherung Präventionszentren einzurichten. Diesen Präventionszentren müssen Sicherheitsfachkräfte mit den Fachkenntnissen nach § 74 und Arbeitsmediziner mit der Ausbildung nach § 79 Abs. 2, das erforderliche Fach- und Hilfspersonal und die zur arbeitsmedizinischen und sicherheitstechnischen Betreuung erforderlichen Einrichtungen, Geräte und Mittel zur Verfügung stehen. Der zuständige Träger der Unfallversicherung hat sich dabei vorrangig externer Präventivfachkräfte und sicherheitstechnischer und arbeitsmedizinischer Zentren zu bedienen, die die Betreuungsleistungen in seinem Auftrag zu erbringen haben.
-(2) Die Präventionszentren haben Verlangen der Arbeitgeber auf Begehung und Betreuung unter Berücksichtigung der Dringlichkeit so bald als möglich, bei Gefahr im Verzug unverzüglich, nachzukommen und darüber hinaus nach pflichtgemäßem Ermessen den Arbeitgebern von sich aus die sicherheitstechnische und arbeitsmedizinische Betreuung für Arbeitsstätten mit bis zu 50 Arbeitnehmern anzubieten. Die Präventionszentren können die Betreuung ablehnen, wenn ihnen der Arbeitgeber die erforderlichen Informationen und Unterlagen gemäß § 76 Abs. 2 oder § 82 Abs. 2 nicht zur Verfügung stellt.
+(2) Die Präventionszentren haben Verlangen der Arbeitgeber auf Begehung und Betreuung unter Berücksichtigung der Dringlichkeit so bald als möglich, bei Gefahr im Verzug unverzüglich, nachzukommen und darüber hinaus nach pflichtgemäßem Ermessen den Arbeitgebern von sich aus die sicherheitstechnische und arbeitsmedizinische Betreuung für Arbeitsstätten mit bis zu 50 Arbeitnehmern anzubieten. Die Präventionszentren können die Betreuung ablehnen, wenn ihnen der Arbeitgeber die erforderlichen Informationen und Unterlagen gemäß § 76 Abs. 2 oder § 81 Abs. 2 nicht zur Verfügung stellt. Das Präventionszentrum hat das zuständige Arbeitsinspektorat spätestens binnen zwei Wochen von jeder erfolgten Ablehnung der Betreuung einer Arbeitsstätte unter Bekanntgabe von Namen oder sonstiger Bezeichnung des Arbeitgebers sowie Anschrift der Arbeitsstätte zu verständigen.
 (3) Nimmt der Arbeitgeber ein Präventionszentrum in Anspruch, sind die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, berechtigt, direkt beim zuständigen Unfallversicherungsträger Auskunftserteilung, Beratung und Zusammenarbeit und erforderlichenfalls Begehungen durch ein Präventionszentrum zu verlangen. Die Präventionszentren haben die Quelle solcher Verlangen als vertraulich zu behandeln. Abs. 2 erster Halbsatz gilt sinngemäß.
 (4) Die §§ 76 Abs. 1 bis 3, 81 Abs. 1 bis 3, 84 Abs. 1 und 4, 85 Abs. 1 und § 86 gelten sinngemäß. Weiters gilt § 85 Abs. 3 sinngemäß mit der Maßgabe, daß die Sicherheitsvertrauenspersonen und Belegschaftsorgane auch beizuziehen sind, wenn die Begehungen nicht gemeinsam erfolgen.
 (5) Das Präventionszentrum hat nach jeder Begehung dem Arbeitgeber die Begehungsergebnisse und allfällige Vorschläge zur Verbesserung der Arbeitsbedingungen in bezug auf Sicherheit und Gesundheitsschutz, allenfalls unter Bekanntgabe einer Dringlichkeitsreihung, schriftlich bekanntzugeben. Der Arbeitgeber hat diese Verbesserungsvorschläge sowie sonstige vom Präventionszentrum übermittelte Informationen und Unterlagen den Belegschaftsorganen und den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, sind die Verbesserungsvorschläge des Präventionszentrums sowie allfällige sonstige Informationen und Unterlagen an geeigneter Stelle zur Einsichtnahme durch die Arbeitnehmer aufzulegen. Der Arbeitgeber hat die Verbesserungsvorschläge bei der Festlegung von Maßnahmen nach § 4 Abs. 3 und Abs. 4 zu berücksichtigen.
@@ -1104,12 +1069,12 @@ Anzahl der Arbeitnehmer: Stunden:
 - 1. Namen oder sonstige Bezeichnung der Arbeitgeber,
 - 2. Wirtschaftszweigklassifikationen gemäß ÖNACE 1995,
 - 3. Anschriften der Arbeitsstätten.
-(7) Der zuständige Träger der Unfallversicherung ist verpflichtet, dem Bundesministerium für Arbeit, Gesundheit und Soziales und dem Bundesministerium für Wissenschaft und Verkehr mindestens einmal pro Kalenderjahr folgende Daten der von ihm erfaßten Arbeitsstätten mit bis zu 50 Arbeitnehmern, für die ein Präventionszentrum in Anspruch genommen wird, zu übermitteln, soweit diese Arbeitsstätten in deren jeweiligen Zuständigkeitsbereich fallen:
+(7) Der zuständige Träger der Unfallversicherung ist verpflichtet, dem Bundesministerium für Wirtschaft und Arbeit und dem Bundesministerium für Verkehr, Innovation und Technologie mindestens einmal jährlich oder auf Verlangen folgende Daten der von ihm erfassten Arbeitsstätten mit bis zu 50 Arbeitnehmern, für die ein Präventionszentrum in Anspruch genommen wird, zu übermitteln, soweit diese Arbeitsstätten in deren jeweiligen Zuständigkeitsbereich fallen:
 - 1. Namen oder sonstige Bezeichnung der Arbeitgeber,
 - 2. Wirtschaftszweigklassifikationen gemäß ÖNACE 1995,
 - 3. Anschriften der Arbeitsstätten und
 - 4. Angabe des Datums von Besichtigungen der Arbeitsstätten.
-(8) Des weiteren hat der zuständige Träger der Unfallversicherung dem Bundesministerium für Arbeit, Gesundheit und Soziales und dem Bundesministerium für Wissenschaft und Verkehr unter Berücksichtigung des jeweiligen Zuständigkeitsbereiches einmal jährlich Namen und Anschriften jener externen Präventivfachkräfte und sicherheitstechnischen und arbeitsmedizinischen Zentren, die mit der Durchführung von Betreuungsleistungen gemäß Abs. 1 beauftragt wurden, zu übermitteln.
+(8) Des Weiteren hat der zuständige Träger der Unfallversicherung dem Bundesministerium für Wirtschaft und Arbeit und dem Bundesministerium für Verkehr, Innovation und Technologie unter Berücksichtigung des jeweiligen Zuständigkeitsbereiches einmal jährlich oder auf Verlangen Namen und Anschriften jener externen Präventivfachkräfte und sicherheitstechnischen und arbeitsmedizinischen Zentren, die mit der Durchführung von Betreuungsleistungen gemäß Abs. 1 beauftragt wurden, zu übermitteln.
 
 ## § 78b
 <!-- {"label":"§ 78b","id":"NOR12116698","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
@@ -1127,15 +1092,15 @@ Anzahl der Arbeitnehmer: Stunden:
 (4) Soweit ein Arbeitgeber über sonstige Ausbildungsnachweise auf den in Abs. 2 Z 1 angeführten Gebieten verfügt, kann der zuständige Träger der Unfallversicherung diese Ausbildungsnachweise als gänzlichen oder teilweisen Ersatz für die Ausbildung nach Abs. 3 anerkennen. In diesem Fall sind die Kenntnisse nach Abs. 2 Z 1 durch eine den Richtlinien des zuständigen Trägers der Unfallversicherung entsprechende Prüfung durch eine Ausbildungseinrichtung nach Abs. 2 Z 2 zu bescheinigen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12116699","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 79","id":"NOR40026471","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Bestellung von Arbeitsmedizinern**
 § 79. (1) Arbeitgeber haben Arbeitsmediziner zu bestellen. Diese Verpflichtung kann erfüllt werden:
 - 1. durch Beschäftigung von geeigneten Ärzten im Rahmen eines Arbeitsverhältnisses (betriebseigene Arbeitsmediziner) oder
 - 2. durch Inanspruchnahme externer Arbeitsmediziner oder
 - 3. durch Inanspruchnahme eines arbeitsmedizinischen Zentrums.
-(2) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1984, BGBl. Nr. 373, berechtigt sind und eine vom Bundesminister für Gesundheit und Konsumentenschutz anerkannte arbeitsmedizinische Ausbildung gemäß § 14 des Ärztegesetzes 1984 absolviert haben.
-(3) Die Bestimmungen des Ärztegesetzes bleiben unberührt.
+(2) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt sind und eine vom Bundesminister für soziale Sicherheit und Generationen anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert haben.
+(3) Die Bestimmungen des Ärztegesetzes 1998 bleiben unberührt.
 (4) Arbeitgeber sind verpflichtet, das für die arbeitsmedizinische Betreuung notwendige Fach- und Hilfspersonal zu beschäftigen.
 (5) Arbeitgeber sind verpflichtet, für die notwendige Fortbildung des von ihnen beschäftigten Fachpersonals während der Arbeitszeit zu sorgen.
 (6) Arbeitgeber sind verpflichtet, die für die arbeitsmedizinische Betreuung notwendigen Räume, Ausstattung und Mittel zur Verfügung zu stellen.
@@ -1161,13 +1126,13 @@ Anzahl der Arbeitnehmer: Stunden:
 (4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jährlich eine Liste der arbeitsmedizinischen Zentren zu erstellen und sie den Interessenvertretungen der Arbeitgeber und Arbeitnehmer, der Österreichischen Ärztekammer sowie auf Anfrage auch sonstigen Personen zu übermitteln. Diese Liste hat zu enthalten: Namen der Betreiber, Namen der Leiter, Anschriften, Telefonnummern und Bezeichnung der Zentren. In diese Liste sind alle arbeitsmedizinischen Zentren aufzunehmen, die eine Meldung nach Abs. 2 Z 1 erstattet haben und bei denen die Prüfung gemäß Abs. 3 ergeben hat, daß sie die Voraussetzungen nach Abs. 1 erfüllen. Erfolgt eine rechtskräftige Bestrafung im Sinne des § 130 Abs. 6 Z 2, so ist das betreffende Zentrum aus der Liste zu streichen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12108978","since":"1995-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40026472","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Aufgaben, Information und Beiziehung der Arbeitsmediziner**
 § 81. (1) Arbeitsmediziner haben die Aufgabe, die Arbeitgeber, die Arbeitnehmer, die Sicherheitsvertrauenspersonen und die Belegschaftsorgane auf dem Gebiet des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung zu beraten und die Arbeitgeber bei der Erfüllung ihrer Pflichten auf diesen Gebieten zu unterstützen.
 (2) Arbeitgeber haben den Arbeitsmedizinern alle zur Erfüllung ihrer Aufgaben erforderlichen Informationen und Unterlagen zur Verfügung zu stellen, insbesondere betreffend die Sicherheits- und Gesundheitsschutzdokumente, Aufzeichnungen und Berichte über Arbeitsunfälle, die Ergebnisse von Messungen betreffend gefährliche Arbeitsstoffe und Lärm sowie von sonstigen für die Sicherheit und den Gesundheitsschutz maßgeblichen Messungen und Untersuchungen. Arbeitsmediziner sind gesondert zu informieren, wenn Arbeitnehmer aufgenommen werden, oder wenn Arbeitnehmer auf Grund einer Überlassung gemäß § 9 beschäftigt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 (3) Arbeitgeber haben die Arbeitsmediziner und erforderlichenfalls weitere geeignete Fachleute hinzuzuziehen:
-- 1. in allen Fragen der Erhaltung und Förderung der Gesundheit am Arbeitsplatz,
+- 1. in allen Fragen der Erhaltung und Förderung der Gesundheit am Arbeitsplatz und der Verhinderung arbeitsbedingter Erkrankungen,
 - 2. bei der Planung von Arbeitsstätten,
 - 3. bei der Beschaffung oder Änderung von Arbeitsmitteln,
 - 4. bei der Einführung oder Änderung von Arbeitsverfahren und der Einführung von Arbeitsstoffen,
@@ -1186,51 +1151,54 @@ Anzahl der Arbeitnehmer: Stunden:
 (5) Arbeitgeber haben dafür zu sorgen, daß alle Arbeitnehmer sich auf Wunsch einer regelmäßigen geeigneten Überwachung der Gesundheit je nach den Gefahren für ihre Sicherheit und Gesundheit am Arbeitsplatz durch die Arbeitsmediziner unterziehen können. Die Regelungen über besondere Eignungs- und Folgeuntersuchungen bleiben unberührt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12116701","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 82","id":"NOR40026473","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
-**Mindesteinsatzzeit der Arbeitsmediziner**
-§ 82. (1) Arbeitsmediziner sind in dem zur Erfüllung ihrer Aufgaben erforderlichen Ausmaß, mindestens aber im Ausmaß der Mindesteinsatzzeit, zu beschäftigen, sofern § 77a nicht anderes bestimmt.
-(2) Die Mindesteinsatzzeit richtet sich nach der Anzahl der Arbeitnehmer, die in einer Arbeitsstätte von einem Arbeitgeber beschäftigt werden. Die auf Baustellen und auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte, diesem Bundesgesetz entsprechende arbeitsmedizinische Betreuung eingerichtet ist. Teilzeitbeschäftigte Arbeitnehmer sind bei der Berechnung der Anzahl der Arbeitnehmer entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl richtet sich die Mindesteinsatzzeit nach der vorhersehbaren durchschnittlichen Arbeitnehmerzahl pro Jahr.
-(3) Die Mindesteinsatzzeit beträgt je nach der Anzahl der Arbeitnehmer pro Kalenderjahr:
-Anzahl der Arbeitnehmer: Stunden:
-11 bis 15 ............................................. 9
-16 bis 20 ............................................. 12
-21 bis 25 ............................................. 15
-26 bis 30 ............................................. 19
-31 bis 40 ............................................. 24
-41 bis 50 ............................................. 30
-51 bis 60 ............................................. 37
-61 bis 70 ............................................. 44
-71 bis 80 ............................................. 50
-81 bis 90 ............................................. 57
-91 bis 100 ............................................. 64
-101 bis 150 ............................................. 84
-(4) Diese Mindesteinsatzzeit erhöht sich bei 151 bis 1 000 Arbeitnehmern für je weitere 50 Arbeitnehmer jeweils um 33 Stunden pro Kalenderjahr. Bei einer Arbeitnehmeranzahl von 1 001 bis 1 100 beträgt die Mindesteinsatzzeit 711 Stunden pro Kalenderjahr. Diese Mindesteinsatzzeit erhöht sich für je weitere 100 Arbeitnehmer jeweils um 66 Stunden pro Kalenderjahr.
-(5) Die jährliche Mindesteinsatzzeit ist unter Berücksichtigung der betrieblichen Verhältnisse aufzuteilen. Jeder Teil muß mindestens drei Stunden betragen. Auf jedes Kalendervierteljahr muß mindestens ein Achtel der jährlichen Mindesteinsatzzeit entfallen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl kann vom letzten Satz abgewichen werden.
-(6) In die Mindesteinsatzzeit darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
+**Tätigkeiten der Arbeitsmediziner**
+§ 82. In die Präventionszeit der Arbeitsmediziner darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
 - 1. die Beratung und Unterstützung des Arbeitgebers in den Angelegenheiten gemäß § 81 Abs. 3,
 - 2. die Beratung der Arbeitnehmer, der Sicherheitsvertrauenspersonen und der Belegschaftsorgane in Angelegenheiten des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
 - 4. die Ermittlung und Untersuchung der Ursachen von arbeitsbedingten Erkrankungen und Gesundheitsgefahren sowie die Auswertung dieser Ermittlungen und Untersuchungen,
-- 4a. die Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen gemäß § 4 Abs. 4 und 5 samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
-- 5. die arbeitsmedizinische Untersuchung von Arbeitnehmern bis zum Höchstausmaß von 20% der Mindesteinsatzzeit,
+- 4a. die Überprüfung und Anpassung der nach den Arbeitnehmerschutzvorschriften erforderlichen Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
+- 5. die arbeitsmedizinische Untersuchung von Arbeitnehmern bis zum Höchstausmaß von 20% der für sie festgelegten jährlichen Präventionszeit,
 - 6. die Durchführung von Schutzimpfungen, die mit der Tätigkeit der Arbeitnehmer im Zusammenhang stehen,
-- 7. die Weiterbildung bis zum Höchstausmaß von 15% der Mindesteinsatzzeit pro Kalenderjahr,
-- 8. die Tätigkeit im Rahmen des Arbeitsschutzausschusses,
+- 7. die Weiterbildung bis zum Höchstausmaß von 15% der für sie festgelegten jährlichen Präventionszeit,
+- 8. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und des zentralen Arbeitsschutzausschusses,
 - 9. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet des Gesundheitsschutzes und der Gesundheitsförderung und
 - 10. die Koordination der Tätigkeit mehrerer Arbeitsmediziner.
 
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR40026474","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Präventionszeit**
+§ 82a. (1) Sofern § 77a nicht anderes bestimmt, sind Sicherheitsfachkräfte und Arbeitsmediziner mindestens im Ausmaß der im Folgenden für sie festgelegten Präventionszeit zu beschäftigen.
+(2) Die Präventionszeit pro Kalenderjahr beträgt
+- 1. für Arbeitnehmer an Büroarbeitsplätzen sowie an Arbeitsplätzen mit Büroarbeitsplätzen vergleichbaren Gefährdungen und Belastungen (geringe körperliche Belastung): 1,2 Stunden pro Arbeitnehmer,
+- 2. für Arbeitnehmer an sonstigen Arbeitsplätzen: 1,5 Stunden pro Arbeitnehmer.
+Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsstätte sind Teile von Stunden unterhalb von 0,5 auf ganze Stunden abzurunden und ab 0,5 auf ganze Stunden aufzurunden. Eine Neuberechnung der jährlichen Präventionszeit im laufenden Kalenderjahr hat erst bei Änderungen der der Berechnung zugrunde gelegten Arbeitnehmerzahl um mehr als 5 vH zu erfolgen.
+(3) Für jeden Arbeitnehmer, der mindestens 50-mal im Kalenderjahr Nachtarbeit im Sinne des Art. VII Abs. 1 des Nachtschwerarbeitsgesetzes, BGBl. I Nr. 354/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 181/1999 leistet, erhöht sich die jährliche Präventionszeit um je 0,5 Stunden pro Kalenderjahr.
+(4) Das Ausmaß der Präventionszeit pro Kalenderjahr richtet sich nach der Anzahl der Arbeitnehmer, die in einer Arbeitsstätte von einem Arbeitgeber beschäftigt werden. Die auf Baustellen und auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte, diesem Bundesgesetz entsprechende Präventivdienstbetreuung eingerichtet ist. Teilzeitbeschäftigte Arbeitnehmer sind entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen. In Arbeitsstätten mit saisonal bedingt wechselnder Arbeitnehmerzahl richtet sich die jährliche Präventionszeit nach der vorhersehbaren durchschnittlichen Arbeitnehmerzahl pro Jahr.
+(5) Der Arbeitgeber hat pro Kalenderjahr die Sicherheitsfachkräfte im Ausmaß von mindestens 40 vH und die Arbeitsmediziner im Ausmaß von mindestens 35 vH der gemäß Abs. 2 und 3 ermittelten Präventionszeit zu beschäftigen. Zumindest im Ausmaß der restlichen 25 vH der jährlichen Präventionszeit hat der Arbeitgeber je nach der in der Arbeitsstätte gegebenen Gefährdungs- und Belastungssituation gemäß § 76 Abs. 3 bzw. § 81 Abs. 3 beizuziehende sonstige geeignete Fachleute, wie Chemiker, Toxikologen, Ergonomen, insbesondere jedoch Arbeitspsychologen, oder die Sicherheitsfachkräfte und/oder die Arbeitsmediziner zu beschäftigen.
+(6) Die Präventionszeit der Sicherheitsfachkräfte sowie die Präventionszeit der Arbeitsmediziner ist unter Berücksichtigung der betrieblichen Verhältnisse auf das Kalenderjahr aufzuteilen. Jeder Teil muss jeweils mindestens zwei Stunden betragen.
+(7) Die Präventionszeit der Sicherheitsfachkräfte kann auf mehrere Sicherheitsfachkräfte, die Präventionszeit der Arbeitsmediziner kann auf mehrere Arbeitsmediziner aufgeteilt werden, wenn dies aus organisatorischen oder fachlichen Gründen zweckmäßig ist.
+
+## § 82b
+<!-- {"label":"§ 82b","id":"NOR40026475","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Sonstige Fachleute**
+§ 82b. (1) Der Arbeitgeber hat den in der Präventionszeit beschäftigten sonstigen Fachleuten alle zur Erfüllung ihrer Aufgaben erforderlichen Informationen und Unterlagen zur Verfügung zu stellen. Die sonstigen Fachleute sind bei Anwendung ihrer Fachkunde weisungsfrei.
+(2) Die Präventivfachkräfte, Belegschaftsorgane und sonstige Fachleute haben zusammenzuarbeiten.
+(3) § 84 Abs. 1 gilt. Die sonstigen Fachleute haben, sofern ihre Beschäftigung innerhalb der Präventionszeit ein Kalenderjahr nicht überschreitet, nach Beendigung ihrer Tätigkeit, ansonsten jährlich, dem Arbeitgeber einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen, der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat. § 84 Abs. 3 zweiter bis vierter Satz gilt.
+(4) Besteht in der Arbeitsstätte ein Arbeitsschutzausschuss (§ 88) und findet eine Sitzung des Ausschusses während der Beschäftigung sonstiger Fachleute innerhalb der Präventionszeit statt, sind sie der Sitzung beizuziehen und hat die Tagesordnung dieser Sitzung die Behandlung ihrer Berichte vorzusehen. § 84 Abs. 2 zweiter Satz gilt.
+
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12116702","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 83","id":"NOR40026476","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Gemeinsame Bestimmungen**
 § 83. (1) Die nachstehenden Bestimmungen gelten für Sicherheitsfachkräfte und Arbeitsmediziner gleichermaßen. Sicherheitsfachkräfte und Arbeitsmediziner werden im folgenden als Präventivfachkräfte bezeichnet.
 (2) Wenn ein Arbeitsschutzausschuß besteht, ist er vor der Bestellung von Präventivfachkräften anzuhören.
-(3) Arbeitgeber haben dem zuständigen Arbeitsinspektorat zu melden:
-- 1. für Arbeitsstätten mit mehr als 50 Arbeitnehmern: die Namen der Präventivfachkräfte oder die Bezeichnung der in Anspruch genommenen Zentren sowie deren jeweilige Einsatzzeiten,
-- 2. für Arbeitsstätten mit bis zu 50 Arbeitnehmern, sofern nicht ein Präventionszentrum in Anspruch genommen wird: die Namen der Präventivfachkräfte oder die Bezeichnung der in Anspruch genommenen Zentren oder den Namen der natürlichen Person, die das Unternehmermodell gemäß § 78b wahrnimmt,
-- 3. Änderungen der gewählten Betreuungsform, jeden Wechsel der Präventivfachkräfte sowie wesentliche Änderungen der Einsatzzeit.
-(4) Die Bestellung von Präventivfachkräften hat jeweils für eine Arbeitsstätte samt allen dazugehörigen Baustellen und auswärtigen Arbeitsstellen zu erfolgen. Übersteigt die Mindesteinsatzzeit die betriebliche Normalarbeitszeit, sind weitere Präventivfachkräfte in der zur Erfüllung der Mindesteinsatzzeit erforderlichen Anzahl zu bestellen. Wenn die Einsatzzeit die betriebliche Normalarbeitszeit nicht übersteigt, darf sie auf mehrere Präventivfachkräfte aufgeteilt werden, wenn dies aus organisatorischen oder fachlichen Gründen zweckmäßig ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 159/2001)
+(4) Die Bestellung von Präventivfachkräften hat jeweils für eine Arbeitsstätte samt allen dazugehörigen Baustellen und auswärtigen Arbeitsstellen zu erfolgen.
 (5) Abweichend von Abs. 4 darf eine gesonderte Bestellung von Präventivfachkräften für Baustellen erfolgen, wenn dies aus organisatorischen oder fachlichen Gründen zweckmäßig ist.
 (6) Abs. 4 und 5 gilt auch bei Inanspruchnahme eines Zentrums. Werden mehrere betriebseigene Sicherheitsfachkräfte bestellt, ist einer von ihnen die Leitung zu übertragen. Gleiches gilt bei Bestellung mehrerer betriebseigener Arbeitsmediziner. Bei Bestellung mehrerer Präventivfachkräfte und bei Inanspruchnahme eines Zentrums neben betriebseigenen oder externen Präventivfachkräften ist für deren Zusammenarbeit und Koordination zu sorgen.
 (7) Betriebseigene Präventivfachkräfte bzw. deren Leitung sind unmittelbar dem Arbeitgeber oder der für die Einhaltung der Arbeitnehmerschutzvorschriften sonst verwaltungsstrafrechtlich verantwortlichen Person zu unterstellen.
@@ -1238,16 +1206,16 @@ Anzahl der Arbeitnehmer: Stunden:
 (9) Weder die Bestellung von Präventivfachkräften noch die Inanspruchnahme eines Präventionszentrums noch die Anwendung des Unternehmermodells gemäß § 78b enthebt die Arbeitgeber von ihrer Verantwortlichkeit für die Einhaltung der Arbeitnehmerschutzvorschriften. Den Präventivfachkräften kann die Verantwortlichkeit für die Einhaltung von Arbeitnehmerschutzvorschriften nicht rechtswirksam übertragen werden. §§ 15 und 130 Abs. 4 gelten auch für betriebseigene Präventivfachkräfte.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12113634","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 84","id":"NOR40026477","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Aufzeichnungen und Berichte**
-§ 84. (1) Präventivfachkräfte haben Aufzeichnungen über die geleistete Einsatzzeit und die nach diesem Bundesgesetz durchgeführten Tätigkeiten zu führen, insbesondere auch über die von ihnen durchgeführten Besichtigungen und Untersuchungen sowie deren Ergebnisse. Den Organen der Arbeitsinspektion ist auf Verlangen Einsicht in diese Unterlagen zu gewähren.
-(2) Besteht ein Arbeitsschutzausschuß, so haben die Präventivfachkräfte an den Sitzungen des Arbeitsschutzausschusses teilzunehmen, sofern der Teilnahme nicht wichtige Hinderungsgründe entgegenstehen. Sind sie an der Teilnahme verhindert, so haben sie dem Arbeitsschutzausschuß einen schriftlichen Bericht über ihre Tätigkeit und gegebenenfalls Vorschläge zur Verbesserung der Arbeitsbedingungen zu übermitteln.
-(3) Besteht kein Arbeitsschutzausschuß, so haben die Präventivfachkräfte dem Arbeitgeber jährlich einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen. Der Arbeitgeber hat diesen Bericht den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, ist dieser Bericht an geeigneter Stelle zur Einsichtnahme durch die Arbeitnehmer aufzulegen. Dem zuständigen Arbeitsinspektorat hat der Arbeitgeber auf Verlangen eine Ausfertigung dieses Berichtes zu übermitteln.
+§ 84. (1) Präventivfachkräfte haben Aufzeichnungen über die geleistete Einsatzzeit und die nach diesem Bundesgesetz durchgeführten Tätigkeiten zu führen, insbesondere auch über die von ihnen durchgeführten Besichtigungen und Untersuchungen sowie deren Ergebnisse. Den Organen der Arbeitsinspektion ist auf Verlangen Einsicht in diese Unterlagen zu gewähren. Nach Beendigung ihrer Tätigkeit haben Präventivfachkräfte diese Unterlagen sowie Berichte gemäß Abs. 2 und 3 an ihre Nachfolger im Betrieb zu übergeben.
+(2) Besteht ein Arbeitsschutzausschuß, so haben die Präventivfachkräfte an den Sitzungen des Arbeitsschutzausschusses teilzunehmen, sofern der Teilnahme nicht wichtige Hinderungsgründe entgegenstehen. Sind sie an der Teilnahme verhindert, so haben sie dem Arbeitsschutzausschuss einen schriftlichen Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen zu übermitteln, der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat.
+(3) Besteht kein Arbeitsschutzausschuß, so haben die Präventivfachkräfte dem Arbeitgeber jährlich einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen, der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat. Der Arbeitgeber hat diesen Bericht den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, ist dieser Bericht an geeigneter Stelle zur Einsichtnahme durch die Arbeitnehmer aufzulegen. Dem zuständigen Arbeitsinspektorat hat der Arbeitgeber auf Verlangen eine Ausfertigung dieses Berichtes zu übermitteln.
 (4) Sicherheitstechnische Zentren und arbeitsmedizinische Zentren sind verpflichtet, dem Arbeitsinspektorat auf Verlangen Auskunft darüber zu erteilen
 - 1. wer als Sicherheitsfachkraft bzw. als Arbeitsmediziner vom Zentrum beschäftigt wird,
 - 2. welche Arbeitsstätten, Baustellen und auswärtige Arbeitsstellen vom Zentrum betreut werden, und
-- 3. welche Einsatzzeit in diesen Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen geleistet wird.
+- 3. welche Präventionszeit in diesen Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen geleistet wird.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12108982","since":"1995-01-01"} -->
@@ -1274,6 +1242,53 @@ Anzahl der Arbeitnehmer: Stunden:
 (3) Wenn ein Arbeitsschutzausschuß besteht, ist der Arbeitgeber im Falle einer Mitteilung gemäß Abs. 2 verpflichtet, unverzüglich den Arbeitsschutzausschuß einzuberufen. Im Arbeitsschutzausschuß sind unter Beteiligung des Arbeitsinspektorates die geltend gemachten Mängel bei der Aufgabenerfüllung zu behandeln.
 (4) Wenn kein Arbeitsschutzausschuß besteht, hat der Arbeitgeber im Falle einer Mitteilung nach Abs. 2 gegenüber dem Arbeitsinspektorat binnen vier Wochen zu den Beanstandungen schriftlich Stellung zu nehmen.
 
+## § 88
+<!-- {"label":"§ 88","id":"NOR40026478","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Arbeitsschutzausschuss**
+§ 88. (1) Arbeitgeber sind verpflichtet, für Arbeitsstätten, in denen sie regelmäßig mindestens 100 Arbeitnehmer beschäftigen, einen Arbeitsschutzausschuss einzurichten. Diese Verpflichtung gilt für Arbeitsstätten, in denen mindestens drei Viertel der Arbeitsplätze Büroarbeitsplätze oder Arbeitsplätze mit Büroarbeitsplätzen vergleichbaren Gefährdungen und Belastungen sind, erst ab der regelmäßigen Beschäftigung von mindestens 250 Arbeitnehmern. Die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen.
+(2) Der Arbeitsschutzausschuss hat die Aufgabe, die gegenseitige Information, den Erfahrungsaustausch und die Koordination der betrieblichen Arbeitsschutzeinrichtungen zu gewährleisten und auf eine Verbesserung der Sicherheit, des Gesundheitsschutzes und der Arbeitsbedingungen hinzuwirken. Der Arbeitsschutzausschuss hat sämtliche Anliegen der Sicherheit, des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung zu beraten. Im Arbeitsschutzausschuss sind insbesondere die Berichte und Vorschläge der Sicherheitsvertrauenspersonen, der Sicherheitsfachkräfte und der Arbeitsmediziner zu erörtern. Der Arbeitsschutzausschuss hat die innerbetriebliche Zusammenarbeit in allen Fragen von Sicherheit und Gesundheitsschutz zu fördern und Grundsätze für die innerbetriebliche Weiterentwicklung des ArbeitnehmerInnenschutzes zu erarbeiten.
+(3) Dem Ausschuss gehören als Mitglieder an:
+- 1. Der Arbeitgeber oder die von ihm mit seiner Vertretung beauftragte Person;
+- 2. die für die Einhaltung der Arbeitnehmerschutzvorschriften in der Arbeitsstätte bestellten verantwortlichen Beauftragten;
+- 3. die Sicherheitsfachkraft oder, wenn mehrere Sicherheitsfachkräfte für die Arbeitsstätte bestellt sind, deren Leiter;
+- 4. der Arbeitsmediziner oder, wenn mehrere Arbeitsmediziner für die Arbeitsstätte bestellt sind, deren Leiter oder sein Vertreter;
+- 5. die Sicherheitsvertrauenspersonen;
+- 6. je ein Vertreter der zuständigen Belegschaftsorgane.
+(4) Den Vorsitz im Arbeitsschutzausschuss führt der Arbeitgeber oder eine von ihm beauftragte Person.
+(5) Der Arbeitgeber oder die von ihm beauftragte Person hat den Arbeitsschutzausschuss nach Erfordernis, mindestens aber zweimal pro Kalenderjahr, einzuberufen. Eine Einberufung hat jedenfalls zu erfolgen, wenn es die besonderen Verhältnisse auf dem Gebiet des Arbeitnehmerschutzes im Betrieb erfordern oder wenn ein Drittel der Mitglieder des Arbeitsschutzausschusses eine Einberufung verlangt. Die Einladung zu den Sitzungen des Arbeitsschutzausschusses ist mindestens drei Wochen vor dem Sitzungstermin abzusenden und hat zu enthalten:
+- 1. Ort und Zeit der Sitzung;
+- 2. die Tagesordnung, die jedenfalls Berichte der Sicherheitsvertrauenspersonen und der Präventivfachkräfte vorzusehen hat;
+- 3. die Unterlagen zu den Beratungsgegenständen.
+(6) Der Vorsitzende kann den Sitzungen des Arbeitsschutzausschusses von sich aus oder auf Empfehlung von Mitgliedern des Ausschusses Sachverständige, sonstige Personen mit Aufgaben auf dem Gebiet des Arbeitnehmer- oder Umweltschutzes sowie das zuständige Arbeitsinspektorat beiziehen.
+(7) Über jede Sitzung des Arbeitsschutzausschusses ist ein Ergebnisprotokoll anzufertigen. Das Ergebnisprotokoll hat zu enthalten:
+- 1. Ort, Datum und Dauer der Sitzung;
+- 2. die Beratungsgegenstände;
+- 3. die Namen der Anwesenden;
+- 4. eine Zusammenfassung der von einzelnen Teilnehmern zu den Beratungsgegenständen vertretenen Standpunkte und Vorschläge, die auch allenfalls abweichende Standpunkte und Vorschläge zu enthalten hat.
+(8) Das Ergebnisprotokoll ist vom Vorsitzenden zu unterschreiben. Waren die Präventivfachkräfte oder die vom Arbeitgeber gemäß § 82b Abs. 4 der Sitzung beizuziehenden sonstigen Fachleute verhindert, an der Sitzung des Ausschusses teilzunehmen, sind dem Protokoll deren schriftliche Berichte anzuschließen. Eine Ausfertigung des Ergebnisprotokolls ist an alle Mitglieder des Arbeitsschutzausschusses zu versenden. Das Ergebnisprotokoll ist dem zuständigen Arbeitsinspektorat auf Verlangen vorzulegen.
+
+## § 88a
+<!-- {"label":"§ 88a","id":"NOR40026479","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Zentraler Arbeitsschutzausschuss**
+§ 88a. (1) Betreibt ein Arbeitgeber mehrere Arbeitsstätten, in denen ein Arbeitsschutzausschuss einzurichten ist, ist er verpflichtet, am Unternehmenssitz einen zentralen Arbeitsschutzausschuss einzurichten. § 88 Abs. 2 gilt. Darüber hinaus hat der zentrale Arbeitsschutzausschuss auch Fragen der Sicherheit und des Gesundheitsschutzes in Bezug auf jene Arbeitsstätten des Arbeitgebers zu beraten, für die kein eigener Arbeitsschutzausschuss einzurichten ist.
+(2) Dem zentralen Arbeitsschutzausschuss gehören als Mitglieder an:
+- 1. Der Arbeitgeber oder die von ihm beauftragte Person sowie höchstens zwei weitere Vertreter des Arbeitgebers;
+- 2. drei Vertreter der auf der Ebene des zentralen Arbeitsschutzausschusses zuständigen Belegschaftsorgane;
+- 3. je drei von jedem lokalen Arbeitsschutzausschuss entsandte Mitglieder, und zwar je eine Sicherheitsvertrauensperson, eine Sicherheitsfachkraft und ein Arbeitsmediziner.
+(3) Ergibt die nach Abs. 2 ermittelte Zahl der Mitglieder des zentralen Arbeitsschutzausschusses eine höhere Zahl als zwanzig, so gehören dem zentralen Arbeitsschutzausschuss als Mitglieder an:
+- 1. Der Arbeitgeber oder die von ihm beauftragte Person sowie ein weiterer Vertreter des Arbeitgebers;
+- 2. drei Vertreter der auf der Ebene des zentralen Arbeitschutzausschusses zuständigen Belegschaftsorgane;
+- 3. insgesamt 15 von den lokalen Arbeitsschutzausschüssen entsandte Mitglieder, und zwar je fünf Mitglieder aus dem Kreis der Sicherheitsvertrauenspersonen, der Sicherheitsfachkräfte und der Arbeitsmediziner.
+(4) Wenn es der Beratungsgegenstand erfordert, können den Sitzungen vom Vorsitzenden auch Personen aus jenen Arbeitsstätten, für die kein eigener Arbeitsschutzausschuss einzurichten ist, beigezogen werden.
+(5) Die Sitzungen des zentralen Arbeitsschutzausschusses sind vom Arbeitgeber oder einer von ihm beauftragten Person nach Erfordernis, mindestens jedoch einmal jährlich einzuberufen. § 88 Abs. 5 zweiter Satz ist anzuwenden.
+(6) Die Einladung zu den Sitzungen ist mindestens vier Wochen vor dem Sitzungstermin abzusenden und hat zu enthalten:
+- 1. Ort und Zeit der Sitzung;
+- 2. die Tagesordnung, die jedenfalls Berichte der Vertreter der lokalen Arbeitsschutzausschüsse vorzusehen hat;
+- 3. die Unterlagen zu den Beratungsgegenständen.
+(7) § 88 Abs. 6 und Abs. 7 sowie Abs. 8 erster, dritter und vierter Satz sind anzuwenden.
+
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12116703","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
 
@@ -1283,18 +1298,15 @@ Anzahl der Arbeitnehmer: Stunden:
 (3) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann durch Verordnung die Versicherungsanstalt der österreichischen Eisenbahnen für ihren Zuständigkeitsbereich beauftragen, sicherheitstechnische Zentren oder arbeitsmedizinische Zentren einzurichten und zu betreiben. Abs. 1 und 2 ist sinngemäß anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12116704","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 90","id":"NOR40026480","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Verordnungen über Präventivdienste**
 § 90. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat in Durchführung des 7. Abschnittes durch Verordnung näher zu regeln:
 - 1. die Voraussetzungen für die Anerkennung einer Fachausbildung für Sicherheitsfachkräfte, die Durchführung der Fachausbildung und die Voraussetzungen für die Zulassung zur Fachausbildung, wobei in der Verordnung Übergangsregelungen für die bei Inkrafttreten der Verordnung bereits tätigen Sicherheitsfachkräfte vorzusehen sind;
 - 2. das notwendige Fach- und Hilfspersonal für Sicherheitsfachkräfte und Arbeitsmediziner;
 - 3. die Voraussetzungen für sicherheitstechnische und arbeitsmedizinische Zentren;
-- 4. die Zusammensetzung des Arbeitsschutzausschusses, wobei sicherzustellen ist, daß die Anzahl der Mitglieder nach § 88 Abs. 3 Z 1 und 2 der Anzahl der Mitglieder nach § 88 Abs. 3 Z 5 und 6 entspricht;
-- 5. die Entsendung von Vertretern in den zentralen Arbeitsschutzausschuß.
-(2) Der Bundesminister für Arbeit, Gesundheit und Soziales hat durch Verordnung abweichend von § 77 Abs. 3 und 4 für Arbeitsstätten, in denen besonders hohe Unfallgefahren bestehen, höhere Mindesteinsatzzeiten der Sicherheitsfachkräfte und für Arbeitsstätten, in denen geringe Unfallgefahren bestehen, niedrigere Mindesteinsatzzeiten festzulegen.
-(3) Der Bundesminister für Arbeit, Gesundheit und Soziales hat durch Verordnung abweichend von § 82 Abs. 3 und 4 für Arbeitsstätten, in denen besonders hohe Gesundheitsgefahren bestehen, und für Arbeitsstätten, in denen regelmäßig Nachtarbeit geleistet wird, höhere Mindesteinsatzzeiten der Arbeitsmediziner festzulegen, sowie für Arbeitsstätten, in denen geringe Gesundheitsgefahren bestehen, sobald gesicherte Erkenntnisse für entsprechend den Gesundheitsgefahren differenzierte Mindesteinsatzzeiten vorliegen, niedrigere Mindesteinsatzzeiten festzulegen.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales kann durch Verordnung zulassen, daß die Gesamteinsatzzeit der Präventivfachkräfte abweichend von §§ 77 und 82 auf Sicherheitsfachkräfte und Arbeitsmediziner aufgeteilt wird, wenn dies unter Bedachtnahme auf die bestehenden Gefahren für Sicherheit und Gesundheit für eine sachgerechte Betreuung zielführend ist.
+(Anm.: Z 4 und 5 aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Abs. 2 bis 4 aufgehoben durch BGBl. I Nr. 159/2001)
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12116705","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
@@ -1335,7 +1347,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (7) Die Wirksamkeit einer Bewilligung nach Abs. 1 und 5 wird durch einen Wechsel in der Person des Arbeitgebers nicht berührt. Auflagen gemäß Abs. 2 sind von der zuständigen Behörde auf Antrag des Arbeitgebers aufzuheben oder abzuändern, wenn die Voraussetzungen für die Vorschreibung nicht mehr vorliegen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12116985","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
+<!-- {"label":"§ 93","id":"NOR40026482","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Ausnahmen von der Bewilligungspflicht**
 § 93. (1) Eine Arbeitsstättenbewilligung ist nicht erforderlich für
@@ -1343,27 +1355,30 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 2. bewilligungspflichtige Bergbauanlagen im Sinne des Mineralrohstoffgesetzes,
 - 3. genehmigungspflichtige Apotheken im Sinne des Apothekengesetzes, RGBl. Nr. 5/1907,
 - 4. Eisenbahnanlagen, die einer Betriebsbewilligung im Sinne des § 37 des Eisenbahngesetzes 1957, BGBl. Nr. 60, bedürfen,
-- 5. bewilligungspflichtige Schiffahrtsanlagen im Sinne des § 46 und bewilligungspflichtige sonstige Anlagen im Sinne des § 65 des Schiffahrtsgesetzes 1990,
+- 5. bewilligungspflichtige Schifffahrtsanlagen im Sinne des § 47 und bewilligungspflichtige sonstige Anlagen im Sinne des § 66 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997,
 - 6. bewilligungspflichtige Bäder im Sinne des Bäderhygienegesetzes, BGBl. Nr. 254/1976,
 - 7. genehmigungspflichtige Abfall- und Altölbehandlungsanlagen im Sinne der §§ 28 bis 30 des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990,
-- 8. bewilligungspflichtige Anlagen und Zivilflugplätze im Sinne des Luftfahrtgesetzes 1957, BGBl. Nr. 253.
+- 8. bewilligungspflichtige Anlagen und Zivilflugplätze im Sinne des Luftfahrtgesetzes 1957, BGBl. Nr. 253,
+- 9. genehmigungspflichtige Betriebsanlagen und Verbrauchslager im Sinne des Schieß- und Sprengmittelgesetzes, BGBl. Nr. 196/1935.
 (2) In den in Abs. 1 angeführten Genehmigungsverfahren sind die Belange des Arbeitnehmerschutzes zu berücksichtigen. Dem jeweiligen Genehmigungsantrag sind die in § 92 Abs. 3 genannten Unterlagen anzuschließen. Die genannten Anlagen dürfen nur genehmigt werden, wenn sie den Arbeitnehmerschutzvorschriften entsprechen und zu erwarten ist, daß überhaupt oder bei Einhaltung der erforderlichenfalls vorzuschreibenden geeigneten Bedingungen und Auflagen die nach den Umständen des Einzelfalles voraussehbaren Gefährdungen für die Sicherheit und Gesundheit der Arbeitnehmer vermieden werden. Für die Vorschreibung von Auflagen ist § 92 Abs. 2 letzter Satz anzuwenden.
-(3) Abs. 2 gilt auch für die Genehmigung einer Änderung von in Abs. 1 angeführten Anlagen.
+(3) Abs. 2 gilt auch für die Genehmigung einer Änderung oder einer Sanierung von in Abs. 1 angeführten Anlagen. Änderungen, die nach den in Abs. 1 angeführten Rechtsvorschriften keiner Genehmigung bedürfen, der Behörde nach diesen Vorschriften jedoch anzuzeigen sind, dürfen von der Behörde nur dann mit Bescheid zur Kenntnis genommen werden, wenn zu erwarten ist, dass sich die Änderung auch nicht nachteilig auf Sicherheit und Gesundheit der Arbeitnehmer auswirkt.
 (4) Die gemäß Abs. 2 und 3 vorgeschriebenen Bedingungen und Auflagen sind von der zuständigen Behörde auf Antrag des Arbeitgebers abzuändern oder aufzuheben, wenn die Voraussetzungen für die Vorschreibung nicht mehr vorliegen.
 (5) Abs. 2 bis 4 gilt auch für Verfahren, in denen nach den in Abs. 1 genannten Bundesgesetzen ein Feststellungsbescheid als Genehmigungsbescheid für die Anlage gilt.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12116986","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
+<!-- {"label":"§ 94","id":"NOR40026483","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Sonstige Genehmigungen und Vorschreibungen**
 § 94. (1) In folgenden Verfahren sind die mit dem Genehmigungsgegenstand zusammenhängenden Belange des Arbeitnehmerschutzes zu berücksichtigen:
 - 1. Genehmigung einer Rohrleitungsanlage gemäß § 17 des Rohrleitungsgesetzes, BGBl. Nr. 411/1975,
 - 2. Genehmigung von Anlagen nach dem Starkstromwegegesetz, BGBl. Nr. 70/1968,
 - 3. Genehmigung von Dampfkesselanlagen gemäß § 4 des Luftreinhaltegesetzes für Kesselanlagen, BGBl. Nr. 380/1988,
-- 4. Bewilligung von Einrichtungen, Arbeitsmitteln usw. nach dem Eisenbahngesetz 1957, BGBl. Nr. 60, dem Luftfahrtgesetz 1957, BGBl. Nr. 253, dem Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, und dem Seeschiffahrtsgesetz, BGBl. Nr. 174/1981, soweit nicht § 93 anzuwenden ist,
+- 4. Bewilligung von Einrichtungen, Arbeitsmitteln usw. nach dem Eisenbahngesetz 1957, BGBl. Nr. 60, dem Luftfahrtgesetz 1957, BGBl. Nr. 253, dem Schifffahrtsgesetz, und dem Seeschiffahrtsgesetz, BGBl. Nr. 174/1981, soweit nicht § 93 anzuwenden ist,
 - 5. Genehmigung von Anlagen und Einrichtungen nach dem Strahlenschutzgesetz, BGBl. Nr. 227/1969,
 - 6. Genehmigung von Anlagen nach §§ 31a, 31c, 32, 40 und 41 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215,
-- 7. Genehmigungen und Bewilligungen nach dem Mineralrohstoffgesetz.
+- 7. Genehmigungen und Bewilligungen nach dem Mineralrohstoffgesetz,
+- 8. Genehmigung von Räumen von Fahrschulen nach dem Kraftfahrgesetz 1967, BGBl. Nr. 267/1967,
+- 9. Genehmigung von Gasleitungsanlagen nach dem Gaswirtschaftsgesetz - GWG, BGBl. I Nr. 121/2000.
 (2) Die genannten Anlagen dürfen nur genehmigt werden, wenn Arbeitnehmerschutzvorschriften der Genehmigung nicht entgegenstehen und zu erwarten ist, daß überhaupt oder bei Einhaltung der erforderlichenfalls vorzuschreibenden geeigneten Bedingungen und Auflagen die nach den Umständen des Einzelfalles voraussehbaren Gefährdungen für die Sicherheit und Gesundheit der Arbeitnehmer vermieden werden. Dies gilt auch für die Genehmigung einer Änderung derartiger Anlagen.
 (3) Zeigt sich in einer Arbeitsstätte nach rechtskräftig erteilter Arbeitsstättenbewilligung oder nach einer rechtskräftigen Genehmigung nach § 93 Abs. 1, daß der Schutz der Sicherheit und Gesundheit der Arbeitnehmer unter den vorgeschriebenen Bedingungen und Auflagen nicht ausreichend gewährleistet wird, so hat die zuständige Behörde zum Schutz der Arbeitnehmer andere oder zusätzliche Bedingungen und Auflagen vorzuschreiben.
 (4) Für Arbeitsstätten, die keiner Arbeitsstättenbewilligung bedürfen und für die auch keine Genehmigung nach § 93 Abs. 1 vorliegt, hat die zuständige Behörde die zum Schutz der Sicherheit und Gesundheit der Arbeitnehmer erforderlichen Maßnahmen vorzuschreiben. Dies gilt auch für Arbeitsstätten, für die eine Genehmigung im Sinne des § 93 Abs. 1 vorliegt, wenn bei der Genehmigung das Arbeitnehmerschutzgesetz und dieses Bundesgesetz keine Anwendung gefunden haben.
@@ -1372,22 +1387,19 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (7) Die Wirksamkeit von Vorschreibungen gemäß Abs. 1 bis 5 wird durch einen Wechsel in der Person des Arbeitgebers nicht berührt. Solche Vorschreibungen sind von der zuständigen Behörde auf Antrag des Arbeitgebers aufzuheben oder abzuändern, wenn die Voraussetzungen für die Vorschreibung nicht mehr vorliegen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12108992","since":"1995-01-01"} -->
+<!-- {"label":"§ 95","id":"NOR40026484","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Ausnahmen**
 § 95. (1) Soweit die Anwendung einzelner Bestimmungen der in Durchführung dieses Bundesgesetzes erlassenen Verordnungen unabhängig von den Umständen des Einzelfalls zur Gewährleistung der Sicherheit und Gesundheit der Arbeitnehmer erforderlich ist, ist in den Verordnungen festzulegen, daß die zuständige Behörde von diesen Bestimmungen der Verordnung keine Ausnahme zulassen darf.
 (2) In den in Durchführung dieses Bundesgesetzes erlassenen Verordnungen können Abweichungen von den im 1. bis 6. Abschnitt sowie in §§ 97 und 98 festgelegten Anforderungen geregelt werden, wenn diese Abweichungen aus wichtigen Gründen erforderlich sind und Sicherheit und Gesundheit der Arbeitnehmer gewährleistet sind.
-(3) Darüber hinaus kann die zuständige Behörde im Einzelfall auf Antrag des Arbeitgebers Ausnahmen von den Bestimmungen der in Durchführung des § 6 Abs. 4 sowie des 2. bis 4. und 6. Abschnittes erlassenen Verordnungen zulassen, wenn
-- 1. diese Ausnahmen aus wichtigen Gründen erforderlich sind,
+(3) Darüber hinaus kann die zuständige Behörde im Einzelfall auf begründeten Antrag des Arbeitgebers Ausnahmen von den Bestimmungen der in Durchführung des § 6 Abs. 4 sowie des 2. bis 4. und 6. Abschnittes erlassenen Verordnungen zulassen, wenn
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 159/2001)
 - 2. nach den Umständen des Einzelfalls zu erwarten ist, daß Sicherheit und Gesundheit der Arbeitnehmer auch bei Genehmigung der Ausnahme gewährleistet sind oder daß durch eine andere vom Arbeitgeber vorgesehene Maßnahme zumindest der gleiche Schutz erreicht wird wie bei Einhaltung der betreffenden Bestimmungen der Verordnung, und
 - 3. die Genehmigung dieser Ausnahme nicht gemäß Abs. 1 ausgeschlossen ist.
 (4) Ausnahmen nach Abs. 3 können befristet oder unter Vorschreibung bestimmter geeigneter Auflagen erteilt werden, wenn dies zur Erreichung der in Abs. 3 Z 2 genannten Zielsetzungen erforderlich ist. Ausnahmen nach Abs. 3 sind von der zuständigen Behörde aufzuheben, wenn solche Auflagen nicht eingehalten werden oder wenn die Voraussetzungen für die Erteilung der Ausnahme nicht mehr vorliegen.
 (5) Die Wirksamkeit von Ausnahmen nach Abs. 3 wird durch einen Wechsel in der Person des Arbeitgebers nicht berührt, wenn sich der für die Ausnahme maßgebliche Sachverhalt nicht geändert hat.
-(6) In Verfahren nach § 93 Abs. 1 und 3 und § 94 Abs. 1 können auch auf Antrag des Genehmigungswerbers, der nicht Arbeitgeber der in der Arbeitsstätte beschäftigten Arbeitnehmer ist, Ausnahmen im Sinne des Abs. 3 genehmigt werden, wenn
-- 1. zum Zeitpunkt dieses Verfahrens noch nicht feststeht, welcher Arbeitgeber in der betreffenden Anlage Arbeitnehmer beschäftigen wird,
-- 2. diese Ausnahmen Voraussetzung für die Genehmigung im Sinne des § 93 Abs. 1 und 3 und § 94 Abs. 1 sind, und
-- 3. der für die Beurteilung der Voraussetzungen für die Ausnahmegenehmigung maßgebliche Sachverhalt bereits feststeht.
-(7) Wird eine Ausnahmegenehmigung für mehrere künftige Baustellen oder auswärtige Arbeitsstellen eines Arbeitgebers beantragt, so ist für das Verfahren jene Behörde zuständig, die für die Arbeitsstätte zuständig ist, der diese Baustellen oder auswärtigen Arbeitsstellen organisatorisch zuzurechnen sind, im Zweifel die für den Unternehmenssitz zuständige Behörde.
+(6) Sofern dies im Sinne der Raschheit, Einfachheit und Kostenersparnis zweckmäßig ist, können Ausnahmen nach Abs. 3 auch auf Antrag einer vom Arbeitgeber verschiedenen Person zugelassen werden, wie insbesondere des Genehmigungswerbers in Verfahren nach § 93 Abs. 1 und 3 und § 94 Abs. 1 oder des Inhabers oder Betreibers einer mehrere Arbeitsstätten umfassenden Gesamtanlage.
+(7) Wird eine Ausnahmegenehmigung für mehrere künftige Baustellen oder auswärtige Arbeitsstellen eines Arbeitgebers beantragt, so ist für das Verfahren jene Behörde zuständig, die für die Arbeitsstätte zuständig ist, der diese Baustellen oder auswärtigen Arbeitsstellen organisatorisch zuzurechnen sind, im Zweifel die für den Unternehmenssitz zuständige Behörde. Wird eine Ausnahmegenehmigung in Bezug auf mehrere identische Arbeitsstätten eines Arbeitgebers oder für mehrere identische Arbeitsmittel, die in verschiedenen Arbeitsstätten eines Arbeitgebers verwendet werden sollen, beantragt, für deren Erteilung vollkommen identische Voraussetzungen vorliegen, so ist für das Verfahren die für den Unternehmenssitz des Arbeitgebers zuständige Behörde zuständig.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12116987","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
@@ -1414,21 +1426,15 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (7) (Anm.: Tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von solchen Bauarbeiten regelt, in Kraft, vgl. § 118 Abs. 2.)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12116988","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
+<!-- {"label":"§ 98","id":"NOR40026487","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Sonstige Meldepflichten**
-§ 98. (1) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat zu melden:
-- 1. Arbeiten in Druckluft,
-- 2. Taucherarbeiten und
-- 3. sonstige Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer verbunden sind, sofern dies für eine wirksame Wahrnehmung des Arbeitnehmerschutzes erforderlich ist.
-- 4. Unfälle und gefährliche Ereignisse gemäß § 97 des Mineralrohstoffgesetzes.
-(2) Die Meldung muß vor Beginn der Arbeiten erfolgen. Die Arbeiten dürfen erst nach erfolgter Meldung begonnen werden, soweit es sich nicht um unvorhersehbare Arbeiten handelt, die zur Abwehr einer Gefahr unverzüglich vorgenommen werden müssen. In diesem Fall hat die Meldung jedenfalls spätestens mit Beginn der Arbeiten zu erfolgen.
-(3) Die Meldung muß alle zur Wahrnehmung des Arbeitnehmerschutzes erforderlichen Angaben enthalten, insbesondere den genauen Arbeitsort, den voraussichtlichen Arbeitsbeginn und die voraussichtliche Dauer der Arbeiten.
-(4) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat jene Arbeitnehmer zu melden, die Sprengarbeiten ausführen. Gleiches gilt für sonstige mit besonderen Gefahren verbundene Arbeiten, sofern dies im Hinblick auf die besondere Gefährlichkeit der Arbeiten für eine wirksame Wahrnehmung des Arbeitnehmerschutzes erforderlich ist.
-(5) Arbeitgeber sind verpflichtet, dem Arbeitsinspektorat tödliche und sonstige schwere Arbeitsunfälle zu melden, sofern nicht eine Meldung an die Sicherheitsbehörden erfolgt.
+§ 98. (1) Arbeitgeber sind verpflichtet, dem Arbeitsinspektorat tödliche und schwere Arbeitsunfälle unverzüglich zu melden, sofern nicht eine Meldung an die Sicherheitsbehörden erfolgt.
+(2) Arbeitgeber sind verpflichtet, gefährliche Ereignisse gemäß § 97 des Mineralrohstoffgesetzes, die sich in Bergbaubetrieben (§ 108 MinroG) ereignen, unverzüglich dem Arbeitsinspektorat zu melden.
+(3) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer verbunden sind, zu melden, sofern dies in einer Verordnung nach diesem Bundesgesetz festgelegt ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40026870","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 99","id":"NOR40026489","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Behördenzuständigkeit**
 § 99. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Befugnisse stehen hinsichtlich der vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Tätigkeiten folgenden Behörden zu:
@@ -1455,14 +1461,14 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (2) In Fällen unmittelbar drohender oder eingetretener Gefährdung des Lebens und der Gesundheit der Arbeitnehmer sind von diesem Bundesgesetz und den dazu erlassenen Verordnungen abweichende Anordnungen soweit zulässig, als dies im Interesse des Schutzes des Lebens und der Gesundheit der Arbeitnehmer geboten erscheint, um die Gefährdung abzuwenden oder zu beseitigen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12113639","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 101","id":"NOR40026492","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Verordnungen über Behörden und Verfahren**
 § 101. (1) Der Bundesminister für Arbeit und Soziales hat in Durchführung des 8. Abschnittes durch Verordnung näher zu regeln:
 - 1. die Geschäftsordnung des Arbeitnehmerschutzbeirates,
 - 2. die Arbeitsstättenbewilligungspflicht,
-- 3. die Meldepflichten gemäß § 97 Abs. 1, wobei Ausnahmen für Arbeiten, die mit keinen besonderen Gefahren verbunden sind, vorzusehen sind, den Inhalt der Meldung nach § 97 Abs. 3, sowie die Meldepflicht gemäß § 98,
-- 4. Ausnahmen im Sinne des § 100.
+- 3. die Meldepflichten gemäß § 97 Abs. 1, wobei Ausnahmen für Arbeiten, die mit keinen besonderen Gefahren verbunden sind, vorzusehen sind, den Inhalt der Meldung nach § 97 Abs. 3,
+- 4. Arbeiten im Sinne des § 98 Abs. 3 sowie den Inhalt der Meldung.
 (2) Der Bundesminister für Arbeit und Soziales kann durch Verordnung weitere bundesgesetzliche Bewilligungsverfahren den in § 93 Abs. 1 angeführten Verfahren gleichstellen, wenn gewährleistet ist, daß in diesen Verfahren die Arbeitnehmerschutzbelange in gleicher Weise berücksichtigt werden wie in einem Arbeitsstättenbewilligungsverfahren. Eine solche Verordnung darf nur im Einvernehmen mit dem für dieses bundesgesetzliche Bewilligungsverfahren zuständigen Bundesminister erlassen werden.
 (3) Abs. 2 gilt für die Gleichstellung weiterer bundesgesetzlicher Bewilligungsverfahren mit den in § 94 Abs. 1 angeführten Verfahren sinngemäß mit der Maßgabe, daß eine Gleichstellung zu erfolgen hat, wenn im Hinblick auf den Verfahrensgegenstand Auswirkungen auf den Arbeitnehmerschutz zu erwarten sind und das Verfahren zur Berücksichtigung des Arbeitnehmerschutzes geeignet ist.
 
@@ -1575,17 +1581,17 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (5) Für die Gesundheitsüberwachung bei Druckluft- und Taucherarbeiten gilt § 119.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12113646","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 113","id":"NOR40026513","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Fachkenntnisse**
 § 113. (1) §§ 62 und 63 Abs. 1 und 2 treten erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über den Nachweis der Fachkenntnisse in Kraft, soweit im folgenden nicht anderes bestimmt wird.
 (2) Bis zum Inkrafttreten der Verordnung gelten für die unter dieses Bundesgesetz fallende Beschäftigung von Arbeitnehmern folgende Bestimmungen mit der Maßgabe als Bundesgesetz, daß Verweise auf § 6 Abs. 5 des Arbeitnehmerschutzgesetzes entfallen:
-- 1. die §§ 2 bis 9 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975;
-- 2. die §§ 2 bis 7 der Verordnung über den Nachweis der Fachkenntnisse für die Vorbereitung und Organisation von bestimmten Arbeiten unter elektrischer Spannung über 1 kV, BGBl. Nr. 10/1982.
+- 1. die §§ 2 bis 9 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, mit der Maßgabe, dass in § 7 Abs. 2 der letzte Satz entfällt;
+- 2. die §§ 2 bis 7 der Verordnung über den Nachweis der Fachkenntnisse für die Vorbereitung und Organisation von bestimmten Arbeiten unter elektrischer Spannung über 1 kV, BGBl. Nr. 10/1982, mit der Maßgabe, dass in § 5 Abs. 2 der letzte Satz entfällt.
 (3) Bis zum Inkrafttreten der Verordnung hat der Bundesminister für Arbeit und Soziales auf Antrag Zeugnisse von Einrichtungen, die nicht zur Ausstellung von Zeugnissen über den Nachweis der Fachkenntnisse nach den in Abs. 2 Z 1 und 2 angeführten Bestimmungen berechtigt sind, durch Bescheid anzuerkennen, wenn die Gewähr dafür gegeben ist, daß mindestens Fachkenntnisse vorliegen, die jenen der in Abs. 2 Z 1 und 2 angeführten Bestimmungen entsprechen. Antragsberechtigt ist jene Person, für die das Zeugnis ausgestellt wurde. Für die Beschäftigung in Betrieben, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, unterliegen, hat die Anerkennung durch Bescheid des Bundesministers für Wissenschaft, Verkehr und Kunst zu erfolgen.
 (4) Zeugnisse über den Nachweis der Fachkenntnisse nach den in Abs. 2 angeführten Bestimmungen, Bescheide gemäß Abs. 3 sowie Bescheide gemäß § 10 Abs. 2 der Verordnung BGBl. Nr. 441/1975 und § 8 Abs. 2 der Verordnung BGBl. Nr. 10/1982 gelten als Nachweis der Fachkenntnisse gemäß § 62 dieses Bundesgesetzes. Für den Entzug dieser Nachweise gilt § 63 Abs. 4 bis 6.
 (4a) Arbeitnehmer, die bereits vor dem 15. Februar 1976 gemäß § 15 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, beschäftigt wurden, dürfen ohne Nachweis der Fachkenntnisse weiter beschäftigt werden. Zeugnisse oder sonstige Bescheinigungen gemäß § 15 Abs. 3 der Verordnung BGBl. Nr. 441/1975 gelten als Nachweis der Fachkenntnisse im Sinne dieses Bundesgesetzes.
-(5) Für die Fachkenntnisse bei Druckluft- und Taucherarbeiten gilt § 119 dieses Bundesgesetzes, bei Arbeiten in Steinbrüchen, Lehm-, Ton-, Sand- und Kiesgruben sowie beim Anlegen und Abtragen von Halden gilt § 123 Abs. 2 dieses Bundesgesetzes.
+(5) Für die Fachkenntnisse bei Taucherarbeiten gilt § 119 dieses Bundesgesetzes, bei Arbeiten in Steinbrüchen, Lehm-, Ton-, Sand- und Kiesgruben sowie beim Anlegen und Abtragen von Halden gilt § 123 Abs. 2 dieses Bundesgesetzes.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40026514","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
@@ -1605,7 +1611,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 8. § 73 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 71 Abs. 1 die Arbeitskleidung regelt.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12113647","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 115","id":"NOR40026515","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Bestellung von Sicherheitsfachkräften und Arbeitsmedizinern**
 § 115. (1) Für Arbeitsstätten, in denen ein Arbeitgeber regelmäßig bis zu 250 Arbeitnehmer beschäftigt, tritt die Verpflichtung zur Bestellung von Sicherheitsfachkräften und Arbeitsmedizinern nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1614,26 +1620,21 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 3. für Arbeitsstätten, in denen regelmäßig 51 bis 100 Arbeitnehmer beschäftigt werden, mit 1. Jänner 1998,
 - 4. für Arbeitsstätten, in denen regelmäßig elf bis 50 Arbeitnehmer beschäftigt werden, mit 1. Jänner 1999,
 - 5. für Arbeitsstätten, in denen regelmäßig bis zu zehn Arbeitnehmer beschäftigt werden, mit 1. Jänner 2000.
-(2) Für Arbeitsstätten, in denen ein Arbeitgeber regelmäßig mehr als 250 Arbeitnehmer beschäftigt, gilt bis zum Inkrafttreten einer Verordnung über Mindesteinsatzzeiten gemäß § 90 Abs. 2 und 5:
-- 1. Für Sicherheitsfachkräfte gilt die in § 21 Abs. 5 des Arbeitnehmerschutzgesetzes festgelegte Mindesteinsatzzeit.
-- 2. Für Arbeitsmediziner gilt die in § 22c Abs. 3 des Arbeitnehmerschutzgesetzes festgelegte Mindesteinsatzzeit.
-(3) Arbeitnehmer, die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigt werden, sind bei der Ermittlung der Beschäftigtenzahl nach Abs. 1 und 2 jener Arbeitsstätte zuzurechnen, der sie organisatorisch zugehören, im Zweifel dem Unternehmenssitz. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte diesem Bundesgesetz entsprechende sicherheitstechnische und arbeitsmedizinische Betreuung eingerichtet ist.
-(4) Bis zum Inkrafttreten einer Verordnung über Mindesteinsatzzeiten gemäß § 90 Abs. 5 ist für Arbeitsstätten, in denen ein Arbeitgeber regelmäßig mindestens 50 Arbeitnehmer beschäftigt, für jene Arbeitnehmer, die mindestens 50mal im Kalenderjahr Nachtarbeit im Sinne des Art. VII des Nacht-Schwerarbeitsgesetzes, BGBl. Nr. 354/1981, in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 leisten, eine arbeitsmedizinische Betreuung einzurichten. Für die Mindesteinsatzzeit gilt § 22c Abs. 4 erster Satz des Arbeitnehmerschutzgesetzes.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 159/2001)
+(3) Arbeitnehmer, die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigt werden, sind bei der Ermittlung der Beschäftigtenzahl nach Abs. 1 jener Arbeitsstätte zuzurechnen, der sie organisatorisch zugehören, im Zweifel dem Unternehmenssitz. Dies gilt nicht für Arbeitnehmer auf Baustellen, für die eine gesonderte diesem Bundesgesetz entsprechende sicherheitstechnische und arbeitsmedizinische Betreuung eingerichtet ist.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 159/2001)
 (5) Bis zwei Jahre nach Inkrafttreten einer Verordnung über die Fachausbildung der Sicherheitsfachkräfte gemäß § 90 Abs. 1 Z 1 dürfen als Sicherheitsfachkräfte Personen bestellt werden, deren Kenntnisse zumindest jenen entsprechen, die nach den hiefür geltenden Rechtsvorschriften für die Verleihung der Standesbezeichnung „Ingenieur“ Voraussetzung sind, und die das für ihre Tätigkeit notwendige Wissen auf dem Gebiet der Sicherheitstechnik sowie entsprechende Betriebserfahrungen und Kenntnisse über die für den Betrieb maßgeblichen Arbeitnehmerschutzvorschriften besitzen.
 (6) Die bei Inkrafttreten dieses Bundesgesetzes als Sicherheitstechniker im Sinne des § 21 des Arbeitnehmerschutzgesetzes tätigen Personen gelten als Sicherheitsfachkräfte im Sinne dieses Bundesgesetzes, die in der betriebsärztlichen Betreuung im Sinne des § 22 des Arbeitnehmerschutzgesetzes tätigen Ärzte gelten als Arbeitsmediziner im Sinne dieses Bundesgesetzes, ohne daß eine neuerliche Bestellung und Meldung zu erfolgen hat.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12116706","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 116","id":"NOR40026516","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Sonstige Übergangsbestimmungen für Präventivdienste**
 § 116. (1) § 74 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Fachausbildung der Sicherheitsfachkräfte in Kraft.
 (2) § 75 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über sicherheitstechnische Zentren in Kraft.
-(3) Für arbeitsmedizinische Zentren gilt folgendes:
-- 1. Arbeitsmedizinische Zentren, die am 1. Jänner 1999 über eine aufrechte Ermächtigung gemäß § 22c Abs. 2 des Arbeitnehmerschutzgesetzes (ANSchG), BGBl. Nr. 234/1972, oder über eine aufrechte Bewilligung gemäß § 80 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 12/1999 verfügen, sind in die Liste der arbeitsmedizinischen Zentren gemäß § 80 Abs. 4 aufzunehmen, sofern nicht Z 2 anzuwenden ist.
-- 2. Beim Bundesministerium für Arbeit, Gesundheit und Soziales am 1. Jänner 1999 anhängige Verwaltungsverfahren nach § 116 Abs. 3 Z 3 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 12/1999 sind einzustellen. Die vom Betreiber vorgelegten Nachweise sind dem zuständigen Arbeitsinspektorat abzutreten und von diesem nach § 80 Abs. 3 zu behandeln.
-- 3. Am 1. Jänner 1999 beim Bundesministerium für Arbeit, Gesundheit und Soziales anhängige Verwaltungsverfahren zur Bewilligung eines arbeitsmedizinischen Zentrums gemäß § 80 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 12/1999 sind einzustellen. Der Antrag samt allfälligen vom Betreiber vorgelegten Nachweisen ist dem zuständigen Arbeitsinspektorat abzutreten und von diesem nach § 80 Abs. 3 zu behandeln.
-(4) § 88 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die den Arbeitsschutzausschuß regelt, in Kraft. Bis zu diesem Zeitpunkt gelten §§ 12 bis 14 der Verordnung BGBl. Nr. 2/1984 als Bundesgesetz mit der Maßgabe, daß jeweils „Betrieb“ durch „Arbeitsstätte“ ersetzt wird und daß jeweils die Sicherheitsfachkräfte an die Stelle der Leiter und des Fachpersonals des sicherheitstechnischen Dienstes und die Arbeitsmediziner an die Stelle des Leiters und des Fachpersonals der betriebsärztlichen Betreuung treten.
-(5) Bescheide gemäß § 21 Abs. 2 und § 22 Abs. 2 des Arbeitnehmerschutzgesetzes werden mit 1. Jänner 1995 gegenstandslos. Bescheide gemäß § 21 Abs. 6 sowie gemäß § 22c Abs. 4 zweiter Satz, Abs. 5 und Abs. 6 des Arbeitnehmerschutzgesetzes werden mit Inkrafttreten einer Verordnung über Mindesteinsatzzeiten gemäß § 90 Abs. 2 und 5 dieses Bundesgesetzes gegenstandslos.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+(5) Bescheide gemäß § 21 Abs. 2 und § 22 Abs. 2 des Arbeitnehmerschutzgesetzes werden mit 1. Jänner 1995 gegenstandslos. Bescheide gemäß § 21 Abs. 6 sowie gemäß § 22c Abs. 4 zweiter Satz, Abs. 5 und Abs. 6 des Arbeitnehmerschutzgesetzes werden mit Inkrafttreten des § 82a dieses Bundesgesetzes gegenstandslos.
 (6) Arbeitgeber, die über Kenntnisse auf dem Gebiet der Sicherheit und des Gesundheitsschutzes für die jeweilige Arbeitsstätte gemäß § 78b Abs. 2 Z 1 verfügen, dürfen das Unternehmermodell gemäß § 78b Abs. 1 Z 2 ohne Nachweis ausreichender Kenntnisse durch eine Bescheinigung gemäß § 78b Abs. 2 Z 2 oder § 78b Abs. 4 bis längstens 31. Dezember 1999 anwenden.
 
 ## § 117
@@ -1665,10 +1666,10 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 - 3. § 114 Abs. 4 betreffend Arbeitsvorgänge und Arbeitsplätze.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12109016","since":"1995-01-01"} -->
+<!-- {"label":"§ 119","id":"NOR40026518","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Druckluft- und Taucherarbeiten**
-§ 119. (1) Die §§ 3 bis 50 der Druckluft- und Taucherarbeitenverordnung, BGBl. Nr. 501/1973, gelten bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die solche Arbeiten regelt, nach Maßgabe der folgenden Bestimmungen als Bundesgesetz.
+§ 119. (1) Die §§ 3 und 4, § 5 erster Satz sowie §§ 6 bis 50 der Druckluft- und Taucherarbeitenverordnung, BGBl. Nr. 501/1973, gelten bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die solche Arbeiten regelt, nach Maßgabe der folgenden Bestimmungen als Bundesgesetz.
 (2) Die in Abs. 1 angeführten Bestimmungen der Verordnung gelten für die diesem Bundesgesetz unterliegende Beschäftigung von Arbeitnehmern mit Arbeiten in Druckluft im Zuge von Bauarbeiten aller Art sowie mit Taucherarbeiten.
 (3) § 31 Abs. 7 der Verordnung gilt mit der Maßgabe, daß an die Stelle des Nachweises der Fachkenntnisse nach § 6 des Arbeitnehmerschutzgesetzes der Nachweis der Fachkenntnisse nach § 63 dieses Bundesgesetzes tritt.
 (4) § 45 Abs. 1 der Verordnung gilt mit der Maßgabe, daß der Verweis auf die Verordnung BGBl. Nr. 77/1954 mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Durchführung von Sprengarbeiten regelt, durch einen Verweis auf diese Verordnung ersetzt wird.
@@ -1755,25 +1756,25 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 (7) Das Arbeitnehmerschutzgesetz, BGBl. Nr. 234/1972, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 650/1989, tritt außer Kraft, soweit sich aus den §§ 112 und 115 bis 117 nicht anderes ergibt.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12109022","since":"1995-01-01"} -->
+<!-- {"label":"§ 125","id":"NOR40026521","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Gemeinsame Bestimmungen zu den §§ 103 bis 124**
 § 125. (1) Bei Anwendung der Allgemeinen Arbeitnehmerschutzverordnung gelten die Begriffsbestimmungen des § 1 Z 1 bis 6 AAV.
-(2) Soweit in den gemäß §§ 103 bis 123 weitergeltenden Bestimmungen auf die „zuständige Behörde“ verwiesen wird, sind darunter die in § 99 Abs. 3 dieses Bundesgesetzes angeführten Behörden zu verstehen. Soweit in diesen Bestimmungen Befugnisse der Arbeitsinspektion geregelt sind, gilt § 99 Abs. 1 und 2 dieses Bundesgesetzes.
+(2) Soweit in den gemäß §§ 103 bis 123 weitergeltenden Bestimmungen auf die „zuständige Behörde” verwiesen wird, sind darunter die in § 99 Abs. 3 dieses Bundesgesetzes angeführten Behörden zu verstehen. Soweit in diesen Bestimmungen Befugnisse der Arbeitsinspektion geregelt sind, gilt § 99 Abs. 1 und 2 dieses Bundesgesetzes.
 (3) Bescheide, durch die weitergehende Maßnahmen zum Schutz der Arbeitnehmer auf Grund des § 27 des Arbeitnehmerschutzgesetzes, auf Grund der gemäß § 24 des Arbeitnehmerschutzgesetzes erlassenen Verordnungen oder auf Grund der gemäß § 33 des Arbeitnehmerschutzgesetzes als Bundesgesetz weitergeltenden Verordnungen vorgeschrieben wurden, bleiben unberührt, soweit in § 103 Abs. 4 und 5, § 112 Abs. 4 und § 124 Abs. 2 nicht anderes bestimmt wird. Für die Abänderung oder Aufhebung solcher Bescheide gilt § 94 Abs. 7 dieses Bundesgesetzes.
 (4) Soweit Bescheide im Sinne des Abs. 3 Maßnahmen zum Schutz der Arbeitnehmer beinhalten, die mit den in diesem Bundesgesetz oder in Verordnungen nach diesem Bundesgesetz vorgeschriebenen Maßnahmen vollinhaltlich übereinstimmen, werden sie gegenstandslos.
 (5) Abs. 3 und 4 gelten sinngemäß für Bescheide, durch die vor Inkrafttreten des Arbeitnehmerschutzgesetzes Maßnahmen zum Schutz der Arbeitnehmer vorgeschrieben wurden.
 (6) Für die Vorschreibung von Maßnahmen zum Schutz der Arbeitnehmer, die über die gemäß §§ 106 bis 114 sowie §§ 118 bis 123 weitergeltenden Bestimmungen hinausgehen, gilt § 94 Abs. 3 bis 7.
-(7) In jeder Arbeitsstätte ist ein Abdruck der gemäß §§ 103 bis 123 weitergeltenden Bestimmungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen.
+(7) In jeder Arbeitsstätte ist ein Abdruck der gemäß §§ 103 bis 123 weitergeltenden Bestimmungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 (8) Tritt eine gemäß §§ 103 bis 123 weitergeltende Bestimmung durch Inkrafttreten einer Verordnung nach diesem Bundesgesetz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12109023","since":"1995-01-01"} -->
+<!-- {"label":"§ 126","id":"NOR40026522","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Ausnahmegenehmigungen**
 § 126. (1) Bescheide, mit denen Ausnahmen von den gemäß § 103 bis 123 weitergeltenden Bestimmungen genehmigt wurden, bleiben unberührt, soweit in §§ 103 und 116 sowie in Abs. 4 nicht anderes bestimmt wird.
-(2) Die zuständige Behörde kann auf Antrag Ausnahmen von den gemäß §§ 106 bis 111, 114 sowie 118 bis 123 weitergeltenden Bestimmungen zulassen, wenn
-- 1. diese Ausnahmen aus wichtigen Gründen erforderlich sind und
+(2) Die zuständige Behörde kann auf begründeten Antrag Ausnahmen von den gemäß §§ 106 bis 111, 114 sowie 118 bis 123 weitergeltenden Bestimmungen zulassen, wenn
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
 - 2. nach den Umständen des Einzelfalls zu erwarten ist, daß die Sicherheit und Gesundheit der Arbeitnehmer durch die Ausnahme nicht beeinträchtigt werden, oder daß durch eine andere vom Arbeitgeber/von der Arbeitgeberin vorgesehene Maßnahme zumindest der gleiche Schutz erreicht wird wie bei Einhaltung der betreffenden Bestimmung.
 (3) Die Wirksamkeit von Ausnahmen nach Abs. 1 und 2 wird durch einen Wechsel in der Person des Arbeitgebers nicht berührt, wenn sich der für die Ausnahme maßgebliche Sachverhalt nicht geändert hat. Ausnahmen sind von der zuständigen Behörde aufzuheben, wenn die Voraussetzungen für die Erteilung der Ausnahme nicht mehr vorliegen.
 (4) In den in Durchführung dieses Bundesgesetzes erlassenen Verordnungen ist gegebenenfalls festzulegen, daß vor Inkrafttreten der Verordnung erlassene Bescheide, allenfalls nach einer festzulegenden Übergangsfrist, gegenstandslos werden, soweit durch sie Ausnahmen von Anforderungen genehmigt wurden, deren Anwendung unabhängig von den Umständen des Einzelfalls zur Gewährleistung der Sicherheit und Gesundheit der Arbeitnehmer erforderlich ist.
@@ -1796,16 +1797,16 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 § 128. Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, soweit in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12109026","since":"1995-01-01"} -->
+<!-- {"label":"§ 129","id":"NOR40026523","since":"2002-01-01"} -->
 
 **Auflagepflicht**
-§ 129. In jeder Arbeitsstätte ist ein Abdruck dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen. Diese Auflagepflicht gilt sinngemäß für jene Baustellen, die gemäß § 97 zu melden sind.
+§ 129. In jeder Arbeitsstätte ist ein Abdruck dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen. Diese Auflagepflicht gilt sinngemäß für jene Baustellen, die gemäß § 97 zu melden sind.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12116707","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 130","id":"NOR40026524","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 **Strafbestimmungen**
-§ 130. (1) Eine Verwaltungsübertretung, die mit Geldstrafe von 2 000 S bis 100 000 S, im Wiederholungsfall mit Geldstrafe von 4 000 S bis 200 000 S zu bestrafen ist, begeht, wer als Arbeitgeber entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
+§ 130. (1) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 € zu bestrafen ist, begeht, wer als Arbeitgeber entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
 - 1. nicht dafür sorgt, daß die Arbeitnehmer bei ernster und unmittelbarer Gefahr gemäß § 3 Abs. 3 und 4 vorgehen können,
 - 2. die Verpflichtungen nach § 3 Abs. 5 verletzt,
 - 3. die Verpflichtung zur Bestellung einer geeigneten Person gemäß § 3 Abs. 6 verletzt,
@@ -1832,30 +1833,37 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 - 24. die Verpflichtungen betreffend Lärm oder sonstigen Einwirkungen und Belastungen verletzt,
 - 25. die Verpflichtungen betreffend Bildschirmarbeit verletzt,
 - 26. die Verpflichtungen betreffend persönliche Schutzausrüstungen oder Arbeitskleidung verletzt,
-- 27. die Verpflichtung zur Bestellung oder zur Beiziehung von Sicherheitsfachkräften oder von Arbeitsmedizinern verletzt, sie nicht im erforderlichen Ausmaß beschäftigt, ihnen die erforderlichen Informationen und Unterlagen nicht zur Verfügung stellt, oder nicht dafür sorgt, daß sie ihre gesetzlichen Aufgaben erfüllen, sofern kein Präventionszentrum gemäß § 78 Abs. 1 in Anspruch genommen wurde,
+- 27. die Verpflichtung zur Bestellung oder zur Beiziehung von Sicherheitsfachkräften oder von Arbeitsmedizinern verletzt, ihnen die erforderlichen Informationen und Unterlagen nicht zur Verfügung stellt, oder nicht dafür sorgt, daß sie ihre gesetzlichen Aufgaben erfüllen, sofern kein Präventionszentrum gemäß § 78 Abs. 1 in Anspruch genommen wurde,
 - 27a. die Verpflichtung zur Anforderung oder zur Beiziehung des von ihm in Anspruch genommenen Präventionszentrums des zuständigen Unfallversicherungsträgers verletzt,
 - 27b. die Aufgaben nach § 84 Abs. 1 und 3 sowie § 85 Abs. 2 nicht ordnungsgemäß wahrnimmt, sofern er als Form der sicherheitstechnischen Betreuung das Unternehmermodell gewählt hat,
+- 27c. die Verpflichtungen betreffend Präventionszeit gemäß § 82a verletzt,
+- 27d. die Verpflichtungen betreffend die sonstigen Fachleute gemäß § 82b verletzt oder nicht dafür sorgt, dass sie in der Präventionszeit ihre gesetzlichen Aufgaben erfüllen,
 - 28. die Verpflichtung zur Beschäftigung von Fach- und Hilfspersonal für die sicherheitstechnische oder arbeitsmedizinische Betreuung oder die Verpflichtung zur Beistellung der notwendigen Räume, Ausstattung oder Mittel verletzt,
 - 29. die Verpflichtungen betreffend den Arbeitsschutzausschuß oder den zentralen Arbeitsschutzausschuß verletzt,
 - 30. eine Arbeitsstätte errichtet, betreibt oder ändert, ohne daß die erforderliche Arbeitsstättenbewilligung vorliegt,
-- 31. Meldepflichten verletzt,
-- 32. Aushang- und Auflagepflichten verletzt.
-(2) Eine Verwaltungsübertretung, die mit Geldstrafe von 2 000 S bis 100 000 S, im Wiederholungsfall mit Geldstrafe von 4 000 S bis 200 000 S zu bestrafen ist, begeht, wer als Arbeitgeber bescheidmäßige Vorschreibungen nach diesem Bundesgesetz nicht einhält.
-(3) Eine Verwaltungsübertretung, die mit Geldstrafe von 2 000 S bis 100 000 S, im Wiederholungsfall mit Geldstrafe von 4 000 S bis 200 000 S zu bestrafen ist, begeht, wer als Überlasser oder Beschäftiger die in diesem Bundesgesetz oder den dazu erlassenen Verordnungen vorgesehenen Verpflichtungen im Zusammenhang mit der Überlassung verletzt.
-(4) Eine Verwaltungsübertretung, die mit Geldstrafe bis 3 000 S, im Wiederholungsfall mit Geldstrafe bis 5 000 S zu bestrafen ist, begeht, wer als Arbeitnehmer trotz Aufklärung und nachweislich schriftlicher Aufforderung durch den Arbeitgeber entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
+- 31. Meldepflichten verletzt.
+- 32. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+(2) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 €
+zu bestrafen ist, begeht, wer als Arbeitgeber bescheidmäßige Vorschreibungen nach diesem Bundesgesetz nicht einhält.
+(3) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 €
+zu bestrafen ist, begeht, wer als Überlasser oder Beschäftiger die in diesem Bundesgesetz oder den dazu erlassenen Verordnungen vorgesehenen Verpflichtungen im Zusammenhang mit der Überlassung verletzt.
+(4) Eine Verwaltungsübertretung, die mit Geldstrafe bis 218 €, im Wiederholungsfall mit Geldstrafe bis 360 € zu bestrafen ist, begeht, wer als Arbeitnehmer trotz Aufklärung und nachweislich schriftlicher Aufforderung durch den Arbeitgeber oder das Arbeitsinspektorat entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
 - 1. entgegen der Unterweisung und den Anweisungen des Arbeitgebers Arbeitsmittel nicht ordnungsgemäß benutzt und dadurch eine Gefahr für andere Arbeitnehmer herbeiführt,
 - 2. vom Inbetriebnahme eines Arbeitsmittels nicht prüft, ob dieses offenkundige Mängel aufweist, oder sich bei Inbetriebnahme eines Arbeitsmittels nicht vergewissert, daß er sich selbst oder andere Arbeitnehmer nicht in Gefahr bringt,
 - 3. entgegen der Unterweisung und den Anweisungen des Arbeitgebers die zur Verfügung gestellte, diesem Bundesgesetz entsprechende, persönliche Schutzausrüstung nicht oder nicht zweckentsprechend verwendet,
-- 4. eine Schutzvorrichtung entfernt, außer Betrieb setzt, willkürlich verändert oder umstellt oder entgegen der Unterweisung und den Anweisungen des Arbeitgebers eine Schutzvorrichtung nicht ordnungsgemäß benutzt,
+- 4. eine Schutzeinrichtung entfernt, außer Betrieb setzt, willkürlich verändert oder umstellt oder entgegen der Unterweisung und den Anweisungen des Arbeitgebers eine Schutzeinrichtung nicht ordnungsgemäß benutzt,
 - 5. sich durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzt, indem er sich oder andere Personen in Gefahr bringt,
 - 6. die Meldepflicht betreffend Arbeitsunfälle, ernste und unmittelbare Gefahren oder Defekte verletzt.
-(5) Eine Verwaltungsübertretung, die mit Geldstrafe von 2 000 S bis 100 000 S, im Wiederholungsfall mit Geldstrafe von 4 000 S bis 200 000 S zu bestrafen ist, begeht, wer als Arbeitgeber/in
+(5) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 €
+zu bestrafen ist, begeht, wer als Arbeitgeber/in
 - 1. den nach dem 9. Abschnitt weitergeltenden Bestimmungen zuwiderhandelt, oder
 - 2. die nach dem 9. Abschnitt weitergeltenden bescheidmäßigen Vorschreibungen nicht einhält.
-(6) Eine Verwaltungsübertretung, die mit Geldstrafe von 2 000 S bis 100 000 S, im Wiederholungsfall mit Geldstrafe von 4 000 S bis 200 000 S zu bestrafen ist, begeht, wer
+(6) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 €
+zu bestrafen ist, begeht, wer
 - 1. ein sicherheitstechnisches Zentrum betreibt, ohne die Voraussetzungen nach § 75 Abs. 1 zu erfüllen,
 - 2. ein arbeitsmedizinisches Zentrum betreibt, ohne die Voraussetzungen nach § 80 Abs. 1 zu erfüllen,
 - 3. die Meldepflichten nach § 75 Abs. 2 oder § 80 Abs. 2 oder die Auskunftspflicht nach § 84 Abs. 4 verletzt.
+(7) Wurden Verwaltungsübertretungen nach Abs. 1, 2, 3, 5 und 6 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR40026525","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
