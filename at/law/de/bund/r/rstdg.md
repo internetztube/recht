@@ -599,12 +599,12 @@ einem Genesungsheim
 (4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12094616","since":"1962-05-01"} -->
+<!-- {"label":"§ 63","id":"NOR12103619","since":"1988-12-01","amended_by":"BGBl. Nr. 75/1988"} -->
 
 Nebenbeschäftigung.
 § 63. (1) Der Richter darf neben seinem Amt keiner Beschäftigung nachgehen und keine Stellung annehmen, die der Würde seines Amtes widerstreiten oder die ihn in der Erfüllung seiner Dienstpflichten behindern oder die Vermutung der Befangenheit in Ausübung des Dienstes hervorrufen könnten.
 (2) Dem Richter ist untersagt, dem Vorstand oder dem Aufsichtsrat einer Kapitalgesellschaft anzugehören.
-(3) Ausnahmsweise kann das Bundesministerium für Justiz gestatten, daß ein Richter dem Vorstand oder dem Aufsichtsrat einer Kapitalgesellschaft ohne Entgelt angehört, wenn dies im unmittelbaren Bundesinteresse gelegen ist oder es sich um Gesellschaften handelt, die ausschließlich die Förderung humanitärer Bestrebungen oder wirtschaftlicher Verhältnisse von öffentlich Bediensteten oder deren Angehörigen zum Zwecke haben.
+(3) Ausnahmsweise kann das Bundesministerium für Justiz gestatten, daß ein Richter dem Vorstand oder dem Aufsichtsrat einer Kapitalgesellschaft ohne Entgelt angehört, wenn es sich um Gesellschaften handelt, die ausschließlich die Förderung humanitärer Bestrebungen oder wirtschaftlicher Verhältnisse von öffentlich Bediensteten oder deren Angehörigen zum Zwecke haben.
 (4) Jede erwerbsmäßige Nebenbeschäftigung ist der Dienststelle zu melden.
 
 ## § 64
