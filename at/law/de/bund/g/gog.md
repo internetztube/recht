@@ -44,7 +44,7 @@ Ernennung der richterlichen und staatsanwaltschaftlichen Beamten.
 Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlichen Beamten werden durch das gegenwärtige Gesetz nicht berührt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12012976","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 20","id":"NOR12014769","since":"1994-07-01"} -->
 
 Fachmännische Laienrichter.
 §. 20.
@@ -69,108 +69,123 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (3) Infolge einer solchen Mittheilung ist eine gerichtliche Entscheidung über das Vorhandensein des Ausschließungs- oder Befangenheitsgrundes (§. 74 der Strafprocessordnung; §§. 23 bis 25 der Jurisdictionsnorm) zu erwirken.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12012979","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 23","id":"NOR12014770","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Ernennung des Kanzlei- und Dienerpersonales.
-§. 23.
-(1) Die Vollstreckungsbeamten und die Vorsteher und leitenden Beamten der Gerichtskanzlei (Directoren von Grundbuchsämtern) werden vom Justizminister ernannt. Die Ernennung der übrigen Beamten der Gerichtskanzlei, einschließlich der Grundbuchsführer und der Gerichtsdiener sowohl bei den Oberlandesgerichten wie bei den Gerichtshöfen erster Instanz und bei den Bezirksgerichten steht den Oberlandesgerichten zu.
-(2) Die Aufnahme von Kanzleigehilfen gegen festen Gehalt erfolgt durch das Oberlandesgericht, die Aufnahme aller übrigen Kanzleigehilfen durch den Vorsteher des Gerichtes, bei dem sie beschäftigt werden sollen.
-(3) Wenn bei Ernennung eines Kanzleibeamten oder Gerichtsdieners Personen übergangen werden sollen, die nach den bestehenden Vorschriften bei Erlangung von Stellen dieser Art vorzugsweise zu berücksichtigen sind oder welchen die Stellen dieser Art vorbehalten sind, so ist der Beschluss vor Ausfertigung dem Justizminister zur Entscheidung vorzulegen.
-(4) In Ansehung der Ernennung des Kanzlei- und Dienerpersonales des Obersten Gerichts- und Cassationshofes sowie in Ansehung der Ernennung der Beamten der gerichtlichen Rechnungsdepartments und Depositenämter und der Beamten und Aufseher der Gerichtshofsgefängnisse bleiben bis zur Erlassung neuer Vorschriften die bei Beginn der Wirksamkeit dieses Gesetzes darüber bestehenden Anordnungen in Geltung.
+**Systemisierungsübersicht**
+§ 23. Die Übersicht über die Aufteilung der Richterplanstellen auf die einzelnen Gerichte (Systemisierungsübersicht) ist jährlich einmal bis 30. Juni im „Amtsblatt der österreichischen Justizverwaltung“ zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12012663","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 24","id":"NOR12014771","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Zweiter Abschnitt.
-Gerichte
-Bezirksgerichte.
+**Zweiter Abschnitt.**
+**Gerichte**
+**Bezirksgerichte.**
 § 24. (1) Bei den Bezirksgerichten wird die Gerichtsbarkeit durch den Vorsteher und gegebenenfalls durch Richter des Bezirksgerichtes ausgeübt. Außerdem werden nach Bedarf Rechtspfleger bestellt.
-(2) Inwieweit die Gerichtsbarkeit bei den Bezirksgerichten auch durch Richter des Gerichtshofes erster Instanz ausgeübt werden kann, bestimmt sich nach § 77 Abs. 3, 4, 6 und 7 des Richterdienstgesetzes, BGBl. Nr. 305/1961.
+(2) Inwieweit die Gerichtsbarkeit bei den Bezirksgerichten auch durch Richter für den Sprengel des Oberlandesgerichtes (Sprengelrichter) und Richter des Gerichtshofes erster Instanz ausgeübt werden kann, bestimmt sich nach § 65 Abs. 2 und § 77 Abs. 3 bis 6 des Richterdienstgesetzes, BGBl. Nr. 305/1961.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12012664","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 25","id":"NOR12014772","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§ 25. (1) Die Verteilung der richterlichen Geschäfte einschließlich der Vertretungsregelungen ist durch den Personalsenat des Gerichtshofes erster Instanz jeweils für die Dauer eines Kalenderjahres festzusetzen. Aus wichtigen Gründen kann sie während des laufenden Kalenderjahres geändert werden.
-(2) In Vertretungsfällen, die sich aus der Verhinderung eines Richters ergeben und in der Geschäftsverteilung nicht geregelt sind, kann der Vorsteher des Bezirksgerichtes eine Änderung der Geschäftsverteilung des Bezirksgerichtes bei gleichzeitiger Berichterstattung an den Vorsitzenden des Personalsenates verfügen. Diese Änderung tritt mit der Beschlußfassung durch den Personalsenat, spätestens aber nach Ablauf von drei Wochen außer Kraft.
-(3) Die Gültigkeit von Amtshandlungen wird durch einen Verstoß gegen die Geschäftsverteilung nicht beeinträchtigt; § 260 Abs. 4 der Zivilprozeßordnung, RGBl. Nr. 113/1895, bleibt unberührt.
+§ 25. (1) Der Vorsteher des Bezirksgerichtes leitet das Gericht, übt die Dienstaufsicht über das gesamte Personal aus und führt die anderen Justizverwaltungsgeschäfte für das Gericht.
+(2) Die Vertretung des Vorstehers des Bezirksgerichtes in Justizverwaltungsangelegenheiten obliegt den bei diesem Gericht ernannten Richtern in der Reihenfolge ihres Ernennungszeitpunktes; ist dieser gleich, ist die frühere Ernennung zum Richter maßgebend.
+(3) Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom Abs. 2 abweichende Vertretungsregelungen treffen. Erforderlichenfalls kann er auch Richter anderer Gerichte desselben Gerichtshofsprengels mit der Vertretung in Justizverwaltungsangelegenheiten betrauen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12012665","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 26","id":"NOR12014773","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§ 26. Der Vorsteher des Bezirksgerichtes leitet das Gericht und führt die Dienstaufsicht über das gesamte Personal.
+§ 26. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Bezirksgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der Leiter der einzelnen Gerichtsabteilungen erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind.
+(2) Für die systemisierten Richterplanstellen - abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung - sind Gerichtsabteilungen zu eröffnen. Weder für die Sprengelrichter (§ 65 Abs. 2 letzter Satz RDG) noch für die Vertretungsrichter (§ 77 Abs. 3 bis 6 RDG) dürfen eigene Gerichtsabteilungen eröffnet werden.
+(3) Die Rechtssachen nach § 49 Abs. 2 Z 1 bis 2c und Abs. 3 JN sowie die Außerstreitangelegenheiten nach §§ 109 bis 114a JN sind derselben Gerichtsabteilung zuzuweisen. Wenn diese Rechtssachen wegen des Geschäftsumfanges mehreren Gerichtsabteilungen zuzuweisen sind, sind sie so zu verteilen, daß alle dieselbe Personengruppe (Eltern und Kinder, Ehegatten und geschiedene Ehegatten) betreffenden familienrechtlichen Angelegenheiten zu derselben Gerichtsabteilung gehören.
+(4) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Gerichtsabteilungen zu enthalten, wobei für jeden Leiter einer Gerichtsabteilung eine ausreichende Zahl von Vertretern und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind. Sind bei einem Bezirksgericht nicht so viele Richter ernannt, als Vertreter erforderlich sind, sind - vorbehaltlich des § 77 Abs. 2 des Richterdienstgesetzes - aus dem Kreise der nach § 77 Abs. 3 des Richterdienstgesetzes heranzuziehenden Richter Vertreter zu bestimmen.
+(5) Bei Bezirksgerichten, bei denen nur eine Richterplanstelle systemisiert ist, sind für kürzere Vertretungen - abweichend vom Abs. 4 - Richter benachbarter Bezirksgerichte gemäß § 77 Abs. 2 des Richterdienstgesetzes als Vertreter zu bestimmen. Für Bezirksgerichte, bei denen nicht mehr als zwei volle Richterplanstellen systemisiert sind, gilt dies mit der Maßgabe, daß in der Reihenfolge der Vertretung zunächst die Richter desselben Bezirksgerichtes zu bestimmen sind.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR12014774","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 26a. Bei der Verteilung der Geschäfte sind gesetzlich vorgesehene Einschränkungen der Auslastung, wie insbesondere nach § 23 Abs. 5a in Verbindung mit § 15c des Mutterschutzgesetzes 1979, BGBl. Nr. 221, nach §§ 76a und 76b des Richterdienstgesetzes, nach § 79 des Richterdienstgesetzes in Verbindung mit § 17 Abs. 1 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr 333, und nach § 37 Abs. 3 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, sowie Dienstzuteilungen nach § 78 des Richterdienstgesetzes entsprechend zugrunde zu legen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12012666","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 27","id":"NOR12014775","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§ 27. Die Vertretung des Vorstehers des Bezirksgerichtes in Justizverwaltungsangelegenheiten obliegt den am längsten bei diesem Bezirksgericht ernannten Richtern in der Reihenfolge ihres Ernennungszeitpunktes. Bei gleichem Ernennungszeitpunkt ist die frühere Ernennung zum Richter maßgebend.
+§ 27. (1) Der Vorsteher des Bezirksgerichtes hat den Entwurf der Geschäftsverteilung für das nächste Geschäftsverteilungsjahr vom 15. Dezember bis einschließlich 10. Jänner beim Bezirksgericht zur Einsicht aufzulegen (Einsichtsfrist). Der Entwurf ist auch denjenigen Richtern anderer Gerichte, die als Vertreter aufscheinen, zur Kenntnis zu bringen.
+(2) Jeder von der Geschäftsverteilung betroffene Richter ist berechtigt, während der Einsichtsfrist schriftlich Einwendungen gegen den Entwurf zu erheben. Die Einwendungen müssen eine Begründung und einen Abänderungsantrag enthalten. Der Personalsenat hat vor dem Geschäftsverteilungsbeschluß über die Einwendungen zu beraten. Eine abgesonderte Beschlußfassung über die Einwendungen hat zu unterbleiben.
+(3) Der Personalsenat hat jeweils im Jänner die Geschäftsverteilung für das nächstfolgende Geschäftsverteilungsjahr zu beschließen. Soweit der Geschäftsverteilungsbeschluß vom Entwurf abweicht oder Einwendungen nicht berücksichtigt, ist er zu begründen. Die Begründung ist möglichst bald nach der Beschlußfassung, jedenfalls jedoch in der Zeit vom 1. bis einschließlich 10. Februar beim Bezirksgericht zur Einsicht aufzulegen.
+(4) Die Geschäftsverteilungsübersicht ist nach der aufsteigenden Numerierung der Gerichtsabteilungen zu gliedern. Neben dem Namen des Richters (und den Namen seiner Vertreter) sind das zugewiesene Geschäftsgebiet und - bei mehreren Geschäftsabteilungen - die zuständige Geschäftsabteilung auszuweisen. Eine Ausfertigung der Geschäftsverteilungsübersicht ist an der Gerichtstafel anzuschlagen.
+(5) Jeder Richter, der von einer gegenüber dem Entwurf geänderten Geschäftsverteilung betroffen ist oder dessen Einwendungen nicht vollinhaltlich berücksichtigt worden sind, kann bis einschließlich 10. Februar eine auf diese Gründe beschränkte Beschwerde im Dienstweg einbringen. Die Beschwerde, der keine aufschiebende Wirkung zukommt, hat eine Begründung und einen Abänderungsantrag zu enthalten. Der Personalsenat des Gerichtshofes erster Instanz kann zu der Beschwerde eine Stellungnahme abgeben.
+(6) Der Außensenat des Oberlandesgerichtes ist zur Entscheidung über die Beschwerde zuständig. Er kann jedoch die Behandlung der Beschwerde ablehnen, wenn sie den formalen Erfordernissen nicht entspricht oder schon auf Grund des Vorbringens keine hinreichende Aussicht auf Erfolg hat.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12014776","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 27a. (1) Während des Geschäftsverteilungsjahres (§ 26 Abs. 1) darf die Geschäftsverteilung nur aus wichtigen dienstlichen Gründen geändert werden. Änderungen in der Leitung und Vertretung einer Gerichtsabteilung sind tunlichst zu vermeiden und auf unumgängliche Fälle zu beschränken. Ein unumgänglicher Fall liegt etwa dann vor, wenn auf Grund der Wahrnehmung von Vertretungsaufgaben in einer nicht bloß kurzfristig unbesetzten Gerichtsabteilung insgesamt keine gleichmäßige Auslastung mehr gegeben wäre oder wenn die Geschäftsanfallsentwicklung erheblich von den zugrunde gelegten Annahmen (§ 26) abweicht.
+(2) Wechselt ein Richter innerhalb eines Gerichtes von einer Gerichtsabteilung in eine andere Gerichtsabteilung, ist die Geschäftsverteilung so zu ändern, daß der Richter tunlichst jene Rechtssachen behält, in denen er bereits Beweise aufgenommen hat.
+(3) Jeder Richter, der auf Grund einer unvorhergesehenen Geschäftsanfallsentwicklung oder auf Grund unvorhergesehener Vertretungsaufgaben erheblich stärker ausgelastet ist als andere Richter des Gerichtes, kann in der Zeit vom 15. Juni bis einschließlich 15. September im Dienstweg eine Änderung der Geschäftsverteilung beantragen. Der Antrag ist vom Vorsteher des Bezirksgerichtes allen von der vorgeschlagenen Änderung betroffenen Richtern zur allfälligen Äußerung zuzustellen. Eine allfällige Äußerung ist binnen zwei Wochen ab Zustellung im Dienstweg einzubringen.
+(4) Der Personalsenat des Gerichtshofes hat über den Antrag ohne Verzug Beschluß zu fassen und gegebenenfalls die Geschäftsverteilung für das restliche Geschäftsverteilungsjahr abzuändern.
+(5) Gegen Beschlüsse nach Abs. 1 und 4 ist kein Rechtsmittel zulässig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12012667","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 28","id":"NOR12014777","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§ 28. Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom § 27 abweichende Vertretungsregelungen treffen.
+§ 28. (1) Der Leitende Visitator des Oberlandesgerichtes kann beim Personalsenat des Gerichtshofes erster Instanz die Änderung der Geschäftsverteilung beantragen, wenn die Vermutung besteht, daß zwingende Vorschriften über die Geschäftsverteilung verletzt sind, daß keine gleichmäßige Auslastung gegeben ist oder daß für einen Vertretungsfall keine zweckentsprechende Vertretungsregelung vorgesehen ist oder getroffen wird. Kommt der Personalsenat des Gerichtshofes erster Instanz diesem Antrag nicht binnen Monatsfrist nach, so hat der Außensenat des Oberlandesgerichtes auf Antrag des Leitenden Visitators eine Überprüfung der Geschäftsverteilung vorzunehmen. Ergibt sein Ermittlungsverfahren die Notwendigkeit einer Änderung der Geschäftsverteilung, ist diese vom Außensenat des Oberlandesgerichtes für das restliche Geschäftsverteilungsjahr zu beschließen.
+(2) In welcher (welchen) Gerichtsabteilung(en), in welchem Umfang und in welchem Zeitraum ein Sprengelrichter oder ein Vertretungsrichter nach § 77 Abs. 3 bis 6 des Richterdienstgesetzes tätig zu werden hat, ist ausschließlich durch den Außensenat des Oberlandesgerichtes zu bestimmen; mit einem derartigen Beschluß notwendigerweise verbundene Änderungen der Geschäftsverteilung des Bezirksgerichtes sind unter einem zu beschließen.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12014778","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 28a. Die Gültigkeit von Amtshandlungen wird durch einen Verstoß gegen die Geschäftsverteilung nicht beeinträchtigt; § 260 Abs. 4 der Zivilprozeßordnung, RGBl. Nr. 113/1895, sowie die §§ 281 Abs. 1 Z 1 und 345 Abs. 1 Z 1 der Strafprozeßordnung 1975, BGBl. Nr. 631, bleiben unberührt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12012980","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 29","id":"NOR12014779","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 29.
-(1) Der Justizminister kann die Abhaltung regelmäßiger Gerichtstage (Amtstage) außerhalb des Gerichtssitzes anordnen. Bei besonderem Geschäftsandrang kann vom Präsidenten des Gerichtshofes erster Instanz die Abhaltung eines oder mehrerer außerordentlicher Gerichtstage gestattet werden.
-(2) An welchen Orten und zu welcher Zeit regelmäßig Gerichtstage abgehalten werden, ist vor Ablauf jedes Jahres für das nächstfolgende Jahr durch Anschlag an der Gerichtstafel des Bezirksgerichtes zu verlautbaren und außerdem in allen Gemeinden des Bezirksgerichtssprengels in ortsüblicher Weise kundzumachen; die Abhaltung außerordentlicher Gerichtstage ist in den betreffenden Gemeinden, sowie in den Nachbargemeinden rechtzeitig in ortsüblicher Weise anzukündigen.
-(3) Welche Geschäfts- und Amtshandlungen auf den Gerichtstagen vorgenommen werden dürfen, wird im Verordnungswege bestimmt. Urtheile können auch auf Gerichtstagen nur von einem der bei dem Bezirksgerichte bestellten Einzelrichter gefällt werden.
-(4) Der Ort, an welchem der Gerichtstag abgehalten wird, gilt für die dort zu erledigenden Geschäfte als Amtssitz des betreffenden Bezirksgerichtes.
+§ 29. (1) Der Bundesminister für Justiz kann die Abhaltung regelmäßiger Gerichtstage zur Vornahme gerichtlicher Geschäfte außerhalb des Gerichtssitzes anordnen, wobei er den Gerichtstagsort, den Gerichtstagsbereich, die Anzahl der Gerichtstage und die Arbeitstage, an denen die Gerichtstage abzuhalten sind, unter Bedachtnahme auf den jeweiligen Bedarf festzusetzen hat. Diese Anordnung ist im „Amtsblatt der österreichischen Justizverwaltung“ kundzumachen.
+(2) Die genaue Zeit, während der die regelmäßigen Gerichtstage abzuhalten sind, ist vom Präsidenten des Oberlandesgerichtes zu bestimmen; sie ist vor Ablauf des Geschäftsverteilungsjahres für das nächstfolgende Geschäftsverteilungsjahr an der Gerichtstafel des Bezirksgerichtes zu verlautbaren und außerdem in allen Gemeinden des Gerichtstagsbereiches in ortsüblicher Weise kundzumachen.
+(3) Der Gerichtstagsort gilt für die dort vorzunehmenden Geschäfte als Amtssitz des Bezirksgerichtes.
+(4) Die Einteilung der Richter zu den Gerichtstagen hat der Personalsenat im Rahmen der Geschäftsverteilung nach § 26 Abs. 1 vorzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12014401","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 30","id":"NOR12014780","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Gerichtshöfe erster Instanz.
-§ 30. (1) Gerichtshöfe erster Instanz sind die Landesgerichte, das Handelsgericht Wien, der Jugendgerichtshof Wien und das Arbeits- und Sozialgericht Wien.
-(2) Bei jedem Gerichtshof erster Instanz sind ein Präsident, zumindest ein Vizepräsident und die erforderliche Anzahl von Richtern zu ernennen. Außerdem werden nach Bedarf Rechtspfleger bestellt.
+Gerichtshöfe erster Instanz
+§ 30. (1) Gerichtshöfe erster Instanz sind die Landesgerichte sowie das Handelsgericht Wien, der Jugendgerichtshof Wien und das Arbeits- und Sozialgericht Wien.
+(2) Bei jedem Gerichtshof erster Instanz sind ein Präsident, zumindest ein Vizepräsident und die erforderlichen Richter zu ernennen. Außerdem sind nach Bedarf Rechtspfleger zu bestellen.
+(3) Inwieweit die Gerichtsbarkeit bei den Gerichtshöfen erster Instanz auch durch Sprengelrichter ausgeübt werden kann, bestimmt sich nach § 65 Abs. 2 des Richterdienstgesetzes.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12012981","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 31","id":"NOR12014781","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 31.
-(1) Der Präsident des Gerichtshofes erster Instanz führt die Aufsicht über sämmtliche bei diesem Gerichtshofe angestellte oder verwendete Personen und überwacht die ihnen zugewiesenen Amtsgeschäfte.
-(2) Die Vicepräsidenten haben den Präsidenten in seinen Amtsverrichtungen zu vertreten und zu unterstützen. In Ermangelung oder Verhinderung des Vicepräsidenten wird der Präsident des Gerichtshofes erster Instanz, sofern nicht der Präsident des Oberlandesgerichtes eine andere Anordnung trifft, durch dasjenige Mitglied des Gerichtshofes vertreten, das dem Range nach das älteste ist.
+§ 31. (1) Der Präsident leitet den Gerichtshof, übt die Dienstaufsicht über das gesamte Personal des Gerichtshofes aus und führt die anderen Justizverwaltungsgeschäfte für den Gerichtshof, soweit diese nicht auf Grund des Gesetzes durch Senate zu erledigen sind. Die Dienstaufsicht des Präsidenten erstreckt sich unbeschadet des § 25 Abs. 1 auch auf die unterstellten Bezirksgerichte.
+(2) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch den oder die Vizepräsidenten, erforderlichenfalls auch durch andere Richter unterstützt und vertreten. Für diese Justizverwaltungsaufgaben sind Planstellen des Gerichtshofes im Ausmaß von 2,5 vH (bei den ausschließlich für Strafsachen zuständigen Gerichtshöfen 3 vH) der dem Gerichtshof und den unterstellten Bezirksgerichten zugewiesenen Planstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung), höchstens jedoch 3,5 Planstellen, gebunden. Die Einbeziehung des (der) Vizepräsidenten in die Geschäftseinteilung für Justizverwaltungssachen bedarf nicht seiner (ihrer) Zustimmung. Sowohl der Präsident als auch der (die) Vizepräsident(en) sollen neben ihren Justizverwaltungsaufgaben auch in der Rechtsprechung tätig sein.
+(3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12012982","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 32","id":"NOR12014782","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 32.
-(1) Vor Ablauf jedes Jahres werden vom Präsidenten des Gerichtshofes für die Dauer des nächstfolgenden Jahres die Senate zur Ausübung der Gerichtsbarkeit in bürgerlichen Rechtsfragen (Erkenntnis-, Berufungssenate, Senate für Angelegenheiten außer Streitsachen), die Senate für die Verhandlungen in Strafsachen und die Rathskammern sowie die sonstigen für Angelegenheiten der Justizverwaltung und für Personalangelegenheiten vorgeschriebenen Senate zusammengesetzt und die Geschäfte unter die Senate derselben Art vertheilt. Der Präsident hat hiebei anzugeben, welchen Senaten er sich anschließen wird. Die Berufungssenate in bürgerlichen Streitsachen sind nach Möglichkeit vom Präsidenten mit Räthen zu besetzen.
-(2) Außer den Vorsitzenden und den ständigen Mitgliedern der einzelnen Senate sind zugleich für alle Senate die Ersatzmänner (Vertreter), sowohl für die Vorsitzenden als für die Mitglieder, und die Reihe ihres Eintrittes zu bestimmen. Jedes stimmführende Mitglied kann zum Mitgliede mehrerer Senate bestellt werden.
-(3) Dies gilt auch für Handelssenate.
-(4) Einem Senate in Civilsachen, den Rahtskammern oder einem zur Ausübung der Strafgerichtsbarkeit berufenen Senate darf nicht mehr als ein mit dem Stimmrecht betrauter richterlicher Beamter (§. 30 Absatz 3) als Mitglied angehören.
-(5) Für die Bildung der Gerichtshöfe des Geschwornengerichtes bleiben die Vorschriften der Strafprocessordnung in Wirksamkeit.
+§ 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
+(2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter (§ 65 Abs. 2 letzter Satz des Richterdienstgesetzes) noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
+(3) Innerhalb jedes Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat - unter Bedachtnahme auf seine Aufgaben als Vorsitzender - zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen.
+(4) Bei den Landesgerichten sind die im § 26 Abs. 3 genannten familienrechtlichen Angelegenheiten demselben Rechtsmittelsenat zuzuweisen; § 26 Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12014402","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 33","id":"NOR12014783","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 33.
-(1) Bei den Bezirksgerichten sind der selben Gerichtsabteilung sowohl die Rechtssachen nach § 49 Abs. 2 Z 1 bis 2c und Abs. 3 JN als auch die Außerstreitangelegenheiten nach §§ 109 bis 114a JN zuzuweisen; sie sind, wenn sie wegen des Geschäftsumfanges mehreren Abteilungen zuzuweisen sind, so zu verteilen, daß alle die selben Personen (Ehegatten oder Kinder) betreffenden familienrechtlichen Angelegenheiten zu der selben Gerichtsabteilung gehören.
-(2) Bei den Landesgerichten sind die im Abs. 1 genannten familienrechtlichen Angelegenheiten dem selben Rechtsmittelsenat zuzuweisen; der Abs. 1 zweiter Halbsatz ist sinngemäß anzuwenden.
+§ 33. (1) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Gerichtsabteilungen zu enthalten, wobei für jeden Leiter einer Gerichtsabteilung eine ausreichende Zahl von Vertretern und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind.
+(2) In der Geschäftsverteilung ist auch festzulegen, welche Richter gegebenenfalls gemäß § 77 Abs. 3 und 4 des Richterdienstgesetzes bei welchen Bezirksgerichten Vertretungsaufgaben wahrzunehmen haben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12012984","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 34","id":"NOR12014784","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 34.
-(1) Ist durch Veränderungen im Personalstande eines Gerichtshofes der Bestand einer oder mehrerer Senate unmöglich geworden, so kann der Präsident des Gerichtshofes erster Instanz die unerlässlichen Veränderungen in der Zusammensetzung der Senate für den Rest des Jahres vornehmen. Ebenso kann die Vertheilung der Geschäfte zwischen den Senaten im Laufe des Jahres geändert werden, wenn dies wegen Überlastung eines Senates oder infolge Wechsels oder dauernder Verhinderung einzelner Mitglieder des Gerichtshofes erforderlich ist.
-(2) Der Präsident des Gerichtshofes erster Instanz kann bestimmen, dass in einzelnen Sachen, in welchen bereits eine Verhandlung stattgefunden hat, der Senat auch nach Ablauf des Jahres in seiner früheren Zusammensetzung zu verhandeln und entscheiden habe.
+§ 34. (1) Der Präsident des Gerichtshofes hat den Entwurf der Geschäftsverteilung für das nächste Geschäftsverteilungsjahr jeweils nach Anhörung des Personalsenates vom 15. Dezember bis einschließlich 10. Jänner im Präsidium des Gerichtshofes zur Einsicht aufzulegen (Einsichtsfrist).
+(2) § 26a, § 27 Abs. 2 bis 6, § 27a, § 28 Abs. 1 und § 28a sind anzuwenden, § 27 Abs. 3 jedoch mit der Maßgabe, daß die Begründung beim Gerichtshof zur Einsicht aufzulegen ist, und § 27a Abs. 3 mit der Maßgabe, daß der Antrag vom Präsidenten des Gerichtshofes zuzustellen ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12000110","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 35","id":"NOR12014785","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 35.
-Innerhalb jedes Senates vertheilt der Vorsitzende die Geschäfte unter die Mitglieder. Er kann einzelne Mitglieder für bestimmte Rechtssachen zu Berichterstattern bestellen, und ihnen die Entwerfung der schriftlichen Ausfertigung von Urtheilen und Beschlüssen auftragen.
+§ 35. In welcher (welchen) Gerichtsabteilung(en), in welchem Umfang und in welchem Zeitraum ein Sprengelrichter tätig zu werden hat, ist ausschließlich durch den Außensenat des Oberlandesgerichtes zu bestimmen; mit einem derartigen Beschluß notwendigerweise verbundene Änderungen der Geschäftsverteilung sind unter einem zu beschließen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12000111","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 36","id":"NOR12014786","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 36.
-In einem Senate von zehn stimmführenden Mitgliedern des Gerichtshofes unter dem Vorsitze des Präsidenten, wenn aber das Gericht aus weniger als zehn stimmführenden Mitgliedern besteht, in einer Versammlung aller stimmführenden Mitgliedern ist Beschluss zu lassen:
-- 1. über Gutachten in Angelegenheit der Gesetzgebung oder Justizverwaltung, die auf Verlangen des Justizministeriums oder eines übergeordneten Gerichtes abzugeben sind,
-- 2. über Anträge in Gesetzgebungssachen und über Vorschläge zu Änderungen in der Einrichtung und Besetzung des Gerichtshofes oder der ihm unterstehenden Gerichte oder in den für diese oder einzelne Organe derselben erlassenen Dienstesvorschriften;
-- 3. über Verfügungen, die zur Durchführung oder Anwendung von Gesetzen oder Anordnungen an die unterstehenden Gerichte erlassen werden sollen, und über Belehrungen, die von diesen Gerichten erbeten werden;
-- 4. (Anm.: Aufgehoben durch Art. VI Z 1 BG, BGBl. Nr. 222/1929)
+§ 36. Bei jedem Gerichtshof ist im Rahmen der Geschäftsverteilung ein Begutachtungssenat zu bilden, der sich aus dem Präsidenten und sechs weiteren Richtern zusammensetzt, die tunlichst in den verschiedenen Geschäftssparten des Gerichtshofes tätig sein sollen. Aufgabe dieses Senates ist es, auf Ersuchen des Bundesministers für Justiz oder des Präsidenten des Oberlandesgerichtes zu Gesetzes- oder Verordnungsentwürfen Gutachten abzugeben.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12013577","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -198,18 +213,16 @@ In einem Senate von zehn stimmführenden Mitgliedern des Gerichtshofes unter dem
 (2) Die unter Z 1 bis 11 sowie 13 und 14 aufgezählten Geschäfte werden vom Vorsitzenden oder dem beauftragten Mitglied des Senats als Einzelrichter erledigt, die unter Z 11 genannten Geschäfte jedoch nur dann, wenn nicht auf seinen Antrag der Senat ihre Erledigung übernimmt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12012985","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 38","id":"NOR12014787","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 38.
-(1) Für die Ausübung der den Gerichtshöfen zustehenden Gerichtsbarkeit außer Streitsachen kann aus den stimmführenden Mitgliedern des Gerichtshofes, die mit der Erledigung von Angelegenheiten der Gerichtsbarkeit außer Streitsachen betraut sind (Referenten für Gerichtsbarkeit außer Streitsachen), gemäß §. 32 ein ständiger Senat gebildet oder vom Präsidenten des Gerichtshofes von Fall zu Fall mit Zuziehung anderer stimmführender Mitglieder des Gerichtshofes ein besonderer Senat berufen werden.
-(2) Den Referenten für Gerichtsbarkeit außer Streitsachen liegt in den ihnen zugewiesenen Angelegenheiten dieser Art die vorbereitende Bearbeitung der Geschäftsstücke, die der Beschlußfassung im Senate bedürfen, und die selbstständige Erlassung der Erledigungen und Verfügungen ob, für welche das Erfordernis der Senatsberathung nicht besteht.
-(3) Tagsatzungen und sonstige mündliche Verhandlungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen finden vor dem Referenten statt, dem die betreffende Angelegenheit zugewiesen ist; das Protokoll kann durch den Richter selbst oder durch einen beeideten Schriftführer aufgenommen werden.
+§ 38. (1) Bei jedem für Strafsachen zuständigen Gerichtshof erster Instanz hat außerhalb der gerichtlichen Dienststunden jeweils ein Richter Rufbereitschaft zu leisten. Die Einteilung der Richter zur Rufbereitschaft hat der Personalsenat so vorzunehmen, daß eine möglichst gleichmäßige Heranziehung der Richter erfolgt. Die Einteilung kann von den betroffenen Richtern einvernehmlich gegen vorherige Meldung an den Präsidenten abgeändert werden.
+(2) Während der Rufbereitschaft hat der Richter seinen Aufenthalt so zu wählen, daß er unter Verwendung der zur Verfügung stehenden technischen Kommunikationsmittel jederzeit erreichbar ist und binnen kürzester Zeit anstelle des nach der Geschäftsverteilung zuständigen Richters außerhalb der gerichtlichen Dienststunden in Strafsachen anfallende Amtshandlungen vornehmen kann, mit deren Durchführung nicht bis zum Beginn der nächsten gerichtlichen Dienststunden oder des nächsten Journaldienstes zugewartet werden kann.
+(3) Der in Rufbereitschaft stehende Richter ist unter den Voraussetzungen des Abs. 2 auch für Amtshandlungen in Strafsachen zuständig, die in die Zuständigkeit der unterstellten Bezirksgerichte fallen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12000114","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 39","id":"NOR12014788","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 39.
-Die an den Gerichtshof gelangenden Angelegenheiten der Gerichtsbarkeit außer Streitsachen sind für jedes Jahr im voraus nach Geschäftsgattungen, Bezirken oder nach anderen Merkmalen unter die bestellten Referenten zu vertheilen.
+§ 39. (1) Der Bundesminister für Justiz kann nach Maßgabe des durchschnittlichen Anfalls dringlicher Amtshandlungen in Strafsachen anordnen, daß bei einzelnen Gerichtshöfen erster Instanz während bestimmter Zeiträume anstelle der Rufbereitschaft Journaldienst zu leisten ist. Während des Journaldienstes hat der für den betreffenden Tag zur Rufbereitschaft eingeteilte Richter in den dafür bestimmten Amtsräumen des Gerichtshofes erster Instanz anwesend zu sein, sofern er nicht auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft oder des Journaldienstes auswärtige Amtshandlungen durchzuführen hat.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12000115","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -218,30 +231,44 @@ Die an den Gerichtshof gelangenden Angelegenheiten der Gerichtsbarkeit außer St
 Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisirung im diplomatischen Wege erfolgt durch den Präsidenten des Gerichtshofes erster Instanz.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12012986","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 41","id":"NOR12014789","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Oberlandesgerichte
-§. 41.
-(1) Jedes Oberlandesgericht ist mit einem Präsidenten, einem Vicepräsidenten, sowie der erforderlichen Anzahl von Oberlandesgerichtsräthen und richterlichen Hilfsbeamten besetzt.
-(2) Bei den Oberlandesgerichten bestehen besondere Civil- und Strafsenate. Die Bestimmungen über die Bildung ständiger Commissionen für Personalangelegenheiten, sowie für Disciplinarangelegenheiten bleiben unberührt.
-(3) Die Civilsenate entscheiden über Berufungen und Recurse in bürgerlichen Rechtssachen, den Strafsenaten kommt die Ausübung der den Oberlandesgerichten durch die Strafprocessordnung übertragenen Gerichtsbarkeit in Strafsachen zu.
-(4) Der Präsident des Oberlandesgerichtes führt die Aufsicht über sämtliche, bei diesem Gerichte angestellte oder verwendete Personen und überwacht die ihnen zugewiesenen Amtsgeschäfte. Er wird in allen seinen Dienstgeschäften durch den bei dem Oberlandesgerichte bestellten Vicepräsidenten, sonst aber, soferne nicht der Justizminister eine andere Anordnung trifft, durch das rangälteste Mitglied des Gerichtshofes vertreten.
+**Oberlandesgerichte**
+§ 41. Bei jedem Oberlandesgericht sind ein Präsident, ein Vizepräsident sowie die erforderliche Anzahl von Senatspräsidenten und Richtern zu ernennen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12012987","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 42","id":"NOR12014790","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 42.
-(1) Die Vorschriften der §§ 32 bis 36 finden für die Oberlandesgerichte mit der Maßgabe sinngemäße Anwendung, dass die Bestimmung der Senatsvorsitzenden und ihrer Ersatzmänner einer weiteren Genehmigung nicht bedarf.
-(2) Bei jedem Oberlandesgerichte ist ein ständiger Senat als Disciplinarcommission für die nicht richterlichen Beamten und Diener des Oberlandesgerichtes und der übrigen Gerichte des Oberlandesgerichtssprengels zu bilden.
-(3) Die im §. 37 Z. 1 bis 8, bezeichneten Geschäftsacte und Erledigungen bedürfen auch bei Oberlandesgerichten keiner Beschlußfassung des Senates.
+§ 42. Der Präsident leitet das Oberlandesgericht, übt die Dienstaufsicht über das gesamte Personal des Oberlandesgerichtes sowie der unterstellten Gerichte aus und führt die anderen Justizverwaltungsgeschäfte für den Gerichtshof, soweit diese nicht auf Grund des Gesetzes durch Senate zu erledigen sind. Insbesondere nimmt er auch die ihm übertragenen dienstbehördlichen Aufgaben wahr. Die Dienstaufsicht des Präsidenten erstreckt sich unbeschadet der §§ 25 Abs. 1 und 31 Abs. 1 auch auf die unterstellten Gerichtshöfe erster Instanz und Bezirksgerichte.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12000118","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 43","id":"NOR12014791","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Zuständigkeitsbestimmungen und Revisionsentscheidung durch den Obersten Gerichtshof.
-§. 43.
-(Anm.: Aufgehoben durch § 5 BG, RGBl. 41/1907)
-Ebenso entscheidet er über Revisionen in bürgerlichen Rechtsstreitigkeiten in Senaten von sechs Räthen und einem Vorsitzenden, wenn auch die Revision gegen gleichlautende Urtheile gerichtet ist und auf deren Zulassung erkannt werden soll.
+§ 43. (1) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch den Vizepräsidenten sowie auch durch Senatspräsidenten und/oder andere Richter unterstützt und vertreten. Für die Mitarbeit von Senatspräsidenten und Richtern des Oberlandesgerichtes sind Planstellen des Oberlandesgerichtes im Ausmaß von 0,7 vH der dem Oberlandesgerichtssprengel zugewiesenen Richterplanstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung) gebunden.
+(2) Die Einbeziehung der Senatspräsidenten und der Richter des Oberlandesgerichtes in die Geschäftseinteilung für Justizverwaltungssachen bedarf der Zustimmung dieser Richter. Soweit nicht genügend Zustimmungserklärungen vorliegen, hat der Personalsenat beim Oberlandesgericht ernannte Richter in einem solchen Ausmaß für die Mitarbeit in Justizverwaltungssachen zu bestimmen, daß die im Abs. 1 vorgesehene Arbeitskapazität erreicht wird.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12014792","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 44. Falls der Präsident verhindert ist, seinen Aufgaben nach § 42 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach § 42 dem Vizepräsidenten, in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Bundesminister für Justiz aus dienstlichen Interessen eine andere Anordnung trifft.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12014793","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 45. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Oberlandesgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so auf die einzelnen Senatsabteilungen zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der einzelnen Senatsabteilungen und der in diesen Abteilungen tätigen Richter erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 43 Abs. 1) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird.
+(2) Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12014794","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 46. (1) Senatsabteilungen dürfen nur nach Maßgabe der systemisierten Senatspräsidentenplanstellen abzüglich der für den Leitenden Visitator gebundenen Senatspräsidentenplanstelle eröffnet werden. Der Präsident, der Vizepräsident und die anderen nach § 43 für Justizverwaltungssachen herangezogenen Senatspräsidenten und Richter des Oberlandesgerichtes dürfen in die Geschäftsverteilung jedoch nur in einem solchen Ausmaß einbezogen werden, das die für die Justizverwaltung gemäß § 43 gebundenen Arbeitskapazitäten nicht schmälert. Für den Präsidenten und den Vizepräsidenten sind mit deren Zustimmung zusätzliche Senatsabteilungen zu eröffnen.
+(2) Innerhalb jedes Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat - unter Bedachtnahme auf seine Aufgaben als Vorsitzender - zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen. Die Leitung einer Senatsabteilung schließt nicht aus, daß der Senatsvorsitzende in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12014795","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 47. (1) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Richter zu enthalten, wobei für jeden Richter zumindest drei Vertreter und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind.
+(2) § 26a, § 27 Abs. 2 bis 4, § 27a, § 28a, § 34 Abs. 1, § 36 und § 37 Abs. 1 Z 1 bis 8 sind anzuwenden. Der Begutachtungssenat des Oberlandesgerichtes hat überdies das im § 82 Abs. 2 vorgesehene Gutachten über den Gang der Rechtspflege abzugeben.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12000123","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -383,26 +410,29 @@ Die einzelnen Abtheilungen der Gerichtskanzlei haben die dienstlichen Aufträge 
 (3) Gegen einen Verweis oder gegen die Verhängung einer Geldstrafe kann von dem betheiligten Beamten oder Diener binnen acht Tagen die Beschwerde bei dem Präsidenten des übergeordneten Gerichtshofes, von Beamten und Dienern binnen acht Tagen die Beschwerde bei dem Präsidenten des übergeordneten Gerichtshofes, von Beamten und Dienern des Obersten Gerichts- und Cassationshofes bei dem Justizminister angebracht werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12013003","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 73","id":"NOR12014796","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Vierter Abschnitt.
-Justizverwaltung und Aufsichtsrecht.
-§. 73.
-(1) Die Gerichte und Staatsanwaltschaften sind hinsichtlich der Geschäfte der Justizverwaltung dem Justizminister untergeordnet. Sie können bei Erledigung dieser Geschäfte die Mitwirkung der ihrer Aufsicht unterstellten Beamten in Anspruch nehmen.
-(2) Soweit nichts anderes bestimmt ist, entscheiden die Gerichtshöfe erster Instanz und die Oberlandesgerichte über Angelegenheiten der Justizverwaltung in Senaten, die aus dem Präsidenten des Gerichtshofes oder seinem Stellvertreter als Vorsitzenden und zwei Richtern bestehen.
+**Vierter Abschnitt.**
+**Justizverwaltung, Dienstaufsicht und innere Revision**
+§ 73. (1) Die Organe der Justizverwaltung haben in ihren jeweiligen Zuständigkeitsbereichen
+- 1. die personellen und sachlichen Voraussetzungen für den Betrieb der Gerichte und Staatsanwaltschaften unter Beachtung der Grundsätze der Gesetzmäßigkeit, Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit zu gewährleisten,
+- 2. in Ausübung ihres Aufsichtsrechtes (§ 76) eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sicherzustellen und
+- 3. die Richter, die Staatsanwälte, die Beamten des gehobenen Dienstes einschließlich der Rechtspfleger und das übrige Personal der Gerichte und Staatsanwaltschaften zur Besorgung ihrer Aufgaben anzuhalten und erforderlichenfalls Hilfe anzubieten.
+(2) Alle Organe der Justizverwaltung haben darauf zu achten, daß kein Eingriff in die richterliche Unabhängigkeit erfolgt.
+(3) Die Gerichte und Staatsanwaltschaften sind hinsichtlich der Geschäfte der monokratischen Justizverwaltung dem Bundesminister für Justiz untergeordnet. Diese Geschäfte werden von Richtern und Staatsanwälten geführt und mit der erforderlichen Unterstützung durch die jeweils zugeordneten Beamten und Vertragsbediensteten besorgt. Im Rahmen der Geschäftseinteilung für die Justizverwaltungssachen können bestimmte Aufgaben der Justizverwaltung hiefür besonders ausgebildeten Beamten des gehobenen Dienstes zur eigenverantwortlichen Ausführung übertragen werden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12000149","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
+<!-- {"label":"§ 74","id":"NOR12014797","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 74.
+**§. 74.**
 Die unmittelbare Dienstaufsicht über die Bezirksgerichte führen die Gerichtshöfe erster Instanz und deren Präsidenten, die unmittelbare Dienstaufsicht über die Gerichtshöfe erster Instanz die Oberlandesgerichte und deren Präsidenten; letztere haben auch die Geschäftsführung bei den Bezirksgerichten ihres Sprengels in ihre Aufsicht einzubeziehen.
-Dem Justizminister steht die unmittelbare Dienstaufsicht über die Oberlandesgerichte und zugleich die allgemeine Oberaufsicht über die Ausübung der Rechtspflege bei allen im Geltungsgebiete dieses Gesetzes befindlichen Gerichten zu. Der Justizminister kann diese Gerichte jederzeit eingehend untersuchen oder durch von ihm beauftragte Personen untersuchen lassen.
+Dem Justizminister steht die unmittelbare Dienstaufsicht über die Oberlandesgerichte und zugleich die allgemeine Oberaufsicht über die Ausübung der Rechtspflege bei allen im Geltungsgebiete dieses Gesetzes befindlichen Gerichten zu.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12013004","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 75","id":"NOR12014798","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§. 75.
-(1) Die Gerichtshöfe erster und zweiter Instanz sowie deren Vorsteher haben die unmittelbare Dienstaufsicht nach Maßgabe der vom Justizminister zu erlassenden Weisungen zu führen. Insbesondere haben die Vorsteher der Gerichtshöfe die ihrer Aufsicht unterstehenden Gerichte periodisch eingehend zu untersuchen. Während der ersten fünf Jahre nach Inkrafttreten der Civilprocessordnung und der Executionsordnung hat diese Untersuchung nach Möglichkeit jährlich, später wenigstens alle zwei Jahre zu geschehen. Wo es besondere Vorfälle nöthig machen, können außerordentliche Untersuchungen stattfinden oder vom Präsidenten des Oberlandesgerichtes oder vom Justizminister angeordnet werden.
+**§. 75.**
+(1) Die Gerichtshöfe erster und zweiter Instanz sowie deren Vorsteher haben die unmittelbare Dienstaufsicht nach Maßgabe der vom Justizminister zu erlassenden Weisungen zu führen. Insbesondere haben die Vorsteher der Gerichtshöfe die ihrer Aufsicht unterstehenden Gerichte periodisch eingehend zu untersuchen. Wo es besondere Vorfälle nöthig machen, können außerordentliche Untersuchungen stattfinden oder vom Präsidenten des Oberlandesgerichtes oder vom Justizminister angeordnet werden.
 (2) Die zur Dienstaufsicht berufenen Gerichtsbehörden oder deren Präsidenten haben auf Grund der Untersuchungsergebnisse die in ihrem Wirkungskreise gelegenen Verfügungen sogleich zu treffen, die sonst erforderlichen Maßregeln aber unter Anschluss des Untersuchungsberichtes bei dem Justizminister in Antrag zu bringen.
 
 ## § 76
@@ -420,13 +450,33 @@ Dem Justizminister steht die unmittelbare Dienstaufsicht über die Oberlandesger
 Der Oberste Gerichts- und Cassationshof ist befugt, anlässlich der Ausübung seines richterlichen Amtes wahrgenommene Gebrechen im Geschäftsgange der Gerichte erster und zweiter Instanz zu rügen und dem Justizminister von den wahrgenommenen Gebrechen und von den zu deren Abstellung dienlichen Anordnungen Mittheilung zu machen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12013006","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 78","id":"NOR12014799","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 §. 78.
-(1) Beschwerden der Betheiligten gegen Gerichte, Gerichtsvorsteher und richterliche Beamte wegen Verweigerung oder Verzögerung der Rechtspflege können bei dem Vorsteher des unmittelbar übergeordneten Gerichtes oder, wenn sie gegen das Mitglied eines Gerichtshofes erhoben werden, auch beim Präsidenten dieses Gerichtshofes angebracht werden. Alle nicht offenbar ungegründeten (Anm.: richtig: unbegründeten) Beschwerden sind dem betreffenden Gerichte oder richterlichen Beamten mit der Aufforderung mitzutheilen, binnen bestimmter Frist der Beschwerde abzuhelfen und darüber Anzeige zu erstatten, oder die entgegenstehenden Hindernisse bekanntzugeben. Mit der Aufforderung kann unter Umständen die Androhung von Disciplinarmaßregeln verbunden werden.
+(1) Beschwerden der Beteiligten wegen Verweigerung oder Verzögerung der Rechtspflege können,
+- 1. soweit sie Richter eines Bezirksgerichtes betreffen, beim Vorsteher des Bezirksgerichtes,
+- 2. soweit sie den Vorsteher eines Bezirksgerichtes oder Richter des Gerichtshofes erster Instanz betreffen, beim Präsidenten dieses Gerichtshofes und
+- 3. soweit sie den Präsidenten eines Gerichtshofes erster Instanz betreffen, beim Präsidenten des Oberlandesgerichtes
+angebracht werden. Alle nicht offenbar ungegründeten Beschwerden sind dem betreffenden Gerichte oder richterlichen Beamten mit der Aufforderung mitzutheilen, binnen bestimmter Frist der Beschwerde abzuhelfen und darüber Anzeige zu erstatten, oder die entgegenstehenden Hindernisse bekanntzugeben. Mit der Aufforderung kann unter Umständen die Androhung von Disciplinarmaßregeln verbunden werden.
 (2) Beschwerden, die gegen Oberlandesgerichte oder gegen den Obersten Gerichts- und Cassationshof wegen Verweigerung oder Verzögerung der Rechtspflege erhoben werden, sind bei den Präsidenten dieser Gerichtshöfe, Beschwerden, welche gegen die Präsidenten selbst gerichtet sind, beim Justizministerium anzubringen und in sinngemäßer Anwendung der Vorschriften des ersten Absatzes zu erledigen.
 (3) Gegen Beamte der Gerichtskanzlei und Vollstreckungsbeamte können Beschwerden wegen Nichtbefolgung oder unrichtiger Vollziehung der ihnen gesetzlich obliegenden oder vom Gerichte aufgetragenen Amtshandlungen, sofern nicht für einzelne Fälle etwas anderes angeordnet ist, mündlich oder schriftlich bei den mit der Aufsicht über die Gerichtkanzlei betrauten richterlichen Beamten, bei dem Executionscommissär oder bei dem Vorsteher des Gerichtes angebracht werden, bei dem der Beamte verwendet wird.
 (4) Wer in einer Aufsichtsbeschwerde die dem Gerichte schuldige Achtung durch beleidigende Ausfälle verletzt oder Richter, Beamte, Parteien, Vertreter, Bevollmächtigte, Zeugen oder Sachverständige grundlos beleidigt, ist, unbeschadet der deshalb eintretenden strafgerichtlichen Verfolgung vom Vorsteher des Gerichtes oder der Justizbehörde, bei der die Beschwerde eingebracht wurde, mit einer Ordnungstrafe (§ 220 der Zivilprozeßordnung) zu belegen.
+
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR12014800","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 78a. (1) Zur Sicherstellung einer gesetzmäßigen, zweckmäßigen, wirtschaftlichen und sparsamen Vollziehung hat die Justizverwaltung eine innere Revision einzurichten, die regelmäßig bei allen Gerichten und Staatsanwaltschaften entsprechende Untersuchungen durchzuführen hat.
+(2) Die innere Revision hat die Auslastung und Effizienz, das Erscheinungsbild und die Funktionstüchtigkeit des inneren Betriebs einer Organisationseinheit sowie ihre aufbau- und ablauforganisatorischen Gegebenheiten zu untersuchen, Abweichungen vom Sollzustand festzustellen, ihre Ursachen zu analysieren, auf Grund der Ergebnisse die untersuchte Einheit zu beraten, über das Untersuchungsergebnis zu berichten und dabei
+- 1. in dem der Dienstaufsicht unterliegenden Bereich (§ 76) Empfehlungen, die sich insbesondere auch auf die Wahrnehmung der Dienstaufsicht selbst zu beziehen haben, an die Organe der Dienstaufsicht zu richten und
+- 2. Vorschläge, wie die Aufgabenerfüllung in Rechtsprechung und Justizverwaltung in bestimmter Rücksicht zweckentsprechender gestaltet werden könnte, an den Bundesminister für Justiz zu erstatten.
+(3) Bei der Erstattung von Empfehlungen und Vorschlägen ist darauf zu achten, daß auch nicht der Anschein einer Einflußnahme auf den Bereich entsteht, der in Gerichtsverfahren der Rechtsprechung vorbehalten ist.
+
+## § 78b
+<!-- {"label":"§ 78b","id":"NOR12014801","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 78b. (1) Die Aufgaben der inneren Revision bei den Gerichtshöfen erster Instanz und bei den Bezirksgerichten sind einer besonderen Präsidialabteilung des Oberlandesgerichts zu übertragen. Leiter dieser Abteilung ist der hiemit beauftragte Richter des Oberlandesgerichts (Leitender Visitator). Weiters gehören der Abteilung die sonst vom Präsidenten des Oberlandesgerichts mit Aufgaben der inneren Revision betrauten Richter des Oberlandesgerichtes an. Zur Unterstützung des Leitenden Visitators kann der Präsident des Oberlandesgerichts bei jedem Landesgericht einen Richter, tunlichst den oder einen der Vizepräsidenten, mit Aufgaben der inneren Revision betrauen (Visitator). Die Visitatoren unterstehen insofern der Aufsicht des Leitenden Visitators.
+(2) Der Visitator eines Landesgerichtes kann erforderlichenfalls im gesamten Sprengel des Oberlandesgerichtes eingesetzt werden. Ein Visitator darf keine innere Revision bei dem Gericht durchführen, bei dem er ernannt ist.
+(3) Innere Revisionen bei einem Oberlandesgericht sind durch einen oder mehrere im Einzelfall vom Bundesminister für Justiz beauftragte Visitatoren anderer Oberlandesgerichte durchzuführen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12013007","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -513,7 +563,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (3) Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
 
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR12012871","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89a","id":"NOR12012881","since":"1994-07-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Elektronische Eingaben und Erledigungen
 (elektronischer Rechtsverkehr)
@@ -597,12 +647,31 @@ EFTA-Gerichtshofs
 (3) Die Entscheidung über den Antrag nach Abs. 1 hat der übergeordnete Gerichtshof durch einen Senat von drei Berufsrichtern, von denen einer den Vorsitz zu führen hat, mit besonderer Beschleunigung zu fällen; liegt keine Säumnis des Gerichtes vor, so ist der Antrag abzuweisen. Die Entscheidung ist unanfechtbar.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12013014","since":"1990-01-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 92","id":"NOR12014802","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Sechster Abschnitt.
-Übergangs- und Schlußbestimmungen.
-§. 92.
-(Anm.: Gegenstandslos.)
+**Sechster Abschnitt.**
+**Übergangs- und Schlußbestimmungen.**
+§ 92. Die nach diesem Gesetz dem Außensenat des Oberlandesgerichtes übertragenen Aufgaben hat bis zum 31. Dezember 1995 der Personalsenat des Oberlandesgerichtes wahrzunehmen.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12014803","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 93. § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994 ist auf fachmännische Laienrichter aus dem Handelsstand anzuwenden, die nach dem 30. Juni 1994 bestellt werden.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12014804","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 94. Soweit in anderen Rechtsvorschriften Justizverwaltungsaufgaben einem Gerichtshof oder Bezirksgericht zugewiesen werden, ohne daß eine Aussage darüber getroffen wird, ob sie im Rahmen der monokratischen oder der kollegialen Justizverwaltung wahrzunehmen sind, fallen sie in die Zuständigkeit des Präsidenten des Gerichtshofes (Vorstehers des Bezirksgerichtes).
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12014805","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 95. Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12014806","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 96. Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12000173","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
