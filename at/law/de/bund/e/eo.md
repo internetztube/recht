@@ -53,6 +53,18 @@ Auf Grund einer Entscheidung, in der mehrere von einander unabhängige Ansprüch
 **§. 15.**
 Gegen eine Gemeinde oder gegen eine durch Ausspruch einer Verwaltungsbehörde als öffentlich und gemeinnützig erklärte Anstalt kann die Execution zum Zwecke der Hereinbringung von Geldforderungen, falls es sich nicht um die Verwirklichung eines vertragsmäßigen Pfandrechtes handelt, nur in Ansehung solcher Vermögensbestandtheile bewilligt werden, welche ohne Beeinträchtigung der durch die Gemeinde oder jene Anstalt zu wahrenden öffentlichen Interessen zur Befriedigung des Gläubigers verwendet werden können. Zur Abgabe der Erklärung, inwieweit letzteres hinsichtlich bestimmter Vermögensbestandtheile zutrifft, sind die staatlichen Verwaltungsbehörden berufen.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12020941","since":"1945-10-13","amended_by":"StGBl. Nr. 188/1945"} -->
+
+**§. 19.**
+Wenn die Execution auf ein unbewegliches, in einer Landtafel, in einem Berg- oder Eisenbahnbuche eingetragenes Gut oder auf bücherlich eingetragene Rechte an einem solchen Gute geführt wird, so ist das Bezirksgericht Executionsgericht, bei welchem sich die Landtafel, das Berg- oder das Eisenbahnbuch befindet, worin das Gut eingetragen ist. Dieses Bezirksgericht kann jedoch, sofern sich eine solche Maßregel als zweckmäßig darstellt, von amtswegen oder auf Antrag die Erledigung einzelner Theile des Executionsverfahrens und insbesondere auch die gesammte, dem Executionsgerichte in Ansehung einer Zwangsverwaltung obliegende Mitwirkung dem Bezirksgericht übertragen, in dessen Sprengel das unbewegliche Gut, auf welches Execution geführt wird, ganz oder zum größeren Theile gelegen ist. Gegen diesen Beschluss findet ein Recurs nicht statt.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12020942","since":"1945-10-13"} -->
+
+§. 20.
+Wenn es mit Rücksicht auf die Grenzen verschiedener Bezirksgerichtssprengel ungewiss ist, welches Bezirksgericht nach §. 18 als Executionsgericht einzuschreiten berufen ist, hat das die Execution bewilligende Gericht von amtswegen oder auf Antrag eines der hienach in Frage kommenden Bezirksgerichte zum Executionsgericht zu bestellen. Gegen diesen Beschluss findet ein Recurs nicht statt.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12020945","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
@@ -203,6 +215,14 @@ Einem Executionsantrage, der sich auf ein Erkenntnis einer auswärtigen Gerichts
 - 1. wenn die Rechtssache nach Maßgabe der im Inlande über die Zuständigkeit geltenden Bestimmungen im auswärtigen Staate anhängig gemacht werden konnte;
 - 2. wenn die Ladung oder Verfügung, durch die das Verfahren vor dem auswärtigen Gerichte oder der auswärtigen Behörde eingeleitet wurde, der Person, wider welche Execution geführt werden soll, entweder in dem betreffenden auswärtigen Gebiete oder mittels Gewährung der Rechtshilfe in einem anderen Staatsgebiete oder im Inlande zu eigenen Handen zugestellt wurde;
 - 3. wenn das Erkenntnis gemäß dem darüber vorliegenden Zeugnisse der ausländischen Gerichts- oder sonstigen Behörde nach dem für letztere geltenden Rechte einem die Vollstreckbarkeit hemmenden Rechtszuge nicht mehr unterliegt.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12021005","since":"1945-10-13","amended_by":"StGBl. Nr. 188/1945"} -->
+
+§. 82.
+(1) Zur Bewilligung der beantragten Exekution oder Exekutionshandlung ist der Gerichtshof erster Instanz zuständig, bei welchem der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat. Ist ein solcher für den Verpflichteten im Geltungsgebiete dieses Gesetzes nicht begründet, so ist die Exekutionsbewilligung bei dem Gerichtshofe erster Instanz anzusuchen, in dessen Sprengel das im § 18 und im § 19 bezeichnete Bezirksgericht gelegen ist.
+(2) Der Antrag kann vom betreibenden Gläubiger, von dem ausländischen Gerichte oder von einem anderen hiezu berufenen ausländischen öffentlichen Organe gestellt werden.
+(3) Das Gericht kann im Bedarfsfalle vor der Entscheidung über den Antrag die auswärtige Behörde, von welcher der Executionstitel herrührt oder welche die Bewilligung der Execution beantragt hat, um Aufklärung ersuchen.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12021007","since":"1898-01-01"} -->
