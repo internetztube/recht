@@ -1834,7 +1834,7 @@ Fristen.
 (3) Für Karenzurlaube nach § 75a Abs. 2 Z 2, die am Tag des In-Kraft-Tretens des § 75a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren, läuft die Frist für eine Antragstellung nach § 75a Abs. 3 bis 30. Juni 2002.
 
 ## § 166c
-<!-- {"label":"§ 166c","id":"NOR40020416","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 166c","id":"NOR40035746","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -1854,6 +1854,8 @@ Pensionsgesetzes 1965 ....................... 1 868,3 Euro und
 Pensionsgesetzes 1965 ....................... 3 736,6 Euro.
 Ändert sich nach dem 1. Jänner 2002 das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage, sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
 (5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 22 Abs. 2 des Gehaltsgesetzes 1956 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
+(5a) Wurden nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 beitragsfrei als Ruhegenussvordienstzeiten angerechnete Monate ganz oder zum Teil durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate für die beitragsgedeckte Gesamtdienstzeit anstelle des besonderen Pensionsbeitrages nach Abs. 4 und 5 der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Beamten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Beamten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
+(5b) Abs. 5a ist in allen nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten und in allen zu diesem Zeitpunkt noch nicht rechtskräftig erledigten Verfahren betreffend Bemessung des besonderen Pensionsbeitrages nach Abs. 3 anzuwenden.
 (6) Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Richters des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 56 des Pensionsgesetzes 1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Richters begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
 (8) Im Bescheid über die Versetzung in den Ruhestand nach § 83 Abs. 1 ist auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
@@ -2035,7 +2037,7 @@ in der Gehaltsstufe 16 ........................... 45,7 Euro.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40031359","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 173","id":"NOR40035491","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2114,6 +2116,7 @@ mit 1. Jänner 2002.
 - 1. § 169 Abs. 1 letzter Satz mit 1. Juli 2001,
 - 2. § 9a Abs. 8, § 13 Abs. 2, § 37 Abs. 3, § 72 Abs. 5 Z 1, § 76c Abs. 3 und § 76d Abs. 1 Z 2 mit 1. Jänner 2002,
 - 3. § 74 Abs. 4, § 75d samt Überschrift und die §§ 166d und 166e mit 1. September 2002.
+(31) § 76d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
