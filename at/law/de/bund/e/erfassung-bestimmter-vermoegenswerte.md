@@ -44,10 +44,10 @@ language_status: "official"
 § 5. Das Bundesministerium für Finanzen darf demjenigen, der ein Recht an Vermögenswerten bescheinigt, für die ein Antrag zur Feststellung der Eigentümer und Gläubiger (§ 7) nicht gestellt worden ist, Auskünfte über Anmeldungen nicht unter Berufung auf die Amtsverschwiegenheit verweigern.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12008598","since":"1976-12-31"} -->
+<!-- {"label":"§ 6","id":"NOR12012856","since":"1990-01-01","amended_by":"BGBl. Nr. 654/1989"} -->
 
-ABSCHNITT II
-Feststellung, Verwaltung und Verteilung
+**ABSCHNITT II**
+**Feststellung, Verwaltung und Verteilung**
 § 6. (1) Für das Verfahren zur Feststellung der Eigentümer und Gläubiger der Vermögenswerte sowie zu deren Verwaltung und Verteilung ist ausschließlich das Handelsgericht Wien zuständig.
 (2) Für dieses Verfahren gelten die §§ 1 bis 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen mit folgenden Besonderheiten:
 - 1. Der Bund hat in jedem Fall Parteistellung.
@@ -57,7 +57,7 @@ Feststellung, Verwaltung und Verteilung
 - 5. Verfahren über mehrere Vermögenswerte sind zu verbinden, wenn dadurch voraussichtlich die Erledigung vereinfacht oder beschleunigt wird.
 - 6. Die Bestimmungen der §§ 266 bis 389 der Zivilprozeßordnung sind sinngemäß anzuwenden.
 - 7. Die Verweisung auf den Rechtsweg ist unzulässig.
-- 8. Der Rekurs an den Obersten Gerichtshof ist aus dem Grund der unrichtigen rechtlichen Beurteilung der Sache auch gegen eine bestätigende Entscheidung des Oberlandesgerichtes zulässig. Auf einen solchen Rekurs ist der § 10 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen nicht anzuwenden.
+(Anm.: Z 8 aufgehoben durch Art. I Z 5, BGBl. Nr. 654/1989)
 (3) Zur Verhandlung und Entscheidung über Rechtsstreitigkeiten, die nach diesem Bundesgesetz anhängig gemacht werden, ist ausschließlich das Handelsgericht Wien zuständig.
 
 ## § 7
@@ -207,3 +207,11 @@ beim Handelsgericht Wien oder bei ihm spätestens an einem von ihm festgesetzten
 <!-- {"label":"§ 28","id":"NOR12008620","since":"1976-12-31"} -->
 
 § 28. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der §§ 6 bis 22, des § 25 und des § 27, soweit sich diese auf die Tätigkeit der Gerichte und das gerichtliche Verfahren beziehen, der Bundesminister für Justiz, und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+
+## Art. 5 § 2
+<!-- {"label":"Art. 5 § 2","id":"NOR12160046","since":"1990-01-01"} -->
+
+**Artikel V**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 654/1989, zu § 6 Abs. 1, BGBl. Nr. 713/1976)**
+§ 2. Die Art. I bis III sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1989 liegt.
