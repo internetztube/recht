@@ -129,7 +129,7 @@ bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzur
 (2) Der Arbeitnehmer hat Beginn und Dauer des Karenzurlaubes unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12114002","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 10","id":"NOR12114756","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Sonderbestimmungen für Bedienstete des öffentlichen Dienstes
 § 10. (1) Für Bedienstete, die in einem
@@ -141,7 +141,7 @@ stehen, gelten die Abweichungen der folgenden Absätze.
 (3) § 3 Abs. 5 ist nicht anzuwenden. Wird der gemeinsame Haushalt des Vaters mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes durch den Vater beendet, so endet der Karenzurlaub nach diesem Bundesgesetz. Der Bedienstete gilt ab diesem Zeitpunkt bis zum Ende des ursprünglich nach diesem Bundesgesetz gewährten Karenzurlaubes als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat der Bedienstete vorzeitig den Dienst anzutreten.
 (4) § 6 Abs. 2 gilt mit der Maßgabe, daß an die Stelle des Zitates ,§ 3 Abs. 5' das Zitat ,§ 10 Abs. 3 zweiter Satz' tritt.
 (5) Statt § 6 Abs. 4 sind die §§ 20 bis 23 MSchG anzuwenden.
-(6) § 8 ist auf Ordentliche Universitäts(Hochschul)professoren, auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
+(6) § 8 ist auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
 (7) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) und Klassenlehrer nicht anzuwenden. Die übrigen Bestimmungen des § 8 sind auf diese Beamten mit folgenden Abweichungen anzuwenden:
 - 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß einer Herabsetzung bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung) zulässig.
 - 2. Das Ausmaß der Herabsetzung ist so festzulegen, daß die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung) ein ganzzahliges Stundenausmaß (bei Lehrern ganze Unterrichtsstunden) umfaßt. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung)
