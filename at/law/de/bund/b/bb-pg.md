@@ -857,7 +857,7 @@ die der besoldungsrechtlichen Stellung entsprechen, die der Beamte im Zeitpunkt 
 - 2. 40% des ruhegenussfähigen Monatsbezuges nicht unterschreiten.
 
 ## § 53d
-<!-- {"label":"§ 53d","id":"NOR40031443","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 53d","id":"NOR40048632","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 § 53d. (1) Ist der Ruhegenuss höher als nach den bis zur Einführung der Durchrechnung geltenden Bestimmungen (Vergleichspension), gebührt keine Erhöhung des Ruhegenusses nach den Abs. 3 oder 4.
 (2) Ist die Vergleichspension höher als der Ruhegenuss, ist die in den Abs. 3 oder 4 vorgesehene Vergleichsberechnung durchzuführen. Ergibt diese Vergleichsberechnung einen Erhöhungsbetrag, ist der Ruhegenuss um diesen Erhöhungsbetrag zu erhöhen.
@@ -872,7 +872,7 @@ nicht, so ist der Erhöhungsbetrag wie folgt zu berechnen:
 abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 - 2. Das Ergebnis dieser Division ist auf drei Kommastellen zu runden und von der Zahl 1 abzuziehen.
 - 3. Ist der Ruhegenuss niedriger als das Produkt der Vergleichspension mit der sich aus Z 2 ergebenden Zahl, so entspricht der Erhöhungsbetrag dieser Differenz. Andernfalls gebührt kein Erhöhungsbetrag.
-(5) Von der Bundesregierung wird zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr ein Anpassungsfaktor ermittelt und kundgemacht, um den die Beträge für die Grenzen gemäß Abs. 3 und 4 und der Divisor in Abs. 4 Z 1 anzupassen sind. Die Höhe des Anpassungsfaktors orientiert sich am Anpassungsfaktor gemäß § 108f ASVG. Eine Verordnung über die Anpassung wird erstmals im Jahr 2003 erlassen.
+(5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40020654","since":"2000-10-01"} -->
