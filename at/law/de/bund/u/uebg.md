@@ -409,12 +409,13 @@ Die Übernahmekommission kann ihre Entscheidungen unter Bedingungen und Auflagen
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 4 § 1
-<!-- {"label":"Art. 4 § 1","id":"NOR12040190","since":"1999-01-01"} -->
+<!-- {"label":"Art. 4 § 1","id":"NOR40022155","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Artikel IV**
 **Inkrafttreten, Schluß- und Übergangsbestimmungen, Vollziehungsklausel**
 **Inkrafttreten**
-§ 1. Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
+§ 1. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
+(2) § 9 Abs. 2, § 28 Abs. 3 und Abs. 9 bis 11, § 30 Abs. 4 und Abs. 7 sowie § 35 Abs. 1, Abs. 2 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. August 2001 in Kraft. § 35 Abs. 1, Abs. 2 und Abs. 4 ist auf strafbare Handlungen anzuwenden, die nach dem 1. August 2001 begangen worden sind.
 
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12040191","since":"1999-01-01"} -->
