@@ -82,9 +82,9 @@ durchzuführen, soweit dem keine völkerrechtlichen Verpflichtungen oder überwi
 (3) Wird Kriegsmaterial entsprechend den zollrechtlichen Vorschriften zum Grenzzollamt verbracht und diesem ordnungsgemäß gestellt und erklärt, so tritt die Strafbarkeit nach Abs. 1 oder 2 erst ein, wenn das Kriegsmaterial trotz Fehlens der erforderlichen Bewilligung in einer für die Ein-, Aus- oder Durchfuhr vorgesehenen Art des Zollverfahrens abgefertigt worden ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12008909","since":"1978-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40021122","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 8. (1) Wer gegen Auflagen, die in den auf Grund dieses Bundesgesetzes erlassenen Bescheiden enthalten sind, verstößt, begeht eine Verwaltungsübertretung und ist, sofern das Verhalten keinen gerichtlich strafbaren Tatbestand darstellt, von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 100 000 S zu bestrafen.
+§ 8. (1) Wer gegen Auflagen, die in den auf Grund dieses Bundesgesetzes erlassenen Bescheiden enthalten sind, verstößt, begeht eine Verwaltungsübertretung und ist, sofern das Verhalten keinen gerichtlich strafbaren Tatbestand darstellt, von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 7 260 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 9
