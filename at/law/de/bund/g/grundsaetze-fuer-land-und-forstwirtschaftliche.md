@@ -45,13 +45,6 @@ hh) Bienenwirtschaft;
 c) Forstwirtschaft.
 (2) Die Fachschule kann ein bis vier Schulstufen umfassen, wobei jeder Schulstufe eine Klasse entsprechen muß.
 
-## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40255545","since":"1975-06-13"} -->
-
-§ 3. (1) Das Unterrichtsausmaß in den Pflichtgegenständen ist – unbeschadet der Bestimmungen der Abs. 2 und 3 – mindestens mit 1300 Unterrichtsstunden festzusetzen. Bei derartigen Fachschulen zur Ausbildung für die Führung eines Haushaltes, in denen das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann, ist dieses Mindest-Unterrichtsausmaß für ein Schuljahr festzusetzen.
-(2) Bei Fachschulen, die den Besuch der Berufsschule ersetzen, ist das Unterrichtsausmaß in den Pflichtgegenständen mindestens mit 1800 Unterrichtsstunden, verteilt auf mindestens zwei Schuljahre, festzusetzen.
-(3) Bei Fachschulen, in denen das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann und durch deren Besuch die Berufsschule ersetzt wird, ist das Unterrichtsausmaß in den Pflichtgegenständen mindestens mit 2800 Unterrichtsstunden festzusetzen, wobei im ersten Schuljahr mindestens 1300 Unterrichtsstunden vorzusehen sind.
-
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR40255546","since":"1975-06-13"} -->
 
