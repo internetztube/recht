@@ -683,6 +683,15 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (3) In Verhinderung des Landesamtsdirektors kommen dessen Obliegenheiten dem in der gleichen Weise wie der Landesamtsdirektor zu bestellenden rechtskundigen Verwaltungsbeamten zu (Landesamtsdirektor-Stellvertreter).
 (4) Der Landesamtsdirektor hat für einen gesetzmäßigen, einheitlichen und geregelten Geschäftsgang in sämtlichen Geschäften des Amtes der Landesregierung zu sorgen. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
+## Art. 74
+<!-- {"label":"Art. 74","id":"LBG12002407","since":"1982-10-29"} -->
+
+**E. GEBARUNGSKONTROLLE**
+**Artikel 74**
+**Gegenstand der Kontrolle**
+(1) Die gesamte Gebarungskontrolle des Landes sowie der der Landesregierung unterstellten öffentlichen Ämter, Anstalten, Stiftungen und Fonds besorgt laufend, jedoch ohne Einflußnahme auf die Verwaltungstätigkeit der Landesregierung, ein Kontrollausschuß. Unternehmungen, die das Land allein betreibt oder an denen ihm die finanziellen Anteile zu mehr als 50 von Hundert zustehen, unterliegen der Überprüfung wie die übrige Gebarung des Landes. Das gilt auch für Unternehmungen, an denen, außer dem Land, Gemeinden oder Gemeindeverbände zu insgesamt mehr als 50 von Hundert finanziell beteiligt sind. Der Kontrolle unterliegt auch die Gebarung jener Unternehmungen, an denen das Land bis zu 50 von Hundert finanziell beteiligt ist oder für die es eine Ausfallshaftung trägt, für den Bereich der Beteiligung oder der Haftung, sofern sich die Unternehmungen der Kontrolle unterworfen haben.
+(2) Die Finanzkontrolle hat sich nicht nur auf den Rechnungsabschluß und dessen ziffernmäßige Richtigkeit und darauf zu beschränken, ob die Gebarung und die Rechnungsergebnisse in Übereinstimmung mit den bestehenden Vorschriften stehen, sondern hat auch die Zweckmäßigkeit, Sparsamkeit und Wirtschaftlichkeit der gesamten Gebarung zu überprüfen.
+
 ## Art. 75
 <!-- {"label":"Art. 75","id":"LBG40010631","since":"1982-10-04"} -->
 
@@ -714,6 +723,29 @@ Artikel 77
 Berichtspflichten
 (1) Über die bei Ausübung seines Kontrollrechtes gemachten Wahrnehmungen hat der Kontrollausschuß dem Landtag jeweils, mindestens aber halbjährlich, Bericht zu erstatten und die ihm nötig erscheinenden Anträge zu stellen.
 (2) Wird ein Beschluß über einen derartigen Bericht an den Landtag im Kontrollausschuß stimmenmehrheitlich gefaßt, haben mindestens zwei Mitglieder das Recht, einen Minderheitsbericht dem Landtag zur weiteren Behandlung vorzulegen. Dieser Minderheitsbericht ist spätestens eine Stunde vor Beginn der Sitzung des Landtages, in der der Ausschußbericht behandelt werden soll, der Landtagsdirektion zuzustellen.
+
+## Art. 78
+<!-- {"label":"Art. 78","id":"LBG12002409","since":"1982-10-29"} -->
+
+Artikel 78
+Einberufung und Beschlußfähigkeit
+(1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Vorstand des Kontrollamtes beantragt wird.
+(2) Der Kontrollausschuß beschließt mit einfacher Stimmenmehrheit. Er ist beschlußfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt der Obmann; im Fall seiner Verhinderung wird er vom Obmann-Stellvertreter vertreten.
+(3) Die Tagesordnung wird vom Obmann festgelegt.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"LBG12002410","since":"1982-10-29"} -->
+
+Artikel 79
+Auskunfts- und Befragungsrechte
+Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Kontrollausschusses an den Sitzungen des Kontrollausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Kontrollausschuß hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Kontrollausschusses beizuziehen.
+
+## Art. 80
+<!-- {"label":"Art. 80","id":"LBG12002411","since":"1982-10-29"} -->
+
+Artikel 80
+Geschäftsordnung
+Für die Geschäftsordnung des Kontrollausschusses sind die Bestimmungen der Geschäftsordnung des Landtages sinngemäß anzuwenden. Der Kontrollausschuß kann mit einer Mehrheit von mindestens zwei Dritteln eine Geschäftsordnung selbst beschließen.
 
 ## Art. 81
 <!-- {"label":"Art. 81","id":"LBG12002412","since":"1982-10-04"} -->
