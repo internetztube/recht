@@ -35,9 +35,9 @@ Schnellstraßen-Finanzierungs-Aktiengesellschaft
 § 1. Der Bund hat eine Gesellschaft mit dem Firmenwortlaut „Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft'' mit dem Sitz in Wien und einem Grundkapital von mindestens 100 Millionen Schilling, deren gesamte Anteile dem Bund vorbehalten bleiben, zu errichten.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12149194","since":"1988-07-01","amended_by":"BGBl. Nr. 325/1988"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR12157542","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
-§ 2. (Anm.: Art. II) (1) Der Zweck dieser Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist die Übernahme finanzieller Verpflichtungen von den in Abs. 3 angeführten Gesellschaften, die Entgegennahme von Geldern oder die Durchführung von Kreditoperationen im In- und Ausland für die Erfüllung der Aufgaben dieser Gesellschaften und die Zuweisung der Gelder an diese Gesellschaften.
+§ 2. (Anm.: Art. II) (1) Als Unternehmensgegenstand der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist insbesondere vorzusehen, die Finanzierung, die Planung, der Bau und die Erhaltung von Bundesstraßen A (Bundesautobahnen), mehrspurigen Bundesstraßen S (Bundesschnellstraßen) und Bundesstraßen B, die ähnliche Merkmale wie Bundesstraßen A aufweisen, sowie von Brücken, Tunnels und Gebirgspässen auf sonstigen Bundesstraßen S und Bundesstraßen B, soweit diese bemautet werden, in Österreich, einschließlich der hiezu notwendigen und zweckdienlichen Infrastruktur, die Einhebung von Mauten und Benützungsgebühren von den Nutzern dieser Straßen sowie die Bedienung der von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft mit Ermächtigung des Bundesministers für Finanzen gemäß Art. II § 5 des ASFINAG-Gesetzes eingegangenen Verbindlichkeiten, soweit sie für Zwecke der Planung, des Baues und der Erhaltung von Bundesstraßen eingegangen wurden. Zur Erfüllung ihrer Aufgaben oder zur Steigerung ihrer Wirtschaftlichkeit kann die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auch Tochterunternehmen gründen sowie Beteiligungen eingehen.
 (2) Die Autobahnen- und Schnellstraßenfinanzierungs-Aktiengesellschaft hat weiters die Finanzierung jener Baumaßnahmen zu übernehmen, die aus der Erfüllung der zwischen dem Bund, vertreten durch den Bundesminister für Bauten und Technik und den Bundesminister für Finanzen, und einzelnen Bundesländern abgeschlossenen Vereinbarungen über den rascheren Ausbau von Bundesstraßenteilstrecken resultieren.
 Es sind dies die Vereinbarungen mit dem Bundesland
 - a) Burgenland, hinsichtlich der Eisenstädter Schnellstraße S 4 und hinsichtlich der Burgenland Schnellstraße S 31,
@@ -72,13 +72,12 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 (2) Ebenso haben die in § 2 Abs. 3 angeführten Gesellschaften jene Gelder, die aus vor dem 1. Jänner 1983 von ihnen durchgeführten Kreditoperationen im In- und Ausland oder aus Überweisungen des Bundes stammen und zu diesem Zeitpunkt noch nicht verbraucht sind, der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu überlassen.
 
 ## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR12149197","since":"1982-11-01"} -->
+<!-- {"label":"Art. 2 § 5","id":"NOR12157543","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
-§ 5. (Anm.: Art. II) (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist berechtigt, nicht rückzahlbare Zuschüsse, die für Zwecke des Baues und der Erhaltung der durch dieses Bundesgesetz betroffenen Bundesstraßen von wem immer gewährt werden, entgegenzunehmen.
-(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist berechtigt, Kreditoperationen im In- und Ausland mit Haftung des Bundes unter Beachtung der Bestimmungen des § 6 für die Erfüllung ihrer Aufgaben nach § 2 Abs. 1 und Abs. 2 nach Maßgabe des Baufortschrittes durchzuführen.
+§ 5. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist berechtigt, nicht rückzahlbare Zuschüsse, die für Zwecke des Baues und der Erhaltung der durch dieses Bundesgesetz betroffenen Bundesstraßen von wem immer gewährt werden, entgegenzunehmen.
+(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist zur Erfüllung ihrer Aufgaben unter anderem berechtigt, Kreditoperationen im In- und Ausland durchzuführen. Soweit dadurch Haftungen des Bundes begründet werden, dürfen diese Kreditoperationen nur mit Zustimmung des Bundesministers für Finanzen vorgenommen werden.
 (3) Daneben können auch allenfalls erforderliche Umschuldungen und Prolongationen von Kreditoperationen vorgenommen werden.
-(4) Kreditoperationen gemäß Abs. 2 und Abs. 3 dürfen nur mit Zustimmung des Bundesministers für Finanzen als Vertreter des Haftungsträgers Bund gemäß § 6 vorbereitet und abgeschlossen werden.
-(5) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die im § 2 Abs. 3 genannten Gesellschaften haben bei der Führung ihrer Geschäfte die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
+(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die im § 2 Abs. 3 genannten Gesellschaften haben bei der Führung ihrer Geschäfte die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
 ## Art. 2 § 6
 <!-- {"label":"Art. 2 § 6","id":"NOR12157010","since":"1996-08-01"} -->
@@ -120,10 +119,9 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 (2) Sowohl der Bundesminister für wirtschaftliche Angelegenheiten als auch der Bundesminister für Finanzen sind berechtigt, von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft jede gewünschte Auskunft über deren Tätigkeit zu verlangen. Die Organe dieser Gesellschaft sind verpflichtet, Aufforderungen zur Auskunftserteilung unverzüglich zu entsprechen. Die Satzung hat die Organe diesbezüglich zu verpflichten.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12149202","since":"1987-01-01","amended_by":"BGBl. Nr. 80/1987"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR12157544","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
-§ 10. (Anm.: Art. II) (1) Der Bund hat der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die mit der Durchführung der in diesem Bundesgesetz bezeichneten Aufgaben zusammenhängenden Kosten zu ersetzen.
-(2) Der Kostenersatz gemäß Abs. 1 ist jährlich zumindest in Höhe des durch die Erträge aus den der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft gemäß § 4 Abs. 1 zufließenden Benützungsentgelten nicht gedeckten Zinsenaufwandes zuzüglich angemessener Personal- und Verwaltungskosten zu leisten. Spätestens mit Fertigstellung sämtlicher von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zur Finanzierung übernommenen Baumaßnahmen ist der jährliche Kostenersatz so zu bemessen, daß auch die Tilgung der Verpflichtungen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft längstens bis zum 31. Dezember 2015 gewährleistet ist.
+§ 10. (Anm.: Art. II) Der Bund, vertreten durch den Bundesminister für wirtschaftliche Angelegenheiten, hat nach Maßgabe der im jährlichen Bundesfinanzgesetz erteilten Ermächtigung dafür Sorge zu tragen, daß der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die zur Erfüllung ihrer Aufgaben und Aufrechterhaltung der Liquidität und des Eigenkapitals notwendigen Mittel zur Verfügung stehen, soweit die Aufgaben in den jährlich im vorhinein mit dem Bund abgestimmten Kostenplänen für Planung, Bau, Erhaltung, Finanzierung und Verwaltung umfaßt sind.
 
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR12149203","since":"1982-11-01"} -->
@@ -131,15 +129,31 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 § 11. (Anm.: Art. II) Die Forderung der Autobahnen- und Schnellstraßen-Finanzierungs- Aktiengesellschaft gegen den Bund auf Kostenersatz gemäß § 10 ist höchstens mit jenem Betrag in die Jahresabschlüsse der Gesellschaft einzusetzen, den sie für die Finanzierung der in § 2 genannten Vorhaben und zur Deckung ihrer Kosten aufgewendet hat.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12149204","since":"1982-11-01","amended_by":"BGBl. Nr. 288/1984"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12157545","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
-§ 12. (Anm.: Art. II) (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist von den bundesgesetzlich geregelten Abgaben vom Einkommen und Vermögen, von der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital sowie von der Umsatzsteuer befreit, wenn sich ihre Tätigkeit auf die Durchführung der ihr gesetzlich zugewiesenen Aufgaben beschränkt.
-(2) Eine kumulative Schuldübernahme (Schuldbeitritt) im Sinne des § 3 Abs. 1 ist von Gebühren gem. § 33 TP 7 Gebührengesetz 1957, BGBl. Nr. 267/1957, befreit.
+§ 12. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist von den Kapitalverkehrssteuern, den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsabgaben befreit, soweit sich diese Abgaben aus der Durchführung der im Infrastrukturfinanzierungsgesetz 1997, BGBl. I Nr. 113/1997, vorgesehenen Sacheinlagen und der Einräumung des Rechtes der Fruchtnießung ergeben.
+(2) Die auf Grund der in diesem Bundesgesetz vorgesehenen Einbringungen verwirklichten Erwerbsvorgänge sind von der Grunderwerbsteuer und der Kapitalverkehrssteuer befreit.
+(3) (Grundsatzbestimmung) Die auf Grund von bundesgesetzlichen Bestimmungen und auf Grund des Rechtes der Fruchtnießung eingehobenen Mauten, Benützungsgebühren oder Abgaben für die Benützung von Bundesstraßen dürfen nicht mit landesgesetzlich geregelten Abgaben belastet werden. Zur Anpassung entgegenstehender landesgesetzlicher Regelungen wird gemäß § 7 Abs. 4 F-VG 1948 in Verbindung mit Art. 15 Abs. 6 B-VG eine Frist von sechs Monaten bestimmt.
 
 ## Art. 2 § 13
 <!-- {"label":"Art. 2 § 13","id":"NOR12149205","since":"1984-07-19"} -->
 
 § 13. (Anm.: Art. II) Die Umsätze, welche die im § 2 Abs. 3 angeführten Gesellschaften im Rahmen der ihnen gesetzlich zugewiesenen Aufgaben bewirken, sind insoweit von der Umsatzsteuer befreit, als sie mit der Errichtung, Verwaltung und Erhaltung von Bundesstraßen in Zusammenhang stehen, für deren Benützung kein Entgelt (Maut) zu entrichten ist.
+
+## Art. 2 § 14
+<!-- {"label":"Art. 2 § 14","id":"NOR12157546","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+
+§ 14. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## Art. 2 § 15
+<!-- {"label":"Art. 2 § 15","id":"NOR12157547","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+
+§ 15. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft sowie die Gesellschaften, an denen die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft beteiligt ist und auf die sie einen bestimmenden Einfluß hat, können sich von der Finanzprokuratur gemäß Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane, rechtlich beraten und vertreten lassen.
+
+## Art. 2 § 16
+<!-- {"label":"Art. 2 § 16","id":"NOR12157548","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+
+§ 16. (Anm.: Art. II) Art. II § 6 Abs. 2 lit. a bis d, Art. III, Art. VI und Art. VII treten mit Kundmachung des Infrastrukturfinanzierungsgesetzes 1997 außer Kraft.
 
 ## Art. 3 § 1
 <!-- {"label":"Art. 3 § 1","id":"NOR12149206","since":"1982-11-01"} -->
@@ -340,17 +354,16 @@ Mauteinhebung an sonstigen Bundesstraßen
 § 4. (Anm.: Art. VIII) Der Bundesminister für wirtschaftliche Angelegenheiten ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, einem Dritten die Errichtung und Erhaltung einzelner Bundesstraßenstrecken gemäß § 1 zu übertragen. Hiefür kann dem Dritten ein von diesem zu erhebendes Benützungsentgelt überlassen werden, soweit dies zur Abdeckung der von diesem getragenen Ausgaben der Errichtung und Erhaltung dieser Bundesstraßenstrecken, einschließlich einer angemessenen Verzinsung, sowie eines angemessenen Zuschlages für Wagnis und Gewinn erforderlich ist.
 
 ## Art. 9 § 1
-<!-- {"label":"Art. 9 § 1","id":"NOR12149233","since":"1991-08-03","amended_by":"BGBl. Nr. 419/1991"} -->
+<!-- {"label":"Art. 9 § 1","id":"NOR12157549","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 Artikel IX
 Inkrafttreten
 Vollziehung
-§ 1. Dieses Bundesgesetz tritt mit 1. November 1982 in Kraft.
+§ 1. Dieses Bundesgesetz tritt mit 1. November 1982 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
 
 ## Art. 9 § 2
-<!-- {"label":"Art. 9 § 2","id":"NOR12149234","since":"1991-08-03","amended_by":"BGBl. Nr. 419/1991"} -->
+<!-- {"label":"Art. 9 § 2","id":"NOR12157550","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
-§ 2. (Anm.: Art. IX) Mit der Vollziehung sind betraut: hinsichtlich des Art. II § 8 Abs. 2 erster Satz der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. II § 2 Abs. 2, §§ 9 und 10 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Art. II der Bundesminister für Finanzen;
-hinsichtlich des Art. IV der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen;
+§ 2. (Anm.: Art. IX) Mit der Vollziehung sind betraut: Hinsichtlich des Art. II §§ 14, 15 und 16 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. II §§ 2 Abs. 2, 9 und 10 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Art. II der Bundesminister für Finanzen, hinsichtlich des Art. IV der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen,
 hinsichtlich des Art. V § 1 der Bundesminister für Finanzen,
-hinsichtlich des Art. V § 2 der Bundesminister für wirtschaftliche Angelegenheiten; hinsichtlich des Art. VI der Bundesminister für Finanzen; hinsichtlich des Artikels VII § 3 Abs. 2 erster Satz der Bundesminister für öffentliche Wirtschaft und Verkehr, hinsichtlich der übrigen Bestimmungen des Artikels VII der Bundesminister für Finanzen.
+hinsichtlich des Art. V § 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. VIII der Bundesminister für wirtschaftliche Angelegenheiten, im übrigen der Bundesminister für Finanzen.
