@@ -65,7 +65,7 @@ Untilgbare Verurteilungen
 § 5. Verurteilungen zu lebenslanger Freiheitsstrafe werden nicht getilgt und schließen auch die Tilgung aller anderen Verurteilungen aus.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12040739","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40017726","since":"2001-07-01","amended_by":"BGBl. I Nr. 44/2001"} -->
 
 Beschränkung der Auskunft
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
@@ -74,7 +74,9 @@ Beschränkung der Auskunft
 - 2. in einem Gnadenverfahren des Verurteilten, das ein gerichtliches Strafverfahren oder eine Verurteilung durch die Strafgerichte betrifft, den damit befaßten Behörden,
 - 3. den Behörden nach § 18 Abs. 2 des Waffengesetzes 1996 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verläßlichkeit,
 - 4. den Sicherheitsbehörden zum Zwecke der Mitwirkung an der Vollziehung der gewerberechtlichen Bestimmungen über Waffengewerbe, Erzeugung von pyrotechnischen Artikeln sowie von Zündmitteln und sonstigen Sprengmitteln, die nicht dem Schieß- und Sprengmittelgesetz unterliegen, und Handel mit diesen Erzeugnissen, Sprengungsunternehmen, Herstellung von Arzneimitteln und Großhandel mit Arzneimitteln, Pfandleiher, Berufsdetektive, Bewachungsgewerbe und Errichtung von Alarmanlagen,
-- 5. den Sicherheitsbehörden zur Durchführung einer Sicherheitsüberprüfung (§ 55 des Sicherheitspolizeigesetzes).
+- 5. den Sicherheitsbehörden zur Durchführung einer Sicherheitsüberprüfung (§ 55 des Sicherheitspolizeigesetzes),
+- 6. den mit Aufgaben der nachrichtendienstlichen Abwehr betrauten militärischen Dienststellen zur Durchführung einer Verlässlichkeitsprüfung (§ 23 des Militärbefugnisgesetzes),
+- 7. den Passbehörden zur Durchführung von Verfahren nach dem Passgesetz 1992.
 (2) Die Beschränkung nach Abs. 1 tritt sofort mit Rechtskraft des Urteils ein, wenn
 - 1. keine strengere Strafe als eine höchstens dreimonatige Freiheitsstrafe verhängt worden ist,
 - 2. die Verurteilung nur wegen Jugendstraftaten erfolgt ist und keine strengere Strafe als eine höchstens sechsmonatige Freiheitsstrafe verhängt worden ist, oder
