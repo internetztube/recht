@@ -26,6 +26,66 @@ language_status: "official"
 1. Die land- und forstwirtschaftlichen Betriebe (§§ 30, 46 und 48 bis 50 des Bewertungsgesetzes 1955). Den land- und forstwirtschaftlichen Betrieben stehen die im § 60 Abs. 1 Z 2 des Bewertungsgesetzes 1955 bezeichneten Betriebsgrundstücke gleich;
 2. die Grundstücke (§ 51 des Bewertungsgesetzes 1955). Den Grundstücken stehen die im § 60 Abs. 1 Z 1 des Bewertungsgesetzes 1955 bezeichneten Betriebsgrundstücke gleich.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12042534","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+§2. Befreiungen.
+Keine Grundsteuer ist zu entrichten für:
+- 1. Grundbesitz
+  - a) des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes, wenn der Grundbesitz vom Eigentümer für einen öffentlichen Dienst oder Gebrauch benutzt wird (§6),
+  - b) der Österreichischen Bundesbahnen, der für ihre Betriebs- oder Verwaltungszwecke benutzt wird. Die Befreiung beschränkt sich bei dem Grundbesitz, der für Betriebszwecke benutzt wird, auf die Hälfte der an sich zu entrichtenden Steuer;
+- 2. Grundbesitz der Österreichischen Gesellschaft vom Roten Kreuz
+und der ihr angeschlossenen Verbände, wenn der Grundbesitz vom Eigentümer für seine Aufgaben benutzt wird;
+- 3. Grundbesitz
+  - a) des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes,
+  - b) einer inländischen Körperschaft, Personenvereinigung oder Vermögensmasse, die nach der Satzung, Stiftung oder sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar mildtätigen oder mildtätigen und gemeinnützigen Zwecken dient,
+wenn der Grundbesitz vom Eigentümer für mildtätige Zwecke benutzt wird;
+- 4. Grundbesitz eines Sportvereines, der von ihm für sportliche
+Zwecke benutzt wird (§7). Nicht begünstigt sind jedoch
+  - a) Sportvereine, deren Aufwendungen erheblich über das zur Durchführung ihrer sportlichen Zwecke erforderliche Maß hinausgehen,
+  - b) Vereine die den Sport gewerbsmäßig betreiben (Berufssport);
+  - 5. a) Grundbesitz, der dem Gottesdienst einer gesetzlich anerkannten Kirche oder Religionsgesellschaft gewidmet ist,
+  - b) Grundbesitz einer gesetzlich anerkannten Kirche oder Religionsgesellschaft oder einer anderen Körperschaft des öffentlichen Rechtes, der von der gesetzlich anerkannten Kirche oder Religionsgesellschaft für Zwecke der Seelsorge oder der religiösen Unterweisung benutzt wird,
+  - c) Grundbesitz einer gesetzlich anerkannten Kirche oder Religionsgesellschaft oder einer anderen Körperschaft des öffentlichen Rechtes, der von der gesetzlich anerkannten Kirche oder Religionsgesellschaft für ihre Verwaltungszwecke benutzt wird;
+  - d) Grundbesitz einer gesetzlich anerkannten Kirche oder Religionsgesellschaft oder einer anderen Körperschaft des öffentlichen Rechtes, der von der gesetzlich anerkannten Kirche oder Religionsgesellschaft als Altenheim benutzt wird, wenn der bestimmungsgemäße Gebrauch der Allgemeinheit freisteht und das Entgelt nicht in der Absicht, Gewinn zu erzielen, gefordert wird;
+- 6. Grundbesitz einer der unter den Z1 bis 5 lit.a genannten
+Körperschaften, Personenvereinigungen, Vermögensmassen oder Verbände, der von einer anderen derartigen Körperschaft, Personenvereinigung, Vermögensmasse oder einem anderen derartigen Verband für ihre nach den Z1 bis 5 begünstigten Zwecke benutzt wird;
+  - 7. a) Grundbesitz, der von einer Gebietskörperschaft oder einer anderen Körperschaft des öffentlichen Rechtes für Zwecke der Wissenschaft, des Unterrichtes oder der Erziehung, insbesondere für Zwecke von Schulen, Erziehungsanstalten, Schülerheimen, Halbinternaten, Tagesschulheimstätten, Lehrlingsheimen, Kindergärten, Kinderheimen, Horten oder Kindertagesstätten benutzt wird und nicht bereits nach den vorstehenden Vorschriften befreit ist. Wird der Grundbesitz nicht vom Eigentümer für die bezeichneten Zwecke benutzt, so tritt Befreiung nur ein, wenn der Eigentümer eine Körperschaft des öffentlichen Rechtes ist,
+  - b) Grundbesitz, der nicht von den unter lit.a genannten Körperschaften für die in lit.a bezeichneten Zwecke benutzt wird, wenn der Bundesminister für Finanzen im Einvernehmen mit dem für das Fachgebiet zuständigen Bundesminister anerkannt hat, daß der Benutzungszweck im öffentlichen Interesse liegt. Lit.a zweiter Satz gilt entsprechend;
+- 8. Grundbesitz, der für Zwecke einer Krankenanstalt gemäß §§1 und 2 des Krankenanstaltengesetzes, BGBl. Nr.1/1957, benutzt wird, wenn die Krankenanstalt gemäß §§34 bis 36 der Bundesabgabenordnung, BGBl. Nr.194/1961, als gemeinnützig anzusehen ist. Z7 lit.a zweiter Satz gilt entsprechend;
+  - 9. a) die dem öffentlichen Verkehr dienenden Straßen, Wege, Plätze, Brücken, künstlichen Wasserläufe, Häfen und Schienenwege, einschließlich der Seitengräben, Böschungen, Schutzstreifen, Schneedämme und der zwischen den Gleisen oder Fahrbahnen liegenden Geländestreifen,
+  - b) den dem Betrieb eines Flughafens des allgemeinen Verkehrs dienenden sowie den für den Flugsicherungdienst benutzten Grundbesitz,
+  - c) die fließenden Gewässer (Ströme und Flüsse einschließlich der Altwasser sowie Bäche), die deren Abfluß regelnden Sammelbecken und die im Eigentum des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes stehenden Seen und Teiche,
+  - d) die im Interesse der Ordnung und Verbesserung der Wasser- und Bodenverhältnisse unterhaltenen Einrichtungen der Gebietskörperschaften, der Wassergenossenschaften und der Wasserverbände sowie sonstige der wasserrechtlichen Bewilligung unterliegende Schutz- und Regulierungswasserbauten (§§41 bis 44 und 73 bis 97 des Wasserrechtsgesetzes1959, BGBl. Nr.215);
+  - e) die Bestattungsplätze;
+- 10. Grundbesitz eines fremden Staates, der für Zwecke von
+Botschaften, Gesandtschaften oder Konsulaten dieses Staates benutzt wird, unter der Voraussetzung der Gegenseitigkeit.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12042535","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+**§ 2a. Befreiung bei Miteigentum**
+(1) Steht der Steuergegenstand im Miteigentum von Körperschaften, Personen, Personenvereinigungen oder Vermögensmassen, die nicht alle als begünstigte Eigentümer im Sinne dieses Bundesgesetzes anzusehen sind, ist der Grundbesitz von der Entrichtung der Grundsteuer nicht zu befreien. Dies gilt auch sinngemäß, wenn andere als die Eigentümer des Grundbesitzes Schuldner der Grundsteuer (§ 9) sind.
+(2) Die Vorschriften des Abs. 1 finden keine Anwendung,
+- 1. wenn das Vorliegen eines begünstigten Eigentümers für die Befreiung von der Grundsteuer nicht Voraussetzung ist, oder
+- 2. bei Vorliegen von Wohnungseigentum nach dem Wohnungseigentumsgesetz BGBl. Nr. 417/1975 i.g.F., hinsichtlich jenes Teiles des Steuergegenstandes, für den das Recht auf ausschließliche Nutzung und alleinige Verfügung eingeräumt wurde und sämtliche Befreiungsvoraussetzungen erfüllt sind.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12042536","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+§3. Steuerpflicht bei Benutzung zu Wohnzwecken.
+(1) Grundbesitz, der Wohnzwecken dient, ist nicht als für einen der nach §2 Z1 bis 8 und Z10 begünstigten Zwecke benutzt anzusehen; dies gilt auch für die zugehörigen Hofräume und Hausgärten. Den begünstigten Zwecken dient jedoch der unter Z1 bis 6 nachstehend bezeichnete Grundbesitz. Demnach ist unter den weiteren Voraussetzungen des §2 keine Grundsteuer zu entrichten für:
+- 1. Die Kasernen und Lagerunterkünfte des Bundesheeres, der Polizei, der Gendarmerie, der Zollwache und der Justizwache einschließlich der Wohnungen, die den kasernenbenutzungspflichtigen Personen zugewiesen sind (Kasernenwohnungen);
+- 2. die Wohnräume in den Heimen der Österreichischen Gesellschaft vom Roten Kreuz und der ihr angeschlossenen Verbände, die für die Aufnahme erholungsbedürftiger oder hilfsbedürftiger Personen bestimmt sind;
+  - 3. a) die Wohnräume der hilfsbedürftigen Personen in den Gebäuden, für die wegen Benutzung für mildtätige Zwecke keine Grundsteuer zu entrichten ist,
+  - b) die Wohnräume jenes Grundbesitzes, der gemäß §2 Z5 lit.d benutzt wird;
+  - 4. a) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß §2 Z7 lit.a benutzt wird,
+  - b) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß §2 Z7 lit.b für die in §2 Z7 lit.a genannten Zwecke benutzt wird, wenn der Bundesminister für Finanzen im Einvernehmen mit dem für das Fachgebiet zuständigen Bundesminister anerkannt hat, daß die Unterbringung der Schüler, Zöglinge, Lehrlinge oder Kinder in den Wohnräumen zur Erfüllung der im §2 Z7 bezeichneten Zwecke notwendig ist. Der besonderen Anerkennung bedarf es ohne Rücksicht darauf, ob hinsichtlich des Grundbesitzes, zu dem die Wohnräume gehören, eine Anerkennung im Sinne des §2 Z7 lit.b ausgesprochen wurde oder nicht;
+- 5. Räume, in denen sich Personen für die Erfüllung der begünstigten
+Zwecke ständig bereithalten müssen (Bereitschaftsräume), wenn sie nicht zugleich die Wohnung des Inhabers darstellen;
+- 6. Grundbesitz eines fremden Staates, der den Wohnzwecken der Beamten und Angestellten der fremden Vertretung dient.
+(2) Gemeinschaftliche Speiseräume und sonstige gemeinschaftliche Aufenthaltsräume sowie Empfangsräume sind den im Abs.1 bezeichneten Räumen gleichzustellen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12042537","since":"1956-01-01"} -->
 
@@ -69,6 +129,17 @@ Die Voraussetzungen für die Steuerbefreiung sind nur dann als erfüllt anzusehe
 - 1. Für land- und forstwirtschaftlich genutzten Grundbesitz, der Lehr- oder Versuchszwecken dient und dessen Fläche 10 Hektar nicht übersteigt. Auch wenn diese Grenze überschritten wird, gilt die Einschränkung des Abs. 1 nicht für Gebäude und Betriebsmittel, die über den zur Bewirtschaftung erforderlichen Bestand hinaus vorhanden sind und unmittelbar für die Lehr- und Versuchszwecke benutzt werden;
 - 2. für Grundbesitz, der unter § 2 Z 9 fällt.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12042542","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+**§ 9. Steuerschuldner.**
+(1) Schuldner der Grundsteuer ist:
+- 1. Der Eigentümer oder, wenn der Steuergegenstand ein grundstücksgleiches Recht ist, der Berechtigte. Dies gilt nicht hinsichtlich jenes Miteigentümers, dessen Anteil am Steuergegenstand gemäß § 2a Abs. 2 Z 2 von der Entrichtung der Grundsteuer befreit ist;
+- 2. wenn die Betriebsmittel oder Gebäude eines land- und forstwirtschaftlichen Betriebes (§ 1 Abs. 2 Z 1) einem anderen als dem Eigentümer des Grund und Bodens gehören, der Eigentümer des Grund und Bodens für den gesamten Betrieb;
+- 3. im Falle des Baurechtes oder des Erbpachtrechtes der Berechtigte für den Grund und Boden und, wenn dieser bebaut ist, auch für die darauf stehenden Gebäude.
+(2) Gehört der Steuergegenstand mehreren, so sind sie Gesamtschuldner.
+(3) Ist der Steuergegenstand bei der Feststellung des Einheitswertes (§ 12) einem anderen als dem Eigentümer (bei grundstücksgleichen Rechten einem anderen als dem Berechtigten) zugerechnet worden, so ist der andere an Stelle des Eigentümers (Berechtigten) Steuerschuldner im Sinne der Abs. 1 und 2.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12042543","since":"1956-01-01"} -->
 
@@ -99,6 +170,36 @@ Für die Besteuerung ist der Einheitswert maßgebend, der nach den Vorschriften 
 **§ 13. Zerlegung der Einheitswerte.**
 (1) Erstreckt sich der Steuergegenstand über mehrere Gemeinden, so ist der auf die einzelne Gemeinde entfallende Teilbetrag des Einheitswertes durch Zerlegung zu ermitteln (Zerlegungsanteil). In den Fällen, in denen der Steuergegenstand in der Gemeinde der Steuer nur mit einem Teil unterliegt, gilt als Zerlegungsanteil dieser Gemeinde nur der Teilbetrag des Einheitswertes, der sich für den in der Gemeinde gelegenen nicht befreiten Teil des Steuergegenstandes ergibt.
 (2) Für die Zerlegung sind die Verhältnisse in dem Feststellungszeitpunkt maßgebend, auf den der Einheitswert festgestellt ist.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12042547","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+§14. Zerlegungsmaßstab für land- und forstwirtschaftliche Betriebe.
+(1) Bei einem land- und forstwirtschaftlichen Betrieb ist der fünfte Teil des Einheitswertes der Gemeinde zuzuweisen, in der sich die Wohn- und Wirtschaftsgebäude befinden (Sitzgemeinde). Liegen die Gebäude in mehreren Gemeinden, so ist der fünfte Teil der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Gebäudebestandes befindet. Ist die Zuweisung des fünften Teiles offenbar unbillig, so ist nach billigem Ermessen ein geringerer oder höherer Betrag für die Gebäude zuzuweisen.
+(2) Der Teil des Einheitswertes, der nach Abzug des für die Wohn- und Wirtschaftsgebäude zugewiesenen Betrages verbleibt, ist auf die Gemeinden nach der Ertragsfähigkeit der in den einzelnen Gemeinden gelegenen Flächen zu zerlegen. Dabei sind die bereits nach Abs.1 berücksichtigten Gebäude einschließlich ihrer Grundfläche und die zugehörigen Hofräume und Hausgärten nicht zu berücksichtigen. Weicht die Ertragsfähigkeit der in den einzelnen Gemeinden gelegenen Flächen nicht wesentlich voneinander ab, so ist die Zerlegung nach dem Verhältnis der in den einzelnen Gemeinden gelegenen Flächen vorzunehmen. Dabei sind die Flächen, auf denen die Gebäude stehen und die zugehörigen Hofräume und Hausgärten nicht zu berücksichtigen.
+(3) Übersteigt der Einheitswert nicht den Betrag von 40000S, so ist er ganz der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Betriebes befindet. Übersteigt der Einheitswert zwar den Betrag von 40000S, würde aber nach den Abs.1 und 2 einer Gemeinde ein Teilbetrag zuzuweisen sein, der nicht mehr als 20000S beträgt, so ist dieser Teilbetrag der Gemeinde zuzuweisen, in der sich die Wohn- und Wirtschaftsgebäude befinden oder, wenn diese in mehreren Gemeinden gelegen sind, jener Gemeinde, in der sich der wertvollste Teil des Gebäudebestandes befindet.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12042548","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+§15. Zerlegungsmaßstab für Grundstücke.
+(1) Bei einem Grundstück ist der Einheitswert auf die beteiligten Gemeinden nach dem Verhältnis zu zerlegen, in dem die Werte der in den einzelnen Gemeinden gelegenen Teile des Grundstückes zueinander stehen.
+(2) Übersteigt der Einheitswert nicht den Betrag von 40000S, so ist er ganz der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Grundstückes befindet. Übersteigt der Einheitswert zwar den Betrag von 40000S, würde aber nach Abs.1 einer Gemeinde ein Teilbetrag zuzuweisen sein, der nicht mehr als 20000S beträgt, so ist dieser Teilbetrag der im Satz 1 bezeichneten Gemeinde zuzuweisen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12042549","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+**§ 16. Zerlegungsmaßstab für besondere Fälle.**
+(1) Haben sich im einzelnen Fall die Gemeinden mit dem Steuerschuldner über die Zerlegung geeinigt, so ist die Zerlegung nach Maßgabe der Einigung vorzunehmen, sofern die Grenzen im § 14 und (oder) im § 15 erreicht werden.
+(2) Ergibt sich aus den Besonderheiten des einzelnen Falles ein Zerlegungsmaßstab, der nach Lage der Verhältnisse leichter anwendbar ist als der in den §§ 14 Abs. 1 und 2 und 15 Abs. 1 vorgesehene Zerlegungsmaßstab und der den tatsächlichen Beteiligungsverhältnissen hinreichend Rechnung trägt, so kann die Zerlegung nach diesem Zerlegungsmaßstab vorgenommen werden.
+(3) Führt die Zerlegung nach dem in den §§ 14 Abs. 1 und 2 und 15 Abs. 1 vorgesehenen Zerlegungsmaßstab im einzelnen Fall zu einem offenbar unbilligen Ergebnis, so kann die Zerlegung nach einem Maßstab vorgenommen werden, der dem tatsächlichen Beteiligungsverhältnis Rechnung trägt.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12042550","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+**§ 17. Zerlegungsverfahren.**
+(1) Für das Zerlegungsverfahren gelten die Vorschriften der Bundesabgabenordnung.
+(2) Den beteiligten Gemeinden ist der Inhalt der Zerlegungsbescheide schriftlich bekanntzugeben. Die Bekanntgabe bedarf nicht der für die Zerlegungsbescheide vorgesehenen Form; sie kann auch listenmäßig erfolgen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12042551","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
@@ -184,6 +285,26 @@ Der Steuermeßbetrag ist nach dem Verhältnis zu zerlegen, in dem die Teile des 
 **§ 28. Festsetzung des Jahresbetrages.**
 Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzung gilt innerhalb des Hauptveranlagungszeitraumes der Grundsteuermeßbeträge auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Steuerbescheid zu erlassen ist.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12042562","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+**§ 28a. Entstehung des Abgabenanspruches**
+(1) Der Abgabenanspruch entsteht mit dem Beginn des Kalenderjahres, für das die Grundsteuer auf Grund eines von der Gemeinde festgesetzten Hebesatzes erhoben werden soll.
+(2) Der Zeitpunkt der Festsetzung und der Fälligkeit der Grundsteuer ist ohne Einfluß auf die Entstehung des Abgabenanspruches.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR12042563","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+
+§28b. Verjährung
+(1) Das Recht, die Grundsteuer festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
+(2) Die Verjährungsfrist beträgt fünf Jahre, im Falle der Hinterziehung zehn Jahre.
+(3) Die Verjährung beginnt mit Ablauf des Jahres, in dem der Abgabenanspruch entstanden ist.
+(4) Die Verjährung wird durch jede zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen von der Abgabenbehörde oder dem für die Festsetzung des Meßbetrages zuständigen Finanzamt unternommene, nach außen erkennbare Amtshandlung unterbrochen. Mit Ablauf des Jahres, in welchem die Unterbrechung eingetreten ist, beginnt die Verjährungsfrist neu zu laufen.
+(5) Die Verjährung ist gehemmt,
+- a) solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist;
+- b) solange die Entscheidung über eine Berufung gegen den Einheitswert- bzw. Grundsteuermeßbescheid oder Grundsteuerbescheid ausgesetzt ist.
+(6) Sind seit der Entstehung des Abgabenanspruches (§28 a) fünfzehn Jahre verstrichen, darf der Abgabenanspruch nicht mehr geltend gemacht werden.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12042564","since":"1975-01-01","amended_by":"BGBl. Nr. 406/1974"} -->
 
@@ -222,8 +343,9 @@ Rechtsvorschriften.
 Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160426","since":"1977-06-23"} -->
+<!-- {"label":"Art. 2","id":"NOR12160425","since":"1980-01-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 320/1977, zu § 20 des Grundsteuergesetzes, BGBl. Nr. 149/1955)**
-Die Bestimmungen des Art. I sind erstmalig auf Feststellungs- und Veranlagungszeitpunkte oder Vorgänge anzuwenden, die nach dem 31. Dezember 1978 liegen oder eintreten.
+**(Anm.: aus BGBl. Nr. 556/1979, zu den §§ 2, 2a, 3, 9, 14, 15, 16, 17, 28a, 28b des Grundsteuergesetzes, BGBl. Nr. 149/1955)**
+(1) Die Bestimmungen des Art. I Z 1 bis 3, 5, 6, 8 und 10 bis 13 sind erstmalig auf Feststellungs- und Veranlagungszeitpunkte oder Vorgänge anzuwenden, die nach dem 31. Dezember 1979 liegen oder eintreten.
+(2) Die Bestimmungen des Art. I Z 4, 7 und 9 sind erstmalig auf Feststellungs- und Veranlagungszeitpunkte oder Vorgänge anzuwenden, die nach dem 31. Dezember 1982 liegen oder eintreten.
