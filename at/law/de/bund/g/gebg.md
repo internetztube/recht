@@ -71,6 +71,13 @@ language_status: "official"
 § 8. (1) Unter dem Ausdruck „Amtlicher Gebrauch“ wird die Verwendung einer Schrift bei einer öffentlichen Behörde, einem Gericht, einem Amt oder einer öffentlichen Kasse zu dem Zwecke, zu dem sie ausgestellt ist, verstanden, gleichgültig, ob sie in Urschrift oder in Abschrift beigebracht wird.
 (2) Die Veranlassung einer amtlichen einfachen oder vidimierten Abschrift oder die Vidimierung einer von der Partei selbst verfaßten Abschrift oder die Überreichung einer Schrift zur amtlichen Aufbewahrung ist kein amtlicher Gebrauch im Sinne des Abs. 1.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12042954","since":"1987-03-01","amended_by":"BGBl. Nr. 290/1986"} -->
+
+§ 9. (1) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 290/1986.)
+(2) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 315/1985 und BGBl. Nr. 491/1985.)
+(3) Das Finanzamt kann zur Sicherung der Einhaltung der Gebührenvorschriften bei Nichtentrichtung oder nicht ordnungsgemäßer Entrichtung der Gebühr unabhängig von einer nach Abs. 1 oder Abs. 2 zu erhebenden Gebührenerhöhung eine Erhöhung bis zum Zweifachen der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist ausschließlich zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte sowie ob eine Gebührenverkürzung (verspätete Anzeige, verspätete Entrichtung) erstmalig oder wiederholt erfolgt ist.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12042955","since":"1957-12-20"} -->
 
