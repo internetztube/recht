@@ -1318,14 +1318,14 @@ Besondere Dienstalterszulage
 (3) Mit dem Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 in der bis 28. Februar 1998 geltenden Fassung zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12113288","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 51","id":"NOR12114568","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Kollegiengeldabgeltung an Universitäten
 § 51. (1) Universitätsprofessoren (§ 154 Z 1 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 1 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
 (2) Der Grundbetrag von 50 500 S gebührt für eine tatsächliche Lehrtätigkeit von acht Semesterstunden (§ 7 Abs. 3 des Universitäts-Studiengesetzes, BGBl. I Nr. 48/1997). Der Grundbetrag erhöht sich jeweils mit 1. Oktober eines Jahres um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
 (3) Für eine über acht Semesterstunden hinausgehende Lehrtätigkeit gebührt ein Zuschlag von 10% des Grundbetrages je Semesterstunde. Die gesamte Kollegiengeldabgeltung darf für Universitätsprofessoren 140% und für Universitätsdozenten 120% des Grundbetrages nicht übersteigen.
 (4) Der Grundbetrag vermindert sich um je 12,5% für jede auf acht fehlende Semesterstunde. Für eine Lehrtätigkeit von weniger als drei Semesterstunden gebührt keine Kollegiengeldabgeltung.
-(5) Lehrveranstaltungen, die gemeinsam mit einem anderen Universitätslehrer (§ 23 Abs. 1 UOG, § 19 Abs. 2 Z 1 lit. a bis e UOG 1993) oder mit einem Lehrbeauftragten abgehalten werden, sind auf die der Berechnung der Kollegiengeldabgeltung zugrundeliegende Anzahl von Semesterstunden anteilig anzurechnen.
+(5) Lehrveranstaltungen, die gemeinsam mit einem anderen Universitätslehrer (§ 23 Abs. 1 UOG, § 19 Abs. 2 Z 1 UOG 1993) abgehalten werden, sind auf die der Berechnung der Kollegiengeldabgeltung zugrundeliegende Anzahl von Semesterstunden anteilig anzurechnen.
 (6) Erfüllt der Universitätsprofessor oder der Universitätsdozent die von ihm übernommene bzw. die ihm übertragene Lehrtätigkeit nicht zur Gänze, so ist die Kollegiengeldabgeltung anteilig zu kürzen.
 (7) Bei ungleicher Verteilung der Lehrveranstaltungen auf die beiden Semester eines Studienjahres ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
 (8) Alle Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Lehrveranstaltungen an einer anderen Universität oder Hochschule künstlerischer Richtung sind in die Berechnung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Hochschule künstlerischer Richtung bestätigt worden ist.
@@ -1563,7 +1563,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (12) Die Dienstzulage eines Leiters, dessen Funktion gemäß § 207k BDG 1979 oder § 26a LDG 1984 oder § 26a LLDG 1985 endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12110175","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 58","id":"NOR12114571","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1588,11 +1588,11 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 - 1. für Abteilungsvorstände an Pädagogischen Akademien und Religionspädagogischen Akademien für den Studiengang für das Lehramt an Hauptschulen, die auch mit der Betreuung eines oder mehrerer anderer Studiengänge oder einer Übungsschule betraut sind,
 - 2. für Abteilungsvorstände an Berufspädagogischen Akademien, die mit der Betreuung einer oder mehrerer anderer Abteilungen betraut sind, und
 - 3. für Abteilungsvorstände für Übungsschulen an Pädagogischen Akademien und Religionspädagogischen Akademien, die mit der Betreuung eines oder mehrerer Studiengänge betraut sind.
-(4) Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 793 S. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Lehrgängen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 1 454 S.
+(4) Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 793 S. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 1 454 S.
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
-- 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Lehrgängen,
+- 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den den Akademien verwandten Lehranstalten mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
-- 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen, Polytechnischen Lehrgängen oder hauswirtschaftlichen Berufsschulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
+- 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen, Polytechnischen Schulen oder hauswirtschaftlichen Berufsschulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 Lehrern, die auf den in Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Verwendungsgruppe L 2b 1 angehören.
 (6) Die im Abs. 5 angeführte Dienstzulage beträgt
@@ -1605,13 +1605,13 @@ Schilling
 ---------------------------------------------------------------------
 L 3 882 1 239 1 762
 L 2b 1 265 370 528
-In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z 1 genannten Fremdsprachlehrern an Polytechnischen Lehrgängen und bei den im Abs. 5 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen um 433 S. In der Verwendungsgruppe L 2b 1 erhöht sich die im ersten Satz angeführte Dienstzulage bei den in Abs. 5 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen um 130 S.
+In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z 1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den im Abs. 5 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen um 433 S. In der Verwendungsgruppe L 2b 1 erhöht sich die im ersten Satz angeführte Dienstzulage bei den in Abs. 5 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen um 130 S.
 (7) Wird ein Lehrer, auf den die Bestimmungen der Abs. 4 bis 6 anzuwenden sind, nur zum Teil in einer den Anspruch auf die Dienstzulage begründenden Verwendung oder in Verwendungen beschäftigt, die den Anspruch auf verschiedene Dienstzulagen begründen, so gebührt die jeweilige Dienstzulage nur im Verhältnis des Beschäftigungsausmaßes in der den Anspruch begründenden Verwendung zur vollen Lehrverpflichtung in dieser Verwendung.
 (8) Lehrern der Verwendungsgruppe L 1 an Übungsschulen der Pädagogischen Akademien und Religionslehrern der Verwendungsgruppe L1 an Übungsschulen der Religionspädagogischen Akademien gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Bezug als Lehrer der Verwendungsgruppe L 1 und dem Bezug, der ihnen gebühren würde, wenn sie in der vor der Ernennung zu Lehrern der Verwendungsgruppe L 1 innegehabten Verwendungsgruppe geblieben wären und als Lehrer an Übungsschulen der Pädagogischen Akademien oder als Religionslehrer an Übungsschulen der Religionspädagogischen Akademien verwendet würden (§ 59a Abs. 4 Z 3 lit. b).
 (9) Die Dienstzulagen nach den Abs. 2 bis 7 und die Ergänzungszulage nach Abs. 8 sind für die Bemessung des Ruhegenusses anrechenbar. Im Falle des Abs. 7 ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12110176","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 59","id":"NOR12114573","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter an Kunsthochschulen (Kunsthochschul-Organisationsgesetz) sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 2 622 S.
@@ -1632,7 +1632,7 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
 (7) Lehrern der Verwendungsgruppen L 3 und L 2b 1, die
 - 1. die im § 58 Abs. 5 Z 3 und 4 angeführte Befähigung aufweisen und
 - 2. auf einem der in diesen Bestimmungen angeführten Arbeitsplätze verwendet werden, ohne auf eine entsprechende Planstelle ernannt zu sein,
-gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß der im § 58 Abs. 6 für die betreffende Verwendungsgruppe vorgesehenen Dienstzulage. Die im § 58 Abs. 6 Satz 2 und 3 vorgesehene Erhöhung kommt dabei nur bei einer Verwendung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen in Betracht. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
+gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß der im § 58 Abs. 6 für die betreffende Verwendungsgruppe vorgesehenen Dienstzulage. Die im § 58 Abs. 6 Satz 2 und 3 vorgesehene Erhöhung kommt dabei nur bei einer Verwendung an Polytechnischen Schulen und an hauswirtschaftlichen Berufsschulen in Betracht. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (8) Kindergärtnerinnen und Horterzieherinnen der Verwendungsgruppe
 L 2b 1 sowie Erziehern der Verwendungsgruppe L 2b 1, die
 - 1. eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher aufweisen und
@@ -1679,7 +1679,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (13) Die Dienstzulagen nach den Abs. 1 bis 12 sind ruhegenußfähig, wenn die Verwendung, die den Anspruch auf die Dienstzulage begründet, mindestens ein Jahr gedauert hat und der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand noch in dieser Verwendung gestanden ist. Bei Lehrern, deren Dienstzulage nach § 58 Abs. 7 zu bemessen ist, ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR12110177","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 59a","id":"NOR12114575","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 882 S,
@@ -1694,10 +1694,10 @@ Diese Dienstzulage gebührt nicht aus Anlaß des Unterrichtes eines oder mehrere
 L 2a 2, die als Besuchsschullehrer an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Religionsunterrichts betraut sind,
 - 2. Klassenlehrern der Verwendungsgruppe L 2b 1 an Volksschulen, die mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2b 1, die als Besuchsschullehrer an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Religionsunterrichts betraut sind,
 - 3. Lehrern der Verwendungsgruppe L 2a 2, die
-  - a) an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts im Umfang des Unterrichts an Übungsschulen betraut sind,
+  - a) an Hauptschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts im Umfang des Unterrichts an Übungsschulen betraut sind,
   - b) als Übungsschullehrer an Pädagogischen Akademien oder als Religionslehrer an Übungsschulen der Religionspädagogischen Akademien verwendet werden,
   - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind,
-- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen oder Polytechnischen Lehrgängen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in den im Rahmen der Hauptschullehrer-Ausbildung vorgesehenenen Gegenständen 'Werkerziehung/Textiler Bereich' und 'Hauswirtschaft' im Umfang des Unterrichts an Übungsschulen betraut sind,
+- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in den im Rahmen der Hauptschullehrer-Ausbildung vorgesehenenen Gegenständen 'Werkerziehung/Textiler Bereich' und 'Hauswirtschaft' im Umfang des Unterrichts an Übungsschulen betraut sind,
 - 5. Lehrern der Verwendungsgruppen
   - a) L 3,
   - b) L 2b 1 und
@@ -1731,10 +1731,9 @@ L 2a 2 L 1
 Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn der Lehrer ununterbrochen durch mindestens zehn Jahre in einer den Anspruch auf diese Dienstzulage begründenden Verwendung gestanden ist und der Anspruch erst in den letzten zwei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand weggefallen ist.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR12110178","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 59b","id":"NOR12114577","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-§ 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt den Lehrern für die Dauer einer der
-nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
+§ 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
   - a) 628 S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
   - b) 781 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
@@ -1745,11 +1744,11 @@ nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
   - c) 781 S, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf,
   - d) 939 S, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf
 Schülergruppen zu koordinieren haben,
-- 3. Leiter einer Hauptschule, einer Sonderschule, die nach dem Lehrplan einer Hauptschule geführt wird, und eines als selbständige Schule geführten Polytechnischen Lehrganges sowie Lehrer, die mit der Leitung einer solchen Schule betraut sind,
+- 3. Leiter einer Hauptschule, einer Sonderschule, die nach dem Lehrplan einer Hauptschule geführt wird, und einer als selbständige Schule geführten Polytechnischen Schule sowie Lehrer, die mit der Leitung einer solchen Schule betraut sind,
   - a) 628 S, wenn an der betreffenden Schule in weniger als 60 Schülergruppen,
   - b) 781 S, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
 leistungsdifferenzierter Unterricht erteilt wird,
-- 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossenem Polytechnischen Lehrgang und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 314 S.
+- 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossener Polytechnischer Schule und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 314 S.
 Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht.
 (2) An Berufsschulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
@@ -1832,22 +1831,22 @@ bezogen hat. Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anre
 § 59e. Von den Dienstzulagen nach den §§ 59 bis 59d sowie von dem diesen Dienstzulagen entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12110179","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 60","id":"NOR12114581","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
-  - a) Haupt-, Sonder- oder Berufsschullehrer oder Lehrer an Polytechnischen Lehrgängen,
-  - b) Religionslehrer an Haupt-, Sonder- oder Berufsschulen oder an Polytechnischen Lehrgängen oder
-  - c) Lehrer für Fremdsprachen an Haupt- oder Sonderschulen oder an Polytechnischen Lehrgängen
+  - a) Haupt-, Sonder- oder Berufsschullehrer oder Lehrer an Polytechnischen Schulen,
+  - b) Religionslehrer an Haupt-, Sonder- oder Berufsschulen oder an Polytechnischen Schulen oder
+  - c) Lehrer für Fremdsprachen an Haupt- oder Sonderschulen oder an Polytechnischen Schulen
 der Verwendungsgruppe L 2a 2 vorgesehenen Arbeitsplatz verwendet werden,
 - 2. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 2 zu erfüllen, auf einem für
   - a) Haupt- oder Sonderschullehrer,
   - b) Religionslehrer an Haupt- oder Sonderschulen oder
-  - c) Lehrer für Fremdsprachen an Haupt- oder Sonderschulen oder an Polytechnischen Lehrgängen
+  - c) Lehrer für Fremdsprachen an Haupt- oder Sonderschulen oder an Polytechnischen Schulen
 vorgesehenen Arbeitsplatz verwendet werden,
 - 3. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für
-  - a) Berufsschullehrer oder Lehrer an Polytechnischen Lehrgängen oder
-  - b) Religionslehrer an Berufsschulen oder an Polytechnischen Lehrgängen
+  - a) Berufsschullehrer oder Lehrer an Polytechnischen Schulen oder
+  - b) Religionslehrer an Berufsschulen oder an Polytechnischen Schulen
 vorgesehenen Arbeitsplatz verwendet werden,
 gebührt für die Dauer dieser Verwendung eine Dienstzulage. Sie
 beträgt
@@ -1860,12 +1859,12 @@ Schilling
 1 und 2 793 916
 3 1 454 1 454
 Die Dienstzulage beträgt jedoch höchstens den Unterschied zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 (Z 1), der Verwendungsgruppe L 2b 2 (Z 2) oder der Verwendungsgruppe L 2b 3 (Z 3) in der gleichen Gehaltsstufe. § 58 Abs. 7 gilt sinngemäß.
-(2) Lehrern der Verwendungsgruppe L 2b 2, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz an einem Polytechnischen Lehrgang oder an einer Berufsschule verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe des Unterschiedes zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2b 3 in der gleichen Gehaltsstufe; dies gilt sinngemäß auch dann, wenn ein Lehrer der Verwendungsgruppe L 2b 1, der die bis zum 31. Dezember 1977 geltenden Erfordernisse für eine Anstellung in der Verwendungsgruppe L 2b 2, nicht aber für eine Anstellung in der Verwendungsgruppe L 2b 3 erfüllt, auf einem für Lehrer der Verwendungsgruppe L 2b 3 vorgesehenen Arbeitsplatz an einem Polytechnischen Lehrgang oder an einer Berufsschule verwendet wird; § 58 Abs. 7 gilt sinngemäß.
+(2) Lehrern der Verwendungsgruppe L 2b 2, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz an einer Polytechnischen Schule oder an einer Berufsschule verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe des Unterschiedes zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2b 3 in der gleichen Gehaltsstufe; dies gilt sinngemäß auch dann, wenn ein Lehrer der Verwendungsgruppe L 2b 1, der die bis zum 31. Dezember 1977 geltenden Erfordernisse für eine Anstellung in der Verwendungsgruppe L 2b 2, nicht aber für eine Anstellung in der Verwendungsgruppe L 2b 3 erfüllt, auf einem für Lehrer der Verwendungsgruppe L 2b 3 vorgesehenen Arbeitsplatz an einer Polytechnischen Schule oder an einer Berufsschule verwendet wird; § 58 Abs. 7 gilt sinngemäß.
 (3) Für die Dauer der betreffenden Verwendung gebührt
 - 1. Lehrern der Verwendungsgruppe L 3, die - ohne die im § 58 Abs. 5 Z 3 oder 4 angeführten Befähigungen aufzuweisen - in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden und
 - 2. Religionslehrern der Verwendungsgruppe L 3, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden,
-eine Dienstzulage von 521 S. Sie erhöht sich bei den an Polytechnischen Lehrgängen verwendeten Lehrern um 433 S. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
-(4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 157 S und die für die Verwendung an Polytechnischen Lehrgängen vorgesehene Erhöhung der Dienstzulage 130 S beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
+eine Dienstzulage von 521 S. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 433 S. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
+(4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 157 S und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 130 S beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
 (6) Lehrern, auf die § 59a Abs. 4 nur deswegen nicht anzuwenden ist, weil sie mit der Erteilung des in dieser Bestimmung angeführten Unterrichtes nicht ganzjährig, sondern nur während eines Semesters betraut sind, gebührt für die Dauer der Erteilung dieses Unterrichtes eine Dienstzulage nach der entsprechenden Bestimmung des § 59a Abs. 5 und Abs. 5a Z 1 und 2.
 (7) Die Dienstzulage nach Abs. 6 gebührt,
@@ -4655,7 +4654,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12115492","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 161","id":"NOR12114612","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4810,6 +4809,20 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
 - 3. § 13 Abs. 12 bis 15, § 22 Abs. 12 und die §§ 61 und 63a samt Überschriften mit 1. September 1998,
 - 4. § 22 Abs. 2 bis 5, § 40a Abs. 1, § 57 Abs. 7, 9 und 11, die §§ 59c bis 59e, § 60a Abs. 1, § 81 Abs. 1, § 98 Abs. 1, § 113c samt Überschrift, § 113d, § 130, § 143 Abs. 1 und § 152 Abs. 1 sowie die Aufhebung der §§ 32 und 33 samt Überschriften, des § 36 Abs. 3 und 4, der bisherigen Abs. 7 und 11 des § 57, des § 58 Abs. 9, des § 59 Abs. 13, des § 59a Abs. 6, des § 88 samt Überschrift, des § 94 Abs. 3 und 4 und des § 142 Abs. 4 mit 1. Jänner 2003.
 § 13 Abs. 12 bis 15 und § 22 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit Ablauf des 31. August 2013 außer Kraft.
+(29) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
+- 1. § 93 Abs. 9 und 10 mit 1. Jänner 1995,
+- 2. § 67 und § 128 Abs. 3 mit 15. Februar 1997,
+- 3. § 13 Abs. 9a und § 22 Abs. 6a mit 1. Juli 1997,
+- 3a. § 13 Abs. 9b und § 22 Abs. 7, 8a und 9 mit 1. August 1997,
+- 4. § 99 Z 1 lit. a und Z 2 lit. a, § 100 Abs. 3 Z 2, § 123 Abs. 1, § 124 Abs. 1 und § 131 Abs. 3 Z 1 lit. a und Z 2 lit. a mit 1. September 1997,
+- 5. § 12a Abs. 2 Z 3, § 51a Abs. 1 und § 52 Abs. 3a mit 1. Oktober 1997,
+- 6. § 30 Abs. 3a, § 31 Abs. 3 Z 1, § 64b samt Überschrift, § 74 Abs. 3a, § 83a Abs. 1a und Abs. 4, § 87 Abs. 3 Z 1, § 91 Abs. 3a, § 103 Abs. 1 und 5, § 105 Abs. 2, Abs. 3 Z 2 und Abs. 4 und § 113b Abs. 1 Z 4 sowie die Aufhebung des § 118 Abs. 9 bis 11 und des § 138 Abs. 3 bis 5 mit 1. Jänner 1998,
+- 7. § 24a Abs. 4, 4a und 5 in der Fassung des Art. II Z 15, die §§ 112c bis 112e in der Fassung des Art. II Z 45, 46, 48, 50 lit. a, 51 lit. a und 52 (Anm.: richtig: Z 46, 47, 49, 51 lit. a, 52 lit. a und 53) und § 112g mit 1. April 1998,
+  - 8. a) § 13 Abs. 10 und 11, § 16 Abs. 5 bis 8, § 16a Abs. 5, § 17 Abs. 5, § 21 Abs. 6, § 40a Abs. 1, § 112f und § 113 Überschrift und Abs. 1 und 2 und
+  - b) § 24a Abs. 3 bis 7 in der Fassung des Art. II Z 16, § 112c Abs. 1 in der Fassung des Art. II Z 47 (Anm.: richtig: Z 48), § 112c Abs. 4 in der Fassung des Art. II Z 49 (Anm.: richtig: Z 50), § 112d in der Fassung des Art. II Z 50 (Anm.: richtig: Z 51) lit. b, § 112e Abs. 2 in der Fassung des Art. II Z 51 (Anm.: richtig: Z 52) lit. b und § 112e Abs. 5 in der Fassung des Art. II Z 53 (Anm.: richtig: Z 54) mit 1. Juli 1998,
+- 9. § 13 Abs. 12, § 59b Abs. 6 in der Fassung des Art. II Z 25a und § 61 Abs. 6 mit 1. September 1998,
+- 10. § 59b Abs. 6 in der Fassung des Art. II Z 25b, § 59e, § 71a Abs. 2, § 113c und die Aufhebung des § 64b samt Überschrift, des § 71 Abs. 3 und des § 71a Abs. 3 mit 1. Jänner 2003.
+§ 112g tritt mit Ablauf des 31. März 2005 außer Kraft.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
