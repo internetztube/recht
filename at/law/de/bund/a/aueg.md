@@ -303,7 +303,7 @@ des Betriebes zulässig ist;
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40023832","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40029995","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
 
 **Inkrafttreten**
 § 23. (1) Dieses Bundesgesetz tritt mit 1. Juli 1988 in Kraft.
@@ -312,6 +312,7 @@ des Betriebes zulässig ist;
 (4) Die §§ 1, 10a, 12a, 13, 16a und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Oktober 1999 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 30. September 1999 ereignen.
 (5) § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft.
 (6) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(7) Die §§ 6, 13, 15, 17, 19, 20 und 21 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12103832","since":"1988-07-01"} -->
