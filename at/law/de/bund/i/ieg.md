@@ -112,19 +112,20 @@ Zuständigkeit für Sicherungsmaßnahmen
 (5) Der Bundesminister für Justiz hat das Vorrecht mit Verordnung zu entziehen, wenn die Voraussetzungen wegfallen, unter denen es erteilt worden ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12039542","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40030033","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 Bevorrechtung einer Schuldnerberatungsstelle
 § 12. (1) Der Bundesminister für Justiz hat eine Schuldnerberatungsstelle auf Antrag mit Bescheid zu bevorrechten, wenn diese
 - 1. nicht auf Gewinn gerichtet ist,
-- 2. verläßlich ist,
-- 3. im Geschäftsjahr durchschnittlich mindestens drei Mitarbeiter ganztägig beschäftigt,
-- 4. über eine zeitgemäße technische Ausstattung verfügt und
-- 5. sich seit mindestens zwei Jahren auf dem Gebiet der Schuldnerberatung erfolgreich betätigt.
+- 2. die Beratung unentgeltlich anbietet,
+- 3. verlässlich ist,
+- 4. im Geschäftsjahr durchschnittlich mindestens drei Schuldnerberater ganztägig beschäftigt,
+- 5. über eine an den Erfordernissen eines zeitgemäßen Qualitätsmanagements ausgerichtete Organisation verfügt und
+- 6. sich seit mindestens zwei Jahren auf dem Gebiet der Schuldnerberatung erfolgreich betätigt.
 Vor der Entscheidung ist eine Stellungnahme des Dachverbands der Schuldnerberatungsstellen einzuholen.
 (2) Das Vorrecht erlischt mit der Auflösung der Schuldnerberatungsstelle. Der Bundesminister für Justiz hat das Erlöschen mit Bescheid festzustellen.
-(3) Der Bundesminister für Justiz hat das Vorrecht mit Bescheid zu entziehen, wenn die Voraussetzungen wegfallen, unter denen es erteilt worden ist.
-(4) Der Bundesminister für Justiz hat die Erteilung, die Entziehung oder das Erlöschen des Vorrechts unverzüglich im „Amtsblatt der Österreichischen Justizverwaltung'' kundzumachen.
+(3) Der Bundesminister für Justiz hat das Vorrecht mit Bescheid zu entziehen, wenn die Voraussetzungen wegfallen, unter denen es erteilt worden ist. Der Dachverband der Schuldnerberatungsstellen hat dem Bundesminister für Justiz über den Wegfall der Voraussetzungen nach Abs. 1 zu berichten.
+(4) Der Bundesminister für Justiz hat die Erteilung, die Entziehung oder das Erlöschen des Vorrechts unverzüglich im „Amtsblatt der Österreichischen Justizverwaltung” kundzumachen.
 (5) Die Erteilung, die Entziehung und das Erlöschen des Vorrechts werden mit dem Ablauf des Tages der Kundmachung wirksam.
 
 ## § 13
@@ -150,10 +151,37 @@ Vor der Entscheidung ist eine Stellungnahme des Dachverbands der Schuldnerberatu
 (4) Die Einsicht ist für die ein Ausgleichsverfahren betreffenden Eintragungen erst dann nicht mehr zu gewähren, wenn die Frist auch für den Anschlußkonkurs abgelaufen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12039544","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40030035","since":"2002-07-01"} -->
+
+**Insolvenzverwalterliste**
+§15. (1) Die Insolvenzverwalterliste hat Textfelder für folgende Angaben zu enthalten:
+- 1. Name, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse;
+- 2. Ausbildung;
+- 3. berufliche Laufbahn;
+- 4. eingetragen in eine Berufsliste (seit wann) oder Art der Berufserfahrung (seit wann);
+- 5. besondere Fachkenntnisse (in wirtschaftlichen Belangen);
+- 6. besondere Branchenkenntnisse;
+- 7. Infrastruktur
+  - a) Gesamtzahl der Mitarbeiter,
+  - b) Zahl der Mitarbeiter mit Insolvenzpraxis,
+  - c) Zahl der Mitarbeiter mit juristischer Ausbildung,
+  - d) Zahl der Mitarbeiter mit betriebswirtschaftlicher Ausbildung,
+  - e) EDV-Insolvenzprogramm,
+  - f) Haftpflichtversicherung als Insolvenzverwalter;
+- 8. Erfahrung als Insolvenzverwalter (insbesondere Anzahl der Bestellungen sowie Umsatz, Mitarbeiteranzahl und Fortbetriebsdauer der Unternehmen im Konkurs);
+- 9. angestrebter örtlicher Tätigkeitsbereich;
+- 10. bei juristischen Personen
+  - a) Vertretung bei Ausübung der Insolvenzverwaltung samt Angaben nach Z1 bis 6,
+  - b) Gesellschafter und wirtschaftlich Beteiligte.
+(2) Die Insolvenzverwalterliste ist als allgemein zugängliche Datenbank vom Oberlandesgericht Linz für ganz Österreich zu führen.
+(3) Die an der Masse- und Ausgleichsverwaltung interessierten Personen haben sich selbst in die Insolvenzverwalterliste einzutragen. Sie können die Angaben auch jederzeit selbst ändern.
+(4) §89j Abs.5 GOG ist anzuwenden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40030034","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 Schlußbestimmung.
-§ 15. (1) Diese Kaiserliche Verordnung tritt am 1. Jänner 1915 in Wirksamkeit.
+§ 16. (1) Diese Kaiserliche Verordnung tritt am 1. Jänner 1915 in Wirksamkeit.
 (2) Mit dem Vollzuge ist Mein Justizminister im Einvernehmen mit den übrigen beteiligten Ministern beauftragt.
 
 ## Art. 11 § 3
