@@ -12,6 +12,45 @@ language_status: "official"
 
 # Rechtsanwaltsordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40012427","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+
+Rechtsanwaltsordnung.
+I. Abschnitt.
+Erfordernisse zur Ausübung der Rechtsanwaltschaft.
+§. 1. (1) Zur Ausübung der Rechtsanwaltschaft in (Anm.: jetzt: Republik Österreich) bedarf es keiner behördlichen Ernennung, sondern lediglich der Nachweisung der Erfüllung der nachfolgenden Erfordernisse und der Eintragung in die Liste der Rechtsanwälte. (§§ 5 und 5a)
+(2) Diese Erfordernisse sind:
+- a) (Anm.: jetzt: die österreichische Staatsbürgerschaft);
+- b) die Eigenberechtigung;
+- c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien sowie der nach Ablegung der vorgeschriebenen strengen Prüfungen an einer in der Republik Österreich befindlichen Universität erlangte akademische Grad eines Doktors der Rechte oder die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften;
+- d) die praktische Verwendung in der gesetzlichen Art und Dauer;
+- e) die mit Erfolg zurückgelegte Rechtsanwaltsprüfung;
+- f) die Teilnahme an den nach den Richtlinien für die Ausbildung von Rechtsanwaltsanwärtern erforderlichen Ausbildungsveranstaltungen im Ausmaß von höchstens 36 Halbtagen;
+- g) der Abschluß einer Haftpflichtversicherung nach § 21a.
+(3) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum ist der österreichischen Staatsbürgerschaft gleichzuhalten.
+
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40012428","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+
+§ 1a. (1) Die Ausübung der Rechtsanwaltschaft ist auch in der Rechtsform der Gesellschaft bürgerlichen Rechts, der eingetragenen Erwerbsgesellschaft (Rechtsanwalts-Partnerschaft) und der Gesellschaft mit beschränkter Haftung zulässig. Sie bedarf der Eintragung in die Liste der Rechtsanwalts-Gesellschaften bei der Rechtsanwaltskammer, in deren Sprengel die Gesellschaft ihren Kanzleisitz hat.
+(2) Die beabsichtigte Errichtung der Gesellschaft ist unter Verwendung eines vom Österreichischen Rechtsanwaltskammertag aufzulegenden Formblatts beim Ausschuß der zuständigen Rechtsanwaltskammer anzumelden. Die Anmeldung hat zu enthalten:
+- 1. die Art der Gesellschaft und die Gesellschaftsbezeichnung, die einen Hinweis auf die Ausübung der Rechtsanwaltschaft zu enthalten hat, bei einer Rechtsanwalts-Partnerschaft und einer Gesellschaft mit beschränkter Haftung die Firma (§ 6 EGG;
+§ 1b);
+- 2. Namen, Anschriften, Kanzleisitze und Berufsbezeichnungen der zur Vertretung und Geschäftsführung berechtigten Gesellschafter sowie Namen und Anschriften der übrigen Gesellschafter; § 12 Abs. 1 EuRAG, BGBl. I Nr. 27/2000, gilt sinngemäß;
+- 3. den Kanzleisitz der Gesellschaft;
+- 4. alle weiteren Angaben, aus denen hervorgeht, daß die Erfordernisse der §§ 21a und 21c erfüllt sind;
+- 5. die Erklärung aller Rechtsanwalts-Gesellschafter, daß sie in Kenntnis ihrer disziplinären Verantwortung die Richtigkeit der Anmeldung bestätigen.
+(3) Jede Änderung der nach Abs. 2 in der Anmeldung anzuführenden Umstände ist unverzüglich unter Verwendung des Formblatts nach Abs. 2 mit einer entsprechenden Erklärung nach Abs. 2 Z 5 beim Ausschuß der Rechtsanwaltskammer anzumelden.
+(4) Die Eintragung in die Liste ist vom Ausschuß zu verweigern oder zu streichen, wenn sich herausstellt, daß die Erfordernisse der §§ 21a oder 21c nicht oder nicht mehr vorliegen. § 5 Abs. 2 zweiter Satz und § 5a sind sinngemäß anzuwenden.
+(5) Zur Eintragung einer Rechtsanwalts-Partnerschaft und einer Rechtsanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung in das Firmenbuch bedarf es der Vorlage der Erklärung der zuständigen Rechtsanwaltskammer, daß die Eintragung in die Liste der Rechtsanwalts-Gesellschaften nicht verweigert werden wird. Die Eintragung in das Firmenbuch ist Voraussetzung für die Eintragung in die Liste der Rechtsanwalts-Gesellschaften. Sie ist dem Ausschuß der zuständigen Rechtsanwaltskammer nachzuweisen.
+(6) Die Rechtsanwälte betreffenden Vorschriften gelten sinngemäß auch für Rechtsanwalts-Gesellschaften.
+
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40012429","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+
+§ 1b. (1) Die Firma oder die Bezeichnung einer Rechtsanwalts-Gesellschaft darf nur die Namen eines oder mehrerer der folgenden Personen enthalten: eines Gesellschafters, der Rechtsanwalt im Sinn des § 21c Z 1 lit. a ist, oder eines ehemaligen Rechtsanwalts, der auf die Rechtsanwaltschaft verzichtet hat und im Zeitpunkt der Verzichtleistung Gesellschafter war oder dessen als Rechtsanwalts-Gesellschaft oder Einzelunternehmen geführte Kanzlei von der Gesellschaft fortgeführt wird. Die Namen anderer Personen dürfen in die Firma nicht aufgenommen werden. § 12 Abs. 1 EuRAG, BGBl. I Nr. 27/2000, gilt sinngemäß. Als Sachbestandteil ist nur ein Hinweis auf die Ausübung der Rechtsanwaltschaft aufzunehmen.
+(2) Die Bezeichnung des Rechtsanwaltsunternehmens, das in Form einer Rechtsanwalts-Partnerschaft oder einer Gesellschaft mit beschränkter Haftung fortgesetzt wird, darf - jedoch nur mit einem die neue Rechtsform andeutenden Zusatz - weitergeführt werden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40012430","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
@@ -186,16 +225,53 @@ Rechte und Pflichten der Rechtsanwälte.
 
 § 21b. Der Rechtsanwalt hat für eine umfassende Ausbildung des Rechtsanwaltsanwärters entsprechend dem Berufsbild des Rechtsanwalts Sorge zu tragen und ihn dementsprechend hauptberuflich zu verwenden.
 
+## § 21c
+<!-- {"label":"§ 21c","id":"NOR40012456","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+
+§ 21c. Bei Gesellschaften zur Ausübung der Rechtsanwaltschaft müssen jederzeit folgende Erfordernisse erfüllt sein:
+- 1. Gesellschafter dürfen nur sein
+  - a) inländische Rechtsanwälte und Rechtsanwälte im Sinn der Anlage zum EuRAG, BGBl. I Nr. 27/2000,
+  - b) Ehegatten und Kinder eines der Gesellschaft angehörenden Rechtsanwalts,
+  - c) ehemalige Rechtsanwälte, die auf die Rechtsanwaltschaft verzichtet haben und die im Zeitpunkt der Verzichtleistung Gesellschafter waren oder deren Kanzlei von der Gesellschaft fortgeführt wird,
+  - d) die Witwe (der Witwer) und Kinder eines verstorbenen Rechtsanwalts, wenn dieser bei seinem Ableben Gesellschafter war oder wenn die Witwe (der Witwer) oder die Kinder die Gesellschaft mit einem Rechtsanwalt zur Fortführung der Kanzlei eingehen,
+  - e) von einem oder mehreren Gesellschaftern errichtete österreichische Privatstiftungen, deren ausschließlicher Stiftungszweck die Unterstützung der in den lit. a bis d genannten Personen ist.
+- 2. Rechtsanwälte dürfen der Gesellschaft nur als persönlich
+haftende Gesellschafter oder bei Gesellschaften mit beschränkter Haftung als zur Vertretung und Geschäftsführung befugte Gesellschafter angehören. Rechtsanwälte, die die Rechtsanwaltschaft gemäß § 20 lit. a vorübergehend nicht ausüben, sowie die in der Z 1 lit. b bis e genannten Gesellschafter dürfen der Gesellschaft nur als Kommanditisten, als Gesellschafter ohne Vertretungs- und Geschäftsführungsbefugnis oder nach Art eines stillen Gesellschafters angehören. Andere Personen als Gesellschafter dürfen am Umsatz oder Gewinn der Gesellschaft nicht beteiligt sein.
+- 3. Die vorläufige Einstellung oder Untersagung der Ausübung der Rechtsanwaltschaft hindert nicht die Zugehörigkeit zur Gesellschaft, wohl aber die Vertretung und Geschäftsführung.
+- 4. Ehegatten (Z 1 lit. b) können der Gesellschaft nur für die Dauer der Ehe, Kinder (Z 1 lit. b und d) nur bis zur Vollendung des 35. Lebensjahres sowie darüber hinaus, solange sie sich auf die Erlangung der Rechtsanwaltschaft vorbereiten, angehören.
+- 5. Alle Gesellschafter müssen ihre Rechte im eigenen Namen und für
+eigene Rechnung innehaben; die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig.
+- 6. Die Tätigkeit der Gesellschaft muß auf die Ausübung der Rechtsanwaltschaft einschließlich der erforderlichen Hilfstätigkeiten und der Verwaltung des Gesellschaftsvermögens beschränkt sein.
+- 7. Am Sitz der Gesellschaft muß zumindest ein Rechtsanwalts-Gesellschafter seinen Kanzleisitz haben. Für die Errichtung von Zweigniederlassungen gilt § 7a sinngemäß.
+- 8. Rechtsanwälte dürfen keinem weiteren beruflichen
+Zusammenschluss in Österreich angehören. Der Gesellschaftsvertrag kann jedoch vorsehen, dass ein Rechtsanwalt die Rechtsanwaltschaft auch außerhalb der Gesellschaft ausüben darf. Die Beteiligung von Rechtsanwalts-Gesellschaften an anderen Zusammenschlüssen zur gemeinschaftlichen Berufsausübung in Österreich ist unzulässig.
+- 9. Alle der Gesellschaft angehörenden Rechtsanwälte müssen allein
+zur Vertretung und zur Geschäftsführung befugt sein. Sie können die Vertretung und Geschäftsführung jedoch nur im Rahmen ihrer eigenen beruflichen Befugnisse ausüben. Alle anderen Gesellschafter müssen von der Vertretung und Geschäftsführung ausgeschlossen sein.
+- 9a. In einer Rechtsanwalts-Gesellschaft in Form einer Gesellschaft
+mit beschränkter Haftung dürfen andere Personen als Rechtsanwalts-Gesellschafter nicht zum Geschäftsführer bestellt werden. Prokura darf nicht erteilt werden.
+- 10. Am Kapital der Gesellschaft muss Rechtsanwälten die Mehrheit
+und bei der Willensbildung ein bestimmender Einfluss zukommen. Die Ausübung des Mandats durch den der Gesellschaft angehörenden Rechtsanwalt darf nicht an eine Weisung oder eine Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
+
 ## § 21d
 <!-- {"label":"§ 21d","id":"NOR40012457","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 § 21d. (1) Jeder der Gesellschaft angehörende Rechtsanwalt hat für die Einhaltung der Bestimmungen des § 21 c und der Anmeldungspflicht nach § 1a Abs. 2 und 3 zu sorgen, insbesondere durch eine entsprechende Gestaltung des Gesellschaftsvertrags; er darf auch keine diesen Bestimmungen widersprechende tatsächliche Übung einhalten.
 (2) Er ist für die Erfüllung seiner Berufs- und Standespflichten persönlich verantwortlich; diese Verantwortung kann weder durch den Gesellschaftsvertrag noch durch Beschlüsse der Gesellschafter oder Geschäftsführungsmaßnahmen eingeschränkt oder aufgehoben werden.
 
+## § 21e
+<!-- {"label":"§ 21e","id":"NOR40012458","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+
+§ 21e. Rechtsanwalts-Partnerschaften und Rechtsanwalts-Gesellschaften in Form einer Gesellschaft mit beschränkter Haftung kann Vollmacht erteilt werden. Sie sind durch ihre vertretungsbefugten Gesellschafter im Rahmen der diesen zukommenden beruflichen Befugnisse vertretungsbefugt im Sinn des § 8.
+
 ## § 21f
 <!-- {"label":"§ 21f","id":"NOR40012459","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 § 21f. Zum Liquidator einer aufgelösten Rechtsanwalts-Gesellschaft darf nur ein Rechtsanwalt bestellt werden.
+
+## § 21g
+<!-- {"label":"§ 21g","id":"NOR40012460","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+
+§ 21g. Rechtsanwälte dürfen als Dienstnehmer ein Dienstverhältnis, dessen Gegenstand auch Tätigkeiten umfasst, die zu den befugten Aufgaben des Rechtsanwalts gehören, nur mit einem Rechtsanwalt oder einer Rechtsanwalts-Gesellschaft eingehen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40012461","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -519,6 +595,15 @@ Die unter lit. dd genannte Voraussetzung entfällt, wenn der Ehegatte seit dem Z
 
 § 56a. (1) Für die Leistungen der nach § 45a bestellten Rechtsanwälte gelten § 47 Abs. 1, 3 bis 5 sowie die §§ 55 und 56 sinngemäß mit der Maßgabe, daß in § 47 Abs. 3, in § 55 und in § 56 Abs. 2 an die Stelle des Bundesministers für Justiz der Bundeskanzler tritt.
 (2) Die Länder haben dem Bund zwei Drittel der Pauschalvergütung nach Abs. 1 spätestens zum 31. März des auf das abgelaufene Kalenderjahr folgenden Jahres zu ersetzen. Die Anteile der Länder bestimmen sich nach dem Verhältnis der auf den unabhängigen Verwaltungssenat des jeweiligen Landes entfallenden Bestellungen zur Gesamtzahl dieser Bestellungen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40012498","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+
+VIII. ABSCHNITT
+Strafbestimmungen
+§ 57. (1) Wer die Berufsbezeichnung Rechtsanwalt oder eine der in der Anlage zum EuRAG, BGBl. I Nr. 27/2000, angeführten Anwaltsbezeichnungen unberechtigt führt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 42 000 S zu bestrafen.
+(2) Wer unbefugt eine durch dieses Bundesgesetz den Rechtsanwälten vorbehaltene Tätigkeit gewerbsmäßig anbietet oder ausübt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 84 000 S zu bestrafen. Diese Tat darf nicht auch nach anderen Bestimmungen über die Strafbarkeit der Winkelschreiberei geahndet werden.
+(3) Die vorstehenden Bestimmungen sind nicht anzuwenden, wenn eine der nach Abs. 1 und 2 strafbaren Handlungen zugleich den Tatbestand einer gerichtlich strafbaren Handlung bildet.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40012499","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
