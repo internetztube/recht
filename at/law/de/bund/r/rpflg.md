@@ -177,12 +177,12 @@ language_status: "official"
 - 2. die Festsetzung des Schadens sowie die Auferlegung einer Mutwillensstrafe nach § 54g EO.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12037302","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 17a","id":"NOR12039595","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 **Wirkungskreis in Insolvenzsachen**
 § 17a. (1) Der Wirkungskreis in Insolvenzsachen umfaßt die Geschäfte in Konkurssachen vor dem Bezirksgericht.
 (2) Dem Richter bleiben vorbehalten:
-- 1. Konkursverfahren, in denen die Passiven den Betrag von 1 Million Schilling voraussichtlich übersteigen,
+- 1. Konkursverfahren, in denen die Aktiven den Betrag von 500 000 S voraussichtlich übersteigen,
 - 2. Beschlüsse nach dem § 213 Abs. 2 bis 4 KO,
 - 3. Entscheidungen, inwieweit für eine Forderung ein Stimmrecht zu gewähren ist.
 
