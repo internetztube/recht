@@ -50,18 +50,14 @@ language_status: "official"
 - 4. ISO/R 843 (griechisch - lateinisch)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12062491","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"§ 6","id":"NOR40001612","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
 
-Zu § 10 Abs. 2
-§ 6. (1) Dem Familiennamen sind voranzustellen:
-- 1. die von den österreichischen Universitäten und den österreichischen Hochschulen künstlerischer Richtung verliehenen akademischen Grade und Berufsbezeichnungen (Nachweis durch die Verleihungsurkunde);
-- 2. die im Ausland erworbenen und bis 30. September 1966 gemäß der Verordnung StGBl. Nr. 79/1945 oder nach dem 1. Oktober 1966 gemäß § 40 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, in der Fassung des Bundesgesetzes BGBl. Nr. 332/1981, oder nach dem 1. Oktober 1983 gemäß § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983, durch Bescheid nostrifizierten akademischen Grade (Nachweis durch die ausländische Verleihungsurkunde und den Bescheid einer österreichischen Universität oder einer österreichischen Hochschule künstlerischer Richtung über die Nostrifizierung, soweit diese nicht auf der ausländischen Verleihungsurkunde vermerkt ist);
-- 3. die im Ausland erworbenen akademischen Grade, deren volle Gleichwertigkeit mit einem entsprechenden österreichischen akademischen Grad auf Grund eines zwischenstaatlichen Abkommens mit Bescheid des Bundesministers für Wissenschaft und Forschung bestätigt wurde (Nachweis durch die ausländische Verleihungsurkunde und den Bescheid des Bundesministers für Wissenschaft und Forschung);
-- 4. die bis 30. September 1966 gemäß der Verordnung StGBl. Nr. 82/1945 oder nach dem 1. Oktober 1966 gemäß § 21 Abs. 5 des Allgemeinen Hochschul-Studiengesetzes durch die Anerkennung im Ausland abgelegter Prüfungen erworbenen Standes- und Berufsbezeichnungen oder nach dem 1. Oktober 1983 gemäß den §§ 17 und 49 des Kunsthochschul-Studiengesetzes durch bescheidmäßige Nostrifizierung ausländischer Studienabschlüsse erworbenen Berufsbezeichnungen (Nachweis durch das ausländische Prüfungszeugnis und den Bescheid einer österreichischen Universität oder einer österreichischen Hochschule künstlerischer Richtung über die Anerkennung einer Prüfung und die dadurch erworbene Standes- oder Berufsbezeichnung);
-- 5. ohne vorherige Nostrifizierung oder Bestätigung der Gleichwertigkeit die im Ausland erworbenen akademischen Grade eines österreichischen Universitäts(Hochschul)professors nach § 4 der Verordnung StGBl. Nr. 79/1945 oder nach § 40 Abs. 8 des Allgemeinen Hochschul-Studiengesetzes oder § 49 Abs. 9 des Kunsthochschul-Studiengesetzes;
-- 6. ohne vorherige Nostrifizierung oder Bestätigung der Gleichwertigkeit die im Ausland erworbenen akademischen Grade, soweit sich aus zwischenstaatlichen Abkommen ein Recht auf Führung dieser Grade ergibt (Nachweis durch die Verleihungsurkunde);
-- 7. die vom Bundesminister für wirtschaftliche Angelegenheiten oder vom Bundesminister für Land- und Forstwirtschaft verliehene Standesbezeichnung „Ingenieur'' (Nachweis durch die Verleihungsurkunde).
-(2) Für die Eintragung eines akademischen Grades, einer akademischen Berufsbezeichnung oder einer Standesbezeichnung nach Abs. 1 im Geburtenbuch (Eltern des Kindes) und im Sterbebuch sowie im Buch für Todeserklärungen genügt die Vorlage einer inländischen Personenstandsurkunde, in der der Grad oder die Bezeichnung eingetragen worden ist.
+**Zu §10 Abs.2**
+§6. (1) Jeder von einer anerkannten in- oder ausländischen postsekundären Bildungseinrichtung verliehene akademische Grad ist in der abgekürzten Form, die aus der Verleihungsurkunde hervorgeht, einzutragen (§67 des Universitäts-Studiengesetzes - UniStG, BGBl.I Nr.48/1997, in der geltenden Fassung). Ist in der Verleihungsurkunde keine abgekürzte Form enthalten, so hat die Eintragung in geeigneter abgekürzter Form zu erfolgen.
+(2) Die von österreichischen Universitäten verliehenen Diplom-, Magister- und Doktorgrade (§4 Z7, 7b und 11 UniStG) sowie die akademischen Grade auf Grund von Fachhochschul-Studiengängen (§5 des Fachhochschul-Studiengesetzes - FHStG, BGBl. Nr.340/1993, in der geltenden Fassung) sind vor dem Namen, die in Österreich verliehenen Bakkalaureats- und Master-Grade (§4 Z7a und 19 UniStG) nach dem Namen einzutragen. Ausländische akademische Grade sind je nach Regelung bzw. Praxis im Herkunftsstaat vor oder nach dem Namen einzutragen.
+(3) Wenn ein ausländischer akademischer Grad in Österreich nostrifiziert (§§70 bis 73 UniStG; §6 Z2 FHStG) oder auf Grund eines bilateralen Abkommens voll gleich gestellt wurde, ist ausschließlich der im entsprechenden Bescheid genannte österreichische akademische Grad einzutragen (vgl. §72 Abs.1 UniStG).
+(4) Vor dem Familiennamen einzutragen sind auch die vom Bundesminister für wirtschaftliche Angelegenheiten oder vom Bundesminister für Land- und Forstwirtschaft verliehenen Standesbezeichnungen „Ingenieur” bzw. „Ingenieurin”, „Diplom-HTL-Ingenieur” bzw. „Diplom-HTL-Ingenieurin” und „Diplom-HLFL-Ingenieur” bzw. „Diplom-HLFL-Ingenieurin” (Ingenieurgesetz1990, BGBl. Nr.461, zuletzt geändert durch die Kundmachung BGBl.I Nr.116/1997).
+(5) Für die Eintragung eines akademischen Grades oder einer Standesbezeichnung im Geburtenbuch (Eltern des Kindes) und im Sterbebuch sowie im Buch für Todeserklärungen genügt die Vorlage einer inländischen Personenstandsurkunde, in der der akademische Grad oder die Standesbezeichnung eingetragen worden ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12060810","since":"1984-01-01"} -->
@@ -331,11 +327,11 @@ Zu §§ 42 bis 44
 (2) Sind keine Ehehindernisse festgestellt worden, so hat die Personenstandsbehörde dem Antrag auf Trauung oder Ausstellung des Ehefähigkeitszeugnisses zu einem mit den Verlobten zu vereinbarenden Termin zu entsprechen. Soll die Trauung auf Wunsch der Verlobten erst später stattfinden, so sind sie darauf hinzuweisen, daß bei längerer Verzögerung der Trauung ein neues Ermittlungsverfahren durchgeführt werden muß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12060831","since":"1984-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40001613","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
 
-Zu § 47
-§ 28. (1) Der Standesbeamte hat sich vor der Trauung von der Persönlichkeit der Verlobten und der Zeugen zu überzeugen.
-(2) Die Zeugen müssen mindestens 18 Jahre alt sein, die Sprache, in der die Trauung stattfindet, verstehen und dürfen nicht nach ihrer Körper- oder Geistesbeschaffenheit unvermögend sein, ein Zeugnis abzulegen.
+**Zu §47**
+§28. (1) Der Standesbeamte hat sich vor der Trauung von der Persönlichkeit der Verlobten und der Zeugen zu überzeugen.
+(2) Die Zeugen müssen mindestens 18 Jahre alt sein, die Sprache, in der die Trauung stattfindet, verstehen und dürfen nach ihrer Körper- und Geistesbeschaffenheit nicht unvermögend sein, in Bezug auf diese Trauung ein Zeugnis abzulegen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12065502","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
@@ -393,32 +389,272 @@ Rückseite
 die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR12065209","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 1a","id":"NOR40001614","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
 
 Anlage 1a
 -------------
 Vorderseite
-(Anm.: Anlage 1a (Vorderseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 1a (Vorderseite) nicht darstellbar)
+MUSTER
 Anlage 1a
--------------
-Rückseite
-(Anm.: Anlage 1a (Rückseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+(Rückseite)
+Hinweise für den Anzeigenden
+Die Geburt eines Kindes ist innerhalb einer Woche der nach dem Ort der Geburt zuständigen Personenstandsbehörde anzuzeigen (§ 18 PStG).
+Die Anzeige der Geburt obliegt der Reihe nach:
+- 1. dem Leiter der Krankenanstalt, in der das Kind geboren worden
+ist;
+- 2. dem Arzt oder der Hebamme, die bei der Geburt anwesend waren;
+- 3. dem Vater oder der Mutter, wenn sie dazu innerhalb der
+Anzeigefrist imstande sind;
+- 4. der Behörde oder der Dienststelle der Bundesgendarmerie, die
+Ermittlungen über die Geburt durchführt;
+- 5. sonstigen Personen, die von der Geburt auf Grund eigener
+Wahrnehmungen Kenntnis haben.
+Die Anzeige hat, soweit der Anzeigenpflichtige dazu in der Lage ist, alle Angaben zu enthalten, die für Eintragungen in den Personenstandsbüchern benötigt werden.
+Für die Beurkundung werden benötigt:
+- 1. die Heiratsurkunde der Eltern des ehelichen oder die
+Geburtsurkunde (gegebenenfalls auch Heiratsurkunde) der Mutter
+des unehelichen Kindes; gegebenenfalls der Nachweis der Auflösung
+(Nichtigerklärung) der Ehe;
+- 2. der Nachweis des akademischen Grades (Verleihungsurkunde oder
+inländische Personenstandsurkunde mit akademischem Grad);
+- 3. der Nachweis der Staatsangehörigkeit der Eltern (der Mutter);
+- 4. der Nachweis des Hauptwohnsitzes der Eltern (der Mutter);
+- 5. die Erklärung über die Vornamensgebung;
+- 6. die Geburtsbestätigung, wenn die Anzeige nicht vom Leiter einer
+Krankenanstalt erstattet wird.
+Der Standesbeamte kann die Vorlage weiterer Urkunden und Nachweise verlangen, wenn die allgemein verlangten Urkunden und Nachweise zur ordnungsgemäßen Beurkundung nicht ausreichen.
+(Anm.: Muster (Formular) nicht darstellbar)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12060840","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 2","id":"NOR40001615","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
 
-Anlage 2
---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+MUSTER Anlage 2
+(Vorderseite)
+Anzeige der Totgeburt Hinweis für den Anzeigenden: Bitte nur
+die grauen Felder ausfüllen und die
+Rückseite beachten!
+--------------------------------------------------------------------
+Behörde Code Nummer der Eintragung im Sterbebuch
+---------------------------------------------------------------
+Nummer der Eintragung der anderen Kinder bei Mehrlingsgeburt
+(bei Totgeburt „St” voranstellen)
+--------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------
+Kind Tag, Monat, Jahr, Stunde und Minute, sowie Ort *1) der Geburt
+------------------------
+Geschlecht
+--------------------------------------------------------------------
+Familienname (unterstreichen),
+Vornamen, ggf. akademischer Grad
+---------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------
+Va- Wohnanschrift Religionszugehörigkeit
+ter
+---------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------
+Eintragung der Geburt (Behörde und Nr.)
+--------------------------------------------------------------------
+Familienname (unterstreichen), Vornamen, ggf. akademischer
+Grad
+---------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------
+Mut- Wohnanschrift Religionszugehörigkeit
+ter
+---------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------
+Eintragung der Geburt (Behörde und Nr.)
+---------------------------------------------------------------
+Familienstand der Mutter zum Zeitpunkt
+der Geburt *2) Kind *2)
+o ledig o verheiratet o verwitwet o geschieden o ehelich
+o unehelich
+--------------------------------------------------------------------
+Tag und Ort der Eheschließung sowie Behörde und Nr. der
+Ehe Eintragung
+der
+Mut- ---------------------------------------------------------------
+ter Auflösung (Nichtigerklärung) der Ehe durch *2)
+o Scheidung o Aufhebung o Nichtigerklärung o Tod des Vaters
+o Tod des Ehemannes der Mutter
+---------------------------------------------------------------
+Tag d. Rechtskraft, Gericht und GZ bzw. Tag, Behörde und Nr.
+- d. Eintragung d. Todes
+--------------------------------------------------------------------
+Familienname, Vornamen und Angaben überprüft:
+An- Wohnanschrift sowie
+zei- Identitätsnachweis
+gen- (Bezeichnung und Anschrift (Standesbeamter)
+der der Krankenanstalt)
+Eingetragen am:
+(Datum und Unterschrift) (Standesbeamter)
+--------------------------------------------------------------------
+Staatsangehörigkeit des Vaters (kein Nachweis erforderlich)
+---------------------------------------------------------------
+Staatsangehörigkeit der Mutter (kein Nachweis erforderlich)
+(Rückseite)
+--------------------------------------------------------------------
+o Wir geben o Ich gebe o den (die) Vornamen o keine Vornamen *2)
+.............................................. für das Kind bekannt.
+o Ich versichere, dass der andere Elternteil damit einverstanden
+ist. *2)
+Datum und Unterschrift der Eltern (eines Elternteiles)
+--------------------------------------------------------------------
+Hinweise für den Anzeigenden
+Die Geburt eines totgeborenen Kindes ist spätestens am folgenden Werktag der nach dem Ort der Geburt zuständigen Personenstandsbehörde anzuzeigen (§§ 18 und 27 PStG).
+Die Anzeige der Geburt obliegt der Reihe nach:
+- 1. dem Leiter der Krankenanstalt, in der das Kind geboren worden
+ist;
+- 2. dem Arzt oder der Hebamme, die bei der Geburt anwesend waren;
+- 3. dem Vater oder der Mutter, wenn sie dazu innerhalb der
+Anzeigefrist imstande sind;
+- 4. der Behörde oder der Dienststelle der Bundesgendarmerie, die
+Ermittlungen über die Geburt durchführt;
+- 5. sonstigen Personen, die von der Geburt auf Grund eigener
+Wahrnehmungen Kenntnis haben.
+Die Anzeige hat, soweit der Anzeigenpflichtige dazu in der Lage ist, alle Angaben zu enthalten, die für Eintragungen in den Personenstandsbüchern benötigt werden.
+Für die Beurkundung werden benötigt:
+- 1. die Heiratsurkunde der Eltern des ehelichen oder die
+Geburtsurkunde (gegebenenfalls auch Heiratsurkunde) der Mutter
+des unehelichen Kindes; gegebenenfalls der Nachweis der Auflösung
+(Nichtigerklärung) der Ehe;
+- 2. der Nachweis des akademischen Grades (Verleihungsurkunde oder
+inländische Personenstandsurkunde mit akademischem Grad);
+- 3. der Nachweis des Hauptwohnsitzes der Eltern (der Mutter);
+- 4. die Erklärung über die wunschgemäße Vornamensgebung;
+- 5. die Geburts- und Todesbestätigung, wenn die Anzeige nicht vom
+Leiter einer Krankenanstalt erstattet wird (siehe untenstehendes
+Feld).
+Der Standesbeamte kann die Vorlage weiterer Urkunden und Nachweise verlangen, wenn die allgemein verlangten Urkunden und Nachweise zur ordnungsgemäßen Beurkundung nicht ausreichen.
+--------------------------------------------------------------------
+Geburts- und Todesbestätigung
+Die Todgeburt des auf der Vorderseite dieser Geburtsanzeige näher
+bezeichneten Kindes wird bestätigt.
+(Unterschrift des Arztes/ (Unterschrift des Arztes) *4)
+der Hebamme) *3)
+--------------------------------------------------------------------
+VOM ANZEIGENDEN NICHT AUSZUFÜLLEN!
+--------------------------------------------------------------------
+Erledigungsvermerke
+o Eintragung im Namensverzeichnis (P 5.2 und 5.3 DA). o Mitteilung an das Statistische Zentralamt (§ 17 Abs. 4 PStV). o zum Sammelakt (P 3.1 DA).
+(Datum) (Standesbeamter)
+--------------------------------------------------------------------
+*1) Anschift der Krankenanstalt oder der Wohnung, in der das Kind
+geboren worden ist, sonst möglichst genaue Bezeichnung des Geburtsortes
+*2) Zutreffendes bitte ankreuzen
+*3) Zur Ausstellung der Geburtsbestätigung ist der Arzt oder die
+Hebamme verpflichtet, die bei oder nach der Geburt Beistand
+geleistet haben. Die Bestätigung ist nicht erforderlich, wenn die
+Geburt vom Leiter einer Krankenanstalt angezeigt wird (§ 9 Abs. 4
+PStG).
+*4) Zur Ausstellung der Todesbestätigung ist der Arzt verpflichtet,
+der die Totenbeschau vorgenommen hat. Die Bestätigung ist nicht
+erforderlich, wenn der Tod vom Leiter einer Krankenanstalt
+angezeigt wird (§ 9 Abs. 4 PStG).
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR12064970","since":"1995-01-01","amended_by":"BGBl. Nr. 1071/1994"} -->
+<!-- {"label":"Anl. 2a","id":"NOR40001616","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
 
-Anlage 2a
----------
-(Anm.: Anlage nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+MUSTER Anlage 2a
+(Vorderseite)
+Anzeige der Totgeburt Hinweis für den Anzeigenden: Bitte nur
+die grauen Felder ausfüllen und die
+Rückseite beachten!
+--------------------------------------------------------------------
+Behörde Code Nummer der Eintragung im Sterbebuch
+---------------------------------------------------------------
+Nummer der Eintragung der anderen Kinder bei Mehrlingsgeburt
+(bei Totgeburt „St” voranstellen)
+--------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------
+Kind Tag, Monat, Jahr, Stunde und Minute, sowie Ort *1) der Geburt
+------------------------
+Geschlecht
+--------------------------------------------------------------------
+Familienname (unterstreichen), Vornamen, ggf. akademischer
+Grad
+---------------------------------------------------------------
+Gemeinsamer Familienname
+Va- ---------------------------------------------------------------
+ter Wohnanschrift Religionszugehörigkeit
+---------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------
+Eintragung der Geburt (Behörde und Nr.)
+--------------------------------------------------------------------
+Familienname (unterstreichen), Vornamen, ggf. akademischer
+Grad
+---------------------------------------------------------------
+Gemeinsamer Familienname
+Mut- ---------------------------------------------------------------
+ter Wohnanschrift Religionszugehörigkeit
+---------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------
+Eintragung der Geburt (Behörde und Nr.)
+---------------------------------------------------------------
+Familienstand der Mutter zum Zeitpunkt
+der Geburt *2) Kind *2)
+o ledig o verheiratet o verwitwet o geschieden o ehelich
+o unehelich
+--------------------------------------------------------------------
+Tag und Ort der Eheschließung sowie Behörde und Nr. der
+Ehe Eintragung
+der
+Mut- ---------------------------------------------------------------
+ter Auflösung (Nichtigerklärung) der Ehe durch *2)
+o Scheidung o Aufhebung o Nichtigerklärung o Tod des Vaters
+o Tod des Ehemannes der Mutter
+---------------------------------------------------------------
+Tag d. Rechtskraft, Gericht und GZ bzw. Tag, Behörde und Nr.
+- d. Eintragung d. Todes
+--------------------------------------------------------------------
+Familienname, Vornamen und Angaben überprüft:
+An- Wohnanschrift sowie
+zei- Identitätsnachweis
+gen- (Bezeichnung und Anschrift (Standesbeamter)
+der der Krankenanstalt)
+Eingetragen am:
+(Datum und Unterschrift) (Standesbeamter)
+--------------------------------------------------------------------
+Staatsangehörigkeit des Vaters (kein Nachweis erforderlich)
+---------------------------------------------------------------
+Staatsangehörigkeit der Mutter (kein Nachweis erforderlich)
+(Rückseite)
+(Anm.: Muster (Formular) nicht darstellbar)
+Hinweise für den Anzeigenden
+Die Geburt eines tot geborenen Kindes ist spätestens am folgenden Werktag der nach dem Ort der Geburt zuständigen Personenstandsbehörde anzuzeigen (§§ 18 und 27 PStG).
+Die Anzeige der Geburt obliegt der Reihe nach:
+- 1. dem Leiter der Krankenanstalt, in der das Kind geboren worden
+ist;
+- 2. dem Arzt oder der Hebamme, die bei der Geburt anwesend waren;
+- 3. dem Vater oder der Mutter, wenn sie dazu innerhalb der
+Anzeigefrist imstande sind;
+- 4. der Behörde oder der Dienststelle der Bundesgendarmerie, die
+Ermittlungen über die Geburt durchführt;
+- 5. sonstigen Personen, die von der Geburt auf Grund eigener
+Wahrnehmungen Kenntnis haben.
+Die Anzeige hat, soweit der Anzeigenpflichtige dazu in der Lage ist, alle Angaben zu enthalten, die für Eintragungen in den Personenstandsbüchern benötigt werden.
+Für die Beurkundung einer Totgeburt werden benötigt:
+- 1. die Heiratsurkunde der Eltern des ehelichen oder die
+Geburtsurkunde (gegebenenfalls auch die Heiratsurkunde) der
+Mutter des unehelichen Kindes; gegebenenfalls der Nachweis der
+Auflösung (Nichtigerklärung) der Ehe;
+- 2. der Nachweis des Hauptwohnsitzes der Eltern (der Mutter);
+- 3. die Geburts- und die Todesbestätigung, wenn die Anzeige nicht vom
+Leiter einer Krankenanstalt erstattet wird (siehe unten stehendes
+Feld).
+Der Standesbeamte kann die Vorlage weiterer Urkunden und Nachweise verlangen, wenn die allgemein verlangten Urkunden und Nachweise zur ordnungsgemäßen Beurkundung der Totgeburt nicht ausreichen.
+(Anm.: Muster (Formular) nicht darstellbar)
+--------------------------------------------------------------------
+*1) Anschift der Krankenanstalt oder der Wohnung, in der das Kind geboren worden ist, sonst möglichst genaue Bezeichnung des Geburtsortes
+*2) Zutreffendes bitte ankreuzen
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12065210","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
@@ -816,6 +1052,85 @@ Zeitpunkt und Ort des Todes
 ---------------------------------------------------------------------
 (Tag der Ausstellung) (Standesbeamter)
 ---------------------------------------------------------------------
+
+## Anl. 11b
+<!-- {"label":"Anl. 11b","id":"NOR40001617","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
+
+**MUSTER Anlage 11b**
+REPUBLIK ÖSTERREICH
+Land
+Behörde
+Nummer der Eintragung
+**URKUNDE**
+gemäß §35 Abs.1 PStG
+--------------------------------------------------------------------
+Vornamen
+--------------------------------------------------------------------
+Zeitpunkt und Ort der Totgeburt
+--------------------------------------------------------------------
+Geschlecht
+--------------------------------------------------------------------
+VATER
+--------------------------------------------------------------------
+Familienname
+--------------------------------------------------------------------
+Gemeinsamer Familienname
+--------------------------------------------------------------------
+Vornamen
+--------------------------------------------------------------------
+Wohnort
+--------------------------------------------------------------------
+MUTTER
+--------------------------------------------------------------------
+Familienname
+--------------------------------------------------------------------
+Gemeinsamer Familienname
+--------------------------------------------------------------------
+Vornamen
+--------------------------------------------------------------------
+Wohnort
+--------------------------------------------------------------------
+(Tag der Ausstellung) (Standesbeamter)
+--------------------------------------------------------------------
+
+## Anl. 11c
+<!-- {"label":"Anl. 11c","id":"NOR40001618","since":"1999-10-28","amended_by":"BGBl. II Nr. 410/1999"} -->
+
+MUSTER Anlage 11c
+REPUBLIK ÖSTERREICH
+Land
+Behörde
+Nummer der Eintragung
+URKUNDE
+gemäß §35 Abs.1 PStG
+--------------------------------------------------------------------
+Zeitpunkt und Ort der
+Totgeburt
+--------------------------------------------------------------------
+Geschlecht
+--------------------------------------------------------------------
+VATER
+--------------------------------------------------------------------
+Familienname
+--------------------------------------------------------------------
+Gemeinsamer Familienname
+--------------------------------------------------------------------
+Vornamen
+--------------------------------------------------------------------
+Wohnort
+--------------------------------------------------------------------
+MUTTER
+--------------------------------------------------------------------
+Familienname
+--------------------------------------------------------------------
+Gemeinsamer Familienname
+--------------------------------------------------------------------
+Vornamen
+--------------------------------------------------------------------
+Wohnort
+--------------------------------------------------------------------
+(Tag der Ausstellung) (Standesbeamter)
+--------------------------------------------------------------------
 
 ## Anl. 12
 <!-- {"label":"Anl. 12","id":"NOR12065218","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
