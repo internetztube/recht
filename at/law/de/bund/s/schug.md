@@ -502,7 +502,7 @@ Einstufung in die Leistungsgruppen
 (BGBl. Nr. 367/1982, Art. I Z 31)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40019414","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40019415","since":"2002-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
 7. ABSCHNITT
 HÖCHSTDAUER UND BEENDIGUNG DES
@@ -1359,11 +1359,10 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR12128691","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 82a","id":"NOR40019439","since":"2002-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
-Übergangsrecht zu § 33
-§ 82a. Abweichend von § 33 Abs. 2 lit. f ist ein Schüler, der die
-1. Stufe einer berufsbildenden mittleren oder höheren Schule oder einer höheren Anstalt der Lehrerbildung und der Erzieherbildung in den Schuljahren 1997/98 bis 2000/01 mit vier oder mehr „Nicht genügend” in Pflichtgegenständen abgeschlossen hat, zum einmaligen Wiederholen dieser 1. Schulstufe berechtigt; § 27 findet Anwendung.
+**Sonderbestimmung zu § 33**
+§ 82a. Abweichend von § 33 Abs. 2 lit. f ist ein Schüler, der die erste Stufe einer berufsbildenden mittleren oder höheren Schule oder einer höheren Anstalt der Lehrerbildung und der Erzieherbildung mit vier oder mehr „Nicht genügend“ in Pflichtgegenständen abgeschlossen hat, zum Wiederholen dieser ersten Stufe berechtigt, wenn alle Aufnahmsbewerber für diese erste Stufe an der betreffenden Schule gemäß § 5 aufgenommen werden können.
 
 ## § 82b
 <!-- {"label":"§ 82b","id":"NOR12128694","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
