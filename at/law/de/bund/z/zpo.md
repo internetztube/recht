@@ -1788,6 +1788,18 @@ Ladung.
 **§. 345.**
 Die Partei kann auf einen Zeugen, welchen sie vorgeschlagen hat, verzichten. Der Gegner kann jedoch verlangen, dass der Zeuge, falls er bereits zur Vernehmung erschienen ist, ungeachtet dieses Verzichtes vernommen oder dessen Vernehmung, wenn sie bereits begonnen hat, fortgesetzt werde.
 
+## § 346
+<!-- {"label":"§ 346","id":"NOR12020482","since":"1958-03-01"} -->
+
+§. 346.
+(Anm.: Aufgehoben durch Art. III § 43 Z 1, BGBl. Nr. 2/1958)
+
+## § 347
+<!-- {"label":"§ 347","id":"NOR12020483","since":"1958-03-01"} -->
+
+§. 347.
+(Anm.: Aufgehoben durch Art. III § 43 Z 1, BGBl. Nr. 2/1958)
+
 ## § 348
 <!-- {"label":"§ 348","id":"NOR12020484","since":"1898-01-01"} -->
 
@@ -1969,6 +1981,13 @@ Das Gericht kann die Verhandlung zum Zwecke der eidlichen Befragung einer Partei
 
 **§. 381.**
 Welchen Einfluss es auf die Herstellung des Beweises habe, wenn die Partei ohne genügende Gründe die Aussage oder die Beantwortung einzelner Fragen ablehnt, wenn die zum Zwecke der unbeeideten oder beeideten Vernehmung geladene Partei nicht erscheint, oder wenn die eidliche Aussage einer Partei von den bei ihrer vorausgegangenen unbeeideten Vernehmung abgegebenen Erklärungen in erheblichen Punkten abweicht, hat das Gericht unter sorgfältiger Würdigung aller Umstände zu beurtheilen.
+
+## § 382
+<!-- {"label":"§ 382","id":"NOR12020518","since":"1958-03-01","amended_by":"BGBl. Nr. 2/1958"} -->
+
+**§. 382.**
+(Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 2/1958)
+(2) Die Vorschriften der §§. 372 bis 381 gelten sinngemäß auch für die wegen Vorlage einer Beweisurkunde, einer Auskunftssache oder eines Augenscheinsgegenstandes angeordnete Vernehmung und eidliche Abhörung einer Partei.
 
 ## § 383
 <!-- {"label":"§ 383","id":"NOR12020519","since":"1898-01-01"} -->
