@@ -21,9 +21,9 @@ Artikel I
 (2) Außer den Bezügen gebühren den in Abs. 1 genannten obersten Organen des Bundes Sonderzahlungen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12007549","since":"1972-07-01"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12012950","since":"1989-07-22","amended_by":"BGBl. Nr. 344/1989"} -->
 
-§ 2. (1) Die Bezüge sind im voraus am Anfang eines jeden Monates, und zwar beginnend mit dem Monat, in dem die Angelobung geleistet wird, auszuzahlen.
+§ 2. (1) Die Bezüge sind im voraus am Anfang eines jeden Monates, und zwar beginnend mit dem Monat, in dem die Angelobung geleistet wird, auszuzahlen. Im ersten Monat gebühren jedoch lediglich die entsprechenden Bezügeteile für den Zeitraum zwischen der Angelobung und dem Monatsende.
 (2) Mit dem Ausscheiden aus der Funktion erlischt der Bezugsanspruch.
 
 ## Art. 2
