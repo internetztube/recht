@@ -133,13 +133,13 @@ Amtsplatz
 (6) Alle zollamtlichen Amtshandlungen sind, sofern sie nicht ihrer Natur nach nur außerhalb des Amtsplatzes stattfinden können, auf dem Amtsplatz durchzuführen. Die Zollstellen können jedoch über Ansuchen fallweise oder für eine längere Dauer Abfertigungen außerhalb des Amtsplatzes (Hausbeschauen) bewilligen, wenn dies nach dem Personalstand und dem Dienstbetrieb des Zollamtes ohne Beeinträchtigung des laufenden Abfertigungsdienstes möglich ist. Die Bewilligung kann zwecks Sicherung der Einbringung der Abgaben und der Kosten von der Leistung einer Sicherheit abhängig gemacht werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12054537","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 12","id":"NOR12055234","since":"1996-09-01","amended_by":"BGBl. Nr. 422/1996"} -->
 
-Mitwirkung im Zollverfahren
+**Mitwirkung im Zollverfahren**
 § 12. (1) Die dem grenzüberschreitenden Eisenbahn-, Schiffs-, Luft- oder Postverkehr dienenden Einrichtungen sind verpflichtet, die Zollorgane während einer Tätigkeit nach § 11 Abs. 4, § 22 oder § 29 und bei der Hinfahrt zu und der Rückfahrt von dieser Tätigkeit unentgeltlich zu befördern und für eine kostenlose Hin- oder Rückfahrt mit anderen zur Verfügung stehenden öffentlichen Verkehrsmitteln zu sorgen, wenn eigene nicht vorhanden sind.
 (2) Mitarbeiter der im Abs. 1 genannten Einrichtungen können mit Zustimmung des Rechtsträgers zur Erledigung von Geschäften der Zollstelle als deren Organe herangezogen werden, wenn sie eine Ausbildung nachweisen können, die jener der Zollorgane gleichwertig ist. Diese Mitarbeiter unterliegen dabei dem Weisungsrecht der für die Zollstelle weisungsbefugten Organe. Eine Vergütung für diese Tätigkeit wird von der Zollverwaltung nicht geleistet.
 (3) Mitarbeiter der im Abs. 1 genannten Einrichtungen haben Zollzuwiderhandlungen, die ihnen in Ausübung ihres Dienstes zur Kenntnis kommen, unverzüglich einer Zollstelle anzuzeigen.
-(4) Sicherheitsorgane und Mitarbeiter von öffentlichen Verkehrsunternehmen, die im grenzüberschreitenden Verkehr tätig werden, haben zollrechtlich bedeutsame Sachverhalte auf Ersuchen der Parteien festzuhalten, wenn kein Zollorgan anwesend ist. Die in Betracht kommende Zollstelle ist von den Feststellungen unverzüglich in Kenntnis zu setzen.
+(4) Mitarbeiter von öffentlichen Verkehrsunternehmen, die im grenzüberschreitenden Verkehr tätig werden, haben zollrechtlich bedeutsame Sachverhalte auf Ersuchen der Parteien festzuhalten, wenn kein Zollorgan anwesend ist. Die in Betracht kommende Zollstelle ist von den Feststellungen unverzüglich in Kenntnis zu setzen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12053817","since":"1995-01-01"} -->
@@ -164,6 +164,20 @@ Zollwache
 (2) Der Zollwache obliegt die Überwachung der Zollgrenze und die Überwachung des Warenverkehrs über die Zollgrenze. Bei dieser Überwachung gesetzte Amtshandlungen von Zollwacheorganen sind dem Hauptzollamt zuzurechnen, in deren Bereich die Zollwachabteilung errichtet ist.
 (3) Zollwacheorgane können auch als Organe der Zollbehörden herangezogen werden; dabei haben sie die den Zollorganen nach dem Zollrecht zukommenden Befugnisse und Pflichten wahrzunehmen.
 (4) Für die Organisation und den Inspizierungsdienst der Zollwache sind im Bundesministerium für Finanzen und bei den Finanzlandesdirektionen Angehörige der Zollwache heranzuziehen. Innerhalb des Bereiches einer Finanzlandesdirektion können auf Grund örtlicher Erfordernisse Außenstellen (Abschnittsinspektorate) errichtet werden, denen der Einsatz der Zollwache für Aufgaben nach Abs. 2 und nach § 8 in den ihnen zugewiesenen Gebietsteilen obliegt. Für die Wahrnehmung der Aufgaben nach Abs. 2 und nach § 8 sind Zollwachabteilungen einzurichten und ihnen entsprechende Gebietsteile zuzuweisen.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12055235","since":"1996-09-01","amended_by":"BGBl. Nr. 422/1996"} -->
+
+Mitwirkung von Organen des öffentlichen Sicherheitsdienstes an
+Geschäften der Zollverwaltung
+§ 15a. (1) Organe des öffentlichen Sicherheitsdienstes sind bei der Überwachung der Bundesgrenze, soweit diese auch Zollgrenze ist, befugt, hinsichtlich von Waren, die über die Zollgrenze verbracht worden sind oder verbracht werden sollen, allgemeine Maßnahmen der Zollaufsicht nach § 22 zu setzen; sie gelten dabei als Organe des zuständigen Hauptzollamtes.
+(2) Organe des öffentlichen Sicherheitsdienstes haben bei Wahrnehmung ihrer gesetzlichen Aufgaben an Orten, die nicht mehr als 15 Kilometer von der Zollgrenze entfernt sind, bei Feststellung zollrechtlich bedeutsamer Vorgänge die keinen Aufschub duldenden Maßnahmen zu setzen, wenn wegen Gefahr im Verzug das Einschreiten von Zollorganen nicht abgewartet werden kann.
+(3) Der Bundesminister für Finanzen kann im Einvernehmen mit dem Bundesminister für Inneres mit Verordnung jene Grenzübergänge bestimmen, an denen allgemein oder in bestimmten Bereichen oder zu bestimmten Zeiten die dort zur Vollziehung der Grenzkontrolle eingesetzten Organe des öffentlichen Sicherheitsdienstes als Organe des für den betreffenden Grenzübergang zuständigen Zollamtes allgemeine Maßnahmen der Zollaufsicht nach § 22 vorzunehmen haben.
+(4) Durch die Befugnisse nach Abs. 1 bis 3 bleiben die §§ 80 und 81 des Finanzstrafgesetzes unberührt. Von getroffenen Maßnahmen ist die in Betracht kommende Zollstelle unverzüglich in Kenntnis zu setzen; abgenommene Waren und Beweismittel sowie festgenommene Personen sind ihr zu übergeben.
+(5) Das Zollamt hat ungeachtet einer gemäß Abs. 3 ergangenen Verordnung, wonach Organe des öffentlichen Sicherheitsdienstes an einem Grenzübergang allgemeine Maßnahmen der Zollaufsicht vorzunehmen haben, solche Maßnahmen durch Zollorgane vorzunehmen, wenn dies aus besonderem Anlaß, insbesondere zur Verhütung von Zollzuwiderhandlungen, notwendig ist. Hievon ist die zuständige Grenzkontrollstelle vorher zu verständigen, sofern nicht Gefahr im Verzug sofortiges Einschreiten erforderlich macht.
+(6) Im Abs. 3 genannte entsprechend geschulte Organe des öffentlichen Sicherheitsdienstes können von der Finanzlandesdirektion mit Zustimmung ihrer Dienstbehörde die Ermächtigung erhalten, über den Abs. 3 hinaus Amtshandlungen des betreffenden Zollamtes als Organe dieses Zollamtes zu setzen und Entscheidungen, Mitteilungen von Abgabenbeträgen und bestimmte sonstige Erledigungen des betreffenden Zollamtes zu erlassen. Die Ermächtigung ist zurückzunehmen, wenn die Voraussetzungen für ihre Erteilung nicht mehr vorliegen.
+(7) Die nach den vorstehenden Absätzen als Organe eines Zollamtes einschreitenden Organe des öffentlichen Sicherheitsdienstes haben dabei die Befugnisse und Verpflichtungen von Zollorganen nach dem Zollrecht oder nach dem Finanzstrafgesetz.
+(8) Organe des öffentlichen Sicherheitsdienstes, die im grenzüberschreitenden Verkehr tätig werden, haben überdies zollrechtlich bedeutsame Sachverhalte auf Ersuchen der Parteien festzuhalten, wenn kein Zollorgan anwesend ist. Die in Betracht kommende Zollstelle ist von den Feststellungen unverzüglich in Kenntnis zu setzen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12053820","since":"1995-01-01"} -->
@@ -199,7 +213,7 @@ Zollaufsicht über das Gebiet in unmittelbarer Nähe der Zollgrenze
 (3) Die Zollorgane sind befugt, zur Verhinderung von Zollzuwiderhandlungen Personen, die sich ohne erkennbaren gerechtfertigten Grund in unmittelbarer Nähe der Zollgrenze aufhalten, zum Verlassen dieses Gebietes aufzufordern.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12053824","since":"1995-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12055236","since":"1996-09-01","amended_by":"BGBl. Nr. 422/1996"} -->
 
 **Zollstraßen**
 § 20. (1) Waren dürfen, soweit im Zollrecht nicht Ausnahmen zugelassen sind, nur auf Zollstraßen über die Zollgrenze verbracht werden.
@@ -208,7 +222,7 @@ Zollaufsicht über das Gebiet in unmittelbarer Nähe der Zollgrenze
 - 2. öffentliche Häfen und Länden an Gewässern, durch die die Zollgrenze verläuft, sowie ihre Zufahrten;
 - 3. Land- und Wasserstraßen, die über die Zollgrenze führen und an denen eine Zollstelle, ausgenommen ein Zollposten, errichtet ist; diese Straßen sind vom Bundesminister für Finanzen im Bundesgesetzblatt kundzumachen und, wenn ihr Verlauf ansonsten unklar wäre, von den Finanzlandesdirektionen durch Tafeln zu kennzeichnen.
 (3) Zollstraßen sind ferner Rohrleitungen und elektrische Leitungen, die über die Zollgrenze führen.
-(4) Der Weg auf der Zollstraße muß ohne Abweichung, ohne Verzögerung und ohne Änderung der Ladung zurückgelegt werden, sofern nicht die Finanzlandesdirektion für öffentliche Verkehrsunternehmen aus Betriebsgründen Ausnahmen gestattet. Durch unvorhergesehene Ereignisse oder durch natürliche Einflüsse auf der Zollstraße eingetretene Beförderungsunterbrechungen oder Änderungen der Ladung sind der Zollstelle sofort anzuzeigen.
+(4) Der Weg auf der Zollstraße muß ohne Abweichung, ohne Verzögerung und ohne Änderung der Ladung zurückgelegt werden, sofern nicht die Finanzlandesdirektion für öffentliche Verkehrsunternehmen aus Betriebsgründen Ausnahmen gestattet. Durch unvorhergesehene Ereignisse oder durch natürliche Einflüsse auf der Zollstraße eingetretene Beförderungsunterbrechungen oder Änderungen der Ladung sind der Zollstelle sofort anzuzeigen. Ebenso ist die Änderung der Fahrtrichtung auf der Zollstraße vor dem Erreichen des Ortes, wo die Zollkontrolle erfolgt, nur über behördliche Anordnung zulässig.
 (5) Die Finanzlandesdirektion kann für Zeiten geringen Verkehrs die Verbringung von Waren über die Zollgrenze auf Zollstraßen im Sinn des Abs. 2 Nr. 3 untersagen oder dort nur den Grenzübertritt mit Waren zulassen, die durch andere Formen der Willensäußerung (Artikel 233 ZK-DVO) angemeldet werden können und keinen Verboten und Beschränkungen unterliegen, wenn den Bedürfnissen des grenzüberschreitenden Verkehrs über nahegelegene andere Zollstraßen oder Nebenwege ausreichend Rechnung getragen ist. Solche Verordnungen sind durch Anschlag an der betreffenden Zollstraße und beim Gemeindeamt der Ortsgemeinde, in deren Gebiet sich die Zollstraße befindet, kundzumachen.
 
 ## § 21
@@ -1178,12 +1192,13 @@ ____________________________________
 § 133. Beruht eine Leistung, die nach dem Beitritt erbracht wird, auf einem Vertrag, der vor dem genannten Zeitpunkt geschlossen worden ist, so kann, falls nach der geänderten Rechtslage ein anderer Abgabensatz anzuwenden ist als zum Zeitpunkt des Vertragsabschlusses, eine Vertragspartei von der anderen einen anderen angemessenen Ausgleich der daraus sich ergebenden Mehr- oder Minderbelastung verlangen, es sei denn, die Parteien haben ausdrücklich oder schlüssig anderes vereinbart. Ist die Höhe der Mehr- oder Minderbelastung strittig, so ist § 273 ZPO (richterliche Ermessensentscheidung) entsprechend anzuwenden.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12054569","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 134","id":"NOR12055238","since":"1996-09-01","amended_by":"BGBl. Nr. 422/1996"} -->
 
 § 134. (1) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich des § 9 Abs. 1 und des § 47 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister,
-- 2. hinsichtlich des § 12 Abs. 4, des § 31 Abs. 3, des § 32 Abs. 2 und des § 35 Abs. 2, 3 und 4, soweit jeweils das Einschreiten von Sicherheitsbehörden oder Sicherheitsorganen des Bundes vorgesehen ist, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen.
+- 2. hinsichtlich des § 15a Abs. 8, des § 31 Abs. 3, des § 32 Abs. 2 und des § 35 Abs. 2, 3 und 4, soweit jeweils das Einschreiten von Sicherheitsbehörden oder Sicherheitsorganen des Bundes vorgesehen ist, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen.
 - 3. hinsichtlich des § 13 Abs. 1 der Bundesminister für Finanzen und, soweit dort vorgesehen, der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr,
+- 3a. hinsichtlich des § 15a Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Inneres,
 - 4. hinsichtlich des § 33 die Bundesregierung,
 - 5. hinsichtlich des § 133 der Bundesminister für Justiz,
 - 6. im übrigen der Bundesminister für Finanzen.
