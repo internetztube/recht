@@ -84,6 +84,6 @@ language_status: "official"
 § 11. Die Tätigkeit der Mitglieder und Ersatzmitglieder des Beirates ist eine ehrenamtliche. Die Mitglieder (die Ersatzmitglieder) und die sonstigen Fachleute haben Anspruch auf Reisekostenvergütung und Reisezulage, wie sie Bundesbeamten in der dritten Gebührenstufe gebühren würde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40255134","since":"1967-03-25"} -->
+<!-- {"label":"§ 12","id":"NOR40255135","since":"1979-01-01","amended_by":"BGBl. Nr. 555/1979"} -->
 
-§ 12. Mit der Vollziehung dieses Bundesgesetzes ist das Bundeskanzleramt betraut.
+§ 12. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
