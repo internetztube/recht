@@ -2431,7 +2431,7 @@ ein Gesetz verletzt oder unrichtig angewendet wurde;
 (4) Dem Beschwerdeführer muß, sofern dies nicht schon geschehen ist, eine Urteilsabschrift zugestellt werden.
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR40012095","since":"2000-11-01","amended_by":"BGBl. I Nr. 108/2000"} -->
+<!-- {"label":"§ 285","id":"NOR40012096","since":"2001-07-01","amended_by":"BGBl. I Nr. 108/2000"} -->
 
 § 285. (1) Der Beschwerdeführer hat das Recht, binnen vier Wochen nach der Anmeldung der Nichtigkeitsbeschwerde, wenn ihm eine Urteilsabschrift aber erst nach der Anmeldung des Rechtsmittels zugestellt wurde, binnen vier Wochen nach der Zustellung eine Ausführung seiner Beschwerdegründe beim Gericht in zweifacher Ausfertigung zu überreichen. Er muss entweder in dieser Schrift oder bei Anmeldung seiner Beschwerde die Nichtigkeitsgründe einzeln und bestimmt bezeichnen, widrigens auf seine Beschwerde vom Obersten Gerichtshofe keine Rücksicht zu nehmen ist.
 (2) Im Falle extremen Umfangs des Verfahrens hat der Gerichtshof erster Instanz die in Abs. 1 genannte Frist auf Antrag des Beschwerdeführers um den Zeitraum zu verlängern, der – insbesondere im Hinblick auf eine ganz außergewöhnliche Dauer der Hauptverhandlung, einen solchen Umfang des Hauptverhandlungsprotokolls, des übrigen Akteninhalts und der Urteilsausfertigung – erforderlich ist, um eine ausreichende Vorbereitung der Verteidigung (Art. 6 Abs. 3 lit. b der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, und Art. 2 des 7. Zusatzprotokolls, BGBl. Nr. 628/1988) oder der Verfolgung der Anklage zu gewährleisten.
@@ -3881,9 +3881,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 479. Gegen die Urteile der Gerichtshöfe erster Instanz über eine gemäß den §§ 463, 464 und 478 an sie gelangte Berufung ist ein weiteres Rechtsmittel nicht zulässig.
 
 ## § 480
-<!-- {"label":"§ 480","id":"NOR12039135","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 480","id":"NOR40022747","since":"2001-08-14","amended_by":"BGBl. I Nr. 113/2001"} -->
 
-§ 480. Die Wiederaufnahme des Strafverfahrens richtet sich nach den im XX. Hauptstück aufgestellten Grundsätzen. Über die Zulassung der Wiederaufnahme entscheidet das Bezirksgericht. Gegen die Verweigerung der Wiederaufnahme steht nur die Beschwerde an den Gerichtshof erster Instanz offen, die binnen vierzehn Tagen beim Bezirksgericht anzubringen ist.
+§ 480. Die Wiederaufnahme des Strafverfahrens richtet sich nach den im XX. Hauptstück aufgestellten Grundsätzen. Über die Zulassung der Wiederaufnahme entscheidet das Bezirksgericht.
 
 ## § 481
 <!-- {"label":"§ 481","id":"NOR12030814","since":"1975-12-31"} -->
