@@ -6173,6 +6173,15 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 (6) Dem Präsidenten obliegt die Vertretung des Verwaltungsrates gegenüber den anderen Verwaltungskörpern des Hauptverbandes, gegenüber den Versicherungsträgern und nach außen. Er hat insbesondere für die rechtzeitige Einberufung des Verwaltungsrates Sorge zu tragen, die Sitzungen des Verwaltungsrates zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer vom Verwaltungsrat zu beschließenden „Geschäftsordnung des Verwaltungsrates“ (§ 456a) zu treffen.
 (7) Dem Verwaltungsrat gehören weiters ein Vertreter des Bundesministers für soziale Sicherheit und Generationen sowie ein Vertreter des Bundesministers für Finanzen an. Diese dürfen zwar an den Sitzungen des Verwaltungsrates in beratender Funktion teilnehmen und sind zu hören; bei Abstimmungen kommt ihnen aber kein Stimmrecht zu. Gegen Beschlüsse des Verwaltungsrates kann der Vertreter des Bundesministers für soziale Sicherheit und Generationen wegen Rechtswidrigkeit oder Unzweckmäßigkeit schriftlich Einspruch erheben; gegen Beschlüsse des Verwaltungsrates, welche die finanziellen Interessen des Bundes berühren, kann der Vertreter des Bundesministers für Finanzen schriftlich Einspruch erheben. Langt ein solcher Einspruch innerhalb von längstens fünf Werktagen nach erweislicher Bekanntgabe des Beschlusses gegenüber dem zuständigen Vertreter schriftlich beim Verwaltungsrat ein, so kommt ihm aufschiebende Wirkung zu. Der Verwaltungsrat kann aber beschließen, die Angelegenheit dem Bundesminister für soziale Sicherheit und Generationen zur endgültigen Entscheidung vorzulegen (Vorlagebeschluss). Wurde der Einspruch vom Vertreter des Bundesministers für Finanzen erhoben, so hat der Bundesminister für soziale Sicherheit und Generationen im Falle eines Vorlagebeschlusses des Verwaltungsrates die endgültige Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen zu treffen. Endgültige Entscheidungen haben durch Bescheid zu erfolgen.
 
+## § 441c
+<!-- {"label":"§ 441c","id":"NOR40023752","since":"2001-09-01"} -->
+
+**Geschäftsführung**
+§ 441c. (1) Die Geschäftsführung besteht aus einem Sprecher der Geschäftsführung und zwei bis vier zusätzlichen Mitgliedern. Sie wird vom Verwaltungsrat im Wege einer öffentlichen Stellenausschreibung für eine Funktionsperiode von vier Jahren bestellt; die Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, sind anzuwenden. Wiederbestellungen sind zulässig.
+(2) Die Geschäftsführer treffen ihre Entscheidungen nach dem Mehrstimmigkeitsprinzip gemeinsam. Bei Stimmengleichheit gibt die Stimme des Sprechers der Geschäftsführung den Ausschlag. § 424 gilt sinngemäß.
+(3) Die näheren Bestimmungen, insbesondere hinsichtlich der internen Aufgabenverteilung zwischen den einzelnen Geschäftsführern, sind in einer vom Verwaltungsrat zu beschließenden „Geschäftsordnung der Geschäftsführung“ (§ 456a) zu treffen.
+(4) Vor Ablauf der Funktionsperiode können Geschäftsführer abberufen werden, wenn dies der Verwaltungsrat mit einer qualifizierten Mehrheit von zwei Dritteln der abgegebenen gültigen Stimmen beschließt.
+
 ## § 441d
 <!-- {"label":"§ 441d","id":"NOR40023753","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
@@ -6237,8 +6246,9 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 ## § 442b
 <!-- {"label":"§ 442b","id":"NOR40023757","since":"2001-09-01"} -->
 
-**Aufgaben des Verbandspräsidiums**
-§ 442b. Dem Verbandspräsidium obliegt in den im § 442a Abs. 2 Z 2 angeführten Gegenständen die Antragstellung an die Verbandskonferenz gemäß einem Vorschlag durch den Präsidenten, der die Grundsätze und den Zeitrahmen der Ausarbeitung des Antrages zu enthalten hat. Ferner hat das Verbandspräsidium die von der Verbandskonferenz nach § 32a Abs. 2 zu fassenden Beschlüsse vorzubereiten.
+**Aufgaben der Geschäftsführung**
+§ 442b. (1) Der Geschäftsführung obliegt die Besorgung jener Aufgaben des Hauptverbandes, die nicht durch Gesetz ausdrücklich anderen Verwaltungskörpern zugewiesen sind. Die Geschäftsführung vertritt den Hauptverband nach außen.
+(2) Ergibt sich die Notwendigkeit eines Beschlusses nach § 442a Abs. 3 zu einem Zeitpunkt, in dem der Verwaltungsrat nicht zusammengetreten ist, und kann auf Grund der Dringlichkeit der Sache nicht bis zur nächsten ordentlichen Sitzung des Verwaltungsrates zugewartet werden, so hat das Präsidium den Verwaltungsrat auf Antrag der Geschäftsführung zu einer außerordentlichen Sitzung einzuberufen.
 
 ## § 442c
 <!-- {"label":"§ 442c","id":"NOR40023758","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -6249,18 +6259,8 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 ## § 442d
 <!-- {"label":"§ 442d","id":"NOR40023759","since":"2001-09-01"} -->
 
-**Aufgaben und Zustimmung der Kontrollversammlung**
-§ 442d. (1) § 436 ist mit der Maßgabe anzuwenden, daß an die Stelle der Generalversammlung und des Vorstandes die Verbandskonferenz und der Verbandsvorstand des Hauptverbandes treten.
-(2) In folgenden Angelegenheiten bedürfen Beschlüsse der Verbandskonferenz bzw. des Verbandsvorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
-- 1. die dauernde Veranlagung von Vermögensbeständen, soweit sie nicht unter Z 2 fallen;
-- 2. die Beschlußfassung über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden; das gleiche gilt bei der Schaffung von Einrichtungen, die Zwecken der Verwaltung dienen sollen, in eigenen oder fremden Gebäuden; Erhaltungs- oder Instandsetzungsarbeiten oder die Erneuerung des Inventars bedürfen nicht der Zustimmung der Kontrollversammlung, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen;
-- 3. die Beschlußfassung über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2;
-- 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
-- 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
-- 6. die Beschlußfassung über Angelegenheiten gemäß § 31 Abs. 3 Z 9 sowie Abs. 5 Z 1, 2 und 13;
-- 7. die Beschlußfassung über Angelegenheiten gemäß § 31 Abs. 3 Z 11, wenn die Gesamtverträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen.
-§ 437 Abs. 2 und 3 ist mit der Maßgabe anzuwenden, daß an die Stelle des Vorstandes der Verbandsvorstand (die Verbandskonferenz) und an die Stelle der Generalversammlung die Verbandskonferenz tritt.
-(3) Wird in den Fällen des § 447c Abs. 4 eine Entscheidung des Verbandsvorstandes mit Stimmenmehrheit getroffen, so hat die Kontrollversammlung hiezu so rechtzeitig Stellung zu nehmen, daß eine fristgerechte Vorlage an den Bundesminister für Arbeit und Soziales möglich ist.
+**Teilnahme der Betriebsvertretungen an den Sitzungen der Verwaltungskörper des Hauptverbandes**
+§ 442d. § 439 ist so anzuwenden, dass anstelle der Betriebsvertretung des Versicherungsträgers zwei von den Betriebsvertretungen aller Versicherungsträger namhaft gemachte Vertreter an den Sitzungen der Geschäftsführung und des Verwaltungsrates mit beratender Stimme teilnahmeberechtigt sind.
 
 ## § 443
 <!-- {"label":"§ 443","id":"NOR12094004","since":"1956-01-01"} -->
