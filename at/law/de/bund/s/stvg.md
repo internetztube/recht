@@ -132,34 +132,37 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (2) Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, dürfen nur dann in Strafvollzugsanstalten vollzogen werden, wenn der Verurteilte damit einverstanden ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12038317","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40014463","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Zweiter Unterabschnitt**
 **Vollzugsbehörden, Aufsicht und innere Revision**
 **Vollzugsbehörde erster Instanz**
-§ 11. Vollzugsbehörde erster Instanz ist der Anstaltsleiter.
+§ 11. (1) Vollzugsbehörde erster Instanz ist der Anstaltsleiter.
+(2) Dem Anstaltsleiter stehen nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den Strafvollzug in der ihm unterstellten Anstalt sowie die Entscheidung über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen zu.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12028172","since":"1970-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40014471","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Vollzugsoberbehörde**
 § 12. (1) Für die gerichtlichen Gefangenenhäuser ist der Präsident des in Strafsachen tätigen Gerichtshofes erster Instanz, in dessen Sprengel die Gefangenenhäuser liegen, Vollzugsoberbehörde.
-(2) Der Vollzugsoberbehörde stehen nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über die gerichtlichen Gefangenenhäuser und die Entscheidung über Beschwerden gegen die Leiter dieser Gefangenenhäuser und deren Entscheidungen zu.
+(2) Der Vollzugsoberbehörde steht nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über die gerichtlichen Gefangenenhäuser zu.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12038318","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
+<!-- {"label":"§ 13","id":"NOR40014472","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Oberste Vollzugsbehörde**
 § 13. (1) Oberste Vollzugsbehörde ist das Bundesministerium für Justiz.
-(2) Das Bundesministerium für Justiz hat für die Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen sowie dafür vorzusorgen, daß die Anstalten entsprechend den Bestimmungen dieses Bundesgesetzes betrieben werden können. Ihm stehen ferner nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und die Einrichtung dessen innerer Revision sowie die in den §§ 10, 18, 24, 25, 64, 69, 78, 84, 97, 101, 116, 121, 134 und 135 vorgesehenen Verfügungen und Entscheidungen zu, hinsichtlich der Strafvollzugsanstalten auch die im § 12 Abs. 2 vorgesehenen Verfügungen und Entscheidungen.
+(2) Das Bundesministerium für Justiz hat für die Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen sowie dafür vorzusorgen, daß die Anstalten entsprechend den Bestimmungen dieses Bundesgesetzes betrieben werden können. Ihm stehen ferner nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und die Einrichtung dessen innerer Revision sowie die in den §§ 10, 18, 24, 25, 64, 69, 78, 84, 97, 101, 134 und 135 vorgesehenen Verfügungen und Entscheidungen zu.
 (3) Das Bundesministerium für Justiz hat in Fragen des Strafvollzugswesens, zu deren Beantwortung es besonderer Sachkunde bedarf, einen Sachverständigen zu hören.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12028174","since":"1970-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40014473","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Aufsicht über den Strafvollzug**
 § 14. (1) Die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen ist von den Leitern der Anstalten zum Vollzug von Freiheitsstrafen innerhalb des Bereiches der ihnen unterstellten Einrichtungen, im übrigen, unbeschadet der Bestimmungen des Bundes-Verfassungsgesetzes in der Fassung vom Jahre 1929 über die richterliche Unabhängigkeit, innerhalb ihrer Sprengel durch die Vollzugsoberbehörden und im ganzen Bundesgebiet durch das Bundesministerium für Justiz zu überwachen.
-(2) Die Vollzugsbehörden haben sich von dem gesamten Verwaltungs- und Vollzugsbetrieb in den von ihnen zu beaufsichtigenden Einrichtungen durch eigene Wahrnehmung Kenntnis zu verschaffen. Sie haben zu diesem Zweck regelmäßig in den Anstalten Nachschau zu halten und wahrgenommene Mißstände abzustellen; über Mißstände, die im eigenen Wirkungsbereich nicht abgestellt werden können, haben die Leiter der gerichtlichen Gefangenenhäuser der Vollzugsoberbehörde und die Leiter der Strafvollzugsanstalten sowie die Vollzugsoberbehörden dem Bundesministerium für Justiz zu berichten.
+(2) Die Vollzugsbehörden haben sich von dem gesamten Verwaltungs- und Vollzugsbetrieb in den von ihnen zu beaufsichtigenden Einrichtungen durch eigene Wahrnehmung Kenntnis zu verschaffen.
+(2a) Für die Vollzugsoberbehörde gilt Abs. 2 mit der Maßgabe sinngemäß, dass mit der Vornahme der regelmäßigen Nachschau ein Richter betraut werden kann.
+(2b) Über Missstände, die im eigenen Wirkungsbereich nicht abgestellt werden können, haben die Leiter der gerichtlichen Gefangenenhäuser der Vollzugsoberbehörde und die Leiter der Strafvollzugsanstalten sowie die Vollzugsoberbehörden dem Bundesminister für Justiz zu berichten.
 (3) Inwieweit die Vollzugskommissionen an der Aufsicht über den Vollzug mitzuwirken haben, ist im § 18 bestimmt.
 
 ## § 14a
@@ -353,7 +356,7 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (5) Ist der Leiter der Anstalt, in der an dem Verurteilten zuletzt die Strafe vollzogen worden ist, der Ansicht, daß die Verpflichtung des Verurteilten zur Leistung eines Kostenbeitrages nach Abs. 2 zweiter Fall nicht gemäß Abs. 4 entfällt, so hat er binnen acht Tagen nach der Entlassung beim Vollzugsgericht den Antrag auf Festsetzung eines Kostenbeitrages zu stellen. Das Vollzugsgericht hat über diesen Antrag binnen einem Monat zu entscheiden (§ 16 Abs. 2 Z 1).
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR12037089","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 32a","id":"NOR40023074","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **Ersatz für besondere Aufwendungen und Schäden am Anstaltsgut**
 § 32a. (1) Führt ein Strafgefangener durch eine Flucht oder vorsätzliche Selbstbeschädigung besondere Aufwendungen herbei, so hat er diese zu ersetzen.
@@ -512,7 +515,7 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (3) Bei unbefriedigender Arbeitsleistung eines Strafgefangenen, die auf Bosheit, Mutwillen oder Trägheit zurückzuführen ist, ist die Arbeitsvergütung nach vorangegangener Ermahnung in einem der Leistungsminderung entsprechenden Ausmaß zu kürzen oder zu entziehen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40014476","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 52","id":"NOR40023078","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 Höhe der Arbeitsvergütung
 § 52. (1) Die Höhe der Arbeitsvergütung beträgt für die geleistete Arbeitsstunde
@@ -544,7 +547,7 @@ Höhe der Arbeitsvergütung
 (6) Die Exekutionsordnung regelt, inwieweit der Anspruch auf Arbeitsvergütung sowie daraus herrührende Beträge übertragen, gepfändet oder verpfändet werden dürfen. Der Abs. 2 sowie die §§ 54a und 113 bleiben unberührt.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12037103","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 54a","id":"NOR40023080","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 54a. (1) Dem Strafgefangenen stehen das Hausgeld sowie die Hälfte der Rücklage auch für Leistungen an unterhaltsberechtigte Angehörige oder an Personen, die durch die strafbare Handlung in ihren Rechten verletzt worden sind, sowie zur Schuldentilgung zur Verfügung.
 (2) Strafgefangene, die eine Freiheitsstrafe mit einer Strafzeit von mehr als einem Jahr zu verbüßen haben, sind bei Strafantritt und sobald die Rücklage 10 000 S übersteigt, über die nach Abs. 1 bestehenden Verwendungsmöglichkeiten von Hausgeld und Rücklage zu informieren sowie nach Maßgabe der bestehenden Einrichtungen zu einer sinnvollen Verwendung anzuleiten und dabei zu unterstützen.
@@ -1047,7 +1050,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (3) Der unmittelbar aufsichtführende Strafvollzugsbedienstete hat jeden Fall einer gelungenen oder versuchten Flucht unverzüglich dem Anstaltsleiter zu melden. Dieser hat den Fall zu untersuchen. Die Untersuchung hat sich insbesondere auch darauf zu erstrecken, ob die Flucht durch ein pflichtwidriges Verhalten einer im Strafvollzug tätigen Person oder durch Mängel der Anstaltseinrichtungen begünstigt worden ist. Über Ausbrüche und aufsehenerregende Fluchtfälle sowie über solche Fluchtfälle, die durch pflichtwidriges Verhalten im Strafvollzug tätiger Personen ermöglicht worden sind, haben die Anstaltsleiter sogleich unmittelbar dem Bundesministerium für Justiz, die Leiter der gerichtlichen Gefangenenhäuser auch der Vollzugsoberbehörde zu berichten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12037132","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 107","id":"NOR40014479","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Zehnter Unterabschnitt**
 **Ordnungswidrigkeiten**
@@ -1065,7 +1068,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 10. sonst den allgemeinen Pflichten der Strafgefangenen nach § 26 zuwiderhandelt.
 (2) Eine Ordnungswidrigkeit begeht auch der Strafgefangene, der vorsätzlich oder grob fahrlässig einen Schaden am Anstaltsgut oder an den übrigen im § 35 genannten Gegenständen herbeiführt oder dieses Gut oder diese Gegenstände stark beschmutzt.
 (3) Eine Ordnungswidrigkeit begeht ferner unbeschadet des § 118 Abs. 1 der Strafgefangene, der sich einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung gegen die körperliche Sicherheit, gegen die Ehre oder gegen das Vermögen einer der im Abs. 1 Z. 9 genannten Personen oder eines Mitgefangenen oder einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung gegen das Anstaltsgut schuldig macht.
-(4) Für Ordnungswidrigkeiten gelten die allgemeinen Bestimmungen des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52 in der jeweils geltenden Fassung. Der Versuch ist strafbar.
+(4) Für Ordnungswidrigkeiten gelten im Verfahren erster Instanz die allgemeinen Bestimmungen sowie die §§ 31, 38, 44a Z 1 bis 3 und 5, 52 und 64 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, in der jeweils geltenden Fassung, soweit in diesem Unterabschnitt nicht anderes bestimmt ist. Der Versuch ist strafbar.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12028270","since":"1970-01-01"} -->
@@ -1108,7 +1111,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (4) Das Recht auf schriftlichen Verkehr mit den im § 90b Abs. 4 bis 6 genannten Personen und Stellen sowie das Recht, von diesen Personen und von Vertretern der im § 90b Abs. 4 bis 6 genannten Stellen Besuche zu empfangen, bleiben von jeder Beschränkung oder Entziehung des Rechtes auf Briefverkehr oder Besuchsempfang unberührt.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12037135","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 113","id":"NOR40023083","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **Geldbuße**
 § 113. Die Geldbuße darf den Betrag von 2 000 S nicht übersteigen. Sie ist vom Hausgeld in angemessenen Teilbeträgen einzubehalten.
@@ -1130,10 +1133,10 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 115. Hat sich ein Strafgefangener durch eine Selbstbeschädigung oder durch eine andere Ordnungswidrigkeit vorsätzlich seiner Arbeitspflicht entzogen, so ist dem Strafgefangenen die wegen dieser Ordnungswidrigkeit im Hausarrest zugebrachte Zeit ganz oder teilweise nicht in die Strafzeit einzurechnen. Hierüber hat das Vollzugsgericht auf Antrag des Anstaltsleiters zu entscheiden (§ 16 Abs. 2 Z. 6).
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12037137","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 116","id":"NOR40014483","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Verfahren bei Ordnungswidrigkeiten**
-§ 116. (1) Über die Verhängung von Ordnungsstrafen hat unbeschadet der Bestimmung des § 108 die Vollzugsbehörde erster Instanz zu entscheiden. Richtet sich die Ordnungswidrigkeit aber gegen die Person des Leiters eines gerichtlichen Gefangenenhauses, so steht die Entscheidung der Vollzugsoberbehörde, richtet sie sich gegen die Person des Leiters einer Strafvollzugsanstalt, dem Bundesministerium für Justiz zu. Die Zuständigkeit bleibt auch erhalten, wenn der Strafgefangene während eines anhängigen Ordnungsstrafverfahrens in eine andere Anstalt überstellt wird.
+§ 116. (1) Über die Verhängung von Ordnungsstrafen hat unbeschadet der Bestimmung des § 108 die Vollzugsbehörde erster Instanz zu entscheiden. Richtet sich die Ordnungswidrigkeit aber gegen die Person des Anstaltsleiters, so steht die Entscheidung der Vollzugskammer zu. Die Zuständigkeit bleibt auch erhalten, wenn der Strafgefangene während eines anhängigen Ordnungsstrafverfahrens in eine andere Anstalt überstellt wird.
 (2) Ist ein Strafgefangener einer mit einer Strafe zu ahndenden Ordnungswidrigkeit verdächtig und erscheint seine Absonderung von den übrigen Strafgefangenen zur Aufrechterhaltung der Sicherheit und Ordnung in der Anstalt notwendig, so hat ihn der unmittelbar aufsichtführende Vollzugsbedienstete in einen Einzelraum oder, falls der Strafgefangene in Einzelhaft angehalten wird, in seinen Haftraum einzuweisen.
 (3) Wird ein Strafgefangener einer Ordnungswidrigkeit beschuldigt, wegen der eine Strafe zu verhängen wäre, so ist er zu dieser Anschuldigung zu hören. Soweit danach der Sachverhalt nicht genügend geklärt erscheint, sind weitere Erhebungen anzustellen. Wäre nach dem Ergebnis dieser Erhebungen eine Strafe zu verhängen, so ist der Strafgefangene neuerlich zu hören.
 (4) Ein Straferkenntnis hat, wenn sich die Ordnungswidrigkeit nicht gegen die Person des Anstaltsleiters gerichtet hat, dieser, sonst sein Stellvertreter dem Strafgefangenen zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer Beschwerde (§ 120) zu belehren. Auf sein Verlangen ist ihm eine schriftliche Ausfertigung des Erkenntnisses zuzustellen. Der wesentliche Inhalt des Erkenntnisses ist in den Personalakten des Strafgefangenen ersichtlich zu machen.
@@ -1164,22 +1167,24 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 119. Die Strafgefangenen haben das Recht, hinsichtlich des ihre Person betreffenden Vollzuges in angemessener Form mündlich oder schriftlich Ansuchen zu stellen. Zu diesem Zweck haben sie sich in Fällen, die keinen Aufschub dulden, an den zunächst erreichbaren Strafvollzugsbediensteten, sonst zu der in der Hausordnung festzusetzenden Tageszeit an den hiefür zuständigen Strafvollzugsbediensteten zu wenden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12037138","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 120","id":"NOR40014484","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Beschwerden**
-§ 120. (1) Die Strafgefangenen können sich gegen jede ihre Rechte betreffende Entscheidung oder Anordnung und über jedes ihre Rechte betreffende Verhalten der Strafvollzugsbediensteten beschweren. Über die Art der ärztlichen Behandlung können sich die Strafgefangenen jedoch nur nach § 122 beschweren.
-(2) Eine Beschwerde kann außer bei Gefahr im Verzug frühestens am ersten Tag, spätestens aber am vierzehnten Tag nach jenem Tag erhoben werden, an welchem dem Strafgefangenen der Beschwerdegrund bekanntgeworden ist. Richtet sich die Beschwerde gegen eine Entscheidung, so kann sie außer bei Gefahr im Verzug frühestens am ersten Tag, spätestens aber am vierzehnten Tag nach jenem Tag erhoben werden, an welchem die Entscheidung dem Strafgefangenen verkündet oder zugestellt worden ist. Beschwerden sind schriftlich oder zu der vom Anstaltsleiter festzusetzenden Tageszeit mündlich bei dem hiefür zuständigen Strafvollzugsbediensteten anzubringen.
-(3) Die Erhebung einer Beschwerde hat keine aufschiebende Wirkung. Der Anstaltsleiter und die mit der Beschwerde angerufene höhere Vollzugsbehörde können jedoch den Vollzug von Anordnungen, gegen die Beschwerde erhoben wird, bis zur Erledigung vorläufig aussetzen, wenn keine Gefahr im Verzuge ist.
+§ 120. (1) Die Strafgefangenen können sich gegen jede ihre Rechte betreffende Entscheidung oder Anordnung und über jedes ihre Rechte betreffende Verhalten der Strafvollzugsbediensteten beschweren. Über die Art der ärztlichen Behandlung können sich die Strafgefangenen jedoch nur nach § 122 beschweren. Die Beschwerde hat die angefochtene Entscheidung, Anordnung oder das Verhalten zu bezeichnen und die Gründe für die Erhebung der Beschwerde, soweit sie nicht offenkundig sind, darzulegen.
+(2) Eine Beschwerde kann außer bei Gefahr im Verzug frühestens am ersten Tag, spätestens aber am vierzehnten Tag nach jenem Tag erhoben werden, an welchem dem Strafgefangenen der Beschwerdegrund bekanntgeworden ist. Richtet sich die Beschwerde gegen eine Entscheidung, so kann sie außer bei Gefahr im Verzug frühestens am ersten Tag, spätestens aber am vierzehnten Tag nach jenem Tag erhoben werden, an welchem die Entscheidung dem Strafgefangenen verkündet oder zugestellt worden ist. Beschwerden sind schriftlich oder zu der vom Anstaltsleiter festzusetzenden Tageszeit mündlich bei dem hiefür zuständigen Strafvollzugsbediensteten anzubringen. Richtet sich die Beschwerde gegen den Anstaltsleiter und wird sie innerhalb der Beschwerdefrist bei der zuständigen Vollzugskammer eingebracht, so gilt dies als rechtzeitige Einbringung. Die Vollzugskammer hat in diesem Fall die bei ihr eingebrachte Beschwerde unverzüglich an den Anstaltsleiter weiterzuleiten.
+(3) Die Erhebung einer Beschwerde hat keine aufschiebende Wirkung. Der Anstaltsleiter und die mit der Beschwerde angerufene Vollszugskammer können jedoch den Vollzug von Anordnungen, gegen die Beschwerde erhoben wird, bis zur Erledigung vorläufig aussetzen, wenn keine Gefahr im Verzuge ist.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 799/1993)
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12028283","since":"1970-01-01"} -->
+<!-- {"label":"§ 121","id":"NOR40014485","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **Verfahren bei Beschwerden**
-§ 121. (1) Über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen hat der Anstaltsleiter zu entscheiden. Richtet sich die Beschwerde gegen den Leiter eines gerichtlichen Gefangenenhauses oder gegen eine von ihm getroffene Entscheidung oder Anordnung und hilft er der Beschwerde nicht selbst ab, so steht die Entscheidung der Vollzugsoberbehörde zu, richtet sie sich gegen den Leiter einer Strafvollzugsanstalt oder gegen dessen Entscheidung oder Anordnung und hilft er der Beschwerde nicht selbst ab, dem Bundesministerium für Justiz.
-(2) Gegen Entscheidungen der Vollzugsoberbehörde ist eine Beschwerde nur zulässig, wenn die Entscheidung über die Verhängung einer Ordnungsstrafe wegen einer gegen den Leiter eines gerichtlichen Gefangenenhauses gerichteten Ordnungswidrigkeit oder über eine gegen einen solchen Leiter gerichtete Beschwerde ergangen ist. Über die Beschwerde hat das Bundesministerium für Justiz zu entscheiden.
-(3) Soweit der Sachverhalt nicht genügend bekannt ist, sind vor der Erledigung Erhebungen anzustellen. Bei der Vorlage von Beschwerden hat der Anstaltsleiter einen kurzen Bericht anzuschließen, soweit sich der Sachverhalt nicht schon aus den etwa mitvorgelegten Akten ergibt.
+§ 121. (1) Über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen hat der Anstaltsleiter zu entscheiden. Richtet sich die Beschwerde gegen den Anstaltsleiter oder gegen eine von ihm getroffene Entscheidung oder Anordnung und hilft er der Beschwerde nicht selbst ab, so steht die Entscheidung der Vollzugskammer zu.
+(2) Soweit eine an eine Vollzugskammer gerichtete Beschwerde die Wahrnehmung des Aufsichtsrechts über die von der Beschwerde betroffene Vollzugseinrichtung erfordert, hat die Vollzugskammer die Beschwerde an die nach den §§ 11 bis 14 zuständige Vollzugsbehörde weiterzuleiten.
+(3) Soweit der Sachverhalt nicht genügend bekannt ist, sind vor der Erledigung Erhebungen anzustellen. Bei der Vorlage von Beschwerden hat der Anstaltsleiter einen kurzen Bericht anzuschließen, soweit sich der Sachverhalt nicht schon aus den etwa mitvorgelegten Akten ergibt. Die Vollzugskammer kann auch den Präsidenten des in Strafsachen tätigen Gerichtshofs erster Instanz, in dessen Sprengel die betroffene Anstalt gelegen ist, um Erhebungen ersuchen. Der Präsident kann die Erledigung eines solchen Ersuchens an einen anderen Richter des Gerichtshofs delegieren.
+(3a) Vor der Entscheidung ist der Beschwerdeführer zu hören, es sei denn, dass eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint, insbesondere weil der Sachverhalt bereits hinreichend geklärt scheint oder der Beschwerde insoweit zur Gänze stattgegeben wird.
 (4) Ein Beschwerdeerkenntnis hat, wenn sich die Beschwerde nicht gegen die Person des Anstaltsleiters gerichtet hat, dieser, sonst sein Stellvertreter dem Strafgefangenen zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer weiteren Beschwerde zu belehren. Auf sein Verlangen ist dem Strafgefangenen auch eine schriftliche Ausfertigung der Entscheidung zuzustellen.
+(5) Entscheidungen der Vollzugskammern unterliegen nicht der Aufhebung oder Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist einschließlich der Fälle des Art. 130 Abs. 1 lit. b des Bundes-Verfassungsgesetzes zulässig. Der Bundesminister für Justiz kann Amtsbeschwerde wegen Rechtswidrigkeit erheben.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12028284","since":"1970-01-01"} -->
@@ -1604,7 +1609,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (2) Ist einem bedingt Entlassenen sonst die Weisung erteilt worden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder einer anderen medizinischen Behandlung zu unterziehen, hat der Verurteilte nicht Anspruch auf entsprechende Leistungen aus einer Krankenversicherung und würde durch die Verpflichtung zur Zahlung der Behandlungskosten sein Fortkommen erschwert, so hat die Kosten der Behandlung ganz oder teilweise der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkommen könnte, wenn der Entlassene in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat der Entlassene nicht zu erbringen. Die Entscheidung über die Übernahme der Kosten steht dem für die Erteilung der Weisung zuständigen Gericht zu.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR12028346","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 180","id":"NOR40023084","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 Verfahren
 § 180. (1) Für das Verfahren nach einer bedingten Entlassung gilt § 17 dem Sinne nach.
