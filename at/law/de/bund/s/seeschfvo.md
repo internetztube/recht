@@ -24,6 +24,43 @@ language_status: "official"
 (2) Die Bestimmungen des Teils L dieser Verordnung finden auf Besatzungsmitglieder österreichischer Seeschiffe nach Maßgabe des § 189 Anwendung.
 (3) Die Bestimmungen des Teils M dieser Verordnung finden auf österreichische Staatsbürger nach Maßgabe des § 194 Anwendung.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12148915","since":"1994-07-09","amended_by":"BGBl. Nr. 502/1994"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne dieser Verordnung gilt als
+- 1. „Österreichisches Seeschiff“: ein Seeschiff, das nach dem Seeschiffahrtsgesetz zur Seeschiffahrt zugelassen ist (im folgenden kurz Schiff genannt);
+- 2. „Seeschiff“: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot, Schlauchboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
+- 3. „Fahrgastschiff“: ein Fahrzeug, das für die Beförderung von mehr als zwölf Fahrgästen bestimmt ist;
+- 4. „Frachtschiff“: ein Fahrzeug, das für die Beförderung von Gütern bestimmt ist;
+- 5. „Jacht“: ein Fahrzeug, das für Sport- oder Vergnügungszwecke bestimmt ist;
+  - a) Motorjacht: ein Fahrzeug, das seinen Antrieb vornehmlich durch einen Motor erhält, unabhängig davon, ob auch eine Stützbesegelung vorhanden ist,
+  - b) Segeljacht: ein Fahrzeug, das seinen Antrieb vornehmlich durch Wind erhält, auch wenn ein Motor eingebaut oder angehängt ist. Darunter fallen auch die sogenannten Motorsegler;
+- 6. „Sonderfahrzeug“: ein Fahrzeug, das nicht unter Z 3 bis 5 fällt, insbesondere
+  - a) ein Fahrzeug, das für die Beförderung von zwölf oder weniger Fahrgästen bestimmt ist,
+  - b) ein Fahrzeug ohne eigenen Antrieb, wie Leichter, Prahm,
+  - c) Schlepper, Fischereifahrzeug, Barkasse,
+  - d) schwimmendes Gerät, wie Bagger, Schwimmkran, Ramme, Bohrinsel, Hubinsel;
+- 7. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994);
+- 8. „Küstenfahrt“: die Fahrt zwischen nahegelegenen Häfen entlang der Küste. Die Küstenfahrt erstreckt sich auf einen Bereich von 20 Seemeilen, gemessen von der Küste (Fahrtbereich 2);
+- 9. „Küstennahe Fahrt“: die Fahrt in küstennahen Gewässern. Die Küstennahe Fahrt erstreckt sich auf einen Bereich von 200 Seemeilen, gemessen von der Küste (Fahrtbereich 3);
+- 10. „Weltweite Fahrt“: die Fahrt, die über den Bereich der Küstennahen Fahrt hinausgeht (Fahrtbereich 4);
+- 11. „Küstennahe Fischerei“: die Fischerei in küstennahen Gewässern. Die Küstennahe Fischerei erstreckt sich auf einen Bereich von 200 Seemeilen, gemessen von der Küste (Fahrtbereich 3);
+- 12. „Weltweite Fischerei“: die Fischerei, die über den Bereich der Küstennahen Fischerei hinausgeht (Fahrtbereich 4);
+- 13. „Beschränkte Fahrt“: ein Fahrtbereich gemäß Z 7 bis 9 und 11 oder ein davon abweichender, der besonders festgesetzt wurde;
+- 14. „Schiffssicherheitsvertrag“: das Internationale Übereinkommen von 1960 zum Schutz des menschlichen Lebens auf See, BGBl. Nr. 380/1972;
+- 15. „Seestraßenordnung“: das Übereinkommen von 1972 über die internationalen Regeln zur Verhütung von Zusammenstößen auf See, BGBl. Nr. 529/1977;
+- 16. „Freibord-Übereinkommen“: das Internationale Freibord-Übereinkommen von 1966, BGBl. Nr. 381/1972;
+- 17. „Erfüllungsgesetz“: das Bundesgesetz zur Erfüllung des Internationalen Übereinkommens von 1960 zum Schutz des menschlichen Lebens auf See, der Regeln zur Verhütung von Zusammenstößen auf See sowie des Internationalen Freibord-Übereinkommens von 1966, BGBl. Nr. 382/1972, in der Fassung des Bundesgesetzes BGBl. Nr. 611/1977;
+- 18. „Schiffspatentverordnung“: die mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gehobene Verordnung des Bundesministers für Handel und Verkehr, betreffend die Zulassung von Schiffen der Binnenschiffahrt zum Verkehre, BGBl. Nr. 120/1936;
+- 19. „Bodensee-Schiffahrts-Ordnung“: die Verordnung des Bundesministers für Verkehr über die Schiffahrt auf dem Bodensee, BGBl. Nr. 93/1976;
+- 20. „Arbeitsräume“: Werkstättenräume, Fischverarbeitungsräume, Küchen u. dgl.;
+- 21. „Schiffsräume“: Maschinen- und Kesselräume, Hilfsmaschinen- und Hilfskesselräume, Räume, in denen sich Teile einer Ölfeuerungs- oder sonstigen Heizungsanlage befinden, Kältemaschinenräume, Pumpenräume insbesondere auf Tankschiffen, Farbenlagerräume, Wellentunnel u. dgl.;
+- 22. „Quartierräume“: Schlaf-, Mess- und Erholungsräume sowie die dazugehörenden sanitären Einrichtungen;
+- 23. „Anerkannte Klassifikationsgesellschaften“: mit Bescheid des Bundesministers für Verkehr gemäß § 2 des Erfüllungsgesetzes anerkannte Klassifikationsgesellschaften;
+- 24. „Beauftragte Klassifikationsgesellschaften“: anerkannte Klassifikationsgesellschaften, denen mit Bescheid des Bundesministers für Verkehr Aufgaben gemäß § 3 des Erfüllungsgesetzes übertragen worden sind;
+- 25. „Seemeile“: Längenmaß von 1,852 km.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12148916","since":"1981-04-15"} -->
 
@@ -1797,6 +1834,126 @@ Bedienungsanleitungen müssen an geeigneter Stelle gut sichtbar angebracht sein;
 (4) Feuerlöschgeräte, einrichtungen und mittel sind in gutem Betriebszustand zu halten; sie müssen zur sofortigen Verwendung bereit sein.
 (5) Mit der Überwachung und Prüfung der Feuerlöschgeräte, einrichtungen und mittel sind ein Offizier für den Decks- und Wirtschaftsbetrieb und ein Ingenieur für den Maschinenbetrieb zu beauftragen. Auf kleineren Schiffen bleibt der Kapitän für die Überwachung und Prüfung zuständig.
 (6) Die Arbeitnehmer sind einmal im Monat in Angelegenheiten des Brandschutzes zu unterweisen und durch Feuerlöschübungen mit der Handhabung der Geräte und Einrichtungen vertraut zu machen. Bei diesen Übungen sind die Arbeitnehmer auch auf ihre Kenntnis der Sicherheitsrolle für den Brandschutz zu prüfen. Die Durchführung der Feuerlöschübungen und die Überprüfung der Geräte und Einrichtungen ist in das Schiffstagebuch einzutragen.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR12149063","since":"1994-07-09"} -->
+
+**TEIL I**
+**Sicherheitsvorschriften für Jachten**
+**I. ABSCHNITT**
+**Allgemeines**
+**Anwendungsbereich**
+§ 151. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 152
+<!-- {"label":"§ 152","id":"NOR12149064","since":"1994-07-09"} -->
+
+**Sonderregelung**
+§ 152. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR12149065","since":"1994-07-09"} -->
+
+**Pflichten des Eigentümers**
+§ 153. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12149066","since":"1994-07-09"} -->
+
+**II. ABSCHNITT**
+**Ausstellung von Meßbriefen und Ausrüstungs-Sicherheitszeugnissen**
+**Antragstellung**
+§ 154. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12149067","since":"1994-07-09"} -->
+
+**Sachverständige**
+§ 155. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR12149068","since":"1994-07-09"} -->
+
+**Mindestlängen**
+§ 156. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 157
+<!-- {"label":"§ 157","id":"NOR12149069","since":"1994-07-09"} -->
+
+**Ausstellung**
+§ 157. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12149070","since":"1994-07-09"} -->
+
+**III. ABSCHNITT**
+**Meßbrief**
+**Vermessung**
+§ 158. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR12149071","since":"1994-07-09"} -->
+
+**Vermessungsgrößen**
+§ 159. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR12149072","since":"1994-07-09"} -->
+
+**IV. ABSCHNITT**
+**Ausrüstungs-Sicherheitszeugnis**
+**Besichtigung**
+§ 160. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12149073","since":"1994-07-09"} -->
+
+**Frist**
+§ 161. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12149074","since":"1994-07-09"} -->
+
+**Verbot von Änderungen**
+§ 162. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12149075","since":"1994-07-09"} -->
+
+**V. ABSCHNITT**
+**Anforderungen an Jachten**
+**Rumpf und Aufbauten**
+§ 163. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12149076","since":"1994-07-09"} -->
+
+**Inneneinrichtung**
+§ 164. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR12149077","since":"1994-07-09"} -->
+
+**Allgemeine Ausrüstung**
+§ 165. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12149078","since":"1994-07-09"} -->
+
+**Nautische Ausrüstung**
+§ 166. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12149150","since":"1994-07-09"} -->
+
+**Sicherheits- und Seenotausrüstung**
+§ 167. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12149079","since":"1994-07-09"} -->
+
+**Werkzeug, Reservematerial**
+§ 168. (Anm.: aufgehoben durch § 10, BGBl. Nr. 502/1994)
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12149080","since":"1981-04-15"} -->
