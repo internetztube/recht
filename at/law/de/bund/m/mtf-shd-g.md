@@ -90,6 +90,9 @@ language_status: "official"
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40142526","since":"1997-09-01","amended_by":"BGBl. Nr. 449/1990"} -->
 
+**IV. TEIL.**
+**Sanitätshilfsdienste.**
+| (Anm.: 1. Hauptstück aufgehoben durch BGBl. I Nr. 108/1997) |
 **2. HAUPTSTÜCK**
 **Sonstige Sanitätshilfsdienste.**
 § 44. In das Gebiet der Sanitätshilfsdienste fallen ferner:
