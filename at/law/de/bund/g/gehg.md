@@ -1411,8 +1411,9 @@ der Amtszu-
 lagengruppe I II III IV
 ------------------------------------------------------------------
 Universitäten mehr als mehr als mehr als 2 000 oder
-(Hochschulen) 10 000 5 000 2 000 weniger
-mit Hörern Hörern Hörern Hörern
+(Universitäten 10 000 5 000 2 000 weniger
+der Künste) Hörern Hörern Hörern Hörern
+mit
 ------------------------------------------------------------------
 Fakultäten mehr als mehr als mehr als 2 000 oder
 mit 10 000 5 000 2 000 weniger
