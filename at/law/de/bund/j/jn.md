@@ -428,6 +428,13 @@ Bezirksgerichte.
 **§. 50.**
 Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR12020831","since":"1993-07-01","amended_by":"BGBl. Nr. 756/1992"} -->
+
+§ 52.
+(1) An Orten, an denen ein selbständiges Handelsgericht und Bezirksgerichte für Handelssachen bestehen, gehören die im § 51 Abs. 1 angeführten Streitigkeiten, bei denen der Streitgegenstand an Geld oder Geldeswert die Summe von 100 000 S nicht übersteigt, vor die Bezirksgerichte für Handelssachen.
+(2) Im gleichen Umfange sind die etwa an anderen Orten bestehenden besonderen Bezirksgerichte für Handelssachen zur Ausübung der Gerichtsbarkeit in Streitsachen zuständig.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12020833","since":"1898-01-01"} -->
 
