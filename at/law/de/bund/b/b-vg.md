@@ -582,9 +582,10 @@ Artikel 53. (1) Der Nationalrat kann durch Beschluß Untersuchungsausschüsse ei
 (3) Die Gerichte und alle anderen Behörden sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen Folge zu leisten; alle öffentlichen Ämter haben auf Verlangen ihre Akten vorzulegen.
 
 ## Art. 54
-<!-- {"label":"Art. 54","id":"NOR12014145","since":"1993-01-01","amended_by":"BGBl. Nr. 868/1992"} -->
+<!-- {"label":"Art. 54","id":"NOR12014932","since":"1994-04-01"} -->
 
-Artikel 54. Der Nationalrat wirkt an der Festsetzung von Post- und Fernmeldegebühren, von Preisen der Monopolgegenstände sowie von Bezügen der in einem Dienstverhältnis zum Bund stehenden Personen, die in Betrieben des Bundes ständig beschäftigt sind, mit. Diese Mitwirkung wird durch Bundesverfassungsgesetz geregelt.
+Artikel 54
+Der Nationalrat wirkt an der Festsetzung von Postgebühren, von Preisen der Monopolgegenstände sowie von Bezügen der in einem Dienstverhältnis zum Bund stehenden Personen, die in Betrieben des Bundes ständig beschäftigt sind, mit. Diese Mitwirkung wird durch Bundesverfassungsgesetz geregelt.
 
 ## Art. 55
 <!-- {"label":"Art. 55","id":"NOR12011524","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
