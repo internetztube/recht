@@ -138,22 +138,22 @@ der Erwerber,
 die am Erwerbsvorgang beteiligten Personen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12057381","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 10","id":"NOR40025106","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
-Abgabenerklärung
+**Abgabenerklärung**
 § 10. (1) Über Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, ist bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden ist, zweitfolgenden Monats beim Finanzamt eine Abgabenerklärung vorzulegen. Sind Erwerbsvorgänge von der Besteuerung ausgenommen, so ist die Abgabenerklärung bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden wäre, zweitfolgenden Monats vorzulegen. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluß, usw.) ausgefertigt worden, so ist sie der Abgabenerklärung in Abschrift anzuschließen. Diese Verpflichtungen entfallen insgesamt bei Erwerbsvorgängen, für die gemäß § 11 eine Selbstberechnung der Steuer erfolgt.
-(2) Zur Vorlage der Abgabenerklärung sind die im § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb eines Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben, zur ungeteilten Hand verpflichtet.
+(2) Zur Vorlage der Abgabenerklärung sind die im § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb eines Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben, zur ungeteilten Hand verpflichtet. Notare und Rechtsanwälte haben die Abgabenerklärung elektronisch zu übermitteln, sofern dies dem Notar oder Rechtsanwalt auf Grund seiner technischen Voraussetzungen zumutbar ist. Ist über den in der elektronischen Abgabenerklärung enthaltenen Erwerbsvorgang eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunden lesend zuzugreifen. Abweichend von Abs. 1 ist die Schrift nur über Verlangen der Abgabenbehörde vorzulegen; auf der Schrift ist der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) anzugeben. Der Bundesminister für Finanzen wird ermächtigt, die Übermittlung der elektronischen Abgabenerklärung mit Verordnung näher zu regeln.
 (3) Eine Abgabenerklärung (Abs. 1) ist bis zum 15. Tag des auf den Kalendermonat, in dem die Leistung gewährt wird, zweitfolgenden Monats jedenfalls dann vorzulegen, wenn
 - 1. die Gegenleistung des Erwerbers durch Gewährung von zusätzlichen Leistungen neben der beim Erwerbsvorgang vereinbarten Gegenleistung erhöht wird,
 - 2. der Erwerber des Grundstückes anderen Personen als dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß sie auf den Erwerb des Grundstückes verzichten,
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12057842","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40025107","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Befugnis zur Selbstberechnung
-§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12 bis 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, ausgenommen gemäß § 3 Abs. 1 Z 2 steuerbefreite Erwerbe von Todes wegen sowie die gemäß § 3 Abs. 1 Z 3 steuerbefreiten Erwerbsvorgänge, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen. Für Grundstücksschenkungen unter einer Auflage sowie für Grundstücksschenkungen, die teils entgeltlich und teils unentgeltlich sind, ist eine Selbstberechnung nur dann zulässig, wenn auch die Schenkungssteuer vom Parteienvertreter selbst berechnet wird (§ 23a des Erbschafts- und Schenkungssteuergesetzes 1955).
-(2) Das für die Erhebung der Steuer sachlich zuständige Finanzamt, von dessen Bereich aus der Parteienvertreter seine Berufstätigkeit vorwiegend ausübt, kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 bis 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
+§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, ausgenommen gemäß § 3 Abs. 1 Z 2 steuerbefreite Erwerbe von Todes wegen sowie die gemäß § 3 Abs. 1 Z 3 steuerbefreiten Erwerbsvorgänge, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen. Für Grundstücksschenkungen unter einer Auflage sowie für Grundstücksschenkungen, die teils entgeltlich und teils unentgeltlich sind, ist eine Selbstberechnung nur dann zulässig, wenn auch die Schenkungssteuer vom Parteienvertreter selbst berechnet wird (§ 23a des Erbschafts- und Schenkungssteuergesetzes 1955).
+(2) Das für die Erhebung der Steuer sachlich zuständige Finanzamt, von dessen Bereich aus der Parteienvertreter seine Berufstätigkeit vorwiegend ausübt, kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
 
 ## § 12
@@ -167,28 +167,20 @@ Befugnis zur Selbstberechnung
 Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn keine Grunderwerbsteuer bzw. Eintragungsgebühr anfällt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12057384","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 13","id":"NOR40025109","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
-Erhebung der Steuer bei Selbstberechnung
-§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt vorzulegen. Aus der Anmeldung muß sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und die Eintragungsgebühren nach dem Gerichtsgebührengesetz selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung. Der Anmeldung sind alle bezughabenden Angaben des Erfassungsbuches (§ 14) je Erwerbsvorgang im Sinn des § 10 Abs. 1 beizufügen. Die Anmeldung samt beigefügten Angaben des Erfassungsbuches hat im Wege der automationsunterstützten Datenübermittlung zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, das Verfahren der automationsunterstützten Datenübermittlung und den Inhalt der Anmeldung durch Verordnung festzulegen, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen, im Einvernehmen mit dem Bundesminister für Justiz. In der Verordnung kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten geeigneten öffentlichrechtlichen oder privatrechtlichen Übermittlungsstelle bedienen kann.
-(2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf ein Vermerk über den Umstand der Selbstberechnung unter Hinweis auf die Eintragung im Erfassungsbuch anzubringen.
+**Erhebung der Steuer bei Selbstberechnung**
+§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt vorzulegen. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und die Eintragungsgebühren nach dem Gerichtsgebührengesetz selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
+(2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf der Umstand der Selbstberechnung und der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) zu vermerken.
 (3) Ein gemäß § 201 BAO festgesetzter Steuerbetrag hat den im Abs. 1 genannten Fälligkeitstag. Die selbstzuberechnende Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR12057385","since":"1999-01-13"} -->
-
-Erfassungsbuch
-§ 14. (1) Parteienvertreter haben unter Bedachtnahme auf die Lage des Grundstückes getrennt nach Bundesländern Erfassungsbücher zu führen.
-(2) Das Erfassungsbuch hat die für die Überwachung der vollständigen Erfassung der Erwerbsvorgänge und der Berechnung der Steuer sowie der Eintragungsgebühren maßgebenden Angaben zu enthalten. Insbesondere sind Angaben zur Beschreibung des Grundstücks, zum Erwerber, zum Veräußerer und zum Erwerbsvorgang aufzunehmen. Der Bundesminister für Finanzen wird ermächtigt, die Form und den Inhalt des Erfassungsbuches mit Verordnung festzulegen, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen, im Einvernehmen mit dem Bundesminister für Justiz.
-(3) Die Eintragungen in das Erfassungsbuch sind nach dem Datum der Selbstberechnung geordnet vorzunehmen.
-
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12057386","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40025111","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
-Aufbewahrung, Überprüfung
-§ 15. (1) Der Parteienvertreter hat das Erfassungsbuch, die Abschriften (Durchschriften) der Erklärungen (§ 12) und die Abschriften (Durchschriften, Gleichschriften) der über den Erwerbsvorgang ausgefertigten Schriften sieben Jahre aufzubewahren. Im übrigen ist § 132 BAO anzuwenden.
-(2) Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher im Erfassungsbuch aufzunehmenden Angaben (§ 14) durchzuführen.
+**Aufbewahrung, Überprüfung**
+§15. (1) Der Parteienvertreter hat die Abschriften (Durchschriften) der Erklärungen (§12) und die Abschriften (Durchschriften, Gleichschriften) der über den Erwerbsvorgang ausgefertigten Schriften sieben Jahre aufzubewahren. Im Übrigen ist §132 BAO anzuwenden.
+(2) Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher in der Anmeldung enthaltenen Angaben durchzuführen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12054043","since":"1994-08-27"} -->
@@ -212,7 +204,7 @@ Nichtfestsetzung oder Abänderung der Steuer
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40019047","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40025112","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Übergangsbestimmungen und Aufhebung
 bisheriger Rechtsvorschriften
@@ -221,7 +213,8 @@ bisheriger Rechtsvorschriften
 (2a) Die §§ 11 Abs. 1, 13 Abs. 1 und 14 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999, sind auf Erwerbsvorgänge anzuwenden, für die die Selbstberechnung nach dem 30. Juni 1999 erfolgt.
 (2b) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 1999 verwirklicht werden.
 (2c) § 6 Abs. 1, Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 2000 verwirklicht werden.
-(2c) § 3 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 2001 verwirklicht werden.
+(2d) § 3 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 2001 verwirklicht werden.
+(2e) Die §§ 10 Abs. 2, 11 Abs. 1 und 2, 13 Abs. 1 und 2, 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001, sind auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2001 entsteht. Erwerbsvorgänge, für die die Steuerschuld im Jänner 2002 entsteht und für die von der Möglichkeit der Selbstberechnung Gebrauch gemacht wird, sind spätestens in die am 15. April 2002 vorzulegende Anmeldung aufzunehmen; wird von der Möglichkeit der Selbstberechnung nicht Gebrauch gemacht, so ist die Abgabenerklärung für diese Erwerbsvorgänge spätestens am 15. April 2002 elektronisch zu übermitteln. Die §§ 10 Abs. 2, 11 Abs. 1 und 2, 13 Abs. 1 und 2, 14, 15 Abs. 1 und 2, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 144/2001, sind auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld vor dem 1. Jänner 2002 entsteht.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
