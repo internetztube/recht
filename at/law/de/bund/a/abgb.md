@@ -246,6 +246,13 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 (2) Ungeachtet des Abs. 1, kann ein Ehegatte vorübergehend gesondert Wohnung nehmen, solange ihm ein Zusammenleben mit dem anderen Ehegatten, besonders wegen körperlicher Bedrohung, unzumutbar oder dies aus wichtigen persönlichen Gründen gerechtfertigt ist.
 (3) In den Fällen der Abs. 1 und 2 kann jeder der Ehegatten vor oder auch nach der Verlegung der Wohnung oder der gesonderten Wohnungnahme die Entscheidung des Gerichtes beantragen. Das Gericht hat im Verfahren außer Streitsachen festzustellen, ob das Verlangen auf Verlegung der gemeinsamen Wohnung oder die Weigerung mitzuziehen oder die gesonderte Wohnungnahme durch einen Ehegatten rechtmäßig war oder ist. Es hat bei der Entscheidung auf die gesamten Umstände der Familie, besonders auf das Wohl der Kinder, Bedacht zu nehmen.
 
+## § 93
+<!-- {"label":"§ 93","id":"NOR12017782","since":"1986-03-01","amended_by":"BGBl. Nr. 97/1986"} -->
+
+§ 93. (1) Die Ehegatten haben den gleichen Familiennamen zu führen. Dieser ist der Familienname eines der Ehegatten, den die Verlobten vor oder bei der Eheschließung in öffentlicher oder öffentlich beglaubigter Urkunde als gemeinsamen Familiennamen bestimmt haben. Mangels einer solchen Bestimmung wird der Familienname des Mannes gemeinsamer Familienname.
+(2) Derjenige Ehegatte, der nach Abs. 1 den Familiennamen des anderen Ehegatten als gemeinsamen Familiennamen zu führen hat, hat hiebei das höchstpersönliche Recht, seinen bisherigen Familiennamen unter Setzung eines Bindestrichs nachzustellen. Er hat das Recht zu verlangen, daß er in Urkunden aller Art mit diesem Doppelnamen bezeichnet wird. Die Führung der Personenstandsbücher und die Ausstellung von Personenstandsurkunden werden durch diese Anordnungen nicht berührt.
+(3) Ein Familienname, der von einem früheren Ehegatten aus einer geschiedenen oder aufgehobenen Ehe abgeleitet wird, darf weder im Sinn des Abs. 1 als gemeinsamer Familienname bestimmt oder geführt noch im Sinn des Abs. 2 nachgestellt werden; dann beziehen sich die Abs. 1 und 2 auf den zuletzt vor der Schließung der geschiedenen oder aufgehobenen Ehe geführten Familiennamen.
+
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12017783","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
 
