@@ -48,6 +48,14 @@ Veröffentlichung; Übersetzung
 § 4. (1) Die europäische Patentanmeldung gibt dem Anmelder vom Tag ihrer Veröffentlichung gemäß Art. 93 EPÜ an einstweilen gegen denjenigen einen Anspruch auf eine den Umständen angemessene Entschädigung, der den Gegenstand der Anmeldung unbefugt benützt hat (§ 22 Abs. 1 PatG). Der europäischen Anmeldung wird der Schutz nach Art. 64 EPÜ nicht gewährt.
 (2) Ist die europäische Patentanmeldung nicht in deutscher Sprache veröffentlicht worden, so besteht der Anspruch gemäß Abs. 1 erst von dem Tag an, an dem eine vom Anmelder eingereichte Übersetzung der Patentansprüche ins Deutsche vom Österreichischen Patentamt nach Entrichtung der Veröffentlichungsgebühr (§ 22) in sinngemäßer Anwendung des § 3 Abs. 1 veröffentlicht oder dem Benützer des Gegenstandes der Anmeldung übermittelt worden ist.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12031407","since":"1984-12-01","amended_by":"BGBl. Nr. 234/1984"} -->
+
+Übersetzung der europäischen Patentschrift
+§ 5. (1) Wird die europäische Patentschrift nicht in deutscher Sprache herausgegeben, so ist spätestens drei Monate nach der Veröffentlichung des Hinweises auf die Erteilung des europäischen Patentes im Europäischen Patentblatt beim Österreichischen Patentamt eine Übersetzung der Patentschrift ins Deutsche einzureichen und eine Veröffentlichungsgebühr (§ 22) zu zahlen. Das Österreichische Patentamt veröffentlicht die Übersetzung als Druckschrift.
+(2) Abs. 1 ist sinngemäß auf die Vorlage der Übersetzung der durch die Entscheidung der Einspruchsabteilung geänderten Fassung der europäischen Patentschrift (Art. 102 Abs. 3 EPÜ) anzuwenden.
+(3) Werden gemäß Abs. 1 oder 2 erforderliche Übersetzungen nicht fristgerecht beim Österreichischen Patentamt eingereicht, werden Formgebrechen der Übersetzung (§ 21) trotz Aufforderung nicht innerhalb der zu ihrer Behebung gesetzten Frist behoben oder wird die Entrichtung der Gebühr nicht ordnungsgemäß (§ 168 Abs. 3 PatG) innerhalb der zur Nachreichung der Belege eingeräumten Frist nachgewiesen, so gelten die Wirkungen des europäischen Patentes als von Anfang an nicht eingetreten. In der Aufforderung zur Nachreichung der Belege ist der zu zahlende Betrag anzugeben.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12031408","since":"1979-02-15"} -->
 
@@ -79,6 +87,25 @@ An das Österreichische Patentamt zu zahlende Jahresgebühren
 (5) Bei Zahlung nach Fälligkeit ist neben der Jahresgebühr ein Zuschlag von 20 vom Hundert zu entrichten. Dieser Zuschlag entfällt bei der ersten an das Österreichische Patentamt zu entrichtenden Jahresgebühr, wenn sie innerhalb von drei Monaten nach Fälligkeit eingezahlt wird.
 (6) Die Jahresgebühren können von jeder an dem Patent interessierten Person eingezahlt werden.
 (7) Noch nicht fällige Jahresgebühren sind dem Einzahler zurückzuerstatten, wenn auf das Patent verzichtet wird oder wenn das Patent sonst vor Fälligkeit in Wegfall kommt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12031411","since":"1984-12-01","amended_by":"BGBl. Nr. 234/1984"} -->
+
+Umwandlungsantrag
+§ 9. (1) Auf Antrag des Anmelders einer europäischen Patentanmeldung leitet das Österreichische Patentamt das Verfahren zur Erteilung eines Patentes ein, wenn die europäische Patentanmeldung nach Art. 77 Abs. 5 oder Art. 162 Abs. 4 EPÜ als zurückgenommen gilt.
+(2) Ist der Umwandlungsantrag dem Österreichischen Patentamt übermittelt worden oder, wenn der Antrag beim Österreichischen Patentamt zu stellen war, dort eingereicht worden, so ist der Antragsteller mit Vorbescheid (§ 99 PatG) aufzufordern, innerhalb einer Frist von drei Monaten
+- a) die Anmeldegebühr (§ 166 Abs. 1 PatG) zu bezahlen und erforderlichenfalls
+- b) eine Übersetzung der europäischen Patentanmeldung ins Deutsche einzureichen, und zwar in der ursprünglich eingereichten Fassung sowie gegebenenfalls in einer geänderten Fassung, die der Anmelder dem Erteilungsverfahren vor dem Österreichischen Patentamt zugrunde zu legen wünscht.
+(3) Bei vorschriftsmäßig umgewandelten Patentanmeldungen gilt der Anmeldetag der europäischen Patentanmeldung als Tag der Anmeldung im Sinne des § 87 Abs. 2 PatG.
+(4) Für das auf die umgewandelte Patentanmeldung erteilte Patent sind Jahresgebühren nach § 166 PatG zu zahlen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12031412","since":"1984-12-01","amended_by":"BGBl. Nr. 234/1984"} -->
+
+Nichtigkeitsgründe
+§ 10. (1) Europäische Patente können aus den im Art. 138 Abs. 1 lit. a bis d EPÜ einschließlich § 48 Abs. 1 Z 4 PatG vorgesehenen Gründen nichtig erklärt und aus dem im Art. 138 Abs. 1 lit. e EPÜ vorgesehenen Grund aberkannt werden.
+(2) Soweit und solange ein Vorbehalt Österreichs gemäß Art. 167 Abs. 2 lit. a EPÜ wirksam ist, können europäische Patente nichtig erklärt werden, soweit sie Schutz für chemische Erzeugnisse als solche, für Nahrungsmittel als solche für Menschen oder für Arzneimittel als solche gewähren, es sei denn, das Patent betrifft ein Verfahren zur Herstellung oder Verwendung eines chemischen Erzeugnisses oder ein Verfahren zur Herstellung eines Nahrungsmittels für Menschen oder eines Arzneimittels.
+(3) Das europäische Patent kann ferner nichtig erklärt werden, wenn sich ergibt, daß die Erfindung Gegenstand eines älteren österreichischen Patentes ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12031413","since":"1979-02-15"} -->
@@ -146,6 +173,19 @@ Ausgewähltes Amt
 (2) Nach dem Inkrafttreten des EPÜ für die Republik Österreich kann der Bundesminister für Handel, Gewerbe und Industrie die Zustimmung erteilen, wenn die Voraussetzungen nach Abs. 3 oder nach dem Zentralisierungsprotokoll gegeben sind.
 (3) (Verfassungsbestimmung) In einem Vertrag zwischen dem Präsidenten des Europäischen Patentamtes und dem Bundesminister für Handel, Gewerbe und Industrie kann dem Österreichischen Patentamt die selbständige Durchführung von internationalen Recherchen und internationalen vorläufigen Prüfungen nach dem PCT zugunsten von Entwicklungsländern übertragen werden.
 (4) (Verfassungsbestimmung) In den zwischen dem Generaldirektor der Weltorganisation für geistiges Eigentum und dem Bundesminister für Handel, Gewerbe und Industrie abzuschließenden Verträgen (Art. 16 Abs. 3 lit. b und Art. 32 Abs. 3 PCT) sind die die Durchführung der internationalen Recherche und der internationalen vorläufigen Prüfung betreffenden Rechte und Pflichten der Vertragsparteien, insbesondere die ausdrückliche Verpflichtung zur Anwendung und Beachtung der gemeinsamen Regeln für die Durchführung internationaler Recherchen und internationaler vorläufiger Prüfungen, festzulegen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12031422","since":"1984-12-01","amended_by":"BGBl. Nr. 234/1984"} -->
+
+Gebühren für die internationale Recherche und die internationale
+vorläufige Prüfung
+§ 19. (1) Die Gebühr für die Durchführung der internationalen Recherche und aller anderen Aufgaben, die internationalen Recherchenbehörden durch den PCT und seine Ausführungsordnung übertragen werden ("Recherchengebühr"), entspricht der Gebühr für den Antrag auf Durchführung einer Recherche gemäß § 57a Z 1 PatG.
+(2) Ist die internationale Anmeldung nicht einheitlich (Art. 3 Abs. 4 lit. iii PCT), so ist der internationale Recherchenbericht für die Teile der internationalen Anmeldung zu erstellen, die sich auf die in den Ansprüchen zuerst erwähnte Erfindung beziehen. Für jede weitere Erfindung oder Gruppe von Erfindungen, die so zusammenhängen, daß sie eine einzige allgemeine erfinderische Idee verwirklichen, ist eine zusätzliche Gebühr in der Höhe der Recherchengebühr zu bezahlen.
+(3) Wird für die internationale Anmeldung die Priorität einer früheren internationalen Anmeldung in Anspruch genommen, die vom Österreichischen Patentamt als Internationale Recherchenbehörde recherchiert worden ist, so ist die geleistete Recherchengebühr im Ausmaß von 75 vom Hundert zu erstatten, wenn der erste Recherchenbericht ganz oder zum wesentlich überwiegenden Teil bei der Erstellung des internationalen Recherchenberichtes verwendet werden kann. Gleiches gilt, wenn im Antrag der internationalen Anmeldung auf eine frühere Recherche internationaler Art (Art. 15 Abs. 5 PCT) Bezug genommen wurde und die Recherche internationaler Art bei der Erstellung des internationalen Recherchenberichtes ganz oder zum wesentlichen überwiegenden Teil verwendet werden kann.
+(4) Die Gebühr für die Durchführung der internationalen vorläufigen Prüfung und aller anderen Aufgaben, die mit der internationalen vorläufigen Prüfung beauftragten Behörden durch den PCT und seine Ausführungsordnung übertragen werden ("Gebühr für die vorläufige Prüfung"), entspricht der Gebühr für den Antrag auf Erstattung eines Gutachtens gemäß § 57a Z 2 PatG, wenn der Stand der Technik vom Antragsteller bekanntgegeben wird. Die Gebühr wird gleichzeitig mit der zugunsten des Internationalen Büros der Weltorganisation für geistiges Eigentum zu zahlenden Bearbeitungsgebühr fällig.
+(5) Stellt das Österreichische Patentamt fest, daß die internationale Anmeldung nicht einheitlich ist und fordert es den Anmelder zur Einschränkung der Ansprüche oder zur Zahlung zusätzlicher Gebühren auf, so sind die Höhe der zusätzlichen Gebühren und die Gründe hiefür anzugeben. Schränkt der Anmelder seine Ansprüche auf eine einheitliche Erfindung oder Gruppe von Erfindungen ein, so ist für jede weitere Erfindung oder Gruppe von Erfindungen, die so zusammenhängen, daß sie eine einzige allgemeine erfinderische Idee verwirklichen, eine zusätzliche Gebühr in der Höhe der Gebühr für die vorläufige Prüfung zu bezahlen.
+(6) Die Entrichtung von Gebühren gemäß den Abs. 1 bis 5 gilt erst als erfolgt, wenn sie gemäß § 168 Abs. 3 PatG nachgewiesen ist.
+(7) Über Rechtsmittel gegen Entscheidungen über den Widerspruch eines Anmelders gegen eine vom Österreichischen Patentamt nach Art. 17 Abs. 3 lit. a PCT oder nach Art. 34 Abs. 3 lit. a PCT festgesetzte zusätzliche Gebühr entscheidet die Beschwerdeabteilung des Österreichischen Patentamtes.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12031423","since":"1979-02-15"} -->
