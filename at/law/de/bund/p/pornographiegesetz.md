@@ -54,11 +54,6 @@ language_status: "official"
 
 § 5. Ist eine nach § 1 strafbare Handlung beim Betriebe eines Gewerbes oder einer anderen Unternehmung begangen worden, so kann im Strafurteil auch auf Entziehung des Gewerbes oder der Berechtigung zur Fortführung des Unternehmens auf bestimmte Zeit, und zwar höchstens auf die Dauer von fünf Jahren, erkannt werden, wenn der Unternehmer oder sein Stellvertreter von der strafbaren Handlung Kenntnis hatten oder es bei der Auswahl des Angestellten, der die Tat verübt hat, an der erforderlichen Sorgfalt fehlen ließen.
 
-## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12058551","since":"1975-01-01"} -->
-
-§ 6. (Anm.: aufgehoben durch Art. IX Abs. 1 Strafrechtsanpassungsgesetz, BGBl. Nr. 422/1974).
-
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12058552","since":"1950-05-14"} -->
 
