@@ -61,6 +61,16 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 **Einbeziehung im Verordnungsweg**
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12095347","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Unterbrechung der Versicherung**
+§ 7. (1) Die Versicherung wird für die Zeit eines Urlaubes gegen Einstellung der Bezüge (Karenzurlaub) unterbrochen.
+(2) Die Unterbrechung der Krankenversicherung tritt nicht ein,
+- 1. sofern der Urlaub die Dauer eines Monates nicht überschreitet;
+- 2. während der Dauer des Bezuges von Karenzurlaubsgeld nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 395/1974 oder gleichartigen Bestimmungen und eines anschließenden Karenzurlaubes bis zur Vollendung des zweiten Lebensjahres des Kindes;
+- 3. wenn der Versicherte die Aufrechterhaltung der Krankenversicherung innerhalb von sechs Wochen ab dem Zeitpunkt beantragt, ab dem sonst die Unterbrechung eintreten würde.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12095348","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
 
@@ -542,6 +552,20 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 
 **Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
 § 61b. Die Versicherungsanstalt hat sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12095539","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Heilmittel**
+§ 64. (1) Die Heilmittel umfassen
+- 1. die notwendigen Arzneien und
+- 2. die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
+(2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken übernommen.
+(3) Für den Bezug eines jeden Heilmittels auf Rechnung der Versicherungsanstalt ist, soweit im folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 42 S (Anm. 1) zu zahlen. Werden mehrere Heilmittel auf einem Rezept verordnet, so sind so oft 42 S zu zahlen, als Heilmittel bezogen werden. An die Stelle des Betrages von 42 S tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1998, der unter Bedachtnahme auf § 108 Abs. 9 des Allgemeinen Sozialversicherungsgesetzes mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung der Versicherungsanstalt zu zahlen.
+(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
+(5) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der Anspruchsberechtigten nach Maßgabe der Richtlinien des Hauptverbandes von der Einhebung der Rezeptgebühr abzusehen oder eine bereits entrichtete Rezeptgebühr rückzuerstatten.
+(___________________
+Anm. 1: gemäß BGBl. Nr. 764/1996 für 1997: 42 S)
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12095540","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1994"} -->
