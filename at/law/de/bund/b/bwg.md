@@ -380,6 +380,12 @@ Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
 - 2. bei weiteren Verstößen die Aufnahme neuer Geschäftstätigkeiten in Österreich zu untersagen.
 (3) Verliert das Finanzinstitut gemäß Abs. 1 die Berechtigung zur Ausübung seiner Tätigkeiten, so hat ihm der Bundesminister für Finanzen unverzüglich die Aufnahme neuer Geschäftstätigkeiten zu untersagen. § 6 Abs. 4 und 5 ist anzuwenden.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12052383","since":"1994-01-01"} -->
+
+§ 18. (1) Verletzt ein österreichisches Finanzinstitut, das seine Tätigkeiten in einem Mitgliedstaat durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, trotz Aufforderung durch die zuständigen Behörden, den rechtmäßigen Zustand herzustellen, weiter die nationalen Vorschriften des Aufnahmemitgliedstaates, so hat der Bundesminister für Finanzen nach Verständigung durch die zuständigen Behörden des Aufnahmemitgliedstaates geeignete Maßnahmen nach § 70 Abs. 4 zu setzen, um den gesetzeskonformen Zustand im Aufnahmemitgliedstaat herzustellen. Die zuständige Behörde des Aufnahmemitgliedstaates ist von den getroffenen Maßnahmen unverzüglich schriftlich in Kenntnis zu setzen.
+(2) Wird einem österreichischen Finanzinstitut die Berechtigung zur Ausübung seiner Tätigkeit entzogen, so hat der Bundesminister für Finanzen dies den zuständigen Behörden der Mitgliedstaaten, in denen es seine Tätigkeiten ausübt, unverzüglich schriftlich zur Kenntnis zu bringen.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12052384","since":"1994-01-01"} -->
 
@@ -1448,6 +1454,13 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 
 § 80. (1) Der Bundesminister für Finanzen hat der Oesterreichischen Nationalbank Beobachtungen grundsätzlicher Art oder besonderer Bedeutung auf dem Gebiete des Bankwesens mitzuteilen. Darüber hinaus hat er der Oesterreichischen Nationalbank jene Bescheide zu übermitteln, deren Kenntnis zur Erfüllung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist.
 (2) Vor der Erlassung von Verordnungen auf Grund dieses Bundesgesetzes ist die Oesterreichische Nationalbank anzuhören.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12052450","since":"1994-01-01"} -->
+
+§ 81. (1) Zur Beratung des Bundesministers für Finanzen und der Oesterreichischen Nationalbank über Fragen des Bankwesens und über die Entsendung von Prüfern gemäß § 70 Abs. 1 Z 3 ist beim Bundesministerium für Finanzen eine aus vier Mitgliedern bestehende Expertenkommission einzurichten. Der Bundesminister für Finanzen hat zwei Mitglieder und zwei Ersatzmitglieder auf Vorschlag der Oesterreichischen Nationalbank zu bestellen, zu zwei Mitgliedern und zwei Ersatzmitgliedern hat er Bedienstete des Bundesministeriums für Finanzen zu bestellen.
+(2) Die Expertenkommission ist beschlußfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Empfehlungen der Expertenkommission können mit Stimmenmehrheit abgegeben werden. Die Expertenkommission hat sich nach ihrer Konstituierung mit Dreiviertelmehrheit eine Geschäftsordnung zu geben. Sie hat einen Vorsitzenden (Stellvertreter) für die Dauer von zwei Jahren zu wählen; die Wiederwahl ist zulässig.
+(3) Die Expertenkommission ist vom Vorsitzenden, bis zu dessen Bestellung vom Bundesminister für Finanzen, mindestens viermal im Kalenderjahr einzuberufen. Sie hat auf Vorschlag von zwei Mitgliedern auch kurzfristig zusammenzutreten. Die Einsetzung von Untergruppen für spezielle Sachfragen und Fragen der laufenden Bankenaufsicht ist zulässig.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12052451","since":"1994-01-01"} -->
