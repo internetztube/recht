@@ -1972,6 +1972,11 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (6) Für eine Anstaltspflege vor dem 1. Jänner 1997, die nach Verpflegstagen abgerechnet wird, ist § 125 Abs. 1 in der am 31. Dezember 1996 geltenden Fassung weiterhin anzuwenden.
 (7) § 24a ist für Zusatzbeiträge in der Krankenversicherung (§ 20a), die für die Jahre 1997 bis 2000 geleistet werden, nicht anzuwenden.
 
+## § 185
+<!-- {"label":"§ 185","id":"NOR12095351","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+§ 185. § 1 Abs. 1 Z 15 und 16, § 5 Abs. 1 Z 4, § 6 Abs. 1 Z 3, § 13 Abs. 2, § 19 Abs. 1 Z 3, § 26 Abs. 1 Z 3 und § 132 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
+
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12095352","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
