@@ -452,13 +452,13 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (2) Die Entscheidung über den Verfall steht dem Vollzugsgerichte zu (§ 16 Abs. 2 Z. 2).
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12037091","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 38","id":"NOR40033871","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **Zweiter Unterabschnitt**
 **Verpflegung, Bekleidung und Unterbringung**
 **Verpflegung**
 § 38. (1) Die Strafgefangenen sind mit einfacher Anstaltskost ausreichend zu verpflegen. Die Kost muß den ernährungswissenschaftlichen Erkenntnissen entsprechen und schmackhaft sein; sie ist zu den für die Einnahme von Mahlzeiten allgemein üblichen Tageszeiten auszugeben.
-(2) Bei der Verpflegung ist auf eine reichlichere Kost für Strafgefangene, die schwere Arbeit verrichten, auf Abweichungen von der allgemeinen Kost, die der Anstaltsarzt für einzelne Strafgefangene wegen ihres Gesundheitszustandes verordnet, sowie auf die dem Glaubensbekenntnis der Strafgefangenen entsprechenden Speisegebote Rücksicht zu nehmen; ist eine Rücksichtnahme auf diese Speisegebote nach den Einrichtungen der Anstalt nicht möglich, so ist den Strafgefangenen zu gestatten, sich insoweit eine diesen Geboten entsprechende Verpflegung unter Bedachtnahme auf Art und Maß der Anstaltskost von dritter Seite zur Verfügung stellen zu lassen.
+(2) Bei der Verpflegung ist auf eine reichlichere Kost für Strafgefangene, die Arbeit verrichten, auf Abweichungen von der allgemeinen Kost, die der Anstaltsarzt für einzelne Strafgefangene wegen ihres Gesundheitszustandes verordnet, sowie auf die dem Glaubensbekenntnis der Strafgefangenen entsprechenden Speisegebote Rücksicht zu nehmen; ist eine Rücksichtnahme auf diese Speisegebote nach den Einrichtungen der Anstalt nicht möglich, so ist den Strafgefangenen zu gestatten, sich insoweit eine diesen Geboten entsprechende Verpflegung unter Bedachtnahme auf Art und Maß der Anstaltskost von dritter Seite zur Verfügung stellen zu lassen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12037092","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -732,11 +732,11 @@ Höhe der Arbeitsvergütung
 § 70. Kann der Anstaltsarzt nicht erreicht werden, so ist in dringenden Fällen ein anderer Arzt herbeizurufen. Ein anderer Arzt ist ferner zuzuziehen, wenn der Anstaltsarzt dies nach Art und Schwere des Falles für zweckmäßig hält oder wenn der Strafgefangene bei Verdacht einer ernsten Erkrankung darum ansucht und die Kosten dafür übernimmt; zur Bestreitung dieser Kosten darf der Strafgefangene auch Gelder verwenden, die ihm sonst für die Verschaffung von Leistungen im Strafvollzug nicht zur Verfügung stehen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12037111","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 71","id":"NOR40033872","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **Überstellung in eine andere Anstalt**
 § 71. (1) Kann ein kranker oder verletzter Strafgefangener in der Anstalt nicht sachgemäß behandelt werden oder geht von ihm eine anders nicht abwendbare Gefährdung für die Gesundheit anderer aus, so ist er in die nächste Anstalt zu überstellen, die über Einrichtungen verfügt, die die erforderliche Behandlung oder Absonderung gewährleisten.
-(2) Kann der Strafgefangene auch in einer anderen Anstalt nicht sachgemäß behandelt werden oder wäre sein Leben durch die Überstellung dorthin gefährdet, so ist er in eine geeignete öffentliche Krankenanstalt zu bringen und dort erforderlichenfalls auch bewachen zu lassen. Die öffentlichen Krankenanstalten sind verpflichtet, den Strafgefangenen aufzunehmen und seine Bewachung zuzulassen. Die Pflegegebühr (§ 27 Abs. 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957) trägt der Bund bis zu dem Zeitpunkt, in dem der Strafvollzug nachträglich aufgeschoben oder beendet wird.
+(2) Kann der Strafgefangene auch in einer anderen Anstalt nicht sachgemäß behandelt werden oder wäre sein Leben durch die Überstellung dorthin gefährdet, so ist er in eine geeignete öffentliche Krankenanstalt zu bringen und dort erforderlichenfalls auch bewachen zu lassen. Die öffentlichen Krankenanstalten sind verpflichtet, den Strafgefangenen aufzunehmen und seine Bewachung zuzulassen. Die für die Unterbringung in öffentlichen Krankenanstalten anfallenden Kosten trägt der Bund, gegebenenfalls nach Maßgabe einer zwischen dem Bund und den Ländern diesbezüglich abgeschlossenen Vereinbarung gemäß Artikel 15a des Bundes-Verfassungsgesetzes (B-VG) oder einer diesbezüglich mit dem jeweiligen privaten Krankenanstaltenträger abgeschlossenen Vereinbarung, bis zu dem Zeitpunkt, in dem der Strafvollzug nachträglich aufgeschoben oder beendet wird.
 (3) Im Falle der Überstellung in eine öffentliche Krankenanstalt für Psychiatrie oder eine psychiatrische Abteilung eines öffentlichen allgemeinen Krankenhauses gelten im übrigen die Bestimmungen des Unterbringungsgesetzes, BGBl. Nr. 155/1990, in der jeweils geltenden Fassung mit folgenden Maßgaben:
 - 1. Die Überstellung ist ohne das in den §§ 8 und 9 des Unterbringungsgesetzes vorgesehene Verfahren unmittelbar vorzunehmen.
 - 2. Die Aufnahme- und Anhaltepflicht der Krankenanstalten richtet sich nach Abs. 2 erster und zweiter Satz. Untergebracht werden im Sinne des Unterbringungsgesetzes darf der Strafgefangene nur bei Vorliegen der Voraussetzungen des § 3 des Unterbringungsgesetzes.
@@ -900,7 +900,7 @@ Höhe der Arbeitsvergütung
 (3) Die zurückgehaltenen Schreiben sind zu den Personalakten zu nehmen und dem Strafgefangenen bei seiner Entlassung auszuhändigen, soweit nicht zu befürchten ist, daß der Entlassene davon zum Zwecke der Begehung einer gerichtlich strafbaren Handlung Gebrauch machen werde.
 
 ## § 90b
-<!-- {"label":"§ 90b","id":"NOR12037121","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 90b","id":"NOR40033873","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **Schriftverkehr mit öffentlichen Stellen, Rechtsbeiständen und Betreuungsstellen**
 § 90b. (1) Schreiben, die ein Strafgefangener unter zutreffender Angabe des Absenders an öffentliche Stellen (Abs. 4), Rechtsbeistände (Abs. 5) oder Betreuungsstellen (Abs. 6) richtet, dürfen in einem verschlossenen Umschlag zur Absendung gegeben werden.
@@ -914,7 +914,9 @@ Höhe der Arbeitsvergütung
 geöffnet werden. Gelesen werden dürfen solche Schreiben nur in den Fällen der Z 2 lit. b und c; soweit sich dabei der Verdacht bestätigt, sind die Schreiben zurückzuhalten.
 (4) Als öffentliche Stellen gelten
 - 1. der Bundespräsident, die Mitglieder der Bundesregierung, inländische allgemeine Vertretungskörper, Gerichte und andere Behörden, die Volksanwaltschaft sowie Angehörige einer dieser Stellen;
-- 2. die Europäische Kommission und der Europäische Gerichtshof für Menschenrechte sowie der nach dem Europäischen Übereinkommen zur Verhütung der Folter eingerichtete Ausschuß;
+- 1a. das Europäische Parlament, der Rat der Europäischen Union sowie die Kommission und der Gerichtshof der Europäischen Gemeinschaften;
+- 2. der Europäische Gerichtshof für Menschenrechte sowie der nach dem Europäischen Übereinkommen zur Verhütung der Folter eingerichtete Ausschuß;
+- 2a. die Internationalen Gerichte (§ 1 des Bundesgesetzes BGBl. Nr. 263/1996) und der Internationale Strafgerichtshof;
 - 3. bei ausländischen Strafgefangenen auch die konsularische Vertretung ihres Heimatstaates.
 (5) Als Rechtsbeistände gelten Rechtsanwälte, Notare, Verteidiger und Wirtschaftstreuhänder.
 (6) Als Betreuungsstellen gelten
@@ -1270,7 +1272,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Über vier Wochen hinaus darf ein Strafgefangener gegen seinen Willen ununterbrochen in Einzelhaft nur auf Anordnung des Vollzugsgerichtes angehalten werden, das hierüber auf Antrag des Anstaltsleiters zu entscheiden hat (§ 16 Abs. 2 Z 7). Ordnet das Vollzugsgericht die Aufrechterhaltung der Einzelhaft an, so hat es zugleich die Dauer der Aufrechterhaltung zu bestimmen. Über sechs Monate hinaus darf ein Strafgefangener nur auf sein Verlangen und nur mit Zustimmung des Anstaltsarztes ununterbrochen in Einzelhaft angehalten werden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12037141","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 126","id":"NOR40033874","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **Strafvollzug in gelockerter Form**
 § 126. (1) Strafgefangene, an denen zeitliche Freiheitsstrafen vollzogen werden, sind im Strafvollzug in gelockerter Form anzuhalten, soweit Einrichtungen für einen solchen Vollzug bestehen, diese Einrichtungen dadurch am besten genützt werden und zu erwarten ist, daß die Strafgefangenen die Lockerungen nicht mißbrauchen werden.
@@ -1280,7 +1282,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 3. Verlassen der Anstalt zum Zweck der Berufsausbildung und -fortbildung oder der Inanspruchnahme ambulanter Behandlungsmaßnahmen;
 - 4. ein oder zwei Ausgänge im Sinne des § 99a im Monat auch zu anderen als den dort genannten Zwecken.
 (3) Die Anordnung, daß ein Strafgefangener Arbeiten ohne Bewachung außerhalb der Anstalt und nicht für einen zur Anstalt gehörenden Wirtschaftsbetrieb zu verrichten hat (Freigang), darf nur mit Zustimmung des Strafgefangenen getroffen werden. Hiebei sowie in den Fällen des Abs. 2 Z 3 und 4 ist auch anzuordnen, wann der Strafgefangene in die Anstalt zurückzukehren hat.
-(4) Strafgefangenen, die im Strafvollzug in gelockerter Form angehalten werden, kann auch die Teilnahme an einem Ausgang in kleiner Gruppe und in Begleitung einer im Strafvollzug tätigen Person gestattet werden. Bei diesen Ausgängen dürfen die Strafgefangenen ihre eigene Kleidung tragen.
+(4) Strafgefangenen, die im Strafvollzug in gelockerter Form angehalten werden, kann auch die Teilnahme an einem Ausgang in kleiner Gruppe und in Begleitung einer im Strafvollzug tätigen Person gestattet werden. Bei diesen Ausgängen dürfen die Strafgefangenen ihre eigene Kleidung tragen. Strafgefangenen, denen Lockerungen nach Abs. 2 Z 2 und 3 gewährt werden, kann auch gestattet werden, die Bewegung im Freien (§ 43) außerhalb der Anstalt vorzunehmen.
 (5) Die Entscheidung darüber, ob ein Strafgefangener im Strafvollzug in gelockerter Form anzuhalten ist, steht unbeschadet des § 134 dem Anstaltsleiter zu.
 
 ## § 127
@@ -1579,16 +1581,16 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Vor der Entscheidung über eine bedingte Entlassung ist auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 167a
-<!-- {"label":"§ 167a","id":"NOR12037162","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 167a","id":"NOR40033875","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **Vollzug durch Aufnahme in öffentliche Krankenanstalten für Psychiatrie**
-§ 167a. (1) Die öffentlichen Krankenanstalten für Psychiatrie sind verpflichtet, die nach den §§ 158 Abs. 4 und 161 eingewiesenen Personen aufzunehmen und anzuhalten.
-(2) Unterbrechungen, Ausgänge und Entlassungen sind nur nach Maßgabe der §§ 162 und 166 Z 2 dieses Bundesgesetzes sowie des § 47 des Strafgesetzbuches zulässig. Im übrigen gelten für die Vollziehung der Anhaltung die §§ 33 bis 38 des Unterbringungsgesetzes, BGBl. Nr. 155/1990, in der jeweils geltenden Fassung mit folgenden Maßgaben sinngemäß:
+§167a. (1) Die öffentlichen Krankenanstalten für Psychiatrie sind verpflichtet, die nach den §§158 Abs.4 und 161 eingewiesenen Personen aufzunehmen und anzuhalten.
+(2) Unterbrechungen, Ausgänge und Entlassungen sind nur nach Maßgabe der §§162 und 166 Z2 dieses Bundesgesetzes sowie des §47 des Strafgesetzbuches zulässig. Im übrigen gelten für die Vollziehung der Anhaltung die §§33 bis 38 des Unterbringungsgesetzes, BGBl. Nr.155/1990, in der jeweils geltenden Fassung mit folgenden Maßgaben sinngemäß:
 - 1. Anstelle des Unterbringungsgerichtes entscheidet das Vollzugsgericht.
-- 2. Beschränkungen der Bewegungsfreiheit und des Verkehrs mit der Außenwelt sind auch zulässig, soweit sie zur Abwehr einer Gefahr im Sinne des § 21 Abs. 1 des Strafgesetzbuches notwendig sind.
-- 3. Auf § 164 ist nach Möglichkeit Bedacht zu nehmen.
-(3) Die Pflegegebühren (§ 27 Abs. 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, in der jeweils geltenden Fassung) trägt der Bund. Soweit ein Bedarf danach besteht, daß hinsichtlich der zur Anhaltung von psychisch Kranken bestehenden Einrichtungen (§ 158 Abs. 4 Z 1) zur Unterbringung geistig abnormer Rechtsbrecher zusätzliche Aufwendungen vorgenommen werden, kann der Bund mit dem Rechtsträger der Krankenanstalt eine Vereinbarung über die Vergütung solcher Aufwendungen abschließen.
-(4) § 48 Abs. 3 gilt dem Sinne nach, ebenso § 54 Abs. 3 mit der Maßgabe, daß der Bund die entsprechenden Beträge für die Untergebrachten zu überweisen hat. Die Krankenanstalten haben die zur Beurteilung der Anspruchsvoraussetzungen erforderlichen Auskünfte zu erteilen.
+- 2. Beschränkungen der Bewegungsfreiheit und des Verkehrs mit der Außenwelt sind auch zulässig, soweit sie zur Abwehr einer Gefahr im Sinne des §21 Abs.1 des Strafgesetzbuches notwendig sind.
+- 3. Auf §164 ist nach Möglichkeit Bedacht zu nehmen.
+(3) §71 Abs.2 letzter Satz gilt sinngemäß. Soweit ein Bedarf danach besteht, daß hinsichtlich der zur Anhaltung von psychisch Kranken bestehenden Einrichtungen (§158 Abs.4 Z1) zur Unterbringung geistig abnormer Rechtsbrecher zusätzliche Aufwendungen vorgenommen werden, kann der Bund mit dem Rechtsträger der Krankenanstalt eine Vereinbarung über die Vergütung solcher Aufwendungen abschließen.
+(4) §48 Abs.3 gilt dem Sinne nach, ebenso §54 Abs.3 mit der Maßgabe, daß der Bund die entsprechenden Beträge für die Untergebrachten zu überweisen hat. Die Krankenanstalten haben die zur Beurteilung der Anspruchsvoraussetzungen erforderlichen Auskünfte zu erteilen.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12028332","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
@@ -1655,11 +1657,12 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (2) Über den Widerruf einer bedingten Entlassung aus Anlaß einer neuen Verurteilung entscheidet das nach Maßgabe des § 494a der Strafprozeßordnung 1975 zuständige Gericht.
 
 ## § 179a
-<!-- {"label":"§ 179a","id":"NOR12028345","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 179a","id":"NOR40033876","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **Ärztliche Nachbetreuung**
 § 179a. (1) Einem Rechtsbrecher, der bedingt entlassen wird, kann die Weisung, sich weiterhin einer Entwöhnungsbehandlung, einer psychotherapeutischen oder sonst einer medizinischen Behandlung zu unterziehen (§ 51 Abs. 3 des Strafgesetzbuches), auch mit der Maßgabe erteilt werden, daß die Behandlung für den Verurteilten unentgeltlich durch einen Arzt durchgeführt wird, der sich zur Durchführung solcher Behandlungen dem Bundesministerium für Justiz gegenüber verpflichtet hat. Die Durchführung einer solchen Betreuung schließt erforderlichenfalls unbeschadet des § 2 des Ärztegesetzes 1984, BGBl. Nr. 373, ihre Unterstützung durch andere hiefür geeignete Personen ein, die sich hiezu in gleicher Weise verpflichtet haben.
 (2) Ist einem bedingt Entlassenen sonst die Weisung erteilt worden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder einer anderen medizinischen Behandlung zu unterziehen, hat der Verurteilte nicht Anspruch auf entsprechende Leistungen aus einer Krankenversicherung und würde durch die Verpflichtung zur Zahlung der Behandlungskosten sein Fortkommen erschwert, so hat die Kosten der Behandlung ganz oder teilweise der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkommen könnte, wenn der Entlassene in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat der Entlassene nicht zu erbringen. Die Entscheidung über die Übernahme der Kosten steht dem für die Erteilung der Weisung zuständigen Gericht zu.
+(3) Der Bundesminister für Justiz kann mit gemeinnützigen therapeutischen Einrichtungen oder Vereinigungen über die Höhe der nach Abs. 2 vom Bund zu übernehmenden Kosten Verträge nach bürgerlichem Recht abschließen. Die Vereinbarung von verbindlichen Pauschalbeträgen ist zulässig. Der Bundesminister für Justiz kann die Grundsätze der Pauschalierung mit Verordnung festlegen. Dabei ist insbesondere das Betreuungsangebot der gemeinnützigen therapeutischen Einrichtung oder Vereinigung zu berücksichtigen.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR40023084","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
