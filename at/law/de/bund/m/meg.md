@@ -314,16 +314,6 @@ Beglaubigung von Meßgeräten
 (4) Unbeschadet den Bestimmungen des § 7 ist der Hersteller der in Abs. 2 angeführten Meßgeräte verpflichtet, die erstmalige Eichung zu veranlassen; bei im Ausland hergestellten Meßgeräten trifft diese Verpflichtung denjenigen, der diese Meßgeräte im Inland als erster vermittelt, abgibt oder erwirbt.
 (5) Abs. 2 gilt nicht für Meßgeräte, die zur Ausfuhr bestimmt sind.
 
-## § 12a
-<!-- {"label":"§ 12a","id":"NOR12157139","since":"1997-01-01","amended_by":"BGBl. Nr. 657/1996"} -->
-
-§ 12a. (1) Graduierte medizinische Spritzen dürfen nur in den Handel gebracht werden, wenn die Eichbehörde auf Grund einer meßtechnischen Kontrolle durch Bescheid festgestellt hat, daß die Spritzen den Eichvorschriften entsprechen.
-(2) Die Hersteller graduierter medizinischer Spritzen haben deren meßtechnische Kontrolle bei der Eichbehörde zu beantragen; bei im Ausland hergestellten Spritzen trifft diese Verpflichtung denjenigen, der die Spritzen im Inland als erster abgibt, vermittelt oder erwirbt.
-(3) Die meßtechnische Kontrolle ist auf Antrag von der Eichbehörde durch stichprobenweise Prüfung der in den Handel zu bringenden Spritzen vorzunehmen. Diese Prüfung hat sich auf höchstens 1% aller gleichzeitig vorgelegten Spritzen gleicher Bauart und Maßgröße, mindestens jedoch auf 20 Stück zu erstrecken.
-(4) Die Abs. 1 bis 3 gelten nicht für geeichte Spritzen und für Spritzen, die für die Ausfuhr bestimmt sind.
-(5) Im Ausland durchgeführte meßtechnische Kontrollen von graduierten medizinischen Spritzen sind den inländischen gleichzuhalten, wenn die Gegenseitigkeit und Gleichwertigkeit durch internationale Übereinkommen gesichert ist. Der Bundesminister für wirtschaftliche Angelegenheiten hat das Vorliegen von Gegenseitigkeit und Gleichwertigkeit durch Verordnung festzustellen.
-(6) Der meßtechnischen Kontrolle graduierter medizinischer Spritzen nach § 12a ist die CE-Kennzeichnung im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, gleichwertig.
-
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR12145311","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
 
