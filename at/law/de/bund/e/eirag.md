@@ -316,6 +316,17 @@ language_status: "official"
 **Verordnungsermächtigung**
 § 39. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung die Anlage zu § 1 anzupassen, wenn sich der Kreis oder die Bezeichnungen der angeführten Berufe oder der Kreis der Mitgliedstaaten der Europäischen Union oder der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ändern.
 
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021397","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 1, 12, 24 und Anlage 1, BGBl. I Nr. 27/2000)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 10 betreffen andere Rechtsvorschriften)
+- 11. Die Art. 44 (Bundesgesetz über den freien Dienstleistungsverkehr und die Niederlassung von europäischen Rechtsanwälten in Österreich) und 75 Z 1, 4 und 5 (§§ 1 Abs. 3, 30 Abs. 5 und 34 Abs. 6 Rechtsanwaltsordnung) treten mit In-Kraft-Treten des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten und der Schweizerischen Eidgenossenschaft über die Freizügigkeit in Kraft.
+(Anm.: Z 12 bis 30 betreffen andere Rechtsvorschriften)
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40007657","since":"2000-05-24"} -->
 
