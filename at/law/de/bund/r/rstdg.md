@@ -610,7 +610,8 @@ Gehalt des Richteramtsanwärters
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12103661","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Gehalt des Richters.
+Gehaltsgruppe II.
+Gehalt des Richters
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
 (2) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 ---------------------------------------------------------------------
@@ -668,6 +669,7 @@ gemäß § 27 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, zur Vertret
 - 2. der Richter, der bis zur Auflassung eines Bezirksgerichtes dessen Vorsteher war.
 (12) Weiters gebührt abweichend vom Abs. 2 dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe; eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit.
 (13) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 11 oder 12 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht. Wird ein Richter, der gemäß Abs. 11 erster Satz mehr als zwei Jahre in der Gehaltsstufe 13 verbracht hat, auf eine Planstelle ernannt, auf die Abs. 11 erster Satz nicht anzuwenden ist, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit ergeben.
+(14) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12103664","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
