@@ -55,6 +55,25 @@ Geltungsbereich
 - b) der Lern- und Arbeitsmittelbeiträge so, daß sie kostendeckend sind, festzusetzen. Die Beiträge sind Einnahmen des Bundes.
 (4) Der Bundesminister für Land- und Forstwirtschaft kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12118753","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+
+**Lehrpläne**
+§ 5. (1) Der Bundesminister für Unterricht und Kunst hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne durch Verordnung festzusetzen. Er hat die einzelnen Schulen zu ermächtigen, in einem vorgegebenen Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen, welche an den Akademien die Bezeichnung „Studienplan“ führen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, hat der Bundesminister für Unterricht und Kunst die schulautonomen Lehrplanbestimmungen in erforderlichem Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen; derartige zusätzliche Lehrplanbestimmungen des Bundesministers sind durch Anschlag an der Schule kundzumachen.
+(2) Die Lehrpläne haben zu enthalten:
+- 1. die allgemeinen Bildungsziele,
+- 2. die Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und didaktische Grundsätze,
+- 3. den Lehrstoff,
+- 4. die Aufteilung des Lehrstoffes auf die einzelnen Schulstufen, soweit dies im Hinblick auf die Bildungsaufgabe der betreffenden Schulart (Fachrichtung) sowie die Übertrittsmöglichkeiten erforderlich ist und
+- 5. die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel),
+- 6. soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben.
+(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt
+- 1. an den höheren Lehranstalten dem Schulgemeinschaftsausschuß (§ 64 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986),
+- 2. an den Akademien dem Ständigen Ausschuß.
+Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind dem Bundesminister für Unterricht und Kunst zur Kenntnis zu bringen. Dieser hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der Bundesminister für Unterricht und Kunst hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
+(4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) jedenfalls in den Lehrplänen vorzusehen sind, wird im II. Hauptstück für die einzelnen Schularten festgesetzt. Im Lehrplan kann bestimmt werden, daß zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Pflichtgegenstände, verbindliche Übungen, Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Ferner kann in den Lehrplänen der Akademien für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen sowie der Berater im land- und forstwirtschaftlichen Beratungswesen die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Besuches dieser Schulen ohne Einschränkung des Bildungszieles zweckmäßig ist.
+(5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, Bedacht zu nehmen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12118754","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
 
@@ -92,6 +111,19 @@ Geltungsbereich
 (4) Die Schulen haben mit einem Turnsaal oder einem Spielplatz und nach Bedarf mit den erforderlichen Lehrbetrieben, Lehrwerkstätten, Lehrküchen, Lehrbüchereien und sonstigen Lehreinrichtungen ausgestattet zu sein.
 (5) Wohnungen für den Schulleiter und die Lehrer sowie für das übrige Personal können inner- oder außerhalb des Schul- oder Internatsgebäudes vorgesehen werden.
 (6) Den im § 1 genannten öffentlichen Schulen sind bei Bedarf vom gesetzlichen Schulerhalter Schülerheime anzuschließen; diese gelten hinsichtlich der Errichtung und Erhaltung als Bestandteil der Schule. Mit der Aufnahme in die Schule ist in der Regel die internatsmäßige Unterbringung im Schülerheim verbunden.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12118757","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+
+**Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
+§ 8a. (1) Der Bundesminister für Unterricht und Kunst hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
+- 1. bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand zu führen ist,
+- 2. bei welcher Mindestzahl von Anmeldungen ein Freigegenstand oder eine unverbindliche Übung zu führen und beim Unterschreiten welcher Mindestzahl von teilnehmenden Schülern ein solcher Unterrichtsgegenstand ab dem Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist,
+- 3. bei welcher Mindestzahl von Schülern ein Förderunterricht abzuhalten ist und
+- 4. unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülergruppen zu teilen sind.
+Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
+(2) Wenn den einzelnen Schulen ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch den Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
+(3) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen, und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
 <!-- {"label":"§ 8b","id":"NOR12118758","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
@@ -139,6 +171,23 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (2) Jeder Schulstufe hat ein Jahrgang zu entsprechen.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die Sonderformen (§ 18) der höheren land- und forstwirtschaftlichen Lehranstalten.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12118762","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+
+Organisationsformen
+§ 11. (1) Die höheren land- und forstwirtschaftlichen Lehranstalten sind berufsbildende höhere Lehranstalten. Sie gliedern sich in
+- 1. Höhere Lehranstalten für allgemeine Landwirtschaft,
+- 2. Höhere Lehranstalten für alpenländische Landwirtschaft,
+- 3. Höhere Lehranstalten für Wein- und Obstbau,
+- 4. Höhere Lehranstalten für Gartenbau (Erwerbsgartenbau, Garten- und Landschaftsgestaltung),
+- 5. Höhere Lehranstalten für Landtechnik,
+- 6. Höhere Lehranstalten für Milchwirtschaft und Lebensmitteltechnologie,
+- 7. Höhere Lehranstalten für Forstwirtschaft (Försterschulen),
+- 8. Höhere Lehranstalten für Land- und Ernährungswirtschaft,
+- 9. Sonderformen der unter Z 1 bis 8 genannten Arten.
+Neben den in Z 1 bis 9 genannten Arten können entsprechend dem Bedarf der Land- und Forstwirtschaft auch fachbereichsübergreifende und zusätzliche Fachrichtungen geführt werden.
+(2) Höhere land- und forstwirtschaftliche Lehranstalten für mehrere Fachrichtungen sind in Fachabteilungen zu gliedern. Soweit erforderlich, sind für die einzelnen Fachabteilungen Abteilungsvorstände zu bestellen, die der gemeinsamen Schulleitung unterstellt sind.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12118763","since":"1977-09-01","amended_by":"BGBl. Nr. 231/1977"} -->
 
@@ -173,6 +222,22 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 **§ 16. Unterricht und Lehreinrichtungen**
 (1) Der Unterricht an höheren land- und forstwirtschaftlichen Lehranstalten besteht aus einem allgemeinbildenden Unterricht und einem Fachunterricht. Letzterer gliedert sich in einen theoretischen und soweit ihn die Bildungs- und Lehraufgaben erforderlich machen einen praktischen Unterricht.
 (2) Der gesetzliche Schulerhalter hat Vorsorge zu treffen, daß der praktische Unterricht in Lehreinrichtungen (wie Lehrbetrieb, Lehrhaushalt, Lehrwerkstätte) durchgeführt werden kann.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12118768","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+
+§ 17. Lehrpläne
+(1) In den Lehrplänen der höheren land- und forstwirtschaftlichen Lehranstalten sind als Pflichtgegenstände vorzusehen:
+- a) Religion, Deutsch, eine lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Politische Bildung, Leibesübungen;
+- b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen, berufskundlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
+(2) Zur Ergänzung des praktischen Unterrichtes kann in den Lehrplänen zwischen den einzelnen Schulstufen eine Pflichtpraxis bis zum Ausmaß von viereinhalb Monaten vorgesehen werden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12118769","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+
+§ 18. Sonderformen
+(1) Als Sonderformen können höhere land- und forstwirtschaftliche Lehranstalten für Schüler, die nach Erfüllung der allgemeinen Schulpflicht eine mindestens zweijährige praktische Verwendung in der Land- und Forstwirtschaft mit Berufsschulbesuch zurückgelegt haben oder die mindestens zwei Stufen einer mehrjährigen land- oder forstwirtschaftlichen Fachschule erfolgreich besucht haben, geführt werden. Diese Sonderformen haben die Aufgabe, in einem vierjährigen Bildungsgang zum Bildungsziel der höheren land- und forstwirtschaftlichen Lehranstalten einer bestimmten Fachrichtung zu führen. Für Absolventen von mindestens dreijährigen land- und forstwirtschaftlichen Fachschulen können dreijährige Sonderformen eingerichtet werden.
+(2) Für die Lehrpläne gelten die Bestimmungen des § 17 entsprechend.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12118770","since":"1983-01-01","amended_by":"BGBl. Nr. 231/1982"} -->
@@ -211,6 +276,18 @@ Aufbau
 (2) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen, Schul- und Internatspraxis sowie Beratungspraxis.
 (3) Für die Land- und forstwirtschaftlichen berufspädagogischen Akademien sind zur schul- und internatspraktischen sowie zur beratungspraktischen Ausbildung geeignete Schulen, Schülerheime und Institutionen der land- und forstwirtschaftlichen Beratung als Besuchseinrichtungen zu bestimmen.
 (4) An den einzelnen Land- und forstwirtschaftlichen berufspädagogischen Akademien ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Land- und forstwirtschaftlichen berufspädagogischen Akademie, zwei von den Lehrern zu wählende Lehrervertreter, zwei von der Studentenvertretung zu entsendende Studentenvertreter angehören.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12118774","since":"1995-09-01"} -->
+
+Lehrplan
+§ 23. (1) Im Lehrplan der Land- und forstwirtschaftlichen berufspädagogischen Akademien sind als Pflichtgegenstände vorzusehen:
+- 1. Humanwissenschaften (insbesondere Religiongspädagogik, Erziehungswissenschaft, Unterrichtswissenschaft, Pädagogische Psychologie, Pädagogische Soziologie),
+- 2. Didaktik, Methodik des Fachunterrichtes, Internatspädagogik, Leibeserziehung, Außerschulische Jugenderziehung,
+- 3. Beratungslehre und Erwachsenenbildung, Landwirtschaftliches Organisations- und Förderungswesen,
+- 4. ergänzende Unterrichtsgegenstände und Unterrichtsveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit erforderlich sind,
+- 5. Schul- und Internatspraktikum sowie Beratungspraktikum; in der viersemestrigen Ausbildung ein Praxissemester.
+(2) In den Lehrplänen ist entsprechend den Bildungszielen und Bildungsinhalten der einzelnen Unterrichtsgegenstände festzulegen, ob der Unterricht als Vorlesung, Seminar oder Übung zu erfolgen hat.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12118775","since":"1989-09-01","amended_by":"BGBl. Nr. 328/1988"} -->
