@@ -52,11 +52,3 @@ language_status: "official"
 
 §6. (1) Mit der Wahrnehmung der dem Bund gemäß Art.15 Abs.8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist das Bundesministerium für Land- und Forstwirtschaft betraut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesministerium für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzleramt, soweit ihre Bestimmungen finanzielle Auswirkungen für den Bund nach sich ziehen, außerdem im Einvernehmen mit dem Bundesministerium für Finanzen zu erlassen. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß §1 auf Landesvertragslehrer anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
-
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161379","since":"1984-01-01"} -->
-
-**ArtikelVI**
-**(Anm.: zu §1 BGBl. Nr.244/1969)**
-(1) Die §§17 bis 19 BDG1979 und §13 Abs.5 bis 9 des Gehaltsgesetzes1956 sind auf Bundesbedienstete, die nicht Beamte sind, aber auf Grund besonderer Regelung einen Pensionsanspruch gegenüber dem Bund haben, mit der Maßgabe anzuwenden, daß sich die Höhe des Monatsbezuges im Falle des §13 Abs.6 des Gehaltsgesetzes1956 nach dem Ruhebezug richtet, auf den sie nach den für sie geltenden Pensionsregelungen jeweils unter den gleichen Voraussetzungen Anspruch hätten.
-(2) Auf Bundesbedienstete, die nicht Beamte sind und auch nicht unter Abs.1 fallen, auf Landesvertragslehrer (§1 des Landesvertragslehrergesetzes1966, BGBl. Nr.172) und auf land- und forstwirtschaftliche Landesvertragslehrer (§1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr.244/1969), sind die §§17 bis 19 BDG1979 und §13 Abs.5 bis 9 des Gehaltsgesetzes1956 sinngemäß mit der Maßgabe anzuwenden, daß der Bemessung der Dienstbezüge nach §13 Abs.6 des Gehaltsgesetzes1956 das Ausmaß der Ruhebezüge zugrunde zu legen ist, das sich für sie bei Anwendung des Pensionsgesetzes, BGBl. Nr.340/1965, und des Nebengebührenzulagengesetzes ergäbe. Bei der Anwendung aller sozialversicherungsrechtlichen Vorschriften ist von jener Bezugshöhe auszugehen, die sich ohne die Anwendung des §13 Abs.5 und 6 des Gehaltsgesetzes1956 oder ohne die Anwendung gleichartiger landesdienstrechtlicher Regelungen ergeben hätte.
