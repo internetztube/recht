@@ -58,6 +58,16 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz ent
 welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedachtnahme auf die Ausbildungs- und Prüfungsvorschriften durch Verordnung festzulegen.
 (BGBl. Nr.183/1974, Art.I Z4 lit.c)
 
+## Art. 2 § 13
+<!-- {"label":"Art. 2 § 13","id":"NOR12121096","since":"1988-09-01","amended_by":"BGBl. Nr. 378/1988"} -->
+
+**Zuständigkeit**
+§ 13. Zuständig ist in Beihilfenangelegenheiten von Schülern
+- 1. an Zentrallehranstalten (§ 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht, Kunst und Sport;
+- 2. an den nicht unter Z 1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Sport;
+- 3. an den Schulen für den medizinisch-technischen Fachdienst und an den Bundeshebammenlehranstalten in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundeskanzler;
+- 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Sport.
+
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR12121097","since":"1983-09-09"} -->
 
@@ -69,6 +79,16 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (5) Für den Antrag und die Nachweise der Bedürftigkeit sind die von den zuständigen Bundesministerien aufzulegenden Formblätter zu verwenden. Sofern das elterliche Einkommen maßgebend ist und der Antrag nicht von einem Elternteil (Wahlelternteil) gestellt wird, sind die Angaben der Familien- und Einkommensverhältnisse von einem Elternteil (Wahlelternteil) zu unterfertigen. Die Angaben über Vermögensverhältnisse im Sinne dieses Bundesgesetzes sind von den Personen, deren Vermögen zur Beurteilung der Bedürftigkeit heranzuziehen ist, zu unterfertigen. (BGBl. Nr.115/1982, Art.I Z11)
 (6) Die Erfüllung der Voraussetzungen des §2 Abs.1 Z3 und Abs.2 sowie der §§8 und 12 Abs.4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen. (BGBl. Nr.115/1982, Art.I Z11)
 
+## Art. 2 § 15
+<!-- {"label":"Art. 2 § 15","id":"NOR12121098","since":"1988-09-01","amended_by":"BGBl. Nr. 378/1988"} -->
+
+**Nachweis der Bedürftigkeit**
+§15. (1) Personen, deren Einkommen und Vermögen zur Ermittlung der Bedürftigkeit nachzuweisen ist, haben dem Antragsteller die erforderlichen Nachweise an die Hand zu geben oder auf Verlangen der Behörde die für den Anspruch auf Beihilfen bedeutsamen Umstände offenzulagen. Die Träger der Sozialversicherung haben über Ersuchen der im §13 angeführten Behörden die Arbeitgeber von Personen, deren Einkommen und Vermögen zur Ermittlung der Bedürftigkeit nachzuweisen ist, bekanntzugeben.
+(2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne der §§4 und 5 anweisen, haben alle Angaben, die zur Feststellung der Bedürftigkeit notwendig sind, binnen vier Wochen mitzuteilen.
+(3) Die Verpflichtungen gemäß Abs.1 und 2 können durch Verhängung von Zwangsstrafen erzwungen werden.
+(4) Offenlegungen, Meldungen und Nachweise nach diesem Bundesgesetz müssen vollständig und wahrheitsgetreu erfolgen.
+(5) Die Abgabenbehörden haben für Personen, deren Einkommen und Vermögen zur Beurteilung der Bedürftigkeit im Sinne des §3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage der in §13 angeführten Behörden bekanntzugeben, sofern der Beihilfenwerber seiner Mitwirkungsverpflichtung im Verfahren vor den Schülerbeihilfenbehörden nicht oder nicht ausreichend nachgekommen ist. Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung gilt für die in §13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
+
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR12121099","since":"1983-09-09"} -->
 
@@ -79,6 +99,13 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (4) Berufungen gegen Bescheide, in denen das Erlöschen und das Sinken des Anspruches auf Beihilfe bei geänderter Bedürftigkeit festgestellt wird, haben keine aufschiebende Wirkung.
 (5) Wird der Bezug einer Beihilfe erschlichen, so ist der Bescheid, mit dem sie zuerkannt wird, nichtig.
 (6) über Anträge in Schülerbeihilfenangelegenheiten ist ohne unnötigen Aufschub, spätestens aber binnen drei Monaten, zu entscheiden. (BGBl. Nr.285/1972, Art.I Z6)
+
+## Art. 2 § 17
+<!-- {"label":"Art. 2 § 17","id":"NOR12121100","since":"1988-09-01","amended_by":"BGBl. Nr. 378/1988"} -->
+
+**Ansuchen um Erhöhung von Beihilfen**
+§17. (1) Tritt während des Schuljahres, für das um die Schulbeihilfe bzw. Heimbeihilfe angesucht worden ist, durch den Tod, eine schwere Erkrankung, die Pensionierung (Berentung) eines leiblichen Elternteiles (Wahlelternteiles) oder des Ehepartners des Schülers, wegen Krankheit, Unfall oder Erreichung der Altersgrenze oder durch Arbeitslosigkeit oder ein gleich schweres, von außen kommendes Ereignis, ferner wegen Aufgabe oder Einschränkung der Berufstätigkeit durch den Schüler eine wesentliche Verminderung des Einkommens ein, kann die Erhöhung der Beihilfe beantragt werden. Für derartige Ansuchen sind §3 Abs.3 und 4 sowie die §§14 bis 16 sinngemäß anzuwenden.
+(2) Im Falle eines Anspruches auf Erhöhung der Beihilfe gebührt je ein zehntel der erhöhten Beihilfe für jeden auf den Eintritt des maßgeblichen Ereignisses folgenden Monat, wobei Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen sind. Für den betreffenden Zeitraum bereits gewährte Beihilfen gleicher Art sind anzurechnen.
 
 ## Art. 2 § 18
 <!-- {"label":"Art. 2 § 18","id":"NOR12121101","since":"1983-09-09"} -->
