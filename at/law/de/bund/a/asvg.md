@@ -8082,10 +8082,10 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (5) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 3 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## § 585
-<!-- {"label":"§ 585","id":"NOR40003917","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 585","id":"NOR40007898","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-**Schlussbestimmung zu Art. 1 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
-§ 585. § 44 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft und mit 31. Dezember 2001 außer Kraft.
+**Schlussbestimmung zu Art. 25 des Bundesgesetzes BGBl. I Nr. 26/2000**
+§ 585. § 80a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
