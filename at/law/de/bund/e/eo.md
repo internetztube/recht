@@ -2496,7 +2496,7 @@ Innehalten mit der Anordnung des Verkaufs
 (3) Nach Genehmigung des Übernahmsantrags und Bezahlung des Übernahmspreises samt Nebengebühren hat das Gericht das Exekutionsverfahren einzustellen. Bei Saumsal in der Bezahlung des Übernahmspreises ist das aufgeschobene Verfahren auf Antrag oder von Amts wegen wieder aufzunehmen.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR12038150","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 272","id":"NOR40009610","since":"2003-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Versteigerungstermin
 § 272. (1) Den Versteigerungstermin bestimmt
@@ -2511,7 +2511,7 @@ Versteigerungstermin
 - 5. anzugeben, ob, wann und wo diese vor der Versteigerung besichtigt werden können.
 (3) Für die Versteigerung in einer Auktionshalle oder einem Versteigerungshaus kann als Zeitpunkt des Beginns der Versteigerung auch ein solcher festgesetzt werden, von dem ab die Versteigerung von Gegenständen mehrerer Verkaufsverfahren stattfinden wird. Die Auktionshalle und das Versteigerungshaus haben den Zeitpunkt des Beginns der Versteigerung dem Exekutionsgericht mitzuteilen.
 (4) Vom Versteigerungstermin und vom Versteigerungsort sind der Verpflichtete und die betreibenden Gläubiger durch Zustellung einer Ausfertigung des Edikts zu verständigen. Dies kann unterbleiben, soweit dem Verpflichteten und dem betreibenden Gläubiger der Versteigerungstermin und der Versteigerungsort bereits bei der Pfändung bekanntgegeben wurden; die Kenntnisnahme ist zu bestätigen.
-(5) Das Vollstreckungsorgan kann von der Verlautbarung des Edikts durch die Zeitung nach § 71 Abs. 2 Z 2 absehen; diese Verlautbarung kann auch dann unterbleiben, wenn vom Versteigerungshaus Mitteilungsblätter aufgelegt werden, die einen großen Käuferkreis ansprechen.
+(5) Eine öffentliche Bekanntmachung der Versteigerung in einem Versteigerungshaus durch Aufnahme in die Ediktsdatei kann unterbleiben, wenn vom Versteigerungshaus Mitteilungsblätter aufgelegt werden, die einen größeren Käuferkreis ansprechen.
 
 ## § 273
 <!-- {"label":"§ 273","id":"NOR12038151","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
