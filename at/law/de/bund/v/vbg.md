@@ -1345,14 +1345,14 @@ V 13 392
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
-- 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Lehrgängen,
+- 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den Akademien mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
-- 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen, Polytechnischen Lehrgängen oder hauswirtschaftlichen Berufsschulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
+- 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs.1 Z3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
 in der Entlohnungsgruppe l 3 ..................... 643,40S,
 in der Entlohnungsgruppe l 2b 1 .................. 193,30S.
-In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1 genannten Fremdsprachlehrern an Polytechnischen Lehrgängen und bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen um 233,60S jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen um 70,10S jährlich.
+In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 233,60S jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 70,10S jährlich.
 (3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Hauptschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 430,60S jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Lehrgängen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 788,60S jährlich.
 (4) Vertragslehrern des Entlohnungsschemas II L
 - 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Hauptschulen, Sonderschulen, Polytechnischen Lehrgängen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 430,60S jährlich;
