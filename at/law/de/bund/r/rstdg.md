@@ -851,11 +851,10 @@ Wien ............................................ 891,7 Euro,
 ## § 68c
 <!-- {"label":"§ 68c","id":"NOR40020409","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Aufwandsentschädigung
-§ 68c. Den Richtern gebührt eine Aufwandsentschädigung. Sie
-beträgt für
-1. Richter der Gehaltsgruppen R 1a und R 1b ............. 500 S,
-2. alle übrigen Richter ................................. 620 S.
+**Aufwandsentschädigung**
+§ 68c. Den Richtern gebührt eine Aufwandsentschädigung. Sie beträgt für
+- 1. Richter der Gehaltsgruppen R 1a und R 1b 36,3 Euro,
+- 2. alle übrigen Richter 45,1 Euro.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12117532","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
