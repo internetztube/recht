@@ -13,10 +13,10 @@ language_status: "official"
 # Krebsstatistikgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40255504","since":"1969-05-15"} -->
+<!-- {"label":"§ 1","id":"NOR12131329","since":"1969-12-12","amended_by":"BGBl. Nr. 425/1969"} -->
 
 § 1. (1) Über Geschwulstkrankheiten sind fortlaufende statistische Erhebungen nach Maßgabe dieses Bundesgesetzes und des Bundesstatistikgesetzes 1965, BGBl. Nr. 91, durchzuführen.
-(2) Gegenstand der Erhebungen sind die Angaben zur Person, jedoch ohne Namensnennung, sowie über Art, Lokalisation und Verlauf der Erkrankung.
+(2) Gegenstand der Erhebungen sind die Angaben zur Person sowie über Art, Lokalisation und Verlauf der Erkrankung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12131330","since":"1969-05-15"} -->
