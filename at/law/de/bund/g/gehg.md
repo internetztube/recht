@@ -114,7 +114,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020189","since":"2000-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40031027","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -183,7 +183,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Verwendungsgruppen L 2a begonnen hat, vor der Erfüllung des Ernennungserfordernisses der erfolgreichen Absolvierung einer Akademie oder einer den Akademien verwandten Lehranstalt oder eines Ernennungserfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
-(7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
+(7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
 (8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 114 Abs. 1 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung soll möglichst gleichzeitig mit der Ernennung des Beamten vorgenommen werden.
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
@@ -4938,10 +4938,10 @@ Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
 § 159. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 4 262 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12117442","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 160","id":"NOR40031201","since":"2001-07-01"} -->
 
 Dienstzulage der Staatsanwälte der Gehaltsgruppen I bis III
-§ 160. (1) Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+§ 160. (1) Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
 Hundert-
 satz
