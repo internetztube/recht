@@ -1021,7 +1021,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12110240","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 77","id":"NOR12110406","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1037,6 +1037,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 (7) Es treten in Kraft:
 - 1. §68 Überschrift und Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.43/1995 mit 1.Jänner 1993,
 - 2. §3 Abs.1 Z2 lit.m sublit.aa, §19 und §51 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr.43/1995 mit 1.Jänner 1995.
+(8) §22 Abs.2, §24, §29 Abs.1 Z2, §32 Abs.2 und 3, §35b Abs.1 lit.a, §35c Abs.3, §35e Abs.1, §35i Abs.1 und §74 Z1 in der Fassung des Bundesgesetzes BGBl. Nr.297/1995 treten mit 1.Mai 1995 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
