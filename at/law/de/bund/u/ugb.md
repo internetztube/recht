@@ -1077,9 +1077,8 @@ Wertansätze für Gegenstände des Anlagevermögens;
 ## § 210
 <!-- {"label":"§ 210","id":"NOR12038629","since":"1996-07-01"} -->
 
-**Abschreibung der Aufwendungen für das Ingangsetzen,**
-**Erweitern und Umstellen eines Betriebes**
-§ 210. Der für das Ingangsetzen, Erweitern und Umstellen eines Betriebes eingesetzte Betrag ist in jedem Geschäftsjahr zu mindestens einem Fünftel durch Abschreibungen zu tilgen. Bei der Bemessung des Abschreibungszeitraums ist auf den Grundsatz der Vorsicht (§ 201 Abs. 1 Z 4) Bedacht zu nehmen.
+**Abschreibung der Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes**
+§210. Die für das Ingangsetzen und Erweitern eines Betriebes aktivierten Beträge sind für jedes Geschäftsjahr zu mindestens einem Fünftel abzuschreiben. Bei der Bemessung des Abschreibungszeitraums ist auf den Grundsatz der Vorsicht (§201 Abs.2 Z4) Bedacht zu nehmen.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12038630","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1413,9 +1412,8 @@ davon sind gesondert auszuweisen:
 ## § 233
 <!-- {"label":"§ 233","id":"NOR12038640","since":"1996-07-01"} -->
 
-Außerordentliche Erträge und Aufwendungen
-§ 233. (1) Unter den Posten „außerordentliche Erträge“ (§ 231 Abs. 2 Z 18 und Abs. 3 Z 17) und „außerordentliche Aufwendungen“ (§ 231 Abs. 2 Z 19 und Abs. 3 Z 18) sind nur solche Erträge und Aufwendungen auszuweisen, die außerhalb der gewöhnlichen Geschäftstätigkeit des Unternehmens anfallen. Sind solche Beträge wesentlich, so sind sie im Anhang einzeln zu erläutern.
-(2) Sind Erträge und Aufwendungen einem anderen Geschäftsjahr zuzurechnen, so sind sie beim jeweiligen Posten gesondert auszuweisen, soweit sie für die Beurteilung der Ertragslage nicht von untergeordneter Bedeutung sind.
+**Außerordentliche Erträge und Aufwendungen**
+§ 233. Unter den Posten „außerordentliche Erträge“ (§ 231 Abs. 2 Z 18 und Abs. 3 Z 17) und „außerordentliche Aufwendungen“ (§ 231 Abs. 2 Z 19 und Abs. 3 Z 18) sind Erträge und Aufwendungen auszuweisen, die außerhalb der gewöhnlichen Geschäftstätigkeit des Unternehmens anfallen. Sind diese Beträge für die Beurteilung der Ertragslage nicht von untergeordneter Bedeutung, so sind sie hinsichtlich ihres Betrages und ihrer Art im Anhang zu erläutern. Dies gilt auch für Erträge und Aufwendungen, die einem anderen Geschäftsjahr zuzurechnen sind.
 
 ## § 234
 <!-- {"label":"§ 234","id":"NOR12021954","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1615,7 +1613,7 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 § 248. (1) Ein Tochterunternehmen darf in den Konzernabschluß nicht einbezogen werden, wenn sich seine Tätigkeit von der Tätigkeit der anderen einbezogenen Unternehmen derart unterscheidet, daß die Einbeziehung in den Konzernabschluß mit der Verpflichtung, ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln, unvereinbar ist; § 263 über die Einbeziehung von assoziierten Unternehmen bleibt unberührt.
 (2) Abs. 1 ist nicht allein deshalb anzuwenden, weil die in den Konzernabschluß einbezogenen Unternehmen teils Industrie-, teils Handels- und teils Dienstleistungsunternehmen sind oder weil diese Unternehmen unterschiedliche Erzeugnisse herstellen, mit unterschiedlichen Erzeugnissen Handel treiben oder Dienstleistungen unterschiedlicher Art erbringen.
 (3) Die Anwendung des Abs. 1 ist im Konzernanhang anzugeben und zu begründen.
-(4) Wird der Jahresabschluß oder der Konzernabschluß eines gemäß Abs. 1 nicht einbezogenen Unternehmens im Geltungsbereich dieses Gesetzes nicht offengelegt, so ist er gemeinsam mit dem Konzernabschluß zum Firmenbuch einzureichen; dies gilt nicht für Unternehmen, die gemäß § 263 im Konzernabschluß auszuweisen sind, sowie für Unternehmen, die für ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns von untergeordneter Bedeutung sind.
+(4) Wird der Jahresabschluß oder der Konzernabschluß eines gemäß Abs. 1 nicht einbezogenen Unternehmens im Geltungsbereich dieses Gesetzes nicht offengelegt, so ist er gemeinsam mit dem Konzernabschluß zum Firmenbuch einzureichen.
 
 ## § 249
 <!-- {"label":"§ 249","id":"NOR12021969","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
