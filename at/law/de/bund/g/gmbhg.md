@@ -90,6 +90,12 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 § 127.
 Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
 
+## Art. 3 § 2
+<!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
+§ 2. Beträgt das Stammkapital einer am 1. Jänner 1981 bestehenden Gesellschaft zwar mindestens 500 000 S, ist es aber nicht mit dem Betrag von mindestens 250 000 S aufgebracht, so ist bis zum 31. Dezember 1986 der Fehlbetrag auf 250 000 S bar einzuzahlen und nach den für die Gründung geltenden Bestimmungen anzumelden.
+
 ## Art. 3 § 5
 <!-- {"label":"Art. 3 § 5","id":"NOR12160163","since":"1981-01-01"} -->
 
