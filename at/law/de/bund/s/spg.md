@@ -36,12 +36,12 @@ language_status: "official"
 § 3. Die Sicherheitspolizei besteht aus der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, ausgenommen die örtliche Sicherheitspolizei (Art. 10 Abs. 1 Z 7 B-VG), und aus der ersten allgemeinen Hilfeleistungspflicht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12063306","since":"1993-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40032738","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-Sicherheitsbehörden
+**Sicherheitsbehörden**
 § 4. (1) Oberste Sicherheitsbehörde ist der Bundesminister für Inneres.
 (2) Dem Bundesminister für Inneres unmittelbar unterstellt besorgen Sicherheitsdirektionen, ihnen nachgeordnet Bezirksverwaltungsbehörden und Bundespolizeidirektionen, die Sicherheitsverwaltung in den Ländern.
-(3) Inwieweit Organe der Gemeinden als Sicherheitsbehörden einzuschreiten haben, bestimmen andere Bundesgesetze.
+(3) Der Bürgermeister ist Fundbehörde nach den Bestimmungen dieses Bundesgesetzes. Inwieweit Organe der Gemeinde sonst als Sicherheitsbehörden einzuschreiten haben, bestimmen andere Bundesgesetze.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40032739","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
@@ -172,19 +172,21 @@ mit Verordnung zur selbständigen Besorgung übertragen.
 § 13. Die formale Behandlung der von den Sicherheitsdirektionen, den Bundespolizeidirektionen und der Bundesgendarmerie zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen; hiebei ist auch zu bestimmen, in welchem Umfang diese formale Behandlung automationsunterstützt erfolgen darf. Für die Bundespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Bundespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40027524","since":"2002-01-01","amended_by":"BGBl. I Nr. 22/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40032742","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
 **Örtlicher Wirkungsbereich der Sicherheitsbehörden in Angelegenheiten der Sicherheitspolizei**
 § 14. (1) Den Sicherheitsbehörden obliegt die Ausübung der Sicherheitspolizei (§ 3) innerhalb ihres örtlichen Wirkungsbereiches. Behält sich der Bundesminister für Inneres oder der Sicherheitsdirektor eine von einer nachgeordneten Sicherheitsbehörde geführte Amtshandlung durch Weisung vor, so hat der Angewiesene dies aktenkundig zu machen und dem übergeordneten Organ unverzüglich eine Gleichschrift zu übermitteln. Die nachgeordnete Behörde darf in dieser Angelegenheit nur mehr auf Grund neuerlicher Weisung des Bundesministers für Inneres oder des Sicherheitsdirektors tätig werden.
 (2) Der Bundesminister für Inneres kann sich oder der Sicherheitsdirektion für das Gebiet eines Bundeslandes bestimmte Angelegenheiten, insbesondere im Bereich der Vorbeugung, vorbehalten. Vor Festlegung eines Aufgabenvorbehaltes für eine Sicherheitsdirektion ist der Landesregierung Gelegenheit zur Äußerung zu geben.
 (3) In Fällen, in denen keine örtlich zuständige Behörde die notwendigen Maßnahmen rechtzeitig setzen kann, dürfen die zu sicherheitspolizeilichem Exekutivdienst ermächtigten Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Behörde, der sie beigegeben, zugeteilt oder unterstellt sind, sicherheitspolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Bundespolizeidirektion oder Bezirksverwaltungsbehörde; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
 (4) Die Angehörigen eines Gemeindewachkörpers, die der Bezirksverwaltungsbehörde unterstellt sind, um sicherheitspolizeilichen Exekutivdienst zu versehen, dürfen für diese im Rahmen der Übertragungsverordnung außerhalb des Gebietes der Gemeinde sicherheitspolizeiliche Amtshandlungen führen, sofern sonst die notwendigen Maßnahmen nicht rechtzeitig gesetzt werden können. Von solchen Amtshandlungen ist das Bezirksgendarmeriekommando unverzüglich in Kenntnis zu setzen.
+(5) Der Bürgermeister ist Fundbehörde für alle verlorenen oder vergessenen Sachen, die in seinem örtlichen Wirkungsbereich aufgefunden werden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12066142","since":"1997-10-01","amended_by":"BGBl. I Nr. 104/1997"} -->
+<!-- {"label":"§ 14a","id":"NOR40032743","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-Instanzenzug in Angelegenheiten der Sicherheitspolizei
-§ 14a. Über Berufungen gegen sicherheitspolizeiliche Bescheide der Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet die Sicherheitsdirektion in letzter Instanz; im übrigen entscheidet über Berufungen in solchen Angelegenheiten der Bundesminister für Inneres.
+**Instanzenzug in Angelegenheiten der Sicherheitspolizei**
+§ 14a. (1) Über Berufungen gegen sicherheitspolizeiliche Bescheide der Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet die Sicherheitsdirektion in letzter Instanz; im übrigen entscheidet über Berufungen in solchen Angelegenheiten der Bundesminister für Inneres.
+(2) Über Berufungen gegen Bescheide des Bürgermeisters als Fundbehörde entscheidet die Bezirksverwaltungsbehörde, in Orten, für die eine Bundespolizeibehörde besteht, diese in letzter Instanz.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12063317","since":"1993-05-01"} -->
@@ -282,7 +284,7 @@ handelt, es sei denn um den Erwerb oder Besitz eines Suchtmittels zum eigenen Ge
 (3) Den Sicherheitsbehörden obliegt die Beobachtung von Gruppierungen, wenn im Hinblick auf deren bestehende Strukturen und auf zu gewärtigende Entwicklungen in deren Umfeld damit zu rechnen ist, dass es zu mit schwerer Gefahr für die öffentliche Sicherheit verbundener Kriminalität, insbesondere zu weltanschaulich oder religiös motivierter Gewalt, kommt (erweiterte Gefahrenerforschung).
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40032744","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40032745","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
 Vorbeugender Schutz von Rechtsgütern
 § 22. (1) Den Sicherheitsbehörden obliegt der besondere Schutz
@@ -537,9 +539,9 @@ Betreten und Durchsuchen von Grundstücken, Räumen und Fahrzeugen
 (3) Wurde für eine Veranstaltung eine Verordnung gemäß Abs. 1 erlassen, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, Menschen, die Zutritt haben wollen, vor dem Einlaß zu durchsuchen (Kleidung und mitgeführte Behältnisse) und sie im Falle der Weigerung vom Zutritt zur Veranstaltung auszuschließen. Ein Anspruch auf Erstattung des Eintrittspreises gegenüber dem Bund besteht nicht.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12063344","since":"1993-05-01"} -->
+<!-- {"label":"§ 42","id":"NOR40032747","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-Sicherstellen von Sachen
+**Sicherstellen von Sachen**
 § 42. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Sachen sicherzustellen,
 - 1. wenn dies bei gefährlichen Angriffen dazu dient, eine (weitere) Bedrohung des Lebens, der Gesundheit, der Freiheit oder des Eigentums von Menschen zu verhindern;
 - 2. die sich in der Gewahrsame eines Festgenommenen befinden und besonders geeignet sind, während dessen Anhaltung
@@ -548,7 +550,17 @@ Sicherstellen von Sachen
 - 3. denen unbefugte Beschädigung oder Wegnahme droht, sofern der Eigentümer oder rechtmäßige Besitzer nicht in der Lage ist, selbst für ihren Schutz zu sorgen;
 - 4. die von ihnen aufgefunden werden und sich in niemandes Gewahrsame befinden.
 In den Fällen der Z 1 und 2 ist dem Betroffenen eine Bestätigung über die Sicherstellung auszustellen.
-(2) Die sichergestellten Sachen sind, sobald der Grund für ihre weitere Verwahrung entfällt, auszufolgen, sonst der Sicherheitsbehörde zu übergeben. Diese hat sie, sofern nicht eine Beschlagnahme nach einem anderen Gesetz erfolgt, in den Fällen des Abs. 1 Z 1 bis 3 solange zu verwahren, bis die für ihre Sicherstellung maßgebliche Gefahr beseitigt ist; dann sind die Sachen ihrem Eigentümer oder rechtmäßigen Besitzer auszufolgen. Beschlagnahmte Gegenstände sowie solche, die aufgefunden werden und sich in niemandes Gewahrsame befinden, hat die Behörde nach den hiefür maßgeblichen Bestimmungen zu behandeln.
+(2) Die nach Abs. 1 Z 1 bis 3 sichergestellten Sachen sind, sobald der Grund für ihre Verwahrung entfällt, auszufolgen, sonst der Sicherheitsbehörde zu übergeben. Diese hat sie, sofern nicht eine Beschlagnahme nach einem anderen Gesetz erfolgt, solange zu verwahren, bis die für ihre Sicherstellung maßgebliche Gefahr beseitigt ist; dann sind die Sachen ihrem Eigentümer oder rechtmäßigen Besitzer auszufolgen. Beschlagnahmte Gegenstände hat die Behörde nach den hierfür maßgeblichen Bestimmungen zu behandeln.
+(3) Die nach Abs. 1 Z 4 sichergestellten Sachen sind, sofern sie nicht dem Eigentümer oder rechtmäßigen Besitzer ausgefolgt werden können oder nach einem anderen Gesetz zu beschlagnahmen sind, der örtlich zuständigen Fundbehörde (§ 14 Abs. 5) zu übergeben.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40032748","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+
+**Entgegennahme, Verwahrung und Ausfolgung verlorener oder vergessener Sachen**
+§ 42a. (1) Die Fundbehörde hat die in ihrem Wirkungsbereich aufgefundenen verlorenen oder vergessenen Sachen (Funde) entgegenzunehmen und dem Eigentümer oder rechtmäßigen Besitzer auszufolgen. Ist eine Ausfolgung nicht möglich, hat sie den Fund aufzubewahren und bei Funden, deren Wert 100 Euro übersteigt, durch Anschlag auf der Amtstafel oder sonst auf ortsübliche Weise bekannt zu machen. Funde, deren Wert 1 000 Euro übersteigt, sind in einer Weise bekannt zu machen, dass deren Auffindung einem größeren Personenkreis bekannt wird.
+(2) Kann ein Fund nicht ohne bedeutsamen Wertverlust aufbewahrt werden oder verursacht die Aufbewahrung im Verhältnis zu seinem Wert unverhältnismäßig hohe Kosten, so ist die Fundbehörde zur Feilbietung der Sache und Aufbewahrung des Erlöses berechtigt. In diesem Fall ist anstelle der Sache der Erlös auszufolgen.
+(3) Erwirbt der Finder Anwartschaft auf das Eigentum an dem Fund oder Erlös (§ 395 zweiter Tatbestand des Allgemeinen bürgerlichen Gesetzbuches), ist ihm dieser auszufolgen, sobald er bei der Behörde zur Ausfolgung erscheint. Beträgt der Wert des Fundes oder sein Erlös nicht mehr als 20 Euro, verfällt dieser, wenn ihn der Finder nicht binnen sechs Wochen nach Erwerb der Anwartschaft auf das Eigentum bei der Fundbehörde abholt. Bei einem Fund oder Erlös im Wert von mehr als 20 Euro hat die Fundbehörde den Finder schriftlich durch Zustellung zu eigenen Handen davon zu verständigen, dass dieser verfällt, wenn er ihn nicht binnen sechs Monaten ab Zustellung der Verständigung bei der Behörde abholt.
+(4) Verfallene Sachen sind, sofern sie nicht wegen ihrer Beschaffenheit vernichtet werden müssen, nutzbringend zu verwerten. Die Einnahmen fließen jener Gebietskörperschaft zu, die den Aufwand durch die Verwaltung der Sache getragen hat. Nähere Vorschriften über die Verwertung kann der Bundesminister für Inneres durch Verordnung regeln.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12063345","since":"1993-05-01"} -->
@@ -653,7 +665,7 @@ Unmittelbare Zwangsgewalt
 § 52. Personenbezogene Daten dürfen von den Sicherheitsbehörden gemäß diesem Hauptstück nur verwendet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen bleiben unberührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40032750","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 53","id":"NOR40032751","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
 Zulässigkeit der Verarbeitung
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten ermitteln und weiterverarbeiten
@@ -1195,7 +1207,7 @@ Sicherheitsbericht
 § 95. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40032782","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 96","id":"NOR40032783","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
 Übergangsbestimmungen
 § 96. (1) Daten, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aus früheren Ermittlungen bei den Sicherheitsbehörden aufbewahrt werden und die nach den Bestimmungen dieses Bundesgesetzes nicht hätten ermittelt werden dürfen, sind spätestens ein Jahr nach dem Inkrafttreten dieses Bundesgesetzes zu löschen.

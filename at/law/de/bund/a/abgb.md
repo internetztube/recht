@@ -1715,9 +1715,9 @@ und unvollständiges.
 § 385. Keine Privat-Person ist berechtigt, die dem Staate durch die politischen Verordnungen vorbehaltenen Erzeugnisse sich zuzueignen.
 
 ## § 386
-<!-- {"label":"§ 386","id":"NOR12018114","since":"1812-01-01"} -->
+<!-- {"label":"§ 386","id":"NOR40032793","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§386. Bewegliche Sachen, welche der Eigenthümer nicht mehr als die seinigen behalten will, und daher verläßt, kann sich jedes Mitglied des Staates eigen machen.
+§ 386. Bewegliche Sachen, welche der Eigenthümer nicht mehr als die seinigen behalten will, und daher verläßt, kann sich jedes Mitglied des Staates eigen machen. Im Zweifel ist nicht zu vermuten, dass jemand sein Eigentum aufgeben wolle; daher darf kein Finder eine gefundene Sache für verlassen ansehen und sich diese zueignen.
 
 ## § 387
 <!-- {"label":"§ 387","id":"NOR12018115","since":"1812-01-01"} -->
@@ -1725,63 +1725,77 @@ und unvollständiges.
 § 387. In wie fern Grundstücke wegen gänzlicher Unterlassung ihres Anbaues, oder Gebäude wegen der unterlassenen Herstellung für verlassen anzusehen, oder einzuziehen seyn, bestimmen die politischen Gesetze.
 
 ## § 388
-<!-- {"label":"§ 388","id":"NOR12018116","since":"1812-01-01"} -->
+<!-- {"label":"§ 388","id":"NOR40032794","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-Vorschriften über das Finden:
-**a) verlorner Sachen;**
-§388. Es ist im Zweifel nicht zu vermuthen, daß jemand sein Eigenthum wolle fahren lassen; daher darf kein Finder eine gefundene Sache für verlassen ansehen und sich dieselbe zueignen. Noch weniger darf sich jemand des Strandrechtes anmaßen.
+**Vorschriften über das Finden**
+**a) verlorener und vergessener Sachen**
+§ 388. (1) Verloren sind bewegliche, in niemandes Gewahrsame stehende Sachen, die ohne den Willen des Inhabers aus seiner Gewalt gekommen sind.
+(2) Vergessen sind bewegliche Sachen, die ohne den Willen des Inhabers an einem fremden, unter der Aufsicht eines anderen stehenden Ort zurückgelassen worden und dadurch in fremde Gewahrsame gekommen sind.
 
 ## § 389
-<!-- {"label":"§ 389","id":"NOR40021282","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 389","id":"NOR40032795","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§389. Der Finder ist also verbunden, dem vorigen Besitzer, wenn er aus den Merkmahlen der Sache, oder aus andern Umständen deutlich erkannt wird, die Sache zurück zu geben. Ist ihm der vorige Besitzer nicht bekannt, so muß er, wenn das Gefundene 10Euro am Werthe übersteigt, den Fund innerhalb acht Tagen auf die an jedem Orte gewöhnliche Art bekannt machen lassen, und wenn die gefundene Sache mehr als 40Euro werth ist, den Vorfall der Ortsobrigkeit anzeigen.
+§ 389. (1) Finder ist, wer eine verlorene oder vergessene Sache entdeckt und an sich nimmt.
+(2) Verlustträger sind der Eigentümer und andere zur Innehabung der verlorenen oder vergessenen Sache berechtigte Personen.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR40021283","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 390","id":"NOR40032796","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§390. Die Obrigkeit hat die gemachte Anzeige, ohne die besondern Merkmahle der gefundenen Sachen zu berühren, ungesäumt auf die an jedem Orte gewöhnliche Art; wenn aber der Eigenthümer in einer den Umständen angemessenen Zeitfrist sich nicht entdecket, und der Werth der gefundenen Sache 400Euro übersteigt, drey Mahl durch die öffentlichen Zeitungsblätter bekannt zu machen. Kann die gefundene Sache nicht ohne Gefahr in den Händen des Finders gelassen werden; so muß die Sache, oder, wenn diese nicht ohne merklichen Schaden aufbewahrt werden könnte, der durch die öffentliche Feilbiethung daraus gelöste Werth gerichtlich hinterlegt, oder einem Dritten zur Verwahrung übergeben werden.
+§ 390. Der Finder hat den Fund unverzüglich der zuständigen Fundbehörde (§ 14 Abs. 5 SPG) unter Abgabe der gefundenen Sache anzuzeigen und über alle für die Ausforschung eines Verlustträgers maßgeblichen Umstände Auskunft zu geben.
 
 ## § 391
-<!-- {"label":"§ 391","id":"NOR40021284","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 391","id":"NOR40032797","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§391. Wenn sich der vorige Inhaber oder Eigenthümer der gefundenen Sache in einer Jahresfrist, von der Zeit der vollendeten Kundmachung, meldet, und sein Recht gehörig darthut, wird ihm die Sache oder das daraus gelöste Geld verabfolget. Er ist jedoch verbunden, die Auslagen zu vergüten, und dem Finder auf Verlangen Zehn von Hundert des gemeinen Werthes als Finderlohn zu entrichten. Wenn aber nach dieser Berechnung die Belohnung eine Summe von 200Euro erreicht hat; so soll sie in Rücksicht des Uebermaßes nur zu Fünf von Hundert ausgemessen werden.
+§ 391. Die Pflichten nach § 390 bestehen nicht, wenn
+- 1. der Finder die gefundene Sache einem Verlustträger vor der Anzeigeerstattung ausfolgt oder
+- 2. der gemeine Wert der gefundenen Sache 10 Euro nicht übersteigt, es sei denn erkennbar, dass die Wiedererlangung der Sache für einen Verlustträger von erheblicher Bedeutung ist.
 
 ## § 392
-<!-- {"label":"§ 392","id":"NOR12018120","since":"1812-01-01"} -->
+<!-- {"label":"§ 392","id":"NOR40032798","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§392. Wird die gefundene Sache innerhalb der Jahresfrist von niemanden mit Recht angesprochen, so erhält der Finder das Recht, die Sache oder den daraus gelösten Werth zu benützen. Meldet sich der vorige Inhaber in der Folge, so muß ihm nach Abzug der Kosten und des Finderlohnes die Sache, oder der gelöste Werth sammt den etwa daraus gezogenen Zinsen zurückgestellt werden. Erst nach der Verjährungszeit erlangt der Finder, gleich einem redlichen Besitzer, das Eigenthumsrecht.
+§ 392. Der Finder hat gegen den, dem der Fundgegenstand ausgefolgt wird, Anspruch auf Finderlohn und auf Ersatz des notwendig und zweckmäßig gemachten Aufwandes.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR12018121","since":"1812-01-01"} -->
+<!-- {"label":"§ 393","id":"NOR40032799","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§393. Wer immer die in den §§388 - 392 angeführten Vorschriften außer Acht läßt, haftet für alle schädliche Folgen. Läßt sie der Finder außer Acht, so verwirkt er auch den Finderlohn, und macht sich zu Folge des Strafgesetzbuches noch überdieß nach Umständen des Betruges schuldig.
+§ 393. (1) Der Finderlohn beträgt bei verlorenen Sachen 10 vH, bei vergessenen Sachen 5 vH des gemeinen Wertes. Übersteigt der gemeine Wert 2 000 Euro, so beträgt der Finderlohn in Rücksicht des Übermaßes die Hälfte dieser Hundertersätze.
+(2) Bei unschätzbaren Sachen und solchen, deren Wiedererlangung für den Verlustträger von erheblicher Bedeutung ist, ist der Finderlohn nach billigem Ermessen festzulegen; hierbei ist auf die Grundsätze des Abs. 1, auf die dem Finder entstandene Mühe und auf den dem Verlustträger durch die Wiedererlangung der gefundenen Sache verschafften Vorteil Bedacht zu nehmen.
 
 ## § 394
-<!-- {"label":"§ 394","id":"NOR12018122","since":"1812-01-01"} -->
+<!-- {"label":"§ 394","id":"NOR40032800","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§394. Mehrern Personen, welche eine Sache zugleich gefunden haben, kommen in Rücksicht derselben gleiche Verbindlichkeiten und Rechte zu. Unter die Mitfinder wird auch derjenige gezählt, welcher zuerst die Sache entdeckt, und nach derselben gestrebt hat, obgleich ein Anderer sie früher an sich gezogen hätte.
+§ 394. Ein Anspruch auf Finderlohn besteht nicht, wenn
+- 1. die Sache von einer Person im Rahmen ihrer privat- oder öffentlich-rechtlichen, die Rettung der Sache umfassenden Pflicht gefunden worden ist oder
+- 2. der Finder die in den §§ 390 und 391 enthaltenen Anordnungen schuldhaft verletzt hat oder
+- 3. die vergessene Sache auch sonst ohne deren Gefährdung wiedererlangt worden wäre.
 
 ## § 395
-<!-- {"label":"§ 395","id":"NOR12018123","since":"1812-01-01"} -->
+<!-- {"label":"§ 395","id":"NOR40032801","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-**b) verborgener Gegenstände;**
-§395. Werden vergrabene, eingemauerte oder sonst verborgene Sachen eines unbekannten Eigenthümers entdeckt; muß die Anzeige so, wie bey dem Funde überhaupt, gemacht werden.
+§ 395. Wird die Sache innerhalb eines Jahres von keinem Verlustträger angesprochen, so erwirbt der Finder das Eigentum an der in seiner Gewahrsame befindlichen Sache mit Ablauf der Frist, an der abgegebenen Sache mit ihrer Ausfolgung an ihn. Die Frist beginnt im Fall des § 391 Z 2 mit dem Zeitpunkt des Findens, sonst mit der Erstattung der Anzeige (§ 390).
 
 ## § 396
-<!-- {"label":"§ 396","id":"NOR12018124","since":"1812-01-01"} -->
+<!-- {"label":"§ 396","id":"NOR40032802","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§396. Wird der Eigenthümer aus den äußerlichen Merkmalen oder andern Umständen entdeckt, so ist ihm die Sache zuzustellen; er muß aber, wenn er nicht beweisen kann, schon ehe Kenntniß davon gehabt zu haben, dem Finder den §391 ausgemessenen Finderlohn entrichten.
+§ 396. Wer eine verlorene oder vergessene Sache entdeckt, sie aber nicht an sich nehmen kann, hat Anspruch auf die Hälfte des im § 393 bestimmten Finderlohnes, wenn er die Entdeckung einer im § 390 bezeichneten Stelle anzeigt und der Verlustträger die Sache dadurch wiedererlangt, es sei denn, dass dieser die Sache auch sonst ohne deren Gefährdung wiedererlangt hätte. § 394 Z 1 ist anzuwenden.
 
 ## § 397
-<!-- {"label":"§ 397","id":"NOR12018125","since":"1812-01-01"} -->
+<!-- {"label":"§ 397","id":"NOR40032803","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-§397. In dem Falle, daß sich der Eigenthümer nicht sogleich erkennen läßt, muß die Obrigkeit nach den Vorschriften der §§390 - 392 verfahren.
+**b) verborgener Gegenstände**
+§ 397. (1) Werden vergrabene, eingemauerte oder sonst verborgene Sachen eines unbekannten Eigentümers entdeckt, so gilt sinngemäß das, was für die verlorenen Sachen bestimmt ist.
+(2) Der Finderlohn ist auch dann nicht zu entrichten, wenn die Sache auch sonst ohne deren Gefährdung wiedererlangt worden wäre.
 
 ## § 398
 <!-- {"label":"§ 398","id":"NOR12018126","since":"1812-01-01"} -->
 
 **c) eines Schatzes.**
 § 398. Bestehen die entdeckten Sachen in Geld, Schmuck oder andern Kostbarkeiten, die so lange im Verborgenen gelegen haben, daß man ihren vorigen Eigenthümer nicht mehr erfahren kann, dann heißen sie ein Schatz. Die Entdeckung eines Schatzes ist von der Obrigkeit der Landesstelle anzuzeigen.
+
+## § 399
+<!-- {"label":"§ 399","id":"NOR40032804","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+
+§ 399. Von einem Schatz erhalten der Finder und der Eigentümer des Grundes je die Hälfte.
 
 ## § 400
 <!-- {"label":"§ 400","id":"NOR12018128","since":"1812-01-01"} -->
