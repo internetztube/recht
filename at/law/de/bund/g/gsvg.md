@@ -212,6 +212,23 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (4) Treffen mehrere Pensionsansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Pensionsansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Pensions(Renten)ansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe Vollrente aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
 (5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Pensions(Renten)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR12098552","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
+
+**Zahlungsempfänger**
+§ 75. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. In den Fällen des gemäß § 194 entsprechend anzuwendenden § 361 Abs. 2 dritter Satz des Allgemeinen Sozialversicherungsgesetzes ist die Leistung unmittelbar an den Antragsteller auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
+(2) Wird wahrgenommen, daß Waisenpensionen oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12098557","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
+
+**Eintritt des Versicherungsfalles**
+§ 80. (1) Der Versicherungsfall gilt als eingetreten
+- 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist des regelwidrigen Körper- oder Geisteszustandes, der die Krankenbehandlung notwendig macht;
+- 2. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung.
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 610/1987)
+(2) Einer Krankheit im Sinne des Abs. 1 Z. 1 ist gleichzuhalten, wenn ein Versicherter (Angehöriger) in nicht auf Gewinn gerichteter Absicht einen Teil seines Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12098558","since":"1979-01-01"} -->
 
@@ -222,11 +239,28 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Die Satzung kann, um eine wirtschaftliche Leistungsgewährung sicherzustellen, bestimmen, für welche Untersuchungen und Behandlungen im Rahmen der Pflichtleistungen eine Bewilligungspflicht besteht.
 (3) Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht. Die Satzung kann die Gewährung der freiwilligen Leistungen von der Zurücklegung einer Versicherungszeit beim Versicherungsträger, die mit höchstens zwölf Monaten festgesetzt werden darf, abhängig machen.
 
+## § 82
+<!-- {"label":"§ 82","id":"NOR12098559","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
+
+**Anspruchsberechtigung**
+§ 82. (1) Die Anspruchsberechtigung der Pflicht- und Weiterversicherten (§ 2, § 3 Abs. 1 und 2 und § 8) für sich sowie für ihre mitversicherten Familienangehörigen (§ 10) und für ihre Angehörigen (§ 83) auf Pflichtleistungen der Krankenversicherung entsteht, soweit auf Grund des § 58 nichts anderes bestimmt wird, mit dem Beginn der Versicherung.
+(2) Auf Pflichtleistungen aus dem Versicherungsfall der Krankheit besteht auch dann ein Rechtsanspruch, wenn die Krankheit im Zeitpunkt des Entstehens der Anspruchsberechtigung bestanden hat. Das gleiche gilt für Pflichtleistungen aus dem Versicherungsfall der Mutterschaft, wenn dieser bereits zu einem Zeitpunkt der vor dem Entstehen der Anspruchsberechtigung liegt, eingetreten ist und keine Anspruchsberechtigung gegenüber einem anderen gesetzlichen Krankenversicherungsträger besteht.
+(3) Die Anspruchsberechtigung auf Leistungen für mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) steht, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, den Versicherten (§ 2, § 3 Abs. 1 und 2 und § 8) zu.
+(4) Die Anspruchsberechtigung auf Pflichtleistungen erlischt, soweit im Abs. 5 nichts anderes bestimmt wird, mit dem Ende der Versicherung.
+(5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12098561","since":"1979-01-01"} -->
 
 **Sonderregelung für Pensionisten**
 § 84. Ist der Pensionist (§ 3 Abs. 1), ein mitversicherter Familienangehöriger (§ 10) oder ein Angehöriger des Pensionisten (§ 83) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12098564","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
+
+**Leistungen bei mehrfacher Versicherung**
+§ 87. (1) Bei mehrfacher gesetzlicher Krankenversicherung sind die Sachleistungen und die Geldleistungen, soweit es sich um die Erstattung von Kosten anstelle von Sachleistungen handelt, für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Träger der Krankenversicherung, den der Versicherte zuerst in Anspruch nimmt. Die sonstigen Geldleistungen gebühren unbeschadet einer Krankenversicherung nach einem anderen Bundesgesetz aus jeder der in Betracht kommenden Krankenversicherungen.
+(2) Hat ein Versicherter im Falle der Anstaltspflege Anspruch auf Leistungen gemäß § 96 Abs. 2, so sind diese Leistungen, soweit sie im Falle der Inanspruchnahme eines anderen Krankenversicherungsträgers über das Ausmaß der von diesem Versicherungsträger zu erbringenden Leistung hinausgehen, vom Versicherungsträger zusätzlich zu gewähren.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12098565","since":"1979-01-01"} -->
@@ -246,14 +280,11 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 89a. (1) Der Versicherungsträger hat unbeschadet seiner anderweitigen gesetzlichen Aufgaben sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt, soweit im folgenden nichts anderes bestimmt wird, entsprechend.
 (2) Die im Zusammenhang mit den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 103 Abs. 6 zu ersetzen.
 
-## § 104
-<!-- {"label":"§ 104","id":"NOR12098586","since":"1983-01-01"} -->
+## § 96a
+<!-- {"label":"§ 96a","id":"NOR12098575","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
 
-**Leistungen aus dem Versicherungsfall des Todes**
-§ 104. (1) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) ist ein Bestattungskostenbeitrag im Ausmaß von 6 000 S, im Falle einer Totgeburt im Ausmaß von 1 000 S zu gewähren.
-(2) Vom Bestattungskostenbeitrag werden die Kosten der Bestattung bestritten. Der entsprechende Betrag wird an den gezahlt, der die Kosten der Bestattung bestritten hat. Bleibt ein Überschuß, so sind die im Abs. 3 genannten Personen in der dort angeführten Reihenfolge und unter den dort angeführten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß dem Versicherungsträger.
-(3) Wurden die Bestattungskosten aufgrund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Bestattungskostenbeitrag zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
-(4) Besteht Anspruch auf Bestattungskostenbeitrag aus einer gesetzlichen Unfallversicherung, so gebührt aus der Krankenversicherung kein Bestattungskostenbeitrag.
+**Kostenersatz bei Organtransplantationen für die Anmelde- und Registrierungskosten**
+§ 96a. Der Versicherungsträger hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung des Trägers der Krankenversicherung geregelt; dabei kann der Versicherungsträger unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12098587","since":"1983-01-01","amended_by":"BGBl. Nr. 648/1982"} -->
@@ -290,6 +321,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Bemessungsgrundlage für die erhöhte Alterspension**
 § 124. Hat der Versicherte einen Anspruch auf die erhöhte Alterspension gemäß § 143 erworben, so gebühren, wenn es für ihn günstiger ist, die auf die Zeit bis zum Beginn des Pensionsaufschubes entfallenden Steigerungsbeträge von der Bemessungsgrundlage, die sich bei Beginn des Pensionsaufschubes nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften ergeben hätte.
+
+## § 133a
+<!-- {"label":"§ 133a","id":"NOR12098627","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
+
+**Feststellung der Erwerbsunfähigkeit**
+§ 133a. Der Versicherte ist berechtigt, vor Stellung eines Antrages auf die Pension einen Antrag auf Feststellung der Erwerbsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 194 Abs. 1 Z 3) zu entscheiden hat.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR12098630","since":"1981-06-01","amended_by":"BGBl. Nr. 283/1981"} -->
@@ -406,6 +443,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Pflichten der Träger der Sozialhilfe**
 § 184. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
 
+## § 186
+<!-- {"label":"§ 186","id":"NOR12098684","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
+
+**Ersatzleistungen aus der Krankenversicherung**
+§ 186. (1) Aus den Leistungen der Krankenversicherung gebührt dem Träger der Sozialhilfe Ersatz nur, wenn die Leistung der Sozialhilfe wegen der Krankheit oder der Mutterschaft gewährt wurde, auf die sich der Anspruch des Unterstützten gegen den Versicherungsträger gründet.
+(2) Leistungen der Sozialhilfe, die wegen Krankheit oder Mutterschaft gewährt werden, sind aus den ihnen entsprechenden Leistungen der Krankenversicherung zu ersetzen.
+
 ## § 187
 <!-- {"label":"§ 187","id":"NOR12098685","since":"1979-01-01"} -->
 
@@ -448,14 +492,6 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Jahresvoranschlag**
 § 215. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
-
-## § 217
-<!-- {"label":"§ 217","id":"NOR12098720","since":"1983-01-01"} -->
-
-**Liquiditätsreserve**
-§ 217. (1) Der Versicherungsträger hat in der Pensionsversicherung durch Einlagen im Sinne des § 218 Abs. 1 Z. 4 eine kurzfristig verfügbare Liquiditätsreserve zu bilden. Die Liquiditätsreserve hat am Ende eines Geschäftsjahres ein Achtundzwanzigstel des Pensionsaufwandes dieses Jahres zu betragen (Sollbetrag).
-(2) Solange der Sollbetrag nicht erreicht ist, ist jährlich mindestens ein Drittel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses der Liquiditätsreserve zuzuführen.
-(3) Bei Bedarf an flüssigen Mitteln zur Behebung einer vorübergehend ungünstigen Kassenlage ist nach Tunlichkeit die Liquiditätsreserve im notwendigen Ausmaß aufzulösen. Jede Verfügung über die Liquiditätsreserve bedarf der vorhergehenden Genehmigung durch den Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen. Sinkt durch Verfügungen über die Liquiditätsreserve deren Stand unter den Sollbetrag, so ist die Liquiditätsreserve nach Wegfall der vorübergehend ungünstigen Kassenlage in entsprechender Anwendung der Bestimmungen der Abs. 1 und 2 auf das Ausmaß des Sollbetrages zu erhöhen.
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12098733","since":"1979-01-01"} -->
@@ -654,7 +690,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 § 253. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Gewerbliche Selbständigen-Pensionsversicherung und die Gewerbliche Selbständigen-Krankenversicherung außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161278","since":"1985-01-01","amended_by":"BGBl. Nr. 485/1984"} -->
+<!-- {"label":"Art. 2","id":"NOR12161297","since":"1988-01-01","amended_by":"BGBl. Nr. 750/1988"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
@@ -668,17 +704,25 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (7) Die Bestimmung des § 146 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 10 ist nur in den Fällen anzuwenden, in denen die Wiederverehelichung nach dem 31. Mai 1981 erfolgt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161292","since":"1987-01-01","amended_by":"BGBl. Nr. 158/1987"} -->
+<!-- {"label":"Art. 3","id":"NOR12161298","since":"1988-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 112/1986, zu BGBl. Nr. 560/1978)**
-(1) Im Art. II Abs. 1 letzter Satz der 9. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 485/1984, wird der Ausdruck „§ 83 Abs. 6“ durch den Ausdruck „§ 83“ ersetzt.
-(2) Im Art. II Abs. 2 der 9. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 485/1984, wird der Ausdruck „Art. I Z 3 lit. a“ durch den Ausdruck „Art. I Z 5 lit. a“ ersetzt.
-(3) Im Art. II Abs. 4 der 9. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 485/1984, wird der Ausdruck „123 Abs. 1, 2 und 3“ durch den Ausdruck „123 Abs. 3“ ersetzt.
-(4) § 132 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes gilt entsprechend auch für den Bezieher einer Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz bzw. der dauernden Erwerbunfähigkeit nach dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz, ohne daß ihm Maßnahmen der Rehabilitation gewährt worden sind, sofern er während des Anspruches auf diese Pension mindestens 36 Beitragsmonate der Pflichtversicherung nach dem Gewerblichen Sozialversicherungsgesetz durch eine Erwerbstätigkeit erworben hat und er infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner körperlichen oder geistigen Kräfte dauernd außerstande ist, dieser Erwerbstätigkeit nachzugehen.
-(5) § 149 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 32 lit. a ist mit der Maßgabe anzuwenden, daß in den Zollausschlußgebieten Jungholz und Mittelberg anstelle des Betrages von 2 040 S der Betrag von 334 DM heranzuziehen ist.
-(6) Der gemäß § 13 Abs. 1 des Insolvenz-Entgeltsicherungsgesetzes, BGBl. Nr. 324/1977, eingerichtete Insolvenz-Ausfallgeld-Fonds hat an die Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Pensionsversicherung 500 Millionen Schilling am 20. April 1986 und 500 Millionen Schilling am 20. September 1986 zu überweisen. Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.
+**(Anm.: aus BGBl. Nr. 610/1987, zu BGBl. Nr. 560/1978)**
+(1) Dem Art. II Abs. 1 der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, wird folgendes angefügt:
+„Im Falle der Pflichtversicherung in der Krankenversicherung sind für die Ermittlung der Beitragsgrundlage die Einkünfte aus der Verpachtung maßgebend.“
+(2) Dem Art. II Abs. 11 der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, wird folgendes angefügt:
+„Einer solchen Ausnahme kommt jedoch in Anwendung der Bestimmungen des § 123 des Allgemeinen Sozialversicherungsgesetzes, des § 83 des Gewerblichen Sozialversicherungsgesetzes, des § 78 des Bauern-Sozialversicherungsgesetzes und des § 56 des Beamten-Kranken- und Unfallversicherungsgesetzes keine Wirkung zu. Die in der Zeit vom 1. Juli 1986 bis 31. Dezember 1987 als Angehörige in Anspruch genommenen Leistungen gebühren auch über das Ende der Angehörigeneigenschaft hinaus, solange die übrigen Voraussetzungen für den Leistungsanspruch zutreffen.“
+(3) Für Personen, die gemäß Art. II Abs. 11 der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, von der Pflichtversicherung in der Krankenversicherung nach dem Gewerblichen Sozialversicherungsgesetz ausgenommen sind, verliert diese Ausnahme ihre Wirksamkeit, wenn dies bis 31. Dezember 1988 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft beantragt wird und die freiwillige Versicherung in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz im Kalendermonat der Antragstellung beendet ist. Die Pflichtversicherung in der Krankenversicherung nach dem Gewerblichen Sozialversicherungsgesetz beginnt in diesen Fällen mit dem Ersten des Kalendermonats, der der Antragstellung folgt.
+(4) Art. IV Abs. 2 lit. b der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, lautet:
+- „b) rückwirkend mit 1. Jänner 1985 Art. I Z 5, 6 lit. a, 9, 23 lit. b, 29, 30, 31 und Art. III Abs. 1 bis 3;“
+(5) Für das Geschäftsjahr 1987 leistet der Bund abweichend von § 34 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung in der Pensionsversicherung einen Beitrag in der Höhe des Betrages, um den 100,2 vH der Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen und die außerordentlichen Zuschüsse des Trägers der Pensionsversicherung als Dienstgeber zur Rückstellung für Pensionszwecke, bei den Erträgen der Bundesbeitrag und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+(6) Abweichend von § 50 des Gewerblichen Sozialversicherungsgesetzes ist die Anpassung der Pensionen im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 vorzunehmen.
+(7) Abweichend von den §§ 74 Abs. 2 und 144 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes sind die dort genannten festen Beträge in Verbindung mit § 51 des Gewerblichen Sozialversicherungsgesetzes im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 anzupassen.
+(8) Pensionsberechtigte, die im Jänner 1988 ausschließlich wegen der Verschiebung der Anpassung auf den 1. Juli 1988 Anspruch auf Ausgleichszulage hätten, erhalten den Unterschiedsbetrag zwischen der Summe aus Pension, Nettoeinkommen (§ 149 des Gewerblichen Sozialversicherungsgesetzes) und den gemäß § 151 des Gewerblichen Sozialversicherungsgesetzes zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 150 des Gewerblichen Sozialversicherungsgesetzes) andererseits für die Monate Jänner bis Juni 1988 als Zuschlag zur Pension. Dieser Zuschlag gilt für den Pensionsbezieher als Pensionsbestandteil, ist aber bei der Bemessung eines allfälligen Hilflosenzuschusses außer Betracht zu lassen.
+(9) Der Zuschlag zur Pension nach Abs. 8 ist bei Anwendung der Rechnungsvorschriften nicht als Pensionsaufwand, sondern als Aufwand für Ausgleichszulagen zu verrechnen.
+(10) Art. II Abs. 7 der 9. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 485/1984, wird aufgehoben.
+(11) Bei der Bemessung einer Erwerbsunfähigkeitspension nach § 132 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes bzw. Art. III Abs. 4 der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, bleiben bei der Anwendung des § 122 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 34 und des § 122 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes Beitragsmonate der Pflichtversicherung unberücksichtigt, wenn deren zugehörige Beitragsgrundlage (§ 127 des Gewerblichen Sozialversicherungsgesetzes) die Bemessungsgrundlage der laufenden Leistung, die entsprechend aufzuwerten ist, nicht übersteigt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161295","since":"1987-01-01"} -->
