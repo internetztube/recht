@@ -36,6 +36,20 @@ language_status: "official"
 (5) Ist eine Einheitlichkeit der Urlaubs- und Abfertigungsregelungen aus Gründen der betrieblichen Verwaltungsarbeit erforderlich und führt sie zur Beseitigung von sich sonst ergebenden Härten für die Arbeitnehmer, können auf gemeinsamen Antrag der zuständigen gesetzlichen Interessenvertretung der Arbeitgeber und des Österreichischen Gewerkschaftsbundes, Gewerkschaft der Bau- und Holzarbeiter, sämtliche Arbeitnehmer im Sinne des §1 Abs.1, die in einem Mischbetrieb beschäftigt werden, durch Verordnung des Bundesministers für Arbeit und Soziales in den Geltungsbereich dieses Bundesgesetzes einbezogen werden. Die Einbeziehung ist auf gemeinsamen Antrag der genannten Interessenvertretungen oder von Amts wegen aufzuheben, wenn die Voraussetzungen für die Einbeziehungen weggefallen sind.
 (6) Unterliegt in einem Unternehmen die überwiegende Zahl der Arbeitnehmer dem Geltungsbereich für den Sachbereich der Abfertigungsregelung, so kann der Arbeitgeber an die Urlaubs- und Abfertigungskasse den Antrag auf Einbeziehung aller dem Geltungsbereich für den Sachbereich der Urlaubsregelung unterliegenden Arbeitnehmer der Unternehmens in den Sachbereich für die Abfertigungsregelung stellen. Die Urlaubs- und Abfertigungskasse hat bei Zutreffen der Voraussetzung die Einbeziehung mit dem Zeitpunkt der Antragstellung vorzunehmen. Lehnt die Urlaubs- und Abfertigungskasse den Antrag ab oder erledigt sie den Antrag nicht binnen sechs Wochen, so kann der Arbeitgeber binnen zwei Wochen bei der zuständigen Bezirksverwaltungsbehörde die bescheidmäßige Erledigung seines Antrages begehren. Auf dieses Verfahren finden die Bestimmungen des §25 Abs.3 und 5 sinngemäß Anwendung.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40040258","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Beschäftigungszeiten**
+§ 5. Als Beschäftigungszeiten gemäß § 4 Abs. 1 gelten:
+- a) Zeiten einer Beschäftigung in Arbeitsverhältnissen, die den Bestimmungen dieses Bundesgesetzes unterliegen;
+- b) Zeiten eines Urlaubes nach den Bestimmungen dieses Bundesgesetzes;
+- c) Zeiten einer durch Krankheit (Unglücksfall), Arbeitsunfall oder Berufskrankheit verursachten Arbeitsverhinderung für die Dauer des Arbeitsverhältnisses oder, wenn das Arbeitsverhältnis während der Arbeitsverhinderung endet, für die Dauer des gesetzlichen oder kollektivvertraglichen Entgeltanspruches bei diesen Arbeitsverhinderungen;
+- d) Zeiten einer durch sonstige Gründe verursachten Arbeitsverhinderung, für die Anspruch auf Fortzahlung des Entgelts besteht;
+- e) Zeiten eines Arbeitsausfalles wegen Schlechtwetters, für die Schlechtwetterentschädigung gebührt, sowie Zeiten eines Arbeitsausfalles wegen Schlechtwetters, für die ein Anspruch auf Schlechtwetterentschädigung wegen Überschreitung der Höchstzahl entschädigungsfähiger Schlechtwetterstunden nicht besteht;
+- f) Zeiten einer vom Arbeitgeber bzw. von dessen Bevollmächtigten ausdrücklich genehmigten Betriebsabwesenheit bis zum Höchstausmaß eines Arbeitstages;
+- g) Zeiten einer Bildungsfreistellung gemäß §§ 118 und 130 Abs. 3 des Arbeitsverfassungsgesetzes;
+- h) Zeiten von Truppenübungen gemäß § 28 Abs. 2 des Wehrgesetzes 1990, BGBl. Nr. 305, in der Dauer von höchstens 60 Tagen.
+
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40040261","since":"1976-12-27","amended_by":"BGBl. Nr. 393/1976"} -->
 
@@ -103,6 +117,25 @@ language_status: "official"
 (7) Arbeitnehmer in Personalbereitstellungsbetrieben (§ 2 Abs. 2 lit. a und c) oder in Mischbetrieben (§ 3 Abs. 1 bis 6), die während der Dauer des Arbeitsverhältnisses zu Beschäftigungen herangezogen werden, die abwechselnd dem Geltungsbereich dieses Bundesgesetzes für den Sachbereich der Abfertigungsregelung und dem des Arbeiter-Abfertigungsgesetzes, BGBl. Nr. 107/1979, in der jeweils geltenden Fassung unterliegen, erfüllen unbeschadet der Häufigkeit des Wechsels und der Dauer der Beschäftigungen die Anspruchsvoraussetzung des Abs. 1 Z 1, wenn das Arbeitsverhältnis ununterbrochen drei Jahre gedauert hat. Der Arbeitnehmer hat bei Auflösung eines solchen Arbeitsverhältnisses Anspruch auf eine Abfertigung nach Maßgabe der Bestimmungen dieses Bundesgesetzes. Bei Geltendmachung des Anspruches auf Abfertigung nach Auflösung dieses Arbeitsverhältnisses gebührt dem Arbeitnehmer von der unter Berücksichtigung der Gesamtdauer des Arbeitsverhältnisses zustehenden Abfertigung der Anteil, der dem Verhältnis der im Geltungsbereich dieses Bundesgesetzes zurückgelegten Beschäftigungszeiten zur Gesamtdauer des Arbeitsverhältnisses entspricht.
 (8) Beschäftigungszeiten nach diesem Bundesgesetz, die gemäß § 23 Abs. 1 Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung für eine Abfertigung nach dem Angestelltengesetz berücksichtigt werden, sind für die Erfüllung der Anspruchsvoraussetzungen gemäß Abs. 1 sowie für die Anrechnung gemäß § 13c nicht heranzuziehen. Werden diese Beschäftigungszeiten für eine Abfertigung gemäß §§ 23 und 23a Angestelltengesetz berücksichtigt, so hat der Arbeitgeber Anspruch auf anteilsmäßige Refundierung dieser Abfertigung. Die Refundierung hat entsprechend dem Verhältnis der im Geltungsbereich dieses Bundesgesetzes zurückgelegten Beschäftigungszeiten zur Gesamtdauer des Arbeitsverhältnisses zu erfolgen. Die Bemessung erfolgt nach den in diesem Bundesgesetz festgelegten Grundsätzen; als kollektivvertraglicher Stundenlohn im Sinne des § 13d Abs. 2 ist der im Zeitpunkt der Auflösung des Arbeitsverhältnisses entsprechend der letzten Einstufung des Arbeitnehmers vor Übernahme in ein dem Angestelltengesetz unterliegendes Beschäftigungsverhältnis festzustellende kollektivvertragliche Stundenlohn heranzuziehen. Der Anspruch auf Refundierung ist bei der Urlaubs- und Abfertigungskasse mit Antrag und unter Nachweis der Leistung der Abfertigung sowie Bekanntgabe der Gesamtdauer des Arbeitsverhältnisses geltend zu machen.
 (9) Beschäftigungszeiten nach diesem Bundesgesetz, die nicht gemäß § 23 Abs. 1 Angestelltengesetz für eine Abfertigung berücksichtigt werden, sind einem Anspruch auf Abfertigung nach diesem Bundesgesetz zugrunde zu legen. Die Übernahme in ein dem Angestelltengesetz unterliegendes Beschäftigungsverhältnis gilt als Beendigung im Sinne des § 13a Abs. 1 Z 6.
+
+## § 13c
+<!-- {"label":"§ 13c","id":"NOR40040271","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 13c. (1) Erfüllt ein Arbeitnehmer die Voraussetzungen des § 13b, so sind für den Erwerb eines Abfertigungsanspruches anzurechnen
+- 1. die Beschäftigungszeiten nach § 13b,
+- 2. alle diesen nachfolgenden Beschäftigungszeiten gemäß § 5 sowie
+- 3. die gemäß § 4 Abs. 3 anzurechnenden Zeiten.
+(2) Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes sind jedoch sowohl für die Erfüllung der Voraussetzung des § 13b als auch für die Anrechnung gemäß Abs. 1 nur heranzuziehen, wenn der Grundwehr- oder Ausbildungs- oder ordentliche Zivildienst während eines aufrechten Arbeitsverhältnisses geleistet wurde und die Art der Auflösung dieses Arbeitsverhältnisses nicht gemäß Abs. 4 Z 1 bis 4 erfolgte.
+(3) Eine Kalenderwoche ist, ausgenommen in den Fällen der Anrechnung gemäß § 4 Abs. 3, als Beschäftigungswoche zu berücksichtigen, wenn sie die Voraussetzungen des § 6 erfüllt.
+(4) Beschäftigungszeiten aus einem Arbeitsverhältnis bleiben sowohl für die Erfüllung der Voraussetzungen des § 13b als auch bei der Anrechnung gemäß Abs. 1 unberücksichtigt, wenn dieses Arbeitsverhältnis durch
+- 1. Einvernehmen zwischen Arbeitgeber und Arbeitnehmer,
+- 2. Kündigung seitens des Arbeitnehmers,
+- 3. vorzeitigen Austritt des Arbeitnehmers ohne wichtigen Grund oder
+- 4. Entlassung aus Verschulden des Arbeitnehmers
+aufgelöst wird, soweit im folgenden nicht anderes bestimmt ist.
+(5) Endet ein Arbeitsverhältnis in den Fällen des § 13a Abs. 1 Z 1 bis 5 sowie Z 7 und 8 durch Kündigung seitens des Arbeitnehmers, so sind die Beschäftigungszeiten aus diesem Arbeitsverhältnis sowohl für die Erfüllung der Voraussetzung des § 13b als auch bei der Anrechnung gemäß Abs. 1 zu berücksichtigen.
+(6) Zeiten eines Lehrverhältnisses sind dann zu berücksichtigen, wenn die Zahl der Beschäftigungswochen einschließlich der Lehrzeit 364 Beschäftigungswochen beträgt. Überdies muß der Arbeitnehmer nach Vollendung der Lehrzeit die Voraussetzung des § 13b erfüllen, es sei denn, diese wurde bereits in einem dem Lehrverhältnis vorangegangenen Arbeitsverhältnis erbracht. Zur Erfüllung der Voraussetzung des § 13b in einem Arbeitsverhältnis nach Vollendung der Lehrzeit sind Beschäftigungszeiten aus einem unmittelbar vor dem Lehrverhältnis liegenden Arbeitsverhältnis zum selben Arbeitgeber heranzuziehen. Sofern die Lehrzeit bei Berechnung eines Abfertigungsanspruches gemäß § 13d unberücksichtigt geblieben ist, gilt § 13e Abs. 2 sinngemäß.
+(7) Der Arbeitgeber hat der Urlaubs- und Abfertigungskasse im Rahmen der Meldung gemäß § 22 die zur Beurteilung der Anrechnung nach Abs. 1 erforderlichen Angaben mitzuteilen.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40040272","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
