@@ -255,6 +255,13 @@ Kriminalpolizeiliche Beratung
 § 27. (1) Den Sicherheitsbehörden obliegt die Aufrechterhaltung der Ordnung an öffentlichen Orten. Hiebei haben sie auf das Interesse des Einzelnen, seine Grund- und Freiheitsrechte ungehindert auszuüben, besonders Bedacht zu nehmen.
 (2) Öffentliche Orte sind solche, die von einem nicht von vornherein bestimmten Personenkreis betreten werden können.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12065560","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**4. Hauptstück**
+**Besonderer Überwachungsdienst**
+§ 27a. Den Sicherheitsbehörden obliegt im Rahmen des Streifen- und Überwachungsdienstes (§ 5 Abs. 3) die besondere Überwachung gefährdeter Vorhaben, Menschen oder Sachen in dem Maße, in dem der Gefährdete oder der für das Vorhaben oder die Sache Verantwortliche nicht bereit oder in der Lage ist, durch zumutbare Vorkehrungen den erforderlichen Schutz zu gewährleisten und die dadurch entstehende Gefahr im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit nicht hingenommen werden kann.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12063330","since":"1993-05-01"} -->
 
@@ -882,25 +889,25 @@ Verwaltungsstrafbehörden erster Instanz
 § 87. Jedermann hat Anspruch darauf, daß ihm gegenüber sicherheitspolizeiliche Maßnahmen nur in den Fällen und der Art ausgeübt werden, die dieses Bundesgesetz vorsieht.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12063390","since":"1993-05-01"} -->
+<!-- {"label":"§ 88","id":"NOR12065562","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Beschwerden wegen Verletzung subjektiver Rechte
 § 88. (1) Die unabhängigen Verwaltungssenate erkennen über Beschwerden von Menschen, die behaupten, durch die Ausübung unmittelbarer sicherheitsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt worden zu sein (Art. 129a Abs. 1 Z 2 B-VG).
 (2) Außerdem erkennen die unabhängigen Verwaltungssenate über Beschwerden von Menschen, die behaupten, auf andere Weise durch die Besorgung der Sicherheitsverwaltung in ihren Rechten verletzt worden zu sein, sofern dies nicht in Form eines Bescheides erfolgt ist.
 (3) Beschwerden gemäß Abs. 1, die sich gegen einen auf dieses Bundesgesetz gestützten Entzug der persönlichen Freiheit richten, können während der Anhaltung bei der Sicherheitsbehörde eingebracht werden, die sie unverzüglich dem unabhängigen Verwaltungssenat zuzuleiten hat.
-(4) Über Beschwerden gemäß Abs. 1 oder 2 entscheidet der unabhängige Verwaltungssenat durch eines seiner Mitglieder. Im übrigen gelten die §§ 67c bis 67g AVG.
+(4) Über Beschwerden gemäß Abs. 1 oder 2 entscheidet der unabhängige Verwaltungssenat durch eines seiner Mitglieder. Im übrigen gelten die §§ 67c bis 67g und 79a AVG.
 (5) Beschwerden, bei denen § 67c Abs. 2 AVG nicht eingehalten wurde, sind zur Behebung der Mängel unter Gewährung einer kurzen Frist zurückzustellen; die Versäumung dieser Frist gilt als Zurückziehung.
 (6) Ist für die Entscheidung des unabhängigen Verwaltungssenates gemäß Abs. 2 die Frage der Rechtmäßigkeit der Verwendung personenbezogener Daten nach den Bestimmungen des 4. Teiles maßgeblich, so hat der unabhängige Verwaltungssenat nach § 14 Abs. 3 des Datenschutzgesetzes vorzugehen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12063391","since":"1993-05-01"} -->
+<!-- {"label":"§ 89","id":"NOR12065563","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Beschwerden wegen Verletzung von Richtlinien für das Einschreiten**
 § 89. (1) Insoweit mit einer Beschwerde an den unabhängigen Verwaltungssenat die Verletzung einer gemäß § 31 festgelegten Richtlinie behauptet wird, hat der unabhängige Verwaltungssenat sie der zur Behandlung einer Aufsichtsbeschwerde in dieser Sache zuständigen Behörde zuzuleiten.
 (2) Menschen, die in einer binnen sechs Wochen, wenn auch beim unabhängigen Verwaltungssenat (Abs. 1), eingebrachten Aufsichtsbeschwerde behaupten, beim Einschreiten eines Organs des öffentlichen Sicherheitsdienstes, von dem sie betroffen waren, sei eine gemäß § 31 erlassene Richtlinie verletzt worden, haben Anspruch darauf, daß ihnen die Dienstaufsichtsbehörde den von ihr schließlich in diesem Punkte als erwiesen angenommenen Sachverhalt mitteilt und sich hiebei zur Frage äußert, ob eine Verletzung vorliegt.
 (3) Von einer Mitteilung (Abs. 2) kann insoweit Abstand genommen werden, als der Beschwerdeführer schriftlich oder niederschriftlich erklärt, durch mündliche Äußerungen der Behörde klaglos gestellt worden zu sein.
 (4) Jeder, dem gemäß Abs. 2 mitgeteilt wurde, daß die Verletzung einer Richtlinie nicht festgestellt worden sei, hat das Recht, binnen 14 Tagen die Entscheidung des unabhängigen Verwaltungssenates zu verlangen, in dessen Sprengel das Organ eingeschritten ist; dasselbe gilt, wenn eine solche Mitteilung (Abs. 2) nicht binnen drei Monaten nach Einbringung der Aufsichtsbeschwerde ergeht. Der unabhängige Verwaltungssenat hat festzustellen, ob eine Richtlinie verletzt worden ist.
-(5) In Verfahren gemäß Abs. 2 vor dem unabhängigen Verwaltungssenat sind die §§ 67c bis 67g AVG sinngemäß sowie § 88 Abs. 5 dieses Bundesgesetzes anzuwenden. Der unabhängige Verwaltungssenat entscheidet durch eines seiner Mitglieder.
+(5) In Verfahren gemäß Abs. 4 vor dem unabhängigen Verwaltungssenat sind die §§ 67c bis 67g und 79a AVG sowie § 88 Abs. 5 dieses Bundesgesetzes anzuwenden. Der unabhängige Verwaltungssenat entscheidet durch eines seiner Mitglieder.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12063392","since":"1993-05-01"} -->
@@ -926,6 +933,13 @@ Schadenersatz
 - 1. die entstehen, weil eine Sicherheitsbehörde das Einschreiten aufgeschoben hat (§ 23), soweit die Schäden sonst verhindert hätten werden können;
 - 2. die beim Gebrauch in Anspruch genommener Sachen zur Abwehr eines gefährlichen Angriffes an diesen Sachen entstehen.
 Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1988, anzuwenden.
+
+## § 92a
+<!-- {"label":"§ 92a","id":"NOR12065565","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Kostenersatzpflicht**
+§ 92a. (1) Wird durch eine technische Alarmeinrichtung zur Sicherung von Eigentum oder Vermögen das Einschreiten der Organe des öffentlichen Sicherheitsdienstes verursacht, ohne daß eine Gefahr bestanden hat, so gebührt als Ersatz der Aufwendungen des Bundes ein Pauschalbetrag, der nach Maßgabe der durchschnittlichen Aufwendungen mit Verordnung des Bundesministers für Inneres festgesetzt wird. Die Verpflichtung zu seiner Entrichtung trifft denjenigen, dessen Eigentum oder Vermögen geschützt wird.
+(2) Die Gebühren sind, soferne sie nicht ohne weiteres entrichtet werden, von den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion von dieser vorzuschreiben.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12063395","since":"1993-05-01"} -->

@@ -386,6 +386,18 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 **Bewertung von Sachbezügen.**
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12093503","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Sondervorschriften über die Aufteilung des allgemeinen Beitrages.**
+§ 53. (1) Der den Versicherten belastende Teil der allgemeinen Beiträge darf zusammen mit dem den Versicherten belastenden Teil des Beitrages zur Arbeitslosenversicherung 20 v. H. seiner Geldbezüge nicht übersteigen. Den Unterschiedsbetrag hat der Dienstgeber zu tragen.
+(2) Für Pflichtversicherte, die nur Anspruch auf Sachbezüge haben oder kein Entgelt erhalten, hat der Dienstgeber auch die auf den Pflichtversicherten entfallenden Beitragsteile (§§ 51 und 52) zu tragen. Für minderjährige Lehrlinge ist der allgemeine Beitrag in der Krankenversicherung während der ersten zwei Jahre der Lehrzeit vom Dienstgeber zur Gänze zu tragen.
+(3) Der Dienstnehmer hat die Beiträge zur Gänze zu entrichten,
+- a) wenn die Beiträge vom Dienstgeber, der die Vorrechte der Exterritorialität genießt oder dem im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind, nicht entrichtet werden,
+- b) wenn der Dienstgeber (Auftraggeber) im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
+- c) für die Dauer des Weiterbestandes einer Pflichtversicherung nach § 11 Abs. 3 lit. a oder d.
+(4) Im Falle des § 47 lit. c hat der Dienstgeber den Beitrag zur Gänze zu entrichten. Er ist berechtigt, unbeschadet der Bestimmungen des § 60 Abs. 1 auch den Unterschiedsbetrag zwischen dem Beitrag, der sich auf Grund der Beitragsgrundlage nach § 47 lit. c und der allgemeinen Beitragsgrundlage nach § 44 ergibt, vom Entgelt in barem abzuziehen.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12093504","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
@@ -465,6 +477,15 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 
 **Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
 § 63b. Die Träger der Krankenversicherung haben die in einem Kalendermonat bei ihnen eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 anzuwenden.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12093518","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Verfahren zur Eintreibung der Beiträge.**
+§ 64. (1) Den Versicherungsträgern ist zur Eintreibung nicht rechtzeitig entrichteter Beiträge die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
+(2) Der Versicherungsträger, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen, hat zur Eintreibung nicht rechtzeitig entrichteter Beiträge einen Rückstandsausweis auszufertigen. Dieser Ausweis hat den Namen und die Anschrift des Beitragsschuldners, den rückständigen Betrag, die Art des Rückstandes samt Nebengebühren, den Beitragszeitraum, auf den die rückständigen Beiträge entfallen, allenfalls vorgeschriebene Verzugszinsen, Beitragszuschläge und sonstige Nebengebühren sowie den Vermerk des Versicherungsträgers zu enthalten, daß der Rückstandsausweis einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt. Der Rückstandsausweis ist Exekutionstitel im Sinne des § 1 der Exekutionsordnung. Im Rückstandsausweis können, wenn dies aus Gründen der Verwaltungsvereinfachung angezeigt erscheint, die Beiträge zur Kranken-, Unfall- und Pensionsversicherung sowie alle sonstigen von den Krankenversicherungsträgern einzuhebenden Beiträge und Umlagen als einheitliche Summe und die darauf entfallenden Verzugszinsen und Nebengebühren ebenfalls als einheitliche Summe ausgewiesen werden.
+(3) Vor Ausstellung eines Rückstandsausweises ist der rückständige Betrag einzumahnen. Die Mahnung wird durch Zustellung eines Mahnschreibens (Postauftrages) vollzogen, in dem der Beitragsschuldner unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, den Beitragsrückstand binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen. Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
+(4) Als Nebengebühren kann der Versicherungsträger in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 20 S. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Beiträge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen. Die vorgeschriebenen und eingehobenen Verwaltungskostenersätze verbleiben dem Versicherungsträger, der das Verfahren durchgeführt hat.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12093519","since":"1956-01-01"} -->
@@ -1277,6 +1298,35 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
+## § 155
+<!-- {"label":"§ 155","id":"NOR12093642","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**6. UNTERABSCHNITT.**
+**Maßnahmen zur Festigung der Gesundheit; Krankheitsverhütung**
+**Maßnahmen der Krankenversicherungsträger zur Festigung der Gesundheit**
+§ 155. (1) Die Krankenversicherungsträger können unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
+(2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Betracht:
+- 1. Landaufenthalt sowie Aufenthalt in Kurorten;
+- 2. Unterbringung in Genesungs- und Erholungsheimen;
+- 3. Unterbringung in Kuranstalten zur Verhinderung
+  - a) einer unmittelbar drohenden Krankheit,
+  - b) der Verschlimmerung einer bestehenden Krankheit;
+- 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+(3) Werden Versicherte (Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 70 S (Anm. 1) und höchstens 180 S (Anm. 2) pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Krankenversicherungsträger zu entrichten.
+(4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 676/1991)
+(___________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S
+Anm. 2: für 1997: 187 S
+für 1998: 191 S
+für 1999: 194 S
+für 2000: 198 S
+für 2001: 203 S)
+
 ## § 156
 <!-- {"label":"§ 156","id":"NOR12093643","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
@@ -1326,6 +1376,21 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 § 161. (1) Für die Entbindung ist Pflege in einer Krankenanstalt (auch in einem Entbindungsheim) längstens für zehn Tage zu gewähren; die Bestimmungen der §§ 145 und 148 bis 150 sind hiebei entsprechend anzuwenden. Wenn es der Zustand der Wöchnerin oder die Entfernung ihres Wohnsitzes erfordert, sind auch die Beförderungskosten in die und aus der Anstalt zu übernehmen.
 (2) Zeiten einer Pflege nach Abs. 1 sind auf die Höchstdauer des Krankengeldanspruches (§ 139) nicht anzurechnen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12093649","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Wochengeld.**
+§ 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977 auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
+(2) Die Achtwochenfrist vor der voraussichtlichen Entbindung gemäß Abs. 1 wird auf Grund eines ärztlichen Zeugnisses berechnet. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die im Abs. 1 vorgesehene Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Falle bis zu dem Zeitpunkt, in dem das Beschäftigungsverbot nach den Vorschriften des Mutterschutzrechtes endet.
+(3) Das Wochengeld gebührt den nach § 4 Abs. 3 den Dienstnehmern Gleichgestellten und den nach § 8 Abs. 1 Z 4 lit. a bis c teilversicherten Personen in der Höhe des täglichen Krankengeldes, anderen Versicherten in der Höhe des auf den Kalendertag entfallenden Teiles des durchschnittlichen in den letzten 13 Wochen (bei Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, in den letzten drei Kalendermonaten) vor dem Eintritt des Versicherungsfalles der Mutterschaft gebührenden Arbeitsverdienstes, vermindert um die gesetzlichen Abzüge; die auf diesen Zeitraum entfallenden Sonderzahlungen sind nach Maßgabe des Abs. 4 zu berücksichtigen. Wurde von Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, lediglich im Kalendermonat des Eintrittes des Versicherungsfalles der Mutterschaft ein Arbeitsverdienst erzielt, so gilt dieser für die Ermittlung des durchschnittlichen in den letzten drei Kalendermonaten gebührenden Arbeitsverdienstes als im letzten vollen Kalendermonat vor dem Eintritt des Versicherungsfalles erzielt. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum auch Zeiten des Bezuges einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977, so gilt für diese Zeiten als Arbeitsverdienst jenes Wochengeld, das auf Grund des Arbeitslosenversicherungsgesetzes 1977 beim Eintritt des Versicherungsfalles der Mutterschaft während des Leistungsbezuges gebührt hätte. Bei Versicherten, deren Lehrverhältnis während des genannten Zeitraumes geendet hat, ist, wenn es für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes der Arbeitsverdienst im letzten Beitragszeitraum, vermindert um die gesetzlichen Abzüge, heranzuziehen. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum
+- a) Zeiten der im § 11 Abs. 3 bezeichneten Art oder
+- b) Zeiten, während derer die Versicherte infolge Krankheit oder Kurzarbeit nicht das volle Entgelt bezogen hat,
+so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdienstes außer Betracht. Liegen in dem maßgebenden Zeitraum nur Zeiten der in lit. a oder b bezeichneten Art vor, so verlängert sich der maßgebende Zeitraum um diese Zeiten; diese Zeiten bleiben bei der Berechnung des durchschnittlichen Arbeitsverdienstes außer Betracht. In den Fällen des § 122 Abs. 3 erster Satz sind, wenn dies für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes nicht die letzten 13 Wochen bzw. drei Kalendermonate vor dem Eintritt des Versicherungsfalles der Mutterschaft heranzuziehen, sondern die letzten 13 Wochen bzw. drei Kalendermonate vor dem Ende der Pflichtversicherung oder vor dem Ende des Dienstverhältnisses.
+(4) Die auf die letzten 13 Wochen bzw. auf die letzten drei Kalendermonate entfallenden Sonderzahlungen sind bei der Bemessung des Wochengeldes in der Weise zu berücksichtigen, daß der nach Abs. 3 ermittelte Netto-Arbeitsverdienst um einen durch die Satzung des Versicherungsträgers allgemein festzusetzenden Hundertsatz erhöht wird; der Hundertsatz kann einheitlich oder gesondert für bestimmte Gruppen von Versicherten unter Bedachtnahme auf den Durchschnittswert der Sonderzahlungen festgesetzt werden. Werden jedoch die Sonderzahlungen auf Grund einer Festsetzung gemäß § 54 Abs. 2 mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt, so ist der Netto-Arbeitsverdienst um den gleichen Hundertsatz zu erhöhen, der der Berechnung des Sonderbeitrages zugrunde gelegt worden ist.
+(5) Vom Anspruch auf Wochengeld sind ausgeschlossen:
+- 1. Pflichtversicherte, die gemäß § 138 Abs. 2 lit. a bis d sowie lit. f vom Anspruch auf Krankengeld ausgeschlossen sind,
+- 2. Selbstversicherte (§ 16).
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12093652","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
@@ -1911,6 +1976,19 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 5. aus einem der Versicherungsfälle nach Z. 1 bis 3 auch das Bergmannstreuegeld (§ 281).
 (3) Die Pensionsversicherungsträger treffen überdies Maßnahmen der Rehabilitation (§ 301); sie können Maßnahmen der Gesundheitsvorsorge treffen. Nach Maßgabe des § 73 haben sie Beiträge zur Krankenversicherung der Pensionisten zu entrichten bzw. den Aufwand für diese Krankenversicherung zu tragen.
 
+## § 223
+<!-- {"label":"§ 223","id":"NOR12093720","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Eintritt des Versicherungsfalles.**
+§ 223. (1) Der Versicherungsfall gilt als eingetreten:
+- 1. bei Leistungen aus den Versicherungsfällen des Alters mit der Erreichung des Anfallsalters;
+- 2. bei Leistungen aus den Versicherungsfällen geminderter Arbeitsfähigkeit, und zwar
+  - a) im Falle der Invalidität, Berufsunfähigkeit oder Dienstunfähigkeit mit deren Eintritt, wenn aber dieser Zeitpunkt nicht feststellbar ist, mit der Antragstellung;
+  - b) im Falle der Invaliditätsrente, Berufsunfähigkeitsrente oder der Knappschaftsvollrente, die der versicherten Ehegattin nach Vollendung ihres 55. Lebensjahres und nach dem Tode ihres Gatten gewährt wird (§§ 254 Abs. 2, 271 Abs. 2 und 279 Abs. 2), mit dem Tode des Ehegatten, wenn dieser nach Erreichung des Anfallsalters der Ehegattin liegt, sonst mit der Erreichung dieses Alters;
+- 3. bei Leistungen aus dem Versicherungsfall des Todes mit dem Tod.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
+(2) Stichtag für die Feststellung, ob, in welchem Zweige der Pensionsversicherung und in welchem Ausmaße eine Leistung gebührt, ist der Eintritt des Versicherungsfalles, wenn er auf einen Monatsersten fällt, sonst der dem Eintritt des Versicherungsfalles folgende Monatserste. Wird jedoch der Antrag auf eine Leistung nach Abs. 1 Z. 1 oder 2 erst nach Eintritt des Versicherungfalles gestellt, so ist Stichtag für diese Feststellung der Zeitpunkt der Antragstellung, wenn er auf einen Monatsersten fällt, sonst der dem Zeitpunkt der Antragstellung folgende Monatserste.
+
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12093721","since":"1956-01-01"} -->
 
@@ -2075,6 +2153,31 @@ Ersatzmonat gemäß den §§ 227a und 228a,
 leistungsunwirksamer Ersatzmonat.
 (2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 261) als leistungswirksamer Ersatzmonat zu zählen.
 
+## § 234
+<!-- {"label":"§ 234","id":"NOR12093735","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Neutrale Monate.**
+§ 234. (1) Als neutral sind folgende Zeiten anzusehen, die nicht Versicherungszeiten sind:
+- 1. die Zeit zwischen dem Eintritt des Versicherungsfalles, wenn jedoch der Antrag auf eine Leistung nach § 223 Abs. 1 Z. 1 oder 2 erst nach Eintritt des Versicherungsfalles gestellt wird, zwischen dem Zeitpunkt der Antragstellung und dem Stichtag (§ 223 Abs. 2);
+- 2. Zeiten, während derer der Versicherte einen bescheidmäßig zuerkannten Anspruch auf
+  - a) eine Leistung aus einem Versicherungsfall des Alters nach diesem oder einem anderen Bundesgesetz oder aus einem Versicherungsfall der geminderten Arbeitsfähigkeit nach diesem Bundesgesetz bzw. aus dem Versicherungsfall der Erwerbsunfähigkeit nach dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz,
+  - b) eine Versehrtenrente aus der gesetzlichen Unfallversicherung auf Grund einer Erwerbsfähigkeitseinbuße von mindestens 50 v. H.,
+  - c) eine Beschädigtenrente nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz auf Grund einer Minderung der Erwerbsfähigkeit von mindestens 70 v. H.
+hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer Freiheitsstrafe oder einer Anhaltung im Sinne des § 89 Abs. 1 Z. 1 dieses Bundesgesetzes bzw. des § 58 Abs. 1 Z. 1 des Gewerblichen Sozialversicherungsgesetzes bzw. des § 54 Abs. 1 Z. 1 des Bauern-Sozialversicherungsgesetzes ruhte;
+- 3. die Zeit, die zwischen der Erfüllung der Voraussetzungen für den Anspruch auf eine Leistung aus dem Versicherungsfall des Alters und der Antragstellung auf die Leistung liegt;
+- 4. Zeiten eines Dienstes (einer Dienstpflicht) der im § 228 Abs. 1 Z. 1 lit. a und b bezeichneten Art, jedoch nur für Personen, die am Stichtage (§ 223 Abs. 2) die österreichische Staatsbürgerschaft besitzen;
+- 5. Zeiten, während derer der Versicherte Krankengeld (Wochengeld) auf Grund gesetzlicher Versicherung bezog, ferner Zeiten einer auf Grund gesetzlicher Versicherung oder der gesetzlichen Fürsorge für die Opfer des Krieges oder des Kampfes um ein freies demokratisches Österreich gewährten Anstalts(Heilstätten)pflege und nach dem 31. Dezember 1945 gelegene Zeiten einer auf Krankheit gegründeten Arbeitsunfähigkeit arbeitsloser als solcher nicht krankenversicherter Personen; den Zeiten des Krankengeld(Wochengeld)bezuges stehen Zeiten des Aufenthaltes in einem Genesungs-, Erholungs- oder Kurheim oder einer Sonderkrankenanstalt auf Rechnung eines Versicherungsträgers sowie die Zeiten, während derer Anspruch auf Ersatz der Verpflegskosten einem Versicherungsträger gegenüber bestanden hat, gleich;
+- 6. Zeiten, während derer der Versicherte
+  - a) wegen Arbeitslosigkeit eine Geldleistung aus der Arbeitslosenversicherung (Arbeitslosenfürsorge) bezog oder
+  - b) nach dem 31. Dezember 1945 als arbeitslos gemeldet war, jedoch vom Bezug einer in lit. a genannten Geldleistung aus einem anderen Grund als wegen Arbeitsunwilligkeit, Auflösung des Dienstverhältnisses durch eigenes Verschulden, freiwilliger Lösung des Dienstverhältnisses ohne triftigen Grund oder Unterlassung der Kontrollmeldung ausgeschlossen war;
+(Anm.: Z 7 aufgehoben durch BGBl. Nr. 585/1980)
+- 8. Zeiten einer Beschäftigung als Dienstnehmer in der Zeit zwischen dem 1. Jänner 1939 und dem 31. Dezember 1955, die von Gesetzes wegen rentenversicherungsfrei gewesen sind, für die aber nach den Bestimmungen dieses Bundesgesetzes Pensionsversicherungspflicht gegeben wäre;
+- 9. Zeiten einer Untersuchungshaft, wenn das strafgerichtliche Verfahren gemäß § 90 oder § 109 der Strafprozeßordnung eingestellt worden ist oder mit einem Freispruche geendet hat, sowie Zeiten einer Strafhaft, wenn das wiederaufgenommene strafgerichtliche Verfahren eingestellt worden ist oder mit einem Freispruche geendet hat, ferner Zeiten einer Strafhaft auf Grund einer Tat, die nach den österreichischen Gesetzen im Zeitpunkt der Begehung der Tat strafbar war, nach den österreichischen Gesetzen bei Eintritt des Versicherungsfalles jedoch nicht mehr strafbar ist;
+- 10. Zeiten eines Urlaubes gegen Entfall des Arbeitsentgeltes nach den Vorschriften des Mutterschutzrechtes;
+- 11. Zeiten im Sinne des § 18a Abs. 1, die zur Selbstversicherung berechtigt hätten.
+(2) Nach dem 31. Dezember 1970 gelegene Zeiten der im Abs. 1 Z. 6 lit. b bezeichneten Art sind nur bis zum Höchstausmaß von 60 Monaten und Zeiten der im Abs. 1 Z. 11 lit. b bezeichneten Art nur bis zum Höchstausmaß der letzten 36 solcher Monate als neutrale Zeiten anzusehen.
+(3) Die neutralen Zeiten sind als neutrale Monate zu erfassen. Neutraler Monat ist jeder Kalendermonat, in dem mindestens 15 Tage neutraler Zeiten liegen und der nicht Versicherungsmonat ist. Neutrale Zeiten verschiedener Art, die sich zeitlich decken, sind nur einfach zu zählen.
+
 ## § 235
 <!-- {"label":"§ 235","id":"NOR12093736","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -2143,6 +2246,21 @@ leistungsunwirksamer Ersatzmonat.
 (5) Aus der gemäß Abs. 4 ermittelten Summe ist für jedes Kalenderjahr eine monatliche Gesamtbeitragsgrundlage zu ermitteln, indem diese Summe durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung geteilt wird, wobei sich deckende Beitragsmonate nur einmal zu zählen sind. Die monatliche Gesamtbeitragsgrundlage darf den 35fachen Betrag der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung nicht überschreiten.
 (6) Monatliche Gesamtbeitragsgrundlagen (Abs. 5) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt gemäß den §§ 261b oder 284b in Geltung stehenden Aufwertungsfaktor (§ 108 Abs. 4) aufzuwerten und mit dem ihrer zeitlichen Lagerung entsprechenden Beitragsbelastungsfaktor (§ 108 Abs. 8) zu vervielfachen.
 (7) Ein Beitragsmonat mit Beitragsgrundlagen nach diesem Bundesgesetz und nach dem Gewerblichen Sozialversicherungsgesetz und (oder) nach dem Bauern-Sozialversicherungsgesetz gilt nur in der Pensionsversicherung nach diesem Bundesgesetz als erworben.
+
+## § 245
+<!-- {"label":"§ 245","id":"NOR12093749","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Leistungszugehörigkeit des Versicherten in der Pensionsversicherung.**
+§ 245. (1) Hat der Versicherte Versicherungsmonate in mehreren Zweigen der Pensionsversicherung erworben, so kommen für ihn die Leistungen des Zweiges in Betracht, dem er leistungszugehörig ist. Die Leistungszugehörigkeit des Versicherten richtet sich für Leistungen aus den im § 221 angeführten Versicherungsfällen und für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
+(2) Liegen in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) nur Versicherungsmonate eines Zweiges der Pensionsversicherung vor, so ist der Versicherte diesem Zweige leistungszugehörig.
+(3) Liegen in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate aus mehreren Zweigen der Pensionsversicherung vor, so ist der Versicherte dem Zweige, in dem die größere oder größte Zahl von Versicherungsmonaten vorliegt, wenn aber die gleiche Zahl von Versicherungsmonaten vorliegt, dem Zweige leistungszugehörig, in dem der letzte Versicherungsmonat vorliegt. Liegen in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate, so ist der Versicherte dem Zweig leistungszugehörig, bei dem der letzte Versicherungsmonat vorliegt.
+(4) Für die Anwendung der Abs. 2 und 3 zählen neutrale Monate, während derer ein Leistungsanspruch aus einem Versicherungsfall des Alters oder aus einem Versicherungsfall der geminderten Arbeitsfähigkeit gegeben war, als Versicherungsmonate des Zweiges der Pensionsversicherung, der von dem die Leistung (Gesamtleistung) auszahlenden Versicherungsträger durchgeführt wird. Trifft hiebei jedoch ein Leistungsanspruch aus einem Versicherungsfall des Alters oder aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus der knappschaftlichen Pensionsversicherung mit Versicherungszeiten aus einem anderen Zweig der Pensionsversicherung zusammen, gelten die vollen Kalendermonate dieses Leistungsanspruches wie Beitragsmonate der Pflichtversicherung in der knappschaftlichen Pensionsversicherung.
+(5) Ein Versicherter, der aus der Pensionsversicherung der Arbeiter zur Pensionsversicherung der Angestellten oder zur knappschaftlichen Pensionsversicherung oder aus der Pensionsversicherung der Angestellten zur knappschaftlichen Pensionsversicherung übergetreten war, ist für eine Leistung aus einem Versicherungsfalle der geminderten Arbeitsfähigkeit oder des Todes, wenn der Versicherungsfall durch einen Arbeitsunfall (§§ 175 und 176) oder eine Berufskrankheit (§ 177) herbeigeführt ist, der (die) nach dem Übertritt eingetreten ist, jedenfalls dem Zweige leistungszugehörig, dem er bei Eintritt des Versicherungsfalles für die Unfallversicherung versicherungszugehörig war.
+(6) Für die Maßnahmen der Rehabilitation und die Maßnahmen der Gesundheitsvorsorge sind Versicherte dem Zweig der Pensionsversicherung, in dem sie zuletzt versichert waren, Pensionisten dem Zweig leistungszugehörig, aus dem ihnen der Pensionsanspruch zusteht. Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung der Leistungszugehörigkeit für Maßnahmen der Gesundheitsvorsorge als Versicherter. Die Leistungszugehörigkeit der Angehörigen für die Maßnahmen der Rehabilitation und die Maßnahmen der Gesundheitsvorsorge richtet sich nach der Leistungszugehörigkeit des Versicherten bzw. des Pensionisten für derartige Leistungen.
+(7) Abweichend von den Abs. 1 bis 6 bleibt ein Versicherter, der
+- 1. mehr als die Hälfte aller Versicherungsmonate nach diesem Bundesgesetz vor dem Stichtag (§ 223 Abs. 2) in der knappschaftlichen Pensionsversicherung erworben hat und
+- 2. wegen Einschränkung oder Stillegung eines knappschaftlichen Betriebes (Zeche, Grube, Revier) oder eines einem solchen gleichgestellten Betriebes (§ 15) nach dem 31. Oktober 1975 aus der knappschaftlichen Pensionsversicherung ausgeschieden ist,
+jedenfalls der knappschaftlichen Pensionsversicherung leistungszugehörig.
 
 ## § 246
 <!-- {"label":"§ 246","id":"NOR12093750","since":"1956-01-01"} -->
@@ -2219,6 +2337,55 @@ Für die Aufwertung dieser Beiträge ist § 248 Abs. 2 vorletzter Satz entsprech
 (4) Zeiten, für die nach § 114 Abs. 4 des Sozialversicherungs-Überleitungsgesetzes 1953 in der Fassung der 3. Novelle, BGBl. Nr. 165/1954, oder nach § 502 Abs. 4 oder 5 Beiträge entrichtet oder die auf Grund dieser Bestimmungen beitragsfrei berücksichtigt wurden, gelten als Beitragszeiten der Pflichtversicherung in dem Zweig der Pensionsversicherung, in dem der Versicherte vor der Auswanderung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Beitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Beitragsgrundlage gilt in jedem Fall 7 S für den Kalendertag (210 S für den Kalendermonat).
 (5) Die Vorschriften des Abs. 4 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
 
+## § 251a
+<!-- {"label":"§ 251a","id":"NOR12093759","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Wanderversicherung**
+§ 251a. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Pensionsversicherung nach diesem Bundesgesetz als auch in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der geminderten Arbeitsfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
+(2) Liegen in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate nur in einer der im Abs. 1 genannten Pensionsversicherungen vor, so ist der Versicherte dieser Pensionsversicherung zugehörig.
+(3) Liegen in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate in mehreren der im Abs. 1 genannten Pensionsversicherungen vor, so ist der Versicherte der Pensionsversicherung, in der die größere oder größte Zahl von Versicherungsmonaten vorliegt, wenn aber die gleiche Zahl von Versicherungsmonaten vorliegt, der Pensionsversicherung zugehörig, in der der letzte Versicherungsmonat vorliegt. Liegen in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate, so ist der Versicherte der Pensionsversicherung zugehörig, in der der letzte Versicherungsmonat vorliegt. Die Bestimmungen des § 245 Abs. 7 sind anzuwenden.
+(4) Für die Anwendung der Abs. 1 bis 3
+- a) zählen Kalendermonate, während derer ein Anspruch auf eine laufende Leistung aus einer der im Abs. 1 genannten Pensionsversicherungen gegeben war, als Ersatzmonate jener Pensionsversicherung, in der der Anspruch auf die Leistung (Gesamtleistung) bescheidmäßig festgestellt worden war; war der Leistungsanspruch aus der knappschaftlichen Pensionsversicherung gegeben, gelten die vollen Kalendermonate dieses Leistungsanspruches wie Beitragsmonate der Pflichtversicherung in der knappschaftlichen Pensionsversicherung;
+- b) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+Beitragsmonat der Pflichtversicherung und Beitragsmonat nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes,
+leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten gemäß den §§ 227a und 228a,
+Beitragsmonat der freiwilligen Versicherung,
+Ersatzmonat gemäß den §§ 227a und 228a,
+leistungsunwirksamer Ersatzmonat;
+bei Versicherungsmonaten gleicher Art gilt nachstehende Reihenfolge:
+Pensionsversicherung nach diesem Bundesgesetz,
+Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz,
+Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz.
+(Anm.: lit. c aufgehoben durch BGBl. Nr. 335/1993)
+(5) Ein Versicherter, der von der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz in die Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in die Pensionsversicherung nach diesem Bundesgesetz oder aus der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz in die Pensionsversicherung nach diesem Bundesgesetz übergetreten war, ist für eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit (der Erwerbsunfähigkeit) oder des Todes, wenn der Versicherungsfall durch einen Arbeitsunfall (§§ 175 und 176) oder eine Berufskrankheit (§ 177) herbeigeführt worden ist, der (die) nach dem Übertritt eingetreten ist, jedenfalls der Pensionsversicherung zugehörig, in der er bei Eintritt des Versicherungsfalles für die Unfallversicherung versichert war.
+(6) Für Maßnahmen der Rehabilitation und der Gesundheitsvorsorge (Abschnitt VI) sind
+- a) Versicherte jener Pensionsversicherung zugehörig, in der sie zuletzt versichert waren; war ein Versicherter zuletzt in mehreren Pensionsversicherungen versichert, dann gilt für die Feststellung der Zugehörigkeit die Reihenfolge des Abs. 4 lit. b;
+- b) Pensionisten jener Pensionsversicherung zugehörig, aus der ihnen der Pensionsanspruch zusteht.
+Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung der Zugehörigkeit in der Rehabilitation und der Gesundheitsvorsorge als Versicherter.
+(7) Ist ein Versicherter nach den Abs. 2 bis 5 der Pensionsversicherung nach diesem Bundesgesetz zugehörig, so hat der leistungszuständige Versicherungsträger (§ 246) die Bestimmung dieses Bundesgesetzes mit folgender Maßgabe anzuwenden:
+- 1. Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz und nach dem Bauern-Sozialversicherungsgesetz gelten als Beitragsmonate nach diesem Bundesgesetz. Ersatzmonate nach dem Gewerblichen Sozialversicherungsgesetz und nach dem Bauern-Sozialversicherungsgesetz gelten als Ersatzmonate nach diesem Bundesgesetz. Neutrale Zeiten nach dem Gewerblichen Sozialversicherungsgesetz und nach dem Bauern-Sozialversicherungsgesetz gelten als neutrale Zeiten nach diesem Bundesgesetz.
+- 2. In welchem Ausmaß Versicherungsmonate nach dem Gewerblichen Sozialversicherungsgesetz und nach dem Bauern-Sozialversicherungsgesetz zu berücksichtigen sind, richtet sich nach den Vorschriften des Gewerblichen Sozialversicherungsgesetzes bzw. des Bauern-Sozialversicherungsgesetzes.
+- 3. Bei der Ermittlung der Bemessungsgrundlagen gelten für Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz bzw. nach dem Bauern-Sozialversicherungsgesetz jene Beträge, die für die Ermittlung der Bemessungsgrundlage nach dem Gewerblichen Sozialversicherungsgesetz bzw. dem Bauern-Sozialversicherungsgesetz heranzuziehen wären, als monatliche Gesamtbeitragsgrundlage im Sinne des § 242.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 335/1993)
+- 5. Beiträge zur Höherversicherung nach § 141 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes und nach § 132 Abs. 1 des Bauern-Sozialversicherungsgesetzes gelten als Beiträge zur Höherversicherung im Sinne des § 248.
+(Anm.: Z 6 aufgehoben durch BGBl. Nr. 590/1983)
+(Anm.: Z 7 aufgehoben durch BGBl. Nr. 335/1993)
+
+## § 252
+<!-- {"label":"§ 252","id":"NOR12093760","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Kinder**
+§ 252. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
+- 1. die ehelichen, die legitimierten Kinder und die Wahlkinder der Versicherten;
+- 2. die unehelichen Kinder einer weiblichen Versicherten;
+- 3. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 4. die Stiefkinder;
+- 5. die Enkel.
+Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z. 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts(Pflegschafts)gerichtes in Pflege eines Dritten befindet.
+(2) Die Kindeseigenschaft besteht auch nach der Vollendung des 18. Lebensjahres, wenn und solange das Kind
+- 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
+- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
+
 ## § 253
 <!-- {"label":"§ 253","id":"NOR12093761","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
@@ -2228,6 +2395,54 @@ Für die Aufwertung dieser Beiträge ist § 248 Abs. 2 vorletzter Satz entsprech
 § 253. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres, die Versicherte nach Vollendung des 60. Lebensjahres, wenn die Wartezeit (§ 236) erfüllt ist.
 (2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 261 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 293 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 261b ergebende Höhe.
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b), eine Gleitpension (§ 253c) oder eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
+
+## § 253c
+<!-- {"label":"§ 253c","id":"NOR12093764","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Gleitpension**
+§ 253c. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+- 1. die Voraussetzungen der vorzeitigen Alterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer versicherungspflichtigen unselbständigen Erwerbstätigkeit am Stichtag – erfüllt sind;
+- 2. der Antrag auf Zuerkennung einer Gleitpension vor Erreichung des für die Alterspension gemäß § 253 maßgeblichen Lebensalters gestellt wird und bei der Antragstellung
+  - a) im Falle einer im letzten Jahr vor der Antragstellung ausgeübten unselbständigen Erwerbstätigkeit durch den Antragsteller erklärt wird, welches Ausmaß der wöchentlichen Arbeitszeit in diesem Zeitraum zu leisten war, und
+  - b) eine Vereinbarung zwischen dem Antragsteller und einem künftigen Arbeitgeber nachgewiesen wird, durch die eine Teilzeitvereinbarung im Ausmaß von höchstens 28 Wochenstunden oder – im Fall einer Teilzeitbeschäftigung im letzten Jahr vor der Antragstellung – von höchstens 70 vH der zuletzt geleisteten Arbeitszeit (lit. a) während des Bezuges der Gleitpension ohne Verpflichtung des Arbeitnehmers zur Mehrarbeit über die jeweiligen Höchstgrenzen gemäß Abs. 2 hinaus festgelegt wird.
+(2) Die Gleitpension gebührt als Teilpension im Ausmaß von
+- 1. 70 vH der nach § 261 ermittelten Pension, wenn das Ausmaß der wöchentlichen Arbeitszeit nach unselbständiger Erwerbstätigkeit mit gesetzlicher oder kollektivvertraglicher Normalarbeitszeit oder nach selbständiger Erwerbstätigkeit höchstens 20 Stunden, nach Teilzeitarbeit höchstens 50 vH dieses Ausmaßes der Teilzeitarbeit beträgt;
+- 2. 50 vH der nach § 261 ermittelten Pension, wenn das Ausmaß der wöchentlichen Arbeitszeit nach unselbständiger Erwerbstätigkeit mit gesetzlicher oder kollektivvertraglicher Normalarbeitszeit oder nach selbständiger Erwerbstätigkeit höchstens 28 Stunden, nach Teilzeitarbeit höchstens 70 vH dieses Ausmaßes der Teilzeitarbeit beträgt.
+(3) Für unselbständig Erwerbstätige, auf deren Beschäftigungsverhältnis im letzten Jahr vor der Antragstellung keine zwingenden Arbeitszeitbestimmungen Anwendung gefunden haben, ist jenes Ausmaß der höchstzulässigen Teilzeitarbeit während des Bezuges der Gleitpension anzuwenden, das für Versicherte maßgeblich ist, die vor der Antragstellung unselbständig erwerbstätig mit Normalarbeitszeitverpflichtung waren.
+(4) Für das zulässige Höchstausmaß an Arbeitszeit während des Bezuges der Gleitpension ist die überwiegende Tätigkeit im letzten Jahr vor der Antragstellung maßgebend.
+(5) Wird während des Bezuges von Gleitpension die Arbeitszeit gemäß Abs. 2 im Durchschnitt eines Kalendermonates über- oder unterschritten, so ist die Gleitpension für diesen Monat entsprechend herab- oder hinaufzusetzen oder hat in diesem Monat wegzufallen.
+(6) Die Gleitpension fällt mit dem Tag weg, an dem der (die) Versicherte eine die Versicherungspflicht begründende selbständige Erwerbstätigkeit oder eine weitere die Versicherungspflicht begründende unselbständige Erwerbstätigkeit aufnimmt, die das Entstehen eines Anspruchs nach § 253b Abs. 1 Z 4 ausschließen würde. Ist die Gleitpension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Gleitpension unbeschadet des Abs. 5 auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(7) Stellt der Versicherte vor Vollendung des 65. Lebensjahres, die Versicherte vor Vollendung des 60. Lebensjahres die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, ist die gemäß § 261 ermittelte Pension gemäß § 261b zu erhöhen und gebührt ab dem folgenden Monatsersten als vorzeitige Alterspension bei langer Versicherungsdauer.
+(8) Besteht bis zur Vollendung des 65. Lebensjahres bei männlichen Versicherten bzw. des 60. Lebensjahres bei weiblichen Versicherten Anspruch auf Gleitpension, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
+(9) Ein Antrag auf Gleitpension gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
+
+## § 254
+<!-- {"label":"§ 254","id":"NOR12093766","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Invaliditätsrente.**
+§ 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
+- 1. die Invalidität (§ 255) voraussichtlich sechs Monate andauert oder andauern würde,
+- 2. die Wartezeit erfüllt ist (§ 236) und
+- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension, eine vorzeitige Alterspension bei langer Versicherungsdauer oder eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (Erwerbsunfähigkeit) nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
+(2) Anspruch auf Invaliditätspension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
+(3) Nach Anfall einer Pension aus einem Versicherungsfall des Alters nach diesem Bundesgesetz mit Ausnahme des Knappschaftssoldes, nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz sowie nach Anfall einer Pension aus einem Versicherungsfall der Erwerbsunfähigkeit nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz kann ein Anspruch auf Invaliditätspension nicht mehr entstehen.
+(4) Ein Pensionsbezieher, dem Maßnahmen der Rehabilitation gewährt worden sind (§ 300 Abs. 1), hat Anspruch auf Invaliditätspension, wenn
+- 1. durch diese Maßnahmen das im § 300 Abs. 3 angestrebte Ziel erreicht wurde,
+- 2. er als invalid im Sinne des § 255 Abs. 5 gilt,
+- 3. er während des Anspruches auf Pension mindestens 36 Beitragsmonate der Pflichtversicherung durch eine Beschäftigung erworben hat und
+- 4. er zu den in dieser Beschäftigung ausgeübten Berufen durch die Rehabilitation in der Unfallversicherung oder in der Pensionsversicherung befähigt wurde.
+Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 Z. 2 lit. a entsprechend.
+(5) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 300 Abs. 3 angestrebte Ziel erreicht, fällt die Invaliditätspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen aus einer Beschäftigung, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und das 30fache der jeweils geltenden Höchstbeitragsgrundlage (§ 45 Abs. 1) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Träger der Pensionsversicherung erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
+
+## § 255
+<!-- {"label":"§ 255","id":"NOR12093767","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Begriff der Invalidität.**
+§ 255. War der Versicherte überwiegend in erlernten (angelernten) Berufen tätig, gilt er als invalid, wenn seine Arbeitsfähigkeit infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
+(2) Ein angelernter Beruf im Sinne des Abs. 1 liegt vor, wenn der Versicherte eine Tätigkeit ausübt, für die es erforderlich ist, durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten zu erwerben, welche jenen in einem erlernten Berufe gleichzuhalten sind. Als überwiegend im Sinne des Abs. 1 gelten solche erlernte (angelernte) Berufstätigkeiten, wenn sie in mehr als der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) ausgeübt wurden.
+(3) War der Versicherte nicht überwiegend in erlernten (angelernten) Berufen im Sinne der Abs. 1 und 2 tätig, gilt er als invalid, wenn er infolge seines körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch eine Tätigkeit, die auf dem Arbeitsmarkt noch bewertet wird und die ihm unter billiger Berücksichtigung der von ihm ausgeübten Tätigkeiten zugemutet werden kann, wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
+(4) Abweichend von Abs. 1 und 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
+(5) Wurden dem Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 300 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er auch als invalid, wenn seine Arbeitsfähigkeit in den Berufen, zu denen ihn die Rehabilitation befähigt hat, infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
 
 ## § 257
 <!-- {"label":"§ 257","id":"NOR12093770","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
@@ -2283,6 +2498,25 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 **Leistungen mit Ausnahme der Berufsunfähigkeitspension**
 § 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension, die vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
 
+## § 271
+<!-- {"label":"§ 271","id":"NOR12093788","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Berufsunfähigkeitsrente.**
+§ 271. (1) Anspruch auf Berufsunfähigkeitspension hat der (die) Versicherte, wenn
+- 1. die Berufsunfähigkeit (§ 273) voraussichtlich sechs Monate andauert oder andauern würde,
+- 2. die Wartezeit erfüllt ist (§ 236) und
+- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension, eine vorzeitige Alterspension bei langer Versicherungsdauer oder eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (Erwerbsunfähigkeit) nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
+(2) Anspruch auf die Berufsunfähigkeitspension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
+(3) § 254 Abs. 3 bis 5 und § 256 sind entsprechend anzuwenden.
+
+## § 273
+<!-- {"label":"§ 273","id":"NOR12093790","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Begriff der Berufsunfähigkeit.**
+§ 273. (1) Als berufsunfähig gilt der Versicherte, dessen Arbeitsfähigkeit infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten herabgesunken ist.
+(2) § 255 Abs. 4 und 5 gilt entsprechend.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 335/1993)
+
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12093792","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -2307,11 +2541,52 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 (3) Anspruch auf Knappschaftsalterspension hat ferner der männliche Versicherte nach Vollendung des 60. Lebensjahres, wenn die Wartezeit (§ 236) für den Knappschaftssold erfüllt ist.
 (4) Ein Antrag auf Knappschaftsalterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit (§ 276a), eine vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer (§ 276b), eine Knappschaftsgleitpension (§ 276c) oder eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
 
+## § 276c
+<!-- {"label":"§ 276c","id":"NOR12093797","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Knappschaftsgleitpension**
+§ 276c. (1) Anspruch auf Knappschaftsgleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+- 1. die Voraussetzungen der vorzeitigen Knappschaftsalterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer versicherungspflichtigen unselbständigen Erwerbstätigkeit am Stichtag – erfüllt sind;
+- 2. der Antrag auf Zuerkennung einer Knappschaftsgleitpension vor Erreichung des für die Knappschaftsalterspension gemäß § 276 maßgeblichen Lebensalters gestellt wird und bei der Antragstellung
+  - a) im Falle einer im letzten Jahr vor der Antragstellung ausgeübten unselbständigen Erwerbstätigkeit durch den Antragsteller erklärt wird, welches Ausmaß der wöchentlichen Arbeitszeit in diesem Zeitraum zu leisten war, und
+  - b) eine Vereinbarung zwischen dem Antragsteller und einem künftigen Arbeitgeber nachgewiesen wird, durch die eine Teilzeitvereinbarung im Ausmaß von höchstens 28 Wochenstunden oder – im Fall einer Teilzeitbeschäftigung im letzten Jahr vor der Antragstellung – von höchstens 70 vH der zuletzt geleisteten Arbeitszeit (lit. a) während des Bezuges der Knappschaftsgleitpension ohne Verpflichtung des Arbeitnehmers zur Mehrarbeit über die jeweiligen Höchstgrenzen gemäß Abs. 2 hinaus festgelegt wird.
+(2) Die Knappschaftsgleitpension gebührt als Teilpension im Ausmaß von
+- 1. 70 vH der nach § 284 ermittelten Pension, wenn das Ausmaß der wöchentlichen Arbeitszeit nach unselbständiger Erwerbstätigkeit mit gesetzlicher oder kollektivvertraglicher Normalarbeitszeit oder nach selbständiger Erwerbstätigkeit höchstens 20 Stunden, nach Teilzeitarbeit höchstens 50 vH dieses Ausmaßes der Teilzeitarbeit beträgt;
+- 2. 50 vH der nach § 284 ermittelten Pension, wenn das Ausmaß der wöchentlichen Arbeitszeit nach unselbständiger Erwerbstätigkeit mit gesetzlicher oder kollektivvertraglicher Normalarbeitszeit oder nach selbständiger Erwerbstätigkeit höchstens 28 Stunden, nach Teilzeitarbeit höchstens 70 vH dieses Ausmaßes der Teilzeitarbeit beträgt.
+(3) Für unselbständig Erwerbstätige, auf deren Beschäftigungsverhältnis im letzten Jahr vor der Antragstellung keine zwingenden Arbeitszeitbestimmungen Anwendung gefunden haben, ist jenes Ausmaß der höchstzulässigen Teilzeitarbeit während des Bezuges der Knappschaftsgleitpension anzuwenden, das für Versicherte maßgeblich ist, die vor der Antragstellung unselbständig erwerbstätig mit Normalarbeitszeitverpflichtung waren.
+(4) Für das zulässige Höchstausmaß an Arbeitszeit während des Bezuges der Knappschaftsgleitpension ist die überwiegende Tätigkeit im letzten Jahr vor der Antragstellung maßgebend.
+(5) Wird während des Bezuges von Knappschaftsgleitpension die Arbeitszeit gemäß Abs. 2 im Durchschnitt eines Kalendermonates über- oder unterschritten, so ist die Knappschaftsgleitpension für diesen Monat entsprechend herab- oder hinaufzusetzen oder hat in diesem Monat wegzufallen.
+(6) Die Gleitpension fällt mit dem Tag weg, an dem der (die) Versicherte eine die Versicherungspflicht begründende selbständige Erwerbstätigkeit oder eine weitere die Versicherungspflicht begründende unselbständige Erwerbstätigkeit aufnimmt, die das Entstehen eines Anspruchs nach § 276b Abs. 1 Z 4 ausschließen würde. Ist die Gleitpension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Gleitpension unbeschadet des Abs. 5 auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(7) Stellt der Versicherte vor Vollendung des 65. Lebensjahres, die Versicherte vor Vollendung des 60. Lebensjahres die Erwerbstätigkeit ein und verzichtet er (sie) auf die Knappschaftsgleitpension, ist die gemäß § 284 ermittelte Pension gemäß § 284b zu erhöhen und gebührt ab dem folgenden Monatsersten als vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer.
+(8) Besteht bis zur Vollendung des 65. Lebensjahres bei männlichen Versicherten bzw. des 60. Lebensjahres bei weiblichen Versicherten Anspruch auf Knappschaftsgleitpension, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
+(9) Ein Antrag auf Knappschaftsgleitpension gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
+
+## § 277
+<!-- {"label":"§ 277","id":"NOR12093799","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Knappschaftsrente.**
+§ 277. (1) Anspruch auf Knappschaftspension hat der (die) Versicherte, wenn
+- 1. die Dienstunfähigkeit (§ 278) voraussichtlich sechs Monate andauert oder andauern würde und
+- 2. die Wartezeit erfüllt ist (§ 236).
+(2) § 254 Abs. 3 und § 256 sind entsprechend anzuwenden.
+(3) Der Anspruch auf Knappschaftspension ruht für die Dauer des bescheidmäßig zuerkannten Anspruches auf Knappschaftsvoll-, Invaliditäts- oder Berufsunfähigkeitspension nach diesem Bundesgesetz oder Erwerbsunfähigkeitspension nach dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz. Er fällt mit dem Anfall des Anspruches auf eine Alterspension weg; § 100 Abs. 2 letzter Satz ist entsprechend anzuwenden.
+
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12093800","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
 **Begriff der Dienstunfähigkeit.**
 § 278. Als dienstunfähig gilt der Versicherte, der infolge seines körperlichen oder geistigen Zustandes weder imstande ist, die von ihm bisher verrichtete Tätigkeit noch andere im wesentlichen gleichartige und nicht erheblich geringer entlohnte Tätigkeiten von Personen mit ähnlicher Ausbildung sowie gleichwertigen Kenntnissen und Fähigkeiten in knappschaftlichen Betrieben auszuüben.
+
+## § 279
+<!-- {"label":"§ 279","id":"NOR12093801","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Knappschaftsvollrente.**
+§ 279. (1) Anspruch auf Knappschaftsvollpension hat der (die) Versicherte, wenn
+- 1. die Invalidität (§ 280) voraussichtlich sechs Monate andauert oder andauern würde,
+- 2. die Wartezeit erfüllt ist (§ 236) und
+- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Knappschaftsalterspension, eine vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer oder eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit nach diesem Bundesgesetz erfüllt hat.
+(2) Anspruch auf Knappschaftsvollpension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
+(3) § 254 Abs. 3 bis 5 und § 256 sind anzuwenden.
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR12093802","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -2514,6 +2789,12 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Für die Gewährung von Maßnahmen des Pensionsversicherungsträgers gemäß Abs. 1 gilt § 201 Abs. 2 bis 4 entsprechend mit der Maßgabe, daß Zuschüsse im Sinne des § 201 Abs. 2 Z. 1 und Z. 2 lit. b nicht gewährt werden.
 (3) Mittel der Pensionsversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Sozialversicherten zum Ziele haben, mit der Maßgabe verwendet werden, daß die Träger der Pensionsversicherung für diese Zwecke in jedem Geschäftsjahr bis zu 0,005 vT der Erträge an Versicherungsbeiträgen aufwenden können.
 
+## § 305
+<!-- {"label":"§ 305","id":"NOR12093830","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Einleitung von Maßnahmen der Rehabilitation des Pensionsversicherungsträgers**
+§ 305. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
+
 ## § 307
 <!-- {"label":"§ 307","id":"NOR12093832","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -2527,6 +2808,12 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 307a. (1) Der Pensionsversicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation einem Krankenversicherungsträger übertragen. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
 (2) Der Pensionsversicherungsträger kann die Durchführung von medizinischen bzw. beruflichen Maßnahmen der Rehabilitation dem Arbeitsmarktservice übertragen. Er hat dem Arbeitsmarktservice die ausgewiesenen tatsächlichen Kosten soweit zu ersetzen, als sie über das hinausgehen, was dieses an Leistungen gewährt hätte, wäre ein Begehren auf derartige Maßnahmen gestellt worden.
 (3) Die beteiligten Versicherungsträger bzw. der Pensionsversicherungsträger und das Arbeitsmarktservice können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
+
+## § 307b
+<!-- {"label":"§ 307b","id":"NOR12093834","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Versagung**
+§ 307b. Entzieht sich der Behinderte den Maßnahmen der Rehabilitation oder vereitelt oder gefährdet er durch sein Verhalten ihren Zweck, so sind, wenn ihm diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner Ausbildung sowie der von ihm bisher ausgeübten Tätigkeit zumutbar sind, das Übergangsgeld und allfällige Zuschüsse und Zulagen zu versagen.
 
 ## § 307c
 <!-- {"label":"§ 307c","id":"NOR12093835","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -2555,6 +2842,74 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 
 **Pension und Maßnahmen der Gesundheitsvorsorge**
 § 307f. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 90 durch die Unterbringung des Erkrankten in einer der im § 307d Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 307e werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 90 ruht) und Beziehern von Sonderunterstützung nach dem Sonderunterstützungsgesetz nicht gewährt.
+
+## § 308
+<!-- {"label":"§ 308","id":"NOR12093839","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**ABSCHNITT VII.**
+**Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis und Ausscheiden aus einem solchen.**
+**1. UNTERABSCHNITT.**
+**Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis.**
+**Überweisungsbetrag und Beitragserstattung**
+§ 308. (1) Wird ein Versicherter in ein pensionsversicherungsfreies Dienstverhältnis (Abs. 2) aufgenommen und rechnet der Dienstgeber nach den für ihn geltenden dienstrechtlichen Vorschriften
+- a) Beitragsmonate nach diesem Bundesgesetz, Ersatzmonate nach § 229, § 228 Abs. 1 Z. 1 und 4 bis 6, § 227 Abs. 1 Z 1, soweit sie leistungswirksam sind, Z 2, 3 und 7 bis 9 dieses Bundesgesetzes,
+- b) Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz, Ersatzmonate nach § 116 Abs. 1 Z. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes,
+- c) Beitragsmonate nach dem Bauern-Sozialversicherungsgesetz, Ersatzmonate nach § 107 Abs. 1 Z. 1 und 2 des Bauern-Sozialversicherungsgesetzes,
+für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt oder unbedingt an, so hat der nach Abs. 5 zuständige Versicherungsträger auf Antrag dem Dienstgeber einen Überweisungsbetrag in der Höhe von je 7 v. H. der Berechnungsgrundlage nach Abs. 6 für jeden in der Pensionsversorgung bedingt oder unbedingt angerechneten Beitragsmonat und von je 1 v. H. dieser Berechnungsgrundlage für jeden in der Pensionsversorgung bedingt oder unbedingt angerechneten Ersatzmonat zu leisten. Zur Stellung des Antrages ist sowohl der Dienstgeber als auch der Dienstnehmer berechtigt.
+(2) Als pensionsversicherungsfreies Dienstverhältnis ist jedes Dienstverhältnis anzusehen, in dem der Dienstnehmer entweder von der Vollversicherung nach § 5 Abs. 1 Z. 3, 4 oder 6 ausgenommen und auch nicht nach § 7 Z. 2 lit. a in die Pensionsversicherung einbezogen ist oder in dem er nach § 7 Z. 1 lit. a bis d nur in der Kranken- und Unfallversicherung teilversichert ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 201/1996)
+(4) Wurde ein in einem pensionsversicherungsfreien Dienstverhältnis stehender Dienstnehmer gegen Entfall des Entgeltes beurlaubt und wurde mit dem Ende der Beurlaubung nicht gleichzeitig das pensionsversicherungsfreie Dienstverhältnis beendet oder ist mit dem Ende der Beurlaubung ein Übertritt oder eine Versetzung in den Ruhestand erfolgt, so steht hinsichtlich der Leistung eines Überweisungsbetrages nach Abs. 1 für die während der Beurlaubung erworbenen Beitragsmonate die Beendigung der Beurlaubung einer Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis im Sinne des Abs. 1 gleich. Gleiches gilt für einen wegen Mitgliedschaft in einem unabhängigen Verwaltungssenat in den zeitlichen Ruhestand versetzten Richter, wenn
+- 1. das befristete Dienstverhältnis als Mitglied des unabhängigen Verwaltungssenates zu einem Land (zur Gemeinde Wien) endet, sein Bundesdienstverhältnis aber weiter andauert, oder
+- 2. das Bundesdienstverhältnis durch Tod endet.
+(5) Zuständig für die Feststellung und Leistung des Überweisungsbetrages nach Abs. 1 ist der Versicherungsträger nach diesem Bundesgesetz, nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz, in dessen Versicherung in den letzten 15 Jahren vor dem Stichtag nach Abs. 7 ausschließlich, mehr oder die meisten Versicherungsmonate erworben wurden. Liegen Versicherungsmonate im gleichen Ausmaß vor, so ist der letzte Versicherungsmonat entscheidend; das gleiche gilt, wenn in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate vorliegen. Wurde überhaupt kein Versicherungsmonat erworben, hat jener Versicherungsträger zu entscheiden, bei dem der Antrag eingebracht wurde. § 232a Abs. 3 ist sinngemäß anzuwenden.
+(6) Grundlage für die Berechnung des Überweisungsbetrages nach Abs. 1 sind die nachstehend angeführten Hundertsätze der am Stichtag (Abs. 7) geltenden monatlichen Höchstbeitragsgrundlage in der Pensionsversicherung (Berechnungsgrundlage):
+| Träger der | Angestellte | Arbeiter |
+| männl. | weiblich | männl. | weiblich |
+| Pensionsversicherung der Angestellten | 55 | 40 | – | – |
+| Pensionsversicherung der Arbeiter | – | – | 45 | 30 |
+| knappschaftlichen Pensionsversicherung | 55 | 40 | 45 | 30 |
+(7) Stichtag für die Feststellung des nach Abs. 5 zuständigen Versicherungsträgers, der nach Abs. 1 zu berücksichtigenden Versicherungsmonate und der Berechnungsgrundlage nach Abs. 6 ist der Tag der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis (§ 11 Abs. 5), wenn sie an einem Monatsersten erfolgt, sonst der der Aufnahme folgende Monatserste.
+(8) Bei Anwendung der Abs. 1 und 5 sind Versicherungsmonate nach diesem Bundesgesetz, die auch in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz als Versicherungsmonate gelten, nur einfach zu zählen und nur einer der in Betracht kommenden Versicherungen, und zwar in folgender Reihenfolge, zuzuordnen; Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz, Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz.
+
+## § 309
+<!-- {"label":"§ 309","id":"NOR12093840","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Fälligkeit des Überweisungsbetrages**
+§ 309. Der Überweisungsbetrag nach § 308 Abs. 1 ist binnen 18 Monaten nach Einlangen des Anrechnungsbescheides beim zuständigen Versicherungsträger zu leisten. Bei verspäteteter Flüssigmachung ist der Überweisungsbetrag mit dem für das Jahr, in dem der Anrechnungsbescheid beim Versicherungsträger einlangt, geltenden Aufwertungsfaktor nach § 108c aufzuwerten.
+
+## § 310
+<!-- {"label":"§ 310","id":"NOR12093841","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Wirkung der Leistung des Überweisungsbetrages**
+§ 310. Mit der Leistung des Überweisungsbetrages nach § 308 Abs. 1 dieses Bundesgesetzes, nach § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes erlöschen unbeschadet § 100 Abs. 1 lit. c dieses Bundesgesetzes alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die der Überweisungsbetrag geleistet wurde.
+
+## § 311
+<!-- {"label":"§ 311","id":"NOR12093842","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**2. UNTERABSCHNITT.**
+**Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis.**
+**Überweisungsbeträge**
+§ 311. (1) Ist ein Dienstnehmer aus einem nach diesem Bundesgesetz pensionsversicherungsfreien oder nach früherem Recht rentenversicherungsfreien Dienstverhältnis ausgeschieden oder scheidet er aus einem solchen Dienstverhältnis aus, ohne daß aus diesem ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und ohne daß ein außerordentlicher Ruhe(Versorgungs)genuß in der Höhe des normalmäßigen Ruhe(Versorgungs)genusses unwiderruflich gewährt wird, so hat der Dienstgeber, soweit in den nachstehenden Abs. 3 und 4 nichts anderes bestimmt wird, dem Pensionsversicherungsträger, der aus dem Dienstverhältnis zuletzt zuständig gewesen wäre, einen Überweisungsbetrag zu leisten. Dies gilt auch für den Fall, daß ein wegen Mitgliedschaft in einem unabhängigen Verwaltungssenat in den zeitlichen Ruhestand versetzter Richter, dem ein Anspruch auf einen laufenden Ruhegenuß erwachsen ist, gemäß § 100 Abs. 1 Z 5 des Richterdienstgesetzes, BGBl. Nr. 305/1961, aus seinem Bundesdienstverhältnis ausscheidet.
+(2) Tritt der Dienstnehmer im unmittelbaren Anschluß an das Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis in ein anderes pensionsversicherungsfreies Dienstverhältnis über und sind die Voraussetzungen des § 308 Abs. 1 gegeben, so hat der Dienstgeber aus dem früheren Dienstverhältnis den Überweisungsbetrag unmittelbar an den Dienstgeber des neuen Dienstverhältnisses unter Anzeige an den Versicherungsträger zu leisten.
+(3) Die Verpflichtung des Dienstgebers nach Abs. 1 entfällt,
+- a) wenn beim Ausscheiden des Dienstnehmers durch Tod keine im Sinne der pensionsrechtlichen Bestimmungen des Dienstgebers versorgungsberechtigten Hinterbliebenen vorhanden sind oder
+- b) wenn ein Beamter (eine Beamtin) aus Gründen der Eheschließung oder der Kindererziehung freiwillig aus dem Dienstverhältnis austritt und ihm (ihr) aus diesem Anlaß eine Abfertigung gewährt wird, die mindestens um 20 vH höher ist als die Summe der vom Dienstgeber nach Abs. 5, nach § 175 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 167 Abs. 1 des Bauern-Sozialversicherungsgesetzes zu leistenden bzw. zurückzuzahlenden Überweisungsbeträge oder
+- c) wenn der Dienstnehmer beim Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis nach den Dienst- und Besoldungsvorschriften für seine laufenden Versorgungsansprüche entfertigt wurde.
+In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberechtigter Hinterbliebener innerhalb der im § 312 angegebenen Frist den Überweisungsbetrag in der in Abs. 5 angegebenen Höhe sowie den Überweisungsbetrag, den der Dienstnehmer aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis erhalten hat, an den Versicherungsträger leisten. Innerhalb der gleichen Frist kann auch ein Dienstnehmer, für den ein Überweisungsbetrag nach Abs. 1 geleistet wird, oder sein anspruchsberechtigter Hinterbliebener einen Überweisungsbetrag, den der Dienstnehmer aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis erhalten hat, an den Versicherungsträger zurückzahlen. Der vom Dienstnehmer erhaltene Überweisungsbetrag ist mit dem für das Jahr der Zahlung des Überweisungsbetrages geltenden Aufwertungsfaktor (§ 108c) aufzuwerten.
+(4) Wurde beim Ausscheiden eines Dienstnehmers aus dem pensions(renten)versicherungsfreien Dienstverhältnis ein widerruflicher oder befristeter außerordentlicher Ruhe(Versorgungs)genuß in der Höhe eines normalmäßigen Ruhe(Versorgungs)genusses gewährt, so besteht die Verpflichtung des Dienstgebers zur Leistung des Überweisungsbetrages nach Abs. 1 erst nach Wegfall dieses außerordentlichen Ruhe(Versorgungs)genusses.
+(5) Der Überweisungsbetrag beträgt für jeden in einem nach diesem Bundesgesetz pensionsversicherungsfreien oder nach früherem Recht rentenversicherungsfreien Dienstverhältnis zugebrachten Monat 7 vH des auf den Monat entfallenden Entgeltes (§ 49). Der Berechnung des Überweisungsbetrages für die Monate, in denen Anspruch auf volles Entgelt bestand, ist das letzte volle Monatsentgelt zugrunde zu legen, auf das der Dienstnehmer zum Zeitpunkt seines Ausscheidens aus dem pensionsversicherungsfreien Dienstverhältnis Anspruch hatte oder gehabt hätte; der Berechnung des Überweisungsbetrages für die Monate, in denen gemäß § 13 Abs. 10 des Gehaltsgesetzes 1956 oder einer gleichartigen landesgesetzlichen Bestimmung die Bezüge nur im halben Ausmaß gebührten, ist das halbe Ausmaß des letzten vollen Monatsentgeltes zugrunde zu legen, auf das der Dienstnehmer im Zeitpunkt seines Ausscheidens aus dem pensionsversicherungsfreien Dienstverhältnis Anspruch hatte oder gehabt hätte. Der Überweisungsbetrag ist jedoch höchstens von dem Betrag von 1 800 S, wenn das Ausscheiden vor dem 1. August 1954 erfolgte bzw. bei späterem Ausscheiden höchstens vom 30fachen der im Zeitpunkt des Ausscheidens in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) zu berechnen. Der Hundertsatz ermäßigt sich auf 1 für Zeiten einer Beschäftigung im Sinne des § 229 Abs. 1 Z. 1 lit. a und b, wenn diese Zeiten bei früherem Wirksamkeitsbeginn dieses Bundesgesetzes im Sinne des § 308 Abs. 2 pensionsversicherungsfrei gewesen wären. War der Dienstnehmer unmittelbar vor seinem Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis gegen Entfall des Entgeltes beurlaubt, so ist der Berechnung des Überweisungsbetrages das letzte volle Monatsentgelt zugrunde zu legen, auf das der Dienstnehmer vor seiner Beurlaubung Anspruch hatte. Kürzungen des Entgeltes, insbesondere aus Anlaß einer Suspendierung, sind bei der Berechnung des Überweisungsbetrages nicht zu berücksichtigen. Der Überweisungsbetrag erhöht sich unbeschadet der Bestimmungen des § 175 des Gewerblichen Sozialversicherungsgesetzes und des § 167 des Bauern-Sozialversicherungsgesetzes um einen aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis an den Dienstgeber geleisteten Überweisungsbetrag sowie um aus demselben Anlaß vom Dienstnehmer geleistete besondere Pensionsbeiträge; ein solcher Überweisungsbetrag und solche besonderen Pensionsbeiträge sind mit dem für das Jahr ihrer Zahlung an den Dienstgeber geltenden Aufwertungsfaktor (§ 108c) aufzuwerten. Zeiten, während derer kein Anspruch auf Entgelt aus dem Dienstverhältnis bestanden hat, sind bei der Berechnung des Überweisungsbetrages nur dann zu berücksichtigen, wenn diese Zeiten für die Bemessung des Ruhegenusses angerechnet wurden. Soweit während einer Zeit, die der Berechnung des Überweisungsbetrages zugrunde gelegt wird, vom Dienstgeber Beiträge zur Weiterversicherung in der Pensionsversicherung entrichtet wurden, sind diese auf den Überweisungsbetrag anzurechnen.
+
+## § 312
+<!-- {"label":"§ 312","id":"NOR12093843","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Fälligkeit der Überweisungsbeträge**
+§ 312. Die Überweisungsbeträge sind binnen 18 Monaten nach dem Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis zu leisten bzw. zurückzuzahlen. § 309 letzter Satz gilt entsprechend.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR12093844","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Wirkung der Zahlung der Überweisungsbeträge**
+§ 313. Die in den an einen Versicherungsträger nach § 311 dieses Bundesgesetzes, nach § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. nach § 167 des Bauern-Sozialversicherungsgesetzes geleisteten bzw. zurückgezahlten Überweisungsbeträgen sowie die in den aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer geleisteten besonderen Pensionsbeiträgen berücksichtigten vollen Monate gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, sofern diese Monate in dem Überweisungsbetrag als Versicherungsmonate im Sinne dieses Bundesgesetzes berücksichtigt worden waren.
 
 ## § 314
 <!-- {"label":"§ 314","id":"NOR12093845","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
@@ -2717,6 +3072,14 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 - 1. die Leistung der Sozialhilfe innerhalb von 14 Tagen nach der Zuerkennung, sofern jedoch der Träger der Sozialhilfe erst später vom Anspruch des Versicherten auf die Geldleistungen aus der Sozialversicherung Kenntnis erhält, innerhalb von 14 Tagen nach diesem Zeitpunkt dem Versicherungsträger angezeigt wird und
 - 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
 (3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung aus der Sozialversicherung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
+
+## § 331
+<!-- {"label":"§ 331","id":"NOR12093869","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**ABSCHNITT III.**
+**Bevorschussung von Pensionen aus der Pensionsversicherung und des Übergangsgeldes aus den Mitteln der Arbeitslosenversicherung**
+§ 331. (1) Hinsichtlich der Bevorschussung der Renten aus der Pensionsversicherung bzw. des Übergangsgeldes aus der Pensions- oder Unfallversicherung aus den Mitteln der Arbeitslosenversicherung, der Rückerstattung solcher Leistungen an das Arbeitsamt und der Anrechnung auf die nachzuzahlenden Rentenbeträge gelten die einschlägigen Vorschriften des Arbeitslosenversicherungsgesetzes 1977, in der jeweils geltenden Fassung.
+(2) Beantragt ein Arbeitsloser die Zuerkennung einer Leistung aus einem der Versicherungsfälle des Alters, mit Ausnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit oder Erwerbsunfähigkeit, oder eines Sonderruhegeldes nach dem Nachtschwerarbeitsgesetz, so erhält er auf Antrag, sofern mit der Zuerkennung der Leistung gerechnet werden kann, vom leistungszuständigen Pensionsversicherungsträger aus dessen Mitteln bis zur Entscheidung einen Vorschuß in der durchschnittlichen Höhe der beantragten Leistung. Sofern bekannt ist, daß die zu erwartende Leistung höher oder niedriger sein wird, ist der Vorschuß entsprechend zu erhöhen oder zu vermindern.
 
 ## § 333
 <!-- {"label":"§ 333","id":"NOR12093871","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
@@ -3941,6 +4304,13 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Im Geschäftsbericht sind die Erfolgsrechnung und die statistischen Nachweisungen für die im Abs. 1 bezeichnete Krankenversicherung und für die Krankenversicherung der übrigen bei der Anstalt Versicherten getrennt aufzustellen. Die Schlußbilanz ist gemeinsam für beide Krankenversicherungen zu erstellen.
 (3) Die Satzung und die Krankenordnung der Versicherungsanstalt der österreichischen Eisenbahnen haben je einen besonderen Teil für die Krankenversicherung gemäß § 472 zu enthalten.
 
+## § 474
+<!-- {"label":"§ 474","id":"NOR12094062","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Leistungen in der allgemeinen Krankenversicherung der Eisenbahnbediensteten.**
+§ 474. (1) Auf die bei der Versicherungsanstalt der österreichischen Eisenbahnen Versicherten, die nicht zu den im § 472 bezeichneten Personen gehören, sind die Bestimmungen der §§ 55 Abs. 1 und 2, 59 bis 61, 61b, 62 bis 70a, 71, 74 Abs. 1, 76 bis 78, 82 und 83 des Bundesgesetzes über die Kranken- und Unfallversicherung öffentlich Bediensteter mit den sich aus § 472 Abs. 2 Z. 1 bis 3 ergebenden Änderungen entsprechend anzuwenden, die Bestimmung des § 70 jedoch nur hinsichtlich der Maßnahmen zur Festigung der Gesundheit und die Bestimmungen des § 74 Abs. 1 nur hinsichtlich der Leistungen des ärztlichen Beistandes und des Hebammenbeistandes, der Heilmittel und Heilbehelfe und Pflege in einer Krankenanstalt. Die Bestimmungen des § 51 Abs. 1 Z 1 sind auf die im ersten Satz genannten Versicherten, soweit es sich um Personen handelt, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Wochen haben, mit der Maßgabe anzuwenden, daß der Beitragssatz ab dem Beitragszeitraum Juli 1993 6,8 vH beträgt; für alle übrigen im ersten Satz genannten Versicherten gilt der im § 51 Abs. 1 Z 1 lit. b bzw. e bezeichnete Beitragssatz. Der Beitragssatz in der Krankenversicherung für Selbstversicherte mit Ausnahme der Selbstversicherten nach § 19a beträgt ab dem Beitragszeitraum Juli 1993 6,8 vH der Beitragsgrundlage.
+(2) Durch die Satzung der Versicherungsanstalt kann für die im Abs. 1 bezeichneten Versicherten auch bestimmt werden, daß die laufenden Geldleistungen aus der Krankenversicherung sowie das Versehrten-, Familien- und Taggeld aus der Unfallversicherung für alle diese Versicherten oder für einzelne Versichertengruppen in kürzeren oder längeren Zeitabschnitten als wöchentlich, längstens aber monatlich, im nachhinein ausgezahlt werden.
+
 ## § 475
 <!-- {"label":"§ 475","id":"NOR12094063","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
@@ -4491,6 +4861,20 @@ Hinterbliebenenrenten nach Rentenberechtigten sind, wenn der Tod des Rentenberec
 **Schlußbestimmungen.**
 **Rechtsunwirksame Vereinbarungen.**
 § 539. Vereinbarungen, wonach die Anwendung der Bestimmungen dieses Bundesgesetzes zum Nachteil der Versicherten (ihrer Angehörigen) im voraus ausgeschlossen oder beschränkt wird, sind ohne rechtliche Wirkung.
+
+## § 539a
+<!-- {"label":"§ 539a","id":"NOR12094157","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Grundsätze der Sachverhaltsfeststellung**
+§ 539a. (1) Für die Beurteilung von Sachverhalten nach diesem Bundesgesetz ist in wirtschaftlicher Betrachtungsweise der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes (zB Werkvertrag, Dienstvertrag) maßgebend.
+(2) Durch den Mißbrauch von Formen und durch Gestaltungsmöglichkeiten des bürgerlichen Rechtes können Verpflichtungen nach diesem Bundesgesetz, besonders die Versicherungspflicht, nicht umgangen oder gemindert werden.
+(3) Ein Sachverhalt ist so zu beurteilen, wie er bei einer den wirtschaftlichen Vorgängen, Tatsachen und Verhältnissen angemessenen rechtlichen Gestaltung zu beurteilen gewesen wäre.
+(4) Scheingeschäfte und andere Scheinhandlungen sind für die Feststellung eines Sachverhaltes nach diesem Bundesgesetz ohne Bedeutung. Wird durch ein Scheingeschäft ein anderes Rechtsgeschäft verdeckt, so ist das verdeckte Rechtsgeschäft für die Beurteilung maßgebend.
+(5) Die Grundsätze, nach denen
+- 1. die wirtschaftliche Betrachtungsweise,
+- 2. Scheingeschäfte, Formmängel und Anfechtbarkeit sowie
+- 3. die Zurechnung
+nach den §§ 21 bis 24 der Bundesabgabenordnung für Abgaben zu beurteilen sind, gelten auch dann, wenn eine Pflichtversicherung und die sich daraus ergebenden Rechte und Pflichten nach diesem Bundesgesetz zu beurteilen sind.
 
 ## § 540
 <!-- {"label":"§ 540","id":"NOR12094158","since":"1956-01-01"} -->
