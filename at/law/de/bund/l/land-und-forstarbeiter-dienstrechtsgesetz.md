@@ -71,14 +71,16 @@ Dienstschein
 (2) Zum Entgelt im Sinne diese Bundesgesetzes gehören der Barlohn und die Naturalbezüge. Als Naturalbezüge sind insbesondere Deputate, Kost, Wohnung, Landnutzung und Viehhaltung anzusehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12099419","since":"1980-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40061711","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Dauer des Dienstvertrages
+**Dauer des Dienstvertrages**
 § 6. (1) Der Dienstvertrag kann abgeschlossen werden:
 - 1. Auf bestimmte Zeit,
 - 2. auf unbestimmte Zeit.
 (2) Der Dienstvertrag auf bestimmte Zeit endet mit dem Ablauf der Zeit, für welche der Vertrag abgeschlossen worden ist.
 (3) Wird der Dienstnehmer nach Ablauf der Vertragsdauer weiterbeschäftigt, so entsteht ein Dienstverhältnis auf unbestimmte Zeit; bis zum Abschluß eines neuen Dienstvertrages gelten die bisherigen Bedingungen weiter.
+(4) Dienstnehmer mit einem auf bestimmte Zeit abgeschlossenen Dienstverhältnis dürfen gegenüber Dienstnehmern mit einem auf unbestimmte Zeit abgeschlossenen Dienstverhältnis nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
+(5) Der Dienstgeber hat Dienstnehmer mit einem auf bestimmte Zeit abgeschlossenen Dienstverhältnis über im Betrieb frei werdende Dienstverhältnisse auf unbestimmte Zeit zu informieren. Die Information kann durch allgemeine Bekanntgabe an geeigneter, für den Dienstnehmer leicht zugänglicher Stelle im Betrieb erfolgen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12099420","since":"1980-07-01"} -->
@@ -193,21 +195,12 @@ Deputate
 (3) Der Anspruch des Dienstnehmers auf den verhältnismäßigen Anteil des Ernteertrages wird im Falle einer früheren Auflösung des Dienstverhältnisses zwei Wochen nach Einbringung der Ernte fällig. An Stelle des gebührenden Ernteertrages kann eine entsprechende Vergütung in Geld vereinbart werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40010359","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 18","id":"NOR40061712","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Anspruch auf Entgeltfortzahlung
-§ 18. (1) Wird ein Dienstnehmer durch Krankheit (Unglücksfall) an
-der Dienstleistung verhindert, ohne daß er die Verhinderung
-vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so
-behält er nach einer
-Dauer des seinen Anspruch auf
-Dienstverhältnisses das Entgelt durch
-von
-2 Wochen ............................ 4 Wochen
-5 Jahren ............................ 6 Wochen
-15 Jahren ............................ 8 Wochen
-25 Jahren ............................ 10 Wochen.
-(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesminister für soziale Sicherheit und Generationen gemäß § 12 Abs. 4 des Opferfürsorgegesetzes, einem Bundesamt für Soziales und Behindertenwesen oder auf Grund eines Behindertengesetzes (Sozialhilfegesetzes) von der hiefür zuständigen Behörde bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Dienstverhinderung gemäß Abs. 1 gleichzuhalten.
+§ 18. (1) Ist der Dienstnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Dienstleistung verhindert, ohne dass er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Dienstverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre gedauert hat. Durch jeweils weitere vier Wochen behält der Dienstnehmer den Anspruch auf das halbe Entgelt.
+(1a) Die verlängerte Anspruchsdauer nach Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 bewirkt keine Verlängerung einer in Normen der kollektiven Rechtsgestaltung oder Dienstverträgen vorgesehenen längeren Anspruchsdauer. Sehen Normen der kollektiven Rechtsgestaltung oder Dienstverträge einen zusätzlichen Anspruch im Anschluss an den Anspruch nach Abs. 1 vor, wird die Gesamtdauer der Ansprüche nicht verlängert.
+(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz gemäß § 12 Abs. 4 des Opferfürsorgegesetzes, einem Bundesamt für Soziales und Behindertenwesen oder auf Grund eines Behindertengesetzes (Sozialhilfegesetzes) von der hiefür zuständigen Behörde bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Dienstverhinderung gemäß Abs. 1 gleichzuhalten.
 (3) Für die Bemessung der Dauer des Anspruches gemäß Abs. 1 sind Bundesdienstzeiten, die keine längeren Unterbrechungen als jeweils 60 Tage aufweisen, zusammenzurechnen. Diese Zusammenrechnung hat jedoch zu unterbleiben, wenn die Unterbrechung durch eine Kündigung des Dienstverhältnisses seitens des Dienstnehmers oder einen Austritt ohne wichtigen Grund oder eine vom Dienstnehmer verschuldete Entlassung eingetreten ist.
 (4) Wenn innerhalb eines halben Jahres nach Wiederaufnahme der Arbeit neuerlich eine Dienstverhinderung wegen Krankheit (Unglücksfall) eintritt, so ist zunächst ein allfälliger Restanspruch nach Abs. 1 zu verbrauchen. Soweit die Gesamtdauer der Dienstverhinderungen die Anspruchsdauer nach Abs. 1 übersteigt, gebühren noch 40 vH des Entgeltes für die halben Zeiträume nach Abs. 1.
 (5) Wird ein Dienstnehmer durch Arbeitsunfall oder Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung an der Leistung seiner Dienste verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt ohne Rücksicht auf andere Zeiten einer Dienstverhinderung bis zur Dauer von acht Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von zehn Wochen, wenn das Dienstverhältnis 15 Jahre ununterbrochen gedauert hat. Bei wiederholten Dienstverhinderungen, die im unmittelbaren ursächlichen Zusammenhang mit einem Arbeitsunfall oder einer Berufskrankheit stehen, besteht ein Anspruch auf Fortzahlung des Entgeltes innerhalb eines Dienstjahres nur insoweit, als die Dauer des Anspruches nach dem ersten oder zweiten Satz noch nicht erschöpft ist. Wenn ein Dienstnehmer gleichzeitig noch bei anderen Dienstgebern beschäftigt ist, so entsteht ein Anspruch nach diesem Absatz nur dann, wenn die Dienstverhinderung im Sinne dieses Absatzes beim Dienstgeber Bund eingetreten ist; andernfalls entstehen Ansprüche nach Abs. 1.
@@ -247,9 +240,10 @@ von
 § 22. Kollektivverträge, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen und Dienstverträge, die den Anspruch auf Fortzahlung des Entgeltes bei Dienstverhinderung durch Krankheit (Unglücksfall) sowie Arbeitsunfall oder Berufskrankheit hinsichtlich Wartezeit (§ 18 Abs. 1), Verschuldensgrad (§ 18 Abs. 1 und 5) oder Anspruchsdauer (§ 18 Abs. 1, 4 und 5) günstiger regeln, bleiben insoweit unberührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12114054","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 23","id":"NOR40061713","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 § 23. (1) Der Dienstnehmer behält ferner den Anspruch auf das Entgelt für die tatsächliche Dauer der Dienstverhinderung, jedoch höchstens auf die Dauer von einer Woche, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert ist.
+(1a) Durch Kollektivvertrag können von Abs. 1 abweichende Regelungen getroffen werden. Bestehende Kollektivverträge gelten als abweichende Regelungen.
 (2) Wichtige Gründe der Dienstverhinderung sind insbesondere:
 - 1. Schwere Erkrankung oder Todesfall von nahen Familienmitgliedern,
 - 1a. notwendige Betreuung eines Kindes (Wahl- oder Pflegekindes) bis zum zwölften Lebensjahr infolge Ausfalls der ständigen Betreuungsperson durch Erkrankung, Tod, Aufenthalt in einer Heil- oder Pflegeanstalt, Verbüßen einer Freiheitsstrafe,
@@ -290,26 +284,21 @@ von
 § 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40033206","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 28","id":"NOR40061714","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Anwendung des BMVG
-§ 28. (1) Das Betriebliche Mitarbeitervorsorgegesetz (BMVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
-- 1. Abweichend von § 9 Abs. 1 BMVG hat die Auswahl der Mitarbeitervorsorgekasse für Bedienstete des Bundes durch den Bundesminister für öffentliche Leistung und Sport zu erfolgen.
-- 2. § 9 Abs. 1, § 10 und § 47 BMVG sind nicht anzuwenden.
-(2) Für Arbeiter der Österreichischen Bundesforste AG, die gemäß § 13 Abs. 5 des Bundesforstegesetzes, BGBl. Nr. 793/1996, diesem Bundesgesetz unterliegen, ist das BMVG ohne die Maßgaben der Z 1 und 2 des Abs. 1 anzuwenden.
+**Anwendung des BMVG**
+§28. (1) Das Betriebliche Mitarbeitervorsorgegesetz (BMVG), BGBl.I Nr.100/2002, ist mit folgenden Maßgaben anzuwenden:
+- 1. Abweichend von §9 Abs.1 BMVG hat die Auswahl der Mitarbeitervorsorgekasse für Bedienstete des Bundes durch den Bundeskanzler zu erfolgen.
+- 2. §9 Abs.1, §10 und §47 BMVG sind nicht anzuwenden.
+(2) Für Arbeiter der Österreichischen Bundesforste AG, die gemäß §13 Abs.5 des Bundesforstegesetzes, BGBl. Nr.793/1996, diesem Bundesgesetz unterliegen, ist das BMVG ohne die Maßgaben der Z1 und 2 des Abs.1 anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12114056","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 29","id":"NOR40061715","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Freizeit bei Beendigung des Dienstverhältnisses
-§ 29. (1) Dem Dienstnehmer ist im Falle der Kündigung oder vier Wochen vor Ablauf des auf bestimmte Zeit abgeschlossenen Dienstvertrages nach mindestens dreimonatiger Beschäftigungsdauer auf Verlangen freie Zeit ohne Schmälerung des Entgelts zu gewähren.
-(2) Die freie Zeit beträgt bei einem auf bestimmte Zeit abgeschlossenen Dienstvertrag und bei 14tägiger Kündigungsfrist zwei Werktage, bei einer Kündigungsfrist von einem Monat drei Werktage, bei einer solchen von zwei Monaten vier Werktage und bei einer zwei Monate übersteigenden Kündigungsfrist fünf Werktage. Die freien Tage können auch aufeinanderfolgend genommen werden.
-(3) Bei Kündigung durch den Dienstnehmer gebührt der Anspruch gemäß Abs. 1 und 2 mindestens im halben Ausmaß. Ergibt diese Berechnung Bruchteile von Werktagen, sind diese auf ganze Werktage aufzurunden.
-(4) Ansprüche nach Abs. 1 bis 3 bestehen nicht
-- 1. bei Kündigung durch den Dienstnehmer wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung;
-- 2. bei Kündigung durch den Dienstgeber, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
-(5) Abs. 4 gilt nicht bei Kündigung wegen Inanspruchnahme einer Pension gemäß § 253c ASVG.
-(6) Durch Normen der kollektiven Rechtsgestaltung können abweichende Regelungen getroffen werden.
+Freizeit während der Kündigungsfrist
+§ 29. (1) Bei Kündigung durch den Dienstgeber ist dem Dienstnehmer während der Kündigungsfrist auf sein Verlangen wöchentlich mindestens ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit ohne Schmälerung des Entgelts freizugeben.
+(2) Ansprüche nach Abs. 1 bestehen nicht, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
+(3) Durch Normen der kollektiven Rechtsgestaltung können abweichende Regelungen getroffen werden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12099443","since":"1980-07-01"} -->
@@ -388,12 +377,11 @@ Freizeit bei Beendigung des Dienstverhältnisses
 (3) Zeugnisse des Dienstnehmers, die sich in der Verwahrung des Dienstgebers befinden, sind ihm auf Verlangen jederzeit auszufolgen.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR12112413","since":"1996-12-31","amended_by":"BGBl. Nr. 793/1996"} -->
+<!-- {"label":"§ 36a","id":"NOR40061716","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Übergang von Betrieben oder Betriebsteilen auf einen anderen
-Inhaber
+**Übergang von Betrieben oder Betriebsteilen auf einen anderen Inhaber**
 § 36a. (1) Geht ein land- und forstwirtschaftlicher Betrieb oder Betriebsteil des Bundes auf einen anderen Inhaber über, so tritt dieser als Arbeitgeber mit allen Rechten und Pflichten in die im Zeitpunkt des Überganges bestehenden Arbeitsverhältnisse ein.
-(2) Bei Betriebsübergang nach Abs. 1 sind § 3 Abs. 3 bis 6, §§ 4 bis 6 und § 8 des Arbeitsvertragsrechts-Anpassungsgesetzes-AVRAG, BGBl. Nr. 459/1993, anzuwenden.
+(2) Bei Betriebsübergang nach Abs. 1 sind § 3 Abs. 3 bis 6, §§ 4 bis 6 und § 16 des Arbeitsvertragsrechts-Anpassungsgesetzes-AVRAG, BGBl. Nr. 459/1993, anzuwenden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12117598","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -504,10 +492,10 @@ Höchstgrenzen der Wochenarbeitszeit
 § 44. Dem Dienstnehmer sind während der Arbeitszeit für die Einnahme der Mahlzeiten angemessene Arbeitspausen im Gesamtausmaß von mindestens einer Stunde täglich zu gewähren. Die Arbeitspausen werden in die Arbeitszeit nicht eingerechnet.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12117607","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 45","id":"NOR40061717","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Sonn- und Feiertagsruhe
-§ 45. (1) Die Sonntage sowie folgende Feiertage sind gesetzliche Ruhetage: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag) und für Dienstnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Methodistenkirche angehören, auch der Karfreitag.
+**Sonn- und Feiertagsruhe**
+§ 45. (1) Die Sonntage sowie folgende Feiertage sind gesetzliche Ruhetage: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag) und für Dienstnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Evangelisch-methodistischen Kirche angehören, auch der Karfreitag.
 (2) Welche sonstigen Tage als Ruhetage anzusehen sind, ist kollektivvertraglich zu regeln. Im Kollektivvertrag kann anstelle der sonstigen Ruhetage ein Ersatz festgelegt werden.
 (3) Die Sonntagsruhe hat spätestens am Samstag um 18.00 Uhr zu beginnen und frühestens am Montag um 05.00 Uhr zu enden.
 (4) Viehpflege, Melken und unaufschiebbare Arbeiten im Haushalt sind von den hiezu bestimmten Dienstnehmern auch an Sonn- und Feiertagen nach Maßgabe der nachstehenden Bestimmungen zu leisten, wobei jedoch ein Sonn- oder gesetzlicher Feiertag im Monat arbeitsfrei zu sein hat:
@@ -533,17 +521,22 @@ Sonn- und Feiertagsruhe
 § 47. Dienstnehmern mit eigener Wirtschaft ist die zur Verrichtung von unaufschiebbaren Arbeiten notwendige Zeit in gegenseitigem Einvernehmen ohne Entlohnung freizugeben. Diese Freizeit bedeutet keine Unterbrechung des Dienstverhältnisses.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12117609","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 48","id":"NOR40061718","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Urlaub
-§ 48. (1) Dem Dienstnehmer gebührt für jedes Dienstjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 30 Werktage und erhöht sich nach Vollendung des 25. Jahres auf 36 Werktage.
+§ 48. (1) Dem Dienstnehmer gebührt für jedes Dienstjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 200 Stunden und erhöht sich nach Vollendung des 25. Jahres auf 240 Stunden.
 (2) Der Anspruch auf Urlaub entsteht in den ersten sechs Monaten des ersten Dienstjahres im Verhältnis zu der im Dienstjahr zurückgelegten Dienstzeit, nach sechs Monaten in voller Höhe. Ab dem zweiten Dienstjahr entsteht der gesamte Urlaubsanspruch mit Beginn des Dienstjahres. Der Urlaubsanspruch wird durch Zeiten, in denen kein Anspruch auf Entgelt besteht, nicht verkürzt, sofern nicht gesetzlich ausdrücklich anderes bestimmt wird.
 (3) Alle Zeiten, die der Dienstnehmer in unmittelbar vorangegangenen Dienst(Lehr)verhältnissen zum Bund zurückgelegt hat, gelten für die Erfüllung der Wartezeit, die Bemessung des Urlaubsausmaßes und die Berechnung des Urlaubsjahres als Dienstzeiten.
 (4) Anstelle des Dienstjahres kann durch Kollektivvertrag oder Betriebsvereinbarung das Kalenderjahr als Urlaubsjahr festgelegt werden. Solche Vereinbarungen können unbeschadet der Bestimmung des § 89 vorsehen, daß
 - 1. Dienstnehmer, deren Dienstvertrag im laufenden Urlaubsjahr begründet wurde und welche die Wartezeit zu Beginn des neuen Urlaubsjahres noch nicht erfüllt haben, für jeden begonnenen Monat 1/12 des Jahresurlaubes erhalten; ist die Wartezeit erfüllt, gebührt der volle Urlaub;
 - 2. ein höheres Urlaubsausmaß erstmals in jenem Kalenderjahr (Jahreszeitraum) gebührt, in das (in den) der überwiegende Teil des Dienstjahres fällt;
 - 3. die Ansprüche der Dienstnehmer, deren Dienstverhältnis zu Beginn des neuen Urlaubsjahres mindestens ein Jahr gedauert hat, für den Umstellungszeitraum gesondert berechnet werden. Umstellungszeitraum ist der Zeitraum vom Beginn des Dienstjahres bis zum Ende des folgenden Kalenderjahres oder des sonstigen vereinbarten Jahreszeitraumes. Jedenfalls muß dem Dienstnehmer für den Umstellungszeitraum ein voller Urlaubsanspruch und ein zusätzlicher aliquoter Anspruch für den Zeitraum vom Beginn des Dienstjahres bis zum Beginn des neuen Urlaubsjahres zustehen. Auf den Urlaubsanspruch im Umstellungszeitraum ist ein für das Dienstjahr vor der Umstellung gebührender und bereits verbrauchter Urlaub anzurechnen.
-(5) Invalide im Sinne des Invalideneinstellungsgesetzes 1969 haben in jedem Dienstjahr Anspruch auf einen Zusatzurlaub im Ausmaß von drei Werktagen.
+(5) Behinderte im Sinne des Behinderteneinstellungsgesetzes BGBl. Nr. 22/1970 haben in jedem Dienstjahr Anspruch auf einen Zusatzurlaub im Ausmaß von 20 Stunden.
+(6) Das in den Abs. 1 bis 5 ausgedrückte Urlaubsausmaß
+- 1. erhöht sich entsprechend, wenn der Dienstnehmer einer verlängerten Arbeitszeit im Sinne des § 37 Abs. 5 unterliegt,
+- 2. vermindert sich entsprechend, wenn der Dienstnehmer nicht vollbeschäftigt ist.
+(7) Anlässlich jeder Änderung des Beschäftigungsausmaßes im Sinne des Abs. 6 Z 1 oder 2 ist das gemäß Abs. 1 bis 6 ausgedrückte Urlaubsausmaß für das jeweilige Dienstjahr entsprechend dem über das gesamte Dienstjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Nicht verjährte Ansprüche auf Urlaub aus vorangegangenen Dienstjahren bleiben davon unberührt.
+(8) Dem Dienstnehmer sind für die Zeit seines Urlaubes so viele Urlaubsstunden als verbraucht anzurechnen, als er in diesem Zeitraum aufgrund der sich aus der regelmäßigen Wochenarbeitszeit ergebenden Arbeitszeit Arbeit zu leisten hätte.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40048644","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -560,32 +553,32 @@ Urlaub
 (4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40031412","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 50","id":"NOR40061719","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Verbrauch des Urlaubes
-§ 50. (1) Der Zeitpunkt des Urlaubsantrittes ist zwischen dem Dienstgeber und dem Dienstnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes und die Erholungsmöglichkeit des Dienstnehmers zu vereinbaren. Diese Vereinbarung hat so zu erfolgen, daß der Urlaub möglichst bis zum Ende des Urlaubsjahres, in dem der Anspruch entstanden ist, verbraucht werden kann.
+**Verbrauch des Urlaubes**
+§50. (1) Der Zeitpunkt des Urlaubsantrittes ist zwischen dem Dienstgeber und dem Dienstnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes und die Erholungsmöglichkeit des Dienstnehmers zu vereinbaren. Diese Vereinbarung hat so zu erfolgen, daß der Urlaub möglichst bis zum Ende des Urlaubsjahres, in dem der Anspruch entstanden ist, verbraucht werden kann.
 (2) Für Zeiträume, während deren ein Dienstnehmer wegen Krankheit, Unglücksfall, Arbeitsunfall oder Berufskrankheit an der Dienstleistung verhindert ist oder während deren er sonst Anspruch auf Entgeltfortzahlung bei Entfall der Dienstleistung hat, darf der Urlaubsantritt nicht vereinbart werden, wenn diese Umstände bereits bei Abschluß der Vereinbarung bekannt waren. Geschieht dies dennoch, gilt der Zeitraum der Dienstverhinderung nicht als Urlaub.
-(3) Der Urlaub kann in zwei Teilen verbraucht werden, doch muß ein Teil mindestens sechs Werktage betragen.
-(4) Hat der Dienstnehmer in Betrieben, in denen ein für ihn zuständiger Betriebsrat errichtet ist, den von ihm gewünschten Zeitpunkt für den Antritt seines Urlaubes oder eines Urlaubsteiles in der Dauer von mindestens zwölf Werktagen dem Dienstgeber mindestens drei Monate vorher bekanntgegeben und kommt eine Einigung zwischen dem Dienstgeber und dem Dienstnehmer nicht zustande, so sind die Verhandlungen unter Beiziehung des Betriebsrates fortzusetzen. Kommt auch dann keine Einigung zustande, so kann der Dienstnehmer den Urlaub zu dem von ihm vorgeschlagenen Zeitpunkt antreten, es sei denn, der Dienstgeber hat während eines Zeitraumes, der nicht mehr als acht und nicht weniger als sechs Wochen vor dem vom Dienstnehmer vorgeschlagenen Zeitpunkt des Urlaubsantrittes liegen darf, wegen des Zeitpunktes des Urlaubsantrittes die Klage beim zuständigen Arbeitsgericht eingebracht.
+(3) Der Urlaub kann in zwei Teilen verbraucht werden, doch muß ein Teil mindestens 40 Stunden betragen.
+(4) Hat der Dienstnehmer in Betrieben, in denen ein für ihn zuständiger Betriebsrat errichtet ist, den von ihm gewünschten Zeitpunkt für den Antritt seines Urlaubes oder eines Urlaubsteiles in der Dauer von mindestens 80 Stunden dem Dienstgeber mindestens drei Monate vorher bekanntgegeben und kommt eine Einigung zwischen dem Dienstgeber und dem Dienstnehmer nicht zustande, so sind die Verhandlungen unter Beiziehung des Betriebsrates fortzusetzen. Kommt auch dann keine Einigung zustande, so kann der Dienstnehmer den Urlaub zu dem von ihm vorgeschlagenen Zeitpunkt antreten, es sei denn, der Dienstgeber hat während eines Zeitraumes, der nicht mehr als acht und nicht weniger als sechs Wochen vor dem vom Dienstnehmer vorgeschlagenen Zeitpunkt des Urlaubsantrittes liegen darf, wegen des Zeitpunktes des Urlaubsantrittes die Klage beim zuständigen Arbeitsgericht eingebracht.
 (5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist. Diese Frist verlängert sich bei Inanspruchnahme einer Karenz nach dem MSchG oder dem VKG um jenen Zeitraum, der die Karenz um zehn Monate übersteigt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12099464","since":"1980-07-01"} -->
+<!-- {"label":"§ 51","id":"NOR40061720","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Erkrankung während des Urlaubes
-§ 51. (1) Erkrankt oder verunglückt ein Dienstnehmer während des Urlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so werden auf Werktage fallende Tage der Erkrankung, an denen der Dienstnehmer durch die Erkrankung arbeitsunfähig war, auf das Urlaubsausmaß nicht angerechnet, wenn die Erkrankung länger als drei Kalendertage gedauert hat.
+**Erkrankung während des Urlaubes**
+§ 51. (1) Erkrankt oder verunglückt ein Dienstnehmer während des Urlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind, wenn die Erkrankung länger als drei Kalendertage gedauert hat, so viele Stunden auf das Urlaubsausmaß nicht anzurechnen, wie der Dienstnehmer während der Tage seiner Erkrankung aufgrund der sich aus der regelmäßigen Wochenarbeitszeit ergebenden Arbeitszeit Arbeit zu leisten hätte.
 (2) Übt ein Dienstnehmer während seines Urlaubes eine dem Erholungszweck widersprechende Erwerbstätigkeit aus, so findet Abs. 1 keine Anwendung, wenn die Erkrankung (der Unglücksfall) mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
 (3) Der Dienstnehmer hat dem Dienstgeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Dienstnehmer zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederantritt des Dienstes hat der Dienstnehmer ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Dienstnehmer während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Dienstnehmer diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12099465","since":"1980-07-01"} -->
+<!-- {"label":"§ 52","id":"NOR40061721","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Urlaubsentgelt
+**Urlaubsentgelt**
 § 52. (1) Während des Urlaubes behält der Dienstnehmer den Anspruch auf das Entgelt nach Maßgabe der folgenden Bestimmungen.
 (2) Ein nach Wochen, Monaten oder längeren Zeiträumen bemessenes Entgelt darf für die Urlaubsdauer nicht gemindert werden.
 (3) In allen anderen Fällen ist für die Urlaubsdauer das regelmäßige Entgelt zu zahlen. Regelmäßiges Entgelt ist jenes Entgelt, das dem Dienstnehmer gebührt hätte, wenn der Urlaub nicht angetreten worden wäre.
 (4) Bei Akkord-, Stück- oder Gedinglöhnen, akkordähnlichen oder sonstigen leistungsbezogenen Prämien oder Entgelten ist das Urlaubsentgelt nach dem Durchschnitt der letzten 13 voll gearbeiteten Wochen unter Ausscheidung nur ausnahmsweise geleisteten Arbeiten zu berechnen.
-(5) Ist Kost vereinbart und nimmt sie der Dienstnehmer während des Urlaubes nicht in Anspruch, so gebührt ihm an ihrer Stelle für jeden Urlaubstag einschließlich der in den Urlaub fallenden Sonn- und Feiertage eine Vergütung in der Höhe des Eineinhalbfachen der für Zwecke der Sozialversicherung festgesetzten Bewertungssätze.
+(5) Ist Kost vereinbart und nimmt sie der Dienstnehmer während des Urlaubes nicht in Anspruch, so gebührt ihm an ihrer Stelle für jeden konsumierten Urlaubstag einschließlich der in den Urlaub fallenden Sonn- und Feiertage eine Vergütung in der Höhe des Eineinhalbfachen der für Zwecke der Sozialversicherung festgesetzten Bewertungssätze.
 (6) Durch Kollektivvertrag kann bestimmt werden, welche Leistungen des Dienstgebers als Urlaubsentgelt anzusehen sind. Die Berechnungsart für die Regelung der Höhe des Urlaubsentgeltes kann durch Kollektivvertrag abweichend von Abs. 3 bis 5 geregelt werden.
 (7) Das Urlaubsentgelt ist bei Antritt des Urlaubes für die ganze Urlaubsdauer im voraus zu zahlen.
 
@@ -595,51 +588,29 @@ Urlaubsentgelt
 **Ablöseverbot**
 § 53. Vereinbarungen zwischen Dienstgeber und Dienstnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Dienstgebers vorsehen, sind rechtsunwirksam.
 
-## § 54
-<!-- {"label":"§ 54","id":"NOR40031413","since":"2002-01-01"} -->
+## § 55
+<!-- {"label":"§ 55","id":"NOR40061722","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-**Urlaubsentschädigung**
-§ 54. (1) Dem Dienstnehmer gebührt eine Entschädigung in der Höhe des noch ausstehenden Urlaubsentgeltes, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes endet durch:
-- 1. Entlassung ohne Verschulden des Dienstnehmers;
-- 2. begründeten vorzeitigen Austritt des Dienstnehmers;
-- 3. Kündigung seitens des Dienstgebers, wenn die Kündigungsfrist weniger als drei Monate beträgt;
-- 4. Kündigung seitens des Dienstgebers, wenn die Kündigungsfrist mindestens drei Monate beträgt und der Urlaub während der Kündigungsfrist nicht verbraucht werden konnte oder dem Dienstnehmer der Urlaubsverbrauch während der Kündigungsfrist nicht zumutbar war;
-- 5. Zeitablauf und einvernehmliche Lösung, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist;
-- 6. Kündigung seitens des Dienstnehmers ab dem zweiten Dienstjahr, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist.
-Ist zum Zeitpunkt der Beendigung des Dienstverhältnisses der Dienstnehmer an der Dienstleistung verhindert, ohne daß der Anspruch auf das Entgelt zur Gänze fortbesteht, so ist bei Berechnung der Urlaubsentschädigung das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt bei Entfall der Dienstverhinderung zugestanden wäre.
-(2) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes während einer Teilzeitbeschäftigung gemäß den §§ 15h und 15i MSchG oder den §§ 8 oder 8a VKG durch
+**Ersatzleistung**
+§ 55. (1) Dem Dienstnehmer gebührt für das Urlaubsjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Urlaubsjahr im Verhältnis zum gesamten Urlaubsjahr entsprechenden Urlaub. Bereits verbrauchter Jahresurlaub ist auf das aliquote Urlaubsausmaß anzurechnen. Urlaubsentgelt für einen über das aliquote Ausmaß hinaus verbrauchten Jahresurlaub ist nicht rückzuerstatten, außer bei Beendigung des Dienstverhältnisses durch
+- 1. unberechtigten vorzeitigen Austritt oder
+- 2. verschuldete Entlassung.
+Der Erstattungsbetrag hat dem für den zu viel verbrauchten Urlaub zum Zeitpunkt des Urlaubsverbrauchs erhaltenen Urlaubsentgelt zu entsprechen.
+(2) Eine Ersatzleistung gebührt nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt.
+(3) Für nicht verbrauchten Urlaub aus vorangegangenen Urlaubsjahren gebührt an Stelle des noch ausständigen Urlaubsentgelts eine Ersatzleistung in vollem Ausmaß des noch ausständigen Urlaubsentgelts, soweit der Urlaubsanspruch noch nicht verjährt ist.
+(4) Endet das Dienstverhältnis während einer Teilzeitbeschäftigung gemäß MSchG oder VKG durch
 - 1. Entlassung ohne Verschulden des Dienstnehmers,
 - 2. begründeten vorzeitigen Austritt des Dienstnehmers,
-- 3. Kündigung durch den Dienstgeber oder
+- 3. Kündigung seitens des Dienstgebers oder
 - 4. einvernehmliche Auflösung,
-so ist der Berechnung der Urlaubsentschädigung jene Arbeitszeit zugrunde zu legen, die in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, vom Dienstnehmer überwiegend zu leisten war.
-(3) Eine Entschädigung im Sinne des Abs. 1 gebührt den Erben, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes durch den Tod des Dienstnehmers endet.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR12117611","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
-
-Urlaubsabfindung
-§ 55. (1) Dem Dienstnehmer gebührt eine Abfindung, wenn das Dienstverhältnis vor Verbrauch des Urlaubes endet und kein Anspruch auf Urlaubsentschädigung besteht. Die Abfindung beträgt für jede Woche seit Beginn des Urlaubsjahres, in dem ein Urlaub nicht verbraucht wurde, 1/52 des Urlaubsentgeltes. Bei Berechnung der Urlaubsabfindung ist § 54 Abs. 1 letzter Satz anzuwenden.
-(2) Eine Abfindung im Sinne des Abs. 1 gebührt den Erben, wenn das Dienstverhältnis durch den Tod des Dienstnehmers endet.
-(3) Die Abfindung gebührt nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt.
+ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugrunde zu legen, die in dem Urlaubsjahr, in dem der Urlaubsanspruch entstanden ist, vom Dienstnehmer überwiegend zu leisten war.
+(5) Bei Tod des Dienstnehmers gebührt die Ersatzleistung im Sinne der Abs. 1, 3 und 4 den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12099470","since":"1980-07-01"} -->
 
 **Allgemeine Fürsorgepflicht des Dienstgebers**
 § 57. Der Dienstgeber ist verpflichtet, hinsichtlich der Wohn- und Arbeitsräume, Maschinen, Betriebseinrichtungen und Arbeitsgeräte auf seine Kosten alle sanitären und sonstigen notwendigen Vorkehrungen zu treffen, die mit Rücksicht auf die Art der Beschäftigung und Einrichtung der Arbeitsstätte zum Schutze des Lebens, der Sittlichkeit und der Gesundheit des Dienstnehmers erforderlich sind. Wenn es die Besonderheit der Arbeit erfordert, ist dem Dienstnehmer eine entsprechende Schutzkleidung zur Verfügung zu stellen.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR12099471","since":"1980-07-01"} -->
-
-Schutz der Frauen
-§ 58. (1) In den Betrieben der Land- und Forstwirtschaft dürfen weibliche Dienstnehmer ohne Unterschied des Alters zur Nachtarbeit nicht herangezogen werden.
-(2) Die Nachtruhezeit darf nur verkürzt werden, wenn außerordentliche Umstände, wie drohende Wetterschläge, Elementarereignisse, Erkrankung der Haustiere sowie sonstige erhebliche Gefahren für den Betrieb Nachtarbeit notwendig machen.
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR12099472","since":"1980-07-01"} -->
-
-§ 59. Weibliche Dienstnehmer, die einen eigenen Haushalt führen, sind ohne Schmälerung des Entgeltes von der Pflicht zur Leistung von Arbeiten an Sonn- und Feiertagen sowie an den Vortagen vor Weihnachten, Ostern und Pfingsten befreit. Allein die bei der Viehpflege und beim Melken notwendigen Arbeiten müssen von ihnen auch an diesen Tagen verrichtet werden.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12117612","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -1024,11 +995,11 @@ Inkrafttreten
 (10) § 18 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. Jänner 2005 in Kraft und sind auf Dienstverhinderungen anzuwenden, die nach dem 31. Dezember 2004 eingetreten sind. § 6 Abs. 4 und 5, § 18 Abs. 2, § 23 Abs. 1a, § 28 Abs. 1 Z 1, § 29 samt Überschrift, § 36a Abs. 2, § 45 Abs. 1, § 48 Abs. 1, 5 und 6 bis 8, § 50 Abs. 3 und 4, § 51 Abs. 1, § 52 Abs. 5 und § 94 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten am 1. Jänner 2005 in Kraft. § 54 samt Überschrift tritt mit Ablauf des 31. Dezember 2004 außer Kraft, ausgenommen für das vor dem 1. Jänner 2005 begonnene Urlaubsjahr. § 55 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. Jänner 2005 in Kraft und gilt ab dem Urlaubsjahr, das nach dem 31. Dezember 2004 beginnt. Auf das vor dem 1. Jänner 2005 begonnene Urlaubsjahr ist § 55 samt Überschrift in der bis zum Ablauf des 31. Dezember 2004 geltenden Fassung weiterhin anwendbar. Mit Ablauf des 31. Dezember 2004 treten § 58 samt Überschrift und § 59 in der bis dahin geltenden Fassung außer Kraft.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40010363","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 94","id":"NOR40061725","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-9. ABSCHNITT
-Vollziehung
-§ 94. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für öffentliche Leistung und Sport, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
+**9. ABSCHNITT**
+**Vollziehung**
+§ 94. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161323","since":"1982-01-01"} -->
