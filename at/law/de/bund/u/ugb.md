@@ -50,6 +50,12 @@ language_status: "official"
 
 § 21. Wird ohne eine Änderung der Person der Name des Geschäftsinhabers oder der in der Firma enthaltene Name eines Gesellschafters geändert, so kann die bisherige Firma fortgeführt werden.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR12021555","since":"1939-03-01","amended_by":"dRGBl. I S 1026/1937"} -->
+
+§ 22. (1) Wer ein bestehendes Handelsgeschäft unter Lebenden oder von Todeswegen erwirbt, darf für das Geschäft die bisherige Firma mit oder ohne Beifügung eines das Nachfolgeverhältnis andeutenden Zusatzes fortführen, wenn der bisherige Geschäftsinhaber oder dessen Erben in die Fortführung der Firma ausdrücklich willigen.
+(2) Wird ein Handelsgeschäft auf Grund eines Nießbrauchs, eines Pachtvertrags oder eines ähnlichen Verhältnisses übernommen, so finden diese Vorschriften entsprechende Anwendung.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12021556","since":"1939-03-01"} -->
 
