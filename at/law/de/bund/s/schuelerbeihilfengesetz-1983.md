@@ -344,9 +344,11 @@ Die Absetzbeträge gemäß Z 2 und 3 dürfen jedoch die Summe der Einkünfte der
 - 4. im übrigen der Bundesminister für Unterricht und Kunst.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12124675","since":"1993-03-17","amended_by":"BGBl. Nr. 186/1993"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR12125578","since":"1994-08-20","amended_by":"BGBl. Nr. 640/1994"} -->
 
-§26. §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
+§26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
+(2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
+(3) Die Aufhebung des §7, §9 Abs.4, §11 Abs.5 und des §12 Abs.11 durch das Bundesgesetz BGBl. Nr.640/1994 erfolgt mit 1.September 1994.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
