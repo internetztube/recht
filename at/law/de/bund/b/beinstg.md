@@ -31,10 +31,10 @@ language_status: "official"
 (3) Auf Dienstgeber, für die die Pflichtzahl nach § 4 Abs. 4 zu berechnen ist, findet Abs. 2 erster Satz keine Anwendung.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12106117","since":"1992-07-01","amended_by":"BGBl. Nr. 313/1992"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR12106992","since":"1994-01-01","amended_by":"BGBl. Nr. 111/1993"} -->
 
 **Personenkreis**
-§ 2. (1) Begünstigte Behinderte im Sinne dieses Bundesgesetzes sind österreichische Staatsbürger mit einem Grad der Behinderung von mindestens 50 vH. Österreichischen Staatsbürgern sind Flüchtlinge mit einem Grad der Behinderung von mindestens 50 vH, denen Asyl gewährt worden ist, gleichgestellt, solange sie zum dauernden Aufenthalt im Bundesgebiet berechtigt sind.
+§ 2. (1) Begünstigte Behinderte im Sinne dieses Bundesgesetzes sind österreichische Staatsbürger mit einem Grad der Behinderung von mindestens 50 vH. Österreichischen Staatsbürgern sind Flüchtlinge mit einem Grad der Behinderung von mindestens 50 vH, denen Asyl gewährt worden ist, gleichgestellt, solange sie zum dauernden Aufenthalt im Bundesgebiet berechtigt sind. Österreichischen Staatsbürgern sind weiters Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum mit einem Grad der Behinderung von mindestens 50 vH gleichgestellt.
 (2) Nicht als begünstigte Behinderte im Sinne des Abs. 1 gelten behinderte Personen, die
 - a) sich in Schul- oder Berufsausbildung befinden oder
 - b) das 65. Lebensjahr überschritten haben und nicht in Beschäftigung stehen oder
@@ -120,7 +120,7 @@ language_status: "official"
 § 8a. Soweit in dienstrechtlichen Vorschriften für Bedienstete einer Gebietskörperschaft die Beendigung des Dienstverhältnisses wegen langer Dienstverhinderung infolge Krankheit kraft Gesetzes vorgesehen ist, ist im Falle eines begünstigten Behinderten (§ 2) dem Behindertenausschuß spätestens drei Monate vor Ablauf dieser Frist von Amts wegen Gelegenheit zu geben, zur Zweckmäßigkeit einer Vereinbarung über die Fortsetzung des Dienstverhältnisses vor seinem Ablauf kraft Gesetzes Stellung zu nehmen.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12106122","since":"1992-07-01","amended_by":"BGBl. Nr. 313/1992"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR12108165","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
 
 **Ausgleichstaxe**
 § 9. (1) Vom Landesinvalidenamt ist die Entrichtung einer Ausgleichstaxe alljährlich für das jeweils abgelaufene Kalenderjahr mittels Bescheides vorzuschreiben, wenn die Beschäftigungspflicht nicht erfüllt ist.
@@ -131,7 +131,7 @@ language_status: "official"
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. Nr. 721/1988)
 
 ## Art. 2 § 9a
-<!-- {"label":"Art. 2 § 9a","id":"NOR12106123","since":"1992-07-01","amended_by":"BGBl. Nr. 313/1992"} -->
+<!-- {"label":"Art. 2 § 9a","id":"NOR12108166","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
 
 **Prämien**
 § 9a. (1) Dienstgeber, die mehr begünstigte Behinderte (§ 2) beschäftigen als ihrer Einstellungspflicht entspricht, erhalten aus Mitteln des Ausgleichstaxfonds (§ 10) für jeden über die Pflichtzahl hinaus beschäftigten begünstigten Behinderten eine Prämie. Dienstgeber, die nicht einstellungspflichtig sind, erhalten eine Prämie in gleicher Höhe für jeden beschäftigten begünstigten Behinderten. Die Prämie beträgt ab 1. Juli 1992 monatlich 850 S. Dieser Betrag ist ab 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres neu festzusetzen. Die Höhe der monatlichen Prämie ist dabei in der Weise zu berechnen, daß 15 vH der Summe der im jeweils vorangegangenen Kalenderjahr insgesamt vorgeschriebenen Ausgleichstaxen durch die durchschnittliche Anzahl der über die Pflichtzahl hinaus und der von nicht einstellungspflichtigen Dienstgebern beschäftigten begünstigten Behinderten, für die in diesem Jahr eine Prämie gewährt worden ist, geteilt werden. Der so ermittelte Betrag ist durch zwölf zu teilen und auf den nächsthöheren vollen Schillingbetrag aufzurunden. Die monatliche Prämie darf höchstens 50 vH der jeweiligen Ausgleichstaxe (§ 9 Abs. 2) betragen. Der Bundesminister für Arbeit und Soziales hat die jeweilige Höhe der Prämie mit Verordnung festzustellen.
@@ -152,11 +152,11 @@ language_status: "official"
 (6) Für die dem Bund aus der Verwaltung des Ausgleichstaxfonds entstehenden Kosten hat der Ausgleichstaxfonds dem Bunde jährlich einen Pauschalbetrag von 0,75 vH der jeweils im Vorjahr eingegangenen Ausgleichstaxen zu ersetzen.
 
 ## Art. 2 § 10a
-<!-- {"label":"Art. 2 § 10a","id":"NOR12106125","since":"1992-07-01","amended_by":"BGBl. Nr. 313/1992"} -->
+<!-- {"label":"Art. 2 § 10a","id":"NOR12106993","since":"1994-01-01","amended_by":"BGBl. Nr. 111/1993"} -->
 
 **Verwendung der Mittel des Ausgleichstaxfonds**
 § 10a. (1) Die Mittel des Ausgleichstaxfonds sind insbesondere zu verwenden für
-- a) Zwecke der Fürsorge für die im Sinne dieses Bundesgesetzes begünstigten Behinderten (§ 2 Abs. 1 und 3) und die in den Abs. 2, 3 und 3a angeführten Behinderten;
+- a) Zwecke der Fürsorge für die im Sinne dieses Bundesgesetzes begünstigten Behinderten (§ 2 Abs. 1 und 3) und die in den Abs. 2, 3 und 3a angeführten Behinderten; für alle diese Personen jedoch nur dann, wenn sie ihren dauernden Aufenthalt im Bundesgebiet haben;
 - b) Zwecke der Fürsorge für die nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und Heeresversorgungsgesetz, BGBl. Nr. 27/1964, versorgungsberechtigten Personen und deren nicht selbsterhaltungsfähige Kinder sowie für die nach dem Opferfürsorgegesetz Versorgungsberechtigten (§ 6 Z 5 Opferfürsorgegesetz, BGBl. Nr. 183/1947);
 - c) die Gewährung von Zuschüssen und Darlehen zur Errichtung, den Ausbau, die Ausstattung und den laufenden Betrieb von geschützten Werkstätten (§ 11), von Ausbildungseinrichtungen (§ 11a) sowie von sonstigen zur Vorbereitung von Behinderten auf eine berufliche Eingliederung geeigneten Einrichtungen;
 - d) die Gewährung von Zuschüssen und Darlehen für Maßnahmen nach § 6 Abs. 2;
@@ -165,9 +165,9 @@ language_status: "official"
 - g) den Ersatz von Reise- und Aufenthaltskosten sowie die Entschädigung für Zeitversäumnis (§§ 10 Abs. 4, 12 Abs. 8, 13d, 14 Abs. 6 und 19 Abs. 5) und die Entschädigung für die in der Berufungskommission tätigen Richter (§ 13d);
 - h) Sonderprogramme zur Verbesserung der beruflichen Eingliederung Behinderter.
 (1a) Anstelle von Zuschüssen oder Darlehen können auch Sachleistungen gewährt werden.
-(2) Die im Abs. 1 lit. a, d und h aufgezählten Hilfen können auch Behinderten, die österreichische Staatsbürger oder Flüchtlinge (§ 2 Abs. 1) sind, gewährt werden, deren Grad der Behinderung weniger als 50 vH, jedoch mindestens 30 vH beträgt, wenn diese ohne solche Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
-(3) Behinderten, die österreichische Staatsbürger oder Flüchtlinge (§ 2 Abs. 1) sind, die das 15. Lebensjahr überschritten haben, deren Grad der Behinderung mindestens 50 vH beträgt und die nicht dem im § 2 Abs. 3 angeführten Personenkreis angehören, können Hilfen nach Abs. 1 lit. a dann gewährt werden, wenn ohne diese Hilfsmaßnahmen die Aufnahme oder Fortsetzung einer Schul- oder Berufsausbildung gefährdet wäre.
-(3a) Behinderten, die nicht österreichische Staatsbürger oder Flüchtlinge (§ 2 Abs. 1) sind, können die im Abs. 1 lit. a, d und h aufgezählten Hilfen gewährt werden, wenn der Grad ihrer Behinderung mindestens 50 vH beträgt, sie ihren dauernden Aufenthalt im Bundesgebiet haben und sie ohne diese Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
+(2) Die im Abs. 1 lit. a, d und h aufgezählten Hilfen können auch Behinderten, die österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, gewährt werden, deren Grad der Behinderung weniger als 50 vH, jedoch mindestens 30 vH beträgt, wenn diese ohne solche Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
+(3) Behinderten, die österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, die das 15. Lebensjahr überschritten haben, deren Grad der Behinderung mindestens 50 vH beträgt und die nicht dem im § 2 Abs. 3 angeführten Personenkreis angehören, können Hilfen nach Abs. 1 lit. a dann gewährt werden, wenn ohne diese Hilfsmaßnahmen die Aufnahme oder Fortsetzung einer Schul- oder Berufsausbildung gefährdet wäre.
+(3a) Behinderten, die nicht österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, können die im Abs. 1 lit. a, d und h aufgezählten Hilfen gewährt werden, wenn der Grad ihrer Behinderung mindestens 50 vH beträgt, sie ihren dauernden Aufenthalt im Bundesgebiet haben und sie ohne diese Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
 (4) Die Vergabe von Sach- oder Geldleistungen aus Mitteln des Ausgleichstaxfonds ist nur zulässig, wenn die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit des Einsatzes der Mittel gewährleistet sind. Die Auszahlung einer Förderung ist nur insoweit und nicht eher vorzunehmen, als sie zur Vornahme fälliger Zahlungen benötigt wird. Die Auszahlung darf zu einem früheren Zeitpunkt vorgenommen werden, wenn dies aus Gründen, die sich aus der Eigenart der Leistung ergeben, notwendig erscheint. Auf die Gewährung von Sach- oder Geldleistungen (ausgenommen Leistungen nach § 9a), Darlehen oder sonstigen Zuwendungen aus den Mitteln des Ausgleichstaxfonds besteht kein Rechtsanspruch. Bewilligte Geldleistungen sind auf offene Forderungen des Ausgleichstaxfonds gegen den Leistungsempfänger anzurechnen.
 (5) Vor Gewährung einer Zuwendung aus den Mitteln des Ausgleichstaxfonds ist vorbehaltlich sonstiger bürgerlichrechtlicher Ansprüche des Bundes zu vereinbaren, daß ein Zuschuß vom Empfänger rückzuerstatten ist oder ein noch nicht zurückgezahltes Darlehen nach Kündigung vorzeitig fällig wird und beide vom Tage der Auszahlung an mit 4 vH über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu verzinsen sind, wenn
 - a) der Empfänger wesentliche Umstände verschwiegen oder unwahre Angaben gemacht hat;
@@ -228,7 +228,7 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (Anm.: Abs. 10 aufgehoben durch BGBl. Nr. 329/1973)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR12096111","since":"1989-01-01","amended_by":"BGBl. Nr. 721/1988"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR12108167","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
 
 § 13. (1) Der Behindertenausschuß wird vom Vorsitzenden einberufen. Die Einladungen sollen den Mitgliedern des Behindertenausschusses spätestens acht Tage vor der Sitzung unter Anschluß einer Tagesordnung nachweislich zugestellt werden.
 (2) Der Behindertenausschuß tagt in nichtöffentlicher Sitzung; er ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Die Beschlüsse des Behindertenausschusses werden mit Stimmenmehrheit gefaßt. Der Vorsitzende gibt seine Stimme zuletzt ab; bei Stimmengleichheit entscheidet seine Stimme. Alle Mitglieder haben ihr Stimmrecht persönlich auszuüben.
@@ -404,7 +404,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 360/1982)
 
 ## Art. 2 § 22a
-<!-- {"label":"Art. 2 § 22a","id":"NOR12106142","since":"1992-07-01","amended_by":"BGBl. Nr. 313/1992"} -->
+<!-- {"label":"Art. 2 § 22a","id":"NOR12108168","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
 
 **Behindertenvertrauenspersonen**
 § 22a. (1) Sind in einem Betrieb dauernd mindestens fünf begünstigte Behinderte (§ 2 Abs. 1 und 3) beschäftigt, so sind von diesen nach Maßgabe der nachfolgenden Bestimmungen Behindertenvertrauenspersonen und deren Stellvertreter zu wählen, die die Vertrauenspersonen im Falle der Verhinderung vertreten. Sind in einem Betrieb dauernd mindestens 15 begünstigte Behinderte beschäftigt, so sind für jede Behindertenvertrauensperson zwei Stellvertreter zu wählen.
