@@ -1324,6 +1324,15 @@ verwendet werden, gebührt keine Erzieherzulage.
 (5) Die Abs.1 bis 4 gelten auch für die Berechnung der monatlichen Teilbeträge der im §8a Abs.1 Satz 2 angeführten Zulagen. Soweit Zulagen nach diesem Bundesgesetz nicht in Form einer Jahresentlohnung, sondern in monatlichen Beträgen ausgedrückt sind, ist vom zwölffachen Monatsbetrag auszugehen.
 (6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach §8a Abs.2.
 
+## § 44e
+<!-- {"label":"§ 44e","id":"NOR12116656","since":"1998-09-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+
+Abgeltungen für mehrtägige Schulveranstaltungen und Abgeltung
+für die Vorbereitung auf die mündliche Prüfung im Rahmen einer
+Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und
+Abschlußprüfung
+§ 44e. Den Vertragslehrern des Entlohnungsschemas II L gebühren die Abgeltung für mehrtägige Schulveranstaltungen nach § 63a des Gehaltsgesetzes 1956 und die Abgeltung für die Vorbereitung auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach § 63b des Gehaltsgesetzes 1956.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12112913","since":"1998-09-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
