@@ -5536,6 +5536,12 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 § 905. (1) Es verjähren in fünf Jahren die Forderungen des Versicherers und des Versicherten aus dem Versicherungsvertrage.
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
+## § 906
+<!-- {"label":"§ 906","id":"NOR12040144","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+
+**Inkrafttreten**
+§ 906. § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
+
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160297","since":"1994-03-05"} -->
 

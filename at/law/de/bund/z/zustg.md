@@ -220,12 +220,22 @@ language_status: "official"
 § 27. Die Bundesregierung hat durch Verordnung die Formulare für Zustellvorgänge festzulegen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12062814","since":"1991-01-01","amended_by":"BGBl. Nr. 357/1990"} -->
+<!-- {"label":"§ 28","id":"NOR12066877","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-**ABSCHNITT III**
+**Abschnitt III**
 **Schlußbestimmungen**
-§ 28. (1) Dieses Bundesgesetz tritt mit 1. März 1983 in Kraft.
-(2) Soweit in Verfahrensvorschriften auf Bestimmungen über Angelegenheiten des Zustellwesens hingewiesen ist, die in diesem Bundesgesetz geregelt sind, sind sie als Hinweis auf die entsprechenden Bestimmungen dieses Bundesgesetzes zu verstehen.
-(3) Der § 59 Abs. 6 des Zollgesetzes 1988, BGBL. Nr. 644, sowie der § 89 d Abs. 2 des Gerichtsorganisationsgesetzes, RGBL. Nr. 217/1896, zuletzt geändert durch das Bundesgesetz BGBL. Nr. 343/1989, bleiben unberührt.
-(4) Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
-(5) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
+**Verweisungen**
+§ 28. (1) Verweisungen in den Verfahrensvorschriften auf Bestimmungen, die Angelegenheiten des Zustellwesens regeln, gelten als Verweisungen auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
+(2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12066878","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+
+**Vollziehung**
+§ 29. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12066879","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+
+**Inkrafttreten**
+§ 30. § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 1 Abs. 2, 2a samt Überschrift, 7 samt Überschrift, die Überschrift vor § 8a, die §§ 8a, 9, 10, 24 samt Überschrift, 26 Abs. 2 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. § 1 Abs. 3, § 1a und die Überschrift zu § 10 treten mit Ablauf des 31. Dezember 1998 außer Kraft.
