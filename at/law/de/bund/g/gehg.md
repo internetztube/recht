@@ -22,6 +22,14 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz von Beamten gesprochen wird, sind darunter die Bundesbeamten des Dienststandes zu verstehen.
 (3) Der Abschnitt I dieses Bundesgesetzes findet auf alle Beamten Anwendung, soweit nicht in den folgenden Abschnitten etwas anderes bestimmt ist.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12096520","since":"1972-12-01","amended_by":"BGBl. Nr. 318/1973"} -->
+
+Bezüge
+§ 3. (1) Dem Beamten gebühren Monatsbezüge.
+(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Truppenverwendungszulage, Haushaltszulage, Teuerungszulagen).
+(3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
+
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12095213","since":"1966-07-13","amended_by":"BGBl. Nr. 109/1966"} -->
 
