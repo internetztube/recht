@@ -66,7 +66,7 @@ dienen,
 (4) Für die vom Bundesministerium für Finanzen dem Beauftragten und seinem Stellvertreter zu leistende Vergütung (Funktionsgebühr) ist der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bund zu entrichtenden jährlichen Pauschalbetrages vorzuschreiben. Die Funktionsgebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12050952","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
+<!-- {"label":"§ 6","id":"NOR12056460","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 § 6. (1) Der Bundesminister für Finanzen ist ermächtigt, der Gesellschaft die Ausgaben für Zinsen, Kosten und Tilgungen von Anleihen, Darlehen und sonstigen Krediten zu refundieren, welche die Gesellschaft im Gesamtausmaß bis zu 5 Milliarden Schilling mit Haftung des Bundes gemäß Abs. 2 aufnimmt.
 (2) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Haftungen gemäß § 1357 des Allgemeinen Bürgerlichen Gesetzbuches für von der Gesellschaft im Inland durchzuführende Kreditoperationen (Anleihen, Darlehen und sonstige Kredite) zu übernehmen, insofern diese Kreditoperationen von der Gesellschaft zur Erfüllung ihrer Verbindlichkeiten, für die eine Schadloshaltungsverpflichtung des Bundes nach Maßgabe dieses Bundesgesetzes besteht, durchgeführt werden.
@@ -74,8 +74,8 @@ dienen,
 - a) der jeweils ausstehende Gesamtbetrag der Haftungen 5 Milliarden Schilling an Kapital und 5 Milliarden Schilling an Zinsen und Kosten nicht übersteigt;
 - b) die Kreditoperation im Einzelfall einen Betrag von 2 Milliarden Schilling nicht übersteigt;
 - c) die Laufzeit der Kreditoperation dreißig Jahre nicht übersteigt;
-- d) die prozentuelle Gesamtbelastung der Kreditoperation in inländischer Währung unter Zugrundelegung der in Abs. 4 umschriebenen finanzmathematischen Formel nicht mehr als das Zweieinhalbfache des im Zeitpunkt der Vertragsunterzeichnung geltenden Zinsfußes für Eskontierungen der Oesterreichischen Nationalbank (§ 48 Abs. 2 des Nationalbankgesetzes, BGBl. Nr. 50/1984) beträgt.
-(4) Die prozentuelle Gesamtbelastung gemäß Abs. 3 lit. d ist der jährliche, dekursive Zinsfuß, der sich finanzmathematisch aus jenem Abzinsungsfaktor ableitet, zu dem sämtliche während der Kreditlaufzeit vertraglich bedungenen Zins- und Tilgungszahlungen auf den Barwert zum Zeitpunkt der Begebung abgezinst dem Nettoerlös aus der Kreditoperation entsprechen. Für die Beurteilung der Gesamtbelastung bei Kreditoperationen, bei welchen die Zinssätze variabel festgesetzt werden, ist für die vertragliche Laufzeit als Basis der Zinssatz für die erste Verzinsungsperiode, ermittelt zum Zeitpunkt der Vertragsunterzeichnung, heranzuziehen.
+- d) die prozentuelle Gesamtbelastung bei Kreditoperationen in inländischer Währung unter Berücksichtigung eventueller Währungstauschverträge unter Zugrundelegung der im § 65b Abs. 2 Bundeshaushaltsgesetz (BHG), BGBl. Nr. 213/1986 in der jeweils geltenden Fassung, umschriebenen finanzmathematischen Formel das im § 65b Abs. 1 Z 2 BHG in der jeweils geltenden Fassung bestimmte Höchstausmaß einen Bankarbeitstag vor Festlegung der Konditionen nicht überschreitet.
+(4) (Anm. aufgehoben durch BGBl. I Nr. 79/1998)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12055249","since":"1996-08-01","amended_by":"BGBl. Nr. 424/1996"} -->
