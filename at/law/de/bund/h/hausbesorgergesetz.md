@@ -111,6 +111,21 @@ language_status: "official"
 (5) Steht dem Hausbesorger im Zeitpunkt der Begründung des Dienstverhältnisses eine der ihm sonst zustehenden Dienstwohnung (Abs. 1 und § 30) entsprechende Wohnung zur Verfügung, so kann er auf den Anspruch auf Dienstwohnung schriftlich verzichten.
 (6) Hat der Hausbesorger auf den Anspruch auf Dienstwohnung gemäß Abs. 5 verzichtet, so gebührt ihm an Stelle dieses Sachbezuges ein monatliches Entgelt in der Höhe der für die Zwecke der Sozialversicherung festgesetzten Bewertungssätze.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12096150","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
+
+Dienstverhinderung
+§ 14. (1) Ist der Hausbesorger durch Krankheit (Unglücksfall) an der Leistung seiner Dienste verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das gesamte Entgelt (§§ 7, 12 und 13) bis zur Dauer von vier Wochen. Der Anspruch auf Entgelt erhöht sich auf die Dauer von sechs Wochen, wenn das Arbeitsverhältnis fünf Jahre, von acht Wochen, wenn es fünfzehn Jahre und von zehn Wochen, wenn es fünfundzwanzig Jahre ununterbrochen gedauert hat.
+(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesministerium für soziale Verwaltung gemäß § 12 Abs. 4 Opferfürsorgegesetz, einem Landesinvalidenamt oder einer Landesregierung aufgrund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Arbeitsverhinderung gemäß Abs. 1 gleichzuhalten.
+(3) Ist der Entgeltanspruch nach Abs. 1 und 2 innerhalb eines Dienstjahres ausgeschöpft, so gebührt bei einer weiteren Dienstverhinderung infolge Krankheit (Unglücksfall) innerhalb desselben Dienstjahres das gesamte Entgelt (§§ 7, 12 und 13) in der Höhe von 49 v.H. jeweils bis zur Dauer von 14 Tagen. Die Dauer dieses Entgeltanspruches erhöht sich auf 21 Tage, wenn das Dienstverhältnis zwei Jahre und auf 28 Tage, wenn das Dienstverhältnis fünf Jahre gedauert hat.
+(4) Im Falle der Arbeitsverhinderung durch einen Arbeitsunfall oder eine Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung gebührt das gesamte Entgelt (§§ 7, 12 und 13) ohne Rücksicht auf andere Zeiten einer Arbeitsverhinderung bis zur Dauer von acht Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von zehn Wochen, wenn das Arbeitsverhältnis 15 Jahre ununterbrochen gedauert hat.
+(5) Wird ein in Abs. 2 genannter Aufenthalt nach einem Arbeitsunfall oder einer Berufskrankheit bewilligt oder angeordnet, so richtet sich der Anspruch nach Abs. 4.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12096151","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
+
+§ 14a. Die Bestimmungen des Artikels I, Abschnitt 1, § 2 Abs. 3, 5 zweiter Satz und 7, der §§ 3, 4, 5, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG) sind anzuwenden.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12096154","since":"1970-07-01"} -->
 
