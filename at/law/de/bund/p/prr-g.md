@@ -90,16 +90,16 @@ Zulassungen nach Z1 können für die Dauer der Veranstaltung längstens für ein
 (2) Die Behörde hat auch zu berücksichtigen, ob einer der Antragsteller bereits bisher die zu vergebende Zulassung entsprechend dem Gesetz ausgeübt hat und bei dieser Beurteilung insbesondere darauf Bedacht zu nehmen, inwieweit sich daraus verlässlichere Prognosen für die Dauerhaftigkeit der Hörfunkveranstaltung ableiten lassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40054392","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40059205","since":"2005-01-01","amended_by":"BGBl. I Nr. 169/2004"} -->
 
-3. Abschnitt
-Hörfunkveranstalter
-§ 7. (1) Hörfunkveranstalter oder ihre Mitglieder müssen österreichische Staatsbürger oder juristische Personen oder Personengesellschaften des Handelsrechts mit Sitz im Inland sein.
-(2) Ist der Hörfunkveranstalter in der Rechtsform einer Kapitalgesellschaft, Personengesellschaft oder Genossenschaft organisiert, dürfen höchstens 49 vH der Anteile im Eigentum Fremder oder im Eigentum von juristischen Personen oder Personengesellschaften stehen, die unter der einheitlichen Leitung eines Fremden oder eines Unternehmens mit Sitz im Ausland stehen oder bei welchem Fremde oder juristische Personen oder Personengesellschaften mit Sitz im Ausland die in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Handelsgesetzbuches, dRGBl. S 219/1897, angeführten Einflussmöglichkeiten haben.
+**3. Abschnitt**
+**Hörfunkveranstalter**
+§7. (1) Hörfunkveranstalter oder ihre Mitglieder müssen österreichische Staatsbürger oder juristische Personen oder Personengesellschaften des Handelsrechts mit Sitz im Inland sein.
+(2) Ist der Hörfunkveranstalter in der Rechtsform einer Kapitalgesellschaft, Personengesellschaft oder Genossenschaft organisiert, dürfen höchstens 49vH der Anteile im Eigentum Fremder oder im Eigentum von juristischen Personen oder Personengesellschaften stehen, die unter der einheitlichen Leitung eines Fremden oder eines Unternehmens mit Sitz im Ausland stehen oder bei welchem Fremde oder juristische Personen oder Personengesellschaften mit Sitz im Ausland die in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Handelsgesetzbuches, dRGBl.S 219/1897, angeführten Einflussmöglichkeiten haben.
 (3) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern, juristische Personen und Personengesellschaften mit Sitz im Hoheitsgebiet einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind solchen mit Sitz im Inland gleichgestellt.
-(4) Aktien haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Die Übertragung von Kapitalanteilen bedarf der Zustimmung durch Gesellschafterbeschluss. Anteile einer Privatstiftung nach dem Privatstiftungsgesetz, BGBl. Nr. 694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in § 9 Abs. 4 Z 1 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 97/2004)
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 97/2004)
+(4) Aktien haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Anteile einer Privatstiftung nach dem Privatstiftungsgesetz, BGBl. Nr.694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in §9 Abs.4 Z1 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
+(5) (Anm.: aufgehoben durch BGBl.I Nr.97/2004)
+(6) (Anm.: aufgehoben durch BGBl.I Nr.97/2004)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40054393","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
@@ -220,7 +220,7 @@ Für die Durchführung der Maßnahmen im Sinne der Z2 ist dem Nutzungsberechtigt
 § 18. Den Bundes- und Landesbehörden und den Behörden der im jeweiligen Versorgungsgebiet gelegenen Gemeinden ist für Aufrufe in Krisen- und Katastrophenfällen und für andere wichtige Meldungen an die Allgemeinheit sowie Privaten für Aufrufe in begründeten und dringenden Notfällen zur Vermeidung von Gefahren für Gesundheit und Leben von Menschen zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40017263","since":"2001-04-01"} -->
+<!-- {"label":"§ 19","id":"NOR40059206","since":"2005-01-01","amended_by":"BGBl. I Nr. 169/2004"} -->
 
 Werbung
 § 19. (1) Werbesendungen (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von Patronanzsendungen) dürfen im Jahresdurchschnitt die tägliche Dauer von insgesamt 172 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind.
@@ -233,7 +233,7 @@ Werbung
 (5) a) Eine Patronanzsendung liegt vor, wenn ein nicht im Bereich der Produktion von Hörfunkprogrammen tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistung des Unternehmens zu fördern.
 - b) Patronanzsendungen müssen folgenden Anforderungen genügen:
   - 1. Inhalt und Programmplatz einer Patronanzsendung dürfen vom Auftraggeber auf keinen Fall in der Weise beeinflusst werden, dass die Verantwortung und die redaktionelle Unabhängigkeit des Hörfunkveranstalters in Bezug auf die Sendungen angetastet werden.
-  - 2. Sie sind als Patronanzsendung durch den Namen des Auftraggebers am Programmanfang und am Programmende eindeutig zu kennzeichnen (An- und Absage).
+  - 2. Sie sind als Patronanzsendung durch den Namen des Auftraggebers am Programmanfang oder am Programmende eindeutig zu kennzeichnen (An- oder Absage).
   - 3. Sie dürfen nicht zu Kauf, Miete oder Pacht von Erzeugnissen oder zur Inanspruchnahme von Dienstleistungen des Auftraggebers oder eines Dritten, insbesondere durch spezifische verkaufsfördernde Hinweise auf diese Erzeugnisse oder Dienstleistungen anregen.
 - c) Patronanzsendungen dürfen nicht von natürlichen Personen oder juristischen Personen in Auftrag gegeben werden, deren Haupttätigkeit die Herstellung oder der Verkauf von Erzeugnissen oder die Erbringung von Dienstleistungen ist, für die die Werbung gemäß Abs. 2 oder nach anderen gesetzlichen Bestimmungen verboten ist.
 - d) Bei Patronanzsendungen von Unternehmen, deren Tätigkeit die Herstellung oder den Verkauf von Arzneimitteln bzw. das Anbieten medizinischer Leistungen umfasst, darf nur auf den Namen oder das Erscheinungsbild des Unternehmens hingewiesen werden, nicht aber auf therapeutische Behandlungen oder auf Arzneimittel, die nur auf ärztliche Verordnung erhältlich sind.
