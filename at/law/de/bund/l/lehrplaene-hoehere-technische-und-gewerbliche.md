@@ -166,7 +166,7 @@ Wirkerei und Strickerei (Anlage 1.5.2),
 Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 324/1975, bekanntgemacht.
 
 ## Anl. 1/7
-<!-- {"label":"Anl. 1/7","id":"NOR40042081","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1/7","id":"NOR40048105","since":"2003-12-24","amended_by":"BGBl. II Nr. 571/2003"} -->
 
 Anlage 1.7
 ----------
@@ -305,7 +305,7 @@ Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug geg
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
 - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
@@ -1842,7 +1842,7 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR40042082","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40048106","since":"2003-12-24","amended_by":"BGBl. II Nr. 571/2003"} -->
 
 Anlage 1.8
 --------------
@@ -2005,7 +2005,7 @@ Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schül
 In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neusten technischen Entwicklungen (zB. CAD) einzubeziehen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
 - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
@@ -3236,7 +3236,7 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1/9
-<!-- {"label":"Anl. 1/9","id":"NOR40042083","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1/9","id":"NOR40048108","since":"2003-12-24","amended_by":"BGBl. II Nr. 571/2003"} -->
 
 Anlage 1.9
 --------------
@@ -3390,7 +3390,7 @@ Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgeg
 Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
   - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
   - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
   - c) Altkatholischer Religionsunterricht
@@ -4551,7 +4551,7 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 3/7
-<!-- {"label":"Anl. 3/7","id":"NOR40042084","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 3/7","id":"NOR40048110","since":"2003-12-24","amended_by":"BGBl. II Nr. 571/2003"} -->
 
 Anlage 3.7
 --------------
@@ -4684,7 +4684,7 @@ Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schül
 In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. Nr. 416/1989.
 - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
@@ -5416,7 +5416,7 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 3/8
-<!-- {"label":"Anl. 3/8","id":"NOR40042085","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 3/8","id":"NOR40048111","since":"2003-12-24","amended_by":"BGBl. II Nr. 571/2003"} -->
 
 Anlage 3.8
 KOLLEG FÜR TOURISMUS UND FREIZEITWIRTSCHAFT
@@ -5540,7 +5540,7 @@ Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug geg
 Der Unterricht in den Fachrichtungen und in den tourismusbezogenen Ausbildungsschwerpunkten kann auf der Basis rechtlich abgesicherter Vereinbarungen auch disloziert in geeigneten betrieblichen Einrichtungen geführt werden.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. Nr. 416/1989.
 - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
@@ -6341,7 +6341,7 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 7/7
-<!-- {"label":"Anl. 7/7","id":"NOR40042086","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 7/7","id":"NOR40048112","since":"2003-12-24","amended_by":"BGBl. II Nr. 571/2003"} -->
 
 Anlage 7.7
 --------------
@@ -6481,7 +6481,7 @@ Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schül
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 Bekanntgabe gemäß § 2 des Religionsunterrichtsgesetzes
 - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
 - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
@@ -7685,7 +7685,7 @@ Ständige Kontaktaufnahme mit dem Lehrer des betreffenden Pflichtgegenstandes is
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 7/8
-<!-- {"label":"Anl. 7/8","id":"NOR40042117","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 7/8","id":"NOR40048113","since":"2003-12-24","amended_by":"BGBl. II Nr. 571/2003"} -->
 
 Anlage 7.8
 --------------
@@ -7819,7 +7819,7 @@ Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schül
 In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
 - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
