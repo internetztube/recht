@@ -43,7 +43,7 @@ language_status: "official"
 - 3. mindestens 20 000 Senioren als Mitglieder hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40009826","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40009827","since":"2000-07-12","amended_by":"BGBl. I Nr. 46/2000"} -->
 
 2. Abschnitt
 Bundesseniorenbeirat
@@ -63,14 +63,14 @@ bestellt.
 (5) Die Funktionsperiode des Beirates beträgt fünf Jahre. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Beirates. Scheidet ein Mitglied vorzeitig aus dem Beirat aus, ist der Beirat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Beirat die Geschäfte so lange weiterzuführen, bis der neu bestellte Beirat zusammentritt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12016815","since":"1998-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40009828","since":"2000-07-12","amended_by":"BGBl. I Nr. 46/2000"} -->
 
-Information über das Vorschlagsrecht
-§ 5. (1) Vor Bestellung der Mitglieder des Beirates für eine neue Funktionsperiode (§ 4 Abs. 6) sind vom Bundeskanzler spätestens vier Monate vor Ende der laufenden Funktionsperiode
-- 1. die Seniorenorganisationen durch Bekanntmachung im Amtsblatt zur Wiener Zeitung,
+**Information über das Vorschlagsrecht**
+§ 5. (1) Vor Bestellung der Mitglieder des Beirates für eine neue Funktionsperiode (§ 4 Abs. 6) sind vom Bundesminister für soziale Sicherheit und Generationen spätestens vier Monate vor Ende der laufenden Funktionsperiode
+- 1. die Seniorenorganisationen durch Bekanntmachung im “Amtsblatt zur Wiener Zeitung”,
 - 2. die Länder über die Verbindungsstelle der Bundesländer und
-- 3. die im § 4 Abs. 2 Z 3 bis 5 angeführten Vorschlagsberechtigten auf ihr jeweiliges Vorschlagsrecht aufmerksam zu machen.
-(2) Scheidet ein Mitglied des Bundesseniorenbeirates vor Ablauf der Funktionsperiode aus dem Beirat aus, so ist innerhalb von zwei Monaten nach dem Ausscheiden der betreffende Vorschlagsberechtigte hievon vom Bundeskanzler zu informieren; dabei findet Abs. 1 Z 2 Anwendung.
+- 3. die im § 4 Abs. 2 Z 3 und 4 angeführten Vorschlagsberechtigten auf ihr jeweiliges Vorschlagsrecht aufmerksam zu machen.
+(2) Scheidet ein Mitglied des Bundesseniorenbeirates vor Ablauf der Funktionsperiode aus dem Beirat aus, so ist innerhalb von zwei Monaten nach dem Ausscheiden der betreffende Vorschlagsberechtigte hievon vom Bundesminister für soziale Sicherheit und Generationen zu informieren; dabei findet Abs. 1 Z 2 Anwendung.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40009829","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
@@ -266,19 +266,21 @@ Allgemeine Seniorenförderung
 § 26. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Senioren) gilt die gewählte Form für beide Geschlechter.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12016837","since":"1998-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40009836","since":"2000-07-12","amended_by":"BGBl. I Nr. 46/2000"} -->
 
 Inkrafttreten, Übergangsbestimmungen
 § 27. (1) Dieses Bundesgesetz tritt mit 1. Juli 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt die Verordnung des Bundeskanzlers, BGBl. Nr. 597/1994, außer Kraft. Der auf Grund dieser Verordnung bestellte Bundesseniorenbeirat besteht als Bundesseniorenbeirat im Sinne dieses Gesetzes weiter. Seine Funktionsperiode endet nach Ablauf von fünf Jahren nach seinem seinerzeitigen erstmaligen Zusammentreten.
 (3) Im Jahre 1998 ist der sich gemäß § 19 ergebende Betrag zu halbieren.
+(4) §§ 4 Abs. 5, 6 Abs. 1 und 2, 9, 16, 17, 19 Abs. 3 und 4, 20 und 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2000 treten mit 1. April 2000 mit der Maßgabe in Kraft, dass
+- a) die Funktion der für die laufende Funktionsperiode gemäß § 4 Abs. 2 Z 1 bis 3 bestellten Beiratsmitglieder unbeschadet § 9 aufrecht bleibt und
+- b) die Funktion der gemäß § 4 Abs. 2 Z 4 und 5 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 46/2000 bestellten weiteren Beiratsmitglieder mit der Neubestellung der Beiratsmitglieder gemäß § 4 Abs. 2 Z 4 und 5 endet, die binnen drei Monaten ab Kundmachung dieses Bundesgesetzes zu erfolgen hat.
+(5) Der gemäß § 24 zwischen der Republik Österreich und dem Österreichischen Seniorenrat abgeschlossene Vertrag über die Führung der Bürogeschäfte der Seniorenkurie, die Vergabe von Förderungen gemäß § 19 und die Abwicklung und die Kontrolle der Förderungen sowie die gemäß § 19 Abs. 4 erlassenen Richtlinien bleiben unberührt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12016838","since":"1998-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40009837","since":"2000-07-12","amended_by":"BGBl. I Nr. 46/2000"} -->
 
-Vollziehung
-§ 28. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. Hinsichtlich des § 4 Abs. 2 Z 4 der Bundesminister für Arbeit, Gesundheit und Soziales,
-- 2. hinsichtlich des § 4 Abs. 2 Z 5 der jeweils in dieser Bestimmung angeführte Bundesminister,
-- 3. hinsichtlich des § 19 Abs. 1 und 4 sowie § 27 Abs. 3 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen und
-- 4. im übrigen der Bundeskanzler.
+**Vollziehung**
+§ 28. Mit der Vollziehung dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2000 sind betraut:
+- 1. hinsichtlich des § 19 Abs. 1 und 4 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen und
+- 2. im Übrigen der Bundesminister für soziale Sicherheit und Generationen.
