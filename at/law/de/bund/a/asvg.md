@@ -2145,7 +2145,7 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 4 766 S
 gemäß BGBl. II Nr. 421/2000 für 2001: 4 885 S)
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR12115870","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 123","id":"NOR40011883","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2175,7 +2175,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - b) mit dem (der) Versicherten nicht verwandte andersgeschlechtliche Personen den im Abs. 7 genannten Angehörigen unter den dort bezeichneten Voraussetzungen gleichgestellt sind.
 (9) Eine im Abs. 2 Z 1 sowie Abs. 7 und 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist, oder
-- b) zu den im § 4 Abs. 2 Z 6 GSVG genannten Personen gehört oder
+- b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
@@ -3970,7 +3970,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b) oder eine Gleitpension (§ 253c) besteht.
 
 ## § 253a
-<!-- {"label":"§ 253a","id":"NOR12115911","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 253a","id":"NOR40011901","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Altersrente bei Arbeitslosigkeit.**
 § 253a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -3987,12 +3987,12 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 - 6. Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder einer Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice,
 - 7. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 6 lit. b, wenn der (die) Versicherte innerhalb der letzten 300 Kalendermonate vor dem Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben hat.
 (2a) Fallen in den Zeitraum der letzten 15 Monate vor dem Stichtag gemäß Abs. 1 Z 3 Monate des Bezuges einer Gleitpension, so verlängert sich der Zeitraum um diese Bezugsmonate.
-(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 253b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 253b Abs. 3 ist anzuwenden.
+(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 253b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 253b Abs. 2 letzter Satz und Abs. 3 ist anzuwenden.
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 253c Abs. 1 Z 1 lit. b.
 
 ## § 253b
-<!-- {"label":"§ 253b","id":"NOR12115912","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 253b","id":"NOR40011904","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Altersrente bei langer Versicherungsdauer.**
 § 253b. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -4001,13 +4001,16 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
   - b) 420 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind,
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
 - 4. der (die) Versicherte am Stichtag (§ 223 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung gemäß § 11 Abs. 2 zweiter Satz bleibt ebenfalls außer Betracht.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Zeiten, in denen die Pflichtversicherung in der Pensionsversicherung
+- 1. nach § 471h trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2) oder
+- 2. nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit
+(weiter) besteht, führen nicht zum Wegfall der Pension; in den Fällen der Z 2 gilt dies jedoch nur dann, wenn sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird.
 (3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 253c
-<!-- {"label":"§ 253c","id":"NOR12117684","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 253c","id":"NOR40011907","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Gleitpension**
 § 253c. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -4040,7 +4043,7 @@ An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, 
 - 3. auf besonderen Antrag des Gleitpensionisten.
 (4) Für das zulässige Höchstausmaß der Arbeitszeit während des Bezuges der Gleitpension ist die im letzten Jahr vor dem Stichtag überwiegende Tätigkeit maßgebend.
 (5) Für unselbständig Erwerbstätige, auf deren Beschäftigungsverhältnis im letzten Jahr vor dem Stichtag keine zwingenden Arbeitszeitbestimmungen Anwendung gefunden haben oder die im letzten Jahr vor dem Stichtag nicht erwerbstätig waren, ist jenes Ausmaß der höchstzulässigen Teilzeitarbeit während des Bezuges der Gleitpension anzuwenden, das für Versicherte maßgeblich ist, die vor dem Stichtag bei Normalarbeitszeitverpflichtung unselbständig erwerbstätig waren; das gleiche gilt für Zeiten der Ausübung einer versicherungspflichtigen selbständigen Erwerbstätigkeit.
-(6) Wird während des Bezuges von Gleitpension die Arbeitszeit gemäß Abs. 1 Z 3 lit. b auf Grund einer oder mehrerer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeiten im Durchschnitt eines Kalendermonates überschritten oder besteht eine die Pflichtversicherung begründende selbständige Erwerbstätigkeit, so fällt die Gleitpension in diesem Kalendermonat weg.
+(6) Wird während des Bezuges von Gleitpension die Arbeitszeit gemäß Abs. 1 Z 3 lit. b auf Grund einer oder mehrerer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeiten im Durchschnitt eines Kalendermonates überschritten oder besteht eine die Pflichtversicherung begründende selbständige Erwerbstätigkeit, so fällt die Gleitpension in diesem Kalendermonat weg. § 253b Abs. 2 letzter Satz ist anzuwenden.
 (7) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. a vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 253 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, so gebührt die nach § 261 ermittelte Pension als vorzeitige Alterspension bei langer Versicherungsdauer. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Gleitpension als Teilpension im Ausmaß von bis zu 80% der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension weiterzugewähren. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
 (8) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. b vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 253 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, so besteht Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit erst dann, wenn die Anspruchsvoraussetzungen gemäß § 253a Abs. 1 Z 3 erfüllt sind und bei Anspruch auf Arbeitslosengeld dessen Bezugsdauer erschöpft ist. Die vorzeitige Alterspension bei Arbeitslosigkeit gebührt in der Höhe der für die Gleitpension nach § 261 ermittelten Pension. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Gleitpension als Teilpension im Ausmaß von bis zu 60% der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension weiterzugewähren. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
 (9) Bei einem Verzicht auf die Gleitpension gemäß Abs. 7 oder Abs. 8 oder bei Erreichung des Regelpensionsalters ist die gemäß § 261 ermittelte Pension nach § 261b zu erhöhen. Sie gebührt ab dem folgenden Monatsersten als (vorzeitige) Alterspension.
@@ -4599,14 +4602,14 @@ für 2001: 165 781 S)
 § 291. § 269 ist entsprechend anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR12113506","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 292","id":"NOR40011921","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **ABSCHNITT V**
-**Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
+**Ausgleichszulage zu Pensionen aus der Pensionsversicherung und Wertausgleich**
 **Voraussetzungen für den Anspruch auf Ausgleichszulage**
 § 292. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 294 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 293), so hat der Pensionsberechtigte, solange er seinen gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Abschnittes Anspruch auf eine Ausgleichszulage zur Pension. Dies gilt nicht im Falle des Bezuges einer Gleitpension.
 (2) Bei Feststellung des Anspruches nach Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) unter Bedachtnahme auf § 294 Abs. 4 zu berücksichtigen.
-(3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 8 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 2 654 S (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1994, der unter Bedachtnahme auf § 108 Abs. 9 mit dem Anpassungsfaktor (§ 108 f) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 257) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten (Elternteiles) Abs. 8 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 60 000 S im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf volle Schilling; Entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
+(3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 8 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 2 654 S (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1994, der unter Bedachtnahme auf § 108 Abs. 9 mit dem Anpassungsfaktor (§ 108f) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 257) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten (Elternteiles) Abs. 8 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 60 000 S im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf volle Schilling; Entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
 (4) Bei Anwendung der Abs. 1 bis 3 haben außer Betracht zu bleiben:
 - a) die Wohnbeihilfen nach dem Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967, bzw. nach dem Wohnungsverbesserungsgesetz, BGBl. Nr. 426/1969, und vom Bund, den Ländern oder Gemeinden zur Erleichterung der Tragung des Mietzinsaufwandes (der Mietzinsmehrbelastung) gewährte Beihilfen (Abgeltungsbeträge);
 - b) die Beihilfen nach den besonderen Vorschriften über den Familienlastenausgleich sowie die Beihilfen nach dem Studienförderungsgesetz 1992 und dem Schülerbeihilfengesetz;
@@ -4633,12 +4636,8 @@ gerundet auf volle Schilling. Diese Beträge vermindern sich für Einheitswerte 
 (12) Als Einheitswert im Sinne der Abs. 8, 10 und 11 gilt der für Zwecke der Sozialversicherung maßgebliche Einheitswert. Einheitswerte aus der Zeit vor dem 1. Jänner 1983 sind mit dem Faktor 1,1575 zu vervielfachen.
 (13) In den Fällen des § 100 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 8, 10 und 11 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 431/1997 für 1998: 2 898 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 2 941 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 2 959 S
-Anm. 2: für 1998: 1 933 S
-für 1999: 1 968 S
-für 2000: 2 007 S)
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 2 959 S
+Anm. 2: für 2000: 2 007 S)
 
 ## § 293
 <!-- {"label":"§ 293","id":"NOR40003883","since":"2000-01-01","amended_by":"BGBl. I Nr. 1/2000"} -->
@@ -8098,10 +8097,16 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (5) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 3 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## § 585
-<!-- {"label":"§ 585","id":"NOR40007898","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 585","id":"NOR40011934","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+
+**Schlussbestimmung zu Art. 1 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
+§ 585. § 44 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft und mit 30. Juni 2010 außer Kraft.
+
+## § 585a
+<!-- {"label":"§ 585a","id":"NOR40011935","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Schlussbestimmung zu Art. 25 des Bundesgesetzes BGBl. I Nr. 26/2000**
-§ 585. § 80a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
+§ 585a. § 80a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
 
 ## § 586
 <!-- {"label":"§ 586","id":"NOR40011866","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
@@ -8110,7 +8115,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 § 586. Die §§ 11 Abs. 2, 51 Abs. 1 Z 1 lit. b, d, e und f sowie Abs. 3, 52 Abs. 2, 253a Abs. 2 Z 4, 253b Abs. 1 Z 4 und Abs. 3, 276a Abs. 2 Z 4, 276b Abs. 1 Z 4 und Abs. 3 sowie 474 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 587
-<!-- {"label":"§ 587","id":"NOR40266078","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 587","id":"NOR40266077","since":"2000-08-25","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Schlussbestimmungen zu Art. 1 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
 § 587. (1) Die §§ 222 Abs. 1 Z 1 lit. d und Abs. 2 Z 1 lit. e, 236 Abs. 4 Z 2, 253 Abs. 3, 255 Abs. 4 bis 6, 261b Abs. 2, 270, 273 Abs. 2, 276 Abs. 4, 284b Abs. 2, 362 Abs. 2, 421 Abs. 1, 1a, 1b und 3, 440 Abs. 3, 5 und 6, 440a Abs. 3 und 5, 440c Abs. 4, 440f samt Überschrift sowie 453 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 treten mit 1. Juli 2000 in Kraft.
@@ -8121,6 +8126,75 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (6) Alle Versicherungsvertreter sind nach § 421 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gilt jedes amtierende Mitglied als seines Amtes enthoben.
 (7) Die Amtsdauer der am 31. Dezember 2000 bestehenden Verwaltungskörper verlängert sich bis zum Ablauf des 31. Dezember 2005.
 (8) Der Vorsitzende und die Vorsitzenden-Stellvertreter des beim Hauptverband errichteten Beirates sind nach § 440a Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gelten der amtierende Vorsitzende und sein Stellvertreter als ihres Amtes enthoben.
+
+## § 588
+<!-- {"label":"§ 588","id":"NOR40011938","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+
+**Schlussbestimmungen zu Art. 1 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
+§ 588. (1) Es treten in Kraft:
+- 1. mit 1. Oktober 2000 die §§ 31 Abs. 5 Z 16, 31b Abs. 2, 32a bis 32e samt Überschriften, 91 Abs. 2 in der Fassung der Z 2, 92 Abs. 1, 108 Abs. 5 und 7, 108d Abs. 1, 108e samt Überschrift, 108f Abs. 1, 2 und 5, 135 Abs. 6, 136 Abs. 3, 222 Abs. 2 Z 1 lit. c bis e, 227 Abs. 1 Z 5, 236 Abs. 1 Z 2 lit. c, 238 Abs. 1, 242 Abs. 9, 253a Abs. 1, 253b Abs. 1, 253c Abs. 1, 261 Abs. 4 und 5, 261b Abs. 1, 261c Abs. 1, 264 Abs. 1 Z 1 und 2 sowie Abs. 2, 6, 6a und 7a, 276 samt Überschrift, 284 samt Überschrift, 284b samt Überschrift, 284c samt Überschrift, 285 Abs. 1 und 5, 293 Abs. 2, 299a samt Überschrift, 441 Abs. 1 Z 2 lit. b sowie Z 3 und 4 sowie 442b in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 2. mit 1. August 2000 § 575 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 3. mit 1. Jänner 2001 die §§ 91 Abs. 2 in der Fassung der Z 3, 135a samt Überschrift, 261 Abs. 3, 292 Abs. 8 und 447a Abs. 1 bis 4 sowie 447b Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 4. mit 1. Jänner 2003 § 81 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 5. rückwirkend mit 1. Juli 2000 die §§ 264 Abs. 1 Z 5, 421 Abs. 1c und 455 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 6. rückwirkend mit 1. Jänner 2000 die §§ 31 Abs. 12 und 502 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 7. rückwirkend mit 1. Juli 1996 § 227 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
+(2) Die §§ 108f Abs. 3, 251a Abs. 7 Z 3, 253 Abs. 2 und 276a bis 276c treten mit Ablauf des 30. September 2000 außer Kraft.
+(3) § 108d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt erstmals für die Ermittlung des Anpassungsrichtwertes für das Kalenderjahr 2001.
+(4) Die Anpassungsfaktoren für die Jahre 2001 bis 2003 hat der Bundesminister für soziale Sicherheit und Generationen abweichend von den Bestimmungen des § 108f Abs. 3 in den einzelnen Jahren unter Bedachtnahme auf die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 so festzusetzen, dass in den Jahren 2001 und 2002 der Abstand der Anpassungsfaktormesszahl zur Anpassungsrichtwertmesszahl schrittweise verringert und im Jahr 2003 der Gleichstand von Anpassungsfaktormesszahl und Anpassungsrichtwertmesszahl erreicht wird.
+(4a) Die landesgesetzlichen Ausführungsbestimmungen zu § 148 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind innerhalb von sechs Monaten nach dessen Inkrafttreten mit 1. Jänner 2001 (§ 567 Abs. 3) zu erlassen.
+(5) § 227 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 227 Abs. 3 bis 5 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
+(6) Die §§ 253a Abs. 1, 253b Abs. 1, 253c Abs. 1 und 264 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
+- 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte das 60. Lebensjahr vollendet
+bis einschließlich 30. September 2000 der 720. Lebensmonat,
+im Oktober oder November oder Dezember 2000 der 722. Lebensmonat,
+im Jänner oder Februar oder März 2001 der 724. Lebensmonat,
+im April oder Mai oder Juni 2001 der 726. Lebensmonat,
+im Juli oder August oder September 2001 der 728. Lebensmonat,
+im Oktober oder November oder Dezember 2001 der 730. Lebensmonat,
+im Jänner oder Februar oder März 2002 der 732. Lebensmonat,
+im April oder Mai oder Juni 2002 der 734. Lebensmonat,
+im Juli oder August oder September 2002 der 736. Lebensmonat;
+- 2. an die Stelle des 678. Lebensmonates, wenn die Versicherte das 55. Lebensjahr vollendet
+bis einschließlich 30. September 2000 der 660. Lebensmonat,
+im Oktober oder November oder Dezember 2000 der 662. Lebensmonat,
+im Jänner oder Februar oder März 2001 der 664. Lebensmonat,
+im April oder Mai oder Juni 2001 der 666. Lebensmonat,
+im Juli oder August oder September 2001 der 668. Lebensmonat,
+im Oktober oder November oder Dezember 2001 der 670. Lebensmonat,
+im Jänner oder Februar oder März 2002 der 672. Lebensmonat,
+im April oder Mai oder Juni 2002 der 674. Lebensmonat,
+im Juli oder August oder September 2002 der 676. Lebensmonat.
+(7) Auf männliche Versicherte, die vor dem 1. Oktober 1945 geboren sind, und auf weibliche Versicherte, die vor dem 1. Oktober 1950 geboren sind, sind die §§ 253a Abs. 1, 253b Abs. 1 und 253c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 so anzuwenden, dass
+- 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
+- 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
+dabei sind auch zu berücksichtigen:
+- – bis zu 60 Ersatzmonate nach den §§ 227a oder 228a dieses Bundesgesetzes oder nach den §§ 116a oder 116b GSVG oder nach den §§ 107a oder 107b BSVG, wenn sie sich nicht mit Beitragsmonaten decken,
+- – bis zu zwölf Ersatzmonate nach § 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder nach § 116 Abs. 1 Z 3 GSVG oder nach § 107 Abs. 1 Z 3 BSVG, soweit es sich um Zeiten des Präsenz- oder Zivildienstes handelt.
+§ 261 Abs. 4 ist so anzuwenden, dass das Höchstausmaß der Verminderung höchstens zehn Steigerungspunkte beträgt.
+(7a) Die Pensionsversicherungsträger werden in den Jahren 2001 und 2002 ermächtigt, in den Richtlinien nach § 84 Abs. 6 zum Ausgleich besonderer Härten durch die Anhebung des Pensionsanfallsalters vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 306, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Anfallsalters nach Abs. 6 ergibt, zu begrenzen. Abweichend von § 84 Abs. 3 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
+(8) § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Für männliche Versicherte, die das 60. Lebensjahr, für weibliche Versicherte, die das 55. Lebensjahr vor dem 1. Oktober 2002 vollenden, ist das Ausmaß der Verminderung (§ 261 Abs. 4 erster bis vierter Satz) in jenem Verhältnis zu kürzen, das sich aus der Gegenüberstellung von zehn Steigerungspunkten zur Zahl der Steigerungspunkte ergibt, die sich als Ausmaß der Verminderung beim jeweils frühestmöglichen Antritt einer vorzeitigen Alterspension nach Abs. 6 ohne Berücksichtigung eines Höchstausmaßes errechnet. Das Höchstausmaß der Verminderung beträgt 15% der nach § 261 Abs. 2 ermittelten Summe der Steigerungspunkte.
+(9) § 261 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist so anzuwenden, dass die Invaliditätspension für je zwölf Versicherungsmonate mindestens im Ausmaß von
+- 1. 1,78% bei Stichtagen im Jahr 2001,
+- 2. 1,76% bei Stichtagen im Jahr 2002,
+- 3. 1,74% bei Stichtagen im Jahr 2003,
+- 4. 1,72% bei Stichtagen im Jahr 2004
+der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage gebührt. § 261 Abs. 2 dritter und vierter Satz sind anzuwenden.
+(10) § 264 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Auf Witwen-(Witwer)Pensionen mit Stichtag vor dem 1. Oktober 2000 ist § 264 in der vor dem 1. Oktober 2000 geltenden Fassung weiterhin anzuwenden.
+(11) § 284 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist so anzuwenden, dass die Knappschaftsvollpension für je zwölf Versicherungsmonate mindestens im Ausmaß von
+- 1. 1,95% bei Stichtagen im Jahr 2001,
+- 2. 1,925% bei Stichtagen im Jahr 2002,
+- 3. 1,90% bei Stichtagen im Jahr 2003,
+- 4. 1,875% bei Stichtagen im Jahr 2004
+der Gesamtbemessungsgrundlage begrenzt mit 66% der Gesamtbemessungsgrundlage gebührt. § 261 Abs. 2 dritter und vierter Satz sind anzuwenden.
+(12) Der Hauptverband hat die Befugnis nach § 455 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 bis zum 1. Oktober 2000 wahrzunehmen. Die Krankenversicherungsträger haben sodann die entsprechenden Satzungsänderungen bis zum 31. Jänner 2001 zu beschließen.
+(13) § 502 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist auf Antrag auch auf bereits zuerkannte und bestehende Pensionen anzuwenden. Die neubemessene Pension gebührt ab 1. Jänner 2000, wenn der Antrag bis zum Ablauf des 31. Dezember 2000 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(14) Der auf die Krankenversicherung, Unfallversicherung und Pensionsversicherung jeweils entfallende Verwaltungs- und Verrechnungsaufwand der Versicherungsträger nach diesem Bundesgesetz, dem GSVG, dem BSVG, dem B-KUVG und des Hauptverbandes ist ab dem Geschäftsjahr 2001 bis zum Geschäftsjahr 2003 auf die Höhe des jeweiligen Verwaltungs- und Verrechnungsaufwandes des Geschäftsjahres 1999 in der Krankenversicherung, Unfallversicherung und Pensionsversicherung zurückzuführen. Dabei sind
+- 1. die Entwicklungs- und Implementierungskosten für Standardprodukte sowie die Verwaltungskostenersätze hiefür,
+- 2. die Entwicklungs- und Implementierungskosten für das ELSY nach den §§ 31a ff. und
+- 3. die Vergütung für die Mitwirkung an fremden Aufgaben nach § 82 Abs. 1 dieses Bundesgesetzes und nach § 250 Abs. 2 GSVG
+jeweils außer Acht zu lassen. Ferner ist auf die Veränderung des Versichertenstandes ab dem Geschäftsjahr 1999 bis zum Geschäftsjahr 2003 Bedacht zu nehmen. Der 6. Unterabschnitt des Abschnittes III des Ersten Teiles ist anzuwenden.
+(15) Auf Versicherte, die nach der am 30. September 2000 geltenden Rechtslage Anspruch auf vorzeitige Alterspension nach § 253b mit Stichtag 1. Oktober 2000 oder 1. November 2000 oder 1. Dezember 2000 oder 1. Jänner 2001 oder 1. Februar 2001 hätten und deren Arbeitsverhältnis nachweislich bis zum 30. Juni 2000 zu einem Termin zwischen dem 31. August 2000 und dem 31. Dezember 2000 nachweislich wegen Inanspruchnahme der Pension gelöst wurde, ist § 253b Abs. 1 in der am 30. September 2000 geltenden Fassung anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
