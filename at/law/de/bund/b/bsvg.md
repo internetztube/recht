@@ -400,6 +400,16 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 **Aufhebung bisheriger Vorschriften**
 § 240. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Bauern-Pensionsversicherung und die Bauern-Krankenversicherung außer Kraft.
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
+
+**Artikel I**
+**(Anm.: aus BGBl. Nr. 384/1983, zu BGBl. Nr. 559/1978)**
+(1) ...
+(2) ...
+(3) Dem Art. II Abs. 8 der 6. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 649/1982, ist folgendes anzufügen:
+„Soweit der Pensionsberechtigte nach dem 31. Dezember 1982 noch Eigentümer land(forst)wirtschaftlicher Flächen ist, ist in jenen Fällen, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt wird, vor dem 1. Jänner 1983 gelegen ist, § 140 Abs. 7 und 8 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe anzuwenden, daß der Ermittlung des Einkommens gemäß § 140 Abs. 7 des Bauern-Sozialversicherungsgesetzes 21,6 vH des zuletzt festgestellten Einheitswertes zugrunde zu legen sind.“
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40006410","since":"1982-01-01"} -->
 
@@ -413,7 +423,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (5) Die Bestimmungen des Abs. 4 sind bei den Zuweisungen an den Unterstützungsfonds im Bereich der Kranken- und Unfallversicherung (§ 42) nicht zu berücksichtigen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40006411","since":"1982-01-01","amended_by":"BGBl. Nr. 649/1982"} -->
+<!-- {"label":"Art. 3","id":"NOR40006415","since":"1983-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
