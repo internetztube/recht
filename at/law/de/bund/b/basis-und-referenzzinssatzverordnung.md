@@ -1,0 +1,28 @@
+---
+title: "Basis- und Referenzzinssatzverordnung"
+short: "Basis- und Referenzzinssatzverordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 27/1999"
+source_id: "10003667"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Basis- und Referenzzinssatzverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12040683","since":"1999-01-22"} -->
+
+§ 1. Als Grundlage zur Feststellung von Veränderungen des Basiszinssatzes (Art. I § 1 Abs. 1 des 1. Euro-JuBeG) wird der Zinssatz für die Einlagefazilität bestimmt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12040684","since":"1999-01-22"} -->
+
+§ 2. Als Grundlage zur Feststellung von Veränderungen des Referenzzinssatzes (Art. I § 1 Abs. 2 des 1. Euro-JuBeG) wird der Zinssatz für die Spitzenrefinanzierungsfazilität bestimmt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12040685","since":"1999-01-22"} -->
+
+§ 3. Für die Feststellung von Veränderungen des Basis- und des Referenzzinssatzes bleiben die zur Erleichterung der Umstellung der Marktteilnehmer auf den integrierten Euro-Geldmarkt für einen Übergangszeitraum vorgenommenen Veränderungen der in § 1 und 2 genannten Zinssätze der Europäischen Zentralbank außer Betracht.
