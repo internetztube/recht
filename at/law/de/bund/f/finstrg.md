@@ -727,9 +727,9 @@ beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlber
 (3) Der verhaftete Beschuldigte darf sich mit seinem Verteidiger ohne Beisein einer Amtsperson besprechen; ist der Beschuldigte aber auch oder ausschließlich wegen Verdunkelungsgefahr in Haft, so hat bis zum Abschluß des Untersuchungsverfahrens der Besprechung eine Amtsperson beizuwohnen. Der Briefverkehr des verhafteten Beschuldigten mit seinem Verteidiger unterliegt nur bis zum Abschluß des Untersuchungsverfahrens und nur dann der Überwachung durch die Finanzstrafbehörde, wenn der Beschuldigte auch oder ausschließlich wegen Verdunkelungsgefahr in Haft ist.
 
 ## Art. 1 § 79
-<!-- {"label":"Art. 1 § 79","id":"NOR12043110","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 79","id":"NOR12057319","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
-§ 79. (1) Die Finanzstrafbehörde hat dem Beschuldigten und den Nebenbeteiligten in jeder Lage des Verfahrens und auch nach dessen Abschluß die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Geltendmachung oder Verteidigung ihrer finanzstrafrechtlichen oder abgabenrechtlichen Interessen oder zur Erfüllung solcher Pflichten erforderlich ist; sie kann ihnen statt dessen auch Abschriften (Ablichtungen) ausfolgen.
+§ 79. (1) Die Finanzstrafbehörde hat dem Beschuldigten und den Nebenbeteiligten in jeder Lage des Verfahrens und auch nach dessen Abschluß die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Geltendmachung oder Verteidigung ihrer finanzstrafrechtlichen oder abgabenrechtlichen Interessen oder zur Erfüllung solcher Pflichten erforderlich ist; sie kann ihnen statt dessen auch Abschriften (Ablichtungen) ausfolgen. Sind Beschuldigte oder Nebenbeteiligte blind oder hochgradig sehbehindert und nicht durch Verteidiger oder Bevollmächtigte vertreten, so hat ihnen die Finanzstrafbehörde auf Verlangen den Inhalt der Akten oder Aktenteile durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden, Meldungen, Berichte und dergleichen), deren Einsichtnahme eine Schädigung berechtigter Interessen dritter Personen herbeiführen würde.
 (3) Im Untersuchungsverfahren können Aktenstücke vorläufig von der Einsichtnahme ausgenommen werden, wenn besondere Umstände befürchten lassen, daß durch eine sofortige Kenntnisnahme die Untersuchung erschwert werden könnte; die Einsichtnahme ist jedoch noch vor Abschluß des Untersuchungsverfahrens zu gestatten.
 (4) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
@@ -767,11 +767,11 @@ Aufdeckung und Verfolgung der Finanzvergehen.
 (3) Der Einleitung eines Strafverfahrens ist die erste Vernehmung einer Person als Beschuldigter durch eine andere Dienststelle der Finanzverwaltung als durch die Finanzstrafbehörde erster Instanz gleichzuhalten.
 
 ## Art. 1 § 84
-<!-- {"label":"Art. 1 § 84","id":"NOR12043115","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 84","id":"NOR12057320","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 § 84. (1) Beschuldigte und Nebenbeteiligte sind bei Beginn ihrer ersten Vernehmung über Vor- und Zunamen, Tag und Ort der Geburt, Staatsbürgerschaft, Familienstand, Beschäftigung und Wohnort, die Beschuldigten überdies über Vermögens-, Einkommens- und Familienverhältnisse sowie über allfällige Vorstrafen wegen Finanzvergehen zu befragen. Sind die Angaben hierüber schon in den Akten enthalten, so sind sie zur Anerkennung oder Richtigstellung vorzuhalten.
 (2) Beschuldigte und Nebenbeteiligte dürfen zur Beantwortung der an sie gestellten Fragen nicht gezwungen werden. Die Stellung von Fragen, in welchen eine nicht zugestandene Tatsache als bereits zugestanden angenommen wird, ist zu vermeiden. Fragen, wodurch Umstände vorgehalten werden, die erst durch die Antwort festgestellt werden sollen, dürfen erst dann gestellt werden, wenn die Befragten nicht in anderer Weise zu einer Erklärung über dieselben geführt werden konnten; die Fragen sind in solchen Fällen wörtlich in die Niederschrift über die Vernehmung aufzunehmen. Beschuldigte und Nebenbeteiligte dürfen nicht durch Zwangsstrafen zur Herausgabe von Tatgegenständen und Beweismitteln verhalten werden.
-(3) Der Vernehmung ist ein Dolmetscher beizuziehen, wenn der Beschuldigte oder der Nebenbeteiligte der Verhandlungssprache nicht hinreichend kundig ist. Für die Ansprüche des Dolmetschers gilt § 112 sinngemäß.
+(3) Der Vernehmung ist ein Dolmetscher beizuziehen, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert ist.
 
 ## Art. 1 § 85
 <!-- {"label":"Art. 1 § 85","id":"NOR12043116","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1060,10 +1060,10 @@ Gang des Verfahrens.
 (2) Ist bereits eine Beschuldigtenvernehmung gemäß § 83 Abs. 3 erfolgt, so kann eine Vorladung oder Aufforderung zur schriftlichen Rechtfertigung unterbleiben.
 
 ## Art. 1 § 117
-<!-- {"label":"Art. 1 § 117","id":"NOR12043147","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 117","id":"NOR12057321","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 § 117. (1) In der Vorladung des Beschuldigten und in der Aufforderung zur schriftlichen Rechtfertigung sind die zur Last gelegte Tat sowie die in Betracht kommende Strafbestimmung zu bezeichnen. Der Beschuldigte ist auch aufzufordern, die seiner Verteidigung dienlichen Beweismittel mitzubringen oder der Behörde so rechtzeitig anzuzeigen, daß sie zur Vernehmung noch herbeigeschafft werden können.
-(2) Ein Beschuldigter, der einer Vorladung, mit der sein persönliches Erscheinen ausdrücklich gefordert wurde, nicht entsprochen hat, ohne durch Krankheit, Gebrechlichkeit oder ein sonstiges begründetes Hindernis vom Erscheinen abgehalten zu sein, kann, wenn dies zur Feststellung des maßgebenden Sachverhaltes (§ 115) geboten ist, auf Grund einer schriftlichen Anordnung der Finanzstrafbehörde erster Instanz durch die im § 89 Abs. 2 genannten Organe zwangsweise vorgeführt werden, wenn dies in der Vorladung angedroht war. Die Sicherheitsdienststellen haben den Vorführungsersuchen der Finanzstrafbehörde zu entsprechen.
+(2) Ein Beschuldigter, der einer Vorladung, mit der sein persönliches Erscheinen ausdrücklich gefordert wurde, nicht entsprochen hat, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis vom Erscheinen abgehalten zu sein, kann, wenn dies zur Feststellung des maßgebenden Sachverhaltes (§ 115) geboten ist, auf Grund einer schriftlichen Anordnung der Finanzstrafbehörde erster Instanz durch die im § 89 Abs. 2 genannten Organe zwangsweise vorgeführt werden, wenn dies in der Vorladung angedroht war. Die Sicherheitsdienststellen haben den Vorführungsersuchen der Finanzstrafbehörde zu entsprechen.
 
 ## Art. 1 § 118
 <!-- {"label":"Art. 1 § 118","id":"NOR12043148","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1114,14 +1114,14 @@ B. Mündliche Verhandlung; Beschlußfassung der Spruchsenate.
 (3) Die mündliche Verhandlung unterbleibt, wenn der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten auf die Durchführung einer solchen verzichtet haben. Von der Durchführung einer mündlichen Verhandlung kann abgesehen werden, wenn das Verfahren einzustellen ist.
 
 ## Art. 1 § 126
-<!-- {"label":"Art. 1 § 126","id":"NOR12043156","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 126","id":"NOR12057322","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
-§ 126. Kommt der Beschuldigte oder ein Nebenbeteiligter einer Vorladung zu einer gemäß § 125 anberaumten mündlichen Verhandlung oder einer sonstigen amtlichen Aufforderung nicht nach, ohne durch Krankheit, Gebrechlichkeit oder ein sonstiges begründetes Hindernis abgehalten zu sein, so hindert dies nicht die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses auf Grund der Verfahrensergebnisse. Der Beschuldigte kann jedoch unter den Voraussetzungen des § 117 Abs. 2 vorgeführt werden, wobei die Unterstützung durch die Organe des öffentlichen Sicherheitsdienstes in Anspruch genommen werden kann.
+§ 126. Kommt der Beschuldigte oder ein Nebenbeteiligter einer Vorladung zu einer gemäß § 125 anberaumten mündlichen Verhandlung oder einer sonstigen amtlichen Aufforderung nicht nach, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis abgehalten zu sein, so hindert dies nicht die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses auf Grund der Verfahrensergebnisse. Der Beschuldigte kann jedoch unter den Voraussetzungen des § 117 Abs. 2 vorgeführt werden, wobei die Unterstützung durch die Organe des öffentlichen Sicherheitsdienstes in Anspruch genommen werden kann.
 
 ## Art. 1 § 127
-<!-- {"label":"Art. 1 § 127","id":"NOR12043157","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 127","id":"NOR12057323","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
-§ 127. (1) Die mündliche Verhandlung wird vom Vorsitzenden des Spruchsenates, in den Fällen des § 125 Abs. 2 von einem Einzelbeamten der Finanzstrafbehörde erster Instanz geleitet (Verhandlungsleiter). Der mündlichen Verhandlung ist ein Schriftführer und, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig ist, ein Dolmetscher beizuziehen. Der Verhandlungsleiter kann, wenn er es für notwendig erachtet, die mündliche Verhandlung vertagen.
+§ 127. (1) Die mündliche Verhandlung wird vom Vorsitzenden des Spruchsenates, in den Fällen des § 125 Abs. 2 von einem Einzelbeamten der Finanzstrafbehörde erster Instanz geleitet (Verhandlungsleiter). Der mündlichen Verhandlung ist ein Schriftführer und, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert ist, ein Dolmetscher beizuziehen. Der Verhandlungsleiter kann, wenn er es für notwendig erachtet, die mündliche Verhandlung vertagen.
 (2) Die mündliche Verhandlung vor dem Spruchsenat ist öffentlich.
 Die Öffentlichkeit ist auszuschließen:
 - a) wenn der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten es übereinstimmend verlangen;
@@ -1599,7 +1599,7 @@ Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).
 § 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 19. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen des Jugendgerichtsgesetzes 1988 über den Jugendstrafvollzug sinngemäß.
 
 ## Art. 1 § 185
-<!-- {"label":"Art. 1 § 185","id":"NOR12052696","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"Art. 1 § 185","id":"NOR12057324","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 XI. Hauptstück.
 Kosten des Strafverfahrens und des Strafvollzuges.
@@ -1608,10 +1608,11 @@ Kosten des Strafverfahrens und des Strafvollzuges.
 - b) die der Finanzstrafbehörde erwachsenen Barauslagen für Beweisaufnahmen und andere Verfahrensmaßnahmen, soweit sie nicht gemäß § 105 einem säumigen Zeugen aufzuerlegen sind; bei einer Mehrheit von Bestraften sind diese Barauslagen nach dem Verhältnis der verhängten Geldstrafen aufzuteilen;
 - c) die Barauslagen für die Beförderung und Aufbewahrung von beschlagnahmten Gegenständen, für die Beförderung und Bewachung von Personen sowie die Kosten der vorläufigen Verwahrung und der Untersuchungshaft;
 - d) die Kosten des Strafvollzuges.
-Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie den Pauschalkostenbeitrag übersteigen. Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Beschuldigte der Verhandlungssprache nicht hinreichend kundig war.
+Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie den Pauschalkostenbeitrag übersteigen. Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Beschuldigte der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert war.
 (2) Nebenbeteiligte, die von Feststellungen der im § 138 Abs. 2 lit. f bis h bezeichneten Art betroffen werden, haben folgende durch sie veranlaßte Kosten zu ersetzen:
 - a) die der Finanzstrafbehörde erwachsenen Barauslagen für Beweisaufnahmen und andere Verfahrensmaßnahmen, soweit sie nicht gemäß § 105 einem säumigen Zeugen aufzuerlegen sind;
 - b) Barauslagen für die Beförderung und Aufbewahrung von beschlagnahmten Gegenständen.
+Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Nebenbeteiligte der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert war.
 (3) Die im Abs. 1 lit. a bis c und im Abs. 2 bezeichneten Kosten sind, wenn möglich, in der Strafentscheidung festzusetzen. Stehen Kosten nach Abs. 1 lit. b und c und nach Abs. 2 im Zeitpunkt dieser Entscheidung noch nicht fest, so sind sie in einem gesonderten Bescheid vorzuschreiben; in einer Beschwerde gegen diesen Bescheid kann nur die ziffernmäßige Höhe des auferlegten Kostenersatzes angefochten werden.
 (4) Die in den Abs. 1 und 2 bezeichneten Kosten, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe (Ersatzfreiheitsstrafe), werden mit Ablauf eines Monats nach Rechtskraft der Entscheidung, mit der die Kosten festgesetzt wurden, fällig; § 171 Abs. 1 Satz 2 gilt entsprechend.
 (5) Die Einhebung, Sicherung und Einbringung der Kosten, ausgenommen jener für den Vollzug einer Freiheitsstrafe (Ersatzfreiheitsstrafe), obliegt den Finanzstrafbehörden erster Instanz. Hiebei gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bundesabgabenordnung und die Abgabenexekutionsordnung sinngemäß. § 172 Abs. 2 gilt entsprechend.

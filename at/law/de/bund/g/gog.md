@@ -815,7 +815,7 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12017534","since":"1999-05-12","amended_by":"BGBl. I Nr. 76/1999"} -->
+<!-- {"label":"§ 98","id":"NOR12160102","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -824,6 +824,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (4) § 89i in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Mai 1996 in Kraft.
 (5) Die §§ 26 Abs. 2, 26a, 30 und 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 treten mit 1. Jänner 1999 in Kraft.
 (6) Die §§ 26 Abs. 6 und 32 Abs. 5 in der Fassung BGBl. I Nr. 56/1999 sind erstmals auf das mit 1. Februar 2000 beginnende Geschäftsverteilungsjahr anzuwenden.
+(7) § 79a tritt mit 1. August 1999 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
