@@ -105,6 +105,12 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 
 § 31h. Wer Gutscheine gemäß § 31b vorsätzlich oder grob fahrlässig mißbräuchlich verwendet, verfälscht oder nachmacht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12095429","since":"1974-01-01","amended_by":"BGBl. Nr. 27/1974"} -->
+
+§ 38. (1) Wer Geburtenbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 5000 S zu bestrafen. Der Versuch ist strafbar.
+(2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095444","since":"1968-01-01"} -->
 
