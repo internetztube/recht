@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40033665","since":"2002-08-01","amended_by":"BGBl. II Nr. 307/2002"} -->
+<!-- {"label":"Anl. 1","id":"NOR40040998","since":"2003-05-21","amended_by":"BGBl. II Nr. 247/2003"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -779,6 +779,8 @@ Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können,
   - c) nicht schaltermäßiger Geld- und Devisenhandel;
   - d) Wertpapier- und Derivatehandel;
   - e) Anbieten und Durchführen von Tätigkeiten im Rahmen der Leitung und Verwaltung von Börsen, die im Zusammenhang mit dem Wertpapier- und Derivatehandel erforderlich sind.
+- 25. Betrieb eines Call-Shops
+Geschäftsvermittlung in Form der Vermittlung von Internet- und Telekommunikationsdienstleistungen mit zugehöriger Beratung und Betreuung zwischen befugten Betreibern und Kunden.
 XVII. Handel
 - 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
 - 1a. Inventurarbeiten an Samstagen
