@@ -13,7 +13,7 @@ language_status: "official"
 # Richter- und Staatsanwaltschaftsdienstgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12094553","since":"1962-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR12103627","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 1. TEIL.
 Dienstrecht.
@@ -22,21 +22,29 @@ Richterlicher Vorbereitungsdienst. Begründung und Auflösung des
 Dienstverhältnisses.
 Aufnahme in das Dienstverhältnis.
 § 1. (1) Die Aufnahme in den richterlichen Vorbereitungsdienst erfolgt durch Ernennung zum Richteramtsanwärter.
-(2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für den Oberlandesgerichtssprengel zu ernennen.
+(2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12094554","since":"1962-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR12103629","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Aufnahmeerfordernisse.
-§ 2. Zum Richteramtsanwärter darf nur ein österreichischer Staatsbürger von ehrenhaftem Vorleben ernannt werden, dessen Handlungsfähigkeit nicht beschränkt ist, der die körperliche und geistige Eignung für den Richterberuf besitzt und die in der juristischen Studien- und Staatsprüfungsordnung vorgesehenen Staatsprüfungen mit Erfolg abgelegt hat.
+§ 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
+- 1. die österreichische Staatsbürgerschaft;
+- 2. die volle Handlungsfähigkeit;
+- 3. die persönliche, körperliche und fachliche Eignung für den Richterberuf;
+  - 4. a) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
+  - b) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
+und
+- 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von neun Monaten.
+(2) Vom Erfordernis einer Gerichtspraxis kann bei einem Aufnahmewerber, der als Rechtspfleger tätig war, teilweise abgesehen werden. Das Ausmaß der Nachsicht hat sich nach dem Verwendungserfolg, dem Arbeitsgebiet und der Dauer der bisherigen Rechtspflegertätigkeit zu richten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12094555","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+<!-- {"label":"§ 3","id":"NOR12103631","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Provisorisches Dienstverhältnis. Definitivstellung.
-§ 3. (1) Das Dienstverhältnis ist zunächst provisorisch und wird nach vierjähriger Dauer und bestandener Richteramtsprüfung auf Ansuchen des Richteramtsanwärters definitiv.
-(2) In die provisorische Dienstzeit können die für die Festsetzung des Vorrückungsstichtages berücksichtigten Zeiten ganz oder zum Teil eingerechnet werden. Bei der Einrechnung ist auf die bisherige Berufslaufbahn im Hinblick auf die künftige Verwendung des Richteramtsanwärters Bedacht zu nehmen.
-(3) Während eines Disziplinarverfahrens und vor Ablauf von drei Monaten nach rechtskräftigem Abschluß desselben kann das provisorische Dienstverhältnis des Richteramtsanwärters nicht definitiv werden. Ist das Disziplinarverfahren durch Einstellung oder Freispruch beendet worden, so kann die Definitivstellung mit Wirkung auf einen Zeitpunkt vorgenommen werden, zudem sie ohne das Disziplinarverfahren möglich gewesen wäre.
+Aufnahmeverfahren
+§ 3. (1) Der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen. Der Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung des Aufnahmewerbers beauftragt gewesenen Richter und der Leiter der Übungskurse für Rechtspraktikanten zugrunde zu legen. Hat der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die hierüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich der Präsident des Oberlandesgerichtes persönlich oder durch beauftragte Richter in einem Gespräch mit dem Aufnahmewerber von dessen Eignung zu vergewissern und sich einen Eindruck über die Gesamtpersönlichkeit zu verschaffen.
+(2) Der Präsident des Oberlandesgerichtes hat nach Maßgabe der zur Verfügung stehenden Planstellen dem Bundesminister für Justiz Aufnahmewerber zur Ernennung vorzuschlagen. Der Vorschlag ist zu begründen und samt den Aufnahmegesuchen und den Nachweisen über die Aufnahmeerfordernisse vorzulegen.
+(3) Unter mehreren Aufnahmewerbern ist denjenigen der Vorzug zu geben, bei denen nach Abwägung der sich aus § 54 Abs. 1 ergebenden Eignungskriterien die Eignung für den Richterberuf in höherem Maße gegeben ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12094556","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -52,22 +60,23 @@ Pflichtenangelobung des Richteramtsanwärters.
 Ich gelobe, daß ich die Verfassung und die Gesetze der Republik Österreich unverbrüchlich beachten und meine ganze Kraft in den Dienst der Republik Österreich stellen werde.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12094558","since":"1962-05-01"} -->
+<!-- {"label":"§ 6","id":"NOR12103633","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Versetzung des Richteramtsanwärters.
-§ 6. Der Richteramtsanwärter kann im dienstlichen Interesse von Amts wegen in einen anderen Oberlandesgerichtssprengel versetzt werden; hiebei ist ihm unter Wahrung der dienstlichen Interessen und mit tunlicher Berücksichtigung seiner persönlichen Verhältnisse eine angemessene Übersiedlungsfrist zu gewähren.
+**Dienstzeit**
+§ 6. Die dienstliche Anwesenheit des Richteramtsanwärters hat sich nach den Erfordernissen der Ausbildung zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12094559","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+<!-- {"label":"§ 7","id":"NOR12103635","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Auflösung des Dienstverhältnisses.
-§ 7. (1) Das provisorische Dienstverhältnis kann vom Präsidenten des Oberlandesgerichtes durch schriftliche Kündigung zum Ende jedes Kalendermonates gelöst werden. Die Kündigungsfrist beträgt während der ersten sechs Monate des Dienstverhältnisses einen Monat, nach Ablauf von sechs Monaten zwei Monate und nach Vollendung des zweiten Dienstjahres drei Monate. Die Kündigung ist nur mit Angabe eines Grundes möglich.
-(2) Die Gründe zur Auflösung des Dienstverhältnisses sind:
-- 1. Nichtablegung der Richteramtsprüfung innerhalb eines Jahres nach Beendigung des Ausbildungsdienstes oder Nichtbestehen der wiederholten Richteramtsprüfung;
-- 2. Mangel der körperlichen oder geistigen Eignung;
-- 3. unbefriedigender Arbeitserfolg;
-- 4. pflichtwidriges Verhalten im oder außer Dienst;
-- 5. Bedarfsmangel.
+Kündigung des Dienstverhältnisses.
+§ 7. (1) Das Dienstverhältnis kann vom Präsidenten des Oberlandesgerichtes mit Bescheid zum Ende jedes Kalendermonates gekündigt werden. Die Kündigungsfrist beträgt während des ersten halben Jahres des richterlichen Vorbereitungsdienstes ein Monat, danach zwei Monate und nach dem zweiten Jahr des richterlichen Vorbereitungsdienstes drei Monate. Bei der Berechnung der Dauer des richterlichen Vorbereitungsdienstes ist § 13 sinngemäß anzuwenden.
+(2) Kündigungsgründe sind:
+- 1. Mangel oder Wegfall eines Aufnahmeerfordernisses;
+- 2. Nichtablegung der Richteramtsprüfung innerhalb eines halben Jahres oder Nichtbestehen der wiederholten Richteramtsprüfung innerhalb eines Jahres nach Beendigung des vierjährigen Ausbildungsdienstes;
+- 3. Nichtaufnahme in drei Besetzungsvorschläge für Planstellen eines Richters des Bezirksgerichtes bei aufrechter Bewerbung trotz zahlenmäßiger Nichtausschöpfung der Besetzungsvorschläge;
+- 4. Nichtbewerbung nach Erfüllung der Ernennungserfordernisse um zwei verschiedene Planstellen eines Richters des Bezirksgerichtes trotz jeweiliger nachweislicher Aufforderung durch den Präsidenten des Oberlandesgerichtes;
+- 5. unbefriedigender Arbeitserfolg;
+- 6. pflichtwidriges Verhalten im oder außer Dienst.
 (3) Die Kündigung wegen pflichtwidrigen Verhaltens ist während eines Disziplinarverfahrens über dieses Verhalten unzulässig. Die Kündigung ist auch unzulässig, wenn das pflichtwidrige Verhalten Gegenstand eines Disziplinarverfahrens gewesen ist, das durch Einstellung oder Freispruch geendet hat.
 
 ## § 8
@@ -77,21 +86,31 @@ Dienstentlassung infolge Verurteilung.
 § 8. Wird der Richteramtsanwärter zu einer Strafe verurteilt, die den Verlust des Amtes kraft Gesetzes nach sich zieht, so ist vom Präsidenten des Oberlandesgerichtes die Dienstentlassung zu vollziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12094561","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+<!-- {"label":"§ 9","id":"NOR12103636","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 II. ABSCHNITT.
 Ausbildung des Richteramtsanwärters.
-Dauer des Ausbildungsdienstes.
-§ 9. (1) Der Richteramtsprüfung hat ein dreijähriger Ausbildungsdienst voranzugehen, der beim Bezirksgericht, beim Gerichtshof erster Instanz und bei der Staatsanwaltschaft bei einem Gerichtshof erster Instanz zu leisten ist.
-(2) Ein Teil des Ausbildungsdienstes kann beim Obersten Gerichtshof, beim Oberlandesgericht, beim Arbeitsgericht, bei einer Anstalt zum Vollzug von Freiheitsstrafen und bei der Finanzprokuratur geleistet werden.
-(3) Die Dienstleistung beim Bezirksgericht und beim Gerichtshof erster Instanz hat mindestens je ein Jahr zu dauern; jede andere der genannten Dienstleistungen darf die Dauer von sechs Monaten nicht überschreiten.
+Dauer und Ablauf des Ausbildungsdienstes
+§ 9. (1) Der Ausbildungsdienst dauert vier Jahre; wird die Richteramtsprüfung nicht innerhalb dieses Zeitraumes erfolgreich abgelegt, verlängert sich der Ausbildungsdienst bis zur erfolgreichen Ablegung der Richteramtsprüfung.
+(2) Der Ausbildungsdienst ist beim Bezirksgericht, beim Gerichtshof erster Instanz, bei einer Staatsanwaltschaft, bei einer Anstalt zum Vollzug von Freiheitsstrafen oder vorbeugenden Maßnahmen sowie bei einem Rechtsanwalt oder bei einem Notar oder bei der Finanzprokuratur zu leisten.
+(3) Ein Teil des Ausbildungsdienstes kann beim Oberlandesgericht, beim Obersten Gerichtshof, beim Bundesministerium für Justiz und bei einer Dienststelle für Bewährungshilfe (§ 24 Abs. 2 des Bewährungshilfegesetzes 1969, BGBl. Nr. 146) geleistet werden.
+(4) Der Ausbildungsdienst beim Bezirksgericht und beim Gerichtshof erster Instanz hat mindestens je ein Jahr, der Ausbildungsdienst bei der Staatsanwaltschaft und beim Rechtsanwalt (oder beim Notar oder bei der Finanzprokuratur) mindestens je fünf Monate und der Ausbildungsdienst bei einer Anstalt zum Vollzug von Freiheitsstrafen oder vorbeugenden Maßnahmen mindestens drei Wochen zu dauern. Der Ausbildungsdienst beim Oberlandesgericht, beim Obersten Gerichtshof und beim Bundesministerium für Justiz darf jeweils die Dauer von sechs Monaten, der Ausbildungsdienst bei einer Dienststelle für Bewährungshilfe die Dauer von vier Wochen nicht überschreiten.
+(5) Der Präsident des Oberlandesgerichtes hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen dem Richteramtsanwärter Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit des Richters oder des Staatsanwaltes von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter dieser Dienststellen, zu veranstalten.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR12103638","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+
+Ausbildung beim Notar.
+§ 9b. (1) Auf die Ausbildung des Richteramtsanwärters beim Notar ist § 9a mit Ausnahme des Abs. 6 mit der Maßgabe anzuwenden, daß an die Stelle des Ausschusses der Rechtsanwaltskammer die Notariatskammer tritt.
+(2) § 118 Abs. 1 der Notariatsordnung, RGBl. Nr. 75/1871, ist sinngemäß anzuwenden. Geschäfte, der im § 118 Abs. 2 der Notariatsordnung aufgezählten Art können dem Richteramtsanwärter nicht aufgetragen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12094562","since":"1962-05-01"} -->
+<!-- {"label":"§ 10","id":"NOR12103639","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Gestaltung des Ausbildungsdienstes.
-§ 10. (1) Der Ausbildungsdienst ist so einzurichten, daß der Richteramtsanwärter in sämtlichen Geschäftszweigen des gerichtlichen und des staatsanwaltschaftlichen Dienstes einschließlich des Dienstes in der Geschäftsstelle unterwiesen wird und die zur selbständigen Ausübung des Amtes eines Richters oder Staatsanwaltes erforderlichen Kenntnisse und Fähigkeiten erwerben kann. Der Richteramtsanwärter ist soviel als möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit in Zivil- und in Strafsachen heranzuziehen. Er ist auch als Schriftführer zu beschäftigen, jedoch nur insoweit, als dies mit dem Zweck der Ausbildung vereinbar ist.
-(2) Bei der Gestaltung des Ausbildungsdienstes ist darauf Bedacht zu nehmen, daß dem Richteramtsanwärter zum Studium für die Richteramtsprüfung und seine wissenschaftliche Fortbildung genügend Zeit frei bleibt.
+**Gestaltung des Ausbildungsdienstes**
+§ 10. (1) Der Ausbildungsdienst ist so einzurichten, daß der Richteramtsanwärter in sämtlichen Geschäftszweigen des gerichtlichen und des staatsanwaltschaftlichen Dienstes einschließlich der Justizverwaltungssachen und des Dienstes in der Geschäftsstelle unterwiesen wird und die zur selbständigen Ausübung des Amtes eines Richters oder Staatsanwaltes erforderlichen Kenntnisse und Fähigkeiten erwerben kann. Es ist ihm Gelegenheit zu geben, unter Aufsicht des Richters Vernehmungen durchzuführen, bei mündlichen Streitverhandlungen und Hauptverhandlungen jedoch nur dann, wenn nicht vor einem Senat verhandelt wird und der Richter anwesend ist. Der Richteramtsanwärter ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit in Zivil- und in Strafsachen heranzuziehen. Er ist auch als Schriftführer zu beschäftigen, jedoch nur insoweit, als dies mit dem Zweck der Ausbildung vereinbar ist.
+(2) Während der Ausbildung bei der Finanzprokuratur, beim Rechtsanwalt und beim Notar ist dem Richteramtsanwärter Gelegenheit zu geben, vornehmlich die Entwicklung und Durchführung der Rechtssachen vom Standpunkt der Parteien kennenzulernen. Zu diesem Zweck ist er, soweit dies die Umstände gestatten, der Aufnahme von Informationen zuzuziehen oder mit der selbständigen Aufnahme von Informationen zu betrauen. Er ist zur Verfassung von Parteieingaben, insbesondere zur Verfassung von Schriftsätzen in Justizsachen, und, soweit dies gesetzlich zulässig ist, zur Vertretung bei Verhandlungen heranzuziehen.
+(3) Bei der Gestaltung des Ausbildungsdienstes ist darauf Bedacht zu nehmen, daß dem Richteramtsanwärter zum Studium für die Richteramtsprüfung und seine wissenschaftliche Fortbildung genügend Zeit frei bleibt.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12094563","since":"1962-05-01"} -->
@@ -100,82 +119,88 @@ Leitung des Ausbildungsdienstes.
 § 11. Der Präsident des Oberlandesgerichtes hat den Ausbildungsdienst zu leiten und die Verwendung des Richteramtsanwärters zu bestimmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12094564","since":"1962-05-01"} -->
+<!-- {"label":"§ 12","id":"NOR12103640","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Beurteilung der Ausbildung.
-§ 12. Jeder mit der Ausbildung des Richteramtsanwärters betraute Richter oder Beamte hat dessen Leistungen, Ausbildungsstand und Eignung für den Richterberuf schriftlich zu beurteilen. Nach Ablauf der Verwendung des Richteramtsanwärters bei einer Behörde hat deren Vorstand diese Beurteilungen unter Anschluß seiner Stellungnahme dem Präsidenten des Oberlandesgerichtes zu übersenden.
+**Beurteilung des Ausbildungsstandes**
+§ 12. (1) Jeder mit der Ausbildung des Richteramtsanwärters betraute Richter, Staatsanwalt oder Beamte hat dessen Leistungen, Ausbildungsstand und Eignung für den Richterberuf nach den im § 54 Abs. 1 genannten Erfordernissen schriftlich zu beurteilen. Der Leiter der Dienststelle hat diese Beurteilung unter Anschluß seiner Stellungnahme dem Präsidenten des Oberlandesgerichtes im Dienstweg vorzulegen.
+(2) Der Präsident des Oberlandesgerichtes soll dem Richteramtsanwärter insoweit mündlich Auskunft über den wesentlichen Inhalt der Beurteilung geben, als dadurch eine Steigerung der Leistungen des Richteramtsanwärters zu erwarten ist. Auf Ersuchen des Richteramtsanwärters ist diese Auskunft jedenfalls zu erteilen.
+(3) Abs. 1 ist von der Finanzprokuratur, vom Rechtsanwalt und vom Notar mit der Maßgabe anzuwenden, daß die Gebiete, auf denen der Richteramtsanwärter verwendet wurde, in einer Verwendungsbestätigung kurz anzuführen sind und eine Beurteilung der Eignung für den Richterberuf zu unterbleiben hat. Die Vorlage der Verwendungsbestätigung hat unmittelbar an den Präsidenten des Oberlandesgerichtes zu erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12094565","since":"1962-05-01"} -->
+<!-- {"label":"§ 13","id":"NOR12103641","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Nichteinrechnung in den Ausbildungsdienst.
-§ 13. Die Zeit, während der der Richteramtsanwärter wegen Krankheit, Sonderurlaubes oder Wehrdienstes dem Ausbildungsdienst entzogen ist, wird, soweit sie jährlich zusammen sechs Wochen überschreitet, in die vorgeschriebene Dauer des Ausbildungsdienstes nicht eingerechnet.
+Dienstabwesenheit.
+§ 13. Die Zeit, während der der Richteramtsanwärter aus anderen Gründen als wegen Erholungs- und Prüfungsurlaubes vom Dienst abwesend ist, ist bei der Berechnung der Dauer des Ausbildungsdienstes nicht zu berücksichtigen, soweit sie während eines Ausbildungsjahres insgesamt 30 Arbeitstage überschreitet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12094566","since":"1962-05-01"} -->
+<!-- {"label":"§ 14","id":"NOR12103642","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Übungskurse zur Ausbildung.
 § 14. (1) Beim Oberlandesgericht, erforderlichenfalls auch beim Gerichtshof erster Instanz sind Übungskurse zur Ausbildung der Richteramtsanwärter einzurichten.
 (2) Die Übungskurse sollen den Richteramtsanwärter in Stand setzen, seine Rechtskenntnisse praktisch zu verwerten, seine Fähigkeit, Rechtsfälle mündlich und schriftlich darzustellen und zu entscheiden, fördern und sein Verständnis für die gesellschaftlichen und wirtschaftlichen Zusammenhänge und ihre Bedeutung für die Rechtsanwendung wecken.
-(3) Der Richteramtsanwärter soll auch die für den Richter unerläßlichen Kenntnisse auf dem Gebiete der Kriminologie, des Strafvollzuges sowie auf kulturellem und wirtschaftlichem Gebiet erwerben. Zu diesem Zwecke sind besondere Kurse und Übungen abzuhalten.
+(3) Dem Richteramtsanwärter ist im Rahmen von Kursen, Seminaren, Exkursionen und Übungen Gelegenheit zu geben, auch die für den Richter unerläßlichen Kenntnisse auf den Gebieten der Kriminologie, der Rede-, Gesprächs- und Verhandlungstechnik, der Vernehmungstaktik, der Soziologie, der forensischen Medizin, der Psychologie, der Psychiatrie und der automationsunterstützten Datenverarbeitung sowie auf kulturellem, technischem, volkswirtschaftlichem und betriebswirtschaftlichem Gebiet zu erwerben.
+(4) Soweit es mit dem Ausbildungszweck und den dienstlichen Interessen vereinbar ist, ist dem Richteramtsanwärter auch Gelegenheit zu geben, an Aus- und Fortbildungsveranstaltungen anderer Behörden, Anstalten und Organisationen teilzunehmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12094567","since":"1962-05-01"} -->
+<!-- {"label":"§ 15","id":"NOR12103643","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Einrechnung in den Ausbildungsdienst.
-§ 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist.
+§ 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist. Im Einrechnungsbescheid ist festzustellen, ob, welche und in welchem Umfang im § 9 Abs. 2 aufgezählte Ausbildungsstationen ersetzt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12094568","since":"1962-05-01"} -->
+<!-- {"label":"§ 16","id":"NOR12103644","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Richteramtsprüfung.
 § 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
 (2) Die Richteramtsprüfung ist schriftlich und mündlich abzulegen. Sie hat mit der schriftlichen Prüfung zu beginnen.
-(3) Gegenstand der schriftlichen Prüfung sind zwei an Hand von Gerichtsakten unter Aufsicht zu verfassende Klausurarbeiten über je ein Thema aus dem Zivil- und dem Strafrecht. Diese Arbeiten sind an zwei verschiedenen Tagen innerhalb eines Zeitraumes von längstens je zehn Stunden anzufertigen. Dem Kandidaten ist die Benützung der Gesetzesausgaben und der literarischen Behelfe gestattet; ausgenommen sind die Sammlungen von Entscheidungen, Sammlungen von Musterbeispielen und Formularbücher.
-(4) Gegenstand der mündlichen Prüfung sind:
-- 1. das Privatrecht;
-- 2. das Handels-, Wechsel- und Scheckrecht;
-- 3. das zivilgerichtliche Verfahren;
-- 4. das Strafrecht und das Strafverfahrensrecht einschließlich des Strafvollzugsrechtes;
+(3) Gegenstand der schriftlichen Prüfung sind zwei an Hand von Gerichtsakten unter Aufsicht zu verfassende Klausurarbeiten über je ein Thema aus dem Zivilrecht und dem Strafrecht. Diese Arbeiten sind an zwei verschiedenen Tagen innerhalb eines Zeitraumes von längstens je zehn Stunden anzufertigen. Dem Kandidaten ist die Benützung der Gesetzesausgaben und der literarischen Behelfe gestattet; ausgenommen sind Sammlungen von Musterbeispielen und Formularbücher.
+(4) Gegenstände der mündlichen Prüfung sind:
+- 1. das Bürgerliche Recht einschließlich des Internationalen Privatrechtes sowie das Arbeits- und Sozialrecht;
+- 2. das Handels-, Wechsel- und Scheckrecht, das Immaterialgüterrecht sowie der gewerbliche Rechtsschutz;
+- 3. das zivilgerichtliche Verfahren einschließlich des Konkurs-, Ausgleichs- und Anfechtungsrechtes;
+- 4. das Strafrecht und das Strafverfahrensrecht einschließlich des Strafvollzugsrechtes sowie der Grundzüge der Kriminologie;
 - 5. die Verfassung und die innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz;
-- 6. die Grundzüge des Verfassungs-, Verwaltungs- und des Finanzrechtes sowie des Dienstrechtes der öffentlich-rechtlichen Bediensteten des Bundes.
+- 6. das Verfassungsrecht, die Verfassungs- und die Verwaltungsgerichtsbarkeit sowie die Grundzüge des Verwaltungs- und des Finanzrechtes;
+- 7. das Dienstrecht der Richter unter Berücksichtigung der Grundzüge des Dienstrechtes der anderen Bundesbediensteten;
+- 8. Verfahrensleitung und Verhandlungsführung durch den Richter sowie Gestaltung richterlicher Entscheidungen.
 (5) Die mündliche Prüfung ist nicht öffentlich und soll mindestens zwei Stunden dauern. Die gleichzeitige Vornahme der Prüfung ist nur mit zwei Kandidaten zulässig; in diesem Falle soll die Prüfung mindestens drei Stunden dauern.
+(6) Hat der Kandidat das Doktorat der Rechtswissenschaften nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Prüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12094569","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 17","id":"NOR12103645","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Richteramtspüfungskommission.
-§ 17. Zur Vornahme der Richteramtsprüfung ist vom Bundesministerium für Justiz bei jedem Oberlandesgericht eine Prüfungskommission für die Dauer von jeweils drei Jahren zu bilden und erforderlichenfalls in der Zwischenzeit zu ergänzen. Zu Prüfungskommissären sind der Präsident und der Vizepräsident des Oberlandesgerichtes und eine angemessene Anzahl von Richtern, Staatsanwälten, Rechtsanwälten und, falls sich am Sitze des Oberlandesgerichtes eine Universität befindet, auch ordentliche und außerordentliche Professoren der rechtswissenschaftlichen Fakultät, die für die im § 16 Abs. 4 Z. 1 bis 4 angeführten Fächer ernannt sind und sich zur Vornahme von Richteramtsprüfungen bereit erklären, zu bestellen. Außerdem kann das Bundesministerium für Justiz auch andere geeignete rechtskundige Personen, die sich hiefür bereit erklären, zu Mitgliedern einer oder mehrerer Prüfungskommissionen bestellen.
+Richteramtsprüfungskommission.
+§ 17. Bei jedem Oberlandesgericht besteht eine Richteramtsprüfungskommission. Prüfungskommissäre sind der Präsident, der Vizepräsident und die Senatspräsidenten des Oberlandesgerichtes sowie der Leiter der Oberstaatsanwaltschaft und dessen Erster Stellvertreter. Darüber hinaus ist für die Dauer von jeweils fünf Jahren, längstens jedoch für die Dauer ihres Aktivstandes, eine angemessene Anzahl von Prüfungskommissären zu bestellen, die entweder zum Richteramt befähigt sind (§ 26) oder die Voraussetzungen für eine Eintragung in die Liste der Rechtsanwälte erfüllen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12094570","since":"1962-05-01"} -->
+<!-- {"label":"§ 18","id":"NOR12103646","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Bestellung der Prüfungskommissäre.
-§ 18. (1) Der Präsident des Oberlandesgerichtes hat spätestens im November des letzten Jahres der Funktionsdauer der Prüfungskommission dem Bundesministerium für Justiz Vorschläge über die zu bestellenden Prüfungskommissäre zu erstatten. Hinsichtlich der Personen, die nicht dem Personalstand des Oberlandesgerichtes angehören, hat er das Einvernehmen mit ihrer Dienststelle zu pflegen.
-(2) Die am Sitze des Oberlandesgerichtes befindliche Rechtsanwaltskammer hat bis Mitte November des letzten Jahres der Funktionsdauer der Prüfungskommission dem Präsidenten des Oberlandesgerichtes Rechtsanwälte ihres Sprengels in der von ihm anzugebenden Anzahl zur Bestellung als Prüfungskommissäre namhaft zu machen. Nach Bedarf kann der Präsident des Oberlandesgerichtes auch eine nicht am Sitze des Oberlandesgerichtes befindliche Rechtsanwaltskammer auffordern, Rechtsanwälte ihres Sprengels zur Bestellung als Prüfungskommissäre vorzuschlagen.
+§ 18. (1) Der Präsident des Oberlandesgerichtes hat spätestens im November des letzten Jahres der Funktionsdauer der bestellten Prüfungskommissäre dem Bundesminister für Justiz Vorschläge über die neu zu bestellenden Prüfungskommissäre zu erstatten. Hinsichtlich der Personen, die nicht dem Personalstand des Oberlandesgerichtes angehören, hat er das Einvernehmen mit deren Dienstbehörde zu pflegen.
+(2) Die Rechtsanwaltskammern, die im Sprengel des Oberlandesgerichtes ihren Sitz haben, haben auf Aufforderung des Präsidenten des Oberlandesgerichtes fristgerecht Rechtsanwälte ihres Sprengels in der geforderten Anzahl zur Bestellung zu Prüfungskommissären namhaft zu machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12094571","since":"1962-05-01"} -->
+<!-- {"label":"§ 19","id":"NOR12103647","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Zusammensetzung der Prüfungskommission.
 § 19. (1) Die mündliche Richteramtsprüfung ist vor fünf Prüfungskommissären abzulegen; mindestens zwei müssen Richter, einer Rechtsanwalt sein. Von den Richtern muß einer Mitglied des Oberlandesgerichtes sein.
-(2) Der Präsident des Oberlandesgerichtes hat für die einzelne Richteramtsprüfung den Vorsitzenden und die anderen Prüfungskommissäre zu bestimmen. Er hat gleichzeitig jene Prüfungskommissäre zu bestimmen, die die schriftlichen Aufgaben zu stellen und zu begutachten haben.
-(3) Wer zu einem Kandidaten in einem der in § 34 angeführten Verhältnisse steht, kann nicht dessen Prüfungskommissär sein.
+(2) Der Präsident des Oberlandesgerichtes hat für die einzelne Richteramtsprüfung den Vorsitzenden und die anderen Prüfungskommissäre zu bestimmen. Die Auswahl und Begutachtung der schriftlichen Arbeiten hat er Prüfungskommissären zu übertragen, die Richter sind oder waren.
+(3) Wer zu einem Kandidaten in einem im § 34 angeführten Angehörigkeitsverhältnis steht oder diesen gemäß § 9a ausgebildet hat, kann nicht dessen Prüfungskommissär sein.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12094572","since":"1962-05-01"} -->
+<!-- {"label":"§ 20","id":"NOR12103648","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Ort und Zeit der Richteramtsprüfung.
-§ 20. (1) Die Richteramtsprüfung ist in der Regel bei dem Oberlandesgericht abzulegen, für dessen Sprengel der Richteramtsanwärter ernannt ist. Aus berücksichtigungswürdigen Gründen kann das Bundesministerium für Justiz die Ablegung der Richteramtsprüfung bei einem anderen Oberlandesgericht bewilligen.
-(2) Die Prüfungstermine sind vom Präsidenten des Oberlandesgerichtes nach Bedarf zu bestimmen.
+§ 20. (1) Die Richteramtsprüfung ist in der Regel bei dem Oberlandesgericht abzulegen, für dessen Sprengel der Richteramtsanwärter ernannt ist. Aus berücksichtigungswürdigen Gründen kann der Bundesminister für Justiz die Ablegung der Richteramtsprüfung bei einem anderen Oberlandesgericht bewilligen.
+(2) Die Richteramtsprüfung soll innerhalb der letzten vier Monate des Ausbildungsdienstes abgelegt werden; eine frühere Ablegung ist nicht zulässig. Die Prüfungstermine sind vom Präsidenten des Oberlandesgerichtes nach Bedarf zu bestimmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12094573","since":"1962-05-01"} -->
+<!-- {"label":"§ 21","id":"NOR12103649","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Zulassung zur Richteramtsprüfung. Prüfungsurlaub.
-§ 21. (1) Um die Zulassung zur Richteramtsprüfung kann der Richteramtsanwärter frühestens drei Monate vor Ablauf des Ausbildungsdienstes ansuchen. Über die Zulassung hat der Präsident des Oberlandesgerichtes zu entscheiden, für dessen Sprengel der Richteramtsanwärter ernannt ist.
-(2) Die Zulassung zur Richteramtsprüfung ist zu verweigern, wenn der Bewerber den Ausbildungsdienst nicht mit genügendem Erfolg geleistet hat oder bis zum Prüfungsbeginn nicht in der erforderlichen Dauer geleistet haben wird.
-(3) Der zur Richteramtsprüfung zugelassene Richteramtsanwärter hat Anspruch auf einen sechswöchigen Prüfungsurlaub. Der Prüfungsurlaub hat dem Prüfungsbeginn unmittelbar voranzugehen.
+Zulassung zur Richteramtsprüfung.
+Prüfungsurlaub.
+§ 21. (1) Der Richteramtsanwärter kann frühestens sechs Monate vor Ablauf des vierjährigen Ausbildungsdienstes um die Zulassung zur Richteramtsprüfung ansuchen. Über die Zulassung entscheidet der Präsident des Oberlandesgerichtes.
+(2) Der zur Richteramtsprüfung zugelassene Richteramtsanwärter hat Anspruch auf einen sechswöchigen Prüfungsurlaub. Der Präsident des Oberlandesgerichtes hat den Prüfungsurlaub so festzusetzen, daß er nach Wahl des Richteramtsanwärters entweder der schriftlichen oder der mündlichen Prüfung unmittelbar vorangeht.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12094574","since":"1962-05-01"} -->
@@ -193,17 +218,17 @@ Ergebnis der Richteramtsprüfung.
 (6) Das Prüfungsergebnis ist unmittelbar nach Beendigung der Prüfung vom Vorsitzenden mündlich zu verkünden. Der Präsident des Oberlandesgerichtes hat über das Prüfungsergebnis dem Kandidaten ein Zeugnis auszustellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12094575","since":"1962-05-01"} -->
+<!-- {"label":"§ 23","id":"NOR12103650","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Wiederholung der Richteramtsprüfung.
-§ 23. (1) Hat der Kandidat die Prüfung nicht bestanden, so hat die Prüfungskommission mit absoluter Stimmenmehrheit die Frist zu bestimmen, nach deren Ablauf die Prüfung wiederholt werden kann. Diese Frist ist mit mindestens sechs Monaten und höchstens einem Jahr festzusetzen und sowohl in der Niederschrift als auch im Zeugnis über das Prüfungsergebnis zu vermerken.
-(2) Die Richteramtsprüfung darf nur einmal wiederholt werden. § 21 Abs. 3 ist anzuwenden.
+§ 23. (1) Hat der Richteramtsanwärter die Prüfung nicht bestanden, kann er sie nach Ablauf von sechs Monaten wiederholen; eine zweite Wiederholung ist nicht zulässig.
+(2) Der Prüfungsurlaub steht auch für die zu wiederholende Richteramtsprüfung zu.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12094576","since":"1962-05-01"} -->
+<!-- {"label":"§ 24","id":"NOR12103651","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Gebührenfreiheit der Richteramtsprüfung.
-§ 24. Für die Richteramtsprüfung sind keine Gebühren zu entrichten.
+Verwendung nach bestandener Richteramtsprüfung.
+§ 24. Nach bestandener Richteramtsprüfung hat der Präsident des Oberlandesgerichtes die Verwendung des Richteramtsanwärters so zu bestimmen, daß dieser zu möglichst selbständiger Tätigkeit herangezogen wird; eine Verwendung bei der Finanzprokuratur, beim Rechtsanwalt oder beim Notar ist nicht mehr zulässig.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12094577","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -217,10 +242,10 @@ Erste und spätere Planstelle.
 (4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder eines Beschlusses nach § 90 dieses Bundesgesetzes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12094578","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
+<!-- {"label":"§ 26","id":"NOR12103652","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Ernennungserfordernisse.
-§ 26. (1) Zum Richter kann nur ernannt werden, wer die für den richterlichen Vorbereitungsdienst vorgesehenen Aufnahmeerfordernisse erfüllt, die Richteramtsprüfung bestanden und eine vierjährige Rechtspraxis im richterlichen Vorbereitungsdienst oder in einer der im § 15 genannten Verwendungen zurückgelegt hat. Bei der Berechnung der Dauer der Rechtspraxis im richterlichen Vorbereitungsdienst nach bestandener Richteramtsprüfung oder in einer der im § 15 genannten Verwendungen ist die Vorschrift des § 13 sinngemäß anzuwenden.
+§ 26. (1) Zum Richter kann nur ernannt werden, wer die für den richterlichen Vorbereitungsdienst vorgesehenen Aufnahmeerfordernisse erfüllt, die Richteramtsprüfung bestanden und eine insgesamt vierjährige Rechtspraxis im richterlichen Vorbereitungsdienst oder in einer der im § 15 genannten Verwendungen zurückgelegt hat. Bei der Berechnung der Dauer der Rechtspraxis in einer der im § 15 genannten Verwendungen ist § 13 sinngemäß anzuwenden.
 (2) Die ordentlichen Professoren der rechtswissenschaftlichen Fakultät einer inländischen Universität, die für die im § 16 Abs. 4 Z. 1 bis 4 angeführten Fächer ernannt sind, können auch ohne die Erfordernisse nach Abs. 1 zu Richtern ernannt werden.
 
 ## § 27
@@ -424,11 +449,11 @@ Standesausweis.
 (4) Nähere Bestimmungen über die Einrichtung des Standesausweises können durch Verordnung des Bundesministeriums für Justiz getroffen werden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12094603","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 51","id":"NOR12103653","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Dienstbeschreibung.
 § 51. (1) Der Richteramtsanwärter ist im ersten Viertel jedes Kalenderjahres für das abgelaufene Kalenderjahr zu beschreiben.
-(2) Die Richter der Gehaltsgruppe I sind im ersten Viertel des auf eine Ernennung folgenden zweiten Kalenderjahres für das zuletzt abgelaufene Kalenderjahr zu beschreiben. Außerdem sind sie für das Kalenderjahr zu beschreiben, in dem sie die Gehaltsstufe 7 erreicht haben. Die Richter des Oberlandesgerichtes sind ebenfalls im ersten Viertel des auf ihre Ernennung folgenden zweiten Kalenderjahres für das zuletzt abgelaufene Kalenderjahr zu beschreiben. Lautet seine Gesamtbeurteilung mindestens auf "gut", so gilt die für die Vorrückung in die Gehaltsstufe 8 erforderliche Durchschnittsleistung als erbracht.
+(2) Die Richter der Gehaltsgruppe I sind im ersten Viertel des auf eine Ernennung folgenden zweiten Kalenderjahres für das zuletzt abgelaufene Kalenderjahr zu beschreiben. Außerdem sind sie für das Kalenderjahr zu beschreiben, in dem sie die Gehaltsstufe 7 erreicht haben. Die Richter des Oberlandesgerichtes sind ebenfalls im ersten Viertel des auf ihre Ernennung folgenden zweiten Kalenderjahres für das zuletzt abgelaufene Kalenderjahr zu beschreiben.
 (3) Der Präsident des Gerichtshofes (der Vorsteher des Bezirksgerichtes) kann jederzeit die Dienstbeschreibung eines unterstellten Richters beantragen, wenn er der Meinung ist, daß sie zu einer von der letzten Gesamtbeurteilung abweichenden Gesamtbeurteilung führt. Sie ist zu beantragen, wenn es fraglich erscheint, ob die Gesamtbeurteilung noch als "gut" bezeichnet werden kann.
 (4) Der Richter ist auf seinen Antrag zu beschreiben, wenn er geltend macht, daß ihm eine bessere als die letzte Gesamtbeurteilung gebühre, und wenn seit dem letzten Kalenderjahr, auf das sich die Beurteilung erstreckt, mindestens ein Kalenderjahr abgelaufen ist.
 (5) Solange die Gesamtbeurteilung nicht mindestens auf "gut" lautet, ist der Richter für jedes Kalenderjahr zu beschreiben.
@@ -436,13 +461,15 @@ Dienstbeschreibung.
 (7) Von einer Dienstbeschreibung kann Abstand genommen werden, wenn sich die Dienstleistung des Richters ausschließlich aus nicht in seinem Verschulden gelegenen Gründen vorübergehend verschlechtert hat. In diesem Fall ist der Richter für jenes nächstfolgende Kalenderjahr zu beschreiben, in dem die Voraussetzungen für den Entfall der Dienstbeschreibung nicht gegeben sind, falls er für jenes Kalenderjahr nicht bereits nach Abs. 2 bis 5 zu beschreiben ist.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12094604","since":"1962-05-01"} -->
+<!-- {"label":"§ 52","id":"NOR12103654","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Zuständigkeit für die Dienstbeschreibung.
-§ 52. Für die Dienstbeschreibung ist zuständig:
-- 1. der Personalsenat des Gerichtshofes erster Instanz hinsichtlich der bei diesem Gerichtshof und den unterstellten Bezirksgerichten verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten, der Vizepräsidenten und der Senatsvorsitzenden;
-- 2. der Personalsenat des Oberlandesgerichtes hinsichtlich der von der Bestimmung des Punktes 1 ausgenommenen Richter und der beim Oberlandesgericht verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten und des Vizepräsidenten;
-- 3. der Personalsenat des Obersten Gerichtshofes hinsichtlich der von der Bestimmung des Punktes 2 ausgenommenen Richter und der beim Obersten Gerichtshof verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes.
+§ 52. (1) Für die Dienstbeschreibung der Richter ist zuständig:
+- 1. der Personalsenat des Gerichtshofes erster Instanz hinsichtlich der bei den unterstellten Bezirksgerichten und der beim Gerichtshof verwendeten Richter mit Ausnahme des Präsidenten und des (der) Vizepräsidenten;
+- 2. der Personalsenat des Oberlandesgerichtes hinsichtlich der Präsidenten und der Vizepräsidenten der Gerichtshöfe erster Instanz und der beim Oberlandesgericht verwendeten Richter mit Ausnahme des Präsidenten und des Vizepräsidenten;
+- 3. der Personalsenat des Obersten Gerichtshofes hinsichtlich der Präsidenten und der Vizepräsidenten der Oberlandesgerichte und der beim Obersten Gerichtshof verwendeten Richter mit Ausnahme des Präsidenten und der Vizepräsidenten.
+(2) Für diejenigen Richter, die bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte ausschließlich oder weit überwiegend in Strafsachen verwendet werden, ist abweichend vom Abs. 1 Z 1 der Personalsenat des jeweiligen Landesgerichtes für Strafsachen zuständig.
+(3) Für die Dienstbeschreibung der Richteramtsanwärter ist der Personalsenat desjenigen Gerichtshofes erster Instanz zuständig, in dessen Sprengel der Richteramtsanwärter im vorangegangenen Kalenderjahr am längsten verwendet worden ist.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12094605","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
@@ -454,17 +481,17 @@ Entwurf und Festsetzung der Dienstbeschreibung.
 (4) Ist gegen den Richter wegen eines in den Beurteilungszeitraum fallenden Verhaltens ein Disziplinarverfahren eingeleitet worden (§ 123 Abs. 6), so ist das Dienstbeschreibungsverfahren vor dem Personalsenat bis zur rechtskräftigen Beendigung des Disziplinarverfahrens zu unterbrechen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12094606","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 54","id":"NOR12103655","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Gesamtbeurteilung.
 § 54. (1) Bei der Dienstbeschreibung sind zu berücksichtigen:
 - 1. die fachlichen Kenntnisse, insbesondere der zur Amtsführung notwendigen Vorschriften;
 - 2. die Fähigkeiten und die Auffassung;
 - 3. der Fleiß, die Ausdauer, Gewissenhaftigkeit, Verläßlichkeit, Entschlußkraft und Zielstrebigkeit;
-- 4. die Bewährung im Parteienverkehr und Außendienst;
+- 4. die Kommunikationsfähigkeit und die Eignung für den Parteienverkehr;
 - 5. die Ausdrucksfähigkeit (schriftlich und mündlich) in der deutschen Sprache und, sofern es für den Dienst erforderlich ist, die Kenntnis von Fremdsprachen;
-- 6. das Verhalten im Dienst, insbesondere das Benehmen gegenüber Vorgesetzten und Mitarbeitern, sowie das Verhalten außerhalb des Dienstes, sofern Rückwirkungen auf den Dienst eintreten;
-- 7. bei Richtern, die sich auf einer leitenden Planstelle befinden oder deren Berufung auf einen solchen Posten in Frage kommt, die Eignung hiezu;
+- 6. das Verhalten im Dienst, insbesondere das Verhalten gegenüber Vorgesetzten, Mitarbeitern und Parteien, sowie das Verhalten außerhalb des Dienstes, sofern Rückwirkungen auf den Dienst eintreten;
+- 7. bei Richtern, die auf eine leitende Planstelle ernannt sind oder bei denen die Ernennung auf eine solche Planstelle in Frage kommt, die Eignung hiefür;
 - 8. der Erfolg der Verwendung.
 (2) Besondere, für die Dienstbeschreibung entscheidende Umstände sind ausdrücklich anzuführen.
 (3) Die Gesamtbeurteilung hat zu lauten:
@@ -510,6 +537,11 @@ Allgemeine Pflichten.
 (3) Läßt sich aus der Ladung nicht erkennen, daß der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, und stellt sich dies erst bei der Vernehmung des Richters heraus, so hat der Richter die Beantwortung weiterer Fragen zu verweigern. Bei fortdauerndem Interesse an der Aussage hat das Gericht oder die Verwaltungsbehörde die Entbindung des Richters von der Pflicht zur Amtsverschwiegenheit bei der Dienstbehörde zu beantragen. Die Dienstbehörde hat die Entscheidung nach den im Abs. 2 festgelegten Grundsätzen zu treffen.
 (4) Die Pflicht zur Amtsverschwiegenheit besteht im Verhältnis außer Dienst und im Ruhestand sowie nach Auflösung des Dienstverhältnisses unverändert fort.
 (5) Der Richter darf seine Ansicht über die von ihm zu erledigenden Rechtssachen außerdienstlich nicht äußern.
+
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR12103656","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+
+§ 58a. Der Richter ist verpflichtet, ihm zugeteilte Richteramtsanwärter und Rechtspraktikanten vorschriftsmäßig auszubilden. Einem Richter dürfen nicht mehr als zwei Richteramtsanwärter oder Rechtspraktikanten gleichzeitig zur Ausbildung zugeteilt sein.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12094611","since":"1962-05-01"} -->
@@ -608,7 +640,7 @@ Gehalt des Richteramtsanwärters
 § 65a. Der Gehalt des Richteramtsanwärters beträgt 15 850 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12103661","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 66","id":"NOR12103663","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Gehaltsgruppe II.
 Gehalt des Richters
@@ -763,6 +795,21 @@ Amtskleid.
 - 6. den Präsidenten des Obersten Gerichtshofes.
 (5) Die näheren Bestimmungen über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides hat das Bundesministerium für Justiz durch Verordnung zu erlassen.
 
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR12103668","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+
+Naturalwohnung
+§ 70a. (1) Dem Richter kann im Rahmen des Dienstverhältnisses eine Naturalwohnung zugewiesen werden. Durch die Zuweisung wird kein Bestandverhältnis begründet. Die Zuweisung oder der Entzug einer Naturalwohnung hat durch Bescheid zu erfolgen.
+(2) Jede bauliche Veränderung der Naturalwohnung, die sich nicht aus dem gewöhnlichen Gebrauch ergibt, bedarf der Zustimmung der Dienstbehörde.
+(3) Die Dienstbehörde kann die Naturalwohnung entziehen, wenn
+- 1. der Richter an einen anderen Dienstort ernannt wird oder aus dem Dienststand ausscheidet,
+- 2. ein Verhalten gesetzt wird, das einen Kündigungsgrund nach § 30 Abs. 2 Z 3 des Mietrechtsgesetzes 1981, BGBl. Nr. 520, darstellen würde,
+- 3. die Wohnung auf eine Art verwendet werden soll, die in höherem Maße den Interessen des Bundes dient als die gegenwärtige Verwendung,
+- 4. der Richter die Naturalwohnung oder Teile derselben dritten Personen überlassen hat.
+(4) Ist eine Naturalwohnung entzogen worden, ist sie innerhalb der ortsüblichen Frist zu räumen. Die Räumungsfrist kann, wenn es das dienstliche Interesse erfordert, bis auf einen Monat herabgesetzt werden. Eine Verlängerung der Räumungsfrist bis auf insgesamt ein Jahr ist zulässig, wenn der Richter glaubhaft macht, daß es ihm nicht gelungen ist, innerhalb der Räumungsfrist eine andere Wohnmöglichkeit zu erhalten.
+(5) Die Dienstbehörde kann dem Richter, der an einen anderen Dienstort ernannt wurde, dem Richter des Ruhestandes oder den Hinterbliebenen des Richters, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, so lange die tatsächliche Benützung der Naturalwohnung gestatten, als diese nicht für einen Justizbediensteten dringend benötigt wird. Die Abs. 1 bis 4 gelten sinngemäß.
+(6) Die Abs. 1 bis 5 gelten sinngemäß auch für Grundstücke, Hausgärten, Garagen und Abstellplätze, es sei denn, daß für die Benützung eine privatrechtliche Vereinbarung maßgebend ist.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12094629","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
 
@@ -851,17 +898,19 @@ Urlaubsantrittes
 (2) Durch eine unvorhergesehene Rückberufung vom Erholungsurlaub verursachte Reisen gelten als Dienstreisen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12094638","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+<!-- {"label":"§ 77","id":"NOR12103669","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 VIII. ABSCHNITT.
 Änderung der Verwendung, des Dienstverhältnisses und Auflösung des
 Dienstverhältnisses.
 Änderung der Verwendung
-§ 77. (1) Der Richter kann nur bei einem Gericht, für das er ernannt ist, verwendet werden, soweit in den Abs. 2 bis 5 nicht anderes bestimmt ist.
+§ 77. (1) Der Richter kann nur bei einem Gericht, für das er ernannt ist, verwendet werden, soweit in den Abs. 2 bis 7 nicht anderes bestimmt ist.
 (2) Für die Bezirksgerichte, die nur mit einem Richter besetzt sind, hat der Personalsenat des übergeordneten Gerichtshofes erster Instanz einen oder mehrere Richter mit der Vertretung zu betrauen, die bei Bezirksgerichten im Sprengel dieses Gerichtshofes ernannt sind. Der zur Vertretung berufene Richter darf hiefür nicht mehr als ununterbrochen 42 Tage, jährlich jedoch insgesamt nicht mehr als 84 Tage verwendet werden.
 (3) Der Personalsenat des Gerichtshofes erster Instanz hat in der Geschäftsverteilung unter den Richtern des Gerichtshofes mit den jeweils niedersten Gehaltsstufen jene Richter zu bestimmen, die im Interesse der Aufrechterhaltung der Rechtspflege im Falle der vorübergehenden Verhinderung eines Richters oder der kurzfristigen Vakanz einer Richterplanstelle auch bei anderen Gerichten dieses Sprengels zu verwenden sind. Die Zahl dieser Richter hat höchstens den zehnten Teil der beim Gerichtshof erster Instanz und den ihm unterstellten Bezirksgerichten systemisierten Richterplanstellen zu betragen. Aus dem Kreise dieser Richter hat der Personalsenat des Gerichtshofes erster Instanz für den Bedarfsfall unbeschadet der Vorschrift des Abs. 5 den Richter und das Gericht oder die Gerichte zu bestimmen, bei denen dieser Richter zu verwenden ist. Für die Dauer der Verwendung bei einem anderen Gericht ist dieser Richter durch den Personalsenat des Gerichtshofes erster Instanz von den Geschäften des Gerichtes, bei dem er ernannt ist, ganz oder zum Teil zu entlasten.
 (4) Stellt der Personalsenat des Gerichtshofes erster Instanz fest, daß er in einem Bedarfsfall für die erforderliche Vertretung keine Vorsorge treffen kann, weil die zulässige Höchstzahl der nach Abs. 3 bestimmten Richter erschöpft ist, kann der Personalsenat des Oberlandesgerichtes aus dem Kreise der nach Abs. 3 bestimmten Richter eines anderen Gerichtshofes erster Instanz des Oberlandesgerichtssprengels unbeschadet der Vorschrift des Abs. 5 den Richter und das oder die Gerichte bestimmen, bei denen dieser Richter zu verwenden ist. Die Vertretung darf in diesem Fall die Dauer von sechs Monaten nicht überschreiten.
 (5) Der Richter kann mit seinem Einverständnis dem Bundesministerium für Justiz, einer Staatsanwaltschaft oder anderen Verwaltungsbehörden sowie dem Präsidenten eines Gerichtshofes zur Besorgung von Verwaltungsaufgaben zugeteilt werden.
+(6) Der Personalsenat des Oberlandesgerichtes kann bestimmen, daß ein Richter, der bei einem Gerichtshof erster Instanz auf eine für Vertretungen gebundene Planstelle ernannt worden ist, nach Beendigung des Vertretungsfalles so lange bei anderen Gerichten des Oberlandesgerichtssprengels als Vertretungsrichter zu verwenden ist, bis die nächste gleichwertige Planstelle beim Gerichtshof des Vertretungsrichters frei wird.
+(7) Betrifft bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte ein Bedarfsfall gemäß Abs. 3 eine Gerichtsabteilung, in der ausschließlich oder weit überwiegend Strafsachen zu bearbeiten sind, obliegt die Vertretung einem vom Personalsenat des jeweiligen Landesgerichtes für Strafsachen bestimmten Richter.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12094639","since":"1962-05-01"} -->
@@ -1592,12 +1641,12 @@ Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
 (2) Auf Richter, die gemäß Abs. 1 mit einer kürzeren als vierjährigen Rechtspraxis ernannt werden, sind die Bestimmungen des § 12 des Gehaltsgesetzes 1956 und des § 66 Abs. 3 des Richterdienstgesetzes in der Fassung des Art. III Z 11 des Bundesgesetzes BGBl. Nr. 136/1979 mit der Maßgabe anzuwenden, daß sie in die Gehaltsstufe 2 frühestens in dem Zeitpunkt vorrücken können, in dem sie eine vom Vorrückungsstichtag errechnete Gesamtdienstzeit von sechs Jahren aufweisen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12094552","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"Art. 3","id":"NOR12103625","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 ARTIKEL III.
 Richteramtsanwärter.
 (1) Richteramtsanwärter sind die Bundesbeamten im richterlichen Vorbereitungsdienst.
-(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften sinngemäß auf die Richteramtsanwärter anzuwenden; ausgenommen die Vorschriften der §§ 25 Abs. 3 und 4, 30 bis 33, 36 bis 49, 70, 77, 81, 82, 90, 92 bis 98.
+(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29 bis 33, 36 bis 49, 60, 70, 77, 82, 90 und 92 bis 98.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161139","since":"1986-01-01"} -->
