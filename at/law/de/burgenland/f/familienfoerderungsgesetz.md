@@ -86,15 +86,16 @@ sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenau
 (2) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40012081","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
+<!-- {"label":"§ 8","id":"LBG40012082","since":"1995-07-01","amended_by":"LGBl. Nr. 89/1995"} -->
 
 **§ 8**
 **Familienzuschuß**
 (1) Der Familienzuschuß wird ab Antragstellung längstens auf die Dauer von zwölf aufeinanderfolgenden Monaten und bis zur Vollendung des 3. Lebensjahres gewährt. Er kann ab Antragstellung auch rückwirkend für drei Lebensmonate des Kindes gewährt werden, sofern die Förderungsvoraussetzungen für den gesamten Förderungszeitraum vorliegen.
 (2) Grundsätzlich wird der Familienzuschuß, der aus einer monatlichen finanziellen Zuwendung besteht, für jedes Kind im 3. Lebensjahr gewährt.
 (3) In jenen Fällen, in denen kein Anspruch auf Karenzurlaubsgeld besteht, kann der Familienzuschuß auch im 1. oder 2. Lebensjahr des Kindes beantragt werden.
-(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von S 7.000,-- nicht übersteigt. Er beträgt zwischen S 750,-- und S 2.500,--. Die jeweilige Höhe ist aus der Anlage zu diesem Gesetz, die einen integrierten Bestandteil dieses Gesetzes bildet, zu entnehmen.
+(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von S 7.390,-- nicht übersteigt. Er beträgt zwischen S 790,-- und S 2.640,--. Die jeweilige Höhe ist aus der Anlage zu diesem Gesetz, die einen integrierten Bestandteil dieses Gesetzes bildet, zu entnehmen.
 (5) Das gewichtete Pro-Kopf-Einkommen der Familie ergibt sich aus dem anrechenbaren Familieneinkommen, geteilt durch den Gewichtungsfaktor.
+(6) Die Landesregierung wird ermächtigt, im Verordnungswege eine Anpassung der Beträge im Abs. 4 bzw. in der Anlage zu § 8 im Hinblick auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel vorzunehmen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12004564","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
@@ -197,19 +198,19 @@ Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insb
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40012083","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
+<!-- {"label":"Anl. 1","id":"LBG40012084","since":"1995-07-01","amended_by":"LGBl. Nr. 89/1995"} -->
 
 **Anlage zu § 8**
 **Familienzuschuss nach gewichtetem Pro-Kopf-Einkommen**
 | monatlicher Zuschuß | gewichtetes Pro-Kopf-Einkommen |
-| S 2.500,-- | S 6.020,-- |
-| S 2.325,-- | S 6.160,-- |
-| S 2.150,-- | S 6.230,-- |
-| S 1.975,-- | S 6.300,-- |
-| S 1.800,-- | S 6.440,-- |
-| S 1.625,-- | S 6.510,-- |
-| S 1.450,-- | S 6.580,-- |
-| S 1.275,-- | S 6.720,-- |
-| S 1.100,-- | S 6.790,-- |
-| S 925,-- | S 6.860,-- |
-| S 750,-- | S 7.000,-- |
+| S 2.640,-- | S 6.360,-- |
+| S 2.455,-- | S 6.500,-- |
+| S 2.270,-- | S 6.580,-- |
+| S 2.085,-- | S 6.650,-- |
+| S 1.900,-- | S 6.800,-- |
+| S 1.715,-- | S 6.870,-- |
+| S 1.530,-- | S 6.950,-- |
+| S 1.345,-- | S 7.100,-- |
+| S 1.160,-- | S 7.170,-- |
+| S 975,-- | S 7.240,-- |
+| S 790,-- | S 7.390,-- |
