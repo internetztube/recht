@@ -186,7 +186,7 @@ mitzuwirken sowie
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden, Meldungen, Berichte u. dgl.), deren Einsichtnahme durch die Personalvertreter eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörden herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde. Die Einsichtnahme in einen Personalakt darf nur mit Zustimmung des betroffenen Bediensteten erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40010585","since":"1980-06-01"} -->
+<!-- {"label":"§ 13","id":"LBG40010586","since":"1994-01-01","amended_by":"LGBl. Nr. 59/1995"} -->
 
 **Berufung der Mitglieder der Dienststellenausschüsse (des Landespersonalausschusses)**
 **§ 13**
@@ -194,7 +194,11 @@ mitzuwirken sowie
 (2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, jene Bediensteten, die am Tag der Wahlausschreibung mindestens sechs Monate Bedienstete des Dienststandes sind und in einem aktiven Dienstverhältnis stehen. Teilbeschäftigte jedoch nur, wenn das Ausmaß der Dienstverpflichtung bei einer Dienststelle mehr als die Hälfte der vollen Dienstverpflichtung beträgt.
 (3) Vom Wahlrecht sind Bedienstete ausgeschlossen, die vom Wahlrecht in den Landtag ausgeschlossen sind, wobei der Nichtbesitz der österreichischen Staatsbürgerschaft und ein außerhalb des Burgenlandes gelegener Wohnsitz unerheblich sind.
 (4) Zur Wahl des Dienststellenausschusses sind jene Bediensteten berechtigt, die am Tage der Wahlausschreibung der Dienststelle angehören, deren Dienststellenausschuß gewählt wird.
-(5) Wählbar sind alle wahlberechtigten Bediensteten, die am Tage der Ausschreibung der Wahl volljährig sind und am Tag der Wahl die österreichische Staatsbürgerschaft besitzen.
+(5) Wählbar sind alle wahlberechtigten Bediensteten, die am Tage der Ausschreibung der Wahl
+- 1. volljährig sind und
+  - 2. a) die österreichische Staatsbürgerschaft oder
+  - b) die Staatsangehörigkeit eines Landesbesitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern).
+Im Fall der Z 2 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest einen Bediensteten in gemäß § 42 a BDG 1979, BGBl. Nr. 333, oder § 6 b des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, jeweils in der für die Landesbediensteten geltenden Fassung, Inländern vorbehaltener Verwendung umfaßt.
 (6) Von der Wählbarkeit sind ausgeschlossen:
 - a) die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident und der Vizepräsident des Rechnungshofes sowie die Mitglieder einer Landesregierung,
 - b) Bedienstete, denen eine Leiterfunktion übertragen worden ist (Landesamtsdirektor, Landesamtsdirektorstellvertreter, Abteilungsvorstände, Dienststellenleiter),
