@@ -1192,6 +1192,13 @@ der allgemeinen Beitragsgrundlage.
 - 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
+## § 51e
+<!-- {"label":"§ 51e","id":"NOR40043157","since":"2004-01-01"} -->
+
+**Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung**
+§ 51e. (1) Für in der Krankenversicherung pflichtversicherte Erwerbstätige und Pensionisten sowie Bezieher von Übergangsgeld nach § 306 und freiwillig Versicherte – mit Ausnahme der Selbstversicherten nach § 19a – ist ein Ergänzungsbeitrag im Ausmaß von 0,1% der allgemeinen Beitragsgrundlage (Pension) zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten. Dieser Beitrag entfällt zur Gänze auf den (die) Versicherte(n).
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40023511","since":"2001-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
@@ -1298,7 +1305,7 @@ monatlich für jeden Familienangehörigen gemäß § 123 des im Präsenz- oder A
 <!-- {"label":"§ 57a","id":"NOR40049374","since":"2004-01-01"} -->
 
 **Beiträge in der Krankenversicherung der Lehrlinge**
-§ 57a. Für Lehrlinge, die sich in einem aufrechten Lehrverhältnis befinden, ist jener Teil des allgemeinen Beitrages nach § 51 Abs. 1 Z 1 und des Zusatzbeitrages nach § 51b Abs. 1, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den Versicherten und auf den Dienstgeber entfällt, aus Mitteln der Krankenversicherung zu zahlen.
+§ 57a. Für Lehrlinge, die sich in einem aufrechten Lehrverhältnis befinden, ist jener Teil des allgemeinen Beitrages nach § 51 Abs. 1 Z 1 und des Zusatzbeitrages nach § 51b Abs. 1, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den Versicherten und auf den Dienstgeber/Dienstgeberin sowie der Ergänzungsbeitrag nach § 51e, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den/die Versicherte/n entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40023515","since":"2002-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -4452,6 +4459,79 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 
 **Abfindung.**
 § 291. § 269 ist entsprechend anzuwenden.
+
+## § 291a
+<!-- {"label":"§ 291a","id":"NOR40043204","since":"2004-01-01"} -->
+
+**ABSCHNITT IVa**
+**Härteausgleichsfonds des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz in der Pensionsversicherung**
+**Fonds, Begünstigte**
+§ 291a. (1) Für BezieherInnen einer Pension nach diesem Bundesgesetz, dem GSVG, dem BSVG und dem FSVG mit Stichtag ab dem 1. Jänner 2004 wird im Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz ein Fonds eingerichtet. Zuwendungen aus diesem Fonds können den von Änderungen pensionsversicherungsrechtlicher Vorschriften betroffenen BezieherInnen einer Pension unter Bedachtnahme auf die Zahl der Versicherungsmonate und die Höhe der Bemessungsgrundlage in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien- und Einkommensverhältnisse sowie sonstiger sozialer Umstände der zu unterstützenden Person, gewährt werden.
+(2) Der Fonds dient ausschließlich gemeinnützigen Zwecken und hat eigene Rechtspersönlichkeit. Er hat seinen Sitz und Gerichtsstand in Wien.
+
+## § 291b
+<!-- {"label":"§ 291b","id":"NOR40043205","since":"2004-01-01"} -->
+
+**Zuwendungen**
+§ 291b. (1) Die Zuwendungen erfolgen nach Maßgabe der Fondsmittel in Form von einmaligen Geldleistungen entsprechend den vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz erlassenen Richtlinien. Diese Richtlinien haben im Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz, bei den Pensionsversicherungsträgern und im Bundesamt für Soziales und Behindertenwesen zur Einsichtnahme aufzuliegen.
+(2) Diese Richtlinien haben insbesondere nähere Bestimmungen über die Voraussetzungen, unter denen Zuwendungen gewährt werden können, sowie über deren Art und Höhe zu enthalten.
+(3) Auf die Gewährung von Zuwendungen besteht kein Rechtsanspruch.
+
+## § 291c
+<!-- {"label":"§ 291c","id":"NOR40043206","since":"2004-01-01"} -->
+
+**Rückforderung zu Unrecht erbrachter Zuwendungen**
+§ 291c. § 107 ist entsprechend anzuwenden.
+
+## § 291d
+<!-- {"label":"§ 291d","id":"NOR40043207","since":"2004-01-01"} -->
+
+**Zuständigkeit**
+§ 291d. Die Ansuchen um Gewährung von Zuwendungen sind unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen beim Bundesamt für Soziales und Behindertenwesen einzubringen.
+
+## § 291e
+<!-- {"label":"§ 291e","id":"NOR40043208","since":"2004-01-01"} -->
+
+**Mittel**
+§ 291e. (1) Aus Mitteln des Bundes sind dem Fonds für Zwecke der Abgeltung von Aufwendungen nach diesem Abschnitt
+- 1. im Jahr 2004 10 Millionen Euro,
+- 2. im Jahr 2005 16 Millionen Euro,
+- 3. im Jahr 2006 18 Millionen Euro
+zu überweisen. Die Zahlung hat bis zum 10. Jänner des jeweiligen Jahres zu erfolgen.
+(2) Die Mittel des Fonds werden weiters aufgebracht durch:
+- 1. Zuwendungen, Schenkungen, Erbschaften und Vermächtnisse;
+- 2. Zinsen und sonstige Erträgnisse aus dem Fondsvermögen.
+
+## § 291f
+<!-- {"label":"§ 291f","id":"NOR40043209","since":"2004-01-01"} -->
+
+**Abgabenbefreiung**
+§ 291f. Der Fonds gilt abgabenrechtlich als Körperschaft öffentlichen Rechts. Unentgeltliche Zuwendungen an den Fonds unterliegen nicht der Erbschafts- und Schenkungssteuer.
+
+## § 291g
+<!-- {"label":"§ 291g","id":"NOR40043210","since":"2004-01-01"} -->
+
+**Auskunftspflicht und Mitwirkung**
+§ 291g. (1) Alle Organe des Bundes und der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung haben dem Fonds diejenigen Auskünfte zu erteilen, deren dieser zur Beurteilung der Frage bedarf, ob die Voraussetzungen für eine Zuwendung nach den §§ 291a und 291b gegeben sind.
+(2) Die Pensionsversicherungsträger haben auf Ersuchen des Bundesamtes für Soziales und Behindertenwesen im Ermittlungsverfahren mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie auch automationsunterstützt verarbeitete Daten über sozialversicherte Personen betreffend Namen, Adresse, Versicherungsnummer sowie Art und Höhe von Geldleistungen an das Bundesamt für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds zu übermitteln.
+
+## § 291h
+<!-- {"label":"§ 291h","id":"NOR40043211","since":"2004-01-01"} -->
+
+**Ermittlung und Verarbeitung von Daten**
+§ 291h. Das Bundesamt für Soziales und Behindertenwesen wird ermächtigt, zu dem im § 291g Abs. 2 angeführten Zweck Daten über die ZuwendungswerberInnen betreffend Namen, Adresse, Versicherungsnummer und Einkommen automationsunterstützt zu ermitteln und zu verarbeiten.
+
+## § 291i
+<!-- {"label":"§ 291i","id":"NOR40043212","since":"2004-01-01"} -->
+
+**Verwaltung des Fonds**
+§ 291i. Die Verwaltung und Vertretung des Fonds obliegt dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
+
+## § 291j
+<!-- {"label":"§ 291j","id":"NOR40043213","since":"2004-01-01"} -->
+
+**Kostentragung**
+§ 291j. Der aus der Vollziehung der Bestimmungen über den Fonds erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 292
 <!-- {"label":"§ 292","id":"NOR40049753","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
