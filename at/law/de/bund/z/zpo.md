@@ -1799,6 +1799,14 @@ Ladung.
 (2) Auf Grund dieser Befragung kann das Gericht nach Anhörung der Parteien beschließen, dass die Abhörung des Zeugen zu unterbleiben habe, oder es kann sich vorbehalten, über die Beeidigung des Zeugen erst nach erfolgter Abhörung desselben Beschluss zu fassen. Der beauftragte oder ersuchte Richter muß in jedem Falle die Abhörung des Zeugen vornehmen; er kann jedoch die Entscheidung über die Beeidigung des Zeugen bis nach erfolgter Abhörung aufschieben oder dieselbe dem erkennenden Gerichte vorbehalten.
 (3) Wenn sich ein Zeuge der Beantwortung von Fragen nicht entschlägt, hinsichtlich deren er die Aussage gemäß §. 321, Z 1 und 2, zu verweigern berechtigt wäre, kann sich das erkennende Gericht oder der die Vernehmung leitende beauftragte oder ersuchte Richter gleichfalls vorbehalten, über die Ablegung des Eides erst nach erfolgter Abhörung des Zeugen zu entscheiden.
 
+## § 338
+<!-- {"label":"§ 338","id":"NOR12020474","since":"1975-01-01","amended_by":"BGBl. Nr. 499/1974"} -->
+
+**§. 338.**
+(1) In allen Fällen, in welchen erst nach Abhörung der Zeugen über die Beeidigung entschieden werden soll, ist der Zeuge vor der Abhörung an die Pflicht zur Angabe der Wahrheit, an die Heiligkeit und Bedeutung des vorbehaltenen Eides, sowie an die strafrechtlichen Folgen einer falschen Beweisaussage zu erinnern.
+(2) Nach Ablegung der Aussage kann mit Rücksicht auf die Unerheblichkeit derselben oder auf das ihr zukommende geringe Maß von Glaubwürdigkeit vom erkennenden Gerichte oder von dem die Vernehmung leitenden beauftragten oder ersuchten Richter ausgesprochen werden, dass die Beeidigung unterbleibe.
+(3) Wenn die Vernehmung durch einen beauftragten oder ersuchten Richter geschah, kann das erkennende Gericht nach Einlangen einer unbeeideten Zeugenaussage die nachträgliche Beeidigung derselben verfügen.
+
 ## § 339
 <!-- {"label":"§ 339","id":"NOR12020475","since":"1898-01-01"} -->
 
