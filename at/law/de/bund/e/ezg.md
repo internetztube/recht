@@ -13,7 +13,7 @@ language_status: "official"
 # Einsatzzulagengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40031501","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40035494","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Anspruch auf Einsatzzulage**
 § 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
@@ -22,7 +22,7 @@ language_status: "official"
 - 2. der Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133, und
 - 3. des Freizeitausgleiches gemäß § 49 BDG 1979, BGBl. Nr. 333 (bei Vertragsbediensteten in Verbindung mit § 20 des Vertragsbedienstetengesetzes 1948).
 (3) Durch die Einsatzzulage werden bestehende Ansprüche auf monatlich pauschalierte Nebengebühren nach den §§ 18, 19a, 19b und 20 des Gehaltsgesetzes 1956 nicht berührt, sofern die jeweils anspruchsbegründende Tätigkeit auch im Einsatz oder bei der unmittelbaren Vorbereitung eines Einsatzes weiter ausgeübt wird.
-(4) Bei Bediensteten, die der Anwendung des Nebengebührenzulagengesetzes, BGBl. Nr. 485/ 1971, unterliegen, sind auf 75 vH der Einsatzzulage die für die nebengebührenzulagenrechtliche Behandlung der anspruchsbegründenden Nebengebühren maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 119/2002)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40031502","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
