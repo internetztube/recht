@@ -12,12 +12,6 @@ language_status: "official"
 
 # Vorarlberger Grundbuchsanlegungsreichsgesetz
 
-## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12022786","since":"1900-03-15"} -->
-
-Artikel I.
-(Anm.: Gegenstandslos.)
-
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12022789","since":"1900-03-15"} -->
 
@@ -93,12 +87,6 @@ Hiedurch wird die gesetzliche Berechtigung der Partei, falls das Processgericht 
 
 **Artikel IX.**
 In Ansehung von Gemeinschaftsalpen und -weiden findet die Bestimmung des §. 830 des allgemeinen bürgerlichen Gesetzbuches über die Befugnis jedes Theilhabers, die Aufhebung der Gemeinschaft zu verlangen, keine Anwendung, sofern das Gegentheil nicht in den Statuten oder Verträgen der Gemeinschaft ausdrücklich bestimmt ist.
-
-## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12022808","since":"1900-03-15"} -->
-
-Artikel X.
-(Anm.: Gegenstandslos.)
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12022809","since":"1900-03-15"} -->
