@@ -91,12 +91,6 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (2) Für jede allgemeinbildende höhere Schule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
-## § 44
-<!-- {"label":"§ 44","id":"NOR12118453","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
-
-§ 44. Knaben- und Mädchenschulen.
-(Anm.: aufgehoben durch BGBl. Nr. 323/1975)
-
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12118459","since":"1962-08-09"} -->
 
