@@ -282,11 +282,12 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes der Landesregierung folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40012472","since":"1989-09-07","amended_by":"LGBl. Nr. 47/1989"} -->
+<!-- {"label":"§ 36","id":"LBG12005167","since":"1995-01-01","amended_by":"LGBl. Nr. 22/1994"} -->
 
-**§ 36**
-(1) Der Witwen- und Witwerversorgungsbezug beträgt 60 v.H., der Waisenversorgungsbezug für Halbwaise 12 v.H. und der Waisenversorgungsbezug für eine Vollwaise 30 v.H. des Ruhebezuges des Mitgliedes der Landesregierung.
-(2) Auf die Versorgungsbezüge der Witwe, des Witwers und der Waisen sind die Bestimmungen des § 31 sinngemäß mit der Maßgabe anzuwenden, daß der im § 31 vorgesehenen Vergleichsberechnung bei der Witwe und dem Witwer 60 v.H., bei einer Vollwaise 30 v.H. und bei einer Halbwaise 12 v.H. des Bezuges nach § 28 Abs. 2 zugrunde zu legen sind.
+§ 36. (1) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die gem. Art. 2 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung anwendbaren §§ 23 bis 23b mit folgenden Maßgaben anzuwenden:
+- 1. Als Berechungsgrundlage des verstorbenen Mitgliedes der Landesregierung gilt der Bezug nach § 28 Abs. 2.
+- 2. Als Ruhebezug gilt der Ruhebezug des Mitgliedes der Landesregierung.
+(2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 31 mit der Maßgabe anzuwenden, daß bei der im § 31 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 28 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40012496","since":"1993-07-01","amended_by":"LGBl. Nr. 22/1994"} -->
@@ -335,6 +336,12 @@ Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres. Der für die
 
 **§ 42**
 Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bezügegesetz, BGBl. Nr. 273/1972, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
+
+## § 43
+<!-- {"label":"§ 43","id":"LBG12007429","since":"1995-01-01","amended_by":"LGBl. Nr. 22/1994"} -->
+
+**§ 43**
+Auf Versorgungsbezüge für Hinterbliebene, die schon vor dem 1. Jänner 1995 Anspruch auf Versorgungsbezug erworben haben, sind die am 31. Dezember 1994 geltenden Bestimmungen über die Versorgungsbezüge weiterhin und § 62a Abs. 2 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40012501","since":"1993-07-01","amended_by":"LGBl. Nr. 22/1994"} -->
