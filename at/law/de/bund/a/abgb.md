@@ -2080,11 +2080,6 @@ Ursachen der Unfähigkeit zu testiren:
 Unfähige Zeugen der letzten Anordnungen.
 § 591. Personen unter achtzehn Jahren, Sinnlose, Blinde, Taube oder Stumme, dann diejenigen, welche die Sprache des Erblassers nicht verstehen, können bei letzen Anordnungen nicht Zeugen sein.
 
-## § 592
-<!-- {"label":"§ 592","id":"NOR12018318","since":"1914-11-27"} -->
-
-§ 592. (Anm.: Aufgehoben durch RGBl. Nr. 276/1914.)
-
 ## § 594
 <!-- {"label":"§ 594","id":"NOR12018320","since":"1812-01-01"} -->
 
@@ -2708,48 +2703,6 @@ Von den begünstigten letzten Anordnungen.
 **Vierte Linie: Die Urgroßeltern.**
 § 741. (1) Nach gänzlicher Erlöschung der dritten Linie sind die Urgroßeltern des Erblassers zur gesetzlichen Erbfolge berufen. Auf die Großeltern des Vaters des Erblassers entfällt die eine Hälfte der Erbschaft, auf die Großeltern der Mutter die andere Hälfte. In jede Hälfte der Erbschaft teilen sich die beiden Großelternpaare zu gleichen Teilen. Ist ein Teil eines Großelternpaares nicht vorhanden, so fällt das auf diesen Teil entfallende Achtel der Erbschaft an den überlebenden Teil dieses Großelternpaares. Fehlt ein Großelternpaar, so ist zu seinem Viertel das andere Großelternpaar desselben Elternteiles des Erblassers berufen.
 (2) Fehlen die Großelternpaare des einen Elternteiles des Erblassers, so sind zu der auf sie entfallenden Nachlaßhälfte die Großelternpaare des anderen Elternteiles in demselben Ausmaß wie zu der ihnen unmittelbar zufallenden Nachlaßhälfte berufen.
-
-## § 742
-<!-- {"label":"§ 742","id":"NOR12018467","since":"1914-11-27"} -->
-
-§ 742. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
-
-## § 743
-<!-- {"label":"§ 743","id":"NOR12018468","since":"1914-11-27"} -->
-
-§ 743. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
-
-## § 744
-<!-- {"label":"§ 744","id":"NOR12018469","since":"1914-11-27"} -->
-
-5. Linie: Die zweyten Urgroßältern und ihre Nachkömmlinge.
-§ 744. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
-
-## § 745
-<!-- {"label":"§ 745","id":"NOR12018470","since":"1914-11-27"} -->
-
-§ 745. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
-
-## § 746
-<!-- {"label":"§ 746","id":"NOR12018471","since":"1914-11-27"} -->
-
-§ 746. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
-
-## § 747
-<!-- {"label":"§ 747","id":"NOR12018472","since":"1914-11-27"} -->
-
-§ 747. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
-
-## § 748
-<!-- {"label":"§ 748","id":"NOR12018473","since":"1914-11-27"} -->
-
-6. Linie: Die dritten Urgroßältern und ihre Nachkömmlinge.
-§ 748. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
-
-## § 749
-<!-- {"label":"§ 749","id":"NOR12018474","since":"1914-11-27"} -->
-
-§ 749. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
 
 ## § 750
 <!-- {"label":"§ 750","id":"NOR12018475","since":"1812-01-01"} -->
