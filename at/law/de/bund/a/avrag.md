@@ -316,6 +316,7 @@ begründet ist.
 - 14. Die §§ 11 Abs. 2 und 3, 14a, 14b, 15a und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
+- 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
   - a) für Dienstverhältnisse zum Bund der Bundeskanzler,
   - b) für die übrigen Arbeitsverhältnisse der Bundesminister für Arbeit und Soziales.
