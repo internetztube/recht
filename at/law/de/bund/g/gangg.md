@@ -153,6 +153,12 @@ language_status: "official"
 § 28. (1) Wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt oder wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft, steht dem Dienstgeber der Anspruch auf Ersatz des ihm verursachten Schadens zu.
 (2) Für die schon bewirkten Leistungen, deren Entgelt noch nicht fällig ist, steht dem Dienstnehmer ein Anspruch auf den entsprechenden Teil des Entgeltes nur insoweit zu, als sie nicht durch die vorzeitige Auflösung des Dienstverhältnisses für den Dienstgeber ihren Wert ganz oder zum größten Teil eingebüßt haben.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12092533","since":"1971-08-01","amended_by":"BGBl. Nr. 293/1971"} -->
+
+§ 29. (1) Wenn der Dienstgeber den Dienstnehmer ohne wichtigen Grund vorzeitig entläßt oder wenn ihn ein Verschulden an dem vorzeitigen Austritte des Dienstnehmers trifft, behält dieser, unbeschadet weitergehenden Schadenersatzes, seine vertragsmäßigen Ansprüche auf das Entgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der bestimmten Vertragszeit oder durch ordnungsmäßige Kündigung durch den Dienstgeber hätte verstreichen müssen. Soweit das Entgelt Naturalbezüge umfaßt, ist deren Wert in Geld zu vergüten. Der Dienstnehmer muß sich auf das Entgelt einrechnen lassen, was er infolge des Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
+(2) Soweit der im Absatz 1 genannte Zeitraum drei Monate nicht übersteigt, kann der Dienstnehmer das ganze für diese Zeit gebührende Entgelt ohne Abzug sofort, den Rest zur vereinbarten oder gesetzlichen Zeit fordern. Der Anspruch auf die dem Dienstnehmer gebührende Abfertigung (§§ 22 und 22a) bleibt unberührt.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12092534","since":"1923-11-01"} -->
 
