@@ -755,14 +755,20 @@ Besondere Gebühren
 - 5. hinsichtlich aller übrigen Bestimmungen der Bundesminister für wirtschaftliche Angelegenheiten.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12041133","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 81","id":"NOR40024997","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 § 81. (1) § 18 Abs. 1, 2 und 4, § 40 Abs. 1, §§ 42, 61, 69 Abs. 1, § 70 sowie die Überschrift des IX. Abschnittes in der Fassung des Bundesgesetzes BGBl. Nr. 418/1992 treten mit Beginn des vierten auf die Kundmachung des Bundesgesetzes BGBl. Nr. 418/1992 folgenden Monats in Kraft.
 (2) § 4 Abs. 1 Z 2, §§ 9, 10a, 16 Abs. 2, § 17 Abs. 4, §§ 18 (Anm.: richtig: § 18 Abs. 1), 22 Abs. 3, §§ 26 (Anm.: richtig: § 26 Abs. 1), 28 Abs. 2, §§ 30, 30a, 31 Abs. 3, §§ 32, 33, 33a Abs. 3 und 6, §§ 33b, 33c, 37, 42 (Anm.: richtig: § 42 Abs. 1), 60 Abs. 1, § 62 Abs. 3, §§ 70 (Anm.: richtig: § 70 Abs. 1), 71 und 72 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 773/1992 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
 (3) § 2 Abs. 3, § 4 Abs. 1 Z 9, § 17 Abs. 2 Z 1, § 24 Abs. 1 sowie der VIII. Abschnitt mit Ausnahme des § 69d in der Fassung des Bundesgesetzes BGBl. I Nr. 111/1999 treten rückwirkend mit 1. Jänner 1996 in Kraft.
 (4) § 17 Abs. 2 Z 2, § 18 Abs. 4 sowie der IX. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 111/1999 treten mit dem Inkrafttreten des Protokolls zum Madrider Abkommen über die internationale Registrierung von Marken für die Republik Österreich, BGBl. III Nr. 32/1999, in Kraft.
+(5) § 6 Abs. 3, § 18 Abs. 1, 2 und 4, § 19 Abs. 2, § 28 Abs. 4, § 40 Abs. 1, §§ 60c, 68 Abs. 2, § 71 Abs. 1 und § 72 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40024998","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
+
+§ 82. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160216","since":"1977-08-01"} -->
