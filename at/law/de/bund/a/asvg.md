@@ -883,22 +883,20 @@ Die §§ 111 bis 113 sind anzuwenden.
 - b) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 142 S (Anm. 2).
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (7) Im Falle einer abweichenden Vereinbarung der Arbeitszeit gilt das Entgelt für jene Zeiträume als erworben, die der Versicherte eingearbeitet hat.
-(8) Gebührt Versicherten gemäß § 4 Abs. 4 oder 5 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
+(8) Gebührt Versicherten gemäß § 4 Abs. 4 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
 (_______________
-Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 608 S
-gemäß BGBl. Nr. 732/1996 für 1997: 632 S
-Anm. 2: für 1996: 226 S
-für 1997: 235 S)
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 632 S
+Anm. 2: für 1997: 235 S)
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR12113530","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-**Vorläufige und endgültige allgemeine Beitragsgrundlage für die nach § 4 Abs. 4 und 5 Versicherten**
+**Vorläufige und endgültige allgemeine Beitragsgrundlage für die nach § 4 Abs. 4 Versicherten**
 § 44a. (1) Für die nach § 4 Abs. 4 oder 5 versicherten Personen ist dann, wenn zum Zeitpunkt des Vertragsabschlusses
 - 1. die Höhe des vereinbarten Entgeltes oder
 - 2. die Dauer der vereinbarten Tätigkeit (Leistungserbringung)
 noch nicht feststeht, als vorläufige allgemeine Beitragsgrundlage der Betrag gemäß § 5a Abs. 1, erhöht um einen Schilling, heranzuziehen.
-(2) Für die endgültige Ermittlung der allgemeinen Beitragsgrundlage ist ein Jahresausgleich durchzuführen, wobei § 44 Abs. 8 anzuwenden ist. Die Beiträge sind auf Grund der endgültigen allgemeinen Beitragsgrundlage nachzubemessen. Ist die endgültige allgemeine Beitragsgrundlage ausschließlich auf Grund von Versicherungsverhältnissen gemäß § 4 Abs. 4 und 5 zu berechnen, so ist als endgültige allgemeine Beitragsgrundlage die vorläufige allgemeine Beitragsgrundlage heranzuziehen, wenn diese höher ist.
+(2) Für die endgültige Ermittlung der allgemeinen Beitragsgrundlage ist ein Jahresausgleich durchzuführen, wobei § 44 Abs. 8 anzuwenden ist. Die Beiträge sind auf Grund der endgültigen allgemeinen Beitragsgrundlage nachzubemessen. Ist die endgültige allgemeine Beitragsgrundlage ausschließlich auf Grund von Versicherungsverhältnissen gemäß § 4 Abs. 4 zu berechnen, so ist als endgültige allgemeine Beitragsgrundlage die vorläufige allgemeine Beitragsgrundlage heranzuziehen, wenn diese höher ist.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 600/1996)
 
 ## § 45
@@ -907,7 +905,7 @@ noch nicht feststeht, als vorläufige allgemeine Beitragsgrundlage der Betrag ge
 **Höchstbeitragsgrundlage**
 § 45. (1) Die allgemeine Beitragsgrundlage, die im Durchschnitt des Beitragszeitraumes oder des Teiles des Beitragszeitraumes, in dem Beitragspflicht bestanden hat, auf den Kalendertag entfällt, darf die Höchstbeitragsgrundlage nicht überschreiten. Als Höchstbeitragsgrundlage gilt der gemäß § 108 Abs. 1 und 3 festgestellte Betrag. Umfaßt der Beitragszeitraum einen Kalendermonat und hat für den ganzen Kalendermonat Beitragspflicht bestanden, so ist bei der Anwendung der Höchstbeitragsgrundlage der Beitragszeitraum jedenfalls mit 30 Tagen anzusetzen.
 (2) Übt der Pflichtversicherte gleichzeitig mehrere die Versicherungspflicht begründende Beschäftigungen aus, so ist bei der Bemessung der Beiträge in jedem einzelnen Beschäftigungsverhältnis die Höchstbeitragsgrundlage zu berücksichtigen. Dies gilt entsprechend auch, wenn der Pflichtversicherte außer der die Versicherungspflicht nach diesem Bundesgesetz begründenden Beschäftigung eine die Versicherungspflicht nach den Bestimmungen über die Krankenversicherung öffentlich Bediensteter begründende Beschäftigung ausübt.
-(3) Abweichend von Abs. 1 darf für die nach § 4 Abs. 4 und 5 Pflichtversicherten die allgemeine Beitragsgrundlage, die im Beitragszeitraum auf den Kalendermonat entfällt, die monatliche Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt
+(3) Abweichend von Abs. 1 darf für die nach § 4 Abs. 4 Pflichtversicherten die allgemeine Beitragsgrundlage, die im Beitragszeitraum auf den Kalendermonat entfällt, die monatliche Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt
 - 1. wenn keine Sonderzahlungen im Sinne des § 49 Abs. 2 bezogen werden, das 35fache,
 - 2. sonst das 30fache
 der Höchstbeitragsgrundlage nach Abs. 1.
@@ -980,12 +978,12 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 <!-- {"label":"§ 51","id":"NOR12113532","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
-§ 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 und 5 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
+§ 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
 - 1. in der Krankenversicherung
   - a) für Dienstnehmer, deren Beschäftigungsverhältnis durch das Angestelltengesetz, BGBl. Nr. 292/1921, Gutsangestelltengesetz, BGBl. Nr. 538/1923, Journalistengesetz, StGBl. Nr. 88/1920, oder Schauspielergesetz, BGBl. Nr. 441/1922, geregelt ist oder die gemäß § 14 Abs. 1 Z. 2 oder Abs. 4 zur Pensionsversicherung der Angestellten gehören sowie für Versicherte gemäß § 4 Abs. 1 Z 5, 9, 10, 12 und 13 6,3 vH
   - b) für Dienstnehmer, die unter den Geltungsbereich des Entgeltfortzahlungsgesetzes fallen, für Dienstnehmer, die gemäß § 1 Abs. 3 des Entgeltfortzahlungsgesetzes davon ausgenommen sind und zur Pensionsversicherung der Arbeiter gehören, für alle Versicherten, auf die Art. II, III oder IV des Entgeltfortzahlungsgesetzes anzuwenden ist, sowie für Heimarbeiter 7,4 vH
   - c) für Dienstnehmer, deren Beschäftigungsverhältnis dem Landarbeitsgesetz 1984, BGBl. Nr. 287,, unterliegt 7,4 vH
-  - d) für Vollversicherte gemäß § 4 Abs. 4 und 5 6 vH
+  - d) für Vollversicherte gemäß § 4 Abs. 4 6 vH
   - e) für die übrigen Vollversicherten 8,6 vH
 der allgemeinen Beitragsgrundlage;
 - 2. in der Unfallversicherung 1,4 vH
@@ -1767,13 +1765,16 @@ Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 
 **2. Unterabschnitt: Durchführung**
 **Aufwertungszahl**
 § 108a. (1) Die Aufwertungszahl eines Kalenderjahres gemäß § 108 Abs. 2 ist durch Teilung der durchschnittlichen Beitragsgrundlage des zweitvorangegangenen Kalenderjahres (Ausgangsjahr) durch die durchschnittliche Beitragsgrundlage des drittvorangegangenen Kalenderjahres (Vergleichsjahr) zu errechnen. Die Berechnung der durchschnittlichen Beitragsgrundlage ist gemäß Abs. 2, 3 und 4 vorzunehmen. Die Aufwertungszahl ist auf drei Dezimalstellen zu runden. (Anm. 1)
-(2) Zur Ermittlung der durchschnittlichen Beitragsgrundlage eines Jahres sind alle Versicherungstage von Pflichtversicherten – ausgenommen die im § 4 Abs. 4 und 5 genannten Personen – eines Jahres, für die eine Tagesbeitragsgrundlage vorgesehen ist, für alle Versicherten sowie getrennt nach Arbeitern und Angestellten in die Lohnstufen (§ 46 Abs. 2 bis 5) einzureihen. Der Hauptverband hat bei Erreichen eines Auswertungsgrades der Beitragsgrundlagen von 99 vH für das Ausgangsjahr diese Einreihung für das Ausgangsjahr, das Vergleichsjahr und das dem Vergleichsjahr vorangegangene Jahr auf Grund der Daten der Versicherungsdatei durchzuführen. Die Einreihung ist aber auf jeden Fall so rechtzeitig durchzuführen, daß sie dem Bundesministerium für Arbeit und Soziales am 15. Juni eines jeden Jahres zur Verfügung steht.
+(2) Zur Ermittlung der durchschnittlichen Beitragsgrundlage eines Jahres sind alle Versicherungstage von Pflichtversicherten – ausgenommen die im § 4 Abs. 4 genannten Personen – eines Jahres, für die eine Tagesbeitragsgrundlage vorgesehen ist, für alle Versicherten sowie getrennt nach Arbeitern und Angestellten in die Lohnstufen (§ 46 Abs. 2 bis 5) einzureihen. Der Hauptverband hat bei Erreichen eines Auswertungsgrades der Beitragsgrundlagen von 99 vH für das Ausgangsjahr diese Einreihung für das Ausgangsjahr, das Vergleichsjahr und das dem Vergleichsjahr vorangegangene Jahr auf Grund der Daten der Versicherungsdatei durchzuführen. Die Einreihung ist aber auf jeden Fall so rechtzeitig durchzuführen, daß sie dem Bundesministerium für Arbeit und Soziales am 15. Juni eines jeden Jahres zur Verfügung steht.
 (3) Zur Feststellung der durchschnittlichen Beitragsgrundlage (Abs. 1) ist die Zahl der in jeder Lohnstufe eingereihten Versicherungstage mit dem Tageswert (§ 46 Abs. 4) dieser Lohnstufe zu vervielfachen.
 (4) Die durchschnittliche Beitragsgrundlage des Vergleichs- bzw. Ausgangsjahres ist der Betrag, der sich aus der Summe der nach Abs. 3 errechneten Beträge für alle Lohnstufen im Vergleichsjahr bzw. im Ausgangsjahr, geteilt durch die Summe der im Vergleichsjahr bzw. im Ausgangsjahr in diese Lohnstufen eingereihten Versicherungstage ergibt. Die durchschnittliche Beitragsgrundlage ist auf Groschen zu runden.
-(_________________
+(________________
 Anm. 1: Aufwertungszahl
-gemäß BGBl. Nr. 808/1995 für 1996: 1,043
-gemäß BGBl. Nr. 732/1996 für 1997: 1,039)
+gemäß BGBl. Nr. 732/1996 für 1997: 1,039
+gemäß BGBl. II Nr. 431/1997 für 1998: 1,024
+gemäß BGBl. II Nr. 455/1998 für 1999: 1,018
+gemäß BGBl. II Nr. 513/1999 für 2000: 1,020
+gemäß BGBl. II Nr. 421/2000 für 2001: 1,025)
 
 ## § 108b
 <!-- {"label":"§ 108b","id":"NOR12093576","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -2346,7 +2347,7 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 45 S)
 - c) in der Krankenversicherung der Rentner Bezieher einer Rente aus der Pensionsversicherung gemäß § 8 Abs. 1 Z. 1,
 - d) gemäß § 9 in die Krankenversicherung einbezogene Personen;
 - e) gemäß § 8 Abs. 1 Z. 4 lit. b und c teilversicherte Pflichtmitglieder der Tierärztekammern und Mitglieder der Österreichischen Dentistenkammer während der ersten sechs Wochen einer ununterbrochenen Arbeitsunfähigkeit infolge Krankheit;
-- f) die gemäß § 4 Abs. 4 und 5 pflichtversicherten Personen.
+- f) die gemäß § 4 Abs. 4 pflichtversicherten Personen.
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die Mitglieder der Österreichischen Dentistenkammer haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
 
 ## § 139
@@ -6432,14 +6433,6 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 
 **Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
 § 459c. Die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 321.
-
-## § 459d
-<!-- {"label":"§ 459d","id":"NOR40071040","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
-
-**Mitwirkung der Abgabenbehörden des Bundes für Zwecke der Feststellung der Pflichtversicherung**
-§ 459d. (1) Die Abgabenbehörden des Bundes haben den Trägern der Sozialversicherung den Inhalt der Mitteilungen gemäß § 109a Abs. 5 des Einkommensteuergesetzes 1988 nach Maßgabe des Abs. 3 zu übermitteln.
-(2) Die übermittelten Daten dürfen nur zur Feststellung der Pflichtversicherung nach diesem Bundesgesetz verwendet werden.
-(3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 460
 <!-- {"label":"§ 460","id":"NOR12094035","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
