@@ -66,6 +66,16 @@ language_status: "official"
 § 38. (1) Solange die Beschlagnahme dauert, sind die weitere Verbreitung der Medienstücke in einer Form, in der der strafbare Inhalt wahrnehmbar ist, und die neuerliche Veröffentlichung der den Verdacht einer strafbaren Handlung begründenden Stelle oder Darbietung verboten.
 (2) Wer entgegen dem Abs. 1 Medienstücke verbreitet oder den der Beschlagnahme zugrunde liegenden Inhalt veröffentlicht, ist vom Gericht mit Geldstrafe bis zu 90 Tagessätzen zu bestrafen.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR12011871","since":"1987-05-30","amended_by":"BGBl. Nr. 211/1987"} -->
+
+**Achter Abschnitt**
+**Vorschriften über die Verbreitung**
+**Verbreitung periodischer Druckwerke**
+§ 47. (1) Periodische Druckwerke dürfen, unbeschadet der sich aus anderen Rechtsvorschriften ergebenden Beschränkungen, sowohl von einem festen Standort aus als auch auf der Straße verbreitet, jedoch nicht von Haus zu Haus vertrieben werden.
+(2) Auf der Straße und an anderen öffentlichen Orten dürfen periodische Druckwerke von Personen unter achtzehn Jahren nicht vertrieben und von Personen unter vierzehn Jahren überdies auch nicht unentgeltlich verteilt werden. Von diesem Verbot ist der Vertrieb von Schülerzeitungen durch Personen, die das vierzehnte Lebensjahr vollendet haben, ausgenommen.
+(3) Auf jeder Nummer eines periodischen Druckwerkes, das zum Verkauf an öffentlichen Orten bestimmt ist, muß ihr Preis deutlich vermerkt sein.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12010128","since":"1982-01-01"} -->
 
@@ -438,16 +448,6 @@ in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes ve
 (2) In den Programmen des Rundfunks sind nur solche gerichtliche Entscheidungen zu veröffentlichen, die sich auf eine Veröffentlichung in einer Sendung des betreffenden Programms beziehen. Soweit die bundesgesetzlichen Vorschriften, auf Grund deren auf die Veröffentlichung erkannt wird, nicht anderes bestimmen, hat die Veröffentlichung binnen acht Tagen nach Einsendung an das Medienunternehmen durch Verlesung des Textes zu geschehen. § 5 Abs. 2 des Bundesgesetzes BGBl. Nr. 397/1974 bleibt unberührt.
 (3) Die Veröffentlichung gerichtlicher Entscheidungen hat ohne Einschaltungen und Weglassungen zu geschehen. Ein Zusatz hat sich von ihr deutlich abzuheben. § 26 gilt für solche Veröffentlichungen nicht. Der Medieninhaber (Verleger) hat die erfolgte Veröffentlichung binnen acht Tagen von dem Zeitpunkt an, bis zu dem sie nach Abs. 1 oder 2 zu geschehen hat, dem Gericht nachzuweisen, das in erster Instanz erkannt hat.
 (4) Der Medieninhaber (Verleger), der der Veröffentlichungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Sitz des Medienunternehmens oder dem Verlagsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 10 000 S zu bestrafen.
-
-## Art. 1 § 47
-<!-- {"label":"Art. 1 § 47","id":"NOR12010127","since":"1982-01-01"} -->
-
-Achter Abschnitt
-Vorschriften über die Verbreitung
-Verbreitung periodischer Druckwerke
-§ 47. (1) Periodische Druckwerke dürfen, unbeschadet der sich aus anderen Rechtsvorschriften ergebenden Beschränkungen, sowohl von einem festen Standort aus als auch auf der Straße und, sofern es der Verfügungsberechtigte nicht untersagt, an anderen öffentlichen Orten verbreitet, jedoch nicht von Haus zu Haus vertrieben werden.
-(2) Auf der Straße und an anderen öffentlichen Orten dürfen periodische Druckwerke von Personen unter achtzehn Jahren nicht vertrieben und von Personen unter vierzehn Jahren überdies auch nicht unentgeltlich verteilt werden. Von diesem Verbot ist der Vertrieb von Schülerzeitungen durch Personen, die das vierzehnte Lebensjahr vollendet haben, ausgenommen.
-(3) Auf jeder Nummer eines periodischen Druckwerkes, das zum Verkauf an öffentlichen Orten bestimmt ist, muß ihr Preis deutlich vermerkt sein.
 
 ## Art. 1 § 49
 <!-- {"label":"Art. 1 § 49","id":"NOR12010129","since":"1982-01-01"} -->
