@@ -24,7 +24,7 @@ language_status: "official"
 (3) Die in diesem Gesetz geregelten Angelegenheiten sind, sofern nicht anders bestimmt ist, vom Burgenländischen Müllverband (Abschnitt VII), im folgenden kurz Verband genannt, zu besorgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12004942","since":"1994-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40000590","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -84,7 +84,7 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 - 8. das Landschaftsbild beeinträchtigt werden kann.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12004945","since":"1994-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40000591","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 5**
 **Abfallvermeidung**
@@ -107,7 +107,7 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 (3) Bei Vorliegen der Bedingungen des § 4 Abs. 2 Z 2 hat die Landesregierung durch Verordnung Gebiete zu bezeichnen, in denen bestimmte Abfälle einer Verwertung unter Angabe einer Verwertungsmöglichkeit zuzuführen. sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12004947","since":"1994-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40000592","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **III. Abschnitt**
 **Planung und Vollziehung der abfallwirtschaftlichen Aufgaben**
@@ -130,7 +130,7 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 (6) Der Landes-Abfallwirtschaftsplan ist hinsichtlich Abs. 2 Z 6 für die Gemeinde rechtsverbindlich.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12004948","since":"1994-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40000593","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 8**
 **Abfallwirtschaftsbeirat**
@@ -171,7 +171,7 @@ Landesexekutive Burgenland,
 (2) Die Behandlung des Abfalls hat in einer hiefür geeigneten und genehmigten Abfallbehandlungsanlage (Abfallverwertungsanlage, Kompostierungsanlage, Abfallverbrennungsanlage oder geordnete Deponie udgl.) unter Berücksichtigung der Ziele und Grundsätze des § 4 zu erfolgen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12004951","since":"1994-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40000594","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 11**
 **Anschlußpflicht**
@@ -222,7 +222,7 @@ Hiebei dürfen keine vermeidbaren Belästigungen der Umwelt durch Staub, Geruch 
 (4) Die Eigentümer (Inhaber) der im Pflichtbereich gelegenen Grundstücke und die Eigentümer (Inhaber) von Grundstücken, denen einen Anschlußbewilligung gemäß § 13 erteilt wurde, haben für die erforderliche Reinigung der Müllsammelgefäße zu sorgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12004956","since":"1994-01-01"} -->
+<!-- {"label":"§ 16","id":"LBG40000595","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 16**
 **Anzahl und Art der Müllsammelgefäße, Zahl der Einsammlungen**
@@ -231,7 +231,7 @@ Hiebei dürfen keine vermeidbaren Belästigungen der Umwelt durch Staub, Geruch 
 (3) Die Anzahl der Abholungen ist entsprechend den Erfordernissen des § 4 durch Verordnung des Verbandes festzusetzen. Unter den gleichen Voraussetzungen kann der Verband die Zahl der jährlichen Abholungen für einzelne Grundstücke mit Bescheid ändern.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12004957","since":"1994-01-01"} -->
+<!-- {"label":"§ 17","id":"LBG40000596","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 17**
 **Bereitstellung, Benützung und Entleerung der Müllsammelgefäße**
@@ -245,7 +245,7 @@ Wird dieser Verpflichtung nicht entsprochen, hat der Verband den Ort der Aufstel
 (5) Wo die Zufahrt zu Grundstücken wegen der Beschaffenheit des Geländes, der Durchführung von Bauarbeiten, behördlicher Verfügungen oder technischer oder betrieblicher Gründe im Bereich der öffentlichen Müllabfuhr nicht oder zeitweise nicht möglich ist, kann der Verband nach Anhörung der Gemeinde anordnen, daß die Müllsammelgefäße auf einem vom Verband festgesetzten Standplatz bereitzustellen oder vom Verband hiefür zusätzlich an einem gemeinsamen Standplatz bereitgestellte Müllsammelgefäße zu benützen sind.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12004958","since":"1994-01-01"} -->
+<!-- {"label":"§ 18","id":"LBG40000597","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 18**
 **Eigentumsübergang**
@@ -256,7 +256,7 @@ Wird dieser Verpflichtung nicht entsprochen, hat der Verband den Ort der Aufstel
 (5) Auf betriebliche Abfälle, zu deren Behandlung die Anlagen des Verbandes nicht geeignet sind, und auf Wertgegenstände, die sich im Abfall befinden, finden Abs. 1 bis 3 keine Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12004959","since":"1994-01-01"} -->
+<!-- {"label":"§ 19","id":"LBG40000598","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 19**
 **Abfallbehälter, Gebote und Verbote**
@@ -298,7 +298,7 @@ Wird dieser Verpflichtung nicht entsprochen, hat der Verband den Ort der Aufstel
 (5) Über ein Ansuchen im Sinne des Abs. 1 und 2 hat der Verband binnen zwei Wochen zu entscheiden; wird diese Frist nicht eingehalten, so kann nach Ablauf der Frist mit der Sammlung, Beförderung und Behandlung begonnen werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12004963","since":"1994-01-01"} -->
+<!-- {"label":"§ 23","id":"LBG40000599","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 23**
 **Pflichten der Abfallsammler und -behandler**
@@ -306,7 +306,7 @@ Wird dieser Verpflichtung nicht entsprochen, hat der Verband den Ort der Aufstel
 (2) Abfälle gemäß Abs. 1 müssen einer entsprechenden Behandlung im Sinne dieses Gesetzes zugeführt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12004964","since":"1994-01-01"} -->
+<!-- {"label":"§ 24","id":"LBG40000600","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 24**
 **Abfuhrordnung**
@@ -350,7 +350,7 @@ Der Grundstückseigentümer hat auf allgemein zugänglichen Plätzen im Freien, 
 (2) Die Art der öffentlichen Abfallbehandlungsanlage (Abfallverwertungsanlage oder geordnete Deponie udgl.) ist unter Bedachtnahme auf den Landes-Abfallwirtschaftsplan (§ 7) nach den Zielen und Grundsätzen des § 4 festzusetzen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG12004969","since":"1994-01-01"} -->
+<!-- {"label":"§ 29","id":"LBG40000601","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 29**
 **Bewilligungspflicht, Verfahren**
@@ -390,7 +390,7 @@ Gemeinden der Abfallbehandlungsanlage und
 Die Betriebsordnung bedarf der Genehmigung der Bezirksverwaltungsbehörde. Die Genehmigung ist zu erteilen, wenn die Betriebsordnung den vorstehenden Bestimmungen entspricht. Der Betreiber der Abfallbehandlungsanlage ist verpflichtet, den Angaben nach Z 1 und 2 bei den Einfahrten in die Anlage in geeigneter Weise ersichtlich zu machen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12004970","since":"1994-01-01"} -->
+<!-- {"label":"§ 30","id":"LBG40000602","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 30**
 **Abfallrechtliche Bewilligung**
@@ -423,7 +423,7 @@ Wenn es aus Gründen der Überwachung der Einhaltung der Auflagen notwendig ist,
 Der Rechtsträger, der eine Abfallbehandlungsanlage betreibt, ist verpflichtet, die Anlage in einem der Bewilligung entsprechenden Zustand zu erhalten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG12004973","since":"1994-01-01"} -->
+<!-- {"label":"§ 33","id":"LBG40000603","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 33**
 **Aufsicht**
@@ -431,7 +431,7 @@ Der Rechtsträger, der eine Abfallbehandlungsanlage betreibt, ist verpflichtet, 
 (2) Werden bei der Überprüfung Mängel festgestellt, hat die Bezirksverwaltungsbehörde dem Betreiber der Abfallbehandlungsanlage die Beseitigung dieser Mängel entsprechend dem Stand der Technik (§ 2 Abs. 8 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 257/1993) binnen angemessener Frist mit Bescheid aufzutragen. § 34 ist sinngemäß anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG12004974","since":"1994-01-01"} -->
+<!-- {"label":"§ 34","id":"LBG40000604","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 34**
 **Abänderung von Bewilligungen**
@@ -447,7 +447,7 @@ Ergibt sich nach Erteilung einer Bewilligung gemäß § 30 bzw. nach Erteilung v
 (3) In der Bewilligung gemäß Abs. 2 sind unter Setzung einer angemessenen Frist jene Vorkehrungen aufzutragen, die ausschließen, daß die aufgelassene Anlage Mißstände aufweist, die den öffentlichen Interessen (§ 4 Abs. 3) zuwiderlaufen. Im Verfahren gemäß Abs. 2 kommt Parteistellung nur dem Rechtsträger der Anlage und dem Grundstückseigentümer zu.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40000606","since":"1994-01-01"} -->
+<!-- {"label":"§ 36","id":"LBG40000605","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 36**
 **Enteignung**
@@ -457,7 +457,7 @@ Ergibt sich nach Erteilung einer Bewilligung gemäß § 30 bzw. nach Erteilung v
 - 2. Es gelten hinsichtlich der Rückübereignung im Sinne des § 20 a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 420/1992, und zwar auch dann, wenn der Betrieb der Anlage vor Ablauf von zwangzig Jahren ab Rechtskraft der Enteignung dauernd eingestellt wird.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG12004977","since":"1994-01-01"} -->
+<!-- {"label":"§ 37","id":"LBG40000607","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 37**
 **Behandlung von Bauschutt, Bodenaushub und Abraummaterial**
@@ -466,7 +466,7 @@ Ergibt sich nach Erteilung einer Bewilligung gemäß § 30 bzw. nach Erteilung v
 (3) Für die Errichtung und den Betrieb von Anlagen zur Ablagerung von Bauschutt, Bodenaushub und Abraummaterial gelten die §§ 28 bis 36 mit Ausnahme der Bestimmung des § 29 Abs. 3 Z 12 sinngemäß.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG12004978","since":"1994-01-01"} -->
+<!-- {"label":"§ 38","id":"LBG40000608","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **VI. Abschnitt**
 **Pflichten und Verbote**
@@ -491,7 +491,7 @@ Bei Wechsel des Eigentumes (der Innehabung) an einem im Pflichtbereich gelegenen
 Die nach diesem Gesetz an Eigentümer von Grundstücken oder Baulichkeiten erlassenen Bescheide wirken auch gegen alle späteren Eigentümer. Dies gilt nicht für Bescheide nach § 41.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG12005160","since":"1994-01-01"} -->
+<!-- {"label":"§ 41","id":"LBG40000609","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 41**
 **Ablagerungsverbot, Beseitigung von widerrechtlichen Ablagerungen, Sanierung von Altlasten**
@@ -533,7 +533,7 @@ Die nach diesem Gesetz an Eigentümer von Grundstücken oder Baulichkeiten erlas
 (5) Das Amt eines Mitgliedes der Verbandsversammlung ist ein Ehrenamt. Den Mitgliedern der Verbandsversammlung gebührt aus den Mitteln des Verbandes eine pauschalierte Vergütung als Ersatz der mit der Ausübung ihres Amtes verbundenen baren Auslagen und des entgangenen Arbeitsverdienstes.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40000610","since":"1994-01-01","amended_by":"LGBl. Nr. 40/2000"} -->
+<!-- {"label":"§ 45","id":"LBG40001620","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->
 
 **§ 45**
 **Aufgaben der Verbandsversammlung**
@@ -549,7 +549,7 @@ und
 (2) Beschlüsse der Verbandsversammlung gemäß Abs. 1 Z 2 bis 7 bedürfen der Genehmigung der Landesregierung. Diese Genehmigung darf nur versagt werden, wenn durch die Beschlußfassung Rechtsvorschriften verletzt, die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichtes verhindert oder die ordnungsgemäße Erfüllung der dem Verband übertragenen Aufgaben oder seiner privatrechtlichen Verpflichtungen gefährdet würden, oder wenn die beabsichtigte Maßnahme für den Verband mit einem finanziellen Nachteil oder Risiko verbunden ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG12004985","since":"1994-01-01"} -->
+<!-- {"label":"§ 46","id":"LBG40001621","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->
 
 **§ 46**
 **Verbandsvorstand**
@@ -577,7 +577,7 @@ Der Verbandsvorstand ist in den Angelegenheiten des Verbandes das verwaltende un
 (3) Der Berufungskommission obliegt die endgültige Entscheidung über Berufungen gegen Bescheide der Verbandsbehörde erster Instanz (§ 49 Abs. 3). Sie ist in diesem Zuständigkeitsrahmen auch sachlich in Betracht kommende Oberbehörde im Sinne der verfahrensrechtlichen Vorschriften.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG12004988","since":"1994-01-01"} -->
+<!-- {"label":"§ 49","id":"LBG40001622","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->
 
 **§ 49**
 **Verbandsobmann und Verbandsobmannstellvertreter**
@@ -587,7 +587,7 @@ Der Verbandsvorstand ist in den Angelegenheiten des Verbandes das verwaltende un
 (4) Der Verbandsobmann und der Verbandsobmannstellvertreter werden im Verhinderungsfall in den Angelegenheiten der Abs. 2 und 3 durch ihre Vertreter (§ 46 Abs. 3 letzter Satz) vertreten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG12004989","since":"1994-01-01"} -->
+<!-- {"label":"§ 50","id":"LBG40001623","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->
 
 **§ 50**
 **Vertrauen zur Amtsführung**
@@ -620,7 +620,7 @@ Soweit durch dieses Gesetz nicht anders bestimmt wird, gelten für die Haushalts
 (2) Den Mitgliedern der Verbandsversammlung ist der Voranschlagsentwurf mindestens einen Monat vor der Beschlußfassung in der Verbandsversammlung zuzusenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG12004993","since":"1994-01-01"} -->
+<!-- {"label":"§ 54","id":"LBG40000614","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 54**
 **Änderung des Voranschlages, Nachtragsvoranschlag**
@@ -705,7 +705,7 @@ Der Verband unterliegt, soweit er Angelegenheiten des eigenen Wirkungsbereiches 
 (3) Sind zur Beitragsleistung Inhaber verpflichtet, haften die Eigentümer persönlich für die Beitragsschuld. Im Falle einer Änderung in den Eigentumsverhältnissen haftet der neue Eigentümer (Miteigentümer) für alle Beitragsschulden, die seit Beginn des Kalenderjahres, in dem die Änderung eingetreten ist, entstanden sind.
 
 ## § 64
-<!-- {"label":"§ 64","id":"LBG12005003","since":"1994-01-01"} -->
+<!-- {"label":"§ 64","id":"LBG40000615","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 64**
 **Höhe der Beiträge, Tarifverordnung**
@@ -728,7 +728,7 @@ Der Verband unterliegt, soweit er Angelegenheiten des eigenen Wirkungsbereiches 
 (4) Der Abfallbehandlungsbeitrag wird im Falle der Übergabe des Abfalls zur Behandlung mit dieser Übergabe fällig.
 
 ## § 66
-<!-- {"label":"§ 66","id":"LBG12005005","since":"1994-01-01"} -->
+<!-- {"label":"§ 66","id":"LBG40000616","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **IX. Abschnitt**
 **Abfallbehandlungsabgabe, Eigener Wirkungsbereich und Auskunftspflicht**
@@ -751,7 +751,7 @@ Die von der Gemeinde oder vom Verband nach diesem Gesetz zu besorgenden Aufgaben
 Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach dem VIII. Abschnitt erforderlichen Auskünfte zu erteilen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG12005008","since":"1994-01-01"} -->
+<!-- {"label":"§ 69","id":"LBG40000617","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **X. Abschnitt**
 **Straf-, Übergangs- und Schlußbestimmungen**
