@@ -2003,7 +2003,7 @@ In der Gehaltsstufe 16 ............................ 615 S.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12117150","since":"1999-05-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+<!-- {"label":"§ 173","id":"NOR12117541","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2065,6 +2065,7 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 - 2. § 77 Abs. 3 zweiter und dritter Satz sowie Abs. 6 erster Satz mit 1. Februar 2001,
 - 3. § 100 Abs. 1 Z 5 und 6 am ersten Tag des zweiten Monats nach Ablauf des Monats, in dem die Kundmachung des EUB-SVG erfolgt.
 (23) § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1999 treten mit 1. Jänner 1999 in Kraft.
+(24) § 34 Abs. 1, § 69 Abs. 2, § 70 Abs. 4 Z 1, § 72 Abs. 1 Z 4, § 76b Abs. 2, § 77 Abs. 1 und 5, § 125 Abs. 2 und § 169 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 treten mit 1. Jänner 1999 in Kraft. Mit Ablauf des 30. Juni 2001 tritt § 169 Abs. 1 letzter Satz in der bis dahin geltenden Fassung außer Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
