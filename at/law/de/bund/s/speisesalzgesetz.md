@@ -41,13 +41,13 @@ language_status: "official"
 - a) im Einzelhandel ausschließlich Vollsalz feilzuhalten und zu verkaufen ist;
 - b) bei gewerbsmäßiger Herstellung von Brot und Backwaren ausschließlich Vollsalz zu verwenden ist.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12143285","since":"1999-07-23"} -->
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12143286","since":"2002-01-01","amended_by":"BGBl. I Nr. 115/1999"} -->
 
-§ 5. (1) Wer einer oder mehrerer in den §§ 2 und 3 enthaltenen Anordnungen oder Verboten oder einer vom Landeshauptmann gemäß § 4 erlassenen Anordnung zuwiderhandelt, begeht, sofern die Tat nicht
+§ 5a. (1) Wer einer oder mehrerer in den §§ 2 und 3 enthaltenen Anordnungen oder Verboten oder einer vom Landeshauptmann gemäß § 4 erlassenen Anordnung zuwiderhandelt, begeht, sofern die Tat nicht
 - 1. den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder
 - 2. nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist,
-eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen.
+eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 6
