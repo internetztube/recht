@@ -723,10 +723,11 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 66a. Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind, soweit nicht ausdrücklich anderes bestimmt ist, als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR12064388","since":"1993-10-01","amended_by":"BGBl. Nr. 666/1993"} -->
+<!-- {"label":"§ 66b","id":"NOR12064423","since":"1993-11-27","amended_by":"BGBl. Nr. 799/1993"} -->
 
 § 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 666/1993 tritt mit 1. Oktober 1993 in Kraft.
+(3) Die §§ 53d Abs. 1 und 2 sowie 54d Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 799/1993 treten mit 1. Jänner 1994 in Kraft.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->
