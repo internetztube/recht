@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12109591","since":"1994-08-24","amended_by":"BGBl. Nr. 666/1994"} -->
+<!-- {"label":"§ 1","id":"NOR40017493","since":"2001-03-14","amended_by":"BGBl. II Nr. 124/2001"} -->
 
 § 1. Vom Geltungsbereich des Ausländerbeschäftigungsgesetzes sind ausgenommen:
 - 1. das ausländische Personal des auf Grund eines Übereinkommens zwischen den Vereinten Nationen und der Österreichischen Bundesregierung errichteten Europäischen Zentrums für Ausbildung und Forschung auf dem Gebiet der sozialen Wohlfahrt (BGBl. Nr. 31/1982) hinsichtlich seiner wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten im Rahmen dieses Zentrums;
@@ -43,13 +43,14 @@ Institut für Konfliktforschung,
 Österreichische Studiengesellschaft für Kybernetik,
 Mikrostrukturzentrum,
 Institut für den Donauraum,
-Wissenschaftliche Landesakademie für Niederösterreich in Krems, Forschungsinstitut für molekulare Pathologie GmbH., Fonds zur Förderung der wissenschaftlichen Forschung, International Helsinki Federation for Human Rights;
+Wissenschaftliche Landesakademie für Niederösterreich in Krems, Forschungsinstitut für molekulare Pathologie GmbH., Fonds zur Förderung der wissenschaftlichen Forschung, International Helsinki Federation for Human Rights, Polnische Akademie der Wissenschaften - Wissenschaftliches Zentrum in Wien;
 - 9. Ausländer hinsichtlich ihrer Lehr- oder Forschungstätigkeit an Einrichtungen zur Durchführung von Fachhochschul-Studiengängen gemäß dem Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993;
 - 10. Ausländer hinsichtlich ihrer militärfachlichen Tätigkeit an einer Dienststelle des Bundesministeriums für Landesverteidigung;
 - 11. Ausländer hinsichtlich ihrer wissenschaftlichen oder pädagogischen Tätigkeit oder im Rahmen ihrer Ausbildung an der Diplomatischen Akademie.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12107592","since":"1993-10-23","amended_by":"BGBl. Nr. 729/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40017497","since":"2001-03-14","amended_by":"BGBl. II Nr. 124/2001"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
 (2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
+(3) § 1 Z 12 in der Fassung der Verordnung BGBl. II Nr. 124/2001 tritt mit 1. April 2001 in Kraft.
