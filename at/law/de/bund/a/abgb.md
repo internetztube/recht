@@ -491,7 +491,7 @@ Vermutung der Unehelichkeit
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40044477","since":"2004-07-01"} -->
 
-§ 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Die Klage ist gegen das Kind zu richten. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
+§ 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
 (2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Pflegschaftsgericht.
 
 ## § 161
