@@ -1699,28 +1699,68 @@ zu erlassen.
 (2) Die zuständige Behörde hat auf Antrag zu entscheiden, ob und in welchem Ausmaß eine unterliegende Partei die dem Gegner im Verwaltungsverfahren erwachsenen Kosten zu ersetzen hat. Hiebei hat sie nach billigem Ermessen zu berücksichtigen, wieweit das Verfahren von der unterliegenden Partei leichtfertig oder mutwillig veranlaßt worden ist und inwieweit die Aufwendung der Kosten, deren Ersatz verlangt wird, zur zweckentsprechenden Rechtsverfolgung notwendig gewesen ist.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12091501","since":"1999-01-01"} -->
+<!-- {"label":"§ 187","id":"NOR40026453","since":"2004-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **XI. Hauptstück**
 **Hauptstellen für das Grubenrettungs- und das Gasschutzwesen**
-**Hüttenwerke mit Bergbuchseinlagen zugeschriebenen Anlagen**
-**(Anm.: aufgehoben mit Ablauf des 31. 12. 2001)**
+**Hüttenwerke mit Bergbuchseinlagen zugeschriebenen Anlagen (Anm.: aufgehoben)**
 **Fremdenbefahrungen**
 **Hauptstellen für das Grubenrettungs- und das Gasschutzwesen**
-§ 187. (1) Bergbauberechtigte, die Tätigkeiten der im § 2 Abs. 1 genannten Art unter Tag ausüben, haben zur Wahrnehmung gemeinsamer Aufgaben auf dem Gebiet des Grubenrettungswesens eine Hauptstelle für das Grubenrettungswesen zu errichten und zu unterhalten.
-(2) Bergbauberechtigte, die auf Kohlenwasserstoffe sich beziehende Tätigkeiten der im § 2 Abs. 1 genannten Art ausüben, haben zur Wahrnehmung gemeinsamer Aufgaben auf dem Gebiet des Gasschutzwesens eine Hauptstelle für das Gasschutzwesen zu errichten und zu unterhalten. Dies gilt auch für Bergbauberechtigte, die nicht auf Kohlenwasserstoffe sich beziehende Tätigkeiten der im § 2 Abs. 1 genannten Art ober Tag in brandgefährdeten, explosionsgefährdeten oder in Bereichen durchführen, in denen unatembare oder giftige Gase oder Dämpfe auftreten können, wenn die Bergbaubetriebe der Bergbauberechtigten nicht der Hauptstelle für das Grubenrettungswesen angeschlossen sind.
-(3) Es kann auch eine gemeinsame Hauptstelle für das Grubenrettungs- und das Gasschutzwesen gebildet werden. Überdies kann der Bundesminister für wirtschaftliche Angelegenheiten aus Gründen der Sicherheit und Zweckmäßigkeit die Schaffung mehrerer Hauptstellen durch Verordnung anordnen.
-(4) Die Hauptstellen haben durch ihre Organe besonders folgende Aufgaben wahrzunehmen:
-- 1. die Bergbauberechtigten in Fragen des Grubenrettungs- bzw. Gasschutzwesens zu beraten,
-- 2. den Zustand der Rettungsstellen und die Einsatzbereitschaft der Gruben- bzw. Gasschutzwehren als Sachverständige der Behörden zu überprüfen,
-- 3. Atemschutzgeräte, Wiederbelebungsgeräte, Hilfsmittel und Ersatzteile in ausreichender Anzahl für besondere Rettungswerke in gebrauchsfähigem Zustand bereitzuhalten,
-- 4. einen Plan für die gegenseitige Unterstützung bei Rettungswerken (Hauptrettungsplan) auszuarbeiten,
-- 5. die Führer und Gerätewarte der Gruben- bzw. Gasschutzwehren auszubilden und nachzuschulen sowie
-- 6. über Angelegenheiten des Grubenrettungs- bzw. Gasschutzwesens den Behörden Gutachten zu erstatten.
-(5) Nähere Vorschriften, besonders über Aufgaben und Befugnisse, Anzahl, Sitz, Organisation, Ausstattung und Beaufsichtigung der Hauptstellen erläßt der Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung.
+§ 187. (1) Die Wirtschaftskammer Österreich hat als Beauftragter der Bergbauberechtigten, die Tätigkeiten der im § 2 Abs. 1 genannten Art unter Tag ausüben, zur Wahrnehmung gemeinsamer Aufgaben auf dem Gebiet des Grubenrettungswesens eine Hauptstelle für das Grubenrettungswesen (Hauptstelle) zu errichten und zu unterhalten.
+(2) Die Wirtschaftskammer Österreich hat zur Leitung der Hauptstelle einen im Grubenrettungswesen ausgebildeten, erfahrenen Diplomingenieur der Studienrichtung Bergwesen (Bergingenieur) zu bestellen. Die Bestellung bedarf der Anerkennung durch den Bundesminister für Wirtschaft und Arbeit. Diese hat zu erfolgen, wenn die genannten Voraussetzungen vorliegen und an der Verlässlichkeit des vorgesehenen Leiters keine Zweifel bestehen.
+(3) Die Bergbauberechtigten haben insbesondere durch Bereitstellung von Grubenwehren, Arbeitstrupps für technische Hilfeleistung, Bergbauzubehör, Logistik und Management u. dgl. oder ersatzweise durch finanzielle Mittel zum Grubenrettungswesen beizutragen. Über die Art und das Ausmaß des Beitrages entscheidet der Bundesminister für Wirtschaft und Arbeit nach Maßgabe der Erfordernisse und Möglichkeiten mit Bescheid. Der Mindestbeitrag beträgt 1 000 Euro pro Jahr, bei Fremdenbefahrungen (§ 189) und bei den im § 2 Abs. 2 Z 5 angeführten Tätigkeiten zusätzlich 20 Cent pro Besucher.
+(4) Stellt der Bundesminister für Wirtschaft und Arbeit fest, dass der Bergbauberechtigte die vorgesehenen Beiträge nicht erbringt, hat er diesem die Herstellung des gesetzmäßigen Zustandes in einer angemessenen, sechs Monate nicht überschreitenden Frist mit Bescheid aufzutragen. Wird der gesetzmäßige Zustand nicht innerhalb der festgesetzten Frist hergestellt, hat der Bundesminister für Wirtschaft und Arbeit die Weiterführung des Bergbaubetriebes mit Bescheid zu untersagen.
+(5) Bergbauberechtigte, die auf Kohlenwasserstoffe sich beziehende Tätigkeiten der im § 2 Abs. 1 genannten Art ausüben, haben zur Wahrnehmung gemeinsamer Aufgaben auf dem Gebiet des Gasschutzwesens und zur Vorbereitung und Durchführung von Rettungswerken eine Hauptstelle für das Gasschutzwesen zu errichten und zu unterhalten. Dies gilt auch für Bergbauberechtigte, die nicht auf Kohlenwasserstoffe sich beziehende Tätigkeiten der im § 2 Abs. 1 genannten Art ober Tag in brandgefährdeten, explosionsgefährdeten oder in Bereichen durchführen, in denen unatembare oder giftige Gase oder Dämpfe auftreten können. Die Bergbaubetriebe der im ersten und zweiten Satz genannten Bergbauberechtigten können sich auch der Hauptstelle für das Grubenrettungswesen anschließen. Wird davon Gebrauch gemacht, gelten Abs. 3 und 4 sinngemäß.
+
+## § 187a
+<!-- {"label":"§ 187a","id":"NOR40026454","since":"2004-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+**Aufgaben der Hauptstellen für das Grubenrettungs- und das Gasschutzwesen**
+§ 187a. Die Hauptstellen haben durch ihre Organe besonders folgende Aufgaben wahrzunehmen:
+- 1. Beratung der Bergbauberechtigten in Fragen des Grubenrettungs- und Gasschutzwesens.
+- 2. Treffen geeigneter Vorkehrungen zur Unterstützung der Durchführung von Rettungswerken. Hiezu zählt insbesondere:
+  - a) ein Inventar der bei den Bergbaubetrieben verfügbaren Ausrüstungsgegenstände für Grubenwehren bzw. Gasschutzwehren zu erstellen,
+  - b) nötigenfalls Kooperations- und Hilfeleistungsverträge mit Einrichtungen des österreichischen Bundesheeres, Feuerwehren, Tunnelwehren, Rettungsdiensten, Katastrophenschutzeinrichtungen sowie ausländischen Grubenwehren oder Gasschutzwehren u. dgl. abzuschließen,
+  - c) einen Plan für die gegenseitige Unterstützung und Durchführung von Rettungswerken (Hauptrettungsplan) auszuarbeiten und diesen nach Erfordernis, mindestens aber einmal jährlich, zu aktualisieren,
+  - d) bei der Erstellung des Hauptrettungsplanes nach den Regeln der Technik und nach Maßgabe der Erfordernisse (Möglichkeit und Ausmaß eines Schadensereignisses, Anzahl der sich untertage aufhaltenden Personen, Dimension des Grubengebäudes, Gebirgsverhalten) und der Möglichkeiten (Grubenwehrtrupps bzw. Gasschutzwehrtrupps, Arbeitstrupps, Bergbauzubehör, Logistik, Management u. dgl.) die gegenseitige Hilfeleistung bei Unglücksfällen vorzubereiten.
+- 3. Sich wenigstens jährlich vom Zustand des Rettungswesens zu überzeugen und dem Bundesminister für Wirtschaft und Arbeit hierüber zu berichten und Gutachten zu erstatten.
+- 4. Nach den Regeln der montanistischen Wissenschaften und der Technik und nach Maßgabe des § 187d die Grundsätze insbesondere für
+  - a) die Organisation von Grubenwehren und Grubenrettungsstellen bzw. Gasschutzwehren und Gasrettungsstellen, die Trupps für technische Hilfeleistung, die ortskundigen Führer und ortskundigen Auskunftspersonen,
+  - b) die Aufnahme, die Mitgliedschaft und das Ausscheiden aus der Grubenwehr bzw. der Gasschutzwehr,
+  - c) die Ausbildung und Weiterbildung der mit dem Grubenrettungswesen bzw. Gasschutzwesen befassten Personen,
+  - d) den Übungsbetrieb von Grubenwehren bzw. Gasschutzwehren,
+  - e) die Alarmierung, Dienstanweisungen,
+  - f) den Einsatz und die Vorgangsweise beim Rettungswerk sowie
+  - g) das notwendige Bergbauzubehör
+festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 187b) am Grubenrettungswesen bzw. Gasschutzwesen Beteiligten sowie der Behörde und dem Landeshauptmann zur Kenntnis zu bringen.
+- 5. Überprüfung von Ausrüstungsgegenständen auf ihre Gebrauchsfähigkeit.
+
+## § 187b
+<!-- {"label":"§ 187b","id":"NOR40026455","since":"2004-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+§ 187b. Die Bergbauberechtigten haben der Hauptstelle für das Grubenrettungswesen oder für das Gasschutzwesen die eigenen Notfallpläne und das eigene Bergbaukartenwerk in der jeweils aktuellen Fassung sowie das Inventar ihrer Ausrüstungsgegenstände unverzüglich vorzulegen.
+
+## § 187c
+<!-- {"label":"§ 187c","id":"NOR40026456","since":"2004-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+**Betriebliche Grubenrettung**
+§ 187c. (1) Bei jedem Bergbau mit untertägigen Bereichen müssen, wenn Personen unter Tage beschäftigt werden, Vorkehrungen zur Durchführung der im Notfallplan (§ 109 Abs. 1) vorgesehenen Rettungswerke getroffen werden (betriebliche Grubenrettung).
+(2) Der Bergbauberechtigte hat jedem untertägig beschäftigten Arbeitnehmer jeweils einen umgebungsluftunabhängigen Selbstretter (Sauerstoffselbstretter) zur Verfügung zu stellen.
+(3) Soweit nicht nach § 187d eine Grubenwehr vorgeschrieben wurde, müssen bei jedem Bergbau, bei dem Personen unter Tage beschäftigt werden, mindestens zwei mit den Betriebsverhältnissen in den untertägigen Bereichen und mit dem Gebrauch von Atemschutzgeräten vertraute Personen zur Verfügung stehen, die bei den Rettungswerken als ortskundige Führer eingesetzt werden können.
+(4) Zur Verstärkung des betrieblichen Grubenrettungswesens können Kooperations- und Hilfeleistungsverträge mit den örtlichen Feuerwehren, Katastrophenhilfsdiensten usw. abgeschlossen werden, diesfalls ist mindestens einmal jährlich eine Übung mit den betroffenen Organisationen abzuhalten.
+(5) In allen übrigen Bergbauen mit untertägigen Bereichen hat wenigstens eine mit den Betriebsverhältnissen in den untertägigen Bereichen vertraute Person zur Verfügung zu stehen, die bei den Rettungswerken als ortskundige Auskunftsperson verwendet werden kann.
+
+## § 187d
+<!-- {"label":"§ 187d","id":"NOR40026457","since":"2004-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+**Grubenwehr**
+§ 187d. (1) Der Bundesminister für Wirtschaft und Arbeit kann für einen Bergbau nach Maßgabe der untertägig beschäftigten Personen oder der Weitläufigkeit des Grubengebäudes mit Bescheid anordnen, dass ein Grubenrettungsdienst mit einer Grubenwehr und einer Grubenrettungsstelle eingerichtet sein muss, wobei die Anzahl der ausgebildeten Mitglieder der Grubenwehr nach Art und Umfang der Aufgaben so festzusetzen ist, dass der Grubenrettungsdienst seine Aufgaben verlässlich erfüllen kann.
+(2) Die Mindeststärke der Grubenwehr hat zu betragen: ein Oberführer, ein Oberführer-Stellvertreter, zwei Truppführer, acht Grubenwehrmänner, ein Hauptgerätewart und ein Gerätewart. Die Grubenwehr ist aus zuverlässigen Personen zu bilden. Diese müssen Erfahrung in untertägigen Bereichen aufweisen.
+(3) Die Aktionseinheit in der Grubenwehr ist der Trupp. Er besteht aus einem Truppführer und in der Regel vier Grubenwehrmännern.
+(4) Der Bundesminister für Wirtschaft und Arbeit kann für einen Bergbau nach Maßgabe der untertägig beschäftigten Personen mit Bescheid anordnen, dass ein Stützpunkt für technische Hilfeleistung eingerichtet werden muss.
 
 ## § 187e
-<!-- {"label":"§ 187e","id":"NOR40028486","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+<!-- {"label":"§ 187e","id":"NOR40026458","since":"2004-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Einsatzleitung und überbetriebliches Rettungswerk**
 § 187e. (1) (Anm: tritt mit 1. 1. 2004 in Kraft)
@@ -1813,7 +1853,7 @@ zu erlassen.
 - 11. Art. IV des Immissionsschutzgesetzes Luft, BGBl. I Nr. 115/1997.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40028487","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+<!-- {"label":"§ 195","id":"NOR40026490","since":"2004-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Weitergeltung von Rechtsvorschriften**
 § 195. (1) Die nachstehend angeführten, als Bundesgesetze in Kraft stehenden Verordnungen, die sowohl Belange der Mineralrohstoffgewinnung als auch Belange des Arbeitnehmerschutzes regeln, gelten bis zur Neuregelung des betreffenden Gebietes oder einer Änderung durch eine Verordnung auf Grund dieses Bundesgesetzes, soweit Belange der Mineralrohstoffgewinnung betroffen sind, oder des ArbeitnehmerInnenschutzgesetzes, soweit Belange des Arbeitnehmerschutzes betroffen sind, im bisherigen Umfang weiter:
