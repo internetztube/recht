@@ -877,13 +877,10 @@ Anm. 2: gemäß BGBl. II Nr. 431/1997 für 1998: 241 S)
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR12115848","since":"1998-01-01"} -->
 
-**Vorläufige und endgültige allgemeine Beitragsgrundlage für die nach § 4 Abs. 4 Versicherten**
-§ 44a. (1) Für die nach § 4 Abs. 4 oder 5 versicherten Personen ist dann, wenn zum Zeitpunkt des Vertragsabschlusses
-- 1. die Höhe des vereinbarten Entgeltes oder
-- 2. die Dauer der vereinbarten Tätigkeit (Leistungserbringung)
-noch nicht feststeht, als vorläufige allgemeine Beitragsgrundlage der Betrag gemäß § 5a Abs. 1, erhöht um einen Schilling, heranzuziehen.
-(2) Für die endgültige Ermittlung der allgemeinen Beitragsgrundlage ist ein Jahresausgleich durchzuführen, wobei § 44 Abs. 8 anzuwenden ist. Die Beiträge sind auf Grund der endgültigen allgemeinen Beitragsgrundlage nachzubemessen. Ist die endgültige allgemeine Beitragsgrundlage ausschließlich auf Grund von Versicherungsverhältnissen gemäß § 4 Abs. 4 zu berechnen, so ist als endgültige allgemeine Beitragsgrundlage die vorläufige allgemeine Beitragsgrundlage heranzuziehen, wenn diese höher ist.
-(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 600/1996)
+**Allgemeine monatliche Beitragsgrundlage für ein geringfügiges Beschäftigungsverhältnis**
+§ 44a. (1) Steht ein Versicherter in einem Kalenderjahr in einem geringfügigen Beschäftigungsverhältnis gemäß § 5 Abs. 2, so ist für dieses eine Jahresbeitragsgrundlage zu bilden. Jahresbeitragsgrundlage ist das im jeweiligen Kalenderjahr aus dem geringfügigen Beschäftigungsverhältnis gebührende Gesamtentgelt mit Ausnahme der Sonderzahlungen.
+(2) Zur Ermittlung der allgemeinen monatlichen Beitragsgrundlage ist die Jahresbeitragsgrundlage gemäß Abs. 1 durch die Anzahl der Monate, in denen das geringfügige Beschäftigungsverhältnis ausgeübt wurde, zu teilen. Der auf Grund dieser Teilung auf einen Kalendermonat entfallende Teil der Jahresbeitragsgrundlage gilt als allgemeine monatliche Beitragsgrundlage und Entgelt im Sinne des § 5 Abs. 2.
+(3) Weist der Versicherte für das geringfügige Beschäftigungsverhältnis bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen (Entgelt im Sinne des § 5 Abs. 2) für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12113450","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1804,14 +1801,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 1,025)
 <!-- {"label":"§ 108b","id":"NOR12113473","since":"1998-01-01"} -->
 
 **Meßbetrag für die Höchstbeitragsgrundlage**
-§ 108b. Für das Kalenderjahr 1992 beträgt der Meßbetrag 1 050,17 S. Der Meßbetrag für jedes weitere Kalenderjahr ergibt sich aus der Vervielfachung des letzten Meßbetrages mit der Aufwertungszahl (§ 108 Abs. 2) des Kalenderjahres, für das der Meßbetrag neu festzusetzen ist. Der Meßbetrag ist auf Groschen zu runden. (Anm. 1)
-(_____________
-Anm. 1: Messbetrag
-gemäß BGBl. Nr. 854/1992 für 1993: 1 114,23 S
-gemäß BGBl. Nr. 889/1993 für 1994: 1 181,08 S
-gemäß BGBl. Nr. 1026/1994 für 1995: 1 240,13 S
-gemäß BGBl. Nr. 808/1995 für 1996: 1 293,46 S
-gemäß BGBl. Nr. 732/1996 für 1997: 1 343,90 S)
+§ 108b. Für das Kalenderjahr 1998 beträgt der Meßbetrag 1 380,01 S. Der Meßbetrag für jedes weitere Kalenderjahr ergibt sich aus der Vervielfachung des letzten Meßbetrages mit der Aufwertungszahl (§ 108 Abs. 2) des Kalenderjahres, für das der Meßbetrag neu festzusetzen ist. Der Meßbetrag ist auf Groschen zu runden.
 
 ## § 108c
 <!-- {"label":"§ 108c","id":"NOR12093577","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -4047,11 +4037,13 @@ An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, 
 **Vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit**
 § 253d. (1) Anspruch auf vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
 - 1. die Wartezeit erfüllt hat (§ 236),
-- 2. innerhalb der letzten 36 Kalendermonate vor dem Stichtag 24 Beitragsmonate der Pflichtversicherung oder innerhalb der letzten 180 Kalendermonate vor dem Stichtag 36 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung nachweist,
-- 3. in mindestens der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) eine gleiche oder gleichartige Tätigkeit ausgeübt hat und
-- 4. infolge seines (ihres) körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch diese Tätigkeit (Z 3) wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
+- 2. innerhalb der letzten 180 Kalendermonate vor dem Stichtag 72 Beitragsmonate der Pflichtversicherung nachweist,
+- 3. in mindestens der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) eine gleiche oder gleichartige Tätigkeit ausgeübt hat,
+- 4. infolge seines (ihres) körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch diese Tätigkeit (Z 3) wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt und
+- 5. bereits seit mindestens 20 Wochen gemäß Z 4 gemindert arbeitsfähig ist, wobei Zeiten des Anspruches auf Entgeltfortzahlung oder auf Krankengeld zu berücksichtigen sind.
 (2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 253b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 253b Abs. 3 ist anzuwenden.
 (3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
+(4) Ein Antrag auf vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 254
 <!-- {"label":"§ 254","id":"NOR12113528","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -4361,11 +4353,11 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
   - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
   - b) 420 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
-- 4. der (die) Versicherte am Stichtag (§ 223 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 lit. c jeweils in Betracht kommende Monatseinkommen übersteigt; als Erwerbseinkommen auf Grund einer sonstigen Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 lit. c jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung gemäß § 11 Abs. 2 zweiter Satz bleibt ebenfalls außer Betracht.
+- 4. der (die) Versicherte am Stichtag (§ 223 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung gemäß § 11 Abs. 2 zweiter Satz bleibt ebenfalls außer Betracht.
 (2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
 (3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
-(5) Ein Antrag auf vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
+(5) Ein Antrag auf vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 276c
 <!-- {"label":"§ 276c","id":"NOR12115927","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -4417,11 +4409,13 @@ An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, 
 **Vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit**
 § 276d. (1) Anspruch auf vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
 - 1. die Wartezeit erfüllt hat (§ 236),
-- 2. innerhalb der letzten 36 Kalendermonate vor dem Stichtag 24 Beitragsmonate der Pflichtversicherung oder innerhalb der letzten 180 Kalendermonate vor dem Stichtag 36 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung nachweist,
-- 3. in mindestens der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) eine gleiche oder gleichartige Tätigkeit ausgeübt hat und
-- 4. infolge seines (ihres) körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch diese Tätigkeit (Z 3) wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
+- 2. innerhalb der letzten 180 Kalendermonate vor dem Stichtag 72 Beitragsmonate der Pflichtversicherung nachweist,
+- 3. in mindestens der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) eine gleiche oder gleichartige Tätigkeit ausgeübt hat,
+- 4. infolge seines (ihres) körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch diese Tätigkeit (Z 3) wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt und
+- 5. bereits seit mindestens 20 Wochen gemäß Z 4 gemindert arbeitsfähig ist, wobei Zeiten des Anspruches auf Entgeltfortzahlung oder auf Krankengeld zu berücksichtigen sind.
 (2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 276b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 276b Abs. 3 ist anzuwenden.
 (3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
+(4) Ein Antrag auf vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme des Knappschaftssoldes, der Knappschaftspension sowie von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR12093799","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
