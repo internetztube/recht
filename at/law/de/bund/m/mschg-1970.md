@@ -32,15 +32,17 @@ language_status: "official"
 § 4. (1) Von der Registrierung ausgeschlossen sind Zeichen, die
 - 1. ausschließlich bestehen
   - a) aus Staatswappen, aus Staatsfahnen oder anderen staatlichen Hoheitszeichen oder aus Wappen inländischer Gebietskörperschaften,
-  - b) aus amtlichen Prüfungs- oder Gewährzeichen, die im Inland oder nach Maßgabe einer im Bundesgesetzblatt zu verlautbarenden Kundmachung (§ 6 Abs. 2) in einem ausländischen Staat für dieselben Waren oder Dienstleistungen, für die die Marke bestimmt ist, oder für gleichartige Waren oder Dienstleistungen eingeführt sind,
+  - b) aus amtlichen Prüfungs- oder Gewährzeichen, die im Inland oder nach Maßgabe einer im Bundesgesetzblatt zu verlautbarenden Kundmachung (§ 6 Abs. 2) in einem ausländischen Staat für dieselben Waren oder Dienstleistungen, für die die Marke bestimmt ist, oder für ähnliche Waren oder Dienstleistungen eingeführt sind,
   - c) aus Zeichen internationaler Organisationen, denen ein Mitgliedsland des Pariser Verbandes zum Schutz des gewerblichen Eigentums als Mitglied angehört, sofern die Zeichen im Bundesgesetzblatt kundgemacht worden sind. Für die Kundmachung gilt § 6 Abs. 2 letzter Satz;
-- 2. ausschließlich Angaben in Worten oder Bildern über Ort, Zeit oder Art der Herstellung, über die Beschaffenheit, über die Bestimmung, über Preis-, Mengen- oder Gewichtsverhältnisse der Ware oder über Ort, Zeit oder Art der Erbringung, über die Beschaffenheit, über die Bestimmung, über Preisverhältnisse oder Umfang der Dienstleistung enthalten;
-- 3. zur Bezeichnung bestimmter Gattungen von Waren oder Dienstleistungen im Verkehr allgemein gebräuchlich sind;
-- 4. ärgerniserregende oder sonst gegen die öffentliche Ordnung verstoßende Darstellungen, Aufschriften oder solche Angaben enthalten, die den tatsächlichen Verhältnissen nicht entsprechen und zur Täuschung des Publikums geeignet sind;
-- 5. nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, als Sortenbezeichnung für gleichartige Waren registriert sind.
-(Anm.: Z 6 bis Z 8 treten mit 23. 7. 1999 in Kraft)
+- 2. nicht als Marke gemäß § 1 eintragungsfähig sind;
+- 3. keine Unterscheidungskraft haben;
+- 4. ausschließlich aus Zeichen oder Angaben bestehen, welche im Verkehr zur Bezeichnung der Art, der Beschaffenheit, der Menge, der Bestimmung, des Wertes, der geographischen Herkunft oder der Zeit der Herstellung der Ware oder der Erbringung der Dienstleistung oder zur Bezeichnung sonstiger Merkmale der Ware oder Dienstleistung dienen können;
+- 5. ausschließlich aus Zeichen oder Angaben bestehen, die im allgemeinen Sprachgebrauch oder in den redlichen und ständigen Verkehrsgepflogenheiten zur Bezeichnung der Ware oder Dienstleistung üblich sind;
+- 6. ausschließlich aus der Form bestehen, die durch die Art der Ware selbst bedingt ist, oder aus der Form der Ware, die zur Herstellung einer technischen Wirkung erforderlich ist, oder aus der Form, die der Ware einen wesentlichen Wert verleiht;
+- 7. gegen die öffentliche Ordnung oder gegen die guten Sitten verstoßen;
+- 8. geeignet sind, das Publikum zum Beispiel über die Art, die Beschaffenheit oder die geographische Herkunft der Ware oder Dienstleistung zu täuschen;
 - 9. eine geographische Angabe enthalten oder aus ihr bestehen, durch die Weine gekennzeichnet werden und die für Weine bestimmt sind, die diesen Ursprung nicht haben, oder durch die Spirituosen gekennzeichnet werden und die für Spirituosen bestimmt sind, die diesen Ursprung nicht haben.
-(2) Die Registrierung wird jedoch im Fall des Abs. 1 Z 2 zugelassen, wenn das Zeichen in den beteiligten Verkehrskreisen als Kennzeichen der Waren oder Dienstleistungen des Unternehmens des Anmelders gilt.
+(2) Die Registrierung wird jedoch in den Fällen des Abs. 1 Z 3, 4 und 5 zugelassen, wenn das Zeichen innerhalb der beteiligten Verkehrskreise vor der Anmeldung infolge seiner Benutzung Unterscheidungskraft im Inland erworben hat.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12028525","since":"1970-12-01"} -->
@@ -156,8 +158,8 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12041068","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
-§ 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 950 S, darin enthalten eine Recherchengebühr (§ 21) in Höhe von 400 S und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 220 S, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 290 S.
-(2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 2 000 S und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 4) zu zahlen. Die Höhe des Druckkostenbeitrages hat sich nach dem Umfang der Veröffentlichung zu richten und ist durch Verordnung festzusetzen (§ 70 Abs. 1).
+§ 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 950 S, darin enthalten ein Entgelt für die Recherche (§ 21) in Höhe von 400 S, und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 220 S, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 290 S.
+(2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 2 000 S und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 5) zu zahlen (§ 72 Abs. 1).
 (3) Bereits gezahlte Gebühren gemäß Abs. 2 sind zurückzuerstatten, wenn die Anmeldung nicht zur Registrierung führt. Das gleiche gilt für den Druckkostenbeitrag (Abs. 2).
 (4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, beide in der jeweils geltenden Fassung, ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 1 200 S zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
 
@@ -204,9 +206,10 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 <!-- {"label":"§ 24","id":"NOR12041074","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
 § 24. (1) Die auf Grund zwischenstaatlicher Vereinbarungen eingeräumten Prioritätsrechte sowie Prioritätsrechte gemäß Abs. 2 sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
-(2) Die Prioritätserklärung ist binnen zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die Berichtigung der Prioritätserklärung beantragt werden. Der Antrag unterliegt einer Gebühr im Ausmaß der Hälfte der bei der Anmeldung zu entrichtenden Gebühren.
-(3) Hängt die Erlangung oder Aufrechterhaltung des Schutzrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege für diesen Nachweis (Prioritätsbelege) erforderlich und wann sie vorzulegen sind.
-(4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, nach amtlicher Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
+(2) Dem Anmelder steht innerhalb einer Frist von sechs Monaten nach dem Anmeldetag einer früheren Markenanmeldung, die bei einer Anmeldestelle eingereicht wurde, die nicht vom Geltungsbereich einer zwischenstaatlichen Vereinbarung über die Anerkennung der Priorität erfaßt ist, für eine dieselbe Marke betreffende spätere Anmeldung im Inland das Recht der Priorität der früheren Markenanmeldung zu, wenn eine entsprechende Gegenseitigkeit mit dieser Anmeldestelle durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt ist. Die Voraussetzungen und die Wirkungen dieses Prioritätsrechtes entsprechen denen des Artikels 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973.
+(3) Die Prioritätserklärung ist binnen zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die Berichtigung der Prioritätserklärung beantragt werden. Der Antrag unterliegt einer Gebühr im Ausmaß der Hälfte der bei der Anmeldung zu entrichtenden Gebühren.
+(4) Hängt die Erlangung oder Aufrechterhaltung des Schutzrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege für diesen Nachweis (Prioritätsbelege) erforderlich und wann sie vorzulegen sind.
+(5) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, nach amtlicher Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12041075","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
