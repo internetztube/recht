@@ -26,26 +26,56 @@ language_status: "official"
 6. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut, soweit nicht ausdrücklich an einzelnen Stellen dieses Bundesverfassungsgesetzes einzelne Bundesministerien mit Vollziehungsakten betraut werden.
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12003469","since":"1945-06-06"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12159975","since":"1957-03-30"} -->
 
-**Artikel I: Verbot der NSDAP.**
-§ 1. Die NSDAP, ihre Wehrverbände (SS, SA, NSKK, NSFK), ihre Gliederungen und angeschlossenen Verbände sowie alle nationalsozialistischen Organisationen und Einrichtungen überhaupt sind aufgelöst; ihre Neubildung ist verboten.
-Ihr Vermögen ist der Republik verfallen.
+**Artikel I.**
+**Aufhebung der Registrierungspflicht.**
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 4 bis 6, 13 und 17, StGBl. Nr. 13/1945)**
+§ 1. (1) Ab dem Inkrafttreten dieses Bundesverfassungsgesetzes finden Verzeichnungen in den besonderen Listen gemäß §§ 4 und 13 des Verbotsgesetzes 1947 (I. Hauptstück, Abschnitt II, Z 7 des Nationalsozialistengesetzes, BGBl. Nr. 25/1947) und Anmeldungen zur Verzeichnung nach § 5 des Verbotsgesetzes 1947 nicht mehr statt.
+(2) Ist eine Verzeichnung gemäß § 17 Abs. 2 oder 3 des Verbotsgesetzes 1947 bereits in Rechtskraft erwachsen, so gilt die Eintragung mit dem Inkrafttreten dieses Bundesverfassungsgesetzes als gestrichen. Die öffentliche Auflegung der Registrierungslisten gemäß § 6 des Verbotsgesetzes 1947 entfällt.
+(3) Anhängige Verfahren über die Verzeichnung sind einzustellen. Dies gilt jedoch nicht für Verfahren, die gemäß §§ 69 und 71 AVG. 1950 oder gemäß § 43 der Verordnung der Bundesregierung vom 10. März 1947, BGBl. Nr. 64, eingeleitet wurden oder noch eingeleitet werden.
+(4) Ab Inkrafttreten dieses Bundesverfassungsgesetzes können Verfahren gemäß § 68 AVG. 1950 oder § 43 der Verordnung der Bundesregierung vom 10. März 1947, BGBl. Nr. 64, nur noch eingeleitet werden, wenn der Betroffene nur auf Grund eines gerichtlichen Urteiles gemäß § 17 Abs. 2 lit. f des Verbotsgesetzes 1947 als belastet verzeichnet und diese Verurteilung nachher aufgehoben wurde.
+(5) Durch diese Regelung werden die Vorschriften über das Verfahren vor dem Verfassungsgerichtshof nicht berührt.
+(6) Die Bestimmungen des Abs. 2, erster Satz, stehen einer nach den Abs. 3 und 4 noch zulässigen Abänderung der Entscheidung über die Verzeichnung nicht entgegen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12003470","since":"1945-06-06"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12159986","since":"1957-03-30"} -->
 
-§ 2. Mandate der Mitglieder von Gebietskörperschaften oder Berufsvertretungen, die unmittelbar oder mittelbar auf Grund von Vorschlägen der NSDAP, der in § 1 genannten Organisationen und Einrichtungen oder ihrer Mitglieder erlangt worden sind, sind erloschen.
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 2. (1) Für Personen, auf die die Bestimmungen des § 1 Abs. 1 Anwendung finden, gelten, sofern sie nicht schon nach den bis zum Inkrafttreten dieses Bundesverfassungsgesetzes geltenden Bestimmungen von der Sühnepflicht ausgenommen sind, die in den §§ 5 und 6 angeführten Sonderbestimmungen.
+(2) Das gleiche gilt für Personen, auf die die Bestimmungen des § 1 Abs. 3, erster Satz, Anwendung finden.
+(3) Auf Antrag der für die Handhabung der Sonderbestimmungen der §§ 5 und 6 zuständigen Behörden haben die Verwaltungsbehörden, in letzter Instanz die im § 7 Abs. 1 des Verbotsgesetzes 1947 genannte Kommission (Feststellungsbehörden) festzustellen, ob und in welchem Umfang diese Personen der Verzeichnung in den Registrierungslisten unterliegen würden.
+(4) In den Fällen des Abs. 2 ist die Feststellung von jener Feststellungsbehörde zu treffen, bei der im Zeitpunkt des Inkrafttretens dieses Bundesverfassungsgesetzes das Registrierungsverfahren anhängig war.
+(5) In dem Verfahren nach den Abs. 1 bis 4 kommt den Personen, die im Verwaltungsverfahren nach den Sonderbestimmungen der §§ 5 und 6 Parteien oder Beteiligte sind, Parteistellung vor der Feststellungsbehörde zu.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12003471","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR12159976","since":"1957-03-30"} -->
 
-§ 3. Es ist jedermann untersagt, sich, sei es auch außerhalb dieser Organisationen, für die NSDAP oder ihre Ziele irgendwie zu betätigen.
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 3. Personen, auf die die Bestimmungen des § 2 Abs. 1 und 2 Anwendung finden, sind bei Handhabung der in den §§ 5 und 6 genannten Sonderbestimmungen so zu behandeln, wie wenn sie dem Personenkreis des § 4 Abs. 1 oder § 13 des Verbotsgesetzes 1947 angehören würden.
 
 ## Art. 1 § 3c
 <!-- {"label":"Art. 1 § 3c","id":"NOR12003474","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
 
 § 3c. Die Strafbarkeit der in den §§ 3a und 3b bezeichneten Handlungen erlischt, wenn der Schuldige aus eigenem Antrieb, ehe die Behörde sein Verschulden erfährt, alles, was ihm von der Organisation oder Verbindung und ihren Plänen bekannt ist, zu einer Zeit, da es noch geheim war und ein Schaden verhütet werden konnte, der Behörde entdeckt.
+
+## Art. 1 § 4
+<!-- {"label":"Art. 1 § 4","id":"NOR12159977","since":"1957-03-30"} -->
+
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 4. Die näheren Vorschriften über das Feststellungsverfahren und dessen Instanzenzug werden durch Verordnung getroffen.
+
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR12159978","since":"1957-03-30"} -->
+
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 5. Unterliegt eine Person nur zufolge § 1 Abs. 1 oder Abs. 3, erster Satz, nicht den Sühnefolgen nach § 18 lit. b des Verbotsgesetzes 1947, findet eine Nachzahlung weder von Bezugsvorschüssen im Sinne des § 3 Abs. 2 Beamten-Überleitungsgesetz, StGBl. Nr. 134/1945, noch von Bezügen statt.
+
+## Art. 1 § 6
+<!-- {"label":"Art. 1 § 6","id":"NOR12159979","since":"1957-03-30"} -->
+
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 6. Rechtswirkungen auf Grund der Bestimmungen des XIV. Hauptstückes, Abschnitt II und III, sowie des XV. Hauptstückes des Nationalsozialistengesetzes, BGBl. Nr. 25/1947, werden durch die Bestimmungen dieses Bundesverfassungsgesetzes nur soweit berührt, als dies in den Artikeln IV und V bestimmt ist.
 
 ## Art. 2 § 4
 <!-- {"label":"Art. 2 § 4","id":"NOR12003479","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
@@ -83,17 +113,40 @@ Desgleichen werden verzeichnet
 § 6. Die Listen sind nach Ortsgemeinden, in Wien und anderen großen Städten nach Bezirken, Gassen, beziehungsweise nach Hausnummern anzulegen. Sie sind öffentlich aufzulegen. Jedermann kann davon Abschriften herstellen.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR12003482","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR12159980","since":"1957-03-30"} -->
 
-§ 7. (1) Außer in den im § 4, Abs. (5), a, erwähnten Fällen kann wegen der Aufnahme vermeintlich nicht Registrierungspflichtiger oder der Nichtaufnahme vermeintlich Registrierungspflichtiger jedermann mündlich oder schriftlich Einspruch und Beschwerde erheben. Dies gilt auch für Vermerke im Sinne des § 4, Abs. (3). Über Einsprüche und Beschwerden entscheiden die Verwaltungsbehörden, in letzter Instanz eine Kommission beim Staatsamt für Inneres, die aus einem Richter als Vorsitzenden und sechs anderen Mitgliedern besteht, von denen mindestens zwei die Eignung zum Richteramt haben müssen.
-(2) Die in den besonderen Listen nach rechtskräftigem Abschluß des Registrierungsverfahrens verzeichneten und vermerkten Umstände sind für alle Gerichte und Verwaltungsbehörden bindend festgestellt, für die Gerichte jedoch, soweit sie im Strafverfahren nach der Strafprozeßordnung zu entscheiden haben, nur dann, wenn die Kommission beim Bundesministerium für Inneres schon entschieden hat.
-(3) Ist die Entscheidung eines Gerichtes oder einer Verwaltungsbehörde von der Feststellung von Umständen abhängig, die in den besonderen Listen zu verzeichnen oder zu vermerken sind, so haben diese Behörden ihr Verfahren von Amts wegen bis zur rechtskräftigen Beendigung des Verfahrens nach Abs. (1) zu unterbrechen, zugleich alle ihnen bekanntgewordenen Umstände der nach Abs. (1) zuständigen Behörde anzuzeigen und erforderlichenfalls um Einleitung des Verfahrens nach Abs. (1) zu ersuchen. Die Fortsetzung des unterbrochenen Verfahrens erfolgt auf Antrag oder von Amts wegen. Diese Bestimmungen gelten nicht für das gerichtliche Strafverfahren.
-(4) Die Registrierungsbehörden haben nach rechtskräftiger Beendigung des Registrierungsverfahrens auf Antrag oder auf Ersuchen von Behörden über den Inhalt der Eintragungen in die besonderen Listen Auszüge aus dem Register zu erteilen sowie Registrierungskarten auszustellen. Das Nähere über die Registrierungskarten wird durch Verordnung bestimmt.
+**Artikel II.**
+**Bestimmungen über die Beendigung der Sühnefolgen.**
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 7. (1) Die im Verbotsgesetz 1947 und sonstigen Gesetzen enthaltenen Sühnefolgen enden mit dem Inkrafttreten dieses Bundesverfassungsgesetzes für die in § 17 Abs. 2 und 3 des Verbotsgesetzes 1947 genannten Personen, sofern sie nicht bereits geeendet haben.
+(2) Sind die in Abs. 1 genannten Personen vor dem Inkrafttreten dieses Bundesverfassungsgesetzes bereits verstorben, so gelten die in § 18 lit. b Verbotsgesetz 1947 enthaltenen Sühnefolgen als am Tag vor dem Ableben beendet. Eine Nachzahlung von Bezugsvorschüssen im Sinne des § 3 Abs. 2 Beamten-Überleitungsgesetz, StGBl. Nr. 134/1945, oder von Bezügen findet nicht statt.
+
+## Art. 2 § 8
+<!-- {"label":"Art. 2 § 8","id":"NOR12159981","since":"1957-03-30"} -->
+
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 8. (1) Die Wirkungen von Sühnefolgen und Rechtsnachteilen, die vor dem Inkrafttreten dieses Bundesverfassungsgesetzes kraft Gesetzes oder durch rechtswirksame Maßnahmen eingetreten sind, bleiben unberührt, sofern in den folgenden Bestimmungen dieses Bundesverfassungsgesetzes nichts anderes bestimmt wird.
+(2) Anhängige Verfahren über den Eintritt von Sühnefolgen und Rechtsnachteilen sind nach den bisher geltenden Bestimmungen durchzuführen.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12003484","since":"1945-06-06"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR12159982","since":"1957-03-30"} -->
 
-§ 9. Die näheren Vorschriften über die Anlegung und Auflegung der Listen, das hiebei einzuhaltende Verfahren sowie über das Rechtsmittelverfahren werden durch Verordnung getroffen.
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 9. (1) Personen, bei denen auf Grund der Bestimmungen dieses Bundesverfassungsgesetzes die Sühnefolgen enden oder vor dem Inkrafttreten dieses Bundesverfassungsgesetzes bereits geendet haben, sowie deren Hinterbliebene sind nach Wegfall der entgegenstehenden Rechtsfolgen einer allfälligen Verurteilung unter Bedachtnahme auf die Bestimmungen des § 45 Abs. 3 nach dem Beamten-Überleitungsgesetz, StGBl. Nr. 134/1945, oder gleichartigen Bestimmungen zu behandeln, sofern nicht bereits eine solche Behandlung stattgefunden hat. In den Fällen des § 8 Abs. 2 und § 10 Abs. 1 und 2 Beamten-Überleitungsgesetz, StGBl. Nr. 134/1945, oder gleichartiger Bestimmungen hat bei rechtzeitiger Einbringung eines Antrages nach § 45 Abs. 3 als Tag der Wirksamkeit der Verfügung nach diesen Bestimmungen der 1. Oktober 1957, frühestens aber der Zeitpunkt nach Wegfall entgegenstehender Rechtsfolgen einer allfälligen Verurteilung zu gelten. Im Falle der Nachsicht der Fristversäumnis im Sinne des § 45 Abs. 3 hat als Beginn der Wirksamkeit der Verfügung der auf die Zustellung des Bescheides nächstfolgende Monatserste, frühestens jedoch der 1. Oktober 1957 zu gelten. Eine Zahlung von Bezugsvorschüssen im Sinne des § 3 Abs. 2 Beamten-Überleitungsgesetz, StGBl. Nr. 134/1945, findet in keinem Fall statt.
+(2) Verfügungen gemäß § 7, § 8 Abs. 2 oder § 10 des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945 oder gleichartiger Bestimmungen, die vor dem Ausscheiden nach den Bestimmungen des Nationalsozialistengesetzes, BGBl. Nr. 25/1947, oder vor dem Ausscheiden infolge einer Verurteilung wegen einer im § 17 Abs. 2 lit. f des Verbotsgesetzes 1947 oder im § 14 Abs. 1 angeführten strafbaren Handlung getroffen wurden, stehen der Behandlung nach Abs. 1 nicht entgegen.
+(3) Den in Abs. 1 genannten Personen oder ihren versorgungsberechtigten Angehörigen auf Grund des ehemaligen Dienstverhältnisses gewährte außerordentliche Versorgungsgenüsse, Untehaltsbeiträge oder andere fortlaufende Unterstützungen sind mit dem Wirksamwerden einer Verfügung nach Abs. 1 einzustellen.
+
+## Art. 2 § 10
+<!-- {"label":"Art. 2 § 10","id":"NOR12159983","since":"1957-03-30"} -->
+
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 10. Die Verpflichtung zur Entrichtung bereits festgesetzter Schuldigkeiten von Sühneabgaben bleibt unberührt. Bei der Einbringung ist jedoch jede Unbilligkeit zu vermeiden. Nach dem Inkrafttreten dieses Bundesverfassungsgesetzes sind Sühneabgaben sowie die in § 5 Z 2 der Vermögensverfallsamnestie, BGBl. Nr. 155/1956, genannten Beträge, die auf die einmalige Sühneabgabe entfallen würden, nicht mehr festzusetzen. Über anhängige Rechtsmittel ist zu entscheiden.
+
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR12159984","since":"1957-03-30"} -->
+
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
+§ 11. Ab dem Inkrafttreten dieses Bundesverfassungsgesetzes sind Wiedergutmachungsbeträge nach § 23 des Verbotsgesetzes 1947, auch wenn sie bescheidmäßig festgestellt, aber noch nicht erstattet sind, nicht mehr zurückzuzahlen. Sie dürfen auch von dem zu erstattenden Vermögen nicht in Abzug gebracht werden.
 
 ## Art. 3 § 7
 <!-- {"label":"Art. 3 § 7","id":"NOR12159987","since":"1955-12-31"} -->
@@ -115,9 +168,17 @@ Desgleichen werden verzeichnet
 (5) Ein Verfahren wegen der im § 2 angeführten Verbrechen oder ein selbständiges Verfahren (§ 24 Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947), das nach den Bestimmungen der §§ 292 und 352 bis 362 StPO. neu durchzuführen ist, steht dem nach den §§ 51, 52, 54 StPO. örtlich zuständigen Gerichtshof erster Instanz (Geschwornengericht) zu.
 
 ## Art. 3 § 12
-<!-- {"label":"Art. 3 § 12","id":"NOR12003487","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
+<!-- {"label":"Art. 3 § 12","id":"NOR12159985","since":"1957-03-30"} -->
 
-§ 12. In gleicher Weise ist strafbar, wer in der Zeit zwischen dem 1. Juli 1933 und dem 13. März 1938 durch beträchtliche finanzielle Zuwendungen die NSDAP, einen ihrer Wehrverbände (SS, SA, NSKK, NSFK, den NS-Soldatenring, den NS-Offiziersbund) ihre Gliederungen und angeschlossenen Verbände oder eine nationalsozialistische Organisation oder Einrichtung überhaupt gefördert hat oder wer durch Schädigung des österreichischen Wirtschaftslebens für Zwecke einer der angeführten Organisationen den Bestand des selbständigen Staates Österreich zu untergraben unternommen hat.
+**Artikel III.**
+**Strafrechtliche Bestimmungen.**
+**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 8, 10, 11 und 12StGBl. Nr. 13/1945)**
+§ 12. (1) Ein Strafverfahren ist nicht einzuleiten:
+- 1. wegen des Verbrechens nach § 8 des Verbotsgesetzes, StGBl. Nr. 134/1945;
+- 2. wegen des Verbrechens nach § 10 Abs. 1, § 11 und § 12 des Verbotsgesetzes 1947 (I. Hauptstück, Abschnitt I, Z 7 bis 9 des Nationalsozialistengesetzes, BGBl. Nr. 25/1947);
+- 3. wegen des Verbrechens nach § 20 Abs. 5 des Verbotsgesetzes 1947 (I. Hauptstück, Abschnitt I, Z 16a des Nationalsozialistengesetzes, BGBl. Nr. 25/1947);
+(Anm.: Z 4 bis 6 betrifft nicht das Verbotsgesetz)
+(Anm.: Abs. 2 betrifft Einstellung von Verfahren)
 
 ## Art. 3 § 13
 <!-- {"label":"Art. 3 § 13","id":"NOR12003488","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
