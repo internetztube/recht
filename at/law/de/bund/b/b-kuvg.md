@@ -313,6 +313,13 @@ der Beitragsgrundlage.
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
 (5) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind in der Weise zu runden, daß Beträge unter 50 Groschen unberücksichtigt bleiben und solche von 50 oder mehr Groschen als ein voller Schilling gerechnet werden. Das gleiche gilt für die Zuschläge des Dienstgebers nach Abs. 3.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12115512","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Beitragspflicht während des Präsenz- oder Ausbildungsdienstes**
+§ 22a. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Versicherten und seines Dienstgebers.
+(2) Der Bund hat an die Versicherungsanstalt für jeden Angehörigen (§ 56) des im Präsenz- oder Ausbildungsdienst stehenden Versicherten einen Pauschalbetrag in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe zu leisten.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12095487","since":"1983-01-01","amended_by":"BGBl. Nr. 78/1983"} -->
 
@@ -332,7 +339,7 @@ der Beitragsgrundlage.
 § 24a. Die Versicherungsanstalt hat die in einem Kalendermonat bei ihr eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR12095490","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"§ 24b","id":"NOR12116102","since":"1998-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 24b. (1) Überschreitet bei mehreren Pflichtversicherungen nach diesem Bundesgesetz und dem Allgemeinen Sozialversicherungsgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach diesem Bundesgesetz und nach dem Allgemeinen Sozialversicherungsgesetz die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten mit dem halben Beitragssatz zu erstatten; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 1 lit. d und § 51b des Allgemeinen Sozialversicherungsgesetzes sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen.
@@ -388,10 +395,10 @@ gemäß BGBl. II Nr. 454/1998 für 1999: 210 S)
 § 26b. Für die Einzahlung der Beiträge nach § 26a gilt § 23 mit der Maßgabe, daß die Beiträge gemäß § 26a Abs. 2 bei der Versicherungsanstalt bis zum 31. März eines jeden Jahres einzuzahlen sind.
 
 ## § 26c
-<!-- {"label":"§ 26c","id":"NOR12095495","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 26c","id":"NOR12115513","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-**Beitragspflicht während des Präsenzdienstes**
-§ 26c. Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht die Beitragspflicht des Dienstgebers in der Unfallversicherung.
+**Beitragspflicht während des Präsenz- oder Ausbildungsdienstes**
+§ 26c. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Dienstgebers in der Unfallversicherung.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12095496","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
@@ -655,12 +662,12 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12095526","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 55","id":"NOR12115514","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Anspruchsberechtigung während der Versicherung und nach dem Ausscheiden aus der Versicherung**
 § 55. (1) Versicherte und deren Angehörige (§ 56) haben Anspruch auf die Leistungen der Krankenversicherung, wenn der Versicherungsfall während der Versicherung eingetreten ist oder die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung beziehungsweise über das Ende der Angehörigeneigenschaft hinaus weiterzugewähren, solange es sich um ein und denselben Versicherungsfall handelt.
 (2) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die in Abs. 1 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
-(3) Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht der Anspruch des Wehrpflichtigen auf Leistungen der Krankenversicherung für seine Person.
+(3) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 55a
 <!-- {"label":"§ 55a","id":"NOR12095527","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -669,7 +676,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 § 55a. Tritt im Falle des § 55 Abs. 1 zweiter Satz während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Hiebei sind die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12095528","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 56","id":"NOR12116105","since":"1998-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -1539,7 +1546,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Der Versicherungsvertreter (Stellvertreter) hat von der Annahme seiner Entsendung (§ 133) die Versicherungsanstalt nachweislich in Kenntnis zu setzen und ist unbeschadet des § 137 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung bei der Versicherungsanstalt zur Ausübung seines Amtes ab dem Zeitpunkt, ab dem er entsandt ist, berechtigt.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12095622","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 135","id":"NOR12116111","since":"1998-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Enthebung von Versicherungsvertretern (Stellvertretern)**
 § 135. (1) Ein Versicherungsvertreter (Stellvertreter) ist seines Amtes zu entheben:
