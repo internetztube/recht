@@ -40,11 +40,11 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch VfGH, BGBl. Nr. 209/1954)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40252920","since":"1954-09-01","amended_by":"BGBl. Nr. 209/1954"} -->
+<!-- {"label":"§ 5","id":"NOR12013410","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 5. (1) Während der Dauer der öffentlichen Verwaltung ruhen die Befugnisse des bisher Verfügungsberechtigten und bei juristischen Personen die Befugnisse ihrer Organe und deren Mitglieder, soweit sie nicht mit Genehmigung des zuständigen Bundesministeriums (§ 1 Abs. 1) zum Zweck eines der Ausschaltung der in § 2, lit. a bis e bezeichneten Personen dienenden Umbaues zusammentreten und entsprechende Beschlüsse fassen. Die Rechte dieser Personen sind hiebei durch die für sie zu bestellenden öffentlichen Verwalter (§ 1) zu vertreten. (BGBl. Nr. 163/1949, P. 1 Z. 1 lit. a, BGBl. Nr. 24/1950 und BGBl. Nr. 54/1952, Art. I Z. 3.)
 (2) Die Befugnisse von Prokuristen und Handlungsbevollmächtigten bleiben bestehen, wenn nicht die öffentlichen Verwalter anders verfügen.
-(3) Ist das Unternehmen in das Handels- oder Genossenschaftsregister eingetragen, so ist die Eintragung der Bestellung und Enthebung eines öffentlichen Verwalters in das Register durch Übersendung einer Ausfertigung des Bescheides (§ 24) zu veranlassen.
+(3) Ist das Unternehmen in das Firmenbuch eingetragen, so ist die Eintragung der Bestellung und Enthebung eines öffentlichen Verwalters in das Register durch Übersendung einer Ausfertigung des Bescheides (§ 24) zu veranlassen.
 (4) Gehören zum Unternehmen Liegenschaften oder bücherliche Rechte, so ist eine Ausfertigung des Bescheides auch dem Grundbuchgericht zu übersenden, das die Bestellung des öffentlichen Verwalters im Grundbuch anzumerken hat. Desgleichen ist dem Grundbuchgericht eine Ausfertigung des Bescheides über die Enthebung des öffentlichen Verwalters zu übersenden, das die Anmerkung zu löschen hat.
 
 ## § 6
