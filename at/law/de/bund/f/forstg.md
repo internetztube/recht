@@ -1501,26 +1501,6 @@ nicht übersteigt. In den Fällen der lit. b ist unabhängig von der Höhe des E
 - b) der Lern- und Arbeitsmittelbeiträge so, daß sie kostendeckend sind,
 festzusetzen. Die Beiträge fließen dem Bund zu.
 
-## § 125
-<!-- {"label":"§ 125","id":"NOR12132256","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
-
-§ 125. (Anm.: Aufgehoben durch BGBl. Nr. 576/1987.)
-
-## § 126
-<!-- {"label":"§ 126","id":"NOR12132257","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
-
-§ 126. (Anm.: Aufgehoben durch BGBl. Nr. 576/1987.)
-
-## § 127
-<!-- {"label":"§ 127","id":"NOR12132258","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
-
-§ 127. (Anm.: Aufgehoben durch BGBl. Nr. 576/1987.)
-
-## § 128
-<!-- {"label":"§ 128","id":"NOR12132259","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
-
-§ 128. (Anm.: Aufgehoben durch BGBl. Nr. 576/1987.)
-
 ## § 129
 <!-- {"label":"§ 129","id":"NOR12132260","since":"1976-01-01"} -->
 
