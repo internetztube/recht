@@ -92,16 +92,16 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 § 7. Übt ein in der Pensionsversicherung nach § 2 Pflichtversicherter zugleich auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz begründet und übersteigt die Summe der Beitragsgrundlagen die Höchstbeitragsgrundlage, so ist Beitragsgrundlage in der Pensionsversicherung nach § 2 nur der Betrag, der im Rahmen der Höchstbeitragsgrundlage verhältnismäßig dem Anteil der Einkünfte aus der die Pflichtversicherung in der Pensionsversicherung nach § 2 begründenden Erwerbstätigkeit an den Gesamteinkünften entspricht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12116139","since":"1998-01-01","amended_by":"BGBl. I Nr. 141/1998"} -->
+<!-- {"label":"§ 8","id":"NOR40060190","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Beiträge in der Pensionsversicherung**
-§ 8. Als Beitrag zur Pensionsversicherung haben für die Dauer der Versicherung die Pflichtversicherten und die Weiterversicherten 20 vH der Beitragsgrundlage zu leisten. § 33 Abs. 9 GSVG ist mit der Maßgabe anzuwenden, daß der vom Weiterversicherten selbst zu tragende Beitragsteil 10,25% der Beitragsgrundlage beträgt und der aus Mitteln des Bundes zu tragende Beitragsteil 9,75% der Beitragsgrundlage.
+§ 8. Als Beitrag zur Pensionsversicherung haben für die Dauer der Versicherung die Pflichtversicherten und die Weiterversicherten 22,8% der Beitragsgrundlage zu leisten. Davon entfallen auf die Versicherten 20% und auf den Bund 2,8% als Partnerleistung. § 33 Abs. 9 GSVG ist anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12098445","since":"1979-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40060191","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Beitrag des Bundes**
-§ 9. Von den Bestimmungen des § 34 des Gewerblichen Sozialversicherungsgesetzes sind nur die Abs. 2 und 3 entsprechend anzuwenden, § 34 Abs. 2 jedoch mit der Maßgabe, daß unter den Aufwendungen auch die Aufwendungen nach diesem Bundesgesetz und unter den Erträgen auch die Erträge nach diesem Bundesgesetz zu verstehen sind.
+§ 9. § 34 GSVG ist so anzuwenden, dass unter den Aufwendungen auch die Aufwendungen nach diesem Bundesgesetz und unter den Erträgen auch die Erträge nach diesem Bundesgesetz zu verstehen sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12098447","since":"1992-01-01","amended_by":"BGBl. Nr. 680/1991"} -->
