@@ -125,6 +125,13 @@ Im Verfahren über eine Nichtigkeitsklage kann der Staatsanwalt, auch wenn er di
 **§ 85**
 In den Fällen, in denen der als Partei auftretende Staatsanwalt unterliegt, sind Kostenersätze dem Staate aufzuerlegen (§§ 40 ff. der österreichischen Zivilprozeßordnung).
 
+## § 86
+<!-- {"label":"§ 86","id":"NOR12024776","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+**§ 86**
+(1) Zur Mitwirkung in Ehesachen ist der Staatsanwalt am Sitze des Prozeßgerichts zuständig, in Wien der Staatsanwalt beim Landesgericht für Strafsachen Wien I.
+(2) (Anm.: Aufgehoben durch Art. III BGBl. Nr. 403/1977.)
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12024778","since":"1938-08-01"} -->
 
