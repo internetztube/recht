@@ -31,7 +31,7 @@ soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes (§49 Abs.1
 - b) des Tabak-, Branntwein- und Salzmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12043774","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 3","id":"NOR12043698","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 §3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im §1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im §2 lit.a angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art. (2) Zu den Nebenansprüchen gehören insbesondere
 - a) die Abgabenerhöhungen,
@@ -40,6 +40,7 @@ soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes (§49 Abs.1
 - d) die Nebengebühren der Abgaben, wie die Stundungszinsen, der Säumniszuschlag und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
 (3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Vorschriften der Bundesabgabenordnung und aller Gesetze, die Abgaben im Sinn des Abs.1 sowie Monopole (§2 lit.b) regeln oder sichern.
 (4) Die von den Abgabenbehörden des Bundes zu Beiträgen zu erhebenden Nebenansprüche sind Einnahmen des Bundes.
+(5) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12043775","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -401,7 +402,7 @@ A. Abgabenbehörden.
 §52. Unbeschadet anderer gesetzlicher Anordnungen sind für die sachliche Zuständigkeit und für den Amtsbereich der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes, BGBl. Nr.18/1975, maßgeblich.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12043826","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 53","id":"NOR12043699","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 - 3. Örtliche Zuständigkeit.
   - a) Behörden erster Instanz.
@@ -409,7 +410,7 @@ A. Abgabenbehörden.
 - a) bei zum land- und forstwirtschaftlichen Vermögen gehörenden Betrieben, bei Grundstücken und Betriebsgrundstücken sowie bei Gewerbeberechtigungen, die nicht zu einem gewerblichen Betrieb gehören, das Finanzamt, in dessen Bereich die wirtschaftliche Einheit (Untereinheit) gelegen ist (Lagefinanzamt). Erstreckt sich diese auf den Amtsbereich mehrerer Finanzämter, so ist das Finanzamt zuständig, in dessen Bereich der wertvollste Teil der wirtschaftlichen Einheit (Untereinheit) gelegen ist;
 - b) bei gewerblichen Betrieben und bei Gewerbeberechtigungen, die zu einem gewerblichen Betrieb gehören, das Finanzamt, in dessen Bereich sich die Geschäftsleitung des Betriebes befindet (Betriebsfinanzamt). Ist diese im Ausland, so gilt als Betriebsfinanzamt jenes Finanzamt, in dessen Bereich sich die wirtschaftlich bedeutendste inländische Betriebsstätte des ausländischen Betriebes befindet;
 - c) bei freien Berufen das Finanzamt, in dessen Bereich die Berufstätigkeit vorwiegend ausgeübt wird.
-(2) Für die im §189 Abs.1 vorgesehene Feststellung des gemeinen Wertes ist das zur Erhebung der Körperschaftsteuer der Gesellschaft berufene Finanzamt (§58) und für die im §189 Abs.3 vorgesehene Feststellung des gemeinen Wertes ist das Betriebsfinanzamt (Abs.1 lit.b) der Bank örtlich zuständig.
+(2) Für die im §189 vorgesehene Feststellung des gemeinen Wertes ist das für die Erhebung der Körperschaftsteuer der betreffenden juristischen Person berufene Finanzamt (§58) örtlich zuständig.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12043827","since":"1962-01-01"} -->
@@ -725,9 +726,9 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 95. Sonstige Erledigungen einer Abgabenbehörde können mündlich ergehen, soweit nicht die Partei eine schriftliche Erledigung verlangt. Der Inhalt mündlicher Erledigungen mit Ausnahme solcher der Zollämter im Reiseverkehr und kleinen Grenzverkehr ist in Aktenvermerken festzuhalten.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12043869","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+<!-- {"label":"§ 96","id":"NOR12043700","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
-§96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die in Lochkartentechnik oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+§ 96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Leiter der auf der Ausfertigung bezeichneten Abgabenbehörde genehmigt.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12043870","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -757,11 +758,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 102. Wenn wichtige Gründe hiefür vorliegen, hat die Abgabenbehörde die schriftlichen Ausfertigungen mit Zustellnachweis zuzustellen. Bei Vorliegen besonders wichtiger Gründe ist die Zustellung zu eigenen Handen des Empfängers zu bewirken.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12043876","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 103","id":"NOR12043701","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 §103. (1) Ungeachtet einer Zustellungsbevollmächtigung sind Vorladungen (§91) dem Vorgeladenen zuzustellen. Im Einhebungsverfahren ergehende Erledigungen können aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung und Beschleunigung des Verfahrens, trotz Vorliegens einer Zustellungsbevollmächtigung wirksam dem Vollmachtgeber unmittelbar zugestellt werden.
 (2) Eine Zustellungsbevollmächtigung ist Abgabenbehörden gegenüber unwirksam, wenn sie sich nicht auf alle dem Vollmachtgeber zugedachten Erledigungen erstreckt, die im Zuge eines Verfahrens ergehen oder Abgaben betreffen, hinsichtlich derer die Gebarung gemäß §213 zusammengefaßt verbucht wird.
-(3) Wird durch einen Bescheid gemäß den §§299 oder 300 eine Klaglosstellung (§33 des Verwaltungsgerichtshofgesetzes1965, BGBl. Nr.2; §86 des Verfassungsgerichtshofgesetzes1953, BGBl. Nr.85) bewirkt, so gilt insoweit die gegenüber dem Verwaltungs- oder Verfassungsgerichtshof wirksame Zustellungsbevollmächtigung auch gegenüber der den Bescheid erlassenden Abgabenbehörde als erteilt.
+(3) Wird durch einen Bescheid gemäß den §§299 oder 300 eine Klaglosstellung (§33 Verwaltungsgerichtshofgesetz1985, BGBl. Nr.10; §86 Verfassungsgerichtshofgesetz1953, BGBl. Nr.85) bewirkt, so gilt insoweit die gegenüber dem Verwaltungsgerichtshof oder dem Verfassungsgerichtshof wirksame Zustellungsbevollmächtigung auch gegenüber der den Bescheid erlassenden Abgabenbehörde als erteilt.
 (4) Wird ein Anbringen von mehreren Personen gemeinsam eingebracht, so kann, soweit nicht §101 anzuwenden ist, aus den im Abs.1 angeführten Gründen der an erster Stelle genannten Person mit Wirkung für alle Personen, die das Anbringen gestellt haben, zugestellt werden, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 
 ## § 104
@@ -1292,9 +1293,9 @@ Die Anfertigung und Aufbewahrung einer Durchschrift (Zweitschrift) kann bei fort
 § 174. Jeder Zeuge ist zu Beginn seiner Vernehmung über die für die Vernehmung maßgeblichen persönlichen Verhältnisse zu befragen, über die gesetzlichen Weigerungsgründe zu belehren und zu ermahnen, daß er die Wahrheit anzugeben habe und nichts verschweigen dürfe; er ist auch auf die strafrechtlichen Folgen einer falschen Aussage aufmerksam zu machen. Entsprechendes gilt, wenn die Vernehmung durch Einholung einer Zeugenaussage auf schriftlichem Weg erfolgt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12043949","since":"1962-01-01"} -->
+<!-- {"label":"§ 175","id":"NOR12043702","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
-§175. Hält die Abgabenbehörde die eidliche Einvernahme eines Zeugen über bestimmte Tatsachen von besonderer Tragweite für unbedingt erforderlich, so kann der Zeuge durch den Vorstand der Abgabenbehörde oder durch einen ihr zugewiesenen rechtskundigen Bediensteten unter Beiziehung eines Schriftführers eidlich vernommen werden. Die Bestimmungen des Gesetzes vom 3.Mai 1868, RGBl. Nr.33, zur Regelung des Verfahrens bei den Eidesablegungen vor Gericht, finden sinngemäß Anwendung.
+§ 175. Hält die Abgabenbehörde die eidliche Einvernahme eines Zeugen über bestimmte Tatsachen von besonderer Tragweite für unbedingt erforderlich, so kann der Zeuge durch den Leiter der Abgabenbehörde oder durch einen ihr zugewiesenen rechtskundigen Bediensteten unter Beiziehung eines Schriftführers eidlich vernommen werden. Die Bestimmungen des Gesetzes vom 3. Mai 1868, RGBl. Nr. 33, zur Regelung des Verfahrens bei den Eidesablegungen vor Gericht, finden sinngemäß Anwendung.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12043950","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1393,11 +1394,11 @@ nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unterne
 (4) Die Vorschriften des Abs.1 finden keine Anwendung, wenn das unbewegliche Vermögen (Abs.1 lit.a und d) nicht im Inland gelegen oder wenn in den Fällen des Abs.1 lit.b die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit weder ihre Geschäftsleitung, noch ihren Sitz, noch eine Betriebsstätte im Inland hat. Eine Feststellung nach Abs.1 lit.d hat zu unterbleiben, wenn hinsichtlich aller Grundstücksanteile Wohnungseigentum besteht.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12043963","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 189","id":"NOR12043703","since":"1987-07-18"} -->
 
-§189. (1) Der gemeine Wert für inländische Aktien, für Anteile an inländischen Gesellschaften mit beschränkter Haftung und für inländische Genußscheine kann einheitlich und gesondert festgestellt werden, wenn für diese Anteile oder Genußscheine keine Steuerkurswerte festgesetzt worden sind und die Anteile oder Genußscheine im Inland auch keinen Kurswert haben.
-(2) Die Feststellung (Abs.1) hat auf Antrag zu erfolgen, kann aber auch von Amts wegen getroffen werden. Zur Antragstellung sind die Gesellschaften, um deren Anteile oder Genußscheine es sich handelt, sowie diejenigen, denen diese Anteile oder Genußscheine gehören, berechtigt.
-(3) Die Bestimmungen der Abs.1 und 2 finden auf Partizipationsscheine im Sinne des Kreditwesengesetzes, BGBl. Nr.63/1979, in der jeweils geltenden Fassung, sinngemäß Anwendung.
+§ 189. (1) Der gemeine Wert für inländische Aktien, für Anteile an inländischen Gesellschaften mit beschränkter Haftung und für inländische Genußscheine kann einheitlich und gesondert festgestellt werden, wenn für diese Anteile oder Genußscheine keine Steuerkurswerte festgesetzt worden sind und die Anteile oder Genußscheine im Inland auch keinen Kurswert haben.
+(2) Die Feststellung (Abs. 1) hat auf Antrag zu erfolgen, kann aber auch von Amts wegen getroffen werden. Zur Antragstellung sind die Gesellschaften, um deren Anteile oder Genußscheine es sich handelt, sowie diejenigen, denen diese Anteile oder Genußscheine gehören, berechtigt.
+(3) Abs. 1 und 2 sind sinngemäß auf Partizipationsscheine (§ 75 Abs. 4 Bewertungsgesetz 1955, BGBl. Nr. 148) anzuwenden.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR12043964","since":"1986-01-01","amended_by":"BGBl. Nr. 537/1985"} -->
@@ -1406,13 +1407,13 @@ nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unterne
 (2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR12043965","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 191","id":"NOR12043704","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 §191. (1) Der Feststellungsbescheid ergeht
 - a) in den Fällen des §186: an denjenigen, dem die wirtschaftliche Einheit (Untereinheit) zugerechnet wird, wenn jedoch am Gegenstand der Feststellung mehrere beteiligt sind, an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, an der die Beteiligung im Feststellungszeitpunkt bestanden hat;
 - b) in den Fällen des §187: an den Unternehmer;
 - c) in den Fällen des §188: an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, deren Gesellschaftern (Mitgliedern) gemeinschaftliche Einkünfte zugeflossen sind;
-- d) in den Fällen des §189: an die Gesellschaft, um deren Anteile oder Genußscheine, oder an die Bank, um deren Partizipationsscheine es sich handelt, und wenn der Wert auf Antrag der Inhaber von Anteilen, Genußscheinen oder Partizipationsscheinen festgestellt wurde, auch an die Antragsteller;
+- d) in den Fällen des §189: an die juristische Person, um deren Anteile, Genußscheine oder Partizipationsscheine es sich handelt, und wenn der Wert auf Antrag der Inhaber von Anteilen, Genußscheinen oder Partizipationsscheinen festgestellt wurde, auch an die Antragsteller;
 - e) in allen übrigen Fällen: an die von der Feststellung Betroffenen.
 (2) Ist eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in dem Zeitpunkt, in dem der Feststellungsbescheid ergehen soll, bereits beendigt, so hat der Bescheid an diejenigen zu ergehen, die in den Fällen des Abs.1 lit.a am Gegenstand der Feststellung beteiligt waren oder denen in den Fällen des Abs.1 lit.c gemeinschaftliche Einkünfte zugeflossen sind.
 (3) Einheitliche Feststellungsbescheide wirken gegen alle,
@@ -1538,11 +1539,11 @@ C. Steuermeßbeträge.
 (2) Wird ein der Erbschafts- und Schenkungssteuer oder der Grunderwerbsteuer unterliegender Erwerbsvorgang nicht ordnungsgemäß der Abgabenbehörde angezeigt, so beginnt die Verjährung des Rechtes zur Festsetzung dieser Abgaben nicht vor Ablauf des Jahres, in dem die Abgabenbehörde von dem Erwerbsvorgang Kenntnis erlangt; dies gilt sinngemäß auch für die gemäß §18 Abs.3 Grunderwerbsteuergesetz1955, BGBl. Nr.140, zu erklärenden Umstände. Gilt bei der Umsatzsteuer oder bei der Abgabe von alkoholischen Getränken ein vom Kalenderjahr abweichendes Wirtschaftsjahr als Veranlagungszeitraum, so beginnt die Verjährung nicht vor Ablauf des Kalenderjahres, in dem der Veranlagungszeitraum endet.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR12043983","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 209","id":"NOR12043705","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 §209. (1) Die Verjährung wird durch jede zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§77) von der Abgabenbehörde unternommene, nach außen erkennbare Amtshandlung unterbrochen. Mit Ablauf des Jahres, in welchem die Unterbrechung eingetreten ist, beginnt die Verjährungsfrist neu zu laufen.
 (2) Die Verjährung ist gehemmt, solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist.
-(3) Ein Abgabenanspruch auf Grund des Erbschafts- und Schenkungssteuergesetzes1955, BGBl. Nr.141, darf in den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen nicht mehr geltend gemacht werden, wenn seit dem Zeitpunkt der Anzeige eines solchen Erwerbsvorganges fünfzehn Jahre verstrichen sind; im übrigen darf ein Abgabenanspruch nicht mehr geltend gemacht werden, wenn seit seiner Entstehung (§4) fünfzehn Jahre verstrichen sind.
+(3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens fünfzehn Jahre nach dem Zeitpunkt der Anzeige.
 
 ## § 209a
 <!-- {"label":"§ 209a","id":"NOR12043984","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1584,11 +1585,12 @@ A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12043987","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+<!-- {"label":"§ 212","id":"NOR12043706","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 §212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§213), erstrecken.
 (2) Soweit Abgabenschuldigkeiten, für die infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt, den Betrag von insgesamt 50.000S übersteigen, sind Stundungszinsen in Höhe von 4% über dem im Zeitraum des Zahlungsaufschubes jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
 (3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§294), so ist für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
+(4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf Anträge auf Entscheidung über solche Berufungen durch die Abgabenbehörde zweiter Instanz (§276) sinngemäß anzuwenden.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12043988","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1669,7 +1671,7 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 (2) Von der Festsetzung eines Säumniszuschlages ist abzusehen, wenn die hiefür maßgebliche Bemessungsgrundlage im Einzelfall 4000S nicht erreicht.
 
 ## § 221a
-<!-- {"label":"§ 221a","id":"NOR12043997","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 221a","id":"NOR12043711","since":"1987-07-18"} -->
 
 §221a. (1) Die bereits eingetretene Verpflichtung zur Entrichtung eines Säumniszuschlages entfällt, wenn sie
 - a) durch Nichteinhaltung einer im §218 Abs.1 letzter Satz genannten Nachfrist eingetreten ist und der Bescheid, mit dem diese Nachfrist gesetzt wurde, abgeändert oder aufgehoben wird, oder
@@ -1678,8 +1680,9 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 - a) Bezeichnung des abgeänderten oder aufgehobenen Abgaben- oder Haftungsbescheides,
 - b) Bezeichnung des Bescheides, mit dem der Säumniszuschlag festgesetzt wurde, und
 - c) Bezeichnung des abändernden oder aufhebenden Bescheides.
-(3) Die Abs.1 und 2 sind auf abgeschriebene Säumniszuschläge (§§235 und 236) nicht anzuwenden.
-(4) Abs.2 ist auf Bescheide über die Festsetzung von Vorauszahlungen nicht anzuwenden, wenn die Abänderung oder Aufhebung eines solchen Bescheides nicht auf Grund von Bestimmungen dieses Bundesgesetzes erfolgt.
+(3) Wurde eine Verrechnungsweisung im Sinn des §214 Abs.4 lit.a oder b irrtümlich nicht erteilt, so sind auf Antrag des Abgabepflichtigen jene die Säumniszuschläge betreffenden Rechtsfolgen herbeizuführen, die bei Erteilung der Verrechnungsweisung eingetreten wären. Der Antrag kann binnen zwei Monaten ab dem Zeitpunkt, in dem die Verrechnungsweisung zu erteilen gewesen wäre, gestellt werden.
+(4) Die Abs.1 bis 3 sind auf abgeschriebene Säumniszuschläge (§§235 und 236) nicht anzuwenden.
+(5) Abs.2 ist auf Bescheide über die Festsetzung von Vorauszahlungen nicht anzuwenden, wenn die Abänderung oder Aufhebung eines solchen Bescheides nicht auf Grund von Bestimmungen dieses Bundesgesetzes erfolgt.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40247345","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
@@ -2172,11 +2175,11 @@ den Berufungssenaten.
 §292. Das Recht, gegen die Entscheidung eines Berufungssenates wegen Rechtswidrigkeit ihres Inhaltes oder wegen Rechtswidrigkeit infolge Verletzung von Verfahrensvorschriften die Beschwerde gemäß Artikel131 Abs.2 Bundes-Verfassungsgesetz an den Verwaltungsgerichtshof zu erheben, wird auch dem Präsidenten der Finanzlandesdirektion eingeräumt. Dies kann sowohl zugunsten als auch zum Nachteil der Parteien geschehen. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an den Berufungswerber zu laufen.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR12044068","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 293","id":"NOR12043716","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 B. Sonstige Maßnahmen.
 1. Abänderung, Zurücknahme und Aufhebung von Amts wegen.
-§293. (1) Die Abgabenbehörde kann in ihrem Bescheid unterlaufene Schreib- und Rechenfehler oder andere offenbar auf einem ähnlichen Versehen beruhende tatsächliche oder ausschließlich auf dem Einsatz einer automatisierten Datenverarbeitungsanlage beruhende Unrichtigkeiten berichtigen.
+§293. (1) Die Abgabenbehörde kann in ihrem Bescheid unterlaufene Schreib- und Rechenfehler oder andere offenbar auf einem ähnlichen Versehen beruhende tatsächliche oder ausschließlich auf dem Einsatz einer automationsunterstützten Datenverarbeitungsanlage beruhende Unrichtigkeiten berichtigen.
 (2) Handelt es sich bei dem zu berichtigenden Bescheid um eine von einem Berufungssenat gefällte Berufungsentscheidung, so kann der Vorsitzende des Senates die Berichtigung verfügen. Diese Verfügung des Vorsitzenden wirkt wie eine Verfügung des Senates.
 
 ## § 293a
@@ -2239,10 +2242,10 @@ B. Sonstige Maßnahmen.
 §301. Auf die Ausübung der gemäß den §§299 und 300 der Behörde zustehenden Rechte steht niemandem ein Anspruch zu.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR12044077","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 302","id":"NOR12043717","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 §302. (1) Abgesehen von den Fällen des §209a Abs.2 sind Maßnahmen gemäß den §§293, 293a, 294, 295, 298 und 299 Abs.4 nur bis zum Ablauf der Verjährungsfrist und Maßnahmen gemäß §299 Abs.1 und 2 nur bis zum Ablauf eines Jahres nach Eintritt der Rechtskraft des Bescheides zulässig. Davon abweichend sind Maßnahmen gemäß §293 ungeachtet des Eintritts der Verjährung jedenfalls noch innerhalb eines Jahres nach Eintritt der Rechtskraft des zu berichtigenden Bescheides zulässig.
-(2) Eine Klaglosstellung (§33 Verwaltungsgerichtshofgesetz1965, BGBl. Nr.2, §86 Verfassungsgerichtshofgesetz1953, BGBl. Nr.85) durch Aufhebung des beim Verwaltungsgerichtshof oder Verfassungsgerichtshof mit Beschwerde angefochtenen Bescheides gemäß den §§299 oder 300 darf in jedem Abgabenverfahren nur einmal erfolgen.
+(2) Eine Klaglosstellung (§33 Verwaltungsgerichtshofgesetz1985, BGBl. Nr.10; §86 Verfassungsgerichtshofgesetz1953, BGBl. Nr.85) durch Aufhebung des beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof mit Beschwerde angefochtenen Bescheides gemäß den §§299 oder 300 darf in jedem Abgabenverfahren nur einmal erfolgen.
 
 ## § 303
 <!-- {"label":"§ 303","id":"NOR12044078","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -2284,20 +2287,19 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (4) Gegen die Ablehnung eines Antrages auf Wiederaufnahme durch die Abgabenbehörde erster Instanz steht dem Antragsteller das Recht der Berufung zu.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR12044083","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 308","id":"NOR12043718","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 3. Wiedereinsetzung in den vorigen Stand.
-§308. (1) Gegen die Versäumung einer Frist (§§108 bis 110) ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert war, die Frist einzuhalten.
+§308. (1) Gegen die Versäumung einer Frist (§§108 bis 110) ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die die Abgabenbehörde schon früher für unzureichend befunden hat, um die Verlängerung der versäumten Frist zu bewilligen.
 (3) Der Antrag auf Wiedereinsetzung muß binnen Monatsfrist nach Aufhören des Hindernisses bei der Abgabenbehörde eingebracht werden, bei der die Frist wahrzunehmen war. Gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
 (4) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag (Abs.2) unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung örtlich zuständig ist.
 (5) Die Abs.1 und 3 sind in jenen Fällen, in denen ein Antrag auf Durchführung eines Jahresausgleiches auf Grund einkommensteuerrechtlicher Vorschriften beim Arbeitgeber einzubringen gewesen wäre, sinngemäß mit der Maßgabe anzuwenden, daß der Antrag auf Wiedereinsetzung in den vorigen Stand beim Wohnsitzfinanzamt des Arbeitnehmers einzubringen ist, das auch darüber zu entscheiden hat.
 
 ## § 309
-<!-- {"label":"§ 309","id":"NOR12044084","since":"1962-01-01"} -->
+<!-- {"label":"§ 309","id":"NOR12043719","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
-§309. (1) Nach Ablauf eines Jahres, vom Ende der versäumten Frist an gerechnet, ist eine Wiedereinsetzung in den vorigen Stand nicht mehr zulässig.
-(2) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrages (§308 Abs.3) findet keine Wiedereinsetzung in den vorigen Stand statt.
+§309. Nach Ablauf eines Jahres, vom Ende der versäumten Frist an gerechnet, ist ein Antrag auf Wiedereinsetzung in den vorigen Stand nicht mehr zulässig.
 
 ## § 310
 <!-- {"label":"§ 310","id":"NOR12044085","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -2308,11 +2310,14 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (4) Gegen die Ablehnung eines Antrages auf Wiedereinsetzung durch die Abgabenbehörde erster Instanz steht dem Antragsteller das Recht der Berufung zu.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR12044086","since":"1962-01-01"} -->
+<!-- {"label":"§ 311","id":"NOR12043720","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 **C. Entscheidungspflicht.**
 §311. (1) Die Abgabenbehörden sind verpflichtet, über die in Abgabenvorschriften vorgesehenen Anbringen (§85) der Parteien ohne unnötigen Aufschub zu entscheiden.
-(2) Werden Bescheide der Abgabenbehörden erster Instanz mit Ausnahme solcher Bescheide, die auf Grund von Abgabenerklärungen zu erlassen sind (§§185 bis 206), der Partei nicht innerhalb von sechs Monaten nach Einlangen der Anbringen zugestellt, so geht auf schriftliches Verlangen der Partei die Zuständigkeit zur Entscheidung an die Abgabenbehörde zweiter Instanz über. Ein solcher Antrag ist unmittelbar bei der Abgabenbehörde zweiter Instanz einzubringen; er ist abzuweisen, wenn die Verspätung nicht ausschließlich auf ein Verschulden der Abgabenbehörde erster Instanz zurückzuführen ist.
+(2) Werden Bescheide der Abgabenbehörden erster Instanz der Partei nicht innerhalb einer Frist von sechs Monaten nach Einlangen der Anbringen bekanntgegeben (§97), so geht auf schriftliches Verlangen der Partei die Zuständigkeit zur Entscheidung auf die Abgabenbehörde zweiter Instanz über. Für auf Grund von Abgabenerklärungen zu erlassende Bescheide (§§185 ff.) beträgt die Frist ein Jahr, für Bescheide über die Feststellung der Einheitswerte des Grundbesitzes anläßlich einer Hauptfeststellung drei Jahre. Sind einem Bescheid Entscheidungen zugrunde zu legen, die in einem Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheid zu treffen sind, so beginnt die Frist erst, wenn alle zugrunde zu legenden Bescheide erlassen worden sind.
+(3) Werden Bescheide, die von der Abgabenbehörde erster Instanz gemäß den §§295, 296 oder 298 zu erlassen sind, der Partei nicht innerhalb einer Frist von sechs Monaten nach dem Eintritt der Verpflichtung zu ihrer Erlassung bekanntgegeben (§97), so geht auf schriftliches Verlangen der Partei die Zuständigkeit zur Entscheidung auf die Abgabenbehörde zweiter Instanz über.
+(4) Anträge gemäß Abs.2 oder 3 sind unmittelbar bei der Abgabenbehörde zweiter Instanz einzubringen; sie sind abzuweisen, wenn die Verspätung nicht ausschließlich auf ein Verschulden der Abgabenbehörde erster Instanz zurückzuführen ist.
+(5) Wurde ein Antrag gemäß Abs.3 gestellt und ist eine Berufung gegen den zu ändernden oder aufzuhebenden Bescheid unerledigt, so darf die Abgabenbehörde zweiter Instanz keine Bescheide gemäß den §§295, 296 oder 298 erlassen.
 
 ## § 312
 <!-- {"label":"§ 312","id":"NOR12044087","since":"1962-01-01"} -->
@@ -2418,13 +2423,14 @@ S. 489;
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160481","since":"1985-12-21"} -->
+<!-- {"label":"Art. 2","id":"NOR12160473","since":"1987-07-18"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 557/1985, zu den §§ 210 und 212, BGBl. Nr. 194/1961)**
-- 1. Art. I tritt mit 1. Jänner 1986 in Kraft.
-- 2. Die Fristen des Art. I gelten auch für jene Fälle, in denen die Fristen des § 210 BAO in der bisherigen Fassung am 1. Jänner 1986 noch nicht abgelaufen sind.
-- 3. Art. I Z 7 ist auf Zahlungserleichterungen gemäß § 212 Abs. 1 BAO insoweit anzuwenden, als der Zahlungsaufschub Zeiträume nach Ablauf des 31. Dezember 1985 betrifft.
+**(Anm.: aus BGBl. Nr. 312/1987, zu den §§ 3, 96, 212a, 214, 215, 218, 221a, 227, 230, 238 und 254, BGBl. Nr. 194/1961)**
+- 1. Art. I Z 1, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21 und 23 treten mit 1. Dezember 1987 in Kraft.
+- 2. Art. I Z 4 gilt auch für vor seinem Inkrafttreten hergestellte Ausfertigungen.
+- 3. § 212a Abs. 6 BAO in der Fassung des Art. I Z 11 ist auf vor dem 1. Dezember 1987 erfolgte Tilgungen nicht anzuwenden.
+- 4. § 221a Abs. 3 BAO in der Fassung des Art. I Z 16 ist auf Säumniszuschläge, für die die Verpflichtung zur Entrichtung nach dem 30. Juni 1987 entstanden ist, anzuwenden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160477","since":"1976-12-17"} -->
