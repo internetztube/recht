@@ -574,6 +574,26 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können als freiwillige Leistungen gewährt werden, wenn sie der vollen Wiederherstellung der Arbeitsfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
 (4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
+## § 93
+<!-- {"label":"§ 93","id":"NOR12098571","since":"1993-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Heilbehelfe und Hilfe bei körperlichen Gebrechen**
+§ 93. (1) Brillen, orthopädische Schuheinlagen, Bruchbänder und sonstige notwendige Heilbehelfe sowie Hilfsmittel (Abs. 6) sind dem Versicherten für sich und seine Angehörigen in einfacher und zweckentsprechender Ausführung nach Maßgabe der folgenden Bestimmungen zu gewähren.
+(2) Die Kosten von Heilbehelfen und Hilfsmitteln werden vom Versicherungsträger nur übernommen, wenn sie höher sind als 20 vH des Meßbetrages (§ 108b des Allgemeinen Sozialversicherungsgesetzes) gerundet auf volle Schilling. Der vom Versicherten zu tragende Kostenanteil (§ 86) hat mindestens 20 vH des Meßbetrages, gerundet auf volle Schilling, zu betragen.
+(3) Abs. 2 gilt nicht für ständig benötigte Heilbehelfe und Hilfsmittel, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen.
+(4) Der Versicherungsträger hat auch die sonst vom Versicherten gemäß Abs. 2 zu tragenden Kosten bzw. den Kostenanteil (§ 86) zu übernehmen:
+- a) bei Versicherten (Angehörigen), die das 15. Lebensjahr noch nicht vollendet haben bzw. für die ohne Rücksicht auf das Lebensalter Anspruch auf die erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, besteht und
+- b) bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit im Sinne des § 92 Abs. 5.
+(5) Das Ausmaß der vom Versicherungsträger zu übernehmenden Kosten darf einen durch die Satzung festzusetzenden Höchstbetrag nicht übersteigen; die Satzung kann diesen Höchstbetrag einheitlich oder für bestimmte Arten von Heilbehelfen und Hilfsmitteln in unterschiedlicher Höhe festsetzen, und zwar bei Hilfsmitteln im Sinne des Abs. 6 lit. a und bei Krankenfahrstühlen höchstens mit dem 25fachen, ansonsten höchstens mit dem 10fachen des Meßbetrages, gerundet auf volle Schilling. In den Fällen des Abs. 3 gilt der Höchstbetrag für den Monatsbedarf.
+(6) Hilfsmittel sind nicht zu gewähren, soweit auf diese ein Anspruch aus der gesetzlichen Unfallversicherung, eine Leistungsverpflichtung im Rahmen der medizinischen Maßnahmen der Rehabilitation oder ein gleichartiger Anspruch nach dem Kriegsopferversorgungsgesetz 1957, nach dem Heeresversorgungsgesetz, nach dem Opferfürsorgegesetz, nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, nach dem Impfschadengesetz oder nach dem Strafvollzugsgesetz besteht. Als Hilfsmittel sind hiebei solche Gegenstände oder Vorrichtungen anzusehen, die geeignet sind,
+- a) die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen oder
+- b) die mit einer Verstümmelung, Verunstaltung oder einem Gebrechen verbundene körperliche oder psychische Beeinträchtigung zu mildern oder zu beseitigen.
+Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überdies, sofern dies notwendig und zweckmäßig ist, Krankenbehandlung und Anstaltspflege gewähren, soweit auf diese Leistungen nicht schon ein Anspruch aus dem Versicherungsfall der Krankheit besteht.
+(7) Für Heilbehelfe und Hilfsmittel, die nur vorübergehend gebraucht werden und nach ihrer Art ohne gesundheitliche Gefahren von mehreren Personen benützt werden können, wie zum Beispiel Krücken oder Krankenfahrstühle, kann die Satzung bestimmen, daß diese auch leihweise durch den Versicherungsträger bzw. durch Vertragsstellen zur Verfügung gestellt werden können; sie kann auch eine Vergütung angefallener Leihgebühren unter Bedachtnahme auf § 86 vorsehen. Abs. 2 gilt in diesen Fällen nicht.
+(8) Die Instandsetzungskosten notwendiger Heilbehelfe und Hilfsmittel sind vom Versicherungsträger unter Bedachtnahme auf § 86 bis zu zwei Drittel der Kosten zu übernehmen, die dem Versicherungsträger bei Neuanschaffung des Heilbehelfes oder des Hilfsmittels entstehen würden.
+(9) Die Satzung kann unter Bedachtnahme auf die Abnützung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen.
+(10) Die Leistung bestimmt sich im einzelnen im Rahmen der durch Gesetz und Satzung festgesetzten Höchstbeträge nach Maßgabe der bestehenden Verträge mit den entsprechenden Vertragspartnern oder nach einem Vergütungstarif, der einen Bestandteil der Satzung darstellt.
+
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12098572","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
 
@@ -701,6 +721,21 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 117b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 117a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 118
+<!-- {"label":"§ 118","id":"NOR12098604","since":"1993-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Unwirksame Beiträge**
+§ 118. (1) Beiträge, die nach dem Stichtag (§ 113 Abs. 2) für einen anderen Zeitraum als für das letzte dem Stichtag unmittelbar vorangehende Kalendervierteljahr und für das Kalendervierteljahr, in das der Stichtag fällt, geleistet werden, sind für die Leistung aus dem eingetretenen Versicherungsfall unwirksam.
+(2) Abs. 1 ist nicht anzuwenden
+- a) auf Beiträge für Zeiträume, für welche die Versicherungspflicht in der Pensionsversicherung oder die Berechtigung zur Weiterversicherung erst nach dem Stichtag (§ 113 Abs. 2) in einem schon vorher eingeleiteten Verfahren festgestellt wurde;
+- b) auf Beiträge, die nach der Vorschrift des § 115 Abs. 3 als wirksam entrichtet anerkannt wurden;
+- c) auf Beiträge, die nach der Vorschrift des § 115 Abs. 4 entrichtet wurden;
+- d) in den Fällen des § 175 dieses Bundesgesetzes bzw. des § 101d des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, des § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. des § 167 des Bauern-Sozialversicherungsgesetzes bzw. des § 99d des Bauern-Pensionsversicherungsgesetzes;
+(Anm.: lit. e aufgehoben durch BGBl. Nr. 591/1983)
+- f) auf Beiträge, die in den Fällen des § 35a wegen Verletzung der Meldepflicht nach dem Allgemeinen Sozialversicherungsgesetz nachzuzahlen waren, soweit diese Meldepflicht anderen Personen als dem Versicherten selbst obliegt;
+- g) auf Beiträge, die nach der Vorschrift des § 35 Abs. 2 zweiter Satz, Abs. 3 oder 4 entrichtet wurden;
+- h) auf Beiträge, die zur Erhöhung von Leistungen gemäß § 143 führen.
+
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12098615","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
@@ -732,6 +767,13 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 
 **Feststellung der Erwerbsunfähigkeit**
 § 133a. Der Versicherte ist berechtigt, vor Stellung eines Antrages auf die Pension einen Antrag auf Feststellung der Erwerbsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 194 Abs. 1 Z 3) zu entscheiden hat.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12098629","since":"1993-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Hinzurechnung von Versicherungszeiten für Witwen (Witwer), die den Betrieb des versicherten Ehegatten nach dessen Tod fortgeführt haben**
+§ 134. (1) Bei Witwen (Witwern), die den Betrieb des versicherten Ehegatten (der versicherten Ehegattin) fortgeführt haben, sind für einen Anspruch auf eine Leistung aus einem Versicherungsfall des Alters oder aus dem Versicherungsfall der Erwerbsunfähigkeit die Versicherungszeiten im Sinne des § 114, die von diesem (dieser) während des Bestandes der Ehe erworben worden sind, den aus der eigenen Pensionsversicherung der Witwe (des Witwers) erworbenen Versicherungszeiten hinzuzurechnen, wenn die Witwe (der Witwer) den Betrieb mindestens drei Jahre fortgeführt hat. Wird die Witwen(Witwer)pension in Anspruch genommen, so ist eine Hinzurechnung der Versicherungszeiten des verstorbenen Ehegatten ausgeschlossen.
+(2) Überschneiden sich Zeiten der Kindererziehung (§§ 116a, 116b) der Witwe (des Witwers), die (der) den Betrieb des versicherten Ehegatten nach dessen Tod fortgeführt hat, mit Versicherungszeiten im Sinne des § 114, die der verstorbene Ehegatte während des Bestandes der Ehe erworben hat, ist § 123 Abs. 3 anzuwenden.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR12098630","since":"1981-06-01","amended_by":"BGBl. Nr. 283/1981"} -->
