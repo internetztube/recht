@@ -454,10 +454,10 @@ language_status: "official"
 § 51. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrssteuern, Verwaltungsabgaben sowie Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12109840","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 52","id":"NOR12112376","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 **Mitwirkung**
-§ 52. (1) Das Bundesrechenamt hat bei der Durchführung dieses Bundesgesetzes, soweit diese dem Bundesminister für Arbeit und Soziales und den Bundesämtern für Soziales und Behindertenwesen obliegt, mitzuwirken, wenn eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
+§ 52. (1) Die Bundesrechenzentrum GmbH hat bei der Durchführung dieses Bundesgesetzes, soweit diese dem Bundesminister für Arbeit und Soziales und den Bundesämtern für Soziales und Behindertenwesen obliegt, mitzuwirken, wenn eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
 (2) Die Träger der Sozialversicherung haben auf Ersuchen der Bundesämter für Soziales und Behindertenwesen im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie auch automationsunterstützt verarbeitete Daten über sozialversicherte Personen betreffend Name, Adresse, Versicherungsnummer, Minderung der Erwerbsfähigkeit, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an die Bundesämter für Soziales und Behindertenwesen zum Zweck der Gewährung von Leistungen aus dem Nationalfonds, der Ausstellung eines Behindertenpasses oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
 
 ## § 53
