@@ -22,7 +22,7 @@ language_status: "official"
 (3) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12010882","since":"1984-09-29"} -->
+<!-- {"label":"§ 2","id":"NOR40000020","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 § 2. (1) Der Österreichische Rundfunk hat durch die Herstellung und Sendung von Hörfunk- und Fernsehprogrammen sowie durch die Planung, die Errichtung und den Betrieb der hiefür notwendigen technischen Einrichtungen, insbesondere von Studios und Sendeanlagen, vor allem zu sorgen für
 - 1. die umfassende Information der Allgemeinheit über alle wichtigen politischen, wirtschaftlichen, kulturellen und sportlichen Fragen durch
@@ -33,7 +33,7 @@ language_status: "official"
 - 3. die Vermittlung und Förderung von Kunst und Wissenschaft;
 - 4. die Darbietung von einwandfreier Unterhaltung;
 - 5. die Förderung des Interesses der Bevölkerung an aktiver sportlicher Betätigung.
-(2) Der Österreichische Rundfunk hat bei Erfüllung seiner öffentlichen Aufgaben auf die Grundsätze der österreichischen Verfassungsordnung, inbesondere auf die bundesstaatliche Gliederung nach dem Grundsatz der Gleichbehandlung der Länder sowie auf die Grundsätze der Freiheit der Kunst, der Objektivität und Unparteilichkeit der Berichterstattung, der Berücksichtigung der Meinungsvielfalt und der Ausgewogenheit der Programme, Bedacht zu nehmen. Die Unabhängigkeit gemäß den Bestimmungen dieses Bundesgesetzes von Personen und Organen des Österreichischen Rundfunks ist zu gewährleisten. (BGBl. Nr. 246/1984, Art. I Z 1)
+(2) Der Österreichische Rundfunk hat bei Erfüllung seiner öffentlichen Aufgaben auf die Grundsätze der österreichischen Verfassungsordnung, insbesondere auf die bundesstaatliche Gliederung nach dem Grundsatz der Gleichbehandlung der Länder sowie auf die Grundsätze der Freiheit der Kunst, der Objektivität und Unparteilichkeit der Berichterstattung, der Berücksichtigung der Meinungsvielfalt und der Ausgewogenheit der Programme, Bedacht zu nehmen. Die Unabhängigkeit gemäß den Bestimmungen dieses Bundesgesetzes von Personen und Organen des Österreichischen Rundfunks ist zu gewährleisten. (BGBl. Nr. 246/1984, Art. I Z 1)
 (3) Bei der Planung des Gesamtprogramms ist die Bedeutung der gesetzlich anerkannten Kirchen und Religionsgesellschaften angemessen zu berücksichtigen.
 (4) Vor allem die künstlerischen, volksbildenden und staatspolitischen Sendungen des Hörfunks und des Fernsehens haben sich durch hohes Niveau auszuzeichnen.
 
@@ -450,10 +450,10 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (5) Der Österreichische Rundfunk hat von allen seinen Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung der Kommission hat er ihr die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jedermann, der daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren. (BGBl. Nr. 314/1981, Art. III Abs. 1 Z 3)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12010908","since":"1984-09-29"} -->
+<!-- {"label":"§ 28","id":"NOR40000021","since":"1999-09-04"} -->
 
-§ 28. (1) Zur Entscheidung über die während eines Zeitraumes von drei Monaten einlangenden Beschwerden werden jeweils zu Jahresbeginn Senate, bestehend aus fünf Mitgliedern, gebildet. Drei Mitglieder der Senate werden aus dem Kreis der dem Richterstand angehörenden Mitglieder der Kommission und je ein weiteres Mitglied wird aus dem Kreis der vom Zentralbetriebsrat sowie von der Hörer- und Sehervertretung vorgeschlagenen Mitglieder der Kommission vom Vorsitzenden der Kommission in Anwesenheit des Vorsitzenden-Stellvertreters sowie eines Beamten des Bundeskanzleramtes als Schriftführer durch das Los bestimmt. Für jedes Mitglied eines Senates ist nach dem gleichen Verfahren ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung des Mitgliedes während des Verfahrens an dessen Stelle tritt. (BGBl. Nr. 246/1984, Art. I Z 16)
-(2) Den Vorsitz im Senat führt der Vorsitzende der Kommission, sofern er ihm angehört, ansonsten der Vorsitzende-Stellvertreter. Ist auch dieser nicht Mitglied des Senates, so ist der Senatsvorsitzende von dem Senat aus dem Kreis der dem Richterstand angehörenden Mitglieder zu wählen.
+§ 28. (1) Zur Entscheidung über die während eines Zeitraumes von drei Monaten einlangenden Beschwerden werden jeweils zu Jahresbeginn Senate, bestehend aus fünf Mitgliedern, gebildet. Drei Mitglieder der Senate werden aus dem Kreis der dem Richterstand angehörenden Mitglieder der Kommission und je ein weiteres Mitglied wird aus dem Kreis der vom Zentralbetriebsrat sowie von der Hörer- und Sehervertretung vorgeschlagenen Mitglieder der Kommission vom Vorsitzenden der Kommission in Anwesenheit des Vorsitzenden-Stellvertreters sowie eines Beamten des Bundeskanzleramtes als Schriftführer durch das Los bestimmt. Für jedes Mitglied eines Senates ist nach dem gleichen Verfahren ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung des Mitgliedes während des Verfahrens an dessen Stelle tritt.
+(2) Den Vorsitz im Senat führt der Vorsitzende der Kommission, sofern er ihm angehört, ansonsten der Vorsitzenden-Stellvertreter. Ist auch dieser nicht Mitglied des Senates, so ist der Senatsvorsitzende von dem Senat aus dem Kreis der dem Richterstand angehörenden Mitglieder zu wählen.
 (3) Der Senat entscheidet mit einfacher Stimmenmehrheit; der Vorsitzende gibt seine Stimme als Letzter ab.
 
 ## § 29
