@@ -860,11 +860,12 @@ Der Lauf einer richterlichen Frist beginnt, sofern nicht bei Festsetzung derselb
 (3) Zu Tagsatzungen, welche in mündlich verkündeten gerichtlichen Entscheidungen anberaumt werden, sind die Parteien nur insoweit besonders zu laden, als weder sie noch ihre Vertreter oder Bevollmächtigten bei der Verkündung anwesend waren.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12020265","since":"1898-01-01"} -->
+<!-- {"label":"§ 132","id":"NOR12039001","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
 
-§. 132.
+**§. 132.**
 (1) Die Tagsatzungen werden, sofern das Gesetz nichts anderes bestimmt, im Gerichtshause abgehalten.
 (2) Tagsatzungen zur mündlichen Verhandlung können an einem Orte außerhalb des Gerichtshauses anberaumt werden, wenn die Verhandlung an diesem Orte leichter durchgeführt oder hiedurch ein größerer Kostenaufwand vermieden werden kann.
+(3) An Tagsatzungen dürfen nur unbewaffnete Personen teilnehmen. Personen, welche vermöge ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind oder denen nach den §§ 2 und 8 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, die Mitnahme einer bestimmten Waffe in das Gerichtsgebäude oder bei einer außerhalb des Gerichtsgebäudes stattfindenden Dienstverrichtung des Gerichts gestattet worden ist, darf die Anwesenheit nicht verweigert werden.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12020266","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
@@ -1144,15 +1145,16 @@ Das Ruhen des Verfahrens dauert so lange, bis von einer der Parteien die Anberau
 Wenn bei einer zur mündlichen Verhandlung anberaumten Tagsatzung keine der Parteien erscheint, hat dies, soweit nicht solches Ausbleiben nach den Bestimmungen dieses Gesetzes ohne Einfluss auf den Fortgang des Processes ist, das Ruhen des Verfahrens zur Folge. Die Wiedereinsetzung in den vorigen Stand ist nicht ausgeschlossen.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12020304","since":"1898-01-01"} -->
+<!-- {"label":"§ 171","id":"NOR12039002","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
 
-Dritter Abschnitt.
-Mündliche Verhandlung.
-Erster Titel.
-Öffentlichkeit.
-§. 171.
+**Dritter Abschnitt.**
+**Mündliche Verhandlung.**
+**Erster Titel.**
+**Öffentlichkeit.**
+**§. 171.**
 (1) Die Verhandlung vor dem erkennenden Gerichte, einschließlich der Verkündung der richterlichen Entscheidung, erfolgt öffentlich.
-(2) Als Zuhörer haben nur erwachsene unbewaffnete Personen Zutritt. Personen, welche vermöge ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind, darf der Zutritt nicht verweigert werden.
+(2) Als Zuhörer haben unbewaffnete Personen Zutritt; der § 132 Abs. 3 ist sinngemäß anzuwenden.
+(3) Unmündigen kann der Zutritt als Zuhörer verweigert werden, sofern durch ihre Anwesenheit eine Gefährdung ihrer persönlichen Entwicklung zu besorgen wäre.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12020305","since":"1898-01-01"} -->
