@@ -25,10 +25,3 @@ Als Winkelschreiber ist anzusehen:
 
 **§. 2.**
 Die Untersuchung und Bestrafung der Winkelschreiberei steht, wenn sich in derselben nicht eine nach dem allgemeinen Strafgesetze strafbare Handlung darstellt, jenem Gerichte zu, bei welchem der Winkelschreiber unmittelbar oder mittelbar eingeschritten, oder bei welchem eine von demselben verfaßte Rechtsurkunde oder Eingabe überreicht worden ist. Dies gilt auch von den Oberlandesgerichten und dem obersten Gerichtshofe rücksichtlich der bei denselben vorkommenden Fälle, soferne dieselben nicht für zweckmäßiger erachten, ein Gericht erster Instanz mit der Untersuchung und Entscheidung zu beauftragen.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12057983","since":"1857-06-13"} -->
-
-**§. 4.**
-Gegen die Entscheidung steht dem Betheiligten der Recurs binnen 14 Tagen, vom Tage der Zustellung desselben gerechnet, an das höhere Gericht offen.
-Gegen Entscheidungen des höheren Gerichtes, wodurch das erstrichterliche Erkenntnis bestätiget oder zu Gunsten des Beschuldigten abgeändert wurde, und gegen die Entscheidungen des obersten Gerichtshofes findet keine weitere Beschwerde statt.
