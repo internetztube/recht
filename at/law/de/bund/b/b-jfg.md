@@ -101,18 +101,18 @@ language_status: "official"
 (6) Förderung für Projekte von besonderen Anliegen der Kinder- und Jugendarbeit gemäß § 5 Z 3 kann natürlichen und juristischen Personen gewährt werden, wenn die in § 7 angeführten Leistungen und Zielsetzungen damit erreicht werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40014138","since":"2001-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40023958","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Besondere Voraussetzungen für die Gewährung einer Förderung**
 § 7. (1) Der Bundesminister für soziale Sicherheit und Generationen hat unbeschadet der Zuständigkeit anderer Bundesminister auf Antrag und bei Vorliegen der sonstigen Fördervoraussetzungen nach folgenden Zuteilungsschlüsseln Förderungen zu vergeben.
-(2) Als Förderung der verbandlichen und projektbezogenen Jugendarbeit von parteipolitischen Jugendorganisationen ist höchstens einer parteipolitischen Jugendorganisation jeder zum jeweils 1. Jänner des Antragsjahres im Nationalrat vertretenen Parteien eine Förderung in der Höhe von 700 000 S pro angefangenen zehn Abgeordneten der Partei, der die Jugendorganisation zuzurechnen ist, zu gewähren. Zusätzlich sind pro angefangenen 10 000 Mitgliedern der Jugendorganisation je 100 000 S zu gewähren. Von dieser gesamt gewährten Förderung sind 50% bei der Abrechnung Projekten zuzuordnen.
+(2) Als Förderung der verbandlichen und projektbezogenen Jugendarbeit von parteipolitischen Jugendorganisationen ist höchstens einer parteipolitischen Jugendorganisation jeder zum jeweils 1. Jänner des Antragsjahres im Nationalrat vertretenen Parteien eine Förderung in der Höhe von 50 871 Euro pro angefangenen zehn Abgeordneten der Partei, der die Jugendorganisation zuzurechnen ist, zu gewähren. Zusätzlich sind pro angefangenen 10 000 Mitgliedern der Jugendorganisation je 7 267,3 Euro zu gewähren. Von dieser gesamt gewährten Förderung sind 50% bei der Abrechnung Projekten zuzuordnen.
 (3) Als Basisförderung der verbandlichen Jugendarbeit von Jugendorganisationen, die keine Basisförderung gemäß Abs. 2 erhalten, ist den verbandlichen Jugendorganisationen, die die Voraussetzungen nach § 6 Abs. 1, 2 oder 3 erfüllen, basierend auf der Anzahl der glaubhaft gemachten Mitglieder:
-- 1. der Betrag von 200 000 S bei einer Mitgliederanzahl von 3 000 bis 10 000 Jugendlichen,
-- 2. der Betrag von 500 000 S bei einer Mitgliederanzahl von 10 001 bis 30 000 Jugendlichen,
-- 3. der Betrag von 1 000 000 S bei einer Mitgliederanzahl von 30 001 bis 80 000 Jugendlichen,
-- 4. der Betrag von 2 000 000 S bei einer Mitgliederanzahl von über 80 000 Jugendlichen
+- 1. der Betrag von 14 534,6 Euro bei einer Mitgliederanzahl von 3 000 bis 10 000 Jugendlichen,
+- 2. der Betrag von 36 336,4 Euro bei einer Mitgliederanzahl von 10 001 bis 30 000 Jugendlichen,
+- 3. der Betrag von 72 672,8 Euro bei einer Mitgliederanzahl von 30 001 bis 80 000 Jugendlichen,
+- 4. der Betrag von 145 345,7 Euro bei einer Mitgliederanzahl von über 80 000 Jugendlichen
 zu gewähren.
-(4) Als Basisförderung der verbandlichen Jugendarbeit von jüdischen Jugendorganisationen gemäß § 6 Abs. 4 ist diesen, soweit nicht eine Förderung nach Abs. 3 erfolgen kann, der Betrag von 100 000 S zu gewähren.
+(4) Als Basisförderung der verbandlichen Jugendarbeit von jüdischen Jugendorganisationen gemäß § 6 Abs. 4 ist diesen, soweit nicht eine Förderung nach Abs. 3 erfolgen kann, der Betrag von 7 267,3 Euro zu gewähren.
 (5) Als Förderung von Projekten der verbandlichen Jugendarbeit von Jugendorganisationen, die eine Basisförderung nach Abs. 3 oder 4 erhalten, kann den verbandlichen Jugendorganisationen auf Antrag eine zusätzliche Förderung für Projekte der Jugendarbeit gewährt werden.
 (6) Als Förderung von Projekten der allgemeinen Jugendarbeit kann Jugendorganisationen, Jugendinitiativen und -gruppen, die keine Basisförderung nach Abs. 2 bis 4 erhalten, sowie Einrichtungen der offenen Jugendarbeit eine Förderung gewährt werden, soweit dem Projekt eine bundesweite Bedeutung oder Pilotcharakter zukommt.
 (7) Förderungen können für spezielle Anliegen der Kinder- und Jugendarbeit auch für

@@ -118,9 +118,9 @@ language_status: "official"
 § 17. Zur Sicherung des Anspruches auf Bezahlung der bei der Amtshandlung entstehenden Barauslagen steht dem Bund das Zurückbehaltungsrecht an den zum Beschuß eingereichten Gegenständen zu.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12145418","since":"1951-08-01"} -->
+<!-- {"label":"§ 18","id":"NOR40023541","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 18. (1) Zuwiderhandlungen gegen jene Bestimmungen dieses Bundesgesetzes oder der auf Grund desselben ergangenen Verordnungen oder Bescheide, die die obligatorische Vorlage von Handfeuerwaffen, höchstbeanspruchter Teile von Handfeuerwaffen und die Vorschriften über Funktionssicherheit, Gasdruck, Maßhaltigkeit, Kennzeichnung und Verpackung von Patronen für Handfeuerwaffen zum Gegenstande haben, werden, sofern nicht ein gerichtlich strafbarer Tatbestand vorliegt, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit Geld bis zu 3000 S oder mit Arrest bis zu vier Wochen bestraft, auch wenn es beim Versuch geblieben ist. Hat der Täter vorsätzlich gehandelt oder wurde er wegen Übertretung der Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes ergangenen Verordnungen oder Bescheide wiederholt bestraft, so können beide Strafarten nebeneinander zur Anwendung kommen.
+§ 18. (1) Zuwiderhandlungen gegen jene Bestimmungen dieses Bundesgesetzes oder der auf Grund desselben ergangenen Verordnungen oder Bescheide, die die obligatorische Vorlage von Handfeuerwaffen, höchstbeanspruchter Teile von Handfeuerwaffen und die Vorschriften über Funktionssicherheit, Gasdruck, Maßhaltigkeit, Kennzeichnung und Verpackung von Patronen für Handfeuerwaffen zum Gegenstande haben, werden, sofern nicht ein gerichtlich strafbarer Tatbestand vorliegt, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit Geld bis zu 218 € oder mit Arrest bis zu vier Wochen bestraft, auch wenn es beim Versuch geblieben ist. Hat der Täter vorsätzlich gehandelt oder wurde er wegen Übertretung der Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes ergangenen Verordnungen oder Bescheide wiederholt bestraft, so können beide Strafarten nebeneinander zur Anwendung kommen.
 (2) Die den Gegenstand der strafbaren Handlung bildenden Gegenstände können ohne Rücksicht darauf, wem sie gehören, für verfallen erklärt werden.
 
 ## § 19
