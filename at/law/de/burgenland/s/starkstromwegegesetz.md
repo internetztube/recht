@@ -29,12 +29,14 @@ language_status: "official"
 (2) Starkstrom im Sinne dieses Gesetze ist elektrischer Strom mit einer Spannung über 42 Volt oder einer Leistung von mehr als 100 Watt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12007128","since":"1971-03-16"} -->
+<!-- {"label":"§ 3","id":"LBG40009470","since":"1999-02-20","amended_by":"LGBl. Nr. 6/1999"} -->
 
 **§ 3**
 **Bewilligung elektrischer Leitungsanlagen**
 (1) Unbeschadet der nach anderen Vorschriften erforderlichen Genehmigungen oder Bewilligungen bedürfen die Errichtung und Inbetriebnahme von elektrischen Leitungsanlagen der Bewilligung nach den Bestimmungen dieses Gesetzes. Das gleiche gilt für Änderungen oder Erweiterungen elektrischer Leitungsanlagen, soweit diese über den Rahmen der hiefür erteilten Bewilligung hinausgehen.
-(2) Ausgenommen von der Bewilligungspflicht sind elektrische Leitungsanlagen bis 1000 Volt und unabhängig von der Betriebsspannung zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen, soferne hiefür keine Zwangsrechte im Sinne der §§ 11 oder 18 in Anspruch genommen werden.
+(2) Ausgenommen von der Bewilligungspflicht sind elektrische Leitungsanlagen bis 1.000 Volt und, unabhängig von der Betriebsspannung,
+- 1. zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen, sofern hiefür keine Zwangsrechte gemäß §§ 11 oder 18 in Anspruch genommen werden;
+- 2. elektrische Leitungsanlagen, die ausschließlich zur Ableitung der gemäß § 37 Abs. 3 des Burgenländischen Elektrizitätswesengesetzes 1999, LGBl. Nr. 7/1999 erzeugten Elektrizität dienen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12001597","since":"1971-03-16"} -->
