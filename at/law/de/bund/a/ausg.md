@@ -950,7 +950,7 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12105105","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 83","id":"NOR12105685","since":"1991-09-27","amended_by":"BGBl. Nr. 517/1991"} -->
 
 Ausnahmen von der Anwendung des Abschnittes VII
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
@@ -967,7 +967,7 @@ Ausnahmen von der Anwendung des Abschnittes VII
 (3) Unter den nachstehend angeführten Voraussetzungen ist außerdem die Besetzung von Planstellen für folgende Verwendungen von der Anwendung des Abschnittes VII ausgenommen:
 - 1. Berufsoffiziere der Verwendungsgruppe H 2, soweit auf sie das Auswahlverfahren nach der Verordnung betreffend die Feststellung der Eignung zum Berufsoffizier der Verwendungsgruppe H 2, BGBl. Nr. 240/1981, anzuwenden ist,
 - 2. Musikoffiziere, die die Grundausbildung für Musikoffiziere erfolgreich abgeschlossen haben,
-- 3. Verwendung in Unteroffiziers-Funktion als Zugs-, Gruppen- oder Truppenkommandant
+- 3. Verwendung in Unteroffiziers-Funktion als Zugs-, Gruppen- oder Truppkommandant
   - a) bei einem Regiment,
   - b) bei einem Bataillon oder Geschwader,
   - c) bei einer Kompanie oder Staffel und
