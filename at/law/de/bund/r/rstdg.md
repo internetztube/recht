@@ -1350,8 +1350,8 @@ Dauer der Minderung der Bezüge.
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12116613","since":"1999-01-01"} -->
 
-Ausschluß von der Ernennung in eine höhere Gehaltsgruppe
-§ 107. Wurde auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge erkannt, so kann der Richter vor Ablauf der Ausschließung oder der Minderung in eine höhere Gehaltsgruppe nicht ernannt werden.
+**Ausschluß von der Ernennung auf eine Planstelle mit einem höheren Bezug**
+§ 107. Wurde auf Ausschließung von der Vorrückung oder Minderung der Bezüge erkannt, so kann der Richter vor Ablauf der Ausschließung oder der Minderung nicht auf eine Planstelle mit einem höheren Bezugsanspruch ernannt werden.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12116614","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
