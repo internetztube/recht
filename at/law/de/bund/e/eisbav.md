@@ -413,13 +413,13 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 37. (1) Zur Regelung des Eisenbahnbetriebes auf Haupt- und Nebenbahnen gemäß § 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sowie Anschlussbahnen gemäß § 7 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale gemäß Anlage 1 der Eisenbahnverordnung 2003, BGBl. II Nr. 209/2003, zu verwenden.
 (2) Zur Regelung des Straßenbahnbetriebes auf Straßenbahnen gemäß § 5 Abs. 1 und Abs. 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale Sh 3b, Sh 3c, Vb 1, Vb 2 und Vb 3 gemäß Anlage 2 der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, zu verwenden.
 
-## § 38
-<!-- {"label":"§ 38","id":"NOR40049800","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
+## § 48
+<!-- {"label":"§ 48","id":"NOR40060825","since":"2004-12-22","amended_by":"BGBl. II Nr. 505/2004"} -->
 
-**6. Abschnitt**
+**8. Abschnitt**
 **Schlußbestimmungen**
 **Übergangsbestimmungen**
-§ 38. (1) Die Bestimmungen der § 5 Abs. 1 erster Satz, Abs. 2, Abs. 3 zweiter und dritter Satz und Abs. 4, § 6 Abs. 1 und Abs. 2 erster Satz, § 7 Abs. 6 sowie § 8 gelten nicht für Verkehrswege und Arbeitsplätze im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde. Dies gilt nicht für jene Bestimmungen, denen die genehmigte Ausführung bereits entspricht.
+§ 48. (1) Die Bestimmungen der § 5 Abs. 1 erster Satz, Abs. 2, Abs. 3 zweiter und dritter Satz und Abs. 4, § 6 Abs. 1 und Abs. 2 erster Satz, § 7 Abs. 6 sowie § 8 gelten nicht für Verkehrswege und Arbeitsplätze im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde. Dies gilt nicht für jene Bestimmungen, denen die genehmigte Ausführung bereits entspricht.
 (2) Bei Verkehrswegen und Arbeitsplätzen im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde und deren Ausführung in Abs. 1 angeführten Bestimmungen nicht entspricht, hat der Arbeitgeber durch andere Maßnahmen zu gewährleisten, daß für die Sicherheit und Gesundheit der Arbeitnehmer der gleiche Schutz erreicht wird wie bei Einhaltung der Bestimmungen dieser Verordnung.
 (3) Werden unter Abs. 1 erfaßte Teile von Verkehrswegen oder Arbeitsplätzen im Bereich von Gleisen erneuert oder verändert, so ist die Erneuerung oder Veränderung dieser Teile entsprechend den Bestimmungen dieser Verordnung vorzunehmen.
 (4) Abweichend von Abs. 3 dürfen bei Verkehrswegen und Arbeitsplätzen im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde, Einbauten in den Bedienungsraum erfolgen, wenn
@@ -434,9 +434,11 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (7) In Tunneln mit einer Länge von mehr als 300 m, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde, müssen ab 1. Jänner 2010 ortsfeste Anschlußmöglichkeiten für elektrisch betriebene Arbeitsmittel gemäß § 8 Abs. 6 vorhanden sein.
 (8) Die Bestimmungen der Abs. 1 bis Abs. 7 gelten auch für tunnelähnliche Bauwerke, beispielsweise Kreuzungsbauwerke.
 (9) Die Bestimmungen der Abs. 5 bis Abs. 7 gelten nicht für Straßenbahnen.
+(10) Die Bestimmungen der §§ 43 Abs. 2, 44, 46 Abs. 2, Abs. 3, Abs. 7 und Abs. 11 sowie 47 Abs. 1 letzter Satz und Abs. 3 dieser Verordnung gelten nicht für Arbeitsmittel, für die vor dem 1. Juli 2005 die eisenbahnrechtliche Baugenehmigung gemäß § 36 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde.
 
-## § 39
-<!-- {"label":"§ 39","id":"NOR40049801","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
+## § 49
+<!-- {"label":"§ 49","id":"NOR40060826","since":"2004-12-22","amended_by":"BGBl. II Nr. 505/2004"} -->
 
 **Inkrafttreten**
-§ 39. Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
+§ 49. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
+(2) Die Bestimmungen der §§ 1 Abs. 5 und Abs. 6, 26 sowie 38 bis 47 treten am 1. Jänner 2005 in Kraft.
