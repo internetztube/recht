@@ -169,14 +169,14 @@ Die in § 1 Abs. 2 und 3 angeführten Sonderbestimmungen für das Begleitdokumen
 | – Blumenzwiebeln und Blumenknollen | 1 kg |
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40005444","since":"2000-03-18","amended_by":"BGBl. II Nr. 89/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40027008","since":"2002-01-01","amended_by":"BGBl. II Nr. 30/2002"} -->
 
-Gebühren
+**Gebühren**
 § 12. (1) Für Tätigkeiten der jeweils zuständigen Behörde ist eine Gebühr gemäß dem Anhang zu dieser Verordnung zu entrichten.
-(2) Reisekosten, die im Zusammenhang mit Tätigkeiten der jeweils zuständigen Behörde anfallen, sind - sofern es sich um Bundesbedienstete handelt - nach der Maßgabe der Reisegebührenvorschrift des Bundes, in den übrigen Fällen unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes zu ersetzen. Diese Bestimmung gilt jedoch nicht für Bedienstete anderer Gebietskörperschaften.
+(2) Reisekosten, die im Zusammenhang mit Tätigkeiten der jeweils zuständigen Behörde anfallen, sind – sofern es sich um Bundesbedienstete handelt – nach der Maßgabe der Reisegebührenvorschrift des Bundes, in den übrigen Fällen unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes zu ersetzen. Diese Bestimmung gilt jedoch nicht für Bedienstete anderer Gebietskörperschaften.
 (3) Die Gebühren für Tätigkeiten des Bundesamtes und Forschungszentrums für Landwirtschaft richten sich nach dem gemäß § 11 des Bundesgesetzes über die Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten erlassenen Tarif. Gebühren für sonstige Untersuchungen sind im Einzelfall nach den erbrachten Aufwendungen (Personal- und Sachaufwand) zu verrechnen; diese sind Barauslagen im Sinne des § 76 AVG.
 (4) Für Tätigkeiten, die auf Verlangen des Antragstellers außerhalb der Dienstzeit durchgeführt werden, erhöhen sich die jeweils anfallenden Gebühren um 50%.
-(5) Bei der Verrechnung der Gebühren ist die Endsumme auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 49 Groschen abgerundet, Beträge ab 50 Groschen aufgerundet.
+(5) Bei der Verrechnung der Gebühren ist die Endsumme auf volle 10 Eurocent abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 4 Eurocent abgerundet, Beträge ab 5 Eurocent aufgerundet.
 (6) Werden Gebühren nicht ohne weiteres entrichtet, sind sie mit Bescheid vorzuschreiben.
 (7) Soweit Tätigkeiten im Rahmen der mittelbaren Bundesverwaltung durchgeführt werden, verbleibt ein Gebührenanteil von 80% bei der amtlichen Stelle, welche diese Untersuchungen durchgeführt hat; der verbleibende Anteil von 20% ist eine Einnahme des Bundes.
 (8) Die Bestimmungen des Gebührengesetzes 1957 und der Bundesverwaltungsabgabenverordnung 1983 bleiben unberührt.
@@ -191,34 +191,33 @@ Gebühren
 - 3. die Richtlinie 1999/68/EG der Kommission vom 28. Juni 1999 mit zusätzlichen Durchführungsbestimmungen für die von den Versorgern gemäß der Richtlinie 98/56/EG des Rates geführten Sortenlisten für Zierpflanzen (ABl. Nr. L 172 vom 8. Juli 1999, S 42).
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40005446","since":"2000-03-18","amended_by":"BGBl. II Nr. 89/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40027010","since":"2002-01-01","amended_by":"BGBl. II Nr. 30/2002"} -->
 
 Gebührentarif
-____________________________________________________________________
-zuzüglich Zeitgebühr
-Tarif- Art der Tätigkeit Pauschalgebühr je angefangener
-post halber Stunde
+Für Tätigkeiten der Behörde sind gemäß § 12 Abs. 1 die nachstehenden Gebühren in Euro einzuheben:
+___________________________________________________________________
+Tarif- Zuzüglich Zeitgebühr je
+post Art der Tätigkeit Pauschal- angefangener halben
+gebühr Stunde
 Untersuchungsdauer
-____________________________________________________________________
-1 Prüfungen anläßlich 1 250 S 238 S
-der Zulassung von
-Versorgern
-____________________________________________________________________
-2 Prüfungen anläßlich 774 S 238 S
-der Zulassung von
+___________________________________________________________________
+1 Prüfungen anläßlich der
+Zulassung von Versorgern 90,75 17,25
+___________________________________________________________________
+2 Prüfungen anläßlich der
+Zulassung von Versorgern
+im Zusammenhang mit
+Überprüfungen nach dem
+Pflanzenschutzgesetz
+1995 56,25 17,25
+___________________________________________________________________
+3 Überprüfung von
+Versorgern 34,50 17,25
+___________________________________________________________________
+4 Überprüfung von
 Versorgern im
 Zusammenhang mit
 Überprüfungen nach dem
 Pflanzenschutzgesetz
-1995
-____________________________________________________________________
-3 Überprüfung von 476 S 238 S
-Versorgern
-____________________________________________________________________
-4 Überprüfung von 0 S 238 S
-Versorgern im
-Zusammenhang mit
-Überprüfungen nach dem
-Pflanzenschutzgesetz
-1995
-____________________________________________________________________
+1995 0 17,25
+___________________________________________________________________
