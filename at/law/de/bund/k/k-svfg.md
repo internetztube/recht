@@ -223,10 +223,10 @@ Anspruchsvoraussetzungen
 (4) Der Fonds ist verpflichtet, bei Bekanntwerden von Anhaltspunkten für den Wegfall der Zuschussberechtigung und regelmäßig stichprobenweise nach dem Zufallsprinzip, das Vorliegen der Zuschussvoraussetzungen bei den Zuschussberechtigten zu überprüfen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40014229","since":"2001-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40023962","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Höhe des Beitragszuschusses
-§ 18. (1) Der Beitragszuschuss beträgt 12 000 S jährlich.
+§ 18. (1) Der Beitragszuschuss beträgt 872 Euro jährlich.
 (2) Der Bundeskanzler hat durch Verordnung den Betrag gemäß Abs. 1 mit Wirksamkeit des jeweils nächstfolgenden Kalenderjahres anzupassen, soweit dies für eine ausgeglichene Bilanzierung des Fonds erforderlich oder möglich ist.
 (3) Besteht ein Anspruch auf Beitragszuschuss nicht während eines vollen Kalenderjahres, so gebührt der Betrag gemäß Abs. 1 und 2 nur in aliquoter Höhe.
 (4) Der Beitragszuschuss gebührt unter Beachtung der Bestimmungen gemäß Abs. 1 bis 3 maximal nur in der Höhe, in der der Künstler auf Grund seines Einkommens aus seiner Tätigkeit gemäß § 17 Abs. 1 Z 2 Beiträge in der Pensionsversicherung gemäß § 2 Abs. 1 Z 4 GSVG zu leisten hat.
