@@ -1157,7 +1157,7 @@ Dienstalterszulage
 (2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 2 689 S.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12103737","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 57","id":"NOR12104560","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Dienstzulagen
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen.
@@ -1176,18 +1176,18 @@ III 5 841 6 246 6 632
 IV 5 109 5 465 5 810
 V 4 383 4 680 4 968
 b) für Leiter der Verwendungsgruppe L 1
----------------+-------------------------------+---------------------
+_______________+_______________________________+_____________________
 I in den Gehaltsstufen I
-in der I------------+------------------I ab der
-Dienstzulagen- I 2 bis 9 I 10 bis 13 I Gehaltsstufe 14
-gruppe I------------+------------------+---------------------
+in der I-------------+-----------------I ab der
+Dienstzulagen- I 2 bis 9 I 1O bis 13 I Gehaltsstufe 14
+gruppe I-------------+-----------------+---------------------
 I Schilling
----------------+-----------------------------------------------------
-I 6 090 6 509 6 908
-II 5 479 5 862 6 219
-III 4 869 5 213 5 527
-IV 4 258 4 554 4 841
-V 3 654 3 903 4 143
+_______________+_____________________________________________________
+I 6 516 6 965 7 392
+II 5 863 6 272 6 654
+III 5 210 5 578 5 914
+IV 4 556 4 873 5 180
+V 3 910 4 176 4 433
 c) für Leiter der Verwendungsgruppen L 2a 2, L 2b 3 und L 2b 2
 ---------------+-------------------------------+---------------------
 I in den Gehaltsstufen I
@@ -1231,7 +1231,11 @@ VI 446 469 509
 (3) Die Dienstzulage der Leiter der Verwendungsgruppe L 1 erhöht sich nach sechsjähriger Ausübung der Funktion um 15 vH, nach zehnjähriger Ausübung der Funktion um 25 vH und nach vierzehnjähriger Ausübung der Funktion um 40 vH. In die Zeit der Ausübung der Funktion sind Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder der pädagogischen Leitung einer Expositur zur Gänze und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, zu zwei Dritteln einzurechnen.
 (4) Die Dienstzulage der Leiter der Verwendungsgruppe L 2 erhöht sich nach achtjähriger Ausübung der Funktion um 15 vH, nach zwölfjähriger Ausübung der Funktion um 25 vH und nach sechzehnjähriger Ausübung der Funktion um 40 vH. Zeiträume der Ausübung der Leiterfunktion, für die eine Dienstzulage gemäß Abs. 2 lit. d gebührt, und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, sind in die Zeiträume der Ausübung einer Leiterfunktion, für die die Dienstzulage gemäß Abs. 2 lit. c gebührt, zu zwei Dritteln einzurechnen. Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder mit der pädagogischen Leitung einer Expositur (§ 59 Abs. 1) sind der Zeit der Innehabung der Funktion gleichzuhalten.
 (5) Leitern der Verwendungsgruppen L 2a 2 oder L 2b 3 an höheren Lehranstalten gebührt die Dienstzulage, die ihnen gemäß Abs. 2 lit. b gebühren würde, wenn sie in die Verwendungsgruppe L 1 überstellt worden wären.
-(6) Wenn in den Dienstzulagengruppen I erhebliche Unterschiede an Bedeutung und Umfang der darin eingereihten größten Anstalten auftreten, kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt durch Verordnung bestimmen, daß die Dienstzulage der Leiter der größten Anstalten, die nach ihrer Bedeutung und nach ihrem Umfang gegenüber den anderen dieser Dienstzulagengruppe zugehörigen Anstalten erheblich hervorragen, um höchstens 15 vH der Dienstzulage erhöht wird. Bei Leitern von Anstalten mit mehr als 60 Klassen erhöht sich die Dienstzulage außerdem um einen Zuschlag, der sich daraus ergibt, daß an die Stelle der Erhöhung um 15 vH eine solche um 20 vH tritt. Dieser Zuschlag ist bei der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) und im § 59c angeführten Funktionen nicht zu berücksichtigen.
+(6) Wenn in den Dienstzulagengruppen I erhebliche Unterschiede an Bedeutung und Umfang der darin eingereihten größten Anstalten auftreten, kann der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung bestimmen, daß die Dienstzulage der Leiter der größten Anstalten, die nach ihrer Bedeutung und nach ihrem Umfang gegenüber den anderen dieser Dienstzulagengruppe zugehörigen Anstalten erheblich hervorragen, um höchstens 15 vH der Dienstzulage erhöht wird. Bei Leitern von Anstalten mit mehr als 40 Klassen tritt an die Stelle der Erhöhung um 15 vH
+- 1. bei 41 bis 50 Klassen eine Erhöhung um 20vH,
+- 2. bei 51 bis 60 Klassen eine Erhöhung um 22,5 vH und
+- 3. bei mehr als 60 Klassen eine Erhöhung um 25 vH.
+Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung auf Leiter von Berufsschulen um jeweils 20. Soweit diese Erhöhung das Ausmaß von 15 vH übersteigt, ist sie bei der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) und im § 59c angeführten Funktionen nicht zu berücksichtigen.
 (7) Die Dienstzulage der Leiter von Unterrichtsanstalten ist für die Bemessung des Ruhegenusses anrechenbar.
 (8) Die Abs. 1 bis 7 sind auf die zu Direktoren ernannten fachlichen Leiter von Universitätsinstituten und auf die zu Direktoren ernannten Leiter von Bundeskonvikten sinngemäß anzuwenden.
 (9) Den Abteilungsleitern an Pädagogischen Instituten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach der Zahl der Lehrer des Betreuungsbereiches der betreffenden Abteilung. Die Einreihung der Abteilungen in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen. Die Abs. 2, 6 und 7 sind auf Abteilungsleiter an Pädagogischen Instituten sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage im Ausmaß von zwei Dritteln des gemäß Abs. 2 in Betracht kommenden Betragsansatzes gebührt.
@@ -1241,7 +1245,7 @@ VI 446 469 509
 (11) Verringert sich die Dienstzulage nach Abs. 10, ohne daß bis zur Versetzung oder den Übertritt in den Ruhestand neuerlich ein Anspruch auf eine solche Dienstzulage entsteht, ist bei der Ermittlung des ruhegenußfähigen Monatsbezuges die Dienstzulage in jenem Ausmaß zu berücksichtigen, in dem sie unmittelbar vor der Anwendung des Abs. 10 gebührt hat.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12103738","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 58","id":"NOR12104561","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1255,9 +1259,10 @@ VI 446 469 509
 - 9. den Abteilungsvorständen an Pädagogischen Akademien und Religionspädagogischen Akademien für den Studiengang für das Lehramt an Hauptschulen,
 - 10. den Abteilungsvorständen an den Berufspädagogischen Akademien sowie Abteilungsvorständen (Abteilungsleitern,an Privatschulen mit eigenem Organisationsstatut gemäß § 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, die mit Pädagogischen Instituten nach Bildungshöhe, Bildungsaufgabe und Organisationsstruktur vergleichbar sind,
 - 11. den Abteilungsvorständen für Übungsschulen, die Pädagogischen Akademien oder Religionspädagogischen Akademien eingegliedert sind,
-- 12. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Kindergärtnerinnen eingegliedert sind,
-- 13. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Frauenberufe sowie an den Fachschulen für Bekleidungsgewerbe und
-- 14. den zu Fachvorständen ernannten fachlichen Leitern von Universitätsinstituten.
+- 12. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Kindergartenpädagogik eingegliedert sind,
+- 13. den Abteilungsvorständen für Übungsschülerheime und Übungshorte, die Bildungsanstalten für Erzieher eingegliedert sind,
+- 14. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe sowie an den Fachschulen für Bekleidungsgewerbe und
+- 15. den zu Fachvorständen ernannten fachlichen Leitern von Universitätsinstituten.
 (2) Die Dienstzulage beträgt zwei Drittel der Dienstzulage, die dem Inhaber der im Abs. 1 angeführten Funktion in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre.
 (3) Die Dienstzulage gemäß Abs. 2 erhöht sich um 12,5 vH
 - 1. für Abteilungsvorstände an Pädagogischen Akademien und Religionspädagogischen Akademien für den Studiengang für das Lehramt an Hauptschulen, die auch mit der Betreuung eines oder mehrerer anderer Studiengänge oder einer Übungsschule betraut sind,
@@ -1398,11 +1403,19 @@ Der Anspruch nach den Z 1 bis 5 besteht auch während des Beobachtungszeitraumes
 Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 9 bis 12 Klassen zu koordinieren hat. Sie erhöht sich in der jeweiligen Verwendungsgruppe um 80 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 13 oder mehr Klassen zu koordinieren hat. Ergeben sich bei der Erhöhung um die angeführten Hundertsätze Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
 
 ## § 59c
-<!-- {"label":"§ 59c","id":"NOR12101782","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
+<!-- {"label":"§ 59c","id":"NOR12104564","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
-§ 59c. (1) Einem Lehrer, der zur Unterstützung des Schulleiters bestimmt ist (§ 9 Abs. 2 lit. d BLVG, BGBl. Nr. 244/1965), gebührt eine Dienstzulage von 50 vH der Dienstzulage, die ihm gemäß § 57 gebühren würde, wenn er Leiter seiner Schule wäre. Ist jedoch an der Schule auch ein Fachvorstand vorgesehen, so gebührt dem Lehrer, der zur Unterstützung des Schulleiters bestimmt ist, abweichend vom ersten Satz eine Dienstzulage von 33 vH der Dienstzulage, die ihm gemäß § 57 gebühren würde, wenn er Leiter seiner Schule wäre.
-(2) Eine Bestellung zur Unterstützung des Schulleiters ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens zwölf Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstände vorgesehen sind; die Bestellung mehrerer Lehrer an einer Schule ist unzulässig.
-(3) Die Dienstzulage nach Abs. 1 ist ruhegenußfähig, wenn der Lehrer während der letzten drei Jahre vor seiner Versetzung oder seinem Übertritt in den Ruhestand in einer den Anspruch auf die Dienstzulage oder eine Dienstzulage gemäß § 59 Abs. 1 begründenden Verwendung gestanden ist, ohne daß dadurch ein Anspruch nach § 59 Abs. 8 entstanden ist.
+§ 59c. (1) Einem Lehrer, der zur Unterstützung des Schulleiters bestimmt ist (§ 9 Abs. 2 lit. d BLVG, BGBl. Nr. 244/1965), gebührt an Schulen mit mindestens zwölf Klassen eine Dienstzulage. Sie beträgt, wenn an einer solchen Schule
+- 1. auch ein Fachvorstand vorgesehen ist, 33 vH,
+- 2. kein Fachvorstand vorgesehen ist, 50 vH
+der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter seiner Schule wäre.
+(2) Die Dienstzulage nach Abs. 1 ist ruhegenußfähig, wenn der Lehrer die betreffende Dienstzulage oder eine Dienstzulage gemäß § 59 Abs. 1
+- 1. in den letzten drei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand oder
+- 2. durch insgesamt mindestens zehn Jahre - davon jedenfalls während des letzten Jahres vor seiner Versetzung oder seinem Übertritt in den Ruhestand -
+bezogen hat. Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn der Lehrer die betreffende Dienstzulage oder eine Dienstzulage gemäß § 59 Abs. 1 ununterbrochen durch mindestens zehn Jahre bezogen hat und der Anspruch erst in den letzten zwei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand weggefallen ist.
+(3) Abs. 2 ist nicht anzuwenden, wenn für den Lehrer
+- 1. auf Grund einer Verwendung gemäß § 59 Abs. 1 ein Anspruch nach § 59 Abs. 8 oder
+- 2. auf Grund einer Dienstzulage nach § 57, nach § 58 Abs. 1 bis 3 oder nach § 59d ein Pensionsanspruch entstanden ist.
 
 ## § 59d
 <!-- {"label":"§ 59d","id":"NOR12101783","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
@@ -1585,7 +1598,7 @@ Vergütung für Unterrichtspraktika
 § 64. Wird ein Beamter des Schulaufsichtsdienstes zum Lehrer ernannt, so ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung zum Beamten des Schulaufsichtsdienstes zum Lehrer der Verwendungsgruppe L 1 ernannt worden oder in dieser Verwendungsgruppe geblieben wäre. Wird ein Beamter des Schulaufsichtsdienstes in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung befunden hat, so gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12104444","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
+<!-- {"label":"§ 65","id":"NOR12104565","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 ABSCHNITT VI
 Beamte des Schulaufsichtsdienstes
@@ -1599,18 +1612,18 @@ Gehalts- S 2 S 1
 stufe -----------------------------------------------------
 Schilling
 --------------------------------------------------------------------
-1 26 759 33 637
-2 28 050 35 533
-3 29 340 37 429
-4 30 627 39 323
-5 31 917 41 220
-6 34 075 43 115
+1 26 759 34 517
+2 28 050 36 317
+3 29 340 38 117
+4 30 627 39 917
+5 31 917 41 717
+6 34 075 43 517
 7 36 233 45 317
 8 38 391 47 516
 9 40 552 50 041
 10 42 711 52 571
 (2) Der Gehalt des Beamten beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 1. Wird ein Landeslehrer zum Beamten des Schulaufsichtsdienstes ernannt, so gebührt ihm die Gehaltsstufe, die ihm zukäme, wenn er vor seiner Anstellung als Beamter des Schulaufsichtsdienstes Bundeslehrer gewesen wäre. In sonstigen Fällen kann dem Beamten des Schulaufsichtsdienstes bei seiner Anstellung, wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Beamten Bedacht zu nehmen.
-(3) Beamten der Verwendungsgruppe S 1, die durch sechs Jahre dieser Verwendungsgruppe angehören, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 240 S. Diese Zulage erhöht sich auf 2 480 S, wenn diese Beamten der Verwendungsgruppe S 1 durch zwölf Jahre angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben. In die Zeiträume von sechs und zwölf Jahren sind einzurechnen:
+(3) Beamten der Verwendungsgruppe S 1, die durch sechs Jahre dieser Verwendungsgruppe angehören, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 240 S. Diese Zulage erhöht sich auf 2 480 S, wenn diese Beamten der Verwendungsgruppe S 1 durch zwölf Jahre angehören. In die Zeiträume von sechs und zwölf Jahren sind einzurechnen:
 - 1. Zeiten, in denen der Beamte mit der Funktion eines Landesschulinspektors betraut war (§ 71),
 - 2. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 mit einer Erhöhung von 15 vH (§ 57 Abs. 6) in dem zwei Jahre übersteigenden Ausmaß,
 - 3. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 mit einer Erhöhung von 7,5 vH (§ 57 Abs. 6) in dem vier Jahre übersteigenden Ausmaß,
