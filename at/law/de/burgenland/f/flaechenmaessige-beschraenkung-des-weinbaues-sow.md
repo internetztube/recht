@@ -13,12 +13,12 @@ language_status: "official"
 # Flächenmäßige Beschränkung des Weinbaues sowie die Errichtung einer gemeinsamen Weinbaukommission der Länder
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG12002336","since":"1980-08-26"} -->
+<!-- {"label":"Art. 1","id":"LBG40012627","since":"1995-12-24","amended_by":"LGBl. Nr. 13/1996"} -->
 
 **Artikel 1**
 **Weinbauflächenbeschränkung**
 (1) In Verfolgung des Zieles, die Weingartenflächen zu stabilisieren, kommen die Vertragspartner überein, Weingartenauspflanzungen nur nach Maßgabe der nachstehenden Regelungen zuzulassen.
-(2) Die Vertragspartner werden in ihrem Bereich Weingartenauspflanzungen ausschließlich innerhalb der bisher festgelegten Weinbaufluren und in folgendem Umfang gestatten:
+(2) Die Vertragspartner werden in ihrem Bereich Weingartenauspflanzungen in folgendem Umfang gestatten:
 - 1. das Auspflanzen von Weinreben auf demselben Standort, wenn ältere Weinreben ausgefallen sind (Nachpflanzen);
 - 2. das flächengleiche Auspflanzen von Weinreben nach erfolgter Weingartenrodung auf demselben Grundstück (Wiederauspflanzen);
 - 3. das flächengleiche Auspflanzen von Weinreben nach erfolgter Weingartenrodung auf einem Ersatzgrundstück (Neuauspflanzen).
