@@ -220,11 +220,12 @@ Sonstige Bestimmungen.
 2. wenn Personalangelegenheiten der Bediensteten des Rechnungshofes zur Verhandlung gelangen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12015782","since":"1997-01-01","amended_by":"BGBl. Nr. 119/1996"} -->
+<!-- {"label":"§ 25","id":"NOR12016259","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
 
-VI. Abschnitt.
-Schlußbestimmungen.
-§ 25. Der IV. Abschnitt, die neue Bezeichnung der bisherigen Abschnitte IV und V und § 25 in der Fassung des Bundesgesetzes BGBl. Nr. 119/1996 treten mit 1. Jänner 1997 in Kraft.
+**VI. Abschnitt.**
+**Schlußbestimmungen.**
+§25. (1) Der IV. Abschnitt, die neue Bezeichnung der bisherigen Abschnitte IV und V und §25 in der Fassung des Bundesgesetzes BGBl. Nr.119/1996 treten mit 1.Jänner 1997 in Kraft.
+(2) §21 letzter Satz in der Fassung des Bundesgesetzes BGBl.I Nr.64/1997 tritt mit 1.August 1997 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12003716","since":"1948-08-14"} -->
