@@ -3539,6 +3539,21 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
 
+## § 253b
+<!-- {"label":"§ 253b","id":"NOR12093763","since":"1996-11-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vorzeitige Altersrente bei langer Versicherungsdauer.**
+§ 253b. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+- 1. die Wartezeit (§ 236) erfüllt ist,
+  - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
+  - b) 420 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind,
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
+- 4. der (die) Versicherte am Stichtag (§ 223 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 lit. c jeweils in Betracht kommende Monatseinkommen übersteigt; als Erwerbseinkommen auf Grund einer sonstigen Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 lit. c jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung gemäß § 11 Abs. 2 zweiter Satz bleibt ebenfalls außer Betracht.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
+(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
+(5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
+
 ## § 253c
 <!-- {"label":"§ 253c","id":"NOR12093764","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -3558,6 +3573,18 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (7) Stellt der Versicherte vor Vollendung des 65. Lebensjahres, die Versicherte vor Vollendung des 60. Lebensjahres die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, ist die gemäß § 261 ermittelte Pension gemäß § 261b zu erhöhen und gebührt ab dem folgenden Monatsersten als vorzeitige Alterspension bei langer Versicherungsdauer.
 (8) Besteht bis zur Vollendung des 65. Lebensjahres bei männlichen Versicherten bzw. des 60. Lebensjahres bei weiblichen Versicherten Anspruch auf Gleitpension, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
 (9) Ein Antrag auf Gleitpension gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
+
+## § 253d
+<!-- {"label":"§ 253d","id":"NOR12093765","since":"1996-11-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit**
+§ 253d. (1) Anspruch auf vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
+- 1. die Wartezeit erfüllt hat (§ 236),
+- 2. innerhalb der letzten 36 Kalendermonate vor dem Stichtag 24 Beitragsmonate der Pflichtversicherung oder innerhalb der letzten 180 Kalendermonate vor dem Stichtag 36 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung nachweist,
+- 3. in mindestens der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) eine gleiche oder gleichartige Tätigkeit ausgeübt hat und
+- 4. infolge seines (ihres) körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch diese Tätigkeit (Z 3) wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 253b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 253b Abs. 3 ist anzuwenden.
+(3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
 
 ## § 254
 <!-- {"label":"§ 254","id":"NOR12093766","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -3873,6 +3900,18 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (7) Stellt der Versicherte vor Vollendung des 65. Lebensjahres, die Versicherte vor Vollendung des 60. Lebensjahres die Erwerbstätigkeit ein und verzichtet er (sie) auf die Knappschaftsgleitpension, ist die gemäß § 284 ermittelte Pension gemäß § 284b zu erhöhen und gebührt ab dem folgenden Monatsersten als vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer.
 (8) Besteht bis zur Vollendung des 65. Lebensjahres bei männlichen Versicherten bzw. des 60. Lebensjahres bei weiblichen Versicherten Anspruch auf Knappschaftsgleitpension, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
 (9) Ein Antrag auf Knappschaftsgleitpension gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
+
+## § 276d
+<!-- {"label":"§ 276d","id":"NOR12093798","since":"1996-11-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit**
+§ 276d. (1) Anspruch auf vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
+- 1. die Wartezeit erfüllt hat (§ 236),
+- 2. innerhalb der letzten 36 Kalendermonate vor dem Stichtag 24 Beitragsmonate der Pflichtversicherung oder innerhalb der letzten 180 Kalendermonate vor dem Stichtag 36 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung nachweist,
+- 3. in mindestens der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) eine gleiche oder gleichartige Tätigkeit ausgeübt hat und
+- 4. infolge seines (ihres) körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch diese Tätigkeit (Z 3) wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 276b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 276b Abs. 3 ist anzuwenden.
+(3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR12093799","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
