@@ -182,6 +182,16 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
 § 42. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 44
+<!-- {"label":"§ 44","id":"NOR12095514","since":"1986-01-01","amended_by":"BGBl. Nr. 115/1986"} -->
+
+**Aufrechnung**
+§ 44. (1) Die Versicherungsanstalt darf auf die von ihr zu erbringenden Geldleistungen aufrechnen:
+- 1. von Trägern der gesetzlichen Sozialversicherung zu Unrecht erbrachte, vom Anspruchsberechtigten rückzuerstattende Leistungen, soweit das Recht auf Rückforderung nicht verjährt ist;
+- 2. von Trägern der gesetzlichen Sozialversicherung gewährte Vorschüsse (§ 368 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes).
+(2) Die Aufrechnung nach Abs. 1 Z. 1 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
+(3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12095517","since":"1973-01-01"} -->
 
@@ -189,6 +199,20 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 47. (1) Beziehern einer Vollrente, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt auf Antrag zu der Rente ein Hilflosenzuschuß, wenn die Hilflosigkeit durch den Dienstunfall oder die Berufskrankheit verursacht worden ist.
 (2) Der Hilflosenzuschuß gebührt im Ausmaß der halben monatlichen Vollrente (§ 103 Abs. 2 Z. 1), höchstens jedoch mit dem Betrag von 1800 S. Dieser Betrag ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956, BGBl. Nr. 54, einschließlich einer allfälligen Teuerungszulage ändert. Bei Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse (§ 105) und die Zusatzrente für Schwerversehrte (§ 104) außer Betracht.
 (3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12095519","since":"1986-01-01","amended_by":"BGBl. Nr. 115/1986"} -->
+
+**Rückforderung zu Unrecht erbrachter Leistungen**
+§ 49. (1) Zu Unrecht erbrachte Geldleistungen sowie der Aufwand für zu Unrecht erbrachte Sachleistungen sind von der Versicherungsanstalt zurückzufordern, wenn der Empfänger die Gewährung der Leistung durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften (§ 15) herbeigeführt hat oder wenn der Empfänger erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte.
+(2) Das Recht auf Rückforderung nach Abs. 1
+- a) besteht nicht, wenn die Versicherungsanstalt zum Zeitpunkt, in dem sie erkennen mußte, daß die Leistung zu Unrecht erbracht worden ist, die für eine bescheidmäßige Feststellung erforderlichen Maßnahmen innerhalb einer angemessenen Frist unterlassen hat;
+- b) verjährt binnen drei Jahren nach dem Zeitpunkt, in dem der Versicherungsanstalt bekannt geworden ist, daß die Leistung zu Unrecht erbracht worden ist.
+(3) Die Versicherungsanstalt kann bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers,
+- 1. auf die Rückforderung nach Abs. 1 verzichten;
+- 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
+(4) Zur Eintreibung der Forderungen der Versicherungsanstalt auf Grund der Rückforderungsbescheide wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950).
+(5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 50 Abs. 1 bezeichneten Leistungen bezogen haben.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12095525","since":"1967-07-01"} -->
@@ -325,6 +349,14 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 4. beim Besuch beruflicher Schulungs(Fortbildungs)kurse, soweit dieser Besuch geeignet ist, das berufliche Fortkommen des Versicherten zu fördern.
 (2) Den Dienstunfällen sind ferner Ereignisse gleichgestellt, durch die eine Person, die von der Bundesregierung auf Ersuchen internationaler Organisationen um Hilfeleistung im Rahmen einer österreichischen Einheit in das Ausland entsendet wird, eine körperliche Schädigung erlitten hat, sofern das schädigende Ereignis im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem Auslandseinsatz steht und nicht aus demselben schädigenden Ereignis ein Versorgungsanspruch nach dem Heeresversorgungsgesetz besteht. Die Leistungen der Unfallversicherung werden auch gewährt, wenn die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist.
 (3) Die Bestimmungen des § 90 Abs. 2 Z. 1 und Abs. 3 sind entsprechend anzuwenden.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12095572","since":"1986-01-01","amended_by":"BGBl. Nr. 115/1986"} -->
+
+**Berufskrankheiten**
+§ 92. (1) Als Berufskrankheiten gelten die in der Anlage 1 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Krankheiten unter den dort angeführten Voraussetzungen; wenn sie durch Ausübung des die Versicherung begründenden Dienstverhältnisses in einem in Spalte 3 dieser Anlage bezeichneten Unternehmen verursacht sind, mit der Maßgabe, daß unter dem in der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz verwendeten Begriff der Unternehmen entsprechend auch die Dienststätten der nach diesem Bundesgesetz unfallversicherten Personen zu verstehen sind.
+(2) Die in der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz bezeichneten Krankheiten mit Ausnahme der unter den laufenden Nummern 25, 29, 30 und 34 bis 36 genannten Krankheiten gelten auch als Berufskrankheiten, wenn sie bei den in § 91 Abs. 2 bezeichneten Personen im Zusammenhang mit dem Auslandseinsatz eingetreten sind und nicht auf Grund einer solchen Krankheit ein Versorgungsanspruch nach dem Heeresversorgungsgesetz besteht.
+(3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12095573","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
@@ -534,6 +566,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Kosten der Aufsicht**
 § 157. Die Kosten der vom Bundesminister für soziale Verwaltung als Aufsichtsbehörde angeordneten Maßnahmen belasten die Versicherungsanstalt. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat die Versicherungsanstalt durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Verwaltung unter Bedachtnahme auf den Versichertenstand nach Anhörung der Versicherungsanstalt zu bestimmen.
 
+## § 159c
+<!-- {"label":"§ 159c","id":"NOR12095659","since":"1986-01-01"} -->
+
+**ABSCHNITT VIII**
+**Sonderbestimmung für Zollausschlußgebiete**
+§ 159c. Zur Durchführung der Sozialversicherung in Zollausschlußgebieten kann der Bundesminister für soziale Verwaltung das Nähere, wie insbesondere die Festsetzung von Schillingbeträgen in Beträgen in der jeweils im Zollausschlußgebiet geltenden Fremdwährung unter Berücksichtigung des Kursverhältnisses und des Verhältnisses der Kaufkraft der Fremdwährung zur inländischen Währung, durch Verordnung regeln.
+
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12095663","since":"1967-07-01"} -->
 
@@ -621,23 +660,23 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161187","since":"1984-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161189","since":"1986-01-01"} -->
 
 **Artikel II**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. Nr. 593/1983, zu BGBl. Nr. 200/1967)**
-Die Bestimmungen des § 37 Abs. 2 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 2 sind nur anzuwenden, wenn die Antragstellung nach dem 31. Dezember 1983 erfolgt ist.
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 115/1986, zu BGBl. Nr. 200/1967)**
+(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Dezember 1985 als Angehörige gelten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Dezember 1985 bestandenen Leistungsanspruch gegeben sind.
+(2) Leidet ein Versicherter am 1. Jänner 1986 an einer Krankheit, die erst auf Grund des § 92 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 7 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1986 eingetreten ist und der Antrag bis 31. Dezember 1986 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1986 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
+(3) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund des § 92 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 7 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1986 eingetreten ist und der Antrag bis 31. Dezember 1986 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1986 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161183","since":"1981-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161190","since":"1986-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 589/1980, zu BGBl. Nr. 200/1967)**
-(1) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes beträgt für das Geschäftsjahr 1981 der vom Dienstgeber zur Bestreitung von Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) zu entrichtende Zuschlag zu den Beiträgen 0,34 v.H. der Beitragsgrundlage (§ 19 des Beamten-Kranken- und Unfallversicherungsgesetzes) bzw. der beitragspflichtigen Sonderzahlungen.
-(2) Die Versicherungsanstalt hat abweichend von den Bestimmungen des § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes für das Geschäftsjahr 1981
-- a) 1 v.H. der Erträge an Versicherungsbeiträgen der im § 151 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zuzuführen,
-- b) die Aufwendungen der Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der im § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zu bestreiten.
+**(Anm.: aus BGBl. Nr. 115/1986, zu BGBl. Nr. 200/1967)**
+(1) Abweichend von den Bestimmungen des § 20 und des § 22 Abs. 1 erster Halbsatz des Beamten-Kranken- und Unfallversicherungsgesetzes beträgt im Kalenderjahr 1986 der auf den Dienstgeber entfallende Beitragsanteil 2,8 vH der Beitragsgrundlage und der auf den Dienstnehmer entfallende Beitragsanteil 3,2 vH der Beitragsgrundlage.
+(2) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes ist für das Geschäftsjahr 1986 zur Bestreitung der Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) vom Dienstgeber kein Zuschlag zu den Beiträgen zu entrichten.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161167","since":"1968-07-01"} -->
