@@ -59,6 +59,14 @@ zu vermeiden.
 **Verhalten unter besonderen Umständen**
 § 1.04. Bei unmittelbar drohender Gefahr müssen die Schiffsführer alle Maßnahmen treffen, welche die Umstände gebieten, auch wenn sie dabei gezwungen sind, von den Vorschriften dieser Verordnung abzuweichen.
 
+## § 105
+<!-- {"label":"§ 105","id":"NOR40057046","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Belastung und Personenzahl**
+§ 1.05. (1) Fahrzeuge dürfen nicht über die zulässige Belastung hinaus beladen werden. Wenn Einsenkungsmarken angebracht sind, dürfen Fahrzeuge nicht tiefer als bis zur Unterkante der Einsenkungsmarken eintauchen.
+(2) Die Ladung muß so angeordnet werden, daß sie die Sicherheit des Fahrzeuges und die Sicht vom Steuerstand aus nicht beeinträchtigt.
+(3) Eine von der zuständigen Behörde festgesetzte zulässige Personenzahl darf nicht überschritten werden. Wenn die Platzverhältnisse es erlauben, dürfen auf Vergnügungsfahrzeugen drei Kinder unter zwölf Jahren als zwei Erwachsene gerechnet werden. Keinesfalls darf ein Fahrzeug so belastet werden, daß seine Sicherheit beeinträchtigt ist.
+
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40057047","since":"1976-04-01"} -->
 
@@ -147,6 +155,32 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 **Anbringung der Kennzeichen**
 § 2.02. Die Kennzeichen nach § 2.01 sind in gut lesbaren lateinischen Schriftzeichen und arabischen Ziffern anzubringen. Die Schriftzeichen und die Ziffern müssen mindestens 8 cm hoch sein. Ihre Breite und die Stärke der Striche sind entsprechend der Höhe zu bemessen. Die Schriftzeichen und Ziffern müssen hell auf dunklem Grunde oder dunkel auf hellem Grunde sein.
 
+## § 301
+<!-- {"label":"§ 301","id":"NOR40057060","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Abschnitt III**
+**SICHTZEICHEN DER FAHRZEUGE**
+**Lichter**
+§ 3.01. (1) Soweit nichts anderes bestimmt ist, müssen die in dieser Verordnung vorgeschriebenen Lichter von allen Seiten sichtbar sein und ein gleichmäßiges, ununterbrochenes Licht werfen.
+(2) Die Sichtweite muß in dunkler Nacht bei klarer Luft etwa betragen:
+Art des Lichtes .... weiß rot oder grün
+hell ............... 4 km 3 km
+gewöhnlich ......... 2 km 1,5 km
+(3) In dieser Verordnung gelten als
+- a) „Topplicht” (Buglicht): ein weißes, helles Licht, das über einen Horizontbogen von 225° sichtbar sein muß, und zwar 112°30’ nach jeder Seite (dh. von vorne bis beiderseits 22°30’ hinter die Querschiffslinie), und nur in diesem Bogen sichtbar sein darf;
+- b) „Seitenlichter”: an Steuerbord ein grünes, helles Licht und an Backbord ein rotes, helles Licht, von denen jedes über einen Horizontbogen von 112°30’ sichtbar sein muß (dh. von vorne bis 22°30’ hinter die Querschiffslinie), und nur in diesem Bogen sichtbar sein darf, wobei sie in gleicher Höhe und in einer Ebene senkrecht zur Längsebene des Fahrzeuges gesetzt werden müssen;
+- c) „Hecklicht”: ein weißes, gewöhnliches Licht oder ein weißes, helles Licht, das über einen Horizontbogen von 135° sichtbar sein muß, und zwar 67°30’ von hinten nach jeder Seite, und nur in diesem Bogen sichtbar sein darf;
+- d) „Weißes Rundumlicht”: ein weißes, von allen Seiten sichtbares (360°), gewöhnliches Licht;
+- e) „Zweifarben-Leuchte”: eine Leuchte, in der die Seitenlichter zusammengefaßt sind;
+- f) „Dreifarben-Leuchte”: eine Leuchte, in der die Seitenlichter sowie das Hecklicht zusammengefaßt sind.
+
+## § 302
+<!-- {"label":"§ 302","id":"NOR40057061","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Flaggen und Bälle**
+§ 3.02. (1) Die Farben der in dieser Verordnung vorgeschriebenen Flaggen und Bälle dürfen nicht verblaßt oder schmutzig sein. Die Flaggen müssen rechteckig und mindestens 60 cm hoch und breit sein. Die Bälle müssen bei Fahrgastschiffen einen Durchmesser von mindestens 50 cm haben, für Schiffe der Berufsfischer einen solchen von mindestens 30 cm.
+(2) Anstelle von Flaggen können Tafeln gleicher Größe und Farbe verwendet werden. Bälle dürfen durch Einrichtungen ersetzt werden, die aus der Entfernung das gleiche Aussehen haben.
+
 ## § 303
 <!-- {"label":"§ 303","id":"NOR40057062","since":"1976-04-01"} -->
 
@@ -190,6 +224,13 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 **Tagbezeichnung der Vorrangfahrzeuge während der Fahrt**
 § 3.09. Vorrangfahrzeuge müssen bei Tag einen grünen Ball führen.
 
+## § 310
+<!-- {"label":"§ 310","id":"NOR40057069","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Bezeichnung von Fischereifahrzeugen**
+§ 3.10. (1) Fahrzeuge der Berufsfischer beim Fang können einen weißen Ball führen, der über dem Schiffskörper gut sichtbar angebracht sein muß.
+(2) Fahrzeuge, von denen aus mit der Schleppangel gefischt wird, müssen eine weiße Flagge führen.
+
 ## § 311
 <!-- {"label":"§ 311","id":"NOR40057070","since":"1976-04-01"} -->
 
@@ -201,6 +242,13 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 
 **Zeigen des blauen Blinklichtes**
 § 3.12. Fahrzeuge des öffentlichen Sicherheitsdienstes können ein blaues Blinklicht zeigen, wenn sie sich in dringendem Einsatz befinden. Mit Ermächtigung der Behörde können auch Fahrzeuge der Feuerwehr, der Ölwehr und des öffentlichen Rettungsdienstes in dringendem Einsatz ein blaues Blinklicht zeigen.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR40057296","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Zeichen beim Tauchen**
+§ 3.13. (1) Beim Tauchen vom Land aus ist eine Flagge Buchstabe „A“ der Internationalen Flaggenordnung (Doppelstander, deren eine Stockhälfte weiß und die andere blau ist) aufzustellen.
+(2) Beim Tauchen vom Gewässer aus muß diese Flagge auf dem Fahrzeug oder einer mitgeführten Boje von allen Seiten sichtbar sein; nachts und bei unsichtigem Wetter ist sie wirksam anzuleuchten.
 
 ## § 401
 <!-- {"label":"§ 401","id":"NOR40057072","since":"1976-04-01"} -->
@@ -247,6 +295,16 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 (2) In Anlage B dieser Verordnung sind Art und Bedeutung der Schiffahrtszeichen für Verbote, Gebote, Beschränkungen, Empfehlungen und Hinweise sowie der Zusatzzeichen geregelt.
 (3) Die Behörde bestimmt, wo und welche Schiffahrtszeichen anzubringen oder zu entfernen sind.
 
+## § 502
+<!-- {"label":"§ 502","id":"NOR40057077","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Bezeichnung von Hafeneinfahrten, Landestellen und ortsfesten Anlagen**
+§ 5.02. (1) Die Einfahrten der dem allgemeinen Verkehr dienenden Häfen (öffentliche Häfen) sind bei Nacht und unsichtigem Wetter durch ein grünes Licht auf dem, vom See aus gesehen, rechten Molenkopf und durch ein rotes Licht auf dem, vom See aus gesehen, linken Molenkopf zu bezeichnen. Zusätzlich kann ein gelbes Ansteuerungslicht angebracht werden.
+(2) Landestellen für die Fahrgastschiffahrt außerhalb der Häfen sind bei Nacht und unsichtigem Wetter während der von der Behörde festgesetzten Betriebszeiten mit einem roten und einem darunter gesetzten grünen Licht zu bezeichnen. Zusätzlich kann ein gelbes Ansteuerungslicht angebracht werden.
+(3) Andere als die in den Abs. 1 und 2 genannten Häfen und Landestellen können mit Zustimmung der Behörde jeweils in gleicher Weise bezeichnet werden.
+(4) Die Sichtweite des Ansteuerungslichtes muß in dunkler Nacht bei klarer Luft etwa 1,5 km, die der anderen Lichter etwa 6 km betragen.
+(5) Die in Abs. 1 und 2 genannten Lichter dürfen auch Blink- oder Blitzlichter sein. Sie dürfen bezüglich Farbe oder Intervall nicht mit Sturmwarnleuchten verwechselbar sein.
+
 ## § 602
 <!-- {"label":"§ 602","id":"NOR40057079","since":"1976-04-01"} -->
 
@@ -267,6 +325,32 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 (2) Fahren zwei Fahrzeuge so auf kreuzenden Kursen, daß die Gefahr eines Zusammenstoßes nicht auszuschließen ist, muß das Fahrzeug, welches das andere auf seiner Steuerbordseite hat, ausweichen.
 (3) Wenn die Kurse zweier Fahrzeuge entgegengesetzt oder nahezu entgegengesetzt sind und die Gefahr eines Zusammenstoßes nicht auszuschließen ist, muß jedes nach Steuerbord halten, damit die Fahrzeuge Backbord an Backbord aneinander vorbeifahren können.
 (4) Abweichend von Abs. 3 kann der Schiffsführer ausnahmsweise, insbesondere bei Landemanövern, verlangen, daß die Vorbeifahrt Steuerbord an Steuerbord stattfindet, wenn er sich vergewissert hat, daß dies ohne Gefahr möglich ist. In diesem Fall sind zwei kurze Töne zu geben. Das entgegenkommende Fahrzeug hat gleichfalls zwei kurze Töne zu geben und an Steuerbord den erforderlichen Raum zu lassen.
+
+## § 605
+<!-- {"label":"§ 605","id":"NOR40057082","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Ausweichpflichtige Fahrzeuge**
+§ 6.05. Abweichend von § 6.04 und unbeschadet des § 6.03 müssen beim Begegnen und Überholen ausweichen
+- a) den Vorrangfahrzeugen und Schleppverbänden alle anderen Fahrzeuge,
+- b) den Fahrzeugen der Berufsfischer, welche den Ball nach § 3.10 Abs. 1 führen, alle Fahrzeuge, ausgenommen Vorrangfahrzeuge und Schleppverbände,
+- c) den Segelfahrzeugen alle Fahrzeuge, ausgenommen Vorrangfahrzeuge, Schleppverbände und Fahrzeuge der Berufsfischer, welche den Ball nach § 3.10 Abs. 1 führen,
+- d) den Ruderbooten Fahrzeuge mit Maschinenantrieb, ausgenommen Vorrangfahrzeuge, Schleppverbände sowie Fahrzeuge der Berufsfischer, welche den Ball nach § 3.10 Abs. 1 führen, sowie Segelfahrzeuge.
+
+## § 606
+<!-- {"label":"§ 606","id":"NOR40057083","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Verhalten gegenüber Vorrangfahrzeugen, Schleppverbänden, Fahrzeugen der Berufsfischer und Tauchern**
+§ 6.06. (1) Gegenüber Vorrangfahrzeugen, Schleppverbänden, Fahrzeugen der Berufsfischer, welche den Ball nach § 3.10. Abs. 1 führen, sowie nach § 3.13. gekennzeichneten Fahrzeugen, Bojen oder Stellen an Land müssen andere Fahrzeuge einen Abstand von mindestens 50 m einhalten.
+(2) Gegenüber Fahrzeugen der Berufsfischer, welche den Ball nach § 3.10. Abs. 1 führen, müssen andere Fahrzeuge, abweichend von Abs. 1, achtern einen Abstand von mindestens 200 m einhalten.
+(3) Soweit die örtlichen Verhältnisse die nach Abs. 1 und 2 vorgeschriebenen minimalen Abstände nicht zulassen, ist ein nach den Umständen größtmöglicher Abstand einzuhalten.
+
+## § 607
+<!-- {"label":"§ 607","id":"NOR40057084","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Verhalten von Segelfahrzeugen untereinander**
+§ 6.07. Nähern sich zwei Segelfahrzeuge einander so, daß die Gefahr eines Zusammenstoßes nicht auszuschließen ist, müssen sie abweichend von § 6.04 Abs. 2 und 3 wie folgt ausweichen:
+- a) Wenn sie den Wind nicht von derselben Seite haben, muß das Fahrzeug, das den Wind von Backbord hat, dem anderen ausweichen (Backbordbug vor Steuerbordbug);
+- b) wenn sie den Wind von derselben Seite haben, muß das luvseitige dem leeseitigen ausweichen; dabei ist Luvseite die Seite, von der der Wind kommt, Leeseite die Seite, auf der sich das Großsegel befindet.
 
 ## § 608
 <!-- {"label":"§ 608","id":"NOR40057085","since":"1976-04-01"} -->
@@ -290,6 +374,14 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 (3) Fahrzeuge, die nicht in den Hafen einfahren wollen, dürfen sich in dem für das Ein- oder Ausfahren anderer Fahrzeuge erforderlichen Bereich des Fahrwassers vor der Hafeneinfahrt nicht aufhalten.
 (4) In der Nähe der Landestellen von Fahrgastschiffen müssen sich andere Fahrzeuge vom Kurs der Fahrgastschiffe fernhalten. Die von den Fahrgastschiffen regelmäßig benutzten Bereiche der Landestellen sind von anderen Fahrzeugen freizuhalten.
 (5) Von den Verboten der Abs. 3 und 4 sind Fahrzeuge der Berufsfischer beim Fang ausgenommen, wenn die Verkehrslage dies gestattet und Vorrangfahrzeuge nicht behindert werden können.
+
+## § 611
+<!-- {"label":"§ 611","id":"NOR40057088","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Einschränkungen der Schiffahrt**
+§ 6.11. (1) Fahrzeuge mit Maschinenantrieb, ausgenommen solche mit elektrischen Antrieb bis zu einer Leistung von 2 kW, dürfen nicht näher als 300 m an das Ufer oder einen dem Ufer vorgelagerten Schilfgürtel heranfahren (Uferzone), es sei denn, um an- oder abzulegen oder um stillzuliegen. Sie müssen dabei mit Ausnahme der Vorrangfahrzeuge und der Schleppverbände den kürzesten Weg nehmen und dürfen nicht schneller als 10 km/h fahren. Wo sich in Engstellen die Uferzonen berühren oder überschneiden, dürfen Fahrzeuge im Sinne des ersten Satzes im Bereich der Mitte des Gewässers, jedoch nicht schneller als 10 km/h fahren; soweit Untiefen dies nicht zulassen, ist der nach den Umständen größtmögliche Abstand vom Ufer einzuhalten.
+(2) Abs. 1 gilt mit Ausnahme der Geschwindigkeitsbeschränkung nicht für Fahrzeuge der Berufsfischer, welche den Ball nach § 3.10 Abs. 1 führen.
+(3) Bestände von Wasserpflanzen wie Schilf, Binsen und Seerosen dürfen nicht befahren werden. Soweit die örtlichen Verhältnisse nicht entgegenstehen (zB Hafeneinfahrten oder Engstellen) ist ein Mindestabstand von 25 m einzuhalten; dies gilt nicht für Fahrzeuge der Berufsfischer.
 
 ## § 612
 <!-- {"label":"§ 612","id":"NOR40057089","since":"1976-04-01"} -->
@@ -325,6 +417,16 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 - a) kreisförmiges Schwenken einer roten Flagge, eines Lichtes oder eines sonstigen geeigneten Gegenstandes,
 - b) Abfeuern einer rotbrennenden Rakete oder Zeigen sonstiger roter Leuchtsignale,
 - c) eine Folge langer Töne.
+
+## § 701
+<!-- {"label":"§ 701","id":"NOR40057094","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Abschnitt VII**
+**REGELN FÜR DAS STILLIEGEN**
+**Stilliegen**
+§ 7.01. (1) Außerhalb der Häfen, der Landestellen und anderer für die Schiffahrt zugelassener Anlagen dürfen Fahrzeuge und schwimmende Anlagen länger als 24 Stunden nur stilliegen, wenn es die Behörde allgemein oder für den Einzelfall erlaubt. Dies gilt nicht für schwimmende Geräte bei der Arbeit.
+(2) Unbeschadet des Abs. 1 müssen Fahrzeuge und schwimmende Anlagen ihren Liegeplatz so wählen, daß sie die Schiffahrt, insbesondere die Vorrangfahrzeuge, nicht behindern.
+(3) Stilliegende Fahrzeuge und schwimmende Anlagen müssen genügend sicher verankert oder festgemacht werden, wobei der Wellenschlag und die Sogwirkung bei der Vorbeifahrt anderer Fahrzeuge zu berücksichtigen sind. Sie müssen den Wasserstandsschwankungen folgen können.
 
 ## § 901
 <!-- {"label":"§ 901","id":"NOR40057095","since":"1976-04-01"} -->
@@ -380,6 +482,16 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 § 10.02. (1) Auf Strecken nach § 10.01 gilt der Vorrang nach § 6.05 lit. a nur für Fahrgastschiffe.
 (2) Auf den Strecken nach § 10.01 gelten § 6.05 lit. b bis d sowie § 6.11 Abs. 1 und 2 nicht.
 (3) Auf den Strecken nach § 10.01 lit. b und c gilt § 6.07 nicht.
+
+## § 1003
+<!-- {"label":"§ 1003","id":"NOR40057102","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Geschwindigkeitsbeschränkungen**
+§ 10.03. (1) Die zulässige Höchstgeschwindigkeit beträgt, jeweils gegen das Ufer gemessen, auf der Strecke
+- a) nach § 10.01 lit. a 10 km/h,
+- b) nach § 10.01 lit. b 10 km/h,
+- c) nach § 10.01 lit. c 10 km/h in der Bergfahrt und 20 km/h in der Talfahrt.
+(2) Abweichend von Abs. 1 lit. b gilt für Fahrgastschiffe eine zulässige Höchstgeschwindigkeit von 10 km/h in der Bergfahrt und 20 km/h in der Talfahrt.
 
 ## § 1004
 <!-- {"label":"§ 1004","id":"NOR40057103","since":"1976-04-01"} -->
@@ -445,6 +557,15 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 **Verbotenes Stilliegen**
 § 10.12. Das Stilliegen ist in Fahrwasserengen, in den Fahrrinnen und im Bereich von Brücken verboten.
 
+## § 1101
+<!-- {"label":"§ 1101","id":"NOR40057112","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Abschnitt XI**
+**VERSCHIEDENES**
+**Einbringen und Bezeichnen von Fischereigeräten**
+§ 11.01. (1) Fischnetze, Reusen und andere Fischereigeräte dürfen die Schiffahrt nicht gefährden.
+(2) Die in Abs. 1 angeführten Geräte müssen zur Kennzeichnung ihrer Lage durch weiße Bojen (Döpper) in genügender Anzahl bezeichnet sein.
+
 ## § 1102
 <!-- {"label":"§ 1102","id":"NOR40057113","since":"1976-04-01"} -->
 
@@ -456,6 +577,13 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 
 **Wasserflugzeuge**
 § 11.03. Die Verkehrsvorschriften gelten für Wasserflugzeuge entsprechend, soweit nicht das Luftverkehrsrecht Anwendung findet.
+
+## § 1104
+<!-- {"label":"§ 1104","id":"NOR40057115","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Bade- und Tauchverbot**
+§ 11.04. (1) Das Baden und Tauchen ist im Umkreis von 100 m um Hafeneinfahrten und Landestellen der Fahrgastschiffahrt außerhalb öffentlicher Badeplätze verboten, wenn dadurch die Schiffahrt behindert wird.
+(2) Es ist verboten, unbefugt an Fahrzeuge heranzuschwimmen oder sich daranzuhängen.
 
 ## § 1105
 <!-- {"label":"§ 1105","id":"NOR40057116","since":"1976-04-01"} -->
@@ -478,6 +606,23 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 **BERECHTIGUNG ZUM FÜHREN VON FAHRZEUGEN**
 **Patentpflicht**
 § 12.01. Zur Führung eines Fahrzeuges mit Maschinenantrieb, dessen Maschinenleistung 4,4 kW (ÖNorm V 5003, „Kraftfahrzeugbau, Allgemeine Begriffe, Leistungen“ vom 10. Oktober 1958) übersteigt, sowie eines Segelfahrzeuges mit mehr als 12 m² Segelfläche ist ein Schifferpatent erforderlich.
+
+## § 1202
+<!-- {"label":"§ 1202","id":"NOR40057119","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Schifferpatent**
+§ 12.02. (1) Das Schifferpatent wird für folgende Kategorien erteilt:
+Kategorie A: Fahrzeuge mit Maschinenantrieb, soweit sie nicht
+unter die Kategorien B und C fallen;
+Kategorie B: Fahrgastschiffe;
+Kategorie C: Güterschiffe sowie schwimmende Geräte mit eigenem
+Antrieb;
+Kategorie D: Segelfahrzeuge.
+(2) Für Segelfahrzeuge mit Motor, dessen Maschinenleistung 4,4 kW (ÖNorm V 5003, „Kraftfahrzeugbau, Allgemeine Begriffe, Leistungen“ vom 10. Oktober 1958) übersteigt, ist zusätzlich eine Berechtigung der Kategorie A erforderlich.
+(3) Das Schifferpatent der Kategorie B oder C berechtigt auch zum Führen von Fahrzeugen im Sinne der Kategorie A.
+(4) Das Schifferpatent kann unter Bedingungen und Auflagen erteilt werden. Es kann insbesondere innerhalb einer Kategorie auf bestimmte Fahrzeugarten und Gewässerabschnitte beschränkt werden.
+(5) Zur Führung von Fahrzeugen besonderer Bauart (§ 14.01 Abs. 3, erster Satz) ist unbeschadet des Abs. 1 ein besonderer Befähigungsnachweis zu erbringen.
+(6) Zur Führung von Fahrgastschiffen mit einer zulässigen Anzahl von höchstens zwölf Fahrgästen genügt das Schifferpatent der Kategorie A bzw. D. Abweichend von § 12.03. Abs. 1 lit. a muß der Inhaber des Schifferpatentes mindestens 21 Jahre alt sein.
 
 ## § 1203
 <!-- {"label":"§ 1203","id":"NOR40057120","since":"1989-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
@@ -515,12 +660,45 @@ Kategorie D 14 Jahre;
 - c) Fertigkeit in der Führung des Fahrzeuges,
 - d) Kenntnis des Fahrwassers bei Bewerbern um das Schifferpatent der Kategorien B und C.
 
+## § 1206
+<!-- {"label":"§ 1206","id":"NOR40057123","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Inhalt des Schifferpatents**
+§ 12.06. (1) Das Schifferpatent muß mindestens folgende Angaben enthalten:
+- a) Familien- und Vorname, Lichtbild, Wohnort, Geburtsdatum und Unterschrift des Patentinhabers,
+- b) Geltungsbereich,
+- c) Kategorie,
+- d) Bedingungen und Auflagen.
+- e) ausstellende Behörde, Ort und Datum der Ausstellung.
+(2) Ist ein Schifferpatent verlorengegangen, so stellt die Behörde, welche das Schifferpatent erteilt hat, auf Antrag eine zweite Ausfertigung aus, die als solche zu bezeichnen ist.
+
+## § 1207
+<!-- {"label":"§ 1207","id":"NOR40057124","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Verlegung des Hauptwohnsitzes**
+§ 12.07. Verlegt der Inhaber eines Schifferpatentes seinen Hauptwohnsitz von einem Bodenseeuferstaat in einen anderen Bodenseeuferstaat oder von einem Nicht-Bodenseeuferstaat in einen anderen Bodenseeuferstaat als den, in dem ihm das Schifferpatent erteilt worden ist, so hat er bei der zuständigen Behörde nach innerstaatlichem Recht sein Schifferpatent aktualisieren zu lassen.
+
+## § 1208
+<!-- {"label":"§ 1208","id":"NOR40057125","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Entzug und Einschränkung des Schifferpatents**
+§ 12.08. Das Schifferpatent kann entzogen oder eingeschränkt werden, soweit die nach § 12.03. Abs. 1 lit. b erforderlichen Voraussetzungen nicht mehr gegeben sind. Dies gilt insbesondere, wenn der Inhaber des Schifferpatents unter erheblicher Wirkung geistiger Getränke oder anderer berauschender Mittel am Verkehr teilgenommen oder erheblich gegen die ihm als Schiffsführer obliegenden Pflichten verstoßen hat.
+
 ## § 1210
 <!-- {"label":"§ 1210","id":"NOR40057127","since":"1976-04-01"} -->
 
 **Schifferpatent für den Rhein**
 § 12.10. (1) Wer die Rheinstrecke zwischen Stein am Rhein (erstes Fahrwasserzeichen unterhalb der Straßenbrücke in Höhe des Hettlerhäuschens) und der Straßenbrücke Schaffhausen-Feuerthalen befahren will, muß in der Schiffsführerprüfung eingehende Kenntnisse des Fahrwassers dieser Strecke nachweisen. Er muß außerdem in der praktischen Schiffsführerprüfung zeigen, daß er sich auf dieser Strecke nautisch richtig verhalten kann. §§ 12.01 bis 12.08 bleiben unberührt; § 12.09 gilt nicht.
 (2) Bewerber um das Schifferpatent der Kategorie B oder C haben über die Vorschrift des Abs. 1 hinaus nachzuweisen, daß sie diese Rheinstrecke zu Berg und zu Tal in den letzten drei Jahren von der Antragstellung mindestens zwanzigmal als Patentwerber am Steuer eines Fahrzeuges befahren haben.
+
+## § 1301
+<!-- {"label":"§ 1301","id":"NOR40057128","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Abschnitt XIII**
+**BAU UND AUSRÜSTUNG VON FAHRZEUGEN**
+**Grundregel**
+§ 13.01. (1) Fahrzeuge müssen so gebaut, ausgerüstet und unterhalten sein, daß die Verpflichtungen aus dieser Verordnung erfüllt werden können und die Sicherheit der Schiffahrt gewährleistet ist.
+(2) Bestehen bezüglich Bau und Ausrüstung Zweifel, können anläßlich von Untersuchungen entsprechende Nachweise verlangt werden.
 
 ## § 1302
 <!-- {"label":"§ 1302","id":"NOR40057129","since":"1976-04-01"} -->
@@ -540,12 +718,25 @@ Kategorie D 14 Jahre;
 **Manövrierfähigkeit**
 § 13.04. Jedes Fahrzeug muß mit einer zuverlässigen Steuereinrichtung versehen und genügend manövrierfähig sein.
 
+## § 1305
+<!-- {"label":"§ 1305","id":"NOR40057132","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Höchstzulässiges Betriebsgeräusch**
+§ 13.05. Der Schallpegel von Fahrzeugen darf gemessen nach ÖNORM EN 22922 72 dB (A) nicht übersteigen. Andere Meßverfahren, welche den Schallpegel mindestens gleich genau messen, das gleiche Schutzniveau bieten und die gleichen Ziele erreichen, werden anerkannt.
+
 ## § 1306
 <!-- {"label":"§ 1306","id":"NOR40057133","since":"1976-04-01"} -->
 
 **Schallgeräte**
 § 13.06. (1) Fahrzeuge, ausgenommen Ruderboote, müssen mit einem geeigneten Schallgerät ausgerüstet sein, das so angebracht oder zu verwenden ist, daß sich der Schall möglichst frei ausbreiten kann.
 (2) Die Schallgeräte von Fahrgastschiffen, Güterschiffen und schwimmenden Geräten müssen in 1 m Entfernung von der Mitte der Schallöffnung einen zwischen 130 und 140 dB (A) liegenden Schallpegel aufweisen.
+
+## § 1307
+<!-- {"label":"§ 1307","id":"NOR40057134","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Lenzeinrichtungen**
+§ 13.07. (1) Fahrzeuge müssen mit ausreichenden Lenzeinrichtungen oder Lenzgeräten ausgerüstet sein.
+(2) Automatische Lenzeinrichtungen in der Maschinenraumbilge sind verboten.
 
 ## § 1308
 <!-- {"label":"§ 1308","id":"NOR40057135","since":"1976-04-01"} -->
@@ -578,6 +769,14 @@ Kategorie D 14 Jahre;
 **Abgasleitungen**
 § 13.12. Die Abgasleitungen der Motoren müssen gasdicht ausgeführt und so verlegt, erforderlichenfalls auch isoliert oder gekühlt sein, daß Feuersgefahren und Gesundheitsschädigungen ausgeschlossen sind.
 
+## § 1313
+<!-- {"label":"§ 1313","id":"NOR40057141","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Kraftstoffbehälter**
+§ 13.13. (1) Kraftstoffbehälter müssen aus geeigneten Werkstoffen hergestellt, im Fahrzeug sicher befestigt und erforderlichenfalls mit Schwallwänden ausgestattet sein.
+(2) Bei festeingebauten Kraftstoffbehältern muß die Fülleitung auf Deck, ausgenommen bei Kraftstoff mit einem Flammpunkt über 55°C, und die Entlüftung direkt ins Freie führen. Die Füll- und Entlüftungsleitungen müssen beim Austritt aus dem Schiffskörper mit diesem dicht verbunden und so angelegt und gebaut sein, daß es auch beim Betanken zu keinem Kraftstoffaustritt kommt.
+(3) Kraftstoffleitungen müssen absperrbar sein.
+
 ## § 1314
 <!-- {"label":"§ 1314","id":"NOR40057142","since":"1976-04-01"} -->
 
@@ -602,6 +801,24 @@ Kategorie D 14 Jahre;
 
 Zulässige Maschinenleistung von Vergnügungsfahrzeugen
 § 13.18. Die Gesamtleistung der Motoren von Vergnügungsfahrzeugen muß unbeschadet des § 13.11 der Bauart des Fahrzeuges angemessen sein.
+
+## § 1319
+<!-- {"label":"§ 1319","id":"NOR40057146","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Mindestausrüstung der Fahrzeuge**
+§ 13.19. (1) Fahrzeuge müssen mit den optischen und akustischen Geräten ausgerüstet sein, die zur Abgabe der im Teil 2 dieser Verordnung vorgeschriebenen Zeichen erforderlich sind.
+(2) Mit Feuerlöschgeräten oder -einrichtungen müssen ausgerüstet sein:
+- a) Fahrzeuge mit Heiz- oder Kocheinrichtungen,
+- b) Fahrzeuge mit Innenbordmotoren, deren Maschinenleistung 4,4 kW übersteigt und
+- c) Fahrzeuge mit Außenbordmotoren, deren Maschinenleistung 7,4 kW übersteigt.
+(3) Fahrzeuge, ausgenommen Ruderboote und Segelfahrzeuge ohne festen Ballast bis 4,4 kw Maschinenleistung, müssen mit einem Ankergeschirr mit ausreichender Wirkung ausgerüstet sein.
+(4) Fahrgastschiffe und Güterschiffe mit Maschinenantrieb müssen darüber hinaus als Ausrüstung haben
+- a) Kompaß,
+- b) Verbandkasten,
+- c) Megaphone oder Lautsprecheranlagen.
+(5) Abs. 4 lit. c gilt nicht für Fahrgastschiffe mit einer zulässigen Anzahl von nicht mehr als zwölf Fahrgästen sowie für Güterschiffe.
+(6) Segelfahrzeuge und Vergnügungsfahrzeuge mit Maschinenantrieb, die behelfsmäßig mit Paddel oder Ruder fortbewegt werden können, müssen damit ausgerüstet sein.
+(7) Die vorgeschriebene Ausrüstung muß stets in gebrauchsfähigem Zustand an Bord sein.
 
 ## § 1401
 <!-- {"label":"§ 1401","id":"NOR40057148","since":"1976-04-01"} -->
@@ -647,6 +864,20 @@ Die Behörde kann in besonderen Fällen andere Fristen für die Nachuntersuchung
 (3) Wird ein Fahrzeug veräußert, so hat der Veräußerer innerhalb von zwei Wochen, der Behörde, welche die Zulassungsurkunde ausgestellt hat, die Anschrift des Erwerbers und den künftigen gewöhnlichen Standort des Fahrzeuges anzuzeigen.
 (4) Wird ein Fahrzeug dauernd aus dem Verkehr gezogen oder nicht mehr auf dem Bodensee eingesetzt, so hat der Eigentümer oder sonst Verfügungsberechtigte dies der Behörde, welche die Zulassungsurkunde ausgestellt hat, unter Vorlage der Zulassungsurkunde unverzüglich anzuzeigen.
 
+## § 1408
+<!-- {"label":"§ 1408","id":"NOR40057297","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+
+**Probe- und Überstellungszulassung**
+§ 14.08. (1) Die Probe- und Überstellungszulassung wird Personen und Unternehmungen erteilt, die in ihrem Betrieb beruflich regelmäßig Schiffe oder Schiffsmotoren herstellen, damit handeln, sie reparieren, umbauen oder an ihnen ähnliche Arbeiten vornehmen.
+(2) Berechtigt zum Führen von Schiffen mit Probe- und Überstellungszulassungen sind
+- a) Inhaber und Angestellte des Betriebes,
+- b) Experten der Zulassungsbehörde.
+Sie müssen im Besitze des erforderlichen Schifferpatentes sein.
+(3) Die Probe- und Überstellungszulassung darf nur verwendet werden:
+- a) zu Fahrten für die Behebung von Pannen und zum Abschleppen;
+- b) zum Überführen und Erproben von Schiffen im Zusammenhang mit den amtlichen Prüfungen und dem Schiffshandel sowie mit Reparaturen, Umbauten und anderen Arbeiten an Schiffen.
+(4) Der Inhaber der Zulassungsurkunde hat den mit Probe- und Überstellungsfahrten verbundenen erhöhten Gefahren hinreichend Rechnung zu tragen.
+
 ## § 1501
 <!-- {"label":"§ 1501","id":"NOR40057155","since":"1976-04-01"} -->
 
@@ -685,6 +916,14 @@ Die Behörde kann in besonderen Fällen andere Fristen für die Nachuntersuchung
 - b) die §§ 13.05 und 13.06 Abs. 2 am 1. April 1978,
 - c) die §§ 13.10 und 13.17 am 1. April 1979,
 - d) der § 13.11, zweiter Satz, am 1. April 1981.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40057576","since":"1996-05-04"} -->
+
+**Artikel II**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. Nr. 203/1996 zu § 13.20 Abs. 3 und 6, BGBl. Nr. 93/1976)**
+Die in § 13.20. Abs. 3 und 6 gestellte Anforderung an den Auftrieb der Rettungsmittel gilt nur für Rettungsmittel auf Fahrzeugen, die nach Inkrafttreten dieser Verordnung erstmals zugelassen werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40057160","since":"1976-04-01"} -->
