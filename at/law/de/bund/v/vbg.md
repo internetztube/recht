@@ -52,6 +52,16 @@ Nebenbeschäftigung
 
 § 12. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 174/1959)
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12098090","since":"1961-07-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+§ 15a. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 319/1977)
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12098091","since":"1961-07-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+§ 15b. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 319/1977)
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092802","since":"1948-07-01"} -->
 
