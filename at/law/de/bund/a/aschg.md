@@ -13,7 +13,7 @@ language_status: "official"
 # ArbeitnehmerInnenschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12108898","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12116983","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -25,16 +25,7 @@ language_status: "official"
 - 3. Arbeitnehmern in land- und forstwirtschaftlichen Betrieben im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
 - 4. Hausgehilfen und Hausangestellten in privaten Haushalten;
 - 5. Heimarbeitern im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961.
-(3) Dieses Bundesgesetz gilt nicht für folgende unter das Berggesetz 1975, BGBl. Nr. 259, fallende Tätigkeiten:
-- 1. das Aufsuchen und Gewinnen der bergfreien, bundeseigenen und grundeigenen mineralischen Rohstoffe;
-- 2. das Aufsuchen und Gewinnen der sonstigen mineralischen Rohstoffe unter Tag sowie das Gewinnen sonstiger mineralischer Rohstoffe ober Tag, wenn der Abbau untertägig und obertägig erfolgt und eine wechselseitige Beeinflussung gegeben ist;
-- 3. das Aufbereiten der in Z 1 und 2 angeführten mineralischen Rohstoffe, sofern es durch den Bergbauberechtigten in betrieblichem, bei sonstigen mineralischen Rohstoffen auch in räumlichem Zusammenhang mit dem Aufsuchen oder Gewinnen erfolgt;
-- 4. das Suchen und Erforschen geologischer Strukturen, die zum Speichern flüssiger oder gasförmiger Kohlenwasserstoffe verwendet werden sollen;
-- 5. das unterirdische behälterlose Speichern flüssiger oder gasförmiger Kohlenwasserstoffe sowie das Aufbereiten der gespeicherten Kohlenwasserstoffe, soweit es vom Speicherberechtigten in betrieblichem Zusammenhang mit dem Speichern vorgenommen wird;
-- 6. das Herstellen, Betreiben und Verwenden von Bergbauanlagen durch den Bergbauberechtigten für eigene Bergbauzwecke zur Ausübung der in Z 1 bis 5 angeführten Tätigkeiten;
-- 7. das Herstellen, Betreiben und Verwenden von Betriebsfahrzeugen, Tagbaugeräten, Betriebseinrichtungen u. dgl. durch den Bergbauberechtigten für eigene Bergbauzwecke zur Ausübung der in Z 1 bis 5 genannten Tätigkeiten; erfolgt das Herstellen jedoch in betrieblichem und räumlichem Zusammenhang mit Weiterverarbeitungstätigkeiten gemäß § 132 Abs. 1 erster Satz des Berggesetzes 1975, so fällt es unter dieses Bundesgesetz;
-- 8. das Benützen von Grubenbauen zu anderen Zwecken als dem Gewinnen mineralischer Rohstoffe durch den Bergbauberechtigten sowie das Einbringen von Stoffen unter Benützung von Bergbauanlagen in geologische Strukturen und das Lagern in diesen durch den Bergbauberechtigten;
-- 9. die bergbautechnischen Aspekte des Suchens und Erforschens von Vorkommen geothermischer Energie sowie des Gewinnens der Erdwärme, soweit hiezu Stollen, Schächte oder mehr als 100 m tiefe Bohrlöcher benützt werden, des Untersuchens des Untergrundes auf Eignung zum Lagern von Materialien in unterirdischen Hohlräumen, bei deren Herstellung und Benützung, des Suchens von geologischen Strukturen, die sich zur Aufnahme von einzubringenden Stoffen eignen, des Erforschens von in Betracht kommenden Strukturen, des Einbringens der Stoffe in die geologischen Strukturen und des Lagerns in diesen sowie der Benützung von Grubenbauen eines stillgelegten Bergwerks zu anderen Zwecken als dem Gewinnen mineralischer Rohstoffe.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12116690","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
@@ -826,7 +817,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 2. An Verkaufsständen im Freien, die organisatorisch und räumlich im Zusammenhang mit Verkaufsläden oder sonstigen Betriebsgebäuden stehen, dürfen Arbeitnehmer außerdem nur beschäftigt werden, wenn die Außentemperatur am Verkaufsstand mehr als + 16 ºC beträgt.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12108959","since":"1995-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR12116984","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **Fachkenntnisse und besondere Aufsicht**
 § 62. (1) Zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten oder für andere Arbeitnehmer verbunden sind, dürfen nur Arbeitnehmer herangezogen werden, die
@@ -837,7 +828,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (3) Mit der Durchführung von Sprengarbeiten dürfen darüber hinaus nur Arbeitnehmer beschäftigt werden, die verläßlich sind.
 (4) Wenn es für eine sichere Durchführung der Arbeiten erforderlich ist, hat die Organisation und Vorbereitung durch Personen zu erfolgen, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen. Dies gilt für Vorbereitungs- und Organisationsarbeiten betreffend besonders gefährliche Arbeiten unter Spannung, bühnentechnische und beleuchtungstechnische Arbeiten sowie sonstige Arbeiten, für die hinsichtlich der Vorbereitung und Organisation vergleichbare Anforderungen bestehen.
 (5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, Arbeiten in Druckluft, bestimmte Bauarbeiten sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen.
-(6) Abs. 5 gilt nicht für Tätigkeiten, für die die Regelungen des Berggesetzes 1975 über verantwortliche Personen anzuwenden sind.
+(6) Abs. 5 gilt nicht für Tätigkeiten, für die die Regelungen des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 36/1999 über verantwortliche Personen anzuwenden sind.
 (7) Abs. 2 bis 5 gelten auch für den Arbeitgeber soweit dies zur Vermeidung einer Gefahr für die, Sicherheit oder die Gesundheit der Arbeitnehmer erforderlich ist.
 (8) Arbeitgeber haben ein Verzeichnis jener Arbeitnehmer zu führen, die Tätigkeiten im Sinne des Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
@@ -1342,12 +1333,12 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (7) Die Wirksamkeit einer Bewilligung nach Abs. 1 und 5 wird durch einen Wechsel in der Person des Arbeitgebers nicht berührt. Auflagen gemäß Abs. 2 sind von der zuständigen Behörde auf Antrag des Arbeitgebers aufzuheben oder abzuändern, wenn die Voraussetzungen für die Vorschreibung nicht mehr vorliegen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12113636","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 93","id":"NOR12116985","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **Ausnahmen von der Bewilligungspflicht**
 § 93. (1) Eine Arbeitsstättenbewilligung ist nicht erforderlich für
 - 1. genehmigungspflichtige Betriebsanlagen im Sinne der Gewerbeordnung 1994, BGBl. Nr. 194,
-- 2. bewilligungspflichtige Bergbauanlagen im Sinne des Berggesetzes 1975, BGBl. Nr. 259,
+- 2. bewilligungspflichtige Bergbauanlagen im Sinne des Mineralrohstoffgesetzes,
 - 3. genehmigungspflichtige Apotheken im Sinne des Apothekengesetzes, RGBl. Nr. 5/1907,
 - 4. Eisenbahnanlagen, die einer Betriebsbewilligung im Sinne des § 37 des Eisenbahngesetzes 1957, BGBl. Nr. 60, bedürfen,
 - 5. bewilligungspflichtige Schiffahrtsanlagen im Sinne des § 46 und bewilligungspflichtige sonstige Anlagen im Sinne des § 65 des Schiffahrtsgesetzes 1990,
@@ -1360,7 +1351,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (5) Abs. 2 bis 4 gilt auch für Verfahren, in denen nach den in Abs. 1 genannten Bundesgesetzen ein Feststellungsbescheid als Genehmigungsbescheid für die Anlage gilt.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12113637","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 94","id":"NOR12116986","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **Sonstige Genehmigungen und Vorschreibungen**
 § 94. (1) In folgenden Verfahren sind die mit dem Genehmigungsgegenstand zusammenhängenden Belange des Arbeitnehmerschutzes zu berücksichtigen:
@@ -1368,8 +1359,9 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 2. Genehmigung von Anlagen nach dem Starkstromwegegesetz, BGBl. Nr. 70/1968,
 - 3. Genehmigung von Dampfkesselanlagen gemäß § 4 des Luftreinhaltegesetzes für Kesselanlagen, BGBl. Nr. 380/1988,
 - 4. Bewilligung von Einrichtungen, Arbeitsmitteln usw. nach dem Eisenbahngesetz 1957, BGBl. Nr. 60, dem Luftfahrtgesetz 1957, BGBl. Nr. 253, dem Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, und dem Seeschiffahrtsgesetz, BGBl. Nr. 174/1981, soweit nicht § 93 anzuwenden ist,
-- 5. Genehmigung von Anlagen und Einrichtungen nach dem Strahlenschutzgesetz, BGBl. Nr. 227/1969, und
-- 6. Genehmigung von Anlagen nach §§ 31a, 31c, 32, 40 und 41 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215.
+- 5. Genehmigung von Anlagen und Einrichtungen nach dem Strahlenschutzgesetz, BGBl. Nr. 227/1969,
+- 6. Genehmigung von Anlagen nach §§ 31a, 31c, 32, 40 und 41 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215,
+- 7. Genehmigungen und Bewilligungen nach dem Mineralrohstoffgesetz.
 (2) Die genannten Anlagen dürfen nur genehmigt werden, wenn Arbeitnehmerschutzvorschriften der Genehmigung nicht entgegenstehen und zu erwarten ist, daß überhaupt oder bei Einhaltung der erforderlichenfalls vorzuschreibenden geeigneten Bedingungen und Auflagen die nach den Umständen des Einzelfalles voraussehbaren Gefährdungen für die Sicherheit und Gesundheit der Arbeitnehmer vermieden werden. Dies gilt auch für die Genehmigung einer Änderung derartiger Anlagen.
 (3) Zeigt sich in einer Arbeitsstätte nach rechtskräftig erteilter Arbeitsstättenbewilligung oder nach einer rechtskräftigen Genehmigung nach § 93 Abs. 1, daß der Schutz der Sicherheit und Gesundheit der Arbeitnehmer unter den vorgeschriebenen Bedingungen und Auflagen nicht ausreichend gewährleistet wird, so hat die zuständige Behörde zum Schutz der Arbeitnehmer andere oder zusätzliche Bedingungen und Auflagen vorzuschreiben.
 (4) Für Arbeitsstätten, die keiner Arbeitsstättenbewilligung bedürfen und für die auch keine Genehmigung nach § 93 Abs. 1 vorliegt, hat die zuständige Behörde die zum Schutz der Sicherheit und Gesundheit der Arbeitnehmer erforderlichen Maßnahmen vorzuschreiben. Dies gilt auch für Arbeitsstätten, für die eine Genehmigung im Sinne des § 93 Abs. 1 vorliegt, wenn bei der Genehmigung das Arbeitnehmerschutzgesetz und dieses Bundesgesetz keine Anwendung gefunden haben.
@@ -1396,7 +1388,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (7) Wird eine Ausnahmegenehmigung für mehrere künftige Baustellen oder auswärtige Arbeitsstellen eines Arbeitgebers beantragt, so ist für das Verfahren jene Behörde zuständig, die für die Arbeitsstätte zuständig ist, der diese Baustellen oder auswärtigen Arbeitsstellen organisatorisch zuzurechnen sind, im Zweifel die für den Unternehmenssitz zuständige Behörde.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12108993","since":"1995-01-01"} -->
+<!-- {"label":"§ 96","id":"NOR12116987","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **Zwangs- und Sicherungsmaßnahmen**
 § 96. (1) Die zuständige Behörde hat durch Bescheid die Beschäftigung von Arbeitnehmern zu untersagen oder sonstige geeignete Sicherungsmaßnahmen anzuordnen, wie die gänzliche oder teilweise Schließung einer Arbeitsstätte oder die Stillegung von Arbeitsmitteln, wenn dies zur Abwehr einer Gefahr für Leben oder Gesundheit von Arbeitnehmern erforderlich ist.
@@ -1405,7 +1397,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (4) Bescheide nach Abs. 1 treten mit Ablauf eines Jahres, vom Tag ihrer Erlassung an gerechnet, außer Wirksamkeit, wenn sie nicht kürzer befristet sind.
 (5) Den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer ist eine Ablichtung von Bescheiden gemäß Abs. 1 und 2 zu übermitteln.
 (6) Abs. 1 und 2 ist auf Arbeitsstätten, für die auf Grund gesetzlicher Vorschriften eine Betriebspflicht besteht, nicht anzuwenden.
-(7) Abs. 1 und 2 ist auf Tätigkeiten, die unter das Berggesetz 1975 fallen, nicht anzuwenden.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12108994","since":"1995-01-01"} -->
@@ -1420,25 +1412,26 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (7) (Anm.: Tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von solchen Bauarbeiten regelt, in Kraft, vgl. § 118 Abs. 2.)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12108995","since":"1995-01-01"} -->
+<!-- {"label":"§ 98","id":"NOR12116988","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **Sonstige Meldepflichten**
 § 98. (1) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat zu melden:
 - 1. Arbeiten in Druckluft,
 - 2. Taucherarbeiten und
 - 3. sonstige Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer verbunden sind, sofern dies für eine wirksame Wahrnehmung des Arbeitnehmerschutzes erforderlich ist.
+- 4. Unfälle und gefährliche Ereignisse gemäß § 97 des Mineralrohstoffgesetzes.
 (2) Die Meldung muß vor Beginn der Arbeiten erfolgen. Die Arbeiten dürfen erst nach erfolgter Meldung begonnen werden, soweit es sich nicht um unvorhersehbare Arbeiten handelt, die zur Abwehr einer Gefahr unverzüglich vorgenommen werden müssen. In diesem Fall hat die Meldung jedenfalls spätestens mit Beginn der Arbeiten zu erfolgen.
 (3) Die Meldung muß alle zur Wahrnehmung des Arbeitnehmerschutzes erforderlichen Angaben enthalten, insbesondere den genauen Arbeitsort, den voraussichtlichen Arbeitsbeginn und die voraussichtliche Dauer der Arbeiten.
 (4) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat jene Arbeitnehmer zu melden, die Sprengarbeiten ausführen. Gleiches gilt für sonstige mit besonderen Gefahren verbundene Arbeiten, sofern dies im Hinblick auf die besondere Gefährlichkeit der Arbeiten für eine wirksame Wahrnehmung des Arbeitnehmerschutzes erforderlich ist.
 (5) Arbeitgeber sind verpflichtet, dem Arbeitsinspektorat tödliche und sonstige schwere Arbeitsunfälle zu melden, sofern nicht eine Meldung an die Sicherheitsbehörden erfolgt.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12113638","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 99","id":"NOR12116989","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **Behördenzuständigkeit**
 § 99. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Befugnisse stehen hinsichtlich der vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Tätigkeiten folgenden Behörden zu:
 - 1. hinsichtlich der unter den Geltungsbereich des Bundesgesetzes über die Verkehrs-Arbeitsinspektion fallenden Tätigkeiten der Verkehrs-Arbeitsinspektion,
-- 2. hinsichtlich der unter das Berggesetz 1975 fallenden Tätigkeiten, ausgenommen jene nach § 200a des Berggesetzes 1975, der jeweiligen Bergbehörde.
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 (2) Über Berufungen gegen die nach diesem Bundesgesetz erlassenen Bescheide des Arbeitsinspektorates entscheidet der Bundesminister für Arbeit und Soziales, über Berufungen gegen die nach diesem Bundesgesetz erlassenen Bescheide der Bergbehörde der Bundesminister für wirtschaftliche Angelegenheiten.
 (3) Soweit in diesem Bundesgesetz auf die „zuständige Behörde“ verwiesen wird, ist darunter zu verstehen:
 - 1. bei nach der Gewerbeordnung 1994 genehmigungspflichtigen Betriebsanlagen die nach der Gewerbeordnung 1994 in erster Instanz zuständige Genehmigungsbehörde, bei sonstigen der Gewerbeordnung 1994 unterliegenden Tätigkeiten die Bezirksverwaltungsbehörde,
@@ -1448,7 +1441,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 4. bei Theater- oder Kinobetrieben sowie sonstigen Veranstaltungsstätten, deren Errichtung und Betrieb nach landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 - 5. bei Anlagen zur Erzeugung elektrischer Energie, deren Errichtung nach den in Ausführung des Elektrizitätswirtschaftsgesetzes, BGBl. Nr. 260/1975, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 - 6. bei der Post- und Telegraphenverwaltung und den Fernmeldebehörden der Bundesminister für öffentliche Wirtschaft und Verkehr,
-- 7. für die unter das Berggesetz 1975 fallenden Tätigkeiten die Bergbehörde,
+- 7. für die unter das Mineralrohstoffgesetz fallenden Tätigkeiten die nach dem Mineralrohstoffgesetz dafür zuständige Behörde,
 - 8. in allen übrigen Fällen die Bezirksverwaltungsbehörde.
 (4) Der Instanzenzug richtet sich bei den in § 93 Abs. 1 angeführten Arbeitsstätten nach den jeweiligen für die Arbeitsstätte geltenden Genehmigungsvorschriften. In den in Abs. 3 Z 3 bis 5 genannten Fällen ist Berufungsbehörde der Bundesminister für Arbeit und Soziales, in den Fällen des Abs. 3 Z 8 der Landeshauptmann.
 
@@ -1920,13 +1913,13 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 (4) § 2 Abs. 1 und 3, § 63 Abs. 1, § 73 Abs. 5, § 75, § 77 Abs. 1, 2 und 5, § 77a, § 78, § 78a, § 78b, § 79 Abs. 1 Z 3, § 80, § 82 Abs. 1, 2 und 5, § 83 Abs. 3 und 9, § 89 Abs. 2, § 90, § 91 Abs. 1, § 116 Abs. 3 und 6, § 130 Abs. 1 Z 27, 27a und 27b, § 130 Abs. 6 Z 1, 2 und 3, jeweils in der Fassung BGBl. I Nr. 12/1999, treten mit 1. Jänner 1999 in Kraft.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12113819","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 132","id":"NOR12116990","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **Vollziehung**
-§ 132. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat in Durchführung dieses Bundesgesetzes durch Verordnung besondere Regelungen für Tätigkeiten zu erlassen, auf die das Berggesetz 1975 anzuwenden ist, soweit Abweichungen von den nach diesem Bundesgesetz erlassenen Verordnungen des Bundesministers für Arbeit und Soziales oder spezifische Regelungen erforderlich sind.
+§ 132. (1) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 (2) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat in Durchführung dieses Bundesgesetzes durch Verordnung besondere Regelungen für Betriebe und Tätigkeiten zu erlassen, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, soweit Abweichungen von den nach diesem Bundesgesetz erlassenen Verordnungen des Bundesministers für Arbeit und Soziales oder spezifische Regelungen erforderlich sind.
 (3) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes betraut:
-- 1. soweit es sich um Tätigkeiten handelt, auf die das Berggesetz 1975 anzuwenden ist, ausgenommen Tätigkeiten gemäß § 200a des Berggesetzes 1975, der Bundesminister für wirtschaftliche Angelegenheiten,
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 - 2. soweit es sich um Betriebe oder Tätigkeiten handelt, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, der Bundesminister für öffentliche Wirtschaft und Verkehr,
 - 3. zur Vollziehung des § 123 Abs. 1 Z 3, § 123 Abs. 2 Z 2 und § 124 Abs. 4 und 6, soweit gewerberechtliche Vorschriften geregelt werden, der Bundesminister für wirtschaftliche Angelegenheiten,
 - 4. zur Vollziehung des § 123 Abs. 4 der Bundesminister für Umwelt, Jugend und Familie,
