@@ -132,10 +132,11 @@ Organe des öffentlichen Sicherheitsdienstes
 - 3. die für die zweckmäßige und rasche Abwicklung der Grenzkontrolle getroffenen Anordnungen zu befolgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12065624","since":"1996-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40060723","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Durchführung der Grenzkontrolle
 § 12. (1) Die Grenzkontrolle obliegt der Behörde. Sie ist - soweit sie durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt zu besorgen ist - Organen des öffentlichen Sicherheitsdienstes vorbehalten. Amtshandlungen im Rahmen der Grenzkontrolle sind entsprechend den Erfordernissen der Zweckmäßigkeit, Einfachheit, Raschheit und Kostenersparnis innerhalb des Grenzkontrollbereiches möglichst an der Grenzübergangsstelle vorzunehmen.
+(1a) Die Behörde ist ermächtigt, im Bereich von Grenzübergangsstellen zur Durchführung der Grenzkontrolle Bild- und Tonaufzeichnungsgeräte einzusetzen. Diese Maßnahme ist gut sichtbar anzukündigen. Die Behörde hat vom beabsichtigten Einsatz der Bild- und Tonaufzeichnungsgeräte unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten (§ 62a SPG) Gelegenheit zur Äußerung binnen drei Tagen zu geben. Mit dem Einsatz der Bild- und Tonaufzeichnungsgeräte darf erst nach Ablauf dieser Frist oder nach Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten begonnen werden, es sei denn, es wären zur Abwehr schwerer Gefahr sofortige Ermittlungen erforderlich.
 (2) Der Bundesminister für Inneres kann mit Rücksicht auf die geringe Frequenz und Bedeutung des Grenzverkehrs an einzelnen Grenzübergangsstellen innerhalb der Europäischen Union die Grenzkontrolle im Zuge des Streifendienstes an der Grenze durchführen lassen, wenn öffentliche Interessen oder völkerrechtliche Verpflichtungen dem nicht entgegenstehen.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Menschen einer Grenzkontrolle zu unterziehen, sofern Grund zur Annahme besteht, daß diese grenzkontrollpflichtig sind oder daß sie den Grenzübertritt unbefugt außerhalb von Grenzübergangsstellen vornehmen wollen oder vorgenommen haben. Diese Ermächtigung besteht bei Grenzübertritten an Grenzübergangsstellen innerhalb des Grenzkontrollbereiches, sonst an jener Stelle, an der ein Grenzkontrollpflichtiger angetroffen wird; sie besteht auch an jener Stelle, an der ein Mensch, der den Grenzübertritt unbefugt außerhalb einer Grenzübergangsstelle vornehmen will oder vorgenommen hat, auf frischer Tat betreten wird.
 (4) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, zum Zwecke der Grenzkontrolle die Identität der Betroffenen festzustellen, sowie deren Fahrzeuge und sonst mitgeführte Behältnisse von außen und innen zu besichtigen; sofern ein Zollorgan anwesend ist, haben die Organe des öffentlichen Sicherheitsdienstes diesem die Möglichkeit einzuräumen, eine Zollkontrolle zusammen mit diesem vorzunehmen. Jeder Betroffene ist verpflichtet, an der Identitätsfeststellung (§ 35 des Sicherheitspolizeigesetzes - SPG, BGBl. Nr. 566/1991) mitzuwirken und die unmittelbare Durchsetzung dieser Maßnahme zu dulden; er hat außerdem dafür zu sorgen, daß die Fahrzeuge und Behältnisse für die Besichtigung zugänglich sind. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die von ihnen getroffenen Anordnungen - nach Maßgabe des § 50 Abs. 2 und 3 SPG - mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen.
@@ -169,12 +170,12 @@ Durchführung der Grenzkontrolle
 (4) Eine Übertragung der Zuständigkeit gemäß Abs. 3 ist unzulässig, soweit diese Zuständigkeit die vertragliche Herbeiführung völkerrechtlicher Bindungen zum Gegenstand hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12065627","since":"1996-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40060724","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Verwenden personenbezogener Daten
+**Verwenden personenbezogener Daten**
 § 15. (1) Die Grenzkontrollbehörden sind ermächtigt, die im Zusammenhang mit der Grenzkontrolle ermittelten personenbezogenen Daten für Fahndungsabfragen im Rahmen der Sicherheitsverwaltung und der Tätigkeit der Sicherheitsbehörden im Dienste der Strafrechtspflege zu verwenden.
 (2) Sie sind weiters ermächtigt, diese personenbezogenen Daten (Abs. 1), soweit sie für die Einreise- und Aufenthaltsberechtigung des Betroffenen maßgeblich sind oder sein könnten, den Fremdenpolizeibehörden zum Zwecke der Verarbeitung im Rahmen der zentralen Informationssammlung (§ 75 FrG) zu übermitteln.
-(3) Im übrigen sind die Daten (Abs. 1) zu löschen, sobald sie für Zwecke der Grenzkontrolle nicht mehr benötigt werden.
+(3) Unbeschadet der Abs. 1 und 2 sind personenbezogene Daten, die gemäß § 12 Abs. 1a ermittelt wurden, längstens nach 48 Stunden zu löschen. Im Übrigen sind die Daten (Abs. 1) zu löschen, sobald sie für Zwecke der Grenzkontrolle nicht mehr benötigt werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40021145","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
