@@ -228,13 +228,14 @@ mitzuwirken.
 (2) Die Bundespolizeibehörden haben die von ihren Organen dienstlich wahrgenommenen Verwaltungsübertretungen gemäß § 22 der zuständigen Bezirksverwaltungsbehörde anzuzeigen.
 
 ## Art. 2 § 24
-<!-- {"label":"Art. 2 § 24","id":"NOR12087341","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 24","id":"NOR12090264","since":"1998-12-05","amended_by":"BGBl. I Nr. 177/1998"} -->
 
 5. ABSCHNITT
 Schlußbestimmungen
 Inkrafttreten
 § 24. (1) Dieser Artikel tritt mit 1. Jänner 1997 in Kraft.
-(2) Dieser Artikel tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
+(2) § 19 Abs. 1 Z 1, § 19 Abs. 3 zweiter Satz und § 25 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/1998 treten mit 1. Jänner 1999 in Kraft.
+(3) Dieser Artikel tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 
 ## Art. 2 § 25
 <!-- {"label":"Art. 2 § 25","id":"NOR12087342","since":"1997-01-01"} -->
