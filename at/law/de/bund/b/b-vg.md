@@ -514,10 +514,10 @@ Artikel 53. (1) Der Nationalrat kann durch Beschluß Untersuchungsausschüsse ei
 Artikel 54. Der Nationalrat wirkt an der Festsetzung von Eisenbahntarifen, Post- und Fernmeldegebühren und Preisen der Monopolgegenstände sowie von Bezügen der in Betrieben des Bundes ständig beschäftigten Personen mit. Diese Mitwirkung wird durch Bundesverfassungsgesetz geregelt.
 
 ## Art. 55
-<!-- {"label":"Art. 55","id":"NOR12008100","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 55","id":"NOR12011524","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
 Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß; durch Bundesgesetz kann festgesetzt werden, daß bestimmte Verordnungen der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß bedürfen sowie daß dem Hauptausschuß von seiten der Bundesregierung oder eines Bundesministers Berichte zu erstatten sind. Der Hauptausschuß ist auch außerhalb der Tagungen des Nationalrates (Artikel 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
-(2) Der Hauptausschuß wählt aus seiner Mitte einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Artikel 29 Absatz 1 vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
+(2) Der Hauptausschuß wählt einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Artikel 29 Absatz 1 vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
 
 ## Art. 56
 <!-- {"label":"Art. 56","id":"NOR12002730","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
@@ -640,9 +640,9 @@ Artikel 70. (1) Der Bundeskanzler und auf seinen Vorschlag die übrigen Mitglied
 (3) Wird vom Bundespräsidenten eine neue Bundesregierung zu einer Zeit bestellt, in welcher der Nationalrat nicht tagt, so hat er den Nationalrat zum Zweck der Vorstellung der neuen Bundesregierung zu einer außerordentlichen Tagung (Artikel 28 Absatz 2) einzuberufen, und zwar so, daß der Nationalrat binnen einer Woche zusammentritt.
 
 ## Art. 71
-<!-- {"label":"Art. 71","id":"NOR12002745","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 71","id":"NOR12011525","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
-Artikel 71. Ist die Bundesregierung aus dem Amt geschieden, hat der Bundespräsident bis zur Bildung der neuen Bundesregierung Mitglieder der scheidenden Regierung oder höhere Beamte der Bundesämter mit der Fortführung der Verwaltung und einen von ihnen mit dem Vorsitz in der einstweiligen Bundesregierung zu betrauen. Diese Bestimmung wird sinngemäß angewendet, wenn einzelne Mitglieder aus der Bundesregierung ausgeschieden sind.
+Art. 71. Ist die Bundesregierung aus dem Amt geschieden, hat der Bundespräsident bis zur Bildung der neuen Bundesregierung Mitglieder der scheidenden Bundesregierung mit der Fortführung der Verwaltung und einen von ihnen mit dem Vorsitz in der einstweiligen Bundesregierung zu betrauen. Mit der Fortführung der Verwaltung kann auch ein dem ausgeschiedenen Bundesminister beigegebener Staatssekretär oder ein leitender Beamter des betreffenden Bundesministeriums betraut werden. Diese Bestimmung gilt sinngemäß, wenn einzelne Mitglieder aus der Bundesregierung ausgeschieden sind. Der mit der Fortführung der Verwaltung Beauftragte trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76).
 
 ## Art. 72
 <!-- {"label":"Art. 72","id":"NOR12002746","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -652,9 +652,9 @@ Artikel 72. (1) Die Mitglieder der Bundesregierung werden vor Antritt ihres Amte
 (3) Diese Bestimmungen sind auch auf die Fälle des Artikels 71 sinngemäß anzuwenden.
 
 ## Art. 73
-<!-- {"label":"Art. 73","id":"NOR12002747","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 73","id":"NOR12011526","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
-Artikel 73. Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut der Bundespräsident einen der Bundesminister oder einen höheren Beamten eines Bundesamtes mit der Vertretung. Dieser Vertreter trägt die gleiche Verantwortung wie ein Bundesminister (Artikel 76).
+Art. 73. Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut der Bundespräsident einen der Bundesminister, einen dem verhinderten Bundesminister beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit der Vertretung. Dieser Vertreter trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76).
 
 ## Art. 74
 <!-- {"label":"Art. 74","id":"NOR12002748","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1051,12 +1051,12 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 (3) Alle Urkunden über Finanzschulden des Bundes sind, soweit sich aus ihnen eine Verpflichtung des Bundes ergibt, vom Präsidenten des Rechnungshofes, in dessen Verhinderung von seinem Stellvertreter, gegenzuzeichnen. Die Gegenzeichnung gewährleistet lediglich die Gesetzmäßigkeit der Schuldaufnahme und die ordnungsmäßige Eintragung in das Hauptbuch der Staatsschuld.
 
 ## Art. 122
-<!-- {"label":"Art. 122","id":"NOR12005892","since":"1959-07-29","amended_by":"BGBl. Nr. 171/1959"} -->
+<!-- {"label":"Art. 122","id":"NOR12011528","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
 Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung als Organ des betreffenden Landtages tätig.
 (2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
 (3) Der Rechnungshof besteht aus einem Präsidenten, einem Vizepräsidenten und den erforderlichen Beamten und Hilfskräften.
-(4) Der Präsident und der Vizepräsident des Rechnungshofes werden auf Vorschlag des Hauptausschusses vom Nationalrat gewählt. Sie leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
+(4) Der Präsident und der Vizepräsident des Rechnungshofes werden auf Vorschlag des Hauptausschusses vom Nationalrat für eine Funktionsperiode von zwölf Jahren gewählt; eine Wiederwahl ist unzulässig. Sie leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
 (5) Der Präsident und der Vizepräsident des Rechnungshofes dürfen keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
 
 ## Art. 123
@@ -1066,9 +1066,9 @@ Artikel 123. (1) Der Präsident des Rechnungshofes ist hinsichtlich der Verantwo
 (2) Der Präsident und der Vizepräsident des Rechnungshofes können durch Beschluß des Nationalrates abberufen werden.
 
 ## Art. 123a
-<!-- {"label":"Art. 123a","id":"NOR12008106","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 123a","id":"NOR12011529","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
-Artikel 123a. (1) Der Präsident und der Vizepräsident des Rechnungshofes sind berechtigt, an den Verhandlungen über die Berichte des Rechnungshofes, die Bundesrechnungsabschlüsse und die den Rechnungshof betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat sowie in seinen Ausschüssen (Unterausschüssen) teilzunehmen.
+Artikel 123a. (1) Der Präsident und der Vizepräsident des Rechnungshofes sind berechtigt, an den Verhandlungen über die Berichte des Rechnungshofes, die Bundesrechnungsabschlüsse, Anträge betreffend die Durchführung besonderer Akte der Gebarungsüberprüfung durch den Rechnungshof und die den Rechnungshof betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat sowie in seinen Ausschüssen (Unterausschüssen) teilzunehmen.
 (2) Der Präsident des Rechnungshofes hat nach den näheren Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates das Recht, auf sein Verlangen in den Verhandlungen zu den in Absatz 1 angeführten Gegenständen jedesmal gehört zu werden.
 
 ## Art. 124
@@ -1108,9 +1108,9 @@ Artikel 126b. (1) Der Rechnungshof hat die gesamte Staatswirtschaft des Bundes, 
 Artikel 126c. Der Rechnungshof ist befugt, die Gebarung der Träger der Sozialversicherung zu überprüfen.
 
 ## Art. 126d
-<!-- {"label":"Art. 126d","id":"NOR12008109","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 126d","id":"NOR12011530","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
-Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigkeit im vorausgegangenen Jahr spätestens bis 15. Oktober jeden Jahres Bericht. Überdies kann der Rechnungshof über einzelne Wahrnehmungen jederzeit unter allfälliger Antragstellung an den Nationalrat berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Der Jahrestätigkeitsbericht des Rechnungshofes ist zu veröffentlichen; eine Veröffentlichung seines Inhaltes darf jedoch nicht vor Beginn der Beratung im Nationalrat erfolgen.
+Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigkeit im vorausgegangenen Jahr spätestens bis 31. Dezember jeden Jahres Bericht. Überdies kann der Rechnungshof über einzelne Wahrnehmungen jederzeit unter allfälliger Antragstellung an den Nationalrat berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Nationalrat zu veröffentlichen.
 (2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuß eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten.
 
 ## Art. 127
@@ -1360,9 +1360,9 @@ Art. 148b. (1) Alle Organe des Bundes, der Länder und der Gemeinden haben die V
 Art. 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschäften des Bundes betrauten Organen Empfehlungen für die in einem bestimmten Fall oder aus Anlaß eines bestimmten Falles zu treffenden Maßnahmen erteilen. Das betreffende Organ hat binnen einer bundesgesetzlich zu bestimmenden Frist entweder diesen Empfehlungen zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde.
 
 ## Art. 148d
-<!-- {"label":"Art. 148d","id":"NOR12010042","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 148d","id":"NOR12011584","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
 
-Art. 148d. Die Volksanwaltschaft hat dem Nationalrat jährlich über ihre Tätigkeit zu berichten.
+Art. 148d. Die Volksanwaltschaft hat dem Nationalrat jährlich über ihre Tätigkeit zu berichten. Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen über die Berichte der Volksanwaltschaft und die die Volksanwaltschaft betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat und in seinen Ausschüssen (Unterausschüssen) teilzunehmen und auf ihr Verlangen jedesmal gehört zu werden. Näheres bestimmt das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 
 ## Art. 148e
 <!-- {"label":"Art. 148e","id":"NOR12010043","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
