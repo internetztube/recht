@@ -228,16 +228,6 @@ Unterlagen und Ausfertigungen
 Anträge auf Abänderung bereits begutachteter Vorhaben sind der Kommission nur dann zur Begutachtung vorzulegen, wenn der Antrag eine wesentliche oder umfangreiche Abänderung des Vorhabens zum Inhalt hat oder eine Erhöhung der Kosten um mehr als 15 vH erwarten läßt.
 (7) Beschlüsse der Kommission können nur gefaßt werden, wenn alle Mitglieder eingeladen sind. Die Kommission entscheidet mit Stimmenmehrheit. Das Nähere wird in einer Geschäftsordnung geregelt, die von der Kommission beschlossen wird. Jedoch ist in dringenden Fällen oder in Angelegenheiten geringerer Bedeutung die Beschlußfassung der Kommission in der Form zulässig, daß ein vom Fonds formulierter Beschlußantrag bei den Mitgliedern der Kommission zur schriftlichen Beisetzung ihres Votums in Umlauf gesetzt wird.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR12134005","since":"1987-04-01"} -->
-
-(Anm.: aufgehoben durch BGBl. Nr. 79/1987).
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR12134006","since":"1987-04-01"} -->
-
-(Anm.: aufgehoben durch BGBl. Nr. 79/1987).
-
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12134007","since":"1985-04-20"} -->
 
