@@ -1342,7 +1342,7 @@ Abfertigung der Vertragslehrer
 - 2. in ein öffentlich-rechtliches Dienstverhältnis als Lehrer zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12110797","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 50","id":"NOR12111996","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
@@ -1353,22 +1353,24 @@ Vertragslehrer
 - 1. Abschnitt I - ausgenommen § 1 Abs. 3 lit. c und § 30 Abs. 5 und 6 -,
 - 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 49,
 - 3. § 4 Abs. 4 und 5 BDG 1979.
+(3) § 51c des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12108710","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 51","id":"NOR12111997","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Vertragsassistenten
-§ 51. (1) Vertragsassistenten sind auf bestimmte Zeit aufgenommene Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+§ 51. (1) Vertragsassistenten sind Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (2) Als Vertragsassistenten können nur Personen aufgenommen werden, die die Erfordernisse für die Ernennung zum Universitäts(Hochschul)assistenten erfüllen.
 (3) Die Aufnahme ist nur zulässig
 - 1. als teilbeschäftigter Vertragsassistent,
 - 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitäts(Hochschul)assistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
-- 3. für eine vorübergehende Verwendung, für die der Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird.
-(4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur zulässig, wenn es besondere Umstände in Forschung (Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
+- 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitäts(Hochschul)assistenten mit Ausnahme des in § 4 Abs. 1 Z 4 BDG 1979 genannten Erfordernisses erfüllt und keine entsprechende Nachsicht gemäß § 4 Abs. 4 BDG 1979 erteilt worden ist.
+(4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur in besonders begründeten Ausnahmefällen zulässig, in denen es Umstände in Forschung (Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
 (5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, mit Zustimmung des Bundeskanzlers abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
+(6) Überdies dürfen Vertragsassistenten, deren Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird, vorübergehend weiterverwendet werden; Neuaufnahmen sind unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12107619","since":"1993-11-09","amended_by":"BGBl. Nr. 759/1993"} -->
+<!-- {"label":"§ 52","id":"NOR12113060","since":"1996-10-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist jeweils mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich.
@@ -1377,6 +1379,21 @@ Verwendungsdauer
 - 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
 nicht einzurechnen.
 (3) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Forschung.
+
+## § 52b
+<!-- {"label":"§ 52b","id":"NOR12112000","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+
+Dienstverhältnis auf unbestimmte Zeit
+§ 52b. (1) Auf Antrag des Vertragsassistenten ist eine Verlängerung seines Dienstverhältnisses auf unbestimmte Zeit zulässig.
+Voraussetzungen dafür sind:
+- 1. die Erfüllung der Bedingungen des § 52a Abs. 2;
+- 2. die Feststellung des Bundesministers für Wissenschaft, Verkehr und Kunst, daß der Antragsteller die für eine unbefristete Verwendung in der betreffenden Universitäts(Hochschul)einrichtung erforderlichen Leistungsnachweise in
+  - a) der wissenschaftlichen, künstlerischen oder künstlerisch-wissenschaftlichen Tätigkeit (Forschung bzw. Erschließung der Künste),
+  - b) im Lehrbetrieb unter Bedachtnahme auf die pädagogische und didaktische Befähigung sowie
+  - c) bei der mit der Erfüllung der wissenschaftlichen, künstlerischen oder künstlerisch-wissenschaftlichen Aufgaben der betreffenden Universität (Hochschule) verbundenen Verwaltungstätigkeit
+im erforderlichen Ausmaß erbracht hat.
+(2) § 178 Abs. 2 und 3 BDG 1979 ist bezüglich des Nachweises der in Abs. 1 genannten Erfordernisse sinngemäß anzuwenden.
+(3) Eine Verlängerung gemäß Abs. 1 ist frühestens nach einer insgesamt sechsjährigen Dienstzeit als Vertragsassistent, hievon mindestens vier Jahre nach Erfüllung der Erfordernisse des § 52a Abs. 2 Z 2 lit. a oder b zulässig.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12110798","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
@@ -1388,10 +1405,10 @@ Anwendung von Bestimmungen des BDG 1979
 - 3. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12110113","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 54","id":"NOR12112001","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Monatsentgelt
-§ 54. (1) Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
+§ 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
 ---------------------------------------------------------------------
 in der Entlohnungsstufe Schilling
 ---------------------------------------------------------------------
@@ -1403,24 +1420,48 @@ in der Entlohnungsstufe Schilling
 6 28 164
 7 30 078
 8 31 926
-(2) Vertragsassistenten, die zu einer verantwortlichen Mitarbeit bei Pflichtlehrveranstaltungen herangezogen werden, gebührt eine Kollegiengeldabgeltung unter sinngemäßer Anwendung des § 51 Abs. 8 bzw. des § 51a Abs. 2 Z 2 des Gehaltsgesetzes 1956.
+9 33 838
+10 35 801
+11 37 540
+12 39 440
+13 41 340
+14 43 242
+15 45 140
+16 46 984
+17 49 387
+18 49 387
+19 52 986
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12111452","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 54a","id":"NOR12112002","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Dienstzulage (Forschungszulage)
-§ 54a. (1) Dem Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) nur dann, wenn er vollbeschäftigt ist und die gleiche Tätigkeit ausübt wie ein Universitäts(Hochschul)assistent. Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,95% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+§ 54a. (1) Dem vollbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,95% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 11,14% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+(3) Dem halbbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 1,56% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten. Die Ansprüche nach Abs. 4 werden hiedurch nicht berührt.
+(4) Dem Vertragsassistenten, der
+- 1. eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als vollbeschäftigter Vertragsassistent oder von mehr als acht Jahren als teilbeschäftigter Vertragsassistent aufweist und
+- 2. das Erfordernis des § 52a Abs. 2 Z 2 erfüllt,
+gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitäts(Hochschul)dozent (an künstlerischen Hochschulen und in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR12103383","since":"1988-10-01","amended_by":"BGBl. Nr. 602/1988"} -->
+<!-- {"label":"§ 54b","id":"NOR12112004","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
-Aufwandsentschädigung
+**Aufwandsentschädigung**
 § 54b. Dem Vertragsassistenten gebührt eine Aufwandsentschädigung. Sie beträgt in Hundertsätzen des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für
-- 1. vollbeschäftigte Vertragsassistenten gemäß § 51 Abs.
-3 Z 2 und 3 und Abs. 5 ............................. 3,50 vH,
-2. teilbeschäftigte Vertragsassistenten gemäß § 51 Abs.
-3 Z 1 und Abs. 4 ................................... 1,75 vH.
+- 1. vollbeschäftigte Vertragsassistenten ............... 3,50 vH,
+- 2. teilbeschäftigte Vertragsassistenten ............... 1,75 vH.
+
+## § 54c
+<!-- {"label":"§ 54c","id":"NOR12112005","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+
+Kollegiengeldabgeltung
+§ 54c. Vertragsassistenten, die zu einer verantwortlichen Mitarbeit bei Pflichtlehrveranstaltungen herangezogen werden, gebührt eine Kollegiengeldabgeltung unter den Voraussetzungen des § 51 Abs. 8 beziehungsweise des § 51a Abs. 2 Z 2 des Gehaltsgesetzes 1956.
+
+## § 54d
+<!-- {"label":"§ 54d","id":"NOR12112007","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+
+§ 54d. § 51c des Gehaltsgesetzes 1956 ist auf einen Vertragsassistenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12104524","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
