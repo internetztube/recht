@@ -18,6 +18,13 @@ language_status: "official"
 **Artikel I.**
 Als Felddienstbarkeiten sich darstellende Wege- und Wasserleitungsservituten, insoferne sich dieselben auf Ersitzung gründen, bedürfen der Eintragung in das Grundbuch nicht, und findet auf solche Rechte die Vorschrift des §. 1500 des a. b. G. B. keine Anwendung.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12021493","since":"1930-01-07","amended_by":"BGBl. Nr. 2/1930"} -->
+
+**Artikel II.**
+Die im § 38 All.G.A.G angegebene Rechtsfolge des Versäumens der ersten Edictalfrist im Richtigstellungsverfahren tritt bei den im Artikel I bezeichneten Servituten, insoferne deren Erwerbung sich auf Ersitzung gründet, nicht ein.
+(Anm.: Abs. 2 ist gegenstandslos.)
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12021494","since":"1897-03-24"} -->
 
