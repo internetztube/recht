@@ -47,98 +47,59 @@ zur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch 
 (2) Abweichend davon dürfen die in Abs. 1 Z 2, 4, 5 und 6 genannten Angaben auch nur in den die Ware begleitenden Geschäftspapieren aufscheinen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12138891","since":"1996-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12142989","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
 
-§ 5. Diese Verordnung tritt drei Monate nach dem ihrer Kundmachung folgenden Monatsersten in Kraft.
+§ 5. Waren, die nicht dieser Verordnung, jedoch den bisher geltenden Bestimmungen der Extraktionslösungsmittelverordnung, BGBl. Nr. 642/1995, entsprechen, dürfen bis 26. April 1999 in Verkehr gebracht und bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12138892","since":"1996-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12142990","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
 
-Anlage 1
-------------
-Extraktionslösungsmittel zur allgemeinen Verwendung
+**Anlage 1**
+**Extraktionslösungsmittel zur allgemeinen Verwendung**
 Propan
 Butan
-Butylacetat
 Ethylacetat
 Ethanol
 Kohlendioxid
-Aceton *1)
+Aceton *)
 Distickstoffmonoxid
----------------------------------------------------------------------
-*1) Aceton darf nicht bei der Raffinierung von Oliventresteröl verwendet werden.
+_________________
+*) Aceton darf nicht bei der Raffinierung von Oliventresteröl verwendet werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12138893","since":"1996-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR12142991","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
 
-Anlage 2
-------------
-Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen und
-Rückstandshöchstwerten
----------------------------------------------------------------------
-Bezeichnung Verwendungsbedingungen Rückstandshöchstwerte
----------------------------------------------------------------------
-Hexan *1) *2) Herstellung oder 5 mg/kg im Fett, Öl oder
-Fraktionierung in der Kakaobutter
-von Fetten und Ölen und
-Herstellung von
-Kakaobutter
-Herstellung von 10 mg/kg im Lebensmittel
-Proteinerzeugnissen und Verzehrprodukt, das das
-oder entfettetem Mehl Proteinerzeugnis oder das
-entfettete Mehl enthält
-Herstellung von 5 mg/kg in entfetteten
-entfetteten Getreidekeimen
-Getreidekeimen
-Entfettete 30 mg/kg im Sojaerzeugnis,
-Sojaerzeugnisse wie es dem
-Letztverbraucher verkauft
-wird
-Methylacetat Entfernung von 20 mg/kg im Kaffee oder
-Inhaltsstoffen wie Tee
-Koffein und Bitterstoffe
-aus Kaffee und Tee
-Herstellung von Zucker 1 mg/kg im Zucker
-aus Melasse
-Ethylmethyl- Fraktionierung von 5 mg/kg im Fett oder Öl
-keton *2) Fetten und Ölen
-Entfernung von 20 mg/kg im Kaffee oder
-Inhaltsstoffen wie Tee
-Koffein und Bitterstoffe
-aus Kaffee und Tee
-Dichlormethan Extraktion von Koffein, 2 mg/kg in geröstetem
-Reizstoffen und Kaffee und 5 mg/kg im Tee
-Bitterstoffen aus Kaffee
-und Tee
-Methanol Lebensmittel und 10 mg/kg
-Verzehrprodukte
-allgemein
-Propan-2-ol Lebensmittel und 10 mg/kg
-Verzehrprodukte
-allgemein
----------------------------------------------------------------------
-*1) Erzeugnis, das hauptsächlich aus aliphatischen gesättigten Kohlenwasserstoffen mit 6 Kohlenstoffatomen besteht, die zwischen 64 Grad C und 70 Grad C destillieren.
-*2) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
+**Anlage 2**
+**Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen und Rückstandshöchstwerten**
+| Bezeichnung | Verwendungsbedingungen | Rückstandshöchstwerte |
+| Hexan 1) 2) | Herstellung oder Fraktionierung von Fetten und Ölen und Herstellung von Kakaobutter | 1 mg/kg im Fett, Öl oder in der Kakaobutter |
+| Herstellung von entfettetem Proteinerzeugnissen und entfettetem Mehl | 10 mg/kg im Lebensmittel oder Verzehrprodukt, das die entfetteten Proteinerzeugnisse und das entfettete Mehl enthält 30 mg/kg in entfetteten Sojaerzeugnissen, wie sie an den Letztverbraucher abgegeben werden |
+| Herstellung von entfetteten Getreidekeimen | 5 mg/kg in entfetteten Getreidekeimen |
+| Methylacetat | Extraktion von Inhaltsstoffen wie Koffein und Bitterstoffe aus Kaffee und Tee | 20 mg/kg im Kaffee oder Tee |
+| Herstellung von Zucker aus Melasse | 1 mg/kg im Zucker |
+| Ethylmethylketon 2) | Fraktionierung von Fetten und Ölen | 5 mg/kg im Fett oder Öl |
+| Extraktion von Inhaltsstoffen wie Koffein und Bitterstoffe aus Kaffee und Tee | 20 mg/kg im Kaffee oder Tee |
+| Dichlormethan | Extraktion von Inhaltsstoffen wie Koffein und Bitterstoffe aus Kaffee und Tee | 2 mg/kg in geröstetem Kaffee und 5 mg/kg im Tee |
+| Methanol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
+| Propan-2-ol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
+1) Erzeugnis, das hauptsächlich aus aliphatischen gesättigten Kohlenwasserstoffen mit 6 Kohlenstoffatomen besteht, die zwischen 64 ºC und 70 ºC destillieren.
+2) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12138894","since":"1996-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR12142992","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
 
-Anlage 3
-------------
-Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen
----------------------------------------------------------------------
-Bezeichnung Restgehalte im verzehrfertigen aromatisierten
-Lebensmittel oder Verzehrprodukt
----------------------------------------------------------------------
-Diethylether 2 mg/kg
-Hexan *1) 1 mg/kg
-Cyclohexan 1 mg/kg
-Methylacetat 1 mg/kg
-Butan-1-ol 1 mg/kg
-Butan-2-ol 1 mg/kg
-Ethylmethylketon *1) 1 mg/kg
-Dichlormethan 0,02 mg/kg
-Methyl-Propan-1-ol 1 mg/kg
-Propan-1-ol 1 mg/kg
----------------------------------------------------------------------
-*1) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
+**Anlage 3**
+**Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen**
+| Bezeichnung | Restgehalte im verzehrfertigen aromatisierten Lebensmittel oder Verzehrprodukt |
+| Diethylether | 2 mg/kg |
+| Hexan *) | 1 mg/kg |
+| Cyclohexan | 1 mg/kg |
+| Methylacetat | 1 mg/kg |
+| Butan-1-ol | 1 mg/kg |
+| Butan-2-ol | 1 mg/kg |
+| Ethylmethylketon *) | 1 mg/kg |
+| Dichlormethan | 0,02 mg/kg |
+| Propan-1-ol | 1 mg/kg |
+| 1,1,1,2-Tetrafluorethan | 0,02 mg/kg |
+___________
+*) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
