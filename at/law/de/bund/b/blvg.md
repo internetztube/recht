@@ -290,7 +290,7 @@ Ermäßigung der Lehrverpflichtung
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 2 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12114009","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 15","id":"NOR12112742","since":"1997-12-30","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 13 Abs. 1 enthaltene Zitierung.
@@ -324,6 +324,7 @@ Ermäßigung der Lehrverpflichtung
 - 2. die Aufhebung des § 7 Abs. 3
 mit 1. September 1996. § 7 Abs. 1 und 3 in der bis zum Ablauf des 31. August 1996 geltenden Fassung tritt mit 1. September 1998 wieder in Kraft.
 (12) § 14a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 und die Aufhebung des § 8 Abs. 8 und 9 durch das Bundesgesetz BGBl. I Nr. 61/1997 treten mit 1. Juli 1997 in Kraft.
+(13) § 4 und § 9 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit 1. September 1998 in Kraft. § 4 Abs. 2 und die Absatzbezeichnung des § 4 Abs. 1 treten mit Ablauf des 31. August 2003 außer Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
