@@ -27,6 +27,33 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 1a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40006016","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Beginn der Pflichtversicherung**
+§ 6. (1) Die Pflichtversicherung in der Krankenversicherung beginnt:
+- 1. bei den gemäß § 2 Abs. 1 Z. 1 und 2 und § 4 Z. 2 pflichtversicherten Personen mit dem Tag, an dem die Voraussetzungen für die Pflichtversicherung eintreten;
+- 2. bei den gemäß § 4 Z 1 pflichtversicherten Personen mit dem Tage des Anfalls der Pension oder mit dem Tage, ab dem das Übergangsgeld gebührt;
+- 3. bei den gemäß § 2 Abs. 5 als Pflichtversicherte geltenden Personen mit dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten;
+- 4. bei den gemäß § 2 Abs. 6 pflichtversicherten Personen mit dem Tag des Beginnes der Ausbildung;
+- 5. nach Wegfall eines Ausnahmegrundes gemäß § 5 mit dem dem Wegfall des Ausnahmegrundes folgenden Tag.
+(2) Wurde ein Antrag auf Zuerkennung einer Pension (Übergangspension) gestellt, deren Bezug die Krankenversicherung nach § 4 Z. 1 begründet, und liegt kein Ausnahmegrund vor, so hat der Versicherungsträger zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist dem Pensionswerber zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
+(3) Die Pflichtversicherung in der Pensionsversicherung beginnt mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich zum 15. dieses Monates eintreten, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Wegfall eines Ausnahmegrundes gemäß § 5.
+(4) Die Pflichtversicherung in der Unfallversicherung beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40006017","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Ende der Pflichtversicherung**
+§ 7. (1) Die Pflichtversicherung in der Krankenversicherung endet:
+- 1. bei den gemäß § 2 Abs. 1 Z. 1 und 2 und § 4 Z. 2 Pflichtversicherten mit dem Tag des Wegfalles der Voraussetzungen;
+- 2. bei den gemäß § 2 Abs. 6 Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
+- 3. bei den gemäß § 4 Z. 1 Pflichtversicherten mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld ausgezahlt wird bzw. in dem die Voraussetzung gemäß § 4 Z. 1 letzter Halbsatz weggefallen ist;
+- 4. bei Eintritt eines Ausnahmegrundes gemäß § 5 mit dem Tag des Eintrittes des Ausnahmegrundes.
+(2) Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
+(3) Die Pflichtversicherung in der Pensionsversicherung endet mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich 15. dieses Monates wegfallen, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Eintritt eines Ausnahmegrundes gemäß § 5.
+(4) Die Pflichtversicherung in der Unfallversicherung endet mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40006020","since":"1986-01-01","amended_by":"BGBl. Nr. 486/1984"} -->
 
@@ -126,6 +153,13 @@ language_status: "official"
 
 **Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
 § 24b. Der Versicherungsträger hat die in einem Vorschreibungszeitraum bei ihm eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des zweiten auf das Ende des Vorschreibungszeitraumes folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40006039","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
+§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 3,75 vH einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 315 vH der gemäß Abs. 1 einbehaltenen Beträge an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40006040","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
