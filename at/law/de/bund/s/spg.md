@@ -1181,7 +1181,7 @@ Sicherheitsbericht
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40032781","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 94","id":"NOR40061585","since":"2004-12-31","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1201,6 +1201,8 @@ Sicherheitsbericht
 (13) Die §§ 81 Abs. 1, 82 Abs. 1, 83 Abs. 1 und 84 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (14) Die §§ 6 Abs. 1 und 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2002 treten mit 1. Jänner 2002 in Kraft.
 (15) Die §§ 5 Abs. 5, 10a und 10b, 22 Abs. 1 Z 5, 39 Abs. 4, 51, 53 Abs. 1 bis 3 sowie Abs. 3b und 4, 54a, 54b, 56 Abs. 1, 3 und 4, 57 Abs. 1 und Abs. 3, 58 Abs. 1 Z 6, 59, 62, 62a, 63 Abs. 2, 64 Abs. 1, 65 Abs. 1 und 6, 65a, 67 Abs. 1 und 1a, 70 Abs. 4, 71 Abs. 1, 3 bis 5, 73 Abs. 1 Z 5 und 6, 73 Abs. 4, 75, 79 Abs. 1, 80, 80a, 90 und 96 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Oktober 2002 in Kraft. Die §§ 4 Abs. 3, 14 Abs. 5, 14a, 22 Abs. 1a, 42 Abs. 2 und 3, 42a, 53 Abs. 5 und 96 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Februar 2003 in Kraft. § 62 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2000 sowie die §§ 63 Abs. 3, 71 Abs. 2, 76 Abs. 5 und 88 Abs. 5 treten mit 1. Oktober 2002 außer Kraft.
+(16) Die §§ 16 Abs. 2 Z 1, 35 Abs. 1 Z 7 und 8, 36a, 38a Abs. 4, 53 Abs. 1 Z 2a, 54 Abs. 4b und 6, 56 Abs. 1 Z 3 und Abs. 2, 57 Abs. 3, 59 Abs. 2, 62, 62a Abs. 1, 3 und 7, 80b, 83a, 84 Abs. 1 Z 3 und 4 und 94a in der Fassung BGBl. I Nr. 151/2004 treten mit 1. Jänner 2005 in Kraft. Die §§ 5 Abs. 2, 5a Abs. 3, 7 Abs. 2 und 4a, 8 Abs. 1 und 2, 9 Abs. 1 und 4, 10, 11, 13, 14 Abs. 4, 96 Abs. 6 sowie 97 Abs. 3 in der Fassung des BGBl. I Nr. 151/2004 sowie das Inhaltsverzeichnis treten mit 1. Juli 2005 in Kraft. Die §§ 10a und 10b treten mit Ablauf des 30. Juni 2005 außer Kraft.
+(17) § 83a in der Fassung des Artikels 2 des Bundesgesetzes BGBl. I Nr. 151/2004 tritt mit 1. Juli 2005 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->
@@ -1238,3 +1240,21 @@ Sicherheitsbericht
 **Vollziehung**
 § 98. (1) Mit der Vollziehung der §§ 5a ausgenommen Abs. 3 Z 1, 5b, 91 Abs. 2 und 93 ist die Bundesregierung betraut.
 (2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 25 Abs. 3, 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich der §§ 38a Abs. 5 und 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40060729","since":"2004-12-31"} -->
+
+Artikel 7
+Übergangsbestimmungen
+(Anm.: Zu den §§ 5 und 10, BGBl. Nr. 566/1991)
+(1) Auf Grund der Schaffung des einheitlichen Wachkörpers "Bundespolizei" (§ 5 Abs. 2 Z 1 des Sicherheitspolizeigesetzes – SPG in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2004) hat der Bundesminister für Inneres folgende Funktionen auszuschreiben:
+Landespolizeikommandanten und deren Stellvertreter
+(2) Unbeschadet des Zeitpunktes des In-Kraft-Tretens der Bestimmung des § 10 SPG in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2004 hat der Landespolizeikommandant, in Wien der Polizeipräsident, sofern nicht diese Angelegenheiten durch Verordnung gemäß § 10 Abs. 4 SPG dem Landespolizeikommandanten übertragen sind, innerhalb seines Wirkungsbereiches folgende Funktionen auszuschreiben:
+Abteilungsleiter des Landespolizeikommandos, ausgenommen Leiter des Landeskriminalamtes Wien.
+(3) Für die nach den Abs. 1 und 2 durchzuführenden Ausschreibungen sind die Abschnitte I bis V des Ausschreibungsgesetzes 1989 - AusG, BGBl. Nr. 85/1989, mit folgenden Abweichungen anzuwenden: Über die Nominierung des gemäß § 7 Abs. 2 AusG vom Zentralausschuss zu entsendenden Mitgliedes in die Begutachtungskommission haben sämtliche Zentralausschüsse, die vom Bereich der auszuschreibenden Funktion erfasst sind, das Einvernehmen herzustellen. Wird dieses Einvernehmen nicht innerhalb von 14 Tagen ab Zugang über die Verständigung zur Nominierung erzielt, hat der Bundesminister für Inneres ein Mitglied aus dem Kreise der in Betracht kommenden Zentralausschüsse zu nominieren. Bei seiner Entscheidung hat sich der Bundesminister für Inneres von einer Ausgewogenheit der Zusammensetzung aller Begutachtungskommissionen leiten zu lassen. Im Übrigen sind Ausschreibungen nach Abs. 1 als Ausschreibungen im Sinne des § 3 und Ausschreibungen nach Abs. 2 als Ausschreibungen im Sinne des § 4 AusG zu betrachten.
+(4) Funktionsbetrauungen auf Grund der Abs. 1 und 2 können vor dem 1. Juli 2005 erfolgen und erlangen mit diesem Datum Wirkung. Dem nach Abs. 1 betrauten Landespolizeikommandanten kommen für den Zeitraum bis 30. Juni 2005 die Kompetenzen für Maßnahmen nach Abs. 2 und zur Besetzung dieser Funktionen zu.
+(5) Auf Grund der Schaffung des einheitlichen Wachkörpers Bundespolizei (§ 5 Abs. 2 Z 1 SPG in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2004) hat der Landespolizeikommandant, in Wien der Polizeipräsident, sofern nicht diese Angelegenheiten durch Verordnung gemäß § 10 Abs. 4 SPG dem Landespolizeikommandanten übertragen sind, unbeschadet des Zeitpunktes des In-Kraft-Tretens der Bestimmung des § 10 SPG in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2004, innerhalb seines Wirkungsbereiches für den Bereich der Landespolizeikommanden folgende Funktionen und Arbeitsplätze auf geeignete Weise auszuschreiben:
+Stellvertreter von Abteilungsleitern, sowie Funktionen für weitere leitende Beamte dieser Organisationseinheiten, Fachbereichs-, Ermittlungs- und Assistenzbereichsleiter, deren Stellvertreter sowie alle Sachbearbeiter mit und ohne Qualifikation, sonstige Exekutiv- und Verwaltungsbedienstete, ausgenommen die betreffenden Funktionen des Landeskriminalamtes Wien.
+(6) Auf Ausschreibungen nach Abs. 5 ist § 7 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, anzuwenden, wobei Maßnahmen einer verstärkten Transparenz und einer verstärkten Einbindung der Personalvertretungen vorzusehen sind.
+(7) Funktionsbetrauungen nach erfolgter Bekanntmachung nach Abs. 5 können vor dem 1. Juli 2005 erfolgen und erlangen mit diesem Datum Wirkung. Dem betrauten Landespolizeikommandanten kommen für den Zeitraum bis 30. Juni 2005 die Kompetenzen für Maßnahmen nach Abs. 5 und zur Besetzung dieser Funktionen zu.
+(8) Artikel 7 in der Fassung des Bundesgesetzes, BGBl. I Nr. 151/2004, tritt mit dem auf die Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2005 außer Kraft.
