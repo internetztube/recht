@@ -746,14 +746,14 @@ nicht nachkommt.
 § 66. Regulierungsbehörde im Sinne dieses Bundesgesetzes ist die gemäß § 1 KOG, BGBl. I Nr. 32/2001, eingerichtete Kommunikationsbehörde Austria (KommAustria).
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40019541","since":"2001-08-01"} -->
+<!-- {"label":"§ 67","id":"NOR40054533","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 **Schluss- und Übergangsbestimmungen**
 §67. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr.314/1981, das Kartellgesetz1988, BGBl. Nr.600, und das Pornografiegesetz, BGBl. Nr.97/1950, unberührt.
 (2) Auf die Veranstaltung von Rundfunk gemäß diesem Bundesgesetz findet die Gewerbeordnung1994, BGBl. Nr.194/1994, keine Anwendung.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (4) Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männliche Form angeführt ist, beziehen sie sich auf Frauen und Männer in gleicher Weise.
-(5) Mit diesem Bundesgesetz werden die Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr.L298 vom 17.Oktober 1989,S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr.L202 vom 30.Juli 1997,S 60, sowie die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr.L166 vom 11.Juni 1998,S 51, umgesetzt.
+(5) Mit diesem Bundesgesetz werden die Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr.L298 vom 17.Oktober 1989,S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr.L202 vom 30.Juli 1997,S 60, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr.L166 vom 11.Juni 1998,S 51, die Richtlinie 2002/19/EG des Europäischen Parlaments und des Rates vom 7.März 2002 über den Zugang zu elektronischen Kommunikationsnetzen und zugehörigen Einrichtungen sowie deren Zusammenschaltung (Zugangsrichtlinie), ABl. Nr.L108 vom 24.April 2002,S 7, die Richtlinie 2002/20/EG des Europäischen Parlaments und des Rates vom 7.März 2002 über die Genehmigung elektronischer Kommunikationsnetze und -dienste (Genehmigungsrichtlinie), ABl. Nr.L108 vom 24.April 2002,S 21, die Richtlinie 2002/21/EG des Europäischen Parlaments und des Rates vom 7.März 2002 über einen gemeinsamen Rechtsrahmen für elektronische Kommunikationsnetze und -dienste (Rahmenrichtlinie), ABl. Nr.L108 vom 24.April 2002,S 33 sowie die Richtlinie 2002/22/EG des Europäischen Parlaments und des Rates vom 7.März 2002 über den Universaldienst und Nutzerrechte bei elektronischen Kommunikationsnetzen und -diensten (Universaldienstrichtlinie), ABl. Nr.L108 vom 24.April 2002,S 51, umgesetzt.
 (6) Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende rechtskräftige Zulassungen gemäß §9 des Bundesgesetzes, mit dem Bestimmungen über den Kabel- und Satellitenrundfunk erlassen werden, BGBl.I Nr.42/1997 in der Fassung BGBl.I Nr.32/2001, bleiben hinsichtlich der Dauer der Zulassung unberührt.
 (7) Die Verpflichtung des Österreichischen Rundfunks gemäß §13 Abs.1 besteht ab dem 1.Jänner 2002. Anträge auf Erteilung einer Zulassung unter Nutzung von Übertragungskapazitäten des Österreichischen Rundfunks im Sinne des §13 können schon vor dem 1.Jänner 2002 gestellt werden.
 
@@ -764,12 +764,13 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40042680","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 69","id":"NOR40054535","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 **In-Kraft-Treten**
 §69. (1) Dieses Bundesgesetz tritt mit 1.August 2001 in Kraft.
 (2) Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Bundesgesetz, mit dem Bestimmungen über den Kabel- und Satellitenrundfunk erlassen werden, BGBl.I Nr.42/1997 in der Fassung BGBl.I Nr.32/2001, außer Kraft.
 (3) §22 samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 tritt mit 1.Juli 2003 in Kraft.
+(4) Die §§1, 2, 5, 6, 9, 10, 11 Abs.1 und 7, 17 Abs.1, 19, 20 Abs.2, 3 und 7, 21 Abs.1 und 6, 23, 24, 25, 26, 27, 27a bis 27c, 28 Abs.1, 31 Abs.1, 34 Abs.2, 36, 42, 43 Abs.1, 44 Abs.2, 47 Abs.4, 49 Abs.13, 55, 61 Abs.1, 62 Abs.2, 63 Abs.1 und 5, 63a, 64 sowie 67 Abs.7, in der Fassung des Bundesgesetzes BGBl.I Nr.97/2004 treten mit 1.August 2004 in Kraft. Gleichzeitig tritt das Bundesgesetz über die Anwendung von Normen für Fernsehsignale (FS-G), BGBl.I Nr.50/2000 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001, außer Kraft. §32 Abs.4 tritt mit 1.Oktober 2004 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40019544","since":"2001-08-01"} -->
