@@ -202,7 +202,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12105638","since":"1991-11-27","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 13","id":"NOR12106106","since":"1992-01-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -214,7 +214,7 @@ Zentralausschüsse
 - 2. beim Bundesministerium für Justiz drei, und zwar je einer für
   - a) die Staatsanwälte,
   - b) die Beamten der Allgemeinen Verwaltung und in handwerklicher Verwendung und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
-  - c) die Bediensteten der Planstellenbereiche Justizanstalten und Bewährungshilfe,
+  - c) die Bediensteten der Justizwache und die anderen Bediensteten des Planstellenbereiches Justizanstalten sowie für die Bediensteten des Planstellenbereiches Bewährungshilfe,
 - 3. beim Bundesministerium für Unterricht und Kunst drei, und zwar je einer für
   - a) die Bundeslehrer an allgemeinbildenden Schulen, Pädagogischen Akademien und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Akademien und Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
@@ -230,7 +230,7 @@ Zentralausschüsse
   - b) die Bediensteten des Bundesamtes für Zivilluftfahrt,
 - 7. beim Bundesministerium für Wissenschaft und Forschung zwei, und zwar je einer für
   - a) die Hochschullehrer (Ordentliche Universitäts- und Hochschulprofessoren, Außerordentliche Universitätsprofessoren, Universitäts- und Hochschulassistenten, Bundeslehrer der Verwendungsgruppe L 1 an Universitäten oder Hochschulen, Vertragslehrer der Entlohnungsgruppe l 1 an Universitäten oder Hochschulen und Vertragsassistenten) und
-  - b) die Bediensteten der Verwaltung,
+  - b) die Bediensteten mit Ausnahme der Hochschullehrer,
 - 8. bei den übrigen Bundesministerien je einer.
 (2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof und beim Obersten Gerichtshof sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, daß dem Dienststellenausschuß auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuß auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer des Ressorts, für die der Zentralausschuß errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
@@ -418,12 +418,12 @@ auf den Vertreter sinngemäß anzuwenden, wenn die Vertretungstätigkeit mindest
 (3) Nach dem Ausscheiden aus der Funktion obliegt die Erteilung der Zustimmung dem ehemaligen Ausschuß und falls dieser nicht mehr besteht, dem Zentralausschuß.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12105643","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 29","id":"NOR12106111","since":"1992-01-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 Finanzielle Bestimmungen
 § 29. (1) Den Organen der Personalvertretung sind erforderlichenfalls bei den Dienststellen entsprechende Räumlichkeiten samt Einrichtungen zur Verfügung zu stellen. Die Kosten der Instandhaltung dieser Räumlichkeiten und ihrer Einrichtung, die Kosten der Beheizung und Beleuchtung dieser Räumlichkeiten, die Kosten für die Kanzleierfordernisse einschließlich des Aufwandes für Telefon und Zustellung, deren die Organe der Personalvertretung zur ordnungsmäßigen Erfüllung ihrer Aufgaben bedürfen, trägt der Bund. Den Zentralausschüssen, zu denen mehr als 1000 Bedienstete wahlberechtigt sind, sind außerdem zur Bewältigung der anfallenden Kanzleiarbeiten ein Bediensteter und Zentralausschüssen, zu denen mehr als 20.000 Bedienstete wahlberechtigt sind, zwei Bedienstete der Verw.Gr. (Entl.Gr.) D (d) oder erforderlichenfalls C (c) zur Verfügung zu stellen.
 (2) Der Bund trägt die Kosten der Inlandsreisen
-- a) der vom Dienst freigestellten Personalvertreter sowie der nicht vom Dienst freigestellten Vorsitzenden der Fach- und Zentralausschüsse, soweit diese Reisen für die Erfüllung ihrer Personalvertretungsaufgaben unbedingt erforderlich sind;
+- a) der vom Dienst freigestellten Personalvertreter sowie der nicht vom Dienst freigestellten Vorsitzenden der Fach- und Zentralausschüsse und der nicht vom Dienst freigestellten Vertreter der Vorsitzenden der Zentralausschüsse, soweit diese Reisen für die Erfüllung ihrer Personalvertretungsaufgaben unbedingt erforderlich sind;
 - b) der nicht vom Dienst freigestellten Personalvertreter, die zur Erfüllung ihrer Personalvertretungsaufgaben an ordnungsgemäß einberufenen Sitzungen der Dienststellen-, Fach- oder Zentralausschüsse teilnehmen;
 - c) der Vorsitzenden der Dienststellenausschüsse zusammengefaßter Dienststellen (§ 4) oder der Vertreter dieser Obmänner sowie der Schriftführer solcher Dienststellenausschüsse zu den einzelnen Dienststellen, soweit diese Reisen für die Erfüllung ihrer Personalvertretungsaufgaben unbedingt erforderlich sind und vom Dienststellenausschuß beschlossen wurden;
 - d) der Mitglieder der Wahlausschüsse, die zur Erfüllung ihrer Aufgaben an ordnungsgemäß einberufenen Sitzungen der Dienststellen-, Fach- oder Zentralwahlausschüsse teilnehmen;
@@ -599,6 +599,14 @@ Schlußbestimmungen
 
 § 44. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit im folgenden nichts anderes bestimmt ist, die Bundesregierung betraut.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, das Bundesministerium für Unterricht, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, das Bundesministerium für Land- und Forstwirtschaft betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161556","since":"1992-01-01"} -->
+
+ARTIKEL 2
+Überleitung von bestehenden Zentralausschüssen
+(Anm.: Zu § 13, BGBl. Nr. 133/1967)
+Der Wirkungsbereich des beim Bundesministerium für Wissenschaft und Forschung bestehenden Zentralausschusses für die Bediensteten der Verwaltung geht auf den Zentralausschuß für die Bediensteten mit Ausnahme der Hochschullehrer und der Wirkungsbereich des beim Bundesministerium für Justiz bestehenden Zentralausschusses für die Bediensteten der Planstellenbereiche Justizanstalten und Bewährungshilfe geht auf den Zentralausschuß für die Bediensteten der Justizwache und die anderen Bediensteten des Planstellenbereiches Justizanstalten sowie für die Bediensteten des Planstellenbereiches Bewährungshilfe über.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161231","since":"1971-08-06"} -->
