@@ -41,7 +41,8 @@ language_status: "official"
 - 2. insoweit Anspruch auf Vergütung der Erdgasabgabe gemäß §3 Abs.2 Erdgasabgabegesetz besteht.
 
 ## Art. 62 § 4
-<!-- {"label":"Art. 62 § 4","id":"NOR12055010","since":"1996-06-01"} -->
+<!-- {"label":"Art. 62 § 4","id":"NOR40018886","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 §4. (1) Dieses Bundesgesetz tritt mit dem Inkrafttreten des Erdgasabgabegesetzes und des Elektrizitätsabgabegesetzes in Kraft.
+§2 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 tritt mit 1.Jänner 2002 in Kraft.
 (2) Mit der Vollziehung ist der Bundesminister für Finanzen betraut.
