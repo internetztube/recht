@@ -482,6 +482,11 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 ________________________
 1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR12054940","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 44a. § 4 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Juni 1996 in Kraft.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 
