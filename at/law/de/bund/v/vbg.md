@@ -782,7 +782,7 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 (5) Abs. 2 Z 1 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten, nicht jedoch auf Beamte, anzuwenden.
 
 ## § 29c
-<!-- {"label":"§ 29c","id":"NOR40001986","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 29c","id":"NOR40019832","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
 § 29c. (1) Die Zeit eines Karenzurlaubes ist, soweit im folgenden nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
@@ -791,11 +791,10 @@ Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
 (4) Die Zeit eines Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
 - 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
 - 2. wenn der Karenzurlaub
-  - a) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
-  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, oder
-  - c) zur Ausbildung des Vertragsbediensteten für seine dienstliche Verwendung
-gewährt worden ist: für alle von Z 2 erfaßten Karenzurlaube insgesamt drei Jahre.
-(5) In den Fällen des Abs. 4 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages.
+  - a) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder zur Ausbildung des Vertragsbediensteten für seine dienstliche Verwendung oder
+  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört,
+gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf Jahre, davon für allfällige von lit. a erfassten Karenzurlaube insgesamt höchstens drei Jahre.
+(5) In den Fällen des Abs. 4 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages. Ein solcher Antrag ist bei sonstiger Unwirksamkeit spätestens ein Jahr nach Beendigung des Karenzurlaubes zu stellen.
 (6) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 4 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 29d
@@ -940,7 +939,7 @@ nicht zu berücksichtigen.
 § 31. Beim Ausscheiden aus dem Dienstverhältnis ist dem Vertragsbediensteten ein schriftliches Zeugnis über die Dauer und die Art seiner Dienstleistung auszustellen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40001989","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 32","id":"NOR40019834","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Kündigung
 § 32. (1) Der Dienstgeber kann ein Dienstverhältnis, das ununterbrochen ein Jahr gedauert hat, nur schriftlich und mit Angabe des Grundes kündigen.
@@ -962,7 +961,7 @@ Kündigung
   - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 bis zu zwei Jahren berücksichtigt werden dürfen;
 - 2. höchstens zwei Jahre
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
-  - b) um Zeiten eines Karenzurlaubes nach § 29c Abs. 4 Z 2 lit. c.
+  - b) um Zeiten eines Karenzurlaubes nach § 29c, der zur Ausbildung des Vertragsbediensteten für seine dienstliche Verwendung gewährt worden ist.
 (4) Der Dienstgeber kann das Dienstverhältnis des Vertragsbediensteten auch wegen einer Änderung des Arbeitsumfanges, der Organisation des Dienstes oder der Arbeitsbedingungen kündigen, wenn eine Weiterbeschäftigung in einer seiner Einstufung entsprechenden Verwendung im Versetzungsbereich seiner Personalstelle nicht möglich ist, es sei denn, die Kündigungsfrist würde in einem Zeitpunkt enden, in dem er das 50. Lebensjahr vollendet und bereits zehn Jahre in diesem Dienstverhältnis zugebracht hat.
 (5) Ein Vertragsbediensteter darf nicht wegen Bedarfsmangels (Abs. 4) gekündigt werden, wenn er im Rahmen seines Dienstverhältnisses
 - 1. mit einer zeitlich begrenzten Funktion oder
@@ -2451,12 +2450,14 @@ gestellt werden.
 nicht auf die dreijährige Verjährungsfrist des § 18a anzurechnen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40010814","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 83","id":"NOR40019881","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Karenzurlaub
+**Karenzurlaub**
 § 83. (1) Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
 (2) Auf Karenzurlaube, die gemäß § 29b in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 29b in dieser Fassung weiterhin anzuwenden.
-(3) § 219 Abs. 5b und 5c BDG 1979 ist auf Vertragslehrer mit der Maßgabe anzuwenden, dass im Fall des Abs. 5c an die Stelle der Bezugnahme auf § 75a Abs. 2 Z 2 BDG 1979 die Bezugnahme auf § 29c Abs. 4 Z 2 tritt.
+(3) § 219 Abs. 5b und 5c BDG 1979 ist auf Vertragslehrer mit der Maßgabe anzuwenden, dass im Fall des Abs. 5c an die Stelle der Bezugnahme auf § 75a Abs. 2 Z 2 lit. a BDG 1979 die Bezugnahme auf § 29c Abs. 4 Z 2 lit. a tritt.
+(4) § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist nicht auf Karenzurlaube anzuwenden, die am Tag des In-Kraft-Tretens des § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren.
+(5) Für Karenzurlaube nach § 29c Abs. 4 Z 2, die am Tag des In-Kraft-Tretens des § 29c Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren, läuft die Frist für eine Antragstellung nach § 29c Abs. 5 bis 30. Juni 2002.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12116855","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -2615,12 +2616,13 @@ Sonderverträge und Teuerungszulage
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40010599","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 96","id":"NOR40019882","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Automationsunterstützte Datenverarbeitung
 § 96. (1) Im Sinne des § 280 BDG 1979 ist der Bundesminister für öffentliche Leistung und Sport ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für öffentliche Leistung und Sport ein Mitwirkungsrecht zukommt.
 (2) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
-(3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+(3) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, nach Vorabinformation der übrigen Zentralstellenleiter aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
+(4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 96a
 <!-- {"label":"§ 96a","id":"NOR40019883","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2649,7 +2651,7 @@ Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40013573","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 100","id":"NOR40019885","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -2762,6 +2764,20 @@ mit 1. Jänner 2001,
   - 3. a) § 22 Abs. 1 und 2, § 29f Abs. 3, § 44a Abs. 2 bis 9, § 44b Abs. 1 und 2, § 44c Abs. 1, § 54e Abs. 1, § 56e Abs. 1, § 58 Abs. 1 und 5 und § 73 Abs. 2 und
   - b) § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 41 Abs. 1, § 44, § 54, § 56, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 74 Abs. 2 und § 95 Abs. 1 bis 2 in der Fassung des Art. 48 Abschnitt 48.2 des in der Einleitung angeführten Bundesgesetzes
 mit 1. Jänner 2002.
+(31) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten in Kraft:
+  - 1. a) § 26 Abs. 2f und, soweit die folgenden Bestimmungen nicht Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach § 26 Abs. 2f vergleichbaren Einrichtung betreffen, § 82 Abs. 10 bis 15 sowie
+  - b) § 26 Abs. 4 Z 1 in der Fassung des Art. 3 Z 7 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Jänner 1994,
+  - 2. a) § 26 Abs. 2 Z 1 lit. a, die Überschriften zu den §§ 54e und 56e sowie § 54a Abs. 1, § 54e Abs. 1, § 56a Abs. 1, § 56e Abs. 1 und, soweit die folgenden Bestimmungen Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach § 26 Abs. 2f vergleichbaren Einrichtung betreffen, § 82 Abs. 10 bis 15 sowie
+  - b) das Inhaltsverzeichnis in der Fassung des Art. 3 Z 2 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Jänner 1999,
+- 3. § 95 Abs. 3 und § 96a mit 1. Jänner 2001,
+- 4. § 45 Abs. 3 mit 1. September 2001,
+  - 5. a) § 15 Abs. 2, § 26 Abs. 2 Z 4 und Abs. 6, Abschnitt IIa (§§ 49a bis 49v), § 51 Abs. 6, § 52 Abs. 7 bis 10, § 52a Abs. 5 bis 7, § 52b Abs. 2, § 54c Abs. 2, § 55 Abs. 2, § 56c Abs. 2, § 57 Abs. 8 und § 78a Abs. 1 und 4 sowie
+  - b) das Inhaltsverzeichnis in der Fassung des Art. 3 Z 1 des in der Einleitung angeführten Bundesgesetzes und
+  - c) § 26 Abs. 4 Z 1 in der Fassung des Art. 3 Z 8 des in der Einleitung angeführten Bundesgesetzes
+mit 30. September 2001,
+- 6. § 49h Abs. 5 und § 49o Abs. 2 zweiter Satz in der Fassung des Art. 3 Z 15 und 16 des in der Einleitung angeführten Bundesgesetzes mit 1. Jänner 2002.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
