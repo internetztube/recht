@@ -359,32 +359,34 @@ stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stift
 (2) Unbeschadet der im § 12 Abs. 2 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß die Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes oder anderer österreichischer Rechtsvorschriften ausgeschlossen hätten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12099234","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 23","id":"NOR12113998","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 23. (1) § 15 Abs. 1a und Abs. 2 dritter Satz ist nicht anzuwenden.
 (2) Soweit in dienst- und besoldungsrechtlichen Vorschriften nicht anderes bestimmt ist, bescheidmäßig nicht anderes verfügt oder vertraglich nicht anderes vereinbart worden ist, bleibt die Zeit eines Karenzurlaubes gemäß § 15 Abs. 1 bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht. § 15 Abs. 2 letzter Satz findet Anwendung.
-(3) § 15c ist auf Richter, auf Ordentliche Universitäts(Hochschul)professoren, auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, auf Klassenlehrer und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
-(4) § 15c Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984) und Land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) nicht anzuwenden. Die übrigen Bestimmungen des § 15c sind auf diese Beamten mit folgenden Abweichungen anzuwenden:
-- 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß der halben regelmäßigen Wochendienstzeit (Lehrverpflichtung) zulässig.
-- 2. Eine Teilzeitbeschäftigung darf von der Dienstbehörde nur dann abgelehnt werden, wenn der Beamte infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
-- 3. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
-- 4. Im § 15c Abs. 10 ist die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 ergeben.
-- 5. Bei der stundenmäßigen Festlegung der Zeiträume, in denen der Beamte Dienst zu versehen hat, ist auf die persönlichen Verhältnisse des Beamten, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, soweit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
-- 6. Die Dienstbehörde kann auf Antrag des Beamten die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
-  - a) der Grund für die Teilzeitbeschäftigung weggefallen ist,
-  - b) das Ausschöpfen der ursprünglich verfügten Dauer der Teilzeitbeschäftigung für den Beamten eine Härte bedeuten würde und
-  - c) keine wichtigen dienstlichen Interessen entgegenstehen.
-- 7. Auf Landeslehrer, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 44c Abs. 2 LDG 1984 anzuwenden.
-(5) Lassen bei den im Abs. 4 angeführten Beamten die besonderen Umstände des Dienstes eine genaue Einhaltung der halben Wochendienstzeit (Lehrverpflichtung) nicht zu, so kann sie soweit überschritten werden, als es nötig ist, um ihre Unterschreitung zu vermeiden. Ansonsten kann ein im Abs. 4 angeführter Beamter über das Ausmaß seiner Teilzeitbeschäftigung hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrern ist ein solcher Freizeitausgleich unzulässig.
-(5a) § 15c Abs. 1, 7 und 10 letzter Satz ist auf Richteramtsanwärter und Richter nicht anzuwenden. Die übrigen Bestimmungen des § 15c sind auf Richteramtsanwärter und Richter mit folgenden Abweichungen anzuwenden:
+(3) § 15c ist auf Ordentliche Universitäts(Hochschul)professorinnen, auf Lehrerinnen, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamtinnen des Schulaufsichtsdienstes nicht anzuwenden.
+(4) § 15c Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 LLDG 1985) und Klassenlehrerinnen nicht anzuwenden. Die übrigen Bestimmungen des § 15c sind auf diese Beamtinnen mit folgenden Abweichungen anzuwenden:
+- 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß einer Herabsetzung bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung) zulässig.
+- 2. Das Ausmaß der Herabsetzung ist so festzulegen, daß die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung) ein ganzzahliges Stundenausmaß (bei Lehrerinnen ganze Unterrichtsstunden) umfaßt. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung)
+  - a) darf nicht unter der Hälfte der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung) und
+  - b) muß unter der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung)
+liegen.
+- 3. Eine Teilzeitbeschäftigung darf von der Dienstbehörde nur dann abgelehnt werden, wenn die Beamtin infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
+- 4. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
+- 5. Im § 15c Abs. 10 ist die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 ergeben.
+- 6. Bei der stundenmäßigen Festlegung der Zeiträume, in denen die Beamtin Dienst zu versehen hat, ist auf die persönlichen Verhältnisse der Beamtin, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, soweit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
+- 7. Die Dienstbehörde kann auf Antrag der Beamtin eine Änderung des Ausmaßes oder die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
+  - a) der Grund für die Teilzeitbeschäftigung weggefallen ist und
+  - b) keine wichtigen dienstlichen Interessen entgegenstehen.
+- 8. Auf Landeslehrerinnen, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 44c Abs. 3 LDG 1984 anzuwenden.
+(5) Lassen bei den in Abs. 4 angeführten Beamtinnen die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrerinnen an Unterrichtsstunden) nicht zu, so ist es soweit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
+(6) Eine im Abs. 4 angeführte Beamtin kann über die für sie maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrerinnen ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrerinnen nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
+(7) § 15c Abs. 1, 7 und 10 letzter Satz ist auf Richteramtsanwärterinnen und Richterinnen nicht anzuwenden. Die übrigen Bestimmungen des § 15c sind auf Richteramtsanwärterinnen und Richterinnen mit folgenden Abweichungen anzuwenden:
 - 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes auf die Hälfte zu verstehen.
-- 2. Der Anspruch auf Teilauslastung besteht auch dann, wenn während des ersten Lebensjahres des Kindes an Stelle eines Karenzurlaubes eine Herabsetzung der Auslastung nach § 76a RDG, BGBl. Nr. 305/1961, in Anspruch genommen wurde.
-- 3. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
+- 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
 RDG.
-(6) § 15c ist auf die übrigen von Abs. 3, 4 und 5a nicht erfaßten Bediensteten mit der Maßgabe anzuwenden, daß
-- 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn der Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
+(8) § 15c ist auf die übrigen von den Abs. 3, 4 und 7 nicht erfaßten Bediensteten mit der Maßgabe anzuwenden, daß
+- 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn die Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
 - 2. im § 15c Abs. 10 die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden ist, die sich aus den §§ 20 bis 22 ergeben.
-(7) Ansprüche nach § 15c haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Für Kinder, die in der Zeit zwischen 30. Juni 1990 und 1. Juli 1991 geboren worden sind, kann der Beamte den Antrag auf Teilzeitbeschäftigung auch nach Ablauf der im § 15c Abs. 6 angeführten Frist stellen. Richter und Richteramtsanwärter können den Antrag auf Teilzeitbeschäftigung für Kinder, die zwischen 30. Juni 1991 und 1. Juli 1992 geboren worden sind, auch nach Ablauf der im § 15c Abs. 6 angeführten Frist stellen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12110940","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
@@ -489,7 +491,7 @@ Sonderbestimmungen für Heimarbeiterinnen
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12113616","since":"1997-01-11","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 40","id":"NOR12113999","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -503,3 +505,4 @@ Sonderbestimmungen für Heimarbeiterinnen
 § 102 Abs. 3 ASchG ist anzuwenden.
 (5) Abweichend von Abs. 4 treten die §§ 2a und 2b für Dienststellen des Bundes, die dem Bundesbediensteten-Schutzgesetz unterliegen, in Kraft, sobald Regelungen über die Ermittlung und Beurteilung von Gefahren im Bundesbediensteten-Schutzgesetz in Kraft treten.
 (6) Mit Ablauf des 30. Juni 1995 treten die §§ 5 Abs. 5, 29, 30, 33 und 34 außer Kraft.
+(7) § 23 Abs. 3 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
