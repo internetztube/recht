@@ -308,6 +308,19 @@ Dienstalterszulage
 - 2. in den Verwendungsgruppen C, D und E nach zwei Jahren, die er in der höchsten Gehaltsstufe verbracht hat, eine für die Bemessung des Ruhegenusses anrechenbare Dienstalterszulage im Ausmaß eines Vorrückungsbetrages seiner Dienstklasse; die Dienstalterszulage erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das Ausmaß von zweieinhalb Vorrückungsbeträgen seiner Dienstklasse.
 Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR12099667","since":"1982-07-01","amended_by":"BGBl. Nr. 565/1981"} -->
+
+Verwendungszulage, Verwendungsabgeltung
+§ 30a. (1) Dem Beamten gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd
+- 1. in erheblichem Ausmaß Dienste verrichtet, die einer höheren Verwendungsgruppe zuzuordnen sind,
+- 2. einen Dienst verrichtet, der regelmäßig nur von Beamten einer höheren Dienstklasse erwartet werden kann, oder
+- 3. ein besonderes Maß an Verantwortung für die Führung der Geschäfte der Allgemeinen Verwaltung zu tragen hat und diese Verantwortung über dem Ausmaß an Verantwortung liegt, das Beamte in gleicher dienst- und besoldungsrechtlicher Stellung tragen.
+(2) Die Verwendungszulage ist mit Vorrückungsbeträgen oder halben Vorrückungsbeträgen der Dienstklasse und Verwendungsgruppe zu bemessen, der der Beamte angehört; sie darf in den Fällen des Abs. 1 Z 1 und 2 je drei Vorrückungsbeträge und im Falle des Abs. 1 Z 3 vier Vorrückungsbeträge nicht übersteigen. In der Dienstklasse III der Verwendungsgruppe A sind für die Ermittlung der Vorrückungsbeträge auch die für die Verwendungsgruppe A im Wege der Zeitvorrückung erreichbaren Gehaltsstufen der Dienstklasse IV zu berücksichtigen. Die Verwendungszulage nach Abs. 1 Z 3 kann auch in Hundertsätzen des Gehaltes der Gehaltsstufe 2 der Dienstklasse V bemessen werden, wenn dies im Hinblick auf den Grad der höheren Verantwortung erforderlich ist; sie darf in diesem Fall 50 vH dieses Gehaltes nicht übersteigen. Innerhalb dieser Grenzen ist die Verwendungszulage nach Abs. 1 Z 1 und 2 nach der Höherwertigkeit der Leistung, die Verwendungszulage nach Abs. 1 Z 3 nach dem Grad der höheren Verantwortung und unter entsprechender Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Durch die Verwendungszulage nach Abs. 1 Z 3 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten.
+(4) Die Verwendungszulage ist neu zu bemessen, wenn der Beamte befördert, überstellt oder auf einen anderen Arbeitsplatz versetzt wird.
+(5) Leistet der Beamte die im Abs. 1 erwähnten Dienste nicht dauernd, aber mindestens während eines Kalendermonates, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung, für deren Bemessung die Bestimmungen des Abs. 2 maßgebend sind. Abs. 3 ist sinngemäß anzuwenden.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12098077","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
 
