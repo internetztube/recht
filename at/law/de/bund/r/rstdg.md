@@ -598,12 +598,6 @@ Urlaubsantrittes
 Dienstleistung bei Bundesministerien.
 § 78. Die Zuteilung des Richters zu einem Bundesministerium oder zu einem unmittelbar einem Bundesministerium angegliederten Amt ist nur zulässig, wenn er während der letzten fünf Jahre mindestens sehr gut qualifiziert war.
 
-## § 81
-<!-- {"label":"§ 81","id":"NOR12094642","since":"1979-07-01"} -->
-
-Diensttausch.
-§ 81. (Anm.: Aufgehoben durch Art. III Z 16 BG, BGBl. Nr. 136/1979)
-
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12094645","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
 
