@@ -312,17 +312,45 @@ language_status: "official"
 § 137a. Dritte dürfen in die elterlichen Rechte nur insoweit eingreifen, als ihnen dies durch die Eltern selbst, unmittelbar auf Grund des Gesetzes oder durch eine behördliche Verfügung gestattet ist.
 
 ## § 137b
-<!-- {"label":"§ 137b","id":"NOR12019280","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+<!-- {"label":"§ 137b","id":"NOR40052752","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Mutterschaft
+**Abstammung des Kindes von Mutter und Vater**
 § 137b. Mutter ist die Frau, die das Kind geboren hat.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40013298","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 138","id":"NOR40052753","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Vermutung der Ehelichkeit
-§ 138. (1) Wird ein Kind nach der Eheschließung und vor Scheidung, Aufhebung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, dass es ehelich ist. Gleiches gilt, wenn das Kind vor Ablauf des 300. Tages nach dem Tod des Ehemannes der Mutter geboren wird. Diese Vermutung kann, vorbehaltlich des § 163e, nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, dass das Kind nicht vom Ehemann der Mutter abstammt.
-(2) Träfe die Vermutung des Abs. 1 auch auf einen Mann zu, mit dem die Mutter nach Eingehung, Auflösung oder Nichtigerklärung ihrer Ehe eine weitere Ehe geschlossen hat, so gilt sie nur für diesen Mann. Wird die diesbezügliche Abstammung des Kindes mit Erfolg bestritten, so gilt die Vermutung mit dem Eintritt der Rechtskraft der Entscheidung für den ersten Ehemann; frühestens mit diesem Zeitpunkt beginnt für ihn die Frist zur Bestreitung der Ehelichkeit.
+§ 138. (1) Vater des Kindes ist der Mann,
+- 1. der mit der Mutter im Zeitpunkt der Geburt des Kindes verheiratet ist oder als Ehemann der Mutter nicht früher als 300 Tage vor der Geburt des Kindes verstorben ist oder
+- 2. der die Vaterschaft anerkannt hat oder
+- 3. dessen Vaterschaft gerichtlich festgestellt ist.
+(2) Würden nach Abs. 1 Z 1 mehrere Männer als Vater in Betracht kommen, so ist derjenige von ihnen Vater, der mit der Mutter zuletzt die Ehe geschlossen hat.
+
+## § 138a
+<!-- {"label":"§ 138a","id":"NOR40052754","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+
+§ 138a. (1) Die nach diesem Gesetzbuch begründete Abstammung und deren Änderung sowie die Feststellung der Nichtabstammung wirken gegenüber jedermann.
+(2) Nach dem Tod der betroffenen Person können die Feststellung der Abstammung, deren Änderung oder die Feststellung der Nichtabstammung von den Rechtsnachfolgern oder gegen diese begehrt werden.
+
+## § 138b
+<!-- {"label":"§ 138b","id":"NOR40052755","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+
+§ 138b. (1) Einsichts- und urteilsfähige Personen können, wenn sie nicht eigenberechtigt sind, in Angelegenheiten ihrer Abstammung und der Abstammung von ihnen rechtswirksam handeln, sofern ihr gesetzlicher Vertreter zustimmt. Handelt in einem solchen Fall der gesetzliche Vertreter, so bedarf er der Einwilligung der einsichts- und urteilsfähigen Person. Im Zweifel wird das Vorliegen der Einsichts- und Urteilsfähigkeit bei mündigen Minderjährigen vermutet.
+(2) Der gesetzliche Vertreter hat sich vom Wohl des Vertretenen leiten zu lassen. Seine Vertretungshandlungen in Angelegenheiten der Abstammung bedürfen nicht der Genehmigung des Gerichtes.
+
+## § 138c
+<!-- {"label":"§ 138c","id":"NOR40052756","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+
+**Ehelichkeit**
+§ 138c. (1) Ehelich ist ein Kind, das während der Ehe der Mutter mit seinem Vater oder, wenn die Ehe durch den Tod des Ehemanns aufgelöst wurde, innerhalb von 300 Tagen danach geboren wird; sonst ist das Kind unehelich.
+(2) Wird die Ehe der Eltern für nichtig erklärt, so bleibt das Kind ehelich.
+
+## § 138d
+<!-- {"label":"§ 138d","id":"NOR40052757","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+
+§ 138d. (1) Wird ein Kind innerhalb von 300 Tagen nach Scheidung oder Aufhebung oder Nichtigerklärung der Ehe geboren, so wird es ehelich, wenn der frühere Ehemann der Mutter die Vaterschaft anerkennt (§§ 163c und 163e) oder durch das Gericht als Vater festgestellt wird (§§ 163 und 163b).
+(2) Wird ein Kind nach Ablauf von 300 Tagen nach Auflösung oder Nichtigerklärung der Ehe geboren, so hat das Gericht auf Antrag des Kindes oder des früheren Ehemanns der Mutter die Abstammung von diesem und die Ehelichkeit des Kindes festzustellen, wenn bewiesen ist, dass das Kind während der Ehe vom Ehemann der Mutter oder durch eine medizinisch unterstützte Fortpflanzung mit dem Samen des Ehemanns oder, sofern der Ehemann dem in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, mit dem Samen eines Dritten gezeugt wurde.
+(3) Für Kinder, die nach den vorstehenden Absätzen die Rechtsstellung eines ehelichen Kindes erlangen, gelten der § 161 Abs. 2 und 3 sowie die §§ 162a bis 162d entsprechend. Hinsichtlich der Obsorge gilt § 166 erster Satz entsprechend, doch können die Eltern dem Gericht eine Vereinbarung über die Betrauung mit der Obsorge nach § 177 vorlegen; § 177a Abs. 2 gilt entsprechend.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR12037935","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
@@ -476,32 +504,33 @@ Vermutung der Ehelichkeit
 
 § 154b. Soweit einem Kind infolge merkbar verzögerter Entwicklung, einer psychischen Krankheit oder einer geistigen Behinderung die für eine einzelne oder einen Kreis von Angelegenheiten erforderliche Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit fehlt, hat das Gericht dies von Amts wegen oder auf Antrag einer Person, die ganz oder zum Teil mit der Obsorge betraut ist, auszusprechen. Dieser Ausspruch wirkt, sofern er nicht vom Gericht widerrufen oder befristet wurde, längstens bis zur Volljährigkeit des Kindes.
 
-## § 155
-<!-- {"label":"§ 155","id":"NOR40013318","since":"2001-07-01"} -->
+## § 156
+<!-- {"label":"§ 156","id":"NOR40052758","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Vermutung der Unehelichkeit
-§ 155. Wird ein Kind nach Scheidung, Aufhebung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, dass es unehelich ist; Gleiches gilt, wenn das Kind nach Ablauf des
-300. Tages nach dem Tod des Ehemannes der Mutter geboren wird. Diese Vermutung kann nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, daß das Kind vom früheren Ehemann der Mutter abstammt; hiefür ist zu beweisen, daß während der Ehe das Kind vom Ehemann gezeugt oder die Schwangerschaft mit dem Samen des Ehemanns oder, sofern der Ehemann in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, mit dem Samen eines Dritten durch eine medizinisch unterstützte Fortpflanzung herbeigeführt worden ist.
+**Feststellung der Nichtabstammung vom Ehemann der Mutter**
+§ 156. (1) Stammt ein Kind, das während der Ehe der Mutter oder vor Ablauf von 300 Tagen nach dem Tod des Ehemanns der Mutter geboren worden ist, nicht von diesem ab, so hat das Gericht dies auf Antrag festzustellen.
+(2) Der Antrag kann vom Kind gegen den Mann und von diesem gegen das Kind gestellt werden.
 
-## § 156a
-<!-- {"label":"§ 156a","id":"NOR12019281","since":"1992-07-01"} -->
+## § 157
+<!-- {"label":"§ 157","id":"NOR40052759","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 156a. Hat der Ehemann der Mutter einer medizinisch unterstützten Fortpflanzung mit dem Samen eines Dritten in Form eines gerichtlichen Protokolls oder Notariatsakts zugestimmt, so kann die Ehelichkeit des mit dem Samen des Dritten gezeugten Kindes nicht bestritten werden.
+§ 157. Hat der Ehemann der Mutter einer medizinisch unterstützten Fortpflanzung mit dem Samen eines Dritten in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt, so kann nicht die Feststellung begehrt werden, dass das mit dem Samen des Dritten gezeugte Kind nicht vom Ehemann der Mutter abstammt.
 
-## § 159
-<!-- {"label":"§ 159","id":"NOR40044477","since":"2004-07-01"} -->
+## § 158
+<!-- {"label":"§ 158","id":"NOR40052760","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
-(2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Pflegschaftsgericht.
+§ 158. (1) Ein Antrag auf Feststellung, dass das Kind nicht vom Ehemann der Mutter abstammt, kann binnen zwei Jahren ab Kenntnis der hiefür sprechenden Umstände gestellt werden. Diese Frist beginnt frühestens mit der Geburt des Kindes, im Fall einer Änderung der Abstammung frühestens mit der Wirksamkeit der Änderung. Ein Antrag ist nicht zulässig, solange die Abstammung des Kindes von einem anderen Mann feststeht.
+(2) Der Lauf der Frist ist gehemmt, solange die antragsberechtigte Person nicht eigenberechtigt ist oder innerhalb des letzten Jahres der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis an der Antragstellung gehindert ist.
+(3) Später als 30 Jahre nach der Geburt des Kindes oder nach einer Änderung der Abstammung kann nur das Kind die Feststellung der Nichtabstammung begehren.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12017859","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+<!-- {"label":"§ 161","id":"NOR40052761","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Legitimation der unehelichen Kinder
-b) durch die nachfolgene Ehe
-§ 161. (1) Ist die Vaterschaft zum Kind festgestellt (§ 163b) und schließen Vater und Mutter des Kindes die Ehe, so wird das Kind zum Zeitpunkt der Eheschließung seiner Eltern ehelich.
+**Legitimation der unehelichen Kinder**
+**b) durch die nachfolgende Ehe**
+§ 161. (1) Ist die Vaterschaft zum Kind festgestellt und schließen Vater und Mutter des Kindes die Ehe, so wird das Kind zum Zeitpunkt der Eheschließung seiner Eltern ehelich.
 (2) Wird die Vaterschaft nach der Eheschließung festgestellt, so bleiben die vor der Feststellung für das Kind gesetzten Vertretungshandlungen unberührt.
-(3) Die Wirkungen der Legitimation treten nur auf Grund einer gerichtlichen Entscheidung außer Kraft, die in einem für die Beseitigung der Feststellung der Vaterschaft vorgesehenen Verfahren ergeht.
+(3) Die Wirkungen der Legitimation treten nur auf Grund eines Anerkenntnisses nach § 163e Abs. 2 oder einer gerichtlichen Entscheidung außer Kraft, die in einem für die Beseitigung der Feststellung der Abstammung vorgesehenen Verfahren ergeht.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
@@ -534,13 +563,13 @@ b) durch die nachfolgene Ehe
 (2) Eine Zustimmung ist unwirksam, wenn sie dem Standesbeamten später als drei Jahre nach der Verständigung des Zustimmungsberechtigten vom Eintritt der Legitimation durch den Standesbeamten zugekommen ist.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR40013320","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 163","id":"NOR40052762","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-**Vaterschaft zu einem unehelichen Kinde**
-§163. (1) Hat ein Mann der Mutter eines unehelichen Kindes innerhalb eines Zeitraums von nicht mehr als 300 und nicht weniger als 180 Tagen vor der Entbindung beigewohnt, so wird vermutet, daß er das Kind gezeugt hat. Ist an der Mutter eine medizinisch unterstützte Fortpflanzung innerhalb dieses Zeitraums durchgeführt worden, so wird vermutet, daß der Mann dessen Samen verwendet worden ist, der Vater des Kindes ist.
-(2) Der Mann, auf den eine Vermutung nach Abs.1 zutrifft, kann sie durch den Beweis einer solchen Unwahrscheinlichkeit der Vaterschaft entkräften, die unter Würdigung aller Umstände gegen die Annahme spricht, daß er das Kind gezeugt hat; weiters durch den Beweis, daß seine Vaterschaft unwahrscheinlicher als die eines anderen Mannes ist, für den eine Vermutung nach Abs.1 gleichfalls gilt.
-(3) Ist an der Mutter eine medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten durchgeführt worden, so wird vermutet, daß der Mann, der dieser medizinisch unterstützten Fortpflanzung in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, der Vater des Kindes ist, es sei denn, er weist nach, daß das Kind nicht durch diese medizinisch unterstützte Fortpflanzung gezeugt worden ist.
-(4) Ein Dritter, dessen Samen für eine medizinisch unterstützte Fortpflanzung verwendet wird, kann nicht als Vater des mit seinem Samen gezeugten Kindes festgestellt werden.
+**Feststellung der Vaterschaft**
+§ 163. (1) Als Vater hat das Gericht den Mann festzustellen, von dem das Kind abstammt. Der Antrag kann vom Kind gegen den Mann oder von diesem gegen das Kind gestellt werden.
+(2) Auf Antrag des Kindes kann der Mann als Vater festgestellt werden, welcher der Mutter innerhalb von nicht mehr als 300 und nicht weniger als 180 Tagen vor der Geburt beigewohnt hat oder mit dessen Samen an der Mutter in diesem Zeitraum eine medizinisch unterstützte Fortpflanzung durchgeführt worden ist, es sei denn, er weist nach, dass das Kind nicht von ihm abstammt. Eine solche Feststellung ist nach Ablauf von zwei Jahren nach dem Tod des Mannes nicht mehr möglich, es sei denn, das Kind weist nach, dass ihm der Beweis nach Abs. 1 aus Gründen auf Seiten des Mannes nicht gelingt.
+(3) Ist an der Mutter innerhalb der im Abs. 2 genannten Frist eine medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten durchgeführt worden, so ist als Vater der Mann festzustellen, der dieser medizinisch unterstützten Fortpflanzung in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, es sei denn, er weist nach, dass das Kind nicht durch diese medizinisch unterstützte Fortpflanzung gezeugt worden ist.
+(4) Ein Dritter, dessen Samen für eine medizinisch unterstützte Fortpflanzung verwendet wird, kann nicht als Vater des mit seinem Samen gezeugten Kindes festgestellt werden. Dritter ist, wer seinen Samen einer für medizinisch unterstützte Fortpflanzungen zugelassenen Krankenanstalt mit dem Willen überlässt, nicht selbst als Vater eines mit diesem Samen gezeugten Kindes festgestellt zu werden.
 
 ## § 163a
 <!-- {"label":"§ 163a","id":"NOR12017866","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -549,58 +578,43 @@ b) durch die nachfolgene Ehe
 (2) Der Jugendwohlfahrtsträger hat die Mutter darauf aufmerksam zu machen, welche Folgen es hat, wenn die Vaterschaft nicht festgestellt wird.
 
 ## § 163b
-<!-- {"label":"§ 163b","id":"NOR12017867","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 163b","id":"NOR40052764","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 163b. Die Vaterschaft wird durch Urteil oder durch Anerkenntnis festgestellt. Die Feststellung der Vaterschaft wirkt gegenüber jedermann.
+§ 163b. Das Kind kann die Feststellung seiner Abstammung auch beantragen, wenn die Vaterschaft eines anderen Mannes bereits feststeht. In einem solchen Fall hat die Feststellung der Abstammung die vom Gericht auszusprechende Wirkung, dass das Kind nicht vom anderen Mann abstammt.
 
 ## § 163c
-<!-- {"label":"§ 163c","id":"NOR40013321","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 163c","id":"NOR40052765","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
 § 163c. (1) Die Vaterschaft wird durch persönliche Erklärung in inländischer öffentlicher oder öffentlich-beglaubigter Urkunde anerkannt. Das Anerkenntnis wirkt ab dem Zeitpunkt der Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift dem Standesbeamten zukommt.
 (2) Das Anerkenntnis soll eine genaue Bezeichnung des Anerkennenden, der Mutter und des Kindes, sofern es bereits geboren ist, enthalten.
-(3) Handlungsunfähige können die Vaterschaft nicht anerkennen. Der beschränkt handlungsfähige Anerkennende hat sein Anerkenntnis selbst zu erklären; es bedarf der Einwilligung seines gesetzlichen Vertreters. Für diese Einwilligung gilt Abs. 1 entsprechend.
+(3) Für Zustimmungen zum Anerkenntnis gelten die Abs. 1 und 2 entsprechend.
 
 ## § 163d
-<!-- {"label":"§ 163d","id":"NOR12017869","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 163d","id":"NOR40052766","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 163d. (1) Die Mutter oder das Kind können gegen das Anerkenntnis bei Gericht Widerspruch erheben. Der Widerspruch gegen das Anerkenntnis kann nur innerhalb eines Jahres ab Kenntnis erhoben werden.
-(2) Die beschränkt handlungsfähige Mutter hat den Widerspruch selbst zu erklären; er bedarf der Einwilligung ihres gesetzlichen Vertreters. Der Widerspruch des gesetzlichen Vertreters des bereits mündigen Kindes bedarf dessen Zustimmung.
+§ 163d. (1) Das Kind oder die Mutter, sofern sie einsichts- und urteilsfähig sowie am Leben ist, können gegen das Anerkenntnis innerhalb von zwei Jahren ab Kenntnis von dessen Rechtswirksamkeit bei Gericht Widerspruch erheben.
+(2) Der Lauf der Frist ist gehemmt, solange die zum Widerspruch berechtigte Person nicht eigenberechtigt ist oder innerhalb des letzten Jahres der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis am Widerspruch gehindert ist.
 
 ## § 163e
-<!-- {"label":"§ 163e","id":"NOR40013323","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 163e","id":"NOR40052767","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
 § 163e. (1) Steht zum Zeitpunkt der Anerkennung bereits die Vaterschaft eines anderen Mannes fest, so wird das Anerkenntnis erst rechtswirksam, sobald mit allgemein verbindlicher Wirkung festgestellt ist, dass der andere Mann nicht der Vater des betreffenden Kindes ist.
-(2) Ein zu einem Zeitpunkt, zu dem die Vaterschaft eines anderen Mannes feststand, abgegebenes Vaterschaftsanerkenntnis wird jedoch rechtswirksam, wenn die Mutter den Anerkennenden als Vater bezeichnet und das Kind dem Anerkenntnis zustimmt. Das Anerkenntnis wirkt ab dem Zeitpunkt seiner Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift sowie die Urkunden über die Bezeichnung des Anerkennenden als Vater und die Zustimmung zum Anerkenntnis dem Standesbeamten zukommen.
-(3) Der Mann, der als Vater feststand, kann gegen das Anerkenntnis bei Gericht Widerspruch erheben. § 163d gilt sinngemäß.
-(4) Für minderjährige Kinder hat der Jugendwohlfahrtsträger die Zustimmung als gesetzlicher Vertreter zu erklären; er hat hiebei soweit wie möglich den Willen des Minderjährigen zu berücksichtigen.
+(2) Ein zu einem Zeitpunkt, zu dem die Abstammung des Kindes von einem anderen Mann feststand, abgegebenes Vaterschaftsanerkenntnis wird jedoch rechtswirksam, wenn in öffentlicher oder öffentlich beglaubigter Urkunde das Kind dem Anerkenntnis zustimmt. Ist das Kind nicht eigenberechtigt, so wird das Anerkenntnis überdies nur rechtswirksam, wenn die einsichts- und urteilsfähige Mutter selbst den Anerkennenden in der genannten Form als Vater bezeichnet. Das Anerkenntnis wirkt ab dem Zeitpunkt seiner Erklärung, sofern die über diese Erklärung sowie über die Zustimmung zum Anerkenntnis und, falls erforderlich, über die Bezeichnung des Anerkennenden als Vater errichteten Urkunden oder ihre öffentlich-beglaubigten Abschriften dem Standesbeamten zukommen.
+(3) Der Mann, der als Vater feststand, oder die Mutter, sofern sie einsichts- und urteilsfähig sowie am Leben ist und nicht nach Abs. 2 den Anerkennenden als Vater bezeichnet hat, kann gegen das Anerkenntnis bei Gericht Widerspruch erheben. § 163d gilt entsprechend.
+(4) Für die Zustimmung des minderjährigen Kindes ist der Jugendwohlfahrtsträger gesetzlicher Vertreter des Kindes.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40013324","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 164","id":"NOR40052768","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 164. Das Gericht hat die Rechtsunwirksamkeit des Anerkenntnisses im Verfahren außer Streitsachen festzustellen, wenn gegen das Anerkenntnis Widerspruch erhoben wurde, das Anerkenntnis den Formvorschriften nicht entspricht, zu unbestimmt ist, ein Geschäftsunfähiger die Vaterschaft anerkannt hat oder ein beschränkt Geschäftsfähiger die Vaterschaft ohne Zustimmung seines gesetzlichen Vertreters anerkannt hat, es sei denn, diese Zustimmung ist nachträglich erklärt worden oder der Anerkennende hat nach Erlangung der Eigenberechtigung das Anerkenntnis gebilligt.
-
-## § 164a
-<!-- {"label":"§ 164a","id":"NOR12017871","since":"1989-07-01"} -->
-
-§ 164a. Die in den §§ 163c bis 164 angeführten Einwilligungen und Vertretungshandlungen des gesetzlichen Vertreters bedürfen keiner gerichtlichen Genehmigung.
-
-## § 164b
-<!-- {"label":"§ 164b","id":"NOR12017872","since":"1989-07-01"} -->
-
-§ 164b. Die Rechtsunwirksamkeit des Anerkenntnisses ist auf Klage des Anerkennenden gegen das Kind festzustellen, wenn der Anerkennende beweist, daß sein Anerkenntnis durch List, ungerechte und gegründete Furcht oder Irrtum darüber veranlaßt worden ist, daß er der Mutter innerhalb der gesetzlichen Empfängniszeit beigewohnt hat, oder daß solche Umstände vorliegen, die die Vermutung seiner Vaterschaft entkräften und die er zur Zeit der Anerkennung nicht gekannt hat. Die Klage kann nur binnen Jahresfrist nach Entdeckung der Täuschung, des Irrtums oder der genannten Umstände oder nach Wegfall der Zwangslage erhoben werden.
-
-## § 164c
-<!-- {"label":"§ 164c","id":"NOR12017873","since":"1989-07-01"} -->
-
-§164c. Das Recht zur Klage auf Feststellung der Vaterschaft steht zu
-- 1. dem unehelichen Kinde gegen den mutmaßlichen Vater;
-- 2. dem Mann, dessen Anerkenntnis wegen eines Widerspruchs unwirksam geworden ist, gegen das Kind;
-- 3. dem Staatsanwalt im öffentlichen Interesse oder im Interesse des Kindes oder seiner Nachkommenschaft, wenn zwar bereits ein Anerkenntnis vorliegt, aber begründete Bedenken gegen die Vaterschaft des Anerkennenden bestehen, gegen den mutmaßlichen Vater; mit dem Eintritt der Rechtskraft des Urteiles, mit dem die Vaterschaft festgestellt wird, wird das Anerkenntnis rechtsunwirksam.
-
-## § 164d
-<!-- {"label":"§ 164d","id":"NOR12019273","since":"1989-07-01"} -->
-
-§ 164d. Die in den §§ 163c bis 164c angeführten Rechtshandlungen können auch von den Rechtsnachfolgern der genannten Personen oder gegen diese gesetzt werden.
+§ 164. (1) Das Gericht hat das Anerkenntnis für rechtsunwirksam zu erklären
+- 1. von Amts wegen, wenn
+  - a) das Anerkenntnis oder - im Fall des § 163e Abs. 2 - die Zustimmung des Kindes oder die Bezeichnung des Anerkennenden als Vater durch die Mutter nicht den Formvorschriften entspricht oder
+  - b) es auf Seiten des Anerkennenden oder - im Fall des § 163e Abs. 2 - des Kindes oder der Mutter an der Einsichts- und Urteilsfähigkeit oder - beim Anerkennenden oder beim Kind - an der gesetzlichen Vertretung gemangelt hat, es sei denn, der Mangel der gesetzlichen Vertretung ist nachträglich behoben worden oder der Anerkennende hat nach Erreichung der Eigenberechtigung das Anerkenntnis gebilligt;
+- 2. aufgrund eines Widerspruchs, es sei denn, es ist erwiesen, dass das Kind vom Anerkennenden abstammt oder - wenn das Kind durch eine medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten gezeugt worden ist - dass der Anerkennende dem in Form eines gerichtlichen Protokolls oder Notariatsakts zugestimmt hat;
+- 3. auf Antrag des Anerkennenden, wenn er beweist,
+  - a) dass sein Anerkenntnis durch List, ungerechte und gegründete Furcht oder Irrtum darüber veranlasst worden ist, dass das Kind von ihm abstammt oder dass an der Mutter eine medizinisch unterstützte Fortpflanzung mit seinem Samen oder mit seiner Zustimmung mit dem Samen eines Dritten vorgenommen wurde oder
+  - b) dass das Kind nicht von ihm abstammt und er erst nachträglich von solchen Umständen Kenntnis erlangt hat, die für die Nichtabstammung des Kindes sprechen.
+(2) Der Antrag nach Abs. 1 Z 3 kann längstens bis zum Ablauf von zwei Jahren nach Entdeckung der Täuschung, des Irrtums oder der genannten Umstände oder nach Wegfall der Zwangslage erhoben werden. Die Frist beginnt frühestens mit der Geburt des Kindes.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12037939","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
@@ -838,24 +852,24 @@ I. Von der Obsorge einer anderen Person
 § 211. Wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist kraft Gesetzes der Jugendwohlfahrtsträger mit der Obsorge betraut. Dies gilt für den Bereich der Vermögensverwaltung und der Vertretung auch, wenn ein Kind im Inland geboren wird und in diesem Bereich kein Elternteil mit der Obsorge betraut ist.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40013341","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 212","id":"NOR40052770","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
 § 212. (1) Der Jugendwohlfahrtsträger hat, soweit es nach den Umständen geboten scheint, den gesetzlichen Vertreter eines im Inland geborenen Kindes innerhalb angemessener Frist nach der Geburt über die elterlichen Rechte und Pflichten, besonders über den Unterhaltsanspruch des Kindes, gegebenenfalls auch über die Feststellung der Vaterschaft, in Kenntnis zu setzen und ihm für die Wahrnehmung der Rechte des Kindes seine Hilfe anzubieten.
-(2) Für die Festsetzung oder Durchsetzung der Unterhaltsansprüche des Kindes sowie gegebenenfalls für die Feststellung der Vaterschaft ist der Jugendwohlfahrtsträger Vertreter des Kindes, wenn die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
+(2) Für die Festsetzung oder Durchsetzung der Unterhaltsansprüche des Kindes sowie gegebenenfalls in Abstammungsangelegenheiten ist der Jugendwohlfahrtsträger Vertreter des Kindes, wenn die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
 (3) Für andere Angelegenheiten ist der Jugendwohlfahrtsträger Vertreter des Kindes, wenn er sich zur Vertretung bereit erklärt und die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
 (4) Durch die Vertretungsbefugnis des Jugendwohlfahrtsträgers wird die Vertretungsbefugnis des sonstigen gesetzlichen Vertreters nicht eingeschränkt, jedoch gilt § 154 a sinngemäß. Der Jugendwohlfahrtsträger und der sonstige gesetzliche Vertreter haben einander über ihre Vertretungshandlungen in Kenntnis zu setzen.
 (5) Die Vertretungsbefugnis des Jugendwohlfahrtsträgers endet, wenn der sonstige gesetzliche Vertreter seine Zustimmung schriftlich widerruft, der Jugendwohlfahrtsträger seine Erklärung nach Abs. 3 zurücknimmt oder das Gericht den Jugendwohlfahrtsträger auf dessen Antrag als Vertreter enthebt, weil er zur Wahrung der Rechte und zur Durchsetzung der Ansprüche des Kindes nach Lage des Falles nichts mehr beizutragen vermag.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR40013342","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 213","id":"NOR40052771","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 213. Ist eine andere Person mit der Obsorge für einen Minderjährigen ganz oder teilweise zu betrauen und lassen sich dafür Verwandte oder andere nahe stehende oder sonst besonders geeignete Personen nicht finden, so hat das Gericht die Obsorge dem Jugendwohlfahrtsträger zu übertragen.
+§ 213. Ist eine andere Person mit der Obsorge für einen Minderjährigen ganz oder teilweise zu betrauen und lassen sich dafür Verwandte oder andere nahe stehende oder sonst besonders geeignete Personen nicht finden, so hat das Gericht die Obsorge dem Jugendwohlfahrtsträger zu übertragen. Gleiches gilt, wenn einem Minderjährigen ein Kurator zu bestellen ist.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40013343","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 214","id":"NOR40052772","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
 § 214. (1) Die §§ 216, 234, 265, 266 und 267 gelten für den Jugendwohlfahrtsträger nicht. Dieser ist vor der Anlegung des Vermögens eines Minderjährigen nur im Fall des § 230e verpflichtet, die Zustimmung des Gerichtes einzuholen.
-(2) Der Jugendwohlfahrtsträger bedarf zu Klagen auf Feststellung der Vaterschaft und Leistung des Unterhalts sowie zum Abschluß von Vereinbarungen über die Höhe gesetzlicher Unterhaltsleistungen nicht der Genehmigung des Gerichtes. Vereinbarungen über die Leistung des Unterhalts eines Minderjährigen, die vor dem Jugendwohlfahrtsträger oder von ihm geschlossen und von ihm beurkundet werden, haben die Wirkung eines gerichtlichen Vergleiches.
+(2) Der Jugendwohlfahrtsträger bedarf zum Abschluß von Vereinbarungen über die Höhe gesetzlicher Unterhaltsleistungen nicht der Genehmigung des Gerichtes. Vereinbarungen über die Leistung des Unterhalts eines Minderjährigen, die vor dem Jugendwohlfahrtsträger oder von ihm geschlossen und von ihm beurkundet werden, haben die Wirkung eines gerichtlichen Vergleiches.
 (3) Der Jugendwohlfahrtsträger hat Personen, die ein Kind pflegen und erziehen oder gesetzlich vertreten, über seine Vertretungstätigkeit bezüglich dieses Kindes Auskünfte zu erteilen, soweit das Wohl des Kindes hiedurch nicht gefährdet wird.
 
 ## § 215
@@ -1041,11 +1055,11 @@ Bestellung
 § 280. Bei der Auswahl des Sachwalters oder Kurators ist auf die Art der Angelegenheiten, die er zu besorgen hat, bei der Auswahl des Sachwalters für eine behinderte Person besonders auch auf deren persönliche Bedürfnisse zu achten.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR12018007","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 281","id":"NOR40052773","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 281. (1) Einer behinderten Person ist, wenn ihr Wohl nicht anderes erfordert, eine geeignete, ihr nahestehende Person, ist sie minderjährig, der bisherige gesetzliche Vertreter zum Sachwalter zu bestellen.
+§281. (1) Einer behinderten Person ist, wenn ihr Wohl nicht anderes erfordert, eine geeignete, ihr nahestehende Person, zum Sachwalter zu bestellen.
 (2) Erfordert es das Wohl der behinderten Person, so ist, soweit verfügbar, ein Sachwalter aus dem Kreis der von einem geeigneten Verein namhaft gemachten Personen zu bestellen.
-(3) Erfordert die Besorgung der Angelegenheit der behinderten Person vorwiegend Rechtkenntnisse, so ist ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) zum Sachwalter zu bestellen.
+(3) Erfordert die Besorgung der Angelegenheit der behinderten Person vorwiegend Rechtskenntnisse, so ist ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) zum Sachwalter zu bestellen.
 
 ## § 282
 <!-- {"label":"§ 282","id":"NOR40013396","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -1056,12 +1070,11 @@ Rechte und Pflichten
 (3) Der Sachwalter kann einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der behinderten Person zum Ziel hat, nicht zustimmen, es sei denn, dass sonst wegen eines dauerhaften körperlichen Leidens eine ernste Gefahr für das Leben oder einer schweren Schädigung der Gesundheit der behinderten Person besteht. Die Zustimmung bedarf in jedem Fall einer gerichtlichen Genehmigung.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12019250","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 283","id":"NOR40052774","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
 Beendigung der Sachwalterschaft (Kuratel)
-§ 283. (1) Für das Erlöschen der Sachwalterschaft oder Kuratel gilt der § 249.
-(2) Der Sachwalter oder Kurator ist auf Antrag oder von Amts wegen zu entheben, wenn der Pflegebefohlene nicht mehr seiner Hilfe bedarf. Die §§ 254 und 257 sind sinngemäß anzuwenden.
-(3) Das Gericht hat im Rahmen seiner Fürsorgepflicht in angemessenen Zeitabständen zu überprüfen, ob das Wohl des Pflegebefohlenen die Aufhebung oder Änderung der Sachwalterschaft (Kuratel) erfordert.
+§ 283. (1) Der Sachwalter oder Kurator ist auf Antrag oder von Amts wegen zu entheben, wenn der Pflegebefohlene nicht mehr seiner Hilfe bedarf. § 253 ist sinngemäß anzuwenden.
+(2) Das Gericht hat in angemessenen Zeitabständen zu überprüfen, ob das Wohl des Pflegebefohlenen die Aufhebung oder Änderung der Sachwalterschaft (Kuratel) erfordert.
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
@@ -2790,15 +2803,15 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 § 567. Wenn behauptet wird, daß der Erblasser, welcher den Gebrauch des Verstandes verloren hatte, zur Zeit der letzten Anordnung bey voller Besonnenheit gewesen sey: so muß die Behauptung durch Kunstverständige, oder durch obrigkeitliche Personen, die den Gemüthszustand des Erblassers genau erforschten, oder durch andere zuverlässige Beweise außer Zweifel gesetzt werden.
 
 ## § 568
-<!-- {"label":"§ 568","id":"NOR40013397","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 568","id":"NOR40052775","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 568. Personen, denen ein Sachwalter nach § 273 bestellt ist, können nur mündlich vor Gericht oder mündlich notariell testieren. Das Gericht muss sich durch eine angemessene Erforschung zu überzeugen suchen, dass die Erklärung des letzten Willens frei und mit Überlegung geschehe. Die Erklärung muss in ein Protokoll aufgenommen, und dasjenige, was sich aus der Erforschung ergeben hat, beigerückt werden.
+§ 568. Eine Person, für die ein Sachwalter nach § 273 bestellt ist, kann, sofern dies gerichtlich angeordnet ist, nur mündlich vor Gericht oder Notar testieren; dies gilt nicht im Fall des § 597. Das Gericht muss sich durch eine angemessene Erforschung zu überzeugen suchen, dass die Erklärung des letzten Willens frei und mit Überlegung geschehe. Die Erklärung muss in ein Protokoll aufgenommen, und dasjenige, was sich aus der Erforschung ergeben hat, beigerückt werden.
 
 ## § 569
-<!-- {"label":"§ 569","id":"NOR40013398","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 569","id":"NOR40052776","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-3) unreifes Alter;
-§ 569. Unmündige sind zu testieren unfähig. Minderjährige können nur mündlich vor Gericht oder mündlich notariell testieren. § 568 zweiter und dritter Satz gelten entsprechend.
+**3) unreifes Alter;**
+§ 569. Unmündige sind zu testieren unfähig. Mündige Minderjährige können, außer im Fall des § 597, nur mündlich vor Gericht oder Notar testieren. § 568 zweiter und dritter Satz gelten entsprechend.
 
 ## § 570
 <!-- {"label":"§ 570","id":"NOR12018296","since":"1812-01-01"} -->
@@ -2870,26 +2883,10 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 
 § 583. In der Regel gilt ein und derselbe Aufsatz nur für Einen Erblasser. Die Ausnahme in Rücksicht der Ehegatten ist in dem Hauptstücke von den Ehe-Pacten enthalten.
 
-## § 584
-<!-- {"label":"§ 584","id":"NOR12018310","since":"1812-01-01"} -->
-
-§ 584. Einem Erblasser, welcher die zu einem schriftlichen Testamente erforderlichen Förmlichkeiten nicht beobachten kann, oder will, steht frey, ein mündliches Testament zu errichten.
-
-## § 585
-<!-- {"label":"§ 585","id":"NOR12018311","since":"1812-01-01"} -->
-
-2) der außergerichtlichen mündlichen;
-§ 585. Wer mündlich testiret, muß vor drey fähigen Zeugen, welche zugleich gegenwärtig, und zu bestätigen fähig sind, daß in der Person des Erblassers kein Betrug oder Irrthum unterlaufen sey, ernstlich seinen letzten Willen erklären. Es ist zwar nicht nothwendig, aber vorsichtig, daß die Zeugen entweder alle gemeinschaftlich, oder ein jeder für sich zur Erleichterung des Gedächtnisses, die Erklärung des Erblassers entweder selbst aufzeichnen, oder, so bald als möglich, aufzeichnen lassen.
-
-## § 586
-<!-- {"label":"§ 586","id":"NOR12018312","since":"1914-11-27"} -->
-
-§ 586. Eine mündliche letzte Anordnung muß auf Verlangen eines jeden, dem daran gelegen ist, durch die übereinstimmende eidliche Aussage der drei Zeugen oder, wofern einer aus ihnen nicht eidlich vernommen werden kann, wenigstens der zwei übrigen bestätigt werden, widrigens diese Erklärung des letzten Willens unwirksam ist. (§ 601).
-
 ## § 587
-<!-- {"label":"§ 587","id":"NOR12018313","since":"1812-01-01"} -->
+<!-- {"label":"§ 587","id":"NOR40052777","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-3) der gerichtlichen.
+**2. der gerichtlichen**
 § 587. Der Erblasser kann auch vor einem Gerichte schriftlich oder mündlich testiren. Die schriftliche Anordnung muß von dem Erblasser wenigstens eigenhändig unterschrieben seyn, und dem Gerichte persönlich übergeben werden. Das Gericht hat den Erblasser auf den Umstand, daß seine eigenhändige Unterschrift beygerückt seyn müsse, aufmerksam zu machen, dann den Aufsatz gerichtlich zu versiegeln, und auf dem Umschlage anzumerken, wessen letzter Wille darin enthalten sey. Ueber das Geschäft ist ein Protokoll aufzunehmen, und der Aufsatz gegen Ausstellung eines Empfangscheines gerichtlich zu hinterlegen.
 
 ## § 588
@@ -2903,9 +2900,9 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 § 589. Das Gericht, welches die schriftliche oder mündliche Erklärung des letzten Willens aufnimmt, muß wenigstens aus zwey eidlich verpflichteten Gerichtspersonen bestehen, deren einer in dem Orte, wo die Erklärung aufgenommen wird, das Richteramt zusteht. Die Zeugenschaft der zweyten Gerichtsperson, außer dem Richter, können auch zwey andere Zeugen vertreten.
 
 ## § 590
-<!-- {"label":"§ 590","id":"NOR12018316","since":"1812-01-01"} -->
+<!-- {"label":"§ 590","id":"NOR40052778","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 590. Im Nothfalle können die erst bestimmten Personen sich in die Wohnung des Erblassers begeben, seinen letzten Willen schriftlich oder mündlich aufnehmen, und dann das Geschäft mit Beysetzung des Tages, Jahres und Ortes zu Protokoll bringen.
+§ 590. Im Notfall können sich die Gerichtspersonen zum Erblasser begeben, um seinen letzten Willen zu Protokoll zu nehmen.
 
 ## § 591
 <!-- {"label":"§ 591","id":"NOR12040744","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
@@ -2929,25 +2926,11 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 § 596. Was von der Unbefangenheit und Fähigkeit des Zeugen, die Person des Erblassers außer Zweifel zu setzen, verordnet wird, ist auch auf die gerichtlichen Personen, die einen letzten Willen aufnehmen, anzuwenden.
 
 ## § 597
-<!-- {"label":"§ 597","id":"NOR12018323","since":"1914-11-27","amended_by":"RGBl. Nr. 276/1914"} -->
+<!-- {"label":"§ 597","id":"NOR40052779","since":"2005-01-01"} -->
 
-Von den begünstigten letzten Anordnungen.
-§ 597. Bei letzten Anordnungen, welche auf Schiffahrten und in Orten, wo die Pest oder ähnliche ansteckende Seuchen herrschen, errichtet werden, sind auch Personen, die das vierzehnte Jahr zurückgelegt haben, gültige Zeugen.
-
-## § 598
-<!-- {"label":"§ 598","id":"NOR12018324","since":"1812-01-01"} -->
-
-§ 598. Zu diesen begünstigten letzten Anordnungen werden nur zwey Zeugen erfordert, wovon Einer das Testament schreiben kann. Bey Gefahr einer Ansteckung ist auch nicht nöthig, daß beyde zugleich gegenwärtig seyn.
-
-## § 599
-<!-- {"label":"§ 599","id":"NOR12018325","since":"1812-01-01"} -->
-
-§599. Sechs Monathe nach geendigter Schifffahrt oder Seuche verlieren die begünstigten letzten Willenserklärungen ihre Kraft.
-
-## § 600
-<!-- {"label":"§ 600","id":"NOR12018326","since":"1812-01-01"} -->
-
-§ 600. Die Begünstigungen der Militär-Testamente sind in den Militär-Gesetzen enthalten.
+**Von den begünstigten letzten Anordnungen.**
+§ 597. (1) Droht unmittelbar die Gefahr, dass der Erblasser stirbt oder die Fähigkeit zu testieren verliert, bevor er seinen letzten Willen auf andere Weise zu erklären vermag, so kann er auch mündlich oder schriftlich (§ 579) unter Beiziehung zweier fähiger Zeugen testieren, die zugleich gegenwärtig sein müssen. Ein so erklärter letzter Wille verliert drei Monate nach Wegfall der Gefahr seine Gültigkeit.
+(2) Eine mündliche letzte Anordnung muss auf Verlangen eines jeden, dem daran gelegen ist, durch die übereinstimmenden Aussagen der zwei Zeugen bestätigt werden, widrigenfalls diese Erklärung des letzten Willens ungültig ist (§ 601).
 
 ## § 601
 <!-- {"label":"§ 601","id":"NOR12018327","since":"1812-01-01"} -->
@@ -3530,11 +3513,10 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 § 729. Ist eine Person, welcher der Erblasser kraft der Gesetze einen Erbtheil zu hinterlassen schuldig war, durch eine letzte Willenserklärung verkürzt worden; so kann sie sich auf die Vorschrift des Gesetzes berufen, und den nach Maßgabe des folgenden Hauptstückes ihr gebührenden Erbtheil gerichtlich fordern.
 
 ## § 730
-<!-- {"label":"§ 730","id":"NOR12018455","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+<!-- {"label":"§ 730","id":"NOR40052780","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Gesetzliche Erben
-§ 730. (1) Gesetzliche Erben sind der Ehegatte und diejenigen Personen, die mit dem Erblasser in nächster Linie verwandt sind.
-(2) Die Abstammung muß zu Lebzeiten des Erblassers und der die Verwandtschaft vermittelnden Personen feststehen oder zumindest gerichtlich geltend gemacht worden sein. Bei Ungeborenen genügt es, daß die Abstammung binnen Jahresfrist nach ihrer Geburt feststeht oder gerichtlich geltend gemacht wird.
+**Gesetzliche Erben**
+§ 730. Gesetzliche Erben sind der Ehegatte und diejenigen Personen, die mit dem Erblasser in nächster Linie verwandt sind.
 
 ## § 731
 <!-- {"label":"§ 731","id":"NOR12018456","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
@@ -3612,10 +3594,10 @@ Gesetzliche Erben
 § 751. Auf diese vier Linien der Verwandtschaft wird das Recht der Erbfolge in Ansehung eines frei vererblichen Vermögens eingeschränkt.
 
 ## § 757
-<!-- {"label":"§ 757","id":"NOR12018483","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+<!-- {"label":"§ 757","id":"NOR40052781","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-II. Gesetzliches Erbrecht des Ehegatten
-§ 757. (1) Der Ehegatte des Erblassers ist neben Kindern des Erblassers und deren Nachkommen zu einem Drittel des Nachlasses, neben Eltern des Erblassers und deren Nachkommen oder neben Großeltern zu zwei Dritteln des Nachlasses gesetzlicher Erbe. Sind neben Großeltern Nachkommen verstorbener Großeltern vorhanden, so erhält überdies der Ehegatte von dem restlichen Drittel des Nachlasses den Teil, der nach den §§ 739 und 740 den Nachkommen der verstorbenen Großeltern zufallen würde. Sind weder gesetzliche Erben der ersten oder der zweiten Linie noch Großeltern vorhanden, so erhält der Ehegatte den ganzen Nachlaß.
+**II. Gesetzliches Erbrecht des Ehegatten**
+§ 757. (1) Der Ehegatte des Erblassers ist neben Kindern des Erblassers und deren Nachkommen zu einem Drittel des Nachlasses, neben Eltern und Geschwistern des Erblassers oder neben Großeltern zu zwei Dritteln des Nachlasses gesetzlicher Erbe. Sind neben Großeltern Nachkommen verstorbener Großeltern vorhanden, so erhält überdies der Ehegatte von dem restlichen Drittel des Nachlasses den Teil, der den Nachkommen der verstorbenen Großeltern zufallen würde. Gleiches gilt für jene Erbteile, die den Nachkommen verstorbener Geschwister zufallen würden. In den übrigen Fällen erhält der Ehegatte den ganzen Nachlass.
 (2) In den Erbteil des Ehegatten ist alles einzurechnen, was dieser durch Ehepakt oder Erbvertrag aus dem Vermögen des Erblassers erhält.
 
 ## § 758
@@ -3713,10 +3695,10 @@ II. Gesetzliches Erbrecht des Ehegatten
 § 773. Wenn bey einem sehr verschuldeten oder verschwenderischen Notherben das wahrscheinliche Besorgniß obwaltet, daß der ihm gebührende Pflichttheil ganz, oder größten Theils seinen Kindern entgehen würde:; so kann ihm der Pflichttheil von dem Erblasser, jedoch nur dergestalt entzogen werden, daß solcher den Kindern des Notherben zugewendet werde.
 
 ## § 773a
-<!-- {"label":"§ 773a","id":"NOR40013399","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 773a","id":"NOR40052782","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Pflichtteilsminderung
-§ 773a. (1) Standen ein Elternteil und sein Kind zu keiner Zeit in einem Naheverhältnis, wie es in der Familie zwischen Eltern und Kindern gewöhnlich besteht, so mindert sich der Pflichtteil dieses Elternteils oder seiner Vorfahren dem Kind und seinen Nachkommen gegenüber und der des Kindes und seiner Nachkommen dem Elternteil und seinen Vorfahren gegenüber, wenn es der Erblasser anordnet, auf die Hälfte.
+**Pflichtteilsminderung**
+§ 773a. (1) Standen der Erblasser und der Pflichtteilsberechtigte zu keiner Zeit in einem Naheverhältnis, wie es in der Familie zwischen solchen Verwandten gewöhnlich besteht, so kann der Erblasser den Pflichtteil auf die Hälfte mindern.
 (2) Die §§ 771 und 772 gelten sinngemäß für die Pflichtteilsminderung.
 (3) Das Recht auf Pflichtteilsminderung steht nicht zu, wenn der Erblasser die Ausübung des Rechts auf persönlichen Verkehr mit dem Pflichtteilsberechtigten grundlos abgelehnt hat.
 
@@ -3862,22 +3844,27 @@ Pflichtteilsminderung
 
 § 798. Wie weit das Gericht nach einem Todesfalle von Amts wegen vorzugehen habe, und welche Fristen und Vorsichtsmittel bey diesem Abhandlungsgeschäfte zu beobachten seyn, bestimmen die besondern, über das gerichtliche Verfahren bestehenden, Vorschriften. Hier wird festgesetzt, was dem Erben, oder demjenigen, der sonst einen Anspruch an die Verlassenschaft hat, zu thun obliege, um zu dem Besitze dessen, was ihm gebühret, zu gelangen.
 
-## § 799
-<!-- {"label":"§ 799","id":"NOR12018524","since":"1812-01-01"} -->
+## § 798a
+<!-- {"label":"§ 798a","id":"NOR40052783","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Ausweisung des Rechtstitels; Erbserklärung.
-§ 799. Wer eine Erbschaft in Besitz nehmen will, muß den Rechtstitel, ob sie ihm aus einer letzten Anordnung, aus einem gültigen Erbvertrage; oder aus dem Gesetze zufalle, dem Gerichte ausweisen, und sich ausdrücklich erklären, daß er die Erbschaft annehme.
+§ 798a. Überlässt das Gericht eine überschuldete Verlassenschaft an Zahlungs statt, so bildet der Überlassungsbeschluss einen Titel zum Erwerb.
+
+## § 799
+<!-- {"label":"§ 799","id":"NOR40052784","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+
+**Anweisung des Rechtstitels; Erbantrittserklärung.**
+§ 799. Wer eine Erbschaft in Besitz nehmen will, muß den Rechtstitel, ob sie ihm aus einer letzten Anordnung; aus einem gültigen Erbvertrage; oder aus dem Gesetze zufalle, dem Gerichte ausweisen, und sich ausdrücklich erklären, daß er die Erbschaft annehme.
 
 ## § 800
-<!-- {"label":"§ 800","id":"NOR12018525","since":"1812-01-01"} -->
+<!-- {"label":"§ 800","id":"NOR40052785","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 800. Die Antretung der Erbschaft oder die Erbserklärung muß zugleich enthalten, ob sie unbedingt, oder mit Vorbehalt der Rechtswohlthat des Inventariums geschehe.
+§ 800. Die Antretung der Erbschaft oder die Erbantrittserklärung muß zugleich enthalten, ob sie unbedingt, oder mit Vorbehalt der Rechtswohlthat des Inventariums geschehe.
 
 ## § 801
-<!-- {"label":"§ 801","id":"NOR12018526","since":"1812-01-01"} -->
+<!-- {"label":"§ 801","id":"NOR40052786","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Wirkung der unbedingten,
-§ 801. Die unbedingte Erbserklärung hat zur Folge, daß der Erbe allen Gläubigern des Erblassers für ihre Forderungen, und allen Legataren für ihre Vermächtnisse haften muß, wenn gleich die Verlassenschaft nicht hinreichet.
+**Wirkung der unbedingten,**
+§ 801. Die unbedingte Erbantrittserklärung hat zur Folge, daß der Erbe allen Gläubigern des Erblassers für ihre Forderungen, und allen Legataren für ihre Vermächtnisse haften muß, wenn gleich die Verlassenschaft nicht hinreichet.
 
 ## § 802
 <!-- {"label":"§ 802","id":"NOR12018527","since":"1812-01-01"} -->
@@ -3902,14 +3889,14 @@ Wirkung der unbedingten,
 § 805. Wer seine Rechte selbst verwalten kann, dem steht frey, die Erbschaft unbedingt, oder mit Vorbehalt der obigen Rechtswohlthat anzutreten oder auch auszuschlagen.
 
 ## § 806
-<!-- {"label":"§ 806","id":"NOR12018531","since":"1812-01-01"} -->
+<!-- {"label":"§ 806","id":"NOR40052787","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 806. Der Erbe kann seine gerichtliche Erbserklärung nicht mehr widerrrufen, noch auch die unbedingte abändern, und sich die Rechtswohlthat den Inventariums vorbehalten.
+§ 806. Der Erbe kann seine gerichtliche Erbantrittserklärung nicht mehr widerrufen, noch auch die unbedingte abändern, und sich die Rechtswohlthat des Inventariums vorbehalten.
 
 ## § 807
-<!-- {"label":"§ 807","id":"NOR12018532","since":"1812-01-01"} -->
+<!-- {"label":"§ 807","id":"NOR40052788","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 807. Wenn aus mehrern Miterben einige unbedingt; andere aber oder auch nur Einer aus ihnen mit Vorbehalt der erwähnten Rechtswohlthat sich zu Erben erklären; so ist ein Inventaruium zu errichten, und die auf diesen Vorbehalt beschränkte Erbserklärung der Verlassenschaftsabhandlung zum Grunde zu legen. In diesem, so wie in allen Fällen, in welchen ein Inventarium errichtet werden muß, genießt auch derjenige, welcher eine unbedingte Erbserklärung abgebeben hat, so lange ihm die Erbschaft noch nicht übergeben worden, die rechtliche Wohlthat des Inventariums.
+§ 807. Wenn aus mehreren Miterben einige unbedingt; andere aber, oder auch nur Einer aus ihnen mit Vorbehalt der erwähnten Rechtswohlthat sich zu Erben erklären; so ist ein Inventarium zu errichten und die auf diesen Vorbehalt beschränkte Erbantrittserklärung der Verlassenschaftsabhandlung zum Grunde zu legen. In diesem so wie in allen Fällen, in welchen ein Inventarium errichtet werden muß, genießt auch derjenige, welcher eine unbedingte Erbantrittserklärung abgegeben hat, so lange ihm die Erbschaft noch nicht übergeben worden, die rechtliche Wohlthat des Inventariums.
 
 ## § 808
 <!-- {"label":"§ 808","id":"NOR12018533","since":"1812-01-01"} -->
@@ -3923,17 +3910,19 @@ Wirkung der unbedingten,
 § 809. Stirbt der Erbe ehe, als er die angefallene Erbschaft angetreten oder ausgeschlagen hat; so treten seine Erben, wenn der Erblasser diese nicht ausgeschlossen, oder nicht andere Nacherben bestimmt hat, in das Recht, die Erbschaft anzunehmen, oder auszuschlagen (§. 537).
 
 ## § 810
-<!-- {"label":"§ 810","id":"NOR12018535","since":"1812-01-01"} -->
+<!-- {"label":"§ 810","id":"NOR40052789","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Vorkehrungen vor Einantwortung der Erbschaft:
-a) Verwaltung;
-§ 810. Wenn der Erbe bey Antretung der Erbschaft sein Erbrecht hinreichend ausweiset, ist ihm die Besorgung und Benützung der Verlassenschaft zu überlassen.
+**Vorkehrungen vor Einantwortung der Erbschaft:**
+**a) Verwaltung;**
+§ 810. (1) Der Erbe, der bei Antretung der Erbschaft sein Erbrecht hinreichend ausweist, hat das Recht, das Verlassenschaftsvermögen zu benützen, zu verwalten und die Verlassenschaft zu vertreten, solange das Verlassenschaftsgericht nichts anderes anordnet. Trifft dies auf mehrere Personen zu, so üben sie dieses Recht gemeinsam aus, soweit sie nichts anderes vereinbaren.
+(2) Verwaltungs- und Vertretungshandlungen vor Abgabe von Erbantrittserklärungen zur gesamten Verlassenschaft sowie alle Veräußerungen von Gegenständen aus dem Verlassenschaftsvermögen bedürfen der Genehmigung des Verlassenschaftsgerichts, wenn sie nicht zum ordentlichen Wirtschaftsbetrieb gehören. Die Genehmigung ist zu versagen, wenn die Handlung für die Verlassenschaft offenbar nachteilig wäre.
+(3) Ist nach der Aktenlage die Errichtung eines Inventars zu erwarten, so dürfen Vermögensgegenstände, deren Veräußerung nicht zum ordentlichen Wirtschaftsbetrieb gehört, erst veräußert werden, nachdem sie in ein Inventar (Teilinventar) aufgenommen worden sind.
 
 ## § 811
-<!-- {"label":"§ 811","id":"NOR12018536","since":"1812-01-01"} -->
+<!-- {"label":"§ 811","id":"NOR40052790","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-b) Sicherstellung oder Befriedigung der Gläubiger,
-§ 811. Für die Sicherstellung oder Befriedigung der Gläubiger des Erblassers wird vom Gerichte nicht weiter gesorgt, als sie selbst verlangen. Die Gläubiger sind aber nicht schuldig, eine Erbserklärung abzuwarten. Sie können ihre Ansprüche wider die Masse anbringen, und begehren: daß zur Vertretung derselben ein Curator bestellt werde, gegen welchen sie ihre Forderungen ausführen können.
+**b) Sicherstellung oder Befriedigung der Gläubiger;**
+§ 811. Für die Sicherstellung oder Befriedigung der Gläubiger des Erblassers wird vom Gerichte nicht weiter gesorgt, als sie selbst verlangen. Die Gläubiger sind aber nicht schuldig, eine Erbantrittserklärung abzuwarten. Sie können ihre Ansprüche wider die Masse anbringen, und begehren: daß zur Vertretung derselben ein Curator bestellt werde, gegen welchen sie ihre Forderungen ausführen können.
 
 ## § 812
 <!-- {"label":"§ 812","id":"NOR12018537","since":"1812-01-01"} -->
@@ -3954,10 +3943,10 @@ b) Sicherstellung oder Befriedigung der Gläubiger,
 § 814. Die Wirkung dieser gerichtlichen Einberufung ist, daß den Gläubigern, welche sich binnen der bestimmten Zeitfrist nicht gemeldet haben, an die Verlassenschaft, wenn sie durch die Bezahlung der angemeldeten Forderungen erschöpft worden ist, kein weiterer Anspruch zusteht, als in so fern ihnen ein Pfandrecht gebühret.
 
 ## § 815
-<!-- {"label":"§ 815","id":"NOR12018540","since":"1812-01-01"} -->
+<!-- {"label":"§ 815","id":"NOR40052791","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-oder, der Unterlassung derselben.
-§ 815. Unterläßt der Erbe die ihm bewilligte Vorsicht der gerichtlichen Einberufung; oder befriediget er sogleich einige der sich anmeldenden Gläubiger, ohne auf die Rechte der übrigen Rücksicht zu nehmen, und bleiben einige Gläubiger aus Unzulänglichkeit der Verlassenschaft unbezahlt, so haftet er ihnen, ungeachtet der bedingten Erbserklärung, mit seinem ganzen Vermögen in dem Maße, als sie die Zahlung erhalten haben würden, wenn die Verlassenschaft nach der gesetzlichen Ordnung zur Befriedigung der Gläubiger verwendet worden wäre.
+**oder, der Unterlassung derselben.**
+§ 815. Unterläßt der Erbe die ihm bewilligte Vorsicht der gerichtlichen Einberufung; oder befriediget er sogleich einige der sich anmeldenden Gläubiger, ohne auf die Rechte der übrigen Rücksicht zu nehmen, und bleiben einige Gläubiger aus Unzulänglichkeit der Verlassenschaft unbezahlt; so haftet er ihnen, ungeachtet der bedingten Erbantrittserklärung, mit seinem ganzen Vermögen in dem Maße, als sie die Zahlung erhalten haben würden, wenn die Verlassenschaft nach der gesetzlichen Ordnung zur Befriedigung der Gläubiger verwendet worden wäre.
 
 ## § 816
 <!-- {"label":"§ 816","id":"NOR12019262","since":"1812-01-01"} -->
@@ -3977,10 +3966,10 @@ oder, der Unterlassung derselben.
 § 818. Was der Erbe, ehe er zum Besitze der Erbschaft gelangen kann, an Abgaben zu entrichten, und im Falle, daß sein Erblasser gegen das Staats-Aerarium in Verrechnung gestanden ist, hierwegen auszuweisen habe, darüber enthalten die politischen Verordnungen die besondere Vorschrift.
 
 ## § 819
-<!-- {"label":"§ 819","id":"NOR12018543","since":"1812-01-01"} -->
+<!-- {"label":"§ 819","id":"NOR40052792","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Wann die Erbschaft einzuantworten.
-§ 819. Sobald über die eingebrachte Erbserklärung der rechtmäßige Erbe vom Gerichte erkannt, und von demselben die Erfüllung der Verbindlichkeiten geleistet ist, wird ihm die Erbschaft eingeantwortet und die Abhandlung geschlossen. Uebrigens hat der Erbe, um die Uebertragung des Eigenthumes unbeweglicher Sachen zu erwirken, die Vorschrift des § 436 zu befolgen.
+**Wann die Erbschaft einzuantworten.**
+§ 819. Sobald über die eingebrachte Erbantrittserklärung der rechtmäßige Erbe vom Gerichte erkannt, und von demselben die Erfüllung der Verbindlichkeiten geleistet ist, wird ihm die Erbschaft eingeantwortet und die Abhandlung geschlossen. Uebrigens hat der Erbe, um die Uebertragung des Eigenthumes unbeweglicher Sachen zu erwirken, die Vorschrift des §. 436 zu befolgen.
 
 ## § 820
 <!-- {"label":"§ 820","id":"NOR12018544","since":"1812-01-01"} -->
@@ -4089,6 +4078,11 @@ Wann die Erbschaft einzuantworten.
 
 § 838. Wird die Verwaltung Mehrern überlassen; so entscheidet auch unter ihnen die Mehrheit der Stimmen.
 
+## § 838a
+<!-- {"label":"§ 838a","id":"NOR40052793","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+
+§ 838a. Streitigkeiten zwischen den Teilhabern über die mit der Verwaltung und Benützung der gemeinschaftlichen Sache unmittelbar zusammenhängenden Rechte und Pflichten sind im Verfahren außer Streitsachen zu entscheiden.
+
 ## § 839
 <!-- {"label":"§ 839","id":"NOR12018562","since":"1812-01-01"} -->
 
@@ -4169,9 +4163,9 @@ Wann die Erbschaft einzuantworten.
 § 852. Die wichtigsten Behelfe bey einer Gränzberichtigung sind: die Ausmessung und Beschreibung, oder auch die Abzeichnung des streitigen Grundes; dann, die sich darauf beziehenden öffentlichen Bücher und andere Urkunden; endlich, die Aussagen sachkündiger Zeugen, und das von Sachverständigen nach vorgenommenem Augenscheine gegebene Gutachten.
 
 ## § 853
-<!-- {"label":"§ 853","id":"NOR12018577","since":"1915-07-25","amended_by":"RGBl. Nr. 208/1915"} -->
+<!-- {"label":"§ 853","id":"NOR40052794","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-§ 853. (1) Die Kosten des Verfahrens sind von den Nachbarn nach Maß ihrer Grenzlinien zu bestreiten. Der Antragsteller hat die Kosten des Verfahrens zu tragen, wenn sich aus der Verhandlung ergibt, daß die Grenzerneuerung oder Grenzberichtigung nicht notwendig war, weil die Grenze nicht bestritten oder hinlänglich kenntlich gewesen ist, oder weil die anderen Beteiligten zur außergerichtlichen Vermarkung bereit waren. Die Kosten einer Vertretung hat der Vertretene selbst zu tragen.
+§ 853. (1) Die Kosten des Verfahrens sind von den Nachbarn nach Maß ihrer Grenzlinien zu bestreiten. Der Antragsteller hat die Kosten des Verfahrens zu tragen, wenn sich aus der Verhandlung ergibt, daß die Grenzerneuerung oder Grenzberichtigung nicht notwendig war, weil die Grenze nicht bestritten oder hinlänglich kenntlich gewesen ist, oder weil die anderen Beteiligten zur außergerichtlichen Vermarkung bereit waren.
 (2) Wenn das Verfahren durch Störung des ruhigen Besitzes veranlaßt wurde, kann das Gericht die Kosten ganz oder teilweise der Partei auferlegen, die den Streit veranlaßt hat.
 
 ## § 853a
@@ -7964,6 +7958,83 @@ Besonders durch die Verzögerung der Zahlung.
 - 2. Als Schlichtungsstelle im Sinn der Z 1 kommt nur eine von einer Notariatskammer, einer Rechtsanwaltskammer oder einer sonstigen Körperschaft öffentlichen Rechts eingerichtete Schlichtungsstelle, als Mediator nur ein Mediator im Sinn des Zivilrechts-Mediations-Gesetzes, BGBl. I Nr. 29/2003, in der jeweils geltenden Fassung, in Betracht.
 - 3. Sofern die Beteiligten nichts anderes vereinbaren, hat die Kosten der Schlichtung, des gerichtlichen Vergleichs oder der Mediation zunächst der Nachbar zu tragen, der die gütliche Einigung angestrebt hat. Wenn keine gütliche Einigung erzielt werden kann, sind diese Kosten im Rechtsstreit wie vorprozessuale Kosten zu behandeln.
 - 4. Der Kläger hat der Klage eine Bestätigung der Schlichtungsstelle, des Gerichts oder des Mediators darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
+
+## Art. 4 § 2
+<!-- {"label":"Art. 4 § 2","id":"NOR40052795","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu § 180a, JGS Nr. 946/1811)**
+§ 2. (1) Artikel I Z 21, Artikel II und Artikel III treten mit 1. Juli 2004 in Kraft.
+(2) Artikel I Z 21 und Artikel II sind anzuwenden, wenn die Sache nach dem 30. Juni 2004 anhängig wurde. Sonst sind in diesen Fällen die bisher geltenden Bestimmungen weiter anzuwenden.
+
+## Art. 4 § 3
+<!-- {"label":"Art. 4 § 3","id":"NOR40052796","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 3. (1) Es sind anzuwenden:
+- 1. Artikel I Z 27 bis 33 und 36, wenn die letztwillige Verfügung nach dem 31. Dezember 2004 errichtet wurde;
+- 2. Art. I Z 34 und 35, wenn der Erblasser nach dem 31. Dezember 2004 gestorben ist;
+- 3. Art. I Z 38 und 39, wenn das Verlassenschaftsverfahren nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurde, sofern es nicht schon früher eingeleitet hätte werden können;
+- 4. Art. I Z 40 und 41, wenn die Sache nach dem 31. Dezember 2004 anhängig wurde.
+(2) Sonst sind in diesen Fällen die bisher geltenden Bestimmungen weiter anzuwenden.
+
+## Art. 4 § 4
+<!-- {"label":"Art. 4 § 4","id":"NOR40052797","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 4. Vor dem In-Kraft-Treten dieses Bundesgesetzes bestehende Abstammungsverhältnisse bleiben durch das bloße In-Kraft-Treten dieses Bundesgesetzes unberührt.
+
+## Art. 4 § 5
+<!-- {"label":"Art. 4 § 5","id":"NOR40052798","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 5. (1) Auf abstammungsrechtliche Fristen, die am Tag des In-Kraft-Tretens dieses Bundesgesetzes noch nicht abgelaufen waren, sind die Bestimmungen dieses Bundesgesetzes anzuwenden.
+(2) Fristen zur Geltendmachung von abstammungsrechtlichen Ansprüchen, die vor dem In-Kraft-Treten dieses Bundesgesetzes nicht bestanden haben, beginnen frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes zu laufen.
+
+## Art. 4 § 6
+<!-- {"label":"Art. 4 § 6","id":"NOR40052799","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 6. (1) Die Wirkungen eines Widerspruchs gegen ein Anerkenntnis sind nach den bisherigen Bestimmungen zu beurteilen, wenn der Widerspruch vor dem In-Kraft-Treten dieses Bundesgesetzes bei Gericht eingelangt ist; ist der Widerspruch nach dem In-Kraft-Treten bei Gericht eingelangt, sind die Bestimmungen in der Fassung dieses Bundesgesetzes anzuwenden.
+(2) Die Wirksamkeit eines Anerkenntnisses nach § 163e ABGB ist nach den Bestimmungen in der Fassung dieses Bundesgesetzes zu beurteilen, wenn die Urkunde über die Bezeichnung des Anerkennenden als Vater dem Standesbeamten zum Zeitpunkt des In-Kraft-Tretens noch nicht zugekommen ist.
+
+## Art. 4 § 7
+<!-- {"label":"Art. 4 § 7","id":"NOR40052800","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 7. In gerichtlichen Abstammungsverfahren, die zum Ablauf des 31. Dezember 2004 noch anhängig sind, sind die bisher geltenden Bestimmungen weiter anzuwenden. Gleiches gilt für die Wirkung der Entscheidung in diesen Verfahren.
+
+## Art. 4 § 8
+<!-- {"label":"Art. 4 § 8","id":"NOR40052801","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 8. Personen, denen vor dem In-Kraft-Treten dieses Bundesgesetzes ein Sachwalter nach § 273 ABGB, nicht jedoch ein vorläufiger Sachwalter bestellt worden ist, können nach dem In-Kraft-Treten dieses Bundesgesetzes, außer im Fall des § 597 ABGB, nur nach § 568 ABGB in der Fassung dieses Bundesgesetzes mündlich vor Gericht oder Notar testieren. Ändert das Gericht den Wirkungskreis des Sachwalters nach In-Kraft-Treten dieses Bundesgesetzes, so ist Art. I Z 27 in der Fassung dieses Bundesgesetzes anzuwenden.
+
+## Art. 4 § 9
+<!-- {"label":"Art. 4 § 9","id":"NOR40052802","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 9. Soweit in Bundesgesetzen auf die allgemein verbindliche Feststellung der Vaterschaft nach § 163b ABGB Bezug genommen wird, ist darunter die Feststellung der Vaterschaft nach § 138 Abs. 1 Z 2 und 3 ABGB sowie 138a Abs. 1 ABGB zu verstehen.
+
+## Art. 4 § 10
+<!-- {"label":"Art. 4 § 10","id":"NOR40052803","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 10. Soweit in Bundesgesetzen der Begriff „Erbserklärung“ verwendet wird, ist darunter ab 1. Jänner 2005 die Erbantrittserklärung zu verstehen.
+
+## Art. 4 § 11
+<!-- {"label":"Art. 4 § 11","id":"NOR40052804","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu den §§ 137b, 138 – 138d, 155 – 159, 161, 163, 163b – 164d, 180a, 212 – 214, 281, 283, 568, 569, 584 – 587, 590, 597 – 600, 730, 757, 773a, 798a, 799 – 801, 806, 807, 810, 811, 815, 819, 838a und 853, JGS Nr. 946/1811)**
+§ 11. Vom 1. Juli 2004 bis 31. Dezember 2004 gilt hinsichtlich der Bestreitung der Ehelichkeit Folgendes:
+- 1. Das Kind oder der Ehemann der Mutter kann die Ehelichkeit des Kindes binnen Jahresfrist mit Klage bestreiten.
+- 2. Die Frist beginnt mit dem Zeitpunkt, in dem der zur Bestreitung Berechtigte Kenntnis von Umständen erlangt, die für die Abstammung des Kindes von einem anderen Mann sprechen. Sie beginnt für den Ehemann frühestens mit der Geburt des Kindes, für das Kind frühestens mit 1. Juli 2004, sonst mit der Erlangung der Eigenberechtigung. Der Lauf der Frist ist gehemmt, solange der zur Bestreitung Berechtigte innerhalb der letzten sechs Monate der Frist nicht eigenberechtigt war oder durch ein unvorhergesehenes oder unabwendbares Ereignis an der Bestreitung gehindert ist.
+- 3. Die Klage kann auch von oder gegen Rechtsnachfolger erhoben werden.
+- 4. Eine Bestreitung ist nicht zulässig, solange die Abstammung des Kindes von einem anderen Mann feststeht.
+- 5. Wird die Klage zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
+- 6. Der Jugendwohlfahrtsträger bedarf zu Klagen in Abstammungsangelegenheiten nicht der Genehmigung des Gerichtes.
+- 7. Wird ein Kind vor Ablauf von 300 Tagen nach Scheidung oder Aufhebung oder Nichtigerklärung der Ehe geboren, so wird es ehelich, wenn der frühere Ehemann der Mutter ab dem 1. Juli 2004 die Vaterschaft anerkennt. Für ein solches Kind gelten der § 161 Abs. 2 und 3 ABGB sowie die §§ 162a bis 162d ABGB entsprechend. Hinsichtlich der Obsorge gilt § 166 erster Satz ABGB entsprechend, doch können die Eltern dem Gericht eine Vereinbarung über die Betrauung mit der Obsorge nach § 177 ABGB vorlegen; § 177a Abs. 2 ABGB gilt entsprechend.
+- 8. § 159 Abs. 1 erster und dritter Satz und Abs. 2 ABGB treten mit Ablauf des 30. Juni 2004 außer Kraft; ab diesem Zeitpunkt sind neue Beteiligungen des Staatsanwalts nach Art. 3 § 6 Z 4 der Verordnung über die Angleichung familienrechtlicher Vorschriften, dRGBL. 1943 I S 80, nicht mehr zulässig.
+- 9. In gerichtlichen Abstammungsverfahren, die zum Ablauf des 30. Juni 2004 noch anhängig sind, sind die bisher geltenden Bestimmungen mit Ausnahme der §§ 156, 157, 158 und 159 Abs. 1 zweiter Satz ABGB weiter anzuwenden. Gleiches gilt für die Wirkung der Entscheidung in diesen Verfahren. Klagen des Ehemanns und Klagen oder Anträgen des Staatsanwalts gemäß § 159 ABGB ist, vorbehaltlich des § 156a ABGB, stattzugeben, wenn feststeht, dass das Kind nicht vom Ehemann abstammt.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40034179","since":"2002-08-01"} -->
