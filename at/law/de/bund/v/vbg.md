@@ -1001,6 +1001,18 @@ Anwendungsbereich
 (3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten (Hochschulen) verwendet werden, so ist § 201 BDG 1979 sinngemäß anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR12113054","since":"1997-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
+§ 37a. (1) Der Besetzung einer freien Planstelle eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203l und 207m BDG 1979 nach Maßgabe der folgenden Absätze anzuwenden.
+(2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, daß zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einem Vertragslehrer besetzt werden. Dabei sind Personen nach sinngemäßer Anwendung der Kriterien der §§ 203h bis 203l BDG 1979 heranzuziehen.
+(3) Nach Abs. 2 aufgenommene Vertragslehrer dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur auf Grund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
+(4) Bewerben sich um eine ausgeschriebene Planstelle ausschließlich Personen, die die vorgeschriebenen Einreihungsvoraussetzungen nicht aufweisen, dürfen auch solche Personen als Vertragslehrer aufgenommen werden, wenn sie die Erfordernisse des Art. X des Bundesgesetzes BGBl. Nr. 350/1982 erfüllen. Unter mehreren solcher Personen sind zur Aufnahme heranzuziehen:
+- 1. zunächst jene mit einer mindestens zweijährigen erfolgreichen Verwendung als Lehrer,
+- 2. sodann jene, die die höchst- und bestmögliche einschlägige Qualifikation für die vorgesehene Verwendung besitzen.
+(5) Abs. 1 bis 4 ist auf Vertragslehrer im Bereich der Justizanstalten nicht anzuwenden.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12110780","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
@@ -1020,7 +1032,7 @@ Dienstvertrag
 (3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12108709","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 40","id":"NOR12113055","since":"1997-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
@@ -1039,7 +1051,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
   - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
   - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder
   - c) Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten:
-Personen, die die Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder die Reife- und Befähigungsprüfung für Kindergärten (und Horte) aufweisen.
+Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder die Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder die Befähigungsprüfung für Erzieher oder die Reife- und Befähigungsprüfung für Erzieher aufweisen.
 (4) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2a 1 einzureihen, wenn sie
 - 1. als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten verwendet werden und
   - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
@@ -1579,7 +1591,7 @@ Monatsentgelt
 (2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12113062","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 59","id":"NOR12114670","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 ABSCHNITT V
 Sonderbestimmungen für Vertragsbedienstete des
@@ -1604,7 +1616,7 @@ In diesen Fällen gilt das Erfordernis des Abs. 1 Z 1 nur dann als erfüllt, wen
 (5) Auf das Entlohnungsschema K ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, Abschnitt I anzuwenden. Nicht anzuwenden sind jedoch die Bestimmungen des Abschnittes I, die sich ausdrücklich auf die Entlohnungsschemata I oder II beziehen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12105571","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 60","id":"NOR12114671","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas K
 § 60. (1) Die in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die Beamten des Krankenpflegedienstes gelten als Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas K. Hiebei entsprechen
@@ -1717,7 +1729,7 @@ treten.
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12114672","since":"1997-02-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 69","id":"NOR12114673","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Vertragsbedienstete in Unteroffiziersfunktion
 in einer Verwendung des Krankenpflegedienstes
@@ -1845,7 +1857,7 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12105585","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 74","id":"NOR12114677","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Übergangsbestimmungen für die Vertragsbediensteten des
 Entlohnungsschemas K
@@ -1858,7 +1870,7 @@ Entlohnungsschemas K
 so wird seine Überleitung frühestens mit dem Monatsersten wirksam, an dem er erstmals beide Voraussetzungen erfüllt.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12105586","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 75","id":"NOR12114678","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Sonderausbildung
 § 75. (1) Ein Vertragsbediensteter, der mit Wirksamkeit vom 1. Jänner 1991 in das Entlohnungsschema K eingereiht wird, ist bei Erfüllung aller sonstigen Einreihungserfordernisse auch dann in die Entlohnungsgruppe k 1 oder k 3 einzureihen, wenn er für die betreffende Verwendung das Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes nicht erfüllt. Der Vertragsbedienstete ist danach so zu behandeln, als ob er diese Sonderausbildung absolviert hätte.
