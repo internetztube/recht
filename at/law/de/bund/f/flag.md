@@ -311,7 +311,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie die Schulbestätigungen gemäß § 30e Abs. 3 sind von den Stempelgebühren befreit.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR40019309","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
+<!-- {"label":"§ 30j","id":"NOR40047297","since":"2003-09-01","amended_by":"BGBl. I Nr. 26/2003"} -->
 
 **Abschnitt Ib**
 **Freifahrten und Fahrtenbeihilfe für Lehrlinge**
@@ -956,10 +956,10 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (3) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 31. Dezember 1998 außer Kraft.
 
 ## § 50l
-<!-- {"label":"§ 50l","id":"NOR40011166","since":"2000-08-09","amended_by":"BGBl. I Nr. 83/2000"} -->
+<!-- {"label":"§ 50l","id":"NOR40047272","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 § 50l. (1) Die §§ 2 Abs. 1 lit. g und 6 Abs. 2 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. Oktober 1996 in Kraft.
-(2) Die §§ 30j Abs. 3 und 30k Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 15. November 1998 in Kraft und mit 31. Dezember 2003 außer Kraft.
+(2) Die §§ 30j Abs. 3 und 30k Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 15. November 1998 in Kraft.
 (3) § 2 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 tritt mit dem Sommersemester 1999 in Kraft. Die entsprechende Verordnung kann bereits vor dem Sommersemester 1999 erlassen werden; sie darf jedoch frühestens mit dem Sommersemester 1999 in Kraft gesetzt werden.
 
 ## § 50m
