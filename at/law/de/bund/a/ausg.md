@@ -40,7 +40,7 @@ Auszuschreibende Funktionen und Arbeitsplätze
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12108765","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12111921","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes:
@@ -93,26 +93,18 @@ Auszuschreibende Funktionen und Arbeitsplätze
 Umweltbundesamt;
 - 11. im Bereich des Bundesministeriums für Unterricht, Kunst und Sport:
 Generalsekretariat des Österreichischen Bundestheaterverbandes;
-- 12. im Bereich des Bundesministeriums für öffentliche Wirtschaft und Verkehr:
-  - a) Post- und Telegraphendirektionen,
-  - b) Bundesamt für Zivilluftfahrt,
-  - c) (Anm.: aufgehoben durch BGBl. Nr. 873/1992),
-  - d) Fernmeldetechnisches Zentralamt,
-  - e) Fernmeldezentralbauleitung,
-  - f) Rechenzentrum für die Post- und Telegraphenverwaltung,
-  - g) Postzeugverwaltung,
-  - h) Fernmeldezeugverwaltung,
-  - i) Bundesprüfanstalt für Kraftfahrzeuge;
-- 13. im Bereich des Bundesministeriums für Wissenschaft und Forschung:
+- 12. im Bereich des Bundesministeriums für Unterricht und kulturelle Angelegenheiten:
+  - a) Österreichische Nationalbibliothek,
+  - b) Bundesdenkmalamt,
+  - c) Staatliche Sammlungen,
+  - d) Museen;
+- 13. im Bereich des Bundesministeriums für Wissenschaft, Verkehr und Kunst:
   - a) Zentralanstalt für Meteorologie und Geodynamik,
-  - b) Österreichische Nationalbibliothek,
-  - c) Institut für österreichische Geschichtsforschung,
-  - d) Bundesdenkmalamt,
-  - e) Staatliche Sammlungen,
-  - f) Museen,
-  - g) Bundesversuchs- und Forschungsanstalt Arsenal,
-  - h) Geologische Bundesanstalt,
-  - i) Archäologisches Institut;
+  - b) Institut für österreichische Geschichtsforschung,
+  - c) Bundesforschungs- und Prüfzentrum Arsenal,
+  - d) Bundesprüfanstalt für Kraftfahrzeuge,
+  - e) Geologische Bundesanstalt,
+  - f) Österreichisches Archäologisches Institut;
 - 14. im Bereich sämtlicher Ressorts:
 Leitung einer in den Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
@@ -730,18 +722,16 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 § 63. Widerspricht die nach § 62 Abs. 1 getroffene Entscheidung dem Gutachten der Aufnahmekommission, so sind der Aufnahmekommission die Gründe mitzuteilen, die für diese Entscheidung maßgebend waren.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12109183","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 64","id":"NOR12111926","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
-Unterabschnitt E
-Aufnahmeverfahren mit Überprüfung im Dienstverhältnis
-Anwendungsbereich
-§ 64. Dieser Unterabschnitt ist auf folgende Verwendungen anzuwenden:
-- 1. Hilfsdienst (Verwendungen der Verwendungsgruppen A 7, E, PT 9 oder diesen gleichwertige Verwendungen),
+**Unterabschnitt E**
+**Aufnahmeverfahren mit Überprüfung im Dienstverhältnis**
+**Anwendungsbereich**
+§64. Dieser Unterabschnitt ist auf folgende Verwendungen anzuwenden:
+- 1. Hilfsdienst (Verwendungen der Verwendungsgruppen A 7 oder E oder diesen gleichwertige Verwendungen),
 - 2. Reinigungskräfte, ungelernte oder angelernte Arbeiter oder ungelernte oder angelernte Arbeiterinnen (Verwendungen der Verwendungsgruppen A 7, A 6, P 5 und P 4 oder diesen gleichwertige Verwendungen),
 - 3. Facharbeiter oder Facharbeiterinnen (Verwendungen der Verwendungsgruppe A 4, A 5, P 3 oder diesen gleichwertige Verwendungen),
-- 4. Zustelldienst und sonstige fachliche Hilfsdienste der Verwendungsgruppe PT 8 im Postbetriebsdienst der Post- und Telegraphenverwaltung,
-- 5. Bautrupparbeiter oder Bautrupparbeiterinnen der Post- und Telegraphenverwaltung und
-- 6. Lehrlinge.
+- 4. Lehrlinge.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12105087","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -967,12 +957,11 @@ Ausschreibungs- und Aufnahmeverfahrens
 § 86. Wird eine in einem befristeten Bundesdienstverhältnis befindliche Person im Rahmen eines Ausschreibungs- und Aufnahmeverfahrens in eine andere Verwendung im Bundesdienst übernommen, für die ebenfalls eine befristete Besetzung der Planstelle vorgesehen ist, so gilt dies nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 oder gleichartiger Vorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, ist auch der vor dieser neuerlich befristeten Dauer liegende Zeitraum zu berücksichtigen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12105109","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 87","id":"NOR12111927","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
-Mitwirkung der Dienstnehmervertretung in
-Bereichen, auf die das PVG nicht anzuwenden ist
+**Mitwirkung der Dienstnehmervertretung in Bereichen, auf die das PVG nicht anzuwenden ist**
 § 87. Bei der Ausschreibung einer Funktion, eines Arbeitsplatzes oder einer Planstelle und der Entscheidung über die Weiterbestellung auf einer nach § 9 des Bundesministeriengesetzes 1986 befristet besetzten Funktion stehen die den zuständigen Organen der Personalvertretung zukommenden Befugnisse
-- 1. im Bereich der Post- und Telegraphenverwaltung und
+- 1. in der Post und Telekom Austria Aktiengesellschaft (PTA), in einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, und in der Fernmeldehoheitsverwaltung sowie
 - 2. in Bundesbetrieben, auf die der II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, anzuwenden ist,
 den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinnen zu.
 
