@@ -22,6 +22,20 @@ language_status: "official"
 (2) § 14 Z 2, 3 und 6 gelten ab 1. Jänner 1986. § 14 Z 5 gilt auch für alle Übertragungen in das Mit- oder Wohnungseigentum nach dem 31. März 1979, sofern § 15 des Wohnungsgemeinnützigkeitsgesetzes nach Maßgabe seines § 39 anzuwenden ist.
 (3) Kommt in anderen Bundesgesetzen eine Verweisung auf § 20 Abs. 3 und 4 des Wohnungsgemeinnützigkeitsgesetzes vor, so tritt an deren Stelle die Verweisung auf § 20 Abs. 3 des Wohnungsgemeinnützigkeitsgesetzes.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12162008","since":"1992-10-01"} -->
+
+**VIII. Abschnitt**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 827/1992, zu § 14, BGBl. Nr. 139/1979)**
+§ 29. (Anm.: Abs. 1 Inkrafttreten)
+(Anm.: Abs. 2 bis 6 betreffen andere Rechtsvorschriften)
+(7) Hatte die letzte Abrechnung der Heiz- und Warmwasserkosten für die Aufteilung der Energiekosten zu erfolgen:
+- 1. vor dem 1. Oktober 1992 nicht unter Anwendung des § 14 Abs. 1 zweiter Satz WGG oder
+- 2. vor dem 31. Dezember 1992 nicht unter Anwendung des § 19 Abs. 1 Z 1 zweiter Halbsatz WEG 1975 oder
+- 3. vor dem 1. Oktober 1992 nicht unter Anwendung des § 24 Abs. 1 MRG,
+so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen dieses Bundesgesetzes nur dann, wenn alle Wärmeabnehmer mit dem Wärmeabgeber dies schriftlich vereinbaren.
+
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12148568","since":"1985-01-01","amended_by":"BGBl. Nr. 482/1984"} -->
 
@@ -95,6 +109,41 @@ language_status: "official"
 (2) Der Berechnung des Entgelts (Preis) gemäß Abs. 1 sind die für die widmungsgemäße Benützung der Baulichkeit aufgewendeten Baukosten einschließlich notwendiger Rückstellungen, die Grundkosten und die Aufschließungskosten und sonstige Kosten, soweit sie für die Errichtung und Bewohnbarmachung der Baulichkeit erforderlich sind, wie Bauverwaltungs- und Finanzierungskosten, zugrunde zu legen; hiebei sind die Grundkosten mit den Kosten des Grunderwerbs unter Bedachtnahme auf die in der Zwischenzeit eingetretene Änderung des Geldwertes (§ 17 Abs. 4 zweiter Satz) zuzüglich einer Abgeltung für notwendige und nützliche Aufwendungen, höchstens jedoch mit dem Verkehrswert zu berücksichtigen. Maßgebend sind die Verhältnisse zum Zeitpunkt der ersten Überlassung des Gebrauchs, der Übertragung des Eigentums (Miteigentum) oder Einräumung des Wohnungseigentums.
 (3) Der Bundesminister für Bauten und Technik kann durch Verordnung Richtlinien erlassen, welche auf der Grundlage der vorstehenden Absätze und unter Beachtung der §§ 14 und 15 nähere Bestimmungen für die Berechnung des Entgelts (Preis) zu enthalten haben. Dabei ist auch von durchschnittlichen Betriebsverhältnissen gemeinnütziger Bauvereinigungen auszugehen. Eine Regelung des Betrages gemäß § 14 Abs. 1 Z 6 kann mit rückwirkender Kraft ausgestattet werden. Vor Erlassung der Verordnung ist auch jeder gemäß § 5 Abs. 1 anerkannte Revisionsverband anzuhören.
 (4) Bei Überlassung nach begünstigter Rückzahlung gemäß dem Rückzahlungsbegünstigungsgesetz 1987, BGBl. Nr. 340, von zur Errichtung der Baulichkeit gewährten Darlehen aus öffentlichen Mitteln können bei der Berechnung des Entgelts und der neben dem Entgelt zu leistenden Beträge (§ 17) abweichend von den Absätzen 1 und 2, Größe, Art, Beschaffenheit, Lage, Ausstattungs- und Erhaltungszustand der Wohnung oder sonstigen Räumlichkeiten sowie der Baulichkeit oder mehrerer Baulichkeiten, die vergleichbare Merkmale aufweisen, zugrunde gelegt werden.
+
+## Art. 1 § 14
+<!-- {"label":"Art. 1 § 14","id":"NOR12148580","since":"1992-10-01","amended_by":"BGBl. Nr. 827/1992"} -->
+
+**Berechnung des Entgelts**
+§ 14. (1) Das angemessene Entgelt für die Überlassung des Gebrauches einer Wohnung oder eines Geschäftsraumes ist mit der Besonderheit, daß bei einzelnen Betriebskostenarten und den Kosten für den Betrieb gemeinschaftlicher Anlagen – sofern nicht das Heizkostenabrechnungsgesetz, BGBl. Nr. 827/1992, anzuwenden ist – die Berechnung auch nach dem Verhältnis der unterschiedlichen Nutzungsmöglicheiten (Anm.: richtig: Nutzungsmöglichkeiten) erfolgen kann, unter Bedachtnahme auf § 13 nach dem Verhältnis der Nutzflächen zu berechnen, sofern nicht zwischen der Bauvereinigung und allen Mietern oder sonstigen Nutzungsberechtigten einer Baulichkeit schriftlich ein anderer Aufteilungsschlüssel vereinbart wurde. Die vom Mieter oder sonstigen Nutzungsberechtigten vor Abschluß des Vertrages oder zu diesem Anlaß zusätzlich erbrachten Beiträge zur Finanzierung des Bauvorhabens sind bei der Berechnung des Entgelts betragsmindernd zu berücksichtigen. Bei der Berechnung des Entgelts dürfen angerechnet werden:
+- 1. ein Betrag für die Absetzung für Abnützung, deren Ausmaß sich nach den Grundsätzen einer ordnungsmäßigen Wirtschaftsführung bestimmt; weicht die Tilgung der Fremdmittel einschließlich der Darlehen aus öffentlichen Mitteln von der Absetzung für Abnützung ab, ist diese Tilgung anstelle der Absetzung für Abnützung anzurechnen;
+- 2. die auf Grund des Schuldscheines (der Schuldscheine) vorzunehmende Verzinsung der Fremdmittel einschließlich der Darlehen aus öffentlichen Mitteln;
+- 3. die angemessene Verzinsung der Eigenmittel, wobei im Falle der Errichtung von Wohnungen, Eigenheimen, Heimen und Geschäftsräumen die Zinsen den Eckzinssatz gemäß § 20 des Kreditwesengesetzes um höchstens 1 v. H. jährlich übersteigen dürfen;
+- 4. im Falle der Einräumung eines Baurechtes, der Bauzins;
+- 5. ein angemessener Betrag zur Bildung einer Rückstellung zur ordnungsmäßigen Erhaltung und für in absehbarer Zeit vorzunehmende nützliche Verbesserungen; die Rückstellung darf zur Deckung der Kosten von Verbesserungsarbeiten nur dann verwendet werden, wenn die ordnungsmäßige Erhaltung gewährleistet ist;
+- 6. ein im Sinne der Grundsätze des § 23 gerechtfertigter Betrag zur Deckung der Verwaltungskosten;
+- 7. ein Betrag zur Deckung der sonstigen Betriebskosten im Sinne des Mietrechtsgesetzes, der Kosten für den Betrieb gemeinschaftlicher Anlagen sowie zur Deckung der von der Liegenschaft laufend zu entrichtenden öffentlichen Abgaben;
+- 8. Rücklagen im Ausmaß von höchstens 2 v. H. der Beträge aus Z. 1 bis 5 und
+- 9. die Umsatzsteuer gemäß dem Umsatzsteuergesetz 1972, BGBl. Nr. 223, wobei alle Aufwendungen, die dem Mieter oder sonstigen Nutzungsberechtigten auf- oder verrechnet werden, um die darauf entfallenden Vorsteuerbeträge zu entlasten sind.
+Ändern sich die der Berechnung des Entgelts zugrunde zu legenden Beträge, so ändert sich das Entgelt entsprechend.
+(2) Reicht die Rückstellung zur ordnungsmäßigen Erhaltung auch unter Einrechnung der Einnahmen aus der Vermietung oder Überlassung von Dach- oder Fassadenflächen zu Werbezwecken und unter Berücksichtigung des Erhaltungs- und Verbesserungsbeitrages nach § 14d zur ordnungsmäßigen Erhaltung der Baulichkeit oder von Baulichkeiten, sofern diese hinsichtlich der Berechnung des Entgelts eine wirtschaftliche Einheit bilden, nicht aus, so kann die Bauvereinigung bei Gericht zur Deckung des Fehlbetrages eine Erhöhung des Betrages nach Abs. 1 Z 5 begehren. Das Gericht hat darüber zu entscheiden, von wann an und in welchem Umfang dieser Betrag erhöht wird und, unter Bedachtnahme auf die wirtschaftliche Lage der Mieter und sonstigen Nutzungsberechtigten, auf welche Zeit der erhöhte Betrag zu entrichten ist; der Zeitraum darf aber zehn Jahre nicht übersteigen. Der erhöhte Betrag ist für alle Mieter oder sonstigen Nutzungsberechtigten im gleichen Verhältnis zum bisher Geleisteten festzusetzen. Wurde zur Deckung des Fehlbetrags eigenes oder fremdes Kapital verwendet, so sind Verzinsung, Tilgung und Geldbeschaffungskosten anzurechnen. Schriftliche Vereinbarungen mit allen Mietern oder sonstigen Nutzungsberechtigten über die Erhöhung des Betrages nach Abs. 1 Z 5 sind zulässig. Arbeiten, die kraft eines öffentlich-rechtlichen Auftrags vorzunehmen sind oder die der Behebung von der Sicherheit von Personen oder Sachen gefährdenden Baugebrechen dienen, sowie die zur Aufrechterhaltung des Betriebes von bestehenden Wasserleitungs-, Lichtleitungs-, Gasleitungs-, Beheizungs- (einschließlich der zentralen Wärmeversorgungsanlagen), Kanalisations- und sanitären Anlagen erforderlichen Arbeiten sind vorweg durchzuführen.
+(3) Wird vor Durchführung einer Erhaltungsarbeit eine Erhöhung des Betrages nach Abs. 1 Z 5 begehrt, so hat das Gericht auf Antrag zunächst dem Grunde nach zu entscheiden, ob und inwieweit die bestimmt bezeichnete Erhaltungsarbeit die Erhöhung des Betrages nach Abs. 1 Z 5 rechtfertigt und innerhalb welches Zeitraumes, der zehn Jahre nicht übersteigen darf, die dafür erforderlichen Kosten aus der Rückstellung (Abs. 1 Z 5) zu decken sind.
+(4) Verpflichtet sich die Bauvereinigung, die in der Grundsatzentscheidung (Abs. 3) genannten Erhaltungsarbeiten innerhalb einer angemessenen Frist in Angriff zu nehmen und durchzuführen, so kann das Gericht auf Antrag aussprechen, daß eine vorläufige Erhöhung des Betrages nach Abs. 1 Z 5 zulässig ist. Beginn und Ausmaß dieser vorläufigen Erhöhung sind unter Berücksichtigung der bereits vorliegenden Verfahrensergebnisse so festzusetzen, daß sie das sich in der endgültigen Erhöhung voraussichtlich ergebende Ausmaß nicht übersteigen. Hält die Bauvereinigung ihre Pflicht zur Durchführung der Arbeiten nicht ein, so hat sie – unbeschadet der Bestimmungen des § 14c – die aus der vorläufigen Erhöhung des Betrages nach Abs. 1 Z 5 sich ergebenden Mehrbeträge samt einer angemessenen Verzinsung zurückzuerstatten.
+(5) Werden an einer Baulichkeit Sanierungsmaßnahmen (§ 11 des Wohnhaussanierungsgesetzes) vorgenommen, für die eine Förderung auf Grund des Wohnhaussanierungsgesetzes gewährt worden ist, sind die zur Finanzierung erforderlichen Darlehen innerhalb eines Zeitraumes zurückzuzahlen, der zehn Jahre nicht übersteigt und ist außerdem zur Finanzierung der Sanierungsmaßnahmen (Deckung des Fehlbetrages) eine Erhöhung des Betrages nach Abs. 1 Z 5 notwendig, so gelten Sanierungsmaßnahmen in den Verfahren zur Erhöhung dieses Betrages als Erhaltungsarbeiten. Die Erhöhung des Betrages nach Abs. 1 Z 5 darf jedoch nicht das Ausmaß übersteigen, das sich bei bloßer Durchführung von Erhaltungsarbeiten (§ 14a) ohne Gewährung öffentlicher Förderungsmittel nach dem Wohnhaussanierungsgesetz ergeben würde.
+(6) Beträge, die zur Tilgung und Verzinsung von rückzuzahlenden Eigen- oder Fremdmitteln zur Senkung des Entgelts gegeben wurden, sind bei der Berechnung des Entgelts betragsmindernd zu berücksichtigen und können ab dem Zeitpunkt der vereinbarten Rückzahlung nach Maßgabe der übrigen vertraglichen Vereinbarungen bei der Berechnung des Entgelts angerechnet werden.
+(7) Beträge gemäß Abs. 1 Z. 1 und 2, die nicht mehr zur Verzinsung und Tilgung von Fremdmitteln einschließlich von Darlehen aus öffentlichen Mitteln verwendet werden, können unverändert der Berechnung des Entgelts zugrunde gelegt werden. Diese Beträge sind unbeschadet der Bestimmung des Abs. 6
+- 1. zur verstärkten Tilgung anderer noch aushaftender Fremdmittel, soweit Vertragsbestimmungen dem nicht entgegenstehen,
+- 2. weiters zur verstärkten Tilgung von noch aushaftenden Darlehen aus öffentlichen Mitteln zu verwenden,
+- 3. sodann für fünf Jahre der Rückstellung nach Abs. 1 Z. 5 und
+- 4. danach Rücklagen zuzuführen.
+(8) Das Entgelt für die Benützung von Einstellplätzen (Garagen) und Abstellplätzen ist angemessen, wenn es das ortsübliche Entgelt nicht überschreitet. Ändern sich die in den nachfolgenden Z. 1 und 2 angeführten Beträge, so ändert sich das Entgelt im Ausmaß der Veränderungen dieser Entgeltbestandteile.
+Das Entgelt ist zu verwenden:
+- 1. zur Deckung der Betriebskosten für jene Baulichkeit, der die Errichtungskosten der Einstellplätze (Garagen) oder Abstellplätze zugerechnet wurden,
+- 2. zur Deckung der Verwaltungskosten im in der Verordnung gemäß § 13 Abs. 3 festgesetzten Ausmaß und
+- 3. für die Rückstellung zur ordnungsmäßigen Erhaltung (Abs. 1 Z. 5) dieser Baulichkeit.
+Der Betrag nach Z. 1 ist bei erstmaliger Festsetzung des Entgelts im Ausmaß von 25 v. H. des Entgelts zu berechnen und ändert sich im Verhältnis der Veränderung der Betriebskosten.
+(9) Nach § 7 Abs. 1 sind zu verwenden Beträge, die
+- 1. auf Grund der Entgeltsberechnung nach § 13 Abs. 4 eingehoben wurden und keiner weiteren Verwendung nach den vorstehenden Absätzen mehr unterliegen, weiters
+- 2. vor Abschluß des Vertrages oder zu diesem Anlaß nach § 13 Abs. 4 in Verbindung mit § 14 Abs. 1 dritter Satz erbrachte und unter sinngemäßer Anwendung des § 17 rückzahlbare Beträge.
 
 ## Art. 1 § 14a
 <!-- {"label":"Art. 1 § 14a","id":"NOR12148581","since":"1986-01-01","amended_by":"BGBl. Nr. 559/1985"} -->
@@ -417,15 +466,21 @@ language_status: "official"
 (Anm.: Änderung des Aktiengesetzes 1965, BGBl. Nr. 98/1965)
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12162005","since":"1986-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12148614","since":"1992-10-01","amended_by":"BGBl. Nr. 827/1992"} -->
 
-**Artikel IV**
-**Inkrafttreten und Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 559/1985, zu § 14d, BGBl. Nr. 139/1979)**
-- 1. Dieses Bundesgesetz tritt mit 1. Jänner 1986 in Kraft.
-(Anm.: Z 2 bis 8 betreffen andere Rechtsvorschriften)
-- 9. Die Bestimmungen des § 14d des Wohnungsgemeinnützigkeitsgesetzes sind – mit Ausnahme des Abs. 5 – auch auf jene Erhaltungsbeiträge anzuwenden, deren Vorschreibung auf § 14 d des Wohnungsgemeinnützigkeitsgesetzes in der am 1. Jänner 1985 in Geltung gestandenen Fassung beruht.
-(Anm.: Z 10 und 11 betreffen andere Rechtsvorschriften)
+**ARTIKEL IV**
+**Inkrafttreten und Vollziehung**
+(1) 1. Die Bestimmungen der §§ 13, 14, 15, 18, 19, 21 und 22 sowie Artikel II dieses Bundesgesetzes treten am 1. Jänner 1980 in Kraft.
+- 2. Eine Verordnung gemäß § 13 Abs. 3 kann nach Kundmachung dieses Bundesgesetzes erlassen werden, tritt aber frühestens am 1. Jänner 1980 in Kraft.
+- 3. § 30 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 827/1992 tritt mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
+(2) Mit der Vollziehung sind betraut:
+- 1. der Bundesminister für Justiz hinsichtlich des § 9 Abs. 5, des § 13 Abs. 4, des § 14 ohne Abs. 9, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 16 und 17, des § 19 Abs. 2, der §§ 20, 21 und 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 14, 16 und 18 Z 1, 2, 3, 4, 10;
+- 2. der Bundesminister für Finanzen hinsichtlich des § 1 Abs. 3;
+- 3. der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich des § 30;
+- 4. die Landesregierungen, unbeschadet des Abs. 3, hinsichtlich der übrigen Bestimmungen.
+(3) Die Erlassung von Durchführungsverordnungen – ausgenommen die Verordnung gemäß § 39 Abs. 18 Z 6 – und die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG obliegt dem Bundesminister für wirtschaftliche Angelegenheiten, wobei die Verordnung gemäß § 23 Abs. 4 im Einvernehmen mit dem Bundesminister für Justiz zu erlassen ist.
+____________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12162007","since":"1991-03-01"} -->
