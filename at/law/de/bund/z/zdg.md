@@ -39,7 +39,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (3) Durch Verordnung des Bundesministers für Inneres können im Einvernehmen mit dem Hauptausschuß des Nationalrates weitere Dienstleistungsgebiete bestimmt werden, die dem Abs.1 entsprechen und in ihrer Bedeutung den in Abs.2 genannten Leistungen für die Allgemeinheit gleichkommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12065682","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40044074","since":"2003-08-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann als Träger des Zivildienstes anerkannt sind. Im Anerkennungsbescheid ist anzugeben,
 - 1. welche Tätigkeiten die Zivildienstpflichtigen bei der Einrichtung zu verrichten haben und
@@ -57,8 +57,8 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 - 3. der Rechtsträger der Einrichtung die ihm nach Abschnitt VI obliegenden Pflichten nicht erfüllt.
 (5) Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem Sitz der Einrichtung. Der Landeshauptmann hat vor Erlassung der Bescheide nach Abs. 1 und 4 Z 2 und 3 ein Gutachten des Zivildienstrates einzuholen. Im Anerkennungsverfahren hat sich der Zivildienstrat zur Eignung der Einrichtung als Träger des Zivildienstes, im Widerrufsverfahren zur Frage zu äußern, ob auf Grund bestehender Mängel oder wegen Verletzung der dem Rechtsträger obliegenden Pflichten die Anerkennung der Einrichtung widerrufen werden soll. Wird dieses Gutachten nicht binnen drei Monaten erstattet, so ist der Landeshauptmann berechtigt, seine Entscheidung zu treffen, ohne das Gutachten abzuwarten.
 (5a) Sofern sich der Antrag eines Rechtsträgers auf die Erhöhung der Anzahl bereits zugelassener Zivildienstplätze bezieht, kann der Landeshauptmann, wenn er am Vorliegen der Voraussetzungen gemäß Abs. 3 nicht zweifelt, von der Einholung eines Gutachtens des Zivildienstrates absehen, den Bescheid gemäß Abs. 1 ohne weiteres Verfahren erlassen und dem Bundesminister für Inneres zur Kenntnis bringen. Dieser kann, wenn er das Vorliegen der Voraussetzungen des Abs. 3 für zweifelhaft hält, hierüber ein Gutachten des Zivildienstrates einholen.
-(6) Der Bundesminister für Inneres hat mindestens einmal jährlich im „Amtsblatt zur Wiener Zeitung'' oder in anderer geeigneter Weise, insbesondere in einem „Verlautbarungsblatt für den Zivildienst'' ein Verzeichnis der als geeignete Träger des Zivildienstes anerkannten Einrichtungen zu veröffentlichen. In das Verzeichnis sind nur solche Einrichtungen aufzunehmen, für die der Rechtsträger dem Bundesminister für Inneres eine Bedarfsanmeldung im Sinne des § 8 Abs. 3 erstattet hat. In das Verzeichnis sind insbesondere der Name des Rechtsträgers und der Einrichtung, die Anzahl der bei der Einrichtung zur Verfügung stehenden Zivildienstplätze und die von den Zivildienstpflichtigen bei der Einrichtung zu erbringenden Tätigkeiten aufzunehmen.
-(7) Das Verzeichnis gemäß Abs. 6 hat der Bundesminister für Inneres vor Veröffentlichung dem Hauptausschuß des Nationalrates zur Kenntnis zu bringen.
+(6) Der Bundesminister für Inneres hat mindestens einmal jährlich im „Amtsblatt zur Wiener Zeitung” oder in anderer geeigneter Weise, insbesondere in einem „Verlautbarungsblatt für den Zivildienst” ein Verzeichnis der als geeignete Träger des Zivildienstes anerkannten Einrichtungen zu veröffentlichen. In das Verzeichnis sind nur solche Einrichtungen aufzunehmen, für die der Rechtsträger dem Bundesminister für Inneres eine Bedarfsanmeldung im Sinne des § 8 Abs. 3 erstattet hat. In das Verzeichnis sind insbesondere der Name des Rechtsträgers und der Einrichtung, die Anzahl der bei der Einrichtung zur Verfügung stehenden Zivildienstplätze und die von den Zivildienstpflichtigen bei der Einrichtung zu erbringenden Tätigkeiten aufzunehmen.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40014266","since":"2001-01-01","amended_by":"BGBl. I Nr. 133/2000"} -->
@@ -923,7 +923,7 @@ Name, Geburtsdatum, Sozialversicherungsnummer, Geburtsort und Adresse des Zivild
 (7) Sofern der Dienst gemäß § 12b vor dem 1. Jänner 2001 angetreten wurde, ist der Bundesminister für Inneres ermächtigt, anerkannten Trägern die Kosten, die ihnen daraus entstanden sind, bis zum zuletzt mit Verordnung gemäß § 12b Abs. 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 133/2000 festgesetzten Betrag zu ersetzen.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40021237","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 76c","id":"NOR40044099","since":"2003-08-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 76c. (1) (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 12b Abs. 1 und § 75b in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -940,8 +940,8 @@ Name, Geburtsdatum, Sozialversicherungsnummer, Geburtsort und Adresse des Zivild
 (13) § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 tritt mit 1. Jänner 1999 in Kraft.
 (14) Die §§ 8 Abs. 1, 25a Abs. 2, 27 Abs. 1 Z 2, 31 Abs. 5, 38 Abs. 1 Z 2, 41 Abs. 1, Abs. 2 Z 1 und Abs. 3, 57a Abs. 2, 65, sowie 76b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2000 sowie der Entfall der §§ 10 Abs. 1 und 2, 18a, 25 Abs. 2 Z 2, 28, 31 Abs. 1 Z 1a und 1b, 38 Abs. 1 Z 3 und 4 sowie Abs. 2 und 41 Abs. 2 Z 2 treten mit 1. Juni 2000 in Kraft.
 (15) Die §§ 3 Abs. 2, 5 Abs. 2, 8 Abs. 3 und 3a, 8 Abs. 6 Z 2, 9 Abs. 2, 12b Abs. 8 bis 12, 21 Abs. 2, 25 Abs. 1, Abs. 1a und Abs. 2 Z 3 und 4, 25a, 27 Abs. 1, 28, 28a, 32 Abs. 1 und 4, 32a Abs. 1, 34 Abs. 2 Z 4, 34 Abs. 3, 37b Abs. 1 Z 1, 37d Abs. 1, 42, 43 Abs. 2 Z 1, 54a, 55 Abs. 1 und 3, 56 Abs. 2, 57 Abs. 2, 57a Abs. 2, 65, 67 sowie 76b Abs. 6 und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2000 treten mit 1. Jänner 2001 in Kraft.
-(16) Die §§ 9 Abs. 3, 29, 30 und 41 treten mit 31. Dezember 2000 außer Kraft. Mit Ablauf des 31. Dezember 2004 treten der Abschnitt VIIa sowie in § 3 Abs. 2 die Worte “und Dienst in den Bereichen Umweltschutz und Jugendarbeit” außer Kraft und wird der Beistrich durch einen Punkt ersetzt.
-(17) Mit Ablauf des 31. Dezember 2004 tritt § 12b Abs. 8 bis 12 außer Kraft und tritt § 12b Abs. 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 133/2000 wieder in Kraft.
+(16) Die §§ 9 Abs. 3, 29, 30 und 41 treten mit 31. Dezember 2000 außer Kraft.
+(Anm.: Abs. 17 tritt mit 1. August 2003 außer Kraft)
 (18) § 75a in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2001 tritt mit 1. April 2001 in Kraft.
 (19) Die §§ 26 Abs. 2, 28 Abs. 2 und 4 Z 1 und Z 2, 61, 62 Abs. 1 und 2, 63, 64 Abs. 1, 65, 66, 67, 68 Abs. 1 und 2, 69 sowie 69a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 
