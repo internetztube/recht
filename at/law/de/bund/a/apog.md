@@ -63,6 +63,11 @@ Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe
 (7) Vor Erlassung von Verordnungen nach den Abs. 1 bis 5 ist die Landesgeschäftsstelle der Österreichischen Apothekerkammer und die zuständige Arbeiterkammer zu hören. Auf Grund des Abs. 6 erlassene Verordnungen sind ohne Verzug dem Landeshauptmann, der Österreichischen Apothekerkammer und der zuständigen Arbeiterkammer mitzuteilen.
 (8) Waren, deren Verkauf den Apotheken nicht ausschließlich vorbehalten ist, ausgenommen Mittel zur Leistung Erster Hilfe und Verbandstoffe, dürfen während der Ladenschlußzeiten der zu ihrem Verkauf gleichfalls berechtigten Handelsgewerbetreibenden in Apotheken nicht abgegeben werden.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12128916","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+
+§ 8a. Innerhalb des in § 10 Abs. 3 und 4 genannten Umkreises dürfen dringend benötigte Arzneimittel an Patienten durch apothekeneigene Zustelleinrichtungen zugestellt werden.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12128917","since":"1907-01-10"} -->
 
@@ -72,6 +77,23 @@ Konzessionierte Apotheken.
 Konzession.
 Der Betrieb einer öffentlichen Apotheke, welche nicht auf einem Realrechte beruht (radizierte, verkäufliche Apotheken), ist nur auf Grund einer besonderen behördlichen Bewilligung (Konzession) zulässig.
 In der Konzessionsurkunde ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen. Bei Apotheken, welche schon früher betrieben worden sind, ist der bisherige Standort aufrecht zu erhalten. Die Konzession hat nur für den Standort Geltung.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12128918","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+
+**Sachliche Voraussetzungen der Konzessionserteilung**
+§ 10. (1) Die Konzession für eine neu zu errichtende öffentliche Apotheke ist zu erteilen, wenn
+- 1. in der Gemeinde des Standortes der öffentlichen Apotheke ein Arzt seinen ständigen Berufssitz hat und
+- 2. ein Bedarf an einer neu zu errichtenden öffentlichen Apotheke besteht.
+(2) Ein Bedarf besteht nicht, wenn
+- 1. die Zahl der von der künftigen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke aus zu versorgenden Personen weniger als 5 500 beträgt oder
+- 2. die Entfernung zwischen der künftigen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke und der Betriebsstätte der nächstgelegenen bestehenden öffentlichen Apotheke weniger als 500 m beträgt oder
+- 3. die Zahl der von der Betriebsstätte einer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen sich infolge der Neuerrichtung verringert und weniger als 5 500 betragen wird.
+(3) Zu versorgende Personen gemäß Abs. 2 Z 1 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der künftigen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus der neu zu errichtenden öffentlichen Apotheke zu versorgen sein werden.
+(4) Zu versorgende Personen gemäß Abs. 2 Z 3 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der Betriebsstätte der bestehenden öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus dieser bestehenden öffentlichen Apotheke weiterhin zu versorgen sein werden.
+(5) Beträgt die Zahl der ständigen Einwohner im Sinne der Abs. 3 oder 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigen.
+(6) Die Entfernung gemäß Abs. 2 Z 2 darf ausnahmsweise unterschritten werden, wenn es besondere örtliche Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung dringend gebieten.
+(7) Zur Frage des Bedarfes an einer neu zu errichtenden öffentlichen Apotheke ist ein Gutachten der Österreichischen Apothekerkammer einzuholen. Soweit gemäß § 29 Abs. 4 und 5 Ärzte betroffen sind, ist auch ein Gutachten der Österreichischen Ärztekammer einzuholen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12128919","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
@@ -104,6 +126,13 @@ der für einen angestellten Apotheker im Volldienst zu entrichtenden Gehaltskass
 Der Inhaber einer öffentlichen Apotheke sowie der verantwortliche Leiter einer solchen ist verpflichtet, den Betrieb der Apotheke ununterbrochen aufrecht zu erhalten; ebenso darf bei der Übernahme einer Apotheke durch einen Dritten in deren Betriebe keine Unterbrechung eintreten.
 Beabsichtigt der Inhaber der Apotheke den Betrieb einzustellen, so hat er mindestens zwei Monate vorher der Behörde die Anheimsagung der Konzession anzuzeigen.
 Wird der Betrieb einer öffentlichen konzessionierten Apotheke gegen die vorstehenden Vorschriften unterbrochen oder eingestellt, so kann die Behörde den Betrieb, falls die Aufrechterhaltung desselben durchführbar und mit Rücksicht auf das Bedürfnis der Bevölkerung wünschenswert ist, für Rechnung des Inhabers der Apotheke bis zur Wiederaufnahme durch den Berechtigten oder bis zur vorschriftsmäßigen Anheimsagung der Konzession von Amts wegen einem verantwortlichen Leiter oder Stellvertreter übertragen, dessen Entlohnung von der Behörde nach Anhörung der Standesvertretung festgesetzt wird.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12128922","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+
+**Verlegung**
+§ 14. (1) Die Verlegung einer Apotheke innerhalb des festgesetzten Standortes (§ 9 Abs. 2) bedarf der behördlichen Genehmigung.
+(2) Die Verlegung einer öffentlichen Apotheke an einen anderen Standort ist zu bewilligen, wenn die Voraussetzungen des § 10 zutreffen und überdies von dem neuen Standort aus der Bedarf des Gebietes besser befriedigt werden kann.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12128923","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
@@ -364,6 +393,14 @@ Soweit jedoch nach diesem Gesetz die politischen Bezirksbehörden in erster Inst
 § 47. (1) Der Landeshauptmann hat den Antrag ohne weiteres Verfahren abzuweisen, wenn aus dem Konzessionsantrag und den angeschlossenen Belegen hervorgeht, daß den im § 46 bezeichneten Erfordernissen nicht entsprochen wurde.
 (2) Ein Konzessionsantrag eines Bewerbers ist vom Landeshauptmann auch dann ohne weiteres Verfahren abzuweisen, wenn ein früherer Antrag eines anderen Bewerbers um die Errichtung einer neuen Apotheke an demselben Standort wegen des Fehlens der im § 10 bezeichneten sachlichen Voraussetzungen abgewiesen worden ist, von dem Datum der Zustellung des letzten in der Angelegenheit ergangenen Bescheides an gerechnet nicht mehr als zwei Jahre vergangen sind und eine wesentliche Veränderung in den für die frühere Entscheidung maßgebenden lokalen Verhältnissen nicht eingetreten ist. Ohne weiteres Verfahren abzuweisen ist ein Antrag für den Standort einer gemäß § 3 Abs. 7 geschlossenen Apotheke vor Ablauf von zwei Jahren nach Zurücklegung der Konzession. Ebenso ist zu verfahren, wenn in der Gemeinde des angesuchten Standortes die Bewilligung zur Errichtung einer Filialapotheke vor weniger als fünf Jahren erteilt wurde.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR12128960","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+
+§ 48.
+Verlautbarung bei Neuerrichtungen.
+Längstens innerhalb 14 Tagen nach Einlangen eines Gesuches um die Bewilligung zum Betriebe einer neu zu errichtenden Apotheke hat die politische Landesbehörde, falls das Gesuch nicht im Sinne der Bestimmungen des vorhergehenden Paragraphen ohne weiteres Verfahren abgewiesen worden ist, die Bewerbung unter Anführung des Namens, der Berufsstellung und des Wohnortes des Gesuchstellers und des für die Apotheke in Aussicht genommenen Standortes auf Kosten des Gesuchstellers in der für amtliche Bekanntmachungen bestimmten Zeitung zu verlautbaren.
+(2) In diese Verlautbarung ist eine Bestimmung aufzunehmen, daß die Inhaber öffentlicher Apotheken sowie gemäß § 29 Abs. 4 und 5 betroffene Ärzte, welche den Bedarf an der neuen öffentlichen Apotheke als nicht gegeben erachten, etwaige Einsprüche gegen die Neuerrichtung innerhalb längstens sechs Wochen, vom Tage der Verlautbarung an gerechnet, bei der Bezirksverwaltungsbehörde, in deren Bezirk der Standort der neuen öffentlichen Apotheke in Aussicht genommen ist, geltend machen können, daß später einlangende Einsprüche aber nicht in Betracht gezogen werden.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12128961","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
@@ -380,6 +417,17 @@ Nach Durchführung der Erhebungen ist das Gesuch unter Anschluß der sämtlichen
 § 50.
 Mitwirkung der Standesvertretung
 Nach Wiedereinlangen des Gesuches hat der Landeshauptmann die zuständige Standesvertretung der Apotheker und die Ärztekammer einzuladen, innerhalb vier Wochen beim Amt der Landesregierung Einsicht in das Gesuch und die Gesuchsbeilagen zu nehmen und allenfalls in dieser Frist eine Äußerung abzugeben.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12128963","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+
+§ 51.
+Entscheidung über das Konzessionsgesuch.
+Über Gesuche um die Erteilung der Konzession zum Betriebe einer öffentlichen Apotheke entscheidet die politische Landesbehörde, in deren Verwaltungsgebiete der Standort der Apotheke gelegen oder in Aussicht genommen ist.
+Kommen in dem im § 49, zweiter Absatz, vorgesehenen Falle mit Rücksicht auf den für die Apotheke gewählten Standort auch Gemeinden des Verwaltungsgebietes anderer politischer Landesbehörden in Betracht, so hat die im ersten Absatze bezeichnete Landesbehörde über die Konzessionserteilung im Einvernehmen mit diesen letzteren Behörden zu entscheiden. Wenn zwischen den Landesbehörden eine Übereinstimmung nicht zu stande kommt, entscheidet das Ministerium des Innern.
+(3) Gegen eine Entscheidung des Landeshauptmannes, mit welcher die Konzession zum selbständigen Betriebe einer öffentlichen Apotheke verweigert wird, steht dem Antragsteller, gegen die Erteilung der Konzession aber denjenigen Inhabern öffentlicher Apotheken und gemäß § 29 Abs. 4 und 5 betroffenen Ärzten, welche gemäß § 48 Abs. 2 rechtzeitig einen Einspruch erhoben haben, die Berufung an das Bundeskanzleramt zu.
+(4) Im Bescheid, mit welchem die Konzession zum Betrieb einer öffentlichen Apotheke erteilt wird, ist die Verpflichtung zur Entrichtung der Konzessionstaxe (§ 11) auszusprechen.
+(Anm.: Abs. 5 aufgehoben durch Art. I Z 37, BGBl. Nr. 502/1984.)
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12128964","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
@@ -476,6 +524,15 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 **Vollziehung**
 § 69. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Umweltschutz, hinsichtlich des § 12 Abs. 4 und des § 15 Abs. 2 im Einvernehmen mit dem Bundesminister für Justiz betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161694","since":"1990-06-30"} -->
+
+**Artikel II**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. Nr. 362/1990, zu § 29, RGBl. Nr. 5/1907)**
+(1) Die gemäß § 29 Abs. 4 und 5 betroffenen Ärzte, die nach dem 1. Jänner 1985 und vor dem Inkrafttreten dieses Bundesgesetzes in einem Verfahren betreffend die Neuerrichtung einer öffentlichen Apotheke nicht als Partei beigezogen waren, können ihre Parteienrechte bis längstens sechs Monate nach Inkrafttreten dieses Bundesgesetzes geltend machen.
+(2) Wurden Parteien im Sinne des Abs. 1 übergangen, bleiben sämtliche Wirkungen von Bescheiden bis zu einer rechtskräftigen Entscheidung über allfällige Rechtsmittel auch den übergangenen Parteien gegenüber aufrecht.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161693","since":"1985-01-01"} -->
