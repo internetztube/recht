@@ -493,12 +493,13 @@ bleiben unberührt.
 (16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR12035686","since":"1991-01-01"} -->
+<!-- {"label":"Art. 24","id":"NOR40013462","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Artikel XXIV**
 **Inkrafttreten, Aufhebung von Rechtsvorschriften,**
 Vollziehungsklausel
 (1) Dieses Bundesgesetz tritt, soweit Art. XXIII Abs. 11 bis 14 nichts anderes anordnet, mit 1. Jänner 1991 in Kraft.
+(1a) § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1990 treten folgende bundesgesetzliche Rechtsvorschriften außer Kraft:
 - 1. die Verordnung, RGBl. Nr. 71/1873, in betreff der Anlegung und Führung des Genossenschaftsregisters, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976;
 - 2. die §§ 125a bis 130, 132 bis 146 und 148 Abs. 1 des Siebenten Abschnitts „Handelssachen des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit, dRGBl. 1898 S 189;
@@ -506,10 +507,10 @@ Vollziehungsklausel
 - 4. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsministerium, betreffend die Änderung des Gebührentarifs für Einschaltungen amtlicher Kundmachungen in das Zentralblatt für die Eintragungen in das Handelsregister, JMVBl. Nr. 38/1902;
 - 5. die Verordnung des Justizministeriums, wo mit Bestimmungen zur Durchführung des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung erlassen werden, JMVBl. Nr. 12/1906;
 - 6. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsministerium, betreffend die Ergänzung des Gebührentarifes für die Einschaltung amtlicher Bekanntmachungen in das Zentralblatt für die Eintragungen in das Handelsregister, JMVBl. Nr. 13/1906;
-- 7. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsministerium über die Veröffentlichung von Beschlüssen der Konkurs- und Ausgleichsgerichte im „Zentralblatt für die Eintragungen in das Handelsregister“, JMVBl. Nr. 7/1915;
+- 7. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsministerium über die Veröffentlichung von Beschlüssen der Konkurs- und Ausgleichsgerichte im „Zentralblatt für die Eintragungen in das Handelsregister”, JMVBl. Nr. 7/1915;
 - 8. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsminister über die Erhöhung der Gebühren für die Einschaltung amtlicher Bekanntmachungen in das Zentralblatt für die Eintragungen in das Handelsregister, JMBl. Nr. 47/1917;
 - 9. § 17 dritter Satz der Verordnung des Justizministers im Einvernehmen mit den beteiligten Ministern über den Konkurs, die Geltendmachung der Haftung und das Ausgleichsverfahren bei Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 105/1918, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 371/1982;
-- 10. die Dienstanweisung des Staatsamtes für Justiz im Einvernehmen mit dem Staatsamte für Handel und Gewerbe, Industrie und Bauten, über eine Erhöhung des Gebührentarifes für die Einschaltung amtlicher Bekanntmachungen in das „Zentralblatt für die Eintragungen in das Handelsregister in Deutschösterreich“, JVBl. Nr. 22/1919, zuletzt geändert durch die Dienstanweisung JABl. Nr. 4/1934;
+- 10. die Dienstanweisung des Staatsamtes für Justiz im Einvernehmen mit dem Staatsamte für Handel und Gewerbe, Industrie und Bauten, über eine Erhöhung des Gebührentarifes für die Einschaltung amtlicher Bekanntmachungen in das „Zentralblatt für die Eintragungen in das Handelsregister in Deutschösterreich”, JVBl. Nr. 22/1919, zuletzt geändert durch die Dienstanweisung JABl. Nr. 4/1934;
 - 11. die Dienstanweisung des Bundesministers für Justiz über die Vereinfachung der Geschäfte des Handels- und Genossenschaftsregisters, JABl. Nr. 13/1922;
 - 12. § 2 des Gesetzes über die Neubezeichnung von Blättern für öffentliche Bekanntmachungen, dRGBl. I 1933 S 371;
 - 13. das Gesetz über die Einsicht in gerichtliche öffentliche Bücher und Register, dRGBl. I 1936 S 853;
