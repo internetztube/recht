@@ -27,12 +27,12 @@ language_status: "official"
 - 7. der orthoptische Dienst.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12135883","since":"1992-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40049882","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
 
-Berufsbild
+**Berufsbild**
 § 2. (1) Der physiotherapeutische Dienst umfaßt die eigenverantwortliche Anwendung aller physiotherapeutischen Maßnahmen nach ärztlicher Anordnung im intra- und extramuralen Bereich, unter besonderer Berücksichtigung funktioneller Zusammenhänge auf den Gebieten der Gesundheitserziehung, Prophylaxe, Therapie und Rehabilitation. Hiezu gehören insbesondere mechanotherapeutische Maßnahmen, wie alle Arten von Bewegungstherapie, Perzeption, manuelle Therapie der Gelenke, Atemtherapie, alle Arten von Heilmassagen, Reflexzonentherapien, Lymphdrainagen, Ultraschalltherapie, weiters alle elektro-, thermo-, photo-, hydro- und balneotherapeutischen Maßnahmen sowie berufsspezifische Befundungsverfahren und die Mitwirkung bei elektrodiagnostischen Untersuchungen. Weiters umfaßt er ohne ärztliche Anordnung die Beratung und Erziehung Gesunder in den genannten Gebieten.
 (2) Der medizinisch-technische Laboratoriumsdienst umfaßt die eigenverantwortliche Ausführung aller Laboratoriumsmethoden nach ärztlicher Anordnung, die im Rahmen des medizinischen Untersuchungs-, Behandlungs- und Forschungsbetriebes erforderlich sind. Hiezu gehören insbesondere klinisch-chemische, hämatologische, immunhämatologische, histologische, zytologische, mikrobiologische, parasitologische, mykologische, serologische und nuklearmedizinische Untersuchungen sowie die Mitwirkung bei Untersuchungen auf dem Gebiet der Elektro-Neuro-Funktionsdiagnostik und der Kardio-Pulmonalen-Funktionsdiagnostik.
-(3) Der radiologisch-technische Dienst umfaßt die eigenverantwortliche Ausführung aller radiologisch-technischen Methoden nach ärztlicher Anordnung bei der Anwendung von ionisierenden Strahlen wie diagnostische Radiologie, Strahlentherapie, Nuklearmedizin und anderer bildgebender Verfahren wie Ultraschall und Kernspinresonanztomographie zur Untersuchung und Behandlung von Menschen sowie zur Forschung auf dem Gebiet des Gesundheitswesens.
+(3) Der radiologisch-technische Dienst umfaßt die eigenverantwortliche Ausführung aller radiologisch-technischen Methoden nach ärztlicher Anordnung bei der Anwendung von ionisierenden Strahlen wie diagnostische Radiologie, Strahlentherapie, Nuklearmedizin und anderer bildgebender Verfahren wie Ultraschall und Kernspinresonanztomographie zur Untersuchung und Behandlung von Menschen sowie zur Forschung auf dem Gebiet des Gesundheitswesens. Weiters umfasst der radiologisch-technische Dienst die Anwendung von Kontrastmitteln nach ärztlicher Anordnung und nur in Zusammenarbeit mit Ärzten (Ärztinnen).
 (4) Der Diätdienst und ernährungsmedizinische Beratungsdienst umfaßt die eigenverantwortliche Auswahl, Zusammenstellung und Berechnung sowie die Anleitung und Überwachung der Zubereitung besonderer Kostformen zur Ernährung Kranker oder krankheitsverdächtiger Personen nach ärztlicher Anordnung einschließlich der Beratung der Kranken oder ihrer Angehörigen über die praktische Durchführung ärztlicher Diätverordnungen innerhalb und außerhalb einer Krankenanstalt; ohne ärztliche Anordnung die Auswahl, Zusammenstellung und Berechnung der Kost für gesunde Personen und Personengruppen oder Personen und Personengruppen unter besonderen Belastungen (zB Schwangerschaft, Sport) einschließlich der Beratung dieser Personenkreise über Ernährung.
 (5) Der ergotherapeutische Dienst umfaßt die eigenverantwortliche Behandlung von Kranken und Behinderten nach ärztlicher Anordnung durch handwerkliche und gestalterische Tätigkeiten, das Training der Selbsthilfe und die Herstellung, den Einsatz und die Unterweisung im Gebrauch von Hilfsmitteln einschließlich Schienen zu Zwecken der Prophylaxe, Therapie und Rehabilitation; ohne ärztliche Anordnung die Beratungs- und Schulungstätigkeit sowohl auf dem Gebiet der Ergonomie als auch auf dem Gebiet des allgemeinen Gelenkschutzes an Gesunden.
 (6) Der logopädisch-phoniatrisch-audiologische Dienst umfaßt die eigenverantwortliche logopädische Befunderhebung und Behandlung von Sprach-, Sprech-, Stimm- und Hörstörungen sowie audiometrische Untersuchungen nach ärztlicher Anordnung.
@@ -62,9 +62,9 @@ Berufsberechtigung
 (2) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes oder des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche Arzt (Ärztin) hiezu ermächtigt hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12139592","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 5","id":"NOR40049888","since":"2004-02-17"} -->
 
-§ 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag vom Landeshauptmann des Bundeslandes, in dem die Diplomprüfung oder Ergänzungsprüfung (§ 6a) abgelegt wurde, ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
+§ 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12139593","since":"1996-07-01"} -->
@@ -100,7 +100,7 @@ Ergänzungsausbildung und -prüfung
 (4) Die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes in Österreich entsteht erst mit der Eintragung gemäß Abs. 3.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40049895","since":"2002-06-01","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 6b","id":"NOR40049898","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
 
 Zulassung zur Berufsausübung - EWR
 § 6b. (1) Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, denen ein Diplom im Sinne der
@@ -118,10 +118,10 @@ zu knüpfen, wenn sich die absolvierte Ausbildung wesentlich von der entsprechen
 (7) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung festzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12139596","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40049912","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
 
 Berufsausübung
-§ 7. (1) Eine Berufsausübung darf
+§ 7. (1) Eine Berufsausübung darf freiberuflich oder
 - 1. im Dienstverhältnis zum Träger einer Krankenanstalt oder
 - 2. im Dienstverhältnis zum Träger sonstiger unter ärztlicher Leitung bzw. ärztlicher Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
 - 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten (Ärztinnen)
@@ -130,25 +130,20 @@ erfolgen.
 (3) Der physiotherapeutische Dienst, der Diätdienst und ernährungsmedizinische Beratungsdienst, der ergotherapeutische Dienst und der logopädisch-phoniatrisch-audiologische Dienst dürfen auch
 - 1. im Dienstverhältnis zu nicht unter ärztlicher Leitung oder Aufsicht stehenden Einrichtungen erfolgen oder
 - 2. im Dienstverhältnis zu Privatpersonen ausgeübt werden,
-sofern dieser Tätigkeit eine Bewilligung gemäß § 7a Abs. 2 zugrunde liegt.
+sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
 (4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40037547","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 7a","id":"NOR40049918","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
 
 Freiberufliche Berufsausübung
-§ 7a. (1) Freiberuflich dürfen
-- 1. der physiotherapeutische Dienst,
-- 2. der Diätdienst und ernährungsmedizinische Beratungsdienst,
-- 3. der ergotherapeutische Dienst und
-- 4. der logopädisch-phoniatrisch-audiologische Dienst ausgeübt werden.
-(2) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung der in Abs. 1 genannten gehobenen medizinisch-technischen Dienste ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
+§ 7a. (1) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen. Die freiberufliche Berufsausübung darf auch in Zusammenarbeit mit anderen gehobenen medizinisch-technischen Diensten oder sonstigen Angehörigen von Gesundheitsberufen erfolgen.
+(2) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung der gehobenen medizinisch-technischen Dienste ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
 - 1. ein Qualifikationsnachweis gemäß § 3 Abs. 1 Z 3 oder Abs. 3,
 - 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
 - 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung, das nicht älter als drei Monate ist.
 (3) Anlässlich der Meldung gemäß Abs. 2 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 12 einzuleiten.
-(4) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen. Die freiberufliche Berufsausübung darf auch in Zusammenarbeit mit anderen gehobenen medizinisch-technischen Diensten oder sonstigen Angehörigen von Gesundheitsberufen erfolgen.
-(5) Gegen eine Untersagung gemäß Abs. 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(4) Gegen eine Untersagung gemäß Abs. 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 7b
 <!-- {"label":"§ 7b","id":"NOR12139598","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
@@ -157,13 +152,15 @@ Freiberufliche Berufsausübung
 § 7b. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40029505","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40049919","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
 
 Berufssitz
 § 8. (1) Berufssitz ist der Ort, an dem oder von dem aus eine freiberufliche Tätigkeit regelmäßig ausgeübt wird.
 (2) Jede(r) freiberuflich tätige Angehörige eines gehobenen medizinisch-technischen Dienstes hat mindestens einen Berufssitz in Österreich zu bestimmen.
 (3) Jeder Berufssitz, dessen Änderung und Auflassung ist der Bezirksverwaltungsbehörde anzuzeigen.
 (4) Die freiberufliche Ausübung eines gehobenen medizinisch-technischen Dienstes ohne Berufssitz ist verboten.
+(5) Der Berufssitz ist von den Angehörigen des gehobenen medizinisch-technischen Dienstes in einem solchen Zustand zu halten, dass er den hygienischen Anforderungen entspricht. Der Amtsarzt der Bezirksverwaltungsbehörde hat den Berufssitz zu überprüfen, dies insbesondere wenn Umstände vorliegen, die die Annahme rechtfertigen, dass dieser den hygienischen Anforderungen nicht entspricht. Entspricht der Berufssitz nicht den hygienischen Anforderungen, ist die Behebung der Mängel innerhalb einer angemessenen Frist aufzutragen.
+(6) Kommt bei der Überprüfung gemäß Abs. 6 zu Tage, dass Missstände vorliegen, die für das Leben oder die Gesundheit von Patienten eine Gefahr mit sich bringen, ist die Sperre des Berufssitzes bis zur Behebung dieser Missstände durch die Bezirksverwaltungsbehörde zu verfügen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12135890","since":"1992-09-01"} -->
@@ -204,18 +201,18 @@ zu führen.
 (3) Jede eigenmächtige Heilbehandlung ist zu unterlassen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12139603","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 11a","id":"NOR40049920","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
 
-Dokumentation
-§ 11a. (1) Angehörige der gehobenen medizinisch-technischen Dienste haben bei Ausübung ihres Berufes die von ihnen gesetzten therapeutischen Maßnahmen zu dokumentieren.
+**Dokumentation**
+§ 11a. (1) Angehörige der gehobenen medizinisch-technischen Dienste haben bei Ausübung ihres Berufes die von ihnen gesetzten Maßnahmen zu dokumentieren.
 (2) Den betroffenen Patienten oder Klienten oder deren gesetzlichen Vertretern ist auf Verlangen Einsicht in die Dokumentation zu gewähren.
 (3) Bei freiberuflicher Berufsausübung sowie nach deren Beendigung sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren. Sofern Patienten oder Klienten durch eine andere zur freiberuflichen Ausübung eines entsprechenden gehobenen medizinisch-technischen Dienstes berechtigte Person weiterbetreut werden, kann die Dokumentation mit Zustimmung des Patienten oder Klienten oder deren gesetzlichen Vertretern durch diese weitergeführt werden.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR12139604","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 11b","id":"NOR40049923","since":"2004-02-17"} -->
 
-Auskunftspflicht
-§ 11b. (1) Angehörige von gehobenen medizinisch-technischen Diensten haben den betroffenen Patienten oder Klienten oder deren gesetzlichen Vertretern alle Auskünfte über die von ihnen gesetzten therapeutischen Maßnahmen zu erteilen.
+**Auskunftspflicht**
+§ 11b. (1) Angehörige von gehobenen medizinisch-technischen Diensten haben den betroffenen Patienten oder Klienten oder deren gesetzlichen Vertretern alle Auskünfte über die von ihnen gesetzten Maßnahmen zu erteilen.
 (2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten oder Klienten behandeln oder pflegen, die für die Behandlung oder Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
 
 ## § 11c
@@ -229,9 +226,9 @@ Verschwiegenheitspflicht
 - 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40029507","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40049925","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
 
-Entziehung der Berufsberechtigung
+**Entziehung der Berufsberechtigung**
 § 12. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
 (2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
 - 1. das österreichische Diplom oder
@@ -240,7 +237,7 @@ Entziehung der Berufsberechtigung
 - 4. der Berufsausweis
 einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(4) Gegen Bescheide gemäß Abs. 1 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12135894","since":"1992-09-01"} -->
@@ -633,13 +630,18 @@ Strafbestimmungen
 - 1. auf Grund dieser Bewilligung während der Jahre 1990 und 1991 tatsächlich ein Jahrgang geführt wurde und
 - 2. der Rechtsträger der Schule dies bis längstens 1. März 1993 dem Landeshauptmann unter Vorlage des Bewilligungsbescheides eines diesem Bundesgesetz entsprechenden Lehrplanes und Angabe des(der) Direktors(Direktorin) und des(der) medizinischwissenschaftlichen Leiters(Leiterin) anzeigt.
 
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40049926","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+
+§ 34a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 7/2003 (Anm.: richtig: BGBl. I Nr. 7/2004) anhängigen Verfahren gemäß § 5 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12135916","since":"1992-09-01"} -->
 
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz, hinsichtlich der §§ 6, 25 und 29 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40037548","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40049927","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
 
 Inkrafttreten
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -649,3 +651,4 @@ Inkrafttreten
 (5) § 17 Abs. 4 tritt mit 1. Juli 1996 außer Kraft.
 (6) § 7a Abs. 2, 3 und 5, § 8 Abs. 3 und § 12 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
 (7) § 7a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
+(8) § 3 Abs. 3 Z 3 und § 6b Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 7/2003 (Anm.: richtig: BGBl. I Nr. 7/2004), tritt mit 1. Juni 2002 in Kraft.
