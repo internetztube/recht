@@ -23,10 +23,11 @@ Dieses Bundesgesetz gilt für die allgemeinbildenden und berufsbildenden Pflicht
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12118405","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
-§ 2. Aufgabe der österreichischen Schule.
+**§ 2. Aufgabe der österreichischen Schule.**
 (1) Die österreichische Schule hat die Aufgabe, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken. Sie hat die Jugend mit dem für das Leben und den künftigen Beruf erforderlichen Wissen und Können auszustatten und zum selbsttätigen Bildungserwerb zu erziehen.
 Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und verantwortungsbewußten Gliedern der Gesellschaft und Bürgern der demokratischen und bundesstaatlichen Republik Österreich herangebildet werden. Sie sollen zu selbständigem Urteil und sozialem Verständnis geführt, dem politischen und weltanschaulichen Denken anderer aufgeschlossen sowie befähigt werden, am Wirtschafts- und Kulturleben Österreichs, Europas und der Welt Anteil zu nehmen und in Freiheits- und Friedensliebe an den gemeinsamen Aufgaben der Menschheit mitzuwirken.
 (2) Die besonderen Aufgaben der einzelnen Schularten ergeben sich aus den Bestimmungen des II. Hauptstückes.
+(3) Durch die Erziehung an Schülerheimen und im Betreuungsteil ganztägiger Schulformen ist zur Erfüllung der Aufgabe der österreichischen Schule gemäß Abs. 1 beizutragen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12118406","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
@@ -67,13 +68,17 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 
 **§ 5. Schulgeldfreiheit.**
 (1) Außer der durch andere gesetzliche Vorschriften vorgesehenen Schulgeldfreiheit an öffentlichen Pflichtschulen ist auch der Besuch der sonstigen unter dieses Bundesgesetz fallenden öffentlichen Schulen unentgeltlich.
-(2) Die durch gesonderte Vorschriften geregelte oder zu regelnde Einhebung von Lern- und Arbeitsmittelbeiträgen, Unfallversicherungsprämien und eines höchstens kostendeckenden Beitrages für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen wird hiedurch nicht berührt. Sonstige Schulgebühren dürfen nicht eingehoben werden.
+(2) Von der Schulgeldfreiheit gemäß Abs. 1 sind ausgenommen:
+- 1. Lern- und Arbeitsmittelbeiträge und
+- 2. Beiträge für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil (ausgenommen die Lernzeiten gemäß § 8 lit. i sublit. aa und bb) öffentlicher ganztägiger Schulformen.
+Sonstige Schulgebühren dürfen nicht eingehoben werden.
+(3) Die Beiträge für Schülerheime und den Betreuungsteil ganztägiger Schulformen gemäß Abs. 2 Z 2 sind durch Verordnung festzulegen, wobei diese höchstens kostendeckend sein dürfen, auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen ist und eine Durchschnittsberechnung für alle in Betracht kommenden Schularten zulässig ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12118551","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
 **Lehrpläne**
-§ 6. (1) Der Bundesminister für Unterricht und Kunst hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne durch Verordnung festzusetzen. Die Landesschulräte sind vor Erlassung solcher Verordnungen zu hören. Der Bundesminister für Unterricht und Kunst hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen, welche an den Akademien die Bezeichnung „Studienplan“ führen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen derselben Schulart (Schulform, Fachrichtung) und der Übertrittsmöglichkeiten im Sinne des § 3 Abs. 1 vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, haben die Schulbehörden erster Instanz die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen. Für Berufsschulen können bei Bedarf die zusätzlichen Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten erlassen werden. Der Bundesminister kann bei Bedarf bestimmen, daß zusätzliche Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten zu erlassen sind; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten erfolgen.
+§ 6. (1) Der Bundesminister für Unterricht und Kunst hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Landesschulräte sind vor Erlassung solcher Verordnungen zu hören. Der Bundesminister für Unterricht und Kunst hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen, welche an den Akademien die Bezeichnung „Studienplan“ führen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen derselben Schulart (Schulform, Fachrichtung) und der Übertrittsmöglichkeiten im Sinne des § 3 Abs. 1 vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, haben die Schulbehörden erster Instanz die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen. Für Berufsschulen können bei Bedarf die zusätzlichen Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten erlassen werden. Der Bundesminister kann bei Bedarf bestimmen, daß zusätzliche Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten zu erlassen sind; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten erfolgen.
 (2) Die Lehrpläne haben zu enthalten:
 - a) die allgemeinen Bildungsziele,
 - b) die Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und didaktische Grundsätze,
@@ -86,6 +91,7 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 - b) an den übrigen Schulen dem Schulforum (§ 63a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in der jeweils geltenden Fassung) bzw. dem Schulgemeinschaftsausschuß (§ 64 des Schulunterrichtsgesetzes).
 Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monates kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten, an Berufsschulen auch den Lehrberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind der Schulbehörde erster Instanz zur Kenntnis zu bringen. Die Schulbehörde erster Instanz hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der Bundesminister für Unterricht und Kunst hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
 (4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) jedenfalls in den Lehrplänen vorzusehen sind, wird im II. Hauptstück für die einzelnen Schularten festgesetzt. Im Lehrplan kann bestimmt werden, daß zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Pflichtgegenstände, verbindliche Übungen, Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Ferner kann in den Lehrplänen für Schulen für Berufstätige und für Akademien die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Besuches dieser Schulen ohne Einschränkung des Bildungszieles zweckmäßig ist.
+(4a) Betreuungspläne sind für die gegenstandsbezogene und individuelle Lernzeit ganztägiger Schulformen festzusetzen. Hiebei ist festzulegen, daß die Lernzeit der Festigung und Förderung der Unterrichtsarbeit im Unterrichtsteil, nicht jedoch der Erarbeitung neuer Lehrinhalte zu dienen hat. Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung Bedacht zu nehmen.
 
 ## § 7
@@ -104,7 +110,7 @@ Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12118552","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
-§ 8. Begriffsbestimmungen.
+§ 8. Begriffsbestimmungen
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - a) Unter öffentlichen Schulen jene Schulen, die von gesetzlichen Schulerhaltern (Artikel 14 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215) errichtet und erhalten werden;
 - b) unter Privatschulen jene Schulen, die von anderen als den gesetzlichen Schulerhaltern errichtet und erhalten werden und gemäß den Bestimmungen des Privatschulgesetzes, BGBl. Nr. 244/1962, zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind;
@@ -116,7 +122,11 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
   - bb) in Sonderschulen auch für Schüler, die auf den Übertritt in eine Schule, die keine Sonderschule ist, vorbereitet werden sollen,
   - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, für Schüler, die auf den Übertritt in eine höhere Leistungsgruppe vorbereitet werden sollen und für Schüler, deren Übertritt in eine niedrigere Leistungsgruppe verhindert werden soll;
 - g) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
-- h) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden.
+- h) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
+- i) unter ganztägigen Schulformen Schulen, an denen neben dem Unterrichtsteil ein Betreuungsteil angeboten wird, wobei zum Besuch des Betreuungsteiles eine Anmeldung erforderlich ist und der Betreuungsteil aus folgenden Bereichen besteht:
+  - aa) gegenstandsbezogene Lernzeit, die sich auf bestimmte Pflichtgegenstände bezieht,
+  - bb) individuelle Lernzeit,
+  - cc) Freizeit (einschließlich Verpflegung).
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR12118553","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
@@ -126,11 +136,12 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - a) bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand zu führen ist,
 - b) bei welcher Mindestzahl von Anmeldungen ein Freigegenstand oder eine unverbindliche Übung zu führen und beim Unterschreiten welcher Mindestzahl von teilnehmenden Schülern ein solcher Unterrichtsgegenstand ab dem Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist,
 - c) bei welcher Mindestzahl von Schülern ein Förderunterricht abzuhalten ist,
-- d) unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülergruppen zu teilen sind und
-- e) unter welchen Voraussetzungen in leistungsdifferenzierten Pflichtgegenständen Schülergruppen im Hinblick auf die Leistungsgruppen zu führen sind.
+- d) unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülergruppen zu teilen sind,
+- e) unter welchen Voraussetzungen in leistungsdifferenzierten Pflichtgegenständen Schülergruppen im Hinblick auf die Leistungsgruppen zu führen sind und
+- f) bei welcher Mindestzahl von zum Betreuungsteil angemeldeten Schülern an ganztägigen Schulformen Gruppen zu bilden sind.
 Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
 (2) Wenn den Schulbehörden erster Instanz für die Schulen ihres Aufsichtsbereiches ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Erlassung von Verordnungen im Sinne des Abs. 1 der Schulbehörde erster Instanz, soweit keine verordnungsmäßige Regelung durch den Bundesminister für Unterricht und Kunst erfolgt ist (regionale Festlegung von Eröffnungs- und Teilungszahlen). Wenn ein Rahmen für die einsetzbaren Lehrerwochenstunden der einzelnen Schule zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch die Schulbehörde erster Instanz oder den Bundesminister für Unterricht und Kunst erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
-(3) (Grundsatzbestimmung) Anstelle der Abs. 1 und 2 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Übungsschulen sind, die in Abs. 1 lit. a bis e genannten Bestimmungen zu erlassen. Hiebei hat sich die Ausführungsgesetzgebung an den für die Erstellung der Stellenpläne (Art. IV Abs. 2 des Bundesverfassungsgesetzes BGBl. Nr. 215/1962) vorgegebenen Grundsätzen zu orientieren. Die diesbezüglichen Regelungen können an durch die Ausführungsgesetzgebung zu bestimmenden Behörden oder an die Schulen übertragen werden. Sofern eine Übertragung an die Schulen erfolgt, ist die Zuständigkeit zur Regelung dem Schulforum oder dem Schulgemeinschaftsausschuß zu übertragen.
+(3) (Grundsatzbestimmung) Anstelle der Abs. 1 und 2 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Übungsschulen sind, die in Abs. 1 lit. a bis f genannten Bestimmungen zu erlassen. Hiebei hat sich die Ausführungsgesetzgebung an den für die Erstellung der Stellenpläne (Art. IV Abs. 2 des Bundesverfassungsgesetzes BGBl. Nr. 215/1962) vorgegebenen Grundsätzen zu orientieren. Die diesbezüglichen Regelungen können an durch die Ausführungsgesetzgebung zu bestimmenden Behörden oder an die Schulen übertragen werden. Sofern eine Übertragung an die Schulen erfolgt, ist die Zuständigkeit zur Regelung dem Schulforum oder dem Schulgemeinschaftsausschuß zu übertragen.
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
@@ -428,11 +439,12 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12118554","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
-**§ 35. Aufbau der allgemeinbildenden höheren Schulen**
+§ 35. Aufbau der allgemeinbildenden höheren Schulen
 (1) Die allgemeinbildenden höheren Schulen mit Unter- und Oberstufe schließen an die 4. Stufe der Volksschule an und umfassen acht Schulstufen (5. bis 12. Schulstufe); die Unterstufe und die Oberstufe umfassen je vier Schulstufen.
 (2) Das Oberstufenrealgymnasium schließt an die 8. Schulstufe an und umfaßt eine vierjährige Oberstufe (9. bis 12. Schulstufe). Eine einjährige Übergangsstufe kann eingerichtet werden.
 (3) Jeder Schulstufe hat eine Klasse zu entsprechen.
 (4) Die Bestimmungen der Abs. 1 und 2 gelten nicht für die im § 37 Abs. 1 Z. 1 und 2 vorgesehenen Sonderformen.
+(5) Allgemeinbildende höhere Schulen mit Unter- und Oberstufe können mit ganztägiger Unterstufe geführt werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12118445","since":"1993-09-01","amended_by":"BGBl. Nr. 327/1988"} -->
@@ -518,6 +530,7 @@ alternativ Latein oder eine zweite lebende Fremdsprache (5. bis 8. Klasse) sowie
 § 42. Lehrer.
 (1) Der Unterricht in den Klassen der allgemeinbildenden höheren Schulen ist durch Fachlehrer zu erteilen.
 (2) Für jede allgemeinbildende höhere Schule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
+(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher bestellt werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer und für die individuelle Lernzeit und die Freizeit die erforderlichen Lehrer oder Erzieher zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 43
@@ -934,8 +947,8 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 - a) Human- und Sozialwissenschaften (insbesondere Religion sowie psychologische, pädagogische, medizinische, rechtliche, soziologische und wirtschaftliche Fachgebiete);
 - b) Methodik der Sozialarbeit;
 - c) ergänzende Unterrichtsveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit erforderlich sind;
-- d) ein Praxissemester sowie sonstige Praktika.
-(2) Im Lehrplan des Vorbereitungslehrganges (§ 80 Abs. 1) sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Staatsbürgerkunde, Geographie und Wirtschaftskunde, Biologie und Umweltkunde, Mathematik, Physik, Chemie, Berufskundlicher Einführungsunterricht, Philosophischer Einführungsunterricht, Bildnerische Erziehung, Musikerziehung.
+- d) Praktika.
+(Anm.: Abs. 2 aufgehoben durch Art. I Z 48, BGBl. Nr. 323/1993)
 (3) Für Lehrpläne für Kurse (§ 80 Abs. 3) ist Abs. 1 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
 (4) In den Lehrplänen ist entsprechend den Bildungszielen und Bildungsinhalten der einzelnen Unterrichtsgegenstände festzulegen, ob der Unterricht als Vorlesung, Seminar oder Übung zu erfolgen hat.
 
@@ -1214,7 +1227,7 @@ Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut ei
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12118562","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
-**§ 119. Aufbau der Pädagogischen Akademien**
+§ 119. Aufbau der Pädagogischen Akademien
 (1) An den Pädagogischen Akademien können Studiengänge für das Lehramt an Volksschulen, für das Lehramt an Hauptschulen und Polytechnischen Lehrgängen sowie für das Lehramt an Sonderschulen geführt werden.
 (2) Die Studiengänge haben 6 Semester zu umfassen.
 (3) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen sowie Schul- und Erziehungspraxis.
@@ -1223,6 +1236,7 @@ Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut ei
 (6) Die Übungsvolksschule ist als vierklassige Volksschule für die erste bis vierte Schulstufe zu führen; sie kann auch eine Vorschulstufe umfassen. Die Zahl der Schüler in einer Klasse der Übungsvolksschule darf 30 nicht übersteigen. Insoweit die Ausführungsgesetzgebung des Landes, in dem die Pädagogische Akademie ihren Standort hat, für Volksschulen keine Trennung des Unterrichtes in Leibesübungen nach Geschlechtern vorsieht (§ 8a Abs. 3 lit. a), kann der Leiter der Pädagogischen Akademie den gemeinsamen Unterricht von Knaben und Mädchen in Leibesübungen an der Übungsvolksschule vorsehen.
 (7) Die Übungshauptschule umfaßt vier Schulstufen. Jeder Schulstufe hat eine Klasse zu entsprechen. Die Schüler einer Schulstufe sind in den Pflichtgegenständen Deutsch, Mathematik und lebende Fremdsprache entsprechend der Einstufung in die Leistungsgruppen nach Möglichkeit in Schülergruppen, in den übrigen Unterrichtsgegenständen ohne Berücksichtigung ihrer Leistungsfähigkeit in Klassen zusammenzufassen. Die Zahl der Schüler in einer Klasse der Übungshauptschule darf 30 nicht übersteigen.
 (8) Eine Übungssonderschule hat eine mindestens dreiklassige Allgemeine Sonderschule sowie mindestens eine Klasse für mehrfach behinderte Kinder zu umfassen. Die Zahl der Schüler in einer Klasse einer Übungssonderschule darf höchstens 15 betragen, in Klassen mit mehrfach behinderten Kindern höchstens 10.
+(8a) Übungsschulen können auch als ganztägige Schulen geführt werden.
 (9) An den Pädagogischen Akademien sind Studienbibliotheken einzurichten, die der Lehrerausbildung und der Lehrerfortbildung zu dienen haben.
 (10) An den einzelnen Pädagogischen Akademien ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Pädagogischen Akademie, die Abteilungsvorstände, je ein von den Lehrern der einzelnen Studiengänge zu wählende Lehrervertreter sowie je ein von der Studentenvertretung jedes Studienganges zu entsendender Studentenvertreter angehört. An privaten Pädagogischen Akademien gehört dem Ständigen Ausschuß auch ein Vertreter des Schulerhalters an.
 
@@ -1268,6 +1282,7 @@ Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgrei
 (2) Bei Bedarf können Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 (3) Der Unterricht in den Klassen der Übungsvolksschule und der Übungssonderschule mit der Volksschule vergleichbarer Organisationsform ist, von einzelnen Gegenständen abgesehen, durch Klassenlehrer zu erteilen. Der Unterricht in den Klassen der Übungshauptschule und der Übungssonderschule mit der Hauptschule vergleichbarer Organisationsform ist durch Fachlehrer zu erteilen.
 (4) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
+(5) An ganztägigen Übungsschulen sind für die gegenstandsbezogene Lernzeit die erforderlichen Lehrer und für die individuelle Lernzeit und die Freizeit die erforderlichen Lehrer oder Erzieher zu bestellen.
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR12118535","since":"1991-09-01","amended_by":"BGBl. Nr. 408/1991"} -->
