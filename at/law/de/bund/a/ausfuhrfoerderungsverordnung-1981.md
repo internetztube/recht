@@ -90,13 +90,14 @@ Ferner ist vorzusehen, daß bei Garantien gemäß § 2 Abs. 1 Z 5 und 6 der Bund
 (3) Es ist vorzusehen, daß der Begünstigte aus einer Wechselbürgschaftszusage (Aussteller oder Akzeptant) seinen Finanzierungsbedarf bei Antragstellung auf Erteilung der Wechselbürgschaftszusage und in der Folge jeweils zu Beginn eines jeden Verrechnungszeitraumes für diesen Zeitraum dem Bund schriftlich bekanntgibt. Eine Erhöhung des bekanntgegebenen Finanzierungsbedarfes während des Verrechnungszeitraumes ist möglich. Der gemeldete Finanzierungsbedarf ist mit dem in der Wechselbürgschaftszusage genannten Höchstbetrag begrenzt. Wird kein Finanzierungsbedarf bekanntgegeben, gilt der in der Wechselbürgschaftszusage genannte Höchstbetrag als Finanzierungsbedarf.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12090592","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
+<!-- {"label":"§ 6","id":"NOR12091223","since":"1999-04-01","amended_by":"BGBl. II Nr. 90/1999"} -->
 
-Haftungsfälle
+**Haftungsfälle**
 § 6. (1) Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 1 bis 3, 5, 6 und 9 ist vorzusehen, daß
 - 1. der Garantienehmer seine vertraglichen Verpflichtungen erfüllt hat oder bereit ist, diese zu erfüllen,
-- 2. der ausländische Vertragspartner seine vertraglichen Verpflichtungen nicht erfüllt oder nicht erfüllen kann und
-- 3. ein wirtschaftlicher oder politischer Tatbestand gemäß Abs. 2 oder 3 nachgewiesen oder eingetreten ist.
+- 2. der ausländische Vertragspartner seine vertraglichen Verpflichtungen nicht erfüllt oder nicht erfüllen kann,
+- 3. ein wirtschaftlicher oder politischer Tatbestand gemäß Abs. 2 oder 3 nachgewiesen oder eingetreten ist und
+- 4. eine Frist von drei Monaten ab Fälligkeit bzw. im Produktionshaftungsfall eine Frist von sechs Monaten ab Eintritt eines Tatbestandes verstrichen ist (Wartefrist). Diese Wartefrist gelangt nicht zur Anwendung bei Vorliegen eines Tatbestandes gemäß Abs. 2 Z 2 sowie bei Haftungsfällen zu Garantien gemäß § 2 Abs. 1 Z 3 lit. b und c, Z 5, Z 6 und Z 9 lit. b.
 (2) Wirtschaftliche Tatbestände sind:
 - 1. schriftliche Mahnung des Garantienehmers an seinen ausländischen Vertragspartner, den Vertrag zu erfüllen; dem steht die Vorlage von Wertpapieren zur Zahlung gleich;
 - 2. Zahlungsunfähigkeit des ausländischen Vertragspartners, sofern diese durch Einleitung eines Insolvenzverfahrens nachgewiesen ist;
@@ -104,7 +105,7 @@ Haftungsfälle
 (3) Politische Tatbestände sind:
 - 1. Krieg oder kriegerische Ereignisse;
 - 2. Aufruhr oder Revolution;
-- 3. behördliche Maßnahmen, durch welche länger als drei Monate der Transfer oder die freie Verfügung über die dem Garantienehmer zustehende Gegenleistung beschränkt oder gehindert wird; dem gleichzuhalten ist ein länger als drei Monate anhaltender Zahlungsverzug, sofern der Zahlungsverpflichtete oder dessen Garant die Staatsgewalt verkörpert und weder auf gerichtlichem noch auf administrativem Wege in Konkurs gehen kann. Bei Garantien gemäß § 2 Abs. 1 Z 3 lit. b und c und Z 9 lit. b liegt dieser Tatbestand bereits vor, wenn am Fälligkeitstag keine Zahlung geleistet wird;
+- 3. behördliche Maßnahmen, durch welche der Transfer oder die freie Verfügung über die dem Garantienehmer zustehende Gegenleistung beschränkt oder gehindert wird; dem gleichzuhalten ist ein Zahlungsverzug, sofern der Zahlungsverpflichtete oder dessen Garant die Staatsgewalt verkörpert und weder auf gerichtlichem noch auf administrativem Wege in Konkurs gehen kann. Bei Garantien gemäß § 2 Abs. 1 Z 5 und 6 tritt dieser Tatbestand erst dann ein, wenn der Transfer- oder der Zahlungsverzug länger als drei Monate andauert.
 - 4. Unmöglichkeit der Erfüllung aus sonstigen politischen Ereignissen.
 (4) Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 4 ist vorzusehen, daß ein wirtschaftlicher oder politischer Tatbestand gemäß Z 1 oder 2 nachgewiesen oder eingetreten ist:
 - 1. Ein wirtschaftlicher Tatbestand liegt vor, wenn über das Unternehmen, an welchem Beteiligungsrechte oder Rechte aus beteiligungsähnlichen Rechtsgeschäften erworben wurden, das Ausgleichs- oder Konkursverfahren oder ein diesen gleichzuhaltendes Verfahren eröffnet wird.
@@ -129,9 +130,9 @@ Haftungsfälle
 § 8. Die Verträge, die mit Exportkredit- oder Exportkreditversicherungsinstitutionen geschlossen werden, haben vorzusehen, daß Haftungsfälle aus Garantien gemäß § 2 Abs. 1 Z 8 gegeben sind, wenn diese aus übernommenen Haftungen und Rückgarantien eine Leistung erbringen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12073194","since":"1994-02-23","amended_by":"BGBl. Nr. 130/1994"} -->
+<!-- {"label":"§ 9","id":"NOR12091224","since":"1999-04-01","amended_by":"BGBl. II Nr. 90/1999"} -->
 
-Ausschluß der Haftung
+**Ausschluß der Haftung**
 § 9. (1) Es ist vorzusehen, daß die Haftung aus den Garantien gemäß § 2 Abs. 1 Z 1 bis 7, 9 und 10 insbesondere in folgenden Fällen auszuschließen ist:
 - 1. wenn Schäden eingetreten sind, die der Garantienehmer oder seine Erfüllungsgehilfen zu vertreten haben;
 - 2. wenn der Garantienehmer eine Bestimmung des Garantievertrages vorsätzlich oder grob fahrlässig verletzt;
@@ -142,9 +143,9 @@ Ausschluß der Haftung
   - c) der ausländische Vertragspartner zahlungsunfähig ist, insbesondere über das Vermögen des ausländischen Vertragspartners ein Insolvenzverfahren eingeleitet wurde, oder
   - d) gegen das Vermögen des ausländischen Vertragspartners ein Zwangsvollstreckungsverfahren gerichtlich eröffnet wurde;
 - 5. wenn der Garantienehmer im Antrag auf Erteilung einer Garantie vorsätzlich oder grob fahrlässig unrichtige Angaben gemacht hat;
-- 6. wenn Schäden eingetreten sind, für die vom Garantienehmer handelsüblicherweise bei Versicherungsunternehmungen mit Sitz im Inland - ausgenommen die Versicherung des Zahlungsausfalles - Versicherungen eingegangen werden können;
+- 6. wenn Schäden eingetreten sind, für die vom Garantienehmer handelsüblicherweise bei Versicherungsunternehmungen mit Sitz im Inland ausgenommen die Versicherung des Zahlungsausfalles Versicherungen eingegangen werden können;
 - 7. wenn bei Garantien gemäß § 2 Abs. 1 Z 6 bei Eintritt eines wirtschaftlichen Tatbestandes die Bestimmungen des § 5 Abs. 1 Z 6 nicht eingehalten wurden.
-(2) Es ist vorzusehen, daß der Garantienehmer die bereits empfangenen Beträge samt Zinsen zurückzuzahlen hat, wenn sich der Haftungsausschluß auf Umstände gründet, die erst nach Anerkennung des Haftungsfalles eingetreten oder hervorgekommen sind. In diesem Fall beginnt der Zinsenlauf mit Erhalt der Zahlung durch den Garantienehmer; der Zinssatz liegt 3% über dem jeweiligen Diskontsatz der Oesterreichischen Nationalbank.
+(2) Es ist vorzusehen, daß der Garantienehmer die bereits empfangenen Beträge samt Zinsen zurückzuzahlen hat, wenn sich der Haftungsausschluß auf Umstände gründet, die erst nach Anerkennung des Haftungsfalles eingetreten oder hervorgekommen sind. In diesem Fall beginnt der Zinsenlauf mit Erhalt der Zahlung durch den Garantienehmer; der Zinssatz liegt drei Prozentpunkte über dem jeweiligen variablen Zinssatz des Exportfinanzierungsverfahrens der Oesterreichischen Kontrollbank Aktiengesellschaft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12090594","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
@@ -173,11 +174,11 @@ Ausschluß der Haftung
 (5) Entstehen im Zusammenhang mit Maßnahmen gemäß Abs. 2 Kosten, sind diese dem Garantienehmer anteilig zu ersetzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12090596","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
+<!-- {"label":"§ 14","id":"NOR12091225","since":"1999-04-01","amended_by":"BGBl. II Nr. 90/1999"} -->
 
-Bearbeitungs-, Garantie- und Wechselbürgschaftsentgelt
+**Bearbeitungs-, Garantie- und Wechselbürgschaftsentgelt**
 § 14. (1) Für die Bearbeitung von Anträgen ist ein Bearbeitungsentgelt, das auch bei Ablehnung eines Antrages zu entrichten ist, vorzusehen. Für die Übernahme einer Haftung gemäß § 1 Abs. 1 ist ein Entgelt zu vereinbaren. Für den Teil einer Garantie, für welchen eine unwiderrufliche Rückgarantie einer ausländischen Exportkredit- oder Exportkreditversicherungsinstitution vorliegt, ist kein Entgelt für den Bund vorzusehen.
-(2) Das Bearbeitungsentgelt hat ein Promille vom Wert des Geschäftsfalles, mindestens 150 S, höchstens aber 10 000 S zu betragen und ist nach Erhalt der Vorschreibung zur Zahlung fällig.
+(2) Das Bearbeitungsentgelt hat ein Promille vom Wert des Geschäftsfalles, mindestens 10 Euro, höchstens aber 720 Euro, bzw. den entsprechenden Schillinggegenwert, zu betragen und ist nach Erhalt der Vorschreibung zur Zahlung fällig.
 (3) Für Garantien ist ein angemessenes, von Art und Umfang des gedeckten Risikos abhängiges Entgelt vorzusehen.
 (4) Sofern nichts anderes bestimmt wird, ist das Garantieentgelt für Garantien gemäß § 2 Abs. 1 Z 1, Z 2, Z 3 lit. a und b, Z 4, Z 7, Z 8, Z 9 lit. a, Z 10 und Z 11 mit Annahme der Garantie in einem zur Zahlung fällig. Das Garantieentgelt für Garantien gemäß § 2 Abs. 1 Z 3 lit. c, Z 5, Z 6 und Z 9 lit. b ist quartalsweise im nachhinein vorzuschreiben und zur Zahlung fällig.
 (5) Stimmt der Bund einer Änderung des Inhalts oder des Umfangs einer Garantie zu, ist eine Neuberechnung des Entgelts sowie entweder eine Entgeltnachforderung oder eine Entgeltrückerstattung vorzusehen. Bei der Rückerstattung eines Guthabens kann eine Aufwandspauschale in Abzug gebracht werden.
@@ -185,7 +186,7 @@ Bearbeitungs-, Garantie- und Wechselbürgschaftsentgelt
 b) Die Berechnung hat vom Höchstbetrag der Wechselbürgschaftszusage oder vom gemeldeten Finanzierungsbedarf für den jeweiligen Verrechnungszeitraum zu erfolgen. Sofern in der jeweiligen Wechselbürgschaftszusage nichts anderes bestimmt ist, entspricht der Verrechnungszeitraum einem Kalenderquartal. Bei längerfristigen Zusagen kann er ein Jahr oder länger betragen. Am Beginn der Laufzeit der Wechselbürgschaftszusage ist der Entgeltberechnung der Zeitraum ab Gültigkeit der Wechselbürgschaftszusage bis zum Beginn des nächsten Verrechnungszeitraumes zugrunde zu legen und das Entgelt anteilig zu berechnen. Dies gilt auch für die Nachmeldung eines höheren Finanzierungsbedarfes während des Verrechnungszeitraumes. Das erste Entgelt wird umgehend nach Erhalt der Wechselbürgschaftszusage, die Folgeentgelte werden umgehend nach Erhalt der Vorschreibung zur Zahlung fällig.
 (7) Wird bei Abwicklung eines bestimmten Rechtsgeschäftes ein garantiegedecktes Risiko durch Überleitung in einer anderen Garantie gedeckt, ist das bereits entrichtete Entgelt über Antrag vom Tage der Überleitung an anzurechnen oder rückzuvergüten.
 (8) Kann der Garantie- oder Wechselbürgschaftsnehmer eine bei Haftungsübernahme gesetzte Bedingung des Bundes nicht erfüllen, ist das bereits entrichtete Garantie- oder Wechselbürgschaftsentgelt über Antrag, bei Garantien abzüglich einer Aufwandspauschale, rückzuvergüten.
-(9) Wird das Bearbeitungs-, Garantie- oder Wechselbürgschaftsentgelt nicht umgehend nach Vorschreibung bezahlt, können für den Zeitraum ab Vorschreibung bis zum Einlangen des Entgelts Verzugszinsen in der Höhe von 3% über dem jeweiligen Diskontsatz der Oesterreichischen Nationalbank vorgeschrieben werden.
+(9) Wird das Bearbeitungs-, Garantie- oder Wechselbürgschaftsentgelt nicht umgehend nach Vorschreibung bezahlt, können für den Zeitraum ab Vorschreibung bis zum Einlangen des Entgeltes Verzugszinsen in der Höhe von drei Prozentpunkten über dem jeweiligen variablen Zinssatz des Exportfinanzierungsverfahrens der Oesterreichischen Kontrollbank Aktiengesellschaft vorgeschrieben werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12073200","since":"1981-05-30"} -->
@@ -201,6 +202,11 @@ b) Die Berechnung hat vom Höchstbetrag der Wechselbürgschaftszusage oder vom g
 § 16. Die Ausfuhrförderungsverordnung 1977, BGBl. Nr. 282, tritt außer Kraft.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12090597","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
+<!-- {"label":"§ 17","id":"NOR12091226","since":"1999-04-01","amended_by":"BGBl. II Nr. 90/1999"} -->
 
-§ 17. Diese Änderungen der Verordnung (Anm.: BGBl. II Nr. 212/1998) treten mit 1. Juli 1998 in Kraft.
+§ 17. Diese Änderungen der Verordnung (Anm.: BGBl. II Nr. 90/1999) treten mit 1. April 1999 in Kraft.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12091227","since":"1999-04-01","amended_by":"BGBl. II Nr. 90/1999"} -->
+
+§ 18. Diese Verordnung (Anm.: BGBl. II Nr. 90/1999) setzt die Richtlinie 98/29/EG des Rates, ABl. L 148/22 vom 19. Mai 1998, um.
