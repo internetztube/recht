@@ -63,10 +63,10 @@ language_status: "official"
 (4) Ob Ausschließungsgründe für Prüfer vorliegen, ist nach Tunlichkeit vom Landeshauptmann, spätestens aber vor Beginn der Prüfung vom Vorsitzenden der Prüfungskommission zu prüfen und festzustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12087022","since":"1996-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40025166","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Prüfungstaxe
-§ 5. (1) Der Prüfungswerber hat an den Landeshauptmann eine Prüfungstaxe zu entrichten, die für den Zeitraum vom 1. Jänner 1996 bis 31. Dezember 1996 3 vH des Gehaltes eines Bundesbediensteten der Dienstklasse V, Gehaltsstufe 2, und ab 1. Jänner 1997 4 vH des bezeichneten Gehaltes, jeweils einschließlich einer allfälligen Teuerungszulage und aufgerundet auf einen durch 50 teilbaren Schillingbetrag, beträgt.
+**Prüfungstaxe**
+§ 5. (1) Der Prüfungswerber hat an den Landeshauptmann eine Prüfungstaxe zu entrichten, die für den Zeitraum vom 1. Jänner 2002 bis 31. Dezember 2002 76,30 Euro und ab 1. Jänner 2003 4 vH des Gehaltes eines Bundesbediensteten der Dienstklasse V, Gehaltsstufe 2, einschließlich einer allfälligen Teuerungszulage und aufgerundet auf einen vollen Eurobetrag, beträgt.
 (2) Wenn der Prüfungswerber die Prüfungstaxe selbst zu tragen hat und nachweist, daß die Entrichtung der Prüfungstaxe in der sich aus Abs. 1 ergebenden Höhe wegen seiner Einkommensverhältnisse oder Sorgepflichten eine erhebliche wirtschaftliche Härte darstellt, beträgt die Prüfungstaxe die Hälfte des sich aus Abs. 1 ergebenden Betrages.
 (3) Die Prüfungstaxe ist dem Prüfungswerber vom Landeshauptmann in folgenden Fällen zur Gänze zurückzuerstatten:
 - 1. Wenn er zur Prüfung nicht zugelassen worden ist,
@@ -74,10 +74,10 @@ Prüfungstaxe
 - 3. wenn er nachweist, daß er an der termingemäßen Ablegung der Prüfung ohne sein Verschulden verhindert war.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12087023","since":"1996-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40025167","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Entschädigung der Mitglieder der Prüfungskommission
-§ 6. (1) Die Mitglieder der Prüfungskommission haben vom Landeshauptmann eine Entschädigung für ihre Prüfungstätigkeit zu erhalten. Die zustehende Entschädigung beträgt für jede angefangene Stunde der Prüfungstätigkeit für den Zeitraum vom 1. Jänner 1996 bis 31. Dezember 1996 0,75 vH des Gehaltes eines Bundesbediensteten der Dienstklasse V, Gehaltsstufe 2, und ab 1. Jänner 1997 1 vH des bezeichneten Gehaltes, jeweils einschließlich einer allfälligen Teuerungszulage. Der Gesamtbetrag ist auf einen durch 10 teilbaren Schillingbetrag aufzurunden.
+**Entschädigung der Mitglieder der Prüfungskommission**
+§ 6. (1) Die Mitglieder der Prüfungskommission haben vom Landeshauptmann eine Entschädigung für ihre Prüfungstätigkeit zu erhalten. Die zustehende Entschädigung beträgt für jede angefangene Stunde der Prüfungstätigkeit für den Zeitraum vom 1. Jänner 2002 bis zum 31. Dezember 2002 18,90 Euro und ab 1. Jänner 2003 1 vH des Gehaltes eines Bundesbediensteten der Dienstklasse V, Gehaltsstufe 2, einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen vollen Eurobetrag.
 (2) Wenn Mitgliedern der Prüfungskommission auf Grund ihrer Prüfertätigkeit Fahrtkosten erwachsen, die über den jeweiligen Ortstarif des öffentlichen Verkehrsmittels hinausgehen, so sind diese in der Höhe der Kosten für die Benützung eines öffentlichen Verkehrsmittels (zweite Klasse) vom Landeshauptmann zu ersetzen. Wenn die Benützung eines öffentlichen Verkehrsmittels, insbesondere wegen der Fahrplangestaltung, unzumutbar ist oder durch die Benützung eines privaten Kraftfahrzeuges eine sonst erforderliche Übernachtung vermieden werden kann, sind den Mitgliedern der Prüfungskommission anstelle der Kosten für die Benützung eines öffentlichen Verkehrsmittels die Kosten für die Benützung des privaten Kraftfahrzeuges unter Zugrundelegung der im § 10 Abs. 3 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der jeweils geltenden Fassung, vorgesehenen Entschädigungen zu ersetzen.
 (3) Wenn Mitglieder der Prüfungskommission wegen der Prüfertätigkeit außerhalb ihres Wohnsitzes übernachten müssen, sind die nachgewiesenen Kosten für eine angemessene Unterkunft vom Landeshauptmann zu ersetzen.
 (4) Der Landeshauptmann hat die Auszahlung der Entschädigungen an die Mitglieder der Prüfungskommission ohne unnötigen Aufschub zu veranlassen.
