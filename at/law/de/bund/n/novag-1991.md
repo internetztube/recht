@@ -58,7 +58,7 @@ language_status: "official"
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12051114","since":"1991-12-31"} -->
+<!-- {"label":"§ 6","id":"NOR12052907","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 **Tarif**
 § 6. (1) Der Steuersatz beträgt für Motorräder 0,02% vervielfacht mit dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimetern. Bei einem Hubraum von nicht mehr als 100 Kubikzentimetern beträgt der Steuersatz 0%.
@@ -66,6 +66,7 @@ language_status: "official"
 (3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- oder abzurunden. Die Abgabe beträgt höchstens 14% der Bemessungsgrundlage.
 (4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 30 Abs. 1b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des ECE-Verbrauchs, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Durchschnittsverbrauch mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
 (5) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen ECE-Werte festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesprüfanstalt für Kraftfahrzeuge (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
+(6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12051115","since":"1991-12-31"} -->
@@ -103,22 +104,22 @@ language_status: "official"
 § 10. Der Unternehmer hat bei der Lieferung und gewerblichen Vermietung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12051683","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
+<!-- {"label":"§ 11","id":"NOR12052908","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 **Abgabenerhebung**
-§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1 und 2 und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am zehnten Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1 und 2 und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
 (2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 3 dem Finanzamt, in dessen Amtsbereich der Steuerpflichtige seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
 (3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12051120","since":"1991-12-31"} -->
+<!-- {"label":"§ 12","id":"NOR12052909","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 **Vergütung**
 § 12. (1) Eine von einem Unternehmer zu entrichtende Abgabe ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
 - 1. feststeht, daß eine Zulassung zum Verkehr im Inland aus rechtlichen oder tatsächlichen Gründen nicht oder nicht mehr in Betracht kommt oder
 - 2. innerhalb von fünf Jahren ab der Lieferung tatsächlich keine Zulassung erfolgt ist oder
 - 3. eine Steuerbefreiung gemäß § 3 Z 3 vorliegt.
-(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das für die Erhebung der Kraftfahrzeugsteuer zuständige Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat, in den Fällen der Z 3 das für die Erhebung der Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes für die Erhebung der Kraftfahrzeugsteuer zuständige Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird.
+(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt-)-Wohnsitz oder seinen gewöhnlichen Aufenthalt hat in den Fällen der Z 3 das für die Erhebung der, Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird.
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 13
@@ -147,3 +148,14 @@ language_status: "official"
 
 **Vollziehung**
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 6 Abs. 5 erster und zweiter Satz sowie des ersten Halbsatzes des vierten Satzes der Bundesminister für öffentliche Wirtschaft und Verkehr, hinsichtlich des § 13 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12160684","since":"1993-12-01"} -->
+
+**Artikel IX**
+**Normverbrauchsabgabegesetz**
+**(Anm.: aus BGBl. Nr. 818/1993, zu den §§ 6 und 11, BGBl. Nr. 695/1991)**
+Das Normverbrauchsabgabegesetz 1991, BGBl. Nr. 695, zuletzt geändert durch BGBl. Nr. 449/1992, wird wie folgt geändert:
+(Anm.: Z 1 bis Z 3 betreffen die Änderungen des Normverbrauchsabgabegesetzes)
+- 4. Z 1 ist erstmals auf Vorgänge nach dem 31. Dezember 1993 anzuwenden.
+- 5. Z 2 ist erstmals für Fälligkeiten des Kalenderjahres 1994 anzuwenden.
