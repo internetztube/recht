@@ -1,0 +1,85 @@
+---
+title: "Mutterschutzgesetz 1979"
+short: "MSchG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 221/1979"
+source_id: "10008464"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Mutterschutzgesetz 1979
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12099208","since":"1979-06-01"} -->
+
+§ 2. Abschnitt II dieses Bundesgesetzes gilt
+- 1. für Dienstnehmerinnen, die in einem der in § 18 genannten Dienstverhältnisse stehen, mit den in Abschnitt III vorgesehenen Abweichungen;
+- 2. für die in privaten Haushalten beschäftigten Dienstnehmerinnen mit den in Abschnitt IV vorgesehenen Abweichungen;
+- 3. für Heimarbeiterinnen mit den in Abschnitt V vorgesehenen Abweichungen.
+(BGBl. Nr. 342/1978, Art. I Z 2)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12099215","since":"1979-06-01"} -->
+
+Stillzeit
+§ 9. (1) Stillenden Müttern ist auf Verlangen die zum Stillen ihrer Kinder erforderliche Zeit freizugeben. Diese Freizeit hat an Tagen, an denen die Dienstnehmerin mehr als viereinhalb Stunden arbeitet, fünfundvierzig Minuten zu betragen; bei einer Arbeitszeit von acht oder mehr Stunden ist auf Verlangen zweimal eine Stillzeit von je fünfundvierzig Minuten oder, wenn in der Nähe der Arbeitsstätte keine Stillgelegenheit vorhanden ist, einmal eine Stillzeit von neunzig Minuten zu gewähren.
+(2) Durch die Gewährung der Stillzeit darf kein Verdienstausfall eintreten. Die Stillzeit darf von stillenden Müttern nicht vor- oder nachgearbeitet und nicht auf die in anderen gesetzlichen Vorschriften oder kollektivvertraglichen Bestimmungen vorgesehenen Ruhepausen angerechnet werden.
+(3) Das Arbeitsinspektorat kann, wenn es die besonderen Verhältnisse des Einzelfalles erfordern, dem Dienstgeber im Rahmen der Abs. 1 und 2 eine bestimmte Verteilung der Stillzeiten auftragen.
+§ 5 Abs. 5 ist sinngemäß anzuwenden.
+(4) Auf Antrag des Arbeitsinspektorates kann die zuständige Verwaltungsbehörde (§ 36) die Einrichtung von Stillräumen vorschreiben.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12099228","since":"1979-06-01"} -->
+
+Auflegen des Gesetzes
+§ 17. Jeder Dienstgeber, der Dienstnehmerinnen beschäftigt, hat einen Abdruck dieses Bundesgesetzes im Betrieb an geeigneter, für die Dienstnehmerinnen leicht zugänglicher Stelle aufzulegen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12099229","since":"1979-06-01"} -->
+
+Abschnitt III
+Sonderbestimmungen für Bedienstete in bestimmten Zweigen des
+öffentlichen Dienstes
+§ 18. Abschnitt II gilt mit den in den §§ 19 bis 23 enthaltenen Abweichungen für Dienstnehmerinnen, die in einem Dienstverhältnis
+- 1. zum Bund,
+- 2. zu einem Land, einer Gemeinde oder einem Gemeindeverband, sofern die Dienstnehmerin in einem Betrieb tätig ist,
+- 3. gemäß Art. 14 Abs. 2 B-VG,
+- 4. gemäß Art. 14a Abs. 3 B-VG
+stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stiftung, einer Anstalt oder einem Fonds, auf das nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, dessen § 1 Abs. 2 sinngemäß anzuwenden ist. (BGBl. Nr. 342/1978, Art. I Z 9)
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12099241","since":"1979-06-01"} -->
+
+§ 30. (1) Dienstnehmerinnen, die gemäß § 29 Sonderunterstützung beziehen, sind während der Dauer dieses Bezuges in der gesetzlichen Krankenversicherung pflichtversichert. Sie haben Anspruch auf alle Leistungen der Krankenversicherung nach Maßgabe der einschlägigen Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, mit Ausnahme des Anspruches auf Kranken-, Familien- und Taggeld. Soweit für die Bemessung von Geldleistungen nach den einschlägigen Bestimmungen des Allgemeinen Sozialversicherungsgesetzes der Arbeitsverdienst heranzuziehen ist, ist für den Zeitraum des Bezuges der Sonderunterstützung so vorzugehen, wie wenn das für den letzten Beitragszeitraum vor Beendigung des Dienstverhältnisses gebührende Arbeitsentgelt auch für die Zeit des Bezuges der Sonderunterstützung gebührt hätte.
+(2) Für die Zeit des Bezuges der Sonderunterstützung sind Beiträge zur gesetzlichen Krankenversicherung nicht zu entrichten.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12099242","since":"1979-06-01"} -->
+
+Abschnitt V
+Sonderbestimmungen für Heimarbeiterinnen
+§ 31. (1) Abschnitt II gilt für Heimarbeiterinnen mit den in den Abs. 2 und 3 enthaltenen Abweichungen hinsichtlich ihrer Beschäftigung mit Heimarbeit.
+(2) Die §§ 6 bis 8 gelten mit der Maßgabe, daß auf einen Ausgabe- und Abrechnungsnachweis keine größere Arbeitsmenge ausgegeben werden darf, als durch eine vollwertige Arbeitskraft ohne Hilfskräfte bei Einhaltung einer achtstündigen täglichen Arbeitszeit bewältigt werden kann. Die Lieferfristen sind so zu bemessen, daß Aufträge ohne Nachtarbeit, das heißt ohne Arbeit in der Zeit zwischen zwanzig Uhr und sechs Uhr, und ohne Sonn- und Feiertagsarbeit ausgeführt werden können. Ist eine Heimarbeiterin für mehrere Auftraggeber tätig, so darf die gesamte Arbeitsmenge das angeführte Ausmaß nicht überschreiten. Die Heimarbeiterin hat, falls sie für mehrere Auftraggeber tätig ist, dies jedem ihrer Auftraggeber mitzuteilen. Auf Antrag des Auftraggebers, der Mittelsperson oder der Heimarbeiterin hat das Arbeitsinspektorat darüber zu entscheiden, welche Arbeitsmenge ausgegeben werden darf. (BGBl. Nr. 342/1978, Art. I Z 16)
+(3) Die §§ 10 und 12 gelten sinngemäß mit der Maßgabe, daß der Ausschluß von der Ausgabe von Heimarbeit einer Kündigung oder Entlassung gleichzuhalten ist.
+(4) Über den Abs. 3 hinaus dürfen Heimarbeiterinnen während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung mit Ausnahme jener Zeiträume, während deren die Ausgabe von Heimarbeit auf Grund der Beschäftigungsverbote nach diesem Bundesgesetz untersagt ist, bei der Ausgabe von Heimarbeit im Vergleich zu den anderen Heimarbeiterinnen des gleichen Auftraggebers nicht benachteiligt werden. § 10 Abs. 6 ist sinngemäß anzuwenden.
+(5) Heimarbeiterinnen, die entgegen Abs. 4 bei der Ausgabe von Heimarbeit benachteiligt worden sind, können auf Leistung des dadurch entgangenen Entgelts klagen. Der Berechnung des entgangenen Entgelts ist das Entgelt zugrunde zu legen, das die Heimarbeiterin in den letzten dreizehn Wochen vor Eintritt der Benachteiligung erzielt hat oder das ihr bei Bestehen eines Heimarbeitsgesamtvertrages oder eines Heimarbeitstarifes gebührt hätte.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12099243","since":"1979-06-01"} -->
+
+§ 32. Wer Heimarbeit vergibt, hat in den Ausgabe-, Ablieferungs- oder Auszahlungsräumen einen Abdruck dieses Bundesgesetzes an geeigneter, für die Heimarbeiterin leicht zugänglicher Stelle zur Einsichtnahme aufzulegen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12099245","since":"1979-06-01"} -->
+
+Ersatzleistung des Bundes
+§ 34. Der Bund hat den Krankenkassen den Aufwand an Sonderunterstützung (§ 29) zu ersetzen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12099249","since":"1979-06-01"} -->
+
+**Weitergeltung von Vorschriften**
+§ 38. Bestimmungen in Kollektivverträgen, Betriebsvereinbarungen und Arbeitsordnungen, die den Dienstnehmerinnen vor und nach ihrer Entbindung einen weitergehenden Schutz als dieses Bundesgesetz gewähren, werden durch dieses Bundesgesetz nicht berührt. (BGBl. Nr. 342/1978, Art. I Z 19)
