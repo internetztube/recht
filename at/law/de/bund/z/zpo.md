@@ -822,6 +822,13 @@ Vergleich.
 (1) Das Gericht kann bei der mündlichen Verhandlung in jeder Lage der Sache auf Antrag oder von amtswegen eine gütliche Beilegung des Rechtsstreites oder die Herbeiführung eines Vergleiches über einzelne Streitpunkte versuchen. Kommt ein Vergleich zustande, so ist dessen Inhalt auf Antrag ins Verhandlungsprotokoll einzutragen.
 (2) Zum Zwecke des Vergleichsversuches oder der Aufnahme des Vergleiches können die Parteien, sofern sie zustimmen, vor einen beauftragten oder ersuchten Richter verwiesen werden. Inwiefern wegen Vergleichsvorschlägen oder anhängiger Vergleichsverhandlungen die Aufnahme oder Fortführung der Verhandlung aufgeschoben werden könne, ist nach den Bestimmungen der §§. 128 und 134 zu beurtheilen.
 
+## § 205
+<!-- {"label":"§ 205","id":"NOR12020338","since":"1898-01-01"} -->
+
+§. 205.
+(1) In einem gerichtlichen Vergleiche kann die Anerkennung eines Rechtsverhältnisses oder die Übernahme der Verbindlichkeit zu einer Leistung, Duldung oder Unterlassung von der Ablegung eines vereinbarten Eides abhängig gemacht werden. Der Eid darf nur streitige Thatsachen zum Gegenstande haben.
+(2) Im Vergleiche muss die Tagsatzung, bei welcher der Eid abzulegen ist, oder doch die Frist bestimmt werden, innerhalb welcher die eidespflichtige Partei um Bestimmung dieser Tagsatzung einzuschreiten hat. Die Ablegung des Eides erfolgt vor dem richterlichen Beamten, welcher vom Vorsteher des im Vergleiche genannten Gerichtes mit der Abnahme des Eides beauftragt wird.
+
 ## § 206
 <!-- {"label":"§ 206","id":"NOR12020339","since":"1898-01-01"} -->
 
@@ -853,6 +860,37 @@ Den Parteien sind auf ihr Verlangen und auf ihre Kosten Ausfertigungen des Vergl
 (1) Kann eine Partei gar nicht oder nur mittels eines Handzeichens unterfertigen, so ist deren Name dem Protokolle durch den Schriftführer beizusetzen.
 (2) Entfernt sich eine Partei vor Vornahme der Protokollirung oder wird die Unterfertigung des Protokolles von ihr abgelehnt, so sind diese Vorgänge sowie die von der Partei dafür geltend gemachten Gründe in einem Anhange zum Protokolle anzugeben.
 (3) Dem Protokolle hat der Vorsitzende oder der die Verhandlung leitende Einzelrichter, der Schriftführer und ein der Verhandlung etwa beigezogener Dolmetsch seine Unterschrift beizusetzen. Bei Verhinderung des Vorsitzenden unterschreibt an dessen Statt das älteste Mitglied des Senates.
+
+## § 214
+<!-- {"label":"§ 214","id":"NOR12020348","since":"1898-01-01"} -->
+
+**§. 214.**
+(1) Gegen die die Protokollirung betreffenden Beschlüsse und Verfügungen der die Verhandlung leitenden Einzelrichter ist ein abgesondertes Rechtsmittel nicht zulässig.
+(2) Wird im Verfahren vor Gerichtshöfen gegen die bezüglichen Beschlüsse und Verfügungen des Vorsitzenden Einsprache erhoben, so hat darüber der Senat zu entscheiden. Gegen dessen Entscheidung findet ein abgesondertes Rechtsmittel nicht statt.
+
+## § 215
+<!-- {"label":"§ 215","id":"NOR12020349","since":"1898-01-01"} -->
+
+**§. 215.**
+(1) Soweit nicht ein ausdrücklicher Widerspruch einer Partei vorliegt, liefert das in Gemäßheit der vorstehenden Vorschriften errichtete Protokoll über den Verlauf und Inhalt der Verhandlung vollen Beweis.
+(2) Die Beobachtung der für die mündliche Verhandlung vorgeschriebenen Förmlichkeiten kann nur durch das Protokoll bewiesen werden.
+(3) Die Beweiskraft der protokollarischen Beurkundung wird durch einen Wechsel in der Person der Richter nicht berührt.
+
+## § 216
+<!-- {"label":"§ 216","id":"NOR12020350","since":"1898-01-01"} -->
+
+**Außerhalb einer Verhandlung aufgenommene Protokolle.**
+**§. 216.**
+(1) Die Protokolle, welche außerhalb einer mündlichen Verhandlung aufgenommen werden, haben nebst den im §. 207 erwähnten Angaben und den gemäß §. 208 etwa vorzunehmenden Feststellungen eine kurze Darstellung der Amtshandlung und eine gedrängte Angabe des Inhaltes des thatsächlichen Vorbringens der streitenden Theile oder dritter zugezogener Personen zu enthalten.
+(2) Die Bestimmungen der §§. 209 bis 215 haben auch für diese Protokolle Geltung.
+
+## § 217
+<!-- {"label":"§ 217","id":"NOR12020351","since":"1898-01-01"} -->
+
+**Protokollsinhalt.**
+**§. 217.**
+(1) Der Inhalt des Verhandlungsprotokolles und seiner Beilagen, dann der im Laufe eines Rechtsstreites durch einen beauftragten oder ersuchten Richter aufgenommenen und dem erkennenden Gerichte vorliegenden Protokolle und ihrer Beilagen ist von amtswegen zu beachten.
+(2) Wenn die Parteien bei der durch einen beauftragten oder ersuchten Richter vorgenommenen Amtshandlung nicht anwesend waren, ist ihnen, sofern nicht die Bestimmungen des §. 193 Absatz 3, zur Anwendung kommen, vor der Entscheidung Gelegenheit zu geben, sich in mündlicher Verhandlung über die Ergebnisse der bezüglichen Amtshandlung und die Angaben der eingesendeten Acten zu äußern.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12020352","since":"1898-01-01"} -->
@@ -894,6 +932,13 @@ Es kann auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältn
 (1) Auf Grund der Klage hat der Vorsitzende des Senates, welchem die Rechtssache zugewiesen ist, eine Tagsatzung zur mündlichen Verhandlung zu bestimmen.
 (2) Wenn er jedoch der Ansicht ist, dass die Klage wegen Unzuständigkeit des Gerichtes oder wegen des Mangels der Processfähigkeit oder der erforderlichen gesetzlichen Vertretung auf Seiten des Klägers oder Beklagten unzulässig ist, so hat er die Entscheidung des Senates darüber einzuholen, ob die Tagsatzung anzuberaumen oder eine Verfügung im Sinne des §. 6 zu erlassen oder die Klage als zur Bestimmung der Tagsatzung ungeeignet zurückzustellen sei.
 
+## § 231
+<!-- {"label":"§ 231","id":"NOR12020366","since":"1898-01-01"} -->
+
+§. 231.
+(1) Die erste Tagsatzung ist mit Bedachtnahme auf die für die Zustellung der Klage voraussichtlich erforderliche Zeit so anzuberaumen, dass zwischen der Zustellung und der Tagsatzung ungefähr ein Zeitraum von vierzehn Tagen zu liegen kommt.
+(2) Wenn der Aufenthalt des Beklagten unbekannt ist, kann die erste Tagsatzung nach Maßgabe der Verhältnisse auch auf einen entfernteren Zeitpunkt, in dringenden Fällen hingegen, wenn sich der Beklagte am Gerichtsorte aufhält oder doch diesen Ort leicht in kurzer Zeit erreichen kann, auf Antrag auf einen näher gelegenen Zeitpunkt, und wenn nöthig selbst so bestimmt werden, dass zwischen der Zustellung und der Tagsatzung nur ein Zeitraum von vierundzwanzig Stunden liegt.
+
 ## § 232
 <!-- {"label":"§ 232","id":"NOR12020367","since":"1898-01-01"} -->
 
@@ -928,6 +973,19 @@ Zwischenantrag auf Feststellung.
 
 **§. 238.**
 Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage in Gemäßheit der Bestimmungen dieses Gesetzes als zurückgenommen zu gelten hat.
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR12020376","since":"1898-01-01"} -->
+
+§. 241.
+Wenn bei der ersten Tagsatzung infolge der vom benannten Auctor abgegebenen Erklärung eine Einigung der Betheiligten in Ansehung der Übernahme des Processes durch den Auctor zustande kommt, so hat der Vorsitzende oder der mit der Abhaltung der ersten Tagsatzung beauftragte Richter auf entsprechenden Antrag gleich bei der Tagsatzung den Beklagten durch Beschluss von der Klage zu entbinden.
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR12020377","since":"1898-01-01"} -->
+
+§. 242.
+(1) Erfolgt die Erstreckung der ersten Tagsatzung wegen eines Umstandes, der sich dem rechtzeitigen Erscheinen des Beklagten entgegenstellt oder diesen daran hindert, bei der Tagsatzung die Einreden anzumelden und die Anträge zu stellen, zu deren Anbringung die erste Tagsatzung bestimmt ist, so finden die Bestimmungen über die erste Tagsatzung auch auf die erstreckte Tagsatzung Anwendung.
+(2) Diese findet gleichfalls vor dem Vorsitzenden des Senates oder vor dem von diesem beauftragten Mitgliede des Senates statt.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12020400","since":"1898-01-01"} -->
@@ -999,6 +1057,15 @@ Beweisaufnahme.
 §. 275.
 (1) Von den Parteien angebotene, jedoch dem Gerichte unerheblich scheinende Beweise sind ausdrücklich zurückzuweisen.
 (2) Die Aufnahme angebotener Beweise kann vom Gerichte auf Antrag oder von amtswegen verweigert werden, wenn es die Überzeugung gewinnt, dass die Beweise nur in der Absicht, den Process zu verschleppen, angeboten werden.
+
+## § 277
+<!-- {"label":"§ 277","id":"NOR12020412","since":"1898-01-01"} -->
+
+§. 277.
+(1) Die Beweisaufnahme wird durch Beschluss angeordnet (Beweisbeschluss). In diesen Beschlüssen sind die streitigen Thatsachen, über welche der Beweis zu erheben ist, und die Beweismittel genau zu bezeichnen.
+(2) An die einem Beweisbeschlusse zugrunde liegende Auffassung ist das Gericht im weiteren Verlaufe des Rechtsstreites nicht gebunden.
+(3) Solche Beschlüsse bedürfen nur dann einer schriftlichen Ausfertigung, wenn die Beweisaufnahme vor einem beauftragten oder ersuchten Richter stattfinden soll. In diesem Falle ist auch der aus der Verhandlung sich ergebende Sachverhalt insoweit in die Ausfertigung aufzunehmen, als die Kenntnis dieses Sachverhaltes dem Richter zur Leitung und vollständigen Durchführung der Beweisaufnahme nothwendig ist.
+(4) Gegen Beweisbeschlüsse ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12020413","since":"1898-01-01"} -->
@@ -1876,6 +1943,13 @@ Die Einrede der Unzuständigkeit des Gerichtes hat der Beklagte auch dann, wenn 
 **§. 443.**
 Die Protokollirung des thatsächlichen und Beweisvorbringens der Parteien hat, falls nicht vorbereitende Schriftsätze vorliegen (§. 210 Absatz 1), in der Regel auf die in §. 211 bezeichnete Art zu geschehen.
 
+## § 444
+<!-- {"label":"§ 444","id":"NOR12020583","since":"1898-01-01"} -->
+
+§. 444.
+(1) Wenn sich bei einer Tagsatzung die Nothwendigkeit ergibt, einen Beweisbeschluss im Sinne des §. 277, Absatz 3, zu erlassen und die Verhandlung nicht schon bei derselben Tagsatzung für geschlossen erklärt wird, kann von der Protokollirung des auf den Sachverhalt sich beziehenden Parteienvorbringens abgesehen und dessen Darstellung der Ausfertigung des Beweisbeschlusses vorbehalten werden.
+(2) Den Parteien sind Ausfertigungen des Beweisbeschlusses zuzustellen. Gegen etwa darin enthaltene unrichtige Angaben über das thatsächliche und Beweisvorbringen der Parteien kann bei der nächsten mündlichen Streitverhandlung Widerspruch erhoben werden. Der Widerspruch ist im Verhandlungsprotokolle oder mittels kurzer Niederschriften zu beurkunden. (§. 212, Absatz 2 und 3.)
+
 ## § 454
 <!-- {"label":"§ 454","id":"NOR12020595","since":"1898-01-01"} -->
 
@@ -2140,6 +2214,24 @@ In einer zur Geltendmachung einer Forderung an Geld oder anderen vertretbaren Sa
 - 1. durch im Geltungsgebiete dieses Gesetzes errichtete öffentliche Urkunden;
 - 2. durch Privaturkunden, auf welchen die Unterschriften der Aussteller von einem inländischen Gerichte oder Notar beglaubigt sind;
 - 3. durch andere Urkunden, auf Grund welcher für die eingeklagte Forderung ein dingliches Recht in einem inländischen öffentlichen Buche einverleibt ist, wenn zugleich gegen die gerichtliche Verordnung, infolge deren diese Einverleibung geschah, weder ein Recurs anhängig, noch auch bücherlich angemerkt ist, dass diese Einverleibung streitig ist.
+
+## § 551
+<!-- {"label":"§ 551","id":"NOR12020697","since":"1898-01-01"} -->
+
+§. 551.
+Wird in einer schriftlich angebrachten Klage die Erlassung des Zahlungsauftrages gegen mehrere Beklagte beantragt, so kann diesem Antrage nur in Ansehung derjenigen Beklagten Folge gegeben werden, für welche mit Abschriften aller Beilagen versehene Exemplare der Klageschrift vorgelegt werden. Hiebei ist die Reihenfolge maßgebend, in welcher die Beklagten in der Klage genannt sind.
+
+## § 553
+<!-- {"label":"§ 553","id":"NOR12020699","since":"1898-01-01"} -->
+
+§. 553.
+In dem das Verfahren erledigenden Urtheile ist auszusprechen, ob der an den Beklagten erlassene Zahlungsauftrag aufrecht erhalten bleibe oder ob und inwiefern derselbe aufgehoben werde.
+
+## § 554
+<!-- {"label":"§ 554","id":"NOR12020700","since":"1898-01-01"} -->
+
+§. 554.
+Kann dem in der Klage gestellten Antrage auf Erlassung eines Zahlungsauftrages nicht stattgegeben werden, so ist, falls sich die Klage zur Bestimmung der Tagsatzung zur mündlichen Verhandlung vor diesem Gerichte eignet, nach Vorschrift des Gesetzes vorzugehen; außer diesem Falle ist die Klage als zur Einleitung des Verfahrens nicht geeignet zurückzuweisen.
 
 ## § 556
 <!-- {"label":"§ 556","id":"NOR12020702","since":"1898-01-01"} -->
