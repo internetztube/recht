@@ -367,6 +367,16 @@ Bundeslehranstalten
 **Generelle Verweisungsbestimmung**
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR12118788","since":"1996-07-13","amended_by":"BGBl. Nr. 331/1996"} -->
+
+Inkrafttreten
+§ 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
+- 1. § 2 Abs. 3, § 2a, § 6 Abs. 1, 4a und 5, § 8b, § 8c, § 13, § 15, § 22 Abs. 4, § 25, § 32 Abs. 1, § 34 und § 36 mit 1. September 1994,
+- 2. § 5, § 8a, § 11 Abs. 1, § 17 Abs. 1 lit. a, § 18 Abs. 1 und § 23 Abs. 1 Z 2 mit 1. September 1995.
+(2) Das Hauptstück IIa (§§ 31a und 31b) in der Fassung des Bundesgesetzes BGBl. Nr. 331/1996 tritt mit 1. September 1996 in Kraft.
+(3) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12118789","since":"1994-08-01","amended_by":"BGBl. Nr. 647/1994"} -->
 
