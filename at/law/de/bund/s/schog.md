@@ -583,7 +583,7 @@ Bundesgymnasium für Berufstätige, Bundesrealgymnasium für Berufstätige und W
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 327/1988)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12118455","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 46","id":"NOR12127755","since":"1998-01-01","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 **TEIL B.**
 **Berufsbildende Schulen.**
@@ -593,6 +593,7 @@ Bundesgymnasium für Berufstätige, Bundesrealgymnasium für Berufstätige und W
 **§ 46. Aufgabe der Berufsschule**
 (1) Die Berufsschule hat die Aufgabe, in einem berufsbegleitenden fachlich einschlägigen Unterricht den berufsschulpflichtigen Personen die grundlegenden theoretischen Kenntnisse zu vermitteln, ihre betriebliche Ausbildung zu fördern und zu ergänzen sowie ihre Allgemeinbildung zu erweitern.
 (2) Die Schüler sind im betriebswirtschaftlichen und fachtheoretischen Unterricht durch die Einrichtung von Leistungsgruppen zu fördern, sofern hiefür eigene Schülergruppen gemäß den auf Grund des § 8a Abs. 3 erlassenen Ausführungsgesetzen einzurichten sind.
+(3) Zur Vorbereitung auf die Berufsreifeprüfung sind interessierte Schüler nach Möglichkeit durch Differenzierungsmaßnahmen im Unterricht und durch Freigegenstände zu fördern.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12125929","since":"1995-09-01","amended_by":"BGBl. Nr. 435/1995"} -->
@@ -685,12 +686,12 @@ Lehrpläne
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden mittleren Schule Abweichungen vom Lehrplan festzulegen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12118465","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
+<!-- {"label":"§ 56","id":"NOR12127761","since":"1998-01-01","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 § 56. Lehrer.
 (1) Der Unterricht in den Klassen der berufsbildenden mittleren Schulen ist durch Fachlehrer zu erteilen.
 (2) Für jede berufsbildende mittlere Schule sind, sofern sie nicht nach § 54 Abs. 2 einer berufsbildenden höheren Schule eingegliedert ist, ein Leiter sowie die erforderlichen Lehrer, im Falle der Gliederung in Fachabteilungen auch Abteilungsvorstände zu bestellen.
-(3) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
+(3) Die Bestimmung des § 42 Abs. 3 und für die Fachschule für Sozialberufe darüber hinaus die Bestimmung des § 123 Abs. 2 finden Anwendung.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12118466","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
@@ -711,22 +712,21 @@ Lehrpläne
 (5) Die Ausbildung an den gewerblichen, technischen und kunstgewerblichen Fachschulen wird durch die Abschlußprüfung beendet.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12126520","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 59","id":"NOR12127762","since":"1998-01-01","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 **§ 59. Sonderformen der gewerblichen, technischen und kunstgewerblichen Fachschulen sowie gewerbliche und technische Lehrgänge und Kurse.**
 (1) Als Sonderformen der gewerblichen, technischen und kunstgewerblichen Fachschulen können geführt werden:
-- 1. Lehrgänge und Kurse zur fachlichen Weiterbildung, die bis zu vier Jahren umfassen; solche Sonderformen sind insbesondere:
-  - a) Gewerbliche Meisterschulen und Meisterklassen für Personen mit abgeschlossener Berufsausbildung zur Erweiterung der Fachbildung;
+- 1. Schulen zur fachlichen Weiterbildung, die bis zu vier Jahre umfassen:
+  - a) Gewerbliche Meisterschulen für Personen mit abgeschlossener Berufsausbildung zur Erweiterung der Fachbildung;
   - b) Werkmeisterschulen und Bauhandwerkerschulen zur Erweiterung der Fachbildung von Personen mit abgeschlossener Berufsausbildung;
-  - c) kunstgewerbliche Meisterschulen und Meisterklassen zur fachlichen Weiterbildung von Personen, die ihre besondere Eignung hiefür durch die erfolgreiche Ablegung einer Eignungsprüfung nachgewiesen haben;
-  - d) Speziallehrgänge für Personen, die eine mittlere oder höhere Schule erfolgreich abgeschlossen oder die Lehrabschlußprüfung erfolgreich abgelegt haben, zur Vermittlung einer Spezialausbildung oder Ergänzung ihrer Fachausbildung;
+  - c) kunstgewerbliche Meisterschulen zur fachlichen Weiterbildung von Personen, die ihre besondere Eignung hiefür durch die erfolgreiche Ablegung einer Eignungsprüfung nachgewiesen haben;
 - 2. Vorbereitungslehrgänge, die ein oder zwei Semester umfassen,
   - a) zur Vorbereitung zum Eintritt in den III. Jahrgang einer Höheren technischen oder gewerblichen Lehranstalt oder in einen Aufbaulehrgang entsprechender Fachrichtung ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen und eine Lehrabschlußprüfung in einem der Fachrichtung entsprechenden Lehrberuf erfolgreich abgelegt haben;
   - b) zur Vorbereitung zum Eintritt in eine Höhere technische oder gewerbliche Lehranstalt für Berufstätige ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen haben. Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung zu bestimmen, daß Personen, die eine Lehrabschlußprüfung in einem der Fachrichtung entsprechenden Lehrberuf abgelegt und den Vorbereitungslehrgang erfolgreich abgeschlossen haben, zum Eintritt in den II. Jahrgang einer Höheren technischen oder gewerblichen Lehranstalt für Berufstätige berechtigt sind, sofern dies im Hinblick auf den Lehrabschluß und die Lehrpläne des betreffenden Vorbereitungslehrganges und der betreffenden Fachrichtung der Höheren technischen oder gewerblichen Lehranstalt für Berufstätige gerechtfertigt ist.
 Schüler, die eine Werkmeisterschule erfolgreich abgeschlossen haben und durch einen zusätzlichen Unterricht die Kenntnisse eines Vorbereitungslehrganges nachweisen, sind den Absolventen des betreffenden Vorbereitungslehrganges gleichgestellt.
 Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abgesehen von der Eignungsprüfung für kunstgewerbliche Meisterschulen und Meisterklassen (Z 1 lit. c) – die Ablegung einer Aufnahmsprüfung nicht erforderlich. In Vorbereitungslehrgänge können auch Berufsschüler nach erfolgreichem Abschluß der 1. Klasse der Berufsschule aufgenommen werden. Die Sonderformen können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
 (2) Für die Lehrpläne der in Abs. 1 genannten Sonderformen sind die Bestimmungen des § 58 Abs. 4 nach den Erfordernissen der betreffenden Ausbildung sinngemäß anzuwenden. Die Lehrpläne der Vorbereitungslehrgänge gemäß Abs. 1 Z 2 lit. b haben für Bewerber, die keine Lehrabschlußprüfung in einem entsprechenden Lehrberuf erfolgreich abgelegt oder keine einschlägige Fachschule oder Werkmeisterschule erfolgreich abgeschlossen haben, einen zusätzlichen praktischen Unterricht vorzusehen.
-(2a) Die Ausbildung an den Werkmeisterschulen und Bauhandwerkerschulen (Abs. 1 Z 1 lit. b) wird durch die Abschlußprüfung beendet.
+(2a) Die Ausbildung an den gewerblichen Meisterschulen (Abs. 1 Z 1 lit. a), an den Werkmeisterschulen und Bauhandwerkerschulen (Abs. 1 Z 1 lit. b) sowie an den kunstgewerblichen Meisterschulen (Abs. 1 Z 1 lit. c) wird durch die Abschlußprüfung beendet.
 (3) Darüber hinaus können gewerbliche und technische Fachschulen, Lehrgänge und Kurse als Sonderformen unter besonderer Berücksichtigung der Erfordernisse bestimmter Wirtschaftszweige geführt werden, für deren Lehrpläne die Bestimmungen des § 58 Abs. 4 und des § 60 Abs. 2 sinngemäß anzuwenden sind.
 (4) Ferner können gewerbliche, technische und kunstgewerbliche Fachschulen oder einzelne ihrer Klassen als Sonderformen unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrpläne die Bestimmungen des § 58 Abs. 4 sinngemäß anzuwenden sind.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 766/1996)
@@ -1379,12 +1379,12 @@ Die Einrichtung einzelner Abteilungen kann entfallen, wenn im betreffenden Bunde
 § 128. Die vom Bund erhaltenen Pädagogischen Institute haben die Bezeichnung „Pädagogische Institute des Bundes“ unter Anführung des Bundeslandes, in dem sie errichtet sind, zu führen.
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR12126278","since":"1996-09-01","amended_by":"BGBl. Nr. 330/1996"} -->
+<!-- {"label":"§ 128a","id":"NOR12127781","since":"1998-01-01","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 IIa. HAUPTSTÜCK
-Zweckgebundene Gebarung
+Zweckgebundene Gebarung, Teilrechtsfähigkeit
 Schulraumüberlassung
-§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, sowie des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, vorrangig zu behandeln.
+§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
 (3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben.
 (4) Abweichend von Abs. 2 und 3 kann bei Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule oder des Schülerheimes gelegen sind, ein Beitrag eingehoben werden, der den Betriebsaufwand nicht übersteigen darf.
