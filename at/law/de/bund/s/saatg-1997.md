@@ -95,21 +95,14 @@ language_status: "official"
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die Voraussetzungen festzusetzen, unter welchen der Austausch zwischen Landwirten und Saatgutanwendern von Saatgut nicht zugelassener Sorten, Ökotypen oder Herkünften zum Schutz pflanzengenetischer Ressourcen zulässig ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40009119","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40033410","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Zuständigkeit und Verfahrensrecht**
-§ 3. (1) Die nach diesem Bundesgesetz zuständigen Behörden sind, soweit nicht anderes bestimmt ist
-- 1. als Sortenzulassungsbehörde das Bundesamt und Forschungszentrum für Landwirtschaft (BFL),
-- 2. als Saatgutanerkennungsbehörde
-  - a) für Gräser einschließlich Rasengräser und kleinsamige Leguminosen sowie Mischungen davon, Pflanzkartoffeln und pflanzengenetische Ressourcen das Bundesamt für Agrarbiologie (BAB),
-  - b) für alle anderen Arten von Saatgut sowie Mischungen davon das BFL.
-Bei pflanzengenetischen Ressourcen werden die Untersuchungen von der gemäß lit. a und b zuständigen Saatgutanerkennungsbehörde durchgeführt.
+§ 3. (1) Die nach diesem Bundesgesetz zuständige Behörde ist das Bundesamt für Ernährungssicherheit.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat über Berufungen gegen Entscheidungen der Behörden zu entscheiden.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist gegenüber den Behörden erster Instanz die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
 (4) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, haben die Behörden das AVG anzuwenden.
-(5) Die Saatgutverkehrskontrolle wird für die Bundesländer
-- 1. Wien, Niederösterreich, Burgenland und Steiermark vom BFL und
-- 2. Oberösterreich, Kärnten, Salzburg, Tirol und Vorarlberg vom BAB durchgeführt. Die bei der Saatgutverkehrskontrolle gezogenen Proben werden von der gemäß Abs. 1 Z 2 zuständigen Saatgutanerkennungsbehörde untersucht.
+(5) Die Saatgutverkehrskontrolle wird vom Bundesamt für Ernährungssicherheit durchgeführt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40009120","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
@@ -124,7 +117,7 @@ Bei pflanzengenetischen Ressourcen werden die Untersuchungen von der gemäß lit
   - c) Zertifiziertes Saatgut unmittelbar aus Zertifiziertem Saatgut erwachsen sein darf, das unmittelbar aus Basissaatgut oder anerkanntem Vorstufensaatgut erwachsen ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40009121","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40033411","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Methoden für Saatgut und Sorten**
 § 5. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Standards, technischen Vorschriften und technischen Verfahren hinsichtlich der Anforderungen an
@@ -133,7 +126,7 @@ Bei pflanzengenetischen Ressourcen werden die Untersuchungen von der gemäß lit
 - 3. Kennzeichnung, Verpackung und Verschließung und
 - 4. Register- und Wertprüfung (Sortenprüfung)
 in den Methoden für Saatgut und Sorten (in der Folge „Methoden”) festzusetzen.
-(2) Die Methoden sind gemäß dem Gemeinschaftsrecht und in Übereinstimmung mit den international üblichen Methoden von der Saatgutanerkennungsbehörde und der Sortenzulassungsbehörde auszuarbeiten.
+(2) Die Methoden sind gemäß dem Gemeinschaftsrecht und in Übereinstimmung mit den international üblichen Methoden vom Bundesamt für Ernährungssicherheit auszuarbeiten.
 (3) Während der Amtsstunden kann jeder bei den Behörden in die Methoden Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen. Weiters können die Methoden gegen Kostenersatz käuflich erworben werden.
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die Voraussetzungen für das Inverkehrbringen von
 - 1. chemisch behandeltem Saatgut,
@@ -144,10 +137,10 @@ festzusetzen.
 (6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung festzulegen, dass gentechnisch verändertes Saatgut auf jedem Etikett oder Begleitpapier, das an der Saatgutpartie befestigt oder dieser beigelegt ist, klar als gentechnisch verändert zu kennzeichnen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40009122","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40033412","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Sorten- und Saatgutblatt**
-§ 6. Die Behörden haben im Sorten- und Saatgutblatt gemäß § 21 Abs. 1 des Sortenschutzgesetzes, zu veröffentlichen:
+§ 6. Das Bundesamt für Ernährungssicherheit hat im Sorten- und Saatgutblatt gemäß § 21 Abs. 1 des Sortenschutzgesetzes, zu veröffentlichen:
 - 1. die Methoden,
 - 2. die Sortenliste und damit verbundene wichtige Angaben, insbesondere
   - a) die beantragte Sortenbezeichnung,
@@ -223,7 +216,7 @@ zugelassen ist,
 (2) Die Aufzeichnungen und die dazugehörigen Belege sind sieben Jahre aufzubewahren und den Behörden auf Verlangen zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40009124","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40033413","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **2. HAUPTSTÜCK**
 Anerkennung oder Zulassung von Saatgut und Standardsaatgut
@@ -234,7 +227,7 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
 - 1. seinen Sitz oder Wohnsitz in einem Vertrags- oder Mitgliedstaat hat und
   - 2. a) Züchter ist oder
   - b) rechtmäßiger Erwerber von anerkanntem Vermehrungssaatgut ist.
-(2) Der Antrag ist bei der Saatgutanerkennungsbehörde einzubringen und hat zumindest zu enthalten:
+(2) Der Antrag ist beim Bundesamt für Ernährungssicherheit einzubringen und hat zumindest zu enthalten:
 - 1. Name oder Firma und Adresse des Antragstellers und des Vermehrers, wenn dieser nicht zugleich Antragsteller ist,
 - 2. Art und Sorte des Saatgutes,
 - 3. Kategorie des zu erzeugenden Saatgutes,
@@ -247,35 +240,35 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
   - b) die Voraussetzungen des § 18 vorliegen, wenn die Sorte nicht in der Sortenliste oder in einem der Gemeinsamen Sortenkataloge eingetragen ist,
 - 9. Nachweise über den rechtmäßigen Erwerb des anerkannten Vermehrungssaatgutes,
 - 10. im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung unter Beachtung des artspezifischen Vegetationsablaufes und der Kontrollmöglichkeit des Feldbestandes für die einzelnen Arten, Artengruppen oder deren Unterteilungen die Termine für die Antragstellung festzusetzen. Die Saatgutanerkennungsbehörde hat in begründeten Fällen Ausnahmen von diesen Terminen zu gewähren und diese im Sorten- und Saatgutblatt zu veröffentlichen.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung unter Beachtung des artspezifischen Vegetationsablaufes und der Kontrollmöglichkeit des Feldbestandes für die einzelnen Arten, Artengruppen oder deren Unterteilungen die Termine für die Antragstellung festzusetzen. Das Bundesamt für Ernährungssicherheit hat in begründeten Fällen Ausnahmen von diesen Terminen zu gewähren und diese im Sorten- und Saatgutblatt zu veröffentlichen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12140831","since":"1997-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40033414","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Bescheinigung**
-§ 11. (1) Die Saatgutanerkennungsbehörde hat über das Vorliegen der Voraussetzungen für die Anerkennung oder Zulassung eine Bescheinigung auszustellen. Ansonsten ist der Antrag mit Bescheid abzuweisen.
-(2) Auf zusätzlichen Antrag hat die Saatgutanerkennungsbehörde eine Bescheinigung über das Vorliegen der in den Methoden festgelegten Voraussetzungen für die Anerkennung des Feldbestandes auszustellen.
+§ 11. (1) Das Bundesamt für Ernährungssicherheit hat über das Vorliegen der Voraussetzungen für die Anerkennung oder Zulassung eine Bescheinigung auszustellen. Ansonsten ist der Antrag mit Bescheid abzuweisen.
+(2) Auf zusätzlichen Antrag hat das Bundesamt für Ernährungssicherheit eine Bescheinigung über das Vorliegen der in den Methoden festgelegten Voraussetzungen für die Anerkennung des Feldbestandes auszustellen.
 (3) Die Anerkennung oder Zulassung ist befristet zu erteilen, wenn
 - 1. auf Grund der erfolgten Beurteilung der Voraussetzungen für die Anerkennung oder Zulassung eine neuerliche Prüfung einer dieser Voraussetzungen innerhalb dieser Frist erforderlich ist oder
 - 2. eine Erstreckungsfrist gemäß § 59 Abs. 3 vorliegt.
 (4) Die Anerkennung oder Zulassung ist mit Bedingungen und Auflagen zu erteilen, soweit dies zur Erreichung der Voraussetzungen für die Anerkennung oder Zulassung erforderlich ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12140832","since":"1997-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40033415","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Abänderung**
 § 12. (1) Die Anerkennung oder Zulassung kann auf Antrag abgeändert werden, wenn sich nachträglich die Notwendigkeit dazu ergibt und der Antragsteller dies nachweist.
 (2) Dem Antrag auf Abänderung sind jene Angaben und Unterlagen anzuschließen, die für eine neuerliche Beurteilung der Voraussetzungen für die Anerkennung oder Zulassung erforderlich sind. Dem Antrag ist weiters die Bescheinigung über die abzuändernde Anerkennung oder Zulassung anzuschließen.
-(3) Wird eine Anerkennung oder Zulassung abgeändert, so hat die Saatgutanerkennungsbehörde eine neue Bescheinigung auszustellen.
+(3) Wird eine Anerkennung oder Zulassung abgeändert, so hat das Bundesamt für Ernährungssicherheit eine neue Bescheinigung auszustellen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40009125","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40033416","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Amtswegige Abänderung oder Aufhebung**
-§ 13. (1) Die Saatgutanerkennungsbehörde hat die Anerkennung oder Zulassung von Amts wegen abzuändern oder aufzuheben, wenn
+§ 13. (1) Das Bundesamt für Ernährungssicherheit hat die Anerkennung oder Zulassung von Amts wegen abzuändern oder aufzuheben, wenn
 - 1. eine der Voraussetzungen für die Anerkennung oder Zulassung nicht oder nicht mehr vorliegt oder
 - 2. es auf Grund von Gemeinschaftsrecht notwendig ist.
-(2) Die Bescheinigung über die Anerkennung oder Zulassung und die Etiketten sind der Saatgutanerkennungsbehörde unverzüglich zurückzustellen.
+(2) Die Bescheinigung über die Anerkennung oder Zulassung und die Etiketten sind dem Bundesamt für Ernährungssicherheit unverzüglich zurückzustellen.
 (3) Eine amtswegige Abänderung oder Aufhebung einer Zulassung oder Anerkennung kann mit Bedingungen und Auflagen, insbesondere über die Kennzeichnung, versehen werden.
 
 ## § 14
@@ -294,7 +287,7 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
 - 7. aller Eigenschaften, die für die widmungsgemäße Nutzung als Saatgut, die Anbautechnik und die Lagerfähigkeit des Saatgutes von Bedeutung sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40009126","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40033417","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Kennzeichnung, Verpackung und Verschließung**
 § 15. (1) Saatgut ist entsprechend den Methoden an der Außenseite der Verpackung oder des Behältnisses deutlich sichtbar, lesbar, dauerhaft, in zumindest einer der Amtssprachen der EG und in lateinischen Buchstaben auf Etiketten insbesondere mit folgenden Angaben zu kennzeichnen:
@@ -312,32 +305,32 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
 (3) Saatgut darf nur in handelsüblichen, bei bestimmten in den Methoden festgesetzten Arten oder Kategorien nur in ungebrauchten oder besonders behandelten, ordnungsgemäß gekennzeichneten und verschlossenen Verpackungen oder Behältnissen in Verkehr gebracht werden.
 (4) Die Abgabe von Saatgut in Kleinpackungen oder in kleinen Mengen an den Letztverbraucher ist zulässig, wenn die in den Methoden festgesetzten Anforderungen an die Kennzeichnung und Verschließung erfüllt werden.
 (5) Jede Verpackungseinheit ist mit einer der Art der Verpackung entsprechenden in den Methoden festgesetzten Verschließung zu versehen. Die Verschließung und Kennzeichnung der Verpackung hat so zu erfolgen, daß die Verpackung nicht ohne Zerstörung oder Anzeichen einer Beschädigung oder Manipulation der Verschließung und Kennzeichnung geöffnet und wieder verschlossen werden kann.
-(6) Die Saatgutanerkennungsbehörde hat jeden, der Saatgut in Verkehr bringt, auf dessen Antrag mit der Durchführung der Kennzeichnung und Verschließung der Verpackungen zu beauftragen und diesen zu überwachen.
+(6) Das Bundesamt für Ernährungssicherheit hat jeden, der Saatgut in Verkehr bringt, auf dessen Antrag mit der Durchführung der Kennzeichnung und Verschließung der Verpackungen zu beauftragen und diesen zu überwachen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40009127","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40033418","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Probenahme**
-§ 16. Die Saatgutanerkennungsbehörde hat dem zur Anerkennung oder Zulassung bestimmten Saatgut zur Feststellung seiner Beschaffenheit Proben gemäß den Methoden unter gleichzeitiger Sicherung der Identität entsprechend den in den Methoden festgesetzten Verfahren zu entnehmen.
+§ 16. Das Bundesamt für Ernährungssicherheit hat dem zur Anerkennung oder Zulassung bestimmten Saatgut zur Feststellung seiner Beschaffenheit Proben gemäß den Methoden unter gleichzeitiger Sicherung der Identität entsprechend den in den Methoden festgesetzten Verfahren zu entnehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40009142","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40033419","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Nachprüfungen**
-§ 17. (1) Die Saatgutanerkennungsbehörde hat zu überprüfen
+§ 17. (1) Das Bundesamt für Ernährungssicherheit hat zu überprüfen
 - 1. die Erhaltungszüchtung und
 - 2. ob anerkanntes Saatgut oder Standardsaatgut oder deren Aufwuchs
   - a) den bei der Sortenzulassung festgestellten Ausprägungen der Merkmale entspricht, sortenecht und sortenrein ist und
   - b) die in den Methoden festgesetzten Anforderungen an den Gesundheitszustand erfüllt.
-(2) Soweit die Republik Österreich entsprechend dem Gemeinschaftsrecht oder den Bestimmungen der OECD dazu verpflichtet ist, hat die Saatgutanerkennungsbehörde Proben für Nachprüfungen in Vertrags- oder Mitgliedstaaten zur Verfügung zu stellen oder Untersuchungen selbst durchzuführen.
+(2) Soweit die Republik Österreich entsprechend dem Gemeinschaftsrecht oder den Bestimmungen der OECD dazu verpflichtet ist, hat das Bundesamt für Ernährungssicherheit Proben für Nachprüfungen in Vertrags- oder Mitgliedstaaten zur Verfügung zu stellen oder Untersuchungen selbst durchzuführen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40009143","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 18","id":"NOR40033420","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **3. Abschnitt**
 **Anerkanntes Saatgut**
 **Voraussetzungen für die Anerkennung**
-§ 18. (1) Die Saatgutanerkennungsbehörde hat auf Antrag den Feldbestand und Saatgut einer Saatgutpartie gemäß einer nach diesem Bundesgesetz festgelegten Saatgutkategorie anzuerkennen, wenn
+§ 18. (1) Das Bundesamt für Ernährungssicherheit hat auf Antrag den Feldbestand und Saatgut einer Saatgutpartie gemäß einer nach diesem Bundesgesetz festgelegten Saatgutkategorie anzuerkennen, wenn
   - 1. a) die Sorte gemäß § 46 zugelassen ist oder
   - b) die Sorte in einem der Gemeinsamen Sortenkataloge eingetragen ist oder
   - c) die Sorte in einem der Sortenliste entsprechenden Verzeichnis eines Vertrags- oder Mitgliedstaates eingetragen ist und Unterlagen vorliegen, die für die Anerkennung die gleichen Informationen ermöglichen wie bei zugelassenen Sorten oder
@@ -349,14 +342,14 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
 - 5. der Feldbestand der Vermehrungsfläche den in den Methoden festgesetzten Anforderungen entspricht,
 - 6. das Saatgut den in den Methoden festgesetzten Anforderungen an die Beschaffenheit entspricht und
 - 7. die Vermehrungsflächen durch Feldtafeln gekennzeichnet sind.
-(2) Die Saatgutanerkennungsbehörde hat Saatgut einer Sorte, die ausschließlich in einem amtlichen Verzeichnis eines Drittstaates eingetragen ist, anzuerkennen, wenn
+(2) Das Bundesamt für Ernährungssicherheit hat Saatgut einer Sorte, die ausschließlich in einem amtlichen Verzeichnis eines Drittstaates eingetragen ist, anzuerkennen, wenn
 - 1. das Saatgut nachweislich zur Ausfuhr in einen Drittstaat bestimmt ist,
-- 2. der Antragsteller der Saatgutanerkennungsbehörde bei der Antragstellung jene Unterlagen vorlegt, die zur Eintragung in ein der Sortenliste entsprechendes amtliches Verzeichnis eines Drittstaates geführt haben.
+- 2. der Antragsteller das Bundesamt für Ernährungssicherheit bei der Antragstellung jene Unterlagen vorlegt, die zur Eintragung in ein der Sortenliste entsprechendes amtliches Verzeichnis eines Drittstaates geführt haben.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, wenn es zur Sicherung der Saatgutqualität erforderlich ist, durch Verordnung bestimmte Arten festsetzen, bei denen geschlossene Anbaugebiete Voraussetzung für die Anerkennung sind.
 (4) Für Sorten, die noch nicht in einem der gemeinschaftlichen Sortenkataloge oder die ausschließlich in einem amtlichen Verzeichnis eines Drittstaates eingetragen sind, ist eine Sortenbeschreibung vorzulegen, die die gleiche Information über die Anerkennung und die Nachprüfung beinhaltet wie bei zugelassenen Sorten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40009144","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40033421","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 Anforderungen an den Vermehrungsbetrieb und die Vermehrungsfläche
 § 19. (1) Der Vermehrungsbetrieb und die Vermehrungsfläche haben zur Förderung einer hochwertigen Beschaffenheit, der wirtschaftlichen Erzeugung und Anwendung den in den Methoden festgesetzten Anforderungen an die sachgerechte Erzeugung von Saatgut zu entsprechen, insbesondere daß
@@ -366,10 +359,10 @@ Anforderungen an den Vermehrungsbetrieb und die Vermehrungsfläche
 - 4. nach den Vorfruchtverhältnissen anzunehmen ist, daß auf der Vermehrungsfläche keine Pflanzen anderer Arten, Sorten oder Kategorien vorhanden sind, die zur Fremdbefruchtung oder Sortenvermischung führen können, und
 - 5. bei Kartoffelpflanzgut die phytosanitären Anforderungen erfüllt werden,
 - 6. im Falle von gentechnisch verändertem Saatgut alle in der Zulassung für die Erzeugung gemäß der RL 90/220/EWG vorgesehenen Auflagen und Sicherheitsmaßnahmen erfüllt werden.
-(2) Die Saatgutanerkennungsbehörde kann auf Antrag eine Ausnahmegenehmigung von den Anforderungen gemäß Abs. 1 erteilen, wenn keine Beeinträchtigung der Saatgutbeschaffenheit zu erwarten ist. Im Falle von Abs. 1 Z 6 kann keine Ausnahmegenehmigung erteilt werden.
+(2) Das Bundesamt für Ernährungssicherheit kann auf Antrag eine Ausnahmegenehmigung von den Anforderungen gemäß Abs. 1 erteilen, wenn keine Beeinträchtigung der Saatgutbeschaffenheit zu erwarten ist. Im Falle von Abs. 1 Z 6 kann keine Ausnahmegenehmigung erteilt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12140840","since":"1997-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40033422","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Anforderungen an den Feldbestand der Vermehrungsfläche**
 § 20. (1) Der Feldbestand der Vermehrungsfläche hat zur Förderung einer hochwertigen Beschaffenheit, der wirtschaftlichen Erzeugung und Anwendung des Saatgutes den in den Methoden festgesetzten Anforderungen zu entsprechen, insbesondere daß
@@ -381,32 +374,32 @@ Anforderungen an den Vermehrungsbetrieb und die Vermehrungsfläche
   - b) Mindestentfernungen zu benachbarten Befruchtungsquellen zur Vermeidung unerwünschter Fremdbestäubung
 eingehalten werden.
 (2) Die Prüfung der in den Methoden festgesetzten Anforderungen an den Feldbestand der Vermehrungsfläche ist durch eine in den Methoden festgesetzte Mindestanzahl an Feldbesichtigungen durchzuführen.
-(3) Wurden bei der Feldbesichtigung die in den Methoden festgesetzten Anforderungen an den Feldbestand nicht erfüllt, so ist der Feldbestand nicht anzuerkennen. Sind die festgestellten Mängel behebbar, so kann die Saatgutanerkennungsbehörde die in den Methoden festgelegten Auflagen zur Behebung dieser Mängel erteilen.
-(4) Wird bei der Feldbesichtigung festgestellt, daß die in den Methoden festgesetzten Anforderungen an den Feldbestand nicht erfüllt werden und macht der Antragsteller glaubhaft, daß das Ergebnis dieser Überprüfung nicht den tatsächlichen Verhältnissen entspricht, so hat die Saatgutanerkennungsbehörde innerhalb einer angemessenen Frist eine Wiederholung der Feldbesichtigung durchzuführen. In diesem Fall ist ab Ausfolgung des Feldprotokolls eine Veränderung des Feldbestandes nicht zulässig. Über die Wiederholungsbesichtigung ist unverzüglich mit Bescheid zu entscheiden.
+(3) Wurden bei der Feldbesichtigung die in den Methoden festgesetzten Anforderungen an den Feldbestand nicht erfüllt, so ist der Feldbestand nicht anzuerkennen. Sind die festgestellten Mängel behebbar, so kann das Bundesamt für Ernährungssicherheit die in den Methoden festgelegten Auflagen zur Behebung dieser Mängel erteilen.
+(4) Wird bei der Feldbesichtigung festgestellt, daß die in den Methoden festgesetzten Anforderungen an den Feldbestand nicht erfüllt werden und macht der Antragsteller glaubhaft, daß das Ergebnis dieser Überprüfung nicht den tatsächlichen Verhältnissen entspricht, so hat das Bundesamt für Ernährungssicherheit innerhalb einer angemessenen Frist eine Wiederholung der Feldbesichtigung durchzuführen. In diesem Fall ist ab Ausfolgung des Feldprotokolls eine Veränderung des Feldbestandes nicht zulässig. Über die Wiederholungsbesichtigung ist unverzüglich mit Bescheid zu entscheiden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40009145","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 21","id":"NOR40033451","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Anerkennung von noch nicht endgültig anerkanntem Saatgut**
-§ 21. (1) Wird die Prüfung des Feldbestandes von einer anderen Saatgutanerkennungsbehörde im In- oder Ausland durchgeführt als der für die Anerkennung des Saatgutes zuständigen Saatgutanerkennungsbehörde, so darf es nur anerkannt werden, wenn die Prüfung des Feldbestandes ergeben hat, daß der Feldbestand den in den Methoden festgesetzten Anforderungen entspricht und Nachweise im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 darüber vorgelegt werden.
+§ 21. (1) Wird die Prüfung des Feldbestandes von einer Saatgutanerkennungsbehörde im Ausland durchgeführt, so darf es nur anerkannt werden, wenn die Prüfung des Feldbestandes ergeben hat, daß der Feldbestand den in den Methoden festgesetzten Anforderungen entspricht und Nachweise im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 darüber vorgelegt werden.
 (2) Der Prüfung der in den Methoden festgesetzten Anforderungen an den Feldbestand ist eine amtliche Prüfung gleichwertig, die
 - 1. in einem Vertrags- oder Mitgliedstaat durchgeführt wurde oder
 - 2. in einem Drittstaat durchgeführt wurde und gemäß dem Gemeinschaftsrecht gleichgestellt ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12140842","since":"1997-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40033452","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Anerkennung nach dem OECD-System**
-§ 22. (1) Das BFL hat auf Antrag Saatgut nach dem „OECD-System für die Anerkennung von Saatgut im internationalen Saatguthandel“ anzuerkennen, wenn neben den Bestimmungen dieses Abschnittes, sofern die Bestimmungen der OECD nichts anderes vorsehen, die im OECD-System genannten Voraussetzungen für die Anerkennung vorliegen.
-(2) Während der Amtsstunden kann jeder bei den Saatgutanerkennungsbehörden in das OECD-System Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen.
+§ 22. (1) Das Bundesamt für Ernährungssicherheit hat auf Antrag Saatgut nach dem „OECD-System für die Anerkennung von Saatgut im internationalen Saatguthandel“ anzuerkennen, wenn neben den Bestimmungen dieses Abschnittes, sofern die Bestimmungen der OECD nichts anderes vorsehen, die im OECD-System genannten Voraussetzungen für die Anerkennung vorliegen.
+(2) Während der Amtsstunden kann jeder beim Bundesamt für Ernährungssicherheit in das OECD-System Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12140843","since":"1997-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40033453","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **4. Abschnitt**
 **Handels- und Behelfssaatgut**
 **Handelssaatgut**
-§ 23. Die Saatgutanerkennungsbehörde hat Saatgut auf Antrag als Handelssaatgut zuzulassen, wenn
+§ 23. Das Bundesamt für Ernährungssicherheit hat Saatgut auf Antrag als Handelssaatgut zuzulassen, wenn
 - 1. die Art und Kategorie im Artenverzeichnis enthalten sind,
 - 2. es artenecht ist,
 - 3. es formecht ist oder einer zugelassenen Form entspricht,
@@ -414,21 +407,21 @@ eingehalten werden.
 - 5. es den in den Methoden festgesetzten Anforderungen an die Beschaffenheit entspricht.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40009153","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 24","id":"NOR40033454","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Behelfssaatgut**
-§ 24. (1) Die Saatgutanerkennungsbehörde hat Saatgut auf Antrag als Behelfssaatgut zuzulassen, wenn
+§ 24. (1) Das Bundesamt für Ernährungssicherheit hat Saatgut auf Antrag als Behelfssaatgut zuzulassen, wenn
 - 1. die Versorgung mit Saatgut, das den in den Methoden festgesetzten Anforderungen an anerkanntes Saatgut, Handelssaatgut oder Standardsaatgut entspricht, nicht gesichert ist und
 - 2. das Gemeinschaftsrecht dem nicht entgegensteht.
 (2) Für den Antragsteller und den Inverkehrbringer von Behelfssaatgut gelten die Pflichten des Antragstellers und des Inverkehrbringers jener Saatgutkategorie, an deren Stelle das Behelfssaatgut tritt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40009154","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 25","id":"NOR40033455","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **5. Abschnitt**
 **Saatgutmischungen**
 **Zulassung von Saatgutmischungen**
-§ 25. (1) Die Saatgutanerkennungsbehörde hat Saatgutmischungen auf Antrag zuzulassen, wenn
+§ 25. (1) Das Bundesamt für Ernährungssicherheit hat Saatgutmischungen auf Antrag zuzulassen, wenn
   - 1. a) die Saatgutmischungen, die für Verwendungszwecke in der Landwirtschaft bestimmt sind, im Inland plombiert werden oder
   - b) die Saatgutmischungen, die für Verwendungszwecke außerhalb der Landwirtschaft bestimmt sind, in einem Vertrags- oder Mitgliedstaat plombiert werden, oder
   - c) die Saatgutmischungen, die zur Erhaltung von pflanzengenetischen Ressourcen bestimmt sind,
@@ -448,15 +441,15 @@ eingehalten werden.
 (4) Saatgutmischungen, die nur Saatgut von Öl- und Faserpflanzen, Rüben oder Gemüsearten enthalten, dürfen nicht zugelassen werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12140846","since":"1997-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40033456","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Zulassungsverfahren**
-§ 26. (1) Wer beabsichtigt, eine Saatgutmischung herzustellen oder abzufüllen und erstmalig oder wiederverschlossen in Verkehr zu bringen, hat bei der Saatgutanerkennungsbehörde
+§ 26. (1) Wer beabsichtigt, eine Saatgutmischung herzustellen oder abzufüllen und erstmalig oder wiederverschlossen in Verkehr zu bringen, hat beim Bundesamt für Ernährungssicherheit
 - 1. unter Anschluß der Mischungsanweisung einen Antrag zu deren Eintragung in das Mischungsregister und
 - 2. nach Zuteilung einer Registernummer für die den Methoden entsprechende Mischungsanweisung für jede Partie der Saatgutmischung einen Antrag auf Plombierung
 zu stellen.
-(2) Die Saatgutanerkennungsbehörde hat die in den Methoden festgesetzten Anforderungen für die Zulassung von Saatgutmischungen zu überprüfen und dem Antragsteller die Registernummer mitzuteilen.
-(3) Die Saatgutanerkennungsbehörde hat ein nicht öffentliches Mischungsregister zu führen, aus dem insbesondere die zugelassenen Mischungsanweisungen hervorgehen.
+(2) Das Bundesamt für Ernährungssicherheit hat die in den Methoden festgesetzten Anforderungen für die Zulassung von Saatgutmischungen zu überprüfen und dem Antragsteller die Registernummer mitzuteilen.
+(3) Das Bundesamt für Ernährungssicherheit hat ein nicht öffentliches Mischungsregister zu führen, aus dem insbesondere die zugelassenen Mischungsanweisungen hervorgehen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40009162","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
@@ -467,18 +460,18 @@ zu stellen.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung das Verbringen von Saatgutmischungen, die für Verwendungszwecke außerhalb der Landwirtschaft bestimmt sind, aus Vertrags- und Mitgliedstaaten, in denen die Herstellung oder das Inverkehrbringen dieser Saatgutmischungen untersagt ist, zu verbieten.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40023156","since":"2001-08-11","amended_by":"BGBl. I Nr. 109/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40033457","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **6. Abschnitt**
 **Versuchssaatgut**
 **Bewilligung und Zulassung von Versuchssaatgut**
-§ 28. (1) Die Saatgutanerkennungsbehörden haben bestimmte Mengen Saatgut als Versuchssaatgut zu bewilligen, soweit
+§ 28. (1) Das Bundesamt für Ernährungssicherheit hat bestimmte Mengen Saatgut als Versuchssaatgut zu bewilligen, soweit
 - 1. jene Mengen von Versuchssaatgut, die gemäß Abs. 2 Z 1 keiner Bewilligung bedürfen, überschritten werden und
 - 2. die Voraussetzungen gemäß Abs. 2 Z 2 für die Bewilligung erfüllt sind.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat unter Bedachtnahme auf die möglichen Auswirkungen auf die Landeskultur durch Verordnung festzusetzen:
 - 1. jene Mengen von Versuchssaatgut, die keiner Bewilligung bedürfen und
 - 2. die Voraussetzungen für die Bewilligung als Versuchssaatgut.
-(3) Die Saatgutanerkennungsbehörden haben auf Antrag die gemäß Abs. 1 bewilligten Mengen von Versuchssaatgut zuzulassen, wenn
+(3) Das Bundesamt für Ernährungssicherheit hat auf Antrag die gemäß Abs. 1 bewilligten Mengen von Versuchssaatgut zuzulassen, wenn
 - 1. die Art im Artenverzeichnis enthalten ist,
 - 2. es artenecht ist,
 - 3. es formecht ist und es in der Bezeichnung der Bewilligung gemäß Abs. 1 entspricht,
@@ -507,21 +500,21 @@ zu stellen.
 - 7. im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 vorgelegt wurden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12140850","since":"1997-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40033458","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Berechtigung und deren Aberkennung**
-§ 30. (1) Die Saatgutanerkennungsbehörde hat, wenn der Antragsteller glaubhaft macht, die Pflichten gemäß § 31 zu erfüllen, diesen auf Antrag zur Erzeugung, zum erstmaligen Inverkehrbringen oder zum Inverkehrbringen nach Wiederverschließung von Standardsaatgut zu berechtigen.
-(2) Die Saatgutanerkennungsbehörde hat die Berechtigung zur Gänze oder teilweise, auf Dauer oder Zeit, abzuerkennen, wenn wiederholte Nachprüfungen ergeben haben, daß
+§ 30. (1) Das Bundesamt für Ernährungssicherheit hat, wenn der Antragsteller glaubhaft macht, die Pflichten gemäß § 31 zu erfüllen, diesen auf Antrag zur Erzeugung, zum erstmaligen Inverkehrbringen oder zum Inverkehrbringen nach Wiederverschließung von Standardsaatgut zu berechtigen.
+(2) Das Bundesamt für Ernährungssicherheit hat die Berechtigung zur Gänze oder teilweise, auf Dauer oder Zeit, abzuerkennen, wenn wiederholte Nachprüfungen ergeben haben, daß
 - 1. das Saatgut oder sein Aufwuchs den in den Methoden festgesetzten Anforderungen nicht entsprochen hat oder
 - 2. der Berechtigte seinen Verpflichtungen gemäß § 31 nicht oder nicht zeitgerecht nachgekommen ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12140851","since":"1997-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40033459","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Pflichten der Berechtigten**
 § 31. Die gemäß § 30 Berechtigten haben
 - 1. die Voraussetzungen gemäß § 29 zu erfüllen,
-- 2. die von der Saatgutanerkennungsbehörde durchgeführten
+- 2. die vom Bundesamt für Ernährungssicherheit durchgeführten
   - a) Kontrollen des Feldbestandes oder
   - b) die notwendigen Probenahmen von den gelagerten Saatgutpartien
 unentgeltlich zu dulden und
@@ -562,30 +555,30 @@ unentgeltlich zu dulden und
 § 34. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die Einfuhr von Pflanzgut von Kartoffeln, das in Vertrags- oder Mitgliedstaaten oder Drittstaaten anerkannt oder zugelassen ist, zu beschränken oder zu verbieten, wenn dies zur Erhaltung der Qualität der inländischen Kartoffelerzeugung erforderlich ist und dem Gemeinschaftsrecht entspricht.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40009166","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 35","id":"NOR40033460","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Einfuhrbescheinigung**
-§ 35. (1) Wer beabsichtigt, Saatgut einzuführen, hat bei der Saatgutanerkennungsbehörde unter Vorlage der in den Methoden festgelegten Unterlagen die Ausstellung einer Einfuhrbescheinigung zu beantragen. Die Saatgutanerkennungsbehörde hat die in den Methoden festgesetzten Anforderungen für die Einfuhr zu überprüfen und bei deren Vorliegen die Einfuhrbescheinigung auszustellen. Ansonsten ist der Antrag mit Bescheid abzuweisen. Die Gültigkeit der Einfuhrbescheinigung ist mit sechs Monaten befristet.
-(2) Die Einfuhrbescheinigung kann mit der Auflage verbunden werden, die Saatgutpartie der Saatgutanerkennungsbehörde binnen einer angemessenen Frist vorzuführen und eine unentgeltliche Probenahme zu dulden, wenn dies zur Überprüfung der Einfuhrvoraussetzungen erforderlich ist.
+§ 35. (1) Wer beabsichtigt, Saatgut einzuführen, hat beim Bundesamt für Ernährungssicherheit unter Vorlage der in den Methoden festgelegten Unterlagen die Ausstellung einer Einfuhrbescheinigung zu beantragen. Das Bundesamt für Ernährungssicherheit hat die in den Methoden festgesetzten Anforderungen für die Einfuhr zu überprüfen und bei deren Vorliegen die Einfuhrbescheinigung auszustellen. Ansonsten ist der Antrag mit Bescheid abzuweisen. Die Gültigkeit der Einfuhrbescheinigung ist mit sechs Monaten befristet.
+(2) Die Einfuhrbescheinigung kann mit der Auflage verbunden werden, die Saatgutpartie dem Bundesamt für Ernährungssicherheit binnen einer angemessenen Frist vorzuführen und eine unentgeltliche Probenahme zu dulden, wenn dies zur Überprüfung der Einfuhrvoraussetzungen erforderlich ist.
 (3) Wurde das Saatgut nicht fristgerecht vorgeführt oder ergibt die Prüfung des Saatgutes, daß die Voraussetzungen für die Einfuhr nicht oder nicht mehr vorliegen, so ist die Einfuhrbescheinigung aufzuheben und das Saatgut darf nicht mehr in Verkehr gebracht werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40009167","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 36","id":"NOR40033461","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Ausnahmen**
-§ 36. (1) Die Saatgutanerkennungsbehörde hat auf Antrag eine auf sechs Monate befristete Einfuhrbescheinigung für die Einfuhr von Saatgut, das den Vorschriften der §§ 32 bis 34 nicht entspricht, auszustellen, wenn das Saatgut nachweislich
+§ 36. (1) Das Bundesamt für Ernährungssicherheit hat auf Antrag eine auf sechs Monate befristete Einfuhrbescheinigung für die Einfuhr von Saatgut, das den Vorschriften der §§ 32 bis 34 nicht entspricht, auszustellen, wenn das Saatgut nachweislich
 - 1. für die Vermehrung auf Grund eines Vermehrungsvertrags bestimmt ist und das erzeugte Saatgut wieder ausgeführt wird oder
 - 2. als Vorstufensaatgut gemäß § 2 Abs. 3 Z 2 lit. b im Ausland vermehrt worden ist und der Züchter der Sorte seinen Sitz oder Wohnsitz in einem Vertrags- oder Mitgliedstaat hat.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung festzulegen,
 - 1. welche Mengen von Saatgut gemäß § 37 Abs. 2 Z 4 bis 6 ohne Einfuhrbescheinigung zum persönlichen Gebrauch eingeführt werden dürfen und
-- 2. ab welchen Mengen und mit welchen Angaben das Verbringen und die Einfuhr der Saatgutanerkennungsbehörde anzuzeigen ist.
+- 2. ab welchen Mengen und mit welchen Angaben das Verbringen und die Einfuhr dem Bundesamt für Ernährungssicherheit anzuzeigen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40009168","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 37","id":"NOR40033462","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Überwachung**
 § 37. (1) Die Einfuhr einer Saatgutpartie aus Drittstaaten ist nur zulässig, wenn
-- 1. eine Einfuhrbescheinigung der Saatgutanerkennungsbehörde vorliegt,
+- 1. eine Einfuhrbescheinigung dem Bundesamt für Ernährungssicherheit vorliegt,
 - 2. die Angaben in der Einfuhrbescheinigung mit der Kennzeichnung des Drittstaates übereinstimmen,
 - 3. die Kennzeichnung, Verpackung und Verschließung entspricht oder
 - 4. aus den Frachtpapieren ein Bestimmungszweck gemäß Abs. 2 hervorgeht.
@@ -604,7 +597,7 @@ unentgeltlich zu dulden und
 - 4. im Falle der vorübergehenden Verwendung die Zollschuld auf andere als die in Art. 201 des Zollkodex beschriebene Art entsteht.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12140858","since":"1997-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR40033463","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **3. Teil**
 **Überwachung und Saatgutverkehrskontrolle**
@@ -615,10 +608,10 @@ unentgeltlich zu dulden und
 - 1. zur Überwachung der in den Methoden festgesetzten Anforderungen in den Verfahren auf Anerkennung oder Zulassung als Überwachungsorgane und
 - 2. zur Saatgutverkehrskontrolle als Aufsichtsorgane
 zu bedienen.
-(2) Die Saatgutverkehrskontrolle ist ausschließlich von fachlich befähigten Personen der Saatgutanerkennungsbehörden durchzuführen.
+(2) Die Saatgutverkehrskontrolle ist ausschließlich von fachlich befähigten Personen des Bundesamtes für Ernährungssicherheit durchzuführen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40009169","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 39","id":"NOR40033464","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Fachlich befähigte Personen**
 § 39. (1) Als fachlich befähigt gelten Personen, die
@@ -627,11 +620,11 @@ zu bedienen.
   - c) eine gleichwertige Ausbildung absolviert haben,
   - d) ohne über eine solche Ausbildung zu verfügen, langjährig eine einschlägige Berufstätigkeit ausgeübt haben oder
   - e) ohne über eine solche Ausbildung zu verfügen, als Zollorgane einschlägige Erfahrung erworben haben und
-- 2. an von den Saatgutanerkennungsbehörden abgehaltenen Ausbildungskursen und den erforderlichen Nachschulungskursen erfolgreich teilgenommen haben.
-(2) Die Ausbildungs- und Nachschulungskurse haben dem Stand der Wissenschaft und Technik entsprechende Kenntnisse, insbesondere über die in den Methoden festgesetzten Anforderungen, zu vermitteln. Die Saatgutanerkennungsbehörden haben nach erfolgreicher Teilnahme an den Kursen eine Bescheinigung über die fachliche Befähigung auszustellen.
+- 2. an vom Bundesamt für Ernährungssicherheit abgehaltenen Ausbildungskursen und den erforderlichen Nachschulungskursen erfolgreich teilgenommen haben.
+(2) Die Ausbildungs- und Nachschulungskurse haben dem Stand der Wissenschaft und Technik entsprechende Kenntnisse, insbesondere über die in den Methoden festgesetzten Anforderungen, zu vermitteln. Das Bundesamt für Ernährungssicherheit hat nach erfolgreicher Teilnahme an den Kursen eine Bescheinigung über die fachliche Befähigung auszustellen.
 (3) Der Bundesminister für Finanzen kann durch Verordnung festsetzen, daß bestimmte auf Grund des 2. Teiles dieses Bundesgesetzes durchzuführende Aufgaben durch Zollstellen vorzunehmen sind, soweit dies der zweckmäßigen, einfachen und kostensparenden Durchführung dieser Aufgaben dient und die Zollorgane fachlich befähigt sind. Auf das Verfahren der Zollstellen findet das Zollrecht sinngemäß Anwendung.
 (4) (Verfassungsbestimmung) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung festsetzen, daß zur Durchführung einzelner auf Grund des 2. Teiles dieses Bundesgesetzes durchzuführender Aufgaben geeignete Rechtsträger herangezogen werden, soweit dies der zweckmäßigen, einfachen und kostensparenden Durchführung dieser Aufgaben dient und die in Betracht kommenden Personen fachlich befähigt sind. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die Höhe der Abgeltung für die Durchführung dieser Aufgaben in einem Tarif festzusetzen.
-(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat nach Vorlage der Bescheinigung gemäß Abs. 2 für jedes Überwachungs- und Aufsichtsorgan eine Ausweisurkunde, aus der sich dessen Identität und Befugnisse ergeben, auszustellen und die Saatgutanerkennungsbehörden davon in Kenntnis zu setzen. Bei der Übergabe der Ausweisurkunde hat die fachlich befähigte Person die getreuliche Erfüllung ihrer Pflichten und die Einhaltung ihrer Befugnisse zu geloben. Bei Widerruf der Bestellung ist die Ausweisurkunde unverzüglich zurückzustellen.
+(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat nach Vorlage der Bescheinigung gemäß Abs. 2 für jedes Überwachungs- und Aufsichtsorgan eine Ausweisurkunde, aus der sich dessen Identität und Befugnisse ergeben, auszustellen und das Budesamt für Ernährungssicherheit davon in Kenntnis zu setzen. Bei der Übergabe der Ausweisurkunde hat die fachlich befähigte Person die getreuliche Erfüllung ihrer Pflichten und die Einhaltung ihrer Befugnisse zu geloben. Bei Widerruf der Bestellung ist die Ausweisurkunde unverzüglich zurückzustellen.
 (6) Als Überwachungs- oder Aufsichtsorgane dürfen nicht bestellt werden, wer
 - 1. ein Unternehmen betreibt, das Saatgut herstellt, behandelt oder in Verkehr bringt,
 - 2. an einem solchen Unternehmen beteiligt ist,
@@ -646,10 +639,10 @@ zu bedienen.
 - 6. wenn eine der Voraussetzungen des Abs. 6 vorliegt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40009170","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 40","id":"NOR40033465","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Ermächtigte Personen und technische Einrichtungen**
-§ 40. (1) Die Saatgutanerkennungsbehörde oder die Sortenzulassungsbehörde kann auf Antrag bestimmte Personen und technische Einrichtungen zur Durchführung von technischen Aufgaben, insbesondere der
+§ 40. (1) Das Bundesamt für Ernährungssicherheit oder die Sortenzulassungsbehörde kann auf Antrag bestimmte Personen und technische Einrichtungen zur Durchführung von technischen Aufgaben, insbesondere der
 - 1. Prüfung der in den Methoden festgesetzten Anforderungen an den Feldbestand der Vermehrungsfläche,
 - 2. Untersuchungen im Rahmen der Verfahren auf Anerkennung oder Zulassung von Saatgut,
 - 3. Untersuchungen im Rahmen von Nachprüfungen oder
@@ -660,14 +653,14 @@ zu bedienen.
 - 2. die Voraussetzungen an die erforderlichen Räumlichkeiten und technischen Einrichtungen,
 - 3. die organisatorischen Voraussetzungen, welche die Objektivität der Untersuchungen gewährleisten, und
 - 4. die auf Grund des Gemeinschaftsrechtes vorgesehenen Überwachungen und Saatgutverkehrskontrollen.
-(3) Die Saatgutanerkennungsbehörde oder die Sortenzulassungsbehörde hat die Ermächtigung nach Abs. 1 aufzuheben, wenn nach wiederholter Überprüfung
+(3) Das Bundesamt für Ernährungssicherheit hat die Ermächtigung nach Abs. 1 aufzuheben, wenn nach wiederholter Überprüfung
 - 1. die Voraussetzungen zur Ermächtigung nicht oder nicht mehr vorliegen oder
-- 2. die ermächtigten Personen den Anweisungen der Saatgutanerkennungsbehörde oder der Sortenzulassungsbehörde nicht fristgerecht nachkommen.
+- 2. die ermächtigten Personen den Anweisungen des Bundesamtes für Ernährungssicherheit nicht fristgerecht nachkommen.
 (4) Ermächtigte Personen haben sich gegenüber der Saatgutanerkennungsbehörde oder Sortenzulassungsbehörde schriftlich zur Einhaltung der für die amtlichen Prüfungen geltenden Bestimmungen zu verpflichten.
 (5) Entspricht Saatgut auf Grund einer Zuwiderhandlung einer ermächtigten Person gegen die Bestimmungen über die amtlichen Prüfungen nicht den Anforderungen für die Anerkennung oder Zulassung oder der Sortenzulassung, so ist eine bereits erfolgte Anerkennung oder Zulassung für dieses Saatgut oder die Sortenzulassung von Amts wegen aufzuheben.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12140861","since":"1997-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40033466","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **2. HAUPTSTÜCK**
 **Befugnisse und Pflichten bei der Überwachung und Saatgutverkehrskontrolle**
@@ -675,34 +668,34 @@ zu bedienen.
 § 41. (1) Die Überwachungs- und Aufsichtsorgane sind berechtigt, während der üblichen Geschäfts- oder Betriebszeiten, außer bei Gefahr in Verzug,
 - 1. alle Orte und Beförderungsmittel, die der Erzeugung, Bearbeitung und dem Inverkehrbringen von Saatgut dienen, zu betreten,
 - 2. die Überprüfung der Kennzeichnung, Verpackung und Verschließung vorzunehmen,
-- 3. partierepräsentative Proben im in den Methoden festgesetzten Ausmaß einschließlich seiner Verpackung, Etiketten und Werbematerial zu nehmen und diese der Saatgutanerkennungsbehörde unverzüglich zu übermitteln und dem Antragsteller oder dem Geschäfts- oder Betriebsinhaber oder dessen Beauftragten auf Verlangen eine Gegenprobe auszuhändigen,
+- 3. partierepräsentative Proben im in den Methoden festgesetzten Ausmaß einschließlich seiner Verpackung, Etiketten und Werbematerial zu nehmen und diese dem Bundesamt für Ernährungssicherheit unverzüglich zu übermitteln und dem Antragsteller oder dem Geschäfts- oder Betriebsinhaber oder dessen Beauftragten auf Verlangen eine Gegenprobe auszuhändigen,
 - 4. die erforderlichen Auskünfte zu verlangen,
 - 5. in die Geschäftsbücher und in die erforderlichen Aufzeichnungen Einsicht zu nehmen,
 - 6. die in den Methoden festgesetzten Anforderungen an den Feldbestand und die Beschaffenheit des Saatgutes zu prüfen.
 (2) Die Überwachungs- und Aufsichtsorgane haben
 - 1. eine Ausweisurkunde mit sich zu führen und diese auf Verlangen vorzuweisen,
-- 2. über jede Amtshandlung eine Niederschrift anzufertigen und je eine Ausfertigung der Saatgutanerkennungsbehörde unverzüglich zu übermitteln und dem Antragsteller oder dem Geschäfts- oder Betriebsinhaber oder dessen Beauftragten auszuhändigen,
+- 2. über jede Amtshandlung eine Niederschrift anzufertigen und je eine Ausfertigung dem Bundesamt für Ernährungssicherheit unverzüglich zu übermitteln und dem Antragsteller oder dem Geschäfts- oder Betriebsinhaber oder dessen Beauftragten auszuhändigen,
 - 3. Geschäfts- und Betriebsgeheimnisse, die den Überwachungs- oder Aufsichtsorganen anvertraut oder zugänglich geworden sind, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion weder zu offenbaren noch zu verwerten,
-- 4. jeden Verdacht einer Verwaltungsübertretung der Saatgutanerkennungsbehörde mitzuteilen,
+- 4. jeden Verdacht einer Verwaltungsübertretung dem Bundesamt für Ernährungssicherheit mitzuteilen,
 - 5. bei der Überwachung und Saatgutverkehrskontrolle jede Störung und jedes Aufsehen tunlichst zu vermeiden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12140862","since":"1997-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR40033467","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Beschlagnahme**
 § 42. (1) Die Aufsichtsorgane haben Partien von Saatgut, einschließlich Behältnisse, Verpackung, Etiketten und Werbematerial vorläufig zu beschlagnahmen, wenn der begründete Verdacht besteht, daß
 - 1. das Saatgut entgegen den Bestimmungen dieses Bundesgesetzes in Verkehr gebracht wird oder
 - 2. wesentliche Mängel vorliegen, die eine nutzungsgerechte Verwendung des Saatgutes nicht gewährleisten.
-(2) Vorläufig beschlagnahmtes Saatgut kann auf Antrag des Verfügungsberechtigten bei der Saatgutanerkennungsbehörde unter deren Aufsicht einer Behandlung zur Erfüllung der in den Methoden festgesetzten Anforderungen unterzogen werden.
-(3) Die Aufsichtsorgane haben die vorläufige Beschlagnahme der Saatgutanerkennungsbehörde zu melden. Diese hat die vorläufige Beschlagnahme unter Beilage der Niederschrift der Bezirksverwaltungsbehörde anzuzeigen, es sei denn, die Gründe für die vorläufige Beschlagnahme liegen nicht mehr vor. In diesem Fall hat die Saatgutanerkennungsbehörde die vorläufige Beschlagnahme aufzuheben.
+(2) Vorläufig beschlagnahmtes Saatgut kann auf Antrag des Verfügungsberechtigten beim Bundesamt für Ernährungssicherheit unter deren Aufsicht einer Behandlung zur Erfüllung der in den Methoden festgesetzten Anforderungen unterzogen werden.
+(3) Die Aufsichtsorgane haben die vorläufige Beschlagnahme dem Bundesamt für Ernährungssicherheit zu melden. Diese hat die vorläufige Beschlagnahme unter Beilage der Niederschrift der Bezirksverwaltungsbehörde anzuzeigen, es sei denn, die Gründe für die vorläufige Beschlagnahme liegen nicht mehr vor. In diesem Fall hat das Bundesamt für Ernährungssicherheit die vorläufige Beschlagnahme aufzuheben.
 (4) Die Bezirksverwaltungsbehörde hat binnen zwei Wochen nach Einlangen der Anzeige die Beschlagnahme des Saatgutes mit Bescheid anzuordnen. Anderenfalls tritt die vorläufige Beschlagnahme außer Kraft.
 (5) Die Aufsichtsorgane haben über die vorläufige Beschlagnahme und die Bezirksverwaltungsbehörde über die Beschlagnahme eine Niederschrift anzufertigen, in der der Ort und die Lagerung sowie die Art und die Menge des beschlagnahmten Saatgutes anzugeben sind. Eine Ausfertigung der Niederschrift ist dem Geschäfts- oder Betriebsinhaber oder dessen Beauftragten auszuhändigen. Der Geschäfts- oder Betriebsinhaber oder dessen Beauftragter ist schriftlich über die strafrechtlichen Folgen der Verbringung oder Veränderung des vorläufig beschlagnahmten Saatgutes sowie der Verletzung des Siegels aufmerksam zu machen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12140863","since":"1997-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40033468","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Verfügungsrecht über beschlagnahmtes Saatgut**
-§ 43. (1) Das Verfügungsrecht über das vorläufig beschlagnahmte Saatgut steht zunächst der Saatgutanerkennungsbehörde zu. Ab Erlassung eines Beschlagnahmebescheides steht das Verfügungsrecht der Bezirksverwaltungsbehörde zu, die den Bescheid erlassen hat.
+§ 43. (1) Das Verfügungsrecht über das vorläufig beschlagnahmte Saatgut steht zunächst dem Bundesamt für Ernährungssicherheit zu. Ab Erlassung eines Beschlagnahmebescheides steht das Verfügungsrecht der Bezirksverwaltungsbehörde zu, die den Bescheid erlassen hat.
 (2) Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist im Betrieb zu belassen, ausgenommen, wenn
 - 1. eine sachgerechte Aufbewahrung im Betrieb nicht gewährleistet ist oder
 - 2. ein Mißbrauch zu befürchten ist.
@@ -712,7 +705,7 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 (5) Während der vorläufigen Beschlagnahme und der Beschlagnahme dürfen Proben der Ware nur über Auftrag der zuständigen Behörde entnommen werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40009171","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 44","id":"NOR40033469","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Duldungspflichten**
 § 44. (1) Wer einer Überwachung oder Saatgutverkehrskontrolle unterzogen wird, hat
@@ -728,29 +721,29 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
   - d) die Saatgutverkehrskontrolle durch die Aufsichtsorgane und
 - 7. als Geschäfts- oder Betriebsinhaber dafür zu sorgen, daß die in Z 1 bis 6 genannten Pflichten auch während seiner Abwesenheit zu den üblichen Geschäfts- und Betriebszeiten erfüllt werden.
 (2) Der Züchter hat, zusätzlich zu den in Abs. 1 genannten Pflichten,
-- 1. die Nachprüfung der Züchtungen durch die Saatgutanerkennungsbehörde zu dulden,
-- 2. der Saatgutanerkennungsbehörde auf Verlangen unentgeltlich das zur Nachprüfung der zugelassenen Sorte erforderliche Saatgut zur Verfügung zu stellen,
+- 1. die Nachprüfung der Züchtungen durch das Bundesamt für Ernährungssicherheit zu dulden,
+- 2. dem Bundesamt für Ernährungssicherheit auf Verlangen unentgeltlich das zur Nachprüfung der zugelassenen Sorte erforderliche Saatgut zur Verfügung zu stellen,
 - 3. Aufzeichnungen über das für die einzelnen Zuchtgenerationen oder Zuchtstufen verwendete Material und die angewandten Methoden zu führen und
 - 4. alle Orte, die der Züchtung oder Erhaltungszüchtung dienen, bekanntzugeben und den Zutritt dazu zu gestatten.
 (3) Die ermächtigten Personen und technischen Einrichtungen haben, zusätzlich zu den in Abs. 1 genannten Pflichten, die Überwachung der Voraussetzungen für eine Ermächtigung durch Überwachungs- und Aufsichtsorgane zu dulden.
 (4) Weigert sich der Geschäfts- oder Betriebsinhaber oder dessen Beauftragter, die Saatgutverkehrskontrolle zu dulden, so kann diese erzwungen werden. Die Organe des öffentlichen Sicherheitsdienstes haben in solchen Fällen den Aufsichtsorganen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12140865","since":"1997-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40033470","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Untersuchung und Begutachtung**
-§ 45. (1) Zur Untersuchung und Begutachtung entsprechend der in den Methoden festgesetzten Anforderungen im Rahmen der Überwachung und Saatgutverkehrskontrolle sind die Saatgutanerkennungsbehörden befugt.
-(2) Soweit die Saatgutanerkennungsbehörden außenstehende fachkundige Personen, Institute oder Anstalten zur Prüfung oder Begutachtung heranziehen, haben sie in ihrem Gutachten darauf ausdrücklich hinzuweisen.
+§ 45. (1) Zur Untersuchung und Begutachtung entsprechend der in den Methoden festgesetzten Anforderungen im Rahmen der Überwachung und Saatgutverkehrskontrolle ist das Bundesamt für Ernährungssicherheit befugt.
+(2) Soweit das Bundesamt für Ernährungssicherheit außenstehende fachkundige Personen, Institute oder Anstalten zur Prüfung oder Begutachtung heranzieht, hat sie in ihrem Gutachten darauf ausdrücklich hinzuweisen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40009172","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 46","id":"NOR40033471","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **4. Teil**
 **SORTENORDNUNG**
 **1. HAUPTSTÜCK**
 **Sortenzulassung**
 **Voraussetzungen für die Sortenzulassung**
-§ 46. (1) Die Sortenzulassungsbehörde hat eine Sorte zuzulassen, wenn sie
+§ 46. (1) Das Bundesamt für Ernährungssicherheit hat eine Sorte zuzulassen, wenn sie
 - 1. im Rahmen der Registerprüfung
   - a) unterscheidbar,
   - b) homogen und
@@ -761,7 +754,7 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 - 1. Sorten von Gemüse ausgenommen Wurzel-Zichorie und Ölkürbis,
 - 2. Sorten von Gräsern, bei denen der Aufwuchs des Saatgutes nicht zur Nutzung als Futterpflanze bestimmt ist und
 - 3. Sorten, die ausschließlich zur Verwendung als Erbkomponenten bestimmt sind.
-(3) Die Sortenzulassungsbehörde hat eine gentechnisch veränderte Sorte zusätzlich zu den Anforderungen des Abs. 1 Z 1 bis 3 nur zuzulassen, wenn
+(3) Das Bundesamt für Ernährungssicherheit hat eine gentechnisch veränderte Sorte zusätzlich zu den Anforderungen des Abs. 1 Z 1 bis 3 nur zuzulassen, wenn
 - 1. alle entsprechenden Maßnahmen getroffen wurden, um nachteilige Auswirkungen auf die menschliche Gesundheit und die Umwelt zu vermeiden,
 - 2. sie einer Umweltverträglichkeitsprüfung gemäß der RL 90/220/EWG unterzogen wurde und
 - 3. eine Zulassung gemäß der RL 90/220/EWG für das Inverkehrbringen bereits vorliegt.
@@ -793,7 +786,7 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 § 50. Eine Sorte hat landeskulturellen Wert, wenn sie in der Gesamtheit ihrer wertbestimmenden Eigenschaften gegenüber den vergleichbaren zugelassenen Sorten eine Verbesserung für den Anbau, insbesondere auch unter Berücksichtigung der Widerstandsfähigkeit gegen Schadorganismen, für die Verwertung des Erntegutes oder für die Verwertung aus dem Erntegut gewonnener Erzeugnisse erwarten läßt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40009173","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 51","id":"NOR40033472","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Sortenbezeichnung**
 § 51. (1) Eine Sortenbezeichnung ist in die Sortenliste eintragbar, wenn sie aus einem Fantasienamen oder einem Code besteht und kein Ausschließungsgrund vorliegt. Eine Sortenbezeichnung ist nicht zulässig
@@ -813,13 +806,13 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 - 2. Ärgernis erregen kann oder
 - 3. zur Täuschung, insbesondere über Identität, Herkunft, Eigenschaft oder Wert der Sorte geeignet ist oder
 - 4. ausschließlich aus Angaben über die Beschaffenheit oder aus Pflanzennamen besteht oder
-- 5. die Worte „Sorte” oder „Hybrid” enthält.
+- 5. die Worte „Sorte“ oder „Hybrid“ enthält.
 (3) Ist die Sorte bereits zum Sortenschutz nach dem Sortenschutzgesetz angemeldet oder geschützt oder in einem Verbands-, Vertrags- oder Mitgliedstaat in ein amtliches Sortenverzeichnis eingetragen oder ihre Eintragung in ein solches Verzeichnis beantragt oder ist ein Sortenschutz gemäß der Verordnung des Rates Nr. 2100/94 vom 27. Juli 1994 über den gemeinschaftlichen Sortenschutz (ABl. Nr. L 227 vom 1. September 1994, S 1) beantragt oder erteilt worden, so ist nur die dort eingetragene oder beantragte Sortenbezeichnung in die Sortenliste eintragbar. Dies gilt nicht, wenn ein Ausschließungsgrund gemäß Abs. 2 Z 2 oder 3 vorliegt oder der Antragsteller glaubhaft macht, daß ein Recht eines Dritten entgegensteht.
-(4) Ist die Sortenbezeichnung für Waren, die Saatgut umfassen, als Marke in das Markenregister eingetragen oder zur Eintragung angemeldet, so ist von der Sortenzulassungsbehörde der dem Tag dieser Anmeldung entsprechende Rang für die Sortenbezeichnung einzuräumen. Dieses Prioritätsrecht wird nur erworben, wenn es im Antrag auf Sortenzulassung geltend gemacht wird.
+(4) Ist die Sortenbezeichnung für Waren, die Saatgut umfassen, als Marke in das Markenregister eingetragen oder zur Eintragung angemeldet, so ist vom Bundesamt für Ernährungssicherheit der dem Tag dieser Anmeldung entsprechende Rang für die Sortenbezeichnung einzuräumen. Dieses Prioritätsrecht wird nur erworben, wenn es im Antrag auf Sortenzulassung geltend gemacht wird.
 (5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft legt in den Methoden die weiteren Bestimmungen über die Sortenbezeichnungen fest, insbesondere um Verwechslungen mit anderen ähnlichen Sortenbezeichnungen zu vermeiden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40009174","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 52","id":"NOR40033473","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **2. HAUPTSTÜCK**
 **Sortenzulassungsverfahren**
@@ -832,7 +825,7 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
   - b) Anmelder einer im Verfahren nach dem Sortenschutzgesetz oder der Verordnung des Rates Nr. 2100/94 geschützten Sorte ist oder
   - c) Züchter einer nicht nach dem Sortenschutzgesetz oder der Verordnung des Rates Nr. 2100/94 geschützten Sorte ist oder
   - d) Vertreter mit Sitz oder Wohnsitz in einem Vertrags- oder Mitgliedstaat einer in lit. a bis c genannten Person ist.
-(2) Der Antrag auf Sortenzulassung ist bei der Sortenzulassungsbehörde einzubringen und hat zu enthalten:
+(2) Der Antrag auf Sortenzulassung ist beim Bundesamt für Ernährungssicherheit einzubringen und hat zu enthalten:
 - 1. Name oder Firma und Adresse des Antragstellers,
 - 2. Bezeichnung der Art, der die Sorte angehört,
   - 3. a) eine Anmeldebezeichnung für die Sorte oder
@@ -842,46 +835,46 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 - 6. alle weiteren Angaben und Unterlagen, die für die Beurteilung des Antrages unerläßlich sind, und
 - 7. eine für die Sortenzulassungsprüfung ausreichende Saatgutmenge, die entweder
   - a) dem Antrag anzuschließen ist oder
-  - b) wenn dies für die betreffende Art im Sorten- und Saatgutblatt bekanntgegeben wurde, der Sortenzulassungsbehörde zu übermitteln ist,
+  - b) wenn dies für die betreffende Art im Sorten- und Saatgutblatt bekanntgegeben wurde, dem Bundesamt für Ernährungssicherheit zu übermitteln ist,
 - 8. im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern diese Sorte für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 vorgelegt wurden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12140873","since":"1997-07-01"} -->
+<!-- {"label":"§ 53","id":"NOR40033474","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Weitere Züchter**
-§ 53. (1) Wird im Falle des § 52 Abs. 1 Z 2 lit. c die Sorte von weiteren Züchtern oder unter deren Verantwortung bearbeitet, so kann jeder dieser Züchter seine Eintragung in die Sortenliste bei der Sortenzulassungsbehörde beantragen.
-(2) Hat jemand die Erhaltungszüchtung einer Sorte von einem in der Sortenliste eingetragenen Züchter übernommen, so ist dies der Sortenzulassungsbehörde mitzuteilen und von der Sortenzulassungsbehörde ohne neuerliche Prüfung der Sorte als Züchter in die Sortenliste einzutragen.
+§ 53. (1) Wird im Falle des § 52 Abs. 1 Z 2 lit. c die Sorte von weiteren Züchtern oder unter deren Verantwortung bearbeitet, so kann jeder dieser Züchter seine Eintragung in die Sortenliste beim Bundesamt für Ernährungssicherheit beantragen.
+(2) Hat jemand die Erhaltungszüchtung einer Sorte von einem in der Sortenliste eingetragenen Züchter übernommen, so ist dies der Sortenzulassungsbehörde mitzuteilen und vom Bundesamt für Ernährungssicherheit ohne neuerliche Prüfung der Sorte als Züchter in die Sortenliste einzutragen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40009175","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 54","id":"NOR40033475","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Bekanntgabe der eintragbaren Sortenbezeichnung**
-§ 54. Hat der Antragsteller auf Sortenzulassung bei der Antragstellung nur eine Anmeldebezeichnung für die beantragte Sorte bekanntgegeben, so hat er der Sortenzulassungsbehörde binnen einer angemessenen Frist eine eintragbare Sortenbezeichnung bekanntzugeben. Macht der Antragsteller auf Sortenzulassung keine Angaben, ob es sich bei der Sortenbezeichnung um einen Fantasienamen oder einen Code handelt, so nimmt die Sortenzulassungsbehörde an, dass es sich um einen Fantasienamen handelt.
+§ 54. Hat der Antragsteller auf Sortenzulassung bei der Antragstellung nur eine Anmeldebezeichnung für die beantragte Sorte bekanntgegeben, so hat er dem Bundesamt für Ernährungssicherheit binnen einer angemessenen Frist eine eintragbare Sortenbezeichnung bekanntzugeben. Macht der Antragsteller auf Sortenzulassung keine Angaben, ob es sich bei der Sortenbezeichnung um einen Fantasienamen oder einen Code handelt, so nimmt das Bundesamt für Ernährungssicherheit an, dass es sich um einen Fantasienamen handelt.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12140875","since":"1997-07-01"} -->
+<!-- {"label":"§ 55","id":"NOR40033476","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Einwendungen gegen die Sortenbezeichnung**
-§ 55. (1) Gegen eine unzulässige Sortenbezeichnung kann jedermann begründete Einwendungen bei der Sortenzulassungsbehörde innerhalb von drei Monaten nach Veröffentlichung der Sortenbezeichnung im Sorten- und Saatgutblatt erheben.
-(2) Sind die Einwendungen berechtigt, so ist der Antragsteller von der Sortenzulassungsbehörde aufzufordern, binnen angemessener Frist eine eintragbare Sortenbezeichnung bekanntzugeben.
+§ 55. (1) Gegen eine unzulässige Sortenbezeichnung kann jedermann begründete Einwendungen beim Bundesamt für Ernährungssicherheit innerhalb von drei Monaten nach Veröffentlichung der Sortenbezeichnung im Sorten- und Saatgutblatt erheben.
+(2) Sind die Einwendungen berechtigt, so ist der Antragsteller vom Bundesamt für Ernährungssicherheit aufzufordern, binnen angemessener Frist eine eintragbare Sortenbezeichnung bekanntzugeben.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40009176","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40033477","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Sortenzulassungsprüfung**
-§ 56. (1) Die Sortenzulassungsbehörde hat auf Grund eigener Untersuchungen oder anderer geeigneter Untersuchungen zu prüfen, ob die Sorte den Zulassungsvoraussetzungen entspricht. Die Prüfung ist solange durchzuführen, bis eine verläßliche Beurteilung des Antrages möglich ist.
+§ 56. (1) Das Bundesamt für Ernährungssicherheit hat auf Grund eigener Untersuchungen oder anderer geeigneter Untersuchungen zu prüfen, ob die Sorte den Zulassungsvoraussetzungen entspricht. Die Prüfung ist solange durchzuführen, bis eine verläßliche Beurteilung des Antrages möglich ist.
 (2) Die Sortenzulassungsprüfung ist nicht durchzuführen oder nicht weiterzuführen, wenn
-- 1. der Sortenzulassungsbehörde bereits eigene Prüfergebnisse zur Verfügung stehen oder
+- 1. dem Bundesamt für Ernährungssicherheit bereits eigene Prüfergebnisse zur Verfügung stehen oder
 - 2. die Sorte eine der Zulassungsvoraussetzungen gemäß § 46 Abs. 1 Z 1 und 2 nicht erfüllt.
 (3) Das Ergebnis der Sortenzulassungsprüfung ist dem Antragsteller und den Mitgliedern der Sortenzulassungskommission mitzuteilen.
-(4) Die Sortenzulassungsbehörde kann bei Sorten von Gemüse der Kategorie Standardsaatgut Untersuchungen anderer geeigneter Stellen heranziehen.
+(4) Das Bundesamt für Ernährungssicherheit kann bei Sorten von Gemüse der Kategorie Standardsaatgut Untersuchungen anderer geeigneter Stellen heranziehen.
 (5) Bei der Sortenzulassungsprüfung von Erhaltungssorten sind insbesondere die Ergebnisse nichtamtlicher Prüfungen sowie Erkenntnisse, die auf Grund praktischer Erfahrung während des Anbaus, der Vermehrung und Nutzung gewonnen wurden, sowie die ausführliche Beschreibung der Sorten und ihre Bezeichnungen zu berücksichtigen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12140877","since":"1997-07-01"} -->
+<!-- {"label":"§ 57","id":"NOR40033479","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Mängelbehebungsverfahren**
-§ 57. Die Sortenzulassungsbehörde hat den Antragsteller unverzüglich
+§ 57. Das Bundesamt für Ernährungssicherheit hat den Antragsteller unverzüglich
 - 1. zu verständigen, wenn
   - a) die Angaben im Antrag nicht vollständig sind oder für die Beurteilung nicht ausreichen oder
   - b) die zur Verfügung gestellte Saatgutmenge für die Sortenprüfung nicht ausreicht oder
@@ -890,12 +883,12 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 - 2. die Behebung der Mängel innerhalb angemessener Frist bei sonstiger Zurückweisung des Antrages aufzutragen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12140878","since":"1997-07-01"} -->
+<!-- {"label":"§ 58","id":"NOR40033480","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Sortenzulassung**
-§ 58. (1) Die Sortenzulassungsbehörde hat über einen Antrag auf Sortenzulassung nach Anhörung der Sortenzulassungskommission zu entscheiden, wenn die Sortenzulassungsprüfung eine verläßliche Beurteilung des Antrages zuläßt.
+§ 58. (1) Das Bundesamt für Ernährungssicherheit hat über einen Antrag auf Sortenzulassung nach Anhörung der Sortenzulassungskommission zu entscheiden, wenn die Sortenzulassungsprüfung eine verläßliche Beurteilung des Antrages zuläßt.
 (2) Die Sortenzulassung ist, soweit dies zur Erreichung der Zulassungsvoraussetzungen erforderlich ist, mit Auflagen oder Bedingungen zu verbinden, die insbesondere die Erzeugung und Nutzung betreffen.
-(3) Die Sortenzulassungsbehörde ist berechtigt, zur Ermittlung des maßgeblichen Sachverhaltes im Sortenzulassungsverfahren
+(3) Das Bundesamt für Ernährungssicherheit ist berechtigt, zur Ermittlung des maßgeblichen Sachverhaltes im Sortenzulassungsverfahren
 - 1. alle Orte, die der Züchtung dienen, zu betreten,
 - 2. die erforderlichen Auskünfte einzuholen und
 - 3. in die zu führenden Aufzeichnungen und die dazugehörigen Belege Einsicht zu nehmen und erforderlichenfalls unentgeltlich Kopien davon zu erhalten.
@@ -916,32 +909,32 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut dieser Sorte bis längstens 30. Juni des dritten Jahres nach Erlöschen der Sortenzulassung zulässig.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40009177","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 60","id":"NOR40033481","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Verlängerung der Sortenzulassung**
-§ 60. (1) Die Sortenzulassungsbehörde hat die Sortenzulassung auf Antrag des in die Sortenliste eingetragenen Züchters um jeweils höchstens zehn Jahre zu verlängern, wenn
+§ 60. (1) Das Bundesamt für Ernährungssicherheit hat die Sortenzulassung auf Antrag des in die Sortenliste eingetragenen Züchters um jeweils höchstens zehn Jahre zu verlängern, wenn
 - 1. die Sorte noch unterscheidbar, homogen und beständig ist und
 - 2. die Anbau- und Marktbedeutung der Sorte eine Verlängerung rechtfertigt.
 (2) Das Erfordernis des Abs. 1 Z 2 entfällt bei Sorten, die ausschließlich zur Verwendung als Erbkomponenten bestimmt sind.
-(3) Der Antrag ist spätestens zwei Jahre vor Ablauf der Sortenzulassung bei der Sortenzulassungsbehörde einzubringen.
+(3) Der Antrag ist spätestens zwei Jahre vor Ablauf der Sortenzulassung beim Bundesamt für Ernährungssicherheit einzubringen.
 (4) Die Sortenzulassung gilt bis zur rechtskräftigen Erledigung des Antrages weiter.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12140881","since":"1997-07-01"} -->
+<!-- {"label":"§ 61","id":"NOR40033482","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Antrag auf Aufhebung der Sortenbezeichnung**
 § 61. (1) Die Sortenzulassungsbehörde hat auf Antrag des Züchters die Sortenbezeichnung einer nicht nach dem Sortenschutzgesetz oder der Verordnung des Rates Nr. 2100/94 geschützten Sorte aufzuheben, wenn er ein berechtigtes Interesse an der Löschung glaubhaft macht.
-(2) Der Züchter hat der Sortenzulassungsbehörde im Antrag eine neue Sortenbezeichnung bekanntzugeben. Wurde eine eintragbare Sortenbezeichnung bekanntgegeben, ist diese in die Sortenliste einzutragen. § 55 ist anzuwenden.
+(2) Der Züchter hat dem Bundesamt für Ernährungssicherheit im Antrag eine neue Sortenbezeichnung bekanntzugeben. Wurde eine eintragbare Sortenbezeichnung bekanntgegeben, ist diese in die Sortenliste einzutragen. § 55 ist anzuwenden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12140882","since":"1997-07-01"} -->
+<!-- {"label":"§ 62","id":"NOR40033483","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Aufhebung der Sortenbezeichnung von Amts wegen**
-§ 62. (1) Die Sortenzulassungsbehörde hat die Sortenbezeichnung einer nicht nach dem Sortenschutzgesetz oder der Verordnung des Rates Nr. 2100/94 geschützten Sorte von Amts wegen aufzuheben, wenn
+§ 62. (1) Das Bundesamt für Ernährungssicherheit hat die Sortenbezeichnung einer nicht nach dem Sortenschutzgesetz oder der Verordnung des Rates Nr. 2100/94 geschützten Sorte von Amts wegen aufzuheben, wenn
 - 1. sie nicht den Voraussetzungen gemäß § 51 Abs. 1 entspricht oder
 - 2. ein Ausschließungsgrund gemäß § 51 Abs. 2 vorliegt oder
 - 3. sie auf Grund des Gemeinschaftsrechtes geändert werden muß.
-(2) Die Sortenzulassungsbehörde hat den Züchter aufzufordern, eine neue Sortenbezeichnung bekanntzugeben. Wurde eine eintragbare Sortenbezeichnung bekanntgegeben, ist diese in die Sortenliste einzutragen. § 55 ist anzuwenden.
+(2) Das Bundesamt für Ernährungssicherheit hat den Züchter aufzufordern, eine neue Sortenbezeichnung bekanntzugeben. Wurde eine eintragbare Sortenbezeichnung bekanntgegeben, ist diese in die Sortenliste einzutragen. § 55 ist anzuwenden.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12140883","since":"1997-07-01"} -->
@@ -951,20 +944,20 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 (2) Die Erhaltungszüchtung kann außerhalb eines Vertrags- oder Mitgliedstaates betrieben werden, wenn eine nach dem Gemeinschaftsrecht anerkannte amtliche Stelle in einem Drittstaat die Nachprüfung durchführt.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12140884","since":"1997-07-01"} -->
+<!-- {"label":"§ 64","id":"NOR40033484","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Aufhebung der Sortenzulassung von Amts wegen**
-§ 64. Die Sortenzulassungsbehörde hat die Sortenzulassung von Amts wegen aufzuheben, wenn
+§ 64. Das Bundesamt für Ernährungssicherheit hat die Sortenzulassung von Amts wegen aufzuheben, wenn
 - 1. die Sorte nicht oder nicht mehr den Zulassungsvoraussetzungen entspricht oder
 - 2. der Züchter seiner Verpflichtung zur Sortenerhaltung trotz Aufforderung des BFL nicht nachkommt.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40009178","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 65","id":"NOR40033485","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **3. HAUPTSTÜCK**
 **Sortenliste**
 **Sortenliste**
-§ 65. (1) Die Sortenzulassungsbehörde hat die zugelassenen Sorten in die von ihr zu führende Sortenliste einzutragen. Die Sortenliste besteht aus einem öffentlichen und einem nicht öffentlichen Teil.
+§ 65. (1) Das Bundesamt für Ernährungssicherheit hat die zugelassenen Sorten in die von ihr zu führende Sortenliste einzutragen. Die Sortenliste besteht aus einem öffentlichen und einem nicht öffentlichen Teil.
 (2) In den öffentlichen Teil der Sortenliste sind insbesondere einzutragen:
   - 1. a) Art und Sortenbezeichnung,
   - b) jede weitere Sortenbezeichnung, wenn Saatgut einer Sorte in einem Verbands-, Vertrags- oder Mitgliedstaat unter dieser Sortenbezeichnung in Verkehr gebracht wird,
@@ -980,22 +973,22 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 - 2. bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, der Hinweis hierauf,
 - 3. die für den Anbau wesentlichen Merkmale und Eigenschaften sowie die Eignung der Sorte für bestimmte Boden- und Klimaverhältnisse oder Verwendungszwecke oder Unterlagen, aus denen diese Angaben hervorgehen.
 (4) In den nicht öffentlichen Teil der Sortenliste sind Geschäfts- und Betriebsgeheimnisse, insbesondere die Angaben über die Erbkomponenten der Hybridsorten, einzutragen.
-(5) Während der Amtsstunden kann jeder bei der Sortenzulassungsbehörde in den öffentlichen Teil der Sortenliste Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen.
+(5) Während der Amtsstunden kann jeder beim Bundesamt für Ernährungssicherheit in den öffentlichen Teil der Sortenliste Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40009179","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 66","id":"NOR40033486","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **4. HAUPTSTÜCK**
 **Sortenzulassungskommission**
 **Aufgaben und Zusammensetzung**
-§ 66. (1) Die Sortenzulassungskommission hat anhand der von der Sortenzulassungsbehörde übermittelten Unterlagen, ausgenommen die Unterlagen der Registerprüfung, zu beurteilen, ob die Voraussetzungen für die Sortenzulassung vorliegen.
+§ 66. (1) Die Sortenzulassungskommission hat anhand der vom Bundesamt für Ernährungssicherheit übermittelten Unterlagen, ausgenommen die Unterlagen der Registerprüfung, zu beurteilen, ob die Voraussetzungen für die Sortenzulassung vorliegen.
 (2) Die Sortenzulassungskommission besteht aus folgenden
 - 1. stimmberechtigten Mitgliedern:
   - a) zwei Sachverständigen, von denen einer dem Kreis der österreichischen Pflanzenzüchter angehören muß;
   - b) je einem Vertreter jeder Landwirtschaftskammer;
 - 2. nicht stimmberechtigten Mitgliedern:
   - a) einem Vertreter des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft als Vorsitzenden;
-  - b) einem Vertreter der Sortenzulassungsbehörde.
+  - b) einem Vertreter des Bundesamtes für Ernährungssicherheit.
 (3) Die Sortenzulassungskommission kann zur fachlichen Beratung nicht stimmberechtigte Experten, insbesondere aus den Fachgebieten Saatgutwesen und Phytopathologie, heranziehen.
 (4) Die Mitglieder der Sortenzulassungskommission sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf fünf Jahre zu bestellen. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 
@@ -1009,7 +1002,7 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 (4) Das Amt eines Mitgliedes oder Ersatzmitgliedes der Sortenzulassungskommission ist ein unbesoldetes Ehrenamt. Die Mitglieder, Ersatzmitglieder oder Experten dürfen ein Geschäfts- oder Betriebsgeheimnis, das ihnen im Rahmen ihrer Tätigkeit anvertraut oder zugänglich geworden ist, während der Dauer ihrer Bestellung und auch nach deren Ablauf weder offenbaren noch verwerten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40009181","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 68","id":"NOR40033550","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **5. Teil**
 **SONSTIGE, SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
@@ -1017,14 +1010,14 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 **Gebühren und Datenverkehr**
 **Gebühren**
 § 68. (1) Für die nach diesem Bundesgesetz zu stellenden Anträge und durchzuführenden Verfahren zur Bestimmung der in den Methoden festgesetzten Anforderungen sind Anmelde- und Prüfgebühren, einschließlich der Rechts- und Stempelgebühren, zu entrichten. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat diese Gebühren unter Berücksichtigung der wirtschaftlichen Leistungsfähigkeit und Wettbewerbsfähigkeit der österreichischen Pflanzenzüchter und der Saatgutwirtschaft im Binnenmarkt sowie unter Berücksichtigung der mit den in diesem Bundesgesetz geregelten Verfahren verbundenen Kosten in einem Tarif festzusetzen.
-(2) Wurden bei der Saatgutverkehrskontrolle Zuwiderhandlungen gegen Bestimmungen dieses Bundesgesetzes festgestellt, so hat der Beschuldigte die Kosten der Saatgutverkehrskontrolle zu tragen. Im Verwaltungsstrafverfahren ist im Straferkenntnis dem Beschuldigten neben einer Verwaltungsstrafe gemäß § 71 der Ersatz der Kosten für die Saatgutverkehrskontrolle vorzuschreiben. Diese sind unmittelbar an die Saatgutanerkennungsbehörde zu entrichten.
+(2) Wurden bei der Saatgutverkehrskontrolle Zuwiderhandlungen gegen Bestimmungen dieses Bundesgesetzes festgestellt, so hat der Beschuldigte die Kosten der Saatgutverkehrskontrolle zu tragen. Im Verwaltungsstrafverfahren ist im Straferkenntnis dem Beschuldigten neben einer Verwaltungsstrafe gemäß § 71 der Ersatz der Kosten für die Saatgutverkehrskontrolle vorzuschreiben. Diese sind unmittelbar an das Bundesamt für Ernährungssicherheit zu entrichten.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40009182","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 69","id":"NOR40033487","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Datenverkehr**
 § 69. (1) Soweit das Gemeinschaftsrecht die Übermittlung von Daten an die EG oder Dienststellen anderer Vertrags- und Mitgliedstaaten oder Drittstaaten vorsieht, so erfolgt dies durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
-(2) Die Saatgutanerkennungsbehörden und die Sortenzulassungsbehörde übermitteln sich gegenseitig diejenigen Daten, die für die Vollziehung ihrer Aufgaben notwendig sind.
+(2) Das Bundesamt für Ernährungssicherheit übermittelt sich gegenseitig diejenigen Daten, die für die Vollziehung ihrer Aufgaben notwendig sind.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12140890","since":"1997-07-01"} -->
@@ -1081,41 +1074,13 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 (2) Die verfallenen Gegenstände sind bestmöglich zu verwerten oder, sofern dies nicht möglich ist, auf Kosten des Verfügungsberechtigten zu vernichten oder zu entsorgen. Ein sich aus der Verwertung ergebender Erlös ist nach Abzug der Transport-, Lager-, Verwertungs- und Entsorgungskosten dem Verfügungsberechtigten des Saatgutes auszufolgen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12140893","since":"1997-07-01"} -->
+<!-- {"label":"§ 73","id":"NOR40033488","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **3. HAUPTSTÜCK**
 **Übergangsbestimmungen**
 **Zuchtbuch für Kulturpflanzen und Sortenverzeichnis**
 § 73. (1) Das auf Grund des Pflanzenzuchtgesetzes, BGBl. Nr. 34/1947, geführte „Zuchtbuch für Kulturpflanzen“ und die Kundmachung gemäß § 1 Abs. 2 zweiter Unterabsatz des Saatgutgesetzes 1937 („Sortenverzeichnis“) sind 20 Jahre aufzubewahren.
-(2) In das Zuchtbuch für Kulturpflanzen und das Sortenverzeichnis kann jeder während der Amtsstunden bei der Sortenzulassungsbehörde Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen.
-
-## § 74
-<!-- {"label":"§ 74","id":"NOR12140894","since":"1997-07-01"} -->
-
-**Zugelassene Sorten nach dem Pflanzenzuchtgesetz und dem Saatgutgesetz 1937**
-§ 74. (1) Die im Zuchtbuch für Kulturpflanzen als Hochzucht oder Erhaltungszucht eingetragenen Sorten und die in der Kundmachung gemäß § 1 Abs. 2 zweiter Unterabsatz des Saatgutgesetzes 1937 zugelassenen Sorten gelten als zugelassene Sorten nach diesem Bundesgesetz.
-(2) Die Zulassung gilt bis zum 31. Dezember des vierten Jahres nach Inkrafttreten dieses Bundesgesetzes.
-(3) Die im Zuchtbuch für Kulturpflanzen und im Sortenverzeichnis eingetragenen Sorten sind nach Inkrafttreten dieses Bundesgesetzes von der Sortenzulassungsbehörde in die Sortenliste zu übertragen.
-
-## § 75
-<!-- {"label":"§ 75","id":"NOR40009184","since":"2000-07-08"} -->
-
-**Anhängige Verfahren nach dem Pflanzenzuchtgesetz und dem Saatgutgesetz 1937**
-§ 75. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht erledigten Anträge nach dem Pflanzenzuchtgesetz sind von der Sortenzulassungsbehörde nach diesem Bundesgesetz zu erledigen.
-(2) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht erledigten Anträge nach dem Saatgutgesetz 1937 und den Gesetzen der Länder über die Anerkennung von Saatgut sind nach diesem Bundesgesetz bei jener Stelle, bei der der Antrag eingebracht wurde, zu erledigen.
-(3) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht erledigten Anträge nach dem 2. Teil des SaatG 1997 sind bei der Saatgutanerkennungsbehörde zu erledigen, bei der der Antrag eingebracht wurde.
-
-## § 76
-<!-- {"label":"§ 76","id":"NOR12140896","since":"1997-07-01"} -->
-
-**Sonstige Übergangsbestimmungen**
-§ 76. (1) Bescheide, Bescheinigungen und darin erteilte Auflagen und Bedingungen nach der bisherigen Rechtslage gelten als Bescheide, Bescheinigungen, Auflagen und Bedingungen nach diesem Bundesgesetz.
-(2) Die nach der bisherigen Rechtslage vorgeschriebenen
-Anforderungen an die Beschaffenheit von Saatgut gelten als
-Anforderungen an die Beschaffenheit von Saatgut nach diesem Bundesgesetz, sofern das Saatgut vor Inkrafttreten dieses Bundesgesetzes anerkannt oder zugelassen wurde.
-(3) Saatgut, das mit der bisherigen zulässigen Kennzeichnung, Verpackung und Verschließung in Verkehr gebracht werden darf, darf innerhalb von zwei Jahren nach Inkrafttreten dieses Bundesgesetzes abverkauft werden.
-(4) Die gemäß § 5 Abs. 2 des Saatgutgesetzes 1937 in ein besonderes Register eingetragenen Mischungsanweisungen sind von der Saatgutanerkennungsbehörde in das Mischungsregister zu übertragen.
-(5) Im übrigen gelten für Saatgut und Sorten, die von den §§ 73 bis 75 erfaßt werden, die Bestimmungen dieses Bundesgesetzes.
+(2) In das Zuchtbuch für Kulturpflanzen und das Sortenverzeichnis kann jeder während der Amtsstunden beim Bundesamt für Ernährungssicherheit Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12140897","since":"1997-07-01"} -->
