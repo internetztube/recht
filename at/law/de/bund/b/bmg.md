@@ -251,14 +251,14 @@ Verkehr mit dem Ausland
 (4) § 52 Abs. 2 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, gilt mit der Maßgabe, daß auf dem Gebiet des Fernmeldewesens die Erteilung der Betriebsgenehmigungen, die Überwachung der Zulassungen und der verbindlichen Spezifikationen, die Zuteilung der Frequenzen und die Überwachung der Nutzungsbedingungen von einer von der Generaldirektion für die Post- und Telegraphenverwaltung unabhängigen Sektion des Bundesministeriums für öffentliche Wirtschaft und Verkehr wahrgenommen wird.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12015020","since":"1994-07-20","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 17a","id":"NOR40040404","since":"2003-04-26","amended_by":"BGBl. I Nr. 17/2003"} -->
 
 § 17a. (1) Abschnitt H Z 1 und Abschnitt M Z 13 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 tritt mit 1. Juli 1993 in Kraft.
 (2) § 17 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1993 treten mit 1. Jänner 1993 in Kraft.
-(2) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
+(3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40014581","since":"2000-12-30","amended_by":"BGBl. I Nr. 141/2000"} -->
+<!-- {"label":"§ 17b","id":"NOR40040405","since":"2003-04-26","amended_by":"BGBl. I Nr. 17/2003"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -284,6 +284,16 @@ Verkehr mit dem Ausland
 übernommenen Bediensteten anzuwenden.
 - 6. Z 5 lit. b und § 16 Z 1 bis 4 gilt sinngemäß für die dem Bundesministerium für wirtschaftliche Angelegenheiten nachgeordneten Dienststellen.
 (14) Abschnitt L Z 21 lit. f bis h des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2000 tritt mit 1. Jänner 2001 in Kraft.
+(15) Für das In-Kraft-Treten durch das Bundesgesetz BGBl. I Nr. 17/2003 neu gefasster oder eingefügter Bestimmungen, für das Außer-Kraft-Treten durch dasselbe Bundesgesetz aufgehobener Teile dieses Bundesgesetzes sowie für den Übergang zur neuen Rechtslage gelten §§ 16 und 16a sowie die folgenden Bestimmungen:
+- 1. § 1 Abs. 1, § 3 sowie Abschnitt A Z 1, 5, 6, 16 und 17, Abschnitt B, Abschnitt C Z 2, Abschnitt D Z 9, Abschnitte E bis I, die Überschrift des Abschnittes J, Abschnitt J Z 2, 16 und 17, Abschnitt K Z 2 und Abschnitt L Z 6, 15 bis 17 und 24 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2003 treten, soweit nicht in Z 2 anderes bestimmt ist, mit 1. Mai 2003 in Kraft. Zugleich treten § 17 Abs. 4 sowie Abschnitt I, Abschnitt J Z 5, 6 und 18 bis 20 und Abschnitt L Z 18 und 19 des Teiles 2 der Anlage zu § 2, in der bis dahin geltenden Fassung, außer Kraft.
+- 2. Abschnitt D Z 2 und Abschnitt F Z 3 des Teiles 2 der Anlage zu § 2 treten mit 1. Mai 2004 in Kraft.
+- 3. Die beim Bundesministerium für soziale Sicherheit und Generationen bestehenden (Abs. 13 Z 2 letzter Satz und § 16 Z 5) Personalvertretungsorgane gelten bis zum Ablauf ihrer Funktionsdauer als beim Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz eingerichtete Personalvertretungsorgane.
+- 4. Dem gemäß Abs. 13 Z 2 im Bundesministerium für soziale Sicherheit und Generationen fortbestehenden Dienststellen(wahl)ausschuss für Jugend und Familie kommen bis zum Ablauf seiner Funktionsperiode neben seiner Aufgaben als Zentral(wahl)ausschuss für Jugend und Familie auch die Aufgaben eines Zentral(wahl)ausschusses für die nach § 16 Z 1 bis 3 aus dem Bundesministerium für Justiz in das Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz übernommenen Bediensteten zu.
+- 5. Der Wirkungsbereich der Personalvertretungsorgane, wie er zum in Z 1 genannten Zeitpunkt besteht, erstreckt sich bis zum Ablauf der Funktionsperiode des jeweiligen Personalvertretungsorgans weiterhin auf die gemäß § 16 Z 1 bis 3
+  - a) aus dem Bundesministerium für öffentliche Leistung und Sport in das Bundeskanzleramt und
+  - b) aus dem Bundesministerium für soziale Sicherheit und Generationen in das Bundesministerium für Gesundheit und Frauen
+übernommenen Bediensteten.
+- 6. Zuständigkeitsvorschriften in besonderen Bundesgesetzen gelten auch insofern als entsprechend geändert (§ 16a), als sie mit Abschnitt F Z 1 des Teiles 2 der Anlage zu § 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2003, nicht übereinstimmen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
