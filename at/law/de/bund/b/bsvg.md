@@ -165,6 +165,11 @@ gemäß BGBl. II Nr. 431/1997 für 1998: 159 S
 gemäß BGBl. II Nr. 455/1998 für 1999: 162 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
+## § 31b
+<!-- {"label":"§ 31b","id":"NOR40257659","since":"1993-01-01"} -->
+
+§ 31b. Abweichend von § 31 Abs. 3 leistet der Bund für das Geschäftsjahr 1993 einen Beitrag, der sich aus dem nach § 31 Abs. 3 zu ermittelnden Betrag, vermindert um 29 Millionen Schilling, ergibt.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40006047","since":"1979-01-01"} -->
 
