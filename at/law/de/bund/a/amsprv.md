@@ -36,7 +36,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40040061","since":"2003-03-17","amended_by":"BGBl. II Nr. 183a/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40056974","since":"2004-10-25","amended_by":"BGBl. II Nr. 406/2004"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -109,17 +109,18 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Fürstenfeld in Fürstenfeld für den politischen Bezirk Fürstenfeld
   - e) Arbeitsmarktservice Gleisdorf in Gleisdorf für den Gerichtsbezirk Gleisdorf
   - f) Arbeitsmarktservice Graz in Graz für die Stadt Graz und den politischen Bezirk Graz-Umgebung
-  - g) Arbeitsmarktservice Hartberg in Hartberg für den politischen Bezirk Hartberg
-  - h) Arbeitsmarktservice Judenburg in Judenburg für den politischen Bezirk Judenburg
-  - i) Arbeitsmarktservice Knittelfeld in Knittelfeld für den politischen Bezirk Knittelfeld
-  - j) Arbeitsmarktservice Leibnitz in Leibnitz für den politischen Bezirk Leibnitz
-  - k) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
-  - l) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen
-  - m) Arbeitsmarktservice Mürzzuschlag in Mürzzuschlag für den politischen Bezirk Mürzzuschlag
-  - n) Arbeitsmarktservice Murau in Murau für den politischen Bezirk Murau
-  - o) Arbeitsmarktservice Mureck in Mureck für den politischen Bezirk Radkersburg
-  - p) Arbeitsmarktservice Voitsberg in Voitsberg für den politischen Bezirk Voitsberg
-  - q) Arbeitsmarktservice Weiz in Weiz für den politischen Bezirk Weiz mit Ausnahme des Gerichtsbezirkes Gleisdorf
+  - g) Arbeitsmarktservice Gröbming in Gröbming für die politische Expositur Gröbming mit Ausnahme der Gemeinde Niederöblarn
+  - h) Arbeitsmarktservice Hartberg in Hartberg für den politischen Bezirk Hartberg
+  - i) Arbeitsmarktservice Judenburg in Judenburg für den politischen Bezirk Judenburg
+  - j) Arbeitsmarktservice Knittelfeld in Knittelfeld für den politischen Bezirk Knittelfeld
+  - k) Arbeitsmarktservice Leibnitz in Leibnitz für den olitischen Bezirk Leibnitz
+  - l) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
+  - m) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen einschließlich der Gemeinde Niederöblarn mit Ausnahme der politischen Expositur Gröbming
+  - n) Arbeitsmarktservice Mürzzuschlag in Mürzzuschlag für den politischen Bezirk Mürzzuschlag
+  - o) Arbeitsmarktservice Murau in Murau für den politischen Bezirk Murau
+  - p) Arbeitsmarktservice Mureck in Mureck für den politischen Bezirk Radkersburg
+  - q) Arbeitsmarktservice Voitsberg in Voitsberg für den politischen Bezirk Voitsberg
+  - r) Arbeitsmarktservice Weiz in Weiz für den politischen Bezirk Weiz mit Ausnahme des Gerichtsbezirkes Gleisdorf
 - 7. im Bereich der LGS Tirol:
   - a) Arbeitsmarktservice Imst in Imst für den politischen Bezirk Imst
   - b) Arbeitsmarktservice Innsbruck in Innsbruck für die Stadt Innsbruck und den politischen Bezirk Innsbruck-Land
