@@ -238,7 +238,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - h) die Entwicklung auf dem Gebiete des Verkehrs, der Rauch-, Staub- und Lärmekämpfung zu verfolgen, sowie Mißstände und Verbesserungsvorschläge den zuständigen Stellen vorzutragen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12006790","since":"1963-12-01"} -->
+<!-- {"label":"§ 18","id":"LBG40010539","since":"1994-01-01","amended_by":"LGBl. Nr. 14/1993"} -->
 
 **§ 18**
 **Kurkommission**
@@ -258,8 +258,8 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - e) die im Absatz 1 lit. e angeführte Vertreter von der Ärztekammer für das Burgenland;
 - f) die im Absatz 1 lit. f angeführten Vertreter vom Hauptverband der österreichischen Sozialversicherungsträger.
 (4) Für jedes der im Absatz 1 lit. a bis f angeführten Mitglieder der Kurkommission ist von der entsendenden bzw. bestimmenden Stelle ein Ersatzmitglied zu bestimmen, das im Verhinderungsfall das Mitglied zu vertreten hat. Der Vorsitzende der Kurkommission ist im Verhinderungsfalle von einem Stellvertreter zu vertreten, der von der Kurkommission aus dem Kreise der in Absatz 1 lit. a angeführten Mitglieder zu wählen ist.
-(5) Die im Absatz 3 lit.a bis c angeführten Mitglieder und Ersatzmitglieder der Kurkommission, müssen zur Gemeindevertretung einer Gemeinde, die dem Kurzbezirk angehört, die im Absatz 3 lit. f angeführten Mitglieder und Ersatzmitglieder der Kurkommission jedoch zum Nationsalrat wählbar sein.
-(6) Die entsendende (bestimmende) Stelle kann ein Mitglied (Ersatzmitglied) jederzeit abberufen und durch ein anderes ersetzen. Sie hat dies zu veranlassen, wenn das Mitglied (Ersatzmitglied) die Wählbarkeit (Absatz 5) verliert.
+(5) Die Mitglieder (Ersatzmitglieder) der Kurkommission müssen österreichische Staatsbürger oder Angehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sein, das 21. Lebensjahr vollendet habenund dürfen keine gerichtlichen Verurteilungen aufweisen, die einen Wahlausschließungsgrund im Sinne des § 22 der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, darstellen würden.
+(6) Die entsendende (bestimmende) Stelle kann ein Mitglied (Ersatzmitglied) jederzeit abberufen und durch ein anderes ersetzen. Sie hat dies zu veranlassen, wenn das Mitglied (Ersatzmitglied) die Voraussetzungen des Abs. 5 nicht mehr erfüllt.
 (7) Die Funktionsperiode der Kurkommission hat mit der Amtsperiode der Gemeindevertretung jener Gemeinde übereinzustimmen, in der der Kurfonds seinen Sitz hat.
 (8) Das Hilfsorgan des Kurfonds ist die Kurverwaltung. Die Bediensteten des Kurfonds unterstehen dem Vorsitzenden der Kurkommission.
 
@@ -505,6 +505,12 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 (2) Gleichzeitig werden die bisher im Burgenlande geltenden gesetzlichen Bestimmungen über natürliche Heilvorkommen und Kurorte aufgehoben.
 (3) Wo in geltenden landesgesetzlichen Vorschriften auf die Bestimmungen der im Absatz 2 angeführten Gesetze Bezug genommen ist, hat diese Bezugnahme als auf die entsprechenden Bestimmungen des vorliegenden Gesetzes abgeändert zu gelten.
 (4) Mit der Vollziehung dieses Gesetzes ist die Landesregierung betraut. Durchführungsverordnungen zu dem vorliegenden Gesetz können bereits vom Tage seiner Kundmachung an erlassen werden; sie treten frühestens mit dem Geltungsbeginn des Gesetzes in Kraft. Die Kurordnungen für die bestehenden Kurorte sind längstens binnen drei Monaten nach dem Inkrafttreten dieses Gesetzes zu erlassen.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40010579","since":"1994-01-01","amended_by":"LGBl. Nr. 14/1993"} -->
+
+**Artikel II**
+Dieses Gesetz tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40010568","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
