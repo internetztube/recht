@@ -344,7 +344,7 @@ der Beitragsgrundlage.
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 24b. (1) Überschreitet bei mehreren Pflichtversicherungen nach diesem Bundesgesetz und dem Allgemeinen Sozialversicherungsgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach diesem Bundesgesetz und nach dem Allgemeinen Sozialversicherungsgesetz die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten mit dem halben Beitragssatz zu erstatten; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 1 lit. d und § 51b des Allgemeinen Sozialversicherungsgesetzes sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
-(3) Der (die) Versicherte kann bei sonstigem Ausschluß bis 31. Jänner eines jeden Kalenderjahres für im Vorjahr fällig gewordene Beiträge bei der Versicherungsanstalt öffentlich Bediensteter den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Kalenderjahre gestellt werden. Wird eine Pflichtversicherung, die in dem betreffenden Kalenderjahr eine Mehrfachversicherung bewirkt, erst nach dem Ablauf des betreffenden Kalenderjahres festgestellt, dann verlängert sich die Antragsfrist bis zum Ende des auf die Feststellung der Mehrfachversicherung folgenden Kalendermonats.
+(3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Versicherungsanstalt öffentlich Bediensteter den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
 (4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach diesem Bundesgesetz bzw. nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Versicherungsanstalt öffentlich Bediensteter hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
 
 ## § 25
@@ -702,10 +702,11 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (7) Als Angehörige gelten auch frühere Ehegatten des (der) Versicherten, wenn und solange ihnen dieser (diese) als Folge einer Nichtigerklärung, Aufhebung oder Scheidung der Ehe Unterhalt zu leisten hat und wenn die Voraussetzungen nach Abs. 1 erfüllt sind.
 (8) Als Angehörige gelten auch die Eltern (Wahl-, Stief- und Pflegeeltern) des (der) Versicherten, wenn sie mit ihm (ihr) in Hausgemeinschaft leben und von ihm (ihr) ganz oder überwiegend erhalten werden.
 (9) Eine im Abs. 2 Z 1 und Abs. 6 bis 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
-- a) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, angeführt ist, oder
-- b) eine Pension nach dem in lit. a genannten Bundesgesetz bezieht, oder
-- c) zu den in § 4 Abs. 2 Z 6 des Gewerblichen Sozialversicherungsgesetzes genannten Personen gehört, oder
-- d) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
+- a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist, oder
+- b) zu den im § 4 Abs. 2 Z 6 GSVG genannten Personen gehört oder
+- c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
+- d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
+- e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
 (10) Eine im Abs. 2 Z 1 sowie Abs. 6 bis 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (11) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
@@ -1552,7 +1553,9 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 135. (1) Ein Versicherungsvertreter (Stellvertreter) ist seines Amtes zu entheben:
 - 1. wenn Tatsachen bekannt werden, die seine Entsendung ausschließen würden;
 - 2. wenn der Versicherungsvertreter (Stellvertreter) seine Pflichten verletzt;
-- 3. wenn er seit mehr als drei Monaten nicht mehr der Gruppe der Dienstnehmer angehört, für die er entsendet wurde oder wenn er sich seit dieser Zeit im Ruhestand befindet;
+  - 3. a) wenn er seit mehr als drei Monaten nicht mehr der Gruppe der Dienstnehmer angehört, für die er entsendet wurde, oder
+  - b) wenn er sich seit mehr als drei Monaten im Ruhestand befindet,
+in beiden Fällen jedoch nur, wenn er nicht zu den Vorstandsmitgliedern bzw. Bediensteten gesetzlicher beruflicher Vertretungen oder von Organisationen der Dienstnehmer oder zu den Vertretern der Dienstgeber nach diesem Bundesgesetz zählt;
 - 4. wenn der Versicherungsvertreter (Stellvertreter) seine Enthebung unter Berufung auf einen in seinen persönlichen Verhältnissen liegenden Grund beantragt;
 - 5. wenn einer der im § 132 Abs. 6 genannten Ausschließungsgründe nach der Entsendung eingetreten ist.
 Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder 5 ist, sofern nicht der Bundesminister für Arbeit und Soziales zur Entsendung berechtigt war, die zur Entsendung berufene Stelle anzuhören.
