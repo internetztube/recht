@@ -45,7 +45,7 @@ Bezüge
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12103473","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 4","id":"NOR12105133","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Haushaltszulage
 § 4. (1) Die Haushaltszulage besteht aus dem Grundbetrag und den Steigerungsbeträgen.
@@ -65,7 +65,7 @@ Haushaltszulage
 - 5. sonstige Kinder, wenn sie dem Haushalt des Beamten angehören und der Beamte überwiegend für die Kosten des Unterhaltes aufkommt.
 (6) Der Anspruch auf den Steigerungsbetrag endet, soweit in den folgenden Absätzen nichts anderes bestimmt ist, mit dem Ablauf des Monates, in dem das Kind das 18. Lebensjahr vollendet.
 (7) Für ein Kind, das das 18., aber noch nicht das 25. Lebensjahr vollendet hat, gebührt der Steigerungsbetrag auch dann, wenn es
-- 1. den Präsenzdienst nach dem Wehrgesetz, BGBl. Nr. 150/1978, oder den Zivildienst nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, leistet,
+- 1. den Präsenzdienst nach dem Wehrgesetz 1990, BGBl. Nr. 305, oder den Zivildienst nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, leistet,
 - 2. in einer Schul- oder Berufsausbildung steht, die seine Arbeitskraft überwiegend beansprucht,
 - 3. nach Ablegung der Reifeprüfung nicht unmittelbar den Präsenz- oder Zivildienst antritt, für einen Zeitraum von höchstens sechs Monaten,
 - 4. nach Ableistung des Präsenz- oder Zivildienstes nicht unmittelbar das Hochschulstudium beginnt, für einen Zeitraum von höchstens sechs Monaten oder
@@ -133,7 +133,7 @@ Auszahlung
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12104001","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 12","id":"NOR12105706","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -141,7 +141,7 @@ Auszahlung
 - b) die sonstigen Zeiten zur Hälfte.
 (2) Gemäß Abs. 1 lit. a sind voranzusetzen:
 - 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes entweder in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule zurückgelegt worden ist;
-- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1978 und des Zivildienstes nach dem Zivildienstgesetz 1986 sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
+- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1990 und des Zivildienstes nach dem Zivildienstgesetz 1986 sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
 - 3. die Zeit, in der der Beamte auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit
   - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
@@ -1708,7 +1708,7 @@ Im übrigen gelten für das Gehalt der Wachebeamten die Bestimmungen des Abschni
 - 2. § 30a auf Wachebeamte aller Verwendungsgruppen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12103747","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 73","id":"NOR12105718","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Dienstzulagen
 § 73. (1) Dem Wachebeamten gebührt eine ruhegenußfähige
@@ -1752,7 +1752,7 @@ und I Oberleutnant I 1 440
 IV I Hauptmann I 1 874
 ---------+--------------------------------------------+--------------
 ab der Dienstklasse V 2 053
-(2) In der Verwendungsgruppe W 3 wird die Dienstzulage durch die tatsächliche Dienstzeit in der Verwendungsgruppe bestimmt. Die als zeitverpflichteter Soldat, als gemäß § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogener Beamter oder Vertragsbediensteter oder als Vertragsbediensteter des Wachdienstes zurückgelegte Zeit ist hiebei der tatsächlichen Dienstzeit zuzurechnen.
+(2) In der Verwendungsgruppe W 3 wird die Dienstzulage durch die tatsächliche Dienstzeit in der Verwendungsgruppe bestimmt. Die als zeitverpflichteter Soldat, als gemäß § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogener Beamter oder Vertragsbediensteter oder als Vertragsbediensteter des Wachdienstes zurückgelegte Zeit ist hiebei der tatsächlichen Dienstzeit zuzurechnen.
 (3) Eine Dienstzulage der Dienststufe 1 nach den unter lit. b angeführten Ansätzen gebührt den Wachebeamten der Verwendungsgruppe W 2, die
 - 1. die Grundausbildung für dienstführende Wachebeamte oder für Kriminalbeamte der Verwendungsgruppe W 2 (Anlage 1 Z 12.3 des Beamten-Dienstrechtsgesetzes 1979) gemäß den §§ 25 bis 35 des Beamten-Dienstrechtsgesetzes 1979 erfolgreich abgeschlossen haben oder die die Ernennungserfordernisse für die Verwendungsgruppe W 2 gemäß § 239 Abs. 2 BDG 1979 erfüllt haben, oder
 - 2. die bis zum 31. Dezember 1972 zu Wachebeamten der Verwendungsgruppe W 2 ernannt oder bis zu diesem Zeitpunkt in die Verwendungsgruppe W 2 übernommen wurden,
@@ -1880,13 +1880,13 @@ in der Dienstklasse V ................................. 518 S.
 (2) Für die Anwendung des § 33 Abs. 3 gilt die Heeresdienstzulage als Gehaltsbestandteil.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12103753","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 77","id":"NOR12105721","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
 
 § 77. (1) Dem Berufsoffizier gebührt,
 - 1. solange er im Truppendienst verwendet wird,
 - 2. wenn er infolge eines im Truppendienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
 eine Truppendienstzulage von 861 S.
-(2) Für den Berufsoffizier, der auf Grund seiner Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1978, BGBl. Nr. 150, befähigt ist und als Militärpilot verwendet wird, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 1 genannten Betrages.
+(2) Für den Berufsoffizier, der auf Grund seiner Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990, befähigt ist und als Militärpilot verwendet wird, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 1 genannten Betrages.
 (3) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 78
@@ -2329,13 +2329,13 @@ ABSCHNITT X
 § 85c. (Anm.: Gegenstandslos)
 
 ## § 85d
-<!-- {"label":"§ 85d","id":"NOR12103760","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 85d","id":"NOR12105724","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
 
-§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 1 945 S.
+§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 1 945 S.
 (2) Auf die im Abs. 1 angeführten Beamten sind die §§ 30b und 30c in Verbindung mit § 78 Abs. 4 erster Satz sowie der § 77 mit der Maßgabe anzuwenden, daß
 - 1. die Höhe der Truppendienstzulage 435 S beträgt und
 - 2. sich die Truppendienstzulage für Beamte, auf welche die im § 77 Abs. 2 genannten Voraussetzungen zutreffen, um das Fünffache des im § 77 Abs. 1 genannten Betrages erhöht.
-(3) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
+(3) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12104449","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
