@@ -426,12 +426,12 @@ Wenn die Anstalt, die Krankenkassa oder der Krankenkassenverband die erhaltene B
 Die Bewilligung kann ferner zurückgenommen werden, wenn einer der im § 19, Z 1 und 2, erwähnten Fälle eintritt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12128953","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 41","id":"NOR40021277","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Vierter Abschnitt.**
-Strafbestimmungen.
+**Strafbestimmungen.**
 **Strafen.**
-§ 41. (1) Wer den Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt, begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 60 000 S zu bestrafen.
+§ 41. (1) Wer den Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt, begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 4 360 Euro zu bestrafen.
 (2) Die Geldstrafen fließen dem Wohlfahrts- und Unterstützungsfonds der Pharmazeutischen Gehaltskasse für Österreich zu.
 
 ## § 44

@@ -505,11 +505,11 @@ Vertretung
 § 41. Läßt sich eine Partei durch eine ausgeschlossene (nicht zugelassene) Person vertreten, ohne selbst zur Verhandlung zu kommen, so hat der Vorsitzende die Verhandlung auf tunlichst kurze Zeit zu erstrecken und die Partei anzuweisen, zu der neuen Tagsatzung entweder persönlich zu kommen oder für sie einen geeigneten Vertreter zu bestellen. Eine wiederholte Erstreckung der Tagsatzung kann aus diesem Grunde nicht stattfinden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12012954","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 42","id":"NOR40021311","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Sachverständigengebühren
+**Sachverständigengebühren**
 § 42. (1) Einem Sachverständigen steht auch dann eine höhere als die im GebAG 1975 vorgesehene Gebühr zu, wenn der Bestimmung in dieser Höhe zugestimmt haben
-- 1. in Arbeitsrechtssachen die Parteien, sofern keine Partei Verfahrenshilfe genießt und die Gebühr den Betrag von 30 000 S nicht übersteigt;
+- 1. in Arbeitsrechtssachen die Parteien, sofern keine Partei Verfahrenshilfe genießt und die Gebühr den Betrag von 2 500 Euro nicht übersteigt;
 - 2. in Sozialrechtssachen nach § 65 Abs. 1 Z 3 die Parteien, in sonstigen Sozialrechtssachen der Versicherungsträger.
 (2) Der Beschluß, mit dem die Sachverständigengebühr bestimmt worden ist, ist dem Revisor
 - 1. in Arbeitsrechtssachen auch dann nicht zuzustellen, wenn die Gebühr nach Abs. 1 Z 1 bestimmt worden ist;
@@ -524,11 +524,11 @@ Sachverständigengebühren
 (3) Der Inhalt kollektivrechtlicher Normen ist von Amts wegen zu ermitteln, wenn sich eine Partei auf sie beruft; dies gilt auch für das Rechtsmittelverfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12016427","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 44","id":"NOR40021313","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Berufung und Rekurs
 § 44. (1) Die §§ 500 Abs. 2 bis 4, 501, 508 und 517 ZPO sind nicht anzuwenden.
-(2) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 26 000 S nicht übersteigt, so ist eine mündliche Verhandlung über die Berufung nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
+(2) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 2 000 Euro nicht übersteigt, so ist eine mündliche Verhandlung über die Berufung nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12016428","since":"1998-01-01"} -->
@@ -538,7 +538,7 @@ Berufung und Rekurs
 (3) In Verfahren nach § 46 Abs. 3 hat ein Ausspruch nach Abs. 1 oder 2 zu unterbleiben; ein Ausspruch über die Zulässigkeit des Rekurses nach § 519 Abs. 1 Z 2 ZPO oder nach § 527 Abs. 2 erster Satz ZPO ist auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12016429","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 46","id":"NOR40021315","since":"2002-01-01"} -->
 
 Revision und Rekurs an den Obersten Gerichtshof
 § 46. (1) Anstelle des § 502 ZPO gilt, daß die Revision nur zulässig ist, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshof abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
@@ -563,10 +563,10 @@ Revision und Rekurs an den Obersten Gerichtshof
 § 49. Für Arbeitsrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12016431","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 49a","id":"NOR40021317","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Zinsen
-§ 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen sechs von Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Diskontsatz der Oesterreichischen Nationalbank (§ 48 Abs. 2 Nationalbankgesetz 1984, BGBl. Nr. 50, in der jeweils geltenden Fassung). Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
+§ 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen sechs von Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Basiszinssatz. Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12015968","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
@@ -720,7 +720,7 @@ Verfahrensvereinfachungen
 § 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12017594","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 65","id":"NOR40022424","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Gegenstand der Sozialrechtssachen**
 § 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
@@ -826,15 +826,15 @@ Weitere Verfahrensbesonderheiten
 (4) Handelt es sich um Ansprüche nach dem BPGG, so sind die Abs. 1 und 2 mit der Maßgabe des § 19 Abs. 3 BPGG sinngemäß anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12012959","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 77","id":"NOR40021318","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Kostenersatzansprüche
+**Kostenersatzansprüche**
 § 77. (1) Vorbehaltlich des Abs. 3 und des § 79 hat in einer Rechtsstreitigkeit zwischen einem Versicherungsträger und einem Versicherten
 - 1. der Versicherungsträger die Kosten, die ihm durch das Verfahren erwachsen sind, ohne Rücksicht auf dessen Ausgang selbst zu tragen; das gilt auch für den Ersatz der Gebühren der Zeugen und Sachverständigen sowie den mit Augenscheinen verbundenen Aufwand;
 - 2. der Versicherte gegenüber dem Versicherungsträger Anspruch auf Ersatz aller seiner sonstigen durch die Prozeßführung verursachten, zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendigen Verfahrenskosten
-  - a) - vorbehaltlich des Abs. 2 - nach dem Wert des Ersiegten;
+  - a) vorbehaltlich des Abs. 2 – nach dem Wert des Ersiegten;
   - b) dem Grunde und der Höhe nach nur nach Billigkeit, wenn er zur Gänze unterliegt; dabei ist besonders auf die tatsächlichen oder rechtlichen Schwierigkeiten des Verfahrens sowie auf die Einkommens- und Vermögensverhältnisse des Versicherten Bedacht zu nehmen.
-(2) Hat die Rechtsstreitigkeit eine Feststellung oder einen Anspruch des Versicherten auf eine wiederkehrende Leistung zum Gegenstand, so ist - auch wenn er nur teilweise obsiegt - bei der Festsetzung seines Kostenersatzanspruchs von einem Betrag von 50 000 S auszugehen.
+(2) Hat die Rechtsstreitigkeit eine Feststellung oder einen Anspruch des Versicherten auf eine wiederkehrende Leistung zum Gegenstand, so ist – auch wenn er nur teilweise obsiegt – bei der Festsetzung seines Kostenersatzanspruchs von einem Betrag von 3 600 Euro auszugehen.
 (3) Hat der Versicherte dem Versicherungsträger durch Mutwillen, Verschleppung oder Irreführung Verfahrenskosten verursacht, so hat er diese Kosten dem Versicherungsträger nach Billigkeit zu ersetzen.
 
 ## § 78
@@ -963,11 +963,11 @@ Klagebeantwortung
 (3) In Angelegenheiten nach Abs. 1 sind die Schriften und Amtshandlungen von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12016676","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 93","id":"NOR40021321","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 93. (1) Die bei den ordentlichen Gerichten im Rahmen ihrer Tätigkeit in Verfahren in Sozialrechtssachen erwachsenden Kosten, in denen ein Träger der Sozialversicherung Partei ist, sind von den Trägern der Sozialversicherung zu tragen; diese Kosten umfassen die den Zeugen, Sachverständigen und Parteien sowie den fachkundigen Laienrichtern zu leistenden Gebühren beziehungsweise Entschädigungen (§ 32).
-(2) Diese Kosten sind dem Bund durch Zahlung an den Bundesminister für Justiz zu ersetzen. Zur Begleichung dieser Zahlungspflicht hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz einen jährlichen Pauschalbetrag von insgesamt 355 Millionen Schilling zu zahlen; dieser Pauschalbetrag ist für das jeweilige laufende Jahr durch Zahlungen von je 177,5 Millionen Schilling am 1. April und 1. Oktober dieses Jahres zu entrichten. Das Gerichtliche Einbringungsgesetz 1962, BGBl. Nr. 288, ist nicht anzuwenden.
+(2) Diese Kosten sind dem Bund durch Zahlung an den Bundesminister für Justiz zu ersetzen. Zur Begleichung dieser Zahlungspflicht hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz einen jährlichen Pauschalbetrag von insgesamt 25 798 856 Euro zu zahlen; dieser Pauschalbetrag ist für das jeweilige laufende Jahr durch Zahlungen von je 12 899 428 Euro am 1. April und 1. Oktober dieses Jahres zu entrichten. Das Gerichtliche Einbringungsgesetz 1962, BGBl. Nr. 288, ist nicht anzuwenden.
 (3) Die oben genannten Beträge sind im Verhältnis der im jeweiligen Vorjahr insgesamt angefallenen Verfahren (§ 65 Abs. 1 Z 1 bis 5 ASGG) zur Zahl der hinsichtlich des jeweiligen einzelnen Versicherungsträgers angefallenen Verfahren vom Hauptverband auf die einzelnen Träger der Sozialversicherung aufzuteilen. Im Einvernehmen mit allen Trägern der Sozialversicherung kann vom Hauptverband auch ein anderer Aufteilungsschlüssel angewandt werden.
 
 ## § 94
@@ -1179,6 +1179,20 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 - 17. Der Art. XXXII (Vollzugs- und WegegebührenG) ist auf Amtshandlungen anzuwenden, die nach dem 31. Juli 1989 vorgenommen worden sind.
 - 18. Der Art. XXXVII Z 7 (§ 77 ASGG) ist auf Vertretungshandlungen anzuwenden, die nach dem 31. Juli 1989 vorgenommen worden sind.
 - 19. Auf Grund des bisherigen § 93 ASGG hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz für das Jahr 1987 keinen Restbetrag, hingegen für das Jahr 1988 einen pauschalierten Restbetrag von 20 Millionen Schilling und die für das Jahr 1989 offene erste Jahresrate von 70 Millionen Schilling zu leisten; diese Beträge sind am 1. August 1989 zur Zahlung fällig; hievon betroffene Verwaltungsverfahren sind wiederaufzunehmen.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021329","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 42, 44, 46 und 77, BGBl. Nr. 104/1985)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 4 betreffen andere Rechtsvorschriften)
+- 5. Die Art. 37 Z 1 und 2 (§§ 42 Abs. 1 Z 1, 44 Abs. 2 ASGG), 49
+Z 3 (§ 66 Abs. 2 EO), 63 Z 6 (§ 138 Abs. 4 KO) sowie Art. 94 Z 7, 8, 13, 17 und 18 (§§ 332 Abs. 1 und Abs. 2, 440 Abs. 6, 501 Abs. 1, 517 Abs. 1, 518 Abs. 3 ZPO) sind anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 2001 liegt.
+- 6. Die Art. 37 Z 3 (§ 46 Abs. 3 Z 1 ASGG), Art. 41 Z 1 bis 3 (§§ 13 Abs. 2, 14 Abs. 3 und Abs. 5, 14a Abs. 1 AußStrG) sowie Art. 94 Z 12, 14 bis 16 und 21 (§§ 500 Abs. 2 Z 1, 502 Abs. 2, Abs. 3 und Abs. 4, 505 Abs. 4, 508 Abs. 1, 528 Abs. 2 Z 1 und Z 1a ZPO) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 2001 liegt.
+- 7. Der Art. 37 Z 5 (§ 77 Abs. 2 ASGG) ist auf Vertretungshandlungen anzuwenden, die nach dem 31. Dezember 2001 vorgenommen worden sind.
+(Anm.: Z 8 bis 30 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12011363","since":"1987-01-01"} -->
