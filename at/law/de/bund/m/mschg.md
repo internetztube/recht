@@ -426,7 +426,7 @@ stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stift
 (2) Unbeschadet der im § 12 Abs. 2 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß die Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes oder anderer österreichischer Rechtsvorschriften ausgeschlossen hätten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40033111","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40048857","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
@@ -434,13 +434,13 @@ stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stift
 (4) Lehrerinnen können aufgeschobene Karenz nicht in den letzten vier Monaten des Schuljahres in Anspruch nehmen.
 (5) § 15f Abs. 1 dritter Satz ist nicht anzuwenden. Soweit in dienst- und besoldungsrechtlichen Vorschriften nicht anderes bestimmt ist, bleiben Zeiten einer Karenz nach diesem Bundesgesetz bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht.
 (6) §§ 15e Abs. 2, 15h und 15i sind auf Lehrerinnen, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamtinnen des Schulaufsichtsdienstes nicht anzuwenden.
-(7) § 15e Abs. 2 ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 LLDG 1985) und Klassenlehrerinnen mit folgenden Abweichungen anzuwenden:
-- 1. Eine bis zur Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) beantragte Beschäftigung ist während der gesamten Dauer des Bezuges von Kinderbetreuungsgeld oder eines Teiles derselben nur auf Grund eines mit dem Dienstgeber, zu dem das öffentlich-rechtliche Dienstverhältnis besteht, abzuschließenden befristeten vertraglichen Dienstverhältnisses zulässig. Für dieses gelten bei den einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesenen Beamtinnen die bei dieser für Neueintretende geltenden Rechtsgrundlagen.
-- 2. Die Dienstbehörde kann eine derartige Vereinbarung aus wichtigen dienstlichen Gründen mit Bescheid ablehnen.
-- 3. Eine Beschäftigung im Sinne des § 15e Abs. 3 bedarf der Genehmigung durch die Dienstbehörde. § 56 Abs. 4 BDG 1979 ist anzuwenden.
+(7) Eine Beschäftigung im Sinne des § 15e Abs. 3 bedarf der Genehmigung durch die Dienstbehörde (Personalstelle). § 56 Abs. 4 BDG 1979 ist anzuwenden.
 (8) § 15h Abs. 1, 7 und 11 letzter Satz ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 LLDG 1985) und Klassenlehrerinnen nicht anzuwenden. Die übrigen Bestimmungen der §§ 15h und 15i sind auf diese Beamtinnen mit folgenden Abweichungen anzuwenden:
-- 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß einer Herabsetzung bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) zulässig.
-- 2. Das Ausmaß der Herabsetzung ist so festzulegen, dass die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) ein ganzzahliges Stundenausmaß (bei Lehrerinnen ganze Unterrichtsstunden) umfasst. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm)
+- 1. Eine Teilzeitbeschäftigung ist im Ausmaß einer Herabsetzung
+  - a) bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) oder
+  - b) unter die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) für die beantragte Dauer, während der die Mutter Anspruch auf Kinderbetreuungsgeld hat,
+zu gewähren.
+- 2. Das Ausmaß der Herabsetzung ist so festzulegen, dass die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) ein ganzzahliges Stundenausmaß (bei Lehrerinnen ganze Unterrichtsstunden) umfasst. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) gemäß Z 1 lit. a
   - a) darf nicht unter der Hälfte der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) und
   - b) muss unter der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm)
 liegen.
