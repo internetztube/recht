@@ -56,6 +56,13 @@ language_status: "official"
 **§ 7.**
 (Anm.: Die §§ 1 bis 14 sehen Beschränkungen der Verfügungsfreiheit des Eigentümers eines „geschlossenen Hofes“ vor. Diese Bestimmungen sind in Gesetzgebung und Vollziehung gemäß Art. 15 Abs. 1 B-VG, BGBl. Nr. 1/1930, Landessache.)
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12022765","since":"1970-06-01"} -->
+
+3. Behörden und Verfahren
+§ 9.
+(Anm.: Die §§ 1 bis 14 sehen Beschränkungen der Verfügungsfreiheit des Eigentümers eines „geschlossenen Hofes“ vor. Diese Bestimmungen sind in Gesetzgebung und Vollziehung gemäß Art. 15 Abs. 1 B-VG, BGBl. Nr. 1/1930, Landessache.)
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12022766","since":"1947-05-29","amended_by":"BGBl. Nr. 85/1947"} -->
 
@@ -78,6 +85,12 @@ language_status: "official"
 <!-- {"label":"§ 13","id":"NOR12022769","since":"1947-05-29","amended_by":"BGBl. Nr. 85/1947"} -->
 
 § 13. (Anm.: Die §§ 1 bis 14 sehen Beschränkungen der Verfügungsfreiheit des Eigentümers eines „geschlossenen Hofes“ vor. Diese Bestimmungen sind in Gesetzgebung und Vollziehung gemäß Art. 15 Abs. 1 B-VG, BGBl. Nr. 1/1930, Landessache.)
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12022770","since":"1970-06-01","amended_by":"LGBlTir. Nr. 35/1970"} -->
+
+**§ 14.**
+(Anm.: Die §§ 1 bis 14 sehen Beschränkungen der Verfügungsfreiheit des Eigentümers eines „geschlossenen Hofes“ vor. Diese Bestimmungen sind in Gesetzgebung und Vollziehung gemäß Art. 15 Abs. 1 B-VG, BGBl. Nr. 1/1930, Landessache.)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12022771","since":"1947-05-29","amended_by":"BGBl. Nr. 85/1947"} -->
