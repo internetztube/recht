@@ -563,12 +563,19 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 - 3. hinsichtlich § 27 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
+## § 51
+<!-- {"label":"§ 51","id":"NOR12078312","since":"1992-01-11","amended_by":"BGBl. Nr. 20/1992"} -->
+
+§ 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990, die §§ 2 Abs. 1 (Anm.: richtig: Abs. 2), 24 Abs. 1, 3, 4, 6 und 7 sowie 48 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992.
+(2) Soweit durch dieses Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
+
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12076960","since":"1990-07-01"} -->
+<!-- {"label":"Art. 12","id":"NOR12078313","since":"1992-01-11","amended_by":"BGBl. Nr. 20/1992"} -->
 
 **ABSCHNITT XII**
 **Handelsrechtliche Übergangsbestimmung**
-Werden Anwartschaften und Leistungsverpflichtungen aus direkten Leistungszusagen von einem Arbeitgeber auf eine Pensionskasse gemäß § 48 Pensionskassengesetz übertragen, so hat die Pensionskasse das nach versicherungsmathematischen Grundsätzen samt Rechnungszinsen ermittelte Deckungserfordernis vom Arbeitgeber zu fordern. Der Arbeitgeber hat das Deckungserfordernis in voller Höhe als Verbindlichkeit in die Bilanz einzustellen. Der Unterschiedsbetrag zwischen der in der Bilanz zum Zeitpunkt der Übertragung ausgewiesenen Pensionsrückstellung und dem Deckungserfordernis kann in der Bilanz unter den aktiven Rechnungsabgrenzungsposten ausgewiesen werden und ist über längstens zehn Jahre gleichmäßig verteilt aufzulösen. Der Betrag ist im Anhang zur Bilanz zu erläutern.
+(1) Werden Anwartschaften und Leistungsverpflichtungen aus direkten Leistungszusagen von einem Arbeitgeber auf eine Pensionskasse gemäß § 48 Pensionskassengesetz übertragen, so hat die Pensionskasse das nach versicherungsmathematischen Grundsätzen samt Rechnungszinsen ermittelte Deckungserfordernis vom Arbeitgeber zu fordern. Der Arbeitgeber hat das Deckungserfordernis in voller Höhe als Verbindlichkeit in die Bilanz einzustellen. Der Unterschiedsbetrag zwischen der in der Bilanz zum Zeitpunkt der Übertragung ausgewiesenen Pensionsrückstellung und dem Deckungserfordernis kann in der Bilanz unter den aktiven Rechnungsabgrenzungsposten ausgewiesen werden und ist über längstens zehn Jahre gleichmäßig verteilt aufzulösen. Der Betrag ist im Anhang zur Bilanz zu erläutern.
+(2) Ansprüche nach § 48 Abs. 3 PKG sind gemäß § 211 Abs. 2 HGB zu bilanzieren. Art. X Abs. 4 RLG ist anzuwenden.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12076961","since":"1990-07-01"} -->
