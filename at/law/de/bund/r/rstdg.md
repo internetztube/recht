@@ -556,7 +556,7 @@ Anzeige der Verehelichung.
 § 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12094618","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+<!-- {"label":"§ 65","id":"NOR12103658","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 VII. ABSCHNITT.
 Rechte.
@@ -589,11 +589,38 @@ Vizepräsident des Obersten Gerichtshofes !
 Präsident des Obersten Gerichtshofes ! fester Gehalt
 (2) (Anm.: Aufgehoben durch Art. I Z 6 BG, BGBl. Nr. 90/1980)
 
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR12094619","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
+
+Gehalt des Richteramtsanwärters
+§ 65a. Der Gehalt des Richteramtsanwärters beträgt 15 850 S.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12094622","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
 
 Dienstzulage
 § 68. Dem Präsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes gebührt eine ruhegenußfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
+
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR12094623","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
+
+Verwendungszulage
+§ 68a. (1) Eine ruhegenußfähige Verwendungszulage gebührt
+- 1. im Ausmaß von 7 495 S
+  - a) dem Vorsteher des Bezirksgerichtes Innere Stadt Wien,
+  - b) dem Richter der Gehaltsgruppe II ab dem zweiten Jahr nach dem Anfall der Gehaltsstufe 13;
+- 2. im Ausmaß von 9 369 S
+  - a) dem Präsidenten eines Gerichtshofes erster Instanz, soweit er nicht unter Z. 3 angeführt ist,
+  - b) dem Vizepräsidenten des Oberlandesgerichtes,
+  - c) dem Richter der Gehaltsgruppe III bis einschließlich der Gehaltsstufe 12;
+- 3. im Ausmaß von 11 241 S
+  - a) dem Präsidenten des Landesgerichtes für Zivilrechtssachen Wien und dem Präsidenten des Landesgerichtes für Strafsachen Wien,
+  - b) dem Richter der Gehaltsgruppe III ab der Gehaltsstufe 13;
+- 4. im Ausmaß von 13 117 S
+  - a) dem Präsidenten des Oberlandesgerichtes,
+  - b) dem Vizepräsidenten des Obersten Gerichtshofes;
+- 5. im Ausmaß von 14 990 S dem Präsidenten des Obersten Gerichtshofes.
+(2) Durch die Verwendungszulage gelten alle Mehrleistungen des Richters in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte der Verwendungszulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68b
 <!-- {"label":"§ 68b","id":"NOR12094624","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -606,6 +633,13 @@ Dienstzulage
 
 § 68c. (1) Wird ein Beamter einer anderen Besoldungsgruppe zum Richter ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Richter gemäß § 66 Abs. 3 und 6 bis 9 maßgebend gewesen wäre.
 (2) Im Falle einer Überstellung nach Abs. 1 kann der Richter auch in eine höhere als die Gehaltsgruppe I ernannt werden.
+
+## § 68d
+<!-- {"label":"§ 68d","id":"NOR12094626","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
+
+§ 68d. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 2 870 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind sinngemäß anzuwenden.
+(3) Abs. 2 ist auch auf die im § 66 Abs. 2 letzter Satz und Abs. 11 genannten Richter anzuwenden, wenn ihre gemäß § 66 Abs. 3 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 2 erforderliche Dauer erreicht.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12094627","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
