@@ -13,245 +13,379 @@ language_status: "official"
 # Bundesbahngesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12078903","since":"1993-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40047954","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-1. Teil
-1. Hauptstück
-Unternehmen, Aufgaben
-§ 1. (1) Der als Zweig der Betriebsverwaltung des Bundes gebildete Wirtschaftskörper „Österreichische Bundesbahnen'' wird Gesellschaft mit eigener Rechtspersönlichkeit. Insoweit dieses Bundesgesetz keine abweichenden Regelungen enthält, sind die Bestimmungen des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906 in der jeweils geltenden Fassung, sinngemäß anzuwenden. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für öffentliche Wirtschaft und Verkehr.
-(2) Die Gesellschaft führt die Firma „Österreichische Bundesbahnen''; die Bezeichnung kann als „ÖBB'' abgekürzt werden. Es finden die für Vollkaufleute geltenden Rechtsvorschriften Anwendung. Die Gesellschaft hat ihren Sitz in Wien.
-(3) Aufgabe der Österreichischen Bundesbahnen ist nach Maßgabe der ihnen unmittelbar auf Grund der Gesetze oder auf Grund behördlicher Genehmigungen zustehenden Berechtigungen die Beförderung von Personen und Gütern sowie die Herstellung und die Unterhaltung aller hiezu notwendigen Einrichtungen und die Besorgung aller damit zusammenhängenden oder dadurch veranlaßten Geschäfte, insbesondere auch der Erwerb von Beteiligungen, welche das Unternehmen fördern. Betriebszweck der Österreichischen Bundesbahnen ist die Sicherstellung einer modernen und leistungsfähigen Verkehrsbedienung, die den Anforderungen des Marktes und den Interessen der Verkehrspolitik entspricht, einschließlich der Erbringung von gemeinwirtschaftlichen Leistungen.
-(4) Die Österreichischen Bundesbahnen sind nach kaufmännischen Grundsätzen zu führen und zu betreiben. Dies gilt auch für die Verpflichtungen im öffentlichen Interesse.
+**1. Teil**
+**Gesellschaft „Österreichische Bundesbahnen“**
+§ 1. (1) Der als Zweig der Betriebsverwaltung des Bundes gebildete Wirtschaftskörper „Österreichische Bundesbahnen“ wird Gesellschaft mit eigener Rechtspersönlichkeit. Insoweit dieses Bundesgesetz keine abweichenden Regelungen enthält, sind die Bestimmungen des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906 in der jeweils geltenden Fassung, sinngemäß anzuwenden. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für öffentliche Wirtschaft und Verkehr.
+(2) Die Gesellschaft führt die Firma „Österreichische Bundesbahnen“; die Bezeichnung kann als „ÖBB“ abgekürzt werden. Es finden die für Vollkaufleute geltenden Rechtsvorschriften Anwendung. Die Gesellschaft hat ihren Sitz in Wien.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 138/2003)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 138/2003)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043215","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40047968","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-**2. Hauptstück**
-**Schieneninfrastruktur**
-§ 2. (1) Der Bund trägt die Kosten für die Bereitstellung und den Ausbau jener Schieneninfrastruktur (§ 10a Eisenbahngestz 1957), die zur Erfüllung des Betriebszweckes gemäß § 1 Abs. 3 notwendig ist, soweit die Kosten nicht durch Dritte aufgebracht werden können. Die Bereitstellung und der Ausbau der Schieneninfrastruktur hat nach den vom Bundesminister für Wissenschaft und Verkehr vorzugebenden verkehrspolitischen Grundsätzen (Verkehrswegeplan) zu erfolgen.
-(2) Der Bundesminister für Wissenschaft und Verkehr überträgt durch Verordnung im Einvernehmen mit dem Bundesminister für Finanzen den Österreichischen Bundesbahnen nach deren Anhörung Schieneninfrastrukturvorhaben, wenn nach den vorgegebenen verkehrspolitischen Grundsätzen die Planung und die Durchführung der Vorhaben geboten ist, die Durchführung durch die Österreichischen Bundesbahnen erfolgen soll und der Bund ganz oder teilweise die Kosten trägt. Vor Erlassung einer Verordnung haben die Österreichischen Bundesbahnen die Art, den Umfang sowie die Kosten- und Zeitpläne der Vorhaben glaubhaft zu machen. Bauvorhaben der Österreichischen Bundesbahnen, für die vor dem 1. Juli 1996 eine eisenbahnrechtliche Baugenehmigung erteilt wurde, gelten als übertragen.
-(3) Die Bereitstellung oder der Ausbau von Schieneninfrastruktur im besonderen regionalen Interesse kann davon abhängig gemacht werden, daß entsprechende Beiträge zu den Investitions- und Folgekosten geleistet werden.
-(4) Der Bundesminister für Wissenschaft und Verkehr legt im Einvernehmen mit dem Bundesminister für Finanzen im Rahmen der Grundsätze des Bundeshaushaltes einen mehrjährigen Rahmen für Mittel für den Schieneninfrastrukturbetrieb und die Schieneninfrastrukturerhaltung fest.
-(5) Die Österreichischen Bundesbahnen haben den Unternehmensbereich Infrastruktur einschließlich der Funktionen als Fahrwegbetreiber und Zuweisungsstelle getrennt von anderen Unternehmensbereichen zu organisieren und auch das Rechnungswesen getrennt gemäß § 63 Eisenbahngesetz 1957 zu gestalten und zu führen; ein Transfer von Mitteln vom Unternehmensbereich Infrastruktur zu einem anderen Bereich ist unzulässig.
-(6) Für den Zugang zur Schieneninfrastruktur ist an den Fahrwegbetreiber ein Benützungsentgelt zu entrichten. Bei dessen Festsetzung ist von den gemäß § 67 Eisenbahngesetz 1957 festgelegten Kriterien auszugehen und für die jeweiligen Benützungsentgeltkategorien und Benützungsentgeltsätze die Zustimmung des Bundesministers für Wissenschaft und Verkehr und des Bundesministers für Finanzen einzuholen. Die Berechnung und Einhebung der Benützungsentgeltsbeträge selbst obliegt dem Fahrwegbetreiber, dem die über den gemäß Abs. 7 abzuführenden Teil der Benützungsentgelte hinaus erzielten Erlöse aus der Benützung und Verwertung der Schieneninfrastruktur verbleiben.
-(7) Die Österreichischen Bundesbahnen als Fahrwegbetreiber haben den nachfolgend bestimmten Teil der Benützungsentgelte so lange an die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH zu leisten, bis die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH ihren Verpflichtungen aus der Finanzierung der vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung übertragenen Schieneninfrastrukturvorhaben bezüglich der Österreichischen Bundesbahnen nachgekommen ist. Der von den Österreichischen Bundesbahnen als Fahrwegbetreiber an die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH abzuführende Teil der Benützungsentgelte beträgt für das Jahr 1999 268 526 122 Euro; für die Folgejahre hat ihn der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Entwicklung am Verkehrsmarkt und das Finanzierungserfordernis für die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH unter Einholung eines Vorschlages der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH und Anhörung der Österreichischen Bundesbahnen festzusetzen.
-(8) Der Bund kann nach Maßgabe der Ermächtigung im jeweiligen Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 B-VG für Anleihen, Darlehen, Kredite und sonstige Kreditoperationen der ÖBB für die Schieneninfrastruktur eine Haftung gemäß § 66 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, übernehmen.
+**2. Teil**
+**ÖBB-Holding AG**
+**Gründung und Errichtung**
+§ 2. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat eine Kapitalgesellschaft in Form einer Aktiengesellschaft mit einem Grundkapital in der Höhe von 1,9 Milliarden Euro, dem Firmenwortlaut „Österreichische Bundesbahnen-Holding Aktiengesellschaft“, im Folgenden als ÖBB-Holding AG bezeichnet, und dem Sitz in Wien zu gründen und zu errichten, deren Anteile dem Bund zu 100 vH vorbehalten sind. Eine Gründungsprüfung entfällt.
+(2) Die Aufbringung des Grundkapitals erfolgt durch Einlage sämtlicher Anteile des Bundes an den Österreichischen Bundesbahnen. Die eingelegten Anteile sind mit dem Eigenkapital im Sinne von § 224 Abs. 3 HGB gemäß der Bilanz der Österreichischen Bundesbahnen zum 31. Dezember 2003 anzusetzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12078905","since":"1994-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40047969","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-3. Hauptstück
-Gemeinwirtschaftliche Leistungen
-§ 3. (1) Für die Bestellung von gemeinwirtschaftlichen Leistungen durch den Bundesminister für öffentliche Wirtschaft und Verkehr nach der Verordnung (EWG) Nr. 1191/69 des Rates vom 26. Juni 1969 in der Fassung der Verordnung (EWG) Nr. 1893/91 des Rates vom 20. Juni 1991 hat der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen einen mehrjährigen Bestellrahmen festzulegen.
-(2) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat alljährlich dem Nationalrat einen Bericht über die von ihm bestellten gemeinwirtschaftlichen Leistungen und die eingetretenen Veränderungen vorzulegen.
+**Verwaltung der Anteilsrechte**
+§ 3. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für Verkehr, Innovation und Technologie.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12078906","since":"1993-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40047970","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-4. Hauptstück
-Organe
-§ 4. Die Organe des Unternehmens Österreichische Bundesbahnen sind der Vorstand und der Aufsichtsrat.
+Unternehmensgegenstand
+§ 4. (1) Unternehmensgegenstand der ÖBB-Holding AG ist:
+- 1. die Ausübung der Anteilsrechte an den Österreichischen Bundesbahnen;
+- 2. die Umstrukturierung der Österreichischen Bundesbahnen;
+- 3. die Wahrnehmung ihrer Anteilsrechte an den umstrukturierten Gesellschaften und sonstigen Gesellschaften mit der Zielsetzung einer einheitlichen strategischen Ausrichtung.
+(2) Die ÖBB-Holding AG kann überdies alle Maßnahmen setzen, die im Hinblick auf den ihr übertragenen Unternehmensgegenstand notwendig oder zweckmäßig sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12078907","since":"1993-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40047971","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-1. Abschnitt
-Vorstand
-§ 5. (1) Der Vorstand besteht aus mindestens zwei und höchstens sechs Mitgliedern, von denen eines zum Vorsitzenden (Generaldirektor) und eines zum Stellvertreter des Vorsitzenden (Generaldirektorstellvertreter) zu ernennen sind.
-(2) Vorstandsmitglieder bestellt der Aufsichtsrat auf höchstens fünf Jahre. Eine wiederholte Bestellung ist zulässig. Diese Vorschriften gelten auch für den Anstellungsvertrag.
-(3) Die Funktionen sind öffentlich auszuschreiben. Hiebei finden die Bestimmungen des Bundesgesetzes vom 8. Oktober 1982 über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521, in der jeweils geltenden Fassung, Anwendung.
+**3. Teil**
+**Umstrukturierung der Österreichischen Bundesbahnen**
+**1. Hauptstück**
+**ÖBB-Personenverkehr AG**
+**Gründung und Errichtung**
+§ 5. Zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen hat die ÖBB-Holding AG bis spätestens 31. Mai 2004 eine Aktiengesellschaft mit einem Grundkapital in der Höhe von 70 000 Euro, dem Firmenwortlaut „ÖBB-Personenverkehr Aktiengesellschaft“, im Folgenden als ÖBB-Personenverkehr AG bezeichnet, und dem Sitz in Wien zu gründen und zu errichten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12078908","since":"1993-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40047972","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-Rechte und Pflichten des Vorstandes
-§ 6. (1) Der Vorstand hat unter eigener Verantwortung die Österreichischen Bundesbahnen so zu leiten, wie das Wohl des Unternehmens unter Berücksichtigung der Interessen des Eigentümers und der Arbeitnehmer sowie des öffentlichen Interesses es erfordert.
-(2) Die Mitglieder des Vorstandes haben die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters anzuwenden; über vertrauliche Angelegenheiten haben sie Stillschweigen zu bewahren. Mitglieder, die ihre Obliegenheiten verletzen, sind dem Unternehmen zum Ersatz des daraus entstehenden Schadens als Gesamtschuldner verpflichtet. Sie können sich von der Schadenersatzpflicht durch den Gegenbeweis befreien, daß sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewendet haben.
-(3) Die Tätigkeit des Vorstandes einschließlich der Geschäftsverteilung regelt die ihm vom Aufsichtsrat gegebene Geschäftsordnung.
-(4) Das Unternehmen wird jeweils durch zwei Mitglieder des Vorstandes gemeinsam oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen gerichtlich und außergerichtlich vertreten. Ist eine empfangsbedürftige Willenserklärung gegenüber dem Unternehmen abzugeben, so genügt die Abgabe gegenüber einem Mitglied des Vorstandes oder einem Prokuristen.
-(5) Eine gemäß Abs. 4 vorgenommene Vertretungshandlung ist einem Dritten gegenüber nur dann unwirksam, wenn diesem bewußt ist, daß dabei die Vertretungsbefugnis oder der gesetzliche Wirkungskreis des Unternehmens mißbraucht wurde. Die Bestimmung des § 26 Abs. 5 des Eisenbahngesetzes 1957 wird hiedurch nicht berührt.
-(6) Die Zeichnung erfolgt in der Weise, daß die Zeichnenden zu der Firma oder zu der Benennung des Vorstandes ihre Namensunterschrift hinzufügen. Prokuristen haben in der Weise zu zeichnen, daß sie ihrem Namen einen die Prokura andeutenden Zusatz beifügen.
-(7) Der Vorstand faßt seine Beschlüsse mit Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Der Vorstand kann in dem für die Vertretung des Unternehmens gebotenen Umfang an Bedienstete der Österreichischen Bundesbahnen zusätzlich zu deren sonstigen dienstlichen Obliegenheiten Prokura erteilen.
-(8) Die Mitglieder des Vorstandes sind berechtigt, an den Sitzungen des Aufsichtsrates und seiner Ausschüsse teilzunehmen. Sie sind dazu verpflichtet, wenn es der Vorsitzende des Aufsichtsrates oder der Vorsitzende eines Ausschusses im Einzelfall verlangen.
-(9) Der Vorstand hat dem Aufsichtsrat regelmäßig, mindestens aber vierteljährlich, ferner bei wichtigem Anlaß, über die Lage des Unternehmens schriftlich zu berichten. Er ist verpflichtet, dem Aufsichtsrat auf Verlangen seines Vorsitzenden oder zweier Mitglieder Auskunft über die Geschäftsführung zu geben.
-(10) Die Vorstandsmitglieder dürfen ohne Einwilligung des Aufsichtsrats weder ein Handelsgewerbe betreiben noch im Geschäftszweig des Unternehmens für eigene oder fremde Rechnung Geschäfte machen. Sie dürfen sich auch nicht an einer anderen Handelsgesellschaft als persönlich haftende Gesellschafter beteiligen.
+**Aufgabe**
+§ 6. Aufgabe der ÖBB-Personenverkehr AG ist insbesondere die Beförderung von Personen, einschließlich der Erbringung gemeinwirtschaftlicher Leistungen, sowie die Herstellung und das Betreiben aller hiezu notwendigen Einrichtungen und die Besorgung aller damit zusammenhängenden oder dadurch veranlassten Geschäfte (zB der Erwerb von Beteiligungen) sowie vor allem das Führen eines öffentlichen Personenverkehrs auf Grund von Tarifen und Fahrplänen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40026958","since":"2002-01-16","amended_by":"BGBl. I Nr. 26/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40047973","since":"2003-12-31"} -->
 
-2. Abschnitt
-Aufsichtsrat
-§ 7. (1) Der Aufsichtsrat besteht aus 15 Mitgliedern.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie bestellt zehn Mitglieder, unter ihnen ein Mitglied als Vertreter des Bundesministers für Finanzen auf dessen Vorschlag. Fünf Mitglieder entsendet die betriebliche Arbeitnehmervertretung aus dem Kreise der Dienstnehmer der Österreichischen Bundesbahnen. Zu Mitgliedern sind Fachleute aus den Gebieten des Verkehrswesens, des Finanzwesens, des Fremdenverkehrswesens, des Rechtswesens, der Technik und der Volkswirtschaft zu bestellen; dies gilt nicht für von der Arbeitnehmervertretung der Österreichischen Bundesbahnen entsandte Mitglieder des Aufsichtsrates, wenn diese gewählte Arbeitnehmervertreter sind. Mitglieder des Vorstandes können nicht dem Aufsichtsrat angehören. Das gleiche gilt für Dienstnehmer des Unternehmens mit Ausnahme der von der Arbeitnehmervertretung entsandten Mitglieder.
-(3) Die Mitglieder haben ihre Funktion zum Wohl des Unternehmens unter Berücksichtigung der diesem durch die Gesetze übertragenen Aufgaben auszuüben. Sie sind bei ihrer Tätigkeit selbstverantwortlich und an keine Aufträge oder Weisungen gebunden. Für die Sorgfaltspflicht und Verantwortlichkeit der Mitglieder des Aufsichtsrates gelten die Bestimmungen des § 6 Abs. 2 über die Sorgfaltspflicht und Verantwortlichkeit der Vorstandsmitglieder sinngemäß.
-(4) Die Bestellung erfolgt auf fünf Jahre. Wiederholte Bestellung sowie Entsendung ist zulässig.
-(5) Die Mitglieder können jederzeit dem Bundesminister für öffentliche Wirtschaft und Verkehr gegenüber ihren Rücktritt erklären. Ein Rücktritt wird mit der schriftlichen Erklärung gegenüber dem Bundesminister für öffentliche Wirtschaft und Verkehr wirksam. Die Mitgliedschaft erlischt, wenn das Mitglied Bediensteter des Unternehmens oder Mitglied des Vorstandes wird. Die Mitgliedschaft der von der Arbeitnehmervertretung entsandten Mitglieder erlischt durch den Widerruf der Entsendung durch die Arbeitnehmervertretung und auch mit dem Ende ihres Dienstverhältnisses zu den Österreichischen Bundesbahnen.
-(6) Die Bestellung bzw. die Entsendung, der Widerruf der Bestellung oder der Entsendung, der Rücktritt und das Erlöschen der Mitgliedschaft sind unverzüglich dem Handelsgericht Wien bekanntzugeben und im „Amtsblatt zur Wiener Zeitung” zu verlautbaren.
-(7) Scheidet ein Mitglied vor Ablauf der Zeit, für die es bestellt ist, aus, so hat der Bundesminister für öffentliche Wirtschaft und Verkehr für die restliche Zeit, wenn diese drei Monate übersteigt, ein Ersatzmitglied zu bestellen; gleiches gilt für die Entsendung eines Ersatzmitgliedes durch die Arbeitnehmervertretung.
-(8) Den Aufsichtsratsmitgliedern gebührt für ihre Tätigkeit eine angemessene Vergütung, die vom Bundesminister für öffentliche Wirtschaft und Verkehr jährlich festgesetzt wird. Die Aufsichtsratsmitglieder haben Anspruch auf Ersatz ihrer Barauslagen und auf ein angemessenes Sitzungsgeld.
+**Teilbetrieb Personenverkehr der ÖBB**
+§ 7. (1) Der Teilbetrieb Personenverkehr der Österreichischen Bundesbahnen ist an die ÖBB-Personenverkehr AG im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften (Spaltung zur Aufnahme) zu übertragen. Hiezu ist ein Spaltungs- und Übernahmevertrag aufzustellen und abzuschließen, wobei der Spaltungsstichtag mit dem 31. Dezember 2004 festzulegen und die Spaltung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist.
+(2) Das Grundkapital der Österreichischen Bundesbahnen als übertragende Gesellschaft ist um den Buchwert des übertragenen Teilbetriebes Personenverkehr herabzusetzen; das Grundkapital der ÖBB-Personenverkehr AG ist in einem angemessenen Verhältnis zum Buchwert des übernommenen Teilbetriebes Personenverkehr zu erhöhen, der verbleibende Wert ist in die Kapitalrücklage einzustellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12078910","since":"1993-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40047974","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-Vorsitzender des Aufsichtsrates
-§ 8. (1) Der Aufsichtsrat wählt aus seiner Mitte einen Vorsitzenden und zwei Stellvertreter. Die Wahl des Vorsitzenden und der Stellvertreter ist unverzüglich dem Handelsgericht Wien bekanntzugeben und im „Amtsblatt zur Wiener Zeitung'' zu verlautbaren.
-(2) Die Funktion erlischt mit dem Ende der Mitgliedschaft. Wiederholte Wahl ist zulässig.
-(3) Der Vorsitzende leitet die Sitzungen des Aufsichtsrates. Er vertritt den Aufsichtsrat nach außen und gegenüber den Vorstandsmitgliedern. Ein Stellvertreter vertritt den Vorsitzenden bei dessen Verhinderung.
+**Aktionär**
+§ 8. Die Aktien der ÖBB-Personenverkehr AG sind der ÖBB-Holding AG zu 100 vH vorbehalten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40026959","since":"2002-01-16","amended_by":"BGBl. I Nr. 26/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40047975","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-Sitzungen des Aufsichtsrates
-§ 9. (1) Der Aufsichtsrat tritt mindestens alle zwei Monate zu einer ordentlichen Sitzung zusammen.
-(2) Der Vorsitzende des Aufsichtsrates kann jederzeit eine außerordentliche Sitzung einberufen. Er hat ohne Verzug eine außerordentliche Sitzung einzuberufen, wenn es der Bundesminister für öffentliche Wirtschaft und Verkehr oder mindestens drei Mitglieder des Aufsichtsrates oder der Vorstand unter Angabe der Gründe verlangen. Die Sitzung muß diesfalls binnen zwei Wochen nach der Einberufung stattfinden. Wird diesem Verlangen nicht ohne Verzug entsprochen, so können die Einschreiter den Aufsichtsrat unter Mitteilung des Sachverhaltes selbst einberufen.
-(3) Der Aufsichtsrat ist beschlussfähig, wenn an der Sitzung mindestens die Hälfte der Mitglieder, darunter der Vorsitzende des Aufsichtsrates oder ein Stellvertreter, teilnehmen. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefaßt. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Dies gilt auch für Wahlen. Schriftliche Stimmabgabe ist ausgeschlossen.
-(4) Der Aufsichtsrat kann zur Vorbereitung der Verhandlungen und der Beschlüsse sowie zur Überwachung der Ausführungen seiner Beschlüsse aus seiner Mitte Ausschüsse einsetzen. Die nähere Regelung, insbesondere über die Mitgliederzahl und die Beschlußerfordernisse, trifft die vom Aufsichtsrat aufzustellende Geschäftsordnung des Aufsichtsrates. Die von der Arbeitnehmervertretung entsandten Mitglieder haben Anspruch darauf, daß in jedem Ausschuß mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat.
-(5) Über die Verhandlungen und die Beschlüsse des Aufsichtsrates ist eine Niederschrift anzufertigen, die der Vorsitzende zu unterzeichnen hat. Der Vorsitzende hat eine Ausfertigung dieser Niederschrift binnen einer Woche dem Bundesminister für öffentliche Wirtschaft und Verkehr zu übermitteln.
+**2. Hauptstück**
+**Rail Cargo Austria AG**
+**Gründung und Errichtung**
+§ 9. Zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen hat die ÖBB-Holding AG bis spätestens 31. Mai 2004 eine Aktiengesellschaft mit einem Grundkapital in der Höhe von 70 000 Euro, dem Firmenwortlaut „Rail Cargo Austria Aktiengesellschaft“, im Folgenden als Rail Cargo Austria AG bezeichnet, und dem Sitz in Wien zu gründen und zu errichten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12078912","since":"1993-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40047976","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-Aufgaben des Aufsichtsrates
-§ 10. (1) Der Aufsichtsrat hat die Geschäftsführung des Vorstandes zu überwachen.
-(2) Insbesondere folgende Geschäfte unterliegen der Genehmigung des Aufsichtsrates:
-- 1. wesentliche Änderung der inneren Organisation
-- 2. Aufnahme von Anleihen, Darlehen und Krediten, wenn ihr Wert im Einzelfall einen vom Aufsichtsrat in seiner Geschäftsordnung zu bestimmenden Höchstbetrag übersteigt
-- 3. wichtige Verträge, insbesondere über die Gründung oder den Erwerb von anderen Unternehmen und die Beteiligung an anderen Unternehmen sowie Leasing und Mietverträge, die eine vom Aufsichtsrat zu bestimmende Höhe übersteigen
-- 4. die Veräußerung von Sachen, die zum Anlagevermögen gehören, wenn ihr Wert im Einzelfall einen vom Aufsichtsrat in seiner Geschäftsordnung zu bestimmenden Höchstbetrag übersteigt
-- 5. Investitionen, deren Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr eine vom Aufsichtsrat in seiner Geschäftsordnung festzusetzende Betragsgrenze übersteigen
-- 6. eine Antragstellung gemäß § 29 Abs. 1 und 3 des Eisenbahngesetzes 1957
-- 7. der Finanzplan sowie Unternehmenspläne und wesentliche Änderungen derselben
-- 8. Vorlage des Jahresabschlusses einschließlich des Lageberichtes an den Bundesminister für öffentliche Wirtschaft und Verkehr
-- 9. die Bestellung von Prokuristen
-- 10. die Vergabe von Lieferungen und Leistungen mit einem Geschäftswert, der eine vom Aufsichtsrat zu bestimmende Höhe übersteigt.
-(3) Dem Aufsichtsrat obliegt ferner die Vertretung des Unternehmens Österreichische Bundesbahnen bei der Vornahme von Rechtsgeschäften mit den Mitgliedern des Vorstandes und in Rechtsstreitigkeiten mit diesen.
+**Aufgabe**
+§ 10. Aufgabe der Rail Cargo Austria AG ist insbesondere die Beförderung von Gütern, einschließlich der Erbringung von gemeinwirtschaftlichen Leistungen, sowie die Herstellung und das Betreiben aller hiezu notwendigen Einrichtungen und die Besorgung aller damit zusammenhängenden oder dadurch veranlassten Geschäfte (zB der Erwerb von Beteiligungen) sowie vor allem das Führen eines öffentlichen Güterverkehrs auf Grund von Tarifen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12078913","since":"1993-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40047977","since":"2003-12-31"} -->
 
-Unvereinbarkeit
-§ 11. Mitglieder des Nationalrates, des Bundesrates, eines Landtages, der Bundesregierung, einer Landesregierung oder Angestellte einer politischen Partei dürfen nicht Mitglieder des Vorstandes oder des Aufsichtsrates sein.
+**Teilbetrieb Güterverkehr der ÖBB**
+§ 11. (1) Der Teilbetrieb Güterverkehr der Österreichischen Bundesbahnen ist an die Rail Cargo Austria AG im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften (Spaltung zur Aufnahme) zu übertragen. Hiezu ist ein Spaltungs- und Übernahmevertrag aufzustellen und abzuschließen, wobei der Spaltungsstichtag mit dem 31. Dezember 2004 festzulegen und die Spaltung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist.
+(2) Das Grundkapital der Österreichischen Bundesbahnen als übertragende Gesellschaft ist um den Buchwert des übertragenen Teilbetriebes Güterverkehr herabzusetzen; das Grundkapital der Rail Cargo Austria AG ist in einem angemessenen Verhältnis zum Buchwert des übernommenen Teilbetriebes Güterverkehr zu erhöhen, der verbleibende Wert ist in die Kapitalrücklage einzustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12078914","since":"1993-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40047978","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-5. Hauptstück
-Aufgaben des Bundesministers für öffentliche Wirtschaft und Verkehr
-§ 12. (1) Dem Bundesminister für öffentliche Wirtschaft und Verkehr obliegt es, den Österreichischen Bundesbahnen im Interesse der Durchsetzung verkehrspolitischer Grundsätze allgemeine Weisungen zu erteilen.
-(2) In Fällen höherer Gewalt kann der Bundesminister für öffentliche Wirtschaft und Verkehr den Organen der Österreichischen Bundesbahnen Anweisung im Einzelfall erteilen. Insoweit dadurch den Österreichischen Bundesbahnen betriebswirtschaftlich nicht zumutbare Belastungen erwachsen, sind ihnen diese unter Heranziehung der für gemeinwirtschaftliche Leistungen geltenden Kriterien abzugelten.
-(3) Der Bundesminister für öffentliche Wirtschaft und Verkehr entscheidet über die Genehmigung des Jahresabschlusses und des Lageberichtes sowie über die Entlastung der Mitglieder des Vorstandes und des Aufsichtsrates, wobei insbesondere auf die Einhaltung der Bestimmungen dieses Bundesgesetzes Bedacht zu nehmen ist.
-(4) Dem Bundesminister für öffentliche Wirtschaft und Verkehr sind vom Vorstand und Aufsichtsrat alle zur Ausübung seiner Aufgaben erforderlichen Auskünfte auf Verlangen zu erteilen.
+**Aktionär**
+§ 12. Die Aktien der Rail Cargo Austria AG sind der ÖBB-Holding AG zu 100 vH vorbehalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12078915","since":"1994-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40047979","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-6. Hauptstück
-Rechnungslegung und Jahresabschluß
-§ 13. (1) Für die Rechnungslegung und den Jahresabschluß gelten - mit Ausnahme der Regelung nach Abs. 2 - die Bestimmungen des Rechnungslegungsgesetzes, BGBl. Nr. 475/1990.
-(2) Der Vorstand hat in den ersten neun Monaten des Geschäftsjahres für das vergangene Geschäftsjahr die Jahresbilanz und die Gewinn- und Verlustrechnung aufzustellen und dem Aufsichtsrat vorzulegen. Der Bundesminister für öffentliche Wirtschaft und Verkehr kann diese Frist über Antrag des Vorstandes um drei Monate verlängern.
+**3. Hauptstück**
+**ÖBB-Traktion GmbH**
+**Gründung und Errichtung**
+§ 13. Zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen haben die ÖBB-Personenverkehr AG und die Rail Cargo Austria AG bis spätestens 30. Juni 2004 eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital in der Höhe von 35 000 Euro, dem Firmenwortlaut “ÖBB-Traktion Gesellschaft mbH”, im Folgenden als ÖBB-Traktion GmbH bezeichnet, und dem Sitz in Wien zu gründen und zu errichten, wobei die genannten Gesellschaften zu einem wirtschaftlich zweckmäßigen Verhältnis an der ÖBB-Traktion GmbH beteiligt sind. Für die Dauer ihrer beherrschenden Beteiligung an der ÖBB-Traktion GmbH haben die ÖBB-Personenverkehr AG und die Rail Cargo Austria AG eine einvernehmliche Beauftragung der ÖBB-Traktion GmbH vorzunehmen und für eine einvernehmliche Geschäftsführung der ÖBB-Traktion GmbH zu sorgen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12078916","since":"1993-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40047980","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-7. Hauptstück
-Finanz-, Investitions- und Rationalisierungspläne
-§ 14. (1) Der Vorstand hat für jedes Geschäftsjahr einen Finanzplan (einschließlich des Personalplanes) aufzustellen und dem Aufsichtsrat zu dem vom Aufsichtsrat in seiner Geschäftsordnung zu bestimmenden Zeitpunkt zur Beschlußfassung vorzulegen. Dies hat getrennt auch für den Unternehmensbereich Infrastruktur zu erfolgen.
-(2) Der Finanzplan hat alle voraussichtlichen Geld- und Kreditvorgänge des folgenden Geschäftsjahres zu enthalten. Bei den Einnahmen ist eine Trennung in Verkehrseinnahmen und in sonstige Einnahmen vorzunehmen. Bei den Ausgaben ist eine Trennung in Personal- und Sachausgaben, für letztere insbesondere für die Instandhaltung, Investitionen und in sonstige Ausgaben vorzunehmen.
-(3) Der Beschlußfassung durch den Aufsichtsrat unterliegen auch wesentliche Änderungen des Finanzplanes während des Geschäftsjahres.
+**Aufgabe**
+§ 14. Aufgabe der ÖBB-Traktion GmbH ist insbesondere die Erbringung von Traktions- und Serviceleistungen für und im Zusammenhang mit anderen Eisenbahnunternehmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12087687","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 15","id":"NOR40047981","since":"2003-12-31"} -->
 
-§ 15. (1) Der Vorstand hat längerfristige Pläne über die vorgesehenen Investitionen und Rationalisierungsmaßnahmen aufzustellen und dem Aufsichtsrat zur Beschlußfassung vorzulegen. Das in diesen Plänen auszuweisende Rationalisierungspotential ist insbesondere durch Senkung der Personalkosten und der Betriebsaufwendungen zu realisieren.
-(2) Der Beschlußfassung durch den Aufsichtsrat unterliegen auch wesentliche Änderungen des jeweils geltenden Planes.
+**Teilbetrieb Traktion der ÖBB**
+§ 15. (1) Der Teilbetrieb Traktion der Österreichischen Bundesbahnen ist an die ÖBB-Traktion GmbH im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften (Spaltung zur Aufnahme) zu übertragen. Hiezu ist ein Spaltungs- und Übernahmevertrag aufzustellen und abzuschließen, wobei der Spaltungsstichtag mit dem 31. Dezember 2004 festzulegen und die Spaltung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist.
+(2) Das Grundkapital der Österreichischen Bundesbahnen als übertragende Gesellschaft ist um den Buchwert des übertragenen Teilbetriebes Traktion herabzusetzen; das Stammkapital der ÖBB-Traktion GmbH ist in einem angemessenen Verhältnis zum Buchwert des übernommenen Teilbetriebes Traktion durch Erhöhung der Stammeinlagen der beiden Gründungsgesellschaften um den gleichen Betrag zu erhöhen, der verbleibende Wert ist in die Kapitalrücklage einzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12078918","since":"1994-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40047982","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-8. Hauptstück
-Gewinn und Verlust
-§ 16. (1) Ein Gewinn ist wie folgt zu verwenden:
-- 1. Zunächst ist ein etwaiger Verlustvortrag zu decken.
-- 2. Ist kein Verlustvortrag zu decken oder übersteigt der Gewinn einen Verlustvortrag, so sind zehn vom Hundert des verbleibenden Gewinnes einer Ausgleichsrücklage zuzuführen, solange diese nicht 5% des Grundkapitals erreicht hat.
-(2) Ein Verlust ist zunächst aus der Ausgleichsrücklage zu decken. Reicht die Ausgleichsrücklage zur Deckung des Verlustes nicht aus, so ist der verbleibende Verlust auf neue Rechnung vorzutragen.
+**4. Hauptstück**
+**ÖBB-Technische Services-GmbH**
+**Gründung und Errichtung**
+§ 16. Zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen haben die ÖBB-Personenverkehr AG und die Rail Cargo Austria AG bis spätestens 30. Juni 2004 eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital in der Höhe von 35 000 Euro, dem Firmenwortlaut “ÖBB-Technische Services-Gesellschaft mbH”, im Folgenden als ÖBB-Technische Services-GmbH bezeichnet, und dem Sitz in Wien zu gründen und zu errichten, wobei die genannten Gesellschaften zu einem wirtschaftlich zweckmäßigen Verhältnis an der ÖBB-Technische Services-GmbH beteiligt sind. Für die Dauer ihrer beherrschenden Beteiligung an der ÖBB-Technische Services-GmbH haben die ÖBB-Personenverkehr AG und die Rail Cargo Austria AG eine einvernehmliche Beauftragung der ÖBB-Technische Services-GmbH vorzunehmen und für eine einvernehmliche Geschäftsführung der ÖBB-Technische Services-GmbH zu sorgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12092175","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 17","id":"NOR40047983","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-9. Hauptstück
-Vermögensübertragung, Abgabenbefreiung
-§ 17. (1) Das bisher im Eigentum des Bundes gestandene, dem Wirtschaftskörper „Österreichische Bundesbahnen'' gewidmete Vermögen einschließlich der Forderungen und Verbindlichkeiten geht im Wege der Gesamtrechtsnachfolge mit dem Inkrafttreten dieses Bundesgesetzes in das Eigentum der Gesellschaft „Österreichische Bundesbahnen'' über. Die Wertansätze für dieses Vermögen sind vom Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
-(2) Der Bund hat für eine ausreichende Kapitalausstattung der Österreichischen Bundesbahnen zu sorgen, die eine Geschäftsführung auf gesunder finanzieller Basis ermöglicht.
-(3) Die Beteiligungen des Bundes an der Österreichischen Verkehrskreditbank Aktiengesellschaft;
-„KÖB'' Kraftwagenbetrieb der Österreichischen Bundesbahnen Gesellschaft mbH.;
-ÖKOMBI - Österreichische Gesellschaft für den kombinierten Verkehr Gesellschaft mbH.;
-ÖKOMBI - Österreichische Gesellschaft für den kombinierten Verkehr
-Gesellschaft mbH. Co. KG;
-Rail-Tours-Touristik Gesellschaft mbH.;
-ARE-AUSTRIA RAIL ENGINEERING Beratungsgesellschaft mbH;
-Ökombi-Waggonbetriebs-Gesellschaft mbH.;
-EUROFIMA - Europäische Gesellschaft für die Finanzierung von Eisenbahnmaterial, Basel;
-INTERCONTAINER - Internationale Gesellschaft für den Transcontainer-Verkehr, Brüssel;
-INTERFRIGO - Internationale Gesellschaft der Eisenbahnen für
-Kühltransporte, Brüssel;
-HIT RAIL B.V., Amsterdam;
-DACH Hotelzug AG, Gümligen (Schweiz);
-sind mit Inkrafttreten dieses Gesetzes der Gesellschaft Österreichische Bundesbahnen unentgeltlich zu übertragen.
-(4) Für die in den vorstehenden Absätzen geregelten Vermögensübertragungen sind keine bundesgesetzlich geregelten Abgaben zu entrichten. Diese Vermögensübertragungen gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1972 und lösen keine Vorsteuerberichtigung gemäß § 12 Abs. 10 und 11 des Umsatzsteuergesetzes 1972 aus.
+**Aufgabe**
+§ 17. (1) Aufgabe der ÖBB-Technische Services-GmbH ist insbesondere die Erbringung von Leistungen für und im Zusammenhang mit Schienenfahrzeugen.
+(2) Bei der Erfüllung ihrer Aufgaben für Zwecke des Eisenbahnbetriebes und des Eisenbahnverkehrs ist die ÖBB-Technische Services-GmbH ein Eisenbahnunternehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12078920","since":"1993-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40047984","since":"2003-12-31"} -->
 
-§ 18. Alle dem bisherigen Wirtschaftskörper „Österreichische Bundesbahnen'' eingeräumten Abgabenbefreiungen gelten in gleicher Weise für die Gesellschaft „Österreichische Bundesbahnen''. Die Gesellschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des bisherigen Wirtschaftskörpers „Österreichische Bundesbahnen'' ein.
+**Teilbetrieb Technische Services der ÖBB**
+§ 18. (1) Der Teilbetrieb Technische Services der Österreichischen Bundesbahnen ist an die ÖBB-Technische Services-GmbH im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften (Spaltung zur Aufnahme) zu übertragen. Hiezu ist ein Spaltungs- und Übernahmevertrag aufzustellen und abzuschließen, wobei der Spaltungsstichtag mit dem 31. Dezember 2004 festzulegen und die Spaltung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist.
+(2) Das Grundkapital der Österreichischen Bundesbahnen als übertragende Gesellschaft ist um den Buchwert des übertragenen Teilbetriebes Technische Services herabzusetzen; das Stammkapital der ÖBB-Technische Services-GmbH ist in einem angemessenen Verhältnis zum Buchwert des übernommenen Teilbetriebes Technische Services durch Erhöhung der Stammeinlagen der beiden Gründungsgesellschaften um den gleichen Betrag zu erhöhen, der verbleibende Wert ist in die Kapitalrücklage einzustellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12090274","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1998"} -->
+<!-- {"label":"§ 19","id":"NOR40047985","since":"2003-12-31"} -->
 
-10. Hauptstück
-Sonderbestimmungen
-§ 19. (1) Auf das Unternehmen Österreichische Bundesbahnen finden auch Anwendung:
-- 1. die dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgabenrechtlichen Begünstigungen
-- 2. die Bestimmungen der §§ 14 Abs. 2, 26 Abs. 2 und 29 Abs. 1 zweiter Satz des Eisenbahngesetzes 1957
-- 3. (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
-(2) Es gelten nicht die haushaltsrechtlichen Vorschriften des Bundes.
-(3) Das Unternehmen ist vom Handelsgericht Wien unter Angabe der Firma, des Sitzes und des Gegenstandes in das Firmenbuch einzutragen. Die Vorstandsmitglieder, Prokuristen und deren Zeichnungsbefugnis sind vom Vorstand zur Eintragung anzumelden.
-(4) Erwerbsvorgänge zwischen dem Unternehmen und dem Bund im Sinne des § 1 Grunderwerbsteuergesetz 1987 unterliegen, wenn sie auf Grund dieser Gesetzesstelle abgeschlossen werden, nicht der Grunderwerbsteuer.
-(5) Die gemäß § 6 Abs. 4 und 6 gefertigten Urkunden gelten, wenn sie unter ausdrücklicher Anführung dieser Gesetzesstelle ausgestellt werden, als öffentliche.
-(6) Die Gesellschaft sowie die Gesellschaften, die mittelbar oder unmittelbar im Mehrheitseigentum der Gesellschaft stehen, können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945 in der jeweils geltenden Fassung, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
+**5. Hauptstück**
+**ÖBB-Dienstleistungs GmbH**
+**Gründung und Errichtung**
+§ 19. Zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen hat die ÖBB-Holding AG bis spätestens 31. Mai 2004 eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital in der Höhe von 35 000 Euro, dem Firmenwortlaut “ÖBB-Dienstleistungs Gesellschaft mbH”, im Folgenden als ÖBB-Dienstleistungs GmbH bezeichnet, und dem Sitz in Wien zu gründen und zu errichten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12078923","since":"1993-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40047986","since":"2003-12-31"} -->
 
-2. Teil
-1. Hauptstück
-Übergangsbestimmungen
-1. Abschnitt
-Bildung der ersten Organe
-§ 20. (1) Die Bestellung der Mitglieder des ersten Aufsichtsrates des Unternehmens Österreichische Bundesbahnen durch den Bundesminister für öffentliche Wirtschaft und Verkehr hat binnen einer Frist von drei Monaten nach Inkrafttreten dieses Bundesgesetzes zu erfolgen.
-(2) Die erste Sitzung des ersten Aufsichtsrates wird durch den Bundesminister für öffentliche Wirtschaft und Verkehr anberaumt. In dieser Sitzung ist zunächst die Wahl des ersten Vorsitzenden und der Stellvertreter vorzunehmen. Bei der Wahl des ersten Vorsitzenden führt das an Lebensjahren älteste Mitglied des Aufsichtsrates den Vorsitz.
-(3) Bis zur Bestellung des ersten Vorstandes führt der im Amt befindliche Vorstand die Geschäfte der Österreichischen Bundesbahnen.
-(4) Anläßlich der Bestellung des ersten Vorstandes legt der Bundesminister für öffentliche Wirtschaft und Verkehr in einer Weisung die wesentlichen Grundsätze für die dem Vorstand obliegenden Verhandlungen über die Neugestaltung der Arbeitsverhältnisse für neu eintretende Bedienstete fest.
+**Aufgabe**
+§ 20. (1) Aufgabe der ÖBB-Dienstleistungs GmbH ist insbesondere
+- 1. die ÖBB-Holding AG und die Gesellschaften, an denen die ÖBB-Holding AG unmittelbar oder mittelbar beteiligt ist,
+  - a) im Personalwesen, das ist insbesondere die systemtechnische und personalwirtschaftliche Steuerung des optimalen Personaleinsatzes, die Personalentwicklung, die Aus- und Weiterbildung der Arbeitnehmer einschließlich Lehrlinge (Lehrlingsstiftung) sowie die Personaladministration (Personalservice und Bezugsliquidierung),
+und befristet auf einen Zeitraum von höchstens fünf Jahren und soweit die Aufgabenbereiche gemäß § 37 nicht direkt zugeordnet werden können,
+  - b) im Finanz- und Rechnungswesen (Grundsatzangelegenheiten),
+  - c) im Einkauf (strategische Einkaufsfunktionen), und
+  - d) in der Informatik (Funktion des Rechnungszentrums und Betreuung der IT-Arbeitsplätze)
+zu unterstützen,
+- 2. für die Beschäftigung von Arbeitnehmern, die im Wettbewerbsvergleich in den Gesellschaften nicht beschäftigbar sind, insbesondere durch Personalausgleich in den Gesellschaften, Insourcing-Projekte und Joint Ventures, in Form von Arbeitskräfteüberlassung oder einer Arbeitsstiftung zu sorgen,
+- 3. die Pensionsangelegenheiten aller ehemaliger Mitarbeiter der Österreichischen Bundesbahnen, die Anspruch auf Leistungen nach dem Bundesbahn-Pensionsgesetz haben, administrativ durchzuführen und
+- 4. die Gesellschaft in arbeits- und sozialrechtlichen Belangen (insbesondere bei Gestaltung der Vertragsgrundlagen und Betriebsvereinbarungen, Umsetzung von arbeits- und sozialrechtlichen Gesetzen und von Kollektivverträgen) unter Bewertung solcher Maßnahmen hinsichtlich des Personalaufwandes zu unterstützen.
+(2) Zur Erfüllung der Aufgaben nach Abs. 1 Z 1 lit. a und Abs. 1 Z 2 bis 4 sind die Gesellschaften, an denen die ÖBB-Holding AG unmittelbar oder mittelbar beteiligt ist, verpflichtet, mit der ÖBB-Dienstleistungs GmbH auf Basis einer entgeltlichen Vereinbarung zusammenzuarbeiten. Sie sind insbesondere
+- 1. berechtigt, Arbeitnehmer, deren Beschäftigung bei den Gesellschaften, an denen die ÖBB-Holding AG unmittelbar oder mittelbar beteiligt ist, nicht möglich ist, der ÖBB Dienstleistungs GmbH zur Übernahme des Arbeitsvertrages vorzuschlagen und
+- 2. verpflichtet, wenn sie zur Erfüllung ihrer Aufgaben Personal benötigen, vorrangig Arbeitnehmer der ÖBB-Dienstleistungs GmbH oder anderer Gesellschaften, an denen die ÖBB-Holding AG mittelbar oder unmittelbar beteiligt ist, zu beschäftigen, sei es im Wege von Arbeitskräfteüberlassung oder durch Aufnahme in ein Arbeitsverhältnis.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40031510","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40047987","since":"2003-12-31"} -->
 
-2. Abschnitt
+**Dienstleistungsteilbetriebe der ÖBB**
+§ 21. (1) Die ÖBB-Dienstleistungs GmbH übernimmt ab ihrer Gründung jene Dienstleistungsteilbetriebe der Österreichischen Bundesbahnen, die bisher mit der Erfüllung der im § 20 genannten Aufgaben befasst waren. Diese Teilbetriebe sind an die ÖBB-Dienstleistungs GmbH im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften (Spaltung zur Aufnahme) zu übertragen. Hiezu ist ein Spaltungs- und Übernahmevertrag aufzustellen und abzuschließen, wobei der Spaltungsstichtag mit dem 31. Dezember 2003 festzulegen und die Spaltung spätestens am 30. September 2004 zur Eintragung in das Firmenbuch anzumelden ist.
+(2) Das Grundkapital der Österreichischen Bundesbahnen als übertragende Gesellschaft ist um den Buchwert der übertragenen Dienstleistungsteilbetriebe herabzusetzen; das Stammkapital der ÖBB-Dienstleistungs GmbH ist in einem angemessenen Verhältnis zum Buchwert der übernommenen Dienstleistungsteilbetriebe zu erhöhen, der verbleibende Wert ist in die Kapitalrücklage einzustellen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40047988","since":"2003-12-31"} -->
+
+**Kostenersatz und Konkretisierung durch Vereinbarung**
+§ 22. Die Zusammenarbeit der im § 20 angeführten Gesellschaften und der Ersatz der daraus resultierenden Kosten ist vertraglich zu regeln.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40047989","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**6. Hauptstück**
+**ÖBB-Immobilienmanagement GmbH**
+**Gründung und Errichtung**
+§ 23. Zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen hat die Gesellschaft Österreichische Bundesbahnen bis spätestens 30. Juni 2004 eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital in der Höhe von 35 000 Euro, dem Firmenwortlaut „ÖBB-Immobilienmanagement Gesellschaft mbH“, im Folgenden als ÖBB-Immobilienmanagement GmbH bezeichnet, und dem Sitz in Wien zu gründen und zu errichten.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40047990","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Aufgabe**
+§ 24. (1) Aufgabe der ÖBB-Immobilienmanagement GmbH ist insbesondere die Verfügung über die Nutzungsrechte sowie die bestmögliche Bewirtschaftung (einschließlich der Verwaltung) und Verwertung der Liegenschaften der ÖBB-Infrastruktur Bau AG, ausgenommen jene der Schieneninfrastruktur gemäß § 10a Eisenbahngesetz 1957, die für den Eisenbahnbetrieb und den Eisenbahnverkehr benötigt werden, und jene Liegenschaften, die ein Eisenbahninfrastrukturunternehmen für die Zurverfügungstellung sonstiger Leistungen (§ 58 Eisenbahngesetz 1957) benötigt.
+(2) Die zur Erfüllung dieser Aufgabe erforderlichen Rechte sind der ÖBB-Immobilienmanagement GmbH einzuräumen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40047991","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**7. Hauptstück**
+**ÖBB-Infrastruktur Betrieb AG**
+**Gründung und Errichtung**
+§ 25. Zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen hat die ÖBB-Holding AG bis spätestens 31. Mai 2004 eine Aktiengesellschaft mit einem Grundkapital in der Höhe von 70 000 Euro, dem Firmenwortlaut „ÖBB-Infrastruktur Betrieb Aktiengesellschaft“, im Folgenden als ÖBB-Infrastruktur Betrieb AG bezeichnet, und dem Sitz in Wien zu gründen und zu errichten.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40047992","since":"2003-12-31"} -->
+
+**Aufgabe**
+§ 26. Aufgabe der ÖBB-Infrastruktur Betrieb AG ist insbesondere die eines Eisenbahninfrastrukturunternehmens, indem eine bedarfsgerechte und sichere Schieneninfrastruktur bereitgestellt, betrieben und erhalten (Wartung, Inspektion und Instandsetzung) wird; ihr obliegt auch die Betriebsplanung und der Verschub.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40047993","since":"2003-12-31"} -->
+
+**Teilbetrieb Schieneninfrastrukturbetrieb der ÖBB**
+§ 27. (1) Der Teilbetrieb Schieneninfrastrukturbetrieb der Österreichischen Bundesbahnen ist zweckentsprechend den betrieblichen Aufgaben der ÖBB-Infrastruktur Betrieb AG an die ÖBB-Infrastruktur Betrieb AG im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften (Spaltung zur Aufnahme) zu übertragen. Hiezu ist ein Spaltungs- und Übernahmevertrag aufzustellen und abzuschließen, wobei der Spaltungsstichtag mit dem 31. Dezember 2004 festzulegen und die Spaltung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist.
+(2) Das Grundkapital der Österreichischen Bundesbahnen als übertragende Gesellschaft ist um den Buchwert des übertragenen Teilbetriebes Schieneninfrastrukturbetrieb herabzusetzen; das Grundkapital der ÖBB-Infrastruktur Betrieb AG ist in einem angemessenen Verhältnis zum Buchwert des übernommenen Teilbetriebes Schieneninfrastrukturbetrieb zu erhöhen, der verbleibende Wert ist in die Kapitalrücklage einzustellen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40047994","since":"2003-12-31"} -->
+
+**Aktionär**
+§ 28. Die Aktien der ÖBB-Infrastruktur Betrieb AG sind der ÖBB-Holding AG zu 100 vH vorbehalten.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40047995","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**8. Hauptstück**
+**ÖBB-Infrastruktur Bau AG**
+**Umwandlung der Österreichischen Bundesbahnen**
+§ 29. Zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen werden die nach den im 1. bis 5. und im 7. Hauptstück angeordneten Spaltungsmaßnahmen mit dem Restvermögen ausgestatteten Österreichischen Bundesbahnen unter sinngemäßer Anwendung des Zweiten Abschnittes „Umwandlung einer Gesellschaft mit beschränkter Haftung in eine Aktiengesellschaft“ des Elften Teiles „Umwandlung“ des Aktiengesetzes 1965 in der geltenden Fassung in eine Aktiengesellschaft mit der Firma „ÖBB-Infrastruktur Bau Aktiengesellschaft“, im Folgenden als ÖBB-Infrastruktur Bau AG bezeichnet, mit dem Sitz in Wien und dem Grundkapital entsprechend dem Stammkapital der Österreichischen Bundesbahnen nach den Spaltungen, wobei das Grundkapital einen Mindestbetrag von 70 000 Euro nicht unterschreiten darf, umgewandelt. Die Umwandlung ist bis spätestens 30. September 2005 zur Eintragung in das Firmenbuch anzumelden. Der ÖBB-Infrastruktur Bau AG verbleiben insbesondere die bisherigen Teilbetriebe Planung und Engineering (Teilbereich Projekte), Kraftwerke und alle Liegenschaften, soweit sie nicht für die abgespaltenen Teilbetriebe betriebsnotwendig sind.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40047996","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Aktionär**
+§ 30. Die Aktien der ÖBB-Infrastruktur Bau AG sind der ÖBB-Holding AG zu 100 vH vorbehalten.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40047997","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+Aufgabe
+§ 31. Aufgabe der ÖBB-Infrastruktur Bau AG ist insbesondere die Planung und der Bau (einschließlich Ersatzinvestitionen, soweit sie über Wartung oder Instandsetzung hinausgehen) von Schieneninfrastruktur einschließlich von Hochleistungsstrecken, die Planung und der Bau von damit im Zusammenhang stehenden Projekten und Projektsteilen, sofern für letztere die Kostentragung durch Dritte sichergestellt ist, und die Zurverfügungstellung von Schieneninfrastruktur.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40047998","since":"2003-12-31"} -->
+
+**Verschmelzung mit der Eisenbahn-Hochleistungsstrecken-AG**
+§ 32. Die gemäß gesetzlicher Anordnung des § 7 des Hochleistungsstreckengesetzes, BGBl. Nr. 133/1989, errichtete Eisenbahn-Hochleistungsstrecken-AG wird mit Ablauf des 31. Dezember 2004 im Wege der Gesamtrechtsnachfolge mit der ÖBB-Infrastruktur Bau AG als übernehmende Gesellschaft unter sinngemäßer Anwendung des ersten Abschnittes “Verschmelzung von Aktiengesellschaften” des neunten Teiles des Aktiengesetzes 1965 “Verschmelzung” verschmolzen, wobei der Verschmelzungsstichtag mit dem 31. Dezember 2004 festzulegen und die Verschmelzung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist. Eine Gegenleistung (Gewährung von Aktien der ÖBB-Infrastruktur Bau AG) entfällt. Voraussetzung für die Verschmelzung ist ein positiver Verkehrswert des Reinvermögens der Eisenbahn-Hochleistungsstrecken-AG im Zeitpunkt der Verschmelzung.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40047999","since":"2003-12-31"} -->
+
+**Verschmelzung mit der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH**
+§ 33. Die nach der Spaltung (§ 2 des Schieneninfrastrukturfinanzierungsgesetzes) verbleibende Schieneninfrastrukturfinanzierungs-Gesellschaft mbH wird mit Ablauf des 31. Dezember 2004 im Wege der Gesamtrechtsnachfolge mit der ÖBB-Infrastruktur Bau AG als übernehmende Gesellschaft unter sinngemäßer Anwendung des zweiten Abschnittes “Verschmelzung einer Gesellschaft mit beschränkter Haftung mit einer Aktiengesellschaft” des neunten Teiles des Aktiengesetzes 1965 “Verschmelzung” verschmolzen, wobei der Verschmelzungsstichtag mit dem 31. Dezember 2004 festzulegen und die Verschmelzung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist. Eine Gegenleistung (Gewährung von Aktien der ÖBB-Infrastruktur Bau AG) entfällt. Voraussetzung für die Verschmelzung ist ein positiver Verkehrswert des Reinvermögens der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH im Zeitpunkt der Verschmelzung.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40048000","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Einbringung der Anteilsrechte an der Brenner Eisenbahn GmbH**
+§ 34. Die Anteilsrechte des Bundes an der Brenner Eisenbahn GmbH werden vom Bund mit Ablauf des 31. Dezember 2004 im Wege der Gesamtrechtsnachfolge in die ÖBB-Infrastruktur Bau Aktiengesellschaft eingebracht. Eine Gegenleistung (Gewährung von Aktien der ÖBB-Infrastruktur Bau Aktiengesellschaft) entfällt.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40048001","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+Rechtsbeziehungen zwischen der ÖBB-Infrastruktur Betrieb AG und der
+ÖBB-Infrastruktur Bau AG
+§ 35. (1) Die ÖBB-Infrastruktur Bau AG hat ihre Schieneninfrastruktur (§ 10a Eisenbahngesetz 1957) samt den Anlagen und Einrichtungen für das Bereitstellen sonstiger Leistungen als Eisenbahninfrastrukturunternehmen (§ 58 Eisenbahngesetz 1957) vertraglich (Nutzungsvertrag) der ÖBB-Infrastruktur Betrieb AG zu deren Nutzung zur Verfügung zu stellen, soweit die ÖBB-Infrastruktur Betrieb AG diese für die Erfüllung ihrer Aufgabe als Eisenbahninfrastrukturunternehmen benötigt.
+(2) Ebenso vertraglich zu regeln sind jene Leistungen, welche die ÖBB-Infrastruktur Bau AG zur Erfüllung ihrer Aufgabe bei Planungs- und Baumaßnahmen von der ÖBB-Infrastruktur Betrieb AG benötigt sowie jene Leistungen, welche die ÖBB-Infrastruktur Betrieb AG zur Erfüllung ihrer Aufgabe für eine bedarfgerechte und sichere Bereitstellung von Schieneninfrastruktur von der ÖBB-Infrastruktur Bau AG benötigt.
+(3) Für die vertraglich eingeräumte Nutzung und zu erbringenden Leistungen sind jeweils angemessene Entgelte zu vereinbaren.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40048002","since":"2003-12-31"} -->
+
+**9. Hauptstück**
+Eröffnungsbilanz, Spaltungs-, Übernahmeverträge, Umgründungsplan
+**Eröffnungsbilanz**
+§ 36. Auf der Grundlage der Bilanz zum 31. Dezember 2004 der Österreichischen Bundesbahnen ist eine Eröffnungsbilanz zum 1. Jänner 2005 zu erstellen, die der Umstrukturierung zugrunde zu legen ist. Bei der Bestimmung der handelsrechtlichen Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die bestehenden Buchwerte, Anschaffungs- oder Herstellungskosten. Der beizulegende Wert gemäß § 202 Abs. 1 HGB darf nicht überschritten werden.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40048003","since":"2003-12-31"} -->
+
+**Spaltungs- und Übernahmeverträge**
+§ 37. Bei Aufstellung der im 1. bis 5. und 7. Hauptstück angeführten Spaltungs- und Übernahmeverträge sind die bisher als Steuerungs- und Dienstleistungseinheiten der Österreichischen Bundesbahnen fungierenden und als Querschnittsfunktionen organisierten Bereiche Controlling/Rechnungswesen, Einkaufsmanagement, Facility Management, Informatik, Finanzen/Beteiligungen und Corporate Services (Kommunikation, Mitgliedschaften, Revision und Recht) oder Teile davon entsprechend ihren bisherigen Aufgaben und zweckentsprechend den neu errichteten Gesellschaften sowie der ÖBB-Infrastruktur Bau AG zuzuordnen und unter Bedachtnahme auf die Grundsätze der Wirtschaftlichkeit und Sparsamkeit bei den neu errichteten Gesellschaften sowie der ÖBB-Infrastruktur Bau AG weiterzuführen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40048004","since":"2003-12-31"} -->
+
+**Umgründungsplan**
+§ 38. Als Basis der Durchführung der Umstrukturierung der Österreichischen Bundesbahnen ist insbesondere ein Umgründungsplan zu erstellen, der alle übertragenden und übernehmenden (aufnehmenden) Gesellschaften erfasst.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40048005","since":"2003-12-31"} -->
+
+**Berichtspflicht**
+§ 39. Die ÖBB-Holding AG hat dem Bundesminister für Verkehr, Innovation und Technologie über alle, insbesondere über die im Umgründungsplan vorgesehenen Maßnahmen zur Durchführung der Umstrukturierung der Österreichischen Bundesbahnen, regelmäßig und eingehend zu berichten.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40048006","since":"2003-12-31"} -->
+
+**10. Hauptstück**
+**Sonstiges**
+**Entfall von Prüfungen**
+§ 40. Gründungs- und Umwandlungsprüfungen entfallen, nicht aber Spaltungs- und Restvermögensprüfungen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40048007","since":"2003-12-31"} -->
+
+**Rechtswirksamkeit der Umstrukturierungsmaßnahmen**
+§ 41. Die in den §§ 7, 11, 15, 18, 27 und 29 angeführten Umstrukturierungsmaßnahmen werden unabhängig von ihrer Eintragung in das Firmenbuch mit Ablauf des 31. Dezember 2004 rechtswirksam.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40048012","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Benützungsentgelte und sonstige Entgelte**
+§ 46. Die für den Zugang zur Schieneninfrastruktur festzulegenden Benützungsentgeltkategorien und Benützungsentgeltsätze und die für die Zurverfügungstellung sonstiger Leistungen festzulegenden Kategorien und Sätze sonstiger Entgelte bedürfen der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40048014","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**5. Teil**
+**Gemeinwirtschaftliche Leistungen**
+**Festlegung eines mehrjährigen Bestellrahmens**
+§ 48. Für die Bestellung von gemeinwirtschaftlichen Leistungen durch den Bundesminister für Verkehr, Innovation und Technologie nach der Verordnung (EWG) Nr. 1191/69 des Rates vom 26. Juni 1969 in der Fassung der Verordnung (EWG) Nr. 1893/91 des Rates vom 20. Juni 1991 hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen einen mehrjährigen Bestellrahmen festzulegen.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40048015","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Bericht an den Nationalrat**
+§ 49. Der Bundesminister für Verkehr, Innovation und Technologie hat alljährlich dem Nationalrat einen Bericht über die von ihm bestellten gemeinwirtschaftlichen Leistungen und die eingetretenen Veränderungen vorzulegen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40048016","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+6. Teil
+Sonderbestimmungen
+Abgabenrechtliche Begünstigungen
+§ 50. (1) Für die in diesem Bundesgesetz geregelten Gründungs-, Umgründungs-, Verschmelzungs- und Umwandlungsvorgänge und die damit im Zusammenhang stehenden Rechtsgeschäfte oder rechtsgeschäftlichen Erklärungen sind keine bundesgesetzlich geregelten Abgaben zu entrichten.
+(2) Die ÖBB-Infrastruktur Bau AG und die ÖBB-Infrastruktur Betrieb AG sind von bundesgesetzlichen Abgaben mit Ausnahme der Umsatzsteuer, von den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsabgaben befreit, soweit sich diese Abgaben und Gebühren aus der Erfüllung der jeweiligen in diesem Bundesgesetz vorgesehenen Aufgaben dieser Gesellschaften ergeben. Diese Befreiung bezieht sich auch auf sämtliche Gebühren, die aus dem Abschluss von Verträgen gemäß § 35 resultieren.
+
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR40048017","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Rechtsvertretung**
+§ 50a. Die ÖBB-Holding AG sowie Gesellschaften, die mittelbar oder unmittelbar im Mehrheitseigentum der ÖBB-Holding AG stehen, können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, in der jeweils geltenden Fassung gegen Entgelt rechtlich vertreten und beraten lassen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40048018","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+Konzessionsfreiheit
+§ 51. (1) Zum Bau und zum Betrieb von Haupt- und Nebenbahnen bedarf die ÖBB-Infrastruktur Betrieb AG keiner Konzession nach dem Eisenbahngesetz 1957.
+(2) Die ÖBB-Infrastruktur Bau AG bedarf keiner Konzession nach dem Eisenbahngesetz 1957, soweit sie in Erfüllung ihrer Aufgaben (§ 31) tätig ist. Für die Planung und den Bau neuer Schieneninfrastrukturvorhaben kommen ihr die Rechte und Pflichten eines Eisenbahnunternehmens zu.
+
+## § 51a
+<!-- {"label":"§ 51a","id":"NOR40048019","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Anwendung von Vergabevorschriften**
+§ 51a. (1) Bei der Vergabe jener Leistungen, welche die ÖBB-Infrastruktur Bau AG zur Erfüllung ihrer Aufgabe bei Planungs- und Baumaßnahmen von der ÖBB-Infrastruktur Betrieb AG benötigt, sowie für jene Leistungen, welche die ÖBB-Infrastruktur Betrieb AG zur Erfüllung ihrer Aufgabe für eine bedarfsgerechte und sichere Bereitstellung von Schieneninfrastruktur von der ÖBB-Infrastruktur Bau AG benötigt, ist das Bundesvergabegesetz 2002, BGBl. I Nr. 99/2002, nicht anzuwenden.
+(2) Die Gesellschaften haben das ausschließliche Recht zur Erbringung der Leistungen gemäß Abs. 1.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR40048020","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+7. Teil
+Bedienstete, Ruhe- und Versorgungsgenussempfänger
 Übernahme der Bediensteten und der Ruhe- und
-Versorgungsgenußempfänger
-§ 21. (1) Das Unternehmen Österreichische Bundesbahnen setzt die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort. Der Bund hat wie ein Ausfallsbürge (§ 1356 ABGB) jedem aktiven Bediensteten, der sich zum Stichtag 31. Dezember 1992 in einem Dienstverhältnis zum Bund/Wirtschaftskörper Österreichische Bundesbahnen befunden hat, für die Befriedigung seiner aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen erwachsenden Forderungen bis zu dem im nachfolgenden Satz festgelegten Betrag zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich zum Stichtag 31. Dezember 1992 aus dem für den aktiven Bediensteten maßgeblich gewesenen Besoldungsverhältnis unter Berücksichtigung seiner Verwendung zu diesem Zeitpunkt zuzüglich der in diesem Besoldungsverhältnis vorgesehenen regelmäßigen Vorrückungen ergibt. Diese Haftung gilt für jene Bediensteten, die in ein Arbeitsverhältnis zu den Österreichischen Bundesbahnen nach den Rechtsgrundlagen für neu eintretende Bedienstete übergetreten sind, nur für die bis zum Zeitpunkt dieses Übertrittes entstandenen Forderungen aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen.
-(2) Der Bund trägt den Pensionsaufwand für die Ruhe- und Versorgungsgenußempfänger der Österreichischen Bundesbahnen in jenem Ausmaß, das auf Grund der Umsetzung der Maßnahmen gemäß Abs. 6 nachvollziehbar ist.
-(3) Die Österreichischen Bundesbahnen haben an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt 26% des Aufwandes an Aktivbezügen für Bundesbahnbeamte und erhöht sich ab 1. Jänner 2003 jährlich um 0,13 Prozentpunkte bis zu einem Betrag in Höhe von 30% des Aufwandes an Aktivbezügen für Bundesbahnbeamte.
-(3a) Der aktive Beamte hat
+Versorgungsgenussempfänger
+§ 52. (1) Das Unternehmen Österreichische Bundesbahnen und mit Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge die ÖBB-Holding AG und die im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften sowie deren Rechtsnachfolger setzen die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort. Der Bund hat wie ein Ausfallsbürge (§ 1356 ABGB) jedem aktiven Bediensteten, der sich zum Stichtag 31. Dezember 1992 in einem Dienstverhältnis zum Bund/Wirtschaftskörper Österreichische Bundesbahnen befunden hat, für die Befriedigung seiner aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen und mit Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge für die Befriedigung seiner aus dem Dienstverhältnis zur ÖBB-Holding AG und den im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften erwachsenden Forderungen bis zu dem im nachfolgenden Satz festgelegten Betrag zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich zum Stichtag 31. Dezember 1992 aus dem für den aktiven Bediensteten maßgeblich gewesenen Besoldungsverhältnis unter Berücksichtigung seiner Verwendung zu diesem Zeitpunkt zuzüglich der in diesem Besoldungsverhältnis vorgesehenen regelmäßigen Vorrückungen ergibt. Diese Haftung gilt für jene Bediensteten, die in ein Arbeitsverhältnis zu den Österreichischen Bundesbahnen nach den Rechtsgrundlagen für neu eintretende Bedienstete übergetreten sind, nur für die bis zum Zeitpunkt dieses Übertrittes entstandenen Forderungen aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen.
+(2) Der Bund trägt den Pensionsaufwand für die in den Anwendungsbereich des Bundesbahn-Pensionsgesetzes fallenden Personen (Ruhe- und Versorgungsgenussempfänger) in jenem Ausmaß, das auf Grund der Umsetzung der Maßnahmen gemäß Abs. 6 nachvollziehbar ist.
+(3) Alle Gesellschaften, die Mitarbeiter beschäftigen, für die der Bund gemäß Abs. 2 den Pensionsaufwand zu tragen hat, haben an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt im Jahr 2003 26,13% und im Jahr 2004 26,26% des Aufwandes an Aktivbezügen der jeweiligen Gesellschaft für jene Personen, für die der Bund den Pensionsaufwand gemäß Abs. 2 zu tragen hat, und ab dem 1. Jänner 2005 entspricht dieser Betrag dem im ASVG vorgesehenen Dienstgeber-Beitrag zur Pensionsversicherung.
+(3a) Der in den Anwendungsbereich des Bundesbahn-Pensionsgesetzes fallende Mitarbeiter hat
 - 1. einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung und
 - 2. einen monatlichen Pensionssicherungsbeitrag sowie einen Pensionssicherungsbeitrag von jeder Sonderzahlung
 zu entrichten, es sei denn, dass er auf die Pensionsversorgung verzichtet hat. Für die nicht ruhegenussfähige Zeit einer Beurlaubung gegen Karenz der Gebühren sind keine Pensionsbeiträge zu leisten.
-(3b) Die Bemessungsgrundlage für den Pensionsbeitrag und den Pensionssicherungsbeitrag bilden das Gehalt, der der jeweiligen besoldungsrechtlichen Stellung des Beamten entsprechende Nebengebührendurchschnittssatz und die ruhegenussfähigen Zulagen. Die Bemessungsgrundlage für den Pensionsbeitrag und den Pensionssicherungsbeitrag von der Sonderzahlung bildet der dem Gehalt und den ruhegenussfähigen beitragspflichtigen Zulagen entsprechende Teil der Sonderzahlung. Der Pensionsbeitrag beträgt 10,25%, der Pensionssicherungsbeitrag 4,8%.
-(3c) Der Ruhegenussempfänger hat von den monatlich wiederkehrenden Geldleistungen, die ihm nach dem Bundesbahn-Pensionsgesetz (BB-PG), BGBl. I Nr. 86/2001, gebühren oder gewährt werden, einen Pensionssicherungsbeitrag von 4,05%, ab 1. Jänner 2001 von 4,3%, ab 1. Jänner 2002 von 4,55% und ab 1. Jänner 2003 von 4,8% zu leisten.
-(4) Der Versorgungsgenussempfänger hat von den monatlich wiederkehrenden Geldleistungen, die ihm nach dem BB-PG gebühren oder gewährt werden, einen Pensionssicherungsbeitrag von 0,8% zu leisten.
+(3b) Die Bemessungsgrundlage für den Pensionsbeitrag und den Pensionssicherungsbeitrag bilden das Gehalt, der der jeweiligen besoldungsrechtlichen Stellung des Mitarbeiters entsprechende Nebengebührendurchschnittssatz und die ruhegenussfähigen Zulagen. Die Bemessungsgrundlage für den Pensionsbeitrag und den Pensionssicherungsbeitrag von der Sonderzahlung bildet der dem Gehalt und den ruhegenussfähigen beitragspflichtigen Zulagen entsprechende Teil der Sonderzahlung. Der Pensionsbeitrag beträgt 10,25%, der Pensionssicherungsbeitrag 4,8%.
+(3c) Der Ruhegenussempfänger hat von den monatlich wiederkehrenden Geldleistungen, die ihm nach dem Bundesbahn-Pensionsgesetz (BB-PG), BGBl. I Nr. 86/2001, gebühren oder gewährt werden, einen Pensionssicherungsbeitrag von 4,05%, ab 1. Jänner 2001 von 4,3%, ab 1. Jänner 2002 von 4,55%, ab 1. Jänner 2003 von 4,8% und ab 1. Jänner 2004 von 5,8% zu leisten.
+(4) Der Versorgungsgenussempfänger hat von den monatlich wiederkehrenden Geldleistungen, die ihm nach dem BB-PG gebühren oder gewährt werden, einen Pensionssicherungsbeitrag von 1,8% zu leisten.
 (4a) Die Haushaltszulage und die Zulage nach § 23 Abs. 3 BB-PG bleiben für die Bemessung von Pensionsbeiträgen und Pensionssicherungsbeiträgen außer Betracht.
-(4b) Die Pensionsbeiträge verbleiben beim Unternehmen Österreichische Bundesbahnen, die Pensionssicherungsbeiträge sind an den Bund abzuführen. Rechtmäßig entrichtete Pensionsbeiträge und Pensionssicherungsbeiträge sind nicht zurückzuzahlen.
+(4b) Bis 31. Dezember 2004 verbleiben Pensionsbeiträge bei den im Abs. 3 angeführten Gesellschaften. Die Pensionssicherungsbeiträge sind bis 31. Dezember 2004 an den Bund abzuführen. Ab 1. Jänner 2005 sind die Pensionsbeiträge und die Pensionssicherungsbeiträge gemäß Abs. 3b an den Bund abzuführen. Rechtmäßig entrichtete Pensionsbeiträge und Pensionssicherungsbeiträge sind nicht zurückzuzahlen.
 (5) Der Pensionssicherungsbeitrag vermindert sich wie folgt:
-- 1. Der Pensionssicherungsbeitrag vermindert sich für aktive Bundesbahnbeamte, die gemäß § 2 BB-PG auf ihr Ansuchen frühestens nach dem 31. Dezember 2019 in den Ruhestand versetzt werden können, ab 1. Jänner 2000 um 1,5 Prozentpunkte.
+- 1. Der Pensionssicherungsbeitrag vermindert sich für aktive Bundesbahnbeamte, die auf ihr Ansuchen gemäß § 2 Abs. 1 Z 3 in der am 31. Dezember 2003 geltenden Fassung frühestens mit Ablauf des 30. Juni 2021 in den dauernden Ruhestand zu versetzen gewesen wären, ab 1. Jänner 2000 um
+1,5 Prozentpunkte.
 - 2. Der Pensionssicherungsbeitrag vermindert sich für Ruhegenüsse,
   - a) die erstmals ab dem 1. Jänner 2003 gebühren, um 0,13 Prozentpunkte,
   - b) die erstmals ab dem 1. Jänner 2004 gebühren, um 0,26 Prozentpunkte,
@@ -288,54 +422,57 @@ zu entrichten, es sei denn, dass er auf die Pensionsversorgung verzichtet hat. F
   - n) die erstmals ab dem 1. Jänner 2016 gebühren, um 0,70 Prozentpunkte,
   - o) die erstmals ab dem 1. Jänner 2017 gebühren, um 0,75 Prozentpunkte.
 Von Versorgungsgenüssen, die erstmals ab dem 1. Jänner 2018 gebühren, ist kein Pensionssicherungsbeitrag zu leisten.
-- 4. Für Bundesbahnbeamte vermindert sich der Pensionssicherungsbeitrag für jedes angefangene Dienstjahr ab dem 19. Monat nach dem Zeitpunkt des Erreichens der Anwartschaft auf Ruhegenuss in der Höhe der vollen Ruhegenussbemessungsgrundlage um 0,2 Prozentpunkte. Diese Beamten entrichten auch nach der Ruhestandsversetzung einen verminderten Pensionssicherungsbeitrag. Die Verminderung beträgt 0,2 Prozentpunkte für jedes volle Dienstjahr, das der Beamte über das Erreichen des Zeitpunktes gemäß § 2 Abs. 1 Z 3 BB-PG in Verbindung mit § 54a BB-PG hinaus im Aktivstand verbracht hat. An die Stelle des im ersten Satz angeführten 19. Monats tritt für Beamte, die den Anspruch auf vollen Ruhegenuss (§ 8 Abs. 3 BB-PG) im Zeitraum
-vom 1. Oktober 2000 bis zum 31. Dezember 2000 erreichen, der 3. Monat,
-vom 1. Jänner 2001 bis zum 31. März 2001 erreichen, der 5. Monat,
-vom 1. April 2001 bis zum 30. Juni 2001 erreichen, der 7. Monat,
-vom 1. Juli 2001 bis zum 30. September 2001 erreichen, der 9. Monat,
-vom 1. Oktober 2001 bis zum 31. Dezember 2001 erreichen, der 11. Monat,
-vom 1. Jänner 2002 bis zum 31. März 2002 erreichen, der 13. Monat,
-vom 1. April 2002 bis zum 30. Juni 2002 erreichen, der 15. Monat,
-vom 1. Juli 2002 bis zum 30. September 2002 erreichen, der 17. Monat.
+- 4. Für Bundesbahnbeamte vermindert sich der Pensionssicherungsbeitrag für jedes angefangene Dienstjahr ab dem frühestmöglichen Zeitpunkt der Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 um 0,2 Prozentpunkte. Diese Beamten entrichten auch nach der Ruhestandsversetzung einen verminderten Pensionssicherungsbeitrag. Die Verminderung beträgt 0,2 Prozentpunkte für jedes volle Dienstjahr, das der Beamte über das Erreichen des Zeitpunktes gemäß § 2 Abs. 1 Z 1 oder 3 BB-PG in Verbindung mit § 54a BB-PG hinaus im Aktivstand verbracht hat. Sie gilt auch für die Hinterbliebenen der betreffenden Beamten.
 (6) Durch die Vereinbarung vom 9. Dezember 1997 zwischen dem Vorstand der Österreichischen Bundesbahnen und der betrieblichen Interessenvertretung über eine Änderung der Bundesbahn-Pensionsordnung wurde auf privatvertraglicher Basis unter Bedachtnahme auf die Abs. 3, Abs. 4 und Abs. 5 das bisherige Pensionssystem der Bediensteten der Österreichischen Bundesbahnen wie folgt verändert:
 - 1. Einführung eines Durchrechnungszeitraumes bei der Berechnung der Pension und prozentuelle Begrenzung des Durchrechnungsverlustes während des Übergangszeitraumes analog dem 1. Budgetbegleitgesetz,
 - 2. Anpassung der Pensionen nach dem Anpassungssystem des ASVG,
 - 3. Einführung von Teilpensionsregelungen, wenn Pension und Erwerbseinkommen den Betrag von 872 Euro überschreiten,
 - 4. Annäherung des Berechnungssystems der Nebengebühren bei der Pension an jenes der Bundesbeamten durch schrittweise Anhebung des pauschalierten Nebengebührendurchschnittssatzes von 10% auf 15% und schrittweiser Anhebung der fixen Obergrenze um 25%.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR12078926","since":"1993-01-01"} -->
+## § 53
+<!-- {"label":"§ 53","id":"NOR40048021","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-3. Abschnitt
-Dienst-, Besoldungs- und Pensionsrecht
-§ 22. (1) Bis zu ihrer Neuregelung bleiben durch dieses Bundesgesetz die Bestimmungen über das Dienst-, Besoldungs- und Pensionsverhältnis unberührt.
+**Dienst-, Besoldungs- und Pensionsrecht**
+§ 53. (1) Bis zu ihrer Neuregelung bleiben durch dieses Bundesgesetz die Bestimmungen über das Dienst-, Besoldungs- und Pensionsverhältnis unberührt.
 (2) Der Vorstand hat die notwendigen Verhandlungen zur Erarbeitung neuer Rechtsgrundlagen für nach dem Inkrafttreten dieser neuen Rechtsgrundlagen in ein Arbeitsverhältnis zu den Österreichischen Bundesbahnen eintretende Bedienstete zu führen und längstens bis 31. Dezember 1994 abzuschließen. Das Arbeitsverhältnis für längstens ab 1. Jänner 1995 neu eintretende Bedienstete beruht auf einem privatrechtlichen Vertrag unter Berücksichtigung der Besonderheiten des Eisenbahnbetriebes.
 (3) Kommt eine Vereinbarung über das Arbeitsverhältnis für neu eintretende Bedienstete (Dienst-, Besoldungs-, Pensions- und Personalvertretungsrecht) zwischen dem Vorstand der Österreichischen Bundesbahnen und der betrieblichen Arbeitnehmervertretung bis zum 31. Dezember 1994 nicht zustande, ist auf verfassungsmäßigem Wege eine Regelung der Angelegenheit durch ein Bundesgesetz herbeizuführen.
 (4) Die nach den im Abs. 1 genannten Bestimmungen in ein Dienstverhältnis zu den Österreichischen Bundesbahnen aufgenommenen Bediensteten haben, wenn sie innerhalb eines Jahres nach dem Inkrafttreten der in Abs. 2 genannten neuen Rechtsgrundlagen ihre Bereitschaft zum Ausscheiden aus dem Dienstverhältnis nach den im Abs. 1 genannten Rechtsgrundlagen erklären, Anspruch auf gleichzeitige Aufnahme in ein Arbeitsverhältnis zu den Österreichischen Bundesbahnen nach den Rechtsgrundlagen für neu eintretende Bedienstete.
-(5) Der Anwendungsbereich von Rechtsvorschriften des Bundes, in ihrer jeweils geltenden Fassung, die auf Regelungsinhalte gemäß Abs. 1 und die diesen Regelungsinhalten bis zum 31. Dezember 1992 zugrunde liegenden Rechtsverhältnisse abstellen, bleibt unberührt.
+(5) Der Anwendungsbereich von arbeitsvertragsrechtlichen Rechtsvorschriften des Bundes, in ihrer jeweils geltenden Fassung, die auf dienst- und besoldungsrechtliche Regelungsinhalte des ÖBB-Dienstrechts und die diesen Regelungsinhalten bis zum 31. Dezember 2003 zugrunde liegenden Rechtsverhältnisse abstellen, bleibt für Arbeitsverhältnisse zu den ÖBB, deren vertraglich vereinbarter Beginn vor dem 1. Jänner 2004 liegt und die auf einem privatrechtlichen Vertrag beruhen, unberührt, auch wenn sie infolge eines Betriebsüberganges nach dem 31. Dezember 2003 auf ein anderes Unternehmen (Erwerber) übergehen.
 
-## § 23
-<!-- {"label":"§ 23","id":"NOR12078927","since":"1993-01-01"} -->
+## § 54
+<!-- {"label":"§ 54","id":"NOR40048022","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-2. Hauptstück
-Aufhebung von Verordnungen
-§ 23. Die auf Grund des § 2 Abs. 4 des Bundesbahngesetzes, BGBl. Nr. 137/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 151/1984, erlassenen Verordnungen treten mit Ablauf des 31. Dezember 1993 außer Kraft, wobei auch die Regelungen der Tarifverordnung 1992, BGBl. Nr. 671/1991, bis zu diesem Zeitpunkt weitergelten und die voraussichtlichen Einnahmenausfälle im Bundesvoranschlag für das Jahr 1993 enthalten sind.
+**8. Teil**
+**Schlussbestimmungen**
+**Übergangsbestimmungen**
+§54. (1) Bis zur Umstrukturierung der Österreichischen Bundesbahnen sind auf diese die Bestimmungen auch dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 mit der Maßgabe anzuwenden, dass im §2 Abs.5 die Wortfolge “und Zuweisungsstelle” nicht mehr anzuwenden ist, im §2 der Abs.6 nicht mehr anzuwenden ist und die §§3, 21 und 22 nicht mehr anzuwenden sind.
+(2) Der die Jahre 2005 bis 2010 umfassende Rahmenplan ist erstmals spätestens mit Ablauf des 30.Juni 2004 dem Bundesminister für Verkehr, Innovation und Technologie vorzulegen, wobei vorher das Einvernehmen mit der Eisenbahn-Hochleistungsstrecken-AG und der Brenner Eisenbahn GmbH herzustellen ist.
+(3) Die Schieneninfrastrukturvorhaben im Sinne des §43, die den Österreichischen Bundesbahnen durch Verordnungen des Bundesministers für Verkehr, Innovation und Technologie zur Planung, zur Planung und Durchführung oder zur Durchführung übertragen worden sind und diese Planung, Planung und Durchführung oder Durchführung nicht bis spätestens 31.Dezember 2004 abgeschlossen sein werden, können bis spätestens mit Ablauf des 30.Juni 2004 in den die Jahre 2005 bis 2010 umfassenden Rahmenplan (§43) aufgenommen werden. Für die Aufnahme solcher Schieneninfrastrukturvorhaben in den Rahmenplan ist §43 Abs.1 vierter Satz insoweit nicht anzuwenden, als die darin angeführten Unterlagen bereits bei Erlassung der vorangeführten Verordnungen als Entscheidungsgrundlage maßgeblich waren.
+(4) Der die Jahre 2005 bis 2010 umfassende Geschäftsplan (§42) ist erstmals spätestens mit Ablauf des 30.Juni 2004 zu erstellen.
+(5) Ein Vertrag gemäß §42 Abs.2 ist erstmals rechtzeitig vor dem 1.Jänner 2005 abzuschließen.
+(6) Den Österreichischen Bundesbahnen erteilte Verkehrsgenehmigungen nach dem Eisenbahngesetz1957 gelten nach Wirksamwerden der Umstrukturierung der Österreichischen Bundesbahnen
+- 1. als der ÖBB-Personenverkehr AG, eingeschränkt auf die Erbringung von Eisenbahnverkehrsleistungen im Personenverkehr,
+- 2. als der Rail Cargo Austria AG, eingeschränkt auf die Erbringung von Eisenbahnverkehrsleistungen im Güterverkehr, und
+- 3. als der ÖBB-Traktion GmbH, eingeschränkt auf die Erbringung von Traktionsleistungen im Personen- und Güterverkehr,
+erteilt.
+(7) Mit Ausnahme der im Abs.6 angeführten Verkehrsgenehmigungen gehen sämtliche mit Bescheid erteilten Genehmigungen, Bewilligungen, Berechtigungen, Befähigungen, Konzessionen usw. der Österreichischen Bundesbahnen, die auf Grund bundesgesetzlicher Regelungen nicht auf die im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften im Wege der Rechtsnachfolge übergehen können oder übertragbar sind, abweichend von diesen bundesgesetzlichen Regelungen nach der Umstrukturierung der Österreichischen Bundesbahnen auf diejenigen im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften über, deren übertragenen Teilbetrieb diese Genehmigungen, Bewilligungen, Berechtigungen, Befähigungen, Konzessionen usw. zuzurechnen sind. Soweit diese Gesellschaft jedoch die zur Wahrnehmung ihrer Aufgaben erforderlichen Befähigungen, Berechtigungen, Konzessionen, Bewilligungen und Nachweise nach anderen bundesgesetzlichen Vorschriften nicht besitzen oder diese Befähigungen, Berechtigungen, Konzessionen, Bewilligungen und Nachweise nach anderen bundesgesetzlichen Vorschriften fehlen, sind diese von der jeweiligen Gesellschaft innerhalb von 18 Monaten nach Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge einzuholen; dies gilt insbesondere für fehlende Gewerbeberechtigungen und Genehmigungen von Betriebsanlagen.
+(8) Bis zum Zeitpunkt der Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge anhängige Verwaltungsverfahren, bei denen auf Grund bundesgesetzlicher Regelungen kein Eintritt der im 2. und im 3. Teil angeführten Gesellschaften in die verfahrensrechtliche Stellung erfolgt, treten abweichend von diesen bundesgesetzlichen Regelungen mit Wirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge diejenigen vorangeführten Gesellschaften in die verfahrensrechtliche Stellung ein, deren übertragenen Teilbetrieb diese Verfahrensstellung zuzurechnen ist.
+(9) Verweise in sonstigen Rechtsvorschriften des Bundes auf die Bestimmungen der §§21 und 22 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 gelten als Verweise auf §§52 und 53 dieses Bundesgesetzes. Verweise in sonstigen Rechtsvorschriften des Bundes auf die Bestimmungen des §3 in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 gelten als Verweis auf §§48 und 49 dieses Bundesgesetzes.
+(10) Der Bundesminister für Finanzen wird ermächtigt, auf Forderungen inklusive der dazugehörigen Währungstauschverträge gegen die Österreichischen Bundesbahnen in Höhe von bis zu 2,9 MilliardenEuro zu verzichten.
+(11) Insoweit die Bestellung der ersten Mitglieder der Vorstände oder Geschäftsführungen der ÖBB-Holding AG und deren umzuwandelnden oder zu gründenden Tochter- und Enkelgesellschaften aus dem Personenkreis der Mitglieder des Vorstandes bzw. der Geschäftsführung sowie der Leiter der Geschäftsbereiche der von den im Art.1 dieses Bundesgesetzes angeordneten Umstrukturierungsmaßnahmen betroffenen Gesellschaften erfolgt, ist für diese Bestellungen das Stellenbesetzungsgesetz, BGBl.I Nr.26/1998, in der jeweils geltenden Fassung mit der Maßgabe anzuwenden, dass eine Ausschreibung der erstmals zu besetzenden Funktion nicht erforderlich ist.
+(12) Bei der Bestellung von Mitgliedern der Vorstände oder Geschäftsführern der ÖBB-Holding AG sowie deren umzuwandelnden oder zu gründenden Tochter- und Enkelgesellschaften ist jedoch eine Ausschreibung nach dem Stellenbesetzungsgesetz jedenfalls erforderlich, wenn die Bestellung nicht aus dem im Abs.11 genannten Personenkreis erfolgt.
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR12087690","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+## § 55
+<!-- {"label":"§ 55","id":"NOR40048023","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-3. Teil
 Vollziehung
-§ 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
-§ 1 Abs. 2 Satz 2 und § 19 Abs. 3 und 5 der Bundesminister für
-öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich § 2 Abs. 2, 4 und 6, § 3 Abs. 1 sowie § 17 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 18, § 19 Abs. 1 Z 1 und 3, § 19 Abs. 2 und 4 und § 21 Abs. 1 zweiter bis vierter Satz der Bundesminister für Finanzen, hinsichtlich § 21 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich der übrigen Bestimmungen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
+§ 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 2, § 43 und § 47 Abs. 1 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50, § 50a, § 52 Abs. 1 zweiter bis vierter Satz und § 54 Abs. 10 der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40043217","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+## § 56
+<!-- {"label":"§ 56","id":"NOR40048024","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-**4. Teil**
 **Inkrafttreten**
-§ 25. (1) Dieses Bundesgesetz tritt hinsichtlich der §§ 1, 4 bis 12, 14, 15, 18, 19 Abs. 1 und Abs. 3 bis 6, 20, 21 Abs. 1, 22 sowie 23 mit 1. Jänner 1993, hinsichtlich der §§ 2, 3, 13, 16, 17, 19 Abs. 2 sowie 21 Abs. 2 und 3 mit 1. Jänner 1994 in Kraft.
+§ 56. (1) Dieses Bundesgesetz tritt hinsichtlich der §§ 1, 4 bis 12, 14, 15, 18, 19 Abs. 1 und Abs. 3 bis 6, 20, 21 Abs. 1, 22 sowie 23 mit 1. Jänner 1993, hinsichtlich der §§ 2, 3, 13, 16, 17, 19 Abs. 2 sowie 21 Abs. 2 und 3 mit 1. Jänner 1994 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes nach Maßgabe des Abs. 1 tritt das Bundesbahngesetz, BGBl. Nr. 137/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 151/1984, außer Kraft.
 (3) § 21 Abs. 1 und § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 182/1996 treten mit 1. April 1996 in Kraft.
 (3) Die §§ 2 Abs. 2 und 4, 15 Abs. 1, 21 Abs. 3 sowie § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996 in Kraft.
@@ -347,3 +484,4 @@ Vollziehung
 (9) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
 - 1. § 2 Abs. 8 am Tage nach der Kundmachung dieses Bundesgesetzes,
 - 2. § 21 Abs. 3c und 4 und Abs. 5 Z 1 und 4 mit 1. Jänner 2004.
+(10) § 42 bis § 45 samt Überschriften und § 47 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 treten mit 1. Jänner 2005 in Kraft. Die Verordnungen des Bundesministers für Verkehr, Innovation und Technologie, mit denen den Österreichischen Bundesbahnen Schieneninfrastrukturvorhaben zur Planung, zur Planung und Durchführung oder zur Durchführung übertragen worden sind, treten mit Ablauf des 31. Dezember 2004 außer Kraft.
