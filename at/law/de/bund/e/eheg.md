@@ -105,6 +105,12 @@ Klagebefugnis
 (2) In allen übrigen Fällen der Nichtigkeit kann der Staatsanwalt und jeder der Ehegatten, im Falle des §24 auch der Ehegatte der früheren Ehe die Nichtigkeitsklage erheben. Ist die Ehe aufgelöst, so kann nur der Staatsanwalt die Nichtigkeitsklage erheben.
 (3) Sind beide Ehegatten verstorben, so kann eine Nichtigkeitsklage nicht mehr erhoben werden.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12024751","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+
+**III. Folgen der Nichtigkeit**
+§ 29. (Anm.: aufgehoben durch Art. II Z 3 BGBl. Nr. 403/1977.)
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12024755","since":"1938-08-01"} -->
 
@@ -629,3 +635,11 @@ Die folgenden Bestimmungen gelten sinngemäß auch für den geschiedenen Ehemann
 § 1. (1) Dieses Bundesgesetz tritt, soweit nicht der Abs. 2 etwas anderes bestimmt, mit dem 1. Jänner 1976 in Kraft.
 (2) Der Abs. 1 des § 93 des allgemeinen bürgerlichen Gesetzbuchs in der Fassung des Art. I und der Abs. 3 des § 93, soweit er sich auf den Abs. 1 bezieht, sowie der Art. II treten mit dem 1. Jänner 1977 in Kraft.
 (3) Bei den Ehen, die zwischen dem 1. Jänner und dem 31. Dezember 1976 geschlossen werden, erwirbt die Frau wie bisher den Familiennamen des Mannes.
+
+## Art. 18 § 2
+<!-- {"label":"Art. 18 § 2","id":"NOR12160195","since":"1978-01-01"} -->
+
+**Artikel XVIII**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 403/1977, zu den §§ 23 und 29, dRGBl. I S 807/1938)**
+§ 2. Ist ein Kind vor dem Inkrafttreten dieses Bundesgesetzes geboren und die Ehe, aus der es stammt, nach den §§ 23 und 29 des Ehegesetzes für nichtig erklärt oder die Unehelichkeit des Kindes festgestellt worden, so ist seine Unehelichkeit nach den bisherigen Gesetzen zu beurteilen.
