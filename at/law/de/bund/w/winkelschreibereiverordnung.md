@@ -25,3 +25,9 @@ Als Winkelschreiber ist anzusehen:
 
 **§. 2.**
 Die Untersuchung und Bestrafung der Winkelschreiberei steht, wenn sich in derselben nicht eine nach dem allgemeinen Strafgesetze strafbare Handlung darstellt, jenem Gerichte zu, bei welchem der Winkelschreiber unmittelbar oder mittelbar eingeschritten, oder bei welchem eine von demselben verfaßte Rechtsurkunde oder Eingabe überreicht worden ist. Dies gilt auch von den Oberlandesgerichten und dem obersten Gerichtshofe rücksichtlich der bei denselben vorkommenden Fälle, soferne dieselben nicht für zweckmäßiger erachten, ein Gericht erster Instanz mit der Untersuchung und Entscheidung zu beauftragen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12057984","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 5.**
+Gegen Rechtsanwälte und Notare, welche gerichtliche Eingaben, die von Winkelschreibern für dritte Personen verfaßt werden, mit ihrer Unterschrift versehen oder auf was immer für eine andere Art die Winkelschreiberei begünstigen, ist im Disciplinarwege vorzugehen.
