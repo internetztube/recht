@@ -397,15 +397,11 @@ Auszahlung
 keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12096242","since":"1969-03-01","amended_by":"BGBl. Nr. 281/1971"} -->
+<!-- {"label":"§ 19","id":"NOR12117466","since":"1998-06-17","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 **Vorrückung in höhere Entlohnungsstufen**
 § 19. (1) Der Vertragsbedienstete rückt nach jeweils zwei Jahren in die nächsthöhere für ihn vorgesehene Entlohnungsstufe vor. Für die Vorrückung ist, soweit im folgenden nichts anderes bestimmt ist, der Vorrückungsstichtag maßgebend.
-(2) Bei der Berechnung des zweijährigen Zeitraumes sind die in Teilbeschäftigung verbrachten Dienstzeiten bei einer Dienstleistung von mindestens der Hälfte der Dienstleistung eines entsprechenden vollbeschäftigten Vertragsbediensteten voll, sonst zur Hälfte in Anschlag zu bringen.
-(3) Steht der Vertragsbedienstete gleichzeitig in einem anderen Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule, so ist bei der Anwendung des Abs. 2 vom Gesamtausmaß dieser Beschäftigungen auszugehen.
-(4) Wird ein vorher teilbeschäftigter Vertragsbediensteter voll beschäftigt, so sind alle dem Zeitpunkt des Beginnes der Vollbeschäftigung vorangegangenen Zeiten gemäß § 26 für die Bestimmung eines Vorrückungsstichtages heranzuziehen. Ist der auf diese Weise ermittelte Vorrückungsstichtag ungünstiger als der bisherige Vorrückungsstichtag, so bleibt für den Vertragsbediensteten der bisherige Vorrückungsstichtag gültig.
-(5) Wird ein vorher vollbeschäftigter Vertragsbediensteter teilbeschäftigt, so bleibt er in der erreichten Entlohnungsstufe. Der nächste Vorrückungstermin richtet sich nach den Abs. 1 bis 3 und 6.
-(6) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
+(2) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12113039","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -486,7 +482,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019818","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019819","since":"1998-06-17","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -1926,7 +1922,7 @@ Karenzurlaub
 (3) § 219 Abs. 5b BDG 1979 ist auf Vertragslehrer anzuwenden.
 
 ## § 72b
-<!-- {"label":"§ 72b","id":"NOR12110799","since":"1995-05-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 72b","id":"NOR12117656","since":"1998-06-17","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Übergangsbestimmungen zu § 26
 § 72b. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
@@ -1954,6 +1950,7 @@ sind, sind die Regelungen des § 26 über die Berücksichtigung sonstiger Zeiten
 - 2. als auch danach bis zum allfälligen Beginn einer anderen Verwendung nach den Abs. 5 oder 6 in jedem Schuljahr als Vertragslehrer des Entlohnungsschemas II L
 in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden ist.
 (8) Für die Anwendung des Abs. 5 ist die Tätigkeit als kirchlich bestellter Religionslehrer einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt.
+(9) Bei Dienstverhältnissen, die nach dem 16. Juni 1998 begonnen haben, ist der Vorrückungsstichtag unter Zugrundelegung des § 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 erneut zu ermitteln, wenn der Vertragsbedienstete Vordienstzeiten gemäß § 26 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 aufweist, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat. Ist der auf diese Weise ermittelte Vorrückungsstichtag für den Vertragsbediensteten günstiger als der bisher für ihn geltende Vorrückungsstichtag, tritt der günstigere Vorrückungsstichtag rückwirkend mit Beginn dieses Dienstverhältnisses an die Stelle des bisherigen Vorrückungsstichtages.
 
 ## § 72c
 <!-- {"label":"§ 72c","id":"NOR12113067","since":"1997-07-01"} -->
