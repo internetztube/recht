@@ -13,11 +13,11 @@ language_status: "official"
 # Staatsbürgerschaftsgesetz 1985
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12061348","since":"1985-07-31"} -->
+<!-- {"label":"§ 1","id":"NOR40050751","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 **ABSCHNITT I**
 **ALLGEMEINE BESTIMMUNGEN**
-§ 1. (Verfassungsbestimmung) Für die Republik Österreich besteht eine Staatsbürgerschaft. Ihre Unterteilung in eine Bundes- und eine Landesbürgerschaft entsprechend Art. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 bleibt einer besonderen bundesverfassungsgesetzlichen Regelung vorbehalten.
+§ 1. (Anm.: aufgehoben durch BGBl. Nr. 685/1988)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12061349","since":"1985-07-31"} -->
@@ -560,3 +560,11 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
   - d) des §53 Z6 der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Inneres; (BGBl. Nr.170/1983, Art.V Z1 lit.c)
   - e) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres; (BGBl. Nr.170/1983, Art.I Z46)
 - 2. soweit die Vollziehung dem Land zukommt, die Landesregierung.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160764","since":"1989-01-01"} -->
+
+Artikel III
+(zu § 1, BGBl. Nr. 311/1985)
+(1) § 1 des Staatsbürgerschaftsgesetzes 1985, BGBl. Nr. 311, ist aufgehoben.
+(2) Eine Unterteilung der Staatsbürgerschaft in eine Bundes- und eine Landesbürgerschaft unter Beibehaltung der in Art. 6 B-VG in der Fassung der Kundmachung BGBl. Nr. 1/1930 festgelegten Zielsetzungen bleibt einer besonderen bundesverfassungsrechtlichen Regelung vorbehalten.
