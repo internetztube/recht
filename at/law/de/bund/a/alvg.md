@@ -1161,7 +1161,7 @@ Kontrollmeldungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12110590","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12111401","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1185,18 +1185,19 @@ Kontrollmeldungen
 (19) § 12, § 14 Abs. 2, § 20 Abs. 2 und 5, § 21 Abs. 3, § 26 Abs. 3 und 4, § 36, § 36a, § 36b, § 36c und § 39 Abs. 3 und 5 (Anm.: von der Novellierungsanordnung war der Abs. 3 nicht betroffen) in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft und gelten für Ansprüche, deren Anfallstag nach dem 30. April 1995 liegt; wobei § 14 Abs. 2 im Zusammenhang mit § 26 erst auf Fälle anzuwenden ist, deren Anfallstag nach dem 31. Dezember 1995 liegt. Für die übrigen Fälle gelten diese Bestimmungen weiterhin in der Fassung des Bundesgesetzes BGBl. Nr. 133/1995 und der Verordnung BGBl. Nr. 977/1994. § 12, § 26 Abs. 3 und 4, § 36, § 36a, § 36b und § 36c sind jedoch ab 1. Jänner 1996 auf alle Fälle anzuwenden.
 (20) § 26 Abs. 2, § 27, § 31a, § 31b und § 32 treten mit 1. Jänner 1996 in Kraft und gelten für Ansprüche, deren Anfallstag nach dem 31. Dezember 1995 liegt. Für die übrigen Fälle gelten diese Bestimmungen weiterhin in der Fassung des Bundesgesetzes BGBl. Nr. 133/1995.
 (21) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit Inkrafttreten der jeweiligen Gesetzesbestimmungen in Kraft treten.
+(22) § 21 Abs. 4 Z 1 lit. a und b in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 tritt mit 1. Jänner 1996 in Kraft.
+(23) § 36 Abs. 3 lit. B, § 71 und § 72 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten mit 1. April 1996 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR12110591","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR12111402","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
 
 Außerkrafttreten
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
-(2) § 36 Abs. 3 lit. B sublit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit Ablauf des 31. Dezember 1997 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
-(3) § 1 Abs. 2 lit. c tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
-(4) § 65 Abs. 4 bis 11 treten mit Ablauf des 31. Dezember 1993 außer Kraft.
-(5) Artikel IV tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
-(6) § 29 Abs. 3 zweiter Satz tritt zu dem vom Bundesminister für Arbeit und Soziales durch Verordnung festgelegten Zeitpunkt, spätestens jedoch mit Ablauf des 30. Juni 1997, außer Kraft. Vom 1. Juli 1994 bis zu diesem Zeitpunkt obliegen die Aufgaben des Arbeitsamtes der jeweiligen regionalen Geschäftsstelle des Arbeitsmarktservice und die Aufgaben des Vermittlungsausschusses dem Regionalbeirat.
-(7) § 32a ist auf Neuansprüche, die ab 1. Jänner 1996 geltend gemacht werden, nicht mehr anzuwenden und tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
+(2) § 1 Abs. 2 lit. c tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
+(3) § 65 Abs. 4 bis 11 treten mit Ablauf des 31. Dezember 1993 außer Kraft.
+(4) Artikel IV tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
+(5) § 29 Abs. 3 zweiter Satz tritt zu dem vom Bundesminister für Arbeit und Soziales durch Verordnung festgelegten Zeitpunkt, spätestens jedoch mit Ablauf des 30. Juni 1997, außer Kraft. Vom 1. Juli 1994 bis zu diesem Zeitpunkt obliegen die Aufgaben des Arbeitsamtes der jeweiligen regionalen Geschäftsstelle des Arbeitsmarktservice und die Aufgaben des Vermittlungsausschusses dem Regionalbeirat.
+(6) § 32a ist auf Neuansprüche, die ab 1. Jänner 1996 geltend gemacht werden, nicht mehr anzuwenden und tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR12112259","since":"1995-05-01","amended_by":"BGBl. Nr. 600/1996"} -->
