@@ -8926,6 +8926,14 @@ Dabei sind jeweils außer Acht zu lassen:
 **Schlussbestimmung zu Art. 1 des 2. Sozialversicherungs-Änderungsgesetzes 2004, BGBl. I Nr. 78**
 § 614. § 264 Abs. 2 bis 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2004 tritt mit 1. Juli 2004 in Kraft und ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 eingetreten sind.
 
+## § 615
+<!-- {"label":"§ 615","id":"NOR40055171","since":"2004-08-10","amended_by":"BGBl. I Nr. 106/2004"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 106/2004**
+§ 615. Es treten in Kraft:
+- 1. mit 1. Juli 2004 die §§ 7 Z 3 lit. b, 14 Abs. 1 Z 11, 26 Abs. 1 Z 4 lit. f, 472 Abs. 1 Z 1 bis 3, 472 Abs. 2 Z 4 lit. b, 472a Abs. 2 vorletzter Satz in der Fassung der Z 11 und 472b Z 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2004;
+- 2. mit 1. Jänner 2005 die §§ 26 Abs. 1 Z 4 lit. d bis l, 28 Z 3 lit. a, 71 Abs. 1 erster Satz, 472 Abs. 2 Z 4 lit. a, 472 Abs. 3, 472a Abs. 2 in der Fassung der Z 12, 472a Abs. 5 sowie 474 Abs. 2 Z 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2004.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 

@@ -169,11 +169,14 @@ Behördenzuständigkeit
 Wird der Landeshauptmann ermächtigt, so ist er als erste und letzte Instanz zuständig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40051573","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40055198","since":"2004-08-10","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 § 13. (1) Die Behörde erteilt die zum Bau und Betrieb einer Eisenbahn erforderlichen Genehmigungen (§§ 14 und 51).
 (2) Die Behörde kann aus Gründen der Sicherheit zur Überwachung der Bauausführung und ordnungsgemäßen Erhaltung von Eisenbahnanlagen, eisenbahntechnischen Einrichtungen und Fahrbetriebsmitteln technische Organe entsenden. Dies gilt auch für eisenbahntechnische Einrichtungen und Fahrbetriebsmittel der Schlaf- und Speisewagenunternehmen und der Waggonleihanstalten, deren Fahrzeuge in den Wagenpark eines öffentlichen Eisenbahnunternehmens eingestellt werden.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann zu den Sitzungen der Organe eines Eisenbahninfrastrukturunternehmens, wenn in diesen Sitzungen nicht nur laufende Geschäftsfälle des Eisenbahninfrastrukturunternehmens behandelt werden, einen Staatskommissär entsenden, der über die von ihm gemachten Wahrnehmungen zu berichten hat.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann
+- 1. zu den Sitzungen der Organe eines Eisenbahninfrastrukturunternehmens, wenn in diesen Sitzungen nicht nur laufende Geschäftsfälle des Eisenbahninfrastrukturunternehmens behandelt werden oder
+- 2. zu den Sitzungen der Organe einer Gesellschaft, die mit mindestens 50 vH am Stamm-, Grund- oder Eigenkapital eines Eisenbahninfrastrukturunternehmens beteiligt ist, wenn diese Sitzungen das Eisenbahninfrastrukturunternehmen zum Gegenstand haben,
+einen Staatskommissär entsenden, der über die von ihm gemachten Wahrnehmungen zu berichten hat.
 (4) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen für die auf Grund der Behördenzuständigkeit gemäß § 12 durchzuführenden Verwaltungsverfahren durch Verordnung kostenträgerpflichtige Tatbestände und die Höhe der Kostenbeiträge festzulegen. Bei der Ermittlung der Höhe der Kostenbeiträge ist das Kostendeckungsprinzip sowie die Höhe bestehender Abgaben und Gebühren zu beachten.
 
 ## § 13a
