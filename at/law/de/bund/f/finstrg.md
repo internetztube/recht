@@ -136,7 +136,7 @@ Zurechnungsunfähigkeit.
 <!-- {"label":"Art. 1 § 16","id":"NOR40024953","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Geldstrafen.
-§ 16. Die Mindestgeldstrafe beträgt 100 S. Die Geldstrafen fließen dem Bund zu.
+§ 16. Die Mindestgeldstrafe beträgt 7,25 Euro. Die Geldstrafen fließen dem Bund zu.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR12054009","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
@@ -391,12 +391,12 @@ Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren zu er
 
 Wertzeichenvergehen.
 § 39. (1) Des Wertzeichenvergehens macht sich schuldig, wer verwendete inländische Stempelwertzeichen vorsätzlich wiederverwendet oder mit dem Vorsatz, daß sie wiederverwendet werden, sich verschafft, feilhält oder einem anderen überläßt.
-(2) Das Wertzeichenvergehen wird mit einer Geldstrafe bis zu 200.000 S geahndet. Auf Verfall der zur Wiederverwendung bestimmten Wertzeichen ist nach Maßgabe des § 17 zu erkennen; ein Wertersatz ist jedoch nicht aufzuerlegen.
+(2) Das Wertzeichenvergehen wird mit einer Geldstrafe bis zu 14 500 Euro geahndet. Auf Verfall der zur Wiederverwendung bestimmten Wertzeichen ist nach Maßgabe des § 17 zu erkennen; ein Wertersatz ist jedoch nicht aufzuerlegen.
 
 ## Art. 1 § 40
 <!-- {"label":"Art. 1 § 40","id":"NOR40024956","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
-§ 40. Wer verwendete inländische Stempelwertzeichen fahrlässig wiederverwendet, macht sich eines Finanzvergehens schuldig und wird mit einer Geldstrafe bis zu 100.000 S bestraft.
+§ 40. Wer verwendete inländische Stempelwertzeichen fahrlässig wiederverwendet, macht sich eines Finanzvergehens schuldig und wird mit einer Geldstrafe bis zu 7 250 Euro bestraft.
 
 ## Art. 1 § 41
 <!-- {"label":"Art. 1 § 41","id":"NOR12057368","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
@@ -454,7 +454,7 @@ Verletzung der Verschlußsicherheit.
 - b) Räume, Anlagen, Umschließungen oder Vorrichtungen, die durch Verschlußmittel gesichert sind, die in einem Abgaben- oder Monopolverfahren oder in einem verwaltungsbehördlichen Finanzstrafverfahren angelegt oder anerkannt wurden, so verändert, daß die Verschlußsicherheit nicht mehr gegeben ist;
 - c) Beförderungsmittel, die nach den zollrechtlichen Vorschriften zur Beförderung von Waren unter Zollverschluß zugelassen wurden, so verändert, daß die Voraussetzungen für eine solche Zulassung nicht mehr gegeben sind;
 - d) Beförderungsmittel, die mit geheimen oder schwer zu entdeckenden, zur Aufnahme von Waren geeigneten Räumen oder mit geheimen oder schwer zu entdeckenden Zugängen versehen sind, entgegen den zollrechtlichen Vorschriften verwendet.
-(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 200.000 S, bei fahrlässiger Begehung 50.000 S beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 272 StGB.
+(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 14 500 Euro, bei fahrlässiger Begehung 3 625 Euro beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 272 StGB.
 
 ## Art. 1 § 48a
 <!-- {"label":"Art. 1 § 48a","id":"NOR40024960","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
@@ -465,7 +465,7 @@ Herbeiführung unrichtiger Präferenznachweise
 - 2. bei Ausstellung eines Präferenznachweises oder einer Lieferantenerklärung oder
 - 3. in einem Nachprüfungsverfahren
 vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder unrichtige oder unvollständige Unterlagen vorlegt.
-(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 400 000 S, bei fahrlässiger Begehung 40 000 S beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 228 StGB.
+(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 29 000 Euro, bei fahrlässiger Begehung 2 900 Euro beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 228 StGB.
 
 ## Art. 1 § 49
 <!-- {"label":"Art. 1 § 49","id":"NOR12043080","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -480,7 +480,7 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 <!-- {"label":"Art. 1 § 50","id":"NOR40024963","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 § 50. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer vorsätzlich unter Verletzung der abgabenrechtlichen Offenlegungs- oder Wahrheitspflicht für die Entrichtung von Abgabenschuldigkeiten ungerechtfertigt Zahlungserleichterungen erwirkt.
-(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50.000 S geahndet.
+(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 3 625 Euro geahndet.
 
 ## Art. 1 § 51
 <!-- {"label":"Art. 1 § 51","id":"NOR40024964","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
@@ -492,14 +492,14 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 - d) eine abgaben- oder monopolrechtliche Pflicht zur Ausstellung oder Aufbewahrung von Belegen verletzt,
 - e) Maßnahmen der in den Abgaben- oder Monopolvorschriften vorgesehenen Zollaufsicht oder sonstigen amtlichen Aufsicht erschwert oder verhindert oder die Pflicht, an solchen Maßnahmen mitzuwirken, verletzt,
 - f) eine zollrechtliche Gestellungspflicht verletzt.
-(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50.000 S geahndet.
+(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 3 625 Euro geahndet.
 
 ## Art. 1 § 52
 <!-- {"label":"Art. 1 § 52","id":"NOR40024966","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Selbstverschuldete Berauschung.
 § 52. (1) Der selbstverschuldeten Berauschung macht sich schuldig, wer sich vorsätzlich oder fahrlässig durch den Genuß von Alkohol oder den Gebrauch eines anderen berauschenden Mittels in einen die Zurechnungsfähigkeit ausschließenden Rausch versetzt und im Rausch eine Handlung begeht, die ihm außer diesem Zustand als Finanzvergehen zugerechnet würde.
-(2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 20.000 S geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
+(2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 1 450 Euro geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
 <!-- {"label":"Art. 1 § 53","id":"NOR40018922","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
@@ -1131,7 +1131,7 @@ Die Öffentlichkeit ist auszuschließen:
 (4) Ist die mündliche Verhandlung nicht öffentlich oder ist die Öffentlichkeit ausgeschlossen, so haben der Beschuldigte und die Nebenbeteiligten das Recht, zur Verhandlung zwei an der Sache nicht beteiligte Personen ihres Vertrauens beizuziehen. Personen, die im Verfahren als Zeugen oder Sachverständige in Betracht kommen, dürfen als Vertrauenspersonen nicht beigezogen werden.
 (5) Sachverständige können, wenn es zur Erforschung der Wahrheit zweckdienlich erscheint, der Verhandlung schon vor Erstattung ihres Gutachtens zugezogen werden.
 (6) Der Verhandlungsleiter hat dafür zu sorgen, daß Erörterungen, die das Verfahren ohne Nutzen für die Aufklärung der Sache verzögern würden, unterbleiben. Er erteilt das Wort und kann es bei Mißbrauch entziehen; ihm obliegt die Erhaltung der Ruhe und Ordnung im Verhandlungsraum. Dabei ist er befugt, den Beschuldigten ausnahmsweise während der Vernehmung eines Mitbeschuldigten oder eines Zeugen aus dem Verhandlungssaal zu entfernen. Er muß ihn aber, sobald er ihn nach seiner Wiederzulassung über den in seiner Abwesenheit verhandelten Gegenstand vernommen hat, von allem in Kenntnis setzen, was in seiner Abwesenheit vorgebracht wurde, insbesondere von den Aussagen, die inzwischen gemacht worden sind. Der Verhandlungsleiter kann die vorübergehende oder endgültige Entfernung eines Zeugen gestatten oder anordnen.
-(7) Personen, die die mündliche Verhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Verhandlungsleiter zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung aus dem Verhandlungsraum verfügt und über sie eine Ordnungsstrafe bis zu 2 000 S verhängt werden. Wird die Ordnungsstrafe vom Vorsitzenden des Spruchsenates verhängt, ist ein Rechtsmittel nicht zulässig. Bei Entfernung eines Beschuldigten kann die Verhandlung in seiner Abwesenheit fortgesetzt werden. Bei Entfernung eines Verteidigers oder Bevollmächtigten ist dem Beschuldigten oder den Nebenbeteiligten auf Antrag eine angemessene Frist zur Bestellung eines anderen Verteidigers oder Bevollmächtigten einzuräumen.
+(7) Personen, die die mündliche Verhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Verhandlungsleiter zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung aus dem Verhandlungsraum verfügt und über sie eine Ordnungsstrafe bis zu 145 Euro verhängt werden. Wird die Ordnungsstrafe vom Vorsitzenden des Spruchsenates verhängt, ist ein Rechtsmittel nicht zulässig. Bei Entfernung eines Beschuldigten kann die Verhandlung in seiner Abwesenheit fortgesetzt werden. Bei Entfernung eines Verteidigers oder Bevollmächtigten ist dem Beschuldigten oder den Nebenbeteiligten auf Antrag eine angemessene Frist zur Bestellung eines anderen Verteidigers oder Bevollmächtigten einzuräumen.
 (8) Macht sich ein Parteienvertreter, der der Disziplinargewalt einer Standesbehörde unterliegt, des im Abs. 7 umschriebenen Verhaltens schuldig, so ist keine Ordnungsstrafe zu verhängen, sondern die Anzeige an die zuständige Standesbehörde zu erstatten. Die sonstigen im Abs. 7 vorgesehenen Maßnahmen können auch in diesen Fällen vom Verhandlungsleiter getroffen werden.
 
 ## Art. 1 § 128
@@ -1284,10 +1284,10 @@ Die Öffentlichkeit ist auszuschließen:
 ## Art. 1 § 146
 <!-- {"label":"Art. 1 § 146","id":"NOR40024970","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
-§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 20 000 S verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
+§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 1 450 Euro verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
 - a) Finanzordnungswidrigkeiten,
-- b) die Finanzvergehen nach den §§ 33 bis 37, § 44 Abs. 1 lit. b, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1 lit. b) 10 000 S nicht übersteigt;
+- b) die Finanzvergehen nach den §§ 33 bis 37, § 44 Abs. 1 lit. b, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1 lit. b) 800 Euro nicht übersteigt;
 als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag oder der verkürzte Abgabenbetrag zu gelten.
 
 ## Art. 1 § 147
@@ -1602,24 +1602,24 @@ C. Besondere Bestimmungen.
 ## Art. 1 § 185
 <!-- {"label":"Art. 1 § 185","id":"NOR40024972","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
-XI. Hauptstück.
-Kosten des Strafverfahrens und des Strafvollzuges.
-§ 185. (1) Die vom Bestraften zu ersetzenden Kosten umfassen:
-- a) einen Pauschalbetrag als Beitrag zu den Kosten des Finanzstrafverfahrens (Pauschalkostenbeitrag); dieser Beitrag ist mit 10 v. H. der verhängten Geldstrafe zu bemessen; bei Freiheitsstrafen ist der Beitrag für einen Tag Freiheitsstrafe mit 50 S zu bemessen; der Pauschalbetrag darf 5000 S nicht übersteigen;
-- b) die der Finanzstrafbehörde erwachsenen Barauslagen für Beweisaufnahmen und andere Verfahrensmaßnahmen, soweit sie nicht gemäß § 105 einem säumigen Zeugen aufzuerlegen sind; bei einer Mehrheit von Bestraften sind diese Barauslagen nach dem Verhältnis der verhängten Geldstrafen aufzuteilen;
+**XI. Hauptstück.**
+**Kosten des Strafverfahrens und des Strafvollzuges.**
+§185. (1) Die vom Bestraften zu ersetzenden Kosten umfassen:
+- a) einen Pauschalbetrag als Beitrag zu den Kosten des Finanzstrafverfahrens (Pauschalkostenbeitrag); dieser Beitrag ist mit 10v.H. der verhängten Geldstrafe zu bemessen; bei Freiheitsstrafen ist der Beitrag für einen Tag Freiheitsstrafe mit 3,63Euro zu bemessen; der Pauschalbetrag darf 363Euro nicht übersteigen;
+- b) die der Finanzstrafbehörde erwachsenen Barauslagen für Beweisaufnahmen und andere Verfahrensmaßnahmen, soweit sie nicht gemäß §105 einem säumigen Zeugen aufzuerlegen sind; bei einer Mehrheit von Bestraften sind diese Barauslagen nach dem Verhältnis der verhängten Geldstrafen aufzuteilen;
 - c) die Barauslagen für die Beförderung und Aufbewahrung von beschlagnahmten Gegenständen, für die Beförderung und Bewachung von Personen sowie die Kosten der vorläufigen Verwahrung und der Untersuchungshaft;
 - d) die Kosten des Strafvollzuges.
-Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie den Pauschalkostenbeitrag übersteigen. Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Beschuldigte der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert war.
-(2) Nebenbeteiligte, die von Feststellungen der im § 138 Abs. 2 lit. f bis h bezeichneten Art betroffen werden, haben folgende durch sie veranlaßte Kosten zu ersetzen:
-- a) die der Finanzstrafbehörde erwachsenen Barauslagen für Beweisaufnahmen und andere Verfahrensmaßnahmen, soweit sie nicht gemäß § 105 einem säumigen Zeugen aufzuerlegen sind;
+Die in lit.b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie den Pauschalkostenbeitrag übersteigen. Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Beschuldigte der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert war.
+(2) Nebenbeteiligte, die von Feststellungen der im §138 Abs.2 lit.f bis h bezeichneten Art betroffen werden, haben folgende durch sie veranlaßte Kosten zu ersetzen:
+- a) die der Finanzstrafbehörde erwachsenen Barauslagen für Beweisaufnahmen und andere Verfahrensmaßnahmen, soweit sie nicht gemäß §105 einem säumigen Zeugen aufzuerlegen sind;
 - b) Barauslagen für die Beförderung und Aufbewahrung von beschlagnahmten Gegenständen.
 Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Nebenbeteiligte der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert war.
-(3) Die im Abs. 1 lit. a bis c und im Abs. 2 bezeichneten Kosten sind, wenn möglich, in der Strafentscheidung festzusetzen. Stehen Kosten nach Abs. 1 lit. b und c und nach Abs. 2 im Zeitpunkt dieser Entscheidung noch nicht fest, so sind sie in einem gesonderten Bescheid vorzuschreiben; in einer Beschwerde gegen diesen Bescheid kann nur die ziffernmäßige Höhe des auferlegten Kostenersatzes angefochten werden.
-(4) Die in den Abs. 1 und 2 bezeichneten Kosten, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe (Ersatzfreiheitsstrafe), werden mit Ablauf eines Monats nach Rechtskraft der Entscheidung, mit der die Kosten festgesetzt wurden, fällig; § 171 Abs. 1 Satz 2 gilt entsprechend.
-(5) Die Einhebung, Sicherung und Einbringung der Kosten, ausgenommen jener für den Vollzug einer Freiheitsstrafe (Ersatzfreiheitsstrafe), obliegt den Finanzstrafbehörden erster Instanz. Hiebei gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bundesabgabenordnung und die Abgabenexekutionsordnung sinngemäß. § 172 Abs. 2 gilt entsprechend.
-(6) Außer dem Fall des § 175 Abs. 1 lit. b haben Personen, an denen eine Freiheitsstrafe (Ersatzfreiheitsstrafe) vollzogen wird, für jeden Tag einen Beitrag zu den Kosten des Vollzuges in der im § 32 Abs. 2 zweiter Fall des Strafvollzugsgesetzes bestimmten Höhe zu leisten, für Stunden den entsprechenden Teil. Die Verpflichtung zur Leistung eines solchen Kostenbeitrages entfällt, soweit diese Personen daran, daß sie zu keiner Tätigkeit im Sinne des § 175 Abs. 5 herangezogen werden können oder daß sie im Rahmen ihrer Heranziehung zu einer solchen Tätigkeit eine zufriedenstellende Arbeitsleistung nicht erbracht haben, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft. Den Kostenbeitrag hat das Vollzugsgericht nach Beendigung des Strafvollzuges zu bestimmen und seine Eintreibung nach den für die Einbringung der Kosten des Vollzuges gerichtlicher Strafen geltenden gesetzlichen Vorschriften zu veranlassen; hievon ist abzusehen, wenn die um den Vollzug ersuchende Finanzstrafbehörde mitteilt, daß der Bestrafte offenbar nicht in der Lage ist, einen Kostenbeitrag zu leisten, oder wenn das Gericht auf Grund der ihm bekannten Verhältnisse des Bestraften den Kostenbeitrag in sinngemäßer Anwendung des § 391 StPO für uneinbringlich erklärt.
-(7) Für die Kosten des Strafverfahrens und des Strafvollzuges wegen einer Jugendstraftat (§ 1 Z 3 des Jugendgerichtsgesetzes 1988) gelten die §§ 45 und 60 des Jugendgerichtsgesetzes 1988.
-(8) Wird einem Antrag auf Wiederaufnahme des Finanzstrafverfahrens nicht stattgegeben, so gelten hinsichtlich des Kostenersatzes die Abs. 1 bis 5 und 7 sinngemäß.
+(3) Die im Abs.1 lit.a bis c und im Abs.2 bezeichneten Kosten sind, wenn möglich, in der Strafentscheidung festzusetzen. Stehen Kosten nach Abs.1 lit.b und c und nach Abs.2 im Zeitpunkt dieser Entscheidung noch nicht fest, so sind sie in einem gesonderten Bescheid vorzuschreiben; in einer Beschwerde gegen diesen Bescheid kann nur die ziffernmäßige Höhe des auferlegten Kostenersatzes angefochten werden.
+(4) Die in den Abs.1 und 2 bezeichneten Kosten, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe (Ersatzfreiheitsstrafe), werden mit Ablauf eines Monats nach Rechtskraft der Entscheidung, mit der die Kosten festgesetzt wurden, fällig; §171 Abs.1 Satz 2 gilt entsprechend.
+(5) Die Einhebung, Sicherung und Einbringung der Kosten, ausgenommen jener für den Vollzug einer Freiheitsstrafe (Ersatzfreiheitsstrafe), obliegt den Finanzstrafbehörden erster Instanz. Hiebei gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bundesabgabenordnung und die Abgabenexekutionsordnung sinngemäß. §172 Abs.2 gilt entsprechend.
+(6) Außer dem Fall des §175 Abs.1 lit.b haben Personen, an denen eine Freiheitsstrafe (Ersatzfreiheitsstrafe) vollzogen wird, für jeden Tag einen Beitrag zu den Kosten des Vollzuges in der im §32 Abs.2 zweiter Fall des Strafvollzugsgesetzes bestimmten Höhe zu leisten, für Stunden den entsprechenden Teil. Die Verpflichtung zur Leistung eines solchen Kostenbeitrages entfällt, soweit diese Personen daran, daß sie zu keiner Tätigkeit im Sinne des §175 Abs.5 herangezogen werden können oder daß sie im Rahmen ihrer Heranziehung zu einer solchen Tätigkeit eine zufriedenstellende Arbeitsleistung nicht erbracht haben, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft. Den Kostenbeitrag hat das Vollzugsgericht nach Beendigung des Strafvollzuges zu bestimmen und seine Eintreibung nach den für die Einbringung der Kosten des Vollzuges gerichtlicher Strafen geltenden gesetzlichen Vorschriften zu veranlassen; hievon ist abzusehen, wenn die um den Vollzug ersuchende Finanzstrafbehörde mitteilt, daß der Bestrafte offenbar nicht in der Lage ist, einen Kostenbeitrag zu leisten, oder wenn das Gericht auf Grund der ihm bekannten Verhältnisse des Bestraften den Kostenbeitrag in sinngemäßer Anwendung des §391 StPO für uneinbringlich erklärt.
+(7) Für die Kosten des Strafverfahrens und des Strafvollzuges wegen einer Jugendstraftat (§1 Z3 des Jugendgerichtsgesetzes1988) gelten die §§45 und 60 des Jugendgerichtsgesetzes1988.
+(8) Wird einem Antrag auf Wiederaufnahme des Finanzstrafverfahrens nicht stattgegeben, so gelten hinsichtlich des Kostenersatzes die Abs.1 bis 5 und 7 sinngemäß.
 
 ## Art. 1 § 186
 <!-- {"label":"Art. 1 § 186","id":"NOR12043216","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
