@@ -36,10 +36,10 @@ language_status: "official"
 § 4. Werden in einzelnen Fällen Lern- und Arbeitsmittelbeiträge eingehoben, so haben diese kostendeckend zu sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12122712","since":"1989-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR12123679","since":"1991-09-01","amended_by":"BGBl. Nr. 444/1991"} -->
 
 **Punktewert, Inkrafttreten**
-§ 5. Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von 10 Schilling.
+§ 5. Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von S 10,77.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12123680","since":"1991-08-15","amended_by":"BGBl. Nr. 444/1991"} -->
