@@ -44,7 +44,7 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 - 13. für Überweisungen an den Ausgleichsfonds der Träger der Pensionsversicherung gemäß § 6 Abs. 8.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12108422","since":"1995-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12115438","since":"1998-01-10","amended_by":"BGBl. I Nr. 16/1998"} -->
 
 Arbeitslosenversicherungsbeitrag
 § 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Versicherungspflicht nach den Bestimmungen der §§ 1 bis 3 des Arbeitslosenversicherungsgesetzes 1977 unterliegen, und deren Dienstgebern eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der nach dem Allgemeinen Sozialversicherungsgesetz geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 des ASVG in der Pensionsversicherung festgelegten Höchstbeitragsgrundlage.
@@ -56,6 +56,7 @@ Arbeitslosenversicherungsbeitrag
 - a) wenn der Beitrag vom Dienstgeber, der die Vorrechte der Exterritorialität genießt, oder dem im Zusammenhang mit einem zwischen staatlichen Vertrag oder der Mitgliedschaft Österreichs bei internationalen Organisationen besondere Privilegien oder Immunitäten eingeräumt sind, nicht entrichtet wird,
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
 - c) für die Zeit einer Arbeitsunterbrechung infolge Urlaubs ohne Entgeltzahlung, solange die Arbeitslosenversicherungspflicht weiter besteht.
+(7) Für Bedienstete gemäß § 1 Abs. 7 AlVG beträgt der Arbeitslosenversicherungsbeitrag ab 1. Jänner 2000 2 vH, ab 1. Jänner 2001 4 vH und ab 1. Jänner 2002 den für die übrigen Versicherten festgesetzten Prozentsatz.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12108423","since":"1995-01-01"} -->
