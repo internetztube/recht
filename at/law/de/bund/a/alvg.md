@@ -421,7 +421,7 @@ Weiterbildungsgeld
 ## Art. 2 § 26a
 <!-- {"label":"Art. 2 § 26a","id":"NOR40030002","since":"2002-07-01"} -->
 
-§ 26a. Personen, die das 45. Lebensjahr vollendet haben, gebührt ein Weiterbildungsgeld gemäß § 26 in der Höhe des Arbeitslosengeldes, mindestens jedoch in der Höhe des Karenzgeldes.
+§ 26a. Personen, die das 45. Lebensjahr vollendet haben, gebührt ein Weiterbildungsgeld gemäß § 26 in der Höhe des Arbeitslosengeldes, mindestens jedoch in der gemäß § 26 Abs. 1 gebührenden Höhe.
 
 ## Art. 2 § 27
 <!-- {"label":"Art. 2 § 27","id":"NOR40017947","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
