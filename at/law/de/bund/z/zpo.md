@@ -1262,11 +1262,12 @@ Processleitung.
 (2) Wird eine Frage vom Vorsitzenden als unangemessen zurückgewiesen oder die Zulässigkeit einer Frage vom Gegner bestritten, so kann die Partei darüber die Entscheidung des Senates begehren.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12020318","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 185","id":"NOR12040792","since":"1999-01-01","amended_by":"BGBl. I Nr. 21/1999"} -->
 
 §. 185.
 (1) Ist eine ohne Bevollmächtigten zur mündlichen Verhandlung erschienene Partei einer verständlichen Äußerung über den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung nicht fähig, so ist die Tagsatzung vom Vorsitzenden auf thunlichst kurze Zeit zu erstrecken und die betreffende Partei anzuweisen, bei der neuerlichen Tagsatzung unter Vertretung eines geeigneten Bevollmächtigten, erforderlichenfalls eines Rechtsanwalts zu erscheinen, widrigens sie als ausgeblieben angesehen werden würde. Eine wiederholte Erstreckung der Tagsatzung kann aus diesem Grunde nicht stattfinden.
-(2) Die vorstehenden Bestimmungen haben auch dann sinngemäße Anwendung zu finden, wenn der Bevollmächtigte einer Partei einer verständlichen Äußerung über den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung unfähig ist und entweder die Partei selbst nicht anwesend ist oder die Verhandlung mit ihr mit Rücksicht auf die Bestimmungen des §. 27, Absatz 1, nicht durchgeführt werden kann. Wenn ein solches Hindernis in Bezug auf den gesetzlichen Vertreter einer Partei eintritt, hat der Vorsitzende zugleich wegen Bestellung eines geeigneten Bevollmächtigten die erforderlichen Aufträge zu ertheilen.
+(1a) Ist aber eine gehörlose oder stumme Partei, die im übrigen zu einer verständlichen Äußerung über den Gegenstand des Rechtsstreites und der mündlichen Verhandlung fähig ist, zur mündlichen Verhandlung weder mit einem geeigneten Bevollmächtigten (Abs. 1) noch mit einem Dolmetsch für die Gebärdensprache erschienen, so ist die Tagsatzung vom Vorsitzenden auf tunlichst kurze Zeit zu erstrecken und zur neuerlichen Tagsatzung ein solcher Dolmetsch beizuziehen. Die Kosten des Dolmetsch für die Gebärdensprache trägt der Bund.
+(2) Die vorstehenden Bestimmungen haben auch dann sinngemäße Anwendung zu finden, wenn der Bevollmächtigte einer Partei einer verständlichen Äußerung über den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung unfähig ist und entweder die Partei selbst nicht anwesend ist oder die Verhandlung mit ihr mit Rücksicht auf die Bestimmungen des §. 27, Absatz 1, nicht durchgeführt werden kann.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12020319","since":"1898-01-01"} -->
