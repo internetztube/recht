@@ -36,24 +36,28 @@ Ausnahmen
 - 3. Pflanzensorten und Tierarten (Tierrassen) einschließlich Mikroorganismen sowie im wesentlichen biologische Verfahren zu deren Züchtung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12037451","since":"1994-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR12040296","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
-Neuheit
-§ 3. (1) Eine Erfindung gilt als neu, wenn sie nicht zum Stand der Technik gehört. Den Stand der Technik bildet alles, was der Öffentlichkeit vor dem Prioritätstag der Anmeldung durch schriftliche oder mündliche Beschreibung, durch Benützung oder in sonstiger Weise zugänglich gemacht worden ist.
-(2) Die Schutzfähigkeit von Stoffen oder Stoffgemischen, die zum Stand der Technik gehören, wird durch Abs. 1 nicht ausgeschlossen, sofern sie zur Anwendung in einem Verfahren nach § 2 Z 2 oder in einem derartigen Verfahren für Tiere bestimmt sind und ihre Anwendung in einem dieser Verfahren nicht zum Stand der Technik gehört.
-(3) Für die Anwendung des Abs. 1 bleibt eine Offenbarung der Erfindung außer Betracht, die nicht früher als sechs Monate vor dem Anmeldetag erfolgt ist und unmittelbar oder mittelbar zurückgeht:
+**Neuheit**
+§3. (1) Eine Erfindung gilt als neu, wenn sie nicht zum Stand der Technik gehört. Den Stand der Technik bildet alles, was der Öffentlichkeit vor dem Prioritätstag der Anmeldung durch schriftliche oder mündliche Beschreibung, durch Benützung oder in sonstiger Weise zugänglich gemacht worden ist.
+(2) Als Stand der Technik gilt auch der Inhalt prioritätsälterer
+- 1. Gebrauchsmusteranmeldungen auf Grund dieses Bundesgesetzes,
+- 2. Patentanmeldungen auf Grund des Patentgesetzes1970, BGBl. Nr.259,
+- 3. internationaler Anmeldungen im Sinne des §1 Z6 des Patentverträge-Einführungsgesetzes, BGBl. Nr.52/1979, wenn die Voraussetzungen gemäß §16 Abs.2 des Patentverträge-Einführungsgesetzes erfüllt sind, und
+- 4. europäischer Patentanmeldungen im Sinne des §1 Z4 des Patentverträge-Einführungsgesetzes, sofern die Voraussetzungen des Artikels 79 Abs.2 des Europäischen Patentübereinkommens, BGBl. Nr.350/1979, oderund, wenn die europäische Patentanmeldung aus einer internationalen Anmeldung hervorgegangen ist, des Artikels 158 Abs.2 des Europäischen Patentübereinkommens erfüllt sind,
+in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag der jüngeren Anmeldung oder danach amtlich veröffentlicht worden ist. Bei der Beurteilung der Frage, ob sich die Erfindung für den Fachmann nicht in naheliegender Weise aus dem Stand der Technik ergibt, werden solche prioritätsälteren Anmeldungen nicht in Betracht gezogen.
+(3) Die Schutzfähigkeit von Stoffen oder Stoffgemischen, die zum Stand der Technik gehören, wird durch Abs.1 nicht ausgeschlossen, sofern sie zur Anwendung in einem Verfahren nach §2 Z2 oder in einem derartigen Verfahren für Tiere bestimmt sind und ihre Anwendung in einem dieser Verfahren nicht zum Stand der Technik gehört.
+(4) Für die Anwendung des Abs.1 bleibt eine Offenbarung der Erfindung außer Betracht, die nicht früher als sechs Monate vor dem Anmeldetag erfolgt ist und unmittelbar oder mittelbar zurückgeht:
 - 1. auf den Anmelder oder seinen Rechtsvorgänger oder
 - 2. auf einen offensichtlichen Mißbrauch zum Nachteil des Anmelders oder seines Rechtsvorgängers.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12037452","since":"1994-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR12040297","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 Wirkung
 § 4. (1) Das Gebrauchsmuster berechtigt den Gebrauchsmusterinhaber, andere davon auszuschließen, den Gegenstand der Erfindung betriebsmäßig herzustellen, in Verkehr zu bringen, feilzuhalten oder zu gebrauchen; bei einem Verfahren erstreckt sich die Wirkung auch auf die durch dieses Verfahren unmittelbar hergestellten Gegenstände.
 (2) Der Schutzbereich des Gebrauchsmusters wird durch den Inhalt der geltenden Ansprüche bestimmt. Die Beschreibung und die Zeichnungen sind zur Auslegung der Ansprüche heranzuziehen. Dabei ist das Protokoll über die Auslegung des Art. 69 des Europäischen Patentübereinkommens, BGBl. Nr. 350/1979, sinngemäß anzuwenden.
-(3) Soweit der Gegenstand eines Gebrauchsmusters einem Monopolrecht des Bundes vorbehalten ist, hat das Gebrauchsmuster gegenüber der Monopolverwaltung keine Wirkung. Die Monopolverwaltung ist befugt, die Erfindung für ihre Bedürfnisse in eigenen oder fremden Betriebsstätten auszunützen.
-(4) Auf Fahrzeuge und auf Einrichtungen an Fahrzeugen, die nur vorübergehend aus Anlaß ihrer Benützung im Verkehr in das Inland gelangen, erstreckt sich die Wirkung eines Gebrauchsmusters nicht.
-(5) Die §§ 24 und 29 des Patentgesetzes 1970, BGBl. Nr. 259, sind sinngemäß anzuwenden.
+(3) Auf Fahrzeuge und auf Einrichtungen an Fahrzeugen, die nur vorübergehend aus Anlaß ihrer Benützung im Verkehr in das Inland gelangen, erstreckt sich die Wirkung eines Gebrauchsmusters nicht.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12037453","since":"1994-04-01"} -->
@@ -146,19 +150,42 @@ Nennung als Erfinder
 
 § 15. Durch Verordnung sind Form und Inhalt der Anmeldung näher zu regeln. Dabei ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der Ausgabe der Gebrauchsmusterschrift Bedacht zu nehmen.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12040298","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
+
+Abzweigung
+§ 15a. (1) Der Anmelder oder Inhaber eines mit Wirkung für die Republik Österreich angemeldeten oder erteilten Patentes kann für dieselbe Erfindung während des gesamten Anmeldeverfahrens sowie bis zum Ablauf einer Frist
+- 1. von zwei Monaten, nachdem die Patentanmeldung als zurückgenommen gilt, oder
+- 2. von zwei Monaten nach Rechtskraft der Entscheidung, mit der die Patentanmeldung zurückgewiesen wurde, oder
+- 3. von zwei Monaten, nachdem das Patent gemäß § 107 des Patentgesetzes 1970 als erteilt gilt, oder
+- 4. von elf Monaten, nachdem die Entscheidung über die Erteilung des europäischen Patents wirksam geworden ist, wenn kein Einspruch eingelegt wurde, oder
+- 5. von zwei Monaten nach Rechtskraft der Entscheidung über einen rechtzeitig erhobenen Einspruch
+eine Gebrauchsmusteranmeldung einreichen und als Anmeldetag der Gebrauchsmusteranmeldung den Anmeldetag der Patentanmeldung in Anspruch nehmen (Abzweigungserklärung). Für die Patentanmeldung beanspruchte Prioritätsrechte bleiben für die Gebrauchsmusteranmeldung erhalten.
+(2) Die Abzweigungserklärung ist innerhalb einer Frist von zwei Monaten nach dem Einlangen der Gebrauchsmusteranmeldung beim Patentamt abzugeben. Dabei ist der Anmeldetag und das Aktenzeichen der Patentanmeldung anzugeben und eine Abschrift der Patentanmeldung in der ursprünglich eingereichten Fassung sowie, wenn die Patentanmeldung nicht in deutscher Sprache eingereicht wurde, deren Übersetzung ins Deutsche vorzulegen.
+(3) Dem Anmelder ist zur Behebung von Mängeln eine verlängerbare Frist von zwei Monaten zu setzen. Werden die Mängel nicht innerhalb der gesetzten Frist behoben, gilt die Abzweigungserklärung als zurückgenommen.
+
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12037464","since":"1994-04-01"} -->
+<!-- {"label":"§ 16","id":"NOR12040299","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 Priorität
-§ 16. (1) Mit dem Tag der ordnungsgemäßen
-Anmeldung eines Gebrauchsmusters erlangt der Anmelder das Prioritätsrecht.
-(2) Gesonderte Prioritäten für einzelne Teile des Anmeldungsgegenstandes (Teilprioritäten) können nur auf Grund zwischenstaatlicher Vereinbarungen beansprucht werden. Solche Teilprioritäten sind auch dann zulässig, wenn für die Priorität eines Merkmales des Anmeldungsgegenstandes der Tag des Einlangens der Anmeldung beim Patentamt maßgebend bleibt. Für einen Anspruch können auch mehrere Prioritäten beansprucht werden.
+§ 16. (1) Mit dem Tag der ordnungsgemäßen Anmeldung eines Gebrauchsmusters erlangt der Anmelder das Prioritätsrecht.
+(2) Gesonderte Prioritäten für einzelne Teile des Anmeldungsgegenstandes (Teilprioritäten) können nur auf Grund der §§ 16a oder 16b oder von zwischenstaatlichen Vereinbarungen beansprucht werden. Solche Teilprioritäten sind auch dann zulässig, wenn für die Priorität eines Merkmales des Anmeldungsgegenstandes der Tag des Einlangens der Anmeldung beim Patentamt maßgebend bleibt. Für einen Anspruch können auch mehrere Prioritäten beansprucht werden.
 (3) Die Anmeldegebühr ist in dem der Zahl aller beanspruchten Prioritäten der Anmeldung entsprechenden Vielfachen ihres Ausmaßes zu zahlen. Wird die volle Zahlung nicht innerhalb der hiefür gesetzten Frist ordungsgemäß (Anm.: richtig: ordnungsgemäß) nachgewiesen (§ 49), so bestimmt sich die Priorität der Anmeldung nach dem Tag ihres Einlangens beim Patentamt (Abs. 1), und der eingezahlte Teilbetrag ist, soweit er die einfache Anmeldegebühr übersteigt, zurückzuzahlen.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR12037465","since":"1994-04-01"} -->
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR12040300","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
-§ 17. (1) Die durch Artikel 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973, eingeräumten Prioritätsrechte sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen der Anmeldung anzuführen.
+§ 16a. Dem Anmelder steht innerhalb einer Frist von zwölf Monaten nach dem Anmeldetag einer beim Patentamt eingereichten früheren Patent- oder Gebrauchsmusteranmeldung für eine dieselbe Erfindung betreffende spätere Gebrauchsmusteranmeldung das Recht der Priorität der früheren Patent- oder Gebrauchsmusteranmeldung zu (innere Priorität). Die Voraussetzungen und die Wirkungen dieses Prioritätsrechtes entsprechen denen des Artikels 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR12040301","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
+
+§ 16b. Dem Anmelder steht innerhalb einer Frist von zwölf Monaten nach dem Anmeldetag einer früheren Patent- oder Gebrauchsmusteranmeldung, die bei einer Anmeldestelle eingereicht wurde, die nicht vom Geltungsbereich einer zwischenstaatlichen Vereinbarung über die Anerkennung der Priorität erfaßt ist, für eine dieselbe Erfindung betreffende spätere Gebrauchsmusteranmeldung im Inland das Recht der Priorität der früheren Patent- oder Gebrauchsmusteranmeldung zu, wenn eine entsprechende Gegenseitigkeit mit dieser Anmeldestelle durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt ist. Die Voraussetzungen und die Wirkungen dieses Prioritätsrechtes entsprechen denen des Artikels 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12040302","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
+
+§ 17. (1) Die auf Grund der §§ 16a oder 16b oder von zwischenstaatlichen Vereinbarungen eingeräumten Prioritätsrechte sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
 (2) Die Prioritätserklärung ist innerhalb von zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die beanspruchte Priorität berichtigt werden. Für die Berichtigung ist eine Gebühr im Ausmaß der Hälfte der Anmeldegebühr (§ 46 Abs. 1) zu zahlen. Bei Teilprioritäten (§ 16 Abs. 2) beträgt diese Gebühr das der Anzahl der zu berichtigenden Prioritäten entsprechende Vielfache.
 (3) Hängt die Aufrechterhaltung des Gebrauchsmusters davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
 (4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, auf amtliche Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
@@ -242,17 +269,16 @@ Beschleunigte Veröffentlichung und Registrierung
 (3) Ist zum Zeitpunkt der Veröffentlichung und Registrierung des Gebrauchsmusters der Recherchenbericht noch nicht fertiggestellt, wird dieser nicht in die Gebrauchsmusterschrift (§ 25) aufgenommen, sondern gesondert ausgegeben. Der Recherchenbericht wird dem Gebrauchsmusterinhaber übermittelt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12037476","since":"1994-04-01"} -->
+<!-- {"label":"§ 28","id":"NOR12040303","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 III. NICHTIGERKLÄRUNG, ABERKENNUNG UND ABHÄNGIGERKLÄRUNG
 Nichtigerklärung
 § 28. (1) Jedermann kann die Nichtigerklärung eines Gebrauchsmusters beantragen, wenn
 - 1. das Gebrauchsmuster den §§ 1 bis 3 nicht entspricht;
-- 2. die Erfindung Gegenstand eines prioritätsälteren Gebrauchsmusters oder eines prioritätsälteren Patentes ist;
-- 3. die Ansprüche, die Beschreibung und die Zeichnungen, die der Verfügung gemäß § 22 oder § 27 Abs. 2 zugrunde liegen, die Erfindung nicht so deutlich und vollständig offenbaren, daß sie ein Fachmann ausführen kann;
-- 4. der Gegenstand des Gebrauchsmusters über den Inhalt der Anmeldung in ihrer ursprünglich eingereichten, den Anmeldetag begründenden Fassung hinausgeht.
+- 2. die Ansprüche, die Beschreibung und die Zeichnungen, die der Verfügung gemäß § 22 oder § 27 Abs. 2 zugrunde liegen, die Erfindung nicht so deutlich und vollständig offenbaren, daß sie ein Fachmann ausführen kann;
+- 3. der Gegenstand des Gebrauchsmusters über den Inhalt der Anmeldung in ihrer ursprünglich eingereichten, den Anmeldetag begründenden Fassung hinausgeht.
 (2) Treffen die Nichtigkeitsgründe nur teilweise zu, so wird das Gebrauchsmuster nur teilweise nichtig erklärt.
-(3) Durch die rechtskräftige Nichtigerklärung gelten die im § 4 vorgesehenen Wirkungen des Gebrauchsmusters in dem Umfang, in dem das Gebrauchsmuster nichtig erklärt wird, als von Anfang an nicht eingetreten. In den Fällen des Abs. 1 Z 2 bleiben jedoch von dieser Rückwirkung die vom Inhaber des prioritätsjüngeren Gebrauchsmusters rechtmäßig bestellten und von Dritten redlich erworbenen Lizenzrechte, die seit einem Jahr im Gebrauchsmusterregister eingetragen und durch keine rechtlich begründete Streitanmerkung (§ 32 Abs. 3) betroffen sind, unberührt; dies unbeschadet der sich hieraus gegen den Inhaber des prioritätsjüngeren Gebrauchsmusters ergebenden Ersatzansprüche.
+(3) Durch die rechtskräftige Nichtigerklärung gelten die im § 4 vorgesehenen Wirkungen des Gebrauchsmusters in dem Umfang, in dem das Gebrauchsmuster nichtig erklärt wird, als von Anfang an nicht eingetreten. Wenn der Gegenstand des Gebrauchsmusters nach § 3 Abs. 2 nicht schutzfähig war, bleiben jedoch von dieser Rückwirkung die vom Inhaber des prioritätsjüngeren Gebrauchsmusters rechtmäßig bestellten und von Dritten redlich erworbenen Lizenzrechte, die seit einem Jahr im Gebrauchsmusterregister eingetragen und durch keine rechtlich begründete Streitanmerkung (§ 32 Abs. 3) betroffen sind, unberührt; dies unbeschadet der sich hieraus gegen den Inhaber des prioritätsjüngeren Gebrauchsmusters ergebenden Ersatzansprüche.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12037477","since":"1994-04-01"} -->
@@ -290,7 +316,7 @@ kann begehren, daß das Gebrauchsmuster dem Gebrauchsmusterinhaber aberkannt und
 (5) Auf die Übertragung des Rechtes aus der Anmeldung eines Gebrauchsmusters sind der Abs. 2 sowie § 43 Abs. 5 und 7 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12037481","since":"1994-04-01"} -->
+<!-- {"label":"§ 33","id":"NOR12040304","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 V. ZUSTÄNDIGKEIT UND VERFAHREN
 Allgemeines
@@ -299,7 +325,7 @@ Allgemeines
 - 2. die Rechtsabteilung für das Verfahren in Angelegenheiten, die sich auf die Übertragung des Rechtes aus der Gebrauchsmusteranmeldung, auf andere rechtliche Verfügungen über ein solches Recht, auf registrierte Gebrauchsmuster - mit Ausnahme der Erstellung des Recherchenberichtes und der Kenntnisnahme eines Verzichts auf ein Gebrauchsmuster - oder auf Anträge auf Wiedereinsetzung in den vorigen Stand beziehen, soweit nicht die Beschwerde- oder die Nichtigkeitsabteilung zuständig ist;
 - 3. die Beschwerdeabteilung für das Beschwerdeverfahren;
 - 4. die Nichtigkeitsabteilung für das Verfahren über Anträge auf Nichtigerklärung, Aberkennung, Abhängigerklärung, auf Nennung als Erfinder, auf Anerkennung des Vorbenützerrechtes und über Feststellungsanträge;
-- 5. die Präsidialabteilung für die Bearbeitung der dem Präsidenten vorbehaltenen Angelegenheiten.
+- 5. die Präsidialabteilung für die Bearbeitung der dem Präsidenten vorbehaltenen sowie aller nicht in die Zuständigkeit einer anderen Abteilung fallenden Angelegenheiten.
 (2) Die §§ 51 bis 56, 57 Abs. 2, §§ 57b bis 59, 60 Abs. 1, 2, 4 und 5, §§ 61, 64, 66 bis 69, 76 Abs. 1, 4 und 5, §§ 77 bis 79, 82 bis 86, 126 bis 137 des Patentgesetzes 1970, BGBl. Nr. 259, sind sinngemäß anzuwenden.
 
 ## § 34
@@ -342,15 +368,15 @@ Oberster Patent- und Markensenat
 (4) Die §§ 74, 75, 138 Abs. 4, § 139 Abs. 1, 2, 4 und 5 sowie §§ 140 bis 145 des Patentgesetzes 1970, BGBl. Nr. 259, sind sinngemäß anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12037486","since":"1994-04-01"} -->
+<!-- {"label":"§ 38","id":"NOR12040305","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
-Akteneinsicht
+**Akteneinsicht**
 § 38. (1) Die an einem Verfahren Beteiligten sind zur Einsicht in die das Verfahren betreffenden Akten berechtigt.
 (2) In Akten, die veröffentlichte Gebrauchsmuster (§ 23) betreffen, darf jedermann Einsicht nehmen.
 (3) Dritten ist in Akten, die nicht veröffentlichte Gebrauchsmuster betreffen, nur mit Zustimmung des Anmelders Einsicht zu gewähren. Der Zustimmung bedarf derjenige nicht, dem gegenüber sich der Anmelder auf seine Gebrauchsmusteranmeldung berufen hat. Nach der Veröffentlichung eines Gebrauchsmusters, das auf einer gesonderten Anmeldung beruht, kann jedermann ohne Zustimmung des Anmelders in die Akten der früheren Anmeldung Einsicht nehmen.
 (4) Das Recht auf Akteneinsicht umfaßt auch das Recht, Kopien anzufertigen. Diese sind auf Antrag vom Patentamt zu beglaubigen.
 (5) Auskünfte und amtliche Bestätigungen darüber, wann, unter welchem Titel, von wem und gegebenenfalls durch welchen Vertreter ein Gebrauchsmuster angemeldet wurde, welches Aktenzeichen die Anmeldung hat, welcher Patentklasse sie angehört, welche Priorität beansprucht wird, welches Aktenzeichen die prioritätsbegründende Anmeldung trägt, gegebenenfalls wer als Erfinder genannt ist, ob die Anmeldung noch in Behandlung steht sowie ob und an wen das Recht aus ihr übertragen wurde, sind jedermann zu erteilen.
-(6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen.
+(6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen. Auf Antrag können bei Vorliegen eines Geschäfts- oder Betriebsgeheimnisses oder eines sonstigen berücksichtigungswürdigen Grundes auch Aktenteile von der Einsicht ausgenommen werden, deren Offenlegung nicht zur Information der Öffentlichkeit erforderlich ist.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12037487","since":"1994-04-01"} -->
@@ -485,10 +511,15 @@ INTERNATIONALE ZUSAMMENARBEIT AUF DEM GEBIET DES PATENTWESENS
 (2) Auf Anmeldungen gemäß Abs. 1 sind ergänzend zu den Bestimmungen des Vertrages über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens, BGBl. Nr. 348/1979, und den Bestimmungen des Patentverträge-Einführungsgesetzes, auf die im Abs. 1 verwiesen wird, die Bestimmungen dieses Bundesgesetzes anzuwenden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12037500","since":"1994-04-01"} -->
+<!-- {"label":"§ 52","id":"NOR12040306","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 IX. SCHLUSSBESTIMMUNGEN
-§ 52. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
+§ 52. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR12040307","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
+
+§ 52a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12040308","since":"1998-12-05","amended_by":"BGBl. I Nr. 175/1998"} -->
