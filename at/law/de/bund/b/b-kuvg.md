@@ -40,6 +40,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12. (1) Die Dienstgeber (§ 13) haben während des Bestandes der Versicherung jede für diese bedeutsame Änderung im Dienstverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Gehaltsanspruches, Antritt und Dauer eines Urlaubes gegen Einstellung der Bezüge, binnen einer Woche der Versicherungsanstalt zu melden.
 (2) Die Versicherungsanstalt kann mit dem Dienstgeber (§ 13) ein schriftliches Übereinkommen treffen, wonach er an Stelle der in Abs. 1 vorgeschriebenen Meldungen Listen an den Zahltagen oder nach Ablauf eines jeden Kalendermonates vorlegt. Die Versicherungsanstalt kann für diese Listen Vordrucke auflegen.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12095476","since":"1978-05-01","amended_by":"BGBl. Nr. 685/1978"} -->
+
+**Meldung über die Bezieher von Pensionsleistungen**
+§ 14. Die Dienstgeber (§ 13) haben die für den Beginn und das Ende der Krankenversicherung gemäß § 1 Abs. 1 Z. 7, 12 und 14 lit. b maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung unverzüglich der Versicherungsanstalt bekanntzugeben.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12095477","since":"1967-07-01"} -->
 
