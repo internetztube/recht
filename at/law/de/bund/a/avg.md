@@ -154,6 +154,12 @@ language_status: "official"
 (3) Von der Akteneinsicht sind Aktenbestandteile ausgenommen, insoweit deren Einsichtnahme eine Schädigung berechtigter Interessen einer Partei oder dritter Personen oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde.
 (4) Gegen die Verweigerung der Akteneinsicht ist kein Rechtsmittel zulässig.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12067229","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+
+**Blinde und hochgradig sehbehinderte Beteiligte**
+§ 17a. Blinden oder hochgradig sehbehinderten Beteiligten, die eines Vertreters entbehren, hat die Behörde auf Verlangen den Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12066789","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
@@ -307,10 +313,10 @@ language_status: "official"
 (2) Als Dolmetscher im Sinne dieses Bundesgesetzes gelten auch die Übersetzer.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12063028","since":"1991-02-01"} -->
+<!-- {"label":"§ 40","id":"NOR12067230","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 **Mündliche Verhandlung**
-§ 40. (1) Mündliche Verhandlungen sind unter Zuziehung aller bekannten Beteiligten sowie der erforderlichen Zeugen und Sachverständigen vorzunehmen und, sofern sie mit einem Augenschein verbunden sind, womöglich an Ort und Stelle, sonst am Sitz der Behörde oder an dem Ort abzuhalten, der nach der Sachlage am zweckmäßigsten erscheint.
+§ 40. (1) Mündliche Verhandlungen sind unter Zuziehung aller bekannten Beteiligten sowie der erforderlichen Zeugen und Sachverständigen vorzunehmen und, sofern sie mit einem Augenschein verbunden sind, womöglich an Ort und Stelle, sonst am Sitz der Behörde oder an dem Ort abzuhalten, der nach der Sachlage am zweckmäßigsten erscheint. Bei der Auswahl des Verhandlungsortes ist, sofern die mündliche Verhandlung nicht mit einem Augenschein verbunden ist, darauf zu achten, daß dieser für körperbehinderte Beteiligte gefahrlos und tunlichst ohne fremde Hilfe zugänglich ist.
 (2) Die Behörde hat darüber zu wachen, daß die Vornahme eines Augenscheins nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht werde.
 
 ## § 41
@@ -772,13 +778,13 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (3) Die gesetzlichen Bestimmungen über die Stempel- und Rechtsgebühren des Bundes bleiben unberührt.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12066888","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 76","id":"NOR12067231","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
-§ 76. (1) Erwachsen der Behörde bei einer Amtshandlung Barauslagen, so hat dafür, sofern nach den Verwaltungsvorschriften nicht auch diese Auslagen von Amts wegen zu tragen sind, die Partei aufzukommen, die den verfahrenseinleitenden Antrag gestellt hat. Als Barauslagen gelten auch die Gebühren, die den Sachverständigen und Dolmetschern zustehen, nicht jedoch die Gebühren, die einem Gehörlosendolmetscher zustehen. Im Falle des § 52 Abs. 3 hat die Partei für die Gebühren, die den nichtamtlichen Sachverständigen zustehen, nur soweit aufzukommen, als sie den von ihr bestimmten Betrag nicht überschreiten.
+§ 76. (1) Erwachsen der Behörde bei einer Amtshandlung Barauslagen, so hat dafür, sofern nach den Verwaltungsvorschriften nicht auch diese Auslagen von Amts wegen zu tragen sind, die Partei aufzukommen, die den verfahrenseinleitenden Antrag gestellt hat. Als Barauslagen gelten auch die Gebühren, die den Sachverständigen und Dolmetschern zustehen. Kosten, die der Behörde aus ihrer Verpflichtung nach § 17a erwachsen, sowie die einem Gehörlosendolmetscher zustehenden Gebühren gelten nicht als Barauslagen. Im Falle des § 52 Abs. 3 hat die Partei für die Gebühren, die den nichtamtlichen Sachverständigen zustehen, nur soweit aufzukommen, als sie den von ihr bestimmten Betrag nicht überschreiten.
 (2) Wurde jedoch die Amtshandlung durch das Verschulden eines anderen Beteiligten verursacht, so sind die Auslagen von diesem zu tragen. Wurde die Amtshandlung von Amts wegen angeordnet, so belasten die Auslagen den Beteiligten dann, wenn sie durch sein Verschulden herbeigeführt worden sind.
 (3) Treffen die Voraussetzungen der vorangehenden Absätze auf mehrere Beteiligte zu, so sind die Auslagen auf die einzelnen Beteiligten angemessen zu verteilen.
 (4) Ist eine Amtshandlung nicht ohne größere Barauslagen durchführbar, so kann die Partei, die um die Amtshandlung ansucht, zum Erlag eines entsprechenden Vorschusses verhalten werden.
-(5) Die den Sachverständigen und Dolmetschern zustehenden Gebühren sind - falls hiefür nicht die Beteiligten des Verfahrens aufzukommen haben - von jenem Rechtsträger zu tragen, in dessen Namen die Behörde in der Angelegenheit gehandelt hat.
+(5) Die Kosten, die der Behörde aus ihrer Verpflichtung nach § 17a erwachsen, sowie die den Sachverständigen und Dolmetschern zustehenden Gebühren sind - falls hiefür nicht die Beteiligten des Verfahrens aufzukommen haben - von jenem Rechtsträger zu tragen, in dessen Namen die Behörde in der Angelegenheit gehandelt hat.
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR12066831","since":"1999-01-01"} -->

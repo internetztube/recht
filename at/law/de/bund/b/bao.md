@@ -690,10 +690,10 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (2) Der Inhalt des Aktenvermerkes ist vom Amtsorgan durch Beisetzung von Datum und Unterschrift zu bestätigen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12043863","since":"1962-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR12057318","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 **D. Akteneinsicht.**
-§90. (1) Die Abgabenbehörde hat den Parteien die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Geltendmachung oder Verteidigung ihrer abgabenrechtlichen Interessen oder zur Erfüllung abgabenrechtlicher Pflichten erforderlich ist.
+§ 90. (1) Die Abgabenbehörde hat den Parteien die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Geltendmachung oder Verteidigung ihrer abgabenrechtlichen Interessen oder zur Erfüllung abgabenrechtlicher Pflichten erforderlich ist. Blinden oder hochgradig sehbehinderten Parteien, die nicht durch Vertreter (§§ 80 ff) vertreten sind, ist auf Verlangen der Inhalt von Akten und Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden Meldungen, Berichte und dergleichen), deren Einsichtnahme eine Schädigung berechtigter Interessen dritter Personen herbeiführen würde.
 (3) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 

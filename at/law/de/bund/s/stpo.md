@@ -1631,13 +1631,13 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (3) Die vorläufige Bewährungshilfe endet spätestens mit der rechtskräftigen Beendigung des Strafverfahrens. Im übrigen gelten die Bestimmungen über die Bewährungshilfe dem Sinne nach.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12030501","since":"1975-12-31"} -->
+<!-- {"label":"§ 198","id":"NOR12041165","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 **XV. Hauptstück**
 **Von der Vernehmung des Beschuldigten**
 § 198. (1) Der Beschuldigte ist in der Voruntersuchung ohne Beisein des Anklägers oder anderer hiezu gesetzlich nicht berufener Personen vom Untersuchungsrichter zu vernehmen. Diese Vernehmung muß mit Anstand und Gelassenheit vorgenommen werden. Sie findet in der Regel mündlich statt, doch kann der Untersuchungsrichter bei verwickelten Punkten auch eine schriftliche Beantwortung gestatten. Gerichtszeugen sind der Vernehmung des Beschuldigten nur dann beizuziehen, wenn es der Untersuchungsrichter für nötig erachtet oder der Beschuldigte verlangt.
 (2) Ist ein Verhafteter mit Fesseln belegt worden, so müssen ihm diese vor seiner Vernehmung abgenommen werden, sofern dies ohne Gefahr geschehen kann. Auch ist jedem Beschuldigten während seiner Vernehmung ein Sitz zu gestatten.
-(3) Ist der Beschuldigte der Gerichtssprache nicht kundig oder ist er taub oder stumm, so sind die Vorschriften der §§ 163 und 164 zu beobachten.
+(3) Ist der Beschuldigte der Gerichtssprache nicht kundig oder ist er gehörlos oder stumm, so sind die Vorschriften der §§ 163 und 164 zu beobachten.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12030502","since":"1975-12-31"} -->

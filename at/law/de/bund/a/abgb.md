@@ -2991,11 +2991,11 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 § 565. Der Wille des Erblassers muß bestimmt, nicht durch bloße Bejahung eines ihm gemachten Vorschlages; er muß im Zustande der vollen Besonnenheit, mit Ueberlegung und Ernst, frey von Zwang, Betrug, und wesentlichem Irrthume erkläret werden.
 
 ## § 566
-<!-- {"label":"§ 566","id":"NOR12018292","since":"1812-01-01"} -->
+<!-- {"label":"§ 566","id":"NOR12040743","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
-Ursachen der Unfähigkeit zu testiren:
-1) Mangel der Besonnenheit;
-§ 566. Wird bewiesen, daß die Erklärung im Zustande der Raserey, des Wahnsinnes, Blödsinnes, oder der Trunkenheit geschehen sey, so ist sie ungültig.
+**Ursachen der Unfähigkeit zu testiren:**
+**1 Mangel der Besonnenheit;**
+§ 566. Wird bewiesen, daß die Erklärung in einem die hiefür erforderliche Besonnenheit ausschließenden Zustand, wie dem einer psychischen Krankheit, einer geistigen Behinderung oder der Trunkenheit, geschehen sei, so ist sie ungültig.
 
 ## § 567
 <!-- {"label":"§ 567","id":"NOR12018293","since":"1812-01-01"} -->
@@ -3121,10 +3121,10 @@ Ursachen der Unfähigkeit zu testiren:
 § 590. Im Nothfalle können die erst bestimmten Personen sich in die Wohnung des Erblassers begeben, seinen letzten Willen schriftlich oder mündlich aufnehmen, und dann das Geschäft mit Beysetzung des Tages, Jahres und Ortes zu Protokoll bringen.
 
 ## § 591
-<!-- {"label":"§ 591","id":"NOR12018317","since":"1914-11-27","amended_by":"RGBl. Nr. 276/1914"} -->
+<!-- {"label":"§ 591","id":"NOR12040744","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
-Unfähige Zeugen der letzten Anordnungen.
-§ 591. Personen unter achtzehn Jahren, Sinnlose, Blinde, Taube oder Stumme, dann diejenigen, welche die Sprache des Erblassers nicht verstehen, können bei letzen Anordnungen nicht Zeugen sein.
+**Unfähige Zeugen bey letzten Anordnungen.**
+§ 591. Personen unter achtzehn Jahren, Personen, denen auf Grund einer Behinderung die Fähigkeit fehlt, entsprechend der jeweiligen Testamentsform den letzten Willen des Erblassers zu bezeugen, sowie diejenigen, welche die Sprache des Erblassers nicht verstehen, können bei letzten Anordnungen nicht Zeugen sein.
 
 ## § 594
 <!-- {"label":"§ 594","id":"NOR12018320","since":"1812-01-01"} -->
@@ -3253,9 +3253,9 @@ Von den begünstigten letzten Anordnungen.
 (2) Sofern nicht ein anderer Wille des Erblassers anzunehmen ist, geht das Recht des fideikommissarischen Erben auch dann auf dessen Erben über (§ 537), wenn er den Eintritt des Substitutionsfalles nicht erlebt.
 
 ## § 616
-<!-- {"label":"§ 616","id":"NOR12018342","since":"1812-01-01"} -->
+<!-- {"label":"§ 616","id":"NOR12040745","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
-§ 616. Insbesondere verliert die einem Sinnlosen gemachte fideicommissarische Substitution (§§: 608 - 609) ihre Kraft, wenn bewiesen wird, daß er zur Zeit seiner letzten Anordnung bey voller Besonnenheit war; oder, wenn ihm das Gericht wegen erlangten Verstandgebrauches die freye Verwaltung des Vermögens eingeräumt hat; und die Substitution lebt nicht wieder auf, ob er gleich wegen Rückfalls wieder unter einen Curator gesetzt worden ist, und in der Zwischenzeit keine letzte Anordnung errichtet hat.
+§ 616. Insbesondere verliert die einem Testierunfähigen gemachte fideicommissarische Substitution (§§. 608 –, 609) ihre Kraft, wenn bewiesen wird, daß er zur Zeit seiner letzten Anordnung bey voller Besonnenheit war; oder, wenn ihm das Gericht wegen erlangten Verstandgebrauches die freye Verwaltung des Vermögens eingeräumt hat; und die Substitution lebt nicht wieder auf, ob er gleich wegen Rückfalls wieder unter einen Curator gesetzt worden ist, und in der Zwischenzeit keine letzte Anordnung errichtet hat.
 
 ## § 617
 <!-- {"label":"§ 617","id":"NOR12018343","since":"1812-01-01"} -->
@@ -7017,9 +7017,9 @@ Absonderung des Vermögens in dem Falle:
 § 1307. Wenn sich jemand aus eigenem Verschulden in einen Zustand der Sinnesverwirrung oder in einen Notstand versetzt hat, so ist auch der in demselben verursachte Schade seinem Verschulden zuzuschreiben. Eben dieses gilt auch von einem Dritten, der durch sein Verschulden diese Lage bei dem Beschädiger veranlaßt hat.
 
 ## § 1308
-<!-- {"label":"§ 1308","id":"NOR12019050","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1308","id":"NOR12040746","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
-§1308. Wenn Wahn- oder Blödsinnige oder Unmündige jemanden beschädigen, der durch irgendein Verschulden hierzu selbst Veranlassung gegeben hat, so kann er keinen Ersatz ansprechen.
+§ 1308. Wenn Personen, die den Gebrauch der Vernunft nicht haben, oder Unmündige jemanden beschädigen, der durch irgendein Verschulden hierzu selbst Veranlassung gegeben hat, so kann er keinen Ersatz ansprechen.
 
 ## § 1309
 <!-- {"label":"§ 1309","id":"NOR12019051","since":"1812-01-01"} -->
@@ -8067,10 +8067,10 @@ Insonderheit durch Verzögerung der Zahlung.
 § 1493. Wer eine Sache von einem rechtmäßigen und redlichen Besitzer redlich übernimmt, der ist als Nachfolger berechtiget, die Ersitzungszeit seines Vorfahrers mit einzurechnen (§. 1463). Eben dieses gilt auch von der Verjährungszeit. Bey einer Ersitzung von dreyßig oder vierzig Jahren findet diese Einrechnung auch ohne einen rechtmäßigen Titel, und bey der eigentlichen Verjährung selbst ohne guten Glauben, oder schuldlose Unwissenheit Statt.
 
 ## § 1494
-<!-- {"label":"§ 1494","id":"NOR12019241","since":"1812-01-01"} -->
+<!-- {"label":"§ 1494","id":"NOR12040747","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 **Hemmung der Verjährung.**
-§1494. Gegen solche Personen, welche aus Mangel ihrer Geisteskräfte ihre Rechte selbst zu verwalten unfähig sind, wie gegen Pupillen, Wahn- oder Blödsinnige, kann die Ersitzungs- oder Verjährungszeit, dafern diesen Personen keine gesetzlichen Vertreter bestellt sind, nicht anfangen. Die einmahl angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als binnen zwey Jahren nach den gehobenen Hindernissen vollendet werden.
+§ 1494. Gegen solche Personen, welche aus Mangel ihrer Geisteskräfte ihre Rechte selbst zu verwalten unfähig sind, wie gegen Minderjährige oder Personen, die den Gebrauch der Vernunft nicht haben, kann die Ersitzungs- oder Verjährungszeit, dafern diesen Personen keine gesetzlichen Vertreter bestellt sind, nicht anfangen. Die einmahl angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als binnen zwey Jahren nach den gehobenen Hindernissen vollendet werden.
 
 ## § 1495
 <!-- {"label":"§ 1495","id":"NOR12019272","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
