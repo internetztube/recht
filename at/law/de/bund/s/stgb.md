@@ -188,6 +188,19 @@ Verfall
 § 22. (1) Wer dem Mißbrauch eines berauschenden Mittels oder Suchtmittels ergeben ist und wegen einer im Rausch oder sonst im Zusammenhang mit seiner Gewöhnung begangenen strafbaren Handlung oder wegen Begehung einer mit Strafe bedrohten Handlung im Zustand voller Berauschung (§ 287) verurteilt wird, ist vom Gericht in eine Anstalt für entwöhnungsbedürftige Rechtsbrecher einzuweisen, wenn nach seiner Person und nach der Art der Tat zu befürchten ist, daß er sonst im Zusammenhang mit seiner Gewöhnung an berauschende Mittel oder Suchtmittel eine mit Strafe bedrohte Handlung mit schweren Folgen oder doch mit Strafe bedrohte Handlungen mit nicht bloß leichten Folgen begehen werde.
 (2) Von der Unterbringung ist abzusehen, wenn der Rechtsbrecher mehr als zwei Jahre in Strafhaft zu verbüßen hat, die Voraussetzungen für seine Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher vorliegen oder der Versuch einer Entwöhnung von vornherein aussichtslos scheint.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12029565","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+Unterbringung in einer Anstalt für gefährliche Rückfallstäter
+§ 23. (1) Wird jemand nach Vollendung des vierundzwanzigsten Lebensjahres zu einer mindestens zweijährigen Freiheitsstrafe verurteilt, so hat das Gericht zugleich seine Unterbringung in einer Anstalt für gefährliche Rückfallstäter anzuordnen,
+- 1. wenn die Verurteilung ausschließlich oder überwiegend wegen einer oder mehrerer vorsätzlicher strafbarer Handlungen gegen Leib und Leben, gegen die Freiheit, gegen fremdes Vermögen unter Anwendung oder Androhung von Gewalt gegen eine Person, gegen die Sittlichkeit nach § 12 des Suchtgiftgesetzes 1951 oder wegen einer oder mehrerer vorsätzlicher gemeingefährlicher strafbarer Handlungen erfolgt,
+- 2. wenn er bereits zweimal ausschließlich oder überwiegend wegen Handlungen der in Z. 1 genannten Art zu Freiheitsstrafen in der Dauer von jeweils mehr als sechs Monaten verurteilt worden ist und deshalb vor Begehung der nunmehr abgeurteilten Handlungen, jedoch nach Vollendung des neunzehnten Lebensjahres mindestens achtzehn Monate in Strafhaft zugebracht hat und
+- 3. wenn zu befürchten ist, daß er wegen seines Hanges zu strafbaren Handlungen der in Z. 1 genannten Art oder weil er seinen Lebensunterhalt überwiegend durch solche strafbare Handlungen zu gewinnen pflegt, sonst weiterhin solche strafbare Handlungen mit schweren Folgen begehen werde.
+(2) Von der Unterbringung ist abzusehen, wenn die Voraussetzungen für die Unterbringung des Rechtsbrechers in einer Anstalt für geistig abnorme Rechtsbrecher vorliegen.
+(3) Die Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 oder in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher steht der Strafhaft (Abs. 1 Z. 2) insoweit gleich, als die Zeit der Anhaltung auf die Strafe anzurechnen ist.
+(4) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrer Verbüßung bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist erst mit Rechtskraft des Urteils.
+(5) Ausländische Verurteilungen sind zu berücksichtigen, wenn die Voraussetzungen des § 73 vorliegen und anzunehmen ist, daß der Täter auch von einem inländischen Gericht zu einer Freiheitsstrafe von mehr als sechs Monaten verurteilt worden wäre und die zur Erfüllung der Voraussetzungen des Abs. 1 Z. 2 erforderliche Zeit in Strafhaft zugebracht hätte.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12029566","since":"1975-01-01"} -->
 
@@ -270,6 +283,30 @@ Besondere Erschwerungsgründe
 - 6. heimtückisch, grausam oder in einer für das Opfer qualvollen Weise gehandelt hat;
 - 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12029576","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+Besondere Milderungsgründe
+§ 34. Ein Milderungsgrund ist es insbesondere, wenn der Täter
+- 1. die Tat nach Vollendung des neunzehnten, jedoch vor Vollendung des einundzwanzigsten Lebensjahres oder wenn er sie unter dem Einfluß eines abnormen Geisteszustands begangen hat, wenn er schwach an Verstand ist oder wenn seine Erziehung sehr vernachlässigt worden ist;
+- 2. bisher einen ordentlichen Lebenswandel geführt hat und die Tat mit seinem sonstigen Verhalten in auffallendem Widerspruch steht;
+- 3. die Tat aus achtenswerten Beweggründen begangen hat;
+- 4. die Tat unter der Einwirkung eines Dritten oder aus Furcht oder Gehorsam verübt hat;
+- 5. sich lediglich dadurch strafbar gemacht hat, daß er es in einem Fall, in dem das Gesetz die Herbeiführung eines Erfolges mit Strafe bedroht, unterlassen hat, den Erfolg abzuwenden;
+- 6. an einer von mehreren begangenen strafbaren Handlung nur in untergeordneter Weise beteiligt war;
+- 7. die Tat nur aus Unbesonnenheit begangen hat;
+- 8. sich in einer allgemein begreiflichen heftigen Gemütsbewegung zur Tat hat hinreißen lassen;
+- 9. die Tat mehr durch eine besonders verlockende Gelegenheit verleitet als mit vorgefaßter Absicht begangen hat;
+- 10. durch eine nicht auf Arbeitsscheu zurückzuführende drückende Notlage zur Tat bestimmt worden ist;
+- 11. die Tat unter Umständen begangen hat, die einem Schuldausschließungs- oder Rechtfertigungsgrund nahekommen;
+- 12. die Tat in einem die Schuld nicht ausschließenden Rechtsirrtum (§ 9) begangen hat, insbesondere wenn er wegen vorsätzlicher Begehung bestraft wird;
+- 13. trotz Vollendung der Tat keinen Schaden herbeigeführt hat oder es beim Versuch geblieben ist;
+- 14. sich der Zufügung eines größeren Schadens, obwohl ihm dazu die Gelegenheit offenstand, freiwillig enthalten hat oder wenn der Schaden vom Täter oder von einem Dritten für ihn gutgemacht worden ist;
+- 15. sich ernstlich bemüht hat, den verursachten Schaden gutzumachen oder weitere nachteilige Folgen zu verhindern;
+- 16. sich selbst gestellt hat, obwohl er leicht hätte entfliehen können oder es wahrscheinlich war, daß er unentdeckt bleiben werde;
+- 17. ein reumütiges Geständnis abgelegt oder durch seine Aussage wesentlich zur Wahrheitsfindung beigetragen hat;
+- 18. die Tat schon vor längerer Zeit begangen und sich seither wohlverhalten hat.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12029577","since":"1975-01-01"} -->
 
@@ -298,6 +335,13 @@ Ausschluß der lebenslangen Freiheitsstrafe
 - 2. sonst nach der Begehung dieser Tat wegen des Verdachtes einer mit Strafe bedrohten Handlung
 erlitten hat, und zwar in beiden Fällen nur soweit die Haft nicht bereits auf eine andere Strafe angerechnet oder der Verhaftete dafür entschädigt worden ist.
 (2) Für die Anrechnung der Vorhaft auf eine Geldstrafe ist die Ersatzfreiheitsstrafe maßgebend.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12029581","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+**Strafschärfung bei Rückfall**
+§ 39. (1) Ist der Täter schon zweimal wegen Taten, die auf der gleichen schädlichen Neigung beruhen, zu einer Freiheitsstrafe verurteilt worden und hat er diese Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft oder der mit dem Vollzug einer vorbeugenden Maßnahme verbundenen Freiheitsentziehung, verbüßt, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich aus der gleichen schädlichen Neigung eine strafbare Handlung begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden. Doch darf die zeitliche Freiheitsstrafe die Dauer von zwanzig Jahren nicht überschreiten.
+(2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrer Verbüßung bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist erst mit Rechtskraft des Urteils.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12029582","since":"1975-01-01"} -->
@@ -624,6 +668,19 @@ Angehörige
 **Ausländische Verurteilungen**
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
+## § 74
+<!-- {"label":"§ 74","id":"NOR12029617","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+Andere Begriffsbestimmungen
+§ 74. Im Sinn dieses Bundesgesetzes ist
+- 1. unmündig: wer das vierzehnte Lebensjahr noch nicht vollendet hat;
+- 2. jugendlich: wer das vierzehnte, aber noch nicht das neunzehnte Lebensjahr vollendet hat;
+- 3. minderjährig: wer das neunzehnte Lebensjahr noch nicht vollendet hat;
+- 4. Beamter: jeder, der bestellt ist, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes, ausgenommen einer Kirche oder Religionsgesellschaft, als deren Organ allein oder gemeinsam mit einem anderen Rechtshandlungen vorzunehmen, oder sonst mit Aufgaben der Bundes-, Landes- oder Gemeindeverwaltung betraut ist;
+- 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre oder Vermögen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
+- 6. Entgelt: jede einer Bewertung in Geld zugängliche Gegenleistung, auch wenn sie einer anderen Person zugute kommen soll als der, der sie angeboten oder gegeben wird;
+- 7. Urkunde: eine Schrift, die errichtet worden ist, um ein Recht oder ein Rechtsverhältnis zu begründen, abzuändern oder aufzuheben oder eine Tatsache von rechtlicher Bedeutung zu beweisen.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12029618","since":"1975-01-01"} -->
 
@@ -755,6 +812,22 @@ Einwilligung des Verletzten
 Raufhandel
 § 91. (1) Wer an einer Schlägerei oder an einem Angriff mehrerer tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn die Schlägerei oder der Angriff mehrerer eine schwere Körperverletzung (§ 84 Abs. 1) eines anderen verursacht, wenn sie aber den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
 (2) Der Täter, dem aus der Teilnahme kein Vorwurf gemacht werden kann, ist nicht zu bestrafen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12029635","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+Quälen oder Vernachlässigen unmündiger, jüngerer oder
+wehrloser Personen
+§ 92. (1) Wer einem anderen, der seiner Fürsorge oder Obhut untersteht und der das achtzehnte Lebensjahr noch nicht vollendet hat oder wegen Gebrechlichkeit, Krankheit oder Schwachsinns wehrlos ist, körperliche oder seelische Qualen zufügt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer seine Verpflichtung zur Fürsorge oder Obhut einem solchen Menschen gegenüber gröblich vernachlässigt und dadurch, wenn auch nur fahrlässig, dessen Gesundheit oder dessen körperliche oder geistige Entwicklung beträchtlich schädigt.
+(3) Hat die Tat eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, hat sie den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12029636","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+**Überanstrengung unmündiger, jüngerer oder schonungsbedürftiger Personen**
+§ 93. (1) Wer einen anderen, der von ihm abhängig ist oder seiner Fürsorge oder Obhut untersteht und der das achtzehnte Lebensjahr noch nicht vollendet hat oder wegen seines Gesundheitszustandes offensichtlich schonungsbedürftig ist, aus Bosheit oder rücksichtslos überanstrengt und dadurch, wenn auch nur fahrlässig, die Gefahr des Todes oder einer beträchtlichen Körperverletzung oder Gesundheitsschädigung des Überanstrengten herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Hat die Tat eine der im § 92 Abs. 3 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12029637","since":"1975-01-01"} -->
@@ -1696,6 +1769,21 @@ Unzucht mit Unmündigen
 (2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
 (3) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als zwei Jahre und ist keine der Folgen des Abs. 2 eingetreten, so ist der Täter nach Abs. 1 nicht zu bestrafen.
 
+## § 208
+<!-- {"label":"§ 208","id":"NOR12029757","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+Sittliche Gefährdung von Personen unter sechzehn Jahren
+§ 208. Wer eine Handlung, die geeignet ist, die sittliche, seelische oder gesundheitliche Entwicklung von Personen unter sechzehn Jahren zu gefährden, vor einer unmündigen Person oder einer seiner Erziehung, Ausbildung oder Aufsicht unterstehenden Person unter sechzehn Jahren vornimmt, um dadurch sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, es sei denn, daß nach den Umständen des Falles eine Gefährdung der unmündigen oder Person unter sechzehn Jahren ausgeschlossen ist.
+
+## § 211
+<!-- {"label":"§ 211","id":"NOR12029760","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+**Blutschande**
+§ 211. (1) Wer mit einer Person, die mit ihm in gerader Linie verwandt ist, den Beischlaf vollzieht, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Wer eine Person, mit der er in absteigender Linie verwandt ist, zum Beischlaf verführt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Wer mit seinem Bruder oder mit seiner Schwester den Beischlaf vollzieht, ist mit Freiheitsstrafe bis zu sechs Monaten zu bestrafen.
+(4) Wer zur Zeit der Tat das neunzehnte Lebensjahr noch nicht vollendet hat, ist wegen Blutschande nicht zu bestrafen, wenn er zur Tat verführt worden ist.
+
 ## § 212
 <!-- {"label":"§ 212","id":"NOR12029761","since":"1975-01-01"} -->
 
@@ -2551,6 +2639,21 @@ Voraussetzungen der Bestrafung
 
 **Vollzugsklausel**
 § 324. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12160230","since":"1989-01-01"} -->
+
+**Artikel IX**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 599/1988, zu den §§ 1 und 61, BGBl. Nr. 60/1974)**
+(1) Der dritte und vierte Abschnitt dieses Bundesgesetzes, die durch den Art. II geänderten Bestimmungen des Strafgesetzbuches und die durch Art. V Z 1 bis 4 geänderten Bestimmungen des Finanzstrafgesetzes sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil oder Erkenntnis in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils oder Erkenntnisses infolge Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) Die nachträgliche Straffestsetzung zu einer bedingten Verurteilung richtet sich nach den §§ 15 und 16 dieses Bundesgesetzes.
+(3) Soweit in einem Strafverfahren vor Inkrafttreten dieses Bundesgesetzes vormundschafts- oder pflegschaftsbehördliche oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden, gelten für die Erhebung eines Rechtsmittels und das Verfahren hierüber die bisherigen Bestimmungen.
+(4) Änderungen der sachlichen Zuständigkeit und der Zusammensetzung der Gerichte durch dieses Bundesgesetz haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens aufgehoben wird.
+(5) Die durch Art. III geänderten Bestimmungen des Tilgungsgesetzes 1972 sind auf Verurteilungen nicht anzuwenden, die vor dem 1. Jänner 1990 rechtskräftig werden.
+(6) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
+(7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit denjenigen Bestimmungen dieses Bundesgesetzes in Kraft treten, auf die sie sich gründen.
+(8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 20
 <!-- {"label":"Art. 20","id":"NOR12160231","since":"1988-03-01"} -->
