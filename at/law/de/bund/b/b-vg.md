@@ -399,10 +399,11 @@ Artikel 47. (1) Das verfassungsmäßige Zustandekommen der Bundesgesetze wird du
 Artikel 48. Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge werden mit Berufung auf den Beschluß des Nationalrates, Bundesgesetze, die auf einer Volksabstimmung beruhen, mit Berufung auf das Ergebnis der Volksabstimmung kundgemacht.
 
 ## Art. 49
-<!-- {"label":"Art. 49","id":"NOR12006362","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
+<!-- {"label":"Art. 49","id":"NOR12007528","since":"1972-04-14","amended_by":"BGBl. Nr. 105/1972"} -->
 
 Artikel 49. (1) Die Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Ihre verbindende Kraft beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet; dies gilt jedoch nicht für Staatsverträge, die durch Erlassung von Gesetzen zu erfüllen sind (Artikel 50 Absatz 2).
-(2) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
+(2) Anläßlich der Genehmigung von Staatsverträgen gemäß Art. 50 kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile des Staatsvertrages nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind. Ein solcher Beschluß des Nationalrates hat die Kundmachungsweise, die die Zugänglichkeit des Staatsvertrages für die Dauer seiner Geltung gewährleisten muß, anzugeben und ist vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Die verbindende Kraft solcher Staatsverträge beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung des Beschlusses des Nationalrates enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet.
+(3) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
 
 ## Art. 50
 <!-- {"label":"Art. 50","id":"NOR12006363","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
