@@ -513,7 +513,7 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) Anläßlich der erstmaligen Wahl der Personalvertretungen obliegt die Bestellung der Wahlausschüsse den Leitern der Dienststellen, bei denen diese Ausschüsse zu bilden sind. Bei der erstmaligen Zusammensetzung der Wahlausschüsse ist davon auszugehen, daß jede für den betreffenden Ausschuß wahlwerbende Gruppe mindestens einen Vertreter entsenden kann, und zwar auch dann, wenn dadurch die in den §§ 16 Abs. 2, 17 Abs. 1 und 18 Abs. 1 festgelegten Zahlen der Mitglieder der Wahlausschüsse überschritten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12105644","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 35","id":"NOR40010259","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 ABSCHNITT II
 Sonderbestimmungen für Bundeslehrer
@@ -523,13 +523,13 @@ Sonderbestimmungen für Bundeslehrer
 - 2. für den nach ihrem Dienstort zuständigen Fachausschuß, wenn ein solcher für Bundeslehrer an vergleichbaren Bundesschulen besteht.
 (3) Wenn der betreffende Schulerhalter zustimmt, können diese Bundeslehrer auch Vertrauenspersonen an der Schule wählen, der sie zur Dienstleistung zugeteilt sind. Für die Anzahl und die Aufgaben der Vertrauenspersonen gelten die Bestimmungen über den Dienststellenausschuß, für die Wahl der Vertrauenspersonen die Bestimmungen über den Dienststellenwahlausschuß.
 (4) Hat der Schulerhalter der Wahl von Vertrauenspersonen nicht zugestimmt und besteht daher kein Wahlausschuß nach Abs. 3, so obliegen die Aufgaben des Dienststellenwahlausschusses
-- 1. für die Bundeslehrer an privaten Pädagogischen und Berufspädagogischen Akademien dem entsprechenden Zentralwahlausschuß beim Bundesministerium für Unterricht und Kunst und
+- 1. für die Bundeslehrer an privaten Pädagogischen und Berufspädagogischen Akademien dem entsprechenden Zentralwahlausschuß beim Bundesministerium für Bildung, Wissenschaft und Kultur und
 - 2. für die Bundeslehrer an sonstigen Privatschulen dem zuständigen Fachwahlausschuß beim Landesschulrat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12097664","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
+<!-- {"label":"§ 36","id":"NOR40010260","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft erstreckt sich hinsichtlich jener Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Unterricht und Kunst, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrer zuständig ist.
+§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Bildung, Wissenschaft und Kultur, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrer zuständig ist.
 (2) § 9 Abs. 1 lit. h findet auf Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
 ## § 36a
@@ -570,17 +570,17 @@ sind für jene Organe der Personalvertretung wahlberechtigt, für die sie im Fal
 im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwendung. Dies gilt nicht für den Personalvertreter, der in ein bei einer österreichischen Dienststelle im Ausland errichtetes Personalvertretungsorgan gewählt wurde, für die Dauer der Verwendung bei dieser Dienststelle.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12103059","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 39","id":"NOR40010261","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **ABSCHNITT IV**
 **Aufsicht über die Personalvertretung**
 **Personalvertretungs-Aufsichtsbehörde**
-§ 39. (1) Beim Bundeskanzleramt ist die Personalvertretungs-Aufsichtskommission (in der Folge „Kommission“ genannt) zu errichten.
+§ 39. (1) Beim Bundesministerium für öffentliche Leistung und Sport ist die Personalvertretungs-Aufsichtskommission (in der Folge „Kommission“ genannt) zu errichten.
 (2) Die Kommission hat aus drei Richtern, einem Bundesbediensteten als Vertreter des Dienstgebers und einem Bundesbediensteten als Vertreter der Dienstnehmer zu bestehen. Der Vorsitzende, dessen Stellvertreter und die weiteren Mitglieder der Kommission sind vom Bundespräsidenten auf Vorschlag der Bundesregierung mit Wirkung vom 1. Jänner eines Kalenderjahres für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied sind zwei Ersatzmitglieder zu bestellen, die in der Reihenfolge, in der sie bestellt werden, das Mitglied im Verhinderungsfalle vertreten. Auf die Ersatzmitglieder finden die für die Kommissionsmitglieder geltenden Bestimmungen sinngemäß Anwendung. Der Vorsitzende und dessen Stellvertreter müssen Richter sein. Eine neuerliche Bestellung ist zulässig.
 (3) (Verfassungsbestimmung) Ein Mitglied und zwei Ersatzmitglieder sind auf Vorschlag des Präsidenten des Nationalrates mit Wirkung vom 1. Jänner eines Kalenderjahres für die Dauer von fünf Jahren zu bestellen.
 (Anm.: Abs. 4 aufgehoben gemäß der Kundmachung BGBl. Nr. 550/1977)
-(5) Macht die Gewerkschaft Öffentlicher Dienst innerhalb von vier Wochen nach Aufforderung durch den Bundeskanzler den Dienstnehmervertreter nicht namhaft, so obliegt die Namhaftmachung dem Bundeskanzler.
-(6) Wird die Kommission in einer Angelegenheit tätig, die die Personalvertretung beim Parlament betrifft, so hat in der Kommission an die Stelle des vom Bundeskanzler namhaft gemachten Vertreters der Dienstgeber der vom Präsidenten des Nationalrates namhaft gemachte Vertreter der Dienstgeber zu treten.
+(5) Macht die Gewerkschaft Öffentlicher Dienst innerhalb von vier Wochen nach Aufforderung durch den Bundesminister für öffentliche Leistung und Sport den Dienstnehmervertreter nicht namhaft, so obliegt die Namhaftmachung dem Bundesminister für öffentliche Leistung und Sport.
+(6) Wird die Kommission in einer Angelegenheit tätig, die die Personalvertretung beim Parlament betrifft, so hat in der Kommission an die Stelle des vom Bundesminister für öffentliche Leistung und Sport namhaft gemachten Vertreters der Dienstgeber der vom Präsidenten des Nationalrates namhaft gemachte Vertreter der Dienstgeber zu treten.
 (7) Die Mitglieder der Kommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 40
@@ -621,16 +621,16 @@ im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwe
 (2) Die Kommission faßt ihre Beschlüsse mit Stimmenmehrheit. Eine Stimmenthaltung ist unzulässig.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR12096250","since":"1971-08-06","amended_by":"BGBl. Nr. 284/1971"} -->
+<!-- {"label":"§ 41b","id":"NOR40010262","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Kanzleigeschäfte
-§ 41b. Die Kanzleigeschäfte der Kommission sind vom Bundeskanzleramt zu führen.
+§ 41b. Die Kanzleigeschäfte der Kommission sind vom Bundesministerium für öffentliche Leistung und Sport zu führen.
 
 ## § 41c
-<!-- {"label":"§ 41c","id":"NOR12096251","since":"1971-08-06","amended_by":"BGBl. Nr. 284/1971"} -->
+<!-- {"label":"§ 41c","id":"NOR40010270","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vergütung
-§ 41c. Die Mitglieder der Kommission haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist.
+§ 41c. Die Mitglieder der Kommission haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die vom Bundesminister für öffentliche Leistung und Sport festzusetzen ist.
 
 ## § 41d
 <!-- {"label":"§ 41d","id":"NOR12105648","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -661,10 +661,10 @@ Schlußbestimmungen
 § 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 50 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 1994 (HDG 1994), BGBl. Nr. 522, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12095288","since":"1967-04-14"} -->
+<!-- {"label":"§ 44","id":"NOR40010271","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 44. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit im folgenden nichts anderes bestimmt ist, die Bundesregierung betraut.
-(2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, das Bundesministerium für Unterricht, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, das Bundesministerium für Land- und Forstwirtschaft betraut.
+(2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12117584","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
