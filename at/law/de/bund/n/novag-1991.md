@@ -1,0 +1,149 @@
+---
+title: "Normverbrauchsabgabegesetz"
+short: "NoVAG 1991"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 695/1991"
+source_id: "10004698"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Normverbrauchsabgabegesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12051109","since":"1991-12-31"} -->
+
+**Steuerbare Vorgänge**
+§ 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
+- 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen sowie von Vorführkraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1972) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung oder zur gewerblichen Vermietung.
+- 2. Die gewerbliche Vermietung im Inland von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen und von Vorführkraftfahrzeugen durch einen Unternehmer, ausgenommen die gewerbliche Vermietung von Vorführkraftfahrzeugen an Unternehmer im Sinne der Z 1 und zum Zwecke der gewerblichen Weitervermietung.
+- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, ausgenommen von Vorführkraftfahrzeugen, sofern die Steuerpflicht nicht bereits nach Z 1 oder 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 Abs. 1 erfolgt ist.
+- 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 1 Abs. 1 Z 2 lit. a UStG 1972) und die Änderung der begünstigten Nutzung von nach § 3 Z 3 befreiten Kraftfahrzeugen und von Vorführkraftfahrzeugen, weiters der Wegfall der Voraussetzungen für eine Steuerbefreiung nach § 3 Z 4. Inland ist das Bundesgebiet, ausgenommen Zollausschlußgebiete (§ 1 Abs. 2 Zollgesetz 1988).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12051110","since":"1991-12-31"} -->
+
+**Kraftfahrzeuge**
+§ 2. Als Kraftfahrzeuge gelten:
+- 1. Motorräder, auch mit Beiwagen (Nummern 8711 20, 8711 30, 8711 40 und 8711 50 des Zolltarifes),
+- 2. Kraftwagen und andere Kraftfahrzeuge, die hauptsächlich für die Beförderung von Personen gebaut sind (andere als solche der Nummer 8702), einschließlich Kombinationskraftwagen und Rennwagen (Nummer 8703 des Zolltarifes).
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12051111","since":"1991-12-31"} -->
+
+**Steuerbefreiungen**
+§ 3. Von der Normverbrauchsabgabe sind befreit:
+- 1. Ausfuhrlieferungen. § 6 Z 1 UStG 1972 und § 7 UStG 1972 sind anzuwenden.
+- 2. Vorgänge in bezug auf Kraftwagen und andere Kraftfahrzeuge, die hauptsächlich für die Beförderung von Personen gebaut sind (andere als solche der Nummer 8702), einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektro-hydraulisch angetrieben werden (aus Unternummern 8703 10 und 8703 90 des Zolltarifes).
+- 3. Vorgänge in bezug auf Fahrschulkraftfahrzeuge, Miet- und Platzkraftwagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung bestimmt sind, und Kraftfahrzeuge, die ohne Absicht auf die Erzielung eines Gewinnes für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, im Wege einer Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, daß der begünstigte Verwendungszweck auf Grund des Zulassungsverfahrens nachgewiesen wird.
+  - 4. a) Vorgänge in den Fällen des § 1 Z 1 und 2 nach Maßgabe der folgenden Voraussetzungen im Wege der Vergütung: Personen und Einrichtungen, die nach dem Bundesgesetz, BGBl. Nr. 257/1976, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen oder berufskonsularischen Rang stehenden Mitglieder, oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, haben auch Anspruch auf eine Entlastung von der Normverbrauchsabgabe. Hinsichtlich des Verfahrens und der Bedingungen für die Entlastung gelten die Bestimmungen des Bundesgesetzes, BGBl. Nr. 257/1976.
+  - b) Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12051112","since":"1991-12-31"} -->
+
+**Abgabenschuldner**
+§ 4. Abgabenschuldner ist
+- 1. in den Fällen der Lieferung (§ 1 Z 1 und 4), der gewerblichen Vermietung (§ 1 Z 2), des Eigenverbrauchs und der Nutzungsänderung (§ 1 Z 4) der Unternehmer, der die Lieferung oder die gewerbliche Vermietung ausführt oder einen der sonstigen Tatbestände des § 1 Z 4 setzt,
+- 2. im Falle der erstmaligen Zulassung (§ 1 Z 3) derjenige, für den das Kraftfahrzeug zugelassen wird. Wird das Kraftfahrzeug für mehrere Personen zugelassen, so sind diese Gesamtschuldner (§ 6 Abs. 1 BAO).
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12051113","since":"1991-12-31"} -->
+
+**Bemessungsgrundlage**
+§ 5. (1) Die Abgabe ist in den Fällen der Lieferung (§ 1 Z 1 und 4) nach dem Entgelt im Sinne des § 4 UStG 1972 zu bemessen.
+(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 2, Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen.
+(3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12051114","since":"1991-12-31"} -->
+
+**Tarif**
+§ 6. (1) Der Steuersatz beträgt für Motorräder 0,02% vervielfacht mit dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimetern. Bei einem Hubraum von nicht mehr als 100 Kubikzentimetern beträgt der Steuersatz 0%.
+(2) Der Steuersatz beträgt für andere Kraftfahrzeuge 2% vervielfacht mit dem um 3 Liter (bei Dieselfahrzeugen um 2 Liter) verminderten Kraftstoffverbrauch in Litern, wobei der Durchschnitt zwischen den beiden ECE-Fahrzyklen für 90 km/h und für Stadtverkehr zugrunde zu legen ist. Bei einem Durchschnittsverbrauch von nicht mehr als 3 Litern (bei Dieselfahrzeugen von nicht mehr als 2 Litern) beträgt der Steuersatz 0%.
+(3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- oder abzurunden. Die Abgabe beträgt höchstens 14% der Bemessungsgrundlage.
+(4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 30 Abs. 1b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des ECE-Verbrauchs, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Durchschnittsverbrauch mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
+(5) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen ECE-Werte festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesprüfanstalt für Kraftfahrzeuge (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12051115","since":"1991-12-31"} -->
+
+**Entstehen der Steuerschuld**
+§ 7. (1) Die Steuerschuld entsteht
+- 1. im Fall der Lieferung (§ 1 Z 1 und 4), der gewerblichen Vermietung (§ 1 Z 2), des Eigenverbrauches und der Nutzungsänderung (§ 1 Z 4) mit Ablauf des Kalendermonats, in dem die Lieferung ausgeführt worden ist, die gewerbliche Vermietung begonnen hat oder der Eigenverbrauch oder die Nutzungsänderung stattgefunden hat,
+- 2. im Fall der Zulassung nach § 1 Z 3 für einen Unternehmer, der Kraftfahrzeuge gewerblich veräußert oder gewerblich vermietet, mit Ablauf des Kalendermonats dieser Zulassung,
+- 3. in allen anderen Fällen mit dem Tag der Zulassung.
+(2) Abweichend von Abs. 1 Z 1 haben Unternehmer, die ihre Umsatzsteuer auf Grund der Bestimmungen des Umsatzsteuergesetzes 1972 nach den vereinnahmten Entgelten berechnen (Istbesteuerung), diese Besteuerungsart für Lieferungen auch auf die Normverbrauchsabgabe anzuwenden § 17 UStG 1972 ist anzuwenden.
+(3) Im Fall der Änderung der Bemessungsgrundlage einer Lieferung oder des Durchschnittsverbrauchs entsteht die Steuerschuld mit Ablauf des Kalendermonats, in dem die Änderung eingetreten ist.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12051116","since":"1991-12-31"} -->
+
+**Änderung der Bemessungsgrundlage oder des Durchschnittsverbrauchs**
+§ 8. (1) Hat sich die Bemessungsgrundlage für eine steuerpflichtige Lieferung oder der Durchschnittsverbrauch (§ 6 Abs. 5) geändert, so ist eine Berichtigung für den Anmeldungszeitraum vorzunehmen, in dem die Änderung eingetreten ist.
+(2) Ist das Entgelt für eine steuerpflichtige Lieferung uneinbringlich geworden, so ist eine Berichtigung für den Anmeldungszeitraum vorzunehmen, in dem die Uneinbringlichkeit feststeht. Wird das Entgelt nachträglich vereinnahmt, so ist der Steuerbetrag erneut zu berichtigen.
+(3) Wurde die steuerpflichtige Lieferung des Kraftfahrzeuges vor der erstmaligen Zulassung zum Verkehr rückgängig gemacht, so ist der Steuerbetrag für den Anmeldungszeitraum der Rücklieferung zu berichtigen.
+(4) Ergeht in den Fällen des § 1 Z 3 ein Feststellungsbescheid (§ 6 Abs. 5), so ist die Abgabe bescheidmäßig festzusetzen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12051117","since":"1991-12-31"} -->
+
+**Aufzeichnungspflicht**
+§ 9. (1) Der Unternehmer ist verpflichtet, zur Feststellung der Abgabe und der Grundlage ihrer Berechnung im Inland Aufzeichnungen zu führen.
+(2) Die Aufzeichnungspflicht ist erfüllt, wenn
+- 1. sämtliche vom Unternehmer ausgeführten steuerbaren Vorgänge fortlaufend unter Angabe des Tages derart aufgezeichnet werden, daß zu ersehen ist, welche Bemessungsgrundlage und welcher Steuersatz auf den jeweiligen Vorgang entfällt,
+- 2. der Unternehmer den Nachweis über den begünstigten Verwendungszweck fortlaufend geordnet aufbewahrt.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12051118","since":"1991-12-31"} -->
+
+**Bescheinigungspflicht**
+§ 10. Der Unternehmer hat bei der Lieferung und gewerblichen Vermietung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12051119","since":"1991-12-31"} -->
+
+**Abgabenerhebung**
+§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1 und 2 und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Einhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am zehnten Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monat eine Anmeldung beim Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+(2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 3 dem Finanzamt, das für die Erhebung der Kraftfahrzeugsteuer zuständig ist. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+(3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12051120","since":"1991-12-31"} -->
+
+**Vergütung**
+§ 12. (1) Eine von einem Unternehmer zu entrichtende Abgabe ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
+- 1. feststeht, daß eine Zulassung zum Verkehr im Inland aus rechtlichen oder tatsächlichen Gründen nicht oder nicht mehr in Betracht kommt oder
+- 2. innerhalb von fünf Jahren ab der Lieferung tatsächlich keine Zulassung erfolgt ist oder
+- 3. eine Steuerbefreiung gemäß § 3 Z 3 vorliegt.
+(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das für die Erhebung der Kraftfahrzeugsteuer zuständige Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat, in den Fällen der Z 3 das für die Erhebung der Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes für die Erhebung der Kraftfahrzeugsteuer zuständige Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird.
+(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12051121","since":"1991-12-31"} -->
+
+**Mitwirkung anderer Behörden**
+§ 13. (1) Im Falle einer erstmaligen Zulassung zum Verkehr im Inland hat die Zulassungsbehörde zu überprüfen, ob eine Bescheinigung im Sinne des § 10 vorliegt.
+(2) Die Zulassungsbehörde hat dem Finanzamt, das für die Erhebung der Kraftfahrzeugsteuer zuständig ist, jedenfalls halbjährlich jene Zulassungsfälle zu übermitteln, in denen die erstmalige Zulassung zum Verkehr im Inland vorgenommen wird, ohne daß eine Bescheinigung im Sinne des § 10 vorliegt. Von der Meldepflicht sind Vorführkraftfahrzeuge sowie Fahrzeuge, die unter § 3 Z 4 lit. b fallen, ausgenommen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12051122","since":"1991-12-31"} -->
+
+**Verweisungen**
+§ 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12051123","since":"1991-12-31"} -->
+
+**Inkrafttreten, Übergangsregelungen**
+§ 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
+(2) Für Kraftfahrzeuge, die auf Grund einer Lieferung oder einer Einfuhr einem Umsatzsteuersatz von 32% unterzogen worden sind, ohne daß der Empfänger der Lieferung oder der Importeur einen Vorsteuerabzug in Anspruch nehmen konnte, ist die erstmalige Zulassung zum Verkehr im Inland nicht abgabepflichtig. Für Kraftfahrzeuge, bei denen die gewerbliche Vermietung einem Umsatzsteuersatz von 32% unterliegt, ist die erstmalige Zulassung zum Verkehr im Inland nicht abgabepflichtig.
+(3) Abweichend von § 11 Abs. 1 ist der Fälligkeitstag für den Monat Jänner 1992 der 10. April 1992.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12051124","since":"1991-12-31"} -->
+
+**Vollziehung**
+§ 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 6 Abs. 5 erster und zweiter Satz sowie des ersten Halbsatzes des vierten Satzes der Bundesminister für öffentliche Wirtschaft und Verkehr, hinsichtlich des § 13 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
