@@ -178,13 +178,13 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (3) Der Verfassungsgerichtshof verfaßt nach Abschluß eines jeden Jahres einen Bericht über seine Tätigkeit und die hiebei gesammelten Erfahrungen und teilt diesen Bericht dem Bundeskanzler mit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40045927","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40054255","since":"2004-08-01","amended_by":"BGBl. I Nr. 89/2004"} -->
 
 **2. Teil**
 **Verfahren vor dem Verfassungsgerichtshof**
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
-§ 15. (1) Die an den Verfassungsgerichtshof gemäß Art. 137 bis 145 des Bundes-Verfassungsgesetzes gerichteten Anträge sind schriftlich zu stellen.
+§ 15. (1) Die an den Verfassungsgerichtshof gemäß den Art. 126a, 127c, 137 bis 145, 148f und 148i B-VG gerichteten Anträge sind schriftlich zu stellen.
 (2) Der Antrag hat zu enthalten die Bezugnahme auf den Artikel des Bundes-Verfassungsgesetzes, auf Grund dessen der Verfassungsgerichtshof angerufen wird, die Darstellung des Sachverhaltes, aus dem der Antrag hergeleitet wird, und ein bestimmtes Begehren.
 
 ## § 16
@@ -201,10 +201,15 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (4) Die Eingaben können auch Rechtsausführungen enthalten.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40023543","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 17a","id":"NOR40054256","since":"2004-08-01","amended_by":"BGBl. I Nr. 89/2004"} -->
 
-§ 17a. (1) Für Anträge gemäß § 15 Abs. 1 einschließlich der Beilagen ist eine Eingabengebühr von 180 Euro zu entrichten. Gebietskörperschaften sind von der Entrichtung der Eingabengebühr befreit. Die Gebührenschuld entsteht im Zeitpunkt der Überreichung der Eingabe; die Gebühr wird mit diesem Zeitpunkt fällig. Die Gebühr ist zu entrichten, indem sie mit Erlagschein unter Angabe des Verwendungszwecks auf ein entsprechendes Konto des Finanzamtes für Gebühren und Verkehrsteuern in Wien eingezahlt wird. Der postamtlich bestätigte Nachweis der Erlagscheineinzahlung ist der Eingabe anzuschließen und dem Antragsteller von der Einlaufstelle auf Verlangen zurückzugeben; zuvor ist auf dem Zahlschein ein deutlicher Sichtvermerk anzubringen und auf der im Akt verbleibenden Ausfertigung der Eingabe zu bestätigen, dass die Gebührenentrichtung durch Vorlage des Erlagscheines nachgewiesen wurde. Für die Erhebung der Eingabengebühr ist das Finanzamt für Gebühren und Verkehrsteuern in Wien in erster Instanz zuständig. Im Übrigen gelten für die Eingabengebühr die Bestimmungen des Gebührengesetzes 1957, BGBl. Nr. 267, über Eingaben mit Ausnahme des § 11 Z 1 und des § 14 sowie die §§ 74, 203 und 241 Abs. 2 und 3 der Bundesabgabenordnung 1961, BGBl. Nr. 194.
-(2) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, die Eingabengebühr im Einvernehmen mit dem Hauptausschuss des Nationalrates durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt “Statistik Österreich” verlautbarte Verbraucherpreisindex 1996 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 1997 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Der neue Betrag ist aus dem im Abs. 1 genannten Betrag im Verhältnis der Veränderung der für Jänner 1997 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze Euro abzurunden.
+§ 17a. Für Anträge gemäß § 15 Abs. 1 einschließlich der Beilagen ist nach Maßgabe der folgenden Bestimmungen eine Eingabengebühr zu entrichten:
+- 1. Die Gebühr beträgt 180 Euro. Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, die Eingabengebühr im Einvernehmen mit dem Hauptausschuss des Nationalrates durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt “Statistik Österreich” verlautbarte Verbraucherpreisindex 1996 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 1997 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10% geändert hat. Der neue Betrag ist aus dem im Abs. 1 genannten Betrag im Verhältnis der Veränderung der für Jänner 1997 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze Euro abzurunden.
+- 2. Gebietskörperschaften sind von der Entrichtung der Gebühr befreit.
+- 3. Die Gebührenschuld entsteht im Zeitpunkt der Überreichung der Eingabe; die Gebühr wird mit diesem Zeitpunkt fällig.
+- 4. Die Gebühr ist unter Angabe des Verwendungszwecks durch Überweisung auf ein entsprechendes Konto des Finanzamtes für Gebühren und Verkehrsteuern in Wien zu entrichten. Die Entrichtung der Gebühr ist durch einen von einem Postamt oder einem Kreditinstitut bestätigten Zahlungsbeleg in Urschrift nachzuweisen. Dieser Beleg ist der Eingabe anzuschließen. Die Einlaufstelle hat den Beleg dem Beschwerdeführer (Antragsteller) auf Verlangen zurückzustellen, zuvor darauf einen deutlichen Sichtvermerk anzubringen und auf der im Akt verbleibenden Ausfertigung der Eingabe zu bestätigen, dass die Gebührenentrichtung durch Vorlage des Zahlungsbeleges nachgewiesen wurde. Für jede Eingabe ist die Vorlage eines gesonderten Beleges erforderlich. Rechtsanwälte können die Entrichtung der Gebühr auch durch einen schriftlichen Beleg des spätestens zugleich mit der Eingabe weiterzuleitenden Überweisungsauftrages nachweisen, wenn sie darauf mit Datum und Unterschrift bestätigen, dass der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
+- 5. Für die Erhebung der Gebühr ist das Finanzamt für Gebühren und Verkehrsteuern in Wien in erster Instanz zuständig.
+- 6. Im Übrigen gelten für die Gebühr die Bestimmungen des Gebührengesetzes 1957, BGBl. Nr. 267, über Eingaben mit Ausnahme des § 11 Z 1 und des § 14 sowie die §§ 74, 203 und 241 Abs. 2 und 3 der Bundesabgabenordnung 1961, BGBl. Nr. 194.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12004572","since":"1953-07-05"} -->
@@ -258,11 +263,11 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 23. Das Ausbleiben der Geladenen steht der Verhandlung und Entscheidung nicht entgegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40045931","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40054257","since":"2004-08-01","amended_by":"BGBl. I Nr. 89/2004"} -->
 
 § 24. (1) Die Parteien können unbeschadet des § 17 Abs. 2 ihre Sache vor dem Verfassungsgerichtshof selbst führen oder sich durch einen Rechtsanwalt vertreten lassen.
 (2) Der Bund, die Länder, die Gemeinden und die Gemeindeverbände, die Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von diesen Körperschaften bestellt sind, und die sonstigen Selbstverwaltungskörperschaften sowie deren Behörden werden durch ihre vertretungsbefugten oder bevollmächtigten Organe vertreten.
-(3) Mit der Vertretung des Bundes und der Länder, der Stiftungen, Fonds und Anstalten, die von Organen des Bundes oder der Länder oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden kann auch die Finanzprokuratur, mit der Vertretung der Länder, der Gemeinden und Gemeindeverbände und der Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden können auch Organe der sachlich in Betracht kommenden Bundesministerien betraut werden. Die Finanzprokuratur und die Organe der Bundesministerien dürfen jedoch die Vertretung eines anderen Rechtsträgers als des Bundes nur übernehmen, wenn weder eine Bundesbehörde noch der Bund selbst am Verfahren beteiligt ist und bei der Vertretung von Behörden der sachlich in Betracht kommende Bundesminister, sonst der Bundesminister für Finanzen zustimmt.
+(3) Mit der Vertretung des Bundes, der Länder und der Stiftungen, Fonds und Anstalten, die von Organen des Bundes oder der Länder oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden kann auch die Finanzprokuratur, mit der Vertretung der Länder, der Gemeinden und Gemeindeverbände und der Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden können auch Organe der sachlich in Betracht kommenden Bundesministerien betraut werden. Die Finanzprokuratur und die Organe der Bundesministerien dürfen jedoch die Vertretung eines anderen Rechtsträgers als des Bundes nur übernehmen, wenn weder eine Bundesbehörde noch der Bund selbst am Verfahren beteiligt ist und bei der Vertretung von Behörden der sachlich in Betracht kommende Bundesminister, sonst der Bundesminister für Finanzen zustimmt.
 (4) Die Vertretung durch einen Rechtsanwalt oder durch die Finanzprokuratur schließt nicht aus, daß auch die Parteien selbst erscheinen und im eigenen Namen Erklärungen abgeben.
 (5) Die für die Parteien auftretenden Organe und Vertreter haben ihre Bevollmächtigung nachzuweisen.
 (6) Durch Verordnung der Bundesregierung wird bestimmt, ob und für welche in den Abs. 1 und 3 bezeichneten Vertreter das Tragen von Amtskleidern bei den Verhandlungen des Verfassungsgerichtshofes vorgeschrieben oder für zulässig erklärt wird.
@@ -834,14 +839,6 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 <!-- {"label":"§ 96","id":"NOR40045968","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 § 96. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160057","since":"1991-01-01"} -->
-
-**Artikel II**
-**(Anm.: zu § 82 BGBl. Nr. 85/1953)**
-(1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
-(2) Am 1. Jänner 1991 anhängige Verfahren über Beschwerden gemäß § 82 Abs. 2 Verfassungsgerichtshofgesetz alte Fassung sind vom Verfassungsgerichtshof nach der bisherigen Rechtslage zu Ende zu führen.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12160091","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
