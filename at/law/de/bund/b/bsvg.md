@@ -4718,6 +4718,15 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (2) Die §§ 24 Abs. 1 sowie 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. Dezember 2008 außer Kraft. Mit Ablauf des 31. Dezember 2008 treten die genannten Bestimmungen in der am 31. Dezember 2004 in Geltung gestandenen Fassung wieder in Kraft.
 (3) § 86 Abs. 3 vierter und fünfter Satz treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
+## § 298
+<!-- {"label":"§ 298","id":"NOR40061358","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 179/2004**
+§ 298. (1) Die §§ 80 Abs. 2, Überschrift zu 89, 89 Abs. 1, Überschrift zu 90, 90 Abs. 1 und 2, 91 samt Überschrift, 152 Abs. 3, 170a und 178 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
+(2) § 277 Abs. 3 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
+(3) Mit Ablauf des 31. Dezember 2008 treten § 170a und die in § 258 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2008 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme des § 170a – wieder in Kraft.
+(4) Die landesgesetzlichen Ausführungsbestimmungen zu den §§ 91 und 152 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2004 in Kraft zu setzen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
