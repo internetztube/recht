@@ -110,11 +110,6 @@ Desgleichen werden verzeichnet
 
 § 14. Amnestiebestimmungen und Gnadenerlässe stehen der Verurteilung wegen eines nach diesem Artikel strafbaren Verhaltens nicht entgegen.
 
-## Art. 3 § 15
-<!-- {"label":"Art. 3 § 15","id":"NOR12003490","since":"1947-02-18"} -->
-
-§ 15. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 10 lit. c des BVG, BGBl. Nr. 25/1947)
-
 ## Art. 3 § 16
 <!-- {"label":"Art. 3 § 16","id":"NOR12003491","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
 
@@ -191,11 +186,6 @@ von der Verpflichtung zur Entrichtung der Sühneabgabe (IX. Hauptstück des Nati
 (2) Minderbelastete Personen können nur auf besondere Entscheidung von besonders zu diesem Zweck gebildeten Kommissionen bei Polizeidienststellen, im Sicherheitswach-, im Gendarmerie-, im Kriminal-, im Zollwach- und im Justizwachdienst, bei der Strafrechtspflege und beim Strafvollzug verwendet werden oder die Berufe eines Rechtsanwaltes (Rechtsanwaltsanwärters), eines Verteidigers in Strafsachen (Anwärters in diesem Berufe), eines Notars (Notariatskandidaten), eines Patentanwaltes (Patentanwaltsanwärters) ausüben oder in den Kanzleien der vorgenannten Berufe angestellt sein oder die Berufe eines Arztes, Zahnarztes, Pharmazeuten oder Tierarztes, eines behördlich autorisierten und beeideten Ziviltechnikers, eines öffentlichen Wirtschaftsprüfers, eines Steuerberaters oder eines Gebäudeverwalters ausüben oder ein Theater-, Konzert-, Kino-, Varieté-, Zirkusunternehmen oder ein anderes Veranstaltungsunternehmen oder ein Filmverleihunternehmen betreiben. Das gleiche gilt für die Ausübung des Lehrberufes nach den Bestimmungen des Abs. (1), lit. b, dd.
 (3) Die Kommissionen bestehen aus dem zuständigen Bundesminister oder einem von ihm bestellten Vertreter als Vorsitzendem, einem Vertreter des Bundesministeriums, einem Angehörigen der Berufsvertretung des Betroffenen und aus je einem Vertreter der drei anerkannten politischen Parteien. Die Entscheidungen der Kommissionen werden mit einer Mehrheit von vier Stimmen getroffen. Der Vorsitzende stimmt nicht mit. Nähere Bestimmungen werden durch ein Bundesverfassungsgesetz festgelegt, das spätestens drei Monate nach Kundmachung des Nationalsozialistengesetzes zu erlassen ist.
 
-## Art. 4 § 19a
-<!-- {"label":"Art. 4 § 19a","id":"NOR12003495","since":"1947-02-18"} -->
-
-§ 19a. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 16 des BVG, BGBl. Nr. 25/1947)
-
 ## Art. 4 § 20
 <!-- {"label":"Art. 4 § 20","id":"NOR12003496","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
 
@@ -206,16 +196,6 @@ von der Verpflichtung zur Entrichtung der Sühneabgabe (IX. Hauptstück des Nati
 (3) Abs. (2) gilt sinngemäß für die Bewilligung oder Fortsetzung einer Zwangsvollstreckung auf unbewegliche Sachen. Schon bewilligte Zwangsvollstreckungen sind aufzuschieben, bis die Voraussetzungen für die Fortsetzung gegeben sind. Liegt ein urkundlicher Nachweis im Sinne des Abs. (2) nicht vor, so hat das Gericht auf Antrag des betreibenden Gläubigers eine Tagsatzung anzuordnen und dem Verpflichteten den Eid darüber abzunehmen, ob er zu den im § 17, Abs. (2) und (3), genannten Personen gehört (§§ 48 ff. EO.). Die vorstehenden Bestimmungen gelten auch für die Fortsetzung eines bereits anhängigen oder neu anfallenden Zwangsvollstreckungsverfahrens, das nicht auf unbewegliche Sachen gerichtet ist, wenn sich begründeter Verdacht ergibt, daß die Voraussetzungen des Abs. (1) vorliegen.
 (4) Von der Anwendung der Bestimmungen des Abs. (1) können Ausnahmen bewilligt werden. Das Nähere wird durch Verordnung geregelt.
 (5) Wer unter Eid oder in einer schriftlichen Erklärung an Eides Statt [Abs. (2)] unwahre Angaben darüber macht, daß er nicht zu den im § 17, Abs. (2) oder (3), aufgezählten Personen gehört, ist wegen Verbrechens nach § 8 zu bestrafen.
-
-## Art. 4 § 21
-<!-- {"label":"Art. 4 § 21","id":"NOR12003497","since":"1947-02-18"} -->
-
-§ 21. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 17 des BVG, BGBl. Nr. 25/1947)
-
-## Art. 4 § 22
-<!-- {"label":"Art. 4 § 22","id":"NOR12003498","since":"1947-02-18"} -->
-
-§ 22. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 17 des BVG, BGBl. Nr. 25/1947)
 
 ## Art. 4 § 23
 <!-- {"label":"Art. 4 § 23","id":"NOR12003499","since":"1946-01-24","amended_by":"BGBl. Nr. 16/1946"} -->
@@ -230,17 +210,6 @@ Der Nachlaß von Verbindlichkeiten, insbesondere von Steuer- und Abgabeschulden 
 § 27. (1) Der Bundespräsident kann auf Antrag der zuständigen Bundesminister Ausnahmen von der Behandlung nach den Bestimmungen der Artikel III und IV und von den in besonderen Gesetzen enthaltenen Sühnefolgen in Einzelfällen teilweise oder ganz bewilligen, wenn der Betreffende seine Zugehörigkeit zur NSDAP, zu einem ihrer Wehrverbände (SS, SA, NSKK, NSFK), zum NS-Soldatenring oder zum NS-Offiziersbund niemals mißbraucht hat, mit Sicherheit auf seine positive Einstellung zur unabhängigen Republik Österreich geschlossen werden kann und die Ausnahme im öffentlichen Interesse oder sonst aus einem besonders berücksichtigungswürdigen Grund gerechtfertigt erscheint. Ein solcher berücksichtigungswürdiger Fall liegt insbesondere bei Personen vor, die – wenn auch nicht in den Reihen der alliierten Armeen – mit der Waffe in der Hand gegen den Nationalsozialismus gekämpft haben.
 (2) Die Überreichung eines Gesuches nach Abs. (1) ist durch Anschlag bei der zuständigen Registrierungsbehörde mit der Aufforderung zu veröffentlichen, Bedenken gegen die Genehmigung des Gesuches innerhalb einer Frist von 14 Tagen nach Anschlag bekanntzugeben.
 (3) Die Überreichung des Gesuches und die darüber ergangene Entscheidung sind in den besonderen Listen anzumerken.
-
-## Art. 7 § 27a
-<!-- {"label":"Art. 7 § 27a","id":"NOR12003504","since":"1947-02-18"} -->
-
-**Artikel VII: Schlußbestimmungen.**
-§ 27a. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 20 des BVG, BGBl. Nr. 25/1947)
-
-## Art. 7 § 28
-<!-- {"label":"Art. 7 § 28","id":"NOR12003505","since":"1947-02-18"} -->
-
-§ 28. (Anm.: aufgehoben durch I. Hauptstück, Abschnitt I Z 20 des BVG, BGBl. Nr. 25/1947)
 
 ## Art. 7 § 29
 <!-- {"label":"Art. 7 § 29","id":"NOR12003506","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
