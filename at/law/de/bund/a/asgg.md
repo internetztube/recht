@@ -880,6 +880,11 @@ Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 
 § 96. (Anm.: Änderung des ASVG)
 
+## § 97
+<!-- {"label":"§ 97","id":"NOR12011766","since":"1987-01-01","amended_by":"BGBl. Nr. 612/1986"} -->
+
+§ 97. (Anm.: Änderung des IESG)
+
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12011364","since":"1987-01-01"} -->
 
