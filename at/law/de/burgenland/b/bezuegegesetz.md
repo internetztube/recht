@@ -278,10 +278,9 @@ Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
 so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis i genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40012464","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
+<!-- {"label":"§ 32","id":"LBG12001747","since":"1990-02-28"} -->
 
-**§ 32**
-(1) Der Ruhebezug gebührt dem Mitglied der Landesregierung von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+§ 32. (1) Der Ruhebezug gebührt dem Mitglied der Landesregierung von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 (3) Der Ruhebezug wird für die Zeit, während der das ehemalige Mitglied der Landesregierung Bundespräsident, Mitglied der Bundesregierung, Staatssekretär, Mitglied der Volksanwaltschaft, Landeshauptmann, Präsident oder Vizepräsident des Rechnungshofes oder Mitglied einer anderen Landesregierung ist, stillgelegt.
 
@@ -292,7 +291,7 @@ so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in li
 Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortführung der Verwaltung betraut war, sind wie Zeiten der Ausübung der entsprechenden Funktion zu behandeln.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40012404","since":"1972-07-01"} -->
+<!-- {"label":"§ 34","id":"LBG12001749","since":"1990-02-28"} -->
 
 **§ 34**
 (1) Wird der Empfänger eines Ruhebezuges neuerlich zum Mitglied der Landesregierung gewählt, so erlischt der Ruhebezug mit Ablauf des Monates, der dem Beginn des Anspruches auf den Bezug vorangeht.
