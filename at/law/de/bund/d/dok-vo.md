@@ -46,6 +46,11 @@ gegebenenfalls Wartungspläne für Arbeitsmittel;
 (5) Werden in dem Bereich, auf den sich das Sicherheits- und Gesundheitsschutzdokument bezieht, gefährliche Arbeitsstoffe verwendet, für die Grenzwerte im Sinne des § 45 ASchG gelten, sind im Dokument auch die zur Anwendung kommenden MAK-Werte oder TRK-Werte anzuführen.
 (6) Werden bei der Festlegung von Maßnahmen zur Gefahrenverhütung ÖNORMEN, harmonisierte europäische Normen (EN oder ÖNORM EN), ÖVE-Vorschriften, Unfallverhütungsvorschriften, Technische Richtlinien oder sonstige anerkannte Regeln der Technik zugrundegelegt, sind diese im Sicherheits- und Gesundheitsschutzdokument anzuführen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12113657","since":"1997-01-01","amended_by":"BGBl. II Nr. 53/1997"} -->
+
+§ 2a. Die Sicherheits- und Gesundheitsschutzdokumente für Arbeitsstätten, in denen nicht mehr als zehn Arbeitnehmer/innen regelmäßig beschäftigt werden und in denen keine Gefahren bestehen, für die Schutzmaßnahmen festzulegen sind, können entsprechend der Anlage zu dieser Verordnung gestaltet werden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12112163","since":"1996-09-11"} -->
 
