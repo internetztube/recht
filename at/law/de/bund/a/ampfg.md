@@ -113,7 +113,8 @@ Vorschußpflichten und Abrechnung
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12108430","since":"1995-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12110410","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Inkrafttreten
-§ 10. Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
+§ 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
+(2) § 1, § 6 und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
