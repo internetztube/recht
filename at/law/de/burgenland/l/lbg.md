@@ -13,13 +13,12 @@ language_status: "official"
 # Burgenländisches Landesbezügegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12007102","since":"1998-07-01"} -->
+<!-- {"label":"§ 1","id":"LBG40002473","since":"2002-02-07","amended_by":"LGBl. Nr. 25/2002"} -->
 
-Der Landtag hat beschlossen:
 **1. Abschnitt**
 **Anwendungsbereich**
 **§ 1**
-(1) Dem Landeshauptmann, dem Landeshauptmannstellvertreter, den Mitgliedern der Burgenländischen Landesregierung und des Burgenländischen Landtages sowie dem Amtsführenden Präsidenten und dem Vizepräsidenten des Landesschulrates für Burgenland gebühren Bezüge nach diesem Gesetz.
+(1) Dem Landeshauptmann, dem Landeshauptmannstellvertreter, den Mitgliedern der Burgenländischen Landesregierung und des Burgenländischen Landtages, dem Amtsführenden Präsidenten und dem Vizepräsidenten des Landesschulrates für Burgenland sowie dem Direktor des Burgenländischen Landes-Rechnungshofes gebühren Bezüge nach diesem Gesetz.
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe” bezeichnet.
 
 ## § 2
@@ -33,7 +32,7 @@ Der Landtag hat beschlossen:
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12007104","since":"1998-07-01"} -->
+<!-- {"label":"§ 3","id":"LBG40002474","since":"2002-02-07","amended_by":"LGBl. Nr. 25/2002"} -->
 
 **§ 3**
 **Höhe der Bezüge**
@@ -59,11 +58,12 @@ ausgeübt wird) 95%,
 9. einen Klubobmann im Landtag (wenn
 ein weiterer Beruf mit Erwerbsabsicht
 ausgeübt wird) 85%,
-10. den Vizepräsidenten des Landes-
+10. den Direktor des Landes-Rechnungshofes 85%,
+11. den Vizepräsidenten des Landes-
 schulrates (wenn kein weiterer Beruf
 mit Erwerbsabsicht ausgeübt wird) 65%,
-11. einen Abgeordneten zum Landtag 65%,
-12. den Vizepräsidenten des Landes-
+12. einen Abgeordneten zum Landtag 65%,
+13. den Vizepräsidenten des Landes-
 schulrates (wenn ein weiterer Beruf
 mit Erwerbsabsicht ausgeübt wird) 35%
 des Ausgangsbetrages nach § 2.
@@ -138,14 +138,14 @@ besteht.
 (6) Ändern sich die für die Berechnung maßgebenden Verhältnisse wesentlich und auf Dauer, ist eine Neuberechnung durchzuführen. Das Mitglied des Burgenländischen Landtages hat derartige Änderungen anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12007111","since":"1998-07-01"} -->
+<!-- {"label":"§ 10","id":"LBG40002475","since":"2002-02-07","amended_by":"LGBl. Nr. 25/2002"} -->
 
 **§ 10**
 **Vergütung für Dienstreisen**
 (1) Dienstreisen
 - 1. des Landeshauptmannes, des Landeshauptmannstellvertreters und der Mitglieder der Burgenländischen Landesregierung,
 - 2. der Mitglieder des Burgenländischen Landtages im Auftrag des Präsidenten des Landtages und
-- 3. des Amtsführenden Präsidenten und Vizepräsidenten des Landesschulrates,
+- 3. des Amtsführenden Präsidenten und Vizepräsidenten des Landesschulrates sowie des Direktors des Landes-Rechnungshofes
 sind nach den für Landesbeamte der höchsten Gebührenstufe geltenden Bestimmungen der Reisegebührenvorschrift 1955 abzugelten, soweit in Abs. 2 nicht anderes bestimmt wird.
 (2) Für die im Abs. 1 Z 1 angeführten Organe ist die Nächtigungsgebühr in der Höhe der tatsächlichen Kosten festzusetzen. Diesen Organen gebührt für Reisen im Inland keine Tagesgebühr.
 (3) Die Abs. 1 und 2 sind auf Dienstreisen insoweit nicht anzuwenden, als ihre Kosten vom Land unmittelbar getragen werden (Staatsreisen).
@@ -178,12 +178,12 @@ sind nach den für Landesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 Die gemäß § 12 Abs. 3 berücksichtigten vollen Monate gelten als Beitragsmonate der Pflichtversicherung im Sinne der vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12007115","since":"1998-07-01"} -->
+<!-- {"label":"§ 14","id":"LBG40002476","since":"2002-02-07","amended_by":"LGBl. Nr. 25/2002"} -->
 
 **5. Abschnitt**
 **Freiwillige Pensionsvorsorge**
 **§ 14**
-(1) Für die Mitglieder der Landesregierung und den Amtsführenden Präsidenten des Landesschulrates ist ein Betrag von 10%
+(1) Für die Mitglieder der Landesregierung, den Amtsführenden Präsidenten des Landesschulrates ûnd den Direktor des Landes-Rechnungshofes ist ein Betrag von 10 %
 - 1. der ihnen nach den §§ 3 und 4 gebührenden Bezüge und
 - 2. der Sonderzahlungen
 in die vom jeweiligen Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufsrecht zu leisten.
